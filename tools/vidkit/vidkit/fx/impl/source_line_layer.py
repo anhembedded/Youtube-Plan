@@ -38,6 +38,10 @@ class SourceLineLayer(Layer):
         return self._span
 
     @property
+    def source_column(self) -> tuple[float, float] | None:
+        return self._column
+
+    @property
     def static_spans(self) -> tuple[Span, ...]:
         return (self._span,)
 
@@ -57,7 +61,18 @@ class SourceLineLayer(Layer):
             font = ctx.fonts.load(pixels, bold=False)
         style = TextStyle(ctx.theme.text, 255, ctx.theme.stroke, max(1, round(2 * k)))
         y = self._y * h if self._y is not None else ctx.theme.source_y * h / ctx.theme.reference_height
-        return ctx.text.render(size, self._text, font, ((lo + hi) / 2 * w, y), style)
+        x = (lo + hi) / 2 * w
+        if self._column is None or ctx.text.measure([self._text], font)[0] <= room:
+            return ctx.text.render(size, self._text, font, (x, y), style)
+        lines = ctx.text.wrap(self._text, font, max(1, room), balance=False)
+        width, height = ctx.text.measure(lines, font)
+        while pixels > 1 and (width > room or height > h - 2 * style.stroke_width):
+            pixels -= 1
+            font = ctx.fonts.load(pixels, bold=False)
+            lines = ctx.text.wrap(self._text, font, max(1, room), balance=False)
+            width, height = ctx.text.measure(lines, font)
+        padding = height / 2 + style.stroke_width
+        return ctx.text.render_lines(size, lines, font, (x, max(padding, min(y, h - padding))), style)
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         return ctx.text.ink_bounds(self._ink(size, ctx))

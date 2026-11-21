@@ -15,6 +15,7 @@ from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightL
 from ..models.video_build import SceneScope
 from .card_factory import CardFactory
 from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, ObjectCaptionFactory, SourceTagFactory
+from .entry_source_lines import paired_sources
 from .gap_factories import CellGridFactory, NightGradeFactory, SonarRingsFactory, options_of
 from .plate_options import map_style_named, plate_options
 from .factory_helpers import box_of, highlight_mark, lookup, need, span_of, two_of
@@ -123,6 +124,7 @@ class SplitFactory(LayerFactory):
             extra["reveal_under"] = spec.reveal_under
         extra["slide"] = spec.slide
         extra["layout"] = spec.layout
+        extra["sources"] = paired_sources(spec, scope)
         extra["marks"] = [(self._mark_half(m, scope), highlight_mark(m, scope)) for m in spec.marks]
         extra["push"] = spec.push
         extra["margin"] = spec.margin
@@ -302,12 +304,20 @@ class TimelineFactory(LayerFactory):
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)
         if spec.style == "ruler" or spec.start_year is not None:
+            if "cursor" in spec.extra or "orientation" in spec.extra:
+                raise VidkitError("FX-15 ruler timelines do not support cursor or orientation", scene=scope.name,
+                                  fix="use entries with orientation: horizontal for a moving horizontal cursor")
             return self._make_ruler(spec, scope)
         if not spec.entries:
             raise VidkitError("the FX-15 entry has no `entries`", scene=scope.name, fix="add `entries` to the entry")
         entries = [(str(h), str(t)) for h, t in spec.entries]
-        extra = {"cursor": tuple(scope.at(v) for v in spec.extra["cursor"])} if "cursor" in spec.extra else {}
-        return Timeline(entries, span_of(spec, scope), spec.figure, **extra)
+        extra = {}
+        if "cursor" in spec.extra:
+            cursor = spec.extra["cursor"]
+            if not isinstance(cursor, (tuple, list)) or len(cursor) != 2:
+                raise VidkitError("FX-15 cursor needs two moments", scene=scope.name, fix="use [start, end]")
+            extra["cursor"] = tuple(scope.at(v) for v in cursor)
+        return Timeline(entries, span_of(spec, scope), spec.figure, orientation=spec.extra.get("orientation", "vertical"), **extra)
 
     @staticmethod
     def _make_ruler(spec: TimelineLayerSpec, scope: SceneScope) -> Layer:
@@ -351,7 +361,7 @@ class ArtilleryFlashFactory(LayerFactory):
         if "salvo" in spec.extra:
             out["salvo"] = int(spec.extra["salvo"])
         if "label" in spec.extra:
-            out["label"] = str(spec.extra["label"])
+            out["label"] = spec.extra["label"]
         return out
 
 

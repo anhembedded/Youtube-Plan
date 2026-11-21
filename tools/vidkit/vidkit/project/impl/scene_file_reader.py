@@ -51,7 +51,7 @@ FX_FIELDS = (
                "route_label", "push", "zoom_from", "route_span", "relief", "tracks", "zones", "fill", "descend_from", "label_scale", "subtitle_top", "look", "tilt")),
     ("FX-09", ("question", "options", "answer", "lines", "opacity", "emphasis", "panel", "column")),
     ("FX-10", ("lines", "card", "camera", "box", "opacity", "emphasis", "panel", "column")),
-    ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler", "cursor")),
+    ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler", "cursor", "orientation")),
     ("FX-16", ("pictures", "cells", "boxes", "labels", "camera")),
     ("FX-17", ("clip", "mode", "from", "speed", "fade", "push", "grain", "vignette", "fit", "focus", "seed", "crop", "box", "rect", "border")),
     ("FX-18", ("picture", "camera", "tracks")),

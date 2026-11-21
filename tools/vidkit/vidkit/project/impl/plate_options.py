@@ -35,9 +35,10 @@ def plate_options(spec: JourneyLayerSpec, scope: SceneScope, default_style: MapS
         if str(e["look"]) not in LOOKS:
             raise VidkitError(f"unknown map look {e['look']!r}", scene=scope.name, fix="use 'paper', 'dark' or 'glass'")
         out["style"] = map_style_named(str(e["look"]))
-    for key in ("tracks", "zones"):
-        if key in e:
-            out[key] = tuple(e[key])
+    if "tracks" in e:
+        out["tracks"] = tuple(e["tracks"])
+    if "zones" in e:
+        out["zones"] = tuple({**zone, **{key: scope.at(zone[key]) for key in ("start", "until") if key in zone}} for zone in e["zones"])
     if "descend_from" in e:
         out["descend_from"] = tuple(float(v) for v in e["descend_from"])
     for key, cast in (("fill", bool), ("tilt", bool), ("label_scale", float), ("subtitle_top", float)):

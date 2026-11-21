@@ -83,8 +83,8 @@ class TestTracksAndZones(unittest.TestCase):
 
 
 class TestGlassLook(unittest.TestCase):
-    def test_vk_72_tilt_changes_the_plate_but_a_filled_plate_stays_flat(self):
-        """VK-72: the glass look tilts a plate about 5 degrees (pixels differ from `tilt=False`); a filled plate stays flat so no top corner is left empty (review finding)."""
+    def test_vk_72_tilt_changes_the_plate_and_filled_glass_covers_the_frame(self):
+        """VK-72: tilt changes the picture; a filled glass plate still covers its top corner."""
         style = GlassMapStyle()
         flat = _draw(MapPlate((0.0, 4.0), WIN, map_source=FakeMapSource(), style=style, tilt=False))
         tilted = _draw(MapPlate((0.0, 4.0), WIN, map_source=FakeMapSource(), style=style))

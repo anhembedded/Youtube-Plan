@@ -30,13 +30,17 @@ class Timeline(Overlay):
     kind, source = LayerKind.TEXT, ""
 
     def __init__(self, entries: Sequence[tuple[str, str]], span: Span | tuple[float, float], figure: tuple[str, str] | None = None, x: float = 0.28, top: float = 0.30,
-                 bottom: float = 0.62, grow: float = 1.6, edge: float = 0.4, panel: float = 0.82, cursor: tuple[float, float] | None = None) -> None:
+                 bottom: float = 0.62, grow: float = 1.6, edge: float = 0.4, panel: float = 0.82, cursor: tuple[float, float] | None = None,
+                 orientation: str = "vertical") -> None:
         if len(entries) < 2:
             raise VidkitError("FX-15 needs at least two entries", fix="write two or more [heading, line] entries")
         check_positive(grow, "grow", "FX-15")
-        if cursor is not None and not cursor[1] > cursor[0]:
+        if orientation not in ("vertical", "horizontal"):
+            raise VidkitError("FX-15 has an invalid orientation", fix="use vertical or horizontal")
+        if cursor is not None and (len(cursor) != 2 or not cursor[1] > cursor[0]):
             raise VidkitError(f"FX-15 `cursor` {tuple(cursor)} does not run forward", fix="write cursor as [start, end] with end after start, in scene seconds")
         self._cursor = None if cursor is None else (float(cursor[0]), float(cursor[1]))
+        self._orientation = orientation
         self._entries, self._span, self._figure, self._x, self._top, self._bottom = tuple(entries), Span.from_value(span), figure, x, top, bottom
         self._grow, self._edge, self._panel = grow, edge, panel
         self._cache: OrderedDict = OrderedDict()
@@ -59,6 +63,8 @@ class Timeline(Overlay):
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         if self.amount(t) <= 0:
             return None
+        if self._orientation == "horizontal":
+            return ctx.text.ink_bounds(self._paint_horizontal(size, ctx, 1.0, 1.0, self.cursor_at(t), panel=False))
         w, h = size
         k = w / ctx.theme.reference_width
         return Rect(w * self._x - 40 * k, h * self._top - 90 * k, w * self.RIGHT, h * self._bottom + 120 * k)
@@ -82,6 +88,8 @@ class Timeline(Overlay):
         self._cache.clear()
 
     def _paint_layer(self, size: tuple[int, int], ctx: Ctx, drawn: float, a: float, cursor: float | None = None) -> Image.Image:
+        if self._orientation == "horizontal":
+            return self._paint_horizontal(size, ctx, drawn, a, cursor)
         w, h = size
         k = w / ctx.theme.reference_width
         layer = Image.new("RGBA", size, ctx.theme.background + (round(255 * self._panel * a),))
@@ -107,6 +115,40 @@ class Timeline(Overlay):
             self._text(layer, ctx, self._figure[0], (x + 90 * k, (y0 + y1) / 2 - 30 * k), 92, True, a * c, k, accent=True)
             self._text(layer, ctx, self._figure[1], (x + 90 * k, (y0 + y1) / 2 + 52 * k), 38, False, a * c, k)
         return layer
+
+    def _paint_horizontal(self, size: tuple[int, int], ctx: Ctx, drawn: float, a: float, cursor: float | None,
+                          panel: bool = True) -> Image.Image:
+        w, h = size
+        k = w / ctx.theme.reference_width
+        layer = Image.new("RGBA", size, ctx.theme.background + (round(255 * self._panel * a) if panel else 0,))
+        draw = ImageDraw.Draw(layer)
+        count, y = len(self._entries), h * .42
+        cell = w * .88 / count
+        left = w * .06 + cell / 2
+        reach = (count - 1) * cell
+        colour = ctx.theme.accent + (round(255 * a),)
+        draw.line((left, y, left + reach * drawn, y), fill=colour, width=max(2, round(6 * k)))
+        for i, (heading, detail) in enumerate(self._entries):
+            x = left + cell * i
+            lit = 1.0 if cursor is None else .35 + .65 * ease((cursor * (count - 1) - i + .35) / .35)
+            lit *= ease(drawn * (count - 1) - i + 1)
+            r = max(3, round(15 * k))
+            draw.ellipse((x - r, y - r, x + r, y + r), fill=ctx.theme.accent + (round(255 * a * lit),))
+            self._horizontal_label(layer, ctx, heading, (x, y - 56 * k), cell, a * lit, 40 * k, True)
+            self._horizontal_label(layer, ctx, detail, (x, y + 70 * k), cell, a * lit, 32 * k, False)
+        if cursor is not None:
+            x, r = left + reach * cursor, max(4, round(20 * k))
+            draw.ellipse((x - r, y - r, x + r, y + r), fill=ctx.theme.text + (round(255 * a),), outline=colour, width=max(1, round(3 * k)))
+        if self._figure:
+            self._horizontal_label(layer, ctx, " · ".join(self._figure), (w / 2, h * .73), w * .8, a * drawn, 42 * k, True)
+        return layer
+
+    @staticmethod
+    def _horizontal_label(layer, ctx, text, centre, room, amount, pixels, bold) -> None:
+        font = ctx.fonts.load(max(8, round(pixels)), bold=bold)
+        lines = ctx.text.wrap(text, font, room * .87)
+        style = TextStyle(ctx.theme.text, round(255 * amount), ctx.theme.stroke, max(1, round(pixels / 24)))
+        ctx.text.render_lines(layer.size, lines, font, centre, style).composite_onto(layer)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)

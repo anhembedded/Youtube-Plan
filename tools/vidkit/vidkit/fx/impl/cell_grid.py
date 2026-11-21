@@ -30,8 +30,11 @@ class CellGrid(Overlay):
                  edge: float = 0.5) -> None:
         if total < 1:
             raise VidkitError(f"FX-28 `total` is {total}", fix="use at least one cell")
-        if step <= 0 or gap < 0 or not (0.0 <= box[0] < box[2] <= 1.0 and 0.0 <= box[1] < box[3] <= 1.0):
-            raise VidkitError(f"FX-28 `step` is {step}, `gap` {gap}, `box` {tuple(box)}", fix="use a step above 0 and a box (x0, y0, x1, y1) of fractions inside the frame")
+        if not step > 0 or not 0 <= gap < 1 or len(box) != 4 or not (0.0 <= box[0] < box[2] <= 1.0 and 0.0 <= box[1] < box[3] <= 1.0):
+            raise VidkitError(f"FX-28 `step` is {step}, `gap` {gap}, `box` {tuple(box)}",
+                              fix="use a step above 0, gap from 0 to less than 1, and a box (x0, y0, x1, y1) inside the frame")
+        if not grow >= 0:
+            raise VidkitError(f"FX-28 `grow` is {grow}", fix="use zero for an immediate fill or a positive duration in seconds")
         self._total, self._first, self._step, self._box, self._colour = int(total), float(first), float(step), tuple(box), colour
         self._gap, self._grow, self._edge, self._span = float(gap), float(grow), edge, Span.from_value(span)
         self._lit = self._lit_cells(lit)
@@ -84,6 +87,9 @@ class CellGrid(Overlay):
         layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
         draw, order, line = ImageDraw.Draw(layer), {cell: n for n, cell in enumerate(self._lit)}, max(1, round(3 * k))
         for i, box in enumerate(self.cell_boxes(canvas.size)):
-            u = ease((t - self._first - order[i] * self._step) / self._grow) if i in order else 0.0
+            u = self._fill_amount(t - self._first - order[i] * self._step) if i in order else 0.0
             draw.rectangle(box, fill=col + (round(255 * a * u),), outline=ctx.theme.text + (round(90 * a * (1 - u)),) if u < 1 else col + (round(255 * a),), width=line)
         canvas.composite(layer)
+
+    def _fill_amount(self, elapsed: float) -> float:
+        return ease(elapsed / self._grow) if self._grow else float(elapsed >= 0)

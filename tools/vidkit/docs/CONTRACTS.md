@@ -195,6 +195,8 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 **Lỗi cụ thể của bộ cài đặt hiện có:** `FileFontSource` → `FontNotFound`; `ImageStore` → `AssetError`, `ImageTooLarge`; `FfmpegEncoder`, `FfprobeProbe`, `FfmpegInfoProbe` → `MediaError`, `ToolNotFound`; `project` → `LintFailed`, `CheckFailed` (qua `qa`).
 
 ### 5.4. Hợp đồng đích của `Layer` và `TextRenderer`
+
+Nguồn của ảnh ghép có thể cung cấp từng mục qua `Layer.source_parts`. Dòng nguồn theo cột cung cấp `Layer.source_column` dưới dạng cặp phần chiều rộng khung. Kiểm tra VK-16 dùng cả chữ, cột và khoảng thời gian để xác nhận đủ hai nguồn.
 Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đích, mà thiết kế `core` (EPIC-009B), `scene` (EPIC-009C), `fx` (EPIC-009D) và `qa` (EPIC-009I) cài đặt:
 
 | Thành phần | Hợp đồng | Dùng để |

@@ -37,7 +37,7 @@ def norm_tracks(tracks: Sequence[dict]) -> tuple[dict, ...]:
 
 
 def norm_zones(zones: Sequence[dict]) -> tuple[dict, ...]:
-    """Checked lit zones: `lon`, `lat`, `radius_km` (above 0) and an optional `label`.
+    """Checked lit zones: location and radius, with optional label, RGB colour and scene-time visibility.
 
     >>> norm_zones([{"lon": 1, "lat": 2, "radius_km": 50}])[0]["radius_km"]
     50.0
@@ -47,7 +47,15 @@ def norm_zones(zones: Sequence[dict]) -> tuple[dict, ...]:
         radius = float(z.get("radius_km", 0.0))
         if radius <= 0:
             raise VidkitError(f"zone {i} has radius_km {radius}", fix="give every zone a radius_km above 0")
-        out.append({"lon": float(z.get("lon", 0.0)), "lat": float(z.get("lat", 0.0)), "radius_km": radius, "label": str(z.get("label", "")).strip()})
+        colour = z.get("colour")
+        if colour is not None and (not isinstance(colour, (list, tuple)) or len(colour) != 3 or any(type(v) is not int or not 0 <= v <= 255 for v in colour)):
+            raise VidkitError(f"zone {i} has invalid colour {colour!r}", fix="give three RGB integers from 0 to 255")
+        start, until = z.get("start"), z.get("until")
+        if start is not None and until is not None and until <= start:
+            raise VidkitError(f"zone {i} ends before it starts", fix="give an until after start")
+        out.append({"lon": float(z.get("lon", 0.0)), "lat": float(z.get("lat", 0.0)), "radius_km": radius,
+                    "label": str(z.get("label", "")).strip(), "colour": tuple(colour) if colour is not None else None,
+                    "start": start, "until": until})
     return tuple(out)
 
 
@@ -127,7 +135,7 @@ def draw_zone(layer: Image.Image, ctx: Ctx, style: MapStyle, zone: dict, xy: tup
     'draw_zone'
     """
     r = max(6, round(zone["radius_km"] * km_px))
-    col = style.bloom() or style.route(ctx.theme)
+    col = zone.get("colour") or style.bloom() or style.route(ctx.theme)
     mask = Image.radial_gradient("L").resize((2 * r, 2 * r)).point(lambda v: round(max(0.0, 1.0 - v / 181.0) ** 1.5 * 0.65 * 255 * a))      # 181 is the gradient value at the edge of the disc
     disc = Image.new("RGBA", (2 * r, 2 * r), col + (0,))
     disc.putalpha(mask)

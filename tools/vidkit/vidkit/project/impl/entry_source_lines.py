@@ -6,21 +6,27 @@ from vidkit.fx import SourceLineLayer
 from vidkit.scene import Layer
 
 from ..models.video_build import SceneScope
+from ..models.scene_model import BaseLayerSpec
 
-__all__ = ["entry_source", "entry_source_lines"]
+__all__ = ["entry_source", "entry_source_lines", "paired_sources"]
 
 COLUMNS = ("left", "right")
 JOINER = " | "
 
 
-def entry_source(entry, scope: SceneScope) -> str:
-    """The source text of an entry: its `source`, or its two `sources` joined by " | " (what the effect names as its source and the lint compares with the lines)."""
-    sources = getattr(entry, "extra", {}).get("sources")
+def paired_sources(entry: BaseLayerSpec, scope: SceneScope) -> tuple[str, ...]:
+    """The two validated credits of a pair, preserving any punctuation inside a credit."""
+    sources = entry.extra.get("sources")
     if sources is None:
-        return entry.source or ""
+        return ()
     if not isinstance(sources, (list, tuple)) or len(sources) != 2 or not all(isinstance(x, str) and x.strip() for x in sources):
         raise VidkitError(f"the {entry.fx} entry has `sources` {sources!r}", scene=scope.name, fix='write two texts, the left picture\'s source and the right one\'s: "sources": ["A", "B"]')
-    return JOINER.join(x.strip() for x in sources)
+    return tuple(x.strip() for x in sources)
+
+
+def entry_source(entry: BaseLayerSpec, scope: SceneScope) -> str:
+    """The source text of an entry, with paired credits joined for display."""
+    return JOINER.join(paired_sources(entry, scope)) or entry.source or ""
 
 
 def entry_source_lines(entry, layer: Layer, scope: SceneScope) -> list[Layer]:
@@ -28,6 +34,7 @@ def entry_source_lines(entry, layer: Layer, scope: SceneScope) -> list[Layer]:
     `source_y` (a share of the frame height) and in its `source_column` when it gives them."""
     extra = getattr(entry, "extra", {})
     y = extra.get("source_y")
-    if extra.get("sources") is not None:
-        return [SourceLineLayer(text, layer.span, scope.source_size, y, column) for text, column in zip(entry_source(entry, scope).split(JOINER), COLUMNS)]
+    sources = paired_sources(entry, scope)
+    if sources:
+        return [SourceLineLayer(text, layer.span, scope.source_size, y, column) for text, column in zip(sources, COLUMNS)]
     return [SourceLineLayer(entry.source, layer.span, scope.source_size, y, extra.get("source_column"))] if entry.source else []

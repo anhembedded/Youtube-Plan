@@ -27,7 +27,8 @@ def km_per_pixel_x(window: Window, box: Box) -> float:
     return (box[2] - box[0]) / (lon1 - lon0) / (111.32 * math.cos(math.radians((lat0 + lat1) / 2)))
 
 
-def draw_graticules(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, window: Window, box: Box, a: float, k: float, inside: bool = False) -> None:
+def draw_graticules(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, window: Window, box: Box, a: float, k: float, inside: bool = False,
+                    left_inset: float = 0.0) -> None:
     """Degree ticks and labels along the box. `inside` (a map that fills the frame) puts them just inside the top and left edges; otherwise longitudes go under the box and
     latitudes left of it.
 
@@ -56,9 +57,10 @@ def draw_graticules(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, window: W
         if lat % lat_step == 0:
             gy = y0 + (lat1 - lat) * ky
             if inside:
-                d.line((x0, gy, x0 + tick, gy), fill=rule_c, width=1)
+                axis = x0 + left_inset
+                d.line((axis, gy, axis + tick, gy), fill=rule_c, width=1)
                 if gy - y0 > 2.2 * sans_f.size:
-                    draw_spaced(d, (x0 + tick + max(4, round(6 * k)), gy - max(6, round(8 * k))), format_latitude(lat), sans_f, rule_c, 0.0)
+                    draw_spaced(d, (axis + tick + max(4, round(6 * k)), gy - max(6, round(8 * k))), format_latitude(lat), sans_f, rule_c, 0.0)
                 continue
             d.line((x0 - tick, gy, x0, gy), fill=rule_c, width=1)
             if style.tidy_ticks():

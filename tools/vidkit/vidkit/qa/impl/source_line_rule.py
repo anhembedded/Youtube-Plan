@@ -21,9 +21,12 @@ class SourceLineRule(LintRule):
     @staticmethod
     def _covered(item, every) -> bool:
         """True when a source line of the scene covers the image's span with the image's source, or, for a picture pair whose source reads "A | B", with each of its parts (one line per picture)."""
-        def line(text: str) -> bool:
-            return any(o.layer.kind == LayerKind.SOURCE_LINE and o.scene == item.scene and o.layer.text == text and o.start <= item.start and o.end >= item.end for o in every)
+        def line(text: str, column: tuple[float, float] | None = None) -> bool:
+            return any(o.layer.kind == LayerKind.SOURCE_LINE and o.scene == item.scene and o.layer.text == text
+                       and (column is None or o.layer.source_column == column) and o.start <= item.start and o.end >= item.end for o in every)
         source = item.layer.source
+        if item.layer.source_parts:
+            return all(line(part, column) for part, column in zip(item.layer.source_parts, ((0.0, 0.5), (0.5, 1.0))))
         return line(source) or (" | " in source and all(line(part) for part in source.split(" | ")))
 
     @property

@@ -9,7 +9,7 @@ from vidkit.core import (
     CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender,
     ImageSampler, LinearEasing, Picture, Registry, SmoothStep, VidkitError,
 )
-from vidkit.fx import ChartTone, SourceLineLayer, SubtitleLayer, TextLayer
+from vidkit.fx import ArtilleryFlash, ChartTone, NightGrade, SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
 
@@ -120,9 +120,31 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         for e in spec.layers:
             own = entry_source(e, scope)
             layer = self._layers.get(e.fx)().make(e, dataclasses.replace(scope, source=own) if own else scope)
-            out.append(layer)
+            if isinstance(layer, NightGrade):
+                self._place_night_grade(out, layer, scope)
+            else:
+                out.append(layer)
             out.extend(entry_source_lines(e, layer, scope))
         return out
+
+    @staticmethod
+    def _place_night_grade(out: list[Layer], grade: NightGrade, scope: SceneScope) -> None:
+        """Place a grade after the preceding picture but below its trailing automatic credits."""
+        for previous in out:
+            if (isinstance(previous, ArtilleryFlash) and previous.has_disclaimer
+                    and previous.span.start < grade.span.end and grade.span.start < previous.span.end):
+                raise VidkitError("FX-26 would grade the FX-25 illustration disclaimer", scene=scope.name,
+                                  fix="put the night grade before horizon flashes")
+        index = len(out)
+        while index and isinstance(out[index - 1], SourceLineLayer):
+            index -= 1
+        if index == len(out) and any(
+            isinstance(previous, SourceLineLayer) and previous.span.start < grade.span.end and grade.span.start < previous.span.end
+            for previous in out
+        ):
+            raise VidkitError("FX-26 would grade a source line drawn before another effect", scene=scope.name,
+                              fix="put FX-26 immediately after the picture it grades, before other effects")
+        out.insert(index, grade)
 
     def _check_maps(self, spec: SceneSpec, scene: str, lang: str | None = None) -> None:
         for entry in spec.layers:

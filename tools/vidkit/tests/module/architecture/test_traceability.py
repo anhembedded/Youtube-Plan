@@ -56,6 +56,12 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "split credits containing separators lost one source": ("test_regression_split_source_separator_vk16", None),
+    "night grade extinguished automatic picture credits": ("test_regression_night_grade_source_vk81", None),
+    "flash disclaimer and invalid cell grid passed validation": ("test_regression_invalid_flash_and_grid_vk81", None),
+    "filled glass lost tilt during descent": ("test_regression_glass_descent_vk72", None),
+    "S74 zone timing and S42 horizontal cursor missing": ("test_regression_timed_zone_and_horizontal_cursor_vk72_vk81", None),
+    "column credits and caption rules escaped their layout": ("test_regression_text_bounds_vk16_vk74", None),
     "the source line sat at the top of the frame with no option, so it covered the first text row of a document page (gulf-of-tonkin-1964 long/en preview frames S48 to S51 and S64, 2026-11-21)": ("test_regression_source_line_can_be_placed_below_the_first_text_row_of_a_page", None),
     "Vietnamese finding stopped video-make when its output was redirected on Windows (video 06, 2026-11-13)": ("test_regression_vietnamese_findings_print_when_output_is_redirected_on_windows", None),
     "video-make stopped with an AttributeError because the namespace it gave to the subtitle step lacked the new --clips option (video 06, 2026-11-16)": ("test_regression_the_arguments_video_make_gives_to_the_subtitles_hold_every_option_of_the_command", None),

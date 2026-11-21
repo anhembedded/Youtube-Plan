@@ -14,6 +14,7 @@ from .drawing import fade
 
 __all__ = ["ArtilleryFlash"]
 
+HORIZON_LABELS = ("Illustration of gunfire flashes, not footage", "Minh họa chớp pháo, không phải tư liệu")
 
 class ArtilleryFlash(Overlay):
     """Creates radial light flashes at specified `bursts` timestamps with smooth quadratic decay. With `horizon` (a fraction of the frame height) the flashes are small, low
@@ -39,7 +40,7 @@ class ArtilleryFlash(Overlay):
         spots: Sequence[float] = (0.18, 0.34, 0.5, 0.66, 0.82),
         salvo: int = 2,
         size: float = 0.07,
-        label: str = "Illustration of gunfire flashes, not footage",
+        label: str = HORIZON_LABELS[0],
     ) -> None:
         if not bursts:
             raise VidkitError("FX-25 needs at least one burst timestamp", fix='give `bursts` as a non-empty list of seconds or {"say": "..."} cues')
@@ -51,10 +52,8 @@ class ArtilleryFlash(Overlay):
             raise VidkitError(f"FX-25 `center` must be (x, y) in 0..1, got {center}", fix="use center like [0.5, 0.45]")
         if horizon is not None and not 0.0 < horizon < 1.0:
             raise VidkitError(f"FX-25 `horizon` must be in (0, 1), got {horizon}", fix="use horizon like 0.6 (a fraction of the frame height)")
-        if horizon is not None and (not label.strip() or not spots or salvo < 1 or size <= 0):
-            raise VidkitError("FX-25 flashes on a horizon need a `label` that says they are an illustration, at least one spot, `salvo` of 1 or more and a `size` above 0",
-                              fix='write "label": "Illustration of gunfire flashes, not footage"')
-        self._horizon, self._spots, self._salvo, self._size, self.label = horizon, tuple(float(x) for x in spots), int(salvo), float(size), label.strip()
+        self._check_horizon(horizon, label, spots, salvo, size)
+        self._horizon, self._spots, self._salvo, self._size, self.label = horizon, tuple(float(x) for x in spots), int(salvo), float(size), label.strip() if isinstance(label, str) else ""
         self._bursts = tuple(float(b) for b in bursts)
         self._span = Span.from_value(span)
         self._peak = float(peak)
@@ -64,6 +63,17 @@ class ArtilleryFlash(Overlay):
         self._edge = edge
         self._cache: OrderedDict = OrderedDict()
 
+    @staticmethod
+    def _check_horizon(horizon, label, spots, salvo, size) -> None:
+        if horizon is None:
+            return
+        if not isinstance(label, str) or label.strip() not in HORIZON_LABELS:
+            raise VidkitError("FX-25 horizon flashes need an illustration disclaimer",
+                              fix=f"use either {HORIZON_LABELS[0]!r} or {HORIZON_LABELS[1]!r} as label, or omit label for English")
+        if not spots or any(not 0 <= x <= 1 for x in spots) or not 1 <= salvo or not 0 < size < 1:
+            raise VidkitError("FX-25 has invalid horizon flash positions, salvo or size",
+                              fix="give spots and size as frame fractions, and a positive salvo count")
+
     @property
     def moving(self) -> bool:
         return True
@@ -71,6 +81,11 @@ class ArtilleryFlash(Overlay):
     @property
     def span(self) -> Span:
         return self._span
+
+    @property
+    def has_disclaimer(self) -> bool:
+        """Whether this effect draws the mandatory horizon-flash disclaimer."""
+        return self._horizon is not None
 
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)

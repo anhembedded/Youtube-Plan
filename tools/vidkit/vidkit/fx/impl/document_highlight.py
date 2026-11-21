@@ -21,7 +21,7 @@ class DocumentHighlight(Overlay):
     """Draws timed underlines, translucent highlight bands, boxes or rings over regions of a document picture following `camera`. With no camera the boxes of the marks are
     fractions of the frame (0..1), so a mark can sit on a clip or a card that has no picture to point at (VK-81).
 
-    >>> DocumentHighlight(None, [HighlightMark((0, 0, 100, 30))], (0.0, 2.0)).fx_id
+    >>> DocumentHighlight(None, [HighlightMark((0.1, 0.2, 0.6, 0.3))], (0.0, 2.0)).fx_id
     'FX-24'
     """
     fx_id, title = "FX-24", "Document highlight"

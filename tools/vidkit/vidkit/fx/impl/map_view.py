@@ -2,10 +2,33 @@
 from __future__ import annotations
 
 import math
+from vidkit.core import VidkitError
 
-__all__ = ["descend_window", "fill_window", "perspective_coeffs", "tilt_quad"]
+__all__ = ["descend_window", "fill_window", "perspective_coeffs", "tilt_quad", "validate_map_view"]
 
 Window = tuple[float, float, float, float]
+
+
+def validate_map_view(window: Window, border_policy: str, zoom_from: Window | None, descend_from: Window | None,
+                      has_overlays: bool) -> None:
+    """Reject invalid coordinate windows or unsupported border policies."""
+    if border_policy not in ("none", "dashed"):
+        raise VidkitError(f"invalid border_policy {border_policy!r}", fix="use 'none' or 'dashed'")
+    if zoom_from is not None and descend_from is not None:
+        raise VidkitError("FX-08 received two animated map windows", fix="use only descend_from for the descent or zoom_from for the theater zoom")
+    if zoom_from is not None and has_overlays:
+        raise VidkitError("FX-08 theater zoom cannot render tracks or zones", fix="use a negative push for a pull-out with tracks or zones")
+    for bounds in (window, zoom_from, descend_from):
+        if bounds is not None:
+            _validate_window(bounds)
+
+
+def _validate_window(window: Window) -> None:
+    lon0, lon1, lat0, lat1 = window
+    if lon1 <= lon0 or lat1 <= lat0:
+        raise VidkitError(f"invalid map window {window}", fix="provide window as (lon0, lon1, lat0, lat1) with lon1 > lon0 and lat1 > lat0")
+    if not (-89.0 <= lat0 and lat1 <= 89.0):
+        raise VidkitError(f"map window {window} reaches the poles", fix="keep both latitudes between -89 and 89 degrees")
 
 
 def fill_window(window: Window, size: tuple[int, int]) -> Window:

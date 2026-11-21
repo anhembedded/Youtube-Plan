@@ -47,5 +47,6 @@
 Các mục của [PRO-005](../../proposal/PRO-005.md); tìm kiếm và tải tệp video tư liệu MP4 từ kho lưu trữ (thuộc [EPIC-012E](../EPIC-012_derisk-vietnam-war-vietnamese-eyes/completed/EPIC-012E_clips-for-gulf-of-tonkin-storyboard.md)); thay đổi kiểu bản đồ giấy mặc định của ngách `AMN-8`.
 
 ## Notes (newest first)
+- **2026-11-21** — Đã sửa các phát hiện về bố cục, nguồn ảnh, bản đồ và hiệu ứng từ bản dài AMN-13. Còn cần bố trí nguồn và phụ đề trên hai trang S51, rồi xem bản dựng trên điện thoại. [Biên bản và kết quả kiểm](../../../tools/vidkit/docs/reviews/design_epic018.md#bản-sửa-và-kiểm-lại--2026-11-21)
 - **2026-11-19** — Hoàn thành toàn bộ 5 task con (`EPIC-018A` đến `EPIC-018E`): `Theme.map_style` & `DarkMapStyle`/`PaperMapStyle`, `FootageLayer` inset `rect`/`border`, `DocumentHighlight` (`FX-24`) + `HighlightMark`, `ArtilleryFlash` (`FX-25`), đồng bộ `fx/README.md`/`USAGE.md`/`modules/fx.md`/`Vocabulary §4`/`amn_fx_demo_specs.py`, bổ sung ảnh vàng `FX-24`/`FX-25`, xuất 7 khung thử thật `1920×1080` tại `theme-trial/PRO006_*.jpg`, và xử lý xong toàn bộ phát hiện từ rà soát độc lập D-070 (`design_epic018.md`).
 - **2026-11-19** — Khởi tạo epic từ [PRO-006](../../proposal/PRO-006.md) với 5 task con (`EPIC-018A` đến `EPIC-018E`) viết theo mẫu `TASK_TEMPLATE.md` cho executor thực thi độc lập.

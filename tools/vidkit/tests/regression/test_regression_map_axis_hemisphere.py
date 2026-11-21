@@ -23,10 +23,10 @@ def drawn_labels(theme: Theme) -> list[str]:
             return original(d, xy, text, *a, **k)
         return mock.patch.object(module, "draw_spaced", wrapper)
 
-    from vidkit.fx.impl import map_axes, map_marks, map_plate, map_relief
+    from vidkit.fx.impl import map_axes, map_marks, map_relief
     ctx = make_ctx(theme)
     plate = MapPlate((0.0, 4.0), WINDOW, map_source=FakeMapSource(), title="Washington", graticule=True)
-    with spy(map_plate), spy(map_relief), spy(map_marks), spy(map_axes):
+    with spy(map_relief), spy(map_marks), spy(map_axes):
         plate.draw(PillowCanvas((1080, 1920), (15, 18, 22)), 2.0, ctx)
     return seen
 

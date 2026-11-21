@@ -142,6 +142,8 @@ Nhập `core` (`Effect`, `Camera`, `ImageSampler`, `Picture`, `Canvas`, `Ctx`, `
 6. **Chữ in hoa giãn chữ (`draw_spaced`, EPIC-013G).** Mọi ô chữ của một dòng đứng trên **một đường cơ sở**, tính từ ô bao của cả dòng (`getbbox(dòng, anchor="ls")`), chứ không vẽ từng ô từ đỉnh mực của chính nó; nếu không chữ hoa có dấu cao (Â, Ả, Ỏ) bị hạ xuống và dấu chấm của "FIG." bị nâng lên (lỗi thấy trên khung thử đầu tiên, `test_regression_letter_spaced_capitals_share_one_baseline`). `wrap_text` ngắt chữ ở dấu cách theo bề rộng cho tấm bản đồ.
 
 ## 6. Lỗi
+**Các cảnh AMN-13.** FX-08 phủ kín góc khi chiếu phối cảnh, thêm vệt quét và bụi vào cú hạ của kính. `zones` nhận màu RGB và cue riêng; dùng `push` âm để kéo ra cùng vùng sáng. FX-15 có hướng ngang bên cạnh hướng dọc. FX-25 yêu cầu câu báo minh họa tiếng Anh hoặc tiếng Việt; FX-28 kiểm miền của `gap` và hỗ trợ `grow: 0`.
+
 `VidkitError` (nêu hiệu ứng và cách sửa) cho tham số không dùng được: hộp không có kích thước, thời lượng chuyển động bằng 0, vượt giới hạn do bên gọi đặt (`MicroPush max_dz`); `ValueError` cho `MapJourney` dưới hai điểm, `Wipe softness` ngoài 0..1 và hai khung khác cỡ.
 
 ## 7. Kế hoạch test

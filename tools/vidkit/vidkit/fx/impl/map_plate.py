@@ -12,7 +12,7 @@ from vidkit.core import Canvas, Ctx, MapSource, Rect, Span, VidkitError
 from vidkit.scene import Layer, LayerKind
 
 from ..contracts.map_style import MapStyle
-from .drawing import draw_spaced, fade, measure_spaced, wrap_text
+from .drawing import fade, measure_spaced
 from .map_axes import draw_graticules, draw_scale_bar, km_per_pixel_x
 from .map_glass import finish_glass
 from .map_heading import draw_heading
@@ -21,7 +21,7 @@ from .map_marks import TIER_NAMES, draw_place, draw_route_label, label_font, pai
 from .map_relief import draw_animated_curved_route, draw_theater_frame, paint_clean_dark_chart
 from .map_styles import PaperMapStyle
 from .map_tracks import draw_track, draw_zone, norm_tracks, norm_zones
-from .map_view import descend_window, fill_window
+from .map_view import descend_window, fill_window, tilt_quad, validate_map_view
 
 __all__ = ["MapPlate"]
 
@@ -44,16 +44,6 @@ def _norm_place(p: dict | tuple) -> dict:
     }
 
 
-def _validate_window_and_policy(window: tuple[float, float, float, float], border_policy: str) -> None:
-    lon0, lon1, lat0, lat1 = window
-    if lon1 <= lon0 or lat1 <= lat0:
-        raise VidkitError(f"invalid map window {window}", fix="provide window as (lon0, lon1, lat0, lat1) with lon1 > lon0 and lat1 > lat0")
-    if not (-89.0 <= lat0 and lat1 <= 89.0):
-        raise VidkitError(f"map window {window} reaches the poles", fix="keep both latitudes between -89 and 89 degrees")
-    if border_policy not in ("none", "dashed"):
-        raise VidkitError(f"invalid border_policy {border_policy!r}", fix="use 'none' or 'dashed'")
-
-
 class MapPlate(Layer):
     """Museum map plate with vector coastlines, graticule ticks, neatline and route annotations.
 
@@ -70,10 +60,7 @@ class MapPlate(Layer):
                  route_span: tuple[float, float] | None = None, relief: bool = True, style: MapStyle | None = None,
                  tracks: Sequence[dict] = (), zones: Sequence[dict] = (), fill: bool = False, descend_from: tuple[float, float, float, float] | None = None,
                  label_scale: float = 1.0, subtitle_top: float | None = None, tilt: bool = True) -> None:
-        _validate_window_and_policy(window, border_policy)
-        for other in (zoom_from, descend_from):
-            if other is not None:
-                _validate_window_and_policy(other, border_policy)
+        validate_map_view(window, border_policy, zoom_from, descend_from, bool(tracks or zones))
         self._span, self._window, self._map_source = Span.from_value(span), window, map_source
         self._places = tuple(_norm_place(p) for p in places)
         self._route = tuple((float(p[0]), float(p[1])) if isinstance(p, (tuple, list)) else (float(p["lon"]), float(p["lat"])) for p in route)
@@ -81,10 +68,13 @@ class MapPlate(Layer):
         self._fig, self._title, self._subtitle = fig.strip(), title.strip(), subtitle.strip()
         self._footer, self._source, self._route_label = footer.strip(), source.strip(), route_label.strip()
         self._map_box, self._edge, self._graticule, self._scale_bar = map_box, edge, graticule, scale_bar
-        self._push, self._style = max(0.0, float(push)), (style if style is not None else PaperMapStyle())
+        self._push, self._style = float(push), (style if style is not None else PaperMapStyle())
+        if not self._push > -1.0:
+            raise VidkitError("FX-08 push must be above -1", fix="use a small negative value, such as -0.1, to pull out")
         self._zoom_from, self._route_span, self._relief, self._route_prog = zoom_from, route_span, bool(relief), 1.0
         self._tracks, self._zones, self._fill, self._descend_from, self._final = norm_tracks(tracks), norm_zones(zones), bool(fill), descend_from, window
-        self._label_scale, self._subtitle_top, self._tilt = max(0.5, float(label_scale)), subtitle_top, bool(tilt) and not fill      # a tilted plate would leave the top corners empty, so a filled one stays flat
+        self._label_scale, self._subtitle_top, self._tilt = max(0.5, float(label_scale)), subtitle_top, bool(tilt)
+        self._zone_time = 0.0
         self._cache: OrderedDict = OrderedDict()
 
     @property
@@ -93,7 +83,8 @@ class MapPlate(Layer):
 
     @property
     def moving(self) -> bool:
-        return self._push > 0 or self._zoom_from is not None or self._route_span is not None or self._descend_from is not None
+        return (self._push != 0 or self._zoom_from is not None or self._route_span is not None or self._descend_from is not None
+                or any(z["start"] is not None or z["until"] is not None for z in self._zones))
 
     @property
     def source(self) -> str:
@@ -160,7 +151,7 @@ class MapPlate(Layer):
         """
         u = min(1.0, max(0.0, (t - self._span[0]) / max(self._span[1] - self._span[0], 1e-6)))
         base = descend_window(self._descend_from, self._window, u) if self._descend_from is not None else self._window
-        if self._push <= 0:
+        if not self._push:
             return base
         f = 1.0 / (1.0 + self._push * u)
         lon0, lon1, lat0, lat1 = base
@@ -306,6 +297,7 @@ class MapPlate(Layer):
         """
         clone = copy.copy(self)
         clone._window = self.window_at(t)
+        clone._zone_time = t
         if self._route_span is not None:
             clone._route_prog = min(1.0, max(0.0, (t - self._route_span[0]) / max(self._route_span[1] - self._route_span[0], 1e-6)))
         clone._cache = OrderedDict()
@@ -336,8 +328,7 @@ class MapPlate(Layer):
         to_xy = self._to_xy((w, h))
         ink = self._style.ink(ctx.theme) + (round(255 * a),)
         d.rectangle(box, fill=self._style.sea_fill(ctx.theme) + (round(255 * a),), outline=ink, width=rw)
-        focal = self._route[0] if self._route else None
-        has_clean = self._relief and paint_clean_dark_chart(layer, box, self._window, self._map_source, self._style, ctx, a, k, focal)
+        has_clean = self._relief and paint_clean_dark_chart(layer, box, self._window, self._map_source, self._style, ctx, a, k, next(iter(self._route), None))
         paint_sea(layer, box, self._window, self._style, ctx, a, k, grid_only=has_clean)
         coast = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         cd = ImageDraw.Draw(coast)
@@ -352,15 +343,23 @@ class MapPlate(Layer):
             d.rectangle((box[0] + 5, box[1] + 5, box[2] - 5, box[3] - 5), outline=self._style.coastline(ctx.theme) + (round(60 * a),), width=1)
         kl, ka = k * self._label_scale, k * min(self._label_scale, 1.25)      # the axes grow less than the names: they are many and sit side by side
         if self._graticule:
-            draw_graticules(d, ctx, self._style, self._window, box, a, ka, inside=self._fill)
+            inset = tilt_quad(size, self._style.tilt_degrees())[0][0] if self._fill and self._tilt else 0.0
+            draw_graticules(d, ctx, self._style, self._window, box, a, ka, inside=self._fill, left_inset=inset)
         if self._scale_bar:
             floor = None if self._subtitle_top is None else (self._subtitle_top - 0.065) * h
             draw_scale_bar(d, ctx, self._style, self._window, box, a, ka, floor, adaptive=self._fill, inside=self._fill)
-        for zone in self._zones:
-            draw_zone(layer, ctx, self._style, zone, to_xy(zone["lon"], zone["lat"]), km_per_pixel_x(self._window, box), a, kl)
+        self._draw_zones(layer, ctx, a, kl, box, to_xy)
         self._draw_route_and_places(ImageDraw.Draw(layer), ctx, (w, h), a, k)
         self._draw_labels(ImageDraw.Draw(layer), ctx, w, h, self._box_coords(w, h)[2], a, k)
-        return finish_glass(layer, self._style, plate_box, k, self._tilt)
+        progress = None if self._descend_from is None else min(1.0, max(0.0, (self._zone_time - self._span.start) / self._span.duration))
+        return finish_glass(layer, self._style, plate_box, k, self._tilt, self._fill, progress, a)
+
+    def _draw_zones(self, layer: Image.Image, ctx: Ctx, a: float, k: float, box, to_xy) -> None:
+        t = self._zone_time
+        for zone in self._zones:
+            start, until = zone["start"], zone["until"]
+            if (start is None or t >= start) and (until is None or t < until):
+                draw_zone(layer, ctx, self._style, zone, to_xy(zone["lon"], zone["lat"]), km_per_pixel_x(self._window, box), a, k)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)

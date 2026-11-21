@@ -39,7 +39,7 @@ class SplitCompare(Overlay):
     def __init__(self, picture_a: Picture, picture_b: Picture, focus_a: tuple[float, float, float, float], focus_b: tuple[float, float, float, float],
                  sampler: ImageSampler, source: str, span: Span | tuple[float, float], slide: float = 0.6, push: float = 0.05, margin: float = 1.7,
                  real_widths: tuple[float, float] | None = None, labels: tuple[str, str] | None = None, label_gap: float = 120.0, reveal_under: bool = True, fade_out: float = 0.0,
-                 layout: str = "rows", marks: Sequence[tuple[int, HighlightMark]] = ()) -> None:
+                 layout: str = "rows", marks: Sequence[tuple[int, HighlightMark]] = (), sources: tuple[str, ...] = ()) -> None:
         check_box(focus_a, "FX-06")
         check_box(focus_b, "FX-06")
         check_positive(slide, "slide", "FX-06")
@@ -52,6 +52,7 @@ class SplitCompare(Overlay):
             if on not in (0, 1):
                 raise VidkitError(f"an FX-06 mark is `on` {on!r}", fix="write 0 for the first picture or 1 for the second")
         self._layout, self._marks = layout, tuple(marks)
+        self._sources = tuple(sources)
         if real_widths is not None:
             for width in real_widths:
                 check_positive(width, "real width", "FX-06")
@@ -70,6 +71,10 @@ class SplitCompare(Overlay):
     @property
     def source(self) -> str:
         return self._source
+
+    @property
+    def source_parts(self) -> tuple[str, ...]:
+        return self._sources
 
     def amount(self, t: float) -> float:
         return 1.0 if self._span[0] <= t < self._span[1] else 0.0

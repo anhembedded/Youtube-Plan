@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from collections import OrderedDict
 from collections.abc import Sequence
+import math
 
 from PIL import Image, ImageDraw
 
@@ -75,18 +76,19 @@ class ObjectCaption(Overlay):
         name_px = self._size or 72
         name_font, line_font = ctx.fonts.load_role("serif_semibold", max(20, round(name_px * k))), ctx.fonts.load_role("sans", max(18, round(name_px * 0.6 * k)))
         stroke = max(1, round(3 * k))
-        left, right = th.safe_left * k + stroke, th.safe_right * k - stroke       # the outline of the text stays inside the safe area too
+        left, right = math.ceil(th.safe_left * k) + stroke, math.floor(th.safe_right * k) - stroke
         room = min(right - left, 0.38 * w)
         rows = [(ln, name_font, 1.2) for ln in wrap_text(self._name, name_font, room)] + [(ln, line_font, 1.45) for raw in self._lines for ln in wrap_text(raw, line_font, room)]
-        block_w = max(f.getlength(t) for t, f, _ in rows)
+        bar_w = min(round(72 * k), max(1, right - left))
+        block_w = max(bar_w, max(f.getlength(t) for t, f, _ in rows))
         block_h = round(18 * k) + sum(round(f.size * step) for _, f, step in rows)
         ax, ay = self._at[0] * w, self._at[1] * h
         x = ax if self._align == "left" else ax - block_w if self._align == "right" else ax - block_w / 2
         x, y = min(max(x, left), max(left, right - block_w)), min(max(ay, 0.04 * h), max(0.04 * h, 0.96 * h - block_h))
         layer = Image.new("RGBA", frame, (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        bar_x = x if self._align == "left" else x + block_w - round(72 * k) if self._align == "right" else x + (block_w - round(72 * k)) / 2
-        bar = (bar_x, y, bar_x + round(72 * k), y + max(3, round(5 * k)))
+        bar_x = x if self._align == "left" else x + block_w - bar_w if self._align == "right" else x + (block_w - bar_w) / 2
+        bar = (bar_x, y, bar_x + bar_w, y + max(3, round(5 * k)))
         d.rectangle((bar[0] - stroke, bar[1] - stroke, bar[2] + stroke, bar[3] + stroke), fill=th.stroke + (255,))
         d.rectangle(bar, fill=th.accent + (255,))
         y += round(18 * k)

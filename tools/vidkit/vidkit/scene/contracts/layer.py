@@ -35,6 +35,16 @@ class Layer(ABC):
         """The credit an image layer shows (empty for other kinds)."""
 
     @property
+    def source_parts(self) -> tuple[str, ...]:
+        """Separate credits for a composite image, or empty for a single credit."""
+        return ()
+
+    @property
+    def source_column(self) -> tuple[float, float] | None:
+        """Horizontal frame fractions of a source line, if it is confined to a column."""
+        return None
+
+    @property
     @abstractmethod
     def text(self) -> str:
         """The string the layer shows (empty for image layers)."""
