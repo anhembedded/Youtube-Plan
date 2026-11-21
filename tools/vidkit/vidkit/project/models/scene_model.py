@@ -6,10 +6,10 @@ from typing import Any
 
 __all__ = [
     "BaseLayerSpec", "BracketLayerSpec", "CameraKeySpec", "CameraSpec", "CardLayerSpec",
-    "DatelineLayerSpec", "Diagnostic", "EndCardLayerSpec", "FootageLayerSpec", "GridLayerSpec", "JoinSpec",
-    "JourneyLayerSpec", "LoudnessSpec", "LoupeLayerSpec", "MapDeclarationSpec", "MiniMapLayerSpec",
-    "ObjectCaptionLayerSpec", "PanLayerSpec", "PushLayerSpec", "SceneFileSpec", "SceneMusicSpec",
-    "SceneSpec", "SfxSpec", "SoundLevelSpec", "SourceTagLayerSpec", "SplitLayerSpec",
+    "Diagnostic", "FootageLayerSpec", "GridLayerSpec", "JoinSpec",
+    "JourneyLayerSpec", "LoudnessSpec", "LoupeLayerSpec", "MapDeclarationSpec",
+    "PanLayerSpec", "PushLayerSpec", "SceneFileSpec", "SceneMusicSpec",
+    "SceneSpec", "SfxSpec", "SoundLevelSpec", "SplitLayerSpec",
     "SpotlightLayerSpec", "SubtitleOverrideSpec", "TimelineLayerSpec", "TitleSpec", "TrackLayerSpec",
 ]
 
@@ -153,6 +153,8 @@ class SplitLayerSpec(BaseLayerSpec):
     margin: float = 1.7
     label_gap: float | None = None
     fade_out: float | None = None
+    layout: str = "rows"
+    marks: tuple[Any, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -273,61 +275,6 @@ class TrackLayerSpec(BaseLayerSpec):
 
 
 @dataclass(frozen=True)
-class SourceTagLayerSpec(BaseLayerSpec):
-    """FX-19: archive source tag."""
-    category: str = ""
-    text: str = ""
-    country: str = ""
-    badge: str | None = None
-    y: float = 0.08
-    x: float | None = None
-    size: int = 36
-
-
-@dataclass(frozen=True)
-class DatelineLayerSpec(BaseLayerSpec):
-    """FX-20: historical dateline / location tag."""
-    text: str = ""
-    y: float = 0.12
-    x: float | None = None
-    size: int = 42
-    align: str = "center"
-
-
-@dataclass(frozen=True)
-class EndCardLayerSpec(BaseLayerSpec):
-    """FX-21: closing credits / end card."""
-    title: str = ""
-    eyebrow: str = ""
-    subtitle: str = ""
-    fields: tuple[tuple[str, str], ...] = ()
-    museum: str = ""
-    credit: str = ""
-    promise: str = ""
-    follow: str = ""
-    bottom: float | None = None
-
-
-@dataclass(frozen=True)
-class ObjectCaptionLayerSpec(BaseLayerSpec):
-    """FX-22: museum object detail caption."""
-    name: str = ""
-    lines: tuple[str, ...] = ()
-    top: float | None = None
-
-
-@dataclass(frozen=True)
-class MiniMapLayerSpec(BaseLayerSpec):
-    """FX-23: geographic minimap locator."""
-    camera: str | None = None
-    picture: str = ""
-    labels: tuple[str, ...] | None = None
-    view: tuple[float, float] | None = None
-    width: float | None = None
-    top: float | None = None
-
-
-@dataclass(frozen=True)
 class SfxSpec:
     """A sound effect event."""
     id: str
@@ -381,6 +328,8 @@ class SceneSpec:
     subtitle_override: SubtitleOverrideSpec | None = None
     sfx: tuple[SfxSpec, ...] = ()
     music: tuple[SceneMusicSpec, ...] = ()
+    source_y: float | None = None
+    source_column: str | tuple[float, float] | None = None
 
 
 @dataclass(frozen=True)
@@ -399,3 +348,4 @@ class SceneFileSpec:
     voice_mean_db: float | None = None
     music_below_db: float | None = None
     source_size: int | None = None
+    picture_tones: dict[str, dict] = field(default_factory=dict)

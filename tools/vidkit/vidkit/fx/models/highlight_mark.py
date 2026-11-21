@@ -7,7 +7,7 @@ from vidkit.core import Colour, VidkitError
 
 __all__ = ["HighlightMark", "MARK_KINDS"]
 
-MARK_KINDS = ("underline", "highlight", "box")
+MARK_KINDS = ("underline", "highlight", "box", "ring")
 
 
 @dataclass(frozen=True)

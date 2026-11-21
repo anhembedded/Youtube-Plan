@@ -18,7 +18,8 @@ __all__ = ["Timeline"]
 
 class Timeline(Overlay):
     """A line that draws itself from the first entry down to the last, each entry a dot with a heading (a date) and a line under it, and an optional big
-    figure with its caption in the middle of the line once it is drawn. A translucent panel of the theme's background colour keeps the text legible over any
+    figure with its caption in the middle of the line once it is drawn. With `cursor=(start, end)` (scene seconds) a bright marker runs the length of the line in that time:
+    each entry stays dim until the marker reaches it and then lights (VK-81). A translucent panel of the theme's background colour keeps the text legible over any
     picture. Positions are fractions of the frame (`x` of the width, the line from `top` to `bottom` of the height).
 
     >>> Timeline([("1st", "first thing"), ("2nd", "second thing")], (0.0, 4.0)).fx_id
@@ -29,10 +30,13 @@ class Timeline(Overlay):
     kind, source = LayerKind.TEXT, ""
 
     def __init__(self, entries: Sequence[tuple[str, str]], span: Span | tuple[float, float], figure: tuple[str, str] | None = None, x: float = 0.28, top: float = 0.30,
-                 bottom: float = 0.62, grow: float = 1.6, edge: float = 0.4, panel: float = 0.82) -> None:
+                 bottom: float = 0.62, grow: float = 1.6, edge: float = 0.4, panel: float = 0.82, cursor: tuple[float, float] | None = None) -> None:
         if len(entries) < 2:
             raise VidkitError("FX-15 needs at least two entries", fix="write two or more [heading, line] entries")
         check_positive(grow, "grow", "FX-15")
+        if cursor is not None and not cursor[1] > cursor[0]:
+            raise VidkitError(f"FX-15 `cursor` {tuple(cursor)} does not run forward", fix="write cursor as [start, end] with end after start, in scene seconds")
+        self._cursor = None if cursor is None else (float(cursor[0]), float(cursor[1]))
         self._entries, self._span, self._figure, self._x, self._top, self._bottom = tuple(entries), Span.from_value(span), figure, x, top, bottom
         self._grow, self._edge, self._panel = grow, edge, panel
         self._cache: OrderedDict = OrderedDict()
@@ -63,12 +67,21 @@ class Timeline(Overlay):
     def static_spans(self) -> tuple[Span, ...]:
         s = self._span.start + max(self._edge, self._grow)
         e = self._span.end - self._edge
-        return (Span(s, e),) if s < e else ()
+        if self._cursor is None:
+            return (Span(s, e),) if s < e else ()
+        parts = ((s, min(e, self._cursor[0])), (max(s, self._cursor[1]), e))
+        return tuple(Span(a, b) for a, b in parts if a < b)
+
+    def cursor_at(self, t: float) -> float:
+        """Where the cursor is along the line at `t`: 0 at the first entry (and before it starts), 1 at the last (and after it ends)."""
+        if self._cursor is None:
+            return 1.0
+        return max(0.0, min(1.0, (t - self._cursor[0]) / (self._cursor[1] - self._cursor[0])))
 
     def clear_cache(self) -> None:
         self._cache.clear()
 
-    def _paint_layer(self, size: tuple[int, int], ctx: Ctx, drawn: float, a: float) -> Image.Image:
+    def _paint_layer(self, size: tuple[int, int], ctx: Ctx, drawn: float, a: float, cursor: float | None = None) -> Image.Image:
         w, h = size
         k = w / ctx.theme.reference_width
         layer = Image.new("RGBA", size, ctx.theme.background + (round(255 * self._panel * a),))
@@ -79,10 +92,16 @@ class Timeline(Overlay):
         for i, (head, sub) in enumerate(self._entries):
             y = y0 + (y1 - y0) * i / (n - 1)
             lit = ease((drawn * (n - 1) - i + 1) / 1.0) if i else 1.0
+            if cursor is not None:
+                lit *= 0.35 + 0.65 * ease((cursor * (n - 1) - i + 0.35) / 0.35)
             r = 22 * k
             draw.ellipse((x - r, y - r, x + r, y + r), fill=ctx.theme.accent + (round(255 * a * lit),))
             self._text(layer, ctx, head, (x + 60 * k, y - 28 * k), 48, True, a * lit, k)
             self._text(layer, ctx, sub, (x + 60 * k, y + 28 * k), 38, False, a * lit, k)
+        if cursor is not None:
+            cy, r = y0 + (y1 - y0) * cursor, 30 * k
+            draw.ellipse((x - r * 1.9, cy - r * 1.9, x + r * 1.9, cy + r * 1.9), fill=ctx.theme.text + (round(70 * a),))
+            draw.ellipse((x - r, cy - r, x + r, cy + r), fill=ctx.theme.text + (round(255 * a),), outline=ctx.theme.accent + (round(255 * a),), width=max(2, round(5 * k)))
         if self._figure:
             c = ease((drawn - 0.85) / 0.15)
             self._text(layer, ctx, self._figure[0], (x + 90 * k, (y0 + y1) / 2 - 30 * k), 92, True, a * c, k, accent=True)
@@ -94,6 +113,9 @@ class Timeline(Overlay):
         if a <= 0:
             return
         drawn = ease((t - self._span[0]) / self._grow)
+        if self._cursor is not None:
+            canvas.composite(self._paint_layer(canvas.size, ctx, drawn, a, self.cursor_at(t)))
+            return
         if a >= 1.0 and drawn >= 1.0:
             patch = cached_layer(self._cache, canvas.size, (ctx.theme, ctx.fonts, ctx.text),
                                  lambda: self._paint_layer(canvas.size, ctx, 1.0, 1.0), limit=2)

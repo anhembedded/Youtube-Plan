@@ -18,6 +18,14 @@ class SourceLineRule(LintRule):
     'LINT-SOURCE-LINE'
     """
 
+    @staticmethod
+    def _covered(item, every) -> bool:
+        """True when a source line of the scene covers the image's span with the image's source, or, for a picture pair whose source reads "A | B", with each of its parts (one line per picture)."""
+        def line(text: str) -> bool:
+            return any(o.layer.kind == LayerKind.SOURCE_LINE and o.scene == item.scene and o.layer.text == text and o.start <= item.start and o.end >= item.end for o in every)
+        source = item.layer.source
+        return line(source) or (" | " in source and all(line(part) for part in source.split(" | ")))
+
     @property
     def code(self) -> str:
         return "LINT-SOURCE-LINE"
@@ -29,7 +37,6 @@ class SourceLineRule(LintRule):
                 continue
             if not item.layer.source.strip():
                 found.append(Finding(self.code, "image layer has an empty source", item.scene, item.start))
-            elif not any(o.layer.kind == LayerKind.SOURCE_LINE and o.scene == item.scene and o.layer.text == item.layer.source and o.start <= item.start and o.end >= item.end
-                         for o in every):
+            elif not self._covered(item, every):
                 found.append(Finding(self.code, f"image source {item.layer.source!r} has no source line covering its span", item.scene, item.start))
         return found

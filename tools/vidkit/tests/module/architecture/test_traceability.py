@@ -56,6 +56,7 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "the source line sat at the top of the frame with no option, so it covered the first text row of a document page (gulf-of-tonkin-1964 long/en preview frames S48 to S51 and S64, 2026-11-21)": ("test_regression_source_line_can_be_placed_below_the_first_text_row_of_a_page", None),
     "Vietnamese finding stopped video-make when its output was redirected on Windows (video 06, 2026-11-13)": ("test_regression_vietnamese_findings_print_when_output_is_redirected_on_windows", None),
     "video-make stopped with an AttributeError because the namespace it gave to the subtitle step lacked the new --clips option (video 06, 2026-11-16)": ("test_regression_the_arguments_video_make_gives_to_the_subtitles_hold_every_option_of_the_command", None),
     "split compare labels ran into one blot while both halves pushed in toward the divider (video 06 VP-006 SC-7, owner's review, 2026-11-16)": ("test_regression_split_compare_labels_stay_on_their_side_of_the_divider_while_the_halves_push_in", None),

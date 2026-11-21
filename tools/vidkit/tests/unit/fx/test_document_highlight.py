@@ -68,6 +68,7 @@ class TestDocumentHighlight(unittest.TestCase):
         self.assertLess(c.image.getpixel((10, 10))[0], 80)
         self.assertEqual(c.image.getpixel((80, 60)), (100, 100, 100, 255))
         scope = SceneScope(name="SC-1", source="NSA", seconds=2.0, size=(1920, 1080), pictures={}, cameras={}, sampler=None, blender=None, camera_factory=None, moment=None)
-        for bad in ({"fx": "FX-24", "marks": [{"box": [0, 0, 10, 10]}]}, {"fx": "FX-24", "camera": "CAM"}):
+        # a camera is optional since VK-81 (marks then sit in frame space); an unknown camera and a missing `marks` are still errors
+        for bad in ({"fx": "FX-24", "camera": "NOPE", "marks": [{"box": [0, 0, 10, 10]}]}, {"fx": "FX-24", "camera": "CAM"}):
             with self.assertRaises(VidkitError):
                 DocumentHighlightFactory().make(bad, scope)

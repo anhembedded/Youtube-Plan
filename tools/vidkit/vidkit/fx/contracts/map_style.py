@@ -54,3 +54,15 @@ class MapStyle(ABC):
     def tidy_ticks(self) -> bool:
         """Whether latitude numbers are right-aligned against their ticks so the plate edge never cuts them (default no)."""
         return False
+
+    def tilt_degrees(self) -> float:
+        """How far the plate leans back, in degrees (the glass look uses about 5); 0 (the default) keeps it flat."""
+        return 0.0
+
+    def bloom(self) -> Colour | None:
+        """The colour of the light spilled by bright lines; `None` (the default) adds no bloom."""
+        return None
+
+    def bevel(self) -> Colour | None:
+        """The colour of a machined edge round the plate; `None` (the default) draws none."""
+        return None

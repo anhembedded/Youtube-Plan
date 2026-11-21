@@ -13,10 +13,15 @@ from vidkit.scene import Layer, LayerKind
 
 from ..contracts.map_style import MapStyle
 from .drawing import draw_spaced, fade, measure_spaced, wrap_text
+from .map_axes import draw_graticules, draw_scale_bar, km_per_pixel_x
+from .map_glass import finish_glass
+from .map_heading import draw_heading
 from .ink_cache import cached_layer
-from .map_marks import TIER_NAMES, draw_place, format_latitude, format_longitude, draw_route_label, label_font, paint_sea, tidy_lat_label, tier_spec
+from .map_marks import TIER_NAMES, draw_place, draw_route_label, label_font, paint_sea, tier_spec
 from .map_relief import draw_animated_curved_route, draw_theater_frame, paint_clean_dark_chart
 from .map_styles import PaperMapStyle
+from .map_tracks import draw_track, draw_zone, norm_tracks, norm_zones
+from .map_view import descend_window, fill_window
 
 __all__ = ["MapPlate"]
 
@@ -62,10 +67,13 @@ class MapPlate(Layer):
                  fig: str = "FIG. 1", title: str = "", subtitle: str = "", footer: str = "", source: str = "Natural Earth",
                  map_box: tuple[float, float, float, float] | None = None, edge: float = 0.4, graticule: bool = True, scale_bar: bool = True,
                  route_label: str = "", push: float = 0.0, zoom_from: tuple[float, float, float, float] | None = None,
-                 route_span: tuple[float, float] | None = None, relief: bool = True, style: MapStyle | None = None) -> None:
+                 route_span: tuple[float, float] | None = None, relief: bool = True, style: MapStyle | None = None,
+                 tracks: Sequence[dict] = (), zones: Sequence[dict] = (), fill: bool = False, descend_from: tuple[float, float, float, float] | None = None,
+                 label_scale: float = 1.0, subtitle_top: float | None = None, tilt: bool = True) -> None:
         _validate_window_and_policy(window, border_policy)
-        if zoom_from is not None:
-            _validate_window_and_policy(zoom_from, border_policy)
+        for other in (zoom_from, descend_from):
+            if other is not None:
+                _validate_window_and_policy(other, border_policy)
         self._span, self._window, self._map_source = Span.from_value(span), window, map_source
         self._places = tuple(_norm_place(p) for p in places)
         self._route = tuple((float(p[0]), float(p[1])) if isinstance(p, (tuple, list)) else (float(p["lon"]), float(p["lat"])) for p in route)
@@ -75,6 +83,8 @@ class MapPlate(Layer):
         self._map_box, self._edge, self._graticule, self._scale_bar = map_box, edge, graticule, scale_bar
         self._push, self._style = max(0.0, float(push)), (style if style is not None else PaperMapStyle())
         self._zoom_from, self._route_span, self._relief, self._route_prog = zoom_from, route_span, bool(relief), 1.0
+        self._tracks, self._zones, self._fill, self._descend_from, self._final = norm_tracks(tracks), norm_zones(zones), bool(fill), descend_from, window
+        self._label_scale, self._subtitle_top, self._tilt = max(0.5, float(label_scale)), subtitle_top, bool(tilt) and not fill      # a tilted plate would leave the top corners empty, so a filled one stays flat
         self._cache: OrderedDict = OrderedDict()
 
     @property
@@ -83,7 +93,7 @@ class MapPlate(Layer):
 
     @property
     def moving(self) -> bool:
-        return self._push > 0 or self._zoom_from is not None or self._route_span is not None
+        return self._push > 0 or self._zoom_from is not None or self._route_span is not None or self._descend_from is not None
 
     @property
     def source(self) -> str:
@@ -93,6 +103,8 @@ class MapPlate(Layer):
     def text(self) -> str:
         parts = [self._fig, self._title, self._subtitle, self._route_label]
         parts.extend(p["name"] for p in self._places)
+        parts.extend(t["label"] for t in self._tracks)
+        parts.extend(z["label"] for z in self._zones)
         return " ".join(p for p in parts if p)
 
     def amount(self, t: float) -> float:
@@ -105,6 +117,14 @@ class MapPlate(Layer):
         return Rect(round(w * 0.05), round(h * 0.12), round(w * 0.95), round(h * 0.92))
 
     def _box_coords(self, w: int, h: int) -> tuple[float, float, float, float]:
+        x0, y0, x1, y1 = self._box_raw(w, h)
+        if self._subtitle_top is not None and not self._fill:
+            y1 = max(y0 + 1, min(y1, self._subtitle_top * h - 0.04 * h))      # the axis labels under the box need about 4% of the frame height
+        return (x0, y0, x1, y1)
+
+    def _box_raw(self, w: int, h: int) -> tuple[float, float, float, float]:
+        if self._fill:
+            return (0.0, 0.0, float(w), float(h))
         if self._map_box is not None:
             bx0, by0, bx1, by1 = self._map_box
             return (bx0 * w if bx0 < 1.0 else bx0, by0 * h if by0 < 1.0 else by0,
@@ -122,16 +142,51 @@ class MapPlate(Layer):
         True
         """
         bx0, by0, bx1, by1 = self._box_coords(*size)
-        lon0, lon1, lat0, lat1 = self._window
+        lon0, lon1, lat0, lat1 = self._eff_window(size)
         ratio = (lon1 - lon0) * math.cos(math.radians((lat0 + lat1) / 2)) / (lat1 - lat0)
         bw, bh = bx1 - bx0, by1 - by0
         nw, nh = (bh * ratio, bh) if bw / bh > ratio else (bw, bw / ratio)
         cx, cy = (bx0 + bx1) / 2, (by0 + by1) / 2
         return (cx - nw / 2, cy - nh / 2, cx + nw / 2, cy + nh / 2)
 
+    def _eff_window(self, size: tuple[int, int]) -> tuple[float, float, float, float]:
+        return fill_window(self._window, size) if self._fill else self._window
+
+    def window_at(self, t: float) -> tuple[float, float, float, float]:
+        """The window shown at `t`: the descent from `descend_from` (wide) to `window` (tight) over the span, then the slow `push` closing in on the centre.
+
+        >>> MapPlate((0.0, 4.0), (100.0, 110.0, 10.0, 20.0), descend_from=(90.0, 120.0, 0.0, 30.0)).window_at(0.0)
+        (90.0, 120.0, 0.0, 30.0)
+        """
+        u = min(1.0, max(0.0, (t - self._span[0]) / max(self._span[1] - self._span[0], 1e-6)))
+        base = descend_window(self._descend_from, self._window, u) if self._descend_from is not None else self._window
+        if self._push <= 0:
+            return base
+        f = 1.0 / (1.0 + self._push * u)
+        lon0, lon1, lat0, lat1 = base
+        cx, cy, hw, hh = (lon0 + lon1) / 2, (lat0 + lat1) / 2, (lon1 - lon0) / 2 * f, (lat1 - lat0) / 2 * f
+        return (cx - hw, cx + hw, cy - hh, cy + hh)
+
+    def _names_amount(self) -> float:
+        """How much of the place names shows: during a descent they appear as the window closes to under three times its final width, and are full under one and a half."""
+        return 1.0 if self._descend_from is None else min(1.0, max(0.0, (3.0 - (self._window[1] - self._window[0]) / (self._final[1] - self._final[0])) / 1.5))
+
+    def point_xy(self, size: tuple[int, int], lon: float, lat: float) -> tuple[float, float]:
+        """Where a longitude and latitude fall in a frame of `size` (the window of this plate as built, not an animated one).
+
+        >>> MapPlate((0.0, 4.0), (100.0, 110.0, 10.0, 20.0)).point_xy((100, 100), 100.0, 20.0)[1] < 50
+        True
+        """
+        return self._to_xy(size)(lon, lat)
+
+    def slab(self, size: tuple[int, int]) -> tuple[float, float, float, float]:
+        """The rectangle of the plate itself (the whole frame for a filled map), where the bevel of the glass look is drawn."""
+        w, h = size
+        return (0.0, 0.0, float(w), float(h)) if self._fill else (round(w * 0.05), round(h * 0.12), round(w * 0.95), round(h * 0.92))
+
     def _to_xy(self, size: tuple[int, int]):
         x0, y0, x1, y1 = self.fitted_box(size)
-        lon0, lon1, lat0, lat1 = self._window
+        lon0, lon1, lat0, lat1 = self._eff_window(size)
         kx, ky = (x1 - x0) / (lon1 - lon0), (y1 - y0) / (lat1 - lat0)
         return lambda lon, lat: (x0 + (lon - lon0) * kx, y0 + (lat1 - lat) * ky)
 
@@ -143,7 +198,7 @@ class MapPlate(Layer):
         """
         if not self._places:
             return []
-        k = size[0] / ctx.theme.reference_width
+        k = size[0] / ctx.theme.reference_width * self._label_scale
         to_xy, gap, rects = self._to_xy(size), max(8, round(12 * k)), []
         for p in self._places:
             font = label_font(ctx, p["tier"], k)
@@ -214,63 +269,17 @@ class MapPlate(Layer):
                         p1, p2 = pts[i], pts[i + 1]
                         d.line((p1[0], p1[1], p2[0], p2[1]), fill=b_col, width=1 if dark else rw)
 
-    def _draw_graticules(self, d: ImageDraw.ImageDraw, ctx: Ctx, box: tuple[float, float, float, float], a: float, k: float) -> None:
-        x0, y0, x1, y1 = box
-        lon0, lon1, lat0, lat1 = self._window
-        kx, ky = (x1 - x0) / (lon1 - lon0), (y1 - y0) / (lat1 - lat0)
-        sans_f = ctx.fonts.load_role("sans", max(12, round(16 * k)))
-        rule_c = self._style.coastline(ctx.theme) + (round(255 * a),)
-        ink_c = self._style.ink(ctx.theme) + (round(255 * a),)
-        lon_step = 4 if (lon1 - lon0) > 15 else 2
-        for lon in range(math.ceil(lon0), math.floor(lon1) + 1):
-            if lon % lon_step == 0:
-                gx = x0 + (lon - lon0) * kx
-                d.line((gx, y1, gx, y1 + max(4, round(6 * k))), fill=rule_c, width=1)
-                draw_spaced(d, (gx - max(12, round(16 * k)), y1 + max(6, round(8 * k))), format_longitude(lon), sans_f, rule_c, 0.0)
-        lat_step = 3 if (lat1 - lat0) > 10 else 1
-        for lat in range(math.ceil(lat0), math.floor(lat1) + 1):
-            if lat % lat_step == 0:
-                gy = y0 + (lat1 - lat) * ky
-                d.line((x0 - max(4, round(6 * k)), gy, x0, gy), fill=rule_c, width=1)
-                if self._style.tidy_ticks():
-                    tidy_lat_label(d, ctx, x0, gy, format_latitude(lat), rule_c, k)
-                else:
-                    draw_spaced(d, (x0 - max(36, round(46 * k)), gy - max(6, round(8 * k))), format_latitude(lat), sans_f, rule_c, 0.0)
-
-    def _draw_scale_bar(self, d: ImageDraw.ImageDraw, ctx: Ctx, box: tuple[float, float, float, float], a: float, k: float) -> None:
-        if not self._scale_bar:
-            return
-        x0, y0, x1, y1 = box
-        lon0, lon1, lat0, lat1 = self._window
-        kx = (x1 - x0) / (lon1 - lon0)
-        mid_lat = (lat0 + lat1) / 2
-        km_px = kx / (111.32 * math.cos(math.radians(mid_lat)))
-        seg_km = 100 if (lon1 - lon0) > 15 else 50
-        dark = self._style.tidy_ticks()
-        if dark and (lon1 - lon0) > 15:
-            sx = x0 + (x1 - x0 - 4 * seg_km * km_px) * 0.56
-        else:
-            sx = x0 + max(20, round(30 * k))
-        sy = y1 - max(30, round(42 * k))
-        bar_c = (self._style.coastline(ctx.theme) if dark else self._style.ink(ctx.theme)) + (round(225 * a),)
-        for i in range(4):
-            x_a, x_b = sx + i * seg_km * km_px, sx + (i + 1) * seg_km * km_px
-            fill = bar_c if i % 2 == 0 else self._style.sea_fill(ctx.theme) + (round(240 * a),)
-            d.rectangle((x_a, sy, x_b, sy + max(6, round(8 * k))), fill=fill, outline=bar_c, width=1)
-        sans_f = ctx.fonts.load_role("sans", max(11, round(14 * k)))
-        ink_c = bar_c if dark else self._style.ink(ctx.theme) + (round(255 * a),)
-        draw_spaced(d, (sx - 4, sy + max(8, round(12 * k))), f"0", sans_f, ink_c, 0.0)
-        draw_spaced(d, (sx + 2 * seg_km * km_px - 8, sy + max(8, round(12 * k))), f"{2 * seg_km}", sans_f, ink_c, 0.0)
-        draw_spaced(d, (sx + 4 * seg_km * km_px - 14, sy + max(8, round(12 * k))), f"{4 * seg_km} km", sans_f, ink_c, 0.0)
-
     def _draw_route_and_places(self, d: ImageDraw.ImageDraw, ctx: Ctx, size: tuple[int, int], a: float, k: float) -> None:
         to_xy = self._to_xy(size)
         rw = max(1, round(ctx.theme.rule_weight * k))
         route_c = self._style.route(ctx.theme) + (round(255 * a),)
+        kl = k * self._label_scale
+        for track in self._tracks:
+            draw_track(d, ctx, self._style, track, to_xy, a, kl, rw, self._route_prog)
         if len(self._route) > 1:
             if self._style.tidy_ticks() and len(self._route) == 2:
                 draw_animated_curved_route(d, ctx, self._style, self._route_label, to_xy(*self._route[0]), to_xy(*self._route[1]),
-                                           a, k, rw, progress=self._route_prog)
+                                           a, kl, rw, progress=self._route_prog)
             else:
                 for i in range(len(self._route) - 1):
                     p1, p2 = to_xy(*self._route[i]), to_xy(*self._route[i + 1])
@@ -280,25 +289,25 @@ class MapPlate(Layer):
                         u1, u2 = step / n, (step + 1) / n
                         d.line((p1[0] + (p2[0] - p1[0]) * u1, p1[1] + (p2[1] - p1[1]) * u1,
                                 p1[0] + (p2[0] - p1[0]) * u2, p1[1] + (p2[1] - p1[1]) * u2), fill=route_c, width=max(2, rw + 1))
-                draw_route_label(d, ctx, self._style, self._route_label, to_xy(*self._route[0]), to_xy(*self._route[-1]), a, k)
+                draw_route_label(d, ctx, self._style, self._route_label, to_xy(*self._route[0]), to_xy(*self._route[-1]), a, kl)
         lon0, lon1, lat0, lat1 = self._window
+        ap = a * self._names_amount()
         for p, rect in zip(self._places, self.label_rects(size, ctx)):
             if self._zoom_from is not None and not (lon0 <= p["lon"] <= lon1 and lat0 <= p["lat"] <= lat1):
                 continue
-            draw_place(d, ctx, self._style, p, rect, to_xy(p["lon"], p["lat"]), a, k)
+            if ap > 0:
+                draw_place(d, ctx, self._style, p, rect, to_xy(p["lon"], p["lat"]), ap, kl)
 
     def _pushed(self, t: float) -> "MapPlate":
-        """A copy whose window has closed in on its centre by `push` at `t`.
+        """A copy whose window is the one of `window_at(t)` and whose routes are drawn as far as `route_span` has run at `t`.
 
         >>> MapPlate((0.0, 4.0), (100.0, 110.0, 10.0, 20.0), push=1.0)._pushed(4.0)._window
         (102.5, 107.5, 12.5, 17.5)
         """
-        u = min(1.0, max(0.0, (t - self._span[0]) / max(self._span[1] - self._span[0], 1e-6)))
-        f = 1.0 / (1.0 + self._push * u)
-        lon0, lon1, lat0, lat1 = self._window
-        cx, cy, hw, hh = (lon0 + lon1) / 2, (lat0 + lat1) / 2, (lon1 - lon0) / 2 * f, (lat1 - lat0) / 2 * f
         clone = copy.copy(self)
-        clone._window = (cx - hw, cx + hw, cy - hh, cy + hh)
+        clone._window = self.window_at(t)
+        if self._route_span is not None:
+            clone._route_prog = min(1.0, max(0.0, (t - self._route_span[0]) / max(self._route_span[1] - self._route_span[0], 1e-6)))
         clone._cache = OrderedDict()
         return clone
 
@@ -317,11 +326,12 @@ class MapPlate(Layer):
         k = w / ctx.theme.reference_width
         layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        plate_box = (round(w * 0.05), round(h * 0.12), round(w * 0.95), round(h * 0.92))
+        plate_box = self.slab((w, h))
         rw = max(1, round(ctx.theme.rule_weight * k))
-        d.rounded_rectangle(plate_box, radius=round(ctx.theme.corner_radius * k),
-                            fill=self._style.plate_fill(ctx.theme) + (round(255 * a * ctx.theme.panel_opacity),),
-                            outline=self._style.coastline(ctx.theme) + (round(220 * a),), width=rw)
+        if not self._fill:
+            d.rounded_rectangle(plate_box, radius=0 if self._style.bevel() is not None else round(ctx.theme.corner_radius * k),
+                                fill=self._style.plate_fill(ctx.theme) + (round(255 * a * ctx.theme.panel_opacity),),
+                                outline=self._style.coastline(ctx.theme) + (round(220 * a),), width=rw)
         box = self.fitted_box((w, h))
         to_xy = self._to_xy((w, h))
         ink = self._style.ink(ctx.theme) + (round(255 * a),)
@@ -340,12 +350,17 @@ class MapPlate(Layer):
         if self._style.tidy_ticks():
             d.rectangle(box, outline=self._style.coastline(ctx.theme) + (round(195 * a),), width=rw)
             d.rectangle((box[0] + 5, box[1] + 5, box[2] - 5, box[3] - 5), outline=self._style.coastline(ctx.theme) + (round(60 * a),), width=1)
+        kl, ka = k * self._label_scale, k * min(self._label_scale, 1.25)      # the axes grow less than the names: they are many and sit side by side
         if self._graticule:
-            self._draw_graticules(d, ctx, box, a, k)
-        self._draw_scale_bar(d, ctx, box, a, k)
-        self._draw_route_and_places(d, ctx, (w, h), a, k)
-        self._draw_labels(d, ctx, w, h, self._box_coords(w, h)[2], a, k)
-        return layer
+            draw_graticules(d, ctx, self._style, self._window, box, a, ka, inside=self._fill)
+        if self._scale_bar:
+            floor = None if self._subtitle_top is None else (self._subtitle_top - 0.065) * h
+            draw_scale_bar(d, ctx, self._style, self._window, box, a, ka, floor, adaptive=self._fill, inside=self._fill)
+        for zone in self._zones:
+            draw_zone(layer, ctx, self._style, zone, to_xy(zone["lon"], zone["lat"]), km_per_pixel_x(self._window, box), a, kl)
+        self._draw_route_and_places(ImageDraw.Draw(layer), ctx, (w, h), a, k)
+        self._draw_labels(ImageDraw.Draw(layer), ctx, w, h, self._box_coords(w, h)[2], a, k)
+        return finish_glass(layer, self._style, plate_box, k, self._tilt)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
@@ -357,36 +372,27 @@ class MapPlate(Layer):
                                self._map_source, self._places, self._route, self._route_span, self._border_policy, titles, self._route_label)
             return
         if self.moving:
-            canvas.composite(self._pushed(t)._paint_layer(canvas.size, ctx, a))
+            canvas.composite(self._pushed(t)._filled(canvas.size)._paint_layer(canvas.size, ctx, a))
             return
         if a >= 1.0:
             patch = cached_layer(self._cache, canvas.size, (ctx.theme, ctx.fonts, ctx.text, self._map_source, type(self._style)),
-                                 lambda: self._paint_layer(canvas.size, ctx, 1.0), limit=2)
+                                 lambda: self._filled(canvas.size)._paint_layer(canvas.size, ctx, 1.0), limit=2)
             canvas.composite(patch)
             return
-        canvas.composite(self._paint_layer(canvas.size, ctx, a))
+        canvas.composite(self._filled(canvas.size)._paint_layer(canvas.size, ctx, a))
+
+    def _filled(self, size: tuple[int, int]) -> "MapPlate":
+        """This plate, or for a filled map a copy whose window is already widened to the frame, so every drawing helper works on the window that is shown."""
+        if not self._fill:
+            return self
+        clone = copy.copy(self)
+        clone._window, clone._final = self._eff_window(size), fill_window(self._final, size)
+        return clone
 
     def _draw_labels(self, d: ImageDraw.ImageDraw, ctx: Ctx, w: int, h: int, x1: float, a: float, k: float) -> None:
         pad = max(20, round(30 * k))
-        head_x = round(x1 + pad) if w > h else round(w * 0.08)
-        head_y = round(h * 0.18) if w > h else round(h * 0.15)
-        room = max(round(w * 0.95) - pad - head_x, 1)
-        if self._fig:
-            fig_f = ctx.fonts.load_role("sans_bold", max(16, round(20 * k)))
-            draw_spaced(d, (head_x, head_y), self._fig.upper(), fig_f, self._style.eyebrow(ctx.theme) + (round(255 * a),), ctx.theme.caps_tracking)
-            head_y += max(20, round(26 * k))
-        if self._title:
-            min_f = 40 if h > w else 28
-            title_f = ctx.fonts.load_role("serif_semibold", max(min_f, round(36 * k)))
-            for line in wrap_text(self._title, title_f, room):
-                d.text((head_x, head_y), line, font=title_f, fill=self._style.ink(ctx.theme) + (round(255 * a),), anchor="lt")
-                head_y += round(title_f.size * 1.35)
-        if self._subtitle:
-            sub_f = ctx.fonts.load_role("serif", max(16, round(20 * k)))
-            for line in wrap_text(self._subtitle, sub_f, room):
-                d.text((head_x, head_y), line, font=sub_f, fill=self._style.coastline(ctx.theme) + (round(255 * a),), anchor="lt")
-                head_y += round(sub_f.size * 1.35)
-        if self._footer:
-            foot_f = ctx.fonts.load_role("sans_bold", max(12, round(16 * k)))
-            draw_spaced(d, (round(w * 0.94) - measure_spaced(self._footer.upper(), foot_f, 0.15), round(h * 0.89)),
-                        self._footer.upper(), foot_f, self._style.coastline(ctx.theme) + (round(255 * a),), 0.15)
+        side = w > h and not self._fill
+        head_x = round(x1 + pad) if side else round(w * 0.08)
+        head_y = round(h * 0.18) if side else round(h * (0.07 if self._fill else 0.15))
+        draw_heading(d, ctx, self._style, (self._fig, self._title, self._subtitle, self._footer), (w, h), (head_x, head_y), max(round(w * 0.95) - pad - head_x, 1),
+                     round(h * (0.05 if self._fill else 0.89)), a, k)

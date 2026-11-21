@@ -32,8 +32,14 @@ class CardFactory(LayerFactory):
             kwargs["size"] = spec.size
         if self._painter is not None:
             kwargs["painter"] = self._painter
+        if spec.extra.get("column") is not None:
+            kwargs["column"] = spec.extra["column"]
         if spec.opacity is not None:
             kwargs["opacity"] = self._opacity(spec.opacity, scope)
+        if "panel" in spec.extra:
+            if not isinstance(spec.extra["panel"], bool):
+                raise VidkitError(f"the card `panel` must be true or false, got {spec.extra['panel']!r}", scene=scope.name, fix="write panel: false for text with no panel")
+            kwargs["panel"] = spec.extra["panel"]
         if spec.emphasis:
             kwargs["emphasis"] = [self._emphasis(x, scope) for x in spec.emphasis]
         try:

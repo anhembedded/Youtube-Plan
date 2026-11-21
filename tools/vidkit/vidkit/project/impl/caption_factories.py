@@ -6,7 +6,7 @@ from vidkit.fx import CardStyle, Dateline, EndCard, MiniMap, ObjectCaption, Sour
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
-from ..models.scene_model import DatelineLayerSpec, EndCardLayerSpec, MiniMapLayerSpec, ObjectCaptionLayerSpec, SourceTagLayerSpec
+from ..models.caption_layer_specs import DatelineLayerSpec, EndCardLayerSpec, MiniMapLayerSpec, ObjectCaptionLayerSpec, SourceTagLayerSpec
 from ..models.video_build import SceneScope
 from .factory_helpers import lookup, span_of
 from .scene_file_reader import parse_layer_spec
@@ -53,6 +53,9 @@ class ObjectCaptionFactory(LayerFactory):
         if not spec.name:
             raise VidkitError("the FX-22 entry has no `name`", scene=scope.name, fix="add `name` to the entry")
         extra = {"top": spec.top} if spec.top is not None else {}
+        for key in ("at", "align", "size"):
+            if spec.extra.get(key) is not None:
+                extra[key] = tuple(spec.extra[key]) if key == "at" else spec.extra[key]
         return ObjectCaption(spec.name, span_of(spec, scope), spec.lines, **extra)
 
 

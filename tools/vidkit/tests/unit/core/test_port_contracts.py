@@ -4,6 +4,7 @@ from tests.contracts import check_samples, concrete_subclasses
 from PIL import Image
 
 from tests.contracts import check_samples, concrete_subclasses
+from vidkit.fx import ColumnCanvas
 from vidkit.core import (Canvas, CanvasFactory, Crop, CvCubicSampler, CvFrameBlender, CvLanczos4Sampler, Easing, FrameBlender, ImagePatch, ImageSampler,
                          Interpolator, LinearEasing, LinearInterpolator, PaddedLanczosSampler,
                          PillowCanvas, PillowCanvasFactory, PillowFrameBlender, Picture, SmoothStep, SpringEasing)
@@ -75,7 +76,7 @@ class TestEveryImageSampler(unittest.TestCase):
 
 
 class TestEveryCanvas(unittest.TestCase):
-    SAMPLES = {PillowCanvas: lambda: PillowCanvas((20, 20), (0, 0, 0))}
+    SAMPLES = {PillowCanvas: lambda: PillowCanvas((20, 20), (0, 0, 0)), ColumnCanvas: lambda: ColumnCanvas(PillowCanvas((40, 20), (0, 0, 0)), 10, 20)}
 
     def test_every_canvas_satisfies_the_contract(self):
         """VK-47, VK-05: Canvas supports patch compositing with opacity < 1, patch extending outside bounds, and opaque patch paste."""

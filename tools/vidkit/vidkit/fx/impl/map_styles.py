@@ -5,7 +5,7 @@ from vidkit.core import Colour, Theme
 
 from ..contracts.map_style import MapStyle
 
-__all__ = ["DarkMapStyle", "PaperMapStyle"]
+__all__ = ["DarkMapStyle", "GlassMapStyle", "PaperMapStyle"]
 
 
 class PaperMapStyle(MapStyle):
@@ -73,3 +73,42 @@ class DarkMapStyle(MapStyle):
 
     def tidy_ticks(self) -> bool:
         return True
+
+
+class GlassMapStyle(DarkMapStyle):
+    """Tactical glass: charcoal `#0F1216` glass, ivory `#E0D4BA` routes and text, a `#D6A84E` bronze bloom and bevelled edge, a 5 degree tilt (AMN-13 concept, EPIC-018H).
+    For a label-free base map only; a chart with printed battle labels is toned with `ChartTone`, never drawn again.
+
+    >>> GlassMapStyle().route(Theme())
+    (224, 212, 186)
+    """
+
+    def plate_fill(self, theme: Theme) -> Colour:
+        return (15, 18, 22)
+
+    def sea_fill(self, theme: Theme) -> Colour:
+        return (15, 18, 22)
+
+    def land_fill(self, theme: Theme) -> Colour:
+        return (27, 31, 37)
+
+    def coastline(self, theme: Theme) -> Colour:
+        return (214, 168, 78)
+
+    def ink(self, theme: Theme) -> Colour:
+        return (224, 212, 186)
+
+    def route(self, theme: Theme) -> Colour:
+        return (224, 212, 186)
+
+    def sea_glow(self, theme: Theme) -> Colour | None:
+        return None
+
+    def tilt_degrees(self) -> float:
+        return 5.0
+
+    def bloom(self) -> Colour | None:
+        return (214, 168, 78)
+
+    def bevel(self) -> Colour | None:
+        return (176, 134, 62)

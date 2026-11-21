@@ -9,7 +9,7 @@ from vidkit.core import (
     CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender,
     ImageSampler, LinearEasing, Picture, Registry, SmoothStep, VidkitError,
 )
-from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
+from vidkit.fx import ChartTone, SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
 
@@ -21,6 +21,7 @@ from ..models.scene_model import CameraSpec, SceneFileSpec, SceneSpec
 from ..models.video_build import SceneScope
 from ..models.video_project import VideoProject
 
+from .entry_source_lines import entry_source, entry_source_lines
 from .scene_file_guard import guarded
 
 __all__ = ["ProjectSceneBuilder", "fade_of"]
@@ -42,10 +43,27 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         self._sampler, self._blender, self._cameras, self._scheduler = sampler, blender, cameras, scheduler
         self._pack, self._maps, self._footage = pack or NichePack("default"), maps, footage
 
+    @staticmethod
+    def _toned(va: str, picture: Picture, tones: dict, file: str) -> Picture:
+        """The picture, dimmed or night-toned and cropped or covered when the scene file has `picture_tones[va]` (`mode`, `dim`, `crop`, `cover`); never changed otherwise."""
+        if va not in tones:
+            return picture
+        t = tones[va]
+        if not isinstance(t, dict):
+            raise VidkitError(f"picture_tones[{va!r}] is not an object", file=file, fix='write {"mode": "night"} or another tone object')
+        try:
+            return ChartTone(str(t.get("mode", "night")), float(t.get("dim", 0.5)), t.get("crop"), t.get("cover", ())).apply(picture)
+        except VidkitError as e:
+            raise VidkitError(f"picture_tones[{va!r}]: {e}", file=file, fix="check the picture_tones entry: mode night|dim|none, dim 0 to 1, crop and cover as fractions") from e
+
     def build_scene(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
                     resolver: MomentResolver, cues: list[Cue]) -> tuple[SequentialScene, float]:
         name = str(project.scenes or project.folder / "scenes.json")
         pictures = {va: self._images.load(project.images / n) for va, n in spec.pictures.items()}
+        for va in spec.picture_tones:
+            if va not in pictures:
+                raise VidkitError(f"picture_tones names {va!r}, which is not in `pictures`", file=name, fix="use a VA id of the `pictures` table")
+        pictures = {va: self._toned(va, pic, spec.picture_tones, name) for va, pic in pictures.items()}
         clips = {va: self._clip_path(project.images / rel, va, name) for va, rel in spec.clips.items()}
         size, fps = (project.width, project.height), project.fps
 
@@ -100,11 +118,10 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def _entry_layers(self, spec: SceneSpec, scope: SceneScope) -> list[Layer]:
         out: list[Layer] = []
         for e in spec.layers:
-            own = e.source
+            own = entry_source(e, scope)
             layer = self._layers.get(e.fx)().make(e, dataclasses.replace(scope, source=own) if own else scope)
             out.append(layer)
-            if own:
-                out.append(SourceLineLayer(own, layer.span, scope.source_size))
+            out.extend(entry_source_lines(e, layer, scope))
         return out
 
     def _check_maps(self, spec: SceneSpec, scene: str, lang: str | None = None) -> None:
@@ -158,7 +175,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
 
     def _frame_layers(self, spec: SceneSpec, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:
         whole = (0.0, scope.seconds + 1.0)
-        out: list[Layer] = [SourceLineLayer(scope.source, whole, scope.source_size)] if scope.source else []
+        out: list[Layer] = [SourceLineLayer(scope.source, whole, scope.source_size, spec.source_y, spec.source_column)] if scope.source else []
         if spec.title is not None:
             t = spec.title
             out.append(TextLayer(t.text, (scope.at(t.at), scope.at(t.until or (scope.seconds + 1.0))), base_size=t.size))

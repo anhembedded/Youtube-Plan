@@ -100,8 +100,8 @@ class Theme:
     def __post_init__(self) -> None:
         if self.card_style not in ("panel", "label"):
             raise VidkitError(f"card_style must be 'panel' or 'label', got '{self.card_style}'", fix="use 'panel' or 'label'")
-        if self.map_style not in ("paper", "dark"):
-            raise VidkitError(f"unknown map_style {self.map_style!r}", fix="use 'paper' or 'dark'")
+        if self.map_style not in ("paper", "dark", "glass"):
+            raise VidkitError(f"unknown map_style {self.map_style!r}", fix="use 'paper', 'dark' or 'glass'")
         if self.corner_radius < 0:
             raise VidkitError(f"corner_radius must be at least 0, got {self.corner_radius}", fix="use corner_radius >= 0")
         if not 0.0 <= self.panel_opacity <= 1.0:

@@ -15,7 +15,9 @@ from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightL
 from ..models.video_build import SceneScope
 from .card_factory import CardFactory
 from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, ObjectCaptionFactory, SourceTagFactory
-from .factory_helpers import box_of, lookup, need, span_of, two_of
+from .gap_factories import CellGridFactory, NightGradeFactory, SonarRingsFactory, options_of
+from .plate_options import map_style_named, plate_options
+from .factory_helpers import box_of, highlight_mark, lookup, need, span_of, two_of
 from .scene_file_reader import parse_layer_spec
 
 __all__ = ["ArtilleryFlashFactory", "BracketFactory", "CardFactory", "DatelineFactory", "DocumentHighlightFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "MiniMapFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
@@ -79,18 +81,23 @@ class BracketFactory(LayerFactory):
 
 
 class LoupeFactory(LayerFactory):
-    """FX-05: circular loupe zoom on a region."""
+    """FX-05: circular loupe zoom on a region of a picture, or of what the frame shows when the entry has no `picture` (VK-81)."""
 
     def make(self, spec: LoupeLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)
+        extra = options_of(spec, scope, numbers=("size", "zoom_in", "edge", "room"), pairs=("anchor",))
+        if not spec.picture and not spec.camera:
+            if "to_box" in spec.extra:
+                extra["to_box"] = box_of(spec.extra, scope, "to_box")
+            return Loupe(None, None, None, box_of(spec, scope), span_of(spec, scope), **extra)
         if not spec.picture:
             raise VidkitError("the FX-05 entry has no `picture`", scene=scope.name, fix="add `picture` to the entry")
         if not spec.camera:
             raise VidkitError("the FX-05 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
         picture = lookup(scope.pictures, spec.picture, "picture", scope)
         camera = lookup(scope.cameras, spec.camera, "camera", scope)
-        return Loupe(picture, camera, scope.sampler, box_of(spec, scope), span_of(spec, scope))
+        return Loupe(picture, camera, scope.sampler, box_of(spec, scope), span_of(spec, scope), **extra)
 
 
 class SplitFactory(LayerFactory):
@@ -115,6 +122,8 @@ class SplitFactory(LayerFactory):
         if spec.reveal_under:
             extra["reveal_under"] = spec.reveal_under
         extra["slide"] = spec.slide
+        extra["layout"] = spec.layout
+        extra["marks"] = [(self._mark_half(m, scope), highlight_mark(m, scope)) for m in spec.marks]
         extra["push"] = spec.push
         extra["margin"] = spec.margin
         if spec.label_gap is not None:
@@ -122,6 +131,15 @@ class SplitFactory(LayerFactory):
         if spec.fade_out is not None:
             extra["fade_out"] = spec.fade_out
         return SplitCompare(pic_a, pic_b, fa, fb, scope.sampler, scope.source, span_of(spec, scope), **extra)
+
+
+    @staticmethod
+    def _mark_half(entry, scope: SceneScope) -> int:
+        """Which picture a mark is on: `on` 0 (the first) or 1 (the second)."""
+        on = entry.get("on") if isinstance(entry, dict) else getattr(entry, "on", None)
+        if on not in (0, 1):
+            raise VidkitError(f"an FX-06 mark has `on` {on!r}", scene=scope.name, fix='add `"on": 0` for the first picture or `"on": 1` for the second to the mark')
+        return on
 
 
 class JourneyFactory(LayerFactory):
@@ -150,7 +168,8 @@ class JourneyFactory(LayerFactory):
         return MapPlate(span_of(spec, scope), spec.window, map_source=self._map_source, places=spec.places, route=route,
                         rivers=spec.rivers, border_policy=spec.border_policy, fig=spec.fig, title=spec.title,
                         subtitle=spec.subtitle, footer=spec.footer, source=spec.source_name, map_box=spec.map_box, route_label=spec.route_label,
-                        push=spec.push, zoom_from=spec.zoom_from, route_span=spec.route_span, relief=spec.relief, style=self._style)
+                        push=spec.push, zoom_from=spec.zoom_from, route_span=spec.route_span, relief=spec.relief,
+                        **plate_options(spec, scope, self._style))
 
 
 class GridFactory(LayerFactory):
@@ -287,7 +306,8 @@ class TimelineFactory(LayerFactory):
         if not spec.entries:
             raise VidkitError("the FX-15 entry has no `entries`", scene=scope.name, fix="add `entries` to the entry")
         entries = [(str(h), str(t)) for h, t in spec.entries]
-        return Timeline(entries, span_of(spec, scope), spec.figure)
+        extra = {"cursor": tuple(scope.at(v) for v in spec.extra["cursor"])} if "cursor" in spec.extra else {}
+        return Timeline(entries, span_of(spec, scope), spec.figure, **extra)
 
     @staticmethod
     def _make_ruler(spec: TimelineLayerSpec, scope: SceneScope) -> Layer:
@@ -306,19 +326,10 @@ class DocumentHighlightFactory(LayerFactory):
     def make(self, spec: DocumentHighlightLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)
-        if not spec.camera:
-            raise VidkitError("the FX-24 entry has no `camera`", scene=scope.name, fix="add `camera` to the entry")
         if not spec.marks:
             raise VidkitError("the FX-24 entry has no `marks`", scene=scope.name, fix="add `marks` to the entry")
-        return DocumentHighlight(lookup(scope.cameras, spec.camera, "camera", scope), [self._mark(m, scope) for m in spec.marks],
+        return DocumentHighlight(lookup(scope.cameras, spec.camera, "camera", scope) if spec.camera else None, [highlight_mark(m, scope) for m in spec.marks],
                                  span_of(spec, scope), dim=spec.dim, edge=spec.edge)
-
-    @staticmethod
-    def _mark(entry: Any, scope: SceneScope) -> HighlightMark:
-        g = (lambda k, d=None: entry.get(k, d)) if isinstance(entry, dict) else (lambda k, d=None: getattr(entry, k, d))
-        until_raw, col_raw = g("until"), g("colour")
-        return HighlightMark(box_of(entry, scope), scope.at(g("start", 0.0)), scope.at(until_raw) if until_raw is not None else None,
-                             str(g("kind", "underline")), float(g("grow", 0.35)), tuple(int(v) for v in col_raw) if col_raw is not None else None)
 
 
 class ArtilleryFlashFactory(LayerFactory):
@@ -329,7 +340,19 @@ class ArtilleryFlashFactory(LayerFactory):
         if not spec.bursts:
             raise VidkitError("the FX-25 entry has no `bursts`", scene=scope.name, fix="add `bursts` to the entry")
         return ArtilleryFlash([scope.at(b) for b in spec.bursts], span_of(spec, scope), peak=spec.peak, decay=spec.decay,
-                              center=spec.center, colour=spec.colour, edge=spec.edge)
+                              center=spec.center, colour=spec.colour, edge=spec.edge, **self._horizon(spec, scope))
+
+    @staticmethod
+    def _horizon(spec: ArtilleryFlashLayerSpec, scope: SceneScope) -> dict:
+        """The keys of flashes on a horizon (`horizon`, `spots`, `salvo`, `size`, `label`), only those the entry has."""
+        out = options_of(spec, scope, numbers=("horizon", "size"))
+        if "spots" in spec.extra:
+            out["spots"] = [float(x) for x in spec.extra["spots"]]
+        if "salvo" in spec.extra:
+            out["salvo"] = int(spec.extra["salvo"])
+        if "label" in spec.extra:
+            out["label"] = str(spec.extra["label"])
+        return out
 
 
 CARDS = (("FX-07", InfoCard), ("FX-09", QuestionCard), ("FX-10", TwoLayerCard))
@@ -341,9 +364,10 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
     for fx_id, factory in (("FX-01", PushFactory), ("FX-02", PanFactory), ("FX-03", SpotlightFactory), ("FX-04", BracketFactory), ("FX-05", LoupeFactory),
                            ("FX-06", SplitFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
                            ("FX-18", TrackFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory), ("FX-23", MiniMapFactory),
-                           ("FX-24", DocumentHighlightFactory), ("FX-25", ArtilleryFlashFactory)):
+                           ("FX-24", DocumentHighlightFactory), ("FX-25", ArtilleryFlashFactory), ("FX-26", NightGradeFactory), ("FX-27", SonarRingsFactory),
+                           ("FX-28", CellGridFactory)):
         registry.register(fx_id, factory)
-    map_style = DarkMapStyle() if theme is not None and theme.map_style == "dark" else PaperMapStyle()
+    map_style = map_style_named(theme.map_style if theme is not None else "paper")
     registry.register("FX-08", lambda ms=map_style: JourneyFactory(map_source, style=ms))
     is_label = theme is not None and theme.card_style == "label"
     painter = LabelCardPainter() if is_label else PanelCardPainter()

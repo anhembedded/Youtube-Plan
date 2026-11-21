@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw
 
 from tests.fakes.doubles import FakeCamera, FakeFootageClip, make_ctx, make_picture
 from vidkit.core import (CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PillowCanvas, PillowFrameBlender, PlannedCameraFactory, SmoothStep)
-from vidkit.fx import (ArtilleryFlash, Dateline, DocumentHighlight, EndCard, HighlightMark, ObjectCaption, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, MiniMap, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SourceTag, SplitCompare, Spotlight,
+from vidkit.fx import (ArtilleryFlash, CellGrid, NightGrade, SonarRings, Dateline, DocumentHighlight, EndCard, HighlightMark, ObjectCaption, ImageLayer, InfoCard, Loupe, MapJourney, MicroPush, MiniMap, PanTiltReveal, QuestionCard, ScaleBracket, SoftOpen, SourceTag, SplitCompare, Spotlight,
                        SubtitleLayer, Timeline, TwoLayerCard, Wipe, DetailGrid, FootageLayer, GridCell, Track, TrackAnimation)
 from vidkit.scene import Crossfade
 
@@ -88,6 +88,9 @@ def cases() -> dict[str, tuple]:
         "FX-14": (frame_of(base(), SubtitleLayer([(0.0, 4.0, "This sword is more than two thousand years old.")], SPAN)), frame_of(base())),
         "FX-24": (frame_of(base(), DocumentHighlight(CAM, [HighlightMark(BOX, start=0.4, kind="underline", grow=0.4)], SPAN, dim=0.3)), frame_of(base())),
         "FX-25": (frame_of(base(), ArtilleryFlash([1.9], SPAN, peak=0.7, decay=0.4)), frame_of(base())),
+        "FX-26": (frame_of(base(), NightGrade(SPAN)), frame_of(base())),
+        "FX-27": (frame_of(base(), SonarRings(SPAN, center=(0.5, 0.5), rings=3, period=2.4, max_radius=0.45)), frame_of(base())),
+        "FX-28": (frame_of(base(), CellGrid(SPAN, total=59, lit=6, first=0.3, step=0.25)), frame_of(base())),
     }
 
 

@@ -6,11 +6,13 @@ import unittest
 from tests.contracts import check_samples
 from tests.fakes.doubles import make_ctx
 from vidkit.core import PillowCanvas, Rect
-from vidkit.fx import CardLine, CardPainter, LabelCardPainter, PanelCardPainter
+from vidkit.fx import BareCardPainter, CardLine, ColumnCardPainter, CardPainter, LabelCardPainter, PanelCardPainter
 
 SAMPLES = {
     PanelCardPainter: lambda: PanelCardPainter(),
     LabelCardPainter: lambda: LabelCardPainter(),
+    BareCardPainter: lambda: BareCardPainter(),
+    ColumnCardPainter: lambda: ColumnCardPainter(PanelCardPainter(), 0.0, 1.0),
 }
 
 LINES = [

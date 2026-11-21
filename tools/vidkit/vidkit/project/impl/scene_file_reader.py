@@ -12,12 +12,13 @@ from vidkit.core import Reporter, VidkitError
 from ..contracts.scene_reader import SceneReader
 from ..models.scene_model import (
     BaseLayerSpec, BracketLayerSpec, CameraKeySpec, CameraSpec, CardLayerSpec,
-    DatelineLayerSpec, Diagnostic, EndCardLayerSpec, FootageLayerSpec, GridLayerSpec, JoinSpec,
-    JourneyLayerSpec, LoudnessSpec, LoupeLayerSpec, MapDeclarationSpec, MiniMapLayerSpec,
-    ObjectCaptionLayerSpec, PanLayerSpec, PushLayerSpec, SceneFileSpec, SceneMusicSpec,
-    SceneSpec, SfxSpec, SoundLevelSpec, SourceTagLayerSpec, SplitLayerSpec, SpotlightLayerSpec,
+    Diagnostic, FootageLayerSpec, GridLayerSpec, JoinSpec,
+    JourneyLayerSpec, LoudnessSpec, LoupeLayerSpec, MapDeclarationSpec,
+    PanLayerSpec, PushLayerSpec, SceneFileSpec, SceneMusicSpec,
+    SceneSpec, SfxSpec, SoundLevelSpec, SplitLayerSpec, SpotlightLayerSpec,
     SubtitleOverrideSpec, TimelineLayerSpec, TitleSpec, TrackLayerSpec,
 )
+from ..models.caption_layer_specs import DatelineLayerSpec, EndCardLayerSpec, MiniMapLayerSpec, ObjectCaptionLayerSpec, SourceTagLayerSpec
 from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightLayerSpec
 from .scene_file_guard import localize
 
@@ -33,33 +34,37 @@ def parse_layer_spec(s: dict) -> BaseLayerSpec:
 
 TOP_KEYS = (
     "$schema_version", "version", "tail", "lang", "phrases", "pictures", "clips",
-    "scenes", "join", "loudness", "sound_levels", "voice_mean_db", "music_below_db", "source_size",
+    "scenes", "join", "loudness", "sound_levels", "voice_mean_db", "music_below_db", "source_size", "picture_tones",
 )
 
-COMMON_LAYER_FIELDS = ("fx", "source", "span")
+COMMON_LAYER_FIELDS = ("fx", "source", "span", "source_y", "source_column")
 
 FX_FIELDS = (
     ("FX-01", ("picture", "dz", "max_zoom", "backdrop")),
     ("FX-02", ("camera", "picture", "backdrop")),
     ("FX-03", ("camera", "box", "dim")),
     ("FX-04", ("camera", "box", "label", "horizontal")),
-    ("FX-05", ("picture", "camera", "box")),
-    ("FX-06", ("pictures", "boxes", "real_widths", "labels", "slide", "push", "margin")),
-    ("FX-07", ("lines", "card", "camera", "box", "backdrop", "opacity", "emphasis")),
-    ("FX-08", ("map", "routes", "stops", "camera")),
-    ("FX-09", ("question", "options", "answer", "lines", "opacity", "emphasis")),
-    ("FX-10", ("lines", "card", "camera", "box", "opacity", "emphasis")),
-    ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler")),
+    ("FX-05", ("picture", "camera", "box", "to_box", "size", "anchor", "zoom_in", "edge", "room")),
+    ("FX-06", ("pictures", "boxes", "real_widths", "labels", "slide", "push", "margin", "layout", "marks", "sources", "label_gap", "reveal_under", "fade_out")),
+    ("FX-07", ("lines", "card", "camera", "box", "backdrop", "opacity", "emphasis", "panel", "column")),
+    ("FX-08", ("map", "routes", "stops", "camera", "points", "draw_seconds", "style", "window", "places", "rivers", "border_policy", "fig", "title", "subtitle", "footer", "map_box",
+               "route_label", "push", "zoom_from", "route_span", "relief", "tracks", "zones", "fill", "descend_from", "label_scale", "subtitle_top", "look", "tilt")),
+    ("FX-09", ("question", "options", "answer", "lines", "opacity", "emphasis", "panel", "column")),
+    ("FX-10", ("lines", "card", "camera", "box", "opacity", "emphasis", "panel", "column")),
+    ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler", "cursor")),
     ("FX-16", ("pictures", "cells", "boxes", "labels", "camera")),
     ("FX-17", ("clip", "mode", "from", "speed", "fade", "push", "grain", "vignette", "fit", "focus", "seed", "crop", "box", "rect", "border")),
     ("FX-18", ("picture", "camera", "tracks")),
     ("FX-19", ("category", "text", "country", "badge", "y", "x", "size")),
     ("FX-20", ("text", "y", "x", "size", "align")),
     ("FX-21", ("title", "eyebrow", "subtitle", "fields", "museum", "credit", "promise", "follow", "bottom")),
-    ("FX-22", ("name", "lines", "top")),
+    ("FX-22", ("name", "lines", "top", "at", "align", "size")),
     ("FX-23", ("camera", "picture", "labels", "view", "width", "top")),
     ("FX-24", ("camera", "marks", "dim", "edge")),
-    ("FX-25", ("bursts", "peak", "decay", "center", "colour", "edge")),
+    ("FX-25", ("bursts", "peak", "decay", "center", "colour", "edge", "horizon", "spots", "salvo", "size", "label")),
+    ("FX-26", ("darken", "desaturate", "tint", "tint_strength", "edge")),
+    ("FX-27", ("center", "rings", "period", "max_radius", "colour", "peak", "width", "edge")),
+    ("FX-28", ("total", "lit", "first", "step", "box", "colour", "gap", "grow", "edge")),
 )
 
 
@@ -102,7 +107,8 @@ class SceneFileReader(SceneReader):
         music_db = float(data["music_below_db"]) if "music_below_db" in data else None
         source_size = int(data["source_size"]) if "source_size" in data else None
 
-        return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size)
+        tones = dict(data.get("picture_tones", {}))
+        return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size, tones)
 
     def _parse_scene(self, s: dict, idx: int, file: str, diags: list[Diagnostic]) -> SceneSpec:
         name = str(s.get("name", f"scene_{idx}"))
@@ -114,7 +120,8 @@ class SceneFileReader(SceneReader):
         sub_override = self._parse_sub_override(s.get("subtitle"))
         sfx = tuple(self._parse_sfx(item, k, name, file, diags) for k, item in enumerate(s.get("sfx", [])))
         music = tuple(self._parse_music(s.get("music"), name, file, diags))
-        return SceneSpec(name, source, cameras, layers, title, subtitles, sub_override, sfx, music)
+        sy = float(s["source_y"]) if "source_y" in s else None
+        return SceneSpec(name, source, cameras, layers, title, subtitles, sub_override, sfx, music, sy, s.get("source_column"))
 
     def _parse_camera(self, name: str, spec: dict, scene: str, file: str, diags: list[Diagnostic]) -> CameraSpec:
         picture = str(spec.get("picture", ""))
@@ -158,7 +165,7 @@ class SceneFileReader(SceneReader):
             ru = bool(s["reveal_under"]) if "reveal_under" in s else False
             lg = float(s["label_gap"]) if "label_gap" in s else None
             fo = float(s["fade_out"]) if "fade_out" in s else None
-            return SplitLayerSpec(fx, source, span, extra, tuple(s.get("pictures", ("", ""))), bxs, rw, lb, ru, float(s.get("slide", 0.6)), float(s.get("push", 0.05)), float(s.get("margin", 1.7)), lg, fo)
+            return SplitLayerSpec(fx, source, span, extra, tuple(s.get("pictures", ("", ""))), bxs, rw, lb, ru, float(s.get("slide", 0.6)), float(s.get("push", 0.05)), float(s.get("margin", 1.7)), lg, fo, str(s.get("layout", "rows")), tuple(s.get("marks", ())))
         return self._build_layer_spec_mid(fx, s, source, span, extra)
 
     def _build_layer_spec_mid(self, fx: str, s: dict, source: str | None, span: tuple | None, extra: dict) -> BaseLayerSpec:

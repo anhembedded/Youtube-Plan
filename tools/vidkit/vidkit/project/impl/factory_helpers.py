@@ -2,11 +2,11 @@
 from __future__ import annotations
 
 from vidkit.core import Span, VidkitError
-from vidkit.fx import CARD_STYLES, CardLine
+from vidkit.fx import CARD_STYLES, CardLine, HighlightMark
 
 from ..models.video_build import SceneScope
 
-__all__ = ["box_of", "card_emphasis", "card_line", "lookup", "need", "span_of", "two_of"]
+__all__ = ["box_of", "card_emphasis", "card_line", "highlight_mark", "lookup", "need", "span_of", "two_of"]
 
 
 def need(spec, key: str, scope: SceneScope):
@@ -83,3 +83,11 @@ def lookup(table, name, what: str, scope: SceneScope):
     if name not in table:
         raise VidkitError(f"the scene has no {what} named {name!r} (it has: {', '.join(sorted(table)) or 'none'})", scene=scope.name, fix=f"use one of the {what} names of the scene")
     return table[name]
+
+
+def highlight_mark(entry, scope: SceneScope) -> HighlightMark:
+    """An FX-24 mark of an entry: `box`, `start` (seconds or a spoken phrase), optional `until`, `kind`, `grow` and `colour`; its times are scene seconds."""
+    g = (lambda k, d=None: entry.get(k, d)) if isinstance(entry, dict) else (lambda k, d=None: getattr(entry, k, d))
+    until_raw, col_raw = g("until"), g("colour")
+    return HighlightMark(box_of(entry, scope), scope.at(g("start", 0.0)), scope.at(until_raw) if until_raw is not None else None,
+                         str(g("kind", "underline")), float(g("grow", 0.35)), tuple(int(v) for v in col_raw) if col_raw is not None else None)

@@ -42,6 +42,11 @@ Cột "Loại": `motion` (đưa hệ số phóng theo thời gian cho lớp ản
 | FX-23 | Mini map | `MiniMap` | layer | có | đã cài | — |
 | FX-24 | Document highlight | `DocumentHighlight` | overlay | có | đã cài | — |
 | FX-25 | Artillery flash | `ArtilleryFlash` | overlay | có | đã cài | — |
+| FX-26 | Night grade | `NightGrade` | overlay | có | đã cài | — |
+| FX-27 | Sonar rings | `SonarRings` | overlay | có | đã cài | — |
+| FX-28 | Cell grid | `CellGrid` | overlay | có | đã cài | — |
+
+Ghi chú (VK-81): FX-26 đến FX-28 và các khóa mới của FX-05, FX-07/09/10, FX-15, FX-24, FX-25 vá bảy chỗ thiếu thấy khi xem trước AMN-13 bản dài tiếng Anh: `panel: false` (thẻ chỉ chữ), FX-05 trên khung hình (không cần ảnh), FX-24 `ring` và không cần camera, FX-15 `cursor`, FX-25 `horizon` (nhãn minh họa bắt buộc). Cách dùng ở [USAGE](../USAGE.md); khung mẫu ở [demos/fx/gap_frames](../../demos/fx/gap_frames).
 
 Ghi chú: tên và số thứ tự của FX-01 đến FX-10 giữ trùng danh mục của kênh AMN-8 để tra chéo cho dễ, nhưng bộ công cụ chỉ cài phần **kỹ thuật chung** của mỗi hiệu ứng (ví dụ thẻ có chữ và bản đồ có tuyến); nội dung riêng của kênh (chữ trong thẻ, quy tắc "bản đồ không vẽ biên giới", VK-17) là dữ liệu hay quy tắc của gói ngách.
 
@@ -51,3 +56,30 @@ Ghi chú: tên và số thứ tự của FX-01 đến FX-10 giữ trùng danh m�
 3. Đăng ký tên vào sổ đăng ký hiệu ứng khi `project` ghép (VK-14); không sửa `core` hay `scene`.
 4. Thêm ảnh vàng (VK-13) và test; hợp đồng chung chạy tự động lên lớp mới.
 5. Đổi hàng thành "đã cài" và điền tên lớp: test bảng-so-với-mã sẽ đỏ cho đến khi khớp.
+
+## 3. Bố cục hai cột, chú thích đặt cạnh vật và dòng nguồn đặt riêng (2026-11-21)
+Không có hàng mới trong bảng ở mục 1: đây là khóa mới của các hiệu ứng đã cài, thêm để đóng các lỗ hổng bố cục của video AMN-13 `gulf-of-tonkin-1964` (bản dài tiếng Anh, nhóm A và D). Khóa viết trong `scenes.json` được ghi ở [USAGE](../USAGE.md).
+
+| Hiệu ứng | Khóa mới | Việc |
+| :--- | :--- | :--- |
+| FX-06 Split compare | `layout` (`"rows"` \| `"columns"`), `marks`, `sources` | hai ảnh cạnh nhau (trái và phải) với vạch chia dọc; nhấn FX-24 (gạch chân, tô sáng, khung) trong nửa của từng ảnh; mỗi ảnh một dòng nguồn riêng |
+| FX-07, FX-09, FX-10 thẻ | `column` | thẻ nằm trong một cột của khung, hai thẻ đứng cạnh nhau, chữ giữ cỡ của thẻ toàn khung (`ColumnCardPainter`) |
+| FX-22 Object caption | `at`, `align`, `size` | chú thích đặt cạnh vật thể, trong vùng an toàn, cỡ chữ đọc được trên điện thoại |
+| Dòng nguồn (FX-19 và `SourceLineLayer`) | `source_y`, `source_column` của mục và của cảnh | đặt dòng nguồn thấp hơn hay trong một cột, để không đè dòng chữ đầu của trang tài liệu |
+
+Demo: một khung nhỏ cho mỗi khóa trong [demos/fx/gaps](../../demos/fx/gaps/README.md).
+
+## 4. Bản đồ FX-08: cú hạ, nhiều tuyến, vùng sáng, kính chiến thuật, chữ đọc được trên điện thoại, tông ảnh hải đồ (2026-11-21, EPIC-018H)
+Khóa mới của tấm bản đồ `MapPlate` (FX-08, VK-72), thêm để đóng các lỗ hổng bản đồ của video AMN-13 `gulf-of-tonkin-1964` bản dài tiếng Anh (nhóm B, mục 3.3 của storyboard); cách ghi từng khóa ở `docs/USAGE.md` mục FX-08.
+
+| Lỗ hổng | Khóa | Việc |
+| :--- | :--- | :--- |
+| Cú hạ từ khung Đông Nam Á xuống Vịnh Bắc Bộ (S01) | `fill`, `descend_from` | bản đồ tràn cả khung 16:9, cửa sổ co từ rộng xuống `window` theo tỉ lệ đều (`descend_window`); tên địa danh hiện dần khi gần tới |
+| Nhiều tuyến và hai vùng sáng (S45, S58, S74) | `tracks`, `zones` | cung cong, đường bay nhiều điểm, nhãn từng tuyến đặt cạnh tuyến; vùng sáng có tâm sáng nhất và nhãn; tuyến vẽ dần theo `route_span` |
+| Kính chiến thuật (S01) | `look: "glass"` hoặc `Theme.map_style: "glass"`, `tilt` | `GlassMapStyle`: than `#0F1216`, tuyến ngà `#E0D4BA`, quầng và viền vát đồng `#D6A84E`, nghiêng 5 độ; chỉ cho bản đồ không nhãn trận do vidkit vẽ |
+| Chữ đọc được trên điện thoại, thước tỉ lệ và nhãn trục trên vùng phụ đề | `label_scale`, `subtitle_top` | nhân cỡ tên và nhãn tuyến; hộp bản đồ, nhãn trục và thước tỉ lệ nằm trên mép `subtitle_top` |
+| Hải đồ in nền trắng sáng trong khung nền than (S12, S14, S23, S30) | `picture_tones` (đầu `scenes.json`) | `ChartTone`: `night` (mực in thành ngà trên nền than, từng điểm ảnh giữ nguyên), `dim` (nhân độ sáng), `crop` (cắt), `cover` (che nhãn in không thuộc bằng chứng; danh sách che được ghi, không đổi lặng lẽ) |
+
+Luật toàn vẹn lịch sử: toạ độ và chữ của hải đồ lịch sử không bị đổi; `night` và `dim` chỉ đổi màu, `crop` và `cover` là lựa chọn của chủ kênh cho từng ảnh; bản đồ sơ đồ vẫn ghi `Schematic`; kính chiến thuật không bao giờ phủ lên hải đồ có nhãn in.
+
+Demo: một khung cho mỗi mục trong [demos/map_gaps](../../demos/map_gaps) (`render_map_gaps.py` dựng lại). Ảnh vàng của hai bản đồ mẫu không đổi: các lỗi so khớp ảnh vàng trên máy này có từ trước thay đổi (kiểm bằng bản HEAD, phông và Pillow của máy).

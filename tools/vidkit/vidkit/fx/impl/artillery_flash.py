@@ -4,9 +4,9 @@ from __future__ import annotations
 from collections import OrderedDict
 from collections.abc import Sequence
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
-from vidkit.core import Canvas, Colour, Ctx, Span, VidkitError
+from vidkit.core import Canvas, Colour, Ctx, Span, TextStyle, VidkitError
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
@@ -16,7 +16,9 @@ __all__ = ["ArtilleryFlash"]
 
 
 class ArtilleryFlash(Overlay):
-    """Creates radial light flashes at specified `bursts` timestamps with smooth quadratic decay.
+    """Creates radial light flashes at specified `bursts` timestamps with smooth quadratic decay. With `horizon` (a fraction of the frame height) the flashes are small, low
+    glows at `spots` (fractions of the width) along that line instead of a glow over the whole frame; each burst lights `salvo` neighbouring spots. A horizon flash is an
+    illustration, never footage, so it always carries `label` on screen for the whole span (VK-81).
 
     >>> ArtilleryFlash([0.5, 1.5], (0.0, 3.0)).fx_id
     'FX-25'
@@ -33,6 +35,11 @@ class ArtilleryFlash(Overlay):
         center: tuple[float, float] = (0.5, 0.45),
         colour: Colour | None = None,
         edge: float = 0.1,
+        horizon: float | None = None,
+        spots: Sequence[float] = (0.18, 0.34, 0.5, 0.66, 0.82),
+        salvo: int = 2,
+        size: float = 0.07,
+        label: str = "Illustration of gunfire flashes, not footage",
     ) -> None:
         if not bursts:
             raise VidkitError("FX-25 needs at least one burst timestamp", fix='give `bursts` as a non-empty list of seconds or {"say": "..."} cues')
@@ -42,6 +49,12 @@ class ArtilleryFlash(Overlay):
             raise VidkitError(f"FX-25 `decay` must be > 0, got {decay}", fix="use positive decay seconds such as 0.45")
         if len(center) != 2 or not (0.0 <= center[0] <= 1.0 and 0.0 <= center[1] <= 1.0):
             raise VidkitError(f"FX-25 `center` must be (x, y) in 0..1, got {center}", fix="use center like [0.5, 0.45]")
+        if horizon is not None and not 0.0 < horizon < 1.0:
+            raise VidkitError(f"FX-25 `horizon` must be in (0, 1), got {horizon}", fix="use horizon like 0.6 (a fraction of the frame height)")
+        if horizon is not None and (not label.strip() or not spots or salvo < 1 or size <= 0):
+            raise VidkitError("FX-25 flashes on a horizon need a `label` that says they are an illustration, at least one spot, `salvo` of 1 or more and a `size` above 0",
+                              fix='write "label": "Illustration of gunfire flashes, not footage"')
+        self._horizon, self._spots, self._salvo, self._size, self.label = horizon, tuple(float(x) for x in spots), int(salvo), float(size), label.strip()
         self._bursts = tuple(float(b) for b in bursts)
         self._span = Span.from_value(span)
         self._peak = float(peak)
@@ -93,7 +106,32 @@ class ArtilleryFlash(Overlay):
             self._cache.popitem(last=False)
         return cropped
 
+    def _draw_horizon(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        """The flashes at the spots of the bursts that are alive at `t`, and the label of the illustration."""
+        w, h = canvas.size
+        k, col = w / ctx.theme.reference_width, self._colour or ctx.theme.accent
+        layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        glow, a, y = ImageDraw.Draw(layer), self.amount(t), h * self._horizon
+        for i, b in enumerate(self._bursts):
+            u = (t - b) / self._decay
+            if not 0.0 <= u < 1.0:
+                continue
+            strength = self._peak * (1.0 - u) ** 2 * a
+            for j in range(self._salvo):
+                x = w * self._spots[(i * self._salvo + j) % len(self._spots)]
+                for scale, share in ((1.0, 0.35), (0.55, 0.6), (0.22, 1.0)):
+                    r = w * self._size * scale * (0.7 + 0.3 * (1.0 - u))
+                    glow.ellipse((x - r, y - r * 0.45, x + r, y + r * 0.45), fill=col + (round(255 * strength * share),))
+                glow.ellipse((x - w * self._size * 0.09, y - w * self._size * 1.1, x + w * self._size * 0.09, y + w * self._size * 0.1), fill=col + (round(255 * strength * 0.8),))
+        canvas.composite(layer)
+        font = ctx.fonts.load(max(8, round(28 * k)), bold=False)
+        canvas.composite(ctx.text.render_lines(canvas.size, [self.label], font, (w / 2, min(y + 70 * k, h - 30 * k)), TextStyle(ctx.theme.text, round(200 * a), ctx.theme.stroke, max(1, round(2 * k))), 1.25))
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
+        if self._horizon is not None:
+            if self.amount(t) > 0:
+                self._draw_horizon(canvas, t, ctx)
+            return
         strength = self.intensity(t)
         if strength <= 0:
             return
