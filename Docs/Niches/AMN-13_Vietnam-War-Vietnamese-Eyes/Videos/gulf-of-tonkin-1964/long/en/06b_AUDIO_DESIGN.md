@@ -122,7 +122,7 @@
 | B11 | sấm xa `SFX-17`; gió `SFX-10` | `SFX-15` night-storm; `SFX-24` wind-deck | `SFX-17` kho là nhiễu vô tuyến |
 | B12 | sonar `SFX-15`; nhiễu VHF `SFX-13` | `SFX-16` sonar-ping; `SFX-17` radio-static; `SFX-11` | |
 | B13 | pháo liên tục `SFX-24`; vỏ đạn rơi; không tiếng trúng đích | `SFX-13` thưa −30 dB; bỏ vỏ đạn | Owner chọn 2026-11-21: `SFX-13` thưa |
-| B14 | teletype `SFX-08`; dây hạ | `SFX-27` teleprinter; `SFX-28` | `SFX-08` kho là bát hát |
+| B14 | teletype `SFX-08`; dây hạ | `SFX-27` teleprinter; `BGM-10` hạ | `SFX-08` kho là bát hát |
 | B15 | xì xào phòng họp `SFX-18`; đồng hồ | `SFX-18`; `SFX-32` clock-tick-slow | |
 | B16 | Morse `SFX-07`; dây điều tra `BGM-03` | `SFX-17`, `SFX-27`; `BGM-10` | |
 | B17 | nhiễu sóng ngắn; Morse chậm | `SFX-17`; `SFX-27` ngắt quãng | |
@@ -152,7 +152,7 @@ Mọi mã khác ở §3 đã có trong `Docs/Resources/Audio/`; chỉ tạo mớ
 | 1 | S11 | 1:44 - 1:45 | `...concluded had never happened.` | tắt hẳn | `SFX-09` −32 dB, `SFX-25` −38 dB | 1.0 s |
 | 2 | S17 | 2:44 - 2:45 | `Two men died, and the vessel was left drifting.` | tắt hẳn | `SFX-25` −38 dB | 1.0 s |
 | 3 | S26 | 4:09 - 4:10 | `...while a surviving veteran recalled two.` | tắt hẳn | `SFX-25` −38 dB | 1.0 s |
-| 4 | S68 | 10:58 - 11:00 | `...officially open.` (B24) | tắt hẳn | `SFX-24` −34 dB, `SFX-25` −38 dB | 1.5 s |
+| 4 | S68 | 10:58 - 11:00 | `...officially open.` (B24) | tắt hẳn | `SFX-24` −34 dB, `SFX-25` −38 dB | 1.0 s |
 
 Lặng nào cũng có nền phòng nên không phải dead air; không có chỗ nào lặng hoàn toàn mà không có nền.
 

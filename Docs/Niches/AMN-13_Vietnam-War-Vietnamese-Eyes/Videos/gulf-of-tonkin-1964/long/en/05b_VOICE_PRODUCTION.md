@@ -75,7 +75,7 @@
    - Audio Execution: Lingering solo cello note drops to silence; lets the audience weigh the historical divergence.
 4. **Silence 4 (Beat B24 — End of Seq 5):** Following *"The gateway to a catastrophic conflict was officially open."*
    - Marker: `[pause 1.0s]`
-   - Audio Execution: Capitol gavel echo fades into dead silence before the 1995 Hanoi reflection begins.
+   - Audio Execution: room tone (`SFX-25`) fades almost to silence, with no gavel, before the 1995 Hanoi reflection begins.
 
 ---
 
