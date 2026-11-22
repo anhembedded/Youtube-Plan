@@ -17,6 +17,7 @@
 | C · Gọt lời | 2026-11-22 | 1044 từ lời dẫn | Bỏ câu trùng ở B04, B08–B11 và B15, làm rõ hai mốc ở B06. Đổi cụm mở câu ở B04, B08, B15 và B19. Giữ mức chắc chắn. Chờ đọc to. |
 | D · Sửa theo review | 2026-11-22 | 1002 từ lời dẫn | Giữ mở A, làm rõ cách ấp vận hành và phạm vi khảo sát. Bổ sung Long An năm 1963 và câu chuyển Tập 2. |
 | E · Khắc phục CRIT/IMP | 2026-11-22 | ~1080 từ lời dẫn | Bổ sung lực lượng phòng thủ địa phương (CRIT-01), giới hạn khảo sát RM-3208 (CRIT-02), tách ví dụ đi làm xa ở B11 (CRIT-03), nêu Earl J. Young và nguyên nhân ở Long An (CRIT-04), sửa quy tụ dân cư (IMP-01), trình tự Pentagon Papers (IMP-02/03), từ sought ở B03 (IMP-04) và metadata/nguồn chọn lọc (SOURCE-01..03). |
+| F · Tối ưu trải nghiệm khán giả | 2026-11-22 | ~1095 từ lời dẫn | Rõ định nghĩa 3 lớp ở B03 (AUD-001), thêm chuỗi nhân quả tại B05 (AUD-002), gộp chức danh sang đồ họa và giải thích mô hình 3 lớp ở B07–B08 (AUD-003/008), giữ kết mở bất đồng trả công ở B11 (AUD-004C), làm rõ hai phép đánh giá Long An ở B18 (AUD-006), thêm tổng kết hệ thống trước câu kết ở B19 (AUD-007). |
 
 Ước tính **7:42 ở 130 từ/phút** và **7:09 ở 140 từ/phút** cho lời kể. Cộng 5,5 giây khoảng lặng đã định lượng và 20 giây cho thẻ nguồn và màn hình kết, tổng nền là **8:08** hoặc **7:35**. Còn khoảng **62 giây** hoặc **95 giây** trong khung 9:10 cho ngắt ngắn, đuôi thẻ và chuyển cảnh.
 
@@ -57,7 +58,7 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 - **Narration:**
 > [measured, quietly curious]
 >
-> South Vietnam’s Strategic Hamlet Program sought to make each hamlet a building block of rural security. [I-01]
+> South Vietnam’s Strategic Hamlet Program sought to turn rural hamlets into organized units of local defense and government, combining security with administration and services. [I-01] [F-02] [F-03]
 >
 > [pause]
 >
@@ -82,14 +83,15 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 - **Narration:**
 > [measured, clear]
 >
-> In his draft plan for the delta, the British adviser Robert Thompson set out to protect rural communities and cut off support for the insurgents. [F-02]
-> His plan treated control and protection as part of the same job. [F-02]
+> Insurgents drew food, shelter and intelligence from rural villages. [F-02]
+> A British adviser’s draft plan for the delta set out to protect those communities and cut off insurgent access. [F-02]
+> It treated physical control and protection as part of the same job. [F-02]
 >
 > [calm, analytical]
 >
-> Roger Hilsman, writing for the United States government, put the next step in political terms. [F-03]
-> He linked security to how people were governed and what help reached them. [F-03]
-> From the planning desk, the hope was that those changes could reinforce each other. [F-02] [F-03]
+> An American policy assessment put the next step in political terms. [F-03]
+> It linked security to local governance and economic help, hoping those changes would win rural support. [F-03]
+> Planners expected defense, governance and aid to reinforce one another. [F-02] [F-03]
 
 ### B06 · 1:36–2:20
 
@@ -123,24 +125,17 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 > [pause]
 > [measured, grounded]
 >
-> They describe a hamlet chief working with three assistants. [I-14]
-> One assistant dealt with economic and social affairs. [I-14]
-> Another handled administration and politics, and a third looked after youth and security. [I-14]
-> Together they formed a local council with the hamlet chief. [I-14]
+> Inside the hamlet, the survey describes a three-part system. [I-14]
+> First came local defense: a Self-Defense Corps unit, Republican Youth guard groups, and fortifications that varied by place. [I-14]
+> Second came local administration: a hamlet chief and council managing daily affairs. [I-14]
 
 ### B08 · 3:10–3:42
 
 - **Narration:**
 > [calm, explanatory]
 >
-> The field report describes teams that brought in staff from public health and agricultural credit. [I-14]
-> Those teams also organized work schedules for residents. [I-14]
->
-> [pause]
-> [measured, grounded]
->
-> On the security side, the model described in the survey included a Self-Defense Corps unit, supported by Republican Youth warning and guard groups. [I-14]
-> Fortifications varied from one locality to another. [I-14]
+> Third came rural services: visiting teams with public health and agricultural credit staff, who also organized work schedules. [I-14]
+> Defense was meant to shield local governance, while governance organized work and delivered aid. [I-01] [I-14]
 >
 > [pause]
 > [measured, grounded]
@@ -150,7 +145,7 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 >
 > [quiet, human]
 >
-> At the end of that chain were people who were asked for labor and materials. [I-10]
+> At the end of that chain were residents asked for labor and materials. [I-10]
 
 ### B09 · 3:42–4:05
 
@@ -200,7 +195,7 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 >
 > [low, restrained]
 >
-> The report preserves both accounts. [I-10]
+> The report preserves both accounts, leaving the disagreement unresolved. [I-10]
 
 ### B12 · 5:15–5:17
 
@@ -211,8 +206,8 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 - **Narration:**
 > [observant, unhurried]
 >
-> At some hamlets in Vĩnh Long, the researchers saw a different layout. [I-04]
-> In Theodore Heavner’s account of their survey, some had a defensive position near the center and no ring of fortifications. [I-04]
+> At some hamlets in Vĩnh Long, in the Mekong Delta, the researchers saw a different layout. [I-04]
+> An American diplomatic letter relaying their survey notes that some had a defensive position near the center and no outer ring of fortifications. [I-04]
 > The fence at Củ Chi shows another way a strategic hamlet could be laid out. [F-05] [I-04]
 >
 > [pause]
@@ -267,16 +262,15 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 - **Narration:**
 > [measured, factual]
 >
-> A December telegram from the U.S. Embassy carried a report by provincial representative Earl J. Young on Long An. [I-07]
+> A December telegram from the U.S. Embassy carried a report by a provincial representative on Long An. [I-07]
 > At the end of September, Long An officials had reported two hundred and nineteen hamlets complete and meeting six criteria. [I-07]
-> By November thirtieth, American officials and the new province chief estimated the figure had fallen to about forty-five. [I-07]
+> Two months later, American officials and a new province chief gave an estimate of about forty-five. [I-07]
 >
 > [pause]
 > [quiet, reflective]
 >
-> Young’s report blamed the decline on inadequate government protection. [I-07]
-> Reinforcements often failed to arrive until the following morning. [I-07]
-> The two counts came from different people at different times. [I-07]
+> That assessment blamed the gap on inadequate government protection, noting that reinforcements often failed to arrive until the next morning. [I-07]
+> Because different assessors used different criteria months apart, the two figures are not a simple count of destroyed villages. [I-07]
 
 ### B17 · 7:50–8:24
 
@@ -304,6 +298,8 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 > [pause]
 > [reflective, understated]
 >
+> The program sought to turn rural hamlets into organized units of defense, local government and services. [I-01] [I-14]
+> Yet early records show those plans took different shapes on the ground, and building a hamlet was only one part of the task. [I-04] [I-06] [I-10]
 > A boundary can be seen and counted.
 > The security it was built to provide takes other evidence. [I-06] [I-13]
 >

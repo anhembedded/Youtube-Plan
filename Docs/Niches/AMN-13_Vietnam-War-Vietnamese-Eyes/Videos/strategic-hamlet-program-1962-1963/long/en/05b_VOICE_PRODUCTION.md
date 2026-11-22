@@ -86,7 +86,7 @@ Look at the line where the field ends.
 ```text
 [measured, quietly curious]
 
-South Vietnam’s Strategic Hamlet Program sought to make each hamlet a building block of rural security.
+South Vietnam’s Strategic Hamlet Program sought to turn rural hamlets into organized units of local defense and government, combining security with administration and services.
 
 [pause]
 
@@ -113,14 +113,15 @@ The report gives us a wider view of what the program asked of people.
 ```text
 [measured, clear]
 
-In his draft plan for the delta, the British adviser Robert Thompson set out to protect rural communities and cut off support for the insurgents.
-His plan treated control and protection as part of the same job.
+Insurgents drew food, shelter and intelligence from rural villages.
+A British adviser’s draft plan for the delta set out to protect those communities and cut off insurgent access.
+It treated physical control and protection as part of the same job.
 
 [calm, analytical]
 
-Roger Hilsman, writing for the United States government, put the next step in political terms.
-He linked security to how people were governed and what help reached them.
-From the planning desk, the hope was that those changes could reinforce each other.
+An American policy assessment put the next step in political terms.
+It linked security to local governance and economic help, hoping those changes would win rural support.
+Planners expected defense, governance and aid to reinforce one another.
 ```
 
 ### B06
@@ -156,10 +157,9 @@ The extent varied from place to place.
 [pause]
 [measured, grounded]
 
-They describe a hamlet chief working with three assistants.
-One assistant dealt with economic and social affairs.
-Another handled administration and politics, and a third looked after youth and security.
-Together they formed a local council with the hamlet chief.
+Inside the hamlet, the survey describes a three-part system.
+First came local defense: a Self-Defense Corps unit, Republican Youth guard groups, and fortifications that varied by place.
+Second came local administration: a hamlet chief and council managing daily affairs.
 ```
 
 ### B08
@@ -167,14 +167,8 @@ Together they formed a local council with the hamlet chief.
 ```text
 [calm, explanatory]
 
-The field report describes teams that brought in staff from public health and agricultural credit.
-Those teams also organized work schedules for residents.
-
-[pause]
-[measured, grounded]
-
-On the security side, the model described in the survey included a Self-Defense Corps unit, supported by Republican Youth warning and guard groups.
-Fortifications varied from one locality to another.
+Third came rural services: visiting teams with public health and agricultural credit staff, who also organized work schedules.
+Defense was meant to shield local governance, while governance organized work and delivered aid.
 
 [pause]
 [measured, grounded]
@@ -184,7 +178,7 @@ Vietnamese researchers trace that chain through districts and communes.
 
 [quiet, human]
 
-At the end of that chain were people who were asked for labor and materials.
+At the end of that chain were residents asked for labor and materials.
 ```
 
 ### B09
@@ -237,7 +231,7 @@ Interviewed separately, the farmers said they had received neither money nor foo
 
 [low, restrained]
 
-The report preserves both accounts.
+The report preserves both accounts, leaving the disagreement unresolved.
 ```
 
 ### B13
@@ -245,8 +239,8 @@ The report preserves both accounts.
 ```text
 [observant, unhurried]
 
-At some hamlets in Vĩnh Long, the researchers saw a different layout.
-In Theodore Heavner’s account of their survey, some had a defensive position near the center and no ring of fortifications.
+At some hamlets in Vĩnh Long, in the Mekong Delta, the researchers saw a different layout.
+An American diplomatic letter relaying their survey notes that some had a defensive position near the center and no outer ring of fortifications.
 The fence at Củ Chi shows another way a strategic hamlet could be laid out.
 
 [pause]
@@ -300,16 +294,15 @@ The gap between the numbers is no measure of how many people lived safely.
 ```text
 [measured, factual]
 
-A December telegram from the U.S. Embassy carried a report by provincial representative Earl J. Young on Long An.
+A December telegram from the U.S. Embassy carried a report by a provincial representative on Long An.
 At the end of September, Long An officials had reported two hundred and nineteen hamlets complete and meeting six criteria.
-By November thirtieth, American officials and the new province chief estimated the figure had fallen to about forty-five.
+Two months later, American officials and a new province chief gave an estimate of about forty-five.
 
 [pause]
 [quiet, reflective]
 
-Young’s report blamed the decline on inadequate government protection.
-Reinforcements often failed to arrive until the following morning.
-The two counts came from different people at different times.
+That assessment blamed the gap on inadequate government protection, noting that reinforcements often failed to arrive until the next morning.
+Because different assessors used different criteria months apart, the two figures are not a simple count of destroyed villages.
 ```
 
 ### B17
@@ -339,6 +332,8 @@ Back at the field, the fence still shows where someone drew a boundary.
 [pause]
 [reflective, understated]
 
+The program sought to turn rural hamlets into organized units of defense, local government and services.
+Yet early records show those plans took different shapes on the ground, and building a hamlet was only one part of the task.
 A boundary can be seen and counted.
 The security it was built to provide takes other evidence.
 
