@@ -135,8 +135,9 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 > [calm, explanatory]
 >
 > Alongside physical defense, the system included population-control measures. [I-15]
-> On March sixteenth, nineteen sixty-two, instructions for the Third Tactical Zone around Saigon called for family censuses, identification checks and curfews. [I-15]
-> Those rules reflected one regional command, not uniform practice in every hamlet. [I-15]
+> On March sixteenth, nineteen sixty-two, instructions for the Third Tactical Zone specified family censuses, identification cards, and curfews. [I-15]
+> Directives also set up checkpoints, surprise patrols, and controls on moving rice and food. [I-15]
+> Those rules reflected one tactical zone, not uniform practice in every hamlet. [I-15]
 > Second came local administration: a hamlet chief and council with specialized assistants. [I-14]
 > Third came rural services: visiting teams with public health and agricultural credit staff, who also organized work schedules. [I-14]
 > Defense was meant to shield local governance, while governance organized work and delivered aid. [I-01] [I-14]
@@ -297,23 +298,23 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 ### B19 · 8:24–8:50
 
 - **Narration:**
-> [quiet, cinematic, contemplative]
+> [quiet, contemplative]
 >
-> Back at the field, the fence still shows where someone drew a boundary. [F-05]
+> Back at the field, the fence still marks a boundary. [F-05]
 >
 > [pause]
 > [reflective, understated]
 >
-> The program sought to turn rural hamlets into organized units of defense, local government and services. [I-01] [I-14]
-> Yet early records show those plans took different shapes on the ground, and building a hamlet was only one part of the task. [I-04] [I-06] [I-10]
-> A boundary can be seen and counted.
-> The security it was built to provide takes other evidence. [I-06] [I-13]
+> The program joined local defense, government and services. [I-01] [I-14]
+> Yet building a hamlet did not necessarily make it secure. [I-06] [I-13]
+> A boundary can be seen and counted. [I-06]
+> The security it promised takes other evidence. [I-06] [I-13]
 >
 > [pause]
 > [soft, human]
 >
 > But what did it mean to live inside one of these hamlets?
-> To understand that, we have to turn from the plans to the people who lived there.
+> That is where we turn next.
 
 ### B20 · 8:50–9:10
 

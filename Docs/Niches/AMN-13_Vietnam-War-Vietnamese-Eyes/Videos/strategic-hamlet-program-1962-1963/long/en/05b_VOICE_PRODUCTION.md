@@ -172,8 +172,9 @@ Beyond the perimeter, the plan relied on mobile Civil Guard units for reinforcem
 [calm, explanatory]
 
 Alongside physical defense, the system included population-control measures.
-On March sixteenth, nineteen sixty-two, instructions for the Third Tactical Zone around Saigon called for family censuses, identification checks and curfews.
-Those rules reflected one regional command, not uniform practice in every hamlet.
+On March sixteenth, nineteen sixty-two, instructions for the Third Tactical Zone specified family censuses, identification cards, and curfews.
+Directives also set up checkpoints, surprise patrols, and controls on moving rice and food.
+Those rules reflected one tactical zone, not uniform practice in every hamlet.
 Second came local administration: a hamlet chief and council with specialized assistants.
 Third came rural services: visiting teams with public health and agricultural credit staff, who also organized work schedules.
 Defense was meant to shield local governance, while governance organized work and delivered aid.
@@ -335,23 +336,23 @@ How much safer life became at Củ Chi remains harder to establish.
 ### B19
 
 ```text
-[quiet, cinematic, contemplative]
+[quiet, contemplative]
 
-Back at the field, the fence still shows where someone drew a boundary.
+Back at the field, the fence still marks a boundary.
 
 [pause]
 [reflective, understated]
 
-The program sought to turn rural hamlets into organized units of defense, local government and services.
-Yet early records show those plans took different shapes on the ground, and building a hamlet was only one part of the task.
+The program joined local defense, government and services.
+Yet building a hamlet did not necessarily make it secure.
 A boundary can be seen and counted.
-The security it was built to provide takes other evidence.
+The security it promised takes other evidence.
 
 [pause]
 [soft, human]
 
 But what did it mean to live inside one of these hamlets?
-To understand that, we have to turn from the plans to the people who lived there.
+That is where we turn next.
 ```
 
 ### B01 thay thế · Phương án B

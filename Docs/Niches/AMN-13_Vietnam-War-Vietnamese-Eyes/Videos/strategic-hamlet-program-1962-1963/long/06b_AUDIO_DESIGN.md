@@ -118,9 +118,9 @@ Mục tiêu bản xuất **−14 LUFS ±1** và **true peak ≤ −1 dBTP**. M�
 | S78 | 8:13 - 8:19 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
 | S79 | 8:19 - 8:24 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
 | S87 | 8:24 - 8:29 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
-| S88 | 8:29 - 8:37 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
-| S89 | 8:37 - 8:44 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
-| S90 | 8:44 - 8:50 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S88 | 8:29 - 8:36 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S89 | 8:36 - 8:43 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S90 | 8:43 - 8:50 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
 | S91 | 8:50 - 9:00 | — | Đuôi BGM-11, fade hết | SFX-25, −36 dBFS | — |
 | S92 | 9:00 - 9:10 | — | — | SFX-25, −36 dBFS | — |
 
