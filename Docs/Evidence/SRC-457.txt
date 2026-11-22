@@ -1,0 +1,21 @@
+SRC-457: Hồ sơ ảnh Wikimedia Commons (Daderot chụp ngày 30/10/2013 tại Bảo tàng Mỹ thuật Việt Nam, 66 Nguyễn Thái Học, Hà Nội), truy vấn qua MediaWiki API ngày 2026-11-22:
+
+1. File:Queen Trinh Thi Ngoc Truc, Mat pagoda, Thanh Hoa province, early 17th century AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04915.JPG
+   - URL: https://commons.wikimedia.org/wiki/File:Queen_Trinh_Thi_Ngoc_Truc,_Mat_pagoda,_Thanh_Hoa_province,_early_17th_century_AD,_lacquered_wood_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04915.JPG
+   - Direct Image URL: https://upload.wikimedia.org/wikipedia/commons/2/25/Queen_Trinh_Thi_Ngoc_Truc%2C_Mat_pagoda%2C_Thanh_Hoa_province%2C_early_17th_century_AD%2C_lacquered_wood_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi%2C_Vietnam_-_DSC04915.JPG
+   - Dimensions: 3648 × 5472 px
+   - License: Public domain / CC0 1.0 Universal Public Domain Dedication (Daderot)
+   - Museum label info: Queen Trinh Thi Ngoc Truc, Mat pagoda, Thanh Hoa province, early 17th century AD, lacquered wood - Vietnam National Museum of Fine Arts, Hanoi.
+
+2. File:Princess Le Thi Ngoc Duyen, view 1, But Thap pagoda, Bac Ninh province, 1647 AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04902.JPG
+   - URL: https://commons.wikimedia.org/wiki/File:Princess_Le_Thi_Ngoc_Duyen,_view_1,_But_Thap_pagoda,_Bac_Ninh_province,_1647_AD,_lacquered_wood_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC04902.JPG
+   - Dimensions: 3648 × 5472 px
+   - License: CC0 1.0 Universal Public Domain Dedication (Daderot)
+
+3. File:Princess Le Thi Ngoc Duyen, view 2, But Thap pagoda, Bac Ninh province, 1647 AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04905.JPG
+   - Dimensions: 3648 × 5472 px
+   - License: CC0 1.0 Universal Public Domain Dedication (Daderot)
+
+4. File:Princess Trinh Thi Ngoc Co, But Thap pagoda, Bac Ninh province, 1647 AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04908.JPG
+   - Dimensions: 3648 × 5472 px
+   - License: CC0 1.0 Universal Public Domain Dedication (Daderot)

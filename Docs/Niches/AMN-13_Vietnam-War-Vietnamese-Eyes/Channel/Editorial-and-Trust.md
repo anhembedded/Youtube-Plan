@@ -72,6 +72,9 @@
 - Vẽ rõ đường biên giới đất liền giữa các quốc gia (`admin_0_boundary_lines_land`, Natural Earth).
 - Hỗ trợ zoom 3 cấp từ khu vực châu Á xuống bình đồ và tọa độ thực địa khi dự án cần làm rõ yếu tố địa lý.
 - Theo [D-147](../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md), thể hiện Hoàng Sa và Trường Sa khi nằm trong phạm vi bản đồ, và được ghi tên biển; D-147 thay các giới hạn tương ứng của D-022 và D-108 đối với AMN-13. Bản đồ cận cảnh chỉ thể hiện khu vực nằm trong khung.
+- **Tự giải thích khi tắt tiếng & bắt buộc có animation (Owner directive, 2026-11-22):**
+  1. *Hiểu được dù không có tiếng (*Mute-readable*):* Mọi bản đồ đưa lên phim phải cho thấy rõ đang giải thích điều gì ngay cả khi tắt âm thanh — có tiêu đề hoặc thẻ mục đích ngắn (sự kiện, phạm vi, so sánh hay biến động gì), nhãn địa danh/vùng/tuyến có ngữ cảnh và mốc ngày/nguồn; không chỉ đặt vài chấm địa danh trơ trọi trên nền trống.
+  2. *Bắt buộc có animation:* Bản đồ không được là ảnh tĩnh đứng yên; phải có chuyển động máy quay/zoom (`push`, dịch chuyển khung), đường dẫn/mũi tên chạy theo nhịp hoặc lớp chú giải hiện dần phù hợp với ý đang giải thích.
 
 ---
 

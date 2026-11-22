@@ -148,10 +148,10 @@
       14,
       18
     ],
-    "card_style": "label",
+    "card_style": "panel",
     "map_style": "dark",
-    "corner_radius": 0,
-    "panel_opacity": 0.0,
+    "corner_radius": 8,
+    "panel_opacity": 0.85,
     "pulse": false,
     "caps_tracking": 0.12,
     "source_testimony": [

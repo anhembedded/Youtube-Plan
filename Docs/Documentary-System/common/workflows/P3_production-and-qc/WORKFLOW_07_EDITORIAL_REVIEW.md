@@ -74,6 +74,7 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG7-CRIT-5]` Owner formal approval recorded (`PASS 🔴 HG-2`) in the review report.
 
 - [ ] `[QG7-CRIT-6]` Where the niche requires public Research Notes, trace major claims from the narration and on-screen labels to the cited passage. Check source type, attribution, limits and visual provenance against the internal dossier.
+- [ ] `[QG7-CRIT-7]` For AMN-13 long-form, independently watch the QG-6 preview and verify asset gaps and substitutions against the storyboard; return to QG-6 if the moving-preview criterion is open or the sequence still plays as a slideshow.
 
 ## SELF-CHECK
 1. Was this review truly adversarial and rigorous, or did it passively accept assumptions?

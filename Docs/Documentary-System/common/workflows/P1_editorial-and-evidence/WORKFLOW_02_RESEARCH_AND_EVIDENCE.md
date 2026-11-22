@@ -59,6 +59,8 @@ Build a complete Source Dossier and Evidence Ledger:
 5. **Finish the dossier.** Merge all 3 tables into `02_SOURCE_DOSSIER.md`; verify every citation, permalink, and page reference.
 6. **Pre-gate review** against ACCEPTANCE and the audit guide; update `TRACKING.md`.
 
+**AMN-13 long-form handoff.** Apply [the niche's per-video file standard](../../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/02_EVIDENCE_RULES.md#31-bàn-giao-file-cho-từng-video). Save working copies of the selected key references under the video folder's `sources/` and index them in `sources/README.md`. The niche Evidence archive remains the provenance record. Open the linked local files during the gate check.
+
 ## OUTPUT
 - `[video-slug]/02_SOURCE_DOSSIER.md` following the template:
   - Part 1: Source register (`SRC-nn1`…).
@@ -73,6 +75,7 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG2-CRIT-3]` No `I-n`, `H-n` or `U-n` is inflated into an `F-n` fact (Level Freezing enforced).
 - [ ] `[QG2-CRIT-4]` Source conflicts and historical uncertainties are recorded without arbitrary selection `[RED-01]`.
 - [ ] `[QG2-CRIT-5]` Visual assets mapped to T1–T6 classes; rights table transparently flags items requiring Owner approval `[RED-04]`.
+- [ ] `[QG2-CRIT-6]` For AMN-13 long-form, the key references selected for the episode have readable files in the episode dossier handoff. A blocked or link-only reference is marked open, with the reason, and may be removed from the selected set only if it is replaced by a usable source or the dependent claim is dropped and documented.
 
 ## SELF-CHECK
 1. Does any claim rest on an anonymous forum post, unverified blog, or unsourced social media video?

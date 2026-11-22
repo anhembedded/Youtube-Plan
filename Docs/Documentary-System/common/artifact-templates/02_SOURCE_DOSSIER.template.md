@@ -63,3 +63,4 @@
 - [ ] `[QG2-CRIT-3]` No `I-n`, `H-n` or `U-n` is inflated into an `F-n` fact (Level Freezing enforced).
 - [ ] `[QG2-CRIT-4]` Source conflicts and historical uncertainties are recorded without arbitrary selection `[RED-01]`.
 - [ ] `[QG2-CRIT-5]` Visual assets mapped to T1–T6 classes; rights table transparently flags items requiring Owner approval `[RED-04]`.
+- [ ] `[QG2-CRIT-6]` Với phim dài AMN-13, các nguồn chính đã chọn có file mở được trong thư mục sources của tập và có mục trong sources/README.md. Ghi riêng các nguồn còn mở.

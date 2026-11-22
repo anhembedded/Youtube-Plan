@@ -74,6 +74,12 @@ Không đóng khung cứng nhắc rằng chỉ có nguồn Hoa Kỳ và Việt N
 
 ---
 
+### 3.1. Bàn giao file cho từng video
+
+- Hồ sơ dùng để đối chiếu lời dẫn, số liệu, trích dẫn hoặc hình của tập nằm trong `Videos/<video>/sources/`, đặt tên theo mã `SRC-xx`. Nếu bản được phép lưu đã có trong kho `Evidence/` của ngách, chép bản làm việc vào thư mục video và giữ mã, đường dẫn đến bản kho.
+- Ảnh và trang quét đã chọn để lên hình nằm trong `assets/images/`; phim hoặc đoạn trích đã chọn nằm trong `assets/clips/`. File chuẩn bị riêng cho bộ dựng có thể nằm trong project và phải truy ngược được file nguồn. Giữ mã tư liệu, nguồn gốc, nơi và thời điểm trong phạm vi xác minh được, tình trạng quyền và shot dùng. Dùng in/out cho đoạn trích phim.
+- Duy trì `sources/README.md` liên kết đến các file trong tập và ghi mã nguồn, trang/đoạn/mã lưu trữ, mục đích và tình trạng. Mở thử các file trước khi bàn giao. Link ngoài, mã kho và ghi chú là đầu mối. Nếu chưa tải được hoặc chưa có quyền sao lưu, ghi lý do và phương án thay thế có file. Ứng viên còn mở vẫn được ghi trong hồ sơ, nhưng không tính vào số file đã bàn giao.
+
 ## 4. Quy chuẩn Sử dụng Hình ảnh, Âm thanh & Bản quyền Tư liệu
 
 ### 4.1. Phân loại 5 Nhóm Chất liệu Hình ảnh & Âm thanh Hợp lệ ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))

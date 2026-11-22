@@ -3,7 +3,7 @@
 - **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày khởi tạo:** 2026-11-22
-- **Trạng thái tổng thể:** 🟡 Bản dài tiếng Anh: Tầng 6 đã đồng bộ trọn vẹn với kịch bản F, sẵn sàng sang Tầng 7 (QG-7)
+- **Trạng thái tổng thể:** 🟡 Bản dài tiếng Anh: Đã xuất bản mẫu thử 1080p 8:22.73 tại `VP-014_en`; chờ kiểm quyền NARA (`VA-06`, `VA-09`) và nghiệm thu HG-3 của Owner.
 
 ---
 
@@ -27,7 +27,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài EN (`long/en`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS (QG-5)](long/en/05_SCRIPT.md) | 🟢 [Owner duyệt Tầng 6](long/en/06_VISUAL_STORYBOARD_review.html) | 🟢 [CONDITIONAL PASS (QG-7)](long/07_REVIEW_REPORT.md) | 🟢 Owner duyệt 2026-11-22 | 🟡 [VP-014_en](produce/VP-014_en/README.md) · Bản cắt thô 8:23 | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS (QG-5)](long/en/05_SCRIPT.md) | 🟡 [Storyboard viết lại, chờ đoạn dựng thử](long/en/06_VISUAL_STORYBOARD_review.html) | 🟢 [CONDITIONAL PASS (QG-7)](long/07_REVIEW_REPORT.md) | 🟢 Owner duyệt 2026-11-22 | 🟡 [VP-014_en](produce/VP-014_en/README.md) · Bản mẫu 1080p 8:23 | 🟡 [Chờ HG-3 / Quyền NARA](long/en/08_FINAL_QC.md) |
 | **Bản dài VI (`long/vi`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 ---

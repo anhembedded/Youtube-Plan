@@ -70,6 +70,7 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG8-CRIT-5]` Physical mobile audit logged and Owner final acceptance recorded (`PASS 🔴 HG-3`).
 
 - [ ] `[QG8-CRIT-6]` Verify the niche-specific publishing deliverables declared at QG-1. Where required, check the Selected Sources card and End Screen in the final cut, match Research Notes timecodes and credits to the export, and open the public Research Notes, Editorial Standards and Corrections links before approval.
+- [ ] `[QG8-CRIT-7]` For AMN-13 long-form, watch the full export as a continuous film with sound. Verify that the explanatory sequences retain their approved visual purpose, with no return to successive text boards and no duplicate subtitle layer. Log timecodes for any failed passage, return REVISE and recheck the cut.
 
 ## SELF-CHECK
 1. Did you inspect the master render on an actual mobile device rather than relying on desktop playback?

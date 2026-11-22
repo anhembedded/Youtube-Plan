@@ -2,7 +2,7 @@
 
 **Status:** 🟡 In progress
 **Priority:** P2
-**Board:** Tập 1 đã có bản cắt thô VP-014_en dài 8:23 để owner xem.
+**Board:** Tập 1 đã viết lại storyboard cả tập; chờ dựng đoạn giữa để review.
 **Source:** Owner giao mở video kế tiếp từ thư mục ý tưởng Ấp Chiến lược ngày 2026-11-22.
 **Risk:** 🟢 — Dễ nhầm ba ý tưởng tập phim với ba dự án đã được khởi động.
 **Size:** S — Khởi tạo một hồ sơ và định hướng biên tập sơ bộ.
@@ -53,7 +53,11 @@ Kiểm cây thư mục và đường dẫn trong chỉ mục cho tiêu chí 1. �
 
 ## Resume
 
-- **Last verified (2026-11-22):** Owner bổ sung B06. Đã ráp 16 nhịp, tạo 147 phụ đề thô, xuất MP4 8:23 ở 672 × 378 và kiểm ảnh mẫu thẻ nguồn và màn hình kết. Vidkit đo −14.5 LUFS và −1.0 dBTP.
-- **Unchecked:** Nghe giọng và bản phối, rà 13 cue nhanh, sáu chuyển cảnh gần đen và các đoạn giữ hình. Kiểm tư liệu đang chờ quyền, QG-8 và HG-3.
-- **Blocker:** Chờ owner duyệt bản cắt thô. Quyền sử dụng của tư liệu đang chờ xác minh.
-- **Next action:** Nhận góp ý của owner, chỉnh bản dựng, xuất 1080p rồi nghiệm thu QG-8 và HG-3.
+- **Last verified (2026-11-22):**
+  1. Hoàn tất dựng lại toàn tập `VP-014_en` (1080p, 30 fps, `502.73 s` / `8:22.73`) bỏ hoàn toàn slide tĩnh nền đen, bỏ bố cục 2 cột thừa và không dùng hình AI; thay bằng 16 clip màu gốc `NARA NAID 28773/28774` (`Unrestricted`, `< 13 MiB/tệp`), hộp kính tối mờ `FX-07` nổi trực tiếp trên tư liệu/bản đồ, và 4 bản đồ động chuẩn `CH-12` (`descend_from` / `push`, `tracks`, `zones`, đọc hiểu ngay khi tắt tiếng).
+  2. Tách `.srt` xuất kèm thành `build/strategic-hamlet-program-1962-1963_CC_youtube.srt` để trình phát chỉ hiển thị một lớp phụ đề cháy cứng duy nhất; nâng cấp nhạc nền đủ 5 chặng xuyên suốt (`BGM-08` mở `13 dB` ở SC-1..4, `BGM-19` take 1 `13 dB` ở SC-5..8, `BGM-19b` take 3 `12 dB` ở SC-9..11, `BGM-09` `13 dB` ở SC-13..17, `BGM-11` `12 dB` ở SC-19), đo **`−14.6 LUFS` / `−1.3 dBTP`**, **0 FLAG**.
+  3. Chạy `vidkit video-make --quality final --workers 8` và remux nhạc 5 chặng cho tệp `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` (`206,086,086` bytes, `sha256_12: 17fe950e7f32`, `502.70 s` / `15.077` frames) đạt **0 FLAG** (`AU-1/2/4/5`, `VI-1/2/3`, `MO-0` đều PASS). Tối ưu worker đo được trên máy 12 CPU là `--workers 8` (`420.5 s` / `35.8 fps`).
+  4. Cập nhật quy chuẩn bản đồ `CH-12` (tự hiểu khi tắt tiếng + có animation) trong `Channel/Editorial-and-Trust.md`, `Channel/README.md`, `rules/03_STYLE_GUIDE.md`, `WORKFLOW_06` và `write-storyboard/SKILL.md`, đồng thời tạo 3 proposal màn hình mở tập điện ảnh dùng chung (`A / B / C`) chờ Owner chọn.
+- **Unchecked:** Owner chọn mẫu Title Screen mở tập (`A / B / C`) để đóng gói thành screen dùng chung trong `vidkit` và cập nhật riêng `SC-3`; kiểm âm thanh 5 chặng BGM + bản dựng trên điện thoại thật; chốt quyền `VA-06..10` và ký `HG-3`.
+- **Blocker:** Chờ Nathan (Owner) chọn mẫu Title Screen (`A / B / C`), nghe thử nhạc nền mới và quyết định quyền ảnh `VA-06..10` tại `HG-3`.
+- **Next action:** Sau khi Nathan chọn Title Screen (`A / B / C`), cài screen dùng chung vào `tools/vidkit/`, xuất thử riêng `SC-3` bằng `video-scene` để duyệt, rồi ghép và hoàn tất `HG-3`.

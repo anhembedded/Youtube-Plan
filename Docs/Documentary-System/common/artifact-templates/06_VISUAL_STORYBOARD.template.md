@@ -73,3 +73,6 @@ Các khung hình mẫu, sơ đồ đồ họa dữ liệu hoặc bố cục th�
 - [ ] `[QG6-CRIT-4]` Sound design specifies 4 distinct acoustic layers and targets −14 LUFS mastering.
 - [ ] `[QG6-CRIT-5]` Strategic silences are specified and placed per Blueprint Module 5; a silence without a room tone is marked deliberate.
 - [ ] `[QG6-CRIT-6]` Two genuinely different treatments shown for the opening and the climax shots with the recommended one marked, and the difference from the last two videos stated.
+
+- [ ] `[QG6-CRIT-9]` Với phim dài AMN-13, ghi kết quả tìm hoặc thay tư liệu, đường dẫn đoạn storyboard chạy có giọng, timecode và kết luận kiểm nhịp theo WORKFLOW_06.
+- [ ] `[QG6-CRIT-10]` Với phim dài AMN-13, mở thử file nguồn và file hình/phim đã chọn trong thư mục video. Gắn đường dẫn, mã nguồn và tình trạng quyền vào shot, hoặc ghi file thay thế đã chọn.

@@ -2,151 +2,122 @@
   "lang": "en",
   "tail": 20.0,
   "pictures": {
-    "VA-101": "VA-101_S01_layout.jpg",
-    "VA-102": "VA-102_S02_layout.jpg",
-    "VA-103": "VA-103_S03_layout.jpg",
-    "VA-104": "VA-104_S04_layout.jpg",
-    "VA-105": "VA-105_S05_layout.jpg",
-    "VA-106": "VA-106_S06_layout.jpg",
-    "VA-107": "VA-107_S07_layout.jpg",
-    "VA-108": "VA-108_S08_layout.jpg",
-    "VA-109": "VA-109_S09_layout.jpg",
-    "VA-110": "VA-110_S10_layout.jpg",
-    "VA-111": "VA-111_S11_layout.jpg",
-    "VA-112": "VA-112_S12_layout.jpg",
-    "VA-113": "VA-113_S13_layout.jpg",
-    "VA-114": "VA-114_S14_layout.jpg",
-    "VA-115": "VA-115_S15_layout.jpg",
-    "VA-116": "VA-116_S16_layout.jpg",
-    "VA-117": "VA-117_S17_layout.jpg",
-    "VA-118": "VA-118_S18_layout.jpg",
-    "VA-119": "VA-119_S19_layout.jpg",
-    "VA-120": "VA-120_S20_layout.jpg",
-    "VA-121": "VA-121_S21_layout.jpg",
-    "VA-122": "VA-122_S22_layout.jpg",
-    "VA-123": "VA-123_S23_layout.jpg",
-    "VA-124": "VA-124_S24_layout.jpg",
-    "VA-125": "VA-125_S25_layout.jpg",
-    "VA-126": "VA-126_S26_layout.jpg",
-    "VA-127": "VA-127_S27_layout.jpg",
-    "VA-128": "VA-128_S28_layout.jpg",
-    "VA-129": "VA-129_S29_layout.jpg",
-    "VA-130": "VA-130_S30_layout.jpg",
-    "VA-131": "VA-131_S31_layout.jpg",
-    "VA-132": "VA-132_S32_layout.jpg",
-    "VA-133": "VA-133_S33_layout.jpg",
-    "VA-134": "VA-134_S34_layout.jpg",
-    "VA-135": "VA-135_S35_layout.jpg",
-    "VA-136": "VA-136_S36_layout.jpg",
-    "VA-137": "VA-137_S37_layout.jpg",
-    "VA-138": "VA-138_S38_layout.jpg",
-    "VA-139": "VA-139_S39_layout.jpg",
-    "VA-140": "VA-140_S40_layout.jpg",
-    "VA-141": "VA-141_S41_layout.jpg",
-    "VA-142": "VA-142_S42_layout.jpg",
-    "VA-143": "VA-143_S43_layout.jpg",
-    "VA-144": "VA-144_S44_layout.jpg",
-    "VA-145": "VA-145_S45_layout.jpg",
-    "VA-146": "VA-146_S46_layout.jpg",
-    "VA-147": "VA-147_S47_layout.jpg",
-    "VA-148": "VA-148_S48_layout.jpg",
-    "VA-149": "VA-149_S49_layout.jpg",
-    "VA-150": "VA-150_S50_layout.jpg",
-    "VA-151": "VA-151_S51_layout.jpg",
-    "VA-152": "VA-152_S52_layout.jpg",
-    "VA-153": "VA-153_S53_layout.jpg",
-    "VA-154": "VA-154_S54_layout.jpg",
-    "VA-155": "VA-155_S55_layout.jpg",
-    "VA-156": "VA-156_S56_layout.jpg",
-    "VA-157": "VA-157_S57_layout.jpg",
-    "VA-158": "VA-158_S58_layout.jpg",
-    "VA-159": "VA-159_S59_layout.jpg",
-    "VA-160": "VA-160_S60_layout.jpg",
-    "VA-161": "VA-161_S61_layout.jpg",
-    "VA-162": "VA-162_S62_layout.jpg",
-    "VA-163": "VA-163_S63_layout.jpg",
-    "VA-164": "VA-164_S64_layout.jpg",
-    "VA-165": "VA-165_S65_layout.jpg",
-    "VA-166": "VA-166_S66_layout.jpg",
-    "VA-167": "VA-167_S67_layout.jpg",
-    "VA-168": "VA-168_S68_layout.jpg",
-    "VA-169": "VA-169_S69_layout.jpg",
-    "VA-170": "VA-170_S70_layout.jpg",
-    "VA-171": "VA-171_S71_layout.jpg",
-    "VA-172": "VA-172_S72_layout.jpg",
-    "VA-173": "VA-173_S73_layout.jpg",
-    "VA-180": "VA-180_S80_layout.jpg",
-    "VA-181": "VA-181_S81_layout.jpg",
-    "VA-182": "VA-182_S82_layout.jpg",
-    "VA-183": "VA-183_S83_layout.jpg",
-    "VA-184": "VA-184_S84_layout.jpg",
-    "VA-185": "VA-185_S85_layout.jpg",
-    "VA-186": "VA-186_S86_layout.jpg",
-    "VA-174": "VA-174_S74_layout.jpg",
-    "VA-175": "VA-175_S75_layout.jpg",
-    "VA-176": "VA-176_S76_layout.jpg",
-    "VA-177": "VA-177_S77_layout.jpg",
-    "VA-178": "VA-178_S78_layout.jpg",
-    "VA-179": "VA-179_S79_layout.jpg",
-    "VA-187": "VA-187_S87_layout.jpg",
-    "VA-188": "VA-188_S88_layout.jpg",
-    "VA-189": "VA-189_S89_layout.jpg",
-    "VA-190": "VA-190_S90_layout.jpg",
-    "VA-191": "VA-191_S91_layout.jpg",
-    "VA-192": "VA-192_S92_layout.jpg"
+    "VA-00": "VA-00_backdrop.png",
+    "VA-06": "VA-06_NARA_348663381.jpg",
+    "VA-06-col": "VA-06_col.png",
+    "VA-09f": "VA-09_framed.png",
+    "VA-16": "VA-16_Pentagon_Papers_p1.jpg",
+    "VA-04-fence": "VA-04_fence-schematic.png",
+    "VA-04-scope": "VA-04_scope-cuchi.png",
+    "VA-04-decree": "VA-04_decree-11ttp-plate.png",
+    "VA-04-model": "VA-04_operational-model.png",
+    "VA-04-chain": "VA-04_admin-chain.png",
+    "VA-04-cuchi-col": "VA-04_layout-cuchi.png",
+    "VA-04-vl-col": "VA-04_layout-vinhlong.png",
+    "VA-04-vl-wide": "VA-04_layout-vinhlong-wide.png",
+    "VA-04-taylor": "VA-04_taylor-comparison.png",
+    "VA-04-longan": "VA-04_longan-gap.png",
+    "VA-04-survey-col": "VA-04_survey-demand.png",
+    "VA-04-sources": "VA-04_selected-sources.png",
+    "VA-04-end": "VA-04_end-screen.png",
+    "VA-07": "VA-07_NARA_348663363.jpg",
+    "VA-08": "VA-08_NARA_348663365.jpg",
+    "VA-10": "VA-10_NARA_348663361.jpg",
+    "VA-04-s21": "VA-04_s21_local-defense.png",
+    "VA-04-s22": "VA-04_s22_perimeter-rings.png",
+    "VA-04-s24": "VA-04_s24_zone3-part1.png",
+    "VA-04-s25": "VA-04_s25_zone3-part2.png",
+    "VA-04-s26": "VA-04_s26_local-admin.png",
+    "VA-04-s27": "VA-04_s27_services-link.png",
+    "VA-04-s28": "VA-04_s28_admin-chain.png",
+    "VA-09": "VA-09_NARA_348663371.jpg"
   },
   "sound_levels": {
-    "AMB-FIELD": -23,
-    "SFX-25": -23,
-    "SFX-28": -26
+    "AMB-FIELD": -17,
+    "SFX-25": -17,
+    "SFX-28": -14
   },
   "scenes": [
     {
       "name": "SC-1",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c1_fence": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 401.0,
+              "y": 284.0,
+              "w": 730.0
+            },
+            {
+              "t": {
+                "say": "Beside it"
+              },
+              "x": 461.0,
+              "y": 310.0,
+              "w": 610.0
+            }
+          ]
+        },
+        "c1_ditch": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": {
+                "say": "Beside it"
+              },
+              "x": 270.0,
+              "y": 345.0,
+              "w": 470.0
+            },
+            {
+              "t": "end",
+              "x": 365.0,
+              "y": 290.0,
+              "w": 410.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-101",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c1_fence",
+          "picture": "VA-06",
           "span": [
             0.0,
-            2.918
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Beside it"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-102",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c1_ditch",
+          "picture": "VA-06",
           "span": [
-            2.918,
-            6.42
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Beside it"
+            },
+            "end"
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-103",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            6.42,
-            9.338
-          ],
-          "max_zoom": 1.035
-        },
-        {
-          "fx": "FX-01",
-          "picture": "VA-104",
-          "dz": 0.004,
-          "span": [
-            9.338,
+            0.0,
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "CỦ CHI · 3 MARCH 1962 · Arthur Z. Gardiner · Truman Library 2014-1951 · NARA 348663381",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "AMB-FIELD",
@@ -155,47 +126,132 @@
           "loop": true,
           "fade": [
             0.2,
-            0.3
+            0.4
           ]
         }
-      ]
+      ],
+      "music": {
+        "id": "BGM-08",
+        "below_db": 13,
+        "fade": [
+          0.5,
+          1.0
+        ],
+        "until": 52.53
+      }
     },
     {
       "name": "SC-3",
-      "source": "Editorial layout preview · Where They Stood",
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-105",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c3_gate",
+          "picture": "VA-07",
           "span": [
             0.0,
-            5.926
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "How would"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-106",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            5.926,
-            11.852
+            0.0,
+            {
+              "say": "How would"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi Inauguration · 3 Mar 1962 · NARA 348663363 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-107",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            11.852,
+            0.0,
+            {
+              "say": "How would"
+            }
+          ],
+          "column": [
+            0.04,
+            0.56
+          ],
+          "y": 0.58,
+          "size": 32,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "EPISODE 1 · 1962–1963",
+              "style": "accent"
+            },
+            {
+              "text": "THE STRATEGIC HAMLET PROGRAM",
+              "style": "title"
+            },
+            {
+              "text": "Defense · Local Government · Services",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3_crowd",
+          "picture": "VA-09",
+          "span": [
+            {
+              "say": "How would"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "How would"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi Inauguration · 3 Mar 1962 · NARA 348663371 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-09",
+          "span": [
+            {
+              "say": "How would"
+            },
+            "end"
+          ],
+          "y": 0.25,
+          "size": 44,
+          "column": [
+            0.12,
+            0.88
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "How would reorganizing a hamlet help control the countryside?",
+              "style": "title"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -207,64 +263,312 @@
             0.3
           ]
         }
-      ]
+      ],
+      "cameras": {
+        "c3_gate": {
+          "picture": "VA-07",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 400.0,
+              "y": 295.0,
+              "w": 770.0
+            },
+            {
+              "t": {
+                "say": "How would"
+              },
+              "x": 400.0,
+              "y": 285.0,
+              "w": 660.0
+            }
+          ]
+        },
+        "c3_crowd": {
+          "picture": "VA-09",
+          "keys": [
+            {
+              "t": {
+                "say": "How would"
+              },
+              "x": 400.0,
+              "y": 295.0,
+              "w": 760.0
+            },
+            {
+              "t": "end",
+              "x": 420.0,
+              "y": 285.0,
+              "w": 670.0
+            }
+          ]
+        }
+      }
     },
     {
       "name": "SC-4",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c4_wide": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 383.0,
+              "y": 284.0,
+              "w": 710.0
+            },
+            {
+              "t": {
+                "say": "In a separate"
+              },
+              "x": 383.0,
+              "y": 284.0,
+              "w": 766.0
+            }
+          ]
+        },
+        "c4_scope": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": {
+                "say": "The photograph"
+              },
+              "x": 383.0,
+              "y": 284.0,
+              "w": 766.0
+            },
+            {
+              "t": "end",
+              "x": 420.0,
+              "y": 310.0,
+              "w": 620.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-108",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c4_wide",
+          "picture": "VA-06",
           "span": [
             0.0,
-            5.251
+            {
+              "say": "In a separate"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            0.0,
+            {
+              "say": "In a separate"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
           "fx": "FX-01",
-          "picture": "VA-109",
-          "dz": 0.004,
+          "picture": "VA-00",
+          "dz": 0.0,
           "span": [
-            5.251,
-            9.627
+            {
+              "say": "In a separate"
+            },
+            {
+              "say": "The photograph",
+              "plus": 0.35
+            }
           ],
-          "max_zoom": 1.035
+          "source": "backdrop"
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-110",
-          "dz": 0.004,
+          "fx": "FX-08",
+          "style": "plate",
           "span": [
-            9.627,
-            14.878
+            {
+              "say": "In a separate"
+            },
+            {
+              "say": "The photograph",
+              "plus": 0.35
+            }
           ],
-          "max_zoom": 1.035
+          "window": [
+            105.6,
+            107.6,
+            10.2,
+            11.7
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Củ Chi District",
+              "lon": 106.49,
+              "lat": 11.0,
+              "side": "left",
+              "tier": "major"
+            }
+          ],
+          "zones": [
+            {
+              "lon": 106.49,
+              "lat": 11.0,
+              "radius_km": 14,
+              "label": "Pilot District",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ],
+          "push": 0.06,
+          "fig": "",
+          "footer": "District level only · hamlet coordinates unmapped",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "look": "dark",
+          "fill": true,
+          "label_scale": 1.35,
+          "subtitle_top": 0.78,
+          "descend_from": [
+            104.2,
+            108.6,
+            9.4,
+            12.6
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-111",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            14.878,
-            19.254
+            {
+              "say": "In a separate"
+            },
+            {
+              "say": "The photograph"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "FIELD REPORT",
+          "country": "",
+          "text": "RAND RM-3208-ARPA · Donnell & Hickey (1962)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-112",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            19.254,
+            {
+              "say": "In a separate"
+            },
+            {
+              "say": "The photograph"
+            }
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "RAND RM-3208 · EARLY 1962",
+              "style": "accent"
+            },
+            {
+              "text": "CỦ CHI: PILOT SURVEY DISTRICT",
+              "style": "title"
+            },
+            {
+              "text": "District identified — individual hamlets unmapped",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4_scope",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "The photograph"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "The photograph"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "The photograph"
+            },
+            "end"
+          ],
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "EVIDENCE SCOPE · ONE SITE",
+              "style": "accent"
+            },
+            {
+              "text": "FENCE & DITCH — NOT FULL LAYOUT",
+              "style": "title"
+            },
+            {
+              "text": "Paired with Donnell & Hickey survey for village demands",
+              "style": "body"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -280,70 +584,279 @@
     },
     {
       "name": "SC-5",
-      "source": "Editorial layout preview · Where They Stood",
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-113",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17d",
+          "from": 0.0,
+          "speed": 0.55,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
             0.0,
-            4.713
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "A British adviser's"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-114",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            4.713,
-            12.253
+            0.0,
+            {
+              "say": "A British adviser's"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-115",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            12.253,
-            16.966
+            0.0,
+            {
+              "say": "A British adviser's"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "VNCH POLICY OUTLINE",
+              "style": "accent"
+            },
+            {
+              "text": "RURAL BASE PROBLEM",
+              "style": "title"
+            },
+            {
+              "text": "Insurgents drew food, labor & intel from villages",
+              "style": "body"
+            },
+            {
+              "text": "File 21758 (via Le & Nguyen, p. 173)",
+              "style": "accent"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-116",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17h",
+          "from": 0.0,
+          "speed": 0.78,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            16.966,
-            21.679
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "A British adviser's"
+            },
+            {
+              "say": "An American policy"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-117",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            21.679,
-            29.219
+            {
+              "say": "A British adviser's"
+            },
+            {
+              "say": "An American policy"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-118",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            29.219,
+            {
+              "say": "A British adviser's"
+            },
+            {
+              "say": "An American policy"
+            }
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "BRITISH ADVISORY DRAFT · FRUS II/51",
+              "style": "accent"
+            },
+            {
+              "text": "SIR ROBERT THOMPSON",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Protect delta communities",
+              "style": "body"
+            },
+            {
+              "text": "Cut off insurgent access & control",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Protect delta",
+              "at": {
+                "say": "set out to protect"
+              }
+            },
+            {
+              "text": "control",
+              "at": {
+                "say": "physical control"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17b",
+          "from": 0.0,
+          "speed": 0.78,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "An American policy"
+            },
+            {
+              "say": "Planners expected"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "An American policy"
+            },
+            {
+              "say": "Planners expected"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "An American policy"
+            },
+            {
+              "say": "Planners expected"
+            }
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "U.S. ASSESSMENT · FRUS II/332 (19 DEC 1962)",
+              "style": "accent"
+            },
+            {
+              "text": "ROGER HILSMAN",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Linked security to local governance & aid",
+              "style": "body"
+            },
+            {
+              "text": "Hoped reforms would win rural support",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "governance & aid",
+              "at": {
+                "say": "linked security"
+              }
+            },
+            {
+              "text": "rural support",
+              "at": {
+                "say": "win rural support"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c5_nhu",
+          "picture": "VA-10",
+          "span": [
+            {
+              "say": "Planners expected"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Planners expected"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Ngô Đình Nhu at Củ Chi Inauguration · 3 Mar 1962 · NARA 348663361 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -357,91 +870,282 @@
         }
       ],
       "music": {
-        "id": "BGM-08",
-        "below_db": 24,
+        "id": "BGM-19",
+        "below_db": 13,
         "fade": [
           1.2,
-          1
+          1.2
         ],
-        "until": 175.744
+        "until": 176.74
+      },
+      "cameras": {
+        "c5_nhu": {
+          "picture": "VA-10",
+          "keys": [
+            {
+              "t": {
+                "say": "Planners expected"
+              },
+              "x": 400.0,
+              "y": 295.0,
+              "w": 770.0
+            },
+            {
+              "t": "end",
+              "x": 400.0,
+              "y": 285.0,
+              "w": 680.0
+            }
+          ]
+        }
       }
     },
     {
       "name": "SC-6",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {},
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-119",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17e",
+          "from": 0.0,
+          "speed": 0.65,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
             0.0,
-            3.835
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Its job was"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-120",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            3.835,
-            10.739
+            0.0,
+            {
+              "say": "Its job was"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-121",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            10.739,
-            14.575
+            0.0,
+            {
+              "say": "Its job was"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "SAIGON · 3 FEBRUARY 1962",
+              "style": "accent"
+            },
+            {
+              "text": "DECREE 11-TTP",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Created inter-ministerial committee (Art. 1–2)",
+              "style": "body"
+            },
+            {
+              "text": "Transcript: Pham Duc Thuan pp. 214–215",
+              "style": "accent"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-122",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18c",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            14.575,
-            18.41
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Its job was"
+            },
+            {
+              "say": "In a later memo"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-123",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            18.41,
-            24.547
+            {
+              "say": "Its job was"
+            },
+            {
+              "say": "In a later memo"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-124",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            24.547,
-            29.149
+            {
+              "say": "Its job was"
+            },
+            {
+              "say": "In a later memo"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "DECREE 11-TTP · NATIONAL SCOPE",
+              "style": "accent"
+            },
+            {
+              "text": "ARTICLE 2 & ARTICLE 6",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Draft a national plan (Art. 2)",
+              "style": "body"
+            },
+            {
+              "text": "Provincial committees led by chiefs (Art. 6)",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "national plan",
+              "at": {
+                "say": "Its job was"
+              }
+            },
+            {
+              "text": "led by chiefs",
+              "at": {
+                "say": "The decree also"
+              }
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-125",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18a",
+          "from": 0.0,
+          "speed": 0.9,
+          "fit": "cover",
+          "push": 0.014,
+          "vignette": 0.25,
           "span": [
-            29.149,
+            {
+              "say": "In a later memo"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In a later memo"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted) · FRUS II/319",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In a later memo"
+            },
+            "end"
+          ],
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "COMMISSIONED vs. APPROVED",
+              "style": "accent"
+            },
+            {
+              "text": "TWO DISTINCT DATES (1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Feb 3: Decree commissioned plan",
+              "style": "body"
+            },
+            {
+              "text": "Early Aug: Formal approval (Taylor memo)",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Early Aug:",
+              "at": {
+                "say": "early August"
+              }
+            },
+            {
+              "text": "Decree commissioned",
+              "at": {
+                "say": "February decree"
+              }
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -461,94 +1165,490 @@
     },
     {
       "name": "SC-7",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c7_va08": {
+          "picture": "VA-08",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 400.0,
+              "y": 300.0,
+              "w": 780.0
+            },
+            {
+              "t": {
+                "say": "Planning guidelines"
+              },
+              "x": 420.0,
+              "y": 290.0,
+              "w": 660.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-126",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c7_va08",
+          "picture": "VA-08",
           "span": [
             0.0,
-            5.828
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Planning guidelines"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-127",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            5.828,
-            11.656
+            0.0,
+            {
+              "say": "Planning guidelines"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663365 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-128",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17h",
+          "from": 0.0,
+          "speed": 0.8,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            11.656,
-            18.456
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Planning guidelines"
+            },
+            {
+              "say": "Donnell and Hickey"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-129",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            18.456,
-            24.284
+            {
+              "say": "Planning guidelines"
+            },
+            {
+              "say": "Donnell and Hickey"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-130",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            24.284,
-            30.112
+            {
+              "say": "Planning guidelines"
+            },
+            {
+              "say": "Donnell and Hickey"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.53,
+            0.96
+          ],
+          "y": 0.14,
+          "size": 30,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "3RD TACTICAL ZONE · 16 MAR 1962",
+              "style": "accent"
+            },
+            {
+              "text": "TWO HAMLET TYPES",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Strategic: secure zones",
+              "style": "body"
+            },
+            {
+              "text": "Fighting: contested front lines",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Strategic:",
+              "at": {
+                "say": "between ordinary"
+              }
+            },
+            {
+              "text": "Fighting:",
+              "at": {
+                "say": "fighting hamlets"
+              }
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-131",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18e",
+          "from": 0.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            30.112,
-            36.912
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Donnell and Hickey"
+            },
+            {
+              "say": "Inside the hamlet"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-132",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            36.912,
-            42.74
+            {
+              "say": "Donnell and Hickey"
+            },
+            {
+              "say": "Inside the hamlet"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted · Context)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-133",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            42.74,
+            {
+              "say": "Donnell and Hickey"
+            },
+            {
+              "say": "Inside the hamlet"
+            }
+          ],
+          "column": [
+            0.53,
+            0.96
+          ],
+          "y": 0.14,
+          "size": 30,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "RAND RM-3208-ARPA (1962)",
+              "style": "accent"
+            },
+            {
+              "text": "SCATTERED HOUSEHOLDS",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Regrouped inside perimeter to varying extents",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17g",
+          "from": 0.0,
+          "speed": 1.0,
+          "fit": "cover",
+          "push": 0.015,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Inside the hamlet"
+            },
+            {
+              "say": "First came"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Inside the hamlet"
+            },
+            {
+              "say": "First came"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Inside the hamlet"
+            },
+            {
+              "say": "First came"
+            }
+          ],
+          "column": [
+            0.53,
+            0.96
+          ],
+          "y": 0.14,
+          "size": 30,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "RAND RM-3208-ARPA · PP. 4–9",
+              "style": "accent"
+            },
+            {
+              "text": "THREE-PART SYSTEM",
+              "style": "title"
+            },
+            {
+              "text": "Defense · Administration · Services",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17f",
+          "from": 0.0,
+          "speed": 0.78,
+          "fit": "cover",
+          "focus": [
+            0.42,
+            0.5
+          ],
+          "push": 0.01,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "First came"
+            },
+            {
+              "say": "Beyond the perimeter"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "First came"
+            },
+            {
+              "say": "Beyond the perimeter"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "First came"
+            },
+            {
+              "say": "Beyond the perimeter"
+            }
+          ],
+          "column": [
+            0.56,
+            0.97
+          ],
+          "y": 0.11,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "PILLAR 1 · LOCAL DEFENSE",
+              "style": "accent"
+            },
+            {
+              "text": "INSIDE THE PERIMETER",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Self-Defense Corps: 5–12 men",
+              "style": "body"
+            },
+            {
+              "text": "Republican Youth: warning & guard",
+              "style": "body"
+            },
+            {
+              "text": "Fortifications varied by locality",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Self-Defense Corps",
+              "at": {
+                "say": "a Self-Defense"
+              }
+            },
+            {
+              "text": "Republican Youth",
+              "at": {
+                "say": "Auxiliary warning"
+              }
+            },
+            {
+              "text": "varied by locality",
+              "at": {
+                "say": "while local fortifications"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-18b",
+          "from": 0.0,
+          "speed": 1.0,
+          "fit": "cover",
+          "focus": [
+            0.45,
+            0.45
+          ],
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Beyond the perimeter"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Beyond the perimeter"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Beyond the perimeter"
+            },
+            "end"
+          ],
+          "column": [
+            0.56,
+            0.97
+          ],
+          "y": 0.12,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "OUTER SUPPORT (RAND RM-3208)",
+              "style": "accent"
+            },
+            {
+              "text": "MOBILE REINFORCEMENT",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Mobile Civil Guard units",
+              "style": "body"
+            },
+            {
+              "text": "Regular Army for major attacks",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Mobile Civil Guard",
+              "at": {
+                "say": "Beyond the perimeter"
+              }
+            },
+            {
+              "text": "Regular Army",
+              "at": {
+                "say": "regular army"
+              }
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
           "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "id": "AMB-FIELD",
+          "at": {
+            "say": "Inside the hamlet"
+          },
           "until": "end",
           "loop": true,
           "fade": [
@@ -560,63 +1660,647 @@
     },
     {
       "name": "SC-8",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c8_gate": {
+          "picture": "VA-07",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 400.0,
+              "y": 280.0,
+              "w": 760.0
+            },
+            {
+              "t": {
+                "say": "On March sixteenth"
+              },
+              "x": 400.0,
+              "y": 295.0,
+              "w": 620.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-134",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c8_gate",
+          "picture": "VA-07",
           "span": [
             0.0,
-            11.342
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "On March sixteenth"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-135",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            11.342,
-            22.684
+            0.0,
+            {
+              "say": "On March sixteenth"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "CEREMONY GATE",
+          "country": "",
+          "text": "Củ Chi Inauguration · 3 Mar 1962 · NARA 348663363 (Not a checkpoint)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-136",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            22.684,
-            34.027
+            0.0,
+            {
+              "say": "On March sixteenth"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.56,
+            0.97
+          ],
+          "y": 0.14,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "POPULATION CONTROL",
+              "style": "accent"
+            },
+            {
+              "text": "CONTROLLING MOVEMENT",
+              "style": "title"
+            },
+            {
+              "text": "Photo: Cu Chi inauguration ceremony",
+              "style": "body"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-137",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18c",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "cover",
+          "push": 0.015,
+          "vignette": 0.25,
           "span": [
-            34.027,
-            47.259
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "On March sixteenth"
+            },
+            {
+              "say": "Directives also"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-138",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            47.259,
+            {
+              "say": "On March sixteenth"
+            },
+            {
+              "say": "Directives also"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "On March sixteenth"
+            },
+            {
+              "say": "Directives also"
+            }
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.11,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "3RD TACTICAL ZONE · 16 MAR 1962",
+              "style": "accent"
+            },
+            {
+              "text": "HOUSEHOLD & ID RULES",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Family censuses & ID cards",
+              "style": "body"
+            },
+            {
+              "text": "Evening curfews",
+              "style": "body"
+            },
+            {
+              "text": "Via Pham Duc Thuan pp. 63–64",
+              "style": "accent"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Family censuses",
+              "at": {
+                "say": "specified family"
+              }
+            },
+            {
+              "text": "ID cards",
+              "at": {
+                "say": "identification cards"
+              }
+            },
+            {
+              "text": "curfews",
+              "at": {
+                "say": "identification cards",
+                "plus": 1.1
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17a",
+          "from": 0.0,
+          "speed": 1.0,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Directives also"
+            },
+            {
+              "say": "Second came"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Directives also"
+            },
+            {
+              "say": "Second came"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Directives also"
+            },
+            {
+              "say": "Second came"
+            }
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.11,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "3RD TACTICAL ZONE DIRECTIVE",
+              "style": "accent"
+            },
+            {
+              "text": "FOOD & ROUTE CONTROLS",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Checkpoints & surprise patrols",
+              "style": "body"
+            },
+            {
+              "text": "Controls on rice & food",
+              "style": "body"
+            },
+            {
+              "text": "Scope: One tactical zone only",
+              "style": "accent"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Checkpoints",
+              "at": {
+                "say": "Directives also"
+              }
+            },
+            {
+              "text": "rice & food",
+              "at": {
+                "say": "controls on moving"
+              }
+            },
+            {
+              "text": "One tactical zone only",
+              "at": {
+                "say": "Those rules reflected"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17b",
+          "from": 0.0,
+          "speed": 1.0,
+          "fit": "cover",
+          "focus": [
+            0.5,
+            0.55
+          ],
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Second came"
+            },
+            {
+              "say": "Third came"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Second came"
+            },
+            {
+              "say": "Third came"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Second came"
+            },
+            {
+              "say": "Third came"
+            }
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.12,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "PILLAR 2 · LOCAL ADMINISTRATION",
+              "style": "accent"
+            },
+            {
+              "text": "HAMLET GOVERNANCE",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Hamlet chief & council",
+              "style": "body"
+            },
+            {
+              "text": "Specialized assistants",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Hamlet chief",
+              "at": {
+                "say": "a hamlet chief"
+              }
+            },
+            {
+              "text": "Specialized assistants",
+              "at": {
+                "say": "a hamlet chief",
+                "plus": 1.2
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17j",
+          "from": 0.0,
+          "speed": 0.9,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Third came"
+            },
+            {
+              "say": "Above the hamlet"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Third came"
+            },
+            {
+              "say": "Above the hamlet"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Third came"
+            },
+            {
+              "say": "Above the hamlet"
+            }
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.11,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "PILLAR 3 · RURAL SERVICES",
+              "style": "accent"
+            },
+            {
+              "text": "VISITING TEAMS & LINK",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Health, ag. credit & schedules",
+              "style": "body"
+            },
+            {
+              "text": "Defense > Governance > Aid",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Health, ag. credit",
+              "at": {
+                "say": "visiting teams"
+              }
+            },
+            {
+              "text": "schedules",
+              "at": {
+                "say": "who also organized"
+              }
+            },
+            {
+              "text": "Defense > Governance > Aid",
+              "at": {
+                "say": "Defense was meant"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17e",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "cover",
+          "focus": [
+            0.4,
+            0.45
+          ],
+          "push": 0.014,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Above the hamlet"
+            },
+            {
+              "say": "At the end"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Above the hamlet"
+            },
+            {
+              "say": "At the end"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Above the hamlet"
+            },
+            {
+              "say": "At the end"
+            }
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.11,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "ADMINISTRATIVE CHAIN",
+              "style": "accent"
+            },
+            {
+              "text": "PROVINCE > DISTRICT > COMMUNE",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Province role: Decree 11-TTP, Art. 6",
+              "style": "body"
+            },
+            {
+              "text": "Districts & communes: Le & Nguyen p. 174",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "Decree 11-TTP",
+              "at": {
+                "say": "Above the hamlet"
+              }
+            },
+            {
+              "text": "Districts & communes",
+              "at": {
+                "say": "Vietnamese researchers"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17c",
+          "from": 0.0,
+          "speed": 0.65,
+          "fit": "cover",
+          "focus": [
+            0.45,
+            0.45
+          ],
+          "push": 0.015,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "At the end"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "At the end"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative labor)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "At the end"
+            },
+            "end"
+          ],
+          "column": [
+            0.56,
+            0.97
+          ],
+          "y": 0.14,
+          "size": 29,
+          "opacity": 0.9,
+          "panel": true,
+          "lines": [
+            {
+              "text": "AT THE END OF THE CHAIN",
+              "style": "accent"
+            },
+            {
+              "text": "HAMLET RESIDENTS",
+              "style": "title"
+            },
+            {
+              "text": "Asked for labor & materials",
+              "style": "body"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "id": "AMB-FIELD",
           "at": 0,
           "until": "end",
           "loop": true,
@@ -629,50 +2313,306 @@
     },
     {
       "name": "SC-9",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c9_crowd": {
+          "picture": "VA-09",
+          "keys": [
+            {
+              "t": {
+                "say": "The record gives us"
+              },
+              "x": 400.0,
+              "y": 295.0,
+              "w": 770.0
+            },
+            {
+              "t": "end",
+              "x": 410.0,
+              "y": 280.0,
+              "w": 660.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
           "fx": "FX-01",
-          "picture": "VA-139",
-          "dz": 0.004,
+          "picture": "VA-00",
+          "dz": 0.0,
           "span": [
             0.0,
-            5.696
+            {
+              "say": "The farmers they spoke",
+              "plus": 0.3
+            }
           ],
-          "max_zoom": 1.035
+          "source": "backdrop"
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-140",
-          "dz": 0.004,
+          "fx": "FX-08",
+          "style": "plate",
           "span": [
-            5.696,
-            11.392
+            0.0,
+            {
+              "say": "The farmers they spoke",
+              "plus": 0.3
+            }
           ],
-          "max_zoom": 1.035
+          "window": [
+            104.3,
+            108.3,
+            9.4,
+            12.2
+          ],
+          "border_policy": "dashed",
+          "push": -0.09,
+          "places": [
+            {
+              "name": "Củ Chi",
+              "lon": 106.49,
+              "lat": 11.0,
+              "side": "left",
+              "tier": "major"
+            },
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Vĩnh Long",
+              "lon": 105.97,
+              "lat": 10.25,
+              "side": "left",
+              "tier": "major"
+            }
+          ],
+          "fig": "",
+          "footer": "Early 1962 selected areas · not nationwide",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "look": "dark",
+          "fill": true,
+          "label_scale": 1.35,
+          "subtitle_top": 0.78,
+          "zones": [
+            {
+              "lon": 106.49,
+              "lat": 11.0,
+              "radius_km": 18,
+              "label": "",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            },
+            {
+              "lon": 105.97,
+              "lat": 10.25,
+              "radius_km": 18,
+              "label": "",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.49,
+                  11.0
+                ],
+                [
+                  105.97,
+                  10.25
+                ]
+              ],
+              "kind": "arc",
+              "label": "Surveyed sites"
+            }
+          ],
+          "route_span": [
+            0.3,
+            4.2
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-141",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            11.392,
-            16.138
+            0.0,
+            {
+              "say": "The farmers they spoke"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "SURVEY SCOPE",
+          "country": "",
+          "text": "RAND RM-3208-ARPA · Early 1962 selected areas",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-142",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            16.138,
+            0.0,
+            {
+              "say": "The farmers they spoke"
+            }
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "SURVEY SCOPE · NOT NATIONWIDE",
+              "style": "accent"
+            },
+            {
+              "text": "SELECTED EARLY SITES ONLY",
+              "style": "title"
+            },
+            {
+              "text": "Củ Chi, Vĩnh Long & a few delta hamlets (1962)",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-18e",
+          "from": 0.0,
+          "speed": 0.9,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "The farmers they spoke"
+            },
+            {
+              "say": "The record gives us"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "The farmers they spoke"
+            },
+            {
+              "say": "The record gives us"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted · Rural context)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "The farmers they spoke"
+            },
+            {
+              "say": "The record gives us"
+            }
+          ],
+          "column": [
+            0.56,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "FARMERS INTERVIEWED (RAND RM-3208)",
+              "style": "accent"
+            },
+            {
+              "text": "Time · Crops · Pay",
+              "style": "title"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c9_crowd",
+          "picture": "VA-09",
+          "span": [
+            {
+              "say": "The record gives us"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "The record gives us"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi Inauguration · 3 Mar 1962 · NARA 348663371 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "The record gives us"
+            },
+            "end"
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "IDENTIFICATION LIMIT",
+              "style": "accent"
+            },
+            {
+              "text": "Cannot match ceremony photos to farmers in report",
+              "style": "body"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -684,74 +2624,209 @@
             0.3
           ]
         }
-      ]
+      ],
+      "music": {
+        "id": "BGM-19b",
+        "below_db": 12,
+        "fade": [
+          1.2,
+          1.5
+        ],
+        "until": 71.35
+      }
     },
     {
       "name": "SC-10",
-      "source": "Editorial layout preview · Where They Stood",
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-143",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18e",
+          "from": 0.0,
+          "speed": 0.65,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
             0.0,
-            4.763
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "They also describe"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-144",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            4.763,
-            8.845
+            0.0,
+            {
+              "say": "They also describe"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-145",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            8.845,
-            13.608
+            0.0,
+            {
+              "say": "They also describe"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "RAND RM-3208-ARPA · P. 11",
+              "style": "accent"
+            },
+            {
+              "text": "45–90 DAYS · TET BREAK",
+              "style": "title"
+            },
+            {
+              "text": "Mid-December to mid-March compulsory work",
+              "style": "body"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-146",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18a",
+          "from": 0.0,
+          "speed": 0.95,
+          "fit": "cover",
+          "push": 0.014,
+          "vignette": 0.25,
           "span": [
-            13.608,
-            18.37
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "They also describe"
+            },
+            {
+              "say": "Some farmers blamed"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-147",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            18.37,
-            22.452
+            {
+              "say": "They also describe"
+            },
+            {
+              "say": "Some farmers blamed"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-148",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            22.452,
+            {
+              "say": "They also describe"
+            },
+            {
+              "say": "Some farmers blamed"
+            }
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "MATERIAL CONTRIBUTIONS (P. 11)",
+              "style": "accent"
+            },
+            {
+              "text": "Bamboo & construction materials",
+              "style": "title"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17j",
+          "from": 0.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Some farmers blamed"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Some farmers blamed"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Some farmers blamed"
+            },
+            "end"
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "CROP SCHEDULE CONFLICT · P. 11",
+              "style": "accent"
+            },
+            {
+              "text": "TOBACCO CROP DAMAGE",
+              "style": "title"
+            },
+            {
+              "text": "Blamed by some farmers (other causes noted)",
+              "style": "body"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -763,74 +2838,203 @@
             0.3
           ]
         }
-      ]
+      ],
+      "cameras": {}
     },
     {
       "name": "SC-11",
-      "source": "Editorial layout preview · Where They Stood",
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-149",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18d",
+          "from": 0.0,
+          "speed": 0.78,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
             0.0,
-            3.716
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Local officials said"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-150",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            3.716,
-            9.663
+            0.0,
+            {
+              "say": "Local officials said"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28774 (Unrestricted · Illustrative distance)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-151",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            9.663,
-            13.379
+            0.0,
+            {
+              "say": "Local officials said"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "SEPARATE CASE · RAND RM-3208 P. 12",
+              "style": "accent"
+            },
+            {
+              "text": "UP TO 100 KM AWAY",
+              "style": "title"
+            },
+            {
+              "text": "Groups sent to build in other hamlets",
+              "style": "body"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-152",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17k",
+          "from": 0.0,
+          "speed": 0.95,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            13.379,
-            17.096
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Local officials said"
+            },
+            {
+              "say": "Interviewed separately"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-153",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            17.096,
-            22.299
+            {
+              "say": "Local officials said"
+            },
+            {
+              "say": "Interviewed separately"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-154",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            22.299,
+            {
+              "say": "Local officials said"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.04,
+            0.48
+          ],
+          "y": 0.58,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "LOCAL OFFICIALS' ACCOUNT",
+              "style": "accent"
+            },
+            {
+              "text": "10 PIASTRES / DAY + LUNCH",
+              "style": "title"
+            },
+            {
+              "text": "RAND RM-3208-ARPA, p. 12",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17c",
+          "from": 0.0,
+          "speed": 0.95,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Interviewed separately"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Interviewed separately"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted) · Data: RAND RM-3208 p. 12",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Interviewed separately"
+            },
+            "end"
+          ],
+          "column": [
+            0.52,
+            0.96
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "FARMERS (SEPARATE)",
+              "style": "accent"
+            },
+            {
+              "text": "NEITHER MONEY NOR FOOD",
+              "style": "title"
+            },
+            {
+              "text": "Disagreement left unresolved",
+              "style": "body"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -842,84 +3046,373 @@
             0.3
           ]
         }
-      ]
+      ],
+      "cameras": {}
     },
     {
       "name": "SC-13",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c13_cuchi": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": {
+                "say": "The fence at Củ Chi"
+              },
+              "x": 383.0,
+              "y": 284.0,
+              "w": 766.0
+            },
+            {
+              "t": {
+                "say": "A count of completed"
+              },
+              "x": 405.0,
+              "y": 295.0,
+              "w": 660.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
           "fx": "FX-01",
-          "picture": "VA-155",
-          "dz": 0.004,
+          "picture": "VA-00",
+          "dz": 0.0,
           "span": [
             0.0,
-            3.941
+            {
+              "say": "An American diplomatic",
+              "plus": 0.4
+            }
           ],
-          "max_zoom": 1.035
+          "source": "backdrop"
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-156",
-          "dz": 0.004,
+          "fx": "FX-08",
+          "style": "plate",
           "span": [
-            3.941,
-            7.881
+            0.0,
+            {
+              "say": "An American diplomatic",
+              "plus": 0.4
+            }
           ],
-          "max_zoom": 1.035
+          "descend_from": [
+            104.2,
+            108.8,
+            9.0,
+            12.6
+          ],
+          "window": [
+            105.0,
+            107.2,
+            9.6,
+            11.4
+          ],
+          "border_policy": "dashed",
+          "places": [
+            {
+              "name": "Củ Chi",
+              "lon": 106.49,
+              "lat": 11.0,
+              "side": "right",
+              "tier": "minor"
+            },
+            {
+              "name": "Vĩnh Long",
+              "lon": 105.97,
+              "lat": 10.25,
+              "side": "left",
+              "tier": "major"
+            }
+          ],
+          "fig": "MEKONG DELTA",
+          "footer": "Regional variation · Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "look": "dark",
+          "fill": true,
+          "label_scale": 1.35,
+          "subtitle_top": 0.78,
+          "push": 0.08,
+          "zones": [
+            {
+              "lon": 105.97,
+              "lat": 10.25,
+              "radius_km": 22,
+              "label": "Vĩnh Long (Central strongpoint)",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.49,
+                  11.0
+                ],
+                [
+                  105.97,
+                  10.25
+                ]
+              ],
+              "kind": "arc",
+              "label": "Layout contrast"
+            }
+          ],
+          "route_span": [
+            0.4,
+            3.8
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-157",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            7.881,
-            11.822
+            0.0,
+            {
+              "say": "An American diplomatic"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "SURVEY VARIATION",
+          "country": "",
+          "text": "Heavner Letter (FRUS II/116) · RAND RM-3208",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-158",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            11.822,
-            16.419
+            0.0,
+            {
+              "say": "An American diplomatic"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "VĨNH LONG · SURVEY VARIATION",
+              "style": "accent"
+            },
+            {
+              "text": "CENTRAL DEFENSE vs. OUTER RING",
+              "style": "title"
+            },
+            {
+              "text": "Layout differed sharply from Củ Chi's outer fence",
+              "style": "body"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-159",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17f",
+          "from": 0.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            16.419,
-            20.36
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "An American diplomatic"
+            },
+            {
+              "say": "The fence at Củ Chi"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-160",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            20.36,
-            24.3
+            {
+              "say": "An American diplomatic"
+            },
+            {
+              "say": "The fence at Củ Chi"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28773 (Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-161",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            24.3,
+            {
+              "say": "An American diplomatic"
+            },
+            {
+              "say": "The fence at Củ Chi"
+            }
+          ],
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "VĨNH LONG · SURVEY VARIATION",
+              "style": "accent"
+            },
+            {
+              "text": "CENTRAL DEFENSIVE POSITION",
+              "style": "title"
+            },
+            {
+              "text": "No outer ring of fortifications observed",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c13_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "The fence at Củ Chi"
+            },
+            {
+              "say": "A count of completed"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "The fence at Củ Chi"
+            },
+            {
+              "say": "A count of completed"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "The fence at Củ Chi"
+            },
+            {
+              "say": "A count of completed"
+            }
+          ],
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "TWO OBSERVED LAYOUTS",
+              "style": "accent"
+            },
+            {
+              "text": "CỦ CHI vs. VĨNH LONG",
+              "style": "title"
+            },
+            {
+              "text": "Outer fence & ditch vs. central strongpoint",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17g",
+          "from": 0.0,
+          "speed": 0.9,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "A count of completed"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "A count of completed"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "A count of completed"
+            },
+            "end"
+          ],
+          "column": [
+            0.54,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "SCALE vs. BUILT",
+              "style": "accent"
+            },
+            {
+              "text": "WHAT COUNTS AS A HAMLET?",
+              "style": "title"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -931,64 +3424,126 @@
             0.3
           ]
         }
-      ]
+      ],
+      "music": {
+        "id": "BGM-09",
+        "below_db": 13,
+        "fade": [
+          1.5,
+          1.5
+        ],
+        "until": 157.36
+      }
     },
     {
       "name": "SC-14",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {},
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-162",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17e",
+          "from": 0.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
             0.0,
-            4.009
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "It recorded"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-163",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17a",
+          "from": 0.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            4.009,
-            10.423
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "It recorded"
+            },
+            {
+              "say": "On the same page"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-164",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18f",
+          "from": 0.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            10.423,
-            14.432
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "On the same page"
+            },
+            "end"
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-165",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            14.432,
-            18.441
-          ],
-          "max_zoom": 1.035
-        },
-        {
-          "fx": "FX-01",
-          "picture": "VA-166",
-          "dz": 0.004,
-          "span": [
-            18.441,
+            0.0,
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28773/28774 (Unrestricted) · Taylor Memo FRUS II/319",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            "end"
+          ],
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "GEN. MAXWELL TAYLOR · 17 NOV 1962",
+              "style": "accent"
+            },
+            {
+              "text": "3,353 REPORTED COMPLETE",
+              "style": "title"
+            },
+            {
+              "text": "Official count reported vs. second standard",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "3,353 REPORTED COMPLETE",
+              "at": {
+                "say": "three thousand"
+              }
+            },
+            {
+              "text": "second standard",
+              "at": {
+                "say": "another number"
+              }
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -1008,80 +3563,181 @@
     },
     {
       "name": "SC-15",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c15_va08": {
+          "picture": "VA-08",
+          "keys": [
+            {
+              "t": {
+                "say": "The gap between"
+              },
+              "x": 400.0,
+              "y": 300.0,
+              "w": 770.0
+            },
+            {
+              "t": "end",
+              "x": 420.0,
+              "y": 285.0,
+              "w": 660.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-167",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17f",
+          "from": 0.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
             0.0,
-            3.072
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "One number tells"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-168",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18f",
+          "from": 4.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            3.072,
-            7.987
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "One number tells"
+            },
+            {
+              "say": "The gap between"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-169",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            7.987,
-            11.059
+            0.0,
+            {
+              "say": "The gap between"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · Sept 1962 · NARA 28773/28774 (Unrestricted) · Data: FRUS II/319",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-170",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c15_va08",
+          "picture": "VA-08",
           "span": [
-            11.059,
-            14.13
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "The gap between"
+            },
+            "end"
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-171",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            14.13,
-            19.045
-          ],
-          "max_zoom": 1.035
-        },
-        {
-          "fx": "FX-01",
-          "picture": "VA-172",
-          "dz": 0.004,
-          "span": [
-            19.045,
-            22.117
-          ],
-          "max_zoom": 1.035
-        },
-        {
-          "fx": "FX-01",
-          "picture": "VA-173",
-          "dz": 0.004,
-          "span": [
-            22.117,
+            {
+              "say": "The gap between"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi Fortifications · 3 Mar 1962 · NARA 348663365 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "The gap between"
+            }
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "TAYLOR'S ESTIMATE (17 NOV 1962)",
+              "style": "accent"
+            },
+            {
+              "text": "PROBABLY NO MORE THAN 600",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "Reported: 3,353 vs. Standard Met: <= 600",
+              "style": "body"
+            },
+            {
+              "text": "Criteria: equipment, defense, forces, gov.",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "PROBABLY NO MORE THAN 600",
+              "at": 0.0
+            },
+            {
+              "text": "equipment, defense",
+              "at": {
+                "say": "He looked for"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "The gap between"
+            },
+            "end"
+          ],
+          "column": [
+            0.52,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "LIMIT OF THE NUMBERS",
+              "style": "accent"
+            },
+            {
+              "text": "Gap does not measure how many lived safely",
+              "style": "body"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -1097,80 +3753,399 @@
     },
     {
       "name": "SC-18",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {},
       "layers": [
         {
           "fx": "FX-01",
-          "picture": "VA-180",
-          "dz": 0.004,
+          "picture": "VA-00",
+          "dz": 0.0,
           "span": [
             0.0,
-            6.788
+            {
+              "say": "By late September"
+            }
           ],
-          "max_zoom": 1.035
+          "source": "backdrop"
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-181",
-          "dz": 0.004,
+          "fx": "FX-08",
+          "style": "plate",
           "span": [
-            6.788,
-            13.575
+            0.0,
+            {
+              "say": "By late September"
+            }
           ],
-          "max_zoom": 1.035
+          "window": [
+            105.5,
+            107.2,
+            10.1,
+            11.2
+          ],
+          "border_policy": "dashed",
+          "push": 0.08,
+          "places": [
+            {
+              "name": "Long An",
+              "lon": 106.41,
+              "lat": 10.54,
+              "side": "left",
+              "tier": "major"
+            },
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "fig": "",
+          "footer": "Provincial reporting assessment · Natural Earth",
+          "map": {
+            "layers": [
+              "coastline",
+              "land"
+            ],
+            "names": []
+          },
+          "look": "dark",
+          "fill": true,
+          "label_scale": 1.35,
+          "subtitle_top": 0.78,
+          "descend_from": [
+            104.6,
+            108.6,
+            9.3,
+            12.2
+          ],
+          "zones": [
+            {
+              "lon": 106.41,
+              "lat": 10.54,
+              "radius_km": 22,
+              "label": "Long An: 219 -> ~45 viable",
+              "colour": [
+                200,
+                92,
+                68
+              ]
+            }
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  106.41,
+                  10.54
+                ]
+              ],
+              "kind": "line",
+              "label": "Dec 1963 assessment"
+            }
+          ],
+          "route_span": [
+            0.4,
+            3.6
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-182",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            13.575,
-            20.363
+            0.0,
+            {
+              "say": "By late September"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "TELEGRAM 1122",
+          "country": "",
+          "text": "U.S. Embassy Saigon · 7 Dec 1963 · FRUS IV, doc. 352",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-183",
-          "dz": 0.004,
+          "fx": "FX-07",
           "span": [
-            20.363,
-            28.282
+            0.0,
+            {
+              "say": "By late September"
+            }
           ],
-          "max_zoom": 1.035
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "LONG AN · DEC 1963 REPORT",
+              "style": "accent"
+            },
+            {
+              "text": "219 REPORTED -> ~45 VIABLE",
+              "style": "title"
+            },
+            {
+              "text": "U.S. & provincial reassessment southwest of Saigon",
+              "style": "body"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-184",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17b",
+          "from": 0.0,
+          "speed": 0.95,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            28.282,
-            35.069
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "By late September"
+            },
+            {
+              "say": "Two months later"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-185",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-18b",
+          "from": 0.0,
+          "speed": 0.95,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            35.069,
-            41.857
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "Two months later"
+            },
+            {
+              "say": "Writing to the White House"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-186",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            41.857,
+            {
+              "say": "By late September"
+            },
+            {
+              "say": "Writing to the White House"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 1962 · NARA 28773/28774 (Unrestricted) · Data: FRUS IV/352",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "By late September"
+            },
+            {
+              "say": "Writing to the White House"
+            }
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "LONG AN PROVINCE · 1963 (FRUS IV/352)",
+              "style": "accent"
+            },
+            {
+              "text": "219 REPORTED -> ~45 VIABLE",
+              "style": "title"
+            },
+            {
+              "text": "Late Sept vs. 30 Nov (USOM/MAAG/New Chief)",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "219 REPORTED",
+              "at": {
+                "say": "By late September"
+              }
+            },
+            {
+              "text": "~45 VIABLE",
+              "at": {
+                "say": "Two months later"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17g",
+          "from": 0.0,
+          "speed": 0.9,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Writing to the White House"
+            },
+            {
+              "say": "Earlier reporting"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-18c",
+          "from": 0.0,
+          "speed": 0.95,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "Earlier reporting"
+            },
+            {
+              "say": "The two figures"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17k",
+          "from": 0.0,
+          "speed": 0.95,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
+          "span": [
+            {
+              "say": "The two figures"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "Writing to the White House"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 1962 · NARA 28773/28774 (Unrestricted) · Forrestal FRUS IV/360",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Writing to the White House"
+            },
+            {
+              "say": "The two figures"
+            }
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "FORRESTAL MEMO (11 DEC 1963 · FRUS IV/360)",
+              "style": "accent"
+            },
+            {
+              "text": "TWO EXPLANATIONS",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "1. Lost viability under pressure",
+              "style": "body"
+            },
+            {
+              "text": "2. Earlier reporting was overstated",
+              "style": "body"
+            }
+          ],
+          "emphasis": [
+            {
+              "text": "1. Lost viability",
+              "at": {
+                "say": "Some hamlets"
+              }
+            },
+            {
+              "text": "2. Earlier reporting",
+              "at": {
+                "say": "Earlier reporting"
+              }
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "The two figures"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT THE DROP MEASURES",
+              "style": "accent"
+            },
+            {
+              "text": "Fragility of reporting — not destroyed villages",
+              "style": "body"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -1190,70 +4165,528 @@
     },
     {
       "name": "SC-17",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c17_pp": {
+          "picture": "VA-16",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 720.0,
+              "w": 1580.0
+            },
+            {
+              "t": {
+                "say": "It began with"
+              },
+              "x": 960.0,
+              "y": 1310.0,
+              "w": 1500.0
+            },
+            {
+              "t": {
+                "say": "It cautioned that"
+              },
+              "x": 960.0,
+              "y": 1680.0,
+              "w": 1500.0
+            },
+            {
+              "t": {
+                "say": "In Củ Chi"
+              },
+              "x": 960.0,
+              "y": 1680.0,
+              "w": 1520.0
+            }
+          ]
+        },
+        "c17_cuchi": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": {
+                "say": "In Củ Chi"
+              },
+              "x": 383.0,
+              "y": 284.0,
+              "w": 766.0
+            },
+            {
+              "t": "end",
+              "x": 420.0,
+              "y": 295.0,
+              "w": 600.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-174",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c17_pp",
+          "picture": "VA-16",
           "span": [
             0.0,
-            5.901
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "In Củ Chi"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-175",
-          "dz": 0.004,
+          "fx": "FX-24",
+          "camera": "c17_pp",
           "span": [
-            5.901,
-            10.818
+            0.0,
+            {
+              "say": "In Củ Chi"
+            }
           ],
-          "max_zoom": 1.035
+          "marks": [
+            {
+              "box": [
+                1040,
+                1235,
+                1560,
+                1272
+              ],
+              "start": {
+                "say": "intended sequence"
+              },
+              "until": {
+                "say": "It cautioned that"
+              },
+              "kind": "highlight",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            },
+            {
+              "box": [
+                580,
+                1272,
+                1560,
+                1308
+              ],
+              "start": {
+                "say": "clearing insurgents"
+              },
+              "until": {
+                "say": "It cautioned that"
+              },
+              "kind": "highlight",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            },
+            {
+              "box": [
+                325,
+                1308,
+                1610,
+                1345
+              ],
+              "start": {
+                "say": "government functions"
+              },
+              "until": {
+                "say": "It cautioned that"
+              },
+              "kind": "highlight",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            },
+            {
+              "box": [
+                325,
+                1345,
+                1075,
+                1382
+              ],
+              "start": {
+                "say": "and services"
+              },
+              "until": {
+                "say": "It cautioned that"
+              },
+              "kind": "highlight",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            },
+            {
+              "box": [
+                325,
+                1695,
+                1295,
+                1735
+              ],
+              "start": {
+                "say": "necessary"
+              },
+              "until": {
+                "say": "In Củ Chi"
+              },
+              "kind": "highlight",
+              "colour": [
+                166,
+                92,
+                58
+              ]
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-176",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            10.818,
-            16.719
+            0.0,
+            {
+              "say": "In Củ Chi"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "record",
+          "badge": "PENTAGON PAPERS",
+          "country": "",
+          "text": "U.S. Dept. of Defense (1969) · Part IV.B.2, Summary & Analysis, p. i · NARA 5890494",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-177",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
           "span": [
-            16.719,
-            22.619
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-178",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            22.619,
-            28.52
-          ],
-          "max_zoom": 1.035
-        },
-        {
-          "fx": "FX-01",
-          "picture": "VA-179",
-          "dz": 0.004,
-          "span": [
-            28.52,
+            {
+              "say": "In Củ Chi"
+            },
             "end"
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 March 1962 · Arthur Z. Gardiner · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.11,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 March 1962 · Arthur Z. Gardiner · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.14,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "SFX-25",
@@ -1273,70 +4706,224 @@
     },
     {
       "name": "SC-19",
-      "source": "Editorial layout preview · Where They Stood",
+      "cameras": {
+        "c19_return": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 420.0,
+              "y": 295.0,
+              "w": 560.0
+            },
+            {
+              "t": {
+                "say": "The program joined"
+              },
+              "x": 383.0,
+              "y": 284.0,
+              "w": 750.0
+            }
+          ]
+        },
+        "c19_fence": {
+          "picture": "VA-04-fence",
+          "keys": [
+            {
+              "t": {
+                "say": "The program joined"
+              },
+              "x": 1150.0,
+              "y": 620.0,
+              "w": 2050.0
+            },
+            {
+              "t": {
+                "say": "But what did it mean"
+              },
+              "x": 1200.0,
+              "y": 675.0,
+              "w": 2380.0
+            }
+          ]
+        },
+        "c19_sources": {
+          "picture": "VA-04-sources",
+          "keys": [
+            {
+              "t": 22.761,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": 32.761,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1885.0
+            }
+          ]
+        },
+        "c19_end": {
+          "picture": "VA-04-end",
+          "keys": [
+            {
+              "t": 32.761,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1885.0
+            }
+          ]
+        }
+      },
       "layers": [
         {
-          "fx": "FX-01",
-          "picture": "VA-187",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c19_return",
+          "picture": "VA-06",
           "span": [
             0.0,
-            4.377
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "The program joined"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-188",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            4.377,
-            10.505
+            0.0,
+            {
+              "say": "The program joined"
+            }
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 March 1962 · Arthur Z. Gardiner · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-189",
-          "dz": 0.004,
+          "fx": "FX-17",
+          "clip": "VA-17a",
+          "from": 0.0,
+          "speed": 0.85,
+          "fit": "cover",
+          "push": 0.012,
+          "vignette": 0.25,
           "span": [
-            10.505,
-            16.633
-          ],
-          "max_zoom": 1.035
+            {
+              "say": "The program joined"
+            },
+            {
+              "say": "But what did it mean"
+            }
+          ]
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-190",
-          "dz": 0.004,
+          "fx": "FX-19",
           "span": [
-            16.633,
+            {
+              "say": "The program joined"
+            },
+            {
+              "say": "But what did it mean"
+            }
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17d",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "cover",
+          "push": 0.015,
+          "vignette": 0.3,
+          "span": [
+            {
+              "say": "But what did it mean"
+            },
+            22.761
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "But what did it mean"
+            },
             22.761
           ],
-          "max_zoom": 1.035
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Tuy Hòa · 16 Sept 1962 · NARA 28773 (Unrestricted · Illustrative)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-191",
-          "dz": 0.004,
+          "fx": "FX-09",
+          "span": [
+            {
+              "say": "But what did it mean"
+            },
+            22.761
+          ],
+          "y": 0.24,
+          "size": 44,
+          "column": [
+            0.12,
+            0.88
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "What did it mean to live inside one of these hamlets?",
+              "style": "title"
+            },
+            {
+              "text": "Episode 2 · Next",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c19_sources",
+          "picture": "VA-04-sources",
           "span": [
             22.761,
             32.761
           ],
-          "max_zoom": 1.035
+          "source": "backdrop"
         },
         {
-          "fx": "FX-01",
-          "picture": "VA-192",
-          "dz": 0.004,
+          "fx": "FX-02",
+          "camera": "c19_end",
+          "picture": "VA-04-end",
           "span": [
             32.761,
             "end"
           ],
-          "max_zoom": 1.035
+          "source": "backdrop"
         }
       ],
-      "source_y": 0.105,
       "sfx": [
         {
           "id": "AMB-FIELD",
@@ -1345,7 +4932,7 @@
           "loop": true,
           "fade": [
             0.3,
-            0.65
+            0.7
           ]
         },
         {
@@ -1354,20 +4941,42 @@
           "until": "end",
           "loop": true,
           "fade": [
-            0.65,
-            2
+            0.7,
+            2.0
           ]
         }
       ],
       "music": {
         "id": "BGM-11",
-        "below_db": 24,
+        "below_db": 12,
         "fade": [
-          1.2,
-          3
+          1.5,
+          3.0
         ],
         "until": 25.761
       }
     }
-  ]
+  ],
+  "clips": {
+    "VA-17a": "../../../assets/clips/VA-17a_NARA_28773_bamboo-fence.mp4",
+    "VA-17b": "../../../assets/clips/VA-17b_NARA_28773_hamlet-street.mp4",
+    "VA-17c": "../../../assets/clips/VA-17c_NARA_28773_villagers-labor.mp4",
+    "VA-17d": "../../../assets/clips/VA-17d_NARA_28773_paddy-road.mp4",
+    "VA-17e": "../../../assets/clips/VA-17e_NARA_28773_watchtower.mp4",
+    "VA-17f": "../../../assets/clips/VA-17f_NARA_28773_militia-shelter.mp4",
+    "VA-17g": "../../../assets/clips/VA-17g_NARA_28773_bunker-wire.mp4",
+    "VA-17h": "../../../assets/clips/VA-17h_NARA_28773_paddy-wire.mp4",
+    "VA-17j": "../../../assets/clips/VA-17j_NARA_28773_work-field.mp4",
+    "VA-17k": "../../../assets/clips/VA-17k_NARA_28773_river-crossing.mp4",
+    "VA-18a": "../../../assets/clips/VA-18a_NARA_28774_cheval-stakes.mp4",
+    "VA-18b": "../../../assets/clips/VA-18b_NARA_28774_bridge-patrol.mp4",
+    "VA-18c": "../../../assets/clips/VA-18c_NARA_28774_bamboo-gate.mp4",
+    "VA-18d": "../../../assets/clips/VA-18d_NARA_28774_dike-walk.mp4",
+    "VA-18e": "../../../assets/clips/VA-18e_NARA_28774_rice-fields.mp4",
+    "VA-18f": "../../../assets/clips/VA-18f_NARA_28774_fence-tower.mp4"
+  },
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.0
+  }
 }

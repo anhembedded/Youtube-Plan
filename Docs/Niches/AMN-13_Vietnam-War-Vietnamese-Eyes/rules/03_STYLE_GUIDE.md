@@ -40,6 +40,14 @@ Mặc định, để phim khép lại câu hỏi chính rồi mới hiện CTA �
 | Tầng 6 · Storyboard và âm thanh | Ghi bố cục, thời lượng, vùng đặt nút và cách hạ âm thanh. |
 | Tầng 8 · QC và Publish Pack | Ghi thời điểm và điểm đến của từng nút. Khi chuẩn bị phát hành, kiểm trên điện thoại và xác nhận nút dẫn tới nội dung đã công khai. |
 
+### 1.4. Kể chuyện bằng hình trong phim dài
+
+- Với mỗi cảnh, ghi khán giả cần nhìn thấy gì để hiểu thêm lời kể. Ưu tiên phim, ảnh và văn kiện đúng nội dung, có xuất xứ và quyền rõ. Nền than và màu thương hiệu dùng cho chữ, nhãn và đồ họa khi phù hợp.
+- Khi thiếu đúng tư liệu, tìm trong kho nguồn và ghi kết quả. Nếu không có hình đúng sự kiện, chọn tư liệu bối cảnh đã xác minh và ghi rõ xuất xứ, hoặc đổi cách dựng bằng trang tài liệu thật, bản đồ hay sơ đồ phục vụ đúng câu hỏi. Giữ slide lấp chỗ trống là lỗi cần sửa.
+- Dùng chữ cho trích đoạn, nguồn, địa danh, ngày, số liệu và điểm cần hướng mắt. Cho sơ đồ xuất hiện theo lời và cắt tiếp khi mục đích giải thích đã đạt. Hai hay nhiều bảng chữ nối nhau, bắt người xem đọc để theo câu chuyện, phải dựng lại. Thẻ nguồn, chương và màn hình kết giữ theo chức năng riêng.
+- **Quy chuẩn bản đồ (`CH-12`):** Mọi bản đồ phải **tự hiểu được khi tắt tiếng** (có tiêu đề/thẻ mục đích, nhãn có ngữ cảnh, phạm vi & mốc nguồn trên khung; không đặt tên địa danh rời rạc thiếu giải thích) và **bắt buộc có animation** (zoom/pan, đường chạy, điểm/vùng sáng xuất hiện theo nhịp lời; không dùng bản đồ đứng yên).
+- Duyệt đoạn mẫu ở phần giữa phim có lời dẫn và phụ đề theo QG-6. Xem lại toàn bộ bản xuất ở QG-8, kể cả các đoạn ngoài mẫu.
+
 ---
 
 ## 2. Hai Hướng Triển khai Thị giác theo Trục Nội dung (Visual Direction)
