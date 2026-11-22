@@ -75,7 +75,7 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 > [pause]
 > [thoughtful, restrained]
 >
-> The photograph shows us one site. [F-05]
+> The photograph shows us a fence and ditch at one site, not the complete layout of the hamlet. [F-05]
 > The report gives us a wider view of what the program asked of people. [I-10]
 
 ### B05 · 1:00–1:36
@@ -83,7 +83,7 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 - **Narration:**
 > [measured, clear]
 >
-> Insurgents drew food, shelter and intelligence from rural villages. [F-02]
+> In South Vietnamese planning documents, insurgents drew food, manpower and intelligence from rural villages. [I-01] [F-02]
 > A British adviser’s draft plan for the delta set out to protect those communities and cut off insurgent access. [F-02]
 > It treated physical control and protection as part of the same job. [F-02]
 >
@@ -118,22 +118,26 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 > [steady, explanatory]
 >
 > In the South Vietnamese policy outline, the hamlet was where the government hoped to restore security. [I-01]
-> The idea was that greater security would give the government room to govern and deliver help. [F-03] [I-01]
-> Donnell and Hickey also describe families in isolated locations being regrouped inside the defensive perimeter. [I-14]
-> The extent varied from place to place. [I-14]
+> Planning guidelines also distinguished between ordinary strategic hamlets in secure areas and more heavily fortified fighting hamlets intended for contested front lines. [I-15]
+> Donnell and Hickey describe families in isolated locations being regrouped inside the defensive perimeter to varying extents. [I-14]
 >
 > [pause]
 > [measured, grounded]
 >
 > Inside the hamlet, the survey describes a three-part system. [I-14]
-> First came local defense: a Self-Defense Corps unit, Republican Youth guard groups, and fortifications that varied by place. [I-14]
-> Second came local administration: a hamlet chief and council managing daily affairs. [I-14]
+> First came local defense: a Self-Defense Corps unit of five to twelve men. [I-14]
+> Auxiliary warning and guard groups from the Republican Youth supported that unit, while local fortifications varied by place. [I-14]
+> Beyond the perimeter, the plan relied on mobile Civil Guard units for reinforcement, backed by the regular army if major attacks occurred. [I-14]
 
 ### B08 · 3:10–3:42
 
 - **Narration:**
 > [calm, explanatory]
 >
+> Alongside physical defense, the system included population-control measures. [I-15]
+> On March sixteenth, nineteen sixty-two, instructions for the Third Tactical Zone around Saigon called for family censuses, identification checks and curfews. [I-15]
+> Those rules reflected one regional command, not uniform practice in every hamlet. [I-15]
+> Second came local administration: a hamlet chief and council with specialized assistants. [I-14]
 > Third came rural services: visiting teams with public health and agricultural credit staff, who also organized work schedules. [I-14]
 > Defense was meant to shield local governance, while governance organized work and delivered aid. [I-01] [I-14]
 >
@@ -166,7 +170,7 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 - **Narration:**
 > [quiet, measured]
 >
-> In some hamlets, the researchers recorded forty-five to ninety days of compulsory work between mid-December and mid-March, with a break for Tết. [I-10]
+> In some hamlets, farmers detailed to compulsory projects worked forty-five to ninety days between mid-December and mid-March, with a break for Tết. [I-10]
 > They also describe farmers contributing bamboo and other materials. [I-10]
 >
 > [somber, human]
@@ -263,28 +267,30 @@ Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho gi
 > [measured, factual]
 >
 > A December telegram from the U.S. Embassy carried a report by a provincial representative on Long An. [I-07]
-> At the end of September, Long An officials had reported two hundred and nineteen hamlets complete and meeting six criteria. [I-07]
-> Two months later, American officials and a new province chief gave an estimate of about forty-five. [I-07]
+> By late September, Long An officials had reported two hundred and nineteen hamlets complete and meeting six criteria. [I-07]
+> Two months later, American officials and a new province chief estimated that only about forty-five remained viable. [I-07]
 >
 > [pause]
 > [quiet, reflective]
 >
-> That assessment blamed the gap on inadequate government protection, noting that reinforcements often failed to arrive until the next morning. [I-07]
-> Because different assessors used different criteria months apart, the two figures are not a simple count of destroyed villages. [I-07]
+> Writing to the White House that December, Michael Forrestal outlined two explanations for the gap. [I-16]
+> Some hamlets had lost effectiveness under insurgent pressure when government protection and reinforcements proved inadequate. [I-07] [I-16]
+> Earlier reporting may also have been overstated, counting hamlets that never met the criteria. [I-16]
+> The two figures do not measure a direct count of destroyed villages, but the fragility of reporting under pressure. [I-07] [I-16]
 
 ### B17 · 7:50–8:24
 
 - **Narration:**
 > [calm, analytical]
 >
-> Years later, the Defense Department’s study described the program as a sequence. [I-13]
+> Years later, the Defense Department’s study described the program as an intended sequence. [I-13]
 > It began with clearing insurgents and protecting the population, then moved to government functions and services that might build support. [I-13]
 > It cautioned that physical security was necessary, but not enough on its own. [I-13]
 >
 > [pause]
 > [quiet, contemplative]
 >
-> At Củ Chi, the photograph shows what was built. [F-05]
+> In Củ Chi, the photograph shows what was built. [F-05]
 > Across the survey area, the field report shows what that work demanded of some farmers. [I-10]
 > How much safer life became at Củ Chi remains harder to establish. [H-01]
 

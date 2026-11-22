@@ -39,8 +39,12 @@ Phiên âm dưới đây là gợi ý gần đúng cho giọng tiếng Anh. Khi 
 | Defense Department | dih-FENS dih-PART-muhnt | Không cần chuyển sang chữ viết tắt. |
 | Pentagon Papers | PEN-tuh-gon PAY-perz | Đọc tách rõ hai từ. |
 | Earl J. Young | erl jay yung | Đọc rõ tên đệm chữ cái J. |
+| Michael Forrestal | MY-kuhl FOR-ist-uhl | Nhấn FOR. Nhân viên Hội đồng An ninh Quốc gia tại Nhà Trắng. |
 | Self-Defense Corps | self-dih-FENS kor | Không đọc âm p và s ở cuối Corps. |
-| Republican Youth | rih-PUB-lih-kuhn yooth | Nhấn PUB. |
+| Republican Youth | rih-PUB-lih-kuhn yooth | Nhấn PUB. Đoàn thể thanh niên phụ trợ cảnh báo, canh gác. |
+| Civil Guard | SIH-vuhl gard | Lực lượng Bảo an cơ động cấp tỉnh. |
+| Third Tactical Zone | thurd TAK-tih-kuhl zohn | Vùng 3 chiến thuật (quanh Sài Gòn và miền Đông). |
+| fighting hamlets | FY-ting HAM-luhts | Ấp chiến đấu, phân biệt với ấp chiến lược thông thường. |
 | 3.353 và 600 | three thousand three hundred and fifty-three, six hundred | Đọc đủ từ hạn định trước từng số. |
 
 ## 3. Khoảng lặng và điểm nhấn
@@ -104,7 +108,7 @@ In a separate field report, John Donnell and Gerald Hickey identify Củ Chi as 
 [pause]
 [thoughtful, restrained]
 
-The photograph shows us one site.
+The photograph shows us a fence and ditch at one site, not the complete layout of the hamlet.
 The report gives us a wider view of what the program asked of people.
 ```
 
@@ -113,7 +117,7 @@ The report gives us a wider view of what the program asked of people.
 ```text
 [measured, clear]
 
-Insurgents drew food, shelter and intelligence from rural villages.
+In South Vietnamese planning documents, insurgents drew food, manpower and intelligence from rural villages.
 A British adviser’s draft plan for the delta set out to protect those communities and cut off insurgent access.
 It treated physical control and protection as part of the same job.
 
@@ -150,16 +154,16 @@ Taylor was describing the later step of approving it.
 [steady, explanatory]
 
 In the South Vietnamese policy outline, the hamlet was where the government hoped to restore security.
-The idea was that greater security would give the government room to govern and deliver help.
-Donnell and Hickey also describe families in isolated locations being regrouped inside the defensive perimeter.
-The extent varied from place to place.
+Planning guidelines also distinguished between ordinary strategic hamlets in secure areas and more heavily fortified fighting hamlets intended for contested front lines.
+Donnell and Hickey describe families in isolated locations being regrouped inside the defensive perimeter to varying extents.
 
 [pause]
 [measured, grounded]
 
 Inside the hamlet, the survey describes a three-part system.
-First came local defense: a Self-Defense Corps unit, Republican Youth guard groups, and fortifications that varied by place.
-Second came local administration: a hamlet chief and council managing daily affairs.
+First came local defense: a Self-Defense Corps unit of five to twelve men.
+Auxiliary warning and guard groups from the Republican Youth supported that unit, while local fortifications varied by place.
+Beyond the perimeter, the plan relied on mobile Civil Guard units for reinforcement, backed by the regular army if major attacks occurred.
 ```
 
 ### B08
@@ -167,6 +171,10 @@ Second came local administration: a hamlet chief and council managing daily affa
 ```text
 [calm, explanatory]
 
+Alongside physical defense, the system included population-control measures.
+On March sixteenth, nineteen sixty-two, instructions for the Third Tactical Zone around Saigon called for family censuses, identification checks and curfews.
+Those rules reflected one regional command, not uniform practice in every hamlet.
+Second came local administration: a hamlet chief and council with specialized assistants.
 Third came rural services: visiting teams with public health and agricultural credit staff, who also organized work schedules.
 Defense was meant to shield local governance, while governance organized work and delivered aid.
 
@@ -201,7 +209,7 @@ The record gives us no way to match those farmers to the people in the Củ Chi 
 ```text
 [quiet, measured]
 
-In some hamlets, the researchers recorded forty-five to ninety days of compulsory work between mid-December and mid-March, with a break for Tết.
+In some hamlets, farmers detailed to compulsory projects worked forty-five to ninety days between mid-December and mid-March, with a break for Tết.
 They also describe farmers contributing bamboo and other materials.
 
 [somber, human]
@@ -295,14 +303,16 @@ The gap between the numbers is no measure of how many people lived safely.
 [measured, factual]
 
 A December telegram from the U.S. Embassy carried a report by a provincial representative on Long An.
-At the end of September, Long An officials had reported two hundred and nineteen hamlets complete and meeting six criteria.
-Two months later, American officials and a new province chief gave an estimate of about forty-five.
+By late September, Long An officials had reported two hundred and nineteen hamlets complete and meeting six criteria.
+Two months later, American officials and a new province chief estimated that only about forty-five remained viable.
 
 [pause]
 [quiet, reflective]
 
-That assessment blamed the gap on inadequate government protection, noting that reinforcements often failed to arrive until the next morning.
-Because different assessors used different criteria months apart, the two figures are not a simple count of destroyed villages.
+Writing to the White House that December, Michael Forrestal outlined two explanations for the gap.
+Some hamlets had lost effectiveness under insurgent pressure when government protection and reinforcements proved inadequate.
+Earlier reporting may also have been overstated, counting hamlets that never met the criteria.
+The two figures do not measure a direct count of destroyed villages, but the fragility of reporting under pressure.
 ```
 
 ### B17
@@ -310,14 +320,14 @@ Because different assessors used different criteria months apart, the two figure
 ```text
 [calm, analytical]
 
-Years later, the Defense Department’s study described the program as a sequence.
+Years later, the Defense Department’s study described the program as an intended sequence.
 It began with clearing insurgents and protecting the population, then moved to government functions and services that might build support.
 It cautioned that physical security was necessary, but not enough on its own.
 
 [pause]
 [quiet, contemplative]
 
-At Củ Chi, the photograph shows what was built.
+In Củ Chi, the photograph shows what was built.
 Across the survey area, the field report shows what that work demanded of some farmers.
 How much safer life became at Củ Chi remains harder to establish.
 ```
