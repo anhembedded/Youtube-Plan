@@ -67,10 +67,20 @@ class TestMiniMapUnit(unittest.TestCase):
         fixed = MiniMap(None, WIDE, (0.0, 4.0), view=(500, 700))
         self.assertEqual((fixed.window(0.0), fixed.window(3.0)), ((0.25, 0.35), (0.25, 0.35)))
         self.assertEqual(fixed._rows(1.0, (1080, 1920)), (0.0, 1.0))
-        for kwargs in ({}, {"view": (700, 500)}):
+        for kwargs in ({}, {"view": (700, 500)}, {"align": "middle"}):
             with self.assertRaises(VidkitError) as cm:
                 MiniMap(None, WIDE, (0.0, 4.0), **kwargs)
             self.assertIn("fix:", str(cm.exception))
+
+    def test_vk_75_align_places_the_strip_left_center_or_right(self):
+        """VK-75: `align` shifts the strip to the left or right safe edge while `center` stays centered."""
+        from tests.fakes.doubles import make_ctx
+        ctx = make_ctx()
+        left_x = make(width=0.2, align="left")._geometry((1080, 1920), ctx)[1].x0
+        center_x = make(width=0.2, align="center")._geometry((1080, 1920), ctx)[1].x0
+        right_x = make(width=0.2, align="right")._geometry((1080, 1920), ctx)[1].x0
+        self.assertLess(left_x, center_x)
+        self.assertLess(center_x, right_x)
 
 
 if __name__ == "__main__":

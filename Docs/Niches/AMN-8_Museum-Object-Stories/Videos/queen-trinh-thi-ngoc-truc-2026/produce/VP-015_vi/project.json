@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "VP-015",
+  "name": "queen-trinh-thi-ngoc-truc-2026-vi",
+  "niche": "AMN-8",
+  "lang": "vi",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "Kit-script_short_vi.md",
+    "voice": "../../short/vi/clips/VA-01_voice_vi.wav",
+    "subtitles": "../../short/vi/clips/VA-01_subtitles_vi.srt",
+    "images": "../../assets/images",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music": "repo:Docs/Resources/Audio/BGM/BGM-20_lacquer-queen-contemplative_take1.mp3",
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
+  },
+  "output": "build"
+}

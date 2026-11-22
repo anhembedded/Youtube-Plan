@@ -31,7 +31,7 @@ class MiniMap(Overlay):
     kind, source = LayerKind.TEXT, ""
 
     def __init__(self, camera: Camera | None, picture: Picture, span: Span | tuple[float, float], labels: Sequence[str] | None = None, width: float = 0.8, top: float = 0.078,
-                 edge: float = 0.4, view: tuple[float, float] | None = None) -> None:
+                 edge: float = 0.4, view: tuple[float, float] | None = None, align: str = "center") -> None:
         if camera is None and view is None:
             raise VidkitError("the mini map has neither a camera to follow nor a fixed `view`", fix="give the scene's camera, or `view` as the left and right edge (picture pixels) of the part to mark")
         if view is not None and not 0 <= view[0] < view[1]:
@@ -40,11 +40,13 @@ class MiniMap(Overlay):
             raise VidkitError(f"the mini map `width` is {width}", fix="use a share of the frame width between 0.2 and 1.0")
         if not 0.0 <= top <= 0.9:
             raise VidkitError(f"the mini map `top` is {top}", fix="use a share of the frame height between 0 and 0.9")
+        if align not in ("left", "center", "right"):
+            raise VidkitError(f"the mini map `align` is {align!r}", fix="use 'left', 'center' or 'right'")
         if labels is not None and (isinstance(labels, str) or len(labels) != 2):
             raise VidkitError(f"the mini map `labels` needs exactly two names (left end, right end), got {len(labels)}", fix="write two names, for example [\"THÁI SƠN\", \"TẾ NAM\"]")
         self._cache: OrderedDict = OrderedDict()
         self._work: dict[tuple[int, int], Image.Image] = {}
-        self._camera, self._picture, self._span, self._width, self._top, self._edge, self._view = camera, picture, Span.from_value(span), width, top, edge, view
+        self._camera, self._picture, self._span, self._width, self._top, self._edge, self._view, self._align = camera, picture, Span.from_value(span), width, top, edge, view, align
         self._labels = tuple(str(x).strip() for x in labels) if labels else ()
 
     @property
@@ -101,7 +103,9 @@ class MiniMap(Overlay):
         sh = max(4, round(sw * self._picture.image.height / self._picture.image.width))
         if sh > 0.3 * h:
             raise VidkitError(f"the mini map strip would be {sh} px tall on a frame {h} px tall: the picture is not long and low enough", fix="use a long picture such as a scroll, or a smaller `width`")
-        x, y = (w - sw) // 2, round(self._top * h)
+        pad = round(0.05 * w)
+        x = pad if self._align == "left" else (w - sw - pad if self._align == "right" else (w - sw) // 2)
+        y = round(self._top * h)
         return k, Rect(x, y, x + sw, y + sh)
 
     def _strip(self, strip: Rect) -> Image.Image:

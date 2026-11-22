@@ -59,7 +59,7 @@ FX_FIELDS = (
     ("FX-20", ("text", "y", "x", "size", "align")),
     ("FX-21", ("title", "eyebrow", "subtitle", "fields", "museum", "credit", "promise", "follow", "bottom")),
     ("FX-22", ("name", "lines", "top", "at", "align", "size")),
-    ("FX-23", ("camera", "picture", "labels", "view", "width", "top")),
+    ("FX-23", ("camera", "picture", "labels", "view", "width", "top", "align")),
     ("FX-24", ("camera", "marks", "dim", "edge")),
     ("FX-25", ("bursts", "peak", "decay", "center", "colour", "edge", "horizon", "spots", "salvo", "size", "label")),
     ("FX-26", ("darken", "desaturate", "tint", "tint_strength", "edge")),
@@ -244,7 +244,8 @@ class SceneFileReader(SceneReader):
             vw = tuple(float(v) for v in s["view"]) if "view" in s else None
             w = float(s["width"]) if "width" in s else None
             tp = float(s["top"]) if "top" in s else None
-            return MiniMapLayerSpec(fx, source, span, extra, s.get("camera"), str(s.get("picture", "")), tuple(s["labels"]) if "labels" in s else None, vw, w, tp)
+            al = str(s["align"]) if "align" in s else None
+            return MiniMapLayerSpec(fx, source, span, extra, s.get("camera"), str(s.get("picture", "")), tuple(s["labels"]) if "labels" in s else None, vw, w, tp, al)
         if fx == "FX-24":
             return DocumentHighlightLayerSpec(fx, source, span, extra, str(s.get("camera", "")), tuple(s.get("marks", ())), float(s.get("dim", 0.0)), float(s.get("edge", 0.3)))
         if fx == "FX-25":

@@ -19,3 +19,10 @@ SRC-457: Hồ sơ ảnh Wikimedia Commons (Daderot chụp ngày 30/10/2013 tại
 4. File:Princess Trinh Thi Ngoc Co, But Thap pagoda, Bac Ninh province, 1647 AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04908.JPG
    - Dimensions: 3648 × 5472 px
    - License: CC0 1.0 Universal Public Domain Dedication (Daderot)
+
+5. B-roll đối chứng & bối cảnh cùng Bảo tàng Mỹ thuật Việt Nam (Daderot, CC0 1.0):
+   - File:Guan Yin of Hoi Ha pagoda, Vinh Phuc province, 16th century AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04867.JPG (3648 × 5472 px, CC0)
+   - File:One thousand eye and one thousand arm Guan Yin, view 1, But Thap pagoda, Bac Ninh province, 1657 AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04956.JPG (3648 × 5472 px, CC0)
+   - File:Duchess Yen, So pagoda, Ha Tay province, late 16th century AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04980.JPG (3648 × 5472 px, CC0)
+   - File:Balustrade, But Thap pagoda, Bac Ninh province, 1647 AD, stone - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04947.JPG (5187 × 3369 px, CC0)
+   - File:Legendary lion (Nghe), Le Thanh Tong king's temple, Thanh Hoa province, early 17th century AD, lacquered wood - Vietnam National Museum of Fine Arts - Hanoi, Vietnam - DSC04875.JPG (3464 × 5182 px, CC0)

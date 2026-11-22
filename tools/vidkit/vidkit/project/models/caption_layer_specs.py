@@ -62,3 +62,4 @@ class MiniMapLayerSpec(BaseLayerSpec):
     view: tuple[float, float] | None = None
     width: float | None = None
     top: float | None = None
+    align: str | None = None

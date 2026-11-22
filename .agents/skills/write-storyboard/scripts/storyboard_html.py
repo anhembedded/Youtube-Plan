@@ -172,9 +172,15 @@ def main():
             over = (t - 0.3) - end
             if over > 0.2:
                 spill[bs[-1]] = over
-    imgs = {os.path.basename(p): p for p in glob.glob(os.path.join(v, "images", "*"))}
+    img_dir = os.path.join(v, "images")
+    if not glob.glob(os.path.join(img_dir, "*")):
+        alt_img_dir = os.path.join(v, "assets", "images")
+        if os.path.isdir(alt_img_dir):
+            img_dir = alt_img_dir
+    imgs = {os.path.basename(p): p for p in glob.glob(os.path.join(img_dir, "*"))}
     clips = {os.path.basename(p): p for p in glob.glob(os.path.join(v, "clips", "*"))}
     rel = os.path.relpath(v, os.path.dirname(out)).replace("\\", "/")
+    rel_img = os.path.relpath(img_dir, os.path.dirname(out)).replace("\\", "/")
 
     def find_by_id(i):
         return [n for n in list(imgs) + list(clips) if n.startswith(i + "_")]
@@ -184,8 +190,8 @@ def main():
         if name in clips:
             return '<figure><video controls preload="metadata" muted src="%s/clips/%s"></video><figcaption>%s</figcaption></figure>' % (rel, esc(name), esc(name))
         if ext == 'pdf':
-            return '<figure class="pdf"><a href="%s/images/%s" target="_blank">Mở PDF</a><figcaption>%s</figcaption></figure>' % (rel, esc(name), esc(name))
-        return '<figure><a href="%s/images/%s" target="_blank"><img src="%s/images/%s" alt=""></a><figcaption>%s</figcaption></figure>' % (rel, esc(name), rel, esc(name), esc(name))
+            return '<figure class="pdf"><a href="%s/%s" target="_blank">Mở PDF</a><figcaption>%s</figcaption></figure>' % (rel_img, esc(name), esc(name))
+        return '<figure><a href="%s/%s" target="_blank"><img src="%s/%s" alt=""></a><figcaption>%s</figcaption></figure>' % (rel_img, esc(name), rel_img, esc(name), esc(name))
 
     cards, missing, nmiss_spec = {}, [], 0
     for n in sorted(shots):
@@ -226,7 +232,7 @@ def main():
             else:
                 vo_html = '<div class="vo none">Không có lời đọc bắt đầu trong shot này (ước tính %d từ/phút).</div>' % wpm
         prev = sorted(glob.glob(os.path.join(sb_dir, "preview", "S%02d*_preview.jpg" % n)))   # frames rendered by the kit for this shot
-        pv = "".join('<figure class="pv"><a href="preview/%s" target="_blank"><img src="preview/%s" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (%s)</figcaption></figure>' % (esc(os.path.basename(x)), esc(os.path.basename(x)), esc(os.path.basename(x))) for x in prev)
+        pv = "".join('<figure class="pv"><a href="%s" target="_blank"><img src="%s" alt=""></a><figcaption>Khung xem trước dựng bằng bộ công cụ (%s)</figcaption></figure>' % (esc(os.path.relpath(x, os.path.dirname(out)).replace("\\", "/")), esc(os.path.relpath(x, os.path.dirname(out)).replace("\\", "/")), esc(os.path.basename(x))) for x in prev)
         ms = pv + "".join(media(x) for x in names if not x.startswith("!"))
         ms += "".join('<figure class="miss"><div class="ph">Tư liệu không tìm thấy: %s</div></figure>' % esc(x[1:]) for x in names if x.startswith("!"))
         ms += "".join('<figure class="extra"><span class="tag">nhắc trong mô tả</span>%s</figure>' % media(x)[8:-9] for x in extra)

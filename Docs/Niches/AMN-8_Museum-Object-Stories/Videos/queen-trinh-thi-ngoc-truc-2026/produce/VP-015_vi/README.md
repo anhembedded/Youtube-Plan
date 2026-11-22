@@ -1,0 +1,5 @@
+# VP-015 — video project `queen-trinh-thi-ngoc-truc-2026`, language vi (Short 9:16)
+
+- **Trạng thái:** Đã dựng xong bản **`v6 --quality final`** ngày `2026-11-23` (`build/queen-trinh-thi-ngoc-truc-2026-vi.mp4`, `sha256: 05916b09cb70`, `59,40 MiB` ngoài Git theo `D-056`, `151,83 s`, `1080×1920`, `30 fps`, `-14,4 LUFS`, `-1,6 dBTP`; `31 cuts`, `MO-8 median 4,3 s`, `MO-9 median 4,67`, `MO-10: 0 s`; thêm `VA-13` & `VA-14` thế kỷ XVII `PD` ở `1:03–1:17` và hoàn thiện bộ xuất bản TikTok [`Publish-Pack.md`](../../short/vi/publish/Publish-Pack.md) + 9 ảnh [`D-133`](../../short/vi/tiktok-photo/README.md) + `cover_9x16.jpg`) ([`08_FINAL_QC.md`](../../short/vi/08_FINAL_QC.md)).
+- **Lệnh dựng:** `vidkit.cmd video-make Docs/Niches/AMN-8_Museum-Object-Stories/Videos/queen-trinh-thi-ngoc-truc-2026/produce/VP-015_vi --quality final --accept` (exit `0`).
+- **Bước tiếp theo:** Owner tải bản `v6 --quality final`, `cover_9x16.jpg` và bộ 9 ảnh `VA-15` lên TikTok ở chế độ Private $\rightarrow$ kiểm trên điện thoại $\rightarrow$ đặt Everyone, rồi báo lại link & số phút đăng ([`Publish-Pack.md`](../../short/vi/publish/Publish-Pack.md)).

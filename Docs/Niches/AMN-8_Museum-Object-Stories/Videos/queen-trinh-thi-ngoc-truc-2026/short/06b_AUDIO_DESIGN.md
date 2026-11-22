@@ -1,68 +1,63 @@
-# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape)
+# 06b — Thiết kế Âm thanh (Audio Design · Bản 0.2 Tiết chế)
 
 <!-- SCHEMA: AUDIO_DESIGN_V2 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** Tượng Hoàng hậu Trịnh Thị Ngọc Trúc (Queen Trịnh Thị Ngọc Trúc) (`queen-trinh-thi-ngoc-truc-2026`)
-- **Định dạng:** Bản ngắn Shorts/Reels (9:16) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Ngách:** AMN-8_Museum-Object-Stories
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Video:** Tượng Hoàng hậu Trịnh Thị Ngọc Trúc (`queen-trinh-thi-ngoc-truc-2026`)
+- **Định dạng:** Bản ngắn 9:16 TikTok / Shorts / Reels (`120 giây`)
+- **Ngách:** AMN-8 — Museum Object Stories (`Objects of Asia`)
+- **Ngày lập:** 2026-11-22 (cập nhật Bản 0.2 — tiết chế SFX theo review của Owner)
+- **Trạng thái:** 🟡 Draft · Chờ file giọng đọc (`05b`) để trộn và đo `−14 LUFS`
+- **Căn cứ:** [Storyboard Bản 0.2](06_VISUAL_STORYBOARD.md) · [Kế hoạch giọng đọc](vi/05b_VOICE_PRODUCTION.md) · [Kho BGM](../../../../../Resources/Audio/BGM/README.md) · [Kho SFX](../../../../../Resources/Audio/SFX/README.md)
 
 ---
 
-## 1. Định hướng Không gian Âm thanh (Soundscape Philosophy)
+## 1. Bốn lớp Âm thanh (Nguyên tắc tiết chế: chỉ nhấn vào thay đổi có ý nghĩa)
 
-- **Bản sắc âm thanh (Sonic Identity):** Không gian âm thanh điện ảnh tài liệu 4 lớp hoàn chỉnh: sâu lắng, chân thực, giữ nhịp thở tự nhiên của bối cảnh lịch sử.
-- **Quy chuẩn Khoảng lặng (Strategic Silence vs Dead Air):**
-  - Tuyệt đối tránh "Dead Air" (mất âm thanh hoàn toàn 0 dBFS) khiến người xem tưởng lỗi mạng hoặc nền tảng gắn cờ lỗi phát.
-  - Khi có khoảng lặng kịch tính (Negative Space): **Tắt hoàn toàn giọng đọc (VO) và nhạc nền (BGM), nhưng vẫn duy trì lớp Âm thanh Môi trường (Ambience / Room Tone)** ở mức khẽ (-38 dB đến -32 dB, chuẩn khuyến nghị -36 dB). Giữ khoảng lặng này từ 1.0 đến 2.5 giây.
+| Lớp | Thiết kế |
+| :--- | :--- |
+| **VO (Giọng đọc)** | Bản tiếng Việt (`vi/05_SCRIPT.md` Bản 0.2, `266 từ` chia theo `B01`–`B09`), giữ chuẩn `−14 LUFS`. |
+| **BGM (Nhạc nền — [D-117](../../../../../Decisions/D-117_amn8-southern-tour-background-music-required.md))** | Dùng **`BGM-02`** (`BGM-02_piano-cello-history-take1.mp3` — piano & cello trầm ấm, tránh nhạc phương Đông gượng ép như `BGM-06` theo [`Editorial-and-Trust §12`](../../../Channel/Editorial-and-Trust.md#12-quy-tắc-vận-hành-và-kiểm-tra-sản-xuất-amn-8-bổ-sung-2026-11-15)) hoặc bản tạo mới **`BGM-20`** (mới, §4) chạy êm dưới lời ở `−24 dB` dưới VO; giữ ổn định qua `B05–B06`; chuyển hòa âm nhẹ ở `B07` (`S10`); rút nhẹ xuống ở `B09` (`S13`); fade-out vào `B10` (`S14`). |
+| **Ambience (Nền không gian)** | `SFX-25` (`SFX-25_room-tone-quiet.mp3`) giữ ở mức `−36 dBFS` dưới toàn bộ phần phòng trưng bày và trong 2 khoảng lặng nhận thức (`S04`, `S12`). |
+| **SFX / Foley (Tiết chế tối đa)** | **Đã bỏ** `SFX-02` (chime ở `B03`), `SFX-01` (whoosh ở `B04`), `SFX-04` (tick ở `B06`), và **đã tắt `SFX-05` + `SFX-07` ở `S14` (`FX-21`)** theo chỉ đạo của Owner (`2026-11-22`). Chỉ giữ `SFX-08` (`singing_bowl`) nhẹ và ngắn ở mở đầu `S01` và ở khoảnh khắc nhận thức `S12` (`B08`). |
 
----
-
-## 2. Kế hoạch Âm thanh 4 Lớp Chi tiết (Four-Layer Audio Plan)
-
-### Lớp 1: Giọng đọc (Voiceover — VO)
-<!-- REQUIRED: VO_PARAMS -->
-- Mức âm lượng: -14 dB đến -12 dB True Peak.
-- Sidechain ducking: Tự động hạ âm lượng BGM xuống thêm -4 dB đến -6 dB khi có giọng đọc.
-
-### Lớp 2: Nhạc nền (BGM Track Plan)
-<!-- REQUIRED: BGM_TRACKS_TABLE -->
-| Đoạn thời gian | Đoạn kịch bản (Sequence) | Tên bản nhạc (BGM Track) | Tính chất âm nhạc & Năng lượng | Âm lượng khi không có VO | Âm lượng khi có VO | Chuyển nhạc (Transition) |
-| :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| 0:00 - 1:30 | SEQ-01: Mở đầu | `BGM-01_intro_theme.mp3` | Drone tĩnh lặng, kỳ ảo, đặt vấn đề | -18 dB | -24 dB | Crossfade 2.0s sang SEQ-02 |
-| 1:30 - 3:45 | SEQ-02: Thâm nhập | `BGM-02_discovery.mp3` | Dàn dây / piano, nhịp độ khám phá | -16 dB | -22 dB | Giảm dần tại điểm thắt |
-| 3:45 - 6:30 | SEQ-03: Xung đột | `BGM-03_tension.mp3` | Bộ gõ trầm dồn dập, căng thẳng tăng dần | -14 dB | -20 dB | Cắt đột ngột (Cut to silence) ở cao trào |
-| 6:30 - 8:00 | SEQ-04: Cao trào | `BGM-04_climax.mp3` | Giao hưởng mở rộng, bùng nổ nhận thức | -14 dB | -19 dB | Giảm dần nhường chỗ cho kết luận |
-| 8:00 - 9:30 | SEQ-05: Dư ba | `BGM-05_contemplation.mp3` | Solo cello trầm lắng, chiêm nghiệm | -20 dB | -26 dB | Fade out chậm 4.0s về 0 |
-
-### Lớp 3: Âm thanh Môi trường & Không gian (Ambience / Drone / Room Tone)
-<!-- REQUIRED: AMBIENCE_TABLE -->
-| Đoạn thời gian | Loại không gian âm thanh | Tệp âm thanh nguồn | Mức âm lượng | Ghi chú & Tác dụng |
-| :---: | :--- | :--- | :---: | :--- |
-| Toàn bộ video | Tiếng gió rừng nhẹ / Room tone phòng lưu trữ | `ambience_room_tone.wav` | -36 dB | Giữ không gian sống động, chống hiện tượng Dead Air |
-| SEQ-01 & 02 | Tiếng côn trùng nhiệt đới / Tiếng mưa xa | `ambience_tropical_forest.wav` | -32 dB | Tạo cảm xúc cô độc và hoài niệm |
-| SEQ-03 (Xung đột) | Tiếng cơ khí âm u / Tiếng gió lạnh rít | `ambience_industrial_low.wav` | -30 dB | Đẩy cao cảm giác ngột ngạt, đe dọa |
-
-### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues)
-<!-- REQUIRED: SFX_TABLE -->
-| Thời điểm | Khớp Shot | Tên hiệu ứng âm thanh | Tệp nguồn | Tác dụng tâm lý |
-| :---: | :---: | :--- | :--- | :--- |
-| 0:02 | S01 | Tiếng kim loại ngân sâu hoặc chuông trầm | `sfx_deep_impact.wav` | Đánh thức sự chú ý của người xem |
-| 1:28 | S05 | Khoảng lặng kịch tính (VO & BGM tắt, chỉ còn Room Tone) | — | Tạo điểm nhấn trước câu hỏi bước ngoặt (1.5s) |
-| 3:46 | S12 | Tiếng rè máy vô tuyến truyền tin quân sự | `sfx_radio_squelch.wav` | Báo hiệu biến cố bùng nổ |
-| 7:28 | S25 | Tiếng thở phào hoặc tiếng chuông vang xa | `sfx_resonance_bell.wav` | Giải tỏa căng thẳng sau cú lật nhận thức |
+Mục tiêu bản xuất: **`−14 LUFS ±1`** và **True Peak `≤ −1.0 dBTP`**.
 
 ---
 
-## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications)
+## 2. Khoảng lặng và Phần kết
 
-<!-- REQUIRED: MASTERING_SPECS_TABLE -->
-| Kênh âm thanh | Mức âm lượng chuẩn (Target RMS / Peak) | Thiết lập xử lý âm thanh |
+| Beat / Shot | Vai trò | Xử lý |
 | :--- | :--- | :--- |
-| **Giọng đọc (Voiceover)** | -14 dB đến -12 dB True Peak | EQ cắt tần số thấp (<80Hz), nén Compressor nhẹ |
-| **Nhạc nền (BGM)** | -24 dB đến -18 dB khi có lời đọc | Sidechain Ducking tự động hạ âm khi có tiếng người |
-| **Môi trường (Ambience)** | -36 dB đến -30 dB liên tục | Giữ nền tĩnh, không để trống sóng âm |
-| **Hiệu ứng (SFX)** | -16 dB đến -10 dB tùy điểm nhấn | Cắt dải tần 1kHz–3kHz để không đè vào giọng đọc |
-| **Tổng thể xuất bản (Master)** | **-14 LUFS (±1.0 LUFS)** | True Peak $\le$ -1.0 dBFS (chuẩn YouTube/Reels) |
+| **`B02` (`S04`)** | Khoảng lặng nhận thức 1 | Tắt VO, hạ nhẹ `BGM-02` / `BGM-20` (mới) xuống `−30 dB`, giữ `SFX-25` (`−36 dBFS`) để người xem nhìn toàn thân pho tượng sau câu hỏi đầu. |
+| **`B08` (`S12`)** | Khoảng lặng nhận thức 2 | Tắt VO, hạ `BGM-02` / `BGM-20` (mới) xuống `−30 dB`, giữ `SFX-25` (`−36 dBFS`) ngay sau khi giải mã xong ý nghĩa *tượng hậu Phật*. |
+| **`B10` (`S14`)** | Thẻ hồ sơ bảo tàng | Không lời, không chèn SFX; chỉ giữ đuôi fade-out `BGM-20` + `SFX-25`. |
+
+---
+
+## 3. Bảng Cue Âm thanh theo Từng Shot (`S01`–`S14`)
+
+| Shot | Mốc | VO | BGM | Nền (`Ambience`) | SFX / Foley |
+| :---: | :---: | :--- | :--- | :--- | :--- |
+| **`S01`** | `0:00 – 0:03` | `B01` theo `05b` | `BGM-02` (hoặc `BGM-20` mới), fade-in `−24 dB` dưới VO | `SFX-25`, `−36 dBFS` | `SFX-08` (`singing_bowl`), `−24 dB` (nhẹ, ngắn) |
+| **`S02`** | `0:03 – 0:08` | `B01` theo `05b` | `BGM-02` / `BGM-20` (mới), `−24 dB` dưới VO | `SFX-25`, `−36 dBFS` | — |
+| **`S03`** | `0:08 – 0:13.5` | `B02` theo `05b` | `BGM-02` / `BGM-20` (mới), `−24 dB` dưới VO | `SFX-25`, `−36 dBFS` | — |
+| **`S04`** | `0:13.5 – 0:15` | — *(Khoảng lặng 1)* | `BGM-02` / `BGM-20` (mới) hạ `−30 dB` | `SFX-25`, `−36 dBFS` | — |
+| **`S05`** | `0:15 – 0:25` | `B03` theo `05b` | `BGM-02` / `BGM-20` (mới), `−24 dB` dưới VO | `SFX-25`, `−36 dBFS` | — *(đã bỏ chime)* |
+| **`S06`** | `0:25 – 0:35` | `B04` theo `05b` | `BGM-02` / `BGM-20` (mới), `−24 dB` dưới VO | `SFX-25`, `−36 dBFS` | — *(đã bỏ whoosh)* |
+| **`S07`** | `0:35 – 0:48` | `B05` theo `05b` | `BGM-02` / `BGM-20` (mới), ổn định `−24 dB` | `SFX-25`, `−36 dBFS` | — |
+| **`S08`** | `0:48 – 0:56` | `B06` theo `05b` | `BGM-02` / `BGM-20` (mới), ổn định `−24 dB` | `SFX-25`, `−36 dBFS` | — *(đã bỏ tick)* |
+| **`S09`** | `0:56 – 1:05` | `B06` theo `05b` | `BGM-02` / `BGM-20` (mới), ổn định `−24 dB` | `SFX-25`, `−36 dBFS` | — |
+| **`S10`** | `1:05 – 1:25` | `B07` theo `05b` | `BGM-02` / `BGM-20` (mới) đổi hòa âm nhẹ | `SFX-25`, `−36 dBFS` | — |
+| **`S11`** | `1:25 – 1:33` | `B08` theo `05b` | `BGM-02` / `BGM-20` (mới), `−24 dB` dưới VO | `SFX-25`, `−36 dBFS` | — |
+| **`S12`** | `1:33 – 1:48` | `B08` theo `05b` + *(Khoảng lặng 2)* | `BGM-02` / `BGM-20` (mới) hạ `−30 dB` cuối shot | `SFX-25`, `−36 dBFS` | `SFX-08` (`singing_bowl`), `−22 dB` ở khoảnh khắc nhận thức |
+| **`S13`** | `1:48 – 1:55` | `B09` theo `05b` | Rút `BGM-02` (hoặc `BGM-20` mới) xuống `−28 dB` | `SFX-25`, `−36 dBFS` | — |
+| **`S14`** | `1:55 – 2:00` | — *(Thẻ hồ sơ)* | Fade-out `BGM-20` | `SFX-25`, fade-out cuối | — *(đã tắt `SFX-05`, `SFX-07` theo yêu cầu Owner)* |
+
+---
+
+## 4. Yêu cầu Nhạc nền Mới cho Video này (`BGM-20` — Trình Owner tạo hoặc chọn dùng sẵn `BGM-02`)
+
+Để có bản nhạc nền vừa khít không khí **bảo tàng trang nghiêm, trầm lắng và tinh tế** (tuân thủ `Editorial-and-Trust §12.1`: **không dùng nhạc phương Đông gượng ép** kiểu ngũ cung sáo trúc mô phỏng), Owner có thể tạo mới **`BGM-20`** (`120 giây`, `2–3` take rồi lưu vào `Docs/Resources/Audio/BGM/BGM-20_lacquer-queen-contemplative_take1.mp3`), hoặc dùng ngay **`BGM-02`** (`piano-cello-history`) đã có sẵn trong kho:
+
+- **Prompt tiếng Anh chuẩn (Copy & Paste vào công cụ tạo nhạc AI):**
+  > `introspective historical museum documentary score, warm solo cello and sparse soft acoustic piano notes, subtle ambient string pad, serene and reverent quiet gallery atmosphere, slow 60 bpm, instrumental only, no drums, no percussion, no vocals, no cliché pentatonic flute, generous space for voiceover`
+- **Tiêu chí chọn bản khi nghe thử:** Không trống, không giai điệu dồn dập tranh chấp giọng đọc, dải trung nhẹ thoáng để giọng đọc tiếng Việt nổi rõ; nếu chưa tạo kịp thì dùng ngay `BGM-02` có sẵn trong kho.

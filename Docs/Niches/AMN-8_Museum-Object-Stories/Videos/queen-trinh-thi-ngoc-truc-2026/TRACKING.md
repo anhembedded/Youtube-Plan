@@ -3,7 +3,7 @@
 - **Video:** Tượng Hoàng hậu Trịnh Thị Ngọc Trúc (Queen Trịnh Thị Ngọc Trúc) (`queen-trinh-thi-ngoc-truc-2026`)
 - **Ngách:** AMN-8_Museum-Object-Stories
 - **Ngày khởi tạo:** 2026-11-22
-- **Trạng thái tổng thể:** 🟡 In progress (Đã xong Tầng 1 `QG-1`, chuẩn bị sang Tầng 2 `02_SOURCE_DOSSIER.md`)
+- **Trạng thái tổng thể:** 🟡 In progress (Bản ngắn Tiếng Việt `VP-015_vi` đã dựng xong `.mp4` và hoàn tất `08_FINAL_QC.md` + `Publish-Pack.md`; đang chờ Owner nghiệm thu trên điện thoại **🔴 `HG-3`**)
 
 ---
 
@@ -13,7 +13,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [`Object-Pool/Vietnam.md`](../../Research/Object-Pool/Vietnam.md) (`VN-09`) | Biên tập | 🟢 PASS | 2026-11-22 | Owner chọn chủ đề Hoàng hậu Trịnh Thị Ngọc Trúc trong chat (`SRC-457`, `SRC-458`) |
 | **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên kịch | 🟢 PASS | 2026-11-22 | Chọn Phương án B (`VD-01`): Giải phẫu thị giác 2 nửa Phật & Hoàng hậu trên pho tượng |
-| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | ⚪ Pending | — | Bước tiếp theo (`build-evidence-ledger`) |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | 🟢 PASS | 2026-11-22 | Khóa `F-01`..`F-08`, `I-01`..`I-02`, `H-01`, `U-01`; làm rõ nguồn gốc chùa Mật Sơn $\rightarrow$ BTMV 1992, định nghĩa *hậu Phật* (`SRC-459`), ranh giới tả thực/ước lệ; tải 4 ảnh `3648×5472 px` (`VA-01`..`VA-04`, `Tier B`) |
 
 ---
 
@@ -24,7 +24,7 @@
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn VI (`short/vi`)** | 🟢 [Owner đã duyệt (HG-1)](short/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](short/04_STORY_ARCHITECTURE.md) | 🟢 [PASS (QG-5)](short/vi/05_SCRIPT.md) | 🟢 [PASS (QG-6)](short/06_VISUAL_STORYBOARD.md) | 🟢 [PASS (QG-7)](short/07_REVIEW_REPORT.md) | 🟢 [Owner đã duyệt (2026-11-22)](short/07_REVIEW_REPORT.md) | 🟢 Đã dựng [`VP-015_vi`](produce/VP-015_vi/README.md) (`v6 --quality final`, `151,83 s`, `05916b09cb70`, `31 cuts`) | 🟢 [Sẵn sàng đăng TikTok · Gói xuất bản + `D-133`](short/vi/publish/Publish-Pack.md) |
 | **Bản dài EN (`long/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 

@@ -1,16 +1,19 @@
-SRC-458: Hồ sơ Bảo vật Quốc gia — Tượng Hoàng hậu Trịnh Thị Ngọc Trúc (Cục Di sản Văn hóa dsvh.gov.vn & Bảo tàng Mỹ thuật Việt Nam vnfam.vn), kiểm tra ngày 2026-11-22:
+SRC-458: Hồ sơ Bảo vật Quốc gia — Tượng Hoàng hậu Trịnh Thị Ngọc Trúc (Cục Di sản Văn hóa dsvh.gov.vn & Bảo tàng Mỹ thuật Việt Nam vnfam.vn) và sử liệu Đại Việt sử ký toàn thư, kiểm tra ngày 2026-11-22:
 
 1. Quyết định công nhận: Quyết định số 2599/QĐ-TTg ngày 30/12/2013 của Thủ tướng Chính phủ công nhận Bảo vật Quốc gia (Đợt 2), mục Tượng Hoàng hậu Trịnh Thị Ngọc Trúc, lưu giữ tại Bảo tàng Mỹ thuật Việt Nam.
 2. Thông số kỹ thuật hiện vật (Hồ sơ Cục Di sản Văn hóa - dsvh.gov.vn):
-   - Chất liệu: Gỗ mít tạc nguyên khối, sơn son thếp vàng.
+   - Chất liệu: Gỗ phủ sơn (gỗ mít tạc nguyên khối, sơn son thếp vàng).
    - Niên đại: Thế kỷ XVII (thời Lê Trung Hưng).
-   - Kích thước: Cao 111 cm (tính cả bệ), ngang vai 43 cm, ngang hai đầu gối 67 cm, dày thân tượng 45 cm, khuôn mặt rộng 19 cm.
-   - Nguồn gốc: Thờ tại chùa Mật Sơn (Đại Bi tự, Thanh Hóa) — nơi lập đền thờ vua Lê Thần Tông và các hoàng hậu, phi tần; chuyển về Bảo tàng Mỹ thuật Việt Nam (Hà Nội) bảo quản và trưng bày từ năm 1992.
-3. Đặc điểm tạo hình:
-   - Tư thế: Ngồi thiền định (kiết già toàn phần) trên bệ, tay phải giơ ngang ngực kết ấn Vô Úy, tay trái đặt ngửa trong lòng đùi kết ấn Cam Lồ.
-   - Trang phục & mũ miện: Đội mũ cổ miện đại triều chạm trổ nhiều lớp (vân xoắn, cụm hoa sen, vân lửa), chính giữa phía trước trán mũ miện chạm tượng Phật A Di Đà ngồi tọa thiền (dấu hiệu thường gặp ở tượng Quan Âm). Mặc triều phục hoàng hậu gồm 3 lớp áo trong và áo khoác vân kiên chạm nổi đôi rồng chầu phượng.
-   - Dung mạo: Khuôn mặt tròn phúc hậu, dái tai dài, cổ cao ba ngấn, kết hợp chân dung thực của bậc mẫu nghi thiên hạ với vẻ tĩnh tại thoát tục của tượng hậu Phật.
-4. Bối cảnh lịch sử nhân vật (Đại Việt sử ký toàn thư, Bản kỷ tục biên, quyển XVIII, kỷ nhà Lê - Thần Tông Uyên Hoàng đế, năm Đức Long thứ 2 [1630]):
-   - Trịnh Thị Ngọc Trúc (1595–1660) là con gái Thanh Đô Vương Trịnh Tráng; trước đó đã kết hôn với bác họ của vua là Cường Quận công Lê Trụ và sinh 4 người con.
-   - Khi Lê Trụ bị giam vì tội mưu nghịch, năm Canh Ngọ (1630), vua Lê Thần Tông (sinh năm 1607, kém bà 12 tuổi) lấy bà vào cung và lập làm Hoàng hậu. Các quan đại thần như Nguyễn Thực, Nguyễn Danh Thế dâng biểu can gián gay gắt vì trái lễ giáo Nho gia, nhưng nhà vua và chúa Trịnh Tráng vẫn giữ quyết định.
-   - Bà thông tuệ chữ Hán Nôm, soạn bộ sách Chỉ Nam Ngọc Âm Giải Nghĩa (tương truyền pháp hiệu Pháp Tính), tinh thông kinh Kim Cương nên dân gian tôn xưng là "Bà chúa Kim Cương". Cuối đời bà cùng con gái là Công chúa Lê Thị Ngọc Duyên quy y Phật pháp và hưng công trùng tu chùa Bút Tháp (Ninh Phúc tự, Bắc Ninh, hoàn thành năm 1647).
+   - Kích thước: Cao 111 cm, khuôn mặt rộng 19 cm, ngang vai 43 cm, ngang hai đầu gối 67 cm, dày thân tượng 45 cm.
+   - Nguồn gốc: Thờ tại chùa Mật Sơn (Đại Bi tự, Thanh Hóa) — nơi lập đền thờ vua Lê Thần Tông và các hoàng hậu, phi tần; đưa về Bảo tàng Mỹ thuật Việt Nam (Hà Nội) bảo quản và trưng bày từ năm 1992.
+3. Đặc điểm tạo hình (dsvh.gov.vn):
+   - Tư thế: Ngồi thiền định (kiết già toàn phần), tay phải giơ ngang ngực kết ấn Vô Úy, tay trái đặt ngửa trong lòng đùi kết ấn Cam Lồ (thể hiện tâm Phật và hạnh nguyện phổ độ chúng sinh).
+   - Trang phục & mũ miện: Đội vương miện (cổ miện đại triều) chạm khắc tinh xảo nhiều tầng lớp (vân xoắn, cụm hoa sen, vân lửa), phía trước trán mũ có hình tượng Phật A Di Đà ngồi tọa thiền. Trang phục gồm 3 lớp áo trong và áo choàng vân kiên chạm khắc hình lưỡng long triều phượng (đôi rồng chầu phượng).
+   - Dung mạo: Khuôn mặt tròn phúc hậu, dái tai dài, cổ cao ba ngấn, được các nhà nghiên cứu mỹ thuật đánh giá là tác phẩm đỉnh cao trong nghệ thuật điêu khắc tượng chân dung hậu Phật người Việt thế kỷ XVII.
+4. Bối cảnh lịch sử nhân vật (Đại Việt sử ký toàn thư, Bản kỷ tục biên, quyển XVIII, kỷ nhà Lê - Thần Tông Uyên Hoàng đế, năm Canh Ngọ - Đức Long thứ 2 [1630]):
+   - Trịnh Thị Ngọc Trúc (1595–1660) là con gái Thanh Đô Vương Trịnh Tráng; trước đó đã kết hôn với Cường Quận công Lê Trụ (tôn thất nhà Lê, vai bác họ của vua Lê Thần Tông) và sinh 4 người con.
+   - Khi Lê Trụ bị tống giam vì tội mưu nghịch, tháng 5 năm Canh Ngọ (1630), Thanh Đô Vương Trịnh Tráng gả bà cho vua Lê Thần Tông (sinh năm 1607, kém bà 12 tuổi) và lập làm Hoàng hậu.
+   - Các quan đại thần Nguyễn Thực và Nguyễn Danh Thế nhiều lần dâng sớ can gián gay gắt vì trái lễ giáo Nho gia.
+   - Hai cách lý giải trong sử liệu và nghiên cứu hậu thế:
+     (a) Đại Việt sử ký toàn thư (do sử thần Nho giáo biên soạn) chép rằng vua Lê Thần Tông trước áp lực của phủ chúa đã nói: "Xong việc thì thôi! Lấy gượng vậy", và ghi chép hiện tượng "Từ hôm ấy trở đi, trời mưa dầm ngày đêm không ngớt" như một lời phê bình theo quan niệm thiên mệnh Nho gia.
+     (b) Các nghiên cứu văn hóa - lịch sử và tư liệu quanh chùa Bút Tháp / chùa Mật Sơn ghi nhận bà là bậc tài sắc, thông tuệ chữ Hán Nôm, tinh thông kinh Kim Cương ("Bà chúa Kim Cương"), gắn bó với nhà vua qua nhiều biến cố triều chính và được tôn làm Hoàng hậu rồi Hoàng Thái hậu; cuối đời bà xuất gia (pháp danh Diệu Viên / Pháp Tính) và cùng con gái là Công chúa Lê Thị Ngọc Duyên hưng công trùng tu chùa Bút Tháp (Ninh Phúc tự, Bắc Ninh, hoàn thành năm 1647).

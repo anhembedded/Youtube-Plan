@@ -74,6 +74,8 @@ class MiniMapFactory(LayerFactory):
             extra["width"] = spec.width
         if spec.top is not None:
             extra["top"] = spec.top
+        if spec.align is not None:
+            extra["align"] = spec.align
         camera = lookup(scope.cameras, spec.camera, "camera", scope) if spec.camera else None
         picture = lookup(scope.pictures, spec.picture, "picture", scope)
         return MiniMap(camera, picture, span_of(spec, scope), spec.labels, view=spec.view, **extra)

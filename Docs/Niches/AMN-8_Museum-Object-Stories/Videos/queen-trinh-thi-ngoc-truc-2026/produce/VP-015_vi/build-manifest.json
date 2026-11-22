@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "project": "VP-015",
+  "name": "queen-trinh-thi-ngoc-truc-2026-vi",
+  "lang": "vi",
+  "built_at": "2026-11-22T17:46:45Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/queen-trinh-thi-ngoc-truc-2026/produce/VP-015_vi/Kit-script_short_vi.md",
+      "sha256_12": "c1d9d80af239"
+    },
+    "voice": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/queen-trinh-thi-ngoc-truc-2026/short/vi/clips/VA-01_voice_vi.wav",
+      "sha256_12": "41c8b1f77a4c"
+    },
+    "subtitles": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/queen-trinh-thi-ngoc-truc-2026/short/vi/clips/VA-01_subtitles_vi.srt",
+      "sha256_12": "86cc7b950841"
+    },
+    "scenes": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/queen-trinh-thi-ngoc-truc-2026/produce/VP-015_vi/scenes.json",
+      "sha256_12": "2e5b3b943a2f"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/queen-trinh-thi-ngoc-truc-2026/produce/VP-015_vi/project.json",
+      "sha256_12": "aafe2cb6a351"
+    },
+    "music": {
+      "file": "Docs/Resources/Audio/BGM/BGM-20_lacquer-queen-contemplative_take1.mp3",
+      "sha256_12": "812982909e45"
+    }
+  },
+  "output": {
+    "file_name": "queen-trinh-thi-ngoc-truc-2026-vi.mp4",
+    "kept_in_repo": false,
+    "size_bytes": 62285351,
+    "duration_s": 151.833,
+    "integrated_lufs": -14.4,
+    "true_peak_db": -1.6,
+    "sha256_12": "05916b09cb70"
+  },
+  "checks": {
+    "flag": [],
+    "review": [
+      "AU-4"
+    ]
+  },
+  "sampler": "CvCubicSampler"
+}

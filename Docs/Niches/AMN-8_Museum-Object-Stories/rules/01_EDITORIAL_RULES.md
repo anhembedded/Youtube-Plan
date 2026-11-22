@@ -44,3 +44,23 @@
 - Cấm bịa đặt các thuyết âm mưu ma quái, nguyền rủa quanh cổ vật.
 - Cấm suy diễn thiên kiến chính trị hoặc phán xét đạo đức tiền nhân bằng tiêu chuẩn hiện đại mà không đặt trong bối cảnh lịch sử.
 - Cấm dùng từ ngữ giật gân rẻ tiền (*clickbait*) sai lệch với bản chất hiện vật.
+
+---
+
+## 4. Quy chuẩn CTA & Đánh giá Chiêu trò Kêu gọi Hành động (`CH-12`, `D-054`, `D-062`, `D-066`)
+
+Mọi kịch bản và bản thiết kế đạo diễn (`Module 2` ở Tầng 3 `QG3-CRIT-7` và Tầng 5–6 `QG6-CRIT-8`) bắt buộc phải thiết kế phần CTA rõ ràng dựa trên đánh giá thuật toán nền tảng ngắn (TikTok, YouTube Shorts, Facebook Reels, đối chiếu 2026):
+
+| Kỹ thuật / Chiêu trò CTA | Cơ chế tác động & Đánh giá thuật toán | Quy định áp dụng trong `AMN-8` |
+| :--- | :--- | :--- |
+| **Mồi tương tác thô (*Engagement Bait*)** (*"Bình luận số 1 nếu...", "Like để...", xin từ khóa*) | Bị thuật toán TikTok & Meta hạ phân phối rõ rệt (`SRC-121`, `SRC-122`, `SRC-317`), làm nhiễu tín hiệu bình luận và tăng tỷ lệ vuốt bỏ (*swipe-away*). | ❌ **Cấm tuyệt đối.** |
+| **CTA xin đăng ký tách rời ở cuối phim** (*"Nhớ like và subscribe nhé!"*) | Báo hiệu cho người xem rằng giá trị câu chuyện đã hết $\rightarrow$ tụt giữ chân (*retention drop-off*) ngay trước khi hết video. | ❌ **Không dừng mạch phim để xin tương tác.** |
+| **Câu hỏi mở gắn trực tiếp vào hiện vật (*Genuine Question CTA*)** | Khuyến khích người xem suy ngẫm, đọc lại chi tiết và để lại bình luận có chiều sâu (tín hiệu chất lượng cao trên Shorts & TikTok). Không ép chọn phe nhị nguyên; gắn với Insight để người xem tự nhìn lại hiện vật (`CH-12`, `D-054`). | 🟢 **Bắt buộc ở lời kết (`B09`) & lặp lại ở đoạn 1 bình luận ghim (`AX-9`).** |
+| **CTA Theo dõi gắn với Lời hứa & Thẻ hồ sơ (`Value-Add + Visual Card CTA`)** | Nối tự nhiên lời mời theo dõi với giá trị thật của kênh (đọc cổ vật bảo tàng thật, mọi điều có nguồn) trong nhịp kết của lời dẫn (`D-062`) và hiển thị gọn trên thẻ hồ sơ bảo tàng `FX-21` (`D-066`) để giữ dòng chảy thị giác mượt mà. | 🟢 **Bắt buộc ở `B09` (lời dẫn nhẹ, gọn) & `FX-21` cuối video (`B10`).** |
+| **Vòng lặp dẫn tiếp (*Loop / Part-2 Hook*)** | Có thể dùng khi chuỗi series có tập tiếp theo thực sự; không tạo vòng lặp giả hoặc hứa tập 2 khi chưa có kế hoạch. | 🟡 **Tùy chọn có điều kiện** (chỉ dùng khi đã có tập kế tiếp). |
+
+### Đặc thù CTA cho khán giả Việt Nam (video tiếng Việt)
+- **Giọng điệu đồng hành, tránh ra lệnh hoặc xin xỏ lộ liễu:** Khán giả Việt trên TikTok/Shorts/Reels rất dị ứng với kiểu *"nhớ bấm follow ngay đi"* hoặc *"cho mình xin 1 tim"* — dễ gây phản cảm và vuốt bỏ ngay trước khi hết video. CTA nói chỉ nên dài **2–3 giây cuối**, dùng giọng chia sẻ/gợi ý và nêu rõ giá trị người xem nhận được (*"Theo dõi kênh để cùng đọc tiếp những cổ vật thật trong bảo tàng"*).
+- **Tránh bẫy tranh luận độc hại (*toxic*) khi đặt câu hỏi mở lịch sử – văn hóa:** Người xem Việt rất hào hứng bình luận về lịch sử và di sản, nhưng câu hỏi kiểu chọn phe, thuyết âm mưu hoặc phán xét đạo đức tiền nhân theo chuẩn hiện đại (*presentism*) dễ biến khu bình luận thành cãi vã công kích cá nhân. Câu hỏi mở ở `B09` **bắt buộc neo vào chi tiết cụ thể trên hiện vật** (ví dụ: chi tiết tạo hình, chất liệu, dấu tích) thay vì phán xét nhân vật.
+- **Bình luận ghim (`AX-9`) làm neo tư liệu:** Với video tiếng Việt, bình luận ghim không chỉ lặp lại câu hỏi mở (`CH-12`) mà cần đính kèm nguồn bảo tàng/sử liệu cô đọng để định hướng thảo luận có căn cứ, hạn chế suy diễn sai lệch.
+- **Bắt nhịp người xem tắt tiếng ở 3 giây cuối (`FX-21`):** Người dùng Việt thường tắt tiếng hoặc chuẩn bị lướt ở cuối clip; vì vậy thẻ hồ sơ `FX-21` ở `B10` phải giữ dòng mời theo dõi ngắn, dễ đọc lướt bằng mắt (`D-066`).

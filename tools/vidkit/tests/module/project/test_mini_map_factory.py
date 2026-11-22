@@ -22,8 +22,9 @@ def scope() -> SceneScope:
 class TestMiniMapFactory(unittest.TestCase):
     def test_vk_75_the_entry_builds_a_mini_map_with_its_span_labels_and_options(self):
         """VK-75: `camera`, `picture`, `span`, `labels`, `width` and `top` of a scene entry reach the effect; `end` closes the span."""
-        layer = MiniMapFactory().make({"fx": "FX-23", "camera": "main", "picture": "VA-01", "span": [1.0, "end"], "labels": ["THÁI SƠN", "TẾ NAM"], "width": 0.7, "top": 0.08}, scope())
+        layer = MiniMapFactory().make({"fx": "FX-23", "camera": "main", "picture": "VA-01", "span": [1.0, "end"], "labels": ["THÁI SƠN", "TẾ NAM"], "width": 0.7, "top": 0.08, "align": "left"}, scope())
         self.assertIsInstance(layer, MiniMap)
+        self.assertEqual(layer._align, "left")
         from vidkit.core import Span
         self.assertEqual(layer.span, Span(1.0, 6.0))
         self.assertIn("TẾ NAM", layer.text)

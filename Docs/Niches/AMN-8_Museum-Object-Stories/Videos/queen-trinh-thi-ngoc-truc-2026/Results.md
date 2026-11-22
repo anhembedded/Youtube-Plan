@@ -56,3 +56,11 @@
 - **So sánh hiệu quả giữa các biến thể:** [Bản ngôn ngữ nào hoặc định dạng nào giữ chân người xem tốt hơn? Tại sao?]
 - **Điểm rơi giữ chân (Retention Drop-off Analysis):** [Đoạn nào trong timeline có tỉ lệ thoát cao nhất? Cơ chế do đâu: nhịp chậm, hình minh họa nhàm chán hay câu chữ trúc trắc?]
 - **Bài học cho tập tiếp theo:** [Kinh nghiệm cụ thể ghi nhận vào Sổ quyết định cấp ngách]
+
+---
+
+## 4. Kiểm bản dựng (`review-video` / `QG-8`)
+
+| Dự án & Bản | Phiên bản & `sha256` | Ngày kiểm | Kết luận | Lỗi phát hiện | Thông số đo (`ffprobe` / `video-review`) |
+| :--- | :--- | :---: | :--- | :---: | :--- |
+| **`VP-015_vi`** (`short/vi`) | `v6` (`--quality final`) · `05916b09cb70` (`59,40 MiB` ngoài Git `D-056`) | 2026-11-23 | **Sẵn sàng đăng TikTok (`D-048`) + bộ 9 ảnh (`D-133`)** | `0` chặn · `0` cần sửa · `1` nhỏ (`TE-4` `bt709` primaries/trc từ `h264_nvenc`; bổ sung `VA-13`, `VA-14` 1685 `PD` vào `1:03–1:17`) | `1080×1920`, `30 fps`, `151,83 s`, `-14,4 LUFS`, `-1,6 dBTP`, `31` cuts (`median 4,3s`, `MO-9 median 4,67`, `MO-10: 0s`), `0` thẻ `c2pa`, đã chạy `prepublish.py` + làm `cover_9x16.jpg` + `VA-15` ([`08_FINAL_QC.md`](short/vi/08_FINAL_QC.md)) |

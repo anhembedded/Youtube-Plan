@@ -1,0 +1,416 @@
+{
+  "schema": 1,
+  "lang": "vi",
+  "tail": 5.0,
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.0
+  },
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -2.0
+  },
+  "music_below_db": 6.0,
+  "sound_levels": {
+    "SFX-08": -22,
+    "SFX-25": -36
+  },
+  "pictures": {
+    "VA-01": "VA-01_queen_trinh_thi_ngoc_truc_full.jpg",
+    "VA-02": "VA-02_princess_le_thi_ngoc_duyen_v1.jpg",
+    "VA-03": "VA-03_princess_le_thi_ngoc_duyen_v2.jpg",
+    "VA-04": "VA-04_princess_trinh_thi_ngoc_co.jpg",
+    "VA-06": "VA-06_quan_am_hoi_ha_16c.jpg",
+    "VA-08": "VA-08_duchess_yen_hau_phat_16c.jpg",
+    "VA-09": "VA-09_but_thap_balustrade_1647.jpg",
+    "VA-11": "VA-11_chua_but_thap_dalbera.jpg",
+    "VA-12": "VA-12_vinh_lang_stele_le_dynasty.jpg",
+    "VA-13": "VA-13_le_court_audience_1685.jpg",
+    "VA-14": "VA-14_ke_cho_thang_long_baron_1685.jpg"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)",
+      "cameras": {
+        "c1_hat": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": 0.0, "x": 1935, "y": 1080, "w": 1220},
+            {"t": {"say": "còn bàn tay", "plus": -0.15}, "x": 1935, "y": 1020, "w": 840}
+          ]
+        },
+        "c2_hand": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "còn bàn tay", "plus": -0.15}, "x": 1160, "y": 2920, "w": 1180},
+            {"t": {"say": "Nhưng nhìn", "plus": -0.15}, "x": 1140, "y": 2920, "w": 900}
+          ]
+        },
+        "c3_robe": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Nhưng nhìn", "plus": -0.15}, "x": 1850, "y": 2480, "w": 1550},
+            {"t": "end", "x": 1860, "y": 3120, "w": 1080}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c1_hat", "span": [0.0, {"say": "còn bàn tay", "plus": -0.15}]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c1_hat", "width": 0.20, "top": 0.085, "align": "left", "span": [0.0, {"say": "còn bàn tay", "plus": -0.15}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c2_hand", "span": [{"say": "còn bàn tay", "plus": -0.15}, {"say": "Nhưng nhìn", "plus": -0.15}]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c2_hand", "width": 0.20, "top": 0.085, "align": "left", "span": [{"say": "còn bàn tay", "plus": -0.15}, {"say": "Nhưng nhìn", "plus": -0.15}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c3_robe", "span": [{"say": "Nhưng nhìn", "plus": -0.15}, "end"]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c3_robe", "width": 0.20, "top": 0.085, "align": "left", "span": [{"say": "Nhưng nhìn", "plus": -0.15}, "end"]}
+      ],
+      "sfx": [
+        {"id": "SFX-08", "at": 0.1}
+      ]
+    },
+    {
+      "name": "SC-2",
+      "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)",
+      "cameras": {
+        "c1_wide": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": 0.0, "x": 1824, "y": 2736, "w": 3060},
+            {"t": {"say": "Vì sao", "plus": -0.15}, "x": 1824, "y": 2480, "w": 2550}
+          ]
+        },
+        "c2_bust": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Vì sao", "plus": -0.15}, "x": 1900, "y": 1520, "w": 1750},
+            {"t": "end", "x": 1900, "y": 1460, "w": 1420}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c1_wide", "span": [0.0, {"say": "Vì sao", "plus": -0.15}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c2_bust", "span": [{"say": "Vì sao", "plus": -0.15}, "end"]},
+        {
+          "fx": "FX-07",
+          "panel": false,
+          "y": 0.88,
+          "size": 34,
+          "lines": ["Tượng Hoàng hậu Trịnh Thị Ngọc Trúc · TK XVII"],
+          "span": [0.2, {"say": "Vì sao", "plus": -0.15}]
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "cameras": {
+        "c1_qa_wide": {
+          "picture": "VA-06",
+          "keys": [
+            {"t": 0.0, "x": 1824, "y": 2050, "w": 3150},
+            {"t": {"say": "không mang vẻ"}, "x": 1824, "y": 1650, "w": 2450}
+          ]
+        },
+        "c2_qa_close": {
+          "picture": "VA-06",
+          "keys": [
+            {"t": {"say": "không mang vẻ"}, "x": 1824, "y": 1100, "w": 1580},
+            {"t": {"say": "Gương mặt", "plus": -0.15}, "x": 1824, "y": 1000, "w": 1220}
+          ]
+        },
+        "c3_face": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Gương mặt", "plus": -0.15}, "x": 1910, "y": 1750, "w": 1680},
+            {"t": {"say": "cổ cao"}, "x": 1910, "y": 1780, "w": 1240}
+          ]
+        },
+        "c4_neck": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "cổ cao"}, "x": 1910, "y": 1920, "w": 1150},
+            {"t": "end", "x": 1910, "y": 1980, "w": 900}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-06", "camera": "c1_qa_wide", "source": "Minh họa: Tượng Quan Âm chùa Hội Hà, TK 16 (CC0)", "span": [0.0, {"say": "không mang vẻ"}]},
+        {"fx": "FX-02", "picture": "VA-06", "camera": "c2_qa_close", "source": "Minh họa: Tượng Quan Âm chùa Hội Hà, TK 16 (CC0)", "span": [{"say": "không mang vẻ"}, {"say": "Gương mặt", "plus": -0.15}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c3_face", "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)", "span": [{"say": "Gương mặt", "plus": -0.15}, {"say": "cổ cao"}]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c3_face", "width": 0.20, "top": 0.085, "align": "left", "span": [{"say": "Gương mặt", "plus": -0.15}, {"say": "cổ cao"}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c4_neck", "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)", "span": [{"say": "cổ cao"}, "end"]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c4_neck", "width": 0.20, "top": 0.085, "align": "left", "span": [{"say": "cổ cao"}, "end"]}
+      ]
+    },
+    {
+      "name": "SC-4",
+      "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)",
+      "cameras": {
+        "c1_collar": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": 0.0, "x": 1420, "y": 2480, "w": 1350},
+            {"t": {"say": "ngồi kiết già", "plus": -0.1}, "x": 2250, "y": 2720, "w": 1220}
+          ]
+        },
+        "c2_hands": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "ngồi kiết già", "plus": -0.1}, "x": 1750, "y": 3380, "w": 2550},
+            {"t": {"say": "Hai nhóm"}, "x": 1750, "y": 3480, "w": 1880}
+          ]
+        },
+        "c3_crown": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Hai nhóm"}, "x": 1910, "y": 1480, "w": 1600},
+            {"t": {"say": "chìa khóa", "plus": -0.1}, "x": 1910, "y": 1450, "w": 1220}
+          ]
+        },
+        "c4_key": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "chìa khóa", "plus": -0.1}, "x": 1850, "y": 2650, "w": 2850},
+            {"t": "end", "x": 1850, "y": 1950, "w": 1950}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c1_collar", "span": [0.0, {"say": "ngồi kiết già", "plus": -0.1}]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c1_collar", "width": 0.20, "top": 0.085, "align": "left", "span": [0.0, {"say": "ngồi kiết già", "plus": -0.1}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c2_hands", "span": [{"say": "ngồi kiết già", "plus": -0.1}, {"say": "Hai nhóm"}]},
+        {"fx": "FX-03", "camera": "c2_hands", "box": [860, 2500, 2650, 4150], "dim": 0.45, "span": [{"say": "ngồi kiết già", "plus": -0.1}, {"say": "Hai nhóm"}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c3_crown", "span": [{"say": "Hai nhóm"}, {"say": "chìa khóa", "plus": -0.1}]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c3_crown", "width": 0.20, "top": 0.085, "align": "left", "span": [{"say": "Hai nhóm"}, {"say": "chìa khóa", "plus": -0.1}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c4_key", "span": [{"say": "chìa khóa", "plus": -0.1}, "end"]}
+      ]
+    },
+    {
+      "name": "SC-5",
+      "cameras": {
+        "c1_queen": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": 0.0, "x": 1910, "y": 1780, "w": 1580},
+            {"t": {"say": "Trước khi", "plus": -0.1}, "x": 1910, "y": 1750, "w": 1180}
+          ]
+        },
+        "c2_stele": {
+          "picture": "VA-12",
+          "keys": [
+            {"t": {"say": "Trước khi", "plus": -0.1}, "x": 1150, "y": 2400, "w": 1200},
+            {"t": {"say": "bốn người con", "plus": -0.3}, "x": 1150, "y": 1480, "w": 1080}
+          ]
+        },
+        "c3_wide": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "bốn người con", "plus": -0.3}, "x": 1824, "y": 2736, "w": 3060},
+            {"t": "end", "x": 1824, "y": 2550, "w": 2500}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c1_queen", "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)", "span": [0.0, {"say": "Trước khi", "plus": -0.1}]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c1_queen", "width": 0.20, "top": 0.085, "align": "left", "span": [0.0, {"say": "Trước khi", "plus": -0.1}]},
+        {"fx": "FX-02", "picture": "VA-12", "camera": "c2_stele", "source": "Minh họa: Bản dựng Bia Vĩnh Lăng triều Lê · Bảo tàng Lịch sử QG (CC0)", "span": [{"say": "Trước khi", "plus": -0.1}, {"say": "bốn người con", "plus": -0.3}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c3_wide", "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)", "span": [{"say": "bốn người con", "plus": -0.3}, "end"]}
+      ]
+    },
+    {
+      "name": "SC-6",
+      "cameras": {
+        "c1_kecho": {
+          "picture": "VA-14",
+          "keys": [
+            {"t": 0.0, "x": 760, "y": 820, "w": 1060},
+            {"t": {"say": "năm một nghìn", "plus": -0.15}, "x": 1350, "y": 760, "w": 960}
+          ]
+        },
+        "c2a_throne": {
+          "picture": "VA-13",
+          "keys": [
+            {"t": {"say": "năm một nghìn", "plus": -0.15}, "x": 2110, "y": 1340, "w": 1460},
+            {"t": {"say": "Thần Tông", "plus": 0.1}, "x": 2110, "y": 1150, "w": 980}
+          ]
+        },
+        "c2b_queen": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Thần Tông", "plus": 0.1}, "x": 1910, "y": 1580, "w": 1750},
+            {"t": {"say": "Cuộc hôn nhân", "plus": -0.15}, "x": 1910, "y": 1500, "w": 1320}
+          ]
+        },
+        "c3_mandarins": {
+          "picture": "VA-13",
+          "keys": [
+            {"t": {"say": "Cuộc hôn nhân", "plus": -0.15}, "x": 1960, "y": 1880, "w": 1520},
+            {"t": {"say": "phê bình khắt khe", "plus": -0.2}, "x": 1960, "y": 1820, "w": 2360}
+          ]
+        },
+        "c4_spot": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "phê bình khắt khe", "plus": -0.2}, "x": 1910, "y": 1720, "w": 1150},
+            {"t": {"say": "Nhưng bất chấp", "plus": -0.15}, "x": 1910, "y": 1740, "w": 920}
+          ]
+        },
+        "c5_out": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Nhưng bất chấp", "plus": -0.15}, "x": 1824, "y": 2400, "w": 2000},
+            {"t": "end", "x": 1824, "y": 2736, "w": 3060}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-14", "camera": "c1_kecho", "source": "Minh họa: Kinh thành Kẻ Chợ (Thăng Long) TK XVII · Samuel Baron (PD)", "span": [0.0, {"say": "năm một nghìn", "plus": -0.15}]},
+        {"fx": "FX-02", "picture": "VA-13", "camera": "c2a_throne", "source": "Minh họa: Triều đình nhà Lê trung hưng, khoảng 1684–1685 (PD)", "span": [{"say": "năm một nghìn", "plus": -0.15}, {"say": "Thần Tông", "plus": 0.1}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c2b_queen", "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)", "span": [{"say": "Thần Tông", "plus": 0.1}, {"say": "Cuộc hôn nhân", "plus": -0.15}]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c2b_queen", "width": 0.20, "top": 0.085, "align": "left", "span": [{"say": "Thần Tông", "plus": 0.1}, {"say": "Cuộc hôn nhân", "plus": -0.15}]},
+        {"fx": "FX-02", "picture": "VA-13", "camera": "c3_mandarins", "source": "Minh họa: Quan văn võ triều đình nhà Lê, khoảng 1684–1685 (PD)", "span": [{"say": "Cuộc hôn nhân", "plus": -0.15}, {"say": "phê bình khắt khe", "plus": -0.2}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c4_spot", "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)", "span": [{"say": "phê bình khắt khe", "plus": -0.2}, {"say": "Nhưng bất chấp", "plus": -0.15}]},
+        {"fx": "FX-03", "camera": "c4_spot", "box": [1500, 1320, 2340, 2140], "dim": 0.55, "span": [{"say": "phê bình khắt khe", "plus": -0.2}, {"say": "Nhưng bất chấp", "plus": -0.15}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c5_out", "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)", "span": [{"say": "Nhưng bất chấp", "plus": -0.15}, "end"]}
+      ]
+    },
+    {
+      "name": "SC-7",
+      "cameras": {
+        "c1_butthap": {
+          "picture": "VA-11",
+          "keys": [
+            {"t": 0.0, "x": 600, "y": 580, "w": 660},
+            {"t": {"say": "Pháp Tính"}, "x": 880, "y": 620, "w": 600}
+          ]
+        },
+        "c2_stone": {
+          "picture": "VA-09",
+          "keys": [
+            {"t": {"say": "Pháp Tính"}, "x": 1850, "y": 1880, "w": 1220},
+            {"t": {"say": "Công chúa", "plus": -0.2}, "x": 3250, "y": 1880, "w": 1020}
+          ]
+        },
+        "c3_princess": {
+          "picture": "VA-02",
+          "keys": [
+            {"t": {"say": "Công chúa", "plus": -0.2}, "x": 1824, "y": 2650, "w": 3040},
+            {"t": {"say": "Bút Tháp", "plus": -0.4}, "x": 1824, "y": 2250, "w": 2250}
+          ]
+        },
+        "c4_princess_side": {
+          "picture": "VA-03",
+          "keys": [
+            {"t": {"say": "Bút Tháp", "plus": -0.4}, "x": 1824, "y": 2050, "w": 2450},
+            {"t": "end", "x": 1824, "y": 1750, "w": 1750}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-11", "camera": "c1_butthap", "source": "Chùa Bút Tháp, Bắc Ninh · Ảnh: Jean-Pierre Dalbéra (CC BY 2.0)", "span": [0.0, {"say": "Pháp Tính"}]},
+        {"fx": "FX-02", "picture": "VA-09", "camera": "c2_stone", "source": "Lan can đá chùa Bút Tháp, Bắc Ninh, 1647 (CC0)", "span": [{"say": "Pháp Tính"}, {"say": "Công chúa", "plus": -0.2}]},
+        {"fx": "FX-02", "picture": "VA-02", "camera": "c3_princess", "source": "Tượng Công chúa Lê Thị Ngọc Duyên · Chùa Bút Tháp, 1647 (CC0)", "span": [{"say": "Công chúa", "plus": -0.2}, {"say": "Bút Tháp", "plus": -0.4}]},
+        {"fx": "FX-02", "picture": "VA-03", "camera": "c4_princess_side", "source": "Tượng Công chúa Lê Thị Ngọc Duyên · Chùa Bút Tháp, 1647 (CC0)", "span": [{"say": "Bút Tháp", "plus": -0.4}, "end"]}
+      ]
+    },
+    {
+      "name": "SC-8",
+      "cameras": {
+        "c1_yen": {
+          "picture": "VA-08",
+          "keys": [
+            {"t": 0.0, "x": 1824, "y": 2650, "w": 3040},
+            {"t": {"say": "Trong truyền thống ấy", "plus": -0.2}, "x": 1824, "y": 2000, "w": 2000}
+          ]
+        },
+        "c2_co": {
+          "picture": "VA-04",
+          "keys": [
+            {"t": {"say": "Trong truyền thống ấy", "plus": -0.2}, "x": 1824, "y": 2700, "w": 3040},
+            {"t": {"say": "Pho tượng này", "plus": -0.25}, "x": 1824, "y": 1780, "w": 1900}
+          ]
+        },
+        "c3_queen_up": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Pho tượng này", "plus": -0.25}, "x": 1824, "y": 2736, "w": 3060},
+            {"t": {"say": "năm một nghìn"}, "x": 1824, "y": 2300, "w": 2400}
+          ]
+        },
+        "c4_queen_detail": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "năm một nghìn"}, "x": 1350, "y": 2800, "w": 1680},
+            {"t": {"say": "Pho tượng Trịnh Thị"}, "x": 1850, "y": 2400, "w": 1480}
+          ]
+        },
+        "c5_queen_out": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Pho tượng Trịnh Thị"}, "x": 1824, "y": 2150, "w": 2250},
+            {"t": "end", "x": 1824, "y": 2736, "w": 3060}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-08", "camera": "c1_yen", "source": "Minh họa: Tượng hậu Phật Quận chúa Yên, TK 16 (CC0)", "span": [0.0, {"say": "Trong truyền thống ấy", "plus": -0.2}]},
+        {"fx": "FX-02", "picture": "VA-04", "camera": "c2_co", "source": "Minh họa: Tượng hậu Phật Quận chúa Ngọc Cơ · Chùa Bút Tháp, 1647 (CC0)", "span": [{"say": "Trong truyền thống ấy", "plus": -0.2}, {"say": "Pho tượng này", "plus": -0.25}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c3_queen_up", "source": "Chùa Mật Sơn, Thanh Hóa, tới Bảo tàng Mỹ thuật VN, 1992 (PD)", "span": [{"say": "Pho tượng này", "plus": -0.25}, {"say": "năm một nghìn"}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c4_queen_detail", "source": "Chùa Mật Sơn, Thanh Hóa, tới Bảo tàng Mỹ thuật VN, 1992 (PD)", "span": [{"say": "năm một nghìn"}, {"say": "Pho tượng Trịnh Thị"}]},
+        {"fx": "FX-23", "picture": "VA-01", "camera": "c4_queen_detail", "width": 0.20, "top": 0.085, "align": "left", "span": [{"say": "năm một nghìn"}, {"say": "Pho tượng Trịnh Thị"}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c5_queen_out", "source": "Chùa Mật Sơn, Thanh Hóa, tới Bảo tàng Mỹ thuật VN, 1992 (PD)", "span": [{"say": "Pho tượng Trịnh Thị"}, "end"]}
+      ],
+      "sfx": [
+        {"id": "SFX-08", "at": {"say": "hậu Phật"}}
+      ]
+    },
+    {
+      "name": "SC-9",
+      "source": "Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)",
+      "cameras": {
+        "c1_close": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": 0.0, "x": 1910, "y": 1480, "w": 1580},
+            {"t": {"say": "Nhưng chính"}, "x": 1910, "y": 1450, "w": 1150}
+          ]
+        },
+        "c2_pullback": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Nhưng chính"}, "x": 1824, "y": 2150, "w": 1850},
+            {"t": {"say": "Ở quê bạn"}, "x": 1824, "y": 2736, "w": 3060}
+          ]
+        },
+        "c3_settle": {
+          "picture": "VA-01",
+          "keys": [
+            {"t": {"say": "Ở quê bạn"}, "x": 1824, "y": 2736, "w": 3020},
+            {"t": {"say": "cổ vật tiếp theo", "plus": 1.6}, "x": 1824, "y": 2180, "w": 2350},
+            {"t": "end", "x": 1824, "y": 2180, "w": 2250}
+          ]
+        }
+      },
+      "layers": [
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c1_close", "span": [0.0, {"say": "Nhưng chính"}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c2_pullback", "span": [{"say": "Nhưng chính"}, {"say": "Ở quê bạn"}]},
+        {"fx": "FX-02", "picture": "VA-01", "camera": "c3_settle", "span": [{"say": "Ở quê bạn"}, "end"]},
+        {
+          "fx": "FX-21",
+          "span": [{"say": "cổ vật tiếp theo", "plus": 1.6}, "end"],
+          "eyebrow": "Hồ sơ bảo tàng",
+          "title": "Tượng Hoàng hậu Trịnh Thị Ngọc Trúc",
+          "subtitle": "Gỗ mít sơn son thếp vàng · Cao 111 cm · TK XVII",
+          "fields": [
+            ["Gốc tích", "Chùa Mật Sơn (Thanh Hóa)"],
+            ["Lưu giữ", "Bảo tàng Mỹ thuật Việt Nam (từ 1992)"],
+            ["Chất liệu", "Gỗ mít sơn son thếp vàng"],
+            ["Tư liệu ảnh", "Hiện vật: BTMV VN (PD/CC0) · Bút Tháp: Jean-Pierre Dalbéra (CC BY 2.0)"]
+          ],
+          "museum": "Bảo tàng Mỹ thuật Việt Nam · Hà Nội",
+          "credit": "Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI voice",
+          "promise": "Mỗi cổ vật thật, mọi dữ kiện đều có nguồn.",
+          "follow": "Follow Objects of Asia"
+        }
+      ]
+    }
+  ]
+}
