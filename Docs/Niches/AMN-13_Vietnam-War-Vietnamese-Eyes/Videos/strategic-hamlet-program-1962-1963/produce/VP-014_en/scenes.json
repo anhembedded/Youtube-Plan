@@ -73,10 +73,16 @@
               "w": 470.0
             },
             {
+              "t": 9.8,
+              "x": 335.0,
+              "y": 300.0,
+              "w": 430.0
+            },
+            {
               "t": "end",
-              "x": 365.0,
-              "y": 290.0,
-              "w": 410.0
+              "x": 465.0,
+              "y": 275.0,
+              "w": 395.0
             }
           ]
         }
@@ -133,12 +139,12 @@
       ],
       "music": {
         "id": "BGM-08",
-        "below_db": 8,
+        "below_db": 6,
         "fade": [
           0.5,
           1.0
         ],
-        "until": 52.53
+        "until": 56.53
       }
     },
     {
@@ -579,7 +585,7 @@
           "clip": "VA-17d",
           "from": 0.0,
           "speed": 0.55,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -645,7 +651,7 @@
           "clip": "VA-17h",
           "from": 0.0,
           "speed": 0.78,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -734,7 +740,7 @@
           "clip": "VA-17b",
           "from": 0.0,
           "speed": 0.78,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -860,7 +866,7 @@
       ],
       "music": {
         "id": "BGM-19",
-        "below_db": 8,
+        "below_db": 6,
         "fade": [
           1.2,
           1.2
@@ -898,7 +904,7 @@
           "clip": "VA-17e",
           "from": 0.0,
           "speed": 0.65,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -967,7 +973,7 @@
           "clip": "VA-18c",
           "from": 0.0,
           "speed": 0.72,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -1056,7 +1062,7 @@
           "clip": "VA-18a",
           "from": 0.0,
           "speed": 0.9,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.014,
           "vignette": 0.25,
           "span": [
@@ -2488,7 +2494,7 @@
           "clip": "VA-18e",
           "from": 0.0,
           "speed": 0.9,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -2616,7 +2622,7 @@
       ],
       "music": {
         "id": "BGM-19b",
-        "below_db": 8,
+        "below_db": 6,
         "fade": [
           1.2,
           1.5
@@ -2632,7 +2638,7 @@
           "clip": "VA-18e",
           "from": 0.0,
           "speed": 0.65,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -2694,7 +2700,7 @@
           "clip": "VA-18a",
           "from": 0.0,
           "speed": 0.95,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.014,
           "vignette": 0.25,
           "span": [
@@ -2758,7 +2764,7 @@
           "clip": "VA-17j",
           "from": 0.0,
           "speed": 0.85,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -2838,7 +2844,7 @@
           "clip": "VA-18d",
           "from": 0.0,
           "speed": 0.78,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -2900,7 +2906,7 @@
           "clip": "VA-17k",
           "from": 0.0,
           "speed": 0.95,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -2966,7 +2972,7 @@
           "clip": "VA-17c",
           "from": 0.0,
           "speed": 0.95,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3216,7 +3222,7 @@
           "clip": "VA-17f",
           "from": 0.0,
           "speed": 0.85,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3348,7 +3354,7 @@
           "clip": "VA-17g",
           "from": 0.0,
           "speed": 0.9,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3416,7 +3422,7 @@
       ],
       "music": {
         "id": "BGM-09",
-        "below_db": 8,
+        "below_db": 6,
         "fade": [
           1.5,
           1.5
@@ -3433,7 +3439,7 @@
           "clip": "VA-17e",
           "from": 0.0,
           "speed": 0.85,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3448,7 +3454,7 @@
           "clip": "VA-17a",
           "from": 0.0,
           "speed": 0.85,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3465,7 +3471,7 @@
           "clip": "VA-18f",
           "from": 0.0,
           "speed": 0.85,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3579,7 +3585,7 @@
           "clip": "VA-17f",
           "from": 0.0,
           "speed": 0.85,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3594,7 +3600,7 @@
           "clip": "VA-18f",
           "from": 4.0,
           "speed": 0.85,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3894,7 +3900,7 @@
           "clip": "VA-17b",
           "from": 0.0,
           "speed": 0.95,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3911,7 +3917,7 @@
           "clip": "VA-18b",
           "from": 0.0,
           "speed": 0.95,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -3993,7 +3999,7 @@
           "clip": "VA-17g",
           "from": 0.0,
           "speed": 0.9,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -4010,7 +4016,7 @@
           "clip": "VA-18c",
           "from": 0.0,
           "speed": 0.95,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -4027,7 +4033,7 @@
           "clip": "VA-17k",
           "from": 0.0,
           "speed": 0.95,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -4869,6 +4875,136 @@
               "style": "body"
             }
           ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
         }
       ],
       "sfx": [
@@ -4999,7 +5135,7 @@
           "clip": "VA-17a",
           "from": 0.0,
           "speed": 0.85,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.012,
           "vignette": 0.25,
           "span": [
@@ -5034,7 +5170,7 @@
           "clip": "VA-17d",
           "from": 0.0,
           "speed": 0.72,
-          "fit": "cover",
+          "fit": "contain",
           "push": 0.015,
           "vignette": 0.3,
           "span": [
@@ -5132,7 +5268,7 @@
       ],
       "music": {
         "id": "BGM-11",
-        "below_db": 8,
+        "below_db": 6,
         "fade": [
           1.5,
           3.0
@@ -5167,5 +5303,5 @@
     "lufs": -14.2,
     "true_peak_db": -2.0
   },
-  "music_below_db": 8
+  "music_below_db": 6
 }

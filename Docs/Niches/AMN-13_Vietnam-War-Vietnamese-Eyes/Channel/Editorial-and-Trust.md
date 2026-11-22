@@ -81,3 +81,4 @@
 ## 2. Áp dụng vào Quy trình Sản xuất 8 Tầng & Kiểm định Kỹ thuật
 - Cả hai trục nội dung vận hành trên cùng quy trình 8 tầng ([D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md)): nhận diện trục nội dung tại `01_EDITORIAL_DIRECTION.md`, chọn hệ thống kể chuyện và hình/âm tại `03_DIRECTOR_BLUEPRINT.md`, và nghiệm thu qua 3 cổng Human Gate theo tiêu chí tương ứng tại [`00_PROJECT_CONSTITUTION.md` §3.5](../rules/00_PROJECT_CONSTITUTION.md).
 - Mọi bản dựng video (`produce/`) của AMN-13 phải chạy qua `python -m vidkit video-check` và tuân thủ các ngưỡng `pack.json` đã phê duyệt tại `CH-8`.
+- **Giữ nguyên tỷ lệ gốc của video tài liệu (`FX-17` `fit: "contain"` — Owner QA directive, 2026-11-22):** Toàn bộ đoạn phim tài liệu lưu trữ gốc (tỷ lệ 4:3 / ~3:4) phải giữ nguyên khung hình gốc (`"fit": "contain"`), **không crop ép sang 16:9** để tránh mất chi tiết hiện trường và mép khuôn hình lịch sử.

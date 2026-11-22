@@ -11,577 +11,577 @@ Beside it, the ground drops into a ditch.
 Look at the line where the field ends.
 
 4
-00:00:10,838 --> 00:00:14,386
+00:00:14,838 --> 00:00:18,386
 South Vietnam's Strategic Hamlet Program sought to turn rural
 
 5
-00:00:14,386 --> 00:00:18,600
+00:00:18,386 --> 00:00:22,600
 hamlets into organized units of local defense and government,
 
 6
-00:00:18,600 --> 00:00:21,436
+00:00:22,600 --> 00:00:25,436
 combining security with administration and services.
 
 7
-00:00:22,277 --> 00:00:26,294
+00:00:26,277 --> 00:00:30,294
 How would reorganizing a hamlet help the government control the countryside?
 
 8
-00:00:28,023 --> 00:00:32,349
+00:00:32,023 --> 00:00:36,349
 An archival photograph places that fence at a strategic hamlet in Củ
 
 9
-00:00:32,349 --> 00:00:34,830
+00:00:36,349 --> 00:00:38,830
 Chi on March third, nineteen sixty-two.
 
 10
-00:00:35,523 --> 00:00:37,036
+00:00:39,523 --> 00:00:41,036
 In a separate field report,
 
 11
-00:00:37,036 --> 00:00:41,235
+00:00:41,036 --> 00:00:45,235
 John Donnell and Gerald Hickey identify Củ Chi as a pilot district.
 
 12
-00:00:41,890 --> 00:00:45,197
+00:00:45,890 --> 00:00:49,197
 The photograph shows us a fence and ditch at one site,
 
 13
-00:00:45,197 --> 00:00:47,176
+00:00:49,197 --> 00:00:51,176
 not the complete layout of the hamlet.
 
 14
-00:00:47,528 --> 00:00:51,252
+00:00:51,528 --> 00:00:55,252
 The report gives us a wider view of what the program asked of people.
 
 15
-00:00:52,528 --> 00:00:54,872
+00:00:56,528 --> 00:00:58,872
 In South Vietnamese planning documents,
 
 16
-00:00:54,872 --> 00:00:59,228
+00:00:58,872 --> 00:01:03,228
 insurgents drew food, manpower and intelligence from rural villages.
 
 17
-00:00:59,766 --> 00:01:03,175
+00:01:03,766 --> 00:01:07,175
 A British adviser's draft plan for the delta set out to protect
 
 18
-00:01:03,175 --> 00:01:05,719
+00:01:07,175 --> 00:01:09,719
 those communities and cut off insurgent access.
 
 19
-00:01:06,171 --> 00:01:09,731
+00:01:10,171 --> 00:01:13,731
 It treated physical control and protection as part of the same job.
 
 20
-00:01:10,404 --> 00:01:14,006
+00:01:14,404 --> 00:01:18,006
 An American policy assessment put the next step in political terms.
 
 21
-00:01:14,488 --> 00:01:17,943
+00:01:18,488 --> 00:01:21,943
 It linked security to local governance and economic help,
 
 22
-00:01:17,943 --> 00:01:20,224
+00:01:21,943 --> 00:01:24,224
 hoping those changes would win rural support.
 
 23
-00:01:20,800 --> 00:01:22,324
+00:01:24,800 --> 00:01:26,324
 Planners expected defense,
 
 24
-00:01:22,324 --> 00:01:24,904
+00:01:26,324 --> 00:01:28,904
 governance and aid to reinforce one another.
 
 25
-00:01:26,460 --> 00:01:29,544
+00:01:30,460 --> 00:01:33,544
 On February third, nineteen sixty-two,
 
 26
-00:01:29,544 --> 00:01:33,999
+00:01:33,544 --> 00:01:37,999
 the South Vietnamese government issued Decree Eleven T T P.
 
 27
-00:01:33,999 --> 00:01:37,332
+00:01:37,999 --> 00:01:41,332
 It created a committee that brought several ministries together.
 
 28
-00:01:37,615 --> 00:01:40,486
+00:01:41,615 --> 00:01:44,486
 Its job was to draw up a plan for the whole country.
 
 29
-00:01:41,079 --> 00:01:44,048
+00:01:45,079 --> 00:01:48,048
 The decree also called for committees in the provinces,
 
 30
-00:01:44,048 --> 00:01:45,621
+00:01:48,048 --> 00:01:49,621
 chaired by the province chiefs.
 
 31
-00:01:46,630 --> 00:01:50,759
+00:01:50,630 --> 00:01:54,759
 In a later memo, General Maxwell Taylor put formal approval of the
 
 32
-00:01:50,759 --> 00:01:52,502
+00:01:54,759 --> 00:01:56,502
 national plan in early August.
 
 33
-00:01:53,098 --> 00:01:55,465
+00:01:57,098 --> 00:01:59,465
 The February decree had commissioned the plan.
 
 34
-00:01:56,078 --> 00:01:58,762
+00:02:00,078 --> 00:02:02,762
 Taylor was describing the later step of approving it.
 
 35
-00:02:00,212 --> 00:02:02,593
+00:02:04,212 --> 00:02:06,593
 In the South Vietnamese policy outline,
 
 36
-00:02:02,593 --> 00:02:05,786
+00:02:06,593 --> 00:02:09,786
 the hamlet was where the government hoped to restore security.
 
 37
-00:02:05,986 --> 00:02:09,547
+00:02:09,986 --> 00:02:13,547
 Planning guidelines also distinguished between ordinary strategic
 
 38
-00:02:09,547 --> 00:02:13,569
+00:02:13,547 --> 00:02:17,569
 hamlets in secure areas and more heavily fortified fighting hamlets
 
 39
-00:02:13,569 --> 00:02:15,486
+00:02:17,569 --> 00:02:19,486
 intended for contested front lines.
 
 40
-00:02:16,035 --> 00:02:19,654
+00:02:20,035 --> 00:02:23,654
 Donnell and Hickey describe families in isolated locations being
 
 41
-00:02:19,654 --> 00:02:23,046
+00:02:23,654 --> 00:02:27,046
 regrouped inside the defensive perimeter to varying extents.
 
 42
-00:02:23,739 --> 00:02:27,225
+00:02:27,739 --> 00:02:31,225
 Inside the hamlet, the survey describes a three-part system.
 
 43
-00:02:27,841 --> 00:02:29,802
+00:02:31,841 --> 00:02:33,802
 First came local defense:
 
 44
-00:02:29,802 --> 00:02:32,273
+00:02:33,802 --> 00:02:36,273
 a Self-Defense Corps unit of five to twelve men.
 
 45
-00:02:32,833 --> 00:02:35,857
+00:02:36,833 --> 00:02:39,857
 Auxiliary warning and guard groups from the Republican Youth
 
 46
-00:02:35,857 --> 00:02:39,416
+00:02:39,857 --> 00:02:43,416
 supported that unit, while local fortifications varied by place.
 
 47
-00:02:39,899 --> 00:02:43,426
+00:02:43,899 --> 00:02:47,426
 Beyond the perimeter, the plan relied on mobile Civil Guard units
 
 48
-00:02:43,426 --> 00:02:47,283
+00:02:47,426 --> 00:02:51,283
 for reinforcement, backed by the regular army if major attacks occurred.
 
 49
-00:02:48,780 --> 00:02:50,409
+00:02:52,780 --> 00:02:54,409
 Alongside physical defense,
 
 50
-00:02:50,409 --> 00:02:53,306
+00:02:54,409 --> 00:02:57,306
 the system included population-control measures.
 
 51
-00:02:53,821 --> 00:02:56,351
+00:02:57,821 --> 00:03:00,351
 On March sixteenth, nineteen sixty-two,
 
 52
-00:02:56,351 --> 00:03:00,419
+00:03:00,351 --> 00:03:04,419
 instructions for the Third Tactical Zone specified family censuses,
 
 53
-00:03:00,419 --> 00:03:02,655
+00:03:04,419 --> 00:03:06,655
 identification cards, and curfews.
 
 54
-00:03:03,156 --> 00:03:05,199
+00:03:07,156 --> 00:03:09,199
 Directives also set up checkpoints,
 
 55
-00:03:05,199 --> 00:03:08,652
+00:03:09,199 --> 00:03:12,652
 surprise patrols, and controls on moving rice and food.
 
 56
-00:03:09,316 --> 00:03:12,056
+00:03:13,316 --> 00:03:16,056
 Those rules reflected one tactical zone,
 
 57
-00:03:12,056 --> 00:03:14,170
+00:03:16,056 --> 00:03:18,170
 not uniform practice in every hamlet.
 
 58
-00:03:14,885 --> 00:03:17,218
+00:03:18,885 --> 00:03:21,218
 Second came local administration:
 
 59
-00:03:17,218 --> 00:03:20,076
+00:03:21,218 --> 00:03:24,076
 a hamlet chief and council with specialized assistants.
 
 60
-00:03:20,528 --> 00:03:22,606
+00:03:24,528 --> 00:03:26,606
 Third came rural services:
 
 61
-00:03:22,606 --> 00:03:26,071
+00:03:26,606 --> 00:03:30,071
 visiting teams with public health and agricultural credit staff,
 
 62
-00:03:26,071 --> 00:03:27,842
+00:03:30,071 --> 00:03:31,842
 who also organized work schedules.
 
 63
-00:03:28,243 --> 00:03:30,871
+00:03:32,243 --> 00:03:34,871
 Defense was meant to shield local governance,
 
 64
-00:03:30,871 --> 00:03:33,466
+00:03:34,871 --> 00:03:37,466
 while governance organized work and delivered aid.
 
 65
-00:03:34,159 --> 00:03:38,017
+00:03:38,159 --> 00:03:42,017
 Above the hamlet, the decree gave province chiefs a role in carrying
 
 66
-00:03:38,017 --> 00:03:38,867
+00:03:42,017 --> 00:03:42,867
 out the program.
 
 67
-00:03:39,407 --> 00:03:43,285
+00:03:43,407 --> 00:03:47,285
 Vietnamese researchers trace that chain through districts and communes.
 
 68
-00:03:43,925 --> 00:03:47,872
+00:03:47,925 --> 00:03:51,872
 At the end of that chain were residents asked for labor and materials.
 
 69
-00:03:49,272 --> 00:03:52,708
+00:03:53,272 --> 00:03:56,708
 Donnell and Hickey's account of the work draws on several hamlets in
 
 70
-00:03:52,708 --> 00:03:53,921
+00:03:56,708 --> 00:03:57,921
 the areas they surveyed.
 
 71
-00:03:54,483 --> 00:03:57,820
+00:03:58,483 --> 00:04:01,820
 This was a small, early survey of selected areas,
 
 72
-00:03:57,820 --> 00:03:59,491
+00:04:01,820 --> 00:04:03,491
 not a nationwide evaluation.
 
 73
-00:04:00,099 --> 00:04:02,955
+00:04:04,099 --> 00:04:06,955
 The farmers they spoke to told them about their time,
 
 74
-00:04:02,955 --> 00:04:04,356
+00:04:06,955 --> 00:04:08,356
 their crops and their pay.
 
 75
-00:04:05,022 --> 00:04:08,432
+00:04:09,022 --> 00:04:12,432
 The record gives us no way to match those farmers to the people in
 
 76
-00:04:08,432 --> 00:04:09,620
+00:04:12,432 --> 00:04:13,620
 the Củ Chi photographs.
 
 77
-00:04:11,106 --> 00:04:15,175
+00:04:15,106 --> 00:04:19,175
 In some hamlets, farmers detailed to compulsory projects worked
 
 78
-00:04:15,175 --> 00:04:19,372
+00:04:19,175 --> 00:04:23,372
 forty-five to ninety days between mid-December and mid-March,
 
 79
-00:04:19,372 --> 00:04:20,466
+00:04:23,372 --> 00:04:24,466
 with a break for Tết.
 
 80
-00:04:20,970 --> 00:04:24,706
+00:04:24,970 --> 00:04:28,706
 They also describe farmers contributing bamboo and other materials.
 
 81
-00:04:25,314 --> 00:04:28,572
+00:04:29,314 --> 00:04:32,572
 Some farmers blamed the work schedule for much of the damage to
 
 82
-00:04:28,572 --> 00:04:31,700
+00:04:32,572 --> 00:04:35,700
 their tobacco crop, while allowing for other causes.
 
 83
-00:04:32,557 --> 00:04:35,963
+00:04:36,557 --> 00:04:39,963
 Time spent building the hamlet came out of a season that already had
 
 84
-00:04:35,963 --> 00:04:36,813
+00:04:39,963 --> 00:04:40,813
 work of its own.
 
 85
-00:04:38,321 --> 00:04:42,161
+00:04:42,321 --> 00:04:46,161
 In one hamlet, the researchers recorded groups of villagers sent to
 
 86
-00:04:42,161 --> 00:04:46,111
+00:04:46,161 --> 00:04:50,111
 work in other hamlets, sometimes as far as a hundred kilometres away.
 
 87
-00:04:46,695 --> 00:04:50,894
+00:04:50,695 --> 00:04:54,894
 Local officials said the workers received ten piastres a day and lunch.
 
 88
-00:04:51,522 --> 00:04:55,107
+00:04:55,522 --> 00:04:59,107
 Interviewed separately, the farmers said they had received neither
 
 89
-00:04:55,107 --> 00:04:55,957
+00:04:59,107 --> 00:04:59,957
 money nor food.
 
 90
-00:04:56,499 --> 00:04:58,711
+00:05:00,499 --> 00:05:02,711
 The report preserves both accounts,
 
 91
-00:04:58,711 --> 00:05:00,620
+00:05:02,711 --> 00:05:04,620
 leaving the disagreement unresolved.
 
 92
-00:05:02,620 --> 00:05:04,274
+00:05:06,620 --> 00:05:08,274
 At some hamlets in Vĩnh Long,
 
 93
-00:05:04,274 --> 00:05:08,070
+00:05:08,274 --> 00:05:12,070
 in the Mekong Delta, the researchers saw a different layout.
 
 94
-00:05:08,573 --> 00:05:12,246
+00:05:12,573 --> 00:05:16,246
 An American diplomatic letter relaying their survey notes that some
 
 95
-00:05:12,246 --> 00:05:15,858
+00:05:16,246 --> 00:05:19,858
 had a defensive position near the center and no outer ring of
 
 96
-00:05:15,858 --> 00:05:16,708
+00:05:19,858 --> 00:05:20,708
 fortifications.
 
 97
-00:05:17,299 --> 00:05:21,163
+00:05:21,299 --> 00:05:25,163
 The fence at Củ Chi shows another way a strategic hamlet could be laid out.
 
 98
-00:05:21,867 --> 00:05:25,142
+00:05:25,867 --> 00:05:29,142
 A count of completed hamlets can tell you the scale of a program.
 
 99
-00:05:25,721 --> 00:05:29,784
+00:05:29,721 --> 00:05:33,784
 It takes other details to tell you what was actually built in any one of them.
 
 100
-00:05:30,861 --> 00:05:33,206
+00:05:34,861 --> 00:05:37,206
 In November nineteen sixty-two,
 
 101
-00:05:33,206 --> 00:05:36,416
+00:05:37,206 --> 00:05:40,416
 General Maxwell Taylor's memo put a figure on the program.
 
 102
-00:05:37,067 --> 00:05:40,618
+00:05:41,067 --> 00:05:44,618
 It recorded three thousand three hundred and fifty-three hamlets
 
 103
-00:05:40,618 --> 00:05:41,784
+00:05:44,618 --> 00:05:45,784
 reported as complete.
 
 104
-00:05:42,470 --> 00:05:45,388
+00:05:46,470 --> 00:05:49,388
 To someone reading a single line in that memo,
 
 105
-00:05:45,388 --> 00:05:47,836
+00:05:49,388 --> 00:05:51,836
 the figure gave the scale of the work reported.
 
 106
-00:05:48,497 --> 00:05:51,254
+00:05:52,497 --> 00:05:55,254
 On the same page, Taylor offered another number.
 
 107
-00:05:51,805 --> 00:05:53,576
+00:05:55,805 --> 00:05:57,576
 He was using a different standard.
 
 108
-00:05:54,914 --> 00:05:58,396
+00:05:58,914 --> 00:06:02,396
 Taylor estimated that probably no more than six hundred had the
 
 109
-00:05:58,396 --> 00:05:59,943
+00:06:02,396 --> 00:06:03,943
 features he was looking for.
 
 110
-00:06:00,646 --> 00:06:01,982
+00:06:04,646 --> 00:06:05,982
 He looked for equipment,
 
 111
-00:06:01,982 --> 00:06:04,129
+00:06:05,982 --> 00:06:08,129
 defensive works, security forces,
 
 112
-00:06:04,129 --> 00:06:05,311
+00:06:08,129 --> 00:06:09,311
 and local government.
 
 113
-00:06:05,869 --> 00:06:08,706
+00:06:09,869 --> 00:06:12,706
 One number tells us how many were reported complete.
 
 114
-00:06:09,298 --> 00:06:12,592
+00:06:13,298 --> 00:06:16,592
 The other is Taylor's estimate of how many met his standard.
 
 115
-00:06:13,193 --> 00:06:17,031
+00:06:17,193 --> 00:06:21,031
 The gap between the numbers is no measure of how many people lived safely.
 
 116
-00:06:19,031 --> 00:06:22,484
+00:06:23,031 --> 00:06:26,484
 A December telegram from the US Embassy carried a report by a
 
 117
-00:06:22,484 --> 00:06:24,579
+00:06:26,484 --> 00:06:28,579
 provincial representative on Long An.
 
 118
-00:06:25,347 --> 00:06:29,197
+00:06:29,347 --> 00:06:33,197
 By late September, Long An officials had reported two hundred and
 
 119
-00:06:29,197 --> 00:06:32,207
+00:06:33,197 --> 00:06:36,207
 nineteen hamlets complete and meeting six criteria.
 
 120
-00:06:32,857 --> 00:06:36,562
+00:06:36,857 --> 00:06:40,562
 Two months later, American officials and a new province chief
 
 121
-00:06:36,562 --> 00:06:39,541
+00:06:40,562 --> 00:06:43,541
 estimated that only about forty-five remained viable.
 
 122
-00:06:40,477 --> 00:06:42,731
+00:06:44,477 --> 00:06:46,731
 Writing to the White House that December,
 
 123
-00:06:42,731 --> 00:06:45,764
+00:06:46,731 --> 00:06:49,764
 Michael Forrestal outlined two explanations for the gap.
 
 124
-00:06:46,455 --> 00:06:49,726
+00:06:50,455 --> 00:06:53,726
 Some hamlets had lost effectiveness under insurgent pressure when
 
 125
-00:06:49,726 --> 00:06:52,695
+00:06:53,726 --> 00:06:56,695
 government protection and reinforcements proved inadequate.
 
 126
-00:06:53,303 --> 00:06:56,022
+00:06:57,303 --> 00:07:00,022
 Earlier reporting may also have been overstated,
 
 127
-00:06:56,022 --> 00:06:58,366
+00:07:00,022 --> 00:07:02,366
 counting hamlets that never met the criteria.
 
 128
-00:06:58,898 --> 00:07:02,726
+00:07:02,898 --> 00:07:06,726
 The two figures do not measure a direct count of destroyed villages,
 
 129
-00:07:02,726 --> 00:07:05,122
+00:07:06,726 --> 00:07:09,122
 but the fragility of reporting under pressure.
 
 130
-00:07:06,544 --> 00:07:10,594
+00:07:10,544 --> 00:07:14,594
 Years later, the Defense Department's study described the program as
 
 131
-00:07:10,594 --> 00:07:11,749
+00:07:14,594 --> 00:07:15,749
 an intended sequence.
 
 132
-00:07:12,322 --> 00:07:15,950
+00:07:16,322 --> 00:07:19,950
 It began with clearing insurgents and protecting the population,
 
 133
-00:07:15,950 --> 00:07:19,752
+00:07:19,950 --> 00:07:23,752
 then moved to government functions and services that might build support.
 
 134
-00:07:20,061 --> 00:07:23,015
+00:07:24,061 --> 00:07:27,015
 It cautioned that physical security was necessary,
 
 135
-00:07:23,015 --> 00:07:24,369
+00:07:27,015 --> 00:07:28,369
 but not enough on its own.
 
 136
-00:07:25,350 --> 00:07:28,211
+00:07:29,350 --> 00:07:32,211
 In Củ Chi, the photograph shows what was built.
 
 137
-00:07:28,910 --> 00:07:32,473
+00:07:32,910 --> 00:07:36,473
 Across the survey area, the field report shows what that work
 
 138
-00:07:32,473 --> 00:07:33,810
+00:07:36,473 --> 00:07:37,810
 demanded of some farmers.
 
 139
-00:07:34,361 --> 00:07:38,291
+00:07:38,361 --> 00:07:42,291
 How much safer life became at Củ Chi remains harder to establish.
 
 140
-00:07:39,981 --> 00:07:43,275
+00:07:43,981 --> 00:07:47,275
 Back at the field, the fence still marks a boundary.
 
 141
-00:07:44,176 --> 00:07:46,158
+00:07:48,176 --> 00:07:50,158
 The program joined local defense,
 
 142
-00:07:46,158 --> 00:07:47,599
+00:07:50,158 --> 00:07:51,599
 government and services.
 
 143
-00:07:48,170 --> 00:07:51,412
+00:07:52,170 --> 00:07:55,412
 Yet building a hamlet did not necessarily make it secure.
 
 144
-00:07:52,001 --> 00:07:54,005
+00:07:56,001 --> 00:07:58,005
 A boundary can be seen and counted.
 
 145
-00:07:54,463 --> 00:07:57,009
+00:07:58,463 --> 00:08:01,009
 The security it promised takes other evidence.
 
 146
-00:07:57,735 --> 00:08:00,649
+00:08:01,735 --> 00:08:04,649
 But what did it mean to live inside one of these hamlets?
 
 147
-00:08:01,118 --> 00:08:02,742
+00:08:05,118 --> 00:08:06,742
 That is where we turn next.

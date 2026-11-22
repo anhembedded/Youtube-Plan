@@ -22,3 +22,4 @@
 1. **Mở tập (`SC-3` hoặc cảnh giới thiệu tên tập):** Luôn dùng `FX-29` trên nền ảnh/phim hiện trường gốc toàn khung + cue **`SFX-12`** (`hit_low`) tại `at: 0.0`; không dùng hộp bo tròn `FX-07` làm màn hình tựa tập.
 2. **Thẻ thông tin & câu hỏi (`FX-07`, `FX-09`):** Không cần tự vẽ lại style từng cảnh — chỉ cần giữ `"card_style": "editorial"` trong `pack.json` của AMN-13 là toàn bộ các tập mới tự động nhận HUD nổi không hộp.
 3. **Bản đồ (`FX-08`):** Mọi bản đồ đều phải kiểm 2 điều kiện của [`CH-12`](Editorial-and-Trust.md#17-ch-12--bản-đồ-lịch-sử--tác-chiến-chuẩn-hóa-d-022-d-108): **đọc hiểu được khi tắt tiếng** và **có animation rõ ràng**.
+4. **Phim tài liệu gốc (`FX-17`):** Luôn đặt `"fit": "contain"` để giữ nguyên tỷ lệ gốc (4:3 / ~3:4) trên nền tối, **không crop** ép sang 16:9.
