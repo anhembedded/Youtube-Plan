@@ -7,9 +7,10 @@
 - **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
-- **Tệp xuất bản:** `produce/final_render.mp4`
+- **Project:** [VP-014_en](../../produce/VP-014_en/README.md)
+- **Tệp xuất bản:** Chưa xuất. Chờ giọng sản xuất và khớp timeline.
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Sign-off)**
-- **Kết luận:** 🟡 Draft <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
+- **Kết luận:** 🟡 Đã mở Tầng 8, chưa có bản dựng để QC <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
 
 ---
 

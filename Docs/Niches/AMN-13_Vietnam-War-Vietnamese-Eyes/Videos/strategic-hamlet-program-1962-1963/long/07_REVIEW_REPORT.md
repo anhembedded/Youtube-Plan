@@ -56,5 +56,5 @@ Gói tiền kỳ Tập 1 (16:9 bản dài tiếng Anh) đã đạt độ hoàn t
 
 ## 5. Phê duyệt HG-2
 
-- [ ] Owner phê duyệt gói tiền kỳ sau QG-7 PASS (Mở Tầng 8 — Dựng video project).
-- **Trạng thái:** Sẵn sàng trình Owner phê duyệt HG-2.
+- [x] Nathan Tran xác nhận Tầng 7 đạt và yêu cầu chuyển Tầng 8 ngày 2026-11-22.
+- **Trạng thái:** HG-2 duyệt mở sản xuất cho bản dài Anh. Điều kiện ERR-07 về quyền âm thanh và công bố giọng vẫn theo dõi ở Tầng 8. [VP-014_en](../produce/VP-014_en/README.md).

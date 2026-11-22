@@ -27,7 +27,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài EN (`long/en`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS (QG-5)](long/en/05_SCRIPT.md) | 🟢 [Owner duyệt Tầng 6](long/en/06_VISUAL_STORYBOARD_review.html) | 🟢 [PASS (QG-7)](long/07_REVIEW_REPORT.md) · Chờ HG-2 | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS (QG-5)](long/en/05_SCRIPT.md) | 🟢 [Owner duyệt Tầng 6](long/en/06_VISUAL_STORYBOARD_review.html) | 🟢 [CONDITIONAL PASS (QG-7)](long/07_REVIEW_REPORT.md) | 🟢 Owner duyệt 2026-11-22 | 🟡 [VP-014_en](produce/VP-014_en/README.md) · Chờ giọng | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 ---

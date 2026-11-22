@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.6 (2026-11-18): thêm `BGM-14` (đã chọn cho phần chiêm ngưỡng của video dài cuộn Nam tuần) và `BGM-15`, nhạc 4 phút do owner tạo · 1.5 (2026-11-16): thêm `BGM-12`, `BGM-13` (nhạc kết thúc vấn vương, kết không trọn, do owner tạo, D-100) · 1.4 (2026-11-15): thêm `BGM-08` đến `BGM-11` cho AMN-13 (owner tạo theo prompt ở Storyboard-0.3 mục 5.2, D-100) · 1.3 (2026-11-11): Lưu và lập chỉ mục thêm 2 bản Ancient Kingdom Soundtrack `BGM-06`, `BGM-07` (tứ tấu dây & sáo gỗ) · 1.2: `BGM-02..05` · 1.1: `BGM-01` |
+| Phiên bản | 1.7 (2026-11-22): thêm `BGM-19` (3 bản take 1, take 2, take 3 do owner tạo cho AMN-13 video Ấp Chiến Lược, thay thế BGM-08) · 1.6 (2026-11-18): thêm `BGM-14` (đã chọn cho phần chiêm ngưỡng của video dài cuộn Nam tuần) và `BGM-15`, nhạc 4 phút do owner tạo · 1.5 (2026-11-16): thêm `BGM-12`, `BGM-13` (nhạc kết thúc vấn vương, kết không trọn, do owner tạo, D-100) · 1.4 (2026-11-15): thêm `BGM-08` đến `BGM-11` cho AMN-13 (owner tạo theo prompt ở Storyboard-0.3 mục 5.2, D-100) · 1.3 (2026-11-11): Lưu và lập chỉ mục thêm 2 bản Ancient Kingdom Soundtrack `BGM-06`, `BGM-07` (tứ tấu dây & sáo gỗ) · 1.2: `BGM-02..05` · 1.1: `BGM-01` |
 | Trạng thái | **Thử nghiệm (Trial / Experimental)** — Đánh giá trên Video 06 trước khi mở rộng kênh (`D-065`); AMN-8 dùng nhạc nền ở mọi video từ [D-117](../../../Decisions/D-117_amn8-southern-tour-background-music-required.md) |
 | Thư mục lưu file | `Docs/Resources/Audio/BGM/` |
 | Tích hợp dựng | `vidkit` (khóa `music` của `project.json`, mức nhạc theo `pack.json`) |
@@ -27,6 +27,7 @@
 | **`BGM-13`** | `BGM-13_unanswered-archive.mp3` | Nhạc kết thúc: bản thay thế của `BGM-12`, tiếng to hơn (đỉnh −5 dB) | 30,0 s | `-28 dB` | **Sẵn sàng (chưa nghe chọn)** · cùng prompt, bản khác |
 | **`BGM-14`** | `BGM-14_wistful-lanterns.mp3` | Nhạc phần chiêm ngưỡng cuối video dài: piano, cello và dây, hoài niệm, không lời (owner tạo, Wistful Lanterns) | 240,0 s | `-16,5 dB` trung bình tệp (kit tự đo) | **Đã chọn** cho `SC-34` của `southern-tour-scrolls-2026` ([11_GALLERY_MUSIC_BRIEF.md](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/11_GALLERY_MUSIC_BRIEF.md)) |
 | **`BGM-15`** | `BGM-15_quiet-gratitude.mp3` | Bản thứ hai của cùng bộ: nhẹ và biết ơn, không lời (owner tạo, Quiet Gratitude) | 240,0 s | `-14,1 dB` trung bình tệp (kit tự đo) | **Sẵn sàng (chưa dùng)**: dự phòng cho `SC-34` hoặc cho video dài khác |
+| **`BGM-19`** | `BGM-19_solemn-rural-tension_take1.mp3`<br>`BGM-19_solemn-rural-tension_take2.mp3`<br>`BGM-19_solemn-rural-tension_take3.mp3` | Nhạc tài liệu lịch sử trang nghiêm, u hoài: double bass & cello drone sâu thẳm, sáo gỗ mộc u tịch, piano ấm rải thưa, căng thẳng ngấm ngầm, không trống, không lời, 60 BPM | 120,0 s (2 phút) | `-24 dB` đến `-28 dB` dưới VO | **Sẵn sàng (chờ nghe chọn khi dựng)** · Tạo mới thay thế `BGM-08` cho video Ấp Chiến Lược (AMN-13). Prompt: mục 3 bảng dưới |
 
 ## 2. Tiêu chuẩn Kỹ thuật Mix Nhạc nền (BGM Standard)
 
@@ -44,3 +45,23 @@
 | `BGM-09` | **Căng, dâng dần, không trống** | SC-2 (trận ngày 2/8) | `A dark, tense minimalist cinematic score. Low sustained strings and a deep drone that slowly builds over a minute to one restrained peak, then falls away, occasional single low piano note, no drums, no percussion hits, no brass, no choir, no vocals, no heroic or triumphant feeling, loopable` | Dâng chậm, có đỉnh một lần |
 | `BGM-10` | **Phòng làm việc đêm, nhịp thưa** | SC-4 cuối cảnh (từ "Cuộc tranh cãi ... sẽ còn kéo dài") | `A very quiet ambient underscore for a government office at night. Barely audible low pulse and soft sustained pad, no melody, no drums, no vocals, slow and neutral, loopable` | Rất nhỏ, gần như nền |
 | `BGM-11` | **Hồi tưởng, kết** (thay hoặc cùng `BGM-03`) | SC-6 | `A reflective, unresolved documentary ending score. Soft solo piano and warm cello, slow, gentle, open-ended, no final resolution, no drums, no brass, no vocals, subtle and neutral, not patriotic` | Không "giải quyết" hẳn, kết mở |
+
+## 3. Prompt và Chi tiết BGM-19 (AMN-13 · Video Ấp Chiến Lược)
+
+**Bối cảnh tạo:** Nhằm thay thế `BGM-08` (đã dùng cho nhiều video trước đó) bằng một bản nhạc nền mang sắc thái tài liệu lịch sử sâu sắc, giàu cảm xúc, trầm mặc và phản ánh được không gian nông thôn miền Nam đầu thập niên 1960. Do Owner trực tiếp sinh bằng AI ngày 2026-11-22.
+
+**Prompt gốc (dán nguyên văn vào công cụ tạo nhạc):**
+> `solemn historical documentary soundtrack, deep resonant double bass and cello drone, haunting wooden flute, sparse warm piano, atmospheric tension, reflective grief, introspective cinematic orchestral, peaceful yet tense, 60 bpm, instrumental only, organic acoustic textures`
+
+**Phân tích nhạc học & đặc trưng âm thanh theo prompt:**
+- **Nhạc cụ & âm sắc hữu cơ (Organic acoustic textures):** Dải trầm dầy dặn từ double bass và cello drone tạo nền tảng vững chãi và áp lực ngấm ngầm (atmospheric tension); tiếng sáo gỗ mộc (wooden flute) u hoài, cô độc, đậm chất thôn dã; các nốt dương cầm ấm (sparse warm piano) rải chậm, thưa thớt tạo không gian lắng đọng và chiêm nghiệm (reflective grief / introspective).
+- **Tiết tấu & Nhịp độ:** 60 BPM (nhịp tim lúc tĩnh lặng), không trống (percussion-free), hoàn toàn không lời thoại (instrumental only), tránh mọi cảm giác bi tráng hay kịch tính thái quá.
+
+**Đặc điểm 3 bản Take (đều dài 120,03 s, MP3 44.1 kHz stereo):**
+
+| Bản / File | Mức âm thanh thực tế | Đặc tính biểu cảm | Khuyến nghị sử dụng trong video |
+| :--- | :--- | :--- | :--- |
+| **Take 1**<br>`BGM-19_solemn-rural-tension_take1.mp3` | Mean: `−17.2 dB`<br>Max: `−0.8 dB` | Dày dặn, độ hiện diện cao, bè cello drone và các nốt piano rõ nét, giai điệu có tính dẫn dắt hơn. | Thích hợp cho đoạn mở đầu hồ sơ chính sách (B05–B06) hoặc đoạn chuyển tiếp có sức nặng kịch tính lịch sử. |
+| **Take 2**<br>`BGM-19_solemn-rural-tension_take2.mp3` | Mean: `−25.0 dB`<br>Max: `−8.3 dB` | Rất tĩnh và thoáng, nhiều khoảng lặng giữa tiếng sáo và nốt piano, bè bass drone chìm sâu dưới nền. | **Khuyến nghị số 1 cho Underscore:** Tuyệt đối không đè lời dẫn voice-over, tạo không gian căng thẳng ngấm ngầm khi phân tích mô hình ấp. |
+| **Take 3**<br>`BGM-19_solemn-rural-tension_take3.mp3` | Mean: `−21.6 dB`<br>Max: `−4.3 dB` | Cân bằng giữa âm nền và giai điệu u tịch của tiếng sáo gỗ, giàu tính chiêm nghiệm và mất mát. | Thích hợp cho đoạn phân tích kết quả hoặc làm nhạc nền dự phòng nếu muốn có giai điệu sáo gỗ rõ hơn. |
+

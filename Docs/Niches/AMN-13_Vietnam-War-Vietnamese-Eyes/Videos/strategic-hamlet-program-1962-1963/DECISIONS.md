@@ -14,3 +14,4 @@
 | VD-08 | 2026-11-22 | Owner duyệt kịch bản bản dài tiếng Anh ở QG-5 và giao làm Tầng 6. | Xác nhận trong chat và [biên bản QG-5](long/en/05_SCRIPT.md#5-rà-soát-qg-5). | 05 đã duyệt, Tầng 6 chờ review. |
 | VD-09 | 2026-11-22 | Owner duyệt Tầng 6 bản dài tiếng Anh và giao làm tiếp. | Xác nhận trong chat và [storyboard](long/06_VISUAL_STORYBOARD.md). | Chuyển phản biện QG-7. HG-2 chưa ký. |
 | VD-10 | 2026-11-22 | Khắc phục xong toàn bộ 7 khuyết tật tiền kỳ trong báo cáo 07; QG-7 đạt CONDITIONAL PASS. | [Báo cáo phản biện QG-7](long/07_REVIEW_REPORT.md). | Sẵn sàng trình Owner phê duyệt HG-2 để chuyển sang Tầng 8 (dựng video project). |
+| VD-11 | 2026-11-22 | Nathan Tran xác nhận Tầng 7 đạt và giao mở Tầng 8 cho bản dài tiếng Anh. | Xác nhận trong chat và [HG-2](long/07_REVIEW_REPORT.md#5-phê-duyệt-hg-2). | Đã mở VP-014_en. |

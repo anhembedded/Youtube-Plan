@@ -11,7 +11,7 @@
 | Lớp | Thiết kế |
 | :--- | :--- |
 | VO | Lời Anh đã duyệt ở Tầng 5. Giữ 16 beat và cue diễn xuất; canh lại theo bản đọc thật. Giọng gần, rõ phụ âm; cỡ âm lượng nhất quán qua những đoạn có nhạc. |
-| BGM | BGM-08 nhạc dây thưa vào ở hồ sơ chính sách, thoát trước lời thuật. BGM-11 đưa vào sau khi trở về bờ ruộng và dứt trong thẻ nguồn. −24 dB dưới lời là mốc thử khi có giọng. |
+| BGM | BGM-08 (hoặc bản thay thế mới tạo **BGM-19** · Takes 1–3, prompt nhạc tài liệu lịch sử sáo gỗ & cello drone 60 BPM) nhạc dây thưa vào ở hồ sơ chính sách (B05–B08), thoát trước lời thuật (B09). BGM-11 đưa vào sau khi trở về bờ ruộng (B19) và dứt trong thẻ nguồn. −24 dB dưới lời là mốc thử khi có giọng. |
 | Ambience | SFX-25 dưới các đoạn hồ sơ. Nền gió đồng tự tạo ở mở và khi trở về Củ Chi, mức khẽ. Đây là âm thanh thiết kế. |
 | Foley | SFX-28, một tiếng giấy ở điểm chuyển văn kiện, ngắn và đặt dưới lời nếu có. Không dùng Foley để diễn cú lật hai số. |
 
@@ -129,3 +129,5 @@ Mục tiêu bản xuất **−14 LUFS ±1** và **true peak ≤ −1 dBTP**. M�
 | ID | Thời lượng | Shot | Spec |
 | :--- | :--- | :--- | :--- |
 | AMB-FIELD | 18 giây, nối vòng | S01–S04, S87–S90 | Quiet open-field air, light neutral wind brushing low dry vegetation, no people, machinery, shots, music or distinct animal calls. Seamless loop, no sudden gusts. Tự tạo theo quy chuẩn ngách. |
+
+**Nhập Tầng 8 · 2026-11-22:** Đã chọn [AMB-FIELD take #1](../produce/VP-014_en/sound-assets/AMB-FIELD_take1.mp3), dài 18,48 giây. Trong ba take owner gửi, take #1 có chênh RMS đầu–cuối thấp nhất (0,2 dB khi lấy cửa sổ khoảng 1 giây). Cue đã gắn vào B01–B02 và B19. Nền phòng SFX-25 và tiếng giấy SFX-28 đã gắn theo bảng. Chờ kiểm điểm nối, mức âm và độ rõ lời trên bản phối với giọng thực.

@@ -1,0 +1,1269 @@
+{
+  "lang": "en",
+  "tail": 20.0,
+  "pictures": {
+    "VA-101": "VA-101_S01_layout.jpg",
+    "VA-102": "VA-102_S02_layout.jpg",
+    "VA-103": "VA-103_S03_layout.jpg",
+    "VA-104": "VA-104_S04_layout.jpg",
+    "VA-105": "VA-105_S05_layout.jpg",
+    "VA-106": "VA-106_S06_layout.jpg",
+    "VA-107": "VA-107_S07_layout.jpg",
+    "VA-108": "VA-108_S08_layout.jpg",
+    "VA-109": "VA-109_S09_layout.jpg",
+    "VA-110": "VA-110_S10_layout.jpg",
+    "VA-111": "VA-111_S11_layout.jpg",
+    "VA-112": "VA-112_S12_layout.jpg",
+    "VA-113": "VA-113_S13_layout.jpg",
+    "VA-114": "VA-114_S14_layout.jpg",
+    "VA-115": "VA-115_S15_layout.jpg",
+    "VA-116": "VA-116_S16_layout.jpg",
+    "VA-117": "VA-117_S17_layout.jpg",
+    "VA-118": "VA-118_S18_layout.jpg",
+    "VA-119": "VA-119_S19_layout.jpg",
+    "VA-120": "VA-120_S20_layout.jpg",
+    "VA-121": "VA-121_S21_layout.jpg",
+    "VA-122": "VA-122_S22_layout.jpg",
+    "VA-123": "VA-123_S23_layout.jpg",
+    "VA-124": "VA-124_S24_layout.jpg",
+    "VA-125": "VA-125_S25_layout.jpg",
+    "VA-126": "VA-126_S26_layout.jpg",
+    "VA-127": "VA-127_S27_layout.jpg",
+    "VA-128": "VA-128_S28_layout.jpg",
+    "VA-129": "VA-129_S29_layout.jpg",
+    "VA-130": "VA-130_S30_layout.jpg",
+    "VA-131": "VA-131_S31_layout.jpg",
+    "VA-132": "VA-132_S32_layout.jpg",
+    "VA-133": "VA-133_S33_layout.jpg",
+    "VA-134": "VA-134_S34_layout.jpg",
+    "VA-135": "VA-135_S35_layout.jpg",
+    "VA-136": "VA-136_S36_layout.jpg",
+    "VA-137": "VA-137_S37_layout.jpg",
+    "VA-138": "VA-138_S38_layout.jpg",
+    "VA-139": "VA-139_S39_layout.jpg",
+    "VA-140": "VA-140_S40_layout.jpg",
+    "VA-141": "VA-141_S41_layout.jpg",
+    "VA-142": "VA-142_S42_layout.jpg",
+    "VA-143": "VA-143_S43_layout.jpg",
+    "VA-144": "VA-144_S44_layout.jpg",
+    "VA-145": "VA-145_S45_layout.jpg",
+    "VA-146": "VA-146_S46_layout.jpg",
+    "VA-147": "VA-147_S47_layout.jpg",
+    "VA-148": "VA-148_S48_layout.jpg",
+    "VA-149": "VA-149_S49_layout.jpg",
+    "VA-150": "VA-150_S50_layout.jpg",
+    "VA-151": "VA-151_S51_layout.jpg",
+    "VA-152": "VA-152_S52_layout.jpg",
+    "VA-153": "VA-153_S53_layout.jpg",
+    "VA-154": "VA-154_S54_layout.jpg",
+    "VA-155": "VA-155_S55_layout.jpg",
+    "VA-156": "VA-156_S56_layout.jpg",
+    "VA-157": "VA-157_S57_layout.jpg",
+    "VA-158": "VA-158_S58_layout.jpg",
+    "VA-159": "VA-159_S59_layout.jpg",
+    "VA-160": "VA-160_S60_layout.jpg",
+    "VA-161": "VA-161_S61_layout.jpg",
+    "VA-162": "VA-162_S62_layout.jpg",
+    "VA-163": "VA-163_S63_layout.jpg",
+    "VA-164": "VA-164_S64_layout.jpg",
+    "VA-165": "VA-165_S65_layout.jpg",
+    "VA-166": "VA-166_S66_layout.jpg",
+    "VA-167": "VA-167_S67_layout.jpg",
+    "VA-168": "VA-168_S68_layout.jpg",
+    "VA-169": "VA-169_S69_layout.jpg",
+    "VA-170": "VA-170_S70_layout.jpg",
+    "VA-171": "VA-171_S71_layout.jpg",
+    "VA-172": "VA-172_S72_layout.jpg",
+    "VA-173": "VA-173_S73_layout.jpg",
+    "VA-180": "VA-180_S80_layout.jpg",
+    "VA-181": "VA-181_S81_layout.jpg",
+    "VA-182": "VA-182_S82_layout.jpg",
+    "VA-183": "VA-183_S83_layout.jpg",
+    "VA-184": "VA-184_S84_layout.jpg",
+    "VA-185": "VA-185_S85_layout.jpg",
+    "VA-186": "VA-186_S86_layout.jpg",
+    "VA-174": "VA-174_S74_layout.jpg",
+    "VA-175": "VA-175_S75_layout.jpg",
+    "VA-176": "VA-176_S76_layout.jpg",
+    "VA-177": "VA-177_S77_layout.jpg",
+    "VA-178": "VA-178_S78_layout.jpg",
+    "VA-179": "VA-179_S79_layout.jpg",
+    "VA-187": "VA-187_S87_layout.jpg",
+    "VA-188": "VA-188_S88_layout.jpg",
+    "VA-189": "VA-189_S89_layout.jpg",
+    "VA-190": "VA-190_S90_layout.jpg",
+    "VA-191": "VA-191_S91_layout.jpg",
+    "VA-192": "VA-192_S92_layout.jpg"
+  },
+  "sound_levels": {
+    "AMB-FIELD": -23,
+    "SFX-25": -23,
+    "SFX-28": -26
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-101",
+          "dz": 0,
+          "span": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-102",
+          "dz": 0,
+          "span": [
+            5.0,
+            11.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-103",
+          "dz": 0,
+          "span": [
+            11.0,
+            16.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-104",
+          "dz": 0,
+          "span": [
+            16.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "AMB-FIELD",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-105",
+          "dz": 0,
+          "span": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-106",
+          "dz": 0,
+          "span": [
+            5.0,
+            10.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-107",
+          "dz": 0,
+          "span": [
+            10.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-4",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-108",
+          "dz": 0,
+          "span": [
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-109",
+          "dz": 0,
+          "span": [
+            6.0,
+            11.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-110",
+          "dz": 0,
+          "span": [
+            11.0,
+            17.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-111",
+          "dz": 0,
+          "span": [
+            17.0,
+            22.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-112",
+          "dz": 0,
+          "span": [
+            22.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-113",
+          "dz": 0,
+          "span": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-114",
+          "dz": 0,
+          "span": [
+            5.0,
+            13.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-115",
+          "dz": 0,
+          "span": [
+            13.0,
+            18.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-116",
+          "dz": 0,
+          "span": [
+            18.0,
+            23.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-117",
+          "dz": 0,
+          "span": [
+            23.0,
+            31.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-118",
+          "dz": 0,
+          "span": [
+            31.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-6",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-119",
+          "dz": 0,
+          "span": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-120",
+          "dz": 0,
+          "span": [
+            5.0,
+            14.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-121",
+          "dz": 0,
+          "span": [
+            14.0,
+            19.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-122",
+          "dz": 0,
+          "span": [
+            19.0,
+            24.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-123",
+          "dz": 0,
+          "span": [
+            24.0,
+            32.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-124",
+          "dz": 0,
+          "span": [
+            32.0,
+            38.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-125",
+          "dz": 0,
+          "span": [
+            38.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "name": "SC-7",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-126",
+          "dz": 0,
+          "span": [
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-127",
+          "dz": 0,
+          "span": [
+            6.0,
+            12.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-128",
+          "dz": 0,
+          "span": [
+            12.0,
+            19.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-129",
+          "dz": 0,
+          "span": [
+            19.0,
+            25.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-130",
+          "dz": 0,
+          "span": [
+            25.0,
+            31.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-131",
+          "dz": 0,
+          "span": [
+            31.0,
+            38.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-132",
+          "dz": 0,
+          "span": [
+            38.0,
+            44.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-133",
+          "dz": 0,
+          "span": [
+            44.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-8",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-134",
+          "dz": 0,
+          "span": [
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-135",
+          "dz": 0,
+          "span": [
+            6.0,
+            12.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-136",
+          "dz": 0,
+          "span": [
+            12.0,
+            18.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-137",
+          "dz": 0,
+          "span": [
+            18.0,
+            25.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-138",
+          "dz": 0,
+          "span": [
+            25.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-9",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-139",
+          "dz": 0,
+          "span": [
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-140",
+          "dz": 0,
+          "span": [
+            6.0,
+            12.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-141",
+          "dz": 0,
+          "span": [
+            12.0,
+            17.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-142",
+          "dz": 0,
+          "span": [
+            17.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-10",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-143",
+          "dz": 0,
+          "span": [
+            0.0,
+            7.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-144",
+          "dz": 0,
+          "span": [
+            7.0,
+            13.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-145",
+          "dz": 0,
+          "span": [
+            13.0,
+            20.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-146",
+          "dz": 0,
+          "span": [
+            20.0,
+            27.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-147",
+          "dz": 0,
+          "span": [
+            27.0,
+            33.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-148",
+          "dz": 0,
+          "span": [
+            33.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-11",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-149",
+          "dz": 0,
+          "span": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-150",
+          "dz": 0,
+          "span": [
+            5.0,
+            13.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-151",
+          "dz": 0,
+          "span": [
+            13.0,
+            18.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-152",
+          "dz": 0,
+          "span": [
+            18.0,
+            23.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-153",
+          "dz": 0,
+          "span": [
+            23.0,
+            30.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-154",
+          "dz": 0,
+          "span": [
+            30.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-13",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-155",
+          "dz": 0,
+          "span": [
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-156",
+          "dz": 0,
+          "span": [
+            6.0,
+            12.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-157",
+          "dz": 0,
+          "span": [
+            12.0,
+            18.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-158",
+          "dz": 0,
+          "span": [
+            18.0,
+            25.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-159",
+          "dz": 0,
+          "span": [
+            25.0,
+            31.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-160",
+          "dz": 0,
+          "span": [
+            31.0,
+            37.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-161",
+          "dz": 0,
+          "span": [
+            37.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-14",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-162",
+          "dz": 0,
+          "span": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-163",
+          "dz": 0,
+          "span": [
+            5.0,
+            13.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-164",
+          "dz": 0,
+          "span": [
+            13.0,
+            18.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-165",
+          "dz": 0,
+          "span": [
+            18.0,
+            23.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-166",
+          "dz": 0,
+          "span": [
+            23.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "name": "SC-15",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-167",
+          "dz": 0,
+          "span": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-168",
+          "dz": 0,
+          "span": [
+            5.0,
+            13.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-169",
+          "dz": 0,
+          "span": [
+            13.0,
+            18.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-170",
+          "dz": 0,
+          "span": [
+            18.0,
+            23.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-171",
+          "dz": 0,
+          "span": [
+            23.0,
+            31.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-172",
+          "dz": 0,
+          "span": [
+            31.0,
+            36.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-173",
+          "dz": 0,
+          "span": [
+            36.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-18",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-180",
+          "dz": 0,
+          "span": [
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-181",
+          "dz": 0,
+          "span": [
+            6.0,
+            12.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-182",
+          "dz": 0,
+          "span": [
+            12.0,
+            18.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-183",
+          "dz": 0,
+          "span": [
+            18.0,
+            25.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-184",
+          "dz": 0,
+          "span": [
+            25.0,
+            31.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-185",
+          "dz": 0,
+          "span": [
+            31.0,
+            37.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-186",
+          "dz": 0,
+          "span": [
+            37.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "name": "SC-17",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-174",
+          "dz": 0,
+          "span": [
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-175",
+          "dz": 0,
+          "span": [
+            6.0,
+            11.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-176",
+          "dz": 0,
+          "span": [
+            11.0,
+            17.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-177",
+          "dz": 0,
+          "span": [
+            17.0,
+            23.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-178",
+          "dz": 0,
+          "span": [
+            23.0,
+            29.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-179",
+          "dz": 0,
+          "span": [
+            29.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "name": "SC-19",
+      "source": "Editorial layout preview · Where They Stood",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-187",
+          "dz": 0,
+          "span": [
+            0.0,
+            5.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-188",
+          "dz": 0,
+          "span": [
+            5.0,
+            12.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-189",
+          "dz": 0,
+          "span": [
+            12.0,
+            19.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-190",
+          "dz": 0,
+          "span": [
+            19.0,
+            26.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-191",
+          "dz": 0,
+          "span": [
+            26.0,
+            36.0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-192",
+          "dz": 0,
+          "span": [
+            36.0,
+            "end"
+          ]
+        }
+      ],
+      "source_y": 0.105,
+      "sfx": [
+        {
+          "id": "AMB-FIELD",
+          "at": 0,
+          "until": {
+            "say": "That is where we turn next",
+            "plus": 1.5
+          },
+          "loop": true,
+          "fade": [
+            0.3,
+            0.65
+          ]
+        },
+        {
+          "id": "SFX-25",
+          "at": {
+            "say": "That is where we turn next",
+            "plus": 1.5
+          },
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.65,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}
