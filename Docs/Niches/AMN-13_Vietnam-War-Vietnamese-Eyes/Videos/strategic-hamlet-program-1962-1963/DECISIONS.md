@@ -4,5 +4,5 @@
 
 | Mã | Ngày | Quyết định | Căn cứ | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| VD-01 | 2026-11-22 | Dùng hàng rào của một ấp ở Củ Chi làm điểm neo để giải thích chính sách. | [So sánh góc kể](01_EDITORIAL_DIRECTION.md) và khảo sát sơ bộ SRC-440. | Đề xuất biên tập, chờ owner duyệt Tầng 1. |
+| VD-01 | 2026-11-22 | Dùng ghi chép về việc xây ấp ở Củ Chi làm điểm vào để giải thích cơ chế chương trình. | [Định hướng](01_EDITORIAL_DIRECTION.md) và khảo sát SRC-440. | Nathan Tran đã duyệt Tầng 1 trong chat ngày 2026-11-22. |
 

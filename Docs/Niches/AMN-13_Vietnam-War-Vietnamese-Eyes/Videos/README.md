@@ -14,7 +14,9 @@
 
 | Video | Phạm vi | Trạng thái |
 | :--- | :--- | :--- |
-| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Ấp Chiến lược, 1962–1963 | Chờ owner duyệt [Tầng 1](strategic-hamlet-program-1962-1963/TRACKING.md) |
+| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Đã duyệt Tầng 1 · Chờ duyệt lại Tầng 2 |
+| [The Fence Around the Village](the-fence-around-the-village/01_EDITORIAL_DIRECTION.md) | Tập 2 · Đời sống cư dân · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
+| [Who Controlled the Village?](who-controlled-the-village/01_EDITORIAL_DIRECTION.md) | Tập 3 · Kết quả chiến lược · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
 
 ## 1. Dự án video
 | ID | Video | Bản | Thư mục dự án | Trạng thái |

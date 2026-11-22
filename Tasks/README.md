@@ -50,4 +50,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-005](backlog/TASK-005_screen-vietnam-war-sleep.md) | Sàng lọc hướng video ngủ về chiến tranh Việt Nam | P1 | ✅ Done (2026-11-03) |
 | [TASK-006](backlog/TASK-006_demand-led-topics.md) | Tiêu chí theo nhu cầu và 6 chủ đề chưa có | P1 | ✅ Done (2026-11-03) |
 | [TASK-007](backlog/TASK-007_work-before-after-ai.md) | Sàng lọc chủ đề nghề trước và sau AI | P1 | ✅ Done (2026-11-03) |
-| [TASK-008](backlog/TASK-008_open-strategic-hamlet-video.md) | Đã mở hồ sơ tập 1 về Ấp Chiến lược. Tầng 1 chờ owner duyệt. | P2 | 🟡 In progress |
+| [TASK-008](backlog/TASK-008_open-strategic-hamlet-video.md) | Đã mở hồ sơ ba tập về Ấp Chiến lược. Tập 1 đã bổ sung nguồn theo review, chờ duyệt lại Tầng 2. | P2 | 🟡 In progress |

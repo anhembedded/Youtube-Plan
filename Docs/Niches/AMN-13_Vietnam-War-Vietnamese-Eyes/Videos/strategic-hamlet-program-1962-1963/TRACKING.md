@@ -3,7 +3,7 @@
 - **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày khởi tạo:** 2026-11-22
-- **Trạng thái tổng thể:** 🟡 Đã mở hồ sơ · Chờ owner duyệt Tầng 1
+- **Trạng thái tổng thể:** 🟡 Tầng 1 đã duyệt · Tầng 2 đã bổ sung · Chờ duyệt lại
 
 ---
 
@@ -12,12 +12,12 @@
 | Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (PASS / REVISE / BLOCKED) | Ngày hoàn thành | Ghi chú & Biên bản |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [Định hướng biên tập](01_EDITORIAL_DIRECTION.md) | Biên tập | 🟢 PASS | 2026-11-22 | Owner giao mở tập 1. Khảo sát sơ bộ có các đầu mối SRC-439, SRC-440 và SRC-441. |
-| **QG-1** | Định hướng Biên tập | [Bản nháp định hướng](01_EDITORIAL_DIRECTION.md) | Biên tập | 🟡 REVISE | — | Chờ owner duyệt câu hỏi và điểm neo Củ Chi. Khả thi về ảnh còn phải xác minh. |
-| **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | ⚪ Pending | — | Chờ owner duyệt Tầng 1. Sau đó kiểm hồ sơ tập 1 và tư liệu hình có quyền sử dụng. |
+| **QG-1** | Định hướng biên tập | [Định hướng đã duyệt](01_EDITORIAL_DIRECTION.md) | Biên tập | 🟢 PASS | 2026-11-22 | Nathan Tran duyệt trong chat. |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [Hồ sơ Tầng 2](02_SOURCE_DOSSIER.md) | Nghiên cứu | 🟡 REVISE | — | Đã lưu hai PDF và hai ảnh Củ Chi do owner tải. Chờ bản lưu các nguồn chính còn lại, quyền sử dụng ảnh và duyệt lại. |
 
 ---
 
-Chưa chốt định dạng phát hành, thời lượng hay ngôn ngữ chuẩn. Các nhánh dưới là thư mục mẫu. `D-149` áp dụng cho video Vịnh Bắc Bộ. 
+**Bản dài:** mục tiêu 8–10 phút. Ngôn ngữ chuẩn chưa chốt. Các nhánh bản ngắn là thư mục mẫu.
 
 ## 2. Ma trận Tiến độ theo Từng Biến thể (Cổng QG-3 đến QG-8)
 

@@ -12,7 +12,7 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
 | Next | (1) AMN-13: owner nghe thử kịch bản theo cảnh S1 (tệp đã xóa 2026-11-19, bản mới: long/en/05_SCRIPT.md) và tải các tài liệu Mỹ còn thiếu ([Facts.md](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md) các dòng Chờ); (2) video 06 của AMN-8: owner xem bản tiếng Việt, giọng tiếng Anh và bản đồ chỉ bờ biển cho bản Anh ([EPIC-009W](../Tasks/epics/EPIC-009_vidkit-video-toolkit/incomplete/EPIC-009W_port-video-06-docs.md)); (3) Q-024: đường tới Chương trình đối tác (ngưỡng từ 2027-02-01) |
 
-AMN-13 đã mở hồ sơ biên tập cho [The Strategic Hamlet Program](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md). Tầng 1 chờ owner duyệt.
+AMN-13 đã mở ba hồ sơ cho series [The Strategic Hamlet Program](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md), mục tiêu 8–10 phút mỗi tập. Tập 1 đã duyệt Tầng 1 và chờ owner duyệt lại [hồ sơ Tầng 2 đã bổ sung](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/strategic-hamlet-program-1962-1963/02_SOURCE_DOSSIER.md).
 
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
@@ -641,4 +641,3 @@ Nhật ký các tình huống phân tích đánh đổi chiến lược, quản 
 | [CS-007](Case-Studies/CS-007_visual-rule-checked-only-by-eye.md) | Quy tắc về hình chỉ kiểm bằng mắt; sau một thay đổi chung chỉ kiểm lại vài cảnh | Quản lý chất lượng hình ảnh: Kiểm tự động trên mọi khung hình | Đã sửa quy trình | 2026-11-06 |
 | [CS-008](Case-Studies/CS-008_reviewed-version-differs-from-sent-version.md) | Bản owner nhận khác bản đã kiểm; người kiểm chỉ nhìn dữ kiện, không nhìn người xem | Quản trị cấu hình, lăng kính người xem (AX) và khóa phiên bản | Đã sửa quy trình | 2026-11-07 |
 | [CS-009](Case-Studies/CS-009_rule-bloat-vs-generative-principles-at-derisk.md) | Giải quyết nghịch lý "Phình to Quy tắc vs Nguyên lý Sinh quyết định" và bẫy "Quy mô hóa sớm" tại Gate 3 | Quản trị cắt gọt (Subtractive Governance), Lưỡi dao biên tập (Meadows Level 1–2) và kỷ luật Stage-Gate | Hoàn thành | 2026-11-07 |
-
