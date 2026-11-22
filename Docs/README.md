@@ -12,6 +12,8 @@ Trang theo dõi cho owner (tự sinh từ các sổ): [Docs/Status.md](Status.md
 | Biggest risk | R-17: video bị coi là nội dung tái sử dụng hoặc rập khuôn (mọi ngách; AMN-8 là R-14); R-13: Shorts chỉ chia tiền khi giữ 10 triệu lượt xem mỗi 90 ngày ([Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-register)) |
 | Next | (1) AMN-13: owner nghe thử kịch bản theo cảnh S1 (tệp đã xóa 2026-11-19, bản mới: long/en/05_SCRIPT.md) và tải các tài liệu Mỹ còn thiếu ([Facts.md](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md) các dòng Chờ); (2) video 06 của AMN-8: owner xem bản tiếng Việt, giọng tiếng Anh và bản đồ chỉ bờ biển cho bản Anh ([EPIC-009W](../Tasks/epics/EPIC-009_vidkit-video-toolkit/incomplete/EPIC-009W_port-video-06-docs.md)); (3) Q-024: đường tới Chương trình đối tác (ngưỡng từ 2027-02-01) |
 
+AMN-13 đã mở hồ sơ biên tập cho [The Strategic Hamlet Program](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md). Tầng 1 chờ owner duyệt.
+
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
