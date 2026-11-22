@@ -1,66 +1,65 @@
-# 04 — Cấu trúc Chuyện kể (Story Architecture)
+# 04 — Cấu trúc chuyện kể
 
 <!-- SCHEMA: STORY_ARCHITECTURE_V2 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-4`
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-4)" -->
+- **Video:** Tập 1 · The Strategic Hamlet Program (1962–1963)
+- **Định dạng:** Bản dài 16:9
+- **Thời lượng kế hoạch:** 9:10, trong mục tiêu 8–10 phút
+- **Ngày lập:** 2026-11-22
+- **Trạng thái:** 🟢 Pass (QG-4) · 2026-11-22
+- **Căn cứ:** [Thiết kế đạo diễn](03_DIRECTOR_BLUEPRINT.md), [định hướng](../01_EDITORIAL_DIRECTION.md) và [sổ bằng chứng](../02_SOURCE_DOSSIER.md)
 
----
+## 1. Phương án cấu trúc
 
-## 1. Bản đồ Phân đoạn Tổng thể (Sequence Map)
+| Phương án | Trình tự | Đánh đổi |
+| :--- | :--- | :--- |
+| **A · Từ bờ ruộng trở về bờ ruộng (đề xuất)** | Củ Chi → thiết kế chương trình → công lao động → bản ghi nhớ Taylor → Củ Chi. | Khán giả hiểu ý nghĩa hai con số sau khi đã thấy công việc ở làng. Cần chuyển gọn giữa cấp chính sách và cấp địa phương. |
+| B · Câu hỏi đo lường sớm | Củ Chi → giới thiệu số ấp báo cáo hoàn thành → thiết kế → công lao động → mở ước tính còn lại của Taylor → Củ Chi. | Gieo câu hỏi về đo lường sớm. Con số dễ chiếm sự chú ý khi khán giả chưa hiểu một ấp đòi hỏi những gì. |
 
-<!-- REQUIRED: SEQUENCE_MAP_TABLE -->
-<!-- RULES: Long-form partitions 100% runtime into 5 standard sequences; Short-form uses 4 compressed phases. -->
+Hồ sơ đối chiếu của kênh hiện gồm hai phiên bản Vịnh Bắc Bộ. Bản dài giữ cú lật ở đoạn hồ sơ tín hiệu đi lên cấp quyết định. Bản ngắn xoay quanh hai cách đọc một bản tin. Tập này quay lại một địa điểm đã giới thiệu để đổi câu hỏi từ dựng được bao nhiêu sang căn cứ nào cho thấy chương trình vận hành như kỳ vọng. [Vịnh Bắc Bộ bản dài](../../gulf-of-tonkin-1964/long/04_STORY_ARCHITECTURE.md) · [Vịnh Bắc Bộ bản ngắn](../../gulf-of-tonkin-1964/short/04_STORY_ARCHITECTURE.md)
 
-### 1.1 Cấu trúc Bản dài (16:9 — 3 Hồi / 5 Phân đoạn)
-| Phân đoạn (Sequence) | Tên phân đoạn | Thời lượng ước tính | Tỷ lệ thời lượng | Mục tiêu tâm lý của phân đoạn | Điểm neo chuyển cảnh (Transition) |
-| :---: | :--- | :---: | :---: | :--- | :--- |
-| **`SEQ-01`** | Mở đầu: Bối cảnh & Nghịch lý | 0:00 - 1:30 | 0–15% | Kích hoạt tò mò trí tuệ, mở nghịch lý trung tâm | Cú đẩy máy cận cảnh + khoảng lặng âm thanh |
-| **`SEQ-02`** | Thâm nhập: Lần theo dấu vết | 1:30 - 3:45 | 15–40% | Cung cấp dữ kiện nền, tạo cảm giác khám phá | Biến đổi nhạc nền từ trầm sang dồn dập |
-| **`SEQ-03`** | Xung đột: Giằng co & Cái giá | 3:45 - 6:30 | 40–70% | Đẩy kịch tính lên cao trào, phơi bày bất cập | Giọng đọc hạ xuống thì thầm, tiếng rè radio |
-| **`SEQ-04`** | Cao trào: Lời giải & Sự thật | 6:30 - 8:00 | 70–85% | Bùng nổ nhận thức, giải mã câu hỏi trung tâm | Âm thanh vang vọng, hình ảnh mở rộng |
-| **`SEQ-05`** | Dư ba: Chiêm nghiệm thời đại | 8:00 - 9:30 | 85–100% | Lắng đọng cảm xúc, neo lại bài học lịch sử | Fade out dần về màu đen, cello solo |
+## 2. Bản đồ phân đoạn
 
-### 1.2 Cấu trúc Bản ngắn (9:16 Shorts / Reels — Cấu trúc 4 Bước)
-| Phân đoạn (Phase) | Thời lượng | Mục tiêu giữ chân | Hành động thị giác & Kịch tính | Cơ chế kỹ thuật |
-| :--- | :---: | :--- | :--- | :--- |
-| **`HOOK`** | 0:00 - 0:03 | Kích hoạt tò mò ngay giây đầu | Chi tiết dị thường / Nghịch lý đập vào mắt | Giọng đọc vào ngay câu hỏi chốt, cắt nhanh |
-| **`CONTEXT`** | 0:03 - 0:15 | Đặt khán giả vào hoàn cảnh | Manh mối bất ngờ khiến người xem không thể vuốt | Xuất hiện tài liệu hoặc bản đồ động |
-| **`TWIST`** | 0:15 - 0:45 | Lật ngược tình thế / Cao trào | Lời giải đáp làm đảo lộn suy đoán ban đầu | Cú lật tư liệu, nhịp dựng tăng tốc |
-| **`LOOP_OUTRO`** | 0:45 - 0:60 | Chốt hạ ý niệm / Vòng lặp | Câu chốt triết lý hoặc vòng lặp mượt mà về đầu | Câu thoại cuối nối âm vào câu mở đầu |
+| Phân đoạn | Mốc dự kiến | Nội dung | Mục tiêu | Chuyển đoạn |
+| :--- | :--- | :--- | :--- | :--- |
+| SEQ-01 | 0:00–1:00 | Bờ ruộng và câu hỏi | Tò mò về đường ranh cạnh nơi làm việc. | Từ bờ ruộng sang văn kiện. |
+| SEQ-02 | 1:00–3:42 | Thiết kế chương trình | Hiểu chuỗi an ninh, quản trị và phát triển. | Từ cấp ra quyết định về cấp thực hiện. |
+| SEQ-03 | 3:42–6:00 | Một ấp cần gì để hình thành | Cảm nhận chi phí tại chỗ và sự bất đồng về tiền công. | Từ chi phí tại làng sang cách cấp trên đánh giá. |
+| SEQ-04 | 6:00–7:41 | Hai cách đếm | Nhận ra tiêu chí hoàn thành và tiêu chí đánh giá chất lượng khác nhau. | Từ bản ghi nhớ trở lại câu hỏi an ninh ở Củ Chi. |
+| SEQ-05 | 7:41–9:10 | Trở lại bờ ruộng | Hiểu cách chương trình dự kiến vận hành và giới hạn của điều có thể kết luận. | Câu chuyển bằng lời, thẻ nguồn chọn lọc và màn hình kết. |
 
----
+## 3. Nhịp kể
 
-## 2. Bảng Phân tích Nhịp chi tiết (Beat Sheet)
+| Nhịp và phân đoạn | Mốc dự kiến | Nội dung | Chức năng | Bằng chứng |
+| :--- | :--- | :--- | :--- | :--- |
+| B01 · SEQ-01 | 0:00–0:16 | Đường ranh cạnh thửa ruộng ở Củ Chi, mở câu hỏi về chức năng. Sơ đồ tự vẽ ghi rõ minh họa. | Tò mò | F-05, U-01 |
+| B02 · SEQ-01 | 0:16–0:17,5 | Khoảng lặng 1,5 giây. Ngắt giọng và nhạc, giữ nền không gian nhẹ. | Quan sát | F-05 |
+| B03 · SEQ-01 | 0:17,5–0:32 | Nêu tên Strategic Hamlet Program và câu hỏi nó định tổ chức an ninh nông thôn ra sao. | Nêu nghịch lý | F-02, F-03, I-01 |
+| B04 · SEQ-01 | 0:32–1:00 | Định vị ảnh hàng rào ở Củ Chi, rồi chuyển sang báo cáo khảo sát xác định Củ Chi là địa bàn thí điểm. | Định vị | F-05, I-10 |
+| B05 · SEQ-02 | 1:00–1:36 | Bài toán bảo vệ và kiểm soát dân cư trong đề xuất của Thompson và đánh giá Hilsman. Phân rõ hai điểm nhìn. | Hiểu mục tiêu an ninh | F-02, F-03 |
+| B06 · SEQ-02 | 1:36–2:20 | Sắc lệnh 11-TTP ngày 3/2/1962. Phân định việc lập ủy ban và giao soạn kế hoạch. Mốc tháng 8 theo Taylor nếu cần làm rõ trình tự. | Hiểu quyết định của chính quyền | F-01, F-04, I-09 |
+| B07 · SEQ-02 | 2:20–3:10 | Cụ thể hóa mục tiêu an ninh qua sắp xếp nơi ở và bộ máy quản trị ở cấp ấp trong khảo sát. | Nắm logic chính sách | I-01, I-14 |
+| B08 · SEQ-02 | 3:10–3:42 | Đội tái thiết có nhân sự y tế và tín dụng nông nghiệp. Nối phân công tỉnh, huyện và xã với công dân cư phải góp. | Hình dung nơi chính sách chạm đất | F-04, I-08, I-10, I-14 |
+| B09 · SEQ-03 | 3:42–4:05 | Đặt phạm vi khảo sát ở nhiều ấp. Nhắc giới hạn về liên hệ giữa người được khảo sát và loạt ảnh Củ Chi. | Đổi điểm nhìn về cư dân | F-05, I-10, U-01 |
+| B10 · SEQ-03 | 4:05–4:45 | Chi phí công lao động và thời gian dành cho mùa vụ. Khoảng 45–90 ngày nếu cần lượng hóa, chỉ cho một số ấp được báo cáo và có nghỉ Tết. | Cảm nhận chi phí | I-10 |
+| B11 · SEQ-03 | 4:45–5:15 | Khác biệt giữa lời quan chức và lời người dân về khoản trả công, như nhóm khảo sát thuật lại. Giữ nguyên xuất xứ của từng lời thuật. | Nhận diện xung đột chứng cứ | I-10 |
+| B12 · SEQ-03 | 5:15–5:17 | Khoảng lặng 2 giây. Ngắt lời và nhạc, giữ nền phòng nhẹ. | Lắng nghe | I-10 |
+| B13 · SEQ-03 | 5:17–6:00 | Đối chiếu ngắn cách triển khai tại một số ấp Vĩnh Long trong khảo sát. Dùng khác biệt hình thức để mở câu hỏi một ấp hoàn thành được đánh giá theo điều gì. | Mở rộng tiêu chí nhìn nhận | I-04, I-06, I-10 |
+| B14 · SEQ-04 | 6:00–6:30 | Đặt bản ghi nhớ Taylor vào tháng 11/1962. Xác định chủ thể đánh giá và nhóm ấp được báo cáo hoàn thành. | Đọc nguồn trong ngữ cảnh | I-06 |
+| B15 · SEQ-04 | 6:30–7:06 | Gọi tên trang bị, công sự, lực lượng an ninh và bộ máy quản trị trong ước tính của Taylor. Giữ nhãn riêng cho hai con số. | Nhận ra hai phép đếm | I-06 |
+| B16 · SEQ-04 | 7:06–7:08 | Khoảng lặng 2 giây. Ngắt lời, hạ sâu nhạc và giữ nền nhẹ. | Đọc lại hai nhãn | I-06 |
+| B17 · SEQ-04 | 7:08–7:41 | Định danh nghiên cứu hồi cứu Pentagon Papers. Nối ba tiêu chí trong nghiên cứu với giới hạn chứng cứ ở Củ Chi. | Hiểu vì sao cần tiêu chí khác nhau | I-10, I-13, H-01 |
+| B18 · SEQ-05 | 7:41–8:24 | Long An, cuối tháng 9 và cuối tháng 11/1963. Minh họa ảnh hưởng của người đánh giá, thời điểm và tiêu chí đến số ấp được ghi nhận. | Trả lời câu hỏi mở đầu | I-06, I-07 |
+| B19 · SEQ-05 | 8:24–8:50 | Về bờ ruộng, chốt câu hỏi của Tập 1, rồi chuyển bằng lời sang trải nghiệm cư dân ở Tập 2. | Chấp nhận mức độ chắc chắn | F-05, I-06, I-13 |
+| B20 · SEQ-05 | 8:50–9:10 | Thẻ Selected Sources 10 giây, sau đó là màn hình kết 10 giây với CTA đăng ký và giới thiệu Tập 2. Chọn điểm đến theo §0.6 của series. | Giữ dư âm | — |
 
-<!-- REQUIRED: BEAT_SHEET_TABLE -->
-<!-- FIELD_SCHEMA: Beat_ID (Bnn), Sequence_ID (SEQ-nn), Time_Window, Action_Description, Psychological_Function, Evidence_Codes -->
-<!-- RULE: Cấm viết câu văn thoại kịch bản hoàn chỉnh ở đây; chỉ mô tả hành động, dữ kiện và chức năng tâm lý. -->
+## 4. Kiểm trước khi chuyển Tầng 5
 
-| Beat # | Phân đoạn | Thời lượng | Mô tả hành động / Diễn tiến thông tin | Chức năng tâm lý | Mã bằng chứng liên quan |
-| :---: | :---: | :---: | :--- | :--- | :---: |
-| **`B01`** | SEQ-01 | 0:00 - 0:25 | Xuất hiện hiện vật/tư liệu trong bối cảnh, phơi bày một nghịch lý thị giác | Kích hoạt tò mò thị giác | `F-01` |
-| **`B02`** | SEQ-01 | 0:25 - 0:55 | Đặt ra mâu thuẫn nhận thức: sự tương phản giữa báo cáo chính thức và thực địa | Tạo nghịch lý trí tuệ | `I-01` |
-| **`B03`** | SEQ-01 | 0:55 - 1:30 | Mở rộng bối cảnh chiến dịch và áp lực lịch sử bao quanh hai bên | Mở rộng quy mô câu chuyện | `F-02` |
-| **`B04`** | SEQ-02 | 1:30 - 2:30 | Lực lượng hai phía cơ động tiếp cận; triển khai đội hình tác chiến | Xây dựng sự căng thẳng ngầm | `F-03` |
-| **`B05`** | SEQ-02 | 2:30 - 3:45 | Phát hiện nhật ký, báo cáo tình báo hoặc dấu vết khác thường của đối phương | Khám phá chiều sâu chủ thể | `F-04`, `I-02` |
-| **`B06`** | SEQ-03 | 3:45 - 5:00 | Xung đột trực tiếp bùng nổ: Giao tranh áp sát, hỏa lực thử nghiệm gặp bế tắc | Đẩy vào cao trào căng thẳng | `F-05` |
-| **`B07`** | SEQ-03 | 5:00 - 6:30 | Tình thế hiểm nghèo: Tổn thất con người gia tăng; quyết định khắc nghiệt của chỉ huy | Đồng cảm, trăn trở sâu sắc | `F-06`, `H-01` |
-| **`B08`** | SEQ-04 | 6:30 - 7:30 | Khoảnh khắc phát lộ bằng chứng then chốt giải mã bí ẩn của chiến dịch | Vỡ òa nhận thức (Epiphany) | `F-07` |
-| **`B09`** | SEQ-04 | 7:30 - 8:00 | Lời giải đáp trực diện cho câu hỏi kịch tính trung tâm | Thỏa mãn sự tò mò | `I-03` |
-| **`B10`** | SEQ-05 | 8:00 - 9:30 | Dư âm và bài học mà câu chuyện để lại cho nhận thức lịch sử hôm nay | Chiêm nghiệm sâu sắc | `I-04` |
+- [x] QG4-CRIT-1. Năm phân đoạn nối tiếp. Khung đã duyệt là 9:00, bản cập nhật ở Tầng 5 thêm 10 giây thẻ nguồn.
+- [x] QG4-CRIT-2. Hai mươi nhịp có mốc, nội dung, chức năng và mã chứng cứ. Ba khoảng lặng có ô riêng.
+- [x] QG4-CRIT-3. Các nhịp chỉ dùng mệnh đề đã có trong sổ. Ảnh và người trong khảo sát giữ ranh giới riêng. Số 49 ngày không được dùng trong phương án đề xuất.
+- [x] QG4-CRIT-5. Cấu trúc ghi nội dung và chức năng từng nhịp.
+- [x] QG4-CRIT-6. Hai cách bố trí thông tin đã được so sánh với điểm khác biệt so với hai phiên bản đã có của kênh.
 
----
+**Phương án triển khai:** Phương án A. Sau phần chính sách, phim dành 2 phút 30 giây cho công lao động và cách triển khai tại địa phương. Điểm lật đến từ tiêu chí đếm của Taylor rồi quay lại bờ ruộng. Quyền hình vẫn theo hồ sơ bằng chứng.
 
-## 3. Rà soát Khớp nối Cổng QG-4 (Evaluation Matrix)
-
-<!-- REQUIRED: EVALUATION_CHECKLIST -->
-- [ ] `[QG4-CRIT-1]` Sequence Map partitions the total target runtime into narrative blocks; a shape other than the default is justified in the file.
-- [ ] `[QG4-CRIT-2]` Beat Sheet defines: Beat ID, Sequence, Duration, Core Action, Psychological Function, Evidence Codes.
-- [ ] `[QG4-CRIT-3]` 100% of historical facts in beats trace back to valid codes in `02_SOURCE_DOSSIER.md`.
-- [ ] `[QG4-CRIT-5]` File contains zero full voice-over prose lines; structural separation preserved.
-- [ ] `[QG4-CRIT-6]` At least two genuinely different structures shown with the recommended one marked, and the difference from the last two videos stated.
+**Biên bản 2026-11-22:** Nathan Tran báo “🟢 ĐẠT CHUẨN TẦNG 4 (QG-4) — Có thể duyệt sang Tầng 5”. Bản nháp Tầng 5 triển khai phương án A của cấu trúc.

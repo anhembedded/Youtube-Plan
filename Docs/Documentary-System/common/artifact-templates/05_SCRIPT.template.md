@@ -59,6 +59,8 @@
 
 ---
 
+**Bàn giao phần kết và nguồn:** [Câu chuyển có lời nếu được chọn, thẻ nguồn chọn lọc nếu ngách yêu cầu và màn hình điều hướng. Ghi mốc từng phần và dẫn Research Notes khi áp dụng.]
+
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->

@@ -3,7 +3,7 @@
 - **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày khởi tạo:** 2026-11-22
-- **Trạng thái tổng thể:** 🟡 Tầng 1 đã duyệt · Tầng 2 đã bổ sung · Chờ duyệt lại
+- **Trạng thái tổng thể:** 🟡 Bản dài tiếng Anh chờ Owner đọc và review Tầng 5
 
 ---
 
@@ -13,11 +13,11 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [Định hướng biên tập](01_EDITORIAL_DIRECTION.md) | Biên tập | 🟢 PASS | 2026-11-22 | Owner giao mở tập 1. Khảo sát sơ bộ có các đầu mối SRC-439, SRC-440 và SRC-441. |
 | **QG-1** | Định hướng biên tập | [Định hướng đã duyệt](01_EDITORIAL_DIRECTION.md) | Biên tập | 🟢 PASS | 2026-11-22 | Nathan Tran duyệt trong chat. |
-| **QG-2** | Sổ Bằng chứng & Nguồn | [Hồ sơ Tầng 2](02_SOURCE_DOSSIER.md) | Nghiên cứu | 🟡 REVISE | — | Đã lưu hai PDF và hai ảnh Củ Chi do owner tải. Chờ bản lưu các nguồn chính còn lại, quyền sử dụng ảnh và duyệt lại. |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [Hồ sơ Tầng 2](02_SOURCE_DOSSIER.md) | Nghiên cứu | 🟡 Còn kiểm quyền hình | — | Nathan Tran duyệt mở Tầng 3 ngày 2026-11-22. QG2-CRIT-5 còn mở. |
 
 ---
 
-**Bản dài:** mục tiêu 8–10 phút. Ngôn ngữ chuẩn chưa chốt. Các nhánh bản ngắn là thư mục mẫu.
+**Bản dài:** mục tiêu 8–10 phút. Tiếng Anh là ngôn ngữ bản nháp đầu, chờ chốt sau đọc thử. Các nhánh bản ngắn là thư mục mẫu.
 
 ## 2. Ma trận Tiến độ theo Từng Biến thể (Cổng QG-3 đến QG-8)
 
@@ -27,8 +27,8 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài EN (`long/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài VI (`long/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | 🟡 [Đã sửa theo review, chờ duyệt lại QG-5](long/en/05_SCRIPT.md) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài VI (`long/vi`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 ---
 

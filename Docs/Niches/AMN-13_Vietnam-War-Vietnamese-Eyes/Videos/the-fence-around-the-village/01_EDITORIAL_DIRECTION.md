@@ -11,6 +11,14 @@
 
 Trải nghiệm của cư dân qua lao động xây ấp, việc đi lại, sinh kế và quan hệ cộng đồng. Khi lập định hướng, chọn trường hợp từ lời kể hoặc hồ sơ địa phương có thể truy xuất và ghi rõ giới hạn đại diện.
 
+## Hướng kết dự kiến
+
+Kết lại câu chuyện cư dân trước khi chuyển sang câu hỏi của *Who Controlled the Village?*. Ở Tầng 3, chọn hình ảnh kết phù hợp với trường hợp có nguồn. Dùng CTA đăng ký và điểm đến xem tiếp theo [§0.6 của series](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp).
+
+## Minh bạch chứng cứ
+
+Ưu tiên thẻ nguồn ở lời chứng và chi tiết đời sống có vai trò quyết định. Research Notes phải ghi xuất xứ lời kể, địa bàn, mốc thời gian và giới hạn đại diện. Theo [§0.7 của series](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#07-cách-khán-giả-kiểm-chứng-nguồn), đặt Selected Sources trước màn hình kết. Lập Research Notes sau khi đã có nguồn và mốc kịch bản.
+
 ## Truy vết mục tiêu
 
 | Mã | Áp dụng |

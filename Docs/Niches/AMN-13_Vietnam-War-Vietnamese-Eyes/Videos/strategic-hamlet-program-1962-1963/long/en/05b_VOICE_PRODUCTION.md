@@ -1,53 +1,351 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
+# 05b — Kế hoạch giọng đọc tiếng Anh
 
-- **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
-- **Định dạng:** Bản dài tài liệu (16:9) (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
-- **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22
-- **Trạng thái:** 🟡 Draft / 🟢 Pass
+- **Video:** The Strategic Hamlet Program (1962–1963) · Tập 1
+- **Ngày:** 2026-11-22
+- **Trạng thái:** 🟡 Chờ owner đọc thử
+- **Văn bản chuẩn để thử:** [Kịch bản tiếng Anh](05_SCRIPT.md)
 
----
+## 1. Cách đọc và cấu hình thử
 
-## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
+| Thông số | Chỉ dẫn |
+| :--- | :--- |
+| Giọng | Tiếng Anh rõ và điềm tĩnh. Mở gần người nghe. Thân bài chính sách rõ chủ thể. Hạ giọng khi đọc hai lời thuật về tiền công. |
+| Tốc độ tham chiếu | 130–140 từ/phút. Giữ nửa nhịp trước hai cách đếm, đọc các con số bằng chữ đã viết trong kịch bản. |
+| Bản thử | Tiếng khô, không nhạc. Chọn mẫu B01–B04 để nghe địa danh, B10–B11 để nghe liền mạch và B14–B15 và B18 để nghe các mốc số, B19 để nghe nhịp chuyển sang Tập 2. |
+| Voice ID, model, stability | Chưa chọn. Dùng thông số của giọng đã được owner duyệt nếu có, rồi nghe thử trước khi chốt. |
+| Chuẩn bị tệp lời | Chép từng khối ở mục 5 vào công cụ tạo giọng. Các khối đã bỏ mã chứng cứ và giữ chỉ dẫn diễn xuất. |
 
-### Phương án Giọng đọc:
-- [ ] Giọng đọc AI (Theo nhà cung cấp đã được duyệt trong danh mục công cụ của dự án).
-- [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
+## 2. Tên và thuật ngữ cần thử phát âm
 
-### Thông số Kỹ thuật:
-| Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
+Phiên âm dưới đây là gợi ý gần đúng cho giọng tiếng Anh. Khi thu, đối chiếu mẫu của người Việt cho địa danh và dấu thanh.
+
+| Từ trong lời kể | Gợi ý đọc | Ghi chú |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | [Tên giọng đọc] | Giọng trầm ấm, điềm đạm, mang tính chiêm nghiệm |
-| **Tốc độ đọc (Speed)** | [Ví dụ: 0.95 - 1.0] | Vừa phải, giữ độ nặng tri thức, phù hợp WPM ngách |
-| **Sắc thái biểu cảm** | [Điềm đạm / Kịch tính nhẹ] | Giữ tính khách quan của phim tài liệu, không kịch nghệ hóa |
-| **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm <80Hz | Đảm bảo âm thanh sạch trước khi đưa vào bộ trộn |
+| Củ Chi | koo chee | Giữ hai âm tiết. Giữ dấu hỏi ở Củ nếu giọng đọc tiếng Việt. |
+| Vĩnh Long | vihng lahng | Hai âm tiết. Đối chiếu giọng địa phương trước khi khóa. |
+| Long An | long AHN | Đọc tách hai âm tiết. Đối chiếu giọng địa phương trước khi khóa. |
+| Tết | teht | Âm cuối t ngắn. |
+| South Vietnam | south vee-et-NAHM | Dùng nhất quán cho South Vietnam và South Vietnamese. |
+| United States | yoo-NY-tid stayts | Đọc đầy đủ. |
+| Robert Thompson | ROB-ert TOMP-suhn | Thompson dùng âm T đầu. |
+| Roger Hilsman | ROJ-er HILZ-muhn | Nhấn HILZ. |
+| John Donnell | jon DAH-nuhl | Thử trước khi khóa. |
+| Gerald Hickey | JEH-ruhld HIK-ee | Nhấn HIK. |
+| Theodore Heavner | THEE-uh-dor HEV-ner | Thử trước khi khóa. |
+| Maxwell Taylor | MAKS-well TAY-lur | Giữ rõ hai tên. |
+| Decree Eleven T T P | dih-KREE ih-LEV-en tee tee pee | Đọc riêng từng chữ cái. |
+| strategic hamlet | struh-TEE-jik HAM-luht | Giữ hamlet là một đơn vị nhỏ hơn village. |
+| piastres | pee-AS-truhz | Đơn vị tiền. |
+| Defense Department | dih-FENS dih-PART-muhnt | Không cần chuyển sang chữ viết tắt. |
+| Pentagon Papers | PEN-tuh-gon PAY-perz | Đọc tách rõ hai từ. |
+| 3.353 và 600 | three thousand three hundred and fifty-three, six hundred | Đọc đủ từ hạn định trước từng số. |
 
----
+## 3. Khoảng lặng và điểm nhấn
 
-## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
+| Nhịp | Mốc kế hoạch | Chỉ dẫn |
+| :--- | :--- | :--- |
+| B02 | 0:16–0:17,5 | 1,5 giây. Vắng lời và nhạc, giữ nền không gian nhẹ. |
+| B12 | 5:15–5:17 | 2 giây. Vắng lời và nhạc, giữ nền phòng nhẹ. |
+| B16 | 7:06–7:08 | 2 giây. Vắng lời, hạ sâu nhạc, giữ nền nhẹ. |
+| B20 | 8:50–9:10 | Thẻ nguồn và màn hình kết đều không lời, mỗi phần 10 giây. Xem thứ tự ưu tiên điểm đến trong kịch bản ở B20. |
 
-Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng, địa danh, tên nước ngoài, từ viết tắt, thuật ngữ chuyên ngành):
+## 4. Kiểm bản thử
 
-| Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI/Người đọc | Chuẩn quốc tế / Ý nghĩa | Ghi chú & Ngữ cảnh |
-| :--- | :--- | :--- | :--- |
-| [Tên riêng nước ngoài 1] | [Phiên âm đọc chuẩn] | [Phiên âm IPA] | Nhân vật / Địa danh |
-| [Thuật ngữ chuyên ngành] | [Cách đọc tự nhiên] | [Khái niệm] | Thuật ngữ khoa học / Lịch sử |
-| [Từ viết tắt cơ quan] | [Đọc từng chữ / Đọc liền từ] | [Tên đầy đủ] | Cơ quan / Tổ chức |
+Đã đo thời lượng bằng giọng thử ở hai mức tốc độ. Xem [kết quả và nhịp giữ hình](05_SCRIPT.md#4-ghi-chú-chuyển-cho-bản-dựng). Phần kiểm bên dưới dành cho giọng sẽ dùng để sản xuất.
 
----
+- [ ] Thử đọc chính đoạn mở được chọn.
+- [ ] Nghe lại Củ Chi, Vĩnh Long, Tết, tên người và mã sắc lệnh.
+- [ ] Đo thời lượng cả tập và từng đoạn. Nghe rõ phần hạn định ở hai con số.
+- [ ] Kiểm ba khoảng lặng sau khi ráp. Ghi thời gian owner đọc thử vào Results.
 
-## 3. Quy ước Điểm dừng & Nhịp thở (Pause & Breath Markers)
+## 5. Văn bản chép vào công cụ tạo giọng
 
-- Dấu phẩy `,` : Nghỉ nhẹ 0.2 - 0.3s giữa các vế câu.
-- Dấu chấm `.` : Nghỉ dứt khoát 0.5 - 0.7s giữa các câu trần thuật.
-- Dấu ba chấm `...` hoặc thẻ nghỉ `[pause 1.0s]`: Khoảng lặng kịch tính trước khi lật mở dữ kiện bất ngờ (khớp với Bản đồ khoảng lặng ở Tầng 3).
-- Xuống dòng đôi: Chuyển đoạn tư duy, nghỉ 1.0 - 1.5s để người nghe kịp thẩm thấu.
+Bản này theo phương án A và chia theo mã nhịp để có thể tạo lại riêng từng đoạn. Trong mỗi khối, ngoặc vuông là cách diễn và nhịp nghỉ. Nếu công cụ đọc thành tiếng một chỉ dẫn, bỏ chỉ dẫn đó khỏi đầu vào và tạo nhịp bằng khoảng nghỉ khi dựng. Chừa B02, B12 và B16 khi ráp theo bảng ở mục 3. B19 có câu chuyển bằng lời. B20 lần lượt hiện thẻ nguồn và màn hình kết bằng chữ.
 
----
+### B01
 
-## 4. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
-- [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) để kiểm tra toàn bộ kịch bản.
-- [ ] Không bị nuốt âm hoặc phát âm sai bất kỳ danh từ riêng nào trong từ điển phiên âm.
-- [ ] Cao độ và âm lượng giọng đọc đồng đều, không bị rít (sibilance) hay nổ âm (plosives).
-- [ ] Tệp đọc thử sẵn sàng để phối âm nháp cùng BGM phục vụ thẩm tra tại Tầng 7 và trình duyệt `HG-2`.
+```text
+[quiet, cinematic, observant]
+
+At Củ Chi, a bamboo fence runs along the edge of a field.
+
+[pause]
+
+Beside it, the ground drops into a ditch.
+
+[soft, inviting]
+
+Look at the line where the field ends.
+```
+
+### B03
+
+```text
+[measured, quietly curious]
+
+South Vietnam’s Strategic Hamlet Program made each hamlet a building block of rural security.
+
+[pause]
+
+How would reorganizing a hamlet help the government control the countryside?
+```
+
+### B04
+
+```text
+[clear, investigative]
+
+An archival photograph places that fence at a strategic hamlet in Củ Chi on March third, nineteen sixty-two.
+In a separate field report, John Donnell and Gerald Hickey identify Củ Chi as a pilot district.
+
+[pause]
+[thoughtful, restrained]
+
+The photograph shows us one site.
+The report gives us a wider view of what the program asked of people.
+```
+
+### B05
+
+```text
+[measured, clear]
+
+In his draft plan for the delta, the British adviser Robert Thompson set out to protect rural communities and cut off support for the insurgents.
+His plan treated control and protection as part of the same job.
+
+[calm, analytical]
+
+Roger Hilsman, writing for the United States government, put the next step in political terms.
+He linked security to how people were governed and what help reached them.
+From the planning desk, the hope was that those changes could reinforce each other.
+```
+
+### B06
+
+```text
+[precise, grounded]
+
+On February third, nineteen sixty-two, the South Vietnamese government issued Decree Eleven T T P.
+It created a committee that brought several ministries together.
+Its job was to draw up a plan for the whole country.
+The decree also called for committees in the provinces, chaired by the province chiefs.
+
+[pause]
+
+In a later memo, General Maxwell Taylor put formal approval of the national plan in early August.
+
+[measured, deliberate]
+
+The February decree had commissioned the plan.
+Taylor was describing the later step of approving it.
+```
+
+### B07
+
+```text
+[steady, explanatory]
+
+In the South Vietnamese policy outline, the hamlet was where the government hoped to restore security.
+The idea was that greater security would give the government room to govern and deliver help.
+On the ground, Donnell and Hickey describe changes to where some families lived.
+The extent varied from place to place.
+
+[pause]
+[measured, grounded]
+
+They describe a hamlet chief working with three assistants.
+One assistant dealt with economic and social affairs.
+Another handled administration and politics, and a third looked after youth and security.
+Together they formed a local council with the hamlet chief.
+```
+
+### B08
+
+```text
+[calm, explanatory]
+
+The field report describes teams that brought in staff from public health and agricultural credit.
+Those teams also organized work schedules for residents.
+
+[pause]
+[measured, grounded]
+
+Above the hamlet, the decree gave province chiefs a role in carrying out the program.
+Vietnamese researchers trace that chain through districts and communes.
+
+[quiet, human]
+
+At the end of that chain were people who were asked for labor and materials.
+```
+
+### B09
+
+```text
+[quiet, attentive]
+
+Donnell and Hickey’s account of the work draws on several hamlets in the areas they surveyed.
+The farmers they spoke to told them about their time, their crops and their pay.
+
+[pause]
+[measured, careful]
+
+The record gives us no way to match those farmers to the people in the Củ Chi photographs.
+```
+
+### B10
+
+```text
+[quiet, measured]
+
+In some hamlets, the researchers recorded forty-five to ninety days of compulsory work between mid-December and mid-March, with a break for Tết.
+They also describe farmers contributing bamboo and other materials.
+
+[somber, human]
+
+Some farmers blamed the work schedule for much of the damage to their tobacco crop, while allowing for other causes.
+
+[pause]
+
+Time spent building the hamlet came out of a season that already had work of its own.
+```
+
+### B11
+
+```text
+[quiet, investigative]
+
+The researchers recorded two different accounts of how the workers were compensated when they were sent away from home to work.
+
+[measured, factual]
+
+Local officials said the workers received ten piastres a day and lunch.
+
+[pause]
+[quiet, measured]
+
+Interviewed separately, the farmers said they had received neither money nor food.
+
+[low, restrained]
+
+The report preserves both accounts.
+```
+
+### B13
+
+```text
+[observant, unhurried]
+
+At some hamlets in Vĩnh Long, the researchers saw a different layout.
+In Theodore Heavner’s account of their survey, some had a defensive position near the center and no ring of fortifications.
+The fence at Củ Chi shows another way a strategic hamlet could be laid out.
+
+[pause]
+[reflective, investigative]
+
+A count of completed hamlets can tell you the scale of a program.
+It takes other details to tell you what was actually built in any one of them.
+```
+
+### B14
+
+```text
+[measured, factual]
+
+In November nineteen sixty-two, General Maxwell Taylor’s memo put a figure on the program.
+It recorded three thousand three hundred and fifty-three hamlets reported as complete.
+
+[deliberate, restrained]
+
+To someone reading a single line in that memo, the figure gave the scale of the work reported.
+
+[pause]
+
+On the same page, Taylor offered another number.
+He was using a different standard.
+```
+
+### B15
+
+```text
+[measured, precise]
+
+Taylor estimated that probably no more than six hundred had the features he was looking for.
+
+[pause]
+
+He looked for equipment, defensive works, security forces, and local government.
+
+[reflective, quietly emphatic]
+
+One number tells us how many were reported complete.
+The other is Taylor’s estimate of how many met his standard.
+
+[quiet, sober]
+
+The gap between the numbers is no measure of how many people lived safely.
+```
+
+### B17
+
+```text
+[calm, analytical]
+
+Years later, the Defense Department looked back at the program in the study now known as the Pentagon Papers.
+The study treated security, local government and services as separate tests.
+
+[pause]
+[quiet, contemplative]
+
+At Củ Chi, the photograph shows what was built.
+Across the survey area, the field report shows what that work demanded of some farmers.
+How much safer life became at Củ Chi remains harder to establish.
+```
+
+### B18
+
+```text
+[measured, factual]
+
+In Long An in nineteen sixty-three, provincial officials gave their count at the end of September.
+They reported two hundred and nineteen hamlets complete and said those hamlets met six criteria.
+At the end of November, American officials and a new province chief gave an estimate of about forty-five.
+
+[pause]
+[quiet, reflective]
+
+The American official who relayed both figures described a worsening situation in Long An.
+The two counts came from different people at different times.
+To know how the program held up, we have to look at what those local reports can show.
+```
+
+### B19
+
+```text
+[quiet, cinematic, contemplative]
+
+Back at the field, the fence still shows where someone drew a boundary.
+
+[pause]
+[reflective, understated]
+
+A boundary can be seen and counted.
+The security it was built to provide takes other evidence.
+
+[pause]
+[soft, human]
+
+But what did it mean to live inside one of these hamlets?
+To understand that, we have to turn from the plans to the people who lived there.
+```
+
+### B01 thay thế · Phương án B
+
+```text
+[measured, quietly curious]
+
+On February third, a decree gave a committee the job of drawing up a plan for the whole country.
+
+[pause]
+
+To see what that job meant, start at the edge of a field in Củ Chi.
+```

@@ -95,8 +95,17 @@ Tuyệt đối cấm sử dụng công cụ tạo sinh để vẽ hình giả l�
 
 ---
 
-## 5. Dấu hiệu Tin cậy trên Khung hình (`CH-9`)
+## 5. Công khai chứng cứ cho khán giả (CH-9)
 
-1. **Ghi nguồn trực tiếp trên khung hình:** Mỗi khi xuất hiện văn bản lưu trữ, hồ sơ nhà tù hoặc ảnh tư liệu quý, hiển thị dòng trích nguồn rõ ràng góc trên màn hình.
-2. **Hiển thị tư liệu đối chiếu:** Đặt song song các luồng hồ sơ hoặc lời chứng để người xem tự kiểm chứng.
-3. **Minh bạch danh mục nguồn:** Liệt kê đầy đủ danh mục tài liệu lưu trữ và công trình nghiên cứu tham khảo ở phần mô tả video và bình luận ghim.
+1. **Trong phim:** Hiện thẻ nguồn tại số liệu, quyết định, trích dẫn hoặc bất đồng làm thay đổi cách hiểu câu chuyện. Ghi loại tài liệu, tác giả hoặc cơ quan, năm và định danh truy xuất phù hợp. Thông tin nền ghi trong Research Notes. Ảnh, phim, văn kiện lưu trữ và lời chứng dùng trực tiếp luôn có nhãn xuất xứ tại chỗ. Dùng ba nhãn theo [Editorial Standards](../Channel/Editorial-Standards.md#visual-labels). Ghi AI-generated trên cảnh tái dựng dùng AI, khi dạng hình đó được phép sử dụng. Nếu đã duyệt quyền và có bản gốc, có thể chỉ đúng đoạn đang dùng. Nếu dùng bản chép hoặc đồ họa, ghi rõ loại chất liệu. Mã bằng chứng nội bộ để trong hồ sơ.
+2. **Cuối phim dài:** Đặt Selected Sources trước phần điều hướng cuối. Chọn khoảng 3–4 tài liệu thiết yếu, giữ đủ thời gian đọc trên điện thoại. Dẫn người xem đến Research Notes trong mô tả.
+3. **Research Notes mỗi tập:** Dùng [mẫu của kênh](../Channel/Episode-Research-Notes.template.md) để viết bản dành cho khán giả từ sổ nguồn nội bộ. Ghi phạm vi, nguồn dùng, đường dẫn, trang hoặc đoạn, mốc trong phim, nhận định được nguồn hỗ trợ và giới hạn. Thêm credit hình đã khóa và mục sửa sai. Dẫn hồ sơ lưu trữ hoặc bản của nhà xuất bản. Khi đường dẫn đầy đủ chưa mở được, ghi rõ đầu mối và phần nào người xem có thể kiểm tra. Dùng mục **Sources & Research** trong mô tả và bình luận ghim để dẫn đến bản công khai.
+4. **Cấp kênh:** Dẫn đến [Editorial Standards](../Channel/Editorial-Standards.md) và [Corrections & Updates](../Channel/Corrections-and-Updates.md). Cố vấn hoặc người phản biện là lựa chọn bổ trợ theo chuyên môn từng tập. Chỉ ghi công sau khi có tham gia thực tế và đồng ý ghi tên, kèm phạm vi đã rà soát và lợi ích liên quan nếu có.
+
+| Tầng | Bàn giao |
+| :--- | :--- |
+| 2 · Hồ sơ nguồn | Ghi nguyên bản hay dẫn qua trung gian, định danh, trang và giới hạn của mỗi chứng cứ trọng yếu. |
+| 3–5 · Đạo diễn, cấu trúc và kịch bản | Chọn các nhịp cần cho khán giả thấy chứng cứ. Giữ quy nguồn và giới hạn trong lời. Chừa chỗ cho Selected Sources trước End Screen. Soạn Research Notes theo nhịp. |
+| 6 · Storyboard | Chốt chữ thẻ, vị trí, thời lượng và tài liệu được phép hiện. |
+| 7 · Phản biện | Thử lần từ từng nhận định trọng yếu về đúng đoạn nguồn. Đối chiếu thẻ trên hình, lời dẫn và Research Notes, kể cả phần còn tranh luận. |
+| 8 · QC và chuẩn bị phát hành | Kiểm độ đọc trên điện thoại, cập nhật timecode theo bản dựng và kiểm link, credit, điểm đến sửa sai trước khi trình owner duyệt. |

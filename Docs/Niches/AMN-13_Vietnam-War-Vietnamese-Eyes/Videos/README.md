@@ -10,13 +10,19 @@
 - **Tiếp theo:** căn phụ đề và dựng bản dài.
 - **Tiếp theo:** số dự án mới lấy theo dãy chung toàn kho bằng `video-new`.
 
+## Mở một video AMN-13 mới
+
+Khởi tạo theo [mẫu video của hệ thống](../../../Documentary-System/niche-template/videos/_video-template/README.md). Hồ sơ khởi tạo dẫn đến [luật ngách](../rules/), và mỗi gói xuất bản nhận [mẫu Research Notes](../Channel/Episode-Research-Notes.template.md). Khi mở tay, trỏ tới luật ngách trong hồ sơ Tầng 1 và dùng cùng mẫu. Kiểm các sản phẩm bàn giao theo [CH-9](../rules/02_EVIDENCE_RULES.md#5-công-khai-chứng-cứ-cho-khán-giả-ch-9) và [chuẩn CTA](../rules/03_STYLE_GUIDE.md#13-cta-và-màn-hình-kết-cho-phim-dài).
+
 ## Hồ sơ biên tập đang mở
 
 | Video | Phạm vi | Trạng thái |
 | :--- | :--- | :--- |
-| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Đã duyệt Tầng 1 · Chờ duyệt lại Tầng 2 |
+| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Bản dài tiếng Anh chờ [review Tầng 5](strategic-hamlet-program-1962-1963/long/en/05_SCRIPT.md) |
 | [The Fence Around the Village](the-fence-around-the-village/01_EDITORIAL_DIRECTION.md) | Tập 2 · Đời sống cư dân · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
 | [Who Controlled the Village?](who-controlled-the-village/01_EDITORIAL_DIRECTION.md) | Tập 3 · Kết quả chiến lược · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
+
+Cách kết và CTA dùng chung cho ba tập nằm ở [định hướng series §0.6](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp).
 
 ## 1. Dự án video
 | ID | Video | Bản | Thư mục dự án | Trạng thái |

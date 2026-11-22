@@ -1,104 +1,88 @@
-# 03 — Bản Thiết kế Đạo diễn (Director Blueprint)
+# 03 — Bản thiết kế đạo diễn
 
 <!-- SCHEMA: DIRECTORS_BLUEPRINT_V2 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Video:** Tập 1 · The Strategic Hamlet Program (1962–1963)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-3` — 🔴 **HUMAN GATE 1 (Owner Review)**
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
+- **Định dạng:** Bản dài 16:9 · Mục tiêu 8–10 phút
+- **Ngày lập:** 2026-11-22
+- **Trạng thái:** 🟢 Owner giao chốt hướng (HG-1, 2026-11-22)
+- **Căn cứ:** [Định hướng Tầng 1](../01_EDITORIAL_DIRECTION.md) và [sổ bằng chứng Tầng 2](../02_SOURCE_DOSSIER.md)
 
----
+## 1. Tuyên ngôn đạo diễn
 
-## 1. Tuyên ngôn Đạo diễn (Director Statement)
+Bắt đầu từ thửa ruộng ở Củ Chi. Người xem nhìn thấy một đường ranh mới đi qua nơi người dân làm việc. Từ đó, phim mở rộng đến quyết định của chính quyền Việt Nam Cộng hòa, cách các nhà hoạch định kỳ vọng an ninh và chính quyền địa phương sẽ củng cố lẫn nhau, rồi quay về điều người dân đã phải góp để chương trình vận hành. Điểm nhìn của kênh là nơi người Việt đứng. Hồ sơ Việt Nam cho thấy bên ban hành muốn làm gì. Hồ sơ Anh–Mỹ và khảo sát địa phương giúp kiểm tra cách chương trình đi vào thực tế (F-01–F-05, I-01, I-10, I-11).
 
-<!-- REQUIRED: VISION, DIRECTING_PRINCIPLES -->
-- **Tầm nhìn tổng thể:** [Người đạo diễn muốn mang lại trải nghiệm cảm xúc gì sâu sắc nhất cho khán giả khi xem tác phẩm này?]
-  *Ví dụ mẫu:* Đưa khán giả bước qua lăng kính của những người lính trực tiếp tham chiến tại thung lũng Ia Drang, nơi công nghệ cơ động trực thăng tối tân của Mỹ lần đầu chạm trán chiến thuật cận chiến áp sát của Quân đội Nhân dân Việt Nam; phơi bày sự tàn khốc của chiến tranh hiện đại và giá trị của số phận con người trong vòng xoáy lịch sử.
-- **Nguyên tắc không hạn chế tư duy đạo diễn:** Bản thiết kế này tập trung tuyệt đối vào trải nghiệm người xem tối ưu. Mọi thách thức về kỹ thuật hoặc công cụ dựng sẽ được đội ngũ sản xuất tìm phương án hiện thực hóa sau, tuyệt đối không tự cắt gọt tầm nhìn nghệ thuật vì công cụ sẵn có.
-- **Ranh giới bất biến:** Tuyệt đối không viết kịch bản lời thoại chi tiết ở tầng này. Blueprint chỉ định hình kiến trúc trải nghiệm, ngôn ngữ thị giác, âm thanh và chuyển hóa nhận thức.
+## 2. Hai trục biên tập và điểm nhìn con người
 
----
+| Trục | Vai trò trong tập |
+| :--- | :--- |
+| Quân sự và chính sách | Giải thích vì sao chính quyền dùng ấp làm đơn vị tổ chức an ninh và quản trị. Phân biệt sắc lệnh, thiết kế chương trình và triển khai (F-01–F-04, I-01, I-08, I-09). |
+| Trải nghiệm con người | Việc dựng ấp đòi công lao động, vật liệu và thời gian vốn dùng cho mùa vụ. Chi tiết này kiểm tra chương trình ngay tại nơi người dân phải thực hiện nó (I-10). |
 
-## 2. Cân bằng Hai trục Biên tập: Tác chiến & Con người (Dual-Axis Interlocking)
+**Hồ sơ cư dân theo HUM-SCHEMA.** Bối cảnh là vùng khảo sát có Củ Chi làm địa bàn thí điểm. Trải nghiệm ghi nhận gồm công lao động và đóng góp vật liệu. Về lựa chọn và hành động, hồ sơ ghi yêu cầu lao động và phản ánh của nông dân về công việc đồng áng cùng khoản trả công. Hệ quả được nhóm khảo sát ghi nhận là áp lực lên mùa vụ và sinh kế. Tiếng nói người dân đến qua bản thuật của Hickey–Donnell. Danh tính, tên ấp và lựa chọn của từng người còn bỏ ngỏ. Cư dân trong ảnh lễ khánh thành giữ nguyên tư cách người xuất hiện trong ảnh, không được gán danh tính hay lời chứng (F-05, I-10, U-01).
 
-<!-- REQUIRED: MILITARY_AXIS, HUMAN_AXIS, INTERLOCKING_MECHANISM -->
-| Trục nội dung | Nghĩa vụ biên tập bắt buộc | Triển khai cụ thể trong tác phẩm |
+## 3. Sáu mô-đun thiết kế trải nghiệm
+
+### Mô-đun 1 — Ý niệm, câu hỏi và điểm nhận thức
+
+| Phương án | Câu hỏi kịch tính | Đánh đổi |
 | :--- | :--- | :--- |
-| **Trục Tác chiến Quân sự (Military Operations)** | Phải chỉ rõ bối cảnh chiến dịch, tương quan lực lượng, quyết định chỉ huy và cái giá con người phải trả trong thực tế | Phân tích cuộc đụng độ tại bãi đổ quân X-Ray (11/1965), tính toán chiến thuật của Trung tá Hal Moore và Thượng tá Nguyễn Hữu An |
-| **Trục Số phận Con người (Human Experiences)** | Phải đặt số phận cá nhân vào bối cảnh hệ thống; tuân thủ Schema 5 câu hỏi `[HUM-SCHEMA]` | Khắc họa trải nghiệm của lính bộ binh hai phía qua nhật ký, hồi ký và lời chứng thực tế |
+| **A · Từ bờ ruộng đến chính sách (đề xuất)** | Một hàng rào quanh ruộng có thể giúp chính quyền kiểm soát nông thôn bằng cách nào? | Đi thẳng vào nghịch lý Tầng 1 và đặt người dân ở trung tâm. Cần ghi rõ phạm vi của ảnh và khảo sát (F-05, I-10, U-01). |
+| B · Từ sắc lệnh đến con số | Điều gì xảy ra khi một chính sách toàn quốc được đo bằng số ấp hoàn thành? | Làm rõ cách bộ máy báo cáo, nhưng nếu mở bằng số liệu, trải nghiệm tại làng dễ lùi về sau (F-01, F-04, I-06). |
 
-### Hồ sơ Nhân vật theo Schema 5 Câu hỏi (`[HUM-SCHEMA]`)
-<!-- SCHEMA: CHARACTER_PROFILE_LIST -->
-1. **Bối cảnh lịch sử:** [Nhân vật thuộc lực lượng, đơn vị, thành phần xã hội nào?]
-2. **Trải nghiệm thực tế:** [Biến cố trực tiếp nhân vật trải qua ở đâu, thời điểm nào?]
-3. **Lựa chọn & Hành vi:** [Nhân vật đã hành động ra sao trước tình thế khắc nghiệt?]
-4. **Cái giá & Hệ quả:** [Tổn thất sinh mạng, di chứng tâm lý, cái giá phải trả?]
-5. **Tiếng nói trực tiếp:** [Trích xuất lời chứng, nhật ký, thư từ nguyên bản có nguồn xác thực]
+**Điểm nhận thức:** Người xem nhận ra số ấp được báo cáo hoàn thành chỉ trả lời một phần câu hỏi. Sau khi thấy một ấp cần những gì để vận hành, họ có thể hiểu vì sao kết quả xây dựng và mức an ninh phải được kiểm bằng những chứng cứ khác nhau (I-06, I-10, I-13, H-01).
 
----
+### Mô-đun 2 — Chuyển hóa người xem và cung cảm xúc
 
-## 3. Sáu Module Thiết kế Trải nghiệm Đạo diễn
+| Phần trải nghiệm | Cảm xúc và thay đổi nhận thức | Chứng cứ |
+| :--- | :--- | :--- |
+| Mở · 0–30 giây | Tò mò trước đường ranh bên ruộng. Câu hỏi về chức năng của nó xuất hiện ngay. | F-05, I-10 |
+| Khám phá · khoảng 0:30–3:30 | Hiểu vì sao chính quyền kỳ vọng phòng thủ, quản trị và phát triển sẽ cùng thay đổi nông thôn. | F-01–F-04, I-01 |
+| Xung đột · khoảng 3:30–6:00 | Nhìn thấy cái giá tại chỗ qua công lao động, vật liệu và mùa vụ. Nhịp chậm lại khi lời dân và lời quan chức khác nhau. | I-10 |
+| Nhận thức · khoảng 6:00–8:00 | Đọc hai cách tính trong cùng bản ghi nhớ Taylor. Nhận ra giới hạn của việc đếm công trình. | I-06, I-13 |
+| Dư âm · phần cuối | Trở về câu hỏi an ninh tại nơi người dân sống và làm việc. Giữ đúng giới hạn của điều biết được về Củ Chi. | H-01, U-01 |
 
-### Module 1: Ý niệm Cốt lõi & Câu hỏi Kịch tính (Core Dramatic Question & Central Idea)
-<!-- REQUIRED: CENTRAL_IDEA, DRAMATIC_QUESTION, COGNITIVE_EPIPHANY -->
-- **Ý niệm trung tâm (Central Idea):** [Ý niệm triết lý hoặc bản chất sâu xa nhất của câu chuyện là gì?]
-  *Ví dụ:* Chiến thắng chiến thuật không thể đảo ngược sai lầm chiến lược khi bản chất con người và ý chí tự quyết bị đánh giá thấp.
-- **Câu hỏi kịch tính xuyên suốt (Dramatic Question):** [Câu hỏi thôi thúc người xem từ giây đầu đến phút cuối?]
-  *Ví dụ:* Tại sao một trận đánh mà cả hai bên đều tuyên bố chiến thắng lại trở thành khúc dạo đầu đẫm máu cho một cuộc sa lầy kéo dài cả thập kỷ?
-- **Điểm bùng nổ nhận thức (Cognitive Epiphany):** [Khán giả tìm thấy câu trả lời bất ngờ ở đâu?]
-  *Ví dụ:* Ở phút 7:30 (Sequence 4), khi số liệu thương vong thực tế được đối chiếu với các bản báo cáo chính trị lạc quan tại Washington.
+**Hành động sau phần kể:** Sau câu kết của Tập 1, lời kể mở câu hỏi về đời sống cư dân. Thẻ Selected Sources hiện sau phần kể và dẫn đến Research Notes trong mô tả. Màn hình kết giữ lời mời đăng ký của kênh và giới thiệu Tập 2 bằng chữ. Chọn điểm đến xem tiếp khi phát hành theo [§0.6 của series](../01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp).
 
-### Module 2: Chuyển hóa Khán giả & Cung bậc Cảm xúc (Audience Transformation & Emotional Arc)
-<!-- REQUIRED: AUDIENCE_TRANSFORMATION, EMOTIONAL_CURVE -->
-- **Sự chuyển hóa của người xem (Transformation):**
-  - *Trước khi xem:* Khán giả nhìn nhận sự kiện như một chiến tích quân sự cơ động trực thăng đơn thuần được ca ngợi trên truyền thông phương Tây.
-  - *Sau khi xem:* Khán giả nhận ra sự bế tắc chiến lược không thể cứu vãn và nỗi đau dai dẳng của những người lính trẻ hai bên chiến tuyến.
-- **Hành động sau câu chuyện (CTA):** [Chọn hành động mong muốn hoặc ghi chủ ý không dùng CTA; vị trí, hình thức và lý do phù hợp dư âm phim. Chưa viết lời thoại ở tầng này.]
-- **Đồ thị cảm xúc (Emotional Arc):**
-  - Khởi đầu (0 - 15% thời lượng): Tò mò, bất an trước tiếng ồn động cơ trực thăng và sự im lặng rợn người của cánh rừng già.
-  - Thâm nhập (15 - 50% thời lượng): Kỳ bí, căng thẳng khi hai lực lượng áp sát vùng lòng chảo không có lối thoát.
-  - Xung đột / Nút thắt (50 - 80% thời lượng): Căng thẳng tột độ, tuyệt vọng, giằng co từng mét cỏ, tổn thất sinh mạng gia tăng.
-  - Cao trào (80 - 90% thời lượng): Vỡ òa nhận thức trước sự thật trần trụi của chiến trường đối lập với báo cáo lạc quan của chính giới.
-  - Lắng đọng / Dư âm (90 - 100% thời lượng): Lắng đọng sâu sắc, tiếng thở dài lịch sử và sự tôn trọng dành cho số phận con người.
+### Mô-đun 3 — Trình tự hé lộ
 
-### Module 3: Kiến trúc Phơi bày Thông tin (Information Release Architecture)
-<!-- REQUIRED: PLANTING_INFO, DELAYED_REVEAL, THE_TWIST -->
-- **Thông tin phơi bày ngay đầu video:** Tuyên bố chiến thắng giòn giã của Bộ Chỉ huy Viện trợ Quân sự Mỹ sau chiến dịch.
-- **Thông tin cố tình trì hoãn (Delayed Reveal):** Báo cáo tuyệt mật của chính các sĩ quan chiến trường về tỷ lệ tổn thất thực tế và sự bất lực trước chiến thuật bám thắt lưng.
-- **Điểm lật ngược tình thế (The Twist):** Cú đối chiếu tư liệu song song giữa hai bản báo cáo tác chiến của hai bên đối địch.
+| Phương án | Cách phát thông tin | Đánh đổi |
+| :--- | :--- | :--- |
+| **A · Quay lại bờ ruộng (đề xuất)** | Gieo hình ruộng và đường ranh ngay đầu. Sau phần thiết kế, trở về với báo cáo lao động. Cuối cùng mở bản ghi nhớ Taylor để đối chiếu tiêu chí đếm (F-05, I-10, I-06). | Khán giả có câu hỏi cụ thể để mang qua phần chính sách. Sức căng dựa vào khác biệt thật giữa các hồ sơ. |
+| B · Hai địa bàn song song | Đặt Củ Chi cạnh các ấp Vĩnh Long mà nhóm khảo sát mô tả. Từ hai cách triển khai, lần ngược về cùng một kỳ vọng (I-04, I-10). | Cho thấy chương trình có nhiều dạng từ sớm, nhưng phải giải thích hai địa bàn ngay khi người xem còn đang làm quen. |
 
-### Module 4: Ngữ pháp Thị giác & Bảng màu (Visual Grammar & Palette)
-<!-- REQUIRED: PALETTE, CAMERA_GRAMMAR, VISUAL_MOTIFS, ASSET_CLASSES -->
-- **Bảng màu chủ đạo (Color Palette):** Gam màu đất trầm (Olive Drab, Khaki, Đất đỏ bazan) tương phản với ánh sáng chói chang nhiệt đới; đổ bóng gắt tạo cảm giác ngột ngạt.
-- **Ngôn ngữ khung hình & cú máy:**
-  - *Cận cảnh đặc tả (Macro/CU):* Vết dầu máy loang trên lá cây, nòng súng quá nhiệt, trang nhật ký chiến trường viết vội.
-  - *Toàn cảnh (Wide):* Thung lũng hoang vu nhìn từ trên cao, ngọn núi Chu Pông sừng sững như bức tường cô lập.
-  - *Chuyển động máy:* Push-in chậm rãi vào ảnh lưu trữ đen trắng gốc để kích hoạt chiều sâu lịch sử.
-- **Ẩn dụ thị giác xuyên suốt (Visual Motifs):** Bụi đỏ bốc lên từ cánh quạt trực thăng và bóng tối dày đặc của rừng già.
-- **Tuân thủ phân loại tư liệu (T1–T6):** 100% hình ảnh phải thuộc các lớp T1 đến T6, cấm tuyệt đối ảnh giả lập AI mạo danh tư liệu lưu trữ (`T7`).
+**Điểm lật:** Khi Taylor đặt số được báo cáo hoàn thành cạnh ước tính số đạt đặc điểm mong muốn, người xem hiểu hai con số đang trả lời hai câu hỏi. Dùng chúng theo đúng tháng 11/1962 và đúng người đánh giá. Không suy số ấp an toàn hay mức ủng hộ từ chênh lệch đó (I-06).
 
-### Module 5: Ngữ pháp Âm thanh & Bản đồ Khoảng lặng (Audio Grammar & Silence Mapping)
-<!-- REQUIRED: BGM_CHARACTER, FOLEY_AMBIENCE, SILENCE_MAPPING -->
-- **Nhạc nền chủ đạo (BGM Character):** Drone điện tử tần số thấp kết hợp tiếng gõ kim loại tối giản; cello solo da diết ở đoạn dư ba.
-- **Tiếng động thực tế & Môi trường:** Tiếng côn trùng rừng nhiệt đới rè rè liên tục, tiếng cánh quạt UH-1 chém gió từ xa, tiếng rè radio đứt quãng.
-- **Bản đồ khoảng lặng (Silence Mapping):**
-  - *Điểm đặt khoảng lặng 1:* Tại 1:28 (cuối Sequence 1), trước khi tiếng nổ đầu tiên vang lên.
-  - *Điểm đặt khoảng lặng 2:* Tại 7:15 (Sequence 4), ngay sau khi công bố con số thương vong.
-  - *Quy chuẩn kỹ thuật:* Tắt hoàn toàn VO và BGM, duy trì lớp Room Tone / Ambience ở mức -36 dB trong 1.5 đến 2.0 giây để chống Dead Air.
+Hai bản Vịnh Bắc Bộ là hai định dạng của cùng video và là hồ sơ đối chiếu hiện có của kênh. Bản dài dùng tín hiệu và chuỗi quyết định trên biển. Bản ngắn bám một bản tin có hai cách đọc. Tập này dùng một đường ranh trên đất làm mô-típ và trở lại nơi xuất phát sau khi người xem hiểu tiêu chí đếm. [Vịnh Bắc Bộ, bản dài](../../gulf-of-tonkin-1964/long/03_DIRECTOR_BLUEPRINT.md) · [Vịnh Bắc Bộ, bản ngắn](../../gulf-of-tonkin-1964/short/03_DIRECTOR_BLUEPRINT.md)
 
-### Module 6: Góc nhìn Tác giả & Điểm neo Giác quan (Authorial Perspective & Sensory Anchors)
-<!-- REQUIRED: AUTHORIAL_STANCE, SENSORY_ANCHORS -->
-- **Góc nhìn tác giả (Authorial Stance):** Khách quan, điềm tĩnh, nhân văn; tuyệt đối không phán xét đạo đức một chiều hay chia phe thiện - ác giản đơn; để dữ kiện và lời chứng lịch sử tự cất tiếng.
-- **Chi tiết giác quan chạm sâu (Sensory Anchors):** Mùi thuốc súng khét lẹt quyện trong hơi ẩm rừng nhiệt đới; tiếng xào xạc của bức điện tín mật rơi trên sàn chỉ huy.
+### Mô-đun 4 — Ngữ pháp hình
 
----
+| Phương án | Ngôn ngữ hình | Đánh đổi |
+| :--- | :--- | :--- |
+| **A · Bờ ruộng và bàn hồ sơ (đề xuất)** | Đặt ảnh tư liệu nhỏ cạnh đồ họa tự vẽ. Các đường của bờ ruộng, sơ đồ tổ chức và dòng trên bảng đếm nối thành mô-típ. | Giữ rõ xuất xứ và hướng nhìn. Cần kiểm độ đọc của nhãn trên điện thoại. |
+| B · Bản đồ dẫn đường | Dùng địa lý làm mạch chính, rồi ngắt sang hồ sơ và ảnh. | Định vị rõ vùng khảo sát, nhưng bản đồ dễ lấn át không gian sống và dễ gợi độ chính xác chưa có ở cấp ấp. |
 
-## 4. Phê duyệt của Người phụ trách (Owner Sign-off — HG-1)
+Dùng nền than, chữ ngà và đồng sẫm theo Battlefield Bronze. Giữ sắc độ gốc của ảnh đen trắng. Tỷ lệ cỡ hình dự kiến khoảng **40% cận, 35% trung, 25% rộng**, ưu tiên chi tiết đủ đọc. Hình rộng định vị miền Nam, khu vực quanh Sài Gòn và cấp quận Củ Chi khi cần. Dừng cấp phóng tại nơi chứng cứ cho phép, không đánh dấu tọa độ ấp chưa biết. Đồ họa T4 dùng VA-04 và ghi rõ phạm vi minh họa. Thẻ hồ sơ hiện nguồn đủ lâu để đọc.
 
-<!-- REQUIRED: OWNER_APPROVAL_BLOCK -->
-- [ ] Phê duyệt bản thiết kế đạo diễn để chuyển sang Tầng 4 (Cấu trúc chuyện kể) và Tầng 5 (Viết kịch bản chi tiết).
-- **Ý kiến của Owner:** [Nhận xét và chỉ đạo của Owner]
-- **Ngày duyệt:** [YYYY-MM-DD]
-- **Chữ ký Owner:** [Nathan Tran]
+**Phương án hình khả dụng ngay:** Mở bằng đồ họa biên tập tự vẽ về quan hệ giữa đường ranh và thửa ruộng, đánh dấu là sơ đồ diễn giải. Nếu quyền được xác minh, ảnh Củ Chi VA-06–VA-13 có thể xuất hiện ở khung nhỏ hoặc chia khung kèm ngày và địa điểm. Các mục 🔴 trong sổ nguồn vẫn chờ kiểm. Tầng 6 phải kiểm quyền trước khi chốt ảnh.
+
+### Mô-đun 5 — Âm thanh và khoảng lặng
+
+Chất âm mở là không gian nông thôn mỏng, chuyển sang nền dây trầm khi đi vào hồ sơ. Lúc nói về công lao động, để giọng dẫn và âm nền thưa mang sức nặng. Âm thanh thiết kế chỉ gợi không gian. Nhạc nền thường nằm 12–26 dB dưới lời theo [hướng dẫn âm thanh của ngách](../../../rules/03_STYLE_GUIDE.md).
+
+| Điểm nghỉ | Thiết kế | Tác dụng |
+| :--- | :--- | :--- |
+| Sau khi người xem nhận ra đường ranh bên ruộng | Nghỉ lời và nhạc khoảng 1–1,5 giây, giữ nền không gian nhẹ. | Cho người xem nhìn vị trí người dân đứng. |
+| Sau phần khảo sát về công lao động và khoản trả công | Nghỉ khoảng 1,5–2 giây, giữ nền phòng mỏng, tham chiếu khoảng −36 dB. | Tạo chỗ cho hai lời thuật khác nhau cùng tồn tại. |
+| Sau khi tách hai con số trong hồ sơ Taylor | Nghỉ khoảng 2 giây, hạ nhạc, giữ nền nhẹ. | Để người xem đọc nguồn và hiểu sự khác biệt giữa hai phép đếm. |
+
+### Mô-đun 6 — Giọng kể và điểm neo giác quan
+
+Giọng đĩnh đạc, tiết chế ở đoạn khảo sát, sắc gọn ở đoạn giải thích quyết định và chậm lại ở kết. Tạo sức căng từ việc đặt hai ghi chép hoặc hai cách đo cạnh nhau. Ba điểm neo gồm **đường viền bờ ruộng**, **mặt giấy và dấu mốc của văn kiện**, **nhịp nghỉ sau lời thuật về mùa vụ** (F-05, F-01, I-10). Hình ảnh và âm thanh giữ rõ đâu là tư liệu và đâu là minh họa. Điểm nhìn quay về người đang sống trên địa bàn, với mức độ chắc chắn của sổ nguồn được giữ nguyên.
+
+## 4. Phê duyệt HG-1
+
+- [x] Owner giao chốt hướng đạo diễn và triển khai tiếp cho bản dài.
+- **Phương án chọn:** Mô-đun 1A, 3A và 4A theo đề xuất đã trình.
+- **Điểm cần chốt:** Mở từ bờ ruộng, dùng bản ghi nhớ Taylor làm điểm lật và trở về Củ Chi khi kết.
+- **Biên bản 2026-11-22:** Nathan Tran nói “xử lý cho tui” sau khi nhận bản thiết kế và đề xuất 1A, 3A, 4A. Hiểu là owner giao chốt các phương án đã trình và làm tiếp [Tầng 4](04_STORY_ARCHITECTURE.md).

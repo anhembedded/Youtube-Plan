@@ -2,7 +2,7 @@
 
 **Status:** 🟡 In progress
 **Priority:** P2
-**Board:** Đã mở hồ sơ ba tập về Ấp Chiến lược. Tập 1 đã bổ sung nguồn theo review, chờ duyệt lại Tầng 2.
+**Board:** Tập 1 về Ấp Chiến lược có lời dẫn tiếng Anh và hồ sơ giọng, chờ review Tầng 5.
 **Source:** Owner giao mở video kế tiếp từ thư mục ý tưởng Ấp Chiến lược ngày 2026-11-22.
 **Risk:** 🟢 — Dễ nhầm ba ý tưởng tập phim với ba dự án đã được khởi động.
 **Size:** S — Khởi tạo một hồ sơ và định hướng biên tập sơ bộ.
@@ -31,7 +31,10 @@
 
 - [x] 3. Owner duyệt câu hỏi trọng tâm và điểm neo của [Tầng 1](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) trước khi làm tiếp (O4, AC5).
 
-- [ ] 4. Owner review hồ sơ Tầng 2 và xử lý các khoảng trống chứng cứ tại QG-2 trước khi chuyển Tầng 3 (A25, R-34).
+- [x] 4. Owner duyệt hồ sơ bằng chứng để mở Tầng 3 với phương án hình dựa trên đồ họa của kênh (A25, R-34).
+- [x] 5. Owner giao chốt hướng đạo diễn bản dài tại HG-1 (O4, AC5).
+- [x] 6. Owner báo cấu trúc Tầng 4 đạt (O4, AC5).
+- [ ] 7. Owner đọc và review kịch bản tiếng Anh cùng kế hoạch giọng ở Tầng 5 (O4, AC5).
 
 ## 4. Approach
 
@@ -41,7 +44,7 @@ Giữ hồ sơ tập 1 theo D-141 và ghi định hướng chung ở mục 0. M�
 
 | Nơi lưu | Thay đổi |
 | :--- | :--- |
-| AMN-13 / Videos | Hồ sơ tập 1, thư mục riêng cho tập 2 và 3 và chỉ mục series. |
+| AMN-13 / Videos | Hồ sơ tập 1, thiết kế đạo diễn và cấu trúc bản dài, thư mục tập 2 và 3, chỉ mục series. |
 | Tasks / Board | Kết quả mở hồ sơ. |
 
 ## 6. Verification
@@ -50,7 +53,7 @@ Kiểm cây thư mục và đường dẫn trong chỉ mục cho tiêu chí 1. �
 
 ## Resume
 
-- **Last verified (2026-11-22):** Đã xác minh và lưu PDF RAND, PDF luận án Phạm Đức Thuận và hai JPEG Củ Chi do owner tải. Đã đối chiếu RAND tr. 10–12 và phụ lục 12 của luận án.
-- **Unchecked:** Tiêu chí 4. QG-2 còn REVISE. Cần bản lưu các nguồn chính còn lại, đối chứng cấp ấp cho các chi tiết của thư Heavner, bản toàn văn văn kiện Trung ương Cục và tư liệu hình độ phân giải cao đã xác minh quyền.
-- **Blocker:** Chưa xác định mã ảnh Long An và chưa xác minh điều kiện sử dụng của hai JPEG Củ Chi. Owner duyệt từng tầng.
-- **Next action:** Duyệt lại hồ sơ, xác minh bản quét ảnh và điều khoản sử dụng, lấy bản gốc cho các nguồn chính. Chỉ mở Tầng 3 sau khi QG-2 đạt và owner duyệt.
+- **Last verified (2026-11-22):** Đã sửa bản tiếng Anh và 05b theo review 7,8/10. Giữ mở A, làm rõ mô hình và phạm vi khảo sát, bổ sung Long An 1963 và chuyển sang Tập 2. Đo thời lượng toàn bộ lời bằng giọng thử ở khoảng 127 và 141 từ/phút, cập nhật mốc theo lượt chậm. B20 dùng CTA đăng ký theo bản dựng Vịnh Bắc Bộ. Đã bổ sung quy trình công khai chứng cứ CH-9, thẻ nguồn và bản Research Notes cho Tập 1, hướng triển khai cho Tập 2–3. Đã đối chiếu 16 nhịp lời dẫn với 05b và ghi kết quả QG5-CRIT-7, QG5-CRIT-8 vào kịch bản.
+- **Unchecked:** Tiêu chí 7. Chưa nghe và đo bằng giọng sẽ dùng để sản xuất. Quyền ảnh còn mở cho Tầng 6. Research Notes đã có đối chiếu CL-014 và CL-021. Chờ đồng bộ quyền ảnh, timecode bản dựng và link công khai trong Publish Pack.
+- **Blocker:** Owner chưa duyệt lại QG-5.
+- **Next action:** Nghe bản đọc, ghi thời lượng thực tế và điểm cần chỉnh, trình owner khóa bản lời trước khi mở Tầng 6.

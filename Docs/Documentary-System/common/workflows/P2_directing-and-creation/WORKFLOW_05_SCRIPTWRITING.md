@@ -35,8 +35,11 @@ Rule types: every rule below is a MUST, meaning integrity or process that can be
 5. **[RULE-05-ORAL-SYNTAX]** WRITE FOR THE EAR, NOT THE EYE. Read the text aloud; it must flow without breath exhaustion. Eliminate administrative connectors ("hơn nữa", "có thể thấy rằng"). Sentence length and pace are craft defaults (see DEFAULTS).
 6. **[RULE-05-PRONUNCIATION]** COMPLETE PRONUNCIATION GLOSSARY. `05b_VOICE_PRODUCTION.md` must provide phonetic respelling for 100% of proper nouns, military codes, foreign names, and ambiguous Sino-Vietnamese words.
 7. **[RULE-05-ALTERNATIVES]** OFFER TWO OPENINGS. Write at least two genuinely different versions of the opening beat (a different first image or question, not a rewording), state the trade-off and recommend one. The Owner chooses at review.
+8. **[RULE-05-AI-DELIVERY]** For any niche, format, or language that uses AI-generated narration, put concise delivery and pause cues directly in each spoken Narration beat. Match the emotion to the beat and mark meaningful shifts and silences, for example `[reflective, cinematic, contemplative]`, `[pause]`, or `[two seconds of silence]`. Keep the wording and evidence tags in `05_SCRIPT.md`. In `05b_VOICE_PRODUCTION.md`, provide copy-ready text by beat, retaining delivery cues and removing evidence tags.
 
 ## PROCEDURE
+**Public evidence handoff:** Where the niche requires it, mark key source labels and the separate Selected Sources card in the script. Draft Research Notes from the internal dossier. For AI narration, carry approved performance and pause cues into the voice-production copy.
+
 **CTA handoff:** Read the director's intended post-story action. If it includes narration, write the spoken line in the script and voice plan for owner review; if it is text-only or deliberately omitted, record that choice for the storyboard. Do not add a spoken CTA after voice approval without revisiting the script and voice.
 1. **Pass A — Structural & Evidence Placement.** Map each beat from `04_STORY_ARCHITECTURE.md` to script blocks. Insert all sourced facts with exact tags (`[F-n]`, `[I-n]`, `[H-n]`, `[U-n]`). Ensure structural integrity and complete information transfer without decorative rhetoric.
 2. **Pass B — Narrative & Cinematic Voice.** Elevate prose into immersive documentary narration. Anchor sensory details (visuals, sounds, tension). Adjust vocal tone to match the Blueprint's emotional arc (contemplative, urgent, revealing). Incorporate character quotes and primary witness statements adhering strictly to `[RED-03]`.
@@ -56,11 +59,14 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG5-CRIT-4]` Zero psychological fabrication `[RED-03]`: no invented inner thoughts or unrecorded dialogues.
 - [ ] `[QG5-CRIT-5]` `05b_VOICE_PRODUCTION.md` provides phonetic respelling for all proper names, places, and terms.
 - [ ] `[QG5-CRIT-6]` At least two genuinely different openings shown with the recommended one marked.
+- [ ] `[QG5-CRIT-7]` For AI-generated narration, verify RULE-05-AI-DELIVERY in both files.
 
 ## DEFAULTS (craft guidance; never an acceptance test)
 - Three passes A, B and C.
 - Sentences up to about 25 words.
 - Reference pace Vietnamese 140 to 155 WPM, English 130 to 145 WPM: a fit check against the target runtime, not an aesthetic rule.
+
+- [ ] `[QG5-CRIT-8]` Where required by the niche, the script marks its key source labels and the Selected Sources card, and the draft Research Notes map the major claims to source passages.
 
 ## SELF-CHECK
 1. Did you read the text out loud to ensure it flows naturally without breath exhaustion?

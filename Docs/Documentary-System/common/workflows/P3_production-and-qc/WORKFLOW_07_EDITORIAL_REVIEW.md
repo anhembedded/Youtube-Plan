@@ -73,6 +73,8 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG7-CRIT-4]` 100% of visual assets verified compliant with T1–T6 classes; rights cleared.
 - [ ] `[QG7-CRIT-5]` Owner formal approval recorded (`PASS 🔴 HG-2`) in the review report.
 
+- [ ] `[QG7-CRIT-6]` Where the niche requires public Research Notes, trace major claims from the narration and on-screen labels to the cited passage. Check source type, attribution, limits and visual provenance against the internal dossier.
+
 ## SELF-CHECK
 1. Was this review truly adversarial and rigorous, or did it passively accept assumptions?
 2. Were all historical claims verified against original archival citations in the dossier?

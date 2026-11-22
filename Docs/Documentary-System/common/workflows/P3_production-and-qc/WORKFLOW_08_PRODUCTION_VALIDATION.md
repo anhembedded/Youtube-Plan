@@ -69,6 +69,8 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG8-CRIT-4]` Publish Pack complete: title, full `SRC-xx` cited description, pinned comment, and thumbnail.
 - [ ] `[QG8-CRIT-5]` Physical mobile audit logged and Owner final acceptance recorded (`PASS 🔴 HG-3`).
 
+- [ ] `[QG8-CRIT-6]` Verify the niche-specific publishing deliverables declared at QG-1. Where required, check the Selected Sources card and End Screen in the final cut, match Research Notes timecodes and credits to the export, and open the public Research Notes, Editorial Standards and Corrections links before approval.
+
 ## SELF-CHECK
 1. Did you inspect the master render on an actual mobile device rather than relying on desktop playback?
 2. Are any critical subtitles or graphic indicators obstructed by platform interface overlays?

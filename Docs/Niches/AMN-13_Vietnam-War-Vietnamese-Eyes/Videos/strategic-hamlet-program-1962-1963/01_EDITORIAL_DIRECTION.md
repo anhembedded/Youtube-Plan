@@ -44,6 +44,28 @@ Ba tập lần lượt giúp khán giả hiểu hệ thống được thiết k�
 
 Các mục từ §1 trở đi là định hướng riêng của **Tập 1 — The Strategic Hamlet Program (1962–1963)**. Tập 1 giải thích cơ chế cốt lõi của chương trình và dùng kết quả ban đầu để kiểm tra kỳ vọng của bên hoạch định. Lao động, sinh kế và quyền kiểm soát tại địa phương xuất hiện ở mức giúp người xem hiểu cơ chế đó. Hai hồ sơ ở §0.2 phát triển các câu hỏi về đời sống cư dân và kết quả chiến lược.
 
+### 0.6. Cách kết và dẫn xem tiếp
+
+Ba tập dùng [màn hình kết chung của AMN-13](../../rules/03_STYLE_GUIDE.md#13-cta-và-màn-hình-kết-cho-phim-dài), với CTA đăng ký bằng chữ sau phần kết. Thời lượng màn hình kết nằm trong mục tiêu 8–10 phút của mỗi tập.
+
+| Tập | Cách nối nội dung | Điểm đến trên màn hình kết |
+| :--- | :--- | :--- |
+| 1 · *The Strategic Hamlet Program* | Khép lại câu hỏi về thiết kế chương trình ở bờ ruộng. Câu chuyển mở ra trải nghiệm của người sống trong ấp. | *The Fence Around the Village* khi Tập 2 đã công khai. |
+| 2 · *The Fence Around the Village* | Khép lại câu chuyện của cư dân trong phạm vi nguồn. Câu chuyển dẫn từ đời sống thường ngày sang câu hỏi ai có thể duy trì quyền kiểm soát nông thôn. | *Who Controlled the Village?* khi Tập 3 đã công khai. |
+| 3 · *Who Controlled the Village?* | Khép lại câu hỏi về kết quả và kết thúc loạt ở mức bằng chứng cho phép. | Playlist *The Strategic Hamlet Program* khi đã công khai. |
+
+Với Tập 1–2, nếu điểm đến kế tiếp chưa công khai, ưu tiên playlist của loạt nếu đã công khai. Nếu chưa có playlist phù hợp, chỉ hiện nút đăng ký bên cạnh phần giới thiệu tập kế tiếp. Với Tập 3, dùng nút đăng ký khi playlist chưa công khai.
+
+### 0.7. Cách khán giả kiểm chứng nguồn
+
+Cả ba tập thực hiện [CH-9](../../rules/02_EVIDENCE_RULES.md#5-công-khai-chứng-cứ-cho-khán-giả-ch-9). Trong phim, hiện nguồn ở điểm chứng cứ quan trọng và đặt Selected Sources trước màn hình kết. Mỗi tập có Research Notes riêng trong mô tả, nối từng nhận định trọng yếu với tài liệu, vị trí tra cứu và giới hạn sử dụng.
+
+| Tập | Điều cần cho người xem tự kiểm tra |
+| :--- | :--- |
+| 1 · Cơ chế | Sắc lệnh giao việc gì, khảo sát thực địa ghi được gì, số liệu Taylor và Long An đo điều gì. [Bản Research Notes](long/en/publish/Episode-Research-Notes.md). |
+| 2 · Cư dân | Ai kể, ở đâu, vào lúc nào và kênh tiếp cận lời kể qua nguồn nào. Ghi rõ phạm vi khi dùng một người hoặc một địa phương để minh họa. |
+| 3 · Kết quả | Ai đánh giá, ở mốc nào, trên địa bàn nào và theo tiêu chí gì. Đặt các đánh giá bên nhau khi chúng thực sự so sánh được. |
+
 ## 1. Bảy câu hỏi sàng lọc
 
 1. **Điểm neo:** Ghi chép của Heavner về việc xây ấp ở Củ Chi mở ra câu hỏi về mục tiêu an ninh và chi phí tại chỗ (SRC-440). Hình ảnh hàng rào của một ấp cụ thể cần được xác minh theo địa điểm, thời điểm và xuất xứ trước khi dùng.

@@ -48,7 +48,7 @@
 ### 1.4. CH-9 — Dấu hiệu Tin cậy (Trust Signals) & Nhãn Lưu trữ
 1. **Dòng trích nguồn lưu trữ góc trên (`source_y = 56`):** Hiển thị rõ mã hồ sơ và cơ quan lưu trữ trực tiếp trên khung hình.
 2. **Hồ sơ đối chiếu song song:** Hiển thị trích đoạn văn bản lưu trữ, hồ sơ nhà tù hoặc lời chứng để người xem tự kiểm chứng.
-3. **C2PA & Minh bạch:** Xuất video với `c2pa = 0`; phần mô tả video và bình luận ghim dẫn danh mục tài liệu nghiên cứu tham khảo.
+3. **C2PA & Minh bạch:** Xuất video với `c2pa = 0`. Thực hiện [quy trình công khai chứng cứ CH-9](../rules/02_EVIDENCE_RULES.md#5-công-khai-chứng-cứ-cho-khán-giả-ch-9). Phần mô tả dẫn Research Notes của từng tập và [Editorial Standards](Editorial-Standards.md).
 
 ### 1.5. CH-10 — Bộ 10 Nguyên tắc Trải nghiệm Khán giả Video dài (`AX-1` đến `AX-10`, D-142)
 Được phân loại thành **Universal Standards**, **Military Storytelling Techniques** và **Human Storytelling Techniques** ([`01_EDITORIAL_RULES.md` §3](../rules/01_EDITORIAL_RULES.md)):

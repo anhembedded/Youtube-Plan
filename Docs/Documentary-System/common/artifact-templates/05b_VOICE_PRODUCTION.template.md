@@ -46,6 +46,8 @@ Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng, địa danh, t�
 
 ---
 
+**Bản chép tạo giọng AI:** [Chép theo từng beat, giữ chỉ dẫn diễn xuất và ngắt nghỉ trong ngoặc vuông theo RULE-05-AI-DELIVERY. Bỏ mã chứng cứ nội bộ và chữ chỉ xuất hiện trên hình.]
+
 ## 4. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
 - [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) để kiểm tra toàn bộ kịch bản.
 - [ ] Không bị nuốt âm hoặc phát âm sai bất kỳ danh từ riêng nào trong từ điển phiên âm.

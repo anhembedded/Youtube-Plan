@@ -25,6 +25,21 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 - **Nhãn trích dẫn nguồn trên hình (`CH-9`):** Hiển thị nhất quán ở góc trên màn hình mỗi khi đưa tư liệu lưu trữ, hồ sơ hoặc ảnh gốc lên khung hình.
 - **Thời lượng đứng hình tối đa:** Không để khung hình tĩnh quá `7.5 giây`; sử dụng chuyển động máy quay chậm, điềm tĩnh (*Slow Scan*, *Ken Burns Push-in*).
 
+### 1.3. CTA và màn hình kết cho phim dài
+
+Mặc định, để phim khép lại câu hỏi chính rồi mới hiện CTA đăng ký bằng chữ. Với phim nhiều tập, có thể dùng một câu chuyển ngắn trong lời dẫn để người xem hiểu vì sao câu chuyện kế tiếp đáng xem. Giữ giọng và nhịp của đoạn kết khi chuyển sang màn hình kết.
+
+- **Chữ trên hình, bản tiếng Anh:** **WHERE THEY STOOD** · The Vietnam War, told from where they stood. · **Subscribe for more stories.** Bản tiếng Việt chuyển ngữ khẩu hiệu và CTA, giữ tên kênh.
+- **Bố cục:** Chữ kênh bên trái, chừa chỗ bên phải cho nút Subscribe và một ô xem tiếp. Dùng hình phù hợp với cảnh kết, giữ nhãn nguồn nếu dùng tư liệu và giữ chuyển động nhẹ theo §1.2. Mẫu tham chiếu là [màn hình kết Vịnh Bắc Bộ](../Videos/gulf-of-tonkin-1964/long/en/publish/Publish-Pack.md#6-cta-và-màn-hình-kết-end-screen--call-to-action).
+- **Điểm đến:** Ưu tiên tập kế tiếp đã công khai. Khi tập kế tiếp chưa công khai hoặc loạt đã kết thúc, dùng playlist công khai phù hợp nếu có. Nếu chưa có điểm đến phù hợp, chỉ đặt nút Subscribe.
+
+| Bước | Việc cần bàn giao |
+| :--- | :--- |
+| Tầng 3 · Thiết kế đạo diễn | Ghi hành động chính sau phim, hình thức thể hiện và điểm đến xem tiếp dự kiến. |
+| Tầng 4–5 · Cấu trúc và lời dẫn | Chừa nhịp kết trong thời lượng tập. Ghi CTA bằng chữ trong kịch bản. Đưa câu chuyển vào kịch bản và bản tạo giọng nếu có lời. |
+| Tầng 6 · Storyboard và âm thanh | Ghi bố cục, thời lượng, vùng đặt nút và cách hạ âm thanh. |
+| Tầng 8 · QC và Publish Pack | Ghi thời điểm và điểm đến của từng nút. Khi chuẩn bị phát hành, kiểm trên điện thoại và xác nhận nút dẫn tới nội dung đã công khai. |
+
 ---
 
 ## 2. Hai Hướng Triển khai Thị giác theo Trục Nội dung (Visual Direction)

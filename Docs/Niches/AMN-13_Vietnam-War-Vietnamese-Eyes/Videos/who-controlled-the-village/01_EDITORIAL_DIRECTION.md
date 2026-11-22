@@ -11,6 +11,14 @@
 
 Kết quả chiến lược qua an ninh, kiểm soát địa bàn, ảnh hưởng chính trị và sự ủng hộ của cư dân. Khi lập định hướng, xác định địa bàn, khoảng thời gian và nguồn dùng để đối chiếu từng kết quả.
 
+## Hướng kết dự kiến
+
+Khép lại câu hỏi về kết quả theo mức chứng cứ của tập. Ở Tầng 3, chọn hình ảnh kết để khép lại series. Màn hình kết có lời mời đăng ký bằng chữ và dẫn về playlist khi công khai, theo [§0.6 của series](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp).
+
+## Minh bạch chứng cứ
+
+Ưu tiên thẻ nguồn ở số liệu và nhận định đối nghịch. Research Notes phải ghi nhóm đánh giá, mốc, địa bàn và tiêu chí để người xem đối chiếu được. Theo [§0.7 của series](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#07-cách-khán-giả-kiểm-chứng-nguồn), đặt Selected Sources trước màn hình kết. Lập Research Notes sau khi đã có nguồn và mốc kịch bản.
+
 ## Truy vết mục tiêu
 
 | Mã | Áp dụng |

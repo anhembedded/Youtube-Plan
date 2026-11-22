@@ -62,6 +62,8 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG1-CRIT-4]` In-Scope and Out-of-Scope boundaries separated decisively using the Editorial Razor.
 - [ ] `[QG1-CRIT-5]` Full compliance with niche rules, red lines `[RED-01]`..`[RED-07]`, and scope boundaries `[SCOPE-MAIN]`, `[SCOPE-PRE]`.
 
+- [ ] `[QG1-CRIT-6]` Niche rules are linked in the video dossier. Identify niche-specific deliverables and the gates that check them before handing off.
+
 ## SELF-CHECK (answer yes or no, fix every "no")
 1. Does the topic escape the dry encyclopedia trap by opening a real paradox?
 2. Can the Central Question hold the viewer from the first second to the last?

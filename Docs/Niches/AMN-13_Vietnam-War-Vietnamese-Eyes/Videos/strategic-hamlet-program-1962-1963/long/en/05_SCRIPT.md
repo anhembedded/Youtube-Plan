@@ -1,70 +1,370 @@
-# 05 — Kịch bản Hoàn chỉnh (Full Script)
+# 05 — Kịch bản bản dài tiếng Anh
 
 <!-- SCHEMA: FULL_SCRIPT_V2 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
-- **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
-- **Vai trò ngôn ngữ:** Chưa chốt (xem TRACKING.md) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
-- **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
+- **Video:** The Strategic Hamlet Program (1962–1963) · Tập 1
+- **Định dạng:** 16:9 · Mục tiêu 8–10 phút · Khung hiện tại là 9:10
+- **Ngôn ngữ:** Tiếng Anh · lựa chọn biên tập cho bản nháp đầu
+- **Ngày:** 2026-11-22
+- **Trạng thái:** 🟡 Đã sửa theo review, chờ Owner đọc to và duyệt lại QG-5
+- **Hồ sơ:** [Cấu trúc](../04_STORY_ARCHITECTURE.md) · [Sổ bằng chứng](../../02_SOURCE_DOSSIER.md) · [Hướng dẫn giọng](05b_VOICE_PRODUCTION.md)
 
----
+## 1. Nhật ký lượt viết
 
-## 1. Nhật ký các Lượt Viết (Pass Log; mặc định ba lượt A, B, C)
+| Lượt | Ngày | Số từ | Kết quả |
+| :--- | :--- | :--- | :--- |
+| A · Cấu trúc | 2026-11-22 | 109 từ dàn ý | Theo thứ tự nhịp và giới hạn của từng nhóm nguồn. |
+| B · Kể chuyện | 2026-11-22 | 1124 từ lời dẫn | Dùng bờ ruộng làm điểm nhìn đầu và cuối. Đưa công lao động lên trước phép đếm. |
+| C · Gọt lời | 2026-11-22 | 1044 từ lời dẫn | Bỏ câu trùng ở B04, B08–B11 và B15, làm rõ hai mốc ở B06. Đổi cụm mở câu ở B04, B08, B15 và B19. Giữ mức chắc chắn. Chờ đọc to. |
+| D · Sửa theo review | 2026-11-22 | 1002 từ lời dẫn | Giữ mở A, làm rõ cách ấp vận hành và phạm vi khảo sát. Bổ sung Long An năm 1963 và câu chuyển Tập 2. |
 
-<!-- REQUIRED: THREE_PASS_LOG_TABLE -->
-<!-- RULES: Pass A (Structure & Evidence) -> Pass B (Cinematic Voice) -> Pass C (Compression & Spoken Rhythm). -->
+Ước tính **7:42 ở 130 từ/phút** và **7:09 ở 140 từ/phút** cho lời kể. Cộng 5,5 giây khoảng lặng đã định lượng và 20 giây cho thẻ nguồn và màn hình kết, tổng nền là **8:08** hoặc **7:35**. Còn khoảng **62 giây** hoặc **95 giây** trong khung 9:10 cho ngắt ngắn, đuôi thẻ và chuyển cảnh.
 
-| Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú & Đánh giá chất lượng |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structural Pass** | Dựng khung sườn lời kể khớp Beat Sheet (`04`) và gán mã bằng chứng | [số từ] | — | 2026-11-22 | [ghi chú] |
-| **Pass B: Narrative Pass** | Thổi hồn điện ảnh, giọng kể theo định hướng kênh | [số từ] | — | 2026-11-22 | [ghi chú] |
-| **Pass C: Compression Pass** | Nén câu chữ, tối ưu tai nghe, kiểm thời lượng | [số từ] | [WPM] | 2026-11-22 | [ghi chú] |
+## 2. Hai cách mở
 
-- **Tổng số từ bản hoàn thiện:** [số từ]
-- **Thời lượng đọc dự kiến:** [phút giây] (so với thời lượng mục tiêu của `04`)
-- **Tốc độ đọc trung bình (WPM):** [WPM] (mặc định tham khảo: Tiếng Việt 140 đến 155, Tiếng Anh 130 đến 145; dùng để kiểm thời lượng, không phải luật văn phong)
+| Phương án | Lời dẫn B01 | Đánh đổi |
+| :--- | :--- | :--- |
+| **A · Mép ruộng (đã chọn)** | Xem B01 trong bản chính. | Vào thẳng một chi tiết nhìn thấy được và trở lại nó ở đoạn kết. |
+| B · Một việc trên giấy | [measured, quietly curious] On February third, a decree gave a committee the job of drawing up a plan for the whole country. [F-01] [F-04] [pause] To see what that job meant, start at the edge of a field in Củ Chi. [F-05] | Cho thấy cấp quyết định trước, nhưng đòi hỏi người nghe giữ một thông tin hành chính ngay đầu. |
 
----
+Owner giữ phương án A. Phương án B được lưu để đối chiếu.
 
-## 2. Kịch bản Chi tiết từng Cảnh (Scene-by-Scene Script)
+## 3. Lời dẫn theo nhịp
 
-<!-- REQUIRED: SCENE_SCRIPT_BLOCKS -->
-<!-- RULE: Mọi câu khẳng định dữ kiện phải ghi kèm mã bằng chứng [F-n], nhận định [I-n], giả thuyết [H-n] hoặc giai thoại [U-n]. -->
-<!-- RULE: CẤM TUYỆT ĐỐI BỊA ĐẶT TÂM LÝ [RED-03] (Không tự suy diễn nội tâm hoặc bịa thoại khi không có nhật ký/hồi ký gốc). -->
+Các cụm tiếng Anh trong ngoặc vuông là chỉ dẫn diễn xuất cho giọng kể. `[pause]` là nhịp ngắt ngắn theo câu. Ba khoảng lặng định lượng ở B02, B12 và B16 có mốc riêng ở bản dựng. Để tạo giọng, dùng [bản chép theo nhịp ở 05b](05b_VOICE_PRODUCTION.md#5-văn-bản-chép-vào-công-cụ-tạo-giọng).
 
-### Phân đoạn 1: Mở đầu — Bối cảnh & Nghịch lý (0:00 - 1:30)
+### B01 · 0:00–0:16
 
-#### Beat `B01` (0:00 - 0:25) — Tiếng động trong lòng chảo
-- **Tín hiệu hình ảnh (Visual Cue):** [Extreme Close-Up lướt chậm trên bề mặt bản đồ tác chiến năm 1965 đã ố vàng, vết gập rách ở thung lũng Ia Drang]
-- **Tín hiệu âm thanh (Audio Cue):** [Tiếng drone điện tử trầm thấp kết hợp tiếng côn trùng rừng nhiệt đới khẽ (-36 dB)]
-- **Lời dẫn (Narration):**
-  > "Tháng 11 năm 1965, giữa lòng thung lũng Ia Drang hoang vu, một thử nghiệm quân sự chưa từng có tiền lệ trong lịch sử chiến tranh hiện đại chính thức bắt đầu. [F-01]
-  > Những chiếc trực thăng vũ trang mang theo học thuyết cơ động đường không tối tân nhất của Lầu Năm Góc, tin rằng hỏa lực áp đảo sẽ nhanh chóng đè bẹp đối phương." [I-01]
+- **Narration:**
+> [quiet, cinematic, observant]
+>
+> At Củ Chi, a bamboo fence runs along the edge of a field. [F-05]
+>
+> [pause]
+>
+> Beside it, the ground drops into a ditch. [F-05]
+>
+> [soft, inviting]
+>
+> Look at the line where the field ends.
 
-#### Beat `B02` (0:25 - 0:55) — Nghịch lý chiến thuật
-- **Tín hiệu hình ảnh (Visual Cue):** [Cắt sang chân dung đen trắng của hai vị chỉ huy đối địch: Trung tá Hal Moore và Thượng tá Nguyễn Hữu An]
-- **Tín hiệu âm thanh (Audio Cue):** [Tiếng gõ kim loại ngắt quãng, âm lượng BGM hạ xuống -24 dB nhường chỗ cho giọng đọc]
-- **Lời dẫn (Narration):**
-  > "Nhưng ở phía bên kia chiến tuyến, những người lính bộ binh đối đầu với họ không rút lui vào rừng sâu. [F-02]
-  > Họ chọn một cách đánh hoàn toàn bất ngờ: chủ động áp sát, bám thắt lưng, vô hiệu hóa toàn bộ ưu thế pháo binh và không quân đối phương." [F-03]
+### B02 · 0:16–0:17,5
 
----
+- **Nhịp không lời.** [pause 1.5s] Ngắt giọng và nhạc. Giữ nền không gian nhẹ.
 
-### Phân đoạn 2: Thâm nhập — Lần theo dấu vết (1:30 - 3:45)
-<!-- Tiếp tục cấu trúc chuẩn cho các beat tiếp theo B03 đến B10... -->
+### B03 · 0:17,5–0:32
 
----
+- **Narration:**
+> [measured, quietly curious]
+>
+> South Vietnam’s Strategic Hamlet Program made each hamlet a building block of rural security. [I-01]
+>
+> [pause]
+>
+> How would reorganizing a hamlet help the government control the countryside? [F-02] [F-03] [I-01]
 
-## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
+### B04 · 0:32–1:00
 
-<!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-- [ ] `[QG5-CRIT-1]` Pass Log records the passes actually run, with timestamps and word counts.
-- [ ] `[QG5-CRIT-2]` Estimated runtime (words ÷ pace) fits the target runtime within the niche's tolerance.
-- [ ] `[QG5-CRIT-3]` 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching the dossier.
-- [ ] `[QG5-CRIT-4]` Zero psychological fabrication `[RED-03]`: no invented inner thoughts or unrecorded dialogues.
-- [ ] `[QG5-CRIT-5]` `05b_VOICE_PRODUCTION.md` provides phonetic respelling for all proper names, places, and terms.
-- [ ] `[QG5-CRIT-6]` At least two genuinely different openings shown with the recommended one marked.
+- **Narration:**
+> [clear, investigative]
+>
+> An archival photograph places that fence at a strategic hamlet in Củ Chi on March third, nineteen sixty-two. [F-05]
+> In a separate field report, John Donnell and Gerald Hickey identify Củ Chi as a pilot district. [I-10]
+>
+> [pause]
+> [thoughtful, restrained]
+>
+> The photograph shows us one site. [F-05]
+> The report gives us a wider view of what the program asked of people. [I-10]
+
+### B05 · 1:00–1:36
+
+- **Narration:**
+> [measured, clear]
+>
+> In his draft plan for the delta, the British adviser Robert Thompson set out to protect rural communities and cut off support for the insurgents. [F-02]
+> His plan treated control and protection as part of the same job. [F-02]
+>
+> [calm, analytical]
+>
+> Roger Hilsman, writing for the United States government, put the next step in political terms. [F-03]
+> He linked security to how people were governed and what help reached them. [F-03]
+> From the planning desk, the hope was that those changes could reinforce each other. [F-02] [F-03]
+
+### B06 · 1:36–2:20
+
+- **Narration:**
+> [precise, grounded]
+>
+> On February third, nineteen sixty-two, the South Vietnamese government issued Decree Eleven T T P. [F-01]
+> It created a committee that brought several ministries together. [F-01]
+> Its job was to draw up a plan for the whole country. [F-04]
+> The decree also called for committees in the provinces, chaired by the province chiefs. [F-04]
+>
+> [pause]
+>
+> In a later memo, General Maxwell Taylor put formal approval of the national plan in early August. [I-09]
+>
+> [measured, deliberate]
+>
+> The February decree had commissioned the plan. [F-04]
+> Taylor was describing the later step of approving it. [I-09]
+
+### B07 · 2:20–3:10
+
+- **Narration:**
+> [steady, explanatory]
+>
+> In the South Vietnamese policy outline, the hamlet was where the government hoped to restore security. [I-01]
+> The idea was that greater security would give the government room to govern and deliver help. [F-03] [I-01]
+> On the ground, Donnell and Hickey describe changes to where some families lived. [I-14]
+> The extent varied from place to place. [I-14]
+>
+> [pause]
+> [measured, grounded]
+>
+> They describe a hamlet chief working with three assistants. [I-14]
+> One assistant dealt with economic and social affairs. [I-14]
+> Another handled administration and politics, and a third looked after youth and security. [I-14]
+> Together they formed a local council with the hamlet chief. [I-14]
+
+### B08 · 3:10–3:42
+
+- **Narration:**
+> [calm, explanatory]
+>
+> The field report describes teams that brought in staff from public health and agricultural credit. [I-14]
+> Those teams also organized work schedules for residents. [I-14]
+>
+> [pause]
+> [measured, grounded]
+>
+> Above the hamlet, the decree gave province chiefs a role in carrying out the program. [F-04]
+> Vietnamese researchers trace that chain through districts and communes. [I-08]
+>
+> [quiet, human]
+>
+> At the end of that chain were people who were asked for labor and materials. [I-10]
+
+### B09 · 3:42–4:05
+
+- **Narration:**
+> [quiet, attentive]
+>
+> Donnell and Hickey’s account of the work draws on several hamlets in the areas they surveyed. [I-10]
+> The farmers they spoke to told them about their time, their crops and their pay. [I-10]
+>
+> [pause]
+> [measured, careful]
+>
+> The record gives us no way to match those farmers to the people in the Củ Chi photographs. [F-05] [U-01]
+
+### B10 · 4:05–4:45
+
+- **Narration:**
+> [quiet, measured]
+>
+> In some hamlets, the researchers recorded forty-five to ninety days of compulsory work between mid-December and mid-March, with a break for Tết. [I-10]
+> They also describe farmers contributing bamboo and other materials. [I-10]
+>
+> [somber, human]
+>
+> Some farmers blamed the work schedule for much of the damage to their tobacco crop, while allowing for other causes. [I-10]
+>
+> [pause]
+>
+> Time spent building the hamlet came out of a season that already had work of its own. [I-10]
+
+### B11 · 4:45–5:15
+
+- **Narration:**
+> [quiet, investigative]
+>
+> The researchers recorded two different accounts of how the workers were compensated when they were sent away from home to work. [I-10]
+>
+> [measured, factual]
+>
+> Local officials said the workers received ten piastres a day and lunch. [I-10]
+>
+> [pause]
+> [quiet, measured]
+>
+> Interviewed separately, the farmers said they had received neither money nor food. [I-10]
+>
+> [low, restrained]
+>
+> The report preserves both accounts. [I-10]
+
+### B12 · 5:15–5:17
+
+- **Nhịp không lời.** [pause 2.0s] Ngắt giọng và nhạc. Giữ nền phòng nhẹ.
+
+### B13 · 5:17–6:00
+
+- **Narration:**
+> [observant, unhurried]
+>
+> At some hamlets in Vĩnh Long, the researchers saw a different layout. [I-04]
+> In Theodore Heavner’s account of their survey, some had a defensive position near the center and no ring of fortifications. [I-04]
+> The fence at Củ Chi shows another way a strategic hamlet could be laid out. [F-05] [I-04]
+>
+> [pause]
+> [reflective, investigative]
+>
+> A count of completed hamlets can tell you the scale of a program. [I-06]
+> It takes other details to tell you what was actually built in any one of them. [F-05] [I-04] [I-06]
+
+### B14 · 6:00–6:30
+
+- **Narration:**
+> [measured, factual]
+>
+> In November nineteen sixty-two, General Maxwell Taylor’s memo put a figure on the program. [I-06]
+> It recorded three thousand three hundred and fifty-three hamlets reported as complete. [I-06]
+>
+> [deliberate, restrained]
+>
+> To someone reading a single line in that memo, the figure gave the scale of the work reported. [I-06]
+>
+> [pause]
+>
+> On the same page, Taylor offered another number. [I-06]
+> He was using a different standard. [I-06]
+
+### B15 · 6:30–7:06
+
+- **Narration:**
+> [measured, precise]
+>
+> Taylor estimated that probably no more than six hundred had the features he was looking for. [I-06]
+>
+> [pause]
+>
+> He looked for equipment, defensive works, security forces, and local government. [I-06]
+>
+> [reflective, quietly emphatic]
+>
+> One number tells us how many were reported complete. [I-06]
+> The other is Taylor’s estimate of how many met his standard. [I-06]
+>
+> [quiet, sober]
+>
+> The gap between the numbers is no measure of how many people lived safely. [I-06]
+
+### B16 · 7:06–7:08
+
+- **Nhịp không lời.** [pause 2.0s] Ngắt giọng và hạ sâu nhạc. Giữ nền nhẹ.
+
+### B17 · 7:08–7:41
+
+- **Narration:**
+> [calm, analytical]
+>
+> Years later, the Defense Department looked back at the program in the study now known as the Pentagon Papers. [I-13]
+> The study treated security, local government and services as separate tests. [I-13]
+>
+> [pause]
+> [quiet, contemplative]
+>
+> At Củ Chi, the photograph shows what was built. [F-05]
+> Across the survey area, the field report shows what that work demanded of some farmers. [I-10]
+> How much safer life became at Củ Chi remains harder to establish. [H-01]
+
+### B18 · 7:41–8:24
+
+- **Narration:**
+> [measured, factual]
+>
+> In Long An in nineteen sixty-three, provincial officials gave their count at the end of September. [I-07]
+> They reported two hundred and nineteen hamlets complete and said those hamlets met six criteria. [I-07]
+> At the end of November, American officials and a new province chief gave an estimate of about forty-five. [I-07]
+>
+> [pause]
+> [quiet, reflective]
+>
+> The American official who relayed both figures described a worsening situation in Long An. [I-07]
+> The two counts came from different people at different times. [I-07]
+> To know how the program held up, we have to look at what those local reports can show. [I-06] [I-07] [I-13]
+
+### B19 · 8:24–8:50
+
+- **Narration:**
+> [quiet, cinematic, contemplative]
+>
+> Back at the field, the fence still shows where someone drew a boundary. [F-05]
+>
+> [pause]
+> [reflective, understated]
+>
+> A boundary can be seen and counted.
+> The security it was built to provide takes other evidence. [I-06] [I-13]
+>
+> [pause]
+> [soft, human]
+>
+> But what did it mean to live inside one of these hamlets?
+> To understand that, we have to turn from the plans to the people who lived there.
+
+### B20 · 8:50–9:10
+
+**8:50–9:00 · Selected Sources · không lời**
+
+> **SELECTED SOURCES**
+>
+> Republic of Vietnam · Decree 11-TTP · 3 Feb 1962
+>
+> Donnell & Hickey · RAND RM-3208-ARPA · 1962
+>
+> Maxwell D. Taylor · Memorandum · 17 Nov 1962
+>
+> U.S. Department of Defense · The Pentagon Papers, Part IV.B.2 (1969)
+>
+> **Full references and research notes in the description.**
+
+Dòng chỉ dẫn lên bản xuất khi đường dẫn tới [Episode Research Notes](publish/Episode-Research-Notes.md) đã được chuẩn bị trong mô tả. Giữ chữ đủ lớn để đọc trên điện thoại. Dùng nền chuyển động nhẹ theo quy chuẩn ngách.
+
+**9:00–9:10 · End Screen · không lời**
+
+- **Nhịp không lời.** Dùng bố cục màn hình kết của [Vịnh Bắc Bộ](../../../gulf-of-tonkin-1964/long/en/publish/Publish-Pack.md#6-cta-và-màn-hình-kết-end-screen--call-to-action). Giữ hình bờ ruộng từ B19 làm nền, nếu tư liệu được duyệt. Giữ credit nguồn trong phần mô tả.
+
+| Vị trí | Chữ trên hình |
+| :--- | :--- |
+| Trái · Kênh | **WHERE THEY STOOD** |
+| Trái · Khẩu hiệu | The Vietnam War, told from where they stood. |
+| Trái · CTA | **Subscribe for more stories.** |
+| Phải · Tập kế tiếp | **Episode 2 · The Fence Around the Village** · Understand the People |
+
+Chừa chỗ bên phải cho nút **Subscribe** và ô **xem Tập 2**. Gắn ô xem Tập 2 khi tập đã công khai. Trước đó, dùng playlist của loạt nếu đã công khai. Nếu chưa có, chỉ gắn nút Subscribe. Giữ nhạc và nền không gian lắng xuống sau câu chuyển B19.
+
+## 4. Ghi chú chuyển cho bản dựng
+
+| Nhịp | Hình hoặc chữ cần giữ | Thời gian giữ đề xuất |
+| :--- | :--- | :--- |
+| B01–B04 | ARCHIVAL PHOTOGRAPH · Arthur Z. Gardiner · Củ Chi · 3 March 1962 · Truman Library / NAID theo ảnh dùng. Ghi chú phạm vi đối chiếu ở B09. | Hiện cùng ảnh nếu quyền sử dụng đã được duyệt. |
+| B05 | POLICY DRAFT · Robert Thompson · FRUS II, doc. 51. POLICY ASSESSMENT · Roger Hilsman · FRUS II, doc. 332. | Hiện thẻ theo từng nguồn khi lời dẫn chuyển người. |
+| B06 | DECREE 11-TTP · Republic of Vietnam · 3 February 1962 · Arts. 1, 2, 6. Dùng thẻ chữ tự dựng với nhãn “Text transcribed in Phạm Đức Thuận’s dissertation, Appendix 12”. | Giữ đến hết khi giải thích thẩm quyền của các ủy ban. |
+| B07–B08 | EDITORIAL ILLUSTRATION · Donnell & Hickey, RAND RM-3208-ARPA, pp. 7–8. Đồ họa minh họa theo từng lớp. Sắp xếp nơi ở → bộ máy tại ấp → y tế và tín dụng nông nghiệp. Ghi “MODEL DESCRIBED IN THE SURVEY”. | 4–6 giây sau khi hiện đủ ba lớp. |
+| B09–B11 | CONTEMPORARY FIELD SURVEY · Donnell & Hickey · RAND, 1962, pp. 10–12. Ghi phạm vi nhiều ấp, chưa nối được lời thuật với người trong ảnh. Dùng thẻ chữ tự dựng, ghi “Local officials’ account” và “Farmers’ account” ở B11. | Giữ nguồn qua đoạn đọc 45–90 ngày và hiện lại khi đối chiếu khoản trả công. |
+| B14–B15 | Thẻ ghi nhớ Taylor · 17 November 1962 · FRUS II, doc. 319, §3. **3,353 reported complete** / **Probably no more than 600 met Taylor’s desired standard**. Hiện bốn tiêu chí khi được đọc. | 5–8 giây giữ đủ hai nhãn và tiêu chí, gồm nhịp B16 đã chừa 2 giây. |
+| B13 | Hai cách bố trí, ghi rõ nhãn EDITORIAL ILLUSTRATION và nguồn của từng hình. Củ Chi theo ảnh lưu trữ. Vĩnh Long theo lời thuật Heavner, FRUS II, doc. 116, pp. 248–249. | 6–8 giây nhìn hai cách bố trí, có thể giữ sang đầu B14. |
+| B17 | U.S. Department of Defense / The Pentagon Papers · Part IV.B.2 / The Strategic Hamlet Program, 1961–1963 / Retrospective study, completed 1969. | 4–6 giây trong lúc đọc tên tài liệu. |
+| B18 | Thẻ TELEGRAM · U.S. Embassy · 7 December 1963 · FRUS IV, doc. 352, §2. Hai mốc theo thứ tự báo cáo. **Late September 1963 · 219 reported complete and meeting criteria** / **November 30, 1963 · About 45 estimated by U.S. officials and new province chief**. | 6–8 giây, để cả hai mốc cùng hiện vào cuối nhịp. |
+
+Đo thử toàn bộ 16 nhịp bằng Microsoft Zira và quy đổi mỗi [pause] thành 0,55 giây. Hai cấu hình đạt tốc độ hiệu dụng khoảng **127 và 141 từ/phút**, tương ứng **7:53 và 7:05** lời dẫn đã gồm các ngắt ngắn. Cộng 25,5 giây cho ba khoảng lặng, thẻ nguồn và màn hình kết, tổng lần lượt khoảng **8:19 và 7:31** trước khi giữ hình. Mốc từng nhịp đã điều chỉnh theo lượt chậm. Đây là phép đo thời lượng bằng giọng thử, còn cảm xúc, phát âm và thời lượng bản thu chờ nghe với giọng được chọn.
+
+Các khoảng giữ hình có thể chồng lên lời. Khi ráp thử, dùng phần đuôi của các thẻ và hình bờ ruộng để cân nhịp thay vì kéo chậm giọng. Đo riêng B03, B18 và B19 ở cả hai tốc độ trước khi khóa mốc dựng. Dùng 130 từ/phút làm lượt thử đầu, ưu tiên khung 8–10 phút. Tinh chỉnh mốc 9:10 sau khi có giọng và tư liệu.
+
+## 5. Rà soát QG-5
+
+Cập nhật 2026-11-22 sau review 7,8/10. Đã sửa lời và chỉ dẫn giọng theo từng nhịp. Trạng thái QG-5 là chờ duyệt lại.
+
+- [x] QG5-CRIT-1. Đã ghi ba lượt viết, tách từ dàn ý khỏi từ lời kể.
+- [x] QG5-CRIT-2. Ước tính theo tốc độ tham chiếu nằm trong mục tiêu tập. Mốc chính xác chờ bản đọc thử.
+- [x] QG5-CRIT-3. Mệnh đề lịch sử có mã bằng chứng. Đối chiếu riêng sắc lệnh ở B06, lời thuật tiền công ở B11 và hai con số ở B14–B15.
+- [x] QG5-CRIT-4. Không gán lời thoại, danh tính hay tâm lý cho người trong ảnh.
+- [x] QG5-CRIT-5. Tên riêng, số dài và mã văn kiện có hướng dẫn đọc ở [05b](05b_VOICE_PRODUCTION.md).
+- [x] QG5-CRIT-6. Owner chọn mở A. Có lưu mở B để đối chiếu.
+- [x] QG5-CRIT-7. Đã đối chiếu 16 nhịp có lời giữa 05 và 05b. Bản tạo giọng giữ chỉ dẫn diễn xuất và nhịp nghỉ, đã bỏ mã bằng chứng.
+- [x] QG5-CRIT-8. Kịch bản đã chỉ vị trí nhãn nguồn và thẻ Selected Sources ở B20 trước End Screen. Bản nháp [Episode Research Notes](publish/Episode-Research-Notes.md) nối các nhận định chính với tài liệu, vị trí và giới hạn.
+- [ ] Owner đọc to và duyệt bản lời dẫn. Đo thời lượng và ghi những chỗ khó đọc.
+
+Lời kể giữ số **45–90 ngày** trong phạm vi nhóm khảo sát đã nêu, có nghỉ Tết. Hai lời thuật về trả công ở B11 không được hòa thành một kết luận. Các mã H-01 và U-01 báo giới hạn về an ninh ở Củ Chi và danh tính nhóm người. Câu hỏi về đời sống cư dân kết thúc phần lời ở B19. B20 có thẻ nguồn chọn lọc rồi mới đến màn hình đăng ký và giới thiệu Tập 2.

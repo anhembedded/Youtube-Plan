@@ -19,6 +19,8 @@
 
 ## 2. Phần Mô tả Video (Video Description)
 
+Nếu quy chuẩn ngách có hồ sơ nguồn công khai, thêm mục **Sources & Research** với nguồn sơ cấp, nghiên cứu thứ cấp, credit hình, link tới Research Notes, chuẩn biên tập và sổ đính chính. Kiểm URL công khai theo yêu cầu của ngách trước khi trình duyệt.
+
 ```text
 [Đoạn văn ngắn 2-3 câu khơi gợi nội dung và đặt câu hỏi mở cho người xem]
 
@@ -70,6 +72,7 @@
 ## 6. CTA và màn hình kết
 
 - **Hành động / lý do:** [Theo blueprint và storyboard; hoặc ghi chủ ý không CTA].
+- **Thẻ nguồn chọn lọc (nếu áp dụng):** [Nguồn, mốc và dòng dẫn sang mô tả].
 - **Trong video:** [Chữ, lời đọc nếu có, vị trí sau câu kết, thời lượng thực và nhạc].
 - **Khi đăng:** [Nền tảng, phần tử tương tác, vị trí và thời gian; ghi không áp dụng nếu không dùng]. Chữ trong video không tự trở thành nút có thể nhấp.
 - **Kiểm tra:** [Không che lời kết, ghi công hay phụ đề; xem màn hình cuối trên thiết bị; sau đăng đọc chỉ số phù hợp nếu có].

@@ -125,6 +125,14 @@ def init_video(
             print(f"[LỖI] Thư mục video đã tồn tại tại {video_dir}. Dùng --force nếu muốn ghi đè.", file=sys.stderr)
             sys.exit(1)
 
+    niche_dir = target_dir.parent
+    rules_dir = niche_dir / "rules"
+    rules_link = ""
+    if rules_dir.is_dir():
+        relative_rules = Path(os.path.relpath(rules_dir, video_dir)).as_posix()
+        rules_link = f"- **Quy chuẩn áp dụng:** [Luật ngách (Tầng 0)]({relative_rules}/)."
+    notes_template = niche_dir / "Channel" / "Episode-Research-Notes.template.md"
+
     today = datetime.date.today().isoformat()
     base_replacements = {
         "VIDEO_SLUG": slug,
@@ -132,6 +140,7 @@ def init_video(
         "NICHE_NAME": niche_name,
         "DATE": today,
         "STATUS": "🟡 Draft",
+        "NICHE_RULES_LINK": rules_link,
     }
 
     artifact_dir = template_dir.parent.parent.parent / "common" / "artifact-templates"
@@ -188,6 +197,9 @@ def init_video(
             # Sao chép các tệp cấp ngôn ngữ (05, 05b, 08, clips/, produce/, publish/)
             copy_tree_with_render(lang_template, lng_dir, lng_replacements)
             overlay_artifacts(artifact_dir, "lang", lng_dir, lng_replacements)
+            if notes_template.is_file():
+                notes_file = lng_dir / "publish" / "Episode-Research-Notes.md"
+                copy_and_render_file(notes_template, notes_file, lng_replacements)
 
     # Kiểm tra placeholder sót lại
     unresolved = check_unresolved_placeholders(video_dir)
