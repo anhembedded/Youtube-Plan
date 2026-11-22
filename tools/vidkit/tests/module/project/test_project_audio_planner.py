@@ -153,3 +153,22 @@ class TestProjectAudioPlanner(unittest.TestCase):
         with self.assertRaises(VidkitError) as ctx:
             self.planner.plan_sounds(spec, project, spans, MockMomentResolver(), "scenes.json")
         self.assertIn("LINT-SFX-SYNC", str(ctx.exception))
+
+    def test_sfx_ceiling_blocks_loud_room_tone(self):
+        """VK-84: ProjectAudioPlanner raises LINT-SFX-CEILING when SFX offset exceeds niche sound_max_offset_db."""
+        import dataclasses, tempfile
+        with tempfile.TemporaryDirectory() as td:
+            tmp_dir = Path(td)
+            (tmp_dir / "SFX-25_room-tone-quiet.mp3").write_bytes(b"")
+            project = dataclasses.replace(self._dummy_project(), sounds=tmp_dir)
+            from vidkit.project.models.niche_pack import LintSettings
+            planner = ProjectAudioPlanner(self.meter, NichePack("AMN-13", lint=LintSettings(sound_max_offset_db={"SFX-25": -32.0})))
+            scene = SceneSpec(name="SC-1", sfx=(SfxSpec("SFX-25", 0.0, 4.0),))
+            spans = {"SC-1": SceneSpan("SC-1", 0.0, 4.0)}
+            bad = SceneFileSpec(sound_levels={"SFX-25": SoundLevelSpec(-17.0, -30.0)}, voice_mean_db=-20.0, scenes=(scene,))
+            with self.assertRaises(VidkitError) as ctx:
+                planner.plan_sounds(bad, project, spans, MockMomentResolver(), "scenes.json")
+            self.assertIn("LINT-SFX-CEILING", str(ctx.exception))
+            good = SceneFileSpec(sound_levels={"SFX-25": SoundLevelSpec(-36.0, -30.0)}, voice_mean_db=-20.0, scenes=(scene,))
+            cues = planner.plan_sounds(good, project, spans, MockMomentResolver(), "scenes.json")
+            self.assertEqual(len(cues), 2)

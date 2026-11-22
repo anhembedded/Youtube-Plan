@@ -24,6 +24,8 @@ class LintSettings:
     text_overlap: bool = False                # texts may not cover each other (VK-08)
     aspect_ratio: bool = False                # pictures must match composition aspect (no pillarbox)
     map_content: bool = True                  # maps must have routes, tracks, zones, or cards
+    footage_fit: str | None = None            # required FX-17 `fit` mode (`'contain'` prevents cropping archival 4:3 clips)
+    sound_max_offset_db: dict[str, float] = field(default_factory=dict)   # per-SFX upper offset cap in dB (e.g. room tone <= -32)
 
 
 @dataclass(frozen=True)

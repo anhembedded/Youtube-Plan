@@ -1,13 +1,18 @@
 {
   "schema": 1,
   "name": "AMN-13",
-  "comment": "Niche pack of AMN-13 (Where They Stood: Vietnam War) for vidkit, 16:9 landscape documentary (D-088, D-096, D-098, D-108, D-110). Identity 'Nơi họ đứng: hồ sơ nhiều nguồn' (PRO-004, D-112): paper and ink cards, colour by source type. Frame stays dark so the white subtitle with a dark outline reads over photographs, maps and the dark backdrop (D-112 §2.4); the paper only appears on the cards, which carry their own ink text. Map rule D-108: land national boundaries drawn dashed, 3-tier zoom-in, island and sea names permitted under D-147. The values are a design for the owner to view (theme-trial), not yet approved.",
+  "comment": "Niche pack of AMN-13 (Where They Stood: Vietnam War) for vidkit, 16:9 landscape documentary (D-088, D-096, D-098, D-108, D-110). Identity 'Nơi họ đứng: hồ sơ nhiều nguồn' (PRO-004, D-112): paper and ink cards, colour by source type. Frame stays dark so the white subtitle with a dark outline reads over photographs, maps and the dark backdrop (D-112 §2.4); the paper only appears on the cards, which carry their own ink text. Map rule D-108: land national boundaries drawn dashed, 3-tier zoom-in, island and sea names permitted under D-147. Lint sound_max_offset_db.SFX-25 is set to -27.0 dB to block loud -17 dB hiss mixes while preserving frozen VP-012/013 builds at -28.0 dB (new mixes target -36.0 dB).",
   "font_family": "BeVietnamPro",
   "lint": {
     "still_seconds": 7.5,
     "luma_floor": 18.0,
     "source_line": true,
-    "text_overlap": false
+    "text_overlap": false,
+    "footage_fit": "contain",
+    "sound_max_offset_db": {
+      "SFX-25": -27.0,
+      "AMB-FIELD": -20.0
+    }
   },
   "subtitles": {
     "size": 34,
@@ -61,20 +66,20 @@
   },
   "join": {
     "fx": "FX-11",
-    "seconds": 0.6
+    "seconds": 0.0
   },
   "assets": {
     "max_image_bytes": 52428800
   },
   "loudness": {
-    "lufs": -14.0,
-    "true_peak_db": -1.5
+    "lufs": -14.2,
+    "true_peak_db": -2.0
   },
   "bed_below_db": [
     -10.0,
     26.0
   ],
-  "bed_default_db": 18.0,
+  "bed_default_db": 6.0,
   "sfx_gain_db": 6.0,
   "focus_height": 0.5,
   "sheet_step": 1.0,

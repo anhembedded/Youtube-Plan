@@ -74,6 +74,12 @@ class ProjectAudioPlanner(AudioPlanner):
             raise VidkitError(f"sound file {sfx.id} not found", scene=scene.name, file=str(project.sounds),
                               fix="point `sounds` at the folder of the SFX files")
         offset, mean = (lvl.offset_db, lvl.file_mean_db or self._mean(files[0], scene.name, file))
+        max_off = self._pack.lint.sound_max_offset_db.get(sfx.id)
+        if max_off is not None and offset > max_off:
+            raise VidkitError(
+                f"sound effect {sfx.id} offset {offset:g} dB exceeds ceiling {max_off:g} dB (LINT-SFX-CEILING)",
+                file=file, scene=scene.name, fix=f"lower {sfx.id} in sound_levels to <= {max_off:g}"
+            )
         target_db = voice_db + offset - mean + self._pack.sfx_gain_db
         if project.music is not None and spec is not None:
             below = spec.music_below_db if spec.music_below_db is not None else self._pack.bed_default_db

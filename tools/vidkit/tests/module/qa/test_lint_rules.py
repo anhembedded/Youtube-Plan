@@ -4,9 +4,9 @@ from PIL import Image
 
 from tests.fakes.doubles import make_ctx, make_picture
 from vidkit.core import Composition, Picture, PillowFrameBlender, Rect, SmoothStep
-from vidkit.fx import ImageLayer, Loupe, MapPlate, MicroPush, SoftOpen, SourceLineLayer, SourceTag, TextLayer
+from vidkit.fx import FootageLayer, ImageLayer, Loupe, MapPlate, MicroPush, SoftOpen, SourceLineLayer, SourceTag, TextLayer
 from vidkit.qa import (
-    AiDisclosureRule, AspectRatioRule, MapContentRule, RuleLinter,
+    AiDisclosureRule, AspectRatioRule, FootageFitRule, MapContentRule, RuleLinter,
     SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 )
 from vidkit.scene import Crossfade, FnLayer, Join, LayeredScene, SequentialScene, Slot
@@ -315,4 +315,15 @@ class TestExtendedOverlapRule(unittest.TestCase):
         s = scene([loupe, CenterText("Center text", (0.0, 4.0))])
         found = TextOverlapRule(ctx).check(s)
         self.assertTrue(any("loupe inset" in f.message for f in found))
+
+
+class TestFootageFitRule(unittest.TestCase):
+    def test_footage_fit_rule_rejects_cover_when_contain_required(self):
+        """VK-84: FootageFitRule flags FX-17 with fit='cover' and passes fit='contain'."""
+        bad = FootageLayer(None, None, "NARA", (0.0, 4.0), fit="cover")
+        good = FootageLayer(None, None, "NARA", (0.0, 4.0), fit="contain")
+        found = FootageFitRule("contain").check(scene([bad], Composition(1920, 1080, 30, 4.0)))
+        self.assertEqual([(f.code, f.severity) for f in found], [("LINT-FOOTAGE-FIT", "warning")])
+        self.assertEqual(FootageFitRule("contain").check(scene([good], Composition(1920, 1080, 30, 4.0))), [])
+
 

@@ -10,7 +10,7 @@ from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSc
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
 from vidkit.qa import (
-    AiDisclosureRule, AspectRatioRule, MapContentRule, ProbeFactsChecker, RuleLinter,
+    AiDisclosureRule, AspectRatioRule, FootageFitRule, MapContentRule, ProbeFactsChecker, RuleLinter,
     SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 )
 from vidkit.render import MonotonicStopwatch
@@ -82,6 +82,8 @@ def lint_rules(pack, ctx) -> tuple:
         rules.append(AspectRatioRule())
     if getattr(lint, "map_content", True):
         rules.append(MapContentRule())
+    if getattr(lint, "footage_fit", None):
+        rules.append(FootageFitRule(lint.footage_fit))
     return tuple(rules) + (UnknownLayerRule(),)
 
 

@@ -162,6 +162,7 @@ class JsonNichePackLoader(NichePackLoader):
         checks = ((pack.sheet_step > 0, "sheet_step", "above 0"), (0 < pack.focus_height <= 1, "focus_height", "between 0 (not included) and 1"),
                   (0 < pack.subtitles.bottom <= 1, "subtitles.bottom", "between 0 (not included) and 1"),
                   (pack.lint.still_seconds is None or pack.lint.still_seconds > 0, "lint.still_seconds", "above 0"),
+                  (pack.lint.footage_fit in (None, "cover", "contain"), "lint.footage_fit", "'cover' or 'contain'"),
                   (pack.lint.luma_floor is None or 0 <= pack.lint.luma_floor <= 255, "lint.luma_floor", "from 0 to 255"),
                   (pack.assets.max_image_bytes is None or pack.assets.max_image_bytes > 0, "assets.max_image_bytes", "above 0"),
                   (pack.join.seconds >= 0, "join.seconds", "0 or more"), (pack.bed_below_db[0] <= pack.bed_below_db[1], "bed_below_db", "two numbers from lowest to highest"),

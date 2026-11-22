@@ -28,10 +28,12 @@ flowchart TD
     Start(["Start: HG-2 signed"]) --> Assets["1. Rights and files ready; voice plan from 05b"]
     Assets --> Voice{"Voice and subtitles exist?"}
     Voice -- No --> Owner(["Stop: the owner chooses, pays or records the voice"])
-    Voice -- Yes --> Build["2. Build with vidkit: video-check, video-build --lint-only, video-make"]
+    Voice -- Yes --> Lint["2a. Run video-check + video-build --lint-only"]
+    Lint --> Demo["2b. Render changed scenes or 60s demo (--quality sample) & owner spot-check"]
+    Demo --> Build["2c. One clean full video-make --quality final"]
     Build --> Rows{"FLAG or REVIEW rows?"}
     Rows -- Yes --> Fix["3. Fix the cause or look at the sheets; layer defect backtracks"]
-    Fix --> Build
+    Fix --> Lint
     Rows -- No --> Review["4. review-video: look at every sheet, second by second"]
     Review --> Pack["5. Publish pack and 08_FINAL_QC.md"]
     Pack --> Phone{"6. Owner phone check, 9 points"}
@@ -41,7 +43,10 @@ flowchart TD
 
 ## 4. Steps
 1. **Ready:** every picture, clip and sound the scenes use has a rights row (`Tier B` only; `Tier C` stops for the owner) and exists in the stock or in `V/images/`. The voice is the owner's decision (providers, spending, recording are Constitution §2, Tier C): without a voice file and subtitles, stop and ask; never start a paid trial.
-2. **Build:** follow `use-vidkit` (it holds the commands, the lint rules and the contact-sheet habit): `video-check`, `video-subtitles` (listen to every NOTE), `video-build --lint-only`, then `video-make`. A stale manifest means an input changed: build again, never edit the manifest. The kit serves the approved vision (`RULE-08-ENGINEERING-FIDELITY`): when a shot cannot be built, propose a kit change or an equivalent solution; never thin the shot silently.
+2. **Build (Demo/Scene-First Gate):** follow `use-vidkit` (it holds the commands, the lint rules and the contact-sheet habit):
+   - Always run `video-check` and `video-build --lint-only` first (require 0 errors and 0 `LINT-FOOTAGE-FIT` warnings; checks `LINT-FOOTAGE-FIT`, `LINT-SFX-CEILING`, `LINT-MAP-EMPTY`, `LINT-SOURCE-LINE`, `LINT-STILL`). Any script patching `scenes.json` must audit **100% of scenes** (never leave legacy scenes like `SC-7`/`SC-8` unpatched).
+   - Never run a full-length 1080p `video-make --quality final` for incremental visual/audio tweaks: first render **only changed scenes (`video-scene ... --quality sample`) or a 60s demo** and inspect extracted frames + listen check before launching the full final build.
+   - A stale manifest means an input changed: build again, never edit the manifest. When burning subtitles into the cut, rename the sidecar `.srt` in `build/` (e.g. `*_CC_youtube.srt`) so local players do not render two stacked caption layers. The kit serves the approved vision (`RULE-08-ENGINEERING-FIDELITY`): when a shot cannot be built, propose a kit change or an equivalent solution; never thin the shot silently.
 2a. **Text hierarchy:** implement the approved treatment for each role against the actual image, retaining source and asset-type labels. Check bright and dark scenes, documents and maps for contrast and overlap with faces, subtitles and sources; record phone readability as pending until the owner checks it.
 3. **Rows:** `FLAG` is outside a threshold and gets fixed at its cause; `REVIEW` needs a person. A defect of pacing or structure seen on screen backtracks to the storyboard or script (reset rule of `V/TRACKING.md` §3, log in §4); a sync or setting defect is fixed in `scenes.json`.
 4. **Review the cut:** run `review-video` on the built file: open every contact sheet and frame it asks for, second by second, and answer every `FLAG`, `REVIEW` and `INFO` row with a measured value or a cited frame. Then check zero `c2pa` metadata in the file.

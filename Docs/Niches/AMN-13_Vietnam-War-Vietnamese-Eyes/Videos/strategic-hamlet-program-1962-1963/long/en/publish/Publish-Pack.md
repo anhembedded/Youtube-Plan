@@ -1,20 +1,44 @@
 # Gói Xuất bản Video (Publishing Package)
 
 - **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
-- **Định dạng:** Bản dài tài liệu (16:9) (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
+- **Định dạng:** Bản dài tài liệu (16:9)
+- **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-22
 - **Cổng chất lượng:** `QG-8` — 🟢 **HUMAN GATE 3 (Đã nghiệm thu — Sẵn sàng đăng tải)**
 - **Tệp video khóa phiên bản:** `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` (`506.73 s` / `8:26.73`, `203,354,599` bytes, `sha256_12: 7d72e0c72aa2`) · Phụ đề rời: `build/strategic-hamlet-program-1962-1963_CC_youtube.srt`.
 
+| Thuộc tính | Giá trị | Ghi chú kiểm soát |
+| :--- | :--- | :--- |
+| Trạng thái đăng | 🟢 Đã duyệt HG-3 (2026-11-22) · Đã gửi gói hoàn chỉnh cho Owner tải Private | Chỉ Owner đăng tải & bật Public (`PM-7`, `PM-13`) |
+
+---
+
+## 0. Bảng đối chiếu nội bộ cho bình luận nguồn (`D-053`, `AX-8`, `CH-9` — KHÔNG copy mã `F-n` / `SRC-n` để đăng)
+
+| Dòng trong bình luận / mô tả nguồn | Mã dữ kiện | Nguồn lưu trữ đầy đủ |
+| :--- | :--- | :--- |
+| Decree 11-TTP (3 Feb 1962) commissioned a national committee & provincial committees | F-01, F-04 | FRUS II doc. 46; Phạm Đức Thuận (2017) App. 12 (`SRC-439`, `SRC-441`) |
+| Robert Thompson draft plan focused on delta security and separating insurgents | F-02 | Thompson Draft Plan, FRUS II doc. 51 (`SRC-442`) |
+| Roger Hilsman policy assessment linked security with local governance and economic aid | F-03 | Hilsman Memo (19 Dec 1962), FRUS II doc. 332 (`SRC-443`) |
+| Củ Chi photographs (3 March 1962) show a bamboo fence, ditch, bunker & ceremony; survey pay/labor accounts remain unlinked to named people | F-05 | Truman Library / NARA 348663361–381 (`SRC-453`); RAND RM-3208 (`SRC-448`) |
+
 ---
 
 ## 1. Tiêu đề Video (Title Candidates — ≤ 60 ký tự, `AX-1`, `AX-7`)
 
-- **Lựa chọn 1 (Ưu tiên — Story Gap, 51 ký tự):** `3,353 Hamlets Reported. Only 600 Passed Inspection.`
-- **Lựa chọn 2 (Nghịch lý chứng cứ, 54 ký tự):** `Why Building a Strategic Hamlet Didn't Make It Secure`
-- **Lựa chọn 3 (Chuẩn tìm kiếm, 40 ký tự):** `The Strategic Hamlet Program (1962–1963)`
+- **Lựa chọn 1 (Ưu tiên — Story Gap, 51 ký tự):**
+```text
+3,353 Hamlets Reported. Only 600 Passed Inspection.
+```
+- **Lựa chọn 2 (Nghịch lý chứng cứ, 53 ký tự):**
+```text
+Why Building a Strategic Hamlet Didn't Make It Secure
+```
+- **Lựa chọn 3 (Chuẩn tìm kiếm, 40 ký tự):**
+```text
+The Strategic Hamlet Program (1962–1963)
+```
 
 ---
 
@@ -58,9 +82,11 @@ Secondary Research
 • Nguyễn Hoàng Nhựt and Lê Đình Trọng, “Phong trào đấu tranh chống phá ấp chiến lược trên địa bàn huyện Bình Minh, tỉnh Vĩnh Long (1962–1963)” (2024), pp. 173–174: https://dthujs.vn/index.php/dthujs/article/view/1913
 • U.S. Department of Defense, The Pentagon Papers, Part IV.B.2, “The Strategic Hamlet Program, 1961–1963,” Summary and Analysis, pp. i–ii: https://www.archives.gov/research/pentagon-papers
 
-VISUAL SOURCES
+VISUAL & TRANSPARENCY DISCLOSURES
 
-Archival photographs, maps and film footage (NARA NAIDs 28773, 28774, 5890494; Truman Library / Gardiner Papers) are credited on screen and documented in the Episode Research Notes.
+Image: Archival photographs (Truman Library / Gardiner Papers, Củ Chi 3 Mar 1962), uncropped 16mm NARA film footage (NAID 28773 & 28774), Pentagon Papers scan (NAID 5890494), and Natural Earth editorial cartography.
+Script: Researched and written independently by Where They Stood: Vietnam War; full evidence mapping in the Episode Research Notes.
+Narration: Recorded with an AI historical voice.
 
 EDITORIAL STANDARDS
 
@@ -77,16 +103,32 @@ ABOUT THIS CHANNEL
 Where They Stood: Vietnam War explores the Vietnam War through Vietnamese people, historical decisions and the realities of the conflict.
 
 An independent historical documentary project. Any institutional affiliation will be disclosed where relevant.
-Narration recorded with an AI voice.
 ```
 
 ---
 
-## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment theo D-053)
+## 3. Bình luận Ghim Nguồn Tư liệu (`D-053`, `AX-8`, `AX-9` — Pinned Comment)
 
 ```text
-The Episode Research Notes in the description link each major claim to the records behind it, including page references and the limits of each source. If you spot a factual error, please share the timecode and a reference.
+What does this record show that you didn't expect—or where do the archival reports leave out the villagers' own account?
+
+Key archival sources behind this episode: Decree 11-TTP (3 Feb 1962) creating the Interministerial Committee on Strategic Hamlets (FRUS II doc. 46); Robert Thompson's delta security draft plan (FRUS II doc. 51); Roger Hilsman's Dec 1962 memo linking security to governance and aid (FRUS II doc. 332); U.S. Signal Corps/USIS photographs of Củ Chi on 3 Mar 1962 (Truman Library / NARA 348663361–381); and RAND RM-3208's survey accounts of unpaid corvée labor (what remains unlinked to any named person in the photographs).
+
+Full citations, page references, and source limits are in the Episode Research Notes in the description. If you spot a factual error, please share the timecode and a reference.
 ```
+
+---
+
+### Cài đặt YouTube Studio (Owner kiểm trước khi bật Public — `PM-6`, `CH-5`)
+
+| Thiết lập | Giá trị khuyến nghị | Ghi chú |
+| :--- | :--- | :--- |
+| **Audience / Made for kids** | No, it's not made for kids | Nội dung lịch sử cho khán giả phổ thông |
+| **Paid promotion** | Unticked | Không tài trợ |
+| **Altered or synthetic content** | Owner quyết định theo chính sách YouTube hiện hành | Nhắc trung thực có giọng AI & tranh tái hiện ngữ cảnh (không phải tư liệu thật) ở Mô tả |
+| **Video language** | English | Khớp bản dài tiếng Anh |
+| **Captions (.srt)** | Tải tệp `produce/VP-014_en/build/strategic-hamlet-program-1962-1963_CC_youtube.srt` | Tắt tự động chồng hai lớp chữ nếu YouTube đã có CC chuẩn |
+| **Visibility & Test & Compare** | Tải **Private** kiểm tra bản quyền Studio & nghe trên điện thoại ➔ chuyển **Public** kèm **Test & Compare** 3 cặp Slot 1–3 | Giữ nguyên ngày giờ đăng & URL để điền `Results.md` |
 
 ---
 

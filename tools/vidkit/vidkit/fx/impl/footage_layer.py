@@ -70,6 +70,11 @@ class FootageLayer(Overlay):
         return self._source
 
     @property
+    def fit(self) -> str:
+        """How the clip fits the frame: `'cover'` or `'contain'`."""
+        return self._fit
+
+    @property
     def seconds_needed(self) -> float:
         """Seconds of the clip the span plays."""
         return (self._span[1] - self._span[0]) * self._speed

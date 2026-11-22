@@ -6,7 +6,7 @@
 - **Việc của mô-đun:** kiểm chất lượng: lint tĩnh trên đồ thị lớp của một cảnh, không cần dựng (chống đứng yên, dòng nguồn, chữ chồng nhau và chồng dải phụ đề, sàn độ sáng của chuyển cảnh, lớp "mờ"), và kiểm tệp đã dựng (`ProbeFactsChecker`).
 - **Không làm:** quyết định quy tắc nào bật cho kênh nào (`project` ghép theo gói ngách, D-076, D-077); dựng khung; chạy ffmpeg (cổng `MediaMeter`, `FrameGrabber` do `qa` khai báo, `media` cài).
 - **Phụ thuộc:** `core` và `scene` qua gói gốc, thư viện chuẩn. `media` nhập `qa` để cài `MediaProbe`.
-- **Yêu cầu phục vụ:** VK-08, VK-15, VK-16, VK-26, VK-27, VK-28, VK-42; D-076.
+- **Yêu cầu phục vụ:** VK-08, VK-15, VK-16, VK-26, VK-27, VK-28, VK-42, VK-84; D-076.
 - **Giới hạn:** mỗi quy tắc dùng siêu dữ liệu mà lớp tự khai (`moving`, `known`, `bounds`, `min_luma`), nên lớp khai sai thì quy tắc sai; chữ trong thẻ (`InfoCard`...) chưa khai `bounds` nên chưa vào kiểm chồng chữ; ngưỡng là tham số, chưa đo.
 - **Xong khi:** mỗi lỗi của video 07 trong VK-28 có một dòng thời gian mẫu bị bắt (đã có bốn: đứng yên, thiếu nguồn, chồng chữ, sàn sáng) và lint chạy trong vài giây.
 - **Chờ:** rà soát độc lập của nhóm Q; owner xem ở EPIC-009L.
@@ -28,6 +28,7 @@ classDiagram
   LintRule <|-- StillnessRule
   LintRule <|-- TextOverlapRule
   LintRule <|-- TransitionFloorRule
+  LintRule <|-- FootageFitRule
   LintRule <|-- UnknownLayerRule
   Linter <|-- RuleLinter
   RuleLinter o-- LintRule
@@ -42,6 +43,7 @@ flowchart LR
   T --> C["TextOverlapRule: bounds của chữ giao nhau hay chạm dải phụ đề"]
   S --> D["TransitionFloorRule: min_luma của chuyển cảnh"]
   T --> E["UnknownLayerRule: lớp known = False"]
+  T --> F["FootageFitRule: FX-17 đúng fit của gói"]
   A --> F["Finding: mã, thông điệp, cảnh, giây"]
   B --> F
   C --> F
@@ -60,6 +62,7 @@ flowchart LR
 | `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây **và tại lúc mỗi chữ xuất hiện** (nên chữ ngắn không bị sót), `bounds` của các lớp chữ và dòng nguồn đang hiện không được giao nhau, không giao `band` (dải phụ đề, điểm ảnh khung; hai cạnh chỉ chạm nhau không tính); mỗi cặp báo một lần ở **giây lấy mẫu đầu tiên thấy chồng** (không phải giây chồng bắt đầu chính xác) | `ValueError` khi `step <= 0` |
 | `TransitionFloorRule(floor)` | `check` | mỗi `Join` **có chồng khung (`frames` ≥ 1)** mà chuyển cảnh khai `min_luma` dưới `floor` là một phát hiện (kênh giữ trên 26 của 255; độ sáng tính theo trọng số 0,299/0,587/0,114; cắt cứng thì không có chuyển cảnh để kiểm; **chuỗi lồng trong chuỗi chưa được duyệt**, chỉ các `Join` của cảnh ngoài; khung tối nhất thực tế của một chuyển cảnh N khung sáng hơn sàn vì không có khung nào đúng `u = 0,5`, nên quy tắc thận trọng) | — |
 | `UnknownLayerRule` | `check` | mỗi lớp `known = False` là một cảnh báo | — |
+| `FootageFitRule(required_fit='contain')` | `check` | kiểm từng lớp `FX-17` dùng đúng chế độ `fit` của gói ngách; lệch chế độ trả `Finding` mức `warning` để tương thích gói cũ | — |
 | `FactsChecker`, `ProbeFactsChecker` | `check(path, composition)` | khổ, fps, thời lượng sai quá một khung, số luồng | lỗi của `MediaProbe` |
 
 ## 4. Phụ thuộc
@@ -81,6 +84,7 @@ Quy tắc không ném lỗi nghiệp vụ: chúng trả `Finding`. `LintFailed` 
 | Module | `test_an_image_without_a_source_line_is_reported_in_a_sequence_too`, `test_a_source_line_of_the_next_scene_does_not_cover_the_picture` (đã có) | VK-16 |
 | Module | `test_two_texts_on_top_of_each_other_are_reported_once_with_the_second`, `test_a_text_over_the_subtitle_band_is_reported` (đã có) | VK-08, VK-28 |
 | Module | `test_a_soft_open_floor_below_the_limit_is_reported`, `test_a_legacy_layer_is_a_warning_not_an_error`, `test_the_linter_joins_the_findings_of_all_rules` (đã có) | VK-28 |
+| Module | `TestFootageFitRule` (`test_lint_rules.py`), nối dây `lint_rules` (`test_niche_pack.py`) | VK-84 |
 | Module | các ca kiểm tệp của skeleton (`test_qa.py`) (đã có) | VK-42 |
 
 Kiểm đột biến: sau rà soát độc lập, 38 đột biến được thử; những cái sống sót ban đầu (làm tròn thời gian của cảnh, điều kiện `<` ở cuối khoảng hiện, dải phụ đề, trọng số độ sáng, biên của sàn, hàng ngắn trong sổ, ranh giới của mã) đều đã có test riêng và bị bắt. Chỉ còn một đột biến tương đương: bỏ vế "cùng cảnh" của quy tắc nguồn (hai cảnh không chồng nhau về thời gian; vế đó bảo vệ phần chồng của `Join`).
@@ -92,6 +96,7 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 | VK-15 | `StillnessRule`, siêu dữ liệu `moving` | bốn ca đứng yên |
 | VK-16 | `SourceLineRule` | hai ca nguồn |
 | VK-28 | cả bộ quy tắc, `RuleLinter` | `test_the_linter_joins_the_findings_of_all_rules` và các ca trên |
+| VK-84 | `FootageFitRule` | `TestFootageFitRule` (`test_lint_rules.py`), `lint_rules` (`test_niche_pack.py`) |
 
 ## 9. Chuyển từ mã hiện nay
 | Mã hiện nay | Đích trong `qa` | Giữ, tránh |

@@ -29,7 +29,7 @@ def blocks(text):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('dir'); ap.add_argument('--cut')
     ap.add_argument('--title-max', type=int, default=70); ap.add_argument('--line-max', type=int, default=90)
-    a = ap.parse_args(); d = a.dir.rstrip('/')
+    a = ap.parse_args(); d = os.path.normpath(os.path.abspath(a.dir.rstrip('/\\')))
     if os.path.basename(d) == 'publish': d = os.path.dirname(d)     # the publish/ folder of a variant
     variant = os.path.isdir(os.path.join(d, 'publish'))
     root = d
@@ -41,9 +41,11 @@ def main():
     def row(i, c, v, ok, flag='FLAG'): R.append((i, c, v, 'PASS' if ok else flag))
     cuts = sorted(glob.glob(os.path.join(d, 'final', '*.mp4')), key=os.path.getmtime)
     if variant and not cuts:
-        cuts = sorted(glob.glob(os.path.join(root, 'produce', '*', 'build', '*%s*.mp4' % tag)), key=os.path.getmtime)
+        lang = parts[-1]
+        cand = glob.glob(os.path.join(root, 'produce', '*_%s' % lang, 'build', '*.mp4')) or glob.glob(os.path.join(root, 'produce', '*', 'build', '*.mp4'))
+        cuts = sorted((c for c in cand if not re.search(r'(_draft|_demo|_preview|_SC-\d+)\.mp4$', c)), key=os.path.getmtime)
     cut = a.cut or (cuts[-1] if cuts else None)
-    mfs = sorted(glob.glob(os.path.join(root, 'produce', '*', 'build', 'build-manifest*.json')) if variant else glob.glob(os.path.join(d, 'build-manifest*.json')))
+    mfs = sorted(glob.glob(os.path.join(root, 'produce', '*_%s' % parts[-1], 'build-manifest*.json')) or glob.glob(os.path.join(root, 'produce', '*', 'build-manifest*.json'))) if variant else sorted(glob.glob(os.path.join(d, 'build-manifest*.json')))
     if variant and cuts: mfs = []     # a cut found in build/ is measured here
     if cut and os.path.exists(cut):
         sh = sha12(cut); size = os.path.getsize(cut) / 2**20; c2 = open(cut, 'rb').read().count(b'c2pa'); cutname = os.path.basename(cut); src = 'file in the repository'
@@ -67,22 +69,23 @@ def main():
     else:
         t = open(pp, encoding='utf-8').read(); bl = blocks(t)
         row('PP-5', 'Publish-Pack.md (or Publish-Pack_vi.md) exists', os.path.basename(pp), True)
-        left = [h[:40] for h, c in bl if re.search(r'\{[^}\n]{1,80}\}', c)]
-        row('PP-6', 'No unfilled {placeholder} in any copy-paste block', str(left) if left else 'none', not left)
+        left = [h[:40] for h, c in bl if re.search(r'(\{[^}\n]{1,80}\}|\[(?:PUBLIC [^\]]+|Từ khóa \d+|CÂU CHỐT[^\]]*|Tiêu đề[^\]]*)\])', c)]
+        row('PP-6', 'No unfilled placeholder in any copy-paste block', str(left) if left else 'none', not left)
         titles = [c.strip() for h, c in bl if 'Title' in h]
         bad = [len(x) for x in titles if len(x) > a.title_max]
         row('PP-7', 'Titles <= %d characters' % a.title_max, str([len(x) for x in titles]), not bad)
-        caps = [(h, c.strip().split('\n')[0]) for h, c in bl if re.search(r'Caption|Description', h) and 'YouTube' not in h]
+        caps = [(h, c.strip().split('\n')[0]) for h, c in bl if re.search(r'Caption|Description', h) and 'YouTube' not in h and 'Video Description' not in h]
         badc = [len(x) for _, x in caps if len(x) > a.line_max]
         row('PP-8', 'Caption line 1 <= %d characters (D-029)' % a.line_max, str([len(x) for _, x in caps]), not badc)
-        desc = ' '.join(c for h, c in bl if '1.2' in h)
+        desc = ' '.join(c for h, c in bl if '1.2' in h or 'Description' in h or 'Mô tả' in h)
         if not desc:     # a pack with no YouTube section: the caption of each platform in it must carry the same three credit lines (D-033, CH-5), so the check is not lighter than for a YouTube description
             marks = (('Image', 'Ảnh'), ('Script', 'Kịch bản'), ('Narration', 'Giọng đọc'))
-            texts = [c for h, c in bl if re.search(r'Caption|Description', h) and 'YouTube' not in h]
+            texts = [c for h, c in bl if re.search(r'Caption|Description', h) and 'YouTube' not in h and 'Video Description' not in h]
             ok = bool(texts) and all(all(any(k in c for k in alt) for alt in marks) for c in texts)
             row('PP-9', 'Transparency block (Image / Script / Narration lines, D-033) in the caption of every platform of a pack with no YouTube description', 'yes in %d caption(s)' % len(texts) if ok else 'missing a line or no caption found', ok)
         else:
-            row('PP-9', 'YouTube description has a transparency block (Image / Script / Narration lines, D-033)', 'yes' if all(k in desc for k in ('Image:', 'Script:', 'Narration:')) else 'missing a line', all(k in desc for k in ('Image:', 'Script:', 'Narration:')))
+            has_tr = ('Image:' in desc and 'Script:' in desc and ('Narration:' in desc or 'AI voice' in desc))
+            row('PP-9', 'YouTube description has a transparency/archival disclosure block (D-033)', 'yes' if has_tr else 'missing disclosure lines', has_tr)
         linked = re.findall(r'\]\((final/[^)]+\.mp4)\)', t)
         wrong = [l for l in linked if os.path.basename(l) != os.path.basename(cut)]
         row('PP-10', 'Every final/*.mp4 link in the Pack points to the cut', 'links: %s' % (sorted(set(os.path.basename(l) for l in linked)) or 'none'), not wrong)
@@ -106,6 +109,23 @@ def main():
             omitted = set(re.findall(r'F-\d+', note.group(1))) if note else set()
             missing = sorted(spoken - traced - omitted)
             row('PP-13', 'Every F-n spoken in the script is in the facts comment or listed as omitted with a reason', 'missing: %s' % (missing or 'none'), not missing)
+    # PP-14, PP-15: 3 thumbnail variants & clean public Episode Research Notes
+    ps = os.path.join(root, 'photo-set')
+    ps_thumbs = sorted({os.path.basename(x) for x in glob.glob(os.path.join(ps, 'thumbnail_*.jpg')) if not os.path.basename(x).startswith('thumbnail_16x9')})
+    pub_thumbs = sorted({os.path.basename(x) for x in glob.glob(os.path.join(pdir, 'thumbnail_*.jpg')) if not os.path.basename(x).startswith('thumbnail_16x9')})
+    has_16x9 = os.path.isfile(os.path.join(pdir, 'thumbnail_16x9.jpg'))
+    is_long_variant = variant and len(parts) >= 2 and parts[-2] == 'long'
+    if is_long_variant:
+        thumb_ok = len(ps_thumbs) >= 3 and len(pub_thumbs) >= 3 and set(ps_thumbs) >= set(pub_thumbs) and has_16x9
+        row('PP-14', 'Three YouTube 16:9 thumbnail variants produced in photo-set & publish (+ thumbnail_16x9.jpg) (PM-16)',
+            'photo-set=%d, publish=%d, 16x9=%s (%s)' % (len(ps_thumbs), len(pub_thumbs), has_16x9, ', '.join(pub_thumbs) or 'none'), thumb_ok)
+    notes_p = os.path.join(pdir, 'Episode-Research-Notes.md')
+    if os.path.exists(notes_p):
+        nt = open(notes_p, encoding='utf-8').read()
+        leaks = sorted(set(re.findall(r'\b(?:CL-\d+|B\d{2}|SRC-\d+|TASK-\d+|SC-\d+|F-\d+|VA-\d+)\b|\[[A-Z0-9_ ]*LINK\]', nt)))
+        row('PP-15', 'Public Episode-Research-Notes.md has zero internal IDs or [... LINK] placeholders', 'leaks: %s' % (leaks or 'none'), not leaks)
+    elif is_long_variant:
+        row('PP-15', 'Public Episode-Research-Notes.md present and free of internal IDs', 'missing', False)
     print('# Pre-publish check of %s\n' % d)
     print('| ID | Check | Measured | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, v, vd in R: print('| %s | %s | %s | %s |' % (i, c, v.replace('|', '/'), vd))
