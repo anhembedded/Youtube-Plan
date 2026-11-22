@@ -24,8 +24,8 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 | **S03** | B01 | 0:11 - 0:16 | CU | Ditch beside the field. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Đường bờ ruộng | Push chậm vào mép; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S04** | B02 | 0:16 - 0:17.5 | ECU | Hình bờ ruộng dịu xuống. Nhãn: FENCE AND DITCH · EDITORIAL ILLUSTRATION. | Giữ đường ranh | Pan nhẹ dọc ranh. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05] [T4-EXPLANATORY] | Than rêu, ranh màu đồng | Khoảng lặng; chữ giữ ổn định trong x150–1770 |
 | **S05** | B03 | 0:17.5 - 0:22.5 | MS | Strategic Hamlet Program. Nhãn: POLICY OUTLINE · NGUYỄN & LÊ 2024, P. 173. | Từ thửa ruộng đến chính sách | Mở lớp theo từng cấp; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/F-02/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S06** | B03 | 0:22.5 - 0:27.5 | WS | The hamlet as a unit. Nhãn: POLICY OUTLINE · NGUYỄN & LÊ 2024, P. 173. | Từ thửa ruộng đến chính sách | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/F-02/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S07** | B03 | 0:27.5 - 0:32 | CU | From the hamlet to the countryside. Nhãn: POLICY OUTLINE · NGUYỄN & LÊ 2024, P. 173. | Từ thửa ruộng đến chính sách | Làm sáng nút đang đọc; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/F-02/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S06** | B03 | 0:22.5 - 0:27.5 | WS | Organized units: defense, government, services. Nhãn: POLICY OUTLINE · NGUYỄN & LÊ 2024, P. 173. | Từ thửa ruộng đến mô hình 3 phần | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/F-02/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S07** | B03 | 0:27.5 - 0:32 | CU | How would reorganizing a hamlet control the countryside? Nhãn: POLICY OUTLINE · NGUYỄN & LÊ 2024, P. 173. | Từ thửa ruộng đến chính sách | Làm sáng nút đang đọc; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/F-02/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S08** | B04 | 0:32 - 0:38 | CU | Củ Chi · 3 March 1962. Nhãn: TRUMAN LIBRARY 2014-1951 / RAND RM-3208-ARPA. | Phạm vi ảnh và khảo sát | Push vào nhãn nguồn; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-10/U-01] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Giấy ngà trên nền than | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S09** | B04 | 0:38 - 0:43 | MS | Archive record · 2014-1951. Nhãn: TRUMAN LIBRARY 2014-1951 / RAND RM-3208-ARPA. | Phạm vi ảnh và khảo sát | Trượt ngang để đọc dòng sau; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-10/U-01] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Giấy ngà trên nền than | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S10** | B04 | 0:43 - 0:49 | ECU | Pilot district. Nhãn: TRUMAN LIBRARY 2014-1951 / RAND RM-3208-ARPA. | Phạm vi ảnh và khảo sát | Pull out trả toàn trang; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-10/U-01] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Giấy ngà trên nền than | Cắt mềm; chữ trong x150–1770 (1080p) |
@@ -48,12 +48,12 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 | **S27** | B07 | 2:26 - 2:32 | WS | Local government and services. Nhãn: RAND RM-3208-ARPA · PP. 7–8. | Từ ý đồ chính sách đến tổ chức tại ấp | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S28** | B07 | 2:32 - 2:39 | CU | Isolated families regrouped inside perimeter. Nhãn: RAND RM-3208-ARPA · PP. 6–8. | Từ ý đồ chính sách đến tổ chức tại ấp | Làm sáng nút đang đọc; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S29** | B07 | 2:39 - 2:45 | MS | Arrangements varied by place. Nhãn: RAND RM-3208-ARPA · PP. 7–8. | Từ ý đồ chính sách đến tổ chức tại ấp | Mở lớp theo từng cấp; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S30** | B07 | 2:45 - 2:51 | WS | Local Administration: Hamlet chief + 3 assistants. Nhãn: RAND RM-3208-ARPA · PP. 7–8. | Từ ý đồ chính sách đến mô hình 3 lớp | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S31** | B07 | 2:51 - 2:58 | CU | Assistants: Economic/Social · Admin/Politics · Youth/Security. Nhãn: RAND RM-3208-ARPA · PP. 7–8. | Từ ý đồ chính sách đến mô hình 3 lớp | Làm sáng nút đang đọc; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S32** | B07 | 2:58 - 3:04 | MS | Administration, politics, youth and security. Nhãn: RAND RM-3208-ARPA · PP. 7–8. | Từ ý đồ chính sách đến tổ chức tại ấp | Mở lớp theo từng cấp; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S33** | B07 | 3:04 - 3:10 | WS | Local council. Nhãn: RAND RM-3208-ARPA · PP. 7–8. | Từ ý đồ chính sách đến tổ chức tại ấp | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S34** | B08 | 3:10 - 3:16 | MS | Local Administration → Local Security → Rural Services (public health & credit). Nhãn: MODEL DESCRIBED IN THE SURVEY · RAND RM-3208-ARPA, PP. 4–9. | Trách nhiệm an ninh và hành chính xuống từng cấp | Mở lớp theo từng cấp; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-14/F-04/I-08/I-10] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S35** | B08 | 3:16 - 3:23 | WS | Self-Defense Corps & Republican Youth warning/guard groups; local fortifications. Nhãn: MODEL DESCRIBED IN THE SURVEY · RAND RM-3208-ARPA, PP. 4–9. | Trách nhiệm an ninh và hành chính xuống từng cấp | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-14/F-04/I-08/I-10] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S30** | B07 | 2:45 - 2:51 | WS | 1. Local Defense: Self-Defense Corps & Republican Youth guard groups. Nhãn: MODEL DESCRIBED IN THE SURVEY · RAND RM-3208-ARPA, PP. 4–9. | Mô hình 3 phần: Phòng thủ tại ấp | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S31** | B07 | 2:51 - 2:58 | CU | Fortifications varied by locality. Nhãn: MODEL DESCRIBED IN THE SURVEY · RAND RM-3208-ARPA, PP. 4–9. | Mô hình 3 phần: Phòng thủ tại ấp | Làm sáng nút đang đọc; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S32** | B07 | 2:58 - 3:04 | MS | 2. Local Administration: Hamlet chief & council. Nhãn: MODEL DESCRIBED IN THE SURVEY · RAND RM-3208-ARPA, PP. 7–8. | Mô hình 3 phần: Hành chính tại ấp | Mở lớp theo từng cấp; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S33** | B07 | 3:04 - 3:10 | WS | 3 Assistants: Economic/Social · Admin/Politics · Youth/Security. Nhãn: MODEL DESCRIBED IN THE SURVEY · RAND RM-3208-ARPA, PP. 7–8. | Mô hình 3 phần: Hành chính tại ấp | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-01/I-14/F-03] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S34** | B08 | 3:10 - 3:16 | MS | 3. Rural Services: Public health, agricultural credit & work schedules. Nhãn: MODEL DESCRIBED IN THE SURVEY · RAND RM-3208-ARPA, PP. 4–9. | Mô hình 3 phần: Dịch vụ nông thôn | Mở lớp theo từng cấp; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-14/F-04/I-08/I-10] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S35** | B08 | 3:16 - 3:23 | WS | Defense shields governance → Governance organizes work & delivers aid. Nhãn: MODEL DESCRIBED IN THE SURVEY · RAND RM-3208-ARPA, PP. 4–9. | Cơ chế liên kết 3 phần | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-14/F-04/I-08/I-10] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S36** | B08 | 3:23 - 3:29 | CU | Province chiefs. Nhãn: RAND RM-3208-ARPA · PP. 7–8 / DECREE 11-TTP. | Trách nhiệm đi xuống từng cấp | Làm sáng nút đang đọc; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-14/F-04/I-08/I-10] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S37** | B08 | 3:29 - 3:36 | MS | Districts and communes. Nhãn: RAND RM-3208-ARPA · PP. 7–8 / DECREE 11-TTP. | Trách nhiệm đi xuống từng cấp | Mở lớp theo từng cấp; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-14/F-04/I-08/I-10] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S38** | B08 | 3:36 - 3:42 | WS | Residents’ labor and materials. Nhãn: RAND RM-3208-ARPA · PP. 7–8 / DECREE 11-TTP. | Trách nhiệm đi xuống từng cấp | Trượt theo liên kết; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-14/F-04/I-08/I-10] [T4-EXPLANATORY] | Than và đồng sẫm | Cắt mềm; chữ trong x150–1770 (1080p) |
@@ -71,7 +71,7 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 | **S50** | B11 | 4:50 - 4:58 | CU | Local officials’ account. Nhãn: RAND RM-3208-ARPA · P. 12. | Hai lời thuật về tiền công | Giữ số, nền chuyển nhẹ; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-10] [T4-EXPLANATORY] | Ngà, đồng cho số ước tính | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S51** | B11 | 4:58 - 5:03 | WS | 10 piastres and lunch. Nhãn: RAND RM-3208-ARPA · P. 12. | Hai lời thuật về tiền công | Mở thêm cột đối chiếu; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-10] [T4-EXPLANATORY] | Ngà, đồng cho số ước tính | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S52** | B11 | 5:03 - 5:08 | MS | Farmers’ account. Nhãn: RAND RM-3208-ARPA · P. 12. | Hai lời thuật về tiền công | Push chậm vào tiêu chí; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-10] [T4-EXPLANATORY] | Ngà, đồng cho số ước tính | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S53** | B11 | 5:08 - 5:15 | CU | Neither money nor food. Nhãn: RAND RM-3208-ARPA · P. 12. | Hai lời thuật về tiền công | Giữ số, nền chuyển nhẹ; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-10] [T4-EXPLANATORY] | Ngà, đồng cho số ước tính | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S53** | B11 | 5:08 - 5:15 | CU | Neither money nor food · Disagreement left unresolved. Nhãn: RAND RM-3208-ARPA · P. 12. | Hai lời thuật về tiền công | Giữ số, nền chuyển nhẹ; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-10] [T4-EXPLANATORY] | Ngà, đồng cho số ước tính | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S54** | B12 | 5:15 - 5:17 | MS | Local officials’ account / Farmers’ account. Nhãn: RAND RM-3208-ARPA · P. 12. | Giữ cả hai lời thuật | Push chậm vào tiêu chí. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-10] [T4-EXPLANATORY] | Ngà, đồng cho số ước tính | Khoảng lặng; chữ giữ ổn định trong x150–1770 |
 | **S55** | B13 | 5:17 - 5:23 | ECU | Map inset: Củ Chi (NW of Saigon) vs. Vĩnh Long (Mekong Delta). Nhãn: HEAVNER · FRUS II, DOC. 116 / TRUMAN LIBRARY 2014-1951. | Định vị địa lý và hình dáng ấp thay đổi | Pan nhẹ trên bản đồ; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-04/F-05/I-06 + nền FX-08 Natural Earth] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S56** | B13 | 5:23 - 5:29 | WS | A central defensive position. Nhãn: HEAVNER · FRUS II, DOC. 116 / TRUMAN LIBRARY 2014-1951. | Hình dáng ấp thay đổi theo địa điểm | Pull out mở thửa; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-04/F-05/I-06] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
@@ -105,12 +105,12 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 | **S77** | B17 | 8:07 - 8:13 | CU | Physical security: necessary, not enough alone. Nhãn: PENTAGON PAPERS IV.B.2 · SUMMARY AND ANALYSIS, PP. I–II. | Nhìn lại bằng trình tự giai đoạn | Push vào nhãn nguồn; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-13/F-05/I-10/H-01] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Giấy ngà trên nền than | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S78** | B17 | 8:13 - 8:19 | MS | Củ Chi · Built vs. demanded of farmers. Nhãn: PENTAGON PAPERS IV.B.2 · SUMMARY AND ANALYSIS, PP. I–II. | Nhìn lại bằng trình tự giai đoạn | Trượt ngang để đọc dòng sau; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-13/F-05/I-10/H-01] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Giấy ngà trên nền than | Cắt mềm; chữ trong x150–1770 (1080p) |
 | **S79** | B17 | 8:19 - 8:24 | ECU | Local security remains unresolved. Nhãn: PENTAGON PAPERS IV.B.2 · SUMMARY AND ANALYSIS, PP. I–II. | Nhìn lại bằng trình tự giai đoạn | Pull out trả toàn trang; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ I-13/F-05/I-10/H-01] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Giấy ngà trên nền than | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S87** | B19 | 8:24 - 8:29 | ECU | Back at the field. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Trở lại bờ ruộng rồi mở câu chuyện người dân | Pan nhẹ dọc ranh; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-06/I-13] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S88** | B19 | 8:29 - 8:38 | WS | A boundary can be seen and counted. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Trở lại bờ ruộng rồi mở câu chuyện người dân | Pull out mở thửa; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-06/I-13] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S89** | B19 | 8:38 - 8:44 | CU | Security takes other evidence. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Trở lại bờ ruộng rồi mở câu chuyện người dân | Push chậm vào mép; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-06/I-13] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S90** | B19 | 8:44 - 8:50 | ECU | Life inside the hamlet. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Trở lại bờ ruộng rồi mở câu chuyện người dân | Pan nhẹ dọc ranh; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-06/I-13] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S91** | B20 | 8:50 - 9:00 | WS | SELECTED SOURCES. Nhãn: WHERE THEY STOOD · VIETNAM WAR. | Thẻ nguồn, sau đó điều hướng | Nền chuyển động nhẹ; chữ ổn định; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-01/I-10/I-06/I-13] [T4-EXPLANATORY] | Đen than, chữ ngà và đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
-| **S92** | B20 | 9:00 - 9:10 | MS | WHERE THEY STOOD. Nhãn: WHERE THEY STOOD · VIETNAM WAR. | Thẻ nguồn, sau đó điều hướng | Nền chuyển động nhẹ; vùng nút cố định; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-01/I-10/I-06/I-13] [T4-EXPLANATORY] | Đen than, chữ ngà và đồng | Chữ trái; chừa hai vùng gắn nút phải; fade ra đen |
+| **S87** | B19 | 8:24 - 8:29 | ECU | Back at the field. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Trở lại bờ ruộng rồi tổng hợp mô hình | Pan nhẹ dọc ranh; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-06/I-13] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S88** | B19 | 8:29 - 8:37 | WS | System synthesis: Defense, government & services vs. reality on the ground. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Tổng hợp hệ thống và thực địa | Pull out mở thửa; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-06/I-13] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S89** | B19 | 8:37 - 8:44 | CU | A boundary can be seen and counted; security takes other evidence. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Trở lại bờ ruộng rồi mở câu chuyện người dân | Push chậm vào mép; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-06/I-13] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S90** | B19 | 8:44 - 8:50 | ECU | Life inside the hamlet → Episode 2. Nhãn: ARTHUR Z. GARDINER · GARDINER PAPERS · TRUMAN LIBRARY · NARA NAID 348663381 · 3 MARCH 1962. | Trở lại bờ ruộng rồi mở câu chuyện người dân | Pan nhẹ dọc ranh; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-05/I-06/I-13] [T4-EXPLANATORY]; VA-06 chỉ ứng viên sau duyệt quyền | Than rêu, ranh màu đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S91** | B20 | 8:50 - 9:00 | WS | SELECTED SOURCES. Nhãn: WHERE THEY STOOD · VIETNAM WAR. | Thẻ nguồn, sau đó điều hướng | Nền chuyển động nhẹ; chữ ổn định; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-01/I-10/I-06/I-07/I-13] [T4-EXPLANATORY] | Đen than, chữ ngà và đồng | Cắt mềm; chữ trong x150–1770 (1080p) |
+| **S92** | B20 | 9:00 - 9:10 | MS | WHERE THEY STOOD. Nhãn: WHERE THEY STOOD · VIETNAM WAR. | Thẻ nguồn, sau đó điều hướng | Nền chuyển động nhẹ; vùng nút cố định; giữ để đọc/quan sát. | [Asset Spec mới: đồ họa VA-04 tự dựng từ F-01/I-10/I-06/I-07/I-13] [T4-EXPLANATORY] | Đen than, chữ ngà và đồng | Chữ trái; chừa hai vùng gắn nút phải; fade ra đen |
 
 ## 2b. Phương án mở và cao trào
 
@@ -144,14 +144,14 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 | S03 | B01 | Ditch beside the field | F-05 |
 | S04 | B02 | Hình bờ ruộng dịu xuống | F-05 |
 | S05 | B03 | Strategic Hamlet Program | I-01/F-02/F-03 |
-| S06 | B03 | The hamlet as a unit | I-01/F-02/F-03 |
-| S07 | B03 | From the hamlet to the countryside | I-01/F-02/F-03 |
+| S06 | B03 | Organized units: defense, government, services | I-01/F-02/F-03 |
+| S07 | B03 | How would reorganizing a hamlet control the countryside? | I-01/F-02/F-03 |
 | S08 | B04 | Củ Chi · 3 March 1962 | F-05/I-10/U-01 |
 | S09 | B04 | Archive record · 2014-1951 | F-05/I-10/U-01 |
 | S10 | B04 | Pilot district | F-05/I-10/U-01 |
 | S11 | B04 | A single photographed site | F-05/I-10/U-01 |
 | S12 | B04 | Several hamlets surveyed | F-05/I-10/U-01 |
-| S13 | B05 | Robert Thompson · Policy draft | F-02/F-03 |
+| S13 | B05 | Rural insecurity → Insurgent access | F-02/F-03 |
 | S14 | B05 | Protect rural communities | F-02/F-03 |
 | S15 | B05 | Protection and control | F-02/F-03 |
 | S16 | B05 | Roger Hilsman · Policy assessment | F-02/F-03 |
@@ -166,19 +166,19 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 | S25 | B06 | Two separate steps | F-01/F-04/I-09 |
 | S26 | B07 | Security as the starting point | I-01/I-14/F-03 |
 | S27 | B07 | Local government and services | I-01/I-14/F-03 |
-| S28 | B07 | Changes in where some families lived | I-01/I-14/F-03 |
+| S28 | B07 | Isolated families regrouped inside perimeter | I-01/I-14/F-03 |
 | S29 | B07 | Arrangements varied by place | I-01/I-14/F-03 |
-| S30 | B07 | Hamlet chief | I-01/I-14/F-03 |
-| S31 | B07 | Economic and social affairs | I-01/I-14/F-03 |
-| S32 | B07 | Administration, politics, youth and security | I-01/I-14/F-03 |
-| S33 | B07 | Local council | I-01/I-14/F-03 |
-| S34 | B08 | Public health and agricultural credit | I-14/F-04/I-08/I-10 |
-| S35 | B08 | Work schedules | I-14/F-04/I-08/I-10 |
+| S30 | B07 | 1. Local Defense: Self-Defense Corps & Republican Youth guard groups | I-01/I-14/F-03 |
+| S31 | B07 | Fortifications varied by locality | I-01/I-14/F-03 |
+| S32 | B07 | 2. Local Administration: Hamlet chief & council | I-01/I-14/F-03 |
+| S33 | B07 | 3 Assistants: Economic/Social · Admin/Politics · Youth/Security | I-01/I-14/F-03 |
+| S34 | B08 | 3. Rural Services: Public health, agricultural credit & work schedules | I-14/F-04/I-08/I-10 |
+| S35 | B08 | Defense shields governance → Governance organizes work & delivers aid | I-14/F-04/I-08/I-10 |
 | S36 | B08 | Province chiefs | I-14/F-04/I-08/I-10 |
 | S37 | B08 | Districts and communes | I-14/F-04/I-08/I-10 |
 | S38 | B08 | Residents’ labor and materials | I-14/F-04/I-08/I-10 |
 | S39 | B09 | Donnell & Hickey · Field survey | I-10/F-05/U-01 |
-| S40 | B09 | Several surveyed hamlets | I-10/F-05/U-01 |
+| S40 | B09 | Small early survey · Selected areas only | I-10/F-05/U-01 |
 | S41 | B09 | Time, crops and pay | I-10/F-05/U-01 |
 | S42 | B09 | Survey participants unidentified in the photos | I-10/F-05/U-01 |
 | S43 | B10 | Compulsory work · Some surveyed hamlets | I-10 |
@@ -187,13 +187,13 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 | S46 | B10 | Break for Tết · Materials contributed | I-10 |
 | S47 | B10 | Farmers’ account · Tobacco losses | I-10 |
 | S48 | B10 | Work time and crop time | I-10 |
-| S49 | B11 | Compensation for work away from home | I-10 |
+| S49 | B11 | Separate observation · Sent up to 100 km away | I-10 |
 | S50 | B11 | Local officials’ account | I-10 |
 | S51 | B11 | 10 piastres and lunch | I-10 |
 | S52 | B11 | Farmers’ account | I-10 |
-| S53 | B11 | Neither money nor food | I-10 |
+| S53 | B11 | Neither money nor food · Disagreement left unresolved | I-10 |
 | S54 | B12 | Local officials’ account / Farmers’ account | I-10 |
-| S55 | B13 | Vĩnh Long · Some surveyed hamlets | I-04/F-05/I-06 |
+| S55 | B13 | Map inset: Củ Chi (NW of Saigon) vs. Vĩnh Long (Mekong Delta) | I-04/F-05/I-06 |
 | S56 | B13 | A central defensive position | I-04/F-05/I-06 |
 | S57 | B13 | No encircling defenses described | I-04/F-05/I-06 |
 | S58 | B13 | Củ Chi · Fence and ditch | I-04/F-05/I-06 |
@@ -208,29 +208,29 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 | S67 | B15 | Probably no more than 600 | I-06 |
 | S68 | B15 | Equipment and defensive works | I-06 |
 | S69 | B15 | Security forces and government | I-06 |
-| S70 | B15 | 3,353 reported complete / ≤600 estimated | I-06 |
+| S70 | B15 | 2 columns: Reported complete (3,353) vs. Taylor’s standard — Equipment, Defenses, Security forces, Local gov’t (≤600) | I-06 |
 | S71 | B15 | Reports and estimates | I-06 |
 | S72 | B15 | Safety requires other evidence | I-06 |
 | S73 | B16 | 3,353 reported complete / ≤600 estimated | I-06 |
+| S80 | B18 | Long An · 1963 (Earl J. Young, USOM) | I-07/I-06 |
+| S81 | B18 | Late September · Provincial officials | I-07/I-06 |
+| S82 | B18 | 219 reported complete (six criteria) | I-07/I-06 |
+| S83 | B18 | 30 November · MAAG, USOM & new province chief | I-07/I-06 |
+| S84 | B18 | About 45 · Estimate | I-07/I-06 |
+| S85 | B18 | Young: inadequate government protection & delayed reinforcements | I-07/I-06 |
+| S86 | B18 | Different dates and assessors · Not a physical-destruction count | I-07/I-06 |
 | S74 | B17 | The Pentagon Papers · Part IV.B.2 | I-13/F-05/I-10/H-01 |
 | S75 | B17 | A retrospective study · 1969 | I-13/F-05/I-10/H-01 |
-| S76 | B17 | Security / Local government / Services | I-13/F-05/I-10/H-01 |
-| S77 | B17 | Củ Chi · What was built | I-13/F-05/I-10/H-01 |
-| S78 | B17 | Survey · What work demanded | I-13/F-05/I-10/H-01 |
+| S76 | B17 | Sequence: Clear & protect → Establish government → Services | I-13/F-05/I-10/H-01 |
+| S77 | B17 | Physical security: necessary, not enough alone | I-13/F-05/I-10/H-01 |
+| S78 | B17 | Củ Chi · Built vs. demanded of farmers | I-13/F-05/I-10/H-01 |
 | S79 | B17 | Local security remains unresolved | I-13/F-05/I-10/H-01 |
-| S80 | B18 | Long An · 1963 | I-07/I-06/I-13 |
-| S81 | B18 | Late September · Provincial officials | I-07/I-06/I-13 |
-| S82 | B18 | 219 reported complete | I-07/I-06/I-13 |
-| S83 | B18 | 30 November · Later assessors | I-07/I-06/I-13 |
-| S84 | B18 | About 45 · Estimate | I-07/I-06/I-13 |
-| S85 | B18 | Different dates and assessors | I-07/I-06/I-13 |
-| S86 | B18 | One province · One reported comparison | I-07/I-06/I-13 |
 | S87 | B19 | Back at the field | F-05/I-06/I-13 |
-| S88 | B19 | A boundary can be seen and counted | F-05/I-06/I-13 |
-| S89 | B19 | Security takes other evidence | F-05/I-06/I-13 |
-| S90 | B19 | Life inside the hamlet | F-05/I-06/I-13 |
-| S91 | B20 | SELECTED SOURCES | F-01/I-10/I-06/I-13 |
-| S92 | B20 | WHERE THEY STOOD | F-01/I-10/I-06/I-13 |
+| S88 | B19 | System synthesis: Defense, government & services vs. reality on the ground | F-05/I-06/I-13 |
+| S89 | B19 | A boundary can be seen and counted; security takes other evidence | F-05/I-06/I-13 |
+| S90 | B19 | Life inside the hamlet → Episode 2 | F-05/I-06/I-13 |
+| S91 | B20 | SELECTED SOURCES | F-01/I-10/I-06/I-07/I-13 |
+| S92 | B20 | WHERE THEY STOOD | F-01/I-10/I-06/I-07/I-13 |
 
 ## 5. Kiểm bố cục và nhịp cắt
 

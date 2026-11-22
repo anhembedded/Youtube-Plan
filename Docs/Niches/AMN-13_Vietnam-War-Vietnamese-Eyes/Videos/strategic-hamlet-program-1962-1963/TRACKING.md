@@ -3,7 +3,7 @@
 - **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày khởi tạo:** 2026-11-22
-- **Trạng thái tổng thể:** 🟡 Bản dài tiếng Anh chờ Owner đọc và review Tầng 5
+- **Trạng thái tổng thể:** 🟡 Bản dài tiếng Anh: Tầng 6 đã đồng bộ trọn vẹn với kịch bản F, sẵn sàng sang Tầng 7 (QG-7)
 
 ---
 

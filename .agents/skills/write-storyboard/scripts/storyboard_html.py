@@ -49,24 +49,25 @@ def parse_alts(md):
 
 def to_sec(t):
     m, s = t.split(':')
-    return int(m) * 60 + int(s)
+    return float(m) * 60 + float(s)
 
 
 def parse_plan(md, shots):
     plan = {}
     for line in md.split('\n'):
-        m = re.match(r"\| S(\d+) \| B(\d+) \| ([\d:]+ - [\d:]+) \| (\d+) \| (\d+) \|", line)
+        m = re.match(r"\| S(\d+) \| B(\d+) \| ([\d:.]+ - [\d:.]+) \| (\d+) \| (\d+) \|", line)
         if m:
             plan[int(m.group(1))] = dict(beat=int(m.group(2)), win=m.group(3), dur=int(m.group(4)), need=int(m.group(5)))
     for n, s in shots.items():            # fall back to the shot table's own beat and time columns
         if n in plan:
             continue
         mb = re.search(r"B(\d+)", s['beat_old'])
-        mt = re.match(r"\s*([\d:]+)\s*-\s*([\d:]+)", s['time_old'])
+        mt = re.match(r"\s*([\d:.]+)\s*-\s*([\d:.]+)", s['time_old'])
         if not (mb and mt):
             sys.exit("S%02d: no beat or time (neither the timeline table nor the shot table gives them)" % n)
         dur = to_sec(mt.group(2)) - to_sec(mt.group(1))
-        plan[n] = dict(beat=int(mb.group(1)), win=s['time_old'].strip(), dur=dur, need=1 if dur <= 12 else -(-dur // 10))
+        dur_int = int(round(dur))
+        plan[n] = dict(beat=int(mb.group(1)), win=s['time_old'].strip(), dur=dur_int, need=1 if dur <= 12 else -(-dur_int // 10))
     return plan
 
 
@@ -77,17 +78,31 @@ def parse_script(lines):
         m = re.match(r"### (SC-\d+)", l)
         if m:
             chap = m.group(1)
-        m = re.match(r"#### Beat `?B(\d\d)`? \(([\d:]+ - [\d:]+)\) — (.*)", l)
-        if m:
+        m = re.match(r"#### Beat `?B(\d\d)`? \(([\d:.]+\s*-\s*[\d:.]+)\) — (.*)", l)
+        if not m:
+            m2 = re.match(r"### `?B(\d\d)`?\s*[·–-]\s*([\d:.,]+)\s*[–-]\s*([\d:.,]+)(?:\s*[—–-]\s*(.*))?", l)
+            if m2:
+                cur = int(m2.group(1))
+                w1 = m2.group(2).replace(',', '.')
+                w2 = m2.group(3).replace(',', '.')
+                win = w1 + ' - ' + w2
+                title = (m2.group(4) or ('Beat B' + m2.group(1))).strip()
+                beats[cur] = dict(win=win, title=title, text=[])
+                if chap:
+                    chapters.setdefault(chap, cur)
+                continue
+        else:
             cur = int(m.group(1))
             beats[cur] = dict(win=m.group(2), title=m.group(3).strip(), text=[])
-            chapters.setdefault(chap, cur) if chap else None
+            if chap:
+                chapters.setdefault(chap, cur)
             continue
         if l.startswith("## "):
             cur = None
-        if cur and l.startswith("  > "):
-            t = re.sub(r"\s*\[[FIHU]-[\d, FIHU\-]+\]", "", l[4:]).strip()
-            if t:
+        if cur and (l.startswith("  > ") or l.startswith("> ")):
+            raw = l[4:] if l.startswith("  > ") else l[2:]
+            t = re.sub(r"\s*\[[FIHU]-[\d, FIHU\-]+\]", "", raw).strip()
+            if t and not (t.startswith("[") and t.endswith("]")):
                 beats[cur]['text'].append(t)
     return beats, {b: c for c, b in chapters.items()}
 
@@ -109,7 +124,9 @@ def main():
         sb_dir = os.path.join(v, a.format)
     sb_path = os.path.join(sb_dir, "06_VISUAL_STORYBOARD.md")
     sc_path = os.path.join(v, a.format, a.lang, "05_SCRIPT.md")
-    out = a.out or os.path.join(sb_dir, "06_VISUAL_STORYBOARD_review.html")
+    lang_dir = os.path.join(v, a.format, a.lang)
+    out_dir = lang_dir if os.path.isdir(lang_dir) and not os.path.exists(os.path.join(sb_dir, "06_VISUAL_STORYBOARD_review.html")) else sb_dir
+    out = a.out or os.path.join(out_dir, "06_VISUAL_STORYBOARD_review.html")
     sb = open(sb_path, encoding='utf-8').read()
     shots = parse_shots(sb)
     alts = parse_alts(sb)
@@ -121,7 +138,7 @@ def main():
     # skipping shots marked "Khoảng lặng"; a line is shown in the shot where it starts; overflow past the beat end is flagged
     def secs(t):
         m, sec = t.split(':')
-        return int(m) * 60 + int(sec)
+        return float(m) * 60 + float(sec)
 
     def window(n):
         x, y = plan[n]['win'].split(' - ')

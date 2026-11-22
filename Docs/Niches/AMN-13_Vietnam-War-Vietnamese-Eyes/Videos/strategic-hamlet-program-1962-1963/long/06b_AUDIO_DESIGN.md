@@ -104,22 +104,22 @@ Mục tiêu bản xuất **−14 LUFS ±1** và **true peak ≤ −1 dBTP**. M�
 | S71 | 6:53 - 7:01 | B15 theo 05b | — | SFX-25, −36 dBFS | — |
 | S72 | 7:01 - 7:06 | B15 theo 05b | — | SFX-25, −36 dBFS | — |
 | S73 | 7:06 - 7:08 | — | — | SFX-25, −36 dBFS | — |
-| S74 | 7:08 - 7:14 | B17 theo 05b | — | SFX-25, −36 dBFS | SFX-28 −26 dB, một tiếng lật giấy |
-| S75 | 7:14 - 7:19 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
-| S76 | 7:19 - 7:24 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
-| S77 | 7:24 - 7:30 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
-| S78 | 7:30 - 7:36 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
-| S79 | 7:36 - 7:41 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
-| S80 | 7:41 - 7:47 | B18 theo 05b | — | SFX-25, −36 dBFS | SFX-28 −26 dB, một tiếng lật giấy |
-| S81 | 7:47 - 7:53 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
-| S82 | 7:53 - 7:59 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
-| S83 | 7:59 - 8:06 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
-| S84 | 8:06 - 8:12 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
-| S85 | 8:12 - 8:18 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
-| S86 | 8:18 - 8:24 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S80 | 7:08 - 7:14 | B18 theo 05b | — | SFX-25, −36 dBFS | SFX-28 −26 dB, một tiếng lật giấy |
+| S81 | 7:14 - 7:20 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S82 | 7:20 - 7:26 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S83 | 7:26 - 7:33 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S84 | 7:33 - 7:39 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S85 | 7:39 - 7:45 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S86 | 7:45 - 7:50 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S74 | 7:50 - 7:56 | B17 theo 05b | — | SFX-25, −36 dBFS | SFX-28 −26 dB, một tiếng lật giấy |
+| S75 | 7:56 - 8:01 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S76 | 8:01 - 8:07 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S77 | 8:07 - 8:13 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S78 | 8:13 - 8:19 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S79 | 8:19 - 8:24 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
 | S87 | 8:24 - 8:29 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
-| S88 | 8:29 - 8:38 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
-| S89 | 8:38 - 8:44 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S88 | 8:29 - 8:37 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S89 | 8:37 - 8:44 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
 | S90 | 8:44 - 8:50 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
 | S91 | 8:50 - 9:00 | — | Đuôi BGM-11, fade hết | SFX-25, −36 dBFS | — |
 | S92 | 9:00 - 9:10 | — | — | SFX-25, −36 dBFS | — |
