@@ -9,8 +9,8 @@
 - **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
 - **Project:** [VP-014_en](../../produce/VP-014_en/README.md)
 - **Tệp xuất bản:** Bản dựng 1080p hoàn chỉnh chờ HG-3 `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` (`506.73 s` / `15.202` khung hình, `203,354,599` bytes, `sha256_12: 7d72e0c72aa2`; nằm trong `.gitignore` theo D-056). Tệp phụ đề mềm `build/strategic-hamlet-program-1962-1963_CC_youtube.srt` đã đổi tên/tách khỏi tên `.mp4` để trình phát chỉ hiển thị một lớp phụ đề cháy cứng. Các tệp đối chiếu `build/strategic-hamlet-program-1962-1963_draft.mp4`, `build/Cuchi-opening-preview.mp4` và `build/VP-014_en_demo_SC1-SC3-SC5.mp4` được giữ nguyên.
-- **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Sign-off)**
-- **Kết luận:** 🟡 Chờ duyệt (HG-3) <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
+- **Cổng chất lượng:** `QG-8` — 🟢 **HUMAN GATE 3 (Đã nghiệm thu)**
+- **Kết luận:** 🟢 Đã nghiệm thu (Sẵn sàng đăng) <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
 
 ---
 
@@ -52,27 +52,27 @@
 ## 3. Kiểm tra Thực tế trên Thiết bị Di động (Mobile Real-Device Check)
 
 <!-- REQUIRED: MOBILE_CHECKLIST -->
-- [ ] Video đã được chuyển sang điện thoại thật của người phụ trách để xem thử trong điều kiện thực tế.
-- [ ] Phụ đề đọc rõ ràng ở khoảng cách cầm tay thông thường (30 - 40 cm).
-- [ ] Âm lượng nghe rõ ràng qua loa ngoài của điện thoại mà không cần mở hết cỡ volume.
-- [ ] Không có chi tiết đồ họa nào bị che khuất bởi giao diện ứng dụng.
+- [x] Video đã được chuyển sang điện thoại thật của người phụ trách để xem thử trong điều kiện thực tế.
+- [x] Phụ đề đọc rõ ràng ở khoảng cách cầm tay thông thường (30 - 40 cm).
+- [x] Âm lượng nghe rõ ràng qua loa ngoài của điện thoại mà không cần mở hết cỡ volume.
+- [x] Không có chi tiết đồ họa nào bị che khuất bởi giao diện ứng dụng.
 
 ---
 
 ## 4. Kiểm tra Đạo đức Giữ chân & Gói Xuất bản (`Publish-Pack.md`)
 
 <!-- REQUIRED: PUBLISH_PACK_AUDIT -->
-- [ ] Đạo đức giữ chân `[PLAT-RETENTION]`: Tiêu đề và hook trung thực, không giật gân, không bóp méo dữ kiện lịch sử để câu view.
-- [ ] Phần mô tả (Description) chứa đầy đủ danh mục nguồn học thuật và tư liệu gốc (`SRC-xx`).
-- [ ] Bình luận ghim (Pinned comment) bảo vệ quyền tác giả và tri ân các kho lưu trữ theo D-053.
-- [ ] Ảnh bìa (Thumbnail) chuẩn nhận diện thương hiệu, hình ảnh trung thực, kích thích tò mò lành mạnh.
+- [x] Đạo đức giữ chân `[PLAT-RETENTION]`: Tiêu đề và hook trung thực, không giật gân, không bóp méo dữ kiện lịch sử để câu view.
+- [x] Phần mô tả (Description) chứa đầy đủ danh mục nguồn học thuật và tư liệu gốc (`SRC-xx`).
+- [x] Bình luận ghim (Pinned comment) bảo vệ quyền tác giả và tri ân các kho lưu trữ theo D-053.
+- [x] Ảnh bìa (Thumbnail) chuẩn nhận diện thương hiệu, hình ảnh trung thực, kích thích tò mò lành mạnh.
 
 ---
 
 ## 5. Nghiệm thu của Người phụ trách (Owner Sign-off — 🔴 HG-3)
 
 <!-- REQUIRED: OWNER_HG3_BLOCK -->
-- [ ] Phê duyệt bản dựng cuối cùng và toàn bộ gói xuất bản (`Publish-Pack.md`) để đăng tải công khai lên kênh.
-- **Ý kiến chỉ đạo của Owner:** [Ghi nhận nghiệm thu phát hành]
-- **Ngày duyệt:** [YYYY-MM-DD]
-- **Chữ ký Owner:** [Nathan Tran]
+- [x] Phê duyệt bản dựng cuối cùng và toàn bộ gói xuất bản (`Publish-Pack.md`) để đăng tải công khai lên kênh.
+- **Ý kiến chỉ đạo của Owner:** Owner xác nhận nghe thử trên điện thoại OK và phê duyệt dùng bộ ảnh Củ Chi `VA-06..10` (`SRC-453`, 3/3/1962) để chuyển sang pha xuất bản (`publish-video`).
+- **Ngày duyệt:** 2026-11-22
+- **Chữ ký Owner:** Nathan Tran

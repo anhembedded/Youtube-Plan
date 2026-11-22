@@ -2,13 +2,13 @@
 
 | Thuộc tính | Giá trị | Ghi chú kiểm soát |
 | :--- | :--- | :--- |
-| **Video ID** | `VP-014_en` | Tập 1 bản dài 16:9 tiếng Anh (*Where They Stood: Vietnam War*), 502.73 s (8:22.73), AI voice (`D-141`, `D-142`) |
+| **Video ID** | `VP-014_en` | Tập 1 bản dài 16:9 tiếng Anh (*Where They Stood: Vietnam War*), 506.73 s (8:26.73), AI voice (`D-141`, `D-142`) |
 | **Kịch bản & Nghiên cứu** | [05_SCRIPT.md](long/en/05_SCRIPT.md) · [Episode-Research-Notes.md](long/en/publish/Episode-Research-Notes.md) | Đối chiếu sổ nguồn [02_SOURCE_DOSSIER.md](02_SOURCE_DOSSIER.md) · gói chi tiết tiếng Anh ở [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) |
-| **File video (`.mp4`)** | `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` | 1920×1080 (16:9), 30 fps, H.264/AAC, −14.5 LUFS, −1.1 dBTP (`D-056`); `sha256_12: 2f74fd180b5e` (cục bộ, chờ HG-3) |
-| **File phụ đề (`.srt`)** | [subtitles_en.srt](long/en/produce/subtitles_en.srt) | 147 cue khớp từng từ cho khán giả xem không bật tiếng (`AX-10`, `TX-1/3/4` PASS) |
-| **Thumbnail (16:9)** | Chờ chọn ảnh bìa bản 16:9 trước khi đăng (`long/en/publish/Publish-Pack.md` §5) | Thiết kế rõ chữ ở kích thước nhỏ (`AX-1`, `SRC-204`), không che chi tiết bằng nhãn thời lượng |
-| **Quy tắc an toàn AX** | Tránh che giao diện di động & ranh giới End Screen | Thẻ Nguồn Chọn lọc tách khỏi YouTube End Screen; Title ≤ 60 ký tự (`AX-1`, `AX-7`); Caption dòng 1 ≤ 90 ký tự (`AX-1`, `AX-8`, `D-029`); Pinned comment 2 đoạn (`AX-9`, `AX-8`) |
-| **Trạng thái đăng & Quyền** | 🔴 Chờ xác minh NARA (`VA-06`, `VA-09`) & **Human Gate 3** ([08_FINAL_QC.md](long/en/08_FINAL_QC.md)) | Trợ lý không tự đăng tải hay chốt quyền |
+| **File video (`.mp4`)** | `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` | 1920×1080 (16:9), 30 fps, H.264/AAC, −14.7 LUFS, −1.6 dBTP (`D-056`); `203,354,599` bytes · `sha256_12: 7d72e0c72aa2` (**Đã khóa phiên bản**) |
+| **File phụ đề (`.srt`)** | `produce/VP-014_en/build/strategic-hamlet-program-1962-1963_CC_youtube.srt` | 147 cue khớp từng từ (bên cạnh phụ đề cháy cứng 1 lớp trong MP4, `AX-10`) |
+| **Thumbnail (16:9)** | Chờ chọn/xuất ảnh bìa bản 16:9 trước khi Public (`long/en/publish/Publish-Pack.md` §5) | Thiết kế rõ chữ ở kích thước nhỏ (`AX-1`, `SRC-204`), không che chi tiết bằng nhãn thời lượng |
+| **Quy tắc an toàn AX** | Tránh che giao diện di động & ranh giới End Screen | Thẻ Nguồn Chọn lọc (`8:07–8:17`) tách khỏi YouTube End Screen (`8:17–8:26.73`); Title ≤ 60 ký tự (`AX-1`, `AX-7`); Caption dòng 1 ≤ 90 ký tự (`AX-1`, `AX-8`, `D-029`); Pinned comment 2 đoạn (`AX-9`, `AX-8`) |
+| **Trạng thái đăng & Quyền** | 🟢 **Đã duyệt HG-3** ([08_FINAL_QC.md](long/en/08_FINAL_QC.md)) · Sẵn sàng đăng tải Private → Phone Check → Public | Owner duyệt dùng `VA-06..10` (`SRC-453`, 3/3/1962); trợ lý không tự đăng tải |
 
 **Phạm vi phát hành:** Video dài 16:9 trên YouTube (`§1`). Các biến thể ngắn 9:16 (`short/en`, `short/vi`) chưa mở; mục `§2` bên dưới chuẩn hóa khối chia sẻ/giới thiệu trên Facebook theo kiểm tra `check_docs.py` nếu owner cắt đoạn giới thiệu sau khi tập 1 được duyệt phát hành.
 
@@ -45,8 +45,8 @@ Sources:
 | :--- | :--- |
 | **Audience** | **No, it's not made for kids** |
 | **Altered content** | **No** (tư liệu lịch sử, bản đồ phẳng và sơ đồ giải thích; giọng AI khai báo trong mô tả) |
-| **Subtitles** | Tải [long/en/produce/subtitles_en.srt](long/en/produce/subtitles_en.srt) (`AX-10`) |
-| **End Screen** | `08:12–08:23` (`492.7–502.7 s`), đặt ô Series Playlist / Episode 2 và Subscribe ở nửa phải đã chừa sẵn |
+| **Subtitles** | Tải `produce/VP-014_en/build/strategic-hamlet-program-1962-1963_CC_youtube.srt` (`AX-10`) nếu muốn bật CC rời |
+| **End Screen** | `08:17–08:26` (`496.7–506.7 s`), đặt ô Series Playlist / Episode 2 và Subscribe ở nửa phải đã chừa sẵn |
 
 ### 1.5. Pinned Comment trên YouTube (`AX-9`, `AX-8`, `D-053`)
 ```text

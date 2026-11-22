@@ -5,15 +5,16 @@
 - **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-22
-- **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
+- **Cổng chất lượng:** `QG-8` — 🟢 **HUMAN GATE 3 (Đã nghiệm thu — Sẵn sàng đăng tải)**
+- **Tệp video khóa phiên bản:** `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` (`506.73 s` / `8:26.73`, `203,354,599` bytes, `sha256_12: 7d72e0c72aa2`) · Phụ đề rời: `build/strategic-hamlet-program-1962-1963_CC_youtube.srt`.
 
 ---
 
-## 1. Tiêu đề Video (Title Candidates)
+## 1. Tiêu đề Video (Title Candidates — ≤ 60 ký tự, `AX-1`, `AX-7`)
 
-- **Lựa chọn 1 (Ưu tiên):** [Tiêu đề hấp dẫn, gợi tò mò, có từ khóa chính]
-- **Lựa chọn 2:** [Phương án tiêu đề mang tính nghịch lý]
-- **Lựa chọn 3:** [Phương án tiêu đề trực diện, chuẩn SEO tìm kiếm]
+- **Lựa chọn 1 (Ưu tiên — Story Gap, 51 ký tự):** `3,353 Hamlets Reported. Only 600 Passed Inspection.`
+- **Lựa chọn 2 (Nghịch lý chứng cứ, 54 ký tự):** `Why Building a Strategic Hamlet Didn't Make It Secure`
+- **Lựa chọn 3 (Chuẩn tìm kiếm, 40 ký tự):** `The Strategic Hamlet Program (1962–1963)`
 
 ---
 
@@ -75,21 +76,20 @@ The Episode Research Notes in the description link each major claim to the recor
 ---
 
 ## 4. Thẻ Từ khóa (Tags / Hashtags)
-`[Từ khóa 1]`, `[Từ khóa 2]`, `[Từ khóa 3]`, `[Từ khóa 4]`, `[Từ khóa 5]`
+`Strategic Hamlet Program`, `Vietnam War 1962`, `South Vietnam history`, `Pentagon Papers`, `NARA archival film`
 
 ---
 
 ## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
 
-- **Đối với bản dài (16:9):** `photo-set/thumbnail_16x9.jpg`
-  - Yếu tố thị giác chính: [Chân dung nhân vật hoặc chi tiết cốt lõi trong không gian tương phản cao]
-  - Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ): [CÂU CHỐT TÒ MÒ]
-- **Đối với bản ngắn (9:16 Shorts / Reels):** `photo-set/cover_9x16.jpg`
-  - Khung hình mở đầu bắt mắt, nằm trọn trong vùng an toàn (Vertical Safe Zone)
+- **Đối với bản dài (16:9):** `photo-set/thumbnail_16x9.jpg` (chờ xuất/duyệt ảnh bìa trước khi chuyển Public)
+  - Yếu tố thị giác chính (3 lớp): Nền ảnh chụp hàng rào tre & hào Củ Chi (`VA-06`, tương phản cao, tông tối ấm `Charcoal Black #1C1917`), góc ghép mảnh trang tài liệu *Pentagon Papers* (`VA-16`, `Aged Ivory #EBE7DE`) có vạch gạch nhấn số liệu `3,353 vs. 600`.
+  - Chữ trên ảnh bìa (tối đa 3–4 từ, không lặp lại tiêu đề): **`REPORTED VS. REAL.`** (hoặc **`COUNTED. NOT SAFE.`**)
+- **Đối với bản ngắn (9:16 Shorts / Reels):** Chưa mở ở tập này (`D-141`).
 
 ## 6. CTA và màn hình kết
 
-- **8:50–9:00 · Selected Sources:** Bốn nguồn tóm tắt theo [B20](../05_SCRIPT.md#b20--850910). Dẫn đến Episode Research Notes trong mô tả.
-- **9:00–9:10 · YouTube End Screen:** Nút Subscribe và ô xem Tập 2 khi đã công khai. Nếu Tập 2 chưa công khai, dùng playlist của series khi có. Mốc theo bản dựng kế hoạch, cần đối chiếu khi xuất.
+- **8:07–8:17 (`486.7–496.7 s`) · Selected Sources:** Bốn nguồn tóm tắt (`Decree 11-TTP`, `RAND RM-3208`, `Taylor Memo & FRUS`, `Pentagon Papers IV.B.2`). Dẫn đến Episode Research Notes trong mô tả.
+- **8:17–8:26.73 (`496.7–506.7 s`) · YouTube End Screen:** Nút Subscribe và ô xem Tập 2 (*Episode 2: The Fence Around the Village*) / Playlist series ở nửa phải đã chừa sẵn khung an toàn.
 - **Link nguồn và quy chuẩn:** Đặt ở mô tả. [YouTube Help](https://support.google.com/youtube/answer/6388789?hl=en) quy định End Screen ở 5–20 giây cuối, tối đa bốn phần tử cho video 16:9 và giới hạn liên kết website bên ngoài cho kênh trong YouTube Partner Program.
-- **Kiểm tra khi dựng xong:** Xem độ đọc của thẻ nguồn trên điện thoại, xác nhận nút và link công khai, đồng bộ timecode và credit của tài liệu thực sự xuất hiện.
+- **Kiểm tra khi dựng xong:** Đã kiểm tra trên 43/43 contact sheet và điện thoại thật của Owner (`HG-3` duyệt ngày 2026-11-22).
