@@ -2,7 +2,7 @@
 
 - **Video:** The Strategic Hamlet Program (1962–1963) · Tập 1
 - **Ngày:** 2026-11-22
-- **Trạng thái:** 🟡 Chờ owner đọc thử
+- **Trạng thái:** 🟢 Lời đã qua QG-5 · Chờ chọn và đo giọng sản xuất
 - **Văn bản chuẩn để thử:** [Kịch bản tiếng Anh](05_SCRIPT.md)
 
 ## 1. Cách đọc và cấu hình thử
@@ -38,6 +38,9 @@ Phiên âm dưới đây là gợi ý gần đúng cho giọng tiếng Anh. Khi 
 | piastres | pee-AS-truhz | Đơn vị tiền. |
 | Defense Department | dih-FENS dih-PART-muhnt | Không cần chuyển sang chữ viết tắt. |
 | Pentagon Papers | PEN-tuh-gon PAY-perz | Đọc tách rõ hai từ. |
+| Earl J. Young | erl jay yung | Đọc rõ tên đệm chữ cái J. |
+| Self-Defense Corps | self-dih-FENS kor | Không đọc âm p và s ở cuối Corps. |
+| Republican Youth | rih-PUB-lih-kuhn yooth | Nhấn PUB. |
 | 3.353 và 600 | three thousand three hundred and fifty-three, six hundred | Đọc đủ từ hạn định trước từng số. |
 
 ## 3. Khoảng lặng và điểm nhấn
@@ -83,7 +86,7 @@ Look at the line where the field ends.
 ```text
 [measured, quietly curious]
 
-South Vietnam’s Strategic Hamlet Program made each hamlet a building block of rural security.
+South Vietnam’s Strategic Hamlet Program sought to make each hamlet a building block of rural security.
 
 [pause]
 
@@ -147,7 +150,7 @@ Taylor was describing the later step of approving it.
 
 In the South Vietnamese policy outline, the hamlet was where the government hoped to restore security.
 The idea was that greater security would give the government room to govern and deliver help.
-On the ground, Donnell and Hickey describe changes to where some families lived.
+Donnell and Hickey also describe families in isolated locations being regrouped inside the defensive perimeter.
 The extent varied from place to place.
 
 [pause]
@@ -170,6 +173,12 @@ Those teams also organized work schedules for residents.
 [pause]
 [measured, grounded]
 
+On the security side, the model described in the survey included a Self-Defense Corps unit, supported by Republican Youth warning and guard groups.
+Fortifications varied from one locality to another.
+
+[pause]
+[measured, grounded]
+
 Above the hamlet, the decree gave province chiefs a role in carrying out the program.
 Vietnamese researchers trace that chain through districts and communes.
 
@@ -184,6 +193,7 @@ At the end of that chain were people who were asked for labor and materials.
 [quiet, attentive]
 
 Donnell and Hickey’s account of the work draws on several hamlets in the areas they surveyed.
+This was a small, early survey of selected areas, not a nationwide evaluation.
 The farmers they spoke to told them about their time, their crops and their pay.
 
 [pause]
@@ -214,7 +224,7 @@ Time spent building the hamlet came out of a season that already had work of its
 ```text
 [quiet, investigative]
 
-The researchers recorded two different accounts of how the workers were compensated when they were sent away from home to work.
+In one hamlet, the researchers recorded groups of villagers sent to work in other hamlets, sometimes as far as a hundred kilometres away.
 
 [measured, factual]
 
@@ -285,13 +295,31 @@ The other is Taylor’s estimate of how many met his standard.
 The gap between the numbers is no measure of how many people lived safely.
 ```
 
+### B18
+
+```text
+[measured, factual]
+
+A December telegram from the U.S. Embassy carried a report by provincial representative Earl J. Young on Long An.
+At the end of September, Long An officials had reported two hundred and nineteen hamlets complete and meeting six criteria.
+By November thirtieth, American officials and the new province chief estimated the figure had fallen to about forty-five.
+
+[pause]
+[quiet, reflective]
+
+Young’s report blamed the decline on inadequate government protection.
+Reinforcements often failed to arrive until the following morning.
+The two counts came from different people at different times.
+```
+
 ### B17
 
 ```text
 [calm, analytical]
 
-Years later, the Defense Department looked back at the program in the study now known as the Pentagon Papers.
-The study treated security, local government and services as separate tests.
+Years later, the Defense Department’s study described the program as a sequence.
+It began with clearing insurgents and protecting the population, then moved to government functions and services that might build support.
+It cautioned that physical security was necessary, but not enough on its own.
 
 [pause]
 [quiet, contemplative]
@@ -299,23 +327,6 @@ The study treated security, local government and services as separate tests.
 At Củ Chi, the photograph shows what was built.
 Across the survey area, the field report shows what that work demanded of some farmers.
 How much safer life became at Củ Chi remains harder to establish.
-```
-
-### B18
-
-```text
-[measured, factual]
-
-In Long An in nineteen sixty-three, provincial officials gave their count at the end of September.
-They reported two hundred and nineteen hamlets complete and said those hamlets met six criteria.
-At the end of November, American officials and a new province chief gave an estimate of about forty-five.
-
-[pause]
-[quiet, reflective]
-
-The American official who relayed both figures described a worsening situation in Long An.
-The two counts came from different people at different times.
-To know how the program held up, we have to look at what those local reports can show.
 ```
 
 ### B19

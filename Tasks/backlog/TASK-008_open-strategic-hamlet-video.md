@@ -2,7 +2,7 @@
 
 **Status:** 🟡 In progress
 **Priority:** P2
-**Board:** Tập 1 về Ấp Chiến lược có lời dẫn tiếng Anh và hồ sơ giọng, chờ review Tầng 5.
+**Board:** Tập 1 bản dài tiếng Anh đạt QG-5. Storyboard và kế hoạch âm thanh chờ review Tầng 6.
 **Source:** Owner giao mở video kế tiếp từ thư mục ý tưởng Ấp Chiến lược ngày 2026-11-22.
 **Risk:** 🟢 — Dễ nhầm ba ý tưởng tập phim với ba dự án đã được khởi động.
 **Size:** S — Khởi tạo một hồ sơ và định hướng biên tập sơ bộ.
@@ -34,7 +34,7 @@
 - [x] 4. Owner duyệt hồ sơ bằng chứng để mở Tầng 3 với phương án hình dựa trên đồ họa của kênh (A25, R-34).
 - [x] 5. Owner giao chốt hướng đạo diễn bản dài tại HG-1 (O4, AC5).
 - [x] 6. Owner báo cấu trúc Tầng 4 đạt (O4, AC5).
-- [ ] 7. Owner đọc và review kịch bản tiếng Anh cùng kế hoạch giọng ở Tầng 5 (O4, AC5).
+- [x] 7. Owner đọc và review kịch bản tiếng Anh cùng kế hoạch giọng ở Tầng 5 (O4, AC5).
 
 ## 4. Approach
 
@@ -53,7 +53,7 @@ Kiểm cây thư mục và đường dẫn trong chỉ mục cho tiêu chí 1. �
 
 ## Resume
 
-- **Last verified (2026-11-22):** Đã sửa bản tiếng Anh và 05b theo review 7,8/10. Giữ mở A, làm rõ mô hình và phạm vi khảo sát, bổ sung Long An 1963 và chuyển sang Tập 2. Đo thời lượng toàn bộ lời bằng giọng thử ở khoảng 127 và 141 từ/phút, cập nhật mốc theo lượt chậm. B20 dùng CTA đăng ký theo bản dựng Vịnh Bắc Bộ. Đã bổ sung quy trình công khai chứng cứ CH-9, thẻ nguồn và bản Research Notes cho Tập 1, hướng triển khai cho Tập 2–3. Đã đối chiếu 16 nhịp lời dẫn với 05b và ghi kết quả QG5-CRIT-7, QG5-CRIT-8 vào kịch bản.
-- **Unchecked:** Tiêu chí 7. Chưa nghe và đo bằng giọng sẽ dùng để sản xuất. Quyền ảnh còn mở cho Tầng 6. Research Notes đã có đối chiếu CL-014 và CL-021. Chờ đồng bộ quyền ảnh, timecode bản dựng và link công khai trong Publish Pack.
-- **Blocker:** Owner chưa duyệt lại QG-5.
-- **Next action:** Nghe bản đọc, ghi thời lượng thực tế và điểm cần chỉnh, trình owner khóa bản lời trước khi mở Tầng 6.
+- **Last verified (2026-11-22):** Owner duyệt QG-5 bản dài Anh. Tầng 6 đã có 92 shot, 92 khung xem thử, hai phương án cho mở và cao trào, cùng kế hoạch âm thanh bốn lớp.
+- **Unchecked:** Duyệt lựa chọn mở và cao trào, thử bố cục trên điện thoại và nghe giọng sản xuất. Quyền ảnh lưu trữ còn chờ nếu chọn đưa ảnh vào bản dựng. Đường dẫn công khai và timecode sẽ kiểm ở gói xuất bản.
+- **Blocker:** Chờ owner review Tầng 6.
+- **Next action:** Nhận lựa chọn và ghi chú qua trang storyboard, xử lý ở Tầng 6 rồi trình lại trước khi sang QG-7.

@@ -1,68 +1,131 @@
-# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape)
+# 06b — Thiết kế âm thanh · Bản dài tiếng Anh
 
 <!-- SCHEMA: AUDIO_DESIGN_V2 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** The Strategic Hamlet Program (`strategic-hamlet-program-1962-1963`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Video:** The Strategic Hamlet Program (1962–1963) · Tập 1
+- **Ngày:** 2026-11-22
+- **Trạng thái:** 🟡 Kế hoạch chờ duyệt hình và nghe chọn
+- **Căn cứ:** [Storyboard](06_VISUAL_STORYBOARD.md) · [Giọng đọc](en/05b_VOICE_PRODUCTION.md)
 
----
+## 1. Bốn lớp
 
-## 1. Định hướng Không gian Âm thanh (Soundscape Philosophy)
+| Lớp | Thiết kế |
+| :--- | :--- |
+| VO | Lời Anh đã duyệt ở Tầng 5. Giữ 16 beat và cue diễn xuất; canh lại theo bản đọc thật. Giọng gần, rõ phụ âm; cỡ âm lượng nhất quán qua những đoạn có nhạc. |
+| BGM | BGM-08 nhạc dây thưa vào ở hồ sơ chính sách, thoát trước lời thuật. BGM-11 đưa vào sau khi trở về bờ ruộng và dứt trong thẻ nguồn. −24 dB dưới lời là mốc thử khi có giọng. |
+| Ambience | SFX-25 dưới các đoạn hồ sơ. Nền gió đồng tự tạo ở mở và khi trở về Củ Chi, mức khẽ. Đây là âm thanh thiết kế. |
+| Foley | SFX-28, một tiếng giấy ở điểm chuyển văn kiện, ngắn và đặt dưới lời nếu có. Không dùng Foley để diễn cú lật hai số. |
 
-- **Bản sắc âm thanh (Sonic Identity):** Không gian âm thanh điện ảnh tài liệu 4 lớp hoàn chỉnh: sâu lắng, chân thực, giữ nhịp thở tự nhiên của bối cảnh lịch sử.
-- **Quy chuẩn Khoảng lặng (Strategic Silence vs Dead Air):**
-  - Tuyệt đối tránh "Dead Air" (mất âm thanh hoàn toàn 0 dBFS) khiến người xem tưởng lỗi mạng hoặc nền tảng gắn cờ lỗi phát.
-  - Khi có khoảng lặng kịch tính (Negative Space): **Tắt hoàn toàn giọng đọc (VO) và nhạc nền (BGM), nhưng vẫn duy trì lớp Âm thanh Môi trường (Ambience / Room Tone)** ở mức khẽ (-38 dB đến -32 dB, chuẩn khuyến nghị -36 dB). Giữ khoảng lặng này từ 1.0 đến 2.5 giây.
+Mục tiêu bản xuất **−14 LUFS ±1** và **true peak ≤ −1 dBTP**. Mức cue là mốc phối dự kiến. Chờ đo khi có bản dựng.
 
----
+## 2. Khoảng lặng và phần kết
 
-## 2. Kế hoạch Âm thanh 4 Lớp Chi tiết (Four-Layer Audio Plan)
-
-### Lớp 1: Giọng đọc (Voiceover — VO)
-<!-- REQUIRED: VO_PARAMS -->
-- Mức âm lượng: -14 dB đến -12 dB True Peak.
-- Sidechain ducking: Tự động hạ âm lượng BGM xuống thêm -4 dB đến -6 dB khi có giọng đọc.
-
-### Lớp 2: Nhạc nền (BGM Track Plan)
-<!-- REQUIRED: BGM_TRACKS_TABLE -->
-| Đoạn thời gian | Đoạn kịch bản (Sequence) | Tên bản nhạc (BGM Track) | Tính chất âm nhạc & Năng lượng | Âm lượng khi không có VO | Âm lượng khi có VO | Chuyển nhạc (Transition) |
-| :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| 0:00 - 1:30 | SEQ-01: Mở đầu | `BGM-01_intro_theme.mp3` | Drone tĩnh lặng, kỳ ảo, đặt vấn đề | -18 dB | -24 dB | Crossfade 2.0s sang SEQ-02 |
-| 1:30 - 3:45 | SEQ-02: Thâm nhập | `BGM-02_discovery.mp3` | Dàn dây / piano, nhịp độ khám phá | -16 dB | -22 dB | Giảm dần tại điểm thắt |
-| 3:45 - 6:30 | SEQ-03: Xung đột | `BGM-03_tension.mp3` | Bộ gõ trầm dồn dập, căng thẳng tăng dần | -14 dB | -20 dB | Cắt đột ngột (Cut to silence) ở cao trào |
-| 6:30 - 8:00 | SEQ-04: Cao trào | `BGM-04_climax.mp3` | Giao hưởng mở rộng, bùng nổ nhận thức | -14 dB | -19 dB | Giảm dần nhường chỗ cho kết luận |
-| 8:00 - 9:30 | SEQ-05: Dư ba | `BGM-05_contemplation.mp3` | Solo cello trầm lắng, chiêm nghiệm | -20 dB | -26 dB | Fade out chậm 4.0s về 0 |
-
-### Lớp 3: Âm thanh Môi trường & Không gian (Ambience / Drone / Room Tone)
-<!-- REQUIRED: AMBIENCE_TABLE -->
-| Đoạn thời gian | Loại không gian âm thanh | Tệp âm thanh nguồn | Mức âm lượng | Ghi chú & Tác dụng |
-| :---: | :--- | :--- | :---: | :--- |
-| Toàn bộ video | Tiếng gió rừng nhẹ / Room tone phòng lưu trữ | `ambience_room_tone.wav` | -36 dB | Giữ không gian sống động, chống hiện tượng Dead Air |
-| SEQ-01 & 02 | Tiếng côn trùng nhiệt đới / Tiếng mưa xa | `ambience_tropical_forest.wav` | -32 dB | Tạo cảm xúc cô độc và hoài niệm |
-| SEQ-03 (Xung đột) | Tiếng cơ khí âm u / Tiếng gió lạnh rít | `ambience_industrial_low.wav` | -30 dB | Đẩy cao cảm giác ngột ngạt, đe dọa |
-
-### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues)
-<!-- REQUIRED: SFX_TABLE -->
-| Thời điểm | Khớp Shot | Tên hiệu ứng âm thanh | Tệp nguồn | Tác dụng tâm lý |
-| :---: | :---: | :--- | :--- | :--- |
-| 0:02 | S01 | Tiếng kim loại ngân sâu hoặc chuông trầm | `sfx_deep_impact.wav` | Đánh thức sự chú ý của người xem |
-| 1:28 | S05 | Khoảng lặng kịch tính (VO & BGM tắt, chỉ còn Room Tone) | — | Tạo điểm nhấn trước câu hỏi bước ngoặt (1.5s) |
-| 3:46 | S12 | Tiếng rè máy vô tuyến truyền tin quân sự | `sfx_radio_squelch.wav` | Báo hiệu biến cố bùng nổ |
-| 7:28 | S25 | Tiếng thở phào hoặc tiếng chuông vang xa | `sfx_resonance_bell.wav` | Giải tỏa căng thẳng sau cú lật nhận thức |
-
----
-
-## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications)
-
-<!-- REQUIRED: MASTERING_SPECS_TABLE -->
-| Kênh âm thanh | Mức âm lượng chuẩn (Target RMS / Peak) | Thiết lập xử lý âm thanh |
+| Beat | Mốc | Xử lý |
 | :--- | :--- | :--- |
-| **Giọng đọc (Voiceover)** | -14 dB đến -12 dB True Peak | EQ cắt tần số thấp (<80Hz), nén Compressor nhẹ |
-| **Nhạc nền (BGM)** | -24 dB đến -18 dB khi có lời đọc | Sidechain Ducking tự động hạ âm khi có tiếng người |
-| **Môi trường (Ambience)** | -36 dB đến -30 dB liên tục | Giữ nền tĩnh, không để trống sóng âm |
-| **Hiệu ứng (SFX)** | -16 dB đến -10 dB tùy điểm nhấn | Cắt dải tần 1kHz–3kHz để không đè vào giọng đọc |
-| **Tổng thể xuất bản (Master)** | **-14 LUFS (±1.0 LUFS)** | True Peak $\le$ -1.0 dBFS (chuẩn YouTube/Reels) |
+| B02 | 0:16–0:17,5 | Tắt VO và nhạc. Giữ mỏng nền gió, khoảng −36 dBFS. |
+| B12 | 5:15–5:17 | Tắt VO, BGM và Foley. Giữ SFX-25 khoảng −36 dBFS. |
+| B16 | 7:06–7:08 | VO dừng, nhạc đã rút, giữ SFX-25 khoảng −36 dBFS cho người xem đọc hai nhãn. |
+| B20a | 8:50–9:00 | Selected Sources. VO dừng ở B19, fade đuôi BGM-11 trong khoảng 3 giây, room tone rút chậm. |
+| B20b | 9:00–9:10 | End Screen. Không VO, không hiệu ứng nút. Nền không gian tắt dần ở cuối. |
+
+## 3. Cue theo shot
+
+| Shot | Mốc | VO | BGM | Nền | Foley |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| S01 | 0:00 - 0:05 | B01 theo 05b | — | Thiết kế mới: gió đồng −36 dBFS | — |
+| S02 | 0:05 - 0:11 | B01 theo 05b | — | Thiết kế mới: gió đồng −36 dBFS | — |
+| S03 | 0:11 - 0:16 | B01 theo 05b | — | Thiết kế mới: gió đồng −36 dBFS | — |
+| S04 | 0:16 - 0:17.5 | — | — | Thiết kế mới: gió đồng −36 dBFS | — |
+| S05 | 0:17.5 - 0:22.5 | B03 theo 05b | — | SFX-25, −36 dBFS | — |
+| S06 | 0:22.5 - 0:27.5 | B03 theo 05b | — | SFX-25, −36 dBFS | — |
+| S07 | 0:27.5 - 0:32 | B03 theo 05b | — | SFX-25, −36 dBFS | — |
+| S08 | 0:32 - 0:38 | B04 theo 05b | — | SFX-25, −36 dBFS | — |
+| S09 | 0:38 - 0:43 | B04 theo 05b | — | SFX-25, −36 dBFS | — |
+| S10 | 0:43 - 0:49 | B04 theo 05b | — | SFX-25, −36 dBFS | — |
+| S11 | 0:49 - 0:54 | B04 theo 05b | — | SFX-25, −36 dBFS | — |
+| S12 | 0:54 - 1:00 | B04 theo 05b | — | SFX-25, −36 dBFS | — |
+| S13 | 1:00 - 1:05 | B05 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S14 | 1:05 - 1:13 | B05 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S15 | 1:13 - 1:18 | B05 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S16 | 1:18 - 1:23 | B05 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S17 | 1:23 - 1:31 | B05 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S18 | 1:31 - 1:36 | B05 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S19 | 1:36 - 1:41 | B06 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | SFX-28 −26 dB, một tiếng lật giấy |
+| S20 | 1:41 - 1:50 | B06 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S21 | 1:50 - 1:55 | B06 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S22 | 1:55 - 2:00 | B06 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S23 | 2:00 - 2:08 | B06 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S24 | 2:08 - 2:14 | B06 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S25 | 2:14 - 2:20 | B06 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S26 | 2:20 - 2:26 | B07 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S27 | 2:26 - 2:32 | B07 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S28 | 2:32 - 2:39 | B07 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S29 | 2:39 - 2:45 | B07 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S30 | 2:45 - 2:51 | B07 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S31 | 2:51 - 2:58 | B07 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S32 | 2:58 - 3:04 | B07 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S33 | 3:04 - 3:10 | B07 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S34 | 3:10 - 3:16 | B08 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S35 | 3:16 - 3:23 | B08 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S36 | 3:23 - 3:29 | B08 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S37 | 3:29 - 3:36 | B08 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S38 | 3:36 - 3:42 | B08 theo 05b | BGM-08, −24 dB dưới VO | SFX-25, −36 dBFS | — |
+| S39 | 3:42 - 3:48 | B09 theo 05b | — | SFX-25, −36 dBFS | — |
+| S40 | 3:48 - 3:54 | B09 theo 05b | — | SFX-25, −36 dBFS | — |
+| S41 | 3:54 - 3:59 | B09 theo 05b | — | SFX-25, −36 dBFS | — |
+| S42 | 3:59 - 4:05 | B09 theo 05b | — | SFX-25, −36 dBFS | — |
+| S43 | 4:05 - 4:12 | B10 theo 05b | — | SFX-25, −36 dBFS | — |
+| S44 | 4:12 - 4:18 | B10 theo 05b | — | SFX-25, −36 dBFS | — |
+| S45 | 4:18 - 4:25 | B10 theo 05b | — | SFX-25, −36 dBFS | — |
+| S46 | 4:25 - 4:32 | B10 theo 05b | — | SFX-25, −36 dBFS | — |
+| S47 | 4:32 - 4:38 | B10 theo 05b | — | SFX-25, −36 dBFS | — |
+| S48 | 4:38 - 4:45 | B10 theo 05b | — | SFX-25, −36 dBFS | — |
+| S49 | 4:45 - 4:50 | B11 theo 05b | — | SFX-25, −36 dBFS | — |
+| S50 | 4:50 - 4:58 | B11 theo 05b | — | SFX-25, −36 dBFS | — |
+| S51 | 4:58 - 5:03 | B11 theo 05b | — | SFX-25, −36 dBFS | — |
+| S52 | 5:03 - 5:08 | B11 theo 05b | — | SFX-25, −36 dBFS | — |
+| S53 | 5:08 - 5:15 | B11 theo 05b | — | SFX-25, −36 dBFS | — |
+| S54 | 5:15 - 5:17 | — | — | SFX-25, −36 dBFS | — |
+| S55 | 5:17 - 5:23 | B13 theo 05b | — | SFX-25, −36 dBFS | — |
+| S56 | 5:23 - 5:29 | B13 theo 05b | — | SFX-25, −36 dBFS | — |
+| S57 | 5:29 - 5:35 | B13 theo 05b | — | SFX-25, −36 dBFS | — |
+| S58 | 5:35 - 5:42 | B13 theo 05b | — | SFX-25, −36 dBFS | — |
+| S59 | 5:42 - 5:48 | B13 theo 05b | — | SFX-25, −36 dBFS | — |
+| S60 | 5:48 - 5:54 | B13 theo 05b | — | SFX-25, −36 dBFS | — |
+| S61 | 5:54 - 6:00 | B13 theo 05b | — | SFX-25, −36 dBFS | — |
+| S62 | 6:00 - 6:05 | B14 theo 05b | — | SFX-25, −36 dBFS | SFX-28 −26 dB, một tiếng lật giấy |
+| S63 | 6:05 - 6:13 | B14 theo 05b | — | SFX-25, −36 dBFS | — |
+| S64 | 6:13 - 6:18 | B14 theo 05b | — | SFX-25, −36 dBFS | — |
+| S65 | 6:18 - 6:23 | B14 theo 05b | — | SFX-25, −36 dBFS | — |
+| S66 | 6:23 - 6:30 | B14 theo 05b | — | SFX-25, −36 dBFS | — |
+| S67 | 6:30 - 6:35 | B15 theo 05b | — | SFX-25, −36 dBFS | — |
+| S68 | 6:35 - 6:43 | B15 theo 05b | — | SFX-25, −36 dBFS | — |
+| S69 | 6:43 - 6:48 | B15 theo 05b | — | SFX-25, −36 dBFS | — |
+| S70 | 6:48 - 6:53 | B15 theo 05b | — | SFX-25, −36 dBFS | — |
+| S71 | 6:53 - 7:01 | B15 theo 05b | — | SFX-25, −36 dBFS | — |
+| S72 | 7:01 - 7:06 | B15 theo 05b | — | SFX-25, −36 dBFS | — |
+| S73 | 7:06 - 7:08 | — | — | SFX-25, −36 dBFS | — |
+| S74 | 7:08 - 7:14 | B17 theo 05b | — | SFX-25, −36 dBFS | SFX-28 −26 dB, một tiếng lật giấy |
+| S75 | 7:14 - 7:19 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S76 | 7:19 - 7:24 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S77 | 7:24 - 7:30 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S78 | 7:30 - 7:36 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S79 | 7:36 - 7:41 | B17 theo 05b | — | SFX-25, −36 dBFS | — |
+| S80 | 7:41 - 7:47 | B18 theo 05b | — | SFX-25, −36 dBFS | SFX-28 −26 dB, một tiếng lật giấy |
+| S81 | 7:47 - 7:53 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S82 | 7:53 - 7:59 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S83 | 7:59 - 8:06 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S84 | 8:06 - 8:12 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S85 | 8:12 - 8:18 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S86 | 8:18 - 8:24 | B18 theo 05b | — | SFX-25, −36 dBFS | — |
+| S87 | 8:24 - 8:29 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S88 | 8:29 - 8:38 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S89 | 8:38 - 8:44 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S90 | 8:44 - 8:50 | B19 theo 05b | BGM-11, vào mỏng rồi tắt | Thiết kế mới: gió đồng −36 dBFS | — |
+| S91 | 8:50 - 9:00 | — | Đuôi BGM-11, fade hết | SFX-25, −36 dBFS | — |
+| S92 | 9:00 - 9:10 | — | — | SFX-25, −36 dBFS | — |
+
+### 3b. Âm cần tạo
+
+| ID | Thời lượng | Shot | Spec |
+| :--- | :--- | :--- | :--- |
+| AMB-FIELD | 18 giây, nối vòng | S01–S04, S87–S90 | Quiet open-field air, light neutral wind brushing low dry vegetation, no people, machinery, shots, music or distinct animal calls. Seamless loop, no sudden gusts. Tự tạo theo quy chuẩn ngách. |

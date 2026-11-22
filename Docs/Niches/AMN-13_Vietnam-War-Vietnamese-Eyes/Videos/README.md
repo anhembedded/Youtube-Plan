@@ -18,7 +18,7 @@ Khởi tạo theo [mẫu video của hệ thống](../../../Documentary-System/n
 
 | Video | Phạm vi | Trạng thái |
 | :--- | :--- | :--- |
-| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Bản dài tiếng Anh chờ [review Tầng 5](strategic-hamlet-program-1962-1963/long/en/05_SCRIPT.md) |
+| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Bản dài tiếng Anh qua QG-5, chờ [review Tầng 6](strategic-hamlet-program-1962-1963/long/en/06_VISUAL_STORYBOARD_review.html) |
 | [The Fence Around the Village](the-fence-around-the-village/01_EDITORIAL_DIRECTION.md) | Tập 2 · Đời sống cư dân · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
 | [Who Controlled the Village?](who-controlled-the-village/01_EDITORIAL_DIRECTION.md) | Tập 3 · Kết quả chiến lược · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
 

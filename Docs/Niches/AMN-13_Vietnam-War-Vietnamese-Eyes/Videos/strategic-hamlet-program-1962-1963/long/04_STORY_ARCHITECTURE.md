@@ -38,7 +38,7 @@ Hồ sơ đối chiếu của kênh hiện gồm hai phiên bản Vịnh Bắc B
 | B05 · SEQ-02 | 1:00–1:36 | Bài toán bảo vệ và kiểm soát dân cư trong đề xuất của Thompson và đánh giá Hilsman. Phân rõ hai điểm nhìn. | Hiểu mục tiêu an ninh | F-02, F-03 |
 | B06 · SEQ-02 | 1:36–2:20 | Sắc lệnh 11-TTP ngày 3/2/1962. Phân định việc lập ủy ban và giao soạn kế hoạch. Mốc tháng 8 theo Taylor nếu cần làm rõ trình tự. | Hiểu quyết định của chính quyền | F-01, F-04, I-09 |
 | B07 · SEQ-02 | 2:20–3:10 | Cụ thể hóa mục tiêu an ninh qua sắp xếp nơi ở và bộ máy quản trị ở cấp ấp trong khảo sát. | Nắm logic chính sách | I-01, I-14 |
-| B08 · SEQ-02 | 3:10–3:42 | Đội tái thiết có nhân sự y tế và tín dụng nông nghiệp. Nối phân công tỉnh, huyện và xã với công dân cư phải góp. | Hình dung nơi chính sách chạm đất | F-04, I-08, I-10, I-14 |
+| B08 · SEQ-02 | 3:10–3:42 | Bổ sung thành phần phòng thủ địa phương (Self-Defense Corps, Thanh niên Cộng hòa cảnh giới, công sự) cùng đội tái thiết có nhân sự y tế, tín dụng nông nghiệp và chuỗi phân công tỉnh, huyện, xã. | Hình dung cơ chế an ninh và nơi chính sách chạm đất | F-04, I-08, I-10, I-14 |
 | B09 · SEQ-03 | 3:42–4:05 | Đặt phạm vi khảo sát ở nhiều ấp. Nhắc giới hạn về liên hệ giữa người được khảo sát và loạt ảnh Củ Chi. | Đổi điểm nhìn về cư dân | F-05, I-10, U-01 |
 | B10 · SEQ-03 | 4:05–4:45 | Chi phí công lao động và thời gian dành cho mùa vụ. Khoảng 45–90 ngày nếu cần lượng hóa, chỉ cho một số ấp được báo cáo và có nghỉ Tết. | Cảm nhận chi phí | I-10 |
 | B11 · SEQ-03 | 4:45–5:15 | Khác biệt giữa lời quan chức và lời người dân về khoản trả công, như nhóm khảo sát thuật lại. Giữ nguyên xuất xứ của từng lời thuật. | Nhận diện xung đột chứng cứ | I-10 |
@@ -47,8 +47,8 @@ Hồ sơ đối chiếu của kênh hiện gồm hai phiên bản Vịnh Bắc B
 | B14 · SEQ-04 | 6:00–6:30 | Đặt bản ghi nhớ Taylor vào tháng 11/1962. Xác định chủ thể đánh giá và nhóm ấp được báo cáo hoàn thành. | Đọc nguồn trong ngữ cảnh | I-06 |
 | B15 · SEQ-04 | 6:30–7:06 | Gọi tên trang bị, công sự, lực lượng an ninh và bộ máy quản trị trong ước tính của Taylor. Giữ nhãn riêng cho hai con số. | Nhận ra hai phép đếm | I-06 |
 | B16 · SEQ-04 | 7:06–7:08 | Khoảng lặng 2 giây. Ngắt lời, hạ sâu nhạc và giữ nền nhẹ. | Đọc lại hai nhãn | I-06 |
-| B17 · SEQ-04 | 7:08–7:41 | Định danh nghiên cứu hồi cứu Pentagon Papers. Nối ba tiêu chí trong nghiên cứu với giới hạn chứng cứ ở Củ Chi. | Hiểu vì sao cần tiêu chí khác nhau | I-10, I-13, H-01 |
-| B18 · SEQ-05 | 7:41–8:24 | Long An, cuối tháng 9 và cuối tháng 11/1963. Minh họa ảnh hưởng của người đánh giá, thời điểm và tiêu chí đến số ấp được ghi nhận. | Trả lời câu hỏi mở đầu | I-06, I-07 |
+| B18 · SEQ-04 | 7:08–7:50 | Long An cuối năm 1963 (báo cáo Earl J. Young): đối chiếu 219 ấp tháng 9 với ước tính khoảng 45 vào 30/11 và nguyên nhân bảo vệ/chi viện yếu. | Kiểm chứng khoảng cách báo cáo và thực địa năm 1963 | I-06, I-07 |
+| B17 · SEQ-05 | 7:50–8:24 | Định danh nghiên cứu hồi cứu Pentagon Papers (1969) về trình tự ba giai đoạn và giới hạn của an ninh vật chất; nối về Củ Chi. | Hiểu vì sao an ninh vật chất chưa đủ | I-10, I-13, H-01 |
 | B19 · SEQ-05 | 8:24–8:50 | Về bờ ruộng, chốt câu hỏi của Tập 1, rồi chuyển bằng lời sang trải nghiệm cư dân ở Tập 2. | Chấp nhận mức độ chắc chắn | F-05, I-06, I-13 |
 | B20 · SEQ-05 | 8:50–9:10 | Thẻ Selected Sources 10 giây, sau đó là màn hình kết 10 giây với CTA đăng ký và giới thiệu Tập 2. Chọn điểm đến theo §0.6 của series. | Giữ dư âm | — |
 

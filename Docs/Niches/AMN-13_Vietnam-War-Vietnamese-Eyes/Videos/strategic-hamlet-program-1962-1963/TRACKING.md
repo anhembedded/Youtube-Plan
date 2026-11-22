@@ -27,7 +27,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản dài EN (`long/en`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | 🟡 [Đã sửa theo review, chờ duyệt lại QG-5](long/en/05_SCRIPT.md) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS (QG-5)](long/en/05_SCRIPT.md) | 🟡 [Storyboard và âm thanh chờ review](long/en/06_VISUAL_STORYBOARD_review.html) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | 🟢 [Owner giao chốt hướng (HG-1)](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](long/04_STORY_ARCHITECTURE.md) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 ---
