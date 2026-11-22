@@ -20,18 +20,32 @@
 
 ## 2. Phần Mô tả Video (Video Description)
 
-**Bản nháp tiếng Anh để chép vào YouTube.** Trước khi đăng, thay ba chỗ giữ chỗ bằng URL công khai của [Episode Research Notes](Episode-Research-Notes.md), [Editorial Standards](../../../../../Channel/Editorial-Standards.md) và [Corrections & Updates của kênh](../../../../../Channel/Corrections-and-Updates.md). Đồng bộ credit và timecode theo bản dựng. Áp dụng cùng bố cục cho Tập 2–3 với nguồn và liên kết riêng từng tập.
+**Bản tiếng Anh hoàn chỉnh để copy-paste thẳng vào YouTube Studio.** Ba URL công khai dưới đây đã được đẩy lên kho nguồn mở riêng của kênh (`Where-They-Stood-Vietnam-War`) và đồng bộ timecode chương theo bản dựng `8:26` cuối cùng.
 
 ```text
 The Strategic Hamlet Program (1962–1963)
 
 Why did South Vietnam reorganize rural communities into strategic hamlets? This documentary examines the program’s objectives, design, implementation and early results through contemporary documents and historical research.
 
+CHAPTERS
+0:00 - The Fence and Ditch at Củ Chi
+0:14 - Episode Intro: The Strategic Hamlet Program
+0:56 - Planning for Rural Security and Government
+1:30 - Decree 11-TTP: Establishing the Committees
+2:04 - Defense, Local Government & Population Control
+3:53 - Workdays, Farm Labor & Tobacco Crop Losses
+4:42 - Distant Labor & Disputed Wages
+5:06 - Different Layouts in Vĩnh Long
+5:34 - 3,353 Reported vs. Taylor’s 600 Estimate
+6:23 - Long An in 1963: 219 Built, Only 45 Viable
+7:10 - The Pentagon Papers Retrospective
+7:43 - Closing Question & Selected Sources
+
 SOURCES & RESEARCH
 
 Episode Research Notes
 Full references, links to the records, where they are used in the film, and what they can establish:
-[PUBLIC RESEARCH NOTES LINK]
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/episodes/ep01-strategic-hamlet-program-1962-1963/Episode-Research-Notes.md
 
 Selected Primary Sources
 • Republic of Vietnam, Decree 11-TTP, 3 February 1962. FRUS editorial note: https://history.state.gov/historicaldocuments/frus1961-63v02/d46
@@ -46,23 +60,24 @@ Secondary Research
 
 VISUAL SOURCES
 
-Archival photographs, maps and other visual materials are credited in the film and documented in the Episode Research Notes.
+Archival photographs, maps and film footage (NARA NAIDs 28773, 28774, 5890494; Truman Library / Gardiner Papers) are credited on screen and documented in the Episode Research Notes.
 
 EDITORIAL STANDARDS
 
 How we research, verify, attribute and correct historical information:
-[EDITORIAL STANDARDS LINK]
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Editorial-Standards.md
 
 CORRECTIONS & UPDATES
 
 Any significant corrections or updates to this episode will be recorded here:
-[CORRECTIONS LINK]
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Corrections-and-Updates.md
 
 ABOUT THIS CHANNEL
 
 Where They Stood: Vietnam War explores the Vietnam War through Vietnamese people, historical decisions and the realities of the conflict.
 
 An independent historical documentary project. Any institutional affiliation will be disclosed where relevant.
+Narration recorded with an AI voice.
 ```
 
 ---
