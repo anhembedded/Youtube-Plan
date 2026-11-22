@@ -2,7 +2,7 @@
 
 **Status:** 🟡 In progress
 **Priority:** P2
-**Board:** Tập 1 đã mở VP-014_en ở Tầng 8. Timeline nháp đã có, chờ giọng sản xuất.
+**Board:** Tập 1 đã có bản cắt thô VP-014_en dài 8:23 để owner xem.
 **Source:** Owner giao mở video kế tiếp từ thư mục ý tưởng Ấp Chiến lược ngày 2026-11-22.
 **Risk:** 🟢 — Dễ nhầm ba ý tưởng tập phim với ba dự án đã được khởi động.
 **Size:** S — Khởi tạo một hồ sơ và định hướng biên tập sơ bộ.
@@ -53,7 +53,7 @@ Kiểm cây thư mục và đường dẫn trong chỉ mục cho tiêu chí 1. �
 
 ## Resume
 
-- **Last verified (2026-11-22):** Owner duyệt chuyển Tầng 8. Tạo VP-014_en với 16 cảnh, 92 khung bố cục và xuất 18 khung thử. Đã đồng bộ 16 nhịp chỉ dẫn giọng theo bộ tag Vịnh Bắc Bộ và nhấn chất documentary cinematic ở 12 nhịp. Đã nhận ba take gió, gắn take #1 và hai SFX kho vào VP-014_en, chạy thử cấu hình với giọng kỹ thuật tạm.
-- **Unchecked:** Giọng, phụ đề đồng bộ, hình và take âm thanh sản xuất. Kiểm QG-8 và HG-3 còn chờ bản cắt.
-- **Blocker:** Đã nhận 15 tệp giọng cho 16 nhịp có lời. Cần xác nhận đoạn thiếu hoặc tệp chứa hai nhịp trước khi nối giọng.
-- **Next action:** Nhận đoạn giọng còn thiếu hoặc chỉ dẫn tệp gộp, đối chiếu thứ tự, canh phụ đề và timeline rồi xuất bản cắt. AMB-FIELD take #1, SFX-25 và SFX-28 đã gắn vào project.
+- **Last verified (2026-11-22):** Owner bổ sung B06. Đã ráp 16 nhịp, tạo 147 phụ đề thô, xuất MP4 8:23 ở 672 × 378 và kiểm ảnh mẫu thẻ nguồn và màn hình kết. Vidkit đo −14.5 LUFS và −1.0 dBTP.
+- **Unchecked:** Nghe giọng và bản phối, rà 13 cue nhanh, sáu chuyển cảnh gần đen và các đoạn giữ hình. Kiểm tư liệu đang chờ quyền, QG-8 và HG-3.
+- **Blocker:** Chờ owner duyệt bản cắt thô. Quyền sử dụng của tư liệu đang chờ xác minh.
+- **Next action:** Nhận góp ý của owner, chỉnh bản dựng, xuất 1080p rồi nghiệm thu QG-8 và HG-3.

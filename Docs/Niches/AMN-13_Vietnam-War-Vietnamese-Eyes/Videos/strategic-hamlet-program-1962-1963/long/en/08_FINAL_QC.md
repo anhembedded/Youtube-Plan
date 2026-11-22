@@ -8,9 +8,9 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
 - **Project:** [VP-014_en](../../produce/VP-014_en/README.md)
-- **Tệp xuất bản:** Chưa xuất. Chờ giọng sản xuất và khớp timeline.
+- **Tệp xuất bản:** Chờ bản 1080p. Đã có MP4 bản cắt thô 8:22.73 trong thư mục build của project.
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Sign-off)**
-- **Kết luận:** 🟡 Đã mở Tầng 8, chưa có bản dựng để QC <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
+- **Kết luận:** 🟡 Đã có bản cắt thô, chờ QC bản phát hành <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
 
 ---
 
@@ -19,11 +19,11 @@
 <!-- REQUIRED: VISUAL_SPECS_TABLE -->
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Độ phân giải (Resolution)** | 1080p hoặc 4K (1920x1080 cho dài, 1080x1920 cho ngắn) | 1080x1920 (Bản ngắn 9:16) / 1920x1080 (Bản dài) | 🟢 Đạt |
-| **Tốc độ khung hình (FPS)** | 24 fps / 30 fps / 60 fps ổn định, không drop frame | 30 fps ổn định | 🟢 Đạt |
-| **Bộ giải mã (Codec)** | H.264 / AAC trong container `.mp4` | H.264 High Profile, AAC 320kbps | 🟢 Đạt |
-| **Chất lượng hình ảnh** | Hình ảnh sắc nét, không vỡ hạt, chuyển động mượt | Đã kiểm tra từng shot; không giật lag | 🟢 Đạt |
-| **Vùng an toàn giao diện (Safe Zone)** | Phụ đề và chi tiết quan trọng không bị nút Like, Comment của nền tảng che khuất | Đã kiểm tra lớp phủ UI YouTube Shorts / Reels | 🟢 Đạt |
+| **Độ phân giải (Resolution)** | 1080p hoặc 4K (1920x1080 cho dài, 1080x1920 cho ngắn) | 672 × 378 ở bản thô | 🟡 Chờ bản 1080p |
+| **Tốc độ khung hình (FPS)** | 24 fps / 30 fps / 60 fps ổn định, không drop frame | 30 fps ở bản thô | 🟡 Chờ bản cuối |
+| **Bộ giải mã (Codec)** | H.264 / AAC trong container `.mp4` | H.264/AAC trong MP4 bản thô | 🟡 Chờ bản cuối |
+| **Chất lượng hình ảnh** | Hình ảnh sắc nét, không vỡ hạt, chuyển động mượt | Vidkit gắn cờ sáu chuyển cảnh gần đen và bốn đoạn giữ hình; đã xem ảnh mẫu | 🟡 Cần xem bản dựng |
+| **Vùng an toàn giao diện (Safe Zone)** | Phụ đề và chi tiết quan trọng không bị nút Like, Comment của nền tảng che khuất | Chờ kiểm trên giao diện YouTube 16:9 | 🟡 Chờ kiểm |
 
 ---
 
@@ -32,11 +32,11 @@
 <!-- REQUIRED: AUDIO_SPECS_TABLE -->
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | -14.2 LUFS | 🟢 Đạt |
-| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | -1.2 dBFS | 🟢 Đạt |
-| **Đồng bộ âm hình (A/V Sync)** | Khớp tiếng động/tiếng nói trong phạm vi $\pm$1 frame | Hoàn toàn khớp | 🟢 Đạt |
-| **Khoảng lặng & Room Tone** | Giữ Room Tone khẽ (-36 dB) trong khoảng lặng; không Dead Air | Đã kiểm tra spectrogram âm thanh | 🟢 Đạt |
-| **Độ trong trẻo (Clarity)** | Không có tiếng rè, nổ lách tách hoặc mất tiếng đột ngột | Đã nghe kiểm tra trên tai nghe tham chiếu | 🟢 Đạt |
+| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | −14.5 LUFS ở bản thô | 🟡 Chờ đo bản cuối |
+| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | −1.0 dBTP ở bản thô | 🟡 Chờ đo bản cuối |
+| **Đồng bộ âm hình (A/V Sync)** | Khớp tiếng động/tiếng nói trong phạm vi $\pm$1 frame | Đã canh theo mốc giọng và phụ đề; cần kiểm khi xem | 🟡 Chờ kiểm |
+| **Khoảng lặng & Room Tone** | Giữ Room Tone khẽ (-36 dB) trong khoảng lặng; không Dead Air | Vidkit ghi nhận không có khoảng lặng ngoài ngưỡng trong phần lời | 🟡 Chờ nghe |
+| **Độ trong trẻo (Clarity)** | Không có tiếng rè, nổ lách tách hoặc mất tiếng đột ngột | Chờ nghe bản phối đầy đủ | 🟡 Chờ nghe |
 
 ---
 

@@ -18,7 +18,7 @@ Khởi tạo theo [mẫu video của hệ thống](../../../Documentary-System/n
 
 | Video | Phạm vi | Trạng thái |
 | :--- | :--- | :--- |
-| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Owner đã duyệt Tầng 6. [QG-7 PASS](strategic-hamlet-program-1962-1963/long/07_REVIEW_REPORT.md) · Đã mở [VP-014_en](strategic-hamlet-program-1962-1963/produce/VP-014_en/README.md) · Chờ giọng |
+| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Owner đã duyệt Tầng 6. [QG-7 PASS](strategic-hamlet-program-1962-1963/long/07_REVIEW_REPORT.md) · Đã mở [VP-014_en](strategic-hamlet-program-1962-1963/produce/VP-014_en/README.md) · Bản cắt thô 8:23 |
 | [The Fence Around the Village](the-fence-around-the-village/01_EDITORIAL_DIRECTION.md) | Tập 2 · Đời sống cư dân · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
 | [Who Controlled the Village?](who-controlled-the-village/01_EDITORIAL_DIRECTION.md) | Tập 3 · Kết quả chiến lược · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
 
@@ -31,4 +31,4 @@ Cách kết và CTA dùng chung cho ba tập nằm ở [định hướng series 
 | VP-011 | `gulf-of-tonkin-1964` | en | [`gulf-of-tonkin-1964/produce/VP-011_en/`](gulf-of-tonkin-1964/produce/VP-011_en/README.md) | just made by `video-new`, not built |
 | VP-012 | `gulf-of-tonkin-1964` | long en | [`gulf-of-tonkin-1964/produce/VP-012_en/`](gulf-of-tonkin-1964/produce/VP-012_en/README.md) | Bản dựng chuẩn 27 beat thuần tư liệu đã xuất `build/gulf-of-tonkin-1964.mp4` và 46 contact sheets |
 | VP-013 | `gulf-of-tonkin-1964` | long en (A/B AI visual) | [`gulf-of-tonkin-1964/produce/VP-013_en/`](gulf-of-tonkin-1964/produce/VP-013_en/README.md) | Bản dựng đối chiếu A/B tích hợp 14 tranh minh họa AI (`VA-81`..`VA-94`) và hiệu ứng động, đã xuất `build/gulf-of-tonkin-1964.mp4` |
-| VP-014 | `strategic-hamlet-program-1962-1963` | en | [`strategic-hamlet-program-1962-1963/produce/VP-014_en/`](strategic-hamlet-program-1962-1963/produce/VP-014_en/README.md) | 16 cảnh, 92 bố cục nháp, chờ giọng sản xuất |
+| VP-014 | `strategic-hamlet-program-1962-1963` | en | [`strategic-hamlet-program-1962-1963/produce/VP-014_en/`](strategic-hamlet-program-1962-1963/produce/VP-014_en/README.md) | 16 cảnh, 92 bố cục, bản cắt thô 8:23 |

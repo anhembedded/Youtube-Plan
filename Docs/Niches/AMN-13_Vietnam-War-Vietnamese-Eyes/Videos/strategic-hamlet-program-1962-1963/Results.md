@@ -6,4 +6,4 @@ Chưa có số phút của owner cho Tầng 1. Chưa có bản phát hành hoặ
 
 ## Tầng 8 · 2026-11-22
 
-Đã khởi tạo [VP-014_en](produce/VP-014_en/README.md). Vidkit xuất 18 khung với mốc thử. Chưa có bản cắt để đo thời lượng và mức âm.
+Đã xuất bản cắt thô [VP-014_en](produce/VP-014_en/README.md). FFprobe đo 502.73 giây, 672 × 378, 30 fps, H.264/AAC. Vidkit đo −14.5 LUFS và −1.0 dBTP. Bản dựng phát hành chờ QG-8 và HG-3.

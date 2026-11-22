@@ -14,7 +14,8 @@
     "voice": "../../long/en/produce/voice_en.wav",
     "subtitles": "../../long/en/produce/subtitles_en.srt",
     "images": "layout-assets",
-    "sounds": "sound-assets"
+    "sounds": "sound-assets",
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
   },
   "output": "build"
 }
