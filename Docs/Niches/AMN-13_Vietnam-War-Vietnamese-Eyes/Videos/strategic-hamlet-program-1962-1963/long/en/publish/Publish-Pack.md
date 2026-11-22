@@ -80,11 +80,20 @@ The Episode Research Notes in the description link each major claim to the recor
 
 ---
 
-## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
+## 5. Ba Cặp Tiêu đề & Thumbnail A/B/C Testing (YouTube Studio Test & Compare)
 
-- **Đối với bản dài (16:9):** `photo-set/thumbnail_16x9.jpg` (chờ xuất/duyệt ảnh bìa trước khi chuyển Public)
-  - Yếu tố thị giác chính (3 lớp): Nền ảnh chụp hàng rào tre & hào Củ Chi (`VA-06`, tương phản cao, tông tối ấm `Charcoal Black #1C1917`), góc ghép mảnh trang tài liệu *Pentagon Papers* (`VA-16`, `Aged Ivory #EBE7DE`) có vạch gạch nhấn số liệu `3,353 vs. 600`.
-  - Chữ trên ảnh bìa (tối đa 3–4 từ, không lặp lại tiêu đề): **`REPORTED VS. REAL.`** (hoặc **`COUNTED. NOT SAFE.`**)
+**Đối chiếu chuẩn thực tế (checked 2026-11-22):**
+1. **Kênh tài liệu thực tế trên YouTube:** `Real Time History` (5.8M), `Our History` (3.3M), `Johnny Harris` (2.9M, `youtube.com/watch?v=COqq7862wcU`), `PBS` (1.2M), `Best Documentary` (3.8M) — đều dùng 0–4 từ cỡ đại, nền B&W/sepia tương phản cao với điểm nhấn vàng/đỏ, nhãn góc trên trái và **chừa trống hoàn toàn góc phải dưới** để không đè tem thời lượng (`8:26`).
+2. **Tham chiếu trực tiếp tập trước (`gulf-of-tonkin-1964/photo-set/`):** Kế thừa trọn bộ nhận diện 3 slot (`thumbnail_1_2-men-became-2-ships.jpg`, `thumbnail_2_300-shells-no-enemy.jpg`, `thumbnail_3_one-real-one-phantom.jpg`), dùng 100% ảnh/văn bản lưu trữ gốc của tập (`VA-06`, `VA-07`, `VA-08`, `VA-09`, `VA-16`, không dùng ảnh AI).
+
+| Thứ tự thử (Slot) | Tiêu đề ghép cặp (`≤ 60` ký tự) | Thumbnail JPG (`1920 × 1080`) | Ý tưởng thị giác |
+| :---: | :--- | :--- | :--- |
+| **Slot 1 (A — Mặc định)** | `3,353 Hamlets Reported. Only 600 Passed Inspection.` | [3,353 ONLY 600 REAL?](./thumbnail_1_3353-vs-600.jpg) | Kế thừa mẫu `2 MEN BECAME 2 SHIPS`: huy hiệu đỏ `STRATEGIC HAMLETS · 1962`, tiêu đề chữ trắng + ô vàng `ONLY` + đỏ `600 REAL?`, thẻ tài liệu nghiêng `FRUS II · DOC. 319` (`3,353 HAMLETS` ➔ `UNDER 600`), nền công sự Củ Chi `VA-08`. |
+| **Slot 2 (B — Nghịch lý)** | `Why Building a Strategic Hamlet Didn't Make It Secure` | [COUNTED. NOT SAFE?](./thumbnail_2_counted-not-safe.jpg) | Kế thừa mẫu `300 SHELLS NO ENEMY?`: cổng ấp Xóm Huế `VA-07` nhuộm sepia tối khói bên trái, chữ lớn `COUNTED. / NOT SAFE?` trắng & vàng bên phải, chừa góc phải dưới sạch cho `8:26`. |
+| **Slot 3 (C — Chia đôi Xé giấy)** | `The Strategic Hamlet Program (1962–1963)` | [219 BUILT. ONLY 45 LEFT.](./thumbnail_3_219-claimed-45-left.jpg) | Kế thừa mẫu `ONE REAL. ONE PHANTOM.`: đường xé giấy dọc chia đôi tương phản `SEPT 1962 · LONG AN` (`219 BUILT.`) với `2 MONTHS LATER` (`ONLY 45 LEFT.`). |
+
+- **Bản mặc định thư mục publish:** [thumbnail_16x9.jpg](./thumbnail_16x9.jpg) (đồng bộ với Slot 1).
+- **Bản lưu trữ gốc `photo-set/`:** [photo-set/thumbnail_16x9.jpg](../../../photo-set/thumbnail_16x9.jpg) (kèm đủ cả 3 slot trong `photo-set/`).
 - **Đối với bản ngắn (9:16 Shorts / Reels):** Chưa mở ở tập này (`D-141`).
 
 ## 6. CTA và màn hình kết

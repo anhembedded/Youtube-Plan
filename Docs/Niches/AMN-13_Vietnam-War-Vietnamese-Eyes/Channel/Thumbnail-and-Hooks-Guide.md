@@ -82,3 +82,10 @@ Quy tắc sống còn của bản dọc: **Vùng an toàn (Vertical Safe Zone)**
 - **Thumbnail đưa ra CÂU ĐỐ / NGHỊCH LÝ:** `IT NEVER HAPPENED.`
 - **Tiêu đề đưa ra NGỮ CẢNH & HẬU QUẢ:** `The Declassified Cable That Fabricated a War`
 - **Kết quả tâm lý:** Khán giả tự hỏi: *"Cái gì chưa từng xảy ra? Tại sao một bức điện lại dựng nên cả một cuộc chiến?"* -> **Tỉ lệ nhấp (CTR) tăng vọt.**
+
+---
+
+## 4. Quy chuẩn Bắt buộc Khi Xuất bản Mọi Tập Mới (`publish-video`)
+
+1. **Khảo sát video thực tế trên YouTube trước khi chốt Title & Thumbnail:** Không thiết kế theo phỏng đoán chung chung; trợ lý bắt buộc phải mở/tìm trực tiếp các video tài liệu chiến tranh Việt Nam / cùng đề tài đang chạy thật trên YouTube (`Real Time History`, `Johnny Harris`, `Our History`, `PBS`, `The Life Guide`, v.v.) và đối chiếu lại bộ `photo-set/` của tập trước (`gulf-of-tonkin-1964`) để chọn bố cục, bảng màu, số chữ (0–4 từ) và tránh đè góc phải dưới (vùng tem thời lượng `MM:SS`).
+2. **Thumbnail là một bước bắt buộc trong pha xuất bản (`publish-video`):** Mỗi tập dài 16:9 tiếng Anh phải xuất đủ **3 phương án Thumbnail A/B/C (`1920 × 1080`)** cho *YouTube Studio Test & Compare* (kèm `thumbnail_16x9.jpg` mặc định theo Slot 1) vào cả `photo-set/` và `long/en/publish/` bằng tư liệu ảnh/văn bản lưu trữ sạch quyền của chính tập phim (không dùng ảnh AI).
