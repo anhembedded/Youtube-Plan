@@ -65,6 +65,7 @@ FX_FIELDS = (
     ("FX-26", ("darken", "desaturate", "tint", "tint_strength", "edge")),
     ("FX-27", ("center", "rings", "period", "max_radius", "colour", "peak", "width", "edge")),
     ("FX-28", ("total", "lit", "first", "step", "box", "colour", "gap", "grow", "edge")),
+    ("FX-29", ("eyebrow", "title", "subtitle", "x", "y", "size", "edge")),
 )
 
 

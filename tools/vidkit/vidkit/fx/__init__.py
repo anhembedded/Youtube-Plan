@@ -20,6 +20,8 @@ from .impl.dateline import Dateline
 from .impl.column_canvas import ColumnCanvas
 from .impl.column_card_painter import ColumnCardPainter
 from .impl.document_highlight import DocumentHighlight
+from .impl.editorial_card_painter import EditorialCardPainter
+from .impl.editorial_title import EditorialTitle
 from .impl.end_card import EndCard
 from .impl.mini_map import MiniMap
 from .impl.object_caption import ObjectCaption
@@ -49,5 +51,5 @@ from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["ArtilleryFlash", "BareCardPainter", "CellGrid", "NightGrade", "SonarRings", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
+__all__ = ["ArtilleryFlash", "BareCardPainter", "CellGrid", "NightGrade", "SonarRings", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EditorialCardPainter", "EditorialTitle", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
            "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "Wipe"]

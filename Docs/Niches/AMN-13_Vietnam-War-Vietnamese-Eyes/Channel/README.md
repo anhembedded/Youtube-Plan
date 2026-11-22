@@ -12,7 +12,7 @@
 | | |
 | :--- | :--- |
 | **Mục đích** | Lưu trữ tập trung và có cấu trúc toàn bộ thông tin nhận diện thương hiệu, thiết kế hình ảnh (Avatar, Banner, Watermark), tiêu chuẩn biên tập, đạo đức tư liệu và cài đặt kỹ thuật cho kênh YouTube độc lập của ngách AMN-13 |
-| **Cấu trúc thư mục** | 1. [`README.md`](README.md) (Chỉ mục chung)<br>2. [`Identity-and-Profile.md`](Identity-and-Profile.md) (`CH-1`..`CH-3`: Tên kênh, Handle, Khẩu hiệu, Avatar, Banner, Mô tả chuẩn)<br>3. [`Platform-Settings.md`](Platform-Settings.md) (`CH-4`, `CH-5`: Cài đặt kỹ thuật kênh, Từ khóa SEO, Mặc định tải lên)<br>4. [`Editorial-and-Trust.md`](Editorial-and-Trust.md) (`CH-6`..`CH-12` & `AX-1`..`AX-10`: Hai trục nội dung, hai hệ thống kể chuyện, House Style, Dấu hiệu tin cậy, Bản đồ, Âm thanh)<br>5. [`Art/`](Art/) (Kho lưu trữ đồ họa nhận diện chuẩn và bản mẫu thị giác 16:9) |
+| **Cấu trúc thư mục** | 1. [`README.md`](README.md) (Chỉ mục chung)<br>2. [`Identity-and-Profile.md`](Identity-and-Profile.md) (`CH-1`..`CH-3`: Tên kênh, Handle, Khẩu hiệu, Avatar, Banner, Mô tả chuẩn)<br>3. [`Platform-Settings.md`](Platform-Settings.md) (`CH-4`, `CH-5`: Cài đặt kỹ thuật kênh, Từ khóa SEO, Mặc định tải lên)<br>4. [`Editorial-and-Trust.md`](Editorial-and-Trust.md) (`CH-6`..`CH-12` & `AX-1`..`AX-10`: Hai trục nội dung, hai hệ thống kể chuyện, House Style, Dấu hiệu tin cậy, Bản đồ, Âm thanh)<br>5. [`FX-Catalogue.md`](FX-Catalogue.md) (Danh mục hiệu ứng & màn hình dùng chung riêng của ngách `AMN-13`: `FX-29`, HUD `editorial`, preset `FX-08` `CH-12`)<br>6. [`Art/`](Art/) (Kho lưu trữ đồ họa nhận diện chuẩn và bản mẫu thị giác 16:9) |
 
 ---
 

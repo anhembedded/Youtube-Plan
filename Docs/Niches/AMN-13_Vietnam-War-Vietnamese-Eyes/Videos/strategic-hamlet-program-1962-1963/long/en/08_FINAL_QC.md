@@ -8,7 +8,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
 - **Project:** [VP-014_en](../../produce/VP-014_en/README.md)
-- **Tệp xuất bản:** Bản dựng 1080p hoàn chỉnh chờ HG-3 `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` (`502.70 s` / `8:22.70`, `206,086,086` bytes, `sha256_12: 17fe950e7f32`; nằm trong `.gitignore` theo D-056). Tệp phụ đề mềm `build/strategic-hamlet-program-1962-1963_CC_youtube.srt` đã đổi tên/tách khỏi tên `.mp4` để trình phát chỉ hiển thị một lớp phụ đề cháy cứng. Hai tệp đối chiếu `build/strategic-hamlet-program-1962-1963_draft.mp4` và `build/Cuchi-opening-preview.mp4` được giữ nguyên.
+- **Tệp xuất bản:** Bản dựng 1080p hoàn chỉnh chờ HG-3 `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` (`502.73 s` / `15.082` khung hình, `201,935,685` bytes, `sha256_12: abab0327a0d9`; nằm trong `.gitignore` theo D-056). Tệp phụ đề mềm `build/strategic-hamlet-program-1962-1963_CC_youtube.srt` đã đổi tên/tách khỏi tên `.mp4` để trình phát chỉ hiển thị một lớp phụ đề cháy cứng. Hai tệp đối chiếu `build/strategic-hamlet-program-1962-1963_draft.mp4` và `build/Cuchi-opening-preview.mp4` được giữ nguyên.
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Sign-off)**
 - **Kết luận:** 🟡 Chờ duyệt (HG-3) <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
 
@@ -20,9 +20,9 @@
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- | :---: |
 | **Độ phân giải (Resolution)** | 1080p hoặc 4K (1920x1080 cho dài, 1080x1920 cho ngắn) | `1920 × 1080` (bản dựng chính 1080p `--quality final --workers 8`) | 🟢 Đạt |
-| **Tốc độ khung hình (FPS)** | 24 fps / 30 fps / 60 fps ổn định, không drop frame | `30 fps` (`r_frame_rate=30/1`, 15.077 khung hình) | 🟢 Đạt |
+| **Tốc độ khung hình (FPS)** | 24 fps / 30 fps / 60 fps ổn định, không drop frame | `30 fps` (`r_frame_rate=30/1`, 15.082 khung hình) | 🟢 Đạt |
 | **Bộ giải mã (Codec)** | H.264 / AAC trong container `.mp4` | H.264 (`yuv420p`, `bt709`) / AAC (`48 kHz`, `stereo`), không có nhãn C2PA | 🟢 Đạt |
-| **Chất lượng hình ảnh & Phụ đề** | Sắc nét, không vỡ hạt, chuyển động mượt, phụ đề <= 20 cps & >= 0.8 s | **`0` FLAG**: `VI-1` PASS (`none` — 0 điểm tối `>= 0.1 s`), `VI-2` PASS (`none` — 0 đoạn đơ hình `>= 1.5 s`), `VI-3` PASS (`frames=15077 swings=56 windows=none`), `MO-0` PASS (`15077`), `MO-8` (`55 cuts, median 6.4 s`), `MO-9` (`median 3.89, p95 8.72`), `MO-10` REVIEW (`493 s, 9 s` — khớp màn hình kết không lời). Phụ đề một lớp duy nhất (`147` cue). Đã loại bỏ hoàn toàn slide tĩnh nền đen, bố cục 2 cột thừa và ảnh AI; thay bằng 16 clip gốc NARA `Unrestricted`, hộp kính tối mờ `FX-07` (`corner_radius: 8, panel_opacity: 0.85`) và 4 bản đồ động chuẩn `CH-12`. | 🟢 Đạt máy đo · 🟡 Chờ kiểm quyền NARA |
+| **Chất lượng hình ảnh & Phụ đề** | Sắc nét, không vỡ hạt, chuyển động mượt, phụ đề <= 20 cps & >= 0.8 s | **`0` FLAG**: `VI-1` PASS (`none` — 0 điểm tối `>= 0.1 s`), `VI-2` PASS (`none` — 0 đoạn đơ hình `>= 1.5 s`), `VI-3` PASS (`frames=15082 swings=57 windows=none`), `MO-0` PASS (`15082`), `MO-8` (`55 cuts, min 0.3, median 6.4`), `MO-9` (`3.85, 8.89`), `MO-10` REVIEW (`493 s, 9 s` — khớp màn hình kết không lời). Phụ đề một lớp duy nhất (`147` cue). Đã loại bỏ hoàn toàn slide tĩnh nền đen, bố cục 2 cột thừa và ảnh AI; thay bằng 16 clip gốc NARA `Unrestricted`, màn hình mở tập `FX-29` (`Proposal B`: letterbox `2.39:1` + `SFX-12`), HUD chữ nhật tối mờ không viền (`card_style: "editorial"`) và 4 bản đồ động chuẩn `CH-12`. | 🟢 Đạt máy đo · 🟡 Chờ kiểm quyền NARA |
 | **Vùng an toàn giao diện (Safe Zone)** | Phụ đề và chi tiết quan trọng không bị nút Like, Comment của nền tảng che khuất | Thẻ Nguồn Chọn lọc (`B20a`, `482.7–492.7 s`) tách riêng khỏi YouTube End Screen (`B20b`, `492.7–502.7 s`), chừa vùng Playlist/Next Episode và Subscribe ở bên phải; toàn bộ `FX-07` đặt tách dưới nhãn nguồn `FX-19`; chờ kiểm thực tế trên điện thoại | 🟡 Chờ kiểm |
 
 ---
@@ -32,11 +32,11 @@
 <!-- REQUIRED: AUDIO_SPECS_TABLE -->
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | `−14.6 LUFS` (LRA `3.4 LU`, đạt ngưỡng `-14 ± 1.0`) | 🟢 Đạt |
-| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | `−1.3 dBTP` | 🟢 Đạt |
+| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | `−14.9 LUFS` (LRA `3.5 LU`, đạt ngưỡng `-14 ± 1.0`) | 🟢 Đạt |
+| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | `−1.6 dBTP` | 🟢 Đạt |
 | **Đồng bộ âm hình (A/V Sync)** | Khớp tiếng động/tiếng nói trong phạm vi $\pm$1 frame | Toàn bộ 16 cảnh đồng bộ theo mốc từ `Kit-script_long_en.md` và `subtitles_en.srt`; chờ owner nghe đối chiếu | 🟡 Chờ kiểm |
-| **Khoảng lặng & Room Tone** | Giữ Room Tone khẽ (-36 dB) trong khoảng lặng; không Dead Air | `AU-4` PASS (`none` silence `>= 0.8 s` trong phần lời), `AU-5` PASS (`0.00 s`); có `AMB-FIELD` (`-17`), `SFX-25` (`-17`), `SFX-28` (`-14`) | 🟢 Đạt máy đo · 🟡 Chờ nghe |
-| **Độ trong trẻo (Clarity)** | Không có tiếng rè, nổ lách tách hoặc mất tiếng đột ngột | Đủ 5 chặng BGM theo D-138 (`BGM-08` mở `below_db: 13` ở SC-1..4, `BGM-19` take 1 `13` ở SC-5..8, `BGM-19b` take 3 `12` ở SC-9..11, `BGM-09` `13` ở SC-13..17, `BGM-11` `12` ở SC-19); chờ owner nghe kiểm bản phối | 🟡 Chờ nghe |
+| **Khoảng lặng & Room Tone** | Giữ Room Tone khẽ (-36 dB) trong khoảng lặng; không Dead Air | `AU-4` PASS (`none` silence `>= 0.8 s` trong phần lời), `AU-5` PASS (`0.00 s`); có `AMB-FIELD` (`-17`), `SFX-25` (`-17`), `SFX-28` (`-14`), `SFX-12` (`-14`) | 🟢 Đạt máy đo · 🟡 Chờ nghe |
+| **Độ trong trẻo (Clarity)** | Không có tiếng rè, nổ lách tách hoặc mất tiếng đột ngột | Đủ 5 chặng BGM theo D-138 đồng nhất `below_db: 8` (`BGM-08` ở SC-1..4, `BGM-19` take 1 ở SC-5..8, `BGM-19b` take 3 ở SC-9..11, `BGM-09` ở SC-13..17, `BGM-11` ở SC-19); chờ owner nghe kiểm bản phối | 🟡 Chờ nghe |
 
 ### Kiểm quyền & Xuất xứ Tư liệu (còn mở trước HG-3 / công bố)
 

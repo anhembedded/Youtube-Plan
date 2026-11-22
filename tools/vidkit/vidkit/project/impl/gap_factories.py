@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 from vidkit.core import VidkitError
-from vidkit.fx import CellGrid, NightGrade, SonarRings
+from vidkit.fx import CellGrid, EditorialTitle, NightGrade, SonarRings
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -11,7 +11,7 @@ from ..models.video_build import SceneScope
 from .factory_helpers import span_of
 from .scene_file_reader import parse_layer_spec
 
-__all__ = ["CellGridFactory", "NightGradeFactory", "SonarRingsFactory", "options_of"]
+__all__ = ["CellGridFactory", "EditorialTitleFactory", "NightGradeFactory", "SonarRingsFactory", "options_of"]
 
 
 def options_of(spec: BaseLayerSpec | dict, scope: SceneScope, numbers: tuple[str, ...] = (), pairs: tuple[str, ...] = (), colours: tuple[str, ...] = ()) -> dict:
@@ -78,3 +78,20 @@ class CellGridFactory(LayerFactory):
         if "lit" in raw:
             opts["lit"] = int(raw["lit"]) if isinstance(raw["lit"], (int, float)) else [int(v) for v in raw["lit"]]
         return CellGrid(span_of(spec, scope), **opts)
+
+
+class EditorialTitleFactory(LayerFactory):
+    """FX-29: full-bleed documentary opening title lower-third with gradient scrim and bronze rule."""
+
+    def make(self, spec: BaseLayerSpec | dict, scope: SceneScope) -> Layer:
+        if isinstance(spec, dict):
+            spec = parse_layer_spec(spec)
+        raw = spec.extra
+        title = str(raw.get("title", ""))
+        if not title:
+            raise VidkitError("the FX-29 entry has no `title`", scene=scope.name, fix="add `title` to the entry")
+        opts = options_of(spec, scope, numbers=("x", "y", "edge"))
+        if "size" in raw:
+            opts["size"] = int(raw["size"])
+        return EditorialTitle(title, span_of(spec, scope), eyebrow=str(raw.get("eyebrow", "")),
+                              subtitle=str(raw.get("subtitle", "")), **opts)

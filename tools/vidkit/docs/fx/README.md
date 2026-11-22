@@ -45,6 +45,7 @@ Cột "Loại": `motion` (đưa hệ số phóng theo thời gian cho lớp ản
 | FX-26 | Night grade | `NightGrade` | overlay | có | đã cài | — |
 | FX-27 | Sonar rings | `SonarRings` | overlay | có | đã cài | — |
 | FX-28 | Cell grid | `CellGrid` | overlay | có | đã cài | — |
+| FX-29 | Editorial title | `EditorialTitle` | overlay | có | đã cài | — |
 
 Ghi chú (VK-81): FX-26 đến FX-28 và các khóa mới của FX-05, FX-07/09/10, FX-15, FX-24, FX-25 vá bảy chỗ thiếu thấy khi xem trước AMN-13 bản dài tiếng Anh: `panel: false` (thẻ chỉ chữ), FX-05 trên khung hình (không cần ảnh), FX-24 `ring` và không cần camera, FX-15 `cursor`, FX-25 `horizon` (nhãn minh họa bắt buộc). Cách dùng ở [USAGE](../USAGE.md); khung mẫu ở [demos/fx/gap_frames](../../demos/fx/gap_frames).
 

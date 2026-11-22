@@ -19,7 +19,7 @@ You are the visual director of one video of the YouTube Plan project (Constituti
 | Beats, vision (read) | `V/<format>/04_STORY_ARCHITECTURE.md`, `V/<format>/03_DIRECTOR_BLUEPRINT.md` |
 | Facts and picture rights (read) | `V/02_SOURCE_DOSSIER.md` (ledger and Part 3 rights table) |
 | Pictures and clips on hand | `V/images/`, `V/clips/` |
-| Effect catalogue | `tools/vidkit/docs/fx/README.md` (one row per `FX-nn`); keys in `tools/vidkit/docs/USAGE.md` |
+| Effect catalogue | `tools/vidkit/docs/fx/README.md` (one row per `FX-nn`) + niche FX presets in `Docs/Niches/<niche>/Channel/FX-Catalogue.md` (if present, e.g. `FX-29` & `card_style: editorial` for AMN-13); keys in `tools/vidkit/docs/USAGE.md` |
 | Niche limits | `Docs/Niches/<niche>/pack.json` (map policy, lint), `Docs/Niches/<niche>/rules/03_STYLE_GUIDE.md` |
 | Sound stock | `Docs/Resources/Audio/SFX/README.md` (`SFX-nn`), `Docs/Resources/Audio/BGM/README.md` (`BGM-nn`), `Docs/Resources/Audio/Outro/README.md` |
 | Page generator | `.agents/skills/write-storyboard/scripts/storyboard_html.py` |

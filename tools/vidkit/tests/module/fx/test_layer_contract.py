@@ -6,7 +6,7 @@ from tests.contracts import check_samples
 from tests.fakes.doubles import FakeCamera, FakeMapSource, flat_footage, make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
-from vidkit.fx import (ArtilleryFlash, CellGrid, NightGrade, SonarRings, Dateline, DocumentHighlight, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
+from vidkit.fx import (ArtilleryFlash, CellGrid, NightGrade, SonarRings, Dateline, DocumentHighlight, EditorialTitle, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.core import PillowFrameBlender, SmoothStep
 from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch, TimedLayer
@@ -41,6 +41,7 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            DocumentHighlight: lambda: DocumentHighlight(CAMERA, [HighlightMark(BOX, start=0.2, kind="underline")], SPAN),
            ArtilleryFlash: lambda: ArtilleryFlash([0.9], SPAN),
            NightGrade: lambda: NightGrade(SPAN), SonarRings: lambda: SonarRings(SPAN), CellGrid: lambda: CellGrid(SPAN, total=59, lit=6),
+           EditorialTitle: lambda: EditorialTitle("The Strategic Hamlet Program", SPAN, eyebrow="EPISODE 01 · 1962–1963", subtitle="Defense · Local Government · Services"),
            TimedLayer: lambda: TimedLayer(TextLayer("Timed", SPAN), MonotonicStopwatch(), MemoryLayerProfiler()),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 

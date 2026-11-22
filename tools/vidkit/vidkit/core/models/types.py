@@ -99,8 +99,8 @@ class Theme:
     source_today: Colour = (84, 102, 86)
 
     def __post_init__(self) -> None:
-        if self.card_style not in ("panel", "label"):
-            raise VidkitError(f"card_style must be 'panel' or 'label', got '{self.card_style}'", fix="use 'panel' or 'label'")
+        if self.card_style not in ("panel", "label", "editorial"):
+            raise VidkitError(f"card_style must be 'panel', 'label' or 'editorial', got '{self.card_style}'", fix="use 'panel', 'label' or 'editorial'")
         if self.map_style not in ("paper", "dark", "glass"):
             raise VidkitError(f"unknown map_style {self.map_style!r}", fix="use 'paper', 'dark' or 'glass'")
         if self.corner_radius < 0:

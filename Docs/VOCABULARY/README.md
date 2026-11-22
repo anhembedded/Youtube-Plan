@@ -102,6 +102,8 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 | **Chỉnh màu đêm (FX-26)** | Hiệu ứng hạ sáng, giảm màu và phủ tông lạnh lên những lớp đã vẽ trước nó (`NightGrade`, VK-81), để ảnh ban ngày thành cảnh đêm mà không thêm gì vào ảnh. |
 | **Vòng sonar (FX-27)** | Hiệu ứng các vòng tròn lan từ một điểm của khung và mờ dần, không cần ảnh hay camera (`SonarRings`, VK-81). |
 | **Lưới ô (FX-28)** | Hiệu ứng lưới `total` ô vuông trong đó `lit` ô sáng lần lượt, đồ họa của một phép đếm (`CellGrid`, VK-81); vị trí ô sáng không mang nghĩa. |
+| **Tiêu đề điện ảnh (FX-29)** | Màn hình tựa tập 2.39:1 với hai dải letterbox, viền đồng mảnh, chữ serif căn giữa (`EditorialTitle`). |
+| **Thẻ biên tập (`editorial`)** | Kiểu vẽ thẻ không viền bo tròn, dùng nền chữ nhật mờ và vạch đồng trên đầu (`EditorialCardPainter`) cho `card_style: "editorial"`. |
 | **Thẻ không khung (`panel: false`)** | Thẻ chữ FX-07, FX-09, FX-10 chỉ vẽ chữ, không khung giấy (`BareCardPainter`, VK-81). |
 | **Bố cục hai cột (FX-06 `layout: columns`, thẻ `column`)** | Hai ảnh của FX-06 đứng cạnh nhau với vạch chia dọc, hoặc một thẻ chữ nằm trong một cột của khung (`ColumnCardPainter`, `ColumnCanvas`, VK-58); hai thẻ `left` và `right` đứng cạnh nhau. Nhấn FX-24 trong khung chia là `marks` của FX-06. |
 | **Chú thích đặt cạnh vật thể (FX-22 `at`)** | Chú thích FX-22 đặt bằng điểm `at` của khung và `align`, trong vùng an toàn, cỡ chữ đọc được trên điện thoại (VK-74). |

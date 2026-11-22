@@ -35,7 +35,8 @@
   "sound_levels": {
     "AMB-FIELD": -17,
     "SFX-25": -17,
-    "SFX-28": -14
+    "SFX-28": -14,
+    "SFX-12": -14
   },
   "scenes": [
     {
@@ -132,7 +133,7 @@
       ],
       "music": {
         "id": "BGM-08",
-        "below_db": 13,
+        "below_db": 8,
         "fade": [
           0.5,
           1.0
@@ -155,6 +156,21 @@
           ]
         },
         {
+          "fx": "FX-29",
+          "span": [
+            0.0,
+            {
+              "say": "How would"
+            }
+          ],
+          "eyebrow": "WHERE THEY STOOD  ·  EPISODE I",
+          "title": "THE STRATEGIC HAMLET PROGRAM",
+          "subtitle": "1962 – 1963  |  Defense · Local Government · Services",
+          "x": 0.5,
+          "y": 0.5,
+          "size": 70
+        },
+        {
           "fx": "FX-19",
           "span": [
             0.0,
@@ -166,40 +182,9 @@
           "badge": "ARCHIVAL PHOTO",
           "country": "",
           "text": "Củ Chi Inauguration · 3 Mar 1962 · NARA 348663363 (Rights pending)",
-          "y": 0.036,
+          "y": 0.018,
           "x": 0.04,
           "size": 26
-        },
-        {
-          "fx": "FX-07",
-          "span": [
-            0.0,
-            {
-              "say": "How would"
-            }
-          ],
-          "column": [
-            0.04,
-            0.56
-          ],
-          "y": 0.58,
-          "size": 32,
-          "opacity": 0.92,
-          "panel": true,
-          "lines": [
-            {
-              "text": "EPISODE 1 · 1962–1963",
-              "style": "accent"
-            },
-            {
-              "text": "THE STRATEGIC HAMLET PROGRAM",
-              "style": "title"
-            },
-            {
-              "text": "Defense · Local Government · Services",
-              "style": "body"
-            }
-          ]
         },
         {
           "fx": "FX-02",
@@ -262,6 +247,10 @@
             0.2,
             0.3
           ]
+        },
+        {
+          "id": "SFX-12",
+          "at": 0.0
         }
       ],
       "cameras": {
@@ -871,7 +860,7 @@
       ],
       "music": {
         "id": "BGM-19",
-        "below_db": 13,
+        "below_db": 8,
         "fade": [
           1.2,
           1.2
@@ -2627,7 +2616,7 @@
       ],
       "music": {
         "id": "BGM-19b",
-        "below_db": 12,
+        "below_db": 8,
         "fade": [
           1.2,
           1.5
@@ -3427,7 +3416,7 @@
       ],
       "music": {
         "id": "BGM-09",
-        "below_db": 13,
+        "below_db": 8,
         "fade": [
           1.5,
           1.5
@@ -4685,6 +4674,201 @@
               "style": "body"
             }
           ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_cuchi",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Củ Chi · 3 Mar 1962 · NARA 348663381 (Rights pending)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 26
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "In Củ Chi"
+            },
+            "end"
+          ],
+          "column": [
+            0.5,
+            0.97
+          ],
+          "y": 0.18,
+          "size": 29,
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "WHAT WAS BUILT vs. FARMER DEMANDS",
+              "style": "accent"
+            },
+            {
+              "text": "RAND RM-3208-ARPA (EARLY 1962)",
+              "style": "title"
+            },
+            {
+              "style": "rule"
+            },
+            {
+              "text": "45–90 days unpaid labor in surveyed cases",
+              "style": "body"
+            },
+            {
+              "text": "Contributed bamboo · Disputed crop damage & pay",
+              "style": "body"
+            }
+          ]
         }
       ],
       "sfx": [
@@ -4948,7 +5132,7 @@
       ],
       "music": {
         "id": "BGM-11",
-        "below_db": 12,
+        "below_db": 8,
         "fade": [
           1.5,
           3.0
@@ -4978,5 +5162,10 @@
   "join": {
     "fx": "FX-11",
     "seconds": 0.0
-  }
+  },
+  "loudness": {
+    "lufs": -14.2,
+    "true_peak_db": -2.0
+  },
+  "music_below_db": 8
 }

@@ -5,7 +5,7 @@ import dataclasses
 from typing import Any
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
-from vidkit.fx import (ArtilleryFlash, BareCardPainter, CardPainter, DarkMapStyle, DetailGrid, DocumentHighlight, FootageLayer, GridCell, HighlightMark, Timeline, ImageLayer, InfoCard, LabelCardPainter, LabelCardStyle, Loupe, MapJourney, MapPlate, MapStyle, MicroPush, PanelCardPainter, PanelCardStyle, PanTiltReveal, PaperMapStyle, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
+from vidkit.fx import (ArtilleryFlash, BareCardPainter, CardPainter, DarkMapStyle, DetailGrid, DocumentHighlight, EditorialCardPainter, FootageLayer, GridCell, HighlightMark, Timeline, ImageLayer, InfoCard, LabelCardPainter, LabelCardStyle, Loupe, MapJourney, MapPlate, MapStyle, MicroPush, PanelCardPainter, PanelCardStyle, PanTiltReveal, PaperMapStyle, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -16,7 +16,7 @@ from ..models.video_build import SceneScope
 from .card_factory import CardFactory
 from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, ObjectCaptionFactory, SourceTagFactory
 from .entry_source_lines import paired_sources
-from .gap_factories import CellGridFactory, NightGradeFactory, SonarRingsFactory, options_of
+from .gap_factories import CellGridFactory, EditorialTitleFactory, NightGradeFactory, SonarRingsFactory, options_of
 from .plate_options import map_style_named, plate_options
 from .factory_helpers import box_of, highlight_mark, lookup, need, span_of, two_of
 from .scene_file_reader import parse_layer_spec
@@ -375,13 +375,13 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
                            ("FX-06", SplitFactory), ("FX-15", TimelineFactory), ("FX-16", GridFactory), ("FX-17", FootageFactory),
                            ("FX-18", TrackFactory), ("FX-21", EndCardFactory), ("FX-22", ObjectCaptionFactory), ("FX-23", MiniMapFactory),
                            ("FX-24", DocumentHighlightFactory), ("FX-25", ArtilleryFlashFactory), ("FX-26", NightGradeFactory), ("FX-27", SonarRingsFactory),
-                           ("FX-28", CellGridFactory)):
+                           ("FX-28", CellGridFactory), ("FX-29", EditorialTitleFactory)):
         registry.register(fx_id, factory)
     map_style = map_style_named(theme.map_style if theme is not None else "paper")
     registry.register("FX-08", lambda ms=map_style: JourneyFactory(map_source, style=ms))
-    is_label = theme is not None and theme.card_style == "label"
-    painter = LabelCardPainter() if is_label else PanelCardPainter()
-    card_style = LabelCardStyle() if is_label else PanelCardStyle()
+    style_name = theme.card_style if theme is not None else "panel"
+    painter = EditorialCardPainter() if style_name == "editorial" else LabelCardPainter() if style_name == "label" else PanelCardPainter()
+    card_style = LabelCardStyle() if style_name == "label" else PanelCardStyle()
     registry.register("FX-19", lambda s=card_style: SourceTagFactory(style=s))
     registry.register("FX-20", lambda s=card_style: DatelineFactory(style=s))
     for fx_id, card in CARDS:

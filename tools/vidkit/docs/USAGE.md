@@ -85,7 +85,7 @@ Bảng thuộc tính của khối `theme` trong `pack.json` (VK-67):
 | `rule_weight` | int | `1` | Độ dày đường kẻ tính theo khung tham chiếu |
 | `subtitle_text` | RGB `[r, g, b]` | `[255, 255, 255]` | Màu chữ phụ đề (tách riêng khỏi `text` của thẻ) |
 | `subtitle_stroke` | RGB `[r, g, b]` | `[20, 20, 20]` | Màu viền chữ phụ đề |
-| `card_style` | str | `"panel"` | Kiểu vẽ thẻ: `"panel"` (`PanelCardPainter`: bo góc, mờ, xung nhịp) hoặc `"label"` (`LabelCardPainter`: nhãn bảo tàng phẳng, VK-69) |
+| `card_style` | str | `"panel"` | Kiểu vẽ thẻ: `"panel"` (`PanelCardPainter`: bo góc, mờ, xung nhịp), `"label"` (`LabelCardPainter`: nhãn bảo tàng phẳng, VK-69), hoặc `"editorial"` (`EditorialCardPainter`: nền chữ nhật mờ không viền, vạch đồng trên đầu, tiêu đề serif) |
 | `map_style` | str | `"paper"` | Kiểu màu bản đồ `MapPlate` (FX-08): `"paper"` (`PaperMapStyle`: nền giấy sáng) `"dark"` (`DarkMapStyle`: nền tối chiến sự, PRO-006) hoặc `"glass"` (`GlassMapStyle`: kính chiến thuật, EPIC-018H); một mục FX-08 có thể đặt `look` riêng |
 | `corner_radius` | int | `28` | Bán kính bo góc thẻ panel (`0` cho nhãn phẳng) |
 | `panel_opacity` | float | `0.84` | Độ đục nền thẻ panel (`1.0` cho nhãn phẳng) |
@@ -163,6 +163,7 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 | FX-26 (chỉnh màu đêm, VK-81) | `span`; tùy chọn `darken` (0,55: độ tối), `desaturate` (0,75: bớt màu), `tint` (`[120, 160, 255]`), `tint_strength` (0,35), `edge` (0,5). Đặt ngay sau ảnh cần chỉnh và trước thẻ, dòng định vị hoặc minh họa. Dòng nguồn tự sinh của ảnh ngay trước FX-26 được vẽ trên ảnh đã chỉnh |
 | FX-27 (vòng sonar, VK-81) | `span`; tùy chọn `center` (`[0.5, 0.5]`), `rings` (3), `period` (2,6 giây một vòng), `max_radius` (0,4 phần chiều rộng khung), `colour`, `peak` (0,7), `width` (5), `edge`. Không cần ảnh hay camera: đặt trên thẻ chữ hay nền tối |
 | FX-28 (lưới ô, VK-81) | `total` (số ô, 59), `lit` (số ô sáng, rải đều, hoặc danh sách số thứ tự ô tính từ 0), `first` (giây ô đầu sáng, 1,0; hay `{"say": ...}`), `step` (0,7 giây giữa hai ô), `box` (`[0.1, 0.16, 0.9, 0.74]` phần khung), `colour`, `gap` (0 ≤ gap < 1), `grow` (giây, 0 là sáng ngay), `edge`. Vị trí ô sáng không mang nghĩa (chỉ đếm): ghi điều đó ở dòng chữ của cảnh |
+| FX-29 (tiêu đề điện ảnh) | `title` (chuỗi tiêu đề chính), `eyebrow` (nhãn tập phía trên), `subtitle` (phụ đề phía dưới), `x`, `y`, `size`, `edge` (màn hình tựa 2.39:1 có letterbox, viền đồng mảnh và chữ serif căn giữa) |
 | FX-21 (thẻ kết hồ sơ, VK-73) | `title`; tùy chọn `eyebrow`, `subtitle`, `fields` (danh sách `[nhãn, giá trị]`), `museum`, `credit`, `promise` (dòng cam kết của kênh), `follow` (chữ trên thanh Follow), `bottom` (0.93, phần chiều cao khung của đáy thanh); chữ ≥ 40 px dọc, ≥ 32 px ngang |
 | FX-14 (phụ đề) | tự thêm theo kiểu phụ đề; `highlight` tô từ đang nói |
 
