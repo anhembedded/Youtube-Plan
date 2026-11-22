@@ -2,7 +2,7 @@
 
 **Status:** 🟡 In progress
 **Priority:** P2
-**Board:** Tập 1 bản dài tiếng Anh đạt QG-5. Storyboard và kế hoạch âm thanh chờ review Tầng 6.
+**Board:** Tập 1 bản dài Anh đã đạt QG-7 CONDITIONAL PASS. Sẵn sàng trình Owner duyệt HG-2 mở Tầng 8 (dựng video project).
 **Source:** Owner giao mở video kế tiếp từ thư mục ý tưởng Ấp Chiến lược ngày 2026-11-22.
 **Risk:** 🟢 — Dễ nhầm ba ý tưởng tập phim với ba dự án đã được khởi động.
 **Size:** S — Khởi tạo một hồ sơ và định hướng biên tập sơ bộ.
@@ -53,7 +53,7 @@ Kiểm cây thư mục và đường dẫn trong chỉ mục cho tiêu chí 1. �
 
 ## Resume
 
-- **Last verified (2026-11-22):** Owner duyệt QG-5 bản dài Anh. Tầng 6 đã có 92 shot, 92 khung xem thử, hai phương án cho mở và cao trào, cùng kế hoạch âm thanh bốn lớp.
-- **Unchecked:** Duyệt lựa chọn mở và cao trào, thử bố cục trên điện thoại và nghe giọng sản xuất. Quyền ảnh lưu trữ còn chờ nếu chọn đưa ảnh vào bản dựng. Đường dẫn công khai và timecode sẽ kiểm ở gói xuất bản.
-- **Blocker:** Chờ owner review Tầng 6.
-- **Next action:** Nhận lựa chọn và ghi chú qua trang storyboard, xử lý ở Tầng 6 rồi trình lại trước khi sang QG-7.
+- **Last verified (2026-11-22):** Đã khắc phục toàn bộ 7 khuyết tật tiền kỳ trong báo cáo 07 (ERR-01..ERR-06, ERR-08). Lời dẫn 87 câu đạt 0 lỗi NR-1..NR-9. 92 shot storyboard và trang review HTML đã đồng bộ hoàn toàn. QG-7 đạt CONDITIONAL PASS.
+- **Unchecked:** Owner phê duyệt HG-2; khởi tạo video project bằng vidkit và render bản cắt thô ở Tầng 8.
+- **Blocker:** Chờ Owner phê duyệt HG-2.
+- **Next action:** Owner phê duyệt HG-2 để mở Tầng 8 (Validate Production) và tiến hành dựng video project.

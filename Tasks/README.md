@@ -50,5 +50,5 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-005](backlog/TASK-005_screen-vietnam-war-sleep.md) | Sàng lọc hướng video ngủ về chiến tranh Việt Nam | P1 | ✅ Done (2026-11-03) |
 | [TASK-006](backlog/TASK-006_demand-led-topics.md) | Tiêu chí theo nhu cầu và 6 chủ đề chưa có | P1 | ✅ Done (2026-11-03) |
 | [TASK-007](backlog/TASK-007_work-before-after-ai.md) | Sàng lọc chủ đề nghề trước và sau AI | P1 | ✅ Done (2026-11-03) |
-| [TASK-008](backlog/TASK-008_open-strategic-hamlet-video.md) | Tập 1 bản dài tiếng Anh đạt QG-5. Storyboard và kế hoạch âm thanh chờ review Tầng 6. | P2 | 🟡 In progress |
+| [TASK-008](backlog/TASK-008_open-strategic-hamlet-video.md) | Tập 1 bản dài Anh đạt QG-7. Sẵn sàng trình Owner duyệt HG-2 mở Tầng 8 dựng video project. | P2 | 🟡 In progress |
 | [TASK-009](backlog/TASK-009_ai-narration-delivery-cues.md) | System prompt Tầng 5 dùng chung quy định sắc thái, nhịp nghỉ và bản chép cho giọng AI. | P2 | ✅ Done (2026-11-22) |

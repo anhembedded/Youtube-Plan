@@ -3,7 +3,7 @@
 <!-- SCHEMA: AUDIO_DESIGN_V2 -->
 - **Video:** The Strategic Hamlet Program (1962–1963) · Tập 1
 - **Ngày:** 2026-11-22
-- **Trạng thái:** 🟡 Kế hoạch chờ duyệt hình và nghe chọn
+- **Trạng thái:** 🟢 Owner duyệt kế hoạch Tầng 6 · Chờ nghe, chọn take và đo khi dựng
 - **Căn cứ:** [Storyboard](06_VISUAL_STORYBOARD.md) · [Giọng đọc](en/05b_VOICE_PRODUCTION.md)
 
 ## 1. Bốn lớp

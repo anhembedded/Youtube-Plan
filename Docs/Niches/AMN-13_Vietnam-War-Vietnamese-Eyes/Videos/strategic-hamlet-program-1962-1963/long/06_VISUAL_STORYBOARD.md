@@ -6,7 +6,7 @@
 - **Ngôn ngữ nguồn:** Tiếng Anh
 - **Ngách:** AMN-13
 - **Ngày:** 2026-11-22
-- **Trạng thái:** 🟡 Tầng 6 chờ owner review
+- **Trạng thái:** 🟢 Owner duyệt Tầng 6 ngày 2026-11-22
 - **Căn cứ:** [Kịch bản QG-5](en/05_SCRIPT.md) · [Blueprint](03_DIRECTOR_BLUEPRINT.md) · [Sổ nguồn](../02_SOURCE_DOSSIER.md) · [Thiết kế âm thanh](06b_AUDIO_DESIGN.md)
 
 ## 1. Định hướng
@@ -243,5 +243,6 @@ So với hai bản dựng Vịnh Bắc Bộ VP-012 và VP-013, shot mở dùng �
 - [x] Đủ 10 trường, phân loại T4 cho các khung thử và mốc giữ hình có mục đích.
 - [x] Bốn lớp âm thanh, ba khoảng lặng và thứ tự hai thẻ kết được ghi.
 - [x] Có một khung cho mỗi shot và phương án khác cho hai điểm nhấn.
-- [ ] Owner chọn phương án mở và cao trào, xem độ đọc ở kích thước điện thoại.
+- [x] Owner duyệt Tầng 6 ngày 2026-11-22. Phản hồi không chỉ định riêng phương án mở hoặc cao trào.
+- [ ] Kiểm độ đọc ở kích thước điện thoại khi có bản dựng.
 - [ ] Chốt quyền nếu chọn thay sơ đồ bằng ảnh tư liệu và kiểm độ trôi bằng giọng sản xuất.
