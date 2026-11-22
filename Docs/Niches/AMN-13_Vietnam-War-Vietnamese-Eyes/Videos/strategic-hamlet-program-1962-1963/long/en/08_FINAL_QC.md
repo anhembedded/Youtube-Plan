@@ -8,7 +8,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
 - **Project:** [VP-014_en](../../produce/VP-014_en/README.md)
-- **Tệp xuất bản:** Bản dựng 1080p hoàn chỉnh chờ HG-3 `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` (`506.73 s` / `15.202` khung hình, `203,192,831` bytes, `sha256_12: 8744a2b4ad5f`; nằm trong `.gitignore` theo D-056). Tệp phụ đề mềm `build/strategic-hamlet-program-1962-1963_CC_youtube.srt` đã đổi tên/tách khỏi tên `.mp4` để trình phát chỉ hiển thị một lớp phụ đề cháy cứng. Các tệp đối chiếu `build/strategic-hamlet-program-1962-1963_draft.mp4`, `build/Cuchi-opening-preview.mp4` và `build/VP-014_en_demo_SC1-SC3-SC5.mp4` được giữ nguyên.
+- **Tệp xuất bản:** Bản dựng 1080p hoàn chỉnh chờ HG-3 `produce/VP-014_en/build/strategic-hamlet-program-1962-1963.mp4` (`506.73 s` / `15.202` khung hình, `203,354,599` bytes, `sha256_12: 7d72e0c72aa2`; nằm trong `.gitignore` theo D-056). Tệp phụ đề mềm `build/strategic-hamlet-program-1962-1963_CC_youtube.srt` đã đổi tên/tách khỏi tên `.mp4` để trình phát chỉ hiển thị một lớp phụ đề cháy cứng. Các tệp đối chiếu `build/strategic-hamlet-program-1962-1963_draft.mp4`, `build/Cuchi-opening-preview.mp4` và `build/VP-014_en_demo_SC1-SC3-SC5.mp4` được giữ nguyên.
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Sign-off)**
 - **Kết luận:** 🟡 Chờ duyệt (HG-3) <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
 
@@ -32,10 +32,10 @@
 <!-- REQUIRED: AUDIO_SPECS_TABLE -->
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | `−14.8 LUFS` (LRA `3.6 LU`, đạt ngưỡng `-14 ± 1.0`) | 🟢 Đạt |
-| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | `−1.4 dBTP` | 🟢 Đạt |
+| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | `−14.7 LUFS` (LRA `3.5 LU`, đạt ngưỡng `-14 ± 1.0`) | 🟢 Đạt |
+| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | `−1.6 dBTP` | 🟢 Đạt |
 | **Đồng bộ âm hình (A/V Sync)** | Khớp tiếng động/tiếng nói trong phạm vi $\pm$1 frame | Toàn bộ 16 cảnh đồng bộ theo mốc từ `Kit-script_long_en.md` và `subtitles_en.srt` (đã dịch +4.0s sau đoạn lia cam `10.84–14.84 s`); chờ owner nghe đối chiếu | 🟡 Chờ kiểm |
-| **Khoảng lặng & Room Tone** | Giữ Room Tone khẽ (-36 dB) trong khoảng lặng; không Dead Air | `AU-4` PASS (`none` silence `>= 0.8 s` trong phần lời), `AU-5` PASS (`0.00 s`); có `AMB-FIELD` (`-17`), `SFX-25` (`-17`), `SFX-28` (`-14`), `SFX-12` (`-14`) | 🟢 Đạt máy đo · 🟡 Chờ nghe |
+| **Khoảng lặng & Room Tone** | Giữ Room Tone khẽ (-36 dB) trong khoảng lặng; không Dead Air | `AU-4` PASS (`none` silence `>= 0.8 s` trong phần lời), `AU-5` PASS (`0.00 s`); `SFX-25` (`-36` đúng chuẩn room tone sạch tiếng xì), `AMB-FIELD` (`-24`), `SFX-28` (`-14`), `SFX-12` (`-14`) | 🟢 Đạt máy đo · 🟡 Chờ nghe |
 | **Độ trong trẻo (Clarity)** | Không có tiếng rè, nổ lách tách hoặc mất tiếng đột ngột | Đủ 5 chặng BGM theo D-138 đồng nhất `below_db: 6` (`BGM-08` ở SC-1..4, `BGM-19` take 1 ở SC-5..8, `BGM-19b` take 3 ở SC-9..11, `BGM-09` ở SC-13..17, `BGM-11` ở SC-19); chờ owner nghe kiểm bản phối | 🟡 Chờ nghe |
 
 ### Kiểm quyền & Xuất xứ Tư liệu (còn mở trước HG-3 / công bố)
