@@ -1,0 +1,3127 @@
+{
+  "lang": "en",
+  "tail": 20.0,
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.0
+  },
+  "loudness": {
+    "lufs": -14.2,
+    "true_peak_db": -2.0
+  },
+  "sound_levels": {
+    "SFX-25": -36,
+    "SFX-12": -14,
+    "SFX-28": -14,
+    "SFX-44": -26
+  },
+  "pictures": {
+    "VA-06": "VA-06_NARA_348663381.jpg",
+    "VA-07": "VA-07_NARA_348663363.jpg",
+    "VA-25a": "VA-25a_SRC464_p08_electoral-meeting-Gia-Dinh-page.jpg",
+    "VA-25b": "VA-25b_SRC464_p08_electoral-meeting-Gia-Dinh-photo.jpg",
+    "VA-25c": "VA-25c_SRC464_p13_not-to-imprison-page.jpg",
+    "VA-25d": "VA-25d_SRC464_p14_Khuong-Tang-housing-Ba-Xuyen-photo.jpg",
+    "VA-25e": "VA-25e_SRC464_p18_bamboo-fence-Thua-Thien-photo.jpg",
+    "VA-25k": "VA-25k_SRC464_p37_security-check-gate-Long-An-photo.jpg",
+    "VA-28": "VA-28_USArmy_CC22529_ferry-palm-branches-hamlet.jpg",
+    "VA-29": "VA-29_USArmy_CC22534_SDC-ambush-training.jpg",
+    "VA-30": "VA-30_USArmy_CC22506_children-strategic-hamlet.jpg",
+    "VA-31": "VA-31_USArmy_CC43419_hamlet-radio-Bao-Trai-Hau-Nghia.jpg",
+    "GFX-01": "EP02_gfx01_seven-streams.png",
+    "GFX-03": "EP02_gfx03_bamboo-cycle.png",
+    "GFX-04": "EP02_gfx04_five-households.png",
+    "GFX-06": "EP02_gfx06_curfew-dial.png",
+    "GFX-07": "EP02_gfx07_vinh-long.png",
+    "GFX-11": "EP02_gfx11_return-1964.png",
+    "EP02-SOURCES": "EP02_selected-sources.png",
+    "EP02-END": "EP02_end-screen.png"
+  },
+  "clips": {
+    "VA-17b": "../../../assets/clips/VA-17b_NARA_28773_hamlet-street.mp4",
+    "VA-17d": "../../../assets/clips/VA-17d_NARA_28773_paddy-road.mp4",
+    "VA-17h": "../../../assets/clips/VA-17h_NARA_28773_paddy-wire.mp4",
+    "VA-24a": "../../../assets/clips/VA-24a_NARA_652988_earthworks-punji-moat.mp4",
+    "VA-24b": "../../../assets/clips/VA-24b_NARA_652988_hamlet-gate-watchtower.mp4",
+    "VA-24c": "../../../assets/clips/VA-24c_NARA_652988_delta-canal-sampans-LuongPhuA.mp4",
+    "VA-24d": "../../../assets/clips/VA-24d_NARA_652988_villagers-digging-ditch-hoes.mp4",
+    "VA-24e": "../../../assets/clips/VA-24e_NARA_652988_rebuilding-thatched-houses.mp4",
+    "VA-24f": "../../../assets/clips/VA-24f_NARA_652988_rows-of-houses-along-ditch.mp4",
+    "VA-24g": "../../../assets/clips/VA-24g_NARA_652988_family-meal-inside-house.mp4",
+    "VA-24h": "../../../assets/clips/VA-24h_NARA_652988_water-jars-house-frames.mp4",
+    "VA-24i": "../../../assets/clips/VA-24i_NARA_652988_hamlet-youth-training-communal-rice.mp4",
+    "VA-24j": "../../../assets/clips/VA-24j_NARA_652988_villagers-children-behind-barbed-wire.mp4"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "cameras": {
+        "c1_gate": {
+          "picture": "VA-25k",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 447.0,
+              "y": 347.5,
+              "w": 894.0
+            },
+            {
+              "t": "end",
+              "x": 447.0,
+              "y": 347.5,
+              "w": 827.8
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1_gate",
+          "picture": "VA-25k",
+          "span": [
+            0.0,
+            {
+              "say": "In the early"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "ARCHIVAL PHOTO · Long An · Viet Nam's Strategic Hamlets, Feb 1963, p. 37",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "In the early"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24b",
+          "from": 2.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "In the early"
+            },
+            {
+              "say": "What happened"
+            }
+          ]
+        },
+        {
+          "fx": "FX-29",
+          "span": [
+            {
+              "say": "In the early"
+            },
+            {
+              "say": "What happened"
+            }
+          ],
+          "eyebrow": "WHERE THEY STOOD  ·  EPISODE II",
+          "title": "THE FENCE AROUND THE VILLAGE",
+          "subtitle": "1962 – 1964  |  Homes · Work · Movement",
+          "x": 0.5,
+          "y": 0.45,
+          "size": 66
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.025,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "In the early"
+            },
+            {
+              "say": "What happened"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24j",
+          "from": 25.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "What happened"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-09",
+          "span": [
+            {
+              "say": "What happened"
+            },
+            "end"
+          ],
+          "y": 0.25,
+          "size": 42,
+          "column": [
+            0.46,
+            0.96
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "What happened to daily life when a village had a gate?",
+              "style": "title"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "What happened"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": {
+            "say": "In the early"
+          }
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "below_db": 3,
+        "fade": [
+          0.8,
+          2.5
+        ],
+        "until": 398.5
+      }
+    },
+    {
+      "name": "SC-2",
+      "cameras": {
+        "c2_gd": {
+          "picture": "VA-25b",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 463.0,
+              "y": 344.0,
+              "w": 926.0
+            },
+            {
+              "t": "end",
+              "x": 463.0,
+              "y": 344.0,
+              "w": 873.6
+            }
+          ]
+        },
+        "c2_p13": {
+          "picture": "VA-25c",
+          "keys": [
+            {
+              "t": {
+                "say": "Page thirteen"
+              },
+              "x": 616.0,
+              "y": 820.0,
+              "w": 1120.0
+            },
+            {
+              "t": {
+                "say": "imprisoned",
+                "plus": 1.2
+              },
+              "x": 616.0,
+              "y": 860.0,
+              "w": 980.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c2_gd",
+          "picture": "VA-25b",
+          "span": [
+            0.0,
+            {
+              "say": "The government"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "BOOKLET PHOTO",
+          "country": "",
+          "text": "OFFICIAL BOOKLET · Viet Nam's Strategic Hamlets, Feb 1963, p. 8",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "The government"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17h",
+          "from": 0.0,
+          "fit": "contain",
+          "push": 0.015,
+          "span": [
+            {
+              "say": "The government"
+            },
+            {
+              "say": "Page thirteen"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · Tuy Hòa · 16 Sept 1962 · NARA 28773",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "The government"
+            },
+            {
+              "say": "Page thirteen"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2_p13",
+          "picture": "VA-25c",
+          "span": [
+            {
+              "say": "Page thirteen"
+            },
+            {
+              "say": "imprisoned",
+              "plus": 1.2
+            }
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "c2_p13",
+          "span": [
+            {
+              "say": "Page thirteen"
+            },
+            {
+              "say": "imprisoned",
+              "plus": 1.2
+            }
+          ],
+          "marks": [
+            {
+              "box": [
+                240,
+                815,
+                990,
+                855
+              ],
+              "start": {
+                "say": "imprisoned",
+                "plus": -0.6
+              },
+              "until": {
+                "say": "imprisoned",
+                "plus": 1.2
+              },
+              "kind": "underline",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "OFFICIAL BOOKLET",
+          "country": "",
+          "text": "Viet Nam's Strategic Hamlets, Feb 1963, p. 13",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "Page thirteen"
+            },
+            {
+              "say": "imprisoned",
+              "plus": 1.2
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24j",
+          "from": 1.5,
+          "fit": "contain",
+          "push": 0.005,
+          "span": [
+            {
+              "say": "imprisoned",
+              "plus": 1.2
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "imprisoned",
+              "plus": 1.2
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": {
+            "say": "Page thirteen"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SC-4",
+      "cameras": {
+        "c4_xh": {
+          "picture": "VA-07",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 400.0,
+              "y": 299.5,
+              "w": 800.0
+            },
+            {
+              "t": "end",
+              "x": 400.0,
+              "y": 299.5,
+              "w": 754.7
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.4,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "An American field"
+            }
+          ],
+          "descend_from": [
+            103.5,
+            109.2,
+            8.8,
+            12.8
+          ],
+          "window": [
+            105.7,
+            107.4,
+            10.5,
+            11.5
+          ],
+          "places": [
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Củ Chi (10 families)",
+              "lon": 106.49,
+              "lat": 11.0,
+              "side": "left",
+              "tier": "major"
+            },
+            {
+              "name": "Bến Cát (Whole hamlets)",
+              "lon": 106.6,
+              "lat": 11.16,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  106.49,
+                  11.0
+                ]
+              ],
+              "kind": "arc",
+              "label": "",
+              "bend": -0.3
+            },
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  106.6,
+                  11.16
+                ]
+              ],
+              "kind": "arc",
+              "label": "",
+              "bend": 0.3
+            }
+          ],
+          "route_span": [
+            0.4,
+            4.2
+          ],
+          "zones": [
+            {
+              "lon": 106.49,
+              "lat": 11.0,
+              "radius_km": 12,
+              "label": "",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 0.5
+            },
+            {
+              "lon": 106.6,
+              "lat": 11.16,
+              "radius_km": 14,
+              "label": "",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 2.2
+            }
+          ],
+          "push": 0.08,
+          "fig": "",
+          "footer": "District level · Exact hamlet boundaries unmapped",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "tracks",
+              "zones"
+            ],
+            "names": [
+              "Saigon",
+              "Củ Chi (10 families)",
+              "Bến Cát (Whole hamlets)"
+            ]
+          }
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "MAP",
+          "country": "",
+          "text": "RAND RM-3208 & TTLTQG II · Regional locator",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "An American field"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4_xh",
+          "picture": "VA-07",
+          "span": [
+            {
+              "say": "An American field"
+            },
+            {
+              "say": "In nearby Bến Cát"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "CỦ CHI · 3 MAR 1962 · NARA 348663363",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "An American field"
+            },
+            {
+              "say": "In nearby Bến Cát"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24a",
+          "from": 5.5,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "In nearby Bến Cát"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "In nearby Bến Cát"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "cameras": {
+        "c5_gfx": {
+          "picture": "GFX-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1828.6
+            }
+          ]
+        },
+        "c5_boat": {
+          "picture": "VA-28",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 703.5,
+              "y": 546.0,
+              "w": 1407.0
+            },
+            {
+              "t": "end",
+              "x": 703.5,
+              "y": 546.0,
+              "w": 1327.4
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.4,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "Historian Huỳnh"
+            }
+          ],
+          "descend_from": [
+            105.2,
+            108.0,
+            10.0,
+            11.8
+          ],
+          "window": [
+            106.0,
+            107.1,
+            10.5,
+            11.4
+          ],
+          "places": [
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Bến Cát / Bến Tượng",
+              "lon": 106.6,
+              "lat": 11.16,
+              "side": "left",
+              "tier": "major"
+            }
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  106.6,
+                  11.16
+                ]
+              ],
+              "kind": "arc",
+              "label": "~50 km N of Saigon",
+              "bend": -0.35
+            }
+          ],
+          "route_span": [
+            0.3,
+            4.0
+          ],
+          "zones": [
+            {
+              "lon": 106.6,
+              "lat": 11.16,
+              "radius_km": 14,
+              "label": "",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 1.2
+            }
+          ],
+          "push": 0.08,
+          "fig": "",
+          "footer": "District/hamlet area · operation began 22 March 1962",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "tracks",
+              "zones"
+            ],
+            "names": [
+              "Saigon",
+              "Bến Cát / Bến Tượng"
+            ]
+          }
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVE MAP",
+          "country": "",
+          "text": "TTLTQG II via Huỳnh Thị Liêm (2006) · Map locator",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "Historian Huỳnh"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24e",
+          "from": 22.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Historian Huỳnh"
+            },
+            {
+              "say": "two hundred and one"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "Historian Huỳnh"
+            },
+            {
+              "say": "two hundred and one"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c5_gfx",
+          "picture": "GFX-01",
+          "span": [
+            {
+              "say": "two hundred and one"
+            },
+            {
+              "say": "The report records"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "DIAGRAM",
+          "country": "",
+          "text": "Huỳnh Thị Liêm (2006), pp. 159–160 · TTLTQG II",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "two hundred and one"
+            },
+            {
+              "say": "The report records"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c5_boat",
+          "picture": "VA-28",
+          "span": [
+            {
+              "say": "The report records"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "ILLUSTRATIVE PHOTO · U.S. Army Signal Corps CC22529 · location & date unverified · PD",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "The report records"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-6",
+      "cameras": {
+        "c6_bx": {
+          "picture": "VA-25d",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 448.0,
+              "y": 370.5,
+              "w": 896.0
+            },
+            {
+              "t": "end",
+              "x": 448.0,
+              "y": 370.5,
+              "w": 837.4
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24h",
+          "from": 0.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "Former South Vietnamese"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "Former South Vietnamese"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c6_bx",
+          "picture": "VA-25d",
+          "span": [
+            {
+              "say": "Former South Vietnamese"
+            },
+            {
+              "say": "In the survey around"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "ARCHIVAL PHOTO · Ba Xuyên · Viet Nam's Strategic Hamlets, Feb 1963, p. 14",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "Former South Vietnamese"
+            },
+            {
+              "say": "In the survey around"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24f",
+          "from": 0.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "In the survey around"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · RAND RM-3208 survey context",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "In the survey around"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-7",
+      "cameras": {
+        "c7_tt": {
+          "picture": "VA-25e",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 456.0,
+              "y": 335.0,
+              "w": 912.0
+            },
+            {
+              "t": "end",
+              "x": 456.0,
+              "y": 335.0,
+              "w": 852.3
+            }
+          ]
+        },
+        "c7_bam": {
+          "picture": "GFX-03",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1828.6
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24a",
+          "from": 5.5,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "The fence also took"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "The fence also took"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c7_tt",
+          "picture": "VA-25e",
+          "span": [
+            {
+              "say": "The fence also took"
+            },
+            {
+              "say": "It took three years"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "ARCHIVAL PHOTO · Thừa Thiên · Viet Nam's Strategic Hamlets, Feb 1963, p. 18",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "The fence also took"
+            },
+            {
+              "say": "It took three years"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c7_bam",
+          "picture": "GFX-03",
+          "span": [
+            {
+              "say": "It took three years"
+            },
+            {
+              "say": "A fence built"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "DIAGRAM",
+          "country": "",
+          "text": "RAND RM-3208-ARPA · Survey around Saigon, 1962",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "It took three years"
+            },
+            {
+              "say": "A fence built"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17b",
+          "from": 0.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "A fence built"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · Tuy Hòa · 16 Sept 1962 · NARA 28773",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "A fence built"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-8",
+      "cameras": {
+        "c8_cc": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 383.0,
+              "y": 284.5,
+              "w": 715.9
+            },
+            {
+              "t": "end",
+              "x": 383.0,
+              "y": 284.5,
+              "w": 766.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24d",
+          "from": 5.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "Farmers told"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "Farmers told"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c8_cc",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "Farmers told"
+            },
+            {
+              "say": "For a household"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "CỦ CHI · 3 MAR 1962 · Arthur Z. Gardiner · NARA 348663381",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "Farmers told"
+            },
+            {
+              "say": "For a household"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24f",
+          "from": 0.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "For a household"
+            },
+            {
+              "say": "years of debt",
+              "plus": 1.2
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "For a household"
+            },
+            {
+              "say": "years of debt",
+              "plus": 1.2
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24d",
+          "from": 15.5,
+          "fit": "contain",
+          "push": 0.005,
+          "span": [
+            {
+              "say": "years of debt",
+              "plus": 1.2
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "years of debt",
+              "plus": 1.2
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-10",
+      "cameras": {
+        "c10_5h": {
+          "picture": "GFX-04",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1828.6
+            }
+          ]
+        },
+        "c10_bt": {
+          "picture": "VA-31",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 553.5,
+              "y": 704.5,
+              "w": 1107.0
+            },
+            {
+              "t": "end",
+              "x": 553.5,
+              "y": 704.5,
+              "w": 1044.3
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24f",
+          "from": 5.0,
+          "speed": 0.5,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "where officials"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "where officials"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24g",
+          "from": 6.0,
+          "fit": "contain",
+          "push": 0.005,
+          "span": [
+            {
+              "say": "where officials"
+            },
+            {
+              "say": "The same field"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "where officials"
+            },
+            {
+              "say": "The same field"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c10_5h",
+          "picture": "GFX-04",
+          "span": [
+            {
+              "say": "The same field"
+            },
+            {
+              "say": "Vietnamese accounts"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "DIAGRAM",
+          "country": "",
+          "text": "RAND RM-3208-ARPA · Survey around Saigon, 1962",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "The same field"
+            },
+            {
+              "say": "Vietnamese accounts"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c10_bt",
+          "picture": "VA-31",
+          "span": [
+            {
+              "say": "Vietnamese accounts"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "ILLUSTRATIVE PHOTO · U.S. Army Signal Corps CC43419 · Bàu Trai, Hậu Nghĩa · PD",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "Vietnamese accounts"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-11",
+      "cameras": {
+        "c11_page": {
+          "picture": "VA-25b",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 463.0,
+              "y": 344.0,
+              "w": 926.0
+            },
+            {
+              "t": "end",
+              "x": 463.0,
+              "y": 344.0,
+              "w": 873.6
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c11_page",
+          "picture": "VA-25b",
+          "span": [
+            0.0,
+            {
+              "say": "In a separate"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "OFFICIAL BOOKLET · Feb 1963, p. 8 · Ref: An Giang HS 381 (1962)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "In a separate"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17b",
+          "from": 0.0,
+          "speed": 0.8,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "In a separate"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · Tuy Hòa · 16 Sept 1962 · NARA 28773 · Ref: RAND RM-3208",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "In a separate"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-12",
+      "cameras": {
+        "c12_dial": {
+          "picture": "GFX-06",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1828.6
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.4,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "It shut at six"
+            }
+          ],
+          "descend_from": [
+            104.0,
+            107.8,
+            8.4,
+            11.4
+          ],
+          "window": [
+            104.5,
+            106.2,
+            8.7,
+            9.7
+          ],
+          "places": [
+            {
+              "name": "Tân Thành, Cà Mau",
+              "lon": 105.18,
+              "lat": 9.18,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "minor"
+            }
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  105.18,
+                  9.18
+                ]
+              ],
+              "kind": "arc",
+              "label": "~250 km SW of Saigon",
+              "bend": 0.2
+            }
+          ],
+          "route_span": [
+            0.3,
+            4.0
+          ],
+          "zones": [
+            {
+              "lon": 105.18,
+              "lat": 9.18,
+              "radius_km": 16,
+              "label": "Single gate · 18:00–06:00",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 1.0
+            }
+          ],
+          "push": 0.08,
+          "fig": "",
+          "footer": "Tân Thành Pilot Cluster · Cà Mau Province",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "tracks",
+              "zones"
+            ],
+            "names": [
+              "Tân Thành, Cà Mau",
+              "Saigon"
+            ]
+          }
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVE MAP",
+          "country": "",
+          "text": "Phạm Đức Thuận (2017), p. 57 · Map locator",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "It shut at six"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c12_dial",
+          "picture": "GFX-06",
+          "span": [
+            {
+              "say": "It shut at six"
+            },
+            {
+              "say": "For someone"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "DIAGRAM",
+          "country": "",
+          "text": "Phạm Đức Thuận (2017), p. 57 · Tân Thành Pilot Cluster",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "It shut at six"
+            },
+            {
+              "say": "For someone"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17d",
+          "from": 0.0,
+          "speed": 0.65,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "For someone"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · Tuy Hòa · 16 Sept 1962 · NARA 28773",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "For someone"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-13",
+      "cameras": {
+        "c13_bg": {
+          "picture": "VA-25a",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 617.0,
+              "y": 820.0,
+              "w": 1234.0
+            },
+            {
+              "t": "end",
+              "x": 617.0,
+              "y": 820.0,
+              "w": 1175.2
+            }
+          ]
+        },
+        "c13_kids": {
+          "picture": "VA-30",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 705.0,
+              "y": 561.0,
+              "w": 1342.9
+            },
+            {
+              "t": "end",
+              "x": 705.0,
+              "y": 561.0,
+              "w": 1410.0
+            }
+          ]
+        },
+        "c13_hand": {
+          "picture": "VA-25k",
+          "keys": [
+            {
+              "t": {
+                "say": "what they had given",
+                "plus": 1.2
+              },
+              "x": 540.0,
+              "y": 350.0,
+              "w": 520.0
+            },
+            {
+              "t": "end",
+              "x": 540.0,
+              "y": 350.0,
+              "w": 490.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24i",
+          "from": 44.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "Farmers told"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · location unverified",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "Farmers told"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c13_bg",
+          "picture": "VA-25a",
+          "span": [
+            {
+              "say": "Farmers told"
+            },
+            {
+              "say": "The people the team"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL BOOKLET",
+          "country": "",
+          "text": "OFFICIAL BOOKLET · Gia Định · Feb 1963, p. 8 · Ref: RAND RM-3208",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "Farmers told"
+            },
+            {
+              "say": "The people the team"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c13_kids",
+          "picture": "VA-30",
+          "span": [
+            {
+              "say": "The people the team"
+            },
+            {
+              "say": "what they had given",
+              "plus": 1.2
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "ILLUSTRATIVE PHOTO · U.S. Army Signal Corps CC22506 · location & date unverified · PD",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "The people the team"
+            },
+            {
+              "say": "what they had given",
+              "plus": 1.2
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c13_hand",
+          "picture": "VA-25k",
+          "span": [
+            {
+              "say": "what they had given",
+              "plus": 1.2
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "ARCHIVAL PHOTO · Long An · Feb 1963, p. 37",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "what they had given",
+              "plus": 1.2
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-15",
+      "cameras": {
+        "c15_vl": {
+          "picture": "GFX-07",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1828.6
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.4,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "In Kiến Hòa"
+            }
+          ],
+          "descend_from": [
+            104.2,
+            108.2,
+            8.8,
+            12.0
+          ],
+          "window": [
+            104.9,
+            107.2,
+            9.7,
+            11.45
+          ],
+          "places": [
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Vĩnh Long",
+              "lon": 105.97,
+              "lat": 10.25,
+              "side": "left",
+              "tier": "major"
+            },
+            {
+              "name": "Kiến Hòa (Lương Phú A)",
+              "lon": 106.38,
+              "lat": 10.24,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  106.38,
+                  10.24
+                ]
+              ],
+              "kind": "arc",
+              "label": "",
+              "bend": 0.35
+            },
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  105.97,
+                  10.25
+                ]
+              ],
+              "kind": "arc",
+              "label": "Mekong Delta examples",
+              "bend": -0.3
+            }
+          ],
+          "route_span": [
+            0.3,
+            5.0
+          ],
+          "zones": [
+            {
+              "lon": 106.38,
+              "lat": 10.24,
+              "radius_km": 14,
+              "label": "Water on 3 sides",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 1.0
+            },
+            {
+              "lon": 105.97,
+              "lat": 10.25,
+              "radius_km": 14,
+              "label": "Central post",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 2.5
+            }
+          ],
+          "push": 0.06,
+          "fig": "",
+          "footer": "Region 3 · Mekong Delta waterways",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "tracks",
+              "zones"
+            ],
+            "names": [
+              "Saigon",
+              "Vĩnh Long",
+              "Kiến Hòa (Lương Phú A)"
+            ]
+          }
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVE MAP",
+          "country": "",
+          "text": "Phạm Đức Thuận (2017) & RAND RM-3208 · Map locator",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "In Kiến Hòa"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24c",
+          "from": 18.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "In Kiến Hòa"
+            },
+            {
+              "say": "In Vĩnh Long"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL FILM",
+          "country": "",
+          "text": "Lương Phú A, Kiến Hòa · 1963 · NARA 652988",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "In Kiến Hòa"
+            },
+            {
+              "say": "In Vĩnh Long"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c15_vl",
+          "picture": "GFX-07",
+          "span": [
+            {
+              "say": "In Vĩnh Long"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "DIAGRAM",
+          "country": "",
+          "text": "RAND RM-3208-ARPA · Vĩnh Long",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "In Vĩnh Long"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-44",
+          "at": {
+            "say": "In Kiến Hòa"
+          },
+          "until": {
+            "say": "In Vĩnh Long"
+          },
+          "loop": true,
+          "fade": [
+            0.6,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-16",
+      "cameras": {
+        "c16_cc": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 383.0,
+              "y": 284.5,
+              "w": 766.0
+            },
+            {
+              "t": "end",
+              "x": 383.0,
+              "y": 284.5,
+              "w": 722.6
+            }
+          ]
+        },
+        "c16_sdc": {
+          "picture": "VA-29",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 711.0,
+              "y": 549.0,
+              "w": 1354.3
+            },
+            {
+              "t": "end",
+              "x": 711.0,
+              "y": 549.0,
+              "w": 1422.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24c",
+          "from": 13.0,
+          "speed": 0.7,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "Researchers found"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · Lương Phú A canal · 1963 · NARA 652988 · Ref: Heavner Telegram 1962",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "Researchers found"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c16_cc",
+          "picture": "VA-06",
+          "span": [
+            {
+              "say": "Researchers found"
+            },
+            {
+              "say": "Where people faced"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "CỦ CHI · 3 MAR 1962 · Arthur Z. Gardiner · NARA 348663381 · Ref: RAND RM-3208",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "Researchers found"
+            },
+            {
+              "say": "Where people faced"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c16_sdc",
+          "picture": "VA-29",
+          "span": [
+            {
+              "say": "Where people faced"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "ILLUSTRATIVE PHOTO · U.S. Army Signal Corps CC22534 · location & date unverified · PD",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "Where people faced"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-17",
+      "cameras": {
+        "c17_p13": {
+          "picture": "VA-25c",
+          "keys": [
+            {
+              "t": {
+                "say": "The booklet had warned"
+              },
+              "x": 616.0,
+              "y": 830.0,
+              "w": 1060.0
+            },
+            {
+              "t": "end",
+              "x": 616.0,
+              "y": 845.0,
+              "w": 960.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24b",
+          "from": 2.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "The record preserves"
+            }
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "text": "NOVEMBER 1963 · SAIGON",
+          "align": "left",
+          "y": 0.16,
+          "size": 34,
+          "span": [
+            0.0,
+            {
+              "say": "The record preserves"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · Ref: TTLTQG II Nov 1963",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "The record preserves"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24j",
+          "from": 8.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "The record preserves"
+            },
+            {
+              "say": "They had also"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · Ref: Revolutionary Military Council Minutes (16 Nov 1963)",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "The record preserves"
+            },
+            {
+              "say": "They had also"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24a",
+          "from": 5.5,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "They had also"
+            },
+            {
+              "say": "The booklet had warned"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · Ref: Phạm Đức Thuận (2017), p. 221",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "They had also"
+            },
+            {
+              "say": "The booklet had warned"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c17_p13",
+          "picture": "VA-25c",
+          "span": [
+            {
+              "say": "The booklet had warned"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "c17_p13",
+          "span": [
+            {
+              "say": "The booklet had warned"
+            },
+            "end"
+          ],
+          "marks": [
+            {
+              "box": [
+                240,
+                815,
+                990,
+                855
+              ],
+              "start": {
+                "say": "The booklet had warned"
+              },
+              "until": "end",
+              "kind": "underline",
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "CLOSING THE LOOP",
+          "country": "",
+          "text": "Viet Nam's Strategic Hamlets, Feb 1963, p. 13 · TTLTQG II Nov 1963",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "The booklet had warned"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "name": "SC-19",
+      "cameras": {
+        "c19_ret": {
+          "picture": "GFX-11",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1864.1
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.4,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "By mid-September"
+            }
+          ],
+          "descend_from": [
+            105.3,
+            107.9,
+            10.0,
+            11.8
+          ],
+          "window": [
+            106.0,
+            107.1,
+            10.5,
+            11.4
+          ],
+          "places": [
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Bến Tượng (1964)",
+              "lon": 106.6,
+              "lat": 11.16,
+              "side": "left",
+              "tier": "major"
+            }
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.6,
+                  11.16
+                ],
+                [
+                  106.42,
+                  11.02
+                ]
+              ],
+              "kind": "arc",
+              "label": "",
+              "bend": -0.35
+            }
+          ],
+          "route_span": [
+            0.3,
+            4.0
+          ],
+          "zones": [
+            {
+              "lon": 106.6,
+              "lat": 11.16,
+              "radius_km": 15,
+              "label": "Return to old settlements",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 0.8
+            }
+          ],
+          "push": 0.07,
+          "fig": "",
+          "footer": "Bến Tượng area · May–September 1964",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "tracks",
+              "zones"
+            ],
+            "names": [
+              "Saigon",
+              "Bến Tượng (1964)"
+            ]
+          }
+        },
+        {
+          "fx": "FX-20",
+          "text": "MAY 1964 · BẾN TƯỢNG",
+          "align": "left",
+          "y": 0.16,
+          "size": 34,
+          "span": [
+            0.0,
+            {
+              "say": "By mid-September"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVE MAP",
+          "country": "",
+          "text": "Huỳnh Thị Liêm (2006), pp. 161, 163–164 · Map locator",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "By mid-September"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24e",
+          "from": 1.5,
+          "speed": 0.65,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "By mid-September"
+            },
+            {
+              "say": "back to the old",
+              "plus": 0.5
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · Illustrative context for 1964 account",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "By mid-September"
+            },
+            {
+              "say": "back to the old",
+              "plus": 0.5
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c19_ret",
+          "picture": "GFX-11",
+          "span": [
+            {
+              "say": "back to the old",
+              "plus": 0.5
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "DIAGRAM",
+          "country": "",
+          "text": "Huỳnh Thị Liêm (2006) · SRC-465 · Diagram, no actual route shown",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            {
+              "say": "back to the old",
+              "plus": 0.5
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-20",
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24h",
+          "from": 2.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-20",
+          "text": "RETROSPECTIVE · 1962–1963",
+          "align": "left",
+          "y": 0.16,
+          "size": 34,
+          "span": [
+            0.0,
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · NARA 652988 · 1963 · 1962–1963 retrospective",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-21",
+      "cameras": {
+        "c21_src": {
+          "picture": "EP02-SOURCES",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1882.4
+            }
+          ]
+        },
+        "c21_end": {
+          "picture": "EP02-END",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1882.4
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-17h",
+          "from": 1.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "That's where",
+              "plus": 2.8
+            }
+          ]
+        },
+        {
+          "fx": "FX-09",
+          "span": [
+            0.0,
+            {
+              "say": "That's where",
+              "plus": 2.8
+            }
+          ],
+          "y": 0.35,
+          "size": 44,
+          "column": [
+            0.14,
+            0.86
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "After dark, who really controlled the village?",
+              "style": "title"
+            },
+            {
+              "text": "Episode 3 · Next",
+              "style": "accent"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "ARCHIVAL FILM · Tuy Hòa · 16 Sept 1962 · NARA 28773",
+          "y": 0.036,
+          "x": 0.04,
+          "size": 28,
+          "span": [
+            0.0,
+            {
+              "say": "That's where",
+              "plus": 2.8
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c21_src",
+          "picture": "EP02-SOURCES",
+          "span": [
+            {
+              "say": "That's where",
+              "plus": 2.8
+            },
+            {
+              "say": "That's where",
+              "plus": 12.8
+            }
+          ],
+          "source": "Selected Sources · Episode Research Notes in description"
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c21_end",
+          "picture": "EP02-END",
+          "span": [
+            {
+              "say": "That's where",
+              "plus": 12.8
+            },
+            "end"
+          ],
+          "source": "Where They Stood · Episode 2"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": {
+            "say": "That's where",
+            "plus": 21.8
+          },
+          "loop": true,
+          "fade": [
+            0.2,
+            2.0
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-11",
+        "below_db": 3,
+        "fade": [
+          1.5,
+          3.5
+        ],
+        "until": {
+          "say": "That's where",
+          "plus": 15.0
+        }
+      }
+    }
+  ]
+}

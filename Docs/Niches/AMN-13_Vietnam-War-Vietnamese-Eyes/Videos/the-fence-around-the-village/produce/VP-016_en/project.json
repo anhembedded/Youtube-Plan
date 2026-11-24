@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "VP-016",
+  "name": "the-fence-around-the-village",
+  "niche": "AMN-13",
+  "lang": "en",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "Kit-script_long_en.md",
+    "voice": "../../long/en/produce/voice_en.wav",
+    "subtitles": "../../long/en/produce/subtitles_en.srt",
+    "images": "edit-assets",
+    "sounds": "sound-assets",
+    "music_dir": "sound-assets"
+  },
+  "output": "build"
+}

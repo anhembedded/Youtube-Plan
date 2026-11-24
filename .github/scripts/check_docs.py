@@ -424,6 +424,235 @@ def check_resume():
             fail(path, "task In progress without a '## Resume' section (last verified result, unchecked criteria, blocker, next action)")
 
 
+HTML_COMMENT = re.compile(r"<!--.*?-->", re.S)
+MODEL_NAME_RE = re.compile(
+    r"\b(?:gpt-[345][\w.-]*|gpt4[\w.-]*|o1(?:-\w+)?|o3(?:-\w+)?|claude(?:-[\w.-]+)?|opus|sonnet|haiku|gemini-[1234][\w.-]*|deepseek(?:-[\w.-]+)?)\b",
+    re.I,
+)
+
+
+def _md_table_data_rows(block):
+    """Return data rows (each a list of stripped cell strings) from the first Markdown table in block."""
+    out = []
+    seen_header = False
+    for line in block.splitlines():
+        s = line.strip()
+        if not s.startswith("|"):
+            if out:
+                break
+            continue
+        cells = [c.strip() for c in re.split(r"(?<!\\)\|", s.strip("|"))]
+        if set("".join(cells)) <= set(":- "):
+            continue
+        if not seen_header:
+            seen_header = True
+            continue
+        out.append(cells)
+    return out
+
+
+def validate_task_contract_text(path, text):
+    """Mechanical structural validation of an Executable Task Contract (.agents/skills/execute-task/references/task-contract.md).
+
+    Enforces classification headers and Definition of Ready (DoR) structural completeness on Execution tasks marked Ready.
+    Legacy tasks without classification headers are skipped for backward compatibility.
+    Note: structural compliance does not certify substantive design or execution quality (Constitution invariant 4).
+    """
+    local_findings = []
+
+    def err(msg):
+        local_findings.append(f"{path}: {msg}")
+
+    clean = HTML_COMMENT.sub("", text)
+    m_type = re.search(r"^\*\*Task type:\*\*\s*(.+?)\s*$", clean, re.M)
+    m_reas = re.search(r"^\*\*Reasoning demand:\*\*\s*(.+?)\s*$", clean, re.M)
+    m_ready = re.search(r"^\*\*Readiness:\*\*\s*(.+?)\s*$", clean, re.M)
+
+    # Backward compatibility: legacy pre-contract tasks have none of the three headers.
+    if not (m_type or m_reas or m_ready):
+        return local_findings
+
+    if not m_type:
+        err("missing required classification header '**Task type:**' (Research / Design / Execution / Review)")
+    if not m_reas:
+        err("missing required classification header '**Reasoning demand:**' (Low / Medium / High)")
+    if not m_ready:
+        err("missing required classification header '**Readiness:**' (Draft / Ready / Blocked)")
+    if local_findings:
+        return local_findings
+
+    for hdr_name, hdr_val in (("Task type", m_type.group(1)), ("Reasoning demand", m_reas.group(1)), ("Readiness", m_ready.group(1))):
+        mm = MODEL_NAME_RE.search(hdr_val)
+        if mm:
+            err(f"hardcoded model name '{mm.group(0)}' in '**{hdr_name}:**'; classify by task type and reasoning demand instead")
+
+    t_match = re.match(r"^(Research|Design|Execution|Review)\b", m_type.group(1))
+    if not t_match:
+        err(f"invalid Task type '{m_type.group(1)}'; expected Research / Design / Execution / Review")
+    r_match = re.match(r"^(Low|Medium|High)\b", m_reas.group(1))
+    if not r_match:
+        err(f"invalid Reasoning demand '{m_reas.group(1)}'; expected Low / Medium / High")
+    rd_match = re.match(r"^(Draft|Ready|Blocked)\b", m_ready.group(1))
+    if not rd_match:
+        err(f"invalid Readiness '{m_ready.group(1)}'; expected Draft / Ready / Blocked")
+    if not (t_match and r_match and rd_match):
+        return local_findings
+
+    task_type = t_match.group(1)
+    readiness = rd_match.group(1)
+    m_status = re.search(r"^\*\*Status:\*\*\s*(.+?)\s*$", clean, re.M)
+    status_val = m_status.group(1) if m_status else ""
+    is_in_progress = "🟡" in status_val or "In progress" in status_val
+    is_done = "✅" in status_val or "Done" in status_val
+    is_backlog = "🔵" in status_val or "Backlog" in status_val
+
+    if task_type == "Execution" and is_in_progress and readiness == "Draft":
+        err("Execution task is In progress while Readiness is Draft; must pass Definition of Ready (Readiness: Ready) before execution")
+    if task_type == "Execution" and is_done and readiness != "Ready":
+        err("completed Execution task must have Readiness: Ready")
+
+    if readiness != "Ready":
+        return local_findings
+
+    # Every Ready task must have all template braces filled.
+    unbraced = INLINE_CODE.sub("", FENCE.sub("", clean))
+    if re.search(r"\{[^{}\n]+\}", unbraced):
+        err("task marked Readiness: Ready still contains unreplaced template placeholder '{...}'")
+
+    # DoR-1: Required inputs
+    m_inp = re.search(r"^### 1\.3 Required inputs\b[^\n]*\n(.*?)(?=\n### |\n## |\Z)", clean, re.M | re.S)
+    if not m_inp:
+        err("task marked Ready lacks '### 1.3 Required inputs' section (DoR-1)")
+    else:
+        inp_body = m_inp.group(1)
+        inp_rows = _md_table_data_rows(inp_body)
+        if not inp_rows:
+            err("task marked Ready has no data rows in '### 1.3 Required inputs' table (DoR-1)")
+        else:
+            has_auth = False
+            for idx, row in enumerate(inp_rows, 1):
+                if len(row) < 4 or any(not c for c in row[:4]):
+                    err(f"'### 1.3 Required inputs' row {idx} must have 4 non-empty cells (Input path, Section / Scope, Role, Baseline / Effective version) (DoR-1)")
+                elif not re.search(r"\b(Authoritative|Reference)\b", row[2]):
+                    err(f"'### 1.3 Required inputs' row {idx} role '{row[2]}' must specify Authoritative or Reference (DoR-1)")
+                elif re.search(r"\bAuthoritative\b", row[2]):
+                    has_auth = True
+            if not has_auth:
+                err("'### 1.3 Required inputs' must include at least one Authoritative input (DoR-1)")
+        if re.search(r"\bTODO\b", inp_body):
+            err("'### 1.3 Required inputs' contains unresolved TODO in a Ready task (DoR-1)")
+
+    # DoR-2: Bounded scope
+    m_scope = re.search(r"^### 1\.4 Scope\b[^\n]*\n(.*?)(?=\n### |\n## |\Z)", clean, re.M | re.S)
+    if not m_scope:
+        err("task marked Ready lacks '### 1.4 Scope' section (DoR-2)")
+    else:
+        scope_body = m_scope.group(1)
+        if not re.search(r"\*\*In-scope:\*\*\s*\S+", scope_body):
+            err("'### 1.4 Scope' lacks non-empty '**In-scope:**' (DoR-2)")
+        if not re.search(r"\*\*Out-of-scope:\*\*\s*\S+", scope_body):
+            err("'### 1.4 Scope' lacks non-empty '**Out-of-scope:**' (DoR-2)")
+        if not re.search(r"\*\*(?:Invariants to preserve|Constraints to preserve[^*]*):\*\*\s*\S+", scope_body):
+            err("'### 1.4 Scope' lacks non-empty '**Invariants to preserve:**' (DoR-2)")
+        if re.search(r"\bTODO\b", scope_body):
+            err("'### 1.4 Scope' contains unresolved TODO in a Ready task (DoR-2)")
+
+    # DoR-3, DoR-4, DoR-5, DoR-6 strictly enforced for Execution tasks marked Ready
+    if task_type == "Execution":
+        m_sol = re.search(r"^### 4\.1 Selected solution\b[^\n]*\n(.*?)(?=\n### |\n## |\Z)", clean, re.M | re.S)
+        if not m_sol:
+            err("Execution task marked Ready lacks '### 4.1 Selected solution' section (DoR-3)")
+        else:
+            sol_body = m_sol.group(1)
+            if not re.search(r"\*\*(?:Locked option / approach|Selected solution|Selected option[^*]*):\*\*\s*\S+", sol_body):
+                err("'### 4.1 Selected solution' lacks non-empty '**Locked option / approach:**' (DoR-3)")
+            if not re.search(r"\*\*Rationale:\*\*\s*\S+", sol_body):
+                err("'### 4.1 Selected solution' lacks non-empty '**Rationale:**' (DoR-3)")
+            m_auth = re.search(r"\*\*Decision / authority reference:\*\*\s*(.+?)\s*$", sol_body, re.M)
+            if not m_auth or m_auth.group(1).strip() in ("", "None", "—", "-", "TBD"):
+                err("'### 4.1 Selected solution' lacks a valid '**Decision / authority reference:**' (DoR-3)")
+            if re.search(r"\bTODO\b|\bQ-\d{3}\b|waiting for (?:the )?owner|chờ owner|need to ask", sol_body, re.I):
+                err("Execution task marked Ready has unresolved decision, Q-nnn or TODO in '### 4.1 Selected solution' (DoR-4)")
+
+        m_plan = re.search(r"^### 4\.2 Execution plan\b[^\n]*\n(.*?)(?=\n### |\n## |\Z)", clean, re.M | re.S)
+        if not m_plan:
+            err("Execution task marked Ready lacks '### 4.2 Execution plan' section (DoR-5)")
+        else:
+            plan_body = m_plan.group(1)
+            plan_rows = _md_table_data_rows(plan_body)
+            if not plan_rows:
+                err("Execution task marked Ready has no step rows in '### 4.2 Execution plan' table (DoR-5)")
+            else:
+                for idx, row in enumerate(plan_rows, 1):
+                    if len(row) < 4 or any(not c for c in row[:4]):
+                        err(f"'### 4.2 Execution plan' row {idx} must have 4 non-empty cells (Step, Target file or object, Action, Expected result) (DoR-5)")
+            if re.search(r"\bTODO\b", plan_body):
+                err("'### 4.2 Execution plan' contains unresolved TODO in a Ready Execution task (DoR-5)")
+
+        m_cond = re.search(r"^### 4\.3 Conditional handling and stop conditions\b[^\n]*\n(.*?)(?=\n### |\n## |\Z)", clean, re.M | re.S)
+        if not m_cond:
+            err("Execution task marked Ready lacks '### 4.3 Conditional handling and stop conditions' section (DoR-6)")
+        else:
+            cond_body = m_cond.group(1)
+            if not re.search(r"\*\*Conditional handling:\*\*\s*\S+", cond_body):
+                err("'### 4.3 Conditional handling and stop conditions' lacks non-empty '**Conditional handling:**' (DoR-6)")
+            if not re.search(r"\*\*Stop conditions:\*\*\s*\S+", cond_body):
+                err("'### 4.3 Conditional handling and stop conditions' lacks non-empty '**Stop conditions:**' (DoR-6)")
+            if re.search(r"\bTODO\b", cond_body):
+                err("'### 4.3 Conditional handling and stop conditions' contains unresolved TODO in a Ready Execution task (DoR-6)")
+
+    # DoR-7: Acceptance criteria and 5-column Verification matrix
+    m_ac = re.search(r"^## 3\. Acceptance criteria\b[^\n]*\n(.*?)(?=\n## |\Z)", clean, re.M | re.S)
+    ac_items = re.findall(r"^\s*-\s*\[[ xX]\]\s*(\d+)\.\s+\S+", m_ac.group(1), re.M) if m_ac else []
+    if not ac_items:
+        err("task marked Ready lacks numbered checklist items in '## 3. Acceptance criteria' (DoR-7)")
+
+    m_ver = re.search(r"^## 6\. Verification\b[^\n]*\n(.*?)(?=\n## |\Z)", clean, re.M | re.S)
+    if not m_ver:
+        err("task marked Ready lacks '## 6. Verification' section (DoR-7)")
+    else:
+        ver_body = m_ver.group(1)
+        ver_rows = _md_table_data_rows(ver_body)
+        if not ver_rows:
+            err("task marked Ready lacks 5-column Verification Matrix table in '## 6. Verification' (DoR-7)")
+        else:
+            for idx, row in enumerate(ver_rows, 1):
+                if len(row) != 5 or any(not c for c in row):
+                    err(f"'## 6. Verification' matrix row {idx} must have 5 non-empty cells (AC, Check method, Expected result, Evidence, Actual result) (DoR-7)")
+            if ac_items and len(ver_rows) < len(ac_items):
+                err(f"'## 6. Verification' matrix has {len(ver_rows)} row(s) for {len(ac_items)} acceptance criteria (DoR-7)")
+        m_irev = re.search(r"\*\*Independent review:\*\*\s*(.+?)\s*$", ver_body, re.M)
+        if not m_irev:
+            err("task marked Ready lacks '**Independent review:**' declaration in '## 6. Verification' (DoR-7)")
+        else:
+            irev_val = m_irev.group(1)
+            if re.search(r"\b(?:self-certified|self-check|tự kiểm)\b", irev_val, re.I):
+                err("Executor must not self-certify independent review in '## 6. Verification'")
+            if re.match(r"^Completed\b", irev_val, re.I):
+                if is_backlog:
+                    err("Backlog task cannot declare 'Independent review: Completed' before execution")
+                if not re.search(r"\]\(|D-\d{3}|EPIC-\d{3}|TASK-\d{3}|\.md\b", irev_val):
+                    err("'Independent review: Completed' must cite the review record or artifact path")
+
+    return local_findings
+
+
+def check_task_contracts(target_md=None):
+    """Enforce Executable Task Contract rules across Tasks/ and run contract unit tests."""
+    task_files = md_files("Tasks/epics/*/incomplete/*.md", "Tasks/epics/*/completed/*.md", "Tasks/epics/*/cancelled/*.md", "Tasks/backlog/*.md")
+    if target_md is not None:
+        target_set = set(target_md)
+        task_files = [f for f in task_files if f in target_set]
+    for path in task_files:
+        for item in validate_task_contract_text(path, read(path)):
+            findings.append(item)
+    test_script = os.path.join(ROOT, ".github", "scripts", "test_check_docs.py")
+    if os.path.exists(test_script):
+        run = subprocess.run([sys.executable, test_script], capture_output=True, text=True, cwd=ROOT)
+        if run.returncode != 0:
+            fail(".github/scripts/test_check_docs.py", "contract unit tests failed:\n" + (run.stdout + run.stderr)[-1500:])
+
+
 def check_python():
     """Every Python script of the skills and the guard compiles: a broken edit script fails here, not at render time."""
     for path in md_files(".agents/**/*.py", ".github/**/*.py"):
@@ -590,6 +819,7 @@ def main():
     check_file_sizes()
     check_skill_sizes()
     check_resume()
+    check_task_contracts(target_md if (args.diff and changed is not None) else None)
     check_python()
     if not args.skip_tests:
         vidkit_changed = args.full or bool(os.environ.get("CI")) or (changed is not None and any(f.startswith("tools/vidkit/") for f in changed))

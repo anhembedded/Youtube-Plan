@@ -1,49 +1,31 @@
-# 08 — Kiểm định Chất lượng Bản dựng Cuối (Final QC & Deliverables)
+# 08 — Nghiệm thu Spike Đồ họa 2D Comic (`EPIC-020`, `VP-017_vi`)
 
-- **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
-- **Định dạng:** short (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** vi (Tiếng Anh / Tiếng Việt)
-- **Ngách:** AMN-13 (Where They Stood: Vietnam War)
-- **Ngày lập:** 2026-11-18
-- **Tệp xuất bản:** `produce/final_render.mp4`
-- **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Sign-off)**
-- **Kết luận:** 🟡 Chờ duyệt / 🟢 Đã nghiệm thu (Sẵn sàng đăng)
+- **Video:** Sự kiện Vịnh Bắc Bộ 1964 (`gulf-of-tonkin-1964`, bản Short tiếng Việt)
+- **Dự án dựng:** [`../../produce/VP-017_vi/build/gulf-of-tonkin-1964.mp4`](../../produce/VP-017_vi/build/gulf-of-tonkin-1964.mp4)
+- **Thời lượng & Khung hình:** `87,20 giây`, `1080×1920`, `30 fps`
+- **Ngày dựng:** 2026-11-24
 
----
+## 1. Kết quả kiểm tra kỹ thuật (`vidkit video-make`)
 
-## 1. Bảng Kiểm Kỹ thuật Thị giác & Khung hình (Visual & Video Specs)
+| Hạng mục | Kết quả đo | Đánh giá |
+| :--- | :--- | :---: |
+| Âm lượng tổng (`AU-1`) | `-14,2 LUFS` (mục tiêu `-14 ± 1.0`) | ✅ PASS |
+| Đỉnh âm thanh (`AU-2`) | `-1,9 dBTP` (ngưỡng `<= -1.0`) | ✅ PASS |
+| Lời mở đầu (`AU-5`) | `0,00 s` | ✅ PASS |
+| Nhấp nháy / đứng hình (`VI-3`, `MO-10`) | `0` cảnh báo đứng hình ngoài ý muốn (`23.9–25.9 s` là khoảng lặng 2s chủ đích; `84.6–87.2 s` là fade đen cuối) | ✅ PASS |
+| Chi phí công cụ | `0 USD` (`image-generator` có sẵn + `gTTS` + `Pillow` + `vidkit`) | ✅ Đạt |
 
-| Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
-| :--- | :--- | :--- | :---: |
-| **Độ phân giải (Resolution)** | 1080p hoặc 4K (1920x1080 cho dài, 1080x1920 cho ngắn) | [Đo thực tế] | 🟢 Đạt |
-| **Tốc độ khung hình (FPS)** | 24 fps / 30 fps / 60 fps ổn định, không drop frame | [Đo thực tế] | 🟢 Đạt |
-| **Bộ giải mã (Codec)** | H.264 / AAC trong container `.mp4` | H.264 / AAC | 🟢 Đạt |
-| **Chất lượng hình ảnh** | Hình ảnh sắc nét, không vỡ hạt, chuyển động mượt | Đã kiểm tra mắt | 🟢 Đạt |
-| **Vùng an toàn giao diện (Safe Zone)** | Phụ đề và chi tiết quan trọng không bị nút Like, Comment của nền tảng che khuất | Đã test lớp phủ UI | 🟢 Đạt |
+## 2. Nhật ký thời gian thực hiện Spike (`PB-14`)
 
----
+| Bước | Nội dung | Thời gian thực tế | Ghi chú |
+| :--- | :--- | :---: | :--- |
+| `EPIC-020A` | Chuyển thể `05_SCRIPT.md`, sinh giọng `gTTS` (`SC-1`..`SC-6`) & `.srt` | ~10 phút | `edge-tts` trả về rỗng nên chuyển sang `gTTS` (`atempo=1.15`) |
+| `EPIC-020B` | Sinh bộ tranh 2D comic `VA-101`..`VA-110` dựa trên ảnh thật | ~20 phút | 8/10 khung sinh bằng AI; `VA-102` (crop `VA-101`) & `VA-108` (Pillow cel-filter trên `VA-14` + `VA-50`) tạm thay thế do `gemini-3.1-flash-image` hết quota lúc 12:48 (`reset ~17:43+07:00`) |
+| `EPIC-020C` | Script Pillow ghép 8 thẻ Polaroid tài liệu thật (`VA-111a`..`VA-116`) | ~5 phút | Tự động hoàn toàn, đọc rõ chữ gốc Hanyok + chú thích tiếng Việt |
+| `EPIC-020D` | Xuất 3 Proposal Bản đồ & Tem ngày (`OPT-A`, `OPT-B`, `OPT-C`) + HTML | ~5 phút | Xem đối chiếu tại [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STORYBOARD_review.html) |
+| `EPIC-020E` | Cấu hình `VP-017_vi/scenes.json` & render `.mp4` (`h264_nvenc`) | ~5 phút | Render `2616` khung trong `67,7 giây` |
+| **Tổng cộng** | **Trọn gói 1 Short Spike VI từ bản EN** | **~45 phút** | Hoàn toàn nằm gọn trong ngân sách 14 giờ/tuần (`C3`) |
 
-## 2. Bảng Kiểm Kỹ thuật Âm thanh (Audio Specs)
-
-| Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
-| :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | [Đo thực tế LUFS] | 🟢 Đạt |
-| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | [Đo thực tế dBFS] | 🟢 Đạt |
-| **Đồng bộ âm hình (A/V Sync)** | Khớp tiếng động/tiếng nói trong phạm vi $\pm$1 frame | Đã kiểm tra khớp | 🟢 Đạt |
-| **Độ trong trẻo (Clarity)** | Không có tiếng rè, nổ lách tách hoặc mất tiếng đột ngột | Đã nghe tai nghe | 🟢 Đạt |
-
----
-
-## 3. Kiểm tra Thực tế trên Thiết bị Di động (Mobile Real-Device Check)
-
-- [ ] Video đã được chuyển sang điện thoại thật của người phụ trách để xem thử.
-- [ ] Phụ đề đọc rõ ràng ở khoảng cách cầm tay thông thường (30 - 40 cm).
-- [ ] Âm lượng nghe rõ ràng qua loa ngoài của điện thoại mà không cần mở hết cỡ volume.
-
----
-
-## 4. Nghiệm thu của Người phụ trách (Owner Sign-off — HG-3)
-
-- [ ] Phê duyệt bản dựng cuối cùng và toàn bộ gói xuất bản (`Publish-Pack.md`) để đăng tải công khai lên kênh.
-- **Ý kiến của Owner:**
-- **Ngày duyệt:**
+## 3. Việc còn lại cho Owner
+1. Mở [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STORYBOARD_review.html) chọn 1 trong 3 Proposal Bản đồ & Tem ngày (`OPT-A`, `OPT-B`, hoặc `OPT-C`).
+2. Xem trực tiếp tệp [`gulf-of-tonkin-1964.mp4`](../../produce/VP-017_vi/build/gulf-of-tonkin-1964.mp4) trên điện thoại và quyết định có cần gen lại 2 khung dự phòng (`VA-102`, `VA-108`) bằng AI sau khi quota reset hay không.

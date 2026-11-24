@@ -36,7 +36,7 @@ flowchart TD
 
 ## 4. Steps
 1. **Folder:** if `V` is missing, run the `init_video.py` command of §2; do not build the folder by hand. A topic taken from an object pool is marked used in that pool as the project begins.
-2. **Direction:** follow the procedure of WORKFLOW_01 and do not restate it. Cite every claim with its source ID (`SRC-n` of the niche `Sources.md`, or of `V/02_SOURCE_DOSSIER.md` once Layer 2 exists) and label each statement Fact, Assumption or Open question; a source not yet read is an Open question.
+2. **Direction:** follow the procedure of WORKFLOW_01 (`[RULE-01-SERIES-CONTINUITY]` for a sequel/series episode: read Episode $N-1$'s `01`, `02` and `05_SCRIPT.md`, build the Anti-Overlap Matrix, standalone context bridge and CTA/Next-Episode End-Screen plan; `[RULE-01-COLD-VIEWER]` for international audiences: decode 3–5 cultural/insider assumptions in §4.1) and do not restate it. Cite every claim with its source ID (`SRC-n` of the niche `Sources.md`, or of `V/02_SOURCE_DOSSIER.md` once Layer 2 exists) and label each statement Fact, Assumption or Open question; a source not yet read is an Open question.
 3. **Drop rule:** a topic with no paradox or no feasible evidence is dropped, not rescued; log the drop and its reason in `V/DECISIONS.md`.
 4. **Angle choice:** choosing among alternatives is a decision (Constitution §2, Tier B inside an approved niche); record the options and the reason in `V/DECISIONS.md` and tell the owner. A topic outside the approved niche is Tier C: stop and ask with options.
 5. **Owner hours:** record the owner's minutes in `V/Results.md` after the step (KPI-7, D-032).
@@ -47,4 +47,4 @@ flowchart TD
 
 ## 6. Reporting & Handoff
 - Report the verdict first: the Central Question, the chosen angle and why, what was cut to Out-of-Scope.
-- Next layer: `build-evidence-ledger`. A Layer 2 finding that negates the paradox returns here: apply the reset rule of `V/TRACKING.md` §3 and log it in §4 of that file.
+- Next layer: `build-evidence-ledger`. A Layer 2 finding that negates the paradox or introduces new multi-sided archival sources that shift or enrich the anchor, paradox or scope returns here (`[RULE-02-REVERSE-SYNC]`): update `01_EDITORIAL_DIRECTION.md`, apply the reset rule of `V/TRACKING.md` §3 when downstream gates exist, and log it in §4 of that file.

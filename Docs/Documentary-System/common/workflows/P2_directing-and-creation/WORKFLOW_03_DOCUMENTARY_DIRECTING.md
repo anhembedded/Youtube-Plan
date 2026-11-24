@@ -40,6 +40,7 @@ Rule types: every rule below is a MUST, meaning integrity or process that can be
 6. **[RULE-03-HUMAN-GATE]** HUMAN GATE 1 IS MANDATORY. After completing `03_DIRECTOR_BLUEPRINT.md`, STOP the pipeline. Do NOT proceed to Layer 4 without recorded approval from the Owner (`HG-1`).
 7. **[RULE-03-ALTERNATIVES]** OFFER REAL ALTERNATIVES. For Module 1 (idea and question), Module 3 (reveal plan) and Module 4 (visual grammar) write at least two genuinely different options (a different idea, not a rewording), state the trade-off of each and recommend one. The Owner chooses at `HG-1`.
 8. **[RULE-03-NOVELTY]** DIFFER FROM THE LAST TWO VIDEOS. Name at least one choice (reveal structure, opening, visual motif or sound grammar) that differs from the channel's last two videos, unless the Owner says to keep it.
+9. **[RULE-03-COLD-VIEWER]** COLD-VIEWER YOUTUBE EXPERIENCE SIMULATION (`[ED-PRIN-06]`). Before submitting for `HG-1`, audit the blueprint through the eyes of an international first-time YouTube viewer: (a) decode cultural/ecological assumptions visually and structurally; (b) group unfamiliar local toponyms into at most 3 visual map regions anchored to a known landmark; (c) explain administrative/military terms by function first; and (d) when no single named individual exists (`U-n`), anchor the emotional arc on a verified collective human group with concrete numbers and circumstances from beginning to end.
 
 ## PROCEDURE (The 6 Director Modules)
 1. **Module 1: Core Idea and Dramatic Question.** State the Central Proposition; write the Core Dramatic Question that sustains engagement; pinpoint the Cognitive Epiphany (where the revelatory answer lands).
@@ -77,6 +78,7 @@ Every test ID must evaluate to PASS:
 2. Did you stray into writing lines of voice-over instead of architectural design?
 3. Are the human characters grounded in verified historical records rather than creative melodrama?
 4. Is the silence map strategically placed before or after revelatory moments?
+5. Did you simulate the experience of an international first-time YouTube viewer (`[RULE-03-COLD-VIEWER]`): decoding cultural assumptions, capping spoken geography to at most 3 map regions, and anchoring emotion in a recurring verified human group?
 
 ## HANDOFF & BACKTRACK
 - **Forward:** once the Owner signs `HG-1` (`QG-3`), hand the Blueprint to the Story Architect for Layer 4 (`WORKFLOW_04_STORY_ARCHITECTURE.md`).

@@ -45,7 +45,9 @@ Build a complete Source Dossier and Evidence Ledger:
    - `T5-RECONSTRUCTION`: Technical CGI/animation reconstructing flight paths, movements, or ship routes.
    - `T6-CONTEMPORARY`: Modern footage of historical sites/relics (must be labeled "Hiện trường ngày nay").
    - `T7-AI-SYNTH-PROHIBITED`: STRICTLY FORBIDDEN to create photorealistic synthetic portraits or scenes pretending to be archival records.
-7. **[RULE-02-SEPARATION]** NEVER write narration at this layer. Establish truth and audit evidence only.
+7. **[RULE-02-MULTI-SOURCE-BALANCE]** ANTI-SINGLE-SOURCE DEPENDENCY & MULTI-MODAL EXPANSION. Even when reusing an earlier episode's source pool, an episode must NEVER rely on a single report (especially a single foreign study) as a substitute for indigenous voices and multi-sided archives (`[ED-PRIN-05]`). Actively search and acquire new episode-specific sources across multiple modalities (official publications/archives, peer-reviewed scholarship and dissertations citing national archive files, field motion-picture reels, and archival photographs) from both Vietnamese and international sides.
+8. **[RULE-02-REVERSE-SYNC]** REVERSE-ENRICHMENT SYNC TO LAYER 1. Whenever Layer 2 source expansion uncovers primary documents, local archival records, or footage that sharpens, shifts, or enriches the Concrete Anchor, Central Paradox, Editorial Angle, or In-Scope / Out-of-Scope boundaries, you MUST immediately update and synchronize `01_EDITORIAL_DIRECTION.md` before closing `QG-2`.
+9. **[RULE-02-SEPARATION]** NEVER write narration at this layer. Establish truth and audit evidence only.
 
 ## PROCEDURE
 1. **Collect sources.** Search primary sources first (original military logs, minutes, archive documents, witness diaries, physical relics), then add authoritative peer-reviewed scholarship. Number sources `SRC-nn1`, `SRC-nn2`, … and fill author, title, year, holding institution, archive identifier and reliability into Table 1 of the dossier.
@@ -83,7 +85,9 @@ Every test ID must evaluate to PASS:
 3. Where two credible sources disagree, did you document both views instead of picking one?
 4. Did you verify the license terms of each image; is any modern copyright photo mistaken for public domain?
 5. Is any visual asset violating the ban on synthetic historical fakes (`T7`)?
+6. If this episode inherits sources from a previous episode, did you actively search and acquire new episode-specific Vietnamese and international sources (documents, dissertations/papers, video reels, photos) rather than relying on a single report (`[RULE-02-MULTI-SOURCE-BALANCE]`)?
+7. Did you synchronize `01_EDITORIAL_DIRECTION.md` with every new anchor, paradox upgrade, or scope boundary discovered during Layer 2 research (`[RULE-02-REVERSE-SYNC]`)?
 
 ## HANDOFF & BACKTRACK
 - **Forward:** at `QG-2` Process 1 is complete; hand the ledger to Process 2, starting at Layer 3 (`WORKFLOW_03_DOCUMENTARY_DIRECTING.md`).
-- **If** collected evidence completely negates the Central Question or Paradox of Layer 1 → return to Layer 1 (`WORKFLOW_01`) and reformulate the Editorial Direction before continuing.
+- **If** collected evidence completely negates the Central Question or Paradox of Layer 1 **or provides new multi-sided archival sources that upgrade the anchor, paradox, or scope boundaries** → return to Layer 1 (`WORKFLOW_01`) and update `01_EDITORIAL_DIRECTION.md` before continuing.

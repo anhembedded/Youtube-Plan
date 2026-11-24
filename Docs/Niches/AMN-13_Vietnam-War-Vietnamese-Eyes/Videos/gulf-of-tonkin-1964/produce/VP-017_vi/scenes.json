@@ -1,0 +1,474 @@
+{
+  "lang": "vi",
+  "tail": 3.0,
+  "pictures": {
+    "VA-111a": "VA-111a_comic-card-s01-teletype-dim.jpg",
+    "VA-111b": "VA-111b_comic-card-s02-teletype-highlight.jpg",
+    "VA-103s": "VA-103_comic-s03-stamped.jpg",
+    "VA-104s": "VA-104_comic-s04-stamped.jpg",
+    "VA-113a": "VA-113a_comic-card-s05-hanyok-two-comrades.jpg",
+    "VA-113b": "VA-113b_comic-card-s07-nsa-two-ships.jpg",
+    "VA-113c": "VA-113c_comic-card-s08-two-separate-reports.jpg",
+    "VA-107": "VA-107_comic-s09-washington-map-room.jpg",
+    "VA-108s": "VA-108_comic-s10-stamped.jpg",
+    "VA-115a": "VA-115a_comic-card-s11-unknown-and-missing.jpg",
+    "VA-115b": "VA-115b_comic-card-s12-conjecture-aug2.jpg",
+    "VA-116": "VA-116_comic-card-s13-closing-comparison.jpg",
+    "VA-73": "VA-73_black.jpg"
+  },
+  "sound_levels": {
+    "SFX-17": -34,
+    "SFX-27": -27,
+    "SFX-09": -27,
+    "SFX-24": -32,
+    "SFX-16": -22,
+    "SFX-25": -37,
+    "SFX-49": -22,
+    "SFX-04": -30,
+    "SFX-26": -32,
+    "BGM-08": -14,
+    "BGM-11": -14,
+    "SFX-14": -24
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "Báo cáo San Miguel, dẫn theo Hanyok (NSA, giải mật)",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-111a",
+          "span": [
+            0,
+            {
+              "say": "Chúng tôi"
+            }
+          ],
+          "dz": 0.04,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-111b",
+          "span": [
+            {
+              "say": "Chúng tôi"
+            },
+            "end"
+          ],
+          "dz": 0.04,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        }
+      ],
+      "subtitle": {
+        "bottom": 0.76,
+        "size": 78
+      },
+      "sfx": [
+        {
+          "id": "SFX-17",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "SFX-27",
+          "at": 0.3,
+          "seconds": 4,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-2",
+      "source": "Hồ sơ NHHC / NARA & Hanyok (NSA)",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-103s",
+          "span": [
+            0,
+            {
+              "say": "Một trạm"
+            }
+          ],
+          "dz": 0.05,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-104s",
+          "span": [
+            {
+              "say": "Một trạm"
+            },
+            "end"
+          ],
+          "dz": 0.04,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        }
+      ],
+      "subtitle": {
+        "bottom": 0.76,
+        "size": 78
+      },
+      "sfx": [
+        {
+          "id": "SFX-09",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-24",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        },
+        {
+          "id": "SFX-16",
+          "at": {
+            "say": "Một trạm"
+          }
+        },
+        {
+          "id": "SFX-27",
+          "at": {
+            "say": "trạm thu tin"
+          },
+          "seconds": 4,
+          "fade": [
+            0.1,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "source": "Tài liệu NSA T10-64 & Hanyok, tr. 207–208",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-113a",
+          "span": [
+            0,
+            {
+              "say": "Nhưng bản",
+              "plus": -2.0
+            }
+          ],
+          "dz": 0.03,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-73",
+          "span": [
+            {
+              "say": "Nhưng bản",
+              "plus": -2.0
+            },
+            {
+              "say": "Nhưng bản"
+            }
+          ],
+          "dz": 0.0,
+          "backdrop": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-113b",
+          "span": [
+            {
+              "say": "Nhưng bản"
+            },
+            {
+              "say": "Sử gia"
+            }
+          ],
+          "dz": 0.03,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-113c",
+          "span": [
+            {
+              "say": "Sử gia"
+            },
+            "end"
+          ],
+          "dz": 0.03,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        }
+      ],
+      "subtitle": {
+        "bottom": 0.76,
+        "size": 78
+      },
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-49",
+          "at": {
+            "say": "Nhưng bản"
+          },
+          "seconds": 2,
+          "fade": [
+            0.02,
+            0.5
+          ]
+        },
+        {
+          "id": "SFX-04",
+          "at": {
+            "say": "Sử gia"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SC-4",
+      "source": "Hồ sơ Nhà Trắng / NHHC & Hanyok (NSA)",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-107",
+          "span": [
+            0,
+            {
+              "say": "Ngày hôm sau"
+            }
+          ],
+          "dz": 0.05,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-108s",
+          "span": [
+            {
+              "say": "Ngày hôm sau"
+            },
+            "end"
+          ],
+          "dz": 0.05,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        }
+      ],
+      "subtitle": {
+        "bottom": 0.76,
+        "size": 78
+      },
+      "sfx": [
+        {
+          "id": "SFX-26",
+          "at": {
+            "say": "Ngày hôm sau"
+          },
+          "seconds": 4,
+          "fade": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": {
+            "say": "máy bay Mỹ"
+          },
+          "seconds": 6,
+          "fade": [
+            0.5,
+            2.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "source": "Robert Hanyok, Spartans in Darkness (NSA, tr. 208)",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-115a",
+          "span": [
+            0,
+            {
+              "say": "Hanyok viết"
+            }
+          ],
+          "dz": 0.03,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-115b",
+          "span": [
+            {
+              "say": "Hanyok viết"
+            },
+            "end"
+          ],
+          "dz": 0.04,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        }
+      ],
+      "subtitle": {
+        "bottom": 0.76,
+        "size": 78
+      },
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-6",
+      "source": "Robert Hanyok, Spartans in Darkness (NSA, giải mật 2007)",
+      "layers": [
+        {
+          "fx": "FX-01",
+          "picture": "VA-116",
+          "span": [
+            0,
+            {
+              "say": "từ lúc nào",
+              "plus": 1.0
+            }
+          ],
+          "dz": 0.03,
+          "backdrop": [
+            15,
+            18,
+            23
+          ]
+        },
+        {
+          "fx": "FX-01",
+          "picture": "VA-73",
+          "span": [
+            {
+              "say": "từ lúc nào",
+              "plus": 1.0
+            },
+            "end"
+          ],
+          "dz": 0.0,
+          "backdrop": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "subtitle": {
+        "bottom": 0.76,
+        "size": 78
+      },
+      "sfx": [
+        {
+          "id": "SFX-17",
+          "at": 0,
+          "seconds": 5,
+          "loop": true,
+          "fade": [
+            0.2,
+            2.5
+          ]
+        },
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.3,
+            0.3
+          ]
+        }
+      ]
+    }
+  ]
+}

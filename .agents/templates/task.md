@@ -1,11 +1,14 @@
 ---
-description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or an epic child task (incomplete/EPIC-nnnA_slug.md). Copy it, fill every brace, delete this front matter and instructional comments.
+description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or an epic child task (incomplete/EPIC-nnnA_slug.md) as an Executable Task Contract (Planner – Executor – Reviewer). Copy it, fill every brace, delete this front matter and instructional comments.
 ---
 
 # {task id} — {the outcome, not the activity}
 
-<!-- TASK-nnn for a standalone task, EPIC-nnnA for an epic child. Choose one value for status, risk and size. Remove optional fields that do not apply. Done through .agents/skills/execute-task/SKILL.md. -->
+<!-- TASK-nnn for a standalone task, EPIC-nnnA for an epic child. Choose one value for status, task type, reasoning demand, readiness, risk and size. Never hardcode specific AI model names. Remove optional fields that do not apply. Keep project/task prose free of AI-layer words (Constitution, Tier A/B/C, skill, hat, singular "invariant" — use "owner decision" and plural "invariants"). Contract rules: .agents/skills/execute-task/references/task-contract.md. Done through .agents/skills/execute-task/SKILL.md. -->
 **Status:** {🔵 Backlog / 🟡 In progress / ✅ Done (YYYY-MM-DD) / ❌ Cancelled (YYYY-MM-DD; reason)}
+**Task type:** {Research / Design / Execution / Review}
+**Reasoning demand:** {Low / Medium / High} — {why: cognitive complexity and ambiguity, distinct from Size and Risk}
+**Readiness:** {Draft / Ready / Blocked} — {DoR check summary, or blocker ID when Blocked}
 **Priority:** {optional, standalone only: P1 / P2 / P3}
 **Board:** {standalone only: the one line Tasks/README.md shows — the outcome while open, the result once Done. An epic child has none: its epic README row is its board.}
 **Source:** {who asked, when — the owner's words quoted once, then translated}
@@ -23,25 +26,52 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 {The real situation with evidence: a link, a quoted source with the date checked, the owner's answer. Why now.}
 
 ### 1.2 Core problems (PRB-1, PRB-2...)
-<!-- Rule 12a: Never name or pre-bake tools/solutions in the problem statement. State the obstacles, hurdles, constraints, and risks without jumping to tools. Give each problem a permanent ID: PRB-1, PRB-2... -->
+<!-- Rule 12a: Never name or pre-bake tools/solutions in the problem statement. State the obstacles, hurdles, constraints, and risks without jumping to tools. Give each problem a permanent ID: PRB-1, PRB-2... For an Execution task whose PRB-n lives in an upstream Discover/Design doc, cite the upstream PRB-n in one row. -->
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
 | PRB-1 | {Specific hurdle or pain} | {Technical obstacle or root cause} | {R-n, C-n, A-n} |
 
+### 1.3 Required inputs
+<!-- DoR-1: Every input the executor must read before starting. Distinguish Authoritative (binding specification, decision record, brief, schema) from Reference (background context, prior example). State the exact section and baseline metric or effective version. -->
+| Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
+| :--- | :--- | :--- | :--- |
+| {exact relative link or repo path} | {section heading or lines to read} | {Authoritative / Reference} | {version, date, hash, or measured baseline} |
+
+### 1.4 Scope
+<!-- DoR-2: Bound the task tightly so the executor neither expands scope nor breaks existing guarantees. Use plural "invariants" in prose. -->
+- **In-scope:** {exact files, modules, sections or deliverables this task will create or change}
+- **Out-of-scope:** {adjacent work deliberately excluded, and where it lives instead}
+- **Invariants to preserve:** {existing behaviors, interfaces, locked decisions, or golden outputs that must remain unchanged}
+
 ## 2. Evaluation criteria (CR-1, CR-2...)
-<!-- Define measurable criteria with permanent IDs before surveying solutions. -->
+<!-- Define measurable criteria with permanent IDs before surveying solutions. For an Execution task whose CR-n is already locked upstream, cite the upstream CR-n in one compact row. -->
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
 | CR-1 | {Measurable criterion} | {Target metric and scale} | {PRB-n} |
 
 ## 3. Acceptance criteria
-<!-- The observable deliverables of this specific task, numbered 1, 2, 3... From the De-risk gate on, each criterion cites the IDs it answers (R, A, DS, C, O, AC, KPI, PB): document rules 7b. A task that produces a script, visuals, a video or a publish step has as criterion 1 its brief (Pilot-Brief.md, .agents/templates/pilot-brief.md). -->
+<!-- The observable deliverables of this specific task, numbered 1, 2, 3... From the De-risk gate on, each criterion cites the IDs it answers (R, A, DS, C, O, AC, KPI, PB): document rules 7b. A task that produces a script, visuals, a video or a publish step has as criterion 1 its brief (Pilot-Brief.md or 01_EDITORIAL_DIRECTION.md). -->
 - [ ] 1. {An observable outcome: a document section filled, a decision recorded, a number measured.}
 - [ ] 2. {A boundary or failure outcome; omit if not applicable.}
 
 ## 4. Approach
-<!-- Survey broad solution space (SL-01, SL-02...), evaluate trade-offs against CR-n, and propose options (OPT-A, OPT-B...). Choices that need the owner (Tier C) are listed here as waiting. -->
-{How the task will be done and why; the options considered for any non-obvious choice. A choice that needs the owner (Constitution §2, Tier C) is listed here as waiting.}
+
+### 4.1 Selected solution
+<!-- DoR-3 & DoR-4: For Research/Design tasks, survey solution candidates (SL-01, SL-02...) and compare options (OPT-A, OPT-B...) against CR-n; list owner choices as waiting (Readiness: Draft or Blocked). For a Ready Execution task, state the single locked solution, why it was chosen, and the decision or authority reference (e.g. D-nnn, PRO-nnn, approved brief/spec); leave no open choices or TODOs for the executor. -->
+- **Locked option / approach:** {the chosen solution, or candidate options OPT-A/OPT-B for Research/Design}
+- **Rationale:** {why this option satisfies CR-n and preserves invariants}
+- **Decision / authority reference:** {link to D-nnn, PRO-nnn, approved brief/spec, or project rule settling this choice}
+
+### 4.2 Execution plan
+<!-- DoR-5: Ordered, deterministic steps. The executor follows these in sequence without re-planning. -->
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | {exact path or object} | {concrete transformation or check} | {observable intermediate state} |
+
+### 4.3 Conditional handling and stop conditions
+<!-- DoR-6: Pre-authorize allowed exception branches and define hard stop triggers. -->
+- **Conditional handling:** {pre-authorized fallback if a known condition occurs, or "None — any deviation triggers a stop condition."}
+- **Stop conditions:** {when the executor must halt immediately, record in Resume, and report: e.g. authoritative input missing or baseline mismatch, locked solution breaks a preserved condition or acceptance criterion, unapproved owner decision needed, or out-of-scope failure}
 
 ## 5. Output
 | File or place | Change |
@@ -49,10 +79,16 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 | {path, or an outside place such as the YouTube channel, by name} | {what, and why} |
 
 ## 6. Verification
-{Each acceptance criterion with how it is checked and the expected result. Record checks not yet done as Not done.}
+<!-- DoR-7: Every acceptance criterion in section 3 has a row here (at most 5 columns: document rule 14). Check method and Expected result are locked before Readiness: Ready; Evidence and Actual result are filled during execution (write "Not done" until checked). Separate the executor's technical checks from independent review. -->
+| AC | Check method | Expected result | Evidence | Actual result |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | {exact command, inspection or measurement} | {pass threshold or observable output} | {dated link, command output, or Not done} | {Pass / Fail / Not done} |
+| 2 | {exact command, inspection or measurement} | {pass threshold or observable output} | {dated link, command output, or Not done} | {Pass / Fail / Not done} |
+
+- **Independent review:** {Not required / Pending fresh reviewer context / Completed (link to review record) — never self-certified by the executor. Triage defects as Execution defect (return to Executor) or Design defect (return to Planner).}
 
 ## Notes (written when done)
 {What was found, the decisions taken, the evidence for each criterion with its date, and the real delivery state.}
 
 ## Resume (optional; while unfinished)
-{The last verified result, the unchecked criteria, any blocker and what releases it, and the next action. Remove once resolved.}
+{The last verified result, the unchecked criteria, any blocker (execution vs design defect) and what releases it, and the next action. Remove once resolved.}

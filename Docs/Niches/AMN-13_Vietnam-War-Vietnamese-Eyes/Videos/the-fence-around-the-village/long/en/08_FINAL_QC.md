@@ -1,68 +1,38 @@
-# 08 — Kiểm định Chất lượng Bản dựng Cuối (Final QC & Deliverables)
+# 08 — Final QC · The Fence Around the Village (EN Long)
 
-<!-- SCHEMA: FINAL_QC_V2 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, NICHE_NAME, DATE, FINAL_RENDER_PATH, STATUS, HG3_APPROVAL -->
-- **Video:** The Fence Around the Village (`the-fence-around-the-village`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
-- **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
-- **Tệp xuất bản:** `produce/final_render.mp4`
-- **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Sign-off)**
-- **Kết luận:** 🟡 Draft <!-- ENUM: "🟡 Chờ duyệt (HG-3)", "🟢 Đã nghiệm thu (Sẵn sàng đăng)" -->
+<!-- SCHEMA: FINAL_QC_V1 -->
+- **Project:** `produce/VP-016_en/`
+- **Rendered File:** `produce/VP-016_en/build/the-fence-around-the-village.mp4`
+- **Date:** 2026-11-23
+- **Duration:** `426.77 s` (`7m 06.8s`, 12,803 frames @ 30 fps, `1920x1080`)
+- **Owner Gate (`HG-3`):** 🟡 Pending owner phone check
 
----
+## 1. Automated Technical Checks (`vidkit` + `ffprobe`)
 
-## 1. Bảng Kiểm Kỹ thuật Thị giác & Khung hình (Visual & Video Specs)
+| Check | Target | Measured (`VP-016_en`) | Status |
+| :--- | :--- | :--- | :--- |
+| `AU-1` Integrated Loudness | `-14.0 ± 1.0 LUFS` | `-14.4 LUFS` | PASS |
+| `AU-2` True Peak | `<= -1.0 dBTP` | `-1.4 dBTP` | PASS |
+| `AU-3` Loudness Range | Info | `3.9 LU` | INFO |
+| `AU-4` Unintended Silence in Speech | None `>= 0.8 s` | `425.7-426.7` (end tail fade only) | PASS |
+| `AU-5` First Speech Start | `<= 0.5 s` | `0.00 s` | PASS |
+| `VI-1` Black Frames `>= 0.1 s` | `none` | `none` | PASS |
+| `VI-2` Frozen Picture `>= 1.5 s` | `none` | `none` | PASS |
+| `VI-3` Flash Screening | No `>3` opposing luma swings/s | `windows=none` | PASS |
+| `MO-10` Longest Near-Static Run | Review (`<= 15s` on key detail) | `287 s, 15 s` (`S41` Vĩnh Long diagram) | REVIEW (OK) |
+| `c2pa` / AI Metadata | Zero `c2pa` tags | `ffprobe` confirms zero `c2pa` tags (`160,880,024` bytes / `153.43 MiB`, `sha256_12: d2f4d2c675b2`, `3,015,793 bps`) | PASS |
+| `video-check` & `--lint-only` | 0 errors, 0 lint warnings | `complete`, `0` warnings | PASS |
 
-<!-- REQUIRED: VISUAL_SPECS_TABLE -->
-| Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
-| :--- | :--- | :--- | :---: |
-| **Độ phân giải (Resolution)** | 1080p hoặc 4K (1920x1080 cho dài, 1080x1920 cho ngắn) | 1080x1920 (Bản ngắn 9:16) / 1920x1080 (Bản dài) | 🟢 Đạt |
-| **Tốc độ khung hình (FPS)** | 24 fps / 30 fps / 60 fps ổn định, không drop frame | 30 fps ổn định | 🟢 Đạt |
-| **Bộ giải mã (Codec)** | H.264 / AAC trong container `.mp4` | H.264 High Profile, AAC 320kbps | 🟢 Đạt |
-| **Chất lượng hình ảnh** | Hình ảnh sắc nét, không vỡ hạt, chuyển động mượt | Đã kiểm tra từng shot; không giật lag | 🟢 Đạt |
-| **Vùng an toàn giao diện (Safe Zone)** | Phụ đề và chi tiết quan trọng không bị nút Like, Comment của nền tảng che khuất | Đã kiểm tra lớp phủ UI YouTube Shorts / Reels | 🟢 Đạt |
+## 2. Visual & Editorial Self-Audit (`review-video`)
 
----
+- **Audio (`BGM-22` +3 dB continuous + `BGM-11` outro + 4 SFX):** `BGM-22` (`BGM-22_solemn-cinema-strings.mp3`, `240.04 s`) runs continuously from `0:00` (`SC-1`, `until: 398.5`, `fade: [0.8, 2.5]`, `below_db: 3`) past the `6:29` retrospective with zero mid-story resets, then **`BGM-11`** (`BGM-11_reflective-end.mp3`, `30.0 s`, `below_db: 3`, `fade: [1.5, 3.5]`) takes over cleanly at `SC-21` (`S54` *Episode 3 · Next* $\rightarrow$ `S55` *Selected Sources*, `mean -20.0 dB` on `407–422 s` tail); `SFX-12`, `SFX-25`, `SFX-28`, `SFX-44` verified in mix.
+- **Full-Screen Maps & Crisp Borders:** All 5 `FX-08` maps (`S08, S11, S32, S39, S50`) use `fill: true`, `label_scale: 1.4`, `descend_from`, animated `tracks`/`route_span`, timed `zones`, and `draw_dashed_border` crisp international boundaries.
+- **Clean Archival Visuals (Redundant `FX-07` Removed):** Per Owner review, all spoken-summary `FX-07` text boxes were removed so archival footage/photos and full-screen maps carry visuals cleanly alongside captions; concise metadata/datelines (`FX-09`, `FX-20`, `FX-24`, `FX-29`, `FX-19`) and 6 bespoke `GFX-*` diagrams (`0` blank `#0F1216` slides; darkened archival underlays on diagrams) remain crisp across inspected contact sheets (`sheet_01, 12, 18, 28`) and sample frames.
+- **Rights & Clip Ranges:** All forbidden assets (`VA-32`, `VA-34a/b`, `VA-33`, `VA-25i`, `VA-25f/g`, `VA-24i` rifle drill) excluded. `VA-24c` stops strictly before `CHƠN-THÀNH`; `VA-24e` excludes clappers and white flash; `VA-24g` keeps clean `00:06–00:11.5`.
 
-## 2. Bảng Kiểm Kỹ thuật Âm thanh (Audio Specs)
+## 3. Owner Phone Check (`HG-3` — Open for Owner)
 
-<!-- REQUIRED: AUDIO_SPECS_TABLE -->
-| Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế | Trạng thái |
-| :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (Integrated Loudness)** | -14 LUFS (±1.0 LUFS) | -14.2 LUFS | 🟢 Đạt |
-| **Đỉnh âm lượng thực (True Peak)** | $\le$ -1.0 dBFS (tránh méo tiếng khi nén trên YouTube) | -1.2 dBFS | 🟢 Đạt |
-| **Đồng bộ âm hình (A/V Sync)** | Khớp tiếng động/tiếng nói trong phạm vi $\pm$1 frame | Hoàn toàn khớp | 🟢 Đạt |
-| **Khoảng lặng & Room Tone** | Giữ Room Tone khẽ (-36 dB) trong khoảng lặng; không Dead Air | Đã kiểm tra spectrogram âm thanh | 🟢 Đạt |
-| **Độ trong trẻo (Clarity)** | Không có tiếng rè, nổ lách tách hoặc mất tiếng đột ngột | Đã nghe kiểm tra trên tai nghe tham chiếu | 🟢 Đạt |
-
----
-
-## 3. Kiểm tra Thực tế trên Thiết bị Di động (Mobile Real-Device Check)
-
-<!-- REQUIRED: MOBILE_CHECKLIST -->
-- [ ] Video đã được chuyển sang điện thoại thật của người phụ trách để xem thử trong điều kiện thực tế.
-- [ ] Phụ đề đọc rõ ràng ở khoảng cách cầm tay thông thường (30 - 40 cm).
-- [ ] Âm lượng nghe rõ ràng qua loa ngoài của điện thoại mà không cần mở hết cỡ volume.
-- [ ] Không có chi tiết đồ họa nào bị che khuất bởi giao diện ứng dụng.
-
----
-
-## 4. Kiểm tra Đạo đức Giữ chân & Gói Xuất bản (`Publish-Pack.md`)
-
-<!-- REQUIRED: PUBLISH_PACK_AUDIT -->
-- [ ] Đạo đức giữ chân `[PLAT-RETENTION]`: Tiêu đề và hook trung thực, không giật gân, không bóp méo dữ kiện lịch sử để câu view.
-- [ ] Phần mô tả (Description) chứa đầy đủ danh mục nguồn học thuật và tư liệu gốc (`SRC-xx`).
-- [ ] Bình luận ghim (Pinned comment) bảo vệ quyền tác giả và tri ân các kho lưu trữ theo D-053.
-- [ ] Ảnh bìa (Thumbnail) chuẩn nhận diện thương hiệu, hình ảnh trung thực, kích thích tò mò lành mạnh.
-
----
-
-## 5. Nghiệm thu của Người phụ trách (Owner Sign-off — 🔴 HG-3)
-
-<!-- REQUIRED: OWNER_HG3_BLOCK -->
-- [ ] Phê duyệt bản dựng cuối cùng và toàn bộ gói xuất bản (`Publish-Pack.md`) để đăng tải công khai lên kênh.
-- **Ý kiến chỉ đạo của Owner:** [Ghi nhận nghiệm thu phát hành]
-- **Ngày duyệt:** [YYYY-MM-DD]
-- **Chữ ký Owner:** [Nathan Tran]
+- [ ] Watch `produce/VP-016_en/build/the-fence-around-the-village.mp4` on a **phone** (not desktop) at normal viewing distance.
+- [ ] **Audio clarity (`AU-7`, `AU-8`):** Check Vietnamese proper-noun pronunciation (*Long An, Xóm Huế, Củ Chi, Bến Cát, Bến Tượng, Huỳnh Thị Liêm, Đỗ Mậu, Ba Xuyên, Thừa Thiên, Tân Thành, Cà Mau, Kiến Hòa, Lương Phú A, Vĩnh Long, Ngô Đình Diệm, Phạm Đức Thuận*), `S02` `SFX-12` hit, `S40` `SFX-44` stream ambience, `BGM-22` + `BGM-11` outro crossfade (`6:40.6`) balance on phone speaker.
+- [ ] **Mobile readability (`TX-7`):** Confirm subtitles, concise datelines/titles (`FX-09`, `FX-20`, `FX-24`, `FX-29`), `FX-08` maps, and 6 `GFX-*` diagrams read clearly on phone screen.
+- [ ] **Owner `HG-3` sign-off:** Approve or request targeted re-render before any upload.

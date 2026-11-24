@@ -1,53 +1,13 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
+# 05b — Sản xuất Giọng đọc (Voice Production) — Short "Hai cách đọc, Một bản tin" (vi)
 
-- **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
-- **Định dạng:** short (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** vi (Tiếng Anh / Tiếng Việt)
-- **Ngách:** AMN-13 (Where They Stood: Vietnam War)
-- **Ngày lập:** 2026-11-18
-- **Trạng thái:** 🟡 Draft / 🟢 Pass
+- **Phương án:** `OPT-V1` (AI TTS tiếng Việt `edge-tts`, giọng nam trầm `vi-VN-NamMinhNeural`, tốc độ `+0%` hoặc `+5%`)
+- **Khoảng nghỉ chèn thêm:** `SC-3` chèn `2.0 s` im lặng giữa câu 1 (`“…hai đồng chí”.`) và câu 2 (`Nhưng bản của Cơ quan An ninh Quốc gia Mỹ…`).
 
----
-
-## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
-
-### Phương án Giọng đọc:
-- [ ] Giọng đọc AI (Theo nhà cung cấp đã được duyệt trong danh mục công cụ của dự án).
-- [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
-
-### Thông số Kỹ thuật:
-| Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
-| :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | [Tên giọng đọc] | Giọng trầm ấm, điềm đạm, mang tính chiêm nghiệm |
-| **Tốc độ đọc (Speed)** | [Ví dụ: 0.95 - 1.0] | Vừa phải, giữ độ nặng tri thức, phù hợp WPM ngách |
-| **Sắc thái biểu cảm** | [Điềm đạm / Kịch tính nhẹ] | Giữ tính khách quan của phim tài liệu, không kịch nghệ hóa |
-| **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm <80Hz | Đảm bảo âm thanh sạch trước khi đưa vào bộ trộn |
-
----
-
-## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
-
-Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng, địa danh, tên nước ngoài, từ viết tắt, thuật ngữ chuyên ngành):
-
-| Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI/Người đọc | Chuẩn quốc tế / Ý nghĩa | Ghi chú & Ngữ cảnh |
-| :--- | :--- | :--- | :--- |
-| [Tên riêng nước ngoài 1] | [Phiên âm đọc chuẩn] | [Phiên âm IPA] | Nhân vật / Địa danh |
-| [Thuật ngữ chuyên ngành] | [Cách đọc tự nhiên] | [Khái niệm] | Thuật ngữ khoa học / Lịch sử |
-| [Từ viết tắt cơ quan] | [Đọc từng chữ / Đọc liền từ] | [Tên đầy đủ] | Cơ quan / Tổ chức |
-
----
-
-## 3. Quy ước Điểm dừng & Nhịp thở (Pause & Breath Markers)
-
-- Dấu phẩy `,` : Nghỉ nhẹ 0.2 - 0.3s giữa các vế câu.
-- Dấu chấm `.` : Nghỉ dứt khoát 0.5 - 0.7s giữa các câu trần thuật.
-- Dấu ba chấm `...` hoặc thẻ nghỉ `[pause 1.0s]`: Khoảng lặng kịch tính trước khi lật mở dữ kiện bất ngờ (khớp với Bản đồ khoảng lặng ở Tầng 3).
-- Xuống dòng đôi: Chuyển đoạn tư duy, nghỉ 1.0 - 1.5s để người nghe kịp thẩm thấu.
-
----
-
-## 4. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
-- [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) để kiểm tra toàn bộ kịch bản.
-- [ ] Không bị nuốt âm hoặc phát âm sai bất kỳ danh từ riêng nào trong từ điển phiên âm.
-- [ ] Cao độ và âm lượng giọng đọc đồng đều, không bị rít (sibilance) hay nổ âm (plosives).
-- [ ] Tệp đọc thử sẵn sàng để phối âm nháp cùng BGM phục vụ thẩm tra tại Tầng 7 và trình duyệt `HG-2`.
+| Cảnh | Tệp | Văn bản sạch để đọc (Voice-over text) |
+| :---: | :--- | :--- |
+| **SC-1** | `SC-1.mp3` | Một bức điện vô tuyến, bắt được trong bóng tối. “Chúng tôi hy sinh hai đồng chí, nhưng tất cả đều dũng cảm…” |
+| **SC-2** | `SC-2.mp3` | Đêm mùng 4 tháng 8. Các tàu khu trục Mỹ đang nã pháo vào những tín hiệu trên màn hình radar. Một trạm thu tin của Mỹ chặn bắt được bức điện vô tuyến từ phía Việt Nam. |
+| **SC-3** | `SC-3.mp3` *(tách 2 phần + 2s nghỉ)* | **Phần 1:** Báo cáo của trạm thu tin ghi là “hai đồng chí”.<br>**Phần 2:** Nhưng bản của Cơ quan An ninh Quốc gia Mỹ gửi về Washington lại ghi là “hai chiếc tàu”. Sử gia Robert Hanyok về sau cho rằng bản dịch ấy có thể đã gộp các bức điện riêng rẽ làm một. |
+| **SC-4** | `SC-4.mp3` *(nghỉ 0,5s trước câu 3)* | Tại Washington, các quan chức đang cân nhắc những nghi vấn quanh vụ tấn công. Hanyok viết rằng họ đã xem bản dịch của NSA như bằng chứng trực tiếp. Ngày hôm sau, máy bay Mỹ không kích bờ biển Việt Nam. |
+| **SC-5** | `SC-5.mp3` | Vì sao chữ “đồng chí” bị đổi thì đến nay vẫn chưa rõ. Bản tiếng Việt gốc và một bản dịch khác có thể từng tồn tại ở trạm thu tin đều không có trong hồ sơ lưu trữ của NSA. Hanyok viết rằng khi không có hai tài liệu đó, tất cả chỉ dừng ở mức suy đoán. Ông tin rằng bức điện nhiều khả năng nói về thương vong từ trận đánh hai ngày trước đó. |
+| **SC-6** | `SC-6.mp3` | Cả hai cách đọc vẫn còn đó. Những hồ sơ còn sót lại không thể cho chúng ta biết chính xác chúng đã rẽ sang hai hướng từ lúc nào. |

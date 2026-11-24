@@ -39,7 +39,7 @@ flowchart TD
 ```
 
 ## 4. Steps
-1. **Sources, of every kind, not only pictures.** Follow WORKFLOW_02 steps 1 and 2 and search each kind below for every In-Scope aspect of `01_EDITORIAL_DIRECTION.md`; the niche rule `02_EVIDENCE_RULES.md` says which kinds and how many sides it needs (AMN-13: both sides, Vietnamese and American). Register each source in `N/Sources.md` with its `SRC-n`; record in the dossier what it says (page, document number or excerpt), not only the link, and whether it is direct or indirect.
+1. **Sources, of every kind, not only pictures.** Follow WORKFLOW_02 steps 1 and 2 and search each kind below for every In-Scope aspect of `01_EDITORIAL_DIRECTION.md`; the niche rule `02_EVIDENCE_RULES.md` says which kinds and how many sides it needs (AMN-13: both sides, Vietnamese and American). When inheriting sources from an earlier series episode, enforce `[RULE-02-MULTI-SOURCE-BALANCE]`: never let a single report (especially a single foreign study) substitute for indigenous voices and multi-sided archives; actively acquire new episode-specific documents, scholarship/dissertations citing national archives, field motion-picture reels and photos. Register each source in `N/Sources.md` with its `SRC-n`; record in the dossier what it says (page, document number or excerpt), not only the link, and whether it is direct or indirect.
 
    | Kind | Examples | Goes to |
    | :--- | :--- | :--- |
@@ -61,4 +61,4 @@ flowchart TD
 
 ## 6. Reporting & Handoff
 - Report the verdict first: facts per level, sources saved, `Tier C` items waiting for the owner, claims left unclear.
-- Next layer: `design-director-blueprint`. Evidence that negates the paradox returns to `set-editorial-direction`: apply the reset rule of `V/TRACKING.md` §3 and log it in §4.
+- Next layer: `design-director-blueprint`. Evidence that negates the paradox returns to `set-editorial-direction` (apply the reset rule of `V/TRACKING.md` §3 and log it in §4); whenever new Layer 2 sources sharpen, shift or enrich the concrete anchor, central paradox, angle or scope boundaries, synchronize `V/01_EDITORIAL_DIRECTION.md` before closing `QG-2` (`[RULE-02-REVERSE-SYNC]`).

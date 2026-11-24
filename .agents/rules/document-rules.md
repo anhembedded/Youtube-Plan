@@ -69,8 +69,8 @@ A reader must not need the context of the conversation to understand a document:
 | CS-001 | Case study | `Docs/Case-Studies/`; logged in `Docs/README.md` | — | — |
 | PRO-001 | Proposal | `Tasks/proposal/` | Owner → EPIC | — |
 | EPIC-001 | Epic | `Tasks/epics/` (plan and tracking only) | PRO, D → tasks | — |
-| EPIC-001A | Epic child task | the epic's `incomplete/`, `completed/` or `cancelled/` | Epic → outputs under `Docs/` | — |
-| TASK-001 | Standalone task | `Tasks/backlog/` | — | — |
+| EPIC-001A | Epic child task | the epic's `incomplete/`, `completed/` or `cancelled/` (`.agents/templates/task.md`, [Task contract](../skills/execute-task/references/task-contract.md)) | Epic → outputs under `Docs/` | — |
+| TASK-001 | Standalone task | `Tasks/backlog/` (`.agents/templates/task.md`, [Task contract](../skills/execute-task/references/task-contract.md)) | — | — |
 
    Add a prefix here before using a new one. Check that it collides with none (DL was chosen because D means decision; S because R means risk).
    IDs in a niche's own documents (DS, S, PRB, SL) are cited with the niche: `AMN-8 DS-3`; IDs in an epic's own charter with the epic: `EPIC-002 AC1`. Q, D, R, A, SRC, PRO, EPIC and TASK are global.

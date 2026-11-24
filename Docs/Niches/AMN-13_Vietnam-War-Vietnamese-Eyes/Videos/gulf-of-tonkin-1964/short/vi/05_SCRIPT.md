@@ -1,59 +1,84 @@
-# 05 — Kịch bản Hoàn chỉnh (Full Script)
+# 05 — Kịch bản Hoàn chỉnh — Short "Hai cách đọc, Một bản tin" (Phiên bản tiếng Việt — Spike OPT-A)
 
-- **Video:** Gulf of Tonkin Incident 1964 (`gulf-of-tonkin-1964`)
-- **Định dạng:** short (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** vi (Tiếng Anh / Tiếng Việt)
-- **Vai trò ngôn ngữ:** [Ngôn ngữ nguồn (Source Language) / Ngôn ngữ chuyển thể theo D-127]
+- **Video:** Sự kiện Vịnh Bắc Bộ 1964 (`gulf-of-tonkin-1964`)
+- **Định dạng:** short (dọc 9:16, 1080×1920, 30 fps)
+- **Ngôn ngữ:** vi (chuyển thể trực tiếp từ bản tiếng Anh đã duyệt [`../en/05_SCRIPT.md`](../en/05_SCRIPT.md) theo D-127, phương án `OPT-A` trong `EPIC-020A`)
 - **Ngách:** AMN-13 (Where They Stood: Vietnam War)
-- **Ngày lập:** 2026-11-18
+- **Ngày lập:** 2026-11-24
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 Draft / 🟢 Pass (QG-5)
+- **Trạng thái:** 🟡 Spike (`EPIC-020A`, chuyển thể sát bản EN 0.3)
 
 ---
 
-## 1. Nhật ký 3 Lượt Viết (Three-Pass Scriptwriting Log)
+## 1. Nhật ký chuyển thể (Adaptation Log)
 
-| Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú & Đánh giá |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structural Pass** | Dựng khung sườn lời kể, khớp 100% Beat Sheet (`04`) và gán mã bằng chứng | [Số từ] | — | 2026-11-18 | Khung sườn đã khớp đủ các beat |
-| **Pass B: Narrative Pass** | Thổi hồn điện ảnh, ngôn ngữ tự sự đa tầng, giàu chất liệu thị giác | [Số từ] | — | 2026-11-18 | Đã bổ sung chất văn điện ảnh và sắc thái cảm xúc |
-| **Pass C: Compression Pass** | Nén câu chữ, gọt từ thừa, tối ưu tai nghe và kiểm chuẩn WPM | [Số từ] | [WPM] | 2026-11-18 | Đã gọt từ thừa, chuẩn hóa nhịp thở đọc to |
-
-- **Tổng số từ bản hoàn thiện:** [Ví dụ: 1.250 từ]
-- **Thời lượng đọc dự kiến:** [Ví dụ: 8 phút 30 giây]
-- **Tốc độ đọc trung bình (WPM):** [Ví dụ: 147 WPM - Dải chuẩn: 140 - 155 WPM cho Tiếng Việt; 130 - 145 WPM cho Tiếng Anh]
+| Cảnh | Beat | Cửa sổ gốc EN | Số âm tiết VI | Ghi chú kiểm chuẩn |
+| :---: | :---: | :---: | :---: | :--- |
+| SC-1 | B01 | 7 s | 24 | Giữ nguyên trích dẫn `"hai đồng chí"` [F-39] |
+| SC-2 | B02 | 12 s | 35 | Giữ nguyên `[F-10]` và `[F-39]`, không nêu tên trạm |
+| SC-3 | B03 | 16 s | 52 | Giữ khoảng lặng 2s giữa câu 1 và câu 2; giữ `"có thể đã gộp"` [F-40] |
+| SC-4 | B04 | 13 s | 42 | Giữ `"Hanyok viết rằng"` [F-40, F-29] + nghỉ 0,5s trước `[F-17]` |
+| SC-5 | B05 | 19 s | 64 | Giữ `"chưa rõ"`, `"có thể từng tồn tại"`, `"suy đoán"`, `"nhiều khả năng"` [F-41] |
+| SC-6 | B06 | 6 s | 27 | Giữ `[F-41]`, kết thúc bằng vòng lặp nhận thức |
+| **Tổng** | **6** | **73 s** | **244** | ~75–85 giây ở tốc độ đọc 145–155 âm tiết/phút |
 
 ---
 
 ## 2. Kịch bản Chi tiết từng Cảnh (Scene-by-Scene Script)
 
-*Quy ước: Mọi câu khẳng định dữ kiện phải ghi kèm mã bằng chứng [F-n], nhận định [I-n], giả thuyết [H-n] hoặc giai thoại [U-n].*
+*Mọi câu khẳng định dữ kiện giữ đúng mã bằng chứng `[F-n]` từ bản EN gốc (`02_SOURCE_DOSSIER.md`, F-39 đến F-41).*
 
-### Phân đoạn 1: Mở đầu — Bối cảnh & Nghịch lý (0:00 - 1:30)
+### Mở đầu — Hook
 
-#### Beat B01 (0:00 - 0:20) — [Tên beat]
-- **Tín hiệu hình ảnh (Visual Cue):** [Mô tả hình ảnh: Cú máy cận cảnh Macro lướt trên chi tiết nhân vật/tư liệu, ánh sáng tương phản điện ảnh]
-- **Tín hiệu âm thanh (Audio Cue):** [BGM drone tối giản, tiếng hiệu ứng âm thanh trầm sâu]
-- **Lời dẫn (Narration):**
-  > "Nằm ẩn mình sau những dòng lịch sử chính thống suốt nhiều thập kỷ, câu chuyện này dường như không thuộc về những gì chúng ta từng được biết. [F-01]
-  > Một chuỗi biến cố kịch tính đến mức khiến các nhà nghiên cứu ngày nay vẫn chưa thôi tranh luận." [I-01]
+#### Beat B01 / SC-1 (0:00 - 0:07) — Bức điện
+- **Tín hiệu hình ảnh (9:16):** Tranh comic phòng trực vô tuyến Hải quân Mỹ ban đêm (`VA-101` / `VA-102`), ghim thẻ điện tín trích báo cáo San Miguel (`VA-111a` -> `VA-111b`), tô sáng `"TWO COMRADES"` kèm bản dịch `"HAI ĐỒNG CHÍ"`.
+- **Tín hiệu âm thanh:** Nhiễu sóng radio nhẹ (`SFX-17`), một nốt trầm ngắn.
+- **Lời dẫn:**
+  > Một bức điện vô tuyến, bắt được trong bóng tối. [F-39]
+  > “Chúng tôi hy sinh hai đồng chí, nhưng tất cả đều dũng cảm…” [F-39]
 
-#### Beat B02 (0:20 - 0:50) — [Tên beat]
-- **Tín hiệu hình ảnh (Visual Cue):** [Cắt sang toàn cảnh không gian sự kiện hoặc chân dung nhân vật trong bóng tối]
-- **Tín hiệu âm thanh (Audio Cue):** [Tiếng cello hoặc dàn dây bắt đầu réo rắt]
-- **Lời dẫn (Narration):**
-  > "Điều gì đã thực sự xảy ra vào khoảnh khắc định mệnh đó? Và tại sao sự thật lại bị chôn vùi lâu đến như vậy?"
+### Bối cảnh — Context
 
----
+#### Beat B02 / SC-2 (0:07 - 0:19) — Đêm 4/8
+- **Tín hiệu hình ảnh (9:16):** Khu trục hạm Mỹ khai hỏa trong đêm + góc radar (`VA-103`) → bản đồ khu vực Vịnh Bắc Bộ tới Philippines (`VA-104` hoặc `FX-08` theo Proposal A/B/C), tem ngày `ĐÊM 4/8/1964`.
+- **Tín hiệu âm thanh:** Tiếng sóng, gió biển, tiếng sonar ping, tiếng máy teletype.
+- **Lời dẫn:**
+  > Đêm mùng 4 tháng 8. Các tàu khu trục Mỹ đang nã pháo vào những tín hiệu trên màn hình radar. [F-10]
+  > Một trạm thu tin của Mỹ chặn bắt được bức điện vô tuyến từ phía Việt Nam. [F-39]
 
-### Phân đoạn 2: Thâm nhập — Lần theo dấu vết (1:30 - 3:45)
-*(Tiếp tục chi tiết cho các beat tiếp theo...)*
+### Nút thắt — Twist
 
----
+#### Beat B03 / SC-3 (0:19 - 0:35) — Hai cách đọc
+- **Tín hiệu hình ảnh (9:16):** Nền comic bàn phân tích (`VA-105`, `VA-106`), lần lượt ghim thẻ Polaroid hai trang tài liệu thật của Hanyok: `VA-113a` (tr. 208, `"TWO COMRADES"`) → 2 giây màn đen (`VA-73`) → `VA-113b` (tr. 207, `"TWO SHIPS"`) → `VA-113c` (thẻ tóm tắt hai báo cáo riêng rẽ).
+- **Tín hiệu âm thanh:** Tiếng teletype dừng hẳn 2 giây ở khoảng lặng, tiếp theo là một tiếng gõ kim loại.
+- **Lời dẫn:**
+  > Báo cáo của trạm thu tin ghi là “hai đồng chí”. [F-39]
+  > *(nghỉ 2 giây)*
+  > Nhưng bản của Cơ quan An ninh Quốc gia Mỹ gửi về Washington lại ghi là “hai chiếc tàu”. [F-40]
+  > Sử gia Robert Hanyok về sau cho rằng bản dịch ấy có thể đã gộp các bức điện riêng rẽ làm một. [F-40]
 
-## 3. Rà soát Tiêu chuẩn Tai nghe (Spoken Word Audio Check)
-- [ ] Đã đọc to kịch bản bằng miệng từ đầu đến cuối; câu chữ trôi chảy, không bị vấp miệng.
-- [ ] Đã kiểm tra độ dài câu: Cảnh báo với các câu dài trên 25 từ (phải ngắt nhịp phẩy rõ ràng để người đọc không bị hụt hơi).
-- [ ] Không có cấu trúc ngữ pháp thụ động rườm rà ("được/bị" lặp vô thức).
-- [ ] Các từ ngữ có thanh điệu trắc liền nhau trong tiếng Việt đã được tinh chỉnh để giọng đọc không bị giật cục.
-- [ ] 100% dữ kiện đã được gắn mã tham chiếu chính xác về Sổ bằng chứng `02_SOURCE_DOSSIER.md`.
+#### Beat B04 / SC-4 (0:35 - 0:48) — Washington
+- **Tín hiệu hình ảnh (9:16):** Cảnh Phòng làm việc Washington có bản đồ Đông Nam Á trên bàn (`VA-107`) → cảnh không kích bờ biển Việt Nam ngày 5/8 (`VA-108` hoặc `FX-08` theo Proposal A/B/C), tem ngày `NGÀY 5/8/1964`.
+- **Tín hiệu âm thanh:** Nhạc dây trầm dưới giọng đọc; nghỉ 0,5 giây trước câu cuối; tiếng động cơ máy bay từ xa ở câu cuối.
+- **Lời dẫn:**
+  > Tại Washington, các quan chức đang cân nhắc những nghi vấn quanh vụ tấn công. [F-40]
+  > Hanyok viết rằng họ đã xem bản dịch của NSA như bằng chứng trực tiếp. [F-40, F-29]
+  > *(nghỉ 0,5 giây)*
+  > Ngày hôm sau, máy bay Mỹ không kích bờ biển Việt Nam. [F-17]
+
+### Kết — Outro / Loop
+
+#### Beat B05 / SC-5 (0:48 - 1:07) — Điều không thể biết
+- **Tín hiệu hình ảnh (9:16):** Nền comic kho lưu trữ NSA + bóng hồi tưởng 3 tàu phóng lôi P-4 ngày 2/8 ở nửa dưới (`VA-109`), ghim thẻ Polaroid trang 208 thật (`VA-115a` câu `"unknown"` & `"cannot be located"`, tiếp theo `VA-115b` câu `"conjecture"`).
+- **Tín hiệu âm thanh:** Âm phòng trầm, một nốt cello kéo dài ở câu cuối.
+- **Lời dẫn:**
+  > Vì sao chữ “đồng chí” bị đổi thì đến nay vẫn chưa rõ. [F-41]
+  > Bản tiếng Việt gốc và một bản dịch khác có thể từng tồn tại ở trạm thu tin đều không có trong hồ sơ lưu trữ của NSA. [F-41]
+  > Hanyok viết rằng khi không có hai tài liệu đó, tất cả chỉ dừng ở mức suy đoán. [F-41]
+  > Ông tin rằng bức điện nhiều khả năng nói về thương vong từ trận đánh hai ngày trước đó. [F-41]
+
+#### Beat B06 / SC-6 (1:07 - 1:13) — Trở lại
+- **Tín hiệu hình ảnh (9:16):** Bàn hồ sơ cuối với hai tập tài liệu đặt cạnh nhau (`VA-110` / `VA-116`: `"TWO COMRADES"` / `"TWO SHIPS"`), giữ 1 giây sau lời cuối, mờ dần sang đen.
+- **Tín hiệu âm thanh:** Nhiễu sóng từ B01 nhỏ dần; 1 giây im lặng.
+- **Lời dẫn:**
+  > Cả hai cách đọc vẫn còn đó. Những hồ sơ còn sót lại không thể cho chúng ta biết chính xác chúng đã rẽ sang hai hướng từ lúc nào. [F-41]

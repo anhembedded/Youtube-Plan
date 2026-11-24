@@ -1,66 +1,73 @@
-# 04 — Cấu trúc Chuyện kể (Story Architecture)
+# 04 — Cấu trúc chuyện kể (Story Architecture)
 
 <!-- SCHEMA: STORY_ARCHITECTURE_V2 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** The Fence Around the Village (`the-fence-around-the-village`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Video:** Tập 2 · The Fence Around the Village (`the-fence-around-the-village`)
+- **Định dạng:** Bản dài 16:9
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
+- **Thời lượng kế hoạch:** 9:00 (540 giây), trong mục tiêu 8–10 phút
+- **Ngày cập nhật (sau Phản biện độc lập DEF-01..07):** 2026-11-23
 - **Cổng chất lượng:** `QG-4`
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-4)" -->
+- **Trạng thái:** 🟢 PASS `QG-4` (2026-11-23, sau [phê duyệt HG-1](03_DIRECTOR_BLUEPRINT.md#5-phê-duyệt-hg-1)).
+- **Căn cứ:** [Thiết kế đạo diễn](03_DIRECTOR_BLUEPRINT.md) (bản sửa sạch `DEF-01`..`DEF-07`), [định hướng Tầng 1](../01_EDITORIAL_DIRECTION.md) và [sổ bằng chứng Tầng 2](../02_SOURCE_DOSSIER.md)
 
----
+## 1. Phương án cấu trúc (`RULE-04-ALTERNATIVES` & `RULE-04-NOVELTY`)
 
-## 1. Bản đồ Phân đoạn Tổng thể (Sequence Map)
+| Phương án | Trình tự | Đánh đổi |
+| :--- | :--- | :--- |
+| **A · Hành trình một ngày 1962–1963 qua cổng ấp, điểm lật 16/11/1963 và hậu ký Bến Tượng 1964 (đề xuất)** | Mở hình ảnh cổng ấp và lời cảnh báo tháng 2/1963 $\rightarrow$ đối chiếu Xóm Huế và Bến Tượng 3/1962 $\rightarrow$ cái giá rời đất cũ và lớp đệm tre/thuốc lá 1962 $\rightarrow$ một ngày từ sáng tới ban đêm bên trong rào năm 1962–1963 $\rightarrow$ đối chiếu kinh rạch Vĩnh Long – Kiến Hòa $\rightarrow$ phiên họp 16/11/1963 của Sài Gòn $\rightarrow$ hậu ký tháng 5–9/1964 tại Bến Tượng $\rightarrow$ dư âm và ba lớp kết nối sang Tập 3 (F-01–F-04, I-01–I-25). | Giữ sạch tuyệt đối niên đại 1962–1963 trước mốc 16/11/1963, vẫn giữ được tuyến 201 gia đình Bến Tượng làm sợi dây neo từ đầu đến hậu ký 1964 và tránh lấn sang diễn biến quân sự 92 ngày đêm của Tập 3. Cần gắn nhãn năm và địa danh tức thì ở mỗi cảnh đối chiếu. |
+| B · Đối chiếu ba vùng địa lý nối tiếp nhau | Đi lần lượt theo địa lý: Vùng quanh Sài Gòn (Củ Chi, Bến Cát, Long An) $\rightarrow$ Duyên hải miền Trung (Quảng Ngãi, Phú Yên) $\rightarrow$ Đồng bằng sông Cửu Long (Vĩnh Long, Kiến Hòa, An Giang, Cà Mau) $\rightarrow$ tổng kết ngày 16/11/1963 (I-01, I-13, I-15, I-16, I-19, I-20, I-21, I-22). | Làm rõ bức tranh phân vùng từ đầu, nhưng chặt đứt mạch trải nghiệm của 201 gia đình Bến Tượng và dễ biến phần thân phim thành chuỗi báo cáo địa phương lặp nhịp. |
 
-<!-- REQUIRED: SEQUENCE_MAP_TABLE -->
-<!-- RULES: Long-form partitions 100% runtime into 5 standard sequences; Short-form uses 4 compressed phases. -->
+**Điểm khác biệt cấu trúc so với hai video gần nhất của kênh:** Tập Vịnh Bắc Bộ xếp sự kiện theo trục giờ chiến dịch trên hải đồ và các bức điện tín; Tập 1 của bộ ba Ấp Chiến lược dùng trục chính sách từ bàn hoạch định đến phép đếm trong bản ghi nhớ Taylor rồi quay về bờ ruộng Củ Chi. Tập 2 này chọn **cấu trúc biên tập theo nhịp sinh hoạt nông thôn một ngày trong giai đoạn 1962–1963**, kết hợp **vòng đối chiếu ấn phẩm tháng 2/1963 với kết luận ngày 16/11/1963 theo hồ sơ được dẫn** và **hậu ký tháng 5–9/1964 tại Bến Tượng**. [Vịnh Bắc Bộ, bản dài](../../gulf-of-tonkin-1964/long/04_STORY_ARCHITECTURE.md) · [Ấp Chiến lược Tập 1, bản dài](../../strategic-hamlet-program-1962-1963/long/04_STORY_ARCHITECTURE.md)
 
-### 1.1 Cấu trúc Bản dài (16:9 — 3 Hồi / 5 Phân đoạn)
-| Phân đoạn (Sequence) | Tên phân đoạn | Thời lượng ước tính | Tỷ lệ thời lượng | Mục tiêu tâm lý của phân đoạn | Điểm neo chuyển cảnh (Transition) |
-| :---: | :--- | :---: | :---: | :--- | :--- |
-| **`SEQ-01`** | Mở đầu: Bối cảnh & Nghịch lý | 0:00 - 1:30 | 0–15% | Kích hoạt tò mò trí tuệ, mở nghịch lý trung tâm | Cú đẩy máy cận cảnh + khoảng lặng âm thanh |
-| **`SEQ-02`** | Thâm nhập: Lần theo dấu vết | 1:30 - 3:45 | 15–40% | Cung cấp dữ kiện nền, tạo cảm giác khám phá | Biến đổi nhạc nền từ trầm sang dồn dập |
-| **`SEQ-03`** | Xung đột: Giằng co & Cái giá | 3:45 - 6:30 | 40–70% | Đẩy kịch tính lên cao trào, phơi bày bất cập | Giọng đọc hạ xuống thì thầm, tiếng rè radio |
-| **`SEQ-04`** | Cao trào: Lời giải & Sự thật | 6:30 - 8:00 | 70–85% | Bùng nổ nhận thức, giải mã câu hỏi trung tâm | Âm thanh vang vọng, hình ảnh mở rộng |
-| **`SEQ-05`** | Dư ba: Chiêm nghiệm thời đại | 8:00 - 9:30 | 85–100% | Lắng đọng cảm xúc, neo lại bài học lịch sử | Fade out dần về màu đen, cello solo |
+## 2. Bản đồ phân đoạn (Sequence Map)
 
-### 1.2 Cấu trúc Bản ngắn (9:16 Shorts / Reels — Cấu trúc 4 Bước)
-| Phân đoạn (Phase) | Thời lượng | Mục tiêu giữ chân | Hành động thị giác & Kịch tính | Cơ chế kỹ thuật |
-| :--- | :---: | :--- | :--- | :--- |
-| **`HOOK`** | 0:00 - 0:03 | Kích hoạt tò mò ngay giây đầu | Chi tiết dị thường / Nghịch lý đập vào mắt | Giọng đọc vào ngay câu hỏi chốt, cắt nhanh |
-| **`CONTEXT`** | 0:03 - 0:15 | Đặt khán giả vào hoàn cảnh | Manh mối bất ngờ khiến người xem không thể vuốt | Xuất hiện tài liệu hoặc bản đồ động |
-| **`TWIST`** | 0:15 - 0:45 | Lật ngược tình thế / Cao trào | Lời giải đáp làm đảo lộn suy đoán ban đầu | Cú lật tư liệu, nhịp dựng tăng tốc |
-| **`LOOP_OUTRO`** | 0:45 - 0:60 | Chốt hạ ý niệm / Vòng lặp | Câu chốt triết lý hoặc vòng lặp mượt mà về đầu | Câu thoại cuối nối âm vào câu mở đầu |
+| Phân đoạn | Tên phân đoạn | Mốc dự kiến | Thời lượng & Tỷ lệ | Mục tiêu tâm lý của phân đoạn | Điểm neo chuyển cảnh (Transition) |
+| :--- | :--- | :---: | :---: | :--- | :--- |
+| **`SEQ-01`** | Mở đầu: Cánh cổng, Lời cảnh báo 2/1963 & Hai hoàn cảnh | 0:00–1:15 | 75 giây (14%) | Kích hoạt tò mò bằng hình ảnh trước số liệu; đặt nghịch lý từ chính ấn phẩm Sài Gòn tháng 2/1963 và bối cảnh độc lập cho khán giả mới. | Cắt từ cận cảnh trẻ em sau kẽm gai qua khoảng lặng 1,5 giây sang bản đồ Vùng 1 quanh Sài Gòn. |
+| **`SEQ-02`** | Thâm nhập: Cái giá của việc rời đất cũ & Lớp đệm sinh tồn | 1:15–3:45 | 150 giây (28%) | Giải mã hai ngầm định văn hóa bản địa (nhà vườn Nam Bộ và quỹ tre ba năm), biến chính sách thành tổn thất cụ thể trên 201 gia đình Bến Tượng và vụ thuốc lá Củ Chi. | Hạ nhạc và tắt giọng đọc 2,0 giây trên cận cảnh bàn chân trần bên lưỡi cuốc dưới hào bùn ngập nước (`VA-24d`). |
+| **`SEQ-03`** | Xung đột: Một ngày 1962–1963 bên trong vành đai kiểm soát | 3:45–6:05 | 140 giây (26%) | Đẩy cảm giác bị giám sát từ sáng tới giờ đóng cổng ban đêm, rồi đưa tiếng nói phản kháng năm 1962 về trợ cấp, tiền công và mùa vụ ở vùng Bình Minh. | Ngắt giọng 1,5 giây trên bức ảnh trạm gác kiểm tra giấy tờ cổng ấp Long An (`VA-25k`). |
+| **`SEQ-04`** | Đối chiếu, Điểm lật 11/1963 & Hậu ký Bến Tượng 1964 | 6:05–8:20 | 135 giây (25%) | Đối chiếu vùng kinh rạch Vĩnh Long – Kiến Hòa và góc nhìn đa chiều 1962–1963; tung điểm lật từ phiên họp 16/11/1963 của Sài Gòn, rồi đặt hậu ký tháng 5–9/1964 tại Bến Tượng sau khoảng lặng. | Khoảng lặng 2,0 giây sau hai kết luận ngày 16/11/1963 trước khi mở sang hậu ký tháng 5–9/1964. |
+| **`SEQ-05`** | Dư âm & Ba lớp kết nối sang Tập 3 | 8:20–9:00 | 40 giây (7%) | Lắng đọng về tác động đời sống (không kể trước kết luận quân sự của Tập 3), mở câu hỏi sang Tập 3, hiện thẻ nguồn và màn hình kết chuẩn kênh. | Hạ nhạc dây trầm về âm nền kết hợp chuyển động nhẹ, giữ bố cục End Screen chuẩn `AMN-13`. |
 
----
+## 3. Bảng phân tích nhịp chi tiết (Beat Sheet)
 
-## 2. Bảng Phân tích Nhịp chi tiết (Beat Sheet)
+*Quy ước cấu trúc: Nhịp từ bình minh đến ban đêm là khung tổ chức biên tập các ghi chép thực địa 1962–1963, neo trên 201 gia đình Bến Tượng và phân tách rõ địa điểm, năm quay của từng nhóm tư liệu đối chiếu. Diễn biến tháng 5–9/1964 tại Bến Tượng (`I-25`) chỉ xuất hiện ở nhịp hậu ký `B19` sau phiên họp 16/11/1963 (`B17`).*
 
-<!-- REQUIRED: BEAT_SHEET_TABLE -->
-<!-- FIELD_SCHEMA: Beat_ID (Bnn), Sequence_ID (SEQ-nn), Time_Window, Action_Description, Psychological_Function, Evidence_Codes -->
-<!-- RULE: Cấm viết câu văn thoại kịch bản hoàn chỉnh ở đây; chỉ mô tả hành động, dữ kiện và chức năng tâm lý. -->
+| Nhịp | Phân đoạn | Mốc dự kiến | Thời lượng | Mô tả hành động / Diễn tiến thông tin | Chức năng tâm lý | Mã bằng chứng |
+| :---: | :---: | :---: | :---: | :--- | :--- | :---: |
+| **`B01`** | SEQ-01 | 0:00–0:20 | 20s | Mở bằng hình ảnh trực quan của cổng ấp, hàng rào tre/kẽm gai và người phụ nữ dừng trước trạm kiểm soát cổng ấp (`VA-25k`, gắn nhãn Long An, ảnh đăng 2/1963, chưa đọc số liệu); đặt hai câu bối cảnh độc lập cho người xem mới về chương trình Ấp Chiến lược năm 1962 do chính quyền Sài Gòn triển khai với sự hậu thuẫn của Mỹ, chuyển câu hỏi từ thiết kế hệ thống sang đời sống bên trong hàng rào. | Kích hoạt tò mò thị giác | `F-01`, `F-02`, `F-04` |
+| **`B02`** | SEQ-01 | 0:20–0:42 | 22s | Lật trang 13 của ấn phẩm tiếng Anh chính thức do Nha Tổng Giám đốc Thông tin VNCH phát hành tại Sài Gòn tháng 2/1963 (`VA-25c`, `Direct Evidence`): nêu tuyên bố rằng ấp chiến lược không được thiết kế để giam cầm người dân mà để bảo vệ họ, kèm lời cảnh báo của chính văn kiện ấy rằng nếu bên trong hàng rào có bất công thì dân sẽ tin rằng họ bị giam cầm; đối chiếu ngắn lời hứa chương trình tự túc trên trang sách. | Gieo nghịch lý trí tuệ | `F-04`, `I-23` |
+| **`B03`** | SEQ-01 | 0:42–0:43.5 | 1.5s | **Khoảng lặng 1:** Ngắt giọng đọc và nhạc nền trong 1,5 giây; giữ âm nền đồng ruộng mỏng ở mức −36 dB trên khung hình trẻ em và người dân đứng nhìn ra từ sau hàng rào kẽm gai (`VA-24j`, khoảng sạch `00:08–00:32`, `Atmospheric Visual`). | Khắc sâu câu hỏi mở | `F-04`, `I-24` |
+| **`B04`** | SEQ-01 | 0:43.5–1:15 | 31.5s | Mở bản đồ Vùng 1 (vành đai quanh Sài Gòn gồm Củ Chi, Bến Cát và tỉnh giáp ranh Long An) để giới thiệu hai trường hợp di dời tháng 3/1962: đối chiếu cổng chào lễ khánh thành Xóm Huế (Củ Chi, 3/3/1962, `VA-07`, `Direct Evidence`) nơi khảo sát Mỹ ghi nhận chỉ 10 hộ gia đình trên tổng số 1.768 cư dân phải dời nhà với cuộc gom dân cưỡng bức quy mô lớn bắt đầu cùng tháng tại quận Bến Cát; nêu rõ giới hạn không gán người trong ảnh lễ khánh thành là 10 hộ di dời. Kết nhịp bằng lời định hướng đang chuyển giữa các cộng đồng khác nhau. Hiện nhãn địa danh, thời điểm và nguồn ngay khi đổi trường hợp. | Định vị tương phản | `F-01`, `F-02`, `I-01`, `I-02`, `I-19`, `U-01` |
+| **`B05`** | SEQ-02 | 1:15–1:55 | 40s | Định vị Bến Tượng (Lai Uyên, Bến Cát). Theo Tờ trình Tổng thống VNCH 10/4/1962 do Huỳnh Thị Liêm dẫn, ngày 22–26/3/1962 lực lượng chiến dịch gom 201 gia đình (968 người) từ dọc bảy con suối vào năm trại tạm trú. Hồ sơ ghi huy động 82 xe bò và cấp gạo, nông cụ. Dùng bản đồ/sơ đồ cho việc gom vào ấp. Nếu cắt sang hình dựng nhà `VA-24e/f`, ghi ngay nhãn tư liệu bối cảnh 1963, địa điểm chưa xác định. | Thiết lập sợi dây con người | `I-19`, `I-24` |
+| **`B06`** | SEQ-02 | 1:55–2:25 | 30s | **Nhà và đất cũ:** Dùng sơ đồ minh họa nhà, vườn, nguồn nước và phần mộ tổ tiên để giải thích việc rời nền nhà cũ (`I-14`). Dùng lu nước và khung nhà `VA-24e/h` với nhãn tư liệu bối cảnh 1963, địa điểm chưa xác định. Chuyển rõ sang khảo sát vùng Bình Minh khi đối chiếu lời quận trưởng về trợ cấp với lời nông dân được hỏi riêng. | Giải mã ý nghĩa mất đất cũ | `I-03`, `I-14`, `I-24` |
+| **`B07`** | SEQ-02 | 2:25–3:05 | 40s | **Tre và công đào đắp:** Dùng cảnh cuốc hào `VA-24d` (tư liệu bối cảnh 1963, địa điểm chưa xác định), ảnh chẻ tre `VA-25e` (Thừa Thiên, ấn phẩm 2/1963), và sơ đồ so sánh hai khoảng thời gian. Theo khảo sát vùng quanh Sài Gòn, tre có thể bán là khoản dự phòng của hộ và cần khoảng ba năm để trưởng thành. Nhóm khảo sát đánh giá rào tre non có nguy cơ giòn mục trong một năm. | Cảm nhận mất khoản dự phòng | `I-05`, `I-07`, `I-24` |
+| **`B08`** | SEQ-02 | 3:05–3:43 | 38s | Từ tư liệu minh họa Thừa Thiên, định vị trở lại vùng Bình Minh. Nhóm khảo sát thuật lời nông dân rằng sản lượng thuốc lá còn khoảng một phần mười, chủ yếu do lịch lao động công cộng, bên cạnh nguyên nhân khác. Đặt cạnh nhận xét của quận trưởng và cảnh báo của nhóm khảo sát về nguy cơ nợ kéo dài. Dùng đồ họa đơn giản cho sản lượng hụt và khoản tre dự phòng vừa mất. Chuyển số liệu làm xâu và huy động ở Đức Phổ sang `Episode Research Notes`. | Nối mất mùa với mất lớp đệm sinh kế | `I-06`, `I-07`, `I-08`, `I-20` |
+| **`B09`** | SEQ-02 | 3:43–3:45 | 2.0s | **Khoảng lặng 2:** Ngắt giọng đọc và hạ nhạc nền trong 2,0 giây; giữ âm nền không gian mỏng −36 dB trên cận cảnh bàn chân trần bên lưỡi cuốc dưới đáy hào bùn ngập nước (`VA-24d`, `Atmospheric Visual`). | Lắng nghe cái giá lao động | `I-05`, `I-06`, `I-07`, `I-24` |
+| **`B10`** | SEQ-03 | 3:45–4:20 | 35s | Đi qua cánh cổng vào nhịp giám sát hành chính ban ngày bên trong vành đai năm 1962–1963: khởi đầu bằng cuộc tổng điều tra nhân khẩu của Đội Tái thiết Nông thôn (khiến một số người bỏ trốn và các hộ bị nghi cảm tình với đối phương bị gom về sát đồn quân sự), tiếp nối bằng biển số nhà và bảng danh sách dán ảnh từng nhân khẩu treo trên tường để cảnh sát điểm danh (hiển thị bằng thẻ hồ sơ `FX-07`, không gán lên cảnh bữa cơm `VA-24g`), và tổ chức các nhóm năm hộ, thường có người đứng đầu do chính quyền bổ nhiệm (giải thích cách tổ chức trước tên gọi liên gia). Kết hợp đoạn bữa cơm sạch `00:06–00:11` của `VA-24g` (nhãn tư liệu bối cảnh 1963, địa điểm chưa xác định) và ảnh cổng ấp Long An (`VA-25k`). | Tạo cảm giác không gian khép kín | `I-09`, `I-10`, `I-13`, `I-14`, `I-24` |
+| **`B11`** | SEQ-03 | 4:20–5:00 | 40s | Giữ hai điểm: ưu tiên giấy phép dân sự ở An Giang (Lưu trữ tỉnh An Giang HS 381), và buổi tập gác bằng gậy tre trong ghi chép RAND. Đổi nhãn nguồn giữa hai ví dụ; dùng đồ họa nguồn cho gậy tre. Ghi chép về dân vệ lấy hoa quả, gia cầm và việc dựng lại hàng rào đưa vào Research Notes. | Tăng sức ép kiểm soát thường nhật | `I-11`, `I-21` |
+| **`B12`** | SEQ-03 | 5:00–5:35 | 35s | **Giờ đi lại ở Tân Thành:** Định vị cụm ấp thí điểm Tân Thành, Cà Mau, bằng lời và bản đồ. Đồ họa nhấn một cửa và khung giờ đóng 18:00–06:00. Đặt câu hỏi khung giờ đó có ý nghĩa gì với người cần đi làm sớm hoặc trở về muộn. Vụ thuốc lá ở vùng Bình Minh đã được giải thích riêng tại `B08`. | Hiểu hệ quả của giờ đóng cổng | `I-13` |
+| **`B13`** | SEQ-03 | 5:35–6:03.5 | 28.5s | Tiếng nói phản kháng và hoài nghi ngay trong năm 1962 tại vùng Bình Minh (Củ Chi – Bến Cát, giữ đúng lớp quy gán ghi chép khảo sát Mỹ `Lớp 2`, không lồng tiếng giả): trong khi những gia đình mới dời ở Bến Tượng bước vào trại tạm trú với 600 gam gạo và bộ nông cụ còn những lợi ích như cho vay heo giống, gia cầm ở Củ Chi mới chỉ ở trạng thái sắp triển khai lúc đoàn rời đi tháng 4/1962, chính những người nông dân được hỏi riêng đã cho biết chưa nhận tiền công hoặc trợ cấp; 500 đồng là lời hứa áp dụng về sau, gọi vụ thuốc lá mất chín phần mười là một thất bại và hoài nghi những hy sinh họ phải gánh. | Khép cao trào hoài nghi năm 1962 | `I-03`, `I-06`, `I-08`, `I-18`, `I-19` |
+| **`B14`** | SEQ-03 | 6:03.5–6:05 | 1.5s | **Khoảng lặng 3:** Ngắt giọng đọc và nhạc trong 1,5 giây; giữ âm nền phòng mỏng −36 dB trên bức ảnh kiểm tra giấy tờ tại trạm gác cổng ấp Long An (`VA-25k`, Long An, ảnh đăng 2/1963). | Neo cảm xúc trước khi chuyển vùng | `F-04`, `I-13` |
+| **`B15`** | SEQ-04 | 6:05–6:45 | 40s | Chuyển bản đồ xuống Vùng 3 (đồng bằng sông Cửu Long phía Nam Sài Gòn) cùng thước phim xuồng ba lá và cổng Ấp Chiến lược Lương Phú A (`VA-24c` khoảng sạch `00:00–00:31`, cắt bỏ đuôi `CHƠN-THÀNH`, `Direct Evidence`, Kiến Hòa 1963): chỉ ra sự đứt gãy giữa cấu trúc làng mở trải dài hàng cây số dọc kinh rạch Nam Bộ với vành đai rào khép kín; mô tả một ấp Kiến Hòa chỉ đắp một mặt không giáp kinh và mở đường tuần tra dưới rặng dừa, còn Vĩnh Long bỏ hào bao quanh ấp mà chỉ giữ đồn trung tâm, ban đêm rải các tấm ván chông sắt di động và lựu đạn đổi vị trí mỗi đêm trong khi cố tình để một số hộ rìa làng ở ngoài rào làm tiền đồn báo tin. | Mở rộng biến thể thực địa | `I-14`, `I-15`, `I-16`, `I-24` |
+| **`B16`** | SEQ-04 | 6:45–7:15 | 30s | Dẫn bằng chuyến thăm thân dịp Tết đầu năm 1962 trong thư ngoại giao Mỹ ở một số nơi tại vùng đồng bằng, rồi dùng RAND giải thích vì sao giá trị của an ninh khác nhau tùy mức đe dọa tại từng cộng đồng. Chuyển bảng ấp hoàn thành và lời hứa phân bón sang Research Notes. | Giữ công bằng sử liệu hai phía | `I-17` |
+| **`B17`** | SEQ-04 | 7:15–7:55 | 40s | **Điểm lật 16/11/1963:** Định vị Hội đồng Quân nhân Cách mạng sau cuộc đảo chính lật đổ Ngô Đình Diệm. Trở lại trang 13 đã gieo ở `B02` (`VA-25c`), đánh dấu lời cảnh báo và lần lượt đặt cạnh hai kết luận từ phiên họp: dồn dân quá nhanh và cưỡng bức; yêu cầu dân đóng góp quá nhiều. Ghi trên hình “Phạm Đức Thuận, tr. 221, dẫn hồ sơ TTLTQG II”. Trang hiện trên hình là ấn phẩm tháng 2/1963. | Bùng nổ nhận thức | `F-04`, `I-22` |
+| **`B18`** | SEQ-04 | 7:55–7:57 | 2.0s | **Khoảng lặng 4:** Ngắt giọng và nhạc 2 giây. Giữ Room Tone −36 dB trên hình trang 13 đã đánh dấu và nhãn nguồn trước khi chuyển mốc sang 1964. | Thẩm thấu cú lật tư liệu | `I-22`, `F-04` |
+| **`B19`** | SEQ-04 | 7:57–8:20 | 23s | **Hậu ký Bến Tượng, tháng 5–9/1964:** Dùng bản đồ định vị Bến Tượng và sơ đồ chuyển động ấp → xóm cũ. Đặt nhãn “Sơ đồ minh họa · SRC-465”, không vẽ hành trình cụ thể khi nguồn chưa xác định. Theo Huỳnh Thị Liêm, Ban chỉ đạo phá ấp phát truyền đơn đầu tháng 5 với yêu sách tự do về xóm cũ sản xuất, đi sớm về tối; khoảng giữa tháng 9, xe bò và xe trâu chở tôn, gỗ về làng cũ. Kể ở cấp cộng đồng Bến Tượng. Lấy `B17–B19` làm trọng tâm đoạn xem thử 7:10–8:25 có lời dẫn và phụ đề ở `QG-6`, gồm chuyển vào từ `B16` và chuyển ra sang `B20`. | Cao trào hậu ký nhân văn 1964 | `I-25` |
+| **`B20`** | SEQ-05 | 8:20–8:32 | 12s | Giữ vị trí sau hậu ký Bến Tượng năm 1964. Đánh dấu đây là lời hồi tưởng về giai đoạn di dời 1962–1963, trở lại sơ đồ nhà vườn ở `B06`. Dùng nhãn hồi tưởng rõ để hình không bị hiểu là cảnh gia đình vẫn sống trong ấp năm 1964. | Lắng đọng nhân văn | `I-14`, `I-19` |
+| **`B21`** | SEQ-05 | 8:32–8:40 | 8s | **Lớp kết 1 — Câu chuyển sang Tập 3 bằng giọng đọc (`Spoken Narrative Bridge`):** Không đọc lời kêu gọi Subscribe; chỉ chuyển tự nhiên từ việc người dân bên trong hàng rào đã bất mãn và trở về xóm cũ sang câu hỏi mở của Tập 3 về việc khi hàng rào dựng lên để kiểm soát ngôi làng thì ai thực sự nắm quyền kiểm soát những ngôi làng ấy khi màn đêm buông xuống. | Mở câu hỏi sang Tập 3 | `I-15`, `I-22` |
+| **`B22`** | SEQ-05 | 8:40–8:50 | 10s | **Lớp kết 2 — Thẻ công khai chứng cứ (`Selected Sources`, `CH-9`):** Hiện tối đa bốn nguồn trụ cột dễ đọc (`Viet Nam's Strategic Hamlets, Saigon 2/1963`; `TTLTQG II & An Giang Archive HS 381 via Vietnamese Scholarship`; `RAND RM-3208-ARPA Field Survey`; `NARA 39th Signal Bn Reel 1963`) và chỉ dẫn khán giả mở bản `Episode Research Notes` đầy đủ trong phần mô tả. | Minh bạch nguồn chứng cứ | `F-02`, `F-04`, `I-19`, `I-21`, `I-22`, `I-24` |
+| **`B23`** | SEQ-05 | 8:50–9:00 | 10s | **Lớp kết 3 — Màn hình kết chuẩn `AMN-13` (`Visual End-Screen & CTA`):** Giữ cụm chữ nhận diện chuẩn bên trái (`WHERE THEY STOOD`, khẩu hiệu kênh, `Subscribe for more stories`); bên phải đặt nút Subscribe và một ô xem tiếp trỏ thẳng sang Tập 3 khi đã công khai (hoặc trỏ vào Playlist *The Strategic Hamlet Program* / Tập 1 nếu Tập 3 chưa phát hành, không dùng dòng chữ giữ chỗ). | Kêu gọi hành động tiếp theo | — |
 
-| Beat # | Phân đoạn | Thời lượng | Mô tả hành động / Diễn tiến thông tin | Chức năng tâm lý | Mã bằng chứng liên quan |
-| :---: | :---: | :---: | :--- | :--- | :---: |
-| **`B01`** | SEQ-01 | 0:00 - 0:25 | Xuất hiện hiện vật/tư liệu trong bối cảnh, phơi bày một nghịch lý thị giác | Kích hoạt tò mò thị giác | `F-01` |
-| **`B02`** | SEQ-01 | 0:25 - 0:55 | Đặt ra mâu thuẫn nhận thức: sự tương phản giữa báo cáo chính thức và thực địa | Tạo nghịch lý trí tuệ | `I-01` |
-| **`B03`** | SEQ-01 | 0:55 - 1:30 | Mở rộng bối cảnh chiến dịch và áp lực lịch sử bao quanh hai bên | Mở rộng quy mô câu chuyện | `F-02` |
-| **`B04`** | SEQ-02 | 1:30 - 2:30 | Lực lượng hai phía cơ động tiếp cận; triển khai đội hình tác chiến | Xây dựng sự căng thẳng ngầm | `F-03` |
-| **`B05`** | SEQ-02 | 2:30 - 3:45 | Phát hiện nhật ký, báo cáo tình báo hoặc dấu vết khác thường của đối phương | Khám phá chiều sâu chủ thể | `F-04`, `I-02` |
-| **`B06`** | SEQ-03 | 3:45 - 5:00 | Xung đột trực tiếp bùng nổ: Giao tranh áp sát, hỏa lực thử nghiệm gặp bế tắc | Đẩy vào cao trào căng thẳng | `F-05` |
-| **`B07`** | SEQ-03 | 5:00 - 6:30 | Tình thế hiểm nghèo: Tổn thất con người gia tăng; quyết định khắc nghiệt của chỉ huy | Đồng cảm, trăn trở sâu sắc | `F-06`, `H-01` |
-| **`B08`** | SEQ-04 | 6:30 - 7:30 | Khoảnh khắc phát lộ bằng chứng then chốt giải mã bí ẩn của chiến dịch | Vỡ òa nhận thức (Epiphany) | `F-07` |
-| **`B09`** | SEQ-04 | 7:30 - 8:00 | Lời giải đáp trực diện cho câu hỏi kịch tính trung tâm | Thỏa mãn sự tò mò | `I-03` |
-| **`B10`** | SEQ-05 | 8:00 - 9:30 | Dư âm và bài học mà câu chuyện để lại cho nhận thức lịch sử hôm nay | Chiêm nghiệm sâu sắc | `I-04` |
+## 4. Rà soát khớp nối cổng QG-4 (Evaluation Matrix)
 
----
+- [x] `[QG4-CRIT-1]` Bản đồ phân đoạn chia trọn 100% thời lượng kế hoạch **9:00 (540 giây)** vào 5 phân đoạn chuẩn (`SEQ-01` đến `SEQ-05`) khớp đồng bộ từng giây với Bản thiết kế Đạo diễn Tầng 3.
+- [x] `[QG4-CRIT-2]` Bảng Beat Sheet gồm đủ 23 nhịp (`B01`..`B23`) với đủ 6 trường (`Nhịp`, `Phân đoạn`, `Thời lượng`, `Mô tả hành động`, `Chức năng tâm lý`, `Mã bằng chứng`), trong đó 4 khoảng lặng của Mô-đun 5 (`B03`, `B09`, `B14`, `B18`) đều có ô riêng.
+- [x] `[QG4-CRIT-3]` 100% sự kiện lịch sử trong các nhịp đều đối chiếu trực tiếp tới mã chứng cứ hợp lệ (`F-01`..`F-04`, `I-01`..`I-25`, `H-01`, `U-01`) trong [Sổ bằng chứng Tầng 2](../02_SOURCE_DOSSIER.md); tách bạch hoàn toàn diễn biến 1962–1963 (`I-01..I-24`) trước mốc 16/11/1963 (`B17`) với hậu ký Bến Tượng tháng 5–9/1964 (`I-25` ở `B19`).
+- [x] `[QG4-CRIT-5]` Tài liệu chỉ mô tả cấu trúc, diễn tiến thông tin và chức năng tâm lý; hoàn toàn không chứa lời thoại văn xuôi hay dấu ngoặc kép trích thoại của Tầng 5 (`RULE-04-SEPARATION`).
+- [x] `[QG4-CRIT-6]` Đã đối chiếu 2 phương án cấu trúc thực sự khác nhau (Phương án A vs. Phương án B), chọn Phương án A và nêu rõ điểm khác biệt cấu trúc so với hai video gần nhất của kênh ([Vịnh Bắc Bộ, bản dài](../../gulf-of-tonkin-1964/long/04_STORY_ARCHITECTURE.md) và [Tập 1 Ấp Chiến lược, bản dài](../../strategic-hamlet-program-1962-1963/long/04_STORY_ARCHITECTURE.md)).
 
-## 3. Rà soát Khớp nối Cổng QG-4 (Evaluation Matrix)
-
-<!-- REQUIRED: EVALUATION_CHECKLIST -->
-- [ ] `[QG4-CRIT-1]` Sequence Map partitions the total target runtime into narrative blocks; a shape other than the default is justified in the file.
-- [ ] `[QG4-CRIT-2]` Beat Sheet defines: Beat ID, Sequence, Duration, Core Action, Psychological Function, Evidence Codes.
-- [ ] `[QG4-CRIT-3]` 100% of historical facts in beats trace back to valid codes in `02_SOURCE_DOSSIER.md`.
-- [ ] `[QG4-CRIT-5]` File contains zero full voice-over prose lines; structural separation preserved.
-- [ ] `[QG4-CRIT-6]` At least two genuinely different structures shown with the recommended one marked, and the difference from the last two videos stated.
+### Tự kiểm (Self-Check WORKFLOW_04)
+1. *Nhìn dọc cột Chức năng tâm lý, câu chuyện có leo thang liên tục về phía cao trào không?* — **Có:** Đi từ tò mò (`B01`) $\rightarrow$ nghịch lý sách (`B02`) $\rightarrow$ mất đất, mất quỹ tre & mùa thuốc lá (`B05–B08`) $\rightarrow$ kiểm soát ban ngày/đêm và hoài nghi năm 1962 (`B10–B13`) $\rightarrow$ biến thể kinh rạch & điểm lật phiên họp 16/11/1963 (`B15–B17`) $\rightarrow$ hậu ký Bến Tượng 1964 (`B19`) $\rightarrow$ dư âm & chuyển Tập 3 (`B20–B23`).
+2. *Phân đoạn 4 (`SEQ-04`) có mang lại đúng điểm bùng nổ nhận thức đã hứa trong Blueprint Tầng 3 không?* — **Có:** Đối chiếu trang 13 với kết luận cuộc họp ngày 16/11/1963 theo hồ sơ được dẫn (`B17`) để khép vòng cảnh báo tháng 2/1963, rồi chốt bằng hậu ký Bến Tượng tháng 5–9/1964 (`B19`).
+3. *Mọi khoảng lặng từ Mô-đun 5 của Blueprint có được cấp ô nhịp riêng không?* — **Có:** Đủ 4 nhịp riêng (`B03` 1,5s ở `0:42`, `B09` 2,0s ở `3:43`, `B14` 1,5s ở `6:03.5`, `B18` 2,0s ở `7:55`).

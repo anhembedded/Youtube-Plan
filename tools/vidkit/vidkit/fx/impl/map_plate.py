@@ -17,7 +17,7 @@ from .map_axes import draw_graticules, draw_scale_bar, km_per_pixel_x
 from .map_glass import finish_glass
 from .map_heading import draw_heading, heading_rects, places_rects
 from .ink_cache import cached_layer
-from .map_marks import TIER_NAMES, draw_place, draw_route_label, label_font, paint_grid, paint_sea, tier_spec
+from .map_marks import TIER_NAMES, draw_dashed_border, draw_place, draw_route_label, label_font, paint_grid, paint_sea, tier_spec
 from .map_relief import draw_animated_curved_route, draw_theater_frame, paint_clean_dark_chart
 from .map_styles import PaperMapStyle
 from .map_tracks import draw_track, draw_zone, norm_tracks, norm_zones
@@ -233,7 +233,8 @@ class MapPlate(Layer):
         lon0, lon1, lat0, lat1 = self._window
         rw = max(1, round(ctx.theme.rule_weight * k))
         dark = self._style.tidy_ticks()
-        b_col = (155, 148, 136, round(90 * a)) if dark else self._style.ink(ctx.theme) + (round(220 * a),)
+        b_col = (212, 200, 176, round(190 * a)) if dark else self._style.ink(ctx.theme) + (round(220 * a),)
+        bw = max(2, round(2.2 * k)) if dark else rw
         for feat in self._map_source.features("ne_50m_admin_0_boundary_lines_land.geojson"):
             geom = feat.get("geometry", {})
             coords = geom.get("coordinates", [])
@@ -241,11 +242,11 @@ class MapPlate(Layer):
             for line in lines:
                 pts = [to_xy(c[0], c[1]) for c in line if lon0 - 1 < c[0] < lon1 + 1 and lat0 - 1 < c[1] < lat1 + 1]
                 if len(pts) > 1:
-                    for i in range(len(pts) - 1):
-                        if dark and i % 2 == 1:
-                            continue
-                        p1, p2 = pts[i], pts[i + 1]
-                        d.line((p1[0], p1[1], p2[0], p2[1]), fill=b_col, width=1 if dark else rw)
+                    if dark:
+                        draw_dashed_border(d, pts, b_col, bw, max(10.0, 14.0 * k), max(7.0, 9.0 * k))
+                    else:
+                        for p1, p2 in zip(pts, pts[1:]):
+                            d.line((p1[0], p1[1], p2[0], p2[1]), fill=b_col, width=bw)
 
     def _draw_route_and_places(self, d: ImageDraw.ImageDraw, ctx: Ctx, size: tuple[int, int], a: float, k: float) -> None:
         to_xy = self._to_xy(size)

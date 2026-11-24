@@ -14,6 +14,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-004](proposal/PRO-004.md) | Đánh giá và đề xuất bản sắc hình ảnh cho ngách AMN-13 (Where They Stood) | ✅ Accepted (trừ câu 4) | 2026-11-15 |
 | [PRO-005](proposal/PRO-005.md) | Cải thiện bộ công cụ vidkit sau lần dựng video dài đầu tiên (9 mục, hai đợt) | 🟡 Proposed | 2026-11-18 |
 | [PRO-006](proposal/PRO-006.md) | Ba cải tiến vidkit cho phim tài liệu chiến tranh dài: bản đồ nền tối, clip nhỏ ở góc khung, gạch chân và làm nổi bật trên tài liệu | ✅ Accepted | 2026-11-19 |
+| [PRO-007](proposal/PRO-007.md) | Pipeline animation cho sơ đồ và thẻ thông tin (HTML5/SVG/GSAP hoặc Remotion ghép vào `vidkit`), không dùng nền trơn | 🟡 Proposed | — |
 
 ## Epics
 
@@ -36,7 +37,8 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-016](epics/EPIC-016_vidkit-refactor-design-and-speed/README.md) | Tái cấu trúc `vidkit`: sửa lỗi, làm chắc thiết kế và tăng tốc dựng ở khổ thật, hình không đổi (D-134) | 🟡 In progress (8/14 task con; A–H xong) | Đã xong EPIC-016A (lệnh đo), B (sửa 3 lỗi), C (nơi nối dây), D (mô hình tệp cảnh), E (mảnh ảnh ImagePatch), F (dựng song song trong hợp đồng), G (hợp đồng Layer, `CanvasFactory`, chiến lược `CardStyle`), H (đệm nội dung tĩnh & làm mờ theo vùng); chuẩn bị làm EPIC-016I |
 | [EPIC-017](epics/EPIC-017_8-layer-documentary-directing-system/README.md) | Hệ thống sản xuất phim tài liệu 3 quy trình × 8 tầng, xây sạch trên thư mục `propose/` kèm mẫu và kịch bản khởi tạo video trước khi chuyển ngách `AMN-8`, `AMN-13` (D-141) | 🟢 Done (2026-11-18) | Hoàn thành toàn bộ 6 task con (EPIC-017A đến 17F); hệ thống chính thức tại Docs/Documentary-System/; chuyển đổi sạch AMN-8, AMN-13 |
 | [EPIC-018](epics/EPIC-018_war-documentary-vidkit-effects/README.md) | Ba cải tiến vidkit cho phim tài liệu chiến tranh dài: bản đồ nền tối, clip nhỏ ở góc khung, gạch chân và làm nổi bật tài liệu, chớp sáng nhịp pháo (PRO-006) | ✅ Done (2026-11-19; 5/5 task con A–E xong) | Chờ owner duyệt 7 khung thử `PRO006_*.jpg` tại `theme-trial/` |
-| [EPIC-019](epics/EPIC-019_documentary-layer-procedures/README.md) | Mỗi trong 8 tầng của hệ thống phim tài liệu có một kỹ năng riêng, bỏ `produce-video`; Owner duyệt từng kỹ năng |
+| [EPIC-019](epics/EPIC-019_documentary-layer-procedures/README.md) | Mỗi trong 8 tầng của hệ thống phim tài liệu có một kỹ năng riêng, bỏ `produce-video`; Owner duyệt từng kỹ năng | 🟡 In progress | Hoàn thiện nốt các kỹ năng tầng còn lại |
+| [EPIC-020](epics/EPIC-020_vietnamese-comic-visual-spike/README.md) | Spike chuyển thể Short "Two Readings, One Report" (`gulf-of-tonkin-1964`) sang tiếng Việt theo phong cách đồ họa 2D Comic (Ligne-Claire) dựa trên tư liệu thật (3 phương án `OPT-A/B/C` mỗi bước) | 🟡 In progress (3/5 task xong; `.mp4` Spike đã dựng) | Chờ Owner xem `06_VISUAL_STORYBOARD_review.html` & `VP-017_vi/build/gulf-of-tonkin-1964.mp4` |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 
 ## Standalone tasks
@@ -52,3 +54,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-007](backlog/TASK-007_work-before-after-ai.md) | Sàng lọc chủ đề nghề trước và sau AI | P1 | ✅ Done (2026-11-03) |
 | [TASK-008](backlog/TASK-008_open-strategic-hamlet-video.md) | Tập 1 đã viết lại storyboard cả tập; chờ dựng đoạn giữa để review. | P2 | 🟡 In progress |
 | [TASK-009](backlog/TASK-009_ai-narration-delivery-cues.md) | System prompt Tầng 5 dùng chung quy định sắc thái, nhịp nghỉ và bản chép cho giọng AI. | P2 | ✅ Done (2026-11-22) |
+| [TASK-010](backlog/TASK-010_strategic-hamlet-episode-2-fence-around-village.md) | Đã qua `QG-7` & `HG-2` (`VD-07`), mở Tầng 8. Chờ file giọng EN & `.srt` từ Owner để dựng `VP-015_en`. | P2 | 🟡 In progress |

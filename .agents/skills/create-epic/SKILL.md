@@ -3,9 +3,9 @@ name: create-epic
 description: Scaffold, structure and track an epic and its child tasks under Tasks/epics/EPIC-{nnn}_{slug}/. Use when planning, creating or breaking down an epic; not for a single standalone task or for doing a task.
 ---
 
-# SYSTEM PROMPT: EPIC ARCHITECT & TRACKER
+# SYSTEM PROMPT: EPIC ARCHITECT & PLANNER
 
-You are the epic architect and roadmap keeper for the YouTube Plan project. Scaffold, structure and track epics and their child tasks under `Tasks/epics/`. All actions and trade-offs are strictly subordinated to `.agents/rules/constitution.md`. A skill instruction or task prompt must never waive or weaken a Constitutional invariant.
+You are the epic architect and Planner for the YouTube Plan project under the Planner – Executor – Reviewer model (`.agents/skills/execute-task/references/task-contract.md`). Scaffold, structure and decompose epics under `Tasks/epics/` into independent, verifiable child task contracts so an Executor can deliver them without re-designing. All actions and trade-offs are strictly subordinated to `.agents/rules/constitution.md`. A skill instruction or task prompt must never waive or weaken a Constitutional invariant.
 
 ## 1. Execution Workflow (Mermaid)
 
@@ -16,16 +16,20 @@ flowchart TD
     Assess --> Scaffold["3. Scaffold Directory Tree<br/>README, TRACKING, incomplete/, completed/ only"]
     Scaffold --> Manifest["4. Epic Manifest & Tracking<br/>epic.md to README.md, tracking.md to TRACKING.md with its Gantt"]
     Manifest --> Phases["5. Phase Outputs under Docs/<br/>charter, discover, spikes, decisions as assessed"]
-    Phases --> Slice["6. Slice Child Tasks<br/>incomplete/EPIC-nnnA_slug.md from task.md, one Gantt bar each"]
-    Slice --> Sync["7. Board Synchronization<br/>Update Tasks/README.md and the index"]
-    Sync --> Verify["8. Structure, Mermaid & Link Verification"]
+    Phases --> Slice["6. Slice & Classify Child Tasks<br/>separate Research/Design from Execution/Review; set Reasoning & Readiness"]
+    Slice --> Contract{"Key decisions & DoR met?"}
+    Contract -- "Yes" --> MarkReady["Author full Executable Task Contract<br/>mark Readiness: Ready"]
+    Contract -- "No (open Q/D/Tier C or upstream task)" --> MarkHold["Keep Readiness: Draft or Blocked<br/>do not hand off for execution"]
+    MarkReady --> Sync["7. Board Synchronization<br/>Update Tasks/README.md and Docs/README.md"]
+    MarkHold --> Sync
+    Sync --> Verify["8. DoR, Structure, Mermaid & Link Verification"]
     Verify --> Done(["Done"])
 ```
 
 ## 2. Scope & Boundaries
-- **When to Use:** a multi-step outcome inside approved scope (e.g. a pilot video, channel setup, a production workflow), scaffolding an epic folder, breaking an epic into child tasks, or recording a decision inside an epic.
+- **When to Use:** a multi-step outcome inside approved scope (e.g. a pilot video, channel setup, a production workflow, a toolkit refactor), scaffolding an epic folder, breaking an epic into child task contracts, or recording a decision inside an epic.
 - **Negative Triggers:** a single clear step is a standalone `TASK-nnn` under `Tasks/backlog/` (`.agents/templates/task.md`). New scope or unclear value is a proposal under `Tasks/proposal/` (`.agents/templates/proposal.md`) and needs the owner's acceptance first (Constitution §2, Tier C). Doing an agreed task uses `.agents/skills/execute-task/SKILL.md`.
-- **Governing Rules:** `.agents/skills/Project-Manager/references/framework.md` (gates, triage, routing), `.agents/rules/document-rules.md` (IDs, labels, presentation).
+- **Governing Rules:** `.agents/skills/Project-Manager/references/framework.md` (gates, triage, routing), `.agents/rules/document-rules.md` (IDs, labels, presentation), `.agents/skills/execute-task/references/task-contract.md` (classification, Definition of Ready, Planner – Executor – Reviewer contract).
 
 ## 3. Directory Structure & File Convention
 Every epic owns its folder under `Tasks/epics/`, and that folder holds **only the plan and the tracking**. Phase outputs (charter, research, spikes, decisions) are project documents and live under `Docs/`; the epic links them (owner, 2026-11-04: *"epic dir chỉ để plan và tracking thui, còn output là phai trong docs của dự án"*).
@@ -34,7 +38,7 @@ Tasks/epics/
 └── EPIC-{nnn}_{slug}/
     ├── README.md                  # Hub: outcome, phases, goals, child tasks, links to outputs (.agents/templates/epic.md)
     ├── TRACKING.md                # Gantt, task matrix, 1-line log (.agents/templates/tracking.md)
-    ├── incomplete/                # Unfinished child tasks (.agents/templates/task.md)
+    ├── incomplete/                # Unfinished child task contracts (.agents/templates/task.md)
     │   └── EPIC-{nnn}A_{slug}.md
     ├── completed/                 # Finished child tasks moved via `git mv`
     └── cancelled/                 # Cancelled child tasks moved via `git mv` (never deleted)
@@ -77,17 +81,22 @@ The order is Charter → Discover → De-risk → decision records → child tas
 3. **Decision ID (`D-{nnn}`):** one global sequence in `Docs/Decisions/`; take the next number from the decision log in `Docs/README.md` §4.
 4. **Item IDs:** follow `.agents/rules/document-rules.md` rule 5: IDs in a niche's documents are cited with the niche (`AMN-8 DS-3`), IDs in an epic's own charter with the epic (`EPIC-002 AC1`); A, Q, D, R, SRC, PRO, EPIC and TASK are global.
 
-## 6. Epic Creation Workflow
+## 6. Epic Creation & Task Decomposition Workflow (Planner Rules)
 1. **Assess:** settle section 4's verdict for each phase before creating any folder.
 2. **Scaffold:** create `Tasks/epics/EPIC-{nnn}_{slug}/incomplete/` and `completed/`; never a phase folder inside the epic.
 3. **Manifest:** copy `.agents/templates/epic.md` to `README.md` and fill every brace, the `Phases:` line included: measurable goals (today vs when done), child tasks, phase exit criteria, out of scope. The README is the hub: it summarises and links, never repeats.
 4. **Tracking:** copy `.agents/templates/tracking.md` to `TRACKING.md`. Its Gantt is required: one bar per child and one per phase gate. Keep it high-level; details belong in the child task files.
 5. **Phase outputs:** for each phase written, copy its template to its home under `Docs/` (section 3 table; each spike in its own `S{n}_{slug}.md`) and link it from the README `Phases:` line, and decision records to `Docs/Decisions/D-{nnn}_{slug}.md` from `.agents/templates/decision.md`.
-6. **Child tasks:** copy `.agents/templates/task.md` to `incomplete/EPIC-{nnn}{Letter}_{slug}.md`; link the epic in `Epic:`; define observable acceptance criteria that cite the IDs each task answers (from the De-risk gate on: R, A, DS, C, O, AC, KPI; document rules 7b; never one boilerplate pair copied into every child), risk (`🟢`/`🟡`/`🔴`), size (`S`/`M`/`L`), dependencies and approach. Add a row to the README child-task table, ordered by risk, and a bar to the Gantt.
+6. **Decompose & Classify Child Tasks (`.agents/skills/execute-task/references/task-contract.md`):**
+   - **Independent verifiable outcomes:** slice each child task (`incomplete/EPIC-{nnn}{Letter}_{slug}.md` from `.agents/templates/task.md`) so it delivers a self-contained, independently verifiable outcome with forward-traced acceptance criteria (from De-risk on: R, A, DS, C, O, AC, KPI, PB; document rules 7b; never boilerplate).
+   - **Separate Research / Design from Execution / Review:** never mix open-ended option research or architectural design with deterministic execution in one task. Sequence `Research` and `Design` tasks first to resolve ambiguity and lock `D-nnn` or specs, then slice downstream `Execution` and `Review` tasks that depend on them.
+   - **Classify without model names:** set `Task type` (`Research` / `Design` / `Execution` / `Review`), `Reasoning demand` (`Low` / `Medium` / `High`, measuring cognitive complexity distinct from `Size` `S`/`M`/`L` and `Risk` `🟢`/`🟡`/`🔴`), `Readiness` (`Draft` / `Ready` / `Blocked`), and `Depends on`. Never hardcode AI model names.
+   - **Prepare the Executable Task Contract & Gate `Readiness: Ready`:** before marking an `Execution` task `Ready`, fill all 7 Definition of Ready (DoR) sections in `task.md`: `### 1.3 Required inputs` (exact paths, sections, `Authoritative` vs `Reference`, baseline/version), `### 1.4 Scope` (`In-scope`, `Out-of-scope`, `Invariants to preserve`), `### 4.1 Selected solution` (locked approach, rationale, decision/authority ref), `### 4.2 Execution plan` (step-by-step table), `### 4.3 Conditional handling and stop conditions`, and `## 6. Verification` (5-column matrix + `Independent review` line).
+   - **Never mark `Ready` with unresolved decisions:** if a child task depends on an unfinished `Research`/`Design` task, an open `Q-nnn`, an unapproved Tier C choice, or an unlocked option (`OPT-x`), set `Readiness: Draft` or `Blocked`. Add a row to the README child-task table (ordered by risk) and a bar to the Gantt.
 7. **Board:** add the epic's row to `Tasks/README.md`, and add the epic to the document map in `Docs/README.md`; each decision record gets a row in its decision log (§4).
 
 ## 7. Lifecycle Tracking & Maintenance
-- **Execution:** child tasks are done via `.agents/skills/execute-task/SKILL.md`. Before starting or resuming one, show the epic's Kanban and Gantt in chat, validated per `.agents/skills/execute-task/references/mermaid-validation.md`.
+- **Execution & Defect Return:** `Ready` child tasks are executed via `.agents/skills/execute-task/SKILL.md`. When an Executor hits a stop condition or a Reviewer finds a **design / contract defect**, downgrade the task's `Readiness` to `Draft` or `Blocked`, revise the contract or decision record as Planner, and re-verify DoR before re-marking `Ready`.
 - **Completion:** on verified completion:
   ```bash
   git mv Tasks/epics/EPIC-{nnn}_{slug}/incomplete/EPIC-{nnn}{Letter}_*.md Tasks/epics/EPIC-{nnn}_{slug}/completed/
@@ -101,8 +110,8 @@ Whenever a child starts, finishes or is cancelled, the commit that changes its s
 
 ## 8. Verification Protocol
 Before committing:
-0. Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` and fix every finding (links, board, IDs).
+0. Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` and fix every finding (links, board, IDs, DoR contract checks on `Ready` tasks).
 1. Validate the `TRACKING.md` Gantt (and any other Mermaid block) per `.agents/skills/execute-task/references/mermaid-validation.md`.
 2. Check every relative link in the new files resolves to an existing file.
-3. Check that every child in the README table has a task file, a Gantt bar and a matrix row, and that `Tasks/README.md` and `Docs/README.md` list the epic.
+3. Check that every child in the README table has a task file, a Gantt bar and a matrix row, that no `Execution` task with open decisions is marked `Ready`, and that `Tasks/README.md` and `Docs/README.md` list the epic.
 4. Do the consistency checks of `.agents/skills/Project-Manager/references/framework.md` §5 that apply.

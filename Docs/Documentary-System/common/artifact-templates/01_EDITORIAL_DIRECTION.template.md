@@ -54,6 +54,14 @@
 - **Đối tượng khán giả:** [Nhóm người xem nào sẽ quan tâm nhất?]
 - **Điều gì giữ chân họ (Stakes):** [Tại sao khán giả phải quan tâm đến chủ đề này ngay hôm nay?]
 
+### 4.1. Giải mã Ngầm định cho Khán giả Quốc tế (Cold-Viewer & Cultural Assumptions Audit)
+
+| Ngầm định của người bản địa / người làm nghiên cứu | Cách khán giả quốc tế dễ hiểu nhầm nếu không giải thích | Cầu nối biên tập & thị giác bắt buộc trên phim |
+| :--- | :--- | :--- |
+| [Ngầm định 1: Cấu trúc văn hóa / sinh kế / xã hội bản địa] | [Cách người xem phương Tây mặc định hiểu sai] | [Cơ chế giải thích trực quan và chứng cứ đi kèm] |
+| [Ngầm định 2: Địa danh & thuật ngữ hành chính / quân sự] | [Quá tải tên riêng tiếng Việt lạ tai hoặc viết tắt] | [Gom tối đa 3 vùng bản đồ kèm khoảng cách từ mốc lớn; gọi thuật ngữ bằng chức năng trước tên riêng] |
+| [Ngầm định 3: Điểm tựa con người & bối cảnh độc lập] | [Chưa xem tập trước hoặc không thấy nhân vật cụ thể] | [Nhóm cư dân/đơn vị có con số định danh thật trong hồ sơ + 1–2 câu cầu nối bối cảnh độc lập] |
+
 ---
 
 ## 5. Biên giới Nội dung (Scope Boundaries & Editorial Razor)

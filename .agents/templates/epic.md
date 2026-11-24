@@ -24,10 +24,10 @@ description: The format of an epic's README.md under Tasks/epics/EPIC-nnn_slug/ 
 | {…} | {…} | {e.g. target, until the owner confirms it} |
 
 ## 3. Child tasks, ordered by risk
-<!-- This table is the epic's Kanban: it is rendered in chat before any child starts or resumes. Refresh each status from evidence. -->
+<!-- This table is the epic's Kanban: it is rendered in chat before any child starts or resumes. Separate Research/Design tasks from Execution and Review tasks (.agents/skills/execute-task/references/task-contract.md). State each child's task type, reasoning demand and readiness in its row without hardcoding model names. Refresh each status from evidence. -->
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| {EPIC-nnnA, linked to its task file} | {…} | {task ids or None} | {🟢 / 🟡 / 🔴} | {Planned / In progress / Done / Cancelled} |
+| {EPIC-nnnA, linked to its task file} | {outcome (`Research` / `Design` / `Execution` / `Review` · Reasoning: `Low` / `Medium` / `High`)} | {task ids or None} | {🟢 / 🟡 / 🔴} | {🔵 Planned / 🟡 In progress / ✅ Done / ❌ Cancelled (`Draft` / `Ready` / `Blocked`)} |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

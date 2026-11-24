@@ -10,7 +10,7 @@ from vidkit.core import Ctx
 from ..contracts.map_style import MapStyle
 from .drawing import draw_spaced, measure_spaced
 
-__all__ = ["TIER_NAMES", "draw_curved_route", "draw_place", "format_latitude", "format_longitude", "tier_spec", "draw_route_label", "label_font", "paint_grid", "paint_sea", "tidy_lat_label"]
+__all__ = ["TIER_NAMES", "draw_curved_route", "draw_dashed_border", "draw_place", "format_latitude", "format_longitude", "tier_spec", "draw_route_label", "label_font", "paint_grid", "paint_sea", "tidy_lat_label"]
 
 # (tier, font size at the reference width, letter tracking, marker radius at the reference width; 0 = no marker)
 _ROWS = (("major", 18, 0.12, 6), ("minor", 15, 0.10, 3), ("sea", 18, 0.34, 0))
@@ -226,3 +226,31 @@ def draw_curved_route(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, text: s
                (qt[0] - al * math.cos(ang + 0.45), qt[1] - al * math.sin(ang + 0.45))], fill=route_c)
     mid = bez(0.52)
     draw_route_label(d, ctx, style, text, (mid[0] - 10, mid[1]), (mid[0] + 10, mid[1]), a, k)
+
+
+def draw_dashed_border(d: ImageDraw.ImageDraw, pts: list[tuple[float, float]], fill: tuple[int, ...],
+                       width: int, dash_px: float = 14.0, gap_px: float = 10.0) -> None:
+    """Draw a uniform pixel-length dashed polyline across vertex-sparse GeoJSON boundaries.
+
+    >>> draw_dashed_border.__name__
+    'draw_dashed_border'
+    """
+    period = dash_px + gap_px
+    acc = 0.0
+    for p1, p2 in zip(pts, pts[1:]):
+        dx, dy = p2[0] - p1[0], p2[1] - p1[1]
+        seg = math.hypot(dx, dy)
+        if seg < 1e-3:
+            continue
+        ux, uy = dx / seg, dy / seg
+        pos = 0.0
+        while pos < seg:
+            phase = acc % period
+            if phase < dash_px:
+                take = min(dash_px - phase, seg - pos)
+                d.line((p1[0] + ux * pos, p1[1] + uy * pos,
+                        p1[0] + ux * (pos + take), p1[1] + uy * (pos + take)), fill=fill, width=width)
+            else:
+                take = min(period - phase, seg - pos)
+            pos += take
+            acc += take

@@ -177,10 +177,16 @@ def main():
         alt_img_dir = os.path.join(v, "assets", "images")
         if os.path.isdir(alt_img_dir):
             img_dir = alt_img_dir
+    clip_dir = os.path.join(v, "clips")
+    if not glob.glob(os.path.join(clip_dir, "*")):
+        alt_clip_dir = os.path.join(v, "assets", "clips")
+        if os.path.isdir(alt_clip_dir):
+            clip_dir = alt_clip_dir
     imgs = {os.path.basename(p): p for p in glob.glob(os.path.join(img_dir, "*"))}
-    clips = {os.path.basename(p): p for p in glob.glob(os.path.join(v, "clips", "*"))}
+    clips = {os.path.basename(p): p for p in glob.glob(os.path.join(clip_dir, "*"))}
     rel = os.path.relpath(v, os.path.dirname(out)).replace("\\", "/")
     rel_img = os.path.relpath(img_dir, os.path.dirname(out)).replace("\\", "/")
+    rel_clip = os.path.relpath(clip_dir, os.path.dirname(out)).replace("\\", "/")
 
     def find_by_id(i):
         return [n for n in list(imgs) + list(clips) if n.startswith(i + "_")]
@@ -188,7 +194,7 @@ def main():
     def media(name, cls=""):
         ext = name.rsplit('.', 1)[-1].lower()
         if name in clips:
-            return '<figure><video controls preload="metadata" muted src="%s/clips/%s"></video><figcaption>%s</figcaption></figure>' % (rel, esc(name), esc(name))
+            return '<figure><video controls preload="metadata" muted src="%s/%s"></video><figcaption>%s</figcaption></figure>' % (rel_clip, esc(name), esc(name))
         if ext == 'pdf':
             return '<figure class="pdf"><a href="%s/%s" target="_blank">Mở PDF</a><figcaption>%s</figcaption></figure>' % (rel_img, esc(name), esc(name))
         return '<figure><a href="%s/%s" target="_blank"><img src="%s/%s" alt=""></a><figcaption>%s</figcaption></figure>' % (rel_img, esc(name), rel_img, esc(name), esc(name))
@@ -199,7 +205,7 @@ def main():
         names, specs = [], re.findall(r"\[Asset Spec mới: ([^\]]*)\]", s['asset'])
         for path in re.findall(r"\[Asset có sẵn: ([^\]]*)\]", s['asset']):
             for part in path.split(','):
-                b = os.path.basename(part.strip())
+                b = os.path.basename(part.strip().strip("`"))
                 if b in imgs or b in clips:
                     names.append(b)
                 else:

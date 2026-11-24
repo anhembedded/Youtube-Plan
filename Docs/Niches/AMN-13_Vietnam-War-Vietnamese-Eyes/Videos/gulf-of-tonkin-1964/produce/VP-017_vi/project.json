@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "VP-017",
+  "name": "gulf-of-tonkin-1964",
+  "niche": "AMN-13",
+  "lang": "vi",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "Kit-script_short_vi.md",
+    "voice": "voice/voice_vi.wav",
+    "subtitles": "voice/subtitles_vi.srt",
+    "images": "../../images",
+    "sounds": "../VP-011_en/sound/sfx",
+    "music_dir": "../VP-011_en/sound/bgm",
+    "music": "../VP-011_en/sound/bgm/BGM-18_archive-to-wistful-lanterns-fade08.mp3"
+  },
+  "output": "build"
+}
