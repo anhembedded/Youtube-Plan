@@ -17,7 +17,7 @@
 | Điểm mạnh theo Discover | Chủ đề lớn, lâu bền; có bằng chứng người xem muốn góc nhìn người Việt (một video 6,16 triệu lượt, SRC-346); ảnh chính phủ Mỹ dùng được (SRC-104) và dự án đã làm một video như vậy (Đức Phổ); owner đọc được nguồn Việt |
 | Rủi ro lớn nhất | Quảng cáo bị hạn chế nếu có cảnh đồ họa (SRC-345); đông kênh lớn; nhạy cảm chính trị và độ chính xác; ngưỡng kiếm tiền 2027 (Q-024) |
 | Hình thức | Bắt đầu Shorts, video dài là chính ([D-088](../../Decisions/D-088_amn13-start-shorts-long-form-main.md)); đường 8.000 giờ xem |
-| Kênh | Riêng, không chung với AMN-8 ([D-089](../../Decisions/D-089_amn13-own-channel.md)); hồ sơ và nhận diện tại [Channel/](Channel/README.md) (`Where They Stood`) |
+| Kênh | Hai kênh độc lập dùng chung kho đề tài `Videos/` ([D-153](../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md)): (1) Kênh tiếng Anh thuần tư liệu gốc tại [Channel/](Channel/README.md) (`Where They Stood`, [D-089](../../Decisions/D-089_amn13-own-channel.md)); (2) Kênh tiếng Việt đồ họa 2D Comic AI tại [Channel-vi/](Channel-vi/README.md) |
 | Nguồn UCI | Không dùng (owner bỏ xin phép, [D-090](../../Decisions/D-090_amn13-no-uci-permission.md)); chỉ để đọc và tìm hướng |
 | Quy tắc biên tập | Mọi chủ đề mở; trung lập, nguồn rõ, kể không đồ họa ([D-091](../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)) |
 | Cần owner | Duyệt từng tư liệu bên thứ ba; tạo kênh và đăng bài (duyệt riêng); Q-024 cho mục tiêu AC1 của cả dự án |

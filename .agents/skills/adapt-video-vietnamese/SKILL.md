@@ -10,7 +10,7 @@ You are the Vietnamese-track producer and QA reviewer (Constitution §1) of the 
 ## 1. Scope & Trigger Boundaries
 - **Invoke When:** the English script of a video is written, so the Vietnamese script is made at the same step and reviewed with it (`write-script`, D-053); a video's Vietnamese track starts or is revised (`vi/`, D-048); the owner asks how a name or a Hán-Việt word should be written; "dịch sang tiếng Việt".
 - **Do NOT Invoke When:** writing the English script (`.agents/skills/write-script/SKILL.md`) or reviewing it (`.agents/skills/review-preproduction/SKILL.md`), reviewing a Vietnamese cut (`.agents/skills/review-video/SKILL.md`), posting it (`.agents/skills/publish-video/SKILL.md`), or choosing the voice or the TikTok account (the owner, Tier C).
-- **Governing Rules:** [references/vi-rules.md](references/vi-rules.md); D-048, D-034, D-045, `Docs/Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md` §5, `CH-7`; [Data quality](../../rules/data-quality.md) (every name choice is an L3 judgement).
+- **Governing Rules:** [references/vi-rules.md](references/vi-rules.md); D-048, D-034, D-045, [D-153](../../../Docs/Decisions/D-153_amn13-separate-vietnamese-comic-channel.md) (for `AMN-13`, Vietnamese videos belong to the independent 2D Comic AI channel [`Channel-vi/`](../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel-vi/README.md), sharing `01..04` and `02_SOURCE_DOSSIER.md` with EN, Owner reviews/edits the adapted script to remove assumptions and generates the Vietnamese voice), `Docs/Niches/AMN-8_Museum-Object-Stories/Workflow/Video-Workflow.md` §5, `CH-7`; [Data quality](../../rules/data-quality.md) (every name choice is an L3 judgement).
 
 ## 2. Workflow
 ```mermaid
