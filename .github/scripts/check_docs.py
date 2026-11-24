@@ -4,6 +4,7 @@
 Enforces the rules that can be checked without judgement: links and anchors,
 IDs cited but never defined, the assumption log and the source register,
 the document map and the board, project documents free of AI-process words, the assumption backbone (epic folders hold only planning, settled assumptions and closed risks cite their evidence, no hardcoded charter-ID ranges in assistant files, niche Discover has its Clarify trace),
+Executable Task Contract classification and Definition of Ready (DoR) structural completeness on Ready tasks (structural check only, never a substitute for substantive quality review),
 and no secrets. Exit code 1 lists every finding; 0 means all checks passed.
 Rules: .agents/rules/document-rules.md; checks: .agents/skills/Project-Manager/references/framework.md §5.
 
@@ -600,6 +601,10 @@ def validate_task_contract_text(path, text):
                 err("'### 4.3 Conditional handling and stop conditions' lacks non-empty '**Stop conditions:**' (DoR-6)")
             if re.search(r"\bTODO\b", cond_body):
                 err("'### 4.3 Conditional handling and stop conditions' contains unresolved TODO in a Ready Execution task (DoR-6)")
+
+        m_out = re.search(r"^## 5\. Output\b[^\n]*\n(.*?)(?=\n## |\Z)", clean, re.M | re.S)
+        if not m_out or not m_out.group(1).strip():
+            err("Execution task marked Ready lacks non-empty '## 5. Output' section")
 
     # DoR-7: Acceptance criteria and 5-column Verification matrix
     m_ac = re.search(r"^## 3\. Acceptance criteria\b[^\n]*\n(.*?)(?=\n## |\Z)", clean, re.M | re.S)
