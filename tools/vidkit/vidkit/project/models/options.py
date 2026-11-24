@@ -39,6 +39,7 @@ class BuildOptions:
     repo: Path | None = None
     lint_only: bool = False
     draft_scale: float = 1.0
+    audio_only: bool = False
 
 
 @dataclass(frozen=True)
@@ -55,6 +56,7 @@ class MakeOptions:
     longest_pauses: tuple[str, ...] = ()
     repo: Path | None = None
     draft_scale: float = 1.0
+    audio_only: bool = False
 
     def to_build_options(self, lint_only: bool = False) -> BuildOptions:
         """Forward applicable options to `BuildOptions` without manual Namespace construction."""
@@ -67,6 +69,7 @@ class MakeOptions:
             repo=self.repo,
             lint_only=lint_only,
             draft_scale=self.draft_scale,
+            audio_only=self.audio_only,
         )
 
     def to_subtitles_options(self) -> SubtitlesOptions:

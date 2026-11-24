@@ -35,7 +35,8 @@ class PushFactory(LayerFactory):
         picture = lookup(scope.pictures, spec.picture, "picture", scope)
         if spec.backdrop is not None:
             picture = dataclasses.replace(picture, backdrop=spec.backdrop)
-        return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(spec.dz, max_zoom=spec.max_zoom), scope.sampler)
+        return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(spec.dz, max_zoom=spec.max_zoom),
+                          scope.sampler, transparent=bool(spec.extra.get("transparent", False)))
 
 
 class PanFactory(LayerFactory):
@@ -52,7 +53,8 @@ class PanFactory(LayerFactory):
         picture = lookup(scope.pictures, spec.picture, "picture", scope)
         if spec.backdrop is not None:
             picture = dataclasses.replace(picture, backdrop=spec.backdrop)
-        return PanTiltReveal(picture, camera, scope.sampler, scope.source, span_of(spec, scope))
+        return PanTiltReveal(picture, camera, scope.sampler, scope.source, span_of(spec, scope),
+                             transparent=bool(spec.extra.get("transparent", False)))
 
 
 class SpotlightFactory(LayerFactory):

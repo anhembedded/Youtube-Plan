@@ -41,7 +41,9 @@ def plate_options(spec: JourneyLayerSpec, scope: SceneScope, default_style: MapS
         out["zones"] = tuple({**zone, **{key: scope.at(zone[key]) for key in ("start", "until") if key in zone}} for zone in e["zones"])
     if "descend_from" in e:
         out["descend_from"] = tuple(float(v) for v in e["descend_from"])
-    for key, cast in (("fill", bool), ("tilt", bool), ("label_scale", float), ("subtitle_top", float)):
+    if "border_colour" in e:
+        out["border_colour"] = tuple(int(v) for v in e["border_colour"])
+    for key, cast in (("fill", bool), ("tilt", bool), ("label_scale", float), ("subtitle_top", float), ("border_width", float)):
         if key in e:
             out[key] = cast(e[key])
     return out

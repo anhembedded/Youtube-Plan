@@ -44,7 +44,7 @@ Mặc định, để phim khép lại câu hỏi chính rồi mới hiện CTA �
 
 - Với mỗi cảnh, ghi khán giả cần nhìn thấy gì để hiểu thêm lời kể. Ưu tiên phim, ảnh và văn kiện đúng nội dung, có xuất xứ và quyền rõ. Nền than và màu thương hiệu dùng cho chữ, nhãn và đồ họa khi phù hợp.
 - Khi thiếu đúng tư liệu, tìm trong kho nguồn và ghi kết quả. Nếu không có hình đúng sự kiện, chọn tư liệu bối cảnh đã xác minh và ghi rõ xuất xứ, hoặc đổi cách dựng bằng trang tài liệu thật, bản đồ hay sơ đồ phục vụ đúng câu hỏi. Giữ slide lấp chỗ trống là lỗi cần sửa.
-- Dùng chữ cho trích đoạn, nguồn, địa danh, ngày, số liệu và điểm cần hướng mắt. Cho sơ đồ xuất hiện theo lời và cắt tiếp khi mục đích giải thích đã đạt. Hai hay nhiều bảng chữ nối nhau, bắt người xem đọc để theo câu chuyện, phải dựng lại. Thẻ nguồn, chương và màn hình kết giữ theo chức năng riêng.
+- Dùng chữ cho trích đoạn, nguồn, địa danh, ngày, số liệu và điểm cần hướng mắt; **tuyệt đối không dùng hộp chữ `FX-07` lặp lại hoặc tóm tắt nguyên ý lời thoại đang đọc** (chỉ giữ nhãn nguồn `FX-19`, mốc nơi/thời gian ngắn `FX-20` và sơ đồ phân tích khi cần). Cho sơ đồ xuất hiện theo lời và cắt tiếp khi mục đích giải thích đã đạt; không dùng nền tối trơn `#0F1216` không có chất liệu tư liệu (sơ đồ/đồ họa phải đặt trên ảnh/phim lưu trữ hạ sáng hoặc overlay trong suốt). Hai hay nhiều bảng chữ nối nhau, bắt người xem đọc để theo câu chuyện, phải dựng lại. Thẻ nguồn, chương và màn hình kết giữ theo chức năng riêng.
 - **Quy chuẩn bản đồ (`CH-12`):** Mọi bản đồ phải **tự hiểu được khi tắt tiếng** (có tiêu đề/thẻ mục đích, nhãn có ngữ cảnh, phạm vi & mốc nguồn trên khung; không đặt tên địa danh rời rạc thiếu giải thích) và **bắt buộc có animation** (zoom/pan, đường chạy, điểm/vùng sáng xuất hiện theo nhịp lời; không dùng bản đồ đứng yên).
 - Duyệt đoạn mẫu ở phần giữa phim có lời dẫn và phụ đề theo QG-6. Xem lại toàn bộ bản xuất ở QG-8, kể cả các đoạn ngoài mẫu.
 
@@ -80,7 +80,7 @@ Kênh giữ nguyên triết lý âm thanh tiết chế, có kiểm soát, không
 
 ### 3.2. Nguyên tắc Trung thực của Âm thanh & Mức Âm lượng
 1. **Không đánh tráo âm thanh thiết kế thành bản ghi lịch sử ([D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** Mọi âm thanh tái tạo/thiết kế (*designed sound*) chỉ đóng vai trò gợi không gian điện ảnh, tuyệt đối không được trình bày theo cách làm người xem nhầm tưởng đó là băng ghi âm lịch sử gốc tại hiện trường.
-2. **Mức âm lượng chuẩn ([D-135](../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md), [D-138](../../../Decisions/D-138_all-channels-music-range-12-to-26.md)):** Nhạc nền giữ trong khoảng `12` đến `26 dB` dưới giọng đọc; tắt hoặc hạ sâu nhạc nền ở các khoảng lặng có sức nặng.
+2. **Mức âm lượng chuẩn ([D-135](../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md), [D-138](../../../Decisions/D-138_all-channels-music-range-12-to-26.md)):** Nhạc nền giữ trong khoảng `12` đến `26 dB` dưới giọng đọc; tắt hoặc hạ sâu nhạc nền ở các khoảng lặng có sức nặng. Dù dùng một bản nhạc dài liên tục cho mạch chuyện chính, **luôn giữ cue nhạc kết (`BGM-11`) tách biệt ở cảnh cuối cùng**. *(Ghi nhận số đo Tập 2 `VP-016_en`: với track điện ảnh giàu dynamic, thử nghiệm `below_db: 3` đạt `-14.4 LUFS` / `-1.4 dBTP` — giữ `pack.json` `bed_default_db: 6.0` làm mặc định tới khi Owner xác nhận sau kiểm tra điện thoại).*
 
 ---
 
@@ -95,7 +95,7 @@ Kênh giữ nguyên triết lý âm thanh tiết chế, có kiểm soát, không
   - **Giọng kể được phép kịch tính hơn văn phong khô của tư liệu gốc** ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md)): dùng nhịp, tương phản, khoảng ngắt, ngữ điệu và cách dựng căng thẳng để thu hút người xem. **Giới hạn không đổi:** kịch tính chỉ được lấy từ điều có trong hồ sơ; không thêm dữ kiện, không bịa cảm xúc hay suy nghĩ nhân vật (`[RED-03]`), không vượt bằng chứng (`[RED-01]`), không bi kịch hóa rẻ tiền hay dùng thương vong làm công cụ giật gân.
 
 ### 4.2. Tốc độ & Nhịp độ Linh hoạt theo Loại Dự án
-- **Tốc độ chuẩn tham chiếu:** Tiếng Anh `130–140 từ/phút (WPM)` · Tiếng Việt `140–150 từ/phút (WPM)`.
+- **Tốc độ chuẩn tham chiếu:** Tiếng Anh `130–140 từ/phút (WPM)` (lưu ý đo thực tế trên giọng AI *Chuck Miller* ở Tập 2 `VP-016_en` đạt **`~148–150 WPM`**, nên dùng mốc này khi căn nhịp beat/chapter cho giọng EN tương đương) · Tiếng Việt `140–150 từ/phút (WPM)`.
 - **Không áp dụng như một ngưỡng bắt buộc cứng:**
   - *Với phim về một chiến dịch phức tạp:* Có thể điều chỉnh tốc độ chậm rãi, ngắt nhịp rõ ở các mốc tọa độ, phiên hiệu đơn vị và bản đồ để người xem kịp theo dõi dữ kiện.
   - *Với phim tiểu sử và số phận con người:* Nhịp kể tự nhiên, mềm mại hơn, dành không gian cho những khoảng lặng sau lời chứng, biến cố hoặc sự chuyển biến tâm lý và hoàn cảnh của nhân vật.

@@ -77,6 +77,7 @@ AMN-13 đã mở ba hồ sơ cho series [The Strategic Hamlet Program](Niches/AM
 | [Bản copy-paste đăng video thử 01 AMN-8 (Publish Pack)](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Publish-Pack.md) | 3 De-risk (AMN-8, EPIC-006E) | Đủ 3 nền tảng (YouTube Shorts, TikTok, Facebook Reels) |
 | [Kết quả video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Results.md) | 3 De-risk (AMN-8, EPIC-006D, E) | Published 2026-11-07 (YouTube, TikTok); chờ số liệu 7 ngày |
 | [Hệ thống sản xuất phim tài liệu 3 quy trình × 8 tầng](Documentary-System/README.md) | Mọi ngách tài liệu, D-141 | 1.0 Hệ thống sản xuất chuẩn hóa 8 tầng (EPIC-017) thay thế quy trình cũ |
+| [Hồ sơ Kênh Tiếng Việt AMN-13 (`Channel-vi/`, đồ họa 2D Comic AI)](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel-vi/README.md) | 3 De-risk (AMN-13, D-153) | 1.0: tách hồ sơ kênh tiếng Việt 2D Comic AI dùng chung kho `Videos/` với kênh EN |
 | [Gói giao việc dựng video thử 01 AMN-8](Niches/AMN-8_Museum-Object-Stories/Videos/dong-duong-planetary-deity-2026/Editor-Brief.md) | 3 De-risk (AMN-8, EPIC-006D) | Chưa gửi: chờ file giọng |
 | [Brief video thử 02 AMN-8 (bình phong namban)](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/Pilot-Brief.md) | 3 De-risk (AMN-8, EPIC-006J) | 0.1: trạng thái PB theo S-2 0.3 |
 | [S-2 AMN-8: dữ kiện và kịch bản video thử 02](Niches/AMN-8_Museum-Object-Stories/Videos/namban-screen-2026/S2_facts-and-script.md) | 3 De-risk (AMN-8, EPIC-006J) | Bản 0.10: owner duyệt (D-037) |
@@ -109,6 +110,7 @@ AMN-13 đã mở ba hồ sơ cho series [The Strategic Hamlet Program](Niches/AM
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Guide/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
+| [EPIC-021 — Hậu kiểm Tập 2: nâng cấp vidkit, chuẩn AMN-13 & PRO-007](../Tasks/epics/EPIC-021_vidkit-ep2-retrospective-and-motion-pipeline/README.md) | 3 De-risk / Toolkit | Planned: `EPIC-021A` & `EPIC-021D` Ready |
 
 ## 3. Approvals
 | Ngày | Nội dung phê duyệt | Người duyệt | Bằng chứng (Evidence) |
@@ -312,6 +314,9 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-150 | Mỗi tầng của hệ thống phim tài liệu có một kỹ năng riêng; bỏ `produce-video` — [chi tiết](Decisions/D-150_one-procedure-per-documentary-layer.md) | D-141, D-127 | Accepted | 2026-11-20 |
 | D-151 | AMN-13: chọn phương án A cho triết lý biên tập (giữ lõi, thêm lời hứa với người xem và số đo) và cho phép giọng kể kịch tính hơn văn phong của tư liệu — [chi tiết](Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md) | CH-6, CH-7, CH-10, D-098, D-142, A29, A30, A32 | Accepted | 2026-11-20 |
 | D-152 | Luật của hệ thống phim tài liệu chia hai loại: bắt buộc (toàn vẹn) và mặc định (nghề); sáng tạo đến từ phương án và Owner chọn — [chi tiết](Decisions/D-152_documentary-rules-must-vs-defaults-and-alternatives.md) | D-141, D-150 | Accepted | 2026-11-20 |
+| D-153 | AMN-13 tách làm 2 kênh độc lập: Kênh Tiếng Anh giữ tư liệu gốc (`Channel/`, không hình AI) và Kênh Tiếng Việt dùng đồ họa 2D Comic AI (`Channel-vi/`, dùng chung kho đề tài `Videos/`) — [chi tiết](Decisions/D-153_amn13-separate-vietnamese-comic-channel.md) | CH-8, D-089, D-097, D-127, EPIC-020 | Accepted (chờ chốt Q-034) | 2026-11-24 |
+| D-154 | Thiết kế 4 nâng cấp `vidkit` sau hậu kiểm Tập 2 (`VK-85` `--audio-only` remux, `VK-86` nhạc nối cảnh, `VK-87` `ImageLayer` `RGBA` composite, `VK-88` `MapPlate` border & HUD overlap) — [chi tiết](Decisions/D-154_vidkit-ep2-audio-alpha-and-map-upgrades.md) | D-069, D-072, D-075, D-076, EPIC-021 | Accepted | 2026-11-24 |
+| D-155 | Chọn Phương án A (`HTML5 + SVG + GSAP + Playwright`) làm engine đồ họa động overlay RGBA ghép vào `vidkit` (`PRO-007`) — [chi tiết](Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md) | D-154, PRO-007, EPIC-021E | Accepted | 2026-11-24 |
 | D-117 | AMN-8: mọi video từ nay có nhạc nền và nhạc kết thúc (đóng Q-029) — [chi tiết](Decisions/D-117_amn8-southern-tour-background-music-required.md) | C3, D-104, D-107, D-114, PB-28 | Accepted | 2026-11-15 |
 | D-114 | AMN-8: chuẩn hóa thời lượng video — Shorts trung bình 2 phút, video dài 8 đến 15 phút — [chi tiết](Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) | D-012, D-046, D-104, D-109 | Accepted | 2026-11-15 |
 | D-115 | vidkit: hiệu ứng FX-18 chạy đường đi tàu và ngư lôi trên sa bàn (dò theo nét in, video nào có sa bàn thì làm động) — [chi tiết](Decisions/D-115_vidkit-fx18-moving-tracks-on-charts.md) | D-067, D-078, D-101, D-108 | Accepted | 2026-11-15 |
@@ -366,6 +371,7 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-031 | (AMN-13) Tô màu hoặc khử nhiễu phim tư liệu (`T6`) có khai nhãn "Altered content" không; đề nghị khai ([S-2](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/S2_editorial-philosophy-review.md) §3, SRC-432) | Gate 3 (De-risk) | The owner | C5, R-17 | Open |
 | Q-032 | (AMN-13) Sáu nguyên tắc "Truth before drama…" của AMN-8 (D-036, `CH-13`) có áp dụng cho AMN-13 không ([S-2](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/S2_editorial-philosophy-review.md) §1) | Gate 3 (De-risk) | The owner | R-33 | Open |
 | Q-033 | (AMN-13) Sửa công thức tiêu đề "chưa từng xảy ra" cho giới hạn rõ ngày 2/8 và 4/8/1964 không ([S-2](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/S2_editorial-philosophy-review.md) §3, §4) | Gate 3 (De-risk) | The owner | R-33 | Open |
+| Q-034 | (AMN-13 Channel-vi) Đã chọn tên `Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam` (`@HoSoBangTranh`) & mô tả chuyên biệt Chiến tranh Việt Nam; còn chờ Owner chốt phương án bản đồ (`OPT-A/B/C` từ `EPIC-020`), tạo kênh YouTube VI thật và chọn quy tắc bật nhãn `Altered content` | Tạo kênh YouTube VI & đăng công khai video đầu | The owner | C5, C7, D-153 | Open |
 
 Các mục chuyển tiếp sang từng giai đoạn nằm ở cột trạng thái của Clarify §4 (G) và §5.2 (A); đọc tệp, không dựa vào danh sách này.
 

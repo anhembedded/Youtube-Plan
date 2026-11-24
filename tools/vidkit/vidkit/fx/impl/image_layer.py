@@ -26,9 +26,11 @@ class ImageLayer(Layer):
     kind = LayerKind.IMAGE
     text = ""
 
-    def __init__(self, picture: Picture, span: Span | tuple[float, float], source: str, motion: Motion | None = None, sampler: ImageSampler | None = None) -> None:
+    def __init__(self, picture: Picture, span: Span | tuple[float, float], source: str, motion: Motion | None = None,
+                 sampler: ImageSampler | None = None, transparent: bool = False) -> None:
         self._picture, self._span, self._source, self._sampler = picture, Span.from_value(span), source, sampler
         self._motion = motion if motion is not None else MicroPush()
+        self._transparent = bool(transparent)
 
     @property
     def moving(self) -> bool:
@@ -50,12 +52,13 @@ class ImageLayer(Layer):
         w, h = canvas.size
         iw, ih = self._picture.image.size
         s = min(w / iw, h / ih) * self._motion.scale_at(t - self._span[0])
-        if self._sampler is not None:
+        if self._sampler is not None and not self._transparent:
             cw = w / s
             canvas.paste(self._sampler.sample(self._picture, Crop(iw / 2 - cw / 2, ih / 2 - cw * h / w / 2, cw), (w, h)), (0, 0))
             return
         to_frame = (Affine.translate(-iw / 2, -ih / 2).then(Affine.scale(s)).then(Affine.translate(w / 2, h / 2)))
-        canvas.fill(self._picture.backdrop)
+        if not self._transparent:
+            canvas.fill(self._picture.backdrop)
         canvas.composite(to_frame.warp(self._picture.image, (w, h)))
 
     def clear_cache(self) -> None:

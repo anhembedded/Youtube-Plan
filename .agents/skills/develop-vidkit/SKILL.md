@@ -27,20 +27,20 @@ flowchart TD
     Review --> Close["8. Update Resume, board, commit and push"]
 ```
 
-1. **Read first.** Read `Docs/VOCABULARY/README.md` section 4, the `VK-nn` you serve in `tools/vidkit/docs/SPEC.md`, the module row in `SAD.md`, `CONTRACTS.md`, and `tools/vidkit/docs/modules/<module>.md`. Use the Vocabulary spelling for every class, doc and commit; never invent a second name for a defined term (document rules 15).
+1. **Check task contract first (`.agents/skills/execute-task/references/task-contract.md`).** Refuse any `Execution` task whose `Readiness` is `Draft` or `Blocked` or missing DoR-1..DoR-7. For a `Ready` `Execution` task, use Strict Input Allowlist: read the task file plus only the exact `### 1.3 Required inputs` (`Docs/VOCABULARY/README.md` §4, `VK-nn` in `SPEC.md`, `SAD.md`, `CONTRACTS.md`, `modules/<module>.md`). Use the Vocabulary spelling for every class, doc and commit; never invent a second name for a defined term (document rules 15).
 2. **Test first.** Put the test at the lowest level that can prove it (code rules section 3); name it so a `VK-nn` is traceable; see it fail before writing the code.
 3. **Code to the rules.** Every class with behaviour is an abstract class in `contracts/` plus an implementation in `impl/`; value types and errors in `models/`; the module root holds only `__init__.py`; at most 400 lines per file and 40 per function; constructor injection; no module-level state; imports across modules only through the module root (code rules sections 1b, 1c, 2).
 4. **Design with the code.** In the same commit update `modules/<module>.md`: contracts, the Mermaid diagram (validate per `.agents/skills/execute-task/references/mermaid-validation.md`), the test plan, the migration row; keep `modules/README.md` and `tools/vidkit/docs/README.md` current (D-075).
 5. **Vocabulary.** A new term, class family or concept goes to `Docs/VOCABULARY/README.md` section 4 in the same commit; a renamed one is changed everywhere (`grep` the old name); a retired term moves to the retired section.
-6. **Run.** `python3 tools/vidkit/run_tests.py` (four levels, stop at the first failing one), then `python3 .github/scripts/status_page.py` and `python3 .github/scripts/check_docs.py`.
-7. **Review.** A fresh read by someone other than the writer, with its own context, on the design and the code together (code rules section 7, D-070); log it in the design's review section; limit two rounds, then state what stays unconfirmed.
-8. **Close.** Update the task `Resume` or `Notes`, the epic README and `TRACKING.md`, `Tasks/README.md`; commit and push straight to `main`.
+6. **Run & Verify.** Run `python3 tools/vidkit/run_tests.py` (four levels, stop at the first failing one), then iterate with `python3 .github/scripts/check_docs.py --diff` and run `python3 .github/scripts/status_page.py` plus full `python3 .github/scripts/check_docs.py` at close.
+7. **Review & Defect Triage.** A fresh read by someone other than the writer, with its own context, on the design and the code together (code rules section 7, D-070); log it in the design's review section; limit two rounds, then state what stays unconfirmed. Triage any defect strictly: `Execution defect` fixes inside the locked contract; `Design / Contract defect` halts (`Readiness: Blocked`) and returns to Planner.
+8. **Close.** Update the task `## Notes` (and Verification Matrix `Evidence` / `Actual result`), move finished epic child via `git mv`, refresh epic `README.md` and `TRACKING.md`, `Tasks/README.md`; commit and push straight to `main`.
 
 ## 3. Verification
 - A claim of "done" cites the four-level result and the guard output; a skipped level is stated (invariant 4).
 - A requirement is covered only by a named test; "sẽ thêm" in a design means not yet covered (invariants 1 and 4).
 - A number that is not measured is marked "e.g." and a measurement is never an estimate (invariant 1).
-- A change that alters a picture is rendered on a real project (`video-frame`) and looked at before the commit; say what was seen. A feature is done only when it shows in a real build, not when its test passes, and when the owner approved it the niche pack switch is on.
+- A change that alters a picture or audio mix is tested on a real project (`video-frame` / `video-scene` for visuals; `--audio-only` remix or sample mix for audio) and inspected before the commit; say what was seen or measured. For transparent overlays over footage (`RGBA`), assert real composite pixels instead of opaque canvas replacement. A feature is done only when it shows in a real build, not when its test passes, and when the owner approved it the niche pack switch is on.
 - Replacing an old tool or porting a video: first list what the old output had (cards, end card and credit lines, subtitles, map style) and tick each against the new output; a gap is built or reported as a gap, never dropped silently.
 - Windows and CI are checked by the owner's run or the workflow result, never assumed (invariant 4).
 - Tolerances, size limits and the test levels only tighten; loosening one needs the owner (invariants 7 and 8).

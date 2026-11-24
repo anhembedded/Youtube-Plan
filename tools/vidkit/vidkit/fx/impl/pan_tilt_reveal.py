@@ -1,7 +1,7 @@
 """FX-02: the picture seen through a moving camera."""
 from __future__ import annotations
 
-from vidkit.core import Camera, Canvas, Ctx, ImageSampler, Picture, Span
+from vidkit.core import Affine, Camera, Canvas, Ctx, ImageSampler, Picture, Span
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
@@ -19,8 +19,10 @@ class PanTiltReveal(Overlay):
     fx_id, title = "FX-02", "Pan and tilt reveal"
     kind, text = LayerKind.IMAGE, ""
 
-    def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, source: str, span: Span | tuple[float, float]) -> None:
+    def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, source: str, span: Span | tuple[float, float],
+                 transparent: bool = False) -> None:
         self._picture, self._camera, self._sampler, self._source, self._span = picture, camera, sampler, source, Span.from_value(span)
+        self._transparent = bool(transparent)
 
     @property
     def moving(self) -> bool:
@@ -38,7 +40,13 @@ class PanTiltReveal(Overlay):
         return 1.0 if self._span[0] <= t < self._span[1] else 0.0
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        canvas.paste(self._sampler.sample(self._picture, self._camera.crop_at(t), canvas.size), (0, 0))
+        if not self._transparent:
+            canvas.paste(self._sampler.sample(self._picture, self._camera.crop_at(t), canvas.size), (0, 0))
+            return
+        crop = self._camera.crop_at(t)
+        w, h = canvas.size
+        to_frame = Affine.translate(-crop.left, -crop.top).then(Affine.scale(w / crop.width))
+        canvas.composite(to_frame.warp(self._picture.image, (w, h)))
 
     def clear_cache(self) -> None:
         """Clears transient sampler cache (PRB-5, EPIC-016F)."""

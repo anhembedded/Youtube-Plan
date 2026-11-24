@@ -293,6 +293,7 @@ class SceneMusicSpec:
     from_moment: object = 0.0
     until_moment: object = "end"
     fade: tuple[float, float] = (1.5, 1.5)
+    continue_prev: bool = False
 
 
 @dataclass(frozen=True)

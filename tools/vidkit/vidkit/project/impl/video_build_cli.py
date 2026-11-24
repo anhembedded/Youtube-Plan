@@ -8,7 +8,7 @@ from pathlib import Path
 from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
-from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
+from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
 from vidkit.qa import (
     AiDisclosureRule, AspectRatioRule, FootageFitRule, MapContentRule, ProbeFactsChecker, RuleLinter,
     SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
@@ -45,6 +45,7 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
+    parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux onto the existing MP4 without re-rendering video frames")
 
 
 def compose_video(project, pack, accel: str = "auto", quality: str = "sample"):
@@ -110,6 +111,7 @@ class StandardBuildCommand(BuildCommand):
         srt_reader,
         srt_writer,
         repo_finder=find_repo_root,
+        remuxer=None,
     ) -> None:
         self._project_loader = project_loader
         self._pack_loader = pack_loader
@@ -120,6 +122,24 @@ class StandardBuildCommand(BuildCommand):
         self._srt_reader = srt_reader
         self._srt_writer = srt_writer
         self._repo_finder = repo_finder
+        self._remuxer = remuxer or FfmpegRemuxer()
+
+    def _render_or_remux(self, options: BuildOptions, built, ctx, video: Path, track: Path, watch: MonotonicStopwatch) -> None:
+        t3 = watch.seconds()
+        if options.audio_only:
+            if not video.exists():
+                raise VidkitError(f"cannot use --audio-only: {video} does not exist", file=str(video), fix="run a full build before --audio-only")
+            existing_sec = self._probe.facts(video).duration
+            frame_tol = 1.0 / max(1, built.scene.composition.fps)
+            if abs(existing_sec - built.seconds) > frame_tol:
+                raise VidkitError(f"cannot use --audio-only: existing video is {existing_sec:.2f} s but scenes total {built.seconds:.2f} s (exceeds +/-1 frame)", file=str(video), fix="run a full build because video duration changed")
+            self._remuxer.remux_audio(video, track, video)
+            self._reporter.info(f"phase audio remux: {watch.seconds() - t3:.2f} s")
+            return
+        encoder = make_encoder(options, EncodeProfile.final() if options.quality == "final" else EncodeProfile.sample())
+        renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
+        renderer_inst.render(built.scene, ctx, encoder, track, video)
+        self._reporter.info(f"phase render and encode: {watch.seconds() - t3:.2f} s")
 
     def run(self, options: BuildOptions) -> int:
         """Run video build pipeline."""
@@ -147,11 +167,7 @@ class StandardBuildCommand(BuildCommand):
             self._reporter.info(f"phase audio mix: {watch.seconds() - t2:.2f} s")
             video = out / f"{project.name}{suffix}.mp4"
             self._srt_writer.write(self._srt_reader.read(project.subtitles), out / f"{project.name}{suffix}.srt")
-            encoder = make_encoder(options, EncodeProfile.final() if options.quality == "final" else EncodeProfile.sample())
-            t3 = watch.seconds()
-            renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
-            renderer_inst.render(built.scene, ctx, encoder, track, video)
-            self._reporter.info(f"phase render and encode: {watch.seconds() - t3:.2f} s")
+            self._render_or_remux(options, built, ctx, video, track, watch)
             return self._check_output(video, built.scene.composition, watch.seconds(), t_start, watch)
         except (VidkitError, OSError) as e:
             print(f"ERROR: {e}", file=sys.stderr)
@@ -184,5 +200,6 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None) -> int
         repo=repo,
         lint_only=getattr(args, "lint_only", False),
         draft_scale=getattr(args, "draft_scale", 1.0),
+        audio_only=getattr(args, "audio_only", False),
     )
     return CommandWiring.create(repo_root=repo).build_command(workers=opts.workers).run(opts)

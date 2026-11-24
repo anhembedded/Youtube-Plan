@@ -59,7 +59,8 @@ class MapPlate(Layer):
                  route_label: str = "", push: float = 0.0, zoom_from: tuple[float, float, float, float] | None = None,
                  route_span: tuple[float, float] | None = None, relief: bool = True, style: MapStyle | None = None,
                  tracks: Sequence[dict] = (), zones: Sequence[dict] = (), fill: bool = False, descend_from: tuple[float, float, float, float] | None = None,
-                 label_scale: float = 1.0, subtitle_top: float | None = None, tilt: bool = True) -> None:
+                 label_scale: float = 1.0, subtitle_top: float | None = None, tilt: bool = True,
+                 border_colour: tuple[int, int, int] | None = None, border_width: float | None = None) -> None:
         validate_map_view(window, border_policy, zoom_from, descend_from, bool(tracks or zones))
         self._span, self._window, self._map_source = Span.from_value(span), window, map_source
         self._places = tuple(_norm_place(p) for p in places)
@@ -74,6 +75,8 @@ class MapPlate(Layer):
         self._zoom_from, self._route_span, self._relief, self._route_prog = zoom_from, route_span, bool(relief), 1.0
         self._tracks, self._zones, self._fill, self._descend_from, self._final = norm_tracks(tracks), norm_zones(zones), bool(fill), descend_from, window
         self._label_scale, self._subtitle_top, self._tilt = max(0.5, float(label_scale)), subtitle_top, bool(tilt)
+        self._border_colour = tuple(int(c) for c in border_colour) if border_colour is not None else None
+        self._border_width = float(border_width) if border_width is not None else None
         self._zone_time = 0.0
         self._cache: OrderedDict = OrderedDict()
 
@@ -233,8 +236,12 @@ class MapPlate(Layer):
         lon0, lon1, lat0, lat1 = self._window
         rw = max(1, round(ctx.theme.rule_weight * k))
         dark = self._style.tidy_ticks()
-        b_col = (212, 200, 176, round(190 * a)) if dark else self._style.ink(ctx.theme) + (round(220 * a),)
-        bw = max(2, round(2.2 * k)) if dark else rw
+        b_col = self._border_colour + (round(220 * a),) if self._border_colour is not None else (
+            (212, 200, 176, round(190 * a)) if dark else self._style.ink(ctx.theme) + (round(220 * a),)
+        )
+        bw = max(1, round(self._border_width * k)) if self._border_width is not None else (
+            max(2, round(2.2 * k)) if dark else rw
+        )
         for feat in self._map_source.features("ne_50m_admin_0_boundary_lines_land.geojson"):
             geom = feat.get("geometry", {})
             coords = geom.get("coordinates", [])

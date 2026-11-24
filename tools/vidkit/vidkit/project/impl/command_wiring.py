@@ -8,7 +8,7 @@ from typing import Callable
 from vidkit.assets import MarkdownAssetRegister
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter
 from vidkit.core import VidkitError
-from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfmpegSoundMixer, FfmpegTrackCutter, FfprobeProbe
+from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfmpegRemuxer, FfmpegSoundMixer, FfmpegTrackCutter, FfprobeProbe
 from vidkit.qa import GridSheetMaker, MeterVideoChecks
 
 from ..contracts.commands import (
@@ -56,6 +56,7 @@ class CommandWiring(CommandFactory):
         frame_grabber=None,
         sound_mixer=None,
         renderer_factory=None,
+        remuxer=None,
     ) -> None:
         self._repo_root = repo_root
         self._reporter = reporter or ConsoleReporter()
@@ -64,6 +65,7 @@ class CommandWiring(CommandFactory):
         self._meter = meter or FfmpegMeter()
         self._frame_grabber = frame_grabber or FfmpegFrameGrabber(reporter=self._reporter)
         self._sound_mixer = sound_mixer or FfmpegSoundMixer()
+        self._remuxer = remuxer or FfmpegRemuxer()
         self._track_cutter = FfmpegTrackCutter()
         self._srt_reader = SrtReader()
         self._srt_writer = SrtWriter()
@@ -104,6 +106,7 @@ class CommandWiring(CommandFactory):
             srt_reader=self._srt_reader,
             srt_writer=self._srt_writer,
             repo_finder=self._repo_for,
+            remuxer=self._remuxer,
         )
 
     def reviewer(self) -> VideoReviewer:

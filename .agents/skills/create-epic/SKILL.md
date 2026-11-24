@@ -110,7 +110,7 @@ Whenever a child starts, finishes or is cancelled, the commit that changes its s
 
 ## 8. Verification Protocol
 Before committing:
-0. Run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` and fix every finding (links, board, IDs, DoR contract checks on `Ready` tasks).
+0. Iterate with `python3 .github/scripts/check_docs.py --diff`; at close run `status_page.py`, full `check_docs.py` and fix every finding.
 1. Validate the `TRACKING.md` Gantt (and any other Mermaid block) per `.agents/skills/execute-task/references/mermaid-validation.md`.
 2. Check every relative link in the new files resolves to an existing file.
 3. Check that every child in the README table has a task file, a Gantt bar and a matrix row, that no `Execution` task with open decisions is marked `Ready`, and that `Tasks/README.md` and `Docs/README.md` list the epic.

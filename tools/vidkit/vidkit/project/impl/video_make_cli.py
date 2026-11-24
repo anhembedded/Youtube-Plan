@@ -53,6 +53,7 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--clips", type=Path, default=None, help="the folder of the scene clips the voice was joined from: the subtitles are timed clip by clip (see video-subtitles --clips)")
     parser.add_argument("--longest-pauses", nargs="+", default=[], metavar="SC-n", help="with --clips: scenes whose sentence ends are their longest pauses (see video-subtitles)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
+    parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux onto the existing MP4 without re-rendering video frames")
 
 
 class _BuildMockBridge(BuildCommand):
@@ -72,6 +73,7 @@ class _BuildMockBridge(BuildCommand):
             repo=options.repo,
             lint_only=options.lint_only,
             draft_scale=options.draft_scale,
+            audio_only=options.audio_only,
         )
         return self._func(ns, workers=self._workers)
 
@@ -242,6 +244,7 @@ def _options_from_args(args: argparse.Namespace, workers: int | None = None) -> 
         longest_pauses=tuple(getattr(args, "longest_pauses", ())),
         repo=getattr(args, "repo", None),
         draft_scale=getattr(args, "draft_scale", 1.0),
+        audio_only=getattr(args, "audio_only", False),
     )
 
 

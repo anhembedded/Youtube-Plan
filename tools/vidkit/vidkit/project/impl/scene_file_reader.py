@@ -40,15 +40,15 @@ TOP_KEYS = (
 COMMON_LAYER_FIELDS = ("fx", "source", "span", "source_y", "source_column")
 
 FX_FIELDS = (
-    ("FX-01", ("picture", "dz", "max_zoom", "backdrop")),
-    ("FX-02", ("camera", "picture", "backdrop")),
+    ("FX-01", ("picture", "dz", "max_zoom", "backdrop", "transparent")),
+    ("FX-02", ("camera", "picture", "backdrop", "transparent")),
     ("FX-03", ("camera", "box", "dim")),
     ("FX-04", ("camera", "box", "label", "horizontal")),
     ("FX-05", ("picture", "camera", "box", "to_box", "size", "anchor", "zoom_in", "edge", "room")),
     ("FX-06", ("pictures", "boxes", "real_widths", "labels", "slide", "push", "margin", "layout", "marks", "sources", "label_gap", "reveal_under", "fade_out")),
     ("FX-07", ("lines", "card", "camera", "box", "backdrop", "opacity", "emphasis", "panel", "column")),
     ("FX-08", ("map", "routes", "stops", "camera", "points", "draw_seconds", "style", "window", "places", "rivers", "border_policy", "fig", "title", "subtitle", "footer", "map_box",
-               "route_label", "push", "zoom_from", "route_span", "relief", "tracks", "zones", "fill", "descend_from", "label_scale", "subtitle_top", "look", "tilt")),
+               "route_label", "push", "zoom_from", "route_span", "relief", "tracks", "zones", "fill", "descend_from", "label_scale", "subtitle_top", "look", "tilt", "border_colour", "border_width")),
     ("FX-09", ("question", "options", "answer", "lines", "opacity", "emphasis", "panel", "column")),
     ("FX-10", ("lines", "card", "camera", "box", "opacity", "emphasis", "panel", "column")),
     ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler", "cursor", "orientation")),
@@ -292,7 +292,7 @@ class SceneFileReader(SceneReader):
         for m in items:
             fade = (float(m["fade"][0]), float(m["fade"][1])) if isinstance(m.get("fade"), (list, tuple)) else (float(m.get("fade", 1.5)), float(m.get("fade", 1.5)))
             below = float(m["below_db"]) if "below_db" in m else None
-            out.append(SceneMusicSpec(str(m.get("id", "")), below, m.get("from", 0.0), m.get("until", "end"), fade))
+            out.append(SceneMusicSpec(str(m.get("id", "")), below, m.get("from", 0.0), m.get("until", "end"), fade, bool(m.get("continue", False))))
         return out
 
     def _parse_join(self, spec: dict | None, file: str, diags: list[Diagnostic]) -> JoinSpec | None:

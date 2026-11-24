@@ -1,0 +1,66 @@
+"""Unit tests for FfmpegRemuxer (VK-85)."""
+from __future__ import annotations
+
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from vidkit.media import FfmpegRemuxer, MediaError, ToolNotFound
+
+
+class TestFfmpegRemuxer(unittest.TestCase):
+    """Tests for VK-85 FfmpegRemuxer."""
+
+    def test_vk85_command_copies_video_and_encodes_aac(self) -> None:
+        cmd = FfmpegRemuxer.command("ffmpeg", Path("a.mp4"), Path("mix.wav"), Path("b.mp4"))
+        self.assertIn("-c:v", cmd)
+        self.assertEqual(cmd[cmd.index("-c:v") + 1], "copy")
+        self.assertEqual(cmd[cmd.index("-c:a") + 1], "aac")
+        self.assertEqual(cmd[-1], "b.mp4")
+
+    def test_vk85_missing_ffmpeg_raises_tool_not_found(self) -> None:
+        with patch("shutil.which", return_value=None):
+            with self.assertRaises(ToolNotFound):
+                FfmpegRemuxer().remux_audio(Path("a.mp4"), Path("mix.wav"), Path("b.mp4"))
+
+    def test_vk85_in_place_remux_uses_temp_file_and_replaces(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "out.mp4"
+            p.write_bytes(b"old")
+            aud = Path(tmp) / "mix.wav"
+            aud.write_bytes(b"wav")
+            seen_targets: list[Path] = []
+
+            def fake_run(cmd, capture_output=True, text=True):
+                target = Path(cmd[-1])
+                seen_targets.append(target)
+                target.write_bytes(b"new-remuxed")
+
+                class R:
+                    returncode = 0
+                    stderr = ""
+                return R()
+
+            with patch("shutil.which", return_value="ffmpeg"), patch("subprocess.run", side_effect=fake_run):
+                FfmpegRemuxer().remux_audio(p, aud, p)
+
+            self.assertEqual(p.read_bytes(), b"new-remuxed")
+            self.assertNotEqual(seen_targets[0], p)
+            self.assertFalse(seen_targets[0].exists())
+
+    def test_vk85_nonzero_exit_raises_media_error(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            src, aud, dst = Path(tmp) / "a.mp4", Path(tmp) / "mix.wav", Path(tmp) / "b.mp4"
+
+            class R:
+                returncode = 1
+                stderr = "bad stream"
+
+            with patch("shutil.which", return_value="ffmpeg"), patch("subprocess.run", return_value=R()):
+                with self.assertRaises(MediaError):
+                    FfmpegRemuxer().remux_audio(src, aud, dst)
+
+
+if __name__ == "__main__":
+    unittest.main()

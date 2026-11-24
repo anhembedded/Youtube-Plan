@@ -1,0 +1,11 @@
+{
+  "name": "motion-overlay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PRO-007 HTML5/SVG/GSAP + Playwright transparent RGBA overlay renderer for vidkit",
+  "type": "module",
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "playwright": "^1.49.0"
+  }
+}
