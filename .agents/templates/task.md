@@ -1,5 +1,5 @@
 ---
-description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or an epic child task (incomplete/EPIC-nnnA_slug.md) as an Executable Task Contract (Planner – Executor – Reviewer). Copy it, fill every brace, delete this front matter and instructional comments.
+description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or an epic child task (incomplete/EPIC-nnnA_slug.md) as an AI-optimized Executable Task Contract (Planner – Executor – Reviewer). Copy it, fill every brace, delete this front matter and instructional comments.
 ---
 
 # {task id} — {the outcome, not the activity}
@@ -32,16 +32,16 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 | PRB-1 | {Specific hurdle or pain} | {Technical obstacle or root cause} | {R-n, C-n, A-n} |
 
 ### 1.3 Required inputs
-<!-- DoR-1: Every input the executor must read before starting. Distinguish Authoritative (binding specification, decision record, brief, schema) from Reference (background context, prior example). State the exact section and baseline metric or effective version. -->
+<!-- DoR-1 (Strict Input Allowlist): The executor reads ONLY this task file and the inputs listed here. Distinguish Authoritative (binding specification, decision record, brief, schema) from Reference (background context, prior example). State the exact section heading (§x.y), symbol (Class.method) or line range (#Lxx-Lyy) and baseline metric or effective version so the executor needs zero exploratory grep/search calls. -->
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| {exact relative link or repo path} | {section heading or lines to read} | {Authoritative / Reference} | {version, date, hash, or measured baseline} |
+| {exact relative link or repo path} | {exact heading §x.y, symbol Class.method, or line range #L10-L50} | {Authoritative / Reference} | {version, date, hash, or measured baseline} |
 
 ### 1.4 Scope
-<!-- DoR-2: Bound the task tightly so the executor neither expands scope nor breaks existing guarantees. Use plural "invariants" in prose. -->
-- **In-scope:** {exact files, modules, sections or deliverables this task will create or change}
+<!-- DoR-2 (Pre-baked Invariants): Bound the task tightly and inline all applicable project/code rules directly into "Invariants to preserve" (e.g. table column limits, function length limits, golden frame parity) so the executor never has to chase external rule files. Use plural "invariants" in prose. -->
+- **In-scope:** {exact files, symbols, sections or deliverables this task will create or change}
 - **Out-of-scope:** {adjacent work deliberately excluded, and where it lives instead}
-- **Invariants to preserve:** {existing behaviors, interfaces, locked decisions, or golden outputs that must remain unchanged}
+- **Invariants to preserve:** {inlined rules, existing behaviors, interfaces, locked decisions, or golden outputs that must remain unchanged}
 
 ## 2. Evaluation criteria (CR-1, CR-2...)
 <!-- Define measurable criteria with permanent IDs before surveying solutions. For an Execution task whose CR-n is already locked upstream, cite the upstream CR-n in one compact row. -->
@@ -63,10 +63,10 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 - **Decision / authority reference:** {link to D-nnn, PRO-nnn, approved brief/spec, or project rule settling this choice}
 
 ### 4.2 Execution plan
-<!-- DoR-5: Ordered, deterministic steps. The executor follows these in sequence without re-planning. -->
+<!-- DoR-5: Ordered, deterministic steps naming exact file path and symbol/section so the executor applies each change in 1 tool call without re-planning. -->
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | {exact path or object} | {concrete transformation or check} | {observable intermediate state} |
+| 1 | {exact path + symbol or section} | {concrete transformation or check} | {observable intermediate state} |
 
 ### 4.3 Conditional handling and stop conditions
 <!-- DoR-6: Pre-authorize allowed exception branches and define hard stop triggers. -->
@@ -79,11 +79,11 @@ description: The format of a standalone task (Tasks/backlog/TASK-nnn_slug.md) or
 | {path, or an outside place such as the YouTube channel, by name} | {what, and why} |
 
 ## 6. Verification
-<!-- DoR-7: Every acceptance criterion in section 3 has a row here (at most 5 columns: document rule 14). Check method and Expected result are locked before Readiness: Ready; Evidence and Actual result are filled during execution (write "Not done" until checked). Separate the executor's technical checks from independent review. -->
+<!-- DoR-7: Every acceptance criterion in section 3 has a row here (at most 5 columns: document rule 14). For a Ready Execution task, Check method MUST include an exact runnable command in backticks (`...`) or deterministic check; Evidence and Actual result are filled during execution (write "Not done" until checked). Separate the executor's technical checks from independent review. -->
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | {exact command, inspection or measurement} | {pass threshold or observable output} | {dated link, command output, or Not done} | {Pass / Fail / Not done} |
-| 2 | {exact command, inspection or measurement} | {pass threshold or observable output} | {dated link, command output, or Not done} | {Pass / Fail / Not done} |
+| 1 | {exact command in backticks e.g. `python3 .github/scripts/check_docs.py --diff` or deterministic check} | {pass threshold or observable output} | {dated link, command output, or Not done} | {Pass / Fail / Not done} |
+| 2 | {exact command in backticks e.g. `python3 tools/vidkit/run_tests.py` or deterministic check} | {pass threshold or observable output} | {dated link, command output, or Not done} | {Pass / Fail / Not done} |
 
 - **Independent review:** {Not required / Pending fresh reviewer context / Completed (link to review record) — never self-certified by the executor. Triage defects as Execution defect (return to Executor) or Design defect (return to Planner).}
 

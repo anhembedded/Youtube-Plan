@@ -1,6 +1,6 @@
 ---
 name: execute-task
-description: Do or resume an agreed task or epic child task in this repository, from acceptance criteria through verification, board update and a commit to `main`. Use when asked to do, continue or finish a task; not for review-only, proposal-only or status-only requests.
+description: Execute or resume a Ready task contract in this repository through verification, board update and commit to `main`. Use to do or finish an agreed task; not for review-only or status requests.
 ---
 
 # SYSTEM PROMPT: TASK EXECUTOR
@@ -17,12 +17,11 @@ flowchart TD
     Legacy -- "No" --> DoR
     Upgrade --> DoR{"2. DoR Gate:<br/>Readiness == Ready &<br/>all 7 DoR checks pass?"}
     DoR -- "No (Draft / Blocked / missing DoR)" --> Refuse["Stop: do not execute.<br/>Report missing DoR or return to Planner"]
-    DoR -- "Yes" --> Inputs["3. Read Required Inputs<br/>open all Authoritative paths & verify baselines"]
-    Inputs --> Board["Show Epic Kanban & Gantt if child task<br/>mark bar active"]
-    Board --> Work["4. Execute Step by Step<br/>follow Selected solution, Execution plan & Scope"]
+    DoR -- "Yes" --> Inputs["3. Strict Input Allowlist<br/>read ONLY task file & Required inputs sections"]
+    Inputs --> Work["4. Execute Step by Step<br/>follow Selected solution, Execution plan & Scope"]
     Work --> Exception{"Stop condition or<br/>unapproved Tier C?"}
     Exception -- "Yes" --> Halt["Halt immediately: record evidence in Resume,<br/>set Readiness: Blocked, report"]
-    Exception -- "No (or pre-authorized Conditional handling)" --> Check["5. Technical Verification<br/>run checks, fill Verification matrix with evidence"]
+    Exception -- "No (or pre-authorized Conditional handling)" --> Check["5. Technical Verification<br/>run backticked commands & check_docs.py --diff"]
     Check --> TechOk{"All technical checks pass?"}
     TechOk -- "No: Execution defect" --> FixExec["Fix implementation within locked contract"] --> Check
     TechOk -- "No: Design/Contract defect" --> Halt
@@ -47,16 +46,17 @@ flowchart TD
     4. **Stop on out-of-authority exceptions:** Apply only pre-authorized branches in `### 4.3 Conditional handling`. When any `Stop condition` or Tier C gate fires, halt immediately.
 
 ## 3. Read the State & Check Definition of Ready (DoR)
-- **Context:** `.agents/rules/constitution.md`, `.agents/rules/project-context.md`, `.agents/rules/document-rules.md`, `Docs/README.md`, `references/task-contract.md`.
-- **Git:** run `git status --short` and `git diff` first; never overwrite uncommitted work from another session.
-- **Task & Progressive Migration:** resolve the task by ID or path. Never recreate an existing task record. If new work has no task file, create one from `.agents/templates/task.md` first. When resuming or editing a legacy open task that lacks `Task type`, `Reasoning demand`, `Readiness` and DoR sections, upgrade it to `.agents/templates/task.md` before executing (`references/task-contract.md` §6).
+- **Git:** run `git status --short` first; never overwrite uncommitted work from another session.
+- **Task & Progressive Migration:** read the target task file first. Never recreate an existing task record. If new work has no task file, create one from `.agents/templates/task.md` first. When resuming or editing a legacy open task that lacks `Task type`, `Reasoning demand`, `Readiness` and DoR sections, upgrade it to `.agents/templates/task.md` before executing (`references/task-contract.md` §6).
 - **DoR Verification Gate:** before changing any target file of an `Execution` task, verify all 7 DoR gates (`### 1.3 Required inputs`, `### 1.4 Scope`, `## 3. Acceptance criteria`, `### 4.1 Selected solution`, `### 4.2 Execution plan`, `### 4.3 Conditional handling and stop conditions`, `## 6. Verification` matrix) are complete and `Readiness` is `Ready`.
-- **Read Authoritative Inputs:** read every `Authoritative` input listed in `### 1.3 Required inputs` at the exact section and verify its baseline/version matches disk state. A missing input or baseline mismatch triggers a **Stop condition**.
-- **Board first:** before starting or resuming an epic child, show the epic's Kanban (from its README table) and its Gantt in chat, validated per [the Mermaid validation workflow](references/mermaid-validation.md); mark the current task and the next action.
+- **Strict Input Allowlist (Minimal Context for AI Execution):**
+  - For a `Ready` `Execution` task, load **only** the task file and the exact paths and sections/line ranges listed in `### 1.3 Required inputs` (`Authoritative` first, then `Reference` only if needed). Do **not** preload `Docs/README.md` or scan the repository with exploratory `grep`/`find`; the Planner already localized the anchors and inlined the rules into `Invariants to preserve`.
+  - For `Research` or `Design` tasks (or when upgrading a legacy task as Planner), read `.agents/rules/constitution.md`, `.agents/rules/project-context.md`, `.agents/rules/document-rules.md`, and the relevant sections of `Docs/README.md`.
+- **Zero Pre-Work Ceremony:** for `Ready` `Execution` tasks, skip rendering the Epic Gantt via `mmdc`/Puppeteer into chat before starting work; update `TRACKING.md` and validate changed Mermaid blocks once at close.
 
 ## 4. Scope & Routing
-1. Confirm the contract's `In-scope`, `Out-of-scope`, `Invariants to preserve`, and forward-traced acceptance criteria (from De-risk on, each criterion cites the IDs it answers: R, A, DS, C, O, AC, KPI, PB; document rules 7b).
-2. Route domain rules by deliverable type:
+1. Confirm the contract's `In-scope`, `Out-of-scope`, pre-baked `Invariants to preserve`, and forward-traced acceptance criteria (from De-risk on, each criterion cites the IDs it answers: R, A, DS, C, O, AC, KPI, PB; document rules 7b).
+2. Route domain rules by deliverable type (for `Research`/`Design` or when a skill procedure is invoked):
    | Work | Follow |
    | :--- | :--- |
    | A phase document (Clarify, Discover, De-risk, Plan) | `.agents/rules/document-rules.md`, `.agents/skills/Project-Manager/SKILL.md` |
@@ -66,13 +66,12 @@ flowchart TD
    | Status or gate questions | `.agents/skills/Project-Manager/references/framework.md` §4 |
 
 ## 5. Execute the Plan & Handle Exceptions
-- Execute `### 4.2 Execution plan` one step at a time in order; verify each step's `Expected result` before moving to the next.
-- Keep the task file, the epic README, `TRACKING.md`, `Tasks/README.md` and `Docs/README.md` synchronized in the same change.
+- Execute `### 4.2 Execution plan` one step at a time in order; verify each step's `Expected result` (using `python3 .github/scripts/check_docs.py --diff` for fast `< 0.5 s` changed-file checks) before moving to the next.
 - **Stop condition protocol:** if a stop condition fires (`### 4.3`), halt immediately, do not improvise a redesign, record the exact evidence, unchecked criteria, whether the blocker is an **Execution blocker** or a **Design / Contract defect**, and what releases it in `## Resume`, set `Readiness: Blocked`, and report.
 
 ## 6. Technical Verification vs. Independent Review
-- **Executor Technical Verification:** run every check method in `## 6. Verification` and fill `Evidence` (dated link, measurement or command output) and `Actual result` (`Pass` / `Fail`). A criterion without evidence stays unchecked (`Not done`). Think every number through `.agents/rules/data-quality.md` (L0–L3).
-- **Mechanical Guard:** run `python3 .github/scripts/status_page.py`, then `python3 .github/scripts/check_docs.py` and fix every in-scope finding; validate every changed Mermaid block per [the Mermaid validation workflow](references/mermaid-validation.md). Remember Constitution invariant 4: mechanical green proves structural rules, not substantive content quality.
+- **Executor Technical Verification:** run every backticked command / check method in `## 6. Verification` and fill `Evidence` (dated link, measurement or command output) and `Actual result` (`Pass` / `Fail`). A criterion without evidence stays unchecked (`Not done`). Think every number through `.agents/rules/data-quality.md` (L0–L3).
+- **Mechanical Guard:** run `python3 .github/scripts/check_docs.py --diff` during iteration, then at close run `python3 .github/scripts/status_page.py` and `python3 .github/scripts/check_docs.py` and fix every in-scope finding; validate any changed Mermaid block per [the Mermaid validation workflow](references/mermaid-validation.md). Remember Constitution invariant 4: mechanical green proves structural rules, not substantive content quality.
 - **Independent Review (`references/task-contract.md` §5):**
   - Required before owner gates (Framework §8 rule 1, D-015), for `vidkit` design/code tasks (D-070), at video pre-production/cut gates (`review-preproduction`, `review-video`), or whenever `## 6. Verification` specifies it.
   - **Never self-certify:** the Executor must NEVER declare `Independent review: Completed` from its own self-check. Run a fresh subagent context (given only the artifact paths, contract criteria, and verification checklist) or hand off to a `Task type: Review` task.

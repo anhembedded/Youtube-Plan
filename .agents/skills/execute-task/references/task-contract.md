@@ -6,8 +6,8 @@ Canonical reference for classifying, preparing, executing and reviewing tasks un
 
 | Role | Responsibility | Entry condition | Output |
 | :--- | :--- | :--- | :--- |
-| **Planner** | Analyze context, decompose `PRB-n` and `CR-n`, sequence `Research` and `Design` before `Execution`, resolve options (`OPT-x`) within authority (or stop for Tier C), author the Executable Task Contract | Approved scope (`Clarify`, `PRO-nnn`, `D-nnn` or epic) | Task file passing Definition of Ready (`Readiness: Ready`) or explicitly marked `Draft` / `Blocked` |
-| **Executor** | Verify DoR at entry, read `Authoritative` required inputs at their specified sections and baselines, execute the locked `Selected solution` and `Execution plan` step by step within `Scope`, record evidence in the `Verification matrix` | `Readiness: Ready` (and all 7 DoR gates met for `Execution` tasks) | Verified deliverables, filled `Verification matrix`, updated board/Gantt |
+| **Planner** | Read broad project context (`Docs/README.md`, rules, decisions), decompose `PRB-n` and `CR-n`, sequence `Research` and `Design` before `Execution`, resolve options (`OPT-x`) within authority (or stop for Tier C), inline applicable rules and exact anchors into a self-contained Executable Task Contract | Approved scope (`Clarify`, `PRO-nnn`, `D-nnn` or epic) | Task file passing Definition of Ready (`Readiness: Ready`) or explicitly marked `Draft` / `Blocked` |
+| **Executor** | Verify DoR at entry, load **only** the task file and the exact `### 1.3 Required inputs` sections (Strict Input Allowlist), execute the locked `Selected solution` and `Execution plan` step by step within `Scope`, run deterministic checks (`--diff` during steps, full guard at close), record evidence in the `Verification matrix` | `Readiness: Ready` (and all 7 DoR gates met for `Execution` tasks) | Verified deliverables, filled `Verification matrix`, updated board/Gantt |
 | **Reviewer** | Audit deliverables in an independent context (no shared conversation bias; Framework §8 rule 1, D-015, D-070) against acceptance criteria, authoritative briefs/specs and platform policies | Executor technical checks pass | Review verdict and defect triage (Execution defect → Executor; Design/Contract defect → Planner) |
 
 ## 2. Task Classification (Three Axes + Size and Risk Separation)
@@ -30,38 +30,39 @@ Every new or upgraded task declares three classification headers in addition to 
    - `Ready` — satisfies all Definition of Ready gates below; safe for handoff to the Executor.
    - `Blocked` — waiting on an upstream task, external artifact, owner Tier C decision (`Q-nnn`, `D-nnn`), or a triggered stop condition recorded in `## Resume`.
 
-## 3. Definition of Ready (DoR) for Execution Tasks
+## 3. Definition of Ready (DoR) & AI-Native Optimization Gates
 
 An `Execution` task may be marked `Readiness: Ready` and handed to an Executor **only** when all seven gates hold:
 
-| Gate | Requirement | Where in `task.md` |
+| Gate | Requirement (AI-Optimized for Zero-Hop Execution) | Where in `task.md` |
 | :--- | :--- | :--- |
-| **DoR-1: Required inputs** | Exact file paths, sections/scope to read, role (`Authoritative` vs `Reference`), and baseline metric or effective version/hash; no `TODO` | `### 1.3 Required inputs` (4-column table) |
-| **DoR-2: Bounded scope** | Explicit `In-scope`, `Out-of-scope`, and `Invariants to preserve` (constraints and existing behavior that must not change) | `### 1.4 Scope` |
+| **DoR-1: Localized required inputs** | Exact file paths, **exact section heading (`§x.y`), symbol (`Class.method`) or line range (`#Lxx-Lyy`)**, role (`Authoritative` vs `Reference`), and baseline/version; no `TODO`. Prevents multi-hop search and context bloat | `### 1.3 Required inputs` (4-column table) |
+| **DoR-2: Bounded scope & pre-baked invariants** | Explicit `In-scope`, `Out-of-scope`, and **inlined `Invariants to preserve`** (the exact project/code rules that apply to the target files, so the Executor never chases multiple rule docs) | `### 1.4 Scope` |
 | **DoR-3: Locked solution** | Chosen approach/option, rationale, and authority/decision reference (`D-nnn`, `PRO-nnn`, approved brief/spec, or Tier A/B authority) | `### 4.1 Selected solution` |
 | **DoR-4: Decisions resolved** | Zero open Tier C choices, zero unresolved `Q-nnn`, and zero `TODO` or "choose during execution" forks left inside the selected solution | `### 4.1 Selected solution` |
-| **DoR-5: Execution plan** | Ordered steps naming `Step`, `Target file or object`, `Action`, and `Expected result` | `### 4.2 Execution plan` (4-column table) |
+| **DoR-5: Localized execution plan** | Ordered steps naming `Step`, exact `Target file or object` (path + symbol/section), concrete `Action`, and observable `Expected result` | `### 4.2 Execution plan` (4-column table) |
 | **DoR-6: Exception & stop rules** | Pre-authorized `Conditional handling` branches and mandatory `Stop conditions` | `### 4.3 Conditional handling and stop conditions` |
-| **DoR-7: Verification matrix** | Every acceptance criterion (`## 3`) mapped to a 5-column row (`AC`, `Check method`, `Expected result`, `Evidence`, `Actual result`) plus `Independent review` status | `## 3. Acceptance criteria` & `## 6. Verification` |
+| **DoR-7: Runnable verification matrix** | Every acceptance criterion (`## 3`) mapped to a 5-column row (`AC`, `Check method`, `Expected result`, `Evidence`, `Actual result`) where `Check method` contains an **exact runnable command in backticks** (`` `...` ``) or deterministic check, plus `Independent review` status | `## 3. Acceptance criteria` & `## 6. Verification` |
 
 **Hard rule:** An `Execution` task that fails any DoR gate stays `Draft` or `Blocked` and must not enter `🟡 In progress`.
 
-## 4. Executor Constraints & Stop Conditions
+## 4. AI-Native Executor Protocol (Minimal Context & Zero Ceremony)
 
-When executing a `Ready` task via `.agents/skills/execute-task/SKILL.md`, the Executor must:
-1. **Verify DoR first:** Check all 7 DoR gates before editing any file. If a gate is missing or contradicted by disk state, stop before changing files.
-2. **Read authoritative inputs first:** Open every `Authoritative` path and section in `### 1.3` and verify its baseline/version matches.
-3. **Never re-design or expand scope:** Do not re-open option analysis (`OPT-x`), change the locked solution, edit `## 3. Acceptance criteria`, touch out-of-scope files, or alter locked decisions (`D-nnn`) and upstream artifacts.
-4. **Apply only pre-authorized conditional handling:** Follow `### 4.3 Conditional handling` for anticipated branches.
-5. **Halt on stop conditions:** Stop immediately, record evidence in `## Resume`, set `Readiness: Blocked`, and report whenever:
+When executing a `Ready` `Execution` task via `.agents/skills/execute-task/SKILL.md`, the Executor optimizes token budget, tool turns and attention focus:
+1. **Strict Input Allowlist (No Context Pollution):** Read the task file first. Load **only** the files and sections listed in `### 1.3 Required inputs`. Do **not** preload `Docs/README.md` (643+ lines) or unrelated project files at task start; read `Docs/README.md` or `Tasks/README.md` only at step 7 (Close) if the task updates a board or index row.
+2. **Zero Pre-Work Ceremony:** For `Ready` `Execution` tasks, skip rendering the Epic Gantt via `mmdc`/Puppeteer into chat before starting work. Update `TRACKING.md` and validate changed Mermaid blocks once before committing.
+3. **Verify DoR & Baselines First:** Confirm all 7 DoR gates and verify that each `Authoritative` input matches its declared baseline/version.
+4. **Never Re-Design or Expand Scope:** Follow `### 4.1 Selected solution` and `### 4.2 Execution plan` in sequence. Do not re-open option analysis (`OPT-x`), edit `## 3. Acceptance criteria`, touch out-of-scope files, or alter locked decisions (`D-nnn`) and upstream artifacts.
+5. **Fast Iterative Guard (`--diff`):** During step-by-step verification, run `python3 .github/scripts/check_docs.py --diff` (checks only modified files in `< 0.5 s`). Run `status_page.py` and the full `check_docs.py` once at task completion.
+6. **Halt on Stop Conditions:** Apply only pre-authorized branches in `### 4.3 Conditional handling`. Stop immediately, record evidence in `## Resume`, set `Readiness: Blocked`, and report whenever:
    - An authoritative input is missing or its version/baseline contradicts the contract.
    - Concrete evidence proves the locked solution cannot meet an acceptance criterion or breaks a preserved invariant.
    - Any step requires an unapproved Tier C action (spending money, new tool/platform, publishing, non-CC0/PD third-party asset, scope/AC change).
-   - A test or `check_docs.py` failure originates outside the task's `In-scope` boundary and cannot be fixed within the contract.
+   - A test or `check_docs.py` failure originates outside `In-scope` and cannot be fixed within the contract.
 
 ## 5. Technical Verification vs. Independent Review & Defect Routing
 
-- **Executor technical verification:** The Executor runs every check method in `## 6. Verification`, records the dated evidence and `Pass` / `Fail` in `Actual result`, and runs `status_page.py` and `check_docs.py`.
+- **Executor technical verification:** The Executor runs every backticked command / check method in `## 6. Verification`, records the dated evidence and `Pass` / `Fail` in `Actual result`, and runs `status_page.py` and `check_docs.py`.
 - **Independent review:** Required before owner gates (Framework §8 rule 1, D-015), on `vidkit` design/code changes (D-070), and at video quality gates (`review-preproduction`, `review-video`). Must be performed by a fresh context (or a dedicated `Task type: Review` task), **never self-certified by the Executor**.
 - **Defect triage by root cause:**
   - **Execution defect** (implementation deviated from the locked contract, missed a step, introduced a syntax/link/test bug while the contract design remains valid) → return to **Executor** to fix against the same contract (`Readiness: Ready`).

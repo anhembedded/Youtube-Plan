@@ -534,6 +534,8 @@ def validate_task_contract_text(path, text):
             for idx, row in enumerate(inp_rows, 1):
                 if len(row) < 4 or any(not c for c in row[:4]):
                     err(f"'### 1.3 Required inputs' row {idx} must have 4 non-empty cells (Input path, Section / Scope, Role, Baseline / Effective version) (DoR-1)")
+                elif row[1].strip().lower() in ("tbd", "n/a", "none", "—", "-", "?"):
+                    err(f"'### 1.3 Required inputs' row {idx} must specify an exact section, symbol, line range or scope instead of '{row[1]}' (DoR-1)")
                 elif not re.search(r"\b(Authoritative|Reference)\b", row[2]):
                     err(f"'### 1.3 Required inputs' row {idx} role '{row[2]}' must specify Authoritative or Reference (DoR-1)")
                 elif re.search(r"\bAuthoritative\b", row[2]):
@@ -624,6 +626,8 @@ def validate_task_contract_text(path, text):
             for idx, row in enumerate(ver_rows, 1):
                 if len(row) != 5 or any(not c for c in row):
                     err(f"'## 6. Verification' matrix row {idx} must have 5 non-empty cells (AC, Check method, Expected result, Evidence, Actual result) (DoR-7)")
+                elif task_type == "Execution" and not INLINE_CODE.search(row[1]):
+                    err(f"'## 6. Verification' matrix row {idx} Check method in a Ready Execution task must include an exact runnable command or deterministic check in backticks (`...`) (DoR-7)")
             if ac_items and len(ver_rows) < len(ac_items):
                 err(f"'## 6. Verification' matrix has {len(ver_rows)} row(s) for {len(ac_items)} acceptance criteria (DoR-7)")
         m_irev = re.search(r"\*\*Independent review:\*\*\s*(.+?)\s*$", ver_body, re.M)

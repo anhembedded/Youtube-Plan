@@ -486,6 +486,14 @@ class TestTaskContractValidation(unittest.TestCase):
         res_brace = check_docs.validate_task_contract_text("Tasks/epics/EPIC-099/incomplete/EPIC-099C.md", unfilled)
         self.assertTrue(any("template placeholder" in r for r in res_brace), res_brace)
 
+        # Vague prose Check method without backticked command in Ready Execution task is rejected
+        vague_check = SAMPLE_EXECUTION_TASK.replace(
+            "`python3 -m unittest tools/vidkit/tests/module/media/test_ffmpeg_meter.py`",
+            "Read the file and make sure it looks right",
+        )
+        res_vague = check_docs.validate_task_contract_text("Tasks/epics/EPIC-099/incomplete/EPIC-099C.md", vague_check)
+        self.assertTrue(any("runnable command or deterministic check in backticks" in r for r in res_vague), res_vague)
+
 
 if __name__ == "__main__":
     unittest.main()
