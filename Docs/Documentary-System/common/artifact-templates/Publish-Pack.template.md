@@ -9,9 +9,9 @@
 
 ---
 
-## 1. Tiêu đề Video (Title Candidates)
+## 1. Tiêu đề Video (Title Candidates — Kế thừa & Tinh chỉnh từ `01_EDITORIAL_DIRECTION.md` §2 `RULE-08-PACKAGING-CONTINUITY`)
 
-> Quy chuẩn bắt buộc: Shorts **`<= 55` ký tự** (tránh cắt chữ trên điện thoại sau 45–50 ký tự; bản dài `< 60` ký tự), **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
+> Quy chuẩn bắt buộc: Kế thừa trực tiếp từ **2 Phương án Đóng gói đã duyệt ở Tầng 1 (`01_EDITORIAL_DIRECTION.md` §2)** để giữ liền mạch cầu nối `Packaging-to-Opening Bridge`. Shorts **`<= 55` ký tự** (tránh cắt chữ trên điện thoại sau 45–50 ký tự; bản dài **`< 60` ký tự**), **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
 
 - **Lựa chọn 1 (Ưu tiên — Nghịch lý / Câu hỏi tự nhiên):** [Tiêu đề gọn `<= 55` ký tự, đánh đúng Hook của video]
 - **Lựa chọn 2 (Khí chất / Tương phản vật chất):** [Phương án ngắn gọn, giàu sức gợi, không sáo rỗng AI]

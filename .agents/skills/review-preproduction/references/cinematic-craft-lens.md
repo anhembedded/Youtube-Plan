@@ -17,7 +17,7 @@ Purpose: catch weak film design that no integrity rule catches (monotone cutting
 | CR-04 | Static shot over 4 s | the viewer has nothing new to read or see | a held document or map the viewer must read; say how long reading takes | add a slow move, a highlight, or cut shorter |
 | CR-05 | 4 or more shots of identical length: metronome | the beats differ in weight but the cuts do not | a stated steady-pulse intention | vary length with the beat's weight; cut on the sentence end or the silence |
 | CR-06 | Picture only echoes the narration (guide level 1) | the picture adds no context or metaphor | a technical fact that needs the literal image | give counterpoint (level 2) or a metaphor (level 3) |
-| CR-07 | Visual-metaphor field empty | the shot has no job beyond illustration | the shot is a plain source page and says so | write the shot's job in one line or merge the shot |
+| CR-07 | Visual-purpose / metaphor field empty | the shot has no stated job (`[HOOK-CONTRAST]`, `[PROOF]`, `[ORIENTATION]`, `[SCALE]`, `[METAPHOR]`, `[BREATH]`) | the shot is a plain source page and says so (`[PROOF]`) | tag the shot's `Visual Purpose` and write its 1-line rationale or merge the shot |
 | CR-08 | Same asset in 3 or more shots | the repeat looks like padding | deliberate return of a motif | find another source or an insert detail of the same asset |
 | CR-09 | Opening shot slow or still | the first seconds give no reason to stay (`AX-1`) | the opening is a deliberate quiet hook named in `03` | open on the strongest image or the paradox |
 | CR-10 | Adjacent pans in opposite directions | the screen direction flips with no reason | a reversal that means something in the beat | keep one direction across the cut |

@@ -5,6 +5,15 @@
 - **Ngày ban hành:** {{DATE}}
 - **Cơ chế ràng buộc:** Luật tối cao của ngách này; mọi kịch bản và quyết định sản xuất phải tuyệt đối tuân thủ.
 
+## 0. Khối Biến Ràng buộc Hệ thống (Layer 0 Workflow Binding Block)
+<!-- REQUIRED: LAYER0_WORKFLOW_BINDING_VARS — Các workflow dùng chung (WORKFLOW_01..08) đọc trực tiếp 4 biến chuẩn hóa này để không bao giờ trộn luật giữa các ngách. -->
+| Biến chuẩn hóa (`Layer 0 Key`) | Giá trị Khai báo cho Ngách `{{NICHE_ID}}` | Tầng Sử dụng Chính |
+| :--- | :--- | :--- |
+| **`TARGET_AUDIENCE`** | `[Domestic-VN / International-EN / Bilingual — mô tả tệp khán giả mục tiêu]` | Tầng 1, 3, 5, 7 (`AUDIENCE-CALIBRATION`) |
+| **`SCOPE_BOUNDARIES`** | `[SCOPE-MAIN: <phạm vi chính>; SCOPE-PRE: <phạm vi tiền đề nếu có>; SCOPE-OUT: <ngoài phạm vi>]` | Tầng 0, 1, 2, 7 (`SCOPE-BINDING`) |
+| **`DUAL_AXIS_DEFINITION`** | `[Macro Axis: <hệ thống/bối cảnh lớn> ↔ Micro Axis: <con người/nhân chứng/hiện vật cụ thể>]` | Tầng 3, 4, 7 (`DUAL-AXIS`) |
+| **`NICHE_HANDOFF_OVERRIDES`** | `[Standard Archive / Hoặc quy định bàn giao bổ sung riêng tại 02_EVIDENCE_RULES.md & 03_STYLE_GUIDE.md]` | Tầng 2, 5, 6, 7, 8 (`NICHE-HANDOFF`) |
+
 ---
 
 ## 1. Sứ mệnh & Mục đích Tồn tại (Mission & Purpose)

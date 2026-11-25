@@ -31,7 +31,10 @@ AI_OPENER = {
     'vi': ['nhìn kỹ vào', 'hãy nhìn kỹ', 'bạn có bao giờ tự hỏi'],
 }
 SHORT = {'en': 5, 'vi': 7}      # words or syllables: a fragment-like sentence (e.g.)
-LONG = {'en': 25, 'vi': 35}     # e.g.: a sentence a listener may not hold in one hearing
+LONG = {'en': 25, 'vi': 35}     # Long 16:9 ceiling: a sentence a listener may not hold in one hearing
+LONG_SHORT_FMT = {'en': 18, 'vi': 25}  # Short 9:16 ceiling (RULE-05-ORAL-SYNTAX / Format Profile A)
+BUCKET_S = {'en': 7, 'vi': 9}   # S/M/L rhythm buckets: S <= BUCKET_S, M <= BUCKET_M, L > BUCKET_M
+BUCKET_M = {'en': 15, 'vi': 20}
 
 NARRATION = re.compile(r'^[ \t]*-[ \t]*\*\*(?:Lời dẫn|Narration)[^\n]*\n((?:[ \t]*>[^\n]*(?:\n|$))+)', re.M)
 
@@ -80,8 +83,10 @@ def check(path, lang):
     row('NR-3', 'Short sentences are at most half of all (rhythm varies; measured %d of %d)' % (sum(short), len(S)), [] if share <= .5 else ['%.0f%% short' % (share * 100)])
     dates = ['sentence %d: %d dates' % (i + 1, len(YEAR[lang].findall(s))) for i, s in enumerate(S) if len(YEAR[lang].findall(s)) >= 2]
     row('NR-4', 'At most one date per sentence (listening load)', dates)
-    long_ = ['sentence %d: %d' % (i + 1, len(w)) for i, w in enumerate(W) if len(w) > LONG[lang]]
-    row('NR-5', 'No sentence over %d %s (e.g.)' % (LONG[lang], 'words' if lang == 'en' else 'syllables'), long_)
+    is_short_fmt = 'short' in [x.lower() for x in parts]
+    max_len = LONG_SHORT_FMT[lang] if is_short_fmt else LONG[lang]
+    long_ = ['sentence %d: %d' % (i + 1, len(w)) for i, w in enumerate(W) if len(w) > max_len]
+    row('NR-5', 'No sentence over %d %s (%s profile ceiling)' % (max_len, 'words' if lang == 'en' else 'syllables', 'Short 9:16' if is_short_fmt else 'Long 16:9'), long_)
     low = text.lower()
     row('NR-6', 'No formula transition', [f for f in FORMULA[lang] if f in low])
     q = sum(1 for s in S if s.endswith('?'))
@@ -98,11 +103,23 @@ def check(path, lang):
     if lang == 'en' and S and re.match(r'^look\s+at\b', S[0], re.I):
         op_hits.append('starts with "Look at..."')
     row('NR-10', 'No AI-cliché opener ("Look closely at…", "Look at…", "Have you ever wondered…")', op_hits)
+    buckets = [('S' if len(w) <= BUCKET_S[lang] else ('M' if len(w) <= BUCKET_M[lang] else 'L')) for w in W]
+    mono = []
+    i = 0
+    while i < len(buckets):
+        j = i
+        while j + 1 < len(buckets) and buckets[j + 1] == buckets[i]:
+            j += 1
+        if buckets[i] in ('M', 'L') and (j - i + 1) > 3:
+            mono.append('sentences %d-%d (%s x%d)' % (i + 1, j + 1, buckets[i], j - i + 1))
+        i = j + 1
+    row('NR-11', 'No >3 consecutive sentences in same M or L length bucket (S/M/L rhythm contrast, QG5-CRIT-9)', mono)
     print('# Narration screening of %s (%s, %d sentences)\n' % (path, lang, len(S)))
     print('| ID | Check | Found | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, v, vd in R:
         print('| %s | %s | %s | %s |' % (i, c, v.replace('|', '/'), vd))
     print('\nSentence lengths: ' + ' '.join(str(len(w)) for w in W))
+    print('Rhythm buckets (S/M/L): ' + ' '.join('%s(%d)' % (b, len(w)) for b, w in zip(buckets, W)))
     print('REVIEW = a person or the reviewing session answers it in section 10; a pattern can be right where it earns its place.\n')
     return sum(1 for r in R if r[3] == 'REVIEW')
 

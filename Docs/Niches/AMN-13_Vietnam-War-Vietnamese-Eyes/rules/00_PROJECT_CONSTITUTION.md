@@ -5,6 +5,14 @@
 - **Ngày ban hành:** 2026-11-19 (Ban hành khung hai trục ngang hàng theo [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md) và hệ thống 8 tầng [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md); Tái cấu trúc chuẩn mực máy đọc ngày 2026-11-20)
 - **Hồ sơ gốc kênh:** [`../Channel/README.md`](../Channel/README.md) (`CH-1` đến `CH-12`, `AX-1` đến `AX-10`)
 
+## 0. Khối Biến Ràng buộc Hệ thống (Layer 0 Workflow Binding Block)
+| Biến chuẩn hóa (`Layer 0 Key`) | Giá trị Khai báo cho Ngách `AMN-13` | Tầng Sử dụng Chính |
+| :--- | :--- | :--- |
+| **`TARGET_AUDIENCE`** | `International-EN` (kênh chính tiếng Anh quốc tế/Mỹ; giải mã 5 cầu nối văn hóa/địa danh theo `[ED-PRIN-06]`) & `Domestic-VN` (kênh tiếng Việt đồ họa 2D Comic tách riêng tại `Channel-vi/`, [D-153](../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md)) | Tầng 1, 3, 5, 7 (`AUDIENCE-CALIBRATION`) |
+| **`SCOPE_BOUNDARIES`** | `[SCOPE-MAIN]`: `1955–1975` (Chiến tranh Việt Nam); `[SCOPE-PRE]`: `1945–1954` (chỉ làm tiền đề có quan hệ nhân quả trực tiếp); `[SCOPE-OUT]`: ngoài hai giai đoạn trên (cấm nếu không có phê duyệt riêng của Owner) | Tầng 0, 1, 2, 7 (`SCOPE-BINDING`) |
+| **`DUAL_AXIS_DEFINITION`** | `Macro Axis` (`[AXIS-MIL]` Military History & Operations) ↔ `Micro Axis` (`[AXIS-HUM]` People & Human Experiences, áp dụng 5 câu hỏi `[HUM-SCHEMA]` hoặc Collective Human Anchor khi khuyết cá nhân `U-n`) | Tầng 3, 4, 7 (`DUAL-AXIS`) |
+| **`NICHE_HANDOFF_OVERRIDES`** | Bắt buộc bàn giao bản sao nguồn chính tại thư mục `sources/` + `sources/README.md` của từng tập phim dài (`02_EVIDENCE_RULES.md` §3.1), kiểm đối xứng nguồn Việt–quốc tế (`[ED-PRIN-05]`), thẻ `Selected Sources` + `Episode-Research-Notes.md` công khai, và đoạn `60–90 s` moving preview tại `QG-6` (`03_STYLE_GUIDE.md` §1.4) | Tầng 2, 5, 6, 7, 8 (`NICHE-HANDOFF`) |
+
 ---
 
 ## 1. Cơ chế Ràng buộc & Thứ tự Ưu tiên (Precedence Engine)

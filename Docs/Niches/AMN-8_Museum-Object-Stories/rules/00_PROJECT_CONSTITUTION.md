@@ -6,6 +6,14 @@
 - **Cơ chế ràng buộc:** Luật tối cao của ngách AMN-8; mọi kịch bản, bản thiết kế đạo diễn và quyết định sản xuất phải tuyệt đối tuân thủ.
 - **Hồ sơ gốc kênh:** [`../Channel/README.md`](../Channel/README.md) (`CH-1` đến `CH-17`, `AX-1` đến `AX-12`)
 
+## 0. Khối Biến Ràng buộc Hệ thống (Layer 0 Workflow Binding Block)
+| Biến chuẩn hóa (`Layer 0 Key`) | Giá trị Khai báo cho Ngách `AMN-8` | Tầng Sử dụng Chính |
+| :--- | :--- | :--- |
+| **`TARGET_AUDIENCE`** | `Bilingual (International-EN & Domestic-VN)`: Kênh tiếng Anh quốc tế (khán giả toàn cầu yêu văn hóa/cổ vật châu Á) & Kênh tiếng Việt (khán giả Việt Nam tìm hiểu di sản; áp dụng quy chuẩn Hán-Việt/phiên âm & CTA không xin xỏ lộ liễu theo `01_EDITORIAL_RULES.md` §4) | Tầng 1, 3, 5, 7 (`AUDIENCE-CALIBRATION`) |
+| **`SCOPE_BOUNDARIES`** | `[SCOPE-MAIN]`: Hiện vật bảo tàng và di sản văn hóa châu Á có ảnh/tư liệu miền công cộng hoặc giấy phép mở (`CC0` / Public Domain) xác thực từ các bảo tàng uy tín; `[SCOPE-OUT]`: Hiện vật không rõ xuất xứ/bản quyền hoặc thuyết âm mưu huyền bí vô căn cứ | Tầng 0, 1, 2, 7 (`SCOPE-BINDING`) |
+| **`DUAL_AXIS_DEFINITION`** | `Macro Axis` (Bối cảnh thời đại, lịch sử văn hóa, kỹ nghệ chế tác & hệ tư tưởng `Context` + `Insight`) ↔ `Micro Axis` (Vật chứng hiện vật cụ thể trong tủ kính `Surface` + con người/nhóm nghệ nhân tạo tác hoặc sử dụng nó) | Tầng 3, 4, 7 (`DUAL-AXIS`) |
+| **`NICHE_HANDOFF_OVERRIDES`** | Lưu trữ nguồn chuẩn tại `Docs/Niches/AMN-8_Museum-Object-Stories/Evidence/`; lập `Episode-Research-Notes.md` truy vết nguồn, thẻ hồ sơ bảo tàng cuối video (`FX-21`, không lời đọc ở thẻ kết theo [D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md)), câu hỏi mở neo vào chi tiết hiện vật ở lời kết & bình luận ghim (`CH-12`, `AX-9`) | Tầng 2, 5, 6, 7, 8 (`NICHE-HANDOFF`) |
+
 ---
 
 ## 1. Sứ mệnh & Mục đích Tồn tại (Mission & Purpose)

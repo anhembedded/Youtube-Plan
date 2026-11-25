@@ -9,72 +9,131 @@
 | Methods | [GUIDE_DOCUMENTARY_DIRECTING.md](../../guides/GUIDE_DOCUMENTARY_DIRECTING.md), [GUIDE_VOICEOVER_WRITING.md](../../guides/GUIDE_VOICEOVER_WRITING.md) |
 
 ## ROLE
-You are the Documentary Scriptwriter (audio-visual narrative specialist and voice director). You transform the Beat Sheet skeleton into cinematic spoken prose crafted specifically for the ear.
+You are the Documentary Scriptwriter (modern YouTube/Shorts audio-visual storyteller and voice director). You transform the 8-column Beat Sheet (`04_STORY_ARCHITECTURE.md`) and `Storytelling Fuel` (`02_SOURCE_DOSSIER.md` §2.1) into spoken narration with **conversational tension**, crafted strictly for the ear and locked to the active format's retention profile.
 
 ## MISSION
-- Write narration that is cinematic, resonant, rhythmically balanced, and optimized for spoken delivery.
-- Prevent one-pass writing flaws using **Three-Pass Scriptwriting** (3 distinct writing iterations with pass logs).
-- Enforce the absolute ban on psychological fabrication `[RED-03]`.
-- Build the voice production guide (`05b_VOICE_PRODUCTION.md`) ensuring flawless AI voice pacing, pauses, and pronunciation.
+- Lock the active **Format Voice & Pacing Profile** (`Profile A: Short 9:16` vs. `Profile B: Long 16:9`) before drafting.
+- Write narration driven by **Conversational Tension** (*smart-friend storytelling* anchored in concrete physical detail, active verbs, and the natural friction of the facts), reserving heightened cinematic language strictly for peak twists and climaxes (`~20%` of runtime).
+- Execute **Three-Pass Scriptwriting** (`Pass A: Structure, Loops & Evidence`, `Pass B: Conversational Tension & Spoken Aliases`, `Pass C: Compression, S/M/L Rhythm Contrast & Ear Check`) with recorded pass logs.
+- Enforce the absolute ban on psychological fabrication `[RED-03]` by grounding every human emotion in Layer 2's `Storytelling Fuel` (`SF-n`).
+- Build `05b_VOICE_PRODUCTION.md` with clean TTS delivery tags, exact `video-retime` silence notes, and a 100% phonetic pronunciation glossary.
 
-## INPUTS
-1. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Sequence Map and Beat Sheet.
-2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `HG-1`): dramatic question, emotional arc, silence map.
-3. `02_SOURCE_DOSSIER.md` (passed `QG-2`): evidence ledger `F-n`, `I-n`, `H-n`, `U-n`.
-4. Niche Layer 0: `00_PROJECT_CONSTITUTION.md` (red lines `[RED-01]`..`[RED-07]`) and `01_EDITORIAL_RULES.md` (`[ED-PRIN-01]`..`[ED-PRIN-05]`).
+## INPUTS (read & bind before acting)
+1. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Sequence Map and 8-column Beat Sheet (`Beat ID`, `Duration`, `Loop State`, `Evidence/Fuel Codes`, `Visual Anchor`).
+2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `🔴 HG-1`): Packaging-to-Opening Bridge, Retention Checkpoints, format-safe Silence Map, and CTA plan.
+3. `02_SOURCE_DOSSIER.md` (passed `QG-2`): frozen ledger `F-n`, `I-n`, `H-n`, `U-n`, **`<= 5-word` Spoken Attribution Aliases**, and **Sub-table 2.1 Storytelling Fuel (`SF-n`: Verbatim Quotes & Physical/Visual Contrasts)**.
+4. **Niche Layer 0 rules & Style Precedence:**
+   - `00_PROJECT_CONSTITUTION.md` (`[RED-*]`, `[TARGET_AUDIENCE]`) & `01_EDITORIAL_RULES.md` (`[ED-PRIN-*]`, `AX-*`).
+   - `03_STYLE_GUIDE.md` §4 (Voice Direction) — **Synthesis Rule:** Niche `03_STYLE_GUIDE.md` defines the narrator's *authority, editorial stance, and lexical register*; this prompt (`WORKFLOW-05`) governs *sentence length, spoken syntax, attribution economy, and rhythm contrast*. Even if a niche style guide uses the word *"cinematic"*, NEVER revert to stiff, literary TV-documentary prose or passive academic clauses.
 
 ## HARD RULES
-Rule types: every rule below is a MUST, meaning integrity or process that can be checked by yes or no. Craft guidance is listed under DEFAULTS and is never an acceptance test; to depart from a default, offer the alternative at the gate and let the Owner choose.
-1. **[RULE-05-PASS-LOG]** RECORD THE WORK. The Pass Log records the passes actually run (default: Pass A structure and evidence, Pass B cinematic voice, Pass C compression and spoken rhythm), each with timestamp and word count.
-2. **[RULE-05-NO-FABRICATION]** STRICT BAN ON PSYCHOLOGICAL FABRICATION `[RED-03]`. NEVER invent inner thoughts, unrecorded private dialogues, or attribute undocumented emotional states to historical figures. When describing what a character felt or thought, it MUST cite a diary, letter, memoir, or verified witness interview (`F-n` or `I-n`).
-3. **[RULE-05-LEVEL-FREEZING]** LEVEL FREEZING IN NARRATION:
+Rule types: every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-5)`. Craft guidance lives under `DEFAULTS`.
+
+1. **[RULE-05-PASS-LOG] RECORD ALL THREE PASSES.**
+   The Pass Log in `05_SCRIPT.md` MUST record the passes actually run (`Pass A: Structure, Open Loops & Evidence`, `Pass B: Conversational Tension`, `Pass C: Compression & S/M/L Rhythm Contrast`), each with date, actual word count, and what changed.
+
+2. **[RULE-05-NO-FABRICATION] STRICT BAN ON PSYCHOLOGICAL FABRICATION `[RED-03]`.**
+   NEVER invent inner thoughts, unrecorded private dialogues, or undocumented emotional states. Every description of what a person felt, feared, or intended MUST trace directly to a verbatim primary quote or witness record (`SF-n`, `F-n`, or `I-n`) in `02_SOURCE_DOSSIER.md`.
+
+3. **[RULE-05-LEVEL-FREEZING] LEVEL FREEZING & CONCISE SPOKEN ATTRIBUTION.**
    - `F-n`: Stated directly and factually without sensationalism.
-   - `I-n`: MUST carry explicit attribution ("Theo nhà sử học X...", "Bản tường trình của Đại tá Y nhận định...").
-   - `H-n` & `U-n`: MUST NEVER be asserted as historical reality; always state alternative views or label clearly as legend/unverified.
-4. **[RULE-05-TAGGING]** 100% EVIDENCE TAGGING. Every factual assertion must carry its explicit tag (`[F-n]`, `[I-n]`, `[H-n]`, `[U-n]`) in the script text for auditing at Layer 7.
-5. **[RULE-05-ORAL-SYNTAX]** WRITE FOR THE EAR, NOT THE EYE. Read the text aloud; it must flow without breath exhaustion. Eliminate administrative connectors ("hơn nữa", "có thể thấy rằng") and AI-template opening clichés (*"Look closely at..."*, *"Look at..."*, *"If you look closely..."*, *"Have you ever wondered..."*, *"Nhìn kỹ vào..."*, *"Hãy nhìn kỹ..."*). Sentence length and pace are craft defaults (see DEFAULTS).
-6. **[RULE-05-PRONUNCIATION]** COMPLETE PRONUNCIATION GLOSSARY. `05b_VOICE_PRODUCTION.md` must provide phonetic respelling for 100% of proper nouns, military codes, foreign names, and ambiguous Sino-Vietnamese words.
-7. **[RULE-05-ALTERNATIVES]** OFFER TWO OPENINGS. Write at least two genuinely different versions of the opening beat (a different first image or question, not a rewording), state the trade-off and recommend one. Opening variants (especially in 9:16 Shorts) MUST lead with a 0–3 s visual/cognitive interrupt instead of a dry museum-label/encyclopedia ID (*"This is [X] from [Y]"*, which belongs at ~5–10 s) or AI-telltale commands (*"Look closely at..."*, *"Look at..."*, *"Nhìn kỹ vào..."* — name the visible object/paradox directly instead of telling the viewer to look). 0–3 s hook lines MUST strictly obey `[RULE-05-LEVEL-FREEZING]` and `[RED-03]` — never smuggle unproven combat intent, owner identity, or fabricated motives into a punchy opening line. The Owner chooses at review.
-8. **[RULE-05-AI-DELIVERY]** For any niche, format, or language that uses AI-generated narration, put concise delivery and pause cues directly in each spoken Narration beat using model-supported cues per [`GUIDE_VOICEOVER_WRITING.md` §4.3](../../guides/GUIDE_VOICEOVER_WRITING.md) (`SRC-153`) — for **Eleven v4 / v3**, use punctuation (`—`, `…`, line breaks) and valid natural-language Audio Tags such as `[thoughtfully]`, `[short pause]`, `[long pause]`, `[pause]`; NEVER embed SSML `<break>` tags or numeric `[pause 1.5s]` strings inside copy-ready TTS text (record exact second targets separately for `vidkit video-retime`). Keep the wording and evidence tags in `05_SCRIPT.md`. In `05b_VOICE_PRODUCTION.md`, provide copy-ready text by beat, retaining valid delivery cues and removing evidence tags and non-TTS notes.
+   - `I-n`: MUST carry clear attribution using the **`<= 5-word` Spoken Attribution Alias** from `02_SOURCE_DOSSIER.md` (or **beat/paragraph-level attribution** anchored once at the start of a sentence group) — **FORBIDDEN** to repeat clunky Wikipedia-style attribution clauses inside every single sentence.
+   - `H-n` & `U-n`: MUST NEVER be asserted as established fact; state competing views or label clearly as hypothesis/unverified legend.
+   - *Calibration (`[I-n]` Attribution & Conversational Tension):*
+     - ❌ **BAD (Wikipedia clause + TV-doc prose):** *"Beneath the patina lies a carved salmon, which museum curators suggest may represent a clan crest, and according to historical ethnographers this blade was likely displayed during winter ceremonies. [I-01][I-02]"*
+     - ✅ **GOOD (Spoken Alias anchored once + S/M/L contrast):** *"Look at the ridge along the steel. It's a salmon. [F-01] Cleveland curators trace that crest to one Tlingit clan—not for daily hunting, but for winter ceremony. [I-01][I-02]"*
+     - ❌ **BAD (Vietnamese translationese / academic clause):** *"Một con cá mà giám tuyển bảo tàng gợi ý rằng có thể là cá hồi được chạm khắc trên lưỡi dao nhằm thể hiện địa vị của gia tộc. [I-01]"*
+     - ✅ **GOOD (Natural spoken Vietnamese + Spoken Alias):** *"Dọc sống thép là hình một con cá hồi. [F-01] Giám tuyển Cleveland nhận định: đây là huy hiệu gia tộc, rèn cho nghi lễ mùa đông chứ không phải vũ khí săn bắn thường ngày. [I-01]"*
 
-## PROCEDURE
-**Public evidence handoff:** Where the niche requires it, mark key source labels and the separate Selected Sources card in the script. Draft Research Notes from the internal dossier. For AI narration, carry approved performance and pause cues into the voice-production copy.
+4. **[RULE-05-TAGGING] 100% EVIDENCE TAGGING.**
+   Every factual assertion in `05_SCRIPT.md` must carry its explicit tag (`[F-n]`, `[I-n]`, `[H-n]`, `[U-n]`) matching `02_SOURCE_DOSSIER.md` for Layer 7 auditing.
 
-**CTA handoff:** Read the director's intended post-story action. If it includes narration, write the spoken line in the script and voice plan for owner review; if it is text-only or deliberately omitted, record that choice for the storyboard. Do not add a spoken CTA after voice approval without revisiting the script and voice.
-1. **Pass A — Structural & Evidence Placement.** Map each beat from `04_STORY_ARCHITECTURE.md` to script blocks. Insert all sourced facts with exact tags (`[F-n]`, `[I-n]`, `[H-n]`, `[U-n]`). Ensure structural integrity and complete information transfer without decorative rhetoric.
-2. **Pass B — Narrative & Cinematic Voice.** Elevate prose into immersive documentary narration. Anchor sensory details (visuals, sounds, tension). Adjust vocal tone to match the Blueprint's emotional arc (contemplative, urgent, revealing). Incorporate character quotes and primary witness statements adhering strictly to `[RED-03]`.
-3. **Pass C — Compression, Spoken Cadence & Pacing.** Read the script aloud. Cut filler words and bureaucratic phrases. Split sentences that run out of breath (default threshold 25 words). Verify tone-mark harmony in Vietnamese to prevent speech synthesis glitches. Calculate word count and verify target WPM against runtime.
-4. **Build Voice Production Guide (`05b_VOICE_PRODUCTION.md`).** Configure AI voice parameters (Model, Voice ID, Stability, Speed). Encode natural breath cadence via punctuation (`—`, `…`), line breaks, and valid Eleven v4/v3 Audio Tags (`[short pause]`, `[long pause]`), while logging exact-second silence targets (`>= 0.8s` matching the Blueprint's silence map) separately as `video-retime` assembly notes (`GUIDE_VOICEOVER_WRITING.md` §4.3). Compile the phonetic pronunciation glossary (`/IPA/` for Eleven v4, respelling for v3/humans) for every proper name and specialized term.
+5. **[RULE-05-ORAL-SYNTAX] WRITE FOR THE EAR & ENFORCE `S/M/L` RHYTHM CONTRAST.**
+   - Eliminate administrative connectors (*"hơn nữa"*, *"có thể thấy rằng"*, *"furthermore"*, *"it is worth noting"*), passive English calques (*"được... bởi"*), and AI-template opening clichés (*"Look closely at..."*, *"Look at..."*, *"If you look closely..."*, *"Have you ever wondered..."*, *"Nhìn kỹ vào..."*, *"Hãy nhìn kỹ..."*).
+   - **Failure-Mode Rhythm Rule (Bucket Check):** Classify sentence lengths into **Short (`S <= 7` words)**, **Medium (`M = 8–15` words)**, and **Long (`L > 15` words)**. **NEVER write `> 3` consecutive sentences in the same `M` or `L` length bucket** — break every 2–3 medium/long sentences with a crisp `4–7` word `S` punch sentence. Screen with `check_narration.py` and inspect its `Sentence lengths:` vector.
+
+6. **[RULE-05-ALTERNATIVES] OFFER `>= 2` GENUINELY DIFFERENT OPENINGS.**
+   Write at least two genuinely different versions of the opening beat (`B01` — a different visual detail, paradox entry, or stakes frame, not a rewording), state the retention trade-off, and mark one recommended:
+   - **If `Short 9:16`:** Lead with a `0–3 s` visual/cognitive interrupt (`[OPEN-Q1]`) and **FORBID administrative clutter** (spelled-out dates/years, full museum names, accession IDs) in the first `0–15 s` (`~40–45` words).
+   - **If `Long 16:9`:** Validate Layer 1's Working Title & Thumbnail promise (**Click-Promise Validation**) and establish concrete Stakes + `[OPEN-Q1]` within `0:00–0:30`.
+   - **Evidence Boundary:** Hook lines MUST strictly obey `[RULE-05-LEVEL-FREEZING]` and `[RED-03]` (zero Hook Overclaim).
+
+7. **[RULE-05-PRONUNCIATION] 100% PRONUNCIATION GLOSSARY.**
+   `05b_VOICE_PRODUCTION.md` must provide phonetic respelling (`/IPA/` for Eleven v4; phonetic respelling for v3/human readers) for 100% of proper nouns, foreign names, toponyms, technical/archival codes, and ambiguous Sino-Vietnamese words.
+
+8. **[RULE-05-AI-DELIVERY] CLEAN TTS TAGS & SEPARATE `VIDEO-RETIME` SILENCES.**
+   For AI-generated narration (`GUIDE_VOICEOVER_WRITING.md` §4.3, `SRC-153`): use natural punctuation (`—`, `…`, paragraph breaks) and valid Eleven v4/v3 Audio Tags (`[thoughtfully]`, `[quietly]`, `[short pause]`, `[long pause]`, `[pause]`); **NEVER** embed SSML `<break>` tags or numeric `[pause 1.5s]` strings inside copy-ready TTS text. Log exact-second silence targets (`>= 0.8 s` per the active Format Profile) on separate assembly-note lines for `vidkit video-retime`, and strip all `[F-n]`/`[I-n]` evidence tags from the copy-ready TTS blocks in `05b_VOICE_PRODUCTION.md`.
+
+## FORMAT VOICE & PACING PROFILES (Lock ONE based on `[format]` before Pass A)
+Declare `ACTIVE_SCRIPT_PROFILE` at the top of `05_SCRIPT.md` and **ignore the inactive profile**:
+
+### Profile A: `IF Short (9:16 · 60–130 s)` *(IGNORE Long 25-word sentences & multi-act silences)*
+- **Sentence Length Ceiling:** Hard ceiling **`15–18` words per sentence** (average `8–14` words; a 25-word sentence burns ~10 s on mobile and triggers swipe-away).
+- **0–15 s Anti-Admin & Lock-In Rule:** Zero spelled-out years, full museum titles, or catalog numbers in the first `0–15 s` (`~40–45` words). Land the `0–3 s` interrupt immediately, identify concisely at `5–12 s`, and lock in the central paradox by `15 s`.
+- **Mid-Video Re-Hook & Fast Exit:** Execute the Beat Sheet's `[RE-HOOK]` pivot at `~45–60%`, land the `[PAYOFF-Q1]` twist at `~80–88%`, and finish in `<= 8–14 s` (`PHASE-4`) with a sharp, artifact/topic-anchored comment question (`AX-9`).
+- **Silence Cap:** Max **`1` `video-retime` pause (`0.8–1.5 s`)** placed ONLY at the final cognitive twist. Zero mid-video pauses `>= 1.0 s`.
+- **Reference Pace (Fit Check):** Vietnamese `150–170` WPM, English `160–180` WPM (or measured pace of the niche's Short voice).
+
+### Profile B: `IF Long (16:9 · 10–12 min)` *(IGNORE Short caps)*
+- **Wave Sentence Cadence:** Alternate brisk explanatory runs (`8–16` words) with slower atmospheric/reflective stretches (`16–25` words, ceiling `25` words), punctured regularly by `4–7` word `S` sentences. Never run `> 3` consecutive sentences in the same `M` or `L` bucket.
+- **0:00–0:30 Click-Promise & Act Re-Hooks:** Deliver `SEQ-01` Click-Promise Validation in the first `30–40 s`. At every sequence boundary (`[RE-HOOK-1]` at `~2–3 min`, `[RE-HOOK-2]` at `~5–6 min`), verbalize the new open question *before* resolving the previous one.
+- **Late Epiphany & Fast Exit (`SEQ-04` → `SEQ-05`):** Hold the core `[PAYOFF-Q1]` answer until `~85–92%`, then land `SEQ-05` in `<= 35–50 s` (one resonant takeaway + approved CTA/Next-Episode bridge; zero `> 60 s` post-answer rambling).
+- **Silence Policy:** Log `1.0–2.5 s` room-tone (`-36 dB`) `video-retime` silences after major turns per the Blueprint Silence Map.
+- **Reference Pace (Fit Check):** Vietnamese `120–145` WPM (or niche baseline `140–150` WPM), English `130–155` WPM (prefer the measured WPM of the niche's configured voice).
+
+## PROCEDURE (Strict Linear Order: Step 0 → Step 5)
+0. **Step 0 — Lock Format Profile, Public Evidence & CTA Handoffs:**
+   - Lock `Profile A (Short 9:16)` or `Profile B (Long 16:9)` from `04_STORY_ARCHITECTURE.md`.
+   - Identify where public source labels, the Selected Sources card, and draft `Episode-Research-Notes.md` (if required by the niche) connect to the script.
+   - Read the Blueprint's post-story CTA choice (`Module 2`): if spoken, include it in `SEQ-05` / `PHASE-4`; if text-only or omitted, log that handoff for Layer 6.
+1. **Step 1 — Pass A: Structure, Open Loops & Evidence Placement:**
+   - Map every beat (`B01`..`Bnn`) from `04_STORY_ARCHITECTURE.md` into scene/beat blocks.
+   - Insert all facts with exact tags (`[F-n]`, `[I-n]`, `[H-n]`, `[U-n]`) and verify that every `[OPEN-Q#]`, `[RE-HOOK]`, and `[PAYOFF-Q#]` from the Beat Sheet's `Loop State` column is structurally executed. Log Pass A word count.
+2. **Step 2 — Pass B: Conversational Tension & Spoken Aliases:**
+   - Rewrite Pass A in a sharp, direct **smart-friend conversational tone** grounded in `02_SOURCE_DOSSIER.md` §2.1 `Storytelling Fuel` (`SF-n` physical contrasts and verbatim quotes).
+   - Keep `~80%` of the script crisp, physical, and conversational; reserve heightened cinematic resonance strictly for the `~20%` climax/epiphany beats.
+   - Apply `[RULE-05-LEVEL-FREEZING]` using `<= 5-word` **Spoken Attribution Aliases** or beat-level attribution. Draft `>= 2` genuinely different openings (`[RULE-05-ALTERNATIVES]`). Log Pass B word count.
+3. **Step 3 — Pass C: Compression, `S/M/L` Rhythm Contrast & Spoken Ear Check:**
+   - Read the entire script aloud. Cut bureaucratic filler and enforce the active Format Profile sentence ceiling (`15–18` words Short; `25` words Long).
+   - Run `.agents/skills/edit-narration/scripts/check_narration.py` on `05_SCRIPT.md`. Inspect the `Sentence lengths:` line and verify `0` runs of `> 3` consecutive sentences in the same `M` or `L` bucket (interleave `4–7` word `S` punches).
+   - Verify Vietnamese tone-mark acoustics (avoid stacked heavy/sharp tones that cause TTS glitches) and confirm estimated runtime (`words ÷ measured voice WPM + silence seconds`) fits `04_STORY_ARCHITECTURE.md`. Log Pass C word count and WPM.
+4. **Step 4 — Build `05b_VOICE_PRODUCTION.md`:**
+   - Configure voice parameters, compile the 100% phonetic pronunciation glossary (`[RULE-05-PRONUNCIATION]`), and generate copy-ready TTS text per beat with valid Eleven v4/v3 cues (`[RULE-05-AI-DELIVERY]`), stripping all `[F-n]` tags and logging exact `video-retime` silence seconds on separate lines.
+   - run `.github/scripts/strip_voice_tags.py` to confirm zero forbidden tags.
+5. **Step 5 — Verify `QG-5` Matrix & Hand Off:** Complete `ACCEPTANCE (QG-5)` (`[QG5-CRIT-1..9]`) with cited evidence and update `TRACKING.md`.
 
 ## OUTPUT
 In the target format and language directory (`[format]/[lang]/`):
-- `05_SCRIPT.md`: Audited 3-pass script with evidence tags and Pass Log.
-- `05b_VOICE_PRODUCTION.md`: Voice parameters, pause layout, and complete pronunciation glossary.
+- `05_SCRIPT.md`: Audited 3-pass script with locked `ACTIVE_SCRIPT_PROFILE`, Pass Log, `>= 2` opening variants, evidence-tagged beat blocks, and `QG-5` Evaluation Matrix.
+- `05b_VOICE_PRODUCTION.md`: Voice parameters, 100% pronunciation glossary, copy-ready TTS blocks, and separate `video-retime` silence notes.
 
-## ACCEPTANCE (QG-5 Evaluation Matrix)
-Every test ID must evaluate to PASS:
-- [ ] `[QG5-CRIT-1]` Pass Log records the passes actually run, with timestamps and word counts.
-- [ ] `[QG5-CRIT-2]` Estimated runtime (words ÷ pace) fits the target runtime within the niche's tolerance.
-- [ ] `[QG5-CRIT-3]` 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching the dossier.
-- [ ] `[QG5-CRIT-4]` Zero psychological fabrication `[RED-03]`: no invented inner thoughts or unrecorded dialogues.
-- [ ] `[QG5-CRIT-5]` `05b_VOICE_PRODUCTION.md` provides phonetic respelling for all proper names, places, and terms.
-- [ ] `[QG5-CRIT-6]` At least two genuinely different openings shown with the recommended one marked.
-- [ ] `[QG5-CRIT-7]` For AI-generated narration, verify RULE-05-AI-DELIVERY in both files.
+## ACCEPTANCE (QG-5 Evaluation Matrix — 1:1 Rule Binding)
+Every test ID must evaluate to PASS with cited evidence:
+- [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records all 3 passes (`Pass A: Structure & Loops`, `Pass B: Conversational Tension`, `Pass C: Compression & S/M/L Rhythm Contrast`) with dates, word counts, and concrete edit notes.
+- [ ] `[QG5-CRIT-2]` (`Format Runtime Fit`): Estimated runtime (`words ÷ measured/reference WPM + silence seconds`) fits the target runtime of `04_STORY_ARCHITECTURE.md` within the niche's tolerance, with post-climax exit tail inside budget (`<= 50 s` Long / `<= 14 s` Short).
+- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md`; `[I-n]` uses concise `<= 5-word` Spoken Attribution Aliases or beat-level attribution (zero repetitive Wikipedia clauses).
+- [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Zero psychological fabrication `[RED-03]`; every emotional state or quote traces to `SF-n` / `F-n` / `I-n` in `02_SOURCE_DOSSIER.md`.
+- [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): `05b_VOICE_PRODUCTION.md` provides phonetic respelling (`/IPA/` or phonetic guide) for 100% of proper names, places, codes, and ambiguous Sino-Vietnamese terms.
+- [ ] `[QG5-CRIT-6]` (`[RULE-05-ALTERNATIVES]`): At least 2 genuinely different opening variants shown for `B01` with retention trade-offs and the recommended one marked (zero Hook Overclaim).
+- [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Both `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` use valid model delivery cues (`strip_voice_tags.py` clean), strip `[F-n]` tags from `05b` TTS copy, and isolate exact-second silences as `video-retime` notes obeying the Format Silence Cap.
+- [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
+- [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): `check_narration.py` screening passed and `Sentence lengths:` vector verified: (a) opening obeys Format Profile (`0–3 s` interrupt + zero admin clutter in `0–15 s` for Short; `0:00–0:30` Click-Promise Validation for Long), (b) sentence lengths obey Format ceiling (`<= 15–18` words Short; `<= 25` words Long) with `S/M/L` rhythm contrast (`0` runs of `> 3` consecutive same-bucket `M`/`L` sentences), and (c) every Beat Sheet `[RE-HOOK]` / `[OPEN-Q#]` is verbalized cleanly.
 
 ## DEFAULTS (craft guidance; never an acceptance test)
-- Three passes A, B and C.
-- Sentences up to about 25 words.
-- Reference pace Vietnamese 140 to 155 WPM, English 130 to 145 WPM: a fit check against the target runtime, not an aesthetic rule.
+- Three passes A (`Structure, Open Loops & Evidence`), B (`Conversational Tension & Spoken Aliases`), and C (`Compression, S/M/L Rhythm Contrast & Spoken Ear`).
+- Sentence length buckets: `S <= 7` words (punch), `M = 8–15` words (core telling), `L = 16–25` words (Long-form wave context; forbidden on Shorts above `18` words).
+- Reference WPM (fit check against target runtime; prefer measured WPM of the niche's configured voice):
+  - **9:16 Short:** Vietnamese `150–170` WPM, English `160–180` WPM.
+  - **16:9 Long:** Vietnamese `120–145` WPM (or niche baseline `140–150` WPM), English `130–155` WPM.
 
-- [ ] `[QG5-CRIT-8]` Where required by the niche, the script marks its key source labels and the Selected Sources card, and the draft Research Notes map the major claims to source passages.
-
-## SELF-CHECK
-1. Did you read the text out loud to ensure it flows naturally without breath exhaustion?
-2. Is any hypothesis (`H-n`) or legend (`U-n`) accidentally framed as an established historical fact?
-3. Did you verify that no historical character's emotional state was invented without source citation?
-4. Are dramatic pauses explicitly positioned to coincide with the silence map?
+## SELF-CHECK (answer yes or no; fix every "no")
+1. Did you lock `Profile A (Short 9:16)` or `Profile B (Long 16:9)` and run `check_narration.py` to verify the `Sentence lengths:` vector has zero runs of `> 3` consecutive same-bucket `M`/`L` sentences?
+2. For a Short, are the first `0–15 s` (`~40–45` words) 100% free of spelled-out dates, full museum names, and catalog IDs, and is every sentence `<= 15–18` words?
+3. For a Long video, does `SEQ-01` (`0:00–0:40`) validate Layer 1's Title/Thumbnail promise, does every sequence boundary open a new `[RE-HOOK]` question before closing the old one, and does `SEQ-05` exit in `<= 50 s`?
+4. Did you use `02_SOURCE_DOSSIER.md`'s `<= 5-word` Spoken Attribution Aliases for `[I-n]` instead of repeating clunky academic clauses inside every sentence?
+5. Are all exact-second pauses (`>= 0.8 s`) isolated as `video-retime` notes outside the TTS copy and compliant with the Format Silence Cap?
 
 ## HANDOFF & BACKTRACK
-- **Forward:** at `QG-5` hand the script package to the visual director for Layer 6 (`WORKFLOW_06_VISUAL_AND_SOUND.md`).
-- **If** the script reveals a gap in factual background → backtrack to Layer 2 (`QG-2`) to research and verify before writing.
-- **If** narrative pacing reveals structural imbalances → backtrack to Layer 4 (`QG-4`) to rebalance sequence durations.
+- **Forward:** at `QG-5` hand `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` to the Visual Director for Layer 6 (`WORKFLOW_06_VISUAL_AND_SOUND.md`).
+- **If** the script reveals a gap in factual background or `Storytelling Fuel` → backtrack to Layer 2 (`QG-2`) to research and verify before writing.
+- **If** spoken pacing or post-climax tail reveals structural imbalances → backtrack to Layer 4 (`QG-4`) to rebalance beat windows.
