@@ -1,6 +1,6 @@
 # Số đo Hiệu quả Video (Video Performance Results)
 
-- **Video:** Dao gam chien binh Tlingit (Tlingit Warrior Dagger Gwalaa) (`tlingit-warrior-dagger-2026`)
+- **Video:** Dao găm Tlingit (Gwálaa): Hơn cả một lưỡi dao (`tlingit-warrior-dagger-2026`)
 - **Ngách:** AMN-8_Museum-Object-Stories
 - **Ngày phát hành đầu tiên:** [YYYY-MM-DD]
 - **Tập hợp bản dựng:** `long/en`, `long/vi`, `short/en`, `short/vi`
