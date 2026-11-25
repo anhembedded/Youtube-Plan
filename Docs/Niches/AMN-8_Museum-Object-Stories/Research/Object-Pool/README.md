@@ -10,7 +10,7 @@
 ## Mục lục kho (`Object-Pool/`)
 | File | Phạm vi | Số lượng chính |
 | :--- | :--- | :--- |
-| [Vietnam.md](Vietnam.md) | Mọi hiện vật & tư liệu **Việt Nam** đã kiểm (bảo tàng mở, Đông Sơn, thời Pháp/Mỹ, bảo tàng trong nước có ảnh CC0) | `3` đã dựng + `2` đang làm + `8` ứng viên khả thi |
+| [Vietnam.md](Vietnam.md) | Mọi hiện vật & tư liệu **Việt Nam** đã kiểm (bảo tàng mở, Đông Sơn, thời Pháp/Mỹ, bảo tàng trong nước có ảnh CC0) | `3` đã dựng + `3` đang làm + `13` ứng viên khả thi |
 | [Asia-Region.md](Asia-Region.md) | Hiện vật **Nhật Bản, Hàn Quốc, Campuchia, Trung Quốc** từ danh sách [S-1](../S1_object-shortlist.md) | `2` đã dựng + `16` ứng viên sẵn sàng |
 | [Rejected-Log.md](Rejected-Log.md) | Các món **đã quét nhưng loại / vướng nguồn gốc / thiếu ảnh mở** | Tránh lặp công sức quét lại |
 

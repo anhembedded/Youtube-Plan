@@ -6,33 +6,30 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-25 <!-- FORMAT: YYYY-MM-DD -->
 - **Quy chuẩn áp dụng:** [Luật ngách (Tầng 0)](../../rules/00_PROJECT_CONSTITUTION.md) · [Quy chuẩn biên tập](../../rules/01_EDITORIAL_RULES.md) · [Quy chuẩn bằng chứng](../../rules/02_EVIDENCE_RULES.md) · [Diện mạo nghe nhìn](../../rules/03_STYLE_GUIDE.md)
-- **Đối tượng khán giả mục tiêu (từ Layer 0):** `International-EN` (kênh chính tiếng Anh quốc tế/Mỹ; giải mã cầu nối văn hóa/địa danh theo `[ED-PRIN-06]`, [00_PROJECT_CONSTITUTION.md](../../rules/00_PROJECT_CONSTITUTION.md))
-- **Phân loại Series:** Series Tập 3 trong bộ ba [The Strategic Hamlet Program](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#0-định-hướng-series--the-strategic-hamlet-program) (`N = 3`)
-- **Thời lượng mục tiêu:** 8–10 phút (`Profile B: Long 16:9`)
+- **Track & Khán giả Mục tiêu (`[TARGET_AUDIENCE]`):** `Track EN (Channel/)` · `International-EN` (bản gốc tiếng Anh cho khán giả quốc tế/Mỹ; giải mã tối đa `3` vùng địa lý & 5 cầu nối văn hóa theo `[ED-PRIN-06]`; nhánh `Track VI (Channel-vi/)` `Domestic-VN` rẽ ở Tầng 5–8 theo [D-153](../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md))
+- **Giọng điệu & Nhân cách Kể (`[VOICE_PERSONA]`):** `Restrained, Grounded & Dignified` (sắc gọn, điềm tĩnh, tôn trọng sự thật; căng thẳng đến từ hồ sơ, không bi lụy hóa hay lên gân tuyên truyền)
+- **Phân loại Series:** Series Tập 3 (`N = 3`) trong bộ ba [The Strategic Hamlet Program](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#0-định-hướng-series--the-strategic-hamlet-program)
+- **Định dạng khóa:** `LONG-FIT` · Bản dài `16:9` (`8–10 phút`, `Profile B: Long 16:9`)
 - **Cổng chất lượng:** `QG-1`
-- **Trạng thái:** 🟡 Draft (Đã nâng khung hồ sơ lên V3 — chờ nghiên cứu và điền nội dung Tầng 1) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-1)" -->
-
-**Câu hỏi đề xuất từ định hướng series:** Chương trình đã giúp chính quyền kiểm soát làng và vùng nông thôn đến mức nào, và khả năng kiểm soát ấy duy trì được bao lâu?
-
-Kết quả chiến lược qua an ninh, kiểm soát địa bàn, ảnh hưởng chính trị và sự ủng hộ của cư dân. Khi lập định hướng, xác định địa bàn, khoảng thời gian và nguồn dùng để đối chiếu từng kết quả.
+- **Trạng thái:** 🟡 Draft (Khung V3 sạch — chờ nghiên cứu và điền nội dung Tầng 1) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-1)" -->
 
 ---
 
 ## 1. Bảy Câu hỏi Sàng lọc Chủ đề (Screening Questions)
 
 <!-- REQUIRED: SEVEN_SCREENING_QUESTIONS -->
-1. **Điểm neo cụ thể (Concrete Anchor):** [Chờ điền khi lập Tầng 1 — chọn thực địa, mốc thời gian và hồ sơ cụ thể tại vùng chuyển tiếp / đồng bằng cuối 1963–1964]
+1. **Điểm neo cụ thể (Concrete Anchor):** [Chờ điền khi lập Tầng 1 — chọn thực địa, mốc thời gian và hồ sơ kiểm chứng cụ thể giai đoạn 1962–1964]
 2. **Nghịch lý trung tâm 3 vế (Central Paradox — `RULE-01-PARADOX`):**
-   - *Niềm tin mặc định của khán giả (Default Viewer Belief):* [Khán giả phổ thông thường nghĩ gì khi nhìn vào con số hàng nghìn ấp đã báo cáo "hoàn thành"?]
-   - *Sự thật phá vỡ (Verified Disruption):* [Dữ kiện có nguồn `SRC-n` / `F-n` nào cho thấy khoảng cách giữa mức tuân thủ hành chính ban ngày và quyền kiểm soát thực chất ban đêm?]
-   - *Khoảng trống căng thẳng (Tension Gap):* [Câu hỏi duy nhất buộc người xem ở lại tìm lời giải về việc ai thực sự kiểm soát ngôi làng?]
-3. **Câu hỏi cốt lõi (Central Question):** Chương trình đã giúp chính quyền kiểm soát làng và vùng nông thôn đến mức nào, và khả năng kiểm soát ấy duy trì được bao lâu?
-4. **Khả thi về chứng cứ & Bản quyền (Evidence Feasibility):** [Kiểm tra nguồn lưu trữ đa phương Việt–Mỹ–học thuật và tài sản `T1`–`T6` theo `02_EVIDENCE_RULES.md`]
-5. **Sức hút Click & Giữ chân (Audience Click + Retention Stakes):** [Long 16:9: điều gì khiến người xem bấm vào giữa 10 thumbnail khác và theo hết mạch đối chiếu kết quả?]
-6. **Thông điệp đọng lại (Takeaway Insight):** [Xác định điều người xem có thể rút ra khi lập định hướng đầy đủ (`AC5`)]
+   - *Niềm tin mặc định của khán giả (Default Viewer Belief):* [Khán giả phổ thông thường nghĩ gì khi thấy các báo cáo chính thức ghi nhận hàng nghìn ấp đã "hoàn thành"?]
+   - *Sự thật phá vỡ (Verified Disruption):* [Chứng cứ `SRC-n` / `F-n` nào bẻ gãy niềm tin đó khi đối chiếu giữa chỉ số hành chính ban ngày và quyền kiểm soát thực chất ban đêm?]
+   - *Khoảng trống căng thẳng (Tension Gap):* [Câu hỏi duy nhất buộc người xem ở lại đến `85–92%` để hiểu ai thực sự kiểm soát ngôi làng?]
+3. **Câu hỏi cốt lõi (Central Question):** Chương trình Ấp Chiến lược đã giúp chính quyền kiểm soát làng và vùng nông thôn đến mức nào, và khả năng kiểm soát ấy duy trì được bao lâu?
+4. **Khả thi về chứng cứ & Bản quyền (Evidence Feasibility):** [Kiểm tra 3 chân kiềng nguồn đa phương Việt–Mỹ–học thuật và tài sản `T1`–`T6` theo `02_EVIDENCE_RULES.md`]
+5. **Sức hút Click & Giữ chân (Audience Click + Retention Stakes):** [Long 16:9: điều gì khiến khán giả bấm vào giữa 10 thumbnail khác và theo hết mạch đối chiếu kết quả chiến lược?]
+6. **Thông điệp đọng lại (Takeaway Insight):** [Xác định nhận thức mới đọng lại cho khán giả sau khi khép lại bộ ba (`AC5`)]
 7. **Kết luận Định dạng & Biên giới Phạm vi (Format Fit Verdict & Layer 0 Scope):**
-   - *Format Fit:* `LONG-FIT` (tập kết bộ ba, ≥ 3 tầng nhân quả: triển khai hành chính ↔ phản ứng quân sự/chính trị ↔ đổ vỡ kiểm soát 1963–1964).
-   - *Scope Layer 0:* `[SCOPE-MAIN]` (1955–1975, trọng tâm 1962–1964 trong phạm vi chứng cứ).
+   - *Format Fit:* `LONG-FIT` (tập kết bộ ba, ≥ 3 tầng nhân quả: chỉ số triển khai hành chính ↔ phản ứng quân sự/chính trị ↔ đổ vỡ kiểm soát 1963–1964).
+   - *Scope Layer 0:* `[SCOPE-MAIN]` (`1955–1975`, trọng tâm `1962–1964`); `[SCOPE-PRE]` (`1945–1954` chỉ nếu cần tiền đề trực tiếp); `[SCOPE-POST]` (sau `1975` chỉ dùng cho chiều `Direct Voice & Memory`, hồ sơ giải mật hoặc cảnh thực địa `T6-CONTEMPORARY`).
 
 ---
 
@@ -58,41 +55,60 @@ Kết quả chiến lược qua an ninh, kiểm soát địa bàn, ảnh hưởn
 
 | Phương án tiếp cận | Lăng kính khai thác chính | Ưu điểm (Pros) | Nhược điểm & Rủi ro (Cons / Risks) | Quyết định & Lý do lựa chọn |
 | :--- | :--- | :--- | :--- | :--- |
-| **Phương án A** | [Chờ điền] | — | — | — |
-| **Phương án B** | [Chờ điền] | — | — | — |
+| **Phương án A** | [Mô tả lăng kính A] | [Ưu điểm] | [Nhược điểm / rủi ro chứng cứ] | [Chờ chọn] |
+| **Phương án B** | [Mô tả lăng kính B khác biệt thực sự] | [Ưu điểm] | [Nhược điểm / rủi ro chứng cứ] | [Chờ chọn] |
 
 ---
 
 ## 4. Khán giả Mục tiêu & Giải mã Điểm mù (Audience Calibration — `RULE-01-AUDIENCE-CALIBRATION`)
 
 <!-- REQUIRED: TARGET_AUDIENCE -->
-- **Khán giả mục tiêu (khớp Layer 0):** `International-EN` (khán giả quốc tế/Mỹ quan tâm Chiến tranh Việt Nam, bao gồm người xem mới chưa xem Tập 1 và Tập 2).
+- **Track & Khán giả mục tiêu (khớp Layer 0):** `Track EN (Channel/)` · `International-EN` (khán giả quốc tế/Mỹ quan tâm Chiến tranh Việt Nam, bao gồm người xem mới chưa xem Tập 1 và Tập 2). *(Khi chuyển thể sang `Track VI` của `Channel-vi/`, Tầng 5 chuyển sang chuẩn `Domestic-VN`, bỏ giải thích thừa kiến thức phổ thông trong nước).*
 - **Lý do quan tâm hôm nay (Stakes):** [Chờ điền]
 
 ### 4.1. Bảng Điểm mù Kiến thức / Văn hóa theo Tệp Khán giả `International-EN` (3–5 mục)
 
 | Điểm mù của tệp khán giả mục tiêu | Cách khán giả dễ hiểu nhầm hoặc bỏ qua | Chiến lược giải mã ở mức ý tưởng (không viết lời thoại) |
 | :--- | :--- | :--- |
-| [Điểm mù 1 — ví dụ: khái niệm phá lỏng/phá banh/ấp chiến đấu] | [Hiểu nhầm / quá tải thuật ngữ] | [Gọi chức năng trước tên riêng theo `[ED-PRIN-06]`] |
-| [Điểm mù 2 — bối cảnh Tập 1 & Tập 2] | [Thiếu bối cảnh mở nếu bấm thẳng vào Tập 3] | [Cầu nối bối cảnh ngắn gọn cho tập độc lập] |
-| [Điểm mù 3 — địa danh / vùng kiểm soát] | [Nhầm số liệu hoàn thành hành chính với kiểm soát thực tế] | [Tách bạch chỉ số trên bản đồ `≤ 3` vùng] |
+| [Điểm mù 1 — thuật ngữ *phá lỏng / phá banh / ấp chiến đấu*] | [Quá tải từ vựng bản địa] | [Gọi chức năng trước tên riêng theo `[ED-PRIN-06]`] |
+| [Điểm mù 2 — bối cảnh Tập 1 & Tập 2] | [Thiếu bối cảnh nếu xem độc lập từ Tập 3] | [Cầu nối `1–2` câu trong `45 s` đầu] |
+| [Điểm mù 3 — chỉ số hoàn thành vs kiểm soát thực địa] | [Đọc nhầm số ấp "hoàn thành" là đã kiểm soát an ninh] | [Tách bạch hai lớp chỉ số trên bản đồ `≤ 3` vùng] |
 
 ---
 
-## 5. Biên giới Nội dung & Chống trùng lặp Series (Scope Boundaries & Series Anti-Overlap)
+## 5. Biên giới Nội dung, Chống trùng lặp Series & Hướng kết (Scope Boundaries & Anti-Overlap)
 
 <!-- REQUIRED: SCOPE_BOUNDARIES -->
-<!-- RULE: Chỉ áp dụng các mã [SCOPE-*] khai báo trong 00_PROJECT_CONSTITUTION.md của ngách. Không viết lời dẫn, shot list hay bố cục end-screen chi tiết ở Tầng 1. -->
+<!-- RULE: Chỉ áp dụng [SCOPE-MAIN], [SCOPE-PRE], [SCOPE-POST], [SCOPE-OUT] từ 00_PROJECT_CONSTITUTION.md. Không viết lời dẫn, shot list hay bố cục end-screen chi tiết ở Tầng 1. -->
 - **Tập trung vào (In-Scope — 3 đến 5 trụ cột):**
-  1. [Trụ cột 1: Khả năng kiểm soát an ninh & ban đêm so với chỉ số hành chính]
-  2. [Trụ cột 2: Các hình thái phá ấp và biến động sau tháng 11/1963]
-  3. [Trụ cột 3: Hậu quả chiến lược và giới hạn chứng cứ]
-- **Loại trừ (Out-of-Scope — Lưỡi dao Biên tập):** Không lặp lại bài toán học thuyết/khởi lập của Tập 1 hay chi tiết sinh hoạt đời thường đã khai thác ở Tập 2; cắt mọi diễn biến ngoài `[SCOPE-MAIN]`.
-- **Ma trận Chống trùng lặp Series (`[RULE-01-SERIES-BOUNDARY]`):** Đọc Tập 1 ([`strategic-hamlet-program-1962-1963`](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md)) và Tập 2 ([`the-fence-around-the-village`](../the-fence-around-the-village/01_EDITORIAL_DIRECTION.md)) trước khi khóa Tầng 1; kế thừa ma trận phân định Tập 1 – Tập 2 – Tập 3 và danh mục tư liệu chưa khai thác (như diễn biến quân sự 92 ngày đêm năm 1964 tại Bến Tượng từ `SRC-465`).
+  1. [Trụ cột 1: Khoảng cách giữa chỉ số kiểm soát hành chính ban ngày và thực quyền kiểm soát ban đêm]
+  2. [Trụ cột 2: Các hình thái phá ấp và bước ngoặt đổ vỡ kiểm soát 1963–1964]
+  3. [Trụ cột 3: Đánh giá kết quả chiến lược, tính chính danh và giới hạn của bằng chứng]
+- **Loại trừ (Out-of-Scope — Lưỡi dao Biên tập):** Không lặp lại bài toán học thuyết/khởi lập của Tập 1 hay chi tiết đời sống sinh kế thường nhật của Tập 2; mọi dữ kiện ngoài `1955–1975` không thuộc `[SCOPE-PRE]` / `[SCOPE-POST]` đều cắt bỏ (`[SCOPE-OUT]`).
+- **Cầu nối Series độc lập (`Ep = 3 >= 2`):** Tầng 3–5 bắt buộc dành `1–2` câu giải thích gọn chương trình Ấp Chiến lược ngay trong `45 s` đầu để người xem mới bấm thẳng vào Tập 3 vẫn hiểu trọn vẹn mà không cần xem Tập 1–2 trước.
+- **Hướng kết & Minh bạch chứng cứ cấp Series (`CH-9`):** Khép lại bộ ba ở mức bằng chứng cho phép, đặt `Selected Sources` trước End Screen, dẫn sang Playlist *The Strategic Hamlet Program* khi công khai ([§0.6](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp)) và lập `Episode-Research-Notes.md` ([§0.7](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#07-cách-khán-giả-kiểm-chứng-nguồn)).
 
-### 5.1. Hướng kết & Minh bạch chứng cứ cấp Series (tham chiếu kế thừa)
-- **Hướng kết dự kiến:** Khép lại câu hỏi về kết quả theo mức chứng cứ của tập; ở Tầng 3 chọn hình ảnh kết khép lại series, màn hình kết dẫn về playlist *The Strategic Hamlet Program* khi công khai theo [§0.6 của series](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp).
-- **Minh bạch chứng cứ (`CH-9`):** Ưu tiên thẻ nguồn ở số liệu và nhận định đối nghịch; đặt `Selected Sources` trước màn hình kết theo [§0.7 của series](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#07-cách-khán-giả-kiểm-chứng-nguồn) và lập `Episode-Research-Notes.md` khi có nguồn và mốc kịch bản.
+### 5.1. Ma trận Chống trùng lặp Series (`[RULE-01-SERIES-BOUNDARY]` — Tập 1 vs. Tập 2 vs. Tập 3)
+
+| Hạng mục nội dung | Tập 1 (*Understand the System*) | Tập 2 (*Understand the People*) | Tập 3 (*Evaluate the Outcome* — Tập này) |
+| :--- | :--- | :--- | :--- |
+| **Bối cảnh & Học thuyết** | Trọng tâm: bài toán nông thôn, Thompson, Hilsman, Sắc lệnh 11-TTP. | Nhắc ngắn `≤ 25 s`: mục tiêu gom và bảo vệ làng. | **Nhắc ngắn (`1–2` câu):** Kỳ vọng tách dân khỏi lực lượng nổi dậy để làm mốc đối chiếu kết quả. |
+| **Điểm neo thực địa & Bến Tượng** | Cơ chế Củ Chi 3/1962, 45–90 ngày đào đắp, bất đồng 10 đồng/ngày. | Đời sống 201 hộ Bến Tượng (3/1962) & hậu ký nhân sinh 5–9/1964 (`SRC-465`). | **Tư liệu chưa dùng từ `SRC-465`:** Diễn biến đánh phá quân sự `92` ngày đêm năm `1964` và khả năng giữ địa bàn. |
+| **Kiểm soát & Kết quả chiến lược** | Khung 3 lớp & phép đếm trong bản ghi nhớ. | Kiểm soát thường nhật (nhân khẩu, liên gia, giấy phép, giờ đóng cổng). | **Trọng tâm:** Phân biệt *compliance* hành chính với *legitimacy* & kiểm soát thực chất; 4 mức phá ấp và sụp đổ cuối 1963–1964. |
+
+---
+
+## 6. Rà soát Khớp nối Cổng QG-1 (Evaluation Matrix — 1:1 Rule Binding)
+
+<!-- REQUIRED: QG1_EVALUATION_CHECKLIST -->
+- [ ] `[QG1-CRIT-1]` (`[RULE-01-PARADOX]`, `[RULE-01-SCREENING]`): All 7 screening questions complete; Central Paradox uses the strict 3-part schema (`Default Viewer Belief` → `Verified Disruption` → `Tension Gap`) with a real cold-viewer belief (not academic-only).
+- [ ] `[QG1-CRIT-2]` (`[RULE-01-PACKAGING-STRESS-TEST]`): 2 packaging concepts pass (`Working Title <= 55 chars` + concrete Thumbnail), Format Fit Verdict declared (`LONG-FIT`), and zero `[RED-*]` clickbait/fabrication breach.
+- [ ] `[QG1-CRIT-3]` (`[RULE-01-TRADE-OFF]`): Trade-off table compares `>= 2` genuinely distinct angles with selection rationale.
+- [ ] `[QG1-CRIT-4]` (`[RULE-01-RAZOR]`, `[RULE-01-SEPARATION]`): `3–5` In-Scope pillars and explicit Out-of-Scope cuts separated cleanly; zero narration lines, shot lists, or end-screen layouts leaked into Layer 1.
+- [ ] `[QG1-CRIT-5]` (`[RULE-01-SCOPE-BINDING]`, `[RULE-01-AUDIENCE-CALIBRATION]`): Niche `rules/` linked, `VOICE_PERSONA` & `[SCOPE-*]` (`MAIN/PRE/POST/OUT`) bound, and `3–5` blind spots calibrated strictly to locked `Track EN` (`International-EN`).
+- [ ] `[QG1-CRIT-6]` (`[RULE-01-SERIES-BOUNDARY]`): Episodes 1 & 2 audited and Anti-Overlap Matrix separates Ep 1 / Ep 2 / Ep 3 cleanly alongside unexploited `SRC-465` material.
+
+---
 
 ## 7. Truy vết mục tiêu
 | Mã | Áp dụng |
@@ -108,15 +124,3 @@ Kết quả chiến lược qua an ninh, kiểm soát địa bàn, ảnh hưởn
 | AC4 | Ghi quyết định khi có đủ dữ liệu và phê duyệt. |
 | AC5 | Xác định điều người xem có thể rút ra khi lập định hướng đầy đủ. |
 | AC6 | Đọc số liệu sau khi phát hành loạt thử. |
-
----
-
-## 6. Rà soát Khớp nối Cổng QG-1 (Evaluation Matrix — 1:1 Rule Binding)
-
-<!-- REQUIRED: QG1_EVALUATION_CHECKLIST -->
-- [ ] `[QG1-CRIT-1]` (`[RULE-01-PARADOX]`, `[RULE-01-SCREENING]`): All 7 screening questions complete; Central Paradox uses the strict 3-part schema (`Default Viewer Belief` → `Verified Disruption` → `Tension Gap`) with a real cold-viewer belief (not academic-only).
-- [ ] `[QG1-CRIT-2]` (`[RULE-01-PACKAGING-STRESS-TEST]`): 2 packaging concepts pass (`Working Title <= 55 chars` + concrete Visual Hook / Thumbnail), Format Fit Verdict explicitly declared (`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`), and zero `[RED-*]` clickbait/fabrication breach.
-- [ ] `[QG1-CRIT-3]` (`[RULE-01-TRADE-OFF]`): Trade-off table compares `>= 2` genuinely distinct angles with selection rationale.
-- [ ] `[QG1-CRIT-4]` (`[RULE-01-RAZOR]`, `[RULE-01-SEPARATION]`): `3–5` In-Scope pillars and explicit Out-of-Scope cuts separated cleanly; zero narration lines, shot lists, or end-screen layouts leaked into Layer 1.
-- [ ] `[QG1-CRIT-5]` (`[RULE-01-SCOPE-BINDING]`, `[RULE-01-AUDIENCE-CALIBRATION]`): Niche `rules/` linked and niche deliverables/gates listed; full compliance with Layer 0 `[RED-*]`, `[ED-PRIN-*]`, and `[SCOPE-*]`; `3–5` blind spots calibrated strictly to the Layer 0 `[TARGET_AUDIENCE]`.
-- [ ] `[QG1-CRIT-6]` (`[RULE-01-SERIES-BOUNDARY]`): If Series Ep $N \ge 2$, Episode $N-1$ audited and Anti-Overlap Matrix separates Ep $N-1$ / $N$ / $N+1$ (else explicitly marked `N/A — Standalone`).

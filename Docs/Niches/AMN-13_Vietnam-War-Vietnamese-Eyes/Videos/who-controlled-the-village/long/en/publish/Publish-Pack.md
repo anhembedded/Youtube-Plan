@@ -1,80 +1,77 @@
-# Gói Xuất bản Video (Publishing Package)
+# Gói Xuất bản Video (`Publishing Package` · English — `Track EN`)
 
-- **Video:** Tập 3 · Who Controlled the Village? (`who-controlled-the-village`)
-- **Định dạng:** Bản dài tài liệu (16:9) (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
+- **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`)
+- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, `8–10 phút`)
+- **Track & Ngôn ngữ:** `Track EN (Channel/)` · Tiếng Anh (English)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-25
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---
 
-## 1. Tiêu đề Video (Title Candidates — Kế thừa & Tinh chỉnh từ `01_EDITORIAL_DIRECTION.md` §2 `RULE-08-PACKAGING-CONTINUITY`)
+## 1. Tiêu đề Video (`Title Candidates` — `< 60` ký tự, kế thừa `01_EDITORIAL_DIRECTION.md` §2)
 
-> Quy chuẩn bắt buộc: Kế thừa trực tiếp từ **2 Phương án Đóng gói đã duyệt ở Tầng 1 (`01_EDITORIAL_DIRECTION.md` §2)** để giữ liền mạch cầu nối `Packaging-to-Opening Bridge`. Shorts **`<= 55` ký tự** (tránh cắt chữ trên điện thoại sau 45–50 ký tự; bản dài **`< 60` ký tự**), **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
+> Quy chuẩn bắt buộc: Kế thừa trực tiếp **2 Phương án Đóng gói đã duyệt ở Tầng 1** để giữ liền mạch `Packaging-to-Opening Bridge`. Bản dài `< 60` ký tự, không dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hay hai chấm nặng nề), không phóng đại nhân quả ngoài hồ sơ nguồn.
 
-- **Lựa chọn 1 (Ưu tiên — Nghịch lý / Câu hỏi tự nhiên):** [Tiêu đề gọn `<= 55` ký tự, đánh đúng Hook của video]
-- **Lựa chọn 2 (Khí chất / Tương phản vật chất):** [Phương án ngắn gọn, giàu sức gợi, không sáo rỗng AI]
-- **Lựa chọn 3 (Khoảng trống lịch sử / Di sản):** [Phương án ngắn giàu cảm xúc dựa trên khoảng trống bằng chứng]
+- **Lựa chọn 1 (Slot A — Mặc định):** [Tiêu đề `< 60` ký tự — chờ điền từ `01_EDITORIAL_DIRECTION.md` §2]
+- **Lựa chọn 2 (Slot B):** [Tiêu đề `< 60` ký tự khác biệt thực sự]
+- **Lựa chọn 3 (Slot C):** [Tiêu đề `< 60` ký tự]
 
 ---
 
-## 2. Phần Mô tả Video (Video Description)
+## 2. Phần Mô tả Video (`Video Description` — sạch 100% mã nội bộ)
 
-> Kiểm tra chính tả/ngữ pháp tự nhiên (*a/an*, cấu trúc câu không chắp vá kiểu AI), và **xóa toàn bộ mã hệ thống nội bộ (`[SRC-nnn]`, `H-01`, `VD-nn`) khỏi các khối ```text``` dùng để copy-paste công khai** (giữ mã truy vết ở phần ghi chú nội bộ phía trên). Nếu quy chuẩn ngách có hồ sơ nguồn công khai, thêm mục **Sources & Research** với link đã kiểm URL sống.
+> Xóa toàn bộ mã hệ thống nội bộ (`[SRC-nnn]`, `[F-01]`, `VD-nn`) khỏi khối `text` copy-paste; giữ đầy đủ tên nguồn học thuật/lưu trữ, link [`Episode-Research-Notes.md`](Episode-Research-Notes.md), [`Editorial-Standards.md`](../../../../../Channel/Editorial-Standards.md) và [`Corrections-and-Updates.md`](../../../../../Channel/Corrections-and-Updates.md) (`CH-9`).
 
 ```text
-[Đoạn văn ngắn 2-3 câu khơi gợi nội dung và đặt câu hỏi mở cho người xem]
+[2–3 câu mở đầu khơi gợi đúng Hook 0:00–0:30 của Tập 3]
 
----
-📌 Nguồn tư liệu & Tham khảo:
-- [Tên tài liệu / Văn bản lưu trữ / Tác giả, năm]
-- [Cơ quan lưu trữ / Thư viện / Viện nghiên cứu]
+CHAPTERS
+0:00 - [Chapter 1]
+...
 
----
-⏳ Các mốc thời gian (Timestamps - dành cho bản dài 16:9):
-0:00 - Mở đầu: Nghịch lý câu chuyện
-1:30 - Hành trình lần theo dấu vết
-3:45 - Biến cố bị che giấu
-6:30 - Sự thật sáng tỏ
-8:00 - Lắng đọng & Dư ba
+SOURCES & RESEARCH
 
----
-#TênNgách #PhimTaiLieu #ChuDe #KhoaHocLichSu
+Episode Research Notes
+Full references, source limits, and timecode mapping for this episode:
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/episodes/ep03-who-controlled-the-village/Episode-Research-Notes.md
+
+Selected Primary & Secondary Sources
+• [Nguồn lưu trữ / học thuật sạch mã nội bộ]
+
+VISUAL & TRANSPARENCY DISCLOSURES
+Image: [Liệt kê nguồn ảnh/phim lưu trữ gốc & bản đồ biên tập].
+Narration: Recorded with an AI historical voice.
+
+EDITORIAL STANDARDS & CORRECTIONS
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Editorial-Standards.md
+https://github.com/anhembedded/Where-They-Stood-Vietnam-War/blob/main/Corrections-and-Updates.md
 ```
 
 ---
 
-## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment theo D-053)
+## 3. Bình luận Ghim Nguồn Tư liệu (`Pinned Comment` theo D-053 — sạch mã nội bộ)
 
 ```text
-📌 DANH MỤC NGUỒN TÀI LIỆU & KIỂM CHỨNG CỦA TẬP PHIM:
-1. [Tên tài liệu / Văn bản lưu trữ sơ cấp] - [Cơ quan / Lưu trữ quốc gia]
-2. [Công trình nghiên cứu thứ cấp] - [Tác giả, Năm xuất bản]
-3. [Ảnh tư liệu / Bản đồ / Đoạn phim] - Giấy phép: Public Domain / CC0 / Fair Use
+[Câu hỏi thảo luận mở neo vào hồ sơ/vật chứng cụ thể của Tập 3]
 
-👉 Bạn suy nghĩ gì về biến cố/nghịch lý này? Hãy để lại ý kiến dưới phần bình luận!
+Key records cited in this episode: [Tóm tắt nguồn lưu trữ chính sạch mã nội bộ]
+
+Full citations and scope limits are in the Episode Research Notes in the description. If you spot a factual error, please leave a timecode and source.
 ```
 
 ---
 
-## 4. Thẻ Từ khóa (Tags / Hashtags)
-`[Từ khóa 1]`, `[Từ khóa 2]`, `[Từ khóa 3]`, `[Từ khóa 4]`, `[Từ khóa 5]`
+## 4. Thẻ Từ khóa (`Tags`)
+`Vietnam War`, `Strategic Hamlets`, `Strategic Hamlet Program`, `Vietnamese history`, `Where They Stood`
 
 ---
 
-## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
+## 5. Bộ 3 Thumbnail A/B/C `16:9` (`1920×1080`)
+- `photo-set/thumbnail_1.jpg` (`thumbnail_16x9.jpg`): [Ý tưởng thị giác Slot A — chừa trống góc phải dưới cho tem thời lượng]
+- `photo-set/thumbnail_2.jpg`: [Ý tưởng thị giác Slot B]
+- `photo-set/thumbnail_3.jpg`: [Ý tưởng thị giác Slot C]
 
-- **Đối với bản dài (16:9):** `photo-set/thumbnail_16x9.jpg`
-  - Yếu tố thị giác chính: [Chân dung nhân vật hoặc chi tiết cốt lõi trong không gian tương phản cao]
-  - Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ): [CÂU CHỐT TÒ MÒ]
-- **Đối với bản ngắn (9:16 Shorts / Reels):** `photo-set/cover_9x16.jpg`
-  - Khung hình mở đầu bắt mắt, nằm trọn trong vùng an toàn (Vertical Safe Zone)
-
-## 6. CTA và màn hình kết
-
-- **Hành động / lý do:** [Theo blueprint và storyboard; hoặc ghi chủ ý không CTA].
-- **Thẻ nguồn chọn lọc (nếu áp dụng):** [Nguồn, mốc và dòng dẫn sang mô tả].
-- **Trong video:** [Chữ, lời đọc nếu có, vị trí sau câu kết, thời lượng thực và nhạc].
-- **Khi đăng:** [Nền tảng, phần tử tương tác, vị trí và thời gian; ghi không áp dụng nếu không dùng]. Chữ trong video không tự trở thành nút có thể nhấp.
-- **Kiểm tra:** [Không che lời kết, ghi công hay phụ đề; xem màn hình cuối trên thiết bị; sau đăng đọc chỉ số phù hợp nếu có].
+## 6. CTA & Màn hình kết (`Series §0.6`)
+- **Selected Sources Card (`~10 s` trước End Screen):** Tóm tắt `3–4` tài liệu trụ cột của Tập 3.
+- **YouTube End Screen (`~10 s` cuối):** Nút **Subscribe** + ô xem tiếp trỏ tới **Playlist *The Strategic Hamlet Program*** (khi đã công khai; nếu chưa có playlist công khai thì chỉ đặt nút Subscribe).

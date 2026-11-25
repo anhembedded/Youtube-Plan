@@ -1,80 +1,66 @@
-# Gói Xuất bản Video (Publishing Package)
+# Gói Xuất bản Video (`Publishing Package` · Tiếng Việt — `Track VI` `Channel-vi/`)
 
-- **Video:** Tập 3 · Who Controlled the Village? (`who-controlled-the-village`)
-- **Định dạng:** Bản dài tài liệu (16:9) (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** Tiếng Việt (Vietnamese) (Tiếng Anh / Tiếng Việt)
+- **Video:** Tập 3 · *Ai thực sự kiểm soát ngôi làng?* (`who-controlled-the-village`)
+- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, `8–10 phút`)
+- **Track & Ngôn ngữ:** `Track VI (Channel-vi/)` · Tiếng Việt (2D Comic AI Hybrid, [D-153](../../../../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md))
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-25
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---
 
-## 1. Tiêu đề Video (Title Candidates — Kế thừa & Tinh chỉnh từ `01_EDITORIAL_DIRECTION.md` §2 `RULE-08-PACKAGING-CONTINUITY`)
+## 1. Tiêu đề Video (`Title Candidates` — `< 60` ký tự, tự nhiên cho khán giả Việt)
 
-> Quy chuẩn bắt buộc: Kế thừa trực tiếp từ **2 Phương án Đóng gói đã duyệt ở Tầng 1 (`01_EDITORIAL_DIRECTION.md` §2)** để giữ liền mạch cầu nối `Packaging-to-Opening Bridge`. Shorts **`<= 55` ký tự** (tránh cắt chữ trên điện thoại sau 45–50 ký tự; bản dài **`< 60` ký tự**), **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
+> Quy chuẩn bắt buộc: Bản dài `< 60` ký tự, tiếng Việt tự nhiên, không khuôn sáo AI hay giật tít vượt bằng chứng hồ sơ; nối thẳng vào `0:00–0:30` của phim.
 
-- **Lựa chọn 1 (Ưu tiên — Nghịch lý / Câu hỏi tự nhiên):** [Tiêu đề gọn `<= 55` ký tự, đánh đúng Hook của video]
-- **Lựa chọn 2 (Khí chất / Tương phản vật chất):** [Phương án ngắn gọn, giàu sức gợi, không sáo rỗng AI]
-- **Lựa chọn 3 (Khoảng trống lịch sử / Di sản):** [Phương án ngắn giàu cảm xúc dựa trên khoảng trống bằng chứng]
+- **Lựa chọn 1 (Slot A — Mặc định):** [Tiêu đề tiếng Việt `< 60` ký tự]
+- **Lựa chọn 2 (Slot B):** [Tiêu đề tiếng Việt `< 60` ký tự]
+- **Lựa chọn 3 (Slot C):** [Tiêu đề tiếng Việt `< 60` ký tự]
 
 ---
 
-## 2. Phần Mô tả Video (Video Description)
+## 2. Phần Mô tả Video (`Video Description` — sạch 100% mã nội bộ)
 
-> Kiểm tra chính tả/ngữ pháp tự nhiên (*a/an*, cấu trúc câu không chắp vá kiểu AI), và **xóa toàn bộ mã hệ thống nội bộ (`[SRC-nnn]`, `H-01`, `VD-nn`) khỏi các khối ```text``` dùng để copy-paste công khai** (giữ mã truy vết ở phần ghi chú nội bộ phía trên). Nếu quy chuẩn ngách có hồ sơ nguồn công khai, thêm mục **Sources & Research** với link đã kiểm URL sống.
+> Khớp mặc định tải lên tại [`Channel-vi/Platform-Settings.md`](../../../../../Channel-vi/Platform-Settings.md) và xóa `100%` mã nội bộ (`[SRC-nnn]`, `[F-01]`, `VD-nn`).
 
 ```text
-[Đoạn văn ngắn 2-3 câu khơi gợi nội dung và đặt câu hỏi mở cho người xem]
+[2–3 câu mở đầu khơi gợi đúng câu hỏi của Tập 3 bằng tiếng Việt tự nhiên]
 
----
-📌 Nguồn tư liệu & Tham khảo:
-- [Tên tài liệu / Văn bản lưu trữ / Tác giả, năm]
-- [Cơ quan lưu trữ / Thư viện / Viện nghiên cứu]
+MỐC THỜI GIAN
+0:00 - [Mục 1]
+...
 
----
-⏳ Các mốc thời gian (Timestamps - dành cho bản dài 16:9):
-0:00 - Mở đầu: Nghịch lý câu chuyện
-1:30 - Hành trình lần theo dấu vết
-3:45 - Biến cố bị che giấu
-6:30 - Sự thật sáng tỏ
-8:00 - Lắng đọng & Dư ba
+NGUỒN TƯ LIỆU & PHƯƠNG PHÁP
+• [Nguồn lưu trữ / sử liệu sạch mã nội bộ]
 
----
-#TênNgách #PhimTaiLieu #ChuDe #KhoaHocLichSu
+MINH BẠCH HÌNH ẢNH & GIỌNG ĐỌC
+Hình ảnh: Tranh minh họa 2D do kênh biên tập dựa trên ảnh tư liệu thật từ lưu trữ công cộng kết hợp ảnh chụp hồ sơ gốc.
+Giọng đọc: Giọng thuyết minh tiếng Việt.
+
+Theo dõi Hồ Sơ Bằng Tranh: https://www.youtube.com/@HoSoBangTranh
 ```
 
 ---
 
-## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment theo D-053)
+## 3. Bình luận Ghim Nguồn Tư liệu (`Pinned Comment` theo D-053 — sạch mã nội bộ)
 
 ```text
-📌 DANH MỤC NGUỒN TÀI LIỆU & KIỂM CHỨNG CỦA TẬP PHIM:
-1. [Tên tài liệu / Văn bản lưu trữ sơ cấp] - [Cơ quan / Lưu trữ quốc gia]
-2. [Công trình nghiên cứu thứ cấp] - [Tác giả, Năm xuất bản]
-3. [Ảnh tư liệu / Bản đồ / Đoạn phim] - Giấy phép: Public Domain / CC0 / Fair Use
+[Câu hỏi mở neo vào chi tiết hồ sơ cụ thể của tập phim]
 
-👉 Bạn suy nghĩ gì về biến cố/nghịch lý này? Hãy để lại ý kiến dưới phần bình luận!
+Tư liệu chính đối chiếu trong tập: [Tóm tắt nguồn lưu trữ chính sạch mã nội bộ]. Nếu phát hiện chi tiết cần hiệu đính, vui lòng để lại mốc thời gian và nguồn đối chứng.
 ```
 
 ---
 
-## 4. Thẻ Từ khóa (Tags / Hashtags)
-`[Từ khóa 1]`, `[Từ khóa 2]`, `[Từ khóa 3]`, `[Từ khóa 4]`, `[Từ khóa 5]`
+## 4. Thẻ Từ khóa (`Tags`)
+`Hồ Sơ Bằng Tranh`, `Chiến tranh Việt Nam`, `Ấp chiến lược`, `lịch sử quân sự`, `hồ sơ giải mật`
 
 ---
 
-## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
+## 5. Bộ 3 Thumbnail A/B/C `16:9` (`1920×1080` · 2D *Ligne-Claire* Comic)
+- `photo-set/thumbnail_1.jpg`: [Ý tưởng hình 2D Comic + thẻ chứng cứ Polaroid, chừa góc phải dưới]
+- `photo-set/thumbnail_2.jpg`: [Ý tưởng hình khác biệt]
+- `photo-set/thumbnail_3.jpg`: [Ý tưởng hình khác biệt]
 
-- **Đối với bản dài (16:9):** `photo-set/thumbnail_16x9.jpg`
-  - Yếu tố thị giác chính: [Chân dung nhân vật hoặc chi tiết cốt lõi trong không gian tương phản cao]
-  - Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ): [CÂU CHỐT TÒ MÒ]
-- **Đối với bản ngắn (9:16 Shorts / Reels):** `photo-set/cover_9x16.jpg`
-  - Khung hình mở đầu bắt mắt, nằm trọn trong vùng an toàn (Vertical Safe Zone)
-
-## 6. CTA và màn hình kết
-
-- **Hành động / lý do:** [Theo blueprint và storyboard; hoặc ghi chủ ý không CTA].
-- **Thẻ nguồn chọn lọc (nếu áp dụng):** [Nguồn, mốc và dòng dẫn sang mô tả].
-- **Trong video:** [Chữ, lời đọc nếu có, vị trí sau câu kết, thời lượng thực và nhạc].
-- **Khi đăng:** [Nền tảng, phần tử tương tác, vị trí và thời gian; ghi không áp dụng nếu không dùng]. Chữ trong video không tự trở thành nút có thể nhấp.
-- **Kiểm tra:** [Không che lời kết, ghi công hay phụ đề; xem màn hình cuối trên thiết bị; sau đăng đọc chỉ số phù hợp nếu có].
+## 6. CTA & Màn hình kết (`Channel-vi/`)
+- **Selected Sources & End Screen:** Nút **Subscribe** kênh *Hồ Sơ Bằng Tranh* + ô xem tiếp Tập 1 / Tập 2 / Playlist khi đã công khai.

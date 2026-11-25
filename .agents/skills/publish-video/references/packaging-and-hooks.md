@@ -19,8 +19,22 @@ Reference guide for `.agents/skills/publish-video/SKILL.md` on crafting high-con
 Every title and description draft MUST pass these checks before owner hand-off:
 1. **No AI-Formula Titles:** Strictly ban synthetic essay/ChatGPT templates such as `"A, B, and C: Inside a..."`, `"What [X] Reveals Beyond [Y]"`, colon-heavy museum labels, and clickbait em-dash (`—`) splits on Shorts titles. Write crisp human curiosity questions or vivid contrasts instead.
 2. **Audience-Natural Phrasing:** Do not put obscure untranslated loanwords (e.g. `Gwálaa`) or unfamiliar metric units alone in US/global English Shorts titles when plain natural English converts better.
-3. **Causal & Evidence Logic Check:** Never combine events with broken causality (e.g. carving an object *"when the owner's name was lost"* — the name was lost decades later) and never upgrade nouns past verified source records (e.g. writing *"Grizzly"* when the museum record says *"bear"*).
+3. **Causal, Spatial & Evidence Logic Check:** Never combine events with broken causality (e.g. carving an object *"when the owner's name was lost"* — the name was lost decades later), never upgrade nouns past verified source records (e.g. writing *"Grizzly"* when the museum record says *"bear"*), and **never fuse separate components into a false physical relationship** (e.g., do NOT write *"Khảm vỏ trai trên lưỡi thép"* when shell is inlaid on the ivory hilt, not the steel blade).
 4. **Clean Public Copy (Grammar + Zero Internal Codes):** Proofread English/Vietnamese grammar (`a` vs `an`, clause consistency) and **strip all internal system IDs (`[SRC-nnn]`, `F-nn`, `H-nn`, `VD-nn`)** out of copy-paste Description, Caption, and Pinned Comment blocks (keep traceability only in internal markdown metadata above code fences).
+
+### Vietnamese Surface Register & Anti-AI Copy Rules (Cover, Title, Caption, Pinned Comment)
+1. **Strict Separation from TTS Spoken Rules (No Number-Spelling Leakage):**
+   - NEVER carry Layer 5's TTS number-spelling rules (`mười chín xăng-ti-mét`, `năm một nghìn chín trăm mười sáu`) into visual/written metadata. In Titles, Covers, Captions, and Pinned Comments, write natural digits and units (`19 cm`, `19,1 cm`, `1916`).
+2. **Cover / Thumbnail Copy (`<= 6` words total, 2 short lines):**
+   - **Prefer Clipped Noun Phrases or 2-Beat Period Splits** over complete questions (e.g., `TÊN ĐÃ MẤT. / NÉT CHẠM CÒN.` or `CHUÔI KHẢM TRAI. / LƯỠI THÉP 19 CM.`).
+   - **Banned AI Calques:** Strictly forbid `"KHÔNG CHỈ LÀ..."`, `"KHÔNG CHỈ ĐỂ..."` (literal calque of *"More than just..."*), and `"BÍ ẨN..."`.
+   - **Spatial/Component Integrity:** Every physical relationship on the Cover MUST match the object's anatomy in `02_SOURCE_DOSSIER.md` (do not imply hilt inlay sits on the blade).
+3. **Pinned Comment (Human Keyboard Voice — Rewatch or Hypothesis Trigger):**
+   - Write like a real creator typing on a phone after finishing the edit — slightly conversational, concrete, and unpolished rather than symmetrical.
+   - **Banned Formula:** Strictly forbid symmetrical 2-choice survey prompts (`"Trên X này, chi tiết nào [động từ] bạn lâu hơn: A, hay B?"`) and English calques (`"giữ mắt bạn lại lâu hơn"`).
+   - **Approved Patterns (Pick 1):**
+     - *Rewatch Detail Pointer:* Point out a specific visual detail on screen and ask when/how viewers noticed it (e.g., *"Cái hay của con dao này là phần tinh xảo nhất lại nằm lộ thiên ngay trên tay cầm. Bạn soi ra khuôn mặt người nằm ngửa dưới đầu gấu ở giây thứ mấy?"*).
+     - *Concrete Hypothesis Prompt:* Tie the archival gap (`U-01`) directly to what remains visible on the object without survey framing.
 
 ---
 

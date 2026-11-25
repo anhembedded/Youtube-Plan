@@ -1,0 +1,40 @@
+SRC-476: Hồ sơ 6 ứng viên cổ vật cận đại Việt Nam (`CC0 1.0`) tại Bảo tàng Lịch sử Quốc gia (Hà Nội), truy vấn qua Wikimedia Commons MediaWiki API ngày 2026-11-25:
+
+1. Khay Pháp lam Huế (`VN-14`):
+   - File: `File:Offering tray for royal domestic use in Hue, Nguyen dynasty, 19th to early 20th century, enamel on bronze - National Museum of Vietnamese History - Hanoi, Vietnam - DSC05632.JPG`
+   - URL: https://commons.wikimedia.org/wiki/File:Offering_tray_for_royal_domestic_use_in_Hue,_Nguyen_dynasty,_19th_to_early_20th_century,_enamel_on_bronze_-_National_Museum_of_Vietnamese_History_-_Hanoi,_Vietnam_-_DSC05632.JPG
+   - Dimensions: 4679 × 2304 px · License: CC0 1.0 (Daderot)
+   - Cùng bộ ảnh bổ trợ `CC0` của Daderot: `DSC05629.JPG`, `DSC05630.JPG`, `DSC05633.JPG`, `DSC05634.JPG`.
+
+2. Trang trí đầu võng sơn son thếp vàng (`VN-15`):
+   - File: `File:Decoration for hammock holder, Nguyen dynasty, 19th to early 20th century, crimson and gilded wood - National Museum of Vietnamese History - Hanoi, Vietnam - DSC05618.JPG`
+   - URL: https://commons.wikimedia.org/wiki/File:Decoration_for_hammock_holder,_Nguyen_dynasty,_19th_to_early_20th_century,_crimson_and_gilded_wood_-_National_Museum_of_Vietnamese_History_-_Hanoi,_Vietnam_-_DSC05618.JPG
+   - Dimensions: 5437 × 3476 px · License: CC0 1.0 (Daderot)
+   - Ảnh góc thứ hai: `DSC05619.JPG` (`CC0`).
+
+3. Bộ Hộp gỗ khảm xà cừ (`VN-16`):
+   - File: `File:Boxes, Nguyen dynasty, 19th to early 20th century, wood with mother of pearl inlay - National Museum of Vietnamese History - Hanoi, Vietnam - DSC05617.JPG`
+   - URL: https://commons.wikimedia.org/wiki/File:Boxes,_Nguyen_dynasty,_19th_to_early_20th_century,_wood_with_mother_of_pearl_inlay_-_National_Museum_of_Vietnamese_History_-_Hanoi,_Vietnam_-_DSC05617.JPG
+   - Dimensions: 5472 × 3083 px · License: CC0 1.0 (Daderot)
+   - Ảnh tranh khảm xà cừ bổ trợ: `DSC05611.JPG`, `DSC05615.JPG` (`CC0`).
+
+4. Tù và, Thẻ sưu thuế & Roi xương cá đuối (`VN-17`):
+   - File: `File:Vietnam Under French Rule, 20th Century, Whips, Cards for Tax Collection (by French) (9735503651).jpg`
+   - URL: https://commons.wikimedia.org/wiki/File:Vietnam_Under_French_Rule,_20th_Century,_Whips,_Cards_for_Tax_Collection_(by_French)_(9735503651).jpg
+   - Dimensions: 5184 × 3456 px · License: CC0 1.0 (Gary Todd)
+   - Nhãn hiện vật thấy trên ảnh: Roi xương cá đuối và da, triều Nguyễn, TK 20 (mã `LSb.38614` trên cán roi); Thẻ thu thuế, triều Nguyễn, TK 20 (hộp ghi chữ Hán Tân Long Hiệu); Tù và sừng/vỏ ốc đầu TK 20.
+
+5. Bộ Bàn đèn thuốc phiện (`VN-18`):
+   - File chính 1: `File:Vietnam Under French Rule, 20th Century, Opium Smoking Set (9735501443).jpg`
+   - URL: https://commons.wikimedia.org/wiki/File:Vietnam_Under_French_Rule,_20th_Century,_Opium_Smoking_Set_(9735501443).jpg
+   - Dimensions: 5184 × 3456 px · License: CC0 1.0 (Gary Todd) · Mã số thấy trên ống tẩu trong ảnh: `LSb.38536`.
+   - File chính 2 (góc chụp khác cùng hiện vật): `File:A set for smoking opium, Nguyen dynasty, 20th century, wood, metal, porcelain - National Museum of Vietnamese History - Hanoi, Vietnam - DSC05594.JPG`
+   - URL: https://commons.wikimedia.org/wiki/File:A_set_for_smoking_opium,_Nguyen_dynasty,_20th_century,_wood,_metal,_porcelain_-_National_Museum_of_Vietnamese_History_-_Hanoi,_Vietnam_-_DSC05594.JPG
+   - Dimensions: 5472 × 3648 px · License: CC0 1.0 (Daderot).
+   - Ảnh lịch sử bổ trợ (`CC0`, Léon Busy, Hà Nội ~1914–1917, Musée Albert-Kahn qua `Category:Opium_in_French_Indochina`): `A6666.jpg` (`2560 × 1898 px`), `A6667.jpg` (`2560 × 1898 px`), `A6668S.jpg` (`1519 × 2048 px`), `A6669S.jpg` (`1519 × 2048 px`), `A6672.jpg` (`1519 × 2048 px`), `A6673.jpg` (`1519 × 2048 px`).
+
+6. Chông sắt nghĩa quân Hương Khê (`VN-19`):
+   - File: `File:Vietnam Under French Rule, 19th Century, Caltrops Used Against the French (9735738787).jpg`
+   - URL: https://commons.wikimedia.org/wiki/File:Vietnam_Under_French_Rule,_19th_Century,_Caltrops_Used_Against_the_French_(9735738787).jpg
+   - Dimensions: 5184 × 3456 px · License: CC0 1.0 (Gary Todd)
+   - Nhãn hiện vật thấy trên ảnh: Chông sắt, do Cao Thắng chế tạo, nghĩa quân Hương Khê (Hà Tĩnh) dùng chống Pháp 1885–1896.

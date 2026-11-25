@@ -3,7 +3,7 @@
 - **Video:** Dao găm Tlingit (Gwálaa): Hơn cả một lưỡi dao (`tlingit-warrior-dagger-2026`)
 - **Ngách:** AMN-8_Museum-Object-Stories *(Hồ sơ thử nghiệm nội bộ ngoài phạm vi châu Á — `VD-02`)*
 - **Ngày phát hành đầu tiên:** *(Chưa phát hành — đang giữ khóa nội bộ `VD-02`, chờ Owner nghiệm thu `HG-3` trên điện thoại)*
-- **Tập hợp bản dựng:** `short/en` (`VD-04` chỉ thực hiện bản ngắn tiếng Anh)
+- **Tập hợp bản dựng:** `short/en` (`VP-018_en`) & `short/vi` (`VP-019_vi`, chuyển thể từ `short/en` theo `VD-13`/`VD-14`)
 
 ---
 
@@ -12,6 +12,7 @@
 | Dự án dựng | Tệp xuất bản (`.mp4` cục bộ, `.gitignore`d) | Ngày dựng | Thông số kỹ thuật & QC | Trạng thái |
 | :--- | :--- | :---: | :--- | :--- |
 | **`VP-018_en`** (`9:16` EN) | `produce/VP-018_en/build/tlingit-warrior-dagger-2026.mp4` | 2026-11-25 | `107.07 s`, `1080×1920 @ 30fps`, `26,991,758 bytes` (`25.74 MiB`), `-14.1 LUFS`, `-1.9 dBTP`, `LRA: 3.9 LU`, `c2pa = 0`, `sha256_12: 3e43c56f4bca`; `BGM -6 dB` (`D-156`), thẻ kết `FX-21` không SFX (`D-156`), `S07` `FX-05` zoom `~2.4×`, `S10` `FX-08` animated & mute-readable; kiểm đủ 9/9 contact sheets | 🟡 Chờ Owner kiểm trên điện thoại (🔴 `HG-3`) |
+| **`VP-019_vi`** (`9:16` VI) | `produce/VP-019_vi/build/tlingit-warrior-dagger-2026-vi.mp4` | 2026-11-25 | `111.80 s` (`3,354 frames`), `1080×1920 @ 30fps`, `42,018,486 bytes` (`40.07 MiB`), `-14.4 LUFS`, `-1.3 dBTP`, `LRA: 4.4 LU`, `c2pa = 0`, `sha256_12: a423b27c1345`; `BGM -6 dB` (`D-156`), thẻ kết `FX-21` không SFX (`D-156`), bản đồ `S10` `FX-08` Option A zoom cận + `dashed` (`D-084`), `.srt` rời đổi sang `*_CC_youtube.srt`; kiểm đủ 10/10 contact sheets (lưu ý `P2` nền xám `FX-15` `SC-7` chờ kiểm điện thoại) | 🟡 Chờ Owner kiểm trên điện thoại (🔴 `HG-3`) |
 
 ---
 

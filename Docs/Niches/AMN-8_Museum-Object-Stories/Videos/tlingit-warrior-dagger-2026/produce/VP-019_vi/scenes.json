@@ -1,0 +1,921 @@
+{
+  "schema": 1,
+  "lang": "vi",
+  "tail": 3.0,
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.45
+  },
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -2.0
+  },
+  "music_below_db": 6.0,
+  "sound_levels": {
+    "SFX-01": -19,
+    "SFX-04": -22,
+    "SFX-25": -36,
+    "SFX-48": -30
+  },
+  "pictures": {
+    "VA-01": "VA-01_tlingit_dagger_1916_720.jpg",
+    "VA-01b": "VA-01b_tlingit_dagger_1916_720_alt.jpg",
+    "VA-02": "VA-02_tlingit_dagger_1916_719.jpg",
+    "VA-02b": "VA-02b_tlingit_dagger_1916_719_alt.jpg"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "music": {
+        "id": "BGM-02",
+        "below_db": 6.0,
+        "fade": [0.8, 1.5],
+        "from": 0.0,
+        "until": {
+          "scene": "SC-7",
+          "at": "end"
+        }
+      },
+      "cameras": {
+        "c_pommel": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1140,
+              "y": 590,
+              "w": 680
+            },
+            {
+              "t": 5.2,
+              "x": 1160,
+              "y": 980,
+              "w": 860
+            }
+          ]
+        },
+        "c_wide": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 5.2,
+              "x": 1180,
+              "y": 1750,
+              "w": 1950
+            },
+            {
+              "t": "end",
+              "x": 1180,
+              "y": 1620,
+              "w": 1700
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_pommel",
+          "source": "Ảnh chụp bảo tàng thật · The Cleveland Museum of Art (CC0)",
+          "span": [
+            0.0,
+            5.2
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_wide",
+          "source": "Ảnh chụp bảo tàng thật · The Cleveland Museum of Art (CC0)",
+          "span": [
+            5.2,
+            99.0
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.4, 0.2]
+        }
+      ]
+    },
+    {
+      "name": "SC-2",
+      "cameras": {
+        "c_mid": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1000,
+              "y": 1700,
+              "w": 1910
+            },
+            {
+              "t": 9.05,
+              "x": 1000,
+              "y": 2100,
+              "w": 1720
+            }
+          ]
+        },
+        "c_back": {
+          "picture": "VA-01b",
+          "keys": [
+            {
+              "t": 9.05,
+              "x": 1180,
+              "y": 1700,
+              "w": 1910
+            },
+            {
+              "t": "end",
+              "x": 1180,
+              "y": 1700,
+              "w": 1860
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_mid",
+          "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+          "span": [
+            0.0,
+            9.05
+          ]
+        },
+        {
+          "fx": "FX-04",
+          "camera": "c_mid",
+          "box": [
+            1035,
+            1620,
+            1300,
+            3165
+          ],
+          "label": " ",
+          "span": [
+            0.5,
+            8.85
+          ],
+          "horizontal": false
+        },
+        {
+          "fx": "FX-22",
+          "name": "19,1 CM",
+          "lines": [
+            "7,5 IN · LƯỠI THÉP"
+          ],
+          "at": [
+            0.92,
+            0.56
+          ],
+          "align": "right",
+          "size": 44,
+          "span": [
+            0.6,
+            8.85
+          ]
+        },
+        {
+          "fx": "FX-22",
+          "name": "Gwálaa (Dao găm)",
+          "lines": [
+            "Tlingit · Đông Nam Alaska",
+            "Cleveland · 1916.720"
+          ],
+          "at": [
+            0.06,
+            0.12
+          ],
+          "align": "left",
+          "size": 44,
+          "span": [
+            0.3,
+            8.85
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01b",
+          "camera": "c_back",
+          "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+          "span": [
+            9.05,
+            99.0
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.1, 0.1]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.3
+        },
+        {
+          "id": "SFX-01",
+          "at": 9.05
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "cameras": {
+        "c_back_blade": {
+          "picture": "VA-01b",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1180,
+              "y": 1950,
+              "w": 1350
+            },
+            {
+              "t": 3.75,
+              "x": 1180,
+              "y": 2400,
+              "w": 1250
+            }
+          ]
+        },
+        "c_strap": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 3.75,
+              "x": 1060,
+              "y": 1220,
+              "w": 900
+            },
+            {
+              "t": "end",
+              "x": 1080,
+              "y": 1200,
+              "w": 760
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01b",
+          "camera": "c_back_blade",
+          "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+          "span": [
+            0.0,
+            3.75
+          ]
+        },
+        {
+          "fx": "FX-23",
+          "picture": "VA-01b",
+          "camera": "c_back_blade",
+          "width": 0.2,
+          "top": 0.085,
+          "align": "left",
+          "span": [
+            0.0,
+            3.75
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_strap",
+          "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+          "span": [
+            3.75,
+            99.0
+          ]
+        },
+        {
+          "fx": "FX-03",
+          "camera": "c_strap",
+          "box": [
+            840,
+            1020,
+            1280,
+            1520
+          ],
+          "dim": 0.55,
+          "span": [
+            3.95,
+            99.0
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.1, 0.1]
+        },
+        {
+          "id": "SFX-48",
+          "at": 3.75
+        }
+      ]
+    },
+    {
+      "name": "SC-4",
+      "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+      "cameras": {
+        "c_hilt": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1140,
+              "y": 920,
+              "w": 1160
+            },
+            {
+              "t": "end",
+              "x": 1150,
+              "y": 840,
+              "w": 1020
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_hilt"
+        },
+        {
+          "fx": "FX-05",
+          "picture": "VA-01",
+          "camera": "c_hilt",
+          "box": [
+            1015,
+            585,
+            1185,
+            695
+          ],
+          "size": 0.46,
+          "anchor": [
+            0.71,
+            0.27
+          ],
+          "span": [
+            1.0,
+            99.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "cameras": {
+        "c_719": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1095,
+              "y": 820,
+              "w": 1180
+            },
+            {
+              "t": 3.7,
+              "x": 1095,
+              "y": 1500,
+              "w": 1650
+            }
+          ]
+        },
+        "c_719_shell": {
+          "picture": "VA-02b",
+          "keys": [
+            {
+              "t": 3.7,
+              "x": 1040,
+              "y": 540,
+              "w": 920
+            },
+            {
+              "t": 6.65,
+              "x": 1020,
+              "y": 520,
+              "w": 760
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-02",
+          "camera": "c_719",
+          "source": "Hiện vật đối chứng: Dao găm Tlingit (1916.719) · Cleveland Museum of Art (CC0)",
+          "span": [
+            0.0,
+            3.7
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-02b",
+          "camera": "c_719_shell",
+          "source": "Hiện vật đối chứng: Dao găm Tlingit (1916.719) · Cleveland Museum of Art (CC0)",
+          "span": [
+            3.7,
+            6.65
+          ]
+        },
+        {
+          "fx": "FX-03",
+          "camera": "c_719_shell",
+          "box": [
+            860,
+            260,
+            1210,
+            790
+          ],
+          "dim": 0.6,
+          "span": [
+            3.7,
+            6.65
+          ]
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "paper",
+          "border_policy": "dashed",
+          "title": "DUYÊN HẢI ĐÔNG NAM ALASKA",
+          "subtitle": "Quê hương Tlingit · Sinh vật duyên hải đi vào nghệ thuật gia huy",
+          "footer": "HÌNH TƯỢNG GIA HUY TLINGIT PHẢN ÁNH ĐỜI SỐNG DUYÊN HẢI & HUYẾT THỐNG",
+          "source": "Bản đồ: Natural Earth (D-084)",
+          "window": [
+            -138.4,
+            -132.4,
+            55.8,
+            60.0
+          ],
+          "descend_from": [
+            -144.0,
+            -128.0,
+            52.0,
+            62.5
+          ],
+          "push": 0.14,
+          "route_span": [
+            7.2,
+            14.3
+          ],
+          "tracks": [
+            {
+              "points": [
+                [-135.89, 59.4],
+                [-134.42, 58.3],
+                [-135.33, 57.05]
+              ],
+              "kind": "line",
+              "label": "TUYẾN INSIDE PASSAGE · VÙNG GIA HUY"
+            }
+          ],
+          "zones": [
+            {
+              "lon": -135.3,
+              "lat": 58.0,
+              "radius_km": 135,
+              "label": "VÙNG ĐẤT GIA HUY DUYÊN HẢI TLINGIT",
+              "colour": [196, 138, 42],
+              "start": 8.8
+            }
+          ],
+          "places": [
+            {
+              "name": "Klukwan",
+              "lon": -135.89,
+              "lat": 59.4,
+              "side": "left",
+              "tier": "major"
+            },
+            {
+              "name": "Sitka",
+              "lon": -135.33,
+              "lat": 57.05,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Thái Bình Dương",
+              "lon": -137.1,
+              "lat": 57.6,
+              "side": "right",
+              "tier": "sea"
+            }
+          ],
+          "scale_bar": true,
+          "label_scale": 1.4,
+          "subtitle_top": 0.76,
+          "span": [
+            6.65,
+            18.1
+          ],
+          "map": {
+            "layers": [
+              "coastline",
+              "relief",
+              "country_borders"
+            ],
+            "names": [
+              "Đông Nam Alaska",
+              "Klukwan",
+              "Sitka",
+              "Thái Bình Dương"
+            ]
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.1, 0.1]
+        },
+        {
+          "id": "SFX-01",
+          "at": 0.1
+        },
+        {
+          "id": "SFX-04",
+          "at": 6.65
+        }
+      ]
+    },
+    {
+      "name": "SC-6",
+      "cameras": {
+        "c_back_rank": {
+          "picture": "VA-01b",
+          "keys": [
+            {
+              "t": 4.8,
+              "x": 1180,
+              "y": 1460,
+              "w": 2050
+            },
+            {
+              "t": "end",
+              "x": 1180,
+              "y": 1680,
+              "w": 2180
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-06",
+          "layout": "columns",
+          "pictures": [
+            "VA-02",
+            "VA-01"
+          ],
+          "margin": 1.0,
+          "boxes": [
+            [
+              815,
+              1600,
+              1365,
+              3360
+            ],
+            [
+              925,
+              1610,
+              1415,
+              3360
+            ]
+          ],
+          "labels": [
+            "1916.719 · MẶT PHẲNG",
+            "1916.720 · CÓ SỐNG GỜ"
+          ],
+          "label_gap": 180,
+          "sources": [
+            "CMA 1916.719 (CC0)",
+            "CMA 1916.720 (CC0)"
+          ],
+          "span": [
+            0.0,
+            4.8
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01b",
+          "camera": "c_back_rank",
+          "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+          "span": [
+            4.8,
+            99.0
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "panel": false,
+          "y": 0.11,
+          "size": 32,
+          "lines": [
+            "DUYÊN HẢI TÂY BẮC",
+            "CUỐI THẾ KỶ 19 – ĐẦU THẾ KỶ 20"
+          ],
+          "span": [
+            5.0,
+            99.0
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-7",
+      "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+      "cameras": {
+        "c_gap": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1160,
+              "y": 820,
+              "w": 1120
+            },
+            {
+              "t": "end",
+              "x": 1160,
+              "y": 820,
+              "w": 920
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_gap"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0.0,
+            99.0
+          ],
+          "darken": 0.32,
+          "desaturate": 0.2,
+          "tint_strength": 0.0
+        },
+        {
+          "fx": "FX-15",
+          "entries": [
+            [
+              "Trước 1916 (?)",
+              "CHƯA RÕ THỢ, GIA TỘC & CHỦ NHÂN"
+            ],
+            [
+              "1916",
+              "QUÀ TẶNG CỦA J. H. WADE CHO CLEVELAND"
+            ]
+          ],
+          "figure": [
+            "?",
+            "KHOẢNG TRỐNG HỒ SƠ"
+          ],
+          "span": [
+            0.5,
+            99.0
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.1, 0.1]
+        },
+        {
+          "id": "SFX-04",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "name": "SC-8",
+      "music": {
+        "id": "BGM-12",
+        "below_db": 6.0,
+        "fade": [1.5, 1.2],
+        "from": 0.0,
+        "until": {
+          "scene": "SC-9",
+          "at": "end"
+        }
+      },
+      "cameras": {
+        "c_climax": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1120,
+              "y": 600,
+              "w": 840
+            },
+            {
+              "t": 8.7,
+              "x": 1160,
+              "y": 620,
+              "w": 780
+            }
+          ]
+        },
+        "c_epiphany": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 8.7,
+              "x": 1180,
+              "y": 1450,
+              "w": 1650
+            },
+            {
+              "t": 12.6,
+              "x": 1180,
+              "y": 1700,
+              "w": 1950
+            },
+            {
+              "t": "end",
+              "x": 1180,
+              "y": 1680,
+              "w": 1900
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_climax",
+          "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+          "span": [
+            0.0,
+            8.7
+          ]
+        },
+        {
+          "fx": "FX-03",
+          "camera": "c_climax",
+          "box": [
+            940,
+            360,
+            1340,
+            910
+          ],
+          "dim": 0.68,
+          "span": [
+            0.2,
+            8.7
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_epiphany",
+          "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+          "span": [
+            8.7,
+            99.0
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.1, 0.1]
+        },
+        {
+          "id": "SFX-48",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "name": "SC-9",
+      "source": "The Cleveland Museum of Art · 1916.720 (CC0)",
+      "subtitles": false,
+      "cameras": {
+        "c_q": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1180,
+              "y": 1350,
+              "w": 1700
+            },
+            {
+              "t": 6.6,
+              "x": 1180,
+              "y": 1220,
+              "w": 1480
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_q",
+          "span": [
+            0.0,
+            6.6
+          ]
+        },
+        {
+          "fx": "FX-09",
+          "panel": false,
+          "y": 0.78,
+          "size": 38,
+          "lines": [
+            "Điều gì nói lên giá trị của một hiện vật:",
+            "công dụng ban đầu, hay ý nghĩa con người gửi gắm?"
+          ],
+          "span": [
+            0.4,
+            6.5
+          ]
+        },
+        {
+          "fx": "FX-21",
+          "span": [
+            6.6,
+            99.0
+          ],
+          "eyebrow": "HỒ SƠ BẢO TÀNG",
+          "title": "Dao găm (Gwálaa)",
+          "subtitle": "Tlingit · Đông Nam Alaska · Cuối TK 19 – đầu 20",
+          "fields": [
+            [
+              "Chất liệu",
+              "Ngà, sợi, da, thép, vỏ trai"
+            ],
+            [
+              "Kích thước",
+              "Lưỡi 19,1 cm (7,5 in.); Đốc 3,8 × 4,8 cm"
+            ],
+            [
+              "Lưu giữ",
+              "Cleveland Museum of Art · 1916.720 (CC0)"
+            ]
+          ],
+          "museum": "Quà tặng của J. H. Wade, 1916",
+          "credit": "Nghiên cứu & biên tập: Bản thử nghiệm độc lập · Giọng đọc: AI",
+          "promise": "Mọi chi tiết đều đối chiếu từ hồ sơ bảo tàng & học thuật.",
+          "follow": "CMA Open Access · 1916.720"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.1, 0.4]
+        }
+      ]
+    }
+  ]
+}
