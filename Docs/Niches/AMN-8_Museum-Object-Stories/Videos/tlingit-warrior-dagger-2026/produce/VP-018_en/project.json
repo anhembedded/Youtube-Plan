@@ -15,8 +15,7 @@
     "subtitles": "../../short/en/clips/VA-01_subtitles_en.srt",
     "images": "../../assets/images",
     "sounds": "repo:Docs/Resources/Audio/SFX",
-    "music_dir": "repo:Docs/Resources/Audio/BGM",
-    "music": "repo:Docs/Resources/Audio/BGM/BGM-02_piano-cello-history-take1_75s.mp3"
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
   },
   "output": "build"
 }

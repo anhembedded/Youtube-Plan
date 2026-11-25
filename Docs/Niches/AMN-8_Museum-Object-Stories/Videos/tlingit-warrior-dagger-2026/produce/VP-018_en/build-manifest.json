@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "project": "VP-018",
+  "name": "tlingit-warrior-dagger-2026",
+  "lang": "en",
+  "built_at": "2026-11-25T10:11:14Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/tlingit-warrior-dagger-2026/produce/VP-018_en/Kit-script_short_en.md",
+      "sha256_12": "05dfcad96b7f"
+    },
+    "voice": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/tlingit-warrior-dagger-2026/short/en/clips/VA-01_voice_en.wav",
+      "sha256_12": "626b828d1ec4"
+    },
+    "subtitles": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/tlingit-warrior-dagger-2026/short/en/clips/VA-01_subtitles_en.srt",
+      "sha256_12": "8672cb22f471"
+    },
+    "scenes": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/tlingit-warrior-dagger-2026/produce/VP-018_en/scenes.json",
+      "sha256_12": "5e48f5468b79"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-8_Museum-Object-Stories/Videos/tlingit-warrior-dagger-2026/produce/VP-018_en/project.json",
+      "sha256_12": "b314bff12dc6"
+    }
+  },
+  "output": {
+    "file_name": "tlingit-warrior-dagger-2026.mp4",
+    "kept_in_repo": false,
+    "size_bytes": 26991758,
+    "duration_s": 107.067,
+    "integrated_lufs": -14.1,
+    "true_peak_db": -1.9,
+    "sha256_12": "3e43c56f4bca"
+  },
+  "checks": {
+    "flag": [],
+    "review": []
+  },
+  "sampler": "CvCubicSampler"
+}

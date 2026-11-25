@@ -75,12 +75,13 @@
 - **Âm thanh phối hợp:** [`SFX-05_card-close`](SFX/README.md), [`SFX-04_tick-card`](SFX/README.md) hoặc [`SFX-08_singing-bowl`](SFX/README.md).
 
 ### `FX-08` — Bản Đồ Địa Lý Động & Biên Giới Quốc Gia (Animated Geographic Journey & Borders)
-- **Bản chất kỹ thuật:** Chuyển động lia máy trên bản đồ địa hình cao độ Natural Earth (`VA-03`), vẽ cung đường hành trình phát sáng nối các trạm dừng chân, kết hợp **đường biên giới quốc gia (`ne_10m_admin_0_boundary_lines_land.geojson`)** và tên quốc gia (`CAMPUCHIA`, `VIỆT NAM`).
-- **Khớp 100% địa danh được nhắc:** Nếu lời đọc nhắc đến địa danh nào (ví dụ: "Thành phố Hồ Chí Minh", "Biên Hòa", "Angkor"), bản đồ bắt buộc phải có đầy đủ các điểm mốc đó kèm đường vòng cung kết nối và thẻ khoảng cách (`~ 400 KM`).
-- **Khớp thời lượng thoại (Narration-Sync):** Bản đồ chỉ hiển thị đúng khoảng thời gian lời đọc nói về vị trí địa lý; khi lời kể chuyển sang hồ sơ bảo tàng / bộ sưu tập, phải chuyển cảnh ngay sang thẻ hành trình bảo tàng hoặc hiện vật.
-- **Ứng dụng điển hình:** Cảnh nguồn gốc lai lịch và hành trình lưu lạc của hiện vật qua các châu lục (SC-7).
-- **Cảm giác thị giác ("Wow"):** Mở rộng tầm vóc không gian của cổ vật, kết nối mảnh đất Việt Nam với dòng chảy sưu tập nghệ thuật toàn cầu.
-- **Âm thanh phối hợp:** [`SFX-04_tick-card`](SFX/README.md) tại mỗi điểm dừng hoặc [`SFX-03_sea-waves`](SFX/README.md).
+- **Quy tắc bắt buộc (`[RULE-06-MAP-SELF-EXPLANATORY]`):** Bản đồ **dù tắt tiếng (không có voice) vẫn phải tự giải thích được nó muốn nói điều gì** (qua tiêu đề, phụ đề mục đích/ngữ cảnh, chú giải vùng hoặc tuyến hành trình và dòng nguồn — cấm chỉ thả vài chấm địa danh trơ trọi) và **bắt buộc phải có animation** (lia/đẩy camera `descend_from` / `push`, lộ dần tuyến đường `tracks`, hoặc sáng dần vùng ngữ cảnh `zones`; nghiêm cấm để bản đồ đứng yên).
+- **Bản chất kỹ thuật:** Chuyển động lia/phóng cận trên bản đồ địa hình cao độ Natural Earth (`VA-03` / `FX-08`), vẽ cung đường hành trình hoặc vùng sáng ngữ cảnh nối các trạm dừng chân, kết hợp **đường biên giới quốc gia (`ne_10m_admin_0_boundary_lines_land.geojson`)** và nhãn ngữ cảnh khi phù hợp (`border_policy`).
+- **Khớp 100% địa danh được nhắc:** Nếu lời đọc nhắc đến địa danh nào (ví dụ: "Thành phố Hồ Chí Minh", "Biên Hòa", "Angkor", "Klukwan", "Sitka"), bản đồ bắt buộc phải có đầy đủ các điểm mốc đó kèm đường vòng cung kết nối hoặc vùng khoanh/chú thích giải thích vai trò của khu vực đó trong câu chuyện.
+- **Khớp thời lượng thoại (Narration-Sync):** Bản đồ chỉ hiển thị đúng khoảng thời gian lời đọc nói về vị trí/không gian địa lý; khi lời kể chuyển sang hồ sơ bảo tàng / bộ sưu tập, phải chuyển cảnh ngay sang thẻ hành trình bảo tàng hoặc hiện vật.
+- **Ứng dụng điển hình:** Cảnh nguồn gốc lai lịch, bối cảnh môi trường tự nhiên/văn hóa và hành trình lưu lạc của hiện vật (`SC-5` / `SC-7`).
+- **Cảm giác thị giác ("Wow"):** Tương tự đồ họa Vox / BBC History — chỉ nhìn lướt khi tắt tiếng đã hiểu ngay mối liên hệ địa lý.
+- **Âm thanh phối hợp:** [`SFX-04_tick-card`](SFX/README.md) khi mở bản đồ / tại điểm dừng hoặc [`SFX-03_sea-waves`](SFX/README.md).
 
 ### `FX-09` — Thẻ Câu Hỏi Cao Trào Tương Tác (Climax Interactive Question Card — "WOW" Climax)
 > [!NOTE]
@@ -99,7 +100,7 @@
   1. Tầng dữ liệu bảo tàng: Tên hiện vật, chất liệu, kích thước, niên đại, bảo tàng lưu giữ & số định danh, bản quyền ảnh CC0.
   2. Tầng ranh giới biên tập: "Nghiên cứu & biên tập: Objects of Asia", "Giọng đọc: AI", lời hứa kênh và tuyên ngôn biên tập.
 - **Cảm giác thị giác ("Wow"):** Khẳng định uy tín học thuật tối thượng, biến video thành một tư liệu bảo tàng số đáng tin cậy.
-- **Âm thanh phối hợp:** [`SFX-07_wistful-linger`](SFX/README.md) kéo dài 4 giây, để lại dư ba suy ngẫm sâu lắng sau khi video kết thúc.
+- **Âm thanh phối hợp:** Theo [D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md), thẻ kết cuối (`FX-21` / `FX-10`) **không gắn SFX** (`SFX-05`/`SFX-07` đã bỏ trên toàn kênh AMN-8); chỉ giữ nhạc nền hạ êm dần và room tone (`SFX-25`).
 
 ---
 
@@ -113,10 +114,10 @@ Trước khi kịch bản được gửi cho kiểm độc lập hoặc bắt đ
 | **CK-02** | **Định danh hiệu ứng từng cảnh** | Cột "Hình và chữ" của mỗi cảnh `SC-n` trong kịch bản phải ghi rõ ít nhất một mã hiệu ứng (`[FX-01]` đến `[FX-10]`, hoặc các hiệu ứng mới của vidkit) | Thêm mã hiệu ứng kỹ thuật tương ứng vào bảng phân cảnh kịch bản |
 | **CK-03** | **Điểm nhấn kích thước vật lý** | Cảnh nhắc đến chiều cao/kích thước (thường là SC-3) bắt buộc có thước đo kỹ thuật (`FX-04`) | Thiết kế thước đo đồ họa hai bên hiện vật thay vì chỉ dùng dòng chữ đơn điệu |
 | **CK-04** | **Chi tiết đặc tả phải có rọi sáng** | Khi giọng đọc nhắc đến hoa văn/bộ phận cụ thể (lá sen, bàn tay, nụ sen, vòng cổ), phải bật tiêu điểm rọi sáng (`FX-03`) hoặc kính lúp (`FX-05`) | Thiết lập hàm `R.spot()` đúng tọa độ chi tiết và canh mốc giây theo SRT |
-| **CK-05** | **Bản đồ phải có chuyển động hành trình** | Khi chiếu bản đồ địa lý (SC-7), không để bản đồ đứng yên; phải có chuyển động camera hoặc tuyến hành trình phát sáng (`FX-08`) | Thiết lập camera trôi từ toàn cảnh bán đảo Đông Dương vào tọa độ phát hiện (tuân thủ D-022, D-126) |
+| **CK-05** | **Bản đồ phải tự giải thích khi tắt tiếng & có animation** | Mọi cảnh bản đồ (`FX-08`, `[RULE-06-MAP-SELF-EXPLANATORY]`): (1) dù tắt tiếng người xem vẫn hiểu ngay bản đồ muốn nói điều gì (tiêu đề, phụ đề mục đích, vùng/tuyến giải thích, nguồn); (2) **bắt buộc phải có chuyển động** (`descend_from` / `push`, tuyến `tracks` hoặc vùng sáng `zones`) | Bổ sung `subtitle`/`footer`/`zones` tự giải thích và bật `descend_from` / `push` / `tracks` trong `FX-08` (tuân thủ D-022, D-126) |
 | **CK-06** | **Cao trào cuối suy ngẫm** | Cảnh kết thúc từ mốc 80% thời lượng trở đi không được để ảnh tĩnh; có chuyển động nâng tầm và câu hỏi suy ngẫm dưới dạng chữ trơn viền mảnh, nhỏ, không hộp (D-121; không dùng thẻ hộp `FX-09`) | Dùng chữ trơn nhỏ (lớp `title`, size ~44 trên khung dọc) trước khi vào thẻ kết bảo tàng (`FX-21`/`FX-10`) |
 | **CK-07** | **Khóa vùng thiêng bảo vệ (`CS-007`)** | Toàn bộ chữ, thước đo, thẻ trượt, kính lúp tuyệt đối không được chạm vào vùng mặt thiêng và vương miện (`BUDDHA.protect`) | Chạy lệnh `python segments.py check` để đảm bảo 0 vi phạm |
-| **CK-08** | **Đồng bộ âm thanh tiếng động** | Mỗi hiệu ứng thị giác chính (`FX-03`, `FX-04`, thẻ kết `FX-21`/`FX-10`) phải được gán đúng mã âm thanh tương ứng (không dùng nhãn `FX-07`, `FX-09` theo D-121) | Thêm `R.sound()` hoặc khai báo âm thanh trong `scenes.json` khớp đúng giây bắt đầu của hiệu ứng |
+| **CK-08** | **Đồng bộ âm thanh tiếng động** | Các hiệu ứng chuyển cảnh/nhấn (`FX-03`, `FX-04`) được gán đúng SFX tương ứng; riêng **thẻ kết cuối (`FX-21`/`FX-10`) không gắn SFX** (`D-156`); không dùng nhãn `FX-07`, `FX-09` (`D-121`) | Khai báo SFX đúng giây bắt đầu của hiệu ứng trong `scenes.json`, bỏ `SFX-05`/`SFX-07` ở cảnh kết (`D-156`) |
 
 ---
 
@@ -131,4 +132,4 @@ Trước khi kịch bản được gửi cho kiểm độc lập hoặc bắt đ
 | **SC-5** (Insight) | Đức Phật cõi Báo thân & quyền uy tinh thần | `FX-02` (Lia chậm đa trục từ ngực lên đỉnh vương miện rực rỡ) | `SFX-08` (chuông xoay Mật tông) |
 | **SC-6** (Context) | Nghịch lý đền Angkor Wat Hindu vs Phật giáo | `FX-01` (Lia ngang toàn cảnh tháp đá) + Trục thời gian tối giản (`FX-15`) | `SFX-01` (whoosh) |
 | **SC-7** (Context) | Nơi tìm thấy Nam Bộ & hành trình Paris - Cleveland | `FX-08` (Hành trình địa lý động) + `FX-02` (Quét từ bệ ngai sen lên toàn thân) | `SFX-04` (tick hành trình) |
-| **SC-8** (Climax) | Suy ngẫm lịch sử đức tin, cõi Báo thân, mời bình luận & kết | `FX-01` (Ken Burns thăng hoa) $\to$ Câu hỏi suy ngẫm chữ trơn (D-121) $\to$ Thẻ kết bảo tàng (`FX-21`/`FX-10`, 4s) | `SFX-08` + `SFX-05` (card) + `SFX-07` (linger) |
+| **SC-8** (Climax) | Suy ngẫm lịch sử đức tin, cõi Báo thân, mời bình luận & kết | `FX-01` (Ken Burns thăng hoa) $\to$ Câu hỏi suy ngẫm chữ trơn (D-121) $\to$ Thẻ kết bảo tàng (`FX-21`/`FX-10`, 4s) | `SFX-08` (ở câu hỏi; thẻ kết `FX-21` không SFX, `D-156`) |
