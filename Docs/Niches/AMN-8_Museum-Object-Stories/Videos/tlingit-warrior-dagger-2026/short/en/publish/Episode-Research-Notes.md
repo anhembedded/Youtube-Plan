@@ -16,6 +16,13 @@
 
 3. **George Thornton Emmons, *The Tlingit Indians* (`SRC-474`)**
    - Ethnographic documentation of native copper metallurgy (Copper River region), later use of European iron/steel files, and the carrying of daggers by Tlingit men in neck sheaths.
+   - *Source type & limits:* Secondary ethnographic synthesis reviewed via dossier summary (`Docs/Evidence/SRC-474.txt`); provides general cultural context only and does not trace the specific pre-1916 owner of CMA `1916.720` (`U-01`).
 
 4. **Nora Marks Dauenhauer & Richard Dauenhauer (1990) & Rosita Worl / Smithsonian (`SRC-475`)**
    - Distinguishes clan *crests* (emblems) from *at.óow* (validated clan property) and documents *koo.éex'* ceremonies (*Haa Tuwunáagu Yís, for Healing Our Spirit*). Script keeps `1916.720` strictly within *crest*-related imagery without asserting unverified *at.óow* status.
+   - *Editorial note:* Southeast Alaska geographic anchoring in the script reflects Tlingit homeland context (`SRC-473`–`SRC-475`); the closing takeaway (*"An object is never defined only by what its blade can do"*) is the channel's editorial interpretation rather than a direct quote from `SRC-475`.
+
+## Visual Provenance
+- **Main object (`1916.720`, `VA-01` & `VA-01b`):** The Cleveland Museum of Art Open Access (`CC0 1.0`) — https://clevelandart.org/art/1916.720
+- **Companion object (`1916.719`, `VA-02` & `VA-02b`):** The Cleveland Museum of Art Open Access (`CC0 1.0`) — https://clevelandart.org/art/1916.719
+- **Coastal map (`S10`):** Rendered internally via `vidkit` (`FX-08`) from **Natural Earth** public-domain geographic data (`border_policy: "none"`, `D-022`).

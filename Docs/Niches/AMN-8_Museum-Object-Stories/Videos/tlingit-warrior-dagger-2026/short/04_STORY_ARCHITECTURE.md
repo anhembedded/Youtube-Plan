@@ -18,7 +18,7 @@
 
 | Phương án | Trình tự & Tỷ trọng phân bổ | Ưu điểm / Đánh đổi | Quyết định |
 | :--- | :--- | :--- | :---: |
-| **Cấu trúc 4A** *(Chọn — Theo Blueprint `HG-1` & `Quiet Pattern Interrupt`)* | **5 Pha mở khóa dần (`0–19s / 19–44s / 44–81s / 81–109s / 109–120s`):** Mở bằng nghịch lý thị giác ở `0–3s` trước khi định danh dao Tlingit (`1916.720`) ở `~11–19s` $\rightarrow$ đọc manh mối hai mặt vật chất (`25s`) $\rightarrow$ đối chứng `1916.719` + bản đồ Đông Nam Alaska + gia huy *crest* & bối cảnh súng đạn (`37s`) $\rightarrow$ giới hạn bằng chứng `U-01` nén gọn (`8s`) lật ngay sang Insight (`20s`) $\rightarrow$ kết nén gọn & thẻ hồ sơ (`11s`). | **Ưu:** Tránh mở bài kiểu nhãn bảo tàng; giữ nhịp khám phá từng manh mối; thừa nhận khoảng trống `U-01` sắc gọn không làm nguội cảm xúc; nén kết còn `11s` để giữ APV. **Đánh đổi:** Phải kiểm soát số từ chặt ở Pha 3 (`B05`, `B06`) để không quá tải thuật ngữ. | 🟢 **Chọn** |
+| **Cấu trúc 4A** *(Chọn — Theo Blueprint `HG-1` & `Quiet Pattern Interrupt`)* | **5 Pha mở khóa dần (`0–21s / 21–44s / 44–78s / 78–107s / 107–120s`):** Mở bằng nghịch lý thị giác ở `0–3s` trước khi định danh dao Tlingit (`1916.720`) ở `~11–20s` $\rightarrow$ đọc manh mối hai mặt vật chất (`23s`) $\rightarrow$ đối chứng `1916.719` + bản đồ Đông Nam Alaska + gia huy *crest* & bối cảnh súng đạn (`34s`) $\rightarrow$ giới hạn bằng chứng `U-01` nén gọn lật ngay sang Insight (`29s`) $\rightarrow$ kết nén gọn & thẻ hồ sơ (`13s`). | **Ưu:** Tránh mở bài kiểu nhãn bảo tàng; giữ nhịp khám phá từng manh mối; thừa nhận khoảng trống `U-01` sắc gọn không làm nguội cảm xúc; nén kết còn `13s` để giữ APV. **Đánh đổi:** Phải kiểm soát số từ chặt ở Pha 3 (`B05`, `B06`) để không quá tải thuật ngữ. | 🟢 **Chọn** |
 | **Cấu trúc 4B** *(Biên niên sử luyện kim & súng đạn trước)* | Kể tiến trình rèn đồng sông Copper sang thép châu Âu (`0–35s`) $\rightarrow$ súng hỏa mai xuất hiện ở Tây Bắc (`35–65s`) $\rightarrow$ mới đưa `1916.720` ra minh họa (`65–105s`) $\rightarrow$ kết (`105–120s`). | **Ưu:** Dễ theo dõi theo trục thời gian lịch sử chung. **Đánh đổi:** Mở bài giống bài giảng lịch sử khô khan, vi phạm `Quiet Pattern Interrupt` (`AX-1`) và đẩy phần đọc hiện vật thật về nửa sau. | ⚪ Loại |
 
 ### 1.2. Khác biệt cấu trúc so với 2 video gần nhất (`Video 08` & `Video 10`)
@@ -66,7 +66,7 @@
 ## 4. Rà soát Khớp nối Cổng QG-4 (Evaluation Matrix)
 
 <!-- REQUIRED: EVALUATION_CHECKLIST -->
-- [x] `[QG4-CRIT-1]` Sequence Map chia trọn `120 giây` thành 5 pha cân bằng theo đúng Blueprint `HG-1` (`0–19 / 19–44 / 44–81 / 81–109 / 109–120`).
+- [x] `[QG4-CRIT-1]` Sequence Map chia trọn `120 giây` thành 5 pha cân bằng theo đúng Blueprint `HG-1` (`0–21 / 21–44 / 44–78 / 78–107 / 107–120`).
 - [x] `[QG4-CRIT-2]` Beat Sheet (`B01`–`B10`) định nghĩa đủ Beat ID, Phân đoạn, Thời lượng (tổng đúng `120s`), Hành động/thông tin, Chức năng tâm lý và Mã bằng chứng.
 - [x] `[QG4-CRIT-3]` 100% dữ kiện lịch sử trong các beat truy vết về `F-01`..`F-06`, `I-01`..`I-02`, `H-01`, `U-01` trong `02_SOURCE_DOSSIER.md`.
 - [x] `[QG4-CRIT-5]` Tuyệt đối không chứa câu văn thoại hoàn chỉnh nào ở tầng này.

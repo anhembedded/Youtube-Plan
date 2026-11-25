@@ -19,7 +19,7 @@
 | Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / Model)** | `Nichalia Schwartz` · Model **Eleven v4** (`CH-8`, `D-025`) | Giọng nữ điềm đạm, ấm áp, tự nhiên kiểu dẫn chuyện bảo tàng |
-| **Tốc độ đọc mục tiêu (Speed / WPM)** | ~`0.95 – 1.0` (`~135 WPM`, `243 từ`) | Vừa phải, đủ nhịp thở cho `0–3s` hook và `0,8s` + `1,5s` khoảng lặng |
+| **Tốc độ đọc mục tiêu (Speed / WPM)** | ~`0.95 – 1.0` (`~136 WPM`, `244 từ`) | Vừa phải, đủ nhịp thở cho `0–3s` hook và `0,8s` + `1,5s` khoảng lặng |
 | **Sắc thái biểu cảm** | Điềm tĩnh, tò mò có chừng mực, trung thực (`CH-16`) | Tuyệt đối không kịch tính hóa kiểu trailer hay lên giọng thuyết giảng |
 | **Chuẩn âm lượng xuất xưởng** | Chuẩn hóa 2 lượt `loudnorm` về **−14 LUFS**, True Peak $\le -1.0\text{ dBTP}$, `c2pa = 0` (`CH-8`, `CH-9`) | Âm thanh sạch trên loa điện thoại, không nhúng metadata C2PA của audio AI |
 
@@ -46,6 +46,7 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 - Dấu chấm `.`: Nghỉ tự nhiên `0.4 – 0.6s` giữa các câu trần thuật.
 - Thẻ `[pause 0.8s]` (cuối `B02`, ~`0:20–0:21`): Nhịp thở ngắn khớp **Khoảng lặng 1** ghép cú lật sang mặt sau `VA-01b`.
 - Thẻ `[pause 1.5s]` (cuối `B08`, ~`1:45.5–1:47.0`): Khoảng lặng sâu khớp **Khoảng lặng 2** ngay sau câu chốt Insight trước câu hỏi mở `B09`.
+- *Lưu ý kỹ thuật `CH-8` (`ERR-06`, `chờ giọng`):* Bảng thẻ chuẩn trong `CH-8` gồm `short pause, thoughtfully, somber, quietly, pause, softly, slowly`. Các chỉ dẫn cảm xúc ghép (`[calm, curious]`, ...) và `[pause 0.8s]`/`[pause 1.5s]` ở §4 dùng làm chỉ đạo đạo diễn đọc; khi chạy `audio_dry_run.mp3` phải tách khoảng lặng bằng file/audio timing (`video-retime`) thay vì để Eleven v4 đọc thành chữ (`SRC-153`), và kiểm tra phát âm `/ˈklɪŋ.kɪt/` & `/ˈɡwɑːlɑː/`.
 
 ---
 
@@ -54,7 +55,7 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 *(Đã gỡ bỏ toàn bộ mã bằng chứng nội bộ `[F-n]`..`[U-n]` và chữ chỉ hiện trên màn hình; giữ nguyên chỉ dẫn sắc thái và điểm nghỉ.)*
 
 ### `B01` (`0:00 – 0:09`)
-> [calm, curious] Ivory, Pacific shell, and nineteen centimeters of steel. One object—pulled from two completely different worlds.
+> [calm, curious] Ivory, blue-green shell, and nineteen centimeters of steel. One object—pulled from two completely different worlds.
 
 ### `B02` (`0:09 – 0:21`)
 > [steady, clear] This is a Tlingit /ˈklɪŋ.kɪt/ gwálaa /ˈɡwɑːlɑː/ from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [thoughtful] Why do its two halves seem so far apart? [pause 0.8s]

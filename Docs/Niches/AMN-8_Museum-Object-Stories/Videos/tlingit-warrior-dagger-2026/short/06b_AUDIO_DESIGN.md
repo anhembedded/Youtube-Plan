@@ -25,7 +25,7 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Giọng đọc:** `Nichalia Schwartz` (Eleven v4, tiếng Anh, chuẩn `~135 WPM`, `243 từ` trong [05b_VOICE_PRODUCTION.md](en/05b_VOICE_PRODUCTION.md), tổng hợp giọng thực tế chỉ chạy sau `HG-2`).
+- **Giọng đọc:** `Nichalia Schwartz` (Eleven v4, tiếng Anh, chuẩn `~136 WPM`, `244 từ` trong [05b_VOICE_PRODUCTION.md](en/05b_VOICE_PRODUCTION.md), tổng hợp giọng thực tế chỉ chạy sau `HG-2`).
 - **Mức âm lượng:** Chuẩn hóa về **`-14 LUFS`**, True Peak $\le -1.0\text{ dBFS}$ (`CH-8`).
 - **Sidechain ducking:** Khi có VO, tự động hạ nhạc nền xuống mức `-24 dB` dưới giọng đọc (`bed_below_db` theo `pack.json` & `D-132`).
 

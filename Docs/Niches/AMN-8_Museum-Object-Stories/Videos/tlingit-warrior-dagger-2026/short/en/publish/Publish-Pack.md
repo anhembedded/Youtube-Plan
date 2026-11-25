@@ -1,6 +1,6 @@
 # Gói Xuất bản Video (Publishing Package)
 
-- **Video:** Dao gam chien binh Tlingit (Tlingit Warrior Dagger Gwalaa) (`tlingit-warrior-dagger-2026`)
+- **Video:** Dao găm Tlingit (Gwálaa): Hơn cả một lưỡi dao (`tlingit-warrior-dagger-2026`)
 - **Định dạng:** Bản ngắn Shorts/Reels (9:16) (Bản dài 16:9 / Bản ngắn 9:16)
 - **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
 - **Ngách:** AMN-8_Museum-Object-Stories

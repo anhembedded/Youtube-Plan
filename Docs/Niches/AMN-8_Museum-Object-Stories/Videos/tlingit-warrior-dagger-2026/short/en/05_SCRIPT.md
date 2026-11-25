@@ -23,19 +23,19 @@
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Pass A: Structural Pass** | Dựng khung lời kể cho 10 beat (`B01`–`B10`) theo `04_STORY_ARCHITECTURE.md`, gắn 100% thẻ `[F-n]`..`[U-n]` | `323` | — | 2026-11-25 | Đủ toàn bộ `F-01`..`F-06`, `I-01`..`I-02`, `H-01`, `U-01`; quá dài cho mốc 120s. |
 | **Pass B: Narrative Pass** | Chỉnh giọng kể điềm tĩnh, tách câu trên 25 từ đạt `0` REVIEW ở `check_narration.py`, giữ ranh giới `H-01`/`U-01` | `292` | — | 2026-11-25 | Bỏ chữ *"forged"* chưa chứng minh ở `1916.720`; sửa câu dây da không gán lịch sử đeo cho chủ nhân vô danh. |
-| **Pass C: Compression Pass** | Nén từ về ngân sách Shorts 2 phút (`D-114`: `220–260 từ`), khớp cửa sổ từng beat ở nhịp `130–145 WPM`, tinh chỉnh `VD-08`, bỏ mở AI `VD-09`, chốt Phương án 1 `VD-10` | `243` | `~135 WPM` | 2026-11-25 | Bản `0.1` `241 từ`; `0.2` (`VD-08`) `253 từ`; `0.3` (`VD-09`) `250 từ`; bản `0.4` (`VD-10`) áp dụng mở đầu Tuyên ngôn vật liệu (Phương án 1, `16 từ`) + chỉnh `B02` tránh lặp `"worlds"` = **`243 từ`** ÷ `~108s` thoại thực tế = `~135 WPM` (cộng `0,8s` + `1,5s` khoảng lặng + `~6,7s` nhịp thở + `3s` thẻ `FX-21` = **`120s`**). |
+| **Pass C: Compression Pass** | Nén từ về ngân sách Shorts 2 phút (`D-114`: `220–260 từ`), khớp cửa sổ từng beat ở nhịp `130–145 WPM`, chốt Phương án 1 `VD-10` & sửa sau `QG-7` (`VD-11`) | `244` | `~136 WPM` | 2026-11-25 | Bản `0.4` (`VD-10`) `243 từ`; bản `0.5` (`VD-11`, sửa sau `QG-7`) đổi *"Pacific shell"* $\rightarrow$ *"blue-green shell"* theo quan sát trực tiếp ảnh `VA-01` (`F-02`) = **`244 từ`** ÷ `~108s` thoại thực tế = `~136 WPM` (cộng `0,8s` + `1,5s` khoảng lặng + `~6,7s` nhịp thở + `3s` thẻ `FX-21` = **`120s`**). |
 
-- **Tổng số từ bản hoàn thiện:** `243 từ` (lời thoại tiếng Anh sạch, không tính chỉ dẫn `[…]` và mã `[F-n]`).
+- **Tổng số từ bản hoàn thiện:** `244 từ` (lời thoại tiếng Anh sạch, không tính chỉ dẫn `[…]` và mã `[F-n]`).
 - **Thời lượng đọc dự kiến:** `~1:48` (`~108s`) lời thoại thực tế + `0:02.3` hai khoảng lặng + `0:06.7` nhịp thở chuyển cảnh + `0:03` thẻ cuối `FX-21` = **`2:00` (`120 giây`)** (khớp mục tiêu `04_STORY_ARCHITECTURE.md`).
-- **Tốc độ đọc trung bình (WPM):** `~135 WPM` (nằm gọn trong chuẩn tham khảo tiếng Anh `130–145 WPM` của `WORKFLOW_05` và `03_STYLE_GUIDE.md` §2).
+- **Tốc độ đọc trung bình (WPM):** `~136 WPM` (nằm gọn trong chuẩn tham khảo tiếng Anh `130–145 WPM` của `WORKFLOW_05` và `03_STYLE_GUIDE.md` §2).
 
 ---
 
 ## 1a. Hai Phương án Mở đầu (`RULE-05-ALTERNATIVES` & `[RULE-03-OPENING-HOOK]`)
 
-| Phương án | Lời mở đầu `B01` (`0:00 – 0:11`) | Đánh đổi (Trade-off) | Quyết định |
+| Phương án | Lời mở đầu `B01` (`0:00 – 0:09`) | Đánh đổi (Trade-off) | Quyết định |
 | :--- | :--- | :--- | :---: |
-| **Opening A** *(Đã chốt — Tuyên ngôn vật liệu + Vertical Tilt, `VD-10`)* | `[calm, curious] Ivory, Pacific shell, and nineteen centimeters of steel. [F-02] One object—pulled from two completely different worlds. [F-02, H-01]` | Thả thẳng 3 chất liệu đối lập vào tai người nghe ngay giây `0–3` (không dùng lệnh AI, không lặp chữ *"ridged"* của `B03`), giữ nguyên macro chuôi `0–3s` + tilt dọc `3–11s` theo `AX-12` (`16 từ`). | 🟢 **Chọn** |
+| **Opening A** *(Đã chốt — Tuyên ngôn vật liệu + Vertical Tilt, `VD-10`/`VD-11`)* | `[calm, curious] Ivory, blue-green shell, and nineteen centimeters of steel. [F-02] One object—pulled from two completely different worlds. [F-02, H-01]` | Thả thẳng 3 chất liệu đối lập vào tai người nghe ngay giây `0–3` dựa 100% trên ảnh `VA-01` (không dùng lệnh AI, không suy đoán *"Pacific"* ngoài hồ sơ `F-02`), giữ macro chuôi `0–3s` + tilt dọc `3–9s` (`17 từ`). | 🟢 **Chọn** |
 | **Opening B** *(Dự phòng — Material Contrast)* | `[calm, curious] Why set fragile Pacific seashell into the handle of a heavy steel blade? [F-02] One end is nineteen centimeters of ridged metal, while the other catches the light. [F-02]` | Đánh thẳng vào nghịch lý vật liệu trong 1 câu hỏi ngắn `0–3s`; đánh đổi: kém bất ngờ thị giác hơn kiểu lật từ tượng sang lưỡi dao ở `Opening A`. | ⚪ Dự phòng |
 
 ---
@@ -52,11 +52,11 @@
 - **Tín hiệu hình ảnh (Visual Cue):** `0–3s`: Macro cận cảnh đầu gấu bằng ngà khảm vỏ bào ngư xanh biếc trên `VA-01` (chữ nguồn nhỏ: *"Real museum photograph · The Cleveland Museum of Art"*, không hiện nhãn định danh hành chính); `3–9s`: Tilt dọc thẳng xuống lộ toàn bộ lưỡi thép `19,1 cm`.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc ambient dây trầm bảo tàng vào khẽ ở mức −24 dB dưới giọng đọc.
 - **Lời dẫn (Narration):**
-  > "[calm, curious] Ivory, Pacific shell, and nineteen centimeters of steel. [F-02] One object—pulled from two completely different worlds. [F-02, H-01]"
+  > "[calm, curious] Ivory, blue-green shell, and nineteen centimeters of steel. [F-02] One object—pulled from two completely different worlds. [F-02, H-01]"
 
 #### Beat `B02` (0:09 - 0:21) — Định danh & Câu hỏi hai nửa đối lập
 - **Tín hiệu hình ảnh (Visual Cue):** Cắt sạch sang toàn cảnh đứng `1916.720` (`VA-01`) trên nền `#111215`, hiện dòng chữ trơn nhỏ *"Gwálaa · Tlingit · Southeast Alaska · 1916.720"*; ở `0:20.2–0:21.0` lật sang mặt sau `VA-01b` (**Khoảng lặng 1** `0,8s`).
-- **Tín hiệu âm thanh (Audio Cue):** Giữ giọng điềm tĩnh; khi lật mặt `VA-01b` đặt âm chuyển không gian mềm + tiếng kim loại rất mảnh, giữ room tone −36 dB trong `0,8s`.
+- **Tín hiệu âm thanh (Audio Cue):** Giữ giọng điềm tĩnh; đặt `SFX-04` khi hiện thước đo `19.1 CM` và `SFX-01` (`whoosh-soft`) khi lật mặt `VA-01b`, giữ room tone `SFX-25` −36 dB trong `0,8s`.
 - **Lời dẫn (Narration):**
   > "[steady, clear] This is a Tlingit gwálaa from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [F-01, F-04] [thoughtful] Why do its two halves seem so far apart? [F-02] [pause 0.8s]"
 
@@ -66,7 +66,7 @@
 
 #### Beat `B03` (0:21 - 0:34) — Manh mối 1: Kết cấu thép & quai dây da
 - **Tín hiệu hình ảnh (Visual Cue):** Mặt sau `VA-01b`: soi mặt lưng phẳng của lưỡi thép rồi lật nhẹ về `VA-01` dọc gờ sống giữa, tay cầm quấn dây sẫm màu và quai dây da dài.
-- **Tín hiệu âm thanh (Audio Cue):** Tiếng kim loại cực mảnh khi camera lướt dọc gờ thép; BGM giữ nền êm −24 dB.
+- **Tín hiệu âm thanh (Audio Cue):** Giữ nền `BGM-02` êm −24 dB; khi rọi tiêu điểm `FX-03` vào quai dây da (`S06`) chèn hơi thở tiêu điểm tiết chế `SFX-48` (`focus-breath` theo `06b`, thay tiếng kim loại sắc).
 - **Lời dẫn (Narration):**
   > "[observant] One side of the steel carries a central ridge; the back lies flat. [F-02] Beside the cord-wrapped grip hangs a leather strap—the kind Tlingit men wore in neck sheaths. [F-02, F-05]"
 
@@ -78,11 +78,11 @@
 
 ---
 
-### Phân đoạn 3: Cultural Context & Changing Role (`0:44 – 1:20`)
+### Phân đoạn 3: Cultural Context & Changing Role (`0:44 – 1:18`)
 
 #### Beat `B05` (0:44 - 1:05) — Hiện vật đối chứng `1916.719`, bản đồ Alaska & *Crest*
-- **Tín hiệu hình ảnh (Visual Cue):** Hiện chiếc đối chứng `1916.719` (`VA-02` và cận ánh bào ngư `VA-02b`) kèm nhãn chữ trơn nhỏ *"Comparison object · Tlingit Dagger (1916.719) · CMA"*; ở giây `0:53` chuyển sang 1 bản đồ duyên hải Đông Nam Alaska (`VA-03`) đánh dấu vùng bờ biển Tây Bắc.
-- **Tín hiệu âm thanh (Audio Cue):** Nốt chime dịu nhẹ khi chuyển sang hiện vật đối chứng `1916.719`.
+- **Tín hiệu hình ảnh (Visual Cue):** Hiện chiếc đối chứng `1916.719` (`VA-02` và cận ánh bào ngư `VA-02b`) kèm nhãn chữ trơn nhỏ *"Companion example: Tlingit Dagger (1916.719) · Cleveland Museum of Art"*; ở giây `0:59` chuyển sang 1 bản đồ duyên hải Đông Nam Alaska (`FX-08`, `VA-03`) đánh dấu Sitka và Klukwan.
+- **Tín hiệu âm thanh (Audio Cue):** Chèn `SFX-01` (`whoosh-soft`) khi chuyển sang hiện vật đối chứng `1916.719` và `SFX-04` khi mở bản đồ Alaska (`06b`); nền ambient giữ êm dưới giọng đọc −24 dB.
 - **Lời dẫn (Narration):**
   > "[curious, warm] A second dagger in Cleveland shows a different motif—a human face beneath what curators suggest may be a salmon. [F-03, H-01] Along Alaska's southeast coast, bears and salmon were not mere ornament. [F-05, F-06] In Tlingit culture, they link to clan crests—emblems of lineage and shared history. [F-06, I-02]"
 
@@ -113,13 +113,13 @@
 ### Phân đoạn 5: Return & Profile Card (`1:47 – 2:00`)
 
 #### Beat `B09` (1:47 - 1:57) — Câu hỏi mở `AX-9`
-- **Tín hiệu hình ảnh (Visual Cue):** Cắt sạch về toàn cảnh `1916.720` (`VA-01`) cân giữa khung hình; chữ trơn nhỏ hiện nhẹ câu hỏi bên dưới vùng an toàn `y = 1460`.
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc kết thúc vào nhẹ, giữ âm lượng −25 dB.
+- **Tín hiệu hình ảnh (Visual Cue):** Cắt sạch về toàn cảnh `1916.720` (`VA-01`) cân giữa khung hình; tắt phụ đề trùng (`subtitles: false`) và hiển thị câu hỏi mở duy nhất bằng chữ trơn không hộp (`FX-09`, `panel: false`, `y=0.78`) sạch khỏi thân dao.
+- **Tín hiệu âm thanh (Audio Cue):** Nhạc kết `BGM-12` giữ nhẹ ở mức −24 dB dưới giọng đọc.
 - **Lời dẫn (Narration):**
   > "[calm, open] With an object like this, what says more—what it was made to do, or the meaning people placed on it?"
 
 #### Beat `B10` (1:57 - 2:00) — Thẻ hồ sơ bảo tàng 2 lớp (`FX-21`)
-- **Tín hiệu hình ảnh (Visual Cue):** Thẻ hồ sơ bảo tàng 2 lớp `FX-21` (`VA-03`): Lớp trên: *Dagger (Gwálaa) · Tlingit, Southeast Alaska · Late 1800s–early 1900s · Ivory, steel, shell, leather, fiber · Blade 19.1 cm · The Cleveland Museum of Art · 1916.720 (CC0)*. Đường kẻ ngang tách với lớp dưới: *Research & editorial: Independent study (experimental draft) · Narration: AI voice*.
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ hồ sơ bảo tàng 2 lớp `FX-21` (`VA-03`): Lớp trên: *Dagger (Gwálaa) · Tlingit, Southeast Alaska · Late 19th–Early 20th C. · Ivory, fiber, leather, steel, shell · Blade 19.1 cm · Cleveland Museum of Art · 1916.720 (CC0)*. Đường kẻ ngang tách với lớp dưới: *Research & editorial: Independent experimental draft · Narration: AI voice*.
 - **Tín hiệu âm thanh (Audio Cue):** Âm nhấn mở thẻ bảo tàng ấm và dư âm ngân mở khép lại tại `2:00`, xuất `c2pa = 0`.
 - **Lời dẫn (Narration):** *(Không lời — giữ 3 giây trong khung chuẩn 3–4s của `CH-9` cho người xem đọc nhanh thẻ hồ sơ.)*
 
@@ -132,8 +132,8 @@
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-- [x] `[QG5-CRIT-1]` Pass Log ghi đầy đủ 3 lượt A, B, C với số từ thực tế (`323` $\rightarrow$ `292` $\rightarrow$ `243`, chốt `VD-10`) và tốc độ `~135 WPM`.
-- [x] `[QG5-CRIT-2]` Tổng thời lượng ước tính khớp `2:00` (`120s`: `243 từ` thoại `~108s` + `2,3s` khoảng lặng + `~6,7s` nhịp thở + `3s` thẻ `FX-21`).
+- [x] `[QG5-CRIT-1]` Pass Log ghi đầy đủ 3 lượt A, B, C với số từ thực tế (`323` $\rightarrow$ `292` $\rightarrow$ `244`, sau `VD-10` & `VD-11`) và tốc độ `~136 WPM`.
+- [x] `[QG5-CRIT-2]` Tổng thời lượng ước tính khớp `2:00` (`120s`: `244 từ` thoại `~108s` + `2,3s` khoảng lặng + `~6,7s` nhịp thở + `3s` thẻ `FX-21`).
 - [x] `[QG5-CRIT-3]` 100% câu khẳng định dữ kiện gắn thẻ `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` khớp với `02_SOURCE_DOSSIER.md` (chỉ câu hỏi mở `AX-9` ở `B09` không khẳng định dữ kiện mới).
 - [x] `[QG5-CRIT-4]` 0 lỗi bịa đặt tâm lý `[RED-03]`, 0 khẳng định mục đích thực chiến chưa chứng minh cho `1916.720`, 0 nhắc tên kênh `Objects of Asia`.
 - [x] `[QG5-CRIT-5]` `05b_VOICE_PRODUCTION.md` có đầy đủ phiên âm IPA/đọc chuẩn cho toàn bộ tên riêng và thuật ngữ (`Tlingit`, `Gwálaa`, `Alaska`, `Cleveland`, `nineteen sixteen`, v.v.).
