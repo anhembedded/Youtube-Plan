@@ -9,7 +9,7 @@
 - **Ngày lập:** 2026-11-25 <!-- FORMAT: YYYY-MM-DD -->
 - **Quy chuẩn áp dụng:** [Luật ngách (Tầng 0)](../../../rules/00_PROJECT_CONSTITUTION.md), [Quy chuẩn biên tập](../../../rules/01_EDITORIAL_RULES.md), [Quy chuẩn bằng chứng](../../../rules/02_EVIDENCE_RULES.md), [Quy chuẩn thị giác & âm thanh](../../../rules/03_STYLE_GUIDE.md), [`Channel/Editorial-and-Trust.md`](../../../Channel/Editorial-and-Trust.md).
 - **Cổng chất lượng:** `QG-3` — 🔴 **HUMAN GATE 1 (Owner Review)**
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1) <!-- ENUM: "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1) <!-- ENUM: "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
 
 ---
 
@@ -146,8 +146,8 @@
 - [x] `[QG3-CRIT-4]` Bản đồ khoảng lặng chỉ rõ 2 vị trí (~14–15s dài `0,7–1,0s` ghép lật mặt sau và ~100–102s dài `1,5s`), giữ lớp nền khoảng −36 dB tránh Dead Air.
 - [x] `[QG3-CRIT-6]` Đã đưa ra 2 phương án thực sự khác biệt cho Module 1 (`OPT-1A`/`1B`), Module 3 (`OPT-3A`/`3B`) và Module 4 (`OPT-4A`/`4B`), đánh dấu phương án đề xuất và nêu rõ 3 điểm khác biệt so với 2 video gần nhất (`queen-trinh-thi-ngoc-truc-2026` & `southern-tour-scrolls-2026`).
 - [x] `[QG3-CRIT-7]` Đã chốt ý đồ hành động sau phim (câu hỏi mở `AX-9` + thẻ `FX-21`, chủ ý bỏ CTA theo dõi chuỗi châu Á vì là thử nghiệm nội bộ `VD-02`).
-- [ ] `[QG3-CRIT-5]` **Phê duyệt chính thức của Owner (`PASS 🔴 HG-1`)** — Chờ Owner duyệt các lựa chọn đề xuất (`OPT-1A + OPT-3A + OPT-4A`) trước khi mở Tầng 4 (`04_STORY_ARCHITECTURE.md`).
+- [x] `[QG3-CRIT-5]` **Phê duyệt chính thức của Owner (`PASS 🔴 HG-1`)** — Owner đã phê duyệt `OPT-1A + OPT-3A + OPT-4A` (kèm chỉnh sửa nhịp độ `VD-06`) để mở Tầng 4 (`04_STORY_ARCHITECTURE.md`) và Tầng 5 (`05_SCRIPT.md`).
 
-- **Ý kiến của Owner:** [Chờ Owner duyệt]
-- **Ngày duyệt:** [YYYY-MM-DD]
-- **Chữ ký Owner:** [Nathan Tran]
+- **Ý kiến của Owner:** *"approved, next"* (tức *"duyệt, làm tiếp"*, chat ngày 2026-11-25)
+- **Ngày duyệt:** 2026-11-25
+- **Chữ ký Owner:** Nathan Tran

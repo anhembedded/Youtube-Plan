@@ -1,55 +1,91 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
+# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier · Tiếng Anh · Bản ngắn 9:16)
 
-- **Video:** Dao gam chien binh Tlingit (Tlingit Warrior Dagger Gwalaa) (`tlingit-warrior-dagger-2026`)
-- **Định dạng:** Bản ngắn Shorts/Reels (9:16) (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
-- **Ngách:** AMN-8_Museum-Object-Stories
+- **Video:** Dao găm Tlingit (Gwálaa): Hơn cả một lưỡi dao (`tlingit-warrior-dagger-2026`)
+- **Định dạng:** Bản ngắn 9:16 (`short/en`, mục tiêu `120 giây`)
+- **Ngôn ngữ:** Tiếng Anh (English)
+- **Ngách:** AMN-8 — Museum Object Stories (*Thử nghiệm ngoài phạm vi châu Á, `VD-02`*)
 - **Ngày lập:** 2026-11-25
-- **Trạng thái:** 🟡 Draft / 🟢 Pass
+- **Trạng thái:** 🟢 Pass (QG-5)
 
 ---
 
 ## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
 
 ### Phương án Giọng đọc:
-- [ ] Giọng đọc AI (Theo nhà cung cấp đã được duyệt trong danh mục công cụ của dự án).
+- [x] Giọng đọc AI (Theo cấu hình chuẩn đã duyệt của ngách tại `CH-8` & [D-025](../../../../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md); việc sinh âm thanh thực tế chỉ thực hiện sau khi Owner duyệt `HG-2`).
 - [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
 
 ### Thông số Kỹ thuật:
 | Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | [Tên giọng đọc] | Giọng trầm ấm, điềm đạm, mang tính chiêm nghiệm |
-| **Tốc độ đọc (Speed)** | [Ví dụ: 0.95 - 1.0] | Vừa phải, giữ độ nặng tri thức, phù hợp WPM ngách |
-| **Sắc thái biểu cảm** | [Điềm đạm / Kịch tính nhẹ] | Giữ tính khách quan của phim tài liệu, không kịch nghệ hóa |
-| **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm <80Hz | Đảm bảo âm thanh sạch trước khi đưa vào bộ trộn |
+| **Định danh giọng (Voice Name / Model)** | `Nichalia Schwartz` · Model **Eleven v4** (`CH-8`, `D-025`) | Giọng nữ điềm đạm, ấm áp, tự nhiên kiểu dẫn chuyện bảo tàng |
+| **Tốc độ đọc mục tiêu (Speed / WPM)** | ~`0.95 – 1.0` (`~135 WPM`, `241 từ`) | Vừa phải, đủ nhịp thở cho `0–3s` hook và `0,8s` + `1,5s` khoảng lặng |
+| **Sắc thái biểu cảm** | Điềm tĩnh, tò mò có chừng mực, trung thực (`CH-16`) | Tuyệt đối không kịch tính hóa kiểu trailer hay lên giọng thuyết giảng |
+| **Chuẩn âm lượng xuất xưởng** | Chuẩn hóa 2 lượt `loudnorm` về **−14 LUFS**, True Peak $\le -1.0\text{ dBTP}$, `c2pa = 0` (`CH-8`, `CH-9`) | Âm thanh sạch trên loa điện thoại, không nhúng metadata C2PA của audio AI |
 
 ---
 
 ## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
 
-Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng, địa danh, tên nước ngoài, từ viết tắt, thuật ngữ chuyên ngành):
+Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa hai dấu gạch chéo `/…/` nếu công cụ đọc sai, hoặc kiểm tra khi thu thử (`audio_dry_run.mp3`):
 
-| Từ ngữ gốc trong kịch bản | Cách viết phiên âm cho AI/Người đọc | Chuẩn quốc tế / Ý nghĩa | Ghi chú & Ngữ cảnh |
+| Từ ngữ gốc trong kịch bản | Cách đọc chuẩn (Tiếng Anh phổ thông / Tlingit) | Phiên âm IPA | Ghi chú & Ngữ cảnh |
 | :--- | :--- | :--- | :--- |
-| [Tên riêng nước ngoài 1] | [Phiên âm đọc chuẩn] | [Phiên âm IPA] | Nhân vật / Địa danh |
-| [Thuật ngữ chuyên ngành] | [Cách đọc tự nhiên] | [Khái niệm] | Thuật ngữ khoa học / Lịch sử |
-| [Từ viết tắt cơ quan] | [Đọc từng chữ / Đọc liền từ] | [Tên đầy đủ] | Cơ quan / Tổ chức |
+| **Tlingit** | `KLING-kit` *(tiếng Anh phổ thông)* · ghi chú bản địa *Lingít* `[ɬɪ̀nkɪ́t]` | `/ˈklɪŋ.kɪt/` | Tên dân tộc bản địa vùng Đông Nam Alaska; dùng bản đọc tiếng Anh phổ thông để khớp giọng dẫn tiếng Anh tự nhiên (`AX-10`), đọc rõ không nuốt âm `k` cuối. |
+| **gwálaa** | `GWAH-lah` *(gần chuẩn Lingít `GWAH-ɬah`)* | `/ˈɡwɑːlɑː/` *(Lingít `[kʷʌ́.ɬàː]`)* | Tên gọi bản địa của loại dao găm Tlingit; nếu giọng AI đọc vấp âm `ɬ`, dùng dạng tiếng Anh hóa mượt `GWAH-lah` (`/ˈɡwɑːlɑː/`). |
+| **Alaska** | `uh-LASS-kuh` | `/əˈlæskə/` | Bang Hoa Kỳ vùng duyên hải Tây Bắc. |
+| **Cleveland** | `KLEEV-lund` | `/ˈkliːvlənd/` | Tên bảo tàng Cleveland Museum of Art. |
+| **nineteen sixteen** | `NAYN-teen SIKS-teen` | `/ˌnaɪnˈtiːn ˌsɪksˈtiːn/` | Năm bảo tàng nhận hiện vật `1916` (viết bằng chữ để TTS đọc đúng nhịp năm). |
+| **nineteen centimeters** | `NAYN-teen SEN-tuh-mee-terz` | `/ˌnaɪnˈtiːn ˈsɛntɪˌmiːtərz/` | Độ dài lưỡi thép `19,1 cm` (nói tròn tự nhiên `nineteen centimeters` trong thoại, giữ số lẻ `19.1 cm` trên thẻ hồ sơ `FX-21`). |
 
 ---
 
 ## 3. Quy ước Điểm dừng & Nhịp thở (Pause & Breath Markers)
 
-- Dấu phẩy `,` : Nghỉ nhẹ 0.2 - 0.3s giữa các vế câu.
-- Dấu chấm `.` : Nghỉ dứt khoát 0.5 - 0.7s giữa các câu trần thuật.
-- Dấu ba chấm `...` hoặc thẻ nghỉ `[pause 1.0s]`: Khoảng lặng kịch tính trước khi lật mở dữ kiện bất ngờ (khớp với Bản đồ khoảng lặng ở Tầng 3).
-- Xuống dòng đôi: Chuyển đoạn tư duy, nghỉ 1.0 - 1.5s để người nghe kịp thẩm thấu.
+- Dấu phẩy `,` / gạch nối `—`: Nghỉ nhẹ `0.2 – 0.3s` giữa các vế câu.
+- Dấu chấm `.`: Nghỉ tự nhiên `0.4 – 0.6s` giữa các câu trần thuật.
+- Thẻ `[pause 0.8s]` (cuối `B02`, ~`0:20–0:21`): Nhịp thở ngắn khớp **Khoảng lặng 1** ghép cú lật sang mặt sau `VA-01b`.
+- Thẻ `[pause 1.5s]` (cuối `B08`, ~`1:45.5–1:47.0`): Khoảng lặng sâu khớp **Khoảng lặng 2** ngay sau câu chốt Insight trước câu hỏi mở `B09`.
 
 ---
 
-**Bản chép tạo giọng AI:** [Chép theo từng beat, giữ chỉ dẫn diễn xuất và ngắt nghỉ trong ngoặc vuông theo RULE-05-AI-DELIVERY. Bỏ mã chứng cứ nội bộ và chữ chỉ xuất hiện trên hình.]
+## 4. Bản chép tạo giọng AI theo từng Beat (`RULE-05-AI-DELIVERY`)
 
-## 4. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
-- [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) để kiểm tra toàn bộ kịch bản.
-- [ ] Không bị nuốt âm hoặc phát âm sai bất kỳ danh từ riêng nào trong từ điển phiên âm.
-- [ ] Cao độ và âm lượng giọng đọc đồng đều, không bị rít (sibilance) hay nổ âm (plosives).
-- [ ] Tệp đọc thử sẵn sàng để phối âm nháp cùng BGM phục vụ thẩm tra tại Tầng 7 và trình duyệt `HG-2`.
+*(Đã gỡ bỏ toàn bộ mã bằng chứng nội bộ `[F-n]`..`[U-n]` và chữ chỉ hiện trên màn hình; giữ nguyên chỉ dẫn sắc thái và điểm nghỉ.)*
+
+### `B01` (`0:00 – 0:11`)
+> [calm, curious] Look at this carving—an ivory bear inlaid with blue-green shell above a figure lying face up. Follow it down to nineteen centimeters of steel.
+
+### `B02` (`0:11 – 0:21`)
+> [steady, clear] It is a Tlingit /ˈklɪŋ.kɪt/ gwálaa /ˈɡwɑːlɑː/ from Southeast Alaska, gifted to Cleveland in nineteen sixteen. [thoughtful] Why do its two halves seem worlds apart? [pause 0.8s]
+
+### `B03` (`0:21 – 0:34`)
+> [observant] One side of the steel carries a central ridge; the back lies flat. Beside the cord-wrapped grip hangs a leather strap, seen on daggers Tlingit /ˈklɪŋ.kɪt/ men wore in neck sheaths.
+
+### `B04` (`0:34 – 0:44`)
+> [thoughtful] Yet the grip was never left plain. Every bit of carving and shell inlay sits right where a hand would rest.
+
+### `B05` (`0:44 – 1:05`)
+> [curious, warm] A second dagger in Cleveland shows a different motif—a human face beneath what curators suggest may be a salmon. Along Alaska's southeast coast, bears and salmon were not mere ornament. In Tlingit /ˈklɪŋ.kɪt/ culture, they link to clan crests—emblems of lineage and shared history.
+
+### `B06` (`1:05 – 1:20`)
+> [steady, informative] Earlier blades used native copper before trade brought iron and steel files. As firearms reshaped conflict, Cleveland's curators note many daggers shifted toward symbols of rank.
+
+### `B07` (`1:20 – 1:29`)
+> [quietly, candid] Still, the museum stops short of claiming that for this blade. No maker, clan, or owner survives before nineteen sixteen.
+
+### `B08` (`1:29 – 1:47`)
+> [thoughtful, warm] Curators say only that it may have been a status symbol. Yet with the names gone, the carving still speaks for the community behind it. An object is never defined only by what its blade can do. [pause 1.5s]
+
+### `B09` (`1:47 – 1:56`)
+> [calm, open] With an object like this, what tells more—what it was made to do, or what people placed on it?
+
+*(Beat `B10` `1:56 – 2:00`: không lời thoại — thẻ hồ sơ bảo tàng `FX-21` hiển thị `4 giây`.)*
+
+---
+
+## 5. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
+- [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) sau khi Owner duyệt `HG-2` (hoặc thử nghiệm đọc trước với Owner).
+- [ ] Kiểm tra phát âm `Tlingit`, `gwálaa`, `Alaska`, `Cleveland`, `nineteen sixteen`.
+- [ ] Cao độ và âm lượng giọng đọc đồng đều ở −14 LUFS, không rít âm gió (`sibilance`).
+- [ ] Khớp độ dài với cửa sổ `~108s` thoại + `2,3s` khoảng lặng + `4s` thẻ kết = `120s`.
