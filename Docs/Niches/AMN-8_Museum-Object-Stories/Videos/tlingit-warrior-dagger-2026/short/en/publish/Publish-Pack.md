@@ -60,7 +60,11 @@ Sources: The Cleveland Museum of Art — Dagger (Gwálaa), 1916.720 & 1916.719 (
 
 ## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
 
-- **Đối với bản ngắn (9:16 Shorts / Reels):** Đã xuất ảnh bìa **[`cover_9x16.jpg`](cover_9x16.jpg)** (`1080×1920`, `319.9 KB`, chụp thật `VA-01` CMA `1916.720 (CC0)`, không che mặt gấu ngà & dải bào ngư xanh, chữ trơn `Source Serif 4`: *"IVORY & SHELL. / 19 CM OF STEEL."*, nhãn *"TLINGIT · CLEVELAND MUSEUM OF ART"*, dòng nguồn góc dưới trái trong safe zone). *(Phương án thay thế không chữ cho feed YouTube Shorts nếu cần: frame `0.5 s` của `VA-01` tại `S01_preview.jpg`.)*
+- **Bộ 3 Thumbnail / Cover 9:16 do Owner chọn (`576×1024`, ghép cặp 1–1 với 3 tiêu đề đầu):**
+  1. **Mặc định / Phương án 1 ([`cover_9x16.jpg`](cover_9x16.jpg) & [`cover_1_seashell-on-steel.jpg`](cover_1_seashell-on-steel.jpg), `60.8 KB`):** Cận cảnh `VA-01` toàn phần đầu gấu + tay cầm + cổ thép; chữ **`WHY SEASHELL / ON STEEL?`** — ghép cặp với Tiêu đề 1 (*"Why Put Fragile Seashell on a Steel Dagger?"*).
+  2. **Phương án 2 ([`cover_2_more-than-a-blade.jpg`](cover_2_more-than-a-blade.jpg), `80.0 KB`):** Macro cận mặt đầu gấu ngà & bào ngư xanh; chữ **`MORE THAN / A BLADE`** — ghép cặp với Tiêu đề 2 (*"This Alaskan Dagger Was Built for More Than Steel"*).
+  3. **Phương án 3 ([`cover_3_name-lost-carving-stayed.jpg`](cover_3_name-lost-carving-stayed.jpg), `58.2 KB`):** Cận cổ dao và thân quấn dây; chữ **`NAME LOST. / CARVING STAYED.`** (đặt cao hơn ở `y ≈ 58%–70%`, tránh vùng nút đáy tốt nhất nếu dùng làm khung mở) — ghép cặp với Tiêu đề 3 (*"We Lost the Owner’s Name. The Carving Stayed."*).
+- **Ghi chú kỹ thuật (`576×1024`):** Bộ ảnh Owner cung cấp đang ở độ phân giải `576×1024` (tỷ lệ đúng `9:16`, nét trên lưới thẻ Shorts/Reels; riêng khi chọn khung cover trong player có thanh overlay dưới đáy, kiểm tra trên điện thoại xem chữ của `cover_1`/`cover_2` có bị chạm vùng mô tả đáy không).
 - **Đối với bản dài (16:9):** Không áp dụng (`VD-04` chỉ làm bản ngắn `short/en`).
 
 ## 6. CTA và màn hình kết
