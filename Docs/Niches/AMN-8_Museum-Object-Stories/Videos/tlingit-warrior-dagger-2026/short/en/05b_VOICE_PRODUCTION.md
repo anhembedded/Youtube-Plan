@@ -19,7 +19,7 @@
 | Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / Model)** | `Nichalia Schwartz` · Model **Eleven v4** (`CH-8`, `D-025`) | Giọng nữ điềm đạm, ấm áp, tự nhiên kiểu dẫn chuyện bảo tàng |
-| **Tốc độ đọc mục tiêu (Speed / WPM)** | ~`0.95 – 1.0` (`~139 WPM`, `250 từ`) | Vừa phải, đủ nhịp thở cho `0–3s` hook và `0,8s` + `1,5s` khoảng lặng |
+| **Tốc độ đọc mục tiêu (Speed / WPM)** | ~`0.95 – 1.0` (`~135 WPM`, `243 từ`) | Vừa phải, đủ nhịp thở cho `0–3s` hook và `0,8s` + `1,5s` khoảng lặng |
 | **Sắc thái biểu cảm** | Điềm tĩnh, tò mò có chừng mực, trung thực (`CH-16`) | Tuyệt đối không kịch tính hóa kiểu trailer hay lên giọng thuyết giảng |
 | **Chuẩn âm lượng xuất xưởng** | Chuẩn hóa 2 lượt `loudnorm` về **−14 LUFS**, True Peak $\le -1.0\text{ dBTP}$, `c2pa = 0` (`CH-8`, `CH-9`) | Âm thanh sạch trên loa điện thoại, không nhúng metadata C2PA của audio AI |
 
@@ -54,10 +54,10 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 *(Đã gỡ bỏ toàn bộ mã bằng chứng nội bộ `[F-n]`..`[U-n]` và chữ chỉ hiện trên màn hình; giữ nguyên chỉ dẫn sắc thái và điểm nghỉ.)*
 
 ### `B01` (`0:00 – 0:11`)
-> [calm, curious] Carved ivory, inlaid with blue-green shell—a bear above a figure lying face up. Below the grip runs a blade—nineteen centimeters of steel.
+> [calm, curious] Ivory, Pacific shell, and nineteen centimeters of steel. One object—pulled from two completely different worlds.
 
 ### `B02` (`0:11 – 0:21`)
-> [steady, clear] This is a Tlingit /ˈklɪŋ.kɪt/ gwálaa /ˈɡwɑːlɑː/ from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [thoughtful] Why do its two halves seem worlds apart? [pause 0.8s]
+> [steady, clear] This is a Tlingit /ˈklɪŋ.kɪt/ gwálaa /ˈɡwɑːlɑː/ from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [thoughtful] Why do its two halves seem so far apart? [pause 0.8s]
 
 ### `B03` (`0:21 – 0:34`)
 > [observant] One side of the steel carries a central ridge; the back lies flat. Beside the cord-wrapped grip hangs a leather strap—the kind Tlingit /ˈklɪŋ.kɪt/ men wore in neck sheaths.
