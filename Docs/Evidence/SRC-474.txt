@@ -1,0 +1,7 @@
+SRC-474: Ghi chép dân tộc học về vũ khí, luyện kim và sự chuyển biến chức năng của dao găm Tlingit (đối chiếu ngày 2026-11-25):
+
+1. George Thornton Emmons (1852–1945), *The Tlingit Indians* (do Frederica de Laguna biên tập và xuất bản sau khi ông mất):
+   - Vị thế vũ khí: Dao găm chiến đấu là vật tùy thân phổ biến của nam giới tự do người Tlingit cho cận chiến và phòng thân; nhiều chiếc được đeo trong bao da treo trước ngực bằng dây da quanh cổ.
+   - Hình thái: Gồm loại một lưỡi có chuôi chạm khắc linh vật gia huy và loại hai lưỡi đối đầu hiếm hơn (một lưỡi dài chính phía dưới tay cầm, một lưỡi ngắn hơn ở đầu chuôi giúp ra đòn hai chiều mà không cần đổi thế cầm).
+   - Luyện kim: Trước khi tiếp xúc thương mại rộng rãi với người châu Âu, người Tlingit và các nhóm duyên hải Tây Bắc phía bắc đã dùng đồng tự nhiên (khai thác/trao đổi từ vùng sông Copper) để rèn vũ khí và vật quý; từ cuối thế kỷ 18 trở đi, thợ rèn bản địa còn tận dụng và rèn lại sắt, giũa thép (iron files) và thép thương mại từ tàu/hàng trao đổi châu Âu thành lưỡi dao hai cạnh có gờ sống giữa gia cường.
+   - Ghi chú đối chứng: Xác nhận bối cảnh chuyển biến khi súng hỏa mai châu Âu xuất hiện, làm dao găm cận chiến giảm vai trò vũ khí chính trên chiến trường nhưng tiếp tục được giữ gìn và đeo như biểu tượng địa vị, gia phả trong nghi lễ potlatch (khớp với mô tả giám tuyển Cleveland Museum of Art tại SRC-472).

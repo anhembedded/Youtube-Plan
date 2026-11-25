@@ -1,0 +1,31 @@
+SRC-472: Hồ sơ hiện vật bảo tàng Cleveland Museum of Art Open Access API (truy vấn trực tiếp ngày 2026-11-25):
+
+1. Dagger (Gwálaa) — Mã số hiệu 1916.720
+   - URL hồ sơ: https://clevelandart.org/art/1916.720
+   - API URL: https://openaccess-api.clevelandart.org/api/artworks/1916.720
+   - Văn hóa / Địa bàn: Native North America, Northwest Coast, Alaska, Tlingit
+   - Niên đại: late 1800s–early 1900s
+   - Chất liệu: Ivory, fiber, leather, metal (steel), shell
+   - Kích thước (tombstone): overall: 3.8 x 4.8 cm (1 1/2 x 1 7/8 in.); blade: 19.1 cm (7 1/2 in.)
+   - Nguồn gốc / Credit Line: Gift of J. H. Wade (vào bảo tàng năm 1916, trước mốc UNESCO 1970)
+   - Giấy phép (share_license_status): CC0
+   - Ảnh đã tải:
+     * VA-01 (chính diện): https://openaccess-cdn.clevelandart.org/1916.720/1916.720_print.jpg (2357 × 3400 px, 4062.2 KiB)
+     * VA-01b (mặt sau): https://openaccess-cdn.clevelandart.org/1916.720/1916.720_alt0_print.jpg (2358 × 3400 px, 4045.4 KiB)
+   - Mô tả giám tuyển (description):
+     "After Europeans introduced firearms, the Indigenous Northwest Coast dagger transformed from a weapon into a status symbol worn in a sheath that hung from the neck. That may be the case with this example, which depicts a bear’s head over a supine human."
+
+2. Dagger (Gwálaa) — Mã số hiệu 1916.719 (Hiện vật đối chứng cùng bộ)
+   - URL hồ sơ: https://clevelandart.org/art/1916.719
+   - API URL: https://openaccess-api.clevelandart.org/api/artworks/1916.719
+   - Văn hóa / Địa bàn: Native North America, Northwest Coast, Alaska, Tlingit
+   - Niên đại: late 1800s–early 1900s
+   - Chất liệu: Metal, shell, leather, fiber, ivory or horn
+   - Kích thước (tombstone): overall: 2.5 x 6 cm (1 x 2 3/8 in.); blade: 21 cm (8 1/4 in.)
+   - Nguồn gốc / Credit Line: Gift of J. H. Wade (vào bảo tàng năm 1916)
+   - Giấy phép (share_license_status): CC0
+   - Ảnh đã tải:
+     * VA-02 (chính diện): https://openaccess-cdn.clevelandart.org/1916.719/1916.719_print.jpg (2190 × 3400 px, 3952.7 KiB)
+     * VA-02b (mặt đối diện): https://openaccess-cdn.clevelandart.org/1916.719/1916.719_alt0_print.jpg (2026 × 3400 px, 3614.6 KiB)
+   - Mô tả giám tuyển (description):
+     "After Europeans introduced firearms, the Indigenous Northwest Coast dagger transformed from a weapon into a status symbol worn in a sheath that hung from the neck. That may be the case with this example, which depicts a head surmounted by a fish, perhaps a salmon."
