@@ -16,7 +16,7 @@
 ## 1. Tuyên ngôn Đạo diễn & Bản sắc Ngách (Director Statement)
 
 <!-- REQUIRED: VISION, DIRECTING_PRINCIPLES -->
-- **Người kể & Điểm nhìn (Channel Orientation):** Người kể là người dẫn đường điềm tĩnh, tự tin, kiềm chế của `Objects of Asia` (`CH-8`, `CH-16`, `CH-17`, [D-102](../../../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md), [D-118](../../../../../Decisions/D-118_amn8-literary-voice-central-idea.md)), đồng hành cùng khán giả đại chúng ngắm một hiện vật bảo tàng thật trên màn hình điện thoại và tự đặt câu hỏi: *vật này được tạo ra để làm gì, và cộng đồng đã đặt thêm ý nghĩa gì lên nó?*
+- **Người kể & Điểm nhìn (Channel Orientation):** Người kể mang giọng điềm tĩnh, tự tin, kiềm chế theo chuẩn phong cách của ngách (`CH-8`, `CH-16`, `CH-17`, [D-102](../../../../../Decisions/D-102_amn8-narrator-guide-no-added-facts.md), [D-118](../../../../../Decisions/D-118_amn8-literary-voice-central-idea.md)), đồng hành cùng khán giả đại chúng ngắm một hiện vật bảo tàng thật trên màn hình điện thoại và tự đặt câu hỏi: *vật này được tạo ra để làm gì, và cộng đồng đã đặt thêm ý nghĩa gì lên nó?* Lưu ý nhất quán thử nghiệm (`VD-02`, `VD-04`): giữ trọn vẹn **giọng kể và chuẩn mực mỹ học**, nhưng **không nhắc tên kênh `Objects of Asia` trong lời thoại** để bảo toàn tính độc lập của bài thử nghiệm.
 - **Mạch chuyện duy nhất (Single Spine):** Đi theo chuyển động nhận thức từ **bề mặt thép và ngà đang thấy (`F-02`)** $\rightarrow$ **hệ thống biểu tượng gia tộc vùng duyên hải Tây Bắc (`F-05`, `F-06`, `I-02`)** $\rightarrow$ **giới hạn trung thực của bằng chứng (`H-01`, `U-01`)** $\rightarrow$ **một cách nhìn mới về mọi hiện vật bảo tàng (*Insight*)**. Không mở nhánh lan man sang lịch sử chiến sự hay biến video thành bài giảng thuật ngữ Tlingit (`VD-04`).
 - **Ranh giới sự thật & khoảng trống lịch sử (`CH-13`, `CH-16`):** Mọi ý đồ kịch tính đều neo vào sổ bằng chứng `02_SOURCE_DOSSIER.md`. Cụ thể: các thông số thép, ngà, vỏ bào ngư, lưỡi `19,1 cm` và năm nhập kho `1916` là sự thật (`F-01`..`F-04`); vai trò thay đổi khi súng đạn xuất hiện là nhận định bảo tàng (`I-01`) đi kèm mức độ dè dặt riêng cho chiếc dao này (`H-01`); danh tính chủ nhân và gia tộc gốc của riêng `1916.720` được giữ nguyên là điều chưa biết (`U-01`).
 - **Khác biệt với 2 video trước (`RULE-03-NOVELTY`):**
@@ -57,7 +57,7 @@
 
 - **Ý niệm trung tâm (Central Idea — `CH-17`):** Một hiện vật không chỉ được định nghĩa bởi công dụng mà người ta tạo ra nó để thực hiện; nó còn được định nghĩa bởi những ý nghĩa mà một cộng đồng chọn gìn giữ và đặt vào nó (`D2`).
 - **Câu hỏi kịch tính xuyên suốt (Dramatic Question):** Khi một con dao vừa mang lưỡi thép sắc bén, vừa mang trên chuôi hình chạm đầu gấu khảm vỏ bào ngư quý giá, điều gì thực sự tạo nên danh tính của nó — thứ nó được rèn ra để làm, hay thứ con người chọn khắc lên phần tay cầm?
-- **Điểm bùng nổ nhận thức (Cognitive Epiphany):** Ở Pha 4 (`75–102s`), ngay sau khi người xem thấy chiếc dao thứ hai (`1916.719` với hình cá và mặt người) và hiểu rằng bảo tàng không thể khẳng định chắc chắn chủ nhân hay số phận riêng của từng con dao (`H-01`, `U-01`), nghịch lý tự hóa giải: ta không cần biết tên một vị chủ nhân duy nhất để hiểu lý do chuôi dao được chạm khắc công phu đến vậy — chính sự kết hợp giữa thép và biểu tượng gia tộc đã vượt khỏi giới hạn của một món vũ khí.
+- **Điểm bùng nổ nhận thức (Cognitive Epiphany):** Ở Pha 4 (`~75–108s`, phần thừa nhận khoảng trống `U-01` nén gọn ~6–8s rồi lật ngay sang nhận thức cốt lõi): ngay sau khi người xem thấy chiếc dao thứ hai (`1916.719` với hình cá và mặt người) và hiểu rằng bảo tàng không thể khẳng định chắc chắn chủ nhân hay số phận riêng của từng con dao (`H-01`, `U-01`), nghịch lý tự hóa giải: cái tên đã thất lạc, nhưng biểu tượng gia tộc vẫn còn ở lại — công năng ban đầu không định nghĩa trọn vẹn một hiện vật.
 
 ---
 
@@ -67,14 +67,14 @@
   - *Trước khi xem:* Nhìn `1916.720` như một con dao cổ đẹp mắt hoặc một món vũ khí chiến binh bản địa đơn thuần.
   - *Sau khi xem:* Biết tách bạch hai nửa trên hiện vật (công năng thép vs. hình tượng gắn với bản sắc gia tộc Tlingit), hiểu ranh giới trung thực giữa điều bảo tàng biết và điều lịch sử còn bỏ ngỏ, và mang theo thói quen đọc phần "ý nghĩa cộng đồng đặt lên vật" ở những cổ vật khác (`AX-7`).
 - **Hành động mong muốn sau câu chuyện (Intended Post-Story Action — `QG3-CRIT-7`):**
-  - *Hình thức & Vị trí:* Khép lại ở Pha 5 (`102–120s`) bằng một câu hỏi mở chân thành (`CH-12`, [D-054](../../../../../Decisions/D-054_amn8-subtle-comment-prompt-every-video.md)) gắn trực tiếp với `AX-9` — mời người xem tự ngẫm xem thứ gì kể nhiều hơn về lịch sử của một hiện vật: công dụng ban đầu hay thứ con người chọn đặt lên nó — hiển thị song hành cùng thẻ hồ sơ bảo tàng 2 lớp (`FX-21`).
+  - *Hình thức & Vị trí:* Nén gọn vào Pha 5 (`~108–120s`, tổng ~10–12 giây gồm câu hỏi mở `AX-9` và 3–4 giây thẻ hồ sơ bảo tàng 2 lớp `FX-21` chạy song song khi câu cuối hạ giọng để tránh tụt giữ chân ở cuối Shorts).
   - *Chủ ý tiết chế CTA đăng ký:* Vì đây là **bản thử nghiệm nội bộ ngoài kênh châu Á (`VD-02`, `VD-04`)**, **không** đặt lời kêu gọi đăng ký/theo dõi chuỗi video châu Á ở đây (tránh hứa hẹn sai phạm vi nếu chưa mở kênh riêng; chỉ kích hoạt bình luận ghim liệt kê nguồn `SRC-472`..`SRC-475` nếu về sau Owner chọn xuất bản ở kênh mới).
 - **Cung bậc cảm xúc 5 pha (120 giây):**
-  1. **Pha 1 — Nghịch lý thị giác & Ngắt nhịp tĩnh (`0–15s`, ~12,5% — `[RULE-03-OPENING-HOOK]`):** Mở trực tiếp ở giây `0–3s` bằng cận cảnh macro vào nghịch lý vật liệu hoặc tạo hình ngay trên `1916.720` (vỏ bào ngư mỏng manh và khối ngà chạm đầu gấu đối lập với lưỡi thép `19,1 cm`), đi bằng cú nghiêng máy dọc thẳng (*vertical tilt*) hoặc cắt sạch sang toàn cảnh (`AX-12`, tránh zoom lùi kéo dài gây chóng mặt); trì hoãn việc định danh hiện vật (*gwálaa* của người Tlingit ở Đông Nam Alaska, bảo tàng Cleveland) sang giây `6–10s` thay vì mở bài kiểu nhãn bảo tàng, rồi chốt bằng câu hỏi hai nửa đối lập ngay trước khoảng lặng `1,5s` (`F-01`, `F-02`).
-  2. **Pha 2 — Đọc lớp vật chất (`15–40s`, ~20,8%):** Quan sát cận cảnh từng chi tiết không thể ngẫu nhiên trên hai mặt dao (`VA-01` & `VA-01b`): gờ sống giữa trên lưỡi thép, dây quấn tay cầm, quai dây da, và hình chạm đầu gấu trùm lên hình người nằm ngửa (`F-02`, `H-01`).
+  1. **Pha 1 — Nghịch lý thị giác & Ngắt nhịp tĩnh (`0–15s`, ~12,5% — `[RULE-03-OPENING-HOOK]`):** Mở trực tiếp ở giây `0–3s` bằng cận cảnh macro vào nghịch lý vật liệu hoặc tạo hình ngay trên `1916.720` (vỏ bào ngư mỏng manh và khối ngà chạm đầu gấu đối lập với lưỡi thép `19,1 cm`), đi bằng cú nghiêng máy dọc thẳng (*vertical tilt*) hoặc cắt sạch sang toàn cảnh (`AX-12`, tránh zoom lùi kéo dài gây chóng mặt); trì hoãn việc định danh hiện vật (*gwálaa* của người Tlingit ở Đông Nam Alaska, bảo tàng Cleveland) sang giây `6–10s` thay vì mở bài kiểu nhãn bảo tàng, rồi chốt bằng câu hỏi hai nửa đối lập ngay trước nhịp thở ngắn `0,7–1,0s` ghép liền với cú lật mặt sau `VA-01b` (`F-01`, `F-02`).
+  2. **Pha 2 — Đọc manh mối vật chất (`15–40s`, ~20,8%):** Tránh lặp lại kiểu "kiểm kê" những gì đã lộ ở Pha 1; đóng khung mỗi chi tiết trên hai mặt dao (`VA-01` & `VA-01b`) như **một manh mối thị giác trả lời một câu hỏi nhỏ**: gờ sống giữa trên lưỡi thép và dây quấn chắc tay cho thấy kết cấu của một con dao thực thụ; quai dây da gợi cách đeo kiểu bao da treo trước ngực trong truyền thống Tlingit (`F-05`, `I-01` — giữ ranh giới `U-01`, không khẳng định riêng chiếc `1916.720` đã từng được ai đeo); và hình chạm đầu gấu trùm lên hình người nằm ngửa đặt câu hỏi về câu chuyện ẩn trên tay cầm (`F-02`, `H-01`).
   3. **Pha 3 — Mở khóa lớp văn hóa (`40–75s`, ~29,2%):** Chuyển sang đối chứng với chiếc `1916.719` (`VA-02`, `VA-02b`: mặt người và hình cá khảm vỏ bào ngư, `F-03`), nối vào bối cảnh duyên hải Đông Nam Alaska (`VA-03`) để giải thích bằng ngôn ngữ đơn giản: hình chạm gắn với biểu tượng dòng tộc (*crest*) chứ không chỉ để trang trí, và nêu dè dặt nhận định của bảo tàng về sự thay đổi vai trò dao găm khi súng xuất hiện (`I-01`, `I-02`, `H-01`).
-  4. **Pha 4 — Giới hạn bằng chứng & Bùng nổ nhận thức (`75–102s`, ~22,5%):** Thẳng thắn đặt ra điều bảo tàng không biết (`U-01`: không rõ tên chủ nhân, không chắc riêng `1916.720` từng trải qua chuyển đổi đó), để từ khoảng trống đó bật lên nhận thức cốt lõi: công năng không định nghĩa trọn vẹn một hiện vật (`D2`).
-  5. **Pha 5 — Lắng đọng & Câu hỏi mở (`102–120s`, ~15%):** Trở lại toàn cảnh `1916.720` dưới ánh nhìn mới, đặt câu hỏi suy ngẫm (`AX-9`) và hiện thẻ hồ sơ bảo tàng `1916.720` (`CH-9`).
+  4. **Pha 4 — Giới hạn bằng chứng & Bùng nổ nhận thức (`75–108s`, ~27,5%):** Thừa nhận khoảng trống lịch sử (`U-01`: không rõ tên chủ nhân, chưa chắc riêng `1916.720` từng trải qua chuyển đổi đó) thật **gọn trong khoảng 6–8 giây** như một nét trung thực sắc lạnh, rồi **lật ngay sang cảm xúc và nhận thức**: những cái tên đã thất lạc, nhưng biểu tượng gia tộc vẫn còn ở lại — công năng ban đầu không định nghĩa trọn vẹn một hiện vật (`D2`).
+  5. **Pha 5 — Lắng đọng dứt khoát & Thẻ hồ sơ (`108–120s`, ~10% — nén còn 8–12s):** Trở lại toàn cảnh `1916.720` dưới ánh nhìn mới, đặt câu hỏi mở gọn (`AX-9`) và hiện thẻ hồ sơ bảo tàng `1916.720` (`FX-21`, `CH-9`) song hành ngay khi câu cuối hạ giọng để giữ chỉ số xem hết (*APV*).
 
 ---
 
@@ -118,8 +118,8 @@
   - Âm sắc kim loại mảnh, tiết chế khi camera soi dọc lưỡi thép `19,1 cm` (tuyệt đối không dùng tiếng chém giết hay trống trận giật gân).
   - Âm chuông/nhấn nhẹ trung tính khi hiện thẻ hồ sơ bảo tàng cuối video (`FX-21`).
 - **Bản đồ khoảng lặng (`[QG3-CRIT-4]`):**
-  - *Khoảng lặng 1 (~cuối Pha 1, khoảng giây 14–15,5):* Tạm ngưng giọng đọc `1,5 giây` ngay sau khi đặt câu hỏi hai nửa đối lập trên `1916.720`, giữ âm nền phòng trưng bày ở mức khoảng **−36 dB** để mắt người xem quét từ chuôi ngà xuống lưỡi thép.
-  - *Khoảng lặng 2 (~Pha 4, khoảng giây 98–100):* Ngưng giọng `1,5–2,0 giây` (giữ âm nền khoảng **−36 dB**) ngay sau khi thừa nhận khoảng trống lịch sử chưa biết (`U-01`) và trước nhịp kết tổng hợp để người xem tự chiêm nghiệm trên toàn cảnh con dao.
+  - *Khoảng lặng 1 (~cuối Pha 1, khoảng giây 14–15):* Rút thành nhịp thở ngắn **`0,7–1,0 giây`** (giữ âm nền phòng trưng bày khoảng **−36 dB**) ghép liền với cú lật sang mặt sau `VA-01b` hoặc tiếng kim loại mảnh để không bị khựng retention trên Shorts.
+  - *Khoảng lặng 2 (~Pha 4, khoảng giây 100–102):* Giữ khoảng lặng sâu **`1,5 giây`** (nền **−36 dB**) ngay sau khi thừa nhận khoảng trống lịch sử `U-01` và lật sang nhận thức cốt lõi (*tên người mất đi, biểu tượng còn lại*) trước khi vào Pha 5 nén gọn.
 
 ---
 
@@ -129,7 +129,7 @@
 - **Ba điểm neo giác quan (`Sensory Anchors`):**
   1. Bề mặt thép rèn xám mờ có gờ sống giữa sắc cạnh dọc lưỡi `19,1 cm`.
   2. Lớp ngà ngả màu thời gian ôm lấy các mảnh vỏ bào ngư xanh biếc bắt sáng ở hàm gấu và mắt cá.
-  3. Sợi dây da mòn sờn gắn bên hông tay cầm quấn sợi sẫm màu — dấu vết vật lý nhắc tới việc con dao từng được mang theo bên mình.
+  3. Sợi dây da mòn sờn gắn bên hông tay cầm quấn sợi sẫm màu — dấu vết vật lý gắn với truyền thống đeo dao trong bao da treo trước ngực (`F-02`, `F-05`, giữ ranh giới `U-01`).
 - **Kiểm tra mô phỏng khán giả quốc tế xem lần đầu (`[RULE-03-COLD-VIEWER]`):**
   - *Giải mã địa lý – sinh thái:* Chỉ dùng **1 vùng bản đồ duyên hải Đông Nam Alaska** ngay khi nhắc người Tlingit để gỡ định kiến "da đỏ vùng thảo nguyên", giải thích tự nhiên sự có mặt của vỏ bào ngư biển và cá trên dao.
   - *Kiểm soát tải nhận thức (`D3`):* Trong 120 giây bản ngắn tiếng Anh, chỉ giữ **2 thuật ngữ bản địa cốt lõi** (*Tlingit* và *gwálaa*), còn khái niệm biểu tượng gia tộc được giải thích trực tiếp theo chức năng (huy hiệu dòng tộc / di sản gia tộc) mà không ép người xem ghi nhớ *at.óow* hay *koo.éex'*.
@@ -143,7 +143,7 @@
 - [x] `[QG3-CRIT-1]` Đủ 6 module đạo diễn chi tiết, bám 1 mạch chuyện duy nhất (`short/en`, ~120s), không chứa lời thoại hay câu dẫn nguyên văn.
 - [x] `[QG3-CRIT-2]` Câu hỏi kịch tính giải quyết trực tiếp nghịch lý Tầng 1 giữa lưỡi thép và chuôi chạm khắc mà giữ nguyên ranh giới dè dặt `H-01` / `U-01`.
 - [x] `[QG3-CRIT-3]` Cân bằng hai trục (Công năng vật chất & Ý nghĩa cộng đồng) với hồ sơ con người tập thể (`[HUM-SCHEMA]`), không hư cấu tên nhân vật.
-- [x] `[QG3-CRIT-4]` Bản đồ khoảng lặng chỉ rõ 2 vị trí (~14–15,5s và ~98–100s), giữ lớp nền khoảng −36 dB tránh Dead Air.
+- [x] `[QG3-CRIT-4]` Bản đồ khoảng lặng chỉ rõ 2 vị trí (~14–15s dài `0,7–1,0s` ghép lật mặt sau và ~100–102s dài `1,5s`), giữ lớp nền khoảng −36 dB tránh Dead Air.
 - [x] `[QG3-CRIT-6]` Đã đưa ra 2 phương án thực sự khác biệt cho Module 1 (`OPT-1A`/`1B`), Module 3 (`OPT-3A`/`3B`) và Module 4 (`OPT-4A`/`4B`), đánh dấu phương án đề xuất và nêu rõ 3 điểm khác biệt so với 2 video gần nhất (`queen-trinh-thi-ngoc-truc-2026` & `southern-tour-scrolls-2026`).
 - [x] `[QG3-CRIT-7]` Đã chốt ý đồ hành động sau phim (câu hỏi mở `AX-9` + thẻ `FX-21`, chủ ý bỏ CTA theo dõi chuỗi châu Á vì là thử nghiệm nội bộ `VD-02`).
 - [ ] `[QG3-CRIT-5]` **Phê duyệt chính thức của Owner (`PASS 🔴 HG-1`)** — Chờ Owner duyệt các lựa chọn đề xuất (`OPT-1A + OPT-3A + OPT-4A`) trước khi mở Tầng 4 (`04_STORY_ARCHITECTURE.md`).
