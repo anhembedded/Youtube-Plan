@@ -64,7 +64,7 @@ If you spot any historical detail we can state more accurately, please share a p
 
 ## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
 
-- **Đối với bản ngắn (9:16 Shorts / Reels):** Dùng trực tiếp khung đầu `short/preview/S01_preview.jpg` (hoặc xuất frame từ giây `0.5 s` của `VA-01` cận cảnh đầu gấu ngà & bào ngư xanh, không chèn thêm chữ hộp để giữ sự tĩnh và trung thực của ảnh bảo tàng).
+- **Đối với bản ngắn (9:16 Shorts / Reels):** Đã xuất ảnh bìa **[`cover_9x16.jpg`](cover_9x16.jpg)** (`1080×1920`, `319.9 KB`, chụp thật `VA-01` CMA `1916.720 (CC0)`, không che mặt gấu ngà & dải bào ngư xanh, chữ trơn `Source Serif 4`: *"IVORY & SHELL. / 19 CM OF STEEL."*, nhãn *"TLINGIT · CLEVELAND MUSEUM OF ART"*, dòng nguồn góc dưới trái trong safe zone).
 - **Đối với bản dài (16:9):** Không áp dụng (`VD-04` chỉ làm bản ngắn `short/en`).
 
 ## 6. CTA và màn hình kết

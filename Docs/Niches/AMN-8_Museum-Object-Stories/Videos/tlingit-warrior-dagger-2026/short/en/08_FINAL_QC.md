@@ -55,7 +55,7 @@
 - [x] Đạo đức giữ chân `[PLAT-RETENTION]`: Tiêu đề, hook mở (`0–3 s`: ngà – bào ngư xanh – thép, không nhãn bảo tàng) và phần câu hỏi mở tuân thủ ranh giới bằng chứng (`F-01`..`F-06`, `I-01`..`I-02`, `H-01`, `U-01`); bỏ hẳn chữ *"Warrior"* chưa có căn cứ (`VD-02`).
 - [x] Phần mô tả ([`Publish-Pack.md`](publish/Publish-Pack.md)) chứa đầy đủ danh mục nguồn bảo tàng & học thuật (`SRC-472`..`SRC-475`), khai báo minh bạch giọng AI (`D-033`, `D-127`), và **chỉ giữ ranh giới thử nghiệm nội bộ (`Independent experimental draft`, không đăng lên `@objectsofasia` per `VD-02`)**.
 - [x] Bình luận ghim nguồn và câu hỏi mở đã chuẩn bị trong `Publish-Pack.md` (giữ đúng ranh giới thử nghiệm).
-- [x] Ảnh đại diện / khung đầu (`short/preview/S01_preview.jpg` & `S07`/`S10` đã cập nhật) sạch chữ, giữ đúng vùng an toàn 9:16.
+- [x] Ảnh bìa (`9:16` Shorts/Reels) đã xuất và kiểm tra trực quan tại [`publish/cover_9x16.jpg`](publish/cover_9x16.jpg) (`1080×1920`, không che chi tiết chuôi ngà & bào ngư xanh, chuẩn safe zone).
 
 ---
 
