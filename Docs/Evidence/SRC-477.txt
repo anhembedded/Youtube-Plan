@@ -1,12 +1,12 @@
 SRC-477: Tổng hợp tư liệu sơ cấp & chuyên khảo sử học về Công quản Thuốc phiện Đông Dương (Régie de l'opium), triều Nguyễn và Luật cấm năm 1916 tại chính quốc Pháp (tra cứu và đối chiếu ngày 2026-11-25):
 
-1. Chantal Descours-Gatin (1992), *Quand l'opium finançait la colonisation de l'Indochine : L'élaboration de la régie générale de l'opium (1860 à 1914)*, Paris: L'Harmattan, 292 tr.
+1. Chantal Descours-Gatin (1992), *Quand l'opium finançait la colonisation en Indochine : L'élaboration de la régie générale de l'opium (1860 à 1914)*, Paris: L'Harmattan, 292 tr. (đối chiếu qua OFDT / Theses.fr / Cairn.info ngày 2026-11-26).
    - Ghi nhận: Toàn quyền Paul Doumer (nhậm chức 1897) lập Ngân sách Chung Đông Dương (Budget général de l'Indochine) năm 1898, dựa vào ba nguồn thu độc quyền (rượu, muối, thuốc phiện).
-   - Tỷ trọng ngân sách: Thuốc phiện đóng góp khoảng 20%–25% (có giai đoạn vượt 30%) tổng thu Ngân sách Chung Đông Dương cuối TK 19 – đầu TK 20 (giai đoạn Nam Kỳ trước đó từng chiếm tới ~1/3 tổng thu vùng / 50%–75% thuế gián thu).
+   - Tỷ trọng ngân sách: Các phân tích tổng hợp từ công trình này ghi nhận nguồn thu công quản thuốc phiện đóng góp thường xuyên khoảng 20%–25% (tương đương ~1/4; ví dụ đầu thập niên 1900 đạt ~7–8 triệu piastres trên tổng Ngân sách Chung ~27–32 triệu piastres, có giai đoạn vượt 30%) tổng thu Ngân sách Chung Đông Dương cuối TK 19 – đầu TK 20. *(Lưu ý phạm vi trích dẫn: đây là tỷ trọng trên Ngân sách Chung liên bang, không phải tổng gộp các ngân sách địa phương; số trang in cụ thể trong sách 1992 chưa đối chiếu trực tiếp từ bản in giấy.)*
 
-2. Philippe Le Failler (2001), *Monopole et prohibition de l'opium en Indochine : le pilori des chimères*, Paris: L'Harmattan (và đối chiếu qua Cambridge University Press / OpenEdition Journals).
+2. Philippe Le Failler (2001), *Monopole et prohibition de l'opium en Indochine : le pilori des chimères*, Paris: L'Harmattan (và luận án *Le mouvement international anti-opium et l'Indochine, 1906-1940*; đối chiếu qua EFEO / SUDOC / Cairn.info / OpenEdition Journals ngày 2026-11-26).
    - Cơ chế: Công quản Thuốc phiện (Régie générale de l'opium) kiểm soát từ khâu nhập khẩu, tinh chế công nghiệp tại Nhà máy thuốc phiện Sài Gòn (Manufacture d'opium de Saigon, đường Paul Blanchy) đến mạng lưới phân phối qua các tiệm hút có môn bài.
-   - Giai đoạn muộn: Đến năm 1938, nguồn thu thuốc phiện vẫn chiếm khoảng 15% tổng thu thuế thuộc địa Đông Dương.
+   - Tỷ trọng & giai đoạn muộn: Xác nhận nguồn thu độc quyền thuốc phiện chiếm tỷ trọng lớn (thường đánh giá từ 15% đến trên 30% tùy giai đoạn nửa đầu TK 20) trong Ngân sách Chung Đông Dương dùng để bảo lãnh trái phiếu hạ tầng; đến năm 1938 vẫn chiếm khoảng 15% tổng thu thuế thuộc địa.
 
 3. Luật ngày 12/07/1916 tại chính quốc Pháp (*Loi du 12 juillet 1916 concernant l'importation, le commerce, la détention et l'usage des substances vénéneuses, notamment l'opium, la morphine et la cocaïne*, đối chiếu qua Criminocorpus / OFDT / Université du Mans):
    - Lần đầu thiết lập khung pháp lý cấm đoán nghiêm ngặt chất ma túy ("stupéfiants") tại Pháp chính quốc, cấm buôn bán/tàng trữ trái phép và xử phạt tội "sử dụng tập thể" (usage en société) tại các tiệm hút.

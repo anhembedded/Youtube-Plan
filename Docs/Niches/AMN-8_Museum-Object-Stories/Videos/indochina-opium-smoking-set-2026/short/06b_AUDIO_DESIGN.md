@@ -105,7 +105,7 @@
 | Kênh âm thanh | Mức âm lượng chuẩn (Target Level) | Thiết lập xử lý & Kiểm định |
 | :--- | :--- | :--- |
 | **Giọng đọc (Voiceover)** | `-14 LUFS`, True Peak `<= -1.0 dBFS` | EQ cắt trầm `< 80 Hz`, De-ess, nén nhẹ giữ độ rõ trên loa điện thoại; `c2pa = 0` (`CH-8`) |
-| **Nhạc nền (BGM)** | `-6 dB` dưới giọng đọc (`bed_default_db: 6.0` trong `pack.json`) | Sidechain Ducking mượt; đổi cue tại `0:51` & `1:31` + `BGM-12` tách riêng qua `S25` |
+| **Nhạc nền (BGM)** | `-6 dB` dưới giọng đọc (`bed_default_db: 6.0` trong `pack.json`) | Sidechain Ducking mượt; đổi cue tại `0:54` (`BGM-09`) & `1:36` (`BGM-12`) + tách riêng qua `S25` |
 | **Môi trường (Ambience)** | `-36 dBFS` liên tục (`SFX-25`) | Giữ nền liên tục trong `S23` (`1.0 s` lặng) và `S25`, không Dead Air |
 | **Hiệu ứng (SFX)** | Mức chuẩn kho (`-30 dB` đến `-18 dB` + `sfx_gain_db: 6.0` từ `pack.json`) | Cắt trùng dải `1–3 kHz` của giọng đọc; `check_stock.py` đạt `0` lỗi |
 | **Tổng thể xuất bản (Master)** | **`-14 LUFS (±1.0 LUFS)`** | **True Peak `<= -1.0 dBFS`** (chuẩn phát sóng TikTok / Shorts / Reels) |

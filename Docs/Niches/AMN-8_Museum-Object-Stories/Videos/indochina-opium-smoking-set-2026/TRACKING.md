@@ -12,8 +12,8 @@
 | Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (PASS / REVISE / BLOCKED) | Ngày hoàn thành | Ghi chú & Biên bản |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [`Object-Pool/Vietnam.md`](../../Research/Object-Pool/Vietnam.md) (`VN-18`) | Biên tập | 🟢 PASS | 2026-11-25 | Owner chốt `VN-18` (Short `vi`, TikTok trước) |
-| **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên kịch | 🟢 PASS | 2026-11-25 | Đủ `QG1-CRIT-1..6`, chốt `SHORT-ONLY` (`VD-01`, `VD-02`) |
-| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | 🟢 PASS | 2026-11-25 | Đủ `11` mệnh đề (`F/I/H/U`), `5` ảnh `CC0` trong `assets/` + `VA-06`, lưu `SRC-476`/`SRC-477`; sẵn sàng sang Tầng 3 (`design-director-blueprint`) |
+| **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên kịch | 🟢 PASS | 2026-11-26 | Đủ `QG1-CRIT-1..6`, chốt `SHORT-ONLY` (`VD-01`, `VD-02`), khóa phạm vi `Budget général` cho Tiêu đề A |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | 🟢 PASS | 2026-11-26 | Đủ `11` mệnh đề (`F/I/H/U`), khóa phạm vi `F-06` (`Budget général` + trích dẫn Descours-Gatin 1992 & Le Failler 2001 trong `SRC-477.txt`), `5` ảnh `CC0` trong `assets/` + `VA-06` |
 
 ---
 
@@ -23,7 +23,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản ngắn VI (`short/vi`)** | 🟢 PASS (`HG-1`, 2026-11-25) | 🟢 PASS (2026-11-25) | 🟢 PASS (`1B + AI`, 2026-11-25) | 🟢 PASS (`Owner duyệt`, 2026-11-26) | 🟡 Đang phản biện độc lập 5 vai | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn VI (`short/vi`)** | 🟢 PASS (`HG-1`, 2026-11-25) | 🟢 PASS (2026-11-25) | 🟢 PASS (`1B + AI`, 2026-11-26) | 🟢 PASS (`ERR-01..10`, 2026-11-26) | 🟢 PASS (`QG-7`, 2026-11-26) | 🟢 PASS (`OK duyẹt`, 2026-11-26) | 🟡 Đang triển khai Tầng 8 | ⚪ Pending |
 | **Biến thể khác (`short/en`, `long/*`)** | ⚪ N/A (`SHORT-ONLY`, `VD-01`) | — | — | — | — | — | — | — |
 
 ---
@@ -40,6 +40,7 @@
 | Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
 | 2026-11-25 | `short/vi` | `QG-2` | `QG-1` | Rà soát phản biện Tầng 1 phát hiện rủi ro bộ lọc TikTok ở ảnh người cầm tẩu (`VA-04`), lệch thông số nhịp V3 Short (`AX-3`, `AX-5`, `AX-12`), lỗi đếm ký tự tiêu đề và thiếu cờ `[PROVISIONAL]` cho tỷ lệ `1/4 ngân sách` | Cập nhật `01_EDITORIAL_DIRECTION.md` (cấm chiếu thao tác hút, đồng bộ nhịp `1.5–3.5 s` / `3–5 s`, sửa tiêu đề B `49` ký tự, thêm điểm mù nhập khẩu–nấu Sài Gòn) và đồng bộ lại `02_SOURCE_DOSSIER.md` (hạn chế `VA-04`, gắn cờ `[PROVISIONAL]` trên `F-06`) | 🟢 `QG-1` & `QG-2` PASS lại |
+| 2026-11-26 | `short/vi` | `QG-7` | `QG-2`, `QG-5`, `QG-6` | Phản biện Tầng 7 (`🟡 REVISE`) ghi nhận `ERR-01`..`ERR-10` (mép `TONKIN` & vỡ cột `S05`, hộp `FX-20` vi phạm `D-121`, bản đồ `S11`/`S14` đè chữ, sai crop `S01`/`S03`/`S06`/`S10`/`S12`/`S18`/`S20`, gán nhầm `CC0` ở `S16`, phạm vi `F-06` & câu `B06`, `[H-01]` câu 1 `B01`, `y=0.79` ở `S24` & HTML `Beat Bnn`) | Đối chiếu chéo nguồn học thuật Descours-Gatin (1992) & Le Failler (2001) khóa phạm vi `F-06` trên *Budget général* (`SRC-477.txt`, `01`, `02`, `03`); sửa `B01`/`B06` & chuẩn hóa tiêu đề `Beat Bnn` trong `05` & `05b` (`11/11 PASS`, `0 REVIEW`); sửa bảng `06`/`06b`, kết xuất lại `25/25` ảnh `preview/` (`3840×2560` crop chuẩn xác) và xuất lại `06_VISUAL_STORYBOARD_review.html` sạch lỗi | 🟢 `QG-2`, `QG-5`, `QG-6` & `QG-7` PASS (trình `HG-2`) |
 
 ---
 

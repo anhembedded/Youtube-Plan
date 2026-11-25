@@ -58,7 +58,7 @@
 ### Module 2: Chuyển hóa Khán giả, Cầu nối Đóng gói & Đường cong Nhịp điệu (`Packaging Bridge & Pacing Arc`)
 <!-- REQUIRED: PACKAGING_BRIDGE, AUDIENCE_TRANSFORMATION, ARC_MAPPING, CTA_PLAN -->
 - **Cầu nối Đóng gói → Mở đầu (`Packaging-to-Opening Bridge`, `[RULE-03-OPENING-HOOK]`):**
-  - *Đóng gói đã chọn từ Tầng 1:* Tiêu đề A `Bộ đồ tưởng để pha trà này từng nuôi 1/4 ngân sách` `[PROVISIONAL]` và Tiêu đề B `Đồ khảm ngà, chén sứ trắng nhưng không để pha trà` (`49` ký tự).
+  - *Đóng gói đã chọn từ Tầng 1:* Tiêu đề A `Bộ đồ tưởng để pha trà này từng nuôi 1/4 ngân sách` *(đã khóa phạm vi Ngân sách Chung Đông Dương tại `QG-2`)* và Tiêu đề B `Đồ khảm ngà, chén sứ trắng nhưng không để pha trà` (`49` ký tự).
   - *Cách xác nhận ngay ở `0–3 s` đầu:* Cận cảnh đôi chén sứ trắng và khay chạm hoa trên `VA-01` (khớp ngay hình dung "bộ đồ trà" ở tiêu đề) rồi kéo lộ ống trúc bịt ngà và ngọn đèn thủy tinh; **không** đọc mã `LSb.38536` hay tên bảo tàng trong `0–15 s` đầu, lùi định danh nhanh hiện vật về `5–10 s`.
 - **Sự chuyển hóa của người xem (Before → After):**
   - *Trước khi xem (`Default Viewer Belief`):* Tưởng bộ đồ trà cổ đẹp mắt, hoặc mặc định thuốc phiện thời xưa chỉ là tệ nạn buôn lậu tự phát của cá nhân.

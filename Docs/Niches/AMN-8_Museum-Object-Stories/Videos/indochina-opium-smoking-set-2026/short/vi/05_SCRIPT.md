@@ -49,23 +49,24 @@
 
 ### `PHASE-1`: Visual & Paradox Interrupt (`0:00 – 0:15`)
 
-#### Beat `B01` (`0:00 – 0:15`, `15 s`) — Chọc thẳng tâm lý né tránh (`Mở đầu 1B`)
+#### Beat `B01` (0:00 - 0:15) — Chọc thẳng tâm lý né tránh (`15 s`, `Mở đầu 1B`)
 - **Tín hiệu hình ảnh (Visual Cue):** Macro đôi chén sứ trắng và khay kim loại chạm hoa trên `VA-01`, rồi lùi khung lộ rõ ống trúc bịt ngà vắt ngang phía trên (`0` chữ hành chính, `0` mã số).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng chạm khẽ của sứ/kim loại ở `0–2 s` (*Sonic Hook*), nền nhạc mộc trầm lạnh vào khẽ.
 - **Lời dẫn (Narration):**
-  > Người ta hay né món này khi nhắc về lịch sử. [H-01] Chỉ vì trên khay là chén sứ trắng, còn vắt ngang lại là ống thuốc phiện. [F-01][F-02] Nhưng cứ né đi, bạn sẽ bỏ lỡ một vụ làm ăn hợp pháp. [F-05]
+  > Người ta hay né món này khi nhắc về lịch sử. Chỉ vì trên khay là chén sứ trắng, còn vắt ngang lại là ống thuốc phiện. [F-01][F-02] Nhưng cứ né đi, bạn sẽ bỏ lỡ một vụ làm ăn hợp pháp. [F-05]
+  *(Ghi chú biên tập câu 1 `B01`: câu dẫn quan điểm người kể theo `VD-03`/`VD-04` và `CH-17`, không chứa dữ kiện lịch sử mới nên không gắn mã `[H-01]`.)*
 
 ---
 
 ### `PHASE-2`: ID & Lock-In Context (`0:15 – 0:39`)
 
-#### Beat `B02` (`0:15 – 0:24`, `9 s`) — Giải phẫu đủ bộ & Khóa bán công khai
+#### Beat `B02` (0:15 - 0:24) — Giải phẫu đủ bộ & Khóa bán công khai (`9 s`)
 - **Tín hiệu hình ảnh (Visual Cue):** Mở sang toàn cảnh bộ hiện vật trong tủ kính trên `VA-02`, lướt từ đầu ngà ống tẩu sang chụp đèn thủy tinh cao cổ, hộp tròn và tiêm nạo kim loại.
 - **Tín hiệu âm thanh (Audio Cue):** Giữ nhịp nhạc đều, gọn; không để khoảng trống.
 - **Lời dẫn (Narration):**
   > Kèm đèn thủy tinh và tiêm nạo. [F-01][F-02] Cả bộ này từng là một phần của hệ thống kinh doanh có phép thời Pháp thuộc. [F-01][F-05]
 
-#### Beat `B03` (`0:24 – 0:39`, `15 s`) — Bằng chứng cạnh ấm trà (`1914–1917`)
+#### Beat `B03` (0:24 - 0:39) — Bằng chứng cạnh ấm trà `1914–1917` (`15 s`)
 - **Tín hiệu hình ảnh (Visual Cue):** Cắt từ `VA-02` sang ảnh màu Hà Nội `1914–1917` (`VA-03`, gắn nhãn nhỏ *"Hà Nội, 1914–1917"*), đẩy cận vào ngọn đèn thủy tinh đang cháy cạnh ấm trà sứ hoa lam trên sập gỗ (tuyệt đối không chiếu người cầm tẩu).
 - **Tín hiệu âm thanh (Audio Cue):** `SFX-01` chuyển cảnh nhẹ; giọng đọc sắc, giữ nhịp dứt khoát ở câu chốt cuối beat.
 - **Lời dẫn (Narration):**
@@ -75,31 +76,31 @@
 
 ### `PHASE-3`: Evidence Turns & Late Reversal (`0:39 – 1:49`)
 
-#### Beat `B04` (`0:39 – 0:54`, `15 s`) — Chuỗi nhập khẩu & Chế biến Sài Gòn (`1898`)
+#### Beat `B04` (0:39 - 0:54) — Chuỗi nhập khẩu & Chế biến Sài Gòn `1898` (`15 s`)
 - **Tín hiệu hình ảnh (Visual Cue):** Chuyển sang đồ họa chuỗi cung ứng `VA-06` (`Ấn Độ / Vân Nam → Sài Gòn → Tiệm có giấy phép`) rồi cắt sang ảnh màu bộ khay bạc nhà giàu `VA-05` (*"Hà Nội, 1914–1917"*).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng điểm dữ kiện nhẹ `SFX-02` khi hiện điểm Sài Gòn.
 - **Lời dẫn (Narration):**
   > Từ năm một nghìn tám trăm chín mươi tám, chính quyền lập chế độ công quản độc quyền. [F-05] Nguyên liệu được thu mua từ Ấn Độ và Vân Nam. [F-05] Đưa về Sài Gòn chế biến, rồi phân phối qua các tiệm có giấy phép. [F-05]
 
-#### Beat `B05` (`0:54 – 1:09`, `15 s`) — Mid-Shift Re-hook: Luật `1916` ở Paris vs. Đông Dương
+#### Beat `B05` (0:54 - 1:09) — Mid-Shift Re-hook: Luật `1916` ở Paris vs. Đông Dương (`15 s`)
 - **Tín hiệu hình ảnh (Visual Cue):** Cắt sang bản đồ đối chiếu Pháp chính quốc và Đông Dương trên `VA-06` (mốc `12/07/1916`, tự hiểu khi tắt tiếng), đối lập hai trạng thái *"Cấm ở chính quốc"* ↔ *"Mở tại thuộc địa"*.
 - **Tín hiệu âm thanh (Audio Cue):** BGM hạ nhẹ dải cao, chuyển sang lớp cello/trầm lạnh hơn ở điểm bẻ góc.
 - **Lời dẫn (Narration):**
   > Nhìn sang nước Pháp cùng lúc ấy. [F-07] Giữa năm một nghìn chín trăm mười sáu, chính quốc cấm thẳng tay. [F-07] Tàng trữ bị phạt, tụ tập hút bị bắt. [F-07] Đạo đức ở Paris là một chuyện. [F-07][I-01] Quầy bán ở Đông Dương lại là chuyện khác. [F-07][I-01]
 
-#### Beat `B06` (`1:09 – 1:24`, `15 s`) — Con số Ngân sách Chung Đông Dương
+#### Beat `B06` (1:09 - 1:24) — Con số Ngân sách Chung Đông Dương (`15 s`)
 - **Tín hiệu hình ảnh (Visual Cue):** Thẻ số liệu ngân sách `VA-06` nhảy rõ `20%–25%` (mốc đỉnh `>30%`), xen cắt nhanh cận cảnh bộ tiêm nạo kim loại và hộp tròn trên `VA-01`.
 - **Tín hiệu âm thanh (Audio Cue):** Nhấn nhẹ nhịp ở con số tỷ trọng ngân sách.
 - **Lời dẫn (Narration):**
-  > Câu trả lời thường chẳng phức tạp lắm. [I-01] Là tiền. [I-01] Theo sử gia Philippe Le Failler, đầu thế kỷ hai mươi, thuốc phiện gánh khoảng một phần tư ngân sách Đông Dương. [F-06][I-01] Có lúc vượt ba mươi phần trăm. [F-06]
+  > Câu trả lời thường chẳng phức tạp lắm. [I-01] Là tiền. [I-01] Theo sử gia Chantal Descours-Gatin, thuốc phiện từng gánh khoảng một phần tư ngân sách chung Đông Dương. [F-06] Đầu thế kỷ hai mươi, có lúc vượt ba mươi phần trăm. [F-06]
 
-#### Beat `B07` (`1:24 – 1:36`, `12 s`) — Đối chứng `1945` & Khoảng trống bảo tàng
+#### Beat `B07` (1:24 - 1:36) — Đối chứng `1945` & Khoảng trống bảo tàng (`12 s`)
 - **Tín hiệu hình ảnh (Visual Cue):** Cận cảnh bộ đồ bạc trên `VA-05` rồi trở về `VA-02` lộ mã kiểm kê `LSb.38536` sơn trắng trên thân ống tẩu, kèm thẻ nhãn trích mốc `02/09/1945`.
 - **Tín hiệu âm thanh (Audio Cue):** BGM lặng dần về lớp tối giản chuẩn bị vào cú chốt cuối.
 - **Lời dẫn (Narration):**
   > Tuyên ngôn Độc lập năm một nghìn chín trăm bốn mươi lăm gọi thẳng đây là thứ làm suy nhược nòi giống. [I-02] Nhưng bộ bàn đèn này không kể nhiều về người hút. [U-01]
 
-#### Beat `B08` (`1:36 – 1:49`, `13 s`) — Đỉnh giải mã (`[PAYOFF-Q1]`) + Khoảng lặng `1.0 s`
+#### Beat `B08` (1:36 - 1:49) — Đỉnh giải mã (`[PAYOFF-Q1]`) + Khoảng lặng `1.0 s` (`13 s`)
 - **Tín hiệu hình ảnh (Visual Cue):** Toàn cảnh rõ nét bộ bàn đèn `VA-01` trên nền tối bảo tàng `#111215`, giữ khung tĩnh có chuyển động đẩy chậm vào trung tâm khay trong khoảng lặng `1.0 s`.
 - **Tín hiệu âm thanh (Audio Cue):** Chốt câu cuối dứt khoát, rồi thả **Khoảng lặng `1.0 s`** (`-36 dB` room tone, *duy nhất trong video*).
 - **Lời dẫn (Narration):**
@@ -109,7 +110,7 @@
 
 ### `PHASE-4`: Punch Exit & Profile Card (`1:49 – 2:00`)
 
-#### Beat `B09` (`1:49 – 2:00`, `11 s`) — Câu hỏi xem lại chi tiết & Thẻ hồ sơ im lặng `FX-21`
+#### Beat `B09` (1:49 - 2:00) — Câu hỏi xem lại chi tiết & Thẻ hồ sơ im lặng `FX-21` (`11 s`)
 - **Tín hiệu hình ảnh (Visual Cue):** `7.5 s` đầu lướt nhanh qua các món trên `VA-01`, rồi chuyển sang `3.5 s` **Thẻ hồ sơ bảo tàng hai lớp `FX-21`** (Lớp trên: *Bộ Bàn đèn Thuốc phiện · Gỗ, kim loại, sứ, thủy tinh · Thế kỷ 20 · Bảo tàng Lịch sử Quốc gia · `LSb.38536`*; Lớp dưới: *Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI · Theo dõi để đọc tiếp những cổ vật thật trong bảo tàng*).
 - **Tín hiệu âm thanh (Audio Cue):** Đọc gọn câu hỏi trong `7.5 s` đầu; **`3.5 s` cuối thẻ `FX-21` giữ im lặng không lời đọc, không SFX** (`D-156`), chỉ hạ êm BGM + room tone.
 - **Lời dẫn (Narration):**

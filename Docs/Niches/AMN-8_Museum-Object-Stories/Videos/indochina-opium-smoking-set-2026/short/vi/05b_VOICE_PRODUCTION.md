@@ -29,7 +29,8 @@
 
 | Từ ngữ gốc trong kịch bản | Cách viết / Đọc chuẩn tiếng Việt | Chuẩn quốc tế / Ý nghĩa | Ghi chú & Ngữ cảnh |
 | :--- | :--- | :--- | :--- |
-| `Philippe Le Failler` | `Phi-líp Lơ Phai-dơ` (hoặc `Phi-líp Lơ Phây-ơ` tùy giọng TTS; kiểm ở `audio_dry_run`) | `/fi.lip lə fa.je/` | Sử gia tác giả *Monopole et prohibition de l'opium en Indochine* (`F-06`, `I-01`) |
+| `Chantal Descours-Gatin` | `San-tan Đê-cua Ga-tanh` (kiểm phát âm ở `audio_dry_run`) | `/ʃɑ̃.tal de.kuʁ ga.tɛ̃/` | Sử gia tác giả *Quand l'opium finançait la colonisation en Indochine* (`1992`, `F-06`) |
+| `Philippe Le Failler` | `Phi-líp Lơ Phai-dơ` (hoặc `Phi-líp Lơ Phây-ơ` tùy giọng TTS; kiểm ở `audio_dry_run`) | `/fi.lip lə fa.je/` | Sử gia tác giả *Monopole et prohibition de l'opium en Indochine* (`2001`, `F-06`, `I-01`) |
 | `Paris` | `Pa-ri` (kiểm phát âm ở `audio_dry_run`; giữ viết `Paris` trong bản đọc nếu TTS đọc tự nhiên đúng) | `/pa.ʁi/` | Thủ đô chính quốc Pháp (`F-07`) |
 | `công quản` | `công quản` (nhấn rõ thanh hỏi, tránh nghe nhầm `"công quán"`) | Cơ quan độc quyền thuộc địa (*Régie*) | Thuật ngữ hành chính thời Pháp thuộc (`F-05`) |
 | `môn bài` | `môn bài` | Giấy phép kinh doanh/bán lẻ có đóng thuế | Tránh đọc lướt thành `"một bài"` (`F-05`) |
@@ -72,7 +73,7 @@
 > Nhìn sang nước Pháp cùng lúc ấy. Giữa năm một nghìn chín trăm mười sáu, chính quốc cấm thẳng tay. Tàng trữ bị phạt, tụ tập hút bị bắt. Đạo đức ở Paris là một chuyện. Quầy bán ở Đông Dương lại là chuyện khác.
 
 > **B06 (`1:09 – 1:24`):**
-> Câu trả lời thường chẳng phức tạp lắm. Là tiền. Theo sử gia Phi-líp Lơ Phai-dơ, đầu thế kỷ hai mươi, thuốc phiện gánh khoảng một phần tư ngân sách Đông Dương. Có lúc vượt ba mươi phần trăm.
+> Câu trả lời thường chẳng phức tạp lắm. Là tiền. Theo sử gia San-tan Đê-cua Ga-tanh, thuốc phiện từng gánh khoảng một phần tư ngân sách chung Đông Dương. Đầu thế kỷ hai mươi, có lúc vượt ba mươi phần trăm.
 
 > **B07 (`1:24 – 1:36`):**
 > Tuyên ngôn Độc lập năm một nghìn chín trăm bốn mươi lăm gọi thẳng đây là thứ làm suy nhược nòi giống. Nhưng bộ bàn đèn này không kể nhiều về người hút.
@@ -93,6 +94,6 @@
 
 ## 5. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
 - [x] Chủ sở hữu (`Nathan Tran`) đã chọn Mở đầu `1B` và phương án **Giọng đọc AI** (`VD-04`, 2026-11-25).
-- [ ] Xuất tệp giọng AI (`ElevenLabs`) sau `HG-2` để kiểm tra phát âm tên `Phi-líp Lơ Phai-dơ`, `Paris` và nhịp `~165–170` âm tiết/phút.
+- [ ] Xuất tệp giọng AI (`ElevenLabs`) sau `HG-2` để kiểm tra phát âm tên `San-tan Đê-cua Ga-tanh`, `Paris` và nhịp `~165–170` âm tiết/phút.
 - [ ] Không bị nuốt âm hoặc vấp nhịp ở các câu chốt ngắn `S`.
 - [ ] Tệp giọng sẵn sàng phối thử cùng `BGM` trầm lạnh và `SFX` ở bước dựng.
