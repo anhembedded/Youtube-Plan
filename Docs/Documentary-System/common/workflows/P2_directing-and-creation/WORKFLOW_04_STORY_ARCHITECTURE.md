@@ -39,10 +39,10 @@ Rule types: every rule below is a MUST, meaning integrity or process that can be
      - `SEQ-04` Climax & Epiphany (70–85%): The cognitive explosion answering the central dramatic question.
      - `SEQ-05` Resolution & Afterglow (85–100%): Settling, philosophical resonance, lasting historical impact.
    - *Short-form (9:16)* — default shape, 4 phases (seconds are indicative; a short's own length and limits come from the niche rules):
-     - `PHASE-1` Visual & Paradox Hook (0–3 s): Anomalous historical visual + cognitive paradox in the opening line.
-     - `PHASE-2` Retention & Stakes (3–15 s): Surprising contextual detail, why this matters.
-     - `PHASE-3` Reversal & Twist (15–45 s): Flip assumptions, decode the core truth.
-     - `PHASE-4` Resolution & Seamless Loop (45–60 s): Philosophical close looping cleanly into the opening.
+     - `PHASE-1` Visual & Paradox Hook (0–3 s): Immediate anomalous visual or material contradiction on screen (*Quiet Pattern Interrupt*); do NOT place museum-label / encyclopedia identification here.
+     - `PHASE-2` Identification & Progressive Context (3–15 s, or expanded per niche short length): Reveal full object/historical identity after the 0–3 s interrupt (~5–10 s), then unlock context progressively (`Surface → Context → Insight`) rather than withholding all explanatory context until ~80% runtime.
+     - `PHASE-3` Reversal & Twist (middle to ~80%): Flip assumptions, surface evidence limits or counter-perspectives, decode the core truth.
+     - `PHASE-4` Resolution & Open Resonance (~80–100%): Philosophical insight, viewer question/CTA per Blueprint Module 2, and archival profile card.
 2. **Establish Sequence Transitions.** Define the sensory pivot between sequences (sound drop, visual contrast, tempo shift).
 3. **Construct the Beat Sheet.** Deconstruct each sequence into beats (typically 10 to 45 seconds):
    - Beat Code: `B01`, `B02`, `B03`...

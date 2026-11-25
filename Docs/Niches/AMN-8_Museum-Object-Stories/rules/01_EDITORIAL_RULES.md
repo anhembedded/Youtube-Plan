@@ -30,8 +30,8 @@
 
 ## 2. Tiêu chuẩn Câu hỏi Mở & Cấu trúc Trải nghiệm (`AX-1` đến `AX-12`)
 
-- **2 giây đầu (`AX-1`):** Nêu bật ngay lý do dừng lại bằng một câu hỏi hoặc chi tiết thị giác kỳ lạ ngay trên hiện vật đang chiếu.
-- **Giữ bí ẩn (`AX-2`):** Câu hỏi trọng tâm được dẫn dắt và giữ nhiệt tới 80% thời lượng, không hé lộ đáp án quá sớm.
+- **2 giây đầu (`AX-1` — *Quiet Pattern Interrupt*, chống mở bài kiểu nhãn bảo tàng):** Mở 0–3 giây đầu bằng một **nghịch lý vật chất hoặc chi tiết thị giác kỳ lạ nhìn thấy ngay trên hiện vật đang chiếu**, tuyệt đối không mở đầu bằng câu định danh hành chính kiểu nhãn bảo tàng (*"Đây là hiện vật X ở bảo tàng Y, năm Z"*). Phần định danh hiện vật/văn hóa lùi về sau cú ngắt tò mò (khoảng giây 5–10); đồng thời **chính câu mở 0–3s cũng phải giữ đúng ranh giới bằng chứng** (`02_SOURCE_DOSSIER.md`), cấm gài giả định chủ nhân hay mục đích sử dụng chưa chứng minh vào câu hook.
+- **Giữ bí ẩn & nhịp mở khóa (`AX-2`):** Câu hỏi trọng tâm giữ nhiệt tới phần giải mã và không có đoạn nghe như kết thúc trước ~80% thời lượng; riêng với bản ngắn ~2 phút, mở khóa thông tin dần theo 3 nhịp (`Surface → Context → Insight`) thay vì giữ kín toàn bộ bối cảnh đến tận ~80%.
 - **Nhịp độ đổi mới (`AX-3`):** Cứ mỗi 15–20 giây phải có một phát hiện mới, một chi tiết phóng đại macro, hoặc một chiều kích bối cảnh mới.
 - **Khoảnh khắc kinh ngạc (`AX-4`):** Đem lại cảm xúc ngỡ ngàng trước kỹ nghệ chế tác tinh xảo hoặc tuổi đời cổ xưa của hiện vật.
 - **Kết thúc có bài học mang về (`AX-7`):** Giúp người xem mang về một lăng kính chiêm nghiệm nhân sinh sâu sắc.
