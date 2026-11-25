@@ -101,7 +101,7 @@ def parse_script(lines):
             cur = None
         if cur and (l.startswith("  > ") or l.startswith("> ")):
             raw = l[4:] if l.startswith("  > ") else l[2:]
-            t = re.sub(r"\s*\[[FIHU]-[\d, FIHU\-]+\]", "", raw).strip()
+            t = re.sub(r"\s*\[[^\]]+\]", "", raw).strip()
             if t and not (t.startswith("[") and t.endswith("]")):
                 beats[cur]['text'].append(t)
     return beats, {b: c for c, b in chapters.items()}

@@ -48,13 +48,13 @@
 
 ### Phân đoạn 1: Quiet Pattern Interrupt & ID (`0:00 – 0:21`)
 
-#### Beat `B01` (`0:00 – 0:11`) — Nghịch lý trên khối ngà và lưỡi thép
-- **Tín hiệu hình ảnh (Visual Cue):** `0–3s`: Macro cận cảnh đầu gấu bằng ngà khảm vỏ bào ngư xanh biếc trên `VA-01` (chữ nguồn nhỏ: *"Real museum photograph · The Cleveland Museum of Art"*, không hiện nhãn định danh hành chính); `3–11s`: Tilt dọc thẳng xuống dọc tay cầm quấn sợi lộ toàn bộ lưỡi thép `19,1 cm`.
+#### Beat `B01` (0:00 - 0:09) — Nghịch lý trên khối ngà và lưỡi thép
+- **Tín hiệu hình ảnh (Visual Cue):** `0–3s`: Macro cận cảnh đầu gấu bằng ngà khảm vỏ bào ngư xanh biếc trên `VA-01` (chữ nguồn nhỏ: *"Real museum photograph · The Cleveland Museum of Art"*, không hiện nhãn định danh hành chính); `3–9s`: Tilt dọc thẳng xuống lộ toàn bộ lưỡi thép `19,1 cm`.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc ambient dây trầm bảo tàng vào khẽ ở mức −24 dB dưới giọng đọc.
 - **Lời dẫn (Narration):**
   > "[calm, curious] Ivory, Pacific shell, and nineteen centimeters of steel. [F-02] One object—pulled from two completely different worlds. [F-02, H-01]"
 
-#### Beat `B02` (`0:11 – 0:21`) — Định danh & Câu hỏi hai nửa đối lập
+#### Beat `B02` (0:09 - 0:21) — Định danh & Câu hỏi hai nửa đối lập
 - **Tín hiệu hình ảnh (Visual Cue):** Cắt sạch sang toàn cảnh đứng `1916.720` (`VA-01`) trên nền `#111215`, hiện dòng chữ trơn nhỏ *"Gwálaa · Tlingit · Southeast Alaska · 1916.720"*; ở `0:20.2–0:21.0` lật sang mặt sau `VA-01b` (**Khoảng lặng 1** `0,8s`).
 - **Tín hiệu âm thanh (Audio Cue):** Giữ giọng điềm tĩnh; khi lật mặt `VA-01b` đặt âm chuyển không gian mềm + tiếng kim loại rất mảnh, giữ room tone −36 dB trong `0,8s`.
 - **Lời dẫn (Narration):**
@@ -64,13 +64,13 @@
 
 ### Phân đoạn 2: Reading the Material Clues (`0:21 – 0:44`)
 
-#### Beat `B03` (`0:21 – 0:34`) — Manh mối 1: Kết cấu thép & quai dây da
+#### Beat `B03` (0:21 - 0:34) — Manh mối 1: Kết cấu thép & quai dây da
 - **Tín hiệu hình ảnh (Visual Cue):** Mặt sau `VA-01b`: soi mặt lưng phẳng của lưỡi thép rồi lật nhẹ về `VA-01` dọc gờ sống giữa, tay cầm quấn dây sẫm màu và quai dây da dài.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng kim loại cực mảnh khi camera lướt dọc gờ thép; BGM giữ nền êm −24 dB.
 - **Lời dẫn (Narration):**
   > "[observant] One side of the steel carries a central ridge; the back lies flat. [F-02] Beside the cord-wrapped grip hangs a leather strap—the kind Tlingit men wore in neck sheaths. [F-02, F-05]"
 
-#### Beat `B04` (`0:34 – 0:44`) — Manh mối 2: Đốc dao chạm khắc phía trên tay cầm
+#### Beat `B04` (0:34 - 0:44) — Manh mối 2: Đốc dao chạm khắc phía trên tay cầm
 - **Tín hiệu hình ảnh (Visual Cue):** Zoom thẳng chậm vào phần chuôi ngà `VA-01`, làm rõ đôi mắt hốc sâu của đầu gấu và phần hình người nằm bên dưới ngay phía trên phần tay cầm quấn dây.
 - **Tín hiệu âm thanh (Audio Cue):** Giữ nguyên nền ambient, không chèn SFX thừa.
 - **Lời dẫn (Narration):**
@@ -80,29 +80,29 @@
 
 ### Phân đoạn 3: Cultural Context & Changing Role (`0:44 – 1:20`)
 
-#### Beat `B05` (`0:44 – 1:05`) — Hiện vật đối chứng `1916.719`, bản đồ Alaska & *Crest*
+#### Beat `B05` (0:44 - 1:05) — Hiện vật đối chứng `1916.719`, bản đồ Alaska & *Crest*
 - **Tín hiệu hình ảnh (Visual Cue):** Hiện chiếc đối chứng `1916.719` (`VA-02` và cận ánh bào ngư `VA-02b`) kèm nhãn chữ trơn nhỏ *"Comparison object · Tlingit Dagger (1916.719) · CMA"*; ở giây `0:53` chuyển sang 1 bản đồ duyên hải Đông Nam Alaska (`VA-03`) đánh dấu vùng bờ biển Tây Bắc.
 - **Tín hiệu âm thanh (Audio Cue):** Nốt chime dịu nhẹ khi chuyển sang hiện vật đối chứng `1916.719`.
 - **Lời dẫn (Narration):**
   > "[curious, warm] A second dagger in Cleveland shows a different motif—a human face beneath what curators suggest may be a salmon. [F-03, H-01] Along Alaska's southeast coast, bears and salmon were not mere ornament. [F-05, F-06] In Tlingit culture, they link to clan crests—emblems of lineage and shared history. [F-06, I-02]"
 
-#### Beat `B06` (`1:05 – 1:20`) — Đồng, thép thương mại và sự dịch chuyển khi súng xuất hiện
-- **Tín hiệu hình ảnh (Visual Cue):** Quay lại `VA-01` cận cảnh phần cổ tiếp giáp giữa lưỡi thép và chuôi ngà; chữ trơn nhỏ *"Copper & trade steel · 18th–19th c."* khi nhắc vật liệu, rồi mở dần khung khi nói đến súng đạn.
+#### Beat `B06` (1:05 - 1:18) — Đồng, thép thương mại và sự dịch chuyển khi súng xuất hiện
+- **Tín hiệu hình ảnh (Visual Cue):** Quay lại `VA-01` & `VA-02` đối chiếu lưỡi kim loại (`FX-06`), rồi chuyển `VA-01b` với dây da đeo ngực kèm chữ trơn không hộp *"Northwest Coast · Late 19th–Early 20th C."* (`FX-07`, `D-121`).
 - **Tín hiệu âm thanh (Audio Cue):** Nhịp dây trầm nâng nhẹ chiều sâu lịch sử, vẫn giữ dưới giọng đọc −23 dB.
 - **Lời dẫn (Narration):**
   > "[steady, informative] Earlier blades used native copper before trade brought iron and steel. [F-05] As firearms reshaped conflict, Cleveland's curators note many daggers shifted toward symbols of rank. [I-01]"
 
 ---
 
-### Phân đoạn 4: Evidence Boundary & Epiphany (`1:20 – 1:47`)
+### Phân đoạn 4: Evidence Boundary & Epiphany (`1:18 – 1:47`)
 
-#### Beat `B07` (`1:20 – 1:29`) — Ranh giới trung thực (`U-01`)
+#### Beat `B07` (1:18 - 1:29) — Ranh giới trung thực (`U-01`)
 - **Tín hiệu hình ảnh (Visual Cue):** Toàn cảnh `1916.720` (`VA-01`) dịu nhẹ độ sáng nền xung quanh để tập trung vào vật thật; không hiện chữ suy diễn.
 - **Tín hiệu âm thanh (Audio Cue):** BGM lùi nhẹ xuống −27 dB nhường toàn bộ không gian cho giọng kể thẳng thắn.
 - **Lời dẫn (Narration):**
   > "[quietly, candid] Still, the museum stops short of claiming that for this blade. [H-01] No record of its maker, clan, or owner survives before nineteen sixteen. [F-04, U-01]"
 
-#### Beat `B08` (`1:29 – 1:47`) — Bùng nổ nhận thức & Khoảng lặng 2
+#### Beat `B08` (1:29 - 1:47) — Bùng nổ nhận thức & Khoảng lặng 2
 - **Tín hiệu hình ảnh (Visual Cue):** Đẩy cận mượt vào ánh xanh vỏ bào ngư trên hàm gấu (`VA-01`); từ `1:45.5–1:47.0` giữ hình êm trong **Khoảng lặng 2 (`1,5s`)**.
 - **Tín hiệu âm thanh (Audio Cue):** Dây cello trầm giữ nốt dài dịu; ở `1:45.5–1:47.0` hạ giọng và BGM về lớp room tone −36 dB trong `1,5s`.
 - **Lời dẫn (Narration):**
@@ -112,17 +112,16 @@
 
 ### Phân đoạn 5: Return & Profile Card (`1:47 – 2:00`)
 
-#### Beat `B09` (`1:47 – 1:57`) — Câu hỏi mở `AX-9`
+#### Beat `B09` (1:47 - 1:57) — Câu hỏi mở `AX-9`
 - **Tín hiệu hình ảnh (Visual Cue):** Cắt sạch về toàn cảnh `1916.720` (`VA-01`) cân giữa khung hình; chữ trơn nhỏ hiện nhẹ câu hỏi bên dưới vùng an toàn `y = 1460`.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc kết thúc vào nhẹ, giữ âm lượng −25 dB.
 - **Lời dẫn (Narration):**
   > "[calm, open] With an object like this, what says more—what it was made to do, or the meaning people placed on it?"
 
-#### Beat `B10` (`1:57 – 2:00`) — Thẻ hồ sơ bảo tàng 2 lớp (`FX-21`)
+#### Beat `B10` (1:57 - 2:00) — Thẻ hồ sơ bảo tàng 2 lớp (`FX-21`)
 - **Tín hiệu hình ảnh (Visual Cue):** Thẻ hồ sơ bảo tàng 2 lớp `FX-21` (`VA-03`): Lớp trên: *Dagger (Gwálaa) · Tlingit, Southeast Alaska · Late 1800s–early 1900s · Ivory, steel, shell, leather, fiber · Blade 19.1 cm · The Cleveland Museum of Art · 1916.720 (CC0)*. Đường kẻ ngang tách với lớp dưới: *Research & editorial: Independent study (experimental draft) · Narration: AI voice*.
 - **Tín hiệu âm thanh (Audio Cue):** Âm nhấn mở thẻ bảo tàng ấm và dư âm ngân mở khép lại tại `2:00`, xuất `c2pa = 0`.
-- **Lời dẫn (Narration):**
-  > *(Không lời — giữ 3 giây trong khung chuẩn 3–4s của `CH-9` cho người xem đọc nhanh thẻ hồ sơ.)*
+- **Lời dẫn (Narration):** *(Không lời — giữ 3 giây trong khung chuẩn 3–4s của `CH-9` cho người xem đọc nhanh thẻ hồ sơ.)*
 
 ---
 

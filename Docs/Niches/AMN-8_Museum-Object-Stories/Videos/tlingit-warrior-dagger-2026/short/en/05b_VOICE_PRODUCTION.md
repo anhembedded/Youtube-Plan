@@ -53,10 +53,10 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 
 *(Đã gỡ bỏ toàn bộ mã bằng chứng nội bộ `[F-n]`..`[U-n]` và chữ chỉ hiện trên màn hình; giữ nguyên chỉ dẫn sắc thái và điểm nghỉ.)*
 
-### `B01` (`0:00 – 0:11`)
+### `B01` (`0:00 – 0:09`)
 > [calm, curious] Ivory, Pacific shell, and nineteen centimeters of steel. One object—pulled from two completely different worlds.
 
-### `B02` (`0:11 – 0:21`)
+### `B02` (`0:09 – 0:21`)
 > [steady, clear] This is a Tlingit /ˈklɪŋ.kɪt/ gwálaa /ˈɡwɑːlɑː/ from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [thoughtful] Why do its two halves seem so far apart? [pause 0.8s]
 
 ### `B03` (`0:21 – 0:34`)
@@ -68,10 +68,10 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 ### `B05` (`0:44 – 1:05`)
 > [curious, warm] A second dagger in Cleveland shows a different motif—a human face beneath what curators suggest may be a salmon. Along Alaska's southeast coast, bears and salmon were not mere ornament. In Tlingit /ˈklɪŋ.kɪt/ culture, they link to clan crests—emblems of lineage and shared history.
 
-### `B06` (`1:05 – 1:20`)
+### `B06` (`1:05 – 1:18`)
 > [steady, informative] Earlier blades used native copper before trade brought iron and steel. As firearms reshaped conflict, Cleveland's curators note many daggers shifted toward symbols of rank.
 
-### `B07` (`1:20 – 1:29`)
+### `B07` (`1:18 – 1:29`)
 > [quietly, candid] Still, the museum stops short of claiming that for this blade. No record of its maker, clan, or owner survives before nineteen sixteen.
 
 ### `B08` (`1:29 – 1:47`)
