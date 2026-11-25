@@ -55,7 +55,7 @@ Ngôn ngữ có nhạc tính riêng; sự va đập của các phụ âm và tha
 - Khi hình ảnh tĩnh lặng (một bức tranh toàn cảnh, một khung hình phong cảnh tĩnh), giọng đọc mới có không gian để diễn giải sâu sắc về tư tưởng.
 
 ### Quy tắc 7: Viết cả Những Khoảng Im lặng (Writing the Silence)
-- Một kịch bản xuất sắc không lấp đầy 100% thời lượng bằng âm thanh. Người viết kịch bản phải chủ động chèn các ghi chú ngắt quãng: `[Khoảng lặng 1.5s — chỉ giữ tiếng gió]`.
+- Một kịch bản xuất sắc không lấp đầy 100% thời lượng bằng âm thanh. Người viết kịch bản phải chủ động đặt ghi chú khoảng lặng tách biệt khỏi lời đọc AI (ví dụ ghi chú dựng: `Khoảng lặng 1.5s — chỉ giữ tiếng gió`, tách bằng `video-retime` ở Tầng 8; xem §4.3).
 - Im lặng là dấu chấm câu của điện ảnh. Không có im lặng, mọi lời văn dù hay đến đâu cũng chỉ là tiếng ồn vô nghĩa.
 
 ---
@@ -88,24 +88,32 @@ Lời kịch bản không thể tự cất lên tiếng nói nếu thiếu linh 
   - *Nguyên bản Latin / Phiên âm quốc tế IPA:* Dành cho danh từ phương Tây.
 - Quy chuẩn này đảm bảo tính nhất quán tuyệt đối, tránh hiện tượng cùng một nhân vật nhưng đầu phim đọc một kiểu, cuối phim đọc kiểu khác.
 
-### 3. Ký hiệu Chỉ dẫn Biểu cảm Từng Cảnh (Acting Notation System)
+### 3. Quy ước Điểm dừng, Nhịp thở & Thẻ Diễn xuất ElevenLabs (`SRC-153`, kiểm lại `2026-11-25`)
 
-Khi soạn thảo chỉ dẫn tại Bảng phân cảnh trong `05b`, sử dụng hệ thống ký hiệu chuẩn:
+Theo tài liệu chính thức của **ElevenLabs (*Best practices > Prompting > Controls*, [SRC-153](../../../Evidence/SRC-153.txt))**, cách điều khiển khoảng nghỉ và phát âm phụ thuộc chặt vào đời model:
 
-| Ký hiệu | Ý nghĩa | Chỉ dẫn kỹ thuật cho người đọc |
-| :---: | :--- | :--- |
-| `[EMPHASIS]` | Nốt nhấn trọng tâm | Nhấn mạnh âm lượng và độ sắc cạnh vào từ khóa chính của câu. |
-| `[DROP]` | Hạ giọng lắng đọng | Hạ tông giọng xuống nửa quãng tám, nói chậm và trầm lại khi chạm đến mất mát hoặc suy tư. |
-| `[WHISPER]` | Nén hơi / Thân mật | Giảm âm lượng, tăng tỷ lệ hơi thở (Breathiness), nói như đang tiết lộ một bí mật riêng tư. |
-| `[PAUSE x.xs]` | Khoảng nghỉ đo bằng giây | Ngắt giọng hoàn toàn trong khoảng thời gian xác định để khán giả tiêu hóa ý niệm. |
-| `[PACE-UP]` | Tăng tốc độ dồn nén | Đẩy nhanh tốc độ đọc lên 10-15% để mô tả tình huống khẩn trương, hỗn loạn. |
-| `[COLD]` | Giọng lạnh / Khách quan | Đọc với ngữ điệu hoàn toàn trung tính, lạnh lùng như một bản báo cáo, không thêm cảm xúc cá nhân. |
+- **Eleven v4 (`eleven_v4`) & Eleven v3 (mặc định của dự án, ví dụ `D-025`):** **KHÔNG hỗ trợ thẻ SSML `<break time="x.xs" />` hay `<phoneme>`**; đưa thẻ `<break>` vào dễ gây lỗi, rè tạp âm hoặc lệch tốc độ. Tương tự, **không đặt thẻ đếm giây tự chế như `[pause 0.8s]` hay `[PAUSE 1.5s]`** vào phần chữ gửi công cụ AI (vì model đọc nhịp theo ngữ cảnh, không đếm đúng đồng hồ giây và có nguy cơ đọc thành tiếng).
+- **Model v2 cũ** *(chỉ áp dụng nếu dự án chuyển về `Multilingual v2` / `Flash v2` / `Flash v2.5`)*: mới hỗ trợ `<break time="x.xs" />` tối đa `3.0s` (tránh lạm dụng để không gây biến tốc/tạp âm) và `<phoneme>` (`flash_v2`).
 
-### Ví dụ Thực tế Một Đoạn Chỉ dẫn Diễn xuất:
+#### Quy ước chuẩn khi soạn phần chữ cho Eleven v4 / Eleven v3:
 
-> `[SC-12]`  
-> **Lời thoại:** *"Đêm ấy, không có tiếng súng nổ. Nhưng khi bình minh ló rạng... cả một trung đoàn đã biến mất."*  
-> **Chỉ dẫn diễn xuất (`05b`):**  
-> `[COLD]` Giọng đọc điềm đạm, bình thản ở câu đầu: *"Đêm ấy, không có tiếng súng nổ."*  
-> `[PAUSE 1.2s]` Giữ khoảng lặng nín thở, chỉ nghe tiếng côn trùng đêm khẽ ở nền.  
-> `[DROP]` Hạ giọng xuống trầm, nói chậm rãi, nhấn vào từ then chốt: *"Nhưng khi bình minh ló rạng... [PAUSE 0.5s] [EMPHASIS] cả một trung đoàn... đã biến mất."*
+| Cơ chế được Eleven v4 / v3 hỗ trợ | Tác dụng nhịp điệu thực tế | Cách dùng khuyến nghị trong `05b` |
+| :--- | :--- | :--- |
+| **Dấu phẩy `,` / Gạch ngang `—`** | Ngắt nhịp ngắn giữa các vế; `—` tạo điểm ngắt sắc hơn `,` | Dùng cho nhịp thở tự nhiên trong câu (không cam kết số mili-giây cứng). |
+| **Dấu chấm `.`** | Dừng dứt câu trần thuật | Giữ nhịp vừa phải `8–16 từ`/câu để TTS tự lấy hơi. |
+| **Dấu ba chấm `…` *(ellipses)*** | Tăng độ ngân, ngập ngừng hoặc hạ lực trước điểm rơi | Dùng tiết chế ở câu suy tư (*"nobody listens anymore."*). |
+| **Xuống dòng đôi *(paragraph break)*** | Khoảng thở tự nhiên giữa hai khối ý | Tách ranh giới giữa các beat hoặc trước câu chốt Insight. |
+| **Audio Tag ngoặc vuông `[ ]` hợp lệ** | Điều hướng diễn xuất và nhịp nghỉ theo ngữ cảnh | Chỉ dùng thẻ được ElevenLabs ghi nhận: `[short pause]`, `[long pause]`, `[pause]`, `[thoughtfully]`, `[quietly]`, `[softly]`, `[slowly]`, `[somber]` (hoặc tổ hợp mô tả giọng như `[calm, curious]`). Cấm dùng `[inhales deeply]`, `[sighs]`, `[annoyed]`, `[serious]` (`D-006`, kiểm bằng `.github/scripts/strip_voice_tags.py`). |
+| **Phiên âm `/IPA/` *(chỉ Eleven v4)*** | Ép đọc chính xác tên riêng, địa danh, thuật ngữ | Bọc ký hiệu IPA chuẩn kèm trọng âm (`ˈ`, `ˌ`) giữa hai dấu `/…/`, ví dụ `"/ˈklɪŋ.kɪt/"`, và luôn nghe kiểm lại ở `audio_dry_run`. Với `Eleven v3`, dùng cách viết phiên âm chữ thường hoặc Pronunciation Dictionary. |
+
+#### Nguyên tắc Tách Chữ AI & Khoảng Lặng Dựng (`PAUSE-VS-TIMELINE`):
+1. **Trong khối chữ gửi ElevenLabs:** chỉ giữ văn bản sạch + dấu câu tự nhiên (và thẻ `[ ]` hợp lệ nếu dùng); **tuyệt đối không** để thẻ `[pause 0.8s]`, `[Khoảng lặng 1.5s]`, `<break>` hay ký hiệu `[EMPHASIS]`/`[DROP]` trong text đưa vào TTS.
+2. **Khoảng lặng đo chính xác theo giây (`>= 0.8s`)** của Bản đồ khoảng lặng (ví dụ lật mặt hiện vật `0.8s`, khoảng lặng Insight `1.5s` giữ Room Tone `-36 dBFS`) được ghi chú **bên ngoài** khối text AI và cắt/đặt chính xác bằng **`vidkit` (`video-retime` / tách clip)** ở Tầng 8.
+
+### Ví dụ Thực tế Một Đoạn Chỉ dẫn Chuẩn Eleven v4 (`05b`):
+
+> **Khối chữ gửi ElevenLabs (`SC-12`):**  
+> `[quietly] Still, the museum stops short of claiming that for this blade… No record of its maker, clan, or owner survives before nineteen sixteen.`  
+> `[long pause]`  
+> `[thoughtfully] It may have become a status symbol—we simply don't know. An object is never defined only by what its blade can do.`  
+> *(Ghi chú cho khâu dựng `vidkit` — KHÔNG đưa vào TTS: Sau câu cuối `"…what its blade can do."`, chạy `video-retime` giữ **Khoảng lặng 2 = `1.5s`** chỉ có Room Tone `-36 dBFS`.)*

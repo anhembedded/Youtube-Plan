@@ -58,7 +58,8 @@
 - **Tín hiệu hình ảnh (Visual Cue):** Cắt sạch sang toàn cảnh đứng `1916.720` (`VA-01`) trên nền `#111215`, hiện dòng chữ trơn nhỏ *"Gwálaa · Tlingit · Southeast Alaska · 1916.720"*; ở `0:20.2–0:21.0` lật sang mặt sau `VA-01b` (**Khoảng lặng 1** `0,8s`).
 - **Tín hiệu âm thanh (Audio Cue):** Giữ giọng điềm tĩnh; đặt `SFX-04` khi hiện thước đo `19.1 CM` và `SFX-01` (`whoosh-soft`) khi lật mặt `VA-01b`, giữ room tone `SFX-25` −36 dB trong `0,8s`.
 - **Lời dẫn (Narration):**
-  > "[steady, clear] This is a Tlingit gwálaa from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [F-01, F-04] [thoughtful] Why do its two halves seem so far apart? [F-02] [pause 0.8s]"
+  > "[steady, clear] This is a Tlingit gwálaa from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [F-01, F-04] [thoughtfully] Why do its two halves seem so far apart? [F-02] [short pause]"
+- **Ghi chú dựng (`video-retime`):** giữ **Khoảng lặng 1 = `0.8s`** sau câu hỏi trước `B03`.
 
 ---
 
@@ -106,7 +107,8 @@
 - **Tín hiệu hình ảnh (Visual Cue):** Đẩy cận mượt vào ánh xanh vỏ bào ngư trên hàm gấu (`VA-01`); từ `1:45.5–1:47.0` giữ hình êm trong **Khoảng lặng 2 (`1,5s`)**.
 - **Tín hiệu âm thanh (Audio Cue):** Dây cello trầm giữ nốt dài dịu; ở `1:45.5–1:47.0` hạ giọng và BGM về lớp room tone −36 dB trong `1,5s`.
 - **Lời dẫn (Narration):**
-  > "[thoughtful, warm] It may have become a status symbol—we simply don't know. [H-01] Yet even with the names gone, the carving still speaks for the community behind it. [I-02, U-01] An object is never defined only by what its blade can do. [I-02] [pause 1.5s]"
+  > "[thoughtfully, warm] It may have become a status symbol—we simply don't know. [H-01] Yet even with the names gone, the carving still speaks for the community behind it. [I-02, U-01] An object is never defined only by what its blade can do. [I-02] [long pause]"
+- **Ghi chú dựng (`video-retime`):** giữ **Khoảng lặng 2 = `1.5s`** sau `"what its blade can do."` trước `B09`.
 
 ---
 

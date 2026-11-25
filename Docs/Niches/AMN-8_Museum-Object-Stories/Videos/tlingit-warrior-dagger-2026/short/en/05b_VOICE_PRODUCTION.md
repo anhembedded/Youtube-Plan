@@ -40,34 +40,38 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 
 ---
 
-## 3. Quy ước Điểm dừng & Nhịp thở (Pause & Breath Markers)
+## 3. Quy ước Điểm dừng, Nhịp thở & Chia lớp Timeline (`SRC-153`, [`GUIDE_VOICEOVER_WRITING.md` §4.3](../../../../../../Documentary-System/common/guides/GUIDE_VOICEOVER_WRITING.md))
 
-- Dấu phẩy `,` / gạch nối `—`: Nghỉ nhẹ `0.2 – 0.3s` giữa các vế câu.
-- Dấu chấm `.`: Nghỉ tự nhiên `0.4 – 0.6s` giữa các câu trần thuật.
-- Thẻ `[pause 0.8s]` (cuối `B02`, ~`0:20–0:21`): Nhịp thở ngắn khớp **Khoảng lặng 1** ghép cú lật sang mặt sau `VA-01b`.
-- Thẻ `[pause 1.5s]` (cuối `B08`, ~`1:45.5–1:47.0`): Khoảng lặng sâu khớp **Khoảng lặng 2** ngay sau câu chốt Insight trước câu hỏi mở `B09`.
-- *Lưu ý kỹ thuật `CH-8` (`ERR-06`, `chờ giọng`):* Bảng thẻ chuẩn trong `CH-8` gồm `short pause, thoughtfully, somber, quietly, pause, softly, slowly`. Các chỉ dẫn cảm xúc ghép (`[calm, curious]`, ...) và `[pause 0.8s]`/`[pause 1.5s]` ở §4 dùng làm chỉ đạo đạo diễn đọc; khi chạy `audio_dry_run.mp3` phải tách khoảng lặng bằng file/audio timing (`video-retime`) thay vì để Eleven v4 đọc thành chữ (`SRC-153`), và kiểm tra phát âm `/ˈklɪŋ.kɪt/` & `/ˈɡwɑːlɑː/`.
+- **Trong văn bản gửi Eleven v4 *(KHÔNG dùng SSML `<break>` và KHÔNG dùng `[pause 0.8s]`/`[pause 1.5s]` có số giây)*:**
+  - Dấu phẩy `,` / gạch ngang `—`: Ngắt nhịp ngắn theo ngữ cảnh giữa các vế câu (`—` sắc hơn `,`).
+  - Dấu chấm `.`: Ngắt trọn câu trần thuật.
+  - Dấu ba chấm `…` / xuống dòng đôi / thẻ Audio Tag chuẩn Eleven v4 (`[short pause]`, `[long pause]`, `[pause]`, `[thoughtfully]`, `[quietly]`... trong bảng `CH-8`): Tạo nhịp chững tự nhiên trước điểm chuyển ý.
+- **Khoảng lặng đo chính xác theo giây của Bản đồ khoảng lặng (`vidkit video-retime`, giữ Room Tone `-36 dBFS`):**
+  - **Khoảng lặng 1 (`0.8s`, cuối `B02` ~`0:20–0:21`):** Tách và đệm chính xác `0.8s` bằng `video-retime` khớp cú lật sang mặt sau `VA-01b` (`S04`).
+  - **Khoảng lặng 2 (`1.5s`, cuối `B08` ~`1:45.5–1:47.0`):** Tách và đệm chính xác `1.5s` bằng `video-retime` ngay sau câu chốt Insight trước câu hỏi mở `B09` (`S16`).
+- *Lưu ý kiểm tra `audio_dry_run` (`CH-8`, `SRC-153`):* Các chữ IPA `/ˈklɪŋ.kɪt/` & `/ˈɡwɑːlɑː/` nên bọc dấu ngoặc kép `"/ˈklɪŋ.kɪt/"` nếu cần hoặc thay tạm chữ dễ đọc `KLING-kit` / `GWAH-lah` nếu model đọc vấp; nếu không dùng Audio Tag khi gen thực tế, Owner có thể gửi nguyên văn bản sạch không ngoặc vuông và để `video-retime` căn trọn 2 khoảng lặng.
 
 ---
 
 ## 4. Bản chép tạo giọng AI theo từng Beat (`RULE-05-AI-DELIVERY`)
 
-*(Đã gỡ bỏ toàn bộ mã bằng chứng nội bộ `[F-n]`..`[U-n]` và chữ chỉ hiện trên màn hình; giữ nguyên chỉ dẫn sắc thái và điểm nghỉ.)*
+*(Đã gỡ bỏ toàn bộ mã bằng chứng nội bộ `[F-n]`..`[U-n]` và chữ chỉ hiện trên màn hình; chỉ giữ Audio Tag/IPA chuẩn Eleven v4 và tách riêng ghi chú `video-retime` khỏi lời gửi TTS.)*
 
 ### `B01` (`0:00 – 0:09`)
 > [calm, curious] Ivory, blue-green shell, and nineteen centimeters of steel. One object—pulled from two completely different worlds.
 
 ### `B02` (`0:09 – 0:21`)
-> [steady, clear] This is a Tlingit /ˈklɪŋ.kɪt/ gwálaa /ˈɡwɑːlɑː/ from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [thoughtful] Why do its two halves seem so far apart? [pause 0.8s]
+> [steady, clear] This is a Tlingit "/ˈklɪŋ.kɪt/" gwálaa "/ˈɡwɑːlɑː/" from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [thoughtfully] Why do its two halves seem so far apart? [short pause]
+- *(Ghi chú `video-retime` — KHÔNG đưa vào text TTS: giữ **Khoảng lặng 1 = `0.8s`** sau câu hỏi trước `B03`.)*
 
 ### `B03` (`0:21 – 0:34`)
-> [observant] One side of the steel carries a central ridge; the back lies flat. Beside the cord-wrapped grip hangs a leather strap—the kind Tlingit /ˈklɪŋ.kɪt/ men wore in neck sheaths.
+> [observant] One side of the steel carries a central ridge; the back lies flat. Beside the cord-wrapped grip hangs a leather strap—the kind Tlingit "/ˈklɪŋ.kɪt/" men wore in neck sheaths.
 
 ### `B04` (`0:34 – 0:44`)
-> [thoughtful] Yet the hilt was never left plain. Every bit of carving and shell inlay sits right above where a hand would grip.
+> [thoughtfully] Yet the hilt was never left plain. Every bit of carving and shell inlay sits right above where a hand would grip.
 
 ### `B05` (`0:44 – 1:05`)
-> [curious, warm] A second dagger in Cleveland shows a different motif—a human face beneath what curators suggest may be a salmon. Along Alaska's southeast coast, bears and salmon were not mere ornament. In Tlingit /ˈklɪŋ.kɪt/ culture, they link to clan crests—emblems of lineage and shared history.
+> [curious, warm] A second dagger in Cleveland shows a different motif—a human face beneath what curators suggest may be a salmon. Along Alaska's southeast coast, bears and salmon were not mere ornament. In Tlingit "/ˈklɪŋ.kɪt/" culture, they link to clan crests—emblems of lineage and shared history.
 
 ### `B06` (`1:05 – 1:18`)
 > [steady, informative] Earlier blades used native copper before trade brought iron and steel. As firearms reshaped conflict, Cleveland's curators note many daggers shifted toward symbols of rank.
@@ -76,7 +80,8 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 > [quietly, candid] Still, the museum stops short of claiming that for this blade. No record of its maker, clan, or owner survives before nineteen sixteen.
 
 ### `B08` (`1:29 – 1:47`)
-> [thoughtful, warm] It may have become a status symbol—we simply don't know. Yet even with the names gone, the carving still speaks for the community behind it. An object is never defined only by what its blade can do. [pause 1.5s]
+> [thoughtfully, warm] It may have become a status symbol—we simply don't know. Yet even with the names gone, the carving still speaks for the community behind it. An object is never defined only by what its blade can do. [long pause]
+- *(Ghi chú `video-retime` — KHÔNG đưa vào text TTS: giữ **Khoảng lặng 2 = `1.5s`** sau `"what its blade can do."` trước `B09`.)*
 
 ### `B09` (`1:47 – 1:57`)
 > [calm, open] With an object like this, what says more—what it was made to do, or the meaning people placed on it?
