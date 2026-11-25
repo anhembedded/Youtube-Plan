@@ -192,7 +192,7 @@
 | **Ưu tiên** | Hình ảnh cụ thể hơn tính từ; ẩn dụ hơn cảm thán; suy tư hơn giảng giải; nhạc tính hơn hoa mỹ |
 | **Nguồn của ẩn dụ** | Từ chính hiện vật hoặc chủ đề của chuyện (chất liệu, cách làm, nơi cất, người làm), không từ thiên nhiên chung chung |
 | **Mỗi đoạn** | Ít nhất một hình ảnh hoặc một liên tưởng giúp người xem nhìn hiện vật theo cách mới |
-| **Không dùng** | "thật kỳ diệu", "thật đáng kinh ngạc", "vẻ đẹp vượt thời gian", "dòng chảy lịch sử", "bức tranh sống động" |
+| **Không dùng** | "thật kỳ diệu", "thật đáng kinh ngạc", "vẻ đẹp vượt thời gian", "dòng chảy lịch sử", "bức tranh sống động"; **mở đầu kiểu kịch bản AI:** *"Look closely at..."*, *"Look at..."*, *"If you look closely..."*, *"Have you ever wondered..."*, *"Nhìn kỹ vào..."*, *"Hãy nhìn kỹ..."* (gọi thẳng chi tiết/nghịch lý đang chiếu thay vì ra lệnh cho khán giả nhìn) |
 | **Gợi nhớ** | John Berger, Simon Schama, Robert Hughes, Orhan Pamuk khi viết phi hư cấu, Nguyễn Huy Thiệp ở những đoạn nghị luận lịch sử |
 | **Với `CH-16`** | Ẩn dụ và suy tư là lời của người kể, không phải dữ kiện: không gán cho nguồn điều nguồn không nói; câu diễn giải nhận ra được là lời người kể (ghi sổ ở mục "chưa nguồn" của kịch bản) |
 | **Kiểm** | Kịch bản có câu ý tưởng trung tâm; mỗi đoạn trỏ được một hình ảnh từ hiện vật; quét năm cụm cấm; đọc to không thấy hoa mỹ rỗng (`PB-49` của video cuộn Nam tuần là ví dụ đầu) |

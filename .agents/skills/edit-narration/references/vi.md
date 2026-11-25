@@ -20,6 +20,7 @@ Companion of [edit-narration](../SKILL.md). Names, Hán-Việt choices, numbers 
 | VN-8 | Chuyển ý chỉ bằng một liên từ | "Một tờ báo Việt Nam cũng kể…" ngay sau câu về bức ảnh | Nói vì sao người kể chuyển sang nguồn kia |
 | VN-9 | Câu chuyển ý công thức | "Nhưng câu chuyện không dừng lại ở đó" lặp lại giữa các video | Chỉ dùng khi đúng chỗ; viết riêng cho cảnh |
 | VN-10 | Năm đọc nặng tai, không đồng nhất | "một nghìn chín trăm…" lẫn "một chín sáu bảy" | Một cách đọc cho cả bài (vi-rules §5); tránh hai năm sát nhau |
+| VN-11 | Câu mở đầu rập khuôn kiểu AI | "Nhìn kỹ vào…", "Hãy nhìn kỹ…", "Bạn có bao giờ tự hỏi…" | Gọi thẳng chi tiết, chất liệu hay nghịch lý đang thấy trên khung hình ngay từ chữ đầu tiên |
 
 ## 3. Ví dụ trước và sau (video 05, bản Việt 0.4)
 | Trước | Lỗi | Sau (minh hoạ) |

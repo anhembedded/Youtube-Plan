@@ -21,7 +21,7 @@
    - Mỗi kịch bản có một ý tưởng triết học trung tâm; mọi hình ảnh văn chương phục vụ ý tưởng đó, không trang trí sáo rỗng.
    - Hình ảnh cụ thể hơn tính từ, ẩn dụ hơn cảm thán, suy tư hơn giảng giải, nhạc tính hơn hoa mỹ.
    - Ẩn dụ xuất phát từ chính hiện vật hoặc chủ đề câu chuyện, không vay mượn thiên nhiên chung chung.
-   - Cấm 5 cụm từ sáo mòn: *"bí ẩn ngàn năm"*, *"chứng nhân lịch sử"*, *"kho báu vô giá"*, *"tinh hoa hội tụ"*, *"bức màn bí mật"*.
+   - Cấm 5 cụm từ sáo mòn: *"bí ẩn ngàn năm"*, *"chứng nhân lịch sử"*, *"kho báu vô giá"*, *"tinh hoa hội tụ"*, *"bức màn bí mật"*; và **cấm câu mở đầu rập khuôn kiểu AI:** *"Look closely at..."*, *"Look at..."*, *"If you look closely..."*, *"Have you ever wondered..."*, *"Nhìn kỹ vào..."*, *"Hãy nhìn kỹ..."* (đi thẳng vào vật thể/chi tiết đang hiện trên khung hình thay vì ra lệnh cho người xem nhìn).
 5. **Nguyên tắc 5: Tối ưu cho Đôi tai & Người dẫn đường điềm tĩnh (`CH-8`, `CH-16`, D-055, D-102):**
    - Người kể chuyện đóng vai trò người dẫn đường điềm đạm, tự tin, kiềm chế đưa khán giả đi xuyên qua thời gian.
    - Lời văn viết cho tai nghe: câu văn gãy gọn, đa dạng nhịp điệu, ngắt nghỉ đúng chỗ; bắt buộc đọc to kịch bản trước khi duyệt.
@@ -30,7 +30,7 @@
 
 ## 2. Tiêu chuẩn Câu hỏi Mở & Cấu trúc Trải nghiệm (`AX-1` đến `AX-12`)
 
-- **2 giây đầu (`AX-1` — *Quiet Pattern Interrupt*, chống mở bài kiểu nhãn bảo tàng):** Mở 0–3 giây đầu bằng một **nghịch lý vật chất hoặc chi tiết thị giác kỳ lạ nhìn thấy ngay trên hiện vật đang chiếu**, tuyệt đối không mở đầu bằng câu định danh hành chính kiểu nhãn bảo tàng (*"Đây là hiện vật X ở bảo tàng Y, năm Z"*). Phần định danh hiện vật/văn hóa lùi về sau cú ngắt tò mò (khoảng giây 5–10); đồng thời **chính câu mở 0–3s cũng phải giữ đúng ranh giới bằng chứng** (`02_SOURCE_DOSSIER.md`), cấm gài giả định chủ nhân hay mục đích sử dụng chưa chứng minh vào câu hook.
+- **2 giây đầu (`AX-1` — *Quiet Pattern Interrupt*, chống mở bài kiểu nhãn bảo tàng & câu mở AI):** Mở 0–3 giây đầu bằng một **nghịch lý vật chất hoặc chi tiết thị giác kỳ lạ nhìn thấy ngay trên hiện vật đang chiếu**, tuyệt đối không mở đầu bằng câu định danh hành chính kiểu nhãn bảo tàng (*"Đây là hiện vật X ở bảo tàng Y, năm Z"*) và **cấm mở đầu bằng công thức AI** (*"Look closely at..."*, *"Look at..."*, *"If you look closely..."*, *"Have you ever wondered..."*, *"Nhìn kỹ vào..."*). Hãy gọi thẳng vật liệu, hình chạm hoặc câu hỏi nghịch lý ngay từ chữ đầu tiên. Phần định danh hiện vật/văn hóa lùi về sau cú ngắt tò mò (khoảng giây 5–10); đồng thời **chính câu mở 0–3s cũng phải giữ đúng ranh giới bằng chứng** (`02_SOURCE_DOSSIER.md`), cấm gài giả định chủ nhân hay mục đích sử dụng chưa chứng minh vào câu hook.
 - **Giữ bí ẩn & nhịp mở khóa (`AX-2`):** Câu hỏi trọng tâm giữ nhiệt tới phần giải mã và không có đoạn nghe như kết thúc trước ~80% thời lượng; riêng với bản ngắn ~2 phút, mở khóa thông tin dần theo 3 nhịp (`Surface → Context → Insight`) thay vì giữ kín toàn bộ bối cảnh đến tận ~80%.
 - **Nhịp độ đổi mới (`AX-3`):** Cứ mỗi 15–20 giây phải có một phát hiện mới, một chi tiết phóng đại macro, hoặc một chiều kích bối cảnh mới.
 - **Khoảnh khắc kinh ngạc (`AX-4`):** Đem lại cảm xúc ngỡ ngàng trước kỹ nghệ chế tác tinh xảo hoặc tuổi đời cổ xưa của hiện vật.

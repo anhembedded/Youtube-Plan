@@ -17,6 +17,7 @@ Companion of [edit-narration](../SKILL.md). Pronunciation (IPA in `/…/`), voic
 | EN-6 | Nominalisation and noun stacks | "the identification of the deity's iconography" | Use the verb: "how people recognised the god" |
 | EN-7 | Upgrading to sound professional | "The museum's current interpretation has changed significantly" | Prefer the line a listener follows: "Today the museum tells it differently" |
 | EN-8 | Rhetorical question as a tic | a question in every scene | Keep the hook question and the comment question (`CH-12`); state the rest |
+| EN-9 | AI-cliché opener | "Look closely at…", "Look at…", "If you look closely…", "Have you ever wondered…" | Name the visible detail or contradiction directly from the first word instead of telling the viewer to look |
 
 ## 3. Before and after (video 05, bản 0.7)
 | Before | Pattern | After (illustration) |

@@ -26,6 +26,10 @@ FORMULA = {
     'vi': ['không dừng lại ở đó', 'chưa phải là tất cả', 'điều thú vị là', 'điều đáng nói là', 'bất ngờ hơn nữa',
            'câu trả lời có thể khiến', 'hóa ra', 'hoá ra'],
 }
+AI_OPENER = {
+    'en': ['look closely at', 'if you look closely', 'have you ever wondered'],
+    'vi': ['nhìn kỹ vào', 'hãy nhìn kỹ', 'bạn có bao giờ tự hỏi'],
+}
 SHORT = {'en': 5, 'vi': 7}      # words or syllables: a fragment-like sentence (e.g.)
 LONG = {'en': 25, 'vi': 35}     # e.g.: a sentence a listener may not hold in one hearing
 
@@ -90,6 +94,10 @@ def check(path, lang):
     else:
         sig = ['sentence %d' % (i + 1) for i, s in enumerate(S) if re.search(r'\b\w+(tion|ment|ance|ence)s? of the\b', s, re.I)]
         row('NR-9', 'No nominalisation "…tion of the" (prefer a verb)', sig)
+    op_hits = [f for f in AI_OPENER[lang] if f in low]
+    if lang == 'en' and S and re.match(r'^look\s+at\b', S[0], re.I):
+        op_hits.append('starts with "Look at..."')
+    row('NR-10', 'No AI-cliché opener ("Look closely at…", "Look at…", "Have you ever wondered…")', op_hits)
     print('# Narration screening of %s (%s, %d sentences)\n' % (path, lang, len(S)))
     print('| ID | Check | Found | Verdict |\n| :--- | :--- | :--- | :--- |')
     for i, c, v, vd in R:
