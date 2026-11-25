@@ -19,7 +19,7 @@
 | Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / Model)** | `Nichalia Schwartz` · Model **Eleven v4** (`CH-8`, `D-025`) | Giọng nữ điềm đạm, ấm áp, tự nhiên kiểu dẫn chuyện bảo tàng |
-| **Tốc độ đọc mục tiêu (Speed / WPM)** | ~`0.95 – 1.0` (`~135 WPM`, `241 từ`) | Vừa phải, đủ nhịp thở cho `0–3s` hook và `0,8s` + `1,5s` khoảng lặng |
+| **Tốc độ đọc mục tiêu (Speed / WPM)** | ~`0.95 – 1.0` (`~141 WPM`, `253 từ`) | Vừa phải, đủ nhịp thở cho `0–3s` hook và `0,8s` + `1,5s` khoảng lặng |
 | **Sắc thái biểu cảm** | Điềm tĩnh, tò mò có chừng mực, trung thực (`CH-16`) | Tuyệt đối không kịch tính hóa kiểu trailer hay lên giọng thuyết giảng |
 | **Chuẩn âm lượng xuất xưởng** | Chuẩn hóa 2 lượt `loudnorm` về **−14 LUFS**, True Peak $\le -1.0\text{ dBTP}$, `c2pa = 0` (`CH-8`, `CH-9`) | Âm thanh sạch trên loa điện thoại, không nhúng metadata C2PA của audio AI |
 
@@ -54,33 +54,33 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 *(Đã gỡ bỏ toàn bộ mã bằng chứng nội bộ `[F-n]`..`[U-n]` và chữ chỉ hiện trên màn hình; giữ nguyên chỉ dẫn sắc thái và điểm nghỉ.)*
 
 ### `B01` (`0:00 – 0:11`)
-> [calm, curious] Look at this carving—an ivory bear inlaid with blue-green shell above a figure lying face up. Follow it down to nineteen centimeters of steel.
+> [calm, curious] Look closely at this carving—an ivory bear, inlaid with blue-green shell, above a figure lying face up. Now follow it down—to nineteen centimeters of steel.
 
 ### `B02` (`0:11 – 0:21`)
-> [steady, clear] It is a Tlingit /ˈklɪŋ.kɪt/ gwálaa /ˈɡwɑːlɑː/ from Southeast Alaska, gifted to Cleveland in nineteen sixteen. [thoughtful] Why do its two halves seem worlds apart? [pause 0.8s]
+> [steady, clear] This is a Tlingit /ˈklɪŋ.kɪt/ gwálaa /ˈɡwɑːlɑː/ from Southeast Alaska, gifted to Cleveland's museum in nineteen sixteen. [thoughtful] Why do its two halves seem worlds apart? [pause 0.8s]
 
 ### `B03` (`0:21 – 0:34`)
-> [observant] One side of the steel carries a central ridge; the back lies flat. Beside the cord-wrapped grip hangs a leather strap, seen on daggers Tlingit /ˈklɪŋ.kɪt/ men wore in neck sheaths.
+> [observant] One side of the steel carries a central ridge; the back lies flat. Beside the cord-wrapped grip hangs a leather strap—the kind Tlingit /ˈklɪŋ.kɪt/ men wore in neck sheaths.
 
 ### `B04` (`0:34 – 0:44`)
-> [thoughtful] Yet the grip was never left plain. Every bit of carving and shell inlay sits right where a hand would rest.
+> [thoughtful] Yet the hilt was never left plain. Every bit of carving and shell inlay sits right above where a hand would grip.
 
 ### `B05` (`0:44 – 1:05`)
 > [curious, warm] A second dagger in Cleveland shows a different motif—a human face beneath what curators suggest may be a salmon. Along Alaska's southeast coast, bears and salmon were not mere ornament. In Tlingit /ˈklɪŋ.kɪt/ culture, they link to clan crests—emblems of lineage and shared history.
 
 ### `B06` (`1:05 – 1:20`)
-> [steady, informative] Earlier blades used native copper before trade brought iron and steel files. As firearms reshaped conflict, Cleveland's curators note many daggers shifted toward symbols of rank.
+> [steady, informative] Earlier blades used native copper before trade brought iron and steel. As firearms reshaped conflict, Cleveland's curators note many daggers shifted toward symbols of rank.
 
 ### `B07` (`1:20 – 1:29`)
-> [quietly, candid] Still, the museum stops short of claiming that for this blade. No maker, clan, or owner survives before nineteen sixteen.
+> [quietly, candid] Still, the museum stops short of claiming that for this blade. No record of its maker, clan, or owner survives before nineteen sixteen.
 
 ### `B08` (`1:29 – 1:47`)
-> [thoughtful, warm] Curators say only that it may have been a status symbol. Yet with the names gone, the carving still speaks for the community behind it. An object is never defined only by what its blade can do. [pause 1.5s]
+> [thoughtful, warm] It may have become a status symbol—we simply don't know. Yet even with the names gone, the carving still speaks for the community behind it. An object is never defined only by what its blade can do. [pause 1.5s]
 
-### `B09` (`1:47 – 1:56`)
-> [calm, open] With an object like this, what tells more—what it was made to do, or what people placed on it?
+### `B09` (`1:47 – 1:57`)
+> [calm, open] With an object like this, what says more—what it was made to do, or the meaning people placed on it?
 
-*(Beat `B10` `1:56 – 2:00`: không lời thoại — thẻ hồ sơ bảo tàng `FX-21` hiển thị `4 giây`.)*
+*(Beat `B10` `1:57 – 2:00`: không lời thoại — thẻ hồ sơ bảo tàng `FX-21` hiển thị `3 giây` trong khung chuẩn `3–4s` của `CH-9`.)*
 
 ---
 
@@ -88,4 +88,4 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 - [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) sau khi Owner duyệt `HG-2` (hoặc thử nghiệm đọc trước với Owner).
 - [ ] Kiểm tra phát âm `Tlingit`, `gwálaa`, `Alaska`, `Cleveland`, `nineteen sixteen`.
 - [ ] Cao độ và âm lượng giọng đọc đồng đều ở −14 LUFS, không rít âm gió (`sibilance`).
-- [ ] Khớp độ dài với cửa sổ `~108s` thoại + `2,3s` khoảng lặng + `4s` thẻ kết = `120s`.
+- [ ] Khớp độ dài với cửa sổ `~108s` thoại thực tế + `2,3s` khoảng lặng + `~6,7s` nhịp thở + `3s` thẻ kết = `120s`.
