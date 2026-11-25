@@ -3,7 +3,7 @@
 - **Video:** Dao găm Tlingit (Gwálaa): Hơn cả một lưỡi dao (`tlingit-warrior-dagger-2026`)
 - **Ngách:** AMN-8_Museum-Object-Stories *(Hồ sơ thử nghiệm ngoài phạm vi châu Á — `VD-02`)*
 - **Ngày khởi tạo:** 2026-11-25
-- **Trạng thái tổng thể:** 🟡 In progress (`QG-0`..`QG-7` PASS cho `short/en`; `HG-1` đã duyệt ngày 2026-11-25 tại `VD-07`; đã hoàn tất Phản biện Độc lập 5 vai Tầng 7 [`07_REVIEW_REPORT.md`](short/07_REVIEW_REPORT.md) với 7/7 lỗi `ERR-01`–`ERR-07` `🟢 Đã sửa`, sẵn sàng trình Owner duyệt 🔴 **`HG-2`** trước khi sinh giọng thật & dựng `.mp4`)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-0`..`QG-7` PASS và Owner đã duyệt 🔴 **`HG-2`** ngày 2026-11-25 tại `VD-12` cho `short/en`; đang ở Tầng 8, chờ Owner tạo và gửi file giọng đọc AI theo [`05b_VOICE_PRODUCTION.md`](short/en/05b_VOICE_PRODUCTION.md) để chạy `video-retime` / `video-subtitles` / dựng `.mp4`)
 
 ---
 
@@ -23,7 +23,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản ngắn EN (`short/en`)** | 🟢 [Owner đã duyệt (HG-1, 2026-11-25)](short/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](short/04_STORY_ARCHITECTURE.md) | 🟢 [PASS (QG-5)](short/en/05_SCRIPT.md) | 🟢 [PASS (QG-6)](short/06_VISUAL_STORYBOARD.md) | 🟢 [PASS (QG-7)](short/07_REVIEW_REPORT.md) | 🟡 Chờ Owner duyệt | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en`)** | 🟢 [Owner đã duyệt (HG-1, 2026-11-25)](short/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS (QG-4)](short/04_STORY_ARCHITECTURE.md) | 🟢 [PASS (QG-5)](short/en/05_SCRIPT.md) | 🟢 [PASS (QG-6)](short/06_VISUAL_STORYBOARD.md) | 🟢 [PASS (QG-7)](short/07_REVIEW_REPORT.md) | 🟢 [Owner đã duyệt (HG-2, 2026-11-25)](short/07_REVIEW_REPORT.md) | 🟡 Chờ file giọng AI của Owner (`VD-12`) | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ Không thực hiện (`VD-04`) | — | — | — | — | — | — | — |
 | **Bản dài EN (`long/en`)** | ⚪ Không thực hiện (`VD-04`) | — | — | — | — | — | — | — |
 | **Bản dài VI (`long/vi`)** | ⚪ Không thực hiện (`VD-04`) | — | — | — | — | — | — | — |

@@ -101,7 +101,7 @@ Mọi khuyết tật phát hiện trong vòng phản biện Tầng 7 đều đã
 ## 5. Phê duyệt Cổng Cứng của Người phụ trách (Owner Sign-off — 🔴 HG-2)
 
 <!-- REQUIRED: OWNER_HG2_BLOCK -->
-- [ ] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh) để chuyển sang Quy trình 3 (Sản xuất Kỹ thuật & Thu âm — khởi động `audio_dry_run.mp3` trước khi xuất bản dựng cuối `.mp4`; vẫn giữ khóa thử nghiệm nội bộ `VD-02` không đăng công khai lên `@objectsofasia`).
-- **Ý kiến chỉ đạo của Owner:** [Chờ ghi nhận khi duyệt `HG-2`]
-- **Ngày duyệt:** [YYYY-MM-DD]
-- **Chữ ký Owner:** [Nathan Tran]
+- [x] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh) để chuyển sang Quy trình 3 (Sản xuất Kỹ thuật & Thu âm — Owner trực tiếp tạo file giọng đọc AI theo hồ sơ `05b` trước khi dựng `.mp4`; vẫn giữ khóa thử nghiệm nội bộ `VD-02` không đăng công khai lên `@objectsofasia`).
+- **Ý kiến chỉ đạo của Owner:** *"OK,, nhung voice tui se gen ban AI"* (Owner duyệt `HG-2` ngày `2026-11-25` và trực tiếp tạo giọng đọc AI để bàn giao cho bước dựng `vidkit`, xem [`VD-12`](../DECISIONS.md)).
+- **Ngày duyệt:** 2026-11-25
+- **Chữ ký Owner:** Nathan Tran

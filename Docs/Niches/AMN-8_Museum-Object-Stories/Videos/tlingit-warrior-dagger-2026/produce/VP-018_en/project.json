@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "VP-018",
+  "name": "tlingit-warrior-dagger-2026",
+  "niche": "AMN-8",
+  "lang": "en",
+  "composition": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "inputs": {
+    "script": "Kit-script_short_en.md",
+    "voice": "../../short/en/clips/VA-01_voice_en.wav",
+    "subtitles": "../../short/en/clips/VA-01_subtitles_en.srt",
+    "images": "../../assets/images",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music_dir": "repo:Docs/Resources/Audio/BGM",
+    "music": "repo:Docs/Resources/Audio/BGM/BGM-02_piano-cello-history-take1_75s.mp3"
+  },
+  "output": "build"
+}

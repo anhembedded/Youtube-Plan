@@ -1,0 +1,839 @@
+{
+  "schema": 1,
+  "lang": "en",
+  "tail": 3.0,
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.45
+  },
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -2.0
+  },
+  "music_below_db": 6.0,
+  "sound_levels": {
+    "SFX-01": -19,
+    "SFX-04": -22,
+    "SFX-05": -16,
+    "SFX-07": -16,
+    "SFX-25": -36,
+    "SFX-48": -30
+  },
+  "pictures": {
+    "VA-01": "VA-01_tlingit_dagger_1916_720.jpg",
+    "VA-01b": "VA-01b_tlingit_dagger_1916_720_alt.jpg",
+    "VA-02": "VA-02_tlingit_dagger_1916_719.jpg",
+    "VA-02b": "VA-02b_tlingit_dagger_1916_719_alt.jpg"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "Real museum photograph \u00b7 The Cleveland Museum of Art (CC0)",
+      "cameras": {
+        "c_pommel": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1140,
+              "y": 590,
+              "w": 680
+            },
+            {
+              "t": 4.0,
+              "x": 1160,
+              "y": 980,
+              "w": 860
+            }
+          ]
+        },
+        "c_wide": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 4.0,
+              "x": 1180,
+              "y": 1750,
+              "w": 1950
+            },
+            {
+              "t": "end",
+              "x": 1180,
+              "y": 1620,
+              "w": 1700
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_pommel",
+          "span": [
+            0.0,
+            4.0
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_wide",
+          "span": [
+            4.0,
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-2",
+      "source": "The Cleveland Museum of Art \u00b7 1916.720 (CC0)",
+      "cameras": {
+        "c_mid": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1000,
+              "y": 1700,
+              "w": 1910
+            },
+            {
+              "t": 11.0,
+              "x": 1000,
+              "y": 2100,
+              "w": 1820
+            }
+          ]
+        },
+        "c_back": {
+          "picture": "VA-01b",
+          "keys": [
+            {
+              "t": 11.0,
+              "x": 1180,
+              "y": 1700,
+              "w": 1910
+            },
+            {
+              "t": "end",
+              "x": 1180,
+              "y": 1700,
+              "w": 1910
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_mid",
+          "span": [
+            0.0,
+            11.0
+          ]
+        },
+        {
+          "fx": "FX-04",
+          "camera": "c_mid",
+          "box": [
+            1035,
+            1620,
+            1300,
+            3165
+          ],
+          "label": " ",
+          "span": [
+            0.5,
+            10.8
+          ],
+          "horizontal": false
+        },
+        {
+          "fx": "FX-22",
+          "name": "19.1 CM",
+          "lines": [
+            "7.5 IN STEEL BLADE"
+          ],
+          "at": [
+            0.92,
+            0.56
+          ],
+          "align": "right",
+          "size": 44,
+          "span": [
+            0.6,
+            10.8
+          ]
+        },
+        {
+          "fx": "FX-22",
+          "name": "Gw\u00e1laa (Dagger)",
+          "lines": [
+            "Tlingit \u00b7 Southeast Alaska",
+            "Cleveland \u00b7 1916.720"
+          ],
+          "at": [
+            0.06,
+            0.12
+          ],
+          "align": "left",
+          "size": 44,
+          "span": [
+            0.3,
+            10.8
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01b",
+          "camera": "c_back",
+          "span": [
+            11.0,
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-04",
+          "at": 0.3
+        },
+        {
+          "id": "SFX-01",
+          "at": 11.0
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "source": "The Cleveland Museum of Art \u00b7 1916.720 (CC0)",
+      "cameras": {
+        "c_back_blade": {
+          "picture": "VA-01b",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1180,
+              "y": 1950,
+              "w": 1350
+            },
+            {
+              "t": 7.0,
+              "x": 1180,
+              "y": 2400,
+              "w": 1250
+            }
+          ]
+        },
+        "c_strap": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 7.0,
+              "x": 1060,
+              "y": 1220,
+              "w": 900
+            },
+            {
+              "t": "end",
+              "x": 1080,
+              "y": 1200,
+              "w": 760
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01b",
+          "camera": "c_back_blade",
+          "span": [
+            0.0,
+            7.0
+          ]
+        },
+        {
+          "fx": "FX-23",
+          "picture": "VA-01b",
+          "camera": "c_back_blade",
+          "width": 0.2,
+          "top": 0.085,
+          "align": "left",
+          "span": [
+            0.0,
+            7.0
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_strap",
+          "span": [
+            7.0,
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-03",
+          "camera": "c_strap",
+          "box": [
+            840,
+            1020,
+            1280,
+            1520
+          ],
+          "dim": 0.55,
+          "span": [
+            7.2,
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-48",
+          "at": 7.0
+        }
+      ]
+    },
+    {
+      "name": "SC-4",
+      "source": "The Cleveland Museum of Art \u00b7 1916.720 (CC0)",
+      "cameras": {
+        "c_hilt": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1140,
+              "y": 720,
+              "w": 820
+            },
+            {
+              "t": "end",
+              "x": 1160,
+              "y": 640,
+              "w": 780
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_hilt"
+        },
+        {
+          "fx": "FX-05",
+          "picture": "VA-01",
+          "camera": "c_hilt",
+          "box": [
+            975,
+            530,
+            1220,
+            760
+          ],
+          "size": 0.42,
+          "anchor": [
+            0.7,
+            0.28
+          ],
+          "span": [
+            1.0,
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "cameras": {
+        "c_719": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1095,
+              "y": 820,
+              "w": 1180
+            },
+            {
+              "t": 9.0,
+              "x": 1095,
+              "y": 1700,
+              "w": 1820
+            }
+          ]
+        },
+        "c_719_shell": {
+          "picture": "VA-02b",
+          "keys": [
+            {
+              "t": 9.0,
+              "x": 1040,
+              "y": 540,
+              "w": 920
+            },
+            {
+              "t": 15.0,
+              "x": 1020,
+              "y": 520,
+              "w": 760
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-02",
+          "camera": "c_719",
+          "source": "Companion example: Tlingit Dagger (1916.719) \u00b7 Cleveland Museum of Art (CC0)",
+          "span": [
+            0.0,
+            9.0
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-02b",
+          "camera": "c_719_shell",
+          "span": [
+            9.0,
+            15.0
+          ]
+        },
+        {
+          "fx": "FX-03",
+          "camera": "c_719_shell",
+          "box": [
+            860,
+            260,
+            1210,
+            790
+          ],
+          "dim": 0.6,
+          "span": [
+            9.0,
+            15.0
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "panel": false,
+          "y": 0.047,
+          "size": 26,
+          "lines": [
+            "Companion example: Tlingit Dagger (1916.719) \u00b7 Cleveland Museum of Art (CC0)"
+          ],
+          "span": [
+            9.0,
+            15.0
+          ]
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "paper",
+          "border_policy": "none",
+          "title": "SOUTHEAST ALASKA COAST",
+          "subtitle": "Tlingit Homelands \u00b7 Pacific Northwest",
+          "footer": "Tlingit crest imagery reflects coastal wildlife & lineage",
+          "source": "Map: Natural Earth (D-022)",
+          "window": [
+            -140.0,
+            -130.0,
+            54.5,
+            60.5
+          ],
+          "descend_from": [
+            -155.0,
+            -118.0,
+            45.0,
+            65.0
+          ],
+          "places": [
+            {
+              "name": "Klukwan",
+              "lon": -135.89,
+              "lat": 59.4,
+              "side": "left",
+              "tier": "major"
+            },
+            {
+              "name": "Sitka",
+              "lon": -135.33,
+              "lat": 57.05,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Pacific Ocean",
+              "lon": -137.5,
+              "lat": 55.8,
+              "side": "left",
+              "tier": "sea"
+            }
+          ],
+          "scale_bar": true,
+          "label_scale": 1.4,
+          "subtitle_top": 0.76,
+          "span": [
+            15.0,
+            "end"
+          ],
+          "map": {
+            "layers": [
+              "coastline",
+              "relief"
+            ],
+            "names": [
+              "Southeast Alaska",
+              "Klukwan",
+              "Sitka",
+              "Pacific Ocean"
+            ]
+          }
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-01",
+          "at": 0.1
+        },
+        {
+          "id": "SFX-04",
+          "at": 15.0
+        }
+      ]
+    },
+    {
+      "name": "SC-6",
+      "cameras": {
+        "c_back_rank": {
+          "picture": "VA-01b",
+          "keys": [
+            {
+              "t": 6.0,
+              "x": 1180,
+              "y": 1460,
+              "w": 2050
+            },
+            {
+              "t": "end",
+              "x": 1180,
+              "y": 1680,
+              "w": 2180
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-06",
+          "layout": "columns",
+          "pictures": [
+            "VA-02",
+            "VA-01"
+          ],
+          "margin": 1.0,
+          "boxes": [
+            [
+              815,
+              1600,
+              1365,
+              3360
+            ],
+            [
+              925,
+              1610,
+              1415,
+              3360
+            ]
+          ],
+          "labels": [
+            "1916.719 \u00b7 PLAIN",
+            "1916.720 \u00b7 RIDGED"
+          ],
+          "label_gap": 180,
+          "sources": [
+            "CMA 1916.719 (CC0)",
+            "CMA 1916.720 (CC0)"
+          ],
+          "span": [
+            0.0,
+            6.0
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01b",
+          "camera": "c_back_rank",
+          "source": "The Cleveland Museum of Art \u00b7 1916.720 (CC0)",
+          "span": [
+            6.0,
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "panel": false,
+          "y": 0.11,
+          "size": 34,
+          "lines": [
+            "NORTHWEST COAST \u00b7 LATE 19TH\u2013EARLY 20TH C."
+          ],
+          "span": [
+            6.2,
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-7",
+      "source": "The Cleveland Museum of Art \u00b7 1916.720 (CC0)",
+      "cameras": {
+        "c_gap": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1160,
+              "y": 820,
+              "w": 1120
+            },
+            {
+              "t": "end",
+              "x": 1160,
+              "y": 820,
+              "w": 920
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_gap"
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            0.0,
+            "end"
+          ],
+          "darken": 0.58,
+          "desaturate": 0.25
+        },
+        {
+          "fx": "FX-15",
+          "entries": [
+            [
+              "Pre-1916 (?)",
+              "MAKER, CLAN & OWNER UNKNOWN"
+            ],
+            [
+              "1916",
+              "GIFT OF J. H. WADE TO CLEVELAND"
+            ]
+          ],
+          "figure": [
+            "?",
+            "PROVENANCE GAP"
+          ],
+          "span": [
+            0.5,
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-04",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "name": "SC-8",
+      "source": "The Cleveland Museum of Art \u00b7 1916.720 (CC0)",
+      "cameras": {
+        "c_climax": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1120,
+              "y": 600,
+              "w": 840
+            },
+            {
+              "t": 10.0,
+              "x": 1160,
+              "y": 620,
+              "w": 780
+            }
+          ]
+        },
+        "c_epiphany": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 10.0,
+              "x": 1180,
+              "y": 1450,
+              "w": 1650
+            },
+            {
+              "t": 16.0,
+              "x": 1180,
+              "y": 1700,
+              "w": 1950
+            },
+            {
+              "t": "end",
+              "x": 1180,
+              "y": 1680,
+              "w": 1900
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_climax",
+          "span": [
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "fx": "FX-03",
+          "camera": "c_climax",
+          "box": [
+            940,
+            360,
+            1340,
+            910
+          ],
+          "dim": 0.68,
+          "span": [
+            0.2,
+            10.0
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_epiphany",
+          "span": [
+            10.0,
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-48",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "name": "SC-9",
+      "source": "The Cleveland Museum of Art \u00b7 1916.720 (CC0)",
+      "subtitles": false,
+      "cameras": {
+        "c_q": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1180,
+              "y": 1350,
+              "w": 1700
+            },
+            {
+              "t": 10.0,
+              "x": 1180,
+              "y": 1220,
+              "w": 1480
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "picture": "VA-01",
+          "camera": "c_q",
+          "span": [
+            0.0,
+            10.0
+          ]
+        },
+        {
+          "fx": "FX-09",
+          "panel": false,
+          "y": 0.78,
+          "size": 44,
+          "lines": [
+            "What says more\u2014what it was made to do,",
+            "or the meaning people placed on it?"
+          ],
+          "span": [
+            0.4,
+            9.8
+          ]
+        },
+        {
+          "fx": "FX-21",
+          "span": [
+            10.0,
+            "end"
+          ],
+          "eyebrow": "MUSEUM RECORD",
+          "title": "Dagger (Gw\u00e1laa)",
+          "subtitle": "Tlingit \u00b7 Southeast Alaska \u00b7 Late 19th\u2013Early 20th C.",
+          "fields": [
+            [
+              "Materials",
+              "Ivory, fiber, leather, steel, shell"
+            ],
+            [
+              "Dimensions",
+              "Blade 19.1 cm (7 1/2 in.); Pommel 3.8 \u00d7 4.8 cm"
+            ],
+            [
+              "Collection",
+              "Cleveland Museum of Art \u00b7 1916.720 (CC0)"
+            ]
+          ],
+          "museum": "Gift of J. H. Wade, 1916",
+          "credit": "Research & editorial: Independent experimental draft \u00b7 Narration: AI voice",
+          "promise": "Every claim traced to museum & scholarly records.",
+          "follow": "CMA Open Access \u00b7 1916.720"
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-05",
+          "at": 10.0
+        },
+        {
+          "id": "SFX-07",
+          "at": 10.0
+        }
+      ]
+    }
+  ]
+}
