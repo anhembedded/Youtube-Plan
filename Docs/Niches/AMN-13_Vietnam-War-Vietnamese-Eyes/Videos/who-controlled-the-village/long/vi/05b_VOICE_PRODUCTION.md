@@ -1,10 +1,10 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
 
-- **Video:** Who Controlled the Village? (`who-controlled-the-village`)
+- **Video:** Tập 3 · Who Controlled the Village? (`who-controlled-the-village`)
 - **Định dạng:** Bản dài tài liệu (16:9) (Bản dài 16:9 / Bản ngắn 9:16)
 - **Ngôn ngữ:** Tiếng Việt (Vietnamese) (Tiếng Anh / Tiếng Việt)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22
+- **Ngày lập:** 2026-11-25
 - **Trạng thái:** 🟡 Draft / 🟢 Pass
 
 ---
@@ -37,14 +37,19 @@ Bảng chuẩn hóa các từ dễ bị đọc sai (tên riêng, địa danh, t�
 
 ---
 
-## 3. Quy ước Điểm dừng & Nhịp thở (Pause & Breath Markers)
+## 3. Quy ước Điểm dừng, Nhịp thở & Chia lớp Timeline (`SRC-153`, [`GUIDE_VOICEOVER_WRITING.md` §4.3](../../../../../../Documentary-System/common/guides/GUIDE_VOICEOVER_WRITING.md))
 
-- Dấu phẩy `,` : Nghỉ nhẹ 0.2 - 0.3s giữa các vế câu.
-- Dấu chấm `.` : Nghỉ dứt khoát 0.5 - 0.7s giữa các câu trần thuật.
-- Dấu ba chấm `...` hoặc thẻ nghỉ `[pause 1.0s]`: Khoảng lặng kịch tính trước khi lật mở dữ kiện bất ngờ (khớp với Bản đồ khoảng lặng ở Tầng 3).
-- Xuống dòng đôi: Chuyển đoạn tư duy, nghỉ 1.0 - 1.5s để người nghe kịp thẩm thấu.
+- **Chuẩn gửi Eleven v4 / Eleven v3 *(KHÔNG dùng SSML `<break>` và KHÔNG ghi `[pause x.xs]` có số giây trong text gửi AI)*:**
+  - Dấu phẩy `,` / gạch ngang `—`: Ngắt nhịp ngắn giữa các vế câu (`—` sắc hơn `,`; độ dài theo ngữ cảnh giọng, không phải đồng hồ giây cứng).
+  - Dấu chấm `.`: Ngắt trọn câu trần thuật.
+  - Dấu ba chấm `…` / xuống dòng đôi: Tăng độ ngân, tạo khoảng thở chuyển ý.
+  - Thẻ Audio Tag hợp lệ (nếu bật thẻ cho ngách): `[short pause]`, `[long pause]`, `[pause]`, `[thoughtfully]`, `[quietly]`... Kiểm tra sạch thẻ cấm bằng `.github/scripts/strip_voice_tags.py`.
+- **Chuẩn Khoảng lặng chính xác cho Tầng 8 (`video-retime`):** Mọi khoảng lặng đo theo giây của Bản đồ khoảng lặng (`>= 0.8s`, giữ Room Tone `-36 dBFS`) ghi thành chú thích cho khâu dựng **ngoài** phần text TTS, tách chính xác bằng `vidkit video-retime` hoặc chia clip thu âm:
+  - `[Ghi chú dựng — Khoảng lặng 1]: Chèn/giữ [X.Xs] sau Beat [Bnn].`
 
 ---
+
+**Bản chép tạo giọng AI:** [Chép theo từng beat: dùng dấu câu và chỉ dẫn/Audio Tag Eleven v4/v3 hợp lệ theo RULE-05-AI-DELIVERY (không SSML `<break>`, không `[pause x.xs]`, không mã chứng cứ nội bộ và chữ trên hình); ghi chú `video-retime` đặt ở dòng riêng ngoài khối chữ đọc.]
 
 ## 4. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
 - [ ] Đã xuất tệp âm thanh đọc thử (`audio_dry_run.mp3`) để kiểm tra toàn bộ kịch bản.

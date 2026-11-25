@@ -1,22 +1,26 @@
 # 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape)
 
-<!-- SCHEMA: AUDIO_DESIGN_V2 -->
+<!-- SCHEMA: AUDIO_DESIGN_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** Who Controlled the Village? (`who-controlled-the-village`)
+- **Video:** Tập 3 · Who Controlled the Village? (`who-controlled-the-village`)
 - **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Âm thanh Khóa theo Định dạng (`ACTIVE_AUDIO_PROFILE`):** [`Profile A: Short 9:16 (Sonic Hook 0–2s mở màn · tối đa 1 khoảng lặng 0.8–1.5s ở cú lật cuối · cấm khoảng lặng giữa bài >=1.0s)` / `Profile B: Long 16:9 (Đổi cue/màu nhạc BGM mỗi ~2–3 phút theo Sequence/Open Loop + tách riêng cue nhạc kết ở cảnh cuối · khoảng lặng 1.0–2.5s giữ Room Tone -36 dB)`]
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
+- **Ngày lập:** 2026-11-25 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
 - **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
 ---
 
-## 1. Định hướng Không gian Âm thanh (Soundscape Philosophy)
+## 1. Định hướng Không gian Âm thanh & Nhịp Giữ chân (`Format Sonic Architecture`)
 
-- **Bản sắc âm thanh (Sonic Identity):** Không gian âm thanh điện ảnh tài liệu 4 lớp hoàn chỉnh: sâu lắng, chân thực, giữ nhịp thở tự nhiên của bối cảnh lịch sử.
-- **Quy chuẩn Khoảng lặng (Strategic Silence vs Dead Air):**
-  - Tuyệt đối tránh "Dead Air" (mất âm thanh hoàn toàn 0 dBFS) khiến người xem tưởng lỗi mạng hoặc nền tảng gắn cờ lỗi phát.
-  - Khi có khoảng lặng kịch tính (Negative Space): **Tắt hoàn toàn giọng đọc (VO) và nhạc nền (BGM), nhưng vẫn duy trì lớp Âm thanh Môi trường (Ambience / Room Tone)** ở mức khẽ (-38 dB đến -32 dB, chuẩn khuyến nghị -36 dB). Giữ khoảng lặng này từ 1.0 đến 2.5 giây.
+- **Bản sắc âm thanh 4 lớp (Sonic Identity):** Phối hợp Giọng đọc (VO), Nhạc nền (BGM), Không gian nền (Ambience / Room Tone `-36 dB`) và Tiếng động điểm nhấn (SFX) theo chuẩn `03_STYLE_GUIDE.md` của ngách.
+- **Đòn bẩy Âm thanh Giữ chân theo Định dạng:**
+  - *Với Short `9:16`:* Bắt buộc có **Sonic Entry Hook trong `0–2 s` đầu** (tiếng động vật lý sắc nét hoặc âm nền vào ngay cùng hình mở màn) để chặn phản xạ vuốt qua.
+  - *Với Long `16:9`:* Bắt buộc **đổi cue hoặc chuyển sắc thái BGM tại mỗi ranh giới Sequence / Open Loop (`~2–3 phút`)** để tái kích hoạt sự chú ý thính giác, đồng thời tách riêng một cue nhạc kết (`Outro BGM`) ở cảnh cuối cùng.
+- **Quy chuẩn Khoảng lặng theo Định dạng (`Format-Safe Silence vs Dead Air`):**
+  - Tuyệt đối tránh "Dead Air" (`0 dBFS` mất sạch âm nền). Khi ngắt VO và BGM, luôn giữ lớp **Ambience / Room Tone ở mức `~ -36 dB`** (trừ khi Blueprint ghi rõ chủ ý im lặng tuyệt đối).
+  - *Trần khoảng lặng:* Short `9:16` chỉ đặt tối đa `1` khoảng lặng (`0.8–1.5 s`) ở cú lật cuối; Long `16:9` đặt các khoảng lặng (`1.0–2.5 s`) sau các bước ngoặt lớn theo Blueprint Module 5.
 
 ---
 
@@ -24,45 +28,44 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- Mức âm lượng: -14 dB đến -12 dB True Peak.
-- Sidechain ducking: Tự động hạ âm lượng BGM xuống thêm -4 dB đến -6 dB khi có giọng đọc.
+- **Mức âm lượng mục tiêu:** `-14 dB` đến `-12 dB` True Peak.
+- **Sidechain Ducking:** Tự động hạ BGM dưới giọng đọc theo biên độ chuẩn của ngách (`03_STYLE_GUIDE.md` / `pack.json`).
 
-### Lớp 2: Nhạc nền (BGM Track Plan)
+### Lớp 2: Nhạc nền & Nhịp Đổi Màu Nhạc (BGM Track & Reset Plan)
 <!-- REQUIRED: BGM_TRACKS_TABLE -->
-| Đoạn thời gian | Đoạn kịch bản (Sequence) | Tên bản nhạc (BGM Track) | Tính chất âm nhạc & Năng lượng | Âm lượng khi không có VO | Âm lượng khi có VO | Chuyển nhạc (Transition) |
+| Khung thời gian / Chặng | Phân đoạn & Điểm Re-hook (`Sequence / Beat`) | Mã & Tên bản nhạc (`BGM-nn` trong kho) | Sắc thái & Vai trò giữ chân | Mức âm khi không VO | Mức âm dưới VO (`below_db`) | Chuyển nhạc (`Transition / Reset`) |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| 0:00 - 1:30 | SEQ-01: Mở đầu | `BGM-01_intro_theme.mp3` | Drone tĩnh lặng, kỳ ảo, đặt vấn đề | -18 dB | -24 dB | Crossfade 2.0s sang SEQ-02 |
-| 1:30 - 3:45 | SEQ-02: Thâm nhập | `BGM-02_discovery.mp3` | Dàn dây / piano, nhịp độ khám phá | -16 dB | -22 dB | Giảm dần tại điểm thắt |
-| 3:45 - 6:30 | SEQ-03: Xung đột | `BGM-03_tension.mp3` | Bộ gõ trầm dồn dập, căng thẳng tăng dần | -14 dB | -20 dB | Cắt đột ngột (Cut to silence) ở cao trào |
-| 6:30 - 8:00 | SEQ-04: Cao trào | `BGM-04_climax.mp3` | Giao hưởng mở rộng, bùng nổ nhận thức | -14 dB | -19 dB | Giảm dần nhường chỗ cho kết luận |
-| 8:00 - 9:30 | SEQ-05: Dư ba | `BGM-05_contemplation.mp3` | Solo cello trầm lắng, chiêm nghiệm | -20 dB | -26 dB | Fade out chậm 4.0s về 0 |
+| [0:00 - ...] | `SEQ-01` (`B01..`) | `BGM-..` | [Mở không gian & giữ sức căng ban đầu] | [-18 dB] | [-24 dB] | [Crossfade / Reset màu nhạc sang SEQ-02] |
+| [... - ...] | `SEQ-02` (`B0..`) | `BGM-..` | [Đổi nhịp/màu nhạc tại điểm Open Loop] | [-16 dB] | [-22 dB] | [Hạ sâu trước khoảng lặng / cao trào] |
+| [Cảnh cuối] | `Outro / End Card` | `BGM-..` (Cue kết tách riêng) | [Dư âm kết thúc & bàn giao CTA] | [-18 dB] | [-24 dB] | [Fade out mượt về cuối] |
 
-### Lớp 3: Âm thanh Môi trường & Không gian (Ambience / Drone / Room Tone)
+### Lớp 3: Âm thanh Môi trường & Room Tone (Ambience / Room Tone Bed)
 <!-- REQUIRED: AMBIENCE_TABLE -->
-| Đoạn thời gian | Loại không gian âm thanh | Tệp âm thanh nguồn | Mức âm lượng | Ghi chú & Tác dụng |
+| Khung thời gian | Không gian âm thanh | Mã / Tệp âm thanh nguồn | Mức âm lượng | Vai trò kỹ thuật |
 | :---: | :--- | :--- | :---: | :--- |
-| Toàn bộ video | Tiếng gió rừng nhẹ / Room tone phòng lưu trữ | `ambience_room_tone.wav` | -36 dB | Giữ không gian sống động, chống hiện tượng Dead Air |
-| SEQ-01 & 02 | Tiếng côn trùng nhiệt đới / Tiếng mưa xa | `ambience_tropical_forest.wav` | -32 dB | Tạo cảm xúc cô độc và hoài niệm |
-| SEQ-03 (Xung đột) | Tiếng cơ khí âm u / Tiếng gió lạnh rít | `ambience_industrial_low.wav` | -30 dB | Đẩy cao cảm giác ngột ngạt, đe dọa |
+| Toàn bộ video | Room tone nền tĩnh | `[Tệp room tone / ambience có sẵn]` | `-36 dB` | Lấp nền trong các khoảng lặng, chống Dead Air |
 
-### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues)
+### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues — Kiểm bằng `check_stock.py`)
 <!-- REQUIRED: SFX_TABLE -->
-| Thời điểm | Khớp Shot | Tên hiệu ứng âm thanh | Tệp nguồn | Tác dụng tâm lý |
+| Thời điểm / Cụm từ neo | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Mục đích giữ chân / Điểm nhấn tâm lý |
 | :---: | :---: | :--- | :--- | :--- |
-| 0:02 | S01 | Tiếng kim loại ngân sâu hoặc chuông trầm | `sfx_deep_impact.wav` | Đánh thức sự chú ý của người xem |
-| 1:28 | S05 | Khoảng lặng kịch tính (VO & BGM tắt, chỉ còn Room Tone) | — | Tạo điểm nhấn trước câu hỏi bước ngoặt (1.5s) |
-| 3:46 | S12 | Tiếng rè máy vô tuyến truyền tin quân sự | `sfx_radio_squelch.wav` | Báo hiệu biến cố bùng nổ |
-| 7:28 | S25 | Tiếng thở phào hoặc tiếng chuông vang xa | `sfx_resonance_bell.wav` | Giải tỏa căng thẳng sau cú lật nhận thức |
+| `0:00 - 0:02` | `S01` | `SFX-..` | `[Tệp có sẵn trong kho]` | **Sonic Entry Hook (`0–2 s`)** đánh thức tai người nghe |
+| [Mốc twist / khoảng lặng] | `S..` | `Khoảng lặng chiến lược` | `Giữ Room Tone -36 dB` | Ngắt VO & BGM tạo độ rơi nhận thức theo Silence Map |
+
+### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create` — nếu chưa có trong kho)
+| Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết để tạo mới | Trạng thái |
+| :---: | :---: | :---: | :--- | :---: |
+| `[Không có — 100% dùng kho có sẵn]` | — | — | — | 🟢 Đủ trong kho |
 
 ---
 
-## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications)
+## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications — `RULE-06-AUDIO-STANDARD`)
 
 <!-- REQUIRED: MASTERING_SPECS_TABLE -->
-| Kênh âm thanh | Mức âm lượng chuẩn (Target RMS / Peak) | Thiết lập xử lý âm thanh |
+| Kênh âm thanh | Mức âm lượng chuẩn (Target Level) | Thiết lập xử lý & Kiểm định |
 | :--- | :--- | :--- |
-| **Giọng đọc (Voiceover)** | -14 dB đến -12 dB True Peak | EQ cắt tần số thấp (<80Hz), nén Compressor nhẹ |
-| **Nhạc nền (BGM)** | -24 dB đến -18 dB khi có lời đọc | Sidechain Ducking tự động hạ âm khi có tiếng người |
-| **Môi trường (Ambience)** | -36 dB đến -30 dB liên tục | Giữ nền tĩnh, không để trống sóng âm |
-| **Hiệu ứng (SFX)** | -16 dB đến -10 dB tùy điểm nhấn | Cắt dải tần 1kHz–3kHz để không đè vào giọng đọc |
-| **Tổng thể xuất bản (Master)** | **-14 LUFS (±1.0 LUFS)** | True Peak $\le$ -1.0 dBFS (chuẩn YouTube/Reels) |
+| **Giọng đọc (Voiceover)** | `-14 dB` đến `-12 dB` True Peak | EQ cắt trầm `< 80 Hz`, De-ess, nén nhẹ giữ độ rõ trên loa điện thoại |
+| **Nhạc nền (BGM)** | Hạ dưới giọng đọc theo chuẩn `pack.json` của ngách | Sidechain Ducking mượt; đổi cue mỗi `~2–3 phút` (Long) + tách cue kết |
+| **Môi trường (Ambience)** | `-36 dB` đến `-30 dB` | Giữ nền liên tục trong các khoảng lặng; tuân thủ trần `SFX/Ambience` |
+| **Hiệu ứng (SFX)** | `-18 dB` đến `-10 dB` tùy loại | Không đè dải tần `1–3 kHz` của giọng đọc; `check_stock.py` đạt `0` lỗi |
+| **Tổng thể xuất bản (Master)** | **`-14 LUFS (±1.0 LUFS)`** | **True Peak `≤ -1.0 dBFS`** (chuẩn phát sóng YouTube / Shorts / Reels) |

@@ -1,6 +1,6 @@
 # Tư liệu bàn giao của Tập 2 — The Fence Around the Village
 
-Bản làm việc cho Tập 2 · Cập nhật ngày 2026-11-23 theo quy chuẩn bàn giao file [Tầng 0C §3.1](../../../rules/02_EVIDENCE_RULES.md#31-bàn-giao-file-cho-từng-video). Toàn bộ mã nguồn và giới hạn chứng cứ theo [02_SOURCE_DOSSIER.md](../02_SOURCE_DOSSIER.md). Các bản gốc cũng được lưu trữ tại [`../../../Evidence/`](../../../Evidence/).
+Bản làm việc cho Tập 2 · Cập nhật ngày 2026-11-23 theo quy chuẩn bàn giao file [Tầng 0C §3.1](../../../rules/02_EVIDENCE_RULES.md#31-bàn-giao-file-kiểm-tra-sẵn-sàng-nền-tảng--phủ-hình-platform-readiness--visual-coverage). Toàn bộ mã nguồn và giới hạn chứng cứ theo [02_SOURCE_DOSSIER.md](../02_SOURCE_DOSSIER.md). Các bản gốc cũng được lưu trữ tại [`../../../Evidence/`](../../../Evidence/).
 
 ## 1. Tài liệu văn bản và nghiên cứu lưu cục bộ (`sources/`)
 

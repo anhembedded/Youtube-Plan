@@ -12,15 +12,15 @@
 
 ## Mở một video AMN-13 mới
 
-Khởi tạo theo [mẫu video của hệ thống](../../../Documentary-System/niche-template/videos/_video-template/README.md). Hồ sơ khởi tạo dẫn đến [luật ngách](../rules/), và mỗi gói xuất bản nhận [mẫu Research Notes](../Channel/Episode-Research-Notes.template.md). Khi mở tay, trỏ tới luật ngách trong hồ sơ Tầng 1 và dùng cùng mẫu. Kiểm các sản phẩm bàn giao theo [CH-9](../rules/02_EVIDENCE_RULES.md#5-công-khai-chứng-cứ-cho-khán-giả-ch-9) và [chuẩn CTA](../rules/03_STYLE_GUIDE.md#13-cta-và-màn-hình-kết-cho-phim-dài).
+Khởi tạo bằng [`init_video.py`](../../../Documentary-System/scripts/init_video.py) theo [mẫu video của hệ thống](../../../Documentary-System/niche-template/videos/_video-template/README.md) và bộ mẫu V3 (`WORKFLOW_01..08`). Hồ sơ khởi tạo dẫn đến [luật ngách](../rules/), khóa rõ **Format Profile (`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`)** ngay tại Tầng 1, và mỗi gói xuất bản nhận [mẫu Research Notes](../Channel/Episode-Research-Notes.template.md). Kiểm các sản phẩm bàn giao theo [CH-9](../rules/02_EVIDENCE_RULES.md#5-công-khai-chứng-cứ-cho-khán-giả-ch-9) và [chuẩn CTA](../rules/03_STYLE_GUIDE.md#13-cta-và-màn-hình-kết-cho-phim-dài).
 
 ## Hồ sơ biên tập đang mở
 
 | Video | Phạm vi | Trạng thái |
 | :--- | :--- | :--- |
-| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Owner đã duyệt Tầng 6. [QG-7 PASS](strategic-hamlet-program-1962-1963/long/07_REVIEW_REPORT.md) · Đã mở [VP-014_en](strategic-hamlet-program-1962-1963/produce/VP-014_en/README.md) · Bản cắt thô 8:23 |
-| [The Fence Around the Village](the-fence-around-the-village/01_EDITORIAL_DIRECTION.md) | Tập 2 · Đời sống cư dân · 8–10 phút | EN lượt F đã duyệt. [Review HTML 54 shot](the-fence-around-the-village/long/en/06_VISUAL_STORYBOARD_review.html) đã rà lại và áp mẫu mở/kết Tập 1. Chờ dựng bản xem thử chuyển động. |
-| [Who Controlled the Village?](who-controlled-the-village/01_EDITORIAL_DIRECTION.md) | Tập 3 · Kết quả chiến lược · 8–10 phút | Đã mở hồ sơ · Chờ lập Tầng 1 |
+| [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Bản dài EN (`VP-014_en`) đã qua [`HG-3`](strategic-hamlet-program-1962-1963/long/en/08_FINAL_QC.md) (Owner duyệt 2026-11-22, chờ đăng); các nhánh `short/` & `long/vi` chờ khởi động theo V3 |
+| [The Fence Around the Village](the-fence-around-the-village/01_EDITORIAL_DIRECTION.md) | Tập 2 · Đời sống cư dân · 8–10 phút | Bản dài EN (`VP-016_en`) đã dựng xong `1080p` (`426.77 s`, chờ Owner kiểm điện thoại `HG-3`); bản dài VI xong kịch bản `05`, chờ rà soát & Tầng 6–8 V3 |
+| [Who Controlled the Village?](who-controlled-the-village/01_EDITORIAL_DIRECTION.md) | Tập 3 · Kết quả chiến lược · 8–10 phút | Đã nâng khung hồ sơ lên V3 (`Profile B: Long 16:9`) · Chờ lập nội dung Tầng 1 (`QG-1`) |
 
 Cách kết và CTA dùng chung cho ba tập nằm ở [định hướng series §0.6](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp).
 
@@ -31,6 +31,6 @@ Cách kết và CTA dùng chung cho ba tập nằm ở [định hướng series 
 | VP-011 | `gulf-of-tonkin-1964` | en | [`gulf-of-tonkin-1964/produce/VP-011_en/`](gulf-of-tonkin-1964/produce/VP-011_en/README.md) | just made by `video-new`, not built |
 | VP-012 | `gulf-of-tonkin-1964` | long en | [`gulf-of-tonkin-1964/produce/VP-012_en/`](gulf-of-tonkin-1964/produce/VP-012_en/README.md) | Bản dựng chuẩn 27 beat thuần tư liệu đã xuất `build/gulf-of-tonkin-1964.mp4` và 46 contact sheets |
 | VP-013 | `gulf-of-tonkin-1964` | long en (A/B AI visual) | [`gulf-of-tonkin-1964/produce/VP-013_en/`](gulf-of-tonkin-1964/produce/VP-013_en/README.md) | Bản dựng đối chiếu A/B tích hợp 14 tranh minh họa AI (`VA-81`..`VA-94`) và hiệu ứng động, đã xuất `build/gulf-of-tonkin-1964.mp4` |
-| VP-014 | `strategic-hamlet-program-1962-1963` | en | [`strategic-hamlet-program-1962-1963/produce/VP-014_en/`](strategic-hamlet-program-1962-1963/produce/VP-014_en/README.md) | 16 cảnh, 92 bố cục, bản cắt thô 8:23 |
-| VP-016 | `the-fence-around-the-village` | en | [`the-fence-around-the-village/produce/VP-016_en/`](the-fence-around-the-village/produce/VP-016_en/README.md) | just made by `video-new`, not built |
+| VP-014 | `strategic-hamlet-program-1962-1963` | en | [`strategic-hamlet-program-1962-1963/produce/VP-014_en/`](strategic-hamlet-program-1962-1963/produce/VP-014_en/README.md) | 16 cảnh, 92 bố cục, bản cuối 8:22.73 (`506.73 s`), đã ký `HG-3` (2026-11-22), chờ đăng |
+| VP-016 | `the-fence-around-the-village` | en | [`the-fence-around-the-village/produce/VP-016_en/`](the-fence-around-the-village/produce/VP-016_en/README.md) | Bản dựng `1080p` hoàn chỉnh (`426.77 s`, `-14.4 LUFS`, `0` FLAG), chờ Owner kiểm điện thoại `HG-3` |
 | VP-017 | `gulf-of-tonkin-1964` | tiếng Việt (2D Comic Spike) | [`gulf-of-tonkin-1964/produce/VP-017_vi/`](gulf-of-tonkin-1964/produce/VP-017_vi/README.md) | `EPIC-020` · đang dựng gói spike tiếng Việt |

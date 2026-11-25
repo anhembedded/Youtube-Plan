@@ -1,32 +1,34 @@
 # 05 — Kịch bản Hoàn chỉnh (Full Script)
 
-<!-- SCHEMA: FULL_SCRIPT_V2 -->
+<!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
-- **Video:** Who Controlled the Village? (`who-controlled-the-village`)
+- **Video:** Tập 3 · Who Controlled the Village? (`who-controlled-the-village`)
 - **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Giọng kể & Nhịp độ Khóa theo Định dạng (`ACTIVE_SCRIPT_PROFILE`):** [`Profile A: Short 9:16 (Trần câu 15–18 từ · cấm thông tin hành chính ở 0–15s / ~45 từ đầu · tương phản độ dài câu S/M/L · 1 Mid-Shift Re-hook · tối đa 1 khoảng lặng 0.8–1.5s ở twist cuối)` / `Profile B: Long 16:9 (0–30s xác nhận Title/Thumbnail · Conversational Tension ~80% + Climax ~20% · Re-hook mở câu hỏi mới ở mỗi điểm chuyển Sequence · tương phản nhịp sóng S/M/L trần 25 từ · thoát nhanh SEQ-05 <=35–50s)`]
 - **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
-- **Vai trò ngôn ngữ:** Chưa chốt (xem TRACKING.md) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
+- **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-22 <!-- FORMAT: YYYY-MM-DD -->
+- **Ngày lập:** 2026-11-25 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
 ---
 
-## 1. Nhật ký các Lượt Viết (Pass Log; mặc định ba lượt A, B, C)
+## 1. Nhật ký Ba Lượt Viết & Sàng lọc Nhịp câu (Pass Log & `check_narration.py` Vector)
 
 <!-- REQUIRED: THREE_PASS_LOG_TABLE -->
-<!-- RULES: Pass A (Structure & Evidence) -> Pass B (Cinematic Voice) -> Pass C (Compression & Spoken Rhythm). -->
+<!-- RULES: Pass A (Structure, Open Loops & Evidence) -> Pass B (Conversational Tension & Spoken Aliases <=5 words) -> Pass C (Compression & S/M/L Rhythm Contrast). -->
 
-| Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú & Đánh giá chất lượng |
+| Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structural Pass** | Dựng khung sườn lời kể khớp Beat Sheet (`04`) và gán mã bằng chứng | [số từ] | — | 2026-11-22 | [ghi chú] |
-| **Pass B: Narrative Pass** | Thổi hồn điện ảnh, giọng kể theo định hướng kênh | [số từ] | — | 2026-11-22 | [ghi chú] |
-| **Pass C: Compression Pass** | Nén câu chữ, tối ưu tai nghe, kiểm thời lượng | [số từ] | [WPM] | 2026-11-22 | [ghi chú] |
+| **Pass A: Structure, Loops & Evidence** | Khớp 100% Beat Sheet (`04`), thực thi các mốc `[OPEN-Q#]` / `[RE-HOOK]` / `[PAYOFF-Q#]` và gắn mã `[F/I/H/U]` | [số từ] | — | 2026-11-25 | [ghi chú] |
+| **Pass B: Conversational Tension** | Chuyển sang giọng kể giàu sức căng tự nhiên (*smart-friend tone*), cài `Storytelling Fuel (SF-n)` và `Spoken Alias ≤ 5 từ` cho `[I-n]` | [số từ] | — | 2026-11-25 | [ghi chú] |
+| **Pass C: Compression & `S/M/L` Rhythm** | Nén câu theo `ACTIVE_SCRIPT_PROFILE`, trộn câu ngắn `S (≤7 từ)` phá chuỗi câu `M/L` (`≤3` câu cùng nhóm liên tiếp), kiểm `check_narration.py` | [số từ] | [WPM] | 2026-11-25 | [ghi chú] |
 
-- **Tổng số từ bản hoàn thiện:** [số từ]
-- **Thời lượng đọc dự kiến:** [phút giây] (so với thời lượng mục tiêu của `04`)
-- **Tốc độ đọc trung bình (WPM):** [WPM] (mặc định tham khảo: Tiếng Việt 140 đến 155, Tiếng Anh 130 đến 145; dùng để kiểm thời lượng, không phải luật văn phong)
+- **Tổng số từ bản hoàn thiện:** `[số từ]`
+- **Thời lượng đọc dự kiến (`words ÷ WPM + khoảng lặng`):** `[phút:giây]` (so với thời lượng mục tiêu của `04`; thời lượng `SEQ-05` / `PHASE-4` sau Epiphany = `[XXs]`)
+- **Tốc độ đọc tham chiếu (WPM):** `[WPM]` (Short: VI `150–170` / EN `160–180`; Long: VI `120–145` / EN `130–155`, ưu tiên tốc độ đo thực tế của giọng ngách)
+- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `[Dán chuỗi độ dài câu và xác nhận 0 lỗi REVIEW / 0 chuỗi > 3 câu M hoặc L liên tiếp]`
 
 ---
 
@@ -59,12 +61,17 @@
 
 ---
 
+**Bàn giao phần kết và nguồn:** [Câu chuyển có lời nếu được chọn, thẻ nguồn chọn lọc nếu ngách yêu cầu và màn hình điều hướng. Ghi mốc từng phần và dẫn Research Notes khi áp dụng.]
+
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-- [ ] `[QG5-CRIT-1]` Pass Log records the passes actually run, with timestamps and word counts.
-- [ ] `[QG5-CRIT-2]` Estimated runtime (words ÷ pace) fits the target runtime within the niche's tolerance.
-- [ ] `[QG5-CRIT-3]` 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching the dossier.
-- [ ] `[QG5-CRIT-4]` Zero psychological fabrication `[RED-03]`: no invented inner thoughts or unrecorded dialogues.
-- [ ] `[QG5-CRIT-5]` `05b_VOICE_PRODUCTION.md` provides phonetic respelling for all proper names, places, and terms.
-- [ ] `[QG5-CRIT-6]` At least two genuinely different openings shown with the recommended one marked.
+- [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records all 3 passes (`Pass A: Structure & Loops`, `Pass B: Conversational Tension`, `Pass C: Compression & S/M/L Rhythm Contrast`) with dates, word counts, and concrete edit notes.
+- [ ] `[QG5-CRIT-2]` (`Format Runtime Fit`): Estimated runtime (`words ÷ measured/reference WPM + silence seconds`) fits the target runtime of `04_STORY_ARCHITECTURE.md` within the niche's tolerance, with post-climax exit tail inside budget (`<= 50 s` Long / `<= 14 s` Short).
+- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md`; `[I-n]` uses concise `<= 5-word` Spoken Attribution Aliases or beat-level attribution (zero repetitive Wikipedia clauses).
+- [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Zero psychological fabrication `[RED-03]`; every emotional state or quote traces to `SF-n` / `F-n` / `I-n` in `02_SOURCE_DOSSIER.md`.
+- [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): `05b_VOICE_PRODUCTION.md` provides phonetic respelling (`/IPA/` or phonetic guide) for 100% of proper names, places, codes, and ambiguous Sino-Vietnamese terms.
+- [ ] `[QG5-CRIT-6]` (`[RULE-05-ALTERNATIVES]`): At least 2 genuinely different opening variants shown for `B01` with retention trade-offs and the recommended one marked (zero Hook Overclaim).
+- [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Both `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` use valid model delivery cues (`strip_voice_tags.py` clean), strip `[F-n]` tags from `05b` TTS copy, and isolate exact-second silences as `video-retime` notes obeying the Format Silence Cap.
+- [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
+- [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): `check_narration.py` screening passed and `Sentence lengths:` vector verified: (a) opening obeys Format Profile (`0–3 s` interrupt + zero admin clutter in `0–15 s` for Short; `0:00–0:30` Click-Promise Validation for Long), (b) sentence lengths obey Format ceiling (`<= 15–18` words Short; `<= 25` words Long) with `S/M/L` rhythm contrast (`0` runs of `> 3` consecutive same-bucket `M`/`L` sentences), and (c) every Beat Sheet `[RE-HOOK]` / `[OPEN-Q#]` is verbalized cleanly.

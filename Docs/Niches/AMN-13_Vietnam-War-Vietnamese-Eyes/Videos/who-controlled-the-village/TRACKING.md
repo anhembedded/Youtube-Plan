@@ -2,9 +2,9 @@
 
 - **Video:** Tập 3 · *Who Controlled the Village?*
 - **Thời lượng mục tiêu:** 8–10 phút
-- **Định dạng dự kiến:** Bản dài
+- **Định dạng dự kiến:** Bản dài `16:9` (`Profile B: Long 16:9`, khung hồ sơ V3 cập nhật 2026-11-25)
 - **Ngôn ngữ chuẩn:** Chưa chốt
-- **Trạng thái:** ⚪ Đã mở hồ sơ · Chờ lập Tầng 1
+- **Trạng thái:** ⚪ Đã nâng khung hồ sơ lên V3 · Chờ lập Tầng 1 (`QG-1`)
 
 | Cổng | Trạng thái | Việc tiếp theo |
 | :--- | :--- | :--- |
