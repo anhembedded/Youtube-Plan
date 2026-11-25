@@ -4,10 +4,10 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, NICHE_NAME, DATE, STATUS -->
 - **Video:** Dao găm Tlingit (Gwálaa): Hơn cả một lưỡi dao (`tlingit-warrior-dagger-2026`)
 - **Ngách:** AMN-8 — Museum Object Stories (*Hồ sơ thử nghiệm ngoài phạm vi châu Á của `Objects of Asia` — xem `DECISIONS.md` `VD-02`*)
-- **Ngày lập:** 2026-11-25 (Rà soát sau phản biện: 2026-11-25) <!-- FORMAT: YYYY-MM-DD -->
+- **Ngày lập:** 2026-11-25 (Rà soát sau phản biện & Owner chốt D1–D4: 2026-11-25) <!-- FORMAT: YYYY-MM-DD -->
 - **Quy chuẩn áp dụng:** [Luật ngách (Tầng 0)](../../rules/00_PROJECT_CONSTITUTION.md), [Quy chuẩn biên tập](../../rules/01_EDITORIAL_RULES.md), [Quy chuẩn bằng chứng](../../rules/02_EVIDENCE_RULES.md), [Quy chuẩn thị giác & âm thanh](../../rules/03_STYLE_GUIDE.md).
 - **Cổng chất lượng:** `QG-1`
-- **Trạng thái:** 🟡 Revised (Chờ Owner chốt D1–D4) <!-- ENUM: "🟡 Draft", "🟡 Revised (Chờ Owner chốt D1–D4)", "🟢 Pass (QG-1)" -->
+- **Trạng thái:** 🟢 Pass (QG-1) <!-- ENUM: "🟡 Draft", "🟡 Revised (Chờ Owner chốt D1–D4)", "🟢 Pass (QG-1)" -->
 
 ## At a glance
 | Mục | Nội dung |
@@ -103,12 +103,12 @@ Tách bạch rõ giữa **Độ đầy đủ của biểu mẫu (Document Comple
 - [x] `[QG1-CRIT-4]` Phân định rõ In-Scope và Out-of-Scope bằng Lưỡi dao biên tập.
 - [x] `[QG1-CRIT-6]` Đã gắn đầy đủ liên kết quy chuẩn ngách (`rules/`), bảng yêu cầu kênh (§7), bảng trải nghiệm người xem (§8) và bảng truy vết mục tiêu (§9).
 
-### 6.2. Phê duyệt biên tập (`Editorial Approval` — Chờ Owner xác nhận 4 điểm `D1`–`D4`)
-- [ ] `[QG1-CRIT-5]` **Chờ Owner xác nhận 4 quyết định trước khi khóa `QG-1` và mở Tầng 3:**
-  1. **`D1` — Phạm vi kênh:** Xác nhận tiếp tục giữ hồ sơ này ở chế độ thử nghiệm nội bộ ngoài phạm vi châu Á của `@objectsofasia` (`VD-02`), không đăng công khai dưới thương hiệu hiện tại khi chưa có quyết định riêng.
-  2. **`D2` — Luận điểm trung tâm:** Chọn hướng B (*"Một hiện vật không chỉ được định nghĩa bởi công dụng mà người ta tạo ra nó để thực hiện, mà còn bởi ý nghĩa cộng đồng đặt vào nó"*, dùng chuyển dịch vai trò vũ khí làm bối cảnh hỗ trợ) thay vì hướng A (kể chuyện vũ khí chuyển thành biểu tượng địa vị là trục chính).
-  3. **`D3` — Độ sâu thuật ngữ văn hóa:** Chọn mức tiết chế vừa đủ trong bản ngắn ~2 phút (chỉ tập trung vào con dao + ý nghĩa bản sắc gia tộc, giữ thuật ngữ *at.óow* / *koo.éex'* cho phần giải thích sâu ở bản dài nếu làm).
-  4. **`D4` — Định dạng ưu tiên thử nghiệm:** Chọn làm **bản ngắn 9:16 (~2 phút)** trước, hay **bản dài 16:9 (8–15 phút)** với tư liệu lịch sử – văn hóa mở rộng?
+### 6.2. Phê duyệt biên tập (`Editorial Approval` — Owner đã chốt `D1`–`D4` ngày 2026-11-25)
+- [x] `[QG1-CRIT-5]` **Owner đã xác nhận 4 quyết định (`VD-04`, chat ngày 2026-11-25):**
+  1. **`D1` — Phạm vi kênh:** *"Đây chỉ là thử nghiệm là Video en ngắn"* — giữ hồ sơ thử nghiệm nội bộ ngoài phạm vi châu Á của `@objectsofasia` (`VD-02`), không đăng công khai dưới thương hiệu hiện tại.
+  2. **`D2` — Luận điểm trung tâm:** *"như đề xuất"* — chọn hướng B (*"Một hiện vật không chỉ được định nghĩa bởi công dụng mà người ta tạo ra nó để thực hiện, mà còn bởi ý nghĩa cộng đồng đặt vào nó"*).
+  3. **`D3` — Độ sâu thuật ngữ văn hóa:** *"duyệt"* — giữ mức tiết chế vừa đủ cho bản ngắn ~2 phút (dao + hình chạm bản sắc gia tộc; không nhồi *at.óow* / *koo.éex'*).
+  4. **`D4` — Định dạng ưu tiên thử nghiệm:** *"duyệt"* — thực hiện trước **bản ngắn 9:16 tiếng Anh (`short/en`)**.
 
 ---
 
