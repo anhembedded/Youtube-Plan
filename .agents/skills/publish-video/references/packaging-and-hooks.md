@@ -12,8 +12,15 @@ Reference guide for `.agents/skills/publish-video/SKILL.md` on crafting high-con
 
 ### The Title & Thumbnail Synergy Rule
 - **The Thumbnail raises a provocative question or impossible visual paradox:** Max 3 to 4 words. Large, bold, high contrast. (e.g. `IT NEVER HAPPENED.`)
-- **The Title provides context, stakes, and geopolitical consequences:** Under 60 characters for mobile feed readability. (e.g. `The Declassified Cable That Fabricated a War`)
+- **The Title provides context, stakes, and concrete intrigue:** **`<= 55` characters for Shorts** (target `38–52` chars so mobile UI never cuts it mid-thought after 45–50 chars) and **`< 60` characters for 16:9**.
 - **The Golden Rule:** Never repeat the title text on the thumbnail image. Redundancy wastes 50% of your click-through real estate.
+
+### Title & Copy Hygiene (Anti-AI Cliché, Evidence & Mobile Limits)
+Every title and description draft MUST pass these checks before owner hand-off:
+1. **No AI-Formula Titles:** Strictly ban synthetic essay/ChatGPT templates such as `"A, B, and C: Inside a..."`, `"What [X] Reveals Beyond [Y]"`, colon-heavy museum labels, and clickbait em-dash (`—`) splits on Shorts titles. Write crisp human curiosity questions or vivid contrasts instead.
+2. **Audience-Natural Phrasing:** Do not put obscure untranslated loanwords (e.g. `Gwálaa`) or unfamiliar metric units alone in US/global English Shorts titles when plain natural English converts better.
+3. **Causal & Evidence Logic Check:** Never combine events with broken causality (e.g. carving an object *"when the owner's name was lost"* — the name was lost decades later) and never upgrade nouns past verified source records (e.g. writing *"Grizzly"* when the museum record says *"bear"*).
+4. **Clean Public Copy (Grammar + Zero Internal Codes):** Proofread English/Vietnamese grammar (`a` vs `an`, clause consistency) and **strip all internal system IDs (`[SRC-nnn]`, `F-nn`, `H-nn`, `VD-nn`)** out of copy-paste Description, Caption, and Pinned Comment blocks (keep traceability only in internal markdown metadata above code fences).
 
 ---
 
@@ -67,8 +74,10 @@ Never invent modern neon, glowing greens, or Hollywood-action-movie color gradin
 
 ## 5. Hook Quality Gate Checklist (HG-Pack)
 Before submitting titles and packaging for owner review:
-- [ ] **Not Informational Only:** Does the title present a mystery, dilemma, or paradox rather than an encyclopedia entry?
+- [ ] **Not Informational Only & No AI Clichés:** Does the title raise real intrigue in natural human language without ChatGPT formulas (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, em-dash splits)?
+- [ ] **Logic & Evidence Accurate:** Zero temporal/causal mismatches and zero noun inflation past the source record?
 - [ ] **No Thumbnail Duplication:** Is the thumbnail text different from the title?
-- [ ] **Under 60 Characters:** Can mobile viewers read the entire title without it being truncated by ellipsis (`...`)?
+- [ ] **Mobile Length Safe (`<= 55` Shorts / `< 60` Long):** Can mobile viewers read the whole Shorts title without 45–50 char truncation (`...`)?
+- [ ] **Public Copy Scrubbed:** Grammar verified and all `[SRC-nnn]` / internal IDs stripped from copy-paste blocks?
 - [ ] **Safe Zone Verified:** Is the 9:16 thumbnail text entirely within the 20%–65% vertical window?
 - [ ] **Brand Palette Checked:** Are colors strictly confined to Aged Paper, Charcoal, Battlefield Bronze, and Archival Red?

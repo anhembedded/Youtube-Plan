@@ -11,15 +11,17 @@
 
 ## 1. Tiêu đề Video (Title Candidates)
 
-- **Lựa chọn 1 (Ưu tiên):** [Tiêu đề hấp dẫn, gợi tò mò, có từ khóa chính]
-- **Lựa chọn 2:** [Phương án tiêu đề mang tính nghịch lý]
-- **Lựa chọn 3:** [Phương án tiêu đề trực diện, chuẩn SEO tìm kiếm]
+> Quy chuẩn bắt buộc: Shorts **`<= 55` ký tự** (tránh cắt chữ trên điện thoại sau 45–50 ký tự; bản dài `< 60` ký tự), **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
+
+- **Lựa chọn 1 (Ưu tiên — Nghịch lý / Câu hỏi tự nhiên):** [Tiêu đề gọn `<= 55` ký tự, đánh đúng Hook của video]
+- **Lựa chọn 2 (Khí chất / Tương phản vật chất):** [Phương án ngắn gọn, giàu sức gợi, không sáo rỗng AI]
+- **Lựa chọn 3 (Khoảng trống lịch sử / Di sản):** [Phương án ngắn giàu cảm xúc dựa trên khoảng trống bằng chứng]
 
 ---
 
 ## 2. Phần Mô tả Video (Video Description)
 
-Nếu quy chuẩn ngách có hồ sơ nguồn công khai, thêm mục **Sources & Research** với nguồn sơ cấp, nghiên cứu thứ cấp, credit hình, link tới Research Notes, chuẩn biên tập và sổ đính chính. Kiểm URL công khai theo yêu cầu của ngách trước khi trình duyệt.
+> Kiểm tra chính tả/ngữ pháp tự nhiên (*a/an*, cấu trúc câu không chắp vá kiểu AI), và **xóa toàn bộ mã hệ thống nội bộ (`[SRC-nnn]`, `H-01`, `VD-nn`) khỏi các khối ```text``` dùng để copy-paste công khai** (giữ mã truy vết ở phần ghi chú nội bộ phía trên). Nếu quy chuẩn ngách có hồ sơ nguồn công khai, thêm mục **Sources & Research** với link đã kiểm URL sống.
 
 ```text
 [Đoạn văn ngắn 2-3 câu khơi gợi nội dung và đặt câu hỏi mở cho người xem]

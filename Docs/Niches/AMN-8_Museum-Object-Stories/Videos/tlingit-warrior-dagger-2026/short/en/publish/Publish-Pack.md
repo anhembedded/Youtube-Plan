@@ -6,65 +6,61 @@
 - **Ngách:** AMN-8_Museum-Object-Stories *(Hồ sơ thử nghiệm nội bộ ngoài phạm vi châu Á — xem `DECISIONS.md` `VD-02`)*
 - **Ngày chuẩn bị:** 2026-11-25
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
-- **Khóa xuất bản (`VD-02`):** **KHÔNG đăng công khai lên `@objectsofasia` (`YouTube Shorts` / `Facebook Reels`).** Gói dưới đây phục vụ nghiệm thu kỹ thuật & thử nghiệm nội bộ; khi muốn phát hành ngoài phạm vi châu Á, cần Owner mở khóa quyết định `VD-02` trước.
+- **Khóa xuất bản (`VD-02`):** **KHÔNG đăng công khai lên `@objectsofasia` (`YouTube Shorts` / `Facebook Reels`).** Gói dưới đây phục vụ nghiệm thu kỹ thuật & thử nghiệm nội bộ; chỉ đăng khi Owner dỡ khóa `VD-02`.
+- **Truy vết nguồn nội bộ (không dán vào copy công khai):** `SRC-472` (Cleveland Museum of Art `1916.720`, `1916.719`), `SRC-473` (Princeton `PU 5214`, Sealaska Heritage Institute), `SRC-474` (G. T. Emmons, *The Tlingit Indians*), `SRC-475` (Dauenhauer & Dauenhauer 1990; Rosita Worl / Smithsonian).
 
 ---
 
-## 1. Tiêu đề Video (Title Candidates — Internal Test / Review Draft)
+## 1. Tiêu đề Video (Title Candidates — Shorts Mobile `<= 55` ký tự, sạch mùi AI & chuẩn `H-01`)
 
-- **Lựa chọn 1 (Ưu tiên — giữ thế đối lập vật liệu, trung thực 100%):** `Ivory, Abalone, and 19 cm of Steel: Inside a Tlingit Gwálaa Dagger`
-- **Lựa chọn 2 (Nhấn khoảng trống khuyết danh & câu hỏi cốt lõi):** `Why Carve a Grizzly Into a Dagger Hilt—When the Owner's Name Is Lost?`
-- **Lựa chọn 3 (Chuẩn tìm kiếm bảo tàng):** `What a 19th-Century Tlingit Dagger Reveals Beyond Its Steel Blade`
+- **Lựa chọn 1 (Ưu tiên — Nghịch lý vật liệu, 43 ký tự):** `Why Put Fragile Seashell on a Steel Dagger?`
+- **Lựa chọn 2 (Công phu & khí chất, 49 ký tự):** `This Alaskan Dagger Was Built for More Than Steel`
+- **Lựa chọn 3 (Khoảng trống lịch sử `U-01`, 45 ký tự):** `We Lost the Owner’s Name. The Carving Stayed.`
+- **Lựa chọn 4 (Khớp cận cảnh đầu gấu / Cover, 42 ký tự):** `A Carved Ivory Bear on 19 cm of Cold Steel`
 
 ---
 
-## 2. Phần Mô tả Video (Video Description Draft)
+## 2. Phần Mô tả Video (Video Description Draft — đã xóa toàn bộ mã `[SRC-nnn]`)
 
 ```text
-Ivory at the pommel, iridescent green-blue abalone shell, cord, leather, and nineteen centimeters of ridged steel. What happens when a weapon moves from combat toward a emblem of clan lineage and status—yet the individual maker and owner before 1916 remain unknown?
+Carved ivory, Pacific abalone shell, and a nineteen-centimeter steel blade. This Tlingit dagger from Southeast Alaska entered the Cleveland Museum of Art in 1916—with no record of its maker or owner. Yet the carved figure above its grip still speaks for the community behind it.
 
 ---
-📌 Transparency & Editorial Note (D-033 / VD-02):
-- Draft attribution: Independent experimental draft (internal research & editorial test; not published to Objects of Asia / not affiliated with or endorsed by The Cleveland Museum of Art).
-- Narration: AI voice (ElevenLabs, Nichalia Schwartz / Eleven v4).
+📌 Transparency & Editorial Note:
+- Attribution: Independent experimental draft (not affiliated with or endorsed by The Cleveland Museum of Art).
+- Narration: AI voice (ElevenLabs).
 - Imagery: Real museum photographs under Open Access (CC0) and public-domain Natural Earth vector geography (no synthetic historical reconstructions).
 
 ---
-📚 Primary & Secondary Sources (SRC-472..SRC-475):
-- The Cleveland Museum of Art, Open Access Collection — Dagger (Gwálaa), 1916.720 & Companion Example 1916.719 (Gift of J. H. Wade, 1916, CC0). [SRC-472]
-- Princeton University Art Museum (PU 5214, collected in Klukwan, Alaska before 1894) & Sealaska Heritage Institute (crests, at.óow, koo.éex'). [SRC-473]
-- Lt. George Thornton Emmons (ed. Frederica de Laguna), "The Tlingit Indians" (copper-to-steel metallurgy & chest-sheath daggers). [SRC-474]
-- Nora Marks Dauenhauer & Richard Dauenhauer (1990), "Haa Tuwunáagu Yís, for Healing Our Spirit: Tlingit Oratory"; Rosita Worl, Smithsonian Learning Lab. [SRC-475]
+📚 Primary & Secondary Sources:
+- The Cleveland Museum of Art, Open Access Collection — Dagger (Gwálaa), 1916.720 & Companion Example 1916.719 (Gift of J. H. Wade, 1916, CC0).
+- Princeton University Art Museum (PU 5214, collected in Klukwan, Alaska before 1894) & Sealaska Heritage Institute.
+- Lt. George Thornton Emmons (ed. Frederica de Laguna), "The Tlingit Indians" (copper-to-steel metallurgy & chest-sheath daggers).
+- Nora Marks Dauenhauer & Richard Dauenhauer (1990), "Haa Tuwunáagu Yís, for Healing Our Spirit: Tlingit Oratory"; Rosita Worl, Smithsonian Learning Lab.
 
-#Tlingit #Gwalaa #MuseumObject #MaterialCulture #IndigenousArt #ClevelandMuseumOfArt #History
+#Tlingit #MuseumObject #MaterialCulture #IndigenousArt #ClevelandMuseumOfArt #History
 ```
 
 ---
 
-## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment Draft theo D-053 / CH-12)
+## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment Draft theo `D-053` / `CH-12`, sạch mã nội bộ)
 
 ```text
-What stands out more to you on this gwálaa—the nineteen-centimeter steel blade, or the bear and human carving just above the grip?
+What stands out more to you on this dagger—the steel blade, or the bear and human figure carved above the grip?
 
-📌 Verified Museum & Scholarly Sources:
-1. The Cleveland Museum of Art — Dagger (Gwálaa), 1916.720 & 1916.719 (Gift of J. H. Wade, 1916, CC0 Open Access) [SRC-472]
-2. Princeton University Art Museum (PU 5214) & Sealaska Heritage Institute (Tlingit crest & at.óow heritage definitions) [SRC-473]
-3. Lt. George Thornton Emmons (ed. Frederica de Laguna), The Tlingit Indians [SRC-474]
-4. Nora Marks Dauenhauer & Richard Dauenhauer (1990), Haa Tuwunáagu Yís, for Healing Our Spirit; Rosita Worl (Smithsonian Learning Lab) [SRC-475]
-
-If you spot any historical detail we can state more accurately, please share a primary or institutional source below.
+Sources: The Cleveland Museum of Art — Dagger (Gwálaa), 1916.720 & 1916.719 (Gift of J. H. Wade, 1916, CC0 Open Access); Princeton University Art Museum (PU 5214) & Sealaska Heritage Institute; Lt. George Thornton Emmons (ed. Frederica de Laguna), The Tlingit Indians; Nora Marks Dauenhauer & Richard Dauenhauer (1990), Haa Tuwunáagu Yís, for Healing Our Spirit; Rosita Worl (Smithsonian Learning Lab). If you spot any historical detail we can state more accurately, please share a primary or institutional source below.
 ```
 
 ---
 
 ## 4. Thẻ Từ khóa (Tags / Hashtags)
-`Tlingit dagger`, `Gwalaa`, `Cleveland Museum of Art 1916.720`, `Northwest Coast art`, `Tlingit crest carving`, `museum object story`
+`Tlingit dagger`, `Cleveland Museum of Art 1916.720`, `Northwest Coast art`, `Tlingit carving`, `museum object story`
 
 ---
 
 ## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
 
-- **Đối với bản ngắn (9:16 Shorts / Reels):** Đã xuất ảnh bìa **[`cover_9x16.jpg`](cover_9x16.jpg)** (`1080×1920`, `319.9 KB`, chụp thật `VA-01` CMA `1916.720 (CC0)`, không che mặt gấu ngà & dải bào ngư xanh, chữ trơn `Source Serif 4`: *"IVORY & SHELL. / 19 CM OF STEEL."*, nhãn *"TLINGIT · CLEVELAND MUSEUM OF ART"*, dòng nguồn góc dưới trái trong safe zone).
+- **Đối với bản ngắn (9:16 Shorts / Reels):** Đã xuất ảnh bìa **[`cover_9x16.jpg`](cover_9x16.jpg)** (`1080×1920`, `319.9 KB`, chụp thật `VA-01` CMA `1916.720 (CC0)`, không che mặt gấu ngà & dải bào ngư xanh, chữ trơn `Source Serif 4`: *"IVORY & SHELL. / 19 CM OF STEEL."*, nhãn *"TLINGIT · CLEVELAND MUSEUM OF ART"*, dòng nguồn góc dưới trái trong safe zone). *(Phương án thay thế không chữ cho feed YouTube Shorts nếu cần: frame `0.5 s` của `VA-01` tại `S01_preview.jpg`.)*
 - **Đối với bản dài (16:9):** Không áp dụng (`VD-04` chỉ làm bản ngắn `short/en`).
 
 ## 6. CTA và màn hình kết

@@ -67,7 +67,7 @@ Every test ID must evaluate to PASS:
 - [ ] `[QG8-CRIT-1]` Master video rendered in 1080p+, 30 fps, H.264/AAC with smooth motion and no dropped frames.
 - [ ] `[QG8-CRIT-2]` Sound calibrated to −14 LUFS (±1.0) and True Peak ≤ −1.0 dBFS; room tone preserved in silences.
 - [ ] `[QG8-CRIT-3]` Subtitles 100% synchronized, spelled correctly, and positioned within mobile UI safe zones.
-- [ ] `[QG8-CRIT-4]` Publish Pack complete: title, full `SRC-xx` cited description, pinned comment, and thumbnail.
+- [ ] `[QG8-CRIT-4]` Publish Pack complete: human-sounding mobile-safe titles (`<= 55` chars for Shorts, `< 60` chars for long; zero AI clichés, causal errors, or inflated terms), grammatically clean Description & Pinned Comment with verified public source citations (all `[SRC-xx]` internal IDs stripped from public copy-paste blocks), and rendered thumbnail/cover asset inspected on frame.
 - [ ] `[QG8-CRIT-5]` Physical mobile audit logged and Owner final acceptance recorded (`PASS 🔴 HG-3`).
 
 - [ ] `[QG8-CRIT-6]` Verify the niche-specific publishing deliverables declared at QG-1. Where required, check the Selected Sources card and End Screen in the final cut, match Research Notes timecodes and credits to the export, and open the public Research Notes, Editorial Standards and Corrections links before approval.
