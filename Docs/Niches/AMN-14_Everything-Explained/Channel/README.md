@@ -1,6 +1,6 @@
 # Cấu hình Kênh & Hồ sơ Thương hiệu (`ConMeoBietBoi` / `AMN-14`)
 
-> **Trạng thái kích hoạt:** Bản chuẩn bị sẵn từ Discover (`EPIC-022`); chỉ trở thành thông số vận hành chính thức sau khi Owner duyệt Gate 2 và thu xếp trần 2 ngách ([D-157](../../../Decisions/D-157_open-amn14-everything-explained-discover.md)). Chưa tạo tài khoản công khai trên YouTube/Facebook.
+> **Trạng thái kích hoạt:** Hồ sơ De-risk đã kích hoạt theo Gate 2 ([D-158](../../../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md)); chưa tạo tài khoản công khai trên YouTube/Facebook (việc tạo kênh riêng do Owner quyết định sau gói tiền kỳ).
 
 | Mã | Quy chuẩn chính thức dự kiến | Nguồn xuất xứ (`Research/` & Quyết định) |
 | :--- | :--- | :--- |

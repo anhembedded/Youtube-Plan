@@ -201,7 +201,7 @@ Owner đề xuất mở ngách giải thích cơ chế (*Everything Explained*: 
 - **Điều kiện bắt buộc để mở De-risk (quyết định của owner):**
   1. **Thu xếp trần 2 ngách (`Strategy §1`, `D-157`):** Chọn **tạm dừng `AMN-8` hay `AMN-13`** để nhường 1 suất De-risk cho `AMN-14` (hoặc giữ `AMN-14` ở trạng thái *Gate 2 Đạt — chờ mở De-risk* cho tới khi hoàn tất mốc hiện tại của `AMN-13`).
   2. **Spike đầu tiên khi vào De-risk:** Chỉ làm **1 video thử `16:9` + 1 Short cắt phễu** để đo giờ thực tế (`A33`, `KPI-7`) và dựng bộ component sơ đồ mẫu `PRO-007`, không chi tiền mua thiết bị mới và không tạo kênh công khai trước khi chốt đề tài thử.
-- **Owner duyệt:** Gate 2 của `AMN-14` (kèm quyết định về trần 2 ngách).
+- **Owner duyệt:** **Gate 2 PASS (2026-11-26, [D-158](../../../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md))** — nới tạm trần 3 ngách ở De-risk, mở tập thử 01 `TOPIC-09` ([EPIC-023](../../../../Tasks/epics/EPIC-023_derisk-everything-explained/README.md)).
 
 ## Sources
 - **[SRC-478](../../../README.md#7-source-register):** Owner trong chat, 2026-11-26 ([D-157](../../../Decisions/D-157_open-amn14-everything-explained-discover.md)).

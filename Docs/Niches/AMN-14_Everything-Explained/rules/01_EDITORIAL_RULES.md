@@ -10,8 +10,8 @@
 
 1. **`[ED-01]` Mechanism over Headlines:** Ưu tiên giải thích cơ chế hơn việc kể lại tiêu đề.
 2. **`[ED-02]` Evidence before Explanation:** Mọi lời giải thích phải có cơ sở nguồn kiểm chứng được.
-3. **`[ED-03]` Clarity over Complexity (Chuẩn Lớp 9):** Đơn giản hóa cách diễn đạt bằng tư duy trừu tượng, mô hình hệ thống và ví dụ trực quan để **người trẻ từ trình độ lớp 9 vẫn hiểu trọn vẹn vấn đề phức tạp**, nhưng tuyệt đối không làm sai bản chất cơ chế ([SRC-480](../../../README.md#7-source-register)).
-4. **`[ED-04]` Curiosity without Sensationalism:** Tạo tò mò bằng câu hỏi sắc và sự khám phá cơ chế, không bằng giật gân.
+3. **`[ED-03]` Clarity over Complexity (Chuẩn Lớp 9, không học thuật):** Diễn đạt bằng tư duy trừu tượng, ẩn dụ đời thường và mô hình trực quan để **người trẻ từ trình độ lớp 9 vẫn hiểu trọn vẹn**, tuyệt đối tránh giọng giảng bài nặng công thức/thuật ngữ đại học, nhưng vẫn giữ đúng bản chất cơ chế ([SRC-480](../../../README.md#7-source-register), [SRC-482](../../../README.md#7-source-register)).
+4. **`[ED-04]` Curiosity without Sensationalism (Khám phá công nghệ & cơ chế):** Dẫn dắt bằng **tinh thần tò mò khám phá** (*"tại sao thứ này lại làm được như vậy?"*) và niềm vui vỡ lẽ khi mở nắp hộp đen công nghệ/kỹ thuật — không giật gân, cũng không khô cứng như giáo trình ([SRC-482](../../../README.md#7-source-register)).
 5. **`[ED-05]` Understanding over Opinion:** Tập trung giúp người xem hiểu cách hệ thống vận hành thay vì áp đặt quan điểm cá nhân.
 6. **`[ED-06]` Useful Knowledge over Disposable Content:** Ưu tiên giá trị học hỏi có thể tồn tại sau khi xu hướng qua đi.
 
@@ -63,12 +63,17 @@ Kênh đi theo chiến lược **trend-driven, nhưng mechanism-first**. Không 
   4. `Visual Potential`: Có thể trực quan hóa cơ chế bằng sơ đồ/đồ họa không?
   5. `Learning Value`: Người xem học được gì có giá trị lâu dài?
 - **Đầu ra bắt buộc (`Topic Brief` tại `topic-pool/` hoặc Tầng 1 `01_EDITORIAL_DIRECTION.md`):** Chủ đề · Trend signal · Thị trường đang quan tâm · Lý do đáng làm · Câu hỏi trung tâm · Cơ chế sẽ giải thích · Nguồn sơ bộ · Rủi ro thông tin · Góc kể đề xuất · Định dạng phù hợp · Khả năng mở rộng thành cluster · Quyết định: **Accept / Hold / Reject**.
+- **Quy tắc cho hiện tượng từ trò chơi điện tử / giải trí số ([SRC-481](../../../README.md#7-source-register)):** Một hiện tượng xuất hiện trong trò chơi điện tử (ví dụ *GTA 6*) là đề tài hợp lệ khi thỏa cả 3 điều kiện:
+  1. Thực chất giải thích được cơ chế công nghệ, phần mềm hoặc kỹ thuật thuộc `PIL-01` / `PIL-02` (không làm review gameplay, cốt truyện, ending, easter egg, hay doanh thu game).
+  2. Tách bạch **hiện tượng game làm điểm mở** với **cơ chế phần mềm/vật lý tổng quát (`Confirmed` từ tài liệu mô phỏng/kỹ thuật công khai)** — không suy đoán mã nguồn nội bộ chưa công bố của hãng game (`Unknown`, `[RED-01]`).
+  3. Tuân thủ bản quyền hình ảnh `Mức B` (`C1`): ưu tiên sơ đồ mô phỏng tự dựng (`PRO-007`) + đạo cụ/thí nghiệm thật; không tự ý cắt ghép trailer hay ảnh báo chí `Mức C`.
 
 ---
 
 ## 5. Mô hình hóa Cơ chế Bắt buộc Trước Kịch bản (Mechanism Modeling Gate)
 
-Trước khi chuyển sang Tầng 5 (`WORKFLOW_05` viết lời kịch bản), Tầng 3/Tầng 4 bắt buộc hoàn thành hồ sơ **Mô hình Cơ chế** trả lời đủ 8 câu hỏi:
+Trước khi chuyển sang Tầng 5 (`WORKFLOW_05` viết lời kịch bản), Tầng 3/Tầng 4 bắt buộc hoàn thành hồ sơ **Mô hình Cơ chế** trả lời đủ bước **0** (định vị đối tượng) và **8 câu hỏi** cốt lõi ([SRC-485](../../../README.md#7-source-register)):
+0. **Đối tượng kỹ thuật, biến thể & biên giới áp dụng:** Cơ chế này áp dụng cho cấu hình kỹ thuật nào, các biến thể phổ biến khác nhau ở đâu (tránh trộn 2 trục phân loại như kiểu dáng và động cơ), và trường hợp nào đứng ngoài phạm vi lời giải thích?
 1. Hệ thống hoặc hiện tượng gồm những **thành phần** nào?
 2. Mỗi thành phần có **chức năng** gì?
 3. Các thành phần **tương tác** với nhau như thế nào?

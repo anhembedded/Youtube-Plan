@@ -2,8 +2,8 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 0.2 (2026-11-26: hoàn tất Discover mỏng `EPIC-022`, đề xuất Gate 2 có điều kiện) · 0.1 (2026-11-26) |
-| Trạng thái | **Discover mỏng xong — chờ owner duyệt Gate 2** ([Discover](Research/Discover.md#8-conclusion-and-gate-2)); giữ ở Discover tới khi thu xếp trần 2 ngách ([D-157](../../Decisions/D-157_open-amn14-everything-explained-discover.md)) |
+| Phiên bản | 0.3 (2026-11-26: Gate 2 PASS vào De-risk theo [D-158](../../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), mở `TOPIC-09`) · 0.2 (2026-11-26) · 0.1 (2026-11-26) |
+| Trạng thái | **Gate 2 PASS, ở De-risk ([D-158](../../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), ngoại lệ tạm thời 3 ngách)**; De-risk ở [EPIC-023](../../../Tasks/epics/EPIC-023_derisk-everything-explained/README.md); tập thử 01: [chay-ro-dai-xe-moi-2026](Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) |
 | Nối với | [Luật Tầng 0 (`rules/00..03`)](rules/00_PROJECT_CONSTITUTION.md) · [Hồ sơ Kênh (`Channel/`)](Channel/README.md) · [Bể đề tài (`Topic-Pool`)](topic-pool/Topic-Pool.md) · [Theo dõi (`TRACKING`)](TRACKING.md) · [Quyết định (`DECISIONS`)](DECISIONS.md) · [Số đo (`Channel-Results`)](Channel-Results.md) · [Discover của ngách](Research/Discover.md) · [EPIC-022](../../../Tasks/epics/EPIC-022_discover-everything-explained/README.md) · [Clarify G1, G2, G3](../../Project-Management/Initiation-phase/Clarify/Clarify.md) · [AMN-11](../AMN-11_Software-Engineering-Thinking/Niche.md) |
 
 ## At a glance
@@ -34,4 +34,4 @@ Không đứt nguồn và giữ lợi thế bất đối xứng nhờ chuyên m�
 Lớp 0: `CR-36, CR-35, CR-40, CR-41` ✅; `CR-42` 🟡 (trục chính `16:9`, Shorts là phễu). Lớp 1: `CR-33, CR-32` ✅; `CR-31, CR-30, CR-43` 🟡. Lớp 2: `CR-23, CR-34` ✅; `CR-39, CR-37, CR-44, CR-24` 🟡; `CR-38, CR-22` ❔. Chi tiết: [Discover §5](Research/Discover.md#5-chấm-theo-niche-criteria).
 
 ## 9. Kết luận và bước tiếp
-**Đề nghị Gate 2: vào De-risk có điều kiện** — chờ owner duyệt Gate 2 và quyết định tạm dừng `AMN-8` hoặc `AMN-13` (hoặc giữ `AMN-14` chờ tới khi `AMN-13` xong mốc hiện tại, [D-157](../../Decisions/D-157_open-amn14-everything-explained-discover.md)). Chưa tạo kênh, chưa quay/dựng video thử trước khi duyệt.
+**Gate 2 đã duyệt (`D-158`):** Đang chạy De-risk tập thử đầu tiên `TOPIC-09` ([chay-ro-dai-xe-moi-2026](Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md), đã xong `QG-1`), việc kế tiếp là hoàn tất `02_SOURCE_DOSSIER.md` (`QG-2`). Chưa tạo kênh công khai hay chi tiền mua thiết bị.

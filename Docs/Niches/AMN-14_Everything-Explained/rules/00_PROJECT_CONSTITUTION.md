@@ -27,7 +27,7 @@
   > *Trend provides the topic. Mechanism provides the value.*
   > *(Xu hướng cung cấp chủ đề. Cơ chế tạo ra giá trị.)*
 - **Lời hứa với Người xem (Editorial Promise):** Khi xem video, khán giả cần nhận được một lời giải thích thực sự, không chỉ là một bản tóm tắt sự kiện — *"Sau khi xem, bạn không chỉ biết thêm một sự kiện. Bạn hiểu thêm một phần cách thế giới vận hành."*
-- **Lợi thế Cạnh tranh của Kênh:** Kênh không cạnh tranh chủ yếu bằng tốc độ đưa tin. Kênh cạnh tranh bằng khả năng biến thông tin phức tạp thành kiến thức dễ hiểu (**chuẩn đọc hiểu mức lớp 9**, [SRC-480](../../../README.md#7-source-register)), trực quan và có giá trị lâu dài, qua góc nhìn liên ngành **kỹ sư cơ điện tử** (kết nối cơ khí – điện tử – nhúng – AI) và tư duy trừu tượng / hệ thống của người dẫn trung tâm.
+- **Lợi thế Cạnh tranh & Tông truyền đạt của Kênh:** Kênh không cạnh tranh bằng tốc độ đưa tin, và **không đi theo hướng giảng bài học thuật khô khan** ([SRC-482](../../../README.md#7-source-register)). Kênh giữ **giá trị cơ chế thực chất** ở lớp nền, nhưng thể hiện như một **hành trình thỏa mãn trí tò mò, khám phá công nghệ và cơ chế** sao cho **mức lớp 9 vẫn hiểu dễ dàng** ([SRC-480](../../../README.md#7-source-register)), qua góc nhìn liên ngành **kỹ sư cơ điện tử** của người dẫn trung tâm.
 
 ---
 
