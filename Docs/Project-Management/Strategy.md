@@ -37,6 +37,7 @@ Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạn
 | 2026-11-04 | AMN-8 vào De-risk trước, AMN-9 sau | [D-017](../Decisions/D-017_amn8-derisk-first-amn9-later.md) |
 | 2026-11-10 | Discover AMN-11 (tư duy kỹ sư phần mềm thời AI, Việt Nam trước) theo yêu cầu owner; chiếm chỗ thứ hai, AMN-9 chờ | [D-040](../Decisions/D-040_discover-amn11-software-engineering-thinking.md) |
 | 2026-11-10 | AMN-11 qua Gate 2 vào De-risk có điều kiện; tiếng Việt cho loạt thử; kênh riêng; kiểm độc lập bằng trợ lý tạm dừng | [D-041](../Decisions/D-041_amn11-gate2-pass-to-derisk.md) |
+| 2026-11-26 | Mở Discover mỏng AMN-14 (*Everything Explained* / *Kỹ sư chơi ghita*) dưới ngoại lệ tạm thời 3 ngách; tiếng Việt; `16:9` + Shorts phễu | [D-157](../Decisions/D-157_open-amn14-everything-explained-discover.md) |
 
 ## 4. Checklist đổi hướng
 Khi một quyết định bỏ hay đổi một ngách, một định dạng, một nền tảng hoặc đường kiếm tiền, cùng một lần sửa phải:

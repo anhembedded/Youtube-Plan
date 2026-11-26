@@ -1,0 +1,23 @@
+{
+  "niche_id": "AMN-14",
+  "niche_slug": "everything-explained",
+  "niche_title": "Everything Explained (ConMeoBietBoi)",
+  "version": "0.1.0",
+  "vidkit_profile": {
+    "colors": {
+      "bg_dark": "#0F141B",
+      "accent": "#38BDF8",
+      "text_primary": "#F1F5F9",
+      "text_secondary": "#94A3B8"
+    },
+    "fonts": {
+      "title": "Be Vietnam Pro",
+      "subtitle": "Be Vietnam Pro",
+      "body": "Be Vietnam Pro"
+    },
+    "audio": {
+      "voice_ducking_db": -18.0,
+      "master_lufs": -14.0
+    }
+  }
+}

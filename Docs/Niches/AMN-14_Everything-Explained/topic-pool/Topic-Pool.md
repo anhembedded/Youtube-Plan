@@ -1,0 +1,27 @@
+# Bể Đề tài & Ý tưởng Video (Topic Pool — `QG-0`)
+
+- **Mã ngách:** `AMN-14` (`ConMeoBietBoi` / *Everything Explained*)
+- **Ngày cập nhật:** 2026-11-26
+
+Bể chứa các đề tài thuộc 2 trụ cột mũi nhọn khởi động (**`PIL-01` Công nghệ & Hệ thống số** và **`PIL-02` Kỹ thuật & Thế giới vật lý**) trước khi qua cổng `QG-0` (*Topic Qualification*, xem [01_EDITORIAL_RULES.md §4](../rules/01_EDITORIAL_RULES.md#4-quy-trình-chọn-đề-tài--cổng-kiểm-đề-tài-qg-0-topic-qualification)).
+
+---
+
+## 1. Danh sách Đề tài Ứng viên (Chưa khóa tập thử đầu tiên)
+
+| Mã đề tài | Trụ cột / Định dạng | Câu hỏi trung tâm (mức lớp 9 hiểu được) | Nguồn cấp 1–3 dự kiến | Hình ảnh chính (`Mức B`) | Trạng thái |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| `TOPIC-01` | `PIL-02` · `FMT-A/B` | **Tại sao bình gas rò rỉ trong bếp kín có thể thổi bay cả căn nhà dù ngọn lửa ban đầu rất nhỏ?** (Cơ chế tích tụ nồng độ LEL–UEL & sóng áp suất) | Tài liệu an toàn LPG, NFPA / datasheet propane-butane, kết luận kỹ thuật công khai | Sơ đồ động `PRO-007` (tỷ lệ khí-không khí, giãn nở nhiệt) + mô hình an toàn | 🟡 Ứng viên thử (`QG-0` chờ chấm) |
+| `TOPIC-02` | `PIL-01` · `FMT-B/C` | **Một đoạn tin nhắn "mã hóa đầu cuối" thực chất khóa và mở bằng cách nào mà máy chủ ở giữa không đọc lén được?** | Tài liệu kỹ thuật Signal / X3DH / TLS RFC | Sơ đồ động trao đổi khóa công khai–bí mật + ẩn dụ ổ khóa lớp 9 | 🟡 Ứng viên thử (`QG-0` chờ chấm) |
+| `TOPIC-03` | `PIL-02` · `FMT-C` | **Khi bạn gảy dây đàn guitar, âm thanh biến thành tín hiệu số trên điện thoại và loa phát lại như thế nào?** *(Chạm trực tiếp góc Cơ điện tử + Guitar)* | Tài liệu vật lý sóng đứng, ADC/DAC, Nyquist, cảm biến điện từ / piezo | Quay tay + đàn guitar thật + mạch thu/oscilloscope + sơ đồ sóng `PRO-007` | 🟡 Ứng viên thử (`QG-0` chờ chấm) |
+| `TOPIC-04` | `PIL-01` · `FMT-B` | **Bên trong cục pin Lithium-ion thực sự chuyển electron thế nào, và điều gì xảy ra bên trong ngay trước khi pin phồng hoặc cháy?** | Tài liệu kỹ thuật cell Li-ion, cơ chế thermal runaway (NREL/UL) | Sơ đồ động lớp cực + quay thực tế mạch BMS/pin an toàn | ⚪ Ý tưởng |
+| `TOPIC-05` | `PIL-01` · `FMT-A/B` | **Con chip nhỏ xíu trong thẻ từ hay điện thoại giao tiếp không dây không cần pin bên trong thẻ bằng cách nào?** (RFID/NFC) | Chuẩn ISO/IEC 14443, tài liệu cảm ứng điện từ | Quay tay thẻ/mạch đọc + sơ đồ cuộn dây cộng hưởng `PRO-007` | ⚪ Ý tưởng |
+
+---
+
+## 2. Cổng Sàng lọc Đề tài (`QG-0` Topic Qualification)
+Mỗi đề tài muốn mở thư mục video phải có `Topic Brief` đạt đủ:
+- [ ] Thuộc `PIL-01` hoặc `PIL-02` trong giai đoạn khởi động (`D-157`, `Q-035`) và tuân thủ 9 Lằn ranh đỏ (`00_PROJECT_CONSTITUTION.md`).
+- [ ] Đạt 5 tiêu chí (`Relevance`, `Mechanism`, **`Evidence` cổng cứng**, `Visual Potential`, `Learning Value`), trong đó `Evidence` có nguồn cấp 1–3 xác minh được (`02_EVIDENCE_RULES.md`).
+- [ ] Minh họa được 100% bằng sơ đồ tự dựng (`PRO-007`) + quay Hybrid của owner (`Mức B`), không lệ thuộc clip tin tức có bản quyền (`C1`).
+- [ ] Vẽ được mô hình cơ chế mức người trẻ lớp 9 hiểu được trước khi viết kịch bản (`01_EDITORIAL_RULES.md` §5).
