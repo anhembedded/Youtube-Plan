@@ -1,12 +1,13 @@
-"""Natural Earth GeoJSON loader with local disk caching (D-022, D-083, VK-72)."""
+"""Natural Earth GeoJSON loader with local disk caching (D-022, D-083, VK-72, VK-89)."""
 from __future__ import annotations
 
+from collections.abc import Sequence
 import json
 from pathlib import Path
 import tempfile
 import urllib.request
 
-from vidkit.core import MapSource
+from vidkit.core import MapSource, VidkitError
 
 __all__ = ["CachedNaturalEarthSource"]
 
@@ -14,7 +15,7 @@ DEFAULT_URL = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/ma
 
 
 class CachedNaturalEarthSource(MapSource):
-    """Natural Earth vector feature loader that caches GeoJSON files locally.
+    """Natural Earth and local GeoJSON vector feature loader with local disk caching.
 
     >>> source = CachedNaturalEarthSource()
     >>> isinstance(source, MapSource)
@@ -24,29 +25,60 @@ class CachedNaturalEarthSource(MapSource):
     def __init__(self,
                  cache_dir: Path | str | None = None,
                  base_url: str = DEFAULT_URL,
-                 timeout: float = 60.0) -> None:
-        if cache_dir is None:
-            self._cache_dir = Path(tempfile.gettempdir()) / "vidkit_natural_earth"
-        else:
-            self._cache_dir = Path(cache_dir)
+                 timeout: float = 60.0,
+                 search_dirs: Sequence[Path | str] = ()) -> None:
+        self._cache_dir = Path(tempfile.gettempdir()) / "vidkit_natural_earth" if cache_dir is None else Path(cache_dir)
         self._base_url = base_url.rstrip("/") + "/"
         self._timeout = timeout
+        self._search_dirs = tuple(Path(d) for d in search_dirs)
 
     @property
     def cache_dir(self) -> Path:
         return self._cache_dir
 
+    def _safe_under(self, base: Path, dataset: str) -> Path | None:
+        base_res = base.resolve()
+        candidate = (base_res / dataset).resolve()
+        return candidate if candidate.is_relative_to(base_res) else None
+
+    def _local_path(self, dataset: str) -> Path | None:
+        direct = Path(dataset)
+        if direct.is_absolute() and direct.is_file():
+            return direct
+        for folder in self._search_dirs:
+            candidate = self._safe_under(folder, dataset)
+            if candidate is not None and candidate.is_file():
+                return candidate
+        return direct if ("/" in dataset or "\\" in dataset) and direct.is_file() else None
+
     def _fetch_dataset(self, target: Path, dataset: str) -> None:
         self._cache_dir.mkdir(parents=True, exist_ok=True)
         url = self._base_url + dataset
         req = urllib.request.Request(url, headers={"User-Agent": "vidkit-map-engine/1.0"})
-        with urllib.request.urlopen(req, timeout=self._timeout) as resp:
-            content = resp.read()
+        try:
+            with urllib.request.urlopen(req, timeout=self._timeout) as resp:
+                content = resp.read()
+        except Exception as exc:
+            raise VidkitError(f"cannot load map dataset {dataset!r}: {exc}", fix="place the .geojson file in the project folder or check the dataset name") from exc
         target.write_bytes(content)
 
     def features(self, dataset: str) -> list[dict]:
-        target = self._cache_dir / dataset
-        if not target.exists() or target.stat().st_size == 0:
-            self._fetch_dataset(target, dataset)
-        raw = json.loads(target.read_text(encoding="utf-8"))
-        return raw.get("features", [])
+        name = str(dataset).strip()
+        if not name or name in {".", ".."}:
+            raise VidkitError(f"invalid map dataset name {dataset!r}", fix="give a .geojson filename")
+        local = self._local_path(name)
+        if local is None:
+            target = self._safe_under(self._cache_dir, name)
+            if target is None or Path(name).is_absolute() or "/" in name or "\\" in name:
+                raise VidkitError(f"map dataset {dataset!r} not found", fix="place the .geojson file in search_dirs or give an existing file path")
+            if not target.exists() or target.stat().st_size == 0:
+                self._fetch_dataset(target, name)
+        else:
+            target = local
+        try:
+            raw = json.loads(target.read_text(encoding="utf-8"))
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise VidkitError(f"cannot read GeoJSON dataset {target}: {exc}", fix="check that the file is valid UTF-8 GeoJSON") from exc
+        if not isinstance(raw, dict) or not isinstance(raw.get("features"), list):
+            raise VidkitError(f"invalid GeoJSON FeatureCollection in {target}", fix="expected top-level {'type': 'FeatureCollection', 'features': [...]}")
+        return raw["features"]

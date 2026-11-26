@@ -23,6 +23,15 @@ def map_style_named(name: str) -> MapStyle:
     return {"paper": PaperMapStyle, "dark": DarkMapStyle, "glass": GlassMapStyle}[name]()
 
 
+def _check_seq(val: object, key: str, scene: str, elem_type: type | None = None) -> tuple:
+    if isinstance(val, (str, bytes)) or not hasattr(val, "__iter__"):
+        raise VidkitError(f"FX-08 {key} must be a list", scene=scene, fix=f"give {key} as a JSON array")
+    items = tuple(val)
+    if elem_type is not None and any(not isinstance(item, elem_type) for item in items):
+        raise VidkitError(f"FX-08 {key} contains an invalid entry", scene=scene, fix=f"check items in {key}")
+    return items
+
+
 def plate_options(spec: JourneyLayerSpec, scope: SceneScope, default_style: MapStyle | None) -> dict:
     """The `MapPlate` arguments an entry sets through `look`, `tracks`, `zones`, `fill`, `descend_from`, `label_scale`, `subtitle_top` and `tilt`; the style is the entry's
     own `look` or `default_style` (the style of the theme).
@@ -30,19 +39,32 @@ def plate_options(spec: JourneyLayerSpec, scope: SceneScope, default_style: MapS
     >>> plate_options(JourneyLayerSpec("FX-08", extra={"fill": True}), None, None)["fill"]
     True
     """
-    e, out = spec.extra, {"style": default_style}
+    e, out, sc = spec.extra, {"style": default_style}, (scope.name if scope is not None else "")
     if "look" in e:
         if str(e["look"]) not in LOOKS:
-            raise VidkitError(f"unknown map look {e['look']!r}", scene=scope.name, fix="use 'paper', 'dark' or 'glass'")
+            raise VidkitError(f"unknown map look {e['look']!r}", scene=sc, fix="use 'paper', 'dark' or 'glass'")
         out["style"] = map_style_named(str(e["look"]))
     if "tracks" in e:
-        out["tracks"] = tuple(e["tracks"])
+        out["tracks"] = _check_seq(e["tracks"], "tracks", sc)
     if "zones" in e:
-        out["zones"] = tuple({**zone, **{key: scope.at(zone[key]) for key in ("start", "until") if key in zone}} for zone in e["zones"])
+        out["zones"] = tuple({**z, **{k: scope.at(z[k]) for k in ("start", "until") if k in z}} for z in _check_seq(e["zones"], "zones", sc, dict))
+    if "regions" in e:
+        out["regions"] = tuple({**r, **{k: scope.at(r[k]) for k in ("start", "until") if k in r}} for r in _check_seq(e["regions"], "regions", sc, dict))
+    if "region_datasets" in e:
+        out["region_datasets"] = tuple(str(d) for d in _check_seq(e["region_datasets"], "region_datasets", sc, str))
+    if "region_styles" in e:
+        rs = e["region_styles"]
+        if not isinstance(rs, dict) or any(not isinstance(v, dict) for v in rs.values()):
+            raise VidkitError("FX-08 region_styles must map names to objects", scene=sc, fix="use {'Province': {'colour': ...}}")
+        out["region_styles"] = {str(k): {**v, **{ak: scope.at(v[ak]) for ak in ("start", "until") if ak in v}} for k, v in rs.items()}
+    if "region_name_prop" in e:
+        if not isinstance(e["region_name_prop"], str):
+            raise VidkitError("FX-08 region_name_prop must be text", scene=sc, fix="provide a property key string like 'name'")
+        out["region_name_prop"] = e["region_name_prop"]
     if "descend_from" in e:
-        out["descend_from"] = tuple(float(v) for v in e["descend_from"])
+        out["descend_from"] = tuple(float(v) for v in _check_seq(e["descend_from"], "descend_from", sc))
     if "border_colour" in e:
-        out["border_colour"] = tuple(int(v) for v in e["border_colour"])
+        out["border_colour"] = tuple(int(v) for v in _check_seq(e["border_colour"], "border_colour", sc))
     for key, cast in (("fill", bool), ("tilt", bool), ("label_scale", float), ("subtitle_top", float), ("border_width", float)):
         if key in e:
             out[key] = cast(e[key])

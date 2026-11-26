@@ -48,6 +48,20 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux onto the existing MP4 without re-rendering video frames")
 
 
+def _map_source(project) -> CachedNaturalEarthSource:
+    proj_dir = Path(project.folder)
+    dirs = [proj_dir]
+    if getattr(project, "images", None):
+        dirs.append(Path(project.images))
+    try:
+        repo = find_repo_root(proj_dir)
+    except VidkitError:
+        repo = None
+    if repo is not None:
+        dirs.append(repo / "tools" / "vidkit" / "cache" / "natural_earth")
+    return CachedNaturalEarthSource(search_dirs=dirs)
+
+
 def compose_video(project, pack, accel: str = "auto", quality: str = "sample"):
     """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
     a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
@@ -57,7 +71,7 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample"):
     """
     ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), ConsoleReporter(), PillowTextRenderer(), PillowCanvasFactory())
     builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
-                                  WordSceneAligner(), standard_layer_registry(pack.theme, CachedNaturalEarthSource()), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
+                                  WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
                                   PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"))
     return builder.build(project), ctx, RuleLinter(lint_rules(pack, ctx))

@@ -244,13 +244,13 @@ def draw_dashed_border(d: ImageDraw.ImageDraw, pts: list[tuple[float, float]], f
             continue
         ux, uy = dx / seg, dy / seg
         pos = 0.0
-        while pos < seg:
+        while pos + 1e-4 < seg:
             phase = acc % period
-            if phase < dash_px:
+            if phase < dash_px - 1e-4:
                 take = min(dash_px - phase, seg - pos)
                 d.line((p1[0] + ux * pos, p1[1] + uy * pos,
                         p1[0] + ux * (pos + take), p1[1] + uy * (pos + take)), fill=fill, width=width)
             else:
-                take = min(period - phase, seg - pos)
-            pos += take
-            acc += take
+                take = min(period - phase if phase < period - 1e-4 else period, seg - pos)
+            pos += max(take, 1e-4)
+            acc += max(take, 1e-4)
