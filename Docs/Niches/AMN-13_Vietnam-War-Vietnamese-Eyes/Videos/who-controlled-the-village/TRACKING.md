@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Định dạng khóa:** Bản dài `16:9` (`Profile B: Long 16:9`, mục tiêu `8–10 phút`)
 - **Track & Ngôn ngữ chuẩn:** `Track EN (Channel/)` (`International-EN`, bản dài EN làm chuẩn); `Track VI (Channel-vi/)` rẽ ở Tầng 5–8 (`Domestic-VN` — 2D Comic AI Hybrid, [D-153](../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md))
-- **Trạng thái tổng thể:** 🟢 Đã dựng xong bản cuối **`VP-021_en`** (`552.17 s` / `9:12.17`, `-14.5 LUFS`, `0` `FLAG`, `sha256_12: d06cc293ef17`, `0` `c2pa`) · **🟡 Đang chờ Owner kiểm trên điện thoại thật & ký `🔴 HG-3`** ([08_FINAL_QC.md](long/en/08_FINAL_QC.md))
+- **Trạng thái tổng thể:** 🟢 Đã dựng xong bản cuối **`VP-021_en`** (`552.17 s` / `9:12.17`, `-14.5 LUFS`, `0` `FLAG`, `sha256_12: b52cb24a940c`, `0` `c2pa`) · **🟡 Đang chờ Owner kiểm trên điện thoại thật & ký `🔴 HG-3`** ([08_FINAL_QC.md](long/en/08_FINAL_QC.md))
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Biến thể | `QG-3` / 🔴 `HG-1` | `QG-4` | `QG-5` | `QG-6` | `QG-7` | 🔴 `HG-2` | Dựng `vidkit` | 🔴 `HG-3` / `QG-8` |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` · `Track EN`)** | 🟢 [PASS HG-1 · `VD-04`](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS QG-4 · 16 nhịp `9:00`](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS QG-5 · `VD-05`](long/en/05_SCRIPT.md) | 🟢 [PASS QG-6 · `62` shot + `76 s` motion](long/06_VISUAL_STORYBOARD.md) | 🟢 [PASS QG-7 · 5-role audit](long/07_REVIEW_REPORT.md) | 🟢 Đã duyệt (`VD-06`, 2026-11-26) | 🟢 Xong `VP-021_en` (`552.17 s` · `d06cc293ef17`) | 🟡 [Chờ Owner (`🔴 HG-3`)](long/en/08_FINAL_QC.md) |
+| **Bản dài EN (`long/en` · `Track EN`)** | 🟢 [PASS HG-1 · `VD-04`](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS QG-4 · 16 nhịp `9:00`](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS QG-5 · `VD-05`](long/en/05_SCRIPT.md) | 🟢 [PASS QG-6 · `62` shot + `76 s` motion](long/06_VISUAL_STORYBOARD.md) | 🟢 [PASS QG-7 · 5-role audit](long/07_REVIEW_REPORT.md) | 🟢 Đã duyệt (`VD-06`, 2026-11-26) | 🟢 Xong `VP-021_en` (`552.17 s` · `b52cb24a940c`) | 🟡 [Chờ Owner (`🔴 HG-3`)](long/en/08_FINAL_QC.md) |
 | **Bản dài VI (`long/vi` · `Track VI` D-153)** | ⚪ Dùng lõi `03`–`04` | ⚪ Dùng lõi `04` | ⚪ [Pending](long/vi/05_SCRIPT.md) | ⚪ Pending (`vi/06` 2D Comic) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ [Pending](long/vi/08_FINAL_QC.md) |
 
 ---

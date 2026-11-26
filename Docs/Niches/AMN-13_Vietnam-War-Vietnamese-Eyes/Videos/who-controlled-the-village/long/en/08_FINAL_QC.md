@@ -8,7 +8,7 @@
 - **Track & Ngôn ngữ:** `Track EN (Channel/)` · Tiếng Anh <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-26 <!-- FORMAT: YYYY-MM-DD -->
-- **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`sha256_12: d06cc293ef17`, `16,565` frames, `552.167 s` / `9:12.17`, `188,985,310` bytes, `0` `c2pa`) · Phụ đề rời: `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt` (`163` dòng, `6` ngoại lệ CPS đã xác minh ranh giới khoảng lặng)
+- **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`sha256_12: b52cb24a940c`, `16,565` frames, `552.167 s` / `9:12.17`, `198,413,280` bytes, `0` `c2pa`) · Phụ đề rời: `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt` (`163` dòng, `6` ngoại lệ CPS đã xác minh ranh giới khoảng lặng)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
 - **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
@@ -21,8 +21,8 @@
 | :--- | :--- | :--- | :---: |
 | **Cổng Lint trước dựng (`Demo-First Gate`)** | `video-check` & `video-build --lint-only`: `0` lỗi, `0` `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` | `video-build --lint-only`: `0` lỗi (`phase lint: 0.00 s`); đã dựng & kiểm mẫu `SC-1, SC-4, SC-11, SC-15` trước khi dựng `final` | 🟢 Pass |
 | **Độ phân giải & Khung hình** | `1920×1080` (`16:9`), `30 fps`, `H.264 / AAC`, `0` dropped frames (`MO-0`), `0` `c2pa` | `1920×1080`, `30 fps`, `h264/aac`, `MO-0: 16,565 / 16,565` frames (`PASS`), `0` `c2pa` / `jumbf` | 🟢 Pass |
-| **Contact Sheet từng giây (`review-video`)** | Soi `100%` contact sheet (`0.0s..end`): `VI-1..VI-3` PASS, đóng `100%` mục `chờ giọng` / `chờ dựng` | Đã soi `47/47` sheet nháp + đối soát sheet `final`: `VI-1: none (PASS)`, `VI-2: 550.0+2.0 (REVIEW — dừng có chủ đích 2.0 s trên End Screen)`, `VI-3: swings=51, windows=none (PASS)`, `MO-8: 58 cuts, min 0.1 s, median 7.8 s`, `MO-9: median 0.37, p95 4.67`, `MO-10: 126 s, 12 s (REVIEW — giữ khung bảng EP03_gfx04 khi đọc 3 bước Phá lỏng/banh/dứt điểm)`, `0` `FLAG` | 🟢 Pass |
-| **Bản đồ động & Tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | 100% bản đồ `FX-08` (`CH-12`) có chuyển động rõ qua các frame và tự hiểu khi tắt tiếng | 7 bản đồ `FX-08` (`SC-2, 3, 8, 9, 10, 13, 14`) có chuyển động camera/tuyến cung và chú giải địa danh/mốc sự kiện tự hiểu | 🟢 Pass |
+| **Contact Sheet từng giây (`review-video`)** | Soi `100%` contact sheet (`0.0s..end`): `VI-1..VI-3` PASS, đóng `100%` mục `chờ giọng` / `chờ dựng` | Đã soi `47/47` sheet nháp + đối soát sheet `final`: `VI-1: none (PASS)`, `VI-2: 550.0+2.0 (REVIEW — dừng có chủ đích 2.0 s trên End Screen)`, `VI-3: swings=52, windows=none (PASS)`, `MO-8: 58 cuts, min 0.1 s, median 7.8 s`, `MO-9: median 0.38, p95 4.67`, `MO-10: 126 s, 12 s (REVIEW — giữ khung bảng EP03_gfx04 khi đọc 3 bước Phá lỏng/banh/dứt điểm)`, `0` `FLAG` | 🟢 Pass |
+| **Bản đồ động & Tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | 100% bản đồ `FX-08` (`CH-12`) có chuyển động rõ qua các frame và tự hiểu khi tắt tiếng | 7 bản đồ `FX-08` (`SC-2, 3, 8, 9, 10, 13, 14`) dùng bờ biển `10m` đồng bộ quốc giới GADM/NE 10m + địa giới hành chính Nam Bộ `12-1963` (`vn_1963_12_south_delta.geojson`: Đô thành Sài Gòn, Gia Định, Long An, Hậu Nghĩa, Bình Dương...), có chuyển động camera/tuyến cung và chú giải tự hiểu | 🟢 Pass |
 | **Chống chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | `1` lớp phụ đề duy nhất (`.srt` rời đổi tên thành `*_CC_youtube.srt`); `0` chuỗi `FX-07` lặp thoại; `0` slide `#0F1216` trơ | `subtitles_en.srt` + sidecar `who-controlled-the-village_CC_youtube.srt`; nhãn `FX-19` trên `EP03_*` đặt gọn góc phải trên (`x=0.72, y=0.014`) không đè tiêu đề hay `FX-07`; `0` slide `#0F1216` trơ | 🟢 Pass |
 
 ---

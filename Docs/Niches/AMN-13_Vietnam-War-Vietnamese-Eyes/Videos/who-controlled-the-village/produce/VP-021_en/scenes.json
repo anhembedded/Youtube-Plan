@@ -354,7 +354,140 @@
               ],
               "start": 0.6
             }
-          ]
+          ],
+          "land_dataset": "vn_seasia_10m_land.geojson",
+          "border_dataset": "vn_seasia_10m_borders.geojson",
+          "region_datasets": [
+            "vn_1963_12_south_delta.geojson"
+          ],
+          "region_styles": {
+            "*": {
+              "colour": [
+                110,
+                124,
+                145
+              ],
+              "fill_alpha": 0.14,
+              "border_colour": [
+                175,
+                188,
+                204
+              ],
+              "border_width": 1.2,
+              "dashed": true
+            },
+            "Đô thành Sài Gòn": {
+              "colour": [
+                242,
+                198,
+                86
+              ],
+              "fill_alpha": 0.52,
+              "border_colour": [
+                255,
+                236,
+                165
+              ],
+              "border_width": 2.4,
+              "dashed": false
+            },
+            "Gia Định": {
+              "colour": [
+                214,
+                144,
+                62
+              ],
+              "fill_alpha": 0.34,
+              "border_colour": [
+                245,
+                195,
+                120
+              ],
+              "border_width": 2.0,
+              "dashed": false
+            },
+            "Long An": {
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "fill_alpha": 0.44,
+              "border_colour": [
+                248,
+                162,
+                152
+              ],
+              "border_width": 2.4,
+              "dashed": false
+            },
+            "Hậu Nghĩa": {
+              "colour": [
+                78,
+                168,
+                132
+              ],
+              "fill_alpha": 0.36,
+              "border_colour": [
+                155,
+                226,
+                192
+              ],
+              "border_width": 2.0,
+              "dashed": false,
+              "label": "HẬU NGHĨA",
+              "label_lon": 106.24,
+              "label_lat": 10.94
+            },
+            "Tây Ninh": {
+              "colour": [
+                96,
+                142,
+                204
+              ],
+              "fill_alpha": 0.22
+            },
+            "Bình Dương": {
+              "colour": [
+                156,
+                120,
+                196
+              ],
+              "fill_alpha": 0.24
+            },
+            "Biên Hòa": {
+              "colour": [
+                84,
+                168,
+                184
+              ],
+              "fill_alpha": 0.2
+            },
+            "Gò Công": {
+              "colour": [
+                208,
+                132,
+                68
+              ],
+              "fill_alpha": 0.26
+            },
+            "Định Tường": {
+              "colour": [
+                178,
+                108,
+                146
+              ],
+              "fill_alpha": 0.18
+            },
+            "Kiến Tường": {
+              "colour": [
+                132,
+                160,
+                88
+              ],
+              "fill_alpha": 0.18
+            }
+          }
         },
         {
           "fx": "FX-07",
@@ -693,7 +826,155 @@
               ],
               "start": 0.4
             }
-          ]
+          ],
+          "land_dataset": "vn_seasia_10m_land.geojson",
+          "border_dataset": "vn_seasia_10m_borders.geojson",
+          "region_datasets": [
+            "vn_1963_12_south_delta.geojson"
+          ],
+          "region_styles": {
+            "*": {
+              "colour": [
+                110,
+                124,
+                145
+              ],
+              "fill_alpha": 0.14,
+              "border_colour": [
+                175,
+                188,
+                204
+              ],
+              "border_width": 1.2,
+              "dashed": true
+            },
+            "Đô thành Sài Gòn": {
+              "colour": [
+                242,
+                198,
+                86
+              ],
+              "fill_alpha": 0.52,
+              "border_colour": [
+                255,
+                236,
+                165
+              ],
+              "border_width": 2.4,
+              "dashed": false
+            },
+            "Gia Định": {
+              "colour": [
+                214,
+                144,
+                62
+              ],
+              "fill_alpha": 0.34,
+              "border_colour": [
+                245,
+                195,
+                120
+              ],
+              "border_width": 2.0,
+              "dashed": false,
+              "label": "GIA ĐỊNH",
+              "label_lon": 106.56,
+              "label_lat": 10.9
+            },
+            "Long An": {
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "fill_alpha": 0.42,
+              "border_colour": [
+                248,
+                162,
+                152
+              ],
+              "border_width": 2.4,
+              "dashed": false
+            },
+            "Hậu Nghĩa": {
+              "colour": [
+                78,
+                168,
+                132
+              ],
+              "fill_alpha": 0.36,
+              "border_colour": [
+                155,
+                226,
+                192
+              ],
+              "border_width": 2.0,
+              "dashed": false,
+              "label": "HẬU NGHĨA",
+              "label_lon": 106.25,
+              "label_lat": 10.92
+            },
+            "Tây Ninh": {
+              "colour": [
+                96,
+                142,
+                204
+              ],
+              "fill_alpha": 0.22
+            },
+            "Bình Dương": {
+              "colour": [
+                156,
+                120,
+                196
+              ],
+              "fill_alpha": 0.24,
+              "label": "Bình Dương",
+              "label_lon": 106.66,
+              "label_lat": 11.14
+            },
+            "Biên Hòa": {
+              "colour": [
+                84,
+                168,
+                184
+              ],
+              "fill_alpha": 0.2,
+              "label": "Biên Hòa",
+              "label_lon": 106.92,
+              "label_lat": 10.76
+            },
+            "Gò Công": {
+              "colour": [
+                208,
+                132,
+                68
+              ],
+              "fill_alpha": 0.26,
+              "label": "Gò Công",
+              "label_lon": 106.68,
+              "label_lat": 10.35
+            },
+            "Định Tường": {
+              "colour": [
+                178,
+                108,
+                146
+              ],
+              "fill_alpha": 0.18
+            },
+            "Kiến Tường": {
+              "colour": [
+                132,
+                160,
+                88
+              ],
+              "fill_alpha": 0.18,
+              "label": "Kiến Tường",
+              "label_lon": 105.92,
+              "label_lat": 10.74
+            }
+          }
         },
         {
           "fx": "FX-07",
@@ -2320,7 +2601,9 @@
               ],
               "start": 0.4
             }
-          ]
+          ],
+          "land_dataset": "vn_seasia_10m_land.geojson",
+          "border_dataset": "vn_seasia_10m_borders.geojson"
         },
         {
           "fx": "FX-07",
@@ -2738,7 +3021,155 @@
           "route_span": [
             0.4,
             3.8
-          ]
+          ],
+          "land_dataset": "vn_seasia_10m_land.geojson",
+          "border_dataset": "vn_seasia_10m_borders.geojson",
+          "region_datasets": [
+            "vn_1963_12_south_delta.geojson"
+          ],
+          "region_styles": {
+            "*": {
+              "colour": [
+                110,
+                124,
+                145
+              ],
+              "fill_alpha": 0.14,
+              "border_colour": [
+                175,
+                188,
+                204
+              ],
+              "border_width": 1.2,
+              "dashed": true
+            },
+            "Đô thành Sài Gòn": {
+              "colour": [
+                242,
+                198,
+                86
+              ],
+              "fill_alpha": 0.52,
+              "border_colour": [
+                255,
+                236,
+                165
+              ],
+              "border_width": 2.4,
+              "dashed": false
+            },
+            "Gia Định": {
+              "colour": [
+                214,
+                144,
+                62
+              ],
+              "fill_alpha": 0.34,
+              "border_colour": [
+                245,
+                195,
+                120
+              ],
+              "border_width": 2.0,
+              "dashed": false,
+              "label": "GIA ĐỊNH",
+              "label_lon": 106.56,
+              "label_lat": 10.9
+            },
+            "Long An": {
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "fill_alpha": 0.42,
+              "border_colour": [
+                248,
+                162,
+                152
+              ],
+              "border_width": 2.4,
+              "dashed": false
+            },
+            "Hậu Nghĩa": {
+              "colour": [
+                78,
+                168,
+                132
+              ],
+              "fill_alpha": 0.36,
+              "border_colour": [
+                155,
+                226,
+                192
+              ],
+              "border_width": 2.0,
+              "dashed": false,
+              "label": "HẬU NGHĨA",
+              "label_lon": 106.25,
+              "label_lat": 10.92
+            },
+            "Tây Ninh": {
+              "colour": [
+                96,
+                142,
+                204
+              ],
+              "fill_alpha": 0.22
+            },
+            "Bình Dương": {
+              "colour": [
+                156,
+                120,
+                196
+              ],
+              "fill_alpha": 0.24,
+              "label": "Bình Dương",
+              "label_lon": 106.66,
+              "label_lat": 11.14
+            },
+            "Biên Hòa": {
+              "colour": [
+                84,
+                168,
+                184
+              ],
+              "fill_alpha": 0.2,
+              "label": "Biên Hòa",
+              "label_lon": 106.92,
+              "label_lat": 10.76
+            },
+            "Gò Công": {
+              "colour": [
+                208,
+                132,
+                68
+              ],
+              "fill_alpha": 0.26,
+              "label": "Gò Công",
+              "label_lon": 106.68,
+              "label_lat": 10.35
+            },
+            "Định Tường": {
+              "colour": [
+                178,
+                108,
+                146
+              ],
+              "fill_alpha": 0.18
+            },
+            "Kiến Tường": {
+              "colour": [
+                132,
+                160,
+                88
+              ],
+              "fill_alpha": 0.18,
+              "label": "Kiến Tường",
+              "label_lon": 105.92,
+              "label_lat": 10.74
+            }
+          }
         },
         {
           "fx": "FX-07",
@@ -2978,7 +3409,9 @@
               ],
               "start": 0.6
             }
-          ]
+          ],
+          "land_dataset": "vn_seasia_10m_land.geojson",
+          "border_dataset": "vn_seasia_10m_borders.geojson"
         },
         {
           "fx": "FX-07",
@@ -3777,7 +4210,126 @@
               ],
               "start": 0.5
             }
-          ]
+          ],
+          "land_dataset": "vn_seasia_10m_land.geojson",
+          "border_dataset": "vn_seasia_10m_borders.geojson",
+          "region_datasets": [
+            "vn_1963_12_south_delta.geojson"
+          ],
+          "region_styles": {
+            "*": {
+              "colour": [
+                110,
+                124,
+                145
+              ],
+              "fill_alpha": 0.14,
+              "border_colour": [
+                175,
+                188,
+                204
+              ],
+              "border_width": 1.2,
+              "dashed": true
+            },
+            "Đô thành Sài Gòn": {
+              "colour": [
+                242,
+                198,
+                86
+              ],
+              "fill_alpha": 0.52,
+              "border_colour": [
+                255,
+                236,
+                165
+              ],
+              "border_width": 2.4,
+              "dashed": false
+            },
+            "Gia Định": {
+              "colour": [
+                214,
+                144,
+                62
+              ],
+              "fill_alpha": 0.34,
+              "border_colour": [
+                245,
+                195,
+                120
+              ],
+              "border_width": 2.0,
+              "dashed": false
+            },
+            "Bình Dương": {
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "fill_alpha": 0.42,
+              "border_colour": [
+                255,
+                224,
+                145
+              ],
+              "border_width": 2.4,
+              "dashed": false
+            },
+            "Long An": {
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "fill_alpha": 0.32,
+              "border_colour": [
+                248,
+                162,
+                152
+              ],
+              "border_width": 2.0,
+              "dashed": false,
+              "label": "Long An",
+              "label_lon": 106.42,
+              "label_lat": 10.61
+            },
+            "Hậu Nghĩa": {
+              "colour": [
+                78,
+                168,
+                132
+              ],
+              "fill_alpha": 0.34,
+              "border_colour": [
+                155,
+                226,
+                192
+              ],
+              "border_width": 2.0,
+              "dashed": false,
+              "label": "Hậu Nghĩa",
+              "label_lon": 106.22,
+              "label_lat": 10.92
+            },
+            "Tây Ninh": {
+              "colour": [
+                96,
+                142,
+                204
+              ],
+              "fill_alpha": 0.22
+            },
+            "Biên Hòa": {
+              "colour": [
+                84,
+                168,
+                184
+              ],
+              "fill_alpha": 0.2
+            }
+          }
         },
         {
           "fx": "FX-07",
@@ -4261,7 +4813,92 @@
               ],
               "start": 0.6
             }
-          ]
+          ],
+          "land_dataset": "vn_seasia_10m_land.geojson",
+          "border_dataset": "vn_seasia_10m_borders.geojson",
+          "region_datasets": [
+            "vn_1963_12_south_delta.geojson"
+          ],
+          "region_styles": {
+            "*": {
+              "colour": [
+                110,
+                124,
+                145
+              ],
+              "fill_alpha": 0.12,
+              "border_colour": [
+                175,
+                188,
+                204
+              ],
+              "border_width": 1.0,
+              "dashed": true
+            },
+            "Bình Dương": {
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "fill_alpha": 0.42,
+              "border_colour": [
+                248,
+                162,
+                152
+              ],
+              "border_width": 2.0,
+              "dashed": false
+            },
+            "Long An": {
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "fill_alpha": 0.42,
+              "border_colour": [
+                248,
+                162,
+                152
+              ],
+              "border_width": 2.0,
+              "dashed": false
+            },
+            "Đô thành Sài Gòn": {
+              "colour": [
+                242,
+                198,
+                86
+              ],
+              "fill_alpha": 0.44,
+              "border_colour": [
+                255,
+                236,
+                165
+              ],
+              "border_width": 1.8,
+              "dashed": false
+            },
+            "Gia Định": {
+              "colour": [
+                214,
+                144,
+                62
+              ],
+              "fill_alpha": 0.28,
+              "dashed": false
+            },
+            "Hậu Nghĩa": {
+              "colour": [
+                78,
+                168,
+                132
+              ],
+              "fill_alpha": 0.28,
+              "dashed": false
+            }
+          }
         },
         {
           "fx": "FX-07",

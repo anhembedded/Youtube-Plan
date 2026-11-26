@@ -6,7 +6,7 @@
 - **Track & Ngôn ngữ:** `Track EN (Channel/)` · Tiếng Anh (English)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-26
-- **Tệp video khóa phiên bản:** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`sha256_12: d06cc293ef17`, `16,565` frames, `552.167 s` / `9:12.17`, `188,985,310` bytes, `-14.5 LUFS`, `-1.1 dBTP`, `0` `c2pa`) · Phụ đề rời: `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt`
+- **Tệp video khóa phiên bản:** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`sha256_12: b52cb24a940c`, `16,565` frames, `552.167 s` / `9:12.17`, `198,413,280` bytes, `-14.5 LUFS`, `-1.1 dBTP`, `0` `c2pa`) · Phụ đề rời: `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt`
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---

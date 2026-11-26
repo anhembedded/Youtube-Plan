@@ -59,7 +59,8 @@ class MapPlate(Layer):
                  label_scale: float = 1.0, subtitle_top: float | None = None, tilt: bool = True,
                  border_colour: tuple[int, int, int] | None = None, border_width: float | None = None,
                  regions: Sequence[dict] = (), region_datasets: Sequence[str] = (),
-                 region_styles: dict | None = None, region_name_prop: str = "name") -> None:
+                 region_styles: dict | None = None, region_name_prop: str = "name",
+                 land_dataset: str = "ne_50m_land.geojson", border_dataset: str = "ne_50m_admin_0_boundary_lines_land.geojson") -> None:
         validate_map_view(window, border_policy, zoom_from, descend_from, bool(tracks or zones))
         self._span, self._window, self._map_source = Span.from_value(span), window, map_source
         self._places, self._route = tuple(_norm_place(p) for p in places), _norm_route(route)
@@ -77,6 +78,7 @@ class MapPlate(Layer):
         self._border_width = float(border_width) if border_width is not None else None
         self._regions, self._region_datasets = norm_regions(regions), tuple(str(d) for d in region_datasets)
         self._region_styles, self._region_name_prop = norm_region_styles(region_styles), str(region_name_prop)
+        self._land_dataset, self._border_dataset = str(land_dataset), str(border_dataset)
         if self._region_datasets and self._map_source is None:
             raise VidkitError("region_datasets requires map_source", fix="pass map_source=CachedNaturalEarthSource(...)")
         self._zone_time, self._cache, self._regions_loaded = 0.0, OrderedDict(), None
@@ -218,7 +220,7 @@ class MapPlate(Layer):
         coast_col = self._style.coastline(ctx.theme) + (round(220 * a),)
         rw = max(1, round(ctx.theme.rule_weight * k))
         dark = self._style.tidy_ticks()
-        for feat in self._map_source.features("ne_50m_land.geojson"):
+        for feat in self._map_source.features(self._land_dataset):
             geom = feat.get("geometry", {})
             coords = geom.get("coordinates", [])
             polys = coords if geom.get("type") == "MultiPolygon" else [coords]
@@ -243,7 +245,7 @@ class MapPlate(Layer):
         b_col = (self._border_colour + (round(220 * a),) if self._border_colour is not None
                  else ((212, 200, 176, round(190 * a)) if dark else self._style.ink(ctx.theme) + (round(220 * a),)))
         bw = max(1, round(self._border_width * k)) if self._border_width is not None else (max(2, round(2.2 * k)) if dark else rw)
-        for feat in self._map_source.features("ne_50m_admin_0_boundary_lines_land.geojson"):
+        for feat in self._map_source.features(self._border_dataset):
             geom = feat.get("geometry", {})
             lines = geom.get("coordinates", []) if geom.get("type") == "MultiLineString" else [geom.get("coordinates", [])]
             for line in lines:
@@ -315,7 +317,7 @@ class MapPlate(Layer):
                                 outline=self._style.coastline(ctx.theme) + (round(220 * a),), width=rw)
         box, to_xy = self.fitted_box((w, h)), self._to_xy((w, h))
         d.rectangle(box, fill=self._style.sea_fill(ctx.theme) + (round(255 * a),), outline=self._style.ink(ctx.theme) + (round(255 * a),), width=rw)
-        has_clean = self._relief and paint_clean_dark_chart(layer, box, self._window, self._map_source, self._style, ctx, a, k, next(iter(self._route), None))
+        has_clean = self._relief and paint_clean_dark_chart(layer, box, self._window, self._map_source, self._style, ctx, a, k, next(iter(self._route), None), self._land_dataset)
         if not has_clean:
             paint_sea(layer, box, self._style, ctx, a)
         self._paint_coast(layer, box, ctx, a, k, rw, has_clean)

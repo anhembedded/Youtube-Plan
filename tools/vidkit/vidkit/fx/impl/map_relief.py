@@ -36,11 +36,11 @@ __all__ = ["draw_animated_curved_route", "draw_theater_frame", "paint_clean_dark
 
 
 def _land_polygons(map_source: MapSource, window: tuple[float, float, float, float],
-                   mw: int, mh: int) -> list[list[tuple[float, float]]]:
+                   mw: int, mh: int, land_dataset: str = "ne_50m_land.geojson") -> list[list[tuple[float, float]]]:
     lon0, lon1, lat0, lat1 = window
     kx, ky = mw / (lon1 - lon0), mh / (lat1 - lat0)
     polys = []
-    for feat in map_source.features("ne_50m_land.geojson"):
+    for feat in map_source.features(land_dataset):
         geom = feat.get("geometry", {})
         raw = geom.get("coordinates", [])
         rings = raw if geom.get("type") == "MultiPolygon" else [raw]
@@ -71,7 +71,8 @@ def _hatch_land(sea: Image.Image, polys: list, mw: int, mh: int, k: float, rw: i
 
 def paint_clean_dark_chart(layer: Image.Image, box: tuple[float, float, float, float], window: tuple[float, float, float, float],
                            map_source: MapSource | None, style: MapStyle, ctx: Ctx, a: float, k: float,
-                           focal_lonlat: tuple[float, float] | None = None) -> bool:
+                           focal_lonlat: tuple[float, float] | None = None,
+                           land_dataset: str = "ne_50m_land.geojson") -> bool:
     """Demo 1 recipe: deep slate sea gradient, soft Gaussian coastal glow, sleek dark land with diagonal hatching and golden Vietnam coast.
 
     >>> paint_clean_dark_chart(Image.new("RGBA", (10, 10)), (0, 0, 8, 8), (105, 110, 15, 20), None, None, None, 1.0, 1.0)
@@ -81,7 +82,7 @@ def paint_clean_dark_chart(layer: Image.Image, box: tuple[float, float, float, f
         return False
     ix0, iy0, ix1, iy1 = (round(v) for v in box)
     mw, mh = ix1 - ix0, iy1 - iy0
-    polys = _land_polygons(map_source, window, mw, mh) if mw >= 16 and mh >= 16 else []
+    polys = _land_polygons(map_source, window, mw, mh, land_dataset) if mw >= 16 and mh >= 16 else []
     if not polys:
         return False
     sea = Image.new("RGBA", (mw, mh), (13, 18, 24, 255))

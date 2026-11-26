@@ -261,7 +261,7 @@ def _draw_region_label(draw: ImageDraw.ImageDraw, reg: dict, win: tuple[float, f
         return
     tx, ty = box[0], box[1]
     font = label_font(ctx, "minor", scale_k)
-    col, bg = style.ink(ctx.theme) + (round(255 * a),), style.sea_fill(ctx.theme) + (round(220 * a),)
+    col, bg = style.ink(ctx.theme) + (round(255 * a),), style.sea_fill(ctx.theme) + (round(200 * a * a),)
     for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
         draw.text((tx + dx, ty + dy), reg["label"], font=font, fill=bg)
     draw.text((tx, ty), reg["label"], font=font, fill=col)

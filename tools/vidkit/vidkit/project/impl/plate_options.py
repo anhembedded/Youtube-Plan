@@ -57,10 +57,11 @@ def plate_options(spec: JourneyLayerSpec, scope: SceneScope, default_style: MapS
         if not isinstance(rs, dict) or any(not isinstance(v, dict) for v in rs.values()):
             raise VidkitError("FX-08 region_styles must map names to objects", scene=sc, fix="use {'Province': {'colour': ...}}")
         out["region_styles"] = {str(k): {**v, **{ak: scope.at(v[ak]) for ak in ("start", "until") if ak in v}} for k, v in rs.items()}
-    if "region_name_prop" in e:
-        if not isinstance(e["region_name_prop"], str):
-            raise VidkitError("FX-08 region_name_prop must be text", scene=sc, fix="provide a property key string like 'name'")
-        out["region_name_prop"] = e["region_name_prop"]
+    for key in ("region_name_prop", "land_dataset", "border_dataset"):
+        if key in e:
+            if not isinstance(e[key], str):
+                raise VidkitError(f"FX-08 {key} must be text", scene=sc, fix=f"provide a string for {key}")
+            out[key] = e[key]
     if "descend_from" in e:
         out["descend_from"] = tuple(float(v) for v in _check_seq(e["descend_from"], "descend_from", sc))
     if "border_colour" in e:

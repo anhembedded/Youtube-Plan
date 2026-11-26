@@ -111,6 +111,21 @@ class TestMapRegionsModule(unittest.TestCase):
         rects = timed_plate.text_rects(make_ctx(Theme(map_style="dark")), SIZE)
         self.assertTrue(any(label == "GIA DINH" for label, _ in rects))
 
+    def test_vk_89_custom_land_and_border_datasets_are_used(self):
+        """VK-89: custom land_dataset and border_dataset override default 50m Natural Earth files cleanly."""
+        src = FakeMapSource({
+            "ne_50m_land.geojson": FakeMapSource().features("ne_50m_land.geojson"),
+            "ne_50m_admin_0_boundary_lines_land.geojson": FakeMapSource().features("ne_50m_admin_0_boundary_lines_land.geojson"),
+            "hires_land.geojson": [{"type": "Feature", "properties": {}, "geometry": {"type": "Polygon", "coordinates": [[[105.2, 10.2], [107.8, 10.2], [107.8, 11.8], [105.2, 11.8], [105.2, 10.2]]]}}],
+            "hires_borders.geojson": [{"type": "Feature", "properties": {}, "geometry": {"type": "LineString", "coordinates": [[105.5, 11.0], [107.5, 11.0]]}}],
+        })
+        default_img = _draw(MapPlate((0.0, 4.0), WIN, map_source=src, style=GlassMapStyle(), tilt=False, border_policy="dashed"))
+        custom_img = _draw(MapPlate(
+            (0.0, 4.0), WIN, map_source=src, style=GlassMapStyle(), tilt=False, border_policy="dashed",
+            land_dataset="hires_land.geojson", border_dataset="hires_borders.geojson",
+        ))
+        self.assertIsNotNone(ImageChops.difference(default_img, custom_img).getbbox())
+
 
 if __name__ == "__main__":
     unittest.main()
