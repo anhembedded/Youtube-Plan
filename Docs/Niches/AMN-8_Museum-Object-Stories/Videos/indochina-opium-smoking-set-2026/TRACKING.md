@@ -23,7 +23,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản ngắn VI (`short/vi`)** | 🟢 PASS (`HG-1`, 2026-11-25) | 🟢 PASS (2026-11-25) | 🟢 PASS (`1B + AI`, 2026-11-26) | 🟢 PASS (`ERR-01..10`, 2026-11-26) | 🟢 PASS (`QG-7`, 2026-11-26) | 🟢 PASS (`OK duyẹt`, 2026-11-26) | 🟡 Đang triển khai Tầng 8 | ⚪ Pending |
+| **Bản ngắn VI (`short/vi`)** | 🟢 PASS (`HG-1`, 2026-11-25) | 🟢 PASS (2026-11-25) | 🟢 PASS (`1B + AI`, 2026-11-26) | 🟢 PASS (`ERR-01..10`, 2026-11-26) | 🟢 PASS (`QG-7`, 2026-11-26) | 🟢 PASS (`OK duyẹt`, 2026-11-26) | 🟢 Đã dựng `VP-020_vi` (`91ac8ebad4ac`, 2026-11-26) | 🟡 Chờ Owner kiểm điện thoại (`🔴 HG-3`) |
 | **Biến thể khác (`short/en`, `long/*`)** | ⚪ N/A (`SHORT-ONLY`, `VD-01`) | — | — | — | — | — | — | — |
 
 ---

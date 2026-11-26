@@ -8,7 +8,7 @@
 - **Giới hạn:** chỉ video 07 (đã dựng bằng vidkit) và video 06 (đã khai, chưa dựng được: thiếu giọng cho kịch bản 0.5.0 và bản đồ hợp D-022) có dự án vidkit; test `test_project_ids_are_unique_in_the_whole_repo_start_their_folder_and_are_listed_in_the_niche_index` bắt dự án thiếu mã, trùng mã hay chưa vào mục lục này.
 - **Xong khi:** mọi dự án của ngách có hàng ở bảng dưới.
 - **Chờ:** chuyển các video khác sang vidkit (EPIC-009W và sau đó).
-- **Tiếp theo:** số tiếp theo là `VP-019`.
+- **Tiếp theo:** số tiếp theo là `VP-021`.
 
 ## 1. Dự án video
 Thư mục `produce/` nằm trong thư mục của mỗi video; mỗi dự án là một thư mục con `produce/VP-nnn_<tên>/` có `project.json` và `README.md` (tiến độ chuyển cảnh). Một video có nhiều dự án khi có nhiều bản (ngôn ngữ, bản thử).
@@ -27,3 +27,4 @@ Thư mục `produce/` nằm trong thư mục của mỗi video; mỗi dự án l
 | VP-015 | `queen-trinh-thi-ngoc-truc-2026` | bản ngắn (9:16) tiếng Việt | [`queen-trinh-thi-ngoc-truc-2026/produce/VP-015_vi/`](queen-trinh-thi-ngoc-truc-2026/produce/VP-015_vi/README.md) | đã dựng `v6 --quality final` & hoàn tất gói TikTok ngày 2026-11-23 (`151,83 s`, `-14,4 LUFS`, `sha256: 05916b09cb70`, `31 cuts`, kèm 9 ảnh `D-133` + `cover_9x16.jpg`), [sẵn sàng đăng TikTok](queen-trinh-thi-ngoc-truc-2026/short/vi/publish/Publish-Pack.md) |
 | VP-018 | `tlingit-warrior-dagger-2026` | bản ngắn (9:16) tiếng Anh | [`tlingit-warrior-dagger-2026/produce/VP-018_en/`](tlingit-warrior-dagger-2026/produce/VP-018_en/README.md) | đã dựng `--quality final` ngày 2026-11-25 (`107,07 s`, `25,74 MiB`, `-14,1 LUFS`, `-1,9 dBTP`, `sha256: 3e43c56f4bca`, `c2pa = 0`, theo `D-156`), chờ owner nghiệm thu điện thoại (`HG-3`) *(thử nghiệm nội bộ `VD-02`)* |
 | VP-019 | `tlingit-warrior-dagger-2026` | bản ngắn (9:16) tiếng Việt | [`tlingit-warrior-dagger-2026/produce/VP-019_vi/`](tlingit-warrior-dagger-2026/produce/VP-019_vi/README.md) | đã dựng `--quality final` ngày 2026-11-25 (`111,80 s`, `40,07 MiB`, `-14,4 LUFS`, `-1,3 dBTP`, `sha256: a423b27c1345`, `c2pa = 0`, theo `D-156` & `D-084`), chờ owner nghiệm thu điện thoại (`HG-3`) *(thử nghiệm nội bộ `VD-02`)* |
+| VP-020 | `indochina-opium-smoking-set-2026` | bản ngắn (9:16) tiếng Việt | [`indochina-opium-smoking-set-2026/produce/VP-020_vi/`](indochina-opium-smoking-set-2026/produce/VP-020_vi/README.md) | đã dựng `--quality final` ngày 2026-11-26 (`98,60 s`, `37,95 MiB`, `-14,3 LUFS`, `-1,2 dBTP`, `sha256: 91ac8ebad4ac`, `c2pa = 0`, theo `D-156`), chờ owner nghiệm thu điện thoại (`HG-3`) |

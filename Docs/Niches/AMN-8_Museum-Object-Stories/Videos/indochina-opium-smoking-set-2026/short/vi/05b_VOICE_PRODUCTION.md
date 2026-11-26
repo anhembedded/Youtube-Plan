@@ -45,48 +45,48 @@
 
 - **Chuẩn gửi Eleven v4 / Eleven v3 *(KHÔNG dùng SSML `<break>` và KHÔNG ghi `[pause x.xs]` có số giây trong text gửi AI)*:**
   - Dùng dấu `,`, `.`, `—` tự nhiên và ngắt đoạn giữa các beat.
-  - Nếu dùng Audio Tag cho Eleven v3/v4, chỉ dùng các thẻ hợp lệ đã kiểm bằng `.github/scripts/strip_voice_tags.py` (`[short pause]`, `[long pause]`, `[quietly]`); không dùng các thẻ bị cấm về hơi thở, tiếng thở dài hoặc biểu cảm giả.
+  - Dùng thẻ Audio Tag ngoặc vuông `[ ]` hợp lệ chuẩn Eleven v3/v4 (`[calm, dry, slightly provocative]`, `[wry, steady]`, `[steady, clear]`, `[observant, slightly sarcastic]`, `[dry, pointed]`, `[steady, matter-of-fact]`, `[observant, sharp]`, `[cold, sarcastic]`, `[dry, candid]`, `[steady, informative]`, `[low, steady]`, `[quietly, candid]`, `[quietly, cold]`, `[low, somber]`, `[calm, curious]`, `[short pause]`) để giữ đúng sắc thái `VD-03` (sắc lạnh, tỉnh táo, châm biếm nhẹ từ sự thật). Không dùng các thẻ bị cấm về hơi thở hoặc cảm xúc giả (đã kiểm bằng `.github/scripts/strip_voice_tags.py`). Nếu giọng AI tiếng Việt đọc thành tiếng hoặc bị gượng ở thẻ nào khi chạy thử mẫu, Owner gỡ thẻ `[…]` đó và giữ lại văn bản sạch + dấu câu tự nhiên.
 - **Chuẩn Khoảng lặng chính xác cho Tầng 8 (`video-retime`):**
   - `[Ghi chú dựng — Khoảng lặng 1 (duy nhất theo Profile A)]: Chèn/giữ đúng 1.0 s Room Tone (-36 dBFS) sau câu cuối của Beat B08 ("Bên dưới là một cỗ máy thu ngân.") trước khi vào B09.`
-  - `[Ghi chú dựng — Thẻ kết FX-21]: Sau câu hỏi cuối ở B09 ("Món nào trên đó dễ lừa mắt bạn thành bộ ấm trà nhất?"), giữ 3.5 s thẻ hồ sơ im lặng không lời đọc và không SFX theo D-156.`
+  - `[Ghi chú dựng — Thẻ kết FX-21]: Sau câu hỏi cuối ở B09 ("Có chi tiết nào trông quen hệt đồ bày tủ nhà xưa không?"), giữ 3.5 s thẻ hồ sơ im lặng không lời đọc và không SFX theo D-156.`
 
 ---
 
-## 4. Bản chép Sạch cho Thu âm / Tạo giọng AI (Clean TTS Copy — Không mã `[F/I/H/U]`)
+## 4. Bản chép Sạch cho Thu âm / Tạo giọng AI (Clean TTS Copy — Không mã `[F/I/H/U]`, kèm Audio Tags Eleven v3/v4)
 
 > **B01 (`0:00 – 0:15`):**
-> Người ta hay né món này khi nhắc về lịch sử. Chỉ vì trên khay là chén sứ trắng, còn vắt ngang lại là ống thuốc phiện. Nhưng cứ né đi, bạn sẽ bỏ lỡ một vụ làm ăn hợp pháp.
+> [calm, dry, slightly provocative] Người ta hay né món này khi nhắc về lịch sử. Chỉ vì trên khay là chén sứ trắng, còn vắt ngang lại là ống thuốc phiện. [wry, steady] Nhưng cứ né đi, bạn sẽ bỏ lỡ một vụ làm ăn hợp pháp.
 
 > **B02 (`0:15 – 0:24`):**
-> Kèm đèn thủy tinh và tiêm nạo. Cả bộ này từng là một phần của hệ thống kinh doanh có phép thời Pháp thuộc.
+> [steady, clear] Kèm đèn thủy tinh và tiêm nạo. Cả bộ này từng là một phần của hệ thống kinh doanh có phép thời Pháp thuộc.
 
 > **B03 (`0:24 – 0:39`):**
-> Đừng tưởng các cụ xưa lén lút. Trước thời Pháp, vua Minh Mạng cấm gắt món này.
+> [observant, slightly sarcastic] Đừng tưởng các cụ xưa lén lút. Trước thời Pháp, vua Minh Mạng cấm gắt món này.
 > Vậy mà trong bức ảnh màu chụp ở Hà Nội hơn trăm năm trước, ngọn đèn ấy vẫn cháy nghênh ngang.
 > [short pause]
-> Ngay cạnh ấm trà.
+> [dry, pointed] Ngay cạnh ấm trà.
 
 > **B04 (`0:39 – 0:54`):**
-> Từ năm một nghìn tám trăm chín mươi tám, chính quyền lập chế độ công quản độc quyền. Nguyên liệu được thu mua từ Ấn Độ và Vân Nam. Đưa về Sài Gòn chế biến, rồi phân phối qua các tiệm có giấy phép.
+> [steady, matter-of-fact] Từ năm một nghìn tám trăm chín mươi tám, chính quyền lập chế độ công quản độc quyền. Nguyên liệu được thu mua từ Ấn Độ và Vân Nam. Đưa về Sài Gòn chế biến, rồi phân phối qua các tiệm có giấy phép.
 
 > **B05 (`0:54 – 1:09`):**
-> Nhìn sang nước Pháp cùng lúc ấy. Giữa năm một nghìn chín trăm mười sáu, chính quốc cấm thẳng tay. Tàng trữ bị phạt, tụ tập hút bị bắt. Đạo đức ở Paris là một chuyện. Quầy bán ở Đông Dương lại là chuyện khác.
+> [observant, sharp] Nhìn sang nước Pháp cùng lúc ấy. Giữa năm một nghìn chín trăm mười sáu, chính quốc cấm thẳng tay. Tàng trữ bị phạt, tụ tập hút bị bắt. [cold, sarcastic] Đạo đức ở Paris là một chuyện. Quầy bán ở Đông Dương lại là chuyện khác.
 
 > **B06 (`1:09 – 1:24`):**
-> Câu trả lời thường chẳng phức tạp lắm. Là tiền. Theo sử gia San-tan Đê-cua Ga-tanh, thuốc phiện từng gánh khoảng một phần tư ngân sách chung Đông Dương. Đầu thế kỷ hai mươi, có lúc vượt ba mươi phần trăm.
+> [dry, candid] Câu trả lời thường chẳng phức tạp lắm. [matter-of-fact] Là tiền. [steady, informative] Theo sử gia San-tan Đê-cua Ga-tanh, thuốc phiện từng gánh khoảng một phần tư ngân sách chung Đông Dương. Đầu thế kỷ hai mươi, có lúc vượt ba mươi phần trăm.
 
 > **B07 (`1:24 – 1:36`):**
-> Tuyên ngôn Độc lập năm một nghìn chín trăm bốn mươi lăm gọi thẳng đây là thứ làm suy nhược nòi giống. Nhưng bộ bàn đèn này không kể nhiều về người hút.
+> [low, steady] Tuyên ngôn Độc lập năm một nghìn chín trăm bốn mươi lăm gọi thẳng đây là thứ làm suy nhược nòi giống. [quietly, candid] Nhưng bộ bàn đèn này không kể nhiều về người hút.
 
 > **B08 (`1:36 – 1:49`):**
-> Mà cũng chẳng cần biết tên họ. Khi chính quyền thực dân thu thuế từ cơn nghiện, vẻ thanh nhã trên khay chỉ là vỏ bọc.
+> [quietly, cold] Mà cũng chẳng cần biết tên họ. Khi chính quyền thực dân thu thuế từ cơn nghiện, vẻ thanh nhã trên khay chỉ là vỏ bọc.
 > [short pause]
-> Bên dưới là một cỗ máy thu ngân.
+> [low, somber] Bên dưới là một cỗ máy thu ngân.
 
 *(Ghi chú dựng `vidkit` — KHÔNG đưa vào TTS: chạy `video-retime` giữ **Khoảng lặng 1 = `1.0 s`** chỉ có Room Tone `-36 dBFS` tại cuối `B08`.)*
 
 > **B09 (`1:49 – 2:00`):**
-> Nhìn lại cả khay đồ một lần nữa đi. Món nào trên đó dễ lừa mắt bạn thành bộ ấm trà nhất?
+> [calm, curious] Nhìn kỹ từng món trên khay này. Có chi tiết nào trông quen hệt đồ bày tủ nhà xưa không?
 
 *(Ghi chú dựng `vidkit` — KHÔNG đưa vào TTS: nối tiếp `3.5 s` thẻ hồ sơ `FX-21` im lặng, không lời đọc, không SFX theo `D-156`.)*
 
