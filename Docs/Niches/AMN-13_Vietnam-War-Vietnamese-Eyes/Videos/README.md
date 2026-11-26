@@ -20,7 +20,7 @@ Khởi tạo bằng [`init_video.py`](../../../Documentary-System/scripts/init_v
 | :--- | :--- | :--- |
 | [The Strategic Hamlet Program](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md) | Tập 1 · Cơ chế chương trình · 8–10 phút | Bản dài EN (`VP-014_en`) đã qua [`HG-3`](strategic-hamlet-program-1962-1963/long/en/08_FINAL_QC.md) (Owner duyệt 2026-11-22, chờ đăng); các nhánh `short/` & `long/vi` chờ khởi động theo V3 |
 | [The Fence Around the Village](the-fence-around-the-village/01_EDITORIAL_DIRECTION.md) | Tập 2 · Đời sống cư dân · 8–10 phút | Bản dài EN (`VP-016_en`) đã dựng xong `1080p` (`426.77 s`, chờ Owner kiểm điện thoại `HG-3`); bản dài VI xong kịch bản `05`, chờ rà soát & Tầng 6–8 V3 |
-| [Who Controlled the Village?](who-controlled-the-village/01_EDITORIAL_DIRECTION.md) | Tập 3 · Kết quả chiến lược · 8–10 phút | Đã nâng khung hồ sơ lên V3 (`Profile B: Long 16:9`) · Chờ lập nội dung Tầng 1 (`QG-1`) |
+| [Who Controlled the Village?](who-controlled-the-village/01_EDITORIAL_DIRECTION.md) | Tập 3 · Kết quả chiến lược · 8–10 phút | Đã qua `QG-1`, `QG-2` (`0` mục hạn chế quyền); đã lập `03_DIRECTOR_BLUEPRINT.md` (`Profile B: Long 16:9`) · **Đang chờ Owner duyệt `🔴 HG-1`** |
 
 Cách kết và CTA dùng chung cho ba tập nằm ở [định hướng series §0.6](strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#06-cách-kết-và-dẫn-xem-tiếp).
 

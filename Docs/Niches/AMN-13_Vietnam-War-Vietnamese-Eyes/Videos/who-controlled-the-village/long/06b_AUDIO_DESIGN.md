@@ -1,22 +1,30 @@
-# 06b — Bản Thiết kế Âm thanh & Nhạc nền (`Audio Design & Soundscape`)
+# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape)
 
 <!-- SCHEMA: AUDIO_DESIGN_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`)
 - **Định dạng:** Bản dài `16:9` <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Âm thanh Khóa theo Định dạng (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9` (Đổi cue/sắc thái BGM tại các mốc `Sequence / Open Loop ~2–3 phút` + tách riêng cue nhạc kết `BGM-11` ở cảnh cuối · khoảng lặng `1.0–2.5 s` giữ Room Tone `-36 dB` · Master `-14.0 LUFS ±1.0`, `True Peak <= -1.0 dBFS`)
+- **Hồ sơ Âm thanh Khóa theo Định dạng (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 (Đổi cue/màu nhạc BGM mỗi ~2–3 phút theo Sequence/Open Loop + tách riêng cue nhạc kết ở cảnh cuối · khoảng lặng 1.0–2.5s giữ Room Tone -36 dB)`
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-25 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Ngày lập:** 2026-11-26 <!-- FORMAT: YYYY-MM-DD -->
+- **Cổng chất lượng:** `QG-6` (đồng hành cùng [06_VISUAL_STORYBOARD.md](06_VISUAL_STORYBOARD.md))
+- **Trạng thái:** 🟢 Pass (QG-6 — 100% mã `BGM/SFX` có sẵn trong kho, `check_stock.py` exit `0`) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Căn cứ:** [06_VISUAL_STORYBOARD.md](06_VISUAL_STORYBOARD.md) · [05b_VOICE_PRODUCTION.md](en/05b_VOICE_PRODUCTION.md) · [`03_STYLE_GUIDE.md` §3](../../../rules/03_STYLE_GUIDE.md#3-hướng-triển-khai-âm-thanh-theo-định-dạng-audio-direction-v3)
 
 ---
 
-## 1. Định hướng Không gian Âm thanh (`Profile B: Long 16:9`)
+## 1. Định hướng Không gian Âm thanh & Nhịp Giữ chân (`Format Sonic Architecture`)
 
-- **Bản sắc âm thanh 4 lớp (`CH-11`, `03_STYLE_GUIDE.md` §3):** Phối hợp Giọng đọc (VO), Nhạc nền (BGM), Không gian nền (Ambience / Room Tone `-36 dB` qua `SFX-25`) và Tiếng động điểm nhấn (SFX). Không đánh tráo *designed sound* thành băng ghi âm hiện trường gốc.
-- **Nhịp giữ chân thính giác:** Đổi cue hoặc chuyển sắc thái BGM tại mỗi ranh giới Sequence / Open Loop (`~2–3 phút`) và **luôn giữ cue nhạc kết `BGM-11` tách biệt ở cảnh cuối cùng**.
-- **Khoảng lặng chiến lược (`Format-Safe Silence vs Dead Air`):** Tuyệt đối không để `0.00 s` Dead Air (`0 dBFS`). Mọi khoảng lặng `1.0–2.5 s` sau bước ngoặt đều giữ lớp Room Tone `~ -36 dB`.
+- **Bản sắc âm thanh 4 lớp (`Sonic Identity`):**
+  1. **VO:** Bản thu EN `1,238` từ (`93` câu) từ [05b_VOICE_PRODUCTION.md](en/05b_VOICE_PRODUCTION.md), chuẩn giọng *Restrained, Grounded & Dignified*, canh mốc dựng chính xác theo waveform thật ở Tầng 8.
+  2. **BGM (Đổi màu theo ranh giới Open Loop `~2–3 phút` + Tách riêng cue kết):**
+     - `0:06.0 – 3:36.2` (`SEQ-01 & SEQ-02`): **`BGM-22`** (`BGM-22_solemn-cinema-strings.mp3`) mở sắc thái điện ảnh trầm lạnh cho câu chuyện Long An ban ngày vs. đêm không cứu viện.
+     - `3:38.0 – 6:38.5` (`SEQ-03`): Đổi sang **`BGM-19`** (`BGM-19_solemn-rural-tension_take2.mp3`, có vòng nối nhẹ mượt, `-24 dB`) tại ranh giới Open Loop 1 để tạo màu sắc điều tra – giải mã hồ sơ giấy tờ và khoảng trống sau đảo chính.
+     - `6:38.5 – 7:10.5` (`B11` · `1,250` gia đình): Chuyển sang **`BGM-21b`** (`BGM-21b_reflective-return-end.mp3`, solo cello & piano thưa `-24 dB`) cho chiều sâu nhân văn trước Khoảng lặng 3.
+     - `7:12.5 – 9:19.0` (`B12–B14` · Phép thử `1964` & Bến Tượng): Quay lại **`BGM-22`** (`-22 dB`) tạo cao trào `92` ngày đêm rồi hạ dần trước Khoảng lặng 4 (`9:19.0–9:21.0`).
+     - `9:21.0 – 10:06.5` (`SEQ-05` · `B15–B16`): Tách riêng cue kết **`BGM-11`** (`BGM-11_reflective-end.mp3`) dưới câu kết phổ quát + `10 s` `Selected Sources` + `10 s` End Screen.
+  3. **Ambience & Room Tone:** `SFX-25` (`SFX-25_room-tone-quiet.mp3`, `-36 dBFS` đạt chuẩn `pack.json`) duy trì xuyên suốt 4 khoảng lặng (`1.5 s`, `1.8 s`, `2.0 s`, `2.0 s`, `0.00 s` Dead Air).
+  4. **SFX Điểm nhấn tiết chế:** `SFX-12` (`hit_low`, `-22 dB` ở tựa `S02`), `SFX-27` (`teleprinter`, `-28 dB` ngắn ở Điện `1122` `S10`), `SFX-28` (`paper_rustle`, `-26 dB` ở `S20` `VA-35` & `S26` `VA-25g`), `SFX-30` (`key_tap`, `-24 dB` ở `S30` mốc `1 NOV 1963`), và `SFX-14` (`plane_pass`, `-28 dB` ở `S47` trực thăng/không kích `1964`, công khai là âm thanh thiết kế trên tư liệu câm). **Cấm tuyệt đối** thêm tiếng súng giả hay tiếng bom nổ rền.
 
 ---
 
@@ -24,44 +32,84 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Mức âm lượng mục tiêu:** `-14 dB` đến `-12 dB` True Peak.
-- **Sidechain Ducking:** Hạ BGM dưới giọng đọc trong dải `12–26 dB` (`pack.json` `bed_default_db: 6.0` hoặc mức đã kiểm định).
+- **Mức âm lượng mục tiêu:** `-14.0 dB` đến `-12.0 dB` True Peak (Integrated Master `-14.0 LUFS ±1.0`).
+- **Sidechain Ducking:** `bed_default_db: 6.0` (hoặc `3.0–6.0` kiểm định qua loa điện thoại theo `VP-016_en` & `D-138`: giữ BGM `12–26 dB` dưới giọng đọc).
 
 ### Lớp 2: Nhạc nền & Nhịp Đổi Màu Nhạc (BGM Track & Reset Plan)
 <!-- REQUIRED: BGM_TRACKS_TABLE -->
-| Khung thời gian | Phân đoạn (`SEQ`) | Mã & Tên bản nhạc (`BGM-nn`) | Sắc thái & Vai trò giữ chân | Mức không VO | Mức dưới VO (`below_db`) | Chuyển nhạc (`Transition / Reset`) |
+| Khung thời gian (`@140 WPM`) | Phân đoạn & Điểm Re-hook | Mã & Tên bản nhạc (`BGM-nn` trong kho) | Sắc thái & Vai trò giữ chân | Mức âm không VO | Mức âm dưới VO (`below_db`) | Chuyển nhạc (`Transition / Reset`) |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| `0:00 - ~2:55` | `SEQ-01`–`SEQ-02` | `BGM-..` | [Mở không gian & giữ sức căng hồ sơ] | — | — | Crossfade sang chặng mới tại `Re-Hook #1` |
-| `~2:55 - ~8:20` | `SEQ-03`–`SEQ-04` | `BGM-..` | [Leo thang mâu thuẫn → cao trào `85–92%`] | — | — | Hạ sâu vào khoảng lặng trước `SEQ-05` |
-| `~8:20 - ~9:00` | `SEQ-05` (`Outro`) | `BGM-11` (tách riêng) | [Dư âm kết bộ ba & `Selected Sources` / End Screen] | — | — | Fade out mượt về cuối |
+| `0:06.0 – 3:36.2` | `SEQ-01` & `SEQ-02` (`S02–S23`) | `BGM-22` (`BGM-22_solemn-cinema-strings.mp3`) | Nhạc dây điện ảnh trầm lạnh, giữ căng thẳng ban đêm Long An | `-18 dB` | `-22 dB` đến `-24 dB` | Fade vào sau `SFX-12` (`S02`), rút tắt sạch trước Khoảng lặng 2 (`S24`) |
+| `3:38.0 – 6:38.5` | `SEQ-03` (`S25–S41`, Re-hook 1 → Re-hook 2) | `BGM-19` (`BGM-19_solemn-rural-tension_take2.mp3`) | Trầm thoáng, bass drone & sáo thưa giữ nhịp giải mã hồ sơ & đảo chính | `-18 dB` | `-24 dB` đến `-26 dB` | Đổi màu nhạc tại `S25`, rút mượt 2s cuối `S41` sang khảo sát hộ dân |
+| `6:38.5 – 7:10.5` | `SEQ-04` đầu (`B11`: `S42–S44`) | `BGM-21b` (`BGM-21b_reflective-return-end.mp3`) | Solo cello ấm & piano thưa lắng đọng khi nói về `1.250` hộ dân | `-18 dB` | `-24 dB` | Ngắt hoàn toàn trước Khoảng lặng 3 (`S45`) |
+| `7:12.5 – 9:19.0` | `SEQ-04` cao trào (`B12–B14`: `S46–S57`) | `BGM-22` (`BGM-22_solemn-cinema-strings.mp3`) | Dâng lực trở lại qua *Ấp Tân Sinh* & `92` ngày đêm Bến Tượng tới `"case not proved"` | `-18 dB` | `-22 dB` đến `-28 dB` | Rút hết cuối `S57` nhường trọn Khoảng lặng 4 (`S58`) |
+| `9:21.0 – 10:06.5` | `SEQ-05` (`B15–B16`: `S59–S62`) | `BGM-11` (`BGM-11_reflective-end.mp3`, cue kết tách riêng) | Hồi tưởng, hợp âm mở không giải về âm chủ — dư âm bộ ba & End Screen | `-18 dB` | `-24 dB` (`-18 dB` ở `S61–S62`) | Fade out mượt 2,5s cuối ở `10:06.5` |
 
 ### Lớp 3: Âm thanh Môi trường & Room Tone (Ambience / Room Tone Bed)
 <!-- REQUIRED: AMBIENCE_TABLE -->
 | Khung thời gian | Không gian âm thanh | Mã / Tệp âm thanh nguồn | Mức âm lượng | Vai trò kỹ thuật |
 | :---: | :--- | :--- | :---: | :--- |
-| Toàn bộ video | Room tone nền tĩnh | `SFX-25` | `-36 dB` | Lấp nền trong các khoảng lặng `1.0–2.5 s`, chống Dead Air |
+| Toàn bộ `0:00 – 10:06.5` | Room tone nền tĩnh | `SFX-25` (`SFX-25_room-tone-quiet.mp3`) | `-36 dB` | Lấp nền liên tục trong 4 khoảng lặng (`S07, S24, S45, S58`) và dưới mọi cảnh tĩnh/phim câm (`0.00 s` Dead Air) |
 
 ### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (`SFX Cues` — Kiểm bằng `check_stock.py`)
 <!-- REQUIRED: SFX_TABLE -->
-| Thời điểm / Cụm từ neo | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Mục đích giữ chân / Điểm nhấn tâm lý |
-| :---: | :---: | :--- | :--- | :--- |
-| `0:05` | `S02` | `SFX-12` (`hit_low`) | [Trong kho SFX] | Neo mở tựa `FX-29` đồng nhất series |
-| [Mốc khoảng lặng] | `S..` | Khoảng lặng `1.0–2.5 s` | Giữ `SFX-25` `-36 dB` | Ngắt VO & BGM sau bước ngoặt lớn |
+| Thời điểm | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Mức âm | Mục đích giữ chân / Điểm nhấn tâm lý |
+| :---: | :---: | :--- | :--- | :---: | :--- |
+| `0:06.0` | `S02` | `SFX-12` (`hit_low`) | `SFX-12_hit-low.mp3` | `-22 dB` | Nhấn điểm vào cụm tựa chính `FX-29` |
+| `0:51.0 – 0:52.5` | `S07` | Khoảng lặng 1 (`1.5 s`) | Giữ `SFX-25` Room Tone | `-36 dB` | Dư âm câu hỏi Ngày vs. Đêm sau cặp `219 → 45` & `77 → 27` |
+| `1:11.5` | `S10` | `SFX-27` (`teleprinter`) | `SFX-27_teleprinter.mp3` | `-28 dB` | Chấm nhẹ 1,5s mở bức điện mật `1122` (`FRUS IV/352`, không đè chữ) |
+| `2:57.0` | `S20` | `SFX-28` (`paper_rustle`) | `SFX-28_paper-rustle.mp3` | `-26 dB` | Lật mở trang biểu đồ `VA-35` *Pentagon Papers* |
+| `3:36.2 – 3:38.0` | `S24` | Khoảng lặng 2 (`1.8 s`) | Giữ `SFX-25` Room Tone | `-36 dB` | Ngắt VO/BGM trước chuyển cảnh sang `SEQ-03` |
+| `3:47.0` | `S26` | `SFX-28` (`paper_rustle`) | `SFX-28_paper-rustle.mp3` | `-26 dB` | Lật sang bảng thống kê công vụ `1/1963` |
+| `4:27.5` | `S30` | `SFX-30` (`key_tap`) | `SFX-30_key-tap.mp3` | `-24 dB` | Một tiếng gõ nhẹ khi hiện thẻ mốc `NOVEMBER 1, 1963 · COUP IN SAIGON` |
+| `7:10.5 – 7:12.5` | `S45` | Khoảng lặng 3 (`2.0 s`) | Giữ `SFX-25` Room Tone | `-36 dB` | Ngắt VO/BGM để sự im lặng của `25%` hộ dân vang lên |
+| `7:23.0` | `S47` | `SFX-14` (`plane_pass`) | `SFX-14_plane-pass.mp3` | `-28 dB` | Tiếng phi cơ bay xa thoảng qua dưới cảnh không quân Vĩnh Long `1964` (âm thanh thiết kế, công khai trong Research Notes) |
+| `9:19.0 – 9:21.0` | `S58` | Khoảng lặng 4 (`2.0 s`) | Giữ `SFX-25` Room Tone | `-36 dB` | Khoảng lắng 2 giây trên ba chữ `"case not proved"` trước nhạc kết `BGM-11` |
 
-### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create` — nếu chưa có trong kho)
-| Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết để tạo mới | Trạng thái |
+### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create`)
+| Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết | Trạng thái |
 | :---: | :---: | :---: | :--- | :---: |
-| `[Không có — 100% dùng kho có sẵn]` | — | — | — | 🟢 Đủ trong kho |
+| `Không có — 100% dùng kho có sẵn` | — | — | Toàn bộ `BGM-11, 19, 21b, 22` và `SFX-12, 14, 25, 27, 28, 30` đều có tệp vật lý trong `Docs/Resources/Audio/` | 🟢 Đủ 100% trong kho |
 
 ---
 
-## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications — `RULE-06-AUDIO-STANDARD`)
+## 3. Phân bổ Cue Âm thanh qua `62` Shot
+
+| Nhóm Shot | Beat | Khung thời gian | VO | BGM | Ambience | SFX |
+| :---: | :---: | :---: | :--- | :--- | :--- | :--- |
+| `S01` | `B01` | `0:00.0 - 0:04.5` | Câu 1 `B01` | — | `SFX-25` `-36 dB` | — |
+| `S02` | `B01` | `0:04.5 - 0:15.0` | Câu 2 `B01` | `BGM-22` vào `-24 dB` | `SFX-25` `-36 dB` | `SFX-12` `-22 dB` ở `FX-29` |
+| `S03–S06` | `B01–B02` | `0:15.0 - 0:51.0` | Câu 3–4 `B01` & `B02` | `BGM-22` `-22 dB` (rút hết cuối `S06`) | `SFX-25` `-36 dB` | — |
+| `S07` | `B02` | `0:51.0 - 0:52.5` | — *(Dừng VO)* | — *(Dừng nhạc)* | `SFX-25` `-36 dB` | Khoảng lặng 1 (`1.5 s`) |
+| `S08–S09` | `B03` | `0:52.5 - 1:11.5` | Câu 1–3 `B03` | `BGM-22` vào lại `-22 dB` | `SFX-25` `-36 dB` | — |
+| `S10` | `B03` | `1:11.5 - 1:23.5` | Câu 4–5 `B03` | `BGM-22` `-24 dB` | `SFX-25` `-36 dB` | `SFX-27` `-28 dB` (ngắn) |
+| `S11–S19` | `B03–B05` | `1:23.5 - 2:57.0` | Câu 6–7 `B03`, `B04`, `B05` | `BGM-22` `-22 dB` đến `-24 dB` | `SFX-25` `-36 dB` | — |
+| `S20` | `B06` | `2:57.0 - 3:06.5` | Câu 1–2 `B06` | `BGM-22` `-22 dB` | `SFX-25` `-36 dB` | `SFX-28` `-26 dB` |
+| `S21–S23` | `B06` | `3:06.5 - 3:36.2` | Câu 3–8 `B06` | `BGM-22` rút hết cuối `S23` | `SFX-25` `-36 dB` | — |
+| `S24` | `B06` | `3:36.2 - 3:38.0` | — *(Dừng VO)* | — *(Dừng nhạc)* | `SFX-25` `-36 dB` | Khoảng lặng 2 (`1.8 s`) |
+| `S25` | `B07` | `3:38.0 - 3:47.0` | Câu 1–2 `B07` | `BGM-19` take 2 vào `-24 dB` | `SFX-25` `-36 dB` | — |
+| `S26` | `B07` | `3:47.0 - 3:57.0` | Câu 3–5 đầu `B07` | `BGM-19` `-24 dB` | `SFX-25` `-36 dB` | `SFX-28` `-26 dB` |
+| `S27–S29` | `B07` | `3:57.0 - 4:27.5` | Câu 5 cuối–8 `B07` | `BGM-19` `-24 dB` | `SFX-25` `-36 dB` | — |
+| `S30` | `B08` | `4:27.5 - 4:37.5` | Câu 1 `B08` | `BGM-19` `-24 dB` | `SFX-25` `-36 dB` | `SFX-30` `-24 dB` |
+| `S31–S41` | `B08–B10` | `4:37.5 - 6:38.5` | Câu 2 `B08`, `B09`, `B10` | `BGM-19` `-24 dB` (rút cuối `S41`) | `SFX-25` `-36 dB` | — |
+| `S42–S44` | `B11` | `6:38.5 - 7:10.5` | Câu 1–5 `B11` | `BGM-21b` `-24 dB` (tắt cuối `S44`) | `SFX-25` `-36 dB` | — |
+| `S45` | `B11` | `7:10.5 - 7:12.5` | — *(Dừng VO)* | — *(Dừng nhạc)* | `SFX-25` `-36 dB` | Khoảng lặng 3 (`2.0 s`) |
+| `S46` | `B12` | `7:12.5 - 7:22.5` | Câu 1–2 `B12` | `BGM-22` vào lại `-22 dB` | `SFX-25` `-36 dB` | — |
+| `S47` | `B12` | `7:22.5 - 7:34.5` | Câu 3–4 `B12` | `BGM-22` `-22 dB` | `SFX-25` `-36 dB` | `SFX-14` `-28 dB` (xa, thiết kế) |
+| `S48–S57` | `B12–B14` | `7:34.5 - 9:19.0` | Câu 5 `B12`, `B13`, `B14` | `BGM-22` `-22` → rút tắt cuối `S57` | `SFX-25` `-36 dB` | — |
+| `S58` | `B14` | `9:19.0 - 9:21.0` | — *(Dừng VO)* | — *(Dừng nhạc)* | `SFX-25` `-36 dB` | Khoảng lặng 4 (`2.0 s`) |
+| `S59–S60` | `B15` | `9:21.0 - 9:46.5` | Câu 1–4 `B15` | `BGM-11` vào êm `-24 dB` | `SFX-25` `-36 dB` | — |
+| `S61–S62` | `B16` | `9:46.5 - 10:06.5` | — *(Không VO)* | `BGM-11` `-18 dB` (fade tắt `10:06.5`) | `SFX-25` `-36 dB` | — |
+
+---
+
+## 4. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications — `RULE-06-AUDIO-STANDARD`)
 
 <!-- REQUIRED: MASTERING_SPECS_TABLE -->
 | Kênh âm thanh | Mức âm lượng chuẩn (Target Level) | Thiết lập xử lý & Kiểm định |
 | :--- | :--- | :--- |
-| **Giọng đọc (Voiceover)** | `-14 dB` đến `-12 dB` True Peak | EQ cắt trầm `< 80 Hz`, De-ess, giữ độ rõ trên loa điện thoại |
-| **Nhạc nền (BGM)** | Theo `pack.json` (`12–26 dB` dưới giọng) | Đổi sắc thái mỗi `~2–3 phút` + tách riêng `BGM-11` ở cảnh cuối |
-| **Môi trường (Ambience)** | `-36 dB` đến `-24 dB` | Room tone liên tục, tuân thủ trần `SFX-25` (`<= -27.0 dB`) |
-| **Hiệu ứng (SFX)** | Đạt `check_stock.py` (`0` lỗi) | Không đè dải tần `1–3 kHz` của giọng đọc |
-| **Tổng thể xuất bản (Master)** | **`-14.0 LUFS (±1.0 LUFS)`** | **True Peak `≤ -1.0 dBFS`** |
+| **Giọng đọc (Voiceover)** | `-14 dB` đến `-12 dB` True Peak | EQ cắt trầm `< 80 Hz`, De-ess, nén nhẹ giữ rõ trên loa điện thoại |
+| **Nhạc nền (BGM)** | Dưới giọng đọc `12–26 dB` (`pack.json` `bed_default_db: 6.0` / thử `3.0`) | Đổi cue theo ranh giới Open Loop + tách riêng `BGM-11` ở `SEQ-05` |
+| **Môi trường (Ambience)** | `-36 dB` (`SFX-25`, tuân thủ trần `-27.0 dB` trong `pack.json`) | Không có Dead Air ở 4 khoảng lặng |
+| **Hiệu ứng (SFX)** | `-22 dB` đến `-28 dB` | `check_stock.py` đạt `0` lỗi; không lạm dụng tiếng chiến đấu |
+| **Tổng thể xuất bản (Master)** | **`-14.0 LUFS (±1.0 LUFS)`** | **True Peak `≤ -1.0 dBFS`** (`pack.json` đích `-14.2 LUFS / -2.0 dBTP`) |
