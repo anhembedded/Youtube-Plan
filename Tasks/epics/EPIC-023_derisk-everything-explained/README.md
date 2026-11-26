@@ -1,6 +1,6 @@
 # EPIC-023 — De-risk AMN-14: Kiểm giả định qua tập thử đầu tiên `TOPIC-09` (ConMeoBietBoi)
 
-- **Status:** 🟡 In progress — đang chạy `EPIC-023A` (Tầng 1 & Tầng 2 cho `chay-ro-dai-xe-moi-2026`)
+- **Status:** 🟡 In progress — đã xong `EPIC-023A` (`QG-1`, `QG-2`); đang mở `EPIC-023B` (Tầng 3 `03_DIRECTOR_BLUEPRINT.md` & `HG-1`)
 - **Origin:** Owner, 2026-11-26: *"mo video ve chu de nay cho tui 'Tại sao xe mới mua lại cần chạy rô-đai?...'"* + chọn *"C"* ([D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), [SRC-483](../../../Docs/README.md#7-source-register))
 - **North star:** [Discover AMN-14](../../../Docs/Niches/AMN-14_Everything-Explained/Research/Discover.md) · [Niche.md](../../../Docs/Niches/AMN-14_Everything-Explained/Niche.md) · [Tầng 0 (`rules/`)](../../../Docs/Niches/AMN-14_Everything-Explained/rules/00_PROJECT_CONSTITUTION.md)
 - **Phases:** Charter: skipped — [D-157](../../../Docs/Decisions/D-157_open-amn14-everything-explained-discover.md) và [D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) đã đặt phạm vi · Discover: done (`EPIC-022`) · De-risk: written (tập thử `TOPIC-09` tại `Videos/chay-ro-dai-xe-moi-2026/`)
@@ -24,8 +24,8 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-023A](incomplete/EPIC-023A_pilot01-editorial-and-evidence.md) | Quy trình 1 (`QG-1`, `QG-2`): Định hướng biên tập & Sổ bằng chứng `TOPIC-09` (`Research` · Reasoning: `High`) | `D-158` | 🔴 | 🟡 In progress (`Ready`) |
-| [EPIC-023B](incomplete/EPIC-023B_pilot01-blueprint-and-mechanism.md) | Quy trình 2 (`QG-3` / 🔴 `HG-1` → `QG-6`): Mechanism Modeling, cấu trúc, kịch bản, storyboard (`Design` · Reasoning: `High`) | `EPIC-023A` | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-023A](completed/EPIC-023A_pilot01-editorial-and-evidence.md) | Quy trình 1 (`QG-1`, `QG-2`): Định hướng biên tập & Sổ bằng chứng `TOPIC-09` (`Research` · Reasoning: `High`) | `D-158` | 🔴 | ✅ Done (`2026-11-26`) |
+| [EPIC-023B](incomplete/EPIC-023B_pilot01-blueprint-and-mechanism.md) | Quy trình 2 (`QG-3` / 🔴 `HG-1` → `QG-6`): Mechanism Modeling, cấu trúc, kịch bản, storyboard (`Design` · Reasoning: `High`) | `EPIC-023A` | 🔴 | 🟡 In progress (`Ready`) |
 | [EPIC-023C](incomplete/EPIC-023C_pilot01-production-and-timebox.md) | Quy trình 3 (`QG-7` / 🔴 `HG-2` → `QG-8` / 🔴 `HG-3`): Phản biện 5 vai, dựng `vidkit` + `PRO-007`, đo giờ `A33` (`Execution` · Reasoning: `Medium`) | `EPIC-023B` | 🟡 | 🔵 Planned (`Draft`) |
 
 ## 4. Phase exit criteria

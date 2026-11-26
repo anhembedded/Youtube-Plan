@@ -1,15 +1,15 @@
 # EPIC-023B — Quy trình 2 (QG-3 / HG-1 → QG-6): Mechanism Modeling, Cấu trúc, Kịch bản & Storyboard
 
-**Status:** 🔵 Planned
+**Status:** 🟡 In progress
 **Task type:** Design
 **Reasoning demand:** High — Thiết kế mô hình cơ chế trực quan mức lớp 9 (`Mechanism Modeling`) và chuyển thể thành kịch bản + phân cảnh đồ họa `PRO-007` + quay Hybrid
-**Readiness:** Draft — Chờ `EPIC-023A` hoàn tất `02_SOURCE_DOSSIER.md` (`QG-2`)
+**Readiness:** Ready — Đã xong [EPIC-023A](../completed/EPIC-023A_pilot01-editorial-and-evidence.md) (`01_EDITORIAL_DIRECTION.md` `v0.3` & `02_SOURCE_DOSSIER.md` `QG-2 PASS`)
 **Source:** Owner, 2026-11-26 ([D-158](../../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md))
 **Risk:** 🔴 — Rủi ro thiết kế đồ họa quá phức tạp làm vượt trần `14 giờ/tuần` (`R-40`, `A33`)
 **Size:** L — Bao gồm Tầng 3 (`HG-1`), Tầng 4, Tầng 5 và Tầng 6 cho `16:9` + `9:16` phễu
 **Epic:** [EPIC-023](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-023A](EPIC-023A_pilot01-editorial-and-evidence.md)
+**Depends on:** [EPIC-023A](../completed/EPIC-023A_pilot01-editorial-and-evidence.md) (Done)
 
 ---
 
@@ -24,7 +24,8 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| [01_EDITORIAL_DIRECTION.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) | Toàn bộ `QG-1` | Authoritative | 2026-11-26 |
+| [01_EDITORIAL_DIRECTION.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) | Toàn bộ `QG-1` (`v0.4`) | Authoritative | 2026-11-26 |
+| [02_SOURCE_DOSSIER.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/02_SOURCE_DOSSIER.md) | Toàn bộ `QG-2` (`SRC-486..503`, `26` mệnh đề, `VA-01..28`) | Authoritative | 2026-11-26 |
 | [rules/01 & 03 AMN-14](../../../../Docs/Niches/AMN-14_Everything-Explained/rules/01_EDITORIAL_RULES.md) | §5 (`Mechanism Modeling`) & `03_STYLE_GUIDE.md` | Authoritative | 2026-11-26 |
 
 ### 1.4 Scope
@@ -61,3 +62,9 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 | 2 | Chạy công cụ kiểm tra storyboard/stock & `check_docs.py` | 0 lỗi thiếu tệp hoặc sai nguồn | Not done | Not done |
 
 - **Independent review:** Chạy ở `EPIC-023C` (Tầng 7, `review-preproduction`).
+
+## Resume
+- **Last verified (2026-11-26):** `EPIC-023A` đã đóng (`QG-1 PASS v0.4` & `QG-2 PASS` với `18` nguồn `SRC-486..503` gồm cả đối chiếu web không chính thống & lầm tưởng người dùng vs sổ tay hãng); `EPIC-023B` sẵn sàng mở Tầng 3 (`design-director-blueprint`).
+- **Unchecked:** Tiêu chí 1 (`03_DIRECTOR_BLUEPRINT.md` + `Mechanism Modeling` + `🔴 HG-1`), Tiêu chí 2 (Tầng 4–6 cho `long/vi` và `short/vi`).
+- **Blocker:** Không có blocker đầu vào; sau khi hoàn thành `03_DIRECTOR_BLUEPRINT.md` cần dừng trình Owner duyệt `🔴 HG-1` (`C7`) trước khi sang Tầng 4.
+- **Next action:** Chạy `design-director-blueprint` cho `long/` và `short/` (kèm hồ sơ Mechanism Modeling bước `0 + 8` câu hỏi theo `01_EDITORIAL_RULES.md §5`) rồi trình `🔴 HG-1`.

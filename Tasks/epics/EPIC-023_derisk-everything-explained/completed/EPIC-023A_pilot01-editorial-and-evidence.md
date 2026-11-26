@@ -1,6 +1,6 @@
 # EPIC-023A — Quy trình 1 (QG-1, QG-2): Định hướng biên tập & Sổ bằng chứng cho TOPIC-09
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-26) — Đã hoàn tất `QG-1` (`v0.3`) và `QG-2` (`02_SOURCE_DOSSIER.md` + `12` nguồn `SRC-486..497`)
 **Task type:** Research
 **Reasoning demand:** High — Cần khóa nghịch lý khám phá không học thuật, kiểm chứng nguồn chính hãng và tách bạch cơ chế khỏi lời khuyên bảo hành
 **Readiness:** Ready — Đã có [D-158](../../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) và thư mục video khởi tạo qua `init_video.py`
@@ -45,7 +45,7 @@
 
 ## 3. Acceptance criteria
 - [x] 1. Khởi tạo thư mục [chay-ro-dai-xe-moi-2026](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) bằng `init_video.py` và hoàn tất `01_EDITORIAL_DIRECTION.md` đạt `QG-1` (gồm `AX-1..AX-8`, `Insight`, `Truy vết mục tiêu` của `Clarify` và `O4`, `AC5`).
-- [ ] 2. Thu thập, lưu cục bộ và hoàn tất `02_SOURCE_DOSSIER.md` (`QG-2`) với nguồn chính hãng & kỹ thuật động cơ, tuân thủ `R-38` và `A37`.
+- [x] 2. Thu thập, lưu cục bộ và hoàn tất `02_SOURCE_DOSSIER.md` (`QG-2`) với nguồn chính hãng & kỹ thuật động cơ, tuân thủ `R-38` và `A37`.
 
 ## 4. Approach
 
@@ -64,12 +64,12 @@
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Đọc `01_EDITORIAL_DIRECTION.md` & chạy `python3 .github/scripts/check_docs.py --diff` | Đủ `QG1-CRIT-1..6`, `AX-1..AX-8`, `Truy vết mục tiêu`, `0` lỗi | [01_EDITORIAL_DIRECTION.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) | Pass |
-| 2 | Đọc `02_SOURCE_DOSSIER.md` & kiểm tệp nguồn đã lưu | Đủ nguồn cấp 1–3, nhãn `F/I/H/U`, `QG-2 PASS` | Not done | Not done |
+| 2 | Đọc `02_SOURCE_DOSSIER.md` & kiểm tệp nguồn đã lưu | Đủ nguồn cấp 1–3, nhãn `F/I/H/U`, `QG-2 PASS` | [02_SOURCE_DOSSIER.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/02_SOURCE_DOSSIER.md) & `Evidence/SRC-486..497` | Pass (`12` nguồn `< 50 MiB`, `20` mệnh đề, `0` `Tier C`, `check_docs.py` sạch) |
 
 - **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md); đối chiếu chéo lại ở Tầng 7 (`EPIC-023C`).
 
 ## Resume
-- **Last verified (2026-11-26):** Đã cập nhật `01_EDITORIAL_DIRECTION.md` lên `v0.3` theo review [SRC-484](../../../../Docs/README.md#7-source-register) & [SRC-485](../../../../Docs/README.md#7-source-register) — thêm §0 bối cảnh 2 trục xe máy (`20–30 s` montage, tách kiểu dáng vs động cơ xăng/điện), khóa trọng tâm 3 nhóm xe máy xăng (xe số, tay ga CVT, côn tay), giữ cấu trúc 6 nhịp & tỷ trọng `70/15/15`, nâng bước định vị đối tượng–biến thể thành bước `0` trong `AMN-14/rules/01_EDITORIAL_RULES.md §5`, và ghi `VD-03` vào `DECISIONS.md`.
-- **Unchecked:** Tiêu chí 2 (`02_SOURCE_DOSSIER.md` — `QG-2`).
-- **Blocker:** Không có blocker từ owner; cần tải, đọc trực tiếp và lưu cục bộ sổ tay đại diện cả 3 nhóm xe máy xăng tại Việt Nam (xe số, tay ga CVT, côn tay — ví dụ Honda VN / Yamaha VN) + tài liệu ranh giới xe máy điện & kỹ thuật bề mặt xi-lanh `crosshatch` (FAA Maintenance Handbook) trước khi sang Tầng 3.
-- **Next action:** Chạy `build-evidence-ledger` để thu thập, lưu nguồn vào `sources/` / `Evidence/` và hoàn tất `02_SOURCE_DOSSIER.md` (`QG-2`).
+- **Last verified (2026-11-26):** Hoàn tất trọn vẹn `EPIC-023A` (`QG-1 PASS v0.3` & `QG-2 PASS`): đã tải, đọc trực tiếp và lưu cục bộ `12` nguồn (`SRC-486..497`: `Wave Alpha`, `Vision`, `Winner X`, `Honda VN FAQ`, `Exciter 155`, `Yamaha VN blog đối chiếu`, `VinFast Feliz`, `FAA-H-8083-32B`, `MAHLE Honing 2021`, `Michelin`, `Ferodo`, `EBC`), cắt và kiểm tra `VA-01` & `VA-02`, hoàn thành `02_SOURCE_DOSSIER.md`.
+- **Unchecked:** Không còn (cả 2 tiêu chí đều Pass).
+- **Blocker:** Không có.
+- **Next action:** Chuyển sang [EPIC-023B](../incomplete/EPIC-023B_pilot01-blueprint-and-mechanism.md) (Tầng 3 `design-director-blueprint` → `03_DIRECTOR_BLUEPRINT.md` & Mechanism Modeling, trình `HG-1`).
