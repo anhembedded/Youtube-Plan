@@ -1,0 +1,4817 @@
+{
+  "lang": "en",
+  "tail": 20.0,
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.0
+  },
+  "loudness": {
+    "lufs": -14.2,
+    "true_peak_db": -2.0
+  },
+  "sound_levels": {
+    "SFX-25": -36,
+    "SFX-12": -22,
+    "SFX-14": -28,
+    "SFX-27": -28,
+    "SFX-28": -26,
+    "SFX-30": -24
+  },
+  "pictures": {
+    "EP03-VA25K-FRAMED": "EP03_va25k_framed.png",
+    "EP03-VA25K-LEFT": "EP03_va25k_left.png",
+    "EP03-S25": "EP03_s25_ground-vs-tally.png",
+    "EP03-VA25G-FRAMED": "EP03_va25g_framed.png",
+    "EP03-VA25C-FRAMED": "EP03_va25c_framed.png",
+    "EP03-VA38-FRAMED": "EP03_va38_framed.png",
+    "EP03-GFX01": "EP03_gfx01_long-an-219-45.png",
+    "EP03-GFX02": "EP03_gfx02_attacks-77-27.png",
+    "EP03-GFX03": "EP03_gfx03_frus352-night-order.png",
+    "EP03-GFX04": "EP03_gfx04_three-front-method.png",
+    "EP03-GFX05": "EP03_gfx05_forrestal-3-drivers.png",
+    "EP03-GFX06": "EP03_gfx06_coup-governor-purge.png",
+    "EP03-GFX07": "EP03_gfx07_usia-survey-75-25.png",
+    "EP03-GFX08": "EP03_gfx08_decree103-new-life.png",
+    "EP03-GFX09": "EP03_gfx09_two-verdicts.png",
+    "EP03-GFX10": "EP03_gfx10_trilogy-bridge.png",
+    "EP03-SOURCES": "EP03_selected-sources.png",
+    "EP03-END": "EP03_end-screen.png",
+    "VA-16B": "VA-16b_pentagon-papers-iv-b-2-p-iv.jpg",
+    "VA-16C": "VA-16c_pentagon-papers-iv-b-2-p-v.jpg",
+    "VA-28": "VA-28_USArmy_CC22529_ferry-palm-branches-hamlet.jpg",
+    "VA-29": "VA-29_USArmy_CC22534_SDC-ambush-training.jpg",
+    "VA-30": "VA-30_USArmy_CC22506_children-strategic-hamlet.jpg",
+    "VA-31": "VA-31_USArmy_CC43419_hamlet-radio-Bao-Trai-Hau-Nghia.jpg",
+    "VA-35": "VA-35_PentagonPapers_IV-B-2_p46.jpg",
+    "VA-36": "VA-36_NARA_CC28082_UH1B_VinhLong_1964.jpg",
+    "VA-37": "VA-37_NARA_CC27577_Saigon_protest_1964.jpg"
+  },
+  "clips": {
+    "VA-17b": "../clips/VA-17b_NARA_28773_hamlet-street.mp4",
+    "VA-17c": "../clips/VA-17c_NARA_28773_villagers-labor.mp4",
+    "VA-17e": "../clips/VA-17e_NARA_28773_watchtower.mp4",
+    "VA-17f": "../clips/VA-17f_NARA_28773_militia-shelter.mp4",
+    "VA-17g": "../clips/VA-17g_NARA_28773_bunker-wire.mp4",
+    "VA-17h": "../clips/VA-17h_NARA_28773_paddy-wire.mp4",
+    "VA-18a": "../clips/VA-18a_NARA_28774_cheval-stakes.mp4",
+    "VA-18c": "../clips/VA-18c_NARA_28774_bamboo-gate.mp4",
+    "VA-18f": "../clips/VA-18f_NARA_28774_fence-tower.mp4",
+    "VA-24a": "../clips/VA-24a_NARA_652988_earthworks-punji-moat.mp4",
+    "VA-24b": "../clips/VA-24b_NARA_652988_hamlet-gate-watchtower.mp4",
+    "VA-24c": "../clips/VA-24c_NARA_652988_delta-canal-sampans-LuongPhuA.mp4",
+    "VA-24i": "../clips/VA-24i_NARA_652988_hamlet-youth-training-communal-rice.mp4",
+    "VA-24j": "../clips/VA-24j_NARA_652988_villagers-children-behind-barbed-wire.mp4"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "cameras": {
+        "c1_s01": {
+          "picture": "EP03-VA25K-FRAMED",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            }
+          ]
+        },
+        "c1_s03": {
+          "picture": "EP03-GFX01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1_s01",
+          "picture": "EP03-VA25K-FRAMED",
+          "span": [
+            0.0,
+            {
+              "say": "Guards checked"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Long An · Feb 1963, p. 37",
+          "y": 0.014,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "Guards checked"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24b",
+          "from": 2.0,
+          "speed": 1.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Guards checked"
+            },
+            {
+              "say": "Sixty days later"
+            }
+          ]
+        },
+        {
+          "fx": "FX-29",
+          "span": [
+            {
+              "say": "Guards checked"
+            },
+            {
+              "say": "Sixty days later"
+            }
+          ],
+          "eyebrow": "WHERE THEY STOOD  ·  EPISODE III",
+          "title": "WHO CONTROLLED THE VILLAGE?",
+          "subtitle": "1963 – 1964  |  Daylight · Ledgers · Night",
+          "x": 0.5,
+          "y": 0.45,
+          "size": 66
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Guards checked"
+            },
+            {
+              "say": "Sixty days later"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c1_s03",
+          "picture": "EP03-GFX01",
+          "span": [
+            {
+              "say": "Sixty days later"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "CABLE",
+          "country": "",
+          "text": "FRUS IV/352",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "Sixty days later"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-12",
+          "at": {
+            "say": "Guards checked"
+          }
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "from": {
+          "say": "Guards checked"
+        },
+        "until": "end",
+        "below_db": 4,
+        "fade": [
+          0.8,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-2",
+      "cameras": {
+        "c2_s06": {
+          "picture": "EP03-GFX02",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1824.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.35,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "Yet insurgent attacks"
+            }
+          ],
+          "window": [
+            105.5,
+            107.6,
+            10.0,
+            11.4
+          ],
+          "places": [
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Long An (219 -> ~45)",
+              "lon": 106.4,
+              "lat": 10.55,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "push": 0.06,
+          "fig": "",
+          "footer": "PROVINCIAL BELT · EXACT HAMLET RINGS UNMAPPED",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "tracks",
+              "zones"
+            ],
+            "names": [
+              "Saigon",
+              "Long An (219 -> ~45)"
+            ]
+          },
+          "descend_from": [
+            103.5,
+            109.2,
+            8.8,
+            12.8
+          ],
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  106.4,
+                  10.55
+                ]
+              ],
+              "kind": "arc",
+              "label": "",
+              "bend": -0.25
+            }
+          ],
+          "route_span": [
+            0.4,
+            3.8
+          ],
+          "zones": [
+            {
+              "lon": 106.4,
+              "lat": 10.55,
+              "radius_km": 18,
+              "label": "",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 0.6
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "Yet insurgent attacks"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "LONG AN CORRIDOR",
+              "style": "accent"
+            },
+            {
+              "text": "Saigon's Southern Rice Belt",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "PRIMARY CABLE",
+          "country": "",
+          "text": "FRUS IV/352 · USOM Long An",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "Yet insurgent attacks"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17h",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Yet insurgent attacks"
+            },
+            {
+              "say": "from seventy-seven"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Yet insurgent attacks"
+            },
+            {
+              "say": "from seventy-seven"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "STRATEGIC HAMLET GOAL",
+              "style": "accent"
+            },
+            {
+              "text": "Fence in villagers · Lock out insurgents",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28773",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Yet insurgent attacks"
+            },
+            {
+              "say": "from seventy-seven"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2_s06",
+          "picture": "EP03-GFX02",
+          "span": [
+            {
+              "say": "from seventy-seven"
+            },
+            {
+              "say": "nearly two thirds",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "CABLE",
+          "country": "",
+          "text": "FRUS IV/352, p. 687",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "from seventy-seven"
+            },
+            {
+              "say": "nearly two thirds",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17e",
+          "from": 1.0,
+          "speed": 1.0,
+          "fit": "contain",
+          "push": -0.02,
+          "span": [
+            {
+              "say": "nearly two thirds",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            {
+              "say": "nearly two thirds",
+              "plus": 0.1
+            },
+            "end"
+          ],
+          "darken": 0.58,
+          "desaturate": 0.75
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28773",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "nearly two thirds",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "continue": true,
+        "from": 0.0,
+        "until": {
+          "say": "nearly two thirds",
+          "plus": 0.1
+        },
+        "below_db": 4,
+        "fade": [
+          0.0,
+          0.4
+        ]
+      }
+    },
+    {
+      "name": "SC-3",
+      "cameras": {
+        "c3_s10": {
+          "picture": "EP03-GFX03",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1824.0
+            }
+          ]
+        },
+        "c3_s11": {
+          "picture": "VA-29",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 711.0,
+              "y": 549.0,
+              "w": 1756.8
+            },
+            {
+              "t": "end",
+              "x": 711.0,
+              "y": 549.0,
+              "w": 1952.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.35,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "On paper"
+            }
+          ],
+          "window": [
+            105.6,
+            107.4,
+            10.1,
+            11.2
+          ],
+          "places": [
+            {
+              "name": "Saigon",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Long An",
+              "lon": 106.4,
+              "lat": 10.55,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "push": 0.06,
+          "fig": "",
+          "footer": "DEC 1963 AUDIT · REGION 1 FOCUS",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "tracks",
+              "zones"
+            ],
+            "names": [
+              "Saigon",
+              "Long An"
+            ]
+          },
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  106.4,
+                  10.55
+                ]
+              ],
+              "kind": "arc",
+              "label": "",
+              "bend": -0.25
+            }
+          ],
+          "route_span": [
+            0.4,
+            3.8
+          ],
+          "zones": [
+            {
+              "lon": 106.4,
+              "lat": 10.55,
+              "radius_km": 18,
+              "label": "REGION 1",
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "start": 0.4
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "On paper"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "REGION 1 · LONG AN",
+              "style": "accent"
+            },
+            {
+              "text": "Dec 1963 Inspection · Young, MAAG, Major Dao",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "PRIMARY CABLE",
+          "country": "",
+          "text": "FRUS IV/352 · Dec 1963",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "On paper"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24a",
+          "from": 5.5,
+          "speed": 1.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "On paper"
+            },
+            {
+              "say": "Then Young documented"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "On paper"
+            },
+            {
+              "say": "Then Young documented"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3_s10",
+          "picture": "EP03-GFX03",
+          "span": [
+            {
+              "say": "Then Young documented"
+            },
+            {
+              "say": "Relief waited"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "CABLE",
+          "country": "",
+          "text": "FRUS IV/352, p. 688",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "Then Young documented"
+            },
+            {
+              "say": "Relief waited"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3_s11",
+          "picture": "VA-29",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "Relief waited"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            {
+              "say": "Relief waited"
+            },
+            "end"
+          ],
+          "darken": 0.5,
+          "desaturate": 0.7
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Relief waited"
+            },
+            "end"
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "USOM REPORT · DEC 1963",
+              "style": "accent"
+            },
+            {
+              "text": "Relief arrived during daylight hours",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "U.S. Army Signal Corps CC22534 · PD",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Relief waited"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-27",
+          "at": {
+            "say": "Then Young documented"
+          },
+          "seconds": 1.6,
+          "fade": [
+            0.1,
+            0.3
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "from": 0.0,
+        "until": "end",
+        "below_db": 4,
+        "fade": [
+          0.6,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-4",
+      "cameras": {
+        "c4_s15": {
+          "picture": "EP03-VA25K-LEFT",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24i",
+          "from": 0.0,
+          "speed": 1.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "They stood guard"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "They stood guard"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "LOCAL OUTPOSTS",
+              "style": "accent"
+            },
+            {
+              "text": "10–12 farmers armed with shotguns",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "They stood guard"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17e",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "They stood guard"
+            },
+            {
+              "say": "Word spread fast"
+            }
+          ]
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            {
+              "say": "They stood guard"
+            },
+            {
+              "say": "Word spread fast"
+            }
+          ],
+          "darken": 0.55,
+          "desaturate": 0.75
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28773",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "They stood guard"
+            },
+            {
+              "say": "Word spread fast"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-18f",
+          "from": 2.6,
+          "speed": 0.8,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Word spread fast"
+            },
+            {
+              "say": "Chiefs died"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Word spread fast"
+            },
+            {
+              "say": "Chiefs died"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "FRUS IV/352",
+              "style": "accent"
+            },
+            {
+              "text": "3–4 guerrillas entered unlocked gates without a shot",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28774",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Word spread fast"
+            },
+            {
+              "say": "Chiefs died"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4_s15",
+          "picture": "EP03-VA25K-LEFT",
+          "span": [
+            {
+              "say": "Chiefs died"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Chiefs died"
+            },
+            "end"
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "LONG AN · 30 NOV 1963",
+              "style": "accent"
+            },
+            {
+              "text": "50 hamlets armed (of 219 reported)",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ARCHIVAL PHOTO",
+          "country": "",
+          "text": "Long An · Feb 1963, p. 37",
+          "y": 0.014,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Chiefs died"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "continue": true,
+        "from": 0.0,
+        "until": "end",
+        "below_db": 4,
+        "fade": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-5",
+      "cameras": {
+        "c5_s16": {
+          "picture": "EP03-GFX04",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        },
+        "c5_s19": {
+          "picture": "EP03-GFX02",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c5_s16",
+          "picture": "EP03-GFX04",
+          "span": [
+            0.0,
+            {
+              "say": "First, guerrillas"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "STUDIES",
+          "country": "",
+          "text": "Vietnamese Sources",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            0.0,
+            {
+              "say": "First, guerrillas"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-18c",
+          "from": 1.0,
+          "speed": 0.6,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "First, guerrillas"
+            },
+            {
+              "say": "Next, villagers"
+            }
+          ]
+        },
+        {
+          "fx": "FX-26",
+          "span": [
+            {
+              "say": "First, guerrillas"
+            },
+            {
+              "say": "Next, villagers"
+            }
+          ],
+          "darken": 0.55,
+          "desaturate": 0.75
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "First, guerrillas"
+            },
+            {
+              "say": "Next, villagers"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "STAGE 1 · PHÁ LỎNG",
+              "style": "accent"
+            },
+            {
+              "text": "Day: Saigon flag · Night: Guerrilla presence",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28774",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "First, guerrillas"
+            },
+            {
+              "say": "Next, villagers"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-18a",
+          "from": 0.0,
+          "speed": 1.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Next, villagers"
+            },
+            {
+              "say": "That explains"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Next, villagers"
+            },
+            {
+              "say": "That explains"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "STAGES 2–3",
+              "style": "accent"
+            },
+            {
+              "text": "Phá banh (remove wire) → Fighting hamlet",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28774",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Next, villagers"
+            },
+            {
+              "say": "That explains"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c5_s19",
+          "picture": "EP03-GFX02",
+          "span": [
+            {
+              "say": "That explains"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "c5_s19",
+          "span": [
+            {
+              "say": "That explains"
+            },
+            "end"
+          ],
+          "marks": [
+            {
+              "box": [
+                1032,
+                435,
+                1195,
+                555
+              ],
+              "start": {
+                "say": "twenty-seven"
+              },
+              "kind": "box",
+              "grow": 0.35,
+              "colour": [
+                192,
+                57,
+                43
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "CABLE",
+          "country": "",
+          "text": "FRUS IV/352, p. 687",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "That explains"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "continue": true,
+        "from": 0.0,
+        "until": "end",
+        "below_db": 4,
+        "fade": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-6",
+      "cameras": {
+        "c6_s20": {
+          "picture": "VA-35",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1092.0,
+              "y": 1450.0,
+              "w": 2184.0
+            },
+            {
+              "t": "end",
+              "x": 1092.0,
+              "y": 1050.0,
+              "w": 2184.0
+            }
+          ]
+        },
+        "c6_s21": {
+          "picture": "VA-35",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1150.0,
+              "y": 800.0,
+              "w": 1700.0
+            },
+            {
+              "t": "end",
+              "x": 1220.0,
+              "y": 620.0,
+              "w": 1480.0
+            }
+          ]
+        },
+        "c6_s22": {
+          "picture": "VA-35",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1250.0,
+              "y": 1150.0,
+              "w": 1650.0
+            },
+            {
+              "t": "end",
+              "x": 1520.0,
+              "y": 1150.0,
+              "w": 1650.0
+            }
+          ]
+        },
+        "c6_s24": {
+          "picture": "VA-35",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1520.0,
+              "y": 1150.0,
+              "w": 1650.0
+            },
+            {
+              "t": "end",
+              "x": 1520.0,
+              "y": 1150.0,
+              "w": 1580.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c6_s20",
+          "picture": "VA-35",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            0.0,
+            {
+              "say": "A thick line"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECLASSIFIED CHART",
+          "country": "",
+          "text": "Pentagon Papers IV.B.2, p. 46",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "A thick line"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c6_s21",
+          "picture": "VA-35",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "A thick line"
+            },
+            {
+              "say": "Then the ink stops"
+            }
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "c6_s21",
+          "span": [
+            {
+              "say": "A thick line"
+            },
+            {
+              "say": "Then the ink stops"
+            }
+          ],
+          "marks": [
+            {
+              "box": [
+                1035,
+                355,
+                1600,
+                445
+              ],
+              "start": {
+                "say": "By July"
+              },
+              "kind": "highlight",
+              "grow": 0.35,
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "A thick line"
+            },
+            {
+              "say": "Then the ink stops"
+            }
+          ],
+          "y": 0.36,
+          "size": 36,
+          "column": [
+            0.62,
+            0.96
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "PEAK PROJECTION (1963)",
+              "style": "accent"
+            },
+            {
+              "text": "May: ~6,000 · July dashed target: 8,500",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECLASSIFIED CHART",
+          "country": "",
+          "text": "Pentagon Papers IV.B.2, p. 46",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "A thick line"
+            },
+            {
+              "say": "Then the ink stops"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c6_s22",
+          "picture": "VA-35",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "Then the ink stops"
+            },
+            {
+              "say": "If night defense"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Then the ink stops"
+            },
+            {
+              "say": "If night defense"
+            }
+          ],
+          "y": 0.22,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "LATE 1963 – 1964 GRID",
+              "style": "accent"
+            },
+            {
+              "text": "Blank — reporting ceased",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECLASSIFIED CHART",
+          "country": "",
+          "text": "Pentagon Papers IV.B.2, p. 46",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Then the ink stops"
+            },
+            {
+              "say": "If night defense"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17e",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "contain",
+          "push": -0.02,
+          "span": [
+            {
+              "say": "If night defense"
+            },
+            {
+              "say": "something else entirely",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-09",
+          "span": [
+            {
+              "say": "If night defense"
+            },
+            {
+              "say": "something else entirely",
+              "plus": 0.1
+            }
+          ],
+          "y": 0.28,
+          "size": 40,
+          "column": [
+            0.52,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "What were those booming charts actually measuring?",
+              "style": "title"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28773",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "If night defense"
+            },
+            {
+              "say": "something else entirely",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c6_s24",
+          "picture": "VA-35",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "something else entirely",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECLASSIFIED CHART",
+          "country": "",
+          "text": "Pentagon Papers IV.B.2, p. 46",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "something else entirely",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": 0.0
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "continue": true,
+        "from": 0.0,
+        "until": {
+          "say": "something else entirely",
+          "plus": 0.1
+        },
+        "below_db": 4,
+        "fade": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    {
+      "name": "SC-7",
+      "cameras": {
+        "c7_s25": {
+          "picture": "EP03-S25",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        },
+        "c7_s26": {
+          "picture": "EP03-VA25G-FRAMED",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            }
+          ]
+        },
+        "c7_s28": {
+          "picture": "EP03-GFX05",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c7_s25",
+          "picture": "EP03-S25",
+          "span": [
+            0.0,
+            {
+              "say": "Yet a White House memo"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DATA",
+          "country": "",
+          "text": "Long An vs. Saigon",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            0.0,
+            {
+              "say": "Yet a White House memo"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c7_s26",
+          "picture": "EP03-VA25G-FRAMED",
+          "span": [
+            {
+              "say": "Yet a White House memo"
+            },
+            {
+              "say": "General Trần Văn Đôn"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Yet a White House memo"
+            },
+            {
+              "say": "General Trần Văn Đôn"
+            }
+          ],
+          "y": 0.22,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "FRUS IV/360 · 11 DEC 1963",
+              "style": "accent"
+            },
+            {
+              "text": "Provincial funds followed completed hamlet counts",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "OFFICIAL RECORD",
+          "country": "",
+          "text": "Official Booklet, p. 23",
+          "y": 0.014,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Yet a White House memo"
+            },
+            {
+              "say": "General Trần Văn Đôn"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17c",
+          "from": 0.0,
+          "speed": 0.75,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "General Trần Văn Đôn"
+            },
+            {
+              "say": "Second, new post-coup"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "General Trần Văn Đôn"
+            },
+            {
+              "say": "Second, new post-coup"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "GEN. TRẦN VĂN ĐÔN · DEC 7, 1963",
+              "style": "accent"
+            },
+            {
+              "text": "\"Utterly useless... forced labor\" for funds",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28773",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "General Trần Văn Đôn"
+            },
+            {
+              "say": "Second, new post-coup"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c7_s28",
+          "picture": "EP03-GFX05",
+          "span": [
+            {
+              "say": "Second, new post-coup"
+            },
+            {
+              "say": "Either way"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "RECORDS",
+          "country": "",
+          "text": "FRUS IV/352, 360",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "Second, new post-coup"
+            },
+            {
+              "say": "Either way"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-18f",
+          "from": 7.0,
+          "speed": 0.75,
+          "fit": "contain",
+          "push": -0.02,
+          "span": [
+            {
+              "say": "Either way"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28774",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Either way"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-28",
+          "at": {
+            "say": "Yet a White House memo"
+          }
+        }
+      ],
+      "music": {
+        "id": "BGM-19",
+        "from": 0.0,
+        "until": "end",
+        "below_db": 6,
+        "fade": [
+          0.8,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-8",
+      "cameras": {
+        "c8_s30": {
+          "picture": "VA-37",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 627.5,
+              "y": 646.0,
+              "w": 2296.9
+            },
+            {
+              "t": "end",
+              "x": 627.5,
+              "y": 646.0,
+              "w": 2182.1
+            }
+          ]
+        },
+        "c8_s33": {
+          "picture": "EP03-VA25C-FRAMED",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1747.2
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c8_s30",
+          "picture": "VA-37",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            0.0,
+            {
+              "say": "What they found"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "What they found"
+            }
+          ],
+          "y": 0.22,
+          "size": 36,
+          "column": [
+            0.6,
+            0.95
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "1 NOVEMBER 1963 · COUP IN SAIGON",
+              "style": "accent"
+            },
+            {
+              "text": "Generals unsealed province hamlet files",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "Saigon 1964 · CC27577 · PD",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "What they found"
+            }
+          ]
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.35,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            {
+              "say": "What they found"
+            },
+            {
+              "say": "Kiên Giang province"
+            }
+          ],
+          "window": [
+            104.2,
+            107.0,
+            9.2,
+            10.8
+          ],
+          "places": [
+            {
+              "name": "Kiên Giang (37/197 valid)",
+              "lon": 105.08,
+              "lat": 10.01,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "Vĩnh Long (stalled)",
+              "lon": 105.97,
+              "lat": 10.25,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "push": 0.06,
+          "fig": "",
+          "footer": "TTLTQG II FILE 80/01 · NOV 1963 SELF-AUDIT",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "zones"
+            ],
+            "names": [
+              "Kiên Giang (37/197 valid)",
+              "Vĩnh Long (stalled)"
+            ]
+          },
+          "zones": [
+            {
+              "lon": 105.08,
+              "lat": 10.01,
+              "radius_km": 22,
+              "label": "37/197",
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "start": 0.4
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "What they found"
+            },
+            {
+              "say": "Kiên Giang province"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.56,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "SAIGON ARCHIVE AUDIT · NOV 1963",
+              "style": "accent"
+            },
+            {
+              "text": "Kiên Giang: 37/197 valid · Officials hid truth",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "SAIGON ARCHIVE",
+          "country": "",
+          "text": "TTLTQG II · File 80/01",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "What they found"
+            },
+            {
+              "say": "Kiên Giang province"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24c",
+          "from": 18.0,
+          "speed": 0.85,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Kiên Giang province"
+            },
+            {
+              "say": "Two weeks after"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Kiên Giang province"
+            },
+            {
+              "say": "Two weeks after"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "KIÊN GIANG AUDIT · NOV 1963",
+              "style": "accent"
+            },
+            {
+              "text": "\"Did not dare report true situation\"",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Kiến Hòa · NARA 652988 · 1963",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Kiên Giang province"
+            },
+            {
+              "say": "Two weeks after"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c8_s33",
+          "picture": "EP03-VA25C-FRAMED",
+          "span": [
+            {
+              "say": "Two weeks after"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Two weeks after"
+            },
+            "end"
+          ],
+          "y": 0.2,
+          "size": 36,
+          "column": [
+            0.62,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "MILITARY COUNCIL AUDIT · 16 NOV 1963",
+              "style": "accent"
+            },
+            {
+              "text": "Forced relocation & heavy levies alienated families",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "PRIMARY ARCHIVE",
+          "country": "",
+          "text": "Booklet p. 13 · TTLTQG II",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 24,
+          "span": [
+            {
+              "say": "Two weeks after"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-30",
+          "at": 0.0
+        }
+      ],
+      "music": {
+        "id": "BGM-19",
+        "continue": true,
+        "from": 0.0,
+        "until": "end",
+        "below_db": 6,
+        "fade": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-9",
+      "cameras": {
+        "c9_s34": {
+          "picture": "VA-16B",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 941.0,
+              "y": 1900.0,
+              "w": 1750.0
+            },
+            {
+              "t": "end",
+              "x": 941.0,
+              "y": 2000.0,
+              "w": 1580.0
+            }
+          ]
+        },
+        "c9_s35": {
+          "picture": "EP03-GFX06",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        },
+        "c9_s37": {
+          "picture": "VA-31",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 553.5,
+              "y": 704.5,
+              "w": 2504.9
+            },
+            {
+              "t": "end",
+              "x": 553.5,
+              "y": 704.5,
+              "w": 2254.4
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c9_s34",
+          "picture": "VA-16B",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            0.0,
+            {
+              "say": "New rulers purged"
+            }
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "c9_s34",
+          "span": [
+            0.0,
+            {
+              "say": "New rulers purged"
+            }
+          ],
+          "marks": [
+            {
+              "box": [
+                500,
+                2100,
+                995,
+                2145
+              ],
+              "start": {
+                "say": "died with"
+              },
+              "kind": "highlight",
+              "grow": 0.35,
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECLASSIFIED STUDY",
+          "country": "",
+          "text": "Pentagon Papers IV.B.2, p. iv",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "New rulers purged"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c9_s35",
+          "picture": "EP03-GFX06",
+          "span": [
+            {
+              "say": "New rulers purged"
+            },
+            {
+              "say": "Long An alone"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "MEMOS",
+          "country": "",
+          "text": "FRUS I/84 & 154",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "New rulers purged"
+            },
+            {
+              "say": "Long An alone"
+            }
+          ]
+        },
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.35,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            {
+              "say": "Long An alone"
+            },
+            {
+              "say": "Below those shifting"
+            }
+          ],
+          "window": [
+            105.6,
+            107.4,
+            10.2,
+            11.2
+          ],
+          "places": [
+            {
+              "name": "SAIGON JUNTA",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "LONG AN (6 CHIEFS)",
+              "lon": 106.4,
+              "lat": 10.55,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "push": -0.06,
+          "fig": "",
+          "footer": "FRUS IV/360 · POST-COUP PARALYSIS",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "tracks"
+            ],
+            "names": [
+              "SAIGON JUNTA",
+              "LONG AN (6 CHIEFS)"
+            ]
+          },
+          "tracks": [
+            {
+              "points": [
+                [
+                  106.66,
+                  10.78
+                ],
+                [
+                  106.4,
+                  10.55
+                ]
+              ],
+              "kind": "arc",
+              "label": "BROKEN COMMAND",
+              "bend": -0.25
+            }
+          ],
+          "route_span": [
+            0.4,
+            3.8
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Long An alone"
+            },
+            {
+              "say": "Below those shifting"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.56,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "COMMAND VACUUM",
+              "style": "accent"
+            },
+            {
+              "text": "Saigon → 6 Long An Chiefs → District paralysis",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "PRIMARY MEMO",
+          "country": "",
+          "text": "FRUS 1961–1963 Vol. IV, Doc. 360",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Long An alone"
+            },
+            {
+              "say": "Below those shifting"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c9_s37",
+          "picture": "VA-31",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "Below those shifting"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Below those shifting"
+            },
+            "end"
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "FRUS IV/360 · DEC 1963",
+              "style": "accent"
+            },
+            {
+              "text": "Junior officials froze waiting for orders",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "Hậu Nghĩa · CC43419 · PD",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Below those shifting"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-19",
+        "continue": true,
+        "from": 0.0,
+        "until": "end",
+        "below_db": 6,
+        "fade": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-10",
+      "cameras": {
+        "c10_s41": {
+          "picture": "VA-30",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 705.0,
+              "y": 561.0,
+              "w": 1914.9
+            },
+            {
+              "t": "end",
+              "x": 705.0,
+              "y": 561.0,
+              "w": 1994.7
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.35,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "By March nineteen sixty-four"
+            }
+          ],
+          "window": [
+            101.0,
+            113.0,
+            9.0,
+            15.6
+          ],
+          "places": [
+            {
+              "name": "AN GIANG (HELD)",
+              "lon": 105.12,
+              "lat": 10.52,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "BÌNH DƯƠNG / SAIGON BELT",
+              "lon": 106.65,
+              "lat": 10.98,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "QUẢNG NGÃI (275/413)",
+              "lon": 108.8,
+              "lat": 15.12,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "push": 0.06,
+          "fig": "",
+          "footer": "FRUS 1964–1968 VOL. I, DOC. 84 (MAR 1964)",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "zones"
+            ],
+            "names": [
+              "AN GIANG (HELD)",
+              "BÌNH DƯƠNG / SAIGON BELT",
+              "QUẢNG NGÃI (275/413)"
+            ]
+          },
+          "zones": [
+            {
+              "lon": 105.12,
+              "lat": 10.52,
+              "radius_km": 40,
+              "label": "",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 0.3
+            },
+            {
+              "lon": 106.65,
+              "lat": 10.98,
+              "radius_km": 40,
+              "label": "",
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "start": 0.6
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "By March nineteen sixty-four"
+            }
+          ],
+          "y": 0.3,
+          "size": 36,
+          "column": [
+            0.08,
+            0.42
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "MARCH 1964 CONTRAST",
+              "style": "accent"
+            },
+            {
+              "text": "An Giang: Open roads · Quảng Ngãi: 275/413 held",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "PRIMARY MEMO",
+          "country": "",
+          "text": "FRUS 1964–68 I/84 (Mar 1964)",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "By March nineteen sixty-four"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24i",
+          "from": 21.0,
+          "speed": 1.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "By March nineteen sixty-four"
+            },
+            {
+              "say": "Half-built forts"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "By March nineteen sixty-four"
+            },
+            {
+              "say": "Half-built forts"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "BÌNH DƯƠNG · MAR 1964",
+              "style": "accent"
+            },
+            {
+              "text": "Militia disarmed over suspected disloyalty",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "By March nineteen sixty-four"
+            },
+            {
+              "say": "Half-built forts"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17g",
+          "from": 0.0,
+          "speed": 0.78,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Half-built forts"
+            },
+            {
+              "say": "With defenses uneven"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Half-built forts"
+            },
+            {
+              "say": "With defenses uneven"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.58,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "ROGER HILSMAN · 14 MAR 1964",
+              "style": "accent"
+            },
+            {
+              "text": "\"Little Dienbienphus... arms depots\"",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28773",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Half-built forts"
+            },
+            {
+              "say": "With defenses uneven"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c10_s41",
+          "picture": "VA-30",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "With defenses uneven"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-09",
+          "span": [
+            {
+              "say": "With defenses uneven"
+            },
+            "end"
+          ],
+          "y": 0.25,
+          "size": 40,
+          "column": [
+            0.55,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "How did villagers themselves respond?",
+              "style": "title"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "U.S. Army Signal Corps CC22506 · PD",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "With defenses uneven"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-19",
+        "continue": true,
+        "from": 0.0,
+        "until": "end",
+        "below_db": 6,
+        "fade": [
+          0.0,
+          1.2
+        ]
+      }
+    },
+    {
+      "name": "SC-11",
+      "cameras": {
+        "c11_s43": {
+          "picture": "EP03-GFX07",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1824.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24j",
+          "from": 22.8,
+          "speed": 0.44,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            0.0,
+            {
+              "say": "According to those interviews"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "According to those interviews"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.54,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "USIA SURVEY · EARLY 1964",
+              "style": "accent"
+            },
+            {
+              "text": "1,250 families interviewed in Long An · Secure hamlets leaned GVN",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "According to those interviews"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c11_s43",
+          "picture": "EP03-GFX07",
+          "span": [
+            {
+              "say": "According to those interviews"
+            },
+            {
+              "say": "The remaining twenty-five percent"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "SURVEY",
+          "country": "",
+          "text": "FRUS 1964 · I/90",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "According to those interviews"
+            },
+            {
+              "say": "The remaining twenty-five percent"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24j",
+          "from": 1.8,
+          "speed": 0.42,
+          "fit": "contain",
+          "push": -0.01,
+          "span": [
+            {
+              "say": "The remaining twenty-five percent"
+            },
+            {
+              "say": "no answer at all",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "The remaining twenty-five percent"
+            },
+            {
+              "say": "no answer at all",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-24j",
+          "from": 1.8,
+          "speed": 1.0,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "no answer at all",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "no answer at all",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-21b",
+        "from": 0.0,
+        "until": {
+          "say": "no answer at all",
+          "plus": 0.1
+        },
+        "below_db": 6,
+        "fade": [
+          0.8,
+          0.4
+        ]
+      }
+    },
+    {
+      "name": "SC-12",
+      "cameras": {
+        "c12_s46": {
+          "picture": "EP03-GFX08",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1824.0
+            }
+          ]
+        },
+        "c12_s47": {
+          "picture": "VA-36",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 935.5,
+              "y": 738.5,
+              "w": 2625.8
+            },
+            {
+              "t": "end",
+              "x": 935.5,
+              "y": 738.5,
+              "w": 2520.8
+            }
+          ]
+        },
+        "c12_s48": {
+          "picture": "EP03-VA38-FRAMED",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c12_s46",
+          "picture": "EP03-GFX08",
+          "span": [
+            0.0,
+            {
+              "say": "Reality swung"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECREE",
+          "country": "",
+          "text": "Decree 103 · 1964",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            0.0,
+            {
+              "say": "Reality swung"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c12_s47",
+          "picture": "VA-36",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "Reality swung"
+            },
+            {
+              "say": "One flagship village"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Reality swung"
+            },
+            {
+              "say": "One flagship village"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.56,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "1964 ESCALATION",
+              "style": "accent"
+            },
+            {
+              "text": "Phước Ngươn B fell (Apr) · Artillery 10x · Airstrikes 3x",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "Vĩnh Long · CC28082 · PD",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Reality swung"
+            },
+            {
+              "say": "One flagship village"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c12_s48",
+          "picture": "EP03-VA38-FRAMED",
+          "span": [
+            {
+              "say": "One flagship village"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-09",
+          "span": [
+            {
+              "say": "One flagship village"
+            },
+            "end"
+          ],
+          "y": 0.3,
+          "size": 40,
+          "column": [
+            0.54,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "Could a new name and firepower hold a model hamlet?",
+              "style": "title"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "U.S. Navy UH-34D · Nov 1964 · PD-USGov",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 24,
+          "span": [
+            {
+              "say": "One flagship village"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        },
+        {
+          "id": "SFX-14",
+          "at": {
+            "say": "Reality swung"
+          },
+          "seconds": 3.5,
+          "fade": [
+            0.5,
+            0.8
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "from": 0.0,
+        "until": "end",
+        "below_db": 4,
+        "fade": [
+          0.8,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-13",
+      "cameras": {
+        "c13_s52": {
+          "picture": "VA-36",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1000.0,
+              "y": 550.0,
+              "w": 1500.0
+            },
+            {
+              "t": "end",
+              "x": 935.0,
+              "y": 620.0,
+              "w": 1680.0
+            }
+          ]
+        },
+        "c13_s53": {
+          "picture": "VA-28",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 703.5,
+              "y": 546.0,
+              "w": 1941.3
+            },
+            {
+              "t": "end",
+              "x": 703.5,
+              "y": 546.0,
+              "w": 1863.6
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.35,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "Starting in May"
+            }
+          ],
+          "window": [
+            105.8,
+            107.3,
+            10.6,
+            11.6
+          ],
+          "places": [
+            {
+              "name": "BẾN TƯỢNG / BẾN CÁT",
+              "lon": 106.58,
+              "lat": 11.17,
+              "side": "left",
+              "tier": "major"
+            },
+            {
+              "name": "SAIGON",
+              "lon": 106.66,
+              "lat": 10.78,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "push": 0.05,
+          "fig": "",
+          "footer": "REGION 2 · HUỲNH THỊ LIÊM (2006)",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "zones"
+            ],
+            "names": [
+              "BẾN TƯỢNG / BẾN CÁT",
+              "SAIGON"
+            ]
+          },
+          "descend_from": [
+            103.5,
+            109.2,
+            8.8,
+            12.8
+          ],
+          "zones": [
+            {
+              "lon": 106.58,
+              "lat": 11.17,
+              "radius_km": 12,
+              "label": "201 FAMILIES",
+              "colour": [
+                214,
+                168,
+                78
+              ],
+              "start": 0.5
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "Starting in May"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.6,
+            0.95
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "REGION 2 · BẾN TƯỢNG",
+              "style": "accent"
+            },
+            {
+              "text": "Model hamlet · 201 families since Mar 1962",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "CASE ARCHIVE",
+          "country": "",
+          "text": "Huỳnh Thị Liêm (2006)",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "Starting in May"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17b",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Starting in May"
+            },
+            {
+              "say": "Fighters seized weapons"
+            }
+          ]
+        },
+        {
+          "fx": "FX-15",
+          "orientation": "horizontal",
+          "figure": "92 Days · Bến Tượng",
+          "entries": [
+            [
+              "May 1964",
+              "Rebels & residents attack wire"
+            ],
+            [
+              "August",
+              "Open trial inside hamlet"
+            ],
+            [
+              "September",
+              "92-day siege ends"
+            ]
+          ],
+          "cursor": [
+            {
+              "say": "Starting in May"
+            },
+            {
+              "say": "Fighters seized weapons"
+            }
+          ],
+          "span": [
+            {
+              "say": "Starting in May"
+            },
+            {
+              "say": "Fighters seized weapons"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28773",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Starting in May"
+            },
+            {
+              "say": "Fighters seized weapons"
+            }
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-17f",
+          "from": 0.0,
+          "speed": 0.72,
+          "fit": "contain",
+          "push": 0.01,
+          "span": [
+            {
+              "say": "Fighters seized weapons"
+            },
+            {
+              "say": "forcing generals"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "Fighters seized weapons"
+            },
+            {
+              "say": "forcing generals"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.56,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "MAY – AUG 1964 · BẾN TƯỢNG",
+              "style": "accent"
+            },
+            {
+              "text": "Weapons seized inside · Open community trial",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "Tuy Hòa 1962 · NARA 28773",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Fighters seized weapons"
+            },
+            {
+              "say": "forcing generals"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c13_s52",
+          "picture": "VA-36",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "forcing generals"
+            },
+            {
+              "say": "When those ninety-two days"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "forcing generals"
+            },
+            {
+              "say": "When those ninety-two days"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.56,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "EARLY SEPT 1964 · BẾN TƯỢNG",
+              "style": "accent"
+            },
+            {
+              "text": "Generals & province chief flew in — perimeter failed",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "U.S. Army Signal Corps CC28082 · PD",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "forcing generals"
+            },
+            {
+              "say": "When those ninety-two days"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c13_s53",
+          "picture": "VA-28",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "When those ninety-two days"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            {
+              "say": "When those ninety-two days"
+            },
+            "end"
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.54,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "AFTER 92 DAYS (HUỲNH THỊ LIÊM 2006)",
+              "style": "accent"
+            },
+            {
+              "text": "> 85 of 201 families returned to old hamlets · 40–50 stayed",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE PHOTO",
+          "country": "",
+          "text": "U.S. Army Signal Corps CC22529 · PD",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "When those ninety-two days"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "continue": true,
+        "from": 0.0,
+        "until": "end",
+        "below_db": 4,
+        "fade": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "SC-14",
+      "cameras": {
+        "c14_s55": {
+          "picture": "EP03-GFX09",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1824.0
+            }
+          ]
+        },
+        "c14_s56": {
+          "picture": "VA-16C",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 941.0,
+              "y": 1450.0,
+              "w": 1750.0
+            },
+            {
+              "t": "end",
+              "x": 941.0,
+              "y": 1520.0,
+              "w": 1620.0
+            }
+          ]
+        },
+        "c14_s57": {
+          "picture": "VA-16C",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 1580.0,
+              "w": 1520.0
+            },
+            {
+              "t": "end",
+              "x": 990.0,
+              "y": 1610.0,
+              "w": 1380.0
+            }
+          ]
+        },
+        "c14_s58": {
+          "picture": "VA-16C",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 990.0,
+              "y": 1610.0,
+              "w": 1380.0
+            },
+            {
+              "t": "end",
+              "x": 990.0,
+              "y": 1610.0,
+              "w": 1410.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-08",
+          "style": "plate",
+          "look": "glass",
+          "fill": true,
+          "tilt": false,
+          "label_scale": 1.35,
+          "border_policy": "dashed",
+          "subtitle_top": 0.78,
+          "span": [
+            0.0,
+            {
+              "say": "Vietnamese revolutionary"
+            }
+          ],
+          "window": [
+            103.5,
+            109.2,
+            8.8,
+            12.2
+          ],
+          "places": [
+            {
+              "name": "BÌNH DƯƠNG (~90%)",
+              "lon": 106.65,
+              "lat": 10.98,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "LONG AN (~90%)",
+              "lon": 106.4,
+              "lat": 10.55,
+              "side": "right",
+              "tier": "major"
+            },
+            {
+              "name": "MEKONG DELTA BELTS",
+              "lon": 105.55,
+              "lat": 10.0,
+              "side": "right",
+              "tier": "major"
+            }
+          ],
+          "push": -0.08,
+          "fig": "",
+          "footer": "~40% SOUTH VIETNAM-WIDE · 90% LONG AN & BÌNH DƯƠNG · FRUS I/84 (MAR 1964)",
+          "map": {
+            "layers": [
+              "coast",
+              "dashed_borders",
+              "places",
+              "zones"
+            ],
+            "names": [
+              "BÌNH DƯƠNG (~90%)",
+              "LONG AN (~90%)",
+              "MEKONG DELTA BELTS"
+            ]
+          },
+          "zones": [
+            {
+              "lon": 106.4,
+              "lat": 10.55,
+              "radius_km": 42,
+              "label": "90% BELT",
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "start": 0.3
+            },
+            {
+              "lon": 105.55,
+              "lat": 10.0,
+              "radius_km": 52,
+              "label": "DELTA BELTS",
+              "colour": [
+                192,
+                57,
+                43
+              ],
+              "start": 0.6
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "Vietnamese revolutionary"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.56,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "1964 TERRITORIAL ESTIMATE (FRUS I/84)",
+              "style": "accent"
+            },
+            {
+              "text": "~40% South Vietnam-wide · 90% Saigon belt",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "PRIMARY MEMO",
+          "country": "",
+          "text": "McNamara · FRUS 1964–68 I/84",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "Vietnamese revolutionary"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c14_s55",
+          "picture": "EP03-GFX09",
+          "span": [
+            {
+              "say": "Vietnamese revolutionary"
+            },
+            {
+              "say": "Rapid expansion"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "VERDICTS",
+          "country": "",
+          "text": "Pentagon · Thuận",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "Vietnamese revolutionary"
+            },
+            {
+              "say": "Rapid expansion"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c14_s56",
+          "picture": "VA-16C",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "Rapid expansion"
+            },
+            {
+              "say": "On whether the strategy"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECLASSIFIED STUDY",
+          "country": "",
+          "text": "Pentagon Papers IV.B.2, p. v",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "Rapid expansion"
+            },
+            {
+              "say": "On whether the strategy"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c14_s57",
+          "picture": "VA-16C",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "On whether the strategy"
+            },
+            {
+              "say": "case not proved",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-03",
+          "camera": "c14_s57",
+          "box": [
+            820,
+            1575,
+            1210,
+            1665
+          ],
+          "dim": 0.65,
+          "span": [
+            {
+              "say": "On whether the strategy"
+            },
+            {
+              "say": "case not proved",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "c14_s57",
+          "span": [
+            {
+              "say": "On whether the strategy"
+            },
+            {
+              "say": "case not proved",
+              "plus": 0.1
+            }
+          ],
+          "marks": [
+            {
+              "box": [
+                865,
+                1605,
+                1150,
+                1645
+              ],
+              "start": {
+                "say": "case not proved"
+              },
+              "kind": "underline",
+              "grow": 0.35,
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECLASSIFIED STUDY",
+          "country": "",
+          "text": "Pentagon Papers IV.B.2, p. v",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "On whether the strategy"
+            },
+            {
+              "say": "case not proved",
+              "plus": 0.1
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c14_s58",
+          "picture": "VA-16C",
+          "backdrop": [
+            15,
+            18,
+            22
+          ],
+          "span": [
+            {
+              "say": "case not proved",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-03",
+          "camera": "c14_s58",
+          "box": [
+            820,
+            1575,
+            1210,
+            1665
+          ],
+          "dim": 0.65,
+          "span": [
+            {
+              "say": "case not proved",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-24",
+          "camera": "c14_s58",
+          "span": [
+            {
+              "say": "case not proved",
+              "plus": 0.1
+            },
+            "end"
+          ],
+          "marks": [
+            {
+              "box": [
+                865,
+                1605,
+                1150,
+                1645
+              ],
+              "start": 0.0,
+              "kind": "underline",
+              "grow": 0.0,
+              "colour": [
+                214,
+                168,
+                78
+              ]
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "DECLASSIFIED STUDY",
+          "country": "",
+          "text": "Pentagon Papers IV.B.2, p. v",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "case not proved",
+              "plus": 0.1
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": "end",
+          "loop": true,
+          "fade": [
+            0.2,
+            0.2
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-22",
+        "continue": true,
+        "from": 0.0,
+        "until": {
+          "say": "case not proved",
+          "plus": 0.1
+        },
+        "below_db": 4,
+        "fade": [
+          0.0,
+          0.5
+        ]
+      }
+    },
+    {
+      "name": "SC-15",
+      "cameras": {
+        "c15_s60": {
+          "picture": "EP03-GFX10",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1843.2
+            }
+          ]
+        },
+        "c15_s61": {
+          "picture": "EP03-SOURCES",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1862.4
+            }
+          ]
+        },
+        "c15_s62": {
+          "picture": "EP03-END",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1862.4
+            },
+            {
+              "t": "end",
+              "x": 960.0,
+              "y": 540.0,
+              "w": 1920.0
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-24b",
+          "from": 5.0,
+          "speed": 0.78,
+          "fit": "contain",
+          "push": -0.01,
+          "span": [
+            0.0,
+            {
+              "say": "This episode showed"
+            }
+          ]
+        },
+        {
+          "fx": "FX-07",
+          "span": [
+            0.0,
+            {
+              "say": "This episode showed"
+            }
+          ],
+          "y": 0.18,
+          "size": 36,
+          "column": [
+            0.56,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "DAY vs. NIGHT",
+              "style": "accent"
+            },
+            {
+              "text": "Barbed wire holds maps by noon, not villages after dark",
+              "style": "body"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            0.0,
+            {
+              "say": "This episode showed"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c15_s60",
+          "picture": "EP03-GFX10",
+          "span": [
+            {
+              "say": "This episode showed"
+            },
+            {
+              "say": "live inside them",
+              "plus": 2.0
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "SERIES BRIDGE",
+          "country": "",
+          "text": "Trilogy · Ep. 1–3",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "This episode showed"
+            },
+            {
+              "say": "live inside them",
+              "plus": 2.0
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c15_s61",
+          "picture": "EP03-SOURCES",
+          "span": [
+            {
+              "say": "live inside them",
+              "plus": 2.0
+            },
+            {
+              "say": "live inside them",
+              "plus": 12.0
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "SOURCES",
+          "country": "",
+          "text": "Research Notes",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "live inside them",
+              "plus": 2.0
+            },
+            {
+              "say": "live inside them",
+              "plus": 12.0
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c15_s62",
+          "picture": "EP03-END",
+          "span": [
+            {
+              "say": "live inside them",
+              "plus": 12.0
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "record",
+          "badge": "SERIES",
+          "country": "",
+          "text": "Ep. 3 · Finale",
+          "y": 0.014,
+          "x": 0.72,
+          "size": 20,
+          "span": [
+            {
+              "say": "live inside them",
+              "plus": 12.0
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-25",
+          "at": 0,
+          "until": {
+            "say": "live inside them",
+            "plus": 21.8
+          },
+          "loop": true,
+          "fade": [
+            0.2,
+            1.8
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-11",
+        "from": 0.0,
+        "until": {
+          "say": "live inside them",
+          "plus": 19.0
+        },
+        "below_db": 4,
+        "fade": [
+          1.0,
+          2.5
+        ]
+      }
+    }
+  ]
+}

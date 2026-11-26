@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-26
-- **Trạng thái:** 🟡 Chờ Owner đọc thử thành tiếng & duyệt giọng thu (`05_SCRIPT.md` đã khóa nhịp sau `Pass E`)
+- **Trạng thái:** 🟢 Owner đã duyệt Phương án A (`VD-06`, 2026-11-26: ElevenLabs *Chuck Miller*) · Đang chờ file thu âm `B01..B15` (`SC-1..SC-15`) từ Owner để dựng `VP-021_en`
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md)
 
 ---
@@ -13,7 +13,7 @@
 ## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
 
 ### Phương án Giọng đọc (quyền chọn nhà cung cấp/thu âm thuộc về Owner):
-- [ ] Giọng đọc AI (cấu hình đề xuất khớp bản Tập 1 & Tập 2 `AMN-13 EN`: ElevenLabs *Chuck Miller* hoặc giọng được Owner chọn).
+- [x] Giọng đọc AI (cấu hình đề xuất khớp bản Tập 1 & Tập 2 `AMN-13 EN`: ElevenLabs *Chuck Miller* — Owner xác nhận Phương án A, 2026-11-26).
 - [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
 
 ### Thông số Kỹ thuật Đề xuất:

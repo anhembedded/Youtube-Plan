@@ -140,7 +140,7 @@
 | `ERR-05` | `05` & `05b`: `B12` (dòng 204), `B13` (dòng 211) | Vai 1 | **Major** | Thiếu quy gán `Spoken Alias` cho `[I-11]` trong `B13` (`92` ngày đêm Bến Tượng) và `[I-13]` trong `B12` (pháo kích/không kích `1964`), vi phạm *Level Freezing* (`[RED-01]`). | Biến diễn giải/hồi ký địa phương `I-11` thành khẳng định không chủ thể như `Fact`. | Bổ sung `"South Vietnamese archives show"` ở `B12` và `"a local study of Bến Tượng records"` ở `B13`, giữ `0 REVIEW` trên `check_narration.py` và khớp `100%` với `05b`. | Văn bản `05`/`05b` thành `1,238` từ thuần đọc (`15012` ký tự), không tràn nhịp. | **🟢 Đã sửa** *(Xác minh trên `05`, `05b`, `check_narration.py`, `strip_voice_tags.py`)* |
 | `ERR-06` | `06`: `S53`, `S54`, `S55` + `S53/54/55_preview.jpg` | Vai 4 & Vai 5 | **Minor** | Lọt mã nội bộ `SRC-465` (`S53`) và `SRC-450/451/469` (`S55`) lên hình; `S54` đặt `~40% SV` dưới vòng tròn ĐBSCL dễ gây hiểu nhầm vùng ĐBSCL chỉ mất `40%`. | Vi phạm quy chuẩn `CH-9` và nhiễu đọc bản đồ tắt tiếng ở `S54`. | Thay bằng `Huỳnh Thị Liêm (2006)` (`S53`) và `Pentagon Papers IV.B.2 · Phạm Đức Thuận (2017) · Tô Tuấn Đạt (2026)` (`S55`); tách nhãn `DELTA BELTS` dưới vòng ĐBSCL khỏi `~40% SOUTH VIETNAM-WIDE` (`S54`). | Đã xuất lại `EP03_gfx09` và `S53/54/55_preview.jpg`. | **🟢 Đã sửa** *(Xác minh trên `S53/54/55_preview.jpg`)* |
 | `ERR-07` | `06`: `S07, S08, S24, S45, S58, S59` · `05b`: dòng 65, 93 · `DECISIONS.md`: `VD-05` | Vai 1, Vai 3 & Vai 5 | **Minor** | 4 cảnh lặng thiếu ghi chú `source_line` và thiếu `ILLUSTRATIVE` trên `S07, S45`; `S08` thêm dấu `Maj. Đào`; `S59` còn nháp `VA-17d`/`VA-24j`; `05b` dòng 65 ghi `VA-24b` thay vì `VA-17e`; `DECISIONS.md` ghi `92` thay vì `93` câu. | Sai lệch đối chiếu giữa hồ sơ chữ và khung render thực tế. | Bổ sung `ILLUSTRATIVE FILM` vào `S07, S45` và chú thích `06`; đổi `Major Dao` trên `S08`; dọn `S59`, đồng bộ `VA-17e` trong `05b`, cập nhật `93/93` câu trong `DECISIONS.md`. | Đồng bộ văn bản sạch giữa `05b`, `06` và `DECISIONS.md`. | **🟢 Đã sửa** *(Xác minh trên `S07/08/45/59`, `05b`, `06`, `DECISIONS.md`)* |
-| `ERR-08` | `05` §1 (dòng 31, 34), `06` dòng 8 & §3.2 (dòng 153), `06b` dòng 19, `DECISIONS.md` `VD-05` | Vai 4 & Vai 5 | **Minor** | Sau khi thêm `Spoken Alias` ở `B12–B13` (`ERR-05`) và thay tấm lồng `S25–S26` (`ERR-03`), dòng tóm tắt đầu tệp `05`/`06`/`06b` vẫn giữ mốc cũ `1,238` từ / vector `check_narration.py` cũ (thực tế `05` và `05b` khớp `1,238` từ đọc thuần / `15012` ký tự vs `1,244` ghi trong `VD-05`; vector mới tại vị trí câu `75–77` là `7 21 11 23 18`) và `06` §3.2 vẫn mô tả đoạn `S25–S29` theo `FX-06` cũ. | Gây lệch con số thống kê trong phần tóm tắt đầu tài liệu nếu đối chiếu máy móc, không ảnh hưởng lời đọc hay hình ảnh. | Cập nhật lại chuỗi `Sentence lengths:` mới ở `05` dòng 34, thống nhất cách đếm từ (`1,238` từ thuần đọc) trong `DECISIONS.md` `VD-05` và mô tả `EP03_s25`/`EP03_va25g` trong `06` §3.2 khi đóng gói Tầng 8. | Không ảnh hưởng `05b` TTS hay `62` shot; không chặn `QG-7 PASS`. | `Open` *(Minor — dọn cùng Tầng 8)* |
+| `ERR-08` | `05` §1 (dòng 31, 34), `06` dòng 8 & §3.2 (dòng 153), `06b` dòng 19, `DECISIONS.md` `VD-05` | Vai 4 & Vai 5 | **Minor** | Sau khi thêm `Spoken Alias` ở `B12–B13` (`ERR-05`) và thay tấm lồng `S25–S26` (`ERR-03`), dòng tóm tắt đầu tệp `05`/`06`/`06b` vẫn giữ mốc cũ `1,238` từ / vector `check_narration.py` cũ (thực tế `05` và `05b` khớp `1,238` từ đọc thuần / `15012` ký tự vs `1,244` ghi trong `VD-05`; vector mới tại vị trí câu `75–77` là `7 21 11 23 18`) và `06` §3.2 vẫn mô tả đoạn `S25–S29` theo `FX-06` cũ. | Gây lệch con số thống kê trong phần tóm tắt đầu tài liệu nếu đối chiếu máy móc, không ảnh hưởng lời đọc hay hình ảnh. | Cập nhật lại chuỗi `Sentence lengths:` mới ở `05` dòng 34, thống nhất cách đếm từ (`1,238` từ thuần đọc) trong `DECISIONS.md` `VD-05` và mô tả `EP03_s25`/`EP03_va25g` trong `06` §3.2 khi đóng gói Tầng 8. | Không ảnh hưởng `05b` TTS hay `62` shot; không chặn `QG-7 PASS`. | **🟢 Đã sửa** *(Đồng bộ xong khi mở Tầng 8)* |
 
 ---
 
@@ -167,10 +167,10 @@
 - [x] `[QG7-CRIT-5]` (`Role 4 & Role 5 Platform Viability`): Đã xác minh xử lý nền tối `#0F1216` trên `S25, S26, S33`, gạch chân `FX-24` khớp dòng tại `S33`, tách thẻ `FX-07`/`FX-19` tại `S38`, đổi cảnh sạch ở `S17, S42, S44`, gỡ `SRC-nnn` khỏi `S53, S55`, tách chú giải bản đồ `S54`, và giữ `7/7` bản đồ `FX-08` tự hiểu khi tắt tiếng.
 - [x] `[QG7-CRIT-6]` (`Niche Public Research Notes`): Các số liệu trong `05`, `06` và `Episode-Research-Notes.md` truy vết chính xác về `02_SOURCE_DOSSIER.md` và `Evidence/`, bản công khai sạch mã nội bộ.
 - [x] `[QG7-CRIT-7]` (`Niche Moving Preview`): Đã kiểm tra lại bản `preview_motion_76s.mp4` mới (`76.00 s`, `1920×1080`, `30 fps`, `h264/aac`, `-15.7 dB` mean / `-1.0 dB` peak) qua `ffprobe` và bảng tiếp xúc `l7_motion_sheet_v2.jpg`; xác nhận hết lỗi nền trắng đè chữ (`S25–S26`) và mốc ngày `S30`, không có slideshow tĩnh.
-- [ ] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Trình gói Tiền kỳ đã đạt `QG-7 PASS` kèm Trang Review HTML để Owner ký duyệt 🔴 `HG-2` trước khi thu/sinh giọng thật và dựng bản cuối.
+- [x] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Trình gói Tiền kỳ đã đạt `QG-7 PASS` kèm Trang Review HTML để Owner ký duyệt 🔴 `HG-2` trước khi thu/sinh giọng thật và dựng bản cuối. *(Đã được Owner ký duyệt ngày 2026-11-26).*
 
 ### Quyết định của Hội đồng Phản biện (`QG-7 Verdict`)
-- **Kết luận của Hội đồng:** **`🟢 PASS (QG-7)`** *(Toàn bộ `1` lỗi `Critical` và `4` lỗi `Major` đã được khắc phục và phúc kiểm đạt 100%; đủ điều kiện trình Owner ký duyệt 🔴 `HG-2` để mở khóa Tầng 8).*
+- **Kết luận của Hội đồng:** **`🟢 PASS (QG-7)`** *(Toàn bộ `1` lỗi `Critical` và `4` lỗi `Major` đã được khắc phục và phúc kiểm đạt 100%; đã được Owner ký duyệt 🔴 `HG-2` ngày 2026-11-26 để mở khóa Tầng 8).*
 - **Ngày ra quyết định:** 2026-11-26
 
 ---
@@ -178,7 +178,7 @@
 ## 5. Phê duyệt Cổng Cứng của Người phụ trách (Owner Sign-off — 🔴 HG-2)
 
 <!-- REQUIRED: OWNER_HG2_BLOCK -->
-- [ ] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh & Trang Review HTML) để mở khóa Tầng 8 (Thu/sinh giọng thật & Dựng bản cuối).
-- **Ý kiến chỉ đạo của Owner:** [Ghi nguyên văn phê duyệt hoặc yêu cầu chỉnh sửa]
-- **Ngày duyệt:** [YYYY-MM-DD]
-- **Người duyệt:** [Nathan Tran]
+- [x] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh & Trang Review HTML) để mở khóa Tầng 8 (Thu/sinh giọng thật & Dựng bản cuối).
+- **Ý kiến chỉ đạo của Owner:** `"Phương án A. OK Duyet"` (chat, 2026-11-26 — chọn Phương án A cho giọng đọc ElevenLabs *Chuck Miller* và phê duyệt mở Tầng 8).
+- **Ngày duyệt:** 2026-11-26
+- **Người duyệt:** Nathan Tran

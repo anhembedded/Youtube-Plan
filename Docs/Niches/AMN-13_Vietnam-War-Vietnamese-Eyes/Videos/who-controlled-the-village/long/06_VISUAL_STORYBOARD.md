@@ -150,7 +150,7 @@
 
 ### 3.2. Kiểm tra Đoạn Xem thử Chuyển động `60–90 s` (`Procedure 6 — Bắt buộc cho mọi video Long 16:9`)
 - **Áp dụng:** **Bắt buộc (`Long 16:9`)**
-- **Đoạn trích kiểm tra (`76 s`, gồm điểm cắt vào từ `B06` và cắt ra vào `B09`):** `S23` (`B06` cuối · `VA-17e` + `FX-09`) → `S24` (**Khoảng lặng 2 `1.8 s`** trên `VA-35` lưới trắng) → trọn `B07` (`S25–S29`: `FX-06` chia đôi cột, `VA-25g` + `FX-24`, `VA-17c` phim lao động, `EP03_gfx05` 3 cột nguyên nhân, `VA-18f` phim rào tháp canh) → `S30–S31` (`B08` vào: `VA-37` đảo chính Sài Gòn + `FX-08` bản đồ Vùng 3 ĐBSCL).
+- **Đoạn trích kiểm tra (`76 s`, gồm điểm cắt vào từ `B06` và cắt ra vào `B09`):** `S23` (`B06` cuối · `VA-17e` + `FX-09`) → `S24` (**Khoảng lặng 2 `1.8 s`** trên `VA-35` lưới trắng) → trọn `B07` (`S25–S29`: bảng lồng đối chiếu `EP03_s25_ground-vs-tally.png` trên nền `#0F1216`, `EP03_va25g_framed.png` + `FX-24`, `VA-17c` phim lao động, `EP03_gfx05` 3 cột nguyên nhân, `VA-18f` phim rào tháp canh) → `S30–S31` (`B08` vào: `VA-37` ảnh minh họa `1964` kèm thẻ tách riêng `1 NOVEMBER 1963` + `FX-08` bản đồ Vùng 3 ĐBSCL).
 - **Đường dẫn file preview chuyển động có lời đọc thử & 1 lớp phụ đề:** [`long/en/produce/preview_motion_76s.mp4`](en/produce/preview_motion_76s.mp4) (`1920×1080`, `30 fps`, ghép trực tiếp bằng `vidkit` từ dự án xem thử `VP-900` có phụ đề `.srt` cháy 1 lớp và giọng đọc thử/nhịp).
 - **Kết luận kiểm nhịp & chống Slideshow:** **🟢 PASS** — Không có > 2 bảng chữ `FX-07` nối tiếp; phim tư liệu `VA-17/18` (`contain`), đồ họa `EP03_gfx05`, văn kiện gốc `VA-25g`/`VA-37` và bản đồ động `FX-08` luân phiên liên tục cùng chuyển động máy (`push/pull/pan`), chữ đọc rõ ở kích thước màn hình điện thoại và không tràn vùng phụ đề.
 

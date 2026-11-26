@@ -15,6 +15,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-005](proposal/PRO-005.md) | Cải thiện bộ công cụ vidkit sau lần dựng video dài đầu tiên (9 mục, hai đợt) | 🟡 Proposed | 2026-11-18 |
 | [PRO-006](proposal/PRO-006.md) | Ba cải tiến vidkit cho phim tài liệu chiến tranh dài: bản đồ nền tối, clip nhỏ ở góc khung, gạch chân và làm nổi bật trên tài liệu | ✅ Accepted | 2026-11-19 |
 | [PRO-007](proposal/PRO-007.md) | Pipeline animation cho sơ đồ và thẻ thông tin (HTML5/SVG/GSAP hoặc Remotion ghép vào `vidkit`), không dùng nền trơn | 🟡 Proposed | — |
+| [PRO-008](proposal/PRO-008.md) | Bản đồ hành chính VNCH 1963–1964 có địa phận Long An, Sài Gòn và các tỉnh liên quan cho AMN-13 | ✅ Accepted (Phương án 2) | 2026-11-27 |
 
 ## Epics
 

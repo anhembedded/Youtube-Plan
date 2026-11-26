@@ -31,7 +31,7 @@
 - **Tổng số từ bản hoàn thiện:** `1,238` từ *(đã xác nhận qua bộ đếm tự động trên toàn bộ `B01–B15` Opening A; không tính thẻ `Selected Sources` `10 s` + `End Screen` `10 s` hay Opening B so sánh).*
 - **Thời lượng đọc dự kiến (`words ÷ WPM + khoảng lặng + nhịp giữ hình`):** Ở tốc độ thực tế `~148–150 WPM` của giọng *Chuck Miller* (`AMN-13 EN`), `1,238 ÷ 148 = 8:22` lời đọc thuần + `7.3 s` khoảng lặng (`1.5 + 1.8 + 2.0 + 2.0 s`) + `~10 s` nhịp giữ đồ họa/bản đồ + `20 s` thẻ kết (`B16`) = **`8:59`** (hoặc `~9:14` ở `142 WPM`, nằm chính tâm mục tiêu `8–10 phút`); thời lượng `SEQ-05` = `44 s` (`≤ 50 s`).
 - **Tốc độ đọc tham chiếu (WPM):** `148–150 WPM` (mốc đo thực tế ElevenLabs *Chuck Miller*, trong dải `130–155 WPM` của `Profile B`).
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `11 15 17 6 15 11 14 21 10 20 12 12 18 4 17 12 11 10 3 14 18 14 8 21 15 13 14 6 16 9 13 11 5 13 4 9 20 12 11 12 4 14 23 13 16 21 14 14 10 21 13 13 17 16 15 14 5 16 7 18 5 19 11 18 15 17 15 7 15 8 5 13 17 7 22 11 21 18 11 5 23 6 20 6 18 15 14 21 18 13 17 6 20` (`93` câu, **`0` mục `REVIEW`**, `0` chuỗi `> 3` câu `M`/`L` liên tiếp).
+- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `11 15 17 6 15 11 14 21 10 20 12 12 18 4 17 12 11 10 3 14 18 14 8 21 15 13 14 6 16 9 13 11 5 13 4 9 20 12 11 12 4 14 23 13 16 21 14 14 10 21 13 13 17 16 15 14 5 16 7 18 5 19 11 18 15 17 15 7 15 8 5 13 17 7 21 11 23 18 11 5 23 6 20 6 18 15 14 21 18 13 17 6 20` (`93` câu, **`0` mục `REVIEW`**, `0` chuỗi `> 3` câu `M`/`L` liên tiếp; khớp `1,238` từ đọc thuần / `15,012` ký tự trong `05b`).
 
 ### Hai Phương án Mở đầu cho Beat `B01` (`[RULE-05-ALTERNATIVES]`)
 
