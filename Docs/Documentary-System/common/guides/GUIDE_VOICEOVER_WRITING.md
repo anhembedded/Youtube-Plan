@@ -60,6 +60,51 @@ Ngôn ngữ có nhạc tính riêng; sự va đập của các phụ âm và tha
 
 ---
 
+## 2b. Kiểm toán Giả định Khán giả — *Audience Assumption Audit* (`AA-01`..`AA-12`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md))
+
+Đây là bảng chuẩn **dùng chung cho mọi ngách**, tách biệt hoàn toàn khỏi bộ nguyên tắc trải nghiệm riêng của từng ngách (ví dụ `AX-1`..`AX-12` của `AMN-8`):
+- **Audience Assumption Audit (`AA-01`..`AA-12`):** Kịch bản có đang ngầm mặc định khán giả biết hoặc hiểu điều video chưa nói rõ không?
+- **Audience Experience (`AX-n` cấp ngách):** Sau khi xem, khán giả có được định hướng, giữ nhịp và thỏa mãn đúng bản sắc kênh không?
+- **Retention Review:** Sức hút mở đầu, các nhịp tái kích hoạt (*Re-hook*) và khả năng giữ chân.
+- **Editorial Review:** Luận điểm, cấu trúc kể chuyện và độ sạch bằng chứng (`F/I/H/U`).
+
+### 1. Quy tắc bắt buộc: Góc nhìn người mới (*Novice-Listener Rule*)
+> **Do not assume the audience has prior knowledge unless the script explicitly establishes it.**
+
+Khi tự kiểm ở Tầng 5 (`QG-5`) và phúc kiểm ở Tầng 7 (`QG-7`), đọc toàn bộ kịch bản từ vị trí một khán giả:
+1. Chưa từng nghiên cứu chủ đề này trước đó.
+2. Không biết trước tên nhân vật, địa danh, triều đại hay thuật ngữ chuyên môn.
+3. Không có kiến thức phương pháp học thuật chuyên ngành (lịch sử nghệ thuật, kỹ thuật, quân sự...).
+4. Chỉ nghe lời kể theo thời gian thực và nhìn hình ảnh trên màn hình, không chủ động tra cứu bên ngoài và không bấm tua lại liên tục.
+
+**Cảnh báo chống phình bài giảng:** Không phải mọi kiến thức đều cần giải thích. Chỉ bổ sung đúng phần nền tối thiểu cần thiết để người xem hiểu luận điểm, cơ chế hoặc mạch truyện; tránh biến video kể chuyện thành bài giảng nhập môn dài dòng.
+
+### 2. Bảng 12 Tiêu chí Kiểm toán (`AA-01` đến `AA-12`)
+
+| ID | Nhóm giả định | Câu hỏi kiểm tra | Điều kiện đạt | Mức kiểm chính |
+| :---: | :--- | :--- | :--- | :---: |
+| **`AA-01`** | **Prior Knowledge** | Kịch bản có mặc định người xem đã biết kiến thức nền nào không? | Kiến thức cần thiết được giải thích ngắn hoặc hiểu được từ ngữ cảnh. | `QG-5` / `QG-7` |
+| **`AA-02`** | **Terminology** | Có thuật ngữ, từ viết tắt hoặc khái niệm chuyên môn nào được dùng mà chưa giải thích không? | Người mới tiếp xúc chủ đề vẫn hiểu ngay ý chính khi nghe một lần. | `QG-5` / `QG-7` |
+| **`AA-03`** | **Context** | Có bối cảnh lịch sử, địa lý, văn hóa, xã hội hoặc kỹ thuật nào đang bị mặc định không? | Cung cấp đủ bối cảnh neo thời gian, không gian để người xem theo dõi câu chuyện. | `QG-5` / `QG-7` |
+| **`AA-04`** | **Familiarity** | Kịch bản có giả định người xem quen thuộc với một nhân vật, sự kiện, địa danh, thương hiệu hoặc sản phẩm nào không? | Không cần biết trước các thực thể đó vẫn hiểu vai trò của chúng trong mạch chuyện. | `QG-5` / `QG-7` |
+| **`AA-05`** | **Causal Reasoning** | Có bước suy luận hoặc mối quan hệ nguyên nhân – kết quả nào bị bỏ qua không? | Các mắt xích cần thiết được nối rõ ràng, không bắt người xem tự đoán. | `QG-5` / `QG-7` |
+| **`AA-06`** | **Cultural Assumption** | Có quan niệm, biểu tượng hoặc quy ước văn hóa nào được coi là hiển nhiên không? | Không mặc định người xem có cùng nền văn hóa hoặc hệ quy chiếu với người kể. | `QG-5` / `QG-7` |
+| **`AA-07`** | **Visual Literacy** | Có yêu cầu người xem tự nhận ra chi tiết, hình dạng, sự khác biệt hoặc ý nghĩa từ hình ảnh không? | Lời dẫn + *Visual Cue* chỉ dẫn rõ ở `QG-5`, và hình/sơ đồ thực tế chứng minh rõ ở `QG-6`/`QG-7`. | `QG-5` (cues) → `QG-6/7` (frames) |
+| **`AA-08`** | **Numerical Literacy** | Có số liệu, tỷ lệ, kích thước, đơn vị hoặc khoảng thời gian nào khó hình dung không? | Số liệu được đặt trong ngữ cảnh hoặc quy chiếu so sánh dễ hình dung. | `QG-5` / `QG-7` |
+| **`AA-09`** | **Narrative Continuity** | Có đoạn nào chuyển chủ đề, địa điểm, nhân vật hoặc thời kỳ mà thiếu cầu nối không? | Người xem hiểu ngay vì sao câu chuyện chuyển sang nội dung tiếp theo. | `QG-5` / `QG-7` |
+| **`AA-10`** | **Information Retention** | Có giả định người xem nhớ một thông tin đã giới thiệu từ khá lâu trước đó không? | Thông tin then chốt được nhắc gọn hoặc tái kích hoạt bằng hình/lời khi dùng lại. | `QG-5` / `QG-7` |
+| **`AA-11`** | **Perspective** | Kịch bản có mặc định người xem đồng ý với một quan điểm, đánh giá hoặc cách diễn giải nào không? | Phân biệt rạch ròi giữa dữ kiện (`F-n`), diễn giải (`I-n`) và giả thuyết (`H-n`). | `QG-5` / `QG-7` |
+| **`AA-12`** | **Ambiguity** | Có đại từ, tên gọi, mốc thời gian hoặc cách diễn đạt nào dễ hiểu theo nhiều nghĩa khi nghe không? | Chủ thể và nghĩa câu đủ rõ ngay trong lần nghe đầu tiên. | `QG-5` / `QG-7` |
+
+### 3. Cách ghi nhận & Phân mức độ (Không chấm PASS/FAIL máy móc)
+
+Mỗi phát hiện phải chỉ đích danh **`Beat` / `Câu`** và xếp theo `3` mức độ tác động:
+- **`High` (Bắt buộc sửa trước `QG-5` / `QG-7` PASS):** Người xem không có kiến thức nền này sẽ khó hiểu, mất dấu mạch suy luận hoặc hiểu sai bản chất luận điểm.
+- **`Medium` (Nên sửa / tinh chỉnh):** Người xem vẫn theo được ý chung nhưng mất sắc thái hoặc phải suy đoán thêm.
+- **`Low` (Ghi chú tối ưu):** Không làm đứt mạch hiểu; cân nhắc sửa nếu không làm phình thời lượng.
+
+---
+
 ## 3. Ngưỡng Tốc độ Đọc Chuẩn Quốc tế (WPM Standards)
 
 Tốc độ đọc (Words Per Minute — WPM) quyết định nhịp thở và độ sang trọng của tác phẩm:

@@ -1,7 +1,7 @@
 # EPIC-023 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress — đã xong `EPIC-023A` (`QG-1`, `QG-2`); đang mở `EPIC-023B` (`QG-3` / `HG-1`)
+- **Status:** 🟡 In progress — đã xong `EPIC-023A` (`QG-1 v0.5`, `QG-2`); `long/vi` hoàn tất `04` (`v0.3`) và `05`/`05b` (`v0.2` *Action-First*, `QG-5 PASS`), tiếp theo là Tầng 6 (`write-storyboard`)
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -41,6 +41,11 @@ gantt
 | :--- | :--- | :--- |
 | 2026-11-26 | Scaffold & `QG-1` | Mở `EPIC-023` ([D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md)), khởi tạo `chay-ro-dai-xe-moi-2026` và lập `01_EDITORIAL_DIRECTION.md`. |
 | 2026-11-26 | Đóng `EPIC-023A` (`QG-2`) | Thu thập & lưu cục bộ `12` nguồn (`SRC-486..497`), hoàn tất `02_SOURCE_DOSSIER.md` (`QG-2 PASS`), mở `EPIC-023B`. |
+| 2026-11-26 | `EPIC-023B` Tầng 3 (`long/vi`) | Hoàn tất [long/03_DIRECTOR_BLUEPRINT.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) (`Profile B` + Mechanism Modeling `0 + 8` câu hỏi); dừng chờ Owner duyệt `🔴 HG-1`. |
+| 2026-11-26 | `EPIC-023B` `🔴 HG-1` & `QG-4` (`long/vi`) | Owner duyệt `🔴 HG-1` ([SRC-505](../../../Docs/README.md#7-source-register)); hoàn tất [long/04_STORY_ARCHITECTURE.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/04_STORY_ARCHITECTURE.md) (`5 SEQ`, `17 beats`, `540 s`, `QG-4 PASS`). |
+| 2026-11-26 | `EPIC-023B` `QG-5` (`long/vi`) | Hoàn tất [long/vi/05_SCRIPT.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/vi/05_SCRIPT.md) (`1.273` âm tiết, `0 REVIEW`) và [long/vi/05b_VOICE_PRODUCTION.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/vi/05b_VOICE_PRODUCTION.md) (`QG-5 PASS`). |
+| 2026-11-26 | Quay lui `QG-5 → QG-1 / HG-1` | Theo phản biện tái định hướng *Action-First* ([SRC-506](../../../Docs/README.md#7-source-register), `VD-09`), cập nhật `01_EDITORIAL_RULES.md` (`[ED-07]` + *Audience Task Fulfillment*), `01_EDITORIAL_DIRECTION.md` (`v0.5`), và `long/03_DIRECTOR_BLUEPRINT.md` (`v0.3`), dừng chờ duyệt lại `🔴 HG-1`. |
+| 2026-11-26 | Tái xuất bản `HG-1`, `QG-4`, `QG-5` (`Action-First`) | Owner xác nhận ([SRC-507](../../../Docs/README.md#7-source-register), `VD-10`), cập nhật [long/04_STORY_ARCHITECTURE.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/04_STORY_ARCHITECTURE.md) (`v0.3`, `17 beats = 540 s`), [long/vi/05_SCRIPT.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/vi/05_SCRIPT.md) & [05b](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/vi/05b_VOICE_PRODUCTION.md) (`v0.2`, `1.321` âm tiết, `0 REVIEW`, đạt *Audience Task Fulfillment*). |
 
 ---
 

@@ -148,13 +148,14 @@ class TestMapPolicy(unittest.TestCase):
         self.assertEqual(checker.check({"layers": ["coastline", "provinces"], "names": ["Hà Nội", "Thanh Hóa"]}), [])
         self.assertEqual(PolicyMapChecker(MapPolicy()).check({"layers": ["country_borders"], "names": ["Hoàng Sa"]}), [])
 
-    def test_national_borders_are_allowed_in_the_vietnamese_cut_only(self):
-        """VK-17 (D-084): the AMN-8 policy lets a map in the Vietnamese cut (`vi`) draw national borders; the English cut, an unknown language and a cut with no language
+    def test_national_borders_are_allowed_in_vietnamese_and_english_cuts(self):
+        """VK-17 (D-084, D-159): the AMN-8 policy lets maps in Vietnamese (`vi`) and English (`en`) draw land borders; unknown languages and cuts with no language
         still get the finding, and the islands stay forbidden in every language."""
         checker = PolicyMapChecker(JsonNichePackLoader(ROOT).load("AMN-8").map)
         config = {"layers": ["coastline", "country_borders"], "names": ["Việt Nam", "Hoàng Sa"]}
-        self.assertEqual([f.code for f in checker.check(config, "SC-6", "vi")], ["MAP-NAME"])
-        for lang in ("en", "fr", None):
+        for allowed in ("vi", "en"):
+            self.assertEqual([f.code for f in checker.check(config, "SC-6", allowed)], ["MAP-NAME"])
+        for lang in ("fr", None):
             self.assertEqual(sorted(f.code for f in checker.check(config, "SC-6", lang)), ["MAP-LAYER", "MAP-NAME"])
 
 

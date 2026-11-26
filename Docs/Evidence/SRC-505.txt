@@ -1,0 +1,178 @@
+SRC-505 | Cleveland Museum of Art Open Access API (cc0=1, checked 2026-11-26)
+URL: https://openaccess-api.clevelandart.org/api/artworks/
+
+=== PART A: 5 CORE ARTIFACTS ===
+
+=== 1949.158: Gigaku Mask of Young Persian Boy (Taikōji) ===
+Date: 710–94 | Culture: ['Japan, Nara period (710–94)'] | Technique: paulownia wood, lacquered and painted
+Measurements: Overall: 28 x 21 x 18.5 cm (11 x 8 1/4 x 7 5/16 in.)
+Credit: John L. Severance Fund
+Description: This mask is for the role of the son of an old Persian widower in <em>gigaku</em>, a theatrical dance repertoire imported to Japan from continental Asia during the seventh century. The old man and his sons mime prayers to the Buddha. While the mask would cover the entire head of the actor, there are openings for the eyes, nostrils, and mouth.
+Did you know: This is the mask for one of two sons who accompany a widower in ancient dance theater.
+Provenance:
+  - ?–1949: (Hollis & Company, Cleveland, OH, and New York, NY, sold to the Cleveland Museum of Art)
+  - 1949–: The Cleveland Museum of Art, Cleveland, OH
+Citations:
+  - Milliken, William M. “A Gigaku Mask.” The Bulletin of the Cleveland Museum of Art , vol. 37, no. 8, 1950, pp. 176–178. (Reproduced: cover; Mentioned; pp. 176-178)
+  - Milliken, William M. “Important Acquisitions of Japanese Art.” The Bulletin of the Cleveland Museum of Art , vol. 38, no. 9, 1951, pp. 211–217. (Mentioned: p. 211)
+  - The Cleveland Museum of Art. The Cleveland Museum of Art Handbook. Cleveland, OH: The Cleveland Museum of Art, 1958. (Mentioned and Reproduced: cat. no. 900)
+  - Kleinschmidt, Peter. “Die Masken Der Gigaku Der äLtesten Theaterform Japans.” Ph.D. diss., Universität Köln, 1964. ()
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1966 . Cleveland, OH: The Cleveland Museum of Art, 1966. (Reproduced: p. 273)
+  - Mayuyama, Junkichi. Japanese Art in the West . Tokyo: Mayuyama & Co, 1966. (Reproduced: pl. 9, pp. 10 and 341)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1969 . Cleveland, OH: The Cleveland Museum of Art, 1969. (Reproduced: p. 273)
+  - Lee, Sherman E. “Noh: Masks and Robe.” The Bulletin of the Cleveland Museum of Art , vol. 62, no. 2, 1975, pp. 26–35. (Reproduced: fig. 1, p. 27)
+Main Print: 2884x3400 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_print.jpg
+  Alt 1: 2881x3400 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_alt0_print.jpg
+  Alt 2: 2887x3400 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_alt1_print.jpg
+  Alt 3: 3120x3400 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_alt2_print.jpg
+  Alt 4: 3137x3400 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_alt3_print.jpg
+  Alt 5: 3400x3113 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_alt4_print.jpg
+  Alt 6: 3400x3111 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_alt5_print.jpg
+  Alt 7: 2890x3400 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_alt6_print.jpg
+  Alt 8: 2431x3400 | https://openaccess-cdn.clevelandart.org/1949.158/1949.158_alt7_print.jpg
+
+=== 1951.396: Stem Cup ===
+Date: early 700s | Culture: ['China, Tang dynasty (618-907)'] | Technique: silver with gilt interior and incised and chased decoration
+Measurements: Overall: 9 x 7.3 x 7.3 cm (3 9/16 x 2 7/8 x 2 7/8 in.)
+Credit: Edward L. Whittemore Fund
+Description: This stem cup is a supreme example of secular silver. During the Tang Dynasty (618–907), vessels like this were used to serve both tea and wine, the beverages enjoyed by the elite. It also demonstrates the effects of east-west exchanges along the Silk Road: the stem cup was a popular shape in Sasanian Iran.
+Did you know: None
+Provenance:
+  - ?–1951: (Howard Hollis and Co., Cleveland, OH, sold to the Cleveland Museum of Art)
+  - 1951–: The Cleveland Museum of Art, Cleveland, OH
+Citations:
+  - The Cleveland Museum of Art. The Cleveland Museum of Art Handbook. Cleveland, OH: The Cleveland Museum of Art, 1958. (Mentioned and Reproduced: cat. no. 834)
+  - Ono Katsutoshi, ed. Seikai Bijutsu Zenshu [ 世界美術全集 = Art of the World] . vol. 15, part 4, The Sui and Tang Dynasties 隋. 唐. Tokyo: Kadokawa Shoten, 1961 (Reproduced: p. 191, no. 95)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1966 . Cleveland, OH: The Cleveland Museum of Art, 1966. (Reproduced: p. 252)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1969 . Cleveland, OH: The Cleveland Museum of Art, 1969. (Reproduced: p. 252)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1978 . Cleveland, OH: The Cleveland Museum of Art, 1978. (Reproduced: p. 332)
+  - Wilson, J. Keith. "The Fine Art of Drinking: The Chinese Silversmith Zhu Bishan and His Sculptural Cups." The Bulletin of the Cleveland Museum of Art 81, no. 10 (1994): 380-401. (Mentioned and Reproduced: p. 386)
+  - Christman, Bruce. "Three Gilded Tibetan Vessels." In Gilded Metals: History, Technology and Conservation . Terry Drayman Weisser, editor. London, England: Archetype Publications in association with the American Institute of Conservation of Historic and Artistic Works, 2000. (Mentioned and Reproduced: fig. 10.14, p. 181)
+Main Print: 3400x3125 | https://openaccess-cdn.clevelandart.org/1951.396/1951.396_print.jpg
+  Alt 1: 3400x3273 | https://openaccess-cdn.clevelandart.org/1951.396/1951.396_alt0_print.jpg
+
+=== 1931.450: Harpist ===
+Date: mid-700s | Culture: ['North China, Tang dynasty (618-907)'] | Technique: glazed earthenware
+Measurements: Overall: 32.1 cm (12 5/8 in.)
+Credit: Edward L. Whittemore Fund
+Description: After four centuries of political turmoil and social disorder, a reunited China during the first half of the Tang Dynasty (618–906) was an age of unprecedented prosperity and vitality. Figurines placed in Tang tombs give a vivid glimpse of everyday life. The elegant earthenware ladies in various hairstyles, costumes, and activities suggest the fashions of the time.<br><br>This lady musician is seated on a circular plinth, playing a harp balanced on her right thigh. The plump face has well-defined features, with straight nose, pursed lips, and round cheeks. Her hair is drawn into a coiled chignon over the forehead. A long, high-waisted robe flows down to her shoes' upturned tips.
+Did you know: The angular harp, like the one held by this musician, occupied a prominent position in the court orchestras by the mid-eighth century.
+Provenance:
+  - ?–1931: (Robert Rousset [1901–1982], New York, NY, sold to the Cleveland Museum of Art)
+  - 1931–: The Cleveland Museum of Art, Cleveland, OH
+Citations:
+  - Sirén, Osvald. :Stilentwicklung der Chinesischen Grabfguren." Wiener Beitrage in Kunst and Kultur Asiens , Band VI, 1931. ()
+  - Hollis, Howard C. “A T’ang Dynasty Tomb Figure.” The Bulletin of the Cleveland Museum of Art 19, no. 1 (January 1932): 7–8 and 2. (Mentioned: pp. 7–8; Reproduced: p. 2)
+  - Cox, Warren E. The Book of Pottery and Porcelain . New York: L. Lee and Shepard Co.; distributed by Crown Publishers, 1944. (Reproduced: I, pl. 30)
+  - The Cleveland Museum of Art. The Cleveland Museum of Art Handbook. Cleveland, OH: The Cleveland Museum of Art, 1958. (Mentioned and Reproduced: cat. no. 828)
+  - Ono, Katsutoshi 小野勝年. Chūgoku 4. Zui Tō [中国隋・唐 = China, 4. Sui and T'ang dynasties]. Tōkyō: Kadokawa Shoten, 1961. (Reproduced)
+  - Lee, Sherman E. A History of Far Eastern Art . New York: H.N. Abrams, 1964. (Reproduced: p. 279, fig. no. 361)
+  - Munro, Thomas. Oriental Aesthetics . Cleveland: Press of Western Reserve University, 1965. (Reproduced: pl. V, facing p. 54)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1966 . Cleveland, OH: The Cleveland Museum of Art, 1966. (Reproduced: p. 251)
+Main Print: 2344x3400 | https://openaccess-cdn.clevelandart.org/1931.450/1931.450_print.jpg
+  Alt 1: 2500x3400 | https://openaccess-cdn.clevelandart.org/1931.450/1931.450_alt0_print.jpg
+
+=== 1967.147: Camel ===
+Date: 700s | Culture: ['China, Tang dynasty (618–907)'] | Technique: glazed earthenware
+Measurements: Overall: 79.4 cm (31 1/4 in.)
+Credit: John L. Severance Fund
+Description: None
+Did you know: None
+Provenance:
+  - ?–1967: (John Sparks, London, England, sold to the Cleveland Museum of Art)
+  - 1967–: The Cleveland Museum of Art, Cleveland, OH
+Citations:
+  - “Year in Review.” The Bulletin of the Cleveland Museum of Art 54, no. 10 (December 1967): 302–346. (Reproduced: p. 334, no. 167; Mentioned: p. 347, no. 167)
+  - “Art of Asia Recently Acquired by American Museums 1967.” Archives of Asian Art 22 (1968/1969): 106–136. (Mentioned and Reproduced: fig. 11, p. 109)
+  - Gill, Constance. "Collecting Ceramics for the Museum." Ceramics Monthly , April 1968. (Reproduced: p. 14)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1969 . Cleveland, OH: The Cleveland Museum of Art, 1969. (Reproduced: p. 251)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1978 . Cleveland, OH: The Cleveland Museum of Art, 1978. (Reproduced: p. 331)
+  - Ball, Victoria Kloss. Architecture and Interior Design . New York: John Wiley & Sons, 1980. (Reproduced: fig. 4.23, p. 128)
+  - Kathman, Barbara A. A Cleveland Bestiary . Cleveland, OH; Cleveland Museum of Art, 1981. (Mentioned: cat. no. 27, p. 33, p. 61; Reproduced: p. 34)
+  - Neils, Jenifer. The World of Ceramics: Masterpieces from the Cleveland Museum of Art . Cleveland, OH: The Museum in cooperation with Indiana University Press, 1982. (Mentioned and Reproduced: pp. 92–93, no. 97)
+Main Print: 2845x3400 | https://openaccess-cdn.clevelandart.org/1967.147/1967.147_print.jpg
+  Alt 1: 2781x3400 | https://openaccess-cdn.clevelandart.org/1967.147/1967.147_alt0_print.jpg
+
+=== 1955.295: Horse ===
+Date: late 600s–800 | Culture: ['China, probably Henan province, Tang dynasty (618–907)'] | Technique: glazed earthenware, sancai (three-color) ware
+Measurements: Overall: 76.8 cm (30 1/4 in.)
+Credit: Anonymous Gift
+Description: This ceramic horse was part of a set of figures depicting a procession, all of which was included in the tomb of a person of high rank. In ancient China tombs were equipped with all the items it was thought to be needed in the afterlife—including horses, as an essential mode of transportation.
+Did you know: <em>Sancai</em> (three-color) glazes in green, amber, and transparent white show the high social status of the tomb’s occupant.
+Provenance:
+  - None: M. Hosokawa, Tokyo, Japan
+  - ?–1955: (Howard Hollis and Co., Cleveland, OH, sold to Mrs. Dudley S. [Elizabeth Bingham] Blossom [1881–1970] as gift to the Cleveland Museum of Art)
+  - 1955–: The Cleveland Museum of Art, Cleveland, OH
+Citations:
+  - The Cleveland Museum of Art. The Cleveland Museum of Art Handbook. Cleveland, OH: The Cleveland Museum of Art, 1958. (Mentioned and Reproduced: cat. no. 829)
+  - Lee, Sherman, and Wai-Kam Ho. "Three Hourses and Four Grooms." The Bulletin of the Cleveland Museum of Art 48, no. 4 (April 1961): 66-71. (Mentioned and Reproduced: p. 68)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1966 . Cleveland, OH: The Cleveland Museum of Art, 1966. (Reproduced: p. 251)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1969 . Cleveland, OH: The Cleveland Museum of Art, 1969. (Reproduced: p. 251)
+  - Nelson, Glenn C. Ceramics: A Potter's Handbook . New York: Holt, Rinehart and Winston, Inc., 1971. (Reproduced: color pl. 1)
+  - The Cleveland Museum of Art. Handbook of the Cleveland Museum of Art/1978 . Cleveland, OH: The Cleveland Museum of Art, 1978. (Reproduced: p. 331)
+  - Lee, Sherman E. A History of Far Eastern Art . New York: Harry N. Abrams, 1982. (Mentioned: p. 2853; Reproduced: p. 279, color pl. 23)
+  - Neils, Jenifer. The World of Ceramics: Masterpieces from the Cleveland Museum of Art . Cleveland, OH: The Museum in cooperation with Indiana University Press, 1982. (Mentioned: cat. no. 98, p. 93)
+Main Print: 3400x3207 | https://openaccess-cdn.clevelandart.org/1955.295/1955.295_print.jpg
+  Alt 1: 3400x3352 | https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt0_print.jpg
+  Alt 2: 2474x3400 | https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt1_print.jpg
+  Alt 3: 2800x3400 | https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt2_print.jpg
+  Alt 4: 1267x1536 | https://openaccess-cdn.clevelandart.org/1955.295/1955.295_alt3_print.jpg
+
+
+=== PART B: 5 COMPARATIVE SASANIAN / CENTRAL ASIAN OBJECTS (CC0, PRE-1970) ===
+
+--- 1962.150: Dish with King Hormizd II or Hormizd III Hunting Lions ---
+Date: 400–600 CE | Culture: ['Iran, Sasanian Empire (224–651 CE)'] | Technique: silver gilt
+Measurements: Overall: 4.6 x 20.8 cm (1 13/16 x 8 3/16 in.)
+URL: https://clevelandart.org/art/1962.150
+Provenance: [['?–1962', '(Mrs. Elsa Rabenou [1910–2000], New York, NY, sold to the Cleveland Museum of Art)'], ['1962–', 'The Cleveland Museum of Art, Cleveland, OH']]
+Print: 3400x2837 | https://openaccess-cdn.clevelandart.org/1962.150/1962.150_print.jpg
+Description: Lion hunting was a traditional royal sport in ancient Near Eastern cultures and was frequently incorporated into artwork, such as Assyrian (about 912–612 BCE) palace reliefs. Thematically, depictions of the hunt in royal artwork bridge the pre- and post-Islamic worlds. This dish features the Sasanian ruler Hormizd II (reigned 303–309 CE), identifiable by his distinctive crown. The style of the king’s and horse’s equipment suggest that this dish was made long after he died, perhaps as a commemorative work by a much later successor, Hormizd III (reigned 457–459 CE).
+
+--- 1964.41: Horse-Shaped Drinking Vessel ---
+Date: 200–325 CE | Culture: ['Iran, Sasanian Empire (224–651 CE)'] | Technique: silver, partially gilt
+Measurements: Overall: 12 x 10.8 x 32.7 cm (4 3/4 x 4 1/4 x 12 7/8 in.)
+URL: https://clevelandart.org/art/1964.41
+Provenance: []
+Print: 3400x2545 | https://openaccess-cdn.clevelandart.org/1964.41/1964.41_print.jpg
+Description: The horse was a favorite artistic subject in ancient Iran, where horse breeding flourished. This muscular Sasanian stallion was descended from the royal and sacred Nisean breed of the Achaemenian Persians. Although Sasanian horse trappings were elaborate, they did not include stirrups for mounting. In this rendition, the steed lies still, as camels in the Near East do today, waiting for its rider to mount. The medallions on each shoulder contain busts, perhaps of rulers of different parts of the Sasanian Empire, holding their rings of authority.
+
+--- 1966.369: Bowl ---
+Date: 500–700 CE | Culture: ['Iran, Sasanian Empire (224–651 CE)'] | Technique: silver
+Measurements: Overall: 5 x 13.4 cm (1 15/16 x 5 1/4 in.)
+URL: https://clevelandart.org/art/1966.369
+Provenance: [['?-1966', 'Mrs. Elsa Rabenou, New York, NY, sold to the Cleveland Museum of Art'], ['1966-', 'The Cleveland Museum of Art, Cleveland, OH']]
+Print: 3400x1857 | https://openaccess-cdn.clevelandart.org/1966.369/1966.369_print.jpg
+Description: Every good Zoroastrian was supposed to spend one-third of his day farming; one-third philosophizing; and one-third eating, resting, and at pleasure. The abundance of Sasanian luxury goods is evidence of the importance accorded the last third of the day.
+
+--- 1961.200: Hunt Pitcher ---
+Date: 500–600 | Culture: ['Iran, Sasanian Empire (224–651 CE)'] | Technique: silver
+Measurements: Overall: 13.4 x 9 cm (5 1/4 x 3 9/16 in.)
+URL: https://clevelandart.org/art/1961.200
+Provenance: [['?–1961', '(Heeramaneck Galleries, New York, NY, sold to the Cleveland Museum of Art)'], ['1961–', 'The Cleveland Museum of Art, Cleveland, OH']]
+Print: 2628x3400 | https://openaccess-cdn.clevelandart.org/1961.200/1961.200_print.jpg
+Description: Every good Zoroastrian was supposed to spend one-third of his day farming; one-third philosophizing; and one-third eating, resting, and at pleasure. The abundance of Sasanian luxury goods is evidence of the importance accorded the last third of the day.
+
+--- 1959.124: Roundels with Hunters ---
+Date: 800s | Culture: ['Eastern Iran or Central Asia'] | Technique: Silk: samite weave
+Measurements: Overall: 26.5 x 25.5 cm (10 7/16 x 10 1/16 in.); Mounted: 46.4 x 74.3 cm (18 1/4 x 29 1/4 in.)
+URL: https://clevelandart.org/art/1959.124
+Provenance: [['?-1959', '(Mrs. Paul [Marguerite] Mallon [d. 1977], Paris, France, sold to the Textile Art Alliance for gift to the Cleveland Museum of Art)'], ['1959-', 'The Cleveland Museum of Art, Cleveland, OH']]
+Print: 3400x1808 | https://openaccess-cdn.clevelandart.org/1959.124/1959.124_print.jpg
+Description: This textile consists of two fragments mounted together. They are woven with floral roundels that enclose horsemen hunting lions. The theme of riders hunting with lances, the floral frames of the roundels, and the costumes of the hunters were all inspired by silks from the Byzantine world. The stiff, abstracted style, however, is characteristic of Sogdian silks, woven in Sogdiana in Central Asia and often traded to distant markets. These fragments were preserved in a grave in Egypt where they were found sewn as ornaments onto a tunic.
+
+--- 1918.470: Bowl: Southern White Ware ---
+Date: late 800s-early 900s | Culture: ['China, Tang dynasty (618-907) - Five dynasties (907-960)'] | Technique: Glazed porcelain, Southern white ware
+Measurements: diameter: 21.6 cm (8 1/2 in.); overall: 11.9 cm (4 11/16 in.)
+URL: https://clevelandart.org/art/1918.470
+Provenance: Gift of John L. Severance, 1918 (accessioned 1918, clean pre-1970)
+Print: 3400x2274 | https://openaccess-cdn.clevelandart.org/1918.470/1918.470_print.jpg | CC0
+
+--- 1915.304: Dish with Splashes of Green ---
+Date: 830-900 | Culture: ['Iraq, Basra, Abbasid period (750-1258)'] | Technique: Earthenware with overglaze design
+Measurements: diameter: 30.2 cm (11 7/8 in.); overall: 1.3 cm (1/2 in.)
+URL: https://clevelandart.org/art/1915.304
+Provenance: Dikran G. Kelekian, New York, NY, sold to the Cleveland Museum of Art, 1915 (The Worcester R. Warner Collection, clean pre-1970)
+Print: 3400x3177 | https://openaccess-cdn.clevelandart.org/1915.304/1915.304_print.jpg | CC0
+
+

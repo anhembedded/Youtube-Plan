@@ -14,6 +14,7 @@
 4. **`[ED-04]` Curiosity without Sensationalism (Khám phá công nghệ & cơ chế):** Dẫn dắt bằng **tinh thần tò mò khám phá** (*"tại sao thứ này lại làm được như vậy?"*) và niềm vui vỡ lẽ khi mở nắp hộp đen công nghệ/kỹ thuật — không giật gân, cũng không khô cứng như giáo trình ([SRC-482](../../../README.md#7-source-register)).
 5. **`[ED-05]` Understanding over Opinion:** Tập trung giúp người xem hiểu cách hệ thống vận hành thay vì áp đặt quan điểm cá nhân.
 6. **`[ED-06]` Useful Knowledge over Disposable Content:** Ưu tiên giá trị học hỏi có thể tồn tại sau khi xu hướng qua đi.
+7. **`[ED-07]` Problem-First & Mechanism-to-Action (Đi từ vấn đề người xem trước cơ chế):** Bắt đầu từ vấn đề hoặc câu hỏi thực tế người xem đang gặp → giải thích cơ chế để họ hiểu bản chất vấn đề (**mỗi phần giải thích cơ chế phải nối với một hành động, quyết định hoặc cách kiểm chứng cụ thể**) → kết thúc bằng việc người xem biết mình nên làm gì. Tránh bắt khán giả học `2–3` phút kỹ thuật thuần túy trước khi biết kiến thức đó giúp họ quyết định điều gì.
 
 ---
 
@@ -85,3 +86,14 @@ Trước khi chuyển sang Tầng 5 (`WORKFLOW_05` viết lời kịch bản), T
 
 - **Hình thức mô hình khuyến khích:** System diagrams, Cause-effect diagrams, State machines, Process flows, Feedback loops, Physical models, Data visualizations.
 - **Quy tắc cổng cứng:** *Nếu người viết chưa hiểu cơ chế đủ để tự vẽ sơ đồ giải thích, chưa được phép chuyển sang viết kịch bản.*
+
+---
+
+## 6. Phép kiểm Bắt buộc tại Tầng 5 (`QG-5` — Audience Task Fulfillment)
+
+Ngoài kiểm định ngữ điệu và độ dài câu (`check_narration.py`), mọi kịch bản `AMN-14` trước khi qua `QG-5` phải đạt phép kiểm **Hoàn thành nhiệm vụ của khán giả (`Audience Task Fulfillment`)**:
+1. Trong `30–45 s` đầu, người xem biết ngay nên bắt đầu giải quyết vấn đề từ đâu (không phải chờ qua phút thứ `3`).
+2. Mỗi đoạn giải thích cơ chế đều gắn liền với một quyết định, hành động hoặc cách nhìn thực tế mà cơ chế đó giúp người xem hiểu.
+3. Người xem phân biệt được các nhóm đối tượng áp dụng / các cơ chế tách biệt (ví dụ động cơ vs lốp/phanh, xe xăng vs xe điện).
+4. Người xem biết chính xác lấy thông tin chuẩn cho trường hợp riêng của mình ở đâu và những việc cần tránh.
+5. Checklist cuối video đủ cụ thể để áp dụng ngay (**Bài kiểm người ngoài ngành:** một người không có nền tảng kỹ thuật sau khi xem có thể giải thích *mình cần làm gì và vì sao*, chứ không chỉ nhắc lại tên linh kiện).

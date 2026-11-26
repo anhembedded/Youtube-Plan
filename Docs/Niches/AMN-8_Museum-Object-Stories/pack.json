@@ -96,7 +96,8 @@
       "FX-08"
     ],
     "layers_allowed_in": [
-      ["vi", ["country_borders", "admin_0_boundary_lines_land", "admin_0_countries_outline"]]
+      ["vi", ["country_borders", "admin_0_boundary_lines_land", "admin_0_countries_outline"]],
+      ["en", ["country_borders", "admin_0_boundary_lines_land", "admin_0_countries_outline"]]
     ]
   }
 }

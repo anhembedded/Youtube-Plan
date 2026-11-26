@@ -1,0 +1,8 @@
+SRC-511 | Wikimedia Commons Open Archive Check — Shōsō-in Repository Exterior Photograph (CC0 1.0, checked 2026-11-26)
+Title: File:Shōsō - Shōsōin.jpg (正倉院正倉, Nara, Japan)
+Source URL: https://commons.wikimedia.org/wiki/File:Sh%C5%8Ds%C5%8D_-_Sh%C5%8Ds%C5%8Din.jpg
+Direct Media URL: https://upload.wikimedia.org/wikipedia/commons/f/fe/Sh%C5%8Ds%C5%8D_-_Sh%C5%8Ds%C5%8Din.jpg
+Author / Date: User:かるちる, own work, 2024-08-08
+License Verified: {{self|cc-zero}} (CC0 1.0 Universal Public Domain Dedication)
+Resolution: 5000 x 2500 px (2.34 MB local copy VA-24_shosoin_storehouse_nara_cc0.jpg)
+Usage Scope: Tier B [T6-CONTEMPORARY] contextual illustration of the elevated azekura-zukuri wooden storehouse of Shōsō-in at Tōdai-ji, Nara (Beat B18).

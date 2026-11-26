@@ -64,6 +64,9 @@ Rule types: every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-
 8. **[RULE-05-AI-DELIVERY] CLEAN TTS TAGS & SEPARATE `VIDEO-RETIME` SILENCES.**
    For AI-generated narration (`GUIDE_VOICEOVER_WRITING.md` §4.3, `SRC-153`): use natural punctuation (`—`, `…`, paragraph breaks) and valid Eleven v4/v3 Audio Tags (`[thoughtfully]`, `[quietly]`, `[short pause]`, `[long pause]`, `[pause]`); **NEVER** embed SSML `<break>` tags or numeric `[pause 1.5s]` strings inside copy-ready TTS text. Log exact-second silence targets (`>= 0.8 s` per the active Format Profile) on separate assembly-note lines for `vidkit video-retime`, and strip all `[F-n]`/`[I-n]` evidence tags from the copy-ready TTS blocks in `05b_VOICE_PRODUCTION.md`.
 
+9. **[RULE-05-AUDIENCE-ASSUMPTION-AUDIT] FIRST-TIME LISTENER AUDIT (`AA-01`..`AA-12`, [D-160](../../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)).**
+   *Do not assume the audience has prior knowledge unless the script explicitly establishes it.* Before declaring `QG-5 PASS`, screen the full narration line-by-line against canonical **`AA-01`..`AA-12`** in [`GUIDE_VOICEOVER_WRITING.md` §2b](../../guides/GUIDE_VOICEOVER_WRITING.md) from a novice listener's seat, log specific `Beat / Sentence` findings in `05_SCRIPT.md` §2b (`High` / `Medium` / `Low`—no robotic PASS/FAIL ticks), and resolve every `High` assumption without turning the story into an introductory lecture (noting that `AA-07` checks Visual Cue demands here and finishes frame verification at Layers 6–7).
+
 ## FORMAT VOICE & PACING PROFILES (Lock ONE based on `[format]` before Pass A)
 Declare `ACTIVE_SCRIPT_PROFILE` at the top of `05_SCRIPT.md` and **ignore the inactive profile**:
 
@@ -97,6 +100,7 @@ Declare `ACTIVE_SCRIPT_PROFILE` at the top of `05_SCRIPT.md` and **ignore the in
    - Read the entire script aloud. Cut bureaucratic filler and enforce the active Format Profile sentence ceiling (`15–18` words Short; `25` words Long).
    - Run `.agents/skills/edit-narration/scripts/check_narration.py` on `05_SCRIPT.md`. Inspect the `Sentence lengths:` line and verify `0` runs of `> 3` consecutive sentences in the same `M` or `L` bucket (interleave `4–7` word `S` punches).
    - Verify Vietnamese tone-mark acoustics (avoid stacked heavy/sharp tones that cause TTS glitches) and confirm estimated runtime (`words ÷ measured voice WPM + silence seconds`) fits `04_STORY_ARCHITECTURE.md`. Log Pass C word count and WPM.
+   - **Step 3b — Audience Assumption Audit (`AA-01`..`AA-12`):** Re-read the drafted narration purely as a first-time listener (`GUIDE_VOICEOVER_WRITING.md` §2b), record any concrete assumption gaps (`ID | Beat/Sentence | Finding | Severity | Resolution`) in `05_SCRIPT.md` §2b, fix all `High` (and priority `Medium`) issues—splitting early term/role orientation BEFORE climax beats—and preserve ledger truth (`[F/I/H/U]`).
 4. **Step 4 — Build `05b_VOICE_PRODUCTION.md`:**
    - Configure voice parameters, compile the 100% phonetic pronunciation glossary (`[RULE-05-PRONUNCIATION]`), and generate copy-ready TTS text per beat with valid Eleven v4/v3 cues (`[RULE-05-AI-DELIVERY]`), stripping all `[F-n]` tags and logging exact `video-retime` silence seconds on separate lines.
    - run `.github/scripts/strip_voice_tags.py` to confirm zero forbidden tags.
@@ -118,6 +122,7 @@ Every test ID must evaluate to PASS with cited evidence:
 - [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Both `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` use valid model delivery cues (`strip_voice_tags.py` clean), strip `[F-n]` tags from `05b` TTS copy, and isolate exact-second silences as `video-retime` notes obeying the Format Silence Cap.
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
 - [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): `check_narration.py` screening passed and `Sentence lengths:` vector verified: (a) opening obeys Format Profile (`0–3 s` interrupt + zero admin clutter in `0–15 s` for Short; `0:00–0:30` Click-Promise Validation for Long), (b) sentence lengths obey Format ceiling (`<= 15–18` words Short; `<= 25` words Long) with `S/M/L` rhythm contrast (`0` runs of `> 3` consecutive same-bucket `M`/`L` sentences), and (c) every Beat Sheet `[RE-HOOK]` / `[OPEN-Q#]` is verbalized cleanly.
+- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): First-time listener audit against `AA-01`..`AA-12` (`GUIDE_VOICEOVER_WRITING.md` §2b) is logged in `05_SCRIPT.md` §2b with specific `Beat/Sentence` findings and `High` / `Medium` / `Low` severities; `0` unresolved `High` prior-knowledge gaps remain, and `AA-07` visual-cue requirements are handed explicitly to Layer 6 (`06_VISUAL_STORYBOARD.md`).
 
 ## DEFAULTS (craft guidance; never an acceptance test)
 - Three passes A (`Structure, Open Loops & Evidence`), B (`Conversational Tension & Spoken Aliases`), and C (`Compression, S/M/L Rhythm Contrast & Spoken Ear`).

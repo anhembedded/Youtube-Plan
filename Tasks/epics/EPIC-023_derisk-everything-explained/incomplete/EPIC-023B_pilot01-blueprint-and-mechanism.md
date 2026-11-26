@@ -64,7 +64,7 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 - **Independent review:** Chạy ở `EPIC-023C` (Tầng 7, `review-preproduction`).
 
 ## Resume
-- **Last verified (2026-11-26):** `EPIC-023A` đã đóng (`QG-1 PASS v0.4` & `QG-2 PASS` với `18` nguồn `SRC-486..503` gồm cả đối chiếu web không chính thống & lầm tưởng người dùng vs sổ tay hãng); `EPIC-023B` sẵn sàng mở Tầng 3 (`design-director-blueprint`).
-- **Unchecked:** Tiêu chí 1 (`03_DIRECTOR_BLUEPRINT.md` + `Mechanism Modeling` + `🔴 HG-1`), Tiêu chí 2 (Tầng 4–6 cho `long/vi` và `short/vi`).
-- **Blocker:** Không có blocker đầu vào; sau khi hoàn thành `03_DIRECTOR_BLUEPRINT.md` cần dừng trình Owner duyệt `🔴 HG-1` (`C7`) trước khi sang Tầng 4.
-- **Next action:** Chạy `design-director-blueprint` cho `long/` và `short/` (kèm hồ sơ Mechanism Modeling bước `0 + 8` câu hỏi theo `01_EDITORIAL_RULES.md §5`) rồi trình `🔴 HG-1`.
+- **Last verified (2026-11-26):** Hoàn tất cập nhật theo trục **Action-First → Mechanism-to-Decision** (`VD-10`, `SRC-507`) và bản viết lại **chuẩn lớp 9 không ngầm định kiến thức cơ khí** (`VD-12`, `SRC-509`): `long/03_DIRECTOR_BLUEPRINT.md` `v0.3` (`🟢 HG-1`), `long/04_STORY_ARCHITECTURE.md` `v0.3` (`17` beats = `540 s`, `QG-4 PASS`), `long/vi/05_SCRIPT.md` `v0.3` (`1.492` từ, `83` câu, `~10:22`, `check_narration.py` `0 REVIEW`) và `05b_VOICE_PRODUCTION.md` `v0.3` (`strip_voice_tags.py` `removed 0 tag(s)`).
+- **Unchecked:** Tiêu chí 1 (`long/vi` đã qua `🔴 HG-1`; `short/vi` `03_DIRECTOR_BLUEPRINT.md` chưa làm), Tiêu chí 2 (`long/vi` còn Tầng 6 `06_VISUAL_STORYBOARD.md` & `06b_AUDIO_DESIGN.md`; `short/vi` Tầng 4–6).
+- **Blocker:** Không có blocker cho `long/vi` (đã mở khóa Tầng 6 `write-storyboard`; song song Owner đọc thử `05b_VOICE_PRODUCTION.md` `v0.3`).
+- **Next action:** Chạy `write-storyboard` (Tầng 6) cho `long/06_VISUAL_STORYBOARD.md` và `long/06b_AUDIO_DESIGN.md`, hoặc chỉnh sửa câu chữ nếu Owner đọc to `05b_VOICE_PRODUCTION.md` `v0.3` thấy cần sửa.

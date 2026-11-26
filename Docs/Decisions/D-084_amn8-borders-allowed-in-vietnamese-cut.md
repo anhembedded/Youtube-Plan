@@ -2,7 +2,7 @@
 
 **Scope:** AMN-8, bản đồ của mọi video; gói ngách `pack.json` mục `map`; `tools/vidkit` (VK-17)
 **Date:** 2026-11-13
-**Status:** Accepted
+**Status:** Amended by [D-159](D-159_amn8-borders-allowed-in-english-cut.md) (2026-11-26: mở rộng phép vẽ biên giới đất liền sang cả bản tiếng Anh `en` của AMN-8)
 **Decided by:** The owner: *"bản tiếng việt thì bản đồ có ranh giới quốc gia, bản quốc tế thì ko cần, hay update rule."* (chat, 2026-11-13). Dịch: bản tiếng Việt thì bản đồ có biên giới quốc gia, bản quốc tế thì không cần; hãy cập nhật quy tắc.
 
 | Label | Meaning |

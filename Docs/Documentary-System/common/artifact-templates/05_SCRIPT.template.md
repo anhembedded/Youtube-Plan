@@ -63,6 +63,14 @@
 
 **Bàn giao phần kết và nguồn:** [Câu chuyển có lời nếu được chọn, thẻ nguồn chọn lọc nếu ngách yêu cầu và màn hình điều hướng. Ghi mốc từng phần và dẫn Research Notes khi áp dụng.]
 
+## 2b. Kiểm toán Giả định Khán giả (Audience Assumption Audit — `AA-01`..`AA-12`, [GUIDE_VOICEOVER_WRITING §2b](../guides/GUIDE_VOICEOVER_WRITING.md))
+
+<!-- RULES: Không đánh dấu PASS/FAIL máy móc; kiểm từ góc nhìn khán giả lần đầu ("Do not assume prior knowledge unless the script explicitly establishes it") và chỉ rõ Beat/Câu cho mọi giả định phát hiện được. -->
+
+| Mã `AA-nn` | Vị trí (`Beat / Câu`) | Phát hiện giả định (Kịch bản đang mặc định gì?) | Mức độ (`High` / `Medium` / `Low`) | Đề xuất & Trạng thái xử lý |
+| :---: | :---: | :--- | :---: | :--- |
+| `AA-03` | `B06` | [Ví dụ: Nhắc tên đế chế/địa danh chưa định vị bối cảnh] | `Medium` | [Đã thêm câu định vị ngắn trước khi dùng / Hoặc ghi chú bàn giao `AA-07` cho Tầng 6] |
+
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
@@ -75,3 +83,4 @@
 - [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Both `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` use valid model delivery cues (`strip_voice_tags.py` clean), strip `[F-n]` tags from `05b` TTS copy, and isolate exact-second silences as `video-retime` notes obeying the Format Silence Cap.
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
 - [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): `check_narration.py` screening passed and `Sentence lengths:` vector verified: (a) opening obeys Format Profile (`0–3 s` interrupt + zero admin clutter in `0–15 s` for Short; `0:00–0:30` Click-Promise Validation for Long), (b) sentence lengths obey Format ceiling (`<= 15–18` words Short; `<= 25` words Long) with `S/M/L` rhythm contrast (`0` runs of `> 3` consecutive same-bucket `M`/`L` sentences), and (c) every Beat Sheet `[RE-HOOK]` / `[OPEN-Q#]` is verbalized cleanly.
+- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): First-time listener audit against `AA-01`..`AA-12` (`GUIDE_VOICEOVER_WRITING.md` §2b) is logged in `§2b` with concrete `Beat/Sentence` citations and `High`/`Medium`/`Low` severities; `0` unresolved `High` prior-knowledge gaps remain and `AA-07` visual demands are handed to Layer 6.

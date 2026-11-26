@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HG-1 Owner Review — silk-road-persia-tang-nara-2026 (long/en)</title>
+  <style>
+    :root { --bg:#111215; --card:#1a1b1e; --fg:#ededed; --mut:#a0a0a0; --acc:#c5a059; --ok:#4caf7d; --warn:#f0ad4e; --line:#2b2d33; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.6 "Be Vietnam Pro",system-ui,Segoe UI,sans-serif; }
+    .wrap { max-width:1180px; margin:0 auto; padding:24px 20px 64px; }
+    h1 { font-size:24px; margin:0 0 6px; color:var(--acc); }
+    h2 { font-size:19px; margin:28px 0 12px; border-bottom:1px solid var(--line); padding-bottom:6px; color:var(--acc); }
+    h3 { font-size:16px; margin:16px 0 8px; }
+    .sub { color:var(--mut); margin-bottom:20px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:16px; margin:12px 0; }
+    .badge { display:inline-block; padding:2px 8px; border-radius:10px; font-size:12px; font-weight:600; border:1px solid var(--line); margin-right:6px; }
+    .badge.ok { color:var(--ok); border-color:var(--ok); }
+    .badge.warn { color:var(--warn); border-color:var(--warn); }
+    table { width:100%; border-collapse:collapse; font-size:14px; margin:8px 0; }
+    th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+    th { background:#141518; color:var(--acc); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; margin-top:12px; }
+    figure { margin:0; background:#141518; border:1px solid var(--line); border-radius:6px; padding:8px; }
+    figure img { width:100%; height:180px; object-fit:contain; background:#0b0c0e; border-radius:4px; display:block; }
+    figcaption { font-size:12px; color:var(--mut); margin-top:6px; line-height:1.4; }
+    figcaption b { color:var(--fg); display:block; }
+    .opt-box { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:12px; }
+    .opt { border:1px solid var(--line); border-radius:6px; padding:12px; background:#141518; }
+    .opt.rec { border-color:var(--acc); }
+    .bar { position:sticky; top:0; z-index:10; background:rgba(17,18,21,0.95); border-bottom:1px solid var(--line); padding:10px 0; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    button { background:var(--acc); color:#111215; border:0; border-radius:6px; padding:8px 14px; font-weight:700; cursor:pointer; }
+    textarea { width:100%; min-height:60px; background:#141518; color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:8px; margin-top:8px; font:inherit; }
+    code { color:#e6c280; background:#141518; padding:1px 4px; border-radius:3px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>HG-1 Owner Review — How Persian Art Hid Inside Tang China &amp; Nara Japan</h1>
+  <div class="sub">Slug: <code>silk-road-persia-tang-nara-2026</code> · Định dạng: <code>long/en</code> (16:9 · 10–12 phút) · Profile B: Long 16:9</div>
+
+  <div class="bar">
+    <span class="badge ok">QG-1 PASS</span>
+    <span class="badge ok">QG-2 PASS (28 mệnh đề · 33 tư liệu · 0 Tier C)</span>
+    <span class="badge ok">Independent QA: DEF-01..04 Đã sửa</span>
+    <span class="badge warn">🔴 Chờ Owner chốt HG-1</span>
+    <button id="copyBtn">Sao chép quyết định HG-1</button>
+    <span id="statusMsg" style="color:var(--ok);font-size:13px;"></span>
+  </div>
+
+  <h2>1. Kết quả Rà soát Độc lập trước HG-1 (Independent QA Audit)</h2>
+  <div class="card">
+    <p>Phiên trợ lý phản biện độc lập đã đối chiếu chéo <code>01_EDITORIAL_DIRECTION.md</code>, <code>02_SOURCE_DOSSIER.md</code> và <code>long/03_DIRECTOR_BLUEPRINT.md</code> với các bản lưu gốc <code>Docs/Evidence/SRC-505..510.txt</code> và 29 ảnh trong <code>assets/images/</code>:</p>
+    <table>
+      <tr><th>Mã lỗi</th><th>Mức độ</th><th>Nội dung đã phát hiện &amp; Đã sửa</th><th>Trạng thái</th></tr>
+      <tr><td><code>DEF-01</code></td><td>Major</td><td>Cắt bỏ chi tiết chưa lưu trực tiếp trong <code>SRC-510.txt</code> ở <code>F-15</code> (<em>"không đinh"</em>, <em>"9.000 hiện vật"</em>) và <code>I-06</code> (<em>"phần lớn làm tại Nhật"</em>, <em>"Địa Trung Hải"</em>); khóa chặt đúng dữ kiện <code>~650</code> kỷ vật năm <code>756 SCN</code>, <em>azekura-zukuri</em>, bát thủy tinh cắt giác, <em>shikkohei</em>, <em>kugo</em> và mặt nạ <code>752 SCN</code>.</td><td>🟢 Đã sửa</td></tr>
+      <tr><td><code>DEF-02</code></td><td>Minor</td><td>Chỉnh nguồn <code>H-01</code> (thêm <code>SRC-508</code>) và bỏ chữ <em>"thương thuyền"</em> chưa có bản lưu riêng ở <code>H-03</code>.</td><td>🟢 Đã sửa</td></tr>
+      <tr><td><code>DEF-03</code></td><td>Minor</td><td>Làm rõ tại <code>03_DIRECTOR_BLUEPRINT.md</code> rằng đàn <em>kugo</em> thế kỷ 8 ở Nhật <em>trùng khớp sát sao cấu tạo</em> đàn hạc Ba Tư (không gọi nhầm là <em>"cây đàn Ba Tư"</em>).</td><td>🟢 Đã sửa</td></tr>
+      <tr><td><code>DEF-04</code></td><td>Minor</td><td>Đồng bộ lại mốc thời gian 5 Act, Bảng Mốc Giữ chân (<code>0:00–0:30</code>, <code>~2:30</code>, <code>~5:30</code>, <code>~8:00</code>, <code>~8:45</code>) và vị trí Khoảng lặng 1 (<code>~5:15</code> cuối <code>Act II</code>).</td><td>🟢 Đã sửa</td></tr>
+    </table>
+  </div>
+
+  <h2>2. Ba Lựa chọn Đạo diễn Cần Owner Chốt (HG-1)</h2>
+  <div class="card">
+    <h3>Module 1 — Ý niệm &amp; Trục Kể chuyện</h3>
+    <div class="opt-box">
+      <label class="opt rec"><input type="radio" name="m1" value="1A" checked> <b>1A (Khuyến nghị): Truy vết ngược</b> — Mở từ mặt nạ cậu bé Ba Tư ở Nara (<code>1949.158</code>), lần ngược về Trường An (<code>1951.396</code>, <code>1931.450</code>) và tuyến lạc đà/ngựa Trung Á (<code>1967.147</code>, <code>1955.295</code>), chốt ở phát hiện <em>Shōsō-in</em> &amp; đàn <em>kugo</em>.</label>
+      <label class="opt"><input type="radio" name="m1" value="1B"> <b>1B (Dự phòng): Biên niên sử tuyến tính</b> — Đi từ Sasanian <code>651 SCN</code> xuôi sang Đường rồi sang Nara <code>756 SCN</code> (dễ nặng tóm tắt lịch sử ở 3 phút đầu).</label>
+    </div>
+
+    <h3>Module 3 — Nhịp Phơi bày &amp; Open Loops</h3>
+    <div class="opt-box">
+      <label class="opt rec"><input type="radio" name="m3" value="3A" checked> <b>3A (Khuyến nghị): Gieo &amp; Giữ cao trào Lawergren tới Act IV</b> — Nối 4 nhịp leo thang <code>~2:30</code>, <code>~5:30</code>, <code>~8:00</code>, <code>~8:45</code>.</label>
+      <label class="opt"><input type="radio" name="m3" value="3B"> <b>3B (Dự phòng): Đi lần lượt từng hiện vật theo danh mục</b> — Ít bất ngờ, dễ rơi vào cảm giác liệt kê 5 món tách rời.</label>
+    </div>
+
+    <h3>Module 4 — Ngữ pháp Khung hình 16:9</h3>
+    <div class="opt-box">
+      <label class="opt rec"><input type="radio" name="m4" value="4A" checked> <b>4A (Khuyến nghị): Nền tối <code>#111215</code> + Song khung đối chiếu <code>FX-06</code> + Bản đồ <code>FX-08</code></b> — Đặt chén Đường cạnh đĩa bạc Sasanian, nhạc công Đường cạnh sơ đồ đàn, mặt trước/sau mặt nạ song song để không bị dải đen chết.</label>
+      <label class="opt"><input type="radio" name="m4" value="4B"> <b>4B (Dự phòng): Đơn ảnh crop ngang + Ken Burns</b> — Dễ cắt cụt đầu/chân đế tượng đứng và khó đối chiếu trực diện.</label>
+    </div>
+
+    <textarea id="notes" placeholder="Ghi chú thêm của Owner (nếu có) trước khi mở Tầng 4–5..."></textarea>
+  </div>
+
+  <h2>3. Kho Tư liệu Hình ảnh Đã Tải (`29` ảnh `CC0` / `Public Domain` sạch trước 1970)</h2>
+  <div class="card">
+    <p style="margin-top:0;color:var(--mut);">Toàn bộ 29 ảnh dưới đây đã kiểm tra độ phân giải (<code>1936×1252</code> đến <code>4000×3930 px</code>, <code>&lt; 5 MiB</code>) và lưu trong <code>assets/images/</code>. Cộng thêm 4 cụm đồ họa/bản đồ <code>T4</code> (<code>VA-19..22</code>) = <b>33 tư liệu</b>.</p>
+    <div class="grid" id="gallery"></div>
+  </div>
+</div>
+
+<script>
+const imgs = [
+  ["VA-01_cma-1949.158-mask-front.jpg", "T1 · CMA 1949.158 (1949, CC0)", "Mặt nạ Gigaku cậu bé Ba Tư · 2884×3400"],
+  ["VA-01alt0_cma-1949.158-mask.jpg", "T1 · CMA 1949.158 alt0", "Góc 3/4 phải · 2881×3400"],
+  ["VA-01alt1_cma-1949.158-mask.jpg", "T1 · CMA 1949.158 alt1", "Góc 3/4 trái · 2887×3400"],
+  ["VA-01alt2_cma-1949.158-mask.jpg", "T1 · CMA 1949.158 alt2", "Góc nghiêng mũi cao · 3120×3400"],
+  ["VA-01alt4_cma-1949.158-mask.jpg", "T1 · CMA 1949.158 alt4", "Mặt sau trùm đầu · 3400×3113"],
+  ["VA-01alt5_cma-1949.158-mask.jpg", "T1 · CMA 1949.158 alt5", "Mặt cắt/đỉnh · 3400×3111"],
+  ["VA-02_cma-1951.396-stem-cup.jpg", "T1 · CMA 1951.396 (1951, CC0)", "Chén bạc chân cao Đường · 3400×3125"],
+  ["VA-02b_cma-1951.396-stem-cup-alt.jpg", "T1 · CMA 1951.396 alt", "Góc nghiêng/đáy · 3400×3273"],
+  ["VA-03_cma-1931.450-harpist.jpg", "T1 · CMA 1931.450 (1931, CC0)", "Nữ nhạc công đàn hạc · 2344×3400"],
+  ["VA-03b_cma-1931.450-harpist-alt.jpg", "T1 · CMA 1931.450 alt", "Góc cạnh khung đàn · 2500×3400"],
+  ["VA-04_cma-1967.147-camel.jpg", "T1 · CMA 1967.147 (1967, CC0)", "Lạc đà Đường · 2845×3400"],
+  ["VA-04b_cma-1967.147-camel-alt.jpg", "T1 · CMA 1967.147 alt", "Góc 3/4 · 2781×3400"],
+  ["VA-05_cma-1955.295-horse.jpg", "T1 · CMA 1955.295 (1955, CC0)", "Ngựa Tam Thái Đường · 3400×3207"],
+  ["VA-05b_cma-1955.295-horse-alt.jpg", "T1 · CMA 1955.295 alt0", "Mặt phải · 3400×3352"],
+  ["VA-05c_cma-1955.295-horse-alt.jpg", "T1 · CMA 1955.295 alt1", "Góc đứng trước · 2474×3400"],
+  ["VA-05d_cma-1955.295-horse-alt.jpg", "T1 · CMA 1955.295 alt2", "Góc sau · 2800×3400"],
+  ["VA-06_cma-1962.150-sasanian-dish-hormizd.jpg", "T2 · CMA 1962.150 (1962, CC0)", "Đĩa bạc Sasanian Hormizd · 3400×2837"],
+  ["VA-07_cma-1966.369-sasanian-silver-bowl.jpg", "T2 · CMA 1966.369 (1966, CC0)", "Bát bạc Sasanian · 3400×1857"],
+  ["VA-08_cma-1961.200-sasanian-hunt-pitcher.jpg", "T2 · CMA 1961.200 (1961, CC0)", "Bình săn bạc Sasanian · 2628×3400"],
+  ["VA-09_cma-1964.41-sasanian-horse-vessel.jpg", "T2 · CMA 1964.41 (1964, CC0)", "Bình rượu hình ngựa Sasanian · 3400×2545"],
+  ["VA-10_cma-1959.124-sogdian-hunter-roundels.jpg", "T2 · CMA 1959.124 (1959, CC0)", "Lụa vòng tròn Sogdiana · 3400×1808"],
+  ["VA-11_met-34.33-sasanian-plate-rams.jpg", "T2 · Met 34.33 (1934, PD)", "Đĩa bạc Sasanian săn cừu · 4000×3930"],
+  ["VA-12_met-63.152-sasanian-plate-winged-horses.jpg", "T2 · Met 63.152 (1963, PD)", "Đĩa bạc ngựa có cánh · 3853×3555"],
+  ["VA-13b_met-23.180.4-7-tang-musicians-group.jpg", "T2 · Met 23.180.4–.7 (1923, PD)", "Dàn 4 nữ nhạc công Đường · 1936×1252"],
+  ["VA-14_met-25.82.4-chinese-musician-harp.jpg", "T2 · Met 25.82.4 (1925, PD)", "Nữ nhạc công đàn hạc TK 6–7 · 2895×3000"],
+  ["VA-15_met-23.180.4-tang-musician-lute.jpg", "T2 · Met 23.180.4 (1923, PD)", "Nữ nhạc công đàn tỳ bà · 2920×3894"],
+  ["VA-16b_met-63.175.1-tang-camel-saddlebags.jpg", "T2 · Met 63.175.1 (1963, PD)", "Lạc đà thồ túi yên · 3147×4000"],
+  ["VA-17_met-54.169-tang-horse-rider.jpg", "T2 · Met 54.169 (1954, PD)", "Kỵ sĩ ngựa Tam Thái · 4000×3783"],
+  ["VA-18_met-51.93-tang-horse-female-rider.jpg", "T2 · Met 51.93 (1951, PD)", "Nữ kỵ sĩ Đường · 2931×3722"]
+];
+const gal = document.getElementById('gallery');
+imgs.forEach(([file, title, desc]) => {
+  const fig = document.createElement('figure');
+  fig.innerHTML = `<a href="../assets/images/${file}" target="_blank"><img src="../assets/images/${file}" alt="${title}" loading="lazy"></a><figcaption><b>${title}</b>${desc}</figcaption>`;
+  gal.appendChild(fig);
+});
+
+document.getElementById('copyBtn').onclick = () => {
+  const m1 = document.querySelector('input[name="m1"]:checked').value;
+  const m3 = document.querySelector('input[name="m3"]:checked').value;
+  const m4 = document.querySelector('input[name="m4"]:checked').value;
+  const notes = document.getElementById('notes').value.trim();
+  const text = `OK duyệt HG-1: ${m1} + ${m3} + ${m4}` + (notes ? ` | Ghi chú: ${notes}` : '');
+  navigator.clipboard.writeText(text).then(() => {
+    document.getElementById('statusMsg').textContent = 'Đã sao chép: ' + text;
+  });
+};
+</script>
+</body>
+</html>

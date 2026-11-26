@@ -127,12 +127,12 @@
 
 | ID | Yêu cầu áp dụng cho video | Answers | Cách kiểm ở các tầng sau | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| PB-1 | Tổng hợp `>= 2` cụm nguồn độc lập ngoài mô tả bảo tàng (CMA `1949.158`, `1951.396`, `1931.450`, `1955.295`, `1967.147` + JAANUS, nghiên cứu Bo Lawergren, tư liệu *Shōsō-in* / học thuật Sasanian–Đường) | R-14, R-17, CH-6 | Bảng `F-n`, `I-n`, `H-n` tại Tầng 2 (`02_SOURCE_DOSSIER.md`) | 🟡 Chờ Tầng 2 |
-| PB-2 | Phân biệt rạch ròi Fact (`F-n`) và diễn giải học giả (`I-n`, `H-n`); không bịa tâm lý nghệ nhân (`[RED-03]`, `CH-16`) | R-8, CH-13, CH-16 | Sổ bằng chứng `02_SOURCE_DOSSIER.md` & Tầng 5 | 🟡 Chờ Tầng 2 & 5 |
+| PB-1 | Tổng hợp `>= 2` cụm nguồn độc lập ngoài mô tả bảo tàng (CMA `1949.158`, `1951.396`, `1931.450`, `1955.295`, `1967.147` + Met `SRC-506` + JAANUS `SRC-380/381`, Bo Lawergren `SRC-507`, Pulleyblank `SRC-508`, Sugimura/Watson `SRC-509`, hồ sơ *Shōsō-in* `SRC-510`) | R-14, R-17, CH-6 | Bảng `F-n`, `I-n`, `H-n` tại Tầng 2 (`02_SOURCE_DOSSIER.md`) | 🟢 Đã khóa ở Tầng 2 (`SRC-505..510`) |
+| PB-2 | Phân biệt rạch ròi Fact (`F-n`) và diễn giải học giả (`I-n`, `H-n`); không bịa tâm lý nghệ nhân (`[RED-03]`, `CH-16`) | R-8, CH-13, CH-16 | Sổ bằng chứng `02_SOURCE_DOSSIER.md` & Tầng 5 | 🟢 Khóa Tầng 2 (`28` mệnh đề); chờ Tầng 5 |
 | PB-4 | Thời lượng `Long 16:9` chuẩn `8–15 phút` (`D-114`), chia 5 Phân đoạn (`SEQ-01..05`) với Open-Loop Re-hook mỗi `2–3 phút` | AX-2, AX-3, CH-8 | Tầng 3–4 & bản dựng Tầng 8 | 🟡 Chờ Tầng 3–8 |
-| PB-7 | `100%` ảnh hiện vật thật `CC0`/`PD`, không AI sinh cổ vật (`[RED-04]`), `c2pa = 0` | C5, R-6, AX-8, CH-9 | Tầng 2, 6, 8 | 🟡 Chờ Tầng 2–8 |
+| PB-7 | `100%` ảnh hiện vật thật `CC0`/`PD`, không AI sinh cổ vật (`[RED-04]`), `c2pa = 0` | C5, R-6, AX-8, CH-9 | Tầng 2, 6, 8 | 🟢 `29` ảnh `CC0`/`PD` đã lưu `assets/images/`; chờ Tầng 6–8 |
 | PB-11 | Đủ 5 dấu hiệu tin cậy (`CH-9`, `D-033`), thẻ hồ sơ `FX-21` im lặng không SFX ở cuối (`D-156`) | AX-8, CH-9 | Tầng 6 & Tầng 8 | 🟡 Chờ Tầng 6–8 |
-| PB-12 | Nguồn gốc sạch trước `17/11/1970` cho 5/5 hiện vật Cleveland (`1931`, `1949`, `1951`, `1955`, `1967`) | CH-6, D-014, R-15 | Đã kiểm API CMA 2026-11-26; lưu biên bản vào `02_SOURCE_DOSSIER.md` | 🟢 Kiểm sơ bộ PASS (5/5 CMA) |
+| PB-12 | Nguồn gốc sạch trước `17/11/1970` cho 5/5 hiện vật Cleveland (`1931`, `1949`, `1951`, `1955`, `1967`) & toàn bộ ảnh đối chứng CMA/Met | CH-6, D-014, R-15 | Lưu biên bản tại `Docs/Evidence/SRC-505.txt`, `SRC-506.txt` & `02_SOURCE_DOSSIER.md` | 🟢 PASS (5/5 CMA + 13/13 đối chứng trước 1970) |
 | PB-15 | Kiểm phản biện 5 vai ở Tầng 7 (`07_REVIEW_REPORT.md`) trước khi trình Owner `HG-2` | D-035, D-141, CH-7 | Tầng 7 | 🟡 Chờ Tầng 7 |
 | PB-16 | Câu hỏi kết mở neo vào chi tiết hiện vật (`CH-12`, `D-054`), không mồi tương tác thô | AX-9, CH-12 | Tầng 5 & `Publish-Pack.md` | 🟡 Chờ Tầng 5 & 8 |
 

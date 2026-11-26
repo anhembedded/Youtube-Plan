@@ -1,0 +1,72 @@
+SRC-506 | The Metropolitan Museum of Art Open Access API v1 (isPublicDomain=true, checked 2026-11-26)
+URL: https://collectionapi.metmuseum.org/public/collection/v1/objects/
+
+--- Met ID 322973 (34.33): Plate with king hunting rams ---
+Date: ca. mid-5th–mid-6th century CE | Culture: Sasanian | Medium: Silver, mercury gilding, niello inlay
+Dimensions: H. 1 7/8 in. (4.6 cm), Diam. 8 5/8 in. (21.9 cm)
+Credit: Fletcher Fund, 1934
+URL: https://www.metmuseum.org/art/collection/search/322973
+Primary Image: https://images.metmuseum.org/CRDImages/an/original/DP-42233-001.jpg
+Additional Images: ['https://images.metmuseum.org/CRDImages/an/original/DP-42233-004.jpg', 'https://images.metmuseum.org/CRDImages/an/original/DP-42233-003.jpg', 'https://images.metmuseum.org/CRDImages/an/original/DP-42233-002.jpg']
+
+--- Met ID 325650 (63.152): Plate with youths and winged horses ---
+Date: ca. 5th–6th century CE | Culture: Sasanian | Medium: Silver, mercury gilding
+Dimensions: H. 5.2 x Diam. 21 cm, 572g (2 1/16 x 8 1/4 in.)
+Credit: Fletcher Fund, 1963
+URL: https://www.metmuseum.org/art/collection/search/325650
+Primary Image: https://images.metmuseum.org/CRDImages/an/original/DP130425.jpg
+
+--- Met ID 44801 (23.180.4): Female musician with lute ---
+Date: late 7th century | Culture: China | Medium: Earthenware with pigment
+Dimensions: H. 5 3/4 in. (14.6 cm); W. 3 1/2 in. (8.9 cm); D. 3 1/8 in. (7.9 cm)
+Credit: Rogers Fund, 1923
+URL: https://www.metmuseum.org/art/collection/search/44801
+Primary Image: https://images.metmuseum.org/CRDImages/as/original/DP337805.jpg
+Additional Images: ['https://images.metmuseum.org/CRDImages/as/original/DP337806.jpg', 'https://images.metmuseum.org/CRDImages/as/original/DP337803.jpg', 'https://images.metmuseum.org/CRDImages/as/original/DP337807.jpg']
+
+--- Met ID 44805 (54.169): Horse and rider ---
+Date: early 8th century | Culture: China | Medium: Earthenware with three-color (sancai) glaze and pigment
+Dimensions: H. 15 in. (38.1 cm); W. 4 1/4 in. (10.8 cm); L. 13 1/4 in. (33.7 cm)
+Credit: Rogers Fund, 1954
+URL: https://www.metmuseum.org/art/collection/search/44805
+Primary Image: https://images.metmuseum.org/CRDImages/as/original/DP-42785-001.jpg
+Additional Images: ['https://images.metmuseum.org/CRDImages/as/original/DP-42785-002.jpg', 'https://images.metmuseum.org/CRDImages/as/original/DP-42785-003.jpg', 'https://images.metmuseum.org/CRDImages/as/original/DP-42785-004.jpg']
+
+--- Met ID 42124 (51.93a, b): Horse and female rider ---
+Date: 7th century | Culture: China | Medium: Unfired clay with pigment
+Dimensions: H. 14 1/4 in. (36.2 cm); L. 11 1/2 in. (29.2 cm)
+Credit: Fletcher Fund, 1951
+URL: https://www.metmuseum.org/art/collection/search/42124
+Primary Image: https://images.metmuseum.org/CRDImages/as/original/DT11858.jpg
+Additional Images: ['https://images.metmuseum.org/CRDImages/as/original/DP101382.jpg', 'https://images.metmuseum.org/CRDImages/as/original/h1_51.93.jpg']
+
+--- Met ID 44804 (23.180.7): Female musician with harp ---
+Date: late 7th century | Culture: China | Medium: Earthenware with pigment
+Dimensions: H. 5 7/8 in. (14.9 cm); W. 3 1/2 in. (8.9 cm); D. 3 1/8 in. (7.9 cm)
+Credit: Rogers Fund, 1923
+URL: https://www.metmuseum.org/art/collection/search/44804
+Primary Image: https://images.metmuseum.org/CRDImages/as/original/185582.jpg
+Additional Images: ['https://images.metmuseum.org/CRDImages/as/original/DP105144.jpg']
+
+--- Met ID 48539 (25.82.4): Female musician with harp ---
+Date: 6th–7th century | Culture: China | Medium: Earthenware with pigment
+Dimensions: H. 5 1/2 in. (14 cm); W. 4 1/2 in. (11.4 cm)
+Credit: Rogers Fund, 1925
+URL: https://www.metmuseum.org/art/collection/search/48539
+Primary Image: https://images.metmuseum.org/CRDImages/as/original/147978.jpg
+Additional Images: ['https://images.metmuseum.org/CRDImages/as/original/147981.jpg']
+
+--- Met ID 62991 (63.175.1): Camel with saddle bags ---
+Date: late 6th–7th century | Culture: China | Medium: Glazed earthenware with traces of pigment
+Dimensions: H. 14 7/8 in. (37.8 cm); W. 12 in. (30.5 cm); D. 8 in. (20.3 cm)
+Credit: Anonymous Gift, 1963
+URL: https://www.metmuseum.org/art/collection/search/62991
+Primary Image: https://images.metmuseum.org/CRDImages/as/original/178625.jpg
+
+--- Met ID 652152 (1977.683.59): (1) [Tag-e Bustan, Kermanshah] ---
+Date: 1840s-60s | Artist: Luigi Pesce (Italian, 1818-1891) | Medium: Albumen silver print
+isPublicDomain: true (CC0) | Credit: Gift of Charles K. and Irma B. Wilkinson, 1977
+URL: https://www.metmuseum.org/art/collection/search/652152
+Primary Image: https://images.metmuseum.org/CRDImages/ph/original/DP203018.jpg (3574x2942 px, showing the Sasanian royal boar-hunt stone relief with angular-harp boats at Taq-e Bostan)
+
+

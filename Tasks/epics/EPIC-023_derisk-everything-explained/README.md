@@ -1,6 +1,6 @@
 # EPIC-023 — De-risk AMN-14: Kiểm giả định qua tập thử đầu tiên `TOPIC-09` (ConMeoBietBoi)
 
-- **Status:** 🟡 In progress — đã xong `EPIC-023A` (`QG-1`, `QG-2`); đang mở `EPIC-023B` (Tầng 3 `03_DIRECTOR_BLUEPRINT.md` & `HG-1`)
+- **Status:** 🟡 In progress — đã xong `EPIC-023A` (`QG-1 v0.5`, `QG-2`); `long/vi` đã hoàn tất tái cấu trúc *Action-First* qua `HG-1` (`v0.3`), `QG-4` (`v0.3`) và `QG-5` (`v0.2`), chuẩn bị sang Tầng 6 (`write-storyboard`)
 - **Origin:** Owner, 2026-11-26: *"mo video ve chu de nay cho tui 'Tại sao xe mới mua lại cần chạy rô-đai?...'"* + chọn *"C"* ([D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), [SRC-483](../../../Docs/README.md#7-source-register))
 - **North star:** [Discover AMN-14](../../../Docs/Niches/AMN-14_Everything-Explained/Research/Discover.md) · [Niche.md](../../../Docs/Niches/AMN-14_Everything-Explained/Niche.md) · [Tầng 0 (`rules/`)](../../../Docs/Niches/AMN-14_Everything-Explained/rules/00_PROJECT_CONSTITUTION.md)
 - **Phases:** Charter: skipped — [D-157](../../../Docs/Decisions/D-157_open-amn14-everything-explained-discover.md) và [D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) đã đặt phạm vi · Discover: done (`EPIC-022`) · De-risk: written (tập thử `TOPIC-09` tại `Videos/chay-ro-dai-xe-moi-2026/`)
