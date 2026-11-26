@@ -14,4 +14,6 @@
 | **2.249 bản ghi Việt Nam tại Smithsonian NMAH** (áo, dép, xe đạp thồ...) | Smithsonian Open Access (`SRC-301`, `SRC-303`) | 2026-11-10 | Không có ảnh `CC0` công khai cho hiện vật hai bên chiến tranh (chỉ có 2 áp phích 1972 và súng vụ Kent State 1970); nhiều món nhập kho 2004, 2015 |
 | **Ảnh người khuân vác 1967 (`Trailporters.jpg`, JUSPAO)** | Wikipedia (`SRC-306`) | 2026-11-11 | Độ phân giải chỉ `477 × 326 px`, chưa kiểm được trang quyền gốc |
 | **Art Institute of Chicago Open Access API** | `api.artic.edu` | 2026-11-11 | Trả `HTTP 403 Forbidden` khi gọi tự động không qua trình duyệt (`SRC-321`) |
+| **Áo vịt kiểu Sogdiana (`1996.2`) & Bộ chén bạc (`1988.67`)** | Cleveland Open Access · `1996.2`, `1988.67` | 2026-11-26 | Chỉ có hồ sơ bán vào bảo tàng năm **1996** (Sara Tremayne, London) và **1988**, không có đường nguồn gốc trước `17/11/1970` |
+| **Ảnh scan cổ *Shōsō-in* trên Wikimedia** (`Glass Ewer Shosoin.jpg`, `LACQUERED EWER Shosoin.JPG`) | Wikimedia Commons (`Public Domain`) | 2026-11-26 | Độ phân giải nhỏ (`491×748 px`, `889×1446 px`), không đạt chuẩn phóng toàn màn hình `16:9` (`1920×1080 px`; chỉ cân nhắc lồng khung đối chiếu nhỏ nếu cần) |
 
