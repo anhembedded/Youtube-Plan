@@ -4,13 +4,13 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`)
 - **Định dạng:** Bản dài `16:9` <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Giọng kể & Nhịp độ Khóa theo Định dạng (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9 (0–30s xác nhận Title/Thumbnail <=80 từ · Conversational Tension ~80% + Climax ~20% · Re-hook mở câu hỏi mới ở mỗi điểm chuyển Sequence · tương phản nhịp sóng S/M/L trần 25 từ · thoát nhanh SEQ-05 <=35–50s)`
+- **Hồ sơ Giọng kể & Nhịp độ Khóa theo Định dạng (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9 · Track EN · thời lượng tự nhiên · giữ Packaging B và hướng HG-1`
 - **Ngôn ngữ:** Tiếng Anh <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-27 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟢 Pass (QG-5 — sẵn sàng cho phúc kiểm QG-7 & Owner duyệt lại HG-2) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
+- **Trạng thái:** 🟡 Pass F+ — đề xuất chỉnh có giới hạn, chờ Owner đọc và phúc kiểm các đoạn ảnh hưởng trước HG-2 <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 - **Căn cứ:** [Thiết kế Đạo diễn đã duyệt HG-1](../03_DIRECTOR_BLUEPRINT.md) (`VD-04`) · [Cấu trúc 16 nhịp QG-4](../04_STORY_ARCHITECTURE.md) · [Sổ Bằng chứng QG-2](../../02_SOURCE_DOSSIER.md)
 
 ---
@@ -29,16 +29,17 @@
 | **Pass E: Historiographical Neutrality** | Làm mềm `"held"` ở `B01`, thêm giả thuyết đo lường (`FRUS IV/360`), cân bằng vùng giữ vững (`An Giang` / miền Trung `I-06`), gắn nhãn khảo sát chiến tranh ở `B11` | `1,238` | `148–150 WPM` (`Chuck Miller`) | 2026-11-26 | Xác minh khớp `Evidence/`, giữ `0` lỗi `check_narration.py`. |
 | **Pass F: International Audience, Source Entailment & ESL Listening Audit (`D-160`)** | Xử lý triệt để 17 phát hiện phản biện độc lập: (1) bỏ sự kiện giả định *"rechecked after dark"* (`B01`), cấp đủ *First-Mention Context* (`1963`, `U.S.-backed South Vietnam`, `Viet Cong`, `Diệm & Nhu`, `Pentagon Papers`, `American aid mission`, chức danh Hilsman & giải nghĩa `"little Dienbienphus"`); (2) dời `77 → 27 hamlets attacked` (`6 → 11/1963`) xuống `B05`, nén `SEQ-01` còn `79` từ (`≤ 80` từ); (3) nêu đủ 2 nguyên nhân cứu viện ở `B03`; (4) sửa diễn giải biểu đồ `VA-35` đúng mốc lập `11/5/1963` của JCS (bỏ suy diễn ô lưới trống); (5) trình bày đủ 3 nhóm an ninh khảo sát USIA ở `B11`, sửa nhân quả ngày `9/3` vs `14/3/1964` ở `B12`, chuẩn hóa chủ thể Bến Tượng `B13` (`1` thiếu tướng), thêm `"fatally flawed"` ở `B14`, viết lại kết `B15` trả lời thẳng tiêu đề; (6) thay toàn bộ thành ngữ/tiếng lóng khó nghe bằng tiếng Anh nói trong sáng | `1,239` | `148–150 WPM` (`Chuck Miller`) | 2026-11-27 | Lập bảng `§2b AA-01..AA-12` (`0` lỗi `High` còn mở), xác minh `check_narration.py` `0 REVIEW` (`88` câu) và `SEQ-01` = `79` từ (`~33.5 s` cả khoảng lặng). |
 
-- **Tổng số từ bản hoàn thiện:** `1,239` từ *(trên `88` câu `B01–B15` Opening A theo bộ đếm `check_narration.py`; riêng `SEQ-01` = `79` từ `≤ 80` từ; không tính thẻ `Selected Sources` `10 s` + `End Screen` `10 s` hay Opening B đối chứng).*
-- **Thời lượng đọc dự kiến (`words ÷ WPM + khoảng lặng + nhịp giữ hình`):** Ở tốc độ thực tế `~148–150 WPM` của giọng *Chuck Miller* (`AMN-13 EN`), `1,239 ÷ 148 = 8:22` lời đọc thuần + `7.3 s` khoảng lặng (`1.5 + 1.8 + 2.0 + 2.0 s`) + `~10 s` nhịp giữ đồ họa/bản đồ + `20 s` thẻ kết (`B16`) = **`8:59`** (thời lượng tự nhiên ở nháp hiện tại — không bị ép trần/sàn phút theo [D-163](../../../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)); `SEQ-01` = **`~33.5 s`**, và đuôi `SEQ-05` = **`~43.9 s` (`≤ 50 s`)**.
-- **Tốc độ đọc tham chiếu (WPM):** `148–150 WPM` (mốc đo thực tế ElevenLabs *Chuck Miller*, trong dải `130–155 WPM` của `Profile B`).
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `16 14 13 19 6 11 5 22 14 11 15 5 21 10 14 5 16 15 5 21 10 20 7 16 15 7 19 14 18 5 21 19 6 15 14 16 7 19 21 5 23 22 7 11 23 5 19 10 22 6 21 17 7 17 5 18 20 6 14 21 6 23 9 18 6 15 15 8 5 24 13 21 22 12 7 23 6 20 6 20 20 7 25 23 14 19 6 20` (`88` câu, **`0` mục `REVIEW`**, `0` chuỗi `> 3` câu `M`/`L` liên tiếp; khớp `100%` với `15,797` ký tự trong `05b`).
+| **Pass F+: Cinematic polish có giới hạn** | B01–B02 mở bằng ảnh cổng có nguồn. B06 nén cách đọc biểu đồ. B15 trở lại cổng và phân biệt kiểm soát với ủng hộ. | `1,207` | `148–150 WPM` tham chiếu | 2026-11-27 | Giữ ba nhóm khảo sát, đối chứng vùng và Bến Tượng. Đo lại khi có giọng. |
+
+- **Tổng số từ Pass F+:** `1,207` từ đọc, `86` câu, Opening A `74` từ.
+- **Thời lượng dự kiến:** `482.8–489.3 s` đọc theo tốc độ tham chiếu `148–150 WPM`, chưa gồm khoảng lặng và thẻ kết. B06 `67` từ, dự kiến `28.6–29.0 s` gồm `1.8 s` nghỉ riêng, so với cửa sổ kịch bản `32 s`. B15 `63` từ. Khung thời gian storyboard và bản thu cũ cần đối chiếu lại khi dựng.
+- **Vector độ dài câu từ `check_narration.py`:** `17 10 13 19 6 9 5 22 14 11 15 5 21 10 14 5 16 15 5 21 10 20 7 16 15 7 19 18 12 10 14 13 14 16 7 19 21 5 23 22 7 11 23 5 19 10 22 6 21 17 7 17 5 18 20 6 14 21 6 23 9 18 6 15 15 8 5 24 13 21 22 12 7 23 6 20 6 20 20 7 25 23 15 14 14 20`.
 
 ### Hai Phương án Mở đầu cho Beat `B01` (`[RULE-05-ALTERNATIVES]`)
 
 | Phương án Mở đầu `B01` | Cách vào đề & Nối Packaging | Đánh đổi Giữ chân | Khuyến nghị |
 | :--- | :--- | :--- | :---: |
-| **Opening A *(Đề xuất — Nối thẳng Packaging B: Ngày vs. Đêm + Đủ bối cảnh người mới)*** | Mở ngay vào năm `1963` tại tỉnh Long An phía Nam Sài Gòn: ban ngày chính quyền miền Nam Việt Nam (được Mỹ hậu thuẫn) kiểm soát cổng làng với `219` ấp báo cáo hoàn thành tháng `9`, nhưng hai tháng sau ước tính chỉ còn `~45` ấp đạt chuẩn — dẫn thẳng tới câu hỏi *ai thực sự kiểm soát các làng này sau khi trời tối?* trong `79` từ (`~33.5 s`). | Xác nhận 100% lời hứa Title/Thumbnail (`Saigon Controlled the Day. Not the Night.`) trong `~33 s`, cấp đủ bối cảnh độc lập cho khán giả quốc tế chưa xem Tập 1–2 mà không bịa sự kiện kiểm tra đêm hay nhồi kép hai bộ thống kê. | 🟢 **Khuyến nghị** |
+| **Opening A (chọn)** | Ảnh cổng trong ấn phẩm Sài Gòn tại Long An, sau đó đặt số báo cáo tháng 9 cạnh ước tính cuối tháng 11. Câu hỏi ban đêm từ B02 nối Packaging B. | Cổng tạo neo thị giác sớm. Tách ảnh tư liệu, thời điểm báo cáo và giới hạn kiểm soát. | 🟢 **Khuyến nghị** |
 | **Opening B *(Dự phòng — Vào từ Biểu đồ Tháng 5/1963 của Lầu Năm Góc)*** | Mở bằng biểu đồ tháng `5/1963` của Bộ Quốc phòng Mỹ (`VA-35`: `~6.000` ấp hoàn thành tháng `4`, dự phóng `8.500` tháng `7`) làm bằng chứng lạc quan ở Washington, rồi kéo ngược về thực tế Long An `219 → ~45` cuối năm đó. | Tạo đối lập giấy tờ vs. thực địa sớm, nhưng làm lộ đinh thị giác `VA-35` của `SEQ-02/03` ngay từ đầu và chậm xác nhận hình ảnh *Ngày vs. Đêm* trên Thumbnail Packaging B. | ⚪ Dự phòng |
 
 - **Lời Opening B để đối chứng (không tính vào tổng từ lời đọc chính):**
@@ -49,17 +50,17 @@
 ## 2. Kịch bản Chi tiết từng Cảnh (Scene-by-Scene Script — Opening A)
 
 <!-- REQUIRED: SCENE_SCRIPT_BLOCKS -->
-<!-- RULE: Mọi câu khẳng định dữ kiện mang mã [F-n], [I-n], [H-n], [U-n] khớp 02_SOURCE_DOSSIER.md. Cấm bịa tâm lý [RED-03] & cấm Synthetic Event. Dùng <= 5-word Spoken Attribution Aliases cho [I-n]. SEQ-01 <= 80 từ. -->
+<!-- RULE: Mọi câu khẳng định dữ kiện mang mã [F-n], [I-n], [H-n], [U-n] khớp 02_SOURCE_DOSSIER.md. Cấm bịa tâm lý [RED-03] & cấm Synthetic Event. Quy nguồn ngắn và rõ. Kiểm thời lượng theo từng beat. -->
 
-### `SEQ-01` · Click-Promise Hook & Standalone Context · Day vs. Night (`0:00 – 0:33.5` · `79` từ `≤ 80`)
+### `SEQ-01` · Click-Promise Hook & Standalone Context · Day vs. Night (`0:00 – 0:33.5` · `74` từ, timing dự kiến)
 
 #### Beat `B01` (0:00 - 0:17.5) — Daytime Gates, Shrinking Standards
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-25k` `[T1-ARCHIVE]` (lồng khung `EP03_va25k_framed.png`, trạm gác cổng Long An ban ngày, nhãn `Long An · Feb 1963`) → `VA-24b` `[T2-ILLUSTRATIVE]` (cổng ấp & chòi canh + tựa `WHERE THEY STOOD · EPISODE III · WHO CONTROLLED THE VILLAGE?`) → đồ họa thanh tỷ lệ `EP03_gfx01` (`219 REPORTED` cuối tháng `9/1963` vs `~45 MET STANDARD` ước tính `30/11/1963`, không gán cảnh đi kiểm tra đêm).
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-25k` `[T1-ARCHIVE]` (lồng khung `EP03_va25k_framed.png`, trạm gác cổng Long An ban ngày, nhãn `Long An · official publication, Feb 1963`) → `VA-24b` `[T2-ILLUSTRATIVE]` (cổng ấp & chòi canh + tựa `WHERE THEY STOOD · EPISODE III · WHO CONTROLLED THE VILLAGE?`) → đồ họa thanh tỷ lệ `EP03_gfx01` (`219 REPORTED` cuối tháng `9/1963` vs `~45 MET STANDARD` ước tính `30/11/1963`, không gán cảnh đi kiểm tra đêm).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng điểm trầm nhẹ ở tựa tập (`SFX-12`), BGM dây trầm điềm tĩnh (`BGM-22`, `-24 dB`).
 - **Lời dẫn (Narration):**
   > [thoughtfully]
-  > In late nineteen sixty-three, South Vietnam's government still appeared to hold Long An province by day. [F-01][F-03]
-  > Just south of Saigon, officials reported two hundred nineteen fortified villages completed by September. [F-01][F-03]
+  > A nineteen sixty-three government publication shows a fortified hamlet gate in Long An, just south of Saigon. [F-01]
+  > By September, officials there reported two hundred nineteen hamlets complete. [F-01][F-03]
   > Two months later, a new estimate found only about forty-five still met standards. [F-03]
 
 #### Beat `B02` (0:17.5 - 0:33.5) — Standalone Context & Central Question *(gồm `1.5 s` Khoảng lặng 1)*
@@ -68,7 +69,7 @@
 - **Lời dẫn (Narration):**
   > Backed by the United States, Saigon fortified villages to protect farmers and separate them from communist Viet Cong guerrillas. [F-01][I-09]
   > Long An guarded Saigon's food supply. [F-03]
-  > If flags flew at noon, who controlled these villages after dark? [F-03][F-04][I-08]
+  > Beyond that gate, who controlled these villages after dark? [F-03][F-04][I-08]
 - **Ghi chú dựng (`video-retime`):** Ngắt giọng và nhạc, giữ `1.5 s` Room Tone `-36 dB` (`SFX-25`) ngay sau câu hỏi này trên `VA-17e`.
 
 ---
@@ -115,13 +116,11 @@
 - **Tín hiệu hình ảnh (Visual Cue):** `VA-35` `[T1-ARCHIVE]` (biểu đồ `TABLE 2` tháng `5/1963` của JCS trong *Pentagon Papers* PDF tr. 47: zoom đường liền đạt `~6.000` ấp tháng `4/1963`, trượt lên nét đứt dự phóng `8.500` ấp vào `1/7/1963`, kèm thẻ trích nhận định JCS `<0.2% overrun` ngày `11/5/1963` — **tuyệt đối không gắn nhãn ngừng báo cáo lên lưới trống**) → `VA-17e` (chòi canh sẩm tối kèm câu hỏi mở `FX-09`) → giữ cận trang `VA-35` trong `1.8 s` khoảng lặng.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng lật giấy nhẹ (`SFX-28`) khi mở `VA-35`; `BGM-22` rút hết nhường **`1.8 s` Khoảng lặng 2 (`SFX-25` `-36 dB`)**.
 - **Lời dẫn (Narration):**
-  > Yet earlier that year, briefings in Washington had painted a picture of rapid success. [F-02]
-  > A secret Defense Department study—later known as the Pentagon Papers—preserved a May nineteen sixty-three military chart. [F-02]
-  > Its solid line climbed fast. [F-02]
-  > Reported completions reached roughly six thousand fortified hamlets by April, with a dashed line projecting eight thousand five hundred by July. [F-02][SF-05]
-  > Because fewer than one percent had been overrun in battle, American military chiefs suggested villagers were finding peace inside. [F-02]
-  > Long An exposed a deeper question. [F-03][H-01]
-  > If night security could unravel so quickly, what were those rising completion counts actually measuring? [F-02][H-01]
+  > A May nineteen sixty-three chart in the Pentagon Papers, a secret Defense Department study, tracked the program's growth. [F-02]
+  > The solid line showed about six thousand hamlets reported complete by April. [F-02]
+  > The dashed line projected eight thousand five hundred by July. [F-02][SF-05]
+  > Military chiefs took the low share of hamlets overrun as a sign of security. [F-02]
+  > But what did a completion count tell you about who controlled a village? [F-02][F-03][H-01]
 - **Ghi chú dựng (`video-retime`):** Giữ `1.8 s` Room Tone `-36 dB` (`SFX-25`) trên trang biểu đồ `VA-35` trước khi sang `SEQ-03`.
 
 ---
@@ -234,9 +233,9 @@
 - **Tín hiệu hình ảnh (Visual Cue):** `VA-24b` `[T2-ILLUSTRATIVE]` (`00:05–00:18`, cổng ấp và chòi canh lúc chiều muộn khép vòng Ngày vs. Đêm của `S02`) → `EP03_gfx10` `[T4-EXPLANATORY]` (thẻ hành trình 3 câu hỏi bộ ba *The Strategic Hamlet Program*).
 - **Tín hiệu âm thanh (Audio Cue):** Cue nhạc kết tách riêng **`BGM-11`** (`-24 dB` → `-22 dB`) đỡ nhẹ dưới giọng đọc điềm tĩnh.
 - **Lời dẫn (Narration):**
-  > Saigon could count a village secured at noon without protecting its residents after dark. [F-03][F-04][I-03]
-  > Across contested parts of Long An and the delta, communist guerrillas governed the night as government defenses hollowed out. [F-03][I-01][I-06][I-08]
-  > Control belonged to whoever could stay. [F-04][I-07]
+  > Saigon could count a village as secure without being able to protect it after dark. [F-03][F-04][I-03]
+  > In parts of Long An, communist guerrillas could get through the gates after dark. [F-03][I-01][I-08]
+  > Getting through a gate did not tell you whom the people behind it supported. [I-07]
   > Episode One explores why this fortress strategy was built, and Episode Two follows daily life for families inside the wire. [I-09][I-11]
 
 #### Beat `B16` (8:50.5 - 9:10.5) — Selected Sources Card (`CH-9`) & End Screen *(không lời đọc)*
@@ -275,7 +274,9 @@
 
 ---
 
-## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
+## 3. Kết quả QG-5 của Pass F (lịch sử trước bản F+)
+
+Pass F+ chưa ký duyệt. Đối chiếu lại B01–B02, B06, B15 và các cue phụ thuộc trước khi thu hoặc dựng.
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
 - [x] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Nhật ký §1 ghi đủ các lượt viết từ `Pass A` → `Pass F` kèm ngày, số từ thực tế và ghi chú chỉnh sửa cụ thể.

@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-27
-- **Trạng thái:** 🟡 Đã đồng bộ kịch bản `Pass F` (`1,239` từ) · Chờ Owner duyệt [05_SCRIPT.md](05_SCRIPT.md) & phúc kiểm `QG-7` / `🔴 HG-2` trước khi thu lại các khối `B01..B15` bằng ElevenLabs *Chuck Miller*
+- **Trạng thái:** 🟡 Đồng bộ văn bản dự thảo Pass F+ (`1,207` từ). Chờ xác nhận bản lời và phúc kiểm các đoạn ảnh hưởng trước HG-2. Khung giờ là tham chiếu, cần đo lại theo bản thu.
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md)
 
 ---
@@ -78,8 +78,8 @@
 
 ```text
 [thoughtfully]
-In late nineteen sixty-three, South Vietnam's government still appeared to hold Long An province by day.
-Just south of Saigon, officials reported two hundred nineteen fortified villages completed by September.
+A nineteen sixty-three government publication shows a fortified hamlet gate in Long An, just south of Saigon.
+By September, officials there reported two hundred nineteen hamlets complete.
 Two months later, a new estimate found only about forty-five still met standards.
 ```
 
@@ -88,7 +88,7 @@ Two months later, a new estimate found only about forty-five still met standards
 ```text
 Backed by the United States, Saigon fortified villages to protect farmers and separate them from communist Viet Cong guerrillas.
 Long An guarded Saigon's food supply.
-If flags flew at noon, who controlled these villages after dark?
+Beyond that gate, who controlled these villages after dark?
 ```
 
 > `[video-retime · Khoảng lặng 1]: Chèn/giữ 1.5 s Room Tone (-36 dB, SFX-25) ngay sau B02 trên VA-17e.`
@@ -132,13 +132,11 @@ Hamlets attacked fell from seventy-seven in June to twenty-seven in November—b
 ### B06 · `2:23 – 2:55`
 
 ```text
-Yet earlier that year, briefings in Washington had painted a picture of rapid success.
-A secret Defense Department study—later known as the Pentagon Papers—preserved a May nineteen sixty-three military chart.
-Its solid line climbed fast.
-Reported completions reached roughly six thousand fortified hamlets by April, with a dashed line projecting eight thousand five hundred by July.
-Because fewer than one percent had been overrun in battle, American military chiefs suggested villagers were finding peace inside.
-Long An exposed a deeper question.
-If night security could unravel so quickly, what were those rising completion counts actually measuring?
+A May nineteen sixty-three chart in the Pentagon Papers, a secret Defense Department study, tracked the program's growth.
+The solid line showed about six thousand hamlets reported complete by April.
+The dashed line projected eight thousand five hundred by July.
+Military chiefs took the low share of hamlets overrun as a sign of security.
+But what did a completion count tell you about who controlled a village?
 ```
 
 > `[video-retime · Khoảng lặng 2]: Chèn/giữ 1.8 s Room Tone (-36 dB, SFX-25) ngay sau B06 trên trang biểu đồ VA-35.`
@@ -242,9 +240,9 @@ Yet because rushed building, corruption, and the coup distorted execution, the P
 ### B15 · `8:25 – 8:50.5`
 
 ```text
-Saigon could count a village secured at noon without protecting its residents after dark.
-Across contested parts of Long An and the delta, communist guerrillas governed the night as government defenses hollowed out.
-Control belonged to whoever could stay.
+Saigon could count a village as secure without being able to protect it after dark.
+In parts of Long An, communist guerrillas could get through the gates after dark.
+Getting through a gate did not tell you whom the people behind it supported.
 Episode One explores why this fortress strategy was built, and Episode Two follows daily life for families inside the wire.
 ```
 

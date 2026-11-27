@@ -11,7 +11,7 @@
 | | |
 | :--- | :--- |
 | **Mục đích** | Bản đặc tả duy nhất các thông tin nhận diện (Tên, Handle, Khẩu hiệu), thiết kế thị giác (Avatar, Banner, Watermark) và văn bản hồ sơ mô tả chuẩn để owner thiết lập kênh YouTube độc lập cho `AMN-13` ([D-089](../../../Decisions/D-089_amn13-own-channel.md)) |
-| **Khác biệt cốt lõi** | Kênh tài liệu lịch sử điện ảnh (*cinematic historical documentary*) bằng tiếng Anh hướng đến khán giả Mỹ/quốc tế, đối chiếu tài liệu giải mật Hoa Kỳ với thực tế mặt đất của người Việt Nam |
+| **Khác biệt cốt lõi** | **Cinematic Documentary × Investigative History × YouTube-native Pacing.** Người kể bình tĩnh, quan sát kỹ và điều tra lịch sử qua hồ sơ, không gian, lựa chọn và hệ quả con người. [CH-7](Editorial-and-Trust.md) · [D-167](../../../Decisions/D-167_amn13-investigative-cinematic-identity.md) |
 | **Hồ sơ hình ảnh** | Toàn bộ 4 tệp đồ họa Avatar, Banner, Watermark đã được kết xuất sẵn trong thư mục [`Art/`](Art/) |
 
 ---

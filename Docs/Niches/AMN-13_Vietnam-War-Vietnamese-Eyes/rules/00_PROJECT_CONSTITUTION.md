@@ -44,7 +44,7 @@
 
 ### 2.2. Nguyên tắc Phương pháp luận Bao trùm `[INV-01]` & Lời hứa Người xem `[INV-02]`
 - **`[INV-01]`:** *"We do not simplify the war to make it easier to judge. We examine the circumstances, decisions, experiences, and consequences that shaped it — and remain honest about what the evidence can and cannot tell us."*
-- **`[INV-02]` ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md), [D-166](../../../Decisions/D-166_amn13-cinematic-creative-direction.md)):** Mỗi phim trả lời một câu hỏi lịch sử bằng chứng cứ và kể theo bản sắc tài liệu điện ảnh của Where They Stood trên YouTube. Hướng sáng tạo cụ thể theo [CH-7](../Channel/Editorial-and-Trust.md#12-ch-7--lưỡi-dao-biên-tập--hai-hệ-thống-kể-chuyện).
+- **`[INV-02]` ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md), [D-166](../../../Decisions/D-166_amn13-cinematic-creative-direction.md)):** Mỗi phim trả lời một câu hỏi lịch sử bằng chứng cứ và kể theo bản sắc điều tra lịch sử bằng ngôn ngữ điện ảnh và nhịp kể phù hợp YouTube của Where They Stood ([D-167](../../../Decisions/D-167_amn13-investigative-cinematic-identity.md)). Hướng sáng tạo cụ thể theo [CH-7](../Channel/Editorial-and-Trust.md#12-ch-7--lưỡi-dao-biên-tập--hai-hệ-thống-kể-chuyện).
 
 ### 2.3. Ma trận Phân định Chủ thể và Phương pháp Tiếp cận
 | Thành tố | Bản chất | Ràng buộc biên tập | Hành vi bị cấm |

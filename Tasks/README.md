@@ -64,3 +64,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-013](backlog/TASK-013_layer3-creative-directing-upgrade.md) | Tầng 3 dùng bản sắc ngách, bằng chứng hình ảnh và hướng kể đã duyệt để giao việc cho Tầng 4–8. | P1 | ✅ Done (2026-11-27) |
 | [TASK-014](backlog/TASK-014_layer4-story-architecture-upgrade.md) | Tầng 4 giữ nguyên tám cột, kiểm quan hệ bằng chứng và bàn giao ngân sách lời từng beat. | P1 | ✅ Done (2026-11-27) |
 | [TASK-015](backlog/TASK-015_amn13-cinematic-creative-direction.md) | Ghi hướng điện ảnh của AMN-13 và chuyển công thức giữ chân thành mốc tham khảo. | P1 | ✅ Done (2026-11-27) |
+| [TASK-016](backlog/TASK-016_amn13-cinematic-refinement-and-credibility.md) | Hướng AMN-13 và dự thảo Tập 3 đã cập nhật, chờ bản công bố Tập 1 và 2 để kiểm độ tin cậy. | P1 | 🟡 In progress |

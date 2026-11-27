@@ -18,6 +18,8 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 - **Màu chữ phụ & Chú thích (Secondary Text):** Xám kim khí `#969BA3`.
 - **Màu nhấn ranh giới / biến cố (Alert / Highlight):** Đỏ thẫm `#c0392b` hoặc `#8b0000`.
 
+- **Bố cục và motif:** Ưu tiên chi tiết vật chất, tương quan không gian và việc đặt hồ sơ cạnh thực tế được ghi nhận. Mỗi lần lặp một hình hoặc âm nên giúp người xem thấy thêm một ý nghĩa. Chọn ký hiệu và âm sắc phù hợp với chủ đề, kể cả nếp sống, đất đai, căn nhà hoặc tài liệu hành chính. Xem CH-7 và [D-167](../../../Decisions/D-167_amn13-investigative-cinematic-identity.md).
+
 ### 1.2. Typography, Phụ đề, Vùng an toàn & Nhịp cắt theo Định dạng (`WORKFLOW-06 V3`)
 - **Khung hình chuẩn:** `16:9` (`1920×1080`) cho phim dài; `9:16` (`1080×1920`) cho Shorts/Reels.
 - **Vùng an toàn `9:16` (Profile A):** Giữ chủ thể chính (`FOCUS_Y`) và toàn bộ chữ/nhãn ngoài phụ đề trong khung thoáng **`top >= 12%` (`>= 230 px`), `bottom >= 28%` (`<= 1382 px`), `right >= 15%` (`<= 918 px`)** để không bị giao diện Shorts/Reels che khuất.
