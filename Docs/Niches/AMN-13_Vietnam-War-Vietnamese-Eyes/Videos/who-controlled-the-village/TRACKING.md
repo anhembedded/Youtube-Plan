@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Định dạng khóa:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — [D-163](../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md))
 - **Track & Ngôn ngữ chuẩn:** `Track EN (Channel/)` (`International-EN`, bản dài EN làm chuẩn); `Track VI (Channel-vi/)` rẽ ở Tầng 5–8 (`Domestic-VN` — 2D Comic AI Hybrid, [D-153](../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md))
-- **Trạng thái tổng thể:** 🟡 **Owner đã phê duyệt 🔴 `HG-2` (`VD-09`, `2026-11-27`) — Tầng 8 sẵn sàng, chờ Owner tạo `15` tệp giọng *Chuck Miller* mới (`SC-1..15`) bằng công cụ AI bên ngoài từ [05b_VOICE_PRODUCTION.md](long/en/05b_VOICE_PRODUCTION.md) §4 và đưa vào `long/en/produce/` để chạy `vidkit video-make VP-021_en`.**
+- **Trạng thái tổng thể:** 🟡 **Đã nạp đủ `15` tệp giọng *Chuck Miller* `Pass F+` (`SC-1..15.mp3` · `497.24 s` lời nói = `141.3 WPM`), nối `voice_en.wav` (`514.291 s` · `43.26 MiB`), căn phụ đề `subtitles_en.srt` (`154 captions`), và tạo & kiểm tra trực quan 3 ảnh thumbnail A/B/C (`photo-set/thumbnail_1..3.jpg`); tiến trình dựng bản cuối `vidkit video-make VP-021_en --quality final` đang chạy nền trước khi nghiệm thu `🔴 HG-3`.**
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Biến thể | `QG-3` / 🔴 `HG-1` | `QG-4` | `QG-5` | `QG-6` | `QG-7` | 🔴 `HG-2` | Dựng `vidkit` | 🔴 `HG-3` / `QG-8` |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` · `Track EN`)** | 🟢 [PASS HG-1 · `VD-04`](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS QG-4 · 16 nhịp](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS QG-5 · Bản A `Pass F+` (`05_SCRIPT.md`, đối chiếu Bản B tại `05_SCRIPT_D167_ALT.md`)](long/en/05_SCRIPT.md) | 🟢 [Pass (`62/62` khung + `preview_motion_76s.mp4` + `0` cờ HTML)](long/06_VISUAL_STORYBOARD.md) | 🟢 [PASS (QG-7 · 0 lỗi Critical/Major/Minor)](long/07_REVIEW_REPORT.md) | 🟢 Approved (`VD-09`) | 🟡 Chờ Owner nạp `15` tệp *Chuck Miller* mới (`SC-1..15`) từ AI bên ngoài vào `long/en/produce/` | 🟡 [Chờ bản dựng mới (`🔴 HG-3`)](long/en/08_FINAL_QC.md) |
+| **Bản dài EN (`long/en` · `Track EN`)** | 🟢 [PASS HG-1 · `VD-04`](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS QG-4 · 16 nhịp](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS QG-5 · Bản A `Pass F+` (`05_SCRIPT.md`, đối chiếu Bản B tại `05_SCRIPT_D167_ALT.md`)](long/en/05_SCRIPT.md) | 🟢 [Pass (`62/62` khung + `preview_motion_76s.mp4` + `0` cờ HTML)](long/06_VISUAL_STORYBOARD.md) | 🟢 [PASS (QG-7 · 0 lỗi Critical/Major/Minor)](long/07_REVIEW_REPORT.md) | 🟢 Approved (`VD-09`) | 🟡 Đã nạp `SC-1..15.mp3` + `voice_en.wav` + `subtitles_en.srt` + `thumbnail_1..3.jpg`; đang dựng `--quality final` (`VP-021_en`) | 🟡 [Đang chờ hoàn tất dựng cuối (`🔴 HG-3`)](long/en/08_FINAL_QC.md) |
 | **Bản dài VI (`long/vi` · `Track VI` D-153)** | ⚪ Dùng lõi `03`–`04` | ⚪ Dùng lõi `04` | ⚪ [Pending](long/vi/05_SCRIPT.md) | ⚪ Pending (`vi/06` 2D Comic) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ [Pending](long/vi/08_FINAL_QC.md) |
 
 ---
