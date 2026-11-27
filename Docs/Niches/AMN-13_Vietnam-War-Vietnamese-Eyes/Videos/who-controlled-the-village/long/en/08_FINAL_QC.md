@@ -7,8 +7,8 @@
 - **Hồ sơ Sản xuất & QC Khóa theo Định dạng (`ACTIVE_PRODUCTION_PROFILE`):** `Profile B: Long 16:9` (`1920×1080` · `0:00–0:30` Click-Promise khớp Title/Thumbnail · đổi màu BGM mỗi `~2–3 phút` + tách riêng cue nhạc kết `BGM-11` · `0` chuỗi thẻ chữ `FX-07` nối tiếp lặp thoại · `FX-17` `fit: "contain"` · tách phụ đề rời `*_CC_youtube.srt`)
 - **Track & Ngôn ngữ:** `Track EN (Channel/)` · Tiếng Anh <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-26 <!-- FORMAT: YYYY-MM-DD -->
-- **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`sha256_12: b52cb24a940c`, `16,565` frames, `552.167 s` / `9:12.17`, `198,413,280` bytes, `0` `c2pa`) · Phụ đề rời: `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt` (`163` dòng, `6` ngoại lệ CPS đã xác minh ranh giới khoảng lặng)
+- **Ngày lập:** 2026-11-27 *(Đã mở khóa Tầng 8 sau `HG-2` [`VD-09`] — chờ `15` tệp giọng *Chuck Miller* `Pass F+` từ AI bên ngoài để dựng lại `VP-021_en`)* <!-- FORMAT: YYYY-MM-DD -->
+- **Tệp xuất bản & Mã băm (`D-056`):** *(Các số đo `552.167 s` / `b52cb24a940c` bên dưới thuộc bản dựng `Pass E` cũ trước `VD-07`/`VD-08`; bản mới `Pass F+` sẽ cập nhật sau khi nhận đủ `15` tệp giọng ngoài & chạy `vidkit video-make VP-021_en --quality final`)*
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
 - **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 

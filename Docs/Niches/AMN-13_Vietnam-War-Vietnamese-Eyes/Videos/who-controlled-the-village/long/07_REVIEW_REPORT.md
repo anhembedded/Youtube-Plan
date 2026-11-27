@@ -177,10 +177,10 @@
 - [x] `[QG7-CRIT-5]` (`Role 4 & Role 5 Frame/Map Readability`): Đã xác minh sửa sạch `S38_preview.jpg` (`QUẢNG NGÃI` tách khỏi chân trang), `S36/S40_preview.jpg` (`->` rõ nét), `S46_preview.jpg` (`EP03_gfx08` bỏ `Phước Ngươn B`), `S43_preview.jpg` (`25% SILENT · NO ANSWER`), `S54_preview.jpg` (bỏ nhãn phụ thừa), `S62_preview.jpg` (sạch chữ giữ chỗ End Screen), `FX-03/FX-24` (`S19, S33, S57, S58`), và `7/7` bản đồ `FX-08` tự hiểu khi tắt tiếng.
 - [x] `[QG7-CRIT-6]` (`Niche Public Research Notes`): Toàn bộ số liệu và giới hạn chứng cứ (`< 0.2%`, 3 nhóm USIA, `35/41` & `6` tỉnh trưởng Long An, `~40%`/`90%` diện tích, bỏ số `85` Bến Tượng, `"case not proved"`) trong `long/en/publish/Episode-Research-Notes.md` khớp `02_SOURCE_DOSSIER.md` và `Evidence/`, sạch mã nội bộ.
 - [x] `[QG7-CRIT-7]` (`Niche Moving Preview`): Đã kiểm tra bản `preview_motion_76s.mp4` (`72.73 s`, `1920×1080`, `30 fps`, `h264/aac`, `-18.0 dB` mean / `-1.6 dB` peak) qua `ffprobe` và bảng tiếp xúc `l7_motion_sheet_v3.jpg` — đạt.
-- [ ] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Trình Gói Tiền kỳ `Pass F+` đã đạt **`🟢 PASS (QG-7)`** kèm [Trang Review HTML](en/06_VISUAL_STORYBOARD_review.html) để Owner Nathan Tran phê duyệt chính thức 🔴 **`HG-2`** trước khi thu lại giọng *Chuck Miller* và dựng bản cuối `VP-021_en`.
+- [x] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Trình Gói Tiền kỳ `Pass F+` đã đạt **`🟢 PASS (QG-7)`** kèm [Trang Review HTML](en/06_VISUAL_STORYBOARD_review.html) để Owner Nathan Tran phê duyệt chính thức 🔴 **`HG-2`** trước khi nhận 15 khối giọng *Chuck Miller* từ công cụ AI bên ngoài và dựng bản cuối `VP-021_en`.
 
 ### Quyết định của Hội đồng Phản biện (`QG-7 Verdict`)
-- **Kết luận của Hội đồng:** **`🟢 PASS (QG-7)`** *(Toàn bộ `DEF-01`..`DEF-04` đã được khắc phục và phúc kiểm đạt 100%; giữ nguyên lời thoại `Pass F+` `1,171` từ / `91` câu; đủ điều kiện trình Owner ký duyệt 🔴 `HG-2`)*.
+- **Kết luận của Hội đồng:** **`🟢 PASS (QG-7)`** *(Toàn bộ `DEF-01`..`DEF-04` đã được khắc phục và phúc kiểm đạt 100%; giữ nguyên lời thoại `Pass F+` `1,171` từ / `91` câu; đã được Owner phê duyệt `HG-2` ngày `2026-11-27`)*.
 - **Ngày ra quyết định:** `2026-11-27`
 
 ---
@@ -189,7 +189,7 @@
 
 <!-- REQUIRED: OWNER_HG2_BLOCK -->
 <!-- REQUIRED: HG2_HANDOFF -->
-- [ ] Phê duyệt Gói Tiền kỳ hoàn chỉnh (`Pass F+` Option A — Kịch bản `1,171` từ, Storyboard `62` shot sau khi vá `DEF-01..04`, Kế hoạch Âm thanh & Trang Review HTML) để mở khóa Tầng 8 (Thu/sinh lại 15 khối giọng *Chuck Miller* & Dựng lại bản cuối `VP-021_en`).
-- **Ý kiến chỉ đạo của Owner:** *(Chờ Owner phê duyệt)*
-- **Ngày duyệt:** *(Chờ Owner phê duyệt)*
+- [x] Phê duyệt Gói Tiền kỳ hoàn chỉnh (`Pass F+` Option A — Kịch bản `1,171` từ, Storyboard `62` shot sau khi vá `DEF-01..04`, Kế hoạch Âm thanh & Trang Review HTML) để mở khóa Tầng 8 (Owner xuất 15 khối giọng *Chuck Miller* từ AI bên ngoài theo [05b_VOICE_PRODUCTION.md](en/05b_VOICE_PRODUCTION.md) §4 & Dựng lại bản cuối `VP-021_en`).
+- **Ý kiến chỉ đạo của Owner:** `"Duyet, nhung vice se luon dc tui dung ban AI ben ngoai ma"` — Phê duyệt `HG-2`; giọng đọc tiếp tục do Owner tạo qua công cụ AI bên ngoài (`ElevenLabs Chuck Miller`) và nạp vào `long/en/produce/` để chạy quy trình dựng `vidkit` Tầng 8 (`VD-09`).
+- **Ngày duyệt:** `2026-11-27`
 - **Người duyệt:** Nathan Tran
