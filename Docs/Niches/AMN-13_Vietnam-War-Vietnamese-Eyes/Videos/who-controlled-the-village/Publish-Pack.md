@@ -6,8 +6,8 @@
 | **Kịch bản & Nghiên cứu** | [05_SCRIPT.md](long/en/05_SCRIPT.md) · [Episode-Research-Notes.md](long/en/publish/Episode-Research-Notes.md) | Đối chiếu [02_SOURCE_DOSSIER.md](02_SOURCE_DOSSIER.md) · gói chi tiết ở [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) |
 | **File video (`.mp4`)** | `produce/VP-021_en/build/who-controlled-the-village.mp4` | *(Bản cũ `552.167 s` / `sha256_12: b52cb24a940c` đang chờ thu âm lại 15 khối `Pass F+` & dựng lại `VP-021_en`)* |
 | **File phụ đề (`.srt`)** | `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt` | `163` dòng (`13,698` bytes) khớp bản thu, đã đổi tên chuẩn YouTube sidecar (`AX-10`) |
-| **Thumbnail (16:9)** | Đặc tả **3 mẫu A/B/C Test & Compare** trong [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) §5 | Chờ xuất ảnh `.jpg` vào `long/en/publish/photo-set/` trước khi đăng; chừa trống góc phải dưới (`9:12`) |
-| **Quy tắc an toàn AX** | Tránh che giao diện di động & ranh giới End Screen | Thẻ Nguồn Chọn lọc (`533–543 s` / `8:53–9:03`) tách khỏi YouTube End Screen (`543–552.17 s` / `9:03–9:12`); Title `< 60` ký tự (`AX-1`, `AX-7`); Caption dòng 1 `<= 90` ký tự (`AX-1`, `AX-8`, `D-029`, `SRC-204`); Pinned comment 2 đoạn (`AX-9`, `AX-8`, `AX-10`) |
+| **Thumbnail (16:9)** | Đặc tả **3 mẫu A/B/C Test & Compare** trong [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) §5 | Chờ xuất ảnh `.jpg` vào `long/en/publish/photo-set/` trước khi đăng; chừa trống góc phải dưới (`10 s` cuối) |
+| **Quy tắc an toàn AX** | Tránh che giao diện di động & ranh giới End Screen | Thẻ Nguồn Chọn lọc (`10 s`) tách riêng khỏi YouTube End Screen (`10 s` cuối · `8:35.2` @ `144 WPM` / `9:33.5` @ `140 WPM`); Title `< 60` ký tự (`AX-1`, `AX-7`); Caption dòng 1 `<= 90` ký tự (`AX-1`, `AX-8`, `D-029`, `SRC-204`); Pinned comment 2 đoạn (`AX-9`, `AX-8`, `AX-10`) |
 | **Trạng thái đăng & Quyền** | 🟡 **Chờ Owner kiểm điện thoại (`HG-3`), xuất 3 ảnh thumbnail, đẩy `Episode-Research-Notes.md`, tải Private -> Public** ([08_FINAL_QC.md](long/en/08_FINAL_QC.md)) | Trợ lý không tự đăng tải |
 
 ---

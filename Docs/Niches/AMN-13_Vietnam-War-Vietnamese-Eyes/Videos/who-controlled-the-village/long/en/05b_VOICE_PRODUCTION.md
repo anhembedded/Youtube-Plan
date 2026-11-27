@@ -258,5 +258,5 @@ Episode Two explores life inside the wire.
 
 ## 5. Kiểm tra Bản thu Thử (`Actual Audio Dry Run`)
 - [x] **Đã thực hiện *actual audio dry-run* cục bộ (`System.Speech` trên `15` khối `B01..B15`) kết hợp đối chuẩn tốc độ đo thực tế `Chuck Miller` (`144.0 WPM` qua `SC-1..15.mp3`):**
-  - Tổng đọc thuần *dry-run* offline = **`515.80 s`** (`136.2 WPM`) + `7.3 s` khoảng lặng + `20 s` thẻ kết = **`9:03.1`**; dự kiến ở tốc độ thực tế `Chuck Miller` (`144.0 WPM`) = **`8:35.2` (`515.22 s`)**; chuẩn `@140 WPM` trên `06` = **`9:18.0` (`558.0 s`)** có dự phòng sạch không tràn nhịp.
+  - Tổng đọc thuần *dry-run* offline = **`515.80 s`** (`136.2 WPM`) + `7.3 s` khoảng lặng + `20 s` thẻ kết = **`9:03.1`**; dự kiến ở tốc độ thực tế `Chuck Miller` (`144.0 WPM`) = **`8:35.2` (`515.22 s`)**; chuẩn `@140 WPM` trên `06` = **`9:33.5` (`573.5 s`)** có dự phòng sạch không tràn nhịp.
 - [ ] **Thu / sinh lại 15 khối `SC-1.mp3..SC-15.mp3` bằng giọng *Chuck Miller* (`D-055`)** từ §4 phía trên để đưa vào `long/en/produce/` và chạy `vidkit video-make VP-021_en --quality final`.

@@ -3220,7 +3220,7 @@
               "style": "accent"
             },
             {
-              "text": "Saigon → 6 Long An Chiefs → District paralysis",
+              "text": "Saigon -> 6 Long An Chiefs -> District paralysis",
               "style": "body"
             }
           ]
@@ -3367,8 +3367,8 @@
           "window": [
             101.0,
             113.0,
-            9.0,
-            15.6
+            8.8,
+            16.8
           ],
           "places": [
             {
@@ -3389,7 +3389,7 @@
               "name": "QUẢNG NGÃI (275/413)",
               "lon": 108.8,
               "lat": 15.12,
-              "side": "right",
+              "side": "left",
               "tier": "major"
             }
           ],
@@ -3584,7 +3584,7 @@
               "style": "accent"
             },
             {
-              "text": "Surrounded posts like Dien Bien Phu (1954) → arms risk",
+              "text": "Surrounded posts like Dien Bien Phu (1954) -> arms risk",
               "style": "body"
             }
           ]
@@ -4818,7 +4818,7 @@
               "lon": 106.4,
               "lat": 10.55,
               "radius_km": 42,
-              "label": "90% BELT",
+              "label": "",
               "colour": [
                 192,
                 57,
@@ -4830,7 +4830,7 @@
               "lon": 105.55,
               "lat": 10.0,
               "radius_km": 52,
-              "label": "DELTA BELTS",
+              "label": "",
               "colour": [
                 192,
                 57,

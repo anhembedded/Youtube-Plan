@@ -2,7 +2,7 @@
 
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`)
 - **Mục đích tài liệu:** Lưu giữ nguyên vẹn dự thảo `Pass F+` theo hướng *Cinematic gate motif* từ commit [`fe5a772b`](../../../../../../../Tasks/backlog/TASK-016_amn13-cinematic-refinement-and-credibility.md) ([D-167](../../../../../../Decisions/D-167_amn13-investigative-cinematic-identity.md)) cạnh bản **FINAL TARGETED POLISH — PASS F+** hiện đang kích hoạt trong [05_SCRIPT.md](05_SCRIPT.md) (`ba07e452`), để Owner (`Nathan Tran`) đối chiếu trực tiếp trước khi chạy Hội đồng Tầng 7 (`QG-7`).
-- **Trạng thái đối chiếu:** 🟡 **Chờ Owner chọn bản chốt cuối cùng** (Bản A, Bản B cho 4 beat `B01–B02, B06, B15`, hoặc phương án ghép motif cổng).
+- **Trạng thái đối chiếu:** 🟢 **Owner đã chốt chọn Bản A ([`05_SCRIPT.md`](05_SCRIPT.md) · *FINAL TARGETED POLISH*)** ngày 2026-11-27; Bản B (`fe5a772b`) được lưu lại làm hồ sơ đối chiếu lịch sử ([D-167](../../../../../../Decisions/D-167_amn13-investigative-cinematic-identity.md)).
 
 ---
 
