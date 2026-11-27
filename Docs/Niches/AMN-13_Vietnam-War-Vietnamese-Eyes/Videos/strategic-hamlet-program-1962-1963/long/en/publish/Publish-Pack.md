@@ -27,7 +27,9 @@
 
 ## 1. Tiêu đề Video (Title Candidates — ≤ 60 ký tự, `AX-1`, `AX-7`)
 
-- **Lựa chọn 1 (Ưu tiên — Story Gap, 51 ký tự):**
+> **Ghi chú chọn mặc định theo *Minimum Necessary Differentiation*:** Để ưu tiên cụm tìm kiếm đại trà (*Search* — `"Strategic Hamlet Program"`), **Lựa chọn 3 (`The Strategic Hamlet Program (1962–1963)`)** là tiêu đề tự nhiên và rõ nhất; **Lựa chọn 1–2** giữ để chạy *Test & Compare* đối chứng trên Browse/Suggested.
+
+- **Lựa chọn 1 (Slot 1 · tương phản số liệu, 51 ký tự):**
 ```text
 3,353 Hamlets Reported. Only 600 Passed Inspection.
 ```

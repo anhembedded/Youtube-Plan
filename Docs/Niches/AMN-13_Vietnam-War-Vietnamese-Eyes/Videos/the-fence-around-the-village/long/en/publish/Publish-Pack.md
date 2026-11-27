@@ -34,9 +34,9 @@ What Living Inside a Strategic Hamlet Meant (1962–64)
 ```text
 Locked In at Sunset: Daily Life Inside Strategic Hamlets
 ```
-- **Lựa chọn 3 (Nghịch lý tre & hàng rào + Ghép Slot 3, 58 ký tự):**
+- **Lựa chọn 3 (Chuẩn tìm kiếm + đối chiếu tre/hàng rào · Slot 3, 56 ký tự):**
 ```text
-They Turned Over Their Bamboo for a Fence That Rotted Fast
+Why Village Bamboo Fences Failed in South Vietnam (1962)
 ```
 
 ---
@@ -151,7 +151,7 @@ Full citations and scope limits are in the Episode Research Notes in the descrip
 | :---: | :--- | :--- | :--- |
 | **Slot 1 (A — Mặc định)** | `What Living Inside a Strategic Hamlet Meant (1962–64)` | [PROTECT OR IMPRISON?](./thumbnail_1_protect-or-imprison.jpg) | Kế thừa Slot 1 Tập 1: huy hiệu đỏ `STRATEGIC HAMLETS · 1963`, chữ trắng + ô vàng `OR` + đỏ `IMPRISON?`, thẻ tài liệu giấy ngà `OFFICIAL WARNING · P. 13` (`"PROTECT THEM"` $\rightarrow$ `"FELT IMPRISONED"`) trên nền ảnh kiểm giấy Long An `VA-25k`. |
 | **Slot 2 (B — Nhịp khóa cổng)** | `Locked In at Sunset: Daily Life Inside Strategic Hamlets` | [ONE GATE. 12 HOURS.](./thumbnail_2_shut-at-six-pm.jpg) | Kế thừa Slot 2 Tập 1: cổng tháp canh *"ẤP CHIẾN LƯỢC"* (`VA-24b`) nhuộm sepia bên trái, chữ đại trắng & vàng `ONE GATE. / 12 HOURS.` (`SHUT AT 6 PM · OPEN AT 6 AM`) bên phải, góc phải dưới sạch hoàn toàn. |
-| **Slot 3 (C — Chia đôi Xé giấy)** | `They Turned Over Their Bamboo for a Fence That Rotted Fast` | [3 YEARS vs < 1 YEAR](./thumbnail_3_3-years-to-grow-1-to-rot.jpg) | Kế thừa Slot 3 Tập 1: đường xé giấy dọc chia hai thái cực giữa ảnh nông dân làm hàng rào tre `VA-25e` (`3 YEARS`) và ảnh khu tái định cư `VA-25d` (`< 1 YEAR`). |
+| **Slot 3 (C — Chia đôi Xé giấy)** | `Why Village Bamboo Fences Failed in South Vietnam (1962)` | [3 YEARS vs < 1 YEAR](./thumbnail_3_3-years-to-grow-1-to-rot.jpg) | Kế thừa Slot 3 Tập 1: đường xé giấy dọc chia hai thái cực giữa ảnh nông dân làm hàng rào tre `VA-25e` (`3 YEARS`) và ảnh khu tái định cư `VA-25d` (`< 1 YEAR`). |
 
 - **Bản mặc định thư mục publish:** [thumbnail_16x9.jpg](./thumbnail_16x9.jpg) (đồng bộ Slot 1).
 - **Kho lưu trữ gốc `photo-set/`:** Đã lưu đủ 3 biến thể + `thumbnail_16x9.jpg` tại [`photo-set/`](../../../photo-set/).

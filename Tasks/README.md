@@ -58,12 +58,12 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-007](backlog/TASK-007_work-before-after-ai.md) | Sàng lọc chủ đề nghề trước và sau AI | P1 | ✅ Done (2026-11-03) |
 | [TASK-008](backlog/TASK-008_open-strategic-hamlet-video.md) | Tập 1 đã viết lại storyboard cả tập; chờ dựng đoạn giữa để review. | P2 | 🟡 In progress |
 | [TASK-009](backlog/TASK-009_ai-narration-delivery-cues.md) | System prompt Tầng 5 dùng chung quy định sắc thái, nhịp nghỉ và bản chép cho giọng AI. | P2 | ✅ Done (2026-11-22) |
-| [TASK-010](backlog/TASK-010_strategic-hamlet-episode-2-fence-around-village.md) | Đã qua `QG-7` & `HG-2` (`VD-07`), mở Tầng 8. Chờ file giọng EN & `.srt` từ Owner để dựng `VP-015_en`. | P2 | 🟡 In progress |
+| [TASK-010](backlog/TASK-010_strategic-hamlet-episode-2-fence-around-village.md) | Đã dựng `VP-016_en` (`426.77 s`, `d2f4d2c675b2`) & đủ `Publish-Pack`; chờ Owner kiểm điện thoại (`HG-3`) và tải Private → Public. | P2 | 🟡 In progress |
 | [TASK-011](backlog/TASK-011_p2-series-ledger-cost-and-analytics-feedback.md) | Mở rộng P2 cho hệ thống 3×8 sau pilot: `SERIES_CONTENT_LEDGER`, theo dõi chi phí sản xuất và vòng lặp Analytics về Tầng 0–1 (`D-161`). | P2 | 🔵 Backlog |
 | [TASK-012](backlog/TASK-012_p2-evidence-reuse-dedup-and-effort-tracking.md) | Mở rộng P2 cho Tầng 2 sau pilot: tái sử dụng/khử trùng lặp nguồn liên tập, theo dõi effort nghiên cứu và kiểm toán truyền siêu dữ liệu hạ nguồn (`D-162`). | P2 | 🔵 Backlog |
 | [TASK-013](backlog/TASK-013_layer3-creative-directing-upgrade.md) | Tầng 3 dùng bản sắc ngách, bằng chứng hình ảnh và hướng kể đã duyệt để giao việc cho Tầng 4–8. | P1 | ✅ Done (2026-11-27) |
 | [TASK-014](backlog/TASK-014_layer4-story-architecture-upgrade.md) | Tầng 4 giữ nguyên tám cột, kiểm quan hệ bằng chứng và bàn giao ngân sách lời từng beat. | P1 | ✅ Done (2026-11-27) |
 | [TASK-015](backlog/TASK-015_amn13-cinematic-creative-direction.md) | Ghi hướng điện ảnh của AMN-13 và chuyển công thức giữ chân thành mốc tham khảo. | P1 | ✅ Done (2026-11-27) |
-| [TASK-016](backlog/TASK-016_amn13-cinematic-refinement-and-credibility.md) | Hướng AMN-13 và dự thảo Tập 3 đã cập nhật, chờ bản công bố Tập 1 và 2 để kiểm độ tin cậy. | P1 | 🟡 In progress |
+| [TASK-016](backlog/TASK-016_amn13-cinematic-refinement-and-credibility.md) | Hướng AMN-13, bản final Tập 3 (`90e3caeb2012`) & kiểm MP4 cục bộ Tập 1–2 đã xong; còn chờ URL YouTube công bố của Tập 1–2. | P1 | 🟡 In progress |
 | [TASK-017](backlog/TASK-017_layer5-scriptwriting-refinement.md) | Ba lượt viết theo giọng ngách, khớp bản lời và bàn giao timing theo tình trạng đo thực. | P1 | ✅ Done (2026-11-27) |
 | [TASK-018](backlog/TASK-018_layer6-visual-and-sonic-craft.md) | Dùng mạch hình và âm theo ý đồ ngách, xác minh tài sản, preview và bàn giao. | P1 | ✅ Done (2026-11-27) |
