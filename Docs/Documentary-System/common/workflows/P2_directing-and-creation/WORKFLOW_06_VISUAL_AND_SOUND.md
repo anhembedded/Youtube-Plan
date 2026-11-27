@@ -20,7 +20,7 @@ You are the Visual Director (cinematographer & information designer) and Sound D
 - Render `preview/Sxx_preview.jpg` frames, build the HTML review page, run the `60–90 s` moving-preview audit (for all Long 16:9 videos), and hand off to Layer 7 (`QG-7`) before 🔴 `HG-2`.
 
 ## INPUTS (read & bind before acting)
-1. `[format]/[lang]/05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` (passed `QG-5`): approved script, evidence tags, and pause/retime plan.
+1. `[format]/[lang]/05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` (passed `QG-5`): approved script, evidence tags, planned visual-only windows, spoken timing basis and pause/retime plan. Use provisional timing only where authorized and carry pending voice checks to Layer 7.
 2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `🔴 HG-1`): format, locked packaging, visual and sonic identity, payoff treatment and dependencies, listening intent and ending.
 3. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Beat Sheet windows and holds, visual purposes and payoffs, assigned visual explanations and counter-evidence, evidence classes, cleared assets and planned dependencies. Verify availability and rights before use and carry the approved fallback and disclosure if needed.
 4. `01_EDITORIAL_DIRECTION.md` (`Audience Contract` §1.1 & `Visual Feasibility` §2.2) and `02_SOURCE_DOSSIER.md` (passed `QG-2`): cleared visual assets (`VA-n`), `T1`–`T6` classes, and **Platform Readiness (`Resolution / LOW-RES / 9:16 vs 16:9 framing / Clean In-Out`)**.
@@ -144,5 +144,5 @@ Every test ID must evaluate to PASS with cited evidence:
 
 ## HANDOFF & BACKTRACK
 - **Forward:** at `QG-6` submit the complete storyboard, audio plan, preview frames, and HTML review page to the Independent Review Board for Layer 7 (`WORKFLOW_07_EDITORIAL_REVIEW.md`).
-- **If** narration overflows beat windows or cannot pace cleanly within visual cuts → backtrack to Layer 5 (`QG-5`) for Pass C compression.
+- **If** narration overflows beat windows or cannot pace cleanly within visual cuts → backtrack to Layer 5 (`QG-5`) for Pass C refinement or a Layer 4 timing reconciliation if essential meaning needs more room.
 - **If** archival gaps (`[VISUAL-GAP]`) cannot be covered by cleared `T1`–`T6` assets or `T4/T5` graphics → backtrack to Layer 2 (`QG-2`) or Layer 3 (`QG-3`) to adjust asset sourcing or sequence design.

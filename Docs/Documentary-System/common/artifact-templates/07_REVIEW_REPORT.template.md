@@ -40,7 +40,7 @@
 - **Cầu nối Packaging → Mở đầu:** [Dẫn beat/shot cho thấy lời hứa đã duyệt được thực hiện và đủ ngữ cảnh.]
 - **Tiến triển và payoff:** [Dẫn beat cho thấy người xem hiểu thêm gì và lý do đi tiếp.]
 - **Giọng kể và nhịp:** [Đối chiếu lời thoại thực tế với giọng ngách và trải nghiệm nghe đã duyệt.]
-- **Phúc kiểm Giả định Khán giả & Chứng cứ (`AA-01`..`AA-24`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) theo `Audience Contract` (`01` §1.1) & `AX`:** [Đánh giá độc lập tách bạch khỏi `AX` / Retention / Editorial, đối chiếu với `Channel/Subject Familiarity` & `Prior Knowledge Floor/Ceiling`; dẫn các dòng `Beat/Câu` (`AA-01..21`), kiểm khớp thời lượng từng Beat (`AA-23`), đồng bộ Pass Log (`AA-22`), kiểm `AA-07`/`AA-24` trên `preview/` và kiểm `Mandatory Counter-Evidence` (`01` §5) không bị bỏ sót]
+- **Phúc kiểm Giả định Khán giả & Chứng cứ (`AA-01`..`AA-24`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) theo `Audience Contract` (`01` §1.1) & `AX`:** [Đánh giá độc lập tách bạch khỏi `AX` / Retention / Editorial, đối chiếu với `Channel/Subject Familiarity` & `Prior Knowledge Floor/Ceiling`; dẫn các dòng `Beat/Câu` (`AA-01..21`), kiểm khớp thời lượng từng Beat (`AA-23`), đối chiếu đúng bản lời trong `05` và `05b` cùng Pass Log (`AA-22`), kiểm `AA-07`/`AA-24` trên `preview/` và kiểm `Mandatory Counter-Evidence` (`01` §5) không bị bỏ sót]
 
 ### Vai 3: Người bảo vệ Tầm nhìn Đạo diễn & Bản đồ Khoảng lặng (Director Vision & Silence Guardian)
 <!-- REQUIRED: VISION_GUARDIAN_REPORT -->
@@ -52,7 +52,7 @@
 <!-- REQUIRED: PRODUCTION_VIABILITY_REPORT -->
 - **Kiểm tra trực tiếp `preview/Sxx_preview.jpg` (4 tiêu chí F-1..F-4) & `Platform Readiness`:** [Trích dẫn ít nhất 2–3 shot tiêu biểu đã soi; xác nhận không dùng ảnh `LOW-RES` làm hero shot toàn khung mà thiếu xử lý `T3`/`contain`]
 - **Kiểm tra tắt tiếng:** [Cửa mở Short và bản đồ FX-08 đọc được theo mục đích thiết kế, trong vùng an toàn.]
-- **Các hạng mục ghi nhận `chờ giọng` / `chờ dựng` cho Tầng 8:** [Liệt kê rõ các thông số sẽ đo trên file thu thật và bản render cuối]
+- **Các hạng mục ghi nhận `chờ giọng` / `chờ dựng` cho Tầng 8:** [Ghi rõ mục được phép bàn giao, trạng thái nghe và đo, tầng chịu trách nhiệm, bằng chứng cần thu và hành động nếu không đạt]
 
 ### Vai 5: Chuyên viên Chính sách Nền tảng, Bản quyền & Chống Slideshow (Platform Policy, Rights & Anti-Slideshow Specialist)
 <!-- REQUIRED: POLICY_COPYRIGHT_REPORT -->
