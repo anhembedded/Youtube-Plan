@@ -4,11 +4,11 @@
 | :--- | :--- | :--- |
 | **Video ID** | `VP-021_en` | Tập 3 bản dài 16:9 tiếng Anh (*Where They Stood: Vietnam War*), đồng bộ theo `Pass F+` (`1,171` từ, `8:35.2` @ `144.0 WPM` đo thực tế / `9:03.1` theo *audio dry-run*, `D-163`), AI voice (`Chuck Miller` · `D-141`, `D-142`) |
 | **Kịch bản & Nghiên cứu** | [05_SCRIPT.md](long/en/05_SCRIPT.md) · [Episode-Research-Notes.md](long/en/publish/Episode-Research-Notes.md) | Đối chiếu [02_SOURCE_DOSSIER.md](02_SOURCE_DOSSIER.md) · gói chi tiết ở [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) |
-| **File video (`.mp4`)** | `produce/VP-021_en/build/who-controlled-the-village.mp4` | *(Bản cũ `552.167 s` / `sha256_12: b52cb24a940c` đang chờ thu âm lại 15 khối `Pass F+` & dựng lại `VP-021_en`)* |
-| **File phụ đề (`.srt`)** | `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt` | `163` dòng (`13,698` bytes) khớp bản thu, đã đổi tên chuẩn YouTube sidecar (`AX-10`) |
-| **Thumbnail (16:9)** | Đặc tả **3 mẫu A/B/C Test & Compare** trong [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) §5 | Chờ xuất ảnh `.jpg` vào `long/en/publish/photo-set/` trước khi đăng; chừa trống góc phải dưới (`10 s` cuối) |
-| **Quy tắc an toàn AX** | Tránh che giao diện di động & ranh giới End Screen | Thẻ Nguồn Chọn lọc (`10 s`) tách riêng khỏi YouTube End Screen (`10 s` cuối · `8:35.2` @ `144 WPM` / `9:33.5` @ `140 WPM`); Title `< 60` ký tự (`AX-1`, `AX-7`); Caption dòng 1 `<= 90` ký tự (`AX-1`, `AX-8`, `D-029`, `SRC-204`); Pinned comment 2 đoạn (`AX-9`, `AX-8`, `AX-10`) |
-| **Trạng thái đăng & Quyền** | 🟡 **Chờ Owner kiểm điện thoại (`HG-3`), xuất 3 ảnh thumbnail, đẩy `Episode-Research-Notes.md`, tải Private -> Public** ([08_FINAL_QC.md](long/en/08_FINAL_QC.md)) | Trợ lý không tự đăng tải |
+| **File video (`.mp4`)** | `produce/VP-021_en/build/who-controlled-the-village.mp4` | `1920×1080`, `30 fps`, `h264/aac`, `16,009` frames, `533.633 s` / `8:53.63`, `185,991,315` bytes (`177.38 MiB`), `sha256_12: 043c62bb16fd`, `-14.5 LUFS` / `-1.4 dBTP`, `0` `c2pa` |
+| **File phụ đề (`.srt`)** | `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt` | `154` captions (`13,222` bytes) khớp `--clips` (`SC-1..15.mp3`), đã đổi tên chuẩn YouTube sidecar (`AX-10`) |
+| **Thumbnail (16:9)** | Bộ **3 mẫu A/B/C Test & Compare** (`photo-set/thumbnail_1..3.jpg` & `thumbnail_16x9.jpg`) trong [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) §5 | Đã xuất đủ 3 ảnh `.jpg` trong `long/en/publish/photo-set/`; chừa trống góc phải dưới (`10 s` cuối) |
+| **Quy tắc an toàn AX** | Tránh che giao diện di động & ranh giới End Screen | Thẻ Nguồn Chọn lọc (`8:35–8:45`, `10 s`) tách riêng khỏi YouTube End Screen (`8:45–8:53.63`, `~8.6 s` cuối); Title `< 60` ký tự (`AX-1`, `AX-7`); Caption dòng 1 `<= 90` ký tự (`AX-1`, `AX-8`, `D-029`, `SRC-204`); Pinned comment 2 đoạn (`AX-9`, `AX-8`, `AX-10`) |
+| **Trạng thái đăng & Quyền** | 🟡 **Chờ Owner kiểm điện thoại (`HG-3`), đẩy `Episode-Research-Notes.md` lên kho công khai, tải Private -> Public** ([08_FINAL_QC.md](long/en/08_FINAL_QC.md)) | Trợ lý không tự đăng tải |
 
 ---
 

@@ -2,11 +2,11 @@
 
 <!-- SCHEMA: PUBLISH_PACK_V1 -->
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`, `VP-021_en`)
-- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — `D-163`, ước tính cơ sở `8:35` @ `144.0 WPM` đo thực tế / `9:03` theo *audio dry-run*, chờ thu âm lại `VP-021_en` & chốt sau `HG-2`)
+- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — `D-163`, bản cuối `533.633 s` / `8:53.63`, AI voice *Chuck Miller* `Pass F+` · `15` khối `SC-1..15.mp3`)
 - **Track & Ngôn ngữ:** `Track EN (Channel/)` · Tiếng Anh (English)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-27
-- **Tệp video khóa phiên bản:** *(Bản cũ `VP-021_en` `552.167 s` đang chờ thu âm lại 15 khối `Pass F+` & dựng lại)*
+- **Tệp video khóa phiên bản:** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`1920×1080`, `30 fps`, `h264/aac`, `16,009` frames, `533.633 s` / `8:53.63`, `185,991,315` bytes / `177.38 MiB`, `sha256_12: 043c62bb16fd`, `-14.5 LUFS` / `-1.4 dBTP`, `0` `c2pa`) + phụ đề rời `who-controlled-the-village_CC_youtube.srt` (`154` captions / `13,222` bytes)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---
@@ -55,21 +55,21 @@ Saigon Controlled the Day. Not the Night.
 
 In late 1963, South Vietnam's U.S.-backed government appeared to hold Long An province by day, reporting 219 completed Strategic Hamlets just south of Saigon. Two months later, a new estimate found only about 45 still met program standards—while hamlets attacked across the province had fallen from 77 in June to 27 in November because, U.S. official Earl Young argued, so few remained worth attacking. Drawing on declassified U.S. State and Defense records, South Vietnamese archive files from National Archives Center II, and Vietnamese historical studies, this episode examines who actually controlled rural villages when darkness fell.
 
-CHAPTERS *(cập nhật lại theo timeline Pass F+ @144 WPM đo thực tế; khớp chính xác lần cuối theo waveform thu âm)*
+CHAPTERS
 0:00 - Daytime Gates, Nighttime Collapse
-0:30 - The After-Dark Relief Order
-1:03 - Behind the Fences
-1:35 - Fewer Attacks, Less Security (77 to 27)
-2:10 - What Washington Saw (May 1963 Chart)
-2:43 - More Than One Explanation
-3:24 - Saigon's Own November 1963 Audit
-4:03 - Leadership Without Direction
-4:38 - Different Places, Different Outcomes
-5:20 - What the Long An Families Said
-5:53 - New Life Hamlets and 1964
-6:25 - Returning Home at Bến Tượng
-7:09 - "Case Not Proved"
-7:54 - Holding a Village vs. Winning Support & Sources
+0:34 - The After-Dark Relief Order
+1:06 - Behind the Fences
+1:39 - Fewer Attacks, Less Security (77 to 27)
+2:17 - What Washington Saw (May 1963 Chart)
+2:49 - More Than One Explanation
+3:31 - Saigon's Own November 1963 Audit
+4:15 - Leadership Without Direction
+4:51 - Different Places, Different Outcomes
+5:34 - What the Long An Families Said
+6:09 - New Life Hamlets and 1964
+6:44 - Returning Home at Bến Tượng
+7:27 - "Case Not Proved"
+8:14 - Holding a Village vs. Winning Support & Sources
 
 SOURCES & RESEARCH
 
