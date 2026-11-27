@@ -260,12 +260,33 @@ class TestAspectRatioRule(unittest.TestCase):
 
 
 class TestMapContentRule(unittest.TestCase):
+    def test_regression_static_orientation_map_has_context(self):
+        """VK-28, D-169 (2026-11-27): a static map with its own title and labels is not empty."""
+        plate = MapPlate((0.0, 8.0), (103.0, 108.0, 17.0, 21.0), title="Two observation points",
+                         places=[("North site", 104.0, 20.0), ("South site", 106.0, 18.0)])
+        s = scene([plate], Composition(480, 270, 10, 8.0))
+        self.assertFalse(plate.moving)
+        self.assertEqual(MapContentRule().check(s), [])
+
     def test_empty_map_longer_than_three_seconds_is_reported(self):
         plate = MapPlate((0.0, 4.0), (103.0, 108.0, 17.0, 21.0), title="Empty")
         s = scene([plate], Composition(480, 270, 10, 4.0))
         found = MapContentRule().check(s)
         self.assertEqual(len(found), 1)
         self.assertEqual(found[0].code, "LINT-MAP-EMPTY")
+
+    def test_bare_place_pins_without_purpose_are_reported(self):
+        plate = MapPlate((0.0, 8.0), (103.0, 108.0, 17.0, 21.0), places=[("Site", 104.0, 20.0)])
+        s = scene([plate], Composition(480, 270, 10, 8.0))
+        self.assertEqual([finding.code for finding in MapContentRule().check(s)], ["LINT-MAP-EMPTY"])
+
+    def test_titled_map_requires_nonblank_labels_or_explanatory_text(self):
+        for subtitle, expected in (("", ["LINT-MAP-EMPTY"]), ("North of the estuary", [])):
+            with self.subTest(subtitle=subtitle):
+                plate = MapPlate((0.0, 8.0), (103.0, 108.0, 17.0, 21.0), title="Orientation",
+                                 subtitle=subtitle, places=[("  ", 104.0, 20.0)])
+                s = scene([plate], Composition(480, 270, 10, 8.0))
+                self.assertEqual([finding.code for finding in MapContentRule().check(s)], expected)
 
     def test_map_with_route_or_cards_is_clean(self):
         with_route = MapPlate((0.0, 4.0), (103.0, 108.0, 17.0, 21.0), route=[(104.0, 18.0), (106.0, 19.0)])

@@ -4,7 +4,7 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Phân cảnh Khóa theo Định dạng (`ACTIVE_STORYBOARD_PROFILE`):** [`Profile A: Short 9:16 (nhịp 1.5–3.5s ở 0–15s đầu & 3–5s ở thân bài · không giữ hình tĩnh >3.5s · Safe Zone top >=12%, bottom >=28%, right >=15%)` / `Profile B: Long 16:9 · Natural Runtime (nhịp 4–10s/shot co giãn tự nhiên theo độ dài nội dung, gom theo Sequence · cấm >2 thẻ chữ FX-07 liên tiếp · bắt buộc kiểm tra 60–90s Moving Preview)`]
+- **Hồ sơ Phân cảnh (`ACTIVE_STORYBOARD_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9 · Natural Runtime`. Ghi khung, nền tảng, lớp UI đích và yêu cầu ngách.]
 - **Ngôn ngữ kịch bản gốc (Baseline Language):** {{LANG_ROLE}} <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
@@ -16,21 +16,12 @@
 
 ## 1. Nguyên tắc Thị giác & Thực thi (`RULE-06-PRODUCTION-GROUNDING` & `RULE-06-VALUE-ADD-VISUALS`)
 
-1. **Tầm nhìn sắc bén, thông số thực thi được (`[RULE-06-PRODUCTION-GROUNDING]`):** Mọi hiệu ứng chuyển động/đồ họa phải ánh xạ vào danh mục `FX-nn` hiện có của kênh. Nếu shot cần tư liệu/hiệu ứng mới chưa có sẵn, bắt buộc ghi kèm phương án dự phòng thực thi được ngay: `[Asset Spec mới: <mô tả> | FALLBACK: <shot thay thế bằng tư liệu có sẵn>]`.
-2. **Mục đích thị giác rõ ràng (`Visual Purpose` — chống ép ẩn dụ sáo rỗng):** Không ghép danh từ trong lời đọc với ảnh tĩnh minh họa lười biếng, và không bịa ẩn dụ văn vẻ cho các shot kỹ thuật. Mỗi shot ở Cột 6 bắt buộc gắn 1 nhãn chức năng:
-   - `[HOOK-CONTRAST]`: Tương phản thị giác / nghịch lý mở màn giữ chân.
-   - `[PROOF]`: Bằng chứng tư liệu, văn bản, số đo hoặc chi tiết vật lý chứng minh cho lời kể.
-   - `[ORIENTATION]`: Bản đồ (`FX-08`), sơ đồ không gian hoặc mốc thời gian định vị cho người xem.
-   - `[SCALE]`: So sánh kích thước, quy mô, tương quan lực lượng/vật thể.
-   - `[METAPHOR]`: Ẩn dụ thị giác hoặc đối vị cảm xúc (chỉ dùng khi hình ảnh thực sự mang tầng nghĩa ẩn dụ).
-   - `[BREATH]`: Nhịp nghỉ thị giác / khoảng lặng chiêm nghiệm khớp Silence Map.
-3. **Phân tách Chữ trên hình (`On-Screen Text Layer`) khỏi Phụ đề & Bản đồ tự hiểu khi tắt tiếng (`[RULE-06-MAP-SELF-EXPLANATORY]`):**
-   - Cấm dùng hộp chữ `FX-07` lặp lại hoặc tóm tắt nguyên văn lời thoại đang đọc.
-   - Mọi bản đồ (`FX-08`) bắt buộc có tiêu đề mục đích, nhãn vùng/lộ trình có ngữ cảnh, chú thích phạm vi + nguồn và **bắt buộc có chuyển động (animation)** để tự hiểu được khi tắt tiếng.
-4. **Phân loại Tính toàn vẹn Tư liệu (`T1–T6`, cấm `T7`) `[RED-04]` (nhãn hiển thị theo ngôn ngữ đích `[lang]`):**
-   - `[T1-ARCHIVE]`, `[T2-ILLUSTRATIVE]`, `[T3-RESTORED]` (`"Restored"` / `"Phục chế"`), `[T4-EXPLANATORY]`, `[T5-RECONSTRUCTION]`, `[T6-CONTEMPORARY]` (`"Contemporary footage"` / `"Hiện trường ngày nay"`). Cấm tuyệt đối `[T7-AI-SYNTH-PROHIBITED]`.
+1. **Ý đồ và kỹ thuật:** [Mục đích hình và âm của từng chặng, cách nối cửa mở, phát hiện chính và phần kết. Chọn kỹ thuật sau đó. Với tư liệu hoặc FX mới, ghi spec, `[TECH-REQUEST]` khi cần và phương án dự phòng đủ quyền, đúng chứng cứ, thực thi được.]
+2. **Mục đích thị giác:** [Chọn nhãn hiện hành trong Cột 6 và giải thích vai trò của shot trong chặng. Có thể xác nhận trực tiếp lời kể, cho thấy chứng cứ hay hệ quả, định vị, tạo không khí, dành thời gian quan sát hoặc nối mạch.]
+3. **Chữ và bản đồ:** [Tách phụ đề, nhãn nguồn và chữ nội dung. Chỉ nhắc lại ý quan trọng khi giúp hiểu hoặc kiểm chứng. Bản đồ tự hiểu khi tắt tiếng. Dùng chữ, chú thích, nguồn, ngày, phạm vi và chuyển động theo nhu cầu đọc.]
+4. **Toàn vẹn:** [Giữ T1–T6, cấm T7 theo RED-04. Đối chiếu riêng nguồn gốc, quan hệ với mệnh đề, biến đổi, quyền và trạng thái. Tư liệu bối cảnh vẫn là bối cảnh khi phục chế. Ghi rõ phạm vi bất định và nhãn tiếng đích ở cỡ đọc được.]
 5. **Bàn giao CTA & Màn hình kết:** [Ghi rõ vị trí, thời lượng, chữ trên hình, vùng chừa nút End-Screen tương tác (với Long 16:9) hoặc thẻ hồ sơ cuối (với Short 9:16) theo Module 2 của Blueprint.]
-6. **Dấu ấn thị giác và âm thanh:** [Lựa chọn giữ hoặc điều chỉnh theo Blueprint. Nếu có đánh đổi trọng yếu, ghi phương án và lý do chọn.]
+6. **Liên tục hình và âm:** [Ghi motif, bố cục, chuyển cảnh, hướng nhìn, nhịp và âm xuyên chặng. Ghi phần đổi ý nghĩa khi quay lại motif và tránh nối các hình lưu trữ thành sự kiện chưa được ghi nhận.]
 
 ---
 
@@ -39,13 +30,13 @@
 <!-- REQUIRED: SHOT_TABLE_10_FIELDS -->
 <!-- PARSER_CONTRACT: Giữ đúng 10 cột dữ liệu để tương thích 100% với storyboard_html.py và craft_signals.py:
   Col 1: **`S01`** (Shot ID)
-  Col 2: B01 · "<cụm từ neo lời dẫn>" (Beat & Anchor Cue — bắt buộc có mã Bnn)
+  Col 2: B01 · "<cụm từ neo lời đã duyệt đúng ngôn ngữ>" hoặc B01 · VO=N/A (giữ mã Bnn)
   Col 3: 0:00 - 0:04 (~4s) (Target Duration & Window — bắt buộc mở đầu bằng m:ss - m:ss)
   Col 4: Framing & Composition (ECU/CU/MCU/MS/WS + vị trí điểm nhìn trong Safe Zone)
   Col 5: Visual Content & On-Screen Text Layer (Mô tả hình ảnh + lớp chữ trên hình tách biệt phụ đề: FX-19/FX-20/Callout/TEXT: NONE)
-  Col 6: Visual Purpose ([HOOK-CONTRAST] / [PROOF] / [ORIENTATION] / [SCALE] / [METAPHOR] / [BREATH] + lý do 1 dòng, >= 3 từ)
+  Col 6: Visual Purpose ([HOOK-CONTRAST] / [PROOF] / [ORIENTATION] / [SCALE] / [METAPHOR] / [BREATH] + lý do 1 dòng theo chức năng)
   Col 7: Camera & Graphic Motion (Push-in / Pan / Tilt / Static hold có chủ đích + mã FX-nn)
-  Col 8: Asset Source & Integrity Tag ([Asset có sẵn: <file>] hoặc [Asset Spec mới: <spec> | FALLBACK: <shot>] + [T1-ARCHIVE]..[T6-CONTEMPORARY])
+  Col 8: Asset Source & Integrity Tag ([Asset có sẵn: <file>] hoặc [Asset Spec mới: <spec> \| FALLBACK: <shot>] + [T1-ARCHIVE]..[T6-CONTEMPORARY])
   Col 9: Lighting, Palette & Audio Cue (Màu sắc/ánh sáng + cue SFX-nn / BGM-nn đồng bộ)
   Col 10: Transition & Safe-Zone Check (Cut/Dissolve + kiểm tra vùng an toàn UI & phụ đề)
 -->
@@ -54,13 +45,13 @@
 | :---: | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **`S01`** | B01 · *"[3–5 chữ đầu của câu mở]"* | 0:00 - 0:04 (~4s) | Extreme Close-Up (ECU) · Tâm nhìn giữa khung an toàn | [Mô tả chi tiết vật lý/nghịch lý mở màn] · `TEXT: NONE` (không đè nhãn hành chính ở 0–3s) | `[HOOK-CONTRAST]` Gây đứt gãy thị giác ngay giây đầu tiên khi tắt tiếng | Slow Push-in `1.00 -> 1.08` (`FX-01`) | `[Asset có sẵn: VA-01_hero.jpg]` `[T1-ARCHIVE]` | Tương phản cao, nền tối làm nổi chi tiết · `SFX-01` mở màn | Hard Cut · Safe Zone `9:16` / `16:9` sạch |
 | **`S02`** | B01 · *"[cụm từ neo thứ hai]"* | 0:04 - 0:09 (~5s) | Medium Close-Up (MCU) · 1/3 trên | [Mô tả hiện vật/tài liệu định danh] · `TEXT: [FX-19 Nguồn lưu trữ + FX-20 Địa điểm/Năm]` | `[PROOF]` Xác lập danh tính và xuất xứ vật chứng sau cú ngắt 0–3s | Slow Pan ngang mở rộng (`FX-02`) | `[Asset có sẵn: VA-02_context.jpg]` `[T1-ARCHIVE]` | Ánh sáng trung tính chuẩn bảng màu kênh · `BGM-01` vào nền | Cut theo nhịp lời · Chữ không chạm vùng phụ đề |
-| **`S03`** | B02 · *"[cụm từ neo bản đồ]"* | 0:09 - 0:16 (~7s) | Wide Shot (WS) · Bản đồ toàn khung | [Bản đồ giải thích không gian] · `TEXT: [Tiêu đề bản đồ + Nhãn vùng + Chú thích nguồn tự hiểu khi tắt tiếng]` | `[ORIENTATION]` Định vị không gian tối đa 3 vùng có mốc neo quen thuộc | Camera Zoom-in + đường lộ trình chạy động (`FX-08`) | `[Asset Spec mới: Bản đồ FX-08 3 vùng | FALLBACK: VA-03_archive_map.jpg]` `[T4-EXPLANATORY]` | Bảng màu bản đồ nền tối của ngách · `SFX-02` điểm nhấn | Dissolve 0.4s · Không che nhãn bản đồ |
+| **`S03`** | B02 · VO=N/A | 0:09 - 0:16 (~7s) | Wide Shot (WS) · Bản đồ toàn khung | [Bản đồ định vị] · `TEXT: [Vùng, mốc và nguồn dễ đọc]` | `[ORIENTATION]` Cho người xem đủ thời gian đối chiếu hai vị trí | Giữ tĩnh có chủ đích (`FX-08`) | `[Asset Spec mới: Bản đồ định vị hai vùng \| FALLBACK: VA-03_archive_map.jpg]` `[T4-EXPLANATORY]` | Theo bảng màu ngách · giữ âm nền chủ ý | Dissolve 0.4s · Nhãn đọc rõ trên UI đích |
 
 ---
 
-## 2b. Phương án cho Shot Mở đầu và Shot Cao trào (`RULE-06-ALTERNATIVES`)
+## 2b. Phương án xử lý hình ảnh (`RULE-06-ALTERNATIVES`)
 
-<!-- REQUIRED: ALTERNATIVES_TABLE. Mỗi shot mở đầu và shot cao trào có ít nhất 2 phương án xử lý hình khác biệt thực sự; đánh dấu "Khuyến nghị" ở đúng 1 phương án mỗi shot. -->
+<!-- REQUIRED: ALTERNATIVES_TABLE. Ghi phương án chọn. Chỉ so sánh khi có lựa chọn ảnh hưởng thực chất đến ý đồ. -->
 
 | Shot | Phương án | Mô tả Ý tưởng Thị giác & Chuyển động | Đánh đổi (Trade-off) | Khuyến nghị |
 | :--- | :--- | :--- | :--- | :--- |
@@ -72,29 +63,30 @@
 ## 3. Bảng Phụ thuộc Tư liệu / Hiệu ứng & Kiểm tra Moving Preview
 
 ### 3.1. Bảng Kiểm kê Phụ thuộc (`Dependency & Open Items Table`)
-| Hạng mục (`Picture` / `FX` / `Map` / `Sound`) | Mã Shot sử dụng | Trạng thái (`Có sẵn` / `Required (mới)`) | Đường dẫn file có sẵn hoặc Đặc tả mới + `FALLBACK` |
-| :--- | :---: | :---: | :--- |
-| [Tư liệu / Hiệu ứng 1] | `S01` | `Có sẵn` | `images/VA-01_hero.jpg` |
-| [Đồ họa / Bản đồ mới] | `S03` | `Required (mới)` | `[Spec mới + FALLBACK đã gắn khung preview]` |
+| Hạng mục, mã Shot | Trạng thái | Chứng cứ, quyền và đường dẫn/spec | Phương án dự phòng hoặc trạng thái hình xem trước | Phụ trách, khi nào dùng dự phòng và minh chứng cần có |
+| :--- | :--- | :--- | :--- | :--- |
+| [Vật chứng], `S01` | Có sẵn | [VA, nguồn, quyền, điều kiện sẵn sàng, đường dẫn] | [Bản thực] | [Cách đã xác minh] |
+| [Bản đồ], `S03` | Dự kiến | [Spec, quyền, liên kết `TECH-REQUEST` nếu có] | [Có thể dựng từ tư liệu dự phòng đã đủ quyền, đánh dấu `[Preview: Fallback]`. Khung chỉ duyệt bố cục dùng `[Preview: Placeholder]`] | [Người/tầng chịu trách nhiệm, mốc chuyển, bằng chứng cần kiểm] |
 
 ### 3.2. Kiểm tra Đoạn Xem thử Chuyển động 60–90s (`Procedure 6 — Bắt buộc cho mọi video Long 16:9`)
 - **Áp dụng:** [`Bắt buộc (Long 16:9)` / `N/A — Bản Short 9:16`]
-- **Đoạn trích kiểm tra (60–90s gồm cả điểm cắt vào/ra):** [Ví dụ: `SEQ-02` / `Beat B05–B09` (`01:45 - 03:10`)]
-- **Đường dẫn file preview chuyển động có lời & 1 lớp phụ đề:** [`produce/preview_motion_60s.mp4` hoặc ghi chú trạng thái]
-- **Kết luận kiểm nhịp & chống Slideshow:** [`PASS — Không có chuỗi thẻ chữ FX-07 nối tiếp, chuyển động mượt, tự hiểu rõ ý` / `REVISE`]
+- **Đoạn và lý do chọn (60–90 s, có điểm cắt vào/ra):** [Beat, mốc giây và rủi ro cần thử].
+- **Đường dẫn và cơ sở giọng/phụ đề:** [Tệp, giọng thử/giọng đúng cấu hình hoặc đoạn không có lời, một lớp phụ đề khi có lời].
+- **Kiểm tra hình tĩnh và HTML:** [Cửa mở, phát hiện chính và phần kết. Ghi khung thật, dự phòng và placeholder].
+- **Kết quả xem/nghe đoạn chuyển động:** [Ghi phần đã xem hoặc nghe, nhịp và kết nối, mốc chưa xác minh, kết luận và xử lý].
 
 ---
 
 ## 4. Kiểm tra Trước Cổng QG-6 (Evaluation Matrix — 1:1 Rule Binding)
 
 <!-- REQUIRED: STORYBOARD_EVALUATION_CHECKLIST -->
-- [ ] `[QG6-CRIT-1]` (`[RULE-06-PRODUCTION-GROUNDING]`, `[RULE-06-VALUE-ADD-VISUALS]`): All 10 fields populated for 100% of shots using `Beat & Anchor Cue`, explicit `Visual Purpose` tags (`[HOOK-CONTRAST]`, `[PROOF]`, `[ORIENTATION]`, `[SCALE]`, `[METAPHOR]`, `[BREATH]`), and `[Asset Spec mới: ... | FALLBACK: ...]` wherever a new asset/effect is needed.
-- [ ] `[QG6-CRIT-2]`: Each shot has a `T1–T6` tag, applicable localized disclosure and cleared rights. Central visual payoffs implement the approved evidence or disclosed fallback. Planned assets remain identified as such until verified.
-- [ ] `[QG6-CRIT-3]`: Visual pacing serves the approved direction and safe zones are clear.
-- [ ] `[QG6-CRIT-4]` (`Procedure 2` & `[RULE-06-MAP-SELF-EXPLANATORY]`): Text-by-role hierarchy separated from subtitles (zero redundant `FX-07` boxes repeating narration; source disclosures preserved) AND 100% of map shots (`FX-08`) are mute-readable with active animation.
-- [ ] `[QG6-CRIT-5]`: Audio plan follows the approved listening intent and mix targets. Confirm sound provenance and stock (`check_stock.py`), and distinguish designed sound from authentic recordings.
-- [ ] `[QG6-CRIT-6]`: Visual and sonic identity are preserved. Record the selected treatment and any material alternatives or variations.
-- [ ] `[QG6-CRIT-7]` (`[RULE-06-PREVIEW-BEFORE-GATE]`): Rendered `preview/Sxx_preview.jpg` frames exist for 100% of shots and `06_VISUAL_STORYBOARD_review.html` builds with `0` missing files; frames checked for focal point, phone-size legibility, UI overlap, and shot-row match.
-- [ ] `[QG6-CRIT-8]` (`Procedure 3 CTA Handoff`): Director's CTA / end-screen plan (or deliberate omission) carried cleanly into visual and audio layers with zero unauthorized script edits.
-- [ ] `[QG6-CRIT-9]` (`Procedure 6 Long-Form Motion Audit`): For all Long `16:9` videos (Short marked `N/A — Short`), the `60–90 s` continuous moving-preview check is completed with preview path, timecodes, and verdict recorded, confirming zero consecutive text-board sequences or static slideshows.
-- [ ] `[QG6-CRIT-10]` (`Procedure 7 Niche Handoff` & `[RULE-06-GATE-SEQUENCE]`): Niche-specific visual/local-file handoff rules from Layer 0 verified (where applicable; else `N/A`), and strict sequence `QG-6 → QG-7 → 🔴 HG-2` preserved.
+- [ ] `[QG6-CRIT-1]`: (`[RULE-06-PRODUCTION-GROUNDING]`, `[RULE-06-VALUE-ADD-VISUALS]`): All ten fields are populated. Stable beat IDs, language anchors or visual-only markers, time windows, purpose tags and rationale connect each shot to its sequence. New specs use the existing dependency and fallback mechanism.
+- [ ] `[QG6-CRIT-2]`: (`[RULE-06-VISUAL-INTEGRITY]`): Check T1–T6, original provenance, claim relationship, transformation, rights, readiness and readable localized labels. T7 is prohibited. Cleared, executable and evidence-safe fallbacks preserve intended payoffs. Unresolved material blockers or central payoffs preclude PASS.
+- [ ] `[QG6-CRIT-3]`: Check connected shot and beat timing, deliberate non-VO holds, niche pacing and actual platform/aspect/UI legibility. Reconcile overrun with shot timing or Layer 4 before considering a script edit.
+- [ ] `[QG6-CRIT-4]`: (`[RULE-06-MAP-SELF-EXPLANATORY]`): Text roles and captions are distinct. Reinforcement is purposeful and disclosures remain readable. Maps communicate on mute with the context and source the shot needs. Use animation where it helps or is specifically required.
+- [ ] `[QG6-CRIT-5]`: (`[RULE-06-AUDIO-STANDARD]`): Four-layer plan supports the approved listening intent. Verify stock and provenance. Document narrative function, mix targets with units, and timing. Distinguish planned levels from measured evidence and hand final mix checks to Layer 8.
+- [ ] `[QG6-CRIT-6]`: (`[RULE-06-ALTERNATIVES]`, `[RULE-06-NOVELTY]`): Review motifs, composition, continuity, emotional progression and sound across sequences. Explain the chosen treatment and material alternatives. Preserve identity and the limits of archival evidence.
+- [ ] `[QG6-CRIT-7]`: (`[RULE-06-PREVIEW-BEFORE-GATE]`): Each shot has a rendered frame and the HTML review has zero missing required files. Verify opening, payoffs and ending. Check focal point, legibility, localization and UI overlap. Mark any placeholder or fallback and record readiness separately.
+- [ ] `[QG6-CRIT-8]`: (`Procedure 3 CTA Handoff`): Realize the approved CTA/end-screen or omission. Keep spoken content exact and carry language-specific anchors and holds into retiming. Any narration change goes through Layer 5.
+- [ ] `[QG6-CRIT-9]`: (`Procedure 6 Long-Form Motion Audit`): All Long 16:9 projects have an inspected, high-risk `60–90 s` moving preview. Record reason, path, timecodes, voice basis, what was verified and verdict. Check continuity, holds and any text-card run in context. Short: `N/A — Short`.
+- [ ] `[QG6-CRIT-10]`: (`Procedure 7 Niche Handoff`, `[RULE-06-GATE-SEQUENCE]`): Verify niche handoffs and document authorized open dependencies with fallback, responsible stage, verification evidence and activation condition. Keep `QG-6 → QG-7 → 🔴 HG-2`.

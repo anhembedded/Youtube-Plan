@@ -81,6 +81,8 @@ Khóa mới của tấm bản đồ `MapPlate` (FX-08, VK-72), thêm để đón
 | Chữ đọc được trên điện thoại, thước tỉ lệ và nhãn trục trên vùng phụ đề | `label_scale`, `subtitle_top` | nhân cỡ tên và nhãn tuyến; hộp bản đồ, nhãn trục và thước tỉ lệ nằm trên mép `subtitle_top` |
 | Hải đồ in nền trắng sáng trong khung nền than (S12, S14, S23, S30) | `picture_tones` (đầu `scenes.json`) | `ChartTone`: `night` (mực in thành ngà trên nền than, từng điểm ảnh giữ nguyên), `dim` (nhân độ sáng), `crop` (cắt), `cover` (che nhãn in không thuộc bằng chứng; danh sách che được ghi, không đổi lặng lẽ) |
 
+Xác định mục đích của bản đồ trước khi chọn FX. Dùng đặc tả và TECH-REQUEST khi cần cách thể hiện mới. Chọn cách thể hiện theo [WORKFLOW_06](../../../../Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md). Với bản đồ tĩnh, tiêu đề có ý nghĩa cùng nhãn vị trí hoặc dòng giải thích có thể cung cấp đủ định hướng. Thêm nguồn, ngày, chú giải hay chỉ dấu bất định khi cần. Chỉ thêm tuyến động, vùng hiện dần hoặc cú máy khi giúp hiểu hoặc khi ngách yêu cầu. Lint tấm trống sàng lọc cấu hình. Kiểm đọc hiểu trên bản dựng ở chế độ tắt tiếng.
+
 Luật toàn vẹn lịch sử: toạ độ và chữ của hải đồ lịch sử không bị đổi; `night` và `dim` chỉ đổi màu, `crop` và `cover` là lựa chọn của chủ kênh cho từng ảnh; bản đồ sơ đồ vẫn ghi `Schematic`; kính chiến thuật không bao giờ phủ lên hải đồ có nhãn in.
 
 Demo: một khung cho mỗi mục trong [demos/map_gaps](../../demos/map_gaps) (`render_map_gaps.py` dựng lại). Ảnh vàng của hai bản đồ mẫu không đổi: các lỗi so khớp ảnh vàng trên máy này có từ trước thay đổi (kiểm bằng bản HEAD, phông và Pillow của máy).

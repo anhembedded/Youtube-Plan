@@ -87,7 +87,7 @@ def main():
     sc = os.path.join(v, a.format, a.lang, "05_SCRIPT.md")
     script_text = open(sc, encoding="utf-8").read() if os.path.exists(sc) else ""
     beats, _ = sh.parse_script(script_text.split("\n")) if script_text else ({}, {})
-    ids = sorted(shots)
+    ids = sorted(shots, key=lambda n: (sh.to_sec(plan[n]['win'].split('-')[0].strip()), n))
     rows = []
 
     def sid(i):
@@ -112,16 +112,16 @@ def main():
     echo, empty = [], []
     for i, n in enumerate(ids):
         s = shots[n]
-        meta = re.sub(r"[`*_—-]", " ", s["meta"]).strip()
-        if len(meta.split()) < 3:
+        meta = re.sub(r"\[(?:HOOK-CONTRAST|PROOF|ORIENTATION|SCALE|METAPHOR|BREATH)\]|[`*_—-]", " ", s["meta"]).strip()
+        if not meta:
             empty.append(sid(i))
         b = beats.get(plan[n]["beat"])
         if b and b["text"]:
             dw, nw = set(words(s["desc"])), set(words(" ".join(b["text"])))
             if dw and len(dw & nw) / len(dw) >= 0.5 and len(meta.split()) < 8:
                 echo.append("%s (%d%% of its description words are in the narration)" % (sid(i), 100 * len(dw & nw) // len(dw)))
-    rows.append(("CR-06", "Picture likely only echoes the narration (Guide level 1, literal illustration)", "; ".join(echo), "Guide §1"))
-    rows.append(("CR-07", "Visual-metaphor field empty or under 3 words", ", ".join(empty), "Guide §1"))
+    rows.append(("CR-06", "Picture closely matches narration (check whether it helps)", "; ".join(echo), "Guide §1"))
+    rows.append(("CR-07", "Visual Purpose rationale missing", ", ".join(empty), "Guide §1"))
     use = {}
     for i, n in enumerate(ids):
         for p in re.findall(r"\[Asset có sẵn: ([^\]]*)\]", shots[n]["asset"]):
@@ -133,7 +133,7 @@ def main():
         first.append("first shot lasts %d s" % du[0])
     if mo[0] == "static":
         first.append("first shot has no camera move")
-    rows.append(("CR-09", "Opening shot slow or still (hook risk)", "; ".join(first), "channel rule AX-1"))
+    rows.append(("CR-09", "Opening shot duration or stillness (review against approved opening)", "; ".join(first), "Guide §3"))
     dr = [direction(shots[n]["motion"]) for n in ids]
     flips = ["%s,%s" % (sid(i), sid(i + 1)) for i in range(len(ids) - 1) if dr[i] and dr[i + 1] and dr[i] != dr[i + 1]]
     rows.append(("CR-10", "Adjacent pans in opposite directions (screen-direction flip)", "; ".join(flips), "common practice"))
@@ -151,7 +151,9 @@ def main():
                 w = len(re.findall(r"[\w'’-]+", mt.group(1)))
                 if w >= 8 and w / win > 2.5:
                     fast.append("B%s: %d words in %d s" % (cur, w, win))
-    rows.append(("CR-11", "On-screen text above 2.5 words per second of its beat (hard to read)", "; ".join(fast), "common practice"))
+    card_shots = [bool(re.search(r"\bFX-07\b", shots[n]["desc"])) for n in ids]
+    fast.extend(f"{rng(i, j)}: consecutive text-card cues" for i, j in runs(card_shots, lambda x: x or None, 2))
+    rows.append(("CR-11", "Text reading load or consecutive cards (assess in context)", "; ".join(fast), "Guide §3"))
     mood = [re.sub(r"\s+", " ", shots[n]["mood"].lower()).strip() for n in ids]
     r = runs(mood, lambda x: x or None, 4)
     rows.append(("CR-12", "4 or more shots in a row with identical light and colour note", "; ".join(rng(i, j) for i, j in r), "Guide §4"))
