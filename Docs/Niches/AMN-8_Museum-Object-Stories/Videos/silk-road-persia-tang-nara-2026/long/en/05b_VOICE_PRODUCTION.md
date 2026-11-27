@@ -67,64 +67,64 @@
 
 ---
 
-## 4. Văn bản Thu âm Sạch Gửi Eleven v4 (Pure TTS Blocks — Khớp 1:1 với `05_SCRIPT.md` Rev 3, `1061` từ)
+## 4. Văn bản Thu âm Sạch Gửi Eleven v4 (Pure TTS Blocks — Khớp 1:1 với `05_SCRIPT.md` Rev 3.1, `1023` từ)
 
-### Track A — `SEQ-01` & `SEQ-02` đến trước Khoảng lặng 1 (`1.5 s` · `342` từ)
+### Track A — `SEQ-01` & `SEQ-02` đến trước Khoảng lặng 1 (`1.5 s` · `327` từ)
 
 ```text
-Workers in Japan carved this wooden mask thirteen centuries ago. Its role depicts a boy from Persia, today's Iran. The Persian boy was a stage character. Japanese workshops carved the wood locally. Why did a Japanese rite cast him?
+Japanese carvers hollowed this lacquered wooden mask roughly thirteen centuries ago. Its title names a young boy from Persia, today's Iran. An actor wore that face inside Buddhist temple ceremonies. How did Persian artistry reach ancient Japan?
 
-Set a Chinese silver cup beside it. One shows a foreign role; the other echoes an Iranian shape. Distinct routes brought both East.
+Set a Chinese silver cup beside it. Local workshops crafted both, yet Iranian artistic echoes appear across uncertain Asian routes.
 
-Inside, this mask was no flat ornament. Carvers hollowed paulownia wood into a twenty-eight-centimeter helmet. Small slits let actors see and breathe. It belonged to gigaku, a form of masked theater performed at Buddhist temples. Museum archives note some surviving gigaku masks were nearly four times larger than a human head.
+Inside, this mask was never a flat wall plaque. Carvers hollowed solid wood into a twenty-eight-centimeter helmet covering an actor's crown and face. Small slits let actors see and breathe. The mask anchored gigaku, a forgotten tradition of masked theater performed inside Buddhist temple grounds.
 
-An eighth-century court chronicle, the Nihon shoki, records how gigaku arrived. In six twelve, a dancer named Mimashi sailed from Baekje in Korea after studying in southern China. Historical accounts suggest masked players combined processions and short theatrical scenes with music. Flutes, gongs, and waist-drums set stage tempo.
+An eighth-century chronicle, the Nihon shoki, records how gigaku reached Japan. In six twelve, a dancer named Mimashi arrived from Baekje on the Korean peninsula after studying in southern China. Later accounts suggest troupes paraded behind music before acting short mimes. Flutes, gongs, and waist-drums set stage tempo.
 
-Art historians at JAANUS observe that exaggerated noses and deep-set eyes on many masks recall Persian or Indian faces. Those stylized features suggest possible Central Asian artistic roots. Scripts vanished, and makers stay unrecorded here. To examine tangible shapes in metal and clay, our trail crosses to Chang'an.
+Scholars of Japanese art notice high-bridged noses and deep-set eyes across many surviving gigaku masks. Those features suggest possible Central Asian roots before the theater traveled east. Original scripts vanished long ago. To trace sharper physical parallels, our trail crosses the sea to Chang'an.
 
-In Tang China, scale narrows from giant wooden helmets to nine centimeters of silver. Crafted early in the eighth century, this stem cup resembles a small gilded goblet. Elites used it for tea or wine. Cleveland curators note that stem cups had been a popular vessel shape in Persia's Sasanian Empire.
+In Tang China, scale narrows from giant wooden helmets to nine centimeters of silver. Hammered early in the eighth century, this tiny silver goblet gleams with a gilded interior bowl. Vessels of this type served tea and wine at elite tables. Cleveland curators trace its footed silhouette back to Sasanian Iran.
 
 Museums in Cleveland and New York preserve earlier Iranian silver bowls. Between four hundred and six hundred, Sasanian workshops crafted ornate hunting plates and pouring ewers in raised gold. Trade networks carried those vessel styles east. Art historian Toh Sugimura observes that Iranian artistic influence in China peaked under Tang rule.
 
 Tang silversmiths, however, adapted Iranian models locally. Museum records identify this cup as Chinese work blending a Sasanian silhouette with fine chased decoration. Metal cups reveal only part of this exchange.
 ```
 
-### Track B — Từ nửa sau `B08` qua `SEQ-03` tới hết Cao trào `B19` (Sau Khoảng lặng 1 `1.5 s` · Trước Khoảng lặng 2 `2.0 s` · `574` từ)
+### Track B — Từ nửa sau `B08` qua `SEQ-03` tới hết Cao trào `B19` (Sau Khoảng lặng 1 `1.5 s` · Trước Khoảng lặng 2 `2.0 s` · `553` từ)
 
 ```text
 Tang palace music figurines preserve an even closer match in painted clay.
 
-This thirty-two-centimeter ceramic figure belongs to tomb sculptures made in northern China during the mid-700s. She rests cleanly on a circular plinth. Wearing a high-waisted gown, she balances a curved harp upright across her right knee and lap. Her open L-shaped frame lacks any front pillar. Curators classify it as an angular harp played in Tang courts.
+This thirty-two-centimeter ceramic musician comes from northern China in the mid-eighth century. Seated on a round base, she balances a curved harp upright against her shoulder and lap. Notice the open edge in front. No vertical front pillar locks the frame closed, defining what historians call an angular harp. Such harps held court prominence.
 
-She does not sit in isolation. New York's Metropolitan Museum keeps four late seventh-century musicians performing as one group. One plucks that same open-framed harp beside companions carrying a pear-shaped lute and wooden clappers. Earlier sixth- and seventh-century pieces show how common those court ensembles had become across China.
+She was no rare solo curiosity. New York's Metropolitan Museum keeps four late seventh-century musicians performing as one group. One plucks that same pillarless harp beside companions carrying a pear-shaped lute and wooden clappers. Earlier sixth- and seventh-century pieces show how common those court ensembles had become across China.
 
-Bo Lawergren traces this design to Iran. Angular harps had existed there since nineteen hundred BCE. Around six hundred CE, royal stone reliefs at Taq-e Bostan carved musicians playing upright harps inside hunting boats. Each slender frame hangs from a long tailpiece locked at two distinct points. In Lawergren’s broader survey, upright harps like these typically carried fifteen to twenty-five strings, commonly twenty-one.
+Lawergren traces this harp to ancient Iran. Around six hundred CE, royal stone reliefs at Taq-e Bostan carved musicians playing upright harps inside hunting boats. Below the upright hollow soundbox runs a thin lower rod. A supporting tailpiece drops beneath the box to carry that rod, while a pin locks both parts together. That two-point brace became its signature.
 
-Other Tang sculptures provide historical context rather than direct proof of Persian artistry by themselves. This tall glazed camel shows trade scale. Cleveland leaves its digital text blank, yet the eighty-centimeter form endures. A companion camel in New York carries packed saddlebags.
+Crafts traveled alongside living caravan traffic. Towering nearly eighty centimeters tall, this Tang camel captures the scale of desert trade. Across Tang cities, imported styles rode in beside foreign merchants and fashions. New York keeps another with packed saddlebags.
 
-Beside the camel stands a seventy-seven-centimeter horse in bright three-color sancai glaze. Sancai tomb statues signaled elite social status. Nearby glazed riders show how Tang artists pictured foreign travelers arriving across Central Asian caravan routes into China.
+Beside the camel stands a seventy-seven-centimeter horse in bright three-color sancai glaze. Three-color tomb statues signaled elite status. Glazed companion riders show how Tang artists pictured travelers arriving across Central Asian caravan routes.
 
 Silver coins from twelve Sasanian kings trace travel across Xinjiang into Chang'an and Luoyang. The key overland traders were Sogdians from Iranian-speaking Central Asia. Letters near Dunhuang map their trading networks. Later Chinese records trace Sogdian settlements across Tang capitals, while woven Sogdian silk framed archers inside pearl roundels.
 
-These cultural currents moved on separate clocks rather than one march east. Mimashi reached Japan in six twelve, before Tang rule began or Sasanian Persia collapsed in six fifty-one. Iranian fashions surged across eighth-century Tang cities. Royal refugee Peroz fled to Chang'an just as maritime missions reached Japan.
+Decades after Mimashi introduced gigaku to Japan, upheaval struck Persia itself. When the Sasanian Empire fell in six fifty-one, exiled royal heir Peroz sought shelter at the Tang court. By the early eighth century, Iranian dress, music, and metalwork surged across Chang'an. Soon ships turned east again.
 
 Between six thirty and eight thirty-eight, Japanese envoys called Kentoshi crossed the East China Sea. Returning delegations brought Buddhist texts, city grids, palace music, and craft traditions home. Multiple routes overlapped across land and sea. Surviving records cannot prove which exact path carried any single motif from Iran to Japanese temples.
 
-In Nara, surviving wooden masks preserve glimpses of that festival world. More than two hundred early gigaku masks endure across Japanese collections today. Many reside inside Nara’s imperial Shoso-in treasury. Widened eyeholes and cloth-cap stitch marks on masks made for seven fifty-two ceremonies record repeated public performances.
+Over two hundred early gigaku masks endure in Japan. Many belong to Todai-ji, Nara's great Buddhist temple, and its Shoso-in treasury. Masks made for seven fifty-two temple ceremonies bear widened eyeholes and stitched holes from heavy wear. Cleveland's mask belongs to that same Nara world.
 
-Four years later, another imperial act shaped preservation at Todai-ji. In seven fifty-six, Empress Komyo dedicated roughly six hundred fifty treasures of Emperor Shomu to the temple. Those gifts entered the elevated Shoso-in. The repository later preserved artifacts from across Asia, including rare wooden angular harps known in Japan as kugo.
+Four years later, Empress Komyo placed an extraordinary gift inside that elevated timber storehouse. In seven fifty-six, she dedicated roughly six hundred fifty of Emperor Shomu's possessions to Todai-ji's Great Buddha. Imperial seals guarded the collection for centuries. Alongside royal gifts, Shoso-in preserved rare wooden angular harps called kugo.
 
-Bo Lawergren's global harp survey brings those distant worlds cleanly into focus. Angular harps endured in Persia until the seventeenth century. Yet early Sasanian examples never physically survived. Modern scholars study their structure only from stone reliefs carved at Taq-e Bostan. Remarkably, eighth-century Japanese kugo preserve that slender tailpiece and two-point brace inside wooden instruments kept at Nara. Carved Iranian rock echoes inside surviving wooden instruments from Japan.
+Here Lawergren's survey turns surprising. Angular harps thrived in Persia until the seventeenth century. Yet none of those early Persian harps depicted in ancient art is known to survive physically. Scholars trace their form across rock reliefs, silverware, and manuscript art. Remarkably, Nara's eighth-century kugo still preserve that descending tailpiece and two-point pin brace in real wood. Forms cut into Iranian stone endure inside Japanese timber.
 ```
 
-### Track C — Sau Khoảng lặng 2 `2.0 s` (`B20` – `B23`, kết thúc trước `3.5 s` thẻ `FX-21` im lặng · `145` từ)
+### Track C — Sau Khoảng lặng 2 `2.0 s` (`B20` – `B23`, kết thúc trước `3.5 s` thẻ `FX-21` im lặng · `143` từ)
 
 ```text
 The exchange also moved in the opposite direction. By the ninth century, fine Chinese white porcelain sailed westward across sea lanes to Iraq and Iran. Local potters answered with bright white tin-glazed ceramic dishes inspired by Chinese wares.
 
-Clear evidentiary gaps remain in the record. The museum files we consulted do not identify who crafted these five Cleveland objects. Nor do surviving accounts explain how many intermediate hands reshaped each pattern before it entered a Japanese workshop.
+Still, history keeps much in shadow. None of these five Cleveland objects carries a maker's signature. We cannot trace every workshop or count the hands that reshaped each design before it reached Japan. Only the objects speak.
 
-A museum country label records where an object was finished, not every tradition woven inside it. Chinese silver holds an Iranian vessel silhouette, while Japanese wood preserves a Persian stage character. Craft forms crossed empires without crossing swords.
+A museum label marks where an object was finished, not every tradition folded inside. Chinese silver holds an Iranian silhouette. Japanese timber preserves a Persian stage name and an Iranian harp frame. Empires fell, yet shared designs endured.
 
 Across deserts, courts, and open sea, shared designs adapted quietly across countless distant workshops. Between the Nara mask, the silver cup, and the angular harp, which connection surprised you most?
 ```

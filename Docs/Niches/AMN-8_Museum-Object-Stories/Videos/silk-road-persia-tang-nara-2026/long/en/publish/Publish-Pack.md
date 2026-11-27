@@ -32,7 +32,7 @@ Between the Nara mask, the silver cup, and the angular harp, which connection su
 📌 Museum Collections & Scholarly Sources:
 - Cleveland Museum of Art (Open Access CC0, pre-1970 acquisitions): 1949.158, 1951.396, 1931.450, 1967.147, 1955.295, 1962.150, 1961.200, 1959.124, 1918.470, 1915.304
 - The Metropolitan Museum of Art (Open Access Public Domain): 34.33, 63.152, 23.180.4–.7, 25.82.4, 63.175.1, 54.169, 51.93, 1977.683.59 (Taq-e Bostan archival photo)
-- Shoso-in Imperial Storehouse photograph (Wikimedia Commons CC0)
+- Shoso-in Imperial Storehouse photograph (Wikimedia Commons CC0) & Shoso-in Kugo archival plates (Tokyo Imperial Museum, Histoire de l'art du Japon, 1900, Public Domain)
 - JAANUS (Columbia University): gigaku & gigakumen entries
 - Bo Lawergren (2003/2013), "Harp (cang)," Encyclopaedia Iranica
 - Edwin G. Pulleyblank (1991/2018), Toh Sugimura (1991/2013) & Oliver Watson (1991/2015), "Chinese-Iranian Relations," Encyclopaedia Iranica
@@ -93,7 +93,7 @@ Between the Nara mask, the silver cup, and the angular harp, which connection su
 ## 6. CTA và màn hình kết
 
 - **Hành động / lý do:** Một câu hỏi mở duy nhất neo thẳng vào 3 vật chứng (`CH-12`, `D-054`), không dùng *"comment/like/subscribe"* hay khuôn *"Next time you see..."* (`D-061`).
-- **Thẻ nguồn chọn lọc:** Hiển thị đủ 5 mã bảo tàng CMA + phân định `Primary` vs `Context` + ghi chú CC0/PD & AI voice trên thẻ hai lớp `FX-21` (`VA-22`).
+- **Thẻ nguồn chọn lọc:** Hiển thị đủ 5 mã bảo tàng CMA + kích thước + ghi chú CC0/PD (CMA, The Met, Wikimedia, Tokyo Imperial Museum 1900, Natural Earth) & AI voice trên thẻ hai lớp `FX-21` (`VA-22`).
 - **Trong video:** Câu hỏi hiển thị ở `S76` (`7:58–8:07.5`, căn trái `VA-22a`), nối tiếp bằng `3.5 s` thẻ `FX-21` im lặng hoàn toàn (`8:07.5–8:11.0`, `0` VO, `0` SFX theo `[D-156]`), chỉ giữ nhạc nền `BGM-05` tan êm.
 - **Khi đăng (YouTube End-Screen `AA-24`):** Gắn `1–2` thẻ End-Screen YouTube ở nửa phải (`x=1228..1920`) trong khoảng **`15 s` cuối (`7:56–8:11`, gồm `S75` cuối, `S76`, `S77`)** — vùng này đã giữ trống hoàn toàn trên cả `VA-22a` và `VA-22`.
 - **Kiểm tra:** Vùng End-Screen không đè chữ, phụ đề hoặc thông tin ghi công; kiểm tra trực quan trên màn hình trước khi xuất bản.

@@ -1,0 +1,10 @@
+SRC-512 | Tokyo Imperial Museum / Japan Imperial Commission (1900), "Histoire de l'art du Japon", Paris Exposition Universelle (checked 2026-11-27)
+URL: https://commons.wikimedia.org/wiki/File:Histoire_de_l%27art_du_Japon;_(1900)_(14586247020).jpg
+Categories: Category:Kugo, Category:Shōsōin Treasures, Category:Histoire de l'art du Japon (1900)
+License: Public Domain (No known copyright restrictions / published 1900)
+Resolution: 3292x2320 px
+Content: Full Shōsō-in Treasury museum plate showing two surviving 8th-century Japanese angular harps (kugo — Meiji-era restored treasury plates: bottom-left tasseled frame and bottom-right plain inlaid timber profile showing curved soundbox, horizontal lower rod, descending tailpiece, and locking pin brace), alongside Shōsō-in biwa lutes, glass ewer/bowl, and deer screen.
+Local files:
+- Docs/Niches/AMN-8_Museum-Object-Stories/Videos/silk-road-persia-tang-nara-2026/assets/images/VA-27_shosoin-treasures-plate-1900.jpg (3292x2320)
+- Docs/Niches/AMN-8_Museum-Object-Stories/Videos/silk-road-persia-tang-nara-2026/assets/images/VA-27b_shosoin-kugo-1900-archival.png (1920x1080 dual archival showcase)
+- Docs/Niches/AMN-8_Museum-Object-Stories/Videos/silk-road-persia-tang-nara-2026/assets/images/VA-27c_shosoin-kugo-single-1900.jpg (760x1080 plain timber kugo portrait for S66/S67)
