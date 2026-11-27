@@ -63,6 +63,7 @@ flowchart LR
 | `TransitionFloorRule(floor)` | `check` | mỗi `Join` **có chồng khung (`frames` ≥ 1)** mà chuyển cảnh khai `min_luma` dưới `floor` là một phát hiện (kênh giữ trên 26 của 255; độ sáng tính theo trọng số 0,299/0,587/0,114; cắt cứng thì không có chuyển cảnh để kiểm; **chuỗi lồng trong chuỗi chưa được duyệt**, chỉ các `Join` của cảnh ngoài; khung tối nhất thực tế của một chuyển cảnh N khung sáng hơn sàn vì không có khung nào đúng `u = 0,5`, nên quy tắc thận trọng) | — |
 | `UnknownLayerRule` | `check` | mỗi lớp `known = False` là một cảnh báo | — |
 | `FootageFitRule(required_fit='contain')` | `check` | kiểm từng lớp `FX-17` dùng đúng chế độ `fit` của gói ngách; lệch chế độ trả `Finding` mức `warning` để tương thích gói cũ | — |
+| `MapContentRule(min_seconds=3.0)` | `check` | Báo lỗi tấm FX-08 trống theo ngưỡng hiện có. Bản đồ định vị có tiêu đề và nhãn vị trí hoặc dòng giải thích không cần chuyển động hay thẻ lặp. Quy tắc không kiểm độ rõ hay diễn giải. | — |
 | `FactsChecker`, `ProbeFactsChecker` | `check(path, composition)` | khổ, fps, thời lượng sai quá một khung, số luồng | lỗi của `MediaProbe` |
 
 ## 4. Phụ thuộc
@@ -85,6 +86,7 @@ Quy tắc không ném lỗi nghiệp vụ: chúng trả `Finding`. `LintFailed` 
 | Module | `test_two_texts_on_top_of_each_other_are_reported_once_with_the_second`, `test_a_text_over_the_subtitle_band_is_reported` (đã có) | VK-08, VK-28 |
 | Module | `test_a_soft_open_floor_below_the_limit_is_reported`, `test_a_legacy_layer_is_a_warning_not_an_error`, `test_the_linter_joins_the_findings_of_all_rules` (đã có) | VK-28 |
 | Module | `TestFootageFitRule` (`test_lint_rules.py`), nối dây `lint_rules` (`test_niche_pack.py`) | VK-84 |
+| Module | `TestMapContentRule`, gồm `test_regression_static_orientation_map_has_context` và ca chấm ghim rời rạc (D-169) | VK-28 |
 | Module | các ca kiểm tệp của skeleton (`test_qa.py`) (đã có) | VK-42 |
 
 Kiểm đột biến: sau rà soát độc lập, 38 đột biến được thử; những cái sống sót ban đầu (làm tròn thời gian của cảnh, điều kiện `<` ở cuối khoảng hiện, dải phụ đề, trọng số độ sáng, biên của sàn, hàng ngắn trong sổ, ranh giới của mã) đều đã có test riêng và bị bắt. Chỉ còn một đột biến tương đương: bỏ vế "cùng cảnh" của quy tắc nguồn (hai cảnh không chồng nhau về thời gian; vế đó bảo vệ phần chồng của `Join`).
@@ -102,6 +104,7 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 | Mã hiện nay | Đích trong `qa` | Giữ, tránh |
 | :--- | :--- | :--- |
 | `test_orient_rules`, `orient`, `_CTX['transition']` (kiểm chuyển camera AX-12) | chưa chuyển: dùng `Layer.transitions`, `plane` (EPIC-009T) | không trạng thái chung |
+| `LINT-MAP-EMPTY` | Chấp nhận tiêu đề kèm nhãn vị trí/dòng giải thích trong bản đồ tĩnh (D-169) | Giữ mã, ngưỡng và phép kiểm tấm trống |
 | kiểm `VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-*`, `TX-*` trong `probe.py` | EPIC-009T (kiểm video) | giữ nguyên mã ID kiểm (VK-26) |
 
 ## 10. Điều còn mở
@@ -116,6 +119,7 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
 | 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; 38 đột biến | Không chặn; 10 cần sửa và nhiều đột biến sống sót; đã sửa: sổ tài sản bỏ sót hàng (hàng ngắn, ID viết thường hay in đậm, tiêu đề phụ, khối mã), tiền tố ID (VA-1 và VA-10), từ "bỏ" chỉ tính ở đầu ô tài sản, giấy phép không cần tệp so không phân biệt hoa thường, đường dẫn có dấu cách, ID trùng, tệp ngoài thư mục; chữ ngắn không bị sót khi lấy mẫu, đứng yên đúng bằng ngưỡng và sai số số thực, lớp rỗng không tách khoảng đứng yên, khoảng bị cắt ở độ dài video, cắt cứng không bị báo sàn sáng; test mới cho mọi đột biến sống sót | Một lượt; owner xem ở EPIC-009L |
+| 2026-11-27 | Agent riêng, D-169 | Vòng 1: thiếu khai báo VK-48, tên rỗng qua lint, thiếu ca subtitle. Đã sửa. Vòng 2: 50 test và 11 đối chiếu, không còn phát hiện. | Đạt trong phạm vi MapContentRule. |
 
 ## 12. Kiểm video đã dựng và tờ ghép (EPIC-009T; VK-26, VK-27)
 **Việc:** thay `probe.py`: đo tệp video và ghi bảng kiểm với đúng mã ID của rubric `review-video`, rồi dựng tờ ghép từng giây.

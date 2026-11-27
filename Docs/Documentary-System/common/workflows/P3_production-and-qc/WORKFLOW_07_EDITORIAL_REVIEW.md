@@ -96,13 +96,13 @@ Declare `ACTIVE_REVIEW_PROFILE` at the top of `07_REVIEW_REPORT.md`:
      - Review spoken rhythm and apply identified niche voice and cadence constraints. Diagnose comprehension issues with `check_narration.py`. Confirm `AA-22` spoken-copy and metric parity. Reconcile the actual draft against the Layer 4 per-beat VO budget using `AA-23`, including reserved holds and any relevant accessibility cues.
      - Audit **Audience Assumption Audit (`AA-01`..`AA-24`, [D-160](../../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) vs. `Audience Contract` & Niche `AX`:** Independently verify `05_SCRIPT.md` §2b against [`GUIDE_VOICEOVER_WRITING.md` §2b](../../guides/GUIDE_VOICEOVER_WRITING.md) calibrated to `01_EDITORIAL_DIRECTION.md` §1.1 (`Channel/Subject Familiarity`, `Prior Knowledge Floor/Ceiling`)—checking `AA-01`..`AA-24` separately from niche `AX`, Retention, and Editorial lenses without forcing elementary over-explanation below the floor; verify `AA-07` visual demands directly against `06` & `preview/Sxx_preview.jpg`; flag unresolved `High` comprehension gaps as `Major`. Also verify `01_EDITORIAL_DIRECTION.md` §5 `Mandatory Counter-Evidence` was not omitted downstream.
    - **Role 3: Director Vision & Listening Experience Guardian**
-     - Compare actual narration and storyboard to the approved niche identity, applicable axes, evidence-grounded visual payoffs, listening intent and ending. Preserve distinctive choices that satisfy the approved blueprint. Check that evidence corrections preserve the niche voice where the evidence permits.
+     - Compare actual narration and storyboard to the approved niche identity, applicable axes, evidence-grounded visual payoffs, listening intent and ending. Check opening, payoff and ending in the review page. Compare linked sequences and preserve distinctive choices that satisfy the approved blueprint. Check that evidence corrections preserve the niche voice where the evidence permits.
    - **Role 4: Production Viability, Frame & Mute-Comprehension Engineer**
      - Visually inspect every `preview/Sxx_preview.jpg` frame (first focal point, phone-size legibility, edge overlap, match to shot promise) and evaluate every `craft_signals.py` warning (`PROBLEM` vs `JUSTIFIED`).
      - Cross-check `02_SOURCE_DOSSIER.md` **Platform Readiness**: verify no `LOW-RES` asset is used raw as a full-frame hero shot without `T3-RESTORED` or framed `contain` treatment.
      - For `9:16 Short`, verify the approved opening on mute, UI safe zones and non-redundant text.
-     - For any map shot (`FX-08`): verify `[RULE-06-MAP-SELF-EXPLANATORY]` (communicates its point clearly on mute + includes active camera/route/zone animation).
-     - Where required by niche visual rules (e.g. long-form explanatory sequences), watch and verify the `QG-6` moving preview (`[QG7-CRIT-7]`).
+     - For any map shot (`FX-08`), verify mute comprehension, readable sourcing and appropriate uncertainty. Check motion when selected in the design or required by the niche.
+     - For all Long 16:9, inspect the QG-6 high-risk moving preview and verify the rationale, actual viewing and listening evidence, and use of cleared fallbacks. Keep final-voice and final-render checks that qualify for deferral separate.
    - **Role 5: Platform Policy, Rights & Anti-Slideshow Specialist**
      - Audit 100% of visual (`VA-n`) and audio (`BGM`/`SFX`) assets against `02_SOURCE_DOSSIER.md`: confirm valid `T1`–`T6` classes (`0` `T7`), zero unapproved restricted (`🔴`) assets, and valid `check_stock.py` IDs.
      - Audit **AI Transparency & Anti-Slideshow Authenticity**: verify required AI-voice / synthetic-media disclosures and provenance signals per niche (`CH-9`), and flag any low-effort static slideshow or consecutive text-board (`FX-07`) patterns that risk platform *Inauthentic / Repetitious Content* demonetization.
@@ -124,9 +124,9 @@ Every test ID must evaluate to PASS with cited IDs (criterion 8 is signed by the
 - [ ] `[QG7-CRIT-2]`: Actual narration and storyboard fulfil the approved packaging, progression, payoff, creative identity and listening intent. Independently verify D-160 `AA-01`–`AA-24`, including visual checks for AA-07, with zero unresolved High comprehension gaps.
 - [ ] `[QG7-CRIT-3]` (`[RULE-07-DEFECT-SCHEMA]`, `[RULE-07-ZERO-TOLERANCE]`): 100% of findings logged with all 6 fields + severity; `0` unresolved `Critical` or `Major` defects remain.
 - [ ] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): Zero violations of Layer 0 `[RED-*]` or `[BAN-*]` (100% `F/I/H/U` level-freezing intact, `[RED-03]` emotions grounded in `SF-n` quotes, `[I-n]` uses concise Spoken Aliases, `0` `T7` synthetic fakes, and `100%` `T1–T6` visual/audio rights & Platform Readiness cleared).
-- [ ] `[QG7-CRIT-5]`: Short opening comprehension on mute and UI safe zones verified when applicable. Verify map readability and motion, AI disclosure and anti-slideshow and text-card hygiene.
+- [ ] `[QG7-CRIT-5]`: Short opening comprehension on mute and UI safe zones verified when applicable. Verify map comprehension on mute, motion where specified, AI disclosure and the visual purpose of held images and card runs.
 - [ ] `[QG7-CRIT-6]` (`Niche Public Research Notes`): Where required by the niche, major claims in narration and on-screen labels trace accurately to cited passages in the public Research Notes and `02_SOURCE_DOSSIER.md` (else marked `N/A`).
-- [ ] `[QG7-CRIT-7]` (`Niche Moving Preview`): Where required by the active niche's visual standard (e.g. long-form explanatory sequences), the `QG-6` moving preview was watched and verified free of static slideshow/asset-gap defects (else marked `N/A`).
+- [ ] `[QG7-CRIT-7]` (`Long Moving Preview`): For all Long 16:9 projects, review the `QG-6` moving preview and evidence of its risk, continuity, pacing, legibility and readiness. Record actual motion and audio inspection status. Allow purposeful holds. Short marked `N/A — Short`.
 - [ ] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Owner formal approval recorded (`PASS 🔴 HG-2`) before voice synthesis or final production build begins.
 
 ## SELF-CHECK (answer yes or no; fix every "no")
@@ -144,4 +144,4 @@ Every test ID must evaluate to PASS with cited IDs (criterion 8 is signed by the
   - Creative direction, viewer progression, visual payoff or listening-intent defect → Backtrack to Layer 3 (`QG-3`) when the blueprint is the source.
   - Beat sequence / Pacing imbalance → Backtrack to Layer 4 (`QG-4`).
   - Wording / Conversational tension / Sentence rhythm / Oral phrasing defect → Backtrack to Layer 5 (`QG-5`).
-  - Visual framing / Map animation / Preview frame / Sound design defect → Backtrack to Layer 6 (`QG-6`).
+  - Visual framing / Map comprehension / Preview / Sound design defect → Backtrack to Layer 6 (`QG-6`).

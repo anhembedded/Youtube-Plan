@@ -66,3 +66,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-015](backlog/TASK-015_amn13-cinematic-creative-direction.md) | Ghi hướng điện ảnh của AMN-13 và chuyển công thức giữ chân thành mốc tham khảo. | P1 | ✅ Done (2026-11-27) |
 | [TASK-016](backlog/TASK-016_amn13-cinematic-refinement-and-credibility.md) | Hướng AMN-13 và dự thảo Tập 3 đã cập nhật, chờ bản công bố Tập 1 và 2 để kiểm độ tin cậy. | P1 | 🟡 In progress |
 | [TASK-017](backlog/TASK-017_layer5-scriptwriting-refinement.md) | Ba lượt viết theo giọng ngách, khớp bản lời và bàn giao timing theo tình trạng đo thực. | P1 | ✅ Done (2026-11-27) |
+| [TASK-018](backlog/TASK-018_layer6-visual-and-sonic-craft.md) | Dùng mạch hình và âm theo ý đồ ngách, xác minh tài sản, preview và bàn giao. | P1 | ✅ Done (2026-11-27) |

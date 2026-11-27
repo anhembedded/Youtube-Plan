@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[4]
 AUDIO = {"SFX": ROOT / "Docs/Resources/Audio/SFX", "BGM": ROOT / "Docs/Resources/Audio/BGM", "OUTRO": ROOT / "Docs/Resources/Audio/Outro"}
 CATALOGUE = ROOT / "tools/vidkit/docs/fx/README.md"
 CODE = re.compile(r"\b(SFX|BGM|OUTRO|FX)-(\d+)\b")
-NEW = re.compile(r"required|mới|cần tạo|tạo mới|asset spec|to create|new", re.I)
+NEW = re.compile(r"required|mới|cần tạo|tạo mới|asset spec|to create|new|tech-request", re.I)
 
 
 def catalogue_fx():

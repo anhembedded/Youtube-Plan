@@ -1,4 +1,4 @@
-"""VK-83: map plates longer than 3s must carry narrative content (routes, tracks, zones, or cards)."""
+"""VK-28: flag empty map plates, including stills without orientation content."""
 from __future__ import annotations
 
 from vidkit.scene import Scene
@@ -11,7 +11,7 @@ __all__ = ["MapContentRule"]
 
 
 class MapContentRule(LintRule):
-    """Reports empty map plates longer than min_seconds that lack routes, tracks, zones, descend motion or explanatory cards.
+    """Reports long empty map plates without map content, orientation labels or explanatory cards.
 
     >>> MapContentRule().code
     'LINT-MAP-EMPTY'
@@ -38,16 +38,20 @@ class MapContentRule(LintRule):
             has_tracks = bool(getattr(item.layer, "_tracks", ()))
             has_zones = bool(getattr(item.layer, "_zones", ()))
             has_motion = bool(getattr(item.layer, "_descend_from", None) or getattr(item.layer, "_zoom_from", None))
+            has_orientation = bool(getattr(item.layer, "_title", "") and (
+                getattr(item.layer, "_subtitle", "") or
+                any(place["name"].strip() for place in getattr(item.layer, "_places", ()))
+            ))
             has_cards = any(
                 o.scene == item.scene
                 and getattr(o.layer, "fx_id", None) in ("FX-07", "FX-19", "FX-20", "FX-03", "FX-05")
                 and o.start < item.end and o.end > item.start
                 for o in every
             )
-            if not (has_route or has_tracks or has_zones or has_motion or has_cards):
+            if not (has_route or has_tracks or has_zones or has_motion or has_orientation or has_cards):
                 found.append(Finding(
                     self.code,
-                    f"map plate ({dur:.1f} s) has no routes, tracks, zones, motion, or text cards",
+                    f"map plate ({dur:.1f} s) has no routes, tracks, zones, motion, titled orientation, or text cards",
                     item.scene,
                     item.start
                 ))
