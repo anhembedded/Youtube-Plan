@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "lang": "en",
-  "tail": 3.5,
+  "tail": 3.1,
   "join": {
     "fx": "FX-11",
     "seconds": 0.45
@@ -268,6 +268,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             0.0,
@@ -1032,8 +1033,8 @@
             ]
           ],
           "labels": [
-            "Sasanian Ewer · CMA 1961.200",
-            "Sasanian Plate · Met 63.152"
+            "Sasanian Ewer (1961.200)",
+            "Sasanian Plate (63.152)"
           ],
           "sources": [
             "Comparative · The Cleveland Museum of Art (1961.200 · CC0)",
@@ -1043,6 +1044,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             {
@@ -1061,7 +1063,6 @@
     },
     {
       "name": "SC-8",
-      "tail": 1.5,
       "cameras": {
         "c_chased": {
           "picture": "VA-02b",
@@ -1099,7 +1100,7 @@
               "t": "end",
               "x": 1700,
               "y": 1562,
-              "w": 2924
+              "w": 2788
             }
           ]
         }
@@ -1126,8 +1127,8 @@
             ]
           ],
           "labels": [
-            "Sasanian Silhouette (1961.200)",
-            "Chinese Chased Cup (1951.396)"
+            "Sasanian Ewer (1961.200)",
+            "Tang Cup (1951.396)"
           ],
           "sources": [
             "Comparative · The Cleveland Museum of Art (1961.200 · CC0)",
@@ -1137,6 +1138,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             0.0,
@@ -1357,7 +1359,7 @@
           ],
           "labels": [
             "Side View · Open Frame",
-            "Tang Harpist · CMA 1931.450"
+            "Tang Harpist (1931.450)"
           ],
           "sources": [
             "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
@@ -1367,6 +1369,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             {
@@ -1930,6 +1933,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             {
@@ -2197,8 +2201,8 @@
             ]
           ],
           "labels": [
-            "Sasanian Dish · CMA 1962.150",
-            "Tang Cup · CMA 1951.396"
+            "Sasanian Dish (1962.150)",
+            "Tang Cup (1951.396)"
           ],
           "sources": [
             "Comparative · The Cleveland Museum of Art (1962.150 · CC0)",
@@ -2208,6 +2212,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             {
@@ -2415,6 +2420,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             {
@@ -2720,7 +2726,6 @@
     },
     {
       "name": "SC-20",
-      "tail": 2.0,
       "cameras": {
         "c1": {
           "picture": "VA-20b",
@@ -2843,7 +2848,7 @@
           ],
           "labels": [
             "Taq-e Bostan (~600 CE)",
-            "Meiji Restored Replica · 1900 (PD)"
+            "Meiji Replica (1900 PD)"
           ],
           "sources": [
             "Comparative · Taq-e Bostan rock relief, The Met (1977.683.59 · CC0)",
@@ -2853,6 +2858,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             {
@@ -2958,8 +2964,8 @@
             ]
           ],
           "labels": [
-            "Tang White Ware · 1918.470",
-            "Abbasid Dish · 1915.304"
+            "Tang Porcelain (1918.470)",
+            "Abbasid Dish (1915.304)"
           ],
           "sources": [
             "Comparative · Tang white ware, Cleveland Museum (1918.470 · CC0)",
@@ -2969,6 +2975,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.35,
           "label_gap": 120,
           "span": [
             {
@@ -3122,6 +3129,7 @@
           "layout": "columns",
           "reveal_under": false,
           "slide": 0.5,
+          "margin": 2.55,
           "label_gap": 120,
           "span": [
             0.0,
@@ -3152,7 +3160,6 @@
     },
     {
       "name": "SC-24",
-      "tail": 3.5,
       "cameras": {
         "c1": {
           "picture": "VA-04",
@@ -3211,7 +3218,7 @@
               "t": "end",
               "x": 960,
               "y": 540,
-              "w": 1880
+              "w": 1920
             }
           ]
         }
@@ -3272,7 +3279,7 @@
             },
             "end"
           ],
-          "source_y": 0.955
+          "source_y": 0.958
         }
       ]
     }

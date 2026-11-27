@@ -1,7 +1,7 @@
 # Gói Xuất bản Video (Publishing Package · Rev 3)
 
 - **Video:** How Persian Art Reached Ancient China and Japan (`silk-road-persia-tang-nara-2026`)
-- **Định dạng:** Bản dài tài liệu (16:9 · `8:11`)
+- **Định dạng:** Bản dài tài liệu (16:9 · `8:10`)
 - **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngách:** AMN-8_Museum-Object-Stories
 - **Ngày chuẩn bị:** 2026-11-27 *(Đồng bộ `Rev 3 · VD-06`)*
@@ -41,12 +41,12 @@ Between the Nara mask, the silver cup, and the angular harp, which connection su
 ⏳ Timestamps:
 0:00 - The Japanese Mask Named "Young Persian Boy"
 0:29 - What Gigaku Temple Theater Actually Was
-1:36 - A Chinese Silver Goblet With an Iranian Shape
-2:43 - The Tang Harpist & Carvings at Taq-e Bostan
-3:59 - Silk Road Context: Camels, Horses & Sogdian Merchants
+1:32 - A Chinese Silver Goblet With an Iranian Shape
+2:41 - The Tang Harpist & Carvings at Taq-e Bostan
+3:53 - Silk Road Context: Camels, Horses & Sogdian Merchants
 5:19 - Sea Missions to Tang China & the 756 CE Shoso-in Offering
-6:26 - Iranian Stone Carvings vs. Japanese Wooden Harps
-7:35 - Where the Archive Stops — and What Crossed Borders
+6:30 - Iranian Stone Carvings vs. Japanese Wooden Harps
+7:15 - Where the Archive Stops — and What Crossed Borders
 
 ---
 #SilkRoad #MuseumObjects #AncientHistory #TangDynasty #NaraJapan #PersianArt #HistoryDocumentary
@@ -94,6 +94,6 @@ Between the Nara mask, the silver cup, and the angular harp, which connection su
 
 - **Hành động / lý do:** Một câu hỏi mở duy nhất neo thẳng vào 3 vật chứng (`CH-12`, `D-054`), không dùng *"comment/like/subscribe"* hay khuôn *"Next time you see..."* (`D-061`).
 - **Thẻ nguồn chọn lọc:** Hiển thị đủ 5 mã bảo tàng CMA + kích thước + ghi chú CC0/PD (CMA, The Met, Wikimedia, Tokyo Imperial Museum 1900, Natural Earth) & AI voice trên thẻ hai lớp `FX-21` (`VA-22`).
-- **Trong video:** Câu hỏi hiển thị ở `S76` (`7:58–8:07.5`, căn trái `VA-22a`), nối tiếp bằng `3.5 s` thẻ `FX-21` im lặng hoàn toàn (`8:07.5–8:11.0`, `0` VO, `0` SFX theo `[D-156]`), chỉ giữ nhạc nền `BGM-05` tan êm.
-- **Khi đăng (YouTube End-Screen `AA-24`):** Gắn `1–2` thẻ End-Screen YouTube ở nửa phải (`x=1228..1920`) trong khoảng **`15 s` cuối (`7:56–8:11`, gồm `S75` cuối, `S76`, `S77`)** — vùng này đã giữ trống hoàn toàn trên cả `VA-22a` và `VA-22`.
+- **Trong video:** Câu hỏi hiển thị ở `S76` (`8:01–8:06.5`, căn trái `VA-22a`), nối tiếp bằng `3.5 s` thẻ `FX-21` im lặng hoàn toàn (`8:06.5–8:10.0`, `0` VO, `0` SFX theo `[D-156]`), chỉ giữ nhạc nền `BGM-05` tan êm.
+- **Khi đăng (YouTube End-Screen `AA-24`):** Gắn `1–2` thẻ End-Screen YouTube ở nửa phải (`x=1228..1920`) trong khoảng **`10–12 s` cuối (`7:58–8:10`, gồm cuối `S75`, `S76`, `S77`)** — vùng này đã giữ trống hoàn toàn trên cả `VA-22a` và `VA-22`.
 - **Kiểm tra:** Vùng End-Screen không đè chữ, phụ đề hoặc thông tin ghi công; kiểm tra trực quan trên màn hình trước khi xuất bản.
