@@ -9,6 +9,7 @@
 - **Vai trò ngôn ngữ:** {{LANG_ROLE}} <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0, 04 v1.0` · `LAST_VALIDATED: {{DATE}}`
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
@@ -63,9 +64,9 @@
 
 **Bàn giao phần kết và nguồn:** [Câu chuyển có lời nếu được chọn, thẻ nguồn chọn lọc nếu ngách yêu cầu và màn hình điều hướng. Ghi mốc từng phần và dẫn Research Notes khi áp dụng.]
 
-## 2b. Kiểm toán Giả định Khán giả (Audience Assumption Audit — `AA-01`..`AA-12`, [GUIDE_VOICEOVER_WRITING §2b](../guides/GUIDE_VOICEOVER_WRITING.md))
+## 2b. Kiểm toán Giả định Khán giả & Độ chuẩn Chứng cứ (`AA-01`..`AA-24`, [GUIDE_VOICEOVER_WRITING §2b](../guides/GUIDE_VOICEOVER_WRITING.md))
 
-<!-- RULES: Không đánh dấu PASS/FAIL máy móc; kiểm từ góc nhìn khán giả lần đầu ("Do not assume prior knowledge unless the script explicitly establishes it") và chỉ rõ Beat/Câu cho mọi giả định phát hiện được. -->
+<!-- RULES: Không đánh dấu PASS/FAIL máy móc; kiểm từ góc nhìn khán giả lần đầu ("Do not assume prior knowledge unless the script explicitly establishes it") và chỉ rõ Beat/Câu cho mọi giả định hoặc sai lệch thời lượng/chứng cứ phát hiện được. -->
 
 | Mã `AA-nn` | Vị trí (`Beat / Câu`) | Phát hiện giả định (Kịch bản đang mặc định gì?) | Mức độ (`High` / `Medium` / `Low`) | Đề xuất & Trạng thái xử lý |
 | :---: | :---: | :--- | :---: | :--- |
@@ -75,7 +76,7 @@
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
 - [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records all 3 passes (`Pass A: Structure & Loops`, `Pass B: Conversational Tension`, `Pass C: Compression & S/M/L Rhythm Contrast`) with dates, word counts, and concrete edit notes.
-- [ ] `[QG5-CRIT-2]` (`Format Runtime Fit`): Estimated runtime (`words ÷ measured/reference WPM + silence seconds`) fits the target runtime of `04_STORY_ARCHITECTURE.md` within the niche's tolerance, with post-climax exit tail inside budget (`<= 50 s` Long / `<= 14 s` Short).
+- [ ] `[QG5-CRIT-2]` (`Format Runtime Fit`): Estimated runtime (`words ÷ measured/reference WPM + silence seconds`) fits the target runtime of `04_STORY_ARCHITECTURE.md` within the niche's tolerance, with `SEQ-01 <= 80` words on Long (`0–15 s <= ~45` words on Short) and post-climax exit tail inside budget (`<= 50 s` Long / `<= 14 s` Short).
 - [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md`; `[I-n]` uses concise `<= 5-word` Spoken Attribution Aliases or beat-level attribution (zero repetitive Wikipedia clauses).
 - [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Zero psychological fabrication `[RED-03]`; every emotional state or quote traces to `SF-n` / `F-n` / `I-n` in `02_SOURCE_DOSSIER.md`.
 - [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): `05b_VOICE_PRODUCTION.md` provides phonetic respelling (`/IPA/` or phonetic guide) for 100% of proper names, places, codes, and ambiguous Sino-Vietnamese terms.
@@ -83,4 +84,5 @@
 - [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Both `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` use valid model delivery cues (`strip_voice_tags.py` clean), strip `[F-n]` tags from `05b` TTS copy, and isolate exact-second silences as `video-retime` notes obeying the Format Silence Cap.
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
 - [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): `check_narration.py` screening passed and `Sentence lengths:` vector verified: (a) opening obeys Format Profile (`0–3 s` interrupt + zero admin clutter in `0–15 s` for Short; `0:00–0:30` Click-Promise Validation for Long), (b) sentence lengths obey Format ceiling (`<= 15–18` words Short; `<= 25` words Long) with `S/M/L` rhythm contrast (`0` runs of `> 3` consecutive same-bucket `M`/`L` sentences), and (c) every Beat Sheet `[RE-HOOK]` / `[OPEN-Q#]` is verbalized cleanly.
-- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): First-time listener audit against `AA-01`..`AA-12` (`GUIDE_VOICEOVER_WRITING.md` §2b) is logged in `§2b` with concrete `Beat/Sentence` citations and `High`/`Medium`/`Low` severities; `0` unresolved `High` prior-knowledge gaps remain and `AA-07` visual demands are handed to Layer 6.
+- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): First-time listener & fidelity audit against `AA-01`..`AA-24` (`GUIDE_VOICEOVER_WRITING.md` §2b, calibrated to `01_EDITORIAL_DIRECTION.md` §1.1 `Audience Contract`) is logged in `05_SCRIPT.md` §2b with exact-match Pass Log parity (`AA-22`), reconciled per-beat spoken runtime (`AA-23`), specific `Beat/Sentence` findings and `High` / `Medium` / `Low` severities; `0` unresolved `High` gaps remain, and `AA-07`/`AA-24` visual/end-screen demands are handed explicitly to Layer 6 (`06_VISUAL_STORYBOARD.md`).
+- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): First-time listener & fidelity audit against `AA-01`..`AA-24` (`GUIDE_VOICEOVER_WRITING.md` §2b) is logged in `§2b` with exact-match Pass Log parity (`AA-22`), reconciled per-beat runtime (`AA-23`), concrete `Beat/Sentence` citations and `High`/`Medium`/`Low` severities; `0` unresolved `High` gaps remain and `AA-07`/`AA-24` visual/end-screen demands are handed to Layer 6.

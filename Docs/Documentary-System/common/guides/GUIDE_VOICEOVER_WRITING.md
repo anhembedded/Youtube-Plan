@@ -79,7 +79,7 @@ Khi tự kiểm ở Tầng 5 (`QG-5`) và phúc kiểm ở Tầng 7 (`QG-7`), đ
 
 **Cảnh báo chống phình bài giảng:** Không phải mọi kiến thức đều cần giải thích. Chỉ bổ sung đúng phần nền tối thiểu cần thiết để người xem hiểu luận điểm, cơ chế hoặc mạch truyện; tránh biến video kể chuyện thành bài giảng nhập môn dài dòng.
 
-### 2. Bảng 12 Tiêu chí Kiểm toán (`AA-01` đến `AA-12`)
+### 2. Bảng 24 Tiêu chí Kiểm toán (`AA-01` đến `AA-24`)
 
 | ID | Nhóm giả định | Câu hỏi kiểm tra | Điều kiện đạt | Mức kiểm chính |
 | :---: | :--- | :--- | :--- | :---: |
@@ -95,6 +95,18 @@ Khi tự kiểm ở Tầng 5 (`QG-5`) và phúc kiểm ở Tầng 7 (`QG-7`), đ
 | **`AA-10`** | **Information Retention** | Có giả định người xem nhớ một thông tin đã giới thiệu từ khá lâu trước đó không? | Thông tin then chốt được nhắc gọn hoặc tái kích hoạt bằng hình/lời khi dùng lại. | `QG-5` / `QG-7` |
 | **`AA-11`** | **Perspective** | Kịch bản có mặc định người xem đồng ý với một quan điểm, đánh giá hoặc cách diễn giải nào không? | Phân biệt rạch ròi giữa dữ kiện (`F-n`), diễn giải (`I-n`) và giả thuyết (`H-n`). | `QG-5` / `QG-7` |
 | **`AA-12`** | **Ambiguity** | Có đại từ, tên gọi, mốc thời gian hoặc cách diễn đạt nào dễ hiểu theo nhiều nghĩa khi nghe không? | Chủ thể và nghĩa câu đủ rõ ngay trong lần nghe đầu tiên. | `QG-5` / `QG-7` |
+| **`AA-13`** | **Gallery & Display Context** | Có ngầm miêu tả hiện vật đang trưng bày tại phòng/tủ kính hay đặt nhầm niên đại phòng trưng bày không? | Chỉ nhắc ngữ cảnh trưng bày nếu hồ sơ hiện hành xác nhận *on view*; không gán tuổi cổ vật cho tên gallery. | `QG-5` / `QG-7` |
+| **`AA-14`** | **Role vs. Performer vs. Maker** | Có gộp nhầm giữa *nhân vật vai diễn (character)*, *người biểu diễn (performer)* và *nghệ nhân chế tác (maker)* không? | Tách bạch ba đối tượng bằng ngôn từ trực tiếp ngay khi giới thiệu hiện vật biểu diễn. | `QG-5` / `QG-7` |
+| **`AA-15`** | **Four-Tier Evidence Precision** | Có gộp nhầm *Representation* (hình tượng) / *Artistic Influence* (ảnh hưởng) / *Cultural Transmission* (truyền bá) / *Object Provenance* (nguồn gốc)? | Không dùng sự tương đồng giữa hai vật chứng để mặc định chung một tuyến đường hoặc một nguồn gốc chế tác. | `QG-5` / `QG-7` |
+| **`AA-16`** | **Primary vs. Contextual Separation** | Hiện vật *bằng chứng trực tiếp (Primary)* và hiện vật *bối cảnh xã hội/thương lộ (Contextual)* có bị gộp ngang hàng không? | Gọi rõ hiện vật nào minh họa bối cảnh thời đại, hiện vật nào chứng minh trực tiếp luận điểm. | `QG-5` / `QG-7` |
+| **`AA-17`** | **Chronological Alignment** | Khi ghép nhiều dòng lịch sử/địa lý (VD: `612` vs. `618` vs. `651`), kịch bản và bản đồ có làm phẳng thành một tuyến niên đại sai không? | Giữ đúng thứ tự thời gian từng nhánh; bản đồ lịch sử không vẽ sai biên giới hiện đại hoặc gộp tuyến chưa kiểm chứng. | `QG-5` / `QG-7` |
+| **`AA-18`** | **Group-to-Object & Unit Precision** | Có đem nhận định cấp nhóm (*"many masks"*, *"752 Shōsō-in masks"*, *"15–25 strings"*) hay phép nhân kích thước (`4×`) gán cho một hiện vật/phù điêu đơn lẻ không? | Chỉ định rõ cấp độ khái quát của nguồn; không tự vẽ tỷ lệ chiều cao từ hệ số chưa rõ đơn vị đo. | `QG-5` / `QG-6/7` |
+| **`AA-19`** | **Survey-Negative vs. Global-Negative** | Có biến giới hạn của tài liệu tra cứu (*"none in this survey"*, *"museum records we consulted..."*) thành phủ định tuyệt đối (*"zero anywhere"*) không? | Neo mọi phủ định vào đúng phạm vi khảo sát/kho lưu trữ được dẫn và kiểm mốc kết thúc trong nguồn. | `QG-5` / `QG-7` |
+| **`AA-20`** | **Directional Geographic Ambiguity (`EN`)** | Bản tiếng Anh quốc tế (`International-EN`) có dùng *"western / west"* dễ hiểu nhầm sang châu Âu/Mỹ thay vì Ba Tư/Tây–Trung Á không? | Dùng địa danh/văn hóa cụ thể (*Iranian*, *Persian*, *Central Asian*, *West Asian*); trừ khi đối chiếu Đông–Tây rõ nghĩa. | `QG-5` / `QG-7` |
+| **`AA-21`** | **Earned Documentary Voice vs. Lecture/AI Meta** | Có câu mở bình luận cấu trúc kiểu AI (*"delivers its final reversal"*, *"the story shifted"*) hoặc giọng giảng bài bảo tàng đều đều không? | Để chi tiết hiện vật tự dẫn chuyển; cắt câu meta-signposting và cân bằng nhịp đối thoại sắc gọn. | `QG-5` / `QG-7` |
+| **`AA-22`** | **Pass Log & Metric Exact Parity** | Bảng Pass Log, `check_narration.py` vector, tổng từ và trích dẫn trong `AA-01..24` có khớp 1:1 với lời đọc cuối cùng không? | Không còn dòng gộp hỏng hay số liệu từ nháp cũ; mọi chỉ số khớp văn bản cuối tại `QG-5` và `QG-7`. | `QG-5` / `QG-7` |
+| **`AA-23`** | **Per-Beat Spoken Runtime Audit** | Tổng số từ chia WPM khóa + khoảng lặng của **từng Beat riêng lẻ** có khớp khung giây ở `04_STORY_ARCHITECTURE.md` không? | Đạt chuẩn `words ÷ locked WPM + pause` theo từng Beat (Opening C dài `~25–30 s`, không phình quá `SEQ` budget). | `QG-5` / `QG-7` |
+| **`AA-24`** | **Catalog ID & Interactive End-Screen Window** | Số hiệu kiểm kê có hiện trên hình ở lần xuất hiện đầu và End Screen `16:9` có chừa cửa sổ `10–15 s` cuối (giữ `3.5 s` `FX-21` im lặng) không? | Khớp quy chuẩn minh bạch nguồn và vùng chừa End Screen sạch phụ đề/đồ họa ở `QG-6/7`. | `QG-6` / `QG-7` |
 
 ### 3. Cách ghi nhận & Phân mức độ (Không chấm PASS/FAIL máy móc)
 
@@ -102,6 +114,13 @@ Mỗi phát hiện phải chỉ đích danh **`Beat` / `Câu`** và xếp theo `
 - **`High` (Bắt buộc sửa trước `QG-5` / `QG-7` PASS):** Người xem không có kiến thức nền này sẽ khó hiểu, mất dấu mạch suy luận hoặc hiểu sai bản chất luận điểm.
 - **`Medium` (Nên sửa / tinh chỉnh):** Người xem vẫn theo được ý chung nhưng mất sắc thái hoặc phải suy đoán thêm.
 - **`Low` (Ghi chú tối ưu):** Không làm đứt mạch hiểu; cân nhắc sửa nếu không làm phình thời lượng.
+
+### 4. Ba Hàng rào Bằng chứng Gốc & Ngân sách Mở bài (Source Entailment & Hook Word Cap)
+
+Khi rà soát kịch bản ở Bước `3b` (`QG-5`) và Vai 1–2 (`QG-7`), bắt buộc kiểm tra thêm 3 lỗi ngầm định mà công cụ đếm câu cơ học không phát hiện được:
+1. **`No Synthetic Events` (Cấm ghép sự kiện giả định & Đọc nhầm ngày lập biểu đồ):** Không ghép hai dữ kiện thật nhưng độc lập trong cùng tài liệu thành một cảnh hay sự kiện lịch sử không được nguồn ghi nhận (ví dụ: ghép *ước tính sụt giảm số ấp* + *lệnh cấm đi đêm* thành *"cuộc đi kiểm tra thực địa ban đêm"*). Với mọi biểu đồ hoặc bảng thống kê lưu trữ, phải kiểm tra **ngày lập tài liệu gốc** để phân biệt *dữ liệu thực tế*, *đường dự phóng*, và *ô lưới trống do mẫu giấy in sẵn*.
+2. **`Subgroup, Unit & Chronology Entailment` (Bảo toàn nhóm con, đơn vị & trình tự ngày ký):** Giữ nguyên đơn vị đo của nguồn (`hamlets attacked` ≠ `total attacks`), khung thời gian của từng vế so sánh, và phạm vi nhóm con khảo sát (`insecure villages` ≠ toàn bộ mẫu khảo sát; không suy rộng tâm lý của một nhóm sang mọi cộng đồng). Trước khi viết từ nối nhân quả (*"Confronted with that warning..."*), phải đối chiếu ngày ban hành giữa các văn bản để không đảo ngược trình tự thời gian thành quan hệ nhân quả.
+3. **`SEQ-01` Opening Word Cap cho Bản dài (`≤ 80` từ):** Tổng số từ toàn bài khớp WPM không đảm bảo phần Mở bài khớp khung thời gian. Với `Profile B: Long 16:9`, tổng lời đọc của `SEQ-01` (`0:00–0:35`) không vượt quá **`80` từ** (`~30–35 s` tính cả khoảng lặng ở `145–150 WPM`) để tránh dồn quá nhiều con số và trượt lời hứa tiêu đề/thumbnail sang gần phút thứ nhất khi thu âm thật.
 
 ---
 

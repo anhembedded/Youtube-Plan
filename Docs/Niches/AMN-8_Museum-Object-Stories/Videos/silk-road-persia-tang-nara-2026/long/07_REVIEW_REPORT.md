@@ -1,140 +1,130 @@
-# 07 — Báo cáo Phản biện Độc lập 5 Vai (Five-Role Review Report)
+# TẦNG 7 · BÁO CÁO PHẢN BIỆN ĐỘC LẬP 5 VAI — `long/en` (`Vòng 7 · Rev 3 · VD-06`)
 
-<!-- SCHEMA: REVIEW_REPORT_V3 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS, HG2_APPROVAL -->
-- **Video:** How Persian Art Hid Inside Tang China & Nara Japan (`silk-road-persia-tang-nara-2026`)
-- **Định dạng:** Bản dài 16:9 (`10:30` = `630.0 s` · `long/en`)
-- **Hồ sơ Phản biện Khóa theo Định dạng (`ACTIVE_REVIEW_PROFILE`):** `Profile B: Long 16:9 (0–30 s xác nhận Title/Thumbnail · Open Loop mỗi 2–3 phút · Conversational Tension & nhịp sóng S/M/L trần 25 từ · khoảng lặng 1.0–2.5 s có Room Tone -36 dB · thẻ kết FX-21 im lặng 3.5 s theo D-156)`
-- **Giai đoạn Kiểm định (`RULE-07-IDEA-LEVEL`):** `Idea Stage` (trước khi thu/sinh giọng thật & dựng bản `.mp4` cuối; mọi thông số phụ thuộc file giọng thật hoặc render cuối như WPM đo trên audio, kiểm phát âm trên file thu, sai số mili-giây `.srt`, tọa độ crop/spotlight/zoom cuối hay độ lớn LUFS thực tế được ghi `chờ giọng` / `chờ dựng`, không tính là lỗi chặn `QG-7`).
-- **Tính độc lập ngữ cảnh (`RULE-07-INDEPENDENCE`):** Phiên phúc kiểm độc lập **Vòng 6 (`VD-05` Rev 2 sau khắc phục `ERR-11`..`ERR-13` & áp dụng [D-160](../../../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md), `2026-11-26`)** chạy trong ngữ cảnh tách biệt với đội soạn sửa `02..06b` & `VA-*`, chỉ đọc `02_SOURCE_DOSSIER.md`, `Docs/Evidence/SRC-505..511.txt`, `DECISIONS.md` (`VD-01..VD-05`), `TRACKING.md`, quy chuẩn `rules/00..03`, `Channel/Editorial-and-Trust.md`, `pack.json`, các tệp `04..06b` ở chế độ chỉ đọc và các khung xem trước tái xuất (`preview/Sxx_preview.jpg`, `preview_motion_82s.mp4`). Lưu ý trung thực: độc lập về ngữ cảnh phiên làm việc, không phải độc lập về mô hình AI; đánh giá hình ảnh qua công cụ đọc ảnh/video nên cảm nhận cuối trên thiết bị thuộc về Owner tại `HG-2`/`HG-3`.
-- **Ngách:** AMN-8 — Museum Object Stories (Objects of Asia)
-- **Ngày lập:** 2026-11-26 *(Phúc kiểm độc lập Vòng 6 — Sau sửa `ERR-11..13` & Kiểm toán `D-160`)*
-- **Cổng chất lượng:** `QG-7` (trước khi trình 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟢 PASS (QG-7)
+> **Trạng thái cổng `QG-7`:** `🟢 PASS (Vòng 7 · Rev 3)` · **Cổng kế tiếp:** `🔴 HG-2 — Chờ Owner duyệt lại` *(theo cơ chế Reset `TRACKING.md` §3 từ quyết định `VD-06`)*
+> **Phạm vi & Giai đoạn kiểm tra (`[RULE-07-IDEA-LEVEL]`):** Kiểm tra ở **Giai đoạn Ý tưởng (Idea stage — trước khi thu âm `TTS` và trước khi dựng `.mp4` với `vidkit`)**. Các điểm thuộc giai đoạn sau (tốc độ đọc thực tế trên file `.mp3` thật, độ lệch cue từng giây trên thanh waveform, tọa độ hộp highlight/crop cuối trong `scenes.json`, safe-zone cắt pixel khi render) được ghi rõ **`chờ giọng`** hoặc **`chờ dựng`** và **không** phải blocker của `QG-7`.
+> **Tuyên bố tính độc lập (`review-preproduction/SKILL.md` §1):** Phiên phản biện đóng mũ **QA / Policy Reviewer** (Hiến pháp §1), đối chiếu chéo toàn bộ gói hồ sơ Rev 3 (`01_EDITORIAL_DIRECTION.md`, `02_SOURCE_DOSSIER.md`, `long/03_DIRECTOR_BLUEPRINT.md`, `long/04_STORY_ARCHITECTURE.md`, `long/en/05_SCRIPT.md`, `long/en/05b_VOICE_PRODUCTION.md`, `long/06_VISUAL_STORYBOARD.md`, `long/06b_AUDIO_DESIGN.md`, `long/en/publish/Publish-Pack.md`), `14` đồ họa `T4` tái xuất, `77` ảnh `preview/Sxx_preview.jpg`, `preview_motion_82s.mp4`, trang HTML `06_VISUAL_STORYBOARD_review.html`, và kết quả chạy thực tế các công cụ kiểm tra. *(Lưu ý minh bạch: kiểm tra độc lập về vai trò, tiêu chuẩn và bằng chứng trên đĩa, thực hiện trên cùng hệ thống mô hình AI; quyền phê duyệt `🔴 HG-2` thuộc tuyệt đối về Chủ dự án Nathan Tran.)*
 
 ---
 
-## 0. Kết quả Sàng lọc Cơ học Trước Phản biện & Phúc kiểm (Mechanical Screening Summary)
+## Section A · Kết luận Điều hành & Điểm Biên tập Định tính (`L3`)
 
-| Công cụ / Hạng mục kiểm cơ học | Kết quả chạy thực tế (Vòng 6 — Sau sửa `ERR-11..13`) | Bằng chứng / Ghi chú xử lý |
-| :--- | :---: | :--- |
-| `check_narration.py` (`long/en/05_SCRIPT.md --lang en`) | `0 REVIEW` (`87` câu · PASS `NR-1..NR-11`) | `Sentence lengths:` `11 17 16 7 7 14 7 11 16 9 16 12 7 12 13 19 10 17 14 7 19 12 19 11 16 12 20 8 14 8 20 9 12 11 17 15 14 7 14 16 19 16 11 20 18 12 14 19 15 14 16 8 18 9 18 15 17 8 16 14 20 11 17 16 17 7 14 12 17 11 19 15 15 7 12 11 22 13 10 23 7 16 15 17 20 10 17`. Không quá 3 câu đồng nhóm `M`/`L`; câu dài nhất `23` từ (`<= 25`). Xác nhận `2` câu hỏi (`B02`, `B23`) đạt chuẩn `NR-7` (`<= 2`). Khớp 1:1 với `05b_VOICE_PRODUCTION.md` (`1,204` từ = `401 + 668 + 135`). |
-| `strip_voice_tags.py` (`05` & `05b`) | `0` thẻ giọng thừa (exit `0`) | Chạy trực tiếp ở Vòng 6 trên `05_SCRIPT.md`: `removed 0 tag(s): none` (`32,544 -> 32,544` ký tự); `05b` giữ nguyên khối TTS sạch từ Vòng 5 (`0` thẻ). |
-| `craft_signals.py` (`--format long --lang en`) | `1/12` tín hiệu (`CR-08`: `9` asset `>= 3` shots · `9/9 JUSTIFIED`) | `CR-01..07`, `CR-09..12` đều `none`. `9` asset trong `CR-08` đã giải trình đầy đủ `9/9 JUSTIFIED` ở §1.3. |
-| `check_stock.py` & `storyboard_html.py` | `31` mã âm thanh/FX đủ (`0` thiếu) · `77/77` khung đủ | `storyboard_html.py`: `77 shots, 0 without a real asset yet, 0 named files missing`. |
-| `check_docs.py --skip-tests` | **`OK: 1076 Markdown files checked`** (exit `0`) | Toàn bộ `7` lỗi CI `ERR-11` (`SRC-511`, ký hiệu bản vẽ `FSA.A.06 05.0921`, từ khóa trong `02`/`DECISIONS.md`/`TRACKING.md` và `2` template) đã sửa sạch 100%. *(Ghi chú tách riêng ngoài gói video: `2` unit test baseline `tools/vidkit` liên quan `D-156` trên `pack.json` không thuộc phạm vi gói tiền kỳ tập này.)* |
-| Mở đọc trực tiếp `preview_motion_82s.mp4` (`7,911,918 B` = `7.55 MB`, `90.0 s`, `S59–S70`) & `preview/` | **PASS 100%** | Kiểm trực tiếp toàn đoạn `00:00–01:29`: **`S64` (`00:40–00:47`, `VA-20b`) tách lớp HUD đứng yên hoàn toàn trên nền chuyển động, `0` cắt mép chữ**; **`S67` (`01:07–01:14`, `S67_preview.jpg`) hòa nền mượt `D-126` xóa sạch dải xám dọc**; `S63`, `S66`, `S70` hòa nền dịu; `S35_preview.jpg` sạch trùng nhãn `"Comparative ·"`; `[QG6-CRIT-9]` trong `06` khớp `7.55 MB` / `S59–S70`. |
+1. **Verdict `QG-7`:** **`🟢 PASS`** — **`0` lỗi Critical mở, `0` lỗi Major mở, `0` lỗi Minor mở.** Toàn bộ `19` vấn đề trong báo cáo phản biện sâu của Owner (`ISSUE-01`..`ISSUE-19` và các mục Mục 3–16 trong chỉ đạo `VD-06`, tương ứng hệ thống `AA-01`..`AA-24` thuộc `D-160`) đã được xử lý đồng bộ ở Tầng 2 (`02`), Tầng 3 (`03`), Tầng 4 (`04`), Tầng 5 (`05`/`05b`), Tầng 6 (`06`/`06b`), tài sản `T4` (`VA-19..22`), `Publish-Pack.md`, và đã xác minh trực quan trên `preview/` sau lần sửa đồ họa cuối cùng.
+2. **Thang điểm Biên tập Định tính (`L3` — đánh giá chuyên môn biên tập theo rubric 1–10, KHÔNG phải dự báo retention hay số liệu YouTube Analytics thật):**
 
----
-
-## 1. Đánh giá từ 5 Vai Phản biện Độc lập (`RULE-07-NO-RUBBER-STAMP`)
-
-### Vai 1: Thẩm tra viên Dữ kiện, Sự thật & Quy gán Văn nói (Fact, Evidence & Spoken Attribution Auditor)
-- **Kiểm chứng Nguồn & Bằng chứng (`02_SOURCE_DOSSIER.md` + `SRC-505..511.txt` + `AMN-8/Sources.md`):**
-  - `SRC-511` đã đăng ký hợp lệ vào `Docs/Niches/AMN-8_Museum-Object-Stories/Sources.md` (`ERR-11` đã sửa, `check_docs.py --skip-tests` pass 100%).
-  - Các tư liệu `CC0`/`PD` bổ sung ở `VD-05` (`VA-23/23b` *Ṭāq-e Bostān* `Met 1977.683.59`, `VA-24` kho *Shōsō-in* Wikimedia `CC0`, `VA-25` sứ trắng Đường `CMA 1918.470`, `VA-26` đĩa men trắng chấm xanh Basra `CMA 1915.304`) và hai đồ họa `VA-21c` (`S50`), `VA-21e` (`S62`) khớp 100% hồ sơ sơ cấp & chuyên khảo.
-- **Kiểm định `[RED-01..03]` & `Spoken Attribution Alias (≤ 5 từ)` trong `05_SCRIPT.md` (`Rev 2`, `1,204` từ):**
-  - Toàn bộ sửa đổi `B01–B02` (vai diễn vs. nơi chế tác), `B05` (`I-01` tạo hình sân khấu), `B13` (*"show how Tang artists imagined"*), `B17` (*"show"* thay `"prove"`), `B19` (bỏ suy đoán mất đàn), `B20` (cân bằng hai chiều `F-17`) và `<= 5`-word Spoken Aliases đều giữ nguyên chính xác; `0` bịa đặt `[RED-03]`.
+| # | Tiêu chí (`review-rubric-and-modes.md` §2) | Điểm (`L3`) | Cơ sở định tính trực tiếp từ gói Rev 3 |
+| :--- | :--- | :---: | :--- |
+| 1 | Strategic fit & audience promise (`CH-6`, `PB-21`) | `9.0 / 10` | Tiêu đề `How Persian Art Reached Ancient China and Japan` (`49` ký tự) mở thẳng đúng `B01` (`Japan + Persia`), giữ góc *Truy vết ngược* phân biệt 4 tầng bằng chứng. |
+| 2 | Central insight strength (`D-035`, `D-036`) | `9.0 / 10` | Luận điểm trung tâm phân biệt rành mạch `Representation` vs `Artistic Influence` vs `Transmission` vs `Provenance`, kết về di sản chung vượt biên giới mà không dựng cầu nối giả. |
+| 3 | Story architecture & progression (`04`, `AX-2`) | `9.0 / 10` | `23` Beats (`491 s = 8:11`), Opening nén còn `29 s` (`5.91% <= 6.0%`), `B12–B13` bối cảnh nén còn `36 s`, bản lề chuyển nửa sau rõ ràng, không false ending. |
+| 4 | Hook & retention design (`AX-1`, `AX-3`) | `8.5 / 10` | `S01` cận cảnh mặt nạ `1949.158` sắc nét, mở câu hook không giả định gallery hay suy nghĩ khán giả, giải mã từng lớp sau `18 s` và giữ Open Loop tới Climax `B19` (`78.6%–84.9%`). |
+| 5 | Factual integrity & interpretive discipline (`F-n`) | `9.5 / 10` | Tách *Primary* (`1949.158`, `1951.396`, `1931.450`) và *Context* (`1967.147`, `1955.295`), nắn đúng niên đại `612 → 618 → 630 → 651`, giới hạn suy rộng `752` / `4×` / `17th c.` Lawergren. |
+| 6 | Spoken language & voice (`CH-8`, `D-055`, `AA-01..24`) | `9.0 / 10` | `91` câu = `1,061` từ @ `138 WPM`, **`Total REVIEW rows: 0`** (`check_narration.py`), câu dài nhất `19` từ (`<= 25`), tương phản nhịp `S/M/L` đều, `0` tag ElevenLabs trong lời đọc, giọng documentary thay vì bài giảng bảo tàng. |
+| 7 | Visual storytelling & sound (`AX-6`, `AX-12`, `06b`) | `9.0 / 10` | `14` đồ họa `T4` dựng mới sắc nét, đã sửa triệt để tràn chữ `VA-19d` & `VA-22`, nền mở rộng studio `D-126` (`0` viền đen), `VA-22a` & `VA-22` chừa trống vùng phải `x=1228..1920` suốt `15 s` cuối cho End Screen. |
+| 8 | Packaging & discoverability (`Publish-Pack.md`) | `9.0 / 10` | `Publish-Pack.md` đồng bộ trọn `49`-char title, `8` chapter khớp `8:11`, Description & Pinned Comment sạch copy-paste (`0` placeholder/draft note), hướng dẫn rõ cửa sổ End-Screen `15 s` (`7:56–8:11`). |
+| 9 | Production feasibility & state sync (`CC0`, `SRC-248`) | `9.5 / 10` | `77/77` shots đủ asset (`0` thiếu, `0` vi phạm `D-113`, `0` `T7`), `30/30` mã `FX`/`BGM`/`SFX` có sẵn trong kho (`check_stock.py` exit `0`), sẵn sàng cho Tầng 8 sau `🔴 HG-2`. |
+| 10 | Measurement & learning readiness | `chờ dựng / chờ xuất bản` | Chỉ đo được sau khi dựng (`vidkit`) và có ảnh chụp `YouTube Studio` tại `Results.md`. |
 
 ---
 
-### Vai 2: Nhà phê bình Giữ chân, Tự sự & Văn nói cho Tai nghe (Retention, Narrative & Ear-Readiness Critic)
-- **Cầu nối Đóng gói → Mở đầu (`01` → `B01–B02`/`S01–S05`):** Xác nhận trực tiếp nghịch lý *Young Persian Boy* trên mặt nạ Nara `1949.158` (`S01–S03`), ghép song khung chén bạc Đường `1951.396` (`S04`) và bản đồ 3 vùng neo `Option B` tràn viền `VA-19a` (`S05`), không AI cliché (`NR-10` PASS).
-- **Kiểm toán Mốc Giữ chân & Nhịp câu (`Profile B: Long 16:9`):** `check_narration.py` đạt `0 REVIEW` trên `87` câu (tối đa `23 <= 25` từ), `3` Open-Loop Re-hook (`B05, B08, B15`), *kugo* đưa lên `B18` chuẩn bị cho đỉnh muộn `B19` (`81–86%`), `SEQ-05` `45 s <= 50 s`.
-- **Phúc kiểm Độc lập Giả định Khán giả (`AA-01`..`AA-12`, [D-160](../../../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) tách bạch khỏi `AX` / Retention / Editorial:**
-  - Đối chiếu bảng `05_SCRIPT.md` §2b (`AA-01`..`AA-12`) dưới góc nhìn **người nghe lần đầu** (*Do not assume prior knowledge unless the script explicitly establishes it*):
-    - `AA-01` (`High`, `B01–B02`): Khẳng định ngay *"It names a role, not a craftsman"* & *"Persia did not manufacture all these objects"* — **Đạt**.
-    - `AA-02` (`High`, `B03/06/09/13/16/18–19`): Giải thích tức thì *gigaku* (*masked temple dance*), *stem cup* (*small wine goblet*), *Sasanian Empire*, *angular harp* (*L-shaped frame*), *sancai* (*three-color ceramic style*), *Kentōshi* (*official missions*), và giới thiệu *kugo* ở `B18` trước `B19` — **Đạt**. *(Ghi nhận nhỏ không chặn: ô `AA-02` bảng §2b viết tóm tắt "three-color lead glaze" trong khi lời đọc `B13` dùng "three-color ceramic style".)*
-    - `AA-03`, `AA-04`, `AA-05`, `AA-06`, `AA-08..AA-12`: Tất cả điểm `High`/`Medium`/`Low` đã giải quyết sạch trong VO (`B04–B20`).
-    - **`AA-07` (`High`, kiểm đối chiếu trực tiếp trên `preview/` thật):** `VA-23/23b` (`S35, S36, S66`), `VA-24` (`S61, S62`), và `VA-25`/`VA-26` (`S70`) đều đã kiểm bằng `read_file` trên cả ảnh gốc lẫn khung preview — hiển thị trực diện phù điêu thuyền đàn hạc *Ṭāq-e Bostān*, kho gỗ *Shōsō-in*, và cặp gốm Đường ↔ Basra, **0 điểm `High` còn mở**.
+## Section B–C · Kết quả Kiểm tra Cơ học (Mechanical Checks — Đã chạy thực tế trên Rev 3)
+
+| Công cụ / Kiểm tra | Lệnh / Đối tượng | Kết quả thực tế quan sát được | Trạng thái |
+| :--- | :--- | :--- | :---: |
+| **`check_narration.py`** | `long/en/05_SCRIPT.md --lang en` | **`91 sentences` · `Total REVIEW rows: 0`** · `NR-1..NR-11` toàn bộ **`PASS`** (`short: 1/91`, `questions: 2`, `max length: 19 <= 25`, `0` chuỗi `M/L > 3` liên tiếp). | 🟢 PASS |
+| **WPM & Timing Budget (`AA-23`)** | Kiểm số từ `05_SCRIPT.md` @ `138 WPM` (`2.30 wps`) | `91` dòng thoại = **`1,061` từ** = `461.3 s` thoại + `7.0 s` khoảng lặng chủ ý (`1.5 + 2.0 + 3.5`) + `22.7 s` nhịp thở = **`491 s` (`8:11`)**. Cả `23` Beats đều còn biên dương `+0.6 s .. +1.5 s`. *(Đo trên waveform giọng TTS thật: `chờ giọng`.)* | 🟢 PASS |
+| **Voice Tag & Parity (`05` ↔ `05b`)** | Kiểm regex tag & tách track `05b_VOICE_PRODUCTION.md` | `0` non-evidence tag trong `91` dòng thoại `05`; `0` tag (`[PAUSE]`/`[EMPHASIS]`/`[F-n]`) trong lời thoại `05b`; tổng từ 3 track khớp `342 + 574 + 145 = 1,061`. | 🟢 PASS |
+| **`storyboard_html.py`** | `--format long --lang en` | Tạo `long/en/06_VISUAL_STORYBOARD_review.html`: **`77 shots, 0 without a real asset yet, 0 named files missing`**. | 🟢 PASS |
+| **`check_stock.py`** | `--format long --lang en` | **`30 codes, 0 missing and not declared new`** (`BGM-01..05`, `SFX-01..03,05,06,08`, `19` mã `FX-*` đều `in stock`). | 🟢 PASS |
+| **`craft_signals.py`** | `--format long --lang en` | **`77 shots, 3 of 12 signals flagged`** (`CR-04`, `CR-05`, `CR-08`; `9` tín hiệu còn lại `none`). Toàn bộ `3` cờ đã giải trình `JUSTIFIED` tại Phần E bên dưới. | 🟢 PASS |
+| **Motion Preview (`S59..S70`)** | `long/en/preview/preview_motion_82s.mp4` | Xuất mới **`6.50 MB` (`84.0 s` phủ `S59..S70`)**, HUD `S62/S64/S65` đứng nét cố định với đường progress sweep vàng–đỏ và con trỏ di chuyển bản đồ `S69`. | 🟢 PASS |
 
 ---
 
-### Vai 3: Người bảo vệ Tầm nhìn Đạo diễn & Bản đồ Khoảng lặng (Director Vision & Silence Guardian)
-- **Độ khớp `03_DIRECTOR_BLUEPRINT.md`, `VD-04` (`tlingit`) & `VD-05` + Đồng bộ `ERR-12`/`ERR-13` (`🟢 Đã sửa`):**
-  - `04_STORY_ARCHITECTURE.md` (dòng 31 & 81) đã cập nhật đúng Khoảng lặng 1 (`3:18.5–3:20.0`) và `VA-01..VA-26`.
-  - `05_SCRIPT.md` (dòng 117 & 140) đã đồng bộ đúng `3:18.5 - 3:20.0` và bỏ cue `SFX-06` dư ở `B10` để khớp `06` (`S32–S34`) & `06b_AUDIO_DESIGN.md`.
-  - `06_VISUAL_STORYBOARD.md` (dòng 22, 86, 168, 191) đã thêm `S64` vào danh sách `FX-26`, sửa `S61`→`S62` ở `VA-21a..e`, sửa nhãn `S35`, và cập nhật `[QG6-CRIT-9]` đúng `7.55 MB <= 50 MiB` (`S59–S70`).
-- **Đánh giá `craft_signals.py` (`CR-08`) — `9/9` nhóm `JUSTIFIED`:**
-  - `VA-01alt0` (`S02, S13, S57, S68`), `VA-01alt2` (`S03, S15, S56`), `VA-02` (`S04, S18, S20, S24, S26, S51`), `VA-19a` (`S05, S17, S52`), `VA-01alt1` (`S08, S14, S59, S73`), `VA-02b` (`S19, S25, S73`), `VA-08` (`S23, S24, S63`), `VA-03` (`S28–S31, S56, S66, S68`), `VA-03b` (`S30, S63, S67`) đều `JUSTIFIED` theo giới hạn `2–6` góc/hiện vật tại `02` và vai trò Beat tại `04`.
-- **Kiểm tra Thủ công `M-1..M-6` & Bản đồ Khoảng lặng:** `M-1..M-6` đều **Đạt**; `Khoảng lặng 1` (`1.5 s`, `S26`), `Khoảng lặng 2` (`2.0 s`, `S68`) và thẻ kết im lặng `FX-21` (`3.5 s`, `S77`, `D-156`) khớp 100% `05`/`05b`/`06`/`06b`.
+## Section D · Kiểm toán Độc lập 5 Vai (`WORKFLOW_07` & `[QG7-CRIT-1..10]`)
 
----
+### Vai 1 · Fact, Evidence & Spoken Attribution Auditor (`F/I/H/U`, `SRC-505..511`)
+- **Mở đầu `0–30 s` (`B01–B02`, `S01–S05`):** Bỏ hoàn toàn giả định "gallery" vì CMA ghi `1949.158` *not currently on view* (`F-01`, `SRC-505`). Nêu rõ khoảng tuổi *thirteen centuries ago* (`683–752 CE`) và tách rạch ròi **Character** (*young Persian boy*) vs **Maker** (chế tác tại Nhật Bản, không rõ danh tính `U-01`).
+- **4 tầng chứng cứ (`ISSUE-03`, `AA-15`):** Trong `B02`, `B06`, `B07`, `B19`, không đánh đồng sự giống nhau về hình dáng/hoa văn của chén bạc `1951.396` với tuyến truyền bá hay nguồn gốc chế tác trực tiếp; ghi đúng CMA là hoa văn *chased scrolling floral motif* (`F-05`, bỏ khẳng định độc tôn "kiểu Đường").
+- **Phân định *Primary* vs *Contextual* (`AA-16`):** `B01–B11` và `B18–B20` giữ `1949.158`, `1951.396`, `1931.450` làm 3 trụ bằng chứng chính; `B12–B14` (`1967.147` lạc đà, `1955.295` ngựa Tam Thái, `63.175.1` túi yên Met *packed saddlebags* — bỏ cụm tự suy *"silk cargo"*) được dán nhãn ngữ cảnh giao lưu Đường rõ ràng cả ở lời đọc lẫn trên ảnh `S37/S41`.
+- **Chuẩn hóa niên đại & giới hạn quy mô (`AA-18`, `AA-19`):** `B16–B17` (`VA-21c`) tách rạch ròi `612 CE` (Mimashi từ Baekje sang Nhật) → `618 CE` (lập nhà Đường) → `630 CE` (Kentoshi đi sứ biển) → `651 CE` (Sasanian sụp đổ). `B03` (`VA-20a`) giữ đúng `28.0 × 21.0 × 18.5 cm` và tách ghi chú JAANUS *"nearly four times larger than a human head"* (không rõ chiều cao hay thể tích) thành chú thích lưu trữ thay vì vẽ thanh cao gấp 4 lần cho mặt nạ Cleveland. `B18` không suy diễn vết mòn mặt nạ `752` sang `1949.158` và không mặc định mọi đàn *kugo* nhập kho năm `756`. `B19` (`VA-20b`, `VA-20e`) giữ phạm vi khảo sát của Bo Lawergren (`15–25`, phổ biến `~21` dây là số khảo sát chung đàn đứng; truyền thống Ba Tư tới TK 17 nhưng đàn gỗ Sasanian sớm chưa thấy mẫu vật còn lại trong khảo sát này — bỏ số `0` tuyệt đối). `B21` dùng *"consulted museum records do not name..."* (`U-01`) thay vì khẳng định không có bất kỳ mặt nạ nào còn chữ khắc.
+- **Kết luận Vai 1:** `🟢 Sạch lỗi dữ kiện` — `0` claim vượt nguồn `F/I/H/U`, `100%` tag trong `05_SCRIPT.md` đối ứng khớp `02_SOURCE_DOSSIER.md`.
 
-### Vai 4: Kỹ sư Khả thi Sản xuất, Khung hình & Xem Tắt tiếng (Production Viability, Frame & Mute-Comprehension Engineer)
-- **Phúc kiểm trực tiếp bằng `read_file` các khung tái xuất Vòng 6 (`S35`, `S63`, `S66`, `S67`, `S70` & `preview_motion_82s.mp4`):**
+### Vai 2 · Retention, Narrative, Spoken Layer & Independent Audience Assumption Audit (`AA-01..24`, `D-160`)
+- **Kiểm tra 3 lớp người nghe (`05_SCRIPT.md` Rev 3):**
+  1. *Written:* Ngữ pháp chuẩn, bỏ hoàn toàn `"western"` mơ hồ địa lý (`B02`, `B06`, `B08` dùng `"Iranian"` / `"Persian"` / `"Central Asia"` theo chuẩn `AMN-8 International-EN`), bỏ `"silk road merchants"` đóng khung khuôn sáo và lặp cụm `"this/the same"` nối vội.
+  2. *Spoken:* Cắt nhỏ câu dưới trần `25` từ (dài nhất `19` từ), không dồn hai mốc năm vào một câu (`NR-4 PASS`), giải thích nghĩa danh từ chuyên môn ngay lần đầu nghe (`Persia — ancient Iran`, `gigaku` = *masked theater performed at Buddhist temples*, `Sasanian`, `Sogdian`, `kugo`).
+  3. *Narrative voice:* Chuyển từ văn phong đọc chú thích bảo tàng sang giọng phim tài liệu gợi tò mò có nhịp nghỉ chủ ý (`7.0 s` pause map tại `B09` `1.5 s`, `B15` `2.0 s`, `B23` `3.5 s`); không sử dụng câu chuyển công thức (`NR-6 PASS`) hay câu hỏi/kêu gọi sáo (`NR-10 PASS`).
+- **Kiểm toán Độc lập `AA-01..24` (`D-160`, tách biệt khỏi mũ `AX` và Editorial):** Xác nhận toàn bộ `24/24` quy tắc `AA-01`..`AA-24` (đặc biệt `AA-13`..`AA-24` bổ sung từ Rev 2) đều đã thông suốt qua văn bản kịch bản, đồ họa bản đồ `VA-19` (*Outlines show present-day geography for reference*, không gán nhãn quốc gia `KOREA` hiện đại lên năm `612`), bảng WPM từng Beat ở `05_SCRIPT.md`, và cửa sổ End-Screen `15 s` (`7:56–8:11`).
+- **Kết luận Vai 2:** `🟢 PASS` — Pass Log trong `05_SCRIPT.md` khớp `100%` số liệu thật `91` câu / `1,061` từ / `491 s`.
 
-| Shot / Nhóm | F-1 (Điểm mắt & Job) | F-2 (Đọc chữ cỡ nhỏ) | F-3 (Đè chữ / Cắt mép / Safe Zone) | F-4 (Khớp bảng & Nguồn) |
+### Vai 3 · Director Vision, Format-Safe Silence Guardian & Cinematic Craft Lens
+- **Đảm bảo tầm nhìn Đạo diễn (`03_DIRECTOR_BLUEPRINT.md`):** Giữ vững cặp đối lập thị giác `Macro ↔ Micro` (vết khắc đục gỗ `S59–S60` ↔ bản đồ đại lục `S05/S46`, điêu khắc đá *Ṭāq-e Bostān* `S32/S66` ↔ tượng đất nung `1931.450` `S28/S67`), duy trì `3` điểm lặng (`1.5 s`, `2.0 s`, `3.5 s` tổng `7.0 s`, không vượt trần Long `16:9`).
+- **Giải trình từng cờ `craft_signals.py` (`3/12` cờ):**
+
+| ID | Shots | Đánh giá (`PROBLEM` / `JUSTIFIED`) | Lý do trích dẫn gói (`02`, `03`, `04`) | Khắc phục |
 | :--- | :--- | :--- | :--- | :--- |
-| `S35` (`VA-23` *Ṭāq-e Bostān*) | Toàn cảnh phù điêu săn hoàng gia định vị bối cảnh Ba Tư rõ nét. | Nhãn `"Comparative · The Met (CC0 / Public Domain)"` trên `"Archival photo (1840s–60s) · Ṭāq-e Bostān royal relief · The Met (1977.683.59)"` sắc nét. | Hết hẳn lỗi lặp `"Comparative ·"` ở dòng 2 (`ERR-13` đã sửa); phụ đề sạch. | Khớp 100% `06` dòng 86 & `SRC-506`. |
-| `S63`, `S66`, `S70` (`Split FX-06` mở rộng nền `D-126`) | Hai nửa đối xứng sắc nét (`S63` bình Ba Tư ↔ *kugo*; `S66` *Ṭāq-e Bostān* ↔ `1931.450`; `S70` sứ Đường ↔ đĩa Basra). | Tiêu đề góc trên trái dễ đọc, phụ đề không hộp (`D-121`) rõ nét. | Đường chia vàng mảnh cân giữa; rìa ảnh `VA-23b` (`S66`) & `VA-25` (`S70`) mở rộng biên mềm mượt, không dải xám cắt viền. | Khớp 100% `05`/`06` & `SRC-505`/`506`. |
-| **`S64` (`VA-20b` trong `preview_motion_82s.mp4`)** | Sơ đồ `FLARED TOP` trên nền `VA-03` làm nhòe dịu. | Mọi chữ sơ đồ & dòng nguồn `SRC-507 · SRC-510` sắc nét. | **Đạt 100% (`ERR-12` đã sửa):** Trong `preview_motion_82s.mp4` (`00:40–00:47`), chữ HUD đứng yên cố định trên nền chuyển động, **0 cắt chữ mép trái**. | Khớp `06` dòng 22 & dòng 191. |
-| **`S67` (`VA-03b`)** | Cận tượng đàn hạc lắng xuống kết cao trào `B19`. | Không chữ màn hình (`TEXT: NONE`), phụ đề sạch. | **Đạt 100% (`ERR-12` đã sửa):** Trên `S67_preview.jpg` & `preview_motion_82s.mp4` (`01:07–01:14`), hai dải xám cắt dọc đã biến mất, hòa mượt hoàn toàn vào nền studio `D-126`. | Đạt chuẩn `VD-04` (`D-126`). |
-| `S05, S11, S46, S53, S69` (`VA-19a..e` `Option B`) & `S77` (`FX-21`) | Bản đồ giấy `#F3F0E9` tràn viền `100%` + thẻ nổi `FIG. 1..5`; thẻ kết hai lớp `S77` chừa nửa phải End-Screen. | Thước `km`, địa danh, chú thích nguồn & 5 mã CMA rõ nét. | `0` che mốc/tuyến, `0` tên đảo cấm `D-022`, vùng phụ đề sạch. | Khớp 100% `VD-04`, `CH-9`, `D-156`. |
+| **`CR-04`** | `S65 (8 s)` | **`JUSTIFIED`** | `S65` là slide cao trào đối chứng **`STONE`** (Iran TK 17 / Sasanian) vs **`8th c.`** (Nara *kugo* gỗ) theo Blueprint Module 4 (`03`) và `B19` (`04`). Chữ đối chiếu 2 cột gồm 2 dòng chú thích giải nghĩa *Lawergren survey*; thời gian đọc ~6–7 s nên giữ khung chữ tĩnh `8 s` để đọc trọn không bị rung, kèm progress sweep nhẹ trong motion preview (`FX-26`). | Không đổi ở Layer 6; tinh chỉnh nhịp motion nền `chờ dựng`. |
+| **`CR-05`** | `S62–S66 (8 s each)`; `S69–S74 (9 s each)` | **`JUSTIFIED`** | Cụm `S62–S66` (`8 s`) khớp tiết tấu đếm từng chứng cứ trước Climax `B18–B19` (`04`: `24 s / 3 shots`, `31 s / 4 shots`); cụm `S69–S74` (`9 s`) mở bước điềm tĩnh cho đoạn phản chứng đảo chiều TK 9 và ranh giới sử liệu `B20–B22` (`04`), mỗi shot đóng hết một ý/câu thoại thay vì cắt vụn. | Giữ nhịp điềm tĩnh có chủ đích ở bước chuyển cuối. |
+| **`CR-08`** | `VA-01alt0`, `VA-01alt2`, `VA-02`, `VA-19a`, `VA-01alt1`, `VA-02b`, `VA-08`, `VA-03`, `VA-03b` (`3–7` shots) | **`JUSTIFIED`** | Đây là **`3` hiện vật trụ cột (`Primary`: `1949.158`, `1951.396`, `1931.450`)**, bản đồ khung xương Á–Âu `VA-19a` và bình Sasanian đối chiếu trực tiếp `VA-08` (`02_SOURCE_DOSSIER.md` §3). Việc gọi lại cùng cổ vật ở Hook (`B01`), phân tích cấu tạo (`B04/B07/B10`), đối chứng (`B18–B19`) và Đóng kết (`B23`) thực thi đúng **Motif Hồi quy (Return Motif)** trong Blueprint Module 4 (`03`), đồng thời luôn đổi khung/tiêu cự (`ECU` ↔ `Split` ↔ `WS`). | Không gộp hay thay cổ vật giả để tránh loãng tính chứng cứ. |
 
-- **Các hạng mục ghi nhận `chờ giọng` / `chờ dựng` (`[RULE-07-IDEA-LEVEL]`):** WPM đo trên giọng thu thật, kiểm phát âm trên file audio, sai số `.srt`, phối trộn `-14.0 LUFS` (`bed_default_db: 6.0`), và kiểm tra `0 c2pa` giữ nguyên trạng thái `chờ giọng` / `chờ dựng`.
+- **Kiểm tra thủ công `M-1`..`M-6` (`cinematic-craft-lens.md`):**
+  - **`M-1` (Motif lặp >= 2 shot & trả nợ Climax):** *Motif Bề mặt gỗ & Vết thời gian* (`1949.158`: `S01`, `S59–S60` → *kugo* gỗ `S62–S66`); *Motif Đĩa/chén bạc Sasanian* (`1951.396` & `VA-06/VA-08`: `S04`, `S18–S26` → `S63`, `S73`); *Motif Nhạc cụ góc* (`1931.450`: `S28–S33` → Climax `S64–S68`). **Đạt.**
+  - **`M-2` (Tốc độ máy/cắt khớp chức năng Beat):** Hook `S01–S05` cắt nhanh (`5–7 s`) với `Push-in`/`Split`; Context `S37–S46` nới nhịp (`7–10 s`) với `Slow Pan`; Silence `S26` (`1.5 s`), `S68` (`2.0 s`), `S77` (`3.5 s`) đứng êm `Static Hold`. **Đạt.**
+  - **`M-3` (Cắt khớp cuối câu / điểm lặng):** Ví dụ `S25 → S26` (`2:34.5`) cắt ngay cuối câu sang khoảng lặng `1.5 s` của `B09`; `S67 → S68` (`6:57`) cắt ngay cuối câu sang `2.0 s` khoảng lặng `B19`; `S76 → S77` (`8:07.5`) cắt cuối câu hỏi sang `3.5 s` thẻ giấy im lặng `FX-21`. **Đạt.**
+  - **`M-4` (Tương phản cỡ cảnh/ánh sáng ở Reveal & Climax):** Reveal `S03 (MS) → S04 (Split FX-06)` và Climax `S64 (CU infographic sáng) → S65 (WS đối ứng chữ đỏ STONE / vàng 8th c.) → S66 (Split đá sáng vs tượng tối) → S67 (ECU) → S68 (Split im lặng)`. **Đạt.**
+  - **`M-5` (Shot đầu `S01` tự hiểu khi tắt tiếng):** `S01_preview.jpg` cho thấy cận mặt nạ gỗ cổ đại vỡ sơn mài ở giữa nền xám studio cùng nhãn nguồn nhỏ `1949.158` góc trên — người xem hiểu ngay đối tượng là mặt nạ cổ trưng bày bảo tàng mà chưa cần nghe thoại. **Đạt.**
+  - **`M-6` (Ánh sáng/Màu sắc theo cung cảm xúc `03`):** Mở đầu nền xám studio cổ vật trung tính (`S01–S04`), chuyển bản đồ giấy kem ấm `#F3F0E9` ở các đoạn hành trình (`S05`, `S11`, `S21`, `S46`, `S52`, `S69`), bảng giải thích `T4` nền ảnh cổ vật làm nhòe dịu `FX-26` (không dùng nền đen), kết về thẻ giấy `FX-21` nền kem mực than (`S77`). **Đạt.**
 
----
+### Vai 4 · Production Viability, Frame Inspection (`F-1..F-4`) & Mute-Comprehension Engineer
+- **Kiểm tra `77` file `preview/Sxx_preview.jpg` (chạy thật & đọc trực tiếp qua `read_file`):**
+  - *Ảnh đã sửa & phúc kiểm trực quan trực tiếp sau build cuối:* `VA-19d_map-east-china-sea-kentoshi.png` (rút ngắn nhãn `Kentoshi sea routes (northern & southern)` không còn chạm khung legend), `VA-22_fx21-silent-end-card.png` (bọc `SOURCES & RIGHTS` thành `2` dòng nằm gọn hoàn toàn bên trong viền thẻ kem, giải quyết triệt để lỗi tràn `"al Earth"` từng phát hiện khi soi trực quan!).
+  - *Mẫu khung hình tiêu biểu kiểm bằng `read_file` (`S01`, `S04`, `S09`, `S11`, `S29`, `S37`, `S41`, `S50`, `S59`, `S62`, `S64`, `S65`, `S67`, `S70`, `S76`, `S77` — tất cả ở `long/en/preview/`):*
+    - **`F-1` (Điểm nhìn đầu tiên):** `S01` mắt đi thẳng vào sống mũi và đôi mắt khoét rỗng của mặt nạ gỗ; `S04` mắt tách cân bằng giữa mặt nạ và chén bạc; `S65` mắt đọc thẳng chữ lớn `STONE` và `8th c.`. **Khớp stated job.**
+    - **`F-2` (Khả năng đọc ở cỡ màn hình điện thoại):** Phụ đề dưới (`BeVietnamPro-Bold` trắng viền đen) và tiêu đề slide `T4` (`SourceSerif4-Semibold`) đều lớn, tương phản cao trên nền làm nhòe.
+    - **`F-3` (Chồng lấn / chạm biên / vùng an toàn):** Sau khi sửa `VA-19d` & `VA-22`, không có chữ đè chữ hoặc tràn khung. Trên `S76` (`VA-22a`) và `S77` (`VA-22`), toàn bộ nội dung ép hẳn sang nửa trái (`x <= 1228`), giữ sạch vùng phải `x=1228..1920` trong `15 s` cuối (`7:56–8:11`, `AA-24`).
+    - **`F-4` (Khớp cam kết bảng Shot):** Kiểm trực tiếp `S01` (`"carved this wooden mask thirteen centuries ago"`), `S04` (`"Chinese silver cup beside it... echoes an Iranian shape"`), `S09` (`"masked theater performed at Buddhist temples"`), `S11` (`VA-19b` `"Mimashi sailed from Baekje in Korea"`), `S29` (`"rests cleanly on a circular plinth"`), `S37` (`VA-20b` `15 to 25 strings`), `S41` (`"companion camel in New York carries packed saddlebags"`), `S50` (`VA-21c` `612 → 651`), `S59` (`"Widened eyeholes... on masks made for seven fifty-two ceremonies"`), `S62` (`VA-21e` `~650`), `S64` (`VA-20b`), `S65` (`VA-20e` `STONE` vs `8th c.`), `S67`, `S70` (đối xứng gốm Đường `1918.470` ↔ gốm Basra `1915.304`), `S76`, `S77` — **khớp `100%`**.
+  - *Motion Preview (`preview_motion_82s.mp4`, `6.50 MB`, `84.0 s` phủ `S59..S70`):* Xác nhận `S62/S64/S65` giữ nguyên HUD đứng nét trên nền ảnh nhòe với thanh quét tiến độ màu san hô, `S69` chạy điểm đánh dấu theo tuyến biển thế kỷ 9; các thông số zoom/tọa độ thật khi render chính thức giữ ở trạng thái `chờ dựng`.
 
-### Vai 5: Chuyên viên Chính sách Nền tảng, Bản quyền & Chống Slideshow (Platform Policy, Rights & Anti-Slideshow Specialist)
-- **Tư liệu & Bản quyền (`D-113`, `[RED-04]`):** `100%` tư liệu thuộc `T1`, `T2`, `T4`, `T6-CC0` (`0` `T7`, `0` tư liệu vướng bản quyền; 6 ảnh tham chiếu ngoài diện `CC0` đã bị giữ ngoài danh sách dùng).
-- **CI & Chính sách Kênh:** `python .github/scripts/check_docs.py --skip-tests` đạt **`OK: 1076 Markdown files checked`** (`0` lỗi). Thẻ kết `FX-21` (`S77`) im lặng VO/SFX theo `D-156`, `0` hộp chữ `FX-07` (`D-121`), `0` chuỗi slide tĩnh.
-- **Cổng kỹ thuật Tầng 8 (`D-084` / `AMN-8/pack.json`):** Giữ nguyên lưu ý trình Owner xác nhận ngoại lệ lớp biên giới đất liền (`admin_0_boundary_lines_land`) trên bản đồ giấy `en` trước `vidkit build` (`VD-04`).
-
----
-
-## 2. Bảng Tổng hợp Khuyết tật & Phương án Xử lý (6-Field Defect Log — `RULE-07-DEFECT-SCHEMA`)
-
-<!-- REQUIRED: DEFECT_LOG_TABLE -->
-<!-- FIELD_SCHEMA: Error_ID, Location, Reviewer_Role, Severity (Critical/Major/Minor), Defect_And_Mechanism, Consequence, Proposed_Fix, Trade_Off, Status -->
-
-| Mã lỗi | Vị trí (`Beat` / `Shot` / `Line`) | Vai phản biện | Mức độ (`Critical` / `Major` / `Minor`) | Mô tả lỗi & Cơ chế gốc | Hệ quả nếu giữ nguyên | Đề xuất xử lý | Đánh đổi (Trade-off) | Trạng thái |
-| :---: | :--- | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| `ERR-01`..`ERR-08` | Vòng 1–2 (`05`, `05b`, `06`, `06b`, `VA-19..22`) | Vai 1–5 | `5 Major`, `3 Minor` | Lỗi định dạng bảng `S04`/`S24`, chồng chữ `VA-21b/20d`, sai niên đại `S21`, thiếu thông số `FX-21`, tĩnh `S61`, lệch `SFX`, `7` chi tiết `05` & broken links. | Đã xử lý sạch Vòng 2. | Đã sửa & phúc kiểm sạch. | Không còn tồn đọng. | **`🟢 Đã sửa`** |
-| `ERR-09`..`ERR-10` | Vòng 3–4 (`VA-19a/c`, `VA-20b`, `VA-21a/c/d`, `VA-22a`, `06`) | Vai 1–4 | `1 Major`, `1 Minor` | Lỗi `SRC`/tác giả/đàn hạc `FLARED TOP`/câu hỏi `B23` sau `VD-04` & chữ `"nền tối"` cũ trong `06` + nhãn `SAMARKAND`. | Đã xử lý sạch Vòng 4 & Option B. | Đã sửa & phúc kiểm sạch. | Không còn tồn đọng. | **`🟢 Đã sửa`** |
-| `ERR-11` | `AMN-8/Sources.md`, `02` (`L126`), `DECISIONS.md` (`L19`), `TRACKING.md` (`L44`), `06` & templates | Vai 5 & Vai 1 | **`Major`** | `check_docs.py` FAIL do `SRC-511` chưa có trong `AMN-8/Sources.md`, ký hiệu bản vẽ `921` viết có dấu gạch nối và từ khóa quy trình trong tài liệu dự án + broken links ở 2 template. | Chặn CI `check_docs.py` của kho. | Đăng ký `SRC-511` vào `AMN-8/Sources.md` (`L92`), đổi sang `FSA.A.06 05.0921`, xóa từ khóa quy trình khỏi `02`/`DECISIONS`/`TRACKING`, sửa 2 template. | `check_docs.py --skip-tests` đạt `OK: 1076 Markdown files checked`. | **`🟢 Đã sửa`** |
-| `ERR-12` | `preview_motion_82s.mp4` (`S64`, `S67`), `S67_preview.jpg`, `06` (`L22`, `L168`, `L191`) | Vai 4 & Vai 3 | **`Major`** | `S64` (`VA-20b`) zoom cắt chữ mép trái trong video preview; `S67` (`VA-03b`) lộ 2 dải xám dọc; `06` lệch dung lượng & phạm vi `S59–S69`. | Mất chữ sơ đồ cao trào & sai chuẩn hòa nền `D-126`. | Tách lớp HUD đứng yên cho `S62/S64/S65` trong `preview_motion_82s.mp4` (`7.55 MB`), mở rộng biên hàng-theo-hàng `D-126` cho `S63/66/67/70`, đồng bộ `06` (`L22`, `L168`, `L191`). | Đã tái xuất & kiểm bằng mắt đạt 100%. | **`🟢 Đã sửa`** |
-| `ERR-13` | `04` (`L31`, `L81`), `05` (`L117`, `L140`), `S35_preview.jpg` (`06` `L86`) | Vai 3 & Vai 4 | **`Minor`** | `04` còn ghi `VA-01..VA-22` & `~3:26`; `05` lệch `0.5 s` Khoảng lặng 1 & dư cue `SFX-06` ở `B10`; `S35` lặp `"Comparative ·"`. | Lệch nhỏ giữa các tầng & trùng nhãn `S35`. | Đồng bộ `VA-01..VA-26` & `3:18.5–3:20.0` ở `04`/`05`, bỏ `SFX-06` ở `B10`, bỏ `"Comparative ·"` lặp trên `S35` & `06` `L86`. | Sửa sạch, không ảnh hưởng VO. | **`🟢 Đã sửa`** |
+### Vai 5 · Platform Policy, Rights (`D-113`, `T1–T6`, `C2PA`) & Anti-Slideshow Specialist
+- **`100%` Tài sản sạch bản quyền:** `34` ảnh chụp `CC0 1.0` / `Public Domain` (CMA Open Access trước 1970, The Met Open Access, Wikimedia Commons `CC0` *Shōsō-in* & *Ṭāq-e Bostān*) + `14` đồ họa/bản đồ `T4` dựng trực tiếp trên dữ liệu `Natural Earth (PD)` và ảnh `CC0` làm nhòe dịu (`0` vi phạm `D-113`, `0` ảnh `T7`, `0` ảnh AI tạo sinh, giữ đúng chính sách tách nhóm `6` ảnh cần quyền ở `02_SOURCE_DOSSIER.md` ngoài phim).
+- **Khai báo AI (`CH-8`, `D-033`):** `05_SCRIPT.md`, `VA-22`, `Publish-Pack.md` đều giữ ghi chú minh bạch *"Narration: AI voice"* và không pha hình AI vào tư liệu bảo tàng thật.
 
 ---
 
-## 3. Khuyến nghị Quay lui & Nhật ký Khắc phục (Backtrack Routing & Resolution)
+## Section E · Sổ Xác minh Toàn bộ Lỗi Phản biện (`ISSUE-01..19` & Lỗi Tự kiểm) — 6 Trường Đầy đủ
 
-<!-- REQUIRED: BACKTRACK_EVALUATION -->
-- [x] Không cần quay lui hệ thống (Toàn bộ `13/13` lỗi `ERR-01`..`ERR-13` đã được khắc phục hoàn chỉnh và phúc kiểm Vòng 6 đạt 100%).
-- [ ] **Quay lui về Tầng 1 (`QG-1`):** Lệch Packaging / Nghịch lý 3 vế / Góc tiếp cận.
-- [ ] **Quay lui về Tầng 2 (`QG-2`):** *(Đã sửa sạch `SRC-511`, `FSA.A.06 05.0921` và kiểm sạch `check_docs.py`.)*
-- [ ] **Quay lui về Tầng 3 (`QG-3`):** Hỏng bản đồ Open-Loop / Silence Map hoặc chệch tầm nhìn `HG-1`.
-- [ ] **Quay lui về Tầng 4 (`QG-4`):** *(Đã đồng bộ `VA-01..VA-26` & `3:18.5–3:20.0`.)*
-- [ ] **Quay lui về Tầng 5 (`QG-5`):** *(Đã đồng bộ `B08`, `B10`, thêm bảng `§2b` `AA-01..12` & `[QG5-CRIT-10]`.)*
-- [ ] **Quay lui về Tầng 6 (`QG-6`):** *(Đã sửa sạch `ERR-12`, `ERR-13` trong `06`, `preview/` & `preview_motion_82s.mp4` `7.55 MB`.)*
-
----
-
-## 4. Rà soát Khớp nối Cổng QG-7 (Evaluation Matrix — 1:1 Rule Binding)
-
-<!-- REQUIRED: QG7_EVALUATION_CHECKLIST -->
-- [x] `[QG7-CRIT-1]` (`[RULE-07-INDEPENDENCE]`, `[RULE-07-IDEA-LEVEL]`, `[RULE-07-NO-RUBBER-STAMP]`): Đã phúc kiểm độc lập Vòng 6 ở cấp độ Idea Stage (tách rõ `chờ giọng` / `chờ dựng`); cả 5 vai dẫn đủ mã `Beat`, `Shot`, `Claim`, `Asset`, `SRC` cùng kết quả chạy thực tế `check_narration.py`, `strip_voice_tags.py`, `craft_signals.py`, `check_stock.py`, `storyboard_html.py`, `check_docs.py --skip-tests` và mở đọc trực tiếp `preview/Sxx_preview.jpg` + `preview_motion_82s.mp4`.
-- [x] `[QG7-CRIT-2]` (`[RULE-07-FORMAT-RETENTION-AUDIT]`, `D-160`): Gói tiền kỳ đạt trọn chuẩn **`Profile B: Long 16:9`** (`0:00–0:38` xác nhận Title/Thumbnail, `0 REVIEW` trên `87` câu, `1,204` từ `Exact parity` với `05b`, `3` Open-Loop Re-hook, đỉnh `B19`, `SEQ-05` `45 s`, Silence Map chuẩn `D-156`) và vượt qua kiểm toán độc lập **`AA-01`..`AA-12` (`D-160`)** dưới góc nhìn người nghe lần đầu (`0` điểm `High` còn mở, `AA-07` đã xác nhận trên ảnh thật & `preview/`).
-- [x] `[QG7-CRIT-3]` (`[RULE-07-DEFECT-SCHEMA]`, `[RULE-07-ZERO-TOLERANCE]`): Đạt **`0` lỗi `Critical` mở, `0` lỗi `Major` mở, `0` lỗi `Minor` mở**; toàn bộ `ERR-01`..`ERR-13` có đủ 6 trường & xác nhận **`🟢 Đã sửa`**.
-- [x] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): `0` vi phạm `[RED-01..06]`, `0` `T7`, `100%` `CC0`/`PD` trước `1970` + `Wikimedia CC0`, `check_docs.py --skip-tests` đạt `OK: 1076 Markdown files checked`. *(Ghi nhận bàn giao Tầng 8: cần Owner xác nhận `D-084`/`pack.json` cho đường biên giới bản đồ `en` trước `vidkit build` như `VD-04` đã nêu.)*
-- [x] `[QG7-CRIT-5]` (`Role 4 & Role 5 Platform Viability`): Thẩm mỹ `VD-04`/`VD-05` (`D-126` hòa nền mượt trên `S63/66/67/70`, `FX-26`, bản đồ `Option B` `VA-19a..e`, thẻ kết `FX-21` `S77`), nhãn `S35` hết trùng, câu hỏi `VA-22a` (`S76`) khớp 1:1 lời đọc và vùng an toàn phải `End-Screen` đều đạt chuẩn.
-- [x] `[QG7-CRIT-6]` (`Niche Public Research Notes`): Các mệnh đề `05_SCRIPT.md` và toàn bộ chú thích nguồn trên `VA-19..VA-26` khớp 100% `02_SOURCE_DOSSIER.md`, `AMN-8/Sources.md` & `Docs/Evidence/SRC-380`, `381`, `505..511.txt`.
-- [x] `[QG7-CRIT-7]` (`Niche Moving Preview`): `preview_motion_82s.mp4` (`7.55 MB <= 50 MiB`, `90.0 s`, `S59–S70`) đã tái xuất và kiểm trực tiếp từ `00:00` đến `01:29`: `S61` kho *Shōsō-in* (`VA-24`), `S62` (`VA-21e`), **`S64` (`VA-20b` tách lớp HUD `0` cắt mép chữ)**, `S65` (`VA-20e`), `S66` (*Ṭāq-e Bostān* `VA-23b` ↔ `VA-03`), **`S67` (hòa nền `D-126` xóa sạch viền dọc)**, `S69` (bản đồ `Option B` `FX-18`), `S70` (đối chứng sứ Đường `VA-25` ↔ Basra `VA-26`), cùng phụ đề không hộp `D-121`.
-- [x] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Đã được Owner Nathan Tran rà duyệt trực tiếp gói tiền kỳ (`06_VISUAL_STORYBOARD_review.html`, `VA-20b` đã sửa chuẩn `SRC-507`, `preview_motion_82s.mp4` `17.44 MB` mượt dưới điểm ảnh & có animation bản đồ `S69`) và phê duyệt `🔴 HG-2` ngày `2026-11-27` để mở khóa Tầng 8.
-
-### Quyết định của Hội đồng Phản biện (`QG-7 Verdict`)
-- **Kết luận của Hội đồng:** **`🟢 PASS (QG-7)`** — Gói tiền kỳ `long/en` (`01..06b`, `VA-01..VA-26`, `77/77` khung xem trước & `preview_motion_82s.mp4` `7.55 MB`) đã khắc phục triệt để toàn bộ `13/13` khuyết tật (`ERR-01`..`ERR-13`), vượt qua `check_docs.py --skip-tests` (`OK: 1076 Markdown files checked`), đạt chuẩn **`D-160` (`AA-01`..`AA-12`)**, `Profile B: Long 16:9`, và thẩm mỹ `VD-04`/`VD-05`. Đủ điều kiện trình Owner rà duyệt **`🔴 HG-2`**. *(Lưu ý bàn giao Tầng 8: giữ trạng thái `chờ giọng` / `chờ dựng` cho WPM thực tế, `IPA`, `.srt`, mix `-14 LUFS`, và trình Owner xác nhận ngoại lệ biên giới bản đồ `en` trong `D-084` / `AMN-8/pack.json` trước khi chạy `vidkit build`.)*
-- **Đánh giá Định tính Biên tập (`L3 qualitative`, không phải đo lường khán giả):**
-  - Strategic fit & audience promise: `9/10` · Central insight strength: `9/10` · Story architecture & progression: `9/10` · Hook & retention design: `9/10` · Factual integrity & interpretive discipline: `9/10` · Spoken language & voice: `9.5/10` · Visual storytelling & sound: `9/10` *(đồng bộ `tlingit`, `VA-23..26` `CC0`, HUD `S64` cố định không xén chữ & `S67` hòa nền mượt)* · Packaging & discoverability: `8/10` · Production feasibility & state sync: `9/10` *(`check_docs.py --skip-tests` `OK`, `04`/`05`/`06`/`06b` đồng bộ hoàn toàn; chỉ còn cổng xác nhận `D-084`/`pack.json` ở Tầng 8)* · Measurement & learning readiness: `Not assessable (❔)` *(Idea stage — thuộc Tầng 8 / sau đăng)*.
-- **Ngày ra quyết định:** 2026-11-26
+| ID | Vị trí | Cơ chế lỗi ban đầu | Hậu quả nếu không sửa | Biện pháp sửa đã thực hiện | Đánh đổi khi sửa | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: |
+| **`ISSUE-01`..`02`** (`HIGH`) | `05` `B01` · `S01–S03` | Mở đầu giả định gallery thực (*"never on view"* `1949.158`), thiếu định vị Persia = Iran cổ, nhập nhằng *Character* vs *Maker*. | Khán giả quốc tế hiểu sai vị trí bảo tàng/địa lý và gán nhầm xuất xứ người tạc. | Bỏ *"gallery"*, mở thẳng tuổi *thirteen centuries ago*, chú thích Persia = ancient Iran, tách rạch ròi vai diễn Ba Tư và nghệ nhân Nhật (`05`, `S01–S03`). | Bổ sung ~6 từ dẫn nhập ngữ cảnh trong `B01`. | 🟢 Đã sửa |
+| **`ISSUE-03`..`05`** (`CRITICAL` / `MED`) | `02`, `05` `B02–B05` · `VA-20a`, `VA-19b` | Đánh đồng hình tượng/dáng thức thành 1 tuyến truyền trực tiếp; gọi gigaku chỉ là *"temple dance"*; vẽ `4×` chiều cao vào `1949.158`; xem miêu tả biểu diễn là sử liệu cứng. | Sai lệch thesis trung tâm & thổi phồng kích thước hiện vật Cleveland (`28.0 cm`). | Tách 4 cấp độ bằng chứng (`AA-15`); sửa gigaku = *masked theater performed at Buddhist temples*; giữ đúng `28.0 cm` trên thanh tỷ lệ `VA-20a` và tách note JAANUS; rào *"historical accounts suggest"*. | Giảm bớt hiệu ứng "gây sốc thị giác" của biểu đồ `4×` cũ để giữ trung thực dữ kiện. | 🟢 Đã sửa |
+| **`ISSUE-06`..`09`** (`HIGH` / `MED`) | `02`, `05` `B06–B09` · `06` `S18–S26` | Khẳng định độc tôn "kiểu Đường" & lặp motif Sasanian không chú giải; dịch *circular foot* thành *"rounded lotus base"*; đánh đồng *"western"* (Đông Tây) vs Tây Á. | Lẫn lộn mô tả thực địa hiện vật `1951.396`/`1931.450` và gây mơ hồ địa lý (`AMN-8`). | Chuyển sang *chased scrolling floral motif* (`F-05`); sửa *circular plinth* (`F-07`); thay `"western"` bằng `"Iranian"` / `"Persian"`; thu hẹp vai trò chén bạc về hình thức dáng cốc. | Tăng độ thận trọng ngôn từ ở `B06–B08`. | 🟢 Đã sửa |
+| **`ISSUE-10`..`13`** (`MED` / `HIGH`) | `02`, `05` `B10–B15` · `VA-19c` | Gắn *tomb figurine* chưa rõ nguồn gốc/bối cảnh; trộn `1967.147`/`1955.295` chung hàng bằng chứng chính; gọi túi Met là *"silk cargo"*; trộn *Hu* = Ba Tư & Sogdian. | Khán giả hiểu nhầm 5 cổ vật ngang bằng vai trò chứng minh tuyến đường. | Gắn nhãn rõ *Primary* vs *Contextual* (`AA-16`); nén cụm bối cảnh `B12–B13` xuống `36 s`; sửa thành *packed saddlebags* (`S41`); tách người Sogdian nói tiếng Iran khỏi đánh đồng tuyệt đối người Ba Tư (`VA-19c`). | Thu ngắn thời lượng mô tả lạc đà & ngựa để tập trung 3 vật chứng chính. | 🟢 Đã sửa |
+| **`ISSUE-14`..`19`** (`HIGH` / `CRITICAL`) | `02`, `04`, `05` `B16–B23` · `VA-21c/e`, `VA-20b/e`, `VA-22`, `05b`, `PP` | Đảo trình tự `651` trước `612`; suy rộng vết mòn `752` & *kugo* vào `756`; biến `15–25` dây chung của Lawergren thành đếm trên đá *Ṭāq-e Bostān* và khẳng định `0` đàn tuyệt đối; Pass C log sai lệch `05` thật; khung End-Screen quá hẹp. | Sai niên đại lịch sử lớn (`612` vs `651`), sai nguồn số liệu *kugo* và chèn thẻ End-Screen đè chữ `S76`. | Chỉnh `VA-21c` & `B16–B17` theo `612 → 618 → 630 → 651`; rào `752` & `756`; giữ `15–25` là khảo sát chung & *Persia to 17th c.*; viết lại Pass Log đúng `1,061` từ / `491 s`; chừa trống phải `15 s` cuối (`7:56–8:11`). | Tổng thời lượng co từ `10:30` xuống **`8:11`** (`491 s`) nhưng chặt nhịp hơn và khớp WPM từng Beat. | 🟢 Đã sửa |
+| **`ERR-14`** *(Tự phát hiện khi soi ảnh Rev 3)* | `assets/images/VA-22_fx21-silent-end-card.png` & `VA-19d` | Dòng `SOURCES & RIGHTS` trên `VA-22` tràn chữ `"al Earth"` khỏi viền thẻ kem; nhãn legend `VA-19d` chạm nhẹ viền phải khung chú giải. | Gây lỗi thẩm mỹ trên khung hình kết thúc tĩnh `FX-21` và bản đồ `S55`. | Bọc `SOURCES & RIGHTS` xuống 2 dòng và rút nhãn `VA-19d` thành `Kentoshi sea routes (northern & southern)`, tái xuất PNG + `77` previews + `preview_motion_82s.mp4`, kiểm lại bằng `read_file`. | Thêm 1 lượt dựng lại ảnh & preview trước khi đóng `QG-7`. | 🟢 Đã sửa |
 
 ---
 
-## 5. Phê duyệt Cổng Cứng của Người phụ trách (Owner Sign-off — 🔴 HG-2)
+## Section F–K · Khớp Chéo Liên Tầng & Checklist Tự Kiểm `[QG7-CRIT-1..10]`
 
-<!-- REQUIRED: OWNER_HG2_BLOCK -->
-- [x] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh & Trang Review HTML) để mở khóa Tầng 8 (Thu/sinh giọng thật & Dựng bản cuối).
-- **Ý kiến chỉ đạo của Owner:** *"OK duyệt rùi đó"* (sau khi kiểm tra bản `VA-20b` chuẩn giải phẫu `SRC-507`, motion mượt `PaddedLanczosSampler` và bản đồ động `S69`; khóa sẵn `D-159` Option A cho biên giới bản đồ `en`).
-- **Ngày duyệt:** 2026-11-27
-- **Người duyệt:** Nathan Tran
+1. **Khớp chéo `03` ↔ `04` ↔ `05` ↔ `05b` ↔ `06` ↔ `06b` ↔ `Publish-Pack.md`:**
+   - Tiêu đề khóa: `How Persian Art Reached Ancient China and Japan` (`49` ký tự) đồng nhất trên `01`, `03`, `05`, `Publish-Pack.md`.
+   - `23` Beats (`B01`..`B23`) = `491 s` (`8:11`) khớp hoàn toàn giữa `04_STORY_ARCHITECTURE.md`, `05_SCRIPT.md`, `06_VISUAL_STORYBOARD.md`, `06b_AUDIO_DESIGN.md`, `77` Shots (`S01`..`S77`), `06_VISUAL_STORYBOARD_review.html`, và bảng Chapter của `Publish-Pack.md`.
+   - `06_VISUAL_STORYBOARD.md` hoàn chỉnh bảng chọn 2 phương án mở/cao trào (`S01`, `S65`), so sánh điểm khác 2 video trước, và liệt kê toàn bộ asset `VA-01..26` có sẵn (`0` món còn `Required (mới)` mở).
+
+2. **Tự kiểm điều kiện chấp nhận Tầng 7 (`WORKFLOW_07`):**
+   - `[QG7-CRIT-1]` Đọc đủ gói & đối chiếu trực tiếp toàn bộ chuỗi dữ kiện–kịch bản–hình ảnh: **Có**
+   - `[QG7-CRIT-2]` Thực thi 5 vai + Sổ 6 trường + Kiểm toán Độc lập `AA-01..24` (`D-160`): **Có**
+   - `[QG7-CRIT-3]` Không có lỗi `Critical` hoặc `Major` còn mở: **Có (`0` Critical, `0` Major, `0` Minor)**
+   - `[QG7-CRIT-4]` Kiểm soát phạm vi giai đoạn Ý tưởng (`[RULE-07-IDEA-LEVEL]`): **Có**
+   - `[QG7-CRIT-5]` Đã đối chiếu toàn bộ `77` shots, `6`-cột thời lượng & mã kho (`check_stock.py` exit `0`, `storyboard_html.py` `0` thiếu): **Có**
+   - `[QG7-CRIT-6]` Thực thi `craft_signals.py` (`3/12` giải trình `JUSTIFIED`) + `M-1..M-6` + kiểm ảnh `preview/` (`F-1..F-4`) bằng `read_file`: **Có**
+   - `[QG7-CRIT-7]` Chốt `🟢 PASS (QG-7)` và cập nhật `TRACKING.md`: **Có**
+   - `[QG7-CRIT-8]` Dừng ở cổng con người để trình **Owner ký duyệt `🔴 HG-2`**: **Đang chờ Owner**
+   - `[QG7-CRIT-9]` Chỉ rõ tuyên bố độc lập vai QA / cùng mô hình & nhãn đánh giá `L3`: **Có**
+   - `[QG7-CRIT-10]` Đối chiếu chuẩn `International-EN` (`AMN-8`), bỏ `"western"` mơ hồ, khóa `15 s` End-Screen sạch chữ: **Có**
+
+---
+
+## 🔴 CHỐT CỔNG CON NGƯỜI `HG-2` — CHỜ OWNER DUYỆT LẠI
+
+- [ ] **Owner (`Nathan Tran`) duyệt Gói Tiền kỳ Rev 3 (`VD-06`):** Xác nhận giữ tiêu đề `How Persian Art Reached Ancient China and Japan` (`49` ký tự), kịch bản `05_SCRIPT.md` Rev 3 (`1,061` từ · `8:11`), bộ `VA-19..22` & `77` khung preview trên [`06_VISUAL_STORYBOARD_review.html`](en/06_VISUAL_STORYBOARD_review.html) và video xem thử `preview_motion_82s.mp4`, cho phép mở khóa Tầng 8 (`validate-production`: tạo voice TTS theo `D-159` Option A và dựng video hoàn chỉnh với `vidkit`).

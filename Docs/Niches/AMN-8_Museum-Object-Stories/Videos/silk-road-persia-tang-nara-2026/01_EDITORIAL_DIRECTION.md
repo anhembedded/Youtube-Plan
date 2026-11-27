@@ -2,7 +2,7 @@
 
 <!-- SCHEMA: EDITORIAL_DIRECTION_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, NICHE_NAME, DATE, STATUS -->
-- **Video:** How Persian Art Hid Inside Tang China & Nara Japan (`silk-road-persia-tang-nara-2026`)
+- **Video:** How Persian Art Reached Ancient China and Japan (`silk-road-persia-tang-nara-2026`)
 - **Ngách:** AMN-8 — Museum Object Stories (Objects of Asia)
 - **Ngày lập:** 2026-11-26 <!-- FORMAT: YYYY-MM-DD -->
 - **Quy chuẩn áp dụng:** [Luật ngách (Tầng 0)](../../rules/00_PROJECT_CONSTITUTION.md), [Quy chuẩn biên tập](../../rules/01_EDITORIAL_RULES.md), [Quy chuẩn bằng chứng](../../rules/02_EVIDENCE_RULES.md), [Quy chuẩn thị giác & âm thanh](../../rules/03_STYLE_GUIDE.md).
@@ -53,7 +53,7 @@
 <!-- REQUIRED: PACKAGING_STRESS_TEST -->
 | Phương án Đóng gói | Tiêu đề thử nghiệm (`≤ 55` ký tự, không thuật ngữ hàn lâm) | Số ký tự | Ý tưởng Hình ảnh (`Thumbnail 16:9`) | Kiểm tra `[RED-*]` (không clickbait bịa đặt) |
 | :--- | :--- | :---: | :--- | :---: |
-| **Phương án Đóng gói A** | `How Persian Art Hid Inside Tang China & Nara Japan` | 50 | Nửa trái cận mặt nạ gỗ 1.200 năm tuổi (`1949.158`) trên nền tối; nửa phải đặt chén bạc chân cao (`1951.396`) nối tia sáng địa lý từ Ba Tư sang Đông Á, nhãn ngắn `PERSIA → JAPAN?`. | Pass (`[RED-04]`, `[RED-06]`) |
+| **Phương án Đóng gói A** | `How Persian Art Reached Ancient China and Japan` | 49 | Nửa trái cận mặt nạ gỗ 1.300 năm tuổi (`1949.158`, ghi chú `Made in Japan`); nửa phải đặt chén bạc chân cao (`1951.396`) nối hai lớp nhãn địa lý-văn hóa Ba Tư – Trung Hoa – Nhật Bản, nhãn ngắn `PERSIA → JAPAN?`. | Pass (`[RED-04]`, `[RED-06]`) |
 | **Phương án Đóng gói B** | `Why a Persian Boy Mask Was Carved for a Nara Temple` | 51 | Toàn cảnh gương mặt cười kỳ lạ của mặt nạ *Gigaku* (`1949.158`) phóng lớn bên trái, góc phải nhỏ lồng đàn hạc góc (`1931.450`) và chén bạc Đường (`1951.396`), chữ lớn `MADE IN 8TH-C. JAPAN`. | Pass (`[RED-04]`, `[RED-06]`) |
 
 - **Kết luận Format Fit (`LONG-FIT`):** Chọn **`LONG-FIT`** cho `long/en` (`8–15 phút`). Đề tài nối 5 cổ vật khác nhau qua 4 chặng không gian – thời gian (*Ba Tư Sasanian → Cung đình Đường → Thương lộ Trung Á → Nara Nhật Bản*), nếu nén thành 90 giây Short sẽ chỉ kịp kể 1 món (đó là vai trò của tập Short riêng [`gigaku-persian-boy-mask-2026`](../gigaku-persian-boy-mask-2026/Pilot-Brief.md)), còn ở `16:9` `10–12 phút` từng hiện vật có đủ đất giải phẫu chi tiết chạm khắc, chất liệu và bối cảnh tiếp biến văn hóa.
@@ -115,7 +115,7 @@
 
 <!-- REQUIRED: QG1_EVALUATION_CHECKLIST -->
 - [x] `[QG1-CRIT-1]` (`[RULE-01-PARADOX]`, `[RULE-01-SCREENING]`): Đã hoàn thành đủ 7 câu hỏi sàng lọc; Nghịch lý 3 vế (`Default Viewer Belief` → `Verified Disruption` → `Tension Gap`) neo thẳng vào ngộ nhận phổ biến của khán giả quốc tế (`International-EN`), kèm đối chứng thực tế với 5 hiện vật `CC0` trước 1970.
-- [x] `[QG1-CRIT-2]` (`[RULE-01-PACKAGING-STRESS-TEST]`): Đủ 2 phương án Tiêu đề (`50` và `51` ký tự `<= 55` ký tự) + Thumbnail `16:9` cụ thể; xác định rõ **`LONG-FIT`** (4 tầng leo thang qua 5 hiện vật); `0` vi phạm `[RED-*]`.
+- [x] `[QG1-CRIT-2]` (`[RULE-01-PACKAGING-STRESS-TEST]`): Đủ 2 phương án Tiêu đề (`49` và `51` ký tự `<= 55` ký tự) + Thumbnail `16:9` cụ thể; xác định rõ **`LONG-FIT`** (4 tầng leo thang qua 5 hiện vật); `0` vi phạm `[RED-*]`.
 - [x] `[QG1-CRIT-3]` (`[RULE-01-TRADE-OFF]`): So sánh 3 phương án tiếp cận thực sự khác biệt (Chronicle vs. Reverse Forensic Trail vs. Curatorial provenance) và giải trình chọn Phương án B (`VD-02`).
 - [x] `[QG1-CRIT-4]` (`[RULE-01-RAZOR]`, `[RULE-01-SEPARATION]`): Tách rạch ròi 4 trụ cột `In-Scope` và 4 giới hạn `Out-of-Scope` (bao gồm loại `1996.2` và hạn chế phóng to ảnh scan nhỏ); không rò lời thoại, shot list hay bố cục end-screen vào Tầng 1.
 - [x] `[QG1-CRIT-5]` (`[RULE-01-SCOPE-BINDING]`, `[RULE-01-AUDIENCE-CALIBRATION]`): Liên kết `rules/` của `AMN-8`, khóa đúng `International-EN`, `SCOPE-MAIN`, `[RED-01]`..`[RED-06]`, giải mã 4 điểm mù văn hóa–lịch sử cho người xem tiếng Anh toàn cầu.

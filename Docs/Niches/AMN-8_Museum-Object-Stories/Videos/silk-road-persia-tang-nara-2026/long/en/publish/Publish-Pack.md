@@ -1,80 +1,99 @@
-# Gói Xuất bản Video (Publishing Package)
+# Gói Xuất bản Video (Publishing Package · Rev 3)
 
-- **Video:** How Persian Art Hid Inside Tang China & Nara Japan (`silk-road-persia-tang-nara-2026`)
-- **Định dạng:** Bản dài tài liệu (16:9) (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
+- **Video:** How Persian Art Reached Ancient China and Japan (`silk-road-persia-tang-nara-2026`)
+- **Định dạng:** Bản dài tài liệu (16:9 · `8:11`)
+- **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngách:** AMN-8_Museum-Object-Stories
-- **Ngày chuẩn bị:** 2026-11-26
+- **Ngày chuẩn bị:** 2026-11-27 *(Đồng bộ `Rev 3 · VD-06`)*
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---
 
 ## 1. Tiêu đề Video (Title Candidates — Kế thừa & Tinh chỉnh từ `01_EDITORIAL_DIRECTION.md` §2 `RULE-08-PACKAGING-CONTINUITY`)
 
-> Quy chuẩn bắt buộc: Kế thừa trực tiếp từ **2 Phương án Đóng gói đã duyệt ở Tầng 1 (`01_EDITORIAL_DIRECTION.md` §2)** để giữ liền mạch cầu nối `Packaging-to-Opening Bridge`. Shorts **`<= 55` ký tự** (tránh cắt chữ trên điện thoại sau 45–50 ký tự; bản dài **`< 60` ký tự**), **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
+> Tiêu đề kế thừa trực tiếp từ `01_EDITORIAL_DIRECTION.md` §2 (`49` ký tự `< 55`, không dùng từ *"Hid"* hay dấu gạch/hai chấm nặng nề kiểu AI).
 
-- **Lựa chọn 1 (Ưu tiên — Nghịch lý / Câu hỏi tự nhiên):** [Tiêu đề gọn `<= 55` ký tự, đánh đúng Hook của video]
-- **Lựa chọn 2 (Khí chất / Tương phản vật chất):** [Phương án ngắn gọn, giàu sức gợi, không sáo rỗng AI]
-- **Lựa chọn 3 (Khoảng trống lịch sử / Di sản):** [Phương án ngắn giàu cảm xúc dựa trên khoảng trống bằng chứng]
+- **Lựa chọn 1 (Ưu tiên — `49` ký tự, khớp 100% Opening `B01`):** `How Persian Art Reached Ancient China and Japan`
+- **Lựa chọn 2 (`51` ký tự, xoáy vào nghịch lý vai diễn Nara):** `Why a Persian Boy Mask Was Carved for a Nara Temple`
+- **Lựa chọn 3 (`47` ký tự, ngắn gọn theo niên đại & khu vực):** `Persian Art in Tang China and Nara Japan (700s)`
 
 ---
 
 ## 2. Phần Mô tả Video (Video Description)
 
-> Kiểm tra chính tả/ngữ pháp tự nhiên (*a/an*, cấu trúc câu không chắp vá kiểu AI), và **xóa toàn bộ mã hệ thống nội bộ (`[SRC-nnn]`, `H-01`, `VD-nn`) khỏi các khối ```text``` dùng để copy-paste công khai** (giữ mã truy vết ở phần ghi chú nội bộ phía trên). Nếu quy chuẩn ngách có hồ sơ nguồn công khai, thêm mục **Sources & Research** với link đã kiểm URL sống.
+> Đã xóa sạch mọi mã nội bộ (`[F-n]`, `[SRC-nnn]`, `VD-nn`) khỏi khối sao chép công khai.
 
 ```text
-[Đoạn văn ngắn 2-3 câu khơi gợi nội dung và đặt câu hỏi mở cho người xem]
+About thirteen hundred years ago, workers in Japan carved a wooden mask depicting a young boy from Persia—today's Iran. Set an eighth-century Chinese silver goblet beside it, and a Tang clay harpist nearby, and three distant worlds start connecting in unexpected ways.
+
+Between the Nara mask, the silver cup, and the angular harp, which connection surprised you most?
 
 ---
-📌 Nguồn tư liệu & Tham khảo:
-- [Tên tài liệu / Văn bản lưu trữ / Tác giả, năm]
-- [Cơ quan lưu trữ / Thư viện / Viện nghiên cứu]
+📌 Museum Collections & Scholarly Sources:
+- Cleveland Museum of Art (Open Access CC0, pre-1970 acquisitions): 1949.158, 1951.396, 1931.450, 1967.147, 1955.295, 1962.150, 1961.200, 1959.124, 1918.470, 1915.304
+- The Metropolitan Museum of Art (Open Access Public Domain): 34.33, 63.152, 23.180.4–.7, 25.82.4, 63.175.1, 54.169, 51.93, 1977.683.59 (Taq-e Bostan archival photo)
+- Shoso-in Imperial Storehouse photograph (Wikimedia Commons CC0)
+- JAANUS (Columbia University): gigaku & gigakumen entries
+- Bo Lawergren (2003/2013), "Harp (cang)," Encyclopaedia Iranica
+- Edwin G. Pulleyblank (1991/2018), Toh Sugimura (1991/2013) & Oliver Watson (1991/2015), "Chinese-Iranian Relations," Encyclopaedia Iranica
 
 ---
-⏳ Các mốc thời gian (Timestamps - dành cho bản dài 16:9):
-0:00 - Mở đầu: Nghịch lý câu chuyện
-1:30 - Hành trình lần theo dấu vết
-3:45 - Biến cố bị che giấu
-6:30 - Sự thật sáng tỏ
-8:00 - Lắng đọng & Dư ba
+⏳ Timestamps:
+0:00 - The Japanese Mask Named "Young Persian Boy"
+0:29 - What Gigaku Temple Theater Actually Was
+1:36 - A Chinese Silver Goblet With an Iranian Shape
+2:43 - The Tang Harpist & Carvings at Taq-e Bostan
+3:59 - Silk Road Context: Camels, Horses & Sogdian Merchants
+5:19 - Sea Missions to Tang China & the 756 CE Shoso-in Offering
+6:26 - Iranian Stone Carvings vs. Japanese Wooden Harps
+7:35 - Where the Archive Stops — and What Crossed Borders
 
 ---
-#TênNgách #PhimTaiLieu #ChuDe #KhoaHocLichSu
+#SilkRoad #MuseumObjects #AncientHistory #TangDynasty #NaraJapan #PersianArt #HistoryDocumentary
 ```
 
 ---
 
-## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment theo D-053)
+## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment theo D-053 & CH-12)
 
 ```text
-📌 DANH MỤC NGUỒN TÀI LIỆU & KIỂM CHỨNG CỦA TẬP PHIM:
-1. [Tên tài liệu / Văn bản lưu trữ sơ cấp] - [Cơ quan / Lưu trữ quốc gia]
-2. [Công trình nghiên cứu thứ cấp] - [Tác giả, Năm xuất bản]
-3. [Ảnh tư liệu / Bản đồ / Đoạn phim] - Giấy phép: Public Domain / CC0 / Fair Use
+📌 SOURCES & MUSEUM RECORDS FEATURED IN THIS VIDEO:
+1. Primary Objects (Cleveland Museum of Art, CC0 Open Access, acquired pre-1970):
+   - Gigaku Mask (Young Persian Boy / Taikoji), 1949.158: https://www.clevelandart.org/art/1949.158
+   - Silver Stem Cup, 1951.396: https://www.clevelandart.org/art/1951.396
+   - Ceramic Female Harpist, 1931.450: https://www.clevelandart.org/art/1931.450
+2. Contextual Trade & Status Objects (CMA, CC0 Open Access):
+   - Glazed Camel, 1967.147: https://www.clevelandart.org/art/1967.147
+   - Sancai Glazed Horse, 1955.295: https://www.clevelandart.org/art/1955.295
+3. Comparative Reliefs, Figurines & Ceramics:
+   - The Metropolitan Museum of Art (Taq-e Bostan 1977.683.59, Musicians 23.180.4-.7, Camel 63.175.1, Sasanian Silver 34.33 & 63.152)
+4. Historical Scholarship:
+   - JAANUS (Columbia Univ.): gigaku / gigakumen
+   - Bo Lawergren ("HARP", Encyclopaedia Iranica); E. G. Pulleyblank, T. Sugimura & O. Watson (Encyclopaedia Iranica)
 
-👉 Bạn suy nghĩ gì về biến cố/nghịch lý này? Hãy để lại ý kiến dưới phần bình luận!
+Between the Nara mask, the silver cup, and the angular harp, which connection surprised you most?
 ```
 
 ---
 
 ## 4. Thẻ Từ khóa (Tags / Hashtags)
-`[Từ khóa 1]`, `[Từ khóa 2]`, `[Từ khóa 3]`, `[Từ khóa 4]`, `[Từ khóa 5]`
+`Silk Road`, `Persian art`, `Tang China`, `Nara Japan`, `Shoso-in`, `gigaku mask`, `kugo angular harp`, `museum object stories`, `Cleveland Museum of Art`, `Objects of Asia`
 
 ---
 
 ## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
 
 - **Đối với bản dài (16:9):** `photo-set/thumbnail_16x9.jpg`
-  - Yếu tố thị giác chính: [Chân dung nhân vật hoặc chi tiết cốt lõi trong không gian tương phản cao]
-  - Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ): [CÂU CHỐT TÒ MÒ]
-- **Đối với bản ngắn (9:16 Shorts / Reels):** `photo-set/cover_9x16.jpg`
-  - Khung hình mở đầu bắt mắt, nằm trọn trong vùng an toàn (Vertical Safe Zone)
+  - Yếu tố thị giác chính: Chia đôi tương phản mặt nạ gỗ `1949.158` (`Made in Japan`) bên chén bạc `1951.396` trên nền xám studio/hổ phách trầm, kèm 2 điểm đánh dấu nhỏ Persia ↔ China/Japan.
+  - Chữ trên ảnh bìa (tối đa 3–4 từ): `PERSIA TO JAPAN?` (hoặc `MADE IN JAPAN`).
+- **Đối với bản ngắn (9:16 Shorts / Reels):** N/A (`LONG-FIT`, `VD-01`).
+
+---
 
 ## 6. CTA và màn hình kết
 
-- **Hành động / lý do:** [Theo blueprint và storyboard; hoặc ghi chủ ý không CTA].
-- **Thẻ nguồn chọn lọc (nếu áp dụng):** [Nguồn, mốc và dòng dẫn sang mô tả].
-- **Trong video:** [Chữ, lời đọc nếu có, vị trí sau câu kết, thời lượng thực và nhạc].
-- **Khi đăng:** [Nền tảng, phần tử tương tác, vị trí và thời gian; ghi không áp dụng nếu không dùng]. Chữ trong video không tự trở thành nút có thể nhấp.
-- **Kiểm tra:** [Không che lời kết, ghi công hay phụ đề; xem màn hình cuối trên thiết bị; sau đăng đọc chỉ số phù hợp nếu có].
+- **Hành động / lý do:** Một câu hỏi mở duy nhất neo thẳng vào 3 vật chứng (`CH-12`, `D-054`), không dùng *"comment/like/subscribe"* hay khuôn *"Next time you see..."* (`D-061`).
+- **Thẻ nguồn chọn lọc:** Hiển thị đủ 5 mã bảo tàng CMA + phân định `Primary` vs `Context` + ghi chú CC0/PD & AI voice trên thẻ hai lớp `FX-21` (`VA-22`).
+- **Trong video:** Câu hỏi hiển thị ở `S76` (`7:58–8:07.5`, căn trái `VA-22a`), nối tiếp bằng `3.5 s` thẻ `FX-21` im lặng hoàn toàn (`8:07.5–8:11.0`, `0` VO, `0` SFX theo `[D-156]`), chỉ giữ nhạc nền `BGM-05` tan êm.
+- **Khi đăng (YouTube End-Screen `AA-24`):** Gắn `1–2` thẻ End-Screen YouTube ở nửa phải (`x=1228..1920`) trong khoảng **`15 s` cuối (`7:56–8:11`, gồm `S75` cuối, `S76`, `S77`)** — vùng này đã giữ trống hoàn toàn trên cả `VA-22a` và `VA-22`.
+- **Kiểm tra:** Vùng End-Screen không đè chữ, phụ đề hoặc thông tin ghi công; kiểm tra trực quan trên màn hình trước khi xuất bản.

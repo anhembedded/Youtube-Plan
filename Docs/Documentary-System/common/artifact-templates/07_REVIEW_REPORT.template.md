@@ -9,6 +9,7 @@
 - **Tính độc lập ngữ cảnh (`RULE-07-INDEPENDENCE`):** [Xác nhận phiên phản biện độc lập với phiên viết kịch bản/storyboard]
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01–06` · `LAST_VALIDATED: {{DATE}}`
 - **Cổng chất lượng:** `QG-7` (trước khi trình 🔴 **HUMAN GATE 2**)
 - **Kết luận:** {{STATUS}} <!-- ENUM: "🟡 REVISE", "🟢 PASS (QG-7)", "🔴 BLOCKED" -->
 
@@ -36,10 +37,10 @@
 
 ### Vai 2: Nhà phê bình Giữ chân, Tự sự & Văn nói cho Tai nghe (Retention, Narrative & Ear-Readiness Critic)
 <!-- REQUIRED: NARRATIVE_CRITIC_REPORT -->
-- **Cầu nối Đóng gói → Mở đầu (`Packaging-to-Opening Bridge` so với `01_EDITORIAL_DIRECTION.md` §2):** [Đối chiếu `Beat B01` / `Shot S01` với Working Title & Thumbnail / Visual Hook; xác nhận không mở kiểu nhãn bảo tàng trong `0–15 s` (Short) và không dùng câu mở rập khuôn AI]
+- **Cầu nối Đóng gói → Mở đầu (`Packaging-to-Opening Bridge` so với `01_EDITORIAL_DIRECTION.md` §3 & `PACKAGING-LOCKED` ở `03`):** [Đối chiếu `Beat B01` / `Shot S01` với Title & Thumbnail / Visual Hook; xác nhận không mở kiểu nhãn bảo tàng trong `0–15 s` (Short) và không dùng câu mở rập khuôn AI]
 - **Kiểm toán Mốc Giữ chân & Open Loops theo `ACTIVE_REVIEW_PROFILE`:** [Dẫn mã `Beat` cụ thể cho mốc `10–15 s` Lock-in & `45–60%` Mid-Shift (Short), hoặc các mốc `Mini-Payoff + Open Loop` mỗi `~2–3 phút` (Long)]
 - **Giọng kể `Conversational Tension` & Tương phản Độ dài Câu:** [Đánh giá tỷ lệ văn nói giàu sức căng (~80%) vs. cao trào điện ảnh (~20%); đối chiếu chuỗi độ dài câu từ `check_narration.py`]
-- **Phúc kiểm Giả định Khán giả (`AA-01`..`AA-12`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) & Điểm mù `[TARGET_AUDIENCE]`:** [Đánh giá độc lập dưới góc nhìn người xem lần đầu, tách bạch khỏi `AX` / Retention / Editorial; dẫn các dòng `Beat/Câu` và xác nhận `AA-07` trên `preview/` cùng mức độ `High` / `Medium` / `Low`]
+- **Phúc kiểm Giả định Khán giả & Chứng cứ (`AA-01`..`AA-24`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) theo `Audience Contract` (`01` §1.1) & `AX`:** [Đánh giá độc lập tách bạch khỏi `AX` / Retention / Editorial, đối chiếu với `Channel/Subject Familiarity` & `Prior Knowledge Floor/Ceiling`; dẫn các dòng `Beat/Câu` (`AA-01..21`), kiểm khớp thời lượng từng Beat (`AA-23`), đồng bộ Pass Log (`AA-22`), kiểm `AA-07`/`AA-24` trên `preview/` và kiểm `Mandatory Counter-Evidence` (`01` §5) không bị bỏ sót]
 
 ### Vai 3: Người bảo vệ Tầm nhìn Đạo diễn & Bản đồ Khoảng lặng (Director Vision & Silence Guardian)
 <!-- REQUIRED: VISION_GUARDIAN_REPORT -->
@@ -75,7 +76,7 @@
 
 <!-- REQUIRED: BACKTRACK_EVALUATION -->
 - [ ] Không cần quay lui hệ thống (Đã sửa trực tiếp tại Tầng 5/6 và phúc kiểm đạt 100%).
-- [ ] **Quay lui về Tầng 1 (`QG-1`):** Lệch Packaging / Nghịch lý 3 vế / Góc tiếp cận.
+- [ ] **Quay lui về Tầng 1 (`QG-1`):** Lệch Packaging / `Narrative Engine` / `Mandatory Counter-Evidence` / Góc tiếp cận.
 - [ ] **Quay lui về Tầng 2 (`QG-2`):** Thiếu dữ kiện, thiếu `Spoken Alias` / `Storytelling Fuel (SF-n)` hoặc thủng `[VISUAL-GAP]`.
 - [ ] **Quay lui về Tầng 3 (`QG-3`):** Hỏng bản đồ Open-Loop / Silence Map hoặc chệch tầm nhìn `HG-1`.
 - [ ] **Quay lui về Tầng 4 (`QG-4`):** Vỡ cấu trúc phân đoạn hoặc mất cân đối thời lượng Beat.
@@ -88,7 +89,7 @@
 
 <!-- REQUIRED: QG7_EVALUATION_CHECKLIST -->
 - [ ] `[QG7-CRIT-1]` (`[RULE-07-INDEPENDENCE]`, `[RULE-07-IDEA-LEVEL]`, `[RULE-07-NO-RUBBER-STAMP]`): Review executed in an independent context at the Idea Stage (`chờ giọng` / `chờ dựng` separated cleanly); all 5 roles cite concrete Beat, Shot, Claim (`F/I/H/U`), and Asset (`VA-n`) IDs plus mechanical tool outputs (`check_narration.py`, `craft_signals.py`, `check_stock.py`, and `preview/Sxx_preview.jpg` inspection).
-- [ ] `[QG7-CRIT-2]` (`[RULE-07-FORMAT-RETENTION-AUDIT]`, `D-160`): Package passes the locked **Format Review Profile** — Packaging-to-Opening Bridge (`01` → `05`/`06`), Anti-Admin/Anti-AI-Cliché Opening, Retention Checkpoints (`10–15 s` & `45–60%` for Short; `~2–3 min` Open Loops for Long), Conversational Tension & sentence-length contrast (`<= 3` consecutive same-bucket sentences), format-safe Silence Map, `[TARGET_AUDIENCE]` blind-spot calibration, and independent novice-listener audit of `AA-01`..`AA-12` (`0` unresolved `High` gaps, `AA-07` verified on preview frames).
+- [ ] `[QG7-CRIT-2]` (`[RULE-07-FORMAT-RETENTION-AUDIT]`, `D-160`): Package passes the locked **Format Review Profile** — Packaging-to-Opening Bridge (`01` → `05`/`06`), Anti-Admin/Anti-AI-Cliché Opening, Retention Checkpoints (`10–15 s` & `45–60%` for Short; `~2–3 min` Open Loops for Long), Conversational Tension & sentence-length contrast (`<= 3` consecutive same-bucket sentences), format-safe Silence Map, `[TARGET_AUDIENCE]` blind-spot calibration, and independent novice-listener & fidelity verification of `AA-01`..`AA-24` (`0` unresolved `High` gaps, `AA-07`/`AA-24` verified on preview frames, Pass Log & per-beat runtime reconciled).
 - [ ] `[QG7-CRIT-3]` (`[RULE-07-DEFECT-SCHEMA]`, `[RULE-07-ZERO-TOLERANCE]`): 100% of findings logged with all 6 fields + severity; `0` unresolved `Critical` or `Major` defects remain.
 - [ ] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): Zero violations of Layer 0 `[RED-*]` or `[BAN-*]` (100% `F/I/H/U` level-freezing intact, `[RED-03]` emotions grounded in `SF-n` quotes, `[I-n]` uses concise Spoken Aliases, `0` `T7` synthetic fakes, and `100%` `T1–T6` visual/audio rights & Platform Readiness cleared).
 - [ ] `[QG7-CRIT-5]` (`Role 4 & Role 5 Platform Viability`): Confirmed `9:16` silent-scroll `0–3 s` comprehension & UI safe zones (for Shorts), `[RULE-06-MAP-SELF-EXPLANATORY]` (mute-readable + animated) on all map shots, plus AI disclosure and anti-slideshow / anti-redundant-text-card (`FX-07`) compliance.
