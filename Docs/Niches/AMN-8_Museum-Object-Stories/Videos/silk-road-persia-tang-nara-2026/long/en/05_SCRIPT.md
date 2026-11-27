@@ -3,7 +3,7 @@
 <!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** How Persian Art Reached Ancient China and Japan (`silk-road-persia-tang-nara-2026`)
-- **Định dạng:** Bản dài 16:9 (`8:11` = `491 s` · chuẩn `8–15 phút` [D-114](../../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Định dạng:** Bản dài 16:9 (`8:11` = `491 s` ước tính tự nhiên theo nội dung & bằng chứng dưới [D-163](../../../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md); khung `8–15 phút` cũ của [D-114](../../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) không còn ràng buộc) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
 - **Hồ sơ Giọng kể & Nhịp độ Khóa theo Định dạng (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9 (0–29 s xác nhận Title/Thumbnail trong <= 80 từ · Conversational Tension ~80% + Climax ~20% · Re-hook mở câu hỏi mới ở mỗi điểm chuyển Sequence · tương phản nhịp sóng S/M/L trần 25 từ · thoát nhanh SEQ-05 <= 38–50 s)`
 - **Ngôn ngữ:** Tiếng Anh <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
@@ -23,12 +23,12 @@
 | **Pass A: Structure, Loops & Evidence** | Khớp 100% `23` beats (`04_STORY_ARCHITECTURE.md`), thực thi `[OPEN-Q1]`, `[RE-HOOK-1..3]`, `[PAYOFF-Q1]` và gắn mã `[F/I/H/U]` | `1,406` | `140` | 2026-11-26 | Dựng đủ 5 phân đoạn (`SEQ-01..05`) với 2 khoảng lặng Blueprint + thẻ kết im lặng `FX-21`. |
 | **Pass B: Conversational Tension** | Chuyển sang văn nói giàu sức căng, cài `Spoken Alias <= 5 từ` cho mọi `[I-n]` / `[H-n]`, bảo vệ `[RED-01..03]` | `1,338` | `138` | 2026-11-26 | Loại bỏ mở đầu kiểu *"Look closely"*, sửa nhầm *kugo*, chuyển câu hỏi giữa bài thành tuyên bố mở vòng tò mò (`NR-7`). |
 | **Pass C (Rev 2 · `VD-05`)** | Giảm tải tri thức nền bước 1 (*gigaku*, *stem cup*, *Sasanian*, *kugo* lên `B18`) | `1,204` | `138` | 2026-11-27 | Đồng bộ `05`/`05b`; bị phản biện sâu `ISSUE-01..19` yêu cầu quay lui `VD-06`. |
-| **Pass C+ (Rev 3 · `VD-06` + `Critical/Editorial Targeted Fix`)** | Sửa `7` lỗi trọng yếu (`Critical #1–7`) & gỡ *audit-to-narration leakage*: giữ local craft & đường truyền mở ở `B02`, *Vessels of this type* ở `B06`, đủ 4 bộ phận đàn *soundbox/rod/tailpiece/pin* ở `B11`, rào chuẩn Lawergren & nhiều loại chứng cứ ở `B19`, bỏ cụm romanticized ở `B22`, xóa acronyms `JAANUS` & thuật ngữ phân loại nội bộ | **`1023`** | **`138`** | 2026-11-27 | Khớp 1:1 `05b` (`327 + 553 + 143 = 1023`); `check_narration.py` đạt `0 REVIEW` (`90` câu, `0` chuỗi `M/L > 3`); `SEQ-01` `57` từ, `SEQ-05` `36 s <= 50 s`. |
+| **Pass C+ (Rev 3 · `VD-06` + `Critical/Editorial` + `Final Targeted Polish`)** | Từ nền `57` từ Opening (`1,023` từ, `90` câu sau sửa `Critical #1–7` & gỡ rò rỉ audit), tinh chỉnh mục tiêu cuối theo chỉ đạo hoàn thiện: sửa `B01`, `B03`, `B09`, `B10`, `B11`, `B15`, `B19` (cao trào), `B21` (bỏ suy đoán chữ ký, giữ đúng *"craftsmen... remain unknown"* theo hồ sơ), `B22`; gỡ tham chiếu `D-114` (áp dụng `D-163`), sửa `Taikōji` và đồng bộ `VA-20e/f`, `VA-22`, `VA-27b/c` (*Meiji restored replicas*, `1900 PD`) | **`1015`** | **`138`** | 2026-11-27 | Khớp 1:1 `05b` (`324 + 544 + 147 = 1015`); `check_narration.py` đo **`87` câu**, `1 REVIEW` (`NR-11` giữ nguyên câu nguyên văn theo yêu cầu); `SEQ-01` **`58` từ** (`<= 80`), `SEQ-05` `36 s <= 50 s`. |
 
-- **Tổng số từ bản hoàn thiện:** **`1023` từ** (`SEQ-01` `57` từ `<= 80` · `SEQ-02` `282` từ · `SEQ-03` `330` từ · `SEQ-04` `286` từ · `SEQ-05` `68` từ)
-- **Thời lượng đọc dự kiến (`1023 ÷ 138 WPM + 7.0 s lặng + ~39.2 s chuyển nhịp tự nhiên`):** **`8:11`** (`491 s` = `444.8 s` lời + `7.0 s` lặng + `39.2 s` hơi ngắt câu giữa `23` beats; thời lượng `SEQ-05` = **`36 s <= 50 s`**)
-- **Tốc độ đọc tham chiếu (WPM):** **`138` WPM** (`2.30` từ/giây — nằm chuẩn `130–155` WPM EN Long; tốc độ thu thật sẽ đo tại `audio_dry_run` Tầng 8)
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `11 10 9 7 7 13 9 14 7 15 11 19 11 7 15 12 5 12 14 16 11 10 11 18 7 15 7 16 8 12 12 16 6 15 5 6 13 15 15 7 18 10 18 6 6 14 12 7 12 6 15 14 10 7 18 11 18 13 5 15 13 7 16 9 12 16 8 14 17 7 11 5 9 16 11 16 9 8 17 13 6 10 17 4 14 6 12 6 14 16` *(tổng `90` câu, câu dài nhất `19` từ `<= 25`, `0` chuỗi `> 3` câu `M` hoặc `L` liên tiếp, `0 REVIEW`)*
+- **Tổng số từ bản hoàn thiện:** **`1015` từ** (`SEQ-01` `58` từ `<= 80` · `SEQ-02` `278` từ · `SEQ-03` `332` từ · `SEQ-04` `276` từ · `SEQ-05` `71` từ)
+- **Dự toán thời lượng trước thu âm (`Pre-TTS Budget @ 138 WPM = 2.30 wps`):** Tổng khung phân cảnh **`8:11` (`491.0 s`)** gồm **`441.3 s`** thời lượng đọc tính toán (`1015 ÷ 2.30`) + **`7.0 s`** khoảng lặng & thẻ kết im lặng dự kiến (`1.5 s` + `2.0 s` + `3.5 s`) + **`+42.7 s`** biên độ nhịp thở chưa phân bổ giữa `23` beats *(thời lượng đọc và khoảng lặng đo thực tế chỉ chốt trên file `.wav` ở Tầng 8; theo [D-163](../../../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md), tổng thời lượng `~8:11` là kết quả tự nhiên theo nội dung, không bị trần/sàn `D-114` ràng buộc)*.
+- **Tốc độ đọc tham chiếu (WPM):** **`138` WPM** (`2.30` từ/giây — nằm chuẩn `130–155` WPM EN Long; tốc độ thu thật sẽ đo trên waveform tại Tầng 8)
+- **Vector độ dài câu từ `check_narration.py` (`87` câu):** `11 10 10 7 7 13 9 14 7 11 11 19 11 7 15 12 5 12 14 16 11 10 11 18 7 15 7 16 8 12 12 16 16 5 6 13 15 13 12 18 10 18 6 6 14 12 7 12 6 15 14 10 7 18 11 18 13 9 15 13 7 16 9 12 16 8 14 17 7 11 10 7 25 13 8 17 13 6 11 17 4 14 6 15 6 14 16` *(câu dài nhất `25` từ `<= 25`; `1 REVIEW` tại `NR-11` (`36–39` & `57–60` `M×4`) được bảo lưu có chủ ý để giữ nguyên văn câu chỉ định ở `B10`, `B11`, `B15`)*.
 
 ---
 
@@ -36,7 +36,7 @@
 
 | Phương án | Lời thoại mở đầu (`B01`) | Đánh đổi giữ chân & Độ chuẩn `AA-01..24` | Khuyến nghị |
 | :--- | :--- | :--- | :---: |
-| **Opening A (Mở bằng nghịch lý vai diễn & địa lý — `18` s / `37` từ)** | *"Japanese carvers hollowed this lacquered wooden mask roughly thirteen centuries ago. [F-01] Its title names a young boy from Persia, today's Iran. [F-02] An actor wore that face inside Buddhist temple ceremonies. [F-02] How did Persian artistry reach ancient Japan? [H-03]"* | Khớp trực diện Thumbnail/Title (`1949.158`), định vị ngay Ba Tư ↔ Iran, tách rạch ròi **Character vs. Maker** (`AA-14`), không ngầm định phòng trưng bày `not on view` (`AA-13`), và nén gọn vào `0:00–0:18`. | 🟢 **Khuyến nghị** |
+| **Opening A (Mở bằng nghịch lý vai diễn & địa lý — `18` s / `38` từ)** | *"Japanese carvers hollowed this lacquered wooden mask roughly thirteen centuries ago. [F-01] Its title names a young boy from Persia, today's Iran. [F-02] The mask represents a character in Japanese Buddhist theatrical performances. [F-02] How did Persian artistry reach ancient Japan? [H-03]"* | Khớp trực diện Thumbnail/Title (`1949.158`), định vị ngay Ba Tư ↔ Iran, tách rạch ròi **Character vs. Maker** (`AA-14`), không ngầm định phòng trưng bày `not on view` (`AA-13`), và nén gọn vào `0:00–0:18`. | 🟢 **Khuyến nghị** |
 | **Opening B (Mở từ xưởng bạc Trường An trước rồi cắt sang Nhật)** | *"Eighth-century silversmiths in China hammered wine goblets with shapes first popular in Iran. [F-03] Centuries earlier, wooden masks on Japanese temple stages carried Persian boy roles too. [F-02]"* | Nối nhanh tới câu chuyện kim khí Đường, nhưng làm mặt nạ `1949.158` trên Thumbnail không được xác nhận ngay trong `0–10 s` đầu (`AX-1` Click-Promise yếu hơn). | ⚪ Dự phòng |
 
 ---
@@ -50,13 +50,13 @@
 
 ### Phân đoạn 1 (`SEQ-01`): Click-Promise Hook & Tier Split (0:00 - 0:29)
 
-#### Beat `B01` (0:00 - 0:18, 18 s · `37` từ ≈ `16.1 s`) — Japan, Persia, and the Character Split
+#### Beat `B01` (0:00 - 0:18, 18 s · `38` từ ≈ `16.5 s`) — Japan, Persia, and the Character Split
 - **Tín hiệu hình ảnh (Visual Cue):** [Studio-matched slow push-in on Cleveland gigaku mask `1949.158` (`VA-01`, `Real museum photograph · Cleveland Museum of Art 1949.158`)]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-01 subtle museum drone + SFX-01 soft whoosh (0:00–0:02)]
 - **Lời dẫn (Narration):**
   > Japanese carvers hollowed this lacquered wooden mask roughly thirteen centuries ago. [F-01]
   > Its title names a young boy from Persia, today's Iran. [F-02]
-  > An actor wore that face inside Buddhist temple ceremonies. [F-02]
+  > The mask represents a character in Japanese Buddhist theatrical performances. [F-02]
   > How did Persian artistry reach ancient Japan? [H-03]
 #### Beat `B02` (0:18 - 0:29, 11 s · `20` từ ≈ `8.7 s`) — Two Local Objects, Uncertain Trails
 - **Tín hiệu hình ảnh (Visual Cue):** [Split `FX-06` mask `1949.158` beside silver cup `1951.396` (`CMA 1951.396`), then full-bleed map `VA-19a` (`Three Cultural Regions · Persia, Tang China, Nara Japan`)]
@@ -68,14 +68,14 @@
 
 ### Phân đoạn 2 (`SEQ-02`): Nara Riddle & Tang Silver Mirror (0:29 - 2:43)
 
-#### Beat `B03` (0:29 - 0:52, 23 s · `45` từ ≈ `19.6 s`) — Hollow Helmet & Gigaku Temple Theater
+#### Beat `B03` (0:29 - 0:52, 23 s · `41` từ ≈ `17.8 s`) — Hollow Helmet & Gigaku Temple Theater
 - **Tín hiệu hình ảnh (Visual Cue):** [Hollow back `VA-01alt4`, caliper `28 × 21 × 18.5 cm` `VA-01alt5`, eye/nose/mouth loupe `VA-01alt1`, `VA-20a` (`1949.158` physical specs vs head)]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-01 quiet under VO]
 - **Lời dẫn (Narration):**
-  > Inside, this mask was never a flat wall plaque. [F-01]
+  > This mask was designed to surround an actor's head. [F-01]
   > Carvers hollowed solid wood into a twenty-eight-centimeter helmet covering an actor's crown and face. [F-01]
   > Small slits let actors see and breathe. [F-01]
-  > The mask anchored gigaku, a forgotten tradition of masked theater performed inside Buddhist temple grounds. [F-07]
+  > It belonged to gigaku, an ancient tradition of masked theatrical dance. [F-07]
 #### Beat `B04` (0:52 - 1:14, 22 s · `48` từ ≈ `20.9 s`) — Mimashi (612 CE) & Reconstructed Performances
 - **Tín hiệu hình ảnh (Visual Cue):** [Timeline `VA-21a` (`612 -> 720 CE` on blurred mask `FX-26`), Baekje–Japan relay map `VA-19b`, Met ensemble `VA-13b`, `VA-01alt0`]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-01 + SFX-02 soft chime at timeline mark]
@@ -123,28 +123,27 @@
 
 ### Phân đoạn 3 (`SEQ-03`): Tang Orchestra, Contextual Trade & Timeline (2:43 - 5:19)
 
-#### Beat `B09` (2:43 - 3:09, 26 s · `54` từ ≈ `23.5 s`) — The Tang Clay Harpist (1931.450)
+#### Beat `B09` (2:43 - 3:09, 26 s · `49` từ ≈ `21.3 s`) — The Tang Clay Harpist (1931.450)
 - **Tín hiệu hình ảnh (Visual Cue):** [Ceramic figure `VA-03` (`Tang Harpist · mid-700s · 32.1 cm · CMA 1931.450`), round base detail, split `FX-06` + `FX-03` open front edge, pull-back `VA-03`]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM Cue Reset #2: BGM-03 rhythmic strings & cello + SFX-05 accent]
 - **Lời dẫn (Narration):**
   > This thirty-two-centimeter ceramic musician comes from northern China in the mid-eighth century. [F-04]
   > Seated on a round base, she balances a curved harp upright against her shoulder and lap. [F-04]
-  > Notice the open edge in front. [F-04]
-  > No vertical front pillar locks the frame closed, defining what historians call an angular harp. [F-04, I-02]
+  > The soundbox and lower rod meet at an angle, leaving the front of the frame open. [F-04]
   > Such harps held court prominence. [I-02]
-#### Beat `B10` (3:09 - 3:31, 22 s · `49` từ ≈ `21.3 s`) — Met Musicians Ensemble Confirmation
+#### Beat `B10` (3:09 - 3:31, 22 s · `47` từ ≈ `20.4 s`) — Met Musicians Ensemble Confirmation
 - **Tín hiệu hình ảnh (Visual Cue):** [Wide pan Met four-musician ensemble `VA-13b` (`The Met 23.180.4–.7`), loupe lute `VA-15` (`23.180.4`), earlier Met harpist `VA-14` (`25.82.4`)]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-03 steady under VO]
 - **Lời dẫn (Narration):**
   > She was no rare solo curiosity. [F-14]
   > New York's Metropolitan Museum keeps four late seventh-century musicians performing as one group. [F-14]
   > One plucks that same pillarless harp beside companions carrying a pear-shaped lute and wooden clappers. [F-14]
-  > Earlier sixth- and seventh-century pieces show how common those court ensembles had become across China. [F-14]
-#### Beat `B11` (3:31 - 3:59, 28 s · `59` từ ≈ `25.7 s`) — Taq-e Bostan & Four-Part Harp Construction
+  > Earlier figurines show that these instruments were already part of China's musical world. [F-14]
+#### Beat `B11` (3:31 - 3:59, 28 s · `64` từ ≈ `27.8 s`) — Taq-e Bostan & Four-Part Harp Construction
 - **Tín hiệu hình ảnh (Visual Cue):** [Archival photo `VA-23` (`Ṭāq-e Bostān` relief `Met 1977.683.59`), zoom boat harpists `VA-23b`, schematic `VA-20b` (`Soundbox, Lower Rod, Tailpiece & Two-Point Pin`)]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-03 steady + SFX-02 boat relief chime]
 - **Lời dẫn (Narration):**
-  > Lawergren traces this harp to ancient Iran. [F-09]
+  > Music historian Bo Lawergren traces this particular harp design to ancient Iran. [F-09]
   > Around six hundred CE, royal stone reliefs at Taq-e Bostan carved musicians playing upright harps inside hunting boats. [F-09]
   > Below the upright hollow soundbox runs a thin lower rod. [F-09]
   > A supporting tailpiece drops beneath the box to carry that rod, while a pin locks both parts together. [F-09]
@@ -173,14 +172,14 @@
   > Letters near Dunhuang map their trading networks. [F-12]
   > Later Chinese records trace Sogdian settlements across Tang capitals, while woven Sogdian silk framed archers inside pearl roundels. [I-03]
 
-#### Beat `B15` (4:57 - 5:19, 22 s · `47` từ ≈ `20.4 s`) — From Mimashi (612) to Sasanian Exile (651) & Tang Vogue
+#### Beat `B15` (4:57 - 5:19, 22 s · `51` từ ≈ `22.2 s`) — From Mimashi (612) to Sasanian Exile (651) & Tang Vogue
 - **Tín hiệu hình ảnh (Visual Cue):** [Chronology timeline `VA-21c` (`612 Mimashi -> 618 Tang -> 630 Kentōshi -> 651 Sasanian collapse -> 670s Pērōz`), split `VA-06`/`VA-02`, map `VA-19a` out to East China Sea]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-03 fades into SFX-03 soft ocean waves]
 - **Lời dẫn (Narration):**
   > Decades after Mimashi introduced gigaku to Japan, upheaval struck Persia itself. [F-07, F-11]
   > When the Sasanian Empire fell in six fifty-one, exiled royal heir Peroz sought shelter at the Tang court. [F-11]
   > By the early eighth century, Iranian dress, music, and metalwork surged across Chang'an. [I-03, I-04]
-  > Soon ships turned east again. [F-16]
+  > Japan, meanwhile, maintained its own maritime connections with China. [F-16]
 ---
 
 ### Phân đoạn 4 (`SEQ-04`): Kentōshi, Shōsō-in & Delayed Epiphany (5:19 - 7:35)
@@ -210,16 +209,14 @@
   > In seven fifty-six, she dedicated roughly six hundred fifty of Emperor Shomu's possessions to Todai-ji's Great Buddha. [F-15]
   > Imperial seals guarded the collection for centuries. [F-15]
   > Alongside royal gifts, Shoso-in preserved rare wooden angular harps called kugo. [F-15]
-#### Beat `B19` (6:26 - 6:57, 31 s · `66` từ ≈ `28.7 s`) — Climax: Iranian Depictions vs. Surviving Shoso-in Wood
-- **Tín hiệu hình ảnh (Visual Cue):** [Harp schematic `VA-20b`, contrast plate `VA-20e` (`Depicted in Iran` vs `Surviving 8th-c. kugo`), split `VA-23b` (`Taq-e Bostan`) vs `VA-27b` (`Shōsō-in Kugo 1900 Plate`), push-in `VA-27b` fading BGM]
+#### Beat `B19` (6:26 - 6:57, 31 s · `55` từ ≈ `23.9 s`) — Climax: Iranian Depictions vs. Surviving Shoso-in Wood
+- **Tín hiệu hình ảnh (Visual Cue):** [Harp schematic `VA-20b`, contrast plate `VA-20e` (`Depicted in Iran` vs `Surviving 8th-c. kugo fragments`), split `VA-23b` (`Taq-e Bostan`) vs `VA-27c` (`Shōsō-in Kugo Meiji Restored Replica · 1900 Plate, PD`), push-in `VA-27c` fading BGM]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-04 swells gently on Climax then fades completely to zero before Pause 2]
 - **Lời dẫn (Narration):**
-  > Here Lawergren's survey turns surprising. [F-10]
-  > Angular harps thrived in Persia until the seventeenth century. [F-09]
-  > Yet none of those early Persian harps depicted in ancient art is known to survive physically. [F-10]
-  > Scholars trace their form across rock reliefs, silverware, and manuscript art. [F-09]
-  > Remarkably, Nara's eighth-century kugo still preserve that descending tailpiece and two-point pin brace in real wood. [F-10]
-  > Forms cut into Iranian stone endure inside Japanese timber. [F-10]
+  > In Iran, ancient reliefs record the shape of these instruments. [F-09]
+  > But in Japan, something more tangible survives. [F-10]
+  > Lawergren identified the same distinctive construction in eighth-century harps preserved at Nara: a descending support and a pin securing the lower rod at two points. [F-10]
+  > A design recorded in Iranian stone can still be recognized in Japanese wood. [F-10]
 #### Beat `B20` (6:57 - 7:17, 20 s · `38` từ ≈ `16.5 s` + 2.0 s lặng) — Pause 2 & The Opposite Maritime Current (9th c.)
 - **Tín hiệu hình ảnh (Visual Cue):** [**Pause 2 (2.0 s hold `VA-01alt0 + VA-03` Room Tone -36 dB)**, paper map `VA-19e` (westward 9th-c. porcelain route) & split `VA-25` (`CMA 1918.470`) vs `VA-26` (`CMA 1915.304`)]
 - **Tín hiệu âm thanh (Audio Cue):** [2.0 s Room Tone (-36 dB) Pause 2 -> BGM-04/SFX-03 sea wave -> BGM Cue Reset #4: BGM-05 outro]
@@ -229,25 +226,25 @@
   > Local potters answered with bright white tin-glazed ceramic dishes inspired by Chinese wares. [F-17]
 - **Ghi chú dựng (`vidkit`):** `Khoảng lặng 2`: `2.0 s` giữ Room Tone `-36 dB` ở đầu `B20` sau cao trào Lawergren trước câu *"The exchange also moved..."* (`video-retime`, tắt VO/SFX)
 
-#### Beat `B21` (7:17 - 7:35, 18 s · `37` từ ≈ `16.1 s`) — Unsigned Pieces & Unseen Hands
-- **Tín hiệu hình ảnh (Visual Cue):** [Five-object grid `VA-20f` (`Five Objects · No Maker Signatures Preserved`), archive limits `VA-21b` (`Unsigned Pieces / Lost Scripts`)]
+#### Beat `B21` (7:17 - 7:35, 18 s · `38` từ ≈ `16.5 s`) — Unknown Makers & Unseen Hands
+- **Tín hiệu hình ảnh (Visual Cue):** [Five-object grid `VA-20f` (`Five Objects · Craftsmen Unknown`), archive limits `VA-21b` (`Unattributed Museum Pieces / Lost Scripts`)]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-05 calm acoustic outro bed]
 - **Lời dẫn (Narration):**
   > Still, history keeps much in shadow. [U-01]
-  > None of these five Cleveland objects carries a maker's signature. [U-01]
+  > The names of the craftsmen behind these five objects remain unknown. [U-01]
   > We cannot trace every workshop or count the hands that reshaped each design before it reached Japan. [H-03]
   > Only the objects speak. [U-01]
 ---
 
 ### Phân đoạn 5 (`SEQ-05`): Fast Landing, End-Screen Window & Silent Card (7:35 - 8:11)
 
-#### Beat `B22` (7:35 - 7:53, 18 s · `38` từ ≈ `16.5 s`) — Takeaway: Objects Outliving Empires
-- **Tín hiệu hình ảnh (Visual Cue):** [Split `FX-06` pairing `VA-02b` (`1951.396`) & `VA-01alt1` (`1949.158`), pull-back `VA-20f` five-object grid (`Five Objects · No Maker Signatures Preserved`)]
+#### Beat `B22` (7:35 - 7:53, 18 s · `41` từ ≈ `17.8 s`) — Takeaway: Objects Outliving Empires
+- **Tín hiệu hình ảnh (Visual Cue):** [Split `FX-06` pairing `VA-02b` (`1951.396`) & `VA-01alt1` (`1949.158`), pull-back `VA-20f` five-object grid (`Five Objects · Craftsmen Unknown`)]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-05 steady gentle resolution]
 - **Lời dẫn (Narration):**
   > A museum label marks where an object was finished, not every tradition folded inside. [I-06]
   > Chinese silver holds an Iranian silhouette. [F-03]
-  > Japanese timber preserves a Persian stage name and an Iranian harp frame. [F-02, F-10]
+  > Japanese wood preserves both a Persian theatrical character and traces of an Iranian musical tradition. [F-02, F-10]
   > Empires fell, yet shared designs endured. [I-06]
 #### Beat `B23` (7:53 - 8:11, 18 s · `30` từ ≈ `13.0 s` + 3.5 s lặng) — Artifact-Anchored Question & End-Screen Window
 - **Tín hiệu hình ảnh (Visual Cue):** [S75 (`VA-04 + VA-05b`), **final `15 s` End-Screen pocket clear**: `S76` left `VA-22a` question card (`Right x=1228..1920 CLEAR`) + `S77` **`3.5 s` SILENT `FX-21` `VA-22`** (`0` VO, `0` SFX `D-156`)]
@@ -273,57 +270,57 @@
 | `AA-15` | `B02`, `B06`, `B08` | `B02` không tự khẳng định *distinct routes*; `B06` không quy công dụng cá biệt cho riêng `1951.396`. | `Critical` | **Đã xử lý sạch (`Critical #1, #2`):** `B02` nhấn thợ địa phương chế tác & tuyến truyền còn mở (*uncertain Asian routes*); `B06` dùng *"Vessels of this type served tea and wine at elite tables"*. |
 | `AA-16` | `B12`–`B13` | Dùng tượng lạc đà & ngựa kể thế giới giao thương thay vì đọc nhãn phân loại nội bộ ra thành lời. | `High` | **Đã xử lý sạch (`Editorial`):** Xóa câu *"historical context rather than direct proof"* và *"digital text blank"*; kể tự nhiên quy mô thương lộ Đường & bộ yên thồ. |
 | `AA-17` | `B04`, `B15`–`B16` | Giữ trình tự `612 → 651` tự nhiên không đọc *"separate clocks"* kiểu kiểm toán. | `Critical` | **Đã xử lý sạch (`Editorial`):** `B15` chuyển sang trình tự lịch sử tự nhiên (*Decades after Mimashi... When the Sasanian Empire fell in six fifty-one...*); bản đồ `VA-19` giữ đa nhánh. |
-| `AA-18` | `B03`, `B09`–`B11`, `B17`–`B19` | Bỏ `paulownia` & `4×` mơ hồ ở `B03`; giảm thuật ngữ `B09`; phân biệt 4 phần *soundbox, rod, supporting tailpiece, pin* ở `B11`; làm rõ Tōdai-ji & Shōsō-in (`B17–B18`) và trình hình thật `kugo` ở `B19`. | `High` | **Đã xử lý sạch (`Critical #3, #6` & `Editorial`):** `B11` tách đủ 4 bộ phận dễ nghe; `B17` tách rõ nhóm `752` với `1949.158`; `S63`/`S66`/`S67` đưa bản ảnh bảo tàng Hoàng gia Tokyo `1900` (`VA-27b/27c`, ghi chú rõ bản phục chế lưu trữ). |
-| `AA-19` | `B19`, `B21`–`B22` | Bỏ tuyệt đối hóa *"never physically survived"* & *"only from stone reliefs"* ở `B19`; bỏ câu database ở `B21` & *"without crossing swords"* ở `B22`. | `Critical` | **Đã xử lý sạch (`Critical #4, #5, #7` & `Editorial`):** `B19` rào chuẩn theo Lawergren (*none of those early Persian harps depicted in ancient art is known to survive physically*; *rock reliefs, silverware, and manuscript art*); `B21` nói tự nhiên (*None of these five Cleveland objects carries a maker's signature*); `B22` kết bằng vật chứng vượt qua sụp đổ đế chế (*Empires fell, yet shared designs endured*). |
+| `AA-18` | `B03`, `B09`–`B11`, `B17`–`B19` | Bỏ `paulownia` & `4×` mơ hồ ở `B03`; giản lược định nghĩa đàn ở `B09`; phân biệt 4 phần *soundbox, rod, descending support, pin* ở `B11`/`B19`; làm rõ Tōdai-ji & Shōsō-in (`B17–B18`) và trình bày trung thực bản phục chế thời Meiji `1900 PD` của *kugo* (`VA-27b/27c`). | `High` | **Đã xử lý sạch (`Critical #3, #6` & `Final Polish`):** `B09`/`B11`/`B19` dùng mô tả trực quan thống nhất; `B17` tách rõ nhóm `752` với `1949.158`; `S63`/`S66`/`S67` ghi chú rõ bản ảnh `1900` là **Meiji-era restored replicas** dựa trên mảnh gỗ TK 8 tại Shōsō-in (`Public Domain`). |
+| `AA-19` | `B19`, `B21`–`B22` | Bỏ tuyệt đối hóa *"never physically survived"* & *"only from stone reliefs"* ở `B19`; bỏ suy đoán *"carries a maker's signature"* ở `B21` (không suy diễn vắng chữ ký vật lý từ việc thiếu dữ liệu danh mục) & bỏ *"without crossing swords"* ở `B22`. | `Critical` | **Đã xử lý sạch (`Final Polish`):** `B19` neo trực diện vào đối chứng phù điêu Iran ↔ đàn gỗ Nara thế kỷ 8 theo Lawergren; `B21` giữ đúng *"The names of the craftsmen behind these five objects remain unknown"* khớp `U-01`; `B22` kết bằng *"Japanese wood preserves both a Persian theatrical character and traces of an Iranian musical tradition."* |
 | `AA-20` | Toàn bài | Loại bỏ từ *"western"* / *"the west"* mơ hồ trên kênh tiếng Anh quốc tế. | `Medium` | **Đã kiểm soát:** Dùng *Iranian*, *Persian*, *Central Asian* trong toàn kịch bản. |
 | `AA-21` | `B12`, `B15`, `B19`, `B21`–`B22` | Gỡ sạch *audit-to-narration leakage* & câu meta AI cả ở lời đọc lẫn đồ họa `VA-20e/f`, `VA-21b`, `VA-22`. | `High` | **Đã kiểm soát (`P1`):** Giữ giọng quan sát bảo tàng điềm tĩnh của AMN-8, xóa sạch mã nội bộ khỏi màn hình & lời thoại. |
-| `AA-22` | §1 & `05b` | Đồng bộ Pass Log với số từ thực tế sau chỉnh sửa `Critical/Editorial`. | `High` | **Đã đồng bộ:** `1023` từ (`327 + 553 + 143`), `90` câu, `check_narration.py` đạt `0 REVIEW`. |
-| `AA-23` | §2c bên dưới | Tính lại thời lượng chỉ cho các Beat vừa chỉnh theo tốc độ khóa `138 WPM`. | `High` | **Đã đồng bộ:** Bảng `§2c` giữ nguyên khung `491 s` (`8:11`), mọi Beat đều có biên dương `+0.7..+3.4 s`. |
+| `AA-22` | §1 & `05b` | Đồng bộ Pass Log (sửa mốc `62` từ sai sang `57` trước polish rồi chốt `58`), đối chiếu `87` câu thống nhất, sửa `Taikōji` và đồng bộ `05b`. | `High` | **Đã đồng bộ:** **`1015` từ** (`324 + 544 + 147`), **`87` câu** (`check_narration.py`), `Taikōji` có mặt ở `05b` & `VA-22`. |
+| `AA-23` | §2c bên dưới | Tính lại thời lượng chỉ cho các Beat vừa chỉnh theo tốc độ khóa `138 WPM`, tách rõ thời lượng đọc tính toán, khoảng lặng dự kiến và biên độ nhịp thở chưa phân bổ. | `High` | **Đã đồng bộ:** Bảng `§2c` giữ nguyên khung `491.0 s` (`8:11`, thời lượng tự nhiên theo `D-163`), tách rạch ròi `441.3 s` lời + `7.0 s` lặng dự kiến + `+42.7 s` biên độ chưa phân bổ (`>= +0.2 s/beat`). |
 | `AA-24` | `S01..S77` | Hiển thị số hiệu kiểm kê bảo tàng ở lần xuất hiện đầu và mở vùng End-Screen `15 s` cuối (`7:56–8:11`, giữ `3.5 s` `FX-21` im lặng). | `High` | **Đã bàn giao Layer 6:** `VA-01..05` & `VA-25..26` giữ mã CMA/Met ở lần đầu xuất hiện; `S75–S77` (`15 s` cuối) chừa sạch vùng phải cho YouTube End-Screen. |
 
 ---
 
-## 2c. Bảng Kiểm toán Thời lượng Từng Beat ở Tốc độ Khóa `138 WPM` (`AA-23`)
+## 2c. Bảng Kiểm toán Thời lượng Từng Beat ở Tốc độ Khóa `138 WPM` (`AA-23`, Pre-TTS Estimate)
 
-| Beat | Đoạn | Khung giây (`04`) | Thời lượng Beat | Số từ thực | Giây đọc (`÷ 2.30`) | Khoảng lặng / Thẻ kết | Dự kiến tổng (`đọc + lặng`) | Biên độ thở tự nhiên |
+| Beat | Đoạn | Khung giây (`04`) | Thời lượng khung (`Budget`) | Số từ thực | Thời lượng đọc tính toán (`÷ 2.30`) | Khoảng lặng / Thẻ kết dự kiến | Tổng tính toán (`đọc + lặng`) | Biên độ nhịp chưa phân bổ |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `B01` | `SEQ-01` | `0:00 - 0:18` | `18 s` | `37` | `16.1 s` | `0.0 s` | `16.1 s` | `+1.9 s` |
+| `B01` | `SEQ-01` | `0:00 - 0:18` | `18 s` | `38` | `16.5 s` | `0.0 s` | `16.5 s` | `+1.5 s` |
 | `B02` | `SEQ-01` | `0:18 - 0:29` | `11 s` | `20` | `8.7 s` | `0.0 s` | `8.7 s` | `+2.3 s` |
-| `B03` | `SEQ-02` | `0:29 - 0:52` | `23 s` | `45` | `19.6 s` | `0.0 s` | `19.6 s` | `+3.4 s` |
+| `B03` | `SEQ-02` | `0:29 - 0:52` | `23 s` | `41` | `17.8 s` | `0.0 s` | `17.8 s` | `+5.2 s` |
 | `B04` | `SEQ-02` | `0:52 - 1:14` | `22 s` | `48` | `20.9 s` | `0.0 s` | `20.9 s` | `+1.1 s` |
 | `B05` | `SEQ-02` | `1:14 - 1:36` | `22 s` | `44` | `19.1 s` | `0.0 s` | `19.1 s` | `+2.9 s` |
 | `B06` | `SEQ-02` | `1:36 - 1:59` | `23 s` | `51` | `22.2 s` | `0.0 s` | `22.2 s` | `+0.8 s` |
 | `B07` | `SEQ-02` | `1:59 - 2:22` | `23 s` | `51` | `22.2 s` | `0.0 s` | `22.2 s` | `+0.8 s` |
 | `B08` | `SEQ-02` | `2:22 - 2:43` | `21 s` | `43` | `18.7 s` | `1.5 s` | `20.2 s` | `+0.8 s` |
-| `B09` | `SEQ-03` | `2:43 - 3:09` | `26 s` | `54` | `23.5 s` | `0.0 s` | `23.5 s` | `+2.5 s` |
-| `B10` | `SEQ-03` | `3:09 - 3:31` | `22 s` | `49` | `21.3 s` | `0.0 s` | `21.3 s` | `+0.7 s` |
-| `B11` | `SEQ-03` | `3:31 - 3:59` | `28 s` | `59` | `25.7 s` | `0.0 s` | `25.7 s` | `+2.3 s` |
+| `B09` | `SEQ-03` | `2:43 - 3:09` | `26 s` | `49` | `21.3 s` | `0.0 s` | `21.3 s` | `+4.7 s` |
+| `B10` | `SEQ-03` | `3:09 - 3:31` | `22 s` | `47` | `20.4 s` | `0.0 s` | `20.4 s` | `+1.6 s` |
+| `B11` | `SEQ-03` | `3:31 - 3:59` | `28 s` | `64` | `27.8 s` | `0.0 s` | `27.8 s` | `+0.2 s` |
 | `B12` | `SEQ-03` | `3:59 - 4:18` | `19 s` | `39` | `17.0 s` | `0.0 s` | `17.0 s` | `+2.0 s` |
 | `B13` | `SEQ-03` | `4:18 - 4:35` | `17 s` | `33` | `14.3 s` | `0.0 s` | `14.3 s` | `+2.7 s` |
 | `B14` | `SEQ-03` | `4:35 - 4:57` | `22 s` | `49` | `21.3 s` | `0.0 s` | `21.3 s` | `+0.7 s` |
-| `B15` | `SEQ-03` | `4:57 - 5:19` | `22 s` | `47` | `20.4 s` | `0.0 s` | `20.4 s` | `+1.6 s` |
+| `B15` | `SEQ-03` | `4:57 - 5:19` | `22 s` | `51` | `22.2 s` | `0.0 s` | `22.2 s` | `-0.2 s` |
 | `B16` | `SEQ-04` | `5:19 - 5:42` | `23 s` | `51` | `22.2 s` | `0.0 s` | `22.2 s` | `+0.8 s` |
 | `B17` | `SEQ-04` | `5:42 - 6:03` | `21 s` | `45` | `19.6 s` | `0.0 s` | `19.6 s` | `+1.4 s` |
 | `B18` | `SEQ-04` | `6:03 - 6:26` | `23 s` | `49` | `21.3 s` | `0.0 s` | `21.3 s` | `+1.7 s` |
-| `B19` | `SEQ-04` | `6:26 - 6:57` | `31 s` | `66` | `28.7 s` | `0.0 s` | `28.7 s` | `+2.3 s` |
+| `B19` | `SEQ-04` | `6:26 - 6:57` | `31 s` | `55` | `23.9 s` | `0.0 s` | `23.9 s` | `+7.1 s` |
 | `B20` | `SEQ-04` | `6:57 - 7:17` | `20 s` | `38` | `16.5 s` | `2.0 s` | `18.5 s` | `+1.5 s` |
-| `B21` | `SEQ-04` | `7:17 - 7:35` | `18 s` | `37` | `16.1 s` | `0.0 s` | `16.1 s` | `+1.9 s` |
-| `B22` | `SEQ-05` | `7:35 - 7:53` | `18 s` | `38` | `16.5 s` | `0.0 s` | `16.5 s` | `+1.5 s` |
+| `B21` | `SEQ-04` | `7:17 - 7:35` | `18 s` | `38` | `16.5 s` | `0.0 s` | `16.5 s` | `+1.5 s` |
+| `B22` | `SEQ-05` | `7:35 - 7:53` | `18 s` | `41` | `17.8 s` | `0.0 s` | `17.8 s` | `+0.2 s` |
 | `B23` | `SEQ-05` | `7:53 - 8:11` | `18 s` | `30` | `13.0 s` | `3.5 s` | `16.5 s` | `+1.5 s` |
-| **Tổng** | `5 SEQ` | **`0:00 - 8:11`** | **`491 s`** | **`1023`** | **`444.8 s`** | **`7.0 s`** | **`451.8 s`** | **`+39.2 s`** *(~`1.71 s/beat`)* |
+| **Tổng** | `5 SEQ` | **`0:00 - 8:11`** | **`491.0 s`** | **`1015`** | **`441.3 s`** | **`7.0 s`** *(dự kiến)* | **`448.3 s`** | **`+42.7 s`** *(~`1.86 s/beat`)* |
 
 ---
 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-- [x] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log ghi đủ các lượt viết (`Pass A`, `Pass B`, `Pass C Rev 2`, `Pass C+ Rev 3`) kèm ngày hoàn thành, số từ chính xác và ghi chú cụ thể, `0` dòng gộp lỗi (`AA-22`).
-- [x] `[QG5-CRIT-2]` (`Format Runtime Fit` & `AA-23`): Thời lượng `8:11` (`491 s`) nằm gọn chuẩn `8–15 phút` `D-114`; `SEQ-01` `62` từ `<= 80` (`29 s` = `5.9%`), `SEQ-05` `36 s <= 50 s`, và mọi beat khớp 1:1 WPM khóa `138 WPM`.
-- [x] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): `100%` mệnh đề gắn mã `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` khớp `02_SOURCE_DOSSIER.md` (`AA-15..19`); `[I-n]` dùng Spoken Alias `<= 5` từ (*"art historians at JAANUS"*, *"Art historian Toh Sugimura"*, *"Museum curators"*).
-- [x] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): `0` bịa đặt tâm lý `[RED-03]`; giữ rõ giới hạn tư liệu cho mặt nạ `752` Shōsō-in vs `1949.158`, lạc đà `1967.147` (`description: null`), và tên thợ CMA chưa ghi nhận (`U-01`).
-- [x] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): `05b_VOICE_PRODUCTION.md` cấp đủ `/IPA/` cho 100% tên riêng & thuật ngữ (kể cả *Baekje*, *Taikoji*, *kugo*, *Taq-e Bostan*, *Sogdian*).
+- [x] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log ghi đủ các lượt viết (`Pass A`, `Pass B`, `Pass C Rev 2`, `Pass C+ Rev 3 + Final Polish`) kèm ngày hoàn thành, số từ chính xác và ghi chú cụ thể, `0` dòng gộp lỗi (`AA-22`).
+- [x] `[QG5-CRIT-2]` (`Format Runtime Fit` & `AA-23`): Thời lượng ước tính **`8:11`** (`491.0 s`: `441.3 s` lời tính toán + `7.0 s` lặng dự kiến + `+42.7 s` biên độ chưa phân bổ) là thời lượng tự nhiên theo nội dung & bằng chứng dưới **[D-163](../../../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)** (khung `8–15 phút` cũ của `D-114` không còn ràng buộc); `SEQ-01` sửa từ mốc `57` từ trước chỉnh sửa lên **`58` từ `<= 80`**, `SEQ-05` `36 s <= 50 s`. *(Ghi chú: `B15` `51` từ = `22.2 s` vượt `0.2 s` trên khung `22 s` ước tính trước TTS; khi có giọng thật ở Tầng 8 thời lượng khung sẽ co giãn theo độ dài thực của file `.wav`.)*
+- [x] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): `100%` mệnh đề gắn mã `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` khớp `02_SOURCE_DOSSIER.md` (`AA-15..19`); `[I-n]` dùng Spoken Alias `<= 5` từ (*"Scholars of Japanese art"*, *"Art historian Toh Sugimura"*, *"Cleveland Museum curators"* — đã bỏ tham chiếu cũ tới `JAANUS`).
+- [x] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): `0` bịa đặt tâm lý `[RED-03]`; giữ rõ giới hạn tư liệu cho mặt nạ `752` Shōsō-in vs `1949.158`, lạc đà `1967.147` (`description: null`), và tên thợ thủ công 5 hiện vật Cleveland chưa rõ trong hồ sơ tra cứu (`U-01`: không suy diễn vắng chữ ký vật lý từ dữ liệu danh mục).
+- [x] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): `05b_VOICE_PRODUCTION.md` cấp đủ `/IPA/` cho 100% tên riêng & thuật ngữ (kể cả *Baekje*, ***Taikōji*** `/taɪˈkoʊdʒiː/`, *kugo*, *Taq-e Bostan*, *Sogdian*, đã gỡ bỏ mục `JAANUS` không đọc trong kịch bản).
 - [x] `[QG5-CRIT-6]` (`[RULE-05-ALTERNATIVES]`): Có 2 phương án mở đầu thực sự khác biệt cho `B01` tại §1b kèm đánh đổi & phương án khuyến nghị.
-- [x] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): `05` và `05b` sạch thẻ cấm (`strip_voice_tags.py` exit `0`), `05b` bỏ sạch `[F-n]` và tách riêng 2 khoảng lặng `video-retime` (`1.5 s`, `2.0 s`) + thẻ kết `3.5 s` im lặng (`D-156`).
+- [x] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): `05` và `05b` sạch thẻ cấm (`strip_voice_tags.py` exit `0`), `05b` bỏ sạch `[F-n]` và tách riêng 2 khoảng lặng dự kiến `video-retime` (`1.5 s`, `2.0 s`) + thẻ kết `3.5 s` im lặng (`D-156`).
 - [x] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Câu hỏi kết `CH-12` neo vào đúng 3 vật chứng (*Nara mask, silver cup, angular harp*) và bàn giao đầy đủ nguồn cho `Publish-Pack.md`.
-- [x] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): `check_narration.py` đạt **`0 REVIEW`** (`91` câu, câu dài nhất `19 <= 25` từ, `0` chuỗi `M/L > 3`, `2 <= 2` câu hỏi, `0` AI cliché, `0` *"western"* mơ hồ).
-- [x] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Kiểm toán các điểm thực chất đã xác minh ở §2b & §2c (`Critical #1–7`, chống rò rỉ audit, `1023` từ, `0 REVIEW` trên `check_narration.py`), và bàn giao tư liệu `VA-27b/27c` + đồ họa sạch mã nội bộ sang Tầng 6. *(Trạng thái giải quyết toàn bộ `AA-01..24` chỉ chốt sau kiểm định hoàn tất ở Tầng 7–8.)*
+- [x] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): `check_narration.py` đo **`87` câu**, câu dài nhất `25 <= 25` từ, `2 <= 2` câu hỏi, `0` AI cliché, `0` *"western"* mơ hồ; `1 REVIEW` tại `NR-11` (`S36–39` `13/15/13/12` & `S57–60` `13/9/15/13` `M×4`) được bảo lưu có chủ ý để giữ nguyên văn chỉ định ở `B10/B11/B15` và đã có biến thiên độ dài thực tế `9–15` từ.
+- [x] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Kiểm toán các điểm thực chất đã xác minh ở §2b & §2c (`Critical #1–7`, `Final Targeted Polish`, chống rò rỉ audit, `1015` từ, `87` câu), và bàn giao tư liệu `VA-27b/27c` + đồ họa đồng bộ `Taikōji` / `Craftsmen Unknown` sang Tầng 6. *(Trạng thái giải quyết toàn bộ `AA-01..24` chốt theo kiểm định cuối ở Tầng 7–8.)*

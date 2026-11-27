@@ -122,7 +122,7 @@
             },
             {
               "t": {
-                "say": "An actor"
+                "say": "The mask represents"
               },
               "x": 1556,
               "y": 1564,
@@ -135,7 +135,7 @@
           "keys": [
             {
               "t": {
-                "say": "An actor"
+                "say": "The mask represents"
               },
               "x": 1560,
               "y": 1530,
@@ -183,7 +183,7 @@
               "say": "Its title"
             },
             {
-              "say": "An actor"
+              "say": "The mask represents"
             }
           ]
         },
@@ -199,7 +199,7 @@
           "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
           "span": [
             {
-              "say": "An actor"
+              "say": "The mask represents"
             },
             "end"
           ]
@@ -358,7 +358,7 @@
             },
             {
               "t": {
-                "say": "The mask anchored"
+                "say": "It belonged"
               },
               "x": 1588,
               "y": 1428,
@@ -371,7 +371,7 @@
           "keys": [
             {
               "t": {
-                "say": "The mask anchored"
+                "say": "It belonged"
               },
               "x": 960,
               "y": 540,
@@ -438,7 +438,7 @@
               "say": "Small slits"
             },
             {
-              "say": "The mask anchored"
+              "say": "It belonged"
             }
           ]
         },
@@ -454,7 +454,7 @@
           "source": "Scale comparison · Cleveland Museum of Art (1949.158 · CC0)",
           "span": [
             {
-              "say": "The mask anchored"
+              "say": "It belonged"
             },
             "end"
           ],
@@ -1270,7 +1270,7 @@
             },
             {
               "t": {
-                "say": "Notice the open"
+                "say": "The soundbox"
               },
               "x": 1172,
               "y": 2108,
@@ -1331,7 +1331,7 @@
               "say": "Seated on a round base"
             },
             {
-              "say": "Notice the open"
+              "say": "The soundbox"
             }
           ]
         },
@@ -1370,7 +1370,7 @@
           "label_gap": 120,
           "span": [
             {
-              "say": "Notice the open"
+              "say": "The soundbox"
             },
             {
               "say": "Such harps held"
@@ -1399,7 +1399,7 @@
         {
           "id": "SFX-05",
           "at": {
-            "say": "Notice the open"
+            "say": "The soundbox"
           }
         }
       ]
@@ -1439,7 +1439,7 @@
             },
             {
               "t": {
-                "say": "Earlier sixth-"
+                "say": "Earlier figurines"
               },
               "x": 1460,
               "y": 1635,
@@ -1452,7 +1452,7 @@
           "keys": [
             {
               "t": {
-                "say": "Earlier sixth-"
+                "say": "Earlier figurines"
               },
               "x": 1448,
               "y": 1440,
@@ -1500,7 +1500,7 @@
               "say": "One plucks"
             },
             {
-              "say": "Earlier sixth-"
+              "say": "Earlier figurines"
             }
           ]
         },
@@ -1516,7 +1516,7 @@
           "source": "Comparative · The Metropolitan Museum of Art (25.82.4 · CC0)",
           "span": [
             {
-              "say": "Earlier sixth-"
+              "say": "Earlier figurines"
             },
             "end"
           ]
@@ -2142,7 +2142,7 @@
           "keys": [
             {
               "t": {
-                "say": "Soon ships"
+                "say": "Japan, meanwhile"
               },
               "x": 1094,
               "y": 518,
@@ -2214,7 +2214,7 @@
               "say": "By the early eighth"
             },
             {
-              "say": "Soon ships"
+              "say": "Japan, meanwhile"
             }
           ]
         },
@@ -2230,7 +2230,7 @@
           "source": "Reference map · Present-day outlines (Natural Earth PD)",
           "span": [
             {
-              "say": "Soon ships"
+              "say": "Japan, meanwhile"
             },
             "end"
           ],
@@ -2241,7 +2241,7 @@
         {
           "id": "SFX-03",
           "at": {
-            "say": "Soon ships"
+            "say": "Japan, meanwhile"
           }
         }
       ]
@@ -2707,7 +2707,7 @@
             171,
             171
           ],
-          "source": "Shoso-in Kugo (Meiji-era restored plates · Tokyo Imperial Museum 1900, PD)",
+          "source": "Shoso-in Kugo (Meiji-era restored replicas · Tokyo Imperial Museum 1900, PD)",
           "span": [
             {
               "say": "Alongside royal"
@@ -2733,7 +2733,7 @@
             },
             {
               "t": {
-                "say": "Yet none of those"
+                "say": "But in Japan"
               },
               "x": 960,
               "y": 540,
@@ -2746,7 +2746,7 @@
           "keys": [
             {
               "t": {
-                "say": "Yet none of those"
+                "say": "But in Japan"
               },
               "x": 960,
               "y": 540,
@@ -2754,7 +2754,7 @@
             },
             {
               "t": {
-                "say": "Remarkably"
+                "say": "Lawergren identified"
               },
               "x": 960,
               "y": 540,
@@ -2767,7 +2767,7 @@
           "keys": [
             {
               "t": {
-                "say": "Forms cut into"
+                "say": "A design recorded"
               },
               "x": 380,
               "y": 540,
@@ -2796,7 +2796,7 @@
           "span": [
             0.0,
             {
-              "say": "Yet none of those"
+              "say": "But in Japan"
             }
           ],
           "source_y": 0.955
@@ -2810,13 +2810,13 @@
             171,
             171
           ],
-          "source": "Comparative diagram · Iranian depictions vs. Shoso-in kugo (Lawergren)",
+          "source": "Comparative diagram · Iranian depictions vs. Nara kugo (Lawergren)",
           "span": [
             {
-              "say": "Yet none of those"
+              "say": "But in Japan"
             },
             {
-              "say": "Remarkably"
+              "say": "Lawergren identified"
             }
           ],
           "source_y": 0.955
@@ -2843,11 +2843,11 @@
           ],
           "labels": [
             "Taq-e Bostan (~600 CE)",
-            "Shoso-in Kugo (1900 Plate · PD)"
+            "Meiji Restored Replica · 1900 (PD)"
           ],
           "sources": [
             "Comparative · Taq-e Bostan rock relief, The Met (1977.683.59 · CC0)",
-            "Shoso-in Kugo (Tokyo Imperial Museum 1900 plate · Public Domain)"
+            "Shoso-in Kugo (Meiji-era restored replica · Tokyo Imperial Museum 1900, PD)"
           ],
           "source_y": 0.955,
           "layout": "columns",
@@ -2856,10 +2856,10 @@
           "label_gap": 120,
           "span": [
             {
-              "say": "Remarkably"
+              "say": "Lawergren identified"
             },
             {
-              "say": "Forms cut into"
+              "say": "A design recorded"
             }
           ]
         },
@@ -2872,10 +2872,10 @@
             171,
             171
           ],
-          "source": "Shoso-in Kugo (Tokyo Imperial Museum 1900 plate · Public Domain)",
+          "source": "Shoso-in Kugo (Meiji-era restored replica · Tokyo Imperial Museum 1900, PD)",
           "span": [
             {
-              "say": "Forms cut into"
+              "say": "A design recorded"
             },
             "end"
           ]
@@ -3037,7 +3037,7 @@
             171,
             171
           ],
-          "source": "Five unsigned objects · The Cleveland Museum of Art (CC0)",
+          "source": "Five museum objects · Craftsmen unknown (Cleveland Museum of Art, CC0)",
           "span": [
             0.0,
             {
@@ -3139,7 +3139,7 @@
             171,
             171
           ],
-          "source": "Five unsigned objects · The Cleveland Museum of Art (CC0)",
+          "source": "Five museum objects · Craftsmen unknown (Cleveland Museum of Art, CC0)",
           "span": [
             {
               "say": "Empires fell"

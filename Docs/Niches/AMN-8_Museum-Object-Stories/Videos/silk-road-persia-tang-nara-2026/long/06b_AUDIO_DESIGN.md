@@ -3,7 +3,7 @@
 <!-- SCHEMA: AUDIO_DESIGN_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** How Persian Art Reached Ancient China and Japan (`silk-road-persia-tang-nara-2026`)
-- **Định dạng:** Bản dài 16:9 (`8:11` = `491 s`, chuẩn [D-114](../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Định dạng:** Bản dài 16:9 (`8:11` = `491.0 s` thời lượng tự nhiên theo nội dung & bằng chứng dưới [D-163](../../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md); khung `8–15 phút` cũ của [D-114](../../../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md) không còn ràng buộc) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
 - **Hồ sơ Âm thanh Khóa theo Định dạng (`ACTIVE_AUDIO_PROFILE`):** **`Profile B: Long 16:9`** *(Đổi cue/màu nhạc BGM mỗi `~1.5–2.5 phút` theo ranh giới Sequence/Open Loop + tách riêng cue nhạc kết ở cảnh cuối · `2` khoảng lặng `1.5 s` & `2.0 s` giữ Room Tone `-36 dB` + thẻ kết `FX-21` `3.5 s` im lặng không VO/SFX theo [D-156](../../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md))*
 - **Ngách:** AMN-8_Museum-Object-Stories
 - **Ngày lập:** 2026-11-26 *(Đồng bộ `Rev 3 · VD-06` ngày `2026-11-27`)*
@@ -24,7 +24,7 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Tệp nguồn & Giọng:** `Nichalia Schwartz` (Eleven v4, 3 Track A/B/C sạch trong `05b_VOICE_PRODUCTION.md`, `1,023` từ @ `138 WPM`, ghép bằng `vidkit video-retime` đúng ranh giới 2 khoảng lặng).
+- **Tệp nguồn & Giọng:** `Nichalia Schwartz` (Eleven v4, 3 Track A/B/C sạch trong `05b_VOICE_PRODUCTION.md`, `1,015` từ @ `138 WPM`, ghép bằng `vidkit video-retime` đúng ranh giới 2 khoảng lặng).
 - **Mức âm lượng mục tiêu:** `-14 dB` đến `-12 dB` True Peak (cắt trầm `< 80 Hz`, de-ess nhẹ, ưu tiên rõ phụ âm trên loa điện thoại).
 - **Sidechain Ducking:** `BGM` dùng nền chuẩn `bed_default_db: 6.0` (`[D-156]` / `pack.json`) khi trộn tự động dưới `VO` (`chờ dựng` tinh chỉnh `LUFS`).
 

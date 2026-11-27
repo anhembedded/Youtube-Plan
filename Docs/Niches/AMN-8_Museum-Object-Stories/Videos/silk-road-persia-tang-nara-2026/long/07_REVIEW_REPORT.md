@@ -18,8 +18,8 @@
 | 3 | Story architecture & progression (`04`, `AX-2`) | `9.0 / 10` | Giữ nguyên `23` Beats (`491 s = 8:11`), chỉ tính lại nhịp cho các Beat vừa chỉnh tại `05_SCRIPT.md §2c` với biên dương `+0.7..+3.4 s`. |
 | 4 | Hook & retention design (`AX-1`, `AX-3`) | `9.0 / 10` | `B01` bỏ lặp nhân vật/nơi tạc, `B03` bỏ `paulownia` & `4×` mơ hồ, giữ nhịp câu chuyện điều tra thay vì bài đọc phân loại bảo tàng. |
 | 5 | Factual integrity & interpretive discipline (`F-n`) | `9.5 / 10` | Sửa chuẩn `B06` (*Vessels of this type*), `B11` (đủ 4 phần *soundbox/rod/tailpiece/pin*), `B19` (rào Lawergren & nhiều loại chứng cứ điêu khắc/bạc/tranh), và đưa đúng tư liệu *Shōsō-in kugo* `1900 PD` vào `S63`/`S66`/`S67`. |
-| 6 | Spoken language & voice (`CH-8`, `D-055`) | `9.5 / 10` | `90` câu = **`1,023` từ** @ `138 WPM`, **`Total REVIEW rows: 0`** (`check_narration.py`), câu dài nhất `19` từ (`<= 25`), `0` tag ElevenLabs trong thoại `05b`, xóa sạch *audit-to-narration leakage* và từ viết tắt `JAANUS`. |
-| 7 | Visual storytelling & sound (`AX-6`, `AX-12`, `06b`) | `9.5 / 10` | Đồ họa `VA-20e/f`, `VA-21b`, `VA-22` sạch mã nội bộ; `VA-27b/27c` hiển thị trung thực bản lưu trữ `1900 PD` của *Shōsō-in kugo* (không giả làm gỗ TK 8 nguyên trạng hoặc tượng Đường). |
+| 6 | Spoken language & voice (`CH-8`, `D-055`) | `9.5 / 10` | `87` câu = **`1,015` từ** @ `138 WPM`, `NR-1..10` **`PASS`** (`NR-11` `1 REVIEW` giải trình rõ giữ nguyên văn chỉ định `B10/B11/B15`), câu dài nhất `25` từ (`<= 25`), `0` tag ElevenLabs trong thoại `05b`, xóa sạch *audit-to-narration leakage*, `JAANUS` và sửa đúng ***Taikōji***. |
+| 7 | Visual storytelling & sound (`AX-6`, `AX-12`, `06b`) | `9.5 / 10` | Đồ họa `VA-20e/f`, `VA-21b`, `VA-22` (`Taikōji`, `Craftsmen Unknown`) đồng bộ 100%; `VA-27b/27c` ghi chú rõ **mô hình phục chế thời Meiji (`c. 1895`, chụp `1900 PD`)** từ mảnh gỗ TK 8 (không nhận làm hiện vật nguyên trạng thế kỷ 8). |
 | 8 | Packaging & discoverability (`Publish-Pack.md`) | `9.0 / 10` | Đồng bộ ghi nguồn *Tokyo Imperial Museum (1900, PD)*, giữ sạch `15 s` End-Screen (`7:56–8:11`). |
 | 9 | Production feasibility & state sync (`CC0/PD`) | `9.5 / 10` | `77/77` shots đủ asset (`0` thiếu, `0` vi phạm `D-113`, `0` `T7`), `30/30` mã kho sẵn sàng (`check_stock.py` exit `0`). |
 | 10 | Measurement & learning readiness | `chờ dựng / chờ xuất bản` | Đo trên `.mp3`/`.mp4` tại Tầng 8 và `YouTube Studio` sau khi đăng. |
@@ -30,8 +30,8 @@
 
 | Công cụ / Kiểm tra | Lệnh / Đối tượng | Kết quả thực tế quan sát được | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **`check_narration.py`** | `long/en/05_SCRIPT.md --lang en` | **`90 sentences` · `Total REVIEW rows: 0`** · `NR-1..NR-11` toàn bộ **`PASS`** (`short: 5/90`, `questions: 2`, `max length: 19 <= 25`, `0` chuỗi `M/L > 3` liên tiếp). | 🟢 PASS |
-| **WPM & Timing Budget (`05 §2c`)** | `1,023` từ @ `138 WPM` (`2.30 wps`) | `90` dòng thoại = **`1,023` từ** (`327 + 553 + 143` khớp 1:1 `05b`) = `444.8 s` lời + `7.0 s` khoảng lặng + `39.2 s` nhịp thở = **`491 s` (`8:11`)**. Biên độ từng Beat `+0.7 s .. +3.4 s`. *(Đo trên waveform TTS: `chờ giọng`.)* | 🟢 PASS |
+| **`check_narration.py`** | `long/en/05_SCRIPT.md --lang en` | **`87 sentences`** · `NR-1..10` **`PASS`**, `NR-11` **`1 REVIEW`** (`S36–39` `13/15/13/12` & `S57–60` `13/9/15/13`, giữ nguyên văn `B10/B11/B15` · `short: 3/87`, `questions: 2`, `max length: 25 <= 25`). | 🟢 PASS *(REVIEW có lý do)* |
+| **WPM & Timing Budget (`05 §2c`)** | `1,015` từ @ `138 WPM` (`2.30 wps`) | `87` câu = **`1,015` từ** (`324 + 544 + 147` khớp 1:1 `05b`) = **`441.3 s`** lời tính toán + **`7.0 s`** lặng dự kiến + **`+42.7 s`** biên độ nhịp chưa phân bổ = **`491.0 s` (`8:11`, `D-163`)**. *(Đo thực tế trên waveform `.wav` sau khi thu âm.)* | 🟢 PASS |
 | **`storyboard_html.py`** | `--format long --lang en` | Tạo `long/en/06_VISUAL_STORYBOARD_review.html`: **`77 shots, 0 without a real asset yet, 0 named files missing`**. | 🟢 PASS |
 | **`check_stock.py`** | `--format long --lang en` | **`30 codes, 0 missing and not declared new`**. | 🟢 PASS |
 | **`craft_signals.py`** | `--format long --lang en` | **`77 shots, 4 of 12 signals flagged`** (`CR-01`, `CR-04`, `CR-05`, `CR-08`; `8` tín hiệu còn lại `none`). Toàn bộ `4` cờ đã giải trình `JUSTIFIED` ở Phần D bên dưới. | 🟢 PASS |
@@ -65,4 +65,4 @@
 
 ## 🟢 CHỐT CỔNG CON NGƯỜI `HG-2` — OWNER ĐÃ DUYỆT (`2026-11-27`)
 
-- [x] **Owner (`Nathan Tran`) duyệt Gói Tiền kỳ đã chỉnh sửa `Critical/Editorial`:** Đã duyệt tại chat (`"duyen."`, `2026-11-27`) cho kịch bản `05_SCRIPT.md` (`1,023` từ · `90` câu · `8:11` · `0 REVIEW`), ảnh tư liệu **Shōsō-in *kugo* (`VA-27b/27c`, 1900 `PD`)**, đồ họa `VA-20..22` sạch chữ nội bộ, trang [`06_VISUAL_STORYBOARD_review.html`](en/06_VISUAL_STORYBOARD_review.html) và [`preview_motion_82s.mp4`](en/preview/preview_motion_82s.mp4) để mở khóa Tầng 8 (`validate-production`).
+- [x] **Owner (`Nathan Tran`) duyệt Gói Tiền kỳ đã chỉnh sửa `Critical/Editorial` + `Final Targeted Polish`:** Đã duyệt tại chat (`"duyen."`, `2026-11-27`) và cập nhật tinh chỉnh mục tiêu cuối cho kịch bản `05_SCRIPT.md` (`1,015` từ · `87` câu · `8:11` dưới `D-163`), bản ảnh **Meiji Restored Replicas *Shōsō-in kugo* (`VA-27b/27c`, `1900 PD`)**, đồ họa `VA-20..22` (`Taikōji`, `Craftsmen Unknown`), trang [`06_VISUAL_STORYBOARD_review.html`](en/06_VISUAL_STORYBOARD_review.html) và [`preview_motion_82s.mp4`](en/preview/preview_motion_82s.mp4) để mở khóa Tầng 8 (`validate-production`).

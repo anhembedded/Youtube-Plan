@@ -32,7 +32,7 @@ Between the Nara mask, the silver cup, and the angular harp, which connection su
 📌 Museum Collections & Scholarly Sources:
 - Cleveland Museum of Art (Open Access CC0, pre-1970 acquisitions): 1949.158, 1951.396, 1931.450, 1967.147, 1955.295, 1962.150, 1961.200, 1959.124, 1918.470, 1915.304
 - The Metropolitan Museum of Art (Open Access Public Domain): 34.33, 63.152, 23.180.4–.7, 25.82.4, 63.175.1, 54.169, 51.93, 1977.683.59 (Taq-e Bostan archival photo)
-- Shoso-in Imperial Storehouse photograph (Wikimedia Commons CC0) & Shoso-in Kugo archival plates (Tokyo Imperial Museum, Histoire de l'art du Japon, 1900, Public Domain)
+- Shoso-in Imperial Storehouse photograph (Wikimedia Commons CC0) & Meiji-era restored replicas of Shoso-in Kugo harps (Tokyo Imperial Museum, Histoire de l'art du Japon, 1900, Public Domain)
 - JAANUS (Columbia University): gigaku & gigakumen entries
 - Bo Lawergren (2003/2013), "Harp (cang)," Encyclopaedia Iranica
 - Edwin G. Pulleyblank (1991/2018), Toh Sugimura (1991/2013) & Oliver Watson (1991/2015), "Chinese-Iranian Relations," Encyclopaedia Iranica
@@ -59,7 +59,7 @@ Between the Nara mask, the silver cup, and the angular harp, which connection su
 ```text
 📌 SOURCES & MUSEUM RECORDS FEATURED IN THIS VIDEO:
 1. Primary Objects (Cleveland Museum of Art, CC0 Open Access, acquired pre-1970):
-   - Gigaku Mask (Young Persian Boy / Taikoji), 1949.158: https://www.clevelandart.org/art/1949.158
+   - Gigaku Mask (Young Persian Boy / Taikōji), 1949.158: https://www.clevelandart.org/art/1949.158
    - Silver Stem Cup, 1951.396: https://www.clevelandart.org/art/1951.396
    - Ceramic Female Harpist, 1931.450: https://www.clevelandart.org/art/1931.450
 2. Contextual Trade & Status Objects (CMA, CC0 Open Access):
