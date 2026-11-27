@@ -18,18 +18,17 @@
 ## 1. Nhật ký Ba Lượt Viết & Sàng lọc Nhịp câu (Pass Log & `check_narration.py` Vector)
 
 <!-- REQUIRED: THREE_PASS_LOG_TABLE -->
-<!-- RULES: Pass A (Structure, Open Loops & Evidence) -> Pass B (Conversational Tension & Clarity-First Spoken Aliases) -> Pass C (Compression & S/M/L Rhythm Contrast). -->
-
-| Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
+| Lượt viết (Pass) | Mục tiêu trọng tâm | Số đơn vị lời | Đơn vị/phút nếu dùng | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structure, Loops & Evidence** | Khớp 100% Beat Sheet (`04`), thực thi các mốc `[OPEN-Q#]` / `[RE-HOOK]` / `[PAYOFF-Q#]` và gắn mã `[F/I/H/U]` | [số từ] | — | {{DATE}} | [ghi chú] |
-| **Pass B: Conversational Tension** | Chuyển sang giọng kể giàu sức căng tự nhiên (*smart-friend tone*), cài `Niche-Adaptive Storytelling Fuel (SF-n)` và `Spoken Alias` (ưu tiên `≤ 5 từ`, linh hoạt theo độ rõ) cho `[I-n]` | [số từ] | — | {{DATE}} | [ghi chú] |
-| **Pass C: Compression & `S/M/L` Rhythm** | Nén câu theo `ACTIVE_SCRIPT_PROFILE`, đối chiếu nhịp theo Blueprint và ngách, kiểm `check_narration.py` | [số từ] | [WPM] | {{DATE}} | [ghi chú] |
+| **Pass A: Structure, Meaning & Evidence** | Triển khai engine, bối cảnh cần thiết, đối chứng, quan hệ chứng cứ và mốc đã duyệt. Giữ cửa sổ beat và phân công lời/hình. | [số đếm] | — | {{DATE}} | [ghi chú] |
+| **Pass B: Narrative Craft & Niche Voice** | Phát triển giọng đã duyệt bằng chi tiết có nguồn, hình ảnh, câu chuyển, nhịp và cảm xúc phù hợp. Giữ quy nguồn và mức chắc chắn. | [số đếm] | — | {{DATE}} | [ghi chú] |
+| **Pass C: Editorial Refinement & Listening Experience** | Gỡ vướng khi nghe và bỏ lời thừa. Giữ câu đóng góp mạch kể, khả năng quan sát, ý nghĩa con người, không khí, cảm xúc hoặc giọng riêng. Đối chiếu thời lượng với Tầng 4. | [số đếm] | [tốc độ] | {{DATE}} | [ghi chú] |
 
-- **Tổng số từ bản hoàn thiện:** `[số từ]`
-- **Thời lượng dự kiến:** [Ghi giây lời và giây không đọc từng beat theo AA-23. So với cửa sổ và VO khả dụng của `04`. Tách số đo nếu đã có giọng.]
-- **Tốc độ đọc tham chiếu:** [Ngôn ngữ, đơn vị/phút, cơ sở effective hay articulation, nguồn hoặc giọng đo.]
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** [Dán kết quả, giải thích cảnh báo và xử lý các lỗi ảnh hưởng cách hiểu hoặc yêu cầu ngách.]
+- **Tổng đơn vị lời bản cuối:** [số đếm, EN từ đọc / VI tiếng phân tách theo cách thực đọc]
+- **Thời lượng tính:** [Giây lời, giây không đọc không trùng nhau, VO khả dụng và cửa sổ từng beat theo `AA-23`. Tình trạng số đo giọng thử, giọng đúng cấu hình, và việc nghe ở `05b` §4.]
+- **Tốc độ tham chiếu:** [Ngôn ngữ, đơn vị/phút, mẫu/nguồn và effective hay articulation.]
+- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** [Dán kết quả và xử lý các cảnh báo ảnh hưởng cách hiểu hoặc yêu cầu đã duyệt.]
+- **Phương án mở đầu đã chọn:** [Cách thực hiện lời hứa và lý do. Chỉ so sánh phương án nếu còn lựa chọn sáng tạo có ý nghĩa.]
 
 ---
 
@@ -39,26 +38,18 @@
 <!-- RULE: Mọi câu khẳng định dữ kiện phải ghi kèm mã bằng chứng [F-n], nhận định [I-n], giả thuyết [H-n] hoặc giai thoại [U-n]. -->
 <!-- RULE: CẤM TUYỆT ĐỐI BỊA ĐẶT TÂM LÝ [RED-03] (Không tự suy diễn nội tâm hoặc bịa thoại khi không có nhật ký/hồi ký gốc). -->
 
-### Phân đoạn 1: Mở đầu — Bối cảnh & Nghịch lý (0:00 - 1:30)
+### Phân đoạn 1: [Mục đích trong cấu trúc đã duyệt]
 
-#### Beat `B01` (0:00 - 0:25) — Tiếng động trong lòng chảo
-- **Tín hiệu hình ảnh (Visual Cue):** [Extreme Close-Up lướt chậm trên bề mặt bản đồ tác chiến năm 1965 đã ố vàng, vết gập rách ở thung lũng Ia Drang]
-- **Tín hiệu âm thanh (Audio Cue):** [Tiếng drone điện tử trầm thấp kết hợp tiếng côn trùng rừng nhiệt đới khẽ (-36 dB)]
+#### Beat `B01` (0:00 - 0:25) — [Mục đích]
+- **Tín hiệu hình ảnh (Visual Cue):** [Chi tiết có nguồn, hoặc hình mô tả được ghi rõ]
+- **Tín hiệu âm thanh (Audio Cue):** [Âm thanh tư liệu nếu có nguồn, hoặc âm thanh tạo không khí theo kế hoạch dựng]
 - **Lời dẫn (Narration):**
-  > "Tháng 11 năm 1965, giữa lòng thung lũng Ia Drang hoang vu, một thử nghiệm quân sự chưa từng có tiền lệ trong lịch sử chiến tranh hiện đại chính thức bắt đầu. [F-01]
-  > Những chiếc trực thăng vũ trang mang theo học thuyết cơ động đường không tối tân nhất của Lầu Năm Góc, tin rằng hỏa lực áp đảo sẽ nhanh chóng đè bẹp đối phương." [I-01]
+  > [Lời đọc với mã chứng cứ cho từng khẳng định]
 
-#### Beat `B02` (0:25 - 0:55) — Nghịch lý chiến thuật
-- **Tín hiệu hình ảnh (Visual Cue):** [Cắt sang chân dung đen trắng của hai vị chỉ huy đối địch: Trung tá Hal Moore và Thượng tá Nguyễn Hữu An]
-- **Tín hiệu âm thanh (Audio Cue):** [Tiếng gõ kim loại ngắt quãng, âm lượng BGM hạ xuống -24 dB nhường chỗ cho giọng đọc]
-- **Lời dẫn (Narration):**
-  > "Nhưng ở phía bên kia chiến tuyến, những người lính bộ binh đối đầu với họ không rút lui vào rừng sâu. [F-02]
-  > Họ chọn một cách đánh hoàn toàn bất ngờ: chủ động áp sát, bám thắt lưng, vô hiệu hóa toàn bộ ưu thế pháo binh và không quân đối phương." [F-03]
-
----
-
-### Phân đoạn 2: Thâm nhập — Lần theo dấu vết (1:30 - 3:45)
-<!-- Tiếp tục cấu trúc chuẩn cho các beat tiếp theo B03 đến B10... -->
+#### Beat `B02` (0:25 - 0:30) — [Ví dụ: Quan sát vật chứng]
+- **Tín hiệu hình ảnh (Visual Cue):** [Chi tiết và điều người xem có thể quan sát]
+- **Tín hiệu âm thanh (Audio Cue):** [Âm hoặc khoảng lặng theo Blueprint]
+- **Lời dẫn (Narration):** Không có lời. [Ví dụ beat chỉ có hình khi Layer 4 đã duyệt.]
 
 ---
 
@@ -75,13 +66,15 @@
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-- [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records all 3 passes (`Pass A: Structure & Loops`, `Pass B: Conversational Tension`, `Pass C: Compression & S/M/L Rhythm Contrast`) with dates, word counts, and concrete edit notes.
-- [ ] `[QG5-CRIT-2]`: Spoken runtime and planned silence fit the approved Beat Sheet and applicable niche limits.
-- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md` and its `Scope Boundary` / `Evidence Limitation` / `Quantitative Scope`; `[I-n]` uses concise clarity-first Spoken Attribution Aliases or beat-level attribution (zero repetitive Wikipedia clauses).
-- [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Zero psychological fabrication `[RED-03]`; every emotional state or quote traces to `SF-n` / `F-n` / `I-n` in `02_SOURCE_DOSSIER.md`.
-- [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): `05b_VOICE_PRODUCTION.md` provides phonetic respelling (`/IPA/` or phonetic guide) for 100% of proper names, places, codes, and ambiguous Sino-Vietnamese terms.
-- [ ] `[QG5-CRIT-6]`: The opening fulfils the approved promise without overclaim. The selected treatment and any material trade-offs are documented.
-- [ ] `[QG5-CRIT-7]`: Voice cues are valid, internal tags are excluded from spoken copy and any timed silences follow the approved listening intent.
+Ghi minh chứng cho các mục đã đạt và ghi phụ thuộc được phép bàn giao kèm tầng chịu trách nhiệm, bằng chứng phải thu và cách xử lý nếu không đạt.
+
+- [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records `Pass A: Structure, Meaning & Evidence`, `Pass B: Narrative Craft & Niche Voice` and `Pass C: Editorial Refinement & Listening Experience`, with dates, language-unit counts and concrete edits.
+- [ ] `[QG5-CRIT-2]` Spoken duration and non-overlapping holds fit the approved Beat Sheet and applicable limits (`AA-23`). Distinguish estimated, proxy and configured-voice durations and listening status. Record any permitted deferral and its verification owner.
+- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md` with strict Source Entailment, including event, chronology, scope and certainty. `[I-n]` uses clear concise or beat-level attribution that preserves who says what.
+- [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Historical conditions, sensory details, emotions, intentions and dialogue stay within the source record. Designed atmosphere stays distinct from historical evidence.
+- [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Review potentially difficult terms and provide guidance for identified risks. Verify machine syntax against the configured model and record pending audio verification when applicable.
+- [ ] `[QG5-CRIT-6]` The selected opening fulfils the approved promise with cited support. Record its rationale. Compare alternatives only where a meaningful choice remains.
+- [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Spoken copy matches the final script after authorized transforms (`AA-22`). Internal tags are excluded, delivery cues are valid and timed silence follows the approved intent.
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
-- [ ] `[QG5-CRIT-9]`: Narration screening is reviewed. The script realizes the approved opening, progression, niche voice and cadence, with actual clarity issues resolved.
-- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): First-time listener & fidelity audit against `AA-01`..`AA-24` (`GUIDE_VOICEOVER_WRITING.md` §2b, calibrated to `01_EDITORIAL_DIRECTION.md` §1.1 `Audience Contract`) is logged in `05_SCRIPT.md` §2b with exact-match Pass Log parity (`AA-22`), reconciled per-beat spoken runtime (`AA-23`), specific `Beat/Sentence` findings and `High` / `Medium` / `Low` severities; `0` unresolved `High` gaps remain, and `AA-07`/`AA-24` visual/end-screen demands are handed explicitly to Layer 6 (`06_VISUAL_STORYBOARD.md`).
+- [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]`, Pass C): Review screening in context. Resolve genuine listening difficulties while preserving niche voice and useful wording, rhythm, atmosphere and emotional weight. Check approved limits and retain wording that earns its place.
+- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Log `AA-01`..`AA-24` findings by beat or sentence in `05` §2b. Reconcile copy and metrics (`AA-22`) and beat timing (`AA-23`). Resolve material blockers regardless of initial severity and hand `AA-07`/`AA-24` checks to Layers 6–7.

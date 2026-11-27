@@ -140,7 +140,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 | **QG-2** | Sổ Bằng chứng & Hồ sơ Nguồn | Quy trình 1 | Chuyên viên Nghiên cứu | — | Hỗ trợ `PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT`: xử lý lỗi entailment/định lượng/bản quyền trong Tầng 2, giữ `HOLD` khi chờ truy cập/Owner, hoặc trình `Editorial Lead` / Owner quyết `PIVOT`/`REJECT` nếu chạm tiêu chí phản chứng. |
 | **QG-3** | Bản Thiết kế Đạo diễn | Quy trình 2 | Giám đốc Sáng tạo / Đạo diễn | 🔴 **HG-1** | Làm lại thiết kế cảm xúc và nhịp thở; cấm viết thoại khi chưa duyệt. |
 | **QG-4** | Cấu trúc Chuyện kể | Quy trình 2 | Nhà biên kịch / Cấu trúc | — | Tái cấu trúc lại nhịp và thứ tự chuyển động tâm lý của Beat Sheet. |
-| **QG-5** | Kịch bản Hoàn chỉnh | Quy trình 2 | Biên kịch thoại / Giọng đọc | — | Viết lại kịch bản; nén chữ Pass C; cấm suy diễn tâm lý nhân vật. |
+| **QG-5** | Kịch bản Hoàn chỉnh | Quy trình 2 | Biên kịch thoại / Giọng đọc | — | Sửa lời theo nguyên nhân, giữ nội dung có căn cứ và ý đồ kể. Theo WORKFLOW_05 để ghi các phần đo và nghe được phép bàn giao. |
 | **QG-6** | Phân cảnh Hình & Âm | Quy trình 2 | Đạo diễn Hình ảnh & Âm thanh | — | Điều chỉnh storyboard; loại bỏ ảnh sai quy chuẩn Visual Integrity. |
 | **QG-7** | Phản biện Độc lập 5 Vai | Quy trình 3 | Hội đồng Phản biện (5 vai) | 🔴 **HG-2 (sau QG-7)** | Backtrack về đúng tầng gốc; chỉ trình Owner duyệt HG-2 khi QG-7 PASS. |
 | **QG-8** | Kiểm định Bản dựng Cuối | Quy trình 3 | Quản đốc Kỹ thuật & QA | 🔴 **HG-3** | Render lại bản khắc phục lỗi; cấm phát hành công khai nếu thiếu lệnh duyệt. |
