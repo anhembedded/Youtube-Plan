@@ -290,7 +290,7 @@
 - [x] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): `0` bịa đặt nội tâm/thoại giả `[RED-03]`; mọi trạng thái con người neo trực tiếp vào `SF-01..SF-06` với quy gán rõ ràng.
 - [x] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Đã lập bảng phiên âm `/IPA/` + cách đọc cho `100%` danh từ riêng, địa danh và thuật ngữ trong [05b_VOICE_PRODUCTION.md](05b_VOICE_PRODUCTION.md).
 - [x] `[QG5-CRIT-6]` (`[RULE-05-ALTERNATIVES]`): Đã cung cấp 2 phương án mở đầu `B01` thực sự khác biệt (`Opening A` khuyến nghị có giới hạn Long An vs. `Opening B` dẫn đúng `< 0.2%` như dấu hiệu tiến triển), `0` Hook Overclaim.
-- [x] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Cả `05_SCRIPT.md` và `05b_VOICE_PRODUCTION.md` sạch thẻ cấm qua `strip_voice_tags.py`, `05b` gỡ 100% mã `[F/I/H/U]` và tách riêng 4 mốc `video-retime` (`1.5 s`, `1.8 s`, `2.0 s`, `2.0 s`).
+- [x] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Cả `05_SCRIPT.md` và `05b_VOICE_PRODUCTION.md` sạch thẻ cấm, `05b` gỡ 100% mã `[F/I/H/U]` và tách riêng 4 mốc `video-retime` (`1.5 s`, `1.8 s`, `2.0 s`, `2.0 s`).
 - [x] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Đã map đủ `Selected Sources` (`CH-9`), [Episode-Research-Notes.md](publish/Episode-Research-Notes.md) và bàn giao End Screen Playlist theo đúng Module 2 Blueprint.
 - [x] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): Đã sàng lọc `check_narration.py` (`NR-1..NR-10` `PASS`, `0` câu `> 25` từ, `0` sáo ngữ AI/công thức chuyển đoạn, `1` dấu `?`, đã giải trình `1` dòng `NR-11 REVIEW` tại điểm chuyển hồi `B10→B11`).
 - [x] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Đã thực hiện kiểm toán người nghe lần đầu theo `AA-01`..`AA-23` & `§2b.4` trong Mục `2b` theo bản `Pass F+` hoàn thiện và bàn giao yêu cầu thẻ đồ họa sang Tầng 6.
