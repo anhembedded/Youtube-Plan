@@ -109,7 +109,7 @@
           "span": [
             0.0,
             {
-              "say": "Guards checked"
+              "say": "reported two hundred"
             }
           ]
         },
@@ -125,7 +125,7 @@
           "span": [
             0.0,
             {
-              "say": "Guards checked"
+              "say": "reported two hundred"
             }
           ]
         },
@@ -138,10 +138,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "Guards checked"
+              "say": "reported two hundred"
             },
             {
-              "say": "Sixty days later"
+              "say": "Two months later"
             }
           ]
         },
@@ -149,10 +149,10 @@
           "fx": "FX-29",
           "span": [
             {
-              "say": "Guards checked"
+              "say": "reported two hundred"
             },
             {
-              "say": "Sixty days later"
+              "say": "Two months later"
             }
           ],
           "eyebrow": "WHERE THEY STOOD  ·  EPISODE III",
@@ -173,10 +173,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Guards checked"
+              "say": "reported two hundred"
             },
             {
-              "say": "Sixty days later"
+              "say": "Two months later"
             }
           ]
         },
@@ -186,7 +186,7 @@
           "picture": "EP03-GFX01",
           "span": [
             {
-              "say": "Sixty days later"
+              "say": "Two months later"
             },
             "end"
           ]
@@ -202,7 +202,7 @@
           "size": 20,
           "span": [
             {
-              "say": "Sixty days later"
+              "say": "Two months later"
             },
             "end"
           ]
@@ -222,14 +222,14 @@
         {
           "id": "SFX-12",
           "at": {
-            "say": "Guards checked"
+            "say": "reported two hundred"
           }
         }
       ],
       "music": {
         "id": "BGM-22",
         "from": {
-          "say": "Guards checked"
+          "say": "reported two hundred"
         },
         "until": "end",
         "below_db": 4,
@@ -241,25 +241,7 @@
     },
     {
       "name": "SC-2",
-      "cameras": {
-        "c2_s06": {
-          "picture": "EP03-GFX02",
-          "keys": [
-            {
-              "t": 0.0,
-              "x": 960.0,
-              "y": 540.0,
-              "w": 1920.0
-            },
-            {
-              "t": "end",
-              "x": 960.0,
-              "y": 540.0,
-              "w": 1824.0
-            }
-          ]
-        }
-      },
+      "cameras": {},
       "layers": [
         {
           "fx": "FX-08",
@@ -273,7 +255,7 @@
           "span": [
             0.0,
             {
-              "say": "Yet insurgent attacks"
+              "say": "to protect rural"
             }
           ],
           "window": [
@@ -494,7 +476,7 @@
           "span": [
             0.0,
             {
-              "say": "Yet insurgent attacks"
+              "say": "to protect rural"
             }
           ],
           "y": 0.18,
@@ -507,11 +489,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "LONG AN CORRIDOR",
+              "text": "STRATEGIC HAMLET PROGRAM",
               "style": "accent"
             },
             {
-              "text": "Saigon's Southern Rice Belt",
+              "text": "Long An Corridor · Just south of Saigon",
               "style": "body"
             }
           ]
@@ -528,7 +510,7 @@
           "span": [
             0.0,
             {
-              "say": "Yet insurgent attacks"
+              "say": "to protect rural"
             }
           ]
         },
@@ -541,10 +523,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "Yet insurgent attacks"
+              "say": "to protect rural"
             },
             {
-              "say": "from seventy-seven"
+              "say": "But who controlled"
             }
           ]
         },
@@ -552,10 +534,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Yet insurgent attacks"
+              "say": "to protect rural"
             },
             {
-              "say": "from seventy-seven"
+              "say": "But who controlled"
             }
           ],
           "y": 0.18,
@@ -568,11 +550,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "STRATEGIC HAMLET GOAL",
+              "text": "DECLARED GOAL",
               "style": "accent"
             },
             {
-              "text": "Fence in villagers · Lock out insurgents",
+              "text": "Protect communities · Separate from Viet Cong",
               "style": "body"
             }
           ]
@@ -588,42 +570,85 @@
           "size": 22,
           "span": [
             {
-              "say": "Yet insurgent attacks"
+              "say": "to protect rural"
             },
             {
-              "say": "from seventy-seven"
+              "say": "But who controlled"
             }
           ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c2_s06",
-          "picture": "EP03-GFX02",
+          "fx": "FX-17",
+          "clip": "VA-24b",
+          "from": 12.5,
+          "speed": 1.0,
+          "fit": "contain",
+          "push": 0.01,
           "span": [
             {
-              "say": "from seventy-seven"
+              "say": "But who controlled"
             },
             {
-              "say": "nearly two thirds",
+              "say": "after dark",
               "plus": 0.1
             }
           ]
         },
         {
-          "fx": "FX-19",
-          "category": "record",
-          "badge": "CABLE",
-          "country": "",
-          "text": "FRUS IV/352, p. 687",
-          "y": 0.014,
-          "x": 0.72,
-          "size": 20,
+          "fx": "FX-26",
           "span": [
             {
-              "say": "from seventy-seven"
+              "say": "But who controlled"
             },
             {
-              "say": "nearly two thirds",
+              "say": "after dark",
+              "plus": 0.1
+            }
+          ],
+          "darken": 0.55,
+          "desaturate": 0.72
+        },
+        {
+          "fx": "FX-09",
+          "span": [
+            {
+              "say": "But who controlled"
+            },
+            {
+              "say": "after dark",
+              "plus": 0.1
+            }
+          ],
+          "y": 0.28,
+          "size": 40,
+          "column": [
+            0.52,
+            0.94
+          ],
+          "opacity": 0.92,
+          "panel": true,
+          "lines": [
+            {
+              "text": "Who controlled those communities after dark?",
+              "style": "title"
+            }
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "badge": "ILLUSTRATIVE FILM",
+          "country": "",
+          "text": "NARA 652988 · Loc. unverified",
+          "y": 0.018,
+          "x": 0.04,
+          "size": 22,
+          "span": [
+            {
+              "say": "But who controlled"
+            },
+            {
+              "say": "after dark",
               "plus": 0.1
             }
           ]
@@ -637,7 +662,7 @@
           "push": -0.02,
           "span": [
             {
-              "say": "nearly two thirds",
+              "say": "after dark",
               "plus": 0.1
             },
             "end"
@@ -647,7 +672,7 @@
           "fx": "FX-26",
           "span": [
             {
-              "say": "nearly two thirds",
+              "say": "after dark",
               "plus": 0.1
             },
             "end"
@@ -666,7 +691,7 @@
           "size": 22,
           "span": [
             {
-              "say": "nearly two thirds",
+              "say": "after dark",
               "plus": 0.1
             },
             "end"
@@ -690,7 +715,7 @@
         "continue": true,
         "from": 0.0,
         "until": {
-          "say": "nearly two thirds",
+          "say": "after dark",
           "plus": 0.1
         },
         "below_db": 4,
@@ -751,7 +776,7 @@
           "span": [
             0.0,
             {
-              "say": "On paper"
+              "say": "But that promise"
             }
           ],
           "window": [
@@ -981,7 +1006,7 @@
           "span": [
             0.0,
             {
-              "say": "On paper"
+              "say": "But that promise"
             }
           ],
           "y": 0.18,
@@ -1015,7 +1040,7 @@
           "span": [
             0.0,
             {
-              "say": "On paper"
+              "say": "But that promise"
             }
           ]
         },
@@ -1028,10 +1053,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "On paper"
+              "say": "But that promise"
             },
             {
-              "say": "Then Young documented"
+              "say": "There were too few"
             }
           ]
         },
@@ -1046,10 +1071,10 @@
           "size": 22,
           "span": [
             {
-              "say": "On paper"
+              "say": "But that promise"
             },
             {
-              "say": "Then Young documented"
+              "say": "There were too few"
             }
           ]
         },
@@ -1059,10 +1084,10 @@
           "picture": "EP03-GFX03",
           "span": [
             {
-              "say": "Then Young documented"
+              "say": "There were too few"
             },
             {
-              "say": "Relief waited"
+              "say": "For many settlements"
             }
           ]
         },
@@ -1077,10 +1102,10 @@
           "size": 20,
           "span": [
             {
-              "say": "Then Young documented"
+              "say": "There were too few"
             },
             {
-              "say": "Relief waited"
+              "say": "For many settlements"
             }
           ]
         },
@@ -1095,7 +1120,7 @@
           ],
           "span": [
             {
-              "say": "Relief waited"
+              "say": "For many settlements"
             },
             "end"
           ]
@@ -1104,7 +1129,7 @@
           "fx": "FX-26",
           "span": [
             {
-              "say": "Relief waited"
+              "say": "For many settlements"
             },
             "end"
           ],
@@ -1115,7 +1140,7 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Relief waited"
+              "say": "For many settlements"
             },
             "end"
           ],
@@ -1149,7 +1174,7 @@
           "size": 22,
           "span": [
             {
-              "say": "Relief waited"
+              "say": "For many settlements"
             },
             "end"
           ]
@@ -1169,7 +1194,7 @@
         {
           "id": "SFX-27",
           "at": {
-            "say": "Then Young documented"
+            "say": "There were too few"
           },
           "seconds": 1.6,
           "fade": [
@@ -1221,7 +1246,7 @@
           "span": [
             0.0,
             {
-              "say": "They stood guard"
+              "say": "As the failure"
             }
           ]
         },
@@ -1230,7 +1255,7 @@
           "span": [
             0.0,
             {
-              "say": "They stood guard"
+              "say": "As the failure"
             }
           ],
           "y": 0.18,
@@ -1264,7 +1289,7 @@
           "span": [
             0.0,
             {
-              "say": "They stood guard"
+              "say": "As the failure"
             }
           ]
         },
@@ -1277,10 +1302,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "They stood guard"
+              "say": "As the failure"
             },
             {
-              "say": "Word spread fast"
+              "say": "Even small groups"
             }
           ]
         },
@@ -1288,10 +1313,10 @@
           "fx": "FX-26",
           "span": [
             {
-              "say": "They stood guard"
+              "say": "As the failure"
             },
             {
-              "say": "Word spread fast"
+              "say": "Even small groups"
             }
           ],
           "darken": 0.55,
@@ -1308,10 +1333,10 @@
           "size": 22,
           "span": [
             {
-              "say": "They stood guard"
+              "say": "As the failure"
             },
             {
-              "say": "Word spread fast"
+              "say": "Even small groups"
             }
           ]
         },
@@ -1324,10 +1349,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "Word spread fast"
+              "say": "Even small groups"
             },
             {
-              "say": "Chiefs died"
+              "say": "By early December"
             }
           ]
         },
@@ -1335,10 +1360,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Word spread fast"
+              "say": "Even small groups"
             },
             {
-              "say": "Chiefs died"
+              "say": "By early December"
             }
           ],
           "y": 0.18,
@@ -1351,11 +1376,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "FRUS IV/352",
+              "text": "YOUNG REPORT · FRUS IV/352",
               "style": "accent"
             },
             {
-              "text": "3–4 guerrillas entered unlocked gates without a shot",
+              "text": "Small groups entered some hamlets without opposition",
               "style": "body"
             }
           ]
@@ -1371,10 +1396,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Word spread fast"
+              "say": "Even small groups"
             },
             {
-              "say": "Chiefs died"
+              "say": "By early December"
             }
           ]
         },
@@ -1384,7 +1409,7 @@
           "picture": "EP03-VA25K-LEFT",
           "span": [
             {
-              "say": "Chiefs died"
+              "say": "By early December"
             },
             "end"
           ]
@@ -1393,7 +1418,7 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Chiefs died"
+              "say": "By early December"
             },
             "end"
           ],
@@ -1427,7 +1452,7 @@
           "size": 22,
           "span": [
             {
-              "say": "Chiefs died"
+              "say": "By early December"
             },
             "end"
           ]
@@ -1503,7 +1528,7 @@
           "span": [
             0.0,
             {
-              "say": "First, guerrillas"
+              "say": "Some settlements appeared"
             }
           ]
         },
@@ -1519,7 +1544,7 @@
           "span": [
             0.0,
             {
-              "say": "First, guerrillas"
+              "say": "Some settlements appeared"
             }
           ]
         },
@@ -1532,10 +1557,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "First, guerrillas"
+              "say": "Some settlements appeared"
             },
             {
-              "say": "Next, villagers"
+              "say": "In others, residents"
             }
           ]
         },
@@ -1543,10 +1568,10 @@
           "fx": "FX-26",
           "span": [
             {
-              "say": "First, guerrillas"
+              "say": "Some settlements appeared"
             },
             {
-              "say": "Next, villagers"
+              "say": "In others, residents"
             }
           ],
           "darken": 0.55,
@@ -1556,10 +1581,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "First, guerrillas"
+              "say": "Some settlements appeared"
             },
             {
-              "say": "Next, villagers"
+              "say": "In others, residents"
             }
           ],
           "y": 0.18,
@@ -1572,11 +1597,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "STAGE 1 · PHÁ LỎNG",
+              "text": "PATTERN 1 · PHÁ LỎNG",
               "style": "accent"
             },
             {
-              "text": "Day: Saigon flag · Night: Guerrilla presence",
+              "text": "Day: Government appearance · Night: Guerrilla influence",
               "style": "body"
             }
           ]
@@ -1592,10 +1617,10 @@
           "size": 22,
           "span": [
             {
-              "say": "First, guerrillas"
+              "say": "Some settlements appeared"
             },
             {
-              "say": "Next, villagers"
+              "say": "In others, residents"
             }
           ]
         },
@@ -1608,10 +1633,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "Next, villagers"
+              "say": "In others, residents"
             },
             {
-              "say": "That explains"
+              "say": "In Long An, the number"
             }
           ]
         },
@@ -1619,10 +1644,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Next, villagers"
+              "say": "In others, residents"
             },
             {
-              "say": "That explains"
+              "say": "In Long An, the number"
             }
           ],
           "y": 0.18,
@@ -1635,11 +1660,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "STAGES 2–3",
+              "text": "PATTERNS 2–3",
               "style": "accent"
             },
             {
-              "text": "Phá banh (remove wire) → Fighting hamlet",
+              "text": "Dismantle fences · Take over defenses",
               "style": "body"
             }
           ]
@@ -1655,10 +1680,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Next, villagers"
+              "say": "In others, residents"
             },
             {
-              "say": "That explains"
+              "say": "In Long An, the number"
             }
           ]
         },
@@ -1668,7 +1693,7 @@
           "picture": "EP03-GFX02",
           "span": [
             {
-              "say": "That explains"
+              "say": "In Long An, the number"
             },
             "end"
           ]
@@ -1678,7 +1703,7 @@
           "camera": "c5_s19",
           "span": [
             {
-              "say": "That explains"
+              "say": "In Long An, the number"
             },
             "end"
           ],
@@ -1714,7 +1739,7 @@
           "size": 20,
           "span": [
             {
-              "say": "That explains"
+              "say": "In Long An, the number"
             },
             "end"
           ]
@@ -1829,7 +1854,7 @@
           "span": [
             0.0,
             {
-              "say": "A thick line"
+              "say": "showed around six"
             }
           ]
         },
@@ -1845,7 +1870,7 @@
           "span": [
             0.0,
             {
-              "say": "A thick line"
+              "say": "showed around six"
             }
           ]
         },
@@ -1860,10 +1885,10 @@
           ],
           "span": [
             {
-              "say": "A thick line"
+              "say": "showed around six"
             },
             {
-              "say": "Then the ink stops"
+              "say": "American military chiefs"
             }
           ]
         },
@@ -1872,10 +1897,10 @@
           "camera": "c6_s21",
           "span": [
             {
-              "say": "A thick line"
+              "say": "showed around six"
             },
             {
-              "say": "Then the ink stops"
+              "say": "American military chiefs"
             }
           ],
           "marks": [
@@ -1887,7 +1912,7 @@
                 445
               ],
               "start": {
-                "say": "By July"
+                "say": "by July"
               },
               "kind": "highlight",
               "grow": 0.35,
@@ -1903,10 +1928,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "A thick line"
+              "say": "showed around six"
             },
             {
-              "say": "Then the ink stops"
+              "say": "American military chiefs"
             }
           ],
           "y": 0.36,
@@ -1919,11 +1944,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "PEAK PROJECTION (1963)",
+              "text": "JCS CHART · 11 MAY 1963",
               "style": "accent"
             },
             {
-              "text": "May: ~6,000 · July dashed target: 8,500",
+              "text": "~6,000 by April · 8,500 projected by 1 July",
               "style": "body"
             }
           ]
@@ -1939,10 +1964,10 @@
           "size": 22,
           "span": [
             {
-              "say": "A thick line"
+              "say": "showed around six"
             },
             {
-              "say": "Then the ink stops"
+              "say": "American military chiefs"
             }
           ]
         },
@@ -1957,10 +1982,10 @@
           ],
           "span": [
             {
-              "say": "Then the ink stops"
+              "say": "American military chiefs"
             },
             {
-              "say": "If night defense"
+              "say": "But counting completed"
             }
           ]
         },
@@ -1968,10 +1993,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Then the ink stops"
+              "say": "American military chiefs"
             },
             {
-              "say": "If night defense"
+              "say": "But counting completed"
             }
           ],
           "y": 0.22,
@@ -1984,11 +2009,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "LATE 1963 – 1964 GRID",
+              "text": "JCS REPORT · 11 MAY 1963",
               "style": "accent"
             },
             {
-              "text": "Blank — reporting ceased",
+              "text": "\"< 0.2% overrun\" (fewer than two-tenths of 1%)",
               "style": "body"
             }
           ]
@@ -2004,10 +2029,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Then the ink stops"
+              "say": "American military chiefs"
             },
             {
-              "say": "If night defense"
+              "say": "But counting completed"
             }
           ]
         },
@@ -2020,10 +2045,10 @@
           "push": -0.02,
           "span": [
             {
-              "say": "If night defense"
+              "say": "But counting completed"
             },
             {
-              "say": "something else entirely",
+              "say": "living behind them",
               "plus": 0.1
             }
           ]
@@ -2032,10 +2057,10 @@
           "fx": "FX-09",
           "span": [
             {
-              "say": "If night defense"
+              "say": "But counting completed"
             },
             {
-              "say": "something else entirely",
+              "say": "living behind them",
               "plus": 0.1
             }
           ],
@@ -2049,7 +2074,7 @@
           "panel": true,
           "lines": [
             {
-              "text": "What were those booming charts actually measuring?",
+              "text": "What did rising completion counts actually measure?",
               "style": "title"
             }
           ]
@@ -2065,10 +2090,10 @@
           "size": 22,
           "span": [
             {
-              "say": "If night defense"
+              "say": "But counting completed"
             },
             {
-              "say": "something else entirely",
+              "say": "living behind them",
               "plus": 0.1
             }
           ]
@@ -2084,7 +2109,7 @@
           ],
           "span": [
             {
-              "say": "something else entirely",
+              "say": "living behind them",
               "plus": 0.1
             },
             "end"
@@ -2101,7 +2126,7 @@
           "size": 22,
           "span": [
             {
-              "say": "something else entirely",
+              "say": "living behind them",
               "plus": 0.1
             },
             "end"
@@ -2129,7 +2154,7 @@
         "continue": true,
         "from": 0.0,
         "until": {
-          "say": "something else entirely",
+          "say": "living behind them",
           "plus": 0.1
         },
         "below_db": 4,
@@ -2202,7 +2227,7 @@
           "span": [
             0.0,
             {
-              "say": "Yet a White House memo"
+              "say": "White House adviser"
             }
           ]
         },
@@ -2218,7 +2243,7 @@
           "span": [
             0.0,
             {
-              "say": "Yet a White House memo"
+              "say": "White House adviser"
             }
           ]
         },
@@ -2228,10 +2253,10 @@
           "picture": "EP03-VA25G-FRAMED",
           "span": [
             {
-              "say": "Yet a White House memo"
+              "say": "White House adviser"
             },
             {
-              "say": "General Trần Văn Đôn"
+              "say": "South Vietnamese General"
             }
           ]
         },
@@ -2239,10 +2264,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Yet a White House memo"
+              "say": "White House adviser"
             },
             {
-              "say": "General Trần Văn Đôn"
+              "say": "South Vietnamese General"
             }
           ],
           "y": 0.22,
@@ -2275,10 +2300,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Yet a White House memo"
+              "say": "White House adviser"
             },
             {
-              "say": "General Trần Văn Đôn"
+              "say": "South Vietnamese General"
             }
           ]
         },
@@ -2291,10 +2316,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "General Trần Văn Đôn"
+              "say": "South Vietnamese General"
             },
             {
-              "say": "Second, new post-coup"
+              "say": "Forrestal added"
             }
           ]
         },
@@ -2302,10 +2327,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "General Trần Văn Đôn"
+              "say": "South Vietnamese General"
             },
             {
-              "say": "Second, new post-coup"
+              "say": "Forrestal added"
             }
           ],
           "y": 0.18,
@@ -2318,11 +2343,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "GEN. TRẦN VĂN ĐÔN · DEC 7, 1963",
+              "text": "GEN. TRẦN VĂN ĐÔN · 7 DEC 1963",
               "style": "accent"
             },
             {
-              "text": "\"Utterly useless... forced labor\" for funds",
+              "text": "Forced labor built impractical hamlets for funds",
               "style": "body"
             }
           ]
@@ -2338,10 +2363,10 @@
           "size": 22,
           "span": [
             {
-              "say": "General Trần Văn Đôn"
+              "say": "South Vietnamese General"
             },
             {
-              "say": "Second, new post-coup"
+              "say": "Forrestal added"
             }
           ]
         },
@@ -2351,10 +2376,10 @@
           "picture": "EP03-GFX05",
           "span": [
             {
-              "say": "Second, new post-coup"
+              "say": "Forrestal added"
             },
             {
-              "say": "Either way"
+              "say": "These explanations"
             }
           ]
         },
@@ -2369,10 +2394,10 @@
           "size": 20,
           "span": [
             {
-              "say": "Second, new post-coup"
+              "say": "Forrestal added"
             },
             {
-              "say": "Either way"
+              "say": "These explanations"
             }
           ]
         },
@@ -2385,7 +2410,7 @@
           "push": -0.02,
           "span": [
             {
-              "say": "Either way"
+              "say": "These explanations"
             },
             "end"
           ]
@@ -2401,7 +2426,7 @@
           "size": 22,
           "span": [
             {
-              "say": "Either way"
+              "say": "These explanations"
             },
             "end"
           ]
@@ -2421,7 +2446,7 @@
         {
           "id": "SFX-28",
           "at": {
-            "say": "Yet a White House memo"
+            "say": "White House adviser"
           }
         }
       ],
@@ -2487,7 +2512,7 @@
           "span": [
             0.0,
             {
-              "say": "What they found"
+              "say": "The new authorities"
             }
           ]
         },
@@ -2496,7 +2521,7 @@
           "span": [
             0.0,
             {
-              "say": "What they found"
+              "say": "The new authorities"
             }
           ],
           "y": 0.22,
@@ -2513,7 +2538,7 @@
               "style": "accent"
             },
             {
-              "text": "Generals unsealed province hamlet files",
+              "text": "Generals overthrew Diệm & program chief Nhu",
               "style": "body"
             }
           ]
@@ -2530,7 +2555,7 @@
           "span": [
             0.0,
             {
-              "say": "What they found"
+              "say": "The new authorities"
             }
           ]
         },
@@ -2545,10 +2570,10 @@
           "subtitle_top": 0.78,
           "span": [
             {
-              "say": "What they found"
+              "say": "The new authorities"
             },
             {
-              "say": "Kiên Giang province"
+              "say": "officials in Kiên Giang"
             }
           ],
           "window": [
@@ -2609,10 +2634,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "What they found"
+              "say": "The new authorities"
             },
             {
-              "say": "Kiên Giang province"
+              "say": "officials in Kiên Giang"
             }
           ],
           "y": 0.18,
@@ -2645,10 +2670,10 @@
           "size": 22,
           "span": [
             {
-              "say": "What they found"
+              "say": "The new authorities"
             },
             {
-              "say": "Kiên Giang province"
+              "say": "officials in Kiên Giang"
             }
           ]
         },
@@ -2661,10 +2686,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "Kiên Giang province"
+              "say": "officials in Kiên Giang"
             },
             {
-              "say": "Two weeks after"
+              "say": "A military review"
             }
           ]
         },
@@ -2672,10 +2697,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Kiên Giang province"
+              "say": "officials in Kiên Giang"
             },
             {
-              "say": "Two weeks after"
+              "say": "A military review"
             }
           ],
           "y": 0.18,
@@ -2688,11 +2713,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "KIÊN GIANG AUDIT · NOV 1963",
+              "text": "KIÊN GIANG REPORT · NOV 1963",
               "style": "accent"
             },
             {
-              "text": "\"Did not dare report true situation\"",
+              "text": "Acknowledged withholding unfavorable facts",
               "style": "body"
             }
           ]
@@ -2708,10 +2733,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Kiên Giang province"
+              "say": "officials in Kiên Giang"
             },
             {
-              "say": "Two weeks after"
+              "say": "A military review"
             }
           ]
         },
@@ -2721,7 +2746,7 @@
           "picture": "EP03-VA25C-FRAMED",
           "span": [
             {
-              "say": "Two weeks after"
+              "say": "A military review"
             },
             "end"
           ]
@@ -2730,7 +2755,7 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Two weeks after"
+              "say": "A military review"
             },
             "end"
           ],
@@ -2764,7 +2789,7 @@
           "size": 24,
           "span": [
             {
-              "say": "Two weeks after"
+              "say": "A military review"
             },
             "end"
           ]
@@ -2866,7 +2891,7 @@
           "span": [
             0.0,
             {
-              "say": "New rulers purged"
+              "say": "Many province chiefs"
             }
           ]
         },
@@ -2876,7 +2901,7 @@
           "span": [
             0.0,
             {
-              "say": "New rulers purged"
+              "say": "Many province chiefs"
             }
           ],
           "marks": [
@@ -2888,7 +2913,7 @@
                 2145
               ],
               "start": {
-                "say": "died with"
+                "say": "Diệm and Nhu"
               },
               "kind": "highlight",
               "grow": 0.35,
@@ -2912,7 +2937,7 @@
           "span": [
             0.0,
             {
-              "say": "New rulers purged"
+              "say": "Many province chiefs"
             }
           ]
         },
@@ -2922,10 +2947,10 @@
           "picture": "EP03-GFX06",
           "span": [
             {
-              "say": "New rulers purged"
+              "say": "Many province chiefs"
             },
             {
-              "say": "Long An alone"
+              "say": "Forrestal reported"
             }
           ]
         },
@@ -2940,10 +2965,10 @@
           "size": 20,
           "span": [
             {
-              "say": "New rulers purged"
+              "say": "Many province chiefs"
             },
             {
-              "say": "Long An alone"
+              "say": "Forrestal reported"
             }
           ]
         },
@@ -2958,10 +2983,10 @@
           "subtitle_top": 0.78,
           "span": [
             {
-              "say": "Long An alone"
+              "say": "Forrestal reported"
             },
             {
-              "say": "Below those shifting"
+              "say": "The new government"
             }
           ],
           "window": [
@@ -3175,10 +3200,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Long An alone"
+              "say": "Forrestal reported"
             },
             {
-              "say": "Below those shifting"
+              "say": "The new government"
             }
           ],
           "y": 0.18,
@@ -3211,10 +3236,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Long An alone"
+              "say": "Forrestal reported"
             },
             {
-              "say": "Below those shifting"
+              "say": "The new government"
             }
           ]
         },
@@ -3229,7 +3254,7 @@
           ],
           "span": [
             {
-              "say": "Below those shifting"
+              "say": "The new government"
             },
             "end"
           ]
@@ -3238,7 +3263,7 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Below those shifting"
+              "say": "The new government"
             },
             "end"
           ],
@@ -3252,11 +3277,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "FRUS IV/360 · DEC 1963",
+              "text": "FORRESTAL · FRUS IV/360 · DEC 1963",
               "style": "accent"
             },
             {
-              "text": "Junior officials froze waiting for orders",
+              "text": "Local officials left with little direction",
               "style": "body"
             }
           ]
@@ -3272,7 +3297,7 @@
           "size": 22,
           "span": [
             {
-              "say": "Below those shifting"
+              "say": "The new government"
             },
             "end"
           ]
@@ -3336,7 +3361,7 @@
           "span": [
             0.0,
             {
-              "say": "By March nineteen sixty-four"
+              "say": "In Bình Dương"
             }
           ],
           "window": [
@@ -3418,7 +3443,7 @@
           "span": [
             0.0,
             {
-              "say": "By March nineteen sixty-four"
+              "say": "In Bình Dương"
             }
           ],
           "y": 0.3,
@@ -3452,7 +3477,7 @@
           "span": [
             0.0,
             {
-              "say": "By March nineteen sixty-four"
+              "say": "In Bình Dương"
             }
           ]
         },
@@ -3465,10 +3490,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "By March nineteen sixty-four"
+              "say": "In Bình Dương"
             },
             {
-              "say": "Half-built forts"
+              "say": "American official Roger"
             }
           ]
         },
@@ -3476,10 +3501,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "By March nineteen sixty-four"
+              "say": "In Bình Dương"
             },
             {
-              "say": "Half-built forts"
+              "say": "American official Roger"
             }
           ],
           "y": 0.18,
@@ -3496,7 +3521,7 @@
               "style": "accent"
             },
             {
-              "text": "Militia disarmed over suspected disloyalty",
+              "text": "Authorities disarmed village guards they doubted",
               "style": "body"
             }
           ]
@@ -3512,10 +3537,10 @@
           "size": 22,
           "span": [
             {
-              "say": "By March nineteen sixty-four"
+              "say": "In Bình Dương"
             },
             {
-              "say": "Half-built forts"
+              "say": "American official Roger"
             }
           ]
         },
@@ -3528,10 +3553,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "Half-built forts"
+              "say": "American official Roger"
             },
             {
-              "say": "With defenses uneven"
+              "say": "But military reports"
             }
           ]
         },
@@ -3539,10 +3564,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Half-built forts"
+              "say": "American official Roger"
             },
             {
-              "say": "With defenses uneven"
+              "say": "But military reports"
             }
           ],
           "y": 0.18,
@@ -3555,11 +3580,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "ROGER HILSMAN · 14 MAR 1964",
+              "text": "ROGER HILSMAN · MAR 1964",
               "style": "accent"
             },
             {
-              "text": "\"Little Dienbienphus... arms depots\"",
+              "text": "Surrounded posts like Dien Bien Phu (1954) → arms risk",
               "style": "body"
             }
           ]
@@ -3575,10 +3600,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Half-built forts"
+              "say": "American official Roger"
             },
             {
-              "say": "With defenses uneven"
+              "say": "But military reports"
             }
           ]
         },
@@ -3593,7 +3618,7 @@
           ],
           "span": [
             {
-              "say": "With defenses uneven"
+              "say": "But military reports"
             },
             "end"
           ]
@@ -3602,7 +3627,7 @@
           "fx": "FX-09",
           "span": [
             {
-              "say": "With defenses uneven"
+              "say": "But military reports"
             },
             "end"
           ],
@@ -3616,7 +3641,7 @@
           "panel": true,
           "lines": [
             {
-              "text": "How did villagers themselves respond?",
+              "text": "What views did rural families hold?",
               "style": "title"
             }
           ]
@@ -3632,7 +3657,7 @@
           "size": 22,
           "span": [
             {
-              "say": "With defenses uneven"
+              "say": "But military reports"
             },
             "end"
           ]
@@ -3694,7 +3719,7 @@
           "span": [
             0.0,
             {
-              "say": "According to those interviews"
+              "say": "In the safest"
             }
           ]
         },
@@ -3703,7 +3728,7 @@
           "span": [
             0.0,
             {
-              "say": "According to those interviews"
+              "say": "In the safest"
             }
           ],
           "y": 0.18,
@@ -3720,7 +3745,7 @@
               "style": "accent"
             },
             {
-              "text": "1,250 families interviewed in Long An · Secure hamlets leaned GVN",
+              "text": "1,250 families · Summarized by Hilsman",
               "style": "body"
             }
           ]
@@ -3737,7 +3762,7 @@
           "span": [
             0.0,
             {
-              "say": "According to those interviews"
+              "say": "In the safest"
             }
           ]
         },
@@ -3747,10 +3772,10 @@
           "picture": "EP03-GFX07",
           "span": [
             {
-              "say": "According to those interviews"
+              "say": "In the safest"
             },
             {
-              "say": "The remaining twenty-five percent"
+              "say": "The other twenty-five"
             }
           ]
         },
@@ -3765,10 +3790,10 @@
           "size": 20,
           "span": [
             {
-              "say": "According to those interviews"
+              "say": "In the safest"
             },
             {
-              "say": "The remaining twenty-five percent"
+              "say": "The other twenty-five"
             }
           ]
         },
@@ -3781,10 +3806,10 @@
           "push": -0.01,
           "span": [
             {
-              "say": "The remaining twenty-five percent"
+              "say": "The other twenty-five"
             },
             {
-              "say": "no answer at all",
+              "say": "gave no answer",
               "plus": 0.1
             }
           ]
@@ -3800,10 +3825,10 @@
           "size": 22,
           "span": [
             {
-              "say": "The remaining twenty-five percent"
+              "say": "The other twenty-five"
             },
             {
-              "say": "no answer at all",
+              "say": "gave no answer",
               "plus": 0.1
             }
           ]
@@ -3817,7 +3842,7 @@
           "push": 0.01,
           "span": [
             {
-              "say": "no answer at all",
+              "say": "gave no answer",
               "plus": 0.1
             },
             "end"
@@ -3834,7 +3859,7 @@
           "size": 22,
           "span": [
             {
-              "say": "no answer at all",
+              "say": "gave no answer",
               "plus": 0.1
             },
             "end"
@@ -3857,7 +3882,7 @@
         "id": "BGM-21b",
         "from": 0.0,
         "until": {
-          "say": "no answer at all",
+          "say": "gave no answer",
           "plus": 0.1
         },
         "below_db": 6,
@@ -3930,7 +3955,7 @@
           "span": [
             0.0,
             {
-              "say": "Reality swung"
+              "say": "But the conflict"
             }
           ]
         },
@@ -3946,7 +3971,7 @@
           "span": [
             0.0,
             {
-              "say": "Reality swung"
+              "say": "But the conflict"
             }
           ]
         },
@@ -3961,10 +3986,10 @@
           ],
           "span": [
             {
-              "say": "Reality swung"
+              "say": "But the conflict"
             },
             {
-              "say": "One flagship village"
+              "say": "North of Saigon"
             }
           ]
         },
@@ -3972,10 +3997,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Reality swung"
+              "say": "But the conflict"
             },
             {
-              "say": "One flagship village"
+              "say": "North of Saigon"
             }
           ],
           "y": 0.18,
@@ -3992,7 +4017,7 @@
               "style": "accent"
             },
             {
-              "text": "Phước Ngươn B fell (Apr) · Artillery 10x · Airstrikes 3x",
+              "text": "Sóc Trăng–Bạc Liêu rural zones: Artillery 10x · Air 3x",
               "style": "body"
             }
           ]
@@ -4008,10 +4033,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Reality swung"
+              "say": "But the conflict"
             },
             {
-              "say": "One flagship village"
+              "say": "North of Saigon"
             }
           ]
         },
@@ -4021,7 +4046,7 @@
           "picture": "EP03-VA38-FRAMED",
           "span": [
             {
-              "say": "One flagship village"
+              "say": "North of Saigon"
             },
             "end"
           ]
@@ -4030,7 +4055,7 @@
           "fx": "FX-09",
           "span": [
             {
-              "say": "One flagship village"
+              "say": "North of Saigon"
             },
             "end"
           ],
@@ -4044,7 +4069,7 @@
           "panel": true,
           "lines": [
             {
-              "text": "Could a new name and firepower hold a model hamlet?",
+              "text": "Could reorganization and firepower hold a showcase village?",
               "style": "title"
             }
           ]
@@ -4060,7 +4085,7 @@
           "size": 24,
           "span": [
             {
-              "say": "One flagship village"
+              "say": "North of Saigon"
             },
             "end"
           ]
@@ -4080,7 +4105,7 @@
         {
           "id": "SFX-14",
           "at": {
-            "say": "Reality swung"
+            "say": "But the conflict"
           },
           "seconds": 3.5,
           "fade": [
@@ -4151,7 +4176,7 @@
           "span": [
             0.0,
             {
-              "say": "Starting in May"
+              "say": "According to a Vietnamese"
             }
           ],
           "window": [
@@ -4202,7 +4227,7 @@
               "lon": 106.58,
               "lat": 11.17,
               "radius_km": 12,
-              "label": "201 FAMILIES",
+              "label": "SHOWCASE HAMLET",
               "colour": [
                 214,
                 168,
@@ -4336,7 +4361,7 @@
           "span": [
             0.0,
             {
-              "say": "Starting in May"
+              "say": "According to a Vietnamese"
             }
           ],
           "y": 0.18,
@@ -4349,11 +4374,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "REGION 2 · BẾN TƯỢNG",
+              "text": "REGION 2 · BẾN TƯỢNG (BÌNH DƯƠNG)",
               "style": "accent"
             },
             {
-              "text": "Model hamlet · 201 families since Mar 1962",
+              "text": "Showcase hamlet · Families relocated since 1962",
               "style": "body"
             }
           ]
@@ -4370,7 +4395,7 @@
           "span": [
             0.0,
             {
-              "say": "Starting in May"
+              "say": "According to a Vietnamese"
             }
           ]
         },
@@ -4383,10 +4408,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "Starting in May"
+              "say": "According to a Vietnamese"
             },
             {
-              "say": "Fighters seized weapons"
+              "say": "The study describes"
             }
           ]
         },
@@ -4397,31 +4422,31 @@
           "entries": [
             [
               "May 1964",
-              "Rebels & residents attack wire"
+              "92-day campaign begins"
             ],
             [
               "August",
-              "Open trial inside hamlet"
+              "Public trial of chief"
             ],
             [
               "September",
-              "92-day siege ends"
+              "Families dismantle & return"
             ]
           ],
           "cursor": [
             {
-              "say": "Starting in May"
+              "say": "According to a Vietnamese"
             },
             {
-              "say": "Fighters seized weapons"
+              "say": "The study describes"
             }
           ],
           "span": [
             {
-              "say": "Starting in May"
+              "say": "According to a Vietnamese"
             },
             {
-              "say": "Fighters seized weapons"
+              "say": "The study describes"
             }
           ]
         },
@@ -4436,10 +4461,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Starting in May"
+              "say": "According to a Vietnamese"
             },
             {
-              "say": "Fighters seized weapons"
+              "say": "The study describes"
             }
           ]
         },
@@ -4452,10 +4477,10 @@
           "push": 0.01,
           "span": [
             {
-              "say": "Fighters seized weapons"
+              "say": "The study describes"
             },
             {
-              "say": "forcing generals"
+              "say": "A South Vietnamese general"
             }
           ]
         },
@@ -4463,10 +4488,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "Fighters seized weapons"
+              "say": "The study describes"
             },
             {
-              "say": "forcing generals"
+              "say": "A South Vietnamese general"
             }
           ],
           "y": 0.18,
@@ -4483,7 +4508,7 @@
               "style": "accent"
             },
             {
-              "text": "Weapons seized inside · Open community trial",
+              "text": "Weapons seized from guards · Public trial in Aug",
               "style": "body"
             }
           ]
@@ -4499,10 +4524,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Fighters seized weapons"
+              "say": "The study describes"
             },
             {
-              "say": "forcing generals"
+              "say": "A South Vietnamese general"
             }
           ]
         },
@@ -4517,10 +4542,10 @@
           ],
           "span": [
             {
-              "say": "forcing generals"
+              "say": "A South Vietnamese general"
             },
             {
-              "say": "When those ninety-two days"
+              "say": "By late September"
             }
           ]
         },
@@ -4528,10 +4553,10 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "forcing generals"
+              "say": "A South Vietnamese general"
             },
             {
-              "say": "When those ninety-two days"
+              "say": "By late September"
             }
           ],
           "y": 0.18,
@@ -4548,7 +4573,7 @@
               "style": "accent"
             },
             {
-              "text": "Generals & province chief flew in — perimeter failed",
+              "text": "A general & province chief flew in — failed to hold",
               "style": "body"
             }
           ]
@@ -4564,10 +4589,10 @@
           "size": 22,
           "span": [
             {
-              "say": "forcing generals"
+              "say": "A South Vietnamese general"
             },
             {
-              "say": "When those ninety-two days"
+              "say": "By late September"
             }
           ]
         },
@@ -4582,7 +4607,7 @@
           ],
           "span": [
             {
-              "say": "When those ninety-two days"
+              "say": "By late September"
             },
             "end"
           ]
@@ -4591,7 +4616,7 @@
           "fx": "FX-07",
           "span": [
             {
-              "say": "When those ninety-two days"
+              "say": "By late September"
             },
             "end"
           ],
@@ -4609,7 +4634,7 @@
               "style": "accent"
             },
             {
-              "text": "> 85 of 201 families returned to old hamlets · 40–50 stayed",
+              "text": "Families dismantled roofs & returned to former homes",
               "style": "body"
             }
           ]
@@ -4625,7 +4650,7 @@
           "size": 22,
           "span": [
             {
-              "say": "When those ninety-two days"
+              "say": "By late September"
             },
             "end"
           ]
@@ -4740,7 +4765,7 @@
           "span": [
             0.0,
             {
-              "say": "Vietnamese revolutionary"
+              "say": "Vietnamese official histories"
             }
           ],
           "window": [
@@ -4905,7 +4930,7 @@
           "span": [
             0.0,
             {
-              "say": "Vietnamese revolutionary"
+              "say": "Vietnamese official histories"
             }
           ],
           "y": 0.18,
@@ -4939,7 +4964,7 @@
           "span": [
             0.0,
             {
-              "say": "Vietnamese revolutionary"
+              "say": "Vietnamese official histories"
             }
           ]
         },
@@ -4949,10 +4974,10 @@
           "picture": "EP03-GFX09",
           "span": [
             {
-              "say": "Vietnamese revolutionary"
+              "say": "Vietnamese official histories"
             },
             {
-              "say": "Rapid expansion"
+              "say": "The program had failed"
             }
           ]
         },
@@ -4967,10 +4992,10 @@
           "size": 20,
           "span": [
             {
-              "say": "Vietnamese revolutionary"
+              "say": "Vietnamese official histories"
             },
             {
-              "say": "Rapid expansion"
+              "say": "The program had failed"
             }
           ]
         },
@@ -4985,10 +5010,10 @@
           ],
           "span": [
             {
-              "say": "Rapid expansion"
+              "say": "The program had failed"
             },
             {
-              "say": "On whether the strategy"
+              "say": "Yet the analysts"
             }
           ]
         },
@@ -5003,10 +5028,10 @@
           "size": 22,
           "span": [
             {
-              "say": "Rapid expansion"
+              "say": "The program had failed"
             },
             {
-              "say": "On whether the strategy"
+              "say": "Yet the analysts"
             }
           ]
         },
@@ -5021,7 +5046,7 @@
           ],
           "span": [
             {
-              "say": "On whether the strategy"
+              "say": "Yet the analysts"
             },
             {
               "say": "case not proved",
@@ -5041,7 +5066,7 @@
           "dim": 0.65,
           "span": [
             {
-              "say": "On whether the strategy"
+              "say": "Yet the analysts"
             },
             {
               "say": "case not proved",
@@ -5054,7 +5079,7 @@
           "camera": "c14_s57",
           "span": [
             {
-              "say": "On whether the strategy"
+              "say": "Yet the analysts"
             },
             {
               "say": "case not proved",
@@ -5093,7 +5118,7 @@
           "size": 22,
           "span": [
             {
-              "say": "On whether the strategy"
+              "say": "Yet the analysts"
             },
             {
               "say": "case not proved",
@@ -5276,7 +5301,7 @@
           "span": [
             0.0,
             {
-              "say": "This episode showed"
+              "say": "Episode One explains"
             }
           ]
         },
@@ -5285,7 +5310,7 @@
           "span": [
             0.0,
             {
-              "say": "This episode showed"
+              "say": "Episode One explains"
             }
           ],
           "y": 0.18,
@@ -5298,11 +5323,11 @@
           "panel": true,
           "lines": [
             {
-              "text": "DAY vs. NIGHT",
+              "text": "WHO CONTROLLED THE VILLAGE?",
               "style": "accent"
             },
             {
-              "text": "Barbed wire holds maps by noon, not villages after dark",
+              "text": "Holding a village ≠ Winning its support",
               "style": "body"
             }
           ]
@@ -5319,7 +5344,7 @@
           "span": [
             0.0,
             {
-              "say": "This episode showed"
+              "say": "Episode One explains"
             }
           ]
         },
@@ -5329,10 +5354,10 @@
           "picture": "EP03-GFX10",
           "span": [
             {
-              "say": "This episode showed"
+              "say": "Episode One explains"
             },
             {
-              "say": "live inside them",
+              "say": "inside the wire",
               "plus": 2.0
             }
           ]
@@ -5348,10 +5373,10 @@
           "size": 20,
           "span": [
             {
-              "say": "This episode showed"
+              "say": "Episode One explains"
             },
             {
-              "say": "live inside them",
+              "say": "inside the wire",
               "plus": 2.0
             }
           ]
@@ -5362,11 +5387,11 @@
           "picture": "EP03-SOURCES",
           "span": [
             {
-              "say": "live inside them",
+              "say": "inside the wire",
               "plus": 2.0
             },
             {
-              "say": "live inside them",
+              "say": "inside the wire",
               "plus": 12.0
             }
           ]
@@ -5382,11 +5407,11 @@
           "size": 20,
           "span": [
             {
-              "say": "live inside them",
+              "say": "inside the wire",
               "plus": 2.0
             },
             {
-              "say": "live inside them",
+              "say": "inside the wire",
               "plus": 12.0
             }
           ]
@@ -5397,7 +5422,7 @@
           "picture": "EP03-END",
           "span": [
             {
-              "say": "live inside them",
+              "say": "inside the wire",
               "plus": 12.0
             },
             "end"
@@ -5414,7 +5439,7 @@
           "size": 20,
           "span": [
             {
-              "say": "live inside them",
+              "say": "inside the wire",
               "plus": 12.0
             },
             "end"
@@ -5426,7 +5451,7 @@
           "id": "SFX-25",
           "at": 0,
           "until": {
-            "say": "live inside them",
+            "say": "inside the wire",
             "plus": 21.8
           },
           "loop": true,
@@ -5440,7 +5465,7 @@
         "id": "BGM-11",
         "from": 0.0,
         "until": {
-          "say": "live inside them",
+          "say": "inside the wire",
           "plus": 19.0
         },
         "below_db": 4,

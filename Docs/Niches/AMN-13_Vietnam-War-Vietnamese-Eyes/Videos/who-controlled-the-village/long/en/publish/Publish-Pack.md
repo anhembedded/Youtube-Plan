@@ -2,11 +2,11 @@
 
 <!-- SCHEMA: PUBLISH_PACK_V1 -->
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`, `VP-021_en`)
-- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — `D-163`)
+- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — `D-163`, ước tính cơ sở `8:35` @ `144.0 WPM` đo thực tế / `9:03` theo *audio dry-run*, chờ thu âm lại `VP-021_en` & chốt sau `HG-2`)
 - **Track & Ngôn ngữ:** `Track EN (Channel/)` · Tiếng Anh (English)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày chuẩn bị:** 2026-11-26
-- **Tệp video khóa phiên bản:** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`sha256_12: b52cb24a940c`, `16,565` frames, `552.167 s` / `9:12.17`, `198,413,280` bytes, `-14.5 LUFS`, `-1.1 dBTP`, `0` `c2pa`) · Phụ đề rời: `produce/VP-021_en/build/who-controlled-the-village_CC_youtube.srt`
+- **Ngày chuẩn bị:** 2026-11-27
+- **Tệp video khóa phiên bản:** *(Bản cũ `VP-021_en` `552.167 s` đang chờ thu âm lại 15 khối `Pass F+` & dựng lại)*
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---
@@ -55,21 +55,21 @@ Saigon Controlled the Day. Not the Night.
 
 In late 1963, South Vietnam's U.S.-backed government appeared to hold Long An province by day, reporting 219 completed Strategic Hamlets just south of Saigon. Two months later, a new estimate found only about 45 still met program standards—while hamlets attacked across the province had fallen from 77 in June to 27 in November because, U.S. official Earl Young argued, so few remained worth attacking. Drawing on declassified U.S. State and Defense records, South Vietnamese archive files from National Archives Center II, and Vietnamese historical studies, this episode examines who actually controlled rural villages when darkness fell.
 
-CHAPTERS
-0:00 - Daylight Gates, Nighttime Collapse
-0:52 - The After-Dark Relief Order
-1:29 - Ten to Twelve Farmers at the Fence
-2:05 - Three Stages Inside the Wire (77 to 27)
-2:45 - The 8,500-Hamlet Chart and the Blank Grid
-3:21 - Paper Incentives vs. Ground Reality
-4:06 - November 1963: Saigon's Own Archives Open
-4:48 - Governor Purges and Command Paralysis
-5:34 - Uneven Breakdown: An Giang to Bình Dương
-6:04 - 1,250 Families in Long An (75% / 25%)
-6:35 - New Life Hamlets and the 1964 Escalation
-7:06 - 92 Days at Bến Tượng
-7:48 - From Saigon Belts to "Case Not Proved"
-8:30 - Night vs. Daylight & Selected Sources
+CHAPTERS *(cập nhật lại theo timeline Pass F+ @144 WPM đo thực tế; khớp chính xác lần cuối theo waveform thu âm)*
+0:00 - Daytime Gates, Nighttime Collapse
+0:30 - The After-Dark Relief Order
+1:03 - Behind the Fences
+1:35 - Fewer Attacks, Less Security (77 to 27)
+2:10 - What Washington Saw (May 1963 Chart)
+2:43 - More Than One Explanation
+3:24 - Saigon's Own November 1963 Audit
+4:03 - Leadership Without Direction
+4:38 - Different Places, Different Outcomes
+5:20 - What the Long An Families Said
+5:53 - New Life Hamlets and 1964
+6:25 - Returning Home at Bến Tượng
+7:09 - "Case Not Proved"
+7:54 - Holding a Village vs. Winning Support & Sources
 
 SOURCES & RESEARCH
 
@@ -114,9 +114,9 @@ Full citations and scope limits are in the Episode Research Notes in the descrip
 ---
 
 ## 5. Bộ 3 Thumbnail A/B/C `16:9` (`1920×1080`)
-- `photo-set/thumbnail_1.jpg` (`thumbnail_16x9.jpg` — Slot A · Packaging B): Chia đôi khung hình: bên trái cổng kiểm soát ban ngày tại Long An (`VA-25k`), bên phải hàng rào/chòi canh phủ bóng tối (`VA-24b` / `VA-17e`), chữ lớn `DAY: 219 / NIGHT: 45` (`1963–1964`), chừa trống hoàn toàn góc phải dưới cho tem thời lượng.
-- `photo-set/thumbnail_2.jpg` (Slot B · Packaging A): Bản đồ cửa ngõ Sài Gòn – Long An ghép thẻ số `219 → 45` trên nền hàng rào kẽm gai/vọng gác lưu trữ (`VA-24b`), chữ đồng `#D6A84E` trên nền than `#0F1216`.
-- `photo-set/thumbnail_3.jpg` (Slot C · Biểu đồ giấy): Đường cong biểu đồ `Pentagon Papers` (`VA-35`) phóng lên `8,500` cạnh phần lưới trắng bỏ trống, chữ ngắn `8,500 ON PAPER`.
+- `photo-set/thumbnail_1.jpg` (`thumbnail_16x9.jpg` — Slot A · Packaging B): Chia đôi khung hình: bên trái cổng kiểm soát ban ngày tại Long An (`VA-25k`), bên phải hàng rào/chòi canh phủ bóng tối (`VA-24b` / `VA-17e`), **bắt buộc ghi rõ phạm vi địa bàn `LONG AN · LATE 1963` cùng `DAY: 219 / NIGHT: ~45`** để tiêu đề `"Saigon Controlled the Day. Not the Night."` không ngầm ám chỉ tình trạng đồng loạt toàn miền Nam; chừa trống hoàn toàn góc phải dưới cho tem thời lượng.
+- `photo-set/thumbnail_2.jpg` (Slot B · Packaging A): Bản đồ cửa ngõ Sài Gòn – Long An (`LONG AN PROVINCE`) ghép thẻ số `219 → ~45` trên nền hàng rào kẽm gai/vọng gác lưu trữ (`VA-24b`), chữ đồng `#D6A84E` trên nền than `#0F1216`.
+- `photo-set/thumbnail_3.jpg` (Slot C · Biểu đồ giấy): Đường cong biểu đồ `Pentagon Papers` (`VA-35`) phóng lên `8,500` dự phóng tháng 7/1963 (`< 0.2% overrun` JCS 11/5/1963), chữ ngắn `8,500 ON PAPER`.
 
 ## 6. CTA & Màn hình kết (`Series §0.6`)
 - **Selected Sources Card (`~10 s` trước End Screen):** `EP03_selected-sources.png` — tóm tắt 4 trụ cột tài liệu (`FRUS`, `Pentagon Papers`, `TTLTQG II via Vietnamese Scholarship`, `NARA Films & Signal Corps`).
