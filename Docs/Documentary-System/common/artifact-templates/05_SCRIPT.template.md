@@ -24,12 +24,12 @@
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **Pass A: Structure, Loops & Evidence** | Khớp 100% Beat Sheet (`04`), thực thi các mốc `[OPEN-Q#]` / `[RE-HOOK]` / `[PAYOFF-Q#]` và gắn mã `[F/I/H/U]` | [số từ] | — | {{DATE}} | [ghi chú] |
 | **Pass B: Conversational Tension** | Chuyển sang giọng kể giàu sức căng tự nhiên (*smart-friend tone*), cài `Niche-Adaptive Storytelling Fuel (SF-n)` và `Spoken Alias` (ưu tiên `≤ 5 từ`, linh hoạt theo độ rõ) cho `[I-n]` | [số từ] | — | {{DATE}} | [ghi chú] |
-| **Pass C: Compression & `S/M/L` Rhythm** | Nén câu theo `ACTIVE_SCRIPT_PROFILE`, trộn câu ngắn `S (≤7 từ)` phá chuỗi câu `M/L` (`≤3` câu cùng nhóm liên tiếp), kiểm `check_narration.py` | [số từ] | [WPM] | {{DATE}} | [ghi chú] |
+| **Pass C: Compression & `S/M/L` Rhythm** | Nén câu theo `ACTIVE_SCRIPT_PROFILE`, đối chiếu nhịp theo Blueprint và ngách, kiểm `check_narration.py` | [số từ] | [WPM] | {{DATE}} | [ghi chú] |
 
 - **Tổng số từ bản hoàn thiện:** `[số từ]`
-- **Thời lượng đọc dự kiến (`words ÷ WPM + khoảng lặng`):** `[phút:giây]` (so với thời lượng mục tiêu của `04`; thời lượng `SEQ-05` / `PHASE-4` sau Epiphany = `[XXs]`)
-- **Tốc độ đọc tham chiếu (WPM):** `[WPM]` (Short: VI `150–170` / EN `160–180`; Long: VI `120–145` / EN `130–155`, ưu tiên tốc độ đo thực tế của giọng ngách)
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `[Dán chuỗi độ dài câu và xác nhận 0 lỗi REVIEW / 0 chuỗi > 3 câu M hoặc L liên tiếp]`
+- **Thời lượng dự kiến:** [Ghi giây lời và giây không đọc từng beat theo AA-23. So với cửa sổ và VO khả dụng của `04`. Tách số đo nếu đã có giọng.]
+- **Tốc độ đọc tham chiếu:** [Ngôn ngữ, đơn vị/phút, cơ sở effective hay articulation, nguồn hoặc giọng đo.]
+- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** [Dán kết quả, giải thích cảnh báo và xử lý các lỗi ảnh hưởng cách hiểu hoặc yêu cầu ngách.]
 
 ---
 
@@ -85,4 +85,3 @@
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
 - [ ] `[QG5-CRIT-9]`: Narration screening is reviewed. The script realizes the approved opening, progression, niche voice and cadence, with actual clarity issues resolved.
 - [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): First-time listener & fidelity audit against `AA-01`..`AA-24` (`GUIDE_VOICEOVER_WRITING.md` §2b, calibrated to `01_EDITORIAL_DIRECTION.md` §1.1 `Audience Contract`) is logged in `05_SCRIPT.md` §2b with exact-match Pass Log parity (`AA-22`), reconciled per-beat spoken runtime (`AA-23`), specific `Beat/Sentence` findings and `High` / `Medium` / `Low` severities; `0` unresolved `High` gaps remain, and `AA-07`/`AA-24` visual/end-screen demands are handed explicitly to Layer 6 (`06_VISUAL_STORYBOARD.md`).
-- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): First-time listener & fidelity audit against `AA-01`..`AA-24` (`GUIDE_VOICEOVER_WRITING.md` §2b) is logged in `§2b` with exact-match Pass Log parity (`AA-22`), reconciled per-beat runtime (`AA-23`), concrete `Beat/Sentence` citations and `High`/`Medium`/`Low` severities; `0` unresolved `High` gaps remain and `AA-07`/`AA-24` visual/end-screen demands are handed to Layer 6.

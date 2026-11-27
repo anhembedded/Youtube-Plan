@@ -19,7 +19,7 @@ You are the Documentary Scriptwriter and voice director. Turn the Beat Sheet and
 - Build `05b_VOICE_PRODUCTION.md` with clean TTS delivery tags, exact `video-retime` silence notes, and a 100% phonetic pronunciation glossary.
 
 ## INPUTS (read & bind before acting)
-1. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Sequence Map and 8-column Beat Sheet (`Beat ID`, `Duration`, `Loop State`, `Evidence/Fuel Codes`, `Visual Anchor`).
+1. `[format]/04_STORY_ARCHITECTURE.md` (`QG-4 PASS`): Sequence Map and eight-column Beat Sheet with provisional language-specific VO budgets, required audience context and counter-evidence, claim/relationship limits, and visual anchors.
 2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `🔴 HG-1`): locked packaging bridge, creative direction, planned progression and payoff, voice and listening intent, and CTA plan.
 3. `01_EDITORIAL_DIRECTION.md` (`Audience Contract` §1.1 + `Mandatory Counter-Evidence` §5): `Channel/Subject Familiarity`, `Prior Knowledge Floor/Ceiling`, `Language Accessibility`, and `Standalone Requirement`.
 4. `02_SOURCE_DOSSIER.md` (passed `QG-2` / bounded `CONDITIONAL PASS`): frozen ledger `F-n`, `I-n`, `H-n`, `U-n` (honoring **Entailment Status**, **Scope Boundary**, **Evidence Limitation**, and **Quantitative Scope**), clarity-first **Spoken Attribution Aliases** (preferred `<= 5 words`, flexible when needed for precision), and **Sub-table 2.1 Niche-Adaptive Storytelling Fuel (`SF-n`, quotes optional)**.
@@ -81,7 +81,7 @@ Declare `ACTIVE_SCRIPT_PROFILE` at the top of `05_SCRIPT.md` and **ignore the in
    - Identify where public source labels, the Selected Sources card, and draft `Episode-Research-Notes.md` (if required by the niche) connect to the script.
    - Carry the Blueprint's CTA into the ending where spoken, or record the text-only or omitted treatment for Layer 6.
 1. **Step 1 — Pass A: Structure, Open Loops & Evidence Placement:**
-   - Map every beat (`B01`..`Bnn`) from `04_STORY_ARCHITECTURE.md` into scene/beat blocks.
+   - Map every beat (`B01`..`Bnn`) from `04_STORY_ARCHITECTURE.md` into scene/beat blocks. Preserve relationships, attribution and boundaries. Deliver assigned prerequisites and counter-evidence in narration or the explicitly assigned visual treatment. Treat `N/A` / `NONE` as no loop. If essentials exceed budget, rebalance with Layer 4. For approved legacy rows without VO metadata, reconcile timing in the existing AA-23 audit without reopening approval solely to retrofit a field.
    - Insert all facts with exact tags (`[F-n]`, `[I-n]`, `[H-n]`, `[U-n]`) and verify that every `[OPEN-Q#]`, `[RE-HOOK]`, and `[PAYOFF-Q#]` from the Beat Sheet's `Loop State` column is structurally executed. Log Pass A word count.
 2. **Step 2 — Pass B: Conversational Tension & Spoken Aliases:**
    - Rewrite for the approved niche narrator and listening experience, using relevant, verified `SF-n` material.
@@ -90,8 +90,8 @@ Declare `ACTIVE_SCRIPT_PROFILE` at the top of `05_SCRIPT.md` and **ignore the in
 3. **Step 3 — Pass C: Compression, `S/M/L` Rhythm Contrast & Spoken Ear Check:**
    - Read the entire script aloud. Cut filler and enforce applicable approved sentence limits.
    - Run `.agents/skills/edit-narration/scripts/check_narration.py`. Inspect the sentence lengths and resolve clarity issues and applicable niche limit violations.
-   - Verify Vietnamese tone-mark acoustics (avoid stacked heavy/sharp tones that cause TTS glitches) and confirm estimated runtime (`words ÷ measured voice WPM + silence seconds`) fits `04_STORY_ARCHITECTURE.md`. Log Pass C word count and WPM.
-   - **Step 3b — Audience Assumption & Evidence-Fidelity Audit (`AA-01`..`AA-24`):** Re-read the drafted narration purely as a first-time listener (`GUIDE_VOICEOVER_WRITING.md` §2b), record concrete assumption/fidelity findings (`ID | Beat/Sentence | Finding | Severity | Resolution`) in `05_SCRIPT.md` §2b, reconcile **Per-Beat Spoken Runtime (`AA-23`)** against `04_STORY_ARCHITECTURE.md` (`words ÷ locked WPM + pause`), enforce **Exact-Match Pass Log parity (`AA-22`)**, fix all `High` issues—splitting early term/role orientation BEFORE climax beats—and preserve ledger truth (`[F/I/H/U]`).
+   - Check delivery and per-beat fit against the Layer 4 budget using D-160 `AA-23`. Use the declared counting unit, rate basis and non-VO intervals. Log the provisional estimate and any measured read separately.
+   - **Step 3b — Audience Assumption & Evidence-Fidelity Audit (`AA-01`..`AA-24`):** Re-read the drafted narration purely as a first-time listener (`GUIDE_VOICEOVER_WRITING.md` §2b), record concrete assumption/fidelity findings (`ID | Beat/Sentence | Finding | Severity | Resolution`) in `05_SCRIPT.md` §2b, reconcile **Per-Beat Spoken Runtime (`AA-23`)** against `04_STORY_ARCHITECTURE.md` using the canonical `AA-23` calculation, enforce **Exact-Match Pass Log parity (`AA-22`)**, fix all `High` issues—putting term or role orientation before its first use—and preserve ledger truth (`[F/I/H/U]`).
 4. **Step 4 — Build `05b_VOICE_PRODUCTION.md`:**
    - Configure voice parameters, compile the 100% phonetic pronunciation glossary (`[RULE-05-PRONUNCIATION]`), and generate copy-ready TTS text per beat with valid Eleven v4/v3 cues (`[RULE-05-AI-DELIVERY]`), stripping all `[F-n]` tags and logging exact `video-retime` silence seconds on separate lines.
    - run `.github/scripts/strip_voice_tags.py` to confirm zero forbidden tags.
@@ -132,4 +132,4 @@ Every test ID must evaluate to PASS with cited evidence:
 ## HANDOFF & BACKTRACK
 - **Forward:** at `QG-5` hand `05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` to the Visual Director for Layer 6 (`WORKFLOW_06_VISUAL_AND_SOUND.md`).
 - **If** the script reveals a gap in factual background or `Storytelling Fuel` → backtrack to Layer 2 (`QG-2`) to research and verify before writing.
-- **If** spoken pacing or post-climax tail reveals structural imbalances → backtrack to Layer 4 (`QG-4`) to rebalance beat windows.
+- **If** spoken pacing or the ending exposes a structural issue → backtrack to Layer 4 (`QG-4`) to rebalance beat windows.

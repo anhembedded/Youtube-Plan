@@ -28,3 +28,9 @@
 | 6. Góc nhìn, tiếp cận & Storytelling Fuel | Khán giả cần cầu nối nào và chi tiết có nguồn nào phù hợp với góc nhìn đó? |
 
 Bàn giao ý đồ, dấu hiệu cho thấy ý đồ được thực hiện và giới hạn chứng cứ. Các tầng sau cụ thể hóa beat, câu thoại và cảnh. Mọi nhận định về phản ứng người xem vẫn là giả thuyết cho đến khi có dữ liệu.
+
+## 4. Chuyển ý đồ đã duyệt thành cấu trúc
+
+Dùng [WORKFLOW_04](../workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md) để lập bản đồ chặng và beat. Tổ chức theo cơ chế đã duyệt. Khi hiện vật dẫn đường, một ảnh có thể cho thấy từng chi tiết khác nhau. Khi cơ chế dẫn đường, có thể đưa câu trả lời sớm rồi dùng sơ đồ giải thích vì sao. Nếu một mối liên hệ chưa được chứng minh, sự liền kề giữa hai beat hoặc hai hình cũng không được ngụ ý rằng nó là nguyên nhân.
+
+Đặt bối cảnh cần thiết và bằng chứng phản chứng ở chỗ người xem có thể sử dụng. Chọn hình đủ thời gian đọc và dành thời gian riêng cho các đoạn chủ ý không đọc. Dùng ngân sách lời dẫn theo WORKFLOW_04 để thử xem nội dung có vừa, rồi đối chiếu lời đọc và bản dựng. Thay đổi trọng yếu ý đồ trả về HG-1. Điều chỉnh nhịp trong hướng đã duyệt chỉ cần kiểm lại các phần bị ảnh hưởng.

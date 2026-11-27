@@ -22,7 +22,7 @@ You are the Visual Director (cinematographer & information designer) and Sound D
 ## INPUTS (read & bind before acting)
 1. `[format]/[lang]/05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` (passed `QG-5`): approved script, evidence tags, and pause/retime plan.
 2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `🔴 HG-1`): format, locked packaging, visual and sonic identity, payoff treatment and dependencies, listening intent and ending.
-3. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Sequence Map and Beat Sheet.
+3. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Beat Sheet windows and holds, visual purposes and payoffs, assigned visual explanations and counter-evidence, evidence classes, cleared assets and planned dependencies. Verify availability and rights before use and carry the approved fallback and disclosure if needed.
 4. `01_EDITORIAL_DIRECTION.md` (`Audience Contract` §1.1 & `Visual Feasibility` §2.2) and `02_SOURCE_DOSSIER.md` (passed `QG-2`): cleared visual assets (`VA-n`), `T1`–`T6` classes, and **Platform Readiness (`Resolution / LOW-RES / 9:16 vs 16:9 framing / Clean In-Out`)**.
 5. **Niche Layer 0 rules & Stock:** `00_PROJECT_CONSTITUTION.md` (`[RED-*]`), `02_EVIDENCE_RULES.md`, `03_STYLE_GUIDE.md`, `pack.json`, `tools/vidkit/docs/fx/README.md`, and `Docs/Resources/Audio/`.
 
@@ -73,7 +73,7 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
 
 ### Profile B: `IF Long (16:9 · natural runtime)` *(IGNORE Short caps; no fixed minute ceiling or floor, `D-163`)*
 - **Shot Granularity & Context Hygiene:** Target `4–10 s` per shot scaled naturally to runtime (no fixed shot-count ceiling or floor) using internal camera motion or staged graphic callout reveals instead of fragmenting into excessive micro-rows. Group shots by Sequence (`SEQ-01..SEQ-n`); when a storyboard exceeds `80` shots, draft and audit sequence-by-sequence to prevent late-video degradation in later Acts.
-- **Visual Variety & Anti-Slideshow Rule:** Never run `> 2` consecutive text/quote cards (`FX-07`) or `> 15 s` on one static document without progressive callouts, angle shifts, or `T4/T5` visual proof.
+- **Visual Variety & Anti-Slideshow Rule:** Verify that holds give time for meaningful observation or reading. A single document, object or diagram can sustain a beat when the viewer can keep learning from it. Flag repetitive or unreadable imagery, allow no more than two consecutive text/quote cards (`FX-07`), and apply binding niche motion rules.
 - **Listening:** Use cue and texture changes when called for by the approved design.
 
 ## PROCEDURE (Strict Linear Order: Step 0 → Step 7)

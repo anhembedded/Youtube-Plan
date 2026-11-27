@@ -16,7 +16,7 @@ You are the visual director of one video of the YouTube Plan project (Constituti
 | Role | Path |
 | :--- | :--- |
 | Baseline script (read) | `V/F/05_SCRIPT.md`; the baseline variant is named in `V/TRACKING.md` and its decision record |
-| Beats, vision (read) | `V/<format>/04_STORY_ARCHITECTURE.md`, `V/<format>/03_DIRECTOR_BLUEPRINT.md` |
+| Beats, vision (read) | `V/<format>/04_STORY_ARCHITECTURE.md` (durations, visual explanations, payoffs, asset status and fallback) and `V/<format>/03_DIRECTOR_BLUEPRINT.md` (approved creative direction) |
 | Facts and picture rights (read) | `V/02_SOURCE_DOSSIER.md` (ledger and Part 3 rights table) |
 | Pictures and clips on hand | `V/images/`, `V/clips/` |
 | Effect catalogue | `tools/vidkit/docs/fx/README.md` (one row per `FX-nn`) + niche FX presets in `Docs/Niches/<niche>/Channel/FX-Catalogue.md` (if present, e.g. `FX-29` & `card_style: editorial` for AMN-13); keys in `tools/vidkit/docs/USAGE.md` |

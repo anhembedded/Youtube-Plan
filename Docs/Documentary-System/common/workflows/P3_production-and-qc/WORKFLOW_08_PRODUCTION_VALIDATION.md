@@ -82,7 +82,7 @@ Declare `ACTIVE_PRODUCTION_PROFILE` at the top of `08_FINAL_QC.md`:
    - Render changed or complex scenes first (`vidkit video-scene ... --quality sample` or 60 s sample) and verify frames before launching the full master build (`vidkit video-make --quality final`).
    - Rename any sidecar `.srt` in `build/` to `*_CC_youtube.srt` when captions are burned in (`[RULE-08-SAFE-ZONE]`).
 3. **Step 3 — Execute Second-by-Second Contact-Sheet & Probe Audit (`review-video`):**
-   - Run `review-video` on the rendered master `.mp4`. Open 100% of generated second-by-second contact sheets (`0.0s..end`).
+   - Run `review-video` on the rendered master `.mp4`. Open 100% of generated second-by-second contact sheets (`0.0s..end`). Check actual VO durations, reserved non-VO holds and final beat timing against the approved structure for the rendered language. Verify that the exported viewer experience still delivers the intended information and visual payoff. Route material discrepancies to their owning layer.
    - Verify `0` `FLAG` rows on audio (`AU-1` Integrated Loudness `−14 LUFS ±1.0`, `AU-2` True Peak `<= −1.0 dBFS`, no unintended silence gaps) and video (`VI-1`..`VI-3`, `MO-0`, map motion across frames `[RULE-08-MAP-CHECK]`, zero consecutive text boards, single subtitle layer).
 4. **Step 4 — Compile `publish/Publish-Pack.md` (`[RULE-08-PACKAGING-CONTINUITY]`):**
    - Draft 3 title options (targeting `<= 55` chars Short / `< 60` chars Long, with justified clarity exceptions) evolved from the `PACKAGING-LOCKED` concepts (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3).

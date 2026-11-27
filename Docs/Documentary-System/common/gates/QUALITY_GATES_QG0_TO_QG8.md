@@ -88,8 +88,8 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 
 ### Cổng QG-4: Cấu trúc Chuyện kể (Story Architecture)
 - **Tầng sở hữu:** Tầng 4 (Quy trình 2: Đạo diễn & Sáng tác).
-- **Hồ sơ đầu vào:** `03_DIRECTOR_BLUEPRINT.md` đã PASS `HG-1`.
-- **Hồ sơ đầu ra:** `04_STORY_ARCHITECTURE.md`.
+- **Hồ sơ đầu vào:** `03_DIRECTOR_BLUEPRINT.md` có `HG-1` cho đúng phiên bản, cùng phạm vi được phép của Tầng 1–2.
+- **Hồ sơ đầu ra:** `04_STORY_ARCHITECTURE.md`. Chỉ `PASS` mở Tầng 5 trong phạm vi được phép. Ghi `REVISE`, `HOLD` hoặc `BLOCKED` nếu còn vấn đề tương ứng. Điều chỉnh nhịp nhỏ kiểm lại phần bị ảnh hưởng. Đổi trọng yếu ý đồ mở lại `HG-1` theo `REVALIDATION_SCOPE`.
 
 - **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_04](../workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md), mã `[QG4-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 
