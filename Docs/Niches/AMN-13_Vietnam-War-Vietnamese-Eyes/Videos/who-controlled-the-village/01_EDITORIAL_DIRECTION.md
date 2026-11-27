@@ -20,7 +20,7 @@
 
 <!-- REQUIRED: SEVEN_SCREENING_QUESTIONS -->
 1. **Điểm neo cụ thể (Concrete Anchor):** Hai đầu vành đai quanh Sài Gòn trong giai đoạn sụp đổ cuối `1963` – đầu `1964` (`Fact`, đã kiểm từ nguồn sơ cấp và thứ cấp):
-   - *Phía Nam Sài Gòn — Tỉnh Long An:* Báo cáo tỉnh tháng `9/1963` ghi nhận **219** ấp chiến lược có lực lượng tự vệ; đến ngày `30/11/1963`, đại diện USOM Earl J. Young cùng cố vấn MAAG và tỉnh trưởng mới đánh giá chỉ còn khoảng **45** ấp còn hiệu lực (`50` ấp còn giữ vũ khí), trong khi số vụ tấn công của Mặt trận Dân tộc Giải phóng giảm từ **77 vụ (tháng 6/1963) xuống 27 vụ (tháng 11/1963)** (`SRC-444`, `FRUS IV/352`).
+   - *Phía Nam Sài Gòn — Tỉnh Long An:* Báo cáo tỉnh cuối tháng `9/1963` ghi nhận **219** ấp chiến lược hoàn thành và có lực lượng tự vệ; đến ngày `30/11/1963`, đại diện phái bộ viện trợ Mỹ (USOM) Earl J. Young cùng cố vấn MAAG và tỉnh trưởng mới ước tính chỉ còn khoảng **45** ấp đạt tiêu chuẩn chương trình (`50` ấp còn giữ vũ khí), trong khi số **ấp bị tấn công** giảm từ **77 ấp (tháng 6/1963) xuống 27 ấp (tháng 11/1963)** (`SRC-444`, `FRUS IV/352`).
    - *Phía Bắc Sài Gòn — Ấp kiểu mẫu Bến Tượng (Bến Cát, Bình Dương):* Nơi từng gom `201` gia đình tháng `3/1962` (đã kể đời sống ở Tập 2), bước vào **92 ngày đêm** giằng co quân sự – chính trị từ tháng `5` đến cuối tháng `9/1964`, kết thúc bằng việc hơn `85` hộ kéo tôn gỗ về xóm cũ và chỉ còn khoảng `40–50` hộ ở lại trong ấp (`SRC-465`, tr. 161–165).
 2. **Nghịch lý trung tâm 3 vế (Central Paradox — `RULE-01-PARADOX`):**
    - *Niềm tin mặc định của khán giả (Default Viewer Belief):* Khán giả phổ thông thường nghĩ một hệ thống ấp có hào, kẽm gai và tháp canh sụp đổ chỉ vì du kích đánh úp bằng hỏa lực mạnh — hoặc nếu số vụ tấn công giảm từ `77` xuống `27` trong một tỉnh, nghĩa là an ninh đang thắng thế.
@@ -47,7 +47,7 @@
 | Phương án Đóng gói | Tiêu đề thử nghiệm (`≤ 55` ký tự, không thuật ngữ hàn lâm) | Số ký tự | Ý tưởng Hình ảnh (`Thumbnail 16:9`) | Kiểm tra `[RED-*]` (không clickbait bịa đặt) |
 | :--- | :--- | :---: | :--- | :---: |
 | **Phương án Đóng gói B (Khuyến nghị chính — `VD-03`)** | `Saigon Controlled the Day. Not the Night.` | `41` | Chia đôi khung hình: bên trái cổng kiểm soát ban ngày (`VA-25k`), bên phải hàng rào/chòi canh phủ bóng tối (`VA-24j`/`VA-17e`) với dòng nhỏ `1963–1964`. | **Pass** — Phản ánh đúng cơ chế lệnh cấm hành quân đêm (`SRC-444`) và hiện tượng *"ngày quốc gia, đêm cách mạng"* (`SRC-469`); dễ hiểu ngay với khán giả đại chúng quốc tế chưa biết bối cảnh Ấp Chiến lược. |
-| **Phương án Đóng gói A (Đối chứng A/B)** | `219 Hamlets Vanished in 60 Days: Why?` | `37` | Bản đồ cửa ngõ Sài Gòn – Long An ghép thẻ số `219 → 45` trên nền hàng rào kẽm gai/vọng gác lưu trữ (`VA-24b`), chữ đồng `#D6A84E` trên nền than `#0F1216`. | **Pass** — Số liệu `219 → 45` trích trực tiếp `FRUS IV/352` (`SRC-444`: tháng 9 → `30/11/1963`, ~60 ngày), không phóng đại; dùng làm bản thử nghiệm A/B. |
+| **Phương án Đóng gói A (Đối chứng A/B)** | `From 219 Hamlets to 45 in Two Months: Why?` | `42` | Bản đồ cửa ngõ Sài Gòn – Long An ghép thẻ số `219 → ~45` trên nền hàng rào kẽm gai/vọng gác lưu trữ (`VA-24b`), chữ đồng `#D6A84E` trên nền than `#0F1216`. | **Pass** — Số liệu `219` (cuối tháng 9) → `~45` ước tính đạt chuẩn (`30/11/1963`) trích trực tiếp `FRUS IV/352` (`SRC-444`), tránh từ *"vanished"* dễ gây hiểu nhầm mất tích vật lý; dùng làm bản thử nghiệm A/B. |
 
 - **Kết luận Format Fit:** `LONG-FIT` (mục tiêu `8–10 phút`, `16:9`).
 

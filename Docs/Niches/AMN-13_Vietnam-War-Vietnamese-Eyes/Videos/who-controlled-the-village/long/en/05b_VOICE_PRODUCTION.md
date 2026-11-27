@@ -4,8 +4,8 @@
 - **Định dạng:** Bản dài `16:9` (`Profile B`)
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Ngày lập:** 2026-11-26
-- **Trạng thái:** 🟢 Owner đã duyệt Phương án A (`VD-06`, 2026-11-26: ElevenLabs *Chuck Miller*) · Đang chờ file thu âm `B01..B15` (`SC-1..SC-15`) từ Owner để dựng `VP-021_en`
+- **Ngày lập:** 2026-11-27
+- **Trạng thái:** 🟡 Đã đồng bộ kịch bản `Pass F` (`1,217` từ) · Chờ phúc kiểm `QG-7` & Owner duyệt lại `🔴 HG-2` trước khi thu lại các khối `B01..B15` bằng ElevenLabs *Chuck Miller*
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md)
 
 ---
@@ -13,7 +13,7 @@
 ## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
 
 ### Phương án Giọng đọc (quyền chọn nhà cung cấp/thu âm thuộc về Owner):
-- [x] Giọng đọc AI (cấu hình đề xuất khớp bản Tập 1 & Tập 2 `AMN-13 EN`: ElevenLabs *Chuck Miller* — Owner xác nhận Phương án A, 2026-11-26).
+- [x] Giọng đọc AI (cấu hình đề xuất khớp bản Tập 1 & Tập 2 `AMN-13 EN`: ElevenLabs *Chuck Miller* — Owner xác nhận Phương án A).
 - [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
 
 ### Thông số Kỹ thuật Đề xuất:
@@ -32,224 +32,223 @@
 
 | Từ / Cụm trong kịch bản | Phiên âm cho giọng đọc EN | `/IPA/` tham khảo | Lưu ý ngữ cảnh |
 | :--- | :--- | :--- | :--- |
-| `Saigon` | `sigh-GON` | `/saɪˈɡɒn/` | Dùng phát âm chuẩn tiếng Anh |
+| `Saigon` | `sigh-GON` | `/saɪˈɡɒn/` | Thủ đô chính quyền miền Nam Việt Nam |
 | `Long An` | `lawng AHN` | `/lɔːŋ ɑːn/` | Giữ âm cuối `-ng` (`lawng`), không đọc thành "Lom" |
-| `Strategic Hamlet` | `struh-TEE-jik HAM-let` | `/strəˈtiːdʒɪk ˈhæmlət/` | Đọc liền mạch tự nhiên |
-| `Earl Young` | `url yuhng` | `/ɜːrl jʌŋ/` | Cố vấn USOM tại Long An (`12/1963`) |
-| `USOM` | `YOO-som` *(hoặc đánh vần `U-S-O-M` nếu đọc chậm; giữ thống nhất trong cả file)* | `/ˈjuːsɒm/` | Trong kịch bản đọc là `USOM` (`YOO-som`) |
-| `Pentagon Papers` | `PEN-tuh-gon PAY-perz` | `/ˈpɛntəɡɒn ˈpeɪpərz/` | Hồ sơ Bộ Quốc phòng Mỹ |
+| `Viet Cong` | `vyet KONG` | `/ˌvjɛt ˈkɒŋ/` | Lực lượng du kích cộng sản miền Nam |
+| `Earl Young` | `url yuhng` | `/ɜːrl jʌŋ/` | Đại diện phái bộ viện trợ Mỹ (USOM) tại Long An (`12/1963`) |
+| `Pentagon Papers` | `PEN-tuh-gon PAY-perz` | `/ˈpɛntəɡɒn ˈpeɪpərz/` | Nghiên cứu mật Bộ Quốc phòng Mỹ |
 | `Trần Văn Đôn` | `truhn vahn dohn` | `/tʃʌn væn doʊn/` | Chặn nhẹ âm cuối `-n`, `Đôn` đọc tròn một âm |
+| `Michael Forrestal` | `MY-kuhl FOR-uh-stahl` | `/ˈmaɪkəl ˈfɒrɪstɔːl/` | Cố vấn Hội đồng An ninh Quốc gia Nhà Trắng (`12/1963`) |
+| `Ngô Đình Diệm` | `ngoh ding ZYEEM` *(hoặc `yeem`)* | `/ŋoʊ dɪŋ jɪəm/` | Tổng thống VNCH; đặt âm mũi `ng-` rõ ở `Ngô` |
+| `Ngô Đình Nhu` / `Nhu` | `nyoo` | `/njuː/` | Em trai kiêm cố vấn chính trị của Diệm |
+| `Mekong Delta` | `MAY-kong DEL-tuh` | `/ˈmeɪkɒŋ ˈdɛltə/` | Đồng bằng sông Cửu Long |
 | `Kiên Giang` | `kyen ZAHNG` *(hoặc `kyen YAHNG`)* | `/kjɛn jɑːŋ/` | `Kiên` đọc gọn 1 âm tiết `kyen` |
-| `Ngô Đình Diệm` | `ngoh ding ZYEEM` *(hoặc `yeem`)* | `/ŋoʊ dɪŋ jɪəm/` | Đặt âm mũi `ng-` rõ ở `Ngô` |
-| `An Giang` | `ahn YAHNG` | `/ɑːn jɑːŋ/` | Tỉnh Hòa Hảo vùng Đồng bằng sông Cửu Long |
+| `An Giang` | `ahn YAHNG` | `/ɑːn jɑːŋ/` | Tỉnh vùng Đồng bằng sông Cửu Long |
 | `Bình Dương` | `bing ZUH-uhng` *(hoặc `bing YUH-uhng`)* | `/bɪŋ jɜːŋ/` | `Dương` giữ 1 nhịp không tách đôi quá dài |
-| `Roger Hilsman` | `RAH-jer HILZ-muhn` | `/ˈrɒdʒər ˈhɪlzmən/` | Trợ lý Ngoại trưởng Mỹ (`1964`) |
-| `Dienbienphus` *(Dien Bien Phu)* | `dyen-byen-FOO` | `/djɛnbjɛnˈfuː/` | Trích nguyên ý từ bị vong lục Hilsman (`1964`) |
-| `New Life Hamlets` *(Ấp Tân Sinh)* | `noo lyf HAM-lets` | `/nuː laɪf ˈhæmləts/` | Trong lời EN đọc tên tiếng Anh chính thức; tên Việt hiện trên thẻ `FX-07` |
+| `Roger Hilsman` | `RAH-jer HILZ-muhn` | `/ˈrɒdʒər ˈhɪlzmən/` | Trợ lý Ngoại trưởng Mỹ phụ trách Đông Á (`3/1964`) |
+| `Dien Bien Phu` | `dyen byen FOO` | `/ˌdjɛn bjɛn ˈfuː/` | Trận Điện Biên Phủ (`1954`) trong phép so sánh của Hilsman |
+| `United States Information Agency` | `yoo-NY-tid stayts in-fer-MAY-shuhn AY-juhn-see` | `/juːˌnaɪtɪd ˈsteɪts ˌɪnfərˈmeɪʃən ˈeɪdʒənsi/` | Đọc nguyên tên đầy đủ thay cho chữ viết tắt `USIA` |
+| `New Life Hamlets` *(Ấp Tân Sinh)* | `noo lyf HAM-lets` | `/nuː laɪf ˈhæmləts/` | Tên tiếng Anh chính thức; tên Việt hiện trên thẻ `EP03_gfx08` |
 | `Phước Ngươn B` | `fuwk nguh-uhn BEE` | `/fʊək ŋɜːn biː/` | Ấn định rõ vần `Ngươn` là một âm tiết; đọc `BEE` rõ |
-| `Bến Tượng` | `ben TUH-uhng` | `/bɛn tɜːŋ/` | Giữ một âm tiết cho `Tượng` |
+| `Bến Tượng` | `ben TUH-uhng` | `/bɛn tɜːŋ/` | Ấp kiểu mẫu tại Bến Cát, Bình Dương |
 
-*(Ghi chú: tên `Vĩnh Long`, `Cà Mau`, `Sóc Trăng`, `Bạc Liêu`, `Quảng Ngãi`, và các thuật ngữ tiếng Việt như `phá lỏng / phá banh / phá dứt điểm`, `ba mũi giáp công`, `Ấp Tân Sinh` hiển thị trên thẻ `FX-07` / bản đồ `CH-12` để bảo toàn `Spoken Flow` cho khán giả `International-EN`.)*
+*(Ghi chú: tên `Vĩnh Long`, `Cà Mau`, `Sóc Trăng`, `Bạc Liêu`, `Quảng Ngãi`, `Major Dao`, và các thuật ngữ tiếng Việt như `phá lỏng / phá banh / phá dứt điểm`, `Ấp Tân Sinh` hiển thị trên thẻ đồ họa / bản đồ `CH-12` để bảo toàn nhịp nghe tiếng Anh cho khán giả quốc tế.)*
 
 ---
 
 ## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp `video-retime` (`SRC-153`)
 
 - **Văn bản gửi TTS bên dưới tuân thủ 100% `[RULE-05-AI-DELIVERY]`:**
-  - Chỉ sử dụng dấu câu tự nhiên (`,`, `.`, `—`, ngắt dòng) và Audio Tags hợp lệ của Eleven v4/v3 (`[thoughtfully]`, `[quietly]`).
+  - Chỉ sử dụng dấu câu tự nhiên (`,`, `.`, `—`, `?`, ngắt dòng) và Audio Tags hợp lệ của Eleven v4/v3 (`[thoughtfully]`, `[quietly]`).
   - **Không** chèn `<break>`, **không** chèn `[pause x.xs]`, **không** còn mã `[F-n]`/`[I-n]`.
 - **Bảng ghi chú `video-retime` cho khâu dựng (Tầng 8):**
 
 | Khoảng lặng | Vị trí ngay sau Beat | Thời lượng chính xác | Thiết kế nền âm & Hình đi kèm |
 | :---: | :---: | :---: | :--- |
-| **Khoảng lặng 1** | Cuối `B02` (`~0:30.5 – 0:32`) | **`1.5 s`** | Ngắt giọng và nhạc, giữ Room Tone `-36 dB` (`SFX-25`) trên chòi canh tối dần (`VA-17e`). |
-| **Khoảng lặng 2** | Cuối `B06` (`~2:51.2 – 2:53`) | **`1.8 s`** | Giữ Room Tone `-36 dB` trên ô lưới bỏ trắng của biểu đồ `VA-35` / hàng rào tối `VA-17e`. |
-| **Khoảng lặng 3** | Cuối `B11` (`~6:24 – 6:26`) | **`2.0 s`** | Giữ Room Tone `-36 dB` trên gương mặt cư dân sau kẽm gai (`VA-24j`) sau chi tiết `25%` im lặng. |
-| **Khoảng lặng 4** | Cuối `B14` (`~8:14 – 8:16`) | **`2.0 s`** | Giữ Room Tone `-36 dB` trên trang hồ sơ `VA-16` nổi chữ `"case not proved"` trước `BGM-11`. |
+| **Khoảng lặng 1** | Cuối `B02` (`~0:32 – 0:33.5`) | **`1.5 s`** | Ngắt giọng và nhạc, giữ Room Tone `-36 dB` (`SFX-25`) trên chòi canh tối dần (`VA-17e`). |
+| **Khoảng lặng 2** | Cuối `B06` (`~2:53.2 – 2:55`) | **`1.8 s`** | Giữ Room Tone `-36 dB` trên trang biểu đồ giải mật `VA-35` trước khi sang `SEQ-03`. |
+| **Khoảng lặng 3** | Cuối `B11` (`~6:20 – 6:22`) | **`2.0 s`** | Giữ Room Tone `-36 dB` trên gương mặt cư dân sau kẽm gai (`VA-24j`) sau chi tiết `25%` im lặng. |
+| **Khoảng lặng 4** | Cuối `B14` (`~8:23 – 8:25`) | **`2.0 s`** | Giữ Room Tone `-36 dB` trên trang hồ sơ `VA-16c` nổi chữ `"case not proved"` trước `BGM-11`. |
 
 ---
 
 ## 4. Văn bản Đọc sạch TTS theo Nhịp (Copy-Ready TTS Blocks)
 
-### B01 · `0:00 – 0:17`
+### B01 · `0:00 – 0:17.5`
 
 ```text
 [thoughtfully]
-By daylight, Saigon's officials still appeared to hold Long An province.
-Guards checked passes at hamlet gates, and official ledgers listed two hundred nineteen fortified villages.
-Sixty days later, American advisers and a new province chief rechecked the same defense ring after dark.
-Only forty-five still met their standard.
+In late nineteen sixty-three, South Vietnam's government still appeared to hold Long An province by day.
+Just south of Saigon, officials reported two hundred nineteen fortified villages completed by September.
+Two months later, a new estimate found only about forty-five still met standards.
 ```
 
-### B02 · `0:17 – 0:32`
+### B02 · `0:17.5 – 0:33.5`
 
 ```text
-South Vietnam built those Strategic Hamlets to fence rural families inside and lock guerrillas out.
-Long An guarded the capital's main rice road from the south.
-Yet insurgent attacks across the province had also dropped, from seventy-seven down to twenty-seven.
-How do four fifths of a province's hamlets vanish from estimates while the attacks against them fall by nearly two thirds?
+Backed by the United States, Saigon fortified villages to protect farmers and separate them from communist Viet Cong guerrillas.
+Long An guarded Saigon's food supply.
+If flags flew at noon, who controlled these villages after dark?
 ```
 
 > `[video-retime · Khoảng lặng 1]: Chèn/giữ 1.5 s Room Tone (-36 dB, SFX-25) ngay sau B02 trên VA-17e.`
 
-### B03 · `0:32 – 1:07`
+### B03 · `0:33.5 – 1:10`
 
 ```text
-The answer begins at sundown just south of the capital.
-In December nineteen sixty-three, American civilian official Earl Young inspected Long An with military advisers and a new province chief.
-On paper, the province looked protected by ditches, sharpened bamboo, and watchtowers.
-Then Young documented a single standing rule that broke the entire perimeter.
-Official orders and military policy prohibited regular army units from moving out to rescue a hamlet after dark.
-Relief waited for sunrise.
-As USOM's Long An report put it, reinforcements almost always arrived the next morning in broad daylight.
+The answer begins at sundown.
+In December nineteen sixty-three, Earl Young of the American aid mission assessed Long An alongside military advisers and its new province chief.
+On paper, ditches, bamboo stakes, and watchtowers protected each settlement until regular soldiers arrived.
+In reality, Young identified two fatal gaps in that rescue plan.
+Regular forces were stretched too thin guarding bases and district towns to relieve attacked villages.
+Night orders locked them inside.
+Official policy prohibited regular troops from moving out to rescue a hamlet after dark, so help usually arrived the next morning.
 ```
 
-### B04 · `1:07 – 1:45`
+### B04 · `1:10 – 1:47`
 
 ```text
-Inside each village, that delay dictated every choice made at the fence.
-Most outposts held just ten to twelve farmers armed with shotguns.
-They stood guard knowing nobody would reach them before dawn.
-Word spread fast.
-Once defenders realized no night relief was coming, gates began opening across the province.
-USOM's Long An report recorded three or four guerrillas walking straight through unlocked gates without a shot fired.
-Chiefs died, homes burned, and over a hundred hamlets surrendered their rifles or dissolved.
+For villagers inside the wire, that overnight gap changed everything.
+Typical hamlets relied on just ten to twelve poorly trained farmers armed with shotguns.
+No reinforcements came before dawn.
+Young reported that once word spread across Long An, local militia lost the will to resist.
+In his account, just three or four guerrillas could demand entry and walk in unopposed.
+The human cost was severe.
+Guerrillas killed hamlet chiefs and burned relocated homes, while defenders in over one hundred sixty hamlets turned in weapons or deserted.
 ```
 
-### B05 · `1:45 – 2:19`
+### B05 · `1:47 – 2:23`
 
 ```text
-That collapse was not improvised in the dark.
-Vietnamese historical studies describe a coordinated three-front campaign pairing outside raids with agitation inside the perimeter and pressure on the militia.
-First, guerrillas pushed aside village officials after sunset while Saigon's flag still flew by day.
-Next, villagers and cadres tore down the wire and dissolved the hamlet board.
-Finally, they turned the surviving earthworks into a fighting hamlet facing the other way.
-That explains those falling attack counts.
-Attacks dropped from seventy-seven to twenty-seven simply because barely twenty-seven hamlets remained intact enough to attack.
+Across southern Vietnam, that pressure followed an organized guerrilla strategy.
+Vietnamese historical studies describe how insurgents combined outside raids with political organizing inside the fences and persuasion aimed at guards.
+Weakened settlements broke down in three degrees.
+In some, guerrillas pushed aside local officials at night while Saigon's flag still flew by day.
+Elsewhere, residents and cadres tore down fences—or converted the earthworks into insurgent-held fighting villages.
+Long An's attack numbers hid that shift.
+Hamlets attacked fell from seventy-seven in June to twenty-seven in November—because, Young argued, only twenty-seven remained worth attacking.
 ```
 
-### B06 · `2:19 – 2:53`
+### B06 · `2:23 – 2:55`
 
 ```text
-Official charts from that year told a brighter story.
-Trace this declassified Pentagon chart tracking South Vietnam's hamlet program through nineteen sixty-three.
-A thick line climbs to six thousand completed hamlets by May.
-One dashed curve leaps higher.
-By July, it projects eight thousand five hundred fortified villages across the south.
-Then the ink stops.
-The remaining grid for later months sits completely blank.
-If night defense on the ground was this brittle, those booming progress charts had to be measuring something else entirely.
+Yet earlier that year, briefings in Washington had painted a picture of rapid success.
+A secret Defense Department study—later known as the Pentagon Papers—preserved a May nineteen sixty-three military chart.
+Its solid line climbed fast.
+Reported completions reached roughly six thousand fortified hamlets by April, with a dashed line projecting eight thousand five hundred by July.
+Because fewer than one percent had been overrun in battle, American military chiefs suggested villagers were finding peace inside.
+Long An exposed a deeper question.
+If night security could unravel so quickly, what were those rising completion counts actually measuring?
 ```
 
-> `[video-retime · Khoảng lặng 2]: Chèn/giữ 1.8 s Room Tone (-36 dB, SFX-25) ngay sau B06 trên ô lưới trắng VA-35 / VA-17e.`
+> `[video-retime · Khoảng lặng 2]: Chèn/giữ 1.8 s Room Tone (-36 dB, SFX-25) ngay sau B06 trên trang biểu đồ VA-35.`
 
-### B07 · `2:53 – 3:37`
+### B07 · `2:55 – 3:38`
 
 ```text
-Inside Washington and Saigon, officials argued over what caused that sudden drop.
-Young's field team pointed to real hamlets collapsing under after-dark isolation.
-Yet a White House memo noted two other possibilities behind the gap.
-First, money followed paperwork.
-Saigon allocated provincial funds according to how many hamlets a province chief marked complete.
-General Trần Văn Đôn told the American ambassador that corrupt officials used forced labor to throw up useless hamlets just to pocket funds.
-Second, new post-coup inspectors may simply have judged old ledgers by harsher rules.
-Either way, the gap between reported tallies and working hamlets had grown too wide to ignore.
+By December, officials in Washington and Saigon debated three explanations for Long An's collapse.
+Earl Young's report pointed to real villages losing protection and falling under guerrilla control at night.
+White House staff added two other factors.
+Provinces received more funding when they reported more completed hamlets, giving local chiefs a financial reason to inflate totals.
+South Vietnamese General Trần Văn Đôn told American diplomats that corrupt officials forced villagers to build useless hamlets for budget money.
+Measurement may have shifted too.
+White House adviser Michael Forrestal noted the alarming drop might partly reflect a new government taking a harder look at an old program.
 ```
 
-### B08 · `3:37 – 4:21`
+### B08 · `3:38 – 4:18`
 
 ```text
-When generals overthrew President Ngô Đình Diệm on November first, nineteen sixty-three, Saigon's new military rulers finally opened the province books.
-What they found inside their own archives exposed just how hollow those counts were.
-Kiên Giang province confessed that local officials had hidden the truth out of fear.
-Most hamlets on its ledger held almost no defense value.
-Two weeks after taking power, the ruling generals' audit traced the rot back to forced relocation and heavy levies on villagers.
-Families were not defending the fences because they already resented what built them.
+That new government took power in November nineteen sixty-three, when South Vietnamese generals overthrew President Ngô Đình Diệm and his brother Nhu.
+Nhu had personally directed the hamlet campaign.
+After the coup, military leaders audited provincial records stored in Saigon.
+In the Mekong Delta, Kiên Giang officials reported that most listed hamlets lacked real defenses—and acknowledged hiding bad news out of fear.
+Generals also examined village grievances.
+Their mid-November review concluded that rushed, forced relocation and heavy financial demands had turned rural families against the program.
 ```
 
-### B09 · `4:21 – 5:06`
+### B09 · `4:18 – 4:58`
 
 ```text
-Uncovering that rot did not give the generals a way to fix it.
-The very coup that opened the files also tore out the men still holding the provinces together.
-As the Pentagon Papers summed it up, the Strategic Hamlet Program died with the overthrown brothers.
-New rulers purged province chiefs linked to the old palace across almost the entire country.
-Long An alone went through six different province chiefs in a matter of weeks.
-Power snapped at the top.
-Below those shifting governors, district officers stopped making decisions while Saigon still had no replacement plan.
+Recognizing those failures did not restore security in the countryside.
+The Pentagon Papers later concluded that because the hamlet program was tied so closely to Diệm and Nhu, it died with them.
+The chain of command broke down.
+Saigon's new rulers replaced nearly every province chief tied to the old government—putting Long An through six governors in weeks.
+With leadership constantly changing, district officers stopped taking initiative, leaving rural outposts without clear orders or support.
 ```
 
-### B10 · `5:06 – 5:50`
+### B10 · `4:58 – 5:45`
 
 ```text
-That breakdown hit unevenly across the country.
-In An Giang and parts of the central coast, many hamlets held out and road travel stayed open.
-Around Saigon, conditions deteriorated fast.
-By March nineteen sixty-four, Pentagon reporting noted authorities in Bình Dương actively disarming local militia they no longer trusted.
-Half-built forts held by hesitant guards had turned into open targets.
-American intelligence analyst Roger Hilsman warned that exposed hamlets had become little Dienbienphus and arms depots for insurgents.
-With defenses uneven and province command shaken, one measure still mattered: how villagers themselves responded.
+Even so, security varied sharply by region.
+In An Giang and parts of the central coast, many hamlets held firm and roads stayed open.
+Around Saigon, defenses unraveled fast.
+By March nineteen sixty-four, Pentagon reports noted authorities in Bình Dương disarming village guards they no longer trusted.
+American State Department official Roger Hilsman compared these isolated outposts to Dien Bien Phu, where French forces had been surrounded.
+Weak forts became guerrilla supply depots.
+With defenses failing around Saigon, everything now depended on how rural families themselves responded.
 ```
 
-### B11 · `5:50 – 6:26`
+### B11 · `5:45 – 6:22`
 
 ```text
 [quietly]
-In early nineteen sixty-four, an American survey interviewed one thousand two hundred fifty families across Long An.
-Where hamlets stayed genuinely secure and delivered schools or wells, respondents leaned toward the government.
-Inside insecure hamlets, that reported support vanished.
-According to those interviews, seventy-five percent called both sides a plague on both their houses.
-The remaining twenty-five percent gave the U.S. interviewers no answer at all.
+Early in nineteen sixty-four, a wartime United States Information Agency survey interviewed one thousand two hundred fifty families in Long An.
+Attitudes tracked security on the ground.
+In very secure villages that also received schools or wells, respondents voiced strong support for the government, while relatively secure villages split evenly.
+In insecure villages, interviewers heard a starkly different answer.
+Seventy-five percent rejected both the government and the Viet Cong—calling them a plague on both their houses.
+The other twenty-five percent stayed silent.
 ```
 
 > `[video-retime · Khoảng lặng 3]: Chèn/giữ 2.0 s Room Tone (-36 dB, SFX-25) ngay sau B11 trên VA-24j.`
 
-### B12 · `6:26 – 7:00`
+### B12 · `6:22 – 6:58`
 
 ```text
-Confronted with that warning, Saigon moved to rebuild support under a new banner.
-Decree one hundred three abolished the old committees in March nineteen sixty-four and launched New Life Hamlets.
-Directives promised minimal relocation and prompt pay.
-Reality swung the other way: as Phước Ngươn B fell, South Vietnamese archives show artillery and airstrikes surging against remaining posts.
-One flagship village put that whole new strategy to the test.
+By March nineteen sixty-four, Saigon had begun reorganizing the faltering program under a new name.
+Decree one hundred three dissolved the old committees and rebranded the effort New Life Hamlets.
+New directives promised minimal relocation and prompt compensation.
+On the ground, fighting intensified.
+After insurgents overran the pioneer Mekong Delta model hamlet of Phước Ngươn B, South Vietnamese records show artillery and airstrikes surging across contested provinces.
+One model village north of Saigon soon put that strategy to the test.
 ```
 
-### B13 · `7:00 – 7:42`
+### B13 · `6:58 – 7:43`
 
 ```text
-Just north of Saigon, a local study of Bến Tượng records two hundred one families locked inside the model hamlet since nineteen sixty-two.
-Starting in May nineteen sixty-four, insurgents and residents fought a ninety-two-day battle from outside and inside its wire.
-Fighters seized weapons inside the compound, turning guards against one another.
-Villagers held an open trial.
-By August, they judged the hamlet chief before the community, forcing generals and the province chief to fly in by helicopter in September.
-The brass could not hold it.
-When those ninety-two days ended, over eighty-five families unbolted their tin roofs and hauled them back to their old homes.
+In Bình Dương province, two hundred one relocated families had lived inside the showcase hamlet of Bến Tượng since nineteen sixty-two.
+According to a Vietnamese study, local communist cadres, guerrillas, and residents launched a ninety-two-day campaign to dismantle it in May nineteen sixty-four.
+Operatives seized guards' weapons inside the fence, fueling distrust within the garrison.
+In August, insurgents convened a public trial.
+After they tried the hamlet chief before residents, a South Vietnamese general and the province chief flew in by helicopter in early September.
+Military leaders failed to regain control.
+By late September, more than eighty-five families had dismantled their tin roofs and timber to return to their former homes.
 ```
 
-### B14 · `7:42 – 8:16`
+### B14 · `7:43 – 8:25`
 
 ```text
 [thoughtfully]
-Bến Tượng was not an exception.
-By nineteen sixty-four, large belts around Saigon and whole provinces across the delta had slipped from government control.
-Vietnamese revolutionary histories later framed the failure of forced relocation as inevitable under people's war.
-Five years later, Pentagon analysts reached a narrower judgment on the counterinsurgency theory itself.
-Rapid expansion, corruption, and the coup left the evidence unable to prove whether the doctrine failed or was never truly built.
-On whether the strategy could ever have worked, the Pentagon Papers stopped at three words: case not proved.
+Bến Tượng reflected a wider shift.
+By nineteen sixty-four, wide belts around Saigon and much of the Mekong Delta lay under insurgent control or heavy influence.
+Vietnamese official histories later argued that forced relocation was bound to fail against a guerrilla movement rooted among rural villagers.
+Pentagon analysts offered a more layered verdict.
+Their study found the program failed—and noted strong evidence its design was fatally flawed because resettlement alienated the very villagers it meant to win.
+Yet because rushed building, corruption, and the coup distorted execution, the Pentagon Papers judged broader counterinsurgency doctrine in three words: case not proved.
 ```
 
-> `[video-retime · Khoảng lặng 4]: Chèn/giữ 2.0 s Room Tone (-36 dB, SFX-25) ngay sau B14 trên VA-16.`
+> `[video-retime · Khoảng lặng 4]: Chèn/giữ 2.0 s Room Tone (-36 dB, SFX-25) ngay sau B14 trên VA-16c.`
 
-### B15 · `8:16 – 8:40`
+### B15 · `8:25 – 8:50.5`
 
 ```text
-Barbed wire and ledgers can hold a village on a map by noon.
-They cannot protect it after dark, or win back trust once seventy-five percent of households walk away.
-This episode showed what actually collapsed.
-Episode One unpacks why Saigon built those fences, and Episode Two follows the families who had to live inside them.
+Saigon could count a village secured at noon without protecting its residents after dark.
+Across contested parts of Long An and the delta, communist guerrillas governed the night as government defenses hollowed out.
+Control belonged to whoever could stay.
+Episode One explores why this fortress strategy was built, and Episode Two follows daily life for families inside the wire.
 ```
 
-### B16 · `8:40 – 9:00`
+### B16 · `8:50.5 – 9:10.5`
 
 *(Không lời đọc — `10 s` thẻ `Selected Sources` + `10 s` End Screen chuẩn `AMN-13` trên nhạc kết `BGM-11`).*
 
@@ -257,5 +256,5 @@ Episode One unpacks why Saigon built those fences, and Episode Two follows the f
 
 ## 5. Kiểm tra Bản thu Thử (Audio Dry Run Checklist)
 - [ ] Owner đọc thành tiếng toàn văn bản §4, đánh dấu chỗ vấp để chỉnh trước khi gửi TTS (`Results.md` ghi số phút đọc).
-- [ ] Kiểm tra 100% tên riêng (`Long An`, `An Giang`, `Trần Văn Đôn`, `Ngô Đình Diệm`, `Phước Ngươn B`, `Bến Tượng`, `Kiên Giang`) khi nghe bản thu thử.
+- [ ] Kiểm tra 100% tên riêng (`Long An`, `Viet Cong`, `Trần Văn Đôn`, `Ngô Đình Diệm`, `Nhu`, `Dien Bien Phu`, `Phước Ngươn B`, `Bến Tượng`, `Kiên Giang`, `An Giang`, `Bình Dương`) khi nghe bản thu thử.
 - [ ] Xác nhận `strip_voice_tags.py` sạch 100% trước khi xuất âm thanh chính thức ở Tầng 8.

@@ -31,9 +31,9 @@
 ```text
 Saigon Controlled the Day. Not the Night.
 ```
-- **Lựa chọn 2 (Slot B — Đối chứng A/B · Packaging A, `37` ký tự):**
+- **Lựa chọn 2 (Slot B — Đối chứng A/B · Packaging A, `42` ký tự):**
 ```text
-219 Hamlets Vanished in 60 Days: Why?
+From 219 Hamlets to 45 in Two Months: Why?
 ```
 - **Lựa chọn 3 (Slot C — Biểu đồ & Thực địa `1963–1964`, `54` ký tự):**
 ```text
@@ -53,7 +53,7 @@ Why Saigon's Strategic Hamlets Collapsed at Night
 ```text
 Saigon Controlled the Day. Not the Night.
 
-By daylight, Saigon's officials still appeared to hold Long An province, listing 219 fortified Strategic Hamlets on paper. Sixty days later, an after-dark recheck found only about 45 still met their standard—while guerrilla attacks across the province had dropped from 77 to 27. Drawing on declassified U.S. State and Defense records, South Vietnamese archive files from National Archives Center II, and local historical studies, this episode examines why daytime checkpoints vanished after sunset.
+In late 1963, South Vietnam's U.S.-backed government appeared to hold Long An province by day, reporting 219 completed Strategic Hamlets just south of Saigon. Two months later, a new estimate found only about 45 still met program standards—while hamlets attacked across the province had fallen from 77 in June to 27 in November because, U.S. official Earl Young argued, so few remained worth attacking. Drawing on declassified U.S. State and Defense records, South Vietnamese archive files from National Archives Center II, and Vietnamese historical studies, this episode examines who actually controlled rural villages when darkness fell.
 
 CHAPTERS
 0:00 - Daylight Gates, Nighttime Collapse

@@ -10,7 +10,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-26 *(Phúc kiểm lần 2 hoàn tất cùng ngày sau vòng quay lui Tầng 5 & Tầng 6)* <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-7` (trước khi trình 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟢 PASS (QG-7) <!-- ENUM: "🟡 REVISE", "🟢 PASS (QG-7)", "🔴 BLOCKED" -->
+- **Kết luận:** 🟡 REVISE <!-- ENUM: "🟡 REVISE", "🟢 PASS (QG-7)", "🔴 BLOCKED" -->
 
 ### Bảng Điểm Định tính Tổng quan (`L3` — Đánh giá biên tập sau phúc kiểm tại Idea Stage, không phải dự đoán chỉ số khán giả)
 

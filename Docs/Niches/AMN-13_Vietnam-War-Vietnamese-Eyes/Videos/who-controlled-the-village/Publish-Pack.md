@@ -19,7 +19,7 @@
 Saigon Controlled the Day. Not the Night.
 ```
 ```text
-219 Hamlets Vanished in 60 Days: Why?
+From 219 Hamlets to 45 in Two Months: Why?
 ```
 ```text
 Why Saigon's Strategic Hamlets Collapsed at Night
@@ -27,7 +27,7 @@ Why Saigon's Strategic Hamlets Collapsed at Night
 
 ### 1.2. YouTube Description (`AX-8`, bản đầy đủ kèm `CHAPTERS` tại [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) §2)
 ```text
-By daylight, Saigon's officials still appeared to hold Long An province, listing 219 fortified Strategic Hamlets on paper. Sixty days later, an after-dark recheck found only about 45 still met their standard—while guerrilla attacks across the province had dropped from 77 to 27.
+In late 1963, South Vietnam's U.S.-backed government appeared to hold Long An province by day, reporting 219 completed Strategic Hamlets just south of Saigon. Two months later, a new estimate found only about 45 still met program standards—while hamlets attacked fell from 77 in June to 27 in November.
 
 Image: Archival pages from The Pentagon Papers (IV.B.2, NARA 5890494) and Viet Nam's Strategic Hamlets (Feb 1963); uncropped 16mm NARA reels (NAID 28773, 28774, 652988) and Signal Corps/U.S. Navy photographs (111-CCV); Natural Earth cartography. Script: Where They Stood: Vietnam War. Narration: AI historical voice.
 
