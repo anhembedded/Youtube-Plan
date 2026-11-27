@@ -17,7 +17,7 @@ Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([
 
 ### 1.1. Ba Cổng Cứng của Người Phụ trách (Human Gates - HG)
 Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác phẩm, có 3 cổng phê duyệt trực tiếp:
-1. 🔴 **HG-1 (tại Cổng QG-3):** Owner duyệt Bản thiết kế đạo diễn (`03_DIRECTOR_BLUEPRINT.md`) trước khi viết bất kỳ câu thoại kịch bản nào.
+1. 🔴 **HG-1 (tại Cổng QG-3):** Owner duyệt Bản thiết kế đạo diễn (`03_DIRECTOR_BLUEPRINT.md`) trước khi bắt đầu Tầng 4.
 2. 🔴 **HG-2 (sau Cổng QG-7):** Owner duyệt **Gói Tiền kỳ hoàn chỉnh** (Kịch bản, Storyboard, Kế hoạch âm thanh và Bản đọc thử nháp `audio_dry_run`).
    - **Quy tắc D-053:** Owner chỉ duyệt `HG-2` **sau khi Hội đồng phản biện 5 vai ở Tầng 7 (`QG-7`) đã thẩm tra và ký PASS**. Cấm trình nộp sản phẩm chưa qua phản biện độc lập.
 3. 🔴 **HG-3 (tại Cổng QG-8):** Owner nghiệm thu bản dựng video hoàn chỉnh (`.mp4`) trên thiết bị di động thật và duyệt gói xuất bản trước khi công chiếu.
@@ -33,7 +33,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 | Thoại lê thê / lệch nhịp hình ảnh / suy diễn tâm lý | Tầng 5 | `QG-5` | Nén từ ngữ, rà soát lại căn cứ tư liệu của cảm xúc. |
 | Lỗi phân cảnh / tư liệu vi phạm bản quyền / sai tỷ lệ | Tầng 6 | `QG-6` | Đổi phương án thị giác, thay thế ảnh hoặc chỉnh Spec mới. |
 
-- **Quy tắc Reset Trạng thái:** Khi kích hoạt Backtrack về Cổng $k$ do thay đổi nội dung trọng yếu (*material change*: câu hỏi trung tâm, `Narrative Engine`, mệnh đề cốt lõi, `Format Fit`, phạm vi hoặc lời hứa nội dung của `Packaging`), các cổng phía sau bị ảnh hưởng trực tiếp (kể cả Human Gate đã duyệt trước đó) **tự động chuyển về `🟡 Cần duyệt lại (Needs Re-approval)` / `STALE`** theo trường `REVALIDATION_SCOPE` (không nhất thiết chạy lại các phần không bị ảnh hưởng; chỉnh sửa `Marketing-only` giữ nguyên lời hứa nội dung không kích hoạt reset toàn dây chuyền).
+- **Quy tắc Reset Trạng thái:** Khi phải quay lui vì đổi câu hỏi, engine, mệnh đề cốt lõi, định dạng, phạm vi, lời hứa packaging, hướng sáng tạo hoặc payoff trọng yếu đã duyệt, mở lại cổng gốc và các cổng bị tác động theo `REVALIDATION_SCOPE`. Chỉnh nhịp nhỏ đúng ý đồ và chỉnh marketing giữ nguyên lời hứa không mở lại HG-1.
 - **Chính sách Chuyển đổi & Tương thích Ngược (`Migration Policy`, [D-161](../../../../Docs/Decisions/D-161_layer1-editorial-direction-upgrade-and-system-sync.md)):** Thay đổi cấu trúc biểu mẫu (`schema/template`) **không đồng nghĩa** với hủy hiệu lực nội dung (`content invalidation`). Không tự động đánh dấu `STALE` các video cũ chỉ vì biểu mẫu có thêm trường phiên bản/siêu dữ liệu:
   - *`Topic Pool`:* áp dụng quy trình mới.
   - *Đang ở Tầng 1–2:* ưu tiên chuyển sang quy trình mới.
@@ -78,8 +78,9 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 
 ### Cổng QG-3: Bản Thiết kế Đạo diễn (Director Blueprint) — 🔴 HUMAN GATE 1
 - **Tầng sở hữu:** Tầng 3 (Quy trình 2: Đạo diễn & Sáng tác).
-- **Hồ sơ đầu vào:** `01_EDITORIAL_DIRECTION.md` (QG-1) + `02_SOURCE_DOSSIER.md` (QG-2).
+- **Hồ sơ đầu vào:** `01_EDITORIAL_DIRECTION.md` (QG-1, mọi điều kiện bắt buộc đã đóng), `02_SOURCE_DOSSIER.md` (QG-2, chỉ dùng phạm vi được phép) và quy tắc Tầng 0 của ngách.
 - **Hồ sơ đầu ra:** `03_DIRECTOR_BLUEPRINT.md`.
+- **Trước khi duyệt:** Khi tiêu chí 1–7 đã đạt, ghi `🟡 Chờ Owner duyệt (HG-1)` và để tiêu chí 8 chờ quyết định. Chỉ ghi QG-3 PASS và mở Tầng 4 sau khi có chấp thuận của Owner cho đúng phiên bản.
 
 - **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_03](../workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md), mã `[QG3-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
 

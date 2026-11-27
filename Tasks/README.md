@@ -61,3 +61,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-010](backlog/TASK-010_strategic-hamlet-episode-2-fence-around-village.md) | Đã qua `QG-7` & `HG-2` (`VD-07`), mở Tầng 8. Chờ file giọng EN & `.srt` từ Owner để dựng `VP-015_en`. | P2 | 🟡 In progress |
 | [TASK-011](backlog/TASK-011_p2-series-ledger-cost-and-analytics-feedback.md) | Mở rộng P2 cho hệ thống 3×8 sau pilot: `SERIES_CONTENT_LEDGER`, theo dõi chi phí sản xuất và vòng lặp Analytics về Tầng 0–1 (`D-161`). | P2 | 🔵 Backlog |
 | [TASK-012](backlog/TASK-012_p2-evidence-reuse-dedup-and-effort-tracking.md) | Mở rộng P2 cho Tầng 2 sau pilot: tái sử dụng/khử trùng lặp nguồn liên tập, theo dõi effort nghiên cứu và kiểm toán truyền siêu dữ liệu hạ nguồn (`D-162`). | P2 | 🔵 Backlog |
+| [TASK-013](backlog/TASK-013_layer3-creative-directing-upgrade.md) | Tầng 3 dùng bản sắc ngách, bằng chứng hình ảnh và hướng kể đã duyệt để giao việc cho Tầng 4–8. | P1 | ✅ Done (2026-11-27) |

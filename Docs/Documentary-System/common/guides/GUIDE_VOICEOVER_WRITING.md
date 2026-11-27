@@ -115,12 +115,12 @@ Mỗi phát hiện phải chỉ đích danh **`Beat` / `Câu`** và xếp theo `
 - **`Medium` (Nên sửa / tinh chỉnh):** Người xem vẫn theo được ý chung nhưng mất sắc thái hoặc phải suy đoán thêm.
 - **`Low` (Ghi chú tối ưu):** Không làm đứt mạch hiểu; cân nhắc sửa nếu không làm phình thời lượng.
 
-### 4. Ba Hàng rào Bằng chứng Gốc & Ngân sách Mở bài (Source Entailment & Hook Word Cap)
+### 4. Ba phép kiểm Bằng chứng Gốc & Khả năng Hiểu Mở bài
 
 Khi rà soát kịch bản ở Bước `3b` (`QG-5`) và Vai 1–2 (`QG-7`), bắt buộc kiểm tra thêm 3 lỗi ngầm định mà công cụ đếm câu cơ học không phát hiện được:
 1. **`No Synthetic Events` (Cấm ghép sự kiện giả định & Đọc nhầm ngày lập biểu đồ):** Không ghép hai dữ kiện thật nhưng độc lập trong cùng tài liệu thành một cảnh hay sự kiện lịch sử không được nguồn ghi nhận (ví dụ: ghép *ước tính sụt giảm số ấp* + *lệnh cấm đi đêm* thành *"cuộc đi kiểm tra thực địa ban đêm"*). Với mọi biểu đồ hoặc bảng thống kê lưu trữ, phải kiểm tra **ngày lập tài liệu gốc** để phân biệt *dữ liệu thực tế*, *đường dự phóng*, và *ô lưới trống do mẫu giấy in sẵn*.
 2. **`Subgroup, Unit & Chronology Entailment` (Bảo toàn nhóm con, đơn vị & trình tự ngày ký):** Giữ nguyên đơn vị đo của nguồn (`hamlets attacked` ≠ `total attacks`), khung thời gian của từng vế so sánh, và phạm vi nhóm con khảo sát (`insecure villages` ≠ toàn bộ mẫu khảo sát; không suy rộng tâm lý của một nhóm sang mọi cộng đồng). Trước khi viết từ nối nhân quả (*"Confronted with that warning..."*), phải đối chiếu ngày ban hành giữa các văn bản để không đảo ngược trình tự thời gian thành quan hệ nhân quả.
-3. **`SEQ-01` Opening Word Cap cho Bản dài (`≤ 80` từ):** Tổng số từ toàn bài khớp WPM không đảm bảo phần Mở bài khớp khung thời gian. Với `Profile B: Long 16:9`, tổng lời đọc của `SEQ-01` (`0:00–0:35`) không vượt quá **`80` từ** (`~30–35 s` tính cả khoảng lặng ở `145–150 WPM`) để tránh dồn quá nhiều con số và trượt lời hứa tiêu đề/thumbnail sang gần phút thứ nhất khi thu âm thật.
+3. **Khả năng hiểu ở cửa mở:** Đo lời đọc thực tế, kiểm tra người xem nhận được lời hứa và đủ thông tin để hiểu. Áp dụng giới hạn từ hoặc giây đã duyệt cho ngách hay video. Dùng mốc mở bài của WORKFLOW_03 làm tham khảo cho các trường hợp còn lại.
 
 ---
 

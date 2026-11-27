@@ -38,7 +38,7 @@ Every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-8)`.
 2. **[RULE-08-AUDIO-COMPLIANCE] BROADCAST ACOUSTIC & SILENCE STANDARDS.**
    - Integrated Loudness: **−14 LUFS (±1.0 LUFS)**.
    - True Peak: **≤ −1.0 dBFS** (zero clipping across platform compression).
-   - Format Silence & Bed Compliance: exact-second silence windows from `05b` (`video-retime`) maintain faint room tone (`~ −36 dB`, no `0 dBFS` Dead Air) and obey the Format Profile silence cap (`<= 1` pause `0.8–1.5 s` at final twist on Short; `1.0–2.5 s` after major turns on Long; isolated outro BGM cue in final scene).
+   - Verify the exported audio implements the approved sonic cues and any timed silence or room tone. Investigate unintended silence, clipping and timing faults.
 
 3. **[RULE-08-SAFE-ZONE] SUBTITLE, GRAPHIC & CAPTION-LAYER HYGIENE.**
    - Keep all burned-in subtitles, source labels (`FX-19`), place/date markers (`FX-20`), and focal subjects strictly inside the Format Profile Safe Zone.
@@ -64,9 +64,9 @@ Declare `ACTIVE_PRODUCTION_PROFILE` at the top of `08_FINAL_QC.md`:
 
 | Production & QC Dimension | Profile A: `IF Short (9:16 · 1080×1920)` | Profile B: `IF Long (16:9 · 1920×1080)` |
 | :--- | :--- | :--- |
-| **Opening & Hook Verification** | Confirm `0–2 s` Sonic Entry Hook + `0–3 s` visual interrupt on contact sheet `0.0s..3.0s`; zero admin text clutter in `0–15 s`. | Confirm `0:00–0:30` Click-Promise Validation matches `Publish-Pack.md` Title & Thumbnail (`AX-1`). |
-| **Visual Pacing & Safe Zone** | `1080×1920` vertical; visual state change every `1.5–3.5 s` (hook) / `3–5 s` (body); safe box `top >= 12%`, `bottom >= 28%`, `right >= 15%`. | `1920×1080` landscape; `0` consecutive text-board runs (`FX-07`), `0` duplicate subtitle layers, `100%` archival footage obeys `fit: "contain"` rule (`LINT-FOOTAGE-FIT`). |
-| **Audio & Silence Realization** | Max `1` silence (`0.8–1.5 s` via `video-retime`) at final twist only; `-14 LUFS ±1.0`, `True Peak <= -1.0 dBFS`. | BGM cue/texture shifts at Sequence/Open-Loop boundaries (`~2–3 min`) + isolated closing BGM cue in final scene; `1.0–2.5 s` room-tone (`-36 dB`) silences; `-14 LUFS ±1.0`. |
+| **Opening & Hook Verification** | On actual frames and audio, confirm the approved feed opening and accessible focal point. | On actual frames and audio, confirm delivery of the approved Title & Thumbnail promise. |
+| **Visual Pacing & Safe Zone** | `1080×1920`, approved cadence and safe box `top >= 12%`, `bottom >= 28%`, `right >= 15%`. | `1920×1080`, approved cadence, no consecutive text boards or duplicate subtitles, archival footage framed with `contain`. |
+| **Audio & Silence Realization** | Approved listening intent and measured loudness and peak targets. | Approved listening intent and measured loudness and peak targets. |
 | **Packaging Deliverables** | `3` mobile-safe Title candidates (`<= 55` chars), clean Description & Pinned Comment (D-053), vertical cover `photo-set/cover_9x16.jpg`. | `3` Title candidates (`< 60` chars), Description with chapter timestamps & citations, Pinned Comment (D-053), `3` thumbnail variants (`thumbnail_1..3.jpg` / `thumbnail_16x9.jpg`), clickable End-Screen layout. |
 
 ## PROCEDURE (Strict Linear Order: Step 0 → Step 7)
@@ -75,7 +75,7 @@ Declare `ACTIVE_PRODUCTION_PROFILE` at the top of `08_FINAL_QC.md`:
    - Check if the recorded/synthesized voice audio and `.srt` exist in `produce/` or `clips/`. If missing, **STOP** and ask the Owner to generate/record the voice from `05b_VOICE_PRODUCTION.md` (never trigger paid external APIs without Owner action).
 1. **Step 1 — Curate High-Res Visual Assets & Process Audio (`assets/`, `clips/`):**
    - Verify all `VA-n` images/clips in `images/` and `clips/` match `02_SOURCE_DOSSIER.md` Part 3 rights and Platform Readiness (`LOW-RES` assets handled via `T3-RESTORED` or framed `contain` layout).
-   - Apply `video-retime` / clip splitting to realize the exact-second silence windows from `05b_VOICE_PRODUCTION.md` while keeping a `-36 dB` room-tone bed (no `0 dBFS` Dead Air). Synchronize `.srt` subtitles word-for-word.
+   - Use `video-retime` or clip splitting for approved timed pauses. Realize the approved room tone or intentional silence and synchronize `.srt` subtitles.
 2. **Step 2 — Assemble `vidkit` Project & Run Demo/Scene-First Gate (`[RULE-08-ENGINEERING-FIDELITY]`):**
    - Configure `project.json` and `scenes.json` for `100%` of scenes (auditing every scene including all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md`).
    - Run `vidkit video-check` and `vidkit video-build --lint-only` until `0` errors and `0` `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` warnings remain.
@@ -104,12 +104,12 @@ Declare `ACTIVE_PRODUCTION_PROFILE` at the top of `08_FINAL_QC.md`:
 ## ACCEPTANCE (QG-8 and HG-3 Evaluation Matrix — 1:1 Rule Binding)
 Every test ID must evaluate to PASS with measured evidence (criterion 8 is completed and signed by the Owner at `HG-3`):
 - [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` warnings); master `.mp4` rendered in `1080p+`, `30 fps`, H.264/AAC with `0` dropped frames and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
-- [ ] `[QG8-CRIT-2]` (`[RULE-08-AUDIO-COMPLIANCE]`): Measured audio probes confirm Integrated Loudness **−14 LUFS (±1.0)** and True Peak **≤ −1.0 dBFS**; format-safe silence windows preserve room tone (`~ −36 dB`, `0` Dead Air) and Format Profile BGM resets / sonic hook / isolated outro cue are intact.
+- [ ] `[QG8-CRIT-2]`: Measured audio probes confirm **−14 LUFS (±1.0)** and True Peak **≤ −1.0 dBFS**. The render preserves approved timing, intelligibility, cues and intentional silence.
 - [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, positioned inside Format Profile Safe Zones, with sidecar `.srt` renamed (`*_CC_youtube.srt`) so no duplicate subtitle layer appears.
 - [ ] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): 100% of second-by-second contact sheets inspected via `review-video` (`0` unresolved `FLAG` rows); every map shot (`FX-08`) exhibits active motion across frames and mute-readable copy (`[RULE-06-MAP-SELF-EXPLANATORY]`).
 - [ ] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`): `Publish-Pack.md` aligns with the `PACKAGING-LOCKED` promise (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3): human-sounding titles (targeting `<= 55` chars Short / `< 60` chars Long, justified exceptions noted; zero AI clichés or causal inflation), clean Description & Pinned Comment (D-053) with all internal `[SRC-xx]`/`[F-xx]` codes stripped from copy-paste blocks, and rendered thumbnail/cover assets inspected on frame.
 - [ ] `[QG8-CRIT-6]` (`Step 5 Niche Publishing Deliverables`): All niche-specific publishing deliverables declared at `QG-1` / Layer 0 verified (Selected Sources card, End-Screen space, public Research Notes timecode match, AI disclosure / provenance compliance; else marked `N/A`).
-- [ ] `[QG8-CRIT-7]` (`Continuous Full-Export Film Audit`): For all Long `16:9` videos (Short marked `N/A — Short`), full export verified as a continuous film with sound: explanatory sequences retain visual purpose with zero consecutive text-board runs (`FX-07`) and zero static slideshow regressions.
+- [ ] `[QG8-CRIT-7]`: Verify the exported film with sound against the approved opening, visual payoffs, legibility, pacing and ending. For Long, inspect the full continuous export for exposition fatigue, consecutive text boards and static slideshow regressions.
 - [ ] `[QG8-CRIT-8]` (`[RULE-08-MOBILE-SCREEN]`, `[RULE-08-HUMAN-GATE-3]`): AI leaves physical phone checks un-ticked (`[ ]`) at handoff; Owner completes physical mobile device audit (30–40 cm viewing distance, phone speakers, app UI clearance) and records formal `PASS 🔴 HG-3` sign-off before publication.
 
 ## SELF-CHECK (answer yes or no; fix every "no")

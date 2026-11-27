@@ -30,7 +30,7 @@
 4. **Phân loại Tính toàn vẹn Tư liệu (`T1–T6`, cấm `T7`) `[RED-04]` (nhãn hiển thị theo ngôn ngữ đích `[lang]`):**
    - `[T1-ARCHIVE]`, `[T2-ILLUSTRATIVE]`, `[T3-RESTORED]` (`"Restored"` / `"Phục chế"`), `[T4-EXPLANATORY]`, `[T5-RECONSTRUCTION]`, `[T6-CONTEMPORARY]` (`"Contemporary footage"` / `"Hiện trường ngày nay"`). Cấm tuyệt đối `[T7-AI-SYNTH-PROHIBITED]`.
 5. **Bàn giao CTA & Màn hình kết:** [Ghi rõ vị trí, thời lượng, chữ trên hình, vùng chừa nút End-Screen tương tác (với Long 16:9) hoặc thẻ hồ sơ cuối (với Short 9:16) theo Module 2 của Blueprint.]
-6. **Điểm mới so với 2 video gần nhất (`[RULE-06-NOVELTY]`):** [Nêu rõ ít nhất 1 lựa chọn thị giác hoặc âm thanh khác với 2 tập liền trước.]
+6. **Dấu ấn thị giác và âm thanh:** [Lựa chọn giữ hoặc điều chỉnh theo Blueprint. Nếu có đánh đổi trọng yếu, ghi phương án và lý do chọn.]
 
 ---
 
@@ -89,11 +89,11 @@
 
 <!-- REQUIRED: STORYBOARD_EVALUATION_CHECKLIST -->
 - [ ] `[QG6-CRIT-1]` (`[RULE-06-PRODUCTION-GROUNDING]`, `[RULE-06-VALUE-ADD-VISUALS]`): All 10 fields populated for 100% of shots using `Beat & Anchor Cue`, explicit `Visual Purpose` tags (`[HOOK-CONTRAST]`, `[PROOF]`, `[ORIENTATION]`, `[SCALE]`, `[METAPHOR]`, `[BREATH]`), and `[Asset Spec mới: ... | FALLBACK: ...]` wherever a new asset/effect is needed.
-- [ ] `[QG6-CRIT-2]` (`[RULE-06-VISUAL-INTEGRITY]`): 100% of shots tagged `T1`–`T6` with target-language disclosure labels (`0` `T7` synthetic fakes) and verified against cleared Layer 2 rights & Platform Readiness.
-- [ ] `[QG6-CRIT-3]` (`Format Profile Visual Pacing & Safe Zones`): Hold durations and visual state changes obey the locked **Format Profile** (`<= 3.5 s` static on Short; `<= 4.0 s` unjustified hold on Long; explicit `9:16` / `16:9` Safe Zone clearance).
+- [ ] `[QG6-CRIT-2]`: Each shot has a `T1–T6` tag, applicable localized disclosure and cleared rights. Central visual payoffs implement the approved evidence or disclosed fallback. Planned assets remain identified as such until verified.
+- [ ] `[QG6-CRIT-3]`: Visual pacing serves the approved direction and safe zones are clear.
 - [ ] `[QG6-CRIT-4]` (`Procedure 2` & `[RULE-06-MAP-SELF-EXPLANATORY]`): Text-by-role hierarchy separated from subtitles (zero redundant `FX-07` boxes repeating narration; source disclosures preserved) AND 100% of map shots (`FX-08`) are mute-readable with active animation.
-- [ ] `[QG6-CRIT-5]` (`[RULE-06-AUDIO-STANDARD]`): 4-layer audio plan targets `−14 LUFS (±1.0)` / `True Peak <= −1.0 dBFS`, includes Format-appropriate sonic hook (`0–2 s` Short) or BGM cue resets (`~2–3 min` Long + isolated outro), and obeys the Format Silence Cap (`check_stock.py` exit 0).
-- [ ] `[QG6-CRIT-6]` (`[RULE-06-ALTERNATIVES]`, `[RULE-06-NOVELTY]`): `>= 2` genuinely different visual treatments compared for opening (`S01`, obeying niche motion rules) and climax shots with recommendation marked, plus named visual/audio novelty vs. the last 2 videos.
+- [ ] `[QG6-CRIT-5]`: Audio plan follows the approved listening intent and mix targets. Confirm sound provenance and stock (`check_stock.py`), and distinguish designed sound from authentic recordings.
+- [ ] `[QG6-CRIT-6]`: Visual and sonic identity are preserved. Record the selected treatment and any material alternatives or variations.
 - [ ] `[QG6-CRIT-7]` (`[RULE-06-PREVIEW-BEFORE-GATE]`): Rendered `preview/Sxx_preview.jpg` frames exist for 100% of shots and `06_VISUAL_STORYBOARD_review.html` builds with `0` missing files; frames checked for focal point, phone-size legibility, UI overlap, and shot-row match.
 - [ ] `[QG6-CRIT-8]` (`Procedure 3 CTA Handoff`): Director's CTA / end-screen plan (or deliberate omission) carried cleanly into visual and audio layers with zero unauthorized script edits.
 - [ ] `[QG6-CRIT-9]` (`Procedure 6 Long-Form Motion Audit`): For all Long `16:9` videos (Short marked `N/A — Short`), the `60–90 s` continuous moving-preview check is completed with preview path, timecodes, and verdict recorded, confirming zero consecutive text-board sequences or static slideshows.

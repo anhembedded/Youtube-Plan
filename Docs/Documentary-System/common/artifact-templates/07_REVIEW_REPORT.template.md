@@ -4,7 +4,7 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS, HG2_APPROVAL -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Phản biện Khóa theo Định dạng (`ACTIVE_REVIEW_PROFILE`):** [`Profile A: Short 9:16 (0–3s mute hook & 0–15s anti-admin · 10–15s lock-in & 45–60% mid-shift · trần câu 15–18 từ · tối đa 1 khoảng lặng 0.8–1.5s ở twist cuối)` / `Profile B: Long 16:9 (0–30s xác nhận Title/Thumbnail · Open Loop mỗi 2–3 phút · Conversational Tension & nhịp sóng · khoảng lặng 1.0–2.5s có Room Tone -36 dB)`]
+- **Hồ sơ Phản biện (`ACTIVE_REVIEW_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`]. Đối chiếu Blueprint và các ràng buộc ngách.
 - **Giai đoạn Kiểm định (`RULE-07-IDEA-LEVEL`):** `Idea Stage` (trước khi thu giọng thật & dựng bản cuối; các thông số phụ thuộc file giọng/render thật được ghi `chờ giọng` / `chờ dựng`)
 - **Tính độc lập ngữ cảnh (`RULE-07-INDEPENDENCE`):** [Xác nhận phiên phản biện độc lập với phiên viết kịch bản/storyboard]
 - **Ngách:** {{NICHE_NAME}}
@@ -31,27 +31,27 @@
 
 ### Vai 1: Thẩm tra viên Dữ kiện, Sự thật & Quy gán Văn nói (Fact, Evidence & Spoken Attribution Auditor)
 <!-- REQUIRED: FACT_AUDIT_REPORT -->
-- **Đối chiếu `05_SCRIPT.md` & Nhãn hình `06` với `02_SOURCE_DOSSIER.md` (`F/I/H/U`):** [Dẫn các mã `Beat`, `F-n`, `I-n`, `H-n`, `U-n` đã kiểm; xác nhận `0` lỗi thổi phồng độ chắc chắn, đặc biệt ở câu Hook `0–3 s` / `0–30 s`]
+- **Đối chiếu `05_SCRIPT.md` & Nhãn hình `06` với `02_SOURCE_DOSSIER.md` (`F/I/H/U`):** [Dẫn các mã `Beat`, `F-n`, `I-n`, `H-n`, `U-n` đã kiểm; xác nhận `0` lỗi thổi phồng độ chắc chắn, đặc biệt ở cửa mở đã duyệt]
 - **Kiểm tra `[RED-03]`, Giới hạn Nguồn & `Niche-Adaptive Storytelling Fuel (SF-n)`:** [Xác nhận lời thoại giữ nguyên `Scope Boundary` / `Evidence Limitation` / `Quantitative Scope`; cảm xúc/trích dẫn neo đúng `SF-n` và bối cảnh `Speaker Stance` — `N/A` trích dẫn hợp lệ với chủ đề cơ chế/khuyết danh]
 - **Kiểm tra Quy gán `[I-n]` gọn theo `Spoken Attribution Alias`:** [Xác nhận kịch bản dùng `Spoken Alias` (ưu tiên `≤ 5 từ`, linh hoạt theo độ rõ) hoặc gán nguồn cấp đoạn/beat, không lặp cụm rào đón kiểu Wikipedia trong từng câu lẻ]
 
 ### Vai 2: Nhà phê bình Giữ chân, Tự sự & Văn nói cho Tai nghe (Retention, Narrative & Ear-Readiness Critic)
 <!-- REQUIRED: NARRATIVE_CRITIC_REPORT -->
-- **Cầu nối Đóng gói → Mở đầu (`Packaging-to-Opening Bridge` so với `01_EDITORIAL_DIRECTION.md` §3 & `PACKAGING-LOCKED` ở `03`):** [Đối chiếu `Beat B01` / `Shot S01` với Title & Thumbnail / Visual Hook; xác nhận không mở kiểu nhãn bảo tàng trong `0–15 s` (Short) và không dùng câu mở rập khuôn AI]
-- **Kiểm toán Mốc Giữ chân & Open Loops theo `ACTIVE_REVIEW_PROFILE`:** [Dẫn mã `Beat` cụ thể cho mốc `10–15 s` Lock-in & `45–60%` Mid-Shift (Short), hoặc các mốc `Mini-Payoff + Open Loop` mỗi `~2–3 phút` (Long)]
-- **Giọng kể `Conversational Tension` & Tương phản Độ dài Câu:** [Đánh giá tỷ lệ văn nói giàu sức căng (~80%) vs. cao trào điện ảnh (~20%); đối chiếu chuỗi độ dài câu từ `check_narration.py`]
+- **Cầu nối Packaging → Mở đầu:** [Dẫn beat/shot cho thấy lời hứa đã duyệt được thực hiện và đủ ngữ cảnh.]
+- **Tiến triển và payoff:** [Dẫn beat cho thấy người xem hiểu thêm gì và lý do đi tiếp.]
+- **Giọng kể và nhịp:** [Đối chiếu lời thoại thực tế với giọng ngách và trải nghiệm nghe đã duyệt.]
 - **Phúc kiểm Giả định Khán giả & Chứng cứ (`AA-01`..`AA-24`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) theo `Audience Contract` (`01` §1.1) & `AX`:** [Đánh giá độc lập tách bạch khỏi `AX` / Retention / Editorial, đối chiếu với `Channel/Subject Familiarity` & `Prior Knowledge Floor/Ceiling`; dẫn các dòng `Beat/Câu` (`AA-01..21`), kiểm khớp thời lượng từng Beat (`AA-23`), đồng bộ Pass Log (`AA-22`), kiểm `AA-07`/`AA-24` trên `preview/` và kiểm `Mandatory Counter-Evidence` (`01` §5) không bị bỏ sót]
 
 ### Vai 3: Người bảo vệ Tầm nhìn Đạo diễn & Bản đồ Khoảng lặng (Director Vision & Silence Guardian)
 <!-- REQUIRED: VISION_GUARDIAN_REPORT -->
 - **Độ khớp với `03_DIRECTOR_BLUEPRINT.md` (`HG-1`):** [Kiểm tra cân bằng 2 trục `Macro ↔ Micro`, triển khai `2–3` Sensory Anchors (`SF-n`), và ẩn dụ thị giác vượt lên trên minh họa chữ đơn thuần]
-- **Kiểm toán Bản đồ Khoảng lặng theo Định dạng (`Format-Safe Silence Map`):** [Short: xác nhận tối đa `1` khoảng lặng `0.8–1.5 s` ở cú lật cuối và `0` khoảng lặng giữa bài `>= 1.0 s`; Long: xác nhận các khoảng lặng `1.0–2.5 s` có Room Tone `-36 dB` đặt đúng sau bước ngoặt]
+- **Âm thanh và khoảng lặng:** [Kiểm nhịp, nguồn âm và các cue hoặc chủ ý bỏ qua đã duyệt.]
 - **Bàn giao CTA / Màn hình kết:** [Xác nhận khớp với Module 2 của Blueprint và tạo động lực tương tác thật]
 
 ### Vai 4: Kỹ sư Khả thi Sản xuất, Khung hình & Xem Tắt tiếng (Production Viability, Frame & Mute-Comprehension Engineer)
 <!-- REQUIRED: PRODUCTION_VIABILITY_REPORT -->
 - **Kiểm tra trực tiếp `preview/Sxx_preview.jpg` (4 tiêu chí F-1..F-4) & `Platform Readiness`:** [Trích dẫn ít nhất 2–3 shot tiêu biểu đã soi; xác nhận không dùng ảnh `LOW-RES` làm hero shot toàn khung mà thiếu xử lý `T3`/`contain`]
-- **Kiểm tra Tắt tiếng (`Silent-Scroll 0–3 s` trên Short & `[RULE-06-MAP-SELF-EXPLANATORY]` trên Bản đồ `FX-08`):** [Xác nhận `S01` gây tò mò ngay cả khi tắt tiếng, chữ không đè vùng an toàn `9:16`, và 100% shot bản đồ tự hiểu khi tắt tiếng + có animation rõ ràng]
+- **Kiểm tra tắt tiếng:** [Cửa mở Short và bản đồ FX-08 đọc được theo mục đích thiết kế, trong vùng an toàn.]
 - **Các hạng mục ghi nhận `chờ giọng` / `chờ dựng` cho Tầng 8:** [Liệt kê rõ các thông số sẽ đo trên file thu thật và bản render cuối]
 
 ### Vai 5: Chuyên viên Chính sách Nền tảng, Bản quyền & Chống Slideshow (Platform Policy, Rights & Anti-Slideshow Specialist)
@@ -89,10 +89,10 @@
 
 <!-- REQUIRED: QG7_EVALUATION_CHECKLIST -->
 - [ ] `[QG7-CRIT-1]` (`[RULE-07-INDEPENDENCE]`, `[RULE-07-IDEA-LEVEL]`, `[RULE-07-NO-RUBBER-STAMP]`): Review executed in an independent context at the Idea Stage (`chờ giọng` / `chờ dựng` separated cleanly); all 5 roles cite concrete Beat, Shot, Claim (`F/I/H/U`), and Asset (`VA-n`) IDs plus mechanical tool outputs (`check_narration.py`, `craft_signals.py`, `check_stock.py`, and `preview/Sxx_preview.jpg` inspection).
-- [ ] `[QG7-CRIT-2]` (`[RULE-07-FORMAT-RETENTION-AUDIT]`, `D-160`): Package passes the locked **Format Review Profile** — Packaging-to-Opening Bridge (`01` → `05`/`06`), Anti-Admin/Anti-AI-Cliché Opening, Retention Checkpoints (`10–15 s` & `45–60%` for Short; `~2–3 min` Open Loops for Long), Conversational Tension & sentence-length contrast (`<= 3` consecutive same-bucket sentences), format-safe Silence Map, `[TARGET_AUDIENCE]` blind-spot calibration, and independent novice-listener & fidelity verification of `AA-01`..`AA-24` (`0` unresolved `High` gaps, `AA-07`/`AA-24` verified on preview frames, Pass Log & per-beat runtime reconciled).
+- [ ] `[QG7-CRIT-2]`: Actual narration and storyboard fulfil the approved packaging, progression, payoff, creative identity and listening intent. Independently verify D-160 `AA-01`–`AA-24`, including visual checks for AA-07, with zero unresolved High comprehension gaps.
 - [ ] `[QG7-CRIT-3]` (`[RULE-07-DEFECT-SCHEMA]`, `[RULE-07-ZERO-TOLERANCE]`): 100% of findings logged with all 6 fields + severity; `0` unresolved `Critical` or `Major` defects remain.
 - [ ] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): Zero violations of Layer 0 `[RED-*]` or `[BAN-*]` (100% `F/I/H/U` level-freezing intact, `[RED-03]` emotions grounded in `SF-n` quotes, `[I-n]` uses concise Spoken Aliases, `0` `T7` synthetic fakes, and `100%` `T1–T6` visual/audio rights & Platform Readiness cleared).
-- [ ] `[QG7-CRIT-5]` (`Role 4 & Role 5 Platform Viability`): Confirmed `9:16` silent-scroll `0–3 s` comprehension & UI safe zones (for Shorts), `[RULE-06-MAP-SELF-EXPLANATORY]` (mute-readable + animated) on all map shots, plus AI disclosure and anti-slideshow / anti-redundant-text-card (`FX-07`) compliance.
+- [ ] `[QG7-CRIT-5]`: Short opening comprehension on mute and UI safe zones verified when applicable. Verify map readability and motion, AI disclosure and anti-slideshow and text-card hygiene.
 - [ ] `[QG7-CRIT-6]` (`Niche Public Research Notes`): Where required by the niche, major claims in narration and on-screen labels trace accurately to cited passages in the public Research Notes and `02_SOURCE_DOSSIER.md` (else marked `N/A`).
 - [ ] `[QG7-CRIT-7]` (`Niche Moving Preview`): Where required by the active niche's visual standard (e.g. long-form explanatory sequences), the `QG-6` moving preview was watched and verified free of static slideshow/asset-gap defects (else marked `N/A`).
 - [ ] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Owner formal approval recorded (`PASS 🔴 HG-2`) before voice synthesis or final production build begins.
