@@ -2,7 +2,7 @@
 
 <!-- SCHEMA: PUBLISH_PACK_V1 -->
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`, `VP-021_en`)
-- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, `8–10 phút`)
+- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — `D-163`)
 - **Track & Ngôn ngữ:** `Track EN (Channel/)` · Tiếng Anh (English)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-26

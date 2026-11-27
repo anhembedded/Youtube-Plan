@@ -5,7 +5,7 @@
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`)
 - **Định dạng:** Bản dài `16:9` <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
 - **Hồ sơ Kiến trúc Khóa theo Định dạng (`ACTIVE_ARCHITECTURE_PROFILE`):** `Profile B: Long 16:9 (5 phân đoạn giữ chân · Intro SEQ-01 <=6% / 0:00–0:40 · Re-hook mỗi chuyển đoạn · Climax muộn ~85–92% · Thoát nhanh SEQ-05 <=35–50s · Beat 15–45s)`
-- **Thời lượng mục tiêu:** `9:00` (`540 giây`, trong khung `8–10 phút` của series)
+- **Thời lượng tự nhiên dự kiến:** `~9:00` (`~540 giây` ở nháp 16 nhịp hiện tại — không ép khung phút cứng theo [D-163](../../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md))
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-26 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-4`

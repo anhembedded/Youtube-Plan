@@ -12,7 +12,7 @@ Vì `AMN-14` giải thích cơ chế của các sự kiện và hệ thống hi�
 - **Kiến trúc đồ họa:** Sơ đồ hệ thống, chuỗi nhân quả, luồng dữ liệu, mô hình vật lý và biểu đồ dựng trên nền tối dễ đọc trên điện thoại, kết hợp engine đồ họa động `HTML5 + SVG + GSAP` ghép vào `vidkit` ([D-155](../../../Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md)).
 - **Phân tách ảnh minh họa và bằng chứng:** Mọi sơ đồ/mô phỏng cơ chế phải mang tính trừu tượng hoặc sơ đồ hóa rõ ràng, tuyệt đối không gắn nhãn hoặc tạo cảm giác đây là ảnh chụp hiện trường thật (`[RED-04]`).
 - **Tỷ lệ khung hình ([D-157](../../../Decisions/D-157_open-amn14-everything-explained-discover.md)):**
-  - Trục chính: `16:9` (`1920×1080`), mục tiêu 8–12 phút.
+  - Trục chính: `16:9` (`1920×1080`), thời lượng tự nhiên theo chiều sâu cơ chế & bằng chứng ([D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)).
   - Phễu kéo: `9:16` (`1080×1920`), 1–3 phút (vùng an toàn: chữ và chi tiết chính cách mép trên 15% và mép dưới 20%).
 
 ---

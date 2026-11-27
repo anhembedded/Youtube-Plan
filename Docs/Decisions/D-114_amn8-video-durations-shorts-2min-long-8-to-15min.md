@@ -27,10 +27,10 @@
   - Tốc độ đọc đĩnh đạc (~110–125 từ/phút), có khoảng nghỉ thở tự nhiên (`[short pause]`, 0.5–1.0s) giữa các ý chính ([D-105](D-105_vidkit-pacing-marks-and-report.md)).
   - Đủ không gian triển khai trọn vẹn: Nghịch lý thị giác đầu video (`AX-1`) -> Khám phá giải phẫu chi tiết vật liệu (`AX-4`) -> Cơ chế khớp nối độc đáo -> Đối chiếu thực chiến vs nghi lễ (`AX-6`) -> Ứng dụng võ học & yếu tố bất ngờ kèm B-roll Oger 1908 ([D-113](D-113_amn8-contextual-broll-and-copyright-guardrails.md)) -> Câu hỏi gợi mở triết lý sinh tồn & Thẻ bảo tàng minh bạch (`AX-8`, `AX-10`).
 
-### 2.2. Video Dài (Khung ngang 16:9) — Từ 8 đến 15 phút
-- **Thời lượng mục tiêu:** 8 đến 15 phút (khung ngang 1920×1080, 30fps).
+### 2.2. Video Dài (Khung ngang 16:9) — *(Cập nhật 2026-11-27 theo [D-163](D-163_remove-long-form-duration-cap-natural-runtime.md): Bỏ trần 8–15 phút, giữ thời lượng tự nhiên theo nội dung)*
+- **Thời lượng mục tiêu:** Không áp khung phút cứng; chiều sâu nội dung & bằng chứng tự quyết định độ dài (`1920×1080`, `30fps`). *(Ghi chú gốc 2026-11-15 là `8–15 phút`; phần giới hạn thời lượng Video Dài đã được [D-163](D-163_remove-long-form-duration-cap-natural-runtime.md) gỡ bỏ ngày 2026-11-27; chuẩn Shorts `9:16` ~2 phút ở §2.1 vẫn giữ nguyên).*
 - **Ý nghĩa kinh tế & thuật toán:**
-  - Đạt ngưỡng tối thiểu 8 phút của YouTube để bật tính năng **Quảng cáo giữa video (Mid-roll ads)**, tối ưu hóa doanh thu khi kênh đủ điều kiện tham gia YouTube Partner Program (YPP, `Clarify 2.0`, `D-012`).
+  - Mốc tối thiểu 8 phút của YouTube chỉ là ngưỡng tham khảo kỹ thuật để bật **Quảng cáo giữa video (Mid-roll ads)** khi kênh đủ điều kiện tham gia YouTube Partner Program (YPP, `Clarify 2.0`, `D-012`) — không ép cắt hay độn nội dung để đạt khung phút cố định.
   - Đạt độ sâu của một bộ phim tài liệu văn hóa / bảo tàng ngắn chuyên sâu, giữ chân người xem yêu thích lịch sử thực thụ (Audience Retention & Watch Time).
 - **Cấu trúc nhiều hồi (Multi-Act Narrative):**
   - **Act 1 — Khởi đầu & Nghịch lý (The Visual Paradox & First Glimpse):** 1:30 – 2:00.

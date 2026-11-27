@@ -71,8 +71,8 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
 - **9:16 Platform Safe Zone (Mandatory):** Keep focal subjects (`FOCUS_Y`) and all non-subtitle text inside the central safe box (`top >= 12%`, `bottom >= 28%`, `right >= 15%`) so TikTok/Shorts/Reels UI buttons and captions never collide.
 - **Audio Hook & Silence Cap:** Open with a clean sonic entry within `0–2 s` (ambient swell or tactile foley); max **`1` strategic silence (`0.8–1.5 s`)** placed ONLY at the final cognitive twist.
 
-### Profile B: `IF Long (16:9 · 10–12 min)` *(IGNORE Short caps)*
-- **Shot Granularity & Context Hygiene:** Target `4–10 s` per shot (`~70–130` shots total) using internal camera motion or staged graphic callout reveals instead of fragmenting into 300 micro-rows. Group shots by Sequence (`SEQ-01..SEQ-05`); when a storyboard exceeds `80` shots, draft and audit sequence-by-sequence to prevent late-video degradation in Act IV–V.
+### Profile B: `IF Long (16:9 · natural runtime)` *(IGNORE Short caps; no fixed minute ceiling or floor, `D-163`)*
+- **Shot Granularity & Context Hygiene:** Target `4–10 s` per shot scaled naturally to runtime (no fixed shot-count ceiling or floor) using internal camera motion or staged graphic callout reveals instead of fragmenting into excessive micro-rows. Group shots by Sequence (`SEQ-01..SEQ-n`); when a storyboard exceeds `80` shots, draft and audit sequence-by-sequence to prevent late-video degradation in later Acts.
 - **Visual Variety & Anti-Slideshow Rule:** Never run `> 2` consecutive text/quote cards (`FX-07`) or `> 15 s` on one static document without progressive callouts, angle shifts, or `T4/T5` visual proof.
 - **Sonic Reset Cadence:** Shift BGM cue or texture at every major Sequence / Open-Loop boundary (`~2–3 min`) to prevent ear fatigue, while keeping a dedicated closing cue isolated in the final scene. Strategic silences (`1.0–2.5 s`, room tone `-36 dB`) allowed after major turns.
 

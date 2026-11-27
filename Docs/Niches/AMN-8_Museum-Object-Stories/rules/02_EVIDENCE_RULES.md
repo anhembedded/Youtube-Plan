@@ -9,16 +9,16 @@
 
 ## 1. Hệ thống Phân loại Bằng chứng & Định danh Nguồn Đọc Tự nhiên (`F / I / H / U`)
 
-Mọi dữ kiện đưa vào hồ sơ `02_SOURCE_DOSSIER.md` và kịch bản ngách `AMN-8` phải được phân loại, gán nhãn và chuẩn bị sẵn **Định danh nguồn nói tự nhiên (`Spoken Attribution Alias ≤ 5 từ`)** theo `WORKFLOW-02/05 V3`:
+Mọi dữ kiện đưa vào hồ sơ `02_SOURCE_DOSSIER.md` và kịch bản ngách `AMN-8` phải phân loại theo chuẩn `WORKFLOW-02/05`, ghi rõ **phạm vi chứng minh (`Entailment` & `Scope Boundary`: dữ kiện cấp nhóm hiện vật/tuyến đường vs. dữ kiện riêng của hiện vật trung tâm)** và chuẩn bị **Định danh nguồn nói tự nhiên (`Spoken Attribution Alias`)**:
 
 1. **`F-n` (Fact — Sự thật vật lý & lịch sử đã xác thực):**
-   - Dữ kiện từ hồ sơ bảo tàng chính thức (The Metropolitan Museum of Art, The Cleveland Museum of Art, British Museum, Bảo tàng Cố cung, Bảo tàng Lịch sử Quốc gia...), văn bia, văn bản cổ hoặc chuyên khảo học thuật đã qua phản biện (như Hearn 2008 cho cuộn tranh Nam tuần).
+   - Dữ kiện từ hồ sơ bảo tàng chính thức (The Metropolitan Museum of Art, The Cleveland Museum of Art, British Museum, Bảo tàng Cố cung, Bảo tàng Lịch sử Quốc gia...), văn bia, văn bản cổ hoặc chuyên khảo học thuật đã qua phản biện (như Hearn 2008 cho cuộn tranh Nam tuần). Dữ kiện mục lục đơn thuần (`kích thước, chất liệu, mã nhập kho`) hợp lệ từ 1 hồ sơ bảo tàng chính thức; luận điểm lịch sử/tuyến giao lưu phức tạp cần đối chiếu nguồn độc lập hoặc tách rõ giới hạn.
    - Bắt buộc ghi rõ: Mã số lưu trữ hiện vật (`Accession Number`), kích thước thật (`cao × rộng × dày`), chất liệu, niên đại xác thực, nơi trưng bày và đường dẫn lưu trữ tại `Docs/Niches/AMN-8_Museum-Object-Stories/Evidence/`.
 2. **`I-n` (Interpretation — Nhận định học thuật / Giám tuyển):**
-   - Luận điểm phân tích về ý nghĩa biểu tượng, kỹ thuật chế tác hoặc mục đích sử dụng từ giám tuyển bảo tàng và các nhà nghiên cứu lịch sử nghệ thuật.
-   - **Quy tắc `Spoken Attribution Alias (≤ 5 từ)` (`RULE-02-STORYTELLING-FUEL`, `RULE-05-EVIDENCE-INLINE`):**
-     - Trong bảng `02_SOURCE_DOSSIER.md`, bắt buộc tạo cột **Định danh nói ngắn gọn ($\le 5$ từ)** cho mọi mệnh đề `I-n` (ví dụ: *"giám tuyển tại Cleveland"*, *"hồ sơ bảo tàng Met"*, *"nhà sử học Maxwell Hearn"*, *"nhóm khảo cổ học"*).
-     - Khi viết kịch bản đọc to ở Tầng 5 (`05_SCRIPT.md`), **cấm nhồi tên sách, năm xuất bản hay mệnh đề quan hệ lồng ghép kiểu Wikipedia** làm gãy nhịp thở câu văn. Chỉ cần đặt alias tự nhiên một lần ở đầu beat/nhóm câu.
+   - Luận điểm phân tích về ý nghĩa biểu tượng, kỹ thuật chế tác hoặc mục đích sử dụng từ giám tuyển bảo tàng và các nhà nghiên cứu lịch sử nghệ thuật (tách rõ *nhận định giám tuyển* với *kết quả giám định khoa học trực tiếp*).
+   - **Quy tắc `Spoken Attribution Alias` (`RULE-02-STORYTELLING-FUEL`, `RULE-05-LEVEL-FREEZING`):**
+     - Gợi ý nhãn nói ngắn gọn khoảng **`<= 5 từ`** (ví dụ: *"giám tuyển tại Cleveland"*, *"hồ sơ bảo tàng Met"*, *"nhà sử học Maxwell Hearn"*), nhưng **ưu tiên tính rõ ràng & đúng chủ thể/thời điểm hơn giới hạn số từ cứng** (mở rộng tự nhiên hoặc gắn nguồn theo nhóm câu khi rút ngắn làm nhòe thông tin).
+     - Khi viết kịch bản đọc to ở Tầng 5 (`05_SCRIPT.md`), tránh nhồi tên sách, năm xuất bản hay mệnh đề quan hệ lồng ghép kiểu Wikipedia làm gãy nhịp thở câu văn.
      - **Ví dụ chuẩn hóa trong `AMN-8`:**
        - ❌ **SAI (Văn dịch hồ sơ nặng nề):** *"Trên đỉnh chuôi dao là một chiếc đầu chạm khắc có vây nhô ra—một con cá mà các giám tuyển tại Bảo tàng Nghệ thuật Cleveland trong hồ sơ lưu trữ gợi ý có thể là cá hồi hoặc cá bơn."*
        - ✅ **ĐÚNG (Gãy gọn, tự nhiên cho tai nghe):** *"Trên đỉnh chuôi dao là một chiếc đầu cá có vây nhô cao. Giám tuyển tại Cleveland nhận định đó là cá hồi hoặc cá bơn."*
@@ -34,30 +34,27 @@ Mọi dữ kiện đưa vào hồ sơ `02_SOURCE_DOSSIER.md` và kịch bản ng
 
 ## 2. Nguyên liệu Kể chuyện (`Storytelling Fuel SF-n`) & Định mức Nghiên cứu theo Định dạng
 
-### 2.1. Bảng Nguyên liệu Kể chuyện Bắt buộc (`Sub-table 2.1: Storytelling Fuel SF-n`)
-Để kịch bản Tầng 5 có chất liệu vật lý sống động mà không cần bịa đặt cảm xúc (`[RED-03]`), hồ sơ `02_SOURCE_DOSSIER.md` bắt buộc trích xuất ít nhất `3–5` mục `SF-n` gồm:
-- **Trích dẫn nguyên văn ngắn (`Verbatim Quotes`):** Câu chữ thật từ văn bia, minh văn khắc trên hiện vật, nhật ký khai quật hoặc lời bình ngắn đắt giá của giám tuyển.
-- **Cặp tương phản vật lý & thị giác (`Physical/Visual Contrasts`):** Sự đối lập nhìn thấy ngay bằng mắt thường (ví dụ: *lưỡi sắt rèn sắc lạnh vs. chuôi gỗ khảm vỏ ốc xà cừ lấp lánh*; *kích thước thật chỉ bằng lòng bàn tay vs. độ chi tiết của hàng trăm nét chạm*; *mặt trước nguyên vẹn vs. mặt sau mòn vẹt vì dấu tay người dùng*). Đây là nguồn đạn chính cho cú Hook `0–3 s` và nhịp Re-hook giữa bài.
+### 2.1. Nhóm Nguyên liệu Kể chuyện Ưu tiên của `AMN-8` (`Sub-table 2.1: Niche-Adaptive Storytelling Fuel`)
+Tầng 2 ưu tiên khai thác những nhóm chất liệu phù hợp với hiện vật đang nghiên cứu (**chỉ lấy những nhóm có căn cứ thật; tuyệt đối không bịa vết mòn, chủ nhân hay trích dẫn nếu hồ sơ bảo tàng để trống — trích dẫn lời nói là TÙY CHỌN, ghi `N/A` nếu hiện vật khuyết danh**):
+- **Priority Storytelling Fuel của `AMN-8`:** `Object Biography` (tiểu sử dịch chuyển hiện vật), `Physical Details` (kích thước, chất liệu, kỹ thuật vi mô), `Provenance` (hồ sơ lưu chuyển/nhập kho), `Wear Marks` (dấu mòn, vết sửa chữa, dấu tay sử dụng thực tế), `Craftsmanship` (dấu vết lò gốm/đúc/khảm), `Ownership` (chủ cũ có tài liệu ghi nhận), `Cultural Connections` (giao thoa văn hóa được bảo tàng chứng thực), `Comparative Objects` (hiện vật đối chứng cùng thời — luôn ghi rõ vai trò *Comparative* chứ không phải bằng chứng trực tiếp), `Hidden Function` (công năng ẩn / kết cấu bên trong), `Historical Context`, `Curatorial Uncertainty` (bất định trung thực của bảo tàng), và `Visual Discoveries` (chi tiết lộ ra khi phóng cận).
+- **Cặp tương phản vật lý & minh văn (khi có thật):** đối chiếu kích thước/chất liệu/mặt trước-sau để phục vụ Tầng 3–5 mà không áp đặt văn phong.
 
-### 2.2. Định mức Nghiên cứu & Kiểm tra Độ phân giải (`FORMAT RESEARCH PROFILES`)
+### 2.2. Tham chiếu Lập kế hoạch & Kiểm tra Độ phân giải (`FORMAT RESEARCH PROFILES — Planning Defaults`)
 
-| Tham số Nghiên cứu | Short-form `9:16` (`60–120 giây`) | Long-form `16:9` (`8–15 phút`) |
+| Tham số Nghiên cứu | Short-form `9:16` (`60–120 giây`) | Long-form `16:9` (`Natural Runtime` — [D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)) |
 | :--- | :--- | :--- |
-| **Số lượng mệnh đề cốt lõi (`F/I/H`)** | **`6–12` mệnh đề** tập trung vào `Central Question`, `Narrative Engine` và 1 `Insight` trung tâm cụ thể (tránh nhồi quá nhiều dữ kiện làm nghẹt kịch bản ngắn). | **`20–35` mệnh đề** (hoặc tỷ lệ theo thời lượng tự nhiên) phủ đủ `Surface`, `Context` đa tầng, đối chứng, và `Insight`. |
-| **Định mức Tư liệu Hình ảnh (`Visual Assets`)** | **`4–8` ảnh độ phân giải cao** của hiện vật chính (toàn cảnh + các góc phóng cận macro mặt trước/mặt sau/chi tiết) + `1–2` bản đồ hoặc ảnh bối cảnh bổ trợ. | **`25–40+` tư liệu hình ảnh** (đa góc chụp hiện vật chính, hiện vật đồng đại để đối chiếu, bản đồ lịch sử, tranh vẽ/bản khắc thời kỳ đó). |
-| **Cột `Platform Readiness` (Kiểm độ phân giải)** | Ảnh hiện vật chính bắt buộc đạt chiều ngắn **`>= 1080 px`** (khuyến nghị `>= 2000 px`) để khi dựng dọc `9:16` (`1080×1920`) và thực hiện `Macro Push-in` không bị vỡ hạt (`LOW-RES`). | Ảnh đạt chuẩn ngang `16:9` (`>= 1920×1080 px`); tranh cuộn dài cần bản scan gốc siêu phân giải để lia máy liên tục (`AX-12`). |
+| **Phạm vi mệnh đề (`F/I/H/U`)** | Gợi ý lập kế hoạch: **`6–12` mệnh đề** tập trung vào `Central Question`, `Narrative Engine`, đối chứng bắt buộc và `Insight` (tránh dữ kiện rìa). | Đủ độ sâu cho `Central Question`, `Mandatory Counter-Evidence` và `Insight` trong `Research Budget`. |
+| **Độ phủ Hình ảnh (`Visual Storytelling Coverage`)** | Gợi ý lập kế hoạch: **`4–8` tư liệu hình** (toàn cảnh + cận chi tiết + `1–2` bản đồ/so sánh `T4`), chấm đạt theo độ phủ kể chuyện hơn đếm số lượng cứng. | Phủ trọn các nhịp chính bằng ảnh đa góc hiện vật, hiện vật đối chứng, bản đồ/sơ đồ `T4`/`T5` (tham chiếu phổ biến **`25–40+`** cảnh với bài 8–12 phút). |
+| **Độ phân giải hiệu dụng (`Platform Readiness`)** | Vùng cắt `9:16` hiệu dụng sau zoom/pan giữ **`>= 1080 px` chiều ngang** (hoặc gắn cờ `LOW-RES` dùng khung `contain` / `T3-RESTORED`, không phóng vỡ ảnh ngang). | Đạt khung `16:9` (`>= 1920×1080 px` hiệu dụng); tranh cuộn dài cần bản scan độ phân giải cao để lia (`AX-12`). |
 
 ---
 
-## 3. Tiêu chuẩn Bản quyền Tư liệu 3 Tầng (`CH-6`, [D-014](../../../Decisions/D-014_allow-cc0-museum-images.md), [D-047](../../../Decisions/D-047_search-supplemental-assets-after-script-approval.md), [D-113](../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md))
+## 3. Tiêu chuẩn Bản quyền Tư liệu 5 Trạng thái (`CH-6`, [D-014](../../../Decisions/D-014_allow-cc0-museum-images.md), [D-047](../../../Decisions/D-047_search-supplemental-assets-after-script-approval.md), [D-113](../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md))
 
-1. **🟢 Tự do sử dụng — Tư liệu Mở xác thực (Quyết định, ghi sổ nguồn và tải về lưu trữ):**
-   - Hình ảnh hiện vật gắn nhãn **Open Access / CC0 / Public Domain** từ các bảo tàng quốc tế uy tín (The Met Open Access, Cleveland Museum of Art Open Access, Smithsonian Open Access, Art Institute of Chicago, Rijksmuseum, Wikimedia Commons PD-Art có nguồn gốc bảo tàng rõ ràng).
-   - Tranh vẽ cổ, bản đồ lịch sử cổ đại đã hết thời hạn bảo hộ quyền tác giả theo luật định (tác giả mất trên 100 năm / xuất bản trước 1929).
-   - Được phép tự động tải về lưu trữ tại thư mục `assets/` của tập phim và ghi đầy đủ giấy phép, đường dẫn, ngày kiểm tra vào `02_SOURCE_DOSSIER.md` cùng `Episode-Research-Notes.md`.
-2. **🔴 Dừng lại xin phê duyệt của Owner — Tư liệu có Bản quyền hoặc Chưa rõ Pháp lý (`[RED-05]`):**
-   - Ảnh hiện vật thuộc các bảo tàng giữ bản quyền ảnh chụp (`All Rights Reserved`, chỉ cho phép xem phi thương mại `CC BY-NC` hoặc cấm phái sinh `CC BY-ND`), ảnh báo chí hiện đại, ảnh chụp của nhiếp ảnh gia tư nhân, hoặc tranh nghệ thuật thế kỷ 20–21 còn thời hạn bảo hộ.
-   - **Quy tắc xử lý bắt buộc:** Tuyệt đối không tự ý tải về đưa vào bản dựng. Phải dừng lại, gắn cờ cảnh báo đỏ trong `02_SOURCE_DOSSIER.md`, trình bày rõ rủi ro bản quyền và đề xuất phương án thay thế bằng tư liệu `CC0 / Public Domain` tương đương để Owner quyết định.
+1. **`🟢 CLEARED` & `🟢 CLEARED WITH CONDITIONS` — Tư liệu Mở xác thực (`Tier B`):**
+   - Hình ảnh hiện vật gắn nhãn **Open Access / CC0 / Public Domain** (`CLEARED`) hoặc `CC BY` / tái bản kèm ghi công (`CLEARED WITH CONDITIONS`) từ kho bảo tàng uy tín (The Met, Cleveland, Smithsonian, Art Institute of Chicago, Rijksmuseum, Wikimedia PD-Art rõ nguồn gốc) và tranh/bản đồ cổ hết hạn bảo hộ. Tự động tải lưu về thư mục tập phim kèm giấy phép, vai trò (`Direct / Comparative / Contextual / Explanatory`) và ngày kiểm tra.
+2. **`🔴 UNVERIFIED` / `🔴 PERMISSION REQUIRED` / `🔴 BLOCKED` — Hàng rào Đỏ (`Tier C`, `[RED-05]`):**
+   - Ảnh giữ bản quyền (`All Rights Reserved`, `CC BY-NC`, `CC BY-ND`), ảnh báo chí hiện đại, `Use Restriction: Undetermined`, hoặc ảnh dính watermark. Tách khỏi quyền đọc nghiên cứu: cấm đưa vào cut chính thức; gắn cờ đỏ trong `02_SOURCE_DOSSIER.md` và đề xuất ảnh `CC0 / Public Domain` hoặc đồ họa `T4/T5` thay thế cho Owner quyết định.
 
 ---
 

@@ -9,7 +9,7 @@ Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([
 | Trạng thái | Biểu tượng | Điều kiện xác lập | Quyền hạn & Hành động |
 | :--- | :---: | :--- | :--- |
 | **PASS** | 🟢 | Đạt 100% tiêu chí bắt buộc (`[MUST]`). Không còn lỗi Critical hoặc Major. | Được phép bàn giao hồ sơ sang tầng kế tiếp. |
-| **CONDITIONAL PASS** *(Tầng 1–2)* | 🟡 | Nền tảng biên tập khả thi nhưng còn điều kiện kiểm chứng cụ thể cần làm rõ ở Tầng 2 (`QG-1` → `QG-2`). | Chỉ cho phép nghiên cứu có giới hạn tại Tầng 2 trong phạm vi điều kiện đã ghi rõ (`chưa giải quyết`, `tầng chịu trách nhiệm`, `bằng chứng cần thu`, `tiêu chí đạt`, `hành động nếu không đạt`). **Cấm chuyển sang Tầng 3 (`03_DIRECTOR_BLUEPRINT.md`) khi điều kiện bắt buộc chưa được giải quyết.** |
+| **CONDITIONAL PASS** *(Tầng 1–2)* | 🟡 | Nền tảng biên tập hoặc hồ sơ bằng chứng cơ bản vững nhưng còn điều kiện kiểm chứng cụ thể, khoanh vùng rõ (`QG-1` → `QG-2` hoặc mục phi-cốt lõi/tài sản thay thế ở `QG-2` → `QG-3`). | Chỉ cho phép tiến bước trong phạm vi điều kiện đã ghi rõ (`chưa giải quyết`, `tầng chịu trách nhiệm`, `bằng chứng cần thu`, `tiêu chí đạt`, `hành động nếu không đạt`). **Cấm chuyển sang Tầng 3 khi điều kiện `QG-1` bắt buộc chưa đóng, và cấm vượt qua `HG-1` / sản xuất với mệnh đề lõi chưa chứng minh hoặc tài sản `🔴` đang dùng chưa xử lý.** |
 | **REVISE** | 🟡 | Cơ sở nền tảng vững nhưng có điểm yếu hoặc lỗi cần chỉnh sửa trực tiếp tại tầng hiện tại. | Chỉnh sửa tại tầng hiện tại và đánh giá lại trước khi chuyển cổng. |
 | **HOLD** | ⏸️ | Thiếu đầu vào bắt buộc, thiếu bằng chứng sơ bộ then chốt, hoặc phát sinh xung đột quy tắc cần Owner phân xử. | Tạm dừng luồng; ghi rõ hạng mục chặn hoặc lập Decision Record (`[PREC-02]`). |
 | **PIVOT** | 🔄 | Góc tiếp cận hoặc định dạng ban đầu không đứng vững trước bằng chứng/khả thi thị giác, cần đổi hướng. | Quay lại lựa chọn `Narrative Engine`, góc kể hoặc `Format Fit` khác ở Tầng 1. |
@@ -69,7 +69,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 
 ### Cổng QG-2: Sổ Bằng chứng & Hồ sơ Nguồn (Evidence Ledger & Dossier)
 - **Tầng sở hữu:** Tầng 2 (Quy trình 1: Nội dung & Chứng cứ).
-- **Hồ sơ đầu vào:** `01_EDITORIAL_DIRECTION.md` đã PASS `QG-1`.
+- **Hồ sơ đầu vào:** `01_EDITORIAL_DIRECTION.md` đã `PASS` hoặc `CONDITIONAL PASS` tại `QG-1`.
 - **Hồ sơ đầu ra:** `02_SOURCE_DOSSIER.md` và thư mục `Evidence/` của ngách.
 
 - **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_02](../workflows/P1_editorial-and-evidence/WORKFLOW_02_RESEARCH_AND_EVIDENCE.md), mã `[QG2-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.
@@ -136,7 +136,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 | :---: | :--- | :---: | :--- | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | Tầng 0 | Biên tập viên / Niche Lead | — | Loại bỏ đề tài khỏi danh mục sản xuất. |
 | **QG-1** | Định hướng Biên tập | Quy trình 1 | Biên tập viên chính | — | Giữ `REVISE` / `HOLD` / `PIVOT` / `REJECT`; nếu `CONDITIONAL PASS`, cấm vào Tầng 3 khi điều kiện chưa đóng. |
-| **QG-2** | Sổ Bằng chứng & Hồ sơ Nguồn | Quy trình 1 | Chuyên viên Nghiên cứu | — | Bổ sung nguồn, hạ bậc Fact xuống `H/U`, hoặc kích hoạt `Reverse Sync` về Tầng 1 nếu chạm tiêu chí phản chứng. |
+| **QG-2** | Sổ Bằng chứng & Hồ sơ Nguồn | Quy trình 1 | Chuyên viên Nghiên cứu | — | Hỗ trợ `PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT`: xử lý lỗi entailment/định lượng/bản quyền trong Tầng 2, giữ `HOLD` khi chờ truy cập/Owner, hoặc trình `Editorial Lead` / Owner quyết `PIVOT`/`REJECT` nếu chạm tiêu chí phản chứng. |
 | **QG-3** | Bản Thiết kế Đạo diễn | Quy trình 2 | Giám đốc Sáng tạo / Đạo diễn | 🔴 **HG-1** | Làm lại thiết kế cảm xúc và nhịp thở; cấm viết thoại khi chưa duyệt. |
 | **QG-4** | Cấu trúc Chuyện kể | Quy trình 2 | Nhà biên kịch / Cấu trúc | — | Tái cấu trúc lại nhịp và thứ tự chuyển động tâm lý của Beat Sheet. |
 | **QG-5** | Kịch bản Hoàn chỉnh | Quy trình 2 | Biên kịch thoại / Giọng đọc | — | Viết lại kịch bản; nén chữ Pass C; cấm suy diễn tâm lý nhân vật. |

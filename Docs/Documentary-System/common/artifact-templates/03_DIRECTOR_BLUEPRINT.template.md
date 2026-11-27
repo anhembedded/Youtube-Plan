@@ -42,7 +42,7 @@
 2. **Biến cố / Trải nghiệm thực tế (Lived Event):** [Sự việc hoặc quá trình tạo tác/biến cố trực tiếp có trong hồ sơ]
 3. **Lựa chọn & Hành động (Decision / Action):** [Hành động, kỹ thuật hoặc quyết định cụ thể trước hoàn cảnh]
 4. **Cái giá & Hệ quả (Cost / Consequence):** [Hệ quả lịch sử, mất mát hoặc dấu tích để lại trên hiện vật/số phận]
-5. **Tiếng nói trực tiếp (Direct Verified Voice):** [Trích dẫn mã `SF-n` từ bảng *Storytelling Fuel* của `02_SOURCE_DOSSIER.md` nếu có lời chứng/nhật ký gốc; ghi `Không có lời chứng trực tiếp` nếu là hiện vật cổ khuyết danh]
+5. **Tiếng nói trực tiếp / Neo cơ chế (Direct Voice or Niche Anchor):** [Trích mã `SF-n` phù hợp với ngách từ bảng *Niche-Adaptive Storytelling Fuel* của `02_SOURCE_DOSSIER.md`; ghi `N/A — Không có lời chứng trực tiếp` nếu là hiện vật khuyết danh hoặc chủ đề giải thích cơ chế, giữ đúng bối cảnh `Speaker Stance`]
 
 ---
 

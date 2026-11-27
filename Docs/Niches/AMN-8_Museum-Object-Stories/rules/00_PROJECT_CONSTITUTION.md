@@ -68,6 +68,6 @@ Mọi cổng kiểm duyệt (`QG-1` đến `QG-8`) bắt buộc quét và chặn
 
 ## 5. Mô hình Kinh doanh & Nền tảng Mục tiêu (Monetization & Platforms)
 
-- **Nền tảng chính:** YouTube (Shorts `9:16` trung bình ~2 phút để xác thực ngách và mở rộng tệp khán giả; Long-form `16:9` dài `8–15 phút` để gia nhập Partner Program và tạo doanh thu bền vững theo [D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md), [D-114](../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)).
+- **Nền tảng chính:** YouTube (Shorts `9:16` trung bình ~2 phút để xác thực ngách và mở rộng tệp khán giả; Long-form `16:9` **thời lượng tự nhiên theo nội dung & bằng chứng** theo [D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md) — bỏ trần/sàn `8–15 phút`, giữ ghi chú `≥ 8 phút` cho *mid-roll ads* — để gia nhập Partner Program và tạo doanh thu bền vững theo [D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md), [D-114](../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)).
 - **Nền tảng lan tỏa:** Facebook Reels (đăng chéo bản dọc `9:16`).
 - **Tuân thủ chính sách:** Đầy đủ 5 dấu hiệu tin cậy (`CH-9`, [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md)), khai báo AI minh bạch, kiểm tra bản quyền nội dung 100% trước khi xuất bản.

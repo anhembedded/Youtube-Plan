@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-27
-- **Trạng thái:** 🟡 Đã đồng bộ kịch bản `Pass F` (`1,217` từ) · Chờ phúc kiểm `QG-7` & Owner duyệt lại `🔴 HG-2` trước khi thu lại các khối `B01..B15` bằng ElevenLabs *Chuck Miller*
+- **Trạng thái:** 🟡 Đã đồng bộ kịch bản `Pass F` (`1,239` từ) · Chờ Owner duyệt [05_SCRIPT.md](05_SCRIPT.md) & phúc kiểm `QG-7` / `🔴 HG-2` trước khi thu lại các khối `B01..B15` bằng ElevenLabs *Chuck Miller*
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md)
 
 ---

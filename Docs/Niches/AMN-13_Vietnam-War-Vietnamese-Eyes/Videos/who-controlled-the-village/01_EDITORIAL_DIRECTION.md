@@ -10,7 +10,7 @@
 - **Giọng điệu & Nhân cách Kể (`[VOICE_PERSONA]`):** `Restrained, Grounded & Dignified` (sắc gọn, điềm tĩnh, tôn trọng sự thật; căng thẳng đến từ hồ sơ đối chiếu, không bi lụy hóa hay lên gân tuyên truyền)
 - **Trục nội dung (`[DUAL_AXIS_DEFINITION]`):** `Pipeline Hybrid` — `[AXIS-MIL]` (Lịch sử Quân sự & Tác chiến: kiểm soát ban đêm, ứng viện, 3 cấp phá ấp, chiến dịch 92 ngày đêm) ↔ `[AXIS-HUM]` (Con người & Số phận: áp lực dân vệ giữ chốt, thái độ dân chúng trong khảo sát 1.250 gia đình, cộng đồng Bến Tượng tháo dỡ về xóm cũ) ([D-142](../../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
 - **Phân loại Series:** Series Tập 3 (`N = 3`) trong bộ ba [The Strategic Hamlet Program](../strategic-hamlet-program-1962-1963/01_EDITORIAL_DIRECTION.md#0-định-hướng-series--the-strategic-hamlet-program)
-- **Định dạng khóa:** `LONG-FIT` · Bản dài `16:9` (`8–10 phút` theo định hướng series, `Profile B: Long 16:9`)
+- **Định dạng khóa:** `LONG-FIT` · Bản dài `16:9` (thời lượng tự nhiên theo chiều sâu nội dung — bỏ khung phút cứng theo [D-163](../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md), `Profile B: Long 16:9`)
 - **Cổng chất lượng:** `QG-1`
 - **Trạng thái:** 🟢 Pass (QG-1) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-1)" -->
 
@@ -36,7 +36,7 @@
    - *Động lực Giữ chân tới đỉnh cao trào muộn (mốc `85–92%` thời lượng phim — vị trí cao trào, không phải chỉ tiêu tỷ lệ giữ chân YouTube Analytics):* Giữ người xem qua 3 tầng lật mở leo thang theo quan hệ nhân quả (mỗi tầng giải đáp một câu hỏi và mở ra câu hỏi mới, tránh liệt kê dữ kiện kiểu bài giảng): (1) Vì sao quân chủ lực bị cấm cứu viện ban đêm làm rỗng vành đai và khiến số vụ tấn công giảm từ `77` xuống `27`; (2) Vì sao một hệ thống rỗng như vậy vẫn tăng vọt trên báo cáo giấy rồi mất người vận hành hàng loạt sau đảo chính; (3) Khi bộ máy vỡ và chính quyền đổi tên chương trình (*Ấp Tân Sinh*) kèm tăng hỏa lực năm `1964`, phản ứng của người dân (`75%` quay lưng với cả hai bên) và phép thử thực địa `92` ngày đêm ở Bến Tượng trả lời điều gì?
 6. **Thông điệp đọng lại (Takeaway Insight):** Kiểm soát vật chất một địa bàn (hàng rào, chòi gác, bảng thống kê ban ngày) không đồng nghĩa với quyền kiểm soát chính trị hay tính chính danh; khi một bộ máy thưởng tiền theo số ấp báo cáo hoàn thành mà không bảo vệ được dân vào ban đêm hay giành được lòng tin, "số ấp hoàn thành" trở thành ảo ảnh tự sụp đổ ngay trước khi trận đánh lớn diễn ra (`AC5`).
 7. **Kết luận Định dạng & Biên giới Phạm vi (Format Fit Verdict & Layer 0 Scope):**
-   - *Format Fit:* **`LONG-FIT`** (đủ `≥ 3` tầng nhân quả leo thang: kiểm soát địa bàn ngày/đêm → cơ chế báo cáo ảo & khủng hoảng sau đảo chính → tính chính danh & cục diện `1964–1965`; khớp khóa series `8–10 phút`, `Profile B: Long 16:9`).
+   - *Format Fit:* **`LONG-FIT`** (đủ `≥ 3` tầng nhân quả leo thang: kiểm soát địa bàn ngày/đêm → cơ chế báo cáo ảo & khủng hoảng sau đảo chính → tính chính danh & cục diện `1964–1965`; thời lượng tự nhiên theo chiều sâu nội dung & bằng chứng, `D-163`, `Profile B: Long 16:9`).
    - *Scope Layer 0:* `[SCOPE-MAIN]` (`1955–1975`, trọng tâm **`cuối 1963 – đầu 1965`**; dùng mốc `1962–đầu 1963` chỉ làm điểm đối chiếu với báo cáo chính thức); `[SCOPE-PRE]` (`1945–1954` không mở rộng, chỉ nhắc ngắn khi trích nhận định đương thời của báo cáo Mỹ về *"chiến thuật Pháp năm 1954"* nếu dùng); `[SCOPE-POST]` (sử liệu học thuật sau `1975` chỉ dùng làm nguồn thứ cấp truy xuất hồ sơ lưu trữ); `[SCOPE-OUT]` (cắt bỏ giai đoạn Mỹ đổ quân chiến đấu trực tiếp từ giữa `1965` trở đi).
 
 ---
@@ -49,7 +49,7 @@
 | **Phương án Đóng gói B (Khuyến nghị chính — `VD-03`)** | `Saigon Controlled the Day. Not the Night.` | `41` | Chia đôi khung hình: bên trái cổng kiểm soát ban ngày (`VA-25k`), bên phải hàng rào/chòi canh phủ bóng tối (`VA-24j`/`VA-17e`) với dòng nhỏ `1963–1964`. | **Pass** — Phản ánh đúng cơ chế lệnh cấm hành quân đêm (`SRC-444`) và hiện tượng *"ngày quốc gia, đêm cách mạng"* (`SRC-469`); dễ hiểu ngay với khán giả đại chúng quốc tế chưa biết bối cảnh Ấp Chiến lược. |
 | **Phương án Đóng gói A (Đối chứng A/B)** | `From 219 Hamlets to 45 in Two Months: Why?` | `42` | Bản đồ cửa ngõ Sài Gòn – Long An ghép thẻ số `219 → ~45` trên nền hàng rào kẽm gai/vọng gác lưu trữ (`VA-24b`), chữ đồng `#D6A84E` trên nền than `#0F1216`. | **Pass** — Số liệu `219` (cuối tháng 9) → `~45` ước tính đạt chuẩn (`30/11/1963`) trích trực tiếp `FRUS IV/352` (`SRC-444`), tránh từ *"vanished"* dễ gây hiểu nhầm mất tích vật lý; dùng làm bản thử nghiệm A/B. |
 
-- **Kết luận Format Fit:** `LONG-FIT` (mục tiêu `8–10 phút`, `16:9`).
+- **Kết luận Format Fit:** `LONG-FIT` (bản dài `16:9`, thời lượng tự nhiên theo nội dung, `D-163`).
 
 ---
 

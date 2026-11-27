@@ -1,7 +1,7 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier · Tiếng Việt — `Track VI`)
 
 - **Video:** Tập 3 · *Ai thực sự kiểm soát ngôi làng?* (`who-controlled-the-village`)
-- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, `8–10 phút`)
+- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — `D-163`)
 - **Track & Giọng điệu:** `Track VI (Channel-vi/)` · `Domestic-VN` · `VOICE_PERSONA: Restrained, Grounded & Dignified`
 - **Ngôn ngữ:** Tiếng Việt (Vietnamese)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War

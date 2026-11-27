@@ -1,7 +1,7 @@
 # Gói Xuất bản Video (`Publishing Package` · Tiếng Việt — `Track VI` `Channel-vi/`)
 
 - **Video:** Tập 3 · *Ai thực sự kiểm soát ngôi làng?* (`who-controlled-the-village`)
-- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, `8–10 phút`)
+- **Định dạng:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — `D-163`)
 - **Track & Ngôn ngữ:** `Track VI (Channel-vi/)` · Tiếng Việt (2D Comic AI Hybrid, [D-153](../../../../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md))
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-25

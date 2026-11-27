@@ -57,7 +57,7 @@
 6. **Thông điệp đọng lại cụ thể (`Takeaway Insight`):** [1–2 câu nhận thức cụ thể, được bằng chứng hỗ trợ và dễ nhớ — không viết câu triết lý chung chung]
 7. **Kết luận Định dạng, Thời lượng Tự nhiên & Phạm vi Layer 0:**
    - *Format Fit:* [`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`]
-   - *`ESTIMATED_NATURAL_RUNTIME` (`Provisional until Layer 4–5`):* [`~60–110 s` / `~7–9 min` / `~10–12 min`...] · *`Padding Risk`:* [`LOW` / `MEDIUM` / `HIGH`] (dựa trên chiều sâu tự nhiên, mật độ bằng chứng và độ đa dạng hình ảnh — không độn cho đủ phút)
+   - *`ESTIMATED_NATURAL_RUNTIME` (`Provisional until Layer 4–5`):* [`~60–110 s` cho Short / `tự nhiên theo chiều sâu nội dung & bằng chứng` — không ép trần/sàn phút cứng (`D-163`)] · *`Padding Risk`:* [`LOW` / `MEDIUM` / `HIGH`] (dựa trên chiều sâu tự nhiên, mật độ bằng chứng và độ đa dạng hình ảnh — không cắt xén hay độn chữ cho đủ phút)
    - *Scope Layer 0:* [Đối chiếu đúng các mã `[SCOPE-*]` và `[RED-*]` khai báo trong `00_PROJECT_CONSTITUTION.md` của ngách]
 
 ---

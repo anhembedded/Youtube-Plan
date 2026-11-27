@@ -3,7 +3,7 @@
 <!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** Tập 3 · *Ai thực sự kiểm soát ngôi làng?* (`who-controlled-the-village`)
-- **Định dạng:** Bản dài `16:9` (`8–10 phút`) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Định dạng:** Bản dài `16:9` (thời lượng tự nhiên theo nội dung, `D-163`) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
 - **Hồ sơ Giọng kể & Nhịp độ Khóa (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9` (`0:00–0:30` Click-Promise + cầu nối series `≤ 45 s` · `80%` Conversational Tension / `20%` Climax · `Re-hook` mở câu hỏi mới ở mỗi điểm chuyển `SEQ` · tương phản câu `S/M/L` trần `≤ 25` từ · thoát nhanh `SEQ-05 ≤ 35–50 s` · tốc độ VI tham chiếu `120–145 WPM` hoặc mốc ngách `140–150 WPM`)
 - **Track & Giọng điệu (`00_PROJECT_CONSTITUTION.md` §0 & [D-153](../../../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md)):** `Track VI (Channel-vi/)` · `Domestic-VN` (chuyển thể tiếng Việt tự nhiên cho khán giả trong nước, **bỏ giải thích thừa kiến thức văn hóa/địa danh Việt Nam phổ thông**, đồ họa 2D Comic AI Hybrid) · `VOICE_PERSONA: Restrained, Grounded & Dignified`
 - **Ngôn ngữ:** Tiếng Việt (Vietnamese) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
@@ -57,7 +57,7 @@
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
 - [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records all 3 passes with dates, word counts, and `check_vi.py` / `check_narration.py` notes.
-- [ ] `[QG5-CRIT-2]` (`Format Runtime Fit`): Estimated runtime fits `8–10 min` with `SEQ-05` exit tail `<= 50 s`.
+- [ ] `[QG5-CRIT-2]` (`Format Runtime Fit`): Estimated runtime matches natural story & evidence depth (`D-163`) with `SEQ-05` exit tail `<= 50 s`.
 - [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% `[F/I/H/U]` tags & qualifiers preserved verbatim from `en/05_SCRIPT.md`; Vietnamese `<= 5-word` Spoken Attribution Aliases used for `[I-n]`.
 - [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Zero psychological fabrication `[RED-03]`.
 - [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): `05b_VOICE_PRODUCTION.md` covers 100% of foreign names, terms, and ambiguous Sino-Vietnamese words.

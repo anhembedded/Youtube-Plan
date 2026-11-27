@@ -16,25 +16,25 @@ Kênh vận hành **một hệ thống bằng chứng chung** cho cả phim tác
 | Mã | Ý nghĩa | Quy tắc trình bày & Gán nguồn văn nói (`WORKFLOW_02/05 V3`) |
 | :---: | :--- | :--- |
 | **`F` — Fact** | Sự kiện được bằng chứng đáng tin cậy hỗ trợ và kiểm chứng được. | Khẳng định trực tiếp kèm căn cứ tư liệu. |
-| **`I` — Interpretation** | Nhận định, đánh giá hoặc diễn giải có chủ thể rõ ràng. | Bắt buộc khai báo **Spoken Attribution Alias (`<= 5 từ`)** ngay tại Tầng 2 (ví dụ: *"Báo cáo RAND"*, *"Sử gia Edwin Moïse"*, *"Hồ sơ TTLTQG II"*); Tầng 5 quy nguồn gọn một lần ở đầu nhịp thay vì lặp mệnh đề học thuật ở mọi câu. |
+| **`I` — Interpretation** | Nhận định, đánh giá hoặc diễn giải có chủ thể rõ ràng. | Khai báo **Spoken Attribution Alias** tại Tầng 2 (ưu tiên `<= 5 từ` như *"Báo cáo RAND"*, *"Sử gia Edwin Moïse"*, nhưng **giữ chính xác chủ thể/thời điểm hơn ép đếm từ**); Tầng 5 quy nguồn gọn theo nhóm câu. |
 | **`H` — Hypothesis** | Giả thuyết lịch sử chưa đủ chứng cứ để xác nhận ngã ngũ. | Trình bày rõ tính chất giả thuyết hoặc các luồng đối lập, không khẳng định như sự thật đã chốt. |
-| **`U` — Unverified** | Chi tiết chưa thể xác minh độc lập (lời kể đơn lẻ, giai thoại chưa đối chứng). | Rào đón minh bạch nguồn xuất xứ (ví dụ: *"Theo lời kể sau này của..."*); cấm dùng làm đinh Hook Overclaim. |
+| **`U` — Unverified** | Khoảng trống tư liệu hoặc chi tiết chưa thể xác minh độc lập (lời kể đơn lẻ, giai thoại chưa đối chứng). | Rào đón minh bạch nguồn xuất xứ & giới hạn; **cấm biến việc thiếu dữ liệu trong hồ sơ thành khẳng định *"chưa từng xảy ra"***; cấm dùng làm đinh Hook Overclaim. |
 
-### 1.2. Nguyên tắc Đánh giá Loại Nguồn & Xuất xứ Nguồn (Provenance)
-1. **Lời chứng & Hồi ức cá nhân:** Là nguồn sơ cấp về trải nghiệm cá nhân, không tự động là `F` khách quan cho mọi chi tiết sự kiện; bắt buộc đối chiếu hoàn cảnh chứng kiến và các nguồn độc lập khác.
-2. **Văn bản công vụ & Báo cáo tình báo:** Chứng minh chắc chắn (`F`) rằng *cơ quan đó đã ghi/đánh giá như vậy vào thời điểm đó*, còn nội dung nhận định bên trong vẫn là `I` hoặc `H` trừ khi có kiểm chứng độc lập.
+### 1.2. Nguyên tắc Đánh giá Nguồn, Độc lập Nguồn & Toàn vẹn Thống kê (`Provenance & Statistical Integrity`)
+1. **Lời chứng & Hồi ức cá nhân:** Là nguồn sơ cấp về trải nghiệm cá nhân, không tự động là `F` khách quan cho mọi chi tiết sự kiện; bắt buộc đối chiếu hoàn cảnh chứng kiến, độ trễ thời gian và các nguồn độc lập khác.
+2. **Văn bản công vụ & Báo cáo tình báo (`FRUS`, báo cáo tỉnh VNCH, biên bản họp):** Không mặc định là khách quan tuyệt đối — ghi rõ động cơ hành chính/chính trị của người báo cáo (*ví dụ: tỉnh báo cáo để nhận ngân sách vs. cố vấn USOM ước tính thực địa*). Chứng minh chắc chắn (`F`) rằng *cơ quan đó đã báo cáo như vậy vào ngày đó*, còn đánh giá bên trong vẫn giữ là `I` hoặc `H`.
+3. **Độc lập nguồn & Toàn vẹn số liệu:** Không đếm trùng hai tài liệu cùng trích một công văn gốc thành `2` nguồn xác nhận. Mọi số liệu chiến tranh/ngân sách/ấp chiến lược bắt buộc ghi rõ **tử số, mẫu số, Gross vs. Net (nếu là tài chính), mốc thời gian cắt số liệu, và bản chất ước tính vs. kiểm đếm** — cấm so sánh số báo cáo tự khai với ước tính thực địa như cùng một thang đo nếu không hiệu chuẩn tường minh.
 
-### 1.3. Bảng phụ 2.1 — Nguyên liệu Kể chuyện (`Storytelling Fuel SF-n`) & Định mức Nghiên cứu (`Format Research Profiles`)
-Mỗi hồ sơ `02_SOURCE_DOSSIER.md` phải khóa `ACTIVE_RESEARCH_PROFILE` từ `01_EDITORIAL_DIRECTION.md` và lập **Bảng phụ 2.1 (`SF-n`)** trích xuất sẵn hai loại nguyên liệu (tuyệt đối không viết sẵn câu thoại):
-1. **Trích dẫn nguyên văn (`Verbatim Primary / Witness Quotes`):** Câu chữ thật trong nhật ký, thư từ, điện tín, biên bản — là căn cứ duy nhất được phép dùng để thể hiện cảm xúc nhân vật mà không vi phạm `[RED-03]`.
-2. **Đối chiếu vật lý / thị giác (`Physical & Visual Contrasts`):** Kích thước, chất liệu, mốc giờ, khoảng cách, dấu tích bất thường để nuôi Hook `0–3 s` / `0–30 s` và đồ họa.
+### 1.3. Bảng phụ 2.1 — Nguyên liệu Kể chuyện Ngách `AMN-13` (`Niche-Adaptive Storytelling Fuel`) & Định mức Tham chiếu
+Mỗi hồ sơ `02_SOURCE_DOSSIER.md` khóa `ACTIVE_RESEARCH_PROFILE` và trích **những nhóm nguyên liệu thật sự phù hợp với tập phim** từ **Priority Storytelling Fuel của `AMN-13`** (trích dẫn nguyên văn là **tùy chọn** — ghi `N/A` nếu không có, và khi trích phải giữ nguyên *hoàn cảnh, lập trường người nói*, tránh biến phát biểu riêng thành giọng chung):
+- **Priority Storytelling Fuel của `AMN-13`:** `Human Testimony` (lời chứng/nhật ký/báo cáo nhân chứng trực tiếp), `Civilian Experience` (trải nghiệm người dân trong bối cảnh cụ thể), `Conflicting Perspectives` (góc nhìn đối lập Việt–Mỹ hoặc nội bộ), `Documented Decisions` (quyết định thực thi có văn bản), `Structural Constraints` (ràng buộc quân lực/lệnh cấm hành quân đêm/địa hình), `Local Conditions` (điều kiện từng tỉnh/làng cụ thể), `Institutional Records` (biên bản kiểm điểm/điện tín), `Consequences` (hệ quả đo được), `Historical Uncertainty` (khoảng mờ sử liệu), và `Geographic Evidence` (tọa độ, địa hình, bản đồ).
 
-| Tham số Nghiên cứu | Profile A: Short `9:16` (`60–130 s`) | Profile B: Long `16:9` (`8–12 phút`) |
+| Tham số Nghiên cứu *(Planning Defaults)* | Profile A: Short `9:16` (`60–130 s`) | Profile B: Long `16:9` (`Natural Runtime`) |
 | :--- | :--- | :--- |
-| **Định mức mệnh đề (`F/I/H/U`)** | **`6–12` mệnh đề** tập trung thẳng vào `Central Question` & `Narrative Engine`; dừng thu thập chi tiết rìa. | Bằng chứng đa tầng trả lời `Central Question` & `Mandatory Counter-Evidence` trong `Research Budget`, đối chiếu đa phương. |
-| **Định mức tư liệu hình (`T1–T6`)** | **`4–8` tư liệu sạch**, gồm `1–2` hình chủ đạo `>= 1080 px` cắt được khung dọc `9:16` cho `0–3 s`. | **`≥ 25–40` tư liệu sạch** (hoặc khai báo rõ tỷ lệ `T4-EXPLANATORY` / `T5-RECONSTRUCTION` bù khoảng trống lưu trữ). |
+| **Phạm vi mệnh đề (`F/I/H/U`)** | Gợi ý **`6–12` mệnh đề** tập trung thẳng vào `Central Question` & `Narrative Engine`; tránh chi tiết rìa. | Bằng chứng đa tầng trả lời `Central Question` & `Mandatory Counter-Evidence` trong `Research Budget`, đối chiếu đa phương. |
+| **Độ phủ Hình ảnh (`Visual Coverage`)** | Gợi ý **`4–8` tư liệu sạch**, gồm `1–2` hình chủ đạo có vùng cắt **`9:16` hiệu dụng `>= 1080 px`** (hoặc `contain`/`T4-T5`). | Phủ trọn các nhịp chính bằng tư liệu lưu trữ + **`T4-EXPLANATORY` / `T5-RECONSTRUCTION`** (tham chiếu phổ biến **`~25–40+`** cảnh với bài 8–12 phút). |
 
-*(Nếu dự án là `DUAL-SPLIT`: đạt định mức `Long` và gắn thẻ riêng tập con `6–12` mệnh đề + `4–8` hình `9:16` cho bản `Short`).*
+*(Nếu dự án là `DUAL-SPLIT`: đạt định mức `Long` và gắn thẻ riêng tập con cho bản `Short`).*
 
 ---
 
@@ -59,11 +59,11 @@ Tùy đề tài và giai đoạn lịch sử, khai thác và đối chiếu ché
 
 - Hồ sơ dùng đối chiếu của tập dài nằm trong `Videos/<video>/sources/`, đặt tên `SRC-xx`, kèm `sources/README.md` nối về từng file và ghi rõ mã nguồn, trang/đoạn, mục đích và tình trạng quyền.
 - Ảnh và trang quét đã chọn nằm trong `assets/images/`; phim/đoạn trích nằm trong `assets/clips/`. Ghi đủ mã `VA-nn`, phân loại chuẩn **`T1-ARCHIVE`..`T6-CONTEMPORARY`** (`0` `T7-AI-SYNTH-PROHIBITED`) và tình trạng quyền.
-- **Kiểm tra Platform Readiness & In/Out ngay tại Tầng 2 (`WORKFLOW_02 V3`):**
-  1. **Độ phân giải:** Ghi kích thước pixel thực tế (`>= 1080 px` cạnh ngắn cho ảnh chủ đạo; gắn cờ **`LOW-RES`** nếu thấp hơn để xử lý `T3-RESTORED` hoặc đặt trong thẻ `contain`).
-  2. **Khớp khung hình:** Ghi rõ `9:16 crop-safe` (cho Shorts) hay `16:9 landscape` (cho Long).
+- **Kiểm tra Platform Readiness, Vai trò bằng chứng & In/Out ngay tại Tầng 2 (`WORKFLOW_02`):**
+  1. **Độ phân giải hiệu dụng:** Ghi kích thước pixel thực tế theo vùng cắt khung đích (vùng cắt `9:16` hoặc khung `16:9` giữ **`>= 1080 px`** trên trục hiển thị; gắn cờ **`LOW-RES`** nếu thấp hơn để xử lý `T3-RESTORED` hoặc đặt trong thẻ `contain`).
+  2. **Vai trò & Khớp khung hình:** Ghi rõ `Role` (`Direct Proof` / `Comparative` / `Contextual` / `Explanatory`), giới hạn hiển thị và khớp khung (`9:16 crop-safe` vs `16:9 landscape`).
   3. **Khóa `In/Out` sạch:** Bắt buộc xem kiểm từng clip và khóa khoảng `In/Out` sạch (loại bỏ clapper, khung trắng đầu/cuối, đoạn sai địa danh) ngay tại Tầng 2.
-  4. **Visual Coverage Verdict:** Đối chiếu tổng tư liệu sạch với `ACTIVE_RESEARCH_PROFILE`; nếu chưa đủ phủ thời lượng không lặp slide, gắn cờ **`[VISUAL-GAP]`** và nêu kế hoạch `T4/T5` trước khi đóng `QG-2`.
+  4. **Visual Storytelling Coverage Verdict:** Đánh giá độ phủ ý niệm & mạch chuyện bằng tư liệu sạch + kế hoạch `T4/T5` mà không lặp slide; gắn cờ **`[VISUAL-GAP]`** nếu thiếu vùng hình cho nhịp chính.
 
 ---
 
@@ -82,9 +82,9 @@ Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử (`T7-
 | **`T6-CONTEMPORARY`** | Cảnh quay/chụp hiện tại tại di tích lịch sử, bảo tàng. | Ghi rõ `"Contemporary footage"` (EN) / `"Hiện trường ngày nay"` (VI). |
 | **Âm thanh thiết kế *(Designed sound)*** | Tiếng môi trường, điện tín, bước chân, không gian phòng. | Hỗ trợ cảm xúc điện ảnh; **không bao giờ làm người xem nhầm là băng ghi âm lịch sử gốc**. |
 
-### 4.2. Phân quyền Bản quyền Tư liệu (`[RULE-02-RIGHTS-GATE]`)
-1. **`🟢 Tự do sử dụng (Open License)`:** Tư liệu `Public Domain` / `CC0` xác thực từ kho lưu trữ quốc gia (NARA, NHHC, Library of Congress, Wikimedia Commons) hoặc đồ họa/bản đồ do kênh tự dựng.
-2. **`🔴 Dừng lại xin phê duyệt của Owner (Owner Clearance Required)`:** Ảnh báo chí thương mại (AP, UPI, Magnum...), tư liệu gia đình/bảo tàng có giới hạn quyền hoặc hồ sơ ghi `Use Restriction: Undetermined`. Bắt buộc gắn cờ đỏ và trình phương án thay thế cho Owner quyết định ngay tại Tầng 2.
+### 4.2. Phân quyền Bản quyền Tư liệu 5 Trạng thái (`[RULE-02-RIGHTS-GATE]`)
+1. **`🟢 CLEARED` & `🟢 CLEARED WITH CONDITIONS`:** Tư liệu `Public Domain` / `CC0` xác thực từ kho lưu trữ quốc gia (NARA, NHHC, Library of Congress, Wikimedia Commons), `CC BY` kèm điều kiện ghi công, hoặc đồ họa `T4/T5` do kênh tự dựng.
+2. **`🔴 UNVERIFIED` / `🔴 PERMISSION REQUIRED` / `🔴 BLOCKED`:** Ảnh báo chí thương mại (AP, UPI, Magnum...), tư liệu gia đình/bảo tàng có giới hạn quyền hoặc hồ sơ ghi `Use Restriction: Undetermined`. Tách quyền đọc nghiên cứu khỏi quyền dựng phim: gắn cờ đỏ và trình phương án thay thế (`T4/T5` / ảnh mở) hoặc xin Owner quyết định trước `HG-1`.
 
 ---
 

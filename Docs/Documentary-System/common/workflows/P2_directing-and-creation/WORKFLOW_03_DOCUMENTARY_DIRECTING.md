@@ -22,7 +22,7 @@ Turn `01_EDITORIAL_DIRECTION.md` and `02_SOURCE_DOSSIER.md` into one complete, f
 
 ## INPUTS (read & bind before acting)
 1. `01_EDITORIAL_DIRECTION.md` (`PASS` at `QG-1`, or `CONDITIONAL PASS` with 100% of mandatory conditions closed at `QG-2`): **`Audience Contract`**, **`Narrative Engine`**, Central Question, **`PACKAGING-EVIDENCE-COMPATIBLE`** concepts (Title + Visual Hook/Thumbnail), **Format Fit Verdict & Provisional Natural Runtime**, `Required Context` + `Mandatory Counter-Evidence`, In/Out Scope, and Series Anti-Overlap Matrix (if Ep $N \ge 2$).
-2. `02_SOURCE_DOSSIER.md` (passed `QG-2`): frozen claims `F-n`, `I-n`, `H-n`, `U-n`, **Sub-table 2.1 Storytelling Fuel (Verbatim Quotes & Physical/Visual Contrasts)**, cleared visual assets `T1`–`T6` with **Platform Readiness & Visual Coverage Verdict**.
+2. `02_SOURCE_DOSSIER.md` (`PASS` or bounded `CONDITIONAL PASS` at `QG-2`, zero unresolved `QG-1` conditions): frozen claims `F-n`, `I-n`, `H-n`, `U-n` (respecting **Scope Boundary**, **Evidence Limitation**, and **Quantitative Scope**), **Sub-table 2.1 Niche-Adaptive Storytelling Fuel**, and cleared visual assets `T1`–`T6` (including planned `T4/T5` primary visuals) with **Platform Readiness & Visual Storytelling Coverage**.
 3. **Niche Layer 0 rules (Precedence: System Rules & Layer 0 > this prompt):**
    - `00_PROJECT_CONSTITUTION.md` — bind Macro/Micro content axes, `[TARGET_AUDIENCE]`, and red lines `[RED-*]`.
    - `01_EDITORIAL_RULES.md` — bind active editorial principles `[ED-PRIN-*]` and `AX-*` standards.
@@ -80,9 +80,9 @@ Declare `ACTIVE_DIRECTING_PROFILE` at the top of `03_DIRECTOR_BLUEPRINT.md`:
 - **Visual Pacing & Safe Zones:** Plan a meaningful visual state change (macro crop, zoom push, callout, angle swap, comparison) every `3–5 s` to sustain mobile retention; enforce `9:16` vertical UI safe zones.
 - **Silence Cap:** Max **`1` strategic pause (`0.8–1.5 s`)** placed ONLY at the final cognitive twist/epiphany. Avoid mid-video silences `>= 1.0 s` (which read as dead air/lag on mobile feeds).
 
-### Profile B: `IF Long (16:9 · 10–12 min)` *(IGNORE Short caps)*
+### Profile B: `IF Long (16:9 · natural runtime)` *(IGNORE Short caps; no fixed minute ceiling or floor, `D-163`)*
 - **0–30 s Click-Promise Validation:** Immediately confirm the Title & Thumbnail premise from Layer 1 in the first `0:00–0:30` and state what is at stake before widening context.
-- **Jagged Retention & Open-Loop Map (Mandatory in Module 3):** Plot a multi-wave tension curve rather than a slow single-peak buildup — every `2–3 minutes` (`~2–3m`, `~5–6m`, `~8–9m`) must deliver a mini-payoff AND open a fresh unresolved sub-question (*Open Loop / Re-hook*) before closing the previous one.
+- **Jagged Retention & Open-Loop Map (Mandatory in Module 3):** Plot a multi-wave tension curve rather than a slow single-peak buildup — roughly every `2–3 minutes` across the video's natural runtime must deliver a mini-payoff AND open a fresh unresolved sub-question (*Open Loop / Re-hook*) before closing the previous one.
 - **Silence Policy:** Deploy strategic room-tone pauses (`-36 dB`, `1.0–2.5 s`) selectively after major factual twists, witness revelations, or emotional turns.
 
 ## PROCEDURE (Step 0 + The 6 Director Modules)
@@ -96,7 +96,7 @@ Declare `ACTIVE_DIRECTING_PROFILE` at the top of `03_DIRECTOR_BLUEPRINT.md`:
    - Map all **Plants → Payoffs** and the Delayed Reveal mechanism; provide `>= 2` genuine reveal-order options (`[RULE-03-ALTERNATIVES]`).
    - **Retention Checkpoint Table (Mandatory):**
      - *If Short (`9:16`):* Define (1) `0–3 s` Visual/Cognitive Interrupt, (2) `10–15 s` Lock-in Escalation (why not swipe after object/event ID), and (3) `45–60%` Mid-Shift Re-hook.
-     - *If Long (`16:9`):* Define (1) `0:00–0:30` Click-Promise & Stakes, plus explicit **Open Loop / Re-Hook** checkpoints at (2) `~2–3 min`, (3) `~5–6 min`, and (4) `~8–9 min`.
+     - *If Long (`16:9`):* Define (1) `0:00–0:30` Click-Promise & Stakes, plus explicit **Open Loop / Re-Hook** checkpoints spaced roughly every `~2–3 min` across the natural runtime (`SEQ-02`..`SEQ-n`).
 4. **Module 4: Visual Grammar, Asset Grounding & Palette.** Define color palette, aspect ratio rules (`9:16` safe zones vs `16:9` cinema), shot framing ratios (Macro/CU vs MS vs WS), recurring Visual Motifs, and exact mapping to cleared `T1`–`T6` assets from `02_SOURCE_DOSSIER.md` (flagging any `[TECH-REQUEST]`). Provide `>= 2` visual-treatment options (`[RULE-03-ALTERNATIVES]`) and state the novelty choice vs. the last 2 videos (`[RULE-03-NOVELTY]`).
 5. **Module 5: Sound Grammar and Format-Safe Silence Mapping.** Define the sonic character per stage/phase and map strategic Negative Space obeying the locked **Format Directing Profile** (`<= 1` pause `0.8–1.5 s` at final twist for Short; `1.0–2.5 s` room-tone `-36 dB` pauses after major turns for Long).
 6. **Module 6: Authorial Stance, Audience Calibration & Sensory Anchors.** Establish the niche's objective, empathetic authorial lens (`[ED-PRIN-*]`). Select `2–3` concrete sensory anchors drawn strictly from `02_SOURCE_DOSSIER.md` Sub-table 2.1 (`SF-n` *Physical/Visual Contrasts & Verbatim Quotes* — zero invented atmosphere). Document how Layer 1's `Audience Contract` (`Prior Knowledge Floor/Ceiling`, `Subject Familiarity`, `Language Accessibility`) is visually/structurally handled for `[TARGET_AUDIENCE]` (`[RULE-03-AUDIENCE-CALIBRATION]`).

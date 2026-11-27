@@ -22,7 +22,7 @@ You are the Documentary Scriptwriter (modern YouTube/Shorts audio-visual storyte
 1. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Sequence Map and 8-column Beat Sheet (`Beat ID`, `Duration`, `Loop State`, `Evidence/Fuel Codes`, `Visual Anchor`).
 2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `🔴 HG-1`): Packaging-to-Opening Bridge (`PACKAGING-LOCKED`), Retention Checkpoints, format-safe Silence Map, and CTA plan.
 3. `01_EDITORIAL_DIRECTION.md` (`Audience Contract` §1.1 + `Mandatory Counter-Evidence` §5): `Channel/Subject Familiarity`, `Prior Knowledge Floor/Ceiling`, `Language Accessibility`, and `Standalone Requirement`.
-4. `02_SOURCE_DOSSIER.md` (passed `QG-2`): frozen ledger `F-n`, `I-n`, `H-n`, `U-n`, **`<= 5-word` Spoken Attribution Aliases**, and **Sub-table 2.1 Storytelling Fuel (`SF-n`: Verbatim Quotes & Physical/Visual Contrasts)**.
+4. `02_SOURCE_DOSSIER.md` (passed `QG-2` / bounded `CONDITIONAL PASS`): frozen ledger `F-n`, `I-n`, `H-n`, `U-n` (honoring **Entailment Status**, **Scope Boundary**, **Evidence Limitation**, and **Quantitative Scope**), clarity-first **Spoken Attribution Aliases** (preferred `<= 5 words`, flexible when needed for precision), and **Sub-table 2.1 Niche-Adaptive Storytelling Fuel (`SF-n`, quotes optional)**.
 5. **Niche Layer 0 rules & Style Precedence:**
    - `00_PROJECT_CONSTITUTION.md` (`[RED-*]`, `[TARGET_AUDIENCE]`) & `01_EDITORIAL_RULES.md` (`[ED-PRIN-*]`, `AX-*`).
    - `03_STYLE_GUIDE.md` §4 (Voice Direction) — **Synthesis Rule:** Niche `03_STYLE_GUIDE.md` defines the narrator's *authority, editorial stance, and lexical register*; this prompt (`WORKFLOW-05`) governs *sentence length, spoken syntax, attribution economy, and rhythm contrast*. Even if a niche style guide uses the word *"cinematic"*, NEVER revert to stiff, literary TV-documentary prose or passive academic clauses.
@@ -38,7 +38,7 @@ Rule types: every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-
 
 3. **[RULE-05-LEVEL-FREEZING] LEVEL FREEZING, SOURCE ENTAILMENT & CONCISE SPOKEN ATTRIBUTION.**
    - `F-n`: Stated directly and factually without sensationalism. Obey **Source Entailment** (`GUIDE_VOICEOVER_WRITING.md` §2b.4): **zero synthetic events** (never fuse two separate facts into an undocumented scene, and verify chart/table creation dates before interpreting blank grids), **strict statistical unit/subgroup scope** (`hamlets attacked` ≠ `attacks`; subgroup % ≠ total population), and **chronological entailment** (verify document dates before writing causal connectors).
-   - `I-n`: MUST carry clear attribution using the **`<= 5-word` Spoken Attribution Alias** from `02_SOURCE_DOSSIER.md` (or **beat/paragraph-level attribution** anchored once at the start of a sentence group) — **FORBIDDEN** to repeat clunky Wikipedia-style attribution clauses inside every single sentence.
+   - `I-n`: MUST carry clear attribution using the **Spoken Attribution Alias** from `02_SOURCE_DOSSIER.md` (preferred `<= 5 words` when clear, flexible to natural 6–8 words or **beat/paragraph-level attribution** anchored once when shorter would blur speaker identity/timeframe) — **FORBIDDEN** to repeat clunky Wikipedia-style attribution clauses inside every single sentence.
    - `H-n` & `U-n`: MUST NEVER be asserted as established fact; state competing views or label clearly as hypothesis/unverified legend.
    - *Calibration (`[I-n]` Attribution & Conversational Tension):*
      - ❌ **BAD (Wikipedia clause + TV-doc prose):** *"Beneath the patina lies a carved salmon, which museum curators suggest may represent a clan crest, and according to historical ethnographers this blade was likely displayed during winter ceremonies. [I-01][I-02]"*
@@ -78,9 +78,9 @@ Declare `ACTIVE_SCRIPT_PROFILE` at the top of `05_SCRIPT.md` and **ignore the in
 - **Silence Cap:** Max **`1` `video-retime` pause (`0.8–1.5 s`)** placed ONLY at the final cognitive twist. Zero mid-video pauses `>= 1.0 s`.
 - **Reference Pace (Fit Check):** Vietnamese `150–170` WPM, English `160–180` WPM (or measured pace of the niche's Short voice).
 
-### Profile B: `IF Long (16:9 · 10–12 min)` *(IGNORE Short caps)*
+### Profile B: `IF Long (16:9 · natural runtime)` *(IGNORE Short caps; no fixed minute ceiling or floor, `D-163`)*
 - **Wave Sentence Cadence:** Alternate brisk explanatory runs (`8–16` words) with slower atmospheric/reflective stretches (`16–25` words, ceiling `25` words), punctured regularly by `4–7` word `S` sentences. Never run `> 3` consecutive sentences in the same `M` or `L` bucket.
-- **0:00–0:30 Click-Promise (`<= 80` words) & Act Re-Hooks:** Deliver `SEQ-01` Click-Promise Validation in the first `30–40 s` within a hard **`<= 80` spoken-word budget** across `SEQ-01` (preventing multi-statistic hook bloat that stretches past `45–50 s` when voiced). At every sequence boundary (`[RE-HOOK-1]` at `~2–3 min`, `[RE-HOOK-2]` at `~5–6 min`), verbalize the new open question *before* resolving the previous one.
+- **0:00–0:30 Click-Promise (`<= 80` words) & Act Re-Hooks:** Deliver `SEQ-01` Click-Promise Validation in the first `30–40 s` within a hard **`<= 80` spoken-word budget** across `SEQ-01` (preventing multi-statistic hook bloat that stretches past `45–50 s` when voiced). At every sequence boundary (roughly every `~2–3 min` across the natural runtime), verbalize the new open question *before* resolving the previous one.
 - **Late Epiphany & Fast Exit (`SEQ-04` → `SEQ-05`):** Hold the core `[PAYOFF-Q1]` answer until `~85–92%`, then land `SEQ-05` in `<= 35–50 s` (one resonant takeaway + approved CTA/Next-Episode bridge; zero `> 60 s` post-answer rambling).
 - **Silence Policy:** Log `1.0–2.5 s` room-tone (`-36 dB`) `video-retime` silences after major turns per the Blueprint Silence Map.
 - **Reference Pace (Fit Check):** Vietnamese `120–145` WPM (or niche baseline `140–150` WPM), English `130–155` WPM (prefer the measured WPM of the niche's configured voice).
@@ -96,7 +96,7 @@ Declare `ACTIVE_SCRIPT_PROFILE` at the top of `05_SCRIPT.md` and **ignore the in
 2. **Step 2 — Pass B: Conversational Tension & Spoken Aliases:**
    - Rewrite Pass A in a sharp, direct **smart-friend conversational tone** grounded in `02_SOURCE_DOSSIER.md` §2.1 `Storytelling Fuel` (`SF-n` physical contrasts and verbatim quotes).
    - Keep `~80%` of the script crisp, physical, and conversational; reserve heightened cinematic resonance strictly for the `~20%` climax/epiphany beats.
-   - Apply `[RULE-05-LEVEL-FREEZING]` using `<= 5-word` **Spoken Attribution Aliases** or beat-level attribution. Draft `>= 2` genuinely different openings (`[RULE-05-ALTERNATIVES]`). Log Pass B word count.
+   - Apply `[RULE-05-LEVEL-FREEZING]` using natural **Spoken Attribution Aliases** (`<= 5 words` preferred, flexible for clarity) or beat-level attribution, and respect every claim's `Evidence Limitation` & `Scope Boundary`. Draft `>= 2` genuinely different openings (`[RULE-05-ALTERNATIVES]`). Log Pass B word count.
 3. **Step 3 — Pass C: Compression, `S/M/L` Rhythm Contrast & Spoken Ear Check:**
    - Read the entire script aloud. Cut bureaucratic filler and enforce the active Format Profile sentence ceiling (`15–18` words Short; `25` words Long).
    - Run `.agents/skills/edit-narration/scripts/check_narration.py` on `05_SCRIPT.md`. Inspect the `Sentence lengths:` line and verify `0` runs of `> 3` consecutive sentences in the same `M` or `L` bucket (interleave `4–7` word `S` punches).
@@ -116,7 +116,7 @@ In the target format and language directory (`[format]/[lang]/`):
 Every test ID must evaluate to PASS with cited evidence:
 - [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records all 3 passes (`Pass A: Structure & Loops`, `Pass B: Conversational Tension`, `Pass C: Compression & S/M/L Rhythm Contrast`) with dates, word counts, and concrete edit notes.
 - [ ] `[QG5-CRIT-2]` (`Format Runtime Fit`): Estimated runtime (`words ÷ measured/reference WPM + silence seconds`) fits the target runtime of `04_STORY_ARCHITECTURE.md` within the niche's tolerance, with `SEQ-01 <= 80` words on Long (`0–15 s <= ~45` words on Short) and post-climax exit tail inside budget (`<= 50 s` Long / `<= 14 s` Short).
-- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md` with strict Source Entailment (`0` synthetic events, exact statistical subgroup/unit/time-window scope, verified chart/document dates); `[I-n]` uses concise `<= 5-word` Spoken Attribution Aliases or beat-level attribution (zero repetitive Wikipedia clauses).
+- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md` with strict Source Entailment (`0` synthetic events, exact statistical `Quantitative Scope` & `Scope Boundary`, honored `Evidence Limitation`, verified chart/document dates); `[I-n]` uses clarity-first Spoken Attribution Aliases (`<= 5 words` preferred) or beat-level attribution (zero repetitive Wikipedia clauses).
 - [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Zero psychological fabrication `[RED-03]`; every emotional state or quote traces to `SF-n` / `F-n` / `I-n` in `02_SOURCE_DOSSIER.md`.
 - [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): `05b_VOICE_PRODUCTION.md` provides phonetic respelling (`/IPA/` or phonetic guide) for 100% of proper names, places, codes, and ambiguous Sino-Vietnamese terms.
 - [ ] `[QG5-CRIT-6]` (`[RULE-05-ALTERNATIVES]`): At least 2 genuinely different opening variants shown for `B01` with retention trade-offs and the recommended one marked (zero Hook Overclaim).
@@ -136,7 +136,7 @@ Every test ID must evaluate to PASS with cited evidence:
 1. Did you lock `Profile A (Short 9:16)` or `Profile B (Long 16:9)` and run `check_narration.py` to verify the `Sentence lengths:` vector has zero runs of `> 3` consecutive same-bucket `M`/`L` sentences?
 2. For a Short, are the first `0–15 s` (`~40–45` words) 100% free of spelled-out dates, full museum names, and catalog IDs, and is every sentence `<= 15–18` words?
 3. For a Long video, does `SEQ-01` (`0:00–0:40`) validate Layer 1's Title/Thumbnail promise, does every sequence boundary open a new `[RE-HOOK]` question before closing the old one, and does `SEQ-05` exit in `<= 50 s`?
-4. Did you use `02_SOURCE_DOSSIER.md`'s `<= 5-word` Spoken Attribution Aliases for `[I-n]` instead of repeating clunky academic clauses inside every sentence?
+4. Did you use `02_SOURCE_DOSSIER.md`'s clarity-first Spoken Attribution Aliases for `[I-n]` (honoring `Scope Boundary` and `Evidence Limitation`) instead of repeating clunky academic clauses inside every sentence?
 5. Are all exact-second pauses (`>= 0.8 s`) isolated as `video-retime` notes outside the TTS copy and compliant with the Format Silence Cap?
 
 ## HANDOFF & BACKTRACK

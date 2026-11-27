@@ -2,7 +2,7 @@
 
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
-- **Định dạng khóa:** Bản dài `16:9` (`Profile B: Long 16:9`, mục tiêu `8–10 phút`)
+- **Định dạng khóa:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — [D-163](../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md))
 - **Track & Ngôn ngữ chuẩn:** `Track EN (Channel/)` (`International-EN`, bản dài EN làm chuẩn); `Track VI (Channel-vi/)` rẽ ở Tầng 5–8 (`Domestic-VN` — 2D Comic AI Hybrid, [D-153](../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md))
 - **Trạng thái tổng thể:** 🟡 **Đã hoàn tất kịch bản `Pass F` (`QG-5`, `VD-07`) và dừng chờ Owner duyệt [05_SCRIPT.md](long/en/05_SCRIPT.md)** trước khi kết xuất lại preview Tầng 6, phúc kiểm `QG-7` và thu lại voice/dựng lại `VP-021_en`
 

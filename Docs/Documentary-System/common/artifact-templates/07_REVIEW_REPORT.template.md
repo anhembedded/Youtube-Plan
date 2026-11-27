@@ -32,8 +32,8 @@
 ### Vai 1: Thẩm tra viên Dữ kiện, Sự thật & Quy gán Văn nói (Fact, Evidence & Spoken Attribution Auditor)
 <!-- REQUIRED: FACT_AUDIT_REPORT -->
 - **Đối chiếu `05_SCRIPT.md` & Nhãn hình `06` với `02_SOURCE_DOSSIER.md` (`F/I/H/U`):** [Dẫn các mã `Beat`, `F-n`, `I-n`, `H-n`, `U-n` đã kiểm; xác nhận `0` lỗi thổi phồng độ chắc chắn, đặc biệt ở câu Hook `0–3 s` / `0–30 s`]
-- **Kiểm tra `[RED-03]` & Điểm tựa `Storytelling Fuel (SF-n)`:** [Xác nhận mọi chi tiết cảm xúc/lời chứng đều neo vào `SF-n` trong `02_SOURCE_DOSSIER.md` §2.1]
-- **Kiểm tra Quy gán `[I-n]` gọn theo `Spoken Attribution Alias (≤ 5 từ)`:** [Xác nhận kịch bản dùng `Spoken Alias` hoặc gán nguồn cấp đoạn/beat, không lặp cụm rào đón kiểu Wikipedia trong từng câu lẻ]
+- **Kiểm tra `[RED-03]`, Giới hạn Nguồn & `Niche-Adaptive Storytelling Fuel (SF-n)`:** [Xác nhận lời thoại giữ nguyên `Scope Boundary` / `Evidence Limitation` / `Quantitative Scope`; cảm xúc/trích dẫn neo đúng `SF-n` và bối cảnh `Speaker Stance` — `N/A` trích dẫn hợp lệ với chủ đề cơ chế/khuyết danh]
+- **Kiểm tra Quy gán `[I-n]` gọn theo `Spoken Attribution Alias`:** [Xác nhận kịch bản dùng `Spoken Alias` (ưu tiên `≤ 5 từ`, linh hoạt theo độ rõ) hoặc gán nguồn cấp đoạn/beat, không lặp cụm rào đón kiểu Wikipedia trong từng câu lẻ]
 
 ### Vai 2: Nhà phê bình Giữ chân, Tự sự & Văn nói cho Tai nghe (Retention, Narrative & Ear-Readiness Critic)
 <!-- REQUIRED: NARRATIVE_CRITIC_REPORT -->

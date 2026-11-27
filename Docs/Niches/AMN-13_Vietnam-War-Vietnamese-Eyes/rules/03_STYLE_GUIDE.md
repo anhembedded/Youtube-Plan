@@ -26,7 +26,7 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 - **Nhãn trích dẫn nguồn trên hình (`CH-9`):** `FX-19` đặt nhất quán ở góc trên trái mỗi khi đưa tư liệu lưu trữ hoặc đồ họa lên khung hình.
 - **Nhịp đổi trạng thái & giới hạn đứng hình (`Format Storyboard Profiles`):**
   - **Profile A — Short `9:16` (`60–130 s`):** Đổi trạng thái hình có nghĩa mỗi **`1.5–3.5 s`** trong `0–15 s` đầu và **`3–5 s`** ở phần thân; không để khung đứng yên **`> 3.5 s`** trừ khi có chủ đích giữ mắt đọc được khai báo.
-  - **Profile B — Long `16:9` (`8–12 phút`):** Mục tiêu **`4–10 s/shot`** (`~70–130` shot, nhóm theo `SEQ-01..05`), sử dụng chuyển động máy chậm (`Slow Scan`, `Ken Burns Push-in`) hoặc callout mở dần; giữ giới hạn `lint.still_seconds: 7.5 s` trong `pack.json`, không chạy `> 2` thẻ chữ nối tiếp hoặc `> 15 s` trên một văn kiện tĩnh.
+  - **Profile B — Long `16:9` (`Natural Runtime` — `D-163`):** Mục tiêu **`4–10 s/shot`** co giãn tự nhiên theo thời lượng nội dung (nhóm theo `SEQ-01..SEQ-n`, kiểm từng phân đoạn nếu `> 80` shot), sử dụng chuyển động máy chậm (`Slow Scan`, `Ken Burns Push-in`) hoặc callout mở dần; giữ giới hạn `lint.still_seconds: 7.5 s` trong `pack.json`, không chạy `> 2` thẻ chữ nối tiếp hoặc `> 15 s` trên một văn kiện tĩnh.
 
 ### 1.3. CTA và màn hình kết cho phim dài
 Để phim khép lại câu hỏi chính rồi mới hiện CTA đăng ký bằng chữ; phim nhiều tập có thể dùng một câu chuyển ngắn trong lời dẫn mà giữ nguyên nhịp lắng của đoạn kết.
@@ -92,7 +92,7 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 
 ### 4.2. Thông số Nhịp đọc theo Định dạng (`FORMAT VOICE & PACING PROFILES`)
 
-| Thông số Giọng & Nhịp | Profile A: Short `9:16` (`60–130 s`) | Profile B: Long `16:9` (`8–12 phút`) |
+| Thông số Giọng & Nhịp | Profile A: Short `9:16` (`60–130 s`) | Profile B: Long `16:9` (`Natural Runtime` · `D-163`) |
 | :--- | :--- | :--- |
 | **Trần độ dài câu** | **`≤ 15–18` từ/câu**; `0–15 s` đầu (`~40–45` từ) cấm nhồi năm tháng đầy đủ, tên cơ quan dài hay mã lưu trữ. | **`≤ 25` từ/câu**; xen kẽ câu ngắn `4–7` từ (`S`) ngắt các chuỗi `M`/`L`. |
 | **Tốc độ đọc mục tiêu (`WPM`)** | Tiếng Anh: **`160–180 WPM`** · Tiếng Việt: **`150–170 WPM`** (hoặc tốc độ thực của giọng Shorts đã chốt). | Tiếng Anh: **`130–155 WPM`** (mốc đo thực tế giọng *Chuck Miller*: **`~148–150 WPM`**) · Tiếng Việt: **`120–145 WPM`** (hoặc mốc ngách `140–150 WPM`). |

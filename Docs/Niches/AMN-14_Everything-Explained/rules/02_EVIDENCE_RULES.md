@@ -12,9 +12,9 @@ Mọi thông tin trong Sổ nguồn (`02_SOURCE_DOSSIER.md`) và kịch bản ph
 
 | Mức trong `AMN-14` | Mã tương ứng Tầng 2 | Định nghĩa & Quy tắc sử dụng trong kịch bản |
 | :--- | :--- | :--- |
-| **`Confirmed` (Đã xác nhận)** | `F-n` (Fact) | Thông tin được nguồn đáng tin xác nhận trực tiếp. Được nêu như sự kiện thực tế kèm mã nguồn `SRC-n`. |
-| **`Inferred` (Suy luận có cơ sở)** | `I-n` (Interpretation) | Suy luận logic/chuyên môn rút ra từ dữ liệu đã có, nhưng chưa được xác nhận trực tiếp bởi báo cáo kết luận. Bắt buộc nêu rõ là suy luận/nhận định và chủ thể lập luận. |
-| **`Unknown` (Chưa đủ kết luận)** | `U-n` (Unknown) / `H-n` (Competing Hypothesis) | Thông tin chưa đủ bằng chứng để kết luận, hoặc còn tranh cãi/đang điều tra. Bắt buộc nói rõ giới hạn hiểu biết hiện tại; khi các nguồn mâu thuẫn, trình bày rõ sự khác biệt thay vì tự ý chọn một kết luận. |
+| **`Confirmed` (Đã xác nhận)** | `F-n` (Fact) | Thông tin được nguồn gốc xác nhận trực tiếp trong đúng **điều kiện biên & định nghĩa định lượng** (cơ chế, đơn vị đo, phạm vi áp dụng; vắng mặt trong một thử nghiệm ≠ không tồn tại ở điều kiện khác). |
+| **`Inferred` (Suy luận có cơ sở)** | `I-n` (Interpretation) | Suy luận logic/chuyên môn rút ra từ dữ liệu đã có; kèm **Spoken Alias** rõ chủ thể (ưu tiên ngắn gọn `≤ 5 từ` nhưng ưu tiên độ chính xác cơ chế/nguồn nếu cần `6–8 từ`). |
+| **`Unknown` (Chưa đủ kết luận)** | `U-n` (Unknown / Gap) / `H-n` (Competing Hypothesis) | Thông tin chưa đủ bằng chứng để kết luận, hoặc còn tranh cãi/đang kiểm nghiệm. Bắt buộc nói rõ giới hạn hiểu biết hiện tại; khi các nguồn mâu thuẫn, trình bày rõ sự khác biệt thay vì tự ý chọn một kết luận. |
 
 ---
 
@@ -30,7 +30,7 @@ Mọi thông tin trong Sổ nguồn (`02_SOURCE_DOSSIER.md`) và kịch bản ph
 
 ## 3. Cấu trúc Bắt buộc của Hồ sơ Nguồn (`02_SOURCE_DOSSIER.md`)
 
-Mỗi video bắt buộc ghi đủ 9 trường thông tin cho từng nhận định cốt lõi:
+Mỗi video bắt buộc ghi đủ 9 trường thông tin cho từng nhận định cốt lõi (tích hợp gọn vào Bảng 1 `Năm xuất bản / Thời kỳ sự kiện · Bậc 1–5` và Bảng 2 `Scope Boundary · Evidence Limitation` của `02_SOURCE_DOSSIER.md` để đáp ứng `[QG2-CRIT-7]` mà không nhân bản bảng rời):
 1. `Claim` (khẳng định trong video)
 2. `Source` (nguồn và link/bản lưu)
 3. `Source type` (loại nguồn theo thứ bậc 1–5)
@@ -42,16 +42,18 @@ Mỗi video bắt buộc ghi đủ 9 trường thông tin cho từng nhận đ�
 9. `Status` (`Confirmed` / `Inferred` / `Unknown` tương ứng `F-n` / `I-n` / `U-n` / `H-n`)
 
 - **Kiểm tra mốc thời gian sự kiện đương đại:** Khi làm chủ đề thời sự, bắt buộc kiểm tra diễn biến và tình trạng mới nhất ngay trước khi khóa kịch bản; nghiêm cấm dùng thông tin cũ như thể tình trạng hiện tại (`[RED-03]`).
+- **Priority Storytelling Fuel của `AMN-14` (`Sub-table 2.1`, KHÔNG ép trích dẫn nhân chứng):** `AMN-14` ưu tiên chất liệu giải thích sáng rõ thay vì tìm kịch tính lưu trữ:
+  - `Mechanism` (chuỗi vận hành từng bước của hệ thống/động cơ/thuật toán), `Cause & Effect` (nhân-quả trực tiếp có số đo), `Demonstration` (thí nghiệm nhỏ/mô hình tay trực quan do owner hoặc nguồn gốc kiểm chứng), `Real-World Examples` (ví dụ đời thực cụ thể), `Scale Comparisons` (quy đổi tỷ lệ/năng lượng/chi phí sang thước đo dễ hình dung), `Boundary Conditions` (điều kiện đúng/sai của quy tắc), `Common Misconceptions` (ngộ nhận kỹ thuật phổ biến cần có nguồn kiểm chứng), `Failure Cases` (ca hỏng hóc thực tế), `Visualizable Processes`, và `Analogy Candidates` (phép ví von kèm giới hạn nơi phép ví von hết hiệu lực). Ghi `N/A` cho trích dẫn nhân chứng nếu chủ đề không cần lời kể con người.
 
 ---
 
-## 4. Tiêu chuẩn Bản quyền Tư liệu Hình ảnh & Âm thanh
+## 4. Tiêu chuẩn Bản quyền (5 Trạng thái) & Ngôn ngữ Thị giác Chính (`T4` / `T5`)
 
-Tuân thủ nguyên tắc 3 tầng tư liệu ([D-113](../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)) và ranh giới không làm lại từ clip người khác (`Clarify C1`):
-1. **Ưu tiên cao nhất (`Tier B` — Tự chủ & Mở):**
+Tuân thủ nguyên tắc phân tầng tư liệu ([D-113](../../../Decisions/D-113_amn8-contextual-broll-and-copyright-guardrails.md)) và ranh giới không làm lại từ clip người khác (`Clarify C1`). Khác với ngách lưu trữ thuần túy, **`T4-EXPLANATORY` (sơ đồ cơ chế, đồ thị dữ liệu) và `T5-RECONSTRUCTION` (hoạt họa 2D/3D, mô hình/thí nghiệm trực quan) là ngôn ngữ thị giác chính hợp lệ của `AMN-14`**, được tính trực tiếp vào *Visual Storytelling Coverage* (chấm theo độ sáng tỏ từng bước giải thích, không ép đạt `25–40` ảnh lưu trữ rời):
+1. **Ưu tiên cao nhất (`🟢 CLEARED` / `🟢 CLEARED WITH CONDITIONS` — `Tier B` Tự chủ & Mở):**
    - Sơ đồ cơ chế, mô hình hệ thống, biểu đồ dữ liệu và đồ họa chuyển động do kênh tự dựng (`vidkit` + engine đồ họa `HTML5 + SVG + GSAP`, [D-155](../../../Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md)).
    - Hình/video tự quay bởi owner (thí nghiệm nhỏ, mạch nhúng, minh họa trên đàn guitar, góc bàn làm việc).
-   - Ảnh/tư liệu thuộc phạm vi công cộng (Public Domain) hoặc `CC0` có kiểm tra nguồn gốc rõ ràng.
-2. **Hàng rào đỏ (`Tier C` — Dừng lại hỏi Owner):**
-   - Ảnh chụp báo chí hiện đại, ảnh hiện trường tai nạn, ảnh/video màn hình trò chơi điện tử, đoạn cắt từ kênh tin tức, đài truyền hình hoặc tài sản giữ bản quyền (`All Rights Reserved` / `CC BY-NC`).
-   - Khi gặp tư liệu `Tier C`: ưu tiên thay thế bằng sơ đồ cơ chế tự vẽ (ghi rõ là hình minh họa cơ chế, không giả làm ảnh hiện trường theo `[RED-04]`) hoặc xin Owner duyệt riêng phương án bản quyền trước khi dùng.
+   - Ảnh/tư liệu thuộc phạm vi công cộng (`Public Domain` / `CC0`) hoặc `CC BY` kèm điều kiện ghi công rõ ràng.
+2. **Hàng rào đỏ (`🔴 UNVERIFIED` / `🔴 PERMISSION REQUIRED` / `🔴 BLOCKED` — `Tier C` Dừng lại hỏi Owner):**
+   - Ảnh chụp báo chí hiện đại, ảnh hiện trường tai nạn, ảnh/video màn hình trò chơi điện tử, đoạn cắt từ kênh tin tức, đài truyền hình hoặc tài sản giữ bản quyền (`All Rights Reserved` / `CC BY-NC` / `Undetermined`).
+   - Khi gặp tư liệu `Tier C`: chỉ giữ ở mức nguồn tham khảo nếu cần, tuyệt đối không đưa vào cut; ưu tiên thay thế bằng sơ đồ cơ chế `T4/T5` tự vẽ (ghi rõ minh họa cơ chế, không giả làm ảnh hiện trường theo `[RED-04]`) hoặc xin Owner duyệt riêng phương án bản quyền trước `HG-1`.

@@ -26,14 +26,14 @@
 <!-- REQUIRED: SEQUENCE_MAP_TABLE -->
 <!-- RULES: Chọn 1.1 (Long 16:9) hoặc 1.2 (Short 9:16) theo ACTIVE_ARCHITECTURE_PROFILE. Mọi chuyển đoạn phải ghi rõ 2 lớp: Cognitive Pivot (Đóng/Mở Open Loop nào) + Sensory Pivot (Hình/Âm đổi ra sao). -->
 
-### 1.1. Cấu trúc Bản dài (`Profile B: Long 16:9 · 10–12 min` — 5 Phân đoạn Chống Rớt View)
-| Phân đoạn (`Sequence`) | Tên phân đoạn | Khung thời gian | Tỷ lệ chuẩn | Mục tiêu tâm lý & Giữ chân | Chuyển đoạn Kép (`Cognitive Open-Loop Pivot` + `Sensory Pivot`) |
+### 1.1. Cấu trúc Bản dài (`Profile B: Long 16:9 · Natural Runtime` — Phân đoạn Chống Rớt View, không giới hạn phút cố định `D-163`)
+| Phân đoạn (`Sequence`) | Tên phân đoạn | Khung thời gian *(tỷ lệ theo độ dài tự nhiên)* | Tỷ lệ chuẩn | Mục tiêu tâm lý & Giữ chân | Chuyển đoạn Kép (`Cognitive Open-Loop Pivot` + `Sensory Pivot`) |
 | :---: | :--- | :---: | :---: | :--- | :--- |
-| **`SEQ-01`** | Click-Promise Hook & Setup | `0:00 - 0:40` | `0–6%` | Xác nhận ngay lời hứa Title/Thumbnail, phơi bày điểm neo + `Narrative Engine` và mở `[OPEN-Q1]` | **Cognitive:** Mở câu hỏi gốc `Q1` · **Sensory:** Cú cắt sắc + hạ nhạc vào bằng chứng đầu tiên |
-| **`SEQ-02`** | Investigation & First Turn | `0:40 - ~3:30` | `6–32%` | Khám phá bối cảnh & dữ kiện lớp 1; kết bằng **Re-Hook #1** bác bỏ cách giải thích thông thường | **Cognitive:** Đóng giả thuyết bề mặt, mở ngay `[RE-HOOK-1 / OPEN-Q2]` · **Sensory:** Đổi cue BGM + chuyển không gian/bản đồ |
-| **`SEQ-03`** | Escalation, System & Cost | `~3:30 - ~7:00` | `32–65%` | Đẩy cao xung đột hệ thống & cái giá con người (`Macro ↔ Micro`); kết bằng **Re-Hook #2** dẫn thẳng tới chìa khóa cuối | **Cognitive:** Đẩy mâu thuẫn lên đỉnh, mở `[RE-HOOK-2 / OPEN-Q3]` trước khi giải mã · **Sensory:** Hạ âm nền / khoảng lặng trước cao trào |
-| **`SEQ-04`** | Climax & Delayed Epiphany | `~7:00 - ~10:00` | `65–92%` | Bùng nổ nhận thức và đặt **Cognitive Epiphany muộn (`~85–92%`, `[PAYOFF-Q1]`)** để giữ chân tới phút cuối | **Cognitive:** Giải mã trọn vẹn `Q1` + khoảng lặng Room Tone `-36 dB` (`1.0–2.5 s`) · **Sensory:** BGM cao trào lắng xuống cue kết |
-| **`SEQ-05`** | Fast Landing & Bridge | `~10:00 - ~10:45` | `92–100%` (`≤ 35–50 s`) | 1 thông điệp đọng lại sắc gọn + nối ngay sang CTA / End-Screen tập kế (cấm kéo lê `> 60 s` sau khi đã có đáp án) | **Cognitive:** Dư âm mở sang hành động/tập kế · **Sensory:** Cue nhạc kết tách riêng (`Outro BGM`) + vùng End-Screen |
+| **`SEQ-01`** | Click-Promise Hook & Setup | `0:00 - 0:40` | `0–6%` *(mở ≤ 80 từ)* | Xác nhận ngay lời hứa Title/Thumbnail, phơi bày điểm neo + `Narrative Engine` và mở `[OPEN-Q1]` | **Cognitive:** Mở câu hỏi gốc `Q1` · **Sensory:** Cú cắt sắc + hạ nhạc vào bằng chứng đầu tiên |
+| **`SEQ-02`** | Investigation & First Turn | `[0:40 – ~32%]` | `6–32%` | Khám phá bối cảnh & dữ kiện lớp 1; đặt **Re-Hook** mỗi `~2–3 phút` bác bỏ cách giải thích thông thường | **Cognitive:** Đóng giả thuyết bề mặt, mở ngay `[RE-HOOK-1 / OPEN-Q2]` · **Sensory:** Đổi cue BGM + chuyển không gian/bản đồ |
+| **`SEQ-03..n`** | Escalation, System & Cost | `[~32% – ~65%+]` | `32–65%` *(thêm Sequence nếu bài dài)* | Đẩy cao xung đột hệ thống & cái giá con người (`Macro ↔ Micro`); cứ `~2–3 phút` đặt 1 **Re-Hook** dẫn tới chìa khóa tiếp theo | **Cognitive:** Đẩy mâu thuẫn lên đỉnh, mở `[RE-HOOK-k / OPEN-Qk+1]` trước khi giải mã · **Sensory:** Hạ âm nền / đổi BGM mỗi `~2–3 phút` |
+| **`SEQ-CLIMAX`** | Climax & Delayed Epiphany | `[~65%+ – ~92%]` | `65–92%` | Bùng nổ nhận thức và đặt **Cognitive Epiphany muộn (`~85–92%`, `[PAYOFF-Q1]`)** để giữ chân tới phút cuối | **Cognitive:** Giải mã trọn vẹn `Q1` + khoảng lặng Room Tone `-36 dB` (`1.0–2.5 s`) · **Sensory:** BGM cao trào lắng xuống cue kết |
+| **`SEQ-EXIT`** | Fast Landing & Bridge | `[~92% – 100%]` | `92–100%` (`≤ 35–50 s`) | 1 thông điệp đọng lại sắc gọn + nối ngay sang CTA / End-Screen tập kế (cấm kéo lê `> 60 s` sau khi đã có đáp án) | **Cognitive:** Dư âm mở sang hành động/tập kế · **Sensory:** Cue nhạc kết tách riêng (`Outro BGM`) + vùng End-Screen |
 
 ### 1.2. Cấu trúc Bản ngắn (`Profile A: Short 9:16 · 60–130 s` — 4 Pha Nén Tốc Độ Cao)
 | Pha (`Phase`) | Khung thời gian | Tỷ lệ chuẩn | Mục tiêu giữ chân | Chuyển pha Kép (`Cognitive Open-Loop Pivot` + `Sensory Pivot`) |

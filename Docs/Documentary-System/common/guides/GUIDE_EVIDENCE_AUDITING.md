@@ -86,8 +86,9 @@ Trong Sổ bằng chứng (`02_SOURCE_DOSSIER.md`), mọi thông tin bắt buộ
 
 Nguy cơ lớn nhất trong quá trình làm phim tài liệu là **"Lạm phát Sự thật" (Epistemic Inflation)**: Hiện tượng một chi tiết khởi đầu là giả thuyết (`H-n`) hoặc suy đoán học thuật (`I-n`) ở khâu nghiên cứu, nhưng khi qua tay người biên kịch lại bị lược bỏ các từ hạn định để trở thành một lời khẳng định chắc nịch (`F-n`) nhằm tăng tính giật gân.
 
-### Quy tắc Bất biến:
-> **Cấp độ tin cậy được ấn định tại Tầng 2 là MỨC TRẦN TUYỆT ĐỐI. Trong suốt toàn bộ các tầng sau (Tầng 3 Đạo diễn, Tầng 4 Cấu trúc, Tầng 5 Kịch bản), cấp độ của một dữ kiện CHỈ CÓ THỂ GIỮ NGUYÊN HOẶC HẠ XUỐNG, TUYỆT ĐỐI KHÔNG ĐƯỢC PHÉP NÂNG LÊN.**
+### Quy tắc Bất biến (Tầng 3–8) & Chỉnh hạng có Kiểm soát (tại Tầng 2):
+> **Cấp độ tin cậy được ấn định khi đóng `QG-2` là MỨC TRẦN TUYỆT ĐỐI cho Tầng 3–8: từ Đạo diễn (Tầng 3), Cấu trúc (Tầng 4), Kịch bản (Tầng 5) đến Kiểm định (Tầng 7–8), cấp độ CHỈ CÓ THỂ GIỮ NGUYÊN HOẶC HẠ XUỐNG, TUYỆT ĐỐI KHÔNG ĐƯỢC NÂNG LÊN.**
+> **Chỉnh hạng có kiểm soát trong phạm vi Tầng 2 (`Controlled Revision`):** Trước khi đóng `QG-2` (hoặc khi kích hoạt `Backtrack` mở lại `QG-2` do phát hiện bằng chứng gốc mới), Chuyên viên Nghiên cứu được phép nâng/hạ/tách mệnh đề trong `02_SOURCE_DOSSIER.md` với điều kiện ghi rõ mã mệnh đề và căn cứ nguồn mới vào `LEVEL_REVISION_LOG`.
 
 ### Bảng Đối chiếu Ngữ khí (Script Tone Mapping Table):
 
@@ -97,31 +98,37 @@ Nguy cơ lớn nhất trong quá trình làm phim tài liệu là **"Lạm phát
 | `H-02` (Giả thuyết tài liệu bị đánh tráo lúc nửa đêm) | *"Nửa đêm hôm đó, tài liệu đã bị đánh tráo một cách bí mật."* ❌ | *"Suốt nhiều thập kỷ, câu hỏi liệu tập tài liệu có bị đánh tráo trong đêm hay không vẫn là chủ đề gây tranh cãi gay gắt."* ✅ |
 | `U-01` (Dân gian đồn rằng thanh kiếm phát sáng) | *"Thanh kiếm phát ra ánh sáng xanh kỳ ảo giữa đêm tối."* ❌ | *"Theo những giai thoại được người dân kể lại bên bếp lửa, thanh kiếm dường như phát ra ánh sáng kỳ ảo."* ✅ |
 
----
-
-## 5. Tiêu chuẩn Đạo đức Trích dẫn (Citation Ethics)
-
-1. **Trung thực về Ngữ cảnh (Contextual Honesty):**
-   - Tuyệt đối cấm hành vi cắt xén câu chữ ra khỏi bối cảnh (Quote Mining) để bẻ cong ý nghĩa của tác giả gốc nhằm phục vụ cho ý đồ kịch tính hóa của người làm phim.
-   - Khi trích dẫn một câu nói hay tài liệu, phải phản ánh đúng tinh thần của toàn bộ đoạn văn.
-2. **Đối chiếu Chéo Độc lập (Triangulation):**
-   - Đối với các sự kiện có tranh chấp gay gắt (đặc biệt trong phim tài liệu chiến tranh hoặc điều tra), không bao giờ dựa vào lời khai của một bên duy nhất.
-   - Phải tìm kiếm ít nhất hai nguồn độc lập từ hai góc nhìn khác nhau để xác nhận trước khi gán mã `F-n`.
-3. **Minh bạch về những điều Chưa biết (Intellectual Humility):**
-   - Nếu một chi tiết lịch sử chưa có lời giải đáp rõ ràng, hãy dũng cảm thừa nhận với khán giả rằng lịch sử đã để lại một khoảng trống, thay vì tự bịa ra một kết luận khiên cưỡng. Khán giả trân trọng sự trung thực trí tuệ hơn là một sự thật giả tạo tròn trịa.
+> **Lưu ý về độ dài gắn nguồn văn nói (`Spoken Alias`):** Tầng 2 gợi ý nhãn ngắn khoảng `<= 5 từ` để lời thoại Tầng 5 gọn tự nhiên, nhưng **tính chính xác về chủ thể, thời điểm và ranh giới phạm vi luôn đứng trên độ dài ký tự** (mở rộng 6–8 từ hoặc gắn nguồn theo nhóm câu khi rút ngắn làm sai lệch chủ thể).
 
 ---
 
-## 6. Tiêu chuẩn Bản quyền Tư liệu Hình ảnh & Video (Copyright & Provenance)
+## 5. Tiêu chuẩn Chứng minh Hợp lệ, Độc lập Nguồn & Toàn vẹn Thống kê (Entailment & Citation Ethics)
 
-Mọi tài liệu nghe nhìn (hình ảnh, bản đồ, video lưu trữ) đưa vào sản xuất phải tuân thủ nghiêm ngặt quy trình kiểm soát bản quyền 3 mức:
+1. **Chứng minh hợp lệ & Ranh giới phạm vi (`Source Entailment` & `Scope Boundary`):**
+   - Có mã `SRC-nn` là điều kiện cần, chưa phải điều kiện đủ: nguồn được dẫn phải **chứng minh trực tiếp** đúng phạm vi mệnh đề (`Physical/Catalog Fact`, `Statistical Metric`, `Interpretation`...), tách rõ dữ kiện cấp nhóm/tuyến đường với dữ kiện của từng hiện vật cụ thể, và ghi rõ **Giới hạn nguồn (`Evidence Limitation`)**.
+   - **Kỷ luật về sự vắng mặt của bằng chứng (`Absence of Evidence`):** Phải phân biệt 3 trạng thái: *(a)* hồ sơ bác bỏ/chứng minh không có (`DISCONFIRMED`), *(b)* khoảng trống chưa có tư liệu (`GAP / U-n`), và *(c)* chưa thấy trong mẫu khảo sát (`Not Established`). Cấm biến *"không thấy nêu trong các nguồn đã tra"* thành khẳng định *"chưa từng tồn tại trên thực tế"*.
+2. **Trung thực về Ngữ cảnh & Phê bình Nguồn Sơ cấp (`Primary Critique`):**
+   - Tuyệt đối cấm cắt xén câu chữ ra khỏi bối cảnh (`Quote Mining`). Khi dùng trích dẫn nhân chứng (tùy chọn, không bắt buộc nếu chủ đề không có), phải giữ rõ **ai nói, hoàn cảnh nào và lập trường nào**.
+   - **Nguồn sơ cấp không tự động là khách quan:** điện ngoại giao, hồi ký, thông cáo báo chí, hồ sơ bảo tàng hay thống kê chiến tranh đều có động cơ báo cáo, góc nhìn thiên lệch hoặc độ trễ hồi cố — phải ghi nhận bối cảnh lập văn bản ngay trong Bảng nguồn (`Table 1`) và cột `[RED-01]`.
+3. **Độc lập Nguồn (`Source Independence` & Tỷ lệ theo Bản chất Dữ kiện):**
+   - Hai bài báo/sách cùng dẫn lại từ một công văn hoặc sao chép từ một chuyên khảo gốc **chỉ tính là `1` dòng truyền thừa phụ thuộc**, không phải `2` nguồn xác nhận độc lập.
+   - Phân biệt **dữ kiện mục lục đơn giản không tranh chấp** (kích thước hiện vật trên hồ sơ bảo tàng chính thức, ngày ban hành một văn bản luật — đủ căn cứ bằng 1 nguồn sơ cấp chuẩn xác) với **mệnh đề nhân quả, thống kê hoặc có tranh chấp** (yêu cầu đối chiếu `>= 2` luồng nguồn độc lập hoặc giữ nguyên nhãn `I-n`/`H-n` kèm giới hạn đơn nguồn).
+4. **Toàn vẹn Thống kê & Định lượng (`Statistical Integrity`):**
+   - Mọi số đếm, phần trăm, tỷ trọng ngân sách, tỷ lệ tổn thất hay mốc thời gian đều phải ghi đủ: `Tử số · Mẫu số/Đơn vị · Gross hay Net (nếu là tài chính) · Mốc thời gian cắt số liệu · Bản chất (ước tính / khảo sát / báo cáo tự khai vs kiểm đếm kiểm toán)`. Cấm so sánh hai con số có mẫu số hoặc định nghĩa khác nhau nếu không hiệu chuẩn tường minh.
 
-1. **Nhóm 1: Phạm vi Công cộng (Public Domain / CC0) — 🟢 `Tier B` (Được dùng tự do):**
-   - Tư liệu do chính phủ hoặc các cơ quan công vụ sản xuất (ví dụ: kho lưu trữ NARA của Mỹ, ảnh tư liệu quân đội chính phủ).
-   - Tác phẩm văn hóa/nghệ thuật mà tác giả đã mất trên 70 năm (theo luật định hầu hết các quốc gia) hoặc tổ chức lưu giữ đã tuyên bố mở quyền tự do (Metropolitan Museum of Art CC0, Rijksmuseum, Wikimedia Commons Public Domain).
-   - *Yêu cầu:* Tải ảnh độ phân giải gốc, ghi nhận rõ đơn vị lưu giữ và mã số hiện vật trong hồ sơ nguồn.
-2. **Nhóm 2: Giấy phép Ghi công (Creative Commons BY / BY-SA) — 🟢 `Tier B` (Được dùng kèm điều kiện):**
-   - Được phép sử dụng nhưng **bắt buộc** phải ghi chú tên tác giả và giấy phép trên thanh ghi công (Credit / Source Tag) của video theo đúng quy định.
-3. **Nhóm 3: Giữ toàn quyền (All Rights Reserved) & Ảnh Báo chí Hiện đại — 🔴 `Tier C` (DỪNG LẠI - CẢNH BÁO OWNER):**
-   - Ảnh chụp của các phóng viên hiện đại, ảnh của các hãng thông tấn (AP, Reuters, Getty Images, AFP...), tác phẩm của nhiếp ảnh gia còn sống hoặc các đơn vị giữ bản quyền thương mại.
-   - *Nguyên tắc:* Tuyệt đối không được tự ý tải về đưa vào bản dựng chính thức. Bắt buộc gắn cờ cảnh báo đỏ `🔴 Tier C`. Khâu nghiên cứu phải ưu tiên tìm phương án thay thế bằng hiện vật/tài liệu công cộng. Nếu bắt buộc phải dùng cho một trích đoạn bình luận tư liệu đặc biệt (Fair Use), phải lập hồ sơ trình bày rõ lý do pháp lý và chờ Owner phê duyệt trước khi hành động.
+---
+
+## 6. Tiêu chuẩn Bản quyền Tư liệu Hình ảnh & Video (Copyright & Provenance — 5 Trạng thái)
+
+Tách bạch tuyệt đối **quyền đọc tham khảo để nghiên cứu (`Research Access` trong Bảng 1)** với **quyền xuất bản vào sản phẩm (`Publication Clearance` trong Bảng 3)**: tư liệu dính watermark, paywall hoặc bản quyền chưa rõ không bao giờ tự động đi qua thành tài sản dựng phim. Mọi tư liệu nghe nhìn tuân thủ 5 trạng thái gắn kèm cờ `🟢`/`🔴`:
+
+1. **`🟢 CLEARED` — Phạm vi Công cộng (`Public Domain` / `CC0`) — `Tier B`:**
+   - Tư liệu công vụ (`PD-USGov`, NARA), tác phẩm hết hạn bảo hộ, hoặc kho mở bảo tàng (`CMA CC0`, `Met Open Access`, `Rijksmuseum`, Wikimedia PD/CC0). Lưu độ phân giải gốc, đơn vị lưu giữ và mã hiện vật.
+2. **`🟢 CLEARED WITH CONDITIONS` — Giấy phép mở có điều kiện (`CC BY` / `CC BY-SA` / Cho phép tái xuất bản kèm ghi công) — `Tier B`:**
+   - Được phép sử dụng khi đáp ứng đúng điều kiện giấy phép (ghi công tác giả/giấy phép ở Credit / chú thích cảnh; giữ chú thích *bối cảnh/hiện đại* với `T2`/`T6`). Ghi nguyên văn điều kiện vào Bảng 3.
+3. **`🔴 UNVERIFIED` — Chưa xác minh được tình trạng pháp lý (`Use Restriction: Undetermined`):**
+   - Chỉ được dùng làm đầu mối nghiên cứu (`SRC`), **cấm** đưa vào bản dựng chính thức khi chưa xác minh rõ hoặc chưa thay bằng tư liệu `🟢`.
+4. **`🔴 PERMISSION REQUIRED` — Giữ toàn quyền (`All Rights Reserved`, `CC BY-NC/ND`, ảnh báo chí hiện đại `AP/Reuters/Getty`) — `Tier C` (Cảnh báo Owner):**
+   - Cấm tự ý đưa vào cut chính thức. Trình Owner phương án thay thế bằng tư liệu mở / đồ họa `T4`/`T5` hoặc hồ sơ xin phép / đánh giá ngoại lệ pháp lý trước `HG-1`.
+5. **`🔴 BLOCKED` — Bị từ chối quyền, dính watermark cổ phiếu hoặc bị nền tảng cấm dùng:**
+   - Loại khỏi phương án dựng hình ngay tại Tầng 2.

@@ -31,7 +31,7 @@
 ### 1.3. Quy chuẩn Nhịp Cắt, Chuyển động Máy & Chống chết hình (`CH-15`, `AX-12`, `WORKFLOW-06 V3`)
 - **Nhịp độ cảnh (`Shot Cadence` theo Định dạng):**
   - **Short `9:16` (`60–120 s`):** Cửa mở `0–3 s` cắt nhanh hoặc đẩy cận tức thì (`1.5–3.5 s`); thân bài nhịp `3–6 s` (tổng `~20–35` cảnh); không để bất kỳ khung hình tĩnh nào đứng yên quá `3 giây` (*Anti-Freeze*).
-  - **Long `16:9` (`8–15 phút`):** Nhịp cảnh điềm tĩnh hơn (`4–10 s/cảnh`, tổng `~70–130` cảnh chia theo 5 phân đoạn `SEQ-01..05`), xen kẽ các cú lia đại cảnh với góc cận macro để mắt người xem được thở.
+  - **Long `16:9` (`Natural Runtime` — [D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)):** Nhịp cảnh điềm tĩnh hơn (`4–10 s/cảnh`, co giãn tự nhiên theo độ dài nội dung, chia theo `SEQ-01..SEQ-n`), xen kẽ các cú lia đại cảnh với góc cận macro để mắt người xem được thở.
 - **Ngân sách Chuyển động & Quy tắc Một hướng (`AX-12`):**
   - **Một chuyển động thẳng mỗi cảnh (`move()`):** Mỗi cảnh chỉ dùng một hướng chuyển động mượt mà (`Macro Push-in` đẩy chậm vào chi tiết, hoặc `Slow Pan` lia ngang đều); giữ cận cảnh tại điểm đích $\ge 2.5\text{–}3.0\text{ giây}$ (*Hold time*) để người xem kịp nhìn rõ chi tiết mà lời kể vừa nêu (`AX-6`).
   - **Cấm giật lùi thị giác:** Tuyệt đối cấm vừa zoom-in vào một vật thể rồi ngay cảnh sau lại zoom-out giật ngược trên cùng bức ảnh đó mà không có mục đích thiết lập không gian mới.
@@ -63,7 +63,7 @@
 - **Giọng mẫu chuẩn:** `Nichalia Schwartz` (ElevenLabs `eleven_v3` / v4, giọng kể chuyện ấm áp, điềm đạm, tự tin).
 - **Thông số Nhịp đọc & Khoảng nghỉ Tách biệt theo Định dạng (`FORMAT VOICE & PACING PROFILES`):**
 
-| Thông số Giọng & Nhịp | Short-form `9:16` (`60–120 giây`) | Long-form `16:9` (`8–15 phút`) |
+| Thông số Giọng & Nhịp | Short-form `9:16` (`60–120 giây`) | Long-form `16:9` (`Natural Runtime` — [D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)) |
 | :--- | :--- | :--- |
 | **Trần độ dài câu (`Sentence Ceiling`)** | Tiếng Anh: **$\le 15\text{–}18$ từ/câu**; Tiếng Việt: **$\le 22\text{–}25$ âm tiết/câu** (kiểm tự động bằng `check_narration.py`). | Tiếng Anh: **$\le 22\text{–}25$ từ/câu**; Tiếng Việt: **$\le 30\text{–}35$ âm tiết/câu** (nhịp lượn sóng đa dạng `S/M/L`). |
 | **Tốc độ đọc mục tiêu (`Target WPM`)** | Tiếng Anh: **`140–155 WPM`**; Tiếng Việt: **`150–165 âm tiết/phút`** (nhịp nhanh vừa, sắc gọn, giữ áp lực tò mò trên feed dọc). | Tiếng Anh: **`130–145 WPM`**; Tiếng Việt: **`140–155 âm tiết/phút`** (nhịp thư thái, có độ ngân giữa các phân đoạn). |

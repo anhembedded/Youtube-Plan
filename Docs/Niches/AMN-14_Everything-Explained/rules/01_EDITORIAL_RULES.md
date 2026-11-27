@@ -35,7 +35,7 @@
 ## 3. Năm Định dạng Nội dung (Content Formats) & Chiến lược Cụm (Cluster)
 
 ### 3.1. Năm định dạng & Giả thuyết phân bổ
-*(Tỷ lệ có thể thay đổi theo giai đoạn phát triển của kênh; khung phát hành thực tế theo [D-157](../../../Decisions/D-157_open-amn14-everything-explained-discover.md) dùng bản dài `16:9` 8–12 phút + Shorts `9:16` phễu 1–3 phút).*
+*(Tỷ lệ có thể thay đổi theo giai đoạn phát triển của kênh; khung phát hành thực tế theo [D-157](../../../Decisions/D-157_open-amn14-everything-explained-discover.md) và [D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md) dùng bản dài `16:9` thời lượng tự nhiên theo nội dung + Shorts `9:16` phễu 1–3 phút).*
 
 | Mã | Định dạng | Mục tiêu & Ví dụ điển hình | Giả thuyết ban đầu |
 | :--- | :--- | :--- | :-: |

@@ -41,7 +41,7 @@
 
 ### 2.2. Khung Kiến trúc Giữ chân Tách biệt: Short `9:16` vs. Long `16:9` ([D-114](../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md))
 
-| Tiêu chí Kiến trúc | Short-form `9:16` (`60–120 giây`, trung bình ~2 phút) | Long-form `16:9` (`8–15 phút`) |
+| Tiêu chí Kiến trúc | Short-form `9:16` (`60–120 giây`, trung bình ~2 phút) | Long-form `16:9` (`Natural Runtime` — bỏ trần `8–15 phút`, [D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)) |
 | :--- | :--- | :--- |
 | **Cửa mở `0–3 s` (`AX-1` — *Quiet Pattern Interrupt*)** | Mở ngay bằng chi tiết vật lý dị biệt hoặc nghịch lý thị giác trên hiện vật đang phóng cận; cấm mở bài kiểu nhãn bảo tàng, cấm câu mở AI, và **cấm vượt ranh giới bằng chứng** (`02_SOURCE_DOSSIER.md`). | **0–30 s Click-Promise Validation:** Xác nhận ngay lời hứa của Title/Thumbnail bằng hình ảnh hiện vật thật và đặt câu hỏi trung tâm trong 30 giây đầu. |
 | **Luật Cấm Hành chính `0–15 s` (`Anti-Admin Guard`)** | Trong `0–15 s` đầu (`~40–45` từ đầu): nhận diện nhanh hiện vật ở `5–12 s` và khóa câu hỏi ở `10–15 s`, nhưng **cấm đọc số hiệu lưu trữ, số đo quy chuẩn dài dòng hoặc tên đầy đủ của viện bảo tàng** (nhường cho thẻ chữ nhỏ `FX-02` hoặc thẻ kết `FX-21`). | Không dồn lý lịch bảo tàng khô khan vào 60 giây đầu; cài thông tin định danh tự nhiên qua câu chuyện khám phá. |

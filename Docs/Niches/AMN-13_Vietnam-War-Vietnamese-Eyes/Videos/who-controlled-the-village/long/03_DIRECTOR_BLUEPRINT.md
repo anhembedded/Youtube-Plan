@@ -4,7 +4,7 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** Tập 3 · *Who Controlled the Village?* (`who-controlled-the-village`)
 - **Định dạng:** Bản dài `16:9` <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Đạo diễn Khóa theo Định dạng (`ACTIVE_DIRECTING_PROFILE`):** `Profile B: Long 16:9` (`0:00–0:30` xác nhận lời hứa Title/Thumbnail · bản đồ `Open Loop` mỗi `~2–3 phút` · khoảng lặng `1.0–2.5 s` có chọn lọc giữ Room Tone `-36 dB` · mục tiêu `8–10 phút`)
+- **Hồ sơ Đạo diễn Khóa theo Định dạng (`ACTIVE_DIRECTING_PROFILE`):** `Profile B: Long 16:9` (`0:00–0:30` xác nhận lời hứa Title/Thumbnail · bản đồ `Open Loop` mỗi `~2–3 phút` · khoảng lặng `1.0–2.5 s` có chọn lọc giữ Room Tone `-36 dB` · thời lượng tự nhiên theo nội dung `D-163`)
 - **Track & Giọng điệu Khóa:** `Track EN (Channel/)` · `International-EN` · `VOICE_PERSONA: Restrained, Grounded & Dignified`
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày lập:** 2026-11-26 <!-- FORMAT: YYYY-MM-DD -->

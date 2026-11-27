@@ -4,7 +4,7 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Phân cảnh Khóa theo Định dạng (`ACTIVE_STORYBOARD_PROFILE`):** [`Profile A: Short 9:16 (nhịp 1.5–3.5s ở 0–15s đầu & 3–5s ở thân bài · không giữ hình tĩnh >3.5s · Safe Zone top >=12%, bottom >=28%, right >=15%)` / `Profile B: Long 16:9 (nhịp 4–10s/shot ~70–130 shot gom theo Sequence · cấm >2 thẻ chữ FX-07 liên tiếp · bắt buộc kiểm tra 60–90s Moving Preview)`]
+- **Hồ sơ Phân cảnh Khóa theo Định dạng (`ACTIVE_STORYBOARD_PROFILE`):** [`Profile A: Short 9:16 (nhịp 1.5–3.5s ở 0–15s đầu & 3–5s ở thân bài · không giữ hình tĩnh >3.5s · Safe Zone top >=12%, bottom >=28%, right >=15%)` / `Profile B: Long 16:9 · Natural Runtime (nhịp 4–10s/shot co giãn tự nhiên theo độ dài nội dung, gom theo Sequence · cấm >2 thẻ chữ FX-07 liên tiếp · bắt buộc kiểm tra 60–90s Moving Preview)`]
 - **Ngôn ngữ kịch bản gốc (Baseline Language):** {{LANG_ROLE}} <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->

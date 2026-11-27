@@ -130,9 +130,9 @@ Tốc độ đọc (Words Per Minute — WPM) quyết định nhịp thở và �
 
 | Ngôn ngữ | Thể loại | Định dạng | Ngưỡng WPM chuẩn | Đặc tính nhịp điệu |
 | :--- | :--- | :---: | :---: | :--- |
-| **Tiếng Việt** | Phim tài liệu dài (Long 16:9) | 8 – 20 phút | **120 – 145 từ/phút** | Điềm đạm, thong thả, có khoảng ngắt thở giữa các vế câu; tôn trọng nhạc tính thanh điệu. |
+| **Tiếng Việt** | Phim tài liệu dài (Long 16:9) | Tự nhiên theo nội dung ([D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)) | **120 – 145 từ/phút** | Điềm đạm, thong thả, có khoảng ngắt thở giữa các vế câu; tôn trọng nhạc tính thanh điệu. |
 | **Tiếng Việt** | Video tài liệu ngắn (Short 9:16) | 60 – 120 giây | **150 – 170 từ/phút** | Gãy gọn, dồn dập vừa phải, nhịp nảy sắc bén; không nói liến thoắng nuốt từ. |
-| **Tiếng Anh** | Phim tài liệu dài (Long 16:9) | 8 – 20 phút | **130 – 155 words/min** | Điềm tĩnh, nhịp thở sâu, nhấn rõ trọng âm từ và ngữ điệu câu. |
+| **Tiếng Anh** | Phim tài liệu dài (Long 16:9) | Tự nhiên theo nội dung ([D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)) | **130 – 155 words/min** | Điềm tĩnh, nhịp thở sâu, nhấn rõ trọng âm từ và ngữ điệu câu. |
 | **Tiếng Anh** | Video tài liệu ngắn (Short 9:16) | 60 – 120 giây | **160 – 180 words/min** | Tràn đầy năng lượng, dứt khoát, đẩy cao tính tò mò ngay từ 3 giây đầu. |
 
 ---
