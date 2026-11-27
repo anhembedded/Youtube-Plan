@@ -68,6 +68,29 @@ class TestSourceTagModule(unittest.TestCase):
         px = canvas.image.getpixel((cx, cy))
         self.assertNotEqual(px[:3], (200, 200, 200))
 
+    def test_compact_source_tag_scales_proportionally_in_draft(self):
+        """VK-70: Explicit compact SourceTag (<28 px) scales cleanly via draw/bounds and rejects invalid inputs."""
+        from vidkit.core import VidkitError
+
+        ctx = make_ctx(Theme(card_style="panel", reference_width=1920, panel_opacity=0.85))
+        tag = SourceTag("photo", "Tuy Hòa 1962 · NARA 28773", (0.0, 3.0), badge="ILLUSTRATIVE FILM", size=19, style=PanelCardStyle())
+        b_full = tag.bounds(1.0, ctx, (1920, 1080))
+        b_draft = tag.bounds(1.0, ctx, (960, 540))
+        self.assertIsNotNone(b_full)
+        self.assertIsNotNone(b_draft)
+        self.assertLess(b_draft.height, b_full.height * 0.6)
+        self.assertLess(b_draft.width, b_full.width * 0.6)
+        c_full, c_draft = PillowCanvas((1920, 1080), (40, 40, 40)), PillowCanvas((960, 540), (40, 40, 40))
+        tag.draw(c_full, 1.0, ctx)
+        tag.draw(c_draft, 1.0, ctx)
+        self.assertNotEqual(c_full.image.getpixel((round(b_full.x0 + 10), round(b_full.y0 + 10)))[:3], (40, 40, 40))
+        self.assertNotEqual(c_draft.image.getpixel((round(b_draft.x0 + 5), round(b_draft.y0 + 5)))[:3], (40, 40, 40))
+        self.assertIsNone(tag.bounds(1.0, ctx, (0, 1080)))
+        with self.assertRaises(VidkitError):
+            SourceTag("photo", "Detail", (0.0, 2.0), size=0)
+        with self.assertRaises(VidkitError):
+            SourceTag("photo", "Detail", (0.0, 2.0), edge=-0.1)
+
 
 class TestDatelineModule(unittest.TestCase):
     def test_cr2_dateline_minimum_font_sizes(self):

@@ -52,7 +52,7 @@ Nguồn: [Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-r
 | R-12 | Nếu tín hiệu của video ngắn không chuyển thành sub và lượt xem đủ để đạt ngưỡng YouTube (A9), một ngách "qua kiểm chứng" vẫn có thể không ra tiền. | High |
 | R-14 | (AMN-8) Nếu kịch bản kể lại thẻ mô tả của bảo tàng trên ảnh tĩnh, video bị coi là đọc lại tài liệu hoặc trình chiếu ảnh và không kiếm tiền được (Clarify C5 b, SRC-5). | High |
 | R-17 | (mọi ngách) Nếu video bị YouTube coi là nội dung tái sử dụng hoặc rập khuôn (C5 b, c; SRC-5), kênh không được bật hoặc bị tắt kiếm tiền. | 🔥 Very high |
-| R-18 | (mọi ngách) Nếu giờ làm một video vượt nhịp đăng của loạt thử trong 14 giờ/tuần (C3), quy trình không lặp lại được (AC3). | 🟠 High |
+| R-18 | (mọi ngách) Nếu giờ làm một video vượt nhịp đăng bền vững trong phần phân bổ từ tổng công suất `35 giờ/tuần` toàn các kênh (`C3`, [D-170](Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md)), quy trình không lặp lại được (AC3). | 🟠 High |
 | R-19 | (mọi ngách) Nếu người dựng thuê ngoài giao trễ, làm sai gói giao việc, hoặc tự thêm tài nguyên không rõ giấy phép (nhạc, ảnh kho, mẫu, ảnh AI), video phải làm lại, chậm loạt thử, hoặc bị khiếu nại bản quyền (C1, C5 b); phụ thuộc một người làm quy trình không lặp lại được (AC3). | 🟠 High |
 | R-20 | (AMN-11) Nếu kênh dựa vào doanh thu quảng cáo Shorts (10 triệu lượt xem Shorts hợp lệ trong 90 ngày, SRC-263) trong khi quy mô khán giả kỹ thuật tiếng Việt chưa đo (530.000 là lực lượng lao động công nghệ và CNTT ước tính, không phải số lập trình viên, SRC-261), kênh qua kiểm chứng vẫn không ra tiền (O1, A16). | 🟠 High |
 | R-21 | (AMN-11) Nếu một video nói sai về kỹ thuật hay về một công cụ, người làm nghề bác công khai và uy tín kênh giảm (C5, A14). | 🟠 High |
@@ -67,7 +67,7 @@ Nguồn: [Approach §7](Project-Management/Initiation-phase/Approach.md#7-risk-r
 | R-35 | (AMN-13) Nếu một video dài tốn nhiều giờ hơn C3 cho phép, nhịp đăng thấp và 8.000 giờ xem không tới được trong 365 ngày. | High |
 | R-36 | (AMN-13) Nếu owner, sống ở Việt Nam, đăng nội dung về chủ đề nhạy cảm chính trị (nhất là sự ra đi sau 1975), có thể có rủi ro pháp lý hoặc an toàn cá nhân mà dự án chưa kiểm. | High |
 | R-37 | (AMN-14) Nếu tên `ConMeoBietBoi` không tự mô tả chủ đề cơ chế hoặc bị nhiễu tìm kiếm sang `"Con Mèo Biết Bơi"` (nhạc thiếu nhi, SRC-479), CTR giảm hoặc kéo sai tệp người xem. | High |
-| R-40 | (AMN-14) Nếu quay lộ mặt Hybrid kết hợp dựng sơ đồ động `16:9` 8–12 phút vượt trần `14 giờ/tuần` (C3), nhịp đăng thưa và kênh không đạt `8.000` giờ xem/năm (SRC-340). | High |
+| R-40 | (AMN-14) Nếu quay lộ mặt Hybrid kết hợp dựng sơ đồ động `16:9` vượt phần phân bổ bền vững cho `AMN-14` trong tổng công suất `35 giờ/tuần` toàn các kênh (`C3`, [D-170](Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md)), nhịp đăng thưa và kênh không đạt `8.000` giờ xem/năm (SRC-340). | High |
 
 ## 5. Câu hỏi mở
 Nguồn: [Docs/README.md §5](README.md#5-open-question-register).

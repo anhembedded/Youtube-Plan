@@ -74,7 +74,7 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
 
 ### Profile B: `IF Long (16:9 · natural runtime)`
 - Group and evaluate shots by sequence. `4–10 s` per shot and `70–130` shots are optional planning references. Hold a document, object, diagram or place for as long as the viewer needs to observe or understand it.
-- Evaluate text-card runs in context. Apply binding niche requirements and preserve the approved listening intent.
+- Evaluate text-card runs in context. Apply binding niche requirements (including niche `Channel/visual-references/` `BP-01..BP-04` outpainting, anti-sticker-box, and `16:9` typography scaling limits) and preserve the approved listening intent.
 
 ## PROCEDURE (Strict Linear Order: Step 0 → Step 7)
 0. **Step 0 — Lock Format Profile & Inventory Stock:** Bind inputs `03`–`05b`, niche requirements and stock. Lock the format. State the audiovisual aim of each sequence and how it connects to the opening, approved payoffs and ending. Choose FX and sound stock after setting that treatment.

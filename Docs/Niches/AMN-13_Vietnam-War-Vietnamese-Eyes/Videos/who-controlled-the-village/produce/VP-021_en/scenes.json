@@ -18,12 +18,9 @@
     "SFX-30": -24
   },
   "pictures": {
-    "EP03-VA25K-FRAMED": "EP03_va25k_framed.png",
-    "EP03-VA25K-LEFT": "EP03_va25k_left.png",
     "EP03-S25": "EP03_s25_ground-vs-tally.png",
     "EP03-VA25G-FRAMED": "EP03_va25g_framed.png",
     "EP03-VA25C-FRAMED": "EP03_va25c_framed.png",
-    "EP03-VA38-FRAMED": "EP03_va38_framed.png",
     "EP03-GFX01": "EP03_gfx01_long-an-219-45.png",
     "EP03-GFX02": "EP03_gfx02_attacks-77-27.png",
     "EP03-GFX03": "EP03_gfx03_frus352-night-order.png",
@@ -44,7 +41,10 @@
     "VA-31": "VA-31_USArmy_CC43419_hamlet-radio-Bao-Trai-Hau-Nghia.jpg",
     "VA-35": "VA-35_PentagonPapers_IV-B-2_p46.jpg",
     "VA-36": "VA-36_NARA_CC28082_UH1B_VinhLong_1964.jpg",
-    "VA-37": "VA-37_NARA_CC27577_Saigon_protest_1964.jpg"
+    "VA-37": "VA-37_NARA_CC27577_Saigon_protest_1964.jpg",
+    "EP03-VA25K-CLEAN": "EP03_va25k_clean.jpg",
+    "EP03-OVERLAY-50": "EP03_overlay_50of219.png",
+    "VA-38": "VA-38_USN_UH34D_Nov1964.jpg"
   },
   "clips": {
     "VA-17b": "../clips/VA-17b_NARA_28773_hamlet-street.mp4",
@@ -67,19 +67,19 @@
       "name": "SC-1",
       "cameras": {
         "c1_s01": {
-          "picture": "EP03-VA25K-FRAMED",
+          "picture": "EP03-VA25K-CLEAN",
           "keys": [
             {
               "t": 0.0,
-              "x": 960.0,
-              "y": 540.0,
-              "w": 1920.0
+              "x": 424.5,
+              "y": 252.4,
+              "w": 832.0
             },
             {
               "t": "end",
-              "x": 960.0,
-              "y": 540.0,
-              "w": 1843.2
+              "x": 373.6,
+              "y": 252.4,
+              "w": 713.2
             }
           ]
         },
@@ -90,7 +90,7 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1843.2
+              "w": 1920.0
             },
             {
               "t": "end",
@@ -99,13 +99,30 @@
               "w": 1920.0
             }
           ]
+        },
+        "c1_s03_bg": {
+          "picture": "EP03-VA25K-CLEAN",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 424.5,
+              "y": 257.8,
+              "w": 832.0
+            },
+            {
+              "t": "end",
+              "x": 382.1,
+              "y": 257.8,
+              "w": 730.1
+            }
+          ]
         }
       },
       "layers": [
         {
           "fx": "FX-02",
           "camera": "c1_s01",
-          "picture": "EP03-VA25K-FRAMED",
+          "picture": "EP03-VA25K-CLEAN",
           "span": [
             0.0,
             {
@@ -121,7 +138,7 @@
           "text": "Long An · Feb 1963, p. 37",
           "y": 0.014,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
@@ -170,7 +187,7 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "reported two hundred"
@@ -182,6 +199,17 @@
         },
         {
           "fx": "FX-02",
+          "camera": "c1_s03_bg",
+          "picture": "EP03-VA25K-CLEAN",
+          "span": [
+            {
+              "say": "Two months later"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-02",
           "camera": "c1_s03",
           "picture": "EP03-GFX01",
           "span": [
@@ -189,7 +217,8 @@
               "say": "Two months later"
             },
             "end"
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -199,7 +228,7 @@
           "text": "FRUS IV/352",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "Two months later"
@@ -506,7 +535,7 @@
           "text": "FRUS IV/352 · USOM Long An",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
@@ -567,7 +596,7 @@
           "text": "Tuy Hòa 1962 · NARA 28773",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "to protect rural"
@@ -642,7 +671,7 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "But who controlled"
@@ -688,7 +717,7 @@
           "text": "Tuy Hòa 1962 · NARA 28773",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "after dark",
@@ -741,7 +770,7 @@
               "t": "end",
               "x": 960.0,
               "y": 540.0,
-              "w": 1824.0
+              "w": 1920.0
             }
           ]
         },
@@ -759,6 +788,23 @@
               "x": 711.0,
               "y": 549.0,
               "w": 1952.0
+            }
+          ]
+        },
+        "c3_s10_bg": {
+          "picture": "VA-29",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 711.0,
+              "y": 527.0,
+              "w": 1393.6
+            },
+            {
+              "t": "end",
+              "x": 711.0,
+              "y": 527.0,
+              "w": 1251.4
             }
           ]
         }
@@ -1036,7 +1082,7 @@
           "text": "FRUS IV/352 · Dec 1963",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
@@ -1068,13 +1114,26 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "But that promise"
             },
             {
               "say": "There were too few"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3_s10_bg",
+          "picture": "VA-29",
+          "span": [
+            {
+              "say": "There were too few"
+            },
+            {
+              "say": "For many settlements"
             }
           ]
         },
@@ -1089,7 +1148,8 @@
             {
               "say": "For many settlements"
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -1099,7 +1159,7 @@
           "text": "FRUS IV/352, p. 688",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "There were too few"
@@ -1171,7 +1231,7 @@
           "text": "U.S. Army Signal Corps CC22534 · PD",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "For many settlements"
@@ -1218,7 +1278,24 @@
       "name": "SC-4",
       "cameras": {
         "c4_s15": {
-          "picture": "EP03-VA25K-LEFT",
+          "picture": "EP03-VA25K-CLEAN",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 424.5,
+              "y": 252.4,
+              "w": 832.0
+            },
+            {
+              "t": "end",
+              "x": 365.1,
+              "y": 252.4,
+              "w": 730.1
+            }
+          ]
+        },
+        "c4_s15_ov": {
+          "picture": "EP03-OVERLAY-50",
           "keys": [
             {
               "t": 0.0,
@@ -1230,7 +1307,7 @@
               "t": "end",
               "x": 960.0,
               "y": 540.0,
-              "w": 1843.2
+              "w": 1920.0
             }
           ]
         }
@@ -1285,7 +1362,7 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
@@ -1330,7 +1407,7 @@
           "text": "Tuy Hòa 1962 · NARA 28773",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "As the failure"
@@ -1393,7 +1470,7 @@
           "text": "Tuy Hòa 1962 · NARA 28774",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "Even small groups"
@@ -1406,7 +1483,7 @@
         {
           "fx": "FX-02",
           "camera": "c4_s15",
-          "picture": "EP03-VA25K-LEFT",
+          "picture": "EP03-VA25K-CLEAN",
           "span": [
             {
               "say": "By early December"
@@ -1415,30 +1492,15 @@
           ]
         },
         {
-          "fx": "FX-07",
+          "fx": "FX-02",
+          "camera": "c4_s15_ov",
+          "picture": "EP03-OVERLAY-50",
+          "transparent": true,
           "span": [
             {
               "say": "By early December"
             },
             "end"
-          ],
-          "y": 0.18,
-          "size": 36,
-          "column": [
-            0.58,
-            0.94
-          ],
-          "opacity": 0.92,
-          "panel": true,
-          "lines": [
-            {
-              "text": "LONG AN · 30 NOV 1963",
-              "style": "accent"
-            },
-            {
-              "text": "50 hamlets armed (of 219 reported)",
-              "style": "body"
-            }
           ]
         },
         {
@@ -1449,7 +1511,7 @@
           "text": "Long An · Feb 1963, p. 37",
           "y": 0.014,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "By early December"
@@ -1492,7 +1554,7 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1843.2
+              "w": 1920.0
             },
             {
               "t": "end",
@@ -1509,7 +1571,7 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1843.2
+              "w": 1920.0
             },
             {
               "t": "end",
@@ -1518,9 +1580,54 @@
               "w": 1920.0
             }
           ]
+        },
+        "c5_s16_bg": {
+          "picture": "EP03-VA25K-CLEAN",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 424.5,
+              "y": 247.0,
+              "w": 832.0
+            },
+            {
+              "t": "end",
+              "x": 390.5,
+              "y": 247.0,
+              "w": 747.1
+            }
+          ]
+        },
+        "c5_s19_bg": {
+          "picture": "EP03-VA25K-CLEAN",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 424.5,
+              "y": 268.5,
+              "w": 832.0
+            },
+            {
+              "t": "end",
+              "x": 441.5,
+              "y": 268.5,
+              "w": 747.1
+            }
+          ]
         }
       },
       "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c5_s16_bg",
+          "picture": "EP03-VA25K-CLEAN",
+          "span": [
+            0.0,
+            {
+              "say": "Some settlements appeared"
+            }
+          ]
+        },
         {
           "fx": "FX-02",
           "camera": "c5_s16",
@@ -1530,7 +1637,8 @@
             {
               "say": "Some settlements appeared"
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -1540,7 +1648,7 @@
           "text": "Vietnamese Sources",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             0.0,
             {
@@ -1597,7 +1705,7 @@
           "panel": true,
           "lines": [
             {
-              "text": "PATTERN 1 · PHÁ LỎNG",
+              "text": "PATTERN 1 · LOOSEN AFTER DARK",
               "style": "accent"
             },
             {
@@ -1614,7 +1722,7 @@
           "text": "Tuy Hòa 1962 · NARA 28774",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "Some settlements appeared"
@@ -1677,7 +1785,7 @@
           "text": "Tuy Hòa 1962 · NARA 28774",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "In others, residents"
@@ -1689,8 +1797,8 @@
         },
         {
           "fx": "FX-02",
-          "camera": "c5_s19",
-          "picture": "EP03-GFX02",
+          "camera": "c5_s19_bg",
+          "picture": "EP03-VA25K-CLEAN",
           "span": [
             {
               "say": "In Long An, the number"
@@ -1699,34 +1807,16 @@
           ]
         },
         {
-          "fx": "FX-24",
+          "fx": "FX-02",
           "camera": "c5_s19",
+          "picture": "EP03-GFX02",
           "span": [
             {
               "say": "In Long An, the number"
             },
             "end"
           ],
-          "marks": [
-            {
-              "box": [
-                1032,
-                435,
-                1195,
-                555
-              ],
-              "start": {
-                "say": "twenty-seven"
-              },
-              "kind": "box",
-              "grow": 0.35,
-              "colour": [
-                192,
-                57,
-                43
-              ]
-            }
-          ]
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -1736,7 +1826,7 @@
           "text": "FRUS IV/352, p. 687",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "In Long An, the number"
@@ -1866,7 +1956,7 @@
           "text": "Pentagon Papers IV.B.2, p. 46",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
@@ -1961,7 +2051,7 @@
           "text": "Pentagon Papers IV.B.2, p. 46",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "showed around six"
@@ -2026,7 +2116,7 @@
           "text": "Pentagon Papers IV.B.2, p. 46",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "American military chiefs"
@@ -2087,7 +2177,7 @@
           "text": "Tuy Hòa 1962 · NARA 28773",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "But counting completed"
@@ -2123,7 +2213,7 @@
           "text": "Pentagon Papers IV.B.2, p. 46",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "living behind them",
@@ -2174,7 +2264,7 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1843.2
+              "w": 1920.0
             },
             {
               "t": "end",
@@ -2191,7 +2281,7 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1920.0
+              "w": 1900.8
             },
             {
               "t": "end",
@@ -2208,7 +2298,7 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1843.2
+              "w": 1920.0
             },
             {
               "t": "end",
@@ -2217,9 +2307,54 @@
               "w": 1920.0
             }
           ]
+        },
+        "c7_s25_bg": {
+          "picture": "VA-35",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1092.0,
+              "y": 1206.0,
+              "w": 2140.3
+            },
+            {
+              "t": "end",
+              "x": 1092.0,
+              "y": 1206.0,
+              "w": 1965.6
+            }
+          ]
+        },
+        "c7_s28_bg": {
+          "picture": "VA-35",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1092.0,
+              "y": 1125.6,
+              "w": 2140.3
+            },
+            {
+              "t": "end",
+              "x": 1092.0,
+              "y": 1125.6,
+              "w": 1921.9
+            }
+          ]
         }
       },
       "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c7_s25_bg",
+          "picture": "VA-35",
+          "span": [
+            0.0,
+            {
+              "say": "White House adviser"
+            }
+          ]
+        },
         {
           "fx": "FX-02",
           "camera": "c7_s25",
@@ -2229,7 +2364,8 @@
             {
               "say": "White House adviser"
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -2239,7 +2375,7 @@
           "text": "Long An vs. Saigon",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             0.0,
             {
@@ -2261,35 +2397,6 @@
           ]
         },
         {
-          "fx": "FX-07",
-          "span": [
-            {
-              "say": "White House adviser"
-            },
-            {
-              "say": "South Vietnamese General"
-            }
-          ],
-          "y": 0.22,
-          "size": 36,
-          "column": [
-            0.58,
-            0.94
-          ],
-          "opacity": 0.92,
-          "panel": true,
-          "lines": [
-            {
-              "text": "FRUS IV/360 · 11 DEC 1963",
-              "style": "accent"
-            },
-            {
-              "text": "Provincial funds followed completed hamlet counts",
-              "style": "body"
-            }
-          ]
-        },
-        {
           "fx": "FX-19",
           "category": "record",
           "badge": "OFFICIAL RECORD",
@@ -2297,7 +2404,7 @@
           "text": "Official Booklet, p. 23",
           "y": 0.014,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "White House adviser"
@@ -2360,13 +2467,26 @@
           "text": "Tuy Hòa 1962 · NARA 28773",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "South Vietnamese General"
             },
             {
               "say": "Forrestal added"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c7_s28_bg",
+          "picture": "VA-35",
+          "span": [
+            {
+              "say": "Forrestal added"
+            },
+            {
+              "say": "These explanations"
             }
           ]
         },
@@ -2381,7 +2501,8 @@
             {
               "say": "These explanations"
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -2391,7 +2512,7 @@
           "text": "FRUS IV/352, 360",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "Forrestal added"
@@ -2423,7 +2544,7 @@
           "text": "Tuy Hòa 1962 · NARA 28774",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "These explanations"
@@ -2488,13 +2609,13 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1920.0
+              "w": 1900.8
             },
             {
               "t": "end",
               "x": 960.0,
               "y": 540.0,
-              "w": 1747.2
+              "w": 1843.2
             }
           ]
         }
@@ -2551,7 +2672,7 @@
           "text": "Saigon 1964 · CC27577 · PD",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
@@ -2600,7 +2721,7 @@
           ],
           "push": 0.06,
           "fig": "",
-          "footer": "TTLTQG II FILE 80/01 · NOV 1963 SELF-AUDIT",
+          "footer": "NATIONAL ARCHIVES CENTER II FILE 80/01 · NOV 1963 AUDIT",
           "map": {
             "layers": [
               "coast",
@@ -2664,10 +2785,10 @@
           "category": "record",
           "badge": "SAIGON ARCHIVE",
           "country": "",
-          "text": "TTLTQG II · File 80/01",
+          "text": "National Archives Center II · File 80/01",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "The new authorities"
@@ -2730,7 +2851,7 @@
           "text": "Kiến Hòa · NARA 652988 · 1963",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "officials in Kiên Giang"
@@ -2752,38 +2873,11 @@
           ]
         },
         {
-          "fx": "FX-07",
-          "span": [
-            {
-              "say": "A military review"
-            },
-            "end"
-          ],
-          "y": 0.2,
-          "size": 36,
-          "column": [
-            0.62,
-            0.94
-          ],
-          "opacity": 0.92,
-          "panel": true,
-          "lines": [
-            {
-              "text": "MILITARY COUNCIL AUDIT · 16 NOV 1963",
-              "style": "accent"
-            },
-            {
-              "text": "Forced relocation & heavy levies alienated families",
-              "style": "body"
-            }
-          ]
-        },
-        {
           "fx": "FX-19",
           "category": "record",
           "badge": "PRIMARY ARCHIVE",
           "country": "",
-          "text": "Booklet p. 13 · TTLTQG II",
+          "text": "Official Booklet p. 13 · National Archives Center II",
           "y": 0.018,
           "x": 0.04,
           "size": 24,
@@ -2850,7 +2944,7 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1843.2
+              "w": 1920.0
             },
             {
               "t": "end",
@@ -2874,6 +2968,23 @@
               "x": 553.5,
               "y": 704.5,
               "w": 2254.4
+            }
+          ]
+        },
+        "c9_s35_bg": {
+          "picture": "VA-37",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 627.5,
+              "y": 581.4,
+              "w": 1229.9
+            },
+            {
+              "t": "end",
+              "x": 627.5,
+              "y": 581.4,
+              "w": 1104.4
             }
           ]
         }
@@ -2933,11 +3044,24 @@
           "text": "Pentagon Papers IV.B.2, p. iv",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
               "say": "Many province chiefs"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c9_s35_bg",
+          "picture": "VA-37",
+          "span": [
+            {
+              "say": "Many province chiefs"
+            },
+            {
+              "say": "Forrestal reported"
             }
           ]
         },
@@ -2952,7 +3076,8 @@
             {
               "say": "Forrestal reported"
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -2962,7 +3087,7 @@
           "text": "FRUS I/84 & 154",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "Many province chiefs"
@@ -3233,7 +3358,7 @@
           "text": "FRUS 1961–1963 Vol. IV, Doc. 360",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "Forrestal reported"
@@ -3294,7 +3419,7 @@
           "text": "Hậu Nghĩa · CC43419 · PD",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "The new government"
@@ -3473,7 +3598,7 @@
           "text": "FRUS 1964–68 I/84 (Mar 1964)",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
@@ -3534,7 +3659,7 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "In Bình Dương"
@@ -3597,7 +3722,7 @@
           "text": "Tuy Hòa 1962 · NARA 28773",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "American official Roger"
@@ -3654,7 +3779,7 @@
           "text": "U.S. Army Signal Corps CC22506 · PD",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "But military reports"
@@ -3703,7 +3828,24 @@
               "t": "end",
               "x": 960.0,
               "y": 540.0,
-              "w": 1824.0
+              "w": 1920.0
+            }
+          ]
+        },
+        "c11_s43_bg": {
+          "picture": "VA-30",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 705.0,
+              "y": 538.6,
+              "w": 1381.8
+            },
+            {
+              "t": "end",
+              "x": 705.0,
+              "y": 538.6,
+              "w": 1240.8
             }
           ]
         }
@@ -3758,11 +3900,24 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
               "say": "In the safest"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c11_s43_bg",
+          "picture": "VA-30",
+          "span": [
+            {
+              "say": "In the safest"
+            },
+            {
+              "say": "The other twenty-five"
             }
           ]
         },
@@ -3777,7 +3932,8 @@
             {
               "say": "The other twenty-five"
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -3787,7 +3943,7 @@
           "text": "FRUS 1964 · I/90",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "In the safest"
@@ -3822,7 +3978,7 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "The other twenty-five"
@@ -3856,7 +4012,7 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "gave no answer",
@@ -3908,7 +4064,7 @@
               "t": "end",
               "x": 960.0,
               "y": 540.0,
-              "w": 1824.0
+              "w": 1920.0
             }
           ]
         },
@@ -3930,24 +4086,52 @@
           ]
         },
         "c12_s48": {
-          "picture": "EP03-VA38-FRAMED",
+          "picture": "VA-38",
           "keys": [
             {
               "t": 0.0,
-              "x": 960.0,
-              "y": 540.0,
-              "w": 1843.2
+              "x": 354.5,
+              "y": 275.1,
+              "w": 694.8
             },
             {
               "t": "end",
-              "x": 960.0,
-              "y": 540.0,
-              "w": 1920.0
+              "x": 368.7,
+              "y": 275.1,
+              "w": 595.6
+            }
+          ]
+        },
+        "c12_s46_bg": {
+          "picture": "VA-36",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 935.5,
+              "y": 768.0,
+              "w": 1833.6
+            },
+            {
+              "t": "end",
+              "x": 935.5,
+              "y": 768.0,
+              "w": 1646.5
             }
           ]
         }
       },
       "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c12_s46_bg",
+          "picture": "VA-36",
+          "span": [
+            0.0,
+            {
+              "say": "But the conflict"
+            }
+          ]
+        },
         {
           "fx": "FX-02",
           "camera": "c12_s46",
@@ -3957,7 +4141,8 @@
             {
               "say": "But the conflict"
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -3967,7 +4152,7 @@
           "text": "Decree 103 · 1964",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             0.0,
             {
@@ -4030,7 +4215,7 @@
           "text": "Vĩnh Long · CC28082 · PD",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "But the conflict"
@@ -4043,7 +4228,7 @@
         {
           "fx": "FX-02",
           "camera": "c12_s48",
-          "picture": "EP03-VA38-FRAMED",
+          "picture": "VA-38",
           "span": [
             {
               "say": "North of Saigon"
@@ -4391,7 +4576,7 @@
           "text": "Huỳnh Thị Liêm (2006)",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
@@ -4458,7 +4643,7 @@
           "text": "Tuy Hòa 1962 · NARA 28773",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "According to a Vietnamese"
@@ -4521,7 +4706,7 @@
           "text": "Tuy Hòa 1962 · NARA 28773",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "The study describes"
@@ -4586,7 +4771,7 @@
           "text": "U.S. Army Signal Corps CC28082 · PD",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "A South Vietnamese general"
@@ -4647,7 +4832,7 @@
           "text": "U.S. Army Signal Corps CC22529 · PD",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "By late September"
@@ -4696,7 +4881,7 @@
               "t": "end",
               "x": 960.0,
               "y": 540.0,
-              "w": 1824.0
+              "w": 1920.0
             }
           ]
         },
@@ -4748,6 +4933,23 @@
               "x": 990.0,
               "y": 1610.0,
               "w": 1410.0
+            }
+          ]
+        },
+        "c14_s55_bg": {
+          "picture": "VA-28",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 703.5,
+              "y": 567.8,
+              "w": 1392.9
+            },
+            {
+              "t": "end",
+              "x": 703.5,
+              "y": 567.8,
+              "w": 1238.2
             }
           ]
         }
@@ -4960,11 +5162,24 @@
           "text": "McNamara · FRUS 1964–68 I/84",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
               "say": "Vietnamese official histories"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c14_s55_bg",
+          "picture": "VA-28",
+          "span": [
+            {
+              "say": "Vietnamese official histories"
+            },
+            {
+              "say": "The program had failed"
             }
           ]
         },
@@ -4979,17 +5194,18 @@
             {
               "say": "The program had failed"
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
           "category": "record",
           "badge": "VERDICTS",
           "country": "",
-          "text": "Pentagon · Thuận",
+          "text": "Pentagon · Vietnamese Studies",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "Vietnamese official histories"
@@ -5025,7 +5241,7 @@
           "text": "Pentagon Papers IV.B.2, p. v",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "The program had failed"
@@ -5115,7 +5331,7 @@
           "text": "Pentagon Papers IV.B.2, p. v",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "Yet the analysts"
@@ -5198,7 +5414,7 @@
           "text": "Pentagon Papers IV.B.2, p. v",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             {
               "say": "case not proved",
@@ -5251,7 +5467,7 @@
               "t": "end",
               "x": 960.0,
               "y": 540.0,
-              "w": 1843.2
+              "w": 1920.0
             }
           ]
         },
@@ -5268,7 +5484,7 @@
               "t": "end",
               "x": 960.0,
               "y": 540.0,
-              "w": 1862.4
+              "w": 1920.0
             }
           ]
         },
@@ -5279,13 +5495,64 @@
               "t": 0.0,
               "x": 960.0,
               "y": 540.0,
-              "w": 1862.4
+              "w": 1920.0
             },
             {
               "t": "end",
               "x": 960.0,
               "y": 540.0,
               "w": 1920.0
+            }
+          ]
+        },
+        "c15_s60_bg": {
+          "picture": "EP03-VA25K-CLEAN",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 424.5,
+              "y": 257.8,
+              "w": 832.0
+            },
+            {
+              "t": "end",
+              "x": 390.5,
+              "y": 257.8,
+              "w": 747.1
+            }
+          ]
+        },
+        "c15_s61_bg": {
+          "picture": "VA-37",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 627.5,
+              "y": 581.4,
+              "w": 1242.5
+            },
+            {
+              "t": "end",
+              "x": 627.5,
+              "y": 581.4,
+              "w": 1104.4
+            }
+          ]
+        },
+        "c15_s62_bg": {
+          "picture": "VA-37",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 627.5,
+              "y": 620.2,
+              "w": 1229.9
+            },
+            {
+              "t": "end",
+              "x": 627.5,
+              "y": 620.2,
+              "w": 1129.5
             }
           ]
         }
@@ -5340,11 +5607,25 @@
           "text": "NARA 652988 · Loc. unverified",
           "y": 0.018,
           "x": 0.04,
-          "size": 22,
+          "size": 19,
           "span": [
             0.0,
             {
               "say": "Episode One explains"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c15_s60_bg",
+          "picture": "EP03-VA25K-CLEAN",
+          "span": [
+            {
+              "say": "Episode One explains"
+            },
+            {
+              "say": "inside the wire",
+              "plus": 2.0
             }
           ]
         },
@@ -5360,7 +5641,8 @@
               "say": "inside the wire",
               "plus": 2.0
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -5370,7 +5652,7 @@
           "text": "Trilogy · Ep. 1–3",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "Episode One explains"
@@ -5378,6 +5660,21 @@
             {
               "say": "inside the wire",
               "plus": 2.0
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c15_s61_bg",
+          "picture": "VA-37",
+          "span": [
+            {
+              "say": "inside the wire",
+              "plus": 2.0
+            },
+            {
+              "say": "inside the wire",
+              "plus": 12.0
             }
           ]
         },
@@ -5394,7 +5691,8 @@
               "say": "inside the wire",
               "plus": 12.0
             }
-          ]
+          ],
+          "transparent": true
         },
         {
           "fx": "FX-19",
@@ -5404,7 +5702,7 @@
           "text": "Research Notes",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "inside the wire",
@@ -5418,8 +5716,8 @@
         },
         {
           "fx": "FX-02",
-          "camera": "c15_s62",
-          "picture": "EP03-END",
+          "camera": "c15_s62_bg",
+          "picture": "VA-37",
           "span": [
             {
               "say": "inside the wire",
@@ -5429,6 +5727,19 @@
           ]
         },
         {
+          "fx": "FX-02",
+          "camera": "c15_s62",
+          "picture": "EP03-END",
+          "span": [
+            {
+              "say": "inside the wire",
+              "plus": 12.0
+            },
+            "end"
+          ],
+          "transparent": true
+        },
+        {
           "fx": "FX-19",
           "category": "record",
           "badge": "SERIES",
@@ -5436,7 +5747,7 @@
           "text": "Ep. 3 · Finale",
           "y": 0.014,
           "x": 0.72,
-          "size": 20,
+          "size": 18,
           "span": [
             {
               "say": "inside the wire",

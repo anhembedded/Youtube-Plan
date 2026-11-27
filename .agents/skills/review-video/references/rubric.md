@@ -59,6 +59,8 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | IM-9 | Respect | culture and religion shown without mockery; a sensitive image has its context on screen (`CH-7`) |
 | IM-10 | Comparative dual framing | when comparing two objects/styles (`FX-06`), display side-by-side split screen (50/50); camera moves must be continuous and monotonic without jerks, jumps, or bobbing/oscillation (dao động lên xuống); both panels simultaneously zoom into compared details; offset panels must register protected regions with `ox` to guarantee head/halo protection |
 | IM-11 | Caliper alignment & clearance | measurement calipers (`FX-04`) must physically touch the topmost pinnacle and bottommost base of the measured object calibrated against pixel ground truth (never stop mid-body); vertical ruler line and measurement badges must maintain ≥ 30 px clearance from the object's body and regalia with zero overlap |
+| IM-12 | Full-object 16:9 outpainting & Type-2 full-bleed splits (zero box frames) | for single-object wide/opening shots in 16:9 (`BP-01`) where no detail zoom is intended, portrait/square museum photos MUST extend studio backgrounds seamlessly edge-to-edge (preferring AI background extension preserving exact artifact pixels) rather than cropping off crowns, bases, or rims; for `FX-06` split panels, NEVER frame halves inside rectangular bordered boxes or floating sticker boxes (`BP-04`) and never leave black pillars (`#000`) — always use **Type-2 full-bleed `50/50` edge-to-edge columns** (`BP-02` / `BP-03`) |
+| IM-13 | Caliper bracket scope | horizontal caliper brackets (`\|---\|`) MUST ONLY appear when physically comparing real dimensions (`real_widths` present); never render measurement caliper brackets as decorative headers above qualitative labels (`BP-04`) |
 
 ## 5. Motion and pace (MO)
 | ID | Check | Pass |
@@ -87,6 +89,7 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | TX-10 | Number & measurement integrity | spoken numbers and units must never be split across subtitle cues in a way that creates misleading fragments (e.g. splitting "hai" from "mươi sáu"); on-screen measurement text must match spoken numbers 100%; text inside badges, HUD cards and boxes must strictly fit within containers with ≥ 12 px internal padding (no text overflow or clipping, chữ không bị tràn) |
 | TX-11 | Contextual & religious clarity | when deities or opposing religious traditions are cited (e.g. Vishnu vs Buddha), on-screen annotations must clarify traditions (e.g. Vishnu = Hinduism) |
 | TX-12 | Historical timeline graphic | when reigns and dating paradoxes are discussed across centuries, a clear timeline graphic (`FX-07`) must visualize the periods |
+| TX-13 | `16:9` text scaling ceiling | on `1920×1080` builds (where `vidkit` scales by `1920 / 1080 = 1.778×`), rendered burned subtitles MUST measure `≤ 44 px` (target `~35–38 px`, i.e., `"subtitle": {"size": 20, "bottom": 0.89}`), source lines `≤ 28 px` (`"source_size": 14`), and all headers fit completely inside their column width (`BP-01`..`BP-04`) |
 
 ## 7. Story as seen and heard (ST)
 Script depth belongs to `review-preproduction`. This skill checks what a viewer actually sees and hears in the cut. Definitions: `Channel/README.md` §2 (`AX-1`..`AX-12`).

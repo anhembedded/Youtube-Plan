@@ -6,7 +6,7 @@
 - **Track & Ngôn ngữ:** `Track EN (Channel/)` · Tiếng Anh (English)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày chuẩn bị:** 2026-11-27
-- **Tệp video khóa phiên bản:** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`1920×1080`, `30 fps`, `h264/aac`, `16,009` frames, `533.633 s` / `8:53.63`, `185,991,315` bytes / `177.38 MiB`, `sha256_12: 043c62bb16fd`, `-14.5 LUFS` / `-1.4 dBTP`, `0` `c2pa`) + phụ đề rời `who-controlled-the-village_CC_youtube.srt` (`154` captions / `13,222` bytes)
+- **Tệp video khóa phiên bản:** `produce/VP-021_en/build/who-controlled-the-village.mp4` (`1920×1080`, `30 fps`, `h264/aac`, `16,009` frames, `533.633 s` / `8:53.63`, `174,283,402` bytes / `166.21 MiB`, `sha256_12: 90e3caeb2012`, `-14.5 LUFS` / `-1.4 dBTP`, `0` `c2pa`) + phụ đề rời `who-controlled-the-village_CC_youtube.srt` (`154` captions / `13,222` bytes)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---
@@ -23,25 +23,21 @@
 
 ---
 
-## 1. Tiêu đề Video (`Title Candidates` — `< 60` ký tự, kế thừa `01_EDITORIAL_DIRECTION.md` §2)
+## 1. Tiêu đề Video (`Title Candidates` — `< 60` ký tự, Ưu tiên Tên đại trà trước theo quy tắc 2026-11-27)
 
-> Quy chuẩn bắt buộc: Kế thừa trực tiếp **2 Phương án Đóng gói đã duyệt ở Tầng 1** để giữ liền mạch `Packaging-to-Opening Bridge`. Bản dài `< 60` ký tự, không dùng khuôn AI, không phóng đại nhân quả ngoài hồ sơ nguồn.
+> Quy chuẩn bắt buộc: Kiểm tra **tên đại trà** trên YouTube trước (`Strategic Hamlet Program`, `Strategic Hamlets`, `Vietnam War`, `1963–1964`). Vì chủ đề *Ấp Chiến lược* có cụm từ tìm kiếm đại trà rất rõ, ưu tiên Slot A/B dùng tên đại trà rõ ràng, mạch lạc, khớp `0:00–0:30`; chỉ giữ tiêu đề nghiêng về tò mò ở Slot C để test đối chứng (`Test & Compare`).
 
-- **Lựa chọn 1 (Slot A — Mặc định · Packaging B, `41` ký tự):**
+- **Lựa chọn 1 (Slot A — Mặc định · Tên đại trà chuẩn tìm kiếm, `54` ký tự):**
+```text
+Why the Strategic Hamlet Program Collapsed (1963–1964)
+```
+- **Lựa chọn 2 (Slot B — Đối chứng A/B · Tên đại trà + `Vietnam`, `50` ký tự):**
+```text
+How Vietnam's Strategic Hamlets Collapsed at Night
+```
+- **Lựa chọn 3 (Slot C — Đối chứng A/B · Nhấn tương phản ngày/đêm, `41` ký tự):**
 ```text
 Saigon Controlled the Day. Not the Night.
-```
-- **Lựa chọn 2 (Slot B — Đối chứng A/B · Packaging A, `42` ký tự):**
-```text
-From 219 Hamlets to 45 in Two Months: Why?
-```
-- **Lựa chọn 3 (Slot C — Biểu đồ & Thực địa `1963–1964`, `54` ký tự):**
-```text
-Why Strategic Hamlets Worked on Paper—And Collapsed
-```
-*(Ghi chú: Lựa chọn 3 tránh dấu gạch dài bằng cách rút gọn hoặc chọn biến thể không dấu gạch dài nếu thử A/B: `Why Saigon's Strategic Hamlets Collapsed at Night`, `49` ký tự — sạch khuôn AI và gạch dài).*
-```text
-Why Saigon's Strategic Hamlets Collapsed at Night
 ```
 
 ---
@@ -51,7 +47,7 @@ Why Saigon's Strategic Hamlets Collapsed at Night
 > **Lưu ý xuất bản:** Đẩy [Episode-Research-Notes.md](Episode-Research-Notes.md) lên thư mục `episodes/ep03-who-controlled-the-village/Episode-Research-Notes.md` trên kho công khai `Where-They-Stood-Vietnam-War` trước khi bật `Public`.
 
 ```text
-Saigon Controlled the Day. Not the Night.
+Why the Strategic Hamlet Program Collapsed (1963–1964)
 
 In late 1963, South Vietnam's U.S.-backed government appeared to hold Long An province by day, reporting 219 completed Strategic Hamlets just south of Saigon. Two months later, a new estimate found only about 45 still met program standards—while hamlets attacked across the province had fallen from 77 in June to 27 in November because, U.S. official Earl Young argued, so few remained worth attacking. Drawing on declassified U.S. State and Defense records, South Vietnamese archive files from National Archives Center II, and Vietnamese historical studies, this episode examines who actually controlled rural villages when darkness fell.
 

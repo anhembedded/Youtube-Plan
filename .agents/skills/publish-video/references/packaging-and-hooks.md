@@ -4,11 +4,12 @@ Reference guide for `.agents/skills/publish-video/SKILL.md` on crafting high-con
 
 ---
 
-## 1. The Core Law: The "Story Gap" Principle
+## 1. The Core Law: Mainstream Search Names First, Hook Tricks Only When Needed
 
-> [!CRITICAL]
-> **Viewers do not click on titles that merely describe facts or state topics.** (e.g., *"The Gulf of Tonkin Incident 1964"* or *"Two Readings, One Report"* are informational summaries, not packaging).
-> High-CTR packaging operates by creating an irresistible **Cognitive Gap (Curiosity Gap)** between a colossal historical consequence and an absurd, shocking, or hidden micro-trigger.
+> [!IMPORTANT]
+> **Mainstream-Term Priority Rule (Owner rule, 2026-11-27):** First check whether the subject has **recognizable mainstream search names ("tên đại trà")** that viewers actively recognize or search (e.g., *Strategic Hamlet Program*, *Vietnam War*, *Pentagon Papers*).
+> - **If mainstream names exist:** Lead cleanly with plain, directly searchable titles using those exact mainstream terms (`The Strategic Hamlet Program (1962–1963)` or `Why the Strategic Hamlet Program Collapsed (1963–1964)`) — **do not force artificial curiosity tricks ("chiêu trò")**.
+> - **If mainstream names do NOT exist** (e.g., an obscure museum artifact, unnamed record, or unfamiliar local incident nobody searches by name): apply the **Story Gap / Cognitive Gap** formulas below to create intrigue from concrete visual/factual contrast.
 
 ### The Title & Thumbnail Synergy Rule
 - **The Thumbnail raises a provocative question or impossible visual paradox:** Max 3 to 4 words. Large, bold, high contrast. (e.g. `IT NEVER HAPPENED.`)
@@ -88,7 +89,7 @@ Never invent modern neon, glowing greens, or Hollywood-action-movie color gradin
 
 ## 5. Hook Quality Gate Checklist (HG-Pack)
 Before submitting titles and packaging for owner review:
-- [ ] **Not Informational Only & No AI Clichés:** Does the title raise real intrigue in natural human language without ChatGPT formulas (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, em-dash splits)?
+- [ ] **Mainstream Names Checked First & No AI Clichés:** Were mainstream recognizable search terms ("tên đại trà") checked first (leading plainly with them when present, reserving curiosity hooks for topics without mainstream names), with zero ChatGPT formulas (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, em-dash splits)?
 - [ ] **Logic & Evidence Accurate:** Zero temporal/causal mismatches and zero noun inflation past the source record?
 - [ ] **No Thumbnail Duplication:** Is the thumbnail text different from the title?
 - [ ] **Mobile Length Target (`<= 55` Shorts / `< 60` Long, justified exceptions allowed):** Can mobile viewers read the whole Shorts title without 45–50 char truncation (`...`), or is any longer wording justified for clarity/precision?

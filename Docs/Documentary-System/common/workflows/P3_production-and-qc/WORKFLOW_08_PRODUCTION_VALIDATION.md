@@ -33,7 +33,7 @@ You are the Production Supervisor, `vidkit` Engineer, and Final Technical QA Rev
 Every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-8)`.
 
 1. **[RULE-08-ENGINEERING-FIDELITY] PRODUCTION SERVES APPROVED VISION & DEMO-FIRST GATE.**
-   Never silently omit shots, drop animations, or fall back to bare text slides due to tool friction; implement the approved storyboard (or approved `FALLBACK` from Layer 6). Always run `video-check` and `video-build --lint-only` (`0` errors, `0` `LINT-FOOTAGE-FIT` warnings) and test changed scenes with `video-scene --quality sample` (or a 60 s demo) before running a full `video-make --quality final`.
+   Never silently omit shots, drop animations, or fall back to bare text slides due to tool friction; implement the approved storyboard (or approved `FALLBACK` from Layer 6). Always run `video-check` and `video-build --lint-only` (`0` errors, `0` `LINT-FOOTAGE-FIT` warnings) and test changed scenes with `video-scene --quality sample` (or a full `--quality sample --draft-scale 0.5` light draft). When redesigning visuals after Owner feedback, deliver the fast light `sample` (`540p` / `--draft-scale 0.5`) draft for Owner visual confirmation **before** running the heavy `1080p` `video-make --quality final` render.
 
 2. **[RULE-08-AUDIO-COMPLIANCE] DELIVERY LOUDNESS & LISTENING QUALITY.**
    - Default integrated delivery loudness: **−14 LUFS (±1.0 LUFS)**, subject to approved requirements.
@@ -65,7 +65,7 @@ Declare `ACTIVE_PRODUCTION_PROFILE` at the top of `08_FINAL_QC.md`:
 | Production & QC Dimension | Profile A: `IF Short (9:16 · 1080×1920)` | Profile B: `IF Long (16:9 · 1920×1080)` |
 | :--- | :--- | :--- |
 | **Opening & Hook Verification** | On actual frames and audio, confirm the approved feed opening and accessible focal point. | On actual frames and audio, confirm delivery of the approved Title & Thumbnail promise. |
-| **Visual Pacing & Safe Zone** | `1080×1920`, approved cadence, focal and text clearance on target platform UI. | `1920×1080`, approved cadence and platform legibility, one subtitle layer, review text-card runs in context, archival footage framed with `contain`. |
+| **Visual Pacing & Safe Zone** | `1080×1920`, approved cadence, focal and text clearance on target platform UI. | `1920×1080`, approved cadence and platform legibility (compensate `Theme.reference_width` scaling so burned subtitles render ≤ ~`42 px` / source lines ≤ ~`28 px`), outpaint wide portrait assets rather than cropping whole objects, harmonize dual splits per niche `visual-references/`, one subtitle layer, review text-card runs in context, archival footage framed with `contain`. |
 | **Audio & Silence Realization** | Approved listening intent and measured loudness and peak targets. | Approved listening intent and measured loudness and peak targets. |
 | **Packaging Deliverables** | `3` mobile-safe Title candidates (`<= 55` chars), clean Description & Pinned Comment (D-053), vertical cover `photo-set/cover_9x16.jpg`. | `3` Title candidates (`< 60` chars), Description with chapter timestamps & citations, Pinned Comment (D-053), `3` thumbnail variants (`thumbnail_1..3.jpg` / `thumbnail_16x9.jpg`), clickable End-Screen layout. |
 

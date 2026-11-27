@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Định dạng khóa:** Bản dài `16:9` (`Profile B: Long 16:9`, thời lượng tự nhiên theo nội dung — [D-163](../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md))
 - **Track & Ngôn ngữ chuẩn:** `Track EN (Channel/)` (`International-EN`, bản dài EN làm chuẩn); `Track VI (Channel-vi/)` rẽ ở Tầng 5–8 (`Domestic-VN` — 2D Comic AI Hybrid, [D-153](../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md))
-- **Trạng thái tổng thể:** 🟡 **Đã dựng hoàn chỉnh `VP-021_en --quality final` (`Pass F+` · `16,009` frames · `533.633 s` / `8:53.63` · `185,991,315` bytes / `177.38 MiB` · `sha256_12: 043c62bb16fd` · `-14.5 LUFS` / `-1.4 dBTP` · `0` `c2pa` · `0` `FLAG` · `45/45` contact sheets + `thumbnail_1..3.jpg`), phụ đề rời `who-controlled-the-village_CC_youtube.srt` (`154` captions) — đang chờ Owner kiểm điện thoại thật và duyệt `🔴 HG-3`.**
+- **Trạng thái tổng thể:** 🟡 **Đã dựng hoàn chỉnh `VP-021_en --quality final` (`Pass F+` · `16,009` frames · `533.633 s` / `8:53.63` · `174,283,402` bytes / `166.21 MiB` · `sha256_12: 90e3caeb2012` · `-14.5 LUFS` / `-1.4 dBTP` · `0` `c2pa` · `0` `FLAG` · `45/45` contact sheets + `thumbnail_1..3.jpg`), phụ đề rời `who-controlled-the-village_CC_youtube.srt` (`154` captions) — đang chờ Owner kiểm điện thoại thật và duyệt `🔴 HG-3`.**
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Biến thể | `QG-3` / 🔴 `HG-1` | `QG-4` | `QG-5` | `QG-6` | `QG-7` | 🔴 `HG-2` | Dựng `vidkit` | 🔴 `HG-3` / `QG-8` |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` · `Track EN`)** | 🟢 [PASS HG-1 · `VD-04`](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS QG-4 · 16 nhịp](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS QG-5 · Bản A `Pass F+` (`05_SCRIPT.md`, đối chiếu Bản B tại `05_SCRIPT_D167_ALT.md`)](long/en/05_SCRIPT.md) | 🟢 [Pass (`62/62` khung + `preview_motion_76s.mp4` + `0` cờ HTML)](long/06_VISUAL_STORYBOARD.md) | 🟢 [PASS (QG-7 · 0 lỗi Critical/Major/Minor)](long/07_REVIEW_REPORT.md) | 🟢 Approved (`VD-09`) | 🟢 Đã dựng `--quality final` (`533.633 s` / `8:53.63` · `043c62bb16fd` · `0` `FLAG`) | 🟡 [Chờ Owner kiểm điện thoại & duyệt (`🔴 HG-3`)](long/en/08_FINAL_QC.md) |
+| **Bản dài EN (`long/en` · `Track EN`)** | 🟢 [PASS HG-1 · `VD-04`](long/03_DIRECTOR_BLUEPRINT.md) | 🟢 [PASS QG-4 · 16 nhịp](long/04_STORY_ARCHITECTURE.md) | 🟢 [PASS QG-5 · Bản A `Pass F+` (`05_SCRIPT.md`, đối chiếu Bản B tại `05_SCRIPT_D167_ALT.md`)](long/en/05_SCRIPT.md) | 🟢 [Pass (`62/62` khung + `preview_motion_76s.mp4` + `0` cờ HTML)](long/06_VISUAL_STORYBOARD.md) | 🟢 [PASS (QG-7 · 0 lỗi Critical/Major/Minor)](long/07_REVIEW_REPORT.md) | 🟢 Approved (`VD-09`) | 🟢 Đã dựng `--quality final` (`533.633 s` / `8:53.63` · `90e3caeb2012` · `0` `FLAG`) | 🟡 [Chờ Owner kiểm điện thoại & duyệt (`🔴 HG-3`)](long/en/08_FINAL_QC.md) |
 | **Bản dài VI (`long/vi` · `Track VI` D-153)** | ⚪ Dùng lõi `03`–`04` | ⚪ Dùng lõi `04` | ⚪ [Pending](long/vi/05_SCRIPT.md) | ⚪ Pending (`vi/06` 2D Comic) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ [Pending](long/vi/08_FINAL_QC.md) |
 
 ---

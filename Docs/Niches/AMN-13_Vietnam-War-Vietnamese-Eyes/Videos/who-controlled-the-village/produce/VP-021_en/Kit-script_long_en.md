@@ -26,12 +26,12 @@ Bản dẫn dùng để canh lời cho `VP-021_en` (`Pass F+` hoàn thiện, `1,
 
 | ID | Tệp | Nguồn | Quyền và phạm vi dùng |
 | :--- | :--- | :--- | :--- |
-| EP03-VA25K-FRAMED | `../../assets/images/EP03_va25k_framed.png` | Tự dựng nền tối `#0F1216` lồng `VA-25k` (`SRC-464`, tr. 37) | 🟢 Tự do sử dụng (`Reproduction authorized`) |
-| EP03-VA25K-LEFT | `../../assets/images/EP03_va25k_left.png` | Tự dựng nền tối `#0F1216` lồng trái `VA-25k` | 🟢 Tự do sử dụng (`Reproduction authorized`) |
+| EP03-VA25K-CLEAN | `../../assets/images/EP03_va25k_clean.jpg` | Ảnh cổng ấp Long An cắt sạch lề trang `VA-25k` (`SRC-464`, tr. 37) | 🟢 Tự do sử dụng (`Reproduction authorized`) |
+| EP03-OVERLAY-50 | `../../assets/images/EP03_overlay_50of219.png` | Thẻ số liệu trong suốt `50 / 219` phủ góc ảnh (`FRUS IV/352`) | 🟢 Tự do sử dụng (tự dựng) |
 | EP03-S25 | `../../assets/images/EP03_s25_ground-vs-tally.png` | Tự dựng bảng đối chiếu `VA-25k` vs `VA-25f` | 🟢 Tự do sử dụng (`Reproduction authorized`) |
-| EP03-VA25G-FRAMED | `../../assets/images/EP03_va25g_framed.png` | Tự dựng nền tối `#0F1216` lồng `VA-25g` (`SRC-464`, tr. 23) | 🟢 Tự do sử dụng (`Reproduction authorized`) |
-| EP03-VA25C-FRAMED | `../../assets/images/EP03_va25c_framed.png` | Tự dựng nền tối `#0F1216` lồng `VA-25c` (`SRC-464`, tr. 13) | 🟢 Tự do sử dụng (`Reproduction authorized`) |
-| EP03-VA38-FRAMED | `../../assets/images/EP03_va38_framed.png` | Tự dựng nền tối `#0F1216` lồng `VA-38` (`PD-USGov-Military-Navy`) | 🟢 Tự do sử dụng (`PD-USGov`) |
+| EP03-VA25G-FRAMED | `../../assets/images/EP03_va25g_framed.png` | Tự dựng bảng trang 23 tô sáng `Long An` kèm ghi chú biên tập | 🟢 Tự do sử dụng (`Reproduction authorized`) |
+| EP03-VA25C-FRAMED | `../../assets/images/EP03_va25c_framed.png` | Tự dựng trang 13 tô sáng trích dẫn *"not designed to imprison"* | 🟢 Tự do sử dụng (`Reproduction authorized`) |
+| VA-38 | `../../assets/images/VA-38_USN_UH34D_Nov1964.jpg` | U.S. Navy `UH-34D` (`Nov 1964`, `PD-USGov`) | 🟢 Tự do sử dụng (`PD-USGov`) |
 | EP03-GFX01 | `../../assets/images/EP03_gfx01_long-an-219-45.png` | Đồ họa `T4` từ `FRUS IV/352` | 🟢 Tự do sử dụng (tự dựng) |
 | EP03-GFX02 | `../../assets/images/EP03_gfx02_attacks-77-27.png` | Đồ họa `T4` từ `FRUS IV/352` | 🟢 Tự do sử dụng (tự dựng) |
 | EP03-GFX03 | `../../assets/images/EP03_gfx03_frus352-night-order.png` | Đồ họa `T4` trích nguyên văn `FRUS IV/352`, tr. 688 | 🟢 Tự do sử dụng (tự dựng) |
