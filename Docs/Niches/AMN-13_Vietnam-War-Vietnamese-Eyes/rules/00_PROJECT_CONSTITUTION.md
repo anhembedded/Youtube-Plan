@@ -44,7 +44,7 @@
 
 ### 2.2. Nguyên tắc Phương pháp luận Bao trùm `[INV-01]` & Lời hứa Người xem `[INV-02]`
 - **`[INV-01]`:** *"We do not simplify the war to make it easier to judge. We examine the circumstances, decisions, experiences, and consequences that shaped it — and remain honest about what the evidence can and cannot tell us."*
-- **`[INV-02]` ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md)):** *"Mỗi video trả lời một câu hỏi cụ thể bằng hồ sơ, kể sao cho người xem muốn xem tiếp, và nói rõ điều gì đã biết, điều gì còn tranh cãi."*
+- **`[INV-02]` ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md), [D-166](../../../Decisions/D-166_amn13-cinematic-creative-direction.md)):** Mỗi phim trả lời một câu hỏi lịch sử bằng chứng cứ và kể theo bản sắc tài liệu điện ảnh của Where They Stood trên YouTube. Hướng sáng tạo cụ thể theo [CH-7](../Channel/Editorial-and-Trust.md#12-ch-7--lưỡi-dao-biên-tập--hai-hệ-thống-kể-chuyện).
 
 ### 2.3. Ma trận Phân định Chủ thể và Phương pháp Tiếp cận
 | Thành tố | Bản chất | Ràng buộc biên tập | Hành vi bị cấm |
@@ -139,7 +139,7 @@ flowchart LR
 ### `[RED-07]` Ba Cổng Phê duyệt của Owner (Human Gates)
 | Cổng | Lớp 1: Tiêu chuẩn Chung (Common QC) | Lớp 2A: Tác chiến (*Military*) | Lớp 2B: Con người (*Human*) |
 | :--- | :--- | :--- | :--- |
-| 🔴 **Gate 1 (`HG-1` · QG-3)** | `Narrative Engine` tự nhiên & `Audience Contract` rõ, nối `Packaging-to-Opening` (`PACKAGING-LOCKED`), bản đồ giữ chân Open Loops & Silence Cap đúng Format Profile, minh bạch phần đã biết vs tranh luận. | Bản đồ 3 cấp chuẩn xác, các bên tham chiến rõ ràng, áp lực chiến trường chân thực. | Mạch đời/cộng đồng rõ, áp dụng 5 câu hỏi `[HUM-SCHEMA]` hoặc Collective Human Anchor. |
+| 🔴 **Gate 1 (`HG-1` · QG-3)** | Narrative Engine và Audience Contract rõ, đặt tò mò sớm, nối `PACKAGING-LOCKED` với cửa mở, chọn motif, nhịp, payoff hình và âm theo đề tài, phân biệt bằng chứng và bất định. | Không gian, các bên và áp lực thực địa có căn cứ. | Hoàn cảnh, quyết định và hệ quả con người có căn cứ. |
 | 🔴 **Gate 2 (`HG-2` · sau QG-7)** | Đạt phản biện độc lập 5 vai V3 (`0` Critical/Major), bản quyền `100%` thông qua, `preview/Sxx_preview.jpg` đầy đủ, moving preview `60–90 s` đạt (Long). | Chính xác thuật ngữ quân sự, mốc giờ, tọa độ, hải đồ và khí tài. | Chính xác tiểu sử; tâm lý hoàn toàn có căn cứ `SF-n` (không suy diễn). |
 | 🔴 **Gate 3 (`HG-3` · QG-8)** | Hoàn tất kiểm probe tự động (`-14 LUFS`, `0` FLAG), `Publish-Pack.md` sạch mã nội bộ và **Owner tự kiểm trên điện thoại thật**. | Tác chiến khúc chiết, bản đồ động tự hiểu khi tắt tiếng, không sai đơn vị/địa danh. | Mạch phim giàu sức gợi, không rơi vào bi kịch hóa rẻ tiền. |
 
@@ -149,10 +149,10 @@ flowchart LR
 
 | Mã quy tắc | Nền tảng / Khía cạnh | Ràng buộc Kỹ thuật & Biên tập (`V3`) | Hành vi bị cấm |
 | :--- | :--- | :--- | :--- |
-| `[PLAT-YT]` | **YouTube Long-form (Chủ lực)** | Định dạng `16:9` (`1920×1080`) theo **Profile B (Long)**: **thời lượng tự nhiên theo chiều sâu nội dung & bằng chứng (`D-163`, không ép khung phút cố định `7–20`/`8–12`)** (đỉnh cao trào muộn `85–92%`, đuôi kết `≤ 50 s`, Open Loops & BGM đổi sắc thái mỗi `~2–3 phút` + tách cue kết). Mốc 8.000 giờ xem là KPI nội bộ (mốc `≥ 8 phút` chỉ để bật *mid-roll ads* nếu tự nhiên đạt). | **[NGHIÊM CẤM]** Kéo dài thời lượng giả tạo, cắt bỏ nội dung giá trị để ép phút, chạy chuỗi thẻ chữ `FX-07` nối tiếp hoặc slideshow tĩnh. |
-| `[PLAT-SHORTS]` | **YouTube Shorts & Facebook Reels** | Định dạng dọc `9:16` (`1080×1920`) theo **Profile A (Short)**: `60–130 s`, mở `0–3 s` visual interrupt, cấm thông tin hành chính ở `0–15 s`, trần câu `15–18` từ, tối đa `1` khoảng lặng `0.8–1.5 s` cuối twist, vùng an toàn `top >= 12%`, `bottom >= 28%`, `right >= 15%`. | Cấm đưa thông tin giật gân, hoặc chèn khoảng lặng `>= 1.0 s` ở giữa video dọc. |
+| `[PLAT-YT]` | **YouTube Long-form (Chủ lực)** | `16:9` (`1920×1080`), thời lượng tự nhiên theo nội dung và bằng chứng (`D-163`). Mốc 8.000 giờ xem là KPI nội bộ. Mốc `≥ 8 phút` dùng để xét mid-roll nếu phim tự nhiên đạt. | Cấm độn phim để đủ phút, cắt mất nội dung thiết yếu hoặc dựng slideshow tĩnh. |
+| `[PLAT-SHORTS]` | **YouTube Shorts & Facebook Reels** | `9:16` (`1080×1920`), `60–130 s` theo định dạng ngách, vùng an toàn `top >= 12%`, `bottom >= 28%`, `right >= 15%`. Cửa mở cần rõ trên feed. | Cấm giật gân sai sự thật. |
 | `[PLAT-ETHICS]` | **Chính sách Bạo lực & Nhạy cảm** | Không quay cận cảnh thi thể, máu me kinh dị; làm mờ đúng chuẩn vết thương chiến tranh. | Cấm vi phạm chính sách an toàn nội dung của nền tảng. |
-| `[PLAT-RETENTION]` | **Đạo đức Giữ chân & Packaging** | Tiêu đề (ưu tiên `≤ 55` ký tự Short / `< 60` ký tự Long, ngoại lệ có lý do nếu tăng độ rõ) và Thumbnail phải nối thẳng vào `0–3 s` / `0:00–0:30` không gây hụt hẫng. | **[NGHIÊM CẤM]** Hy sinh tính chính xác lịch sử hoặc dùng clickbait sai sự thật để câu retention/CTR. |
+| `[PLAT-RETENTION]` | **Đạo đức Giữ chân & Packaging** | Tiêu đề (tham khảo `≤ 55` ký tự Short / `< 60` ký tự Long) và Thumbnail phải được cửa mở đáp lại sớm và trung thực. Các mốc giữ chân ở [Tầng 0B §3.2](01_EDITORIAL_RULES.md) là tham khảo. | Cấm clickbait hoặc hy sinh tính chính xác lịch sử để câu view. |
 
 ---
 
@@ -167,7 +167,7 @@ Trước khi trình duyệt bất kỳ sản phẩm nào, kiểm tra 12 câu h�
 - [ ] 6. Toàn bộ hình ảnh `T1`–`T6` có gắn đúng nhãn minh bạch, và `0` vi phạm `T7-AI-SYNTH-PROHIBITED` theo `[RED-04]` không?
 - [ ] 7. Các điểm tư liệu mâu thuẫn/bất định có giữ nguyên `Level Freezing` theo `[RED-01]` không?
 - [ ] 8. Các chi tiết `1945–1954` (`[SCOPE-PRE]`) và hậu chiến sau `1975` (`[SCOPE-POST]` chỉ cho `Memory`/giải mật/`T6`) có giữ đúng biên giới phạm vi không?
-- [ ] 9. Tác phẩm có tuân thủ đúng trần định dạng (**Profile A `Short 9:16`** vs **Profile B `Long 16:9`**) về mở màn, Open Loop, độ dài câu và khoảng lặng không?
+- [ ] 9. Đúng định dạng kỹ thuật và có nhịp hình, lời, khoảng lặng và đoạn kết phù hợp Blueprint đã duyệt?
 - [ ] 10. Tiêu đề, Thumbnail và nhịp giữ chân có tuân thủ `[PLAT-RETENTION]`, không đánh đổi sự thật lịch sử để câu view không?
 - [ ] 11. Tác phẩm đã khóa đúng **1 Track khán giả** (`Track EN` vs `Track VI Channel-vi/`) cho biến thể đang làm, tránh giải thích thừa cho khán giả Việt hoặc thiếu cầu nối cho khán giả quốc tế chưa?
-- [ ] 12. Nếu là tập tiếp theo trong series (`Ep >= 2`), đã có Ma trận Chống trùng lặp (*Anti-Overlap Matrix*) và cầu nối ngữ cảnh `1–2` câu cho người xem mới chưa?
+- [ ] 12. Nếu là tập tiếp theo trong series (`Ep >= 2`), đã có Ma trận Chống trùng lặp (*Anti-Overlap Matrix*) và cầu nối ngữ cảnh đủ rõ cho người xem mới chưa?

@@ -63,3 +63,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-012](backlog/TASK-012_p2-evidence-reuse-dedup-and-effort-tracking.md) | Mở rộng P2 cho Tầng 2 sau pilot: tái sử dụng/khử trùng lặp nguồn liên tập, theo dõi effort nghiên cứu và kiểm toán truyền siêu dữ liệu hạ nguồn (`D-162`). | P2 | 🔵 Backlog |
 | [TASK-013](backlog/TASK-013_layer3-creative-directing-upgrade.md) | Tầng 3 dùng bản sắc ngách, bằng chứng hình ảnh và hướng kể đã duyệt để giao việc cho Tầng 4–8. | P1 | ✅ Done (2026-11-27) |
 | [TASK-014](backlog/TASK-014_layer4-story-architecture-upgrade.md) | Tầng 4 giữ nguyên tám cột, kiểm quan hệ bằng chứng và bàn giao ngân sách lời từng beat. | P1 | ✅ Done (2026-11-27) |
+| [TASK-015](backlog/TASK-015_amn13-cinematic-creative-direction.md) | Ghi hướng điện ảnh của AMN-13 và chuyển công thức giữ chân thành mốc tham khảo. | P1 | ✅ Done (2026-11-27) |

@@ -32,7 +32,8 @@
   3. *Human Consequences ([D-094](../../../Decisions/D-094_amn13-story-not-data-lecture.md)):* Cầu nối giữa hai trục — trận đánh gắn với sinh mạng và hệ quả con người; tiểu sử gắn với bối cảnh lịch sử tạo ra lựa chọn.
   4. *Cinematic Historical Prose ([D-098](../../../Decisions/D-098_amn13-cinematic-historical-prose.md)):* Nhịp văn linh hoạt — nhanh và sắc gọn khi giao tranh, hoặc chậm, trầm và giàu suy ngẫm khi kể về một người tù hay một phận người. Giọng đọc chung: *"Authoritative, gripping, cinematic, and grounded in the record."* Được kể kịch tính hơn văn phong khô của tư liệu, không bịa dữ kiện hay nội tâm ([D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md)).
   5. *Evidence-Based Multi-perspective ([D-091](../../../Decisions/D-091_amn13-topics-open-neutral-sourcing.md)):* Đối chiếu đa chiều dựa trên trọng lượng và khả năng kiểm chứng của nguồn.
-- **Hai hệ thống kỹ thuật kể chuyện:** **Military Documentary Storytelling** và **Human Storytelling** (chi tiết tại [`01_EDITORIAL_RULES.md` §2](../rules/01_EDITORIAL_RULES.md)).
+- **Hướng sáng tạo điện ảnh trên YouTube** ([D-166](../../../Decisions/D-166_amn13-cinematic-creative-direction.md)): Lịch sử chính trị, đời sống dân thường, quyết định của thể chế và hệ quả xã hội đều có thể mang sức nặng điện ảnh như phim chiến sự. Chọn motif hình và âm có thể trở lại với ý nghĩa mới, bố cục giúp thấy chi tiết đáng nhớ và bầu không khí dựa vào hồ sơ. Ưu tiên hệ quả con người và sự khác biệt có căn cứ giữa ghi chép chính thức với thực tế được ghi nhận. Tạo tò mò sớm theo nhịp tự nhiên, giữ cảm xúc tiết chế và cho người xem bối cảnh lúc cần. Mỗi chủ đề có quyền chọn cách kể riêng. Tránh mở bài lê thê, nhồi bối cảnh, cường điệu hoặc giấu phát hiện chỉ để đặt cú lật muộn. Không bịa cảnh, chi tiết giác quan hay trạng thái tâm lý.
+- **Hai hệ thống kỹ thuật kể chuyện:** Military Documentary Storytelling và Human Storytelling là các hướng để lựa chọn và kết hợp. Xem [Tầng 0B §2](../rules/01_EDITORIAL_RULES.md).
 
 ### 1.3. CH-8 — Bản sắc Thị giác & Kiểu dựng (Visual House Style — D-110, D-142)
 - **Khung hình chuẩn:** 16:9 Landscape (`1920x1080`), safe zone `150`–`1770px`.
@@ -43,7 +44,7 @@
   - Viền & hộp (`stroke`): Đen sâu `(12, 14, 18)` `#0C0E12`.
 - **Phụ đề điện ảnh:** Kích thước `size: 34`, vị trí đáy `bottom: 0.89`, tối đa `68 ký tự/dòng`, karaoke highlight theo từ đang đọc.
 - **6 nhóm chất liệu hình ảnh & âm thanh hợp lệ ([`02_EVIDENCE_RULES.md` §4.1](../rules/02_EVIDENCE_RULES.md), [D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md)):** Tuyệt đối cấm dùng công cụ tạo sinh để giả dạng ảnh tư liệu lịch sử (`T7-AI-SYNTH-PROHIBITED`). Phân biệt minh bạch: `T1-ARCHIVE` (tư liệu gốc đúng sự kiện), `T2-ILLUSTRATIVE` (tư liệu bối cảnh cùng thời kỳ), `T3-RESTORED` (phục chế số có nhãn), `T4-EXPLANATORY` (bản đồ, timeline, sơ đồ), `T5-RECONSTRUCTION` (hoạt họa 2D/3D kỹ thuật), `T6-CONTEMPORARY` (hiện trường ngày nay), và *Designed sound* (âm thanh thiết kế có kiểm soát).
-- **Giới hạn đứng hình & vùng an toàn theo Format Profile:** Bản dài `16:9` giữ `lint.still_seconds: 7.5 s`, sàn độ tối `luma_floor: 18.0`; bản ngắn `9:16` đổi trạng thái hình mỗi `1.5–3.5 s` (hook) / `3–5 s` (thân), vùng an toàn `top >= 12%`, `bottom >= 28%`, `right >= 15%`.
+- **Khung hình và nhịp dựng:** Giữ kiểm lint và vùng an toàn theo [Style Guide](../rules/03_STYLE_GUIDE.md). Nhịp cắt và chuyển động phục vụ bố cục, quan sát và ý nghĩa.
 
 ### 1.4. CH-9 — Dấu hiệu Tin cậy (Trust Signals) & Nhãn Lưu trữ
 1. **Dòng trích nguồn lưu trữ góc trên (`source_y = 56`):** Hiển thị rõ mã hồ sơ và cơ quan lưu trữ trực tiếp trên khung hình.
@@ -52,13 +53,13 @@
 
 ### 1.5. CH-10 — Bộ 10 Nguyên tắc Trải nghiệm Khán giả Video dài (`AX-1` đến `AX-10`, D-142)
 Được phân loại thành **Universal Standards**, **Military Storytelling Techniques** và **Human Storytelling Techniques** ([`01_EDITORIAL_RULES.md` §3](../rules/01_EDITORIAL_RULES.md)):
-- **AX-1 (Mở màn theo Định dạng):** Bản dài `16:9` dùng `0:00–0:30` Click-Promise Validation (tình huống chiến trường / khoảnh khắc đời người, kịch tính từ hồ sơ); bản ngắn `9:16` dùng `0–3 s` Visual/Paradox Interrupt và cấm thông tin hành chính trong `0–15 s` đầu. Ghi giá trị Intro (30 giây đầu, YouTube Studio) và so với ba video gần nhất.
-- **AX-2 (Đổi góc nhìn & Open Loops):** Luân chuyển giữa các lực lượng tham chiến (*Military*) hoặc giữa nhân vật, nhân chứng, hồ sơ và cộng đồng (*Human*) khi mạch chuyện cần. Trên bản dài `16:9`, đặt **Mini-Payoff + Open Loop / Re-hook** tại mỗi ranh giới phân đoạn (khoảng mỗi `~2–3 phút` xuyên suốt chiều dài tự nhiên của tập, [D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)); trên bản ngắn `9:16`, đặt `10–15 s` Lock-in và `45–60%` Mid-Shift.
+- **AX-1 (Cửa mở):** Thực hiện lời hứa sớm bằng hình hoặc chi tiết có căn cứ. Dùng Analytics khi có dữ liệu thật để kiểm tra, theo [Tầng 0B §3.2](../rules/01_EDITORIAL_RULES.md).
+- **AX-2 (Tiến triển):** Đổi góc nhìn khi có phát hiện, đối chiếu hoặc hệ quả mới. Re-hook và mốc thời gian là công cụ thử trong [Tầng 0B §3.2](../rules/01_EDITORIAL_RULES.md).
 - **AX-3 (Bản đồ 3 cấp & Câu hỏi trung tâm):** Giữ câu hỏi trung tâm xuyên suốt; dùng bản đồ 3 cấp khi định vị chiến dịch (*Military*) hoặc khi địa lý là yếu tố quan trọng của cuộc đời (*Human*).
-- **AX-4 & AX-5 (Khoảng lặng có sức nặng):** Tuân thủ trần khoảng lặng theo Format Profile V3: bản dài `16:9` dùng `1.0–2.5 s` (room tone `-36 dB`) sau các bước ngoặt lớn; bản ngắn `9:16` **tối đa `1` khoảng lặng `0.8–1.5 s` ở cú lật cuối** (cấm khoảng lặng `>= 1.0 s` ở giữa video).
+- **AX-4 & AX-5 (Khoảng lặng):** Đặt theo điều người xem cần thấy, nghe hoặc suy ngẫm. Ghi lựa chọn trong Blueprint và hiện thực hóa theo [Style Guide](../rules/03_STYLE_GUIDE.md).
 - **AX-6 (Tôn trọng sự thật chưa rõ):** Minh bạch những điểm hồ sơ còn bỏ ngỏ hoặc có nhiều dị bản.
 - **AX-7 (Nhịp thở con người):** Con người có tên tuổi, danh tính và hoàn cảnh cụ thể, không bị biến thành số hiệu vô danh hay hình tượng một chiều.
-- **AX-8 (Tập trung thị giác):** Chuyển cảnh điềm tĩnh (`FX-11`, 0.6s), không giật gân.
+- **AX-8 (Tập trung thị giác):** Chuyển cảnh có dụng ý và giữ bố cục dễ đọc. `FX-11` là một lựa chọn.
 - **AX-9 (Nhạc nền tiết chế):** Nhạc nền và âm thanh môi trường luôn nằm dưới giọng đọc (`12` đến `26 dB`, [D-138](../../../Decisions/D-138_all-channels-music-range-12-to-26.md)).
 - **AX-10 (Đúc kết nhân văn):** Hệ quả chiến tranh và cái giá của quyết định quân sự (*Military*), hoặc số phận, ký ức và cách con người sống cùng quá khứ (*Human*).
 
@@ -79,6 +80,6 @@
 ---
 
 ## 2. Áp dụng vào Quy trình Sản xuất 8 Tầng V3 & Kiểm định Kỹ thuật
-- Cả hai trục nội dung vận hành trên cùng quy trình 8 tầng V3 ([D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md)): khóa `Format Profile` (`Short 9:16` vs `Long 16:9`) và trục nội dung ngay từ `01_EDITORIAL_DIRECTION.md`; xuất `<= 5-word` Spoken Aliases + `Storytelling Fuel` (`SF-n`) ở Tầng 2; thiết kế Open Loops & Silence Cap ở Tầng 3–4; viết theo **Conversational Tension** + nhịp câu `S/M/L` (`check_narration.py`) ở Tầng 5; xuất `preview/` + đoạn `60–90 s` moving preview (cho Long `16:9`) ở Tầng 6 trước `QG-7` và `🔴 HG-2` ([`00_PROJECT_CONSTITUTION.md` §6 `[RED-07]`](../rules/00_PROJECT_CONSTITUTION.md)).
+- Cả hai trục nội dung vận hành trên cùng quy trình 8 tầng V3 ([D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md)): khóa `Format Profile` (`Short 9:16` vs `Long 16:9`) và trục nội dung ngay từ `01_EDITORIAL_DIRECTION.md`; xuất `<= 5-word` Spoken Aliases + `Storytelling Fuel` (`SF-n`) ở Tầng 2; chọn motif, cấu trúc và nhịp phù hợp đề tài ở Tầng 3–4 theo CH-7, rà độ rõ và nhịp nói bằng `check_narration.py` ở Tầng 5, xuất `preview/` + đoạn `60–90 s` moving preview (cho Long `16:9`) ở Tầng 6 trước `QG-7` và `🔴 HG-2` ([`00_PROJECT_CONSTITUTION.md` §6 `[RED-07]`](../rules/00_PROJECT_CONSTITUTION.md)).
 - Mọi bản dựng video (`produce/`) của AMN-13 phải chạy qua `python -m vidkit video-check`, đạt chuẩn `-14.0 LUFS (±1.0)` / `True Peak <= -1.0 dBFS`, và tuân thủ các ngưỡng `pack.json` đã phê duyệt tại `CH-8`.
 - **Giữ nguyên tỷ lệ gốc của video tài liệu (`FX-17` `fit: "contain"` — Owner QA directive, 2026-11-22):** Toàn bộ đoạn phim tài liệu lưu trữ gốc (tỷ lệ 4:3 / ~3:4) phải giữ nguyên khung hình gốc (`"fit": "contain"`), **không crop ép sang 16:9** để tránh mất chi tiết hiện trường và mép khuôn hình lịch sử.

@@ -24,9 +24,9 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 - **Typography lịch sử:** `SourceSerif4` / `Cinzel` / `Playfair Display` hoặc `Courier New` cho thẻ hồ sơ, tựa đề `FX-29`, niên biểu và trích dẫn.
 - **Phụ đề:** `Be Vietnam Pro` hoặc `Inter`, kích thước `34 px`, đáy `0.89` (trên bản dài `16:9`). Khi phụ đề đã cháy cứng vào `.mp4`, đổi tên file `.srt` rời thành `*_CC_youtube.srt` để không chồng hai lớp phụ đề.
 - **Nhãn trích dẫn nguồn trên hình (`CH-9`):** `FX-19` đặt nhất quán ở góc trên trái mỗi khi đưa tư liệu lưu trữ hoặc đồ họa lên khung hình.
-- **Nhịp đổi trạng thái & giới hạn đứng hình (`Format Storyboard Profiles`):**
-  - **Profile A — Short `9:16` (`60–130 s`):** Đổi trạng thái hình có nghĩa mỗi **`1.5–3.5 s`** trong `0–15 s` đầu và **`3–5 s`** ở phần thân; không để khung đứng yên **`> 3.5 s`** trừ khi có chủ đích giữ mắt đọc được khai báo.
-  - **Profile B — Long `16:9` (`Natural Runtime` — `D-163`):** Mục tiêu **`4–10 s/shot`** co giãn tự nhiên theo thời lượng nội dung (nhóm theo `SEQ-01..SEQ-n`, kiểm từng phân đoạn nếu `> 80` shot), sử dụng chuyển động máy chậm (`Slow Scan`, `Ken Burns Push-in`) hoặc callout mở dần; giữ giới hạn `lint.still_seconds: 7.5 s` trong `pack.json`, không chạy `> 2` thẻ chữ nối tiếp hoặc `> 15 s` trên một văn kiện tĩnh.
+- **Nhịp đổi trạng thái & giới hạn kỹ thuật:** Chọn chuyển động và cú cắt vì chúng giúp thấy hoặc hiểu thêm. Cảnh giữ lâu cần có dụng ý đọc hay quan sát.
+  - **Profile A — Short `9:16`:** `1.5–3.5 s` ở cửa mở và `3–5 s` ở thân là mốc tham khảo. Giữ vùng an toàn và độ rõ khi xem trên điện thoại.
+  - **Profile B — Long `16:9`:** `4–10 s/shot` là mốc tham khảo. Kiểm theo phân đoạn khi storyboard vượt `80` shot. Giữ kiểm lint `still_seconds: 7.5 s` trong `pack.json`, tránh chuỗi trên hai thẻ chữ. Với văn kiện cần quan sát lâu, duy trì tiến triển bằng bố cục, chi tiết được mở ra hoặc chú thích có mục đích.
 
 ### 1.3. CTA và màn hình kết cho phim dài
 Để phim khép lại câu hỏi chính rồi mới hiện CTA đăng ký bằng chữ; phim nhiều tập có thể dùng một câu chuyển ngắn trong lời dẫn mà giữ nguyên nhịp lắng của đoạn kết.
@@ -39,7 +39,7 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 | :--- | :--- |
 | Tầng 3 · Thiết kế đạo diễn | Ghi hành động chính sau phim, hình thức và điểm đến dự kiến. |
 | Tầng 4–5 · Cấu trúc & lời dẫn | Chừa nhịp kết trong thời lượng tập (`SEQ-05 ≤ 50 s`). Ghi CTA bằng chữ hoặc câu chuyển trong kịch bản. |
-| Tầng 6 · Storyboard & âm thanh | Ghi bố cục, thời lượng, vùng đặt nút và cách chuyển nhạc kết `BGM-11`. |
+| Tầng 6 · Storyboard & âm thanh | Ghi bố cục, thời lượng, vùng đặt nút và cách chuyển nhạc kết nếu dùng. |
 | Tầng 8 · QC & Publish Pack | Kiểm trên điện thoại và xác nhận nút dẫn tới nội dung đã công khai. |
 
 ### 1.4. Kể chuyện bằng hình, Bản đồ `CH-12` & Kiểm tra Chuyển động `QG-6`
@@ -76,9 +76,9 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 2. **Ngưỡng Mastering Bắt buộc:** Integrated **`-14.0 LUFS (±1.0 LUFS)`** và True Peak **`≤ -1.0 dBFS`** (`pack.json` đặt mục tiêu `-14.2 LUFS / -2.0 dBTP`).
 3. **Nhạc nền & Room Tone:**
    - Giữ nhạc nền dưới giọng đọc trong dải `12–26 dB` ([D-135](../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md), [D-138](../../../Decisions/D-138_all-channels-music-range-12-to-26.md); `pack.json` `bed_default_db: 6.0` là mặc định, `VP-016_en` thử nghiệm `below_db: 3` chờ Owner kiểm điện thoại `HG-3`).
-   - Duy trì room tone `~ -36 dB` (`SFX-25`) trong mọi khoảng lặng (`0.00 s` Dead Air).
-   - **Profile A (Short `9:16`):** Mở âm thanh (`ambient` hoặc `foley`) ngay trong **`0–2 s` đầu**; **tối đa `1` khoảng lặng `0.8–1.5 s` ở cú lật cuối** (cấm khoảng lặng `>= 1.0 s` ở giữa video).
-   - **Profile B (Long `16:9`):** Đổi cue hoặc sắc thái BGM tại mỗi ranh giới Open Loop (`~2–3 phút`), **tách riêng cue nhạc kết (`BGM-11`) ở cảnh cuối cùng**, và cho phép khoảng lặng `1.0–2.5 s` sau các bước ngoặt lớn.
+   - Kiểm tra âm thanh liền mạch. Room tone khoảng `-36 dB` (`SFX-25`) là một lựa chọn. Nếu chủ ý im lặng, ghi mục đích và vị trí trong Blueprint để phân biệt với lỗi âm thanh.
+   - **Profile A (Short `9:16`):** Có thể thử mở âm trong `0–2 s` hoặc khoảng lặng `0.8–1.5 s`. Chọn theo cảnh.
+   - **Profile B (Long `16:9`):** Có thể thử đổi sắc thái nhạc sau `~2–3 phút`, pause `1.0–2.5 s` hoặc cue kết `BGM-11` nếu phù hợp. Dùng motif âm để nối ý nghĩa qua các chặng.
 
 ---
 
@@ -87,13 +87,13 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 ### 4.1. Bản sắc Giọng đọc & `Synthesis Rule`
 > *"Authoritative, gripping, cinematic, and grounded in the record."*
 
-- **Quy tắc Tổng hợp với `WORKFLOW_05 V3`:** Bản sắc trên định nghĩa *uy tín biên tập và độ điềm tĩnh*; về **cú pháp viết lời đọc**, kịch bản Tầng 5 bắt buộc viết theo **80% Conversational Tension / 20% Cinematic Resonance**, sử dụng tương phản độ dài câu `S (≤7 từ) / M (8–15 từ) / L (16–25 từ)` (không quá `3` câu liên tiếp cùng nhóm `M`/`L` qua `check_narration.py`), tuyệt đối không sa vào văn phong truyền hình cứng nhắc hay biến người kể thành nhân chứng giả.
+- **Quy tắc Tổng hợp với `WORKFLOW_05`:** Theo bản sắc [CH-7](../Channel/Editorial-and-Trust.md#12-ch-7--lưỡi-dao-biên-tập--hai-hệ-thống-kể-chuyện) và kiểm nhịp bằng cách nghe hiểu. Dùng các mốc câu ở Tầng 0B làm tín hiệu rà soát. Người kể giữ khoảng cách với tư liệu và không nhập vai nhân chứng.
 - **Quy chuẩn TTS Tag & `video-retime` (`SRC-153`):** Chỉ dùng dấu câu tự nhiên (`—`, `…`, xuống dòng) và Audio Tags hợp lệ của Eleven v4/v3 (`[thoughtfully]`, `[quietly]`, `[short pause]`, `[pause]`); **cấm** nhúng `<break>` SSML hay `[pause x.xs]` trong text TTS (`strip_voice_tags.py` sạch); mọi khoảng lặng `>= 0.8 s` tách ra dòng ghi chú `video-retime` riêng trong `05b_VOICE_PRODUCTION.md`.
 
 ### 4.2. Thông số Nhịp đọc theo Định dạng (`FORMAT VOICE & PACING PROFILES`)
 
 | Thông số Giọng & Nhịp | Profile A: Short `9:16` (`60–130 s`) | Profile B: Long `16:9` (`Natural Runtime` · `D-163`) |
 | :--- | :--- | :--- |
-| **Trần độ dài câu** | **`≤ 15–18` từ/câu**; `0–15 s` đầu (`~40–45` từ) cấm nhồi năm tháng đầy đủ, tên cơ quan dài hay mã lưu trữ. | **`≤ 25` từ/câu**; xen kẽ câu ngắn `4–7` từ (`S`) ngắt các chuỗi `M`/`L`. |
+| **Độ dài câu** | Ưu tiên câu nói dễ nắm trên feed. | Thay đổi độ dài theo ý và nhịp nghe. |
 | **Tốc độ đọc mục tiêu (`WPM`)** | Tiếng Anh: **`160–180 WPM`** · Tiếng Việt: **`150–170 WPM`** (hoặc tốc độ thực của giọng Shorts đã chốt). | Tiếng Anh: **`130–155 WPM`** (mốc đo thực tế giọng *Chuck Miller*: **`~148–150 WPM`**) · Tiếng Việt: **`120–145 WPM`** (hoặc mốc ngách `140–150 WPM`). |
-| **Ngân sách khoảng lặng** | Tối đa `1` khoảng lặng `0.8–1.5 s` đặt tại cú lật cuối. | `1.0–2.5 s` room tone (`-36 dB`) sau các bước ngoặt hoặc lời chứng lớn. |
+| **Khoảng lặng** | Dùng khi giúp người xem đọc hình hoặc thấy sức nặng của một chi tiết. | Dùng khi giúp quan sát, nghe lời chứng hoặc suy ngẫm. |
