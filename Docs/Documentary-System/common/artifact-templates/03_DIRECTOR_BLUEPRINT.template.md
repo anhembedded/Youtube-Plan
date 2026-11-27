@@ -4,9 +4,12 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Đạo diễn Khóa theo Định dạng (`ACTIVE_DIRECTING_PROFILE`):** [`Profile A: Short 9:16 (3 chặng nén · đổi trạng thái hình 3–5s · tối đa 1 khoảng lặng 0.8–1.5s ở cú lật cuối)` / `Profile B: Long 16:9 (0–30s xác nhận lời hứa Title/Thumbnail · bản đồ Open Loop mỗi 2–3 phút · khoảng lặng 1.0–2.5s có chọn lọc)`]
+- **Hồ sơ Đạo diễn Khóa theo Định dạng (`ACTIVE_DIRECTING_PROFILE`):** [`Profile A: Short 9:16 (3 chặng nén · đổi trạng thái hình 3–5s · tối đa 1 khoảng lặng 0.8–1.5s ở twist cuối)` / `Profile B: Long 16:9 (0–30s xác nhận lời hứa Title/Thumbnail · bản đồ Open Loop mỗi 2–3 phút · khoảng lặng 1.0–2.5s có chọn lọc)`]
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản & Hợp đồng Đóng gói (`Versioning`):**
+  - `ARTIFACT_VERSION:` `1.0` · `UPSTREAM_VERSIONS:` `01 v1.0, 02 v1.0` · `LAST_VALIDATED:` `{{DATE}}`
+  - `PACKAGING_STATUS:` [`PACKAGING-EVIDENCE-COMPATIBLE` → `PACKAGING-LOCKED` khi Owner ký `HG-1` *(khóa cho revision hiện tại; tái thẩm định nếu có thay đổi nội dung trọng yếu)*]
 - **Cổng chất lượng:** `QG-3` — 🔴 **HUMAN GATE 1 (Owner Review)**
 - **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
 
@@ -55,14 +58,14 @@
 ### Module 2: Chuyển hóa Khán giả, Cầu nối Đóng gói & Đường cong Nhịp điệu (`Packaging Bridge & Pacing Arc`)
 <!-- REQUIRED: PACKAGING_BRIDGE, AUDIENCE_TRANSFORMATION, ARC_MAPPING, CTA_PLAN -->
 - **Cầu nối Đóng gói → Mở đầu (`Packaging-to-Opening Bridge`, `[RULE-03-OPENING-HOOK]`):**
-  - *Title / Thumbnail (hoặc 0–3 s Visual Hook) từ Tầng 1:* [Dẫn lại phương án đóng gói đã chọn ở `01_EDITORIAL_DIRECTION.md` §2]
-  - *Cách xác nhận ngay ở đầu video:* [`Short 9:16`: cú ngắt thị giác/nghịch lý `0–3 s` không mở kiểu nhãn bảo tàng, lùi định danh về `5–10 s` / `Long 16:9`: xác nhận ngay lời hứa Title & Thumbnail và đặt cược `Stakes` trong `0:00–0:30`]
-- **Sự chuyển hóa của người xem (Before → After):**
-  - *Trước khi xem (`Default Viewer Belief`):* [Niềm tin mặc định ban đầu]
-  - *Sau khi xem (`Takeaway Insight`):* [Nhận thức mới đọng lại]
+  - *Title / Thumbnail (hoặc 0–3 s Visual Hook) từ Tầng 1:* [Dẫn lại phương án đóng gói từ `01_EDITORIAL_DIRECTION.md` §3 (`PACKAGING-EVIDENCE-COMPATIBLE` → `PACKAGING-LOCKED` khi ký `HG-1`)]
+  - *Cách xác nhận ngay ở đầu video:* [`Short 9:16`: cú ngắt thị giác/tò mò `0–3 s` không mở kiểu nhãn bảo tàng, lùi định danh về `5–10 s` / `Long 16:9`: xác nhận ngay lời hứa Title & Thumbnail và đặt cược `Stakes` trong `0:00–0:30`]
+- **Sự chuyển hóa của người xem (`Audience Starting Point` → `Takeaway Insight`):**
+  - *Điểm xuất phát (`Audience Starting Point` từ `01` §1.2):* [Tình trạng hiểu biết/tò mò ban đầu — `OBSERVED..NO PRIOR MODEL`]
+  - *Giá trị đọng lại (`Payoff & Specific Takeaway Insight`):* [Nhận thức cụ thể, có căn cứ chứng cứ]
 - **Đường cong Nhịp điệu theo `ACTIVE_DIRECTING_PROFILE`:**
   - *(Nếu `Profile A — Short 9:16`, dùng 3 chặng nén):*
-    1. `Chặng 1 (0–15 s)`: `0–3 s` Visual/Paradox Interrupt → `5–10 s` Định danh nhanh → `10–15 s` Lock-in đẩy cao nghịch lý.
+    1. `Chặng 1 (0–15 s)`: `0–3 s` Visual/Curiosity Interrupt → `5–10 s` Định danh nhanh → `10–15 s` Lock-in khóa câu hỏi/căng thẳng trung tâm.
     2. `Chặng 2 (15 s – ~80%)`: Mở khóa bối cảnh tăng dần + Cú bẻ góc giữa bài (`45–60% Mid-Shift Re-hook`).
     3. `Chặng 3 (~80% – 100%)`: Cú lật nhận thức cuối (`Twist/Epiphany` + khoảng lặng duy nhất `0.8–1.5 s`) → Câu hỏi mở / Thẻ hồ sơ.
   - *(Nếu `Profile B — Long 16:9`, dùng đường cong đa sóng theo Act):*
@@ -86,7 +89,7 @@
 | **[Mốc 1: `0–3 s` (Short) hoặc `0:00–0:30` (Long)]** | [Ngắt mẫu thị giác / Xác nhận lời hứa Title & Thumbnail] | [`F-..`, `VA-..`, `SF-..`] | [Câu hỏi kích hoạt tò mò ngay lập tức] |
 | **[Mốc 2: `10–15 s` (Short) hoặc `~2–3 min` Act I→II (Long)]** | [Khóa xung đột sau định danh / Đóng bí ẩn nhỏ 1, mở Open Loop 1] | [`F-..`, `VA-..`] | [Câu hỏi mới ngăn người xem thoát video] |
 | **[Mốc 3: `45–60%` Mid-Shift (Short) hoặc `~5–6 min` Act II→III (Long)]** | [Bẻ góc nhận thức giữa bài / Đóng nhánh 2, mở Open Loop lớn hơn] | [`I-..`, `VA-..`] | [Nút thắt đẩy thẳng về cao trào] |
-| **[Mốc 4: `~80–100%` Twist (Short) hoặc `~8–9 min` Climax (Long)]** | [Giải mã nghịch lý trung tâm + Epiphany] | [`F-..`, `I-..`, `VA-..`] | [Dư âm / động lực bình luận hoặc xem tập kế] |
+| **[Mốc 4: `~80–100%` Twist/Payoff (Short) hoặc `~8–9 min` Climax (Long)]** | [Giải mã câu hỏi trung tâm + Payoff] | [`F-..`, `I-..`, `VA-..`] | [Dư âm / động lực bình luận hoặc xem tập kế] |
 
 ### Module 4: Ngữ pháp Thị giác & Bảng màu (`>= 2` phương án — `RULE-03-ALTERNATIVES`)
 <!-- REQUIRED: PALETTE, CAMERA_GRAMMAR, VISUAL_MOTIFS, ASSET_CLASSES, MODULE4_ALTERNATIVES -->
@@ -111,8 +114,8 @@
 - **2–3 Điểm neo Giác quan rút từ `02_SOURCE_DOSSIER.md` §2.1 (`SF-n` — cấm tự bịa chi tiết):**
   1. [Điểm neo giác quan / tương phản vật lý 1 (`SF-01`, `F-..`)]
   2. [Điểm neo giác quan / trích dẫn nguyên bản 2 (`SF-02`, `I-..`)]
-- **Giải mã Trải nghiệm cho Tệp Khán giả Mục tiêu (`[RULE-03-AUDIENCE-CALIBRATION]` khớp `[TARGET_AUDIENCE]` của Layer 0):**
-  - *Cách xử lý thị giác & cấu trúc cho 3–5 điểm mù từ Tầng 1:* [Giải thích bằng hình ảnh/chức năng trước thuật ngữ; gom bản đồ tối đa `3` vùng có mốc neo; không giải thích thừa những điều khán giả nội địa đã biết rõ]
+- **Giải mã Trải nghiệm theo `Audience Contract` (`[RULE-03-AUDIENCE-CALIBRATION]` — `01` §1.1 & `[TARGET_AUDIENCE]`):**
+  - *Cách xử lý thị giác & cấu trúc theo `Prior Knowledge Floor/Ceiling` & `Subject Familiarity`:* [Giải thích bằng hình ảnh/chức năng trước thuật ngữ; gom bản đồ tối đa `3` vùng có mốc neo; tránh giải thích thừa những điều khán giả đã nắm]
 
 ---
 
@@ -123,7 +126,7 @@
 - [ ] `[QG3-CRIT-2]` (`[RULE-03-OPENING-HOOK]`): Packaging-to-Opening Bridge, Opening Hook (`0–3 s` Interrupt for Short; `0–30 s` Click-Promise Validation for Long), and Format Retention Checkpoints (Short 3-stage vs Long Open-Loop Map) align with the locked **Format Directing Profile**.
 - [ ] `[QG3-CRIT-3]` (`[RULE-03-DUAL-AXIS]`, `[RULE-03-HUMAN-SCHEMA]`): Dual-axis balance (`Macro ↔ Micro/Human-Object`) verified per Niche Layer 0; `[HUM-SCHEMA]` applied to named figures OR verified collective human anchor used for anonymous/`U-n` subjects.
 - [ ] `[QG3-CRIT-4]` (Module 5 Silence Map): Silence map obeys the active Format Directing Profile silence cap (`<= 1` pause `0.8–1.5 s` at final turn for Short; `1.0–2.5 s` room-tone pauses after major turns for Long) and specifies exact placement and rationale.
-- [ ] `[QG3-CRIT-5]` (`[RULE-03-AUDIENCE-CALIBRATION]`): Visual and structural decoding of the `3–5` Layer 1 blind spots verified against the declared Layer 0 `[TARGET_AUDIENCE]`.
+- [ ] `[QG3-CRIT-5]` (`[RULE-03-AUDIENCE-CALIBRATION]`): Visual and structural calibration to Layer 1's `Audience Contract` (`Prior Knowledge Floor/Ceiling`, `Subject Familiarity`, `Standalone Requirement`) verified against `[TARGET_AUDIENCE]`.
 - [ ] `[QG3-CRIT-6]` (`[RULE-03-ALTERNATIVES]`, `[RULE-03-NOVELTY]`): Genuine alternatives (`>= 2`) shown for Modules 1, 3, and 4 with recommendation marked, plus explicit difference from the channel's last 2 videos.
 - [ ] `[QG3-CRIT-7]` (Module 2 CTA Plan): Post-story viewer action (CTA, next-episode bridge, or deliberate omission) recorded with placement and rationale.
 - [ ] `[QG3-CRIT-8]` (`[RULE-03-HUMAN-GATE]`): Owner formal approval recorded (`PASS 🔴 HG-1`) before pipeline resumes to Layer 4.

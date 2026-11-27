@@ -8,6 +8,7 @@
 - **Ngôn ngữ:** {{LANG}} <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01–07` · `LAST_VALIDATED: {{DATE}}`
 - **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-nnn_<lang>/build/{{VIDEO_SLUG}}.mp4` (`sha256_12: [mã hash]`, `[số frame]` frames, `[thời lượng] s`)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
 - **Kết luận:** {{STATUS}} <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
@@ -43,7 +44,7 @@
 ## 3. Kiểm tra Đạo đức Giữ chân & Gói Xuất bản (`Publish-Pack.md` — `RULE-08-PACKAGING-CONTINUITY`)
 
 <!-- REQUIRED: PUBLISH_PACK_AUDIT -->
-- [ ] **Khớp Packaging Tầng 1 (`Packaging-to-Opening Continuity`):** 3 phương án tiêu đề (`<= 55` ký tự cho Short, `< 60` ký tự cho Long; không dùng khuôn AI, dấu hai chấm/gạch dài sáo rỗng hay thổi phồng nhân quả) và Thumbnail/Cover nối trực tiếp với phương án đã duyệt ở `01_EDITORIAL_DIRECTION.md` §2 và cảnh mở màn `0–3 s` / `0–30 s`.
+- [ ] **Khớp Packaging Tầng 1 & Blueprint (`Packaging-to-Opening Continuity`):** 3 phương án tiêu đề (ưu tiên `<= 55` ký tự cho Short, `< 60` ký tự cho Long, ngoại lệ có lý do; không dùng khuôn AI, dấu hai chấm/gạch dài sáo rỗng hay thổi phồng nhân quả) và Thumbnail/Cover nối trực tiếp với phương án `PACKAGING-LOCKED` ở `03_DIRECTOR_BLUEPRINT.md` (`01_EDITORIAL_DIRECTION.md` §3) và cảnh mở màn `0–3 s` / `0–30 s`.
 - [ ] **Sạch mã nội bộ trong khối Copy-Paste:** Toàn bộ khối `Description` và `Pinned Comment` (theo D-053) đã **xóa 100% mã hệ thống nội bộ (`[SRC-nn]`, `[F-01]`, `VD-nn`)**, chỉ giữ tên nguồn học thuật/lưu trữ tự nhiên cho khán giả.
 - [ ] **Ảnh bìa / Thumbnail & Màn hình kết:** Đã xuất và mở kiểm tra trực tiếp bằng mắt các file `photo-set/thumbnail_1..3.jpg` (`16:9`) hoặc `photo-set/cover_9x16.jpg` (`9:16`); bố cục End-Screen chừa đúng vùng nút tương tác.
 - [ ] **Sản phẩm bàn giao đặc thù của ngách (`[QG8-CRIT-6]`):** Đã đối chiếu thẻ `Selected Sources`, timecode `Episode-Research-Notes.md` và nhãn minh bạch AI / `C2PA` theo chuẩn ngách.
@@ -69,7 +70,7 @@
 - [ ] `[QG8-CRIT-2]` (`[RULE-08-AUDIO-COMPLIANCE]`): Measured audio probes confirm Integrated Loudness **−14 LUFS (±1.0)** and True Peak **≤ −1.0 dBFS**; format-safe silence windows preserve room tone (`~ −36 dB`, `0` Dead Air) and Format Profile BGM resets / sonic hook / isolated outro cue are intact.
 - [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, positioned inside Format Profile Safe Zones, with sidecar `.srt` renamed (`*_CC_youtube.srt`) so no duplicate subtitle layer appears.
 - [ ] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): 100% of second-by-second contact sheets inspected via `review-video` (`0` unresolved `FLAG` rows); every map shot (`FX-08`) exhibits active motion across frames and mute-readable copy (`[RULE-06-MAP-SELF-EXPLANATORY]`).
-- [ ] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`): `Publish-Pack.md` aligns with Layer 1's Packaging Concepts (`01_EDITORIAL_DIRECTION.md` §2): human-sounding titles (`<= 55` chars Short, `< 60` chars Long; zero AI clichés or causal inflation), clean Description & Pinned Comment (D-053) with all internal `[SRC-xx]`/`[F-xx]` codes stripped from copy-paste blocks, and rendered thumbnail/cover assets inspected on frame.
+- [ ] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`): `Publish-Pack.md` aligns with `PACKAGING-LOCKED` (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3): human-sounding titles (targeting `<= 55` chars Short, `< 60` chars Long with justified exceptions; zero AI clichés or causal inflation), clean Description & Pinned Comment (D-053) with all internal `[SRC-xx]`/`[F-xx]` codes stripped from copy-paste blocks, and rendered thumbnail/cover assets inspected on frame.
 - [ ] `[QG8-CRIT-6]` (`Step 5 Niche Publishing Deliverables`): All niche-specific publishing deliverables declared at `QG-1` / Layer 0 verified (Selected Sources card, End-Screen space, public Research Notes timecode match, AI disclosure / provenance compliance; else marked `N/A`).
 - [ ] `[QG8-CRIT-7]` (`Continuous Full-Export Film Audit`): For all Long `16:9` videos (Short marked `N/A — Short`), full export verified as a continuous film with sound: explanatory sequences retain visual purpose with zero consecutive text-board runs (`FX-07`) and zero static slideshow regressions.
 - [ ] `[QG8-CRIT-8]` (`[RULE-08-MOBILE-SCREEN]`, `[RULE-08-HUMAN-GATE-3]`): AI leaves physical phone checks un-ticked (`[ ]`) at handoff; Owner completes physical mobile device audit (30–40 cm viewing distance, phone speakers, app UI clearance) and records formal `PASS 🔴 HG-3` sign-off before publication.

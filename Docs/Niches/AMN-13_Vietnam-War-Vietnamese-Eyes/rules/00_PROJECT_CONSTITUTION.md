@@ -21,11 +21,11 @@
 
 | Cấp | Văn bản | Vai trò & Hiệu lực |
 | :---: | :--- | :--- |
-| **1** | **Hiến pháp kho (`.agents/rules/constitution.md`)** | Luật tối cao của toàn dự án. Không chỉ thị nào được phép vượt quyền. |
-| **2** | **Tầng 0A — Niche Charter (`00_PROJECT_CONSTITUTION.md`)** | **Luật tối cao của ngách `AMN-13`.** Chi phối toàn bộ quy trình `WORKFLOW_01`..`WORKFLOW_08`. |
-| **3** | **Tầng 0B — Editorial Rules (`01_EDITORIAL_RULES.md`)** | Quy chuẩn biên tập, nghịch lý 3 vế, giữ chân theo định dạng và `Synthesis Rule`. |
-| **4** | **Tầng 0C & 0D — Evidence Rules & Style Guide** | Quy chuẩn chứng cứ (`F/I/H/U`, `SF-n`, `Spoken Alias`), phân loại `T1–T7` và diện mạo nghe nhìn `V3`. |
-| **5** | **Tài liệu tác phẩm (Tầng 1 đến Tầng 8)** | Hồ sơ sản xuất của từng tập phim và biến thể định dạng/ngôn ngữ. |
+| **1** | **Hiến pháp kho (`.agents/rules/constitution.md`, `[RED-*]`)** | Luật tối cao của toàn dự án. Không chỉ thị nào được phép vượt quyền. |
+| **2** | **Chuẩn dự án (`D-160`, `D-161`, `QUALITY_GATES_QG0_TO_QG8.md`)** | Chuẩn biên tập, bằng chứng và cổng kiểm định thống nhất toàn dự án. |
+| **3** | **Tầng 0A — Niche Charter (`00_PROJECT_CONSTITUTION.md`)** | Luật tối cao về bản sắc & phạm vi của ngách `AMN-13`. |
+| **4** | **Tầng 0B–0D — Editorial, Evidence & Style Guide** | Quy chuẩn biên tập (`Narrative Engine`), chứng cứ (`F/I/H/U`, `SF-n`, `Spoken Alias`), `T1–T7` và diện mạo nghe nhìn. |
+| **5** | **Quy trình tầng hiện tại (`WORKFLOW_01`..`WORKFLOW_08`) & Hồ sơ tác phẩm** | Quy tắc thao tác từng tầng và hồ sơ từng tập/biến thể. |
 
 - `[PREC-01]` **[BẮT BUỘC]** Mọi tài liệu và quyết định sản xuất từ Tầng 1 đến Tầng 8 phải tuân thủ tuyệt đối Tầng 0.
 - `[PREC-02]` **[CƠ CHẾ NGOẠI LỆ]** Khi phát sinh xung đột giữa yêu cầu thực tế và quy chuẩn Tầng 0, người phụ trách **bắt buộc lập Decision Record trình Owner phê duyệt**. Nghiêm cấm tự ý phá vỡ hoặc âm thầm hạ chuẩn.
@@ -139,7 +139,7 @@ flowchart LR
 ### `[RED-07]` Ba Cổng Phê duyệt của Owner (Human Gates)
 | Cổng | Lớp 1: Tiêu chuẩn Chung (Common QC) | Lớp 2A: Tác chiến (*Military*) | Lớp 2B: Con người (*Human*) |
 | :--- | :--- | :--- | :--- |
-| 🔴 **Gate 1 (`HG-1` · QG-3)** | Nghịch lý 3 vế sắc nét, nối Packaging-to-Opening, bản đồ giữ chân Open Loops & Silence Cap đúng Format Profile, minh bạch phần đã biết vs tranh luận. | Bản đồ 3 cấp chuẩn xác, các bên tham chiến rõ ràng, áp lực chiến trường chân thực. | Mạch đời/cộng đồng rõ, áp dụng 5 câu hỏi `[HUM-SCHEMA]` hoặc Collective Human Anchor. |
+| 🔴 **Gate 1 (`HG-1` · QG-3)** | `Narrative Engine` tự nhiên & `Audience Contract` rõ, nối `Packaging-to-Opening` (`PACKAGING-LOCKED`), bản đồ giữ chân Open Loops & Silence Cap đúng Format Profile, minh bạch phần đã biết vs tranh luận. | Bản đồ 3 cấp chuẩn xác, các bên tham chiến rõ ràng, áp lực chiến trường chân thực. | Mạch đời/cộng đồng rõ, áp dụng 5 câu hỏi `[HUM-SCHEMA]` hoặc Collective Human Anchor. |
 | 🔴 **Gate 2 (`HG-2` · sau QG-7)** | Đạt phản biện độc lập 5 vai V3 (`0` Critical/Major), bản quyền `100%` thông qua, `preview/Sxx_preview.jpg` đầy đủ, moving preview `60–90 s` đạt (Long). | Chính xác thuật ngữ quân sự, mốc giờ, tọa độ, hải đồ và khí tài. | Chính xác tiểu sử; tâm lý hoàn toàn có căn cứ `SF-n` (không suy diễn). |
 | 🔴 **Gate 3 (`HG-3` · QG-8)** | Hoàn tất kiểm probe tự động (`-14 LUFS`, `0` FLAG), `Publish-Pack.md` sạch mã nội bộ và **Owner tự kiểm trên điện thoại thật**. | Tác chiến khúc chiết, bản đồ động tự hiểu khi tắt tiếng, không sai đơn vị/địa danh. | Mạch phim giàu sức gợi, không rơi vào bi kịch hóa rẻ tiền. |
 
@@ -152,14 +152,14 @@ flowchart LR
 | `[PLAT-YT]` | **YouTube Long-form (Chủ lực)** | Định dạng `16:9` (`1920×1080`) theo **Profile B (Long)**: khung **`8–12 phút`** (đỉnh cao trào muộn `85–92%`, đuôi kết `≤ 50 s`, Open Loops mỗi `~2–3 phút`, BGM đổi sắc thái mỗi `~2–3 phút` + tách cue kết). Mốc 8.000 giờ xem là KPI nội bộ. | **[NGHIÊM CẤM]** Kéo dài thời lượng giả tạo, chạy chuỗi thẻ chữ `FX-07` nối tiếp hoặc slideshow tĩnh. |
 | `[PLAT-SHORTS]` | **YouTube Shorts & Facebook Reels** | Định dạng dọc `9:16` (`1080×1920`) theo **Profile A (Short)**: `60–130 s`, mở `0–3 s` visual interrupt, cấm thông tin hành chính ở `0–15 s`, trần câu `15–18` từ, tối đa `1` khoảng lặng `0.8–1.5 s` cuối twist, vùng an toàn `top >= 12%`, `bottom >= 28%`, `right >= 15%`. | Cấm đưa thông tin giật gân, hoặc chèn khoảng lặng `>= 1.0 s` ở giữa video dọc. |
 | `[PLAT-ETHICS]` | **Chính sách Bạo lực & Nhạy cảm** | Không quay cận cảnh thi thể, máu me kinh dị; làm mờ đúng chuẩn vết thương chiến tranh. | Cấm vi phạm chính sách an toàn nội dung của nền tảng. |
-| `[PLAT-RETENTION]` | **Đạo đức Giữ chân & Packaging** | Tiêu đề (`≤ 55` ký tự Short / `< 60` ký tự Long) và Thumbnail phải nối thẳng vào `0–3 s` / `0:00–0:30` không gây hụt hẫng. | **[NGHIÊM CẤM]** Hy sinh tính chính xác lịch sử hoặc dùng clickbait sai sự thật để câu retention/CTR. |
+| `[PLAT-RETENTION]` | **Đạo đức Giữ chân & Packaging** | Tiêu đề (ưu tiên `≤ 55` ký tự Short / `< 60` ký tự Long, ngoại lệ có lý do nếu tăng độ rõ) và Thumbnail phải nối thẳng vào `0–3 s` / `0:00–0:30` không gây hụt hẫng. | **[NGHIÊM CẤM]** Hy sinh tính chính xác lịch sử hoặc dùng clickbait sai sự thật để câu retention/CTR. |
 
 ---
 
 ## 8. Bảng Kiểm Định Kỳ Nhị phân (Binary Self-Check Checklist)
 Trước khi trình duyệt bất kỳ sản phẩm nào, kiểm tra 12 câu hỏi nhị phân (chỉ có PASS hoặc FAIL):
 
-- [ ] 1. Tác phẩm có tuân thủ `[INV-01]` và `[INV-02]` (nghịch lý rõ, minh bạch phần đã biết vs tranh luận) và giữ đúng `VOICE_PERSONA` (`Restrained, Grounded & Dignified`, không bi lụy hóa / không lên gân tuyên truyền) không?
+- [ ] 1. Tác phẩm có tuân thủ `[INV-01]` và `[INV-02]` (`Narrative Engine` rõ ràng, minh bạch phần đã biết vs tranh luận) và giữ đúng `VOICE_PERSONA` (`Restrained, Grounded & Dignified`, không bi lụy hóa / không lên gân tuyên truyền) không?
 - [ ] 2. Nếu là phim Tác chiến (`[AXIS-MIL]`), yếu tố con người và áp lực sinh tử đã được thể hiện rõ chưa?
 - [ ] 3. Nếu là phim Con người (`[AXIS-HUM]`), đã rà soát đủ 5 chiều `[HUM-SCHEMA]` (gồm rõ `Agency & Action`; khuyết tư liệu ghi `U-n` hoặc neo tập thể định danh thật) chưa?
 - [ ] 4. Có hiện tượng chia phe thiện – ác giản đơn hoặc phán xét thay cho bằng chứng vi phạm `[RED-02]` không?

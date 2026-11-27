@@ -5,7 +5,10 @@
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
-- **Hồ sơ Định mức Nghiên cứu (`ACTIVE_RESEARCH_PROFILE`):** [`SHORT-ONLY` (6–12 mệnh đề, 4–8 tư liệu hình `9:16`) / `LONG-FIT` (≥ 3 tầng nhân quả, ≥ 25–40 tư liệu hình hoặc kế hoạch `T4/T5`) / `DUAL-SPLIT`]
+- **Hồ sơ Định mức Nghiên cứu (`ACTIVE_RESEARCH_PROFILE`):** [`SHORT-ONLY` (6–12 mệnh đề, 4–8 tư liệu hình `9:16`) / `LONG-FIT` (bám `Research Budget` & thời lượng tự nhiên) / `DUAL-SPLIT`]
+- **Quản lý phiên bản & Hợp đồng Bàn giao Tầng 1 (`Versioning & Upstream Sync`):**
+  - `ARTIFACT_VERSION:` `1.0` · `UPSTREAM_VERSIONS:` `01_EDITORIAL_DIRECTION v1.0` · `LAST_VALIDATED:` `{{DATE}}`
+  - `PACKAGING_STATUS:` [`PACKAGING-EVIDENCE-COMPATIBLE` / `REVISE_PACKAGING_IN_L1`] · `QG1_CONDITIONS_RESOLVED:` [`N/A (QG-1 PASS)` / `Yes — đóng toàn bộ` / `No — CHẶN Tầng 3`]
 - **Cổng chất lượng:** `QG-2`
 - **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-2)" -->
 
@@ -16,11 +19,11 @@
 <!-- REQUIRED: SOURCE_BIBLIOGRAPHY_TABLE -->
 <!-- FIELD_SCHEMA: Source_ID (SRC-nn), Source_Type, Author_Title, Year_Era, Local_Path, Reliability -->
 
-| Mã nguồn | Loại nguồn (Sơ cấp / Thứ cấp / Lưu trữ / Bảo tàng) | Tác giả & Tên tài liệu / Hồ sơ / Hiện vật | Năm / Thời kỳ | Lưu trữ cục bộ trong `Evidence/` (hoặc Permalink / ID vĩnh viễn) | Ghi chú & Độ tin cậy |
-| :---: | :--- | :--- | :---: | :--- | :--- |
-| `SRC-nn1` | Sơ cấp (Hồ sơ lưu trữ / Bảo tàng) | [Cơ quan lưu trữ / Bảo tàng], *[Tên hồ sơ / Bản ghi hiện vật]* | [Năm] | `Evidence/SRC-nn1_<slug>.pdf` | Cao (Tư liệu gốc đã xác minh) |
-| `SRC-nn2` | Sơ cấp (Nhật ký / Lời chứng) | [Tên nhân chứng / Tác giả], *[Tên nhật ký / Biên bản]* | [Năm] | `Evidence/SRC-nn2_<slug>.pdf` | Cao (Chứng nhân trực tiếp) |
-| `SRC-nn3` | Thứ cấp (Công trình học thuật) | [Tác giả], *[Tên sách / Luận án / Chuyên khảo]* | [Năm] | `Evidence/SRC-nn3_<slug>.pdf` | Cao (Nghiên cứu độc lập) |
+| Mã nguồn | Ánh xạ `PRE-SRC` (nếu có) | Loại nguồn (Sơ cấp / Thứ cấp / Lưu trữ / Bảo tàng) | Tác giả & Tên tài liệu / Hồ sơ / Hiện vật | Năm / Thời kỳ | Lưu trữ cục bộ trong `Evidence/` (hoặc Permalink / ID vĩnh viễn) | Ghi chú & Độ tin cậy |
+| :---: | :---: | :--- | :--- | :---: | :--- | :--- |
+| `SRC-nn1` | `PRE-SRC-01` | Sơ cấp (Hồ sơ lưu trữ / Bảo tàng) | [Cơ quan lưu trữ / Bảo tàng], *[Tên hồ sơ / Bản ghi hiện vật]* | [Năm] | `Evidence/SRC-nn1_<slug>.pdf` | Cao (Tư liệu gốc đã xác minh) |
+| `SRC-nn2` | — | Sơ cấp (Nhật ký / Lời chứng) | [Tên nhân chứng / Tác giả], *[Tên nhật ký / Biên bản]* | [Năm] | `Evidence/SRC-nn2_<slug>.pdf` | Cao (Chứng nhân trực tiếp) |
+| `SRC-nn3` | — | Thứ cấp (Công trình học thuật) | [Tác giả], *[Tên sách / Luận án / Chuyên khảo]* | [Năm] | `Evidence/SRC-nn3_<slug>.pdf` | Cao (Nghiên cứu độc lập) |
 
 ---
 
@@ -78,5 +81,5 @@
 - [ ] `[QG2-CRIT-3]` (`[RULE-02-LOCAL-STORE]`): Every key source archived locally in `Evidence/` or locked with a permanent identifier.
 - [ ] `[QG2-CRIT-4]` (`[RULE-02-STORYTELLING-FUEL]`): Every `I-n` carries a `<= 5-word` Spoken Attribution Alias, and Sub-table 2.1 extracts verbatim witness/primary quotes + concrete physical/visual contrasts to support `[RED-03]` downstream.
 - [ ] `[QG2-CRIT-5]` (`[RULE-02-RIGHTS-GATE]`, `[RULE-02-VISUAL-CLASSES]`): Visual Table maps `T1`–`T6` (`0` `T7`), flags any `🔴` restricted items for Owner decision, records Platform Readiness (resolution, `9:16` vs `16:9` framing, clean clip spans), and states the Visual Coverage Verdict for the target format.
-- [ ] `[QG2-CRIT-6]` (`[RULE-02-REVERSE-SYNC]`, `[RULE-02-SEPARATION]`): Layer 1 Reverse-Sync verified (`01_EDITORIAL_DIRECTION.md` updated if anchor/paradox/scope shifted) and zero voice-over narration drafted in the dossier.
+- [ ] `[QG2-CRIT-6]` (`[RULE-02-REVERSE-SYNC]`, `[RULE-02-SEPARATION]`): `PRE-SRC-xx` leads inherited/mapped to `SRC-nnn`; `Disconfirmation Criteria` & `PACKAGING-EVIDENCE-COMPATIBLE` verified; mandatory `QG-1 CONDITIONAL PASS` conditions resolved (cannot advance to Layer 3 if open); Layer 1 Reverse-Sync executed if anchor/question/engine/scope shifted; zero voice-over narration drafted in the dossier.
 - [ ] `[QG2-CRIT-7]` (`Niche-Specific Handoff Binding`): Additional per-video handoff rules in the active niche's `02_EVIDENCE_RULES.md` verified (or explicitly marked `N/A — Standard Niche Archive`).

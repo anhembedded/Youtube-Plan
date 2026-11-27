@@ -21,9 +21,9 @@
 
 ---
 
-## 2. Tiêu chuẩn Câu hỏi Trọng tâm (Central Question Standards)
-- Phải tạo được nghịch lý hoặc sự ngạc nhiên ngay từ 30 giây đầu tiên.
-- Phải có câu trả lời thuyết phục ở phần cao trào, không đánh đố người xem mà không giải đáp.
+## 2. Tiêu chuẩn Câu hỏi Trọng tâm & Cơ chế Dẫn chuyện (`Central Question & Narrative Engine`)
+- Mỗi đề tài chọn cơ chế dẫn chuyện tự nhiên nhất (`Narrative Engine`: *Cognitive Contradiction*, *Historical Mystery*, *Object Discovery*, *Human Conflict*, *Hidden Mechanism*, v.v. hoặc *Hybrid*) phù hợp với chủ thể và bằng chứng sơ bộ; **không ép tạo nghịch lý giả**.
+- Mở đầu phù hợp định dạng đã khóa (`0–3 s` Short hoặc `0:00–0:30` Long) và trả lời thuyết phục ở phần cao trào, không đánh đố người xem mà không giải đáp.
 
 ---
 

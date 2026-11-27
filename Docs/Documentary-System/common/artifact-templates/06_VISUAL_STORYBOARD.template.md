@@ -8,6 +8,7 @@
 - **Ngôn ngữ kịch bản gốc (Baseline Language):** {{LANG_ROLE}} <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0, 04 v1.0, 05 v1.0` · `LAST_VALIDATED: {{DATE}}`
 - **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
 - **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 

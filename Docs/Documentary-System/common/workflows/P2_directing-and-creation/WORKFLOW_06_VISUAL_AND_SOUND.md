@@ -21,9 +21,9 @@ You are the Visual Director (cinematographer & information designer) and Sound D
 
 ## INPUTS (read & bind before acting)
 1. `[format]/[lang]/05_SCRIPT.md` and `05b_VOICE_PRODUCTION.md` (passed `QG-5`): approved script, evidence tags, and pause/retime plan.
-2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `🔴 HG-1`): `ACTIVE_DIRECTING_PROFILE`, Retention Checkpoints, visual motifs, palette, sound grammar, format-safe silence map, and CTA plan.
+2. `[format]/03_DIRECTOR_BLUEPRINT.md` (approved at `🔴 HG-1`): `ACTIVE_DIRECTING_PROFILE`, `PACKAGING-LOCKED` visual hook/thumbnail promise, Retention Checkpoints, visual motifs, palette, sound grammar, format-safe silence map, and CTA plan.
 3. `[format]/04_STORY_ARCHITECTURE.md` (passed `QG-4`): Sequence Map and Beat Sheet.
-4. `02_SOURCE_DOSSIER.md` (passed `QG-2`): cleared visual assets (`VA-n`), `T1`–`T6` classes, and **Platform Readiness (`Resolution / LOW-RES / 9:16 vs 16:9 framing / Clean In-Out`)**.
+4. `01_EDITORIAL_DIRECTION.md` (`Audience Contract` §1.1 & `Visual Feasibility` §2.2) and `02_SOURCE_DOSSIER.md` (passed `QG-2`): cleared visual assets (`VA-n`), `T1`–`T6` classes, and **Platform Readiness (`Resolution / LOW-RES / 9:16 vs 16:9 framing / Clean In-Out`)**.
 5. **Niche Layer 0 rules & Stock:** `00_PROJECT_CONSTITUTION.md` (`[RED-*]`), `02_EVIDENCE_RULES.md`, `03_STYLE_GUIDE.md`, `pack.json`, `tools/vidkit/docs/fx/README.md`, and `Docs/Resources/Audio/`.
 
 ## HARD RULES

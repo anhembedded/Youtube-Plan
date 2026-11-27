@@ -10,10 +10,10 @@ Bể chứa toàn bộ các đề tài tiềm năng được sàng lọc qua C�
 
 ## 1. Danh sách Đề tài Tiềm năng
 
-| Mã đề tài | Tên Chủ thể / Sự kiện / Nhân vật | Nghịch lý dẫn chuyện / Câu hỏi trung tâm | Nguồn sơ cấp khả thi | Đánh giá bản quyền ảnh/tư liệu | Trạng thái (Sẵn sàng / Đang nghiên cứu / Đã làm) |
+| Mã đề tài | Tên Chủ thể / Sự kiện / Nhân vật | Câu hỏi trung tâm & Cơ chế dẫn chuyện (`Narrative Engine`) | Nguồn sơ cấp khả thi | Đánh giá bản quyền ảnh/tư liệu | Trạng thái (Sẵn sàng / Đang nghiên cứu / Đã làm) |
 | :---: | :--- | :--- | :--- | :---: | :---: |
-| `TOPIC-01` | [Tên đề tài 1] | [Nghịch lý mở đầu] | [Nguồn lưu trữ / Tài liệu] | 🟢 Public Domain | 🟡 Sẵn sàng làm video |
-| `TOPIC-02` | [Tên đề tài 2] | [Nghịch lý mở đầu] | [Nguồn sách học thuật / Hồ sơ] | 🟢 Public Domain | ⚪ Đang nghiên cứu |
+| `TOPIC-01` | [Tên đề tài 1] | [Câu hỏi trung tâm + cơ chế tự nhiên] | [Nguồn lưu trữ / Tài liệu] | 🟢 Public Domain | 🟡 Sẵn sàng làm video |
+| `TOPIC-02` | [Tên đề tài 2] | [Câu hỏi trung tâm + cơ chế tự nhiên] | [Nguồn sách học thuật / Hồ sơ] | 🟢 Public Domain | ⚪ Đang nghiên cứu |
 
 ---
 

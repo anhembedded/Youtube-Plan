@@ -4,9 +4,10 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Định dạng:** {{FORMAT}} <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Kiến trúc Khóa theo Định dạng (`ACTIVE_ARCHITECTURE_PROFILE`):** [`Profile A: Short 9:16 (4 pha nén · Beat 3–15s · Climax ở ~80–88% · Thoát nhanh PHASE-4 <=8–14s)` / `Profile B: Long 16:9 (5 phân đoạn giữ chân · Intro SEQ-01 <=6% / 0:00–0:40 · Re-hook mỗi chuyển đoạn · Climax muộn ~85–92% · Thoát nhanh SEQ-05 <=35–50s · Beat 15–45s)`]
+- **Hồ sơ Kiến trúc Khóa theo Định dạng (`ACTIVE_ARCHITECTURE_PROFILE`):** [`Profile A: Short 9:16 (4 pha nén · Beat 3–15s · Payoff ở ~80–88% · Thoát nhanh PHASE-4 <=8–14s)` / `Profile B: Long 16:9 (5 phân đoạn giữ chân · Intro SEQ-01 <=6% / 0:00–0:40 · Re-hook mỗi chuyển đoạn · Payoff muộn ~85–92% · Thoát nhanh SEQ-05 <=35–50s · Beat 15–45s)`]
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0` · `LAST_VALIDATED: {{DATE}}`
 - **Cổng chất lượng:** `QG-4`
 - **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-4)" -->
 
@@ -28,7 +29,7 @@
 ### 1.1. Cấu trúc Bản dài (`Profile B: Long 16:9 · 10–12 min` — 5 Phân đoạn Chống Rớt View)
 | Phân đoạn (`Sequence`) | Tên phân đoạn | Khung thời gian | Tỷ lệ chuẩn | Mục tiêu tâm lý & Giữ chân | Chuyển đoạn Kép (`Cognitive Open-Loop Pivot` + `Sensory Pivot`) |
 | :---: | :--- | :---: | :---: | :--- | :--- |
-| **`SEQ-01`** | Click-Promise Hook & Paradox | `0:00 - 0:40` | `0–6%` | Xác nhận ngay lời hứa Title/Thumbnail, phơi bày vật chứng/nghịch lý 3 vế và mở `[OPEN-Q1]` | **Cognitive:** Mở câu hỏi gốc `Q1` · **Sensory:** Cú cắt sắc + hạ nhạc vào bằng chứng đầu tiên |
+| **`SEQ-01`** | Click-Promise Hook & Setup | `0:00 - 0:40` | `0–6%` | Xác nhận ngay lời hứa Title/Thumbnail, phơi bày điểm neo + `Narrative Engine` và mở `[OPEN-Q1]` | **Cognitive:** Mở câu hỏi gốc `Q1` · **Sensory:** Cú cắt sắc + hạ nhạc vào bằng chứng đầu tiên |
 | **`SEQ-02`** | Investigation & First Turn | `0:40 - ~3:30` | `6–32%` | Khám phá bối cảnh & dữ kiện lớp 1; kết bằng **Re-Hook #1** bác bỏ cách giải thích thông thường | **Cognitive:** Đóng giả thuyết bề mặt, mở ngay `[RE-HOOK-1 / OPEN-Q2]` · **Sensory:** Đổi cue BGM + chuyển không gian/bản đồ |
 | **`SEQ-03`** | Escalation, System & Cost | `~3:30 - ~7:00` | `32–65%` | Đẩy cao xung đột hệ thống & cái giá con người (`Macro ↔ Micro`); kết bằng **Re-Hook #2** dẫn thẳng tới chìa khóa cuối | **Cognitive:** Đẩy mâu thuẫn lên đỉnh, mở `[RE-HOOK-2 / OPEN-Q3]` trước khi giải mã · **Sensory:** Hạ âm nền / khoảng lặng trước cao trào |
 | **`SEQ-04`** | Climax & Delayed Epiphany | `~7:00 - ~10:00` | `65–92%` | Bùng nổ nhận thức và đặt **Cognitive Epiphany muộn (`~85–92%`, `[PAYOFF-Q1]`)** để giữ chân tới phút cuối | **Cognitive:** Giải mã trọn vẹn `Q1` + khoảng lặng Room Tone `-36 dB` (`1.0–2.5 s`) · **Sensory:** BGM cao trào lắng xuống cue kết |

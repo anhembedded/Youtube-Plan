@@ -9,11 +9,11 @@
 
 ---
 
-## 1. Tiêu đề Video (Title Candidates — Kế thừa & Tinh chỉnh từ `01_EDITORIAL_DIRECTION.md` §2 `RULE-08-PACKAGING-CONTINUITY`)
+## 1. Tiêu đề Video (Title Candidates — Kế thừa `PACKAGING-LOCKED` từ `03` & `01_EDITORIAL_DIRECTION.md` §3 `RULE-08-PACKAGING-CONTINUITY`)
 
-> Quy chuẩn bắt buộc: Kế thừa trực tiếp từ **2 Phương án Đóng gói đã duyệt ở Tầng 1 (`01_EDITORIAL_DIRECTION.md` §2)** để giữ liền mạch cầu nối `Packaging-to-Opening Bridge`. Shorts **`<= 55` ký tự** (tránh cắt chữ trên điện thoại sau 45–50 ký tự; bản dài **`< 60` ký tự**), **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
+> Quy chuẩn bắt buộc: Kế thừa lời hứa nội dung đã khóa (`PACKAGING-LOCKED`, cho phép tinh chỉnh câu chữ/bố cục kiểu `Marketing-only` hoặc thử A/B mà không đổi lời hứa nội dung). Nên ưu tiên ngắn gọn (`<= 55` ký tự cho Shorts tránh cắt chữ trên điện thoại; `< 60` ký tự cho 16:9), ngoại lệ có lý do nếu tăng độ rõ/chính xác; **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
 
-- **Lựa chọn 1 (Ưu tiên — Nghịch lý / Câu hỏi tự nhiên):** [Tiêu đề gọn `<= 55` ký tự, đánh đúng Hook của video]
+- **Lựa chọn 1 (Ưu tiên — Bám `Narrative Engine` / Câu hỏi tự nhiên):** [Tiêu đề gọn, ưu tiên `<= 55` ký tự, đánh đúng Hook của video]
 - **Lựa chọn 2 (Khí chất / Tương phản vật chất):** [Phương án ngắn gọn, giàu sức gợi, không sáo rỗng AI]
 - **Lựa chọn 3 (Khoảng trống lịch sử / Di sản):** [Phương án ngắn giàu cảm xúc dựa trên khoảng trống bằng chứng]
 
@@ -33,10 +33,10 @@
 
 ---
 ⏳ Các mốc thời gian (Timestamps - dành cho bản dài 16:9):
-0:00 - Mở đầu: Nghịch lý câu chuyện
+0:00 - Mở đầu: Đặt câu hỏi mở
 1:30 - Hành trình lần theo dấu vết
-3:45 - Biến cố bị che giấu
-6:30 - Sự thật sáng tỏ
+3:45 - Bước ngoặt / Cơ chế cốt lõi
+6:30 - Bằng chứng & Giải mã
 8:00 - Lắng đọng & Dư ba
 
 ---
@@ -53,7 +53,7 @@
 2. [Công trình nghiên cứu thứ cấp] - [Tác giả, Năm xuất bản]
 3. [Ảnh tư liệu / Bản đồ / Đoạn phim] - Giấy phép: Public Domain / CC0 / Fair Use
 
-👉 Bạn suy nghĩ gì về biến cố/nghịch lý này? Hãy để lại ý kiến dưới phần bình luận!
+👉 Bạn suy nghĩ gì về câu chuyện này? Hãy để lại ý kiến dưới phần bình luận!
 ```
 
 ---

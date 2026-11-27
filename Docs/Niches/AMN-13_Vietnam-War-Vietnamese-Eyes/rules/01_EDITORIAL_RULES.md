@@ -53,18 +53,18 @@ flowchart TD
 
 ---
 
-## 3. Nghịch lý 3 Vế, Đóng gói & Kiến trúc Giữ chân theo Định dạng (`WORKFLOW V3`)
+## 3. Cơ chế Dẫn chuyện, Đóng gói & Kiến trúc Giữ chân theo Định dạng (`WORKFLOW V4`)
 
-### 3.1. Nghịch lý 3 Vế (`RULE-01-PARADOX`) & Kiểm thử Đóng gói (`RULE-01-PACKAGING-STRESS-TEST`)
-Mọi đề tài tại Tầng 1 (`01_EDITORIAL_DIRECTION.md`) bắt buộc vượt qua 2 cổng trước khi sang Tầng 2:
-- **Nghịch lý 3 vế:** *(1) Default Viewer Belief* (định kiến/giả định của khán giả đại chúng, cấm nghịch lý chỉ dành cho học giả) $\rightarrow$ *(2) Verified Disruption* (chứng cứ `SRC-n`/`F-n` bẻ gãy niềm tin đó) $\rightarrow$ *(3) Tension Gap* (câu hỏi duy nhất giữ người xem ở lại).
-- **Packaging Stress-Test:** 2 phương án **Tiêu đề (`≤ 55` ký tự)** + **Thumbnail `16:9` / Visual Hook `0–3 s` (`9:16`)**, chốt rõ `Format Fit Verdict` (`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`) và nối thẳng vào cảnh mở đầu (không gây cảm giác clickbait).
+### 3.1. Cơ chế Dẫn chuyện (`RULE-01-NARRATIVE-ENGINE`) & Đóng gói Thử nghiệm (`PACKAGING-CANDIDATE`)
+Ở Tầng 1 (`01_EDITORIAL_DIRECTION.md`), mọi đề tài của `AMN-13` phải vượt qua 2 cổng trước khi đầu tư nghiên cứu sâu ở Tầng 2 (`D-161`):
+- **Cơ chế dẫn chuyện tự nhiên & Điểm xuất phát Khán giả (`Audience Contract` + `Audience Starting Point`):** Không ép 100% đề tài vào nghịch lý 3 vế hay tự bịa `Default Viewer Belief` (đặc biệt với khán giả quốc tế chưa biết bối cảnh Việt Nam, áp dụng `NO PRIOR MODEL`: `Observable Anchor` $\rightarrow$ `Verified Discovery` $\rightarrow$ `Curiosity Gap`). Có thể chọn *Human Conflict*, *Historical Mystery*, *Consequence & Stakes*, *Cognitive Contradiction* (khi có mâu thuẫn được hồ sơ chứng minh), hoặc *Hybrid*, kèm **`Mandatory Counter-Evidence`** để giữ công tâm đa chiều (`[ED-PRIN-05]`).
+- **Packaging Candidate & Format Fit:** 2 phương án **Tiêu đề ứng viên** (mục tiêu mặc định `≤ 55` ký tự, cho phép ngoại lệ có lý giải nếu cần độ chính xác lịch sử/tìm kiếm; ghi rõ lời hứa nội dung ở trạng thái `PACKAGING-CANDIDATE`) + **Thumbnail `16:9` / Visual Hook `0–3 s` (`9:16`)**, chốt `Format Fit` theo chiều sâu tự nhiên và khả thi hình ảnh (`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`). Trạng thái `PACKAGING-LOCKED` tại Tầng 3/`HG-1` nối thẳng vào cảnh mở đầu mà không vượt quá bằng chứng.
 
 ### 3.2. Kiến trúc Giữ chân Tách biệt: Short `9:16` vs. Long `16:9` (`AX-1` đến `AX-10`)
 
 | Tiêu chí Kiến trúc & `AX` | Profile A: Short `9:16` (`60–130 s`) | Profile B: Long `16:9` (`8–12 phút`) |
 | :--- | :--- | :--- |
-| **Cửa mở (`AX-1`)** | **`0–3 s` Visual/Paradox Interrupt** khớp hook Tầng 1; nhận diện gọn ở `5–12 s`, khóa nghịch lý ở `10–15 s`. **Cấm nhồi năm tháng/tên cơ quan/mã hồ sơ trong `0–15 s` đầu.** | **`0:00–0:30` Click-Promise Validation:** Xác nhận ngay lời hứa Title/Thumbnail, đặt câu hỏi và stakes trước khi mở rộng bối cảnh (`SEQ-01 ≤ 40 s`). |
+| **Cửa mở (`AX-1`)** | **`0–3 s` Visual/Curiosity Interrupt** khớp hook Tầng 1; nhận diện gọn ở `5–12 s`, khóa câu hỏi trọng tâm ở `10–15 s`. **Cấm nhồi năm tháng/tên cơ quan/mã hồ sơ trong `0–15 s` đầu.** | **`0:00–0:30` Click-Promise Validation:** Xác nhận ngay lời hứa Title/Thumbnail, đặt câu hỏi và stakes trước khi mở rộng bối cảnh (`SEQ-01 ≤ 40 s`). |
 | **Đổi góc nhìn & Open Loops (`AX-2`)** | Nén 3 chặng: mở khóa tuần tự với **`1` Mid-Shift Re-hook bắt buộc ở `~45–60%`**. | 5 phân đoạn (`SEQ-01..05`): đặt **Mini-Payoff + Open Loop / Re-hook ở mỗi `~2–3 phút`** (`~2–3m`, `~5–6m`, `~8–9m` — mở câu hỏi mới trước khi đóng vòng cũ). |
 | **Bản đồ & Câu hỏi trung tâm (`AX-3`)** | Bản đồ tối giản khi thật cần định vị; tự hiểu khi tắt tiếng & có chuyển động. | Bản đồ 3 cấp chuẩn `CH-12` ([D-108](../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md), [D-147](../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md)), tự hiểu khi tắt tiếng & có animation. |
 | **Đỉnh giải mã (`Late Climax`)** | Đặt muộn ở **`~80–88%`** thời lượng. | Đặt muộn ở **`~85–92%`** thời lượng (`SEQ-04`). |

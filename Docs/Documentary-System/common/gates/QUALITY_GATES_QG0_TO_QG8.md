@@ -4,13 +4,16 @@ Căn cứ kiến trúc sản xuất phim tài liệu 3 quy trình × 8 tầng ([
 
 ---
 
-## 1. Nguyên tắc Vận hành Cổng & Cơ chế Đánh giá Nhị phân
+## 1. Nguyên tắc Vận hành Cổng & Cơ chế Đánh giá
 
 | Trạng thái | Biểu tượng | Điều kiện xác lập | Quyền hạn & Hành động |
 | :--- | :---: | :--- | :--- |
 | **PASS** | 🟢 | Đạt 100% tiêu chí bắt buộc (`[MUST]`). Không còn lỗi Critical hoặc Major. | Được phép bàn giao hồ sơ sang tầng kế tiếp. |
-| **REVISE** | 🟡 | Cơ sở nền tảng vững nhưng có 1–2 tiêu chuẩn nhỏ cần bổ sung/nén chữ/chỉnh sửa tại chỗ. | Bổ sung trực tiếp trong tầng hiện tại, tự kiểm lại trước khi chuyển cổng. |
-| **BLOCKED** | 🔴 | Vi phạm lằn ranh đỏ ngách, thiếu bằng chứng xác thực, hổng cấu trúc dẫn dắt hoặc bị Owner từ chối. | Đình chỉ công việc; kích hoạt cơ chế quay lui (Backtrack) về đúng tầng gốc. |
+| **CONDITIONAL PASS** *(Tầng 1–2)* | 🟡 | Nền tảng biên tập khả thi nhưng còn điều kiện kiểm chứng cụ thể cần làm rõ ở Tầng 2 (`QG-1` → `QG-2`). | Chỉ cho phép nghiên cứu có giới hạn tại Tầng 2 trong phạm vi điều kiện đã ghi rõ (`chưa giải quyết`, `tầng chịu trách nhiệm`, `bằng chứng cần thu`, `tiêu chí đạt`, `hành động nếu không đạt`). **Cấm chuyển sang Tầng 3 (`03_DIRECTOR_BLUEPRINT.md`) khi điều kiện bắt buộc chưa được giải quyết.** |
+| **REVISE** | 🟡 | Cơ sở nền tảng vững nhưng có điểm yếu hoặc lỗi cần chỉnh sửa trực tiếp tại tầng hiện tại. | Chỉnh sửa tại tầng hiện tại và đánh giá lại trước khi chuyển cổng. |
+| **HOLD** | ⏸️ | Thiếu đầu vào bắt buộc, thiếu bằng chứng sơ bộ then chốt, hoặc phát sinh xung đột quy tắc cần Owner phân xử. | Tạm dừng luồng; ghi rõ hạng mục chặn hoặc lập Decision Record (`[PREC-02]`). |
+| **PIVOT** | 🔄 | Góc tiếp cận hoặc định dạng ban đầu không đứng vững trước bằng chứng/khả thi thị giác, cần đổi hướng. | Quay lại lựa chọn `Narrative Engine`, góc kể hoặc `Format Fit` khác ở Tầng 1. |
+| **BLOCKED / REJECT** | 🔴 | Vi phạm lằn ranh đỏ ngách, thiếu bằng chứng xác thực, hổng cấu trúc, bị Owner từ chối (`BLOCKED`), hoặc đề tài không khả thi ở `QG-1` (`REJECT`). | Đình chỉ công việc, kích hoạt Backtrack về tầng gốc (`BLOCKED`), hoặc loại đề tài và ghi sổ `DECISIONS.md` (`REJECT`). |
 
 ### 1.1. Ba Cổng Cứng của Người Phụ trách (Human Gates - HG)
 Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác phẩm, có 3 cổng phê duyệt trực tiếp:
@@ -25,16 +28,22 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 | Lỗ hổng phát hiện | Tầng cần quay lui | Cổng đích | Hành động bắt buộc |
 | :--- | :---: | :---: | :--- |
 | Thiếu dữ kiện / nguồn không độc lập / nghi ngờ ngụy tạo | Tầng 2 | `QG-2` | Cập nhật lại Sổ bằng chứng và tải tài liệu vào `Evidence/`. |
-| Xung đột góc nhìn biên tập / nghịch lý không đứng vững | Tầng 1 | `QG-1` | Định nghĩa lại câu hỏi trọng tâm và ranh giới In/Out Scope. |
+| Xung đột góc nhìn biên tập / cơ chế dẫn chuyện hoặc bằng chứng phản chứng làm đổi hướng | Tầng 1 | `QG-1` | Định nghĩa lại câu hỏi trọng tâm, `Narrative Engine`, `Packaging` và ranh giới In/Out Scope. |
 | Vỡ cảm xúc / hỏng nhịp / thừa beat | Tầng 4 hoặc 3 | `QG-4` / `QG-3` | Tái cấu trúc Sequence Map hoặc thiết kế lại Blueprint. |
 | Thoại lê thê / lệch nhịp hình ảnh / suy diễn tâm lý | Tầng 5 | `QG-5` | Nén từ ngữ, rà soát lại căn cứ tư liệu của cảm xúc. |
 | Lỗi phân cảnh / tư liệu vi phạm bản quyền / sai tỷ lệ | Tầng 6 | `QG-6` | Đổi phương án thị giác, thay thế ảnh hoặc chỉnh Spec mới. |
 
-- **Quy tắc Reset Trạng thái:** Khi kích hoạt Backtrack về Cổng $k$, toàn bộ các cổng phía sau ($> k$) của biến thể đó (kể cả các cổng Human Gate đã duyệt trước đó) **tự động bị hủy hiệu lực và chuyển về trạng thái `🟡 Cần duyệt lại (Needs Re-approval)`**.
+- **Quy tắc Reset Trạng thái:** Khi kích hoạt Backtrack về Cổng $k$ do thay đổi nội dung trọng yếu (*material change*: câu hỏi trung tâm, `Narrative Engine`, mệnh đề cốt lõi, `Format Fit`, phạm vi hoặc lời hứa nội dung của `Packaging`), các cổng phía sau bị ảnh hưởng trực tiếp (kể cả Human Gate đã duyệt trước đó) **tự động chuyển về `🟡 Cần duyệt lại (Needs Re-approval)` / `STALE`** theo trường `REVALIDATION_SCOPE` (không nhất thiết chạy lại các phần không bị ảnh hưởng; chỉnh sửa `Marketing-only` giữ nguyên lời hứa nội dung không kích hoạt reset toàn dây chuyền).
+- **Chính sách Chuyển đổi & Tương thích Ngược (`Migration Policy`, [D-161](../../../../Docs/Decisions/D-161_layer1-editorial-direction-upgrade-and-system-sync.md)):** Thay đổi cấu trúc biểu mẫu (`schema/template`) **không đồng nghĩa** với hủy hiệu lực nội dung (`content invalidation`). Không tự động đánh dấu `STALE` các video cũ chỉ vì biểu mẫu có thêm trường phiên bản/siêu dữ liệu:
+  - *`Topic Pool`:* áp dụng quy trình mới.
+  - *Đang ở Tầng 1–2:* ưu tiên chuyển sang quy trình mới.
+  - *Đang ở Tầng 3–5:* đánh giá tác động thực tế trước khi chuyển.
+  - *Đang ở Tầng 6–8:* chỉ mở lại để sửa lỗi thực tế về bằng chứng, bản quyền hoặc độ chính xác lịch sử/kỹ thuật.
+  - *Đã xuất bản:* không tự động chuyển đổi.
 
 ---
 
-## 2. Danh mục Chi tiết 9 Cổng Kiểm Định Nhị phân
+## 2. Danh mục Chi tiết 9 Cổng Kiểm Định
 
 ### Cổng QG-0: Thẩm định Đề tài & Bản sắc Ngách (Topic & Niche Fit)
 - **Tầng sở hữu:** Tầng 0 (Hiến pháp & Luật Ngách).
@@ -43,9 +52,9 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 
 | Mã kiểm tra | Nội dung kiểm định | Bằng chứng xác minh bắt buộc | Pass/Fail | Hành động khi Fail |
 | :--- | :--- | :--- | :---: | :--- |
-| `[QG0-CRIT-1]` | Đề tài thuộc phạm vi thời kỳ lịch sử được phép (`[SCOPE-MAIN]` 1955–1975 hoặc `[SCOPE-PRE]` 1945–1954). | Trích dẫn mốc thời gian sự kiện. | [ ] | Loại bỏ đề tài hoặc ghi rõ nhãn tiền đề. |
-| `[QG0-CRIT-2]` | Tồn tại nguồn tư liệu sơ cấp/thứ cấp khả thi có thể tiếp cận được. | Tối thiểu 2 nguồn lưu trữ hoặc công trình uy tín. | [ ] | Chuyển về danh sách chờ nghiên cứu thêm. |
-| `[QG0-CRIT-3]` | Có nghịch lý nhận thức, góc khuất lịch sử hoặc giá trị tri thức mới mẻ. | Tóm tắt mâu thuẫn nhận thức trong 1 câu. | [ ] | Bác bỏ đề tài nếu chỉ là tóm tắt tiểu sử thông thường. |
+| `[QG0-CRIT-1]` | Đề tài thuộc phạm vi được phép của ngách (`[SCOPE-MAIN]` / `[SCOPE-PRE]`). | Trích dẫn phạm vi hoặc mốc thời gian sự kiện. | [ ] | Loại bỏ đề tài hoặc ghi rõ nhãn tiền đề. |
+| `[QG0-CRIT-2]` | Tồn tại nguồn tư liệu sơ cấp/thứ cấp khả thi có thể tiếp cận được. | Tối thiểu 2 nguồn lưu trữ, kỹ thuật hoặc công trình uy tín. | [ ] | Chuyển về danh sách chờ nghiên cứu thêm. |
+| `[QG0-CRIT-3]` | Có câu hỏi trung tâm đáng khám phá và cơ chế dẫn chuyện tự nhiên (`Narrative Engine` hoặc cơ chế rõ ràng, không ép nghịch lý). | Tóm tắt câu hỏi trọng tâm và giá trị người xem trong 1–2 câu. | [ ] | Bác bỏ đề tài nếu chỉ là tóm tắt tiểu sử/tin tức rời rạc. |
 
 ---
 
@@ -126,8 +135,8 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 | Cổng | Tên cổng kiểm định | Quy trình | Trách nhiệm chính | Cổng cứng Owner | Hành vi bắt buộc khi BLOCKED |
 | :---: | :--- | :---: | :--- | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | Tầng 0 | Biên tập viên / Niche Lead | — | Loại bỏ đề tài khỏi danh mục sản xuất. |
-| **QG-1** | Định hướng Biên tập | Quy trình 1 | Biên tập viên chính | — | Định nghĩa lại câu hỏi trọng tâm & ranh giới In/Out Scope. |
-| **QG-2** | Sổ Bằng chứng & Hồ sơ Nguồn | Quy trình 1 | Chuyên viên Nghiên cứu | — | Bổ sung nguồn sơ cấp lưu trữ hoặc hạ bậc Fact xuống Hypo/Unverified. |
+| **QG-1** | Định hướng Biên tập | Quy trình 1 | Biên tập viên chính | — | Giữ `REVISE` / `HOLD` / `PIVOT` / `REJECT`; nếu `CONDITIONAL PASS`, cấm vào Tầng 3 khi điều kiện chưa đóng. |
+| **QG-2** | Sổ Bằng chứng & Hồ sơ Nguồn | Quy trình 1 | Chuyên viên Nghiên cứu | — | Bổ sung nguồn, hạ bậc Fact xuống `H/U`, hoặc kích hoạt `Reverse Sync` về Tầng 1 nếu chạm tiêu chí phản chứng. |
 | **QG-3** | Bản Thiết kế Đạo diễn | Quy trình 2 | Giám đốc Sáng tạo / Đạo diễn | 🔴 **HG-1** | Làm lại thiết kế cảm xúc và nhịp thở; cấm viết thoại khi chưa duyệt. |
 | **QG-4** | Cấu trúc Chuyện kể | Quy trình 2 | Nhà biên kịch / Cấu trúc | — | Tái cấu trúc lại nhịp và thứ tự chuyển động tâm lý của Beat Sheet. |
 | **QG-5** | Kịch bản Hoàn chỉnh | Quy trình 2 | Biên kịch thoại / Giọng đọc | — | Viết lại kịch bản; nén chữ Pass C; cấm suy diễn tâm lý nhân vật. |

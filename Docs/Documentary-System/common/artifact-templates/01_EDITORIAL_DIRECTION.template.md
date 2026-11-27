@@ -1,99 +1,166 @@
 # 01 — Định hướng Biên tập (Editorial Direction)
 
-<!-- SCHEMA: EDITORIAL_DIRECTION_V3 -->
+<!-- SCHEMA: EDITORIAL_DIRECTION_V4 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, NICHE_NAME, DATE, STATUS -->
 - **Video:** {{VIDEO_TITLE}} (`{{VIDEO_SLUG}}`)
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
 {{NICHE_RULES_LINK}}
-- **Đối tượng khán giả mục tiêu (từ Layer 0):** [Domestic-VN / International-EN / Bilingual — dẫn chiếu `00_PROJECT_CONSTITUTION.md`]
 - **Phân loại Series:** [Standalone / Series Tập N (N ≥ 2)]
-- **Cổng chất lượng:** `QG-1`
-- **Trạng thái:** {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-1)" -->
+- **Quản lý phiên bản & Phụ thuộc (`Versioning`):**
+  - `ARTIFACT_VERSION:` `1.0`
+  - `UPSTREAM_DEPENDENCIES:` `Niche Layer 0 rules, topic-pool / Owner brief`
+  - `UPSTREAM_VERSIONS:` `[Niche rules date/version]`
+  - `LAST_VALIDATED:` `{{DATE}}`
+  - `GATE_STATUS:` {{STATUS}} <!-- ENUM: "🟡 Draft", "🟢 PASS (QG-1)", "🟡 CONDITIONAL PASS (QG-1)", "🟠 REVISE (QG-1)", "⏸️ HOLD (QG-1)", "🔄 PIVOT (QG-1)", "🔴 REJECT (QG-1)" -->
+  - `PACKAGING_STATUS:` `PACKAGING-CANDIDATE`
+  - `INVALIDATED_BY:` `None`
+  - `REVALIDATION_REQUIRED:` `No`
 
 ---
 
-## 1. Bảy Câu hỏi Sàng lọc Chủ đề (Screening Questions)
+## 1. Hợp đồng Khán giả & Bảy Câu hỏi Sàng lọc (`RULE-01-AUDIENCE-CONTRACT`, `RULE-01-NARRATIVE-ENGINE`)
 
+### 1.1. Hợp đồng Khán giả (`Audience Contract` — truyền xuống Tầng 3, 4, 5)
+<!-- REQUIRED: AUDIENCE_CONTRACT -->
+| Trường (`Field`) | Khai báo cụ thể cho tập này |
+| :--- | :--- |
+| **`Target Audience` (từ Layer 0)** | [Domestic-VN / International-EN / Bilingual — dẫn chiếu `00_PROJECT_CONSTITUTION.md`] |
+| **`Primary Viewer`** | [Nhóm khán giả ưu tiên nhất của tập cụ thể này] |
+| **`Channel Familiarity`** | [`New viewer` / `Returning viewer` / `Unknown`] |
+| **`Subject Familiarity`** | [`Beginner` / `General knowledge` / `Specialist` / `Mixed` — *lưu ý: người xem mới (cold viewer) không đồng nghĩa với zero knowledge*] |
+| **`Language Accessibility`** | [`Native speaker` / `International English (ESL-friendly)` / `Mixed` — quy tắc thuật ngữ & tên riêng] |
+| **`Discovery Context`** | [`Home` / `Suggested` / `Search` / `Shorts feed` / `Undetermined`] |
+| **`Viewer Intent`** | [Lý do dự kiến khiến họ muốn bấm xem và theo dõi hết] |
+| **`Prior Knowledge Floor & Ceiling`** | **Tối thiểu được phép giả định:** [...] · **Trần chuyên sâu phù hợp:** [...] |
+| **`Cultural Sensitivity / Perspective`** | [Tránh mặc định góc nhìn Mỹ/Âu cho `International-EN` hoặc mặc định biết sẵn mọi bối cảnh cho `Domestic-VN`] |
+| **`Standalone Requirement`** | [Tự hiểu được 100% khi chưa xem tập khác hay không?] |
+| **`Assumption Status`** | [`Verified` / `Plausible` / `Unknown`] |
+
+### 1.2. Bảy Câu hỏi Sàng lọc Chủ đề (`Screening Questions`)
 <!-- REQUIRED: SEVEN_SCREENING_QUESTIONS -->
-1. **Điểm neo cụ thể (Concrete Anchor):** [Hiện vật, nhân vật, tài liệu hay thời khắc lịch sử cụ thể nào neo giữ chủ đề?]
-2. **Nghịch lý trung tâm 3 vế (Central Paradox — `RULE-01-PARADOX`):**
-   - *Niềm tin mặc định của khán giả (Default Viewer Belief):* [Người xem phổ thông đang mặc định tin gì hoặc thấy gì khi lướt qua?]
-   - *Sự thật phá vỡ (Verified Disruption):* [Dữ kiện có nguồn `SRC-n` / `F-n` nào bẻ gãy niềm tin đó?]
-   - *Khoảng trống căng thẳng (Tension Gap):* [Câu hỏi duy nhất buộc người xem phải ở lại tìm lời giải?]
-3. **Câu hỏi cốt lõi (Central Question):** [Câu hỏi duy nhất mà cả tập phim kiên trì theo đuổi và tìm kiếm lời giải?]
-4. **Khả thi về chứng cứ & Bản quyền (Evidence Feasibility):** [Đã xác định đủ nguồn sơ cấp/thứ cấp đáng tin cậy và nguồn ảnh/tư liệu hợp lệ chưa?]
-5. **Sức hút Click & Giữ chân (Audience Click + Retention Stakes):** [Long 16:9: điều gì khiến họ bấm vào giữa 10 thumbnail khác? Short 9:16: điều gì chặn cú vuốt qua trong 0–15 giây đầu?]
-6. **Thông điệp đọng lại (Takeaway Insight):** [Nhận thức mới nào về con người và thời đại còn lại sau khi giải mã nghịch lý?]
-7. **Kết luận Định dạng & Biên giới Phạm vi (Format Fit Verdict & Layer 0 Scope):**
-   - *Format Fit:* [`SHORT-ONLY` (1 nghịch lý, 1 cú lật) / `LONG-FIT` (≥ 3 tầng nhân quả/nút thắt) / `DUAL-SPLIT` (nêu rõ góc tách riêng giữa Short và Long)]
-   - *Scope Layer 0:* [Đối chiếu đúng các mã `[SCOPE-*]` khai báo trong `00_PROJECT_CONSTITUTION.md` của ngách đang làm]
+1. **Điểm neo cụ thể (Concrete Anchor):** [Hiện vật, nhân vật, tài liệu, cơ chế hay sự kiện cụ thể nào neo giữ chủ đề? Dẫn `PRE-SRC-xx` nếu đã kiểm sơ bộ]
+2. **Cơ chế Dẫn chuyện & Điểm xuất phát Khán giả (`Narrative Engine` — `RULE-01-NARRATIVE-ENGINE`):**
+   - *Cơ chế dẫn chuyện chọn lọc (công cụ biên tập, cho phép Hybrid):* [`Cognitive Contradiction` / `Historical Mystery` / `Object Discovery` / `Human Conflict` / `Transformation` / `Hidden Mechanism` / `Historical Journey` / `Comparative Discovery` / `Consequence & Stakes` / `Survival & Preservation` / `Hybrid: ...`]
+   - *Trạng thái điểm xuất phát khán giả (`Audience Starting Point`):* [`OBSERVED` / `EVIDENCE-SUPPORTED` / `PLAUSIBLE` / `UNKNOWN` / `NO PRIOR MODEL`]
+   - *Cấu trúc tò mò (không bịa niềm tin giả định):*
+     - Nếu `NO PRIOR MODEL` hoặc không chọn nghịch lý: `Observable Anchor` → `Verified Discovery / Mechanism` → `Curiosity Gap`
+     - Nếu chọn `Cognitive Contradiction`: `Audience Starting Point` → `Verified Disruption (kèm PRE-SRC-xx)` → `Tension Gap`
+3. **Câu hỏi cốt lõi (`Central Question`):** [Câu hỏi duy nhất mà bằng chứng cần trả lời xuyên suốt tập phim]
+4. **Sơ bộ Chứng cứ & Bản quyền (`Evidence & Rights Summary`):** [Tóm tắt từ Bảng §2: nguồn cốt lõi đã đọc trực tiếp chưa, còn lỗ hổng gì, có blocker bản quyền đỏ nào không]
+5. **Sức hút Đúng Định dạng & Giá trị Người xem (`Format-Matched Pull & Viewer Value`):**
+   - *Theo đúng `Format Fit` đã chọn (không bắt buộc đánh giá định dạng không sử dụng):*
+     - Nếu `LONG-FIT`: Title, Thumbnail, cam kết xem và `0:00–0:30` opening.
+     - Nếu `SHORT-ONLY`: `0–3 s` độ rõ khung hình đầu, khả năng chống quẹt (`0–15 s`) và payoff ngắn.
+     - Nếu `DUAL-SPLIT`: Tách riêng hai lời hứa nội dung giữa Short và Long.
+   - *Giá trị Người xem (`Viewer Value`):* **Click Promise:** [...] · **Viewing Value:** [...] · **Payoff Value:** [...] · **Memory Value:** [...] · **Channel Value:** [...]
+6. **Thông điệp đọng lại cụ thể (`Takeaway Insight`):** [1–2 câu nhận thức cụ thể, được bằng chứng hỗ trợ và dễ nhớ — không viết câu triết lý chung chung]
+7. **Kết luận Định dạng, Thời lượng Tự nhiên & Phạm vi Layer 0:**
+   - *Format Fit:* [`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`]
+   - *`ESTIMATED_NATURAL_RUNTIME` (`Provisional until Layer 4–5`):* [`~60–110 s` / `~7–9 min` / `~10–12 min`...] · *`Padding Risk`:* [`LOW` / `MEDIUM` / `HIGH`] (dựa trên chiều sâu tự nhiên, mật độ bằng chứng và độ đa dạng hình ảnh — không độn cho đủ phút)
+   - *Scope Layer 0:* [Đối chiếu đúng các mã `[SCOPE-*]` và `[RED-*]` khai báo trong `00_PROJECT_CONSTITUTION.md` của ngách]
 
 ---
 
-## 2. Đóng gói Thử nghiệm & Kiểm thử Sức hút Click (Packaging Stress-Test — `RULE-01-PACKAGING-STRESS-TEST`)
+## 2. Sổ Bằng chứng Sơ bộ & Khả thi Thị giác – Sản xuất (`RULE-01-PRELIMINARY-EVIDENCE`, `RULE-01-FORMAT-AND-PRODUCTION`)
+
+### 2.1. Sổ Bằng chứng Sơ bộ (`Preliminary Evidence Ledger` — chuyển giao `PRE-SRC-xx -> SRC-nnn` sang Tầng 2)
+<!-- REQUIRED: PRELIMINARY_EVIDENCE_LEDGER -->
+| Mã nguồn sơ bộ | Đường dẫn / Định danh (`URL / Locator`) | Loại nguồn | Mức tiếp cận (`Access Status`) | Mệnh đề được hỗ trợ (`Supported Claim`) | Độ mạnh (`Direct / Indirect / Contextual`) | Giới hạn đã biết (`Known Limitation`) | Khoảng trống cho Tầng 2 (`Research Gap`) |
+| :--- | :--- | :--- | :---: | :--- | :---: | :--- | :--- |
+| `PRE-SRC-01` | [URL / Mã hồ sơ bảo tàng / DOI đã đọc trực tiếp] | [Museum / Archive / Paper / Tech doc] | [Full / Partial / Metadata] | [Chính xác mệnh đề nào] | [Direct] | [Điều nguồn KHÔNG chứng minh] | [Tầng 2 cần đọc/kiểm gì thêm] |
+| `PRE-SRC-02` | [...] | [...] | [...] | [...] | [...] | [...] | [...] |
+
+- **Phân định trạng thái hiện tại:** `Verified Observations` (`[...]`) · `Provisional Narrative Hypothesis` (`[...]`) · `Unknowns` (`[...]`). *(Tuyệt đối không gọi search snippet hay tóm tắt AI là Verified.)*
+
+### 2.2. Đánh giá Khả thi Hình ảnh Cấp Chiến lược (`Visual Feasibility`)
+| Hạng mục | Đánh giá sơ bộ (không viết shot list hay áp đặt animation lên Tầng 3) |
+| :--- | :--- |
+| **Hero Visual & Availability** | [Hình ảnh trung tâm là gì; đã kiểm tồn tại thật chưa hay mới là giả thuyết?] |
+| **Primary / Comparative / Contextual Visuals** | [Ảnh chứng cứ trực tiếp, ảnh đối chứng, ảnh bối cảnh có sẵn đến đâu?] |
+| **Visual Diversity / Repetition / Resolution Risks** | [Khả năng giữ đa dạng khung hình, nguy cơ lặp hình hoặc ảnh độ phân giải thấp] |
+| **Rights Risk & Public vs Commercial Distinction** | [Phân biệt ảnh xem được trên web với quyền dùng kiếm tiền YouTube; điểm cần Tầng 2 xác minh quyền] |
+| **Reconstruction / AI Illustration Dependency** | [Mức phụ thuộc vào sơ đồ `T4`/`T5` hoặc cảnh quay thật; tuân thủ cấm `T7`] |
+| **Missing Critical Assets** | [Tư liệu hình ảnh bắt buộc nhưng chưa tìm thấy (nếu có)] |
+| **Visual Feasibility Verdict** | [`VISUAL-RICH` / `VISUAL-ADEQUATE` / `VISUAL-POOR` / `VISUAL-UNKNOWN` / `VISUAL-BLOCKED`] *(Ghi `VISUAL-UNKNOWN` nếu chưa đủ dữ liệu; không coi "chưa tìm thấy" là không tồn tại)* |
+
+---
+
+## 3. Đóng gói Thử nghiệm (`PACKAGING-CANDIDATE` — `RULE-01-PACKAGING-AND-VALUE`)
 
 <!-- REQUIRED: PACKAGING_STRESS_TEST -->
-| Phương án Đóng gói | Tiêu đề thử nghiệm (`≤ 55` ký tự, không thuật ngữ hàn lâm) | Số ký tự | Ý tưởng Hình ảnh (`Thumbnail 16:9` hoặc `0–3 s Visual Hook 9:16`) | Kiểm tra `[RED-*]` (không clickbait bịa đặt) |
-| :--- | :--- | :---: | :--- | :---: |
-| **Phương án Đóng gói A** | [Working Title A] | [n] | [Khung hình / tương phản thị giác cụ thể] | [Pass / Fail] |
-| **Phương án Đóng gói B** | [Working Title B] | [n] | [Khung hình / tương phản thị giác khác biệt] | [Pass / Fail] |
+- **Trạng thái đóng gói:** `PACKAGING-CANDIDATE` *(Chờ Tầng 2 kiểm tương thích bằng chứng → `PACKAGING-EVIDENCE-COMPATIBLE`; khóa phiên bản hiện tại ở Tầng 3/`HG-1` → `PACKAGING-LOCKED`)*
+- **Độ tin cậy dự báo hiệu quả (`Performance Confidence`):** `Unvalidated` *(Mọi nhận định sức hút là `EDITORIAL ESTIMATE` cho tới khi có `AUDIENCE EVIDENCE` / analytics thực tế)*
 
-- **Kết luận Format Fit (`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`):** [Chọn 1 giá trị và giải thích ngắn gọn số lớp nhân quả / cú lật]
+| Phương án Đóng gói | Tiêu đề ứng viên (ưu tiên `≤ 55` ký tự; ghi rõ lý do nếu vượt hoặc giữ thuật ngữ) | Số ký tự | Lời hứa nội dung thực tế (`Factual Promise`) | Ý tưởng Hình ảnh (`Thumbnail 16:9` hoặc `0–3 s Visual Hook 9:16`) | Kiểm tra `[RED-*]` |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| **Phương án A** | [Candidate Title A] | [n] | [Video thực sự phải chứng minh/giải thích điều gì] | [Khung hình / tương phản thị giác cụ thể] | [Pass / Revise] |
+| **Phương án B** | [Candidate Title B] | [n] | [Lời hứa nội dung cụ thể] | [Khung hình khác biệt] | [Pass / Revise] |
 
 ---
 
-## 3. Góc nhìn Biên tập & So sánh Phương án Tiếp cận (Editorial Angles & Trade-offs)
+## 4. So sánh Góc Tiếp cận & Độ Phức tạp Sản xuất (`RULE-01-TRADE-OFF`)
 
 <!-- REQUIRED: ANGLE_COMPARISON_TABLE -->
-- **Góc tiếp cận được chọn:** [Lăng kính kể chuyện chính và điểm khác biệt so với các video phổ thông]
-- **Thông điệp đọng lại (Takeaway Insight):** [Điều khán giả nhận ra sau khi xem xong]
+- **Góc tiếp cận được chọn:** [Lăng kính kể chuyện chính và lý do nổi trội]
+- **Thông điệp đọng lại cụ thể (`Takeaway Insight`):** [Khẳng định cụ thể, bám bằng chứng, dễ nhớ]
 
-### Bảng So sánh Các Phương án Tiếp cận (Editorial Angles Trade-off Table)
+| Phương án | Lăng kính & Cơ chế dẫn chuyện | Sức hút & Độ sâu (`Audience Appeal / Narrative`) | Tin cậy Bằng chứng & Hình/Quyền (`Evidence / Visual / Rights`) | Độ khó Nghiên cứu, Sản xuất & Rủi ro Sửa lại (`LOW/MED/HIGH/UNKNOWN`) | Tiềm năng Lâu bền & Hợp kênh (`Evergreen / Channel Fit`) | Quyết định |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: |
+| **Phương án A** | [...] | [...] | [...] | Research: [...] · Prod: [...] · Revision: [...] | [...] | ⚪ Loại |
+| **Phương án B** | [...] | [...] | [...] | Research: [...] · Prod: [...] · Revision: [...] | [...] | 🟢 **Chọn** |
 
-| Phương án tiếp cận | Lăng kính khai thác chính | Ưu điểm (Pros) | Nhược điểm & Rủi ro (Cons / Risks) | Quyết định & Lý do lựa chọn |
-| :--- | :--- | :--- | :--- | :--- |
-| **Phương án A** | [Mô tả lăng kính A] | [Sức hút, độ sâu...] | [Rủi ro lan man / hẹp bằng chứng...] | ⚪ Loại bỏ |
-| **Phương án B** (Chọn) | [Mô tả lăng kính B] | [Tập trung cao, nghịch lý sắc, hợp Format Fit...] | [Yêu cầu tư liệu...] | 🟢 **Được chọn:** [Lý do chọn vượt trội] |
-| **Phương án C** (Dự phòng) | [Mô tả lăng kính C] | [Kịch tính hóa cao...] | [Rủi ro chứng cứ / lệch định dạng...] | ⚪ Dự phòng |
-
----
-
-## 4. Khán giả Mục tiêu & Giải mã Điểm mù (Audience Calibration — `RULE-01-AUDIENCE-CALIBRATION`)
-
-<!-- REQUIRED: TARGET_AUDIENCE -->
-- **Khán giả mục tiêu (khớp Layer 0):** [Mô tả nhóm khán giả chính của ngách]
-- **Lý do quan tâm hôm nay (Stakes):** [Tại sao chủ đề này chạm đúng mối quan tâm của tệp khán giả đó?]
-
-### 4.1. Bảng Điểm mù Kiến thức / Văn hóa theo Tệp Khán giả Đã chọn (3–5 mục)
-
-| Điểm mù của tệp khán giả mục tiêu | Cách khán giả dễ hiểu nhầm hoặc bỏ qua | Chiến lược giải mã ở mức ý tưởng (không viết lời thoại) |
-| :--- | :--- | :--- |
-| [Điểm mù 1] | [Hiểu nhầm / định kiến] | [Hướng giải mã trực quan hoặc cầu nối nhận thức] |
-| [Điểm mù 2] | [Hiểu nhầm / quá tải khái niệm] | [Hướng đơn giản hóa theo chức năng / bối cảnh] |
-| [Điểm mù 3] | [Khoảng trống bối cảnh] | [Điểm neo chứng cứ / so sánh quen thuộc với tệp khán giả] |
+*(Lưu ý `D-141`: `Production Complexity` dùng để Owner cân đối ưu tiên đầu tư giữa các đề tài, không dùng để tự ý cấm tầm nhìn đạo diễn ở Tầng 3.)*
 
 ---
 
-## 5. Biên giới Nội dung & Chống trùng lặp Series (Scope Boundaries & Series Anti-Overlap)
+## 5. Phạm vi Biên tập, Bằng chứng Trái chiều & Chống Trùng lặp Series (`RULE-01-RAZOR-AND-COUNTER`, `RULE-01-SERIES-BOUNDARY`)
 
 <!-- REQUIRED: SCOPE_BOUNDARIES -->
-<!-- RULE: Chỉ áp dụng các mã [SCOPE-*] khai báo trong 00_PROJECT_CONSTITUTION.md của ngách. Không viết lời dẫn, shot list hay bố cục end-screen ở Tầng 1. -->
-- **Tập trung vào (In-Scope — 3 đến 5 trụ cột):**
-  1. [Trụ cột 1 phục vụ trực tiếp Tension Gap]
+- **Tập trung vào (`In-Scope`):**
+  1. [Trụ cột 1 phục vụ trực tiếp Central Question]
   2. [Trụ cột 2]
   3. [Trụ cột 3]
-- **Loại trừ (Out-of-Scope — Lưỡi dao Biên tập):** [Các tuyến phụ, chi tiết ngoài lề, mốc thời gian ngoài `[SCOPE-*]` bị cắt bỏ]
-- **Ma trận Chống trùng lặp Series (`[RULE-01-SERIES-BOUNDARY]`):** [Ghi `N/A — Tập độc lập`, hoặc lập bảng tách ranh giới Tập $N-1$ / Tập $N$ / Tập $N+1$ và phần tư liệu chưa dùng từ Tập $N-1$]
+- **Loại trừ (`Out-of-Scope` — chi tiết ngoài lề không làm thay đổi câu trả lời):** [...]
+- **Bối cảnh Bắt buộc (`Required Context` — cần giữ để tránh hiểu sai bằng chứng):** [...]
+- **Bằng chứng Trái chiều Bắt buộc (`Mandatory Counter-Evidence` — dữ kiện thách thức, giới hạn hoặc làm phức tạp góc nhìn ưu tiên; CẤM đẩy sang Out-of-Scope):** [...]
+- **Chống trùng lặp Series (`[RULE-01-SERIES-BOUNDARY]`):** [`N/A — Standalone` / Hoặc bảng tách ranh giới `Ep N-1` / `Ep N` / `Ep N+1`, phần dữ kiện tái sử dụng hợp lệ và bối cảnh tối thiểu cần giữ để tập này xem độc lập]
 
 ---
 
-## 6. Rà soát Khớp nối Cổng QG-1 (Evaluation Matrix — 1:1 Rule Binding)
+## 6. Hợp đồng Bàn giao Nghiên cứu sang Tầng 2 (`Research Handoff Contract` — `RULE-01-HANDOFF-AND-GATE`)
+
+<!-- REQUIRED: RESEARCH_HANDOFF_CONTRACT -->
+| Hạng mục Bàn giao | Nội dung ràng buộc cho Tầng 2 (`WORKFLOW_02`) |
+| :--- | :--- |
+| **`CENTRAL QUESTION`** | [Câu hỏi trung tâm bằng chứng phải trả lời] |
+| **`WORKING NARRATIVE HYPOTHESIS`** | [Giả thuyết dẫn chuyện đang cân nhắc — Tầng 2 có quyền bác bỏ] |
+| **`VERIFIED OBSERVATIONS` & `PRE-SRC` MAP** | [Các điểm đã đọc trực tiếp từ `PRE-SRC-01..nn` để kế thừa sang `SRC-nnn`] |
+| **`ESSENTIAL CLAIMS`** | [Những mệnh đề bắt buộc phải có nguồn vững thì hướng tiếp cận này mới đứng vững] |
+| **`OPEN QUESTIONS` & `ALTERNATIVE EXPLANATIONS`** | [Những ẩn số cần tìm và các cách giải thích cạnh tranh bắt buộc phải điều tra] |
+| **`DISCONFIRMATION CRITERIA` (Tiêu chí Phản chứng)** | [Bằng chứng nào nếu tìm thấy sẽ bác bỏ hoặc buộc đổi góc tiếp cận / Packaging ở Tầng 1?] |
+| **`MINIMUM VISUAL & RIGHTS REQUIREMENTS`** | [Những chứng cứ hình ảnh tối thiểu cần có và điều kiện bản quyền phải xác minh] |
+| **`OUT-OF-SCOPE` (Nhánh tránh sa đà)** | [Các nhánh nghiên cứu lan man không phục vụ câu hỏi trung tâm] |
+| **`RESEARCH BUDGET` & `STOP CONDITIONS`** | **Ngân sách nghiên cứu được phép:** [...] · **Điều kiện dừng (`Stop`):** Đủ nguồn đa chiều trả lời `Central Question` và kiểm xong `Disconfirmation Criteria` (đo bằng độ trả lời câu hỏi, không đếm số tài liệu) |
+| **`ESCALATION CONDITIONS` & `REVERSE-SYNC TRIGGERS`** | **Điều kiện hỏi lại Owner (`Escalation`):** [...] · **Kích hoạt quay về Tầng 1 (`Reverse-Sync`):** [Phát hiện bác bỏ câu hỏi/angle, thiếu quyền ảnh thiết yếu, hoặc đổi `Format Fit`] |
+
+---
+
+## 7. Đánh giá Cổng `QG-1` (`Group A / B / C` & Trạng thái Đa trị)
 
 <!-- REQUIRED: QG1_EVALUATION_CHECKLIST -->
-- [ ] `[QG1-CRIT-1]` (`[RULE-01-PARADOX]`, `[RULE-01-SCREENING]`): All 7 screening questions complete; Central Paradox uses the strict 3-part schema (`Default Viewer Belief` → `Verified Disruption` → `Tension Gap`) with a real cold-viewer belief (not academic-only).
-- [ ] `[QG1-CRIT-2]` (`[RULE-01-PACKAGING-STRESS-TEST]`): 2 packaging concepts pass (`Working Title <= 55 chars` + concrete Visual Hook / Thumbnail), Format Fit Verdict explicitly declared (`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`), and zero `[RED-*]` clickbait/fabrication breach.
-- [ ] `[QG1-CRIT-3]` (`[RULE-01-TRADE-OFF]`): Trade-off table compares `>= 2` genuinely distinct angles with selection rationale.
-- [ ] `[QG1-CRIT-4]` (`[RULE-01-RAZOR]`, `[RULE-01-SEPARATION]`): `3–5` In-Scope pillars and explicit Out-of-Scope cuts separated cleanly; zero narration lines, shot lists, or end-screen layouts leaked into Layer 1.
-- [ ] `[QG1-CRIT-5]` (`[RULE-01-SCOPE-BINDING]`, `[RULE-01-AUDIENCE-CALIBRATION]`): Niche `rules/` linked and niche deliverables/gates listed; full compliance with Layer 0 `[RED-*]`, `[ED-PRIN-*]`, and `[SCOPE-*]`; `3–5` blind spots calibrated strictly to the Layer 0 `[TARGET_AUDIENCE]`.
-- [ ] `[QG1-CRIT-6]` (`[RULE-01-SERIES-BOUNDARY]`): If Series Ep $N \ge 2$, Episode $N-1$ audited and Anti-Overlap Matrix separates Ep $N-1$ / $N$ / $N+1$ (else explicitly marked `N/A — Standalone`).
+| Mã tiêu chí | Nhóm | Trạng thái (`PASS / CONDITIONAL / UNVERIFIED / REVISE / HOLD / FAIL`) | Bằng chứng & Lập luận (`Evidence & Reasoning`) | Rủi ro còn mở (`Unresolved Risk`) | Hành động bắt buộc & Tầng phụ trách |
+| :--- | :---: | :---: | :--- | :--- | :--- |
+| `[QG1-CRIT-01]` Layer 0 Binding & Precedence | A | [Status] | [...] | [...] | [...] |
+| `[QG1-CRIT-02]` Audience Contract & Starting Point | A/B | [Status] | [...] | [...] | [...] |
+| `[QG1-CRIT-03]` Narrative Engine (No Forced Paradox) | B | [Status] | [...] | [...] | [...] |
+| `[QG1-CRIT-04]` Preliminary Evidence & Assumptions | A/C | [Status] | [...] | [...] | [...] |
+| `[QG1-CRIT-05]` Angle Trade-off & Complexity | B | [Status] | [...] | [...] | [...] |
+| `[QG1-CRIT-06]` Packaging Candidate, Value & Takeaway | B/C | [Status] | [...] | [...] | [...] |
+| `[QG1-CRIT-07]` Format Fit, Visual & Rights Feasibility | B/C | [Status] | [...] | [...] | [...] |
+| `[QG1-CRIT-08]` Scope, Counter-Evidence & Series | A/B | [Status] | [...] | [...] | [...] |
+| `[QG1-CRIT-09]` Research Handoff, Separation & Gate | A/C | [Status] | [...] | [...] | [...] |
+
+- **Quyết định Cổng `QG-1` (`Gate Verdict`):** [`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT`]
+- **Điều kiện bắt buộc (nếu `CONDITIONAL PASS` — CẤM qua Tầng 3 khi chưa giải quyết):**
+  - *Chưa giải quyết:* [...] · *Tầng chịu trách nhiệm:* [`Layer 2`] · *Bằng chứng cần thu:* [...] · *Tiêu chí hoàn thành:* [...] · *Hành động nếu không đạt:* [`PIVOT` / `REJECT` / quay về `QG-1`]

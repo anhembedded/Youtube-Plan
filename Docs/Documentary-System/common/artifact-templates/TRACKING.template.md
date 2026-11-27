@@ -9,11 +9,11 @@
 
 ## 1. Tiến độ Cấp Đề tài Dùng chung (Cổng QG-0 đến QG-2)
 
-| Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (PASS / REVISE / BLOCKED) | Ngày hoàn thành | Ghi chú & Biên bản |
+| Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`) | Ngày hoàn thành | Ghi chú & Biên bản |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | `topic-pool/Topic-Pool.md` | Biên tập | 🟢 PASS | {{DATE}} | Đã duyệt đề tài |
-| **QG-1** | Định hướng Biên tập | `01_EDITORIAL_DIRECTION.md` | Biên kịch | ⚪ Pending | — | Chờ lập định hướng |
-| **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | ⚪ Pending | — | Chờ kiểm tra nguồn |
+| **QG-1** | Định hướng Biên tập | `01_EDITORIAL_DIRECTION.md` | Biên kịch | ⚪ Pending | — | Chờ lập định hướng (ghi rõ điều kiện nếu `CONDITIONAL PASS`) |
+| **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | ⚪ Pending | — | Chờ kiểm tra nguồn & đóng điều kiện `QG-1` (nếu có) |
 
 ---
 
@@ -32,7 +32,7 @@
 
 ## 3. Quy tắc Vận hành Cổng & Cơ chế Reset khi Quay lui (Backtrack)
 
-1. **Nguyên tắc Reset bắt buộc:** Khi phát hiện lỗi phải quay lui (Backtrack) về Cổng $k$, toàn bộ các cổng phía sau ($> k$) của biến thể đó (kể cả các cổng Human Gate đã duyệt trước đó) **tự động bị hủy hiệu lực và chuyển về trạng thái `🟡 Cần duyệt lại (Needs Re-approval)`**.
+1. **Nguyên tắc Reset bắt buộc (khi có thay đổi nội dung trọng yếu):** Khi phát hiện lỗi hoặc thay đổi trọng yếu (*material change*: câu hỏi trung tâm, `Narrative Engine`, mệnh đề cốt lõi, `Format Fit`, phạm vi hoặc lời hứa `Packaging`) phải quay lui (Backtrack) về Cổng $k$, các cổng phía sau bị ảnh hưởng trực tiếp (kể cả các cổng Human Gate đã duyệt trước đó) **tự động bị hủy hiệu lực và chuyển về trạng thái `🟡 Cần duyệt lại (Needs Re-approval)`** theo phạm vi tái thẩm định (`REVALIDATION_SCOPE`). *Lưu ý Migration (`D-161`): không tự động hủy hiệu lực video cũ chỉ vì biểu mẫu thêm trường siêu dữ liệu, và không chạy lại toàn bộ dây chuyền cho chỉnh sửa `Marketing-only` giữ nguyên lời hứa nội dung.*
 2. **Kỷ luật bảo vệ thời gian Owner (D-053):** Owner chỉ duyệt `HG-2` sau khi Báo cáo phản biện 5 vai ở Tầng 7 (`QG-7`) đã chấm `PASS` (sạch lỗi dữ kiện, không vi phạm bản quyền).
 
 ---

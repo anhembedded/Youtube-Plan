@@ -20,8 +20,8 @@ Build a complete, gate-ready `02_SOURCE_DOSSIER.md` and local `Evidence/` archiv
 - audit visual rights (Open License vs. Owner Clearance Required), classify `T1`–`T6` (ban `T7`), and verify **Platform Readiness & Visual Density Coverage** for the target format.
 
 ## INPUTS (read & bind before acting)
-1. `01_EDITORIAL_DIRECTION.md` (passed `QG-1`): Central Question, 3-part Central Paradox, **Format Fit Verdict** (`SHORT-ONLY` / `LONG-FIT` / `DUAL-SPLIT`), In-Scope and Out-of-Scope.
-2. **Niche Layer 0 rules (Precedence: Niche Layer 0 > this prompt):**
+1. `01_EDITORIAL_DIRECTION.md` (`PASS` or `CONDITIONAL PASS` at `QG-1`): `Audience Contract`, `Narrative Engine`, `Central Question`, `Preliminary Evidence Ledger` (`PRE-SRC-xx`), `PACKAGING-CANDIDATE` concepts, **Format Fit Verdict**, In/Out-of-Scope + `Required Context` + `Mandatory Counter-Evidence`, and the **`Research Handoff Contract`** (`Disconfirmation Criteria`, `Research Budget`, `Stop/Escalation Conditions`, plus any mandatory `CONDITIONAL PASS` conditions).
+2. **Niche Layer 0 rules (Precedence: System Rules & Layer 0 > this prompt):**
    - `00_PROJECT_CONSTITUTION.md` — bind `[RED-*]` red lines and autonomy boundaries.
    - `01_EDITORIAL_RULES.md` — bind `[ED-PRIN-*]` and `[BAN-*]` rules.
    - `02_EVIDENCE_RULES.md` — bind niche-specific source-balance, rights, and per-video file handoff rules.
@@ -65,8 +65,11 @@ Every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-2)`.
 8. **[RULE-02-MULTI-SOURCE-BALANCE] ANTI-SINGLE-SOURCE DEPENDENCY (DYNAMIC LAYER 0 BINDING).**
    Never rely on a single secondary report for contested claims (`[ED-PRIN-*]`). Cross-check across `>= 2` independent sources and balance perspectives according to the active niche's Layer 0 rules (`01_EDITORIAL_RULES.md` & `02_EVIDENCE_RULES.md` — e.g., primary institutional records + local/indigenous archives where required by the niche). Scale source modality depth to the locked **Format Research Profile** (`Short` vs. `Long`).
 
-9. **[RULE-02-REVERSE-SYNC] REVERSE-ENRICHMENT SYNC TO LAYER 1.**
-   Whenever Layer 2 research uncovers primary records or visual assets that negate, sharpen, or shift the Concrete Anchor, 3-part Central Paradox, Format Fit, or Scope Boundaries, immediately synchronize `01_EDITORIAL_DIRECTION.md` before closing `QG-2`.
+9. **[RULE-02-REVERSE-SYNC] REVERSE-ENRICHMENT SYNC, PACKAGING COMPATIBILITY & `PRE-SRC` INHERITANCE.**
+   - Inherit and map `01_EDITORIAL_DIRECTION.md`'s `PRE-SRC-xx` leads directly into official `SRC-nnn` entries (`PRE-SRC-01 -> SRC-nnn`) without maintaining two parallel source systems.
+   - Operate strictly within Layer 1's `Research Budget` and `Research Stop Conditions` (completeness is judged by answering `Central Question` and testing `Disconfirmation Criteria` + `Mandatory Counter-Evidence`, NOT by collecting an arbitrary volume of documents); trigger `Escalation Conditions` when Owner authorization is needed to expand scope/effort.
+   - Verify whether collected evidence supports Layer 1's `PACKAGING-CANDIDATE` concepts (**`PACKAGING-EVIDENCE-COMPATIBLE`**) and resolve all mandatory `QG-1 CONDITIONAL PASS` conditions assigned to Layer 2 (cannot advance to Layer 3 while unresolved).
+   - Whenever Layer 2 research triggers `Disconfirmation Criteria` or uncovers primary records/visual assets that negate, sharpen, or shift the Concrete Anchor, Central Question, Narrative Engine, Packaging factual promise, Format Fit, or Scope Boundaries, immediately synchronize `01_EDITORIAL_DIRECTION.md` (bumping `ARTIFACT_VERSION`) before closing `QG-2`.
 
 10. **[RULE-02-SEPARATION] TRUTH & FUEL ONLY — ZERO NARRATION PROSE.**
     Classify truth levels and extract raw quotes/contrasts only. NEVER draft voice-over sentences or prescribe Layer 5 narrative syntax at Layer 2.
@@ -74,11 +77,11 @@ Every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-2)`.
 ## FORMAT RESEARCH PROFILES (Lock ONE from `01_EDITORIAL_DIRECTION.md` before collecting)
 Declare `ACTIVE_RESEARCH_PROFILE` at the top of `02_SOURCE_DOSSIER.md` and obey its budget:
 - **`IF SHORT-ONLY / Short (9:16 · 60–130 s)` *(IGNORE Long density targets)*:**
-  - **Claim Budget:** Target **`6–12` high-impact claims (`F/I/H/U`)** directly serving the 3-part Paradox. Stop collecting tangential background facts that won't fit a 90-second script.
+  - **Claim Budget:** Target **`6–12` high-impact claims (`F/I/H/U`)** directly answering the `Central Question` and `Narrative Engine`. Stop collecting tangential background facts that won't fit a short script.
   - **Visual Density & Framing:** Target **`4–8` verified visual assets (`T1–T6`)**, including `1–2` unmistakable high-res (`>= 1080px` width) hero visuals capable of `9:16` vertical macro crop for the `0–3 s` hook.
-- **`IF LONG-FIT / Long (16:9 · 10–12 min)` *(IGNORE Short cap)*:**
-  - **Claim Budget:** Target multi-layered evidence supporting `>= 3` escalating causal turns/Acts, cross-checked across multiple modalities per niche `02_EVIDENCE_RULES.md`.
-  - **Visual Density & Framing:** Target **`>= 25–40` distinct cleared visual assets (`T1–T6`)** (or explicitly specify the ratio of `T4-EXPLANATORY` maps/diagrams and `T5-RECONSTRUCTION` sequences required to cover archival gaps without static slideshow loops).
+- **`IF LONG-FIT / Long (16:9 · natural runtime)` *(IGNORE Short cap)*:**
+  - **Claim Budget:** Target multi-layered evidence answering the `Central Question`, `Mandatory Counter-Evidence`, and `Disconfirmation Criteria` within Layer 1's `Research Budget`, cross-checked across multiple modalities per niche `02_EVIDENCE_RULES.md`.
+  - **Visual Density & Framing:** Target cleared visual assets (`T1–T6`, typically `25–40+` for `8–12 min` or scaled proportionally to `ESTIMATED_NATURAL_RUNTIME`) or explicitly specify the ratio of `T4-EXPLANATORY` maps/diagrams and `T5-RECONSTRUCTION` sequences required to cover archival gaps without static slideshow loops.
 - **`IF DUAL-SPLIT`:** Meet the `Long` research profile and tag the `6–12` claim / `4–8` `9:16 crop-safe` hero-asset subset reserved for the companion `Short`.
 
 ## PROCEDURE
@@ -111,7 +114,7 @@ Every test ID must evaluate to PASS with cited counts/IDs (never rubber-stamp):
 - [ ] `[QG2-CRIT-3]` (`[RULE-02-LOCAL-STORE]`): Every key source archived locally in `Evidence/` or locked with a permanent identifier.
 - [ ] `[QG2-CRIT-4]` (`[RULE-02-STORYTELLING-FUEL]`): Every `I-n` carries a `<= 5-word` Spoken Attribution Alias, and Sub-table 2.1 extracts verbatim witness/primary quotes + concrete physical/visual contrasts to support `[RED-03]` downstream.
 - [ ] `[QG2-CRIT-5]` (`[RULE-02-RIGHTS-GATE]`, `[RULE-02-VISUAL-CLASSES]`): Visual Table maps `T1`–`T6` (`0` `T7`), flags any `🔴` restricted items for Owner decision, records Platform Readiness (resolution, `9:16` vs `16:9` framing, clean clip spans), and states the Visual Coverage Verdict for the target format.
-- [ ] `[QG2-CRIT-6]` (`[RULE-02-REVERSE-SYNC]`, `[RULE-02-SEPARATION]`): Layer 1 Reverse-Sync verified (`01_EDITORIAL_DIRECTION.md` updated if anchor/paradox/scope shifted) and zero voice-over narration drafted in the dossier.
+- [ ] `[QG2-CRIT-6]` (`[RULE-02-REVERSE-SYNC]`, `[RULE-02-SEPARATION]`): `PRE-SRC-xx` leads inherited/mapped to `SRC-nnn`; `Disconfirmation Criteria` & `PACKAGING-EVIDENCE-COMPATIBLE` verified; mandatory `QG-1 CONDITIONAL PASS` conditions resolved (cannot advance to Layer 3 if open); Layer 1 Reverse-Sync executed if anchor/question/engine/scope shifted; zero voice-over narration drafted in the dossier.
 - [ ] `[QG2-CRIT-7]` (`Niche-Specific Handoff Binding`): Additional per-video handoff rules in the active niche's `02_EVIDENCE_RULES.md` verified (or explicitly marked `N/A — Standard Niche Archive`).
 
 ## SELF-CHECK (answer yes or no; fix every "no")
@@ -122,6 +125,6 @@ Every test ID must evaluate to PASS with cited counts/IDs (never rubber-stamp):
 5. Is the dossier completely free of drafted narration lines and foreign-niche rules?
 
 ## HANDOFF & BACKTRACK
-- **Forward:** at `QG-2` Process 1 is complete; hand `02_SOURCE_DOSSIER.md` to Process 2, starting at Layer 3 (`WORKFLOW_03_DOCUMENTARY_DIRECTING.md`).
-- **If** collected evidence negates the Central Paradox **or uncovers primary sources that shift the concrete anchor, paradox, format fit, or scope boundaries** → execute `[RULE-02-REVERSE-SYNC]` to update `01_EDITORIAL_DIRECTION.md` before advancing to Layer 3.
-- **If** visual coverage shows a severe `[VISUAL-GAP]` that cannot be bridged by `T4-EXPLANATORY` / `T5-RECONSTRUCTION` graphics → pivot the angle at Layer 1 or drop the topic before entering Layer 3.
+- **Forward:** at `QG-2` Process 1 is complete ONLY if any mandatory `QG-1 CONDITIONAL PASS` conditions are resolved and packaging is marked `PACKAGING-EVIDENCE-COMPATIBLE`; hand `02_SOURCE_DOSSIER.md` to Process 2, starting at Layer 3 (`WORKFLOW_03_DOCUMENTARY_DIRECTING.md`).
+- **If** collected evidence triggers `Disconfirmation Criteria`, contradicts `PACKAGING-CANDIDATE`, or uncovers primary sources that shift the concrete anchor, Central Question, Narrative Engine, format fit, or scope boundaries → execute `[RULE-02-REVERSE-SYNC]` to update `01_EDITORIAL_DIRECTION.md` before advancing to Layer 3.
+- **If** visual coverage shows a severe `[VISUAL-GAP]` or unmet `QG-1` condition that cannot be bridged by `T4-EXPLANATORY` / `T5-RECONSTRUCTION` graphics → pivot the angle at Layer 1 (`PIVOT`) or drop the topic (`REJECT`) before entering Layer 3.

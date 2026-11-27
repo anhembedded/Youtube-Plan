@@ -31,7 +31,7 @@ Mỗi hồ sơ `02_SOURCE_DOSSIER.md` phải khóa `ACTIVE_RESEARCH_PROFILE` t�
 
 | Tham số Nghiên cứu | Profile A: Short `9:16` (`60–130 s`) | Profile B: Long `16:9` (`8–12 phút`) |
 | :--- | :--- | :--- |
-| **Định mức mệnh đề (`F/I/H/U`)** | **`6–12` mệnh đề** tập trung thẳng vào nghịch lý 3 vế; dừng thu thập chi tiết rìa. | Đa tầng nhân quả phục vụ `≥ 3` chặng chuyển/nút thắt, đối chiếu đa phương. |
+| **Định mức mệnh đề (`F/I/H/U`)** | **`6–12` mệnh đề** tập trung thẳng vào `Central Question` & `Narrative Engine`; dừng thu thập chi tiết rìa. | Bằng chứng đa tầng trả lời `Central Question` & `Mandatory Counter-Evidence` trong `Research Budget`, đối chiếu đa phương. |
 | **Định mức tư liệu hình (`T1–T6`)** | **`4–8` tư liệu sạch**, gồm `1–2` hình chủ đạo `>= 1080 px` cắt được khung dọc `9:16` cho `0–3 s`. | **`≥ 25–40` tư liệu sạch** (hoặc khai báo rõ tỷ lệ `T4-EXPLANATORY` / `T5-RECONSTRUCTION` bù khoảng trống lưu trữ). |
 
 *(Nếu dự án là `DUAL-SPLIT`: đạt định mức `Long` và gắn thẻ riêng tập con `6–12` mệnh đề + `4–8` hình `9:16` cho bản `Short`).*

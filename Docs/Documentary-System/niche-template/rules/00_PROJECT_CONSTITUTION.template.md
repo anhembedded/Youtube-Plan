@@ -16,7 +16,23 @@
 
 ---
 
-## 1. Sứ mệnh & Mục đích Tồn tại (Mission & Purpose)
+## 1. Cơ chế Ràng buộc & Thứ tự Ưu tiên (`Precedence Engine`)
+
+| Cấp | Văn bản | Vai trò & Hiệu lực |
+| :---: | :--- | :--- |
+| **1** | **Quy chuẩn nền tảng, pháp lý, toàn vẹn sự thật & bản quyền (`.agents/rules/constitution.md`, `[RED-*]`)** | Bắt buộc toàn dự án; không chỉ thị nào được vượt quyền. |
+| **2** | **Chuẩn biên tập, bằng chứng & cổng chất lượng cấp dự án (`D-160`, `D-161`, `QUALITY_GATES`)** | Ràng buộc thống nhất giữa các ngách. |
+| **3** | **Tầng 0 — Luật ngách (`00_PROJECT_CONSTITUTION.md`..`03_STYLE_GUIDE.md`)** | Phạm vi, bản sắc và giọng điệu riêng của ngách `{{NICHE_ID}}`. |
+| **4** | **Quy trình tầng hiện tại (`WORKFLOW_01`..`WORKFLOW_08`)** | Quy tắc thao tác của từng tầng. |
+| **5** | **Quyết định riêng của từng video (`V/DECISIONS.md`)** | Điều chỉnh cục bộ đã được Owner duyệt. |
+| **6** | **Khuyến nghị mặc định (`DEFAULTS`)** | Hướng dẫn nghề có thể linh hoạt theo lý giải. |
+
+- `[PREC-01]` Khi phát hiện xung đột quy tắc, **cấm tự ý chọn quy tắc thuận tiện hơn**; phải ghi rõ mã quy tắc và mức ảnh hưởng.
+- `[PREC-02]` Nếu xung đột chạm tới phạm vi, độ chính xác dữ kiện hoặc bản quyền, đặt trạng thái **`HOLD`** và lập Decision Record trình Owner quyết định.
+
+---
+
+## 2. Sứ mệnh & Mục đích Tồn tại (Mission & Purpose)
 - **Sứ mệnh cốt lõi:** [Ngách này ra đời để giải quyết khao khát tri thức hoặc cảm xúc gì của khán giả?]
 - **Giá trị khác biệt:** [Tại sao khán giả chọn xem kênh này thay vì các nguồn nội dung khác?]
 

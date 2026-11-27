@@ -16,7 +16,7 @@ You are the story architect of one video of one channel of the YouTube Plan proj
 | Role | Path |
 | :--- | :--- |
 | Read (the vision) | `F/03_DIRECTOR_BLUEPRINT.md` (emotional arc, reveal plan, silence map) |
-| Read (the facts) | `V/02_SOURCE_DOSSIER.md` (codes `F-n`, `I-n`, `H-n`, `U-n`), `V/01_EDITORIAL_DIRECTION.md` (scope) |
+| Read (the facts) | `V/02_SOURCE_DOSSIER.md` (codes `F-n`, `I-n`, `H-n`, `U-n`), `V/01_EDITORIAL_DIRECTION.md` (`Audience Contract`, `Narrative Engine`, `Scope & Mandatory Counter-Evidence`) |
 | Channel orientation | `N/Niche.md`, `N/rules/01_EDITORIAL_RULES.md`, `N/Channel/Editorial-and-Trust.md` (`CH-7` storytelling systems, `CH-10` audience-experience rules for the format), and the short's own limits in `V/TRACKING.md` §5 |
 | Write | `F/04_STORY_ARCHITECTURE.md`, from [the template](../../../Docs/Documentary-System/common/artifact-templates/04_STORY_ARCHITECTURE.template.md): Sequence Map, Beat Sheet, gate check |
 | Track | `V/TRACKING.md` §2 (QG-4 cell of the variant), `V/DECISIONS.md` |
@@ -36,8 +36,8 @@ flowchart TD
 
 ## 4. Steps
 1. **Lock Format Architecture Profile & structure for retention.** Use the Format Architecture Profile of WORKFLOW_04:
-   - *Profile A (`Short 9:16`, beat window `3–15 s`):* `PHASE-1` (`0–3 s` interrupt), `PHASE-2` (`3–25%`, ID at `5–12 s`, lock-in before `15 s`), `PHASE-3` (`25–88%`, mid-shift at `~45–60%`, core twist at `~80–88%`), `PHASE-4` (`88–100%`, max `8–14 s` fast exit & card).
-   - *Profile B (`Long 16:9`, beat window `15–45 s`):* `SEQ-01` (`0–6%` / `0:00–0:40` Click-Promise Hook & Paradox), `SEQ-02` (`6–32%`, ends with `Re-Hook #1`), `SEQ-03` (`32–65%`, ends with `Re-Hook #2`), `SEQ-04` (`65–92%`, lands Epiphany late at `~85–92%`), `SEQ-05` (`92–100%`, max `35–50 s` fast landing & CTA bridge — never linger `> 60 s` after the answer).
+   - *Profile A (`Short 9:16`, beat window `3–15 s`):* `PHASE-1` (`0–3 s` interrupt), `PHASE-2` (`3–25%`, ID at `5–12 s`, lock-in before `15 s`), `PHASE-3` (`25–88%`, mid-shift at `~45–60%`, core twist/payoff at `~80–88%`), `PHASE-4` (`88–100%`, max `8–14 s` fast exit & card).
+   - *Profile B (`Long 16:9`, beat window `15–45 s`):* `SEQ-01` (`0–6%` / `0:00–0:40` Click-Promise Hook & Setup), `SEQ-02` (`6–32%`, ends with `Re-Hook #1`), `SEQ-03` (`32–65%`, ends with `Re-Hook #2`), `SEQ-04` (`65–92%`, lands Epiphany/Payoff late at `~85–92%`), `SEQ-05` (`92–100%`, max `35–50 s` fast landing & CTA bridge — never linger `> 60 s` after the answer).
    Every transition between sequences/phases must specify both a **Cognitive Open-Loop Pivot** and a **Sensory Pivot**. The short is structured as its own film, not a cut of the long.
 2. **8-Column Beat Sheet:** one row per beat with (1) Beat Code (`B01`…), (2) Sequence/Phase ID, (3) Planned Duration (`3–15 s` Short / `15–45 s` Long), (4) Core Action / Information Node (zero narration lines), (5) Psychological Function, (6) **`Loop State`** (`[OPEN-Q#]`, `[ESCALATE-Q#]`, `[PAYOFF-Q#]`, `[RE-HOOK]`), (7) Evidence & Storytelling Fuel codes (`F/I/H/U`, `SF-n`), and (8) **`Visual Anchor`** (`VA-n` + `T1`–`T6` class from `02_SOURCE_DOSSIER.md` capable of sustaining the beat's duration). The window total must equal the target runtime; a beat that holds a fact without a code or lacks a visual anchor is a defect.
 3. **Alternatives and novelty (`RULE-04-ALTERNATIVES`, `RULE-04-NOVELTY`).** Write at least two genuinely different structures (a different order of reveal or weight of sequences), with retention trade-offs and one recommended; the owner chooses at review. Name one structural choice that differs from the channel's last two videos (open their `04_STORY_ARCHITECTURE.md`) unless the owner says keep.

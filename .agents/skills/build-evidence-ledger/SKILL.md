@@ -15,7 +15,7 @@ You are the evidence lead of one video of the YouTube Plan project (Constitution
 ## 2. Paths (N = `Docs/Niches/<niche>/`, V = `N/Videos/<video>/`)
 | Role | Path |
 | :--- | :--- |
-| Read | `V/01_EDITORIAL_DIRECTION.md` (question, paradox, In-Scope, Out-of-Scope), `N/rules/00` and `N/rules/02` |
+| Read | `V/01_EDITORIAL_DIRECTION.md` (`Audience Contract`, `Narrative Engine`, `PRE-SRC-xx`, `PACKAGING-CANDIDATE`, `Scope & Mandatory Counter-Evidence`, `Research Handoff Contract`), `N/rules/00` and `N/rules/02` |
 | Source register of the niche | `N/Sources.md` (`SRC-n`, shared by the videos) |
 | Saved sources (PDF, saved pages) | `N/Evidence/` (one folder for the niche; reuse a source already saved) |
 | Write | `V/02_SOURCE_DOSSIER.md`, from [the template](../../../Docs/Documentary-System/common/artifact-templates/02_SOURCE_DOSSIER.template.md): Part 1 sources, Part 2 ledger `F-n`/`I-n`/`H-n`/`U-n`, Part 3 rights (picture register `VA-n`) |
@@ -39,7 +39,7 @@ flowchart TD
 ```
 
 ## 4. Steps
-1. **Lock Format Research Profile & collect sources of every kind.** Read `V/01_EDITORIAL_DIRECTION.md` (lock `SHORT-ONLY` `6–12` claims / `4–8` visuals vs. `LONG-FIT` multi-turn / `25–40` visuals vs. `DUAL-SPLIT`) and the active niche's `02_EVIDENCE_RULES.md`. Follow WORKFLOW_02 Step 0–2 and search each kind below for every In-Scope aspect, scaling modality depth to the locked Format Research Profile and enforcing `[RULE-02-MULTI-SOURCE-BALANCE]` as defined by the niche's Layer 0 rules (never relying on a single secondary report for contested claims). Register each source in `N/Sources.md` with its `SRC-n`; record in the dossier what it says (page, document number or excerpt), not only the link, and whether it is direct or indirect.
+1. **Lock Format Research Profile & collect sources within `Research Budget`.** Read `V/01_EDITORIAL_DIRECTION.md` (lock `SHORT-ONLY` `6–12` claims / `4–8` visuals vs. `LONG-FIT` per `Research Budget` & natural runtime vs. `DUAL-SPLIT`, plus `Research Handoff Contract`, `Disconfirmation Criteria`, and any `QG-1 CONDITIONAL PASS` conditions) and the active niche's `02_EVIDENCE_RULES.md`. Follow WORKFLOW_02 Step 0–2: inherit and map `PRE-SRC-xx -> SRC-nnn` directly without maintaining two parallel source lists, obey `Research Stop Conditions` (completeness = answering `Central Question` & testing `Disconfirmation Criteria` + `Mandatory Counter-Evidence`), and enforce `[RULE-02-MULTI-SOURCE-BALANCE]`. Register each source in `N/Sources.md` with its `SRC-n`; record in the dossier what it says (page, document number or excerpt), not only the link, and whether it is direct or indirect.
 
    | Kind | Examples | Goes to |
    | :--- | :--- | :--- |
@@ -61,4 +61,4 @@ flowchart TD
 
 ## 6. Reporting & Handoff
 - Report the verdict first: facts per level, sources saved, `Tier C` items waiting for the owner, claims left unclear.
-- Next layer: `design-director-blueprint`. Evidence that negates the paradox returns to `set-editorial-direction` (apply the reset rule of `V/TRACKING.md` §3 and log it in §4); whenever new Layer 2 sources sharpen, shift or enrich the concrete anchor, central paradox, angle or scope boundaries, synchronize `V/01_EDITORIAL_DIRECTION.md` before closing `QG-2` (`[RULE-02-REVERSE-SYNC]`).
+- Next layer: `design-director-blueprint` (ONLY after `PACKAGING-EVIDENCE-COMPATIBLE` is confirmed and 100% of mandatory `QG-1 CONDITIONAL PASS` conditions are closed). Evidence hitting `Disconfirmation Criteria` or contradicting `PACKAGING-CANDIDATE` returns to `set-editorial-direction` (apply the scoped reset rule of `V/TRACKING.md` §3 and log it in §4); whenever new Layer 2 sources sharpen, shift or enrich the concrete anchor, Central Question, Narrative Engine, Packaging promise, or scope boundaries, synchronize `V/01_EDITORIAL_DIRECTION.md` before closing `QG-2` (`[RULE-02-REVERSE-SYNC]`).

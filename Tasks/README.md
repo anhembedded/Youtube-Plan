@@ -59,3 +59,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-008](backlog/TASK-008_open-strategic-hamlet-video.md) | Tập 1 đã viết lại storyboard cả tập; chờ dựng đoạn giữa để review. | P2 | 🟡 In progress |
 | [TASK-009](backlog/TASK-009_ai-narration-delivery-cues.md) | System prompt Tầng 5 dùng chung quy định sắc thái, nhịp nghỉ và bản chép cho giọng AI. | P2 | ✅ Done (2026-11-22) |
 | [TASK-010](backlog/TASK-010_strategic-hamlet-episode-2-fence-around-village.md) | Đã qua `QG-7` & `HG-2` (`VD-07`), mở Tầng 8. Chờ file giọng EN & `.srt` từ Owner để dựng `VP-015_en`. | P2 | 🟡 In progress |
+| [TASK-011](backlog/TASK-011_p2-series-ledger-cost-and-analytics-feedback.md) | Mở rộng P2 cho hệ thống 3×8 sau pilot: `SERIES_CONTENT_LEDGER`, theo dõi chi phí sản xuất và vòng lặp Analytics về Tầng 0–1 (`D-161`). | P2 | 🔵 Backlog |

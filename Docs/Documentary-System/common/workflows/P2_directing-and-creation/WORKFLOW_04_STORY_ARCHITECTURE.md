@@ -19,7 +19,7 @@ Convert the modules, Retention Checkpoints, and silence map of `03_DIRECTOR_BLUE
 ## INPUTS (read & bind before acting)
 1. `[format]/03_DIRECTOR_BLUEPRINT.md` (formally approved by Owner at `🔴 HG-1` / `QG-3`): `ACTIVE_DIRECTING_PROFILE`, Packaging-to-Opening Bridge, Retention Checkpoint Table, visual grammar, and format-safe Silence Map.
 2. `02_SOURCE_DOSSIER.md` (passed `QG-2`): frozen ledger `F-n`, `I-n`, `H-n`, `U-n`, **Sub-table 2.1 Storytelling Fuel (`SF-n`)**, and cleared visual assets (`VA-n`, `T1`–`T6`).
-3. `01_EDITORIAL_DIRECTION.md` (passed `QG-1`): 3-part Central Paradox, Packaging Hook, Format Fit Verdict, and Layer 0 `[SCOPE_BOUNDARIES]`.
+3. `01_EDITORIAL_DIRECTION.md` (passed `QG-1`): **`Audience Contract`**, **`Narrative Engine`**, Packaging Promise (`PACKAGING-LOCKED` at `HG-1`), Format Fit Verdict, `Required Context` + `Mandatory Counter-Evidence`, and Layer 0 `[SCOPE_BOUNDARIES]`.
 
 ## HARD RULES
 Rule types: every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-4)`. Craft guidance lives under `DEFAULTS`; to depart from a default, offer the alternative at the gate and let the Owner choose.
@@ -50,13 +50,13 @@ Rule types: every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-
 Declare `ACTIVE_ARCHITECTURE_PROFILE` at the top of `04_STORY_ARCHITECTURE.md`:
 
 ### Profile A: `IF Short (9:16 · 60–130 s)` — 4 Compression Phases *(Beat window: `3–15 s`)*
-- **`PHASE-1` Visual & Paradox Interrupt (`0–3 s`, 1 beat of `3–5 s`):** Immediate visual/material contradiction on screen; zero museum-label/encyclopedia ID.
-- **`PHASE-2` ID & Lock-In Context (`3–25%`, ID lands at `5–12 s`):** Identify subject concisely, lock in the driving `Tension Gap` (`[OPEN-Q1]`) before `15 s`, and begin progressive context unlock.
-- **`PHASE-3` Evidence Turns & Late Reversal (`25–88%`):** Surface concrete clues, execute a mandatory **Mid-Video Directional Shift (`~45–60%`, `[RE-HOOK]`)**, expose evidence limits (`U-n`/`H-n`), and land the core twist/epiphany late (`~80–88%`, `[PAYOFF-Q1]`) with at most `1` strategic pause (`0.8–1.5 s`).
+- **`PHASE-1` Visual & Curiosity Interrupt (`0–3 s`, 1 beat of `3–5 s`):** Immediate visual/material anomaly or curiosity trigger on screen; zero museum-label/encyclopedia ID.
+- **`PHASE-2` ID & Lock-In Context (`3–25%`, ID lands at `5–12 s`):** Identify subject concisely, lock in the driving `Curiosity Gap` / `Central Question` (`[OPEN-Q1]`) before `15 s`, and begin progressive context unlock.
+- **`PHASE-3` Evidence Turns & Late Reversal (`25–88%`):** Surface concrete clues, execute a mandatory **Mid-Video Directional Shift (`~45–60%`, `[RE-HOOK]`)**, expose evidence limits (`U-n`/`H-n`), and land the core twist/payoff late (`~80–88%`, `[PAYOFF-Q1]`) with at most `1` strategic pause (`0.8–1.5 s`).
 - **`PHASE-4` Punch Exit & Profile Card (`88–100%` | max `8–14 s`):** One-line takeaway/open discussion question + `3–4 s` archival profile card. Exit sharp to protect Completion Rate.
 
-### Profile B: `IF Long (16:9 · 10–12 min)` — 5 Retention-Calibrated Sequences *(Beat window: `15–45 s`)*
-- **`SEQ-01` Click-Promise Hook & Paradox (`0–6%` | `0:00–0:40`):** Immediately validate Layer 1's Working Title & Thumbnail, expose the concrete anchor and 3-part Paradox, and open `[OPEN-Q1]`. Zero slow throat-clearing exposition.
+### Profile B: `IF Long (16:9 · natural runtime)` — 5 Retention-Calibrated Sequences *(Beat window: `15–45 s`)*
+- **`SEQ-01` Click-Promise Hook & Setup (`0–6%` | `0:00–0:40`):** Immediately validate the locked Title & Thumbnail promise, expose the concrete anchor + `Narrative Engine` hook, and open `[OPEN-Q1]`. Zero slow throat-clearing exposition.
 - **`SEQ-02` Investigation & First Turn (`6–32%`):** Uncover primary context and physical evidence; end with **Re-Hook #1 (`[RE-HOOK-1]`)** — a complication that invalidates the obvious explanation before closing `Q1`.
 - **`SEQ-03` Escalation, System & Cost (`32–65%`):** Deepen tension, human/structural dilemma, and multi-source friction; end with **Re-Hook #2 (`[RE-HOOK-2]`)** pointing directly toward the final unlock.
 - **`SEQ-04` Climax & Delayed Epiphany (`65–92%`):** Build to peak contradiction and land the central Cognitive Epiphany **late (`~85–92%`, `[PAYOFF-Q1]`)** so audience retention stays locked through the final minute.

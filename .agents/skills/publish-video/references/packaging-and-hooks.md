@@ -12,7 +12,7 @@ Reference guide for `.agents/skills/publish-video/SKILL.md` on crafting high-con
 
 ### The Title & Thumbnail Synergy Rule
 - **The Thumbnail raises a provocative question or impossible visual paradox:** Max 3 to 4 words. Large, bold, high contrast. (e.g. `IT NEVER HAPPENED.`)
-- **The Title provides context, stakes, and concrete intrigue:** **`<= 55` characters for Shorts** (target `38–52` chars so mobile UI never cuts it mid-thought after 45–50 chars) and **`< 60` characters for 16:9**.
+- **The Title provides context, stakes, and concrete intrigue:** Prefer concise titles targeting **`<= 55` characters for Shorts** (`38–52` chars avoids mobile UI truncation after 45–50 chars) and **`< 60` characters for 16:9**, allowing justified exceptions when extra wording improves clarity, factual precision, or search intent.
 - **The Golden Rule:** Never repeat the title text on the thumbnail image. Redundancy wastes 50% of your click-through real estate.
 
 ### Title & Copy Hygiene (Anti-AI Cliché, Evidence & Mobile Limits)
@@ -91,7 +91,7 @@ Before submitting titles and packaging for owner review:
 - [ ] **Not Informational Only & No AI Clichés:** Does the title raise real intrigue in natural human language without ChatGPT formulas (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, em-dash splits)?
 - [ ] **Logic & Evidence Accurate:** Zero temporal/causal mismatches and zero noun inflation past the source record?
 - [ ] **No Thumbnail Duplication:** Is the thumbnail text different from the title?
-- [ ] **Mobile Length Safe (`<= 55` Shorts / `< 60` Long):** Can mobile viewers read the whole Shorts title without 45–50 char truncation (`...`)?
+- [ ] **Mobile Length Target (`<= 55` Shorts / `< 60` Long, justified exceptions allowed):** Can mobile viewers read the whole Shorts title without 45–50 char truncation (`...`), or is any longer wording justified for clarity/precision?
 - [ ] **Public Copy Scrubbed:** Grammar verified and all `[SRC-nnn]` / internal IDs stripped from copy-paste blocks?
 - [ ] **Safe Zone Verified:** Is the 9:16 thumbnail text entirely within the 20%–65% vertical window?
 - [ ] **Brand Palette Checked:** Are colors strictly confined to Aged Paper, Charcoal, Battlefield Bronze, and Archival Red?

@@ -43,7 +43,7 @@ Mọi dữ kiện đưa vào hồ sơ `02_SOURCE_DOSSIER.md` và kịch bản ng
 
 | Tham số Nghiên cứu | Short-form `9:16` (`60–120 giây`) | Long-form `16:9` (`8–15 phút`) |
 | :--- | :--- | :--- |
-| **Số lượng mệnh đề cốt lõi (`F/I/H`)** | **`6–12` mệnh đề** tập trung hoàn toàn vào 1 nghịch lý vật chất và 1 Insight trung tâm (tránh nhồi quá nhiều dữ kiện làm nghẹt kịch bản 2 phút). | **`20–35` mệnh đề** phủ đủ 5 phân đoạn (`Surface`, `Context` đa tầng, kỹ nghệ chế tác, so sánh lịch sử, `Insight`). |
+| **Số lượng mệnh đề cốt lõi (`F/I/H`)** | **`6–12` mệnh đề** tập trung vào `Central Question`, `Narrative Engine` và 1 `Insight` trung tâm cụ thể (tránh nhồi quá nhiều dữ kiện làm nghẹt kịch bản ngắn). | **`20–35` mệnh đề** (hoặc tỷ lệ theo thời lượng tự nhiên) phủ đủ `Surface`, `Context` đa tầng, đối chứng, và `Insight`. |
 | **Định mức Tư liệu Hình ảnh (`Visual Assets`)** | **`4–8` ảnh độ phân giải cao** của hiện vật chính (toàn cảnh + các góc phóng cận macro mặt trước/mặt sau/chi tiết) + `1–2` bản đồ hoặc ảnh bối cảnh bổ trợ. | **`25–40+` tư liệu hình ảnh** (đa góc chụp hiện vật chính, hiện vật đồng đại để đối chiếu, bản đồ lịch sử, tranh vẽ/bản khắc thời kỳ đó). |
 | **Cột `Platform Readiness` (Kiểm độ phân giải)** | Ảnh hiện vật chính bắt buộc đạt chiều ngắn **`>= 1080 px`** (khuyến nghị `>= 2000 px`) để khi dựng dọc `9:16` (`1080×1920`) và thực hiện `Macro Push-in` không bị vỡ hạt (`LOW-RES`). | Ảnh đạt chuẩn ngang `16:9` (`>= 1920×1080 px`); tranh cuộn dài cần bản scan gốc siêu phân giải để lia máy liên tục (`AX-12`). |
 
