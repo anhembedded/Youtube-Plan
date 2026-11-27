@@ -23,7 +23,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en`)** | 🟢 PASS (`HG-1` · `VD-03`) | 🟢 PASS *(`VD-06` · `23` Beats = `8:11`)* | 🟢 PASS *(`1,023` từ · `0 REVIEW` · sạch `Critical/Editorial`)* | 🟢 PASS *(`77` shots · `VA-27b/c` kugo + `15 s` End-Screen)* | 🟢 PASS *(Vòng 7 · `0` lỗi mở)* | 🟡 Cần duyệt lại *(Chờ Owner)* | ⚪ Chờ duyệt lại `HG-2` *(giữ `D-159` Option A)* | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 PASS (`HG-1` · `VD-03`) | 🟢 PASS *(`VD-06` · `23` Beats = `8:11`)* | 🟢 PASS *(`1,023` từ · `0 REVIEW` · sạch `Critical/Editorial`)* | 🟢 PASS *(`77` shots · `VA-27b/c` kugo + `15 s` End-Screen)* | 🟢 PASS *(Vòng 7 · `0` lỗi mở)* | 🟢 PASS *(Owner duyệt `2026-11-27`: `"duyen."`)* | 🟡 Đang chuẩn bị `VP-022_en` *(chờ file giọng đọc `05b` từ Owner · giữ `D-159` Option A)* | ⚪ Pending |
 | **Biến thể khác (`short/*`, `long/vi`)** | ⚪ N/A (`LONG-FIT`, `VD-01`) | — | — | — | — | — | — | — |
 
 ---

@@ -1,6 +1,6 @@
 # TẦNG 7 · BÁO CÁO PHẢN BIỆN ĐỘC LẬP 5 VAI — `long/en` (`Vòng 7 · Rev 3 + Critical/Editorial Calibration`)
 
-> **Trạng thái cổng `QG-7`:** `🟢 PASS (Sau chỉnh sửa Critical/Editorial mục tiêu)` · **Cổng kế tiếp:** `🔴 HG-2 — Chờ Owner duyệt lại` *(theo cơ chế Reset `TRACKING.md` §3)*
+> **Trạng thái cổng `QG-7`:** `🟢 PASS (Sau chỉnh sửa Critical/Editorial mục tiêu)` · **Cổng kế tiếp:** `🟢 HG-2 ĐÃ DUYỆT (Owner, 2026-11-27)` $\rightarrow$ Mở khóa **Tầng 8 (`validate-production`)** *(chờ file giọng đọc từ Chủ dự án)*
 > **Phạm vi & Giai đoạn kiểm tra (`[RULE-07-IDEA-LEVEL]`):** Kiểm tra ở **Giai đoạn Ý tưởng (Idea stage — trước khi thu âm `TTS` và trước khi dựng `.mp4` với `vidkit`)**. Các điểm thuộc giai đoạn sau (tốc độ đọc thực tế trên file `.mp3` thật, độ lệch cue từng giây trên thanh waveform, tọa độ hộp highlight/crop cuối trong `scenes.json`, safe-zone cắt pixel khi render) được ghi rõ **`chờ giọng`** hoặc **`chờ dựng`** và **không** phải blocker của `QG-7`.
 > **Tuyên bố tính độc lập (`review-preproduction/SKILL.md` §1):** Phiên phúc kiểm đóng mũ **QA / Policy Reviewer** (Hiến pháp §1), đối chiếu lại gói đã chỉnh sửa (`05_SCRIPT.md`, `05b_VOICE_PRODUCTION.md`, `06_VISUAL_STORYBOARD.md`, `Publish-Pack.md`, đồ họa `VA-20..22`, tư liệu lưu trữ *Shōsō-in kugo* `VA-27/27b/27c`, `77` ảnh `preview/Sxx_preview.jpg`, `preview_motion_82s.mp4`, trang HTML `06_VISUAL_STORYBOARD_review.html`) cùng toàn bộ kết quả chạy công cụ sau lần sửa cuối. *(Lưu ý minh bạch: kiểm tra độc lập về vai trò, tiêu chuẩn và bằng chứng trên đĩa, thực hiện trên cùng hệ thống mô hình AI; quyền phê duyệt `🔴 HG-2` thuộc tuyệt đối về Chủ dự án Nathan Tran.)*
 
@@ -63,6 +63,6 @@
 
 ---
 
-## 🔴 CHỐT CỔNG CON NGƯỜI `HG-2` — CHỜ OWNER DUYỆT LẠI
+## 🟢 CHỐT CỔNG CON NGƯỜI `HG-2` — OWNER ĐÃ DUYỆT (`2026-11-27`)
 
-- [ ] **Owner (`Nathan Tran`) duyệt Gói Tiền kỳ đã chỉnh sửa `Critical/Editorial`:** Xác nhận đồng ý kịch bản `05_SCRIPT.md` (`1,023` từ · `90` câu · `8:11` · `0 REVIEW`), ảnh tư liệu **Shōsō-in *kugo* (`VA-27b/27c`, 1900 `PD`)**, đồ họa `VA-20..22` sạch chữ nội bộ, trang [`06_VISUAL_STORYBOARD_review.html`](en/06_VISUAL_STORYBOARD_review.html) và [`preview_motion_82s.mp4`](en/preview/preview_motion_82s.mp4) để mở khóa Tầng 8 (`validate-production`).
+- [x] **Owner (`Nathan Tran`) duyệt Gói Tiền kỳ đã chỉnh sửa `Critical/Editorial`:** Đã duyệt tại chat (`"duyen."`, `2026-11-27`) cho kịch bản `05_SCRIPT.md` (`1,023` từ · `90` câu · `8:11` · `0 REVIEW`), ảnh tư liệu **Shōsō-in *kugo* (`VA-27b/27c`, 1900 `PD`)**, đồ họa `VA-20..22` sạch chữ nội bộ, trang [`06_VISUAL_STORYBOARD_review.html`](en/06_VISUAL_STORYBOARD_review.html) và [`preview_motion_82s.mp4`](en/preview/preview_motion_82s.mp4) để mở khóa Tầng 8 (`validate-production`).

@@ -24,7 +24,7 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Tệp nguồn & Giọng:** `Nichalia Schwartz` (Eleven v4, 3 Track A/B/C sạch trong `05b_VOICE_PRODUCTION.md`, `1,061` từ @ `138 WPM`, ghép bằng `vidkit video-retime` đúng ranh giới 2 khoảng lặng).
+- **Tệp nguồn & Giọng:** `Nichalia Schwartz` (Eleven v4, 3 Track A/B/C sạch trong `05b_VOICE_PRODUCTION.md`, `1,023` từ @ `138 WPM`, ghép bằng `vidkit video-retime` đúng ranh giới 2 khoảng lặng).
 - **Mức âm lượng mục tiêu:** `-14 dB` đến `-12 dB` True Peak (cắt trầm `< 80 Hz`, de-ess nhẹ, ưu tiên rõ phụ âm trên loa điện thoại).
 - **Sidechain Ducking:** `BGM` dùng nền chuẩn `bed_default_db: 6.0` (`[D-156]` / `pack.json`) khi trộn tự động dưới `VO` (`chờ dựng` tinh chỉnh `LUFS`).
 

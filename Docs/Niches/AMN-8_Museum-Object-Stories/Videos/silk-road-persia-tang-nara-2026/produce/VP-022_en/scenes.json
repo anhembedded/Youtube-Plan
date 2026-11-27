@@ -1,0 +1,3280 @@
+{
+  "schema": 1,
+  "lang": "en",
+  "tail": 3.5,
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.45
+  },
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -2.0
+  },
+  "music_below_db": 6.0,
+  "sound_levels": {
+    "SFX-01": -18,
+    "SFX-02": -22,
+    "SFX-03": -28,
+    "SFX-05": -20,
+    "SFX-06": -20,
+    "SFX-08": -24
+  },
+  "pictures": {
+    "VA-01": "VA-01_cma-1949.158-mask-front.jpg",
+    "VA-01a0": "VA-01alt0_cma-1949.158-mask.jpg",
+    "VA-01a1": "VA-01alt1_cma-1949.158-mask.jpg",
+    "VA-01a2": "VA-01alt2_cma-1949.158-mask.jpg",
+    "VA-01a4": "VA-01alt4_cma-1949.158-mask.jpg",
+    "VA-01a5": "VA-01alt5_cma-1949.158-mask.jpg",
+    "VA-02": "VA-02_cma-1951.396-stem-cup.jpg",
+    "VA-02b": "VA-02b_cma-1951.396-stem-cup-alt.jpg",
+    "VA-03": "VA-03_cma-1931.450-harpist.jpg",
+    "VA-03b": "VA-03b_cma-1931.450-harpist-alt.jpg",
+    "VA-04": "VA-04_cma-1967.147-camel.jpg",
+    "VA-04b": "VA-04b_cma-1967.147-camel-alt.jpg",
+    "VA-05": "VA-05_cma-1955.295-horse.jpg",
+    "VA-05b": "VA-05b_cma-1955.295-horse-alt.jpg",
+    "VA-05c": "VA-05c_cma-1955.295-horse-alt.jpg",
+    "VA-06": "VA-06_cma-1962.150-sasanian-dish-hormizd.jpg",
+    "VA-08": "VA-08_cma-1961.200-sasanian-hunt-pitcher.jpg",
+    "VA-09": "VA-09_cma-1964.41-sasanian-horse-vessel.jpg",
+    "VA-10": "VA-10_cma-1959.124-sogdian-hunter-roundels.jpg",
+    "VA-11": "VA-11_met-34.33-sasanian-plate-rams.jpg",
+    "VA-12": "VA-12_met-63.152-sasanian-plate-winged-horses.jpg",
+    "VA-13b": "VA-13b_met-23.180.4-7-tang-musicians-group.jpg",
+    "VA-14": "VA-14_met-25.82.4-chinese-musician-harp.jpg",
+    "VA-15": "VA-15_met-23.180.4-tang-musician-lute.jpg",
+    "VA-16b": "VA-16b_met-63.175.1-tang-camel-saddlebags.jpg",
+    "VA-17": "VA-17_met-54.169-tang-horse-rider.jpg",
+    "VA-18": "VA-18_met-51.93-tang-horse-female-rider.jpg",
+    "VA-19a": "VA-19a_silk-road-3zone-overview.png",
+    "VA-19b": "VA-19b_map-mimashi-korea-nara.png",
+    "VA-19c": "VA-19c_map-sasanian-coins-sogdian-hubs.png",
+    "VA-19d": "VA-19d_map-east-china-sea-kentoshi.png",
+    "VA-19e": "VA-19e_map-9c-return-westward-sea.png",
+    "VA-20a": "VA-20a_gigaku-4x-scale-diagram.png",
+    "VA-20b": "VA-20b_taq-e-bostan-harp-anatomy.png",
+    "VA-20c": "VA-20c_5object-scale-lineup.png",
+    "VA-20d": "VA-20d_relay-chain-diagram.png",
+    "VA-20e": "VA-20e_iran-lost-vs-nara-saved.png",
+    "VA-20f": "VA-20f_five-object-anonymous-grid.png",
+    "VA-21a": "VA-21a_timeline-612-720-gigaku.png",
+    "VA-21b": "VA-21b_archive-gap-mask-limits.png",
+    "VA-21c": "VA-21c_timeline-651-sasanian-to-tang.png",
+    "VA-21d": "VA-21d_200-masks-statistics-plate.png",
+    "VA-21e": "VA-21e_timeline-756-shosoin.png",
+    "VA-22": "VA-22_fx21-silent-end-card.png",
+    "VA-22a": "VA-22a_closing-question-card.png",
+    "VA-23": "VA-23_met_1977_683_59_taq_e_bostan_boar_hunt.jpg",
+    "VA-23b": "VA-23b_taq_e_bostan_harp_boats_detail.jpg",
+    "VA-24": "VA-24_shosoin_storehouse_nara_cc0.jpg",
+    "VA-25": "VA-25_cma_1918_470_tang_white_ware_bowl.jpg",
+    "VA-26": "VA-26_cma_1915_304_abbasid_green_splashed_dish.jpg",
+    "VA-27b": "VA-27b_shosoin-kugo-1900-archival.png",
+    "VA-27c": "VA-27c_shosoin-kugo-single-1900.jpg"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "music": {
+        "id": "BGM-01",
+        "below_db": 6.0,
+        "fade": [
+          0.6,
+          1.5
+        ],
+        "from": 0.0,
+        "until": {
+          "scene": "SC-5",
+          "at": "end"
+        }
+      },
+      "cameras": {
+        "c1": {
+          "picture": "VA-01",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1442,
+              "y": 1530,
+              "w": 2538
+            },
+            {
+              "t": {
+                "say": "Its title"
+              },
+              "x": 1442,
+              "y": 1496,
+              "w": 2192
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-01a0",
+          "keys": [
+            {
+              "t": {
+                "say": "Its title"
+              },
+              "x": 1325,
+              "y": 1564,
+              "w": 2593
+            },
+            {
+              "t": {
+                "say": "An actor"
+              },
+              "x": 1556,
+              "y": 1564,
+              "w": 2362
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-01a2",
+          "keys": [
+            {
+              "t": {
+                "say": "An actor"
+              },
+              "x": 1560,
+              "y": 1530,
+              "w": 2558
+            },
+            {
+              "t": "end",
+              "x": 1560,
+              "y": 1564,
+              "w": 2808
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-01",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Its title"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-01a0",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "Its title"
+            },
+            {
+              "say": "An actor"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-01a2",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "An actor"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-01",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "name": "SC-2",
+      "cameras": {
+        "c_map": {
+          "picture": "VA-19a",
+          "keys": [
+            {
+              "t": {
+                "say": "Local workshops"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-01",
+            "VA-02"
+          ],
+          "boxes": [
+            [
+              0,
+              170,
+              2884,
+              3230
+            ],
+            [
+              0,
+              156,
+              3400,
+              2969
+            ]
+          ],
+          "labels": [
+            "Japan · Mask 1949.158",
+            "Tang China · Cup 1951.396"
+          ],
+          "sources": [
+            "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+            "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            0.0,
+            {
+              "say": "Local workshops"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c_map",
+          "picture": "VA-19a",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · Present-day outlines (Natural Earth PD)",
+          "span": [
+            {
+              "say": "Local workshops"
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-06",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "cameras": {
+        "c1": {
+          "picture": "VA-01a4",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1700,
+              "y": 1494,
+              "w": 2992
+            },
+            {
+              "t": {
+                "say": "twenty-eight-centimeter"
+              },
+              "x": 1700,
+              "y": 1494,
+              "w": 2652
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-01a5",
+          "keys": [
+            {
+              "t": {
+                "say": "twenty-eight-centimeter"
+              },
+              "x": 1700,
+              "y": 1431,
+              "w": 2652
+            },
+            {
+              "t": {
+                "say": "Small slits"
+              },
+              "x": 1700,
+              "y": 1431,
+              "w": 3060
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-01a1",
+          "keys": [
+            {
+              "t": {
+                "say": "Small slits"
+              },
+              "x": 1299,
+              "y": 1428,
+              "w": 2136
+            },
+            {
+              "t": {
+                "say": "The mask anchored"
+              },
+              "x": 1588,
+              "y": 1428,
+              "w": 2136
+            }
+          ]
+        },
+        "c4": {
+          "picture": "VA-20a",
+          "keys": [
+            {
+              "t": {
+                "say": "The mask anchored"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-01a4",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "twenty-eight-centimeter"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-01a5",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "twenty-eight-centimeter"
+            },
+            {
+              "say": "Small slits"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-01a1",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "Small slits"
+            },
+            {
+              "say": "The mask anchored"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4",
+          "picture": "VA-20a",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Scale comparison · Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "The mask anchored"
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ]
+    },
+    {
+      "name": "SC-4",
+      "cameras": {
+        "c1": {
+          "picture": "VA-21a",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "In six twelve"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-19b",
+          "keys": [
+            {
+              "t": {
+                "say": "In six twelve"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Later accounts"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-13b",
+          "keys": [
+            {
+              "t": {
+                "say": "Later accounts"
+              },
+              "x": 813,
+              "y": 626,
+              "w": 1471
+            },
+            {
+              "t": {
+                "say": "Flutes, gongs"
+              },
+              "x": 1123,
+              "y": 626,
+              "w": 1471
+            }
+          ]
+        },
+        "c4": {
+          "picture": "VA-01a0",
+          "keys": [
+            {
+              "t": {
+                "say": "Flutes, gongs"
+              },
+              "x": 1440,
+              "y": 1564,
+              "w": 2593
+            },
+            {
+              "t": "end",
+              "x": 1440,
+              "y": 1564,
+              "w": 2305
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-21a",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Historical timeline · Nihon shoki (612 / 720 CE) over CMA 1949.158",
+          "span": [
+            0.0,
+            {
+              "say": "In six twelve"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-19b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · Documented 612 CE record (Natural Earth PD)",
+          "span": [
+            {
+              "say": "In six twelve"
+            },
+            {
+              "say": "Later accounts"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-13b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Metropolitan Museum of Art (23.180.4-.7 · CC0)",
+          "span": [
+            {
+              "say": "Later accounts"
+            },
+            {
+              "say": "Flutes, gongs"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4",
+          "picture": "VA-01a0",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "Flutes, gongs"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-02",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "name": "SC-5",
+      "cameras": {
+        "c1": {
+          "picture": "VA-01a1",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1444,
+              "y": 1360,
+              "w": 2079
+            },
+            {
+              "t": {
+                "say": "Those features"
+              },
+              "x": 1444,
+              "y": 1360,
+              "w": 1790
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-01a2",
+          "keys": [
+            {
+              "t": {
+                "say": "Those features"
+              },
+              "x": 1435,
+              "y": 1496,
+              "w": 2621
+            },
+            {
+              "t": {
+                "say": "Original scripts"
+              },
+              "x": 1685,
+              "y": 1496,
+              "w": 2621
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-21b",
+          "keys": [
+            {
+              "t": {
+                "say": "Original scripts"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "To trace"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c4": {
+          "picture": "VA-19a",
+          "keys": [
+            {
+              "t": {
+                "say": "To trace"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-01a1",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Those features"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-01a2",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "Those features"
+            },
+            {
+              "say": "Original scripts"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-21b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Archival boundaries note · Museum records & lost scripts",
+          "span": [
+            {
+              "say": "Original scripts"
+            },
+            {
+              "say": "To trace"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4",
+          "picture": "VA-19a",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · Present-day outlines (Natural Earth PD)",
+          "span": [
+            {
+              "say": "To trace"
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-02",
+          "at": {
+            "say": "To trace"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SC-6",
+      "music": {
+        "id": "BGM-02",
+        "below_db": 6.0,
+        "fade": [
+          0.6,
+          1.2
+        ],
+        "from": 0.0,
+        "until": {
+          "scene": "SC-8",
+          "at": "end"
+        }
+      },
+      "cameras": {
+        "c1": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1700,
+              "y": 1562,
+              "w": 3128
+            },
+            {
+              "t": {
+                "say": "Hammered early"
+              },
+              "x": 1700,
+              "y": 1562,
+              "w": 2788
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-02b",
+          "keys": [
+            {
+              "t": {
+                "say": "Hammered early"
+              },
+              "x": 1564,
+              "y": 1506,
+              "w": 2924
+            },
+            {
+              "t": {
+                "say": "Cleveland curators"
+              },
+              "x": 1836,
+              "y": 1506,
+              "w": 2720
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": {
+                "say": "Cleveland curators"
+              },
+              "x": 1700,
+              "y": 2062,
+              "w": 2448
+            },
+            {
+              "t": "end",
+              "x": 1700,
+              "y": 1938,
+              "w": 2788
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-02",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Hammered early"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-02b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)",
+          "span": [
+            {
+              "say": "Hammered early"
+            },
+            {
+              "say": "Cleveland curators"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-02",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)",
+          "span": [
+            {
+              "say": "Cleveland curators"
+            },
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-7",
+      "cameras": {
+        "c1": {
+          "picture": "VA-06",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1564,
+              "y": 1418,
+              "w": 2992
+            },
+            {
+              "t": {
+                "say": "Between four hundred"
+              },
+              "x": 1836,
+              "y": 1418,
+              "w": 2856
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-11",
+          "keys": [
+            {
+              "t": {
+                "say": "Between four hundred"
+              },
+              "x": 2000,
+              "y": 1965,
+              "w": 3600
+            },
+            {
+              "t": {
+                "say": "Trade networks"
+              },
+              "x": 2000,
+              "y": 1965,
+              "w": 3200
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-06",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Cleveland Museum of Art (1962.150 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Between four hundred"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-11",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Metropolitan Museum of Art (34.33 · CC0)",
+          "span": [
+            {
+              "say": "Between four hundred"
+            },
+            {
+              "say": "Trade networks"
+            }
+          ]
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-08",
+            "VA-12"
+          ],
+          "boxes": [
+            [
+              0,
+              170,
+              2628,
+              3230
+            ],
+            [
+              0,
+              178,
+              3853,
+              3377
+            ]
+          ],
+          "labels": [
+            "Sasanian Ewer · CMA 1961.200",
+            "Sasanian Plate · Met 63.152"
+          ],
+          "sources": [
+            "Comparative · The Cleveland Museum of Art (1961.200 · CC0)",
+            "Comparative · The Metropolitan Museum of Art (63.152 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            {
+              "say": "Trade networks"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-05",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "name": "SC-8",
+      "tail": 1.5,
+      "cameras": {
+        "c_chased": {
+          "picture": "VA-02b",
+          "keys": [
+            {
+              "t": {
+                "say": "Museum records"
+              },
+              "x": 1700,
+              "y": 1571,
+              "w": 2788
+            },
+            {
+              "t": {
+                "say": "Metal cups"
+              },
+              "x": 1700,
+              "y": 1571,
+              "w": 2448
+            }
+          ]
+        },
+        "c_hold": {
+          "picture": "VA-02",
+          "keys": [
+            {
+              "t": {
+                "say": "Metal cups"
+              },
+              "x": 1700,
+              "y": 1562,
+              "w": 2924
+            },
+            {
+              "t": "end",
+              "x": 1700,
+              "y": 1562,
+              "w": 2924
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-08",
+            "VA-02"
+          ],
+          "boxes": [
+            [
+              0,
+              170,
+              2628,
+              3230
+            ],
+            [
+              0,
+              156,
+              3400,
+              2969
+            ]
+          ],
+          "labels": [
+            "Sasanian Silhouette (1961.200)",
+            "Chinese Chased Cup (1951.396)"
+          ],
+          "sources": [
+            "Comparative · The Cleveland Museum of Art (1961.200 · CC0)",
+            "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            0.0,
+            {
+              "say": "Museum records"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c_chased",
+          "picture": "VA-02b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)",
+          "span": [
+            {
+              "say": "Museum records"
+            },
+            {
+              "say": "Metal cups"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c_hold",
+          "picture": "VA-02",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)",
+          "span": [
+            {
+              "say": "Metal cups"
+            },
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-9",
+      "music": {
+        "id": "BGM-03",
+        "below_db": 6.0,
+        "fade": [
+          0.6,
+          1.4
+        ],
+        "from": 0.0,
+        "until": {
+          "scene": "SC-16",
+          "at": "end"
+        }
+      },
+      "cameras": {
+        "c1": {
+          "picture": "VA-09",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1700,
+              "y": 1272,
+              "w": 3060
+            },
+            {
+              "t": "end",
+              "x": 1700,
+              "y": 1272,
+              "w": 2788
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-09",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Cleveland Museum of Art (1964.41 · CC0)",
+          "span": [
+            0.0,
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-10",
+      "cameras": {
+        "c1": {
+          "picture": "VA-03",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1172,
+              "y": 1700,
+              "w": 2156
+            },
+            {
+              "t": {
+                "say": "Seated on a round base"
+              },
+              "x": 1172,
+              "y": 1496,
+              "w": 1969
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-03",
+          "keys": [
+            {
+              "t": {
+                "say": "Seated on a round base"
+              },
+              "x": 1172,
+              "y": 1292,
+              "w": 1875
+            },
+            {
+              "t": {
+                "say": "Notice the open"
+              },
+              "x": 1172,
+              "y": 2108,
+              "w": 1969
+            }
+          ]
+        },
+        "c4": {
+          "picture": "VA-03",
+          "keys": [
+            {
+              "t": {
+                "say": "Such harps held"
+              },
+              "x": 1172,
+              "y": 1564,
+              "w": 1922
+            },
+            {
+              "t": "end",
+              "x": 1172,
+              "y": 1700,
+              "w": 2156
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-03",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Seated on a round base"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-03",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
+          "span": [
+            {
+              "say": "Seated on a round base"
+            },
+            {
+              "say": "Notice the open"
+            }
+          ]
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-03b",
+            "VA-03"
+          ],
+          "boxes": [
+            [
+              0,
+              170,
+              2500,
+              3230
+            ],
+            [
+              0,
+              170,
+              2344,
+              3230
+            ]
+          ],
+          "labels": [
+            "Side View · Open Frame",
+            "Tang Harpist · CMA 1931.450"
+          ],
+          "sources": [
+            "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
+            "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            {
+              "say": "Notice the open"
+            },
+            {
+              "say": "Such harps held"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4",
+          "picture": "VA-03",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
+          "span": [
+            {
+              "say": "Such harps held"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-05",
+          "at": {
+            "say": "Notice the open"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SC-11",
+      "cameras": {
+        "c1": {
+          "picture": "VA-13b",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 852,
+              "y": 626,
+              "w": 1510
+            },
+            {
+              "t": {
+                "say": "One plucks"
+              },
+              "x": 1084,
+              "y": 626,
+              "w": 1510
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-15",
+          "keys": [
+            {
+              "t": {
+                "say": "One plucks"
+              },
+              "x": 1460,
+              "y": 1713,
+              "w": 2453
+            },
+            {
+              "t": {
+                "say": "Earlier sixth-"
+              },
+              "x": 1460,
+              "y": 1635,
+              "w": 2161
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-14",
+          "keys": [
+            {
+              "t": {
+                "say": "Earlier sixth-"
+              },
+              "x": 1448,
+              "y": 1440,
+              "w": 2606
+            },
+            {
+              "t": "end",
+              "x": 1448,
+              "y": 1350,
+              "w": 2316
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-13b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Metropolitan Museum of Art (23.180.4-.7 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "One plucks"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-15",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Metropolitan Museum of Art (23.180.4 · CC0)",
+          "span": [
+            {
+              "say": "One plucks"
+            },
+            {
+              "say": "Earlier sixth-"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-14",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Metropolitan Museum of Art (25.82.4 · CC0)",
+          "span": [
+            {
+              "say": "Earlier sixth-"
+            },
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-12",
+      "cameras": {
+        "c1": {
+          "picture": "VA-23",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1608,
+              "y": 1530,
+              "w": 3145
+            },
+            {
+              "t": {
+                "say": "Around six hundred"
+              },
+              "x": 1966,
+              "y": 1530,
+              "w": 3002
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-23b",
+          "keys": [
+            {
+              "t": {
+                "say": "Around six hundred"
+              },
+              "x": 912,
+              "y": 632,
+              "w": 1677
+            },
+            {
+              "t": {
+                "say": "Below the upright"
+              },
+              "x": 912,
+              "y": 632,
+              "w": 1458
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-20b",
+          "keys": [
+            {
+              "t": {
+                "say": "Below the upright"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-23",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · Archival photo (1840s-60s), The Met (1977.683.59 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Around six hundred"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-23b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · Taq-e Bostan rock relief, The Met (1977.683.59 · CC0)",
+          "span": [
+            {
+              "say": "Around six hundred"
+            },
+            {
+              "say": "Below the upright"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-20b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Construction schematic · After Bo Lawergren, Encyclopaedia Iranica",
+          "span": [
+            {
+              "say": "Below the upright"
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-02",
+          "at": {
+            "say": "Around six hundred"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SC-13",
+      "cameras": {
+        "c1": {
+          "picture": "VA-20c",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Towering nearly"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-04",
+          "keys": [
+            {
+              "t": {
+                "say": "Towering nearly"
+              },
+              "x": 1422,
+              "y": 1632,
+              "w": 2390
+            },
+            {
+              "t": {
+                "say": "Across Tang cities"
+              },
+              "x": 1422,
+              "y": 1632,
+              "w": 2617
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-04b",
+          "keys": [
+            {
+              "t": {
+                "say": "Across Tang cities"
+              },
+              "x": 1279,
+              "y": 1496,
+              "w": 2447
+            },
+            {
+              "t": {
+                "say": "New York keeps"
+              },
+              "x": 1502,
+              "y": 1496,
+              "w": 2336
+            }
+          ]
+        },
+        "c4": {
+          "picture": "VA-16b",
+          "keys": [
+            {
+              "t": {
+                "say": "New York keeps"
+              },
+              "x": 1574,
+              "y": 1840,
+              "w": 2832
+            },
+            {
+              "t": "end",
+              "x": 1574,
+              "y": 1920,
+              "w": 2455
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-20c",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Scale comparison · Five Cleveland Museum objects (CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Towering nearly"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-04",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1967.147 · CC0)",
+          "span": [
+            {
+              "say": "Towering nearly"
+            },
+            {
+              "say": "Across Tang cities"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-04b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1967.147 · CC0)",
+          "span": [
+            {
+              "say": "Across Tang cities"
+            },
+            {
+              "say": "New York keeps"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4",
+          "picture": "VA-16b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Metropolitan Museum of Art (63.175.1 · CC0)",
+          "span": [
+            {
+              "say": "New York keeps"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-03",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "name": "SC-14",
+      "cameras": {
+        "c1": {
+          "picture": "VA-05",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1700,
+              "y": 1604,
+              "w": 3128
+            },
+            {
+              "t": {
+                "say": "Three-color tomb"
+              },
+              "x": 1700,
+              "y": 1604,
+              "w": 2856
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-05b",
+          "keys": [
+            {
+              "t": {
+                "say": "Three-color tomb"
+              },
+              "x": 1564,
+              "y": 1609,
+              "w": 2856
+            },
+            {
+              "t": {
+                "say": "Glazed companion"
+              },
+              "x": 1836,
+              "y": 1609,
+              "w": 2584
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-05",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1955.295 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Three-color tomb"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-05b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1955.295 · CC0)",
+          "span": [
+            {
+              "say": "Three-color tomb"
+            },
+            {
+              "say": "Glazed companion"
+            }
+          ]
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-17",
+            "VA-18"
+          ],
+          "boxes": [
+            [
+              0,
+              189,
+              4000,
+              3594
+            ],
+            [
+              0,
+              186,
+              2931,
+              3536
+            ]
+          ],
+          "labels": [
+            "Met 54.169 · Sancai Rider",
+            "Met 51.93 · Female Rider"
+          ],
+          "sources": [
+            "Comparative · The Metropolitan Museum of Art (54.169 · CC0)",
+            "Comparative · The Metropolitan Museum of Art (51.93 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            {
+              "say": "Glazed companion"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-06",
+          "at": {
+            "say": "Three-color tomb"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SC-15",
+      "cameras": {
+        "c1": {
+          "picture": "VA-19c",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "The key overland"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-19c",
+          "keys": [
+            {
+              "t": {
+                "say": "The key overland"
+              },
+              "x": 1114,
+              "y": 518,
+              "w": 1574
+            },
+            {
+              "t": {
+                "say": "Later Chinese"
+              },
+              "x": 1229,
+              "y": 518,
+              "w": 1382
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-10",
+          "keys": [
+            {
+              "t": {
+                "say": "Later Chinese"
+              },
+              "x": 1428,
+              "y": 904,
+              "w": 2584
+            },
+            {
+              "t": {
+                "say": "pearl roundels"
+              },
+              "x": 1972,
+              "y": 904,
+              "w": 2584
+            }
+          ]
+        },
+        "c4": {
+          "picture": "VA-10",
+          "keys": [
+            {
+              "t": {
+                "say": "pearl roundels"
+              },
+              "x": 1700,
+              "y": 904,
+              "w": 2448
+            },
+            {
+              "t": "end",
+              "x": 1700,
+              "y": 904,
+              "w": 2040
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-19c",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · Sasanian coin & Sogdian hubs (Natural Earth PD)",
+          "span": [
+            0.0,
+            {
+              "say": "The key overland"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-19c",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · Sasanian coin & Sogdian hubs (Natural Earth PD)",
+          "span": [
+            {
+              "say": "The key overland"
+            },
+            {
+              "say": "Later Chinese"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-10",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Cleveland Museum of Art (1959.124 · CC0)",
+          "span": [
+            {
+              "say": "Later Chinese"
+            },
+            {
+              "say": "pearl roundels"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4",
+          "picture": "VA-10",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative · The Cleveland Museum of Art (1959.124 · CC0)",
+          "span": [
+            {
+              "say": "pearl roundels"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-02",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "name": "SC-16",
+      "cameras": {
+        "c1": {
+          "picture": "VA-21c",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "By the early eighth"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-19a",
+          "keys": [
+            {
+              "t": {
+                "say": "Soon ships"
+              },
+              "x": 1094,
+              "y": 518,
+              "w": 1651
+            },
+            {
+              "t": "end",
+              "x": 1248,
+              "y": 497,
+              "w": 1344
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-21c",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Historical chronology · 612-670s CE over CMA 1962.150",
+          "span": [
+            0.0,
+            {
+              "say": "By the early eighth"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-06",
+            "VA-02"
+          ],
+          "boxes": [
+            [
+              0,
+              142,
+              3400,
+              2695
+            ],
+            [
+              0,
+              156,
+              3400,
+              2969
+            ]
+          ],
+          "labels": [
+            "Sasanian Dish · CMA 1962.150",
+            "Tang Cup · CMA 1951.396"
+          ],
+          "sources": [
+            "Comparative · The Cleveland Museum of Art (1962.150 · CC0)",
+            "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            {
+              "say": "By the early eighth"
+            },
+            {
+              "say": "Soon ships"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-19a",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · Present-day outlines (Natural Earth PD)",
+          "span": [
+            {
+              "say": "Soon ships"
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-03",
+          "at": {
+            "say": "Soon ships"
+          }
+        }
+      ]
+    },
+    {
+      "name": "SC-17",
+      "music": {
+        "id": "BGM-04",
+        "below_db": 6.0,
+        "fade": [
+          0.6,
+          1.4
+        ],
+        "from": 0.0,
+        "until": {
+          "scene": "SC-20",
+          "at": "end"
+        }
+      },
+      "cameras": {
+        "c1": {
+          "picture": "VA-19d",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Returning delegations"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-19d",
+          "keys": [
+            {
+              "t": {
+                "say": "Returning delegations"
+              },
+              "x": 1114,
+              "y": 518,
+              "w": 1613
+            },
+            {
+              "t": {
+                "say": "Multiple routes"
+              },
+              "x": 1229,
+              "y": 497,
+              "w": 1382
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-20d",
+          "keys": [
+            {
+              "t": {
+                "say": "Multiple routes"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Surviving records"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-19d",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · Documented Kentoshi missions 630-838 CE (Natural Earth PD)",
+          "span": [
+            0.0,
+            {
+              "say": "Returning delegations"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-19d",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · Documented Kentoshi missions 630-838 CE (Natural Earth PD)",
+          "span": [
+            {
+              "say": "Returning delegations"
+            },
+            {
+              "say": "Multiple routes"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-20d",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Explanatory relay diagram · Research synthesis (CMA / Met / Lawergren)",
+          "span": [
+            {
+              "say": "Multiple routes"
+            },
+            {
+              "say": "Surviving records"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-01a2",
+            "VA-03"
+          ],
+          "boxes": [
+            [
+              0,
+              170,
+              3120,
+              3230
+            ],
+            [
+              0,
+              170,
+              2344,
+              3230
+            ]
+          ],
+          "labels": [
+            "Nara Mask · 1949.158",
+            "Tang Harpist · 1931.450"
+          ],
+          "sources": [
+            "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+            "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            {
+              "say": "Surviving records"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-03",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "name": "SC-18",
+      "cameras": {
+        "c1": {
+          "picture": "VA-01a0",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1440,
+              "y": 1564,
+              "w": 2420
+            },
+            {
+              "t": {
+                "say": "Many belong to Todai-ji"
+              },
+              "x": 1440,
+              "y": 1564,
+              "w": 2651
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-21d",
+          "keys": [
+            {
+              "t": {
+                "say": "Many belong to Todai-ji"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Masks made"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-01a1",
+          "keys": [
+            {
+              "t": {
+                "say": "Masks made"
+              },
+              "x": 1444,
+              "y": 1360,
+              "w": 2079
+            },
+            {
+              "t": {
+                "say": "Cleveland's mask"
+              },
+              "x": 1444,
+              "y": 1360,
+              "w": 1790
+            }
+          ]
+        },
+        "c4": {
+          "picture": "VA-01a5",
+          "keys": [
+            {
+              "t": {
+                "say": "Cleveland's mask"
+              },
+              "x": 1564,
+              "y": 1431,
+              "w": 2788
+            },
+            {
+              "t": "end",
+              "x": 1836,
+              "y": 1431,
+              "w": 2788
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-01a0",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Many belong to Todai-ji"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-21d",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Museum collection count · Over 200 Nara gigaku masks (Todaiji / Shosoin)",
+          "span": [
+            {
+              "say": "Many belong to Todai-ji"
+            },
+            {
+              "say": "Masks made"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-01a1",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "Masks made"
+            },
+            {
+              "say": "Cleveland's mask"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4",
+          "picture": "VA-01a5",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "span": [
+            {
+              "say": "Cleveland's mask"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-08",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "name": "SC-19",
+      "cameras": {
+        "c1": {
+          "picture": "VA-24",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 2400,
+              "y": 1250,
+              "w": 4400
+            },
+            {
+              "t": {
+                "say": "In seven fifty-six"
+              },
+              "x": 2600,
+              "y": 1250,
+              "w": 4000
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-21e",
+          "keys": [
+            {
+              "t": {
+                "say": "In seven fifty-six"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Alongside royal"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-27b",
+          "keys": [
+            {
+              "t": {
+                "say": "Alongside royal"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-24",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Shoso-in Imperial Storehouse · Todaiji, Nara (Wikimedia CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "In seven fifty-six"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-21e",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Historical dedication · 756 CE Todaiji Great Buddha (Shosoin)",
+          "span": [
+            {
+              "say": "In seven fifty-six"
+            },
+            {
+              "say": "Alongside royal"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-27b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Shoso-in Kugo (Meiji-era restored plates · Tokyo Imperial Museum 1900, PD)",
+          "span": [
+            {
+              "say": "Alongside royal"
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ]
+    },
+    {
+      "name": "SC-20",
+      "tail": 2.0,
+      "cameras": {
+        "c1": {
+          "picture": "VA-20b",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Yet none of those"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-20e",
+          "keys": [
+            {
+              "t": {
+                "say": "Yet none of those"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Remarkably"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c4": {
+          "picture": "VA-27c",
+          "keys": [
+            {
+              "t": {
+                "say": "Forms cut into"
+              },
+              "x": 380,
+              "y": 540,
+              "w": 730
+            },
+            {
+              "t": "end",
+              "x": 380,
+              "y": 518,
+              "w": 654
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-20b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Construction schematic · After Bo Lawergren, Encyclopaedia Iranica",
+          "span": [
+            0.0,
+            {
+              "say": "Yet none of those"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-20e",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Comparative diagram · Iranian depictions vs. Shoso-in kugo (Lawergren)",
+          "span": [
+            {
+              "say": "Yet none of those"
+            },
+            {
+              "say": "Remarkably"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-23b",
+            "VA-27c"
+          ],
+          "boxes": [
+            [
+              0,
+              63,
+              1823,
+              1202
+            ],
+            [
+              0,
+              54,
+              760,
+              1026
+            ]
+          ],
+          "labels": [
+            "Taq-e Bostan (~600 CE)",
+            "Shoso-in Kugo (1900 Plate · PD)"
+          ],
+          "sources": [
+            "Comparative · Taq-e Bostan rock relief, The Met (1977.683.59 · CC0)",
+            "Shoso-in Kugo (Tokyo Imperial Museum 1900 plate · Public Domain)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            {
+              "say": "Remarkably"
+            },
+            {
+              "say": "Forms cut into"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c4",
+          "picture": "VA-27c",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Shoso-in Kugo (Tokyo Imperial Museum 1900 plate · Public Domain)",
+          "span": [
+            {
+              "say": "Forms cut into"
+            },
+            "end"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SC-21",
+      "music": {
+        "id": "BGM-05",
+        "below_db": 6.0,
+        "fade": [
+          0.6,
+          2.5
+        ],
+        "from": 0.0,
+        "until": {
+          "scene": "SC-24",
+          "at": "end"
+        }
+      },
+      "cameras": {
+        "c1": {
+          "picture": "VA-19e",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Local potters"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-19e",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Reference map · 9th-century westward ceramic route (Natural Earth PD)",
+          "span": [
+            0.0,
+            {
+              "say": "Local potters"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-25",
+            "VA-26"
+          ],
+          "boxes": [
+            [
+              0,
+              114,
+              3400,
+              2160
+            ],
+            [
+              0,
+              159,
+              3400,
+              3018
+            ]
+          ],
+          "labels": [
+            "Tang White Ware · 1918.470",
+            "Abbasid Dish · 1915.304"
+          ],
+          "sources": [
+            "Comparative · Tang white ware, Cleveland Museum (1918.470 · CC0)",
+            "Comparative · Abbasid tin-glazed dish, Cleveland Museum (1915.304 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            {
+              "say": "Local potters"
+            },
+            "end"
+          ]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-03",
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "name": "SC-22",
+      "cameras": {
+        "c1": {
+          "picture": "VA-20f",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "We cannot trace"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-21b",
+          "keys": [
+            {
+              "t": {
+                "say": "We cannot trace"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-20f",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Five unsigned objects · The Cleveland Museum of Art (CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "We cannot trace"
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-21b",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Archival boundaries note · Museum records & lost scripts",
+          "span": [
+            {
+              "say": "We cannot trace"
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ]
+    },
+    {
+      "name": "SC-23",
+      "cameras": {
+        "c2": {
+          "picture": "VA-20f",
+          "keys": [
+            {
+              "t": {
+                "say": "Empires fell"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-06",
+          "pictures": [
+            "VA-02b",
+            "VA-01a1"
+          ],
+          "boxes": [
+            [
+              0,
+              164,
+              3400,
+              3109
+            ],
+            [
+              0,
+              170,
+              2887,
+              3230
+            ]
+          ],
+          "labels": [
+            "Silver Cup · 1951.396",
+            "Nara Mask · 1949.158"
+          ],
+          "sources": [
+            "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)",
+            "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)"
+          ],
+          "source_y": 0.955,
+          "layout": "columns",
+          "reveal_under": false,
+          "slide": 0.5,
+          "label_gap": 120,
+          "span": [
+            0.0,
+            {
+              "say": "Empires fell"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-20f",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Five unsigned objects · The Cleveland Museum of Art (CC0)",
+          "span": [
+            {
+              "say": "Empires fell"
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ]
+    },
+    {
+      "name": "SC-24",
+      "tail": 3.5,
+      "cameras": {
+        "c1": {
+          "picture": "VA-04",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 1280,
+              "y": 1564,
+              "w": 2504
+            },
+            {
+              "t": {
+                "say": "Between the Nara"
+              },
+              "x": 1565,
+              "y": 1564,
+              "w": 2390
+            }
+          ]
+        },
+        "c2": {
+          "picture": "VA-22a",
+          "keys": [
+            {
+              "t": {
+                "say": "Between the Nara"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "surprised you most",
+                "plus": 0.9
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c3": {
+          "picture": "VA-22",
+          "keys": [
+            {
+              "t": {
+                "say": "surprised you most",
+                "plus": 0.9
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1880
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "c1",
+          "picture": "VA-04",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Real museum photograph · The Cleveland Museum of Art (1967.147 · CC0)",
+          "span": [
+            0.0,
+            {
+              "say": "Between the Nara"
+            }
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c2",
+          "picture": "VA-22a",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Question over Five Cleveland Museum objects (CC0)",
+          "span": [
+            {
+              "say": "Between the Nara"
+            },
+            {
+              "say": "surprised you most",
+              "plus": 0.9
+            }
+          ],
+          "source_y": 0.955
+        },
+        {
+          "fx": "FX-02",
+          "camera": "c3",
+          "picture": "VA-22",
+          "backdrop": [
+            171,
+            171,
+            171
+          ],
+          "source": "Archive credits & Five Cleveland objects (CC0/PD)",
+          "span": [
+            {
+              "say": "surprised you most",
+              "plus": 0.9
+            },
+            "end"
+          ],
+          "source_y": 0.955
+        }
+      ]
+    }
+  ]
+}

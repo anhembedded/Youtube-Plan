@@ -18,7 +18,7 @@
 - **Hình tượng giọng kể (`CH-8`, `D-034`, `D-118`):** Một giám tuyển hoặc sử gia điềm tĩnh đang đứng cạnh người xem tại bảo tàng — chính xác, sắc gọn, tôn trọng ranh giới bằng chứng và biết dừng đúng lúc khi vật chứng tự đối thoại. Không đọc như bài giảng học thuật đều đều, không lên gân trailer.
 - **Tỷ lệ năng lượng cảm xúc:**
   - *`80%` Trò chuyện quan sát vật lý (`SEQ-01`–`SEQ-03`, `B16`–`B18`, `B20`–`B23`):* Nhịp khóa **`138 WPM`** (`2.30` từ/giây), âm vực trung-trầm gần micro, nhấn rõ động từ hành động và địa danh phân biệt (*Persia, today's Iran*, *Chinese work*, *Sasanian silhouette*, *circular plinth*).
-  - *`20%` Lắng đọng nhận thức (`B08` cuối đoạn chén bạc & `B19` cao trào đàn hạc *kugo*):* Hạ nhẹ tốc độ xuống `~132–135 WPM`, ngắt gọn sau *"never physically survived"* trước khi ngân ở *"Carved Iranian rock echoes inside surviving wooden instruments from Japan."*
+  - *`20%` Lắng đọng nhận thức (`B08` cuối đoạn chén bạc & `B19` cao trào đàn hạc *kugo*):* Hạ nhẹ tốc độ xuống `~132–135 WPM`, ngắt gọn sau *"known to survive physically"* trước khi ngân ở *"Forms cut into Iranian stone endure inside Japanese timber."*
 - **Thiết lập tham chiếu Eleven v4 (`AMN-8`):**
   - `Stability`: `0.55`
   - `Similarity Boost`: `0.78`
