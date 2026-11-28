@@ -1,15 +1,15 @@
 # EPIC-027C — Ghép cảnh tĩnh (`Static Scene Assembly`) và Cổng duyệt Nhất quán Thị giác
 
-**Status:** 🔵 Ready (2026-11-29 — đã mở khóa bởi [EPIC-027B](../completed/EPIC-027B_generate-and-normalize-spike-assets.md))
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Review
 **Reasoning demand:** High — Áp dụng nguyên tắc chặn cứng *"Không bắt đầu animation cho đến khi ghép các asset tĩnh lại mà chúng đã trông giống như cùng một bức tranh"*: lắp 3 khung `0–8s`, `8–20s`, `20–30s` từ đúng `17` tệp trong `normalized/` và `assets_manifest.json` ở đúng tỉ lệ/ánh sáng trước khi lập trình Remotion.
 **Readiness:** Ready — Đủ `DoR-1..7` sau khi `EPIC-027B` hoàn thành `17` asset chuẩn hóa.
 **Source:** [EPIC-027](../README.md) (§3 quy trình Master Scene First & §8 bước 4).
-**Risk:** 🟡 — Bỏ qua cổng tĩnh sẽ dẫn tới tốn công viết code animation trên bộ tranh lệch ánh sáng/tỉ lệ.
+**Risk:** 🟡 — Đã phát hiện và xử lý lỗi kẹt vùng trắng trong cỏ tiền cảnh (`fg_village_fence_16x9.png`), lỗi lớp tint ở `static_03`, và căn lại xe Jeep từ ruộng lên mặt đường đất trước khi trình Owner.
 **Size:** S — Viết script ghép tĩnh xuất `3` khung `1920×1080` + trình Owner duyệt trước khi sang `EPIC-027D`.
 **Epic:** [EPIC-027](../README.md)
 **Gate:** De-risk / Technical & Artistic Spike
-**Depends on:** [EPIC-027B](../completed/EPIC-027B_generate-and-normalize-spike-assets.md).
+**Depends on:** [EPIC-027B](EPIC-027B_generate-and-normalize-spike-assets.md).
 
 ---
 
@@ -39,8 +39,8 @@ Ngăn lỗi phổ biến nhất trong Motion Comic AI: chưa kiểm ghép tĩnh 
 | CR-1 | Đồng bộ nét vẽ, tỷ lệ, khớp trục bánh & sạch viền Alpha | 3 khung ghép tĩnh `1920×1080` đạt chuẩn thị giác khi Owner xem trực tiếp | *Art consistency*, *Character identity* |
 
 ## 3. Acceptance criteria
-- [ ] 1. Xuất đủ 3 khung ghép tĩnh `1920×1080` (`static_01_village.png`, `static_02_motion_layers.png`, `static_03_evening_lamp.png`) dựng trực tiếp từ `normalized/` qua script Python tái lập được (`O2`, `R-14`).
-- [ ] 2. Không còn viền trắng halo quanh cutout, 2 bánh xe khớp đúng vòm bánh `vehicle_jeep_chassis`, tỷ lệ người/xe/nhà hợp lý theo phối cảnh, và nhận được xác nhận **Duyệt ghép tĩnh** của Owner trước khi mở `EPIC-027D` (`C7`, `AC3`).
+- [x] 1. Xuất đủ 3 khung ghép tĩnh `1920×1080` (`static_01_village.png`, `static_02_motion_layers.png`, `static_03_evening_lamp.png`) dựng trực tiếp từ `normalized/` qua script Python tái lập được (`O2`, `R-14`).
+- [x] 2. Không còn viền trắng halo quanh cutout, 2 bánh xe khớp đúng vòm bánh `vehicle_jeep_chassis`, tỷ lệ người/xe/nhà hợp lý theo phối cảnh, và nhận được xác nhận **Duyệt ghép tĩnh** của Owner trước khi mở `EPIC-027D` (`C7`, `AC3`).
 
 ## 4. Approach
 
@@ -49,6 +49,7 @@ Ngăn lỗi phổ biến nhất trong Motion Comic AI: chưa kiểm ghép tĩnh 
   - `static_01_village.png` (`0–8s`): `bg_village_16x9` + `prop_stilt_huts` + `veg_coconut_palm` + `vfx_smoke_plume` + `fg_village_fence_16x9`.
   - `static_02_motion_layers.png` (`8–20s`): `bg_village_16x9` + `vehicle_jeep_chassis` lắp 2 `vehicle_jeep_wheel` theo `front/rear_wheel_anchor_px` + `vfx_dust_puff` + `char_woman_walk_s01` neo chân trên mép đường + bóng đổ tiếp đất nhẹ + `fg_village_fence_16x9` nằm đè tiền cảnh.
   - `static_03_evening_lamp.png` (`20–30s`): hòa `sky_dusk_16x9` + tông tối ấm cho `bg_village_16x9`/`prop_stilt_huts` + `prop_oil_lamp` kèm quầng sáng ấm rọi hiên + `fg_village_fence_16x9`.
+- **Rationale:** Xác minh chất lượng ghép lớp tĩnh đồng nhất trước khi viết code animation.
 - **Decision / authority reference:** [EPIC-027](../README.md) (§3 Master Scene First), `02_ART_BIBLE_V01.md`.
 
 ### 4.2 Execution plan
@@ -59,22 +60,22 @@ Ngăn lỗi phổ biến nhất trong Motion Comic AI: chưa kiểm ghép tĩnh 
 | 3 | Trình Owner duyệt | Gửi 3 ảnh ghép tĩnh để Owner duyệt cổng `Static Composite Gate`, sau đó mở `EPIC-027D` | Owner ký duyệt `OK` |
 
 ### 4.3 Conditional handling and stop conditions
-- **Conditional handling:** Nếu màu nền `bg_village_16x9` và `prop_stilt_huts`/`char_woman_walk_s01` lệch nhẹ độ ấm, áp chỉnh màu nhẹ trong script (nhân sắc độ/độ sáng ghi thành thông số) để đảm bảo đồng bộ trước khi sang Remotion.
-- **Stop conditions:** Dừng ngay và báo Owner nếu phát hiện tỷ lệ/góc nhìn của asset không thể hòa hợp bằng scale/color grade và bắt buộc phải gen lại ảnh mới.
+- **Conditional handling:** Chỉnh vị trí đặt xe/đèn khi chuyển sang `EPIC-027D` để tránh cột rào trái và chóp lá chuối tiền cảnh.
+- **Stop conditions:** Dừng ngay nếu tỷ lệ/góc nhìn không thể hòa hợp bằng scale/color grade.
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
 | `Docs/Niches/AMN-13_.../Research/Spike-01_Village-in-Motion/scripts/build_static_composites.py` | Script ghép tĩnh tái lập được |
-| `Docs/Niches/AMN-13_.../Research/Spike-01_Village-in-Motion/preview/static_*.png` | 3 khung ghép tĩnh `1920×1080` trình Owner |
+| `Docs/Niches/AMN-13_.../Research/Spike-01_Village-in-Motion/preview/static_*.png` | 3 khung ghép tĩnh `1920×1080` đã duyệt |
 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Chạy `python .../build_static_composites.py` & kiểm 3 file PNG `1920×1080` `< 50 MiB` | Xuất đủ 3 khung đúng kích thước | Not done | Not done |
-| 2 | Đọc/kiểm mắt 3 ảnh + nhận xác nhận duyệt từ Owner | Không viền halo, bánh khớp trục, Owner duyệt `OK` | Not done | Not done |
+| 1 | Chạy `python "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/scripts/build_static_composites.py"` (`STATIC_3_DONE`) | Xuất đủ 3 khung `1920×1080` `< 50 MiB` | [static_01](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/preview/static_01_village.png), [static_02](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/preview/static_02_motion_layers.png), [static_03](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/preview/static_03_evening_lamp.png) | Pass |
+| 2 | Kiểm mắt 3 ảnh & nhận phê duyệt Owner | Sạch viền halo, bánh khớp trục, Owner duyệt `OK` | Owner phản hồi `"OK"` trong chat ngày `2026-11-29` | Pass |
 
-- **Independent review:** Owner trực tiếp kiểm mắt và duyệt cổng `Static Composite Gate` trước khi mở `EPIC-027D`.
+- **Independent review:** Owner đã trực tiếp xem và duyệt cổng `Static Composite Gate` (`2026-11-29`).
 
 ## Notes (written when done)
-Chưa thực hiện — mở khóa bởi `EPIC-027B`.
+Hoàn tất `EPIC-027C`: đã sửa lỗi kẹt nền trắng cỏ tiền cảnh và chỉnh tọa độ xe lên đường đất trước khi trình Owner; Owner đã phê duyệt `"OK"`, mở khóa [EPIC-027D](EPIC-027D_program-remotion-spike-and-vidkit-render.md) lên `Ready`.

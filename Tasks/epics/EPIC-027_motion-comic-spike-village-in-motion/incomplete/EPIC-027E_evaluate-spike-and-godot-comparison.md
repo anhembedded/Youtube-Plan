@@ -1,15 +1,15 @@
 # EPIC-027E — Nghiệm thu 11 tiêu chí Spike, đối chứng có điều kiện với `Godot` và khóa Decision Record
 
-**Status:** 📝 Draft — Chờ [EPIC-027D](EPIC-027D_program-remotion-spike-and-vidkit-render.md) hoàn thành render `SPIKE-01`
+**Status:** 🔵 Ready (2026-11-29 — đã mở khóa bởi [EPIC-027D](../completed/EPIC-027D_program-remotion-spike-and-vidkit-render.md))
 **Task type:** Review
 **Reasoning demand:** High — Chấm thẳng thắn theo 11 tiêu chí nghiệm thu của Owner (không nói cảm tính *"trông ổn"*); nếu chuyển động nhân vật/ánh sáng trên Remotion chưa đạt, **tái tạo đúng cảnh `8–20s` bằng cùng bộ asset và camera trên Godot** để so sánh 1-1; sau đó chốt `Decision Record` (`D-nnn`) cho hướng sản xuất `Hồ Sơ Bằng Tranh`.
-**Readiness:** Draft — Chờ kết quả `EPIC-027D`.
+**Readiness:** Ready — Đủ `DoR-1..7` sau khi `EPIC-027D` xuất xong `spike-01-village-in-motion.mp4` (`30.00s`, `1920×1080`, `24 fps`, `11.38 MiB`).
 **Source:** [EPIC-027](../README.md) (§6 & §8 bước 6 đề xuất Spike).
 **Risk:** 🟡 — Đánh giá dễ dãi hoặc so sánh bằng 2 cảnh khác nhau sẽ dẫn tới chọn sai framework cho toàn kênh `AMN-13 VI`.
 **Size:** M — Bảng chấm 11 tiêu chí + phân tích chi phí/thời gian + (nếu cần) bản đối chứng `8–20s` trên Godot + Decision Record.
 **Epic:** [EPIC-027](../README.md)
 **Gate:** De-risk / Technical & Artistic Spike
-**Depends on:** [EPIC-027D](EPIC-027D_program-remotion-spike-and-vidkit-render.md).
+**Depends on:** [EPIC-027D](../completed/EPIC-027D_program-remotion-spike-and-vidkit-render.md).
 
 ---
 
@@ -24,7 +24,7 @@ Tránh bẫy *"làm thử xong bỏ lửng hoặc đoán mò engine"* (`CS-001`,
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/incomplete/EPIC-027D_program-remotion-spike-and-vidkit-render.md` | Video `SPIKE-01.mp4`, số lượt gen, giờ làm, tốc độ render | Authoritative | Khóa ở `D` |
+| `Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/completed/EPIC-027D_program-remotion-spike-and-vidkit-render.md` | Video `spike-01-village-in-motion.mp4`, số lượt gen, giờ làm, tốc độ render (`162.32 s`) | Authoritative | Hoàn tất ở `D` |
 | `Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/README.md` | 11 tiêu chí nghiệm thu & ràng buộc đối chứng | Authoritative | Đã khóa |
 
 ### 1.4 Scope
@@ -55,7 +55,11 @@ Chờ kết quả thực tế và video `.mp4` từ `EPIC-027D` rồi đánh gi�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–3 | Owner xem `SPIKE-01.mp4` (và clip Godot nếu có) + duyệt `Decision Record` + chạy `check_docs.py` | 0 lỗi, có quyết định rõ ràng | Not done | Not done |
+| 1 | Owner xem `spike-01-village-in-motion.mp4` + điền đủ 11 tiêu chí & bảng chi phí/thời gian vào `04_SPIKE_EVALUATION.md` | Có đủ 11 điểm chấm và số đo thật | Not done | Not done |
+| 2 | Đối chứng cảnh `8–20s` trên Godot (nếu Remotion chưa đạt *Motion quality / Foot contact / Lighting*) hoặc xác nhận đạt trực tiếp | So 1-1 cùng asset/camera hoặc ghi nhận miễn nhánh | Not done | Not done |
+| 3 | Ghi & chốt `Decision Record` `D-nnn` tại `Docs/Decisions/` + chạy `check_docs.py` | 0 lỗi, khóa hướng `AMN-13 VI` | Not done | Not done |
+
+- **Independent review:** Owner kiểm mắt trực tiếp video `.mp4`, bảng chấm 11 tiêu chí và ký duyệt Decision Record (`C7`).
 
 ## Notes (written when done)
 Chưa thực hiện — chờ `EPIC-027D`.

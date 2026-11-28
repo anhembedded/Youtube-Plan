@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "VP-901",
+  "name": "spike-01-village-in-motion",
+  "niche": "AMN-13",
+  "lang": "vi",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "inputs": {
+    "script": "spike_script.md",
+    "voice": "voice_anchor_30s.wav",
+    "subtitles": "spike_subtitles.srt",
+    "images": "images",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music_dir": "repo:Docs/Resources/Audio/BGM",
+    "music": "repo:Docs/Resources/Audio/BGM/BGM-19_solemn-rural-tension_take1.mp3"
+  },
+  "output": "build"
+}
