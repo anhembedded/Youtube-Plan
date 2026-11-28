@@ -1,0 +1,70 @@
+SRC-518 — Trích nhật ký kiểm Vidkit ngày 2026-11-29 (giờ Việt Nam)
+Baseline main 0a83e03d. Windows, Python 3.12.10, FFmpeg 9.0.2. Mẫu VP-901_en, 3 cảnh khai sẵn, giọng mô phỏng, chế độ sample. Bài thử có đáp án biết trước.
+Nguồn: nhật ký runs.jsonl, interrupted-build.json của lần đánh giá. Trích stdout thật bên dưới, rút đường dẫn máy cá nhân.
+
+Tái hiện trên bản sao tools/vidkit/examples/sample-video theo docs/TUTORIAL.md. Chạy từng biến thể độc lập và hoàn nguyên trước khi đổi đầu vào khác.
+24: thay bytes VA-01_disc.png bằng VA-02_vase.png, giữ nguyên tên. 27: di chuyển MP4 khỏi build/. 29: thay nội dung manifest bằng {broken.
+32/37: đặt review.target_lufs = -25 trong pack, giữ mức trộn -14. So video-make với video-review cùng MP4 khi chỉ rõ --niche DEMO và --srt.
+38/39: dùng ngưỡng QC mặc định và trộn âm ở -25 LUFS để sinh FLAG thật. 44/45: ngắt tiến trình trên bản sao khi log ghi 30/351 frames rồi chạy lại.
+
+14-machine-next   exit=2   0.86 s
+vidkit: error: unrecognized arguments: --json
+
+15-suggested-command   exit=1   0.83 s
+vidkit.core.models.errors.VidkitError: no repository root found above the video folder (file: AUDIT_ROOT\sample\Docs\Niches\DEMO_Sample\Videos\hello-object-2026\produce\VP-901_en) - fix: pass --repo
+
+24-replaced-disc-next   exit=0   0.84 s
+NEXT: the build is up to date; no check is marked REVIEW, then the owner approves the cut
+
+27-missing-mp4-next   exit=0   0.88 s
+NEXT: the build is up to date; no check is marked REVIEW, then the owner approves the cut
+
+29-broken-manifest-next   exit=0   0.73 s
+NEXT: the build is up to date; no check is marked REVIEW, then the owner approves the cut
+
+30-broken-manifest-check   exit=1   0.72 s
+ERROR MANIFEST-INVALID: the manifest cannot be read: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+
+32-forced-qc-failure   exit=0   7.91 s
+| AU-1 | Integrated loudness (LUFS) target -14 +/- 1.0 | -13.9 | PASS |
+video-make total: 7.12 s
+
+37-explicit-niche-and-subtitles   exit=1   1.92 s
+| AU-1 | Integrated loudness (LUFS) target -25 +/- 1.0 | -13.9 | FLAG |
+| TX-1 | Subtitle reading speed <= 20 cps (SRC-195); this is the source SRT, the burned text is split further | cues=8 over=none | PASS |
+| TX-2 | Subtitle line <= 42 chars, <= 2 lines | long=none lines>2=none | PASS |
+| TX-3 | Cue >= 0.8 s, no overlap | short=none overlap=none | PASS |
+| TX-4 | Last cue ends before the video ends | 20.4 vs 23.4 | PASS |
+
+38-real-audio-flag   exit=1   7.58 s
+| AU-1 | Integrated loudness (LUFS) target -14 +/- 1.0 | -24.9 | FLAG |
+video-make total: 6.84 s
+
+39-next-actual-flag   exit=0   0.78 s
+NEXT: the build is up to date; no check is marked REVIEW, then the owner approves the cut
+
+40-check-actual-flag   exit=0   0.86 s
+WARNING MANIFEST-FLAG: the build was recorded with failing checks: AU-1
+
+44-next-after-stop   exit=0   0.8 s
+NEXT: the video was not built yet
+
+45-retry-after-stop   exit=0   8.05 s
+| AU-1 | Integrated loudness (LUFS) target -14 +/- 1.0 | -13.9 | PASS |
+video-make total: 7.13 s
+
+Ngắt sau 30/351 frame, SHA-256 theo file
+{
+  "before": {
+    "hello-object-2026.mp4": "8140e6afd3115b0347a7536ffbd6eb051daf3f720e04a46c1f6611dfd5425bca",
+    "build-manifest.json": "608f1e4b19002460fdd2448b4c966fbd6570df5ad3939c00fd52e6c10d92a12f",
+    "scenes.json": "ae61d13d70e5452901e2c2b57b87c71eee9a269a0ceceaaa6886f053de99bbf6",
+    "subtitles.srt": "e92ae3ede081512cc6d94442be1f14da6bd33a86de17d5bb10f6b6e9a0f5183d"
+  },
+  "after": {
+    "hello-object-2026.mp4": "d94f8aff2a9938bdb73ce90e112f8251b5737d441389bbe92e572859121f0fa2",
+    "build-manifest.json": null,
+    "scenes.json": "ae61d13d70e5452901e2c2b57b87c71eee9a269a0ceceaaa6886f053de99bbf6",
+    "subtitles.srt": "e92ae3ede081512cc6d94442be1f14da6bd33a86de17d5bb10f6b6e9a0f5183d"
+  }
+}
