@@ -1,9 +1,9 @@
 # EPIC-027B — Chuẩn hóa bộ Asset `RGBA` Animation-Ready theo *Master Scene First*
 
-**Status:** 🔵 Ready (2026-11-29 — đã mở khóa bởi [EPIC-027A](../completed/EPIC-027A_design-art-bible-and-vidkit-contract.md))
+**Status:** ⏸️ Blocked (`2026-11-29` — đã tách xong `8` asset `RGBA` từ `seed/` + khói/bụi; kẹt quota `generate_image` ~`4h59m`)
 **Task type:** Execution
 **Reasoning demand:** Medium — Tách nền giữ kênh Alpha thật (`rembg` + `pymatting` / Pillow / OpenCV), dẫn xuất các tư thế `WalkCycle` & bộ phận còn thiếu từ `seed/` theo `02_ART_BIBLE_V01.md` & `03_SPIKE01_SHOT_AND_ASSET_PLAN.md`, đo neo bàn chân & kiểm tự động trước khi ghép tĩnh ở `EPIC-027C`.
-**Readiness:** Ready — Đủ `DoR-1..7` sau khi `EPIC-027A` khóa hợp đồng `vidkit`, `Art Bible v0.1`, schema `assets_manifest.json` và kế hoạch dẫn xuất cho 11 ảnh seed.
+**Readiness:** Blocked — Chờ reset quota `generate_image` (~5 giờ từ `2026-11-29T03:05+07:00`) hoặc Owner cấp thêm asset còn thiếu (`WalkCycle` 02..04, xe tách bánh, tiền cảnh, đèn dầu).
 **Source:** [EPIC-027](../README.md) & 11 ảnh seed tại `Research/Spike-01_Village-in-Motion/assets/seed/`.
 **Risk:** 🔴 — Nếu asset rời thiếu đồng nhất nét/tỉ lệ hoặc bánh xe/chân bị dính khối, code animation sau đó sẽ lộ lỗi trượt hoặc giả.
 **Size:** L — Chuẩn hóa các file `seed/` dùng được, gen dẫn xuất các phần thiếu (`WalkCycle`, xe tách bánh, tiền cảnh, khói/bụi/đèn dầu), xuất `normalized/` PNG `RGBA` + `assets_manifest.json`.
@@ -77,4 +77,10 @@ Xem [EPIC-027A](../completed/EPIC-027A_design-art-bible-and-vidkit-contract.md#1
 - **Independent review:** Chuyển sang [EPIC-027C](EPIC-027C_static-composite-and-owner-gate.md) (ghép tĩnh + kiểm duyệt nhất quán thị giác trước khi viết code animation).
 
 ## Notes (written when done)
-Chưa thực hiện — mở khóa bởi `EPIC-027A`.
+Đang tạm dừng do `generate_image` báo `RESOURCE_EXHAUSTED (HTTP 429)`, reset sau `4h59m27s` (từ `2026-11-29T03:05+07:00`).
+
+## Resume
+- **Last verified result:** Đã viết `scripts/normalize_spike_assets.py` và xuất + kiểm tra `RGBA` thành công `8` asset vào `assets/normalized/` (`assets_manifest.json` ghi `DONE 8`): `bg_village_16x9.png` (`1920x1080`), `prop_stilt_huts.png`, `char_woman_walk_f01.png`, `char_woman_buckets_idle.png`, `veg_coconut_palm.png`, `vfx_smoke_plume.png`, `vfx_dust_puff.png`, `vehicle_jeep_3q.png` (từ `seed/` + 1 sheet khói/bụi mới gen `gen_01_vfx_smoke-and-dust.jpg`).
+- **Unchecked criteria:** AC 1 (thiếu `WalkCycle` pose `02..04`, xe Jeep tách thân/bánh `chassis` + `wheel`, lớp `Foreground RGBA`, lớp `sky_layer` / ánh sáng đèn dầu), AC 2 (chỉ mới có `assets_manifest.json` bản tạm 8 mục), AC 3.
+- **Blocker:** **Execution blocker** — Quota `generate_image` đã hết (`RESOURCE_EXHAUSTED`, reset sau `~4h59m` từ `03:05` sáng `2026-11-29`). Ghi chú thực nghiệm thêm từ `86552f4b`: khi đưa `seed_06` làm ảnh tham chiếu, mô hình lặp lại đúng dáng sải chân gốc ở 2 lần thử đầu trước khi chạm 429 — lần chạy lại nên gen dạng sprite sheet hoặc nới mô tả tư thế không khóa chặt dáng chân.
+- **Next action:** Sau khi quota `generate_image` hồi (hoặc Owner cung cấp thêm ảnh), gen tiếp `WalkCycle` `02..04`, `jeep_side` (tách `chassis` + `wheel`), `foreground_fence_grass`, `lamp_glow`, chạy lại `normalize_spike_assets.py --verify-only` và hoàn tất `assets_manifest.json` để mở `EPIC-027C`.

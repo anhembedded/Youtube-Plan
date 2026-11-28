@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "status": "partial_blocked_on_image_gen_quota",
+  "generation_log": {
+    "attempts": 6,
+    "succeeded": 1,
+    "failed_pose_match": 1,
+    "quota_blocked": 4,
+    "reset_wait": "4h59m"
+  },
+  "assets": {
+    "bg_village_16x9": {
+      "file": "bg_village_16x9.png",
+      "role": "background",
+      "width": 1920,
+      "height": 1080,
+      "alpha_verified": false
+    },
+    "prop_stilt_huts": {
+      "file": "prop_stilt_huts.png",
+      "role": "prop",
+      "width": 1024,
+      "height": 443,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.612,
+      "bottom_anchor_px": [
+        392,
+        434
+      ],
+      "bottom_anchor_norm": [
+        0.3828,
+        0.9797
+      ],
+      "bytes": 832168
+    },
+    "char_woman_walk_f01": {
+      "file": "char_woman_walk_f01.png",
+      "role": "character_walk_frame",
+      "width": 561,
+      "height": 997,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.4072,
+      "bottom_anchor_px": [
+        427,
+        988
+      ],
+      "bottom_anchor_norm": [
+        0.7611,
+        0.991
+      ],
+      "bytes": 726350
+    },
+    "char_woman_buckets_idle": {
+      "file": "char_woman_buckets_idle.png",
+      "role": "character_pose",
+      "width": 644,
+      "height": 1004,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.4193,
+      "bottom_anchor_px": [
+        416,
+        995
+      ],
+      "bottom_anchor_norm": [
+        0.646,
+        0.991
+      ],
+      "bytes": 864168
+    },
+    "veg_coconut_palm": {
+      "file": "veg_coconut_palm.png",
+      "role": "vegetation",
+      "width": 660,
+      "height": 1023,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.3406,
+      "bottom_anchor_px": [
+        243,
+        1014
+      ],
+      "bottom_anchor_norm": [
+        0.3682,
+        0.9912
+      ],
+      "bytes": 937816
+    },
+    "vfx_smoke_plume": {
+      "file": "vfx_smoke_plume.png",
+      "role": "vfx_smoke",
+      "width": 265,
+      "height": 646,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.3233,
+      "bottom_anchor_px": [
+        116,
+        636
+      ],
+      "bottom_anchor_norm": [
+        0.4377,
+        0.9845
+      ],
+      "bytes": 159809
+    },
+    "vfx_dust_puff": {
+      "file": "vfx_dust_puff.png",
+      "role": "vfx_dust",
+      "width": 759,
+      "height": 247,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.4587,
+      "bottom_anchor_px": [
+        237,
+        237
+      ],
+      "bottom_anchor_norm": [
+        0.3123,
+        0.9595
+      ],
+      "bytes": 234865
+    },
+    "vehicle_jeep_3q": {
+      "file": "vehicle_jeep_3q.png",
+      "role": "vehicle_reference_fused_wheels",
+      "width": 992,
+      "height": 576,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.6544,
+      "bottom_anchor_px": [
+        577,
+        570
+      ],
+      "bottom_anchor_norm": [
+        0.5817,
+        0.9896
+      ],
+      "bytes": 912340
+    }
+  }
+}
