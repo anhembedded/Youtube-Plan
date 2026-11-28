@@ -1,0 +1,101 @@
+{
+  "_comment": "Mẫu chuẩn BP-05 (PRO-009 / VK-91, VK-92) cho cảnh bản đồ lịch sử Remotion HistoricalMap 16:9 trong ngách AMN-8. Chú ý: (1) fade [0.35, 0] + kéo dài lớp trước +0.35s để tránh gắt sáng; (2) source_y 0.042 ở khoảng trống đỉnh giữa tránh thanh tua đáy YouTube; (3) tone='sea' cho trạm trên mặt biển tối; (4) đáy legendBox y1 <= 0.85.",
+  "scene_layers_sample": [
+    {
+      "fx": "FX-02",
+      "camera": "c_prev_object",
+      "picture": "VA-prev",
+      "source": "Real museum photographs · Museum Name (Inventory No. · CC0)",
+      "source_y": 0.952,
+      "span": [0.0, {"say": "transition cue", "plus": 0.35}]
+    },
+    {
+      "fx": "FX-17",
+      "clip": "VA-map_sc",
+      "fit": "contain",
+      "fade": [0.35, 0.0],
+      "source": "Reference map · Present-day outlines (Natural Earth PD)",
+      "map": {
+        "layers": ["land", "lakes", "rivers", "admin_0_boundary_lines_land"],
+        "names": ["Stop A", "Stop B", "Stop C (Sea)"]
+      },
+      "span": [{"say": "transition cue"}, "end"],
+      "source_y": 0.042,
+      "source_column": [0.39, 0.81]
+    }
+  ],
+  "subtitle": {
+    "size": 20,
+    "bottom": 0.89
+  },
+  "motions": {
+    "VA-map_sc": {
+      "component": "HistoricalMap",
+      "alpha": "opaque",
+      "props": {
+        "window": [37.5, 146.5, 9.5, 59.6],
+        "reliefAsset": "ne_50m_sr_eurasia.png",
+        "reliefBounds": [20, 155, -10, 65],
+        "cameraPush": 0.042,
+        "legendBox": [0.735, 0.638, 0.968, 0.848],
+        "title": {
+          "en": "Title Without Trailing Period\nTwo Balanced Lines",
+          "vi": "Tiêu Đề Hai Dòng\nKhông Dấu Chấm Cuối"
+        },
+        "subtitle": {
+          "en": "One concise archival context sentence across regions.",
+          "vi": "Một câu giải thích ngắn gọn ngữ cảnh địa lý."
+        },
+        "zones": [
+          {"id": "z_hub_1", "lon": 66.98, "lat": 39.65, "radiusDeg": 7.4, "revealAt": 0.12}
+        ],
+        "routes": [
+          {
+            "id": "r_network",
+            "tier": "dark",
+            "startAt": 0.04,
+            "endAt": 0.84,
+            "arrows": [0.30, 0.60, 0.88],
+            "points": [[47.13, 34.39], [66.98, 39.65], [108.94, 34.27], [130.40, 33.59]]
+          },
+          {
+            "id": "r_main",
+            "tier": "gold",
+            "startAt": 0.02,
+            "endAt": 0.85,
+            "arrows": [0.15, 0.58, 0.92],
+            "motif": "ship",
+            "motifProgressRange": [0.835, 0.875],
+            "points": [[47.13, 34.39], [66.98, 39.65], [108.94, 34.27], [124.8, 30.9], [130.40, 33.59]]
+          }
+        ],
+        "stops": [
+          {
+            "id": "hub_land",
+            "lon": 66.975,
+            "lat": 39.654,
+            "name": {"en": "SAMARKAND", "vi": "SAMARKAND"},
+            "subname": {"en": "(SOGDIANA)", "vi": "(SOGDIANA)"},
+            "note": {"en": "Cosmopolitan hub\nof craft & trade", "vi": "Đầu mối buôn bán\n& chế tác Trung Á"},
+            "labelOffset": [0, -86],
+            "revealAt": 0.14
+          },
+          {
+            "id": "hub_sea",
+            "lon": 130.402,
+            "lat": 33.590,
+            "name": {"en": "KYUSHU", "vi": "KYUSHU"},
+            "note": {"en": "Cultural exchange\nto the islands", "vi": "Cửa ngõ tiếp nhận\nvào quần đảo Nhật"},
+            "labelOffset": [20, 20],
+            "tone": "sea",
+            "revealAt": 0.68
+          }
+        ],
+        "regionLabels": [
+          {"id": "reg_ca", "kind": "region", "text": {"en": "CENTRAL ASIA", "vi": "TRUNG Á"}, "points": [[72.5, 50.2], [90.5, 50.4]]},
+          {"id": "sea_ecs", "kind": "sea", "text": {"en": "EAST CHINA SEA", "vi": "BIỂN HOA ĐÔNG"}, "points": [[124.2, 28.9], [128.6, 29.9]]}
+        ]
+      }
+    }
+  }
+}
