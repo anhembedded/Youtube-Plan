@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "niche": "AMN-8",
+  "palette": {
+    "dark_museum": "#0D0F12",
+    "slate": "#2B2E34",
+    "bronze": "#574935",
+    "gold": "#C5A059",
+    "cream": "#E8DFC9",
+    "vellum": "#F3EAD8",
+    "patina_grey": "#7F8C8D",
+    "lacquer_crimson": "#7A1F1F"
+  },
+  "typography": {
+    "en_display": "Cinzel[wght].ttf",
+    "serif_regular": "SourceSerif4-Regular.ttf",
+    "serif_semibold": "SourceSerif4-Semibold.ttf",
+    "serif_italic": "SourceSerif4-It.ttf",
+    "sans_regular": "BeVietnamPro-Regular.ttf",
+    "sans_bold": "BeVietnamPro-Bold.ttf"
+  },
+  "backgrounds": {
+    "BG-01": "bg/BG-01_dark-museum.png",
+    "BG-02": "bg/BG-02_parchment.png",
+    "BG-03": "bg/BG-03_indigo-pattern.png",
+    "BG-04": "bg/BG-04_architecture-blur.png",
+    "BG-05": "bg/BG-05_ink-landscape.png",
+    "BG-06": "bg/BG-06_asia-map.png",
+    "BG-07": "bg/BG-07_stone-texture.png",
+    "BG-08": "bg/BG-08_washed-paper.png"
+  },
+  "ornaments": {
+    "ORN-01": "ornaments/ORN-01_cloud.png",
+    "ORN-02": "ornaments/ORN-02_seigaiha.png",
+    "ORN-03": "ornaments/ORN-03_blossom.png",
+    "ORN-04": "ornaments/ORN-04_lotus.png",
+    "ORN-05": "ornaments/ORN-05_key-fret.png",
+    "ORN-06": "ornaments/ORN-06_medallion.png",
+    "ORN-07": "ornaments/ORN-07_brush-stroke.png",
+    "ORN-08": "ornaments/ORN-08_torn-paper.png"
+  }
+}
