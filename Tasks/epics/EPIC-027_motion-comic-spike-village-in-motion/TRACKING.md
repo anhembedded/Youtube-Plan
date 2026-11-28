@@ -1,7 +1,7 @@
 # EPIC-027 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (`EPIC-027A` Done; `EPIC-027B` Ready)
+- **Status:** 🟡 In progress (`EPIC-027A..B` Done; `EPIC-027C` Ready)
 - **Target completion:** None — no deadline (Clarify §5.1)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -18,8 +18,8 @@ gantt
 
     section Phase 1 Design and Assets
     EPIC-027A Art Bible and vidkit check     :done,    a, 2026-11-29, 1d
-    EPIC-027B Derive and normalize RGBA pack :active,  b, after a, 2d
-    EPIC-027C Static composite Owner gate    :         c, after b, 1d
+    EPIC-027B Derive and normalize RGBA pack :done,    b, after a, 1d
+    EPIC-027C Static composite Owner gate    :active,  c, after b, 1d
     Static Approval Gate                     :milestone, m1, after c, 0d
 
     section Phase 2 Code and Evaluation
@@ -35,8 +35,8 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-027A](completed/EPIC-027A_design-art-bible-and-vidkit-contract.md) | Kiểm `vidkit`, lập `Art Bible v0.1` & đặc tả asset `SPIKE-01` | `main` | 🟡 | ✅ Done | 2026-11-29 |
-| [EPIC-027B](incomplete/EPIC-027B_generate-and-normalize-spike-assets.md) | Hoàn thiện bộ asset `RGBA` animation-ready & chuẩn hóa Python | `main` | 🔴 | ⏸️ Blocked | — |
-| [EPIC-027C](incomplete/EPIC-027C_static-composite-and-owner-gate.md) | Ghép cảnh tĩnh `0–30s` & trình Owner duyệt đồng bộ thị giác | `main` | 🟡 | 📝 Draft | — |
+| [EPIC-027B](completed/EPIC-027B_generate-and-normalize-spike-assets.md) | Hoàn thiện bộ asset `RGBA` animation-ready & chuẩn hóa Python | `main` | 🔴 | ✅ Done | 2026-11-29 |
+| [EPIC-027C](incomplete/EPIC-027C_static-composite-and-owner-gate.md) | Ghép cảnh tĩnh `0–30s` & trình Owner duyệt đồng bộ thị giác | `main` | 🟡 | 🔵 Ready | — |
 | [EPIC-027D](incomplete/EPIC-027D_program-remotion-spike-and-vidkit-render.md) | Lập trình Remotion `30s` `SPIKE-01` & xuất phim qua `vidkit` | `main` | 🔴 | 📝 Draft | — |
 | [EPIC-027E](incomplete/EPIC-027E_evaluate-spike-and-godot-comparison.md) | Chấm 11 tiêu chí, đối chứng Godot (nếu cần) & Decision Record | `main` | 🟡 | 📝 Draft | — |
 
@@ -46,6 +46,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-29 | `EPIC-027B` | ✅ Done: tiếp nhận thêm 4 sheet từ Owner (`seed_12..15`), tách Alpha sạch `17` asset + `assets_manifest.json`, mở `EPIC-027C` `Ready`. |
 | 2026-11-29 | `EPIC-027B` | ⏸️ Blocked: đã tách Alpha xong `8` asset `RGBA` (`bg`, nhà, 2 nhân vật, cây dừa, khói, bụi, Jeep 3/4) + `assets_manifest.json` tạm; kẹt quota `generate_image` (`~4h59m`). |
 | 2026-11-29 | `EPIC-027A` | ✅ Done: xác minh `24 fps` + `subtitles: false` + `voice_mean_db` trên `vidkit`, viết `01..03*.md`, mở `EPIC-027B` `Ready`. |
 | 2026-11-29 | Scaffold | Khởi tạo `EPIC-027`, lưu 11 ảnh seed của Owner tại `Research/Spike-01_Village-in-Motion/assets/seed/`, mở `EPIC-027A` ở trạng thái `Ready`. |

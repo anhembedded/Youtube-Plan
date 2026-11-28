@@ -1,12 +1,11 @@
 {
   "schema_version": 1,
-  "status": "partial_blocked_on_image_gen_quota",
+  "status": "complete_verified",
   "generation_log": {
-    "attempts": 6,
-    "succeeded": 1,
-    "failed_pose_match": 1,
-    "quota_blocked": 4,
-    "reset_wait": "4h59m"
+    "ai_subagent_attempts": 6,
+    "ai_subagent_succeeded": 1,
+    "owner_supplied_seed_assets": 15,
+    "notes": "4 animation-ready sheets (walk cycle, side jeep+wheel, foreground occlusion, dusk sky+lamp) supplied by Owner after image-gen quota limit"
   },
   "assets": {
     "bg_village_16x9": {
@@ -148,6 +147,184 @@
         0.9896
       ],
       "bytes": 912340
+    },
+    "char_woman_walk_s01": {
+      "file": "char_woman_walk_s01.png",
+      "role": "character_walk_frame",
+      "width": 269,
+      "height": 480,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.3472,
+      "bottom_anchor_px": [
+        86,
+        466
+      ],
+      "bottom_anchor_norm": [
+        0.3197,
+        0.9708
+      ],
+      "bytes": 120862,
+      "frame_index": 1
+    },
+    "char_woman_walk_s02": {
+      "file": "char_woman_walk_s02.png",
+      "role": "character_walk_frame",
+      "width": 269,
+      "height": 480,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.2804,
+      "bottom_anchor_px": [
+        122,
+        466
+      ],
+      "bottom_anchor_norm": [
+        0.4535,
+        0.9708
+      ],
+      "bytes": 101157,
+      "frame_index": 2
+    },
+    "char_woman_walk_s03": {
+      "file": "char_woman_walk_s03.png",
+      "role": "character_walk_frame",
+      "width": 269,
+      "height": 480,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.3226,
+      "bottom_anchor_px": [
+        200,
+        466
+      ],
+      "bottom_anchor_norm": [
+        0.7435,
+        0.9708
+      ],
+      "bytes": 115086,
+      "frame_index": 3
+    },
+    "char_woman_walk_s04": {
+      "file": "char_woman_walk_s04.png",
+      "role": "character_walk_frame",
+      "width": 269,
+      "height": 480,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.2779,
+      "bottom_anchor_px": [
+        126,
+        466
+      ],
+      "bottom_anchor_norm": [
+        0.4684,
+        0.9708
+      ],
+      "bytes": 99846,
+      "frame_index": 4
+    },
+    "vehicle_jeep_chassis": {
+      "file": "vehicle_jeep_chassis.png",
+      "role": "vehicle_chassis",
+      "width": 963,
+      "height": 525,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.3797,
+      "bottom_anchor_px": [
+        109,
+        516
+      ],
+      "bottom_anchor_norm": [
+        0.1132,
+        0.9829
+      ],
+      "bytes": 549584,
+      "front_wheel_anchor_px": [
+        177,
+        408
+      ],
+      "rear_wheel_anchor_px": [
+        724,
+        408
+      ],
+      "wheel_scale_vs_isolated": 0.9872
+    },
+    "vehicle_jeep_wheel": {
+      "file": "vehicle_jeep_wheel.png",
+      "role": "vehicle_wheel",
+      "width": 235,
+      "height": 235,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.6847,
+      "bottom_anchor_px": [
+        118,
+        223
+      ],
+      "bottom_anchor_norm": [
+        0.5021,
+        0.9489
+      ],
+      "bytes": 94065,
+      "wheel_pivot_px": [
+        117,
+        117
+      ],
+      "wheel_radius_px": 112.8
+    },
+    "fg_village_fence_16x9": {
+      "file": "fg_village_fence_16x9.png",
+      "role": "foreground_occlusion",
+      "width": 1920,
+      "height": 1080,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.1801,
+      "bottom_anchor_px": [
+        959,
+        1079
+      ],
+      "bottom_anchor_norm": [
+        0.4995,
+        0.9991
+      ],
+      "bytes": 1262171
+    },
+    "sky_dusk_16x9": {
+      "file": "sky_dusk_16x9.png",
+      "role": "sky_dusk",
+      "width": 1920,
+      "height": 1080,
+      "alpha_verified": false,
+      "bytes": 2120665
+    },
+    "prop_oil_lamp": {
+      "file": "prop_oil_lamp.png",
+      "role": "prop_lighting",
+      "width": 200,
+      "height": 458,
+      "alpha_verified": true,
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "alpha_coverage": 0.5962,
+      "bottom_anchor_px": [
+        102,
+        449
+      ],
+      "bottom_anchor_norm": [
+        0.51,
+        0.9803
+      ],
+      "bytes": 167619
     }
   }
 }
