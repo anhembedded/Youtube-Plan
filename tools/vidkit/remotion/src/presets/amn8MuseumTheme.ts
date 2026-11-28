@@ -33,16 +33,21 @@ export interface MuseumTokens {
   crimson: string;
 }
 
-export function resolveMuseumTokens(_pack: NicheThemePack): MuseumTokens {
+function rgbStr(rgb: [number, number, number] | undefined, fallback: string): string {
+  return rgb ? `rgb(${rgb[0]}, ${rgb[1]}, ${rgb[2]})` : fallback;
+}
+
+export function resolveMuseumTokens(pack: NicheThemePack): MuseumTokens {
+  const t = pack.theme;
   return {
-    darkBg: "#0D0F12",
-    slate: "#2B2E34",
-    bronze: "#574935",
-    gold: "#C5A059",
-    cream: "#E8DFC9",
-    vellum: "#F3EAD8",
-    patina: "#7F8C8D",
-    crimson: "#7A1F1F",
+    darkBg: rgbStr(t.ink, "#0D0F12"),
+    slate: rgbStr(t.stroke, "#2B2E34"),
+    bronze: rgbStr(t.accent_deep, "#574935"),
+    gold: rgbStr(t.accent, "#C5A059"),
+    cream: rgbStr(t.text, "#E8DFC9"),
+    vellum: rgbStr(t.paper, "#F3EAD8"),
+    patina: rgbStr(t.patina, "#7F8C8D"),
+    crimson: rgbStr(t.source_record, "#7A1F1F"),
   };
 }
 

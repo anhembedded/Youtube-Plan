@@ -18,7 +18,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-008](proposal/PRO-008.md) | Bản đồ hành chính VNCH 1963–1964 có địa phận Long An, Sài Gòn và các tỉnh liên quan cho AMN-13 | ✅ Accepted (Phương án 2) | 2026-11-27 |
 | [PRO-009](proposal/PRO-009.md) | Bổ sung Remotion Motion Graphics Engine làm hạ tầng đồ họa động trong `vidkit` qua cầu nối PNG Sequence RGBA (Phase 1A trước) | ✅ Conditionally Accepted ([D-171](../Docs/Decisions/D-171_pro009-remotion-supplementary-motion-engine.md)) | 2026-11-28 |
 | [PRO-010](proposal/PRO-010.md) | Quyết việc tách kênh tiếng Việt cho AMN-8 bằng số đo của bản Việt đã có | ✅ Accepted (Phương án C: [D-172](../Docs/Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md)) | 2026-11-28 |
-| [PRO-011](proposal/PRO-011.md) | AMN-8 Visual Asset Pack (`BG-01..08`, `ORN-01..08`), 8 màu/phông `Cinzel` EN + Remotion Templates (`Hero`, `A1–A3`, `B1–B3`, `C1–C3`) & nâng cấp `FX` | 🟡 Proposed (PoC 4 cảnh `VP-022_en` trong worktree `wip/amn8`) | 2026-11-28 |
+| [PRO-011](proposal/PRO-011.md) | AMN-8 Visual Asset Pack (`BG-01..08`, `ORN-01..08`), 8 màu/phông `Cinzel` EN + Remotion Templates (`Hero`, `A1–A3`, `B1–B3`, `C1–C3`) & nâng cấp WebGL `WEBFX-01..03` | ✅ Accepted ([D-174](../Docs/Decisions/D-174_amn8-pro011-asset-pack-remotion-webgl-fx.md)) | 2026-11-28 |
 
 ## Epics
 

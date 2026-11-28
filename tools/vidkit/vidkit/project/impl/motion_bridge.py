@@ -127,7 +127,12 @@ def _resource_info(project: VideoProject, pack: NichePack) -> tuple[dict[str, st
     dirs: dict[str, str] = {"assets": Path(project.images).resolve().as_posix()}
     files: dict[str, str] = {}
     if pack.niche_dir is not None and Path(pack.niche_dir).is_dir():
-        dirs["niche"] = Path(pack.niche_dir).resolve().as_posix()
+        ndir = Path(pack.niche_dir).resolve()
+        dirs["niche"] = ndir.as_posix()
+        va_dir = ndir / "Channel" / "visual-assets"
+        if va_dir.is_dir():
+            for fp in sorted(va_dir.rglob("*.png")):
+                files[f"niche_{fp.relative_to(va_dir).as_posix()}"] = fp.resolve().as_posix()
     try:
         repo = find_repo_root(Path(project.folder))
     except VidkitError:

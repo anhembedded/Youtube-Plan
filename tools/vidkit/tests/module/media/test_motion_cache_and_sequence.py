@@ -101,6 +101,7 @@ class TestContentAddressedMotionCache(unittest.TestCase):
             asset.write_text('{"type":"FeatureCollection","features":[1]}', encoding="utf-8")
             after_asset = cache.resolve_sequence(req)
             self.assertNotEqual(after_font, after_asset)
+            (after_asset / "last_used.txt").write_text("", encoding="utf-8")
             self.assertEqual(cache.prune(max_entries=1), 2)
             self.assertTrue(after_asset.is_dir())
 

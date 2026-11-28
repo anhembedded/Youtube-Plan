@@ -7,7 +7,7 @@ from PIL import ImageFont
 
 __all__ = ["FONT_ROLES", "FontSource", "RoleFontSource"]
 
-FONT_ROLES = ("sans", "sans_bold", "serif", "serif_semibold", "serif_italic")
+FONT_ROLES = ("sans", "sans_bold", "serif", "serif_semibold", "serif_italic", "display")
 
 
 class FontSource(ABC):
@@ -23,11 +23,11 @@ class FontSource(ABC):
 
     def load_role(self, role: str, size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
         """A font of `size` pixels for `role`; defaults to load() using bold for heavy roles."""
-        return self.load(size, bold=role in ("sans_bold", "serif_semibold"))
+        return self.load(size, bold=role in ("sans_bold", "serif_semibold", "display"))
 
 
 class RoleFontSource(FontSource):
-    """Gives a font by typographic role (sans, sans_bold, serif, serif_semibold, serif_italic) and pixel size.
+    """Gives a font by typographic role (sans, sans_bold, serif, serif_semibold, serif_italic, display) and pixel size.
 
     >>> sorted(RoleFontSource.__abstractmethods__)
     ['load_role']

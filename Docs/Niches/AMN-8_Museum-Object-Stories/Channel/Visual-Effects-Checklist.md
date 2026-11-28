@@ -140,3 +140,15 @@ Trước khi kịch bản được gửi cho kiểm độc lập hoặc bắt đ
 | **SC-6** (Context) | Nghịch lý đền Angkor Wat Hindu vs Phật giáo | `FX-01` (Lia ngang toàn cảnh tháp đá) + Trục thời gian tối giản (`FX-15`) | `SFX-01` (whoosh) |
 | **SC-7** (Context) | Nơi tìm thấy Nam Bộ & hành trình Paris - Cleveland | `FX-08` (Hành trình địa lý động) + `FX-02` (Quét từ bệ ngai sen lên toàn thân) | `SFX-04` (tick hành trình) |
 | **SC-8** (Climax) | Suy ngẫm lịch sử đức tin, cõi Báo thân, mời bình luận & kết | `FX-01` (Ken Burns thăng hoa) $\to$ Câu hỏi suy ngẫm chữ trơn (D-121) $\to$ Thẻ kết bảo tàng (`FX-21`/`FX-10`, 4s) | `SFX-08` (ở câu hỏi; thẻ kết `FX-21` không SFX, `D-156`) |
+
+---
+
+## 5. Hệ thống Template Động & Hiệu ứng WebGL Bổ trợ (`PRO-011`, [`D-174`](../../../Decisions/D-174_amn8-pro011-asset-pack-remotion-webgl-fx.md))
+
+Khi chạy cảnh qua `FX-17` + `"motions"` với kho [`Channel/visual-assets/`](visual-assets/README.md) (`BG-01..08`, `ORN-01..08`):
+
+| Mã | Tên hiệu ứng / Thành phần | Tác dụng thị giác | Tích hợp |
+| :--- | :--- | :--- | :--- |
+| **`WEBFX-01`** | Volumetric Spotlight Stage | Luồng tia sáng hình nón + hạt bụi vàng trôi chậm từ đỉnh khung | `Three.js` WebGL trên `ArtifactHeroShowcase` / `TwoObjectComparison` |
+| **`WEBFX-02`** | 3D Plinth & Cast Shadow | Bệ đá bảo tàng `C3` nghiêng phối cảnh 2.5D và bóng đổ theo nguồn sáng | `Three.js` WebGL trên `TwoObjectComparison` (`C1`, `C3`) |
+| **`WEBFX-03`** | Metallic Specular Sweep | Luồng ánh kim quét mượt ngang qua cổ vật bạc/đồng/sơn mài | `Three.js` shader / normal glow trên `ArtifactHeroShowcase` & `TwoObjectComparison` |

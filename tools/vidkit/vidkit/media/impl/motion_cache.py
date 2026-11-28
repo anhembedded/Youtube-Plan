@@ -27,6 +27,27 @@ def _file_sha256(path: Path) -> str:
     return h.hexdigest()
 
 
+def _touch_last_used(folder: Path) -> None:
+    tmp = folder / f".{LAST_USED}.{os.getpid()}.tmp"
+    try:
+        tmp.write_text(str(time.time_ns()), encoding="utf-8")
+        os.replace(tmp, folder / LAST_USED)
+    except OSError:
+        tmp.unlink(missing_ok=True)
+
+
+def _read_last_used(folder: Path) -> int:
+    stamp_file = folder / LAST_USED
+    if stamp_file.is_file():
+        try:
+            raw = stamp_file.read_text(encoding="utf-8").strip()
+            if raw:
+                return int(raw)
+        except (OSError, ValueError):
+            pass
+    return folder.stat().st_mtime_ns
+
+
 def _hash_assets(assets_in: dict) -> list[dict]:
     assets_meta = []
     for aid, raw_path in sorted(assets_in.items()):
@@ -88,7 +109,7 @@ class ContentAddressedMotionCache(MotionCache):
             if manifest["frames"] != full["frames"]:
                 raise MediaError(f"renderer wrote {manifest['frames']} frames, expected {full['frames']}", file=str(work), fix="check renderer frame range")
             (work / DONE).write_text(f"{digest}\n", encoding="utf-8")
-            (work / LAST_USED).write_text(str(time.time_ns()), encoding="utf-8")
+            _touch_last_used(work)
             if (folder / DONE).is_file():
                 shutil.rmtree(work, ignore_errors=True)
             else:
@@ -103,7 +124,7 @@ class ContentAddressedMotionCache(MotionCache):
         self._cache.mkdir(parents=True, exist_ok=True)
         folder = self._cache / f"{full['component']}_{digest[:16]}"
         if (folder / DONE).is_file() and (folder / MANIFEST).is_file():
-            (folder / LAST_USED).write_text(str(time.time_ns()), encoding="utf-8")
+            _touch_last_used(folder)
             return folder
         lock = folder.with_name(f"{folder.name}.lock")
         while True:
@@ -114,13 +135,16 @@ class ContentAddressedMotionCache(MotionCache):
             except FileExistsError:
                 if (folder / DONE).is_file() and (folder / MANIFEST).is_file():
                     return folder
-                if time.time() - lock.stat().st_mtime > 600:
-                    lock.unlink(missing_ok=True)
+                try:
+                    if time.time() - lock.stat().st_mtime > 600:
+                        lock.unlink(missing_ok=True)
+                except OSError:
+                    pass
                 time.sleep(0.25)
         try:
             if not ((folder / DONE).is_file() and (folder / MANIFEST).is_file()):
                 self._render_into_folder(full, digest, folder)
-            (folder / LAST_USED).write_text(str(time.time_ns()), encoding="utf-8")
+            _touch_last_used(folder)
         finally:
             lock.unlink(missing_ok=True)
         if self._auto_prune > 0:
@@ -147,7 +171,7 @@ class ContentAddressedMotionCache(MotionCache):
         for sub in self._cache.iterdir():
             if not sub.is_dir() or not (sub / DONE).is_file():
                 continue
-            stamp = int((sub / LAST_USED).read_text(encoding="utf-8").strip()) if (sub / LAST_USED).is_file() else sub.stat().st_mtime_ns
+            stamp = _read_last_used(sub)
             total_b = sum(f.stat().st_size for f in sub.rglob("*") if f.is_file())
             entries.append((stamp, total_b, sub))
         entries.sort(key=lambda item: item[0], reverse=True)

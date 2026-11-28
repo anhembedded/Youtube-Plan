@@ -32,7 +32,9 @@ class FileFontSource(RoleFontSource):
     def _file_for(self, role: str) -> str:
         if role in self._fonts:
             return self._fonts[role]
-        if role in ("sans_bold", "serif_semibold"):
+        if role == "display" and "serif_semibold" in self._fonts:
+            return self._fonts["serif_semibold"]
+        if role in ("sans_bold", "serif_semibold", "display"):
             return f"{self._family}-Bold.ttf"
         return f"{self._family}-Regular.ttf"
 

@@ -31,8 +31,8 @@ class _TrackingRoleFontSource(RoleFontSource):
 
 
 class TestFontRolesUnit(unittest.TestCase):
-    def test_font_roles_tuple_contains_standard_five_roles(self):
-        self.assertEqual(FONT_ROLES, ("sans", "sans_bold", "serif", "serif_semibold", "serif_italic"))
+    def test_font_roles_tuple_contains_standard_six_roles(self):
+        self.assertEqual(FONT_ROLES, ("sans", "sans_bold", "serif", "serif_semibold", "serif_italic", "display"))
 
     def test_font_source_load_role_delegates_to_load_with_bold_mapping(self):
         src = _LegacyFontSource()
@@ -41,7 +41,8 @@ class TestFontRolesUnit(unittest.TestCase):
         src.load_role("serif", 24)
         src.load_role("serif_semibold", 26)
         src.load_role("serif_italic", 28)
-        self.assertEqual(src.calls, [(20, False), (22, True), (24, False), (26, True), (28, False)])
+        src.load_role("display", 32)
+        self.assertEqual(src.calls, [(20, False), (22, True), (24, False), (26, True), (28, False), (32, True)])
 
     def test_role_font_source_load_delegates_to_load_role(self):
         src = _TrackingRoleFontSource()
