@@ -56,6 +56,10 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a mask of 250 to 254 inside the object let the edge clean-up recolour the artifact (video-cutout trial on AMN-8 photographs, 2026-11-29)": ("test_regression_a_nearly_opaque_interior_keeps_the_pixels_of_the_photograph", None),
+    "video-make --draft-scale deleted the build manifest of the delivery build (EPIC-025, 2026-11-29)": ("test_regression_a_preview_or_draft_make_keeps_the_manifest_of_the_delivery_build", None),
+    "the motion cache count cap could prune a sequence the running build needed (VP-022, 2026-11-29)": ("test_regression_a_build_never_loses_its_own_sequences_to_the_trim", None),
+    "a map stop label could cover the map's own title and lint stayed silent (VP-022 SC-21, 2026-11-29)": ("test_regression_a_stop_label_over_the_map_title_is_reported_by_lint", None),
     "titled static orientation map with location labels was flagged as empty (D-169)": ("test_regression_static_orientation_map_has_context", None),
     "the land fill covered FX-08 coordinate lines": ("test_regression_vk_72_grid_crosses_land_and_sea", None),
     "split credits containing separators lost one source": ("test_regression_split_source_separator_vk16", None),

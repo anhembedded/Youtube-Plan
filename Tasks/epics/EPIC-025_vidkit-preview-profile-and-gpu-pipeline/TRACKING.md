@@ -1,7 +1,7 @@
 # EPIC-025 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (`EPIC-025A` Ready)
+- **Status:** 🟡 In progress (`EPIC-025A..B` Done; `EPIC-025C` chờ rà độc lập)
 - **Target completion:** None — no deadline (Clarify §5.1)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -17,11 +17,11 @@ gantt
     todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
 
     section Phase 1 Design Lock
-    EPIC-025A Design VK-94 to VK-97          :active,  a, 2026-11-29, 1d
+    EPIC-025A Design VK-94 to VK-97          :done,    a, 2026-11-29, 1d
     Design Gate                              :milestone, m1, after a, 0d
 
     section Phase 2 Build and Benchmark
-    EPIC-025B Implement preview GPU lint     :         b, after m1, 2d
+    EPIC-025B Implement preview GPU lint     :done,    b, 2026-11-29, 1d
     EPIC-025C Benchmark and D-070 review     :         c, after b, 1d
     Completion Gate                          :milestone, m2, after c, 0d
 ```
@@ -32,9 +32,9 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-025A](incomplete/EPIC-025A_design-preview-profile-and-gpu-pipeline.md) | Thiết kế & khóa `VK-94..97` cho preview, GPU, pre-warm và lint bản đồ | `main` | 🟡 | 🔵 Ready | — |
-| [EPIC-025B](incomplete/EPIC-025B_implement-preview-gpu-and-lint-upgrades.md) | Cài đặt `--quality preview`, pre-warm, `gl="angle"` & lint `stop_*` | `main` | 🟡 | 📝 Draft | — |
-| [EPIC-025C](incomplete/EPIC-025C_benchmark-and-review-pipeline.md) | Benchmark trên `VP-022_en` & rà soát độc lập `D-070` | `main` | 🟡 | 📝 Draft | — |
+| [EPIC-025A](completed/EPIC-025A_design-preview-profile-and-gpu-pipeline.md) | Thiết kế & khóa `VK-94..97` cho preview, GPU, pre-warm và lint bản đồ | `main` | 🟡 | ✅ Done | 2026-11-29 |
+| [EPIC-025B](completed/EPIC-025B_implement-preview-gpu-and-lint-upgrades.md) | Cài đặt `--quality preview`, pre-warm, `gl="angle"` & lint `stop_*` | `main` | 🟡 | ✅ Done | 2026-11-29 |
+| [EPIC-025C](incomplete/EPIC-025C_benchmark-and-review-pipeline.md) | Benchmark trên `VP-022_en` & rà soát độc lập `D-070` | `main` | 🟡 | 🔵 Ready | — |
 
 ---
 
@@ -43,6 +43,7 @@ gantt
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
 | 2026-11-29 | Scaffold | Khởi tạo `EPIC-025` trực tiếp theo chỉ đạo Owner (`PRO-013 -> epic luôn`) kết hợp nâng cấp `vidkit` từ `VP-022_en`; khóa `EPIC-025A` ở trạng thái `Ready`. |
+| 2026-11-29 | `A`, `B` | Thiết kế lại theo số đo (D-175, D-176), cài đặt và kiểm bốn tầng; `C` chuyển Ready, chưa chạy. |
 
 ---
 
@@ -50,4 +51,4 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Khóa hợp đồng `VK-94..97` và thiết kế các cổng `vidkit` ở `EPIC-025A` | `EPIC-025B`, `EPIC-025C` | Chạy `EPIC-025A` | 🟡 Open |
+| Rà soát độc lập `D-070` (cần ngữ cảnh riêng) | `EPIC-025C` | Owner cho phép mở tác nhân hoặc phiên rà | 🟡 Open |

@@ -1,15 +1,15 @@
 # EPIC-024C — Rà soát độc lập `D-070` và nghiệm thu thực tế tách nền cổ vật `AMN-8`
 
-**Status:** 📝 Draft — Chờ [EPIC-024B](EPIC-024B_implement-artifact-matting-cli.md) hoàn thành
+**Status:** 🔵 Ready (2026-11-29) — chờ người rà độc lập
 **Task type:** Review
 **Reasoning demand:** High — Kiểm tra độc lập ranh giới kiến trúc `D-069`/`D-070`, thử nghiệm trên ảnh cổ vật thật có bệ kính/quai kín và kiểm tra nguy cơ AI bịa chi tiết.
-**Readiness:** Draft — Chờ `EPIC-024B` hoàn tất và gửi bản diff cuối.
+**Readiness:** Ready — `B` xong; đầu vào là diff của commit cài đặt, `VK-93..97`, D-175, D-176 và ghi chú đo của `B`.
 **Source:** [EPIC-024](../README.md) & [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md).
 **Risk:** 🟡 — Rủi ro sót lỗi cắt lẹm chi tiết mảnh cổ vật hoặc rò rỉ phụ thuộc AI vào lõi.
 **Size:** S — Rà soát mã độc lập, chạy test khi có và không có `[matting]`, đối chiếu mắt các cutouts xuất ra.
 **Epic:** [EPIC-024](../README.md)
 **Gate:** De-risk / Toolkit
-**Depends on:** [EPIC-024B](EPIC-024B_implement-artifact-matting-cli.md).
+**Depends on:** [EPIC-024B](../completed/EPIC-024B_implement-artifact-matting-cli.md).
 
 ---
 
@@ -24,8 +24,8 @@ Theo nhịp rà soát độc lập của `vidkit` (`D-070`), công cụ mới ch
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Tasks/epics/EPIC-024_vidkit-artifact-ai-matting/incomplete/EPIC-024A_design-artifact-ai-matting.md` | Hợp đồng `VK-93` | Authoritative | Khóa ở A |
-| `Tasks/epics/EPIC-024_vidkit-artifact-ai-matting/incomplete/EPIC-024B_implement-artifact-matting-cli.md` | Danh sách tệp & test đã sửa | Reference | Khóa ở B |
+| `Tasks/epics/EPIC-024_vidkit-artifact-ai-matting/completed/EPIC-024A_design-artifact-ai-matting.md` | Hợp đồng `VK-93` | Authoritative | Khóa ở A |
+| `Tasks/epics/EPIC-024_vidkit-artifact-ai-matting/completed/EPIC-024B_implement-artifact-matting-cli.md` | Danh sách tệp & test đã sửa | Reference | Khóa ở B |
 | `tools/vidkit/docs/SPEC.md` | `VK-40..50`, `VK-93` | Authoritative | Hiện hành |
 
 ### 1.4 Scope
@@ -55,7 +55,17 @@ Chờ `EPIC-024B` xong, khóa lịch và mẫu kiểm chứng từ kết quả �
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–3 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to | Đạt 100% tiêu chí, ký `PASS` | Not done | Not done |
+| 1 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 1) | Đạt, ký `PASS` | Not done | Not done |
+| 2 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 2) | Đạt, ký `PASS` | Not done | Not done |
+| 3 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 3) | Đạt, ký `PASS` | Not done | Not done |
+
+- **Independent review:** chính tác vụ này; người rà không phải người cài đặt (D-070). Chưa chạy.
 
 ## Notes (written when done)
 Chưa thực hiện — chờ hoàn thành `EPIC-024B`.
+
+## Resume
+- Last verified: `B` xong ngày 2026-11-29, kết quả và giới hạn ở ghi chú của `B`.
+- Unchecked: cả ba tiêu chí.
+- Blocker: cần một người rà có ngữ cảnh riêng (D-070); người cài đặt không tự ký.
+- Next action: chạy rà độc lập khi owner cho phép mở tác nhân hoặc phiên riêng.

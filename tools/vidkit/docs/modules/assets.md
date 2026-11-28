@@ -97,3 +97,24 @@ Nhập `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (`ImageSource`),
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
 | 2026-11-12 | Agent mới, cùng loại mô hình; 38 đột biến | Xem nhật ký của `qa.md` mục 11 (cùng một lượt): năm lỗi của sổ tài sản (bỏ sót hàng, va chạm tiền tố, từ bỏ, giấy phép, dấu cách) đã sửa kèm test | Một lượt; owner xem ở EPIC-009L |
+
+## 12. Tách nền hiện vật (VK-93, [D-175](../../../../Docs/Decisions/D-175_vidkit-artifact-cutout-design.md))
+- Cổng (`contracts/matting.py`): `AlphaPredictor.alpha(image) -> L`, `ForegroundEstimator.foreground(image, alpha) -> RGB`, `ArtifactMatter.cut(image, CutoutSettings) -> Cutout`, `CutoutSheet.write(rows, out, background)`.
+- Cài đặt: `StandardArtifactMatter` (chỉ Pillow), `RembgAlphaPredictor`, `PymattingForegroundEstimator` (hai adapter nhập muộn), `PillowCutoutSheet`.
+- Bất biến: đầu ra cùng khổ hoặc là phần cắt của ảnh gốc; mặt nạ `>= 250` chốt thành 255 và `<= 5` thành 0 (`CutoutSettings.opaque_from`, `clear_to`); mọi pixel `alpha == 255` trùng `RGB` gốc, sai thì `AssetError`.
+- Lỗi: thiếu gói hay model là `MattingUnavailable`; mặt nạ rỗng là `AssetError`.
+- Test: `tests/unit/assets/test_artifact_matter.py`, `tests/module/project/test_video_cutout.py`, đối tượng giả `tests/fakes/matting.py`.
+
+```mermaid
+classDiagram
+    ArtifactMatter <|-- StandardArtifactMatter
+    AlphaPredictor <|-- RembgAlphaPredictor
+    ForegroundEstimator <|-- PymattingForegroundEstimator
+    CutoutSheet <|-- PillowCutoutSheet
+    StandardArtifactMatter --> AlphaPredictor
+    StandardArtifactMatter --> ForegroundEstimator
+    ArtifactMatter ..> Cutout : returns
+    Cutout --> CutoutReport
+    StandardCutoutCommand --> ArtifactMatter
+    StandardCutoutCommand --> CutoutSheet
+```

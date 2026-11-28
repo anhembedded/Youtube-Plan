@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
+from collections.abc import Collection
 from pathlib import Path
 
 __all__ = ["MotionCache", "MotionRenderer"]
@@ -21,6 +22,10 @@ class MotionRenderer(ABC):
     def source_digest(self) -> str:
         """Optional content hash of renderer implementation source files for cache invalidation."""
         return ""
+
+    def render_settings(self) -> dict:
+        """Settings that can change the pixels (for example the GL backend); they are part of the cache key (VK-96)."""
+        return {}
 
     @abstractmethod
     def render_sequence(self, request: dict, output_dir: Path) -> Path:
@@ -48,5 +53,5 @@ class MotionCache(ABC):
         return folder / f"{max(0, frame):06d}.png"
 
     @abstractmethod
-    def prune(self, max_entries: int = 16, max_bytes: int | None = None) -> int:
-        """Remove least-recently-used sequence folders exceeding limits; return count removed."""
+    def prune(self, max_entries: int | None = None, max_bytes: int | None = None, pinned: Collection[Path] = ()) -> int:
+        """Remove least-recently-used sequence folders exceeding the limits (None: no limit), never one of `pinned`; return the count removed (VK-95)."""

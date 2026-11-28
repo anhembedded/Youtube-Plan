@@ -6,6 +6,7 @@ import json
 import os
 import shutil
 import time
+from collections.abc import Collection
 from pathlib import Path
 
 from vidkit.core import MotionCache, MotionRenderer, validate_bridge_manifest
@@ -65,10 +66,9 @@ class ContentAddressedMotionCache(MotionCache):
     'cache'
     """
 
-    def __init__(self, cache_dir: Path, renderer: MotionRenderer | None, auto_prune_entries: int = 12) -> None:
+    def __init__(self, cache_dir: Path, renderer: MotionRenderer | None) -> None:
         self._cache = Path(cache_dir).resolve()
         self._renderer = renderer
-        self._auto_prune = auto_prune_entries
 
     @property
     def cache_dir(self) -> Path:
@@ -85,7 +85,7 @@ class ContentAddressedMotionCache(MotionCache):
         res_hashes = [(k, _file_sha256(Path(v))) for k, v in sorted(dict(request.get("resource_files", {})).items()) if Path(v).is_file()]
         full = {
             "schema_version": 1, "component": comp, "component_version": version,
-            "source_digest": self._renderer.source_digest(),
+            "source_digest": self._renderer.source_digest(), "render_settings": self._renderer.render_settings(),
             "width": int(request["width"]), "height": int(request["height"]),
             "fps": float(request["fps"]), "frames": int(request["frames"]),
             "alpha": str(request.get("alpha", "opaque")), "color_space": "srgb_bt709",
@@ -147,8 +147,6 @@ class ContentAddressedMotionCache(MotionCache):
             _touch_last_used(folder)
         finally:
             lock.unlink(missing_ok=True)
-        if self._auto_prune > 0:
-            self.prune(max_entries=self._auto_prune)
         return folder
 
     def resolve_still(self, request: dict, frame: int = 0) -> Path:
@@ -164,22 +162,25 @@ class ContentAddressedMotionCache(MotionCache):
             self._renderer.render_still(full, out_png, frame=idx)
         return out_png
 
-    def prune(self, max_entries: int = 16, max_bytes: int | None = None) -> int:
+    def _entries(self) -> list[tuple[int, int, Path]]:
+        """`(last used, bytes, folder)` of every finished sequence, newest first."""
         if not self._cache.is_dir():
-            return 0
-        entries = []
-        for sub in self._cache.iterdir():
-            if not sub.is_dir() or not (sub / DONE).is_file():
+            return []
+        done = [sub for sub in self._cache.iterdir() if sub.is_dir() and (sub / DONE).is_file()]
+        found = [(_read_last_used(sub), sum(f.stat().st_size for f in sub.rglob("*") if f.is_file()), sub) for sub in done]
+        return sorted(found, key=lambda item: item[0], reverse=True)
+
+    def prune(self, max_entries: int | None = None, max_bytes: int | None = None, pinned: Collection[Path] = ()) -> int:
+        keep = {Path(p).resolve() for p in pinned}
+        entries = self._entries()
+        held = [size for _, size, sub in entries if sub in keep]
+        kept_n, kept_b, removed = len(held), sum(held), 0
+        for _, size, sub in entries:
+            if sub in keep:
                 continue
-            stamp = _read_last_used(sub)
-            total_b = sum(f.stat().st_size for f in sub.rglob("*") if f.is_file())
-            entries.append((stamp, total_b, sub))
-        entries.sort(key=lambda item: item[0], reverse=True)
-        kept_b, removed = 0, 0
-        for idx, (_, size_b, sub) in enumerate(entries):
-            if idx >= max(0, max_entries) or (max_bytes is not None and kept_b + size_b > max_bytes):
+            if (max_entries is not None and kept_n >= max_entries) or (max_bytes is not None and kept_b + size > max_bytes):
                 shutil.rmtree(sub, ignore_errors=True)
                 removed += 1
             else:
-                kept_b += size_b
+                kept_n, kept_b = kept_n + 1, kept_b + size
         return removed

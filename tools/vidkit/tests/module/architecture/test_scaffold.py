@@ -9,6 +9,8 @@ from tests.module.architecture.source_tree import PKG, ROOT, py_files
 
 STDLIB = set(sys.stdlib_module_names)
 ALLOWED_THIRD_PARTY = {"PIL", "cv2", "numpy"}  # D-067 (PIL), D-116 (cv2, numpy optional acceleration)
+# D-174 section 6, D-175: the optional [matting] packages, each importable by its one adapter only
+ONE_ADAPTER_ONLY = {"rembg": "rembg_alpha_predictor.py", "pymatting": "pymatting_foreground.py"}
 
 
 def runner_levels() -> tuple[str, ...]:
@@ -42,6 +44,8 @@ class TestScaffold(unittest.TestCase):
                     names = [a.name for a in node.names] if isinstance(node, ast.Import) else [node.module or ""] if isinstance(node, ast.ImportFrom) and not node.level else []
                     for name in names:
                         top = name.split(".")[0]
+                        if ONE_ADAPTER_ONLY.get(top) == path.name:
+                            continue
                         if top and top not in STDLIB | ALLOWED_THIRD_PARTY | {"vidkit", "tests"}:
                             self.fail(f"{path.relative_to(ROOT)} imports {name}")
 

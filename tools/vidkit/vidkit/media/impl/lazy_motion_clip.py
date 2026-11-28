@@ -54,6 +54,15 @@ class LazyMotionFootageClip(FootageClip):
         except OSError as e:
             raise MediaError(f"cannot read rendered motion frame: {e}", file=str(path), fix="delete the motion_cache folder and re-render") from e
 
+    def prepare(self) -> Path:
+        """Render the whole sequence now (or find it in the cache) and keep its frame list, so no frame draw starts the renderer later (VK-95)."""
+        if self._cache is None:
+            raise MediaError("LazyMotionFootageClip has no MotionCache", fix="wire ContentAddressedMotionCache")
+        folder = self._cache.resolve_sequence(self._request)
+        files = [folder / f"{i:06d}.png" for i in range(self._first, self._first + self._count)]
+        self._resolved = SequenceFootageClip(files, self._size, self._fps, rgba=self._rgba, layout_boxes=self._boxes)
+        return folder
+
     def frame(self, index: int) -> Image.Image:
         if self._cache is None:
             raise MediaError("LazyMotionFootageClip has no MotionCache", fix="wire ContentAddressedMotionCache")
@@ -62,7 +71,5 @@ class LazyMotionFootageClip(FootageClip):
         if self.still_only and self._resolved is None:
             return self._load_png(self._cache.resolve_still(self._request, frame=abs_idx))
         if self._resolved is None:
-            folder = self._cache.resolve_sequence(self._request)
-            files = [folder / f"{i:06d}.png" for i in range(self._first, self._first + self._count)]
-            self._resolved = SequenceFootageClip(files, self._size, self._fps, rgba=self._rgba, layout_boxes=self._boxes)
+            self.prepare()
         return self._resolved.frame(clamped)

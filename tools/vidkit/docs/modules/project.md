@@ -130,3 +130,24 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | :--- | :--- | :--- | :--- |
 | 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; 11 đột biến (10 bị bắt) | Không chặn; 4 cần sửa, 8 nhỏ; đã sửa: thiếu test cho `video-make`, manifest sai hình dạng làm `check` đổ, phụ đề đã duyệt có thể bị làm lại sau checkout mới, mã băm đầu ra chưa có test, đầu vào thiếu hay ngoài repo, manifest cũ còn lại khi dựng lại hỏng, `FLAG` thành cảnh báo | Một lượt, cùng loại mô hình |
 | 2026-11-13 | Agent mới, cùng loại mô hình, ngữ cảnh riêng (D-082); nhóm V, W của mốc 5; 12 đột biến (6 bị bắt, 6 không) | Không chặn; yếu ở VK-57 (bản kê và kiểm tệp nhạc không test), VK-55 ("không sửa tệp" chỉ là lời), VK-59 (đoạn tiếng) | Đã sửa VK-57 và VK-59; VK-55 để mở (nhỏ); xem EPIC-009W, Notes |
+
+## 12. Hồ sơ dựng, pha chuyển động và `video-cutout` (VK-93 đến VK-96, [D-176](../../../../Docs/Decisions/D-176_vidkit-preview-motion-phase-and-gl.md))
+- `models/render_profile.py`: `RenderProfile`, `MotionSettings`; `impl/render_adapters.py`: `render_profile`, `scaled_project`, `encode_profile`, `resolve_gl`.
+- `contracts/motion_preparer.py`: `MotionPreparer.prepare(built, max_bytes, windows)`; cài đặt `SequentialMotionPreparer` đọc `Layer.footage_clips()` và gọi `FootageClip.prepare()`.
+- `video-build`: lint, pha chuyển động, trộn âm, dựng khung. `video-scene` chỉ chuẩn bị các cảnh được chọn.
+- `impl/video_cutout_cli.py`: `StandardCutoutCommand(ArtifactMatter, CutoutSheet, Reporter)`.
+
+```mermaid
+sequenceDiagram
+    participant B as video-build
+    participant P as MotionPreparer
+    participant C as MotionCache
+    participant R as render workers
+    B->>B: build scenes and lint
+    B->>P: prepare(built, max bytes)
+    loop each footage clip, one at a time
+        P->>C: resolve_sequence (through FootageClip.prepare)
+    end
+    P->>C: prune(max bytes, pinned folders)
+    B->>R: draw frames from cached sequences
+```

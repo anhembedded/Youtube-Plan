@@ -155,3 +155,6 @@ classDiagram
 | Ngày | Người rà soát | Phát hiện chặn / cần sửa / nhỏ | Kết luận |
 | :--- | :--- | :--- | :--- |
 | 2026-11-15 | Rà soát độc lập EPIC-014B (D-070, D-116): bộ đo một lượt có bộ nhớ đệm và trích xuất khung hình song song | 0 chặn, 1 cần sửa: `FfmpegMeter` lưu đệm `(path, size, mtime_ns)` tránh đo lại tệp không đổi; `FrameGrabber.grab_many` chạy song song đa luồng giảm thời gian vẽ tờ ghép từ ~4 s xuống ~1,2 s | Đạt; bốn tầng test và test hợp đồng xanh hoàn toàn |
+
+## 13. Nhãn bản đồ động (VK-97)
+`TextOverlapRule` cảnh báo (`warning`) khi hộp `stop_*` của một FX-17 chạm `title_cartouche`, `compass_scale` hoặc `legend_box` của cùng lớp.

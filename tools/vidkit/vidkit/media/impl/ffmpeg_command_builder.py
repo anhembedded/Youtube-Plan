@@ -29,12 +29,12 @@ class FfmpegCommandBuilder(CommandBuilder):
         cap, common = profile.maxrate_kbps, ["-profile:v", "high", "-level", profile.level, "-g", str(gop)]
         limits = ["-maxrate", f"{cap}k", "-bufsize", f"{cap * 2}k"]
         if self._codec == "h264_nvenc":
-            nvenc_presets = {"medium": "p4", "slow": "p6"}
+            nvenc_presets = {"veryfast": "p1", "medium": "p4", "slow": "p6"}
             return ["-c:v", "h264_nvenc", *common, "-no-scenecut", "1", "-rc", "vbr", "-cq", str(profile.crf), "-b:v", "0", *limits, "-preset", nvenc_presets.get(profile.preset, "p5")]
         if self._codec == "h264_amf":
-            return ["-c:v", "h264_amf", *common, "-usage", "transcoding", "-quality", "quality" if profile.preset == "slow" else "balanced", "-rc", "vbr_peak", "-b:v", f"{cap * 3 // 4}k", *limits]
+            return ["-c:v", "h264_amf", *common, "-usage", "transcoding", "-quality", {"veryfast": "speed", "slow": "quality"}.get(profile.preset, "balanced"), "-rc", "vbr_peak", "-b:v", f"{cap * 3 // 4}k", *limits]
         if self._codec == "h264_qsv":
-            qsv_presets = {"medium": "medium", "slow": "slower"}
+            qsv_presets = {"veryfast": "veryfast", "medium": "medium", "slow": "slower"}
             return ["-c:v", "h264_qsv", *common, "-global_quality", str(profile.crf), "-look_ahead", "0", *limits, "-preset", qsv_presets.get(profile.preset, "medium")]
         return ["-c:v", "libx264", *common, "-sc_threshold", "0", "-crf", str(profile.crf), *limits, "-preset", profile.preset]
 

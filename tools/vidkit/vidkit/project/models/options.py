@@ -5,6 +5,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import TYPE_CHECKING
 
+from .render_profile import MotionSettings
+
 if TYPE_CHECKING:
     from vidkit.core import MediaFacts
     from vidkit.qa import CheckRow, Levels
@@ -13,6 +15,7 @@ __all__ = [
     "BenchOptions",
     "BuildOptions",
     "CheckOptions",
+    "CutoutOptions",
     "FrameOptions",
     "FxDemoOptions",
     "JoinVoiceOptions",
@@ -40,6 +43,7 @@ class BuildOptions:
     lint_only: bool = False
     draft_scale: float = 1.0
     audio_only: bool = False
+    motion: MotionSettings = field(default_factory=MotionSettings)
 
 
 @dataclass(frozen=True)
@@ -57,6 +61,7 @@ class MakeOptions:
     repo: Path | None = None
     draft_scale: float = 1.0
     audio_only: bool = False
+    motion: MotionSettings = field(default_factory=MotionSettings)
 
     def to_build_options(self, lint_only: bool = False) -> BuildOptions:
         """Forward applicable options to `BuildOptions` without manual Namespace construction."""
@@ -70,6 +75,7 @@ class MakeOptions:
             lint_only=lint_only,
             draft_scale=self.draft_scale,
             audio_only=self.audio_only,
+            motion=self.motion,
         )
 
     def to_subtitles_options(self) -> SubtitlesOptions:
@@ -107,6 +113,7 @@ class FrameOptions:
     out: Path | None = None
     repo: Path | None = None
     accel: str = "auto"
+    motion: MotionSettings = field(default_factory=MotionSettings)
 
 
 @dataclass(frozen=True)
@@ -121,6 +128,7 @@ class SceneOptions:
     out: Path | None = None
     repo: Path | None = None
     draft_scale: float = 1.0
+    motion: MotionSettings = field(default_factory=MotionSettings)
 
 
 @dataclass(frozen=True)
@@ -246,3 +254,17 @@ class BenchOptions:
     repo: Path | None = None
     encoder: str = "auto"
     accel: str = "auto"
+
+
+@dataclass(frozen=True)
+class CutoutOptions:
+    """Options for `video-cutout`."""
+    inputs: tuple[Path, ...]
+    out: Path
+    model: str = "birefnet-general"        # D-174
+    erode_px: int = 0
+    defringe: bool = True
+    crop_margin: int | None = None
+    sheet: Path | None = None
+    background: tuple[int, int, int] = (24, 28, 44)
+    force: bool = False

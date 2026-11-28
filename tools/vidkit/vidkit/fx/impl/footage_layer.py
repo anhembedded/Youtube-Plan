@@ -176,6 +176,9 @@ class FootageLayer(Overlay):
         if self._transparent:
             self._draw_transparent(canvas, frame, n, t, a, ctx)
             return
+        if self._fills_canvas(frame, canvas.size, t):
+            self._put(canvas, self._shade(frame, n), a)
+            return
         picture = Picture(frame if frame.mode in ("RGB", "RGBA") else frame.convert("RGB"), (0, 0, 0))
         if self._rect is not None:
             w, h = canvas.size
@@ -192,11 +195,24 @@ class FootageLayer(Overlay):
             return
         sampled = self._sampler.sample_uncached(picture, self._crop(canvas.size, frame.size, t), canvas.size)
         rgb = sampled.image if sampled.image.mode == "RGB" else sampled.convert("RGB")
-        shown = self._shade(rgb, n)
+        self._put(canvas, self._shade(rgb, n), a)
+
+    def _fills_canvas(self, frame: Image.Image, size: tuple[int, int], t: float) -> bool:
+        """True when sampling would only copy the frame: opaque, whole-frame, same size and an identity crop (VK-97)."""
+        if self._rect is not None or frame.mode != "RGB" or frame.size != size:
+            return False
+        crop = self._crop(size, frame.size, t)
+        return abs(crop.left) < 1e-9 and abs(crop.top) < 1e-9 and abs(crop.width - size[0]) < 1e-9
+
+    @staticmethod
+    def _put(canvas: Canvas, shown: Image.Image, a: float) -> None:
         if a >= 1.0:
             canvas.paste(shown, (0, 0))
         else:
             canvas.composite(shown.convert("RGBA"), a)
+
+    def footage_clips(self) -> tuple[FootageClip, ...]:
+        return () if self._clip is None else (self._clip,)
 
     def clear_cache(self) -> None:
         """Clears transient sampler and vignette caches (PRB-5, EPIC-016F, EPIC-016H)."""

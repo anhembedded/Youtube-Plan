@@ -1,15 +1,15 @@
 # EPIC-025C — Benchmark trên `VP-022_en` và rà soát độc lập `D-070` cho `EPIC-025`
 
-**Status:** 📝 Draft — Chờ [EPIC-025B](EPIC-025B_implement-preview-gpu-and-lint-upgrades.md) hoàn thành
+**Status:** 🔵 Ready (2026-11-29) — chờ người rà độc lập
 **Task type:** Review
 **Reasoning demand:** High — Đo thời gian, peak RAM và chất lượng thị giác thực tế trên `VP-022_en`, đối chiếu pixel bản `final` không đổi và rà soát độc lập `D-070` toàn bộ thay đổi trong `vidkit`.
-**Readiness:** Draft — Chờ `EPIC-025B` hoàn tất và nộp diff/bộ test.
+**Readiness:** Ready — `B` xong; đầu vào là diff của commit cài đặt, `VK-93..97`, D-175, D-176 và ghi chú đo của `B`.
 **Source:** [EPIC-025](../README.md) & [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md).
 **Risk:** 🟡 — Cần chứng minh thực tế trên dự án 8m10s (`VP-022_en`), tránh nhận định bằng ước lượng.
 **Size:** S — Chạy benchmark thật `preview` vs `final`, kiểm tra peak RAM, rà mã độc lập, ký `PASS`/`FAIL`.
 **Epic:** [EPIC-025](../README.md)
 **Gate:** De-risk / Toolkit
-**Depends on:** [EPIC-025B](EPIC-025B_implement-preview-gpu-and-lint-upgrades.md).
+**Depends on:** [EPIC-025B](../completed/EPIC-025B_implement-preview-gpu-and-lint-upgrades.md).
 
 ---
 
@@ -24,8 +24,8 @@ Xác nhận `preview` (`480p @ 10 fps`) chạy nhanh, đúng tiếng–hình, kh
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Tasks/epics/EPIC-025_vidkit-preview-profile-and-gpu-pipeline/incomplete/EPIC-025A_design-preview-profile-and-gpu-pipeline.md` | Hợp đồng `VK-94..97` | Authoritative | Khóa ở A |
-| `Tasks/epics/EPIC-025_vidkit-preview-profile-and-gpu-pipeline/incomplete/EPIC-025B_implement-preview-gpu-and-lint-upgrades.md` | Danh sách tệp & kết quả từ B | Reference | Khóa ở B |
+| `Tasks/epics/EPIC-025_vidkit-preview-profile-and-gpu-pipeline/completed/EPIC-025A_design-preview-profile-and-gpu-pipeline.md` | Hợp đồng `VK-94..97` | Authoritative | Khóa ở A |
+| `Tasks/epics/EPIC-025_vidkit-preview-profile-and-gpu-pipeline/completed/EPIC-025B_implement-preview-gpu-and-lint-upgrades.md` | Danh sách tệp & kết quả từ B | Reference | Khóa ở B |
 | `Docs/Niches/AMN-8_Museum-Object-Stories/Videos/silk-road-persia-tang-nara-2026/produce/VP-022_en/project.json` | Dự án đối chứng 8m10s | Reference | Hiện hành (`VP-022_en`) |
 
 ### 1.4 Scope
@@ -55,7 +55,17 @@ Chờ `EPIC-025B` hoàn tất, tiến hành rà mã và chạy benchmark đối 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–3 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` | Toàn bộ PASS | Not done | Not done |
+| 1 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 1) | Đạt, ký `PASS` | Not done | Not done |
+| 2 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 2) | Đạt, ký `PASS` | Not done | Not done |
+| 3 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 3) | Đạt, ký `PASS` | Not done | Not done |
+
+- **Independent review:** chính tác vụ này; người rà không phải người cài đặt (D-070). Chưa chạy.
 
 ## Notes (written when done)
 Chưa thực hiện — chờ hoàn thành `EPIC-025B`.
+
+## Resume
+- Last verified: `B` xong ngày 2026-11-29, kết quả và giới hạn ở ghi chú của `B`.
+- Unchecked: cả ba tiêu chí.
+- Blocker: cần một người rà có ngữ cảnh riêng (D-070); người cài đặt không tự ký.
+- Next action: chạy rà độc lập khi owner cho phép mở tác nhân hoặc phiên riêng.

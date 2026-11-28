@@ -12,7 +12,7 @@ from ..models.options import FrameOptions
 from .console_reporter import ConsoleReporter
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
-from .render_adapters import add_acceleration_argument
+from .render_adapters import add_acceleration_argument, add_motion_arguments, motion_settings
 from .repo_root import find_repo_root
 from .video_build_cli import compose_video, load_pack
 
@@ -28,6 +28,7 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--at", type=float, nargs="+", required=True, help="video seconds to render")
     add_acceleration_argument(parser)
+    add_motion_arguments(parser)
     parser.add_argument("--out", type=Path, default=None, help="folder for the PNG files (default: build/frames in the project; files are named by the second to the millisecond)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
 
@@ -47,11 +48,11 @@ class StandardFrameCommand(FrameCommand):
             repo = options.repo or self._repo_finder(options.folder)
             project = self._project_loader.load(options.folder)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
-            built, ctx, _ = compose_video(project, pack, accel=options.accel)
+            built, ctx, _ = compose_video(project, pack, accel=options.accel, motion=options.motion)
             for placed in built.scene.placed_layers():
-                clip = getattr(placed.layer, "_clip", None)
-                if hasattr(clip, "still_only"):
-                    clip.still_only = True
+                for clip in placed.layer.footage_clips():
+                    if hasattr(clip, "still_only"):
+                        clip.still_only = True
             out = options.out or project.output / "frames"
             out.mkdir(parents=True, exist_ok=True)
             for t in options.at:
@@ -79,6 +80,7 @@ def run_video_frame(args: argparse.Namespace) -> int:
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
         accel=getattr(args, "accel", "auto"),
+        motion=motion_settings(args),
     )
     repo = opts.repo or find_repo_root(opts.folder)
     cmd = StandardFrameCommand(

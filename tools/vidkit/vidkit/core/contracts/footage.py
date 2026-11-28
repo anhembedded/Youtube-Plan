@@ -35,6 +35,10 @@ class FootageClip(ABC):
     def frame(self, index: int) -> Image.Image:
         """The RGB or straight-RGBA picture of frame `index`; an index outside the run gives its nearest frame. The result depends only on the arguments (VK-01)."""
 
+    def prepare(self) -> Path | None:
+        """Make every frame of the run ready before frames are drawn (VK-95); return the cache folder the run now depends on, or None when it needs none."""
+        return None
+
     def layout_boxes(self) -> tuple[dict, ...]:
         """Normalized `[x0, y0, x1, y1]` layout bounding boxes exported by a motion renderer for QA overlap checks (VK-91)."""
         return ()

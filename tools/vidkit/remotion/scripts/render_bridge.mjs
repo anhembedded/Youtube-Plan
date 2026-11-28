@@ -22,14 +22,15 @@ const MIME_BY_EXT = {
 };
 
 function parseArgs(argv) {
-  const out = {mode: "sequence", request: "", out: "", frame: 0};
+  const out = {mode: "sequence", request: "", out: "", frame: 0, gl: "null"};
   for (let i = 2; i < argv.length; i++) {
     if (argv[i] === "--mode") out.mode = argv[++i];
     else if (argv[i] === "--request") out.request = argv[++i];
     else if (argv[i] === "--out") out.out = argv[++i];
     else if (argv[i] === "--frame") out.frame = Number(argv[++i] || 0);
+    else if (argv[i] === "--gl") out.gl = argv[++i];
   }
-  if (!out.request || !out.out) throw new Error("Usage: render_bridge.mjs --mode sequence|still --request <json> --out <path>");
+  if (!out.request || !out.out) throw new Error("Usage: render_bridge.mjs --mode sequence|still --request <json> --out <path> [--frame n] [--gl backend|null]");
   return out;
 }
 
@@ -142,21 +143,22 @@ async function main() {
   try {
     const t0 = performance.now(), serveUrl = await getCachedBundle(), bundleMs = performance.now() - t0;
     const inputProps = buildInputProps(rawReq, baseUrl, compVersion);
-    const composition = await selectComposition({serveUrl, id: rawReq.component, inputProps});
+    const chromiumOptions = {gl: args.gl === "null" ? null : args.gl};
+    const composition = await selectComposition({serveUrl, id: rawReq.component, inputProps, chromiumOptions});
     const concurrency = Math.max(1, Math.min(4, Math.floor(os.cpus().length / 2)));
     if (args.mode === "still") {
       const outFile = path.resolve(args.out);
       fs.mkdirSync(path.dirname(outFile), {recursive: true});
-      await renderStill({composition, serveUrl, output: outFile, frame: Math.max(0, Math.min(composition.durationInFrames - 1, args.frame)), imageFormat: "png", inputProps});
+      await renderStill({composition, serveUrl, output: outFile, frame: Math.max(0, Math.min(composition.durationInFrames - 1, args.frame)), imageFormat: "png", inputProps, chromiumOptions});
       return;
     }
     const outDir = path.resolve(args.out), rawDir = path.join(outDir, "_raw_frames");
     fs.rmSync(rawDir, {recursive: true, force: true});
     fs.mkdirSync(rawDir, {recursive: true});
     const tr0 = performance.now();
-    await renderFrames({composition, serveUrl, outputDir: rawDir, imageFormat: "png", inputProps, concurrency, onFrameUpdate: () => { peakRss = Math.max(peakRss, process.memoryUsage().rss); }});
+    await renderFrames({composition, serveUrl, outputDir: rawDir, imageFormat: "png", inputProps, chromiumOptions, concurrency, onFrameUpdate: () => { peakRss = Math.max(peakRss, process.memoryUsage().rss); }});
     const renderMs = performance.now() - tr0, bytes = finalizePngSequence(rawDir, outDir, composition.durationInFrames);
-    writeBridgeOutputs(outDir, composition, inputProps, rawReq, {total_ms: Math.round(performance.now() - tStart), bundle_ms: Math.round(bundleMs), render_ms: Math.round(renderMs), ms_per_frame: Number((renderMs / composition.durationInFrames).toFixed(2)), node_peak_rss_mb: Number((peakRss / 1048576).toFixed(2)), total_png_bytes: bytes, total_png_mib: Number((bytes / 1048576).toFixed(2)), concurrency});
+    writeBridgeOutputs(outDir, composition, inputProps, rawReq, {total_ms: Math.round(performance.now() - tStart), bundle_ms: Math.round(bundleMs), render_ms: Math.round(renderMs), ms_per_frame: Number((renderMs / composition.durationInFrames).toFixed(2)), node_peak_rss_mb: Number((peakRss / 1048576).toFixed(2)), total_png_bytes: bytes, total_png_mib: Number((bytes / 1048576).toFixed(2)), concurrency, gl: args.gl});
   } finally {
     clearInterval(timer);
     server.close();
