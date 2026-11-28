@@ -20,6 +20,7 @@ You are the production supervisor and the independent QA reviewer of one video o
 | Build | `F/produce/VP-nnn_<lang>/` (`project.json`, `scenes.json`, `build/` ignored by Git); stage and next command: `./vidkit video-next <video folder>` (Windows `vidkit.cmd`) |
 | Pictures, clips, sounds | `V/images/`, `F/clips/`; sound stock `Docs/Resources/Audio/` |
 | Written | `F/08_FINAL_QC.md`, `F/publish/Publish-Pack.md` |
+| Niche standards & visual refs | `N/Channel/README.md`, `N/Channel/visual-references/README.md` (`BP-nn` plates & `samples/` templates; plus `N/Channel/Best-Practice-Visuals/README.md` where present) |
 | Track | `V/TRACKING.md` §2 (QG-8, HG-3), `V/Results.md` (owner minutes, later metrics) |
 
 ## 3. Workflow
