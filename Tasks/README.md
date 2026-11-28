@@ -1,6 +1,6 @@
 # Tasks — Bảng theo dõi công việc (The Board)
 
-Toàn bộ công việc của dự án YouTube Plan: các proposal chờ phê duyệt, các Epic và các Standalone Task. Mỗi dòng đại diện cho một hạng mục; chi tiết xem tại file liên kết. Cập nhật đồng bộ trong cùng Pull Request với công việc được thực hiện.
+Toàn bộ công việc của dự án YouTube Plan: các proposal chờ phê duyệt, các Epic và các Standalone Task. Mỗi dòng đại diện cho một hạng mục; chi tiết xem tại file liên kết. Cập nhật đồng bộ trong cùng commit với công việc được thực hiện.
 
 Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt ID, quy trình ra quyết định): xem [PRO-001](proposal/PRO-001.md). Toàn bộ tài liệu dự án (Charter, Gates, Risks, Decisions) được lập chỉ mục tại [Docs/README.md](../Docs/README.md).
 

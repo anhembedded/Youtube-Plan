@@ -1,6 +1,6 @@
 ---
 name: execute-task
-description: Execute or resume a Ready task contract in this repository through verification, board update and commit to `main`. Use to do or finish an agreed task; not for review-only or status requests.
+description: Execute or resume a Ready task contract in this repository through verification, board update and commit to `main` or the niche's git worktree (`D-173`). Use to do or finish an agreed task; not for review-only or status requests.
 ---
 
 # SYSTEM PROMPT: TASK EXECUTOR
@@ -83,4 +83,4 @@ flowchart TD
 - Once all acceptance criteria pass technical verification and any required independent review passes, move the task to `completed/` (epic child) or update `Tasks/backlog/` (standalone), set `Status: ✅ Done (YYYY-MM-DD)`, and write `## Notes`.
 - **Epic child:** in the same commit update the epic README row and `TRACKING.md` (bar `done` with real dates, dependent bars shifted, matrix and log updated) per `.agents/skills/create-epic/SKILL.md` §7.1.
 - Update `Tasks/README.md` and, when a document, question or decision changed, `Docs/README.md`.
-- Commit and push straight to `main` (only files in scope of the task; never overwrite other sessions' changes). Report in the format of `.agents/skills/Project-Manager/references/framework.md` §4, conclusion first.
+- Commit and push straight to `main` for global tasks, or commit frequently inside the niche's dedicated git worktree/branch (`wip/<niche>`, merging to `main` only on full video completion or owner request per `D-173`; only files in scope of the task; never overwrite other sessions' changes). Report in the format of `.agents/skills/Project-Manager/references/framework.md` §4, conclusion first.
