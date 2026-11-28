@@ -130,8 +130,8 @@ const LegendSwatchRow: React.FC<{
           <line x1={2 * scale} y1={9 * scale} x2={42 * scale} y2={9 * scale} stroke={tokens.goldCore} strokeWidth={3.0 * scale} strokeLinecap="round" />
         </>
       )}
-      {item.tier === "dark" && <line x1={2 * scale} y1={9 * scale} x2={42 * scale} y2={9 * scale} stroke={tokens.networkDark} strokeWidth={2.4 * scale} strokeLinecap="round" />}
-      {item.tier === "dashed" && <line x1={2 * scale} y1={9 * scale} x2={42 * scale} y2={9 * scale} stroke={tokens.spurCrimson} strokeWidth={2.2 * scale} strokeDasharray={`${5.5 * scale} ${4 * scale}`} strokeLinecap="round" />}
+      {item.tier === "dark" && <line x1={2 * scale} y1={9 * scale} x2={42 * scale} y2={9 * scale} stroke={tokens.networkDark} strokeWidth={3.2 * scale} strokeLinecap="round" />}
+      {item.tier === "dashed" && <line x1={2 * scale} y1={9 * scale} x2={42 * scale} y2={9 * scale} stroke={tokens.spurCrimson} strokeWidth={3.0 * scale} strokeDasharray={`${8.5 * scale} ${5.5 * scale}`} strokeLinecap="round" />}
       {item.tier === "zone" && <circle cx={22 * scale} cy={9 * scale} r={8 * scale} fill={tokens.sphereFill} fillOpacity={0.55} stroke={tokens.goldCore} strokeWidth={1 * scale} />}
     </svg>
     <span style={{fontFamily: FONT_FAMILIES.serif, fontSize: 16 * scale, lineHeight: 1.18, color: tokens.inkPrimary}}>

@@ -129,10 +129,12 @@ export interface ArchivalPlateItemSpec {
   title: LocalizedText;
   subtitle: LocalizedText;
   imageAsset: string;
+  aspect?: "portrait" | "wide";
 }
 
 export interface ArchivalPairedPlatesProps {
   variant?: "B1" | "B2" | "B3";
+  frameStyle?: "archival" | "cutout";
   topTag: LocalizedText;
   title: LocalizedText;
   subtitle?: LocalizedText;

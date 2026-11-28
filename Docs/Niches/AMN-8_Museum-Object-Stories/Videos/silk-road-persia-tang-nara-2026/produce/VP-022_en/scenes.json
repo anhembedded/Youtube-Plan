@@ -610,7 +610,24 @@
           "source_column": [
             0.22,
             0.58
-          ]
+          ],
+          "map": {
+            "layers": [
+              "land",
+              "lakes",
+              "rivers",
+              "admin_0_boundary_lines_land"
+            ],
+            "names": [
+              "Taq-e Bostan",
+              "Samarkand",
+              "Dunhuang",
+              "Chang'an",
+              "Yangzhou",
+              "Kyushu",
+              "Nara"
+            ]
+          }
         },
         {
           "fx": "FX-02",
@@ -816,7 +833,24 @@
           "source_column": [
             0.22,
             0.58
-          ]
+          ],
+          "map": {
+            "layers": [
+              "land",
+              "lakes",
+              "rivers",
+              "admin_0_boundary_lines_land"
+            ],
+            "names": [
+              "Taq-e Bostan",
+              "Samarkand",
+              "Dunhuang",
+              "Chang'an",
+              "Yangzhou",
+              "Kyushu",
+              "Nara"
+            ]
+          }
         }
       ],
       "sfx": [
@@ -1985,7 +2019,7 @@
               },
               "x": 960,
               "y": 540,
-              "w": 1836
+              "w": 1920
             }
           ]
         },
@@ -1998,15 +2032,15 @@
               },
               "x": 960,
               "y": 540,
-              "w": 1836
+              "w": 1920
             },
             {
               "t": {
                 "say": "Later Chinese"
               },
-              "x": 1020,
-              "y": 515,
-              "w": 1640
+              "x": 960,
+              "y": 540,
+              "w": 1920
             }
           ]
         },
@@ -2103,7 +2137,24 @@
           "source_column": [
             0.22,
             0.58
-          ]
+          ],
+          "map": {
+            "layers": [
+              "land",
+              "lakes",
+              "rivers",
+              "admin_0_boundary_lines_land"
+            ],
+            "names": [
+              "Taq-e Bostan",
+              "Samarkand",
+              "Dunhuang",
+              "Chang'an",
+              "Yangzhou",
+              "Kyushu",
+              "Nara"
+            ]
+          }
         }
       ],
       "sfx": [
@@ -2146,15 +2197,15 @@
               "t": {
                 "say": "Japan, meanwhile"
               },
-              "x": 1260,
-              "y": 518,
-              "w": 1340
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1320,
-              "y": 500,
-              "w": 1220
+              "x": 960,
+              "y": 540,
+              "w": 1920
             }
           ]
         },
@@ -2224,7 +2275,24 @@
           "source_column": [
             0.22,
             0.58
-          ]
+          ],
+          "map": {
+            "layers": [
+              "land",
+              "lakes",
+              "rivers",
+              "admin_0_boundary_lines_land"
+            ],
+            "names": [
+              "Taq-e Bostan",
+              "Samarkand",
+              "Dunhuang",
+              "Chang'an",
+              "Yangzhou",
+              "Kyushu",
+              "Nara"
+            ]
+          }
         }
       ],
       "sfx": [
@@ -2271,7 +2339,7 @@
               },
               "x": 960,
               "y": 540,
-              "w": 1836
+              "w": 1920
             }
           ]
         },
@@ -2283,16 +2351,16 @@
                 "say": "Returning delegations"
               },
               "x": 960,
-              "y": 520,
-              "w": 1740
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Multiple routes"
               },
-              "x": 1015,
-              "y": 495,
-              "w": 1520
+              "x": 960,
+              "y": 540,
+              "w": 1920
             }
           ]
         },
@@ -2353,7 +2421,24 @@
           "source_column": [
             0.22,
             0.58
-          ]
+          ],
+          "map": {
+            "layers": [
+              "land",
+              "lakes",
+              "rivers",
+              "admin_0_boundary_lines_land"
+            ],
+            "names": [
+              "Taq-e Bostan",
+              "Samarkand",
+              "Dunhuang",
+              "Chang'an",
+              "Yangzhou",
+              "Kyushu",
+              "Nara"
+            ]
+          }
         },
         {
           "fx": "FX-02",
@@ -2925,7 +3010,24 @@
           "source_column": [
             0.22,
             0.58
-          ]
+          ],
+          "map": {
+            "layers": [
+              "land",
+              "lakes",
+              "rivers",
+              "admin_0_boundary_lines_land"
+            ],
+            "names": [
+              "Taq-e Bostan",
+              "Samarkand",
+              "Dunhuang",
+              "Chang'an",
+              "Yangzhou",
+              "Kyushu",
+              "Nara"
+            ]
+          }
         }
       ],
       "sfx": [
@@ -4057,6 +4159,7 @@
       "alpha": "opaque",
       "props": {
         "variant": "B3",
+        "frameStyle": "cutout",
         "topTag": "AMN-8 · INSTRUMENT STUDY (CMA 1931.450)",
         "title": "Angular Harp Geometry — Dual Angles",
         "subtitle": "(Curved Soundbox & Sound-Box Support)",
@@ -4084,7 +4187,8 @@
         "left": {
           "title": "Taq-e Bostan Relief",
           "subtitle": "Boar-hunt boat harpists (Iran · 1840s–60s photo)",
-          "imageAsset": "VA-30q_taq-relief.png"
+          "imageAsset": "VA-30q_taq-relief.png",
+          "aspect": "wide"
         },
         "right": {
           "title": "Shoso-in Kugo Harp",
@@ -4163,14 +4267,1939 @@
         "statValue": "200+",
         "statLabel": "SURVIVING NARA MASKS"
       }
+    },
+    "VA-19b_sc4": {
+      "component": "HistoricalMap",
+      "alpha": "opaque",
+      "props": {
+        "window": [
+          111.5,
+          143.0,
+          23.0,
+          44.0
+        ],
+        "cameraPush": 0.036,
+        "legendBox": [
+          0.74,
+          0.64,
+          0.968,
+          0.835
+        ],
+        "title": {
+          "en": "612 CE · Mimashi\nReaches Japan."
+        },
+        "subtitle": {
+          "en": "Nihon shoki (720 CE) records Mimashi bringing gigaku from Baekje after studying in Wu."
+        },
+        "zones": [
+          {
+            "id": "z_baekje",
+            "lon": 126.9,
+            "lat": 36.4,
+            "radiusDeg": 3.2,
+            "revealAt": 0.22
+          },
+          {
+            "id": "z_nara",
+            "lon": 135.81,
+            "lat": 34.69,
+            "radiusDeg": 3.0,
+            "revealAt": 0.65
+          }
+        ],
+        "routes": [
+          {
+            "id": "r_wu_baekje",
+            "tier": "dashed",
+            "startAt": 0.04,
+            "endAt": 0.45,
+            "points": [
+              [
+                118.8,
+                30.8
+              ],
+              [
+                123.5,
+                34.0
+              ],
+              [
+                126.9,
+                36.4
+              ]
+            ]
+          },
+          {
+            "id": "r_mimashi_sea",
+            "tier": "gold",
+            "startAt": 0.08,
+            "endAt": 0.86,
+            "arrows": [
+              0.28,
+              0.68,
+              0.92
+            ],
+            "motif": "ship",
+            "motifProgressRange": [
+              0.6,
+              0.72
+            ],
+            "points": [
+              [
+                118.8,
+                30.8
+              ],
+              [
+                123.5,
+                34.0
+              ],
+              [
+                126.9,
+                36.4
+              ],
+              [
+                130.4,
+                33.8
+              ],
+              [
+                133.5,
+                34.2
+              ],
+              [
+                135.81,
+                34.69
+              ]
+            ]
+          }
+        ],
+        "stops": [
+          {
+            "id": "wu",
+            "lon": 118.8,
+            "lat": 30.8,
+            "name": {
+              "en": "SOUTHERN CHINA\n(WU REGION)"
+            },
+            "note": {
+              "en": "Early continental\nstage training"
+            },
+            "labelOffset": [
+              0,
+              30
+            ],
+            "revealAt": 0.02
+          },
+          {
+            "id": "baekje",
+            "lon": 126.9,
+            "lat": 36.4,
+            "name": {
+              "en": "BAEKJE\n(KOREA, 612 CE)"
+            },
+            "note": {
+              "en": "Mimashi's departure\nrecorded 720 CE"
+            },
+            "labelOffset": [
+              0,
+              -80
+            ],
+            "revealAt": 0.25
+          },
+          {
+            "id": "nara",
+            "lon": 135.81,
+            "lat": 34.69,
+            "name": {
+              "en": "NARA / ASUKA"
+            },
+            "note": {
+              "en": "Temple performance\nin Japan"
+            },
+            "labelOffset": [
+              -6,
+              -58
+            ],
+            "tone": "sea",
+            "revealAt": 0.68
+          }
+        ],
+        "legendItems": [
+          {
+            "tier": "dashed",
+            "label": {
+              "en": "Historical account (exact path unknown)"
+            }
+          },
+          {
+            "tier": "gold",
+            "label": {
+              "en": "Recorded Mimashi sea passage"
+            }
+          },
+          {
+            "tier": "zone",
+            "label": {
+              "en": "Cultural relay nodes"
+            }
+          }
+        ],
+        "regionLabels": [
+          {
+            "id": "sea_ecs4",
+            "kind": "sea",
+            "text": {
+              "en": "EAST CHINA SEA"
+            },
+            "points": [
+              [
+                123.8,
+                28.5
+              ],
+              [
+                128.4,
+                29.8
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "VA-19a_sc5": {
+      "component": "HistoricalMap",
+      "alpha": "opaque",
+      "props": {
+        "window": [
+          37.5,
+          146.5,
+          9.5,
+          59.6
+        ],
+        "cameraPush": 0.042,
+        "legendBox": [
+          0.735,
+          0.638,
+          0.968,
+          0.848
+        ],
+        "title": {
+          "en": "A Multi-Stage Relay\nAcross Asia",
+          "vi": "Hành Trình Tiếp Sức\nXuyên Á Châu"
+        },
+        "subtitle": {
+          "en": "Motifs and objects moved through overlapping hubs and contacts — from Iran, across Central Asia and Tang China, to Japan.",
+          "vi": "Hoa văn và kỹ nghệ truyền qua các trạm giao thương đan xen — từ Ba Tư, băng qua Trung Á và nhà Đường đến Nhật Bản."
+        },
+        "zones": [
+          {
+            "id": "z_sogdiana",
+            "lon": 66.98,
+            "lat": 39.65,
+            "radiusDeg": 7.4,
+            "revealAt": 0.12
+          },
+          {
+            "id": "z_dunhuang",
+            "lon": 94.66,
+            "lat": 40.14,
+            "radiusDeg": 6.8,
+            "revealAt": 0.28
+          },
+          {
+            "id": "z_changan",
+            "lon": 108.94,
+            "lat": 34.27,
+            "radiusDeg": 6.6,
+            "revealAt": 0.44
+          },
+          {
+            "id": "z_yangzhou",
+            "lon": 119.41,
+            "lat": 32.39,
+            "radiusDeg": 6.0,
+            "revealAt": 0.56
+          },
+          {
+            "id": "z_japan",
+            "lon": 132.8,
+            "lat": 34.1,
+            "radiusDeg": 5.8,
+            "revealAt": 0.68
+          }
+        ],
+        "routes": [
+          {
+            "id": "r_network",
+            "tier": "dark",
+            "startAt": 0.04,
+            "endAt": 0.84,
+            "arrows": [
+              0.3,
+              0.6,
+              0.88
+            ],
+            "points": [
+              [
+                47.13,
+                34.39
+              ],
+              [
+                57.5,
+                41.8
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                81.5,
+                44.3
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                103.5,
+                39.6
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                119.5,
+                37.2
+              ],
+              [
+                126.9,
+                36.3
+              ],
+              [
+                130.4,
+                33.59
+              ]
+            ]
+          },
+          {
+            "id": "r_spur",
+            "tier": "dashed",
+            "startAt": 0.06,
+            "endAt": 0.82,
+            "arrows": [
+              0.24,
+              0.56
+            ],
+            "motif": "camels",
+            "motifProgressRange": [
+              0.3,
+              0.48
+            ],
+            "points": [
+              [
+                47.13,
+                34.39
+              ],
+              [
+                56.5,
+                32.2
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                82.0,
+                37.2
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                101.5,
+                33.8
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                119.41,
+                32.39
+              ],
+              [
+                125.2,
+                30.2
+              ],
+              [
+                130.4,
+                33.59
+              ]
+            ]
+          },
+          {
+            "id": "r_main",
+            "tier": "gold",
+            "startAt": 0.02,
+            "endAt": 0.85,
+            "arrows": [
+              0.15,
+              0.36,
+              0.58,
+              0.76,
+              0.92
+            ],
+            "motif": "ship",
+            "motifProgressRange": [
+              0.835,
+              0.875
+            ],
+            "points": [
+              [
+                47.13,
+                34.39
+              ],
+              [
+                57.8,
+                37.0
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                80.5,
+                40.4
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                102.2,
+                37.8
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                114.5,
+                33.4
+              ],
+              [
+                119.41,
+                32.39
+              ],
+              [
+                124.8,
+                30.9
+              ],
+              [
+                130.4,
+                33.59
+              ],
+              [
+                133.5,
+                34.2
+              ],
+              [
+                135.81,
+                34.69
+              ]
+            ]
+          }
+        ],
+        "stops": [
+          {
+            "id": "taq_e_bostan",
+            "lon": 47.132,
+            "lat": 34.388,
+            "name": {
+              "en": "TAQ-E BOSTAN",
+              "vi": "TAQ-E BOSTAN"
+            },
+            "note": {
+              "en": "Royal motifs &\nvisual language",
+              "vi": "Phù điêu hoàng gia &\nngôn ngữ tạo hình"
+            },
+            "labelOffset": [
+              0,
+              26
+            ],
+            "revealAt": 0.02
+          },
+          {
+            "id": "samarkand",
+            "lon": 66.975,
+            "lat": 39.654,
+            "name": {
+              "en": "SAMARKAND",
+              "vi": "SAMARKAND"
+            },
+            "subname": {
+              "en": "(SOGDIANA)",
+              "vi": "(SOGDIANA)"
+            },
+            "note": {
+              "en": "Cosmopolitan hub\nof craft & trade",
+              "vi": "Đầu mối buôn bán\n& chế tác Trung Á"
+            },
+            "labelOffset": [
+              0,
+              -86
+            ],
+            "revealAt": 0.14
+          },
+          {
+            "id": "dunhuang",
+            "lon": 94.662,
+            "lat": 40.142,
+            "name": {
+              "en": "DUNHUANG",
+              "vi": "ĐÔN HOÀNG"
+            },
+            "note": {
+              "en": "Oasis relay on\nSilk Roads",
+              "vi": "Trạm ốc đảo trên\nCon đường Tơ lụa"
+            },
+            "labelOffset": [
+              0,
+              -68
+            ],
+            "revealAt": 0.3
+          },
+          {
+            "id": "changan",
+            "lon": 108.94,
+            "lat": 34.265,
+            "name": {
+              "en": "CHANG'AN",
+              "vi": "TRƯỜNG AN"
+            },
+            "note": {
+              "en": "Imperial capital &\nartistic crossroads",
+              "vi": "Kinh đô nhà Đường &\ngiao điểm nghệ thuật"
+            },
+            "labelOffset": [
+              18,
+              -70
+            ],
+            "revealAt": 0.46
+          },
+          {
+            "id": "yangzhou",
+            "lon": 119.413,
+            "lat": 32.394,
+            "name": {
+              "en": "YANGZHOU",
+              "vi": "DƯƠNG CHÂU"
+            },
+            "note": {
+              "en": "Major river port\n& trade node",
+              "vi": "Thương cảng lớn\ncửa ngõ ra biển"
+            },
+            "labelOffset": [
+              -10,
+              28
+            ],
+            "revealAt": 0.58
+          },
+          {
+            "id": "kyushu",
+            "lon": 130.402,
+            "lat": 33.59,
+            "name": {
+              "en": "KYUSHU",
+              "vi": "KYUSHU"
+            },
+            "note": {
+              "en": "Cultural exchange\nto the islands",
+              "vi": "Cửa ngõ tiếp nhận\nvào quần đảo Nhật"
+            },
+            "labelOffset": [
+              20,
+              20
+            ],
+            "tone": "sea",
+            "revealAt": 0.68
+          },
+          {
+            "id": "nara",
+            "lon": 135.805,
+            "lat": 34.685,
+            "name": {
+              "en": "NARA",
+              "vi": "NARA"
+            },
+            "note": {
+              "en": "Shōsō-in treasury\n& local works",
+              "vi": "Kho báu Shōsō-in\n& chế tác bản địa"
+            },
+            "labelOffset": [
+              -4,
+              -56
+            ],
+            "revealAt": 0.72
+          }
+        ],
+        "regionLabels": [
+          {
+            "id": "reg_iran",
+            "kind": "region",
+            "text": {
+              "en": "IRAN",
+              "vi": "BA TƯ"
+            },
+            "points": [
+              [
+                49.0,
+                30.8
+              ],
+              [
+                58.5,
+                29.2
+              ]
+            ]
+          },
+          {
+            "id": "reg_ca",
+            "kind": "region",
+            "text": {
+              "en": "CENTRAL ASIA",
+              "vi": "TRUNG Á"
+            },
+            "points": [
+              [
+                72.5,
+                50.2
+              ],
+              [
+                90.5,
+                50.4
+              ]
+            ]
+          },
+          {
+            "id": "reg_tang",
+            "kind": "region",
+            "text": {
+              "en": "TANG CHINA",
+              "vi": "NHÀ ĐƯỜNG"
+            },
+            "points": [
+              [
+                101.5,
+                28.4
+              ],
+              [
+                117.5,
+                28.2
+              ]
+            ]
+          },
+          {
+            "id": "sea_pg",
+            "kind": "sea",
+            "text": {
+              "en": "PERSIAN GULF",
+              "vi": "VỊNH BA TƯ"
+            },
+            "points": [
+              [
+                49.6,
+                28.4
+              ],
+              [
+                56.2,
+                24.4
+              ]
+            ]
+          },
+          {
+            "id": "sea_ecs",
+            "kind": "sea",
+            "text": {
+              "en": "EAST CHINA SEA",
+              "vi": "BIỂN HOA ĐÔNG"
+            },
+            "points": [
+              [
+                124.2,
+                28.9
+              ],
+              [
+                128.6,
+                29.9
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "VA-19c_sc15": {
+      "component": "HistoricalMap",
+      "alpha": "opaque",
+      "props": {
+        "window": [
+          40.0,
+          127.0,
+          17.5,
+          53.0
+        ],
+        "cameraPush": 0.04,
+        "legendBox": [
+          0.74,
+          0.64,
+          0.968,
+          0.835
+        ],
+        "title": {
+          "en": "Sasanian Coins &\nSogdian Communities."
+        },
+        "subtitle": {
+          "en": "Silver coins of 12 Sasanian kings trace overland routes through Xinjiang into Tang capitals."
+        },
+        "zones": [
+          {
+            "id": "z_sam",
+            "lon": 66.98,
+            "lat": 39.65,
+            "radiusDeg": 5.6,
+            "revealAt": 0.14
+          },
+          {
+            "id": "z_dun",
+            "lon": 94.66,
+            "lat": 40.14,
+            "radiusDeg": 5.4,
+            "revealAt": 0.34
+          },
+          {
+            "id": "z_cha",
+            "lon": 108.94,
+            "lat": 34.27,
+            "radiusDeg": 4.6,
+            "revealAt": 0.56
+          },
+          {
+            "id": "z_yang",
+            "lon": 119.41,
+            "lat": 32.39,
+            "radiusDeg": 4.5,
+            "revealAt": 0.72
+          }
+        ],
+        "routes": [
+          {
+            "id": "r_coins",
+            "tier": "dashed",
+            "startAt": 0.02,
+            "endAt": 0.54,
+            "arrows": [
+              0.22,
+              0.68
+            ],
+            "motif": "camels",
+            "motifProgressRange": [
+              0.45,
+              0.65
+            ],
+            "points": [
+              [
+                47.13,
+                34.39
+              ],
+              [
+                57.5,
+                37.2
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                75.5,
+                41.2
+              ],
+              [
+                83.0,
+                41.7
+              ],
+              [
+                89.0,
+                41.3
+              ],
+              [
+                94.66,
+                40.14
+              ]
+            ]
+          },
+          {
+            "id": "r_sogdian",
+            "tier": "gold",
+            "startAt": 0.16,
+            "endAt": 0.86,
+            "arrows": [
+              0.18,
+              0.48,
+              0.78,
+              0.94
+            ],
+            "points": [
+              [
+                66.98,
+                39.65
+              ],
+              [
+                75.5,
+                41.2
+              ],
+              [
+                83.0,
+                41.7
+              ],
+              [
+                89.0,
+                41.3
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                102.5,
+                37.5
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                112.45,
+                34.62
+              ],
+              [
+                116.2,
+                33.6
+              ],
+              [
+                119.41,
+                32.39
+              ]
+            ]
+          }
+        ],
+        "stops": [
+          {
+            "id": "taq",
+            "lon": 47.13,
+            "lat": 34.39,
+            "name": {
+              "en": "TAQ-E BOSTAN"
+            },
+            "note": {
+              "en": "Sasanian source"
+            },
+            "labelOffset": [
+              0,
+              26
+            ],
+            "revealAt": 0.02
+          },
+          {
+            "id": "samarkand",
+            "lon": 66.98,
+            "lat": 39.65,
+            "name": {
+              "en": "SAMARKAND\n(SOGDIANA)"
+            },
+            "note": {
+              "en": "Sogdian heartland"
+            },
+            "labelOffset": [
+              0,
+              -80
+            ],
+            "revealAt": 0.15
+          },
+          {
+            "id": "xinjiang",
+            "lon": 83.0,
+            "lat": 41.7,
+            "name": {
+              "en": "XINJIANG"
+            },
+            "note": {
+              "en": "Excavated silver\ncoin corridor"
+            },
+            "labelOffset": [
+              0,
+              24
+            ],
+            "revealAt": 0.28
+          },
+          {
+            "id": "dunhuang",
+            "lon": 94.66,
+            "lat": 40.14,
+            "name": {
+              "en": "DUNHUANG"
+            },
+            "note": {
+              "en": "Ancient Sogdian\nletters (~313 CE)"
+            },
+            "labelOffset": [
+              0,
+              -68
+            ],
+            "revealAt": 0.38
+          },
+          {
+            "id": "changan",
+            "lon": 108.94,
+            "lat": 34.27,
+            "name": {
+              "en": "CHANG'AN"
+            },
+            "note": {
+              "en": "Sogdian quarters"
+            },
+            "labelOffset": [
+              -30,
+              26
+            ],
+            "revealAt": 0.56
+          },
+          {
+            "id": "luoyang",
+            "lon": 112.45,
+            "lat": 34.62,
+            "name": {
+              "en": "LUOYANG"
+            },
+            "note": {
+              "en": "Eastern capital"
+            },
+            "labelOffset": [
+              16,
+              -64
+            ],
+            "revealAt": 0.64
+          },
+          {
+            "id": "yangzhou",
+            "lon": 119.41,
+            "lat": 32.39,
+            "name": {
+              "en": "YANGZHOU"
+            },
+            "note": {
+              "en": "Southern merchant\ncommunity"
+            },
+            "labelOffset": [
+              6,
+              -68
+            ],
+            "tone": "sea",
+            "revealAt": 0.74
+          }
+        ],
+        "legendItems": [
+          {
+            "tier": "dashed",
+            "label": {
+              "en": "12 Sasanian kings' coin corridor"
+            }
+          },
+          {
+            "tier": "gold",
+            "label": {
+              "en": "Sogdian merchant network"
+            }
+          },
+          {
+            "tier": "zone",
+            "label": {
+              "en": "Key Sogdian trade settlements"
+            }
+          }
+        ],
+        "regionLabels": [
+          {
+            "id": "reg_ca15",
+            "kind": "region",
+            "text": {
+              "en": "CENTRAL ASIA"
+            },
+            "points": [
+              [
+                68.0,
+                47.0
+              ],
+              [
+                86.0,
+                47.2
+              ]
+            ]
+          },
+          {
+            "id": "reg_tang15",
+            "kind": "region",
+            "text": {
+              "en": "TANG CHINA"
+            },
+            "points": [
+              [
+                100.0,
+                27.5
+              ],
+              [
+                116.0,
+                27.3
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "VA-19a_sc16": {
+      "component": "HistoricalMap",
+      "alpha": "opaque",
+      "props": {
+        "window": [
+          76.0,
+          143.0,
+          18.5,
+          48.0
+        ],
+        "cameraPush": 0.045,
+        "legendBox": [
+          0.735,
+          0.638,
+          0.968,
+          0.848
+        ],
+        "title": {
+          "en": "Eastward Relay\nFrom Tang to Nara."
+        },
+        "subtitle": {
+          "en": "Motifs and objects moved through overlapping hubs and contacts — from Iran, across Central Asia and Tang China, to Japan.",
+          "vi": "Hoa văn và kỹ nghệ truyền qua các trạm giao thương đan xen — từ Ba Tư, băng qua Trung Á và nhà Đường đến Nhật Bản."
+        },
+        "zones": [
+          {
+            "id": "z_sogdiana",
+            "lon": 66.98,
+            "lat": 39.65,
+            "radiusDeg": 7.4,
+            "revealAt": 0.12
+          },
+          {
+            "id": "z_dunhuang",
+            "lon": 94.66,
+            "lat": 40.14,
+            "radiusDeg": 6.8,
+            "revealAt": 0.28
+          },
+          {
+            "id": "z_changan",
+            "lon": 108.94,
+            "lat": 34.27,
+            "radiusDeg": 6.6,
+            "revealAt": 0.44
+          },
+          {
+            "id": "z_yangzhou",
+            "lon": 119.41,
+            "lat": 32.39,
+            "radiusDeg": 6.0,
+            "revealAt": 0.56
+          },
+          {
+            "id": "z_japan",
+            "lon": 132.8,
+            "lat": 34.1,
+            "radiusDeg": 5.8,
+            "revealAt": 0.68
+          }
+        ],
+        "routes": [
+          {
+            "id": "r_network",
+            "tier": "dark",
+            "startAt": 0.04,
+            "endAt": 0.84,
+            "arrows": [
+              0.3,
+              0.6,
+              0.88
+            ],
+            "points": [
+              [
+                47.13,
+                34.39
+              ],
+              [
+                57.5,
+                41.8
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                81.5,
+                44.3
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                103.5,
+                39.6
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                119.5,
+                37.2
+              ],
+              [
+                126.9,
+                36.3
+              ],
+              [
+                130.4,
+                33.59
+              ]
+            ]
+          },
+          {
+            "id": "r_spur",
+            "tier": "dashed",
+            "startAt": 0.06,
+            "endAt": 0.82,
+            "arrows": [
+              0.24,
+              0.56
+            ],
+            "motif": "camels",
+            "motifProgressRange": [
+              0.3,
+              0.48
+            ],
+            "points": [
+              [
+                47.13,
+                34.39
+              ],
+              [
+                56.5,
+                32.2
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                82.0,
+                37.2
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                101.5,
+                33.8
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                119.41,
+                32.39
+              ],
+              [
+                125.2,
+                30.2
+              ],
+              [
+                130.4,
+                33.59
+              ]
+            ]
+          },
+          {
+            "id": "r_main",
+            "tier": "gold",
+            "startAt": 0.02,
+            "endAt": 0.85,
+            "arrows": [
+              0.15,
+              0.36,
+              0.58,
+              0.76,
+              0.92
+            ],
+            "motif": "ship",
+            "motifProgressRange": [
+              0.835,
+              0.875
+            ],
+            "points": [
+              [
+                47.13,
+                34.39
+              ],
+              [
+                57.8,
+                37.0
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                80.5,
+                40.4
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                102.2,
+                37.8
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                114.5,
+                33.4
+              ],
+              [
+                119.41,
+                32.39
+              ],
+              [
+                124.8,
+                30.9
+              ],
+              [
+                130.4,
+                33.59
+              ],
+              [
+                133.5,
+                34.2
+              ],
+              [
+                135.81,
+                34.69
+              ]
+            ]
+          }
+        ],
+        "stops": [
+          {
+            "id": "taq_e_bostan",
+            "lon": 47.132,
+            "lat": 34.388,
+            "name": {
+              "en": "TAQ-E BOSTAN",
+              "vi": "TAQ-E BOSTAN"
+            },
+            "note": {
+              "en": "Royal motifs &\nvisual language",
+              "vi": "Phù điêu hoàng gia &\nngôn ngữ tạo hình"
+            },
+            "labelOffset": [
+              0,
+              26
+            ],
+            "revealAt": 0.02
+          },
+          {
+            "id": "samarkand",
+            "lon": 66.975,
+            "lat": 39.654,
+            "name": {
+              "en": "SAMARKAND",
+              "vi": "SAMARKAND"
+            },
+            "subname": {
+              "en": "(SOGDIANA)",
+              "vi": "(SOGDIANA)"
+            },
+            "note": {
+              "en": "Cosmopolitan hub\nof craft & trade",
+              "vi": "Đầu mối buôn bán\n& chế tác Trung Á"
+            },
+            "labelOffset": [
+              0,
+              -86
+            ],
+            "revealAt": 0.14
+          },
+          {
+            "id": "dunhuang",
+            "lon": 94.662,
+            "lat": 40.142,
+            "name": {
+              "en": "DUNHUANG",
+              "vi": "ĐÔN HOÀNG"
+            },
+            "note": {
+              "en": "Oasis relay on\nSilk Roads",
+              "vi": "Trạm ốc đảo trên\nCon đường Tơ lụa"
+            },
+            "labelOffset": [
+              0,
+              -68
+            ],
+            "revealAt": 0.3
+          },
+          {
+            "id": "changan",
+            "lon": 108.94,
+            "lat": 34.265,
+            "name": {
+              "en": "CHANG'AN",
+              "vi": "TRƯỜNG AN"
+            },
+            "note": {
+              "en": "Imperial capital &\nartistic crossroads",
+              "vi": "Kinh đô nhà Đường &\ngiao điểm nghệ thuật"
+            },
+            "labelOffset": [
+              18,
+              -70
+            ],
+            "revealAt": 0.46
+          },
+          {
+            "id": "yangzhou",
+            "lon": 119.413,
+            "lat": 32.394,
+            "name": {
+              "en": "YANGZHOU",
+              "vi": "DƯƠNG CHÂU"
+            },
+            "note": {
+              "en": "Major river port\n& trade node",
+              "vi": "Thương cảng lớn\ncửa ngõ ra biển"
+            },
+            "labelOffset": [
+              -10,
+              28
+            ],
+            "revealAt": 0.58
+          },
+          {
+            "id": "kyushu",
+            "lon": 130.402,
+            "lat": 33.59,
+            "name": {
+              "en": "KYUSHU",
+              "vi": "KYUSHU"
+            },
+            "note": {
+              "en": "Cultural exchange\nto the islands",
+              "vi": "Cửa ngõ tiếp nhận\nvào quần đảo Nhật"
+            },
+            "labelOffset": [
+              20,
+              20
+            ],
+            "tone": "sea",
+            "revealAt": 0.68
+          },
+          {
+            "id": "nara",
+            "lon": 135.805,
+            "lat": 34.685,
+            "name": {
+              "en": "NARA",
+              "vi": "NARA"
+            },
+            "note": {
+              "en": "Shōsō-in treasury\n& local works",
+              "vi": "Kho báu Shōsō-in\n& chế tác bản địa"
+            },
+            "labelOffset": [
+              -4,
+              -56
+            ],
+            "revealAt": 0.72
+          }
+        ],
+        "regionLabels": [
+          {
+            "id": "reg_iran",
+            "kind": "region",
+            "text": {
+              "en": "IRAN",
+              "vi": "BA TƯ"
+            },
+            "points": [
+              [
+                49.0,
+                30.8
+              ],
+              [
+                58.5,
+                29.2
+              ]
+            ]
+          },
+          {
+            "id": "reg_ca",
+            "kind": "region",
+            "text": {
+              "en": "CENTRAL ASIA",
+              "vi": "TRUNG Á"
+            },
+            "points": [
+              [
+                72.5,
+                50.2
+              ],
+              [
+                90.5,
+                50.4
+              ]
+            ]
+          },
+          {
+            "id": "reg_tang",
+            "kind": "region",
+            "text": {
+              "en": "TANG CHINA",
+              "vi": "NHÀ ĐƯỜNG"
+            },
+            "points": [
+              [
+                101.5,
+                28.4
+              ],
+              [
+                117.5,
+                28.2
+              ]
+            ]
+          },
+          {
+            "id": "sea_pg",
+            "kind": "sea",
+            "text": {
+              "en": "PERSIAN GULF",
+              "vi": "VỊNH BA TƯ"
+            },
+            "points": [
+              [
+                49.6,
+                28.4
+              ],
+              [
+                56.2,
+                24.4
+              ]
+            ]
+          },
+          {
+            "id": "sea_ecs",
+            "kind": "sea",
+            "text": {
+              "en": "EAST CHINA SEA",
+              "vi": "BIỂN HOA ĐÔNG"
+            },
+            "points": [
+              [
+                124.2,
+                28.9
+              ],
+              [
+                128.6,
+                29.9
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "VA-19d_sc17": {
+      "component": "HistoricalMap",
+      "alpha": "opaque",
+      "props": {
+        "window": [
+          103.5,
+          143.0,
+          21.0,
+          43.5
+        ],
+        "cameraPush": 0.038,
+        "legendBox": [
+          0.74,
+          0.64,
+          0.968,
+          0.835
+        ],
+        "title": {
+          "en": "Kentoshi Maritime\nMissions (630–838 CE)."
+        },
+        "subtitle": {
+          "en": "Documented Japanese diplomatic envoys crossed northern and southern sea corridors."
+        },
+        "zones": [
+          {
+            "id": "z_cha17",
+            "lon": 108.94,
+            "lat": 34.27,
+            "radiusDeg": 3.2,
+            "revealAt": 0.05
+          },
+          {
+            "id": "z_nara17",
+            "lon": 135.81,
+            "lat": 34.69,
+            "radiusDeg": 3.2,
+            "revealAt": 0.66
+          }
+        ],
+        "routes": [
+          {
+            "id": "r_north",
+            "tier": "dark",
+            "startAt": 0.05,
+            "endAt": 0.84,
+            "arrows": [
+              0.35,
+              0.68
+            ],
+            "points": [
+              [
+                108.94,
+                34.27
+              ],
+              [
+                115.2,
+                37.3
+              ],
+              [
+                121.8,
+                38.2
+              ],
+              [
+                126.4,
+                36.2
+              ],
+              [
+                130.4,
+                33.59
+              ],
+              [
+                133.5,
+                34.2
+              ],
+              [
+                135.81,
+                34.69
+              ]
+            ]
+          },
+          {
+            "id": "r_south",
+            "tier": "gold",
+            "startAt": 0.08,
+            "endAt": 0.86,
+            "arrows": [
+              0.22,
+              0.56,
+              0.88
+            ],
+            "motif": "ship",
+            "motifProgressRange": [
+              0.52,
+              0.68
+            ],
+            "points": [
+              [
+                108.94,
+                34.27
+              ],
+              [
+                114.2,
+                33.2
+              ],
+              [
+                119.41,
+                32.39
+              ],
+              [
+                124.2,
+                30.8
+              ],
+              [
+                130.4,
+                33.59
+              ],
+              [
+                133.2,
+                34.15
+              ],
+              [
+                135.81,
+                34.69
+              ]
+            ]
+          }
+        ],
+        "stops": [
+          {
+            "id": "changan17",
+            "lon": 108.94,
+            "lat": 34.27,
+            "name": {
+              "en": "CHANG'AN"
+            },
+            "note": {
+              "en": "Imperial capital"
+            },
+            "labelOffset": [
+              0,
+              -64
+            ],
+            "revealAt": 0.02
+          },
+          {
+            "id": "yangzhou17",
+            "lon": 119.41,
+            "lat": 32.39,
+            "name": {
+              "en": "YANGZHOU"
+            },
+            "note": {
+              "en": "Embarkation port"
+            },
+            "labelOffset": [
+              0,
+              26
+            ],
+            "revealAt": 0.26
+          },
+          {
+            "id": "kyushu17",
+            "lon": 130.4,
+            "lat": 33.59,
+            "name": {
+              "en": "KYUSHU"
+            },
+            "note": {
+              "en": "Dazaifu coastal entry"
+            },
+            "labelOffset": [
+              16,
+              26
+            ],
+            "tone": "sea",
+            "revealAt": 0.56
+          },
+          {
+            "id": "nara17",
+            "lon": 135.81,
+            "lat": 34.69,
+            "name": {
+              "en": "NARA (HEIJO-KYO)"
+            },
+            "note": {
+              "en": "Grid capital, Buddhism\n& Shoso-in treasures"
+            },
+            "labelOffset": [
+              -10,
+              -74
+            ],
+            "tone": "sea",
+            "revealAt": 0.7
+          }
+        ],
+        "legendItems": [
+          {
+            "tier": "dark",
+            "label": {
+              "en": "Northern coastal route (Kentoshi)"
+            }
+          },
+          {
+            "tier": "gold",
+            "label": {
+              "en": "Southern direct sea route"
+            }
+          },
+          {
+            "tier": "zone",
+            "label": {
+              "en": "Documented mission centers"
+            }
+          }
+        ],
+        "regionLabels": [
+          {
+            "id": "sea_ecs17",
+            "kind": "sea",
+            "text": {
+              "en": "EAST CHINA SEA"
+            },
+            "points": [
+              [
+                123.5,
+                27.6
+              ],
+              [
+                128.2,
+                29.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "VA-19e_sc21": {
+      "component": "HistoricalMap",
+      "alpha": "opaque",
+      "props": {
+        "window": [
+          38.5,
+          128.5,
+          -5.5,
+          48.0
+        ],
+        "cameraPush": 0.036,
+        "legendBox": [
+          0.74,
+          0.64,
+          0.968,
+          0.835
+        ],
+        "title": {
+          "en": "Opposite Maritime\nCurrent (9th C.)."
+        },
+        "subtitle": {
+          "en": "Tang white porcelain sailed westward across ocean lanes to Iraq and Iran."
+        },
+        "zones": [
+          {
+            "id": "z_samarra",
+            "lon": 43.88,
+            "lat": 34.2,
+            "radiusDeg": 5.6,
+            "revealAt": 0.66
+          },
+          {
+            "id": "z_nishapur",
+            "lon": 58.8,
+            "lat": 36.21,
+            "radiusDeg": 5.2,
+            "revealAt": 0.74
+          },
+          {
+            "id": "z_yang21",
+            "lon": 119.41,
+            "lat": 32.39,
+            "radiusDeg": 5.4,
+            "revealAt": 0.04
+          }
+        ],
+        "routes": [
+          {
+            "id": "r_westward",
+            "tier": "gold",
+            "startAt": 0.04,
+            "endAt": 0.84,
+            "arrows": [
+              0.16,
+              0.44,
+              0.72,
+              0.92
+            ],
+            "motif": "ship",
+            "motifProgressRange": [
+              0.42,
+              0.56
+            ],
+            "points": [
+              [
+                119.41,
+                32.39
+              ],
+              [
+                114.0,
+                20.0
+              ],
+              [
+                103.8,
+                2.2
+              ],
+              [
+                90.0,
+                7.8
+              ],
+              [
+                76.0,
+                9.5
+              ],
+              [
+                62.0,
+                19.5
+              ],
+              [
+                55.5,
+                25.2
+              ],
+              [
+                52.2,
+                26.5
+              ],
+              [
+                48.2,
+                29.8
+              ],
+              [
+                43.88,
+                34.2
+              ]
+            ]
+          },
+          {
+            "id": "r_iran_inland",
+            "tier": "dashed",
+            "startAt": 0.64,
+            "endAt": 0.9,
+            "arrows": [
+              0.55
+            ],
+            "points": [
+              [
+                52.2,
+                26.5
+              ],
+              [
+                55.5,
+                31.0
+              ],
+              [
+                58.8,
+                36.21
+              ]
+            ]
+          }
+        ],
+        "stops": [
+          {
+            "id": "yangzhou21",
+            "lon": 119.41,
+            "lat": 32.39,
+            "name": {
+              "en": "TANG PORTS\n(YANGZHOU)"
+            },
+            "note": {
+              "en": "White porcelain\nexports"
+            },
+            "labelOffset": [
+              -14,
+              -74
+            ],
+            "tone": "sea",
+            "revealAt": 0.02
+          },
+          {
+            "id": "lanes21",
+            "lon": 90.0,
+            "lat": 7.8,
+            "name": {
+              "en": "MARITIME TRADE LANES"
+            },
+            "labelOffset": [
+              0,
+              -26
+            ],
+            "revealAt": 0.34
+          },
+          {
+            "id": "gulf21",
+            "lon": 52.2,
+            "lat": 26.5,
+            "name": {
+              "en": "PERSIAN GULF"
+            },
+            "labelOffset": [
+              0,
+              24
+            ],
+            "revealAt": 0.58
+          },
+          {
+            "id": "samarra21",
+            "lon": 43.88,
+            "lat": 34.2,
+            "name": {
+              "en": "SAMARRA (IRAQ)"
+            },
+            "note": {
+              "en": "Abbasid tin-glazed\ndishes"
+            },
+            "labelOffset": [
+              6,
+              26
+            ],
+            "revealAt": 0.68
+          },
+          {
+            "id": "nishapur21",
+            "lon": 58.8,
+            "lat": 36.21,
+            "name": {
+              "en": "NISHAPUR (IRAN)"
+            },
+            "note": {
+              "en": "White-glazed\nceramic wares"
+            },
+            "labelOffset": [
+              20,
+              24
+            ],
+            "revealAt": 0.74
+          }
+        ],
+        "legendItems": [
+          {
+            "tier": "gold",
+            "label": {
+              "en": "9th-c. westward porcelain sea lane"
+            }
+          },
+          {
+            "tier": "dashed",
+            "label": {
+              "en": "Inland distribution to Iran"
+            }
+          },
+          {
+            "tier": "zone",
+            "label": {
+              "en": "West Asian ceramic centers"
+            }
+          }
+        ]
+      }
     }
   },
-  "clips": {
-    "VA-19b_sc4": "../clips/VA-19b_sc4.mp4",
-    "VA-19a_sc5": "../clips/VA-19a_sc5.mp4",
-    "VA-19c_sc15": "../clips/VA-19c_sc15.mp4",
-    "VA-19a_sc16": "../clips/VA-19a_sc16.mp4",
-    "VA-19d_sc17": "../clips/VA-19d_sc17.mp4",
-    "VA-19e_sc21": "../clips/VA-19e_sc21.mp4"
-  }
+  "clips": {}
 }

@@ -44,17 +44,17 @@ const HydrologyAndBorders: React.FC<{
   <>
     <g clipPath="url(#land-clip)">
       {geometry.riverPaths.map((d, idx) => (
-        <path key={`rv-${idx}`} d={d} fill="none" stroke={tokens.riverStroke} strokeWidth={0.95 * scale} strokeLinecap="round" />
+        <path key={`rv-${idx}`} d={d} fill="none" stroke={tokens.riverStroke} strokeWidth={1.25 * scale} strokeLinecap="round" strokeOpacity={0.86} />
       ))}
       {geometry.borderPaths.map((d, idx) => (
-        <path key={`bd-${idx}`} d={d} fill="none" stroke={tokens.borderDash} strokeWidth={0.95 * scale} strokeDasharray={`${3.8 * scale} ${3.8 * scale}`} />
+        <path key={`bd-${idx}`} d={d} fill="none" stroke={tokens.borderDash} strokeWidth={1.3 * scale} strokeDasharray={`${5.2 * scale} ${4.6 * scale}`} strokeLinecap="round" strokeOpacity={0.8} />
       ))}
     </g>
     {!isTransparent &&
       geometry.lakePaths.map((d, idx) => (
-        <path key={`lk-${idx}`} d={d} fill={tokens.seaBase} stroke={tokens.coastStroke} strokeWidth={0.85 * scale} />
+        <path key={`lk-${idx}`} d={d} fill={tokens.seaBase} stroke={tokens.coastStroke} strokeWidth={1.25 * scale} strokeLinejoin="round" strokeOpacity={0.88} />
       ))}
-    {!isTransparent && <path d={geometry.landPath} fill="none" stroke={tokens.coastStroke} strokeWidth={1.25 * scale} strokeLinejoin="round" />}
+    {!isTransparent && <path d={geometry.landPath} fill="none" stroke={tokens.coastStroke} strokeWidth={1.65 * scale} strokeLinecap="round" strokeLinejoin="round" strokeOpacity={0.88} />}
   </>
 );
 

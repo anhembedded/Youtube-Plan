@@ -55,7 +55,7 @@ class TestRemotionHistoricalMapIntegration(unittest.TestCase):
     def test_historical_map_renders_deterministic_sequence_rgba_and_vi_localization_offline(self) -> None:
         """VK-92, VK-91: Remotion HistoricalMap renders repeatable PNG sequences, EN/VI stills, layout_boxes and straight RGBA offline."""
         renderer = RemotionMotionRenderer(REMOTION_DIR)
-        self.assertEqual(renderer.component_version("HistoricalMap"), "1.0.0")
+        self.assertEqual(renderer.component_version("HistoricalMap"), "1.1.0")
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

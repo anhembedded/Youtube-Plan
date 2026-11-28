@@ -40,19 +40,22 @@ const RouteStrokeGroup: React.FC<{
   <>
     {tier === "gold" && (
       <g filter="url(#route-shadow)">
-        <path d={dSub} fill="none" stroke={tokens.goldCasing} strokeWidth={7.4 * scale} strokeLinecap="round" strokeLinejoin="round" />
-        <path d={dSub} fill="none" stroke={tokens.goldCore} strokeWidth={4.4 * scale} strokeLinecap="round" strokeLinejoin="round" />
-        <path d={dSub} fill="none" stroke={tokens.goldHighlight} strokeWidth={1.3 * scale} strokeLinecap="round" opacity={0.68} />
+        <path d={dSub} fill="none" stroke={tokens.goldCasing} strokeWidth={8.6 * scale} strokeLinecap="round" strokeLinejoin="round" />
+        <path d={dSub} fill="none" stroke={tokens.goldCore} strokeWidth={5.2 * scale} strokeLinecap="round" strokeLinejoin="round" />
+        <path d={dSub} fill="none" stroke={tokens.goldHighlight} strokeWidth={1.8 * scale} strokeLinecap="round" opacity={0.72} />
       </g>
     )}
     {tier === "dark" && (
       <>
-        <path d={dSub} fill="none" stroke={tokens.routeBackdrop} strokeWidth={4.0 * scale} strokeLinecap="round" opacity={0.45} />
-        <path d={dSub} fill="none" stroke={tokens.networkDark} strokeWidth={2.35 * scale} strokeLinecap="round" />
+        <path d={dSub} fill="none" stroke={tokens.routeBackdrop} strokeWidth={5.6 * scale} strokeLinecap="round" strokeLinejoin="round" opacity={0.62} />
+        <path d={dSub} fill="none" stroke={tokens.networkDark} strokeWidth={3.35 * scale} strokeLinecap="round" strokeLinejoin="round" />
       </>
     )}
     {tier === "dashed" && (
-      <path d={dSub} fill="none" stroke={tokens.spurCrimson} strokeWidth={2.15 * scale} strokeDasharray={`${6.8 * scale} ${5.0 * scale}`} strokeLinecap="round" />
+      <>
+        <path d={dSub} fill="none" stroke={tokens.routeBackdrop} strokeWidth={5.2 * scale} strokeDasharray={`${11.5 * scale} ${7.8 * scale}`} strokeLinecap="round" strokeLinejoin="round" opacity={0.55} />
+        <path d={dSub} fill="none" stroke={tokens.spurCrimson} strokeWidth={3.25 * scale} strokeDasharray={`${11.5 * scale} ${7.8 * scale}`} strokeLinecap="round" strokeLinejoin="round" />
+      </>
     )}
   </>
 );

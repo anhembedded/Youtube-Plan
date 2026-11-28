@@ -115,7 +115,7 @@ export function buildMapGeometry(gis: GisPayload | null, props: HistoricalMapPro
 
   const routeCurves = props.routes.map((spec) => ({
     spec,
-    curve: buildSampledCurve(spec.points.map((pt) => projection(pt)).filter((p): p is [number, number] => p !== null), 0.45, 32),
+    curve: buildSampledCurve(spec.points.map((pt) => projection(pt)).filter((p): p is [number, number] => p !== null), 0.45, 64),
   }));
   const arcLabels = (props.regionLabels ?? []).map((spec) => ({
     spec,
