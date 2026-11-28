@@ -1,5 +1,5 @@
 {
-  "_comment": "Mẫu chuẩn BP-05 (PRO-009 / VK-91, VK-92) cho cảnh bản đồ lịch sử Remotion HistoricalMap 16:9 trong ngách AMN-8. Chú ý: (1) fade [0.35, 0] + kéo dài lớp trước +0.35s để tránh gắt sáng; (2) source_y 0.042 ở khoảng trống đỉnh giữa tránh thanh tua đáy YouTube; (3) tone='sea' cho trạm trên mặt biển tối; (4) đáy legendBox y1 <= 0.85.",
+  "_comment": "Mẫu chuẩn BP-05 / BP-10 (HistoricalMap v1.1.0, PRO-009 / VK-91, VK-92) cho cảnh bản đồ lịch sử Remotion 16:9 trong ngách AMN-8. Chú ý: (1) render trực tiếp qua `motions` (CẤM xuất .mp4 trung gian gây nén kép răng cưa); (2) `fade: [0.35, 0.0]` + kéo dài lớp trước +0.35s; (3) `source_y: 0.042` ở đỉnh giữa tránh thanh tua đáy YouTube; (4) `tone='sea'` cho trạm trên biển tối; (5) đáy `legendBox` đặt `y1 <= 0.835` tránh phụ đề đáy; (6) kiểm trạm gần title_cartouche bằng `labelOffset`/`window`.",
   "scene_layers_sample": [
     {
       "fx": "FX-02",
@@ -37,7 +37,7 @@
         "reliefAsset": "ne_50m_sr_eurasia.png",
         "reliefBounds": [20, 155, -10, 65],
         "cameraPush": 0.042,
-        "legendBox": [0.735, 0.638, 0.968, 0.848],
+        "legendBox": [0.735, 0.638, 0.968, 0.835],
         "title": {
           "en": "Title Without Trailing Period\nTwo Balanced Lines",
           "vi": "Tiêu Đề Hai Dòng\nKhông Dấu Chấm Cuối"

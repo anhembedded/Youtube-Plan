@@ -3,7 +3,7 @@
 - **Mã ngách:** `AMN-8`
 - **Tên ngách:** Objects of Asia (`museum-object-stories`)
 - **Ngày ban hành:** 2026-11-18 (Cập nhật đồng bộ hệ thống `V3` & [D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md) ngày 2026-11-25, theo [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md))
-- **Hồ sơ gốc:** [`../Channel/Identity-and-Profile.md`](../Channel/Identity-and-Profile.md), [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md), [`../Channel/Visual-Effects-Checklist.md`](../Channel/Visual-Effects-Checklist.md), [`../Channel/BGM/README.md`](../Channel/BGM/README.md), [`../Channel/SFX/README.md`](../Channel/SFX/README.md)
+- **Hồ sơ gốc:** [`../Channel/Identity-and-Profile.md`](../Channel/Identity-and-Profile.md), [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md), [`../Channel/Visual-Effects-Checklist.md`](../Channel/Visual-Effects-Checklist.md), [`../Channel/visual-references/README.md`](../Channel/visual-references/README.md), [`../Channel/visual-assets/README.md`](../Channel/visual-assets/README.md), [`../Channel/BGM/README.md`](../Channel/BGM/README.md), [`../Channel/SFX/README.md`](../Channel/SFX/README.md)
 
 ---
 

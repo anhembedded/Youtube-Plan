@@ -1,0 +1,112 @@
+{
+  "_comment": "Mẫu JSON chuẩn cho 4 Remotion template của AMN-8 (BP-06..BP-10, D-174). Copy vào khối `motions` của `scenes.json` và tham chiếu qua `FX-17` (`fit: contain`, `fade: [0.35, 0.0]`). Với cutout đặt trên nền tối (B3), bắt buộc dùng `frameStyle: cutout`. Với ảnh khổ ngang (W > H), thêm `aspect: wide` vào `left` hoặc `right`.",
+  "motions": {
+    "VA-hero_cutout_example": {
+      "component": "ArtifactHeroShowcase",
+      "alpha": "opaque",
+      "props": {
+        "topTag": "AMN-8 · PERIOD & ORIGIN",
+        "eyebrow": "CITY, REGION · CENTURY",
+        "title": "Object Name",
+        "subtitle": "“Optional Epithet”",
+        "specLines": [
+          "Material & technique · H × W cm",
+          "Museum Name · Accession No."
+        ],
+        "imageAsset": "VA-30a_object-cutout.png",
+        "backdrop": "bg:BG-01"
+      }
+    },
+    "VA-comparison_c1_example": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C1",
+        "topTag": "AMN-8 · COMPARISON CONTEXT",
+        "title": "Object A vs. Object B",
+        "ornament": "orn:ORN-03",
+        "left": {
+          "eyebrow": "ORIGIN A · DATE",
+          "title": "Short Label A",
+          "catalog": "MUSEUM ACC-A",
+          "imageAsset": "VA-30b_left-cutout.png"
+        },
+        "right": {
+          "eyebrow": "ORIGIN B · DATE",
+          "title": "Short Label B",
+          "catalog": "MUSEUM ACC-B",
+          "imageAsset": "VA-30c_right-cutout.png"
+        },
+        "conclusion": "One concise visual takeaway sentence."
+      }
+    },
+    "VA-archival_b3_cutout_example": {
+      "component": "ArchivalPairedPlates",
+      "alpha": "opaque",
+      "props": {
+        "variant": "B3",
+        "frameStyle": "cutout",
+        "topTag": "AMN-8 · OBJECT STUDY (ACCESSION NO.)",
+        "title": "Dual Angles on Dark Indigo Stage",
+        "subtitle": "(Detail Focus A & Detail Focus B)",
+        "left": {
+          "title": "Front View",
+          "subtitle": "Clean cutout blends directly onto BG-03",
+          "imageAsset": "VA-30g_front-cutout.png"
+        },
+        "right": {
+          "title": "Profile View",
+          "subtitle": "No paper #BDB49E box behind transparent PNG",
+          "imageAsset": "VA-30h_side-cutout.png"
+        },
+        "sourcePill": "SOURCE: Museum Name (Accession No. · CC0 Open Access)"
+      }
+    },
+    "VA-archival_b1_wide_example": {
+      "component": "ArchivalPairedPlates",
+      "alpha": "opaque",
+      "props": {
+        "variant": "B1",
+        "topTag": "AMN-8 · ARCHIVAL PARALLEL",
+        "title": "Wide Landscape Plate vs. Vertical Object",
+        "subtitle": "(Mixed Aspect Ratio Example)",
+        "left": {
+          "title": "Landscape Relief / Plate",
+          "subtitle": "Use aspect='wide' when W > H to drop tall bars",
+          "imageAsset": "VA-30q_landscape.png",
+          "aspect": "wide"
+        },
+        "right": {
+          "title": "Vertical Object",
+          "subtitle": "Default portrait framing",
+          "imageAsset": "VA-30e_portrait.png"
+        },
+        "sourcePill": "SOURCE: Archive A (PD) | Archive B (CC0)"
+      }
+    },
+    "VA-timeline_a2_example": {
+      "component": "TimelineEventCard",
+      "alpha": "opaque",
+      "props": {
+        "variant": "A2",
+        "eyebrow": "DATE / SOURCE RECORD",
+        "title": "Concise Turning Point Headline",
+        "backdrop": "bg:BG-04",
+        "items": [
+          {
+            "dateBadge": "YEAR 1",
+            "heading": "Milestone One",
+            "detail": "Short evidence-backed context line."
+          },
+          {
+            "dateBadge": "YEAR 2",
+            "heading": "Milestone Two",
+            "detail": "Short evidence-backed context line."
+          }
+        ],
+        "statValue": "YEAR 1",
+        "statLabel": "KEY MARKER"
+      }
+    }
+  }
+}

@@ -3,6 +3,7 @@
 - **Mã ngách:** {{NICHE_ID}}
 - **Tên ngách:** {{NICHE_TITLE}}
 - **Ngày ban hành:** {{DATE}}
+- **Tham chiếu trực quan chuẩn kênh:** `../channel/visual-references/README.md` (`BP-nn`, mẫu khung hình & anti-patterns)
 
 ---
 
