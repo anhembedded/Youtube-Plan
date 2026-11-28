@@ -66,3 +66,15 @@ class MapStyle(ABC):
     def bevel(self) -> Colour | None:
         """The colour of a machined edge round the plate; `None` (the default) draws none."""
         return None
+
+    def textured_relief(self) -> bool:
+        """Whether `MapPlate` paints a textured antique-vellum terrain and coastal drop-shadow surface (default False)."""
+        return False
+
+    def zone_fill_alpha(self) -> float | None:
+        """Opacity (0 to 1) of a matte translucent Contact Sphere disc in `draw_zone`; `None` (the default) keeps a radial glow."""
+        return None
+
+    def zone_colour(self, theme: Theme) -> Colour | None:
+        """Default RGB colour for `draw_zone` discs when a zone omits `colour`; `None` (the default) falls back to bloom/route."""
+        return None

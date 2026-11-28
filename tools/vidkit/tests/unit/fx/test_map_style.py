@@ -6,9 +6,10 @@ from pathlib import Path
 
 from tests.fakes.doubles import FakeMapSource, make_ctx
 from vidkit.core import PillowCanvas, Theme, VidkitError
-from vidkit.fx import DarkMapStyle, MapPlate, PaperMapStyle
+from vidkit.fx import DarkMapStyle, MapPlate, PaperMapStyle, VellumMapStyle
 from vidkit.project import JsonNichePackLoader
 from vidkit.project.impl.layer_factories import standard_layer_registry
+from vidkit.project.impl.plate_options import map_style_named
 from vidkit.project.models.video_build import SceneScope
 
 
@@ -66,3 +67,20 @@ class TestMapStyle(unittest.TestCase):
         self.assertIsNone(PaperMapStyle().sea_glow(theme))
         self.assertEqual(PaperMapStyle().grid_alpha(), 0.0)
         self.assertFalse(PaperMapStyle().tidy_ticks())
+
+    def test_vk_90_vellum_map_style_contract_and_registry(self):
+        """VK-90: Theme(map_style='vellum'), map_style_named('vellum'), and standard_layer_registry select VellumMapStyle."""
+        theme = Theme(map_style="vellum")
+        self.assertEqual(theme.map_style, "vellum")
+        style = map_style_named("vellum")
+        self.assertIsInstance(style, VellumMapStyle)
+        self.assertEqual(style.sea_fill(theme), (168, 163, 150))
+        self.assertEqual(style.land_fill(theme), (243, 226, 196))
+        self.assertTrue(style.textured_relief())
+        self.assertAlmostEqual(style.zone_fill_alpha(), 0.22)
+        self.assertEqual(style.zone_colour(theme), (226, 166, 78))
+        self.assertFalse(PaperMapStyle().textured_relief())
+        self.assertIsNone(PaperMapStyle().zone_fill_alpha())
+        self.assertIsNone(PaperMapStyle().zone_colour(theme))
+        reg = standard_layer_registry(theme, map_source=FakeMapSource())
+        self.assertIsInstance(reg.get("FX-08")()._style, VellumMapStyle)

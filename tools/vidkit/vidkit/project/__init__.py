@@ -15,7 +15,9 @@ from .impl.file_project_checker import FileProjectChecker
 from .impl.json_build_manifest import JsonBuildManifest
 from .impl.file_project_scaffolder import FileProjectScaffolder
 from .impl.json_niche_pack_loader import JsonNichePackLoader
+from .impl.motion_bridge import resolve_project_motions, serialize_pack_tokens
 from .impl.policy_map_checker import PolicyMapChecker
+from .impl.project_video_builder import ProjectVideoBuilder
 from .impl.json_manifest_writer import JsonManifestWriter
 from .impl.standard_fx_demo_suite import StandardFxDemoSuite
 from .impl.json_project_loader import JsonProjectLoader
@@ -30,5 +32,5 @@ from .models.scaffold import ScaffoldRequest
 from .models.niche_pack import AssetSettings, JoinSettings, LintSettings, MapPolicy, NichePack, ScriptTemplate, SubtitleStyle, VoiceSettings
 from .models.video_project import VideoProject
 
-__all__ = ["FileNextStepAdvisor", "NextStep", "NextStepAdvisor", "FileProjectChecker", "JsonProjectLoader", "ProjectChecker", "ProjectLoader", "VideoProject", "AmnFxDemoSpecs", "DemoArt", "FxDemo", "FxDemoSpecs", "FxDemoSuite", "StandardFxDemoSuite", "AssetSettings", "BuildManifest", "FileProjectScaffolder", "ProjectScaffolder", "ScaffoldRequest", "JoinSettings", "JsonNichePackLoader", "LintSettings", "MapChecker", "MapPolicy", "NichePack", "NichePackLoader", "PolicyMapChecker", "ScriptTemplate", "SubtitleStyle", "VoiceSettings", "BuildRequest", "BuildResult", "JsonBuildManifest", "ClipBuilder", "Clock", "ConsoleReporter", "Dependencies", "JsonManifestWriter", "ManifestWriter",
-           "StandardClipBuilder", "SystemClock", "available_cores", "compose", "main", "renderer", "workers_for"]
+__all__ = ["FileNextStepAdvisor", "NextStep", "NextStepAdvisor", "FileProjectChecker", "JsonProjectLoader", "ProjectChecker", "ProjectLoader", "ProjectVideoBuilder", "VideoProject", "AmnFxDemoSpecs", "DemoArt", "FxDemo", "FxDemoSpecs", "FxDemoSuite", "StandardFxDemoSuite", "AssetSettings", "BuildManifest", "FileProjectScaffolder", "ProjectScaffolder", "ScaffoldRequest", "JoinSettings", "JsonNichePackLoader", "LintSettings", "MapChecker", "MapPolicy", "NichePack", "NichePackLoader", "PolicyMapChecker", "ScriptTemplate", "SubtitleStyle", "VoiceSettings", "BuildRequest", "BuildResult", "JsonBuildManifest", "ClipBuilder", "Clock", "ConsoleReporter", "Dependencies", "JsonManifestWriter", "ManifestWriter",
+           "StandardClipBuilder", "SystemClock", "available_cores", "compose", "main", "renderer", "resolve_project_motions", "serialize_pack_tokens", "workers_for"]

@@ -5,7 +5,7 @@ from vidkit.core import Colour, Theme
 
 from ..contracts.map_style import MapStyle
 
-__all__ = ["DarkMapStyle", "GlassMapStyle", "PaperMapStyle"]
+__all__ = ["DarkMapStyle", "GlassMapStyle", "PaperMapStyle", "VellumMapStyle"]
 
 
 class PaperMapStyle(MapStyle):
@@ -112,3 +112,41 @@ class GlassMapStyle(DarkMapStyle):
 
     def bevel(self) -> Colour | None:
         return (176, 134, 62)
+
+
+class VellumMapStyle(MapStyle):
+    """Antique vellum parchment, cool stone-olive ocean with coastal drop-shadow, ridged relief, and translucent amber Contact Spheres (VK-90).
+
+    >>> VellumMapStyle().sea_fill(Theme())
+    (168, 163, 150)
+    """
+
+    def plate_fill(self, theme: Theme) -> Colour:
+        return (243, 226, 196)
+
+    def sea_fill(self, theme: Theme) -> Colour:
+        return (168, 163, 150)
+
+    def land_fill(self, theme: Theme) -> Colour:
+        return (243, 226, 196)
+
+    def coastline(self, theme: Theme) -> Colour:
+        return (84, 72, 56)
+
+    def ink(self, theme: Theme) -> Colour:
+        return (44, 32, 18)
+
+    def route(self, theme: Theme) -> Colour:
+        return (198, 144, 38)
+
+    def eyebrow(self, theme: Theme) -> Colour:
+        return (154, 108, 26)
+
+    def textured_relief(self) -> bool:
+        return True
+
+    def zone_fill_alpha(self) -> float | None:
+        return 0.22
+
+    def zone_colour(self, theme: Theme) -> Colour | None:
+        return (226, 166, 78)

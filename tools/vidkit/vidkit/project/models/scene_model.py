@@ -264,6 +264,7 @@ class FootageLayerSpec(BaseLayerSpec):
     box: tuple[float, float, float, float] | None = None
     rect: tuple[float, float, float, float] | None = None
     border: bool = True
+    transparent: bool = False
 
 
 @dataclass(frozen=True)
@@ -350,3 +351,4 @@ class SceneFileSpec:
     music_below_db: float | None = None
     source_size: int | None = None
     picture_tones: dict[str, dict] = field(default_factory=dict)
+    motions: dict[str, dict] = field(default_factory=dict)

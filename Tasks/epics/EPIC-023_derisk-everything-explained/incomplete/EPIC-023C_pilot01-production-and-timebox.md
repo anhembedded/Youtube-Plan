@@ -28,7 +28,7 @@ Xem `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_Everythin
 | [D-158](../../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) | §3 (điều kiện đo `A33` và đánh giá lại WIP) | Authoritative | Accepted |
 
 ### 1.4 Scope
-- **In-scope:** Tầng 7 (`07_REVIEW_REPORT.md` + `HG-2`), dựng `vidkit` + `PRO-007` cho `long/vi` và `short/vi`, `08_FINAL_QC.md` (`HG-3`), `Publish-Pack.md`, và ghi giờ `KPI-7` vào `Results.md`.
+- **In-scope:** Tầng 7 (`07_REVIEW_REPORT.md` + `HG-2`), dựng `vidkit` + `PRO-007` cho **Pilot 01 `Level 1 KNOW` (`long/vi`)**, `08_FINAL_QC.md` (`HG-3`), `Publish-Pack.md`, và ghi giờ `KPI-7` vào `Results.md` *(định dạng phân phối `short/vi` là tùy chọn sau khi hoàn tất bản dài Pilot 01 theo `D-170`)*.
 - **Out-of-scope:** Tự ý tạo kênh YouTube/Facebook hay bấm đăng công khai (việc của Owner, `C7`).
 - **Invariants to preserve:** Không tự kiểm bản dựng thay `HG-3`; mọi tệp lưu trong repo nhỏ hơn 50 MiB (`D-028`) và bản `.mp4` cuối giữ cục bộ theo `D-056`.
 
@@ -40,7 +40,7 @@ Xem `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_Everythin
 
 ## 3. Acceptance criteria
 - [ ] 1. Hoàn tất `07_REVIEW_REPORT.md` (`QG-7 PASS`) và nhận phê duyệt `🔴 HG-2` từ Owner (`C7`).
-- [ ] 2. Dựng bản `long/vi` (`16:9`) và `short/vi` (`9:16`), hoàn tất `08_FINAL_QC.md` (`🔴 HG-3`), `Publish-Pack.md` và ghi đủ số giờ thực tế `KPI-7` vào `Results.md` (`A33`, `C3`, `R-40`).
+- [ ] 2. Dựng xong **Pilot 01 Cấp 1 (`long/vi` `16:9`)**, hoàn tất `08_FINAL_QC.md` (`🔴 HG-3`), `Publish-Pack.md` và ghi đủ số giờ thực tế `KPI-7` vào `Results.md` (`A33`, `C3`, `R-40`, `D-170`) trước khi nhân rộng sang Cấp 2 & Cấp 3.
 
 ## 4. Approach
 

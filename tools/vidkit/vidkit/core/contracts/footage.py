@@ -33,7 +33,11 @@ class FootageClip(ABC):
 
     @abstractmethod
     def frame(self, index: int) -> Image.Image:
-        """The RGB picture of frame `index`; an index outside the run gives its nearest frame. The result depends only on the arguments (VK-01)."""
+        """The RGB or straight-RGBA picture of frame `index`; an index outside the run gives its nearest frame. The result depends only on the arguments (VK-01)."""
+
+    def layout_boxes(self) -> tuple[dict, ...]:
+        """Normalized `[x0, y0, x1, y1]` layout bounding boxes exported by a motion renderer for QA overlap checks (VK-91)."""
+        return ()
 
 
 class FootageSource(ABC):

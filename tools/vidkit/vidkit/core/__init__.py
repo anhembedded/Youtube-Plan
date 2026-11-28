@@ -6,6 +6,7 @@ from .contracts.easing import Easing
 from .contracts.effect import Effect
 from .contracts.fonts import FONT_ROLES, FontSource, RoleFontSource
 from .contracts.footage import FootageClip, FootageSource
+from .contracts.motion_renderer import MotionCache, MotionRenderer
 from .contracts.frame_blender import FrameBlender
 from .contracts.image_sampler import ImageSampler
 from .contracts.interpolator import Interpolator
@@ -16,6 +17,7 @@ from .contracts.reporter import Reporter
 from .contracts.text import TextRenderer
 from .contracts.transform import Transform
 from .impl.affine import Affine
+from .impl.bridge_manifest import validate_bridge_manifest
 from .impl.cv_frame_blender import CvFrameBlender
 from .impl.cv_lanczos_sampler import CvCubicSampler, CvLanczos4Sampler
 from .impl.dict_registry import DictRegistry
@@ -41,4 +43,4 @@ from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, Frame, MediaFacts, Picture, Theme
 
 __all__ = ["Affine", "CvCubicSampler", "CvFrameBlender", "CvLanczos4Sampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImagePatch", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "CanvasFactory", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas", "PillowCanvasFactory",
-           "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "MapSource"]
+           "MotionCache", "MotionRenderer", "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "MapSource", "validate_bridge_manifest"]

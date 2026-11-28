@@ -10,6 +10,7 @@ from vidkit.core import Ctx
 from ..contracts.map_style import MapStyle
 from .drawing import draw_spaced
 from .map_marks import format_latitude, format_longitude, tidy_lat_label
+from .map_vellum import draw_vellum_scale_bar
 
 __all__ = ["draw_graticules", "draw_scale_bar", "km_per_pixel_x"]
 
@@ -41,7 +42,7 @@ def draw_graticules(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, window: W
     sans_f = ctx.fonts.load_role("sans", max(12, round(16 * k)))
     rule_c = style.coastline(ctx.theme) + (round(255 * a),)
     tick = max(4, round(6 * k))
-    lon_step = 4 if (lon1 - lon0) > 15 else 2
+    lon_step = next((s for s in (2, 4, 5, 10, 15, 20) if (lon1 - lon0) / s <= 10), 20)
     for lon in range(math.ceil(lon0), math.floor(lon1) + 1):
         if lon % lon_step == 0:
             gx = x0 + (lon - lon0) * kx
@@ -52,7 +53,7 @@ def draw_graticules(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, window: W
             else:
                 d.line((gx, y1, gx, y1 + tick), fill=rule_c, width=1)
                 draw_spaced(d, (gx - max(12, round(16 * k)), y1 + max(6, round(8 * k))), format_longitude(lon), sans_f, rule_c, 0.0)
-    lat_step = 3 if (lat1 - lat0) > 10 else 1
+    lat_step = next((s for s in (1, 3, 5, 10, 15) if (lat1 - lat0) / s <= 8), 15)
     for lat in range(math.ceil(lat0), math.floor(lat1) + 1):
         if lat % lat_step == 0:
             gy = y0 + (lat1 - lat) * ky
@@ -86,6 +87,8 @@ def draw_scale_bar(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, window: Wi
     x0, y0, x1, y1 = box
     lon0, lon1, lat0, lat1 = window
     km_px = km_per_pixel_x(window, box)
+    if style.textured_relief():
+        return draw_vellum_scale_bar(d, ctx, style, window, box, km_px, a, k)
     seg_km = _nice_km(window, box) if adaptive else (100 if (lon1 - lon0) > 15 else 50)
     dark = style.tidy_ticks()
     sx = x0 + (x1 - x0 - 4 * seg_km * km_px) * 0.56 if dark and (lon1 - lon0) > 15 else x0 + ((x1 - x0) * 0.09 if inside else max(20, round(30 * k)))

@@ -33,7 +33,7 @@ def parse_layer_spec(s: dict) -> BaseLayerSpec:
     return SceneFileReader()._build_layer_spec(fx, s, source, span)
 
 TOP_KEYS = (
-    "$schema_version", "version", "tail", "lang", "phrases", "pictures", "clips",
+    "$schema_version", "version", "tail", "lang", "phrases", "pictures", "clips", "motions",
     "scenes", "join", "loudness", "sound_levels", "voice_mean_db", "music_below_db", "source_size", "picture_tones",
 )
 
@@ -49,12 +49,12 @@ FX_FIELDS = (
     ("FX-07", ("lines", "card", "camera", "box", "backdrop", "opacity", "emphasis", "panel", "column")),
     ("FX-08", ("map", "routes", "stops", "camera", "points", "draw_seconds", "style", "window", "places", "rivers", "border_policy", "fig", "title", "subtitle", "footer", "map_box",
                "route_label", "push", "zoom_from", "route_span", "relief", "tracks", "zones", "fill", "descend_from", "label_scale", "subtitle_top", "look", "tilt", "border_colour", "border_width",
-               "regions", "region_datasets", "region_styles", "region_name_prop", "land_dataset", "border_dataset")),
+               "regions", "region_datasets", "region_styles", "region_name_prop", "land_dataset", "border_dataset", "legend")),
     ("FX-09", ("question", "options", "answer", "lines", "opacity", "emphasis", "panel", "column")),
     ("FX-10", ("lines", "card", "camera", "box", "opacity", "emphasis", "panel", "column")),
     ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler", "cursor", "orientation")),
     ("FX-16", ("pictures", "cells", "boxes", "labels", "camera")),
-    ("FX-17", ("clip", "mode", "from", "speed", "fade", "push", "grain", "vignette", "fit", "focus", "seed", "crop", "box", "rect", "border")),
+    ("FX-17", ("clip", "mode", "from", "speed", "fade", "push", "grain", "vignette", "fit", "focus", "seed", "crop", "box", "rect", "border", "transparent", "map")),
     ("FX-18", ("picture", "camera", "tracks")),
     ("FX-19", ("category", "text", "country", "badge", "y", "x", "size")),
     ("FX-20", ("text", "y", "x", "size", "align")),
@@ -110,7 +110,8 @@ class SceneFileReader(SceneReader):
         source_size = int(data["source_size"]) if "source_size" in data else None
 
         tones = dict(data.get("picture_tones", {}))
-        return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size, tones)
+        motions = dict(data.get("motions", {}))
+        return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size, tones, motions)
 
     def _parse_scene(self, s: dict, idx: int, file: str, diags: list[Diagnostic]) -> SceneSpec:
         name = str(s.get("name", f"scene_{idx}"))
@@ -225,7 +226,8 @@ class SceneFileReader(SceneReader):
         gr = float(s["grain"]) if "grain" in s else None
         vg = float(s["vignette"]) if "vignette" in s else None
         ft = str(s["fit"]) if "fit" in s else None
-        return FootageLayerSpec(fx, source, span, extra, s.get("clip", ""), s.get("mode", "fill"), float(s.get("from", 0.0)), float(s.get("speed", 1.0)), fd, ps, gr, vg, ft, fc, int(s.get("seed", 0)), cr, bx, rc, bd)
+        tr = bool(s.get("transparent", False))
+        return FootageLayerSpec(fx, source, span, extra, s.get("clip", ""), s.get("mode", "fill"), float(s.get("from", 0.0)), float(s.get("speed", 1.0)), fd, ps, gr, vg, ft, fc, int(s.get("seed", 0)), cr, bx, rc, bd, tr)
 
     def _build_hud_spec(self, fx: str, s: dict, source: str | None, span: tuple | None, extra: dict) -> BaseLayerSpec:
         if fx == "FX-19":

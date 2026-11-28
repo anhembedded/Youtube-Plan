@@ -90,3 +90,15 @@ class TestEveryLayer(unittest.TestCase):
                     c3 = PillowCanvas((270, 480), (10, 20, 30))
                     layer.draw(c3, t1, ctx)
                     self.assertEqual(c1.image.tobytes(), c3.image.tobytes())
+
+    def test_transparent_footage_layer_satisfies_determinism_and_opaque_canvas(self):
+        """VK-91, VK-47: FootageLayer(..., transparent=True) preserves opaque destination canvas, determinism, and clear_cache."""
+        ctx = make_ctx()
+        layer = FootageLayer(flat_footage([(120, 90, 60)] * 40), PaddedLanczosSampler(), "", SPAN, transparent=True)
+        self.assertEqual(layer.kind, "overlay")
+        c1, c2 = PillowCanvas((270, 480), (10, 20, 30)), PillowCanvas((270, 480), (10, 20, 30))
+        layer.draw(c1, 1.0, ctx)
+        layer.clear_cache()
+        layer.draw(c2, 1.0, ctx)
+        self.assertEqual(c1.image.tobytes(), c2.image.tobytes())
+        self.assertTrue(all(c1.image.getpixel((x, y))[3] == 255 for x in range(0, 270, 9) for y in range(0, 480, 9)))

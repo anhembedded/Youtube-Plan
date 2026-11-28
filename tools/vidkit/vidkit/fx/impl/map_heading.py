@@ -19,15 +19,20 @@ def places_rects(places: tuple, to_xy, ctx: Ctx, style: MapStyle, k: float, labe
     kl = k * label_scale
     gap, rects, out = max(8, round(12 * kl)), [], []
     for p in places:
-        font = label_font(ctx, p["tier"], kl)
+        kv = min(k, 1.0) if style.textured_relief() else k
+        font = label_font(ctx, p["tier"], kv * label_scale if style.textured_relief() else kl)
         px, py = to_xy(p["lon"], p["lat"])
-        tw = measure_spaced(p["name"].upper(), font, tier_spec(p["tier"])[1])
+        first_line = p["name"].upper().split("\n")[0]
+        tw = measure_spaced(first_line, font, 0.0 if style.textured_relief() else tier_spec(p["tier"])[1])
         side = p["side"]
-        if style.tidy_ticks() and side in ("above", "below", "right"):
+        if (style.tidy_ticks() or style.textured_relief()) and side in ("above", "below", "right"):
             if side == "right":
-                x, y = px + gap, py - max(6, round(8 * kl))
+                x, y = px + gap, py - max(6, round(8 * kv * label_scale))
             elif side == "above":
-                x, y = px - tw / 2, py - gap - font.size
+                lines_n = len(p["name"].split("\n"))
+                note_n = len([ln for ln in p.get("note", "").split("\n") if ln])
+                h_est = lines_n * font.size * 1.1 + note_n * font.size * 0.92
+                x, y = px - tw / 2, py - gap - h_est
             else:
                 x, y = px - tw / 2, py + gap
         else:
@@ -72,20 +77,24 @@ def draw_heading(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, texts: tuple
     fig, title, subtitle, footer = texts
     w, h = size
     head_x, head_y = head
+    kv = min(k, h / ctx.theme.reference_width) if style.textured_relief() else k
     if fig:
-        fig_f = ctx.fonts.load_role("sans_bold", max(16, round(20 * k)))
+        fig_f = ctx.fonts.load_role("sans_bold", max(16, round(20 * kv)))
         draw_spaced(d, (head_x, head_y), fig.upper(), fig_f, style.eyebrow(ctx.theme) + (round(255 * a),), ctx.theme.caps_tracking)
-        head_y += max(20, round(26 * k))
+        head_y += max(20, round(26 * kv))
     if title:
-        title_f = ctx.fonts.load_role("serif_semibold", max(40 if h > w else 28, round(36 * k)))
-        for line in wrap_text(title, title_f, room):
-            d.text((head_x, head_y), line, font=title_f, fill=style.ink(ctx.theme) + (round(255 * a),), anchor="lt")
-            head_y += round(title_f.size * 1.35)
+        title_f = ctx.fonts.load_role("serif_semibold", max(40 if h > w else 28, round((52 if style.textured_relief() else 36) * kv)))
+        for part in title.split("\n"):
+            for line in wrap_text(part, title_f, room):
+                d.text((head_x, head_y), line, font=title_f, fill=style.ink(ctx.theme) + (round(255 * a),), anchor="lt")
+                head_y += round(title_f.size * 1.15 if style.textured_relief() else title_f.size * 1.35)
     if subtitle:
-        sub_f = ctx.fonts.load_role("serif", max(16, round(20 * k)))
-        for line in wrap_text(subtitle, sub_f, room):
-            d.text((head_x, head_y), line, font=sub_f, fill=style.coastline(ctx.theme) + (round(255 * a),), anchor="lt")
-            head_y += round(sub_f.size * 1.35)
+        sub_role = "serif_italic" if style.textured_relief() else "serif"
+        sub_f = ctx.fonts.load_role(sub_role, max(16, round((19 if style.textured_relief() else 20) * kv)))
+        for part in subtitle.split("\n"):
+            for line in wrap_text(part, sub_f, room):
+                d.text((head_x, head_y), line, font=sub_f, fill=style.coastline(ctx.theme) + (round(255 * a),), anchor="lt")
+                head_y += round(sub_f.size * 1.3)
     if footer:
         foot_f = ctx.fonts.load_role("sans_bold", max(12, round(16 * k)))
         draw_spaced(d, (round(w * 0.94) - measure_spaced(footer.upper(), foot_f, 0.15), footer_y), footer.upper(), foot_f, style.coastline(ctx.theme) + (round(255 * a),), 0.15)

@@ -17,11 +17,12 @@ from .map_axes import draw_graticules, draw_scale_bar, km_per_pixel_x
 from .map_glass import finish_glass
 from .map_heading import draw_heading, heading_rects, places_rects
 from .ink_cache import cached_layer
-from .map_marks import TIER_NAMES, draw_dashed_border, draw_place, draw_route_label, label_font, paint_grid, paint_sea, tier_spec
+from .map_marks import TIER_NAMES, draw_borders, draw_place, draw_route_label, label_font, paint_grid, paint_sea, tier_spec
 from .map_regions import draw_regions, has_timed_regions, load_regions, norm_region_styles, norm_regions, region_label_rects
 from .map_relief import draw_animated_curved_route, draw_theater_frame, paint_clean_dark_chart
 from .map_styles import PaperMapStyle
 from .map_tracks import draw_track, draw_zone, norm_tracks, norm_zones
+from .map_vellum import draw_vellum_legend, paint_vellum_chart
 from .map_view import descend_window, fill_window, tilt_quad, validate_map_view
 
 __all__ = ["MapPlate"]
@@ -34,7 +35,7 @@ def _norm_place(p: dict | tuple) -> dict:
     if tier not in TIER_NAMES:
         raise VidkitError(f"invalid place tier {tier!r}", fix="use 'major', 'minor' or 'sea'")
     return {"name": str(p.get("name", "")), "lon": float(p.get("lon", 0.0)), "lat": float(p.get("lat", 0.0)),
-            "side": str(p.get("side", "l")), "tier": tier}
+            "side": str(p.get("side", "l")), "tier": tier, "note": str(p.get("note", "")).strip()}
 
 
 def _norm_route(pts: Sequence[dict | tuple]) -> tuple[tuple[float, float], ...]:
@@ -60,7 +61,8 @@ class MapPlate(Layer):
                  border_colour: tuple[int, int, int] | None = None, border_width: float | None = None,
                  regions: Sequence[dict] = (), region_datasets: Sequence[str] = (),
                  region_styles: dict | None = None, region_name_prop: str = "name",
-                 land_dataset: str = "ne_50m_land.geojson", border_dataset: str = "ne_50m_admin_0_boundary_lines_land.geojson") -> None:
+                 land_dataset: str = "ne_50m_land.geojson", border_dataset: str = "ne_50m_admin_0_boundary_lines_land.geojson",
+                 legend: Sequence[dict] = ()) -> None:
         validate_map_view(window, border_policy, zoom_from, descend_from, bool(tracks or zones))
         self._span, self._window, self._map_source = Span.from_value(span), window, map_source
         self._places, self._route = tuple(_norm_place(p) for p in places), _norm_route(route)
@@ -79,6 +81,7 @@ class MapPlate(Layer):
         self._regions, self._region_datasets = norm_regions(regions), tuple(str(d) for d in region_datasets)
         self._region_styles, self._region_name_prop = norm_region_styles(region_styles), str(region_name_prop)
         self._land_dataset, self._border_dataset = str(land_dataset), str(border_dataset)
+        self._legend = tuple({"style": str(x.get("style", "gold")), "label": str(x.get("label", ""))} for x in legend)
         if self._region_datasets and self._map_source is None:
             raise VidkitError("region_datasets requires map_source", fix="pass map_source=CachedNaturalEarthSource(...)")
         self._zone_time, self._cache, self._regions_loaded = 0.0, OrderedDict(), None
@@ -238,24 +241,8 @@ class MapPlate(Layer):
                     d.polygon(pts, fill=land_fill, outline=coast_col, width=rw)
 
     def _draw_borders(self, d: ImageDraw.ImageDraw, ctx: Ctx, to_xy, a: float, k: float) -> None:
-        if self._border_policy != "dashed" or self._map_source is None:
-            return
-        lon0, lon1, lat0, lat1 = self._window
-        rw, dark = max(1, round(ctx.theme.rule_weight * k)), self._style.tidy_ticks()
-        b_col = (self._border_colour + (round(220 * a),) if self._border_colour is not None
-                 else ((212, 200, 176, round(190 * a)) if dark else self._style.ink(ctx.theme) + (round(220 * a),)))
-        bw = max(1, round(self._border_width * k)) if self._border_width is not None else (max(2, round(2.2 * k)) if dark else rw)
-        for feat in self._map_source.features(self._border_dataset):
-            geom = feat.get("geometry", {})
-            lines = geom.get("coordinates", []) if geom.get("type") == "MultiLineString" else [geom.get("coordinates", [])]
-            for line in lines:
-                pts = [to_xy(c[0], c[1]) for c in line if lon0 - 1 < c[0] < lon1 + 1 and lat0 - 1 < c[1] < lat1 + 1]
-                if len(pts) <= 1:
-                    continue
-                if dark:
-                    draw_dashed_border(d, pts, b_col, bw, max(10.0, 14.0 * k), max(7.0, 9.0 * k))
-                else:
-                    d.line(pts, fill=b_col, width=bw)
+        if self._border_policy == "dashed" and self._map_source is not None:
+            draw_borders(d, ctx, self._style, self._map_source, self._border_dataset, self._window, to_xy, a, k, self._border_colour, self._border_width)
 
     def _draw_route_and_places(self, d: ImageDraw.ImageDraw, ctx: Ctx, size: tuple[int, int], a: float, k: float) -> None:
         to_xy, rw, kl = self._to_xy(size), max(1, round(ctx.theme.rule_weight * k)), k * self._label_scale
@@ -317,7 +304,8 @@ class MapPlate(Layer):
                                 outline=self._style.coastline(ctx.theme) + (round(220 * a),), width=rw)
         box, to_xy = self.fitted_box((w, h)), self._to_xy((w, h))
         d.rectangle(box, fill=self._style.sea_fill(ctx.theme) + (round(255 * a),), outline=self._style.ink(ctx.theme) + (round(255 * a),), width=rw)
-        has_clean = self._relief and paint_clean_dark_chart(layer, box, self._window, self._map_source, self._style, ctx, a, k, next(iter(self._route), None), self._land_dataset)
+        has_clean = self._relief and (paint_vellum_chart(layer, box, self._window, self._map_source, self._style, ctx, a, k, self._land_dataset)
+                                      or paint_clean_dark_chart(layer, box, self._window, self._map_source, self._style, ctx, a, k, next(iter(self._route), None), self._land_dataset))
         if not has_clean:
             paint_sea(layer, box, self._style, ctx, a)
         self._paint_coast(layer, box, ctx, a, k, rw, has_clean)
@@ -325,6 +313,8 @@ class MapPlate(Layer):
         if self._style.tidy_ticks():
             d.rectangle(box, outline=self._style.coastline(ctx.theme) + (round(195 * a),), width=rw)
             d.rectangle((box[0] + 5, box[1] + 5, box[2] - 5, box[3] - 5), outline=self._style.coastline(ctx.theme) + (round(60 * a),), width=1)
+        elif self._style.textured_relief():
+            d.rectangle(box, outline=self._style.ink(ctx.theme) + (round(255 * a),), width=rw)
         kl, ka = k * self._label_scale, k * min(self._label_scale, 1.25)      # the axes grow less than the names: they are many and sit side by side
         if self._graticule:
             inset = tilt_quad(size, self._style.tilt_degrees())[0][0] if self._fill and self._tilt else 0.0
@@ -335,6 +325,11 @@ class MapPlate(Layer):
         self._draw_zones(layer, ctx, a, kl, box, to_xy)
         self._draw_route_and_places(ImageDraw.Draw(layer), ctx, (w, h), a, k)
         self._draw_labels(ImageDraw.Draw(layer), ctx, w, h, self._box_coords(w, h)[2], a, k)
+        if self._style.textured_relief():
+            draw_vellum_legend(d, ctx, self._style, self._legend, (w, h), a, k)
+            if self._fill:
+                ins = max(10, round(18 * k))
+                d.rectangle((ins, ins, w - ins, h - ins), outline=(168, 138, 82, round(190 * a)), width=max(1, round(1.8 * k)))
         progress = None if self._descend_from is None else min(1.0, max(0.0, (self._zone_time - self._span.start) / self._span.duration))
         return finish_glass(layer, self._style, plate_box, k, self._tilt, self._fill, progress, a)
 
@@ -385,9 +380,8 @@ class MapPlate(Layer):
         return clone
 
     def _draw_labels(self, d: ImageDraw.ImageDraw, ctx: Ctx, w: int, h: int, x1: float, a: float, k: float) -> None:
-        pad = max(20, round(30 * k))
-        side = w > h and not self._fill
-        head_x = round(x1 + pad) if side else round(w * 0.08)
-        head_y = round(h * 0.18) if side else round(h * (0.07 if self._fill else 0.15))
+        pad, side = max(20, round(30 * k)), (w > h and not self._fill)
+        head_x = round(x1 + pad) if side else round(w * (0.036 if self._style.textured_relief() and self._fill else 0.08))
+        head_y = round(h * 0.18) if side else round(h * (0.045 if self._style.textured_relief() and self._fill else (0.07 if self._fill else 0.15)))
         draw_heading(d, ctx, self._style, (self._fig, self._title, self._subtitle, self._footer), (w, h), (head_x, head_y), max(round(w * 0.95) - pad - head_x, 1),
                      round(h * (0.05 if self._fill else 0.89)), a, k)

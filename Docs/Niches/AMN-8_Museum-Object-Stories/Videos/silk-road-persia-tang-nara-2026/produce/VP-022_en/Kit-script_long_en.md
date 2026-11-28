@@ -87,3 +87,33 @@ Bản dẫn dùng để canh lời cho `VP-022_en` (`1,015` từ, `87` câu @ `1
 | VA-26 | `../../assets/images/VA-26_cma_1915_304_abbasid_green_splashed_dish.jpg` | Comparative · Abbasid tin-glazed dish, Cleveland Museum (1915.304 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
 | VA-27b | `../../assets/images/VA-27b_shosoin-kugo-1900-archival.png` | Shoso-in Kugo (Meiji-era restored replicas · Tokyo Imperial Museum 1900, PD) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
 | VA-27c | `../../assets/images/VA-27c_shosoin-kugo-single-1900.jpg` | Shoso-in Kugo (Meiji-era restored replica · Tokyo Imperial Museum 1900, PD) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28a | `../../assets/images/VA-28a_sc1-opening-hero-16x9.png` | Opening hero outpaint (`VA-01`) · The Cleveland Museum of Art (1949.158 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28b | `../../assets/images/VA-28b_va01a0-16x9.png` | Outpaint 16:9 (`VA-01a0`) · The Cleveland Museum of Art (1949.158 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28c | `../../assets/images/VA-28c_va01a2-16x9.png` | Outpaint 16:9 (`VA-01a2`) · The Cleveland Museum of Art (1949.158 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28d | `../../assets/images/VA-28d_va01a4-16x9.png` | Outpaint 16:9 (`VA-01a4`) · The Cleveland Museum of Art (1949.158 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28e | `../../assets/images/VA-28e_va01a5-16x9.png` | Outpaint 16:9 (`VA-01a5`) · The Cleveland Museum of Art (1949.158 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28f | `../../assets/images/VA-28f_va13b-16x9.png` | Outpaint 16:9 (`VA-13b`) · The Metropolitan Museum of Art (23.180.4-.7 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28g | `../../assets/images/VA-28g_va02-16x9.png` | Outpaint 16:9 (`VA-02`) · The Cleveland Museum of Art (1951.396 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28h | `../../assets/images/VA-28h_va02b-16x9.png` | Outpaint 16:9 (`VA-02b`) · The Cleveland Museum of Art (1951.396 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28i | `../../assets/images/VA-28i_va06-16x9.png` | Outpaint 16:9 (`VA-06`) · The Cleveland Museum of Art (1962.150 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28j | `../../assets/images/VA-28j_va11-16x9.png` | Outpaint 16:9 (`VA-11`) · The Metropolitan Museum of Art (34.33 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28k | `../../assets/images/VA-28k_va09-16x9.png` | Outpaint 16:9 (`VA-09`) · The Cleveland Museum of Art (1964.41 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28l | `../../assets/images/VA-28l_va03-16x9.png` | Outpaint 16:9 (`VA-03`) · The Cleveland Museum of Art (1931.450 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28m | `../../assets/images/VA-28m_va15-16x9.png` | Outpaint 16:9 (`VA-15`) · The Metropolitan Museum of Art (23.180.4 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28n | `../../assets/images/VA-28n_va14-16x9.png` | Outpaint 16:9 (`VA-14`) · The Metropolitan Museum of Art (25.82.4 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28o | `../../assets/images/VA-28o_va04-16x9.png` | Outpaint 16:9 (`VA-04`) · The Cleveland Museum of Art (1967.147 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28p | `../../assets/images/VA-28p_va04b-16x9.png` | Outpaint 16:9 (`VA-04b`) · The Cleveland Museum of Art (1967.147 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28q | `../../assets/images/VA-28q_va16b-16x9.png` | Outpaint 16:9 (`VA-16b`) · The Metropolitan Museum of Art (63.175.1 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28r | `../../assets/images/VA-28r_va05-16x9.png` | Outpaint 16:9 (`VA-05`) · The Cleveland Museum of Art (1955.295 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28s | `../../assets/images/VA-28s_va05b-16x9.png` | Outpaint 16:9 (`VA-05b`) · The Cleveland Museum of Art (1955.295 · CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-28t | `../../assets/images/VA-28t_va27c-16x9.png` | Outpaint 16:9 (`VA-27c`) · Tokyo Imperial Museum 1900 (PD) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29a | `../../assets/images/VA-29a_split-sc2-mask-cup.png` | Dual plate `1949.158` vs `1951.396` (CMA CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29b | `../../assets/images/VA-29b_split-sc7-ewer-plate.png` | Dual plate CMA `1961.200` vs Met `63.152` (CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29c | `../../assets/images/VA-29c_split-sc8-ewer-cup.png` | Dual plate CMA `1961.200` vs `1951.396` (CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29d | `../../assets/images/VA-29d_split-sc10-harpist-views.png` | Dual plate CMA `1931.450` side & front (CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29e | `../../assets/images/VA-29e_split-sc14-horses.png` | Dual plate Met `54.169` vs `51.93` (CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29f | `../../assets/images/VA-29f_split-sc16-dish-cup.png` | Dual plate CMA `1962.150` vs `1951.396` (CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29g | `../../assets/images/VA-29g_split-sc17-mask-harpist.png` | Dual plate CMA `1949.158` vs `1931.450` (CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29h | `../../assets/images/VA-29h_split-sc20-taq-kugo.png` | Dual plate Met `1977.683.59` (CC0) vs Tokyo Imp. Museum 1900 (PD) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29i | `../../assets/images/VA-29i_split-sc21-tang-abbasid.png` | Dual plate CMA `1918.470` vs `1915.304` (CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |
+| VA-29j | `../../assets/images/VA-29j_split-sc23-cup-mask.png` | Dual plate CMA `1951.396` vs `1949.158` (CC0) | 🟢 Tự do sử dụng (`CC0 / PD / T4`) |

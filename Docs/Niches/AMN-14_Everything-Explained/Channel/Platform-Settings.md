@@ -17,6 +17,6 @@
 
 ---
 
-## 2. Thiết lập Facebook Reels (Phễu phụ trợ theo `D-046`)
+## 2. Thiết lập Facebook Reels & Shorts `9:16` (Định dạng Phân phối theo `D-046`, `D-170`)
 - **Trang Facebook liên kết:** Chờ Owner lập sau khi vào De-risk và đo `A33`.
-- **Mục tiêu:** Đăng Shorts `9:16` cắt gọn từ bài dài `16:9` để đo tín hiệu giữ chân liên nền tảng (`KPI-6`).
+- **Vai trò phân phối:** Shorts `9:16` có thể cắt/biên tập từ bất kỳ cấp độ nào (`Level 1`, `Level 2`, `Level 3`), mỗi Short mang giá trị độc lập và dẫn về video dài liên quan nhất; chưa mặc định hiệu quả phễu Shorts → Long trước khi có analytics xác nhận (`D-170`), đồng thời đo tín hiệu giữ chân liên nền tảng (`KPI-6`).

@@ -39,6 +39,7 @@ Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạn
 | 2026-11-10 | AMN-11 qua Gate 2 vào De-risk có điều kiện; tiếng Việt cho loạt thử; kênh riêng; kiểm độc lập bằng trợ lý tạm dừng | [D-041](../Decisions/D-041_amn11-gate2-pass-to-derisk.md) |
 | 2026-11-26 | Mở Discover mỏng AMN-14 (*Everything Explained* / *Kỹ sư chơi ghita*) dưới ngoại lệ tạm thời 3 ngách; tiếng Việt; `16:9` + Shorts phễu | [D-157](../Decisions/D-157_open-amn14-everything-explained-discover.md) |
 | 2026-11-26 | Duyệt Gate 2 AMN-14 (`ConMeoBietBoi`) vào De-risk dưới ngoại lệ tạm thời 3 ngách ở De-risk; mở tập thử `TOPIC-09` (*chạy rô-đai xe mới*) | [D-158](../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) |
+| 2026-11-27 | Chốt chiến lược biên tập 2 chế độ + Cụm `Know → Understand → Apply` linh hoạt cho `AMN-14` (`Cấp 3` standalone `16:9` từng mẫu xe, `Shorts` là định dạng phân phối); làm lại Pilot 01 `Cấp 1`; cập nhật `C3` lên tổng `35 giờ/tuần` toàn bộ các kênh | [D-170](../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md) |
 
 ## 4. Checklist đổi hướng
 Khi một quyết định bỏ hay đổi một ngách, một định dạng, một nền tảng hoặc đường kiếm tiền, cùng một lần sửa phải:

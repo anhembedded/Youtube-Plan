@@ -14,8 +14,10 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-004](proposal/PRO-004.md) | Đánh giá và đề xuất bản sắc hình ảnh cho ngách AMN-13 (Where They Stood) | ✅ Accepted (trừ câu 4) | 2026-11-15 |
 | [PRO-005](proposal/PRO-005.md) | Cải thiện bộ công cụ vidkit sau lần dựng video dài đầu tiên (9 mục, hai đợt) | 🟡 Proposed | 2026-11-18 |
 | [PRO-006](proposal/PRO-006.md) | Ba cải tiến vidkit cho phim tài liệu chiến tranh dài: bản đồ nền tối, clip nhỏ ở góc khung, gạch chân và làm nổi bật trên tài liệu | ✅ Accepted | 2026-11-19 |
-| [PRO-007](proposal/PRO-007.md) | Pipeline animation cho sơ đồ và thẻ thông tin (HTML5/SVG/GSAP hoặc Remotion ghép vào `vidkit`), không dùng nền trơn | 🟡 Proposed | — |
+| [PRO-007](proposal/PRO-007.md) | Pipeline animation cho sơ đồ và thẻ thông tin (HTML5/SVG/GSAP hoặc Remotion ghép vào `vidkit`), không dùng nền trơn | ✅ Accepted (Phương án A: [D-155](../Docs/Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md); mở rộng bởi [PRO-009](proposal/PRO-009.md)) | 2026-11-24 |
 | [PRO-008](proposal/PRO-008.md) | Bản đồ hành chính VNCH 1963–1964 có địa phận Long An, Sài Gòn và các tỉnh liên quan cho AMN-13 | ✅ Accepted (Phương án 2) | 2026-11-27 |
+| [PRO-009](proposal/PRO-009.md) | Bổ sung Remotion Motion Graphics Engine làm hạ tầng đồ họa động trong `vidkit` qua cầu nối PNG Sequence RGBA (Phase 1A trước) | ✅ Conditionally Accepted ([D-171](../Docs/Decisions/D-171_pro009-remotion-supplementary-motion-engine.md)) | 2026-11-28 |
+| [PRO-010](proposal/PRO-010.md) | Quyết việc tách kênh tiếng Việt cho AMN-8 bằng số đo của bản Việt đã có | 🟡 Proposed | — |
 
 ## Epics
 

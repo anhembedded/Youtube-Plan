@@ -7,7 +7,7 @@ from PIL import Image
 
 from tests.fakes.doubles import FakeMapSource
 from vidkit.core import Picture, Theme, VidkitError
-from vidkit.fx import GlassMapStyle, MapPlate
+from vidkit.fx import GlassMapStyle, MapPlate, VellumMapStyle
 from vidkit.project.impl.layer_factories import JourneyFactory, standard_layer_registry
 from vidkit.project.impl.project_scene_builder import ProjectSceneBuilder
 from vidkit.project.impl.scene_file_reader import parse_layer_spec
@@ -45,6 +45,18 @@ class TestMapKeys(unittest.TestCase):
         """VK-72: a theme with `map_style: glass` makes the plates of its niche glass."""
         registry = standard_layer_registry(Theme(map_style="glass"), FakeMapSource())
         self.assertIsInstance(registry.get("FX-08")()._style, GlassMapStyle)
+
+    def test_vk_90_scene_look_vellum_wires_through_journey_factory(self):
+        """VK-90: scenes.json entry with `look: vellum` and `legend` builds a MapPlate using VellumMapStyle."""
+        entry = {
+            "fx": "FX-08", "window": [103.0, 128.0, 27.0, 42.0], "look": "vellum", "fill": True, "border_policy": "dashed",
+            "tracks": [{"points": [[106, 30], [112, 34], [120, 33]], "kind": "curve", "style": "gold"}],
+            "legend": [{"style": "gold", "label": "Main relay"}],
+        }
+        layer = JourneyFactory(FakeMapSource()).make(parse_layer_spec(entry), _scope())
+        self.assertIsInstance(layer, MapPlate)
+        self.assertIsInstance(layer._style, VellumMapStyle)
+        self.assertEqual(len(layer._legend), 1)
 
 
 class TestPictureTones(unittest.TestCase):

@@ -1,9 +1,9 @@
 # Số đo Hiệu quả Video (Video Performance Results)
 
-- **Video:** Tại sao xe mới mua lại cần chạy rô-đai? (`chay-ro-dai-xe-moi-2026`)
+- **Video:** Xe máy mới mua: 3 điều cần biết trong những km đầu (`chay-ro-dai-xe-moi-2026` · Pilot 01 Cấp 1 `KNOW`)
 - **Ngách:** `AMN-14_Everything-Explained`
 - **Status:** Draft *(chưa dựng, chưa đăng)*
-- **Tập hợp bản dựng:** `long/vi`, `short/vi`
+- **Tập hợp bản dựng:** `long/vi` *(bản phân phối `short/vi` tùy chọn từ mọi cấp độ theo `D-170`)*
 
 ---
 
@@ -22,8 +22,8 @@
 
 | Định dạng & Ngôn ngữ | Nền tảng phát hành | Ngày đăng | URL công khai | Ghi chú xuất bản |
 | :--- | :--- | :---: | :--- | :--- |
-| **Bản dài 16:9 (`long/vi`)** | YouTube (`@ConMeoBietBoi`) | — | — | Chưa phát hành |
-| **Bản ngắn 9:16 (`short/vi`)** | YouTube Shorts / Facebook Reels | — | — | Phễu cắt từ bài dài |
+| **Bản dài 16:9 (`long/vi` · Cấp 1 `KNOW`)** | YouTube (`@ConMeoBietBoi`) | — | — | Chưa phát hành |
+| **Định dạng phân phối ngắn (`short/vi`)** | YouTube Shorts / Facebook Reels | — | — | Định dạng phân phối độc lập từ bất kỳ cấp nào (`D-170`); đo lường thực tế, chưa giả định hiệu quả phễu |
 
 ---
 

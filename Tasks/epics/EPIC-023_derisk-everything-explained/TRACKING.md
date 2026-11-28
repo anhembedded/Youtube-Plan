@@ -1,7 +1,7 @@
 # EPIC-023 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress — đã xong `EPIC-023A` (`QG-1 v0.5`, `QG-2`); `long/vi` hoàn tất `04` (`v0.3`) và `05`/`05b` (`v0.2` *Action-First*, `QG-5 PASS`), tiếp theo là Tầng 6 (`write-storyboard`)
+- **Status:** 🟡 In progress — Theo [D-170](../../../Docs/Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md) (`2026-11-27`): lưu trữ bản hỗn hợp cũ (`01 v0.5`, `03/04/05 v0.3`), làm mới `01_EDITORIAL_DIRECTION.md` (`v0.6` — **Pilot 01 Cấp 1 `KNOW`**) & rà soát `02_SOURCE_DOSSIER.md` §1.1; sẵn sàng sang Tầng 3 `design-director-blueprint` cho Cấp 1.
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -46,6 +46,8 @@ gantt
 | 2026-11-26 | `EPIC-023B` `QG-5` (`long/vi`) | Hoàn tất [long/vi/05_SCRIPT.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/vi/05_SCRIPT.md) (`1.273` âm tiết, `0 REVIEW`) và [long/vi/05b_VOICE_PRODUCTION.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/vi/05b_VOICE_PRODUCTION.md) (`QG-5 PASS`). |
 | 2026-11-26 | Quay lui `QG-5 → QG-1 / HG-1` | Theo phản biện tái định hướng *Action-First* ([SRC-506](../../../Docs/README.md#7-source-register), `VD-09`), cập nhật `01_EDITORIAL_RULES.md` (`[ED-07]` + *Audience Task Fulfillment*), `01_EDITORIAL_DIRECTION.md` (`v0.5`), và `long/03_DIRECTOR_BLUEPRINT.md` (`v0.3`), dừng chờ duyệt lại `🔴 HG-1`. |
 | 2026-11-26 | Tái xuất bản `HG-1`, `QG-4`, `QG-5` (`Action-First`) | Owner xác nhận ([SRC-507](../../../Docs/README.md#7-source-register), `VD-10`), cập nhật [long/04_STORY_ARCHITECTURE.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/04_STORY_ARCHITECTURE.md) (`v0.3`, `17 beats = 540 s`), [long/vi/05_SCRIPT.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/vi/05_SCRIPT.md) & [05b](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/vi/05b_VOICE_PRODUCTION.md) (`v0.2`, `1.321` âm tiết, `0 REVIEW`, đạt *Audience Task Fulfillment*). |
+| 2026-11-27 | Tái cấu trúc Cụm 3 cấp & Reset Pilot 01 Cấp 1 (`D-170`) | Theo `OWNER STRATEGIC REVIEW — AMN-14` ([SRC-510](../../../Docs/README.md#7-source-register)), lưu trữ bản hỗn hợp cũ (`01 v0.5`, `03/04/05/05b v0.3`) tại `archive/mixed-single-video-2026-11-26/`, khóa biên giới mẫu xe trong `02_SOURCE_DOSSIER.md` §1.1, lập mới `01_EDITORIAL_DIRECTION.md` `v0.6` (`Level 1 KNOW`) và mở lại `EPIC-023B` từ Tầng 3. |
+| 2026-11-27 | `EPIC-023B` Tầng 3 (`long/vi` Cấp 1 `v0.4`) | Tinh chỉnh `01` `v0.6` & `02` Revalidated (`VD-14`: mô hình `MÁY · LỐP · PHANH`, tách làm ấm vs nổ quá lâu, gỡ `I-06` & đồng nhất lốp); hoàn tất [long/03_DIRECTOR_BLUEPRINT.md](../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) `v0.4` trình Owner duyệt `🔴 HG-1`. |
 
 ---
 

@@ -48,6 +48,10 @@ class StandardFrameCommand(FrameCommand):
             project = self._project_loader.load(options.folder)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
             built, ctx, _ = compose_video(project, pack, accel=options.accel)
+            for placed in built.scene.placed_layers():
+                clip = getattr(placed.layer, "_clip", None)
+                if hasattr(clip, "still_only"):
+                    clip.still_only = True
             out = options.out or project.output / "frames"
             out.mkdir(parents=True, exist_ok=True)
             for t in options.at:

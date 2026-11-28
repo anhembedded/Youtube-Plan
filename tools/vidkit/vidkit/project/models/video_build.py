@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from vidkit.core import Camera, CameraFactory, FootageSource, FrameBlender, ImageSampler, Loudness, Picture, SoundCue
+from vidkit.core import Camera, CameraFactory, FootageSource, FrameBlender, ImageSampler, Loudness, MotionCache, Picture, SoundCue
 from vidkit.scene import Scene
 
 if TYPE_CHECKING:
@@ -51,6 +51,8 @@ class SceneScope:
     footage: FootageSource | None = None
     fps: int | None = None
     source_size: int = 30
+    motions: Mapping[str, dict] = field(default_factory=dict)
+    motion_cache: MotionCache | None = None
 
     def at(self, moment: object) -> float:
         """Scene seconds of a time written in the scene file."""

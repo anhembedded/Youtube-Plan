@@ -11,12 +11,13 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 | AMN-8 video cuộn Nam tuần ([Sound-Design](Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md)): kịch bản Việt 1.3 đã KHÓA ngày 2026-11-17 (32 cảnh, owner: "khoá đi"); việc tiếp theo là nghiên cứu hình, storyboard và thiết kế âm thanh (bản cũ lỗi thời), owner đọc to khi có thời gian; chọn take bằng tai cho `SFX-34` đến `SFX-47` (đã có file, dùng lại nếu hợp); nghe thử nhạc nền đã chọn (D-117, Q-029 đã đóng); đọc to bản Short [S3](Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/S3_short_script_vi.md); gạch những câu chưa có nguồn ở §11.2 nếu không muốn giữ | Làm cả ba theo thứ tự đọc, tạo tiếng, chọn nhạc | Đọc to trước; tạo tiếng sau khi duyệt lời; nhạc đề nghị M1 | 2026-11-15 |
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | AMN-8 bản tiếng Việt (D-048): video đầu, giọng, Q-019 (tài khoản TikTok tiếng Việt đã có, owner xác nhận 2026-11-16) | Bản tiếng Việt của video 02, hoặc của video kế tiếp; giọng owner hoặc giọng AI | Video 02 (đủ hình và dữ kiện để đo giờ biên); giọng chọn sau khi nghe thử mẫu | 2026-11-10 |
+| AMN-8 tách kênh tiếng Việt ([PRO-010](../Tasks/proposal/PRO-010.md)) | A giữ nguyên; B đo trước rồi quyết; C tách ngay | B | 2026-11-28 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (`EPIC-023B` mở `QG-3` / `HG-1`))
-- Việc chờ owner: 5 (§1).
+- Việc chờ owner: 6 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -86,6 +87,7 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-032 | (AMN-13) Sáu nguyên tắc "Truth before drama…" của AMN-8 (D-036, `CH-13`) có áp dụng cho AMN-13 không ([S-2](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/S2_editorial-philosophy-review.md) §1) | The owner | Open |
 | Q-033 | (AMN-13) Sửa công thức tiêu đề "chưa từng xảy ra" cho giới hạn rõ ngày 2/8 và 4/8/1964 không ([S-2](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/S2_editorial-philosophy-review.md) §3, §4) | The owner | Open |
 | Q-034 | (AMN-13 Channel-vi) Đã chọn tên `Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam` (`@HoSoBangTranh`) & mô tả chuyên biệt Chiến tranh Việt Nam; còn chờ Owner chốt phương án bản đồ (`OPT-A/B/C` từ `EPIC-020`), tạo kênh YouTube VI thật và chọn quy tắc bật nhãn `Altered content` | The owner | Open |
+| Q-036 | (AMN-8) Nếu có kênh YouTube tiếng Việt riêng dùng chung hình với `Objects of Asia`, chính sách nội dung dùng lại và kiếm tiền của YouTube xử lý ra sao ([PRO-010](../Tasks/proposal/PRO-010.md) `CR-4`) | Trợ lý đọc trang chính thức; owner quyết | Open |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).

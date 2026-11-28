@@ -1,6 +1,6 @@
 # Số đo Hiệu quả Video (Video Performance Results)
 
-- **Video:** How Persian Art Hid Inside Tang China & Nara Japan (`silk-road-persia-tang-nara-2026`)
+- **Video:** How Persian Art Reached Ancient China and Japan (`silk-road-persia-tang-nara-2026`)
 - **Ngách:** AMN-8_Museum-Object-Stories
 - **Ngày phát hành đầu tiên:** [YYYY-MM-DD]
 - **Tập hợp bản dựng:** `long/en`, `long/vi`, `short/en`, `short/vi`
@@ -56,3 +56,11 @@
 - **So sánh hiệu quả giữa các biến thể:** [Bản ngôn ngữ nào hoặc định dạng nào giữ chân người xem tốt hơn? Tại sao?]
 - **Điểm rơi giữ chân (Retention Drop-off Analysis):** [Đoạn nào trong timeline có tỉ lệ thoát cao nhất? Cơ chế do đâu: nhịp chậm, hình minh họa nhàm chán hay câu chữ trúc trắc?]
 - **Bài học cho tập tiếp theo:** [Kinh nghiệm cụ thể ghi nhận vào Sổ quyết định cấp ngách]
+
+---
+
+## 4. Kiểm bản dựng (`review-video` — Layer 8 QA Log)
+
+| Phiên bản | `sha256_12` | Ngày kiểm | Định dạng | Kết luận (`Verdict`) | Số lỗi mở (`chặn` / `cao` / `thấp` / `REVIEW`) | Số đo nổi bật |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| `VP-022_en` (`build/silk-road-persia-tang-nara-2026.mp4`) | `7fbddf1ac615` | 2026-11-27 | Long `16:9` (`EN`) | 🟡 Chờ Owner kiểm điện thoại (`HG-3`) | `0` chặn / `0` cao / `0` thấp / `2` `REVIEW` (`VI-2` `487.0+end` thẻ kết tĩnh `VA-22`; `MO-10` `100s, 9s` push chậm cúp bạc `SC-6`) | `1920×1080`, `30 fps`, `490.07 s` (`14,702` frames, `176.76 MiB`), `-14.1 LUFS`, `-1.7 dBTP`, `3.7 LU`, `AU-5: 0.00 s`, `c2pa: 0`, chuẩn hóa `BP-01..03` + sub `~35.6 px`, soi `41/41` contact sheet |

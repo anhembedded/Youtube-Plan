@@ -7,7 +7,7 @@ from pathlib import Path
 from vidkit.audio import Cue, SceneSpan
 from vidkit.core import (
     CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender,
-    ImageSampler, LinearEasing, Picture, Registry, SmoothStep, VidkitError,
+    ImageSampler, LinearEasing, MotionCache, Picture, Registry, SmoothStep, VidkitError,
 )
 from vidkit.fx import ArtilleryFlash, ChartTone, NightGrade, SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
@@ -22,6 +22,7 @@ from ..models.video_build import SceneScope
 from ..models.video_project import VideoProject
 
 from .entry_source_lines import entry_source, entry_source_lines
+from .motion_bridge import MAP_MOTION_COMPONENTS, resolve_project_motions
 from .scene_file_guard import guarded
 
 __all__ = ["ProjectSceneBuilder", "fade_of"]
@@ -38,10 +39,11 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def __init__(self, images: ImageSource, layers: Registry, transitions: Registry,
                  sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory,
                  scheduler: Scheduler, pack: NichePack | None = None,
-                 maps: MapChecker | None = None, footage: FootageSource | None = None) -> None:
+                 maps: MapChecker | None = None, footage: FootageSource | None = None,
+                 motion_cache: MotionCache | None = None) -> None:
         self._images, self._layers, self._transitions = images, layers, transitions
         self._sampler, self._blender, self._cameras, self._scheduler = sampler, blender, cameras, scheduler
-        self._pack, self._maps, self._footage = pack or NichePack("default"), maps, footage
+        self._pack, self._maps, self._footage, self._motion_cache = pack or NichePack("default"), maps, footage, motion_cache
 
     @staticmethod
     def _toned(va: str, picture: Picture, tones: dict, file: str) -> Picture:
@@ -68,6 +70,10 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         size, fps = (project.width, project.height), project.fps
 
         self._check_order(spec.scenes, spans, name)
+        for s in spec.scenes:
+            with guarded(name, s.name):
+                self._check_maps(s, s.name, project.lang, spec.motions)
+        motions = resolve_project_motions(spec, project, spans, resolver, self._pack, self._motion_cache, name)
         slots = self._scheduler.schedule([0.0] + [spans[s.name].end for s in spec.scenes], fps)
         join = self._join(spec, fps)
 
@@ -75,7 +81,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         for k, s in enumerate(spec.scenes):
             f_count = slots[k].frames + (join.frames if k < len(slots) - 1 else 0)
             with guarded(name, s.name):
-                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30))
+                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions))
 
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
@@ -83,9 +89,9 @@ class ProjectSceneBuilder(SceneGraphBuilder):
 
     @staticmethod
     def _clip_path(path: Path, va: str, file: str) -> Path:
-        if not path.is_file():
+        if not path.is_file() and not (path.is_dir() and (path / "bridge-manifest.json").is_file()):
             raise VidkitError(f"the clip {va} is not at {path.name}", file=file,
-                              fix="write the path of the video file, relative to the images folder, in `clips` of the scene file")
+                              fix="write the path of the video file (or PNG sequence folder), relative to the images folder, in `clips` of the scene file")
         return path
 
     @staticmethod
@@ -106,11 +112,12 @@ class ProjectSceneBuilder(SceneGraphBuilder):
 
     def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
                pictures: dict[str, Picture], resolver: MomentResolver, cues: list[Cue],
-               lang: str | None = None, clips: dict[str, Path] | None = None, source_size: int = 30) -> Scene:
+               lang: str | None = None, clips: dict[str, Path] | None = None, source_size: int = 30,
+               motions: dict[str, dict] | None = None) -> Scene:
         seconds = span.end - span.start
-        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size)
+        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache)
         cameras = {n: self._camera(n, c, scope) for n, c in spec.cameras.items()}
-        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size)
+        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache)
         self._check_maps(spec, span.name, lang)
         layers = self._entry_layers(spec, scope) + self._frame_layers(spec, scope, span, cues)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
@@ -146,10 +153,13 @@ class ProjectSceneBuilder(SceneGraphBuilder):
                               fix="put FX-26 immediately after the picture it grades, before other effects")
         out.insert(index, grade)
 
-    def _check_maps(self, spec: SceneSpec, scene: str, lang: str | None = None) -> None:
+    def _check_maps(self, spec: SceneSpec, scene: str, lang: str | None = None, motions: dict | None = None) -> None:
         for entry in spec.layers:
             map_decl = getattr(entry, "map_declaration", None) or getattr(entry, "extra", {}).get("map")
-            if map_decl is None and entry.fx in self._pack.map.declare_for:
+            is_motion_map = (entry.fx == "FX-17" and isinstance(motions, dict)
+                             and dict(motions.get(getattr(entry, "clip", ""), {})).get("component") in MAP_MOTION_COMPONENTS
+                             and "FX-08" in self._pack.map.declare_for)
+            if map_decl is None and (entry.fx in self._pack.map.declare_for or is_motion_map):
                 raise VidkitError(f"the {entry.fx} entry shows a map but does not declare it (MAP-UNDECLARED)", scene=scene,
                                   fix='add `"map": {"layers": [...], "names": [...]}` listing what the map draws, so the niche policy can check it')
             if map_decl is not None and self._maps is not None:

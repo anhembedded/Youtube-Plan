@@ -10,7 +10,7 @@ from vidkit.core import Ctx
 from ..contracts.map_style import MapStyle
 from .drawing import draw_spaced, measure_spaced
 
-__all__ = ["TIER_NAMES", "draw_curved_route", "draw_dashed_border", "draw_place", "format_latitude", "format_longitude", "tier_spec", "draw_route_label", "label_font", "paint_grid", "paint_sea", "tidy_lat_label"]
+__all__ = ["TIER_NAMES", "draw_borders", "draw_curved_route", "draw_dashed_border", "draw_place", "format_latitude", "format_longitude", "tier_spec", "draw_route_label", "label_font", "paint_grid", "paint_sea", "tidy_lat_label"]
 
 # (tier, font size at the reference width, letter tracking, marker radius at the reference width; 0 = no marker)
 _ROWS = (("major", 18, 0.12, 6), ("minor", 15, 0.10, 3), ("sea", 18, 0.34, 0))
@@ -159,6 +159,34 @@ def _draw_dark_place(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, p: dict,
     draw_spaced(d, (rect[0], rect[1]), upper, f, (218, 208, 188, round(235 * a)), 0.16)
 
 
+def _draw_vellum_place(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, p: dict, rect: tuple[float, float, float, float],
+                       xy: tuple[float, float], a: float, k: float) -> None:
+    tier, name = p["tier"], p["name"].strip()
+    kv = min(k, d.im.size[1] / ctx.theme.reference_width) if hasattr(d, "im") and d.im is not None else k
+    if name:
+        if tier == "major":
+            ro, ri = max(5, round(9 * kv)), max(3, round(4 * kv))
+            d.ellipse((xy[0] - ro, xy[1] - ro, xy[0] + ro, xy[1] + ro), fill=(248, 238, 214, round(255 * a)), outline=style.eyebrow(ctx.theme) + (round(255 * a),), width=max(2, round(2.5 * kv)))
+            d.ellipse((xy[0] - ri, xy[1] - ri, xy[0] + ri, xy[1] + ri), fill=style.ink(ctx.theme) + (round(255 * a),))
+        elif tier == "minor":
+            ri = max(3, round(4.5 * kv))
+            d.ellipse((xy[0] - ri, xy[1] - ri, xy[0] + ri, xy[1] + ri), fill=style.ink(ctx.theme) + (round(255 * a),))
+    halo = style.land_fill(ctx.theme) + (round(235 * a),)
+    col = (style.coastline(ctx.theme) if tier == "sea" else style.ink(ctx.theme)) + (round(250 * a),)
+    hf = ctx.fonts.load_role("sans_bold", max(12, round(16 * kv)))
+    cx, cy = (rect[0] + rect[2]) / 2, rect[1]
+    for ln in name.upper().split("\n"):
+        tw = d.textlength(ln, font=hf)
+        d.text((cx - tw / 2, cy), ln, font=hf, fill=col, stroke_width=max(2, round(3 * kv)), stroke_fill=halo)
+        cy += round(hf.size * 1.15)
+    if p.get("note"):
+        nf = ctx.fonts.load_role("serif_italic", max(11, round(15 * kv)))
+        for ln in p["note"].split("\n"):
+            tw = d.textlength(ln, font=nf)
+            d.text((cx - tw / 2, cy + round(2 * kv)), ln, font=nf, fill=style.coastline(ctx.theme) + (round(240 * a),), stroke_width=max(1, round(2 * kv)), stroke_fill=halo)
+            cy += round(nf.size * 1.12)
+
+
 def draw_place(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, p: dict, rect: tuple[float, float, float, float],
                xy: tuple[float, float], a: float, k: float) -> None:
     """One place: a major place has a bronze dot and bright ivory name, a minor place a small dot and a dimmer name, a sea has no dot and a wide-spaced dim name.
@@ -168,6 +196,9 @@ def draw_place(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, p: dict, rect:
     """
     if style is not None and style.tidy_ticks():
         _draw_dark_place(d, ctx, style, p, rect, xy, a, k)
+        return
+    if style is not None and style.textured_relief():
+        _draw_vellum_place(d, ctx, style, p, rect, xy, a, k)
         return
     tier = p["tier"]
     _, track, radius = tier_spec(tier)
@@ -254,3 +285,29 @@ def draw_dashed_border(d: ImageDraw.ImageDraw, pts: list[tuple[float, float]], f
                 take = min(period - phase if phase < period - 1e-4 else period, seg - pos)
             pos += max(take, 1e-4)
             acc += max(take, 1e-4)
+
+
+def draw_borders(d: ImageDraw.ImageDraw, ctx: Ctx, style: MapStyle, map_source, dataset: str,
+                 window: tuple[float, float, float, float], to_xy, a: float, k: float,
+                 border_colour: tuple[int, int, int] | None, border_width: float | None) -> None:
+    """Render reference/disputed borders for `MapPlate` matching `Dark`, `Glass`, `Paper`, or `Vellum` styling.
+
+    >>> draw_borders.__name__
+    'draw_borders'
+    """
+    lon0, lon1, lat0, lat1 = window
+    rw, dark, vellum = max(1, round(ctx.theme.rule_weight * k)), style.tidy_ticks(), style.textured_relief()
+    default_col = (212, 200, 176, round(190 * a)) if dark else ((132, 114, 88, round(155 * a)) if vellum else style.ink(ctx.theme) + (round(220 * a),))
+    b_col = (border_colour + (round(220 * a),) if border_colour is not None else default_col)
+    bw = max(1, round(border_width * k)) if border_width is not None else (max(2, round(2.2 * k)) if dark else (max(1, round(k)) if vellum else rw))
+    for feat in map_source.features(dataset):
+        geom = feat.get("geometry") or {}
+        lines = geom.get("coordinates", []) if geom.get("type") == "MultiLineString" else [geom.get("coordinates", [])]
+        for line in lines:
+            pts = [to_xy(c[0], c[1]) for c in line if lon0 - 1 < c[0] < lon1 + 1 and lat0 - 1 < c[1] < lat1 + 1]
+            if len(pts) <= 1:
+                continue
+            if dark or vellum:
+                draw_dashed_border(d, pts, b_col, bw, max(4.0, 5.0 * k) if vellum else max(10.0, 14.0 * k), max(5.0, 6.0 * k) if vellum else max(7.0, 9.0 * k))
+            else:
+                d.line(pts, fill=b_col, width=bw)

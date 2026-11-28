@@ -1,4 +1,4 @@
-"""FX-17: a short piece of archive film played in the frame, with grain, a dark edge and fades."""
+"""FX-17: a short piece of archive film or lossless PNG motion sequence played in the frame (VK-63, VK-91)."""
 from __future__ import annotations
 
 from collections import OrderedDict
@@ -6,7 +6,7 @@ import random
 
 from PIL import Image, ImageChops, ImageDraw
 
-from vidkit.core import Canvas, Crop, Ctx, FootageClip, ImagePatch, ImageSampler, Picture, Rect, Span, VidkitError
+from vidkit.core import Affine, Canvas, Crop, Ctx, FootageClip, ImagePatch, ImageSampler, Picture, Rect, Span, VidkitError
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
@@ -19,9 +19,7 @@ TILE = 256                        # side of the grain tile in pixels
 
 class FootageLayer(Overlay):
     """Plays `clip` from its first frame at the start of `span`, `speed` clip seconds for each scene second; frame `i` of the clip is shown at `span[0] + i / (speed * clip.fps)`.
-    `fit` `cover` fills the frame and cuts what does not fit (around `focus`, the share of the picture that stays in the middle, 0.5 and 0.5), `contain` keeps the whole picture
-    on black. `push` is a slow zoom per second like FX-01. `grain` (0 to 1) adds film grain made from a tile drawn with `seed`, shifted by the frame number, so a frame depends only
-    on `t`; `vignette` (0 to 1) darkens the edges; `fade` is the seconds to fade in and out over what lies below. It paints the whole frame, so it is the bottom layer.
+    When `transparent=True`, straight-RGBA frames are warped with `Affine` and alpha-composited onto `canvas` without black-flattening (VK-91); when `False` (default), opaque behavior is unchanged.
 
     >>> FootageLayer(None, None, "NARA", (0.0, 2.0)).fx_id
     'FX-17'
@@ -31,11 +29,11 @@ class FootageLayer(Overlay):
 
     @property
     def kind(self) -> LayerKind:
-        return LayerKind.OVERLAY if self._rect is not None and not self._source else LayerKind.IMAGE
+        return LayerKind.OVERLAY if (self._rect is not None or self._transparent) and not self._source else LayerKind.IMAGE
 
     def __init__(self, clip: FootageClip, sampler: ImageSampler, source: str, span: Span | tuple[float, float], speed: float = 1.0, fit: str = "cover",
                  focus: tuple[float, float] = (0.5, 0.5), push: float = 0.0, grain: float = 0.0, vignette: float = 0.0, fade: tuple[float, float] = (0.0, 0.0), seed: int = 0,
-                 rect: tuple[float, float, float, float] | None = None, border: bool = True) -> None:
+                 rect: tuple[float, float, float, float] | None = None, border: bool = True, transparent: bool = False) -> None:
         if span[1] <= span[0]:
             raise VidkitError(f"FX-17 needs a span that ends after it starts, got {span}", fix="write `span` as [from, to] with to after from")
         if speed <= 0 or fit not in FITS or not all(0.0 <= v <= 1.0 for v in (*focus, grain, vignette)) or min(fade) < 0 or sum(fade) > span[1] - span[0]:
@@ -47,7 +45,7 @@ class FootageLayer(Overlay):
             rect = tuple(float(v) for v in rect)
         self._clip, self._sampler, self._source, self._span, self._speed, self._fit = clip, sampler, source, Span.from_value(span), speed, fit
         self._focus, self._push, self._grain, self._vignette, self._fade = focus, push, grain, vignette, fade
-        self._rect, self._border = rect, border
+        self._rect, self._border, self._transparent = rect, border, bool(transparent)
         self._tile = self._grain_tile(grain, seed) if grain > 0 else None
         self._vignette_cache: OrderedDict = OrderedDict()
 
@@ -132,12 +130,52 @@ class FootageLayer(Overlay):
         x0, y0, x1, y1 = self._rect
         return Rect(round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h))
 
+    def text_rects(self, ctx: Ctx, size: tuple[int, int]) -> list[tuple[str, Rect]]:
+        """Pixel bounding boxes of motion layout elements exported in `bridge-manifest.json` (VK-91)."""
+        boxes = self._clip.layout_boxes() if self._clip is not None else ()
+        if not boxes:
+            return []
+        w, h = size
+        rx0, ry0, rx1, ry1 = self._rect if self._rect is not None else (0.0, 0.0, 1.0, 1.0)
+        pw, ph = (rx1 - rx0) * w, (ry1 - ry0) * h
+        ox, oy = rx0 * w, ry0 * h
+        out: list[tuple[str, Rect]] = []
+        for entry in boxes:
+            bx0, by0, bx1, by1 = entry["box"]
+            out.append((str(entry["id"]), Rect(round(ox + bx0 * pw), round(oy + by0 * ph), round(ox + bx1 * pw), round(oy + by1 * ph))))
+        return out
+
+    def _draw_transparent(self, canvas: Canvas, frame: Image.Image, n: int, t: float, a: float, ctx: Ctx) -> None:
+        if a <= 0:
+            return
+        w, h = canvas.size
+        px0, py0, rw, rh = (0, 0, w, h)
+        if self._rect is not None:
+            x0, y0, x1, y1 = self._rect
+            px0, py0 = round(x0 * w), round(y0 * h)
+            rw, rh = max(2, round(x1 * w) - px0), max(2, round(y1 * h) - py0)
+        crop = self._crop((rw, rh), frame.size, t)
+        if crop.left == 0 and crop.top == 0 and abs(crop.width - rw) < 1e-6 and frame.size == (rw, rh):
+            warped = frame.convert("RGBA")
+        else:
+            warped = Affine.translate(-crop.left, -crop.top).then(Affine.scale(rw / crop.width)).warp(frame.convert("RGBA"), (rw, rh))
+        if self._tile is not None or self._vignette > 0:
+            rgb = self._shade(warped.convert("RGB"), n)
+            warped = Image.merge("RGBA", (*rgb.split(), warped.getchannel("A")))
+        if self._rect is not None and self._border:
+            bw = max(1, round(2 * w / ctx.theme.reference_width))
+            ImageDraw.Draw(warped).rectangle((0, 0, rw - 1, rh - 1), outline=ctx.theme.accent + (255,), width=bw)
+        canvas.composite(ImagePatch(warped, (px0, py0), False, None, canvas.size), a)
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         a = self.amount(t)
-        if a <= 0 and self._rect is not None:
+        if a <= 0 and (self._rect is not None or self._transparent):
             return
         n = self.index(t)
         frame = self._clip.frame(n)
+        if self._transparent:
+            self._draw_transparent(canvas, frame, n, t, a, ctx)
+            return
         picture = Picture(frame if frame.mode in ("RGB", "RGBA") else frame.convert("RGB"), (0, 0, 0))
         if self._rect is not None:
             w, h = canvas.size

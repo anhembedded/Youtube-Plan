@@ -5,7 +5,7 @@
 **Reasoning demand:** High — Thiết kế mô hình cơ chế trực quan mức lớp 9 (`Mechanism Modeling`) và chuyển thể thành kịch bản + phân cảnh đồ họa `PRO-007` + quay Hybrid
 **Readiness:** Ready — Đã xong [EPIC-023A](../completed/EPIC-023A_pilot01-editorial-and-evidence.md) (`01_EDITORIAL_DIRECTION.md` `v0.3` & `02_SOURCE_DOSSIER.md` `QG-2 PASS`)
 **Source:** Owner, 2026-11-26 ([D-158](../../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md))
-**Risk:** 🔴 — Rủi ro thiết kế đồ họa quá phức tạp làm vượt trần `14 giờ/tuần` (`R-40`, `A33`)
+**Risk:** 🔴 — Rủi ro thiết kế đồ họa quá phức tạp làm vượt phần tải bền vững cho `AMN-14` trong tổng công suất `35 giờ/tuần` toàn các kênh (`C3`, `D-170`, `R-40`, `A33`)
 **Size:** L — Bao gồm Tầng 3 (`HG-1`), Tầng 4, Tầng 5 và Tầng 6 cho `16:9` + `9:16` phễu
 **Epic:** [EPIC-023](../README.md)
 **Gate:** De-risk
@@ -24,8 +24,8 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| [01_EDITORIAL_DIRECTION.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) | Toàn bộ `QG-1` (`v0.4`) | Authoritative | 2026-11-26 |
-| [02_SOURCE_DOSSIER.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/02_SOURCE_DOSSIER.md) | Toàn bộ `QG-2` (`SRC-486..503`, `26` mệnh đề, `VA-01..28`) | Authoritative | 2026-11-26 |
+| [01_EDITORIAL_DIRECTION.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) | Toàn bộ `QG-1` (`v0.6` — **Pilot 01 Cấp 1 `KNOW`**) | Authoritative | 2026-11-27 (`D-170`) |
+| [02_SOURCE_DOSSIER.md](../../../../Docs/Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/02_SOURCE_DOSSIER.md) | Toàn bộ `QG-2` (`SRC-486..503` + **Bảng Khóa Biên giới Mẫu xe §1.1**) | Authoritative | 2026-11-27 (`D-170`) |
 | [rules/01 & 03 AMN-14](../../../../Docs/Niches/AMN-14_Everything-Explained/rules/01_EDITORIAL_RULES.md) | §5 (`Mechanism Modeling`) & `03_STYLE_GUIDE.md` | Authoritative | 2026-11-26 |
 
 ### 1.4 Scope
@@ -47,7 +47,7 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 
 ### 4.1 Selected solution
 - **Locked option / approach:** Thiết kế mô hình cơ chế với component đồ họa tái sử dụng được (`PRO-007`) để giảm công dựng cho các tập sau (`R-40`).
-- **Rationale:** Bảo toàn thời gian sản xuất trong trần `14 giờ/tuần` (`C3`).
+- **Rationale:** Bảo toàn thời gian sản xuất bền vững cho `AMN-14` trong tổng công suất `35 giờ/tuần` toàn các kênh (`C3`, `D-170`).
 - **Decision / authority reference:** [D-158](../../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), [D-155](../../../../Docs/Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md)
 
 ## 5. Output
@@ -64,7 +64,7 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 - **Independent review:** Chạy ở `EPIC-023C` (Tầng 7, `review-preproduction`).
 
 ## Resume
-- **Last verified (2026-11-26):** Hoàn tất cập nhật theo trục **Action-First → Mechanism-to-Decision** (`VD-10`, `SRC-507`) và bản viết lại **chuẩn lớp 9 không ngầm định kiến thức cơ khí** (`VD-12`, `SRC-509`): `long/03_DIRECTOR_BLUEPRINT.md` `v0.3` (`🟢 HG-1`), `long/04_STORY_ARCHITECTURE.md` `v0.3` (`17` beats = `540 s`, `QG-4 PASS`), `long/vi/05_SCRIPT.md` `v0.3` (`1.492` từ, `83` câu, `~10:22`, `check_narration.py` `0 REVIEW`) và `05b_VOICE_PRODUCTION.md` `v0.3` (`strip_voice_tags.py` `removed 0 tag(s)`).
-- **Unchecked:** Tiêu chí 1 (`long/vi` đã qua `🔴 HG-1`; `short/vi` `03_DIRECTOR_BLUEPRINT.md` chưa làm), Tiêu chí 2 (`long/vi` còn Tầng 6 `06_VISUAL_STORYBOARD.md` & `06b_AUDIO_DESIGN.md`; `short/vi` Tầng 4–6).
-- **Blocker:** Không có blocker cho `long/vi` (đã mở khóa Tầng 6 `write-storyboard`; song song Owner đọc thử `05b_VOICE_PRODUCTION.md` `v0.3`).
-- **Next action:** Chạy `write-storyboard` (Tầng 6) cho `long/06_VISUAL_STORYBOARD.md` và `long/06b_AUDIO_DESIGN.md`, hoặc chỉnh sửa câu chữ nếu Owner đọc to `05b_VOICE_PRODUCTION.md` `v0.3` thấy cần sửa.
+- **Last verified (2026-11-27):** Thực thi `D-170` (`SRC-510`, `VD-13`, `VD-14`): tinh chỉnh `01_EDITORIAL_DIRECTION.md` `v0.6` (*Pilot 01 Cấp 1 `KNOW`*: tiêu đề `Xe máy mới mua: 3 điều cần biết trong những km đầu`, Thumbnail `MÁY · LỐP · PHANH`); rà soát `02_SOURCE_DOSSIER.md` (`QG-2 PASS` kèm Bảng Khóa Biên giới §1.1, gỡ suy diễn bán hàng `I-06` & tách cơ chế `F-04..F-11`); hoàn tất `long/03_DIRECTOR_BLUEPRINT.md` `v0.4` (`QG-3` tiêu chí `1–7` PASS, đặt trạng thái `🟡 Chờ Owner duyệt (HG-1)`).
+- **Unchecked:** Tiêu chí 1 (`long/vi` **Pilot 01 Cấp 1 `KNOW`** đang chờ Owner duyệt `🔴 HG-1`), Tiêu chí 2 (Tầng 4–6 cho Cấp 1 sau khi qua `HG-1`).
+- **Blocker:** Chờ phê duyệt `🔴 HG-1` từ Owner (`C7`) cho `long/03_DIRECTOR_BLUEPRINT.md` `v0.4`.
+- **Next action:** Sau khi Owner duyệt `🔴 HG-1`, ghi chữ ký duyệt vào `long/03_DIRECTOR_BLUEPRINT.md` (`[QG3-CRIT-8]` -> `PASS`, `PACKAGING-LOCKED`), rồi chạy `architect-story` (Tầng 4) cho `long/04_STORY_ARCHITECTURE.md`.

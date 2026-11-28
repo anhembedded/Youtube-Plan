@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 0.3 (2026-11-26: Gate 2 PASS vào De-risk theo [D-158](../../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), mở `TOPIC-09`) · 0.2 (2026-11-26) · 0.1 (2026-11-26) |
+| Phiên bản | 0.4 (2026-11-27: Chế độ biên tập 2 nhánh + Cụm `Know → Understand → Apply` linh hoạt & cập nhật `C3` tổng `35 giờ/tuần` theo [D-170](../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md)) · 0.3 (2026-11-26: Gate 2 PASS theo [D-158](../../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md)) · 0.2 (2026-11-26) · 0.1 (2026-11-26) |
 | Trạng thái | **Gate 2 PASS, ở De-risk ([D-158](../../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), ngoại lệ tạm thời 3 ngách)**; De-risk ở [EPIC-023](../../../Tasks/epics/EPIC-023_derisk-everything-explained/README.md); tập thử 01: [chay-ro-dai-xe-moi-2026](Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) |
 | Nối với | [Luật Tầng 0 (`rules/00..03`)](rules/00_PROJECT_CONSTITUTION.md) · [Hồ sơ Kênh (`Channel/`)](Channel/README.md) · [Bể đề tài (`Topic-Pool`)](topic-pool/Topic-Pool.md) · [Theo dõi (`TRACKING`)](TRACKING.md) · [Quyết định (`DECISIONS`)](DECISIONS.md) · [Số đo (`Channel-Results`)](Channel-Results.md) · [Discover của ngách](Research/Discover.md) · [EPIC-022](../../../Tasks/epics/EPIC-022_discover-everything-explained/README.md) · [Clarify G1, G2, G3](../../Project-Management/Initiation-phase/Clarify/Clarify.md) · [AMN-11](../AMN-11_Software-Engineering-Thinking/Niche.md) |
 
@@ -22,16 +22,16 @@ Kho `PIL-01` + `PIL-02` vượt 50 chủ đề (`CR-23` ✅); dùng tài liệu 
 Kênh tổng hợp (`KIẾN THỨC THÚ VỊ`, `Tri Thức Nhân Loại`, `Soi Sáng`) mạnh ở bài nền tảng cũ; các chủ đề thời sự/chuyên sâu (`nổ bình gas`, `mã hóa đầu cuối`) ngập tin hiện trường báo chí hoặc hướng dẫn app (`SRC-479`), để trống góc kỹ sư bóc tách cơ chế.
 
 ## 5. Chính sách và rủi ro (DA-8)
-Đạt chuẩn nguyên bản (`SRC-228`) và AI disclosure (`SRC-192`) nhờ giọng/mặt thật + đồ họa sơ đồ riêng. Rủi ro riêng đã ghi vào `Approach §7`: `R-37` (lệch tệp từ tên kênh), `R-38` (sai kiến thức ngoài mảng nhúng), `R-39` (thiếu kết luận gốc với tin thời sự), `R-40` (giờ làm `16:9` Hybrid vượt `14h/tuần`), `R-41` (RPM thấp).
+Đạt chuẩn nguyên bản (`SRC-228`) và AI disclosure (`SRC-192`) nhờ giọng/mặt thật + đồ họa sơ đồ riêng. Rủi ro riêng đã ghi vào `Approach §7`: `R-37` (lệch tệp từ tên kênh), `R-38` (sai kiến thức ngoài mảng nhúng), `R-39` (thiếu kết luận gốc với tin thời sự), `R-40` (giờ làm `16:9` Hybrid vượt tải bền vững của `AMN-14` trong tổng `35 giờ/tuần` toàn các kênh, `C3`, [D-170](../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md)), `R-41` (RPM thấp).
 
 ## 6. Sản xuất và chi phí (DA-9)
 Chi phí giọng/dựng ở De-risk là `0 USD` (tự thu + quay Hybrid đồ có sẵn + `vidkit` / `PRO-007` cục bộ); biến số rủi ro nhất là giờ sản xuất 1 tập dài (`A33`, đo `KPI-7` ở De-risk).
 
 ## 7. Hệ thống và phản chứng (DA-10, TR-1 đến TR-5)
-Không đứt nguồn và giữ lợi thế bất đối xứng nhờ chuyên môn thật; hai bẫy cần phòng nhất là `TR-3` (dựng đồ họa quá sức `14h/tuần`) và `TR-5` (nản sớm trong 3 tháng đầu `16:9`). Chi tiết: [Discover §4 DA-10](Research/Discover.md#da-10-hệ-thống-và-phản-chứng).
+Không đứt nguồn và giữ lợi thế bất đối xứng nhờ chuyên môn thật; hai bẫy cần phòng nhất là `TR-3` (dựng đồ họa quá tải so với thời gian bền vững trong tổng `35 giờ/tuần` toàn các kênh, `C3`) và `TR-5` (nản sớm trong 3 tháng đầu `16:9`). Chi tiết: [Discover §4 DA-10](Research/Discover.md#da-10-hệ-thống-và-phản-chứng).
 
 ## 8. Chấm theo Niche-Criteria
 Lớp 0: `CR-36, CR-35, CR-40, CR-41` ✅; `CR-42` 🟡 (trục chính `16:9`, Shorts là phễu). Lớp 1: `CR-33, CR-32` ✅; `CR-31, CR-30, CR-43` 🟡. Lớp 2: `CR-23, CR-34` ✅; `CR-39, CR-37, CR-44, CR-24` 🟡; `CR-38, CR-22` ❔. Chi tiết: [Discover §5](Research/Discover.md#5-chấm-theo-niche-criteria).
 
 ## 9. Kết luận và bước tiếp
-**Gate 2 đã duyệt (`D-158`):** Đang chạy De-risk tập thử đầu tiên `TOPIC-09` ([chay-ro-dai-xe-moi-2026](Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md), đã xong `QG-1`), việc kế tiếp là hoàn tất `02_SOURCE_DOSSIER.md` (`QG-2`). Chưa tạo kênh công khai hay chi tiền mua thiết bị.
+**Gate 2 đã duyệt (`D-158`) & Chuẩn hóa cụm linh hoạt (`D-170`):** Đang chạy Pilot 01 **Cấp 1 (`KNOW`)** cho cụm `TOPIC-09` ([chay-ro-dai-xe-moi-2026](Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) `v0.6`, [long/03_DIRECTOR_BLUEPRINT.md](Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) `v0.4` **chờ Owner duyệt `🔴 HG-1`**) để đi trọn tới `HG-3` và đo `A33` trước khi mở rộng sang Cấp 2 và Cấp 3 từng mẫu xe. Chưa tạo kênh công khai hay chi tiền mua thiết bị.

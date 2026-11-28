@@ -4,7 +4,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from vidkit.audio import LevelMeter, SceneAligner, ScriptVoiceReader, SubtitleReader
-from vidkit.core import FootageSource, FrameBlender, ImageSampler, Registry, VidkitError
+from vidkit.core import FootageSource, FrameBlender, ImageSampler, MotionCache, Registry, VidkitError
 from vidkit.niche import ImageSource
 from vidkit.scene import Scheduler
 
@@ -24,7 +24,11 @@ __all__ = ["ProjectVideoBuilder", "fade_of"]
 
 
 class ProjectVideoBuilder(VideoBuilder):
-    """Builds a whole video from a project by orchestrating reader, visual builder, and audio planner."""
+    """Builds a whole video from a project by orchestrating reader, visual builder, and audio planner.
+
+    >>> ProjectVideoBuilder.__name__
+    'ProjectVideoBuilder'
+    """
 
     def __init__(self, images_or_reader: ImageSource | SceneReader, subtitles: SubtitleReader,
                  voices: ScriptVoiceReader, aligner: SceneAligner,
@@ -33,7 +37,8 @@ class ProjectVideoBuilder(VideoBuilder):
                  sampler: ImageSampler | None = None, blender: FrameBlender | None = None,
                  cameras=None, scheduler: Scheduler | None = None,
                  meter: LevelMeter | None = None, pack: NichePack | None = None,
-                 maps: MapChecker | None = None, footage: FootageSource | None = None) -> None:
+                 maps: MapChecker | None = None, footage: FootageSource | None = None,
+                 motion_cache: MotionCache | None = None) -> None:
         self._subtitles, self._voices, self._aligner = subtitles, voices, aligner
         pack_val = pack or NichePack("default")
 
@@ -46,7 +51,7 @@ class ProjectVideoBuilder(VideoBuilder):
         else:
             self._reader = SceneFileReader()
             self._scene_builder = ProjectSceneBuilder(images_or_reader, layers_or_scene_builder, transitions_or_audio_planner,
-                                                      sampler, blender, cameras, scheduler, pack_val, maps, footage)
+                                                      sampler, blender, cameras, scheduler, pack_val, maps, footage, motion_cache)
             self._audio_planner = ProjectAudioPlanner(meter, pack_val)
 
     @property

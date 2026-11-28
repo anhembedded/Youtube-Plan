@@ -231,3 +231,8 @@ tools/vidkit/out/
 tools/vidkit/examples/sample-video/**/images/
 tools/vidkit/examples/sample-video/**/clips/
 tools/vidkit/examples/sample-video/**/build-manifest.json
+
+# Remotion supplementary motion graphics engine (PRO-009, D-171)
+tools/vidkit/remotion/node_modules/
+tools/vidkit/remotion/.bundle_cache/
+tools/vidkit/cache/natural_earth/*.zip

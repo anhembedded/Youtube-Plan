@@ -14,7 +14,7 @@
 4. **`[ED-04]` Curiosity without Sensationalism (Khám phá công nghệ & cơ chế):** Dẫn dắt bằng **tinh thần tò mò khám phá** (*"tại sao thứ này lại làm được như vậy?"*) và niềm vui vỡ lẽ khi mở nắp hộp đen công nghệ/kỹ thuật — không giật gân, cũng không khô cứng như giáo trình ([SRC-482](../../../README.md#7-source-register)).
 5. **`[ED-05]` Understanding over Opinion:** Tập trung giúp người xem hiểu cách hệ thống vận hành thay vì áp đặt quan điểm cá nhân.
 6. **`[ED-06]` Useful Knowledge over Disposable Content:** Ưu tiên giá trị học hỏi có thể tồn tại sau khi xu hướng qua đi.
-7. **`[ED-07]` Problem-First & Mechanism-to-Action (Đi từ vấn đề người xem trước cơ chế):** Bắt đầu từ vấn đề hoặc câu hỏi thực tế người xem đang gặp → giải thích cơ chế để họ hiểu bản chất vấn đề (**mỗi phần giải thích cơ chế phải nối với một hành động, quyết định hoặc cách kiểm chứng cụ thể**) → kết thúc bằng việc người xem biết mình nên làm gì. Tránh bắt khán giả học `2–3` phút kỹ thuật thuần túy trước khi biết kiến thức đó giúp họ quyết định điều gì.
+7. **`[ED-07]` Problem-First & Practical Decision Alignment (Áp dụng theo Chế độ Biên tập — [D-170](../../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md)):** Với các tập thuộc **Chế độ A — Cấp 1 (`KNOW`) và Cấp 3 (`APPLY`)** (chủ đề gắn hành vi sử dụng/an toàn đời thực), mở đầu từ vấn đề hoặc câu hỏi thực tế người xem gặp → giải thích lượng chi tiết kỹ thuật **vừa đủ** để hiểu đúng và quyết định an toàn → kết thúc độc lập trọn vẹn lời hứa. **Không cấm cứng thuật ngữ kỹ thuật ở Cấp 1** và không ép các tập **Chế độ B (Giải mã cơ chế thuần)** hay **Cấp 2 (`UNDERSTAND`)** phải mở bằng *Action-First*.
 
 ---
 
@@ -45,10 +45,18 @@
 | `FMT-D` | **Myth vs Reality** | Giải thích và sửa hiểu lầm phổ biến bằng bằng chứng | 10% *(gộp cùng FMT-E)* |
 | `FMT-E` | **System Explainer** | Giải thích hệ thống nhiều thành phần tương tác (*Một giao dịch ngân hàng đi qua những đâu? Điều phối chuyến bay? Tấn công mạng lan truyền qua doanh nghiệp?*) | *(trong nhóm 10% trên)* |
 
-### 3.2. Chiến lược Cụm Nội dung (Content Cluster Strategy)
-Không xem mỗi video là một nội dung rời rạc; mục tiêu là hình thành **thư viện kiến thức có cấu trúc**:
-- **Chuỗi dẫn dắt chuẩn:** `Trend Explainer` → dẫn sang `Mechanism Explainer` → dẫn sang `Evergreen Explainer` → nối các chủ đề liên quan.
-- **Điều kiện độc lập:** Không bắt buộc mọi sự kiện đều tách cụm; nhưng mỗi video bổ sung trong cụm **phải có giá trị độc lập**, người xem mới không cần xem tập trước vẫn hiểu trọn vẹn.
+### 3.2. Hai Chế độ Biên tập & Chiến lược Cụm Nội dung (`D-170` — *Know → Understand → Apply*)
+Kênh áp dụng **hai chế độ biên tập linh hoạt** (chọn ở `QG-0` / `QG-1` theo bản chất chủ đề, **không khóa cứng một công thức cho mọi video**, không thêm cổng/tầng mới ngoài hệ thống 8 tầng):
+
+1. **Chế độ A — Cụm Thực hành 3 Cấp (`KNOW → UNDERSTAND → APPLY`):** Dùng khi chủ đề có cả lớp nhận thức sử dụng, lớp cơ chế kỹ thuật sâu và lớp áp dụng riêng theo từng sản phẩm (*không bắt buộc chủ đề nào cũng phải làm đủ 3 cấp*):
+   - **Cấp 1 (`KNOW` — Kiến thức phổ thông tầng cao):** Giải thích nguyên lý, lợi ích, rủi ro và nhận thức thực dụng cho người dùng phổ thông; đưa lượng chi tiết kỹ thuật cần thiết để hiểu đúng và quyết định an toàn *(tránh dựng ranh giới cấm thuật ngữ giả tạo)*; tách bạch các cơ chế độc lập (vd động cơ vs lốp vs phanh).
+   - **Cấp 2 (`UNDERSTAND` — Giải mã kỹ thuật chuyên sâu):** Mở bằng *Curiosity / Mechanism Hook*, đi sâu cơ chế vật lý/kỹ thuật và mô phỏng trực quan (`PRO-007`) cho khán giả tò mò kỹ thuật.
+   - **Cấp 3 (`APPLY` — Ứng dụng cho từng sản phẩm cụ thể):** Chủ yếu là **video dài `16:9` độc lập cho từng mẫu sản phẩm/xe cụ thể** tại Việt Nam (chọn theo nghiên cứu thị trường & nhu cầu tìm kiếm, thời lượng tự nhiên `~4–5 phút` khi tư liệu xứng đáng theo `D-163`, tuyệt đối không kéo giãn scope chỉ để đủ phút); video so sánh toàn hãng là **tùy chọn** khi có giá trị phân biệt rõ ràng.
+2. **Chế độ B — Giải mã Cơ chế / Hiện tượng thuần (`Understand`):** Dùng cho các chủ đề khoa học, công nghệ, sự cố thời sự không cần chia cụm 3 cấp (*Trend / Curiosity → Mechanism → Principle*).
+3. **Định dạng Shorts (`9:16`) & Nguyên tắc Tái sử dụng Nguồn:**
+   - **Shorts là định dạng phân phối, không phải cấp kiến thức:** Có thể cắt/sản xuất từ bất kỳ cấp nào (`Level 1`, `Level 2`, `Level 3`); mỗi Short phải hữu ích độc lập, gắn link về video dài phù hợp nhất, và không mặc định hiệu quả phễu Shorts → Long trước khi có analytics xác nhận.
+   - **Độc lập lời hứa:** Mỗi tập tự hoàn thành trọn vẹn lời hứa với khán giả của riêng nó; cấm cố tình giấu thông tin thiết yếu để ép người xem sang tập khác.
+   - **Tái sử dụng nghiên cứu có biên giới (`Scalable Research Reuse`):** Dùng chung `02_SOURCE_DOSSIER.md`, minh họa kỹ thuật và `PRO-007` giữa các tập trong cụm, nhưng phải khóa chặt biên giới nguồn theo **mẫu & biến thể · đời/năm xe · tính hợp lệ tại Việt Nam · ấn bản & ngày xuất bản HDSD · khuyến cáo chính xác của hãng**; cấm suy diễn chéo mẫu khi thiếu bằng chứng. Liên kết chéo giữa các tập chỉ thêm khi video đồng hành đã tồn tại.
 
 ---
 
@@ -89,11 +97,14 @@ Trước khi chuyển sang Tầng 5 (`WORKFLOW_05` viết lời kịch bản), T
 
 ---
 
-## 6. Phép kiểm Bắt buộc tại Tầng 5 (`QG-5` — Audience Task Fulfillment)
+## 6. Phép kiểm theo Chế độ tại Tầng 5 (`QG-5` — Independent Promise & Audience Task Fulfillment)
 
-Ngoài kiểm định ngữ điệu và độ dài câu (`check_narration.py`), mọi kịch bản `AMN-14` trước khi qua `QG-5` phải đạt phép kiểm **Hoàn thành nhiệm vụ của khán giả (`Audience Task Fulfillment`)**:
-1. Trong `30–45 s` đầu, người xem biết ngay nên bắt đầu giải quyết vấn đề từ đâu (không phải chờ qua phút thứ `3`).
-2. Mỗi đoạn giải thích cơ chế đều gắn liền với một quyết định, hành động hoặc cách nhìn thực tế mà cơ chế đó giúp người xem hiểu.
-3. Người xem phân biệt được các nhóm đối tượng áp dụng / các cơ chế tách biệt (ví dụ động cơ vs lốp/phanh, xe xăng vs xe điện).
-4. Người xem biết chính xác lấy thông tin chuẩn cho trường hợp riêng của mình ở đâu và những việc cần tránh.
-5. Checklist cuối video đủ cụ thể để áp dụng ngay (**Bài kiểm người ngoài ngành:** một người không có nền tảng kỹ thuật sau khi xem có thể giải thích *mình cần làm gì và vì sao*, chứ không chỉ nhắc lại tên linh kiện).
+Ngoài kiểm định ngữ điệu và độ dài câu (`check_narration.py`), kịch bản `AMN-14` trước khi qua `QG-5` phải đạt phép kiểm phù hợp với chế độ biên tập đã chốt ở `QG-1` ([D-170](../../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md)):
+- **Với Chế độ A — Cấp 1 (`KNOW`) & Cấp 3 (`APPLY`):**
+  1. Trong `30–45 s` đầu, người xem nhận diện rõ vấn đề/câu hỏi thực tế và giá trị tập phim mang lại.
+  2. Mỗi chi tiết kỹ thuật đưa vào (không cấm thuật ngữ nếu cần) đều phục vụ trực tiếp cho việc hiểu đúng nguyên lý hoặc ra quyết định an toàn.
+  3. Phân biệt rạch ròi các hệ thống/cơ chế không dùng chung một quy luật (vd động cơ vs lốp vs phanh; xe xăng vs xe điện; mẫu này vs mẫu khác).
+  4. Tự hoàn thành trọn vẹn lời hứa của tập đó (biết lấy thông tin chuẩn theo mẫu ở đâu, nên làm gì và tránh gì) — không giữ lại thông tin cốt lõi để ép xem tập sau.
+- **Với Chế độ A — Cấp 2 (`UNDERSTAND`) & Chế độ B (Cơ chế thuần):**
+  1. Giữ câu hỏi tò mò/nghịch lý trung tâm rõ ràng, mạch nhân quả trực quan mức lớp 9 không giảng bài học thuật, và trả lời trọn vẹn cơ chế đã hứa.
+  2. Có bài học nguyên lý hoặc cách quan sát thực tế đọng lại (`O4`, `AC5`).

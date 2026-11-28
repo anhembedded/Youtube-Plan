@@ -29,7 +29,17 @@ class MapContentRule(LintRule):
         found = []
         for item in every:
             fx_id = getattr(item.layer, "fx_id", None)
-            if fx_id != "FX-08" and not hasattr(item.layer, "text_rects"):
+            if fx_id != "FX-08":
+                clip = getattr(item.layer, "_clip", None)
+                boxes = clip.layout_boxes() if clip is not None and hasattr(clip, "layout_boxes") else ()
+                if not boxes:
+                    continue
+                dur = item.end - item.start
+                if dur <= self._min_seconds:
+                    continue
+                if any(b.get("role") in ("title", "label", "legend") for b in boxes):
+                    continue
+                found.append(Finding(self.code, f"motion clip ({dur:.1f} s) exports layout boxes without orientation content", item.scene, item.start))
                 continue
             dur = item.end - item.start
             if dur <= self._min_seconds:

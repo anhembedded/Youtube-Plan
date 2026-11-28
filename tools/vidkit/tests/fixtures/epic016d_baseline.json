@@ -286,7 +286,7 @@
       {
         "path": "BGM-06_ancient-temple-sunset-take1.mp3",
         "start": 0.0,
-        "gain_db": -21.3,
+        "gain_db": -9.3,
         "loop": true,
         "seconds": null,
         "fade_in": 0.0,
@@ -717,7 +717,7 @@
       {
         "path": "BGM-06_ancient-temple-sunset-take1.mp3",
         "start": 0.0,
-        "gain_db": -28.6,
+        "gain_db": -16.6,
         "loop": true,
         "seconds": null,
         "fade_in": 0.0,

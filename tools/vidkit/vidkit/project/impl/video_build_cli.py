@@ -8,7 +8,7 @@ from pathlib import Path
 from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
 from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
-from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe
+from vidkit.media import ContentAddressedMotionCache, EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
     AiDisclosureRule, AspectRatioRule, FootageFitRule, MapContentRule, ProbeFactsChecker, RuleLinter,
     SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
@@ -62,6 +62,15 @@ def _map_source(project) -> CachedNaturalEarthSource:
     return CachedNaturalEarthSource(search_dirs=dirs)
 
 
+def _motion_cache(project) -> ContentAddressedMotionCache | None:
+    proj_dir = Path(project.folder)
+    try:
+        repo = find_repo_root(proj_dir)
+    except VidkitError:
+        return None
+    return ContentAddressedMotionCache(proj_dir / "build" / "motion_cache", RemotionMotionRenderer(repo / "tools" / "vidkit" / "remotion"))
+
+
 def compose_video(project, pack, accel: str = "auto", quality: str = "sample"):
     """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
     a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
@@ -73,7 +82,7 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample"):
     builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
                                   WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
-                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"))
+                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), _motion_cache(project))
     return builder.build(project), ctx, RuleLinter(lint_rules(pack, ctx))
 
 

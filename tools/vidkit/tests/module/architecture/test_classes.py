@@ -99,6 +99,12 @@ class TestLayout(unittest.TestCase):
         for base in (PKG, PKG.parent / "tests"):
             for f in py_files(base):
                 self.assertLessEqual(len(f.read_text(encoding="utf-8").splitlines()), 400, f"{f} is over 400 lines")
+        remotion_root = PKG.parent / "remotion"
+        for sub in ("src", "scripts"):
+            if (remotion_root / sub).is_dir():
+                for f in sorted((remotion_root / sub).rglob("*")):
+                    if f.is_file() and f.suffix in {".ts", ".tsx", ".mjs", ".js"}:
+                        self.assertLessEqual(len(f.read_text(encoding="utf-8").splitlines()), 400, f"{f} is over 400 lines")
 
 
 class TestPrivateImageAttributes(unittest.TestCase):

@@ -32,7 +32,7 @@ from .impl.label_card_painter import LabelCardPainter
 from .impl.loupe import Loupe
 from .impl.map_journey import MapJourney
 from .impl.map_plate import MapPlate
-from .impl.map_styles import DarkMapStyle, GlassMapStyle, PaperMapStyle
+from .impl.map_styles import DarkMapStyle, GlassMapStyle, PaperMapStyle, VellumMapStyle
 from .impl.chart_tone import ChartTone
 from .contracts.picture_tone import PictureTone
 from .impl.micro_push import MicroPush
@@ -52,4 +52,4 @@ from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
 __all__ = ["ArtilleryFlash", "BareCardPainter", "CellGrid", "NightGrade", "SonarRings", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EditorialCardPainter", "EditorialTitle", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
-           "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "Wipe"]
+           "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "VellumMapStyle", "Wipe"]

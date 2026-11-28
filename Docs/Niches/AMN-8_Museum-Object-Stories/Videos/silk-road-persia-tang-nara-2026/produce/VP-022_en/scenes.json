@@ -19,6 +19,7 @@
     "SFX-06": -20,
     "SFX-08": -24
   },
+  "source_size": 14,
   "pictures": {
     "VA-01": "VA-01_cma-1949.158-mask-front.jpg",
     "VA-01a0": "VA-01alt0_cma-1949.158-mask.jpg",
@@ -71,13 +72,43 @@
     "VA-25": "VA-25_cma_1918_470_tang_white_ware_bowl.jpg",
     "VA-26": "VA-26_cma_1915_304_abbasid_green_splashed_dish.jpg",
     "VA-27b": "VA-27b_shosoin-kugo-1900-archival.png",
-    "VA-27c": "VA-27c_shosoin-kugo-single-1900.jpg"
+    "VA-27c": "VA-27c_shosoin-kugo-single-1900.jpg",
+    "VA-28a": "VA-28a_sc1-opening-hero-16x9.png",
+    "VA-28b": "VA-28b_va01a0-16x9.png",
+    "VA-28c": "VA-28c_va01a2-16x9.png",
+    "VA-28d": "VA-28d_va01a4-16x9.png",
+    "VA-28e": "VA-28e_va01a5-16x9.png",
+    "VA-28f": "VA-28f_va13b-16x9.png",
+    "VA-28g": "VA-28g_va02-16x9.png",
+    "VA-28h": "VA-28h_va02b-16x9.png",
+    "VA-28i": "VA-28i_va06-16x9.png",
+    "VA-28j": "VA-28j_va11-16x9.png",
+    "VA-28k": "VA-28k_va09-16x9.png",
+    "VA-28l": "VA-28l_va03-16x9.png",
+    "VA-28m": "VA-28m_va15-16x9.png",
+    "VA-28n": "VA-28n_va14-16x9.png",
+    "VA-28o": "VA-28o_va04-16x9.png",
+    "VA-28p": "VA-28p_va04b-16x9.png",
+    "VA-28q": "VA-28q_va16b-16x9.png",
+    "VA-28r": "VA-28r_va05-16x9.png",
+    "VA-28s": "VA-28s_va05b-16x9.png",
+    "VA-28t": "VA-28t_va27c-16x9.png",
+    "VA-29a": "VA-29a_split-sc2-mask-cup.png",
+    "VA-29b": "VA-29b_split-sc7-ewer-plate.png",
+    "VA-29c": "VA-29c_split-sc8-ewer-cup.png",
+    "VA-29d": "VA-29d_split-sc10-harpist-views.png",
+    "VA-29e": "VA-29e_split-sc14-horses.png",
+    "VA-29f": "VA-29f_split-sc16-dish-cup.png",
+    "VA-29g": "VA-29g_split-sc17-mask-harpist.png",
+    "VA-29h": "VA-29h_split-sc20-taq-kugo.png",
+    "VA-29i": "VA-29i_split-sc21-tang-abbasid.png",
+    "VA-29j": "VA-29j_split-sc23-cup-mask.png"
   },
   "scenes": [
     {
       "name": "SC-1",
       "music": {
-        "id": "BGM-01",
+        "id": "BGM-20",
         "below_db": 6.0,
         "fade": [
           0.6,
@@ -91,61 +122,61 @@
       },
       "cameras": {
         "c1": {
-          "picture": "VA-01",
+          "picture": "VA-28a",
           "keys": [
             {
               "t": 0.0,
-              "x": 1442,
-              "y": 1530,
-              "w": 2538
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Its title"
               },
-              "x": 1442,
-              "y": 1496,
-              "w": 2192
+              "x": 960,
+              "y": 540,
+              "w": 1848
             }
           ]
         },
         "c2": {
-          "picture": "VA-01a0",
+          "picture": "VA-28b",
           "keys": [
             {
               "t": {
                 "say": "Its title"
               },
-              "x": 1325,
-              "y": 1564,
-              "w": 2593
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "The mask represents"
               },
-              "x": 1556,
-              "y": 1564,
-              "w": 2362
+              "x": 960,
+              "y": 540,
+              "w": 1830
             }
           ]
         },
         "c3": {
-          "picture": "VA-01a2",
+          "picture": "VA-28c",
           "keys": [
             {
               "t": {
                 "say": "The mask represents"
               },
-              "x": 1560,
-              "y": 1530,
-              "w": 2558
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1560,
-              "y": 1564,
-              "w": 2808
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         }
@@ -154,7 +185,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-01",
+          "picture": "VA-28a",
           "backdrop": [
             171,
             171,
@@ -171,7 +202,7 @@
         {
           "fx": "FX-02",
           "camera": "c2",
-          "picture": "VA-01a0",
+          "picture": "VA-28b",
           "backdrop": [
             171,
             171,
@@ -190,7 +221,7 @@
         {
           "fx": "FX-02",
           "camera": "c3",
-          "picture": "VA-01a2",
+          "picture": "VA-28c",
           "backdrop": [
             171,
             171,
@@ -210,7 +241,11 @@
           "id": "SFX-01",
           "at": 0.0
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-2",
@@ -233,43 +268,34 @@
               "w": 1836
             }
           ]
+        },
+        "c_split_sc2": {
+          "picture": "VA-29a",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Local workshops"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1852
+            }
+          ]
         }
       },
       "layers": [
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-01",
-            "VA-02"
-          ],
-          "boxes": [
-            [
-              0,
-              170,
-              2884,
-              3230
-            ],
-            [
-              0,
-              156,
-              3400,
-              2969
-            ]
-          ],
-          "labels": [
-            "Japan · Mask 1949.158",
-            "Tang China · Cup 1951.396"
-          ],
-          "sources": [
-            "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
-            "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc2",
+          "picture": "VA-29a",
+          "source": "Real museum photographs · The Cleveland Museum of Art (1949.158 & 1951.396 · CC0)",
+          "source_y": 0.952,
           "span": [
             0.0,
             {
@@ -278,22 +304,38 @@
           ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c_map",
-          "picture": "VA-19a",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-19a_sc2",
+          "fit": "contain",
           "source": "Reference map · Present-day outlines (Natural Earth PD)",
+          "map": {
+            "layers": [
+              "land",
+              "lakes",
+              "rivers",
+              "admin_0_boundary_lines_land"
+            ],
+            "names": [
+              "Taq-e Bostan",
+              "Samarkand",
+              "Dunhuang",
+              "Chang'an",
+              "Yangzhou",
+              "Kyushu",
+              "Nara"
+            ]
+          },
           "span": [
             {
               "say": "Local workshops"
             },
             "end"
           ],
-          "source_y": 0.955
+          "source_y": 0.962,
+          "source_column": [
+            0.025,
+            0.42
+          ]
         }
       ],
       "sfx": [
@@ -301,48 +343,52 @@
           "id": "SFX-06",
           "at": 0.1
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-3",
       "cameras": {
         "c1": {
-          "picture": "VA-01a4",
+          "picture": "VA-28d",
           "keys": [
             {
               "t": 0.0,
-              "x": 1700,
-              "y": 1494,
-              "w": 2992
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "twenty-eight-centimeter"
               },
-              "x": 1700,
-              "y": 1494,
-              "w": 2652
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
         "c2": {
-          "picture": "VA-01a5",
+          "picture": "VA-28e",
           "keys": [
             {
               "t": {
                 "say": "twenty-eight-centimeter"
               },
-              "x": 1700,
-              "y": 1431,
-              "w": 2652
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Small slits"
               },
-              "x": 1700,
-              "y": 1431,
-              "w": 3060
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
@@ -391,7 +437,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-01a4",
+          "picture": "VA-28d",
           "backdrop": [
             171,
             171,
@@ -408,7 +454,7 @@
         {
           "fx": "FX-02",
           "camera": "c2",
-          "picture": "VA-01a5",
+          "picture": "VA-28e",
           "backdrop": [
             171,
             171,
@@ -461,7 +507,11 @@
           ],
           "source_y": 0.955
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-4",
@@ -507,42 +557,42 @@
           ]
         },
         "c3": {
-          "picture": "VA-13b",
+          "picture": "VA-28f",
           "keys": [
             {
               "t": {
                 "say": "Later accounts"
               },
-              "x": 813,
-              "y": 626,
-              "w": 1471
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Flutes, gongs"
               },
-              "x": 1123,
-              "y": 626,
-              "w": 1471
+              "x": 960,
+              "y": 540,
+              "w": 1824
             }
           ]
         },
         "c4": {
-          "picture": "VA-01a0",
+          "picture": "VA-28b",
           "keys": [
             {
               "t": {
                 "say": "Flutes, gongs"
               },
-              "x": 1440,
-              "y": 1564,
-              "w": 2593
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1440,
-              "y": 1564,
-              "w": 2305
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         }
@@ -567,14 +617,9 @@
           "source_y": 0.955
         },
         {
-          "fx": "FX-02",
-          "camera": "c2",
-          "picture": "VA-19b",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-19b_sc4",
+          "fit": "contain",
           "source": "Reference map · Documented 612 CE record (Natural Earth PD)",
           "span": [
             {
@@ -584,12 +629,16 @@
               "say": "Later accounts"
             }
           ],
-          "source_y": 0.955
+          "source_y": 0.962,
+          "source_column": [
+            0.025,
+            0.42
+          ]
         },
         {
           "fx": "FX-02",
           "camera": "c3",
-          "picture": "VA-13b",
+          "picture": "VA-28f",
           "backdrop": [
             171,
             171,
@@ -608,7 +657,7 @@
         {
           "fx": "FX-02",
           "camera": "c4",
-          "picture": "VA-01a0",
+          "picture": "VA-28b",
           "backdrop": [
             171,
             171,
@@ -628,7 +677,11 @@
           "id": "SFX-02",
           "at": 0.2
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-5",
@@ -653,23 +706,23 @@
           ]
         },
         "c2": {
-          "picture": "VA-01a2",
+          "picture": "VA-28c",
           "keys": [
             {
               "t": {
                 "say": "Those features"
               },
-              "x": 1435,
-              "y": 1496,
-              "w": 2621
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Original scripts"
               },
-              "x": 1685,
-              "y": 1496,
-              "w": 2621
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
@@ -735,7 +788,7 @@
         {
           "fx": "FX-02",
           "camera": "c2",
-          "picture": "VA-01a2",
+          "picture": "VA-28c",
           "backdrop": [
             171,
             171,
@@ -772,14 +825,9 @@
           "source_y": 0.955
         },
         {
-          "fx": "FX-02",
-          "camera": "c4",
-          "picture": "VA-19a",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-19a_sc5",
+          "fit": "contain",
           "source": "Reference map · Present-day outlines (Natural Earth PD)",
           "span": [
             {
@@ -787,7 +835,11 @@
             },
             "end"
           ],
-          "source_y": 0.955
+          "source_y": 0.962,
+          "source_column": [
+            0.025,
+            0.42
+          ]
         }
       ],
       "sfx": [
@@ -797,7 +849,11 @@
             "say": "To trace"
           }
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-6",
@@ -816,42 +872,42 @@
       },
       "cameras": {
         "c1": {
-          "picture": "VA-02",
+          "picture": "VA-28g",
           "keys": [
             {
               "t": 0.0,
-              "x": 1700,
-              "y": 1562,
-              "w": 3128
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Hammered early"
               },
-              "x": 1700,
-              "y": 1562,
-              "w": 2788
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
         "c2": {
-          "picture": "VA-02b",
+          "picture": "VA-28h",
           "keys": [
             {
               "t": {
                 "say": "Hammered early"
               },
-              "x": 1564,
-              "y": 1506,
-              "w": 2924
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Cleveland curators"
               },
-              "x": 1836,
-              "y": 1506,
-              "w": 2720
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
@@ -879,7 +935,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-02",
+          "picture": "VA-28g",
           "backdrop": [
             171,
             171,
@@ -896,7 +952,7 @@
         {
           "fx": "FX-02",
           "camera": "c2",
-          "picture": "VA-02b",
+          "picture": "VA-28h",
           "backdrop": [
             171,
             171,
@@ -929,48 +985,71 @@
             "end"
           ]
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-7",
       "cameras": {
         "c1": {
-          "picture": "VA-06",
+          "picture": "VA-28i",
           "keys": [
             {
               "t": 0.0,
-              "x": 1564,
-              "y": 1418,
-              "w": 2992
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Between four hundred"
               },
-              "x": 1836,
-              "y": 1418,
-              "w": 2856
+              "x": 960,
+              "y": 540,
+              "w": 1830
             }
           ]
         },
         "c2": {
-          "picture": "VA-11",
+          "picture": "VA-28j",
           "keys": [
             {
               "t": {
                 "say": "Between four hundred"
               },
-              "x": 2000,
-              "y": 1965,
-              "w": 3600
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Trade networks"
               },
-              "x": 2000,
-              "y": 1965,
-              "w": 3200
+              "x": 960,
+              "y": 540,
+              "w": 1830
+            }
+          ]
+        },
+        "c_split_sc7": {
+          "picture": "VA-29b",
+          "keys": [
+            {
+              "t": {
+                "say": "Trade networks"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1852
             }
           ]
         }
@@ -979,7 +1058,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-06",
+          "picture": "VA-28i",
           "backdrop": [
             171,
             171,
@@ -996,7 +1075,7 @@
         {
           "fx": "FX-02",
           "camera": "c2",
-          "picture": "VA-11",
+          "picture": "VA-28j",
           "backdrop": [
             171,
             171,
@@ -1013,39 +1092,11 @@
           ]
         },
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-08",
-            "VA-12"
-          ],
-          "boxes": [
-            [
-              0,
-              170,
-              2628,
-              3230
-            ],
-            [
-              0,
-              178,
-              3853,
-              3377
-            ]
-          ],
-          "labels": [
-            "Sasanian Ewer (1961.200)",
-            "Sasanian Plate (63.152)"
-          ],
-          "sources": [
-            "Comparative · The Cleveland Museum of Art (1961.200 · CC0)",
-            "Comparative · The Metropolitan Museum of Art (63.152 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc7",
+          "picture": "VA-29b",
+          "source": "Comparative · Cleveland Museum of Art (1961.200) | The Met (63.152 · CC0)",
+          "source_y": 0.952,
           "span": [
             {
               "say": "Trade networks"
@@ -1059,7 +1110,11 @@
           "id": "SFX-05",
           "at": 0.1
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-8",
@@ -1086,60 +1141,51 @@
           ]
         },
         "c_hold": {
-          "picture": "VA-02",
+          "picture": "VA-28g",
           "keys": [
             {
               "t": {
                 "say": "Metal cups"
               },
-              "x": 1700,
-              "y": 1562,
-              "w": 2924
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1700,
-              "y": 1562,
-              "w": 2788
+              "x": 960,
+              "y": 540,
+              "w": 1844
+            }
+          ]
+        },
+        "c_split_sc8": {
+          "picture": "VA-29c",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Museum records"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1852
             }
           ]
         }
       },
       "layers": [
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-08",
-            "VA-02"
-          ],
-          "boxes": [
-            [
-              0,
-              170,
-              2628,
-              3230
-            ],
-            [
-              0,
-              156,
-              3400,
-              2969
-            ]
-          ],
-          "labels": [
-            "Sasanian Ewer (1961.200)",
-            "Tang Cup (1951.396)"
-          ],
-          "sources": [
-            "Comparative · The Cleveland Museum of Art (1961.200 · CC0)",
-            "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc8",
+          "picture": "VA-29c",
+          "source": "Comparative · The Cleveland Museum of Art (1961.200 & 1951.396 · CC0)",
+          "source_y": 0.952,
           "span": [
             0.0,
             {
@@ -1169,7 +1215,7 @@
         {
           "fx": "FX-02",
           "camera": "c_hold",
-          "picture": "VA-02",
+          "picture": "VA-28g",
           "backdrop": [
             171,
             171,
@@ -1183,7 +1229,11 @@
             "end"
           ]
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-9",
@@ -1202,19 +1252,19 @@
       },
       "cameras": {
         "c1": {
-          "picture": "VA-09",
+          "picture": "VA-28k",
           "keys": [
             {
               "t": 0.0,
-              "x": 1700,
-              "y": 1272,
-              "w": 3060
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1700,
-              "y": 1272,
-              "w": 2788
+              "x": 960,
+              "y": 540,
+              "w": 1830
             }
           ]
         }
@@ -1223,7 +1273,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-09",
+          "picture": "VA-28k",
           "backdrop": [
             171,
             171,
@@ -1235,27 +1285,31 @@
             "end"
           ]
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-10",
       "cameras": {
         "c1": {
-          "picture": "VA-03",
+          "picture": "VA-28l",
           "keys": [
             {
               "t": 0.0,
-              "x": 1172,
-              "y": 1700,
-              "w": 2156
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Seated on a round base"
               },
-              "x": 1172,
-              "y": 1496,
-              "w": 1969
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
@@ -1281,21 +1335,42 @@
           ]
         },
         "c4": {
-          "picture": "VA-03",
+          "picture": "VA-28l",
           "keys": [
             {
               "t": {
                 "say": "Such harps held"
               },
-              "x": 1172,
-              "y": 1564,
-              "w": 1922
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1172,
-              "y": 1700,
-              "w": 2156
+              "x": 960,
+              "y": 540,
+              "w": 1836
+            }
+          ]
+        },
+        "c_split_sc10": {
+          "picture": "VA-29d",
+          "keys": [
+            {
+              "t": {
+                "say": "The soundbox"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Such harps held"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1852
             }
           ]
         }
@@ -1304,7 +1379,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-03",
+          "picture": "VA-28l",
           "backdrop": [
             171,
             171,
@@ -1338,39 +1413,11 @@
           ]
         },
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-03b",
-            "VA-03"
-          ],
-          "boxes": [
-            [
-              0,
-              170,
-              2500,
-              3230
-            ],
-            [
-              0,
-              170,
-              2344,
-              3230
-            ]
-          ],
-          "labels": [
-            "Side View · Open Frame",
-            "Tang Harpist (1931.450)"
-          ],
-          "sources": [
-            "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
-            "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc10",
+          "picture": "VA-29d",
+          "source": "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
+          "source_y": 0.952,
           "span": [
             {
               "say": "The soundbox"
@@ -1383,7 +1430,7 @@
         {
           "fx": "FX-02",
           "camera": "c4",
-          "picture": "VA-03",
+          "picture": "VA-28l",
           "backdrop": [
             171,
             171,
@@ -1405,67 +1452,71 @@
             "say": "The soundbox"
           }
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-11",
       "cameras": {
         "c1": {
-          "picture": "VA-13b",
+          "picture": "VA-28f",
           "keys": [
             {
               "t": 0.0,
-              "x": 852,
-              "y": 626,
-              "w": 1510
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "One plucks"
               },
-              "x": 1084,
-              "y": 626,
-              "w": 1510
+              "x": 960,
+              "y": 540,
+              "w": 1830
             }
           ]
         },
         "c2": {
-          "picture": "VA-15",
+          "picture": "VA-28m",
           "keys": [
             {
               "t": {
                 "say": "One plucks"
               },
-              "x": 1460,
-              "y": 1713,
-              "w": 2453
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Earlier figurines"
               },
-              "x": 1460,
-              "y": 1635,
-              "w": 2161
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
         "c3": {
-          "picture": "VA-14",
+          "picture": "VA-28n",
           "keys": [
             {
               "t": {
                 "say": "Earlier figurines"
               },
-              "x": 1448,
-              "y": 1440,
-              "w": 2606
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1448,
-              "y": 1350,
-              "w": 2316
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         }
@@ -1474,7 +1525,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-13b",
+          "picture": "VA-28f",
           "backdrop": [
             171,
             171,
@@ -1491,7 +1542,7 @@
         {
           "fx": "FX-02",
           "camera": "c2",
-          "picture": "VA-15",
+          "picture": "VA-28m",
           "backdrop": [
             171,
             171,
@@ -1510,7 +1561,7 @@
         {
           "fx": "FX-02",
           "camera": "c3",
-          "picture": "VA-14",
+          "picture": "VA-28n",
           "backdrop": [
             171,
             171,
@@ -1524,7 +1575,11 @@
             "end"
           ]
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-12",
@@ -1652,7 +1707,11 @@
             "say": "Around six hundred"
           }
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-13",
@@ -1677,63 +1736,63 @@
           ]
         },
         "c2": {
-          "picture": "VA-04",
+          "picture": "VA-28o",
           "keys": [
             {
               "t": {
                 "say": "Towering nearly"
               },
-              "x": 1422,
-              "y": 1632,
-              "w": 2390
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Across Tang cities"
               },
-              "x": 1422,
-              "y": 1632,
-              "w": 2617
+              "x": 960,
+              "y": 540,
+              "w": 1830
             }
           ]
         },
         "c3": {
-          "picture": "VA-04b",
+          "picture": "VA-28p",
           "keys": [
             {
               "t": {
                 "say": "Across Tang cities"
               },
-              "x": 1279,
-              "y": 1496,
-              "w": 2447
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "New York keeps"
               },
-              "x": 1502,
-              "y": 1496,
-              "w": 2336
+              "x": 960,
+              "y": 540,
+              "w": 1830
             }
           ]
         },
         "c4": {
-          "picture": "VA-16b",
+          "picture": "VA-28q",
           "keys": [
             {
               "t": {
                 "say": "New York keeps"
               },
-              "x": 1574,
-              "y": 1840,
-              "w": 2832
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1574,
-              "y": 1920,
-              "w": 2455
+              "x": 960,
+              "y": 540,
+              "w": 1830
             }
           ]
         }
@@ -1760,7 +1819,7 @@
         {
           "fx": "FX-02",
           "camera": "c2",
-          "picture": "VA-04",
+          "picture": "VA-28o",
           "backdrop": [
             171,
             171,
@@ -1779,7 +1838,7 @@
         {
           "fx": "FX-02",
           "camera": "c3",
-          "picture": "VA-04b",
+          "picture": "VA-28p",
           "backdrop": [
             171,
             171,
@@ -1798,7 +1857,7 @@
         {
           "fx": "FX-02",
           "camera": "c4",
-          "picture": "VA-16b",
+          "picture": "VA-28q",
           "backdrop": [
             171,
             171,
@@ -1818,48 +1877,71 @@
           "id": "SFX-03",
           "at": 0.1
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-14",
       "cameras": {
         "c1": {
-          "picture": "VA-05",
+          "picture": "VA-28r",
           "keys": [
             {
               "t": 0.0,
-              "x": 1700,
-              "y": 1604,
-              "w": 3128
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Three-color tomb"
               },
-              "x": 1700,
-              "y": 1604,
-              "w": 2856
+              "x": 960,
+              "y": 540,
+              "w": 1830
             }
           ]
         },
         "c2": {
-          "picture": "VA-05b",
+          "picture": "VA-28s",
           "keys": [
             {
               "t": {
                 "say": "Three-color tomb"
               },
-              "x": 1564,
-              "y": 1609,
-              "w": 2856
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Glazed companion"
               },
-              "x": 1836,
-              "y": 1609,
-              "w": 2584
+              "x": 960,
+              "y": 540,
+              "w": 1830
+            }
+          ]
+        },
+        "c_split_sc14": {
+          "picture": "VA-29e",
+          "keys": [
+            {
+              "t": {
+                "say": "Glazed companion"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1852
             }
           ]
         }
@@ -1868,7 +1950,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-05",
+          "picture": "VA-28r",
           "backdrop": [
             171,
             171,
@@ -1885,7 +1967,7 @@
         {
           "fx": "FX-02",
           "camera": "c2",
-          "picture": "VA-05b",
+          "picture": "VA-28s",
           "backdrop": [
             171,
             171,
@@ -1902,39 +1984,11 @@
           ]
         },
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-17",
-            "VA-18"
-          ],
-          "boxes": [
-            [
-              0,
-              189,
-              4000,
-              3594
-            ],
-            [
-              0,
-              186,
-              2931,
-              3536
-            ]
-          ],
-          "labels": [
-            "Met 54.169 · Sancai Rider",
-            "Met 51.93 · Female Rider"
-          ],
-          "sources": [
-            "Comparative · The Metropolitan Museum of Art (54.169 · CC0)",
-            "Comparative · The Metropolitan Museum of Art (51.93 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc14",
+          "picture": "VA-29e",
+          "source": "Comparative · The Metropolitan Museum of Art (54.169 & 51.93 · CC0)",
+          "source_y": 0.952,
           "span": [
             {
               "say": "Glazed companion"
@@ -1950,7 +2004,11 @@
             "say": "Three-color tomb"
           }
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-15",
@@ -1981,17 +2039,17 @@
               "t": {
                 "say": "The key overland"
               },
-              "x": 1114,
-              "y": 518,
-              "w": 1574
+              "x": 960,
+              "y": 540,
+              "w": 1836
             },
             {
               "t": {
                 "say": "Later Chinese"
               },
-              "x": 1229,
-              "y": 518,
-              "w": 1382
+              "x": 1020,
+              "y": 515,
+              "w": 1640
             }
           ]
         },
@@ -2039,44 +2097,6 @@
       "layers": [
         {
           "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-19c",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
-          "source": "Reference map · Sasanian coin & Sogdian hubs (Natural Earth PD)",
-          "span": [
-            0.0,
-            {
-              "say": "The key overland"
-            }
-          ],
-          "source_y": 0.955
-        },
-        {
-          "fx": "FX-02",
-          "camera": "c2",
-          "picture": "VA-19c",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
-          "source": "Reference map · Sasanian coin & Sogdian hubs (Natural Earth PD)",
-          "span": [
-            {
-              "say": "The key overland"
-            },
-            {
-              "say": "Later Chinese"
-            }
-          ],
-          "source_y": 0.955
-        },
-        {
-          "fx": "FX-02",
           "camera": "c3",
           "picture": "VA-10",
           "backdrop": [
@@ -2110,6 +2130,23 @@
             },
             "end"
           ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-19c_sc15",
+          "fit": "contain",
+          "source": "Reference map · Sasanian coin & Sogdian hubs (Natural Earth PD)",
+          "span": [
+            0.0,
+            {
+              "say": "Later Chinese"
+            }
+          ],
+          "source_y": 0.962,
+          "source_column": [
+            0.025,
+            0.42
+          ]
         }
       ],
       "sfx": [
@@ -2117,7 +2154,11 @@
           "id": "SFX-02",
           "at": 0.1
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-16",
@@ -2148,15 +2189,36 @@
               "t": {
                 "say": "Japan, meanwhile"
               },
-              "x": 1094,
+              "x": 1260,
               "y": 518,
-              "w": 1651
+              "w": 1340
             },
             {
               "t": "end",
-              "x": 1248,
-              "y": 497,
-              "w": 1344
+              "x": 1320,
+              "y": 500,
+              "w": 1220
+            }
+          ]
+        },
+        "c_split_sc16": {
+          "picture": "VA-29f",
+          "keys": [
+            {
+              "t": {
+                "say": "By the early eighth"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Japan, meanwhile"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1852
             }
           ]
         }
@@ -2181,39 +2243,11 @@
           "source_y": 0.955
         },
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-06",
-            "VA-02"
-          ],
-          "boxes": [
-            [
-              0,
-              142,
-              3400,
-              2695
-            ],
-            [
-              0,
-              156,
-              3400,
-              2969
-            ]
-          ],
-          "labels": [
-            "Sasanian Dish (1962.150)",
-            "Tang Cup (1951.396)"
-          ],
-          "sources": [
-            "Comparative · The Cleveland Museum of Art (1962.150 · CC0)",
-            "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc16",
+          "picture": "VA-29f",
+          "source": "Comparative · The Cleveland Museum of Art (1962.150 & 1951.396 · CC0)",
+          "source_y": 0.952,
           "span": [
             {
               "say": "By the early eighth"
@@ -2224,14 +2258,9 @@
           ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c3",
-          "picture": "VA-19a",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-19a_sc16",
+          "fit": "contain",
           "source": "Reference map · Present-day outlines (Natural Earth PD)",
           "span": [
             {
@@ -2239,7 +2268,11 @@
             },
             "end"
           ],
-          "source_y": 0.955
+          "source_y": 0.962,
+          "source_column": [
+            0.025,
+            0.42
+          ]
         }
       ],
       "sfx": [
@@ -2249,7 +2282,11 @@
             "say": "Japan, meanwhile"
           }
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-17",
@@ -2293,17 +2330,17 @@
               "t": {
                 "say": "Returning delegations"
               },
-              "x": 1114,
-              "y": 518,
-              "w": 1613
+              "x": 960,
+              "y": 520,
+              "w": 1740
             },
             {
               "t": {
                 "say": "Multiple routes"
               },
-              "x": 1229,
-              "y": 497,
-              "w": 1382
+              "x": 1015,
+              "y": 495,
+              "w": 1520
             }
           ]
         },
@@ -2327,46 +2364,44 @@
               "w": 1836
             }
           ]
+        },
+        "c_split_sc17": {
+          "picture": "VA-29g",
+          "keys": [
+            {
+              "t": {
+                "say": "Surviving records"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1852
+            }
+          ]
         }
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-19d",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-19d_sc17",
+          "fit": "contain",
           "source": "Reference map · Documented Kentoshi missions 630-838 CE (Natural Earth PD)",
           "span": [
             0.0,
             {
-              "say": "Returning delegations"
-            }
-          ],
-          "source_y": 0.955
-        },
-        {
-          "fx": "FX-02",
-          "camera": "c2",
-          "picture": "VA-19d",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
-          "source": "Reference map · Documented Kentoshi missions 630-838 CE (Natural Earth PD)",
-          "span": [
-            {
-              "say": "Returning delegations"
-            },
-            {
               "say": "Multiple routes"
             }
           ],
-          "source_y": 0.955
+          "source_y": 0.962,
+          "source_column": [
+            0.025,
+            0.42
+          ]
         },
         {
           "fx": "FX-02",
@@ -2389,39 +2424,11 @@
           "source_y": 0.955
         },
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-01a2",
-            "VA-03"
-          ],
-          "boxes": [
-            [
-              0,
-              170,
-              3120,
-              3230
-            ],
-            [
-              0,
-              170,
-              2344,
-              3230
-            ]
-          ],
-          "labels": [
-            "Nara Mask · 1949.158",
-            "Tang Harpist · 1931.450"
-          ],
-          "sources": [
-            "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
-            "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc17",
+          "picture": "VA-29g",
+          "source": "Real museum photographs · The Cleveland Museum of Art (1949.158 & 1931.450 · CC0)",
+          "source_y": 0.952,
           "span": [
             {
               "say": "Surviving records"
@@ -2435,27 +2442,31 @@
           "id": "SFX-03",
           "at": 0.0
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-18",
       "cameras": {
         "c1": {
-          "picture": "VA-01a0",
+          "picture": "VA-28b",
           "keys": [
             {
               "t": 0.0,
-              "x": 1440,
-              "y": 1564,
-              "w": 2420
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Many belong to Todai-ji"
               },
-              "x": 1440,
-              "y": 1564,
-              "w": 2651
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
@@ -2502,21 +2513,21 @@
           ]
         },
         "c4": {
-          "picture": "VA-01a5",
+          "picture": "VA-28e",
           "keys": [
             {
               "t": {
                 "say": "Cleveland's mask"
               },
-              "x": 1564,
-              "y": 1431,
-              "w": 2788
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 1836,
-              "y": 1431,
-              "w": 2788
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         }
@@ -2525,7 +2536,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-01a0",
+          "picture": "VA-28b",
           "backdrop": [
             171,
             171,
@@ -2581,7 +2592,7 @@
         {
           "fx": "FX-02",
           "camera": "c4",
-          "picture": "VA-01a5",
+          "picture": "VA-28e",
           "backdrop": [
             171,
             171,
@@ -2601,7 +2612,11 @@
           "id": "SFX-08",
           "at": 0.1
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-19",
@@ -2722,7 +2737,11 @@
           ],
           "source_y": 0.955
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-20",
@@ -2768,21 +2787,42 @@
           ]
         },
         "c4": {
-          "picture": "VA-27c",
+          "picture": "VA-28t",
           "keys": [
             {
               "t": {
                 "say": "A design recorded"
               },
-              "x": 380,
+              "x": 960,
               "y": 540,
-              "w": 730
+              "w": 1920
             },
             {
               "t": "end",
-              "x": 380,
-              "y": 518,
-              "w": 654
+              "x": 960,
+              "y": 540,
+              "w": 1848
+            }
+          ]
+        },
+        "c_split_sc20": {
+          "picture": "VA-29h",
+          "keys": [
+            {
+              "t": {
+                "say": "Lawergren identified"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "A design recorded"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1852
             }
           ]
         }
@@ -2827,39 +2867,11 @@
           "source_y": 0.955
         },
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-23b",
-            "VA-27c"
-          ],
-          "boxes": [
-            [
-              0,
-              63,
-              1823,
-              1202
-            ],
-            [
-              0,
-              54,
-              760,
-              1026
-            ]
-          ],
-          "labels": [
-            "Taq-e Bostan (~600 CE)",
-            "Meiji Replica (1900 PD)"
-          ],
-          "sources": [
-            "Comparative · Taq-e Bostan rock relief, The Met (1977.683.59 · CC0)",
-            "Shoso-in Kugo (Meiji-era restored replica · Tokyo Imperial Museum 1900, PD)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc20",
+          "picture": "VA-29h",
+          "source": "Comparative · The Met (1977.683.59 · CC0) | Tokyo Imperial Museum (1900 · PD)",
+          "source_y": 0.952,
           "span": [
             {
               "say": "Lawergren identified"
@@ -2872,7 +2884,7 @@
         {
           "fx": "FX-02",
           "camera": "c4",
-          "picture": "VA-27c",
+          "picture": "VA-28t",
           "backdrop": [
             171,
             171,
@@ -2886,7 +2898,11 @@
             "end"
           ]
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-21",
@@ -2922,18 +2938,45 @@
               "w": 1836
             }
           ]
+        },
+        "c_split_sc21": {
+          "picture": "VA-29i",
+          "keys": [
+            {
+              "t": {
+                "say": "Local potters"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": "end",
+              "x": 960,
+              "y": 540,
+              "w": 1852
+            }
+          ]
         }
       },
       "layers": [
         {
           "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-19e",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "camera": "c_split_sc21",
+          "picture": "VA-29i",
+          "source": "Comparative · The Cleveland Museum of Art (1918.470 & 1915.304 · CC0)",
+          "source_y": 0.952,
+          "span": [
+            {
+              "say": "Local potters"
+            },
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-17",
+          "clip": "VA-19e_sc21",
+          "fit": "contain",
           "source": "Reference map · 9th-century westward ceramic route (Natural Earth PD)",
           "span": [
             0.0,
@@ -2941,47 +2984,10 @@
               "say": "Local potters"
             }
           ],
-          "source_y": 0.955
-        },
-        {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-25",
-            "VA-26"
-          ],
-          "boxes": [
-            [
-              0,
-              114,
-              3400,
-              2160
-            ],
-            [
-              0,
-              159,
-              3400,
-              3018
-            ]
-          ],
-          "labels": [
-            "Tang Porcelain (1918.470)",
-            "Abbasid Dish (1915.304)"
-          ],
-          "sources": [
-            "Comparative · Tang white ware, Cleveland Museum (1918.470 · CC0)",
-            "Comparative · Abbasid tin-glazed dish, Cleveland Museum (1915.304 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.35,
-          "label_gap": 120,
-          "span": [
-            {
-              "say": "Local potters"
-            },
-            "end"
+          "source_y": 0.962,
+          "source_column": [
+            0.025,
+            0.42
           ]
         }
       ],
@@ -2990,7 +2996,11 @@
           "id": "SFX-03",
           "at": 0.0
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-22",
@@ -3071,7 +3081,11 @@
           ],
           "source_y": 0.955
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-23",
@@ -3094,43 +3108,34 @@
               "w": 1836
             }
           ]
+        },
+        "c_split_sc23": {
+          "picture": "VA-29j",
+          "keys": [
+            {
+              "t": 0.0,
+              "x": 960,
+              "y": 540,
+              "w": 1920
+            },
+            {
+              "t": {
+                "say": "Empires fell"
+              },
+              "x": 960,
+              "y": 540,
+              "w": 1852
+            }
+          ]
         }
       },
       "layers": [
         {
-          "fx": "FX-06",
-          "pictures": [
-            "VA-02b",
-            "VA-01a1"
-          ],
-          "boxes": [
-            [
-              0,
-              164,
-              3400,
-              3109
-            ],
-            [
-              0,
-              170,
-              2887,
-              3230
-            ]
-          ],
-          "labels": [
-            "Silver Cup · 1951.396",
-            "Nara Mask · 1949.158"
-          ],
-          "sources": [
-            "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)",
-            "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)"
-          ],
-          "source_y": 0.955,
-          "layout": "columns",
-          "reveal_under": false,
-          "slide": 0.5,
-          "margin": 2.55,
-          "label_gap": 120,
+          "fx": "FX-02",
+          "camera": "c_split_sc23",
+          "picture": "VA-29j",
+          "source": "Real museum photographs · The Cleveland Museum of Art (1951.396 & 1949.158 · CC0)",
+          "source_y": 0.952,
           "span": [
             0.0,
             {
@@ -3156,27 +3161,31 @@
           ],
           "source_y": 0.955
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     },
     {
       "name": "SC-24",
       "cameras": {
         "c1": {
-          "picture": "VA-04",
+          "picture": "VA-28o",
           "keys": [
             {
               "t": 0.0,
-              "x": 1280,
-              "y": 1564,
-              "w": 2504
+              "x": 960,
+              "y": 540,
+              "w": 1920
             },
             {
               "t": {
                 "say": "Between the Nara"
               },
-              "x": 1565,
-              "y": 1564,
-              "w": 2390
+              "x": 960,
+              "y": 540,
+              "w": 1836
             }
           ]
         },
@@ -3227,7 +3236,7 @@
         {
           "fx": "FX-02",
           "camera": "c1",
-          "picture": "VA-04",
+          "picture": "VA-28o",
           "backdrop": [
             171,
             171,
@@ -3279,9 +3288,164 @@
             },
             "end"
           ],
-          "source_y": 0.958
+          "source_y": 0.048,
+          "source_column": "right"
         }
-      ]
+      ],
+      "subtitle": {
+        "size": 20,
+        "bottom": 0.89
+      }
     }
-  ]
+  ],
+  "motions": {
+    "VA-19a_sc2": {
+      "component": "HistoricalMap",
+      "alpha": "opaque",
+      "props": {
+        "window": [37.5, 146.5, 9.5, 59.6],
+        "cameraPush": 0.022,
+        "legendBox": [0.695, 0.685, 0.966, 0.895],
+        "title": {
+          "en": "A Multi-Stage Relay\nAcross Asia.",
+          "vi": "Hành Trình Tiếp Sức\nXuyên Á Châu."
+        },
+        "subtitle": {
+          "en": "Motifs and objects moved through overlapping hubs and contacts — from Iran, across Central Asia and Tang China, to Japan.",
+          "vi": "Hoa văn và kỹ nghệ truyền qua các trạm giao thương đan xen — từ Ba Tư, băng qua Trung Á và nhà Đường đến Nhật Bản."
+        },
+        "zones": [
+          {"id": "z_sogdiana", "lon": 66.98, "lat": 39.65, "radiusDeg": 7.4, "revealAt": 0.12},
+          {"id": "z_dunhuang", "lon": 94.66, "lat": 40.14, "radiusDeg": 6.8, "revealAt": 0.28},
+          {"id": "z_changan", "lon": 108.94, "lat": 34.27, "radiusDeg": 6.6, "revealAt": 0.44},
+          {"id": "z_yangzhou", "lon": 119.41, "lat": 32.39, "radiusDeg": 6.0, "revealAt": 0.56},
+          {"id": "z_japan", "lon": 132.8, "lat": 34.1, "radiusDeg": 5.8, "revealAt": 0.68}
+        ],
+        "routes": [
+          {
+            "id": "r_network",
+            "tier": "dark",
+            "startAt": 0.05,
+            "endAt": 0.80,
+            "arrows": [0.30, 0.62, 0.88],
+            "points": [
+              [47.13, 34.39], [57.5, 41.8], [66.98, 39.65], [81.5, 44.3],
+              [94.66, 40.14], [103.5, 39.6], [108.94, 34.27], [119.5, 37.2],
+              [126.9, 36.3], [130.40, 33.59]
+            ]
+          },
+          {
+            "id": "r_spur",
+            "tier": "dashed",
+            "startAt": 0.07,
+            "endAt": 0.76,
+            "arrows": [0.24, 0.56],
+            "motif": "camels",
+            "motifProgressRange": [0.37, 0.43],
+            "points": [
+              [47.13, 34.39], [56.5, 32.2], [66.98, 39.65], [82.0, 37.2],
+              [94.66, 40.14], [101.5, 33.8], [108.94, 34.27], [119.41, 32.39],
+              [125.2, 30.2], [130.40, 33.59]
+            ]
+          },
+          {
+            "id": "r_main",
+            "tier": "gold",
+            "startAt": 0.02,
+            "endAt": 0.78,
+            "arrows": [0.15, 0.36, 0.58, 0.76, 0.92],
+            "motif": "ship",
+            "motifProgressRange": [0.79, 0.84],
+            "points": [
+              [47.13, 34.39], [57.8, 37.0], [66.98, 39.65], [80.5, 40.4],
+              [94.66, 40.14], [102.2, 37.8], [108.94, 34.27], [114.5, 33.4],
+              [119.41, 32.39], [124.8, 30.9], [130.40, 33.59], [133.5, 34.2],
+              [135.81, 34.69]
+            ]
+          }
+        ],
+        "stops": [
+          {
+            "id": "taq_e_bostan",
+            "lon": 47.132,
+            "lat": 34.388,
+            "name": {"en": "TAQ-E BOSTAN", "vi": "TAQ-E BOSTAN"},
+            "note": {"en": "Royal motifs &\nvisual language", "vi": "Phù điêu hoàng gia &\nngôn ngữ tạo hình"},
+            "labelOffset": [0, 26],
+            "revealAt": 0.02
+          },
+          {
+            "id": "samarkand",
+            "lon": 66.975,
+            "lat": 39.654,
+            "name": {"en": "SAMARKAND", "vi": "SAMARKAND"},
+            "subname": {"en": "(SOGDIANA)", "vi": "(SOGDIANA)"},
+            "note": {"en": "Cosmopolitan hub\nof craft & trade", "vi": "Đầu mối buôn bán\n& chế tác Trung Á"},
+            "labelOffset": [0, -68],
+            "revealAt": 0.14
+          },
+          {
+            "id": "dunhuang",
+            "lon": 94.662,
+            "lat": 40.142,
+            "name": {"en": "DUNHUANG", "vi": "ĐÔN HOÀNG"},
+            "note": {"en": "Oasis relay on\nSilk Roads", "vi": "Trạm ốc đảo trên\nCon đường Tơ lụa"},
+            "labelOffset": [0, -50],
+            "revealAt": 0.32
+          },
+          {
+            "id": "changan",
+            "lon": 108.940,
+            "lat": 34.265,
+            "name": {"en": "CHANG'AN", "vi": "TRƯỜNG AN"},
+            "note": {"en": "Imperial capital &\nartistic crossroads", "vi": "Kinh đô nhà Đường &\ngiao điểm nghệ thuật"},
+            "labelOffset": [8, -52],
+            "revealAt": 0.48
+          },
+          {
+            "id": "yangzhou",
+            "lon": 119.413,
+            "lat": 32.394,
+            "name": {"en": "YANGZHOU", "vi": "DƯƠNG CHÂU"},
+            "note": {"en": "Major river port\n& trade node", "vi": "Thương cảng lớn\ncửa ngõ ra biển"},
+            "labelOffset": [-8, 26],
+            "revealAt": 0.60
+          },
+          {
+            "id": "kyushu",
+            "lon": 130.402,
+            "lat": 33.590,
+            "name": {"en": "KYUSHU", "vi": "KYUSHU"},
+            "note": {"en": "Cultural exchange\nto the islands", "vi": "Cửa ngõ tiếp nhận\nvào quần đảo Nhật"},
+            "labelOffset": [2, 26],
+            "revealAt": 0.70
+          },
+          {
+            "id": "nara",
+            "lon": 135.805,
+            "lat": 34.685,
+            "name": {"en": "NARA", "vi": "NARA"},
+            "note": {"en": "Shōsō-in treasury\n& local works", "vi": "Kho báu Shōsō-in\n& chế tác bản địa"},
+            "labelOffset": [-6, -52],
+            "revealAt": 0.78
+          }
+        ],
+        "regionLabels": [
+          {"id": "reg_iran", "kind": "region", "text": {"en": "IRAN", "vi": "BA TƯ"}, "points": [[48.0, 30.2], [58.5, 28.8]]},
+          {"id": "reg_ca", "kind": "region", "text": {"en": "CENTRAL ASIA", "vi": "TRUNG Á"}, "points": [[71.5, 45.6], [90.5, 46.2]]},
+          {"id": "reg_tang", "kind": "region", "text": {"en": "TANG CHINA", "vi": "NHÀ ĐƯỜNG"}, "points": [[101.5, 28.4], [117.5, 28.2]]},
+          {"id": "sea_pg", "kind": "sea", "text": {"en": "PERSIAN GULF", "vi": "VỊNH BA TƯ"}, "points": [[48.0, 30.0], [56.8, 24.0]]},
+          {"id": "sea_ecs", "kind": "sea", "text": {"en": "EAST CHINA SEA", "vi": "BIỂN HOA ĐÔNG"}, "points": [[121.0, 24.8], [132.5, 31.0]]}
+        ]
+      }
+    }
+  },
+  "clips": {
+    "VA-19b_sc4": "../clips/VA-19b_sc4.mp4",
+    "VA-19a_sc5": "../clips/VA-19a_sc5.mp4",
+    "VA-19c_sc15": "../clips/VA-19c_sc15.mp4",
+    "VA-19a_sc16": "../clips/VA-19a_sc16.mp4",
+    "VA-19d_sc17": "../clips/VA-19d_sc17.mp4",
+    "VA-19e_sc21": "../clips/VA-19e_sc21.mp4"
+  }
 }

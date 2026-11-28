@@ -78,6 +78,7 @@ Khóa mới của tấm bản đồ `MapPlate` (FX-08, VK-72), thêm để đón
 | Cú hạ từ khung Đông Nam Á xuống Vịnh Bắc Bộ (S01) | `fill`, `descend_from` | bản đồ tràn cả khung 16:9, cửa sổ co từ rộng xuống `window` theo tỉ lệ đều (`descend_window`); tên địa danh hiện dần khi gần tới |
 | Nhiều tuyến và hai vùng sáng (S45, S58, S74) | `tracks`, `zones` | cung cong, đường bay nhiều điểm, nhãn từng tuyến đặt cạnh tuyến; vùng sáng có tâm sáng nhất, nhãn, màu riêng và mốc hiện tùy chọn; tuyến vẽ dần theo `route_span` |
 | Kính chiến thuật (S01) | `look: "glass"` hoặc `Theme.map_style: "glass"`, `tilt` | `GlassMapStyle`: than `#0F1216`, tuyến ngà `#E0D4BA`, quầng và viền vát đồng `#D6A84E`, nghiêng 5 độ cả ở khung phủ kín; chỉ cho bản đồ không nhãn trận do vidkit vẽ |
+| Vellum mực cổ (VK-90) | `look: "vellum"` hoặc `Theme.map_style: "vellum"` | `VellumMapStyle`: đất vellum `[243, 226, 196]` kèm vân nổi địa hình, biển xám ô-liu `[168, 163, 150]` kèm bóng đổ bờ biển, vùng `zones` vẽ hổ phách bán trong suốt phẳng (`zone_fill_alpha`) |
 | Chữ đọc được trên điện thoại, thước tỉ lệ và nhãn trục trên vùng phụ đề | `label_scale`, `subtitle_top` | nhân cỡ tên và nhãn tuyến; hộp bản đồ, nhãn trục và thước tỉ lệ nằm trên mép `subtitle_top` |
 | Hải đồ in nền trắng sáng trong khung nền than (S12, S14, S23, S30) | `picture_tones` (đầu `scenes.json`) | `ChartTone`: `night` (mực in thành ngà trên nền than, từng điểm ảnh giữ nguyên), `dim` (nhân độ sáng), `crop` (cắt), `cover` (che nhãn in không thuộc bằng chứng; danh sách che được ghi, không đổi lặng lẽ) |
 

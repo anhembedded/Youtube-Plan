@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
-from vidkit.core import Affine, Camera, Canvas, Composition, Crop, Ctx, FontSource, FootageClip, FootageSource, MapSource, MediaFacts, Picture, Reporter, RoleFontSource, Span, Theme
+from vidkit.core import Affine, Camera, Canvas, Composition, Crop, Ctx, FontSource, FootageClip, FootageSource, MapSource, MediaFacts, MotionRenderer, Picture, Reporter, RoleFontSource, Span, Theme, VidkitError
 from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
 from vidkit.project import Clock
@@ -283,3 +283,49 @@ class FakeCamera(Camera):
 
     def transform_at(self, t):
         return Affine.translate(0.0, 0.0)
+
+
+class FakeMotionRenderer(MotionRenderer):
+    """Deterministic in-test MotionRenderer double writing RGBA PNG sequences and stills (VK-91)."""
+
+    def __init__(self, version: str = "1.0.0", digest: str = "fake_digest") -> None:
+        self._version, self._digest = version, digest
+        self.calls: list[dict] = []
+        self.stills: list[tuple[dict, int]] = []
+
+    def component_version(self, component: str) -> str:
+        if component == "UnknownComp":
+            raise VidkitError(f"unknown motion component {component!r}", fix="use HistoricalMap")
+        return self._version
+
+    def source_digest(self) -> str:
+        return self._digest
+
+    def render_sequence(self, request: dict, output_dir: Path) -> Path:
+        import json
+        from vidkit.core import validate_bridge_manifest
+        self.calls.append(request)
+        output_dir.mkdir(parents=True, exist_ok=True)
+        w, h, frames, fps = int(request["width"]), int(request["height"]), int(request["frames"]), float(request["fps"])
+        accent = tuple(request["theme_pack"]["theme"]["accent"]) + (200,)
+        for idx in range(frames):
+            im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+            im.putpixel((w // 2, h // 2), accent)
+            im.save(output_dir / f"{idx:06d}.png")
+        manifest = {
+            "schema_version": 1, "renderer": "fake", "component": request["component"],
+            "component_version": request["component_version"], "fps": fps, "width": w, "height": h,
+            "frame_index_base": 0, "frames": frames, "duration_seconds": frames / fps,
+            "alpha": request["alpha"], "color_space": "srgb_bt709",
+            "assets": request.get("assets_meta", []),
+            "layout_boxes": request.get("layout_boxes") or [{"id": "legend", "role": "legend", "box": [0.68, 0.65, 0.96, 0.92]}],
+        }
+        validate_bridge_manifest(manifest)
+        (output_dir / "bridge-manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+        return output_dir
+
+    def render_still(self, request: dict, output_path: Path, frame: int = 0) -> Path:
+        self.stills.append((request, frame))
+        output_path.parent.mkdir(parents=True, exist_ok=True)
+        Image.new("RGBA", (int(request["width"]), int(request["height"])), (10, 20, 30, 255)).save(output_path)
+        return output_path

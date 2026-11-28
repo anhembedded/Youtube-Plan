@@ -68,9 +68,14 @@ class TextOverlapRule(LintRule):
     def _check_maps(self, maps, shown, t: float, size: tuple[int, int], found: list[Finding], seen: set) -> None:
         for m in maps:
             if m.start <= t < m.end:
+                is_fx17 = getattr(m.layer, "fx_id", None) == "FX-17"
                 for label_name, mr in self._map_rects(m.layer, t - m.origin, self._ctx, size):
+                    if is_fx17 and self._band is not None and mr.intersects(self._band) and ("map-band", id(m.layer), label_name) not in seen:
+                        seen.add(("map-band", id(m.layer), label_name))
+                        found.append(Finding(self.code, f"map label {label_name!r} covers the subtitle band", m.scene, t))
                     for i, tr in shown:
-                        if i.scene == m.scene and getattr(i.layer, "fx_id", None) != "FX-14" and mr.intersects(tr) and ("map", id(m.layer), label_name, id(i.layer)) not in seen:
+                        allow_fx14 = is_fx17 or getattr(i.layer, "fx_id", None) != "FX-14"
+                        if i.scene == m.scene and allow_fx14 and mr.intersects(tr) and ("map", id(m.layer), label_name, id(i.layer)) not in seen:
                             seen.add(("map", id(m.layer), label_name, id(i.layer)))
                             found.append(Finding(self.code, f"map label {label_name!r} and {i.layer.text!r} overlap", i.scene, t))
 
