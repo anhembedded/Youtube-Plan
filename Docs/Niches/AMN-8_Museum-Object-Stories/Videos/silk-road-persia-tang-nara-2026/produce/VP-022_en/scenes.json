@@ -3047,7 +3047,11 @@
               "say": "We cannot trace"
             }
           ],
-          "source_y": 0.955
+          "source_y": 0.042,
+          "source_column": [
+            0.56,
+            0.94
+          ]
         },
         {
           "fx": "FX-02",
@@ -3145,7 +3149,11 @@
             },
             "end"
           ],
-          "source_y": 0.955
+          "source_y": 0.042,
+          "source_column": [
+            0.56,
+            0.94
+          ]
         }
       ],
       "subtitle": {
