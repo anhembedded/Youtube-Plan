@@ -109,6 +109,7 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 | VK-53 | `TestScaffolder`, `TestVideoNewCommand` |
 | VK-31 | `TestBuildManifest`, `TestManifestEdges`, `TestVideoCheckManifest` (manifest); `TestVideoMake` (thứ tự các bước, dừng ở bước hỏng, hàng `FLAG`, phụ đề được manifest bảo chứng không làm lại; dựng và đo được thay bằng giả, bản chạy thật là lần chạy tay trên `VP-001`) |
 | VK-52 | tích hợp: dự án video 07 đủ, id duy nhất và có trong mục lục |
+| VK-91, VK-92 | `resolve_project_motions`, `serialize_pack_tokens`, `LazyMotionFootageClip`, `video-frame` `still_only` | `TestMotionBridgeInProjectBuild` (`test_motion_bridge.py`), `test_remotion_historical_map.py` |
 
 ## 9. Chuyển từ mã hiện nay
 | Mã cũ | Nay | Ghi chú |

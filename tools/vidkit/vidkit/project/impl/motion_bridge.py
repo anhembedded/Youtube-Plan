@@ -7,6 +7,7 @@ from pathlib import Path
 
 from vidkit.audio import SceneSpan
 from vidkit.core import MotionCache, VidkitError
+from vidkit.media import LazyMotionFootageClip
 
 from ..contracts.video_builder import MomentResolver
 from ..models.niche_pack import NichePack
@@ -14,7 +15,7 @@ from ..models.scene_model import SceneFileSpec
 from ..models.video_project import VideoProject
 from .repo_root import find_repo_root
 
-__all__ = ["MAP_MOTION_COMPONENTS", "resolve_project_motions", "serialize_pack_tokens"]
+__all__ = ["MAP_MOTION_COMPONENTS", "open_motion_clip", "resolve_project_motions", "serialize_pack_tokens"]
 
 MAP_MOTION_COMPONENTS = ("HistoricalMap", "TerrainMap")
 ALLOWED_MOTION_KEYS = ("component", "alpha", "seconds", "props", "assets")
@@ -86,10 +87,17 @@ def _clamp_box(x0: float, y0: float, x1: float, y1: float) -> list[float]:
     return [round(cx0, 4), round(cy0, 4), round(max(cx0 + 0.01, min(0.995, x1)), 4), round(max(cy0 + 0.01, min(0.995, y1)), 4)]
 
 
+def _loc_text(val: object, lang: str) -> str:
+    if isinstance(val, dict):
+        short = lang.lower().split("-")[0]
+        return str(val.get(lang) or val.get(short) or val.get("en") or next(iter(val.values()), ""))
+    return str(val or "")
+
+
 def _compute_map_boxes(props: dict, w: int, h: int, lang: str) -> list[dict]:
     lb = props.get("legendBox", [0.695, 0.685, 0.966, 0.895])
     boxes = [
-        {"id": "title_cartouche", "role": "title", "box": _clamp_box(0.055, 0.048, 0.395, 0.215)},
+        {"id": "title_cartouche", "role": "title", "box": _clamp_box(0.036, 0.048, 0.375, 0.215)},
         {"id": "compass_scale", "role": "ornament", "box": _clamp_box(0.825, 0.052, 0.968, 0.125)},
         {"id": "legend_box", "role": "legend", "box": _clamp_box(*lb)},
     ]
@@ -106,11 +114,10 @@ def _compute_map_boxes(props: dict, w: int, h: int, lang: str) -> list[dict]:
         px, py = (px - w * 0.54) * zoom + w * 0.54, (py - h * 0.48) * zoom + h * 0.48
         ox, oy = s.get("labelOffset", [0, -34])
         cx, ly = px + ox * k, py + oy * k
-        raw = s["name"]
-        label = raw.get(lang, raw.get("en", "")) if isinstance(raw, dict) else str(raw)
-        hw = max(62.0, len(label) * 7.2) * k
+        hw = max(62.0, len(_loc_text(s["name"], lang)) * 7.2) * k
         x0 = cx if s.get("align") == "left" else (cx - 2 * hw if s.get("align") == "right" else cx - hw)
-        note_lines = 2 if s.get("note") else 0
+        note_text = _loc_text(s.get("note"), lang)
+        note_lines = len(note_text.split("\n")) if note_text else 0
         bot = ly + (24 + (20 if s.get("subname") else 0) + note_lines * 18) * k
         boxes.append({"id": f"stop_{s.get('id', len(boxes))}", "role": "label", "box": _clamp_box(x0 / w, (ly - 20 * k) / h, (x0 + 2 * hw) / w, bot / h)})
     return boxes
@@ -142,11 +149,27 @@ def _resource_info(project: VideoProject, pack: NichePack) -> tuple[dict[str, st
     return dirs, files
 
 
+def open_motion_clip(va: str, start: float, seconds: float, scope) -> LazyMotionFootageClip:
+    """Create a LazyMotionFootageClip slice for `motions[va]` (`start` to `start + seconds`).
+
+    >>> open_motion_clip.__name__
+    'open_motion_clip'
+    """
+    req = scope.motions[va]
+    first_idx = int(round(start * req["fps"]))
+    count = max(1, min(req["frames"] - first_idx, int(round((seconds + 1.0 / scope.fps) * req["fps"]))))
+    return LazyMotionFootageClip(scope.motion_cache, req, first_idx, count)
+
+
 def resolve_project_motions(
     spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
     resolver: MomentResolver, pack: NichePack, motion_cache: MotionCache | None, file: str,
 ) -> dict[str, dict]:
-    """Validate `spec.motions` fail-fast and build deterministic request payloads (lazy PNG rendering, VK-91)."""
+    """Validate `spec.motions` fail-fast and build deterministic request payloads (lazy PNG rendering, VK-91).
+
+    >>> resolve_project_motions(SceneFileSpec(), None, {}, None, NichePack("N"), None, "scenes.json")
+    {}
+    """
     if not spec.motions:
         return {}
     if motion_cache is None:

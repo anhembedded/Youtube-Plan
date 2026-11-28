@@ -6,7 +6,6 @@ from typing import Any
 
 from vidkit.core import DictRegistry, MapSource, Registry, Theme, VidkitError
 from vidkit.fx import (ArtilleryFlash, BareCardPainter, CardPainter, DarkMapStyle, DetailGrid, DocumentHighlight, EditorialCardPainter, FootageLayer, GridCell, HighlightMark, Timeline, ImageLayer, InfoCard, LabelCardPainter, LabelCardStyle, Loupe, MapJourney, MapPlate, MapStyle, MicroPush, PanelCardPainter, PanelCardStyle, PanTiltReveal, PaperMapStyle, QuestionCard, RidgeSnapper, RulerTimeline, ScaleBracket, SplitCompare, Spotlight, Track, TrackAnimation, TwoLayerCard)
-from vidkit.media import LazyMotionFootageClip
 from vidkit.scene import Layer
 
 from ..contracts.video_builder import LayerFactory
@@ -20,6 +19,7 @@ from .entry_source_lines import paired_sources
 from .gap_factories import CellGridFactory, EditorialTitleFactory, NightGradeFactory, SonarRingsFactory, options_of
 from .plate_options import map_style_named, plate_options
 from .factory_helpers import box_of, highlight_mark, lookup, need, span_of, two_of
+from .motion_bridge import open_motion_clip
 from .scene_file_reader import parse_layer_spec
 
 __all__ = ["ArtilleryFlashFactory", "BracketFactory", "CardFactory", "DatelineFactory", "DocumentHighlightFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "MiniMapFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
@@ -228,22 +228,14 @@ class FootageFactory(LayerFactory):
         va = spec.clip
         if not va:
             raise VidkitError("the FX-17 entry has no `clip`", scene=scope.name, fix="add `clip` to the entry")
-        if va not in scope.clips and va not in scope.motions:
+        if (va not in scope.clips and va not in scope.motions) or scope.fps is None or (va in scope.clips and scope.footage is None):
             raise VidkitError(f"the FX-17 entry names the clip {va}, which `clips` of the scene file does not list", scene=scope.name,
                               fix='add "clips": {"%s": "../clips/<file>.mp4"} to the scene file, relative to the images folder' % va)
-        if scope.fps is None or (va in scope.clips and scope.footage is None):
-            raise VidkitError(f"the FX-17 entry names the clip {va}, but footage source is missing", scene=scope.name, fix="wire FootageSource in compose_video")
         span, speed = span_of(spec, scope), spec.speed
         seconds, start = (span[1] - span[0]) * speed, spec.from_sec
         if seconds <= 0 or start < 0:
             raise VidkitError(f"the FX-17 entry plays {seconds:g} s from {start:g} s", scene=scope.name, fix="use a `span` that ends after it starts, a `speed` above 0 and a `from` of 0 or more")
-        if va in scope.motions:
-            req = scope.motions[va]
-            first_idx = int(round(start * req["fps"]))
-            count = max(1, min(req["frames"] - first_idx, int(round((seconds + 1.0 / scope.fps) * req["fps"]))))
-            clip = LazyMotionFootageClip(scope.motion_cache, req, first_idx, count)
-        else:
-            clip = scope.footage.open(scope.clips[va], start, seconds + 1.0 / scope.fps, float(scope.fps))
+        clip = open_motion_clip(va, start, seconds, scope) if va in scope.motions else scope.footage.open(scope.clips[va], start, seconds + 1.0 / scope.fps, float(scope.fps))
         have = clip.frames / clip.fps
         if have < seconds - 1.0 / scope.fps - 1e-6:
             raise VidkitError(f"the FX-17 entry plays {seconds:.2f} s of {va} from {start:g} s but the clip has only {have:.2f} s from there", scene=scope.name,

@@ -57,7 +57,9 @@ class TestMotionBridgeInProjectBuild(unittest.TestCase):
             data["scenes"][0]["layers"] = [
                 {"fx": "FX-17", "clip": "VA-M1", "transparent": True, "fit": "contain", "source": "Natural Earth PD", "map": {"layers": ["land"], "names": ["Samarkand", "Nara"]}, "span": [0.0, 2.0]}
             ]
-            project = make_project(root / "ok", data)
+            ok_dir = root / "ok"
+            ok_dir.mkdir(parents=True, exist_ok=True)
+            project = make_project(ok_dir, data)
             (root / "ok" / "images").mkdir(parents=True, exist_ok=True)
             built = _make_builder(root, renderer, pack).build(project)
             fls = [p.layer for p in built.scene.placed_layers() if isinstance(p.layer, FootageLayer)]

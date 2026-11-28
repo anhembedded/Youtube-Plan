@@ -59,7 +59,7 @@ flowchart LR
 | `Linter` (cổng), `RuleLinter(rules)` | `run(scene)` | chạy mọi quy tắc theo thứ tự, nối các phát hiện | — |
 | `StillnessRule(max_seconds, ignore_from=None)` | `check` | báo mỗi khoảng dài hơn `max_seconds` (khoảng đúng bằng ngưỡng không bị báo, dung sai 1e-6 giây cho sai số số thực; khoảng bị cắt ở độ dài video; lớp có khoảng hiện rỗng không tính là chuyển động) không lớp nào đang hiện **khai** chuyển động; lớp `known = False` tính như đang chuyển động (và bị `UnknownLayerRule` cảnh báo); không báo sau `ignore_from` (thẻ cuối chủ ý đứng yên) | `ValueError` khi `max_seconds <= 0` |
 | `SourceLineRule` | `check` | mỗi lớp ảnh phải có `source` khác rỗng và một lớp `source_line` cùng cảnh, cùng chữ, phủ hết khoảng hiện của ảnh; thấy cả lớp trong cảnh nối tiếp | — |
-| `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây **và tại lúc mỗi chữ xuất hiện** (nên chữ ngắn không bị sót), `bounds` của các lớp chữ, nhãn/thẻ bản đồ `MapPlate.label_rects` (`VK-88`, D-154) và dòng nguồn đang hiện không được giao nhau, không giao `band` (dải phụ đề, điểm ảnh khung; hai cạnh chỉ chạm nhau không tính); mỗi cặp báo một lần ở **giây lấy mẫu đầu tiên thấy chồng** (không phải giây chồng bắt đầu chính xác) | `ValueError` khi `step <= 0` |
+| `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây **và tại lúc mỗi chữ xuất hiện** (nên chữ ngắn không bị sót), `bounds` của các lớp chữ, nhãn/thẻ bản đồ `MapPlate.label_rects` (`VK-88`, D-154), hộp `FootageLayer.text_rects` (`layout_boxes`, VK-91 — kiểm cả va chạm với phụ đề `FX-14` và `band`), và dòng nguồn đang hiện không được giao nhau; mỗi cặp báo một lần ở **giây lấy mẫu đầu tiên thấy chồng** | `ValueError` khi `step <= 0` |
 | `TransitionFloorRule(floor)` | `check` | mỗi `Join` **có chồng khung (`frames` ≥ 1)** mà chuyển cảnh khai `min_luma` dưới `floor` là một phát hiện (kênh giữ trên 26 của 255; độ sáng tính theo trọng số 0,299/0,587/0,114; cắt cứng thì không có chuyển cảnh để kiểm; **chuỗi lồng trong chuỗi chưa được duyệt**, chỉ các `Join` của cảnh ngoài; khung tối nhất thực tế của một chuyển cảnh N khung sáng hơn sàn vì không có khung nào đúng `u = 0,5`, nên quy tắc thận trọng) | — |
 | `UnknownLayerRule` | `check` | mỗi lớp `known = False` là một cảnh báo | — |
 | `FootageFitRule(required_fit='contain')` | `check` | kiểm từng lớp `FX-17` dùng đúng chế độ `fit` của gói ngách; lệch chế độ trả `Finding` mức `warning` để tương thích gói cũ | — |
@@ -99,6 +99,7 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 | VK-16 | `SourceLineRule` | hai ca nguồn |
 | VK-28 | cả bộ quy tắc, `RuleLinter` | `test_the_linter_joins_the_findings_of_all_rules` và các ca trên |
 | VK-84 | `FootageFitRule` | `TestFootageFitRule` (`test_lint_rules.py`), `lint_rules` (`test_niche_pack.py`) |
+| VK-91 | `TextOverlapRule` vs `FX-14` & `layout_boxes`, `MapContentRule` | `test_text_overlap_rule_catches_fx14_subtitles_band_and_dateline_against_layout_boxes` (`test_footage_rgba_and_boxes.py`) |
 
 ## 9. Chuyển từ mã hiện nay
 | Mã hiện nay | Đích trong `qa` | Giữ, tránh |

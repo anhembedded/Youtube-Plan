@@ -31,7 +31,7 @@ Lấy từ đặc tả; mỗi dòng nói thiết kế đáp ứng bằng cách n
 - Bản đồ theo D-022; dòng nguồn trên mọi ảnh theo CH-9 mục 7.
 
 ## 3. Bối cảnh
-Người dùng là trợ lý dựng video theo yêu cầu của owner; owner xem file và đăng bài. Vào: kịch bản (`S2_*.md`), giọng, ảnh, tiếng động, hồ sơ ngách. Ra: tệp `.mp4` (không vào Git), manifest, tờ ghép từng giây, báo cáo kiểm. Bên ngoài duy nhất mà bộ công cụ gọi là ffmpeg và ffprobe.
+Người dùng là trợ lý dựng video theo yêu cầu của owner; owner xem file và đăng bài. Vào: kịch bản (`S2_*.md`), giọng, ảnh, tiếng động, hồ sơ ngách. Ra: tệp `.mp4` (không vào Git), manifest, tờ ghép từng giây, báo cáo kiểm. Công cụ ngoài mà bộ công cụ gọi là `ffmpeg`/`ffprobe` (âm thanh, mã hóa, cắt `.mp4`), cùng tùy chọn `node`/Remotion nội bộ (`tools/vidkit/remotion/`, `VK-91`, `VK-92`) khi cảnh khai mục `motions`.
 
 ## 4. Khối xây dựng
 
@@ -156,7 +156,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | M5 | chuyển video 06, tài liệu | Gỡ `render_lib.py` |
 
 ## 11. Phủ yêu cầu
-Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12, 67; `scene` VK-10; `fx` VK-11, 13 đến 15, 60, 63, 66, 69, 70, 71; `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20, 68; `audio` VK-21 đến 25, 64, 65; `media` VK-34; `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42; `niche` VK-17 (chính sách bản đồ), 36 đến 39; `project` VK-30, 31, 35, 51, 52; chung VK-40, 41, 43 đến 48 (quy tắc mã và test, xem [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md); VK-40 kiểm bằng `test_public_api_has_docstring_with_example_and_all_examples_run`, VK-41 và VK-45 bằng `test_scaffold.py`, VK-46 bằng `test_traceability.py`).
+Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12, 67, 91 (`MotionRenderer`, `MotionCache`, `validate_bridge_manifest`); `scene` VK-10; `fx` VK-11, 13 đến 15, 60, 63, 66, 69, 70, 71, 91 (`FootageLayer` `RGBA` & `text_rects`); `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20, 68; `audio` VK-21 đến 25, 64, 65; `media` VK-34, 91, 92 (`SequenceFootageClip`, `ContentAddressedMotionCache`, `LazyMotionFootageClip`, `RemotionMotionRenderer`); `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42, 91 (`TextOverlapRule` vs `FX-14` & `layout_boxes`); `niche` VK-17 (chính sách bản đồ), 36 đến 39; `project` VK-30, 31, 35, 51, 52, 91 (`motions` & kiểm sớm); chung VK-40, 41, 43 đến 48 (quy tắc mã và test, xem [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md); VK-40 kiểm bằng `test_public_api_has_docstring_with_example_and_all_examples_run`, VK-41 và VK-45 bằng `test_scaffold.py`, VK-46 bằng `test_traceability.py`).
 
 ## 12. Chờ và tiếp theo
 - **Chờ:** owner xem SAD; nếu muốn đổi hướng (ví dụ quay lại phương án A cho nhanh), nói để tôi ghi quyết định mới thay D-068.

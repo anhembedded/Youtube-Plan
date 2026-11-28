@@ -78,13 +78,7 @@ class ContentAddressedMotionCache(MotionCache):
         full["layout_boxes"] = list(request.get("layout_boxes", ()))
         return full, digest
 
-    def resolve_sequence(self, request: dict) -> Path:
-        full, digest = self._enrich_and_hash(request)
-        self._cache.mkdir(parents=True, exist_ok=True)
-        folder = self._cache / f"{full['component']}_{digest[:16]}"
-        if (folder / DONE).is_file() and (folder / MANIFEST).is_file():
-            (folder / LAST_USED).write_text(str(time.time_ns()), encoding="utf-8")
-            return folder
+    def _render_into_folder(self, full: dict, digest: str, folder: Path) -> None:
         work = folder.with_name(f"{folder.name}.tmp{os.getpid()}")
         shutil.rmtree(work, ignore_errors=True)
         work.mkdir(parents=True, exist_ok=True)
@@ -95,11 +89,40 @@ class ContentAddressedMotionCache(MotionCache):
                 raise MediaError(f"renderer wrote {manifest['frames']} frames, expected {full['frames']}", file=str(work), fix="check renderer frame range")
             (work / DONE).write_text(f"{digest}\n", encoding="utf-8")
             (work / LAST_USED).write_text(str(time.time_ns()), encoding="utf-8")
-            shutil.rmtree(folder, ignore_errors=True)
-            os.replace(work, folder)
+            if (folder / DONE).is_file():
+                shutil.rmtree(work, ignore_errors=True)
+            else:
+                shutil.rmtree(folder, ignore_errors=True)
+                os.replace(work, folder)
         except Exception:
             shutil.rmtree(work, ignore_errors=True)
             raise
+
+    def resolve_sequence(self, request: dict) -> Path:
+        full, digest = self._enrich_and_hash(request)
+        self._cache.mkdir(parents=True, exist_ok=True)
+        folder = self._cache / f"{full['component']}_{digest[:16]}"
+        if (folder / DONE).is_file() and (folder / MANIFEST).is_file():
+            (folder / LAST_USED).write_text(str(time.time_ns()), encoding="utf-8")
+            return folder
+        lock = folder.with_name(f"{folder.name}.lock")
+        while True:
+            try:
+                fd = os.open(str(lock), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                os.close(fd)
+                break
+            except FileExistsError:
+                if (folder / DONE).is_file() and (folder / MANIFEST).is_file():
+                    return folder
+                if time.time() - lock.stat().st_mtime > 600:
+                    lock.unlink(missing_ok=True)
+                time.sleep(0.25)
+        try:
+            if not ((folder / DONE).is_file() and (folder / MANIFEST).is_file()):
+                self._render_into_folder(full, digest, folder)
+            (folder / LAST_USED).write_text(str(time.time_ns()), encoding="utf-8")
+        finally:
+            lock.unlink(missing_ok=True)
         if self._auto_prune > 0:
             self.prune(max_entries=self._auto_prune)
         return folder

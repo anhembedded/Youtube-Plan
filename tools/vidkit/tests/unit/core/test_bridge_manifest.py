@@ -34,6 +34,8 @@ class TestBridgeManifestValidation(unittest.TestCase):
             {**good, "frame_index_base": 1},
             {**good, "alpha": "premultiplied"},
             {**good, "color_space": "rec2020"},
+            {**good, "width": "bad"},
+            {**good, "fps": "NaN_text"},
             {**good, "width": 0},
             {**good, "frames": 0},
             {**good, "duration_seconds": 99.0},

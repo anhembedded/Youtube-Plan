@@ -94,8 +94,11 @@ classDiagram
   class CameraFactory { <<abstract>> }
   class ImageSampler { <<abstract>> }
   class FootageSource { <<abstract>> open(path, start, seconds, fps) }
-  class FootageClip { <<abstract>> frame(index) }
+  class FootageClip { <<abstract>> frame(index) layout_boxes() }
+  class MotionRenderer { <<abstract>> render_sequence() render_still() }
+  class MotionCache { <<abstract>> resolve_sequence() resolve_still() prune() }
   FootageSource --> FootageClip
+  MotionCache --> MotionRenderer
   class FrameBlender { <<abstract>> }
   class Registry { <<abstract>> }
   Transform <|-- Affine

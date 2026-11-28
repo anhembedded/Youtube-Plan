@@ -101,7 +101,7 @@ class TestContentAddressedMotionCache(unittest.TestCase):
             asset.write_text('{"type":"FeatureCollection","features":[1]}', encoding="utf-8")
             after_asset = cache.resolve_sequence(req)
             self.assertNotEqual(after_font, after_asset)
-            self.assertEqual(cache.prune(max_entries=1), 1)
+            self.assertEqual(cache.prune(max_entries=1), 2)
             self.assertTrue(after_asset.is_dir())
 
     def test_lazy_motion_clip_defers_render_until_frame_drawn_and_honors_still_only(self) -> None:

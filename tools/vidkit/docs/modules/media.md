@@ -6,7 +6,7 @@
 - **Việc của mô-đun:** chỗ duy nhất chạy `ffmpeg` và `ffprobe` (AD-4): mã hóa khung RGB thành video theo hồ sơ chất lượng (`FfmpegEncoder`, `EncodeProfile`, `FfmpegCommandBuilder`) và đo thông tin tệp (`FfprobeProbe`, `FfmpegInfoProbe`, `FallbackProbe`).
 - **Không làm:** quyết định dựng khung nào hay chọn hồ sơ nào (`render`, `project`); kiểm kết quả (`qa`); xử lý âm thanh (`audio`).
 - **Phụ thuộc:** `core` (qua gói gốc), `render` (nhập `Encoder` để cài đặt), `qa` (nhập `MediaProbe` để cài đặt); thư viện chuẩn. Chỉ `project` nhập `media` (gốc ghép nối).
-- **Yêu cầu phục vụ:** VK-03, VK-32 (phần mức chất lượng), VK-34, VK-42, VK-51; theo D-028, D-067, D-072, D-073.
+- **Yêu cầu phục vụ:** VK-03, VK-32 (phần mức chất lượng), VK-34, VK-42, VK-51, VK-91, VK-92; theo D-028, D-067, D-072, D-073, D-171.
 - **Giới hạn:** chưa có tiến độ từng bước và dựng song song (VK-32 phần còn lại, thuộc `render`); mỗi tệp tối đa 400 dòng, mỗi hàm 40 dòng.
 - **Xong khi:** mọi hợp đồng có test bốn tầng; đường dẫn Windows và Linux cùng đúng (VK-34), owner chạy lại trên Windows ở EPIC-009L.
 - **Chờ:** rà soát độc lập chung của M, N, O; owner xem ở EPIC-009L.
@@ -27,9 +27,16 @@ classDiagram
   class MediaProbe { <<abstract, qa>> facts(path) }
   class CommandBuilder { <<abstract>> build(executable, composition, audio, out, profile) }
   class FootageSource { <<abstract, core>> open(path, start, seconds, fps) }
-  class FootageClip { <<abstract, core>> frame(index) }
+  class FootageClip { <<abstract, core>> frame(index) layout_boxes() }
+  class MotionRenderer { <<abstract, core>> render_sequence() render_still() }
+  class MotionCache { <<abstract, core>> resolve_sequence() resolve_still() prune() }
   FootageSource <|-- FfmpegFootageSource
   FootageClip <|-- SequenceFootageClip
+  FootageClip <|-- LazyMotionFootageClip
+  MotionCache <|-- ContentAddressedMotionCache
+  MotionRenderer <|-- RemotionMotionRenderer
+  ContentAddressedMotionCache --> MotionRenderer
+  LazyMotionFootageClip --> MotionCache
   FfmpegFootageSource --> SequenceFootageClip
   Encoder <|-- FfmpegEncoder
   CommandBuilder <|-- FfmpegCommandBuilder
@@ -111,6 +118,7 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 | VK-34 | 3.2 | `test_paths_are_written_with_forward_slashes` (trên Linux; Windows chưa chạy) |
 | VK-42 | 3.2 `FfmpegEncoder` | các ca tích hợp ở mục 7 |
 | VK-51 | 3.2 `FallbackProbe` | ba ca module ở mục 7 |
+| VK-91, VK-92 | `ContentAddressedMotionCache`, `LazyMotionFootageClip`, `RemotionMotionRenderer` | `test_motion_cache_and_sequence.py` (module), `test_remotion_historical_map.py` (tích hợp) |
 
 ## 9. Chuyển từ mã hiện nay
 | Mã hiện nay (`render_lib.py`) | Đích trong `media` | Giữ, tránh |
@@ -132,3 +140,4 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 | — | chưa có | — | gộp với rà soát chung của M, N, O (D-070) |
 | 2026-11-13 | Agent mới, cùng loại mô hình, ngữ cảnh riêng (D-082); nhóm V, W của mốc 5; 12 đột biến (6 bị bắt, 6 không) | Không chặn; test đoạn cắt tiếng chỉ kiểm độ dài | Đã sửa: test nội dung đoạn cắt (cắt từ đúng giây) ở tầng module và tầng integration; xem EPIC-009W, Notes |
 | 2026-11-15 | Rà soát độc lập EPIC-014D (D-070, D-116): đa phần cứng mã hóa (NVENC/AMF/QSV) và dò tìm 1 khung | 0 chặn, 1 cần sửa (đường lùi CPU khi thiếu GPU trên Linux/CI); đã bổ sung `ProbingEncoderChooser` tự động lùi về `libx264` | Đạt; test tích hợp và test hợp đồng phủ đầy đủ |
+| 2026-11-28 | Rà soát độc lập PRO-009 Phase 1A (`D-171`, `VK-91`, `VK-92`, 2 lượt, ngữ cảnh độc lập): cầu nối PNG Sequence RGBA, `ContentAddressedMotionCache`, `LazyMotionFootageClip`, `RemotionMotionRenderer`, `HistoricalMap` & bản dựng `AMN-8 SC-2` | Lượt 1: 6 chặn, 6 cần sửa, 4 nhỏ (đồng bộ hợp đồng cầu nối, tách `core`/`media`/`project`, atomic lock & `resolve_still()`, kiểm đè phụ đề `FX-14`, dùng token `pack.json`). Lượt 2: 0 chặn, 3 cần sửa (`[NF-1]` hàm Remotion `> 40` dòng, `[NF-2]` hai màu shadow/divider trong `MapLegendCard`, `[NF-3]` đồng bộ đếm dòng `note` giữa Python/MJS), 4 nhỏ (`[M-3]` bọc lỗi kiểu số, `[M-4]` thuật ngữ `PRO-009`/`media.md`) — đã sửa toàn bộ `[NF-1]..[NF-3]`, `[M-3]`, `[M-4]` | Đạt (0 chặn); `check_docs.py` (296 unit, 644 module, 44 integration), `tsc`, `VP-022_en --lint-only` và kiểm tra thị giác `1080p`/`360p` `EN/VI/RGBA` đều xanh |
