@@ -90,7 +90,72 @@ export interface HistoricalMapProps {
   cameraPush?: number;
 }
 
-export interface BridgeInputProps {
+export interface ArtifactHeroProps {
+  topCredit?: LocalizedText;
+  topTag: LocalizedText;
+  eyebrow: LocalizedText;
+  title: LocalizedText;
+  subtitle?: LocalizedText;
+  specLines: LocalizedText[];
+  imageAsset: string;
+  backdrop?: string;
+  cameraPush?: number;
+}
+
+export interface ComparisonSideSpec {
+  eyebrow: LocalizedText;
+  title: LocalizedText;
+  catalog: LocalizedText;
+  imageAsset: string;
+}
+
+export interface TwoObjectComparisonProps {
+  variant?: "C1" | "C2" | "C3";
+  topTag: LocalizedText;
+  title: LocalizedText;
+  ornament?: string;
+  left: ComparisonSideSpec;
+  right: ComparisonSideSpec;
+  conclusion?: LocalizedText;
+  footer?: LocalizedText;
+  backdrop?: string;
+}
+
+export interface ArchivalPlateItemSpec {
+  title: LocalizedText;
+  subtitle: LocalizedText;
+  imageAsset: string;
+}
+
+export interface ArchivalPairedPlatesProps {
+  variant?: "B1" | "B2" | "B3";
+  topTag: LocalizedText;
+  title: LocalizedText;
+  subtitle?: LocalizedText;
+  left: ArchivalPlateItemSpec;
+  right: ArchivalPlateItemSpec;
+  sourcePill: LocalizedText;
+  backdrop?: string;
+}
+
+export interface TimelineItemSpec {
+  dateBadge: LocalizedText;
+  heading: LocalizedText;
+  detail: LocalizedText;
+}
+
+export interface TimelineEventCardProps {
+  variant?: "A1" | "A2" | "A3";
+  eyebrow: LocalizedText;
+  title: LocalizedText;
+  items: TimelineItemSpec[];
+  statValue: LocalizedText;
+  statLabel: LocalizedText;
+  backdrop?: string;
+  highlightBrush?: string;
+}
+
+export interface BridgeInputProps<P = HistoricalMapProps> {
   schemaVersion: 1;
   component: string;
   componentVersion: string;
@@ -102,9 +167,9 @@ export interface BridgeInputProps {
   lang: string;
   assetBaseUrl: string;
   themePack: NicheThemePack;
-  props: HistoricalMapProps;
+  props: P;
 }
 
-export function validateBridgeInput(raw: unknown): BridgeInputProps {
-  return validateRawBridge(raw) as BridgeInputProps;
+export function validateBridgeInput<P = HistoricalMapProps>(raw: unknown): BridgeInputProps<P> {
+  return validateRawBridge(raw) as BridgeInputProps<P>;
 }

@@ -183,15 +183,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-28a",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31a_sc1_hero",
+          "fit": "contain",
           "source": "Real museum photograph · The Cleveland Museum of Art (1949.158 · CC0)",
+          "source_y": 0.955,
           "span": [
             0.0,
             {
@@ -1078,11 +1074,11 @@
           ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc7",
-          "picture": "VA-29b",
+          "fx": "FX-17",
+          "clip": "VA-31b_sc7_comp",
+          "fit": "contain",
           "source": "Comparative · Cleveland Museum of Art (1961.200) | The Met (63.152 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             {
               "say": "Trade networks"
@@ -2686,15 +2682,11 @@
           ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c2",
-          "picture": "VA-21e",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31c_sc19_shosoin",
+          "fit": "contain",
           "source": "Historical dedication · 756 CE Todaiji Great Buddha (Shosoin)",
+          "source_y": 0.955,
           "span": [
             {
               "say": "In seven fifty-six"
@@ -2702,26 +2694,20 @@
             {
               "say": "Alongside royal"
             }
-          ],
-          "source_y": 0.955
+          ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c3",
-          "picture": "VA-27b",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31d_sc19_kugo",
+          "fit": "contain",
           "source": "Shoso-in Kugo (Meiji-era restored replicas · Tokyo Imperial Museum 1900, PD)",
+          "source_y": 0.955,
           "span": [
             {
               "say": "Alongside royal"
             },
             "end"
-          ],
-          "source_y": 0.955
+          ]
         }
       ],
       "subtitle": {
@@ -3297,9 +3283,19 @@
       "component": "HistoricalMap",
       "alpha": "opaque",
       "props": {
-        "window": [37.5, 146.5, 9.5, 59.6],
+        "window": [
+          37.5,
+          146.5,
+          9.5,
+          59.6
+        ],
         "cameraPush": 0.042,
-        "legendBox": [0.735, 0.638, 0.968, 0.848],
+        "legendBox": [
+          0.735,
+          0.638,
+          0.968,
+          0.848
+        ],
         "title": {
           "en": "A Multi-Stage Relay\nAcross Asia",
           "vi": "Hành Trình Tiếp Sức\nXuyên Á Châu"
@@ -3309,11 +3305,41 @@
           "vi": "Hoa văn và kỹ nghệ truyền qua các trạm giao thương đan xen — từ Ba Tư, băng qua Trung Á và nhà Đường đến Nhật Bản."
         },
         "zones": [
-          {"id": "z_sogdiana", "lon": 66.98, "lat": 39.65, "radiusDeg": 7.4, "revealAt": 0.12},
-          {"id": "z_dunhuang", "lon": 94.66, "lat": 40.14, "radiusDeg": 6.8, "revealAt": 0.28},
-          {"id": "z_changan", "lon": 108.94, "lat": 34.27, "radiusDeg": 6.6, "revealAt": 0.44},
-          {"id": "z_yangzhou", "lon": 119.41, "lat": 32.39, "radiusDeg": 6.0, "revealAt": 0.56},
-          {"id": "z_japan", "lon": 132.8, "lat": 34.1, "radiusDeg": 5.8, "revealAt": 0.68}
+          {
+            "id": "z_sogdiana",
+            "lon": 66.98,
+            "lat": 39.65,
+            "radiusDeg": 7.4,
+            "revealAt": 0.12
+          },
+          {
+            "id": "z_dunhuang",
+            "lon": 94.66,
+            "lat": 40.14,
+            "radiusDeg": 6.8,
+            "revealAt": 0.28
+          },
+          {
+            "id": "z_changan",
+            "lon": 108.94,
+            "lat": 34.27,
+            "radiusDeg": 6.6,
+            "revealAt": 0.44
+          },
+          {
+            "id": "z_yangzhou",
+            "lon": 119.41,
+            "lat": 32.39,
+            "radiusDeg": 6.0,
+            "revealAt": 0.56
+          },
+          {
+            "id": "z_japan",
+            "lon": 132.8,
+            "lat": 34.1,
+            "radiusDeg": 5.8,
+            "revealAt": 0.68
+          }
         ],
         "routes": [
           {
@@ -3321,11 +3347,52 @@
             "tier": "dark",
             "startAt": 0.04,
             "endAt": 0.84,
-            "arrows": [0.30, 0.60, 0.88],
+            "arrows": [
+              0.3,
+              0.6,
+              0.88
+            ],
             "points": [
-              [47.13, 34.39], [57.5, 41.8], [66.98, 39.65], [81.5, 44.3],
-              [94.66, 40.14], [103.5, 39.6], [108.94, 34.27], [119.5, 37.2],
-              [126.9, 36.3], [130.40, 33.59]
+              [
+                47.13,
+                34.39
+              ],
+              [
+                57.5,
+                41.8
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                81.5,
+                44.3
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                103.5,
+                39.6
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                119.5,
+                37.2
+              ],
+              [
+                126.9,
+                36.3
+              ],
+              [
+                130.4,
+                33.59
+              ]
             ]
           },
           {
@@ -3333,13 +3400,56 @@
             "tier": "dashed",
             "startAt": 0.06,
             "endAt": 0.82,
-            "arrows": [0.24, 0.56],
+            "arrows": [
+              0.24,
+              0.56
+            ],
             "motif": "camels",
-            "motifProgressRange": [0.30, 0.48],
+            "motifProgressRange": [
+              0.3,
+              0.48
+            ],
             "points": [
-              [47.13, 34.39], [56.5, 32.2], [66.98, 39.65], [82.0, 37.2],
-              [94.66, 40.14], [101.5, 33.8], [108.94, 34.27], [119.41, 32.39],
-              [125.2, 30.2], [130.40, 33.59]
+              [
+                47.13,
+                34.39
+              ],
+              [
+                56.5,
+                32.2
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                82.0,
+                37.2
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                101.5,
+                33.8
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                119.41,
+                32.39
+              ],
+              [
+                125.2,
+                30.2
+              ],
+              [
+                130.4,
+                33.59
+              ]
             ]
           },
           {
@@ -3347,14 +3457,71 @@
             "tier": "gold",
             "startAt": 0.02,
             "endAt": 0.85,
-            "arrows": [0.15, 0.36, 0.58, 0.76, 0.92],
+            "arrows": [
+              0.15,
+              0.36,
+              0.58,
+              0.76,
+              0.92
+            ],
             "motif": "ship",
-            "motifProgressRange": [0.835, 0.875],
+            "motifProgressRange": [
+              0.835,
+              0.875
+            ],
             "points": [
-              [47.13, 34.39], [57.8, 37.0], [66.98, 39.65], [80.5, 40.4],
-              [94.66, 40.14], [102.2, 37.8], [108.94, 34.27], [114.5, 33.4],
-              [119.41, 32.39], [124.8, 30.9], [130.40, 33.59], [133.5, 34.2],
-              [135.81, 34.69]
+              [
+                47.13,
+                34.39
+              ],
+              [
+                57.8,
+                37.0
+              ],
+              [
+                66.98,
+                39.65
+              ],
+              [
+                80.5,
+                40.4
+              ],
+              [
+                94.66,
+                40.14
+              ],
+              [
+                102.2,
+                37.8
+              ],
+              [
+                108.94,
+                34.27
+              ],
+              [
+                114.5,
+                33.4
+              ],
+              [
+                119.41,
+                32.39
+              ],
+              [
+                124.8,
+                30.9
+              ],
+              [
+                130.4,
+                33.59
+              ],
+              [
+                133.5,
+                34.2
+              ],
+              [
+                135.81,
+                34.69
+              ]
             ]
           }
         ],
@@ -3363,55 +3530,112 @@
             "id": "taq_e_bostan",
             "lon": 47.132,
             "lat": 34.388,
-            "name": {"en": "TAQ-E BOSTAN", "vi": "TAQ-E BOSTAN"},
-            "note": {"en": "Royal motifs &\nvisual language", "vi": "Phù điêu hoàng gia &\nngôn ngữ tạo hình"},
-            "labelOffset": [0, 26],
+            "name": {
+              "en": "TAQ-E BOSTAN",
+              "vi": "TAQ-E BOSTAN"
+            },
+            "note": {
+              "en": "Royal motifs &\nvisual language",
+              "vi": "Phù điêu hoàng gia &\nngôn ngữ tạo hình"
+            },
+            "labelOffset": [
+              0,
+              26
+            ],
             "revealAt": 0.02
           },
           {
             "id": "samarkand",
             "lon": 66.975,
             "lat": 39.654,
-            "name": {"en": "SAMARKAND", "vi": "SAMARKAND"},
-            "subname": {"en": "(SOGDIANA)", "vi": "(SOGDIANA)"},
-            "note": {"en": "Cosmopolitan hub\nof craft & trade", "vi": "Đầu mối buôn bán\n& chế tác Trung Á"},
-            "labelOffset": [0, -86],
+            "name": {
+              "en": "SAMARKAND",
+              "vi": "SAMARKAND"
+            },
+            "subname": {
+              "en": "(SOGDIANA)",
+              "vi": "(SOGDIANA)"
+            },
+            "note": {
+              "en": "Cosmopolitan hub\nof craft & trade",
+              "vi": "Đầu mối buôn bán\n& chế tác Trung Á"
+            },
+            "labelOffset": [
+              0,
+              -86
+            ],
             "revealAt": 0.14
           },
           {
             "id": "dunhuang",
             "lon": 94.662,
             "lat": 40.142,
-            "name": {"en": "DUNHUANG", "vi": "ĐÔN HOÀNG"},
-            "note": {"en": "Oasis relay on\nSilk Roads", "vi": "Trạm ốc đảo trên\nCon đường Tơ lụa"},
-            "labelOffset": [0, -68],
-            "revealAt": 0.30
+            "name": {
+              "en": "DUNHUANG",
+              "vi": "ĐÔN HOÀNG"
+            },
+            "note": {
+              "en": "Oasis relay on\nSilk Roads",
+              "vi": "Trạm ốc đảo trên\nCon đường Tơ lụa"
+            },
+            "labelOffset": [
+              0,
+              -68
+            ],
+            "revealAt": 0.3
           },
           {
             "id": "changan",
-            "lon": 108.940,
+            "lon": 108.94,
             "lat": 34.265,
-            "name": {"en": "CHANG'AN", "vi": "TRƯỜNG AN"},
-            "note": {"en": "Imperial capital &\nartistic crossroads", "vi": "Kinh đô nhà Đường &\ngiao điểm nghệ thuật"},
-            "labelOffset": [18, -70],
+            "name": {
+              "en": "CHANG'AN",
+              "vi": "TRƯỜNG AN"
+            },
+            "note": {
+              "en": "Imperial capital &\nartistic crossroads",
+              "vi": "Kinh đô nhà Đường &\ngiao điểm nghệ thuật"
+            },
+            "labelOffset": [
+              18,
+              -70
+            ],
             "revealAt": 0.46
           },
           {
             "id": "yangzhou",
             "lon": 119.413,
             "lat": 32.394,
-            "name": {"en": "YANGZHOU", "vi": "DƯƠNG CHÂU"},
-            "note": {"en": "Major river port\n& trade node", "vi": "Thương cảng lớn\ncửa ngõ ra biển"},
-            "labelOffset": [-10, 28],
+            "name": {
+              "en": "YANGZHOU",
+              "vi": "DƯƠNG CHÂU"
+            },
+            "note": {
+              "en": "Major river port\n& trade node",
+              "vi": "Thương cảng lớn\ncửa ngõ ra biển"
+            },
+            "labelOffset": [
+              -10,
+              28
+            ],
             "revealAt": 0.58
           },
           {
             "id": "kyushu",
             "lon": 130.402,
-            "lat": 33.590,
-            "name": {"en": "KYUSHU", "vi": "KYUSHU"},
-            "note": {"en": "Cultural exchange\nto the islands", "vi": "Cửa ngõ tiếp nhận\nvào quần đảo Nhật"},
-            "labelOffset": [20, 20],
+            "lat": 33.59,
+            "name": {
+              "en": "KYUSHU",
+              "vi": "KYUSHU"
+            },
+            "note": {
+              "en": "Cultural exchange\nto the islands",
+              "vi": "Cửa ngõ tiếp nhận\nvào quần đảo Nhật"
+            },
+            "labelOffset": [
+              20,
+              20
+            ],
             "tone": "sea",
             "revealAt": 0.68
           },
@@ -3419,19 +3643,197 @@
             "id": "nara",
             "lon": 135.805,
             "lat": 34.685,
-            "name": {"en": "NARA", "vi": "NARA"},
-            "note": {"en": "Shōsō-in treasury\n& local works", "vi": "Kho báu Shōsō-in\n& chế tác bản địa"},
-            "labelOffset": [-4, -56],
+            "name": {
+              "en": "NARA",
+              "vi": "NARA"
+            },
+            "note": {
+              "en": "Shōsō-in treasury\n& local works",
+              "vi": "Kho báu Shōsō-in\n& chế tác bản địa"
+            },
+            "labelOffset": [
+              -4,
+              -56
+            ],
             "revealAt": 0.72
           }
         ],
         "regionLabels": [
-          {"id": "reg_iran", "kind": "region", "text": {"en": "IRAN", "vi": "BA TƯ"}, "points": [[49.0, 30.8], [58.5, 29.2]]},
-          {"id": "reg_ca", "kind": "region", "text": {"en": "CENTRAL ASIA", "vi": "TRUNG Á"}, "points": [[72.5, 50.2], [90.5, 50.4]]},
-          {"id": "reg_tang", "kind": "region", "text": {"en": "TANG CHINA", "vi": "NHÀ ĐƯỜNG"}, "points": [[101.5, 28.4], [117.5, 28.2]]},
-          {"id": "sea_pg", "kind": "sea", "text": {"en": "PERSIAN GULF", "vi": "VỊNH BA TƯ"}, "points": [[49.6, 28.4], [56.2, 24.4]]},
-          {"id": "sea_ecs", "kind": "sea", "text": {"en": "EAST CHINA SEA", "vi": "BIỂN HOA ĐÔNG"}, "points": [[124.2, 28.9], [128.6, 29.9]]}
+          {
+            "id": "reg_iran",
+            "kind": "region",
+            "text": {
+              "en": "IRAN",
+              "vi": "BA TƯ"
+            },
+            "points": [
+              [
+                49.0,
+                30.8
+              ],
+              [
+                58.5,
+                29.2
+              ]
+            ]
+          },
+          {
+            "id": "reg_ca",
+            "kind": "region",
+            "text": {
+              "en": "CENTRAL ASIA",
+              "vi": "TRUNG Á"
+            },
+            "points": [
+              [
+                72.5,
+                50.2
+              ],
+              [
+                90.5,
+                50.4
+              ]
+            ]
+          },
+          {
+            "id": "reg_tang",
+            "kind": "region",
+            "text": {
+              "en": "TANG CHINA",
+              "vi": "NHÀ ĐƯỜNG"
+            },
+            "points": [
+              [
+                101.5,
+                28.4
+              ],
+              [
+                117.5,
+                28.2
+              ]
+            ]
+          },
+          {
+            "id": "sea_pg",
+            "kind": "sea",
+            "text": {
+              "en": "PERSIAN GULF",
+              "vi": "VỊNH BA TƯ"
+            },
+            "points": [
+              [
+                49.6,
+                28.4
+              ],
+              [
+                56.2,
+                24.4
+              ]
+            ]
+          },
+          {
+            "id": "sea_ecs",
+            "kind": "sea",
+            "text": {
+              "en": "EAST CHINA SEA",
+              "vi": "BIỂN HOA ĐÔNG"
+            },
+            "points": [
+              [
+                124.2,
+                28.9
+              ],
+              [
+                128.6,
+                29.9
+              ]
+            ]
+          }
         ]
+      }
+    },
+    "VA-31a_sc1_hero": {
+      "component": "ArtifactHeroShowcase",
+      "alpha": "opaque",
+      "props": {
+        "topTag": "AMN-8 · EARLY JAPAN",
+        "eyebrow": "NARA, JAPAN · 8TH CENTURY",
+        "title": "Gigaku Mask",
+        "subtitle": "“Young Persian Boy”",
+        "specLines": [
+          "Carved & lacquered wood · 28.0 × 21.0 cm",
+          "Cleveland Museum of Art · 1949.158"
+        ],
+        "imageAsset": "VA-30a_mask-cutout.png",
+        "backdrop": "bg:BG-01"
+      }
+    },
+    "VA-31b_sc7_comp": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C1",
+        "topTag": "AMN-8 · SASANIAN PRECEDENTS (400–600 CE)",
+        "title": "Sasanian Silver Ewer vs. Winged Horses Plate",
+        "ornament": "orn:ORN-03",
+        "left": {
+          "eyebrow": "SASANIAN IRAN · 500–600 CE",
+          "title": "Royal Hunting Ewer",
+          "catalog": "CMA 1961.200",
+          "imageAsset": "VA-30b_ewer-cutout.png"
+        },
+        "right": {
+          "eyebrow": "SASANIAN IRAN · 5TH–6TH C.",
+          "title": "Winged Horses Plate",
+          "catalog": "THE MET 63.152",
+          "imageAsset": "VA-30c_plate-cutout.png"
+        },
+        "conclusion": "Iranian artistic influence in China peaked."
+      }
+    },
+    "VA-31c_sc19_shosoin": {
+      "component": "TimelineEventCard",
+      "alpha": "opaque",
+      "props": {
+        "variant": "A3",
+        "eyebrow": "756 CE · IMPERIAL DEDICATION AT NARA",
+        "title": "Preserved Inside the Shoso-in Storehouse",
+        "backdrop": "bg:BG-04",
+        "items": [
+          {
+            "dateBadge": "756 CE",
+            "heading": "756 CE Imperial Offering",
+            "detail": "49 days after Emperor Shomu dies, Empress Komyo dedicates ~650 treasures at Todai-ji."
+          },
+          {
+            "dateBadge": "8TH CENTURY",
+            "heading": "Shoso-in Holdings Across Asia",
+            "detail": "Repository preserved international treasures, including rare wooden angular harps (kugo)."
+          }
+        ],
+        "statValue": "~650",
+        "statLabel": "756 CE OFFERING"
+      }
+    },
+    "VA-31d_sc19_kugo": {
+      "component": "ArchivalPairedPlates",
+      "alpha": "opaque",
+      "props": {
+        "variant": "B1",
+        "topTag": "MEIJI-ERA RESTORED REPLICAS (C. 1895) · PHOTOGRAPHED 1900 (PUBLIC DOMAIN)",
+        "title": "Restored Replicas of 8th-Century Shoso-in Kugo Harps",
+        "subtitle": "(Tokyo Imperial Museum)",
+        "left": {
+          "title": "Meiji Replica A (Tasseled Example)",
+          "subtitle": "Curved hollow soundbox + horizontal lower rod",
+          "imageAsset": "VA-30d_kugo-left.png"
+        },
+        "right": {
+          "title": "Meiji Replica B (Plain Timber Profile)",
+          "subtitle": "Long descending support + two-point pin brace",
+          "imageAsset": "VA-30e_kugo-right.png"
+        },
+        "sourcePill": "SOURCE: Meiji-era restored models based on fragmented 8th-c. Nara originals · Histoire de l’art du Japon (1900, PD)"
       }
     }
   },

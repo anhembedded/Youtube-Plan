@@ -3,9 +3,14 @@ import {cancelRender, continueRender, delayRender} from "remotion";
 import {NicheThemePack} from "./schema";
 
 export const FONT_FAMILIES = {
+  display: "VidkitDisplay",
   serif: "VidkitSerif",
   sans: "VidkitSans",
 } as const;
+
+export function pickDisplayFont(lang: string): string {
+  return (lang || "en").toLowerCase().startsWith("vi") ? FONT_FAMILIES.serif : FONT_FAMILIES.display;
+}
 
 interface FontProviderProps {
   assetBaseUrl: string;
@@ -18,6 +23,7 @@ interface FontSpec {
   file: string;
   weight: string;
   style: string;
+  optional?: boolean;
 }
 
 function buildFontSpecs(themePack: NicheThemePack): FontSpec[] {
@@ -28,14 +34,23 @@ function buildFontSpecs(themePack: NicheThemePack): FontSpec[] {
     {family: FONT_FAMILIES.serif, file: fonts.serif || "SourceSerif4-Regular.ttf", weight: "400", style: "normal"},
     {family: FONT_FAMILIES.serif, file: fonts.serif_semibold || "SourceSerif4-Semibold.ttf", weight: "600", style: "normal"},
     {family: FONT_FAMILIES.serif, file: fonts.serif_italic || "SourceSerif4-It.ttf", weight: "400", style: "italic"},
+    {family: FONT_FAMILIES.display, file: fonts.display || "Cinzel[wght].ttf", weight: "400 700", style: "normal", optional: true},
   ];
+}
+
+async function loadSingleFont(assetBaseUrl: string, spec: FontSpec): Promise<void> {
+  const url = `${assetBaseUrl}/fonts/${encodeURIComponent(spec.file)}`;
+  try {
+    const face = new FontFace(spec.family, `url("${url}")`, {weight: spec.weight, style: spec.style});
+    document.fonts.add(await face.load());
+  } catch (err) {
+    if (!spec.optional) throw err;
+  }
 }
 
 async function registerPackFonts(assetBaseUrl: string, themePack: NicheThemePack): Promise<void> {
   for (const s of buildFontSpecs(themePack)) {
-    const url = `${assetBaseUrl}/fonts/${encodeURIComponent(s.file)}`;
-    const face = new FontFace(s.family, `url("${url}")`, {weight: s.weight, style: s.style});
-    document.fonts.add(await face.load());
+    await loadSingleFont(assetBaseUrl, s);
   }
   await document.fonts.ready;
 }
