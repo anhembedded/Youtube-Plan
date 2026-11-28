@@ -45,9 +45,9 @@ Xem `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_Everythin
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Chạy `review-preproduction` rồi `validate-production` với `vidkit` + `tools/motion-overlay/` (`D-155`).
+- **Locked option / approach:** Chạy `review-preproduction` rồi `validate-production` với `vidkit` + `tools/vidkit/remotion/` (`D-171`).
 - **Rationale:** Đảm bảo chất lượng nghe-nhìn trên điện thoại và có số đo thực tế cho `A33`.
-- **Decision / authority reference:** [D-158](../../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), [D-155](../../../../Docs/Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md)
+- **Decision / authority reference:** [D-158](../../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), [D-171](../../../../Docs/Decisions/D-171_pro009-remotion-supplementary-motion-engine.md) (thay [D-155](../../../../Docs/Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md))
 
 ## 5. Output
 | File or place | Change |

@@ -1,7 +1,7 @@
 # D-155 — Chọn Phương án A (`HTML5 + SVG + GSAP + Playwright`) làm engine đồ họa động overlay cho `vidkit` (`PRO-007`)
 
 - **Ngày:** 2026-11-24
-- **Trạng thái:** Accepted — Owner phê duyệt trong chat (*"cài mọi thứ bạn cần đi"*, 2026-11-24).
+- **Trạng thái:** Superseded by [D-171](D-171_pro009-remotion-supplementary-motion-engine.md) (`2026-11-29` — nguyên bản `Accepted` ngày `2026-11-24`, *`"cài mọi thứ bạn cần đi"`*). Thư mục pilot `tools/motion-overlay/` đã được Owner duyệt gỡ ngày `2026-11-29` để thống nhất một bộ dựng đồ họa động duy nhất qua `tools/vidkit/remotion/` (`D-171`, `D-174`).
 - **Nguồn:** [PRO-007](../../Tasks/proposal/PRO-007.md) và [EPIC-021E](../../Tasks/epics/EPIC-021_vidkit-ep2-retrospective-and-motion-pipeline/completed/EPIC-021E_pro007-html-gsap-motion-pilot.md).
 
 ## 1. Quyết định

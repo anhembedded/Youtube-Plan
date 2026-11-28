@@ -2,7 +2,7 @@
 
 **Status:** 🟡 In progress
 **Task type:** Design
-**Reasoning demand:** High — Thiết kế mô hình cơ chế trực quan mức lớp 9 (`Mechanism Modeling`) và chuyển thể thành kịch bản + phân cảnh đồ họa `PRO-007` + quay Hybrid
+**Reasoning demand:** High — Thiết kế mô hình cơ chế trực quan mức lớp 9 (`Mechanism Modeling`) và chuyển thể thành kịch bản + phân cảnh đồ họa `vidkit`/`Remotion` (`D-171`) + quay Hybrid
 **Readiness:** Ready — Đã xong [EPIC-023A](../completed/EPIC-023A_pilot01-editorial-and-evidence.md) (`01_EDITORIAL_DIRECTION.md` `v0.3` & `02_SOURCE_DOSSIER.md` `QG-2 PASS`)
 **Source:** Owner, 2026-11-26 ([D-158](../../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md))
 **Risk:** 🔴 — Rủi ro thiết kế đồ họa quá phức tạp làm vượt phần tải bền vững cho `AMN-14` trong tổng công suất `35 giờ/tuần` toàn các kênh (`C3`, `D-170`, `R-40`, `A33`)

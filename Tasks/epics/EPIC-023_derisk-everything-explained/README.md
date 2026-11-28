@@ -6,7 +6,7 @@
 - **Phases:** Charter: skipped — [D-157](../../../Docs/Decisions/D-157_open-amn14-everything-explained-discover.md) và [D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) đã đặt phạm vi · Discover: done (`EPIC-022`) · De-risk: written (tập thử `TOPIC-09` tại `Videos/chay-ro-dai-xe-moi-2026/`)
 - **Tracking:** [TRACKING.md](TRACKING.md)
 - **Decisions:** [D-157](../../../Docs/Decisions/D-157_open-amn14-everything-explained-discover.md), [D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md)
-- **Dependencies:** [EPIC-022](../EPIC-022_discover-everything-explained/README.md) (xong), [D-155](../../../Docs/Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md) (`PRO-007` đồ họa động), [D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) (ngoại lệ WIP tạm 3 ngách)
+- **Dependencies:** [EPIC-022](../EPIC-022_discover-everything-explained/README.md) (xong), [D-171](../../../Docs/Decisions/D-171_pro009-remotion-supplementary-motion-engine.md) (đồ họa động Remotion trong `vidkit`, thay [D-155](../../../Docs/Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md)), [D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) (ngoại lệ WIP tạm 3 ngách)
 
 ---
 
