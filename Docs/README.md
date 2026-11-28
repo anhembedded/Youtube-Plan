@@ -112,7 +112,9 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 | Plan | 4 Plan | Chưa bắt đầu |
 | [Project-Process](Project-Process/Guide/Thinking%20New%20project.md) | The method | Tài liệu tham chiếu |
 | [Board](../Tasks/README.md) | The work | Live |
-| [EPIC-021 — Hậu kiểm Tập 2: nâng cấp vidkit, chuẩn AMN-13 & PRO-007](../Tasks/epics/EPIC-021_vidkit-ep2-retrospective-and-motion-pipeline/README.md) | 3 De-risk / Toolkit | Planned: `EPIC-021A` & `EPIC-021D` Ready |
+| [EPIC-021 — Hậu kiểm Tập 2: nâng cấp vidkit, chuẩn AMN-13 & PRO-007](../Tasks/epics/EPIC-021_vidkit-ep2-retrospective-and-motion-pipeline/README.md) | 3 De-risk / Toolkit | Complete (`EPIC-021A..F` Done) |
+| [EPIC-024 — Bộ công cụ tách nền hiện vật bảo tàng bằng AI cục bộ (`vidkit`)](../Tasks/epics/EPIC-024_vidkit-artifact-ai-matting/README.md) | 3 De-risk / Toolkit | In progress (`EPIC-024A` Ready) |
+| [EPIC-025 — Hồ sơ `--quality preview` (`480p @ 10 fps`), tối ưu GPU/RAM & nâng cấp `vidkit` từ `VP-022_en`](../Tasks/epics/EPIC-025_vidkit-preview-profile-and-gpu-pipeline/README.md) | 3 De-risk / Toolkit | In progress (`EPIC-025A` Ready) |
 | [AMN-14 Everything Explained / ConMeoBietBoi](Niches/AMN-14_Everything-Explained/Niche.md) | 3 De-risk (`EPIC-023`) | 0.4 Gate 2 PASS ([D-158](Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md)); [D-170](Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md) chuẩn hóa 2 chế độ + Cụm 3 cấp & làm lại Pilot 01 `Level 1` (`TOPIC-09`) |
 | [Discover AMN-14 ConMeoBietBoi](Niches/AMN-14_Everything-Explained/Research/Discover.md) | 2 Discover (`EPIC-022`) | 0.2 Hoàn tất `DA-1..DA-10` (`SRC-479`); Gate 2 đã duyệt (`D-158`) |
 
