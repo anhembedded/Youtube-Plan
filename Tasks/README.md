@@ -17,7 +17,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-007](proposal/PRO-007.md) | Pipeline animation cho sơ đồ và thẻ thông tin (HTML5/SVG/GSAP hoặc Remotion ghép vào `vidkit`), không dùng nền trơn | ✅ Accepted (Phương án A: [D-155](../Docs/Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md); mở rộng bởi [PRO-009](proposal/PRO-009.md)) | 2026-11-24 |
 | [PRO-008](proposal/PRO-008.md) | Bản đồ hành chính VNCH 1963–1964 có địa phận Long An, Sài Gòn và các tỉnh liên quan cho AMN-13 | ✅ Accepted (Phương án 2) | 2026-11-27 |
 | [PRO-009](proposal/PRO-009.md) | Bổ sung Remotion Motion Graphics Engine làm hạ tầng đồ họa động trong `vidkit` qua cầu nối PNG Sequence RGBA (Phase 1A trước) | ✅ Conditionally Accepted ([D-171](../Docs/Decisions/D-171_pro009-remotion-supplementary-motion-engine.md)) | 2026-11-28 |
-| [PRO-010](proposal/PRO-010.md) | Quyết việc tách kênh tiếng Việt cho AMN-8 bằng số đo của bản Việt đã có | 🟡 Proposed | — |
+| [PRO-010](proposal/PRO-010.md) | Quyết việc tách kênh tiếng Việt cho AMN-8 bằng số đo của bản Việt đã có | ✅ Accepted (Phương án C: [D-172](../Docs/Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md)) | 2026-11-28 |
 
 ## Epics
 

@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Phiên bản | 1.0 (2026-11-11): Lưu và lập chỉ mục đoạn thoại kết thương hiệu chuẩn tiếng Việt `OUTRO-01` |
-| Trạng thái | **Chính thức (Official)** — Dùng chung cho mọi video tiếng Việt của kênh `Objects of Asia` (`AMN-8`) |
+| Trạng thái | **Ngừng dùng cho kênh VI mới ([D-156](../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md), [D-172](../../../../Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md))** — `OUTRO-01` mang tên thương hiệu cũ `"Objects of Asia"` và từng gắn `SFX-07`; kênh VI mới `Đọc Cổ Vật` để thẻ kết `FX-21` **im lặng không lời, không SFX** theo D-156; giọng `Trung` tiếp tục dùng làm baseline thử nghiệm (`D-172`) |
 | Thư mục lưu file | `Docs/Niches/AMN-8_Museum-Object-Stories/Channel/Outro/` (nguồn gốc tại `Docs/Resources/Audio/Outro/`) |
 | Giọng đọc | `Trung - Soft, Smooth and Narrative` (ElevenLabs v4, `pvc_s50_sim75`) |
 | Quyết định chuẩn hóa | [D-061](../../../../Decisions/D-061_amn8-creative-object-specific-closings.md), [D-062](../../../../Decisions/D-062_amn8-closing-promise-and-follow-line.md) |

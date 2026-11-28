@@ -2,9 +2,12 @@
 
 - **Mã ngách:** `AMN-8`
 - **Tên ngách:** Objects of Asia (`museum-object-stories`)
-- **Ngày ban hành:** 2026-11-18 (Cập nhật đồng bộ hệ thống `V3` & [D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md) ngày 2026-11-25, theo [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md))
-- **Cơ chế ràng buộc:** Luật tối cao của ngách `AMN-8`; mọi kịch bản, bản thiết kế đạo diễn và quyết định sản xuất ở các tầng `WORKFLOW_01` đến `WORKFLOW_08` phải tuyệt đối tuân thủ.
-- **Hồ sơ gốc kênh:** [`../Channel/README.md`](../Channel/README.md) (`CH-1` đến `CH-17`, `AX-1` đến `AX-12`)
+- **Ngày ban hành:** 2026-11-18 (Cập nhật đồng bộ hệ thống `V3` & [D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md) ngày 2026-11-25; cập nhật tách kênh tiếng Việt độc lập `Đọc Cổ Vật` ngày 2026-11-28 theo [D-172](../../../Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md))
+- **Cơ chế ràng buộc:** Luật tối cao của ngách `AMN-8`; mọi kịch bản, bản thiết kế đạo diễn và quyết định sản xuất ở các tầng `WORKFLOW_01` đến `WORKFLOW_08` phải tuyệt đối tuân thủ. Thứ tự thẩm quyền: **`rules/` (`00..03`) $\succ$ Chuẩn cấp Ngách (`CH-6, CH-7, CH-9..17, AX-1..12`) $\succ$ Hồ sơ từng Kênh (`Channel/` hoặc `Channel-vi/`: `CH-1..CH-5`, giọng `CH-8`)**.
+- **Hồ sơ kênh ngang hàng (thuộc Ngách `AMN-8`):**
+  - **Kênh Tiếng Anh (`Objects of Asia`):** [`../Channel/README.md`](../Channel/README.md) (`CH-1`..`CH-5`, giọng EN)
+  - **Kênh Tiếng Việt (`Đọc Cổ Vật`):** [`../Channel-vi/README.md`](../Channel-vi/README.md) (`CH-1`..`CH-5`, giọng VI)
+  - **Chuẩn cấp Ngách dùng chung:** `CH-6`, `CH-7`, `CH-9`..`CH-17`, `AX-1`..`AX-12` (lưu tại [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md) và [`../Channel/README.md`](../Channel/README.md)).
 
 ## 0. Khối Biến Ràng buộc Hệ thống (Layer 0 Workflow Binding Block)
 | Biến chuẩn hóa (`Layer 0 Key`) | Giá trị Khai báo cho Ngách `AMN-8` | Tầng Sử dụng Chính |
@@ -66,8 +69,13 @@ Mọi cổng kiểm duyệt (`QG-1` đến `QG-8`) bắt buộc quét và chặn
 
 ---
 
-## 5. Mô hình Kinh doanh & Nền tảng Mục tiêu (Monetization & Platforms)
+## 5. Mô hình Kinh doanh, Nền tảng & Chính sách Song ngữ (`D-172`)
 
-- **Nền tảng chính:** YouTube (Shorts `9:16` trung bình ~2 phút để xác thực ngách và mở rộng tệp khán giả; Long-form `16:9` **thời lượng tự nhiên theo nội dung & bằng chứng** theo [D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md) — bỏ trần/sàn `8–15 phút`, giữ ghi chú `≥ 8 phút` cho *mid-roll ads* — để gia nhập Partner Program và tạo doanh thu bền vững theo [D-012](../../../Decisions/D-012_validate-niche-with-short-video-first.md), [D-114](../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)).
-- **Nền tảng lan tỏa:** Facebook Reels (đăng chéo bản dọc `9:16`).
-- **Tuân thủ chính sách:** Đầy đủ 5 dấu hiệu tin cậy (`CH-9`, [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md)), khai báo AI minh bạch, kiểm tra bản quyền nội dung 100% trước khi xuất bản.
+- **Hai kênh ngang hàng trên 3 nền tảng:**
+  - **Kênh EN (`Objects of Asia`, [`Channel/`](../Channel/README.md)):** YouTube (Long `16:9` & Shorts `9:16`), Facebook Reels và TikTok (tùy chiến lược phát hành).
+  - **Kênh VI (`Đọc Cổ Vật`, [`Channel-vi/`](../Channel-vi/README.md)):** YouTube (Long `16:9` & Shorts `9:16`), Facebook Reels và TikTok.
+  - Video dài `16:9` áp dụng **thời lượng tự nhiên theo nội dung & bằng chứng** ([D-163](../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md) — bỏ trần/sàn `8–15 phút`, giữ ghi chú `≥ 8 phút` cho *mid-roll ads*); Shorts `9:16` trung bình ~2 phút ([D-114](../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md)).
+- **Ba phạm vi đề tài & Nguyên tắc `Shared by default, override when necessary` ([D-172](../../../Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md)):**
+  - Mỗi video được gắn phạm vi thị trường ngay từ Tầng 1: **`Dual-market`** (EN + VI), **`Vietnamese-first`** (ưu tiên/chỉ VI), hoặc **`International-first`** (ưu tiên/chỉ EN). Không bắt buộc mọi video EN phải có bản VI và ngược lại.
+  - Dùng chung mặc định `02_SOURCE_DOSSIER.md`, `assets/`, `BGM/`, `SFX/` và cấu trúc `01`/`03`/`04`/`06`/`06b`; khi một kênh cần Hook hoặc nhịp khác, chỉ ghi phần **override kèm lý do biên tập & phạm vi ảnh hưởng** thay vì nhân bản toàn tệp.
+- **Tuân thủ chính sách:** Đầy đủ 5 dấu hiệu tin cậy (`CH-9`, [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md)), khai báo AI minh bạch theo thực tế giọng đọc ([D-127](../../../Decisions/D-127_harmonize-video-production-process-rules.md)), kiểm tra bản quyền nội dung 100% trước khi xuất bản; lưu ý kiểm tra chính sách *Inauthentic / Reused Content* cho kênh VI ([`Q-036`](../../../README.md#5-open-question-register)).
