@@ -68,7 +68,7 @@ def _motion_cache(project) -> ContentAddressedMotionCache | None:
         repo = find_repo_root(proj_dir)
     except VidkitError:
         return None
-    return ContentAddressedMotionCache(proj_dir / "build" / "motion_cache", RemotionMotionRenderer(repo / "tools" / "vidkit" / "remotion"))
+    return ContentAddressedMotionCache(proj_dir / "build" / "motion_cache", RemotionMotionRenderer(repo / "tools" / "vidkit" / "remotion"), auto_prune_entries=64)
 
 
 def compose_video(project, pack, accel: str = "auto", quality: str = "sample"):

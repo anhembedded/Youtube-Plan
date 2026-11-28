@@ -45,7 +45,7 @@ flowchart LR
 ## 3. Hợp đồng công khai
 | Tên | Ký hiệu | Hợp đồng | Lỗi |
 | :--- | :--- | :--- | :--- |
-| `FileFontSource(family, roots, folder, fonts, niche_dir)` | `load(size, bold)`, `load_role(role, size)` | tìm font theo vai trò (`sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`) trong `niche_dir` hoặc `folder` (mặc định `Docs/Resources/Fonts`) dưới từng gốc; từ thư mục làm việc nào cũng thấy (VK-18, VK-68); đệm phông theo (vai trò, cỡ) trong thể hiện, nên một tệp `.ttf` chỉ đọc một lần mỗi cỡ (EPIC-014A, D-116) | `FontNotFound` nêu mọi đường dẫn đã thử |
+| `FileFontSource(family, roots, folder, fonts, niche_dir)` | `load(size, bold)`, `load_role(role, size)` | tìm font theo vai trò (`sans`, `sans_bold`, `serif`, `serif_semibold`, `serif_italic`, `display`) trong `niche_dir` hoặc `folder` (mặc định `Docs/Resources/Fonts`) dưới từng gốc; từ thư mục làm việc nào cũng thấy (VK-18, VK-68, D-174); đệm phông theo (vai trò, cỡ) trong thể hiện, nên một tệp `.ttf` chỉ đọc một lần mỗi cỡ (EPIC-014A, D-116) | `FontNotFound` nêu mọi đường dẫn đã thử |
 | `CachedNaturalEarthSource(cache_dir=None, search_dirs=())` (`MapSource`, VK-72, VK-89) | `features(dataset)` | nạp tập hợp GeoJSON bản đồ: ưu tiên đọc tệp `.geojson` cục bộ trong `search_dirs` (ví dụ thư mục dự án và `tools/vidkit/cache/natural_earth/`) hoặc đường dẫn tệp hợp lệ mà không cần mạng (`VK-89`), sau đó mới đọc/tải về `cache_dir` từ Natural Earth | `VidkitError` nếu không đọc hoặc tải được |
 | `ImageStore(max_bytes=None)` | `load(path)` | ảnh RGBA và màu nền; không trần mặc định (D-076) | `AssetError` (không có tệp, không đọc được), `ImageTooLarge` |
 | `AssetRecord` | `id`, `files`, `source`, `licence`, `dropped` | giá trị bất biến, `files` là đường dẫn viết trong ô | — |
