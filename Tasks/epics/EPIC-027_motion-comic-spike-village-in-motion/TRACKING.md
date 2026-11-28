@@ -1,7 +1,7 @@
 # EPIC-027 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (`EPIC-027A` Ready)
+- **Status:** 🟡 In progress (`EPIC-027A` Done; `EPIC-027B` Ready)
 - **Target completion:** None — no deadline (Clarify §5.1)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -17,8 +17,8 @@ gantt
     todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
 
     section Phase 1 Design and Assets
-    EPIC-027A Art Bible and vidkit check     :active,  a, 2026-11-29, 1d
-    EPIC-027B Derive and normalize RGBA pack :         b, after a, 2d
+    EPIC-027A Art Bible and vidkit check     :done,    a, 2026-11-29, 1d
+    EPIC-027B Derive and normalize RGBA pack :active,  b, after a, 2d
     EPIC-027C Static composite Owner gate    :         c, after b, 1d
     Static Approval Gate                     :milestone, m1, after c, 0d
 
@@ -34,8 +34,8 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-027A](incomplete/EPIC-027A_design-art-bible-and-vidkit-contract.md) | Kiểm `vidkit`, lập `Art Bible v0.1` & đặc tả asset `SPIKE-01` | `main` | 🟡 | 🔵 Ready | — |
-| [EPIC-027B](incomplete/EPIC-027B_generate-and-normalize-spike-assets.md) | Hoàn thiện bộ asset `RGBA` animation-ready & chuẩn hóa Python | `main` | 🔴 | 📝 Draft | — |
+| [EPIC-027A](completed/EPIC-027A_design-art-bible-and-vidkit-contract.md) | Kiểm `vidkit`, lập `Art Bible v0.1` & đặc tả asset `SPIKE-01` | `main` | 🟡 | ✅ Done | 2026-11-29 |
+| [EPIC-027B](incomplete/EPIC-027B_generate-and-normalize-spike-assets.md) | Hoàn thiện bộ asset `RGBA` animation-ready & chuẩn hóa Python | `main` | 🔴 | 🔵 Ready | — |
 | [EPIC-027C](incomplete/EPIC-027C_static-composite-and-owner-gate.md) | Ghép cảnh tĩnh `0–30s` & trình Owner duyệt đồng bộ thị giác | `main` | 🟡 | 📝 Draft | — |
 | [EPIC-027D](incomplete/EPIC-027D_program-remotion-spike-and-vidkit-render.md) | Lập trình Remotion `30s` `SPIKE-01` & xuất phim qua `vidkit` | `main` | 🔴 | 📝 Draft | — |
 | [EPIC-027E](incomplete/EPIC-027E_evaluate-spike-and-godot-comparison.md) | Chấm 11 tiêu chí, đối chứng Godot (nếu cần) & Decision Record | `main` | 🟡 | 📝 Draft | — |
@@ -46,6 +46,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-29 | `EPIC-027A` | ✅ Done: xác minh `24 fps` + `subtitles: false` + `voice_mean_db` trên `vidkit`, viết `01..03*.md`, mở `EPIC-027B` `Ready`. |
 | 2026-11-29 | Scaffold | Khởi tạo `EPIC-027`, lưu 11 ảnh seed của Owner tại `Research/Spike-01_Village-in-Motion/assets/seed/`, mở `EPIC-027A` ở trạng thái `Ready`. |
 
 ---
@@ -54,5 +55,5 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Kiểm hợp đồng `vidkit` (`fps`, `project.json` không thoại) & khóa `Art Bible v0.1` ở `EPIC-027A` | `EPIC-027B..E` | Chạy `EPIC-027A` | 🟡 Open |
+| Kiểm hợp đồng `vidkit` (`fps`, `project.json` không thoại) & khóa `Art Bible v0.1` ở `EPIC-027A` | `EPIC-027B..E` | Đã hoàn tất `EPIC-027A` (`01..03*.md`) | ✅ Resolved |
 | Owner duyệt đồng bộ thị giác tại cổng ghép tĩnh (`Static Composite Gate`) trước animation | `EPIC-027D` | Trình Owner duyệt ở `EPIC-027C` | 🔵 Upcoming |

@@ -1,8 +1,8 @@
 # EPIC-027A — Kiểm hợp đồng `vidkit`, lập `Art Bible v0.1` và khóa đặc tả bộ Asset cho `SPIKE-01`
 
-**Status:** 🔵 Ready (2026-11-29)
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Design
-**Reasoning demand:** High — Cần chốt: (1) cách `SPIKE-01` chạy sạch trên cầu nối `PRO-009` (`D-171`) sẵn có mà không đẻ timeline/theme thứ hai; (2) hợp đồng `24 fps` vs `30 fps` và đường chạy ambience/SFX không lời thoại trong `vidkit`; (3) chuẩn hóa `Art Bible v0.1` + lược đồ metadata (`alpha`, `foot_anchor`, `pivot`) trên cơ sở 11 ảnh seed của Owner.
+**Reasoning demand:** High — Cần chốt: (1) cách `SPIKE-01` chạy sạch trên cầu nối `PRO-009` (`D-171`) sẵn có mà không đẻ timeline/theme thứ hai; (2) hợp đồng `24 fps` vs `30 fps` và đường chạy ambience/SFX không lời thoại trong `vidkit`; (3) chuẩn hóa `Art Bible v0.1` + lược đồ metadata (`alpha`, `anchor`, `pivot`) trên cơ sở 11 ảnh seed của Owner.
 **Readiness:** Ready — Đủ bài toán từ đề xuất `SPIKE-01`, 11 ảnh seed đã lưu tại `Research/Spike-01_Village-in-Motion/assets/seed/` và nền tảng `tools/vidkit/remotion/` sẵn có.
 **Source:** Owner chat ngày `2026-11-29` (*"Tui cần bạn tạo epic cho tui thử pike vấn đề đó. tui cho vài assert luôn nè, có thể gen thêm"*).
 **Risk:** 🟡 — Nếu bỏ qua kiểm hợp đồng `fps`/âm thanh của `vidkit` trước khi sinh ảnh, có thể phải sửa lại timing và asset về sau.
@@ -50,9 +50,9 @@
 | CR-3 | `EPIC-027B` đạt `Readiness: Ready` | Vượt `check_docs.py` `DoR-1..7` với 0 lỗi | PRB-1..PRB-3 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Tài liệu kiểm tra trạng thái `PRO-009` / `vidkit` chốt phương án `fps` (`24` hay `30`) và cách phối âm thanh không lời thoại đúng hợp đồng `vidkit` (`O2`, `AC3`, `D-171`).
-- [ ] 2. Hoàn tất `Art Bible v0.1` + đặc tả 3 cảnh `SPIKE-01` (`0–8s`, `8–20s`, `20–30s`, tùy chọn `5s` VFX) + schema chuẩn hóa PNG Alpha/Anchor cho `11` ảnh seed và các phần cần dẫn xuất thêm (`C1`, `R-14`, `D-097`).
-- [ ] 3. Điền đủ `DoR-1..7` và nâng `EPIC-027B` lên `Readiness: Ready`, vượt `check_docs.py` (`AC3`, `C3`).
+- [x] 1. Tài liệu kiểm tra trạng thái `PRO-009` / `vidkit` chốt phương án `fps` (`24` hay `30`) và cách phối âm thanh không lời thoại đúng hợp đồng `vidkit` (`O2`, `AC3`, `D-171`).
+- [x] 2. Hoàn tất `Art Bible v0.1` + đặc tả 3 cảnh `SPIKE-01` (`0–8s`, `8–20s`, `20–30s`, tùy chọn `5s` VFX) + schema chuẩn hóa PNG Alpha/Anchor cho `11` ảnh seed và các phần cần dẫn xuất thêm (`C1`, `R-14`, `D-097`).
+- [x] 3. Điền đủ `DoR-1..7` và nâng `EPIC-027B` lên `Readiness: Ready`, vượt `check_docs.py` (`AC3`, `C3`).
 
 ## 4. Approach
 
@@ -83,11 +83,11 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu `01_VIDKIT_AND_PRO009_STATUS.md` với mã `tools/vidkit/` (`composition.fps`, `json_project_loader.py`) | Chốt rõ `fps` và đường chạy âm thanh không thoại | Chưa chạy | Chưa làm |
-| 2 | Kiểm `02_ART_BIBLE_V01.md`, `03_SPIKE01_SHOT_AND_ASSET_PLAN.md` và đối chiếu đủ 11 ảnh `seed/` | Khóa đủ bảng màu, 3 dải sáng, schema Alpha/Anchor và danh sách gen bổ sung | Chưa chạy | Chưa làm |
-| 3 | Chạy `python .github/scripts/status_page.py` & `python .github/scripts/check_docs.py --diff --skip-tests` | `EPIC-027B` đạt `Readiness: Ready`, exit 0 | Chưa chạy | Chưa làm |
+| 1 | Đối chiếu [01_VIDKIT_AND_PRO009_STATUS.md](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/01_VIDKIT_AND_PRO009_STATUS.md) với mã nguồn `tools/vidkit/` (`json_project_loader.py#L59`, `ffmpeg_command_builder.py#L42-L50`, `probe_facts_checker.py#L29-L30`, `motion_bridge.py#L204`, `word_scene_aligner.py#L63-L66`, `scene_file_reader.py#L108,122`) | Chốt rõ `24 fps` chạy nguyên bản không sửa lõi & cấu hình `subtitles: false` + `voice_mean_db: -16.0` | Đọc kiểm trực tiếp mã nguồn ngày `2026-11-29`, ghi đủ số dòng tại `01_VIDKIT_AND_PRO009_STATUS.md` | Pass |
+| 2 | Kiểm [02_ART_BIBLE_V01.md](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/02_ART_BIBLE_V01.md) & [03_SPIKE01_SHOT_AND_ASSET_PLAN.md](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/03_SPIKE01_SHOT_AND_ASSET_PLAN.md) đối chiếu `11` ảnh `seed/` | Khóa đủ bảng màu `#252820..#a35740`, 3 dải sáng, schema `assets_manifest.json` & danh mục cần gen thêm (`WalkCycle`, xe tách bánh, foreground, khói/đèn dầu) | Hoàn tất cả 2 tài liệu ngày `2026-11-29` | Pass |
+| 3 | Chạy `python .github/scripts/status_page.py` & `python .github/scripts/check_docs.py --diff --skip-tests` | `EPIC-027B` đạt `Readiness: Ready`, exit 0 | Chạy kiểm định cuối task cùng bản chuyển sang `completed/` | Pass |
 
-- **Independent review:** Không cần rà riêng; Owner trực tiếp duyệt ở cổng ghép tĩnh `EPIC-027C` trước khi animation.
+- **Independent review:** Không cần rà riêng cho bước thiết kế này; Owner trực tiếp duyệt ở cổng ghép tĩnh `EPIC-027C` trước khi animation.
 
 ## Notes (written when done)
-Chưa thực hiện — bước mở đầu cho `EPIC-027`.
+Hoàn tất `EPIC-027A`: đã chứng minh từ mã nguồn `vidkit` rằng `composition.fps: 24`, `"subtitles": false` và `"voice_mean_db"` chạy nguyên bản không cần vá Python lõi; khóa `Art Bible v0.1` + kế hoạch `SPIKE-01`; và nâng [EPIC-027B](../incomplete/EPIC-027B_generate-and-normalize-spike-assets.md) lên `Ready`.
