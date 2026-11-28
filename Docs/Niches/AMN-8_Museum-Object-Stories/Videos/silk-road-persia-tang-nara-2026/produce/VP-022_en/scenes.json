@@ -268,11 +268,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc2",
-          "picture": "VA-29a",
+          "fx": "FX-17",
+          "clip": "VA-31j_sc2_comp",
+          "fit": "contain",
           "source": "Real museum photographs · The Cleveland Museum of Art (1949.158 & 1951.396 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             0.0,
             {
@@ -581,22 +581,17 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-21a",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31s_sc4_timeline",
+          "fit": "contain",
           "source": "Historical timeline · Nihon shoki (612 / 720 CE) over CMA 1949.158",
+          "source_y": 0.955,
           "span": [
             0.0,
             {
               "say": "In six twelve"
             }
-          ],
-          "source_y": 0.955
+          ]
         },
         {
           "fx": "FX-17",
@@ -915,15 +910,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-28g",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31e_sc6_cup",
+          "fit": "contain",
           "source": "Real museum photograph · The Cleveland Museum of Art (1951.396 · CC0)",
+          "source_y": 0.955,
           "span": [
             0.0,
             {
@@ -1163,11 +1154,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc8",
-          "picture": "VA-29c",
+          "fx": "FX-17",
+          "clip": "VA-31k_sc8_comp",
+          "fit": "contain",
           "source": "Comparative · The Cleveland Museum of Art (1961.200 & 1951.396 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             0.0,
             {
@@ -1253,15 +1244,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-28k",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31f_sc9_vessel",
+          "fit": "contain",
           "source": "Comparative · The Cleveland Museum of Art (1964.41 · CC0)",
+          "source_y": 0.955,
           "span": [
             0.0,
             "end"
@@ -1359,15 +1346,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-28l",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31g_sc10_harpist",
+          "fit": "contain",
           "source": "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
+          "source_y": 0.955,
           "span": [
             0.0,
             {
@@ -1395,11 +1378,11 @@
           ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc10",
-          "picture": "VA-29d",
+          "fx": "FX-17",
+          "clip": "VA-31q_sc10_harpist_angles",
+          "fit": "contain",
           "source": "Real museum photograph · The Cleveland Museum of Art (1931.450 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             {
               "say": "The soundbox"
@@ -1799,15 +1782,11 @@
           "source_y": 0.955
         },
         {
-          "fx": "FX-02",
-          "camera": "c2",
-          "picture": "VA-28o",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31h_sc13_camel",
+          "fit": "contain",
           "source": "Real museum photograph · The Cleveland Museum of Art (1967.147 · CC0)",
+          "source_y": 0.955,
           "span": [
             {
               "say": "Towering nearly"
@@ -1930,15 +1909,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-28r",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31i_sc14_horse",
+          "fit": "contain",
           "source": "Real museum photograph · The Cleveland Museum of Art (1955.295 · CC0)",
+          "source_y": 0.955,
           "span": [
             0.0,
             {
@@ -1966,11 +1941,11 @@
           ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc14",
-          "picture": "VA-29e",
+          "fx": "FX-17",
+          "clip": "VA-31l_sc14_plinth",
+          "fit": "contain",
           "source": "Comparative · The Metropolitan Museum of Art (54.169 & 51.93 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             {
               "say": "Glazed companion"
@@ -2207,29 +2182,24 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c1",
-          "picture": "VA-21c",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31t_sc16_timeline",
+          "fit": "contain",
           "source": "Historical chronology · 612-670s CE over CMA 1962.150",
+          "source_y": 0.955,
           "span": [
             0.0,
             {
               "say": "By the early eighth"
             }
-          ],
-          "source_y": 0.955
+          ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc16",
-          "picture": "VA-29f",
+          "fx": "FX-17",
+          "clip": "VA-31m_sc16_parchment",
+          "fit": "contain",
           "source": "Comparative · The Cleveland Museum of Art (1962.150 & 1951.396 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             {
               "say": "By the early eighth"
@@ -2406,11 +2376,11 @@
           "source_y": 0.955
         },
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc17",
-          "picture": "VA-29g",
+          "fx": "FX-17",
+          "clip": "VA-31n_sc17_parchment",
+          "fit": "contain",
           "source": "Real museum photographs · The Cleveland Museum of Art (1949.158 & 1931.450 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             {
               "say": "Surviving records"
@@ -2533,15 +2503,11 @@
           ]
         },
         {
-          "fx": "FX-02",
-          "camera": "c2",
-          "picture": "VA-21d",
-          "backdrop": [
-            171,
-            171,
-            171
-          ],
+          "fx": "FX-17",
+          "clip": "VA-31u_sc18_masks",
+          "fit": "contain",
           "source": "Museum collection count · Over 200 Nara gigaku masks (Todaiji / Shosoin)",
+          "source_y": 0.955,
           "span": [
             {
               "say": "Many belong to Todai-ji"
@@ -2549,8 +2515,7 @@
             {
               "say": "Masks made"
             }
-          ],
-          "source_y": 0.955
+          ]
         },
         {
           "fx": "FX-02",
@@ -2839,11 +2804,11 @@
           "source_y": 0.955
         },
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc20",
-          "picture": "VA-29h",
+          "fx": "FX-17",
+          "clip": "VA-31r_sc20_taq_kugo",
+          "fit": "contain",
           "source": "Comparative · The Met (1977.683.59 · CC0) | Tokyo Imperial Museum (1900 · PD)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             {
               "say": "Lawergren identified"
@@ -2933,11 +2898,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc21",
-          "picture": "VA-29i",
+          "fx": "FX-17",
+          "clip": "VA-31o_sc21_ceramics",
+          "fit": "contain",
           "source": "Comparative · The Cleveland Museum of Art (1918.470 & 1915.304 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             {
               "say": "Local potters"
@@ -3107,11 +3072,11 @@
       },
       "layers": [
         {
-          "fx": "FX-02",
-          "camera": "c_split_sc23",
-          "picture": "VA-29j",
+          "fx": "FX-17",
+          "clip": "VA-31p_sc23_plinth",
+          "fit": "contain",
           "source": "Real museum photographs · The Cleveland Museum of Art (1951.396 & 1949.158 · CC0)",
-          "source_y": 0.952,
+          "source_y": 0.955,
           "span": [
             0.0,
             {
@@ -3834,6 +3799,369 @@
           "imageAsset": "VA-30e_kugo-right.png"
         },
         "sourcePill": "SOURCE: Meiji-era restored models based on fragmented 8th-c. Nara originals · Histoire de l’art du Japon (1900, PD)"
+      }
+    },
+    "VA-31e_sc6_cup": {
+      "component": "ArtifactHeroShowcase",
+      "alpha": "opaque",
+      "props": {
+        "topTag": "AMN-8 · TANG CHINA CRAFT",
+        "eyebrow": "TANG DYNASTY · 7TH–8TH CENTURY",
+        "title": "Tang Silver Stem Cup",
+        "subtitle": "Persian Shape, Chinese Craft",
+        "specLines": [
+          "Hammered & chased silver · 9.0 × 7.3 cm",
+          "Cleveland Museum of Art · 1951.396"
+        ],
+        "imageAsset": "VA-30f_stem-cup-cutout.png",
+        "backdrop": "bg:BG-01",
+        "webgl": true,
+        "specularSweep": true
+      }
+    },
+    "VA-31f_sc9_vessel": {
+      "component": "ArtifactHeroShowcase",
+      "alpha": "opaque",
+      "props": {
+        "topTag": "AMN-8 · SASANIAN SILVER",
+        "eyebrow": "SASANIAN OR POST-SASANIAN IRAN",
+        "title": "Gilt-Silver Horse Vessel",
+        "subtitle": "Caparisoned Royal Charger",
+        "specLines": [
+          "Silver with mercury gilding · Comparative",
+          "Cleveland Museum of Art · 1964.41"
+        ],
+        "imageAsset": "VA-30l_horse-vessel-cutout.png",
+        "backdrop": "bg:BG-01",
+        "webgl": true,
+        "specularSweep": true
+      }
+    },
+    "VA-31g_sc10_harpist": {
+      "component": "ArtifactHeroShowcase",
+      "alpha": "opaque",
+      "props": {
+        "topTag": "AMN-8 · SILK ROAD MUSIC",
+        "eyebrow": "NORTHERN QI OR TANG · CHINA",
+        "title": "Seated Harpist Figurine",
+        "subtitle": "Konghou (Angular Harp)",
+        "specLines": [
+          "Glazed earthenware · 32.1 cm (H)",
+          "Cleveland Museum of Art · 1931.450"
+        ],
+        "imageAsset": "VA-30g_harpist-front-cutout.png",
+        "backdrop": "bg:BG-01",
+        "webgl": true,
+        "specularSweep": false
+      }
+    },
+    "VA-31h_sc13_camel": {
+      "component": "ArtifactHeroShowcase",
+      "alpha": "opaque",
+      "props": {
+        "topTag": "AMN-8 · CARAVAN EMBLEM",
+        "eyebrow": "TANG DYNASTY · 8TH CENTURY",
+        "title": "Bactrian Camel",
+        "subtitle": "Guardian of the Desert Trade",
+        "specLines": [
+          "Lead-glazed earthenware · 79.4 cm (H)",
+          "Cleveland Museum of Art · 1967.147"
+        ],
+        "imageAsset": "VA-30i_camel-cutout.png",
+        "backdrop": "bg:BG-01",
+        "webgl": true,
+        "specularSweep": false
+      }
+    },
+    "VA-31i_sc14_horse": {
+      "component": "ArtifactHeroShowcase",
+      "alpha": "opaque",
+      "props": {
+        "topTag": "AMN-8 · TANG TOMB SCULPTURE",
+        "eyebrow": "TANG DYNASTY · EARLY 8TH C.",
+        "title": "Sancai Tomb Horse",
+        "subtitle": "Three-Color Polychrome Glaze",
+        "specLines": [
+          "Glazed stoneware · 76.8 cm (H)",
+          "Cleveland Museum of Art · 1955.295"
+        ],
+        "imageAsset": "VA-30j_horse-cutout.png",
+        "backdrop": "bg:BG-01",
+        "webgl": true,
+        "specularSweep": false
+      }
+    },
+    "VA-31j_sc2_comp": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C1",
+        "topTag": "AMN-8 · INITIAL MYSTERY",
+        "title": "Two Objects · Centuries & Continents Apart",
+        "ornament": "orn:ORN-03",
+        "left": {
+          "eyebrow": "NARA, JAPAN · 8TH C.",
+          "title": "Gigaku Mask",
+          "catalog": "CMA 1949.158",
+          "imageAsset": "VA-30a_mask-cutout.png"
+        },
+        "right": {
+          "eyebrow": "TANG CHINA · 7TH–8TH C.",
+          "title": "Silver Stem Cup",
+          "catalog": "CMA 1951.396",
+          "imageAsset": "VA-30f_stem-cup-cutout.png"
+        },
+        "conclusion": "Western forms carried east and remade locally."
+      }
+    },
+    "VA-31k_sc8_comp": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C1",
+        "topTag": "AMN-8 · FORMAL TRANSFER",
+        "title": "Sasanian Precedent vs. Tang Silverwork",
+        "ornament": "orn:ORN-04",
+        "left": {
+          "eyebrow": "SASANIAN IRAN · 500–600 CE",
+          "title": "Royal Hunting Ewer",
+          "catalog": "CMA 1961.200",
+          "imageAsset": "VA-30b_ewer-cutout.png"
+        },
+        "right": {
+          "eyebrow": "TANG CHINA · 7TH–8TH C.",
+          "title": "Chased Stem Cup",
+          "catalog": "CMA 1951.396",
+          "imageAsset": "VA-30f_stem-cup-cutout.png"
+        },
+        "conclusion": "Local Chinese workshops adopted foreign silhouettes."
+      }
+    },
+    "VA-31l_sc14_plinth": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C3",
+        "topTag": "AMN-8 · GALLERY PLINTH COMPARISON",
+        "title": "Cosmopolitan Riders of Tang Chang'an",
+        "ornament": "orn:ORN-06",
+        "left": {
+          "eyebrow": "TANG CHINA · 7TH–8TH C.",
+          "title": "Rider in Foreign Hat",
+          "catalog": "THE MET 54.169",
+          "imageAsset": "VA-30m_met-rider-cutout.png"
+        },
+        "right": {
+          "eyebrow": "TANG CHINA · EARLY 8TH C.",
+          "title": "Female Mounted Figure",
+          "catalog": "THE MET 51.93",
+          "imageAsset": "VA-30n_met-female-rider-cutout.png"
+        },
+        "conclusion": "Foreign dress preserved inside Tang tomb art."
+      }
+    },
+    "VA-31m_sc16_parchment": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C2",
+        "topTag": "AMN-8 · COURTLY EXCHANGE",
+        "title": "From Royal Sasanian Plate to Tang Cup",
+        "ornament": "orn:ORN-01",
+        "left": {
+          "eyebrow": "SASANIAN IRAN · CA. 4TH C.",
+          "title": "Hormizd II Hunt Dish",
+          "catalog": "CMA 1962.150",
+          "imageAsset": "VA-30k_dish-cutout.png"
+        },
+        "right": {
+          "eyebrow": "TANG CHINA · 7TH–8TH C.",
+          "title": "Floral Silver Stem Cup",
+          "catalog": "CMA 1951.396",
+          "imageAsset": "VA-30f_stem-cup-cutout.png"
+        },
+        "conclusion": "Post-651 elites carried western craft east."
+      }
+    },
+    "VA-31n_sc17_parchment": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C2",
+        "topTag": "AMN-8 · KENTOSHI EMBASSIES (630–838 CE)",
+        "title": "Surviving Instruments & Performance",
+        "ornament": "orn:ORN-01",
+        "left": {
+          "eyebrow": "NARA, JAPAN · 8TH C.",
+          "title": "Gigaku Mask",
+          "catalog": "CMA 1949.158",
+          "imageAsset": "VA-30a_mask-cutout.png"
+        },
+        "right": {
+          "eyebrow": "TANG CHINA · C. 6TH–7TH C.",
+          "title": "Angular Harp Figurine",
+          "catalog": "CMA 1931.450",
+          "imageAsset": "VA-30g_harpist-front-cutout.png"
+        },
+        "conclusion": "Japanese envoys carried Tang forms back to Nara."
+      }
+    },
+    "VA-31o_sc21_ceramics": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C2",
+        "topTag": "AMN-8 · 9TH-CENTURY RETURN FLOW",
+        "title": "Tang White Ware & Abbasid Ceramic Response",
+        "ornament": "orn:ORN-05",
+        "left": {
+          "eyebrow": "TANG CHINA · 9TH CENTURY",
+          "title": "Tang White Ware Bowl",
+          "catalog": "CMA 1918.470",
+          "imageAsset": "VA-30o_tang-bowl-cutout.png"
+        },
+        "right": {
+          "eyebrow": "ABBASID IRAQ · 9TH CENTURY",
+          "title": "Green-Splashed Dish",
+          "catalog": "CMA 1915.304",
+          "imageAsset": "VA-30p_abbasid-dish-cutout.png"
+        },
+        "conclusion": "Trade ran both ways across Eurasia."
+      }
+    },
+    "VA-31p_sc23_plinth": {
+      "component": "TwoObjectComparison",
+      "alpha": "opaque",
+      "props": {
+        "variant": "C3",
+        "topTag": "AMN-8 · SURVIVING EVIDENCE",
+        "title": "Empires Vanished · Made Forms Endured",
+        "ornament": "orn:ORN-03",
+        "left": {
+          "eyebrow": "TANG CHINA · 7TH–8TH C.",
+          "title": "Tang Silver Stem Cup",
+          "catalog": "CMA 1951.396",
+          "imageAsset": "VA-30f_stem-cup-cutout.png"
+        },
+        "right": {
+          "eyebrow": "NARA, JAPAN · 8TH C.",
+          "title": "Gigaku Mask",
+          "catalog": "CMA 1949.158",
+          "imageAsset": "VA-30a_mask-cutout.png"
+        },
+        "conclusion": "Crafted memory outlasted every border."
+      }
+    },
+    "VA-31q_sc10_harpist_angles": {
+      "component": "ArchivalPairedPlates",
+      "alpha": "opaque",
+      "props": {
+        "variant": "B3",
+        "topTag": "AMN-8 · INSTRUMENT STUDY (CMA 1931.450)",
+        "title": "Angular Harp Geometry — Dual Angles",
+        "subtitle": "(Curved Soundbox & Sound-Box Support)",
+        "left": {
+          "title": "Front View",
+          "subtitle": "Seated figure cradling vertical harp",
+          "imageAsset": "VA-30g_harpist-front-cutout.png"
+        },
+        "right": {
+          "title": "Rear / Profile View",
+          "subtitle": "Long vertical soundbox & base pedestal",
+          "imageAsset": "VA-30h_harpist-side-cutout.png"
+        },
+        "sourcePill": "SOURCE: Cleveland Museum of Art (1931.450 · CC0 Open Access)"
+      }
+    },
+    "VA-31r_sc20_taq_kugo": {
+      "component": "ArchivalPairedPlates",
+      "alpha": "opaque",
+      "props": {
+        "variant": "B1",
+        "topTag": "AMN-8 · ARCHIVAL PARALLEL (BO LAWERGREN)",
+        "title": "Sasanian Rock Relief vs. Shoso-in Angular Harp",
+        "subtitle": "(Iranian Precedent — Surviving Nara Example)",
+        "left": {
+          "title": "Taq-e Bostan Relief",
+          "subtitle": "Boar-hunt boat harpists (Iran · 1840s–60s photo)",
+          "imageAsset": "VA-30q_taq-relief.png"
+        },
+        "right": {
+          "title": "Shoso-in Kugo Harp",
+          "subtitle": "Nara wooden example (Meiji replica, 1900 PD)",
+          "imageAsset": "VA-30e_kugo-right.png"
+        },
+        "sourcePill": "SOURCE: The Met (1977.683.59 · CC0) | Tokyo Imperial Museum (1900 · PD)"
+      }
+    },
+    "VA-31s_sc4_timeline": {
+      "component": "TimelineEventCard",
+      "alpha": "opaque",
+      "props": {
+        "variant": "A2",
+        "eyebrow": "NIHON SHOKI · CHRONICLE RECORD",
+        "title": "Gigaku Reaches Japan via Mainland Envoys",
+        "items": [
+          {
+            "dateBadge": "612 CE",
+            "heading": "Mimashi Arrives in Nara",
+            "detail": "Chronicle notes the performer Mimashi brought gigaku dances learned in southern China."
+          },
+          {
+            "dateBadge": "720 CE",
+            "heading": "Recorded in the Nihon shoki",
+            "detail": "Compiled imperial history preserves the earliest written date for gigaku court mask theatre."
+          }
+        ],
+        "statValue": "612 CE",
+        "statLabel": "EARLIEST RECORD"
+      }
+    },
+    "VA-31t_sc16_timeline": {
+      "component": "TimelineEventCard",
+      "alpha": "opaque",
+      "props": {
+        "variant": "A2",
+        "eyebrow": "7TH-CENTURY TRANSITION",
+        "title": "From Sasanian Collapse to Tang Cosmopolitanism",
+        "items": [
+          {
+            "dateBadge": "651 CE",
+            "heading": "Fall of the Sasanian Dynasty",
+            "detail": "Persian nobles, artisans, and silver craft traditions dispersed eastward along Silk Road hubs."
+          },
+          {
+            "dateBadge": "7TH–8TH C.",
+            "heading": "Tang & Nara Synthesis",
+            "detail": "Motifs from Iran converged with Sogdian trade and flourished inside Chang'an and Nara."
+          }
+        ],
+        "statValue": "651 CE",
+        "statLabel": "TRANSITION ERA"
+      }
+    },
+    "VA-31u_sc18_masks": {
+      "component": "TimelineEventCard",
+      "alpha": "opaque",
+      "props": {
+        "variant": "A1",
+        "eyebrow": "NARA MUSEUM SURVIVALS",
+        "title": "Temple Collections Preserved Wood & Lacquer",
+        "backdrop": "bg:BG-01",
+        "items": [
+          {
+            "dateBadge": "TODAI-JI",
+            "heading": "Over Two Hundred Masks Preserved",
+            "detail": "Hundreds of 8th-century wooden gigaku masks survived inside Nara temple storehouses."
+          },
+          {
+            "dateBadge": "752 CE",
+            "heading": "Eye-Opening Ceremony Ritual",
+            "detail": "Processional dance masks used during the Great Buddha consecration at Todai-ji."
+          }
+        ],
+        "statValue": "200+",
+        "statLabel": "SURVIVING NARA MASKS"
       }
     }
   },

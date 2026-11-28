@@ -6,8 +6,9 @@ import {FONT_FAMILIES, LocalFontProvider, pickDisplayFont} from "../core/Typogra
 import {ArtifactHeroProps, BridgeInputProps, validateBridgeInput} from "../core/schema";
 import {resolveAssetUrl, resolveBgUrl, resolveMuseumTokens} from "../presets/amn8MuseumTheme";
 import {AccentRuleBar, BackdropImage, FlankedTagRule, FloorSpotlightStage} from "./MuseumChrome";
+import {MetallicSpecularSweep, MuseumWebGLStage} from "./MuseumWebGLStage";
 
-export const ARTIFACT_HERO_VERSION = "1.0.0";
+export const ARTIFACT_HERO_VERSION = "1.1.0";
 
 const HeroLeftPlaque: React.FC<{
   props: ArtifactHeroProps; lang: string; gold: string; cream: string; vellum: string; scale: number; progress: number;
@@ -36,7 +37,7 @@ const HeroLeftPlaque: React.FC<{
   );
 };
 
-const HeroArtifactStage: React.FC<{artSrc: string; camZoom: number; artReveal: number; scale: number}> = ({artSrc, camZoom, artReveal, scale}) => (
+const HeroArtifactStage: React.FC<{artSrc: string; camZoom: number; artReveal: number; scale: number; sweepNorm?: number}> = ({artSrc, camZoom, artReveal, scale, sweepNorm}) => (
   <>
     <FloorSpotlightStage leftPct={51} widthPct={40} bottomPct={81} warmGlow />
     <div style={{
@@ -44,7 +45,10 @@ const HeroArtifactStage: React.FC<{artSrc: string; camZoom: number; artReveal: n
       display: "flex", alignItems: "center", justifyContent: "center",
       opacity: artReveal, transform: `scale(${camZoom.toFixed(4)})`,
     }}>
-      <Img src={artSrc} style={{maxWidth: "100%", maxHeight: "100%", objectFit: "contain", filter: "drop-shadow(0 22px 36px rgba(0,0,0,0.88))"}} />
+      <div style={{position: "relative", width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center"}}>
+        <Img src={artSrc} style={{maxWidth: "100%", maxHeight: "100%", objectFit: "contain", filter: "drop-shadow(0 22px 36px rgba(0,0,0,0.88))"}} />
+        {sweepNorm !== undefined && <MetallicSpecularSweep normTime={sweepNorm} maskUrl={artSrc} />}
+      </div>
     </div>
   </>
 );
@@ -52,7 +56,7 @@ const HeroArtifactStage: React.FC<{artSrc: string; camZoom: number; artReveal: n
 export const ArtifactHeroShowcase: React.FC<BridgeInputProps<ArtifactHeroProps>> = (rawInput) => {
   const input = useMemo(() => validateBridgeInput<ArtifactHeroProps>(rawInput), [rawInput]);
   const props = input.props;
-  const {width, durationInFrames} = useVideoConfig();
+  const {width, height, durationInFrames} = useVideoConfig();
   const frame = useCurrentFrame();
   const scale = width / 1920;
   const tk = useMemo(() => resolveMuseumTokens(input.themePack), [input.themePack]);
@@ -65,6 +69,7 @@ export const ArtifactHeroShowcase: React.FC<BridgeInputProps<ArtifactHeroProps>>
     <LocalFontProvider assetBaseUrl={input.assetBaseUrl} themePack={input.themePack}>
       <AbsoluteFill style={{backgroundColor: tk.darkBg, overflow: "hidden"}}>
         <BackdropImage src={resolveBgUrl(input.assetBaseUrl, props.backdrop, "BG-01")} scaleFactor={1 + 0.015 * norm} overlayGradient={heroOverlay} />
+        {props.webgl !== false && <MuseumWebGLStage width={width} height={height} normTime={norm} spotXs={[0.72]} showCones showDust goldHex={tk.gold} />}
         {credit && (
           <div style={{position: "absolute", top: 30 * scale, left: 0, right: 0, textAlign: "center", fontFamily: FONT_FAMILIES.serif, fontStyle: "italic", fontSize: 20 * scale, color: tk.cream, opacity: 0.85 * reveal}}>
             {credit}
@@ -72,7 +77,7 @@ export const ArtifactHeroShowcase: React.FC<BridgeInputProps<ArtifactHeroProps>>
         )}
         <FlankedTagRule tag={resolveText(props.topTag, input.lang)} accent={tk.gold} scale={scale} topPx={74} reveal={reveal} />
         <HeroLeftPlaque props={props} lang={input.lang} gold={tk.gold} cream={tk.cream} vellum={tk.vellum} scale={scale} progress={reveal} />
-        <HeroArtifactStage artSrc={resolveAssetUrl(input.assetBaseUrl, props.imageAsset)} camZoom={1 + (props.cameraPush ?? 0.032) * easeInOutCubic(norm)} artReveal={easeOutCubic(segmentProgress(norm, 0.04, 0.30))} scale={scale} />
+        <HeroArtifactStage artSrc={resolveAssetUrl(input.assetBaseUrl, props.imageAsset)} camZoom={1 + (props.cameraPush ?? 0.032) * easeInOutCubic(norm)} artReveal={easeOutCubic(segmentProgress(norm, 0.04, 0.30))} scale={scale} sweepNorm={props.specularSweep !== false ? norm : undefined} />
       </AbsoluteFill>
     </LocalFontProvider>
   );

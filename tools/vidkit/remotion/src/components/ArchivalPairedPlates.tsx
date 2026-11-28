@@ -6,8 +6,9 @@ import {FONT_FAMILIES, LocalFontProvider, pickDisplayFont} from "../core/Typogra
 import {ArchivalPairedPlatesProps, BridgeInputProps, validateBridgeInput} from "../core/schema";
 import {moodForVariant, resolveAssetUrl, resolveBgUrl, resolveMuseumTokens, resolveOrnUrl, VariantMood} from "../presets/amn8MuseumTheme";
 import {AccentRuleBar, BackdropImage, FlankedTagRule, SourcePillBar} from "./MuseumChrome";
+import {MuseumWebGLStage} from "./MuseumWebGLStage";
 
-export const ARCHIVAL_PAIRED_PLATES_VERSION = "1.0.0";
+export const ARCHIVAL_PAIRED_PLATES_VERSION = "1.1.0";
 
 const FramedArchivalCard: React.FC<{
   side: "left" | "right"; imgSrc: string; title: string; subtitle: string;
@@ -55,7 +56,7 @@ export const ArchivalPairedPlates: React.FC<BridgeInputProps<ArchivalPairedPlate
   const input = useMemo(() => validateBridgeInput<ArchivalPairedPlatesProps>(rawInput), [rawInput]);
   const props = input.props;
   const variant = props.variant || "B1";
-  const {width, durationInFrames} = useVideoConfig();
+  const {width, height, durationInFrames} = useVideoConfig();
   const frame = useCurrentFrame();
   const scale = width / 1920;
   const tk = useMemo(() => resolveMuseumTokens(input.themePack), [input.themePack]);
@@ -69,6 +70,7 @@ export const ArchivalPairedPlates: React.FC<BridgeInputProps<ArchivalPairedPlate
     <LocalFontProvider assetBaseUrl={input.assetBaseUrl} themePack={input.themePack}>
       <AbsoluteFill style={{backgroundColor: mood.isLight ? tk.vellum : tk.darkBg, overflow: "hidden"}}>
         <BackdropImage src={resolveBgUrl(input.assetBaseUrl, props.backdrop, mood.bgId)} scaleFactor={1 + 0.012 * norm} overlayGradient={mood.isLight ? undefined : darkGrad} />
+        {!mood.isLight && <MuseumWebGLStage width={width} height={height} normTime={norm} spotXs={[0.28, 0.72]} showCones={false} showDust goldHex={tk.gold} />}
         {variant === "B3" && <Img src={resolveOrnUrl(input.assetBaseUrl, "ORN-02")} style={{position: "absolute", bottom: -24 * scale, right: 32 * scale, width: 280 * scale, opacity: 0.22}} />}
         <ArchivalHeaderChrome topTag={resolveText(props.topTag, input.lang)} title={resolveText(props.title, input.lang)} subtitle={resolveText(props.subtitle, input.lang)} lang={input.lang} mood={mood} scale={scale} progress={headP} />
         <FramedArchivalCard side="left" imgSrc={resolveAssetUrl(input.assetBaseUrl, props.left.imageAsset)} title={resolveText(props.left.title, input.lang)} subtitle={resolveText(props.left.subtitle, input.lang)} mood={mood} scale={scale} progress={easeOutCubic(segmentProgress(norm, 0.08, 0.34))} zoom={zoom} />

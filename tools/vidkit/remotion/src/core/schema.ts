@@ -100,6 +100,8 @@ export interface ArtifactHeroProps {
   imageAsset: string;
   backdrop?: string;
   cameraPush?: number;
+  webgl?: boolean;
+  specularSweep?: boolean;
 }
 
 export interface ComparisonSideSpec {
@@ -119,6 +121,8 @@ export interface TwoObjectComparisonProps {
   conclusion?: LocalizedText;
   footer?: LocalizedText;
   backdrop?: string;
+  webgl?: boolean;
+  specularSweep?: boolean;
 }
 
 export interface ArchivalPlateItemSpec {

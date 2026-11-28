@@ -2,9 +2,9 @@
   "schema_version": 1,
   "components": {
     "HistoricalMap": "1.0.0",
-    "ArtifactHeroShowcase": "1.0.0",
-    "TwoObjectComparison": "1.0.0",
-    "ArchivalPairedPlates": "1.0.0",
+    "ArtifactHeroShowcase": "1.1.0",
+    "TwoObjectComparison": "1.1.0",
+    "ArchivalPairedPlates": "1.1.0",
     "TimelineEventCard": "1.0.0"
   }
 }
