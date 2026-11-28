@@ -10,7 +10,7 @@ Epic giả định 116 ms mỗi khung của `VP-022_en` là chi phí ghép hình
 - ✅ Fact: 28 chuỗi Remotion dựng trong lần dựng 1.712 giây cộng lại 1.118 giây theo `render-metrics.json` (chưa gồm khởi động `node`), dựng lười và lần lượt bên trong vòng khung.
 - ✅ Fact: `build/motion_cache` có 64 mục, 39,7 GiB; một chuỗi 1080p từ vài trăm MiB.
 - ✅ Fact: ghép một khung 1080p đơn luồng gồm đọc PNG khoảng 33 ms, lấy mẫu 1:1 khoảng 26 ms (cho ra đúng byte nguồn), ghi canvas và đổi RGB khoảng 16 ms.
-- ✅ Fact: `angle` so với `null` (30 đến 45 khung, mỗi loại đo hai lần trở xuống): `ArtifactHeroShowcase` và `TwoObjectComparison` nhanh hơn khoảng 22 đến 23% ở thời gian dựng; `HistoricalMap` dao động hai chiều; khoảng 60% điểm ảnh khác nhau, dưới 0,4% khác quá 8 mức.
+- ✅ Fact: `angle` so với `null` (30 đến 45 khung, mỗi loại đo hai lần trở xuống): `ArtifactHeroShowcase` và `TwoObjectComparison` nhanh hơn khoảng 21 đến 25% ở thời gian dựng (hai lần đo); `HistoricalMap` dao động hai chiều; khoảng 60% điểm ảnh khác nhau, dưới 0,4% khác quá 8 mức.
 
 ## 2. Options
 | Option | Benefit | Cost and risk | Evidence |
