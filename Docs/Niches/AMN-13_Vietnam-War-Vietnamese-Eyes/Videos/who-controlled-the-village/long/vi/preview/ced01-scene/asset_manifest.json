@@ -1,57 +1,74 @@
 {
-  "status": "technical preview only; not QG6/QG8 acceptance",
+  "status": "CED-01 scene proof v2 (pre-HG2; not final episode QC)",
   "profile": "CED-01",
   "evidence_class": "T8-STYLIZED-ILLUSTRATION",
   "claim_anchor": "F-04 / SRC-444; illustration itself does not establish claim",
-  "historical_reference": "VA-24b / NARA652988; generic period context, not identified Long An hamlet",
+  "historical_reference": "VA-24b / NARA652988 (REF_VA24b_6s.png, REF_VA24b_14s.png); generic period context, not identified Long An hamlet",
   "format": {
     "width": 1920,
     "height": 1080,
     "fps": 24,
-    "seconds": 12,
+    "seconds": 12.0,
     "frames": 288
   },
   "narration": "none; timing_silence.wav and timing.srt are synthetic timing anchors, not voice",
   "generation": {
-    "calls": 3,
+    "v002_calls": 3,
     "successful_outputs": 3,
-    "repair_calls": 0,
-    "cost": "Unknown; no new paid plan or external API purchased"
+    "raw_generator_size": [
+      1376,
+      768
+    ],
+    "scaled_working_size": [
+      2048,
+      1152
+    ],
+    "cost": "Unknown; built-in image-generator tool, no new paid plan"
   },
-  "native_resolution_warning": "1672x941 sources; sample export scales up. This is not native 1080p source quality and cannot pass final resolution acceptance.",
+  "resolution_note": "Raw image-generator output ceiling is 1376x768, cleanly scaled via Lanczos to 2048x1152 for overscan; replace with >=1920x1080 native source before final episode QC if available.",
   "files": [
     {
-      "file": "KF_gate_v001.png",
+      "file": "KF_gate_v002.png",
       "size": [
-        1672,
-        941
+        2048,
+        1152
       ],
       "mode": "RGB",
       "alpha_extrema": null,
-      "sha256": "0377d49107c2e8dfe434e534c31af124f386ada785563702b79ca227900e1417"
+      "sha256": "af39467cfd7d6b1725fb994e4edca73c331c1563208570adf006ee775a44f10e"
     },
     {
-      "file": "BG_gate_clean_v001.png",
+      "file": "BG_gate_clean_v002.png",
       "size": [
-        1672,
-        941
+        2048,
+        1152
       ],
       "mode": "RGB",
       "alpha_extrema": null,
-      "sha256": "c400cf2c362e0be0580ff93528ba25fc173f96bdc37649cfe41322cd26cbb728"
+      "sha256": "34068b23c59cb9202d107b1e05066af9841b9918ee7b80f360c8e2403fc152dd"
     },
     {
-      "file": "FG_bamboo_v001.png",
+      "file": "FG_berm_stakes_v002.png",
       "size": [
-        1672,
-        941
+        2048,
+        1152
       ],
       "mode": "RGBA",
       "alpha_extrema": [
         0,
         255
       ],
-      "sha256": "a97a71714bd15b9a0a83e0f3f9fea123cde611d1f9210357bf2c96b472ebe6d7"
+      "sha256": "a7c51d057cebc7d0dd587df5bf1d7a0435e16e09a9a899c59d5a69b55b167554"
+    },
+    {
+      "file": "composite_check_v002.png",
+      "size": [
+        2048,
+        1152
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sha256": "9beaeee832afae98686c38bbb8673f71d081a8a2e6fbcae95b001723078e4fdd"
     },
     {
       "file": "REF_VA24b_6s.png",
