@@ -1,6 +1,6 @@
 # EPIC-032 — Phương pháp sản xuất CED-01 nhiều layer được kiểm định bằng pilot
 
-- **Status:** 🟡 Phase 2 Done (`7/10`: `A–G` xong) — OPT-B duyệt (`D-182`), `D-184` khóa; sẵn sàng mở Phase 3 (`H/I/J`).
+- **Status:** ✅ Done (2026-11-29, `10/10` · `CONDITIONAL PASS`). [TASK-019](../../backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) theo dõi phần kiểm định và quyết định khóa chuẩn.
 - **Origin:** [PRO-012](../../proposal/PRO-012.md), kế hoạch theo yêu cầu Owner ngày 2026-11-29 (SRC-523).
 - **North star:** [CED-01](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) và charter đề xuất [PRO-012 §2](../../proposal/PRO-012.md).
 - **Phases:** Charter: written — PRO-012 Accepted theo D-182 · Discover: đề xuất audit nội bộ ở A, không nghiên cứu chọn ngách/engine mới · De-risk: scene 10–15 giây rồi đoạn 60–90 giây ở F–J, chưa thực hiện · Decisions: kế thừa D-175/D-181; thay đổi định nghĩa/acceptance được B trình Owner trước khi áp dụng.
@@ -88,4 +88,4 @@ Toàn tập, rollout, engine mới, paid plan mới, publish và sửa việc d�
 
 - **2026-11-29** — Soạn kế hoạch để Owner xem trước; 10 child Draft, chưa có execution, generation hoặc render; PRO-012/Q-039 còn pending.
 
-**Next:** Rà và review độc lập thiết kế C/D; sau đó khóa contract E/F theo phụ thuộc. Sau verdict pilot: lập kế hoạch toàn tập, chưa chia task thực thi ở epic này.
+**Next:** Tiếp tục [TASK-019](../../backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) theo các điều kiện trong [kết luận EPIC-032J](completed/EPIC-032J_review-production-readiness.md#7-kiểm-lại-sau-khi-bổ-sung-s03-2026-11-29). Owner quyết định khóa CED-01 v1.0. Sau khi đạt điều kiện HG-2, lập kế hoạch sản xuất toàn tập.

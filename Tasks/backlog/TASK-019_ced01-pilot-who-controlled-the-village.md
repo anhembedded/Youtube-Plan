@@ -37,5 +37,7 @@ Xác thực đặc tả đề xuất [`CED-01` v1.0](../../Docs/Project-Manageme
 
 ## Resume
 
-- Đã có 5/5 mẫu pilot và hai motion test. Bản 68 giây có S03 được probe và đo lại, 0 FLAG và VI-2 còn REVIEW tại giây 62 và 66.
-- Còn quyết định khóa CED-01 v1.0 của Owner. Hồ sơ HG-2 vẫn cần kiểm nguồn native và các lỗi đã ghi trong EPIC-032J.
+- **Last verified:** Commit `7ff1b0a4` trên `wip/amn13` chứa pilot `CED01_pilot_optionC_68s_qc02.mkv` (SHA-256 `890e2a773282`). Có 5/5 mẫu và hai motion test từ vòng EPIC-032J. Bản QC02 đã Việt hóa SC-4, dời thẻ SC-5, giữ nhãn qua điểm cắt và đồng bộ cảnh cận phương án C. Kiểm 77 khung trên 7 contact sheet. VI-1/2/3 đạt. MO-10 cần kiểm nhịp giây 44–50 khi có giọng.
+- **Unchecked criteria:** Ảnh gốc tối thiểu 1920×1080 cho cảnh cổng gác và cảnh cận theo điều kiện trước HG-2 của EPIC-032J. Giọng dẫn, độ rõ trên điện thoại và HG-2 thuộc phần bàn giao sản xuất.
+- **Blocker:** Ảnh gốc hiện có lần lượt 1376×768 theo ghi nhận sản xuất và 1024×576 theo đo tệp. CED-01 v1.0 đang Proposed, chờ Owner quyết định khóa.
+- **Next action:** Khi có ảnh gốc đạt kích thước, thay hai master và kiểm lại lớp tách, khung hình và chuyển động. Bổ sung giọng vào vòng kiểm nhịp khi Owner bàn giao.
