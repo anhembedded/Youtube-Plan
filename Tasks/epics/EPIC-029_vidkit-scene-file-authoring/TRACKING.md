@@ -1,0 +1,63 @@
+# EPIC-029 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — no deadline (Clarify C4).
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-029 - Viet scenes.json chac tay
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    Thiet ke va ra thiet ke               :done,    s1, 2026-11-29, 1d
+
+    section Work
+    EPIC-029A Danh muc khoa cot loi               :         a, after s1, 2d
+    EPIC-029B Danh muc khoa FX-08 den FX-29       :         b, after a, 2d
+    EPIC-029C Bo doc dung danh muc                :         c, after b, 2d
+    EPIC-029D Ra doc lap A den C                  :         d, after c, 1d
+    EPIC-029F Moi canh mot tep                    :         f, after d, 2d
+    EPIC-029E Gian do va video-describe           :         e, after d, 2d
+    EPIC-029G Lenh video-scenes-split             :         g, after f, 1d
+    EPIC-029H Ra doc lap E den G                  :         h, after e g, 1d
+    Dong epic                             :milestone, m1, after h, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-029A](incomplete/EPIC-029A_key-catalogue-core.md) | Danh mục khóa: cấp tệp, cảnh, FX-01 đến FX-07 | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-029B](incomplete/EPIC-029B_key-catalogue-rich-effects.md) | Danh mục khóa FX-08 đến FX-29 | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-029C](incomplete/EPIC-029C_reader-uses-catalogue.md) | Bộ đọc kiểm khóa và kiểu | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-029D](incomplete/EPIC-029D_review-a-to-c.md) | Rà độc lập A đến C | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-029F](incomplete/EPIC-029F_scene-include-files.md) | Mỗi cảnh một tệp qua `include` | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-029E](incomplete/EPIC-029E_schema-and-describe.md) | Giản đồ JSON, `KEYS.md`, `video-describe` | `main` / không PR | 🟢 | 🔵 Planned | — |
+| [EPIC-029G](incomplete/EPIC-029G_scenes-split-command.md) | Lệnh `video-scenes-split` | `main` / không PR | 🟢 | 🔵 Planned | — |
+| [EPIC-029H](incomplete/EPIC-029H_review-e-to-g.md) | Rà độc lập E đến G | `main` / không PR | 🟡 | 🔵 Planned | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-29 | Scaffold | Thiết kế, rà thiết kế vòng 1 và sửa; chia 8 task. |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Owner duyệt Q-038 (ngoại lệ `VK-49`) | A, E, G | Owner | 🟡 Open |

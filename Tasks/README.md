@@ -50,6 +50,10 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-025](epics/EPIC-025_vidkit-preview-profile-and-gpu-pipeline/README.md) | Hồ sơ `--quality preview` (`480p @ 10 fps`), tối ưu GPU/RAM (`motion_cache` pre-warm, `gl="angle"`) & nâng cấp `vidkit` từ `VP-022_en` | ✅ Done (2026-11-29) | Xong; các điểm còn mở owner đã chấp nhận (SRC-520), ghi ở cuối README của epic |
 | [EPIC-026](epics/EPIC-026_vidkit-qc-and-handoff/README.md) | QC theo ngách, chỉ dẫn bàn giao và bảo toàn bản dựng tốt trong Vidkit | 🔵 Planned (0/6, A Ready) | EPIC-026A chốt hợp đồng trạng thái và bằng chứng QC |
 | [EPIC-027](epics/EPIC-027_motion-comic-spike-village-in-motion/README.md) | Technical & Artistic Spike Motion Comic lập trình bằng code (`SPIKE-01 — A Village in Motion`, `AMN-13 VI`) | ✅ Done (2026-11-29; `5/5` task con `A–E` xong) | Chốt mô hình Hybrid `vidkit` + Remotion (`VK-91`) tại [D-175](../Docs/Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md), chưa gắn Godot vào lõi `vidkit` |
+| [EPIC-028](epics/EPIC-028_vidkit-ci-and-open-points/README.md) | CI của `main` xanh lại; đóng điểm còn mở của EPIC-024, EPIC-025 | 🔵 Planned (0/6, A, B, C, E, F Ready) | EPIC-028A: sửa 11 liên kết hỏng, `numpy` không bắt buộc |
+| [EPIC-029](epics/EPIC-029_vidkit-scene-file-authoring/README.md) | AI viết `scenes.json` chắc tay: danh mục khóa, giản đồ JSON, `video-describe`, mỗi cảnh một tệp | 🔵 Planned (0/8) | Owner duyệt Q-038, rồi EPIC-029A |
+| [EPIC-030](epics/EPIC-030_vidkit-json-output/README.md) | AI đọc kết quả mọi lệnh `vidkit` bằng JSON (`--json`) | 🔵 Planned (0/4, A Ready) | EPIC-030A: khung JSON |
+| [EPIC-031](epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | Storyboard không cần giọng; ảnh phương án bằng `--scenes` | 🔵 Planned (0/4, A Ready) | EPIC-031A: thời gian ước lượng |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 
 ## Standalone tasks
