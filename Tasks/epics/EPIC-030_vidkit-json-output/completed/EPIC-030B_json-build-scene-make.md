@@ -87,7 +87,10 @@ D-179 §3.2 bước 3 liệt kê các chỗ tạo `ConsoleReporter()` phải tha
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–4 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | Mọi test OK | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | Mọi test OK | Not done | Not done |
+| 2 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | Mọi test OK | Not done | Not done |
+| 3 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | Mọi test OK | Not done | Not done |
+| 4 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | Mọi test OK | Not done | Not done |
 | 5 | `fc.exe` mốc và bản sau (stdout, stderr, hai ca) | Không khác | Not done | Not done |
 | — | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | unit, module, integration OK; 0 phát hiện | Not done | Not done |
 

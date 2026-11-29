@@ -30,7 +30,7 @@ D-180 §3.2. Cổng storyboard của owner (D-119) cần một khung mỗi cản
 | `tools/vidkit/vidkit/project/impl/video_frame_cli.py` | `StandardFrameCommand.run` (cách vẽ khung, `still_only`) | Authoritative | `27711f60` |
 | `tools/vidkit/vidkit/qa/impl/grid_sheet_maker.py` | cách vẽ tờ và chữ nhãn (phông) | Reference | `27711f60` |
 | `tools/vidkit/vidkit/qa/contracts/review.py` | `SheetMaker` làm mẫu cổng | Reference | `27711f60` |
-| Sau A: `EstimatedSubtitleReader`, `SilentAudioPlanner`, `compose_video(subtitles=, audio_planner=)`, `script_readers(pack)`, `BuiltVideo.scene_spans` | | Authoritative | |
+| Sau A: `EstimatedSubtitleReader`, `SilentAudioPlanner`, `compose_video(subtitles=, audio_planner=)`, `script_readers(pack)`, `BuiltVideo.scene_spans` | các tên đã nêu ở cột đầu | Authoritative | theo commit của task trước |
 
 ### 1.4 Scope
 - **In-scope:** `qa/contracts/storyboard.py` (cổng `StoryboardSheet`), `qa/impl/pillow_storyboard_sheet.py`, xuất ở `vidkit/qa/__init__.py`; `project/impl/video_storyboard_cli.py`; `StoryboardOptions` (`options.py`), cổng `StoryboardCommand` (`commands.py`), mục `DATA_ALLOWLIST`; đăng ký ở `cli.py`; test `tests/unit/qa/test_storyboard_sheet.py`, `tests/integration/test_video_storyboard.py`; USAGE §2; `docs/modules/qa.md`.

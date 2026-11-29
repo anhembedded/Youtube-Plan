@@ -29,7 +29,7 @@ D-178 §1: 474 cảnh báo sai che một lỗi thật (FX-01 `focus`); giá tr�
 | :--- | :--- | :--- | :--- |
 | [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) | §3.2 | Authoritative | Accepted |
 | `tools/vidkit/vidkit/project/impl/scene_file_reader.py` | toàn tệp (340 dòng) | Authoritative | `27711f60` |
-| `tools/vidkit/vidkit/project/models/scene_keys.py` | sau A, B | Authoritative | |
+| `tools/vidkit/vidkit/project/models/scene_keys.py` | sau A, B | Authoritative | theo commit của task trước |
 | `tools/vidkit/tests/module/project/test_scene_file_reader.py` | test hiện có | Reference | `27711f60` |
 | `tools/vidkit/vidkit/project/impl/layer_factories.py`, `card_factory.py`, `gap_factories.py`, `plate_options.py`, `caption_factories.py` | nơi đọc khóa cho test hai chiều | Reference | `27711f60` |
 
@@ -87,7 +87,9 @@ D-178 §1: 474 cảnh báo sai che một lỗi thật (FX-01 `focus`); giá tr�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–3 | `python -m unittest tests.module.project.test_scene_key_catalogue -v` (trong `tools/vidkit`) | 4 OK | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_scene_key_catalogue -v` (trong `tools/vidkit`) | 4 OK | Not done | Not done |
+| 2 | `python -m unittest tests.module.project.test_scene_key_catalogue -v` (trong `tools/vidkit`) | 4 OK | Not done | Not done |
+| 3 | `python -m unittest tests.module.project.test_scene_key_catalogue -v` (trong `tools/vidkit`) | 4 OK | Not done | Not done |
 | 4 | Script bước 8 | Bằng nhau | Not done | Not done |
 | — | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | OK; 0 phát hiện | Not done | Not done |
 

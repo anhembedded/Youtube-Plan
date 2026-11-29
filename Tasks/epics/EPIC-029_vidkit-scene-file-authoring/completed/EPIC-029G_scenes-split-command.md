@@ -29,7 +29,7 @@ Sau EPIC-029F, `include` đọc được; tách tay 30 cảnh dễ sai. D-178 §
 | [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) | §3.4 (lệnh `video-scenes-split`) | Authoritative | Accepted |
 | `tools/vidkit/vidkit/project/impl/video_new_cli.py` | mẫu lệnh | Reference | `27711f60` |
 | `tools/vidkit/vidkit/project/impl/json_project_loader.py` | đọc `project.json` (`inputs.scenes`) | Reference | `27711f60` |
-| `tools/vidkit/vidkit/project/impl/scene_includes.py` | sau F | Authoritative | |
+| `tools/vidkit/vidkit/project/impl/scene_includes.py` | sau F | Authoritative | theo commit của task trước |
 
 ### 1.4 Scope
 - **In-scope:** `project/impl/video_scenes_split_cli.py` (mới), cổng `SplitCommand` (`commands.py`), `SplitOptions` (`options.py`), mục `DATA_ALLOWLIST`, đăng ký ở `cli.py`, test `tests/module/project/test_video_scenes_split.py`, USAGE §2.
@@ -76,7 +76,9 @@ Sau EPIC-029F, `include` đọc được; tách tay 30 cảnh dễ sai. D-178 §
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–3 | `python -m unittest tests.module.project.test_video_scenes_split -v` (trong `tools/vidkit`) | 3 OK | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_video_scenes_split -v` (trong `tools/vidkit`) | 3 OK | Not done | Not done |
+| 2 | `python -m unittest tests.module.project.test_video_scenes_split -v` (trong `tools/vidkit`) | 3 OK | Not done | Not done |
+| 3 | `python -m unittest tests.module.project.test_video_scenes_split -v` (trong `tools/vidkit`) | 3 OK | Not done | Not done |
 | — | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | OK; 0 phát hiện | Not done | Not done |
 
 - **Independent review:** Pending — [EPIC-029H](EPIC-029H_review-e-to-g.md).

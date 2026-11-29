@@ -30,7 +30,7 @@ D-178 §3.3. AI và trình soạn thảo cần giản đồ để kiểm kiểu 
 | `tools/vidkit/vidkit/project/models/scene_keys.py` | danh mục | Authoritative | sau D |
 | `tools/vidkit/vidkit/project/impl/video_new_cli.py` | mẫu một lệnh (`add_*_arguments`, lớp `Standard*Command`, `run_video_*`) | Reference | `27711f60` |
 | `tools/vidkit/vidkit/project/contracts/commands.py`, `project/models/options.py` | mẫu cổng lệnh và `*Options` | Reference | `27711f60` |
-| `tools/vidkit/vidkit/project/impl/cli.py` | đăng ký lệnh | Authoritative | |
+| `tools/vidkit/vidkit/project/impl/cli.py` | đăng ký lệnh | Authoritative | theo commit của task trước |
 | `tools/vidkit/docs/USAGE.md` §4 | bảng `\| Mã \| Khóa \|` | Authoritative | `27711f60` |
 
 ### 1.4 Scope

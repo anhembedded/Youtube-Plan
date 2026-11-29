@@ -66,12 +66,12 @@ Năm lệnh còn lại của D-179 §3.3. `video-review` có hàng kiểm (`Chec
 | 0 | Mốc | Lưu chữ của `video-review` trên một MP4 của dự án mẫu (dựng bằng `video-build` ở thư mục tạm) | Mốc |
 | 1 | Năm hàm `add_*_arguments` | Gọi `add_json_argument(parser)` | Có `--json` |
 | 2 | Năm hàm `run_video_*` | Thêm tham số `reporter=None`; thay mọi `ConsoleReporter()` bằng `reporter or ConsoleReporter()` | Một reporter |
-| 3 | `video_frame_cli.py` dòng 63 | `record_output("frame", path)`; lỗi dòng 66 như A | |
-| 4 | `video_pacing_cli.py` | Chỗ in mỗi phát hiện `PacingFinding`: `record_finding(f.code, "warning", f.message, f.scene, f.second)` (tên trường theo lớp `PacingFinding` ở `audio/models/pacing.py`); lỗi dòng 78 như A | |
-| 5 | `video_cutout_cli.py` | Dòng 171, 178, 209: `record_finding("CUTOUT-SKIPPED", "error", <chữ>, file=str(<ảnh>))`; khi ghi cutout `record_output("cutout", target)`; báo cáo `record_output("report", <cutout-report.json>)`; dòng 199 `record_output("sheet", sheet)`; lỗi dòng 165 như A | |
-| 6 | `voice_cli.py` `StandardSubtitlesCommand.run` | Dòng 177: `record_finding("NOTE", "warning", note)`; dòng 182: `record_output("subtitles", out)`; dòng 179 giữ nguyên `print(...)` (đổi sang `warn` sẽ thêm chữ `WARNING: `); lỗi dòng 185 như A | |
-| 7 | `video_review_cli.py` `StandardReviewCommand.run` | Lỗi dòng 121 như A (hàng kiểm đã ghi ở EPIC-030B bước 6) | |
-| 8 | `cli.py` | Truyền `reporter=reporter` cho năm lệnh | |
+| 3 | `video_frame_cli.py` dòng 63 | `record_output("frame", path)`; lỗi dòng 66 như A | Có dữ liệu trong khung `--json` |
+| 4 | `video_pacing_cli.py` | Chỗ in mỗi phát hiện `PacingFinding`: `record_finding(f.code, "warning", f.message, f.scene, f.second)` (tên trường theo lớp `PacingFinding` ở `audio/models/pacing.py`); lỗi dòng 78 như A | Có dữ liệu trong khung `--json` |
+| 5 | `video_cutout_cli.py` | Dòng 171, 178, 209: `record_finding("CUTOUT-SKIPPED", "error", <chữ>, file=str(<ảnh>))`; khi ghi cutout `record_output("cutout", target)`; báo cáo `record_output("report", <cutout-report.json>)`; dòng 199 `record_output("sheet", sheet)`; lỗi dòng 165 như A | Có dữ liệu trong khung `--json` |
+| 6 | `voice_cli.py` `StandardSubtitlesCommand.run` | Dòng 177: `record_finding("NOTE", "warning", note)`; dòng 182: `record_output("subtitles", out)`; dòng 179 giữ nguyên `print(...)` (đổi sang `warn` sẽ thêm chữ `WARNING: `); lỗi dòng 185 như A | Có dữ liệu trong khung `--json` |
+| 7 | `video_review_cli.py` `StandardReviewCommand.run` | Lỗi dòng 121 như A (hàng kiểm đã ghi ở EPIC-030B bước 6) | Có dữ liệu trong khung `--json` |
+| 8 | `cli.py` | Truyền `reporter=reporter` cho năm lệnh | Có dữ liệu trong khung `--json` |
 | 9 | `test_json_output.py` | Năm test, mỗi lệnh một test (`subprocess` chạy `python -m vidkit ... --json` trên dự án mẫu ở thư mục tạm; `video-cutout` dùng ảnh tổng hợp và một ảnh CMYK để có lỗi; nếu thiếu gói tách nền thì kiểm `status: "error"` và `error.fix` có lệnh cài) | 5 test xanh |
 | 10 | `USAGE.md` §2; hướng dẫn `use-vidkit` | Ghi `--json` ở năm hàng; thêm câu ở bước 0 và 6 của hướng dẫn theo AC 6 | Tài liệu khớp |
 | 11 | Kiểm | Lặp bước 0, so | Giống hệt |
@@ -90,8 +90,12 @@ Năm lệnh còn lại của D-179 §3.3. `video-review` có hàng kiểm (`Chec
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–5 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | OK | Not done | Not done |
-| 6 | Đọc hướng dẫn bước 0 và 6 | Có câu về `--json` | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | OK | Not done | Not done |
+| 2 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | OK | Not done | Not done |
+| 3 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | OK | Not done | Not done |
+| 4 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | OK | Not done | Not done |
+| 5 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | OK | Not done | Not done |
+| 6 | `grep -n "\-\-json" .agents/skills/use-vidkit/SKILL.md` (bước 0 và 6) | Có câu về `--json` | Not done | Not done |
 | — | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | unit, module, integration OK; 0 phát hiện | Not done | Not done |
 
 - **Independent review:** Pending — [EPIC-030D](EPIC-030D_review-a-to-c.md).
