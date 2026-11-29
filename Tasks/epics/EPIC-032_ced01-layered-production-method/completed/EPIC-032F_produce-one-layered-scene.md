@@ -75,7 +75,7 @@ Video who-controlled-the-village trong worktree wip/amn13: long/vi/preview/ cùn
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | `ced01-scene/README.md`, `asset_manifest.json`, `REF_VA24b_6s/14s` (`D-184`, không lời/không giả final) | Pass |
+| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và chạy `python .github/scripts/check_docs.py` cùng kiểm tra `ced01-scene/README.md` | Đủ bằng chứng, không suy diễn | `ced01-scene/README.md`, `asset_manifest.json`, `REF_VA24b_6s/14s` (`D-184`, không lời/không giả final) | Pass |
 | 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | `KF_gate_v002`, `BG_gate_clean_v002`, `FG_berm_stakes_v002` (`[0,255]`), `composite_check_v002`, `scenes/SC-1.json` (`include`), `CED01_gate_12s_sample.mp4` (`50.10 s`), `render_0s/6s/11.9s`, `sheet_01.png`, `video-review` (`VI-1..3`, `MO-0/10`, `AU-2/4/5` PASS; `AU-1` `-15.4 LUFS` nhạc không lời) | Pass |
 
 - **Independent review:** Chuyển giao sang `EPIC-032G`.

@@ -78,7 +78,7 @@ Thiết kế contract trong Research, sau duyệt trỏ về CED-01 §10 và cá
 | 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | [CED-01_Asset-and-Scene-Contract.md](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-and-Scene-Contract.md) v0.2 | Pass (reviewer `e7983410` Round 3) |
 | 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | [D-184](../../../../Docs/Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md) + DoR `E/F` đã kiểm trên `main`; review `e7983410` Round 3 PASS (`0` finding) | Pass |
 
-- **Independent review:** Completed — phiên độc lập (`e7983410-78d3-4ce6-ab8f-727e2af77d59`, cùng loại model) chấm **PASS** ở Round 3 (`0` Blocking, `0` Needs-fix, `0` Minor).
+- **Independent review:** Completed — phiên độc lập (`e7983410-78d3-4ce6-ab8f-727e2af77d59`, cùng loại model) chấm **PASS** ở Round 3 (`0` Blocking, `0` Needs-fix, `0` Minor); hồ sơ ghi tại [TRACKING.md](../TRACKING.md) và [CED-01_Asset-and-Scene-Contract.md](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-and-Scene-Contract.md).
 
 ## Resume
 - **Last verified (2026-11-29):** Review độc lập `e7983410` Round 3 xác nhận **PASS** (`0` finding) cho `EPIC-032D` và DoR `E/F`.

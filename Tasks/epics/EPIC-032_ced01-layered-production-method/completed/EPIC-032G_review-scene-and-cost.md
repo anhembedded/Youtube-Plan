@@ -76,7 +76,7 @@ Báo cáo review cạnh scene preview trong video folder; cập nhật task/trac
 | 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | Reviewer `69d12131`: kiểm `render_0s/6s/11.9s.png`, `sheet_01.png`, `KF/BG/FG/composite_v002`, `probe.json`, `asset_manifest.json`, `scenes/SC-1.json` — `0` Blocking, `1` Needs-fix trước `HG-2` (trần `1376×768` của `image-generator` scale lên `2048×1152`), `3` Minor | Pass |
 | 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | Kết luận Phase 2 scene-proof **PASS**: phương pháp dùng tiếp được để mở `H` (`HG-2`/`HG-3` & nguồn native `>= 1080p` giữ nguyên cho production thật) | Pass |
 
-- **Independent review:** Completed — phiên độc lập (`69d12131-0dc5-49b3-979b-5412bd110106`, cùng loại model) chấm **PASS** (`0` Blocking, `1` Needs-fix trước `HG-2`, `3` Minor).
+- **Independent review:** Completed — phiên độc lập (`69d12131-0dc5-49b3-979b-5412bd110106`, cùng loại model) chấm **PASS** (`0` Blocking, `1` Needs-fix trước `HG-2`, `3` Minor); nhật ký ghi tại [TRACKING.md](../TRACKING.md).
 
 ## Resume
 - **Last verified (2026-11-29):** Reviewer độc lập `69d12131` xác nhận **PASS** cho Phase 2 scene-proof v2 (`VP-025_vi` trên `wip/amn13`): style `CED-01` + Nam Bộ phẳng, bám `VA-24b`, alpha sạch `[0, 255]`, `FX-19` `panel: false, edge: 0.0` giữ đục 100% ở `0s/6s/11.9s`, `include` `VK-99`, `1920×1080 @ 24 fps`.
