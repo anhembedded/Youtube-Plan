@@ -13,7 +13,7 @@
 | **`VOICE_PERSONA`** | **Restrained, Grounded & Dignified (Sắc gọn, Điềm tĩnh, Tôn trọng Sự thật):** Kể chuyện như một người am hiểu dẫn dắt qua hồ sơ thực địa — căng thẳng đến từ sự thật và quyết định sinh tử, **tuyệt đối không** bi lụy hóa, không lên gân tuyên truyền, và tách biệt khẩu ngữ TTS với văn bản hiển thị (`03_STYLE_GUIDE.md` §4). | Tầng 3, 5, 7, 8 |
 | **`SCOPE_BOUNDARIES`** | `[SCOPE-MAIN]`: `1955–1975` (Chiến tranh Việt Nam); `[SCOPE-PRE]`: `1945–1954` (chỉ làm tiền đề nhân quả trực tiếp); `[SCOPE-POST]`: `Sau 1975` (chỉ dùng cho chiều ký ức hậu chiến `Memory`, đối chiếu/giải mật hồ sơ & cảnh thực địa `T6-CONTEMPORARY`); `[SCOPE-OUT]`: ngoài các phạm vi trên (cấm nếu thiếu phê duyệt riêng của Owner). | Tầng 0, 1, 2, 7 (`SCOPE-BINDING`) |
 | **`DUAL_AXIS_DEFINITION`** | `Macro Axis` (`[AXIS-MIL]` Military History & Operations) ↔ `Micro Axis` (`[AXIS-HUM]` People & Human Experiences, áp dụng đủ 5 chiều `[HUM-SCHEMA]` hoặc Collective Human Anchor khi khuyết cá nhân `U-n`). | Tầng 3, 4, 7 (`DUAL-AXIS`) |
-| **`NICHE_HANDOFF_OVERRIDES`** | • **Dùng chung cốt lõi:** `02_SOURCE_DOSSIER.md` (`F/I/H/U`, `SF-n`), bàn giao bản sao nguồn chính tại `sources/` + `sources/README.md` (`02_EVIDENCE_RULES.md` §3.1), đối xứng nguồn Việt–quốc tế (`[ED-PRIN-05]`).<br>• **Rẽ nhánh theo Track:** `Track EN (Channel/)` chạy đầy đủ tư liệu `T1–T6`, thẻ `Selected Sources` + `Episode-Research-Notes.md` công khai và `60–90 s` continuous moving preview tại `QG-6` (bản dài). `Track VI (Channel-vi/)` dùng lại kho dữ kiện/`images/`/`SFX`/`BGM` của bản EN (hoặc mở đề tài VI độc lập từ Tầng 1–3 khi làm riêng), chuyển thể/tinh chỉnh khẩu ngữ `Domestic-VN`, lấy `images/` làm `Reference Pack` + thẻ Polaroid `T1` và thiết kế phân cảnh *Hybrid 3 lớp 2D Comic* tại [`../Channel-vi/Visual-Style-and-Workflow.md`](../Channel-vi/Visual-Style-and-Workflow.md) (không đánh đồng với `T7-AI-SYNTH-PROHIBITED` của kênh EN). | Tầng 1, 2, 3, 5, 6, 7, 8 (`NICHE-HANDOFF`) |
+| **`NICHE_HANDOFF_OVERRIDES`** | • **Dùng chung cốt lõi:** `02_SOURCE_DOSSIER.md` (`F/I/H/U`, `SF-n`), bàn giao bản sao nguồn chính tại `sources/` + `sources/README.md` (`02_EVIDENCE_RULES.md` §3.1), đối xứng nguồn Việt–quốc tế (`[ED-PRIN-05]`).<br>• **Rẽ nhánh theo Track:** `Track EN (Channel/)` chạy đầy đủ tư liệu `T1–T6` (**cấm tuyệt đối `T8` và `T7`**), thẻ `Selected Sources` + `Episode-Research-Notes.md` công khai và `60–90 s` continuous moving preview tại `QG-6` (bản dài). `Track VI (Channel-vi/)` dùng lại kho dữ kiện/`images/`/`SFX`/`BGM` của bản EN (hoặc mở đề tài VI độc lập từ Tầng 1–3 khi làm riêng), chuyển thể/tinh chỉnh khẩu ngữ `Domestic-VN`, lấy `images/` (`VA-nn`) làm tham chiếu ưu tiên ([D-184](../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)) và dựng phân cảnh theo `CED-01` (`24 fps` có phạm vi theo [D-183](../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md)) với `T8-ILLUSTRATIVE-RECONSTRUCTION` + nhãn gọn cố định `"Minh họa tái hiện"` (`panel: false`, `edge: 0.0`). | Tầng 1, 2, 3, 5, 6, 7, 8 (`NICHE-HANDOFF`) |
 
 ---
 
@@ -117,8 +117,8 @@ flowchart LR
 - **[NGHIÊM CẤM] Khai thác đau thương:** Không dùng cái chết, thương tích hay đau khổ cá nhân làm công cụ giật gân câu view.
 - **[NGHIÊM CẤM] Suy diễn nội tâm nhân vật:** Tuyệt đối không tự bịa suy nghĩ hay cảm xúc (*"ông tuyệt vọng"*, *"anh biết mình sẽ chết"*) khi không có nhật ký, thư từ hoặc lời chứng gốc trong `Storytelling Fuel` (`SF-n`).
 
-### `[RED-04]` Chính trực Tư liệu Hình ảnh (`T1`–`T7`, chuẩn V3)
-- **[NGHIÊM CẤM] Tuyệt đối không sử dụng AI tạo sinh** để vẽ giả mạo ảnh tư liệu lịch sử hoặc chân dung nhân vật (`T7-AI-SYNTH-PROHIBITED`). *(Nhánh `Channel-vi/` dùng tranh minh họa 2D Comic cách điệu kèm thẻ Polaroid `T1` theo [D-153](../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md), tuyệt đối không giả làm ảnh chụp gốc).*
+### `[RED-04]` Chính trực Tư liệu Hình ảnh (`T1`–`T8`, chuẩn V3 + `D-183`/`D-184`)
+- **[NGHIÊM CẤM] Tuyệt đối không sử dụng AI tạo sinh** để vẽ giả mạo ảnh tư liệu lịch sử hoặc chân dung nhân vật (`T7-AI-SYNTH-PROHIBITED`). *(Nhánh `Channel-vi/` được dùng `T8-ILLUSTRATIVE-RECONSTRUCTION` theo `CED-01` ([D-183](../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md), [D-184](../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)), ưu tiên tham chiếu hiện vật `VA-nn` và gắn nhãn gọn `"Minh họa tái hiện"` `0.0s -> end`, tuyệt đối không giả làm ảnh chụp gốc; `Track EN` chỉ dùng `T1–T6`).*
 
 | Mã chuẩn V3 | Loại tư liệu | Định nghĩa & Ràng buộc hiển thị | Hành vi bị cấm |
 | :---: | :--- | :--- | :--- |
@@ -129,6 +129,7 @@ flowchart LR
 | **`T5-RECONSTRUCTION`** | *Technical / 2D-3D Reconstruction* | Hoạt họa kỹ thuật 2D/3D tái hiện không gian, cơ chế, tuyến đường (hoặc tranh 2D Comic của `Channel-vi/`). | Cấm phóng đại sai lệch tốc độ/vị trí hoặc ngụy trang thành ảnh chụp thời chiến. |
 | **`T6-CONTEMPORARY`** | *Contemporary Footage* | Cảnh quay thực địa di tích, bảo tàng ngày nay. **Bắt buộc ghi `"Contemporary footage"` (EN) / `"Hiện trường ngày nay"` (VI).** | Cấm giả làm tư liệu lịch sử thời chiến. |
 | **`T7-AI-SYNTH-PROHIBITED`** | *Synthetic Archival Fake* | **CẤM TUYỆT ĐỐI:** Ảnh/chân dung/video AI tả thực giả dạng tư liệu lịch sử. | Vi phạm kích hoạt `🔴 BLOCKED` ngay lập tức. |
+| **`T8-ILLUSTRATIVE-RECONSTRUCTION`** | *Illustrative Reconstruction (`CED-01`, non-evidentiary)* | **Chỉ dùng ở `Channel-vi/`** (cấm tuyệt đối ở `Track EN`): minh họa tách lớp `L0–L4` không mang tính bằng chứng, ưu tiên tham chiếu `VA-nn`, gắn nhãn gọn cố định `"Minh họa tái hiện"` (`panel: false`, `edge: 0.0`, `0.0s -> end`). | Cấm dùng thay bằng chứng thật (`T1`), cấm dùng trên `Track EN`, cấm ngụy trang thành `T1` (sẽ bị chặn như `T7`). |
 
 ### `[RED-05]` Đính chính & Trách nhiệm sau Phát hành
 - `[ACT-CORRECT]` **[BẮT BUỘC]** Khi phát hiện sai sót sau phát hành, phải đánh giá tác động, đính chính công khai (ghim bình luận, sửa mô tả, biên tập lại nếu nghiêm trọng) và ghi nhận vào `Sources.md` / `Corrections-and-Updates.md` / `DECISIONS.md`.
@@ -164,7 +165,7 @@ Trước khi trình duyệt bất kỳ sản phẩm nào, kiểm tra 12 câu h�
 - [ ] 3. Nếu là phim Con người (`[AXIS-HUM]`), đã rà soát đủ 5 chiều `[HUM-SCHEMA]` (gồm rõ `Agency & Action`; khuyết tư liệu ghi `U-n` hoặc neo tập thể định danh thật) chưa?
 - [ ] 4. Có hiện tượng chia phe thiện – ác giản đơn hoặc phán xét thay cho bằng chứng vi phạm `[RED-02]` không?
 - [ ] 5. Mọi cảm xúc nhân vật có căn cứ nguyên văn từ `Storytelling Fuel` (`SF-n`) theo `[RED-03]` không?
-- [ ] 6. Toàn bộ hình ảnh `T1`–`T6` có gắn đúng nhãn minh bạch, và `0` vi phạm `T7-AI-SYNTH-PROHIBITED` theo `[RED-04]` không?
+- [ ] 6. Toàn bộ hình ảnh `T1`–`T6` (và `T8-ILLUSTRATIVE-RECONSTRUCTION` nếu là `Channel-vi/`) có gắn đúng nhãn minh bạch, và `0` vi phạm `T7-AI-SYNTH-PROHIBITED` theo `[RED-04]` không?
 - [ ] 7. Các điểm tư liệu mâu thuẫn/bất định có giữ nguyên `Level Freezing` theo `[RED-01]` không?
 - [ ] 8. Các chi tiết `1945–1954` (`[SCOPE-PRE]`) và hậu chiến sau `1975` (`[SCOPE-POST]` chỉ cho `Memory`/giải mật/`T6`) có giữ đúng biên giới phạm vi không?
 - [ ] 9. Đúng định dạng kỹ thuật và có nhịp hình, lời, khoảng lặng và đoạn kết phù hợp Blueprint đã duyệt?

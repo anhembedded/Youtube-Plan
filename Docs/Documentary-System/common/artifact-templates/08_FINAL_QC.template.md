@@ -25,7 +25,7 @@
 | :--- | :--- | :--- | :---: |
 | **Cổng Lint trước dựng (`Demo-First Gate`)** | `video-check` & `video-build --lint-only`: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` | [Ghi kết quả lệnh lint & dựng thử `video-scene --quality sample`] | 🟢 Đạt |
 | **Độ phân giải & Khung hình (Resolution)** | `1080×1920` (Short `9:16`) hoặc `1920×1080` (Long `16:9`) | [Số đo probe thực tế] | 🟢 Đạt |
-| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | [Số frame & thời lượng thực tế] | 🟢 Đạt |
+| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` (hoặc `24 fps` nếu dùng profile `CED-01` theo D-183) ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | [Số frame & thời lượng thực tế] | 🟢 Đạt |
 | **Kiểm tra Contact Sheet từng giây (`review-video`)** | Soi 100% contact sheet (`0.0s..end`): `VI-1..VI-3` PASS, không chớp đen/trắng, đã đóng 100% mục `chờ giọng`/`chờ dựng` từ Tầng 7 | [Số tấm contact sheet đã mở kiểm; kết quả `VI-1..3`] | 🟢 Đạt |
 | **Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt | [Dẫn các shot bản đồ `Sxx` đã kiểm trên contact sheet] | 🟢 Đạt |
 | **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | MKV: Long không burn-in, track riêng default on; Short burn-in, track riêng default off; forced off; thử player không chồng chữ; `0` chuỗi thẻ chữ `FX-07` lặp lời thoại | [Xác nhận trên frame xuất] | 🟢 Đạt |
@@ -69,7 +69,7 @@
 ## 5. Rà soát Khớp nối Cổng QG-8 & Nghiệm thu `🔴 HG-3` (1:1 Rule Binding)
 
 <!-- REQUIRED: QG8_EVALUATION_CHECKLIST, OWNER_HG3_BLOCK -->
-- [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` warnings); master `.mkv` rendered in `1080p+`, `30 fps`, H.264/AAC with `0` dropped frames and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
+- [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` / `0` `LINT-AI-DISCLOSURE` warnings); master `.mkv` rendered in `1080p+`, `30 fps` (or `24 fps` when `CED-01` profile is bound per D-183), H.264/AAC with `0` dropped frames, actual required layers/motion/alpha verified, and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
 - [ ] `[QG8-CRIT-2]`: Measured audio probes confirm the approved delivery targets, normally **−14 LUFS integrated (±1.0)** and **≤ −1 dBTP**. Measured configured-voice timing and listening evidence confirm the render preserves approved spoken copy, pronunciation, intelligibility, cues and intentional silence.
 - [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, clear of the target platform UI and other text, with container/subtitle policy D-185 verified (document `N/A — no speech` where applicable; Long clean picture + soft track; Short burned + default-off soft track), and actual audio-to-script comparison recorded separately.
 - [ ] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): 100% of second-by-second contact sheets inspected via `review-video` (`0` unresolved `FLAG` rows); each map communicates its purpose on mute with needed disclosure. Verify motion when specified (`[RULE-06-MAP-SELF-EXPLANATORY]`).

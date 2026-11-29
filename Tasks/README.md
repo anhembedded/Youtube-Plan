@@ -56,7 +56,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-030](epics/EPIC-030_vidkit-json-output/README.md) | AI đọc kết quả mọi lệnh `vidkit` bằng JSON (`--json`) | ✅ Done (2026-11-29; 4/4) | D-179, `VK-100` |
 | [EPIC-031](epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | Storyboard không cần giọng; ảnh phương án bằng `--scenes` | ✅ Done (2026-11-29; 4/4) | D-180, `VK-101` |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
-| [EPIC-032](epics/EPIC-032_ced01-layered-production-method/README.md) | Phương pháp sản xuất CED-01: master frame → layers → motion/sound → MP4, kiểm định trước khi mở rộng | 🟡 In progress (`7/10`: Phase 1–2 `A–G` Done) | `D-184` mở Phase 3 (`EPIC-032H` tích hợp workflow/hướng dẫn) |
+| [EPIC-032](epics/EPIC-032_ced01-layered-production-method/README.md) | Phương pháp sản xuất CED-01: master frame → layers → motion/sound → MP4, kiểm định trước khi mở rộng | ✅ Done (2026-11-29; `10/10` · `CONDITIONAL PASS`) | `68.0 s` slice `B05–B06` đạt (`0` `FLAG`); **HOLD** khóa `CED-01 v1.0` & toàn tập đến khi xong `S03` (sau `429`) & `HG-2` |
 
 ## Standalone tasks
 
@@ -80,6 +80,6 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-016](backlog/TASK-016_amn13-cinematic-refinement-and-credibility.md) | Hướng AMN-13, bản final Tập 3 (`90e3caeb2012`) & kiểm MP4 cục bộ Tập 1–2 đã xong; còn chờ URL YouTube công bố của Tập 1–2. | P1 | 🟡 In progress |
 | [TASK-017](backlog/TASK-017_layer5-scriptwriting-refinement.md) | Ba lượt viết theo giọng ngách, khớp bản lời và bàn giao timing theo tình trạng đo thực. | P1 | ✅ Done (2026-11-27) |
 | [TASK-018](backlog/TASK-018_layer6-visual-and-sonic-craft.md) | Dùng mạch hình và âm theo ý đồ ngách, xác minh tài sản, preview và bàn giao. | P1 | ✅ Done (2026-11-27) |
-| [TASK-019](backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) | Kiểm định Pilot `CED-01` (`Cinematic Editorial 2D`, `16:9 @ 24 fps`, §14) trên *Who Controlled the Village?* (`long/en/05_SCRIPT.md`); chờ Owner bàn giao pipeline visual Tầng 5 $\rightarrow$ Tầng 6. | P1 | 🔵 Backlog *(chờ pipeline Tầng 5 $\rightarrow$ 6)* |
+| [TASK-019](backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) | Kiểm định Pilot `CED-01` (`Cinematic Editorial 2D`, `16:9 @ 24 fps`, §14) trên *Who Controlled the Village?* (`long/vi/05_SCRIPT.md` `B05–B06`). | P1 | 🟡 In progress (`4/5` mẫu + `68s` + `MT-1/2` đạt; `S03` chờ `429`) |
 | [TASK-020](backlog/TASK-020_mkv-and-format-subtitle-output.md) | Thiết kế MKV/mux phụ đề: Long không burn-in, Short có; kiểm audio độc lập | P1 | 🟡 In progress — chờ rà độc lập |
 | [TASK-021](backlog/TASK-021_vidkit-mkv-subtitle-implementation.md) | Cài đặt D-186: mọi đầu ra `.mkv` có track phụ đề, Long không in chữ, kiểm DL và VO | P1 | 🔵 Backlog — Draft |

@@ -56,7 +56,7 @@
 
 ### Vai 5: Chuyên viên Chính sách Nền tảng, Bản quyền & Chống Slideshow (Platform Policy, Rights & Anti-Slideshow Specialist)
 <!-- REQUIRED: POLICY_COPYRIGHT_REPORT -->
-- **Phân loại tư liệu (`T1–T6`, cấm `T7`) & Pháp lý Bản quyền:** [Xác nhận 100% `VA-nn` và `BGM/SFX` có nguồn sạch hoặc đã được Owner duyệt; `0` `T7`]
+- **Phân loại tư liệu (`T1–T6`, hoặc `T8` nếu track minh họa cho phép; cấm `T7`) & Pháp lý Bản quyền:** [Xác nhận 100% `VA-nn` và `BGM/SFX` có nguồn sạch hoặc đã được Owner duyệt; `0` `T7`]
 - **Minh bạch AI, Truy vết `Research Notes` & Chống lỗi *Inauthentic / Repetitious Content*:** [Xác nhận quy tắc khai báo AI/`C2PA`, truy vết nguồn công khai (nếu ngách yêu cầu) và xác nhận không có chuỗi slide tĩnh hay hộp chữ `FX-07` lặp lời thoại]
 
 ---
@@ -91,7 +91,7 @@
 - [ ] `[QG7-CRIT-1]` (`[RULE-07-INDEPENDENCE]`, `[RULE-07-IDEA-LEVEL]`, `[RULE-07-NO-RUBBER-STAMP]`): Review executed in an independent context at the Idea Stage (`chờ giọng` / `chờ dựng` separated cleanly); all 5 roles cite concrete Beat, Shot, Claim (`F/I/H/U`), and Asset (`VA-n`) IDs plus mechanical tool outputs (`check_narration.py`, `craft_signals.py`, `check_stock.py`, and `preview/Sxx_preview.jpg` inspection).
 - [ ] `[QG7-CRIT-2]`: Actual narration and storyboard fulfil the approved packaging, progression, payoff, creative identity and listening intent. Independently verify D-160 `AA-01`–`AA-24`, including visual checks for AA-07, with zero unresolved High comprehension gaps.
 - [ ] `[QG7-CRIT-3]` (`[RULE-07-DEFECT-SCHEMA]`, `[RULE-07-ZERO-TOLERANCE]`): 100% of findings logged with all 6 fields + severity; `0` unresolved `Critical` or `Major` defects remain.
-- [ ] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): Zero violations of Layer 0 `[RED-*]` or `[BAN-*]` (100% `F/I/H/U` level-freezing intact, `[RED-03]` emotions grounded in `SF-n` quotes, `[I-n]` uses concise Spoken Aliases, `0` `T7` synthetic fakes, and `100%` `T1–T6` visual/audio rights & Platform Readiness cleared).
+- [ ] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): Zero violations of Layer 0 `[RED-*]` or `[BAN-*]` (100% `F/I/H/U` level-freezing intact, `[RED-03]` emotions grounded in `SF-n` quotes, `[I-n]` uses concise Spoken Aliases, `0` `T7` synthetic fakes, and `100%` `T1–T6` — plus `T8` only on authorized illustration tracks — visual/audio rights & Platform Readiness cleared).
 - [ ] `[QG7-CRIT-5]`: Short opening comprehension on mute and UI safe zones verified when applicable. Verify map comprehension on mute, motion where specified, AI disclosure and the visual purpose of held images and card runs.
 - [ ] `[QG7-CRIT-6]` (`Niche Public Research Notes`): Where required by the niche, major claims in narration and on-screen labels trace accurately to cited passages in the public Research Notes and `02_SOURCE_DOSSIER.md` (else marked `N/A`).
 - [ ] `[QG7-CRIT-7]` (`Long Moving Preview`): For all Long 16:9 projects, review the `QG-6` moving preview and evidence of its risk, continuity, pacing, legibility and readiness. Record actual motion and audio inspection status. Allow purposeful holds. Short marked `N/A — Short`.

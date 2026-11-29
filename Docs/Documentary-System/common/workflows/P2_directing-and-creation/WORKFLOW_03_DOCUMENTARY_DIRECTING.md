@@ -39,7 +39,7 @@ System-wide evidence, rights, ethics, technical compatibility and gates apply th
 
 ## FORMAT DIRECTING PROFILES
 
-Declare `ACTIVE_DIRECTING_PROFILE` before Modules 1–6. **Profile A: Short 9:16** binds vertical UI safe zones, readable mobile framing, applicable platform or approved runtime limits, and the declared discovery context. **Profile B: Long 16:9** binds widescreen framing and natural runtime based on content, evidence and coverage ([D-163](../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)). Use the active niche's approved format constraints in both profiles.
+Declare `ACTIVE_DIRECTING_PROFILE` before Modules 1–6. **Profile A: Short 9:16** binds vertical UI safe zones, readable mobile framing, applicable platform or approved runtime limits, and the declared discovery context. **Profile B: Long 16:9** binds widescreen framing and natural runtime based on content, evidence and coverage ([D-163](../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md)). Use the active niche's approved format constraints in both profiles. When an illustration realization profile is used (e.g., `CED-01 v1.0`, `24 fps` per [D-183](../../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md)), bind `REALIZATION_PROFILE` separately alongside Module 4 without replacing `ACTIVE_DIRECTING_PROFILE`.
 
 ## PROCEDURE
 

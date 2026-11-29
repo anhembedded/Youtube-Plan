@@ -41,9 +41,9 @@
 | [EPIC-032E](completed/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh (`Execution` · Reasoning: `Medium` · Size: `M`) | D | 🔴 | ✅ Done (2026-11-29) |
 | [EPIC-032F](completed/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh (`Execution` · Reasoning: `High` · Size: `M`) | B, C, D, E | 🔴 | ✅ Done (2026-11-29) |
 | [EPIC-032G](completed/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm (`Review` · Reasoning: `High` · Size: `S`) | F | 🟡 | ✅ Done (2026-11-29 · PASS) |
-| [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử (`Execution` · Reasoning: `Medium` · Size: `L`) | B, C, D, G | 🔴 | 🔵 Planned (`Ready`) |
-| [EPIC-032I](incomplete/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây (`Execution` · Reasoning: `High` · Size: `L`) | G, H; prerequisites TASK-019 | 🔴 | 🔵 Planned (`Draft`) |
-| [EPIC-032J](incomplete/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ (`Review` · Reasoning: `High` · Size: `M`) | I | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-032H](completed/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử (`Execution` · Reasoning: `Medium` · Size: `L`) | B, C, D, G | 🔴 | ✅ Done (2026-11-29 · PASS) |
+| [EPIC-032I](completed/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây (`Execution` · Reasoning: `High` · Size: `L`) | G, H; prerequisites TASK-019 | 🔴 | ✅ Done (2026-11-29 · `68s` + `4/5`, `S03` `429`) |
+| [EPIC-032J](completed/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ (`Review` · Reasoning: `High` · Size: `M`) | I | 🟡 | ✅ Done (2026-11-29 · `CONDITIONAL PASS`) |
 
 B–D xử lý các rủi ro quyết định trước E–I; chưa mở nhiều nhánh sản xuất song song. Research/Design được phép đề xuất lựa chọn; Execution chỉ Ready sau khi giải pháp, symbol nguồn và phép kiểm đã khóa.
 

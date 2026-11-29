@@ -258,7 +258,7 @@ def main():
         ms += "".join('<figure class="miss"><div class="ph">Tư liệu không tìm thấy: %s</div></figure>' % esc(x[1:]) for x in names if x.startswith("!"))
         ms += "".join('<figure class="extra"><span class="tag">nhắc trong mô tả</span>%s</figure>' % media(x)[8:-9] for x in extra)
         ms += "".join('<figure class="spec"><div class="ph">HẠNG MỤC DỰ KIẾN<br><small>%s</small></div></figure>' % esc(x) for x in specs)
-        for tc in re.findall(r"T[1-7]-[A-Z-]+", s['asset']):
+        for tc in re.findall(r"T[1-8]-[A-Z-]+", s['asset']):
             flags.append(("miss" if tc.startswith("T7") else "cls", tc))
         fl = "".join('<span class="fl %s">%s</span>' % (k, esc(t)) for k, t in flags)
         alt_html = ""

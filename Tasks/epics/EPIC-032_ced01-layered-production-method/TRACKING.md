@@ -1,7 +1,7 @@
 # EPIC-032 — Tracking
 
 - **Epic:** [README.md](README.md)
-- **Status:** 🟡 In progress — Phase 1 & Phase 2 (`A–G`, 7/10) Done; sẵn sàng mở Phase 3 (`H`).
+- **Status:** ✅ Done (2026-11-29 · `10/10` xong, verdict **`CONDITIONAL PASS`** — `68.0 s` slice đạt; **HOLD** khóa `CED-01 v1.0` và sản xuất toàn tập đến khi xong `S03` sau `429` & đủ `HG-2`).
 - **Target completion:** Chưa cam kết; theo Clarify C2/C3 và PRO-012 §4, chưa có baseline effort.
 - **Renders:** Mermaid CLI; biểu đồ dưới chỉ mô tả phụ thuộc, không phải lịch cam kết.
 
@@ -31,10 +31,10 @@ gantt
     EPIC-032G Independent scene review :done, g, after f, 1d
     Scene proof exit :milestone, done, p2, after g, 0d
     section Integration and pilot
-    EPIC-032H Workflow integration :h, after p2, 1d
-    EPIC-032I Pilot through TASK-019 :i, after h, 1d
-    EPIC-032J Readiness review :j, after i, 1d
-    Pilot verdict :milestone, p3, after j, 0d
+    EPIC-032H Workflow integration :done, h, after p2, 1d
+    EPIC-032I Pilot through TASK-019 :done, i, after h, 1d
+    EPIC-032J Readiness review :done, j, after i, 1d
+    Pilot verdict :milestone, done, p3, after j, 0d
 ```
 
 ## 2. Task matrix
@@ -48,9 +48,9 @@ gantt
 | [EPIC-032E](completed/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh | `main` — project documents/toolkit; no PR | 🔴 | ✅ Done (2026-11-29) |
 | [EPIC-032F](completed/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh | `wip/amn13` — production artifacts | 🔴 | ✅ Done (2026-11-29) |
 | [EPIC-032G](completed/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm | `wip/amn13` — production artifacts | 🔴 | ✅ Done (2026-11-29 · PASS) |
-| [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử | `main` — project documents/toolkit; no PR | 🔴 | 🔵 Planned / Ready |
-| [EPIC-032I](incomplete/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây | `wip/amn13` — production artifacts | 🔴 | 🔵 Planned / Draft |
-| [EPIC-032J](incomplete/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ | `wip/amn13` — production artifacts | 🟡 | 🔵 Planned / Draft |
+| [EPIC-032H](completed/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử | `main` — project documents/toolkit; no PR | 🔴 | ✅ Done (2026-11-29 · PASS) |
+| [EPIC-032I](completed/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây | `wip/amn13` — production artifacts | 🔴 | ✅ Done (2026-11-29 · `68s` + `4/5`, `S03` `429`) |
+| [EPIC-032J](completed/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ | `wip/amn13` — production artifacts | 🟡 | ✅ Done (2026-11-29 · `CONDITIONAL PASS`) |
 
 Commits/push chưa được yêu cầu trong lượt lập kế hoạch này. Khi thực hiện, theo D-173: global ở main, production trong worktree niche, không merge sản phẩm dở về main trừ Owner yêu cầu. Phối hợp cập nhật board với mốc đã kiểm; không tạo PR.
 

@@ -19,7 +19,7 @@
 1. **Ý đồ và kỹ thuật:** [Mục đích hình và âm của từng chặng, cách nối cửa mở, phát hiện chính và phần kết. Chọn kỹ thuật sau đó. Với tư liệu hoặc FX mới, ghi spec, `[TECH-REQUEST]` khi cần và phương án dự phòng đủ quyền, đúng chứng cứ, thực thi được.]
 2. **Mục đích thị giác:** [Chọn nhãn hiện hành trong Cột 6 và giải thích vai trò của shot trong chặng. Có thể xác nhận trực tiếp lời kể, cho thấy chứng cứ hay hệ quả, định vị, tạo không khí, dành thời gian quan sát hoặc nối mạch.]
 3. **Chữ và bản đồ:** [Tách phụ đề, nhãn nguồn và chữ nội dung. Chỉ nhắc lại ý quan trọng khi giúp hiểu hoặc kiểm chứng. Bản đồ tự hiểu khi tắt tiếng. Dùng chữ, chú thích, nguồn, ngày, phạm vi và chuyển động theo nhu cầu đọc.]
-4. **Toàn vẹn:** [Giữ T1–T6, cấm T7 theo RED-04. Đối chiếu riêng nguồn gốc, quan hệ với mệnh đề, biến đổi, quyền và trạng thái. Tư liệu bối cảnh vẫn là bối cảnh khi phục chế. Ghi rõ phạm vi bất định và nhãn tiếng đích ở cỡ đọc được.]
+4. **Toàn vẹn:** [Giữ T1–T6 (hoặc T8 chỉ trên track minh họa được phép), cấm T7 theo RED-04. Đối chiếu riêng nguồn gốc, quan hệ với mệnh đề, biến đổi, quyền và trạng thái. Tư liệu bối cảnh vẫn là bối cảnh khi phục chế. Ghi rõ phạm vi bất định và nhãn tiếng đích ở cỡ đọc được.]
 5. **Bàn giao CTA & Màn hình kết:** [Ghi rõ vị trí, thời lượng, chữ trên hình, vùng chừa nút End-Screen tương tác (với Long 16:9) hoặc thẻ hồ sơ cuối (với Short 9:16) theo Module 2 của Blueprint.]
 6. **Liên tục hình và âm:** [Ghi motif, bố cục, chuyển cảnh, hướng nhìn, nhịp và âm xuyên chặng. Ghi phần đổi ý nghĩa khi quay lại motif và tránh nối các hình lưu trữ thành sự kiện chưa được ghi nhận.]
 
@@ -81,7 +81,7 @@
 
 <!-- REQUIRED: STORYBOARD_EVALUATION_CHECKLIST -->
 - [ ] `[QG6-CRIT-1]`: (`[RULE-06-PRODUCTION-GROUNDING]`, `[RULE-06-VALUE-ADD-VISUALS]`): All ten fields are populated. Stable beat IDs, language anchors or visual-only markers, time windows, purpose tags and rationale connect each shot to its sequence. New specs use the existing dependency and fallback mechanism.
-- [ ] `[QG6-CRIT-2]`: (`[RULE-06-VISUAL-INTEGRITY]`): Check T1–T6, original provenance, claim relationship, transformation, rights, readiness and readable localized labels. T7 is prohibited. Cleared, executable and evidence-safe fallbacks preserve intended payoffs. Unresolved material blockers or central payoffs preclude PASS.
+- [ ] `[QG6-CRIT-2]`: (`[RULE-06-VISUAL-INTEGRITY]`): Check T1–T6 (plus T8 only on authorized illustration tracks; never on archival-only tracks), original provenance, claim relationship, transformation, rights, readiness and readable localized labels. T7 is prohibited. Cleared, executable and evidence-safe fallbacks preserve intended payoffs. Unresolved material blockers or central payoffs preclude PASS.
 - [ ] `[QG6-CRIT-3]`: Check connected shot and beat timing, deliberate non-VO holds, niche pacing and actual platform/aspect/UI legibility. Reconcile overrun with shot timing or Layer 4 before considering a script edit.
 - [ ] `[QG6-CRIT-4]`: (`[RULE-06-MAP-SELF-EXPLANATORY]`): Text roles and captions are distinct. Reinforcement is purposeful and disclosures remain readable. Maps communicate on mute with the context and source the shot needs. Use animation where it helps or is specifically required.
 - [ ] `[QG6-CRIT-5]`: (`[RULE-06-AUDIO-STANDARD]`): Four-layer plan supports the approved listening intent. Verify stock and provenance. Document narrative function, mix targets with units, and timing. Distinguish planned levels from measured evidence and hand final mix checks to Layer 8.
