@@ -1,6 +1,6 @@
 # EPIC-028B — Ảnh xám tách nền giữ hồ sơ màu của nó
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Low — một nhánh mới ở một hàm, mã đã viết sẵn ở bước.
 **Readiness:** Ready — DoR-1..7 đủ.
@@ -43,9 +43,9 @@
 | CR-2 | Pixel giữ nguyên | Mọi pixel đục: giá trị xám ra bằng giá trị gốc | D-177 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Ảnh `L` có hồ sơ màu cho ra PNG `LA` mang đúng hồ sơ đó, pixel đục bằng ảnh gốc. (CR-1)
-- [ ] 2. Ảnh màu ra như trước (test có sẵn xanh). (CR-1)
-- [ ] 3. Test hồi quy có trong `KNOWN_DEFECTS`; tài liệu ghi điều này. (CR-1)
+- [x] 1. Ảnh `L` có hồ sơ màu cho ra PNG `LA` mang đúng hồ sơ đó, pixel đục bằng ảnh gốc. (CR-1)
+- [x] 2. Ảnh màu ra như trước (test có sẵn xanh). (CR-1)
+- [x] 3. Test hồi quy có trong `KNOWN_DEFECTS`; tài liệu ghi điều này. (CR-1)
 
 ## 4. Approach
 
@@ -77,10 +77,11 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python -m unittest tests.module.project.test_video_cutout -v` (trong `tools/vidkit`) | Test mới OK | Not done | Not done |
-| 2 | `python -m unittest tests.module.project.test_video_cutout -v` | Mọi test cũ OK | Not done | Not done |
-| 3 | `python -m unittest tests.module.architecture.test_traceability -v`; `python ../../.github/scripts/check_docs.py --diff` | OK; 0 phát hiện | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_video_cutout -v` (trong `tools/vidkit`) | Test mới OK | `test_regression_a_grey_photograph_keeps_its_colour_profile` OK | Pass |
+| 2 | `python -m unittest tests.module.project.test_video_cutout -v` | Mọi test cũ OK | 12/12 OK | Pass |
+| 3 | `python -m unittest tests.module.architecture.test_traceability -v`; `python ../../.github/scripts/check_docs.py --diff` | OK; 0 phát hiện | 3/3 `test_traceability` OK; `check_docs.py` 0 phát hiện trên tệp đổi | Pass |
 
-- **Independent review:** Pending — [EPIC-028D](EPIC-028D_review-a-to-c.md).
+- **Independent review:** PASS — [EPIC-028D](../completed/EPIC-028D_review-a-to-c.md).
 
 ## Notes (written when done)
+- `StandardCutoutCommand._one` giữ `icc_profile` và xuất PNG mode `LA` cho ảnh gốc `L`/`LA`/`1`; đã cập nhật `docs/modules/assets.md` và `docs/USAGE.md`.

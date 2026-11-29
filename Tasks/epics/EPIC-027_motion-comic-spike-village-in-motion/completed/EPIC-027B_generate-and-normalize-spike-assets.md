@@ -75,7 +75,7 @@ Xem [EPIC-027A](EPIC-027A_design-art-bible-and-vidkit-contract.md#12-core-proble
 | 2 | Kiểm `python -c "import json; m=json.load(open('Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/assets/normalized/assets_manifest.json')); assert len(m['assets'])==17"` ([assets_manifest.json](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/assets/normalized/assets_manifest.json)) | Có đủ `17` mục, tọa độ neo `bottom_anchor_px`, `wheel_pivot_px`, `front/rear_wheel_anchor_px` và `generation_log` | `COMPLETE 17`, `status: complete_verified` (`2026-11-29`) | Pass |
 | 3 | Kiểm dung lượng `< 50 MiB` + `python .github/scripts/status_page.py` & `check_docs.py --diff --skip-tests` | Mọi file `<= 4.1 MB`, 0 lỗi | Kiểm định `2026-11-29` | Pass |
 
-- **Independent review:** Chuyển sang [EPIC-027C](../incomplete/EPIC-027C_static-composite-and-owner-gate.md) (ghép tĩnh + kiểm duyệt nhất quán thị giác trước khi viết code animation).
+- **Independent review:** Chuyển sang [EPIC-027C](EPIC-027C_static-composite-and-owner-gate.md) (ghép tĩnh + kiểm duyệt nhất quán thị giác trước khi viết code animation).
 
 ## Notes (written when done)
-Hoàn tất `EPIC-027B`: đã chuẩn hóa `17` asset (gồm bộ `WalkCycle` 4 khung đồng đáy, `vehicle_jeep_chassis` + `vehicle_jeep_wheel` tách trục, `fg_village_fence_16x9` giữ nguyên cỏ/lá chuối, `sky_dusk_16x9` + `prop_oil_lamp`, `vfx_smoke_plume` + `vfx_dust_puff`) và mở khóa [EPIC-027C](../incomplete/EPIC-027C_static-composite-and-owner-gate.md) lên `Ready`.
+Hoàn tất `EPIC-027B`: đã chuẩn hóa `17` asset (gồm bộ `WalkCycle` 4 khung đồng đáy, `vehicle_jeep_chassis` + `vehicle_jeep_wheel` tách trục, `fg_village_fence_16x9` giữ nguyên cỏ/lá chuối, `sky_dusk_16x9` + `prop_oil_lamp`, `vfx_smoke_plume` + `vfx_dust_puff`) và mở khóa [EPIC-027C](EPIC-027C_static-composite-and-owner-gate.md) lên `Ready`.

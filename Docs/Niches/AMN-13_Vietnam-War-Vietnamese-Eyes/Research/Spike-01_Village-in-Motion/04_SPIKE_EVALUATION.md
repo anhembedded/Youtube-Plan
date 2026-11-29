@@ -2,7 +2,7 @@
 
 - **Thuộc task:** [EPIC-027E](../../../../../Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/completed/EPIC-027E_evaluate-spike-and-godot-comparison.md) (`✅ Done` — Owner đã chốt **`OPT-A`** tại [D-175](../../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md))
 - **Ngày tổng hợp số đo:** `2026-11-29`
-- **Vật phẩm kiểm chứng:** [spike-01-village-in-motion.mp4](produce/VP-901_vi/build/spike-01-village-in-motion.mp4) (`30.00 s`, `1920×1080`, `24 fps`, `11.38 MiB`, git-ignored trong `build/`) · 6 khung trích kiểm mắt: [out/render_frames/](out/render_frames/frame_03s.png) (`03, 10, 14, 18, 25, 29 s`) · Mã nguồn Remotion: [`VillageMotionSpike.tsx`](../../../../../tools/vidkit/remotion/src/components/VillageMotionSpike.tsx) (`372` dòng).
+- **Vật phẩm kiểm chứng:** `spike-01-village-in-motion.mp4` (`produce/VP-901_vi/build/spike-01-village-in-motion.mp4`, `30.00 s`, `1920×1080`, `24 fps`, `11.38 MiB`, git-ignored trong `build/`) · 6 khung trích kiểm mắt: [out/render_frames/](out/render_frames/frame_03s.png) (`03, 10, 14, 18, 25, 29 s`) · Mã nguồn Remotion: [`VillageMotionSpike.tsx`](../../../../../tools/vidkit/remotion/src/components/VillageMotionSpike.tsx) (`372` dòng).
 
 ---
 

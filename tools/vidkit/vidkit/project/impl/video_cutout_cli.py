@@ -134,11 +134,12 @@ class StandardCutoutCommand(CutoutCommand):
             if self._deeper_than_8_bits(source, opened):
                 raise VidkitError("a picture with more than 8 bits a channel cannot be cut out without changing its pixels", file=str(source),
                                   fix="export it as an 8-bit RGB JPEG, PNG or TIFF (with its colour profile) first")
-            icc = opened.info.get("icc_profile") if opened.mode in ("RGB", "RGBA", "P") else None
+            grey = opened.mode in ("L", "LA", "1")
+            icc = opened.info.get("icc_profile") if opened.mode in ("RGB", "RGBA", "P") or grey else None
             cut = self._matter.cut(ImageOps.exif_transpose(opened), settings)
         part = target.with_name(f"{target.name}.part")
         try:
-            cut.image.save(part, format="PNG", icc_profile=icc)
+            (cut.image.convert("LA") if grey else cut.image).save(part, format="PNG", icc_profile=icc)
             part.replace(target)
         finally:
             part.unlink(missing_ok=True)

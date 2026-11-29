@@ -83,7 +83,7 @@ Chứng minh AI có thể lập trình một cảnh Motion Comic có chiều sâ
 | 2 | Trích 6 khung (`3, 10, 14, 18, 25, 29 s`) bằng `ffmpeg` & đọc bằng `read_file` (đã sửa quỹ đạo Jeep + vị trí đèn hiên nhà ở vòng 2) | Bám đường đất không đè rào, bánh quay khớp, đi bộ tự nhiên, đèn dầu sáng ấm hiên nhà sàn | `out/render_frames/frame_{03,10,14,18,25,29}s.png` | Passed |
 | 3 | `npm.cmd run typecheck` (sau `npm.cmd install` cài đủ `three`/`@types/three` theo `package.json`), `VIDKIT_SKIP_REGRESSION=1 python tools/vidkit/run_tests.py`, `check_docs.py` | 0 lỗi | `TYPECHECK_EXIT=0`; `unit=296 (3.8s), module=644 (106.9s), integration=44 (201.8s), VIDKIT_TEST_EXIT=0`; `check_docs.py` PASS | Passed |
 
-- **Independent review:** Chuyển sang [EPIC-027E](../incomplete/EPIC-027E_evaluate-spike-and-godot-comparison.md) (Owner xem `.mp4`, chấm 11 tiêu chí + quyết định có đối chứng Godot cảnh `8–20s` hay không).
+- **Independent review:** Chuyển sang [EPIC-027E](EPIC-027E_evaluate-spike-and-godot-comparison.md) (Owner xem `.mp4`, chấm 11 tiêu chí + quyết định có đối chứng Godot cảnh `8–20s` hay không).
 
 ## Notes (written when done)
 - **Thời gian render thực đo (`2026-11-29`, `--quality final`, `h264_nvenc`, 720 frames @ `1920×1080` `24 fps`):** `0.70 s` scene build, `0.00 s` lint, `1.22 s` audio mix (`SFX-44/42/47/26/15` + `BGM-19`), `159.7 s` Remotion PNG render (`222 ms/frame`, `~4.4 fps`), tổng `162.32 s` (`11,933,676 bytes` / `11.38 MiB`).

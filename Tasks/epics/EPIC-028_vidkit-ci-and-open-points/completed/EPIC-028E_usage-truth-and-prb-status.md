@@ -1,6 +1,6 @@
 # EPIC-028E — `USAGE` nói đúng hiện trạng và mỗi `PRB` của bản soát 2026-11 có trạng thái
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Medium — phải đọc mã để biết một lỗi đã hết hay chưa.
 **Readiness:** Ready — DoR-1..7 đủ.
@@ -46,8 +46,8 @@
 | CR-2 | Đủ | 17/17 PRB có một trạng thái: `Đã sửa`, `Còn`, `Chưa rõ` | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. *At a glance* ghi đúng: đệm chuyển động, `--quality preview` và số đo ngày 2026-11-29 (270,5 s lạnh, 57,1 s ấm, VP-022, Windows, RTX 3060), máy đã kiểm (Windows của owner; CI sau EPIC-028A). (CR-1)
-- [ ] 2. Bảng 17 PRB: ID, trạng thái, bằng chứng (tên test, commit hay `tệp:dòng`). (CR-1)
+- [x] 1. *At a glance* ghi đúng: đệm chuyển động, `--quality preview` và số đo ngày 2026-11-29 (270,5 s lạnh, 57,1 s ấm, VP-022, Windows, RTX 3060), máy đã kiểm (Windows của owner; CI sau EPIC-028A). (CR-1)
+- [x] 2. Bảng 17 PRB: ID, trạng thái, bằng chứng (tên test, commit hay `tệp:dòng`). (CR-1)
 
 ## 4. Approach
 
@@ -77,9 +77,10 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc *At a glance*; `grep -n "chưa có bộ nhớ đệm" tools/vidkit/docs/USAGE.md` | Không còn câu cũ; mỗi số có nguồn | Not done | Not done |
-| 2 | `python -c "import re,io;t=io.open('tools/vidkit/docs/reviews/2026-11_design-and-performance.md',encoding='utf-8').read();print(len(re.findall(r'^. PRB-', t.split('## 8.')[1], re.M)))"` | `17` | Not done | Not done |
+| 1 | Đọc *At a glance*; `grep -n "chưa có bộ nhớ đệm" tools/vidkit/docs/USAGE.md` | Không còn câu cũ; mỗi số có nguồn | `Select-String` 0 dòng; đã ghi `270,5 s` lạnh, `57,1 s` ấm từ `EPIC-025C` | Pass |
+| 2 | `python -c "import re,io;t=io.open('tools/vidkit/docs/reviews/2026-11_design-and-performance.md',encoding='utf-8').read();print(len(re.findall(r'^. PRB-', t.split('## 8.')[1], re.M)))"` | `17` | In ra `17` (`14` Đã sửa, `3` Còn: `PRB-8`, `PRB-11`, `PRB-17`) | Pass |
 
 - **Independent review:** Not required (tài liệu, không mã).
 
 ## Notes (written when done)
+- Đã cập nhật `tools/vidkit/docs/USAGE.md` (*At a glance*) và thêm `## 8. Trạng thái các vấn đề (2026-11-29)` cuối `tools/vidkit/docs/reviews/2026-11_design-and-performance.md`.

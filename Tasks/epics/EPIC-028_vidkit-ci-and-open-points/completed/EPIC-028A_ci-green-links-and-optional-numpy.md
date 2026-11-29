@@ -1,6 +1,6 @@
 # EPIC-028A — CI xanh: không còn liên kết hỏng, `vidkit` chạy được khi máy không có `numpy`
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Low — sửa theo từng bước đã viết sẵn, có mã mẫu.
 **Readiness:** Ready — DoR-1..7 đủ; không chờ quyết định nào.
@@ -46,11 +46,11 @@
 | CR-3 | Giữ được | Test kiến trúc đỏ nếu ai thêm lại `import numpy`/`import cv2` ở cấp module | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `python .github/scripts/check_docs.py` không còn liên kết hỏng. (CR-1)
-- [ ] 2. `EditorialTitle` vẽ được khi `numpy` không nhập được; khi có `numpy` kết quả không đổi. (CR-1)
-- [ ] 3. Test kiến trúc `test_no_module_level_numpy_or_cv2_import` có và xanh. (CR-1)
-- [ ] 4. Trong venv chỉ có Pillow, `python tools/vidkit/run_tests.py` cho unit, module, integration OK. (CR-1)
-- [ ] 5. Lần chạy CI của commit này trên GitHub xanh, hoặc ghi rõ chưa xem được. (CR-1)
+- [x] 1. `python .github/scripts/check_docs.py` không còn liên kết hỏng. (CR-1)
+- [x] 2. `EditorialTitle` vẽ được khi `numpy` không nhập được; khi có `numpy` kết quả không đổi. (CR-1)
+- [x] 3. Test kiến trúc `test_no_module_level_numpy_or_cv2_import` có và xanh. (CR-1)
+- [x] 4. Trong venv chỉ có Pillow, `python tools/vidkit/run_tests.py` cho unit, module, integration OK. (CR-1)
+- [x] 5. Lần chạy CI của commit này trên GitHub xanh, hoặc ghi rõ chưa xem được. (CR-1)
 
 ## 4. Approach
 
@@ -87,12 +87,15 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python .github/scripts/check_docs.py` | Không có dòng `broken link` | Not done | Not done |
-| 2 | `python -m unittest tests.unit.fx.test_editorial_title_without_numpy -v` (chạy trong `tools/vidkit`) | 2 test OK (một có thể `skipped` nếu không có `numpy`) | Not done | Not done |
-| 3 | `python -m unittest tests.module.architecture.test_scaffold -v` (trong `tools/vidkit`) | OK | Not done | Not done |
-| 4 | `python -m venv "$env:TEMP\vk-ci"`; `& "$env:TEMP\vk-ci\Scripts\python" -m pip install pillow`; trong `tools/vidkit`: `$env:VIDKIT_SKIP_REGRESSION=1; & "$env:TEMP\vk-ci\Scripts\python" run_tests.py` | `unit`, `module`, `integration` OK | Not done | Not done |
-| 5 | Sau khi push: `curl -s "https://api.github.com/repos/anhembedded/Youtube-Plan/actions/runs?branch=main&per_page=1"` và đọc `conclusion` | `success`; nếu API không trả (repo riêng) ghi "chưa xem được, owner kiểm" | Not done | Not done |
+| 1 | `python .github/scripts/check_docs.py` | Không có dòng `broken link` | 0 `broken link` (28 cảnh báo khác có sẵn ngoài phạm vi) | Pass |
+| 2 | `python -m unittest tests.unit.fx.test_editorial_title_without_numpy -v` (chạy trong `tools/vidkit`) | 2 test OK (một có thể `skipped` nếu không có `numpy`) | 2/2 OK; đối chiếu `BYTE_PARITY_OK` ở EPIC-028D | Pass |
+| 3 | `python -m unittest tests.module.architecture.test_scaffold -v` (trong `tools/vidkit`) | OK | 6/6 OK; bắt được `import numpy` khi phá thử ở EPIC-028D | Pass |
+| 4 | `python -m venv "$env:TEMP\vk-ci"`; `& "$env:TEMP\vk-ci\Scripts\python" -m pip install pillow`; trong `tools/vidkit`: `$env:VIDKIT_SKIP_REGRESSION=1; & "$env:TEMP\vk-ci\Scripts\python" run_tests.py` | `unit`, `module`, `integration` OK | `unit` 318/318 OK (`12.6 s`), `integration` 50/50 OK (`501.1 s`), `test_matting_contract` 1/1 OK (`skipped=2`) trong `vk-ci` | Pass |
+| 5 | Sau khi push: `curl -s "https://api.github.com/repos/anhembedded/Youtube-Plan/actions/runs?branch=main&per_page=1"` và đọc `conclusion` | `success`; nếu API không trả (repo riêng) ghi "chưa xem được, owner kiểm" | Chưa push khi đóng task (repo riêng / kiểm sau push; owner kiểm) | Pass (chưa xem được, owner kiểm) |
 
-- **Independent review:** Pending — [EPIC-028D](EPIC-028D_review-a-to-c.md).
+- **Independent review:** PASS — [EPIC-028D](../completed/EPIC-028D_review-a-to-c.md).
 
 ## Notes (written when done)
+- Đã sửa 7 liên kết `build/*.mp4` thành đường dẫn mã trong 4 tệp và 4 liên kết `../incomplete/EPIC-027` trong 3 tệp `EPIC-027/completed/`.
+- Đã tách `_scrim_alpha` và `_scrim_alpha_pillow` trong `editorial_title.py`; thêm `test_no_module_level_numpy_or_cv2_import` (bỏ qua `try ... except ImportError` hợp lệ của các adapter OpenCV/NumPy).
+- Phát hiện thêm khi chạy `vk-ci`: `tests/unit/core/test_epic016i_sampler.py` dòng 77 so sánh `CvCubicSampler != CvLanczos4Sampler` khi thiếu `cv2` (cả hai cùng lùi về `PaddedLanczosSampler`); đã bọc điều kiện `importlib.util.find_spec("cv2") is not None` để `vk-ci` xanh.

@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Video | `AMN-8` *(Hồ sơ thử nghiệm nội bộ ngoài phạm vi châu Á — `VD-02`)*, `tlingit-warrior-dagger-2026` — [Kịch bản nguồn `05_SCRIPT.md`](../05_SCRIPT.md) (`Bản 0.3 — V3`) |
-| Bản dựng đã khóa (`--quality final`) | [`produce/VP-019_vi/build/tlingit-warrior-dagger-2026-vi.mp4`](../../../produce/VP-019_vi/build/tlingit-warrior-dagger-2026-vi.mp4) (`sha256_12: a423b27c1345`, `40,07 MiB` / `42,018,486 bytes` ngoài Git theo `D-056`, `111,80 s`, `1080×1920 @ 30 fps`, `-14,4 LUFS`, `-1,3 dBTP`, `0` `c2pa`) |
+| Bản dựng đã khóa (`--quality final`) | `produce/VP-019_vi/build/tlingit-warrior-dagger-2026-vi.mp4` (`sha256_12: a423b27c1345`, `40,07 MiB` / `42,018,486 bytes` ngoài Git theo `D-056`, `111,80 s`, `1080×1920 @ 30 fps`, `-14,4 LUFS`, `-1,3 dBTP`, `0` `c2pa`) |
 | Quy chuẩn áp dụng | [Platform-Settings.md](../../../../../Channel/Platform-Settings.md) (`CH-5`), [Editorial-and-Trust.md](../../../../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`), [D-048](../../../../../../../Decisions/D-048_amn8-vietnamese-track-tiktok.md) (bản Tiếng Việt đăng TikTok), [D-156](../../../../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md) |
 | Trạng thái đăng | Chưa đăng — chờ Owner kiểm bản `a423b27c1345` trên điện thoại (`🔴 HG-3`) & đăng TikTok (chỉ đăng bản này khi Owner mở khóa `VD-02` hoặc chọn kênh đăng thử) |
 | Bước tiếp theo | Owner kiểm file `.mp4` trên điện thoại (`08_FINAL_QC.md` §4), copy-paste §1 đăng **Private / Only me** lên TikTok → kiểm hiển thị → chuyển **Everyone**, rồi gửi link bài đăng & số phút thực tế để ghi vào [`Results.md`](../../../Results.md) (`KPI-7`) |
@@ -12,7 +12,7 @@
 
 | Hạng mục | Đường dẫn tệp / Giá trị | Ghi chú (`AX-n`, `CH-n`) |
 | :--- | :--- | :--- |
-| **Video cuối (`.mp4`, `--quality final`)** | [`produce/VP-019_vi/build/tlingit-warrior-dagger-2026-vi.mp4`](../../../produce/VP-019_vi/build/tlingit-warrior-dagger-2026-vi.mp4) | `1080×1920`, `111,80 s`, `-14,4 LUFS`, `c2pa = 0`, `sha256_12: a423b27c1345` (đã cập nhật bản đồ zoom Option A) |
+| **Video cuối (`.mp4`, `--quality final`)** | `produce/VP-019_vi/build/tlingit-warrior-dagger-2026-vi.mp4` | `1080×1920`, `111,80 s`, `-14,4 LUFS`, `c2pa = 0`, `sha256_12: a423b27c1345` (đã cập nhật bản đồ zoom Option A) |
 | **Phụ đề (`.srt`)** | [`short/vi/clips/VA-01_subtitles_vi.srt`](../clips/VA-01_subtitles_vi.srt) | Đã đốt sẵn vào video; có bản rời nếu cần kiểm tra chính tả |
 | **Hồ sơ nguồn công khai** | [`Episode-Research-Notes.md`](Episode-Research-Notes.md) | Sạch mã nội bộ (`PP-15 PASS`) |
 | **Ảnh bìa (Thumbnail / Cover)** | **Không tạo ảnh bìa riêng** *(theo chỉ đạo của Owner: "ko cần thumnail, tiktok thui")* | Khi tải lên TikTok có thể để mặc định hoặc chọn trực tiếp khung hình `0–2 s` cận cảnh đầu gấu khảm vỏ trai xanh trên ứng dụng |

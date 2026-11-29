@@ -1,7 +1,7 @@
 # EPIC-028 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🔵 Planned
+- **Status:** ✅ Done (2026-11-29)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -20,12 +20,12 @@ gantt
     Lap epic va chia task                 :done,    s1, 2026-11-29, 1d
 
     section Work
-    EPIC-028A CI xanh                     :         a, after s1, 1d
-    EPIC-028B Anh xam giu ho so mau       :         b, after s1, 1d
-    EPIC-028C Test hop dong               :         c, after s1, 2d
-    EPIC-028D Ra doc lap A den C          :         d, after a b c, 1d
-    EPIC-028E USAGE va trang thai PRB     :         e, after s1, 1d
-    EPIC-028F Do RAM theo pha             :         f, after s1, 1d
+    EPIC-028A CI xanh                     :done,    a, 2026-11-29, 1d
+    EPIC-028B Anh xam giu ho so mau       :done,    b, 2026-11-29, 1d
+    EPIC-028C Test hop dong               :done,    c, 2026-11-29, 1d
+    EPIC-028D Ra doc lap A den C          :done,    d, after a b c, 1d
+    EPIC-028E USAGE va trang thai PRB     :done,    e, 2026-11-29, 1d
+    EPIC-028F Do RAM theo pha             :done,    f, 2026-11-29, 1d
     Dong epic                             :milestone, m1, after d e f, 0d
 ```
 
@@ -35,12 +35,12 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-028A](incomplete/EPIC-028A_ci-green-links-and-optional-numpy.md) | CI xanh | `main` / không PR | 🟡 | 🔵 Planned | — |
-| [EPIC-028B](incomplete/EPIC-028B_grey-cutout-keeps-colour-profile.md) | Ảnh xám giữ hồ sơ màu | `main` / không PR | 🟢 | 🔵 Planned | — |
-| [EPIC-028C](incomplete/EPIC-028C_contract-tests-motion-cache-and-matting.md) | Test hợp đồng | `main` / không PR | 🟢 | 🔵 Planned | — |
-| [EPIC-028D](incomplete/EPIC-028D_review-a-to-c.md) | Rà độc lập A đến C | `main` / không PR | 🟡 | 🔵 Planned | — |
-| [EPIC-028E](incomplete/EPIC-028E_usage-truth-and-prb-status.md) | USAGE và trạng thái PRB | `main` / không PR | 🟢 | 🔵 Planned | — |
-| [EPIC-028F](incomplete/EPIC-028F_measure-ram-by-phase.md) | Đo RAM theo pha | `main` / không PR | 🟢 | 🔵 Planned | — |
+| [EPIC-028A](completed/EPIC-028A_ci-green-links-and-optional-numpy.md) | CI xanh | `main` / không PR | 🟡 | ✅ Done | 2026-11-29 |
+| [EPIC-028B](completed/EPIC-028B_grey-cutout-keeps-colour-profile.md) | Ảnh xám giữ hồ sơ màu | `main` / không PR | 🟢 | ✅ Done | 2026-11-29 |
+| [EPIC-028C](completed/EPIC-028C_contract-tests-motion-cache-and-matting.md) | Test hợp đồng | `main` / không PR | 🟢 | ✅ Done | 2026-11-29 |
+| [EPIC-028D](completed/EPIC-028D_review-a-to-c.md) | Rà độc lập A đến C | `main` / không PR | 🟡 | ✅ Done | 2026-11-29 |
+| [EPIC-028E](completed/EPIC-028E_usage-truth-and-prb-status.md) | USAGE và trạng thái PRB | `main` / không PR | 🟢 | ✅ Done | 2026-11-29 |
+| [EPIC-028F](completed/EPIC-028F_measure-ram-by-phase.md) | Đo RAM theo pha | `main` / không PR | 🟢 | ✅ Done | 2026-11-29 |
 
 ---
 
@@ -49,6 +49,7 @@ gantt
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
 | 2026-11-29 | Scaffold | Epic lập từ bản rà vidkit, 6 task. |
+| 2026-11-29 | EPIC-028A..F | Hoàn tất cả 6 task con (A–C, E, F thực thi; D rà độc lập `D-070` PASS), đóng epic. |
 
 ---
 
@@ -56,4 +57,4 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| A, B, C xong | D | Executor | 🟡 Open |
+| A, B, C xong | D | Đã xong, D đã rà PASS | ✅ Closed |

@@ -1,6 +1,6 @@
 # EPIC-028F — Có số RAM theo từng pha khi dựng `VP-022_en --quality preview`
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Low — chạy lệnh theo thứ tự, ghi số.
 **Readiness:** Ready — DoR-1..7 đủ.
@@ -41,8 +41,8 @@
 | CR-1 | Theo pha | Mỗi pha có đỉnh RAM toàn máy (GiB và %) và tổng bộ nhớ của tiến trình con (working set, private, GiB) | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Hai lần dựng (đệm lạnh, đệm ấm) có bảng theo pha. (CR-1)
-- [ ] 2. Tệp kết quả ghi máy (CPU, RAM, GPU), commit, lệnh, nền RAM trước khi chạy, và kết luận pha nào giữ đỉnh. (CR-1)
+- [x] 1. Hai lần dựng (đệm lạnh, đệm ấm) có bảng theo pha. (CR-1)
+- [x] 2. Tệp kết quả ghi máy (CPU, RAM, GPU), commit, lệnh, nền RAM trước khi chạy, và kết luận pha nào giữ đỉnh. (CR-1)
 
 ## 4. Approach
 
@@ -75,9 +75,10 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `Get-Content tools/vidkit/docs/benchmarks/2026-12_ram-by-phase.md` | Hai bảng, mỗi pha có số | Not done | Not done |
-| 2 | `git status --short Docs/Niches/AMN-8_Museum-Object-Stories/Videos/silk-road-persia-tang-nara-2026` | Không đổi gì | Not done | Not done |
+| 1 | `Get-Content tools/vidkit/docs/benchmarks/2026-12_ram-by-phase.md` | Hai bảng, mỗi pha có số | Đủ 2 bảng (`222,58 s` lạnh, `49,41 s` ấm); đỉnh ở pha `render and encode` (`10,64 GiB` / `69,2 %` toàn máy, `4,08 GiB` working set / `5,24 GiB` private) | Pass |
+| 2 | `git status --short Docs/Niches/AMN-8_Museum-Object-Stories/Videos/silk-road-persia-tang-nara-2026` | Không đổi gì | Trống (0 thay đổi), `motion_cache` đã khôi phục | Pass |
 
 - **Independent review:** Not required (số đo, không mã).
 
 ## Notes (written when done)
+- Kết quả lưu tại `tools/vidkit/docs/benchmarks/2026-12_ram-by-phase.md`. Pha `render and encode` giữ đỉnh RAM ở cả hai lần dựng.

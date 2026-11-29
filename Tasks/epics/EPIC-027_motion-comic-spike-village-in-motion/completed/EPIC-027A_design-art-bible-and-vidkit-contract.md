@@ -90,4 +90,4 @@
 - **Independent review:** Không cần rà riêng cho bước thiết kế này; Owner trực tiếp duyệt ở cổng ghép tĩnh `EPIC-027C` trước khi animation.
 
 ## Notes (written when done)
-Hoàn tất `EPIC-027A`: đã chứng minh từ mã nguồn `vidkit` rằng `composition.fps: 24`, `"subtitles": false` và `"voice_mean_db"` chạy nguyên bản không cần vá Python lõi; khóa `Art Bible v0.1` + kế hoạch `SPIKE-01`; và nâng [EPIC-027B](../incomplete/EPIC-027B_generate-and-normalize-spike-assets.md) lên `Ready`.
+Hoàn tất `EPIC-027A`: đã chứng minh từ mã nguồn `vidkit` rằng `composition.fps: 24`, `"subtitles": false` và `"voice_mean_db"` chạy nguyên bản không cần vá Python lõi; khóa `Art Bible v0.1` + kế hoạch `SPIKE-01`; và nâng [EPIC-027B](EPIC-027B_generate-and-normalize-spike-assets.md) lên `Ready`.

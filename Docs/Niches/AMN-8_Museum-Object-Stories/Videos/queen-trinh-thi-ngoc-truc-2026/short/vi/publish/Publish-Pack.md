@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | Video | `AMN-8`, `queen-trinh-thi-ngoc-truc-2026` — [Kịch bản nguồn `05_SCRIPT.md`](../05_SCRIPT.md) (`Bản 0.2`) |
-| Bản dựng đã khóa (`--quality final`) | [`produce/VP-015_vi/build/queen-trinh-thi-ngoc-truc-2026-vi.mp4`](../../../produce/VP-015_vi/build/queen-trinh-thi-ngoc-truc-2026-vi.mp4) (`v6`, `sha256: 05916b09cb70`, `59,40 MiB` ngoài Git theo `D-056`, `151,83 s`, `1080×1920`, `30 fps`, `-14,4 LUFS`, `-1,6 dBTP`, `0` `c2pa`) |
+| Bản dựng đã khóa (`--quality final`) | `produce/VP-015_vi/build/queen-trinh-thi-ngoc-truc-2026-vi.mp4` (`v6`, `sha256: 05916b09cb70`, `59,40 MiB` ngoài Git theo `D-056`, `151,83 s`, `1080×1920`, `30 fps`, `-14,4 LUFS`, `-1,6 dBTP`, `0` `c2pa`) |
 | Quy chuẩn áp dụng | [Platform-Settings.md](../../../../../Channel/Platform-Settings.md) (`CH-5`), [Editorial-and-Trust.md](../../../../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`), [D-048](../../../../../../../Decisions/D-048_amn8-vietnamese-track-tiktok.md) (bản Tiếng Việt chỉ đăng TikTok), [D-133](../../../../../../../Decisions/D-133_amn8-every-video-has-a-photo-set.md) (bộ ảnh đi kèm) |
 | Trạng thái đăng | Chưa đăng — chờ Owner kiểm bản `v6` (`--quality final`) & đăng lên TikTok (`D-048`) |
 | Bước tiếp theo | Owner mở §1 (bộ video TikTok) và §2 (bộ ảnh TikTok 9 tấm `D-133`) bên dưới để copy-paste đăng Private → kiểm trên điện thoại → đổi Public, rồi báo số phút đăng vào [Results.md](../../../Results.md) (`KPI-7`) |
@@ -12,7 +12,7 @@
 
 | Hạng mục | Đường dẫn tệp / Giá trị | Căn cứ (`AX-n`, `SRC-n`) |
 | :--- | :--- | :--- |
-| **Video cuối (`.mp4`, `--quality final`)** | [`produce/VP-015_vi/build/queen-trinh-thi-ngoc-truc-2026-vi.mp4`](../../../produce/VP-015_vi/build/queen-trinh-thi-ngoc-truc-2026-vi.mp4) | `1080×1920`, `31` nhịp cắt (`median 4,3s`), `-14,4 LUFS`, `0` C2PA (`D-033`), `sha256: 05916b09cb70` |
+| **Video cuối (`.mp4`, `--quality final`)** | `produce/VP-015_vi/build/queen-trinh-thi-ngoc-truc-2026-vi.mp4` | `1080×1920`, `31` nhịp cắt (`median 4,3s`), `-14,4 LUFS`, `0` C2PA (`D-033`), `sha256: 05916b09cb70` |
 | **Phụ đề (`.srt`)** | [`short/vi/clips/VA-01_subtitles_vi.srt`](../clips/VA-01_subtitles_vi.srt) | Hỗ trợ người xem tắt tiếng và tên riêng lịch sử (`AX-10`) |
 | **Ảnh bìa TikTok 9:16 (1 bản duy nhất)** | [`cover_9x16.jpg`](cover_9x16.jpg) (sao lưu tại [`photo-set/cover_9x16.jpg`](../photo-set/cover_9x16.jpg)) | Giữ nguyên khoảng mở 0–2s tò mò (*"MŨ PHẬT. ÁO HOÀNG HẬU."*), sạch mặt tượng & sạch vùng UI 25% đáy (`AX-1`, `SRC-204`, `D-029`) |
 | **Bộ ảnh TikTok 9 tấm (`D-133`)** | [`short/vi/tiktok-photo/VA-15_photo-01.jpg`](../tiktok-photo/VA-15_photo-01.jpg) $\rightarrow$ `09.jpg` | Xem mục §2 bên dưới (`D-133`) |

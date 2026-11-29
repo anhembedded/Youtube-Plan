@@ -1,6 +1,6 @@
 # EPIC-028C — Mọi cài đặt của `MotionCache` và bốn cổng tách nền được kiểm bằng cùng một test hợp đồng
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Medium — viết test theo mẫu có sẵn; phải đọc docstring cổng để viết đúng điều kiện.
 **Readiness:** Ready — DoR-1..7 đủ.
@@ -47,9 +47,9 @@
 | CR-2 | Có nghĩa | Mỗi điều kiện ở §4.2 có một khẳng định | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `test_every_motion_cache_satisfies_contract` xanh cho hai cài đặt. (CR-1)
-- [ ] 2. `test_every_matting_port_satisfies_contract` xanh (adapter thiếu gói được bỏ qua có lý do). (CR-1)
-- [ ] 3. `CONTRACTS.md` §8 ghi hai test. (CR-1)
+- [x] 1. `test_every_motion_cache_satisfies_contract` xanh cho hai cài đặt. (CR-1)
+- [x] 2. `test_every_matting_port_satisfies_contract` xanh (adapter thiếu gói được bỏ qua có lý do). (CR-1)
+- [x] 3. `CONTRACTS.md` §8 ghi hai test. (CR-1)
 
 ## 4. Approach
 
@@ -82,10 +82,11 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python -m unittest tests.module.media.test_motion_cache_contract -v` (trong `tools/vidkit`) | OK, 2 subTest | Not done | Not done |
-| 2 | `python -m unittest tests.module.assets.test_matting_contract -v` | OK; subTest bỏ qua có lý do | Not done | Not done |
-| 3 | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | unit, module, integration OK; 0 phát hiện | Not done | Not done |
+| 1 | `python -m unittest tests.module.media.test_motion_cache_contract -v` (trong `tools/vidkit`) | OK, 2 subTest | `ContentAddressedMotionCache`, `FallbackMotionCache` OK (`keep_recent_seconds=0.0` sau sửa rà soát D-070) | Pass |
+| 2 | `python -m unittest tests.module.assets.test_matting_contract -v` | OK; subTest bỏ qua có lý do | `vk-ci` Pillow-only: `OK (skipped=2)` (`RembgAlphaPredictor`, `PymattingForegroundEstimator`); môi trường đủ gói: `OK` | Pass |
+| 3 | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | unit, module, integration OK; 0 phát hiện | `unit` 318/318, `module` 719/719, `integration` 50/50 OK; `CONTRACTS.md` §8 đã ghi | Pass |
 
-- **Independent review:** Pending — [EPIC-028D](EPIC-028D_review-a-to-c.md).
+- **Independent review:** PASS — [EPIC-028D](../completed/EPIC-028D_review-a-to-c.md).
 
 ## Notes (written when done)
+- Sau rà soát độc lập EPIC-028D: đã sửa `keep_recent_seconds=0.0` trong `test_motion_cache_contract.py` để chứng minh thật sự bảo vệ `pinned`, và tách `test_matting_contract.py` thành 4 helper ≤ 40 dòng.

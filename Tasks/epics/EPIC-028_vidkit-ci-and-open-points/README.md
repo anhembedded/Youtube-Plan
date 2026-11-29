@@ -1,6 +1,6 @@
 # EPIC-028 — CI của `main` xanh lại và đóng các điểm còn mở của EPIC-024, EPIC-025
 
-- **Status:** 🔵 Planned · 0/6 task hoàn tất (A, B, C, E, F Ready).
+- **Status:** ✅ Done (2026-11-29; `6/6` task con A–F xong).
 - **Origin:** Owner, 2026-11-29, sau bản rà vidkit: *"Viêt Epic cho các việc đó cho tui, chia epic như nòa là việc của bạn, thêm fearure thì bạn nên có desin luôn, task chỉ đề AI nhẹ làm thui"* (viết epic cho các việc đó; chia epic là việc của assistant; tính năng mới phải có thiết kế; task để AI nhẹ làm).
 - **North star:** [D-067 — bộ công cụ](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md), [D-116 — thư viện tăng tốc phải có đường lùi về Pillow](../../../Docs/Decisions/D-116_vidkit-hardware-and-library-acceleration-with-cpu-fallback.md), [D-177 — tách nền hiện vật](../../../Docs/Decisions/D-177_vidkit-artifact-cutout-design.md), [quy tắc mã vidkit](../../../.agents/rules/vidkit-code-rules.md).
 - **Phases:** Charter: bỏ, vì sửa lỗi trong phạm vi D-067 · Discover: bỏ, bằng chứng ghi ở từng task · De-risk: bỏ, không có giả định tốn kém · Decisions: không cần quyết định mới (mỗi cách sửa đã nằm trong D-116 hoặc D-177).
@@ -27,12 +27,12 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-028A](incomplete/EPIC-028A_ci-green-links-and-optional-numpy.md) | CI xanh: sửa 11 liên kết hỏng, `numpy` không bắt buộc ở `EditorialTitle` (`Execution` · Reasoning: `Low`) | None | 🟡 | 🔵 Planned (`Ready`) |
-| [EPIC-028B](incomplete/EPIC-028B_grey-cutout-keeps-colour-profile.md) | Ảnh xám giữ hồ sơ màu khi tách nền (`Execution` · Reasoning: `Low`) | None | 🟢 | 🔵 Planned (`Ready`) |
-| [EPIC-028C](incomplete/EPIC-028C_contract-tests-motion-cache-and-matting.md) | Test hợp đồng cho `MotionCache` và cổng tách nền (`Execution` · Reasoning: `Medium`) | None | 🟢 | 🔵 Planned (`Ready`) |
-| [EPIC-028D](incomplete/EPIC-028D_review-a-to-c.md) | Rà độc lập `D-070` cho A, B, C (`Review` · Reasoning: `Medium`) | A, B, C | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-028E](incomplete/EPIC-028E_usage-truth-and-prb-status.md) | `USAGE` ghi đúng hiện trạng; trạng thái `PRB-1..17` (`Execution` · Reasoning: `Medium`) | None | 🟢 | 🔵 Planned (`Ready`) |
-| [EPIC-028F](incomplete/EPIC-028F_measure-ram-by-phase.md) | Đo RAM theo pha khi dựng `VP-022` preview (`Execution` · Reasoning: `Low`) | None | 🟢 | 🔵 Planned (`Ready`) |
+| [EPIC-028A](completed/EPIC-028A_ci-green-links-and-optional-numpy.md) | CI xanh: sửa 11 liên kết hỏng, `numpy` không bắt buộc ở `EditorialTitle` (`Execution` · Reasoning: `Low`) | None | 🟡 | ✅ Done (2026-11-29) |
+| [EPIC-028B](completed/EPIC-028B_grey-cutout-keeps-colour-profile.md) | Ảnh xám giữ hồ sơ màu khi tách nền (`Execution` · Reasoning: `Low`) | None | 🟢 | ✅ Done (2026-11-29) |
+| [EPIC-028C](completed/EPIC-028C_contract-tests-motion-cache-and-matting.md) | Test hợp đồng cho `MotionCache` và cổng tách nền (`Execution` · Reasoning: `Medium`) | None | 🟢 | ✅ Done (2026-11-29) |
+| [EPIC-028D](completed/EPIC-028D_review-a-to-c.md) | Rà độc lập `D-070` cho A, B, C (`Review` · Reasoning: `Medium`) | A, B, C | 🟡 | ✅ Done (2026-11-29) |
+| [EPIC-028E](completed/EPIC-028E_usage-truth-and-prb-status.md) | `USAGE` ghi đúng hiện trạng; trạng thái `PRB-1..17` (`Execution` · Reasoning: `Medium`) | None | 🟢 | ✅ Done (2026-11-29) |
+| [EPIC-028F](completed/EPIC-028F_measure-ram-by-phase.md) | Đo RAM theo pha khi dựng `VP-022` preview (`Execution` · Reasoning: `Low`) | None | 🟢 | ✅ Done (2026-11-29) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

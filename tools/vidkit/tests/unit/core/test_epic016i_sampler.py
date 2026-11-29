@@ -62,6 +62,7 @@ class TestEpic016iSampler(unittest.TestCase):
         self.assertEqual(c_rgb.image.tobytes(), c_rgba.image.tobytes())
 
     def test_cv_sampler_names_match_interpolation_and_manifest_records_sampler(self):
+        import importlib.util
         import json
         import tempfile
         from pathlib import Path
@@ -74,7 +75,8 @@ class TestEpic016iSampler(unittest.TestCase):
         pic = make_picture(120, 80, rect=(20, 10, 80, 60), colour=(230, 50, 40))
         cubic_bytes = CvCubicSampler().sample(pic, Crop(10.5, 5.5, 95.0), (180, 120)).tobytes()
         l4_bytes = CvLanczos4Sampler().sample(pic, Crop(10.5, 5.5, 95.0), (180, 120)).tobytes()
-        self.assertNotEqual(cubic_bytes, l4_bytes)
+        if importlib.util.find_spec("cv2") is not None:
+            self.assertNotEqual(cubic_bytes, l4_bytes)
 
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)

@@ -129,3 +129,24 @@ Mỗi vấn đề chỉ nêu chỗ đau và nguyên nhân; cách sửa nằm ở
 
 ## 7. Tiếp theo
 Việc sửa được chia thành 14 task ở [EPIC-016](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/README.md), theo thứ tự: đo trước (A), sửa lỗi (B), thiết kế (C đến G, L, M), tốc độ (H đến K), đóng (N). Owner duyệt việc bắt đầu.
+
+## 8. Trạng thái các vấn đề (2026-11-29)
+| PRB | Trạng thái | Bằng chứng |
+| :--- | :--- | :--- |
+| PRB-1 | Đã sửa | [EPIC-016B](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016B_fix-three-defects-and-project-check.md) (`video_review_cli.py`, test hồi quy) |
+| PRB-2 | Đã sửa | [EPIC-016B](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016B_fix-three-defects-and-project-check.md) (`--accel` nối qua `video_make_cli.py`, `video_scene_cli.py`, `video_frame_cli.py`) |
+| PRB-3 | Đã sửa | [EPIC-016B](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016B_fix-three-defects-and-project-check.md) (`project_video_builder.py` dùng mức nhạc của gói ngách D-132) |
+| PRB-4 | Đã sửa | [EPIC-016E](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016E_image-patch-type.md) (`ImagePatch`, test kiến trúc AST giữ 0 thuộc tính riêng) |
+| PRB-5 | Đã sửa | [EPIC-016F](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016F_parallel-render-inside-contracts.md) (`SharedMemoryPictureSharer`, xóa `_picture_reducer` và `_mmap`, `clear_cache()`) |
+| PRB-6 | Đã sửa | [EPIC-016C](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016C_commands-with-one-wiring-place.md) (`CommandWiring` làm nơi nối dây duy nhất) |
+| PRB-7 | Đã sửa | [EPIC-016D](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016D_scene-file-model-and-validation.md) (`SceneModel`, tách `ProjectSceneBuilder` và `ProjectAudioPlanner`) |
+| PRB-8 | Còn | [EPIC-016L](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/incomplete/EPIC-016L_one-build-path.md) chưa làm (`StandardClipBuilder` và `ProjectVideoBuilder` vẫn song song) |
+| PRB-9 | Đã sửa | [EPIC-016G](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016G_layer-contract-and-theme-strategies.md) (`LayerKind`, `Layer.span: Span`, `CanvasFactory` qua `Ctx`, `CardStyle`) |
+| PRB-10 | Đã sửa | [EPIC-016I](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016I_one-reference-sampler.md) (`CvCubicSampler` / `PaddedLanczosSampler` trong `test_epic016i_sampler.py`) |
+| PRB-11 | Còn | [EPIC-016M](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/incomplete/EPIC-016M_line-length-limit.md) chưa làm (chưa có test giữ giới hạn độ dài dòng) |
+| PRB-12 | Đã sửa | [EPIC-016A](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016A_benchmark-command-and-baseline.md) (`video-bench`, `docs/benchmarks/2026-11_baseline.md`) |
+| PRB-13 | Đã sửa | [EPIC-016J](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016J_draft-render-size.md) (`--draft-scale`) và `EPIC-025` (`--quality preview` 480p @ 10 fps) |
+| PRB-14 | Đã sửa | [EPIC-016H](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016H_cache-static-content.md) (`static_spans`, `clear_cache()`, `InfoCard` giảm `143,0 -> 2,4 ms`) |
+| PRB-15 | Đã sửa | [EPIC-016I](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016I_one-reference-sampler.md) (chuẩn hóa bộ đệm lấy mẫu và `FootageLayer`) |
+| PRB-16 | Đã sửa | [EPIC-016F](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/completed/EPIC-016F_parallel-render-inside-contracts.md) (`SharedMemoryPictureSharer`, `5dc2a87e` đặt mặc định 4 nhân) |
+| PRB-17 | Còn | [EPIC-016K](../../../../Tasks/epics/EPIC-016_vidkit-refactor-design-and-speed/incomplete/EPIC-016K_review-in-one-decode-pass.md) chưa làm (`ffmpeg_meter.py` vẫn chạy nhiều lượt giải mã) |
