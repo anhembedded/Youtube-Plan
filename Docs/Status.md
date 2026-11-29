@@ -88,6 +88,7 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-034 | (AMN-13 Channel-vi) Đã chọn tên `Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam` (`@HoSoBangTranh`) & mô tả chuyên biệt Chiến tranh Việt Nam; còn chờ Owner chốt phương án bản đồ (`OPT-A/B/C` từ `EPIC-020`), tạo kênh YouTube VI thật và chọn quy tắc bật nhãn `Altered content` | The owner | Open |
 | Q-036 | (AMN-8) Nếu có kênh YouTube tiếng Việt riêng dùng chung hình với `Objects of Asia`, chính sách nội dung dùng lại và kiếm tiền của YouTube xử lý ra sao ([PRO-010](../Tasks/proposal/PRO-010.md) `CR-4`) | Trợ lý đọc trang chính thức; owner quyết | Open |
 | Q-037 | (`vidkit`) 23 mục FX-01 có `focus` ở `VP-012_en`, `VP-013_en` không có tác dụng: bỏ khóa khỏi hai tệp, hay làm FX-01 đẩy về điểm đó (đổi hình đã duyệt)? ([D-178](Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §5) | The owner | Open |
+| Q-044 | (AMN-13 Track EN) Áp dụng quy tắc **phân định `Evidentiary Assets` (`T1/T3/T4` nguyên văn) vs. `Illustrative Assets` (`T8 CED-01` minh họa phi-chứng-cứ)** chỉ riêng cho các tập *Collective Memory / Philosophy* (bắt đầu từ `how-vietnam-explains-victory-1975`), hay mở rộng thành chuẩn chung của toàn kênh `Channel/` (`Where They Stood`, sửa [D-153](Decisions/D-153_amn13-separate-vietnamese-comic-channel.md), `CH-3`, `CH-5`)? | The owner | Open |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).

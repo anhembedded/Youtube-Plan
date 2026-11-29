@@ -69,17 +69,18 @@ Tùy đề tài và giai đoạn lịch sử, khai thác và đối chiếu ché
 
 ## 4. Quy chuẩn Hình ảnh, Âm thanh & Bản quyền Tư liệu
 
-### 4.1. Phân loại Chất liệu Hình ảnh & Âm thanh Hợp lệ (`T1`–`T7`, chuẩn V3)
-Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử (`T7-AI-SYNTH-PROHIBITED`, [D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)); nhánh tiếng Việt 2D Comic (`Channel-vi/`) tuân thủ quy tắc *Hybrid 3 lớp* tại [`../Channel-vi/Visual-Style-and-Workflow.md`](../Channel-vi/Visual-Style-and-Workflow.md).
+### 4.1. Phân loại Chất liệu Hình ảnh & Âm thanh Hợp lệ (`T1`–`T8`, chuẩn V3 + `D-189`)
+Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặc bằng chứng gốc (`T7-AI-SYNTH-PROHIBITED`, [D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)); nhánh tiếng Việt 2D Comic (`Channel-vi/`) tuân thủ quy tắc *Hybrid 3 lớp* tại [`../Channel-vi/Visual-Style-and-Workflow.md`](../Channel-vi/Visual-Style-and-Workflow.md). Các tập trên `Track EN` được phê duyệt ngoại lệ theo [D-189](../../../Decisions/D-189_amn13-memory-scope-and-evidentiary-vs-illustrative-t8.md) tách rạch ròi **`Evidentiary Assets` (`T1/T3/T4` thật, không AI)** khỏi **`Illustrative Assets` (`T8` `CED-01`, phi-chứng-cứ)**.
 
 | Mã chuẩn V3 & Chất liệu | Ví dụ cụ thể | Quy tắc minh bạch nguồn gốc |
 | :--- | :--- | :--- |
 | **`T1-ARCHIVE`** | Ảnh chiến trường gốc, chân dung lịch sử, văn bản/hồ sơ/thư từ gốc của đúng sự kiện. | Hiển thị nhãn nguồn lưu trữ, mã hồ sơ và năm ngay trên khung hình (`FX-19`). |
 | **`T2-ILLUSTRATIVE`** | Ảnh/phim thật cùng thời kỳ nhưng khác địa điểm/sự kiện. | Bắt buộc ghi nhãn `"ILLUSTRATIVE PHOTO / FILM"` kèm địa danh/năm thực của tư liệu. |
 | **`T3-RESTORED`** | Ảnh/phim lưu trữ khử nhiễu, nâng độ phân giải hoặc tô màu. | Bắt buộc ghi `"Restored"` (EN) / `"Phục chế"` (VI); không sửa chi tiết sự thật. |
-| **`T4-EXPLANATORY`** | Bản đồ `FX-08`, trục thời gian (*timeline*), sơ đồ cơ chế/số liệu `FX-07`. | Dựng dựa trên tọa độ và dữ kiện đã kiểm trong `02_SOURCE_DOSSIER.md`. |
+| **`T4-EXPLANATORY`** | Bản đồ `FX-08`, trục thời gian (*timeline*), sơ đồ cơ chế/số liệu `FX-07`, hoặc trích dẫn nguyên văn SGK/văn kiện bằng typography. | Dựng dựa trên tọa độ và dữ kiện đã kiểm trong `02_SOURCE_DOSSIER.md`; trích dẫn nguyên văn có nguồn. |
 | **`T5-RECONSTRUCTION`** | Hoạt họa kỹ thuật 2D/3D (lộ trình, cấu trúc công sự) hoặc tranh 2D Comic của `Channel-vi/`. | Thể hiện rõ là tái hiện/minh họa kỹ thuật, không ngụy trang thành ảnh chụp gốc. |
 | **`T6-CONTEMPORARY`** | Cảnh quay/chụp hiện tại tại di tích lịch sử, bảo tàng. | Ghi rõ `"Contemporary footage"` (EN) / `"Hiện trường ngày nay"` (VI). |
+| **`T8-ILLUSTRATIVE-RECONSTRUCTION`** | Minh họa *Ligne-Claire* / `CED-01` cho lớp học, ký ức liên thế hệ, câu chuyện con người, trường đoạn ẩn dụ (`Channel-vi/` & tập `Track EN` thuộc `D-189`). | **Không dùng làm bằng chứng lịch sử**; gắn nhãn gọn cố định `"Minh họa tái hiện"` (VI) / `"Illustrative reconstruction"` (EN) suốt cảnh (`D-184`). |
 | **Âm thanh thiết kế *(Designed sound)*** | Tiếng môi trường, điện tín, bước chân, không gian phòng. | Hỗ trợ cảm xúc điện ảnh; **không bao giờ làm người xem nhầm là băng ghi âm lịch sử gốc**. |
 
 ### 4.2. Phân quyền Bản quyền Tư liệu 5 Trạng thái (`[RULE-02-RIGHTS-GATE]`)
@@ -99,6 +100,6 @@ Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử (`T7-
 | :--- | :--- |
 | 2 · Hồ sơ nguồn | Ghi nguyên bản hay dẫn qua trung gian, định danh, trang và giới hạn của mỗi chứng cứ trọng yếu. |
 | 3–5 · Đạo diễn, cấu trúc và kịch bản | Chọn nhịp hiện chứng cứ, giữ `Spoken Alias` trong lời, chừa chỗ `Selected Sources` trước End Screen, soạn Research Notes theo nhịp. |
-| 6 · Storyboard | Chốt chữ thẻ, vị trí, thời lượng và nhãn `T1`–`T6` được phép hiện. |
+| 6 · Storyboard | Chốt chữ thẻ, vị trí, thời lượng và nhãn `T1`–`T6` / `T8` (nếu thuộc diện `D-189`) được phép hiện. |
 | 7 · Phản biện | Đối chiếu thẻ trên hình, lời dẫn và Research Notes, kể cả phần còn tranh luận. |
 | 8 · QC và chuẩn bị phát hành | Kiểm độ đọc trên điện thoại, cập nhật timecode theo bản dựng, kiểm sạch mã nội bộ trước khi trình `HG-3`. |
