@@ -394,7 +394,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-183 | Duyệt T8 không làm bằng chứng, binding profile riêng và 24 fps riêng CED-01 — [chi tiết](Decisions/D-183_ced01-t8-profile-and-frame-rate.md) | C5, O2, AC3, Q-040 | Accepted | 2026-11-29 |
 | D-184 | Khóa Master Look ưu tiên tham chiếu tư liệu, nhãn T8 cố định không fade và bàn giao Phase 2 CED-01 — [chi tiết](Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md) | C5, O2, AC3, D-181, Q-041 | Accepted | 2026-11-29 |
 | D-185 | MKV cho đầu ra video; Long soft-sub không burn-in, Short burn-in và soft track mặc định tắt — [chi tiết](Decisions/D-185_mkv-master-and-format-specific-subtitles.md) | O2, AC3, C5, R-8 | Accepted | 2026-11-29 |
-| D-186 | Thiết kế vidkit cho D-185: định dạng suy từ khung hình, track ghép lúc mã hóa, kiểm DL và VO — [chi tiết](Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md) | O2, AC3, C5, R-8 | Proposed | 2026-11-29 |
+| D-186 | Thiết kế vidkit cho D-185: định dạng suy từ khung hình, track ghép lúc mã hóa, kiểm DL và VO — [chi tiết](Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md) | O2, AC3, C5, R-8 | Accepted | 2026-11-29 |
 | D-187 | Duyệt thêm ba giá trị giao video của vidkit vào danh sách lớp không cần lớp trừu tượng — [chi tiết](Decisions/D-187_vidkit-delivery-value-types-allowlist.md) | O2, AC3 | Accepted | 2026-11-29 |
 | D-188 | `vidkit`: mỗi beat một thư mục `scenes/SC-n/` có `preview.png`; đệm khung thuần của từng beat ở dạng không suy hao, lần dựng sau chỉ vẽ lại beat đổi và vùng chuyển cảnh kề (`VK-102`, `VK-103`), phần đệm chỉ làm khi số đo đạt — [chi tiết](Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) | EPIC-033, `tools/vidkit` | Accepted | 2026-11-29 |
 

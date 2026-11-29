@@ -2,7 +2,7 @@
 
 **Scope:** Project (`tools/vidkit`, thực thi ở [TASK-021](../../Tasks/backlog/TASK-021_vidkit-mkv-subtitle-implementation.md))
 **Date:** 2026-11-29
-**Status:** Proposed — rà độc lập lần 1 và 2 (2026-11-29) không đạt, đã sửa; chờ rà lại
+**Status:** Accepted
 **Decided by:** Trợ lý, trong phạm vi [D-185](D-185_mkv-master-and-format-specific-subtitles.md) đã được owner duyệt.
 
 | Label | Meaning |
