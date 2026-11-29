@@ -4,11 +4,11 @@
   "subtitles": false,
   "cameras": {
     "main": {
-      "picture": "VA-30",
+      "picture": "VA-03",
       "ease": "smooth",
       "keys": [
-        { "t": 0, "x": 705, "y": 540, "w": 1380 },
-        { "t": 12, "x": 715, "y": 520, "w": 1280 }
+        { "t": 0, "x": 1024, "y": 576, "w": 2000 },
+        { "t": 12, "x": 1038, "y": 566, "w": 1880 }
       ]
     }
   },
@@ -16,13 +16,13 @@
     {
       "fx": "FX-02",
       "camera": "main",
-      "picture": "VA-30",
+      "picture": "VA-03",
       "span": [0, "end"]
     },
     {
       "fx": "FX-19",
       "category": "photo",
-      "text": "Ảnh tư liệu minh họa (T2) · Chờ mẫu S03",
+      "text": "Minh họa tái hiện",
       "badge": "",
       "x": 0.035,
       "y": 0.045,
