@@ -19,6 +19,25 @@
 - **Production Strategy:** High-quality illustrated keyframes, reusable modular assets, procedural motion systems, and selective hero-shot animation
 - **Creative Objective:** Achieve cinematic storytelling without requiring full frame-by-frame animation
 
+### CED-01 — Skeletal-Free Production Policy
+
+**Policy ID:** CED-MOTION-001  
+**Requirement level:** MUST
+
+CED-01 is a skeletal-free cinematic motion illustration production format.
+
+- **MUST NOT** use skeletal animation, bone rigging, inverse kinematics, skin weighting, or character mesh deformation.
+- **MUST NOT** require articulated character rigs as production assets.
+- **MUST** represent characters through complete illustrated poses, portraits, and interchangeable visual states.
+- **MUST** prioritize camera movement, compositing, parallax, environmental effects, object transforms, editorial motion graphics, and cinematic sound design.
+- **SHOULD** imply complex physical actions through cinematic framing, sequential compositions, editing, and sound.
+- **SHOULD** preserve the original illustration quality throughout animation.
+- **MAY** use non-skeletal sprite sequences for selected visual effects.
+
+**Core principle:** *Animate the scene, not the anatomy.*
+
+**Production objective:** Deliver cinematic historical storytelling without the infrastructure or production overhead of traditional character animation.
+
 ---
 
 ## 1. Creative Intent
@@ -93,7 +112,7 @@ Prefer variety in focal length impression, camera height, shot scale, visual den
 
 ## 6. Character and Object System
 
-- **Characters:** identity reference, front/three-quarter/profile/back as needed, controlled expressions, key poses, modular limbs, hand/prop interactions. For rigged characters (`L3`), isolate head, torso, upper/lower arms, hands, upper/lower legs, feet, optional eyes and mouths; include hidden joint overlap and consistent anatomy. Do not mirror insignia, asymmetric uniforms or handed props blindly.
+- **Characters:** identity reference, front/three-quarter/profile/back as needed, controlled expressions, complete key poses, interchangeable visual states. **Under CED-MOTION-001, skeletal animation, bone rigging, joint puppets, and mesh deformation are strictly prohibited.** Characters are represented through complete illustrated poses, portraits, and state swaps. Do not mirror insignia, asymmetric uniforms or handed props blindly.
 - **Objects:** clean isolated silhouette with no baked-in water, smoke, motion blur, text, cast shadows or unrelated decorations unless specifically required by the asset's function. Separate moving parts from a clean base with concealed areas restored. Supply angle and state variants only when needed by the storyboard. Vehicles, uniforms and period equipment require external historical references before production approval.
 
 ---
@@ -105,7 +124,7 @@ Prefer variety in focal length impression, camera height, shot scale, visual den
 | `KF` | Keyframe | Full composite concept and shot reference |
 | `BG` | Environment | Clean full-frame plate; interior and exterior variants |
 | `DEP` | Depth | Sky, clouds, distant landscape, middle ground, water, foreground occlusion |
-| `CH` | Character | Turnarounds, poses, expressions, puppet parts as needed |
+| `CH` | Character | Turnarounds, complete key poses, expressions, interchangeable visual states (no articulated or skeletal puppet rigs per CED-MOTION-001) |
 | `OBJ` | Object | Isolated vehicles, architecture, objects, period equipment |
 | `PROP` | Props | Documents, binoculars, phones, headsets, lamps, furniture |
 | `FX` | Effects | Rain, waves, spray, haze, smoke, light, signal noise; overlays and loops |
@@ -119,17 +138,17 @@ Asset sheets are review/contact sheets, not automatically production-ready. Extr
 
 ## 8. Motion Language
 
-Limited animation with meaningful movement; no continuous movement merely to fill silence. Choose animation level by narrative need:
+Limited animation with meaningful movement; no continuous movement merely to fill silence. *Animate the scene, not the anatomy.* Choose animation level by narrative need:
 
 - **`L0`:** Static illustration
 - **`L1`:** Parallax (camera + depth layers)
-- **`L2`:** Cutout object
-- **`L3`:** Articulated puppet (reserved strictly for selective hero beats)
-- **`L4`:** Frame sequence (reserved strictly for selective hero beats)
+- **`L2`:** Cutout object transforms (vehicles, props, instruments, floating cards)
+- **`L3`:** Interchangeable character states & poses (swapping complete poses, eye/expression states, silhouette shifts — *skeletal bone rigging & mesh deformation strictly prohibited per CED-MOTION-001*)
+- **`L4`:** Non-skeletal frame sequence (reserved strictly for selective hero VFX or environmental loops: waves, smoke, radar sweep, muzzle flash)
 
-Prefer **`L1`/`L2`** for routine narrative shots; reserve `L3`/`L4` for shots where movement communicates something essential.
+Prefer **`L1`/`L2`** for routine narrative shots; reserve `L3`/`L4` for shots where visual state transitions or physical effects communicate something essential.
 
-- **Starting presets at `24 fps` (adjust by shot):** subtle camera push `1.00 → 1.05–1.12` over `4–8 s`; foreground parallax faster than background; gentle ease-in/ease-out; character eye/head/hand gestures at deliberate beats; environmental loops with no visible jump; timeline/label reveal `0.25–0.6 s`; use holds to protect legibility. The camera can move smoothly at delivery frame rate while character poses update on twos or at a lower effective rate when stylistically appropriate. Do not prescribe a single cadence for all footage.
+- **Starting presets at `24 fps` (adjust by shot):** subtle camera push `1.00 → 1.05–1.12` over `4–8 s`; foreground parallax faster than background; gentle ease-in/ease-out; character eye/pose state shifts at deliberate beats; environmental loops with no visible jump; timeline/label reveal `0.25–0.6 s`; use holds to protect legibility. The camera can move smoothly at delivery frame rate while character poses update on twos or at a lower effective rate when stylistically appropriate. Do not prescribe a single cadence for all footage.
 - Separate instrument face, sweep, signal marks, glow and noise. In historical reconstructions, uncertain signals must remain visually uncertain; do not turn them into confirmed objects. Keep surface texture anchored to the relevant object/layer and avoid frame-to-frame redraw flicker. Final compositing grain may be subtle and screen-space if deliberately applied.
 
 ---
@@ -195,7 +214,7 @@ One coherent cinematic composition with clearly readable foreground, midground a
 ### Isolated Object / Character Extension
 ```text
 [SUBJECT], [VIEW], [POSE/STATE], [PERIOD REFERENCE].
-One fully visible isolated subject, neutral lighting matching the project, consistent scale and proportions, clean silhouette, generous padding, true transparent alpha if supported. No scenery, embedded text, framing, water, smoke, cast shadow or motion effects. Render concealed joint areas for articulation where required. Keep independent moving components on separate assets.
+One fully visible isolated subject, neutral lighting matching the project, consistent scale and proportions, clean silhouette, generous padding, true transparent alpha if supported. No scenery, embedded text, framing, water, smoke, cast shadow or motion effects. Render complete illustrated poses and interchangeable states without articulated skeleton joints (per CED-MOTION-001). Keep independent moving components on separate assets.
 ```
 
 ### Clean Background Extension
@@ -210,14 +229,14 @@ One fully visible isolated subject, neutral lighting matching the project, consi
 
 ### Negative Constraints
 ```text
-No glossy CGI, photorealistic skin, plastic 3D, exaggerated anime or chibi proportions, generic children's cartoon, hyper-detailed digital painting, neon cyberpunk palette, heavy grunge, fake archival damage, lacquer or gold leaf, random typography, watermark, inconsistent line weight, accidental crop, duplicated limbs, incorrect period details, baked checkerboard, baked moving FX on clean assets, unverified map labels, overcomplicated decorative collage.
+No glossy CGI, photorealistic skin, plastic 3D, exaggerated anime or chibi proportions, generic children's cartoon, hyper-detailed digital painting, neon cyberpunk palette, heavy grunge, fake archival damage, lacquer or gold leaf, random typography, watermark, inconsistent line weight, accidental crop, duplicated limbs, incorrect period details, baked checkerboard, baked moving FX on clean assets, unverified map labels, overcomplicated decorative collage, skeletal animation rigs or joint cutouts.
 ```
 
 ---
 
 ## 12. QA Gates
 
-- **Hard fail (regenerate or repair):** factual anachronism in an asserted reconstruction; wrong subject identity; fabricated evidence presented as real; invalid alpha (halos/checkerboard); clipped required geometry; missing clean plates behind occluders; rig joints impossible to assemble; unreadable editorial labels; unauthorized text/logo; obvious texture flicker; visual states misrepresenting evidentiary certainty.
+- **Hard fail (regenerate or repair):** violation of CED-MOTION-001 (any bone rig, skeletal mesh, or joint deformation); factual anachronism in an asserted reconstruction; wrong subject identity; fabricated evidence presented as real; invalid alpha (halos/checkerboard); clipped required geometry; missing clean plates behind occluders; unreadable editorial labels; unauthorized text/logo; obvious texture flicker; visual states misrepresenting evidentiary certainty.
 - **Proposed scoring (`0–5` each, equal weight; target `>= 4/5` per dimension + `0` hard fails, calibrate after Pilot §14):** style fit, silhouette/shape readability, palette/lighting coherence, composition, animation readiness, historical/source fidelity, continuity with approved assets. Never trade factual or technical integrity for aesthetics.
 - **Real-world evidence vs illustration:** primary archival documents/photographs stay clearly distinct as real evidence (`FX-02`/`FX-24`/Polaroid framing per `AMN-13`); stylized `CED-01` art is marked as illustration/editorial reconstruction and never framed as raw historical camera footage.
 

@@ -29,7 +29,8 @@ Xác thực đặc tả đề xuất [`CED-01` v1.0](../../Docs/Project-Manageme
    - [ ] `1 × Instrument / Editorial Data graphic` *(bảng chỉ số hoặc đồ họa thiết bị dùng `COMMAND`/`ARCHIVE` palette)*
    - [ ] `1 × S05/S06` Evidence / Map screen *(bản đồ dữ liệu thật [D-108](../../Docs/Decisions/D-108_amn13-maps-borders-and-zoom-in.md)/[D-147](../../Docs/Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md) + đối chiếu tư liệu gốc)*
 2. **Kiểm định chuyển động (`24 fps` trên cầu nối `vidkit` + Remotion `VK-91`):**
-   - [ ] Xuất ít nhất **2 đoạn motion test dài `5–10 s`** chạy bằng dữ liệu asset thật (mức `L1`/`L2`, thử nghiệm `L3`/`L4` chỉ ở cảnh đinh nếu cần).
+   - [ ] **Tuân thủ chính sách `CED-MOTION-001` (Skeletal-Free Production Policy):** Tuyệt đối không dùng skeletal animation, bone rigging, IK, skin weighting hay mesh deformation; chỉ dùng `L1` parallax, `L2` cutout transform và `L3` hoán đổi tư thế vẽ trọn vẹn; `L4` sprite chỉ dành cho VFX môi trường (sóng, khói).
+   - [ ] Xuất ít nhất **2 đoạn motion test dài `5–10 s`** chạy bằng dữ liệu asset thật (mức `L1`/`L2`, hoán đổi trạng thái `L3`/`L4` chỉ ở cảnh đinh nếu cần).
    - [ ] Kiểm tra trực quan & tự động: alpha sạch không viền trắng, độ nét gốc không upscale giả, khớp lớp đăng ký (`pivot_normalized`), bề mặt giấy/mực không nháy (`texture flicker`), dễ đọc trên màn hình điện thoại lẫn `1080p`, trung thực dữ kiện `02_SOURCE_DOSSIER.md` và độ liền mạch giữa các cảnh.
 3. **Đầu ra khóa chuẩn:**
    - [ ] Cập nhật trạng thái `CED-01` từ `Proposed` sang `Locked` (`v1.0` hoặc phiên bản đã hiệu chỉnh bảng màu/nét mực) và tích hợp cấu hình theme/typography vào `tools/vidkit/` (`D-175`).
