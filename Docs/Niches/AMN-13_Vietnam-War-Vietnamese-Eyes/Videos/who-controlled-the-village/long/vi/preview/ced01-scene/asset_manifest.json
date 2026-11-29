@@ -1,0 +1,77 @@
+{
+  "status": "technical preview only; not QG6/QG8 acceptance",
+  "profile": "CED-01",
+  "evidence_class": "T8-STYLIZED-ILLUSTRATION",
+  "claim_anchor": "F-04 / SRC-444; illustration itself does not establish claim",
+  "historical_reference": "VA-24b / NARA652988; generic period context, not identified Long An hamlet",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "seconds": 12,
+    "frames": 288
+  },
+  "narration": "none; timing_silence.wav and timing.srt are synthetic timing anchors, not voice",
+  "generation": {
+    "calls": 3,
+    "successful_outputs": 3,
+    "repair_calls": 0,
+    "cost": "Unknown; no new paid plan or external API purchased"
+  },
+  "native_resolution_warning": "1672x941 sources; sample export scales up. This is not native 1080p source quality and cannot pass final resolution acceptance.",
+  "files": [
+    {
+      "file": "KF_gate_v001.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sha256": "0377d49107c2e8dfe434e534c31af124f386ada785563702b79ca227900e1417"
+    },
+    {
+      "file": "BG_gate_clean_v001.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sha256": "c400cf2c362e0be0580ff93528ba25fc173f96bdc37649cfe41322cd26cbb728"
+    },
+    {
+      "file": "FG_bamboo_v001.png",
+      "size": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "sha256": "a97a71714bd15b9a0a83e0f3f9fea123cde611d1f9210357bf2c96b472ebe6d7"
+    },
+    {
+      "file": "REF_VA24b_6s.png",
+      "size": [
+        640,
+        480
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sha256": "d2f36698467d4681c63a2459fb7a86e487c97cd9324bf2adf8e7fd6ebe9cc33c"
+    },
+    {
+      "file": "REF_VA24b_14s.png",
+      "size": [
+        640,
+        480
+      ],
+      "mode": "RGB",
+      "alpha_extrema": null,
+      "sha256": "948f2a1079a77319d7dbad84f7b0ce693b1458cc9000134da1cd2176a5729ed3"
+    }
+  ]
+}

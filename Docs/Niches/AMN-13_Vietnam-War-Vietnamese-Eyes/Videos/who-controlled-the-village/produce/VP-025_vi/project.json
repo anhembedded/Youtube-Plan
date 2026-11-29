@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "VP-025",
+  "name": "who-controlled-the-village-vi",
+  "niche": "AMN-13",
+  "lang": "vi",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "inputs": {
+    "script": "../../long/vi/preview/ced01-scene/trial_script.md",
+    "voice": "../../long/vi/preview/ced01-scene/timing_silence.wav",
+    "subtitles": "../../long/vi/preview/ced01-scene/timing.srt",
+    "images": "images",
+    "sounds": "repo:Docs/Resources/Audio/SFX",
+    "music_dir": "repo:Docs/Resources/Audio/BGM"
+  },
+  "output": "build"
+}

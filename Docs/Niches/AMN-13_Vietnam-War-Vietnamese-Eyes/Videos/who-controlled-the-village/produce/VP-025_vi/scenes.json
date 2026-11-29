@@ -1,0 +1,92 @@
+{
+  "lang": "vi",
+  "tail": 0,
+  "voice_mean_db": -20,
+  "pictures": {
+    "VA-01": "VA-01_bg.png",
+    "VA-02": "VA-02_fg.png"
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "",
+      "subtitles": false,
+      "cameras": {
+        "bg": {
+          "picture": "VA-01",
+          "ease": "smooth",
+          "keys": [
+            {
+              "t": 0,
+              "x": 836,
+              "y": 470.5,
+              "w": 1600
+            },
+            {
+              "t": 12,
+              "x": 848,
+              "y": 470.5,
+              "w": 1540
+            }
+          ]
+        },
+        "fg": {
+          "picture": "VA-02",
+          "ease": "smooth",
+          "keys": [
+            {
+              "t": 0,
+              "x": 836,
+              "y": 470.5,
+              "w": 1600
+            },
+            {
+              "t": 12,
+              "x": 820,
+              "y": 470.5,
+              "w": 1510
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "fx": "FX-02",
+          "camera": "bg",
+          "picture": "VA-01",
+          "span": [
+            0,
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-02",
+          "camera": "fg",
+          "picture": "VA-02",
+          "transparent": true,
+          "span": [
+            0,
+            "end"
+          ]
+        },
+        {
+          "fx": "FX-19",
+          "category": "photo",
+          "text": "Minh họa nghệ thuật · Thử nghiệm CED-01",
+          "x": 0.04,
+          "y": 0.07,
+          "size": 25,
+          "span": [
+            0,
+            "end"
+          ]
+        }
+      ],
+      "music": {
+        "id": "BGM-19",
+        "below_db": 8,
+        "fade": 1
+      }
+    }
+  ]
+}
