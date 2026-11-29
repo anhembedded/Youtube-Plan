@@ -1,6 +1,6 @@
 # EPIC-027E — Nghiệm thu 11 tiêu chí Spike, đối chứng có điều kiện với `Godot` và khóa Decision Record
 
-**Status:** 🔵 Ready (2026-11-29 — đã mở khóa bởi [EPIC-027D](../completed/EPIC-027D_program-remotion-spike-and-vidkit-render.md))
+**Status:** 🟡 In progress (`2026-11-29` — đã hoàn tất `04_SPIKE_EVALUATION.md` với số đo thực tế & pre-audit 11 tiêu chí; chờ Owner xem `.mp4` & chốt `OPT-A/B/C`)
 **Task type:** Review
 **Reasoning demand:** High — Chấm thẳng thắn theo 11 tiêu chí nghiệm thu của Owner (không nói cảm tính *"trông ổn"*); nếu chuyển động nhân vật/ánh sáng trên Remotion chưa đạt, **tái tạo đúng cảnh `8–20s` bằng cùng bộ asset và camera trên Godot** để so sánh 1-1; sau đó chốt `Decision Record` (`D-nnn`) cho hướng sản xuất `Hồ Sơ Bằng Tranh`.
 **Readiness:** Ready — Đủ `DoR-1..7` sau khi `EPIC-027D` xuất xong `spike-01-village-in-motion.mp4` (`30.00s`, `1920×1080`, `24 fps`, `11.38 MiB`).
@@ -62,4 +62,10 @@ Chờ kết quả thực tế và video `.mp4` từ `EPIC-027D` rồi đánh gi�
 - **Independent review:** Owner kiểm mắt trực tiếp video `.mp4`, bảng chấm 11 tiêu chí và ký duyệt Decision Record (`C7`).
 
 ## Notes (written when done)
-Chưa thực hiện — chờ `EPIC-027D`.
+Chưa hoàn tất — đang chờ Owner xem `spike-01-village-in-motion.mp4` và quyết định `Tier C` (`OPT-A/B/C`).
+
+## Resume
+- **Last verified result:** Đã tổng hợp toàn bộ số đo thực tế và đánh giá sơ bộ 11 tiêu chí tại [04_SPIKE_EVALUATION.md](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/04_SPIKE_EVALUATION.md) (`2026-11-29`), xác nhận máy hiện chưa cài `Godot` CLI và trích đủ 3 phương án `OPT-A / OPT-B / OPT-C`.
+- **Unchecked criteria:** AC 1 (Owner chấm 11 tiêu chí trên video `.mp4` thực), AC 2 (quyết định chạy hay miễn nhánh đối chứng Godot `8–20s`), AC 3 (ký duyệt Decision Record `D-nnn` tại `Docs/Decisions/`).
+- **Blocker:** Cổng `Tier C` (`Constitution §2`) — cần Owner xem [spike-01-village-in-motion.mp4](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/produce/VP-901_vi/build/spike-01-village-in-motion.mp4) bằng mắt/tai thật và chọn `OPT-A`, `OPT-B` (cài Godot 4 test `8–20s`), hoặc `OPT-C`.
+- **Next action:** Sau khi Owner phản hồi chọn phương án: (1) nếu `OPT-A` hoặc `OPT-C` → hoàn tất bảng chấm + ghi Decision Record (`D-nnn`) + đóng `EPIC-027E` và toàn epic `EPIC-027`; (2) nếu `OPT-B` → cài Godot 4 headless CLI theo phê duyệt Owner, dựng clip đối chứng `8–20s` rồi so 1-1 trước khi khóa Decision Record.
