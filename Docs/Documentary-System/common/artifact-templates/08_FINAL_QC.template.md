@@ -9,11 +9,14 @@
 - **Ngách:** {{NICHE_NAME}}
 - **Ngày lập:** {{DATE}} <!-- FORMAT: YYYY-MM-DD -->
 - **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01–07` · `LAST_VALIDATED: {{DATE}}`
-- **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-nnn_<lang>/build/{{VIDEO_SLUG}}.mp4` (`sha256_12: [mã hash]`, `[số frame]` frames, `[thời lượng] s`)
+- **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-nnn_<lang>/build/{{VIDEO_SLUG}}.mkv` (`sha256_12: [mã hash]`, `[số frame]` frames, `[thời lượng] s`)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
 - **Kết luận:** {{STATUS}} <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
 ---
+
+- **Container/subtitle verification (D-185):** [Actual container; track language/name/default/forced; player test; SRT path; no-speech N/A if applicable]
+- **Audio-to-script evidence:** [Voice take/hash + exported mix; approved script version; reviewer/method; missing/extra/wrong words/pronunciation findings; verdict. SRT matching alone is insufficient.]
 
 ## 1. Bảng Kiểm Kỹ thuật Thị giác, Lint & Contact Sheet (AI Probe & Contact-Sheet Audit)
 
@@ -22,10 +25,10 @@
 | :--- | :--- | :--- | :---: |
 | **Cổng Lint trước dựng (`Demo-First Gate`)** | `video-check` & `video-build --lint-only`: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` | [Ghi kết quả lệnh lint & dựng thử `video-scene --quality sample`] | 🟢 Đạt |
 | **Độ phân giải & Khung hình (Resolution)** | `1080×1920` (Short `9:16`) hoặc `1920×1080` (Long `16:9`) | [Số đo probe thực tế] | 🟢 Đạt |
-| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` ổn định, `H.264 / AAC` trong `.mp4`, `0` dropped frames (`MO-0`) | [Số frame & thời lượng thực tế] | 🟢 Đạt |
+| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | [Số frame & thời lượng thực tế] | 🟢 Đạt |
 | **Kiểm tra Contact Sheet từng giây (`review-video`)** | Soi 100% contact sheet (`0.0s..end`): `VI-1..VI-3` PASS, không chớp đen/trắng, đã đóng 100% mục `chờ giọng`/`chờ dựng` từ Tầng 7 | [Số tấm contact sheet đã mở kiểm; kết quả `VI-1..3`] | 🟢 Đạt |
 | **Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt | [Dẫn các shot bản đồ `Sxx` đã kiểm trên contact sheet] | 🟢 Đạt |
-| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | Chỉ có 1 lớp phụ đề hiển thị (đã đổi tên `.srt` rời thành `*_CC_youtube.srt`); `0` chuỗi thẻ chữ `FX-07` lặp lời thoại | [Xác nhận trên frame xuất] | 🟢 Đạt |
+| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | MKV: Long không burn-in, track riêng default on; Short burn-in, track riêng default off; forced off; thử player không chồng chữ; `0` chuỗi thẻ chữ `FX-07` lặp lời thoại | [Xác nhận trên frame xuất] | 🟢 Đạt |
 
 ---
 
@@ -66,9 +69,9 @@
 ## 5. Rà soát Khớp nối Cổng QG-8 & Nghiệm thu `🔴 HG-3` (1:1 Rule Binding)
 
 <!-- REQUIRED: QG8_EVALUATION_CHECKLIST, OWNER_HG3_BLOCK -->
-- [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` warnings); master `.mp4` rendered in `1080p+`, `30 fps`, H.264/AAC with `0` dropped frames and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
+- [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` warnings); master `.mkv` rendered in `1080p+`, `30 fps`, H.264/AAC with `0` dropped frames and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
 - [ ] `[QG8-CRIT-2]`: Measured audio probes confirm the approved delivery targets, normally **−14 LUFS integrated (±1.0)** and **≤ −1 dBTP**. Measured configured-voice timing and listening evidence confirm the render preserves approved spoken copy, pronunciation, intelligibility, cues and intentional silence.
-- [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, clear of the target platform UI and other text, with sidecar `.srt` renamed (`*_CC_youtube.srt`) so no duplicate subtitle layer appears.
+- [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, clear of the target platform UI and other text, with container/subtitle policy D-185 verified (document `N/A — no speech` where applicable; Long clean picture + soft track; Short burned + default-off soft track), and actual audio-to-script comparison recorded separately.
 - [ ] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): 100% of second-by-second contact sheets inspected via `review-video` (`0` unresolved `FLAG` rows); each map communicates its purpose on mute with needed disclosure. Verify motion when specified (`[RULE-06-MAP-SELF-EXPLANATORY]`).
 - [ ] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`): `Publish-Pack.md` aligns with `PACKAGING-LOCKED` (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3): human-sounding titles (targeting `<= 55` chars Short, `< 60` chars Long with justified exceptions; zero AI clichés or causal inflation), clean Description & Pinned Comment (D-053) with all internal `[SRC-xx]`/`[F-xx]` codes stripped from copy-paste blocks, and rendered thumbnail/cover assets inspected on frame.
 - [ ] `[QG8-CRIT-6]` (`Step 5 Niche Publishing Deliverables`): All niche-specific publishing deliverables declared at `QG-1` / Layer 0 verified (Selected Sources card, End-Screen space, public Research Notes timecode match, AI disclosure / provenance compliance; else marked `N/A`).
@@ -76,7 +79,7 @@
 - [ ] `[QG8-CRIT-8]` (`[RULE-08-MOBILE-SCREEN]`, `[RULE-08-HUMAN-GATE-3]`): AI leaves physical phone checks un-ticked (`[ ]`) at handoff; Owner completes physical mobile device audit (30–40 cm viewing distance, phone speakers, app UI clearance) and records formal `PASS 🔴 HG-3` sign-off before publication.
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-3` (Owner Final Sign-off)
-- [ ] Đã kiểm tra trên điện thoại thật và phê duyệt bản dựng `.mp4` cùng `Publish-Pack.md` để đăng tải công khai.
+- [ ] Đã kiểm tra trên điện thoại thật và phê duyệt bản dựng `.mkv` cùng `Publish-Pack.md` để đăng tải công khai.
 - **Ý kiến chỉ đạo của Owner:** [Ghi nguyên văn nghiệm thu phát hành]
 - **Ngày duyệt:** [YYYY-MM-DD]
 - **Người duyệt:** [Nathan Tran]

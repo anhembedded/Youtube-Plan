@@ -63,3 +63,7 @@ flowchart TD
 ## 6. Reporting & Handoff
 - Report the verdict first: the built file and its sha, the measured numbers, open rows for the owner's phone check, what the owner must decide.
 - After `HG-3`: the owner publishes (`publish-video`), then metrics go to `V/Results.md` (`read-channel-results`). A defect found later backtracks by the rule in `V/TRACKING.md` §3.
+
+## Container, subtitles and voice verification
+
+Follow [WORKFLOW08 delivery policy](../../../Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md#delivery-container-and-subtitle-policy) (D-185). Verify actual muxed output and format-specific subtitle display; do not infer spoken-word correctness from SRT or contact sheets. Record actual audio-to-script review separately. Legacy toolkit support is pending TASK-020; never rename an MP4 to claim compliance.

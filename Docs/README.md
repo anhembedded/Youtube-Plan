@@ -200,6 +200,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | 2026-11-29 | Chốt **`OPT-A`** cho `AMN-13 VI — Hồ Sơ Bằng Tranh` sau khi xem kết quả `SPIKE-01` + đối chứng Godot `8–20s`: giữ mô hình Hybrid `vidkit` + Remotion (`VK-91`) chọn lọc làm quy trình chính, chưa tích hợp Godot vào lõi `vidkit` ở v1 ([D-175](Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md)) | The owner | *"Vậy làm OPT-A thui, OPT-C nó rủi ro quá"* (chat, 2026-11-29, [SRC-519](#7-source-register)) |
 | 2026-11-29 | Duyệt phạm vi PRO-012 / EPIC-032 OPT-B ([D-182](Decisions/D-182_ced01-production-method-epic-scope.md)); giữ HG, quyền chi và phê duyệt thay đổi quy định | The owner | D-182, chat 2026-11-29 |
 | 2026-11-29 | Duyệt định nghĩa T8, binding profile và scoped fps ([D-183](Decisions/D-183_ced01-t8-profile-and-frame-rate.md)), chưa nghiệm thu sản xuất | The owner | D-183, trả lời Q-040 |
+| 2026-11-29 | Duyệt chính sách container/subtitle theo yêu cầu trực tiếp ([D-185](Decisions/D-185_mkv-master-and-format-specific-subtitles.md)) | The owner | Chat 2026-11-29 |
 
 ## 4. Decision log
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
@@ -387,6 +388,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
 | D-182 | Duyệt PRO-012 / EPIC-032 OPT-B: phương pháp CED-01, tích hợp và pilot; chưa bao gồm toàn tập — [chi tiết](Decisions/D-182_ced01-production-method-epic-scope.md) | C2, C3, C5, O2, O3, AC3, Q-039 | Accepted | 2026-11-29 |
 | D-183 | Duyệt T8 không làm bằng chứng, binding profile riêng và 24 fps riêng CED-01 — [chi tiết](Decisions/D-183_ced01-t8-profile-and-frame-rate.md) | C5, O2, AC3, Q-040 | Accepted | 2026-11-29 |
+| D-185 | MKV cho đầu ra video; Long soft-sub không burn-in, Short burn-in và soft track mặc định tắt — [chi tiết](Decisions/D-185_mkv-master-and-format-specific-subtitles.md) | O2, AC3, C5, R-8 | Accepted | 2026-11-29 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

@@ -57,3 +57,7 @@ flowchart TD
 - Lead with the conclusion: built or blocked, on what, and what the owner does next (invariant 10).
 - Name the project (`VP-nnn`), the commands run and their exit codes; list `REVIEW` rows and the sheets for the owner.
 - Update the video's `Results.md` and the project `README.md`; changes to the kit itself go to `develop-vidkit`.
+
+## Container, subtitles and voice verification
+
+Follow [WORKFLOW08 delivery policy](../../../Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md#delivery-container-and-subtitle-policy) (D-185). Verify actual muxed output and format-specific subtitle display; do not infer spoken-word correctness from SRT or contact sheets. Record actual audio-to-script review separately. Legacy toolkit support is pending TASK-020; never rename an MP4 to claim compliance.
