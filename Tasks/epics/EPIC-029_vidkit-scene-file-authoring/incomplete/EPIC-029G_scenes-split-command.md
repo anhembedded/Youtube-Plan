@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Low — một lệnh theo mẫu có sẵn, làm trên dữ liệu thô.
-**Readiness:** Blocked — chờ [EPIC-029F](EPIC-029F_scene-include-files.md) và owner duyệt `project.SplitOptions` (Q-038).
+**Readiness:** Blocked — chờ [EPIC-029F](EPIC-029F_scene-include-files.md); owner đã duyệt `project.SplitOptions` (Q-038, SRC-522).
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟢 — không ghi đè; có kiểm tương đương.
 **Size:** S
 **Epic:** [EPIC-029](../README.md)
 **Gate:** Implement · Toolkit
-**Depends on:** EPIC-029F; Q-038; [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §3.4
+**Depends on:** EPIC-029F; Q-038 (đã duyệt); [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §3.4
 
 ---
 
@@ -64,7 +64,7 @@ Sau EPIC-029F, `include` đọc được; tách tay 30 cảnh dễ sai. D-178 §
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** không có dự án `vi` nào dùng `$lang` trong `scenes.json`: dùng một tệp nhỏ tự tạo có `$lang` trong test và ghi vào Notes.
-- **Stop conditions:** owner chưa duyệt Q-038; test tương đương đỏ.
+- **Stop conditions:** test tương đương đỏ.
 
 ## 5. Output
 | File or place | Change |
