@@ -12,19 +12,32 @@ from vidkit.core import MotionRenderer, validate_bridge_manifest
 
 from ..models.errors import MediaError, ToolNotFound
 
-__all__ = ["RemotionMotionRenderer"]
+__all__ = ["GL_BACKENDS", "RemotionMotionRenderer"]
+
+GL_BACKENDS = ("angle", "angle-egl", "egl", "swangle", "swiftshader", "vulkan", "null")
 
 
 class RemotionMotionRenderer(MotionRenderer):
     """Runs `tools/vidkit/remotion/scripts/render_bridge.mjs` with Node.js to produce deterministic PNG sequences or single-frame stills (VK-91).
 
+    `gl` is the Chromium GL backend (one of `GL_BACKENDS`; `null` is Remotion's own default). A failure is an error; `FallbackMotionCache` decides about a second
+    try, so pixels of two backends never share a cache key (VK-96).
+
     >>> RemotionMotionRenderer(Path("remotion")).node_executable
     'node'
+    >>> RemotionMotionRenderer(Path("remotion"), gl="angle").render_settings()
+    {'gl': 'angle'}
     """
 
-    def __init__(self, remotion_root: Path, node_executable: str = "node") -> None:
+    def __init__(self, remotion_root: Path, node_executable: str = "node", gl: str = "null") -> None:
+        if gl not in GL_BACKENDS:
+            raise MediaError(f"unknown GL backend {gl!r}", fix=f"use one of: {', '.join(GL_BACKENDS)}")
         self._root = Path(remotion_root)
         self.node_executable = node_executable
+        self._gl = gl
+
+    def render_settings(self) -> dict:
+        return {"gl": self._gl}
 
     def _components_table(self) -> dict[str, str]:
         cfg = self._root / "components.json"
@@ -68,7 +81,7 @@ class RemotionMotionRenderer(MotionRenderer):
             json.dump(request, tf, ensure_ascii=False)
             req_path = Path(tf.name).resolve()
         try:
-            cmd = [exe, str(script), "--mode", mode, "--request", str(req_path), "--out", str(abs_out), "--frame", str(frame)]
+            cmd = [exe, str(script), "--mode", mode, "--request", str(req_path), "--out", str(abs_out), "--frame", str(frame), "--gl", self._gl]
             run = subprocess.run(cmd, cwd=str(self._root.resolve()), capture_output=True)
             if run.returncode != 0:
                 said = (run.stderr.decode("utf-8", "replace") or run.stdout.decode("utf-8", "replace")).strip()

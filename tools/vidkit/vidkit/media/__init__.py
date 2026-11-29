@@ -2,6 +2,7 @@
 from .contracts.command_builder import CommandBuilder
 from .contracts.encoder_chooser import ENCODER_CHOICES, EncoderChooser
 from .contracts.remuxer import MediaRemuxer
+from .impl.fallback_motion_cache import FallbackMotionCache
 from .impl.fallback_probe import FallbackProbe
 from .impl.probing_encoder_chooser import ProbingEncoderChooser
 from .impl.ffmpeg_audio import FfmpegAudioDecoder, FfmpegLevelMeter, FfmpegPauseDetector, FfmpegTrackCutter
@@ -10,7 +11,7 @@ from .impl.ffmpeg_encoder import FfmpegEncoder
 from .impl.ffmpeg_footage_source import FfmpegFootageSource, SequenceFootageClip
 from .impl.lazy_motion_clip import LazyMotionFootageClip
 from .impl.motion_cache import ContentAddressedMotionCache
-from .impl.remotion_motion_renderer import RemotionMotionRenderer
+from .impl.remotion_motion_renderer import GL_BACKENDS, RemotionMotionRenderer
 from .impl.ffmpeg_frame_grabber import FfmpegFrameGrabber
 from .impl.ffmpeg_info_probe import FfmpegInfoProbe
 from .impl.ffmpeg_meter import FfmpegMeter
@@ -20,5 +21,5 @@ from .impl.ffprobe_probe import FfprobeProbe
 from .models.errors import MediaError, ToolNotFound
 from .models.profile import EncodeProfile
 
-__all__ = ["CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "FfmpegSoundMixer", "FfprobeProbe", "MediaError",
+__all__ = ["CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "FfmpegSoundMixer", "FfprobeProbe", "FallbackMotionCache", "GL_BACKENDS", "MediaError",
            "LazyMotionFootageClip", "RemotionMotionRenderer", "SequenceFootageClip", "ToolNotFound"]

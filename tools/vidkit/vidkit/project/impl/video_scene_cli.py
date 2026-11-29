@@ -6,7 +6,8 @@ import sys
 from pathlib import Path
 
 from vidkit.core import VidkitError
-from vidkit.media import EncodeProfile, FfmpegEncoder, FfmpegSoundMixer, FfmpegTrackCutter
+from vidkit.media import FfmpegEncoder, FfmpegSoundMixer, FfmpegTrackCutter
+from vidkit.render import MonotonicStopwatch
 from vidkit.scene import SceneSlice
 
 from ..contracts.commands import SceneCommand
@@ -15,7 +16,11 @@ from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
-from .render_adapters import add_acceleration_argument, add_draft_scale_argument, make_sampler, scaled_project
+from .render_adapters import (
+    add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_sampler, motion_settings, render_profile,
+    scaled_project,
+)
+from .sequential_motion_preparer import SequentialMotionPreparer
 from .repo_root import find_repo_root
 from .video_build_cli import compose_video, load_pack
 
@@ -30,7 +35,8 @@ def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
     """
     parser.add_argument("folder", type=Path, help="the project folder (holds project.json and scenes.json)")
     parser.add_argument("scenes", nargs="+", help="the scenes to render, by name as in the script (SC-2 SC-5)")
-    parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft (default); final: delivery quality")
+    add_quality_argument(parser)
+    add_motion_arguments(parser, trims=False)
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
     add_draft_scale_argument(parser)
@@ -68,6 +74,7 @@ class StandardSceneCommand(SceneCommand):
         repo_finder=find_repo_root,
         sound_mixer=None,
         track_cutter=None,
+        motion_preparer=None,
     ) -> None:
         self._project_loader = project_loader
         self._pack_loader = pack_loader
@@ -76,16 +83,18 @@ class StandardSceneCommand(SceneCommand):
         self._repo_finder = repo_finder
         self._sound_mixer = sound_mixer or FfmpegSoundMixer()
         self._track_cutter = track_cutter or FfmpegTrackCutter()
+        self._preparer = motion_preparer or SequentialMotionPreparer(reporter, MonotonicStopwatch())
 
     def run(self, options: SceneOptions) -> int:
         """Render each scene asked for to a short clip."""
         try:
             repo = options.repo or self._repo_finder(options.folder)
+            suffix = render_profile(options.quality, options.draft_scale).suffix
             project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
-            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality)
+            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion)
             findings = linter.run(built.scene)
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
@@ -95,10 +104,11 @@ class StandardSceneCommand(SceneCommand):
             wanted = slices_of(built.scene, list(options.scenes))
             out = options.out or project.output / "scenes"
             out.mkdir(parents=True, exist_ok=True)
-            suffix = "_draft" if options.draft_scale < 1.0 else ""
             mix = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
-            encoder = make_encoder(options, EncodeProfile.final() if options.quality == "final" else EncodeProfile.sample())
+            encoder = make_encoder(options, encode_profile(options.quality))
             renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
+            windows = tuple((first / fps, (first + frames) / fps) for _, first, frames in wanted)
+            self._preparer.prepare(built, None, windows)
             for name, first, frames in wanted:
                 sound = self._track_cutter.cut(mix, first / fps, frames / fps, out / f"{project.name}_{name}{suffix}.wav")
                 clip = out / f"{project.name}_{name}{suffix}.mp4"
@@ -128,6 +138,7 @@ def run_video_scene(args: argparse.Namespace, workers: int | None = None) -> int
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
         draft_scale=getattr(args, "draft_scale", 1.0),
+        motion=motion_settings(args),
     )
     repo = opts.repo or find_repo_root(opts.folder)
     actual_workers = workers_for(available_cores(), opts.workers)

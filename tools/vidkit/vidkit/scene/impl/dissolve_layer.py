@@ -75,6 +75,9 @@ class DissolveLayer(Layer):
         twin.paste(canvas.image, (0, 0))
         return twin
 
+    def footage_clips(self):
+        return self._a.footage_clips() + self._b.footage_clips()
+
     def clear_cache(self) -> None:
         """Clears transient caches of both child layers (PRB-5, EPIC-016F)."""
         self._a.clear_cache()

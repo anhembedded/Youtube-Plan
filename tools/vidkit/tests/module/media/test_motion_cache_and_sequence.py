@@ -69,7 +69,7 @@ class TestContentAddressedMotionCache(unittest.TestCase):
             font = root / "font.ttf"
             font.write_bytes(b"font-v1")
             renderer = FakeMotionRenderer(version="1.0.0", digest="src_v1")
-            cache: MotionCache = ContentAddressedMotionCache(root / "motion_cache", renderer, auto_prune_entries=0)
+            cache: MotionCache = ContentAddressedMotionCache(root / "motion_cache", renderer, keep_recent_seconds=0)
             req = {
                 "component": "HistoricalMap",
                 "width": 32,

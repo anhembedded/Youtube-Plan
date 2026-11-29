@@ -136,7 +136,7 @@ class TestDraftScale(unittest.TestCase):
             vp = _make_project(repo, width=1080, height=1920)
             seen = {}
 
-            def _fake_compose(project, _pack, accel="auto", quality="sample"):
+            def _fake_compose(project, _pack, accel="auto", quality="sample", motion=None):
                 from vidkit.core import Composition
                 seen["size"] = (project.width, project.height)
                 comp = Composition(project.width, project.height, 30, 1.0)

@@ -7,6 +7,7 @@ from ..models.options import (
     BenchOptions,
     BuildOptions,
     CheckOptions,
+    CutoutOptions,
     FrameOptions,
     FxDemoOptions,
     JoinVoiceOptions,
@@ -24,6 +25,7 @@ __all__ = [
     "BenchCommand",
     "BuildCommand",
     "CheckCommand",
+    "CutoutCommand",
     "FrameCommand",
     "FxDemoCommand",
     "JoinVoiceCommand",
@@ -148,3 +150,11 @@ class BenchCommand(ABC):
     @abstractmethod
     def run(self, options: BenchOptions) -> int:
         """Benchmark performance with typed options and return exit code."""
+
+
+class CutoutCommand(ABC):
+    """Cut museum objects out of their photographs."""
+
+    @abstractmethod
+    def run(self, options: CutoutOptions) -> int:
+        """Cut each input out and return the exit code."""

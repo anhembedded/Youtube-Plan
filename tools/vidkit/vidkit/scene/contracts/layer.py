@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from abc import ABC, abstractmethod
 
-from vidkit.core import Canvas, Ctx, Rect, Span
+from vidkit.core import Canvas, Ctx, FootageClip, Rect, Span
 
 from ..models.layer_kind import LayerKind
 
@@ -89,6 +89,10 @@ class Layer(ABC):
     def active(self, t: float) -> bool:
         s = self.span
         return s.contains(t) if isinstance(s, Span) else s[0] <= t < s[1]
+
+    def footage_clips(self) -> tuple[FootageClip, ...]:
+        """The footage runs this layer draws from, wrapped layers included; the build prepares them before it draws frames (VK-95)."""
+        return ()
 
     def clear_cache(self) -> None:
         """Clears transient render caches (PRB-5, EPIC-016F)."""

@@ -24,7 +24,7 @@ def run(*argv):
 
 class TestSampleProject(unittest.TestCase):
     def test_the_guide_sample_builds_from_nothing_to_a_checked_video_with_a_manifest(self):
-        """VK-30, VK-31 (the guide, `docs/TUTORIAL.md`): a copy of the sample project, with the inputs made by `prepare.py`, passes `video-check` once the subtitles are made,
+        """VK-30, VK-31, VK-94 (the guide, `docs/TUTORIAL.md`): a copy of the sample project, with the inputs made by `prepare.py`, passes `video-check` once the subtitles are made,
         builds with `video-make` (every review row PASS or INFO, exit 0), writes its manifest, is complete again afterwards, and a second `video-make` keeps the subtitles."""
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "sample"
@@ -43,3 +43,13 @@ class TestSampleProject(unittest.TestCase):
             self.assertTrue((root / PROJECT / "build" / "hello-object-2026.mp4").is_file())
             self.assertEqual(run("video-check", project, "--repo", str(root))[0], 0)
             self.assertIn("subtitles are kept", run("video-make", project, "--repo", str(root), "--no-sheets")[1])
+            folder, build = root / PROJECT, root / PROJECT / "build"
+            delivery = (folder / "build-manifest.json", build / "hello-object-2026.mp4", build / "hello-object-2026.srt")
+            before = [path.read_bytes() for path in delivery]
+            code, out = run("video-make", project, "--repo", str(root), "--no-sheets", "--quality", "preview")       # VK-94
+            self.assertIn("matches its composition", out)
+            self.assertIn("10 fps", out)
+            self.assertTrue((build / "hello-object-2026_preview.mp4").is_file())
+            self.assertEqual(run("video-scene", project, "SC-1", "--repo", str(root), "--quality", "preview")[0], 0)
+            self.assertTrue((build / "scenes" / "hello-object-2026_SC-1_preview.mp4").is_file())
+            self.assertEqual([path.read_bytes() for path in delivery], before)

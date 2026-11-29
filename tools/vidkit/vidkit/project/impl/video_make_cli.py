@@ -20,10 +20,11 @@ from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
-from .render_adapters import make_sampler
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
-from .render_adapters import add_acceleration_argument, add_draft_scale_argument, make_sampler, scaled_project
+from .render_adapters import (
+    add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, make_sampler, motion_settings, render_profile, scaled_project,
+)
 from .repo_root import find_repo_root
 from .system_clock import SystemClock
 from .video_build_cli import StandardBuildCommand, load_pack, run_video_build
@@ -43,7 +44,8 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     'sample'
     """
     parser.add_argument("folder", type=Path, help="the project folder")
-    parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
+    add_quality_argument(parser)
+    add_motion_arguments(parser)
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
     add_draft_scale_argument(parser)
@@ -74,6 +76,8 @@ class _BuildMockBridge(BuildCommand):
             lint_only=options.lint_only,
             draft_scale=options.draft_scale,
             audio_only=options.audio_only,
+            gl=options.motion.gl,
+            motion_cache_gb=options.motion.cache_gb,
         )
         return self._func(ns, workers=self._workers)
 
@@ -116,14 +120,14 @@ def _prep_subtitles(project, repo: Path, options: MakeOptions, manifest, cmd=Non
 
 
 def _review_and_record(project, repo: Path, options: MakeOptions, pack, watch: MonotonicStopwatch, t_start: float, reviewer=None, manifest=None) -> int:
-    is_draft = options.draft_scale < 1.0
-    suffix = "_draft" if is_draft else ""
+    profile = render_profile(options.quality, options.draft_scale)
+    suffix = profile.suffix
     video = project.output / f"{project.name}{suffix}.mp4"
     review_opts = options.to_review_options(video, out=project.output / f"sheets{suffix}")
     rev = reviewer or StandardVideoReviewer(FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegFrameGrabber(), SrtReader(), ConsoleReporter(), find_repo_root)
     res = rev.review(review_opts)
-    if is_draft:
-        print("draft build: build-manifest.json not written so video-next knows final build is still pending")
+    if not profile.delivers:
+        print(f"{suffix[1:]} build: build-manifest.json not written, so video-next knows the final build is still pending")
         return res.exit_code
     man = manifest or JsonBuildManifest(repo, SystemClock())
     sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
@@ -173,12 +177,16 @@ class StandardMakeCommand(MakeCommand):
         return True
 
     def _run_step2(self, project, repo, options, manifest, watch) -> int:
-        t2 = watch.seconds()
+        t2, delivers = watch.seconds(), render_profile(options.quality, options.draft_scale).delivers
         self._step(2, "subtitles")
+        if not delivers and Path(project.subtitles).is_file():
+            self._reporter.info("a preview or draft build writes no input: the subtitles are used as they are, even if the voice or the script changed since they were made")
+            return 0
         code = _prep_subtitles(project, repo, options, manifest, self._subtitles_cmd)
         if not code:
             self._reporter.info(f"step 2 completed in {watch.seconds() - t2:.2f} s")
-            (project.folder / manifest.NAME).unlink(missing_ok=True)
+            if delivers:
+                (project.folder / manifest.NAME).unlink(missing_ok=True)
         return code
 
     def _run_step3(self, options, watch) -> int:
@@ -192,8 +200,8 @@ class StandardMakeCommand(MakeCommand):
     def _run_steps4_5(self, project, repo, options, pack, manifest, watch, t_start) -> int:
         if hasattr(_review_and_record, "mock_calls"):
             return _review_and_record(project, repo, options, pack, watch, t_start)
-        is_draft = options.draft_scale < 1.0
-        suffix = "_draft" if is_draft else ""
+        profile = render_profile(options.quality, options.draft_scale)
+        suffix = profile.suffix
         self._step(4, "review the video and draw the sheets")
         t4 = watch.seconds()
         video = project.output / f"{project.name}{suffix}.mp4"
@@ -201,8 +209,8 @@ class StandardMakeCommand(MakeCommand):
         res = self._reviewer.review(review_opts)
         self._reporter.info(f"review checks completed in {watch.seconds() - t4:.2f} s")
         self._step(5, "manifest")
-        if is_draft:
-            self._reporter.info("draft build: build-manifest.json not written so video-next knows final build is still pending")
+        if not profile.delivers:
+            self._reporter.info(f"{suffix[1:]} build: build-manifest.json not written, so video-next knows the final build is still pending")
         else:
             t5 = watch.seconds()
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
@@ -245,6 +253,7 @@ def _options_from_args(args: argparse.Namespace, workers: int | None = None) -> 
         repo=getattr(args, "repo", None),
         draft_scale=getattr(args, "draft_scale", 1.0),
         audio_only=getattr(args, "audio_only", False),
+        motion=motion_settings(args),
     )
 
 

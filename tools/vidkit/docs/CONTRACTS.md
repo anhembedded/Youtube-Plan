@@ -217,6 +217,17 @@ Các thành phần này làm `Layer` và `TextRenderer` có thêm phương thứ
 ### 5.5. Cổng sẽ thêm (do thiết kế mô-đun quyết, không chốt ở đây)
 `FX-02` đến `FX-10` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader` và các tình huống mẫu khác (niche, J); các bước quy trình sáu bước (project, K). Mỗi cổng mới vào bảng 5.2 và 5.3 trong cùng commit với thiết kế của nó.
 
+### 5.5b. Phần thêm ở EPIC-024 và EPIC-025
+| Cổng hay phương thức | Mô-đun | Hợp đồng |
+| :--- | :--- | :--- |
+| `FootageClip.prepare() -> Path \| None` | `core` | làm mọi khung sẵn sàng; trả thư mục đệm mà lần dựng phụ thuộc |
+| `Layer.footage_clips() -> tuple` | `scene` | các đoạn khung mà lớp (kể cả lớp bọc) vẽ từ đó |
+| `MotionRenderer.render_settings() -> dict` | `core` | cài đặt làm đổi điểm ảnh, nằm trong khóa đệm |
+| `MotionCache.prune(max_entries, max_bytes, pinned) -> int` | `core` | không bao giờ xóa thư mục được ghim hay thư mục dùng trong `keep_recent_seconds` (mặc định một giờ) |
+| `AlphaPredictor`, `ForegroundEstimator`, `ArtifactMatter`, `CutoutSheet` | `assets` | xem [thiết kế `assets`](modules/assets.md) |
+| `MotionPreparer` | `project` | `prepare(built, max_bytes, windows)`: `max_bytes` `None` là không dọn; lỗi dựng là `MediaError` |
+| `ArtifactMatter.cut(image, settings) -> Cutout` | `assets` | trước: ảnh 8 bit đục; sau: pixel `alpha == 255` bằng ảnh gốc; lỗi `AssetError`, `MattingUnavailable` |
+
 ### 5.6. Sổ đăng ký
 Hiệu ứng, chuyển cảnh, quy tắc lint, tình huống mẫu cần thêm được mà không sửa lõi (VK-14), trong khi quy tắc mã cấm trạng thái cấp mô-đun. Hợp đồng:
 1. **`Registry` là lớp trừu tượng có tham số kiểu** (`Registry[T]`, mỗi thể hiện chứa nhà máy trả về `T`) ở `core/contracts/` (dùng chung nên ở `core`, SAD §4 đã sửa) với `register(name, factory, samples=())`, `get(name)`, `names()` (hợp đồng từng phương thức ở 5.3); cài đặt đầu tiên `DictRegistry` ở `core/impl/` giữ một `dict` **riêng của từng thể hiện**. Vì thế nó không vi phạm quy tắc cấm trạng thái cấp mô-đun, và đúng với lớp trừu tượng mặc định và bố cục.

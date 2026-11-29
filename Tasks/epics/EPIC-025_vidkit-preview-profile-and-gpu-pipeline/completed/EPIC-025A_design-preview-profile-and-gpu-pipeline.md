@@ -1,9 +1,9 @@
 # EPIC-025A — Thiết kế và khóa hợp đồng `--quality preview` (`480p @ 10 fps`), tối ưu GPU/RAM và nâng cấp `vidkit` (`VK-94..97`)
 
-**Status:** 🔵 Ready (2026-11-29)
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Design
 **Reasoning demand:** High — Cần phối hợp sạch giữa `core`/`scene`/`media`/`qa`/`project` để: (1) thêm `--quality preview` làm co cả độ phân giải và `fps` mà không làm sai thời lượng âm thanh hay phá `build-manifest.json`; (2) ngăn tranh chấp Chrome đa luồng + bảo đảm LRU `motion_cache`; (3) cấu hình GPU `gl="angle"` qua DI; và (4) khóa kiểm va chạm nhãn `stop_*` trong `HistoricalMap`.
-**Readiness:** Ready — Đủ số đo thực nghiệm và vết lỗi trực tiếp từ `VP-022_en` (`14.702` khung hình, RTX 3060, `SC-21`) để chốt thiết kế ngay.
+**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-177/D-176); đã thực thi.
 **Source:** Owner chat ngày `2026-11-29` (*"Vạy ko pahri final thì chỉ cần chất lượng 10 frame/s và 480p là được"*, *"PRO-012 , PRO-013 nên là epic luôn ko cần proposal. với check xem quá trình làm video này có case stydy nào ko, có cần nâng cấp Vidkit gì ko?"*).
 **Risk:** 🟡 — Thay đổi `fps` trong `scaled_project` tác động dây chuyền đến `CumulativeBoundary`, `SequenceFootageClip`, `RemotionMotionRenderer`, `WordSceneAligner` và `ProbeFactsChecker`.
 **Size:** M — Thiết kế 4 mã yêu cầu `VK-94..97`, cập nhật `SPEC.md`/`CONTRACTS.md`/`modules/`/`VOCABULARY §4`, và điền trọn bảng `DoR-1..7` cho `EPIC-025B`.
@@ -60,13 +60,15 @@ Quá trình dựng bản `1080p @ 30 fps` của `VP-022_en` (*silk-road-persia-t
 | CR-4 | Sẵn sàng thực thi cho `EPIC-025B` | `EPIC-025B` đủ `DoR-1..DoR-7` ở trạng thái `Ready`, 0 lỗi `check_docs.py` | PRB-1..PRB-5 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Bổ sung và khóa `VK-94..VK-97` vào `tools/vidkit/docs/SPEC.md` và `Docs/VOCABULARY/README.md` §4 (`O2`, `C3`, `D-069`, `D-075`).
-- [ ] 2. Cập nhật thiết kế trong `tools/vidkit/docs/CONTRACTS.md`, `modules/project.md`, `modules/media.md`, `modules/qa.md`, `modules/core.md` (chi tiết `--quality preview`, pre-warm + prune budget, `gl_backend` DI, `TextOverlapRule` nội bộ bản đồ, fast-path copy toàn khung) (`AC3`, `R-40`, `D-069`, `D-072`).
-- [ ] 3. Ghi quyết định thiết kế mới tại `Docs/Decisions/` (nếu chốt lựa chọn công cụ/thông số mặc định mới) và nâng `EPIC-025B` lên `Readiness: Ready` với đủ bảng `DoR-1..DoR-7` (`O2`, `D-069`).
+- [x] 1. Bổ sung và khóa `VK-94..VK-97` vào `tools/vidkit/docs/SPEC.md` và `Docs/VOCABULARY/README.md` §4 (`O2`, `C3`, `D-069`, `D-075`).
+- [x] 2. Cập nhật thiết kế trong `tools/vidkit/docs/CONTRACTS.md`, `modules/project.md`, `modules/media.md`, `modules/qa.md`, `modules/core.md` (chi tiết `--quality preview`, pre-warm + prune budget, `gl_backend` DI, `TextOverlapRule` nội bộ bản đồ, fast-path copy toàn khung) (`AC3`, `R-40`, `D-069`, `D-072`).
+- [x] 3. Ghi quyết định thiết kế mới tại `Docs/Decisions/` (nếu chốt lựa chọn công cụ/thông số mặc định mới) và nâng `EPIC-025B` lên `Readiness: Ready` với đủ bảng `DoR-1..DoR-7` (`O2`, `D-069`).
 
 ## 4. Approach
 
 ### 4.1 Selected solution
+> Đã thay bằng [D-176](../../../../Docs/Decisions/D-176_vidkit-preview-motion-phase-and-gl.md) sau khi đo (đệm theo dung lượng, `angle` chỉ cho `preview`, đường nhanh chỉ ở FX-17); phần dưới giữ làm lịch sử.
+
 - **Locked option / approach:**
   1. **`--quality preview` (`VK-94`):** Mở rộng `--quality` thành `("preview", "sample", "final")`. Khi chọn `preview`: `scaled_project` đưa cạnh ngắn về `480 px` (làm tròn chẵn: `854×480` với `16:9`, `480×854` với `9:16`), giữ `fps = 10` (hoặc `--fps` nếu thiết kế mở cho `preview`), chọn `EncodeProfile.preview()` (`fast/ultrafast`), xuất `<name>_preview.mp4` / `_preview.srt` / `_preview_mix.wav` và **không** ghi đè `build-manifest.json` chính của `video-make` (hoặc tách manifest preview riêng).
   2. **Pre-warm tuần tự & LRU động (`VK-95`):** Bổ sung phương thức chuẩn bị trước (pre-warm) cho mọi khóa `MotionSpec` trước khi pool worker dựng khung bắt đầu, để mỗi lần chỉ một tiến trình `node`/`chrome-headless-shell` chạy tuần tự ở cấu hình `concurrency` có kiểm soát; tự động tính `auto_prune_entries = max(64, len(project_motions) * 2)` thay vì hằng số nhỏ.
@@ -97,11 +99,11 @@ Quá trình dựng bản `1080p @ 30 fps` của `VP-022_en` (*silk-road-persia-t
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm `VK-94..VK-97` trong `SPEC.md`, `VOCABULARY` và chạy `python3 .github/scripts/check_docs.py --diff --skip-tests` | 0 lỗi | Chưa chạy | Chưa làm |
-| 2 | Đối chiếu sơ đồ & hợp đồng mô-đun với `.agents/rules/vidkit-code-rules.md` | 0 vi phạm DI/layering | Chưa chạy | Chưa làm |
-| 3 | `python3 .github/scripts/status_page.py && python3 .github/scripts/check_docs.py --skip-tests` | `EPIC-025B` ở `Readiness: Ready`, exit 0 | Chưa chạy | Chưa làm |
+| 1 | Kiểm `VK-94..VK-97` trong `SPEC.md`, `VOCABULARY` và chạy `python3 .github/scripts/check_docs.py --diff --skip-tests` | 0 lỗi | `VK-94..97` trong SPEC, D-176, thiết kế `project`/`media`/`qa`, CONTRACTS; `check_docs.py` khi đóng | Pass |
+| 2 | Đối chiếu sơ đồ & hợp đồng mô-đun với `.agents/rules/vidkit-code-rules.md` | 0 vi phạm DI/layering | `VK-94..97` trong SPEC, D-176, thiết kế `project`/`media`/`qa`, CONTRACTS; `check_docs.py` khi đóng | Pass |
+| 3 | `python3 .github/scripts/status_page.py && python3 .github/scripts/check_docs.py --skip-tests` | `EPIC-025B` ở `Readiness: Ready`, exit 0 | `VK-94..97` trong SPEC, D-176, thiết kế `project`/`media`/`qa`, CONTRACTS; `check_docs.py` khi đóng | Pass |
 
 - **Independent review:** Chuyển sang `EPIC-025C` để rà chéo sau khi `B` cài đặt và benchmark xong.
 
 ## Notes (written when done)
-Chưa thực hiện — mở đầu cho `EPIC-025`.
+- Đo trước khi chốt thiết kế đã bác ba giả định của epic (D-176 §1): 116 ms mỗi khung chủ yếu là dựng Remotion lười, không phải ghép hình; đệm 39,7 GiB nên giới hạn theo số mục là sai; `angle` đổi điểm ảnh.

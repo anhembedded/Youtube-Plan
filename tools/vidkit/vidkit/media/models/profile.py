@@ -29,6 +29,11 @@ class EncodeProfile:
             raise ValueError("a profile needs crf 0..51, bit rates of at least 1 kbit/s and a key frame distance above 0 s")
 
     @classmethod
+    def preview(cls) -> "EncodeProfile":
+        """The quick look at 480p and 10 fps (owner, 2026-11-29, VK-94): the fastest to encode."""
+        return cls("preview", 28, 900, "veryfast")
+
+    @classmethod
     def sample(cls) -> "EncodeProfile":
         """The fast draft for checking a cut."""
         return cls("sample", 23, 1700, "medium")

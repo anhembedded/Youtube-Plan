@@ -10,6 +10,8 @@ from .timeline import items
 
 __all__ = ["TextOverlapRule"]
 
+MAP_CHROME = ("title_cartouche", "compass_scale", "legend_box")    # fixed furniture of a motion map, as `bridge-manifest.json` names it (VK-97)
+
 
 class TextOverlapRule(LintRule):
     """Every `step` seconds and at the moment each text appears (so a short text is never missed), texts of the same scene (the texts of two scenes meet only while a join dissolves one into the other), the ink of the text and source-line layers shown at that moment must not overlap each other, nor the `band` (the subtitle band
@@ -52,6 +54,7 @@ class TextOverlapRule(LintRule):
             shown = [(i, r) for i, r in shown if r is not None]
             self._check_texts(shown, t, found, seen)
             self._check_maps(maps, shown, t, size, found, seen)
+            self._check_map_chrome(maps, t, size, found, seen)
             self._check_loupes(loupes, shown, t, size, found, seen)
         return found
 
@@ -78,6 +81,21 @@ class TextOverlapRule(LintRule):
                         if i.scene == m.scene and allow_fx14 and mr.intersects(tr) and ("map", id(m.layer), label_name, id(i.layer)) not in seen:
                             seen.add(("map", id(m.layer), label_name, id(i.layer)))
                             found.append(Finding(self.code, f"map label {label_name!r} and {i.layer.text!r} overlap", i.scene, t))
+
+    def _check_map_chrome(self, maps, t: float, size: tuple[int, int], found: list[Finding], seen: set) -> None:
+        """A stop label of a motion map should not cover the map's own title, compass or legend. A warning, not an error: both boxes are estimates of the drawn ink
+        (`motion_bridge`), so a person looks at the frame."""
+        for m in maps:
+            if not m.start <= t < m.end or getattr(m.layer, "fx_id", None) != "FX-17":
+                continue
+            rects = self._map_rects(m.layer, t - m.origin, self._ctx, size)
+            chrome = [(name, r) for name, r in rects if name in MAP_CHROME]
+            for stop, sr in (pair for pair in rects if pair[0].startswith("stop_")):
+                for name, cr in chrome:
+                    key = ("chrome", id(m.layer), stop, name)
+                    if sr.intersects(cr) and key not in seen:
+                        seen.add(key)
+                        found.append(Finding(self.code, f"map label {stop!r} covers the map's {name}", m.scene, t, severity="warning"))
 
     def _check_loupes(self, loupes, shown, t: float, size: tuple[int, int], found: list[Finding], seen: set) -> None:
         for l in loupes:

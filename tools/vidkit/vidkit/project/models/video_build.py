@@ -27,6 +27,7 @@ class BuiltVideo:
     voice: Path
     seconds: float
     loudness: Loudness | None = None
+    motion_cache: MotionCache | None = None
 
 
 @dataclass(frozen=True)

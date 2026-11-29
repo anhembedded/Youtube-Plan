@@ -3,12 +3,13 @@ from __future__ import annotations
 
 import argparse
 import sys
+from dataclasses import replace
 from pathlib import Path
 
 from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
-from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
-from vidkit.media import ContentAddressedMotionCache, EncodeProfile, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
+from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
+from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
     AiDisclosureRule, AspectRatioRule, FootageFitRule, MapContentRule, ProbeFactsChecker, RuleLinter,
     SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
@@ -17,10 +18,16 @@ from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
 
 from ..contracts.commands import BuildCommand
+from ..contracts.motion_preparer import MotionPreparer
 from ..models.options import BuildOptions
+from ..models.render_profile import MotionSettings
 from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
-from .render_adapters import add_acceleration_argument, add_draft_scale_argument, make_blender, make_sampler, scaled_project
+from .render_adapters import (
+    add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_blender, make_sampler, motion_settings,
+    render_profile, resolve_gl, scaled_project,
+)
+from .sequential_motion_preparer import SequentialMotionPreparer
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .policy_map_checker import PolicyMapChecker
@@ -38,7 +45,8 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     'sample'
     """
     parser.add_argument("folder", type=Path, help="the project folder (holds project.json and scenes.json)")
-    parser.add_argument("--quality", choices=("sample", "final"), default="sample", help="sample: fast draft to check a cut (default); final: delivery quality, slower and larger")
+    add_quality_argument(parser)
+    add_motion_arguments(parser)
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
     add_draft_scale_argument(parser)
@@ -62,28 +70,33 @@ def _map_source(project) -> CachedNaturalEarthSource:
     return CachedNaturalEarthSource(search_dirs=dirs)
 
 
-def _motion_cache(project) -> ContentAddressedMotionCache | None:
+def _motion_cache(project, motion: MotionSettings, quality: str) -> MotionCache | None:
     proj_dir = Path(project.folder)
     try:
         repo = find_repo_root(proj_dir)
     except VidkitError:
         return None
-    return ContentAddressedMotionCache(proj_dir / "build" / "motion_cache", RemotionMotionRenderer(repo / "tools" / "vidkit" / "remotion"), auto_prune_entries=64)
+    gl, root, folder = resolve_gl(motion.gl, sys.platform, quality), repo / "tools" / "vidkit" / "remotion", proj_dir / "build" / "motion_cache"
+    cache = ContentAddressedMotionCache(folder, RemotionMotionRenderer(root, gl=gl))
+    if gl == "null":
+        return cache
+    return FallbackMotionCache(cache, ContentAddressedMotionCache(folder, RemotionMotionRenderer(root, gl="null")), ConsoleReporter())
 
 
-def compose_video(project, pack, accel: str = "auto", quality: str = "sample"):
+def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None):
     """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
     a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
 
     >>> compose_video.__name__
     'compose_video'
     """
+    cache = _motion_cache(project, motion or MotionSettings(), quality)
     ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), ConsoleReporter(), PillowTextRenderer(), PillowCanvasFactory())
     builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
                                   WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
-                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), _motion_cache(project))
-    return builder.build(project), ctx, RuleLinter(lint_rules(pack, ctx))
+                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache)
+    return replace(builder.build(project), motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx))
 
 
 def lint_rules(pack, ctx) -> tuple:
@@ -135,6 +148,7 @@ class StandardBuildCommand(BuildCommand):
         srt_writer,
         repo_finder=find_repo_root,
         remuxer=None,
+        motion_preparer: MotionPreparer | None = None,
     ) -> None:
         self._project_loader = project_loader
         self._pack_loader = pack_loader
@@ -146,6 +160,14 @@ class StandardBuildCommand(BuildCommand):
         self._srt_writer = srt_writer
         self._repo_finder = repo_finder
         self._remuxer = remuxer or FfmpegRemuxer()
+        self._preparer = motion_preparer or SequentialMotionPreparer(reporter, MonotonicStopwatch())
+
+    @staticmethod
+    def _cache_limit(options: BuildOptions) -> int | None:
+        """Only a full delivery build trims the motion cache: a preview or draft must not throw away the sequences of the delivery build (VK-95)."""
+        if not render_profile(options.quality, options.draft_scale).delivers:
+            return None
+        return int(options.motion.cache_gb * 2**30)
 
     def _render_or_remux(self, options: BuildOptions, built, ctx, video: Path, track: Path, watch: MonotonicStopwatch) -> None:
         t3 = watch.seconds()
@@ -159,7 +181,10 @@ class StandardBuildCommand(BuildCommand):
             self._remuxer.remux_audio(video, track, video)
             self._reporter.info(f"phase audio remux: {watch.seconds() - t3:.2f} s")
             return
-        encoder = make_encoder(options, EncodeProfile.final() if options.quality == "final" else EncodeProfile.sample())
+        self._preparer.prepare(built, self._cache_limit(options))
+        self._reporter.info(f"phase motion render: {watch.seconds() - t3:.2f} s")
+        t3 = watch.seconds()
+        encoder = make_encoder(options, encode_profile(options.quality))
         renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
         renderer_inst.render(built.scene, ctx, encoder, track, video)
         self._reporter.info(f"phase render and encode: {watch.seconds() - t3:.2f} s")
@@ -170,10 +195,11 @@ class StandardBuildCommand(BuildCommand):
             watch = MonotonicStopwatch()
             t_start, t0 = watch.seconds(), watch.seconds()
             repo = options.repo or self._repo_finder(options.folder)
+            profile = render_profile(options.quality, options.draft_scale)
             project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
-            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality)
+            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion)
             self._reporter.info(f"phase scene build: {watch.seconds() - t0:.2f} s")
             t1 = watch.seconds()
             findings = linter.run(built.scene)
@@ -184,7 +210,7 @@ class StandardBuildCommand(BuildCommand):
                 return 1 if any(f.severity == "error" for f in findings) else 0
             out = project.output
             out.mkdir(parents=True, exist_ok=True)
-            suffix = "_draft" if options.draft_scale < 1.0 else ""
+            suffix = profile.suffix
             t2 = watch.seconds()
             track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
             self._reporter.info(f"phase audio mix: {watch.seconds() - t2:.2f} s")
@@ -223,6 +249,7 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None) -> int
         repo=repo,
         lint_only=getattr(args, "lint_only", False),
         draft_scale=getattr(args, "draft_scale", 1.0),
+        motion=motion_settings(args),
         audio_only=getattr(args, "audio_only", False),
     )
     return CommandWiring.create(repo_root=repo).build_command(workers=opts.workers).run(opts)

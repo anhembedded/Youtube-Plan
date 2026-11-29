@@ -1,0 +1,55 @@
+# EPIC-031 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — no deadline (Clarify C4).
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+```mermaid
+gantt
+    title EPIC-031 - Storyboard khong can giong
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    Thiet ke va ra thiet ke               :done,    s1, 2026-11-29, 1d
+
+    section Work
+    EPIC-031A Thoi gian uoc luong, am thanh im    :         a, after s1, 2d
+    EPIC-031B Lenh video-storyboard               :         b, after a, 2d
+    EPIC-031C Scenes override va hướng dẫn                   :         c, after b, 1d
+    EPIC-031D Ra doc lap A den C                  :         d, after c, 1d
+    Dong epic                             :milestone, m1, after d, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-031A](incomplete/EPIC-031A_estimated-timing-and-silent-audio.md) | Thời gian ước lượng, âm thanh im | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-031B](incomplete/EPIC-031B_storyboard-command-and-sheet.md) | Lệnh `video-storyboard` và tờ khung | `main` / không PR | 🟢 | 🔵 Planned | — |
+| [EPIC-031C](incomplete/EPIC-031C_scenes-override-and-guide.md) | `--scenes`, hướng dẫn bước 3 và 7 | `main` / không PR | 🟢 | 🔵 Planned | — |
+| [EPIC-031D](incomplete/EPIC-031D_review-a-to-c.md) | Rà độc lập A đến C | `main` / không PR | 🟡 | 🔵 Planned | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-11-29 | Scaffold | Thiết kế, rà thiết kế vòng 1 và sửa; chia 4 task. |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| Owner duyệt Q-038 (`project.StoryboardOptions`) | B | Owner | 🟡 Open |
