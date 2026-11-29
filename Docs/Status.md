@@ -7,6 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| Q-041: ba giá trị mới của vidkit cho MKV và phụ đề ([TASK-021](../Tasks/backlog/TASK-021_vidkit-mkv-subtitle-implementation.md)) | Đồng ý; không đồng ý | Đồng ý | 2026-11-29 |
 | AMN-13: nghe thử kịch bản S1 (PB-19); tải các tài liệu Mỹ để chốt F-nn Chờ; xem trường "Use Restriction(s)" của ảnh NARA trên catalog; duyệt từng tư liệu bên thứ ba | Làm theo danh sách trong [sổ nguồn](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md) | Làm cả ba; không có thì kịch bản không phát hành | 2026-11-14 |
 | AMN-8 video cuộn Nam tuần ([Sound-Design](Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md)): kịch bản Việt 1.3 đã KHÓA ngày 2026-11-17 (32 cảnh, owner: "khoá đi"); việc tiếp theo là nghiên cứu hình, storyboard và thiết kế âm thanh (bản cũ lỗi thời), owner đọc to khi có thời gian; chọn take bằng tai cho `SFX-34` đến `SFX-47` (đã có file, dùng lại nếu hợp); nghe thử nhạc nền đã chọn (D-117, Q-029 đã đóng); đọc to bản Short [S3](Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/S3_short_script_vi.md); gạch những câu chưa có nguồn ở §11.2 nếu không muốn giữ | Làm cả ba theo thứ tự đọc, tạo tiếng, chọn nhạc | Đọc to trước; tạo tiếng sau khi duyệt lời; nhạc đề nghị M1 | 2026-11-15 |
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
@@ -17,7 +18,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (`EPIC-023B` mở `QG-3` / `HG-1`))
-- Việc chờ owner: 6 (§1).
+- Việc chờ owner: 7 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -88,6 +89,7 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-034 | (AMN-13 Channel-vi) Đã chọn tên `Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam` (`@HoSoBangTranh`) & mô tả chuyên biệt Chiến tranh Việt Nam; còn chờ Owner chốt phương án bản đồ (`OPT-A/B/C` từ `EPIC-020`), tạo kênh YouTube VI thật và chọn quy tắc bật nhãn `Altered content` | The owner | Open |
 | Q-036 | (AMN-8) Nếu có kênh YouTube tiếng Việt riêng dùng chung hình với `Objects of Asia`, chính sách nội dung dùng lại và kiếm tiền của YouTube xử lý ra sao ([PRO-010](../Tasks/proposal/PRO-010.md) `CR-4`) | Trợ lý đọc trang chính thức; owner quyết | Open |
 | Q-037 | (`vidkit`) 23 mục FX-01 có `focus` ở `VP-012_en`, `VP-013_en` không có tác dụng: bỏ khóa khỏi hai tệp, hay làm FX-01 đẩy về điểm đó (đổi hình đã duyệt)? ([D-178](Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §5) | The owner | Open |
+| Q-041 | Cho thêm ba giá trị bất biến `core.SubtitleTrack`, `core.SubtitleStreamFacts`, `core.DeliveryPlan` vào danh sách lớp không cần lớp trừu tượng của vidkit (`DATA_ALLOWLIST`, D-072), để cài [D-186](Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md)? Đồng ý (đề xuất); không thì thiết kế lại cách truyền dữ liệu. | The owner | ❓ Open |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).

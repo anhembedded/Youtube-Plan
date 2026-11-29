@@ -3,12 +3,12 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — cách làm đã khóa, nhưng đụng nhiều lệnh và test.
-**Readiness:** Draft — chờ rà độc lập D-186.
+**Readiness:** Blocked — chờ Q-041 và rà lại D-186.
 **Priority:** P1
 **Board:** Cài đặt D-186: mọi đầu ra `.mkv` có track phụ đề, Long không in chữ, kiểm DL và VO
 **Source:** Owner yêu cầu MKV và phụ đề (D-185, 2026-11-29); thiết kế ở TASK-020.
 **Risk:** 🟡 — hỏng đường dựng video, mất track hoặc in chữ đôi.
-**Size:** L — khoảng 20 tệp mã, test và tài liệu.
+**Size:** L — khoảng 45 tệp mã, test và tài liệu.
 **Gate:** De-risk
 **Depends on:** [D-186](../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md) đã rà; [EPIC-028](../epics/EPIC-028_vidkit-ci-and-open-points/README.md) đã ở `main` (`05f290ab`); [TASK-020](TASK-020_mkv-and-format-subtitle-output.md).
 
@@ -34,12 +34,12 @@ Công cụ còn ra `.mp4` và in phụ đề lên mọi định dạng. Hiện t
 | `Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md` | `RULE-08-CONTAINER-SUBTITLES` | Authoritative | D-185 |
 | `.agents/rules/vidkit-code-rules.md` | Toàn tệp | Authoritative | Bản ở `main` lúc bắt đầu |
 | `.agents/skills/develop-vidkit/SKILL.md` | Toàn tệp | Reference | Như trên |
-| `tools/vidkit/vidkit/` | Các tệp ghi ở §4.2 | Authoritative | `05f290ab` (D-186 đọc ở `1f70d3df`) |
+| `tools/vidkit/vidkit/` | Đúng các tệp và symbol ở §4.2 | Authoritative | `bf8938bc` |
 
 ### 1.4 Scope
-- **In-scope:** tệp ở §4.2; test dưới `tools/vidkit/tests/`; `tools/vidkit/docs/` (SPEC, CONTRACTS, USAGE, TUTORIAL, SAD, `modules/`); `.github/scripts/check_docs.py` mục 7d; `.agents/skills/publish-video/scripts/prepublish.py`; `.agents/templates/publish-pack.md` dòng tệp video cuối.
-- **Out-of-scope:** bản dẫn xuất cho nền tảng không nhận MKV; ASR; đổi tên hay dựng lại video đã nghiệm thu; Remotion (chữ `subtitle` ở đó là tiêu đề đồ họa).
-- **Invariants to preserve:** codec, hồ sơ chất lượng, âm lượng không đổi; khung hình Short giống từng điểm ảnh, golden không đổi; `FfmpegEncoder.encode` và `Renderer` giữ chữ ký; không `--json` thì mã thoát giữ nghĩa cũ; mỗi tệp mã tối đa 400 dòng; hành vi mới là lớp trừu tượng ở `contracts/` và lớp cài ở `impl/`, giá trị ở `models/`; import qua gốc mô-đun, chỉ `project` ghép adapter; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; `final/*.mp4` cũ vẫn hợp lệ.
+- **In-scope:** tệp ở §4.2; `__init__.py` của `core`, `audio`, `media`, `qa`, `project` để xuất tên mới; `tools/vidkit/tests/`; `tools/vidkit/docs/`.
+- **Out-of-scope:** bản dẫn xuất cho nền tảng không nhận MKV; ASR; đổi tên hay dựng lại video đã nghiệm thu; Remotion (chữ `subtitle` ở đó là tiêu đề đồ họa); script dựng riêng trong thư mục từng video.
+- **Invariants to preserve:** codec, hồ sơ chất lượng, âm lượng, dung sai độ dài không đổi; khung hình Short giống từng điểm ảnh, golden không đổi; chữ ký `Encoder.encode`, `Renderer.render`, `CommandBuilder.build`, `FactsChecker.check` không đổi; tham số mới của hàm khởi tạo có mặc định; mỗi tệp tối đa 400 dòng, mỗi hàm tối đa 40 dòng; hành vi mới là lớp `abc.ABC` ở `contracts/` và lớp cài ở `impl/`; `models/` chỉ thêm ba giá trị của Q-041 vào `DATA_ALLOWLIST`; `qa` chỉ import `core`, `scene`; import qua gốc mô-đun, chỉ `project` ghép adapter; lớp và hàm công khai có docstring kèm ví dụ chạy được; `final/*.mp4` cũ vẫn hợp lệ.
 
 ## 2. Evaluation criteria (CR-1, CR-2...)
 
@@ -49,10 +49,10 @@ Công cụ còn ra `.mp4` và in phụ đề lên mọi định dạng. Hiện t
 | CR-2 | Bằng chứng QC đúng phạm vi (từ TASK-020) | DL tách khỏi VO | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Mọi lệnh tạo video của vidkit ra Matroska thật; bản có lời có đúng một track UTF-8 theo D-186 §3, không lời có 0 track (O2, AC3).
+- [ ] 1. Mọi lệnh tạo video của vidkit ra Matroska thật; đầu ra có cue lời có đúng một track UTF-8 theo D-186 §3; không lời, hoặc clip cảnh không có cue, có 0 track (O2, AC3).
 - [ ] 2. Khung Long không có chữ phụ đề; khung Short như cũ; `--audio-only` không làm mất track và từ chối đúng các ca D-186 §3 (AC3).
-- [ ] 3. Bản rà và manifest có DL-1 đến DL-4 và VO-1; VO-1 không bao giờ tự PASS (C5, R-8).
-- [ ] 4. `check_docs.py` và `prepublish.py` nhận cả `.mkv` và `.mp4` cũ (AC3).
+- [ ] 3. Bản rà và manifest có DL-1 đến DL-5 và VO-1; DL-4, DL-5, VO-1 không bao giờ tự PASS (C5, R-8).
+- [ ] 4. `check_docs.py`, `prepublish.py` và `probe.py` nhận cả `.mkv` và `.mp4` cũ; MKV đúng không bị FLAG ở `TE-7`, `TE-9` (AC3).
 - [ ] 5. Một bản mẫu Long và một bản mẫu Short được mở bằng trình phát thật, ghi tên trình phát, phiên bản, tắt và bật track (AC3).
 
 ## 4. Approach
@@ -66,33 +66,43 @@ Công cụ còn ra `.mp4` và in phụ đề lên mọi định dạng. Hiện t
 
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | `docs/SPEC.md` | Thêm `VK-102` (đóng gói và track), `VK-103` (in theo định dạng), `VK-104` (DL, VO, manifest); nếu số đã dùng thì lấy số kế tiếp | Mỗi yêu cầu nêu D-186 |
-| 2 | `core/models/types.py` | `SubtitleTrack(path, language, title, default)`; `SubtitleStreamFacts(codec, language, default, forced)`; `MediaFacts` thêm `container=""`, `subtitles=()` có mặc định | Mã cũ vẫn dựng được |
-| 3 | `project/models/delivery.py`, `video_project.py`, `impl/json_project_loader.py` | `DeliveryPolicy.of(project)`; `VideoProject.speech`; đọc `delivery.speech` (phải là bool) | Ca vuông và ngôn ngữ lạ báo lỗi có `fix` |
-| 4 | `audio/contracts`, `audio/impl/delivery_cues.py`, `srt_writer.py` | Cắt và dời cue; ghi giữ ngắt dòng khi viết SRT giao | Test cue vượt cuối, cue ngoài đoạn |
-| 5 | `media/impl/ffmpeg_command_builder.py` | Nhận `SubtitleTrack` ở hàm khởi tạo; `-map` rõ; `-c:s srt`; metadata; `-disposition:v:0 default`, `-disposition:a:0 default`, `-disposition:s:0 default` hoặc `0`; `-default_mode passthrough`; `-t`; bỏ `-movflags` | Test lệnh thuần |
-| 6 | `media/contracts/remuxer.py`, `impl/ffmpeg_remuxer.py`; mới `subtitle extractor` | `remux_audio(video_in, audio_in, video_out, seconds, subtitle=None)`, không `-shortest`; trích `0:s:0` ra SRT | Track còn nguyên sau remux |
-| 7 | `media/impl/ffprobe_probe.py`, `ffmpeg_info_probe.py` | Đọc container, codec, ngôn ngữ, default, forced của phụ đề | Hai probe cho cùng kết quả |
-| 8 | `project/impl/project_scene_builder.py` `_frame_layers` | Chỉ thêm `SubtitleLayer` khi chính sách in và cảnh bật | Long không lớp phụ đề ở mọi lệnh |
-| 9 | `project/impl/encoder_choice.py`, `video_build_cli.py`, `video_scene_cli.py`, `command_wiring.py`, `video_make_cli.py` (cả help `--audio-only`) | Tên `.mkv`; SRT giao; mỗi clip cảnh một encoder; không lời thì xóa SRT giao cũ cùng suffix; so track trước khi remux | Ca `--audio-only` của D-186 |
-| 10 | `standard_fx_demo_suite.py`, `standard_clip_builder.py`, `render/impl/standard_benchmark_runner.py`, `contracts/fx_demos.py` | Đổi sang `.mkv`, không track | Không còn `.mp4` đầu ra trong `vidkit/` |
-| 11 | `qa/impl/probe_facts_checker.py`, `meter_video_checks.py`, `video_review_cli.py`, `models/options.py` | Kiểm container và track; dòng DL, VO; `video-make` truyền kỳ vọng và SRT giao; `video-review` thêm `--project` | Dòng đúng bảng D-186 |
-| 12 | `json_build_manifest.py` | Thêm `output.container`, `output.subtitle` | Manifest cũ vẫn đọc được |
-| 13 | `check_docs.py`, `prepublish.py`, `publish-pack.md` | Nhận `.mkv`; loại preview, draft, clip cảnh ở cả hai đuôi | `.mkv` bị cấm trong Git như `.mp4` mới |
-| 14 | `docs/` của vidkit | Cập nhật CONTRACTS, USAGE, TUTORIAL, SAD, `modules/` | Tài liệu khớp mã |
-| 15 | Hai bản mẫu | Dựng `--quality preview` một dự án Long, một Short; kiểm bằng ffprobe và trình phát | Bằng chứng ở §6 |
+| 1 | `docs/SPEC.md`, `docs/CONTRACTS.md` | Thêm `VK-102` (đóng gói, track, cue), `VK-103` (in theo định dạng, `--audio-only`), `VK-104` (DL, VO, manifest), số đã dùng thì lấy kế tiếp; sửa chữ `.mp4`, `+faststart` ở VK-59, VK-85 và CONTRACTS | SPEC khớp D-186 |
+| 2 | `core/models/types.py`; `tests/module/architecture/test_classes.py` `DATA_ALLOWLIST` | Giá trị `SubtitleTrack(path, language, title, default)`, `SubtitleStreamFacts(codec, language, default, forced)`, `DeliveryPlan(speech, burned, track_default, language, title)`; `MediaFacts` thêm `container: str = ""`, `subtitles: tuple = ()`; ghi ba tên kèm Q-041 | Test kiến trúc xanh |
+| 3 | `project/contracts/delivery.py` `DeliveryPolicy`; `project/impl/composition_delivery_policy.py` | `plan(project) -> DeliveryPlan`, `srt_name(name, suffix, plan) -> str`; `VidkitError` có `fix` cho khung vuông, ngôn ngữ lạ khi có lời | Đúng D-186 |
+| 4 | `project/models/video_project.py`, `project/impl/json_project_loader.py`, `file_project_checker.py` | `VideoProject.speech: bool = True` (trường cuối); đọc `delivery.speech`, không phải bool là lỗi; checker nhận `policy=None`, thêm lỗi `PROJECT-DELIVERY` | `video-check` báo lỗi |
+| 5 | `audio/contracts/speech.py` `CueClipper`, `SubtitleWriter.write`; `audio/impl/delivery_cue_clipper.py`, `srt_writer.py` | `clip(cues, start, length) -> list[Cue]` theo dòng "Cue giao" của D-186 (lỗi `AudioError`); `write(cues, path, keep_lines=False)` | `video-subtitles` ghi như cũ |
+| 6 | `media/impl/ffmpeg_command_builder.py` | `FfmpegCommandBuilder(codec="libx264", subtitle=None)`; `-map` rõ; `-c:s srt`; metadata `language`, `title`; `-disposition:v:0 default`, `-disposition:a:0 default`, `-disposition:s:0 default` hoặc `0`; `-default_mode passthrough`; `-t` khi có tiếng hoặc track; bỏ `-movflags` | Test lệnh thuần |
+| 7 | `media/contracts/remuxer.py`, `media/impl/ffmpeg_remuxer.py` | `remux_audio(video_in, audio_in, video_out, seconds, subtitle=None)`; map hình, tiếng mới, SRT mới; `-t seconds`; không `-shortest` | Cue cuối còn |
+| 8 | `qa/contracts/checks.py` `SubtitleExtractor`; `media/impl/ffmpeg_subtitle_extractor.py` `FfmpegSubtitleExtractor` | `extract(video) -> list[SubtitleLine]` (trích `0:s:0` vào thư mục tạm, đọc bằng `SrtReader`); lỗi `MediaError` | Trích đúng mốc, dấu |
+| 9 | `media/impl/ffprobe_probe.py`, `ffmpeg_info_probe.py` | Điền `container`, `subtitles`; `duration` theo dòng "Độ dài" của D-186 | Hai probe cùng kết quả ở 15, 30, 60 fps |
+| 10 | `project/impl/project_scene_builder.py` `ProjectSceneBuilder`, `_frame_layers`; `project_video_builder.py`; `project/models/video_build.py` `BuiltVideo` | Builder nhận `delivery=None`; chỉ thêm `SubtitleLayer` khi `plan.burned` và cảnh bật; `BuiltVideo.subtitle_setup: tuple = ()` gồm `(scene, burned, size, bottom, edge, highlight)` | Long không lớp phụ đề ở `video-build`, `video-scene`, `video-frame`, `video-storyboard` |
+| 11 | `project/contracts/delivery_record.py` `DeliveryRecord`; `project/impl/json_delivery_record.py` `JsonDeliveryRecord` | `fingerprint(plan, setup, cues) -> str`, `read(path) -> str or None`, `write(path, fingerprint)` | Đúng dòng `--audio-only` |
+| 12 | `project/impl/encoder_choice.py` `make_encoder`; `video_build_cli.py` `StandardBuildCommand` | `subtitle=None`; thêm `delivery_policy`, `cue_clipper`, `delivery_record`, `delivery_checks` (mặc định bản thật); tên `.mkv`; kiểm dấu vân tay trước khi ghi; SRT tạm `.<tên>.tmp.srt` đổi tên sau mux; ghi `outputs` `subtitles` | Từ chối thì bản cũ không đổi |
+| 13 | `video_scene_cli.py` `StandardSceneCommand` | Mỗi cảnh: `clip` theo đoạn, một encoder, xóa SRT tạm; `.mkv` | Mốc từ 0 |
+| 14 | `qa/contracts/checks.py` `DeliveryChecker`; `qa/impl/delivery_checks.py` `DeliveryChecks(extractor)` | `rows(path, facts, plan=None, expected=None) -> list[CheckRow]` theo bảng DL, VO; `video-build` `_check_output` dùng DL-1 đến DL-3 | FLAG thì mã 1 |
+| 15 | `project/models/options.py` `ReviewOptions`, `MakeOptions.to_review_options`; `video_review_cli.py` | Thêm `plan=None`, `project=None`; `--project <folder>`: suffix là phần tên tệp sau `project.name` (rỗng, `_preview`, `_draft`, khác là lỗi), SRT mặc định theo `srt_name`; `StandardVideoReviewer(..., delivery=None)` nối thêm các dòng | `video-review` đúng ba trường hợp |
+| 16 | `video_make_cli.py` `_review_and_record`, `_run_steps4_5`, `run_video_make` (help `--audio-only`); `command_wiring.py` `build_command`, `reviewer`; `project/contracts/manifest.py`; `json_build_manifest.py` | Truyền `plan`, SRT giao vào bước rà; `write(..., sampler=None, delivery=None)` thêm `output.container`, `output.subtitle`; ghép adapter ở cả hai điểm ghép | Manifest cũ vẫn đọc được |
+| 17 | `standard_fx_demo_suite.py`, `contracts/fx_demos.py`, `standard_clip_builder.py`, `cli.py` (help `--out`), `render/impl/standard_benchmark_runner.py`, `demos/fx/demo_vfx_showcase.py` | `.mkv`, không track | Không còn đầu ra `.mp4` |
+| 18 | `.agents/skills/review-video/scripts/probe.py`, `references/rubric.md` | Matroska: `TE-9` là INFO N/A; `TE-7` đọc thẻ `DURATION`; MP4 như cũ | MKV mẫu không FLAG `TE-7`, `TE-9` |
+| 19 | `check_docs.py` mục 7d và asset; `prepublish.py`; `publish-pack.md`; `validate-production/SKILL.md`; `QUALITY_GATES_QG0_TO_QG8.md`; README của P3 | Nhận `.mkv` và `.mp4` cũ; loại preview, draft, clip cảnh cả hai đuôi; nhận SRT `_CC_youtube`; kit tự đặt tên SRT | Chữ và guard khớp |
+| 20 | `docs/USAGE.md`, `TUTORIAL.md`, `SAD.md`, `modules/` | Cập nhật | Tài liệu khớp mã |
+| 21 | Hai thư mục tạm chép từ `examples/sample-video` | Chạy `prepare.py` trong bản chép; Short giữ 540×960, bản Long đổi `composition` thành 960×540; `video-subtitles`, `video-make --quality sample --repo <bản chép>` | Hai `.mkv` cho §6 |
 
-Ca kiểm bắt buộc:
+Ca kiểm bắt buộc (mỗi test ghi `VK-102`, `VK-103` hoặc `VK-104` trong docstring):
 
-| Tầng | Ca |
+| Tệp test mới hoặc sửa | Ca và kỳ vọng |
 | :--- | :--- |
-| Unit | Chính sách Long, Short, vuông, không lời, ngôn ngữ; cắt cue; lệnh builder và remux |
-| Module | Lớp phụ đề theo định dạng; SRT giao; tên đầu ra từng lệnh; `--audio-only` (chỉ có `.mp4`, mốc đổi, Short đổi chữ, Long đổi chữ, không lời); DL, VO; manifest |
-| Integration | ffmpeg thật: container, hai cờ, dấu tiếng Việt, độ dài, thẻ màu BT.709, remux giữ track, clip cảnh có mốc từ 0 |
-| Regression | Cue vượt cuối không kéo dài video; remux không mất cue; golden không đổi |
+| `tests/unit/project/test_delivery_policy.py` | Long, Short, vuông (lỗi), ngôn ngữ lạ, không lời, `eng` và `vie`, tên SRT theo định dạng và suffix |
+| `tests/unit/audio/test_delivery_cue_clipper.py` | Không thứ tự, chồng lấn vượt cuối, ngoài đoạn, dài 0 ms, rỗng, ký tự đánh dấu (lỗi), giữ ngắt dòng |
+| `tests/unit/media/test_command.py`, `test_ffmpeg_remuxer.py` | Cờ của bước 6, 7; không `-movflags`, không `-shortest` |
+| `tests/unit/qa/test_delivery_checks.py` | PASS và FLAG của DL-1, DL-2 (ngôn ngữ, default, forced=1, thừa track), DL-3; DL-4, DL-5, VO-1 không PASS; không lời |
+| `tests/module/project/test_delivery_outputs.py` | Tên `.mkv` từng lệnh; preview, draft, sample đúng cờ; không lời 0 track và SRT cũ bị xóa; Long sạch ở frame và storyboard, nhãn nguồn và ngày còn; cảnh tắt in vẫn đủ cue; mọi cue ngoài đoạn |
+| `tests/module/project/test_audio_only_and_cross_scene_music.py` | Chỉ có `.mp4`; thiếu hồ sơ; đổi mốc; đổi `speech`; đổi kiểu cảnh; Short đổi chữ (từ chối, tệp không đổi); Long đổi chữ (đạt) |
+| `tests/module/project/test_manifest.py` | `output.container`, `output.subtitle`; manifest cũ |
+| `tests/integration/test_mkv_delivery.py` | ffmpeg thật: hai probe, hai cờ, dấu tiếng Việt, 60 fps đúng độ dài, `color_space` bt709 và `color_range` tv, remux giữ cue cuối, clip cảnh từ 0 |
 
 ### 4.3 Conditional handling and stop conditions
-- **Conditional handling:** test cũ khẳng định `.mp4`, `+faststart`, hoặc phụ đề in trên khung Long thì sửa theo D-186 và liệt kê trong Notes.
+- **Conditional handling:** test cũ gãy vì `.mp4`, `+faststart`, phụ đề trên khung Long, hay chữ ký đổi ở §4.2 (gồm `tests/fakes/doubles.py`, `_FakeRemuxer`, `tests/fixtures/epic016d_baseline.json`: bỏ `SubtitleLayer` của dự án ngang) thì sửa theo D-186 và liệt kê trong Notes. Bản chép Long bị lint chặn thì chỉ chỉnh `scenes.json` của bản chép.
 - **Stop conditions:** độ dài MKV lệch quá một khung ở hồ sơ đang dùng; ffmpeg của CI không nhận `-default_mode`; trình phát hiện track Short dù default=0; cần sửa golden; tệp ngoài phạm vi phải đổi.
 
 ## 5. Output
@@ -106,13 +116,13 @@ Ca kiểm bắt buộc:
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Xanh bốn tầng, gồm ca Integration | Not done | Not done |
-| 2 | `cd tools/vidkit && python run_tests.py` và so khung Long, Short | Đúng bảng ca kiểm; golden không đổi | Not done | Not done |
-| 3 | `python -m vidkit video-make <folder> --quality preview --json` | Có DL-1 đến DL-4, VO-1 là REVIEW | Not done | Not done |
-| 4 | `python .github/scripts/check_docs.py` | 0 lỗi; `prepublish.py` tìm thấy bản `.mkv` | Not done | Not done |
-| 5 | `ffprobe -v error -show_streams -of json <file.mkv>` và mở bằng trình phát | Cờ đúng; ghi trình phát và quan sát | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py` | Xanh bốn tầng, gồm `test_mkv_delivery`; máy thiếu libraqm đặt `VIDKIT_SKIP_REGRESSION=1` và ghi rõ golden chưa kiểm | Not done | Not done |
+| 2 | `python tools/vidkit/run_tests.py` trên máy có libraqm hoặc CI, không bỏ tầng regression | `test_delivery_outputs` xanh, golden không đổi | Not done | Not done |
+| 3 | `python -m vidkit video-make <bản chép bước 21> --repo <bản chép> --json` | `rows` có DL-1 đến DL-5, VO-1 đúng bảng D-186 | Not done | Not done |
+| 4 | `python .github/scripts/check_docs.py --full`; `python .agents/skills/review-video/scripts/probe.py <mkv bước 21>`; `python .agents/skills/publish-video/scripts/prepublish.py <thư mục video của bản chép> --cut <mkv>` | 0 lỗi mới; `TE-7`, `TE-9` không FLAG; `prepublish` đọc được bản `.mkv` | Not done | Not done |
+| 5 | `ffprobe -v error -show_streams -of json <mkv bước 21>`; owner mở hai tệp, ghi trình phát, phiên bản, tắt và bật track | Cờ đúng; quan sát của owner có ngày | Not done | Not done |
 
 - **Independent review:** Pending fresh reviewer context (D-070).
 
 ## Resume
-Chưa bắt đầu. Mở khi D-186 được rà đạt; đối chiếu §4.2 với thay đổi của EPIC-028 (`05f290ab`) rồi đặt `Ready`.
+Chưa bắt đầu. Vướng: Q-041 (owner) và rà lại D-186 cùng bản hợp đồng đã sửa. Cả hai đạt thì đối chiếu §1.3 với `main` rồi đặt `Ready`.
