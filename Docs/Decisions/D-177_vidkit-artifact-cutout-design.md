@@ -1,4 +1,4 @@
-# D-175 — Tách nền hiện vật: cổng ở `assets`, thư viện AI là nhóm tùy chọn, pixel lõi kiểm bằng mã
+# D-177 — Tách nền hiện vật: cổng ở `assets`, thư viện AI là nhóm tùy chọn, pixel lõi kiểm bằng mã
 
 **Scope:** [EPIC-024](../../Tasks/epics/EPIC-024_vidkit-artifact-ai-matting/README.md)
 **Date:** 2026-11-29

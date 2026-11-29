@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-11-29)
 **Task type:** Design
 **Reasoning demand:** High — Cần khóa đúng ranh giới mô-đun SOLID/DI trong `vidkit` (`test_dependencies.py`), cô lập nhóm thư viện AI nặng (`[matting]`) không làm hỏng môi trường chạy nhẹ/offline, và định nghĩa rõ quy chuẩn giữ nguyên 100% pixel gốc bảo tàng.
-**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-175/D-176); đã thực thi.
+**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-177/D-176); đã thực thi.
 **Source:** Owner chat ngày `2026-11-29` (*"cái tách nền bằng AI cổ vật, cũng nên là 1 tính năng trong vidkid"*, *"PRO-012 , PRO-013 nên là epic luôn ko cần proposal"*).
 **Risk:** 🟡 — Nếu đặt cổng inference sai tầng (`core`/`fx` hoặc gài cứng `import rembg` ở module gốc), kiểm định kiến trúc `test_dependencies.py` hoặc test trên máy sạch sẽ vỡ.
 **Size:** M — Thiết kế đặc tả `VK-93`, cập nhật `SPEC.md`/`CONTRACTS.md`/`modules/`/`VOCABULARY §4`, thiết kế CLI + lược đồ kiểm chứng mặt nạ, và điền trọn bảng `DoR-1..7` cho `EPIC-024B`.
@@ -80,12 +80,12 @@ Khi dựng `VP-022_en` (*silk-road-persia-tang-nara-2026*), việc tách nền 1
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm `VK-93` trong `SPEC.md` và `Docs/VOCABULARY/README.md` + chạy `python3 .github/scripts/check_docs.py --diff --skip-tests` | 0 lỗi trùng ID, 0 lỗi liên kết | `VK-93` trong SPEC, VOCABULARY §4, D-175, thiết kế `assets`; `check_docs.py` khi đóng | Pass |
-| 2 | Đối chiếu vị trí `contracts/`, `models/`, `impl/` và test kiến trúc `vidkit` | Hợp lệ theo `VK-43`, `VK-49`, `VK-50` | `VK-93` trong SPEC, VOCABULARY §4, D-175, thiết kế `assets`; `check_docs.py` khi đóng | Pass |
-| 3 | `python3 .github/scripts/status_page.py && python3 .github/scripts/check_docs.py --skip-tests` | `EPIC-024B` đạt `Readiness: Ready`, exit 0 | `VK-93` trong SPEC, VOCABULARY §4, D-175, thiết kế `assets`; `check_docs.py` khi đóng | Pass |
+| 1 | Kiểm `VK-93` trong `SPEC.md` và `Docs/VOCABULARY/README.md` + chạy `python3 .github/scripts/check_docs.py --diff --skip-tests` | 0 lỗi trùng ID, 0 lỗi liên kết | `VK-93` trong SPEC, VOCABULARY §4, D-177, thiết kế `assets`; `check_docs.py` khi đóng | Pass |
+| 2 | Đối chiếu vị trí `contracts/`, `models/`, `impl/` và test kiến trúc `vidkit` | Hợp lệ theo `VK-43`, `VK-49`, `VK-50` | `VK-93` trong SPEC, VOCABULARY §4, D-177, thiết kế `assets`; `check_docs.py` khi đóng | Pass |
+| 3 | `python3 .github/scripts/status_page.py && python3 .github/scripts/check_docs.py --skip-tests` | `EPIC-024B` đạt `Readiness: Ready`, exit 0 | `VK-93` trong SPEC, VOCABULARY §4, D-177, thiết kế `assets`; `check_docs.py` khi đóng | Pass |
 
 - **Independent review:** Không bắt buộc rà riêng thiết kế trước `B`; toàn bộ `EPIC-024` sẽ được rà soát độc lập `D-070` ở `EPIC-024C`.
 
 ## Notes (written when done)
 - Thiết kế và cài đặt làm trong cùng một phiên theo yêu cầu owner (*"Làm epic ... ko ngại redesign đâu"*), nên `B` không có lần bàn giao riêng.
-- Tên cổng chốt khác đề xuất ban đầu: `ArtifactMatter` ghép từ `AlphaPredictor` và `ForegroundEstimator`, đặt ở `assets` (D-175).
+- Tên cổng chốt khác đề xuất ban đầu: `ArtifactMatter` ghép từ `AlphaPredictor` và `ForegroundEstimator`, đặt ở `assets` (D-177).

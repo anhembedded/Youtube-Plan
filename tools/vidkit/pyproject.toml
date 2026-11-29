@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = ["Pillow"]
 
 [project.optional-dependencies]
-# AI cut-out of museum objects (VK-93, D-174, D-175). Lower bounds are the versions measured on 2026-11-29; model files stay in the user's rembg cache (D-028).
+# AI cut-out of museum objects (VK-93, D-174, D-177). Lower bounds are the versions measured on 2026-11-29; model files stay in the user's rembg cache (D-028).
 matting = ["rembg[cpu]>=2.0.88", "onnxruntime>=1.32", "pymatting>=1.1.16", "numpy>=2.5"]
 
 # Run from this folder: python -m vidkit build ...   and   python run_tests.py

@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Medium — Cài đặt dựa trên hợp đồng `DoR-1..7` đã được `EPIC-025A` khóa sẵn, viết đủ 4 tầng test và bảo đảm tương thích ngược 100% cho `--quality final`.
-**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-175/D-176); đã thực thi.
+**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-177/D-176); đã thực thi.
 **Source:** [EPIC-025](../README.md) & hậu kiểm `VP-022_en`.
 **Risk:** 🟡 — Đụng vào `scaled_project`, `RemotionMotionRenderer` và bộ ghép khung chính `CvFrameBlender`.
 **Size:** L — Sửa `project`, `media`, `qa`, `core` (nếu có fast-path copy), `render_bridge.mjs`, `USAGE.md` và test 4 tầng.

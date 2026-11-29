@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Medium — Cài đặt đúng theo hợp đồng mô-đun và kế hoạch test đã được `EPIC-024A` khóa sẵn.
-**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-175/D-176); đã thực thi.
+**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-177/D-176); đã thực thi.
 **Source:** [EPIC-024](../README.md) & [D-174](../../../../Docs/Decisions/D-174_amn8-pro011-asset-pack-remotion-webgl-fx.md) mục 6.
 **Risk:** 🟡 — Cần giữ đúng ranh giới lazy import `[matting]` và bảo toàn pixel cổ vật.
 **Size:** M — Thêm cổng, adapter, nhóm tùy chọn `pyproject.toml`, lệnh CLI, tài liệu `USAGE.md` và test 4 tầng.
@@ -47,9 +47,9 @@ Xem [EPIC-024A](EPIC-024A_design-artifact-ai-matting.md#12-core-problems-prb-1pr
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Phương án `D-175` và hợp đồng `VK-93` do `EPIC-024A` khóa.
+- **Locked option / approach:** Phương án `D-177` và hợp đồng `VK-93` do `EPIC-024A` khóa.
 - **Rationale:** xem so sánh phương án và số đo trong quyết định bên dưới.
-- **Decision / authority reference:** [D-175](../../../../Docs/Decisions/D-175_vidkit-artifact-cutout-design.md).
+- **Decision / authority reference:** [D-177](../../../../Docs/Decisions/D-177_vidkit-artifact-cutout-design.md).
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |

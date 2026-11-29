@@ -42,5 +42,5 @@
 
 ## Notes (newest first)
 - **2026-11-29** — Khởi tạo `EPIC-024` trực tiếp theo chỉ đạo của Owner (`PRO-012 -> epic luôn`), mở sẵn `EPIC-024A` ở trạng thái `Ready`.
-- **2026-11-29** — `A` và `B` xong; các mục tiêu và giả định đã đổi theo số đo ghi ở D-175/D-176 và ghi chú của `B`. Epic chưa đóng: `C` chưa chạy.
+- **2026-11-29** — `A` và `B` xong; các mục tiêu và giả định đã đổi theo số đo ghi ở D-177/D-176 và ghi chú của `B`. Epic chưa đóng: `C` chưa chạy.
 - **2026-11-29** — `C` rà hai vòng: FAIL, không còn lỗi chặn; chờ owner quyết (xem biên bản trong tác vụ `C`).

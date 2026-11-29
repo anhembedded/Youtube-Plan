@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-11-29)
 **Task type:** Design
 **Reasoning demand:** High — Cần phối hợp sạch giữa `core`/`scene`/`media`/`qa`/`project` để: (1) thêm `--quality preview` làm co cả độ phân giải và `fps` mà không làm sai thời lượng âm thanh hay phá `build-manifest.json`; (2) ngăn tranh chấp Chrome đa luồng + bảo đảm LRU `motion_cache`; (3) cấu hình GPU `gl="angle"` qua DI; và (4) khóa kiểm va chạm nhãn `stop_*` trong `HistoricalMap`.
-**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-175/D-176); đã thực thi.
+**Readiness:** Ready — hợp đồng thiết kế khóa trong cùng phiên (SPEC, D-177/D-176); đã thực thi.
 **Source:** Owner chat ngày `2026-11-29` (*"Vạy ko pahri final thì chỉ cần chất lượng 10 frame/s và 480p là được"*, *"PRO-012 , PRO-013 nên là epic luôn ko cần proposal. với check xem quá trình làm video này có case stydy nào ko, có cần nâng cấp Vidkit gì ko?"*).
 **Risk:** 🟡 — Thay đổi `fps` trong `scaled_project` tác động dây chuyền đến `CumulativeBoundary`, `SequenceFootageClip`, `RemotionMotionRenderer`, `WordSceneAligner` và `ProbeFactsChecker`.
 **Size:** M — Thiết kế 4 mã yêu cầu `VK-94..97`, cập nhật `SPEC.md`/`CONTRACTS.md`/`modules/`/`VOCABULARY §4`, và điền trọn bảng `DoR-1..7` cho `EPIC-025B`.

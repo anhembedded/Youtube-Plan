@@ -9,7 +9,7 @@ from tests.module.architecture.source_tree import PKG, ROOT, py_files
 
 STDLIB = set(sys.stdlib_module_names)
 ALLOWED_THIRD_PARTY = {"PIL", "cv2", "numpy"}  # D-067 (PIL), D-116 (cv2, numpy optional acceleration)
-# D-174 section 6, D-175: the optional [matting] packages, each importable by its one adapter only
+# D-174 section 6, D-177: the optional [matting] packages, each importable by its one adapter only
 ONE_ADAPTER_ONLY = {"rembg": "rembg_alpha_predictor.py", "pymatting": "pymatting_foreground.py"}
 
 

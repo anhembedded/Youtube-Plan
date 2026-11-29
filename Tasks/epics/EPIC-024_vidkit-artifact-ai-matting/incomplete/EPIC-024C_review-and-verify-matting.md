@@ -3,7 +3,7 @@
 **Status:** 🔴 Blocked (2026-11-29) — rà xong hai vòng, kết quả FAIL vì tiêu chí cần owner quyết
 **Task type:** Review
 **Reasoning demand:** High — Kiểm tra độc lập ranh giới kiến trúc `D-069`/`D-070`, thử nghiệm trên ảnh cổ vật thật có bệ kính/quai kín và kiểm tra nguy cơ AI bịa chi tiết.
-**Readiness:** Blocked — owner quyết: 16 golden đỏ và 6 liên kết hỏng (miễn hay sửa), giới hạn của model so với `BP-10`, tên lỗi `MattingUnavailable`, hai danh sách ngoại lệ `VK-41`/`VK-49`, `D-175`.
+**Readiness:** Blocked — owner quyết: 16 golden đỏ và 6 liên kết hỏng (miễn hay sửa), giới hạn của model so với `BP-10`, tên lỗi `MattingUnavailable`, hai danh sách ngoại lệ `VK-41`/`VK-49`, `D-177`.
 **Source:** [EPIC-024](../README.md) & [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md).
 **Risk:** 🟡 — Rủi ro sót lỗi cắt lẹm chi tiết mảnh cổ vật hoặc rò rỉ phụ thuộc AI vào lõi.
 **Size:** S — Rà soát mã độc lập, chạy test khi có và không có `[matting]`, đối chiếu mắt các cutouts xuất ra.
@@ -77,5 +77,5 @@ Người rà là một tác nhân có ngữ cảnh riêng, cùng loại model: �
 ## Resume
 - Last verified: hai vòng rà ngày 2026-11-29; Sau các sửa ngày 2026-11-29: unit 305 OK, module 678 OK (2 bỏ qua), integration 44 OK, regression 46 có 16 lỗi golden giống hệt trên checkout chưa sửa.
 - Unchecked: tiêu chí 2 và 3.
-- Blocker: owner quyết: 16 golden đỏ và 6 liên kết hỏng (miễn hay sửa), giới hạn của model so với `BP-10`, tên lỗi `MattingUnavailable`, hai danh sách ngoại lệ `VK-41`/`VK-49`, `D-175`.
+- Blocker: owner quyết: 16 golden đỏ và 6 liên kết hỏng (miễn hay sửa), giới hạn của model so với `BP-10`, tên lỗi `MattingUnavailable`, hai danh sách ngoại lệ `VK-41`/`VK-49`, `D-177`.
 - Next action: owner trả lời; ghi quyết định, đánh dấu tiêu chí và đóng tác vụ.

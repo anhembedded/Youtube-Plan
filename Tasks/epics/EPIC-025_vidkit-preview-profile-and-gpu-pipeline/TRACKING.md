@@ -43,7 +43,7 @@ gantt
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
 | 2026-11-29 | Scaffold | Khởi tạo `EPIC-025` trực tiếp theo chỉ đạo Owner (`PRO-013 -> epic luôn`) kết hợp nâng cấp `vidkit` từ `VP-022_en`; khóa `EPIC-025A` ở trạng thái `Ready`. |
-| 2026-11-29 | `A`, `B` | Thiết kế lại theo số đo (D-175, D-176), cài đặt và kiểm bốn tầng; `C` chuyển Ready, chưa chạy. |
+| 2026-11-29 | `A`, `B` | Thiết kế lại theo số đo (D-177, D-176), cài đặt và kiểm bốn tầng; `C` chuyển Ready, chưa chạy. |
 | 2026-11-29 | `C` | Rà độc lập hai vòng: FAIL, không còn lỗi chặn; chờ owner. |
 
 ---
