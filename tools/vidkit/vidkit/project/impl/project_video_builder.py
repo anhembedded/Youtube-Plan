@@ -9,6 +9,7 @@ from vidkit.niche import ImageSource
 from vidkit.scene import Scheduler
 
 from ..contracts.map_checker import MapChecker
+from ..contracts.audio_planner import AudioPlanner
 from ..contracts.scene_reader import SceneReader
 from ..contracts.video_builder import VideoBuilder
 from ..models.niche_pack import NichePack
@@ -38,7 +39,8 @@ class ProjectVideoBuilder(VideoBuilder):
                  cameras=None, scheduler: Scheduler | None = None,
                  meter: LevelMeter | None = None, pack: NichePack | None = None,
                  maps: MapChecker | None = None, footage: FootageSource | None = None,
-                 motion_cache: MotionCache | None = None) -> None:
+                 motion_cache: MotionCache | None = None,
+                 audio_planner: AudioPlanner | None = None) -> None:
         self._subtitles, self._voices, self._aligner = subtitles, voices, aligner
         pack_val = pack or NichePack("default")
 
@@ -53,6 +55,8 @@ class ProjectVideoBuilder(VideoBuilder):
             self._scene_builder = ProjectSceneBuilder(images_or_reader, layers_or_scene_builder, transitions_or_audio_planner,
                                                       sampler, blender, cameras, scheduler, pack_val, maps, footage, motion_cache)
             self._audio_planner = ProjectAudioPlanner(meter, pack_val)
+        if audio_planner is not None:
+            self._audio_planner = audio_planner
 
     @property
     def _pack(self) -> NichePack:
@@ -97,4 +101,4 @@ class ProjectVideoBuilder(VideoBuilder):
         video, total_seconds = self._scene_builder.build_scene(spec, project, spans, resolver, cues)
         sound_cues = self._audio_planner.plan_sounds(spec, project, spans, resolver, name)
         loudness = self._audio_planner.plan_loudness(spec)
-        return BuiltVideo(video, sound_cues, project.voice, total_seconds, loudness)
+        return BuiltVideo(video, sound_cues, project.voice, total_seconds, loudness, scene_spans=tuple(spans.values()))

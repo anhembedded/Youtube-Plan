@@ -18,6 +18,7 @@ from vidkit.core import VidkitError
 from ..contracts.commands import CutoutCommand
 from ..models.options import CutoutOptions
 from .console_reporter import ConsoleReporter
+from .output_mode import add_json_argument
 
 __all__ = ["StandardCutoutCommand", "add_cutout_arguments", "run_video_cutout"]
 
@@ -49,6 +50,7 @@ def add_cutout_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--contact-sheet", type=Path, default=None, help="the before and after sheet, a .png (default: contact-sheet.png in --out); it covers every cut-out the report lists")
     parser.add_argument("--background", type=_colour, default=CutoutOptions.background, help="R,G,B of the dark card on the sheet")
     parser.add_argument("--force", action="store_true", help="replace cut-outs that already exist")
+    add_json_argument(parser)
 
 
 class StandardCutoutCommand(CutoutCommand):
@@ -162,20 +164,25 @@ class StandardCutoutCommand(CutoutCommand):
                     self._finish(options, sheet, items, made)
             return 1 if failed else 0
         except (VidkitError, OSError, ValueError) as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
     def _attempt(self, source: Path, options: CutoutOptions, settings: CutoutSettings, items: dict) -> bool:
         target = options.out / f"{source.stem}{SUFFIX}"
         if target.exists() and not options.force:
-            self._reporter.error(f"{target} exists and is kept (use --force to replace it)")
+            msg = f"{target} exists and is kept (use --force to replace it)"
+            self._reporter.error(msg)
+            self._reporter.record_finding("CUTOUT-SKIPPED", "error", msg, file=str(source))
             return False
         try:
             entry = self._one(source, target, settings)
         except MattingUnavailable:
             raise
         except Exception as e:          # a decoder, Pillow's size guard or memory: report this photograph and go on with the others
-            self._reporter.error(f"{source.name}: {type(e).__name__}: {e}")
+            msg = f"{source.name}: {type(e).__name__}: {e}"
+            self._reporter.error(msg)
+            self._reporter.record_finding("CUTOUT-SKIPPED", "error", msg, file=str(source))
             if source.name not in items or "error" in items[source.name]:
                 items[source.name] = {"source": self._stored(source, options.out), "error": str(e)}
             return False
@@ -183,6 +190,7 @@ class StandardCutoutCommand(CutoutCommand):
             del items[other]        # its cut-out has just been replaced, so its row would pair it with another photograph
         items[source.name] = {**entry, "settings": {"model": options.model, "erode_px": options.erode_px, "defringe": options.defringe}}
         self._reporter.info(f"{target.name}: {'; '.join(entry['warnings']) if entry['warnings'] else 'no warning'}")
+        self._reporter.record_output("cutout", target)
         return True
 
     def _finish(self, options: CutoutOptions, sheet: Path, items: dict, made: int) -> None:
@@ -193,10 +201,13 @@ class StandardCutoutCommand(CutoutCommand):
         report = {"model": options.model, "erode_px": options.erode_px, "defringe": options.defringe, "items": items}
         if draws or sheet.exists():
             report["sheet"] = self._stored(sheet, options.out)
-        (options.out / REPORT).write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        report_path = options.out / REPORT
+        report_path.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        self._reporter.record_output("report", report_path)
         if draws:
             self._sheet.write(rows, sheet, options.background)
             self._reporter.info(f"look at every row before using the cut-outs: {sheet}")
+            self._reporter.record_output("sheet", sheet)
 
     def _readable(self, path: Path) -> bool:
         if not path.is_file():
@@ -206,17 +217,19 @@ class StandardCutoutCommand(CutoutCommand):
                 picture.load()
             return True
         except Exception as e:          # an earlier photograph that went bad must not cost this run its report or its sheet
-            self._reporter.error(f"{path.name} is left off the contact sheet: {type(e).__name__}: {e}")
+            msg = f"{path.name} is left off the contact sheet: {type(e).__name__}: {e}"
+            self._reporter.error(msg)
+            self._reporter.record_finding("CUTOUT-SKIPPED", "error", msg, file=str(path))
             return False
 
 
-def run_video_cutout(args: argparse.Namespace) -> int:
+def run_video_cutout(args: argparse.Namespace, reporter=None) -> int:
     """Cut the photographs out and return the exit code.
 
     >>> run_video_cutout.__name__
     'run_video_cutout'
     """
     options = CutoutOptions(tuple(args.inputs), args.out, args.model, args.erode, not args.no_defringe, args.crop_margin, args.contact_sheet, args.background, args.force)
-    reporter = ConsoleReporter()
-    matter = StandardArtifactMatter(RembgAlphaPredictor(options.model, reporter), PymattingForegroundEstimator() if options.defringe else None)
-    return StandardCutoutCommand(matter, PillowCutoutSheet(), reporter).run(options)
+    active = reporter or ConsoleReporter()
+    matter = StandardArtifactMatter(RembgAlphaPredictor(options.model, active), PymattingForegroundEstimator() if options.defringe else None)
+    return StandardCutoutCommand(matter, PillowCutoutSheet(), active).run(options)

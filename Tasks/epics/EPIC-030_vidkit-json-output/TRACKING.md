@@ -1,7 +1,7 @@
 # EPIC-030 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🔵 Planned
+- **Status:** ✅ Done (2026-11-29)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -20,11 +20,11 @@ gantt
     Thiet ke va ra thiet ke               :done,    s1, 2026-11-29, 1d
 
     section Work
-    EPIC-030A Khung JSON, check, new              :         a, after s1, 2d
-    EPIC-030B JSON cho build, scene, make         :         b, after a, 2d
-    EPIC-030C JSON cho review, frame, pacing, cutout, subtitles:         c, after a, 2d
-    EPIC-030D Ra doc lap A den C                  :         d, after b c, 1d
-    Dong epic                             :milestone, m1, after d, 0d
+    EPIC-030A Khung JSON, check, new              :done,    a, 2026-11-29, 1d
+    EPIC-030B JSON cho build, scene, make         :done,    b, 2026-11-29, 1d
+    EPIC-030C JSON cho review, frame, pacing, cutout, subtitles:done,    c, 2026-11-29, 1d
+    EPIC-030D Ra doc lap A den C                  :done,    d, 2026-11-29, 1d
+    Dong epic                             :milestone, m1, 2026-11-29, 0d
 ```
 
 ---
@@ -33,10 +33,10 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-030A](incomplete/EPIC-030A_json-envelope-check-and-new.md) | Khung JSON, `video-check`, `video-new` | `main` / không PR | 🟡 | 🔵 Planned | — |
-| [EPIC-030B](incomplete/EPIC-030B_json-build-scene-make.md) | `video-build`, `video-scene`, `video-make` | `main` / không PR | 🟡 | 🔵 Planned | — |
-| [EPIC-030C](incomplete/EPIC-030C_json-review-frame-pacing-cutout-subtitles.md) | `video-review`, `video-frame`, `video-pacing`, `video-cutout`, `video-subtitles` | `main` / không PR | 🟢 | 🔵 Planned | — |
-| [EPIC-030D](incomplete/EPIC-030D_review-a-to-c.md) | Rà độc lập A đến C | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-030A](completed/EPIC-030A_json-envelope-check-and-new.md) | Khung JSON, `video-check`, `video-new` | `main` / không PR | 🟡 | ✅ Done | 2026-11-29 |
+| [EPIC-030B](completed/EPIC-030B_json-build-scene-make.md) | `video-build`, `video-scene`, `video-make` | `main` / không PR | 🟡 | ✅ Done | 2026-11-29 |
+| [EPIC-030C](completed/EPIC-030C_json-review-frame-pacing-cutout-subtitles.md) | `video-review`, `video-frame`, `video-pacing`, `video-cutout`, `video-subtitles` | `main` / không PR | 🟢 | ✅ Done | 2026-11-29 |
+| [EPIC-030D](completed/EPIC-030D_review-a-to-c.md) | Rà độc lập A đến C | `main` / không PR | 🟡 | ✅ Done | 2026-11-29 |
 
 ---
 

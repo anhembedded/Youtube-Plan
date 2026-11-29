@@ -167,7 +167,10 @@ class JsonNichePackLoader(NichePackLoader):
                   (pack.assets.max_image_bytes is None or pack.assets.max_image_bytes > 0, "assets.max_image_bytes", "above 0"),
                   (pack.join.seconds >= 0, "join.seconds", "0 or more"), (pack.bed_below_db[0] <= pack.bed_below_db[1], "bed_below_db", "two numbers from lowest to highest"),
                   (pack.bed_below_db[0] <= pack.bed_default_db <= pack.bed_below_db[1], "bed_default_db", f"between {pack.bed_below_db[0]:g} and {pack.bed_below_db[1]:g} dB"),
-                  (pack.script.column >= 0, "script.column", "0 or more"), (pack.pacing.longest_speech > 0 and pack.pacing.run_break > 0, "pacing.longest_speech and pacing.run_break", "above 0"), (pack.voice.min_pause > 0, "voice.min_pause", "above 0"))
+                  (pack.script.column >= 0, "script.column", "0 or more"),
+                  (pack.pacing.longest_speech > 0 and pack.pacing.run_break > 0, "pacing.longest_speech and pacing.run_break", "above 0"),
+                  (pack.pacing.syllables_per_second > 0 and pack.pacing.lead >= 0 and pack.pacing.scene_gap >= 0, "pacing.syllables_per_second, pacing.lead and pacing.scene_gap", "above 0 (rate) and 0 or more"),
+                  (pack.voice.min_pause > 0, "voice.min_pause", "above 0"))
         for ok, key, wanted in checks:
             if not ok:
                 raise VidkitError(f"`{key}` must be {wanted}", file=str(file), fix=f"change `{key}` in the pack")

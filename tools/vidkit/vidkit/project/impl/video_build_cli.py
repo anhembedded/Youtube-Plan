@@ -7,7 +7,7 @@ from dataclasses import replace
 from pathlib import Path
 
 from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
-from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
+from vidkit.audio import MarkdownPauseMarkReader, MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
 from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
@@ -23,6 +23,7 @@ from ..models.options import BuildOptions
 from ..models.render_profile import MotionSettings
 from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
+from .output_mode import add_json_argument
 from .render_adapters import (
     add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_blender, make_sampler, motion_settings,
     render_profile, resolve_gl, scaled_project,
@@ -36,7 +37,7 @@ from .project_video_builder import ProjectVideoBuilder
 from .repo_root import find_repo_root
 from .transition_factories import standard_transition_registry
 
-__all__ = ["StandardBuildCommand", "add_build_arguments", "compose_video", "lint_rules", "load_pack", "run_video_build"]
+__all__ = ["StandardBuildCommand", "add_build_arguments", "compose_video", "lint_rules", "load_pack", "run_video_build", "script_readers"]
 
 def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     """Options of `video-build`.
@@ -54,6 +55,7 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux onto the existing MP4 without re-rendering video frames")
+    add_json_argument(parser)
 
 
 def _map_source(project) -> CachedNaturalEarthSource:
@@ -70,7 +72,7 @@ def _map_source(project) -> CachedNaturalEarthSource:
     return CachedNaturalEarthSource(search_dirs=dirs)
 
 
-def _motion_cache(project, motion: MotionSettings, quality: str) -> MotionCache | None:
+def _motion_cache(project, motion: MotionSettings, quality: str, reporter=None) -> MotionCache | None:
     proj_dir = Path(project.folder)
     try:
         repo = find_repo_root(proj_dir)
@@ -80,22 +82,34 @@ def _motion_cache(project, motion: MotionSettings, quality: str) -> MotionCache 
     cache = ContentAddressedMotionCache(folder, RemotionMotionRenderer(root, gl=gl))
     if gl == "null":
         return cache
-    return FallbackMotionCache(cache, ContentAddressedMotionCache(folder, RemotionMotionRenderer(root, gl="null")), ConsoleReporter())
+    return FallbackMotionCache(cache, ContentAddressedMotionCache(folder, RemotionMotionRenderer(root, gl="null")), reporter or ConsoleReporter())
 
 
-def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None):
+def script_readers(pack) -> tuple[MarkdownScriptVoiceReader, MarkdownPauseMarkReader]:
+    """Build matching voice and pause-mark readers from `pack.script` (D-180).
+
+    >>> script_readers.__name__
+    'script_readers'
+    """
+    s = pack.script
+    return MarkdownScriptVoiceReader(s.heading, s.name_pattern, s.column), MarkdownPauseMarkReader(s.heading, s.name_pattern, s.column)
+
+
+def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None, reporter=None, subtitles=None, audio_planner=None):
     """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
     a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
 
     >>> compose_video.__name__
     'compose_video'
     """
-    cache = _motion_cache(project, motion or MotionSettings(), quality)
-    ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), ConsoleReporter(), PillowTextRenderer(), PillowCanvasFactory())
-    builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), SrtReader(), MarkdownScriptVoiceReader(pack.script.heading, pack.script.name_pattern, pack.script.column),
+    rep = reporter or ConsoleReporter()
+    cache = _motion_cache(project, motion or MotionSettings(), quality, reporter=rep)
+    ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), rep, PillowTextRenderer(), PillowCanvasFactory())
+    voices, _ = script_readers(pack)
+    builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), subtitles or SrtReader(), voices,
                                   WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
-                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache)
+                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache, audio_planner=audio_planner)
     return replace(builder.build(project), motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx))
 
 
@@ -184,7 +198,7 @@ class StandardBuildCommand(BuildCommand):
         self._preparer.prepare(built, self._cache_limit(options))
         self._reporter.info(f"phase motion render: {watch.seconds() - t3:.2f} s")
         t3 = watch.seconds()
-        encoder = make_encoder(options, encode_profile(options.quality))
+        encoder = make_encoder(options, encode_profile(options.quality), reporter=self._reporter)
         renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
         renderer_inst.render(built.scene, ctx, encoder, track, video)
         self._reporter.info(f"phase render and encode: {watch.seconds() - t3:.2f} s")
@@ -199,13 +213,14 @@ class StandardBuildCommand(BuildCommand):
             project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
-            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion)
+            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter)
             self._reporter.info(f"phase scene build: {watch.seconds() - t0:.2f} s")
             t1 = watch.seconds()
             findings = linter.run(built.scene)
             self._reporter.info(f"phase lint: {watch.seconds() - t1:.2f} s")
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
+                self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
             if options.lint_only or any(f.severity == "error" for f in findings):
                 return 1 if any(f.severity == "error" for f in findings) else 0
             out = project.output
@@ -219,7 +234,8 @@ class StandardBuildCommand(BuildCommand):
             self._render_or_remux(options, built, ctx, video, track, watch)
             return self._check_output(video, built.scene.composition, watch.seconds(), t_start, watch)
         except (VidkitError, OSError) as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
     def _check_output(self, video: Path, comp, t4: float, t_start: float, watch: MonotonicStopwatch) -> int:
@@ -228,10 +244,13 @@ class StandardBuildCommand(BuildCommand):
         self._reporter.info(f"video-build total: {watch.seconds() - t_start:.2f} s")
         msg = f"{video}: {'matches its composition' if not problems else '; '.join(p.message for p in problems)}"
         self._reporter.info(msg)
+        self._reporter.record_output("video", video)
+        for p in problems:
+            self._reporter.record_finding(getattr(p, "code", "CHECK"), p.severity, p.message, getattr(p, "scene", None), getattr(p, "second", None), str(video))
         return 1 if any(p.severity == "error" for p in problems) else 0
 
 
-def run_video_build(args: argparse.Namespace, workers: int | None = None) -> int:
+def run_video_build(args: argparse.Namespace, workers: int | None = None, reporter=None) -> int:
     """Build the video of the project, lint it, render it with its sound and check the file; return the exit code.
 
     >>> run_video_build.__name__
@@ -252,4 +271,4 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None) -> int
         motion=motion_settings(args),
         audio_only=getattr(args, "audio_only", False),
     )
-    return CommandWiring.create(repo_root=repo).build_command(workers=opts.workers).run(opts)
+    return CommandWiring.create(repo_root=repo, reporter=reporter or ConsoleReporter()).build_command(workers=opts.workers).run(opts)

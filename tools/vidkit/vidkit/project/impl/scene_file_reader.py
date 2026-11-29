@@ -10,6 +10,7 @@ from typing import Any
 from vidkit.core import Reporter, VidkitError
 
 from ..contracts.scene_reader import SceneReader
+from ..models import scene_keys
 from ..models.scene_model import (
     BaseLayerSpec, BracketLayerSpec, CameraKeySpec, CameraSpec, CardLayerSpec,
     Diagnostic, FootageLayerSpec, GridLayerSpec, JoinSpec,
@@ -21,6 +22,8 @@ from ..models.scene_model import (
 from ..models.caption_layer_specs import DatelineLayerSpec, EndCardLayerSpec, MiniMapLayerSpec, ObjectCaptionLayerSpec, SourceTagLayerSpec
 from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightLayerSpec
 from .scene_file_guard import localize
+from .scene_includes import resolve_includes
+from .scene_key_checker import check_keys, check_kinds
 
 __all__ = ["SceneFileReader", "parse_layer_spec"]
 
@@ -32,42 +35,19 @@ def parse_layer_spec(s: dict) -> BaseLayerSpec:
     span = tuple(s["span"]) if "span" in s else None
     return SceneFileReader()._build_layer_spec(fx, s, source, span)
 
-TOP_KEYS = (
-    "$schema_version", "version", "tail", "lang", "phrases", "pictures", "clips", "motions",
-    "scenes", "join", "loudness", "sound_levels", "voice_mean_db", "music_below_db", "source_size", "picture_tones",
-)
+def top_keys() -> tuple[str, ...]:
+    """Return top-level key names from the key catalogue."""
+    return tuple(k.name for k in scene_keys.TOP_KEYS)
 
-COMMON_LAYER_FIELDS = ("fx", "source", "span", "source_y", "source_column")
 
-FX_FIELDS = (
-    ("FX-01", ("picture", "dz", "max_zoom", "backdrop", "transparent")),
-    ("FX-02", ("camera", "picture", "backdrop", "transparent")),
-    ("FX-03", ("camera", "box", "dim")),
-    ("FX-04", ("camera", "box", "label", "horizontal")),
-    ("FX-05", ("picture", "camera", "box", "to_box", "size", "anchor", "zoom_in", "edge", "room")),
-    ("FX-06", ("pictures", "boxes", "real_widths", "labels", "slide", "push", "margin", "layout", "marks", "sources", "label_gap", "reveal_under", "fade_out")),
-    ("FX-07", ("lines", "card", "camera", "box", "backdrop", "opacity", "emphasis", "panel", "column")),
-    ("FX-08", ("map", "routes", "stops", "camera", "points", "draw_seconds", "style", "window", "places", "rivers", "border_policy", "fig", "title", "subtitle", "footer", "map_box",
-               "route_label", "push", "zoom_from", "route_span", "relief", "tracks", "zones", "fill", "descend_from", "label_scale", "subtitle_top", "look", "tilt", "border_colour", "border_width",
-               "regions", "region_datasets", "region_styles", "region_name_prop", "land_dataset", "border_dataset", "legend")),
-    ("FX-09", ("question", "options", "answer", "lines", "opacity", "emphasis", "panel", "column")),
-    ("FX-10", ("lines", "card", "camera", "box", "opacity", "emphasis", "panel", "column")),
-    ("FX-15", ("entries", "figure", "style", "start_year", "end_year", "title", "fig", "subtitle", "footer", "events", "dimensions", "silences", "break", "scale_break", "major_step", "minor_step", "y", "ruler", "cursor", "orientation")),
-    ("FX-16", ("pictures", "cells", "boxes", "labels", "camera")),
-    ("FX-17", ("clip", "mode", "from", "speed", "fade", "push", "grain", "vignette", "fit", "focus", "seed", "crop", "box", "rect", "border", "transparent", "map")),
-    ("FX-18", ("picture", "camera", "tracks")),
-    ("FX-19", ("category", "text", "country", "badge", "y", "x", "size")),
-    ("FX-20", ("text", "y", "x", "size", "align")),
-    ("FX-21", ("title", "eyebrow", "subtitle", "fields", "museum", "credit", "promise", "follow", "bottom")),
-    ("FX-22", ("name", "lines", "top", "at", "align", "size")),
-    ("FX-23", ("camera", "picture", "labels", "view", "width", "top", "align")),
-    ("FX-24", ("camera", "marks", "dim", "edge")),
-    ("FX-25", ("bursts", "peak", "decay", "center", "colour", "edge", "horizon", "spots", "salvo", "size", "label")),
-    ("FX-26", ("darken", "desaturate", "tint", "tint_strength", "edge")),
-    ("FX-27", ("center", "rings", "period", "max_radius", "colour", "peak", "width", "edge")),
-    ("FX-28", ("total", "lit", "first", "step", "box", "colour", "gap", "grow", "edge")),
-    ("FX-29", ("eyebrow", "title", "subtitle", "x", "y", "size", "edge")),
-)
+def common_layer_fields() -> tuple[str, ...]:
+    """Return common layer key names from the key catalogue."""
+    return tuple(k.name for k in scene_keys.COMMON_LAYER_KEYS)
+
+
+def fx_fields() -> tuple[tuple[str, tuple[str, ...]], ...]:
+    """Return `(fx_code, key_names)` pairs from the key catalogue."""
+    return tuple((fx, tuple(k.name for k in keys)) for fx, keys in scene_keys.FX_KEYS)
 
 
 class SceneFileReader(SceneReader):
@@ -83,68 +63,89 @@ class SceneFileReader(SceneReader):
             raise VidkitError(f"the scene file is not valid JSON: {e.msg} at line {e.lineno}",
                               file=str(path), fix="fix the syntax of scenes.json") from e
 
-        data = localize(raw, lang, str(path))
+        raw, origins = resolve_includes(raw, path)
+        raw_scenes = raw.get("scenes", [])
+        top_only = {k: v for k, v in raw.items() if k != "scenes"}
+        data = localize(top_only, lang, str(path))
+        if isinstance(raw_scenes, list):
+            data["scenes"] = [
+                localize({"scenes": [sc]}, lang, str(origins[i] if i < len(origins) else path))["scenes"][0]
+                if isinstance(sc, dict) else sc
+                for i, sc in enumerate(raw_scenes)
+            ]
+        else:
+            data["scenes"] = raw_scenes
         diagnostics: list[Diagnostic] = []
-        spec = self._parse_and_validate(data, str(path), diagnostics)
+        spec = self._parse_and_validate(data, str(path), diagnostics, origins)
         self._report_diagnostics(diagnostics, reporter, str(path))
         return spec
 
-    def _parse_and_validate(self, data: dict, file: str, diags: list[Diagnostic]) -> SceneFileSpec:
-        self._check_unknown_keys(data, set(TOP_KEYS), file, None, None, diags)
+    def _parse_and_validate(self, data: dict, file: str, diags: list[Diagnostic], origins: tuple[Path, ...] = ()) -> SceneFileSpec:
+        check_keys(data, scene_keys.TOP_KEYS, file, None, None, diags)
+        top_ok = check_kinds(data, scene_keys.TOP_KEYS, file, None, None, diags)
         if "pictures" not in data:
             diags.append(Diagnostic("error", file, None, None, "pictures", "the scene file has no 'pictures' table", "write 'pictures': {'VA-01': 'file.png', ...}"))
 
-        version = int(data.get("version", data.get("$schema_version", 1)))
-        tail = float(data.get("tail", 0.0))
+        version = int(data.get("version", data.get("$schema_version", data.get("schema", 1)))) if top_ok else 1
+        tail = float(data.get("tail", 0.0)) if top_ok else 0.0
         lang = data.get("lang")
         phrases = data.get("phrases", {})
-        pictures = dict(data.get("pictures", {}))
-        clips = dict(data.get("clips", {}))
+        pictures = dict(data.get("pictures", {})) if isinstance(data.get("pictures", {}), dict) else {}
+        clips = dict(data.get("clips", {})) if isinstance(data.get("clips", {}), dict) else {}
 
-        scenes = tuple(self._parse_scene(s, k, file, diags) for k, s in enumerate(data.get("scenes", [])))
+        scenes = tuple(self._parse_scene(s, k, str(origins[k] if k < len(origins) else file), diags) for k, s in enumerate(data.get("scenes", [])) if isinstance(s, dict)) if top_ok else ()
         join = self._parse_join(data.get("join"), file, diags)
         loudness = self._parse_loudness(data.get("loudness"), file, diags)
         levels = self._parse_sound_levels(data.get("sound_levels", {}), file, diags)
-        voice_db = float(data["voice_mean_db"]) if "voice_mean_db" in data else None
-        music_db = float(data["music_below_db"]) if "music_below_db" in data else None
-        source_size = int(data["source_size"]) if "source_size" in data else None
+        voice_db = float(data["voice_mean_db"]) if top_ok and "voice_mean_db" in data else None
+        music_db = float(data["music_below_db"]) if top_ok and "music_below_db" in data else None
+        source_size = int(data["source_size"]) if top_ok and "source_size" in data else None
 
-        tones = dict(data.get("picture_tones", {}))
-        motions = dict(data.get("motions", {}))
+        tones = dict(data.get("picture_tones", {})) if isinstance(data.get("picture_tones", {}), dict) else {}
+        motions = dict(data.get("motions", {})) if isinstance(data.get("motions", {}), dict) else {}
         return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size, tones, motions)
 
     def _parse_scene(self, s: dict, idx: int, file: str, diags: list[Diagnostic]) -> SceneSpec:
         name = str(s.get("name", f"scene_{idx}"))
+        check_keys(s, scene_keys.SCENE_KEYS, file, name, None, diags)
+        ok = check_kinds(s, scene_keys.SCENE_KEYS, file, name, None, diags)
         source = str(s.get("source", ""))
         cameras = {k: self._parse_camera(k, v, name, file, diags) for k, v in s.get("cameras", {}).items()}
         layers = tuple(self._parse_layer(layer, k, name, file, diags) for k, layer in enumerate(s.get("layers", [])))
         title = self._parse_title(s.get("title"), name, file, diags)
         subtitles = bool(s.get("subtitles", True))
-        sub_override = self._parse_sub_override(s.get("subtitle"))
+        sub_override = self._parse_sub_override(s.get("subtitle"), name, file, diags)
         sfx = tuple(self._parse_sfx(item, k, name, file, diags) for k, item in enumerate(s.get("sfx", [])))
         music = tuple(self._parse_music(s.get("music"), name, file, diags))
-        sy = float(s["source_y"]) if "source_y" in s else None
+        sy = float(s["source_y"]) if ok and "source_y" in s else None
         return SceneSpec(name, source, cameras, layers, title, subtitles, sub_override, sfx, music, sy, s.get("source_column"))
 
     def _parse_camera(self, name: str, spec: dict, scene: str, file: str, diags: list[Diagnostic]) -> CameraSpec:
+        check_keys(spec, scene_keys.CAMERA_KEYS, file, scene, None, diags)
+        ok = check_kinds(spec, scene_keys.CAMERA_KEYS, file, scene, None, diags)
         picture = str(spec.get("picture", ""))
         if not picture:
             diags.append(Diagnostic("error", file, scene, None, "picture", f"camera {name!r} has no picture", "add 'picture': 'VA-xx'"))
-        keys = tuple(CameraKeySpec(k["t"], float(k["x"]), float(k["y"]), float(k["w"])) for k in spec.get("keys", []))
+        keys = []
+        for k in spec.get("keys", []):
+            check_keys(k, scene_keys.CAMERA_KEY_KEYS, file, scene, None, diags)
+            if check_kinds(k, scene_keys.CAMERA_KEY_KEYS, file, scene, None, diags):
+                keys.append(CameraKeySpec(k["t"], float(k["x"]), float(k["y"]), float(k["w"])))
         ease = spec.get("ease", "smooth")
-        through = float(spec.get("through", 0.0))
-        return CameraSpec(name, picture, keys, ease, through)
+        through = float(spec.get("through", 0.0)) if ok else 0.0
+        return CameraSpec(name, picture, tuple(keys), ease, through)
 
     def _parse_layer(self, spec: dict, idx: int, scene: str, file: str, diags: list[Diagnostic]) -> BaseLayerSpec:
         fx = spec.get("fx", "")
         if not fx:
             diags.append(Diagnostic("error", file, scene, idx, "fx", "layer entry missing 'fx'", "add 'fx': 'FX-xx'"))
             return BaseLayerSpec("unknown")
-        fx_map = dict(FX_FIELDS)
-        allowed = set(COMMON_LAYER_FIELDS) | set(fx_map.get(fx, ()))
-        self._check_unknown_keys(spec, allowed, file, scene, idx, diags)
+        allowed = scene_keys.COMMON_LAYER_KEYS + scene_keys.fx_keys(fx)
+        check_keys(spec, allowed, file, scene, idx, diags)
         source = spec.get("source")
         span = tuple(spec["span"]) if "span" in spec else None
+        if not check_kinds(spec, allowed, file, scene, idx, diags):
+            return BaseLayerSpec(fx, source, span)
         return self._build_layer_spec(fx, spec, source, span)
 
     def _build_layer_spec(self, fx: str, s: dict, source: str | None, span: tuple | None) -> BaseLayerSpec:
@@ -257,32 +258,35 @@ class SceneFileReader(SceneReader):
             return ArtilleryFlashLayerSpec(fx, source, span, extra, tuple(s.get("bursts", ())), float(s.get("peak", 0.55)), float(s.get("decay", 0.45)), ctr, col, float(s.get("edge", 0.1)))
         return BaseLayerSpec(fx, source, span, extra)
 
-    def _check_unknown_keys(self, data: dict, allowed: set[str], file: str, scene: str | None, idx: int | None, diags: list[Diagnostic]) -> None:
-        for k in data:
-            if k not in allowed:
-                matches = difflib.get_close_matches(k, allowed, n=1, cutoff=0.6)
-                fix = f"did you mean '{matches[0]}'?" if matches else f"allowed keys: {', '.join(sorted(allowed))}"
-                diags.append(Diagnostic("warning", file, scene, idx, k, f"unknown key {k!r}", fix))
-
     def _box(self, val) -> tuple[float, float, float, float]:
         return tuple(float(v) for v in val)
 
     def _parse_title(self, spec: dict | None, scene: str, file: str, diags: list[Diagnostic]) -> TitleSpec | None:
         if not spec:
             return None
-        return TitleSpec(str(spec.get("text", "")), spec.get("at", 0.0), spec.get("until"), int(spec.get("size", 64)))
+        check_keys(spec, scene_keys.TITLE_KEYS, file, scene, None, diags)
+        ok = check_kinds(spec, scene_keys.TITLE_KEYS, file, scene, None, diags)
+        return TitleSpec(str(spec.get("text", "")), spec.get("at", 0.0), spec.get("until"), int(spec.get("size", 64)) if ok else 64)
 
-    def _parse_sub_override(self, spec: dict | None) -> SubtitleOverrideSpec | None:
+    def _parse_sub_override(self, spec: dict | None, scene: str = "", file: str = "", diags: list[Diagnostic] | None = None) -> SubtitleOverrideSpec | None:
         if not spec:
             return None
-        sz = int(spec["size"]) if "size" in spec else None
-        bt = float(spec["bottom"]) if "bottom" in spec else None
-        ed = float(spec["edge"]) if "edge" in spec else None
-        hl = bool(spec["highlight"]) if "highlight" in spec else None
+        ok = True
+        if diags is not None:
+            check_keys(spec, scene_keys.SUBTITLE_KEYS, file, scene, None, diags)
+            ok = check_kinds(spec, scene_keys.SUBTITLE_KEYS, file, scene, None, diags)
+        sz = int(spec["size"]) if ok and "size" in spec else None
+        bt = float(spec["bottom"]) if ok and "bottom" in spec else None
+        ed = float(spec["edge"]) if ok and "edge" in spec else None
+        hl = bool(spec["highlight"]) if ok and "highlight" in spec else None
         return SubtitleOverrideSpec(sz, bt, ed, hl)
 
     def _parse_sfx(self, sfx: dict, idx: int, scene: str, file: str, diags: list[Diagnostic]) -> SfxSpec:
+        check_keys(sfx, scene_keys.SFX_KEYS, file, scene, idx, diags)
+        ok = check_kinds(sfx, scene_keys.SFX_KEYS, file, scene, idx, diags)
         sid = str(sfx.get("id", ""))
+        if not ok:
+            return SfxSpec(sid, sfx.get("at", 0.0), sfx.get("until"), None, False, (0.0, 0.0))
         fade = (float(sfx["fade"][0]), float(sfx["fade"][1])) if isinstance(sfx.get("fade"), (list, tuple)) else (float(sfx.get("fade", 0.0)), float(sfx.get("fade", 0.0)))
         sec = float(sfx["seconds"]) if "seconds" in sfx else None
         return SfxSpec(sid, sfx.get("at", 0.0), sfx.get("until"), sec, bool(sfx.get("loop", False)), fade)
@@ -293,6 +297,10 @@ class SceneFileReader(SceneReader):
         items = spec if isinstance(spec, list) else [spec]
         out: list[SceneMusicSpec] = []
         for m in items:
+            check_keys(m, scene_keys.MUSIC_KEYS, file, scene, None, diags)
+            if not check_kinds(m, scene_keys.MUSIC_KEYS, file, scene, None, diags):
+                out.append(SceneMusicSpec(str(m.get("id", "")), None, m.get("from", 0.0), m.get("until", "end"), (1.5, 1.5), False))
+                continue
             fade = (float(m["fade"][0]), float(m["fade"][1])) if isinstance(m.get("fade"), (list, tuple)) else (float(m.get("fade", 1.5)), float(m.get("fade", 1.5)))
             below = float(m["below_db"]) if "below_db" in m else None
             out.append(SceneMusicSpec(str(m.get("id", "")), below, m.get("from", 0.0), m.get("until", "end"), fade, bool(m.get("continue", False))))
@@ -331,7 +339,9 @@ class SceneFileReader(SceneReader):
         if errors:
             lines = []
             for d in errors:
-                loc = d.scene or file
+                loc = d.scene or d.file
+                if d.file != file:
+                    loc = f"{d.file}: {loc}"
                 if d.entry_index is not None:
                     loc = f"{loc}[layer {d.entry_index}]"
                 if d.key:

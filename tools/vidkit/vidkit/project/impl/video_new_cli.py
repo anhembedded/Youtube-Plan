@@ -10,7 +10,9 @@ from vidkit.core import VidkitError
 from ..contracts.commands import NewCommand
 from ..models.options import NewOptions
 from ..models.scaffold import ScaffoldRequest
+from .console_reporter import ConsoleReporter
 from .file_project_scaffolder import FileProjectScaffolder
+from .output_mode import add_json_argument
 from .repo_root import find_repo_root
 
 __all__ = ["StandardNewCommand", "add_new_arguments", "run_video_new"]
@@ -32,6 +34,7 @@ def add_new_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--subtitles", default=None, help="the subtitle file, from the video folder (default: by convention)")
     parser.add_argument("--like", type=Path, default=None, help="a project folder to share its scenes.json with: this project is a second language of the same video")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
+    add_json_argument(parser)
 
 
 class StandardNewCommand(NewCommand):
@@ -53,14 +56,16 @@ class StandardNewCommand(NewCommand):
             made = self._scaffolder_factory(repo).create(request)
             for path in made:
                 self._reporter.info(f"made {path}")
+                self._reporter.record_output("project", path)
             self._reporter.info(f"next: write the inputs it names, then `python3 -m vidkit video-check {made[0].parent}`; guide: tools/vidkit/docs/TUTORIAL.md")
             return 0
         except (VidkitError, OSError) as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
 
-def run_video_new(args: argparse.Namespace) -> int:
+def run_video_new(args: argparse.Namespace, reporter=None) -> int:
     """Make `produce/VP-nnn_<lang>/` with its files and say what to do next.
 
     >>> run_video_new.__name__
@@ -80,4 +85,4 @@ def run_video_new(args: argparse.Namespace) -> int:
         like=getattr(args, "like", None),
         repo=getattr(args, "repo", None),
     )
-    return CommandWiring.create(repo_root=opts.repo).new_command().run(opts)
+    return CommandWiring.create(repo_root=opts.repo, reporter=reporter or ConsoleReporter()).new_command().run(opts)

@@ -12,6 +12,7 @@ from vidkit.qa import CheckRow, Finding, Levels
 from ..contracts.clock import Clock
 from ..contracts.manifest import BuildManifest
 from ..models.video_project import VideoProject
+from .scene_includes import include_files
 
 __all__ = ["JsonBuildManifest"]
 
@@ -52,6 +53,23 @@ class JsonBuildManifest(BuildManifest):
         with open(path, "rb") as f:
             return hashlib.file_digest(f, "sha256").hexdigest()[:12]
 
+    def scenes_digest(self, main: Path) -> str:
+        """Hash `scenes.json` plus any included child files (D-178 §3.4); equals `_hash(main)` when there are no includes."""
+        children = include_files(main)
+        if not children:
+            return self._hash(main)
+        h = hashlib.sha256(Path(main).read_bytes().replace(b"\r\n", b"\n"))
+        for rel, child in children:
+            h.update(b"\0" + rel.encode("utf-8") + b"\0")
+            try:
+                h.update(child.read_bytes().replace(b"\r\n", b"\n"))
+            except OSError:
+                h.update(b"MISSING")
+        return h.hexdigest()[:12]
+
+    def _input_hash(self, name: str, path: Path) -> str:
+        return self.scenes_digest(path) if name == "scenes" else self._hash(path)
+
     @staticmethod
     def _posix(text: object) -> str:
         """A path written on Windows with backslashes, read as the same path with `/`."""
@@ -69,7 +87,7 @@ class JsonBuildManifest(BuildManifest):
             raise VidkitError("the video to describe does not exist", file=str(video), fix="build the video before writing its manifest")
         data = Path(video).read_bytes()
         doc = {"schema": self.SCHEMA, "project": project.id, "name": project.name, "lang": project.lang, "built_at": self._clock.now_iso(),
-               "inputs": {name: {"file": self._relative(path), "sha256_12": self._hash(path)} for name, path in self._required(project).items()},
+               "inputs": {name: {"file": self._relative(path), "sha256_12": self._input_hash(name, path)} for name, path in self._required(project).items()},
                "output": {"file_name": Path(video).name, "kept_in_repo": False, "size_bytes": len(data), "duration_s": round(facts.duration, 3),
                           "integrated_lufs": levels.integrated, "true_peak_db": levels.peak, "sha256_12": hashlib.sha256(data).hexdigest()[:12]},
                "checks": {"flag": [r.id for r in rows if r.verdict == "FLAG"], "review": [r.id for r in rows if r.verdict == "REVIEW"]}}
@@ -98,7 +116,7 @@ class JsonBuildManifest(BuildManifest):
             current = now.get(name)
             if current is None:
                 found.append(Finding("MANIFEST-STALE", f"the {name} the video was built from ({self._posix(entry.get('file', ''))}) is missing now", project.name, None, file=str(path)))
-            elif self._hash(current) != entry.get("sha256_12"):
+            elif self._input_hash(name, current) != entry.get("sha256_12"):
                 found.append(Finding("MANIFEST-STALE", f"the {name} changed after the build ({self._relative(current)}): build and review the video again (video-make)", project.name, None, file=str(current)))
         flags = doc.get("checks", {}).get("flag", []) if isinstance(doc.get("checks"), dict) else []
         if flags:

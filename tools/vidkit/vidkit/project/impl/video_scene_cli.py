@@ -16,6 +16,7 @@ from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .output_mode import add_json_argument
 from .render_adapters import (
     add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_sampler, motion_settings, render_profile,
     scaled_project,
@@ -43,6 +44,7 @@ def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--out", type=Path, default=None, help="folder for the clips (default: build/scenes in the project)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
+    add_json_argument(parser)
 
 
 def slices_of(video, wanted: list[str]) -> list[tuple[str, int, int]]:
@@ -94,10 +96,11 @@ class StandardSceneCommand(SceneCommand):
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
-            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion)
+            built, ctx, linter = compose_video(project, pack, accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter)
             findings = linter.run(built.scene)
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
+                self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
             if any(f.severity == "error" for f in findings):
                 return 1
             fps = built.scene.composition.fps
@@ -105,7 +108,7 @@ class StandardSceneCommand(SceneCommand):
             out = options.out or project.output / "scenes"
             out.mkdir(parents=True, exist_ok=True)
             mix = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
-            encoder = make_encoder(options, encode_profile(options.quality))
+            encoder = make_encoder(options, encode_profile(options.quality), reporter=self._reporter)
             renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
             windows = tuple((first / fps, (first + frames) / fps) for _, first, frames in wanted)
             self._preparer.prepare(built, None, windows)
@@ -114,13 +117,15 @@ class StandardSceneCommand(SceneCommand):
                 clip = out / f"{project.name}_{name}{suffix}.mp4"
                 renderer_inst.render(SceneSlice(built.scene, first, frames, f"{project.name} {name}"), ctx, encoder, sound, clip)
                 self._reporter.info(f"{clip}: {name} from {first / fps:.1f} s to {(first + frames) / fps:.1f} s of the video")
+                self._reporter.record_output("clip", clip)
             return 0
         except (VidkitError, OSError) as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
 
-def run_video_scene(args: argparse.Namespace, workers: int | None = None) -> int:
+def run_video_scene(args: argparse.Namespace, workers: int | None = None, reporter=None) -> int:
     """Render each scene asked for to `<project name>_<scene>.mp4` with its own part of the sound.
 
     >>> run_video_scene.__name__
@@ -146,7 +151,7 @@ def run_video_scene(args: argparse.Namespace, workers: int | None = None) -> int
         project_loader=JsonProjectLoader(repo),
         pack_loader=JsonNichePackLoader(repo),
         renderer=renderer(actual_workers),
-        reporter=ConsoleReporter(),
+        reporter=reporter or ConsoleReporter(),
         repo_finder=find_repo_root,
     )
     return cmd.run(opts)

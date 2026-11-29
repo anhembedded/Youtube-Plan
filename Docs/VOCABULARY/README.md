@@ -23,6 +23,9 @@ Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa 
 | **Editorial interpretation (diễn giải biên tập)** | Bước giữa dữ kiện và kịch bản của một video: sáu câu hỏi (phát hiện cốt lõi, insight trung tâm, căng thẳng trí tuệ, ranh giới bằng chứng, câu mời người xem, kết nối với Tuyên ngôn), ghi ở mục 1b của kịch bản (D-063) |
 | **Editorial Manifesto (Tuyên ngôn Biên tập)** | Cam kết và nguyên tắc của kênh Objects of Asia, trong đó có "thà để ngỏ một câu hỏi còn hơn đưa ra câu trả lời mà bằng chứng không bảo vệ được" (`CH-13`) |
 | **The Artifact Showdown** | Định dạng thử của kênh: hai hoặc ba hiện vật cùng thời, cùng loại hoặc cùng chức năng cạnh nhau để người xem chọn; kênh không phán xử thay người xem (`CH-14`, D-064) |
+| **CED-01 / Visual Realization Profile** | CED-01 là chuẩn đề xuất Cinematic Editorial 2D, định nghĩa cách thể hiện hình/chuyển động, tách biệt định dạng Short/Long. Chính sách skeletal-free đã được D-181 chấp thuận; hiệu chỉnh sản xuất còn chờ pilot ([CED-01](../Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md)). |
+| **Master frame / Master keyframe** | Khung hình hoàn chỉnh làm chuẩn bố cục, phối cảnh, ánh sáng và nhận diện khi tạo/ghép các lớp; phương pháp triển khai đang được đề xuất và kiểm định trong [PRO-012](../../Tasks/proposal/PRO-012.md). |
+| **Production route / Motion recipe** | Production route là cách có asset cho shot; motion recipe là tổ hợp kỹ thuật camera/layer/FX/sound có thể chỉnh theo ý đồ. Hai khái niệm đang được thiết kế trong [PRO-012](../../Tasks/proposal/PRO-012.md), không phải hai hệ quality gate mới. |
 
 ## 2. Thuật ngữ YouTube & Kiếm tiền (Monetization)
 | Thuật ngữ | Ý nghĩa trong dự án |

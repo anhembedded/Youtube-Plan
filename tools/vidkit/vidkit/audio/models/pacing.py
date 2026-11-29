@@ -38,6 +38,9 @@ class PacingRules:
     silence: tuple[float, float] = (2.5, 8.0)
     longest_speech: float = 25.0
     run_break: float = 0.8
+    syllables_per_second: float = 3.8  # test values to be tuned by ear, D-180
+    lead: float = 0.5  # test values to be tuned by ear, D-180
+    scene_gap: float = 1.0  # test values to be tuned by ear, D-180
 
     def range_of(self, kind: str) -> tuple[float, float]:
         return getattr(self, kind)

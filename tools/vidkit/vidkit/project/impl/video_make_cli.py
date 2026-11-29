@@ -22,6 +22,7 @@ from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .output_mode import add_json_argument
 from .render_adapters import (
     add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, make_sampler, motion_settings, render_profile, scaled_project,
 )
@@ -56,6 +57,7 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--longest-pauses", nargs="+", default=[], metavar="SC-n", help="with --clips: scenes whose sentence ends are their longest pauses (see video-subtitles)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux onto the existing MP4 without re-rendering video frames")
+    add_json_argument(parser)
 
 
 class _BuildMockBridge(BuildCommand):
@@ -110,29 +112,35 @@ class _PackMockBridge(NichePackLoader):
         return self._func(type("_MockProj", (), {"niche": niche})(), self._repo)
 
 
-def _prep_subtitles(project, repo: Path, options: MakeOptions, manifest, cmd=None) -> int:
+def _prep_subtitles(project, repo: Path, options: MakeOptions, manifest, cmd=None, reporter=None) -> int:
     if (project.folder / manifest.NAME).is_file() and not manifest.check(project):
-        print("the manifest says the voice, the script and the subtitles are as they were at the last build: the subtitles are kept")
+        msg = "the manifest says the voice, the script and the subtitles are as they were at the last build: the subtitles are kept"
+        if reporter is not None:
+            reporter.info(msg)
+        else:
+            print(msg)
         return 0
     if cmd:
         return cmd.run(options.to_subtitles_options())
     return run_video_subtitles(subtitle_args(folder=options.folder, accept=options.accept, repo=repo, clips=options.clips, longest_pauses=options.longest_pauses))
 
 
-def _review_and_record(project, repo: Path, options: MakeOptions, pack, watch: MonotonicStopwatch, t_start: float, reviewer=None, manifest=None) -> int:
+def _review_and_record(project, repo: Path, options: MakeOptions, pack, watch: MonotonicStopwatch, t_start: float, reviewer=None, manifest=None, reporter=None) -> int:
+    rep = reporter or ConsoleReporter()
     profile = render_profile(options.quality, options.draft_scale)
     suffix = profile.suffix
     video = project.output / f"{project.name}{suffix}.mp4"
     review_opts = options.to_review_options(video, out=project.output / f"sheets{suffix}")
-    rev = reviewer or StandardVideoReviewer(FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegFrameGrabber(), SrtReader(), ConsoleReporter(), find_repo_root)
+    rev = reviewer or StandardVideoReviewer(FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegFrameGrabber(reporter=rep), SrtReader(), rep, find_repo_root)
     res = rev.review(review_opts)
     if not profile.delivers:
-        print(f"{suffix[1:]} build: build-manifest.json not written, so video-next knows the final build is still pending")
+        rep.info(f"{suffix[1:]} build: build-manifest.json not written, so video-next knows the final build is still pending")
         return res.exit_code
     man = manifest or JsonBuildManifest(repo, SystemClock())
     sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
     path = man.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name)
-    print(f"wrote {path}")
+    rep.info(f"wrote {path}")
+    rep.record_output("manifest", path)
     return res.exit_code
 
 
@@ -171,6 +179,7 @@ class StandardMakeCommand(MakeCommand):
         problems = checker.check(project)
         for f in problems:
             self._reporter.info(f"{f.severity.upper()} {f.code}: {f.message}")
+            self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
         if any(f.severity == "error" for f in problems):
             return False
         self._reporter.info(f"step 1 completed in {watch.seconds() - t1:.2f} s")
@@ -182,7 +191,7 @@ class StandardMakeCommand(MakeCommand):
         if not delivers and Path(project.subtitles).is_file():
             self._reporter.info("a preview or draft build writes no input: the subtitles are used as they are, even if the voice or the script changed since they were made")
             return 0
-        code = _prep_subtitles(project, repo, options, manifest, self._subtitles_cmd)
+        code = _prep_subtitles(project, repo, options, manifest, self._subtitles_cmd, reporter=self._reporter)
         if not code:
             self._reporter.info(f"step 2 completed in {watch.seconds() - t2:.2f} s")
             if delivers:
@@ -216,6 +225,7 @@ class StandardMakeCommand(MakeCommand):
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             path = manifest.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name)
             self._reporter.info(f"wrote {path} in {watch.seconds() - t5:.2f} s")
+            self._reporter.record_output("manifest", path)
         self._reporter.info(f"video-make total: {watch.seconds() - t_start:.2f} s")
         return res.exit_code
 
@@ -235,7 +245,8 @@ class StandardMakeCommand(MakeCommand):
                 return code
             return self._run_steps4_5(project, repo, options, pack, manifest, watch, t_start)
         except (VidkitError, OSError) as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
 
@@ -263,12 +274,13 @@ def _detect_overrides(workers: int | None = None) -> tuple[BuildCommand | None, 
     return build_ov, subs_ov
 
 
-def run_video_make(args: argparse.Namespace, workers: int | None = None) -> int:
+def run_video_make(args: argparse.Namespace, workers: int | None = None, reporter=None) -> int:
     """The steps of D-056 for one project, stopping at the first that fails.
 
     >>> run_video_make.__name__
     'run_video_make'
     """
+    rep = reporter or ConsoleReporter()
     opts = _options_from_args(args, workers)
     build_ov, subs_ov = _detect_overrides(workers)
     repo = opts.repo or find_repo_root(opts.folder)
@@ -278,17 +290,17 @@ def run_video_make(args: argparse.Namespace, workers: int | None = None) -> int:
     manifest_factory = lambda r: JsonBuildManifest(r, SystemClock())
     probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
     meter = FfmpegMeter()
-    reviewer = StandardVideoReviewer(probe, pack_loader, meter, FfmpegFrameGrabber(), SrtReader(), ConsoleReporter(), find_repo_root)
+    reviewer = StandardVideoReviewer(probe, pack_loader, meter, FfmpegFrameGrabber(reporter=rep), SrtReader(), rep, find_repo_root)
     actual_workers = workers_for(available_cores(), opts.workers)
     cmd = StandardMakeCommand(
         project_loader=project_loader,
         pack_loader=pack_loader,
         checker_factory=checker_factory,
         manifest_factory=manifest_factory,
-        subtitles_cmd=subs_ov or StandardSubtitlesCommand(project_loader, pack_loader, ConsoleReporter(), find_repo_root),
-        build_cmd=build_ov or StandardBuildCommand(project_loader, pack_loader, ConsoleReporter(), renderer(actual_workers), probe, FfmpegSoundMixer(), SrtReader(), SrtWriter(), find_repo_root),
+        subtitles_cmd=subs_ov or StandardSubtitlesCommand(project_loader, pack_loader, rep, find_repo_root),
+        build_cmd=build_ov or StandardBuildCommand(project_loader, pack_loader, rep, renderer(actual_workers), probe, FfmpegSoundMixer(), SrtReader(), SrtWriter(), find_repo_root),
         reviewer=reviewer,
-        reporter=ConsoleReporter(),
+        reporter=rep,
         repo_finder=find_repo_root,
     )
     return cmd.run(opts)

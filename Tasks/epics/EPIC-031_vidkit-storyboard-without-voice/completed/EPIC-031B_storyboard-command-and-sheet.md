@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — một lệnh và một bộ vẽ tờ theo mô tả.
-**Readiness:** Blocked — chờ [EPIC-031A](EPIC-031A_estimated-timing-and-silent-audio.md); owner đã duyệt `project.StoryboardOptions` (Q-038, SRC-522).
+**Readiness:** Ready — [EPIC-031A](../completed/EPIC-031A_estimated-timing-and-silent-audio.md) đã xong; owner đã duyệt `project.StoryboardOptions` (Q-038, SRC-522).
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟢 — lệnh mới, không đụng đường dựng cũ.
 **Size:** M

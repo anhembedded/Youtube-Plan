@@ -16,6 +16,7 @@ __all__ = [
     "BuildOptions",
     "CheckOptions",
     "CutoutOptions",
+    "DescribeOptions",
     "FrameOptions",
     "FxDemoOptions",
     "JoinVoiceOptions",
@@ -27,6 +28,8 @@ __all__ = [
     "ReviewOptions",
     "ReviewResult",
     "SceneOptions",
+    "SplitOptions",
+    "StoryboardOptions",
     "SubtitlesOptions",
 ]
 
@@ -114,6 +117,7 @@ class FrameOptions:
     repo: Path | None = None
     accel: str = "auto"
     motion: MotionSettings = field(default_factory=MotionSettings)
+    scenes: Path | None = None
 
 
 @dataclass(frozen=True)
@@ -268,3 +272,35 @@ class CutoutOptions:
     sheet: Path | None = None
     background: tuple[int, int, int] = (24, 28, 44)
     force: bool = False
+
+
+@dataclass(frozen=True)
+class StoryboardOptions:
+    """Options for `video-storyboard`."""
+    folder: Path
+    estimate: bool = False
+    rate: float | None = None
+    per_scene: int = 1
+    scenes: Path | None = None
+    out: Path | None = None
+    repo: Path | None = None
+    motion: MotionSettings = field(default_factory=MotionSettings)
+
+
+@dataclass(frozen=True)
+class SplitOptions:
+    """Options for `video-scenes-split`."""
+    folder: Path
+    dir: str = "scenes"
+    force: bool = False
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
+class DescribeOptions:
+    """Options for `video-describe`."""
+    target: str | None = None
+    all_keys: bool = False
+    markdown: bool = False
+    write_docs: bool = False
+    repo: Path | None = None

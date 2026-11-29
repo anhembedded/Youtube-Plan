@@ -44,7 +44,7 @@ class TestCommandWiring(unittest.TestCase):
         self.project = _Project(self.folder)
         self.seen, self.preparer = {}, _Preparer()
 
-    def compose(self, project, _pack, accel="auto", quality="sample", motion=None):
+    def compose(self, project, _pack, accel="auto", quality="sample", motion=None, reporter=None):
         built = SimpleNamespace(scene=SimpleNamespace(composition=Composition(project.width, project.height, project.fps, 1.0)), cues=(), seconds=1.0, loudness=None)
         return built, SimpleNamespace(), SimpleNamespace(run=lambda _s: ())
 
@@ -58,7 +58,7 @@ class TestCommandWiring(unittest.TestCase):
     def build(self, quality):
         self.seen.clear()
         mixer, renderer, probe = self.fakes()
-        encoder = lambda options, profile: self.seen.update(profile=profile.name)
+        encoder = lambda options, profile, reporter=None: self.seen.update(profile=profile.name)
         with patch.object(video_build_cli, "compose_video", self.compose), patch.object(video_build_cli, "make_encoder", encoder):
             StandardBuildCommand(SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), RecordingReporter(), renderer, probe, mixer,
                                  SimpleNamespace(read=lambda _p: ()), SimpleNamespace(write=lambda c, out: self.seen.update(srt=out)), lambda _f: self.folder,
@@ -76,7 +76,7 @@ class TestCommandWiring(unittest.TestCase):
         """VK-94, VK-95: `video-scene` asks for the windows of its scenes and writes `_preview` clips."""
         mixer, renderer, _ = self.fakes()
         cutter = SimpleNamespace(cut=lambda mix, a, b, out: self.seen.setdefault("cut", out))
-        encoder = lambda options, profile: self.seen.update(profile=profile.name)
+        encoder = lambda options, profile, reporter=None: self.seen.update(profile=profile.name)
         with patch.object(video_scene_cli, "compose_video", self.compose), patch.object(video_scene_cli, "make_encoder", encoder), \
              patch.object(video_scene_cli, "slices_of", return_value=[("SC-2", 10, 5)]), patch.object(video_scene_cli, "SceneSlice", lambda *a: None):
             StandardSceneCommand(SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), renderer, RecordingReporter(),

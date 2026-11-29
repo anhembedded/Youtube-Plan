@@ -1,6 +1,6 @@
 # EPIC-031A — Dựng được cảnh từ thời gian ước lượng theo kịch bản, không cần giọng, mức tiếng hay tệp tiếng động
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Medium — thuật toán đã viết từng bước; nhiều ca biên phải test.
 **Readiness:** Ready — DoR-1..7 đủ; không thêm lớp vào `VK-49` (các lớp mới cài đặt cổng có sẵn).
@@ -49,11 +49,11 @@ D-180 §1: hướng dẫn bắt AI dựng dự án nháp với giọng nhiễu; 
 | CR-2 | Không cần âm thanh | `build` chạy khi có `SFX` không mức và không tệp | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `EstimatedSubtitleReader` qua mọi ca unit của D-180 §3.5. (CR-1)
-- [ ] 2. Cue ước lượng khớp được (CR-1).
-- [ ] 3. `ProjectVideoBuilder(..., audio_planner=SilentAudioPlanner())` dựng được cảnh (CR-2); `BuiltVideo.scene_spans` có một khoảng mỗi cảnh.
-- [ ] 4. `pack.json` ghi được `pacing.syllables_per_second`, `lead`, `scene_gap`; giá trị ≤ 0 bị từ chối. (CR-1)
-- [ ] 5. Bốn tầng test như trước (không test cũ nào đỏ). (CR-1)
+- [x] 1. `EstimatedSubtitleReader` qua mọi ca unit của D-180 §3.5. (CR-1)
+- [x] 2. Cue ước lượng khớp được (CR-1).
+- [x] 3. `ProjectVideoBuilder(..., audio_planner=SilentAudioPlanner())` dựng được cảnh (CR-2); `BuiltVideo.scene_spans` có một khoảng mỗi cảnh.
+- [x] 4. `pack.json` ghi được `pacing.syllables_per_second`, `lead`, `scene_gap`; giá trị ≤ 0 bị từ chối. (CR-1)
+- [x] 5. Bốn tầng test như trước (không test cũ nào đỏ). (CR-1)
 
 ## 4. Approach
 

@@ -1,6 +1,6 @@
 # EPIC-030 — AI đọc kết quả mọi lệnh `vidkit` bằng JSON, không phải bóc chữ
 
-- **Status:** 🔵 Planned · 0/4 task hoàn tất (A Ready).
+- **Status:** ✅ Done (2026-11-29) · 4/4 task hoàn tất.
 - **Origin:** Owner, 2026-11-29: *"Viêt Epic cho các việc đó cho tui, chia epic như nòa là việc của bạn, thêm fearure thì bạn nên có desin luôn, task chỉ đề AI nhẹ làm thui"*; trước đó owner hỏi *"tool này chuyên cho AI dùng, có cần thiết kế like-MCP hay gì đó ko?"*.
 - **North star:** [D-179 — khung JSON chung](../../../Docs/Decisions/D-179_vidkit-json-output-envelope.md) (`VK-100`).
 - **Phases:** Charter: bỏ, trong phạm vi D-067 · Discover: bỏ, D-179 §1 ghi bằng chứng · De-risk: bỏ, tùy chọn mới không phá đường cũ · Decisions: [D-179](../../../Docs/Decisions/D-179_vidkit-json-output-envelope.md).
@@ -24,10 +24,10 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-030A](incomplete/EPIC-030A_json-envelope-check-and-new.md) | Khung JSON, `JsonReporter`, `--json` cho `video-check`, `video-new` (`Execution` · Reasoning: `Medium`) | None | 🟡 | 🔵 Planned (`Ready`) |
-| [EPIC-030B](incomplete/EPIC-030B_json-build-scene-make.md) | `--json` cho `video-build`, `video-scene`, `video-make` (`Execution` · Reasoning: `Medium`) | A | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-030C](incomplete/EPIC-030C_json-review-frame-pacing-cutout-subtitles.md) | `--json` cho `video-review`, `video-frame`, `video-pacing`, `video-cutout`, `video-subtitles`; hướng dẫn dùng `--json` (`Execution` · Reasoning: `Medium`) | A | 🟢 | 🔵 Planned (`Blocked`) |
-| [EPIC-030D](incomplete/EPIC-030D_review-a-to-c.md) | Rà độc lập `D-070` cho A, B, C (`Review` · Reasoning: `Medium`) | A, B, C | 🟡 | 🔵 Planned (`Blocked`) |
+| [EPIC-030A](completed/EPIC-030A_json-envelope-check-and-new.md) | Khung JSON, `JsonReporter`, `--json` cho `video-check`, `video-new` (`Execution` · Reasoning: `Medium`) | None | 🟡 | ✅ Done (2026-11-29) |
+| [EPIC-030B](completed/EPIC-030B_json-build-scene-make.md) | `--json` cho `video-build`, `video-scene`, `video-make` (`Execution` · Reasoning: `Medium`) | A | 🟡 | ✅ Done (2026-11-29) |
+| [EPIC-030C](completed/EPIC-030C_json-review-frame-pacing-cutout-subtitles.md) | `--json` cho `video-review`, `video-frame`, `video-pacing`, `video-cutout`, `video-subtitles`; hướng dẫn dùng `--json` (`Execution` · Reasoning: `Medium`) | A | 🟢 | ✅ Done (2026-11-29) |
+| [EPIC-030D](completed/EPIC-030D_review-a-to-c.md) | Rà độc lập `D-070` cho A, B, C (`Review` · Reasoning: `Medium`) | A, B, C | 🟡 | ✅ Done (2026-11-29) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

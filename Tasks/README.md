@@ -19,6 +19,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-009](proposal/PRO-009.md) | Bổ sung Remotion Motion Graphics Engine làm hạ tầng đồ họa động trong `vidkit` qua cầu nối PNG Sequence RGBA (Phase 1A trước) | ✅ Conditionally Accepted ([D-171](../Docs/Decisions/D-171_pro009-remotion-supplementary-motion-engine.md)) | 2026-11-28 |
 | [PRO-010](proposal/PRO-010.md) | Quyết việc tách kênh tiếng Việt cho AMN-8 bằng số đo của bản Việt đã có | ✅ Accepted (Phương án C: [D-172](../Docs/Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md)) | 2026-11-28 |
 | [PRO-011](proposal/PRO-011.md) | AMN-8 Visual Asset Pack (`BG-01..08`, `ORN-01..08`), 8 màu/phông `Cinzel` EN + Remotion Templates (`Hero`, `A1–A3`, `B1–B3`, `C1–C3`) & nâng cấp WebGL `WEBFX-01..03` | ✅ Accepted ([D-174](../Docs/Decisions/D-174_amn8-pro011-asset-pack-remotion-webgl-fx.md)) | 2026-11-28 |
+| [PRO-012](proposal/PRO-012.md) | Phương pháp sản xuất CED-01 nhiều layer, tích hợp workflow và kiểm định bằng scene/pilot | ✅ Accepted (OPT-B, D-182) | 2026-11-29 |
 
 ## Epics
 
@@ -51,10 +52,11 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-026](epics/EPIC-026_vidkit-qc-and-handoff/README.md) | QC theo ngách, chỉ dẫn bàn giao và bảo toàn bản dựng tốt trong Vidkit | 🔵 Planned (0/6, A Ready) | EPIC-026A chốt hợp đồng trạng thái và bằng chứng QC |
 | [EPIC-027](epics/EPIC-027_motion-comic-spike-village-in-motion/README.md) | Technical & Artistic Spike Motion Comic lập trình bằng code (`SPIKE-01 — A Village in Motion`, `AMN-13 VI`) | ✅ Done (2026-11-29; `5/5` task con `A–E` xong) | Chốt mô hình Hybrid `vidkit` + Remotion (`VK-91`) tại [D-175](../Docs/Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md), chưa gắn Godot vào lõi `vidkit` |
 | [EPIC-028](epics/EPIC-028_vidkit-ci-and-open-points/README.md) | CI của `main` xanh lại; đóng điểm còn mở của EPIC-024, EPIC-025 | 🔵 Planned (0/6, A, B, C, E, F Ready) | EPIC-028A: sửa 11 liên kết hỏng, `numpy` không bắt buộc |
-| [EPIC-029](epics/EPIC-029_vidkit-scene-file-authoring/README.md) | AI viết `scenes.json` chắc tay: danh mục khóa, giản đồ JSON, `video-describe`, mỗi cảnh một tệp | 🔵 Planned (0/8, A Ready) | EPIC-029A: danh mục khóa cốt lõi |
-| [EPIC-030](epics/EPIC-030_vidkit-json-output/README.md) | AI đọc kết quả mọi lệnh `vidkit` bằng JSON (`--json`) | 🔵 Planned (0/4, A Ready) | EPIC-030A: khung JSON |
-| [EPIC-031](epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | Storyboard không cần giọng; ảnh phương án bằng `--scenes` | 🔵 Planned (0/4, A Ready) | EPIC-031A: thời gian ước lượng |
+| [EPIC-029](epics/EPIC-029_vidkit-scene-file-authoring/README.md) | AI viết `scenes.json` chắc tay: danh mục khóa, giản đồ JSON, `video-describe`, mỗi cảnh một tệp | ✅ Done (2026-11-29; 8/8) | D-178, `VK-98`, `VK-99` |
+| [EPIC-030](epics/EPIC-030_vidkit-json-output/README.md) | AI đọc kết quả mọi lệnh `vidkit` bằng JSON (`--json`) | ✅ Done (2026-11-29; 4/4) | D-179, `VK-100` |
+| [EPIC-031](epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | Storyboard không cần giọng; ảnh phương án bằng `--scenes` | ✅ Done (2026-11-29; 4/4) | D-180, `VK-101` |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
+| [EPIC-032](epics/EPIC-032_ced01-layered-production-method/README.md) | Phương pháp sản xuất CED-01: master frame → layers → motion/sound → MP4, kiểm định trước khi mở rộng | 🟡 In progress (OPT-B duyệt D-182) | A/B Done; Q-040 duyệt D-183; C/D đang thiết kế, E–J chưa thực thi |
 
 ## Standalone tasks
 

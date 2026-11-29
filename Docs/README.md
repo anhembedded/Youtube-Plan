@@ -119,10 +119,16 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 | [EPIC-026 — Vidkit kiểm đúng cấu hình và bàn giao bản dựng](../Tasks/epics/EPIC-026_vidkit-qc-and-handoff/README.md) | 3 De-risk / Toolkit | Planned (EPIC-026A Ready) |
 | [EPIC-028 — CI của `main` xanh lại và đóng điểm còn mở của EPIC-024, EPIC-025](../Tasks/epics/EPIC-028_vidkit-ci-and-open-points/README.md) | 3 De-risk / Toolkit | Planned (A, B, C, E, F Ready) |
 | [EPIC-029 — AI viết `scenes.json` chắc tay: danh mục khóa, giản đồ, mỗi cảnh một tệp](../Tasks/epics/EPIC-029_vidkit-scene-file-authoring/README.md) | 3 De-risk / Toolkit | Planned (A Ready) |
-| [EPIC-030 — Đầu ra JSON cho mọi lệnh `vidkit`](../Tasks/epics/EPIC-030_vidkit-json-output/README.md) | 3 De-risk / Toolkit | Planned (A Ready) |
-| [EPIC-031 — Storyboard không cần giọng và ảnh phương án bằng `--scenes`](../Tasks/epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | 3 De-risk / Toolkit | Planned (A Ready) |
+| [EPIC-030 — Đầu ra JSON cho mọi lệnh `vidkit`](../Tasks/epics/EPIC-030_vidkit-json-output/README.md) | 3 De-risk / Toolkit | Complete (`EPIC-030A..D` Done) |
+| [EPIC-031 — Storyboard không cần giọng và ảnh phương án bằng `--scenes`](../Tasks/epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | 3 De-risk / Toolkit | Complete (`EPIC-031A..D` Done) |
 | [AMN-14 Everything Explained / ConMeoBietBoi](Niches/AMN-14_Everything-Explained/Niche.md) | 3 De-risk (`EPIC-023`) | 0.4 Gate 2 PASS ([D-158](Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md)); [D-170](Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md) chuẩn hóa 2 chế độ + Cụm 3 cấp & làm lại Pilot 01 `Level 1` (`TOPIC-09`) |
 | [Discover AMN-14 ConMeoBietBoi](Niches/AMN-14_Everything-Explained/Research/Discover.md) | 2 Discover (`EPIC-022`) | 0.2 Hoàn tất `DA-1..DA-10` (`SRC-479`); Gate 2 đã duyệt (`D-158`) |
+| [EPIC-032 — Phương pháp sản xuất CED-01 nhiều layer](../Tasks/epics/EPIC-032_ced01-layered-production-method/README.md) | 3 De-risk / Production methodology | In progress — OPT-B đã duyệt (D-182); A/B Done; Q-040 duyệt D-183; C/D đang thiết kế, E–J chưa thực thi |
+| [Audit CED-01: capability, impact và handoff B–D](Project-Management/Initiation-phase/Discover/Research/CED-01_Production-Method-Audit.md) | 3 De-risk / EPIC-032 | Research — audit/thiết kế, chưa thay live rules |
+| [Thiết kế T8 / profile / fps CED-01](Project-Management/Initiation-phase/Discover/Research/CED-01_Integrity-and-Profile-Design.md) | 3 De-risk / EPIC-032 | Research — audit/thiết kế, chưa thay live rules |
+| [Review độc lập CED-01 A/B](Project-Management/Initiation-phase/Discover/Research/CED-01_Audit-and-Design-Review.md) | 3 De-risk / EPIC-032 | Pass audit/design; chưa phải nghiệm thu sản xuất |
+| [Phương pháp sản xuất asset CED-01](Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-Production-and-Playbook.md) | 3 De-risk / EPIC-032 | Bản nháp — chưa review độc lập |
+| [Contract asset và scene CED-01](Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-and-Scene-Contract.md) | 3 De-risk / EPIC-032 | Bản nháp — chưa review độc lập |
 
 ## 3. Approvals
 | Ngày | Nội dung phê duyệt | Người duyệt | Bằng chứng (Evidence) |
@@ -192,6 +198,9 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | 2026-11-28 | Phê duyệt có điều kiện [PRO-009](../Tasks/proposal/PRO-009.md) kèm 10 yêu cầu kỹ thuật: bổ sung Remotion làm hạ tầng đồ họa động trong `vidkit` qua cầu nối `PNG Sequence RGBA` không suy hao, giữ `pack.json` làm một nguồn sự thật và triển khai trước **Phase 1A (`AMN-8 SC-2`)** ([D-171](Decisions/D-171_pro009-remotion-supplementary-motion-engine.md)) | The owner | `OWNER APPROVAL — PRO-009` (chat, 2026-11-28; giấy phép [SRC-513](#7-source-register)) |
 | 2026-11-28 | Phê duyệt tách kênh tiếng Việt độc lập **`Đọc Cổ Vật`** (`@doccovat`) ngang hàng `Objects of Asia` trong `AMN-8`, vận hành trên YouTube Long + Shorts, Facebook Reels và TikTok; giọng `Trung` baseline thử nghiệm; giữ nguyên `pack.json` bản đồ xử lý riêng sau ([D-172](Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md), [PRO-010](../Tasks/proposal/PRO-010.md) Phương án C nâng cấp) | The owner | *"Duyệt"* (chat, 2026-11-28, [SRC-514](#7-source-register)) |
 | 2026-11-29 | Chốt **`OPT-A`** cho `AMN-13 VI — Hồ Sơ Bằng Tranh` sau khi xem kết quả `SPIKE-01` + đối chứng Godot `8–20s`: giữ mô hình Hybrid `vidkit` + Remotion (`VK-91`) chọn lọc làm quy trình chính, chưa tích hợp Godot vào lõi `vidkit` ở v1 ([D-175](Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md)) | The owner | *"Vậy làm OPT-A thui, OPT-C nó rủi ro quá"* (chat, 2026-11-29, [SRC-519](#7-source-register)) |
+| 2026-11-29 | Duyệt phạm vi PRO-012 / EPIC-032 OPT-B ([D-182](Decisions/D-182_ced01-production-method-epic-scope.md)); giữ HG, quyền chi và phê duyệt thay đổi quy định | The owner | D-182, chat 2026-11-29 |
+| 2026-11-29 | Duyệt định nghĩa T8, binding profile và scoped fps ([D-183](Decisions/D-183_ced01-t8-profile-and-frame-rate.md)), chưa nghiệm thu sản xuất | The owner | D-183, trả lời Q-040 |
+
 ## 4. Decision log
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
 | :--- | :--- | :--- | :--- | :--- |
@@ -376,6 +385,8 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-095 | AMN-13 kể từ chỗ người Việt đứng: điểm nhìn Việt Nam đi trước hồ sơ Mỹ — [chi tiết](Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md) | O4, AC5, R-34, A26, A25 | Accepted | 2026-11-14 |
 | D-049 | AMN-8: thử lời mời tương tác trong video, xen kẽ có và không có, từ video kế tiếp — [chi tiết](Decisions/D-049_amn8-cta-ab-test.md) | A12, A21, R-12, KPI-3, KPI-4 | Accepted | 2026-11-10 |
 | D-020 | Dùng ảnh di tích Đồng Dương trong sách Parmentier 1918 (miền công cộng) cho video thử của AMN-8 — [chi tiết](Decisions/D-020_use-public-domain-parmentier-1918-photos.md) | Gate 3, C1, C7 | Accepted (dòng ghi nguồn đổi theo D-027) | 2026-11-04 |
+| D-182 | Duyệt PRO-012 / EPIC-032 OPT-B: phương pháp CED-01, tích hợp và pilot; chưa bao gồm toàn tập — [chi tiết](Decisions/D-182_ced01-production-method-epic-scope.md) | C2, C3, C5, O2, O3, AC3, Q-039 | Accepted | 2026-11-29 |
+| D-183 | Duyệt T8 không làm bằng chứng, binding profile riêng và 24 fps riêng CED-01 — [chi tiết](Decisions/D-183_ced01-t8-profile-and-frame-rate.md) | C5, O2, AC3, Q-040 | Accepted | 2026-11-29 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
@@ -420,6 +431,8 @@ Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-1
 | Q-036 | (AMN-8) Nếu có kênh YouTube tiếng Việt riêng dùng chung hình với `Objects of Asia`, chính sách nội dung dùng lại và kiếm tiền của YouTube xử lý ra sao ([PRO-010](../Tasks/proposal/PRO-010.md) `CR-4`) | 3 (De-risk) | Trợ lý đọc trang chính thức; owner quyết | C7, C8, D-048 | Open |
 | Q-037 | (`vidkit`) 23 mục FX-01 có `focus` ở `VP-012_en`, `VP-013_en` không có tác dụng: bỏ khóa khỏi hai tệp, hay làm FX-01 đẩy về điểm đó (đổi hình đã duyệt)? ([D-178](Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §5) | 3 (De-risk) | The owner | Không chặn | Open |
 | Q-038 | (`vidkit`) Thêm `project.KeySpec`, `project.DescribeOptions`, `project.SplitOptions`, `project.StoryboardOptions` (lớp dữ liệu đông cứng) vào danh sách ngoại lệ `VK-49` (D-072)? ([D-178](Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §3.6, [D-180](Decisions/D-180_vidkit-storyboard-with-estimated-timing.md)) | 3 (De-risk) | The owner | Chặn `EPIC-029A`, `029E`, `029G`, `EPIC-031B` | ✅ Closed: owner duyệt (SRC-522) |
+| Q-039 | Duyệt phạm vi [PRO-012](../Tasks/proposal/PRO-012.md) / [EPIC-032](../Tasks/epics/EPIC-032_ced01-layered-production-method/README.md): A audit/design; B phương pháp + tích hợp + scene/pilot (đề xuất); C toàn tập? | 3 (De-risk) | The owner | C2, C3, C5, AC3; chặn EPIC-032 A–J | ✅ Closed: Owner duyệt OPT-B, [D-182](Decisions/D-182_ced01-production-method-epic-scope.md), 2026-11-29 |
+| Q-040 | Duyệt [thiết kế CED-01 §2–4](Project-Management/Initiation-phase/Discover/Research/CED-01_Integrity-and-Profile-Design.md): T8 minh họa nghệ thuật không làm bằng chứng, binding profile riêng và 24 fps riêng CED-01 theo D-181? OPT-A duyệt gói (đề xuất); OPT-B giữ quy định hiện tại. | 3 (De-risk) | The owner | C5, AC3; khóa B→C/D/H và enforce T8, không mở lại quyền thực hiện epic | ✅ Closed: Owner duyệt gói A — D-183, 2026-11-29 |
 
 Các mục chuyển tiếp sang từng giai đoạn nằm ở cột trạng thái của Clarify §4 (G) và §5.2 (A); đọc tệp, không dựa vào danh sách này.
 
@@ -710,6 +723,8 @@ Danh mục toàn bộ các nguồn dữ liệu tạo nên Fact trong dự án. R
 | SRC-520 | Owner trong chat (2026-11-29): *"Duyệt và push"*, trả lời đề nghị gồm 5 điểm: bỏ qua 16 golden đỏ và 11 liên kết hỏng có sẵn; chấp nhận giới hạn tách nền (VA-18, VA-09, RAM); tiêu chí viết lại của `EPIC-025B` và mục tiêu 1080p đã bỏ; duyệt `D-176`, `D-177`; mở hai danh sách ngoại lệ `VK-41`, `VK-49` | The owner | 2026-11-29 |
 | SRC-522 | Owner trong chat (2026-11-29): *"Duyệt Q-038"*: thêm `project.KeySpec`, `project.DescribeOptions`, `project.SplitOptions`, `project.StoryboardOptions` vào danh sách ngoại lệ `VK-49` (D-178 §3.6, D-180) | The owner | 2026-11-29 |
 | SRC-521 | Owner trong phiên `/grill-me` ngày `2026-11-29`: cung cấp đặc tả **`CED-01 — Cinematic Editorial 2D`** (`v1.0 proposed`, *Limited Animation, Animated Graphic Novel, Editorial Motion Design*, bảng 9 màu, `16:9 @ 24 fps`, `STYLE_CORE`, không sơn mài/vàng lá) và thống nhất: (1) áp dụng `CED-01` cho mọi định dạng minh họa toàn dự án, giữ `AMN-13 EN` thuần tư liệu (`D-153`); (2) giữ `D-175` và dọn bỏ `VP-023_en`/`VP-024_en`; (3) chuyển Pilot kiểm định §14 sang [`who-controlled-the-village/long/en/05_SCRIPT.md`](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/en/05_SCRIPT.md) sau khi Owner bàn giao pipeline visual Tầng 5 $\rightarrow$ Tầng 6 ([D-181](Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md)) | The owner (`/grill-me` Q1–Q5) | 2026-11-29 |
+| SRC-523 | [Đề bài CED-01 và yêu cầu lập epic để duyệt trước](Evidence/SRC-523.txt): hai đề xuất workflow/methodology Owner gửi, chưa phải bằng chứng pipeline đã chạy | The owner, chat và hai attachment | 2026-11-29 |
+| SRC-524 | [Audit mã nguồn, hash baseline, metadata spike cũ và alpha asset](Evidence/SRC-524.txt); không có generation/render mới, không phải pilot CED-01 đã đạt | Repository source + ffprobe + Pillow inspection | 2026-11-29 |
 
 ## 8. Case studies (Hồ sơ tình huống thực chiến)
 Nhật ký các tình huống phân tích đánh đổi chiến lược, quản trị rủi ro chính sách và xử lý bài toán kiến trúc thực tế. Được cấu trúc theo chuẩn STAR (Situation - Task - Action - Result) phục vụ portfolio chuyên môn và phỏng vấn nghề nghiệp (Senior PM / Product Lead).

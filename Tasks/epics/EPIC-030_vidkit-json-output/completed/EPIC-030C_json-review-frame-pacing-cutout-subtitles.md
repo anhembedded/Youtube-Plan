@@ -1,9 +1,9 @@
 # EPIC-030C — `video-review`, `video-frame`, `video-pacing`, `video-cutout`, `video-subtitles` in được khung JSON; hướng dẫn dặn AI dùng `--json`
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Medium — lặp cùng một mẫu ở năm lệnh.
-**Readiness:** Blocked — chờ [EPIC-030A](EPIC-030A_json-envelope-check-and-new.md).
+**Readiness:** Ready — [EPIC-030A](../completed/EPIC-030A_json-envelope-check-and-new.md) đã xong.
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟢
 **Size:** M
@@ -46,12 +46,12 @@ Năm lệnh còn lại của D-179 §3.3. `video-review` có hàng kiểm (`Chec
 | CR-2 | Không phá | Chữ `video-review` không `--json` giống hệt | D-179 §3.4 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `video-review <mp4> --json`: `rows` đủ, `outputs` kind `sheet`; `status` `flag` khi có `FLAG`. (CR-1)
-- [ ] 2. `video-frame <mẫu> --at 1 2 --json`: hai `outputs` kind `frame`. (CR-1)
-- [ ] 3. `video-pacing <mẫu> --json`: mỗi `PACE-*` là một `findings` (`severity: "warning"`). (CR-1)
-- [ ] 4. `video-cutout ... --json`: `outputs` kind `cutout`, `report`, `sheet`; lỗi một ảnh là `findings` `severity: "error"` có `file`. (CR-1)
-- [ ] 5. `video-subtitles <mẫu> --json`: `outputs` kind `subtitles`; mỗi `NOTE` là `findings` code `NOTE` `severity: "warning"`. (CR-1)
-- [ ] 6. Hướng dẫn `use-vidkit` bước 0 và 6 dặn: AI chạy lệnh với `--json` và đọc `status`, `findings`, `rows`, `outputs`; người đọc chữ thì không cần. (CR-1)
+- [x] 1. `video-review <mp4> --json`: `rows` đủ, `outputs` kind `sheet`; `status` `flag` khi có `FLAG`. (CR-1)
+- [x] 2. `video-frame <mẫu> --at 1 2 --json`: hai `outputs` kind `frame`. (CR-1)
+- [x] 3. `video-pacing <mẫu> --json`: mỗi `PACE-*` là một `findings` (`severity: "warning"`). (CR-1)
+- [x] 4. `video-cutout ... --json`: `outputs` kind `cutout`, `report`, `sheet`; lỗi một ảnh là `findings` `severity: "error"` có `file`. (CR-1)
+- [x] 5. `video-subtitles <mẫu> --json`: `outputs` kind `subtitles`; mỗi `NOTE` là `findings` code `NOTE` `severity: "warning"`. (CR-1)
+- [x] 6. Hướng dẫn `use-vidkit` bước 0 và 6 dặn: AI chạy lệnh với `--json` và đọc `status`, `findings`, `rows`, `outputs`; người đọc chữ thì không cần. (CR-1)
 
 ## 4. Approach
 

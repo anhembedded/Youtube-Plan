@@ -8,6 +8,7 @@ from ..models.options import (
     BuildOptions,
     CheckOptions,
     CutoutOptions,
+    DescribeOptions,
     FrameOptions,
     FxDemoOptions,
     JoinVoiceOptions,
@@ -18,6 +19,8 @@ from ..models.options import (
     RetimeOptions,
     ReviewOptions,
     SceneOptions,
+    SplitOptions,
+    StoryboardOptions,
     SubtitlesOptions,
 )
 
@@ -26,6 +29,7 @@ __all__ = [
     "BuildCommand",
     "CheckCommand",
     "CutoutCommand",
+    "DescribeCommand",
     "FrameCommand",
     "FxDemoCommand",
     "JoinVoiceCommand",
@@ -36,6 +40,8 @@ __all__ = [
     "RetimeCommand",
     "ReviewCommand",
     "SceneCommand",
+    "SplitCommand",
+    "StoryboardCommand",
     "SubtitlesCommand",
 ]
 
@@ -158,3 +164,27 @@ class CutoutCommand(ABC):
     @abstractmethod
     def run(self, options: CutoutOptions) -> int:
         """Cut each input out and return the exit code."""
+
+
+class StoryboardCommand(ABC):
+    """Render one or more frames per scene to storyboard sheets."""
+
+    @abstractmethod
+    def run(self, options: StoryboardOptions) -> int:
+        """Draw storyboard frames and contact sheets and return exit code."""
+
+
+class SplitCommand(ABC):
+    """Split `scenes.json` into one file per scene with `include` entries."""
+
+    @abstractmethod
+    def run(self, options: SplitOptions) -> int:
+        """Split the project's scene file and return exit code."""
+
+
+class DescribeCommand(ABC):
+    """Print `scenes.json` key docs or regenerate schemas and `KEYS.md`."""
+
+    @abstractmethod
+    def run(self, options: DescribeOptions) -> int:
+        """Print key docs or write generated schema/markdown docs and return exit code."""

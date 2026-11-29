@@ -28,6 +28,7 @@ class BuiltVideo:
     seconds: float
     loudness: Loudness | None = None
     motion_cache: MotionCache | None = None
+    scene_spans: tuple = ()
 
 
 @dataclass(frozen=True)

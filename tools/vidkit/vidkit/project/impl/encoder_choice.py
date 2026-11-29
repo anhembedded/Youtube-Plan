@@ -18,7 +18,7 @@ def add_encoder_argument(parser: argparse.ArgumentParser) -> None:
                         help="auto: a hardware H.264 encoder (nvenc, amf, qsv) when one really works on this machine, else the CPU (default); cpu: always the CPU (libx264)")
 
 
-def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: EncoderChooser | None = None) -> FfmpegEncoder:
+def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: EncoderChooser | None = None, reporter=None) -> FfmpegEncoder:
     """The encoder for `args.encoder` (`auto` when the command has no such option): a hardware one that passed a test encode, or `libx264`. Prints which one is used.
 
     >>> make_encoder(argparse.Namespace(encoder="cpu"), EncodeProfile.sample()).executable
@@ -26,5 +26,9 @@ def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: Enco
     'ffmpeg'
     """
     codec = (chooser or ProbingEncoderChooser()).choose(getattr(args, "encoder", "auto"))
-    print(f"encoder: {codec}")
+    msg = f"encoder: {codec}"
+    if reporter is not None:
+        reporter.info(msg)
+    else:
+        print(msg)
     return FfmpegEncoder(profile=profile, builder=FfmpegCommandBuilder(codec))

@@ -13,7 +13,9 @@ from vidkit.qa import CheckRow, GridSheetMaker, MeterVideoChecks, ReviewProfile,
 from ..contracts.commands import ReviewCommand
 from ..contracts.review import VideoReviewer
 from ..models.options import ReviewOptions, ReviewResult
+from .console_reporter import ConsoleReporter
 from .json_niche_pack_loader import JsonNichePackLoader
+from .output_mode import add_json_argument
 from .repo_root import find_repo_root
 
 __all__ = ["StandardReviewCommand", "StandardVideoReviewer", "add_review_arguments", "run_video_review", "sample_times", "table"]
@@ -32,6 +34,7 @@ def add_review_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--no-sheets", action="store_true", help="only the table of checks")
     parser.add_argument("--niche", default=None, help="the niche whose pack gives the thresholds (default: the tool's own defaults)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
+    add_json_argument(parser)
 
 
 def sample_times(seconds: float, step: float) -> list[float]:
@@ -85,6 +88,9 @@ class StandardVideoReviewer(VideoReviewer):
         if self._reporter:
             self._reporter.info(f"phase quality checks: measuring audio and video quality on {options.video.name}...")
         rows = MeterVideoChecks(self._meter, profile, reporter=self._reporter).rows(options.video, facts.duration, facts.fps, cues)
+        if self._reporter:
+            for r in rows:
+                self._reporter.record_row(r.id, r.check, r.value, r.verdict)
         try:
             levels = self._meter.levels(options.video)
         except Exception:
@@ -98,6 +104,9 @@ class StandardVideoReviewer(VideoReviewer):
             if self._reporter:
                 self._reporter.info(f"phase contact sheets: drawing {len(times)} sample frames at {step:g}s step...")
             sheets = GridSheetMaker(self._frame_grabber, reporter=self._reporter).make(options.video, times, options.out)
+            if self._reporter:
+                for page in sheets.pages:
+                    self._reporter.record_output("sheet", page)
             self._reporter.info("\nContact sheets (look at every one): " + ", ".join(str(s) for s in sheets.pages))
             if sheets.skipped:
                 self._reporter.info("No frame at these seconds (the picture ends before the file does): " + ", ".join(f"{t:g}" for t in sheets.skipped))
@@ -118,11 +127,12 @@ class StandardReviewCommand(ReviewCommand):
         try:
             return self._reviewer.review(options).exit_code
         except (VidkitError, OSError) as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
 
-def run_video_review(args: argparse.Namespace) -> int:
+def run_video_review(args: argparse.Namespace, reporter=None) -> int:
     """Measure the video, print the table and write the sheets; the exit code is 1 when a row is `FLAG`, else 0.
 
     >>> run_video_review.__name__
@@ -141,4 +151,4 @@ def run_video_review(args: argparse.Namespace) -> int:
     )
     probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
     meter = FfmpegMeter()
-    return CommandWiring(repo_root=opts.repo, probe=probe, meter=meter).review_command().run(opts)
+    return CommandWiring(repo_root=opts.repo, reporter=reporter or ConsoleReporter(), probe=probe, meter=meter).review_command().run(opts)

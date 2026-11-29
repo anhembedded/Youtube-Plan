@@ -12,8 +12,10 @@ from vidkit.media import FfmpegAudioDecoder, FfmpegPauseDetector
 
 from ..contracts.commands import JoinVoiceCommand, RetimeCommand, SubtitlesCommand
 from ..models.options import JoinVoiceOptions, RetimeOptions, SubtitlesOptions
+from .console_reporter import ConsoleReporter
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .output_mode import add_json_argument
 from .repo_root import find_repo_root
 from .video_build_cli import load_pack
 
@@ -49,6 +51,7 @@ def add_subtitle_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--longest-pauses", nargs="+", default=[], metavar="SC-n", help="with --clips: for these scenes the ends of the sentences are the longest pauses of the scene, "
                         "whatever the length of the words; use it for a scene the NOTES show as wrong because the voice also stops at a comma")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
+    add_json_argument(parser)
 
 
 def subtitle_args(**given) -> argparse.Namespace:
@@ -175,14 +178,17 @@ class StandardSubtitlesCommand(SubtitlesCommand):
             draft = VoiceSubtitleMaker(timeline, captions, max_cps=pack.review.max_chars_per_second).make(scenes, project.voice)
             for note in draft.notes:
                 self._reporter.info("NOTE " + note)
+                self._reporter.record_finding("NOTE", "warning", note)
             if draft.notes and not options.accept:
                 print(f"{len(draft.notes)} note(s): listen to the voice; if the timing is right, run again with --accept", file=sys.stderr)
                 return 1
             SrtWriter().write(draft.cues, out)
             self._reporter.info(f"wrote {out}: {len(draft.cues)} captions, {len(draft.notes)} noted and accepted")
+            self._reporter.record_output("subtitles", out)
             return 0
         except (VidkitError, OSError) as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
 
@@ -239,7 +245,7 @@ class StandardJoinVoiceCommand(JoinVoiceCommand):
             return 1
 
 
-def run_video_subtitles(args: argparse.Namespace) -> int:
+def run_video_subtitles(args: argparse.Namespace, reporter=None) -> int:
     """Make the SRT of a project from its voice and script when it is missing or older than either; 1 when sentences need a listen and `--accept` was not given.
 
     >>> run_video_subtitles.__name__
@@ -262,7 +268,7 @@ def run_video_subtitles(args: argparse.Namespace) -> int:
         longest_pauses=tuple(getattr(args, "longest_pauses", ())),
         repo=getattr(args, "repo", None),
     )
-    return CommandWiring.create(repo_root=opts.repo).subtitles_command().run(opts)
+    return CommandWiring.create(repo_root=opts.repo, reporter=reporter or ConsoleReporter()).subtitles_command().run(opts)
 
 
 def run_video_retime(args: argparse.Namespace) -> int:

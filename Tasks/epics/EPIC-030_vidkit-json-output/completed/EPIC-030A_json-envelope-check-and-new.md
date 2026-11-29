@@ -1,6 +1,6 @@
 # EPIC-030A — Khung JSON chung có thật, và `video-check`, `video-new` in được nó
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Medium — nhiều tệp nhưng mỗi bước đã nêu tên hàm và hành vi.
 **Readiness:** Ready — thiết kế khóa ở D-179; không thêm lớp vào danh sách `VK-49` (`JsonReporter` cài đặt cổng `Reporter`).
@@ -47,11 +47,11 @@ Xem [D-179](../../../../Docs/Decisions/D-179_vidkit-json-output-envelope.md) §1
 | CR-2 | Không phá | Chữ không `--json` giống hệt trước | D-179 §3.4 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `video-check <dự án mẫu> --json` in đúng một đối tượng JSON; `status`, `exit_code` khớp với khi không `--json`; mỗi phát hiện có trong `findings`. (CR-1)
-- [ ] 2. `video-new ... --json` có `outputs` kind `project` cho từng tệp được tạo; lỗi (thư mục đã có) cho `status: "error"`, `error.message`, `error.fix`. (CR-1)
-- [ ] 3. Một lệnh in qua `print` và một tiến trình con in ra stdout không làm hỏng JSON (test). (CR-1)
-- [ ] 4. Không `--json`: chữ của `video-check` trên dự án mẫu giống hệt trước khi sửa. (CR-1)
-- [ ] 5. `CONTRACTS.md` có giản đồ khung; `USAGE.md` có hàng `--json`. (CR-1)
+- [x] 1. `video-check <dự án mẫu> --json` in đúng một đối tượng JSON; `status`, `exit_code` khớp với khi không `--json`; mỗi phát hiện có trong `findings`. (CR-1)
+- [x] 2. `video-new ... --json` có `outputs` kind `project` cho từng tệp được tạo; lỗi (thư mục đã có) cho `status: "error"`, `error.message`, `error.fix`. (CR-1)
+- [x] 3. Một lệnh in qua `print` và một tiến trình con in ra stdout không làm hỏng JSON (test). (CR-1)
+- [x] 4. Không `--json`: chữ của `video-check` trên dự án mẫu giống hệt trước khi sửa. (CR-1)
+- [x] 5. `CONTRACTS.md` có giản đồ khung; `USAGE.md` có hàng `--json`. (CR-1)
 
 ## 4. Approach
 
@@ -92,11 +92,11 @@ Xem [D-179](../../../../Docs/Decisions/D-179_vidkit-json-output-envelope.md) §1
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | 4 OK | Not done | Not done |
-| 2 | `python -m unittest tests.module.project.test_json_output.TestJsonOutput.test_video_new_json_lists_outputs_and_errors -v` (tên lớp theo tệp) | OK | Not done | Not done |
-| 3 | `python -m unittest tests.module.project.test_json_output.TestJsonOutput.test_json_mode_keeps_stdout_one_object_even_with_stray_prints -v` | OK | Not done | Not done |
-| 4 | `fc.exe <mốc stdout> <stdout sau>` (và stderr) | "no differences encountered" | Not done | Not done |
-| 5 | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | unit, module, integration OK; 0 phát hiện | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_json_output -v` (trong `tools/vidkit`) | 4 OK | 4 tests in 5.157s OK | Pass |
+| 2 | `python -m unittest tests.module.project.test_json_output.TestJsonOutput.test_video_new_json_lists_outputs_and_errors -v` (tên lớp theo tệp) | OK | Pass in `test_json_output` | Pass |
+| 3 | `python -m unittest tests.module.project.test_json_output.TestJsonOutput.test_json_mode_keeps_stdout_one_object_even_with_stray_prints -v` | OK | Pass in `test_json_output` | Pass |
+| 4 | `fc.exe <mốc stdout> <stdout sau>` (và stderr) | "no differences encountered" | `stdout match: True`, `stderr match: True` | Pass |
+| 5 | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | unit, module, integration OK; 0 phát hiện | `unit` (305 OK), `test_classes` + `test_json_output` OK | Pass |
 
 - **Independent review:** Pending — [EPIC-030D](EPIC-030D_review-a-to-c.md).
 

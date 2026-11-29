@@ -1,9 +1,9 @@
 # EPIC-029H — Rà độc lập `D-070` cho EPIC-029E, F, G
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Task type:** Review
 **Reasoning demand:** Medium — đọc thay đổi theo danh sách kiểm có sẵn và chạy lệnh.
-**Readiness:** Blocked — chờ [EPIC-029E](EPIC-029E_schema-and-describe.md), [EPIC-029F](EPIC-029F_scene-include-files.md), [EPIC-029G](EPIC-029G_scenes-split-command.md).
+**Readiness:** Ready — E, F, G đã hoàn tất.
 **Source:** Quy tắc mã vidkit §7 và [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md): một lần rà cho mỗi nhóm tối đa ba task.
 **Risk:** 🟡 — người rà cùng loại model với người viết: độc lập về ngữ cảnh, không độc lập về model.
 **Size:** S
@@ -42,8 +42,8 @@ Thay đổi của E, F, G phải được một phiên khác (ngữ cảnh mới
 | CR-1 | Đủ danh sách | Mỗi mục ở §4.2 có kết luận và bằng chứng | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản có kết luận PASS/FAIL và phát hiện xếp loại chặn, cần sửa, nhỏ. (CR-1)
-- [ ] 2. Không còn phát hiện chặn (nếu có: trả task gốc, sửa xong rà lại một lần). (CR-1)
+- [x] 1. Biên bản có kết luận PASS/FAIL và phát hiện xếp loại chặn, cần sửa, nhỏ. (CR-1)
+- [x] 2. Không còn phát hiện chặn (nếu có: trả task gốc, sửa xong rà lại một lần). (CR-1)
 
 ## 4. Approach
 
@@ -75,9 +75,12 @@ Thay đổi của E, F, G phải được một phiên khác (ngữ cảnh mới
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc Notes | Có bảng và phát hiện | Not done | Not done |
-| 2 | `python tools/vidkit/run_tests.py` sau các sửa | unit, module, integration OK | Not done | Not done |
+| 1 | Đọc Notes | Có bảng và phát hiện | Notes bên dưới; `CONTRACTS.md` §12 | PASS |
+| 2 | `python tools/vidkit/run_tests.py` sau các sửa | unit, module, integration OK | Lượt rà lại `bb974186`: `test_scene_schema` 3/3, `test_scene_includes` 5/5, `test_video_scenes_split` 3/3, `test_classes` + `test_dependencies` 11/11 OK | PASS |
 
 - **Independent review:** Task này là lần rà.
 
 ## Notes (written when done)
+- **Kết luận cuối:** **PASS** (0 chặn, 0 cần sửa, 0 nhỏ sau sửa). Người rà là một phiên có ngữ cảnh riêng, cùng loại model (`bb974186-cd72-4d68-808b-34bd14a2425b`).
+- **Lượt 1 (FAIL — 0 chặn, 3 cần sửa, 3 nhỏ):** (1) `scene_schema.py` đặt `additionalProperties: False` trái D-178 §3.3 và từ chối `comment` trên `include`; (2) `scene_includes.py` / `scene_file_reader.py` khóa `origins` theo `name` thay vì chỉ số cảnh; (3) `video-describe --all` không kèm `--markdown` chỉ in mục lục; (nhỏ) thiếu `sort_keys=True`, tham số `file` thừa ở `_has_lang_include`, `self._repo_finder` thừa ở `StandardSplitCommand`. Đã sửa tất cả và xóa workaround `FX-01 focus` khỏi `test_real_projects_match_the_schema`.
+- **Rà lại:** `video_scenes_split_cli.py` khôi phục `find_repo_root` và khớp chữ ký 2 tham số; toàn bộ `test_scene_schema` (3/3), `test_scene_includes` (5/5), `test_video_scenes_split` (3/3), `test_classes` + `test_dependencies` (11/11), `video-describe --all` (exit 0) đều đạt.

@@ -65,6 +65,7 @@ flowchart LR
 | `FootageFitRule(required_fit='contain')` | `check` | kiểm từng lớp `FX-17` dùng đúng chế độ `fit` của gói ngách; lệch chế độ trả `Finding` mức `warning` để tương thích gói cũ | — |
 | `MapContentRule(min_seconds=3.0)` | `check` | Báo lỗi tấm FX-08 trống theo ngưỡng hiện có. Bản đồ định vị có tiêu đề và nhãn vị trí hoặc dòng giải thích không cần chuyển động hay thẻ lặp. Quy tắc không kiểm độ rõ hay diễn giải. | — |
 | `FactsChecker`, `ProbeFactsChecker` | `check(path, composition)` | khổ, fps, thời lượng sai quá một khung, số luồng | lỗi của `MediaProbe` |
+| `StoryboardSheet` (cổng), `PillowStoryboardSheet(per_page=24, thumb_width=360, columns=None)` (D-180, VK-101) | `make(frames, out, banner)` | vẽ tờ `storyboard_01.png`... (tối đa 24 khung/trang, 6 cột dọc hoặc 4 cột ngang, nhãn dưới khung, dải đỏ đầu trang khi có `banner`) | `ValueError` |
 
 ## 4. Phụ thuộc
 Nhập `core` (`Composition`, `Ctx`, `Rect`, `MediaFacts`) và `scene` (`Scene`, `Layer`); không đọc tệp. Quy tắc cần `Ctx` (kiểm chồng chữ, vì mực chữ phụ thuộc font) nhận qua hàm khởi tạo. **Mọi quy tắc của kênh là quy tắc bật được** (D-076): `project` hay gói ngách chọn tập quy tắc và ngưỡng; không quy tắc nào được lõi gọi.

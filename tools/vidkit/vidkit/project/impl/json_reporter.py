@@ -1,0 +1,82 @@
+"""The reporter that collects structured results and emits one JSON envelope (D-179)."""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+from typing import IO
+
+from vidkit.core import Reporter
+
+__all__ = ["JsonReporter"]
+
+
+class JsonReporter(Reporter):
+    """Collects messages, findings, rows, outputs and errors for `--json` while mirroring text progress to stderr.
+
+    >>> JsonReporter().envelope("video-check", 0)["status"]
+    'ok'
+    """
+
+    def __init__(self) -> None:
+        self._messages: list[dict[str, str]] = []
+        self._findings: list[dict[str, object]] = []
+        self._rows: list[dict[str, str]] = []
+        self._outputs: list[dict[str, str]] = []
+        self._error: dict[str, object] | None = None
+
+    def info(self, message: str) -> None:
+        """Record an info line and mirror it to stderr."""
+        self._messages.append({"level": "info", "text": message})
+        print(message, file=sys.stderr, flush=True)
+
+    def warn(self, message: str) -> None:
+        """Record a warning line and mirror it to stderr."""
+        self._messages.append({"level": "warn", "text": message})
+        print(message, file=sys.stderr, flush=True)
+
+    def error(self, message: str) -> None:
+        """Record an error line and mirror it to stderr."""
+        self._messages.append({"level": "error", "text": message})
+        print(message, file=sys.stderr, flush=True)
+
+    def record_finding(self, code: str, severity: str, message: str, scene: str | None = None, second: float | None = None, file: str | None = None, fix: str | None = None) -> None:
+        """Store one structured lint or check finding."""
+        self._findings.append({"code": code, "severity": severity, "message": message, "scene": scene, "second": second, "file": file, "fix": fix})
+
+    def record_row(self, row_id: str, check: str, value: str, verdict: str) -> None:
+        """Store one structured review row."""
+        self._rows.append({"id": row_id, "check": check, "value": value, "verdict": verdict})
+
+    def record_output(self, kind: str, path: object) -> None:
+        """Store one generated output artifact with an absolute POSIX path."""
+        self._outputs.append({"kind": kind, "path": Path(str(path)).resolve().as_posix()})
+
+    def record_error(self, message: str, file: str | None = None, scene: str | None = None, second: float | None = None, fix: str | None = None) -> None:
+        """Store the structured error that stopped the command."""
+        self._error = {"message": message, "file": file, "scene": scene, "second": second, "fix": fix}
+
+    def envelope(self, command: str, exit_code: int) -> dict[str, object]:
+        """Build the schema-1 JSON envelope for `command` and `exit_code`."""
+        if self._error is not None:
+            status = "error"
+        elif any(r["verdict"] == "FLAG" for r in self._rows) or any(f["severity"] == "error" for f in self._findings) or exit_code != 0:
+            status = "flag"
+        else:
+            status = "ok"
+        return {
+            "vidkit": 1,
+            "command": command,
+            "status": status,
+            "exit_code": exit_code,
+            "error": self._error,
+            "findings": list(self._findings),
+            "rows": list(self._rows),
+            "outputs": list(self._outputs),
+            "messages": list(self._messages),
+        }
+
+    def emit(self, stream: IO[str], command: str, exit_code: int) -> None:
+        """Write the JSON envelope as one line to `stream` and flush."""
+        stream.write(json.dumps(self.envelope(command, exit_code), ensure_ascii=False) + "\n")
+        stream.flush()

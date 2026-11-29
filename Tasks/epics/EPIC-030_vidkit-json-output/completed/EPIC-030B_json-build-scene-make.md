@@ -1,9 +1,9 @@
 # EPIC-030B — `video-build`, `video-scene`, `video-make` in được khung JSON với phát hiện lint, hàng kiểm và tệp ra
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Medium — phải đi theo reporter qua lệnh lồng nhau của `video-make`; mọi chỗ đã liệt kê.
-**Readiness:** Blocked — chờ [EPIC-030A](EPIC-030A_json-envelope-check-and-new.md) (khung, `make_reporter`, `run_with_json`).
+**Readiness:** Ready — [EPIC-030A](../completed/EPIC-030A_json-envelope-check-and-new.md) đã xong.
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟡 — `video-make` gọi ba lệnh khác; bỏ sót một chỗ tạo `ConsoleReporter()` thì hàng kiểm không vào khung.
 **Size:** M
@@ -46,11 +46,11 @@ D-179 §3.2 bước 3 liệt kê các chỗ tạo `ConsoleReporter()` phải tha
 | CR-2 | Không phá | Chữ không `--json` giống hệt (so trước và sau) | D-179 §3.4 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `video-build <mẫu> --lint-only --json`: `findings` có mọi phát hiện lint; với `scenes.json` hỏng, `status: "error"` và `error.fix`. (CR-1)
-- [ ] 2. `video-scene <mẫu> SC-1 --json`: `outputs` có `clip`. (CR-1)
-- [ ] 3. `video-make <mẫu> --json`: `rows` của bước kiểm, `outputs` có `video`, các `sheet`, `manifest`; stdout là một đối tượng JSON. (CR-1)
-- [ ] 4. Không còn `ConsoleReporter()` trong ba tệp trên ngoài giá trị mặc định `reporter or ConsoleReporter()`. (CR-1)
-- [ ] 5. Chữ không `--json` của `video-build --lint-only` (có lỗi và không lỗi) giống hệt trước. (CR-1)
+- [x] 1. `video-build <mẫu> --lint-only --json`: `findings` có mọi phát hiện lint; với `scenes.json` hỏng, `status: "error"` và `error.fix`. (CR-1)
+- [x] 2. `video-scene <mẫu> SC-1 --json`: `outputs` có `clip`. (CR-1)
+- [x] 3. `video-make <mẫu> --json`: `rows` của bước kiểm, `outputs` có `video`, các `sheet`, `manifest`; stdout là một đối tượng JSON. (CR-1)
+- [x] 4. Không còn `ConsoleReporter()` trong ba tệp trên ngoài giá trị mặc định `reporter or ConsoleReporter()`. (CR-1)
+- [x] 5. Chữ không `--json` của `video-build --lint-only` (có lỗi và không lỗi) giống hệt trước. (CR-1)
 
 ## 4. Approach
 

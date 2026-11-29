@@ -10,7 +10,7 @@
 - **Chờ:** owner xem clip mẫu của các hiệu ứng mới (đã cài đủ FX-01 đến FX-18) ở EPIC-009P.
 - **Tiếp theo:** thêm hiệu ứng mới khi cần (một hàng mới, một class, một ảnh vàng) theo thứ tự bảng.
 
-Clip demo của từng hiệu ứng (có tiếng động): [demos/fx](../../demos/fx/README.md).
+Clip demo của từng hiệu ứng (có tiếng động): [demos/fx](../../demos/fx/README.md). Từ điển khóa tự động sinh của từng hiệu ứng và `scenes.json`: [KEYS.md](KEYS.md) (`python -m vidkit video-describe`).
 
 ## 1. Danh mục
 Cột "Loại": `motion` (đưa hệ số phóng theo thời gian cho lớp ảnh), `layer` (một lớp vẽ trên cảnh), `transition` (trộn hai khung). "Động": hiệu ứng có chuyển động theo thời gian hay không (VK-15). "Mã CH-15" chỉ để tra chéo sang danh mục hiệu ứng của kênh AMN-8, không phải ràng buộc.

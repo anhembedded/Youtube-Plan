@@ -1,0 +1,476 @@
+# Từ điển khóa `scenes.json`
+
+Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`python -m vidkit video-describe --write-docs`, D-178, VK-98). Không sửa tay.
+
+## Khóa cấp cao nhất (`scenes.json`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `$schema_version` | `integer` | — | Phiên bản giản đồ `scenes.json` (bí danh cũ của `version`). |
+| `version` | `integer` | `1` | Phiên bản giản đồ `scenes.json`. |
+| `tail` | `number` | `0.0` | Số giây giữ thêm sau câu cuối cùng. |
+| `lang` | `string` | — | Mã ngôn ngữ gốc của tệp cảnh (ví dụ `en`, `vi`). |
+| `phrases` | `object` | — | Bảng cụm chữ theo ngôn ngữ để đối chiếu mốc `say` xuyên ngôn ngữ. |
+| `pictures` | `object` | — | Bảng ánh xạ mã `VA-nn` tới đường dẫn ảnh. |
+| `clips` | `object` | — | Bảng ánh xạ mã `VA-nn` tới tệp video hoặc thư mục chuỗi PNG. |
+| `motions` | `object` | — | Bảng khai báo chuỗi đồ họa động Remotion theo mã. |
+| `scenes` | `list` | — | Danh sách các cảnh hoặc mục `{"include": "..."}`. |
+| `join` | `object` | — | Chuyển cảnh mặc định giữa các cảnh (`fx`, `seconds`). |
+| `loudness` | `object` | — | Mục tiêu âm lượng đầu ra (`lufs`, `true_peak_db`). |
+| `sound_levels` | `object` | — | Mức đo sẵn cho tiếng động và nhạc nền. |
+| `voice_mean_db` | `number` | — | Mức âm lượng trung bình của giọng đọc (dB). |
+| `music_below_db` | `number` | — | Số dB nhạc nền nằm dưới giọng đọc. |
+| `source_size` | `integer` | — | Cỡ chữ mặc định của dòng nguồn. |
+| `picture_tones` | `object` | — | Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`. |
+| `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
+| `schema` | `integer` | — | Phiên bản giản đồ `scenes.json` (bí danh của `version`). |
+| `$schema` | `string` | — | Đường dẫn tới giản đồ JSON cho trình soạn thảo. |
+
+## Khóa một cảnh (`scene`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `name` | `string` | — | Tên cảnh khớp với kịch bản (ví dụ `SC-1`). |
+| `source` | `string` | — | Dòng nguồn mặc định cho các ảnh trong cảnh. |
+| `cameras` | `object` | — | Bảng camera của cảnh, khóa là tên camera. |
+| `layers` | `list` | — | Danh sách lớp hiệu ứng từ dưới lên trên. |
+| `title` | `object` | — | Tiêu đề của cảnh (`text`, `at`, `until`, `size`). |
+| `subtitles` | `bool` | `True` | Bật hoặc tắt phụ đề trong cảnh. |
+| `subtitle` | `object` | — | Ghi đè kiểu phụ đề riêng cho cảnh. |
+| `sfx` | `list` | — | Danh sách hiệu ứng âm thanh trong cảnh. |
+| `music` | `any` | — | Nhạc nền riêng của cảnh (một đối tượng hoặc danh sách). |
+| `source_y` | `number` | — | Tọa độ dọc của dòng nguồn trong cảnh. |
+| `source_column` | `any` | — | Cột ngang của dòng nguồn (`[x0, x1]` hoặc tên). |
+| `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
+
+## Khóa camera (`cameras.<tên>`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `picture` | `string` | — | Mã ảnh `VA-nn` mà camera chiếu. |
+| `keys` | `list` | — | Danh sách khóa camera theo thời gian. |
+| `ease` | `string` | `smooth` | Đường nội suy giữa các khóa (`smooth`, `linear`, `curve`). (chọn: `smooth`, `linear`, `curve`) |
+| `through` | `number` | `0.0` | Số giây kéo tiếp quỹ đạo sang đoạn chuyển cảnh sau. |
+
+## Khóa điểm dừng camera (`cameras.<tên>.keys[]`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `t` | `moment` | — | Thời điểm khóa trong cảnh (giây, `end`, hoặc `{"say": ...}`). |
+| `x` | `number` | — | Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel). |
+| `y` | `number` | — | Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel). |
+| `w` | `number` | — | Bề rộng khung cắt theo chiều rộng ảnh. |
+
+## Khóa tiêu đề cảnh (`title`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `text` | `string` | — | Nội dung chữ tiêu đề. |
+| `at` | `moment` | `0.0` | Thời điểm hiện tiêu đề. |
+| `until` | `moment` | — | Thời điểm tắt tiêu đề. |
+| `size` | `integer` | `64` | Cỡ chữ tiêu đề (điểm ảnh). |
+
+## Khóa kiểu phụ đề cảnh (`subtitle`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `size` | `integer` | — | Cỡ chữ phụ đề trong cảnh. |
+| `bottom` | `number` | — | Vị trí đáy phụ đề theo chiều cao khung. |
+| `edge` | `number` | — | Thời gian mờ vào/ra phụ đề. |
+| `highlight` | `bool` | — | Tô sáng từng từ đang đọc. |
+
+## Khóa tiếng động (`sfx[]`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `id` | `string` | — | Mã tiếng động (`SFX-nn` hoặc tên tệp trong `sounds/`). |
+| `at` | `moment` | `0.0` | Thời điểm bắt đầu phát. |
+| `until` | `moment` | — | Thời điểm kết thúc phát. |
+| `seconds` | `number` | — | Thời lượng phát tính bằng giây. |
+| `loop` | `bool` | `False` | Lặp lại cho tới `until`. |
+| `fade` | `any` | — | Thời gian mờ vào/ra (một số hoặc `[vào, ra]`). |
+
+## Khóa nhạc nền (`music`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `id` | `string` | — | Mã nhạc nền trong `sounds/` hoặc `music/`. |
+| `below_db` | `number` | — | Số dB nhạc nằm dưới giọng đọc. |
+| `from` | `moment` | `0.0` | Thời điểm bắt đầu nhạc. |
+| `until` | `moment` | `end` | Thời điểm kết thúc nhạc. |
+| `fade` | `any` | — | Thời gian mờ vào/ra (một số hoặc `[vào, ra]`). |
+| `continue` | `bool` | `False` | Nối tiếp nhạc từ cảnh trước không đặt lại về 0:00. |
+
+## Khóa chung của mọi lớp (`layers[]`)
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `fx` | `string` | — | Mã hiệu ứng (`FX-01` đến `FX-29`). |
+| `source` | `string` | — | Dòng nguồn riêng cho lớp ảnh. |
+| `span` | `span` | — | Khoảng thời gian hiện `[bắt_đầu, kết_thúc]`. |
+| `source_y` | `number` | — | Tọa độ dọc dòng nguồn cho lớp này. |
+| `source_column` | `any` | — | Cột ngang cho dòng nguồn (`[x0, x1]` hoặc tên). |
+| `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
+
+## Hiệu ứng `FX-01`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `picture` | `string` | — | Mã ảnh VA-nn trong bảng `pictures`. |
+| `dz` | `number` | `0.03` | Tỉ lệ phóng chậm trong suốt khoảng hiện. |
+| `max_zoom` | `number` | — | Hệ số phóng tối đa. |
+| `backdrop` | `rgb` | — | Màu nền thay cho màu rút từ ảnh. |
+| `transparent` | `bool` | `False` | Giữ kênh trong suốt PNG để ghép lên lớp dưới. |
+
+## Hiệu ứng `FX-02`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `camera` | `string` | — | Tên camera khai báo trong `cameras` của cảnh. |
+| `picture` | `string` | — | Mã ảnh VA-nn trong bảng `pictures`. |
+| `backdrop` | `rgb` | — | Màu nền thay cho màu rút từ ảnh. |
+| `transparent` | `bool` | `False` | Giữ kênh trong suốt PNG để ghép lên lớp dưới. |
+
+## Hiệu ứng `FX-03`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `camera` | `string` | — | Tên camera đặt vùng sáng. |
+| `box` | `box` | `(0, 0, 0, 0)` | Vùng sáng `[x0, y0, x1, y1]` theo phần ảnh hoặc phần khung. |
+| `dim` | `number` | `0.6` | Độ tối phủ bên ngoài vùng sáng (0 đến 1). |
+
+## Hiệu ứng `FX-04`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `camera` | `string` | — | Tên camera đặt thước đo. |
+| `box` | `box` | `(0, 0, 0, 0)` | Đoạn hoặc hộp `[x0, y0, x1, y1]` cần đo. |
+| `label` | `string` | — | Chữ số đo ghi cạnh ngoặc. |
+| `horizontal` | `bool` | `True` | Ngoặc nằm ngang (`true`) hay dọc (`false`). |
+
+## Hiệu ứng `FX-05`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `picture` | `string` | — | Mã ảnh VA-nn; bỏ trống khi phóng từ khung đang hiện. |
+| `camera` | `string` | — | Tên camera; bỏ trống khi phóng từ khung đang hiện. |
+| `box` | `box` | `(0, 0, 0, 0)` | Vùng kính lúp `[x0, y0, x1, y1]`. |
+| `to_box` | `box` | — | Vùng đích để kính lúp trượt tới khi không có `picture`. |
+| `size` | `number` | — | Đường kính kính lúp theo phần chiều rộng khung. |
+| `anchor` | `point` | — | Tâm đặt kính lúp `[x, y]` theo phần khung. |
+| `zoom_in` | `number` | — | Hệ số phóng bên trong kính lúp. |
+| `edge` | `number` | — | Thời gian mờ vào/ra của kính lúp (giây). |
+| `room` | `number` | — | Khoảng hở quanh kính lúp khi đặt cạnh vùng gốc. |
+
+## Hiệu ứng `FX-06`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `pictures` | `list` | — | Hai mã ảnh `[trên, dưới]` để so sánh. |
+| `boxes` | `list` | — | Hai hộp `[hộp_1, hộp_2]` cắt từ hai ảnh. |
+| `real_widths` | `list` | — | Bề rộng thật của hai vật để tính tỉ lệ. |
+| `labels` | `list` | — | Hai nhãn cho hai nửa so sánh. |
+| `slide` | `number` | `0.6` | Thời gian trượt vào vị trí so sánh (giây). |
+| `push` | `number` | `0.05` | Biên độ đẩy nhẹ mỗi nửa. |
+| `margin` | `number` | `1.7` | Lề giữa hai nửa và mép khung. |
+| `layout` | `string` | `rows` | Kiểu xếp hai nửa (`rows` hoặc `columns`). (chọn: `rows`, `columns`) |
+| `marks` | `list` | — | Danh sách dấu nhấn trên ảnh so sánh. |
+| `sources` | `list` | — | Nguồn riêng cho từng ảnh trong cặp. |
+| `label_gap` | `number` | — | Khoảng cách giữa nhãn và ảnh. |
+| `reveal_under` | `bool` | `False` | Hiện ảnh dưới dần theo đường quét. |
+| `fade_out` | `number` | — | Thời gian mờ ra ở cuối lớp (giây). |
+
+## Hiệu ứng `FX-07`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `lines` | `list` | — | Các dòng chữ của thẻ (chuỗi, `---`, hoặc `{text, style, opacity}`). |
+| `card` | `string` | — | Tên kiểu thẻ hoặc mã màu thẻ. |
+| `camera` | `string` | — | Tên camera gắn thẻ. |
+| `box` | `box` | — | Hộp đặt thẻ `[x0, y0, x1, y1]`. |
+| `backdrop` | `rgb` | — | Màu nền thẻ. |
+| `opacity` | `number` | — | Độ đục toàn thẻ (0 đến 1). |
+| `emphasis` | `list` | — | Danh sách cụm chữ được đổi màu nhấn theo thời điểm. |
+| `panel` | `bool` | — | Vẽ khung nền thẻ (`true`) hay chỉ chữ (`false`). |
+| `column` | `any` | — | Cột đặt thẻ khi chia cột (`[x0, x1]` hoặc tên). |
+| `y` | `number` | — | Tọa độ dọc của thẻ (phần chiều cao khung). |
+| `size` | `integer` | — | Cỡ chữ của thẻ (điểm ảnh). |
+
+## Hiệu ứng `FX-08`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `map` | `object` | — | Khai báo các lớp và tên địa danh bản đồ vẽ cho chính sách ngách. |
+| `routes` | `list` | — | Danh sách tuyến đường vẽ trên bản đồ. |
+| `stops` | `list` | — | Danh sách điểm dừng đánh dấu trên bản đồ. |
+| `camera` | `string` | — | Tên camera theo bản đồ. |
+| `points` | `list` | — | Danh sách tọa độ điểm `[kinh, vĩ]`. |
+| `draw_seconds` | `number` | `2.0` | Thời gian vẽ tuyến đường (giây). |
+| `style` | `string` | — | Tên kiểu bản đồ (cũ, ưu tiên `look`). |
+| `window` | `list` | — | Khung địa lý `[lon_min, lat_min, lon_max, lat_max]`. |
+| `places` | `list` | — | Danh sách địa danh hiển thị trên bản đồ. |
+| `rivers` | `list` | — | Danh sách sông ngòi hiển thị trên bản đồ. |
+| `border_policy` | `string` | `none` | Kiểu vẽ biên giới (`none` hoặc `dashed`). (chọn: `none`, `dashed`) |
+| `fig` | `string` | `FIG. 1` | Số hình minh họa góc trên bản đồ. |
+| `title` | `string` | — | Tiêu đề chính của tấm bản đồ. |
+| `subtitle` | `string` | — | Phụ đề của tấm bản đồ. |
+| `footer` | `string` | — | Chú thích chân bản đồ. |
+| `map_box` | `box` | — | Hộp đặt bản đồ trong khung `[x0, y0, x1, y1]`. |
+| `route_label` | `string` | — | Nhãn chung cho tuyến đường. |
+| `push` | `number` | `0.0` | Biên độ phóng nhẹ trên bản đồ. |
+| `zoom_from` | `list` | — | Khung địa lý ban đầu `[lon_min, lat_min, lon_max, lat_max]` trước khi thu phóng. |
+| `route_span` | `span` | — | Khoảng thời gian `[bắt_đầu, kết_thúc]` vẽ tuyến. |
+| `relief` | `bool` | `True` | Bật nền địa hình nổi. |
+| `tracks` | `list` | — | Các tuyến di chuyển có mũi tên và mốc thời gian. |
+| `zones` | `list` | — | Các vùng tiếp xúc hoặc vùng tô bán trong suốt. |
+| `fill` | `bool` | — | Tô đặc vùng bản đồ. |
+| `descend_from` | `list` | — | Khung địa lý bắt đầu hạ góc nhìn `[lon0, lat0, lon1, lat1]`. |
+| `label_scale` | `number` | — | Hệ số phóng cỡ chữ nhãn trên bản đồ. |
+| `subtitle_top` | `number` | — | Vị trí dọc của phụ đề bản đồ. |
+| `look` | `string` | — | Diện mạo bản đồ (`paper`, `dark`, `glass`, `vellum`). (chọn: `paper`, `dark`, `glass`, `vellum`) |
+| `tilt` | `bool` | — | Nghiêng nhẹ phối cảnh bản đồ. |
+| `border_colour` | `rgb` | — | Màu viền nét đứt của bản đồ. |
+| `border_width` | `number` | — | Độ dày viền nét đứt của bản đồ. |
+| `regions` | `list` | — | Các vùng địa giới hành chính cần tô màu. |
+| `region_datasets` | `list` | — | Danh sách tệp GeoJSON cho `regions`. |
+| `region_styles` | `object` | — | Bảng kiểu tô và viền theo tên vùng. |
+| `region_name_prop` | `string` | — | Tên thuộc tính GeoJSON chứa tên vùng. |
+| `land_dataset` | `string` | — | Bộ dữ liệu đất liền (ví dụ `10m`, `50m`). |
+| `border_dataset` | `string` | — | Bộ dữ liệu biên giới đồng bộ với đất liền. |
+| `legend` | `list` | — | Danh sách mục trong hộp chú giải bản đồ. |
+| `scale_bar` | `bool` | — | Hiện thước tỉ lệ trên bản đồ. |
+| `graticule` | `bool` | — | Hiện lưới kinh vĩ tuyến trên bản đồ. |
+
+## Hiệu ứng `FX-09`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `question` | `string` | — | Câu hỏi đặt ở đầu thẻ. |
+| `options` | `list` | — | Các phương án trả lời. |
+| `answer` | `string` | — | Đáp án đúng. |
+| `lines` | `list` | — | Các dòng chữ của thẻ. |
+| `opacity` | `number` | — | Độ đục toàn thẻ (0 đến 1). |
+| `emphasis` | `list` | — | Danh sách cụm chữ nhấn sáng theo thời điểm. |
+| `panel` | `bool` | — | Vẽ khung nền thẻ (`true`) hay chỉ chữ (`false`). |
+| `column` | `any` | — | Cột đặt thẻ (`[x0, x1]` hoặc tên). |
+| `y` | `number` | — | Tọa độ dọc của thẻ. |
+| `size` | `integer` | — | Cỡ chữ của thẻ. |
+
+## Hiệu ứng `FX-10`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `lines` | `list` | — | Các dòng chữ của thẻ hai lớp. |
+| `card` | `string` | — | Tên kiểu thẻ. |
+| `camera` | `string` | — | Tên camera gắn thẻ. |
+| `box` | `box` | — | Hộp đặt thẻ `[x0, y0, x1, y1]`. |
+| `opacity` | `number` | — | Độ đục toàn thẻ (0 đến 1). |
+| `emphasis` | `list` | — | Danh sách cụm chữ nhấn sáng theo thời điểm. |
+| `panel` | `bool` | — | Vẽ khung nền thẻ (`true`) hay chỉ chữ (`false`). |
+| `column` | `any` | — | Cột đặt thẻ (`[x0, x1]` hoặc tên). |
+| `y` | `number` | — | Tọa độ dọc của thẻ. |
+| `size` | `integer` | — | Cỡ chữ của thẻ. |
+
+## Hiệu ứng `FX-15`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `entries` | `list` | — | Các mục mốc thời gian `[mốc, nội_dung]`. |
+| `figure` | `any` | — | Số hoặc cặp nhãn hình minh họa. |
+| `style` | `string` | — | Kiểu dòng thời gian (`ruler` hoặc mặc định). |
+| `start_year` | `number` | — | Năm bắt đầu của thước thời gian. |
+| `end_year` | `number` | — | Năm kết thúc của thước thời gian. |
+| `title` | `string` | — | Tiêu đề thước thời gian. |
+| `fig` | `string` | — | Nhãn hình minh họa. |
+| `subtitle` | `string` | — | Phụ đề thước thời gian. |
+| `footer` | `string` | — | Chú thích chân thước thời gian. |
+| `events` | `list` | — | Các sự kiện đánh dấu trên thước. |
+| `dimensions` | `list` | — | Các đoạn đo khoảng cách năm trên thước. |
+| `silences` | `list` | — | Các khoảng lặng đánh dấu trên thước. |
+| `break` | `any` | — | Điểm ngắt quãng trên thước (bí danh `scale_break`). |
+| `scale_break` | `any` | — | Điểm ngắt quãng trên thước. |
+| `major_step` | `number` | `20.0` | Bước chia vạch chính (năm). |
+| `minor_step` | `number` | `5.0` | Bước chia vạch phụ (năm). |
+| `y` | `number` | `0.6` | Tọa độ dọc của thước thời gian. |
+| `cursor` | `list` | — | Cặp mốc `[bắt_đầu, kết_thúc]` cho con trỏ chạy dọc dòng thời gian. |
+| `orientation` | `string` | `vertical` | Hướng dòng thời gian (`vertical` hoặc `horizontal`). (chọn: `vertical`, `horizontal`) |
+
+## Hiệu ứng `FX-16`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `pictures` | `list` | — | Danh sách mã ảnh hiển thị trong lưới. |
+| `cells` | `list` | — | Danh sách ô lưới chi tiết. |
+| `boxes` | `list` | — | Danh sách hộp cắt từ ảnh. |
+| `labels` | `list` | — | Nhãn cho từng ô trong lưới. |
+| `camera` | `string` | — | Tên camera của lưới. |
+| `focus` | `box` | `(0.0, 0.0, 0.0, 0.0)` | Hộp tập trung `[x0, y0, x1, y1]`. |
+| `columns` | `integer` | — | Số cột của lưới. |
+| `split` | `number` | — | Thời điểm tách sang lưới. |
+| `slide` | `number` | — | Thời gian trượt vào vị trí. |
+| `push` | `number` | — | Biên độ đẩy nhẹ trên lưới. |
+| `margin` | `number` | — | Lề quanh lưới. |
+| `since` | `any` | — | Mốc bắt đầu hiện lưới. |
+
+## Hiệu ứng `FX-17`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `clip` | `string` | — | Mã clip trong `clips` hoặc chuỗi chuyển động trong `motions`. |
+| `mode` | `string` | `fill` | Chế độ phát clip (`fill` hoặc `fit`). |
+| `from` | `number` | `0.0` | Giây bắt đầu cắt trong clip nguồn. |
+| `speed` | `number` | `1.0` | Tốc độ phát clip. |
+| `fade` | `any` | — | Thời gian mờ vào/ra (một số hoặc `[vào, ra]`). |
+| `push` | `number` | — | Biên độ phóng nhẹ trên clip. |
+| `grain` | `number` | — | Độ nhiễu hạt phim phủ lên clip. |
+| `vignette` | `number` | — | Độ tối bốn góc phủ lên clip. |
+| `fit` | `string` | — | Cách vừa khung (`cover` hoặc `contain`). (chọn: `cover`, `contain`) |
+| `focus` | `point` | — | Điểm trọng tâm `[x, y]` khi cắt khung. |
+| `seed` | `integer` | `0` | Hạt giống ngẫu nhiên cho nhiễu hạt. |
+| `crop` | `box` | — | Hộp cắt trên clip nguồn `[x0, y0, x1, y1]`. |
+| `box` | `box` | — | Hộp đặt clip góc nhỏ `[x0, y0, x1, y1]`. |
+| `rect` | `box` | — | Hộp đặt clip góc nhỏ (ưu tiên hơn `box`). |
+| `border` | `bool` | `True` | Vẽ viền quanh clip góc nhỏ. |
+| `transparent` | `bool` | `False` | Ghép kênh alpha thẳng RGBA lên lớp dưới. |
+| `map` | `object` | — | Khai báo lớp và địa danh bản đồ cho chính sách ngách. |
+
+## Hiệu ứng `FX-18`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `picture` | `string` | — | Mã ảnh nền để bám điểm (`snap`). |
+| `camera` | `string` | — | Tên camera chung với ảnh nền. |
+| `tracks` | `list` | — | Danh sách đường di chuyển và phát bắn. |
+
+## Hiệu ứng `FX-19`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `category` | `string` | — | Loại nguồn (`LỜI KỂ`, `HỒ SƠ`, `ẢNH`, `NGÀY NAY`). |
+| `text` | `string` | — | Chữ hiển thị trên thẻ nguồn. |
+| `country` | `string` | — | Quốc gia gắn trên thẻ nguồn. |
+| `badge` | `string` | — | Nhãn phụ hoặc huy hiệu. |
+| `y` | `number` | `0.08` | Tọa độ dọc của thẻ nguồn. |
+| `x` | `number` | — | Tọa độ ngang của thẻ nguồn. |
+| `size` | `integer` | `36` | Cỡ chữ thẻ nguồn. |
+
+## Hiệu ứng `FX-20`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `text` | `string` | — | Chữ ngày tháng hoặc địa điểm. |
+| `y` | `number` | `0.12` | Tọa độ dọc của dòng định vị. |
+| `x` | `number` | — | Tọa độ ngang của dòng định vị. |
+| `size` | `integer` | `42` | Cỡ chữ dòng định vị. |
+| `align` | `string` | `center` | Căn lề chữ (`left`, `center`, `right`). |
+
+## Hiệu ứng `FX-21`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `title` | `string` | — | Tên hiện vật hoặc tiêu đề thẻ kết. |
+| `eyebrow` | `string` | — | Dòng đề mục nhỏ phía trên. |
+| `subtitle` | `string` | — | Phụ đề thẻ kết. |
+| `fields` | `list` | — | Lưới cặp `[nhãn, giá_trị]`. |
+| `museum` | `string` | — | Tên bảo tàng hoặc nguồn lưu trữ. |
+| `credit` | `string` | — | Dòng ghi công ảnh/tư liệu. |
+| `promise` | `string` | — | Dòng cam kết của kênh. |
+| `follow` | `string` | — | Chữ thanh kêu gọi theo dõi. |
+| `bottom` | `number` | — | Lề đáy của thẻ kết. |
+
+## Hiệu ứng `FX-22`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `name` | `string` | — | Tên hiện vật. |
+| `lines` | `list` | — | Các dòng phụ (bảo tàng, số hiệu, nguồn ảnh). |
+| `top` | `number` | — | Tọa độ đỉnh khối chú thích. |
+| `at` | `point` | — | Tọa độ `[x, y]` đặt cạnh vật thể. |
+| `align` | `string` | — | Căn lề khối chú thích. |
+| `size` | `integer` | — | Cỡ chữ chú thích. |
+
+## Hiệu ứng `FX-23`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `camera` | `string` | — | Tên camera chính để bản đồ thu nhỏ theo dõi. |
+| `picture` | `string` | — | Mã ảnh toàn cảnh của bản đồ thu nhỏ. |
+| `labels` | `list` | — | Hai nhãn `[đầu_cuộn, cuối_cuộn]`. |
+| `view` | `list` | — | Khung cố định `[x0, y0, x1, y1]` theo pixel ảnh khi không theo camera. |
+| `width` | `number` | — | Bề rộng dải theo phần chiều rộng khung. |
+| `top` | `number` | — | Tọa độ đỉnh của dải. |
+| `align` | `string` | — | Căn lề dải bản đồ thu nhỏ. |
+
+## Hiệu ứng `FX-24`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `camera` | `string` | — | Tên camera (bỏ trống khi đánh dấu trực tiếp theo khung). |
+| `marks` | `list` | — | Danh sách dấu gạch chân, tô sáng hoặc khoanh tròn. |
+| `dim` | `number` | `0.0` | Độ tối nền ngoài vùng đánh dấu. |
+| `edge` | `number` | `0.3` | Thời gian mờ vào/ra (giây). |
+
+## Hiệu ứng `FX-25`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `bursts` | `list` | — | Danh sách mốc chớp sáng. |
+| `peak` | `number` | `0.55` | Độ sáng đỉnh của chớp. |
+| `decay` | `number` | `0.45` | Thời gian tắt dần của chớp (giây). |
+| `center` | `point` | `(0.5, 0.45)` | Tâm chớp sáng `[x, y]`. |
+| `colour` | `rgb` | — | Màu chớp sáng. |
+| `edge` | `number` | `0.1` | Thời gian mờ vào/ra. |
+| `horizon` | `number` | — | Cao độ đường chân trời (0 đến 1) khi chớp theo đường chân trời. |
+| `spots` | `list` | — | Danh sách tọa độ ngang của các điểm chớp trên chân trời. |
+| `salvo` | `integer` | — | Số phát chớp trong một loạt. |
+| `size` | `number` | — | Kích thước quầng chớp trên chân trời. |
+| `label` | `string` | — | Nhãn minh họa bắt buộc khi dùng `horizon`. |
+
+## Hiệu ứng `FX-26`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `darken` | `number` | — | Mức hạ sáng (0 đến 1). |
+| `desaturate` | `number` | — | Mức giảm bão hòa màu (0 đến 1). |
+| `tint` | `rgb` | — | Màu phủ tông lạnh/ấm. |
+| `tint_strength` | `number` | — | Độ mạnh màu phủ (0 đến 1). |
+| `edge` | `number` | — | Thời gian mờ vào/ra (giây). |
+
+## Hiệu ứng `FX-27`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `center` | `point` | — | Tâm lan vòng sóng `[x, y]`. |
+| `rings` | `integer` | — | Số vòng đồng tâm. |
+| `period` | `number` | — | Chu kỳ mỗi vòng lan (giây). |
+| `max_radius` | `number` | — | Bán kính tối đa theo phần khung. |
+| `colour` | `rgb` | — | Màu vòng sóng. |
+| `peak` | `number` | — | Độ đục đỉnh của vòng sóng. |
+| `width` | `number` | — | Độ dày nét vòng sóng. |
+| `edge` | `number` | — | Thời gian mờ vào/ra (giây). |
+
+## Hiệu ứng `FX-28`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `total` | `integer` | — | Tổng số ô trong lưới. |
+| `lit` | `any` | — | Số ô sáng hoặc danh sách chỉ số ô sáng. |
+| `first` | `moment` | — | Thời điểm ô đầu tiên bật sáng. |
+| `step` | `number` | — | Khoảng cách giữa các ô sáng (giây). |
+| `box` | `box` | — | Hộp đặt lưới `[x0, y0, x1, y1]`. |
+| `colour` | `rgb` | — | Màu ô sáng. |
+| `gap` | `number` | — | Khoảng hở giữa các ô. |
+| `grow` | `number` | — | Thời gian mỗi ô sáng lên (giây). |
+| `edge` | `number` | — | Thời gian mờ vào/ra (giây). |
+
+## Hiệu ứng `FX-29`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `eyebrow` | `string` | — | Dòng đề mục nhỏ phía trên tiêu đề. |
+| `title` | `string` | — | Tiêu đề mở đầu phim tài liệu. |
+| `subtitle` | `string` | — | Phụ đề bên dưới tiêu đề. |
+| `x` | `number` | — | Tọa độ ngang của tiêu đề. |
+| `y` | `number` | — | Tọa độ dọc của tiêu đề. |
+| `size` | `integer` | — | Cỡ chữ tiêu đề. |
+| `edge` | `number` | — | Thời gian mờ vào/ra (giây). |

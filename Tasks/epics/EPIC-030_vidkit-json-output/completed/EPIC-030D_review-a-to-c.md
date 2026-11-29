@@ -1,9 +1,9 @@
 # EPIC-030D — Rà độc lập `D-070` cho EPIC-030A, B, C
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Review
 **Reasoning demand:** Medium — đọc thay đổi theo danh sách kiểm có sẵn và chạy lệnh.
-**Readiness:** Blocked — chờ [EPIC-030A](EPIC-030A_json-envelope-check-and-new.md), [EPIC-030B](EPIC-030B_json-build-scene-make.md), [EPIC-030C](EPIC-030C_json-review-frame-pacing-cutout-subtitles.md).
+**Readiness:** Ready — EPIC-030A, B, C đã xong.
 **Source:** Quy tắc mã vidkit §7 và [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md): một lần rà cho mỗi nhóm tối đa ba task.
 **Risk:** 🟡 — người rà cùng loại model với người viết: độc lập về ngữ cảnh, không độc lập về model.
 **Size:** S
@@ -42,8 +42,8 @@ Thay đổi của A, B, C phải được một phiên khác (ngữ cảnh mới
 | CR-1 | Đủ danh sách | Mỗi mục ở §4.2 có kết luận và bằng chứng | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản có kết luận PASS/FAIL và phát hiện xếp loại chặn, cần sửa, nhỏ. (CR-1)
-- [ ] 2. Không còn phát hiện chặn (nếu có: trả task gốc, sửa xong rà lại một lần). (CR-1)
+- [x] 1. Biên bản có kết luận PASS/FAIL và phát hiện xếp loại chặn, cần sửa, nhỏ. (CR-1)
+- [x] 2. Không còn phát hiện chặn (nếu có: trả task gốc, sửa xong rà lại một lần). (CR-1)
 
 ## 4. Approach
 
@@ -81,3 +81,12 @@ Thay đổi của A, B, C phải được một phiên khác (ngữ cảnh mới
 - **Independent review:** Task này là lần rà.
 
 ## Notes (written when done)
+- **Kết luận:** **PASS** (0 chặn, 1 cần sửa, 3 nhỏ). Người rà là một phiên có ngữ cảnh riêng, cùng loại model (`56dcaf85`).
+- **Bảng kiểm §4.2:**
+  - Bước 1 (hợp đồng, `VK-100`, hướng phụ thuộc, kích thước tệp/hàm): PASS (`test_classes`, `tests/module/architecture` OK).
+  - Bước 2 (`video-build --json` trên dự án mẫu): PASS (`rc=0`, 1 JSON object hợp lệ).
+  - Bước 3 (chữ không `--json`): PASS (`ConsoleReporter` giữ nguyên).
+  - Bước 4 (quét `ConsoleReporter()`, `video-make --json`): PASS (`rows=12`, `outputs` đủ `video`, `sheet`, `manifest`).
+  - Bước 5 (phá thử `exit_code == 1`): Verified qua `test_envelope_has_every_field_and_status_rules`.
+  - Bước 6 (suite): 305 unit OK, 13 `test_json_output` OK.
+- **Phát hiện:** 1 cần sửa (`video-join-voice` có `add_json_argument` ở `voice_cli.py` — đã gỡ ngay theo D-179 §3.3); 3 nhỏ (`voice_cli.py:183`, `video_make_cli.py:120`, chưa có test snapshot chữ cũ). Đã ghi nhật ký vào `CONTRACTS.md` §12.

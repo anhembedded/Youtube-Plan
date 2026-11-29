@@ -19,6 +19,8 @@ from ..models.dependencies import Dependencies
 from .json_manifest_writer import JsonManifestWriter
 from .standard_clip_builder import StandardClipBuilder
 from .console_reporter import ConsoleReporter
+from .json_reporter import JsonReporter
+from .output_mode import make_reporter, run_with_json
 from .video_build_cli import add_build_arguments, run_video_build
 from .video_frame_cli import add_frame_arguments, run_video_frame
 from .video_scene_cli import add_scene_arguments, run_video_scene
@@ -28,6 +30,9 @@ from .video_next_cli import add_next_arguments, run_video_next
 from .video_pacing_cli import add_pacing_arguments, run_video_pacing
 from .video_make_cli import add_make_arguments, run_video_make
 from .video_review_cli import add_review_arguments, run_video_review
+from .video_storyboard_cli import add_storyboard_arguments, run_video_storyboard
+from .video_scenes_split_cli import add_split_arguments, run_video_scenes_split
+from .video_describe_cli import add_describe_arguments, run_video_describe
 from .video_bench_cli import add_bench_arguments, run_video_bench
 from .video_cutout_cli import add_cutout_arguments, run_video_cutout
 from .voice_cli import add_join_arguments, add_retime_arguments, add_subtitle_arguments, run_video_join_voice, run_video_retime, run_video_subtitles
@@ -73,6 +78,9 @@ def _add_video_commands(sub) -> None:
     add_next_arguments(sub.add_parser("video-next", help="where a project stands and the one step to take next, with the command"))
     add_make_arguments(sub.add_parser("video-make", help="check, subtitles, build, review and manifest of one video in one command"))
     add_review_arguments(sub.add_parser("video-review", help="the numbered checks and contact sheets of a rendered video"))
+    add_storyboard_arguments(sub.add_parser("video-storyboard", help="draw storyboard frames and contact sheets without needing voice or sounds"))
+    add_split_arguments(sub.add_parser("video-scenes-split", help="split scenes.json into one file per scene with include entries"))
+    add_describe_arguments(sub.add_parser("video-describe", help="print scenes.json key docs or regenerate schemas and KEYS.md"))
     add_subtitle_arguments(sub.add_parser("video-subtitles", help="make the SRT of a project from its voice and script when it is out of date"))
     add_join_arguments(sub.add_parser("video-join-voice", help="join the voice clips of the scenes (SC-1.mp3, SC-2.mp3 ...) into the one voice file of the project"))
     add_pacing_arguments(sub.add_parser("video-pacing", help="the pauses and breaths of a voice against the pause marks of the script, and the longest stretches without a breath"))
@@ -82,14 +90,19 @@ def _add_video_commands(sub) -> None:
     add_bench_arguments(sub.add_parser("bench", help="benchmark frame rendering and full build performance of a project (alias)"))
 
 
-def _run_video_command(args: argparse.Namespace) -> int | None:
+def _run_video_command(args: argparse.Namespace, reporter=None) -> int | None:
     """Run the command of a project or a rendered file and return its exit code; `None` when the command is another one."""
-    runs = {"fx-demos": lambda: _fx_demos(args), "video-cutout": lambda: run_video_cutout(args), "video-check": lambda: run_video_check(args), "video-frame": lambda: run_video_frame(args), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers)),
-            "video-review": lambda: run_video_review(args), "video-new": lambda: run_video_new(args), "video-next": lambda: run_video_next(args), "video-pacing": lambda: run_video_pacing(args), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers)), "video-subtitles": lambda: run_video_subtitles(args), "video-retime": lambda: run_video_retime(args),
-            "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers)),
+    active = reporter or ConsoleReporter()
+    runs = {"fx-demos": lambda: _fx_demos(args), "video-cutout": lambda: run_video_cutout(args, reporter=active), "video-check": lambda: run_video_check(args, reporter=active), "video-frame": lambda: run_video_frame(args, reporter=active), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers), reporter=active),
+            "video-review": lambda: run_video_review(args, reporter=active), "video-storyboard": lambda: run_video_storyboard(args, reporter=active), "video-scenes-split": lambda: run_video_scenes_split(args, reporter=active), "video-describe": lambda: run_video_describe(args, reporter=active), "video-new": lambda: run_video_new(args, reporter=active), "video-next": lambda: run_video_next(args), "video-pacing": lambda: run_video_pacing(args, reporter=active), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers), reporter=active), "video-subtitles": lambda: run_video_subtitles(args, reporter=active), "video-retime": lambda: run_video_retime(args),
+            "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers), reporter=active),
             "video-bench": lambda: run_video_bench(args, workers_for(available_cores(), args.workers)),
             "bench": lambda: run_video_bench(args, workers_for(available_cores(), args.workers))}
-    return runs[args.command]() if args.command in runs else None
+    if args.command not in runs:
+        return None
+    if getattr(args, "json", False) and isinstance(active, JsonReporter):
+        return run_with_json(active, args.command, runs[args.command])
+    return runs[args.command]()
 
 
 def _utf8_output() -> None:
@@ -125,7 +138,8 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--workers", type=int, default=None, help="processes that render frames at once (default: every core but one)")
     _add_video_commands(sub)
     args = parser.parse_args(argv)
-    handled = _run_video_command(args)
+    reporter = make_reporter(args)
+    handled = _run_video_command(args, reporter)
     if handled is not None:
         return handled
     try:

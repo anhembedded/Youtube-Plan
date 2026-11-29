@@ -1,0 +1,127 @@
+"""Single source of truth for `scenes.json` keys, types and defaults (D-178, VK-98)."""
+from __future__ import annotations
+
+from .fx_keys_core import FX_KEYS_CORE, KINDS, KeySpec
+from .fx_keys_rich import FX_KEYS_RICH
+
+__all__ = [
+    "CAMERA_KEYS",
+    "CAMERA_KEY_KEYS",
+    "COMMON_LAYER_KEYS",
+    "FX_KEYS",
+    "KINDS",
+    "KeySpec",
+    "MUSIC_KEYS",
+    "SCENE_KEYS",
+    "SFX_KEYS",
+    "SUBTITLE_KEYS",
+    "TITLE_KEYS",
+    "TOP_KEYS",
+    "fx_keys",
+]
+
+TOP_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("$schema_version", "integer", "Phiên bản giản đồ `scenes.json` (bí danh cũ của `version`).", converted=True),
+    KeySpec("version", "integer", "Phiên bản giản đồ `scenes.json`.", default=1, converted=True),
+    KeySpec("tail", "number", "Số giây giữ thêm sau câu cuối cùng.", default=0.0, converted=True),
+    KeySpec("lang", "string", "Mã ngôn ngữ gốc của tệp cảnh (ví dụ `en`, `vi`)."),
+    KeySpec("phrases", "object", "Bảng cụm chữ theo ngôn ngữ để đối chiếu mốc `say` xuyên ngôn ngữ."),
+    KeySpec("pictures", "object", "Bảng ánh xạ mã `VA-nn` tới đường dẫn ảnh."),
+    KeySpec("clips", "object", "Bảng ánh xạ mã `VA-nn` tới tệp video hoặc thư mục chuỗi PNG."),
+    KeySpec("motions", "object", "Bảng khai báo chuỗi đồ họa động Remotion theo mã."),
+    KeySpec("scenes", "list", "Danh sách các cảnh hoặc mục `{\"include\": \"...\"}`.", converted=True),
+    KeySpec("join", "object", "Chuyển cảnh mặc định giữa các cảnh (`fx`, `seconds`)."),
+    KeySpec("loudness", "object", "Mục tiêu âm lượng đầu ra (`lufs`, `true_peak_db`)."),
+    KeySpec("sound_levels", "object", "Mức đo sẵn cho tiếng động và nhạc nền."),
+    KeySpec("voice_mean_db", "number", "Mức âm lượng trung bình của giọng đọc (dB).", converted=True),
+    KeySpec("music_below_db", "number", "Số dB nhạc nền nằm dưới giọng đọc.", converted=True),
+    KeySpec("source_size", "integer", "Cỡ chữ mặc định của dòng nguồn.", converted=True),
+    KeySpec("picture_tones", "object", "Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`."),
+    KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
+    KeySpec("schema", "integer", "Phiên bản giản đồ `scenes.json` (bí danh của `version`).", converted=True),
+    KeySpec("$schema", "string", "Đường dẫn tới giản đồ JSON cho trình soạn thảo."),
+)
+
+SCENE_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("name", "string", "Tên cảnh khớp với kịch bản (ví dụ `SC-1`)."),
+    KeySpec("source", "string", "Dòng nguồn mặc định cho các ảnh trong cảnh."),
+    KeySpec("cameras", "object", "Bảng camera của cảnh, khóa là tên camera."),
+    KeySpec("layers", "list", "Danh sách lớp hiệu ứng từ dưới lên trên."),
+    KeySpec("title", "object", "Tiêu đề của cảnh (`text`, `at`, `until`, `size`)."),
+    KeySpec("subtitles", "bool", "Bật hoặc tắt phụ đề trong cảnh.", default=True),
+    KeySpec("subtitle", "object", "Ghi đè kiểu phụ đề riêng cho cảnh."),
+    KeySpec("sfx", "list", "Danh sách hiệu ứng âm thanh trong cảnh."),
+    KeySpec("music", "any", "Nhạc nền riêng của cảnh (một đối tượng hoặc danh sách)."),
+    KeySpec("source_y", "number", "Tọa độ dọc của dòng nguồn trong cảnh.", converted=True),
+    KeySpec("source_column", "any", "Cột ngang của dòng nguồn (`[x0, x1]` hoặc tên)."),
+    KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
+)
+
+CAMERA_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("picture", "string", "Mã ảnh `VA-nn` mà camera chiếu."),
+    KeySpec("keys", "list", "Danh sách khóa camera theo thời gian."),
+    KeySpec("ease", "string", "Đường nội suy giữa các khóa (`smooth`, `linear`, `curve`).", default="smooth", choices=("smooth", "linear", "curve")),
+    KeySpec("through", "number", "Số giây kéo tiếp quỹ đạo sang đoạn chuyển cảnh sau.", default=0.0, converted=True),
+)
+
+CAMERA_KEY_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("t", "moment", "Thời điểm khóa trong cảnh (giây, `end`, hoặc `{\"say\": ...}`)."),
+    KeySpec("x", "number", "Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel).", converted=True),
+    KeySpec("y", "number", "Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel).", converted=True),
+    KeySpec("w", "number", "Bề rộng khung cắt theo chiều rộng ảnh.", converted=True),
+)
+
+TITLE_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("text", "string", "Nội dung chữ tiêu đề."),
+    KeySpec("at", "moment", "Thời điểm hiện tiêu đề.", default=0.0),
+    KeySpec("until", "moment", "Thời điểm tắt tiêu đề."),
+    KeySpec("size", "integer", "Cỡ chữ tiêu đề (điểm ảnh).", default=64, converted=True),
+)
+
+SUBTITLE_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("size", "integer", "Cỡ chữ phụ đề trong cảnh.", converted=True),
+    KeySpec("bottom", "number", "Vị trí đáy phụ đề theo chiều cao khung.", converted=True),
+    KeySpec("edge", "number", "Thời gian mờ vào/ra phụ đề.", converted=True),
+    KeySpec("highlight", "bool", "Tô sáng từng từ đang đọc."),
+)
+
+SFX_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("id", "string", "Mã tiếng động (`SFX-nn` hoặc tên tệp trong `sounds/`)."),
+    KeySpec("at", "moment", "Thời điểm bắt đầu phát.", default=0.0),
+    KeySpec("until", "moment", "Thời điểm kết thúc phát."),
+    KeySpec("seconds", "number", "Thời lượng phát tính bằng giây.", converted=True),
+    KeySpec("loop", "bool", "Lặp lại cho tới `until`.", default=False),
+    KeySpec("fade", "any", "Thời gian mờ vào/ra (một số hoặc `[vào, ra]`).", converted=True),
+)
+
+MUSIC_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("id", "string", "Mã nhạc nền trong `sounds/` hoặc `music/`."),
+    KeySpec("below_db", "number", "Số dB nhạc nằm dưới giọng đọc.", converted=True),
+    KeySpec("from", "moment", "Thời điểm bắt đầu nhạc.", default=0.0),
+    KeySpec("until", "moment", "Thời điểm kết thúc nhạc.", default="end"),
+    KeySpec("fade", "any", "Thời gian mờ vào/ra (một số hoặc `[vào, ra]`).", converted=True),
+    KeySpec("continue", "bool", "Nối tiếp nhạc từ cảnh trước không đặt lại về 0:00.", default=False),
+)
+
+COMMON_LAYER_KEYS: tuple[KeySpec, ...] = (
+    KeySpec("fx", "string", "Mã hiệu ứng (`FX-01` đến `FX-29`)."),
+    KeySpec("source", "string", "Dòng nguồn riêng cho lớp ảnh."),
+    KeySpec("span", "span", "Khoảng thời gian hiện `[bắt_đầu, kết_thúc]`."),
+    KeySpec("source_y", "number", "Tọa độ dọc dòng nguồn cho lớp này.", converted=True),
+    KeySpec("source_column", "any", "Cột ngang cho dòng nguồn (`[x0, x1]` hoặc tên)."),
+    KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
+)
+
+FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH
+
+
+def fx_keys(fx: str) -> tuple[KeySpec, ...]:
+    """Return the tuple of `KeySpec` entries for effect code `fx`, or `()` if unknown.
+
+    >>> [k.name for k in fx_keys("FX-03")][:2]
+    ['camera', 'box']
+    """
+    for code, keys in FX_KEYS:
+        if code == fx:
+            return keys
+    return ()

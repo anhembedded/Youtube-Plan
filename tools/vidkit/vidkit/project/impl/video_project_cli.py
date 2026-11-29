@@ -11,10 +11,12 @@ from vidkit.qa import Finding
 
 from ..contracts.commands import CheckCommand
 from ..models.options import CheckOptions
+from .console_reporter import ConsoleReporter
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .output_mode import add_json_argument
 from .repo_root import find_repo_root
 from .system_clock import SystemClock
 from ..models.niche_pack import ScriptTemplate
@@ -30,6 +32,7 @@ def add_video_arguments(parser: argparse.ArgumentParser) -> None:
     """
     parser.add_argument("folder", type=Path, help="a project folder (holds project.json) or a video folder (its produce/VP-* projects are all checked)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found above the video folder)")
+    add_json_argument(parser)
 
 
 def _repo_root(video: Path) -> Path:
@@ -83,15 +86,17 @@ class StandardCheckCommand(CheckCommand):
                 findings = findings + self._checker_factory(dropped).check(project) + self._manifest_factory(repo).check(project)
                 for f in findings:
                     self._reporter.info(f"{f.severity.upper()} {f.code}: {f.message}")
+                    self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
                 self._reporter.info(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")
                 worst = max(worst, 1 if any(f.severity == "error" for f in findings) else 0)
             return worst
         except VidkitError as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
 
-def run_video_check(args: argparse.Namespace) -> int:
+def run_video_check(args: argparse.Namespace, reporter=None) -> int:
     """Check one project, or every project of a video (its inputs, its asset register and, when it was built, whether the build manifest still matches the inputs, VK-31); print the findings and return the exit code (0 when all are complete).
 
     >>> run_video_check.__name__
@@ -100,4 +105,4 @@ def run_video_check(args: argparse.Namespace) -> int:
     from .command_wiring import CommandWiring
     from ..models.options import CheckOptions
     opts = CheckOptions(folder=args.folder, repo=getattr(args, "repo", None))
-    return CommandWiring.create(repo_root=opts.repo).check_command().run(opts)
+    return CommandWiring.create(repo_root=opts.repo, reporter=reporter or ConsoleReporter()).check_command().run(opts)

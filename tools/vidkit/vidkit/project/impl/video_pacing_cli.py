@@ -12,8 +12,10 @@ from ..contracts.commands import PacingCommand
 from ..models.niche_pack import NichePack
 from ..models.options import PacingOptions
 from ..models.video_project import VideoProject
+from .console_reporter import ConsoleReporter
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
+from .output_mode import add_json_argument
 from .repo_root import find_repo_root
 
 __all__ = ["StandardPacingCommand", "add_pacing_arguments", "pacing_report", "print_pacing", "run_video_pacing"]
@@ -27,6 +29,7 @@ def add_pacing_arguments(parser: argparse.ArgumentParser) -> None:
     """
     parser.add_argument("folder", type=Path, help="a project folder (holds project.json)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found above the folder)")
+    add_json_argument(parser)
 
 
 def pacing_report(project: VideoProject, pack: NichePack) -> PacingReport:
@@ -54,6 +57,8 @@ def print_pacing(report: PacingReport, reporter=None) -> None:
         out(f"{s.scene:<9} {s.seconds:>7.1f}  {s.breaths:>7}  {s.per_minute:>10.1f}  {s.longest_run:>13.1f} s")
     for f in report.findings:
         out(f"FLAG {f.code} {f.scene} {f.second:.1f} s: {f.message}")
+        if reporter is not None:
+            reporter.record_finding(f.code, "warning", f.message, f.scene, f.second)
     out(f"PACING: {len(report.findings)} finding(s)" if report.findings else "PACING: no finding")
 
 
@@ -75,11 +80,12 @@ class StandardPacingCommand(PacingCommand):
             print_pacing(report, self._reporter)
             return 1 if report.findings else 0
         except VidkitError as e:
-            print(f"ERROR: {e}", file=sys.stderr)
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
 
-def run_video_pacing(args: argparse.Namespace) -> int:
+def run_video_pacing(args: argparse.Namespace, reporter=None) -> int:
     """Print the pacing of the voice of a project; return 0 when there is no finding, 1 when there are findings or a file cannot be read.
 
     >>> run_video_pacing.__name__
@@ -88,4 +94,4 @@ def run_video_pacing(args: argparse.Namespace) -> int:
     from .command_wiring import CommandWiring
     from ..models.options import PacingOptions
     opts = PacingOptions(folder=args.folder, repo=getattr(args, "repo", None))
-    return CommandWiring.create(repo_root=opts.repo).pacing_command().run(opts)
+    return CommandWiring.create(repo_root=opts.repo, reporter=reporter or ConsoleReporter()).pacing_command().run(opts)

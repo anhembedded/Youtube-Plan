@@ -56,6 +56,8 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "474 unknown-key warnings on documented keys hid a real one (scan of 21 projects, D-178, 2026-11-29)": ("test_regression_real_projects_have_only_the_known_warnings", None),
+    "a wrong value type stopped the reader with a raw ValueError (D-178 review, 2026-11-29)": ("test_regression_a_wrong_type_is_a_reported_error_not_a_traceback", None),
     "16-bit colour was read as 8-bit and cut out without a word (second D-070 review, 2026-11-29)": ("test_regression_sixteen_bit_colour_is_refused", None),
     "a contact sheet path equal to a cut-out destroyed it and two photographs shared one cut-out in the report (second D-070 review, 2026-11-29)": ("test_regression_outputs_never_replace_each_other_and_a_replaced_cutout_loses_its_old_row", None),
     "an unreadable earlier photograph stopped the cut-out report being written (second D-070 review, 2026-11-29)": ("test_regression_a_bad_earlier_photograph_does_not_cost_the_report", None),

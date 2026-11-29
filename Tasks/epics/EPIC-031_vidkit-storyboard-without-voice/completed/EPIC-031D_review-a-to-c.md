@@ -1,13 +1,13 @@
-# EPIC-029D — Rà độc lập `D-070` cho EPIC-029A, B, C
+# EPIC-031D — Rà độc lập `D-070` cho EPIC-031A, B, C
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Review
 **Reasoning demand:** Medium — đọc thay đổi theo danh sách kiểm có sẵn và chạy lệnh.
-**Readiness:** Blocked — chờ [EPIC-029A](EPIC-029A_key-catalogue-core.md), [EPIC-029B](EPIC-029B_key-catalogue-rich-effects.md), [EPIC-029C](EPIC-029C_reader-uses-catalogue.md).
+**Readiness:** Ready — EPIC-031A, B, C đã xong.
 **Source:** Quy tắc mã vidkit §7 và [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md): một lần rà cho mỗi nhóm tối đa ba task.
 **Risk:** 🟡 — người rà cùng loại model với người viết: độc lập về ngữ cảnh, không độc lập về model.
 **Size:** S
-**Epic:** [EPIC-029](../README.md)
+**Epic:** [EPIC-031](../README.md)
 **Gate:** Implement · Toolkit
 **Depends on:** A, B, C
 
@@ -42,13 +42,13 @@ Thay đổi của A, B, C phải được một phiên khác (ngữ cảnh mới
 | CR-1 | Đủ danh sách | Mỗi mục ở §4.2 có kết luận và bằng chứng | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản có kết luận PASS/FAIL và phát hiện xếp loại chặn, cần sửa, nhỏ. (CR-1)
-- [ ] 2. Không còn phát hiện chặn (nếu có: trả task gốc, sửa xong rà lại một lần). (CR-1)
+- [x] 1. Biên bản có kết luận PASS/FAIL và phát hiện xếp loại chặn, cần sửa, nhỏ. (CR-1)
+- [x] 2. Không còn phát hiện chặn (nếu có: trả task gốc, sửa xong rà lại một lần). (CR-1)
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** danh sách kiểm của code rules §7.3 và [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md), thêm các ca phá thử dưới đây.
+- **Locked option / approach:** danh sách kiểm của code rules §7.3 và [D-180](../../../../Docs/Decisions/D-180_vidkit-storyboard-with-estimated-timing.md), thêm các ca phá thử dưới đây.
 - **Rationale:** cùng cách đã dùng ở EPIC-024C, EPIC-025C.
 - **Decision / authority reference:** D-070; code rules §7.
 
@@ -56,10 +56,10 @@ Thay đổi của A, B, C phải được một phiên khác (ngữ cảnh mới
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
 | 1 | diff | Hợp đồng đủ (trước, sau, lỗi, đơn vị); mỗi `VK-nn` có test; hướng phụ thuộc đúng; không trạng thái chung ẩn; tệp ≤ 400 dòng, hàm ≤ 40 dòng | Kết luận từng mục |
-| 2 | A, B | Chọn ngẫu nhiên 10 khóa của danh mục; đối chiếu `kind`, `default` với mã đọc và USAGE §4 | Khớp |
-| 3 | C | Chạy quét 21 dự án (`test_real_projects_have_only_the_known_warnings`); xem đúng 23 cảnh báo FX-01 `focus` | Đúng |
-| 4 | C | Phá thử: xóa một khóa (ví dụ `y` của FX-07) khỏi danh mục; test hai chiều phải đỏ; thêm một khóa không ai đọc; test phải đỏ; hoàn lại | Đỏ rồi xanh |
-| 5 | C | Đặt `"dim": "x"` cho một FX-03 trong bản chép dự án mẫu; `video-build --lint-only` phải báo lỗi có `fix`, không traceback | Lỗi đẹp |
+| 2 | A | Chạy `video-storyboard` trên bản chép dự án mẫu đã xóa SRT, voice và mọi tệp tiếng động; phải ra tờ có dải ESTIMATED | Ra tờ |
+| 3 | B | `build-manifest.json` và mọi tệp đầu vào không đổi byte sau lệnh (so băm) | Không đổi |
+| 4 | C | So khung `video-frame` không `--scenes` ở commit trước A và sau C | Giống hệt |
+| 5 | A | Phá thử: đổi sàn 0,8 s thành 0; test unit phải đỏ; hoàn lại | Đỏ rồi xanh |
 | 6 | Notes của task này | Ghi biên bản (bảng tiêu chí, kết quả, bằng chứng; các phát hiện) và câu: "Người rà là một phiên có ngữ cảnh riêng, cùng loại model" | Có biên bản |
 
 ### 4.3 Conditional handling and stop conditions
@@ -81,3 +81,9 @@ Thay đổi của A, B, C phải được một phiên khác (ngữ cảnh mới
 - **Independent review:** Task này là lần rà.
 
 ## Notes (written when done)
+- **Kết luận:** **PASS sau sửa** (Lượt 1 FAIL với 1 chặn, 0 cần sửa, 2 nhỏ; đã sửa tất cả và chạy lại xanh). Người rà là một phiên có ngữ cảnh riêng, cùng loại model (`4d431ef7`).
+- **Phát hiện lượt 1 & khắc phục:**
+  - Chặn: `_VOWEL_RUNS = re.compile(...)` ở cấp module `estimated_subtitle_reader.py` làm đỏ `test_no_module_level_state_or_instances` -> đổi thành chuỗi `_VOWEL_PATTERN` và `re.findall` trong `_syllables`.
+  - Nhỏ 1: `project_video_builder.py` chú thích kiểu `audio_planner: AudioPlanner | None = None`.
+  - Nhỏ 2: `EstimatedSubtitleReader.__init__` thêm kiểm tra `self._rate <= 0`.
+- **Kiểm tra sau sửa:** `test_dependencies` + `test_estimated_subtitle_reader` + `test_storyboard_timing` (19/19 OK); `test_storyboard_sheet` + `test_video_storyboard` (4/4 OK); `test_video_frame_scenes_override` (3/3 OK). Đã ghi nhật ký vào `CONTRACTS.md` §12.
