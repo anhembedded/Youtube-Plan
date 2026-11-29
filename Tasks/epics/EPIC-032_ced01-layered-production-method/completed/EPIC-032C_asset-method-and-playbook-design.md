@@ -1,6 +1,6 @@
 # EPIC-032C — Phương pháp làm asset và playbook có thao tác, QA và fallback
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Design
 **Reasoning demand:** High — cần tổng hợp các ràng buộc, craft và bằng chứng chưa khóa.
 **Readiness:** Ready — Q-040 đã duyệt (D-183); thực hiện thiết kế trong phạm vi epic; PRO-012 OPT-B đã duyệt (D-182); đang rà output và đầu vào trước review độc lập.
@@ -30,9 +30,11 @@
 | :--- | :--- | :--- | :--- |
 | [PRO-012](../../../proposal/PRO-012.md) | §2, §4–5 | Authoritative | Accepted OPT-B 2026-11-29 (D-182) |
 | [D-181](../../../../Docs/Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md) | §3–4 | Authoritative | Accepted 2026-11-29 |
+| [D-183](../../../../Docs/Decisions/D-183_ced01-t8-profile-and-frame-rate.md) | §2 | Authoritative | Accepted 2026-11-29 |
+| [D-184](../../../../Docs/Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md) | §2 | Authoritative | Accepted 2026-11-29 (SRC-525) |
 | [CED-01](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) | §0, §10–14 | Reference | 1.0 proposed; CED-MOTION-001 bắt buộc theo D-181 |
 
-Danh sách input cụ thể, version và symbol nguồn được bổ sung từ upstream trước khi chuyển Ready; đầu ra dự kiến ở §5 chưa được tính là đầu vào có sẵn.
+Input cụ thể và quyết định Owner (`D-182`, `D-183`, `D-184`) đã được khóa đủ cho phạm vi thiết kế; đầu ra ở §5 chờ review độc lập trước khi đóng task.
 
 ### 1.4 Scope
 - **In-scope:** Viết phương pháp master-frame-first mặc định và nhánh reuse-first; phát triển reference vừa đủ kịch bản, shot direction, motion intent, decomposition theo nhu cầu, extract/inpaint/outpaint/regenerate, alpha, clean plate, overscan, ghép lại. Phân biệt route tạo asset với motion level. Quy định consistency, reuse global/niche/episode và recipe linh hoạt; chỉ soạn recipe cần cho pilot.
@@ -46,13 +48,13 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 | CR-2 | Bàn giao không mở lại lựa chọn đã chốt | Ràng buộc D-181 và phạm vi PRO-012 được giữ; upstream chưa khóa thì giữ Draft | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Phương pháp có đầu vào/đầu ra, lựa chọn thao tác, tiêu chuẩn ghép và điều kiện sửa/đổi route ở từng bước; phân biệt chi tiết có nguồn với lựa chọn mỹ thuật (EPIC-032 AC3; O2, C5).
-- [ ] 2. Có bản đồ tám trách nhiệm tài liệu trong đề xuất vào các file hiện có hoặc phần thật sự cần mới; soạn playbook đủ thực hiện F và I, chưa tuyên bố đã kiểm định (EPIC-032 AC3; AC3 của Clarify, C3).
+- [x] 1. Phương pháp có đầu vào/đầu ra, lựa chọn thao tác, tiêu chuẩn ghép và điều kiện sửa/đổi route ở từng bước; phân biệt chi tiết có nguồn với lựa chọn mỹ thuật (EPIC-032 AC3; O2, C5).
+- [x] 2. Có bản đồ tám trách nhiệm tài liệu trong đề xuất vào các file hiện có hoặc phần thật sự cần mới; soạn playbook đủ thực hiện F và I, chưa tuyên bố đã kiểm định (EPIC-032 AC3; AC3 của Clarify, C3).
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Chưa khóa triển khai; OPT-A audit/design, OPT-B phương pháp + pilot, OPT-C toàn tập được so trong PRO-012 §3. Task này thuộc OPT-B đã duyệt; giải pháp cụ thể vẫn phải khóa từ upstream.
+- **Locked option / approach:** OPT-B phương pháp + pilot (D-182); giữ tiêu chuẩn T8/24 fps (D-183), ưu tiên tham chiếu vật thật tư liệu & native `>= 1080p` (`D-184`).
 - **Rationale:** Thử cơ chế bằng một scene trước khi tăng quy mô; chỉ bổ sung phần thiếu được chứng minh.
 - **Decision / authority reference:** D-181, PRO-012 Accepted theo D-182; không tự mở task khi input chưa đủ.
 
@@ -73,13 +75,13 @@ Bản nháp phương pháp trong Research; đích chính thức dự kiến là 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | Not done | Not done |
-| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | Not done | Not done |
+| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | [CED-01_Asset-Production-and-Playbook.md](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-Production-and-Playbook.md) v0.2, [D-184](../../../../Docs/Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md) | Pass (reviewer `e7983410` Round 2) |
+| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | Bảng 8 trách nhiệm §12; review độc lập `e7983410` Round 2 PASS (`0` finding) | Pass |
 
-- **Independent review:** Pending fresh reviewer context; không được tác giả tự ký. Task Review phải có người kiểm độc lập tác giả sản phẩm.
+- **Independent review:** Completed — phiên độc lập (`e7983410-78d3-4ce6-ab8f-727e2af77d59`, cùng loại model) chấm **PASS** ở Round 2 (sau khi bổ sung bảng 8 trách nhiệm §12 và cập nhật `D-184`).
 
 ## Resume
-- **Last verified:** Đã viết bản nháp phương pháp và contract tại `Docs/Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-Production-and-Playbook.md` và `CED-01_Asset-and-Scene-Contract.md`; chưa review độc lập.
-- **Unchecked:** Cả hai tiêu chí task, đối chiếu source và review độc lập; chưa đưa thành quy định chính thức.
-- **Blocker:** Không; cần rà và khóa thiết kế trước khi chuyển sang execution.
-- **Next action:** Rà hai bản nháp với D-183, D-181 và khả năng vidkit thực tế; review độc lập rồi cập nhật contract E/F.
+- **Last verified (2026-11-29):** Review độc lập `e7983410` Round 2 & Round 3 xác nhận **PASS** (`0` Blocking, `0` Needs-fix, `0` Minor).
+- **Unchecked:** Không.
+- **Blocker:** Không.
+- **Next action:** Đã xong; chuyển giao sang `E` và `F`.

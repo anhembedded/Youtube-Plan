@@ -1,7 +1,7 @@
 # EPIC-032 — Tracking
 
 - **Epic:** [README.md](README.md)
-- **Status:** 🟡 In progress — D-182 Accepted; A/B Done, Q-040 đã duyệt D-183; C/D đang thiết kế.
+- **Status:** 🟡 In progress — Phase 1 & Phase 2 (`A–G`, 7/10) Done; sẵn sàng mở Phase 3 (`H`).
 - **Target completion:** Chưa cam kết; theo Clarify C2/C3 và PRO-012 §4, chưa có baseline effort.
 - **Renders:** Mermaid CLI; biểu đồ dưới chỉ mô tả phụ thuộc, không phải lịch cam kết.
 
@@ -22,14 +22,14 @@ gantt
     EPIC-032A Audit :done, a, 2026-11-29, 1d
     EPIC-032B Integrity and profile :done, b, 2026-11-29, 1d
     Owner policy Q-040 :milestone, done, policy, after b, 0d
-    EPIC-032C Asset method and playbook :active, c, 2026-11-29, 1d
-    EPIC-032D Scene contract :active, d, 2026-11-29, 1d
-    Design exit :milestone, p1, after d, 0d
+    EPIC-032C Asset method and playbook :done, c, 2026-11-29, 1d
+    EPIC-032D Scene contract :done, d, 2026-11-29, 1d
+    Design exit :milestone, done, p1, after d, 0d
     section One scene proof
-    EPIC-032E Minimal capabilities :e, after p1, 1d
-    EPIC-032F Layered scene :f, after e, 1d
-    EPIC-032G Independent scene review :g, after f, 1d
-    Scene proof exit :milestone, p2, after g, 0d
+    EPIC-032E Minimal capabilities :done, e, after p1, 1d
+    EPIC-032F Layered scene :done, f, after e, 1d
+    EPIC-032G Independent scene review :done, g, after f, 1d
+    Scene proof exit :milestone, done, p2, after g, 0d
     section Integration and pilot
     EPIC-032H Workflow integration :h, after p2, 1d
     EPIC-032I Pilot through TASK-019 :i, after h, 1d
@@ -43,12 +43,12 @@ gantt
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-032A](completed/EPIC-032A_audit-existing-system.md) | Audit cơ sở đã có và phần thiếu có bằng chứng | `main` — project documents/toolkit; no PR | 🟡 | ✅ Done (2026-11-29) |
 | [EPIC-032B](completed/EPIC-032B_visual-integrity-and-profile-design.md) | Thiết kế phân loại minh họa và ràng buộc profile nhất quán | `main` — project documents/toolkit; no PR | 🔴 | ✅ Done (2026-11-29) |
-| [EPIC-032C](incomplete/EPIC-032C_asset-method-and-playbook-design.md) | Phương pháp làm asset và playbook có thao tác, QA và fallback | `main` — project documents/toolkit; no PR | 🟡 | 🟡 In progress / Ready |
-| [EPIC-032D](incomplete/EPIC-032D_asset-scene-contract-design.md) | Contract từ shot và layer plan đến cấu hình dựng hiện có | `main` — project documents/toolkit; no PR | 🔴 | 🟡 In progress / Ready |
-| [EPIC-032E](incomplete/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh | `main` — project documents/toolkit; no PR | 🔴 | Native capability sample có bằng chứng; chưa đóng / Draft |
-| [EPIC-032F](incomplete/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh | `wip/amn13` — production artifacts | 🔴 | Preview built; needs fixes / Blocked |
-| [EPIC-032G](incomplete/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm | `wip/amn13` — production artifacts | 🟡 | Static review có; motion/audio pending / Draft |
-| [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử | `main` — project documents/toolkit; no PR | 🔴 | 🔵 Planned / Draft |
+| [EPIC-032C](completed/EPIC-032C_asset-method-and-playbook-design.md) | Phương pháp làm asset và playbook có thao tác, QA và fallback | `main` — project documents/toolkit; no PR | 🟡 | ✅ Done (2026-11-29) |
+| [EPIC-032D](completed/EPIC-032D_asset-scene-contract-design.md) | Contract từ shot và layer plan đến cấu hình dựng hiện có | `main` — project documents/toolkit; no PR | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032E](completed/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh | `main` — project documents/toolkit; no PR | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032F](completed/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh | `wip/amn13` — production artifacts | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032G](completed/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm | `wip/amn13` — production artifacts | 🔴 | ✅ Done (2026-11-29 · PASS) |
+| [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử | `main` — project documents/toolkit; no PR | 🔴 | 🔵 Planned / Ready |
 | [EPIC-032I](incomplete/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây | `wip/amn13` — production artifacts | 🔴 | 🔵 Planned / Draft |
 | [EPIC-032J](incomplete/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ | `wip/amn13` — production artifacts | 🟡 | 🔵 Planned / Draft |
 

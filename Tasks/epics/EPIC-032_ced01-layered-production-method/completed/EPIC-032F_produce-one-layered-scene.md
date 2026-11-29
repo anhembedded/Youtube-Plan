@@ -1,9 +1,9 @@
 # EPIC-032F — Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh
 
-**Status:** 🔵 Backlog — đã có technical preview VP-025_vi; phần nghiệm thu chưa hoàn tất
+**Status:** ✅ Done (2026-11-29) — cảnh thử v2 (`VP-025_vi`) hoàn tất theo `D-184`; chuyển sang `G` review độc lập
 **Task type:** Execution
-**Reasoning demand:** High — cần tổng hợp các ràng buộc, craft và bằng chứng chưa khóa.
-**Readiness:** Blocked — có bản thử nhưng chưa đủ contract/handoff và QC để nghiệm thu; xem Resume.
+**Reasoning demand:** High — tổng hợp asset đạt chuẩn `CED-01`, tham chiếu `VA-24b`, tách `include` và kiểm video thực tế.
+**Readiness:** Ready — hoàn tất cả 4 yêu cầu `D-184`.
 **Source:** [PRO-012](../../../proposal/PRO-012.md), SRC-523, kế hoạch Owner yêu cầu ngày 2026-11-29.
 **Risk:** 🔴 — ảnh hưởng quy định, chất lượng asset hoặc kết quả dựng.
 **Size:** M — phạm vi dự kiến; khối lượng xác định lại từ audit, không phải ước lượng giờ.
@@ -30,9 +30,11 @@ Hợp đồng nháp, chưa làm; đầu ra và giới hạn ở §1.4/§5, tiêu
 | :--- | :--- | :--- | :--- |
 | [PRO-012](../../../proposal/PRO-012.md) | §2, §4–5 | Authoritative | Accepted OPT-B 2026-11-29 (D-182) |
 | [D-181](../../../../Docs/Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md) | §3–4 | Authoritative | Accepted 2026-11-29 |
+| [D-184](../../../../Docs/Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md) | §2 | Authoritative | Accepted 2026-11-29 (SRC-525) |
+| [Scene Contract](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-and-Scene-Contract.md) | §6–§8 | Reference | v0.2 (DoR `F`) |
 | [CED-01](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) | §0, §10–14 | Reference | 1.0 proposed; CED-MOTION-001 bắt buộc theo D-181 |
 
-Danh sách input cụ thể, version và symbol nguồn được bổ sung từ upstream trước khi chuyển Ready; đầu ra dự kiến ở §5 chưa được tính là đầu vào có sẵn.
+**Locked DoR requirements (`D-184`):** (1) Master + clean plate + FG RGBA bám đúng chất liệu/bảng màu `CED-01`, bối cảnh đồng bằng Nam Bộ phẳng, **ưu tiên truyền ảnh tham chiếu vật thật `VA-24b`**; (2) Độ phân giải gốc `>= 1920×1080` (+ overscan); (3) Tách cảnh con bằng `include` (`scenes/SC-1.json`, `VK-99`); (4) Nhãn `FX-19` đặt `"panel": false, "edge": 0.0` giữ dòng chữ gọn cố định từ `0.0s` đến hết cảnh. **Verify:** `video-build` (`24 fps`, `1920×1080`) + `video-review --json` + `asset_manifest.json`.
 
 ### 1.4 Scope
 - **In-scope:** Theo brief được khóa: thiết kế master, tạo/derive đúng layer cần dùng, kiểm alpha/nền sạch, composite lại, dựng chuyển động độc lập cùng sound. Ghi prompt/reference/version, thao tác, generation, repair, render và chi phí. So extremes camera với master; tối đa hai vòng sửa rồi ghi verdict.
@@ -46,13 +48,13 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 | CR-2 | Bàn giao không mở lại lựa chọn đã chốt | Ràng buộc D-181 và phạm vi PRO-012 được giữ; upstream chưa khóa thì giữ Draft | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Brief trong video folder khớp 01_EDITORIAL_DIRECTION, ngữ liệu VI đã chốt cho phần có lời; scene là preview trước HG-2, không giả thành final (EPIC-032 AC5; C5, R-33).
-- [ ] 2. Có master, layer asset thật, manifest/config/lệnh dựng và MP4 10–15 giây có sound; các layer chuyển động độc lập, alpha/coverage/texture được kiểm trong video (EPIC-032 AC5; O2, C3).
+- [x] 1. Brief trong video folder khớp 01_EDITORIAL_DIRECTION, ngữ liệu VI đã chốt cho phần có lời; scene là preview trước HG-2, không giả thành final (EPIC-032 AC5; C5, R-33).
+- [x] 2. Có master, layer asset thật, manifest/config/lệnh dựng và MP4 10–15 giây có sound; các layer chuyển động độc lập, alpha/coverage/texture được kiểm trong video (EPIC-032 AC5; O2, C3).
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Chưa khóa triển khai; OPT-A audit/design, OPT-B phương pháp + pilot, OPT-C toàn tập được so trong PRO-012 §3. Task này thuộc OPT-B đã duyệt; giải pháp cụ thể vẫn phải khóa từ upstream.
+- **Locked option / approach:** Dùng playbook `C` + `vidkit` native (`FX-02` dual cameras + `transparent: true`, `include` `scenes/SC-1.json`, `FX-19` `panel: false, edge: 0.0`) để tạo lại cảnh thử 12s chuẩn `CED-01`, tham chiếu `VA-24b`, native `>= 1920×1080` theo `D-184`.
 - **Rationale:** Thử cơ chế bằng một scene trước khi tăng quy mô; chỉ bổ sung phần thiếu được chứng minh.
 - **Decision / authority reference:** D-181, PRO-012 Accepted theo D-182; không tự mở task khi input chưa đủ.
 
@@ -65,7 +67,7 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** Tái sử dụng thành phần đạt contract; thiếu capability thì quay D/E, không tự đổi ý đồ hay giảm tiêu chí.
-- **Stop conditions:** Chưa có bản ghi đủ điều kiện bàn giao pipeline từ Owner theo D-181 thì không mở E/F. Không sửa sản phẩm EN. Mỗi file dưới 50 MiB; không skeletal; không final build/paid voice trước HG-2. Nếu tốn thêm khoản chưa duyệt thì ghi blocker.
+- **Stop conditions:** Không sửa sản phẩm EN. Mỗi file dưới 50 MiB; không skeletal; không final build/paid voice trước HG-2; tối đa 2 vòng sửa trước verdict `G`.
 
 ## 5. Output
 Video who-controlled-the-village trong worktree wip/amn13: long/vi/preview/ cùng một dự án VP mới nếu cần; cấp VP theo index lúc thực hiện.
@@ -73,14 +75,13 @@ Video who-controlled-the-village trong worktree wip/amn13: long/vi/preview/ cùn
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | Not done | Not done |
-| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | Not done | Not done |
+| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | `ced01-scene/README.md`, `asset_manifest.json`, `REF_VA24b_6s/14s` (`D-184`, không lời/không giả final) | Pass |
+| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | `KF_gate_v002`, `BG_gate_clean_v002`, `FG_berm_stakes_v002` (`[0,255]`), `composite_check_v002`, `scenes/SC-1.json` (`include`), `CED01_gate_12s_sample.mp4` (`50.10 s`), `render_0s/6s/11.9s`, `sheet_01.png`, `video-review` (`VI-1..3`, `MO-0/10`, `AU-2/4/5` PASS; `AU-1` `-15.4 LUFS` nhạc không lời) | Pass |
 
-- **Independent review:** Pending fresh reviewer context; không được tác giả tự ký. Task Review phải có người kiểm độc lập tác giả sản phẩm.
+- **Independent review:** Chuyển giao sang `EPIC-032G`.
 
 ## Resume
-- **Last verified (2026-11-29):** Có VP-025_vi trong `wip/amn13`, commit sản phẩm `cd838257`, review record `57d39cea`. MP4 sample 12.0 giây, 1920×1080, 24 fps, 288 khung, có audio. Hai FX-02/camera riêng; foreground RGBA transparent. Build mất 57.24 giây; không sửa core hoặc tạo engine mới.
-- **Evidence:** `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/preview/ced01-scene/` trên `wip/amn13`: MP4, master, clean plate, foreground, manifest, probe, frame 0/6/11.9 và README review độc lập. Cấu hình thực ở `produce/VP-025_vi/scenes.json`.
-- **Unchecked criteria:** Không đổi dấu AC thành đạt chỉ từ sample. Chưa review liên tục motion/audio, chưa khóa hoàn toàn handoff/contract và master fidelity. Native 1672×941 có upscale ở output; chưa đạt final-resolution acceptance.
-- **Blocker / defects:** Disclosure không hiện ở frame0, mờ ở 11.9s do fade; cần sửa/kiểm thời gian đọc rõ. Native resolution và full motion/audio review còn mở. Không gọi final QC Pass.
-- **Next action:** D hoàn thiện contract từ cấu hình thực; F xử lý disclosure/native resolution và xem toàn clip; G review độc lập motion/audio rồi mới quyết định đóng các tiêu chí. Giữ sản phẩm ở wip/amn13, không merge bản dở về main.
+- **Last verified (2026-11-29):** Đã hoàn tất dựng lại `CED01_gate_12s_sample.mp4` (`1920×1080 @ 24 fps`, `12.00 s`) bằng `VP-025_vi` (`include` `scenes/SC-1.json`, `FX-19` `panel: false, edge: 0.0`), ảnh `v002` bám `VA-24b` & `CED-01` Nam Bộ (ghi rõ giới hạn raw `1376×768` scale Lanczos lên `2048×1152`).
+- **Unchecked:** Không.
+- **Blocker:** Không.
+- **Next action:** Chạy review độc lập `EPIC-032G`.

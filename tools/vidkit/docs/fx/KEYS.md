@@ -353,6 +353,8 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `y` | `number` | `0.08` | Tọa độ dọc của thẻ nguồn. |
 | `x` | `number` | — | Tọa độ ngang của thẻ nguồn. |
 | `size` | `integer` | `36` | Cỡ chữ thẻ nguồn. |
+| `edge` | `number` | `0.3` | Thời gian mờ vào/ra (giây; `0` để giữ nguyên suốt cảnh). |
+| `panel` | `bool` | `True` | Vẽ hộp nền thẻ (`false`: chỉ vẽ dòng chữ gọn có viền). |
 
 ## Hiệu ứng `FX-20`
 

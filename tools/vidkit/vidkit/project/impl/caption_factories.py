@@ -27,7 +27,7 @@ class SourceTagFactory(LayerFactory):
             raise VidkitError("the FX-19 entry has no `category`", scene=scope.name, fix="add `category` to the entry")
         if not spec.text:
             raise VidkitError("the FX-19 entry has no `text`", scene=scope.name, fix="add `text` to the entry")
-        return SourceTag(spec.category, spec.text, span_of(spec, scope), country=spec.country, badge=spec.badge, y=spec.y, x=spec.x, size=spec.size, style=self._style)
+        return SourceTag(spec.category, spec.text, span_of(spec, scope), country=spec.country, badge=spec.badge, y=spec.y, x=spec.x, edge=spec.edge, size=spec.size, style=self._style, panel=spec.panel)
 
 
 class DatelineFactory(LayerFactory):

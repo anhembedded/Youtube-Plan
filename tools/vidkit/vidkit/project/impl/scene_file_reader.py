@@ -233,7 +233,7 @@ class SceneFileReader(SceneReader):
     def _build_hud_spec(self, fx: str, s: dict, source: str | None, span: tuple | None, extra: dict) -> BaseLayerSpec:
         if fx == "FX-19":
             x = float(s["x"]) if "x" in s else None
-            return SourceTagLayerSpec(fx, source, span, extra, str(s.get("category", "")), str(s.get("text", "")), str(s.get("country", "")), s.get("badge"), float(s.get("y", 0.08)), x, int(s.get("size", 36)))
+            return SourceTagLayerSpec(fx, source, span, extra, str(s.get("category", "")), str(s.get("text", "")), str(s.get("country", "")), s.get("badge"), float(s.get("y", 0.08)), x, int(s.get("size", 36)), float(s.get("edge", 0.3)), bool(s.get("panel", True)))
         if fx == "FX-20":
             x = float(s["x"]) if "x" in s else None
             return DatelineLayerSpec(fx, source, span, extra, str(s.get("text", "")), float(s.get("y", 0.12)), x, int(s.get("size", 42)), str(s.get("align", "center")))

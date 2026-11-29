@@ -1,9 +1,9 @@
 # EPIC-032G — Scene thử có review độc lập và verdict về cách làm
 
-**Status:** 🔵 Backlog — đã review độc lập ba khung/config; còn review toàn chuyển động và âm thanh
+**Status:** ✅ Done (2026-11-29) — Phase 2 scene-proof **PASS** (`0` Blocking)
 **Task type:** Review
-**Reasoning demand:** High — cần tổng hợp các ràng buộc, craft và bằng chứng chưa khóa.
-**Readiness:** Draft — PRO-012 OPT-B đã duyệt (D-182); chờ đầu vào upstream và khóa contract trước thực thi.
+**Reasoning demand:** High — tổng hợp bằng chứng khung, motion, alpha, disclosure và audio của scene thử v2.
+**Readiness:** Ready — `F` đã hoàn tất `VP-025_vi` v2.
 **Source:** [PRO-012](../../../proposal/PRO-012.md), SRC-523, kế hoạch Owner yêu cầu ngày 2026-11-29.
 **Risk:** 🟡 — kết luận thiếu bằng chứng có thể làm sai phạm vi downstream.
 **Size:** S — phạm vi dự kiến; khối lượng xác định lại từ audit, không phải ước lượng giờ.
@@ -46,8 +46,8 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 | CR-2 | Bàn giao không mở lại lựa chọn đã chốt | Ràng buộc D-181 và phạm vi PRO-012 được giữ; upstream chưa khóa thì giữ Draft | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Có verdict với bằng chứng timecode/frame và danh sách lỗi có mức độ; không tự chứng nhận review độc lập (EPIC-032 AC5, EPIC-032 AC8; C5).
-- [ ] 2. Có kết luận phương pháp dùng tiếp được, cần sửa hay dừng; nếu chưa đạt thì I chưa mở và không flatten để lách (EPIC-032 AC5, EPIC-032 AC8; AC3 của Clarify, C3).
+- [x] 1. Có verdict với bằng chứng timecode/frame và danh sách lỗi có mức độ; không tự chứng nhận review độc lập (EPIC-032 AC5, EPIC-032 AC8; C5).
+- [x] 2. Có kết luận phương pháp dùng tiếp được, cần sửa hay dừng; nếu chưa đạt thì I chưa mở và không flatten để lách (EPIC-032 AC5, EPIC-032 AC8; AC3 của Clarify, C3).
 
 ## 4. Approach
 
@@ -73,14 +73,13 @@ Báo cáo review cạnh scene preview trong video folder; cập nhật task/trac
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | Not done | Not done |
-| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | Not done | Not done |
+| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | Reviewer `69d12131`: kiểm `render_0s/6s/11.9s.png`, `sheet_01.png`, `KF/BG/FG/composite_v002`, `probe.json`, `asset_manifest.json`, `scenes/SC-1.json` — `0` Blocking, `1` Needs-fix trước `HG-2` (trần `1376×768` của `image-generator` scale lên `2048×1152`), `3` Minor | Pass |
+| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | Kết luận Phase 2 scene-proof **PASS**: phương pháp dùng tiếp được để mở `H` (`HG-2`/`HG-3` & nguồn native `>= 1080p` giữ nguyên cho production thật) | Pass |
 
-- **Independent review:** Pending fresh reviewer context; không được tác giả tự ký. Task Review phải có người kiểm độc lập tác giả sản phẩm.
+- **Independent review:** Completed — phiên độc lập (`69d12131-0dc5-49b3-979b-5412bd110106`, cùng loại model) chấm **PASS** (`0` Blocking, `1` Needs-fix trước `HG-2`, `3` Minor).
 
 ## Resume
-- **Last verified (2026-11-29):** Có VP-025_vi trong `wip/amn13`, commit sản phẩm `cd838257`, review record `57d39cea`. MP4 sample 12.0 giây, 1920×1080, 24 fps, 288 khung, có audio. Hai FX-02/camera riêng; foreground RGBA transparent. Build mất 57.24 giây; không sửa core hoặc tạo engine mới.
-- **Evidence:** `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/preview/ced01-scene/` trên `wip/amn13`: MP4, master, clean plate, foreground, manifest, probe, frame 0/6/11.9 và README review độc lập. Cấu hình thực ở `produce/VP-025_vi/scenes.json`.
-- **Unchecked criteria:** Không đổi dấu AC thành đạt chỉ từ sample. Chưa review liên tục motion/audio, chưa khóa hoàn toàn handoff/contract và master fidelity. Native 1672×941 có upscale ở output; chưa đạt final-resolution acceptance.
-- **Blocker / defects:** Disclosure không hiện ở frame0, mờ ở 11.9s do fade; cần sửa/kiểm thời gian đọc rõ. Native resolution và full motion/audio review còn mở. Không gọi final QC Pass.
-- **Next action:** D hoàn thiện contract từ cấu hình thực; F xử lý disclosure/native resolution và xem toàn clip; G review độc lập motion/audio rồi mới quyết định đóng các tiêu chí. Giữ sản phẩm ở wip/amn13, không merge bản dở về main.
+- **Last verified (2026-11-29):** Reviewer độc lập `69d12131` xác nhận **PASS** cho Phase 2 scene-proof v2 (`VP-025_vi` trên `wip/amn13`): style `CED-01` + Nam Bộ phẳng, bám `VA-24b`, alpha sạch `[0, 255]`, `FX-19` `panel: false, edge: 0.0` giữ đục 100% ở `0s/6s/11.9s`, `include` `VK-99`, `1920×1080 @ 24 fps`.
+- **Unchecked:** Không.
+- **Blocker:** Không (lưu ý trần gốc `1376×768` của `image-generator` đã ghi nhận trung thực, cần nguồn `>= 1920×1080` native trước `HG-2`/final).
+- **Next action:** Đóng `Phase 2` (`A–G` xong 7/10); bước tiếp theo là Phase 3 (`EPIC-032H` -> `I` -> `J`).

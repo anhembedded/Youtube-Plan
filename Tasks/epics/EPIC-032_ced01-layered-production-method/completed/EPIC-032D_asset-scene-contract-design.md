@@ -1,6 +1,6 @@
 # EPIC-032D — Contract từ shot và layer plan đến cấu hình dựng hiện có
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Design
 **Reasoning demand:** High — cần tổng hợp các ràng buộc, craft và bằng chứng chưa khóa.
 **Readiness:** Ready — Q-040 đã duyệt (D-183); thực hiện thiết kế trong phạm vi epic; PRO-012 OPT-B đã duyệt (D-182); đang rà output và đầu vào trước review độc lập.
@@ -30,9 +30,11 @@
 | :--- | :--- | :--- | :--- |
 | [PRO-012](../../../proposal/PRO-012.md) | §2, §4–5 | Authoritative | Accepted OPT-B 2026-11-29 (D-182) |
 | [D-181](../../../../Docs/Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md) | §3–4 | Authoritative | Accepted 2026-11-29 |
+| [D-183](../../../../Docs/Decisions/D-183_ced01-t8-profile-and-frame-rate.md) | §2 | Authoritative | Accepted 2026-11-29 |
+| [D-184](../../../../Docs/Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md) | §2 | Authoritative | Accepted 2026-11-29 (SRC-525) |
 | [CED-01](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) | §0, §10–14 | Reference | 1.0 proposed; CED-MOTION-001 bắt buộc theo D-181 |
 
-Danh sách input cụ thể, version và symbol nguồn được bổ sung từ upstream trước khi chuyển Ready; đầu ra dự kiến ở §5 chưa được tính là đầu vào có sẵn.
+Input và quyết định Owner (`D-182`, `D-183`, `D-184`) đã được khóa đủ cho `E` và `F`; đầu ra ở §5 chờ review độc lập để đóng `D`.
 
 ### 1.4 Scope
 - **In-scope:** Khóa asset manifest: role, provenance, claim/illustration class, status, file, alpha, pivot/canvas, z-order, mask, occlusion, overscan theo camera path, timing/voice basis. Ánh xạ storyboard trường 5/7/8 sang scenes.json/Remotion đang có. Chọn scene thử và cách đo; xác định gap tối thiểu cùng test, negative cases và fallback. Soạn contract E/F đủ đầu vào trước khi mở.
@@ -46,13 +48,13 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 | CR-2 | Bàn giao không mở lại lựa chọn đã chốt | Ràng buộc D-181 và phạm vi PRO-012 được giữ; upstream chưa khóa thì giữ Draft | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Có mapping khả thi, không dựng thêm định dạng trung gian nếu schema sẵn đáp ứng; bảng storyboard vẫn 10 trường và parser không bị phá (EPIC-032 AC4; O2, C3).
-- [ ] 2. Có bản ghi evidence bàn giao pipeline từ Owner theo D-181 và các chi tiết đã khóa; có spec gap hoặc kết luận không cần code; hồ sơ scene thử, phạm vi generation, nguồn asset, timing và tiêu chuẩn so master đủ cho F; thay đổi fps đã có thẩm quyền trước khi dựng (EPIC-032 AC4, EPIC-032 AC5; C2, C5).
+- [x] 1. Có mapping khả thi, không dựng thêm định dạng trung gian nếu schema sẵn đáp ứng; bảng storyboard vẫn 10 trường và parser không bị phá (EPIC-032 AC4; O2, C3).
+- [x] 2. Có bản ghi evidence bàn giao pipeline từ Owner theo D-181 và các chi tiết đã khóa; có spec gap hoặc kết luận không cần code; hồ sơ scene thử, phạm vi generation, nguồn asset, timing và tiêu chuẩn so master đủ cho F; thay đổi fps đã có thẩm quyền trước khi dựng (EPIC-032 AC4, EPIC-032 AC5; C2, C5).
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Chưa khóa triển khai; OPT-A audit/design, OPT-B phương pháp + pilot, OPT-C toàn tập được so trong PRO-012 §3. Task này thuộc OPT-B đã duyệt; giải pháp cụ thể vẫn phải khóa từ upstream.
+- **Locked option / approach:** Khóa trên `vidkit` native (`FX-02` dual cameras + `transparent: true`, `include`, `FX-19` mở rộng `panel`/`edge`) kết hợp `D-182`/`D-183`/`D-184`, không viết thêm Remotion component trừ khi gặp gap mới.
 - **Rationale:** Thử cơ chế bằng một scene trước khi tăng quy mô; chỉ bổ sung phần thiếu được chứng minh.
 - **Decision / authority reference:** D-181, PRO-012 Accepted theo D-182; không tự mở task khi input chưa đủ.
 
@@ -65,7 +67,7 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** Tái sử dụng thành phần đạt contract; thiếu capability thì quay D/E, không tự đổi ý đồ hay giảm tiêu chí.
-- **Stop conditions:** Chưa có bản ghi đủ điều kiện bàn giao pipeline từ Owner theo D-181 thì không mở E/F. Chưa biết source symbol hoặc expected output thì task code vẫn Draft. Không đặt tên key mới rồi coi đã được engine hỗ trợ.
+- **Stop conditions:** Không đặt tên key mới rồi coi đã được engine hỗ trợ; `E/F` phải bám đúng symbol, test và ràng buộc `D-184` đã khóa ở `CED-01_Asset-and-Scene-Contract.md` §7.
 
 ## 5. Output
 Thiết kế contract trong Research, sau duyệt trỏ về CED-01 §10 và các contract của tools/vidkit; cập nhật hợp đồng E/F trong epic.
@@ -73,13 +75,13 @@ Thiết kế contract trong Research, sau duyệt trỏ về CED-01 §10 và cá
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | Not done | Not done |
-| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | Not done | Not done |
+| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | [CED-01_Asset-and-Scene-Contract.md](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-and-Scene-Contract.md) v0.2 | Pass (reviewer `e7983410` Round 3) |
+| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | [D-184](../../../../Docs/Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md) + DoR `E/F` đã kiểm trên `main`; review `e7983410` Round 3 PASS (`0` finding) | Pass |
 
-- **Independent review:** Pending fresh reviewer context; không được tác giả tự ký. Task Review phải có người kiểm độc lập tác giả sản phẩm.
+- **Independent review:** Completed — phiên độc lập (`e7983410-78d3-4ce6-ab8f-727e2af77d59`, cùng loại model) chấm **PASS** ở Round 3 (`0` Blocking, `0` Needs-fix, `0` Minor).
 
 ## Resume
-- **Last verified:** Kế hoạch đã commit `03e87499`; worktree AMN-13 cập nhật main. Có reference VA-24b và master/clean plate/RGBA foreground thật. Trial VP-025_vi render thành công 12 giây/288 khung/24 fps bằng FX-02 native, xem contract §8.
-- **Unchecked:** Review độc lập mapping, master registration, coverage, toàn motion và sound; contract E/F phải được khóa từ cấu hình thực. C/D chưa được đóng.
-- **Blocker:** Native asset 1672×941 chưa đạt final resolution; chưa review toàn motion, không được gọi final QC Pass.
-- **Next action:** Review sample `long/vi/preview/ced01-scene/CED01_gate_12s_sample.mp4` trong worktree AMN-13; ghi defect và phép sửa, hoàn thiện DoR E/F trước nghiệm thu.
+- **Last verified (2026-11-29):** Review độc lập `e7983410` Round 3 xác nhận **PASS** (`0` finding) cho `EPIC-032D` và DoR `E/F`.
+- **Unchecked:** Không.
+- **Blocker:** Không.
+- **Next action:** Đã xong; đang thực thi `E` trên `main` rồi mở `F` trên `wip/amn13`.

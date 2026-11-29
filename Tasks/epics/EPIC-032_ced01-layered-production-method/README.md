@@ -1,6 +1,6 @@
 # EPIC-032 — Phương pháp sản xuất CED-01 nhiều layer được kiểm định bằng pilot
 
-- **Status:** 🟡 Phase 1 in progress — OPT-B đã duyệt (D-182); A/B Done, Q-040 đã duyệt D-183; C/D đang thiết kế.
+- **Status:** 🟡 Phase 2 Done (`7/10`: `A–G` xong) — OPT-B duyệt (`D-182`), `D-184` khóa; sẵn sàng mở Phase 3 (`H/I/J`).
 - **Origin:** [PRO-012](../../proposal/PRO-012.md), kế hoạch theo yêu cầu Owner ngày 2026-11-29 (SRC-523).
 - **North star:** [CED-01](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) và charter đề xuất [PRO-012 §2](../../proposal/PRO-012.md).
 - **Phases:** Charter: written — PRO-012 Accepted theo D-182 · Discover: đề xuất audit nội bộ ở A, không nghiên cứu chọn ngách/engine mới · De-risk: scene 10–15 giây rồi đoạn 60–90 giây ở F–J, chưa thực hiện · Decisions: kế thừa D-175/D-181; thay đổi định nghĩa/acceptance được B trình Owner trước khi áp dụng.
@@ -36,12 +36,12 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-032A](completed/EPIC-032A_audit-existing-system.md) | Audit cơ sở đã có và phần thiếu có bằng chứng (`Research` · Reasoning: `High` · Size: `M`) | None | 🟡 | ✅ Done (2026-11-29) |
 | [EPIC-032B](completed/EPIC-032B_visual-integrity-and-profile-design.md) | Thiết kế phân loại minh họa và ràng buộc profile nhất quán (`Design` · Reasoning: `High` · Size: `M`) | A | 🔴 | ✅ Done (2026-11-29) |
-| [EPIC-032C](incomplete/EPIC-032C_asset-method-and-playbook-design.md) | Phương pháp làm asset và playbook có thao tác, QA và fallback (`Design` · Reasoning: `High` · Size: `L`) | A, B | 🟡 | 🟡 In progress (`Ready`) |
-| [EPIC-032D](incomplete/EPIC-032D_asset-scene-contract-design.md) | Contract từ shot và layer plan đến cấu hình dựng hiện có (`Design` · Reasoning: `High` · Size: `M`) | B, C | 🔴 | 🟡 In progress (`Ready`) |
-| [EPIC-032E](incomplete/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh (`Execution` · Reasoning: `Medium` · Size: `M`) | D | 🔴 | Có bằng chứng native capability; chưa đóng task (`Draft`) |
-| [EPIC-032F](incomplete/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh (`Execution` · Reasoning: `High` · Size: `M`) | B, C, D, E | 🔴 | Preview đã dựng; chờ sửa và nghiệm thu (`Blocked`) |
-| [EPIC-032G](incomplete/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm (`Review` · Reasoning: `High` · Size: `S`) | F | 🟡 | Đã review khung/config; còn motion/audio (`Draft`) |
-| [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử (`Execution` · Reasoning: `Medium` · Size: `L`) | B, C, D, G | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-032C](completed/EPIC-032C_asset-method-and-playbook-design.md) | Phương pháp làm asset và playbook có thao tác, QA và fallback (`Design` · Reasoning: `High` · Size: `L`) | A, B | 🟡 | ✅ Done (2026-11-29) |
+| [EPIC-032D](completed/EPIC-032D_asset-scene-contract-design.md) | Contract từ shot và layer plan đến cấu hình dựng hiện có (`Design` · Reasoning: `High` · Size: `M`) | B, C | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032E](completed/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh (`Execution` · Reasoning: `Medium` · Size: `M`) | D | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032F](completed/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh (`Execution` · Reasoning: `High` · Size: `M`) | B, C, D, E | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032G](completed/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm (`Review` · Reasoning: `High` · Size: `S`) | F | 🟡 | ✅ Done (2026-11-29 · PASS) |
+| [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử (`Execution` · Reasoning: `Medium` · Size: `L`) | B, C, D, G | 🔴 | 🔵 Planned (`Ready`) |
 | [EPIC-032I](incomplete/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây (`Execution` · Reasoning: `High` · Size: `L`) | G, H; prerequisites TASK-019 | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-032J](incomplete/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ (`Review` · Reasoning: `High` · Size: `M`) | I | 🟡 | 🔵 Planned (`Draft`) |
 

@@ -139,6 +139,8 @@ FX_KEYS_RICH: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("y", "number", "Tọa độ dọc của thẻ nguồn.", default=0.08, converted=True),
         KeySpec("x", "number", "Tọa độ ngang của thẻ nguồn.", converted=True),
         KeySpec("size", "integer", "Cỡ chữ thẻ nguồn.", default=36, converted=True),
+        KeySpec("edge", "number", "Thời gian mờ vào/ra (giây; `0` để giữ nguyên suốt cảnh).", default=0.3, converted=True),
+        KeySpec("panel", "bool", "Vẽ hộp nền thẻ (`false`: chỉ vẽ dòng chữ gọn có viền).", default=True),
     )),
     ("FX-20", (
         KeySpec("text", "string", "Chữ ngày tháng hoặc địa điểm.", converted=True),

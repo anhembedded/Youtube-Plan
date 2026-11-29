@@ -1,9 +1,9 @@
 # EPIC-032E — Khả năng tối thiểu cho scene thử được xác minh
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
-**Reasoning demand:** Medium — thực thi contract sẽ được khóa từ thiết kế trước.
-**Readiness:** Draft — PRO-012 OPT-B đã duyệt (D-182); chờ đầu vào upstream và khóa contract trước thực thi.
+**Reasoning demand:** Medium — thực thi contract đã khóa từ D (`CED-01_Asset-and-Scene-Contract.md` §7) và `D-184`.
+**Readiness:** Ready — hoàn tất triển khai `FX-19` (`panel`, `edge`), test và rà soát độc lập `D-070`.
 **Source:** [PRO-012](../../../proposal/PRO-012.md), SRC-523, kế hoạch Owner yêu cầu ngày 2026-11-29.
 **Risk:** 🔴 — ảnh hưởng quy định, chất lượng asset hoặc kết quả dựng.
 **Size:** M — phạm vi dự kiến; khối lượng xác định lại từ audit, không phải ước lượng giờ.
@@ -30,9 +30,11 @@ Hợp đồng nháp, chưa làm; đầu ra và giới hạn ở §1.4/§5, tiêu
 | :--- | :--- | :--- | :--- |
 | [PRO-012](../../../proposal/PRO-012.md) | §2, §4–5 | Authoritative | Accepted OPT-B 2026-11-29 (D-182) |
 | [D-181](../../../../Docs/Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md) | §3–4 | Authoritative | Accepted 2026-11-29 |
+| [D-184](../../../../Docs/Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md) | §2 | Authoritative | Accepted 2026-11-29 (SRC-525) |
+| [Scene Contract](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-and-Scene-Contract.md) | §7 | Reference | v0.2 (`FX-19` `panel`/`edge` DoR) |
 | [CED-01](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) | §0, §10–14 | Reference | 1.0 proposed; CED-MOTION-001 bắt buộc theo D-181 |
 
-Danh sách input cụ thể, version và symbol nguồn được bổ sung từ upstream trước khi chuyển Ready; đầu ra dự kiến ở §5 chưa được tính là đầu vào có sẵn.
+**Locked symbols (main):** `tools/vidkit/vidkit/fx/impl/source_tag.py` (`SourceTag`), `tools/vidkit/vidkit/project/models/caption_layer_specs.py` (`SourceTagLayerSpec`), `tools/vidkit/vidkit/project/impl/caption_factories.py` (`SourceTagFactory`), `tools/vidkit/vidkit/project/models/fx_keys_rich.py` (`FX-19` thêm `edge`, `panel`), `tools/vidkit/docs/fx/KEYS.md` & `tools/vidkit/docs/schema/*.schema.json` (`video-describe --write-docs`). **Verify:** `python -m unittest tests.unit.fx.test_source_tag_dateline tests.module.fx.test_source_tag_dateline tests.module.qa.test_lint_rules tests.module.project.test_scene_key_catalogue tests.module.project.test_scene_schema tests.module.architecture.test_classes tests.module.architecture.test_dependencies -v`.
 
 ### 1.4 Scope
 - **In-scope:** Chỉ sửa gap được D chứng minh trong tools/vidkit hoặc kiểm khả năng có sẵn. Giữ Hybrid/VK-91, giải pháp một nguồn schema/registry. Nếu không có gap, ghi bằng chứng thay cho sửa code. Khóa đúng symbol, test và mẫu đối chiếu trong contract trước khi Ready.
@@ -46,13 +48,13 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 | CR-2 | Bàn giao không mở lại lựa chọn đã chốt | Ràng buộc D-181 và phạm vi PRO-012 được giữ; upstream chưa khóa thì giữ Draft | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Gap cản pilot được giải quyết hoặc capability hiện có được kiểm chứng; các ca dữ liệu sai bị từ chối đúng; test hồi quy cần thiết đạt, không ảnh hưởng output đã duyệt (EPIC-032 AC4; O2, C5).
-- [ ] 2. Có bằng chứng render hoặc test phù hợp, thay đổi contract/tài liệu code đi cùng implementation; review code độc lập nếu có sửa (EPIC-032 AC4; AC3 của Clarify).
+- [x] 1. Gap cản pilot được giải quyết hoặc capability hiện có được kiểm chứng; các ca dữ liệu sai bị từ chối đúng; test hồi quy cần thiết đạt, không ảnh hưởng output đã duyệt (EPIC-032 AC4; O2, C5).
+- [x] 2. Có bằng chứng render hoặc test phù hợp, thay đổi contract/tài liệu code đi cùng implementation; review code độc lập nếu có sửa (EPIC-032 AC4; AC3 của Clarify).
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Chưa khóa triển khai; OPT-A audit/design, OPT-B phương pháp + pilot, OPT-C toàn tập được so trong PRO-012 §3. Task này thuộc OPT-B đã duyệt; giải pháp cụ thể vẫn phải khóa từ upstream.
+- **Locked option / approach:** Mở rộng `FX-19` (`SourceTag` + `SourceTagLayerSpec` + `SourceTagFactory` + `FX-19` keys) thêm `panel: bool = True` và `edge: float = 0.3` theo `D-184` và `CED-01_Asset-and-Scene-Contract.md` §7.
 - **Rationale:** Thử cơ chế bằng một scene trước khi tăng quy mô; chỉ bổ sung phần thiếu được chứng minh.
 - **Decision / authority reference:** D-181, PRO-012 Accepted theo D-182; không tự mở task khi input chưa đủ.
 
@@ -65,7 +67,7 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** Tái sử dụng thành phần đạt contract; thiếu capability thì quay D/E, không tự đổi ý đồ hay giảm tiêu chí.
-- **Stop conditions:** Chưa có bản ghi đủ điều kiện bàn giao pipeline từ Owner theo D-181 thì không mở E/F. Phải đọc develop-vidkit khi thực thi code; chưa có danh sách symbol và lệnh test thì không được Ready. Không đụng các thay đổi EPIC-030 đang dở.
+- **Stop conditions:** Giữ tương thích ngược mặc định (`panel=True, edge=0.3`), tuân thủ `vidkit-code-rules.md` và chạy đủ bộ verify ở §1.3; giữ `LINT-AI-DISCLOSURE` hoạt động.
 
 ## 5. Output
 Chỉ các file code/spec/test được D chỉ định; bằng chứng ở Docs, không lưu sản phẩm production trong thư mục epic.
@@ -73,14 +75,13 @@ Chỉ các file code/spec/test được D chỉ định; bằng chứng ở Docs
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | Not done | Not done |
-| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | Not done | Not done |
+| 1 | Đối chiếu deliverable với tiêu chí 1 ở §3 và upstream bằng nguồn/artifact được khóa trước Ready | Đủ bằng chứng, không suy diễn | `tests.unit.fx.test_source_tag_dateline` + `tests.module.fx.test_source_tag_dateline` + `test_lint_rules` + `test_scene_key_catalogue` + `test_scene_schema`: **61 tests OK**; `test_classes` + `test_dependencies`: **11 tests OK** | Pass |
+| 2 | Đối chiếu tiêu chí 2 ở §3; `python .github/scripts/check_docs.py` cùng kiểm kỹ thuật cụ thể sẽ được chốt từ design | Không lỗi mới do task, không tuyên bố vượt phạm vi | `KEYS.md`, `scene(s).schema.json`, `USAGE.md`, `CONTRACTS.md` §12; review độc lập `4156a1f3` **PASS** (`0` Blocking, `0` Needs-fix; đã xử lý 3/4 Minor và chạy lại đủ 72 test) | Pass |
 
-- **Independent review:** Pending fresh reviewer context; không được tác giả tự ký. Task Review phải có người kiểm độc lập tác giả sản phẩm.
+- **Independent review:** Completed — phiên độc lập (`4156a1f3-4701-46ec-bb91-ea07119915d6`, cùng loại model) chấm **PASS** (`0` chặn, `0` cần sửa); nhật ký ghi tại `tools/vidkit/docs/CONTRACTS.md` §12.
 
 ## Resume
-- **Last verified (2026-11-29):** Có VP-025_vi trong `wip/amn13`, commit sản phẩm `cd838257`, review record `57d39cea`. MP4 sample 12.0 giây, 1920×1080, 24 fps, 288 khung, có audio. Hai FX-02/camera riêng; foreground RGBA transparent. Build mất 57.24 giây; không sửa core hoặc tạo engine mới.
-- **Evidence:** `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/preview/ced01-scene/` trên `wip/amn13`: MP4, master, clean plate, foreground, manifest, probe, frame 0/6/11.9 và README review độc lập. Cấu hình thực ở `produce/VP-025_vi/scenes.json`.
-- **Unchecked criteria:** Không đổi dấu AC thành đạt chỉ từ sample. Chưa review liên tục motion/audio, chưa khóa hoàn toàn handoff/contract và master fidelity. Native 1672×941 có upscale ở output; chưa đạt final-resolution acceptance.
-- **Blocker / defects:** Disclosure không hiện ở frame0, mờ ở 11.9s do fade; cần sửa/kiểm thời gian đọc rõ. Native resolution và full motion/audio review còn mở. Không gọi final QC Pass.
-- **Next action:** D hoàn thiện contract từ cấu hình thực; F xử lý disclosure/native resolution và xem toàn clip; G review độc lập motion/audio rồi mới quyết định đóng các tiêu chí. Giữ sản phẩm ở wip/amn13, không merge bản dở về main.
+- **Last verified (2026-11-29):** Đã hoàn tất `FX-19` (`panel`, `edge`), sinh lại schema/`KEYS.md`, chạy đạt toàn bộ 72 test ở 7 module sau lần sửa cuối và qua rà soát độc lập `D-070` (**PASS**).
+- **Unchecked:** Không.
+- **Blocker:** Không.
+- **Next action:** Đã xong; chuyển giao sang `EPIC-032F` trên `wip/amn13`.

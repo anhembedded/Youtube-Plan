@@ -48,6 +48,16 @@ class TestSourceTagUnit(unittest.TestCase):
         self.assertEqual(tag.amount(3.0), 0.0)
         self.assertEqual(tag.amount(3.5), 0.0)
 
+    def test_source_tag_zero_edge_and_no_panel_for_fixed_disclosure(self):
+        """D-184 / EPIC-032E: edge=0 keeps tag 100% opaque from start to end; panel=False disables panel box."""
+        tag = SourceTag("photo", "Minh họa nghệ thuật", (0.0, 12.0), badge="", edge=0.0, panel=False)
+        self.assertEqual(tag.amount(0.0), 1.0)
+        self.assertEqual(tag.amount(6.0), 1.0)
+        self.assertEqual(tag.amount(12.0), 1.0)
+        self.assertEqual(tag.badge, "")
+        self.assertEqual(tag.static_spans[0].start, 0.0)
+        self.assertEqual(tag.static_spans[0].end, 12.0)
+
 
 class TestDatelineUnit(unittest.TestCase):
     def test_dateline_properties(self):
