@@ -1,0 +1,52 @@
+{
+  "source_sheet": "gen_02_woman_skeleton2d_sheet.jpg",
+  "sheet_size": [
+    1376,
+    768
+  ],
+  "base_scale": 0.49161,
+  "leg_scale_mul": 0.86,
+  "foot_ground_offset_y": 215.0,
+  "parts": {
+    "head": {
+      "file": "head.png",
+      "width": 294,
+      "height": 263
+    },
+    "torso": {
+      "file": "torso.png",
+      "width": 185,
+      "height": 417
+    },
+    "arm_basket": {
+      "file": "arm_basket.png",
+      "width": 222,
+      "height": 578
+    },
+    "arm_front": {
+      "file": "arm_front.png",
+      "width": 184,
+      "height": 369
+    },
+    "thigh_back": {
+      "file": "thigh_back.png",
+      "width": 136,
+      "height": 332
+    },
+    "thigh_front": {
+      "file": "thigh_front.png",
+      "width": 135,
+      "height": 329
+    },
+    "shin_back": {
+      "file": "shin_back.png",
+      "width": 146,
+      "height": 334
+    },
+    "shin_front": {
+      "file": "shin_front.png",
+      "width": 145,
+      "height": 332
+    }
+  }
+}

@@ -161,6 +161,28 @@ export interface TimelineEventCardProps {
   highlightBrush?: string;
 }
 
+export interface VillageMotionSpikeProps {
+  title?: LocalizedText;
+  segmentOffsetSec?: number;
+  assets: {
+    bgVillage: string;
+    skyDusk: string;
+    fgFence: string;
+    stiltHuts: string;
+    coconutPalm: string;
+    smokePlume: string;
+    dustPuff: string;
+    jeepChassis: string;
+    jeepWheel: string;
+    oilLamp: string;
+    walkFrames: string[];
+  };
+  frontWheelAnchor: [number, number];
+  rearWheelAnchor: [number, number];
+  jeepChassisSize: [number, number];
+  wheelScaleVsIsolated: number;
+}
+
 export interface BridgeInputProps<P = HistoricalMapProps> {
   schemaVersion: 1;
   component: string;

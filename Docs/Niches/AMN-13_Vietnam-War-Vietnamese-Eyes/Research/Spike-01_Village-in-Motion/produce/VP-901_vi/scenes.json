@@ -1,0 +1,183 @@
+{
+  "lang": "vi",
+  "tail": 9.5,
+  "join": {
+    "fx": "FX-11",
+    "seconds": 0.0
+  },
+  "voice_mean_db": -16.0,
+  "loudness": {
+    "lufs": -14.2,
+    "true_peak_db": -2.0
+  },
+  "sound_levels": {
+    "SFX-44": -32,
+    "SFX-42": -31,
+    "SFX-47": -27,
+    "SFX-26": -27,
+    "SFX-15": -30,
+    "BGM-19": -34
+  },
+  "pictures": {
+    "VA-01": "VA-01_bg_village_16x9.png",
+    "VA-02": "VA-02_sky_dusk_16x9.png",
+    "VA-03": "VA-03_fg_village_fence_16x9.png",
+    "VA-04": "VA-04_prop_stilt_huts.png",
+    "VA-05": "VA-05_veg_coconut_palm.png",
+    "VA-06": "VA-06_vfx_smoke_plume.png",
+    "VA-07": "VA-07_vfx_dust_puff.png",
+    "VA-08": "VA-08_vehicle_jeep_chassis.png",
+    "VA-09": "VA-09_vehicle_jeep_wheel.png",
+    "VA-10": "VA-10_prop_oil_lamp.png",
+    "VA-11": "VA-11_char_woman_walk_s01.png",
+    "VA-12": "VA-12_char_woman_walk_s02.png",
+    "VA-13": "VA-13_char_woman_walk_s03.png",
+    "VA-14": "VA-14_char_woman_walk_s04.png"
+  },
+  "motions": {
+    "VA-901": {
+      "component": "VillageMotionSpike",
+      "alpha": "opaque",
+      "seconds": 30.0,
+      "assets": {
+        "bgVillage": "VA-01_bg_village_16x9.png",
+        "skyDusk": "VA-02_sky_dusk_16x9.png",
+        "fgFence": "VA-03_fg_village_fence_16x9.png",
+        "stiltHuts": "VA-04_prop_stilt_huts.png",
+        "coconutPalm": "VA-05_veg_coconut_palm.png",
+        "smokePlume": "VA-06_vfx_smoke_plume.png",
+        "dustPuff": "VA-07_vfx_dust_puff.png",
+        "jeepChassis": "VA-08_vehicle_jeep_chassis.png",
+        "jeepWheel": "VA-09_vehicle_jeep_wheel.png",
+        "oilLamp": "VA-10_prop_oil_lamp.png",
+        "walkS01": "VA-11_char_woman_walk_s01.png",
+        "walkS02": "VA-12_char_woman_walk_s02.png",
+        "walkS03": "VA-13_char_woman_walk_s03.png",
+        "walkS04": "VA-14_char_woman_walk_s04.png"
+      },
+      "props": {
+        "title": {
+          "vi": "SPIKE-01 · Làng Quê Chuyển Động"
+        },
+        "segmentOffsetSec": 0,
+        "assets": {
+          "bgVillage": "VA-01_bg_village_16x9.png",
+          "skyDusk": "VA-02_sky_dusk_16x9.png",
+          "fgFence": "VA-03_fg_village_fence_16x9.png",
+          "stiltHuts": "VA-04_prop_stilt_huts.png",
+          "coconutPalm": "VA-05_veg_coconut_palm.png",
+          "smokePlume": "VA-06_vfx_smoke_plume.png",
+          "dustPuff": "VA-07_vfx_dust_puff.png",
+          "jeepChassis": "VA-08_vehicle_jeep_chassis.png",
+          "jeepWheel": "VA-09_vehicle_jeep_wheel.png",
+          "oilLamp": "VA-10_prop_oil_lamp.png",
+          "walkFrames": [
+            "VA-11_char_woman_walk_s01.png",
+            "VA-12_char_woman_walk_s02.png",
+            "VA-13_char_woman_walk_s03.png",
+            "VA-14_char_woman_walk_s04.png"
+          ]
+        },
+        "frontWheelAnchor": [177, 408],
+        "rearWheelAnchor": [724, 408],
+        "jeepChassisSize": [963, 525],
+        "wheelScaleVsIsolated": 0.9906
+      }
+    }
+  },
+  "scenes": [
+    {
+      "name": "SC-1",
+      "source": "Technical Spike · Ligne-Claire Motion Comic Test (Non-Documentary)",
+      "subtitles": false,
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-901",
+          "from": 0.0,
+          "fit": "contain",
+          "span": [0.0, "end"]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-44",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.6, 0.8]
+        },
+        {
+          "id": "SFX-42",
+          "at": 0.5,
+          "until": "end",
+          "loop": true,
+          "fade": [0.8, 0.8]
+        }
+      ],
+      "music": {
+        "id": "BGM-19",
+        "below_db": 18.0,
+        "fade": 1.2,
+        "from": 0.0,
+        "until": {
+          "scene": "SC-3",
+          "at": "end"
+        }
+      }
+    },
+    {
+      "name": "SC-2",
+      "source": "Technical Spike · Ligne-Claire Motion Comic Test (Non-Documentary)",
+      "subtitles": false,
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-901",
+          "from": 8.0,
+          "fit": "contain",
+          "span": [0.0, "end"]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-47",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [0.5, 0.6]
+        },
+        {
+          "id": "SFX-26",
+          "at": 2.0,
+          "seconds": 9.2,
+          "loop": true,
+          "fade": [1.0, 1.0]
+        }
+      ]
+    },
+    {
+      "name": "SC-3",
+      "source": "Technical Spike · Ligne-Claire Motion Comic Test (Non-Documentary)",
+      "subtitles": false,
+      "layers": [
+        {
+          "fx": "FX-17",
+          "clip": "VA-901",
+          "from": 20.0,
+          "fit": "contain",
+          "span": [0.0, "end"]
+        }
+      ],
+      "sfx": [
+        {
+          "id": "SFX-15",
+          "at": 0.0,
+          "until": "end",
+          "loop": true,
+          "fade": [1.0, 1.2]
+        }
+      ]
+    }
+  ]
+}

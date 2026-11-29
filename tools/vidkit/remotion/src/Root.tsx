@@ -5,6 +5,7 @@ import {ARTIFACT_HERO_VERSION, ArtifactHeroShowcase} from "./components/Artifact
 import {HISTORICAL_MAP_VERSION, HistoricalMap} from "./components/HistoricalMap";
 import {TIMELINE_EVENT_CARD_VERSION, TimelineEventCard} from "./components/TimelineEventCard";
 import {TWO_OBJECT_COMPARISON_VERSION, TwoObjectComparison} from "./components/TwoObjectComparison";
+import {VILLAGE_MOTION_SPIKE_VERSION, VillageMotionSpike} from "./components/VillageMotionSpike";
 import {BridgeInputProps} from "./core/schema";
 
 const BASE_THEME: BridgeInputProps["themePack"] = {
@@ -80,6 +81,34 @@ export const RemotionRoot: React.FC = () => (
         variant: "A3", eyebrow: "756 CE · NARA", title: "Preserved Inside the Shoso-in Storehouse",
         items: [{dateBadge: "756 CE", heading: "Imperial Offering", detail: "Dedicated at Todai-ji"}],
         statValue: "~650", statLabel: "756 CE OFFERING",
+      }) as unknown as Record<string, unknown>} />
+    <Composition id="VillageMotionSpike" component={VillageMotionSpike as unknown as React.FC<Record<string, unknown>>}
+      durationInFrames={720} fps={24} width={1920} height={1080} calculateMetadata={calcBridgeMeta}
+      defaultProps={makeDefault("VillageMotionSpike", VILLAGE_MOTION_SPIKE_VERSION, {
+        title: {vi: "SPIKE-01 · Làng Quê Chuyển Động"},
+        segmentOffsetSec: 0,
+        assets: {
+          bgVillage: "bg_village_16x9.png",
+          skyDusk: "sky_dusk_16x9.png",
+          fgFence: "fg_village_fence_16x9.png",
+          stiltHuts: "prop_stilt_huts.png",
+          coconutPalm: "veg_coconut_palm.png",
+          smokePlume: "vfx_smoke_plume.png",
+          dustPuff: "vfx_dust_puff.png",
+          jeepChassis: "vehicle_jeep_chassis.png",
+          jeepWheel: "vehicle_jeep_wheel.png",
+          oilLamp: "prop_oil_lamp.png",
+          walkFrames: [
+            "char_woman_walk_s01.png",
+            "char_woman_walk_s02.png",
+            "char_woman_walk_s03.png",
+            "char_woman_walk_s04.png",
+          ],
+        },
+        frontWheelAnchor: [177, 408],
+        rearWheelAnchor: [724, 408],
+        jeepChassisSize: [963, 525],
+        wheelScaleVsIsolated: 0.9906,
       }) as unknown as Record<string, unknown>} />
   </>
 );
