@@ -15,3 +15,9 @@ Native source 1672×941, output sample 1920×1080 được scale lên; không tu
 Sample MP4 có file thật: `CED01_gate_12s_sample.mp4`, 12.0 giây / 288 khung, 24 fps; ffprobe có video và audio. Render 57.24 giây, dùng FX-02/transparent với hai camera khác nhau, không thay core. Đã trích các khung 0/6/11.9 giây; kiểm một khung giữa thấy composite và disclosure. Chưa xem/đánh giá toàn chuyển động hoặc nghe mix bằng tai; không gọi QC Pass.
 
 **Next:** Review liên tục MP4, kiểm registration/coverage/halo và sound, cải thiện native resolution trước final. Đây là mốc thử thực tế, không hoàn tất EPIC-032 hoặc TASK-019.
+
+## Independent technical-preview review — 2026-11-29
+
+Reviewer đã xem master/plates và các frame 0/6/11.9 giây, đối chiếu camera/config/probe. Cơ chế hai plane độc lập có bằng chứng; không thấy uncovered edge, foreground lặp hoặc halo lớn trong ba khung đó. Đây không phải review toàn motion/audio.
+
+Finding cần sửa trước final: disclosure chưa hiện ở frame0 và mờ ở 11.9 giây do fade của source-tag; cần xác nhận thời lượng đọc rõ và xử lý entrance/exit. Native-resolution limit còn mở. Chưa đóng G hoặc nghiệm thu F chỉ từ ba frame.
