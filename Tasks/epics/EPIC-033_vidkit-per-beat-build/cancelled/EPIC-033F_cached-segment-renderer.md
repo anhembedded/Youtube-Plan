@@ -1,9 +1,11 @@
 # EPIC-033F — Bộ dựng lấy khung từ đệm cho beat không đổi và chỉ vẽ phần còn lại, trong một nhóm tiến trình
 
-**Status:** 🔵 Backlog
+**Hủy (2026-11-29):** cổng [D-188](../../../../Docs/Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) §3.6 không đạt: tiết kiệm ước lượng khi sửa một beat là 38 đến 45 % pha vẽ và mã hóa, ngưỡng 50 % ([số đo](../../../../tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md) §3). Giữ tệp làm hồ sơ; làm tiếp cần một thiết kế mới.
+
+**Status:** ❌ Cancelled (2026-11-29; cổng D-188 §3.6 không đạt)
 **Task type:** Execution
 **Reasoning demand:** Medium — sửa vòng chia khối có sẵn để nhận danh sách khoảng; ghép theo thứ tự khung.
-**Readiness:** Blocked — chờ [EPIC-033E](EPIC-033E_review-b-to-d.md) (C, D đã rà).
+**Readiness:** Blocked — đã hủy.
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟡 — sai thứ tự khung hay mở nhiều nhóm tiến trình làm mất lợi ích.
 **Size:** M

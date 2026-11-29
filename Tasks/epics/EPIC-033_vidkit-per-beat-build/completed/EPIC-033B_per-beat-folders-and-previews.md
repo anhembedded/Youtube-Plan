@@ -1,6 +1,6 @@
 # EPIC-033B — Mỗi beat một thư mục `scenes/SC-n/` có `scene.json` và `preview.png`; xem trước được riêng từng beat
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Low — hai tùy chọn mới ở hai lệnh có sẵn, đã nêu tên hàm.
 **Readiness:** Ready — DoR-1..7 đủ; không thêm lớp vào `VK-49` (chỉ thêm trường vào `SplitOptions`, `StoryboardOptions`).
@@ -45,10 +45,10 @@ D-188 §3.1. `video-scenes-split` (`project/impl/video_scenes_split_cli.py`) ghi
 | CR-2 | Ảnh đúng chỗ | `--previews` ghi `scenes/<tên>/preview.png`; Git bỏ qua | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `video-scenes-split <dự án> --layout folders` ghi `scenes/<tên>/scene.json` và `include` tương ứng; `SceneFileSpec` trước và sau bằng nhau. (CR-1)
-- [ ] 2. `video-storyboard <dự án> --only SC-2 SC-3` chỉ vẽ hai cảnh đó; tên cảnh không có là lỗi có `fix`. (CR-1)
-- [ ] 3. `video-storyboard <dự án> --previews` ghi khung giữa của mỗi cảnh vào `scenes/<tên>/preview.png`; dự án tách phẳng hay chưa tách thì lỗi có `fix`; `git check-ignore` nhận đường dẫn đó. (CR-2)
-- [ ] 4. Hàng `VK-102` có trong `SPEC.md`, test truy vết xanh. (CR-1)
+- [x] 1. `video-scenes-split <dự án> --layout folders` ghi `scenes/<tên>/scene.json` và `include` tương ứng; `SceneFileSpec` trước và sau bằng nhau. (CR-1)
+- [x] 2. `video-storyboard <dự án> --only SC-2 SC-3` chỉ vẽ hai cảnh đó; tên cảnh không có là lỗi có `fix`. (CR-1)
+- [x] 3. `video-storyboard <dự án> --previews` ghi khung giữa của mỗi cảnh vào `scenes/<tên>/preview.png`; dự án tách phẳng hay chưa tách thì lỗi có `fix`; `git check-ignore` nhận đường dẫn đó. (CR-2)
+- [x] 4. Hàng `VK-102` có trong `SPEC.md`, test truy vết xanh. (CR-1)
 
 ## 4. Approach
 
@@ -84,11 +84,15 @@ D-188 §3.1. `video-scenes-split` (`project/impl/video_scenes_split_cli.py`) ghi
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python -m unittest tests.module.project.test_video_scenes_split -v` (trong `tools/vidkit`) | OK | Not done | Not done |
-| 2 | `python -m unittest tests.integration.test_video_storyboard -v` | `test_only_draws_the_named_scenes_and_refuses_unknown_ones` OK | Not done | Not done |
-| 3 | `python -m unittest tests.integration.test_video_storyboard -v`; `git check-ignore -v Docs/Niches/X/Videos/Y/produce/VP-1_en/scenes/SC-1/preview.png` | OK; có dòng khớp | Not done | Not done |
-| 4 | `python -m unittest tests.module.architecture.test_traceability -v` | OK | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_video_scenes_split -v` (trong `tools/vidkit`) | OK | `test_video_scenes_split` OK | Pass |
+| 2 | `python -m unittest tests.integration.test_video_storyboard -v` | `test_only_draws_the_named_scenes_and_refuses_unknown_ones` OK | `test_only_draws_the_named_scenes_and_refuses_unknown_ones` OK | Pass |
+| 3 | `python -m unittest tests.integration.test_video_storyboard -v`; `git check-ignore -v Docs/Niches/X/Videos/Y/produce/VP-1_en/scenes/SC-1/preview.png` | OK; có dòng khớp | `test_previews_*` OK; `git check-ignore` khớp | Pass |
+| 4 | `python -m unittest tests.module.architecture.test_traceability -v` | OK | `test_traceability` OK | Pass |
 
-- **Independent review:** Pending — [EPIC-033E](EPIC-033E_review-b-to-d.md).
+- **Independent review:** Completed — hai vòng, biên bản ở Notes (`EPIC-033E` đã hủy).
 
 ## Notes (written when done)
+Rà độc lập theo `D-070` bởi một phiên có ngữ cảnh riêng, cùng loại model (độc lập về ngữ cảnh, không về model), ngày 2026-11-29:
+- **Vòng 1: FAIL**, không lỗi chặn: lời hướng dẫn sửa không làm được với dự án tách phẳng; nhiều cảnh chung một thư mục ghi đè ảnh; JSON hỏng ra traceback; `--scenes` ghi đè ảnh của beat thật; `--only` ghi đè tờ đầy đủ; phép tính trong tệp số đo sai (tiết kiệm đúng là 38 đến 45 %). Đã sửa.
+- **Vòng 2: PASS** cho các điểm đó, còn các điểm nhỏ: `scenes.json` sai dạng ra `AttributeError` (đã sửa sau vòng 2, kèm test, **chưa rà lại**).
+- Còn mở: chưa test trường hợp có phụ đề thật mà không `--estimate` và thư mục ngoài `scenes/`; dự án ngôn ngữ thứ hai dùng chung tệp cảnh ghi đè ảnh xem trước (đã ghi ở USAGE).

@@ -1,9 +1,11 @@
 # EPIC-033C — Đệm đoạn khung không suy hao: ghi một dãy khung và đọc lại đúng từng byte, đúng số khung
 
-**Status:** 🔵 Backlog
+**Hủy (2026-11-29):** cổng [D-188](../../../../Docs/Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) §3.6 không đạt: tiết kiệm ước lượng khi sửa một beat là 38 đến 45 % pha vẽ và mã hóa, ngưỡng 50 % ([số đo](../../../../tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md) §3). Giữ tệp làm hồ sơ; làm tiếp cần một thiết kế mới.
+
+**Status:** ❌ Cancelled (2026-11-29; cổng D-188 §3.6 không đạt)
 **Task type:** Execution
 **Reasoning demand:** Medium — một cổng, một mô hình, một cài đặt gọi ffmpeg theo mẫu `FfmpegEncoder`.
-**Readiness:** Blocked — chờ cổng §3.6 của [EPIC-033A](EPIC-033A_measure-final-render-and-segment-cache.md) đạt; owner đã duyệt `render.Segment` (Q-043, SRC-527).
+**Readiness:** Blocked — đã hủy.
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟡 — đọc sai số khung làm hình lệch tiếng; test bắt buộc đếm khung.
 **Size:** M

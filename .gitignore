@@ -241,3 +241,6 @@ tools/vidkit/cache/natural_earth/*.zip
 .godot/
 Docs/Niches/*/Research/*/godot_bench/.godot/
 Docs/Niches/*/Research/*/godot_bench/build/
+
+# preview of each beat folder, made by `video-storyboard --previews` (D-188)
+Docs/Niches/*/Videos/*/produce/*/scenes/*/preview.png

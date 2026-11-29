@@ -1,6 +1,6 @@
 # EPIC-033 — Mỗi beat một thư mục có ảnh xem trước; sửa beat nào thì lần dựng sau chỉ vẽ lại beat đó
 
-- **Status:** 🔵 Planned · 0/8 task hoàn tất (A, B Ready).
+- **Status:** ✅ Done (2026-11-29) · phần 1 xong (A, B); phần 2 (C đến H) đã hủy vì cổng D-188 §3.6 không đạt.
 - **Origin:** Owner, 2026-11-29: muốn chia dự án theo beat, *"build những beat nào cần thay đổi thôi, khi nào full mới gộp các beat"*, rồi *"Bạn tao epic luôn đi, ko cần propossal"* (lập epic luôn, không qua proposal; [SRC-526](../../../Docs/README.md#7-source-register)).
 - **North star:** [D-188](../../../Docs/Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) (`VK-102`, `VK-103`).
 - **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi (SRC-526) · Discover: bỏ, D-188 §1 · De-risk: viết, là task đo `EPIC-033A` với cổng D-188 §3.6 · Decisions: [D-188](../../../Docs/Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) (rà thiết kế vòng 1 đã sửa).
@@ -25,14 +25,14 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-033A](incomplete/EPIC-033A_measure-final-render-and-segment-cache.md) | Đo bản final và một đoạn đệm không suy hao; quyết cổng §3.6 (`Execution` · Reasoning: `Low`) | None | 🟢 | 🔵 Planned (`Ready`) |
-| [EPIC-033B](incomplete/EPIC-033B_per-beat-folders-and-previews.md) | Mỗi beat một thư mục, `preview.png`, `--only` (`Execution` · Reasoning: `Low`) | None | 🟢 | 🔵 Planned (`Ready`) |
-| [EPIC-033D](incomplete/EPIC-033D_beat-keys.md) | Khóa nội dung của từng beat (`Execution` · Reasoning: `Medium`) | A, C | 🔴 | 🔵 Planned (`Blocked`) |
-| [EPIC-033C](incomplete/EPIC-033C_lossless-segment-cache.md) | Đệm đoạn khung không suy hao (`Execution` · Reasoning: `Medium`) | A | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-033E](incomplete/EPIC-033E_review-b-to-d.md) | Rà độc lập `D-070` cho B, C, D (`Review` · Reasoning: `Medium`) | B, C, D | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-033F](incomplete/EPIC-033F_cached-segment-renderer.md) | Bộ dựng dùng đệm, một nhóm tiến trình (`Execution` · Reasoning: `Medium`) | E | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-033G](incomplete/EPIC-033G_video-build-uses-frame-cache.md) | `video-build` dùng đệm; đo thật trên `VP-022_en` (`Execution` · Reasoning: `Medium`) | F | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-033H](incomplete/EPIC-033H_review-f-to-g.md) | Rà độc lập `D-070` cho F, G (`Review` · Reasoning: `Medium`) | F, G | 🟡 | 🔵 Planned (`Blocked`) |
+| [EPIC-033A](completed/EPIC-033A_measure-final-render-and-segment-cache.md) | Đo bản final và một đoạn đệm không suy hao; quyết cổng §3.6 (`Execution` · Reasoning: `Low`) | None | 🟢 | ✅ Done (`Ready`) |
+| [EPIC-033B](completed/EPIC-033B_per-beat-folders-and-previews.md) | Mỗi beat một thư mục, `preview.png`, `--only` (`Execution` · Reasoning: `Low`) | None | 🟢 | ✅ Done (`Ready`) |
+| [EPIC-033D](cancelled/EPIC-033D_beat-keys.md) | Khóa nội dung của từng beat (`Execution` · Reasoning: `Medium`) | A, C | 🔴 | ❌ Cancelled (`Blocked`) |
+| [EPIC-033C](cancelled/EPIC-033C_lossless-segment-cache.md) | Đệm đoạn khung không suy hao (`Execution` · Reasoning: `Medium`) | A | 🟡 | ❌ Cancelled (`Blocked`) |
+| [EPIC-033E](cancelled/EPIC-033E_review-b-to-d.md) | Rà độc lập `D-070` cho B, C, D (`Review` · Reasoning: `Medium`) | B, C, D | 🟡 | ❌ Cancelled (`Blocked`) |
+| [EPIC-033F](cancelled/EPIC-033F_cached-segment-renderer.md) | Bộ dựng dùng đệm, một nhóm tiến trình (`Execution` · Reasoning: `Medium`) | E | 🟡 | ❌ Cancelled (`Blocked`) |
+| [EPIC-033G](cancelled/EPIC-033G_video-build-uses-frame-cache.md) | `video-build` dùng đệm; đo thật trên `VP-022_en` (`Execution` · Reasoning: `Medium`) | F | 🟡 | ❌ Cancelled (`Blocked`) |
+| [EPIC-033H](cancelled/EPIC-033H_review-f-to-g.md) | Rà độc lập `D-070` cho F, G (`Review` · Reasoning: `Medium`) | F, G | 🟡 | ❌ Cancelled (`Blocked`) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -47,3 +47,4 @@ Nối MP4 theo beat; đổi thư mục tài liệu 05 đến 10 của quy trình
 ## Notes (newest first)
 - **2026-11-29** — Lập epic theo lời owner (SRC-526); D-188 rà vòng 1 (FAIL, 4 lỗi chặn), đã sửa trước khi chia task.
 - **2026-11-29** — Owner duyệt Q-043 (SRC-527); `EPIC-033C` chỉ còn chờ cổng của A.
+- **2026-11-29** — Cổng §3.6: **không đạt** (tiết kiệm ước lượng 38 đến 45 % pha vẽ và mã hóa, ngưỡng 50 %; vẽ khung 353 s, đệm ước lượng 10 đến 12,5 GiB, đọc lại đúng byte) — [số đo](../../../tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md). C đến H chuyển `cancelled/`. Hướng khác (giải mã đoạn đệm song song) cần thiết kế mới và owner quyết.
