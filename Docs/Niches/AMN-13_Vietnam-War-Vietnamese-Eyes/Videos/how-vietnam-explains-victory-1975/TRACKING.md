@@ -12,7 +12,7 @@
 | Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`) | Ngày hoàn thành | Ghi chú & Biên bản |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [Tôn chỉ Ngách (`D-189`)](../../rules/00_PROJECT_CONSTITUTION.md) | Owner / Biên tập | 🟢 PASS | 2026-11-29 | Đề tài do Owner mở; mở rộng `[SCOPE-POST]` & phân tách `Evidence/Visual Layer` qua [D-189](../../../../Decisions/D-189_amn13-memory-scope-and-evidentiary-vs-illustrative-t8.md) |
-| **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên tập (`set-editorial-direction`) | 🟡 CONDITIONAL PASS | 2026-11-29 | Chốt `DUAL-SPLIT` (`Track EN`, *Human-centered Investigative × Memory × CED-01 T8*). Điều kiện vào Layer 3: đọc nguyên văn `PRE-SRC-01..06`, khóa `≥ 3` nhân chứng/thư từ thật, kiểm nguồn câu mở Mỹ |
+| **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên tập (`set-editorial-direction`) | 🟡 CONDITIONAL PASS | 2026-11-29 | Bản `v1.1` (theo Owner Review `SRC-529`): `DUAL-SPLIT` (`Natural Runtime`, `Track EN`, *Human Narrative Spine × Military Philosophy × CED-01 T8*). Điều kiện vào Layer 3: đọc gốc đa bộ SGK, tìm `Human Narrative Spine` + 4 nhánh truyền dạy liên thế hệ, kiểm 6 quan hệ chứng cứ & `PACKAGING-EVIDENCE-COMPATIBLE` |
 | **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | ⚪ Pending | — | Chờ Owner bật đèn xanh chạy Layer 2 (sau ưu tiên xuất bản bộ 3 *Strategic Hamlet*) |
 
 ---
@@ -50,4 +50,4 @@
 
 | Ngày | Biến thể | Khâu công việc | Số giờ | Người thực hiện | Sản phẩm đạt được |
 | :---: | :---: | :--- | :---: | :--- | :--- |
-| 2026-11-29 | Chung | Phỏng vấn `/grill-me` 5 bước, lập `D-189`, `init_video.py`, hoàn thiện Layer 1 (`QG-1 CONDITIONAL PASS`) | *Chưa bấm giờ (Owner tự ghi vào `Results.md` nếu cần đo KPI-7)* | Owner + Trợ lý | `D-189`, `rules/00..02`, [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) |
+| 2026-11-29 | Chung | Phỏng vấn `/grill-me`, lập `D-189`, `init_video.py`, Layer 1 `v1.0` & Targeted Revision `v1.1` theo Owner Review (`SRC-529`) | *Chưa bấm giờ (Owner tự ghi vào `Results.md` nếu cần đo KPI-7)* | Owner + Trợ lý | `D-189`, `rules/00..02`, [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) (`v1.1`) |
