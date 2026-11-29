@@ -241,4 +241,4 @@ Tiêu chí chung: **Unit** chỉ cho toán thuần không dùng Pillow (không �
 ## 11. Phần thêm ở EPIC-025 (VK-95, VK-96)
 - `FootageClip.prepare() -> Path | None`: làm mọi khung sẵn sàng; mặc định không làm gì.
 - `MotionRenderer.render_settings() -> dict`: cài đặt làm đổi điểm ảnh, nằm trong khóa đệm.
-- `MotionCache.prune(max_entries, max_bytes, pinned) -> int`: `None` là không giới hạn; không xóa thư mục được ghim.
+- `MotionCache.prune(max_entries, max_bytes, pinned) -> int`: `None` là không giới hạn; không xóa thư mục được ghim, cài đặt có thể giữ thêm thư mục vừa dùng.

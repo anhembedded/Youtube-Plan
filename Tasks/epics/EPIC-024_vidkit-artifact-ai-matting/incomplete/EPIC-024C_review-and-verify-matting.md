@@ -1,9 +1,9 @@
 # EPIC-024C — Rà soát độc lập `D-070` và nghiệm thu thực tế tách nền cổ vật `AMN-8`
 
-**Status:** 🔵 Ready (2026-11-29) — chờ người rà độc lập
+**Status:** 🔴 Blocked (2026-11-29) — rà xong hai vòng, kết quả FAIL vì tiêu chí cần owner quyết
 **Task type:** Review
 **Reasoning demand:** High — Kiểm tra độc lập ranh giới kiến trúc `D-069`/`D-070`, thử nghiệm trên ảnh cổ vật thật có bệ kính/quai kín và kiểm tra nguy cơ AI bịa chi tiết.
-**Readiness:** Ready — `B` xong; đầu vào là diff của commit cài đặt, `VK-93..97`, D-175, D-176 và ghi chú đo của `B`.
+**Readiness:** Blocked — owner quyết: 16 golden đỏ và 6 liên kết hỏng (miễn hay sửa), giới hạn của model so với `BP-10`, tên lỗi `MattingUnavailable`, hai danh sách ngoại lệ `VK-41`/`VK-49`, `D-175`.
 **Source:** [EPIC-024](../README.md) & [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md).
 **Risk:** 🟡 — Rủi ro sót lỗi cắt lẹm chi tiết mảnh cổ vật hoặc rò rỉ phụ thuộc AI vào lõi.
 **Size:** S — Rà soát mã độc lập, chạy test khi có và không có `[matting]`, đối chiếu mắt các cutouts xuất ra.
@@ -55,17 +55,27 @@ Chờ `EPIC-024B` xong, khóa lịch và mẫu kiểm chứng từ kết quả �
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 1) | Đạt, ký `PASS` | Not done | Not done |
-| 2 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 2) | Đạt, ký `PASS` | Not done | Not done |
-| 3 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 3) | Đạt, ký `PASS` | Not done | Not done |
+| 1 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 1) | Đạt, ký `PASS` | Biên bản bên dưới | Pass |
+| 2 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 2) | Đạt, ký `PASS` | Biên bản bên dưới | Fail |
+| 3 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 3) | Đạt, ký `PASS` | Biên bản bên dưới | Fail |
 
-- **Independent review:** chính tác vụ này; người rà không phải người cài đặt (D-070). Chưa chạy.
+- **Independent review:** chính tác vụ này; người rà không phải người cài đặt (D-070). Đã chạy hai vòng, xem biên bản.
 
-## Notes (written when done)
-Chưa thực hiện — chờ hoàn thành `EPIC-024B`.
+## Biên bản rà soát độc lập `D-070` (2026-11-29, hai vòng)
+Người rà là một tác nhân có ngữ cảnh riêng, cùng loại model: độc lập về ngữ cảnh, không độc lập về model (code rules 7.2).
+
+| Tiêu chí | Kết quả | Bằng chứng |
+| :--- | :--- | :--- |
+| 1. DI, kích thước tệp và hàm, cô lập `[matting]` | PASS | Test kiến trúc xanh; `rembg`, `pymatting` chỉ nhập ở adapter; chặn hai gói thì CLI dừng kèm lệnh cài |
+| 2. Bộ test xanh có và không có `[matting]` | NOT MET như chữ | 16 golden đỏ có sẵn; chặn cả `numpy` thì ba tầng lỗi nhập (nhập `numpy` vô điều kiện ở `editorial_title.py`, có từ trước) |
+| 3. Đạt `BP-10`, giữ nguyên hiện vật | NOT MET nếu owner chưa quyết | Pixel đục trùng ảnh gốc ở cả 6 ảnh qua hai vòng; 4 ảnh sạch; VA-18 còn chốt và thanh đỡ, VA-09 bị làm trơn mép vỡ |
+
+**Vòng 1 (FAIL):** chặn: ảnh 16 bit bị làm trắng, CMYK lệch màu. Cần sửa: ghi đè ảnh và mất báo cáo; lỗi giữa chừng làm hỏng cả lần chạy; test không đỏ khi hành vi bị phá. Đã sửa ở commit sửa lỗi vòng 1.
+**Vòng 2 (FAIL, không còn lỗi chặn):** ảnh màu 16 bit vẫn bị đọc thành 8 bit; tờ đối chiếu trùng đường dẫn cutout phá cutout; hai ảnh cùng tên gốc làm báo cáo ghép sai; một ảnh cũ hỏng làm mất báo cáo. **Đã sửa sau vòng 2, kèm test hồi quy, chưa được ai rà lại** (đã hết hai vòng).
+**Còn mở:** test hợp đồng cho các cổng mới, test chạy model thật; ảnh xám mất hồ sơ màu; chỉ nhớ một tờ đối chiếu gần nhất; `--motion-cache-gb nan` báo lỗi dạng traceback.
 
 ## Resume
-- Last verified: `B` xong ngày 2026-11-29, kết quả và giới hạn ở ghi chú của `B`.
-- Unchecked: cả ba tiêu chí.
-- Blocker: cần một người rà có ngữ cảnh riêng (D-070); người cài đặt không tự ký.
-- Next action: chạy rà độc lập khi owner cho phép mở tác nhân hoặc phiên riêng.
+- Last verified: hai vòng rà ngày 2026-11-29; Sau các sửa ngày 2026-11-29: unit 305 OK, module 678 OK (2 bỏ qua), integration 44 OK, regression 46 có 16 lỗi golden giống hệt trên checkout chưa sửa.
+- Unchecked: tiêu chí 2 và 3.
+- Blocker: owner quyết: 16 golden đỏ và 6 liên kết hỏng (miễn hay sửa), giới hạn của model so với `BP-10`, tên lỗi `MattingUnavailable`, hai danh sách ngoại lệ `VK-41`/`VK-49`, `D-175`.
+- Next action: owner trả lời; ghi quyết định, đánh dấu tiêu chí và đóng tác vụ.

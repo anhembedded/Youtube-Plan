@@ -180,7 +180,7 @@ class StandardMakeCommand(MakeCommand):
         t2, delivers = watch.seconds(), render_profile(options.quality, options.draft_scale).delivers
         self._step(2, "subtitles")
         if not delivers and Path(project.subtitles).is_file():
-            self._reporter.info("a preview or draft build writes no input: the subtitles are used as they are")
+            self._reporter.info("a preview or draft build writes no input: the subtitles are used as they are, even if the voice or the script changed since they were made")
             return 0
         code = _prep_subtitles(project, repo, options, manifest, self._subtitles_cmd)
         if not code:

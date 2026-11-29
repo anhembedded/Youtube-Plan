@@ -1,5 +1,6 @@
 """VK-93: the cut-out keeps opaque pixels byte-equal, reports the mask and refuses an empty one."""
 import unittest
+from unittest.mock import patch
 
 from PIL import Image, ImageChops
 
@@ -58,6 +59,12 @@ class TestArtifactMatter(unittest.TestCase):
         StandardArtifactMatter._check_core(source.convert("RGBA"), source, core)
         with self.assertRaises(AssetError):
             StandardArtifactMatter._check_core(changed.convert("RGBA"), source, core)
+
+    def test_every_cut_runs_the_opaque_pixel_check(self):
+        """VK-93: `cut` itself calls the guard on the picture it returns."""
+        with patch.object(StandardArtifactMatter, "_check_core") as check:
+            out = self.cut(noise(), (10, 8, 30, 22))
+        self.assertEqual((check.call_count, check.call_args.args[0].size), (1, out.image.size))
 
     def test_erode_and_crop_margin(self):
         """VK-93: erosion pulls the edge in; the crop keeps the subject plus the margin and never leaves the frame."""

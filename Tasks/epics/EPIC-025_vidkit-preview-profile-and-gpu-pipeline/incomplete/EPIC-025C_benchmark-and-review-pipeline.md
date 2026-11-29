@@ -1,9 +1,9 @@
 # EPIC-025C — Benchmark trên `VP-022_en` và rà soát độc lập `D-070` cho `EPIC-025`
 
-**Status:** 🔵 Ready (2026-11-29) — chờ người rà độc lập
+**Status:** 🔴 Blocked (2026-11-29) — rà xong hai vòng, kết quả FAIL vì tiêu chí cần owner quyết
 **Task type:** Review
 **Reasoning demand:** High — Đo thời gian, peak RAM và chất lượng thị giác thực tế trên `VP-022_en`, đối chiếu pixel bản `final` không đổi và rà soát độc lập `D-070` toàn bộ thay đổi trong `vidkit`.
-**Readiness:** Ready — `B` xong; đầu vào là diff của commit cài đặt, `VK-93..97`, D-175, D-176 và ghi chú đo của `B`.
+**Readiness:** Blocked — owner quyết: 16 golden đỏ và 6 liên kết hỏng, tiêu chí 2 và 3 viết lại của `EPIC-025B`, mục tiêu 1080p đã bỏ, `D-176` (gồm việc `final` có nên mặc định `angle`).
 **Source:** [EPIC-025](../README.md) & [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md).
 **Risk:** 🟡 — Cần chứng minh thực tế trên dự án 8m10s (`VP-022_en`), tránh nhận định bằng ước lượng.
 **Size:** S — Chạy benchmark thật `preview` vs `final`, kiểm tra peak RAM, rà mã độc lập, ký `PASS`/`FAIL`.
@@ -55,17 +55,39 @@ Chờ `EPIC-025B` hoàn tất, tiến hành rà mã và chạy benchmark đối 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 1) | Đạt, ký `PASS` | Not done | Not done |
-| 2 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 2) | Đạt, ký `PASS` | Not done | Not done |
-| 3 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 3) | Đạt, ký `PASS` | Not done | Not done |
+| 1 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 1) | Đạt, ký `PASS` | Biên bản bên dưới | Pass |
+| 2 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 2) | Đạt, ký `PASS` | Biên bản bên dưới | Pass |
+| 3 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 3) | Đạt, ký `PASS` | Biên bản bên dưới | Fail |
 
-- **Independent review:** chính tác vụ này; người rà không phải người cài đặt (D-070). Chưa chạy.
+- **Independent review:** chính tác vụ này; người rà không phải người cài đặt (D-070). Đã chạy hai vòng, xem biên bản.
 
-## Notes (written when done)
-Chưa thực hiện — chờ hoàn thành `EPIC-025B`.
+## Biên bản rà soát độc lập `D-070` và đo (2026-11-29, hai vòng)
+Người rà là một tác nhân có ngữ cảnh riêng, cùng loại model: độc lập về ngữ cảnh, không độc lập về model (code rules 7.2).
+
+| Tiêu chí | Kết quả | Bằng chứng |
+| :--- | :--- | :--- |
+| 1. `D-070`, `VK-40..50` | PASS (vòng 2) | Không còn lỗi chặn; test hồi quy bắt được lỗi dọn đệm cũ |
+| 2. `preview` đo thật, nhanh hơn nhiều, đúng độ dài và tiếng, không đụng bản chính | PASS | Bảng dưới |
+| 3. Bộ test và `check_docs.py` xanh | NOT MET như chữ | 16 golden đỏ và 6 liên kết hỏng, đều có sẵn |
+
+| `VP-022_en` `--quality preview`, RTX 3060, RAM 15,37 GiB, mỗi loại một lần | Đệm lạnh | Đệm ấm |
+| :--- | :--- | :--- |
+| `video-build total` | 270,5 s | 57,1 s |
+| Pha chuyển động (28 chuỗi) | 203,7 s | 1,5 s |
+| Dựng khung và mã hóa (4.901 khung) | 44,3 s | 35,0 s |
+| So với 1.737 s (1080p ghi trong epic) | nhanh 6,4 lần | nhanh 30 lần |
+| RAM toàn máy đỉnh (nền trước khi chạy, GiB) | 87,8% (8,0) | 85,8% (9,1) |
+| Tổng bộ nhớ tiến trình của lần dựng, working set / private (GiB) | 4,08 / 5,25 | 4,12 / 5,28 |
+
+`ffprobe`: 854×480, 10 fps, 4.901 khung, 490,1 s, tiếng AAC 490,1 s. Tệp giả của bản chính và `build-manifest.json` không đổi byte sau `video-build` và `video-scene`.
+`final`: 532 khung lấy mẫu ghép bằng mã cũ và mã mới không khác pixel nào; cầu nối mới với `--gl null` cho một khung mỗi thành phần trùng chuỗi cũ. **Chưa dựng lại cả bản 1080p.**
+
+**Vòng 1 (FAIL):** `video-make --quality preview` ghi lại phụ đề đầu vào; dọn đệm có thể xóa chuỗi của lần dựng khác; khung `null` lưu dưới khóa `angle`; 17/18 đột biến sống sót; số liệu điểm ảnh của `D-176` không tái lập. Đã sửa.
+**Vòng 2:** các lỗi trên đã sửa; 33/40 đột biến bị bắt. Sau vòng 2 thêm test cho việc gắn đệm vào video và khóa trùng của lint, **chưa được rà lại**.
+**Còn mở:** không có test hợp đồng cho `MotionCache` (hai cài đặt); đường lùi GL thử lại backend hỏng ở mỗi lần dựng; chuỗi dùng quá một giờ trước vẫn có thể bị lần dựng khác dọn.
 
 ## Resume
-- Last verified: `B` xong ngày 2026-11-29, kết quả và giới hạn ở ghi chú của `B`.
-- Unchecked: cả ba tiêu chí.
-- Blocker: cần một người rà có ngữ cảnh riêng (D-070); người cài đặt không tự ký.
-- Next action: chạy rà độc lập khi owner cho phép mở tác nhân hoặc phiên riêng.
+- Last verified: hai vòng rà ngày 2026-11-29; Sau các sửa ngày 2026-11-29: unit 305 OK, module 678 OK (2 bỏ qua), integration 44 OK, regression 46 có 16 lỗi golden giống hệt trên checkout chưa sửa.
+- Unchecked: tiêu chí 3.
+- Blocker: owner quyết: 16 golden đỏ và 6 liên kết hỏng, tiêu chí 2 và 3 viết lại của `EPIC-025B`, mục tiêu 1080p đã bỏ, `D-176` (gồm việc `final` có nên mặc định `angle`).
+- Next action: owner trả lời; ghi quyết định, đánh dấu tiêu chí và đóng tác vụ.

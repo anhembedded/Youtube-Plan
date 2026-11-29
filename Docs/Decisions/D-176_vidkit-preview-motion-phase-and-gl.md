@@ -2,7 +2,7 @@
 
 **Scope:** [EPIC-025](../../Tasks/epics/EPIC-025_vidkit-preview-profile-and-gpu-pipeline/README.md)
 **Date:** 2026-11-29
-**Status:** Accepted
+**Status:** Proposed
 **Decided by:** trợ lý, trong phạm vi epic đã duyệt; the owner asked for 480p at 10 fps and allowed a redesign (chat, 2026-11-29)
 
 ## 1. Context

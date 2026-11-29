@@ -2,7 +2,7 @@
 
 **Scope:** [EPIC-024](../../Tasks/epics/EPIC-024_vidkit-artifact-ai-matting/README.md)
 **Date:** 2026-11-29
-**Status:** Accepted
+**Status:** Proposed
 **Decided by:** trợ lý, trong phạm vi epic đã duyệt; the packages and model were approved by the owner in [D-174](D-174_amn8-pro011-asset-pack-remotion-webgl-fx.md) §6
 
 ## 1. Context

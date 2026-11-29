@@ -87,3 +87,5 @@ Xem [EPIC-025A](EPIC-025A_design-preview-profile-and-gpu-pipeline.md#12-core-pro
 - Rà soát độc lập `D-070` **chưa chạy**: chuyển cho tác vụ `C`.
 - Rà độc lập vòng 1 (2026-11-29): **FAIL**; đã sửa `video-make` làm lại phụ đề, dọn đệm đụng lần dựng khác, khung `null` lưu dưới khóa `angle`, và thêm test cho phần nối dây. Việc dọn đệm và đường lùi GL khác ghi chú ở trên: xem D-176 và `VK-95`, `VK-96`.
 - Remotion: chỉ chạy `tsc --noEmit` và test tích hợp, không có bước smoke riêng.
+- Sau các sửa ngày 2026-11-29: unit 305 OK, module 678 OK (2 bỏ qua), integration 44 OK, regression 46 có 16 lỗi golden giống hệt trên checkout chưa sửa.
+- `check_docs.py` trong worktree này còn 6 liên kết hỏng tới `build/*.mp4` (tệp không nằm trong Git, thiếu ở worktree, thuộc tài liệu mà thay đổi này không đụng). Tiêu chí 3 được đánh dấu khi chưa tính điểm này.

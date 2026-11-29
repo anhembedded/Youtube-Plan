@@ -1,6 +1,6 @@
 # EPIC-024 — Bộ công cụ tách nền hiện vật bảo tàng bằng AI cục bộ (`vidkit`)
 
-- **Status:** 🟡 In progress (`EPIC-024A..B` Done; `EPIC-024C` chờ rà độc lập)
+- **Status:** 🟡 In progress (`EPIC-024A..B` Done; `EPIC-024C` Blocked: chờ owner)
 - **Origin:** Owner (`2026-11-29`) nâng thẳng ý tưởng `PRO-012` thành Epic sau khi áp dụng `BiRefNet + pymatting` thành công cho `VA-30a..p` trong `VP-022_en` (*silk-road-persia-tang-nara-2026*, [D-174](../../../Docs/Decisions/D-174_amn8-pro011-asset-pack-remotion-webgl-fx.md) mục 6).
 - **North star:** [`tools/vidkit/docs/SPEC.md`](../../../tools/vidkit/docs/SPEC.md) (`VK-93` sẽ khóa ở `EPIC-024A`), [`tools/vidkit/docs/SAD.md`](../../../tools/vidkit/docs/SAD.md) và quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md).
 - **Phases:** Charter: skipped — phạm vi tách nền giữ nguyên 100% pixel bảo tàng gốc đã được chốt trực tiếp trong [D-174](../../../Docs/Decisions/D-174_amn8-pro011-asset-pack-remotion-webgl-fx.md) mục 6 · Discover: skipped — đã đối chiếu & chứng minh trực tiếp bằng 14 cutouts `VA-30a..p` trên `VP-022_en` (`BiRefNet + pymatting` thắng vượt trội flood-fill ở hốc quai, bóng kính và bệ trưng bày) · De-risk: lồng vào thiết kế phụ thuộc tùy chọn `[matting]` & bộ kiểm nghiệm hồi quy ảnh gốc ở `EPIC-024A/B` · Decisions: khóa đặc tả `VK-93` trong `EPIC-024A`.
@@ -27,7 +27,7 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-024A](completed/EPIC-024A_design-artifact-ai-matting.md) | Thiết kế & khóa đặc tả `VK-93`: cổng tách nền AI cục bộ, biên ranh mô-đun DI, tùy chọn `[matting]` và CLI chuẩn (`Design` · Reasoning: `High`) | None | 🟡 | ✅ Done |
 | [EPIC-024B](completed/EPIC-024B_implement-artifact-matting-cli.md) | Cài đặt cổng tách nền `BiRefNet + pymatting`, bộ kiểm tra chất lượng biên alpha, lệnh CLI `vidkit` và 4 tầng test (`Execution` · Reasoning: `Medium`) | EPIC-024A | 🟡 | ✅ Done |
-| [EPIC-024C](incomplete/EPIC-024C_review-and-verify-matting.md) | Rà soát độc lập `D-070` kiến trúc, kiểm chứng thực tế trên ảnh cổ vật `AMN-8` và đóng gói tài liệu `USAGE.md` (`Review` · Reasoning: `High`) | EPIC-024B | 🟡 | 🔵 Ready |
+| [EPIC-024C](incomplete/EPIC-024C_review-and-verify-matting.md) | Rà soát độc lập `D-070` kiến trúc, kiểm chứng thực tế trên ảnh cổ vật `AMN-8` và đóng gói tài liệu `USAGE.md` (`Review` · Reasoning: `High`) | EPIC-024B | 🟡 | 🔴 Blocked |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -43,3 +43,4 @@
 ## Notes (newest first)
 - **2026-11-29** — Khởi tạo `EPIC-024` trực tiếp theo chỉ đạo của Owner (`PRO-012 -> epic luôn`), mở sẵn `EPIC-024A` ở trạng thái `Ready`.
 - **2026-11-29** — `A` và `B` xong; các mục tiêu và giả định đã đổi theo số đo ghi ở D-175/D-176 và ghi chú của `B`. Epic chưa đóng: `C` chưa chạy.
+- **2026-11-29** — `C` rà hai vòng: FAIL, không còn lỗi chặn; chờ owner quyết (xem biên bản trong tác vụ `C`).

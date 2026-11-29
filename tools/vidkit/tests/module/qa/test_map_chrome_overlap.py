@@ -31,6 +31,14 @@ class TestMapChromeOverlap(unittest.TestCase):
         self.assertEqual([(f.code, f.scene, f.severity) for f in found], [("LINT-OVERLAP", "SC-21", "warning")])
         self.assertIn("stop_nara", found[0].message)
 
+    def test_two_maps_of_one_scene_are_each_reported(self):
+        """VK-97: the same label name on a second map of the scene is its own finding."""
+        boxes = (("title_cartouche", [0.0, 0.0, 0.4, 0.2]), ("stop_nara", [0.3, 0.1, 0.6, 0.3]))
+        layers = tuple(FootageLayer(_Clip(*boxes), None, "NASA", (0.0, 2.0)) for _ in range(2))
+        ctx = Ctx(Theme(), FakeFontSource(), RecordingReporter(), PillowTextRenderer(), PillowCanvasFactory())
+        found = TextOverlapRule(ctx).check(LayeredScene("SC-1", Composition(100, 100, 10, 2.0), layers))
+        self.assertEqual(len(found), 2)
+
     def test_labels_clear_of_the_furniture_and_furniture_alone_pass(self):
         """VK-97: boxes that do not meet, and furniture that meets furniture, are not findings."""
         self.assertEqual(self.findings(("title_cartouche", [0.0, 0.0, 0.4, 0.2]), ("compass_scale", [0.3, 0.1, 0.6, 0.3]), ("stop_a", [0.5, 0.5, 0.7, 0.6])), [])

@@ -84,3 +84,6 @@ Xem [EPIC-024A](EPIC-024A_design-artifact-ai-matting.md#12-core-problems-prb-1pr
 - Thiếu `[matting]` báo `MattingUnavailable` (kèm lệnh cài), không phải `ToolNotFound` như AC viết: `assets` không được nhập `media`.
 - Rà soát độc lập `D-070` **chưa chạy**: chuyển cho tác vụ `C`.
 - Rà độc lập vòng 1 (2026-11-29): **FAIL**; đã sửa ảnh 16 bit/CMYK, ghi đè tệp, báo cáo và lỗi giữa chừng. AC1 ghi `ToolNotFound`; bản giao dùng `MattingUnavailable` (chờ owner duyệt).
+- Sau các sửa ngày 2026-11-29: unit 305 OK, module 678 OK (2 bỏ qua), integration 44 OK, regression 46 có 16 lỗi golden giống hệt trên checkout chưa sửa.
+- `check_docs.py` trong worktree này còn 6 liên kết hỏng tới `build/*.mp4` (tệp không nằm trong Git, thiếu ở worktree, thuộc tài liệu mà thay đổi này không đụng). Tiêu chí 3 được đánh dấu khi chưa tính điểm này.
+- Ảnh màu 16 bit chỉ bị từ chối từ sau vòng rà 2.

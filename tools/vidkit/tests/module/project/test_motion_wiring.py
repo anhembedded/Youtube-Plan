@@ -19,7 +19,9 @@ from vidkit.project.impl import video_build_cli, video_make_cli, video_scene_cli
 from vidkit.project.impl.video_build_cli import StandardBuildCommand, add_build_arguments
 from vidkit.project.impl.video_make_cli import add_make_arguments
 from vidkit.project.impl.video_scene_cli import StandardSceneCommand
+from vidkit.project.models.niche_pack import NichePack
 from vidkit.project.models.options import BuildOptions, SceneOptions
+from vidkit.project.models.video_build import BuiltVideo
 from vidkit.project.models.render_profile import MotionSettings
 
 REPO = Path(__file__).resolve().parents[5]
@@ -96,6 +98,15 @@ class TestCommandWiring(unittest.TestCase):
         with patch("vidkit.project.impl.command_wiring.CommandWiring.create", return_value=wiring):
             video_build_cli.run_video_build(build.parse_args(flags))
         self.assertEqual(got, [want])
+
+    def test_a_composed_video_carries_the_cache_its_clips_use(self):
+        """VK-95: `compose_video` hands the motion cache to the built video, or the motion phase would silently do nothing."""
+        built = BuiltVideo(None, (), Path("v.wav"), 1.0)
+        builder = lambda *a, **k: SimpleNamespace(build=lambda project: built)
+        project = SimpleNamespace(folder=REPO / "tools" / "vidkit", height=480, images=None)
+        with patch.object(video_build_cli, "ProjectVideoBuilder", builder):
+            composed = video_build_cli.compose_video(project, NichePack("N"), quality="final")[0]
+        self.assertIsInstance(composed.motion_cache, ContentAddressedMotionCache)
 
     def test_the_motion_cache_follows_the_quality_and_platform(self):
         """VK-96: a preview on Windows draws with angle and falls back to null; a final draws with null."""

@@ -1,6 +1,6 @@
 # EPIC-025 — Hồ sơ `--quality preview` (`480p @ 10 fps`), tối ưu GPU/RAM và các nâng cấp `vidkit` từ `VP-022_en`
 
-- **Status:** 🟡 In progress (`EPIC-025A..B` Done; `EPIC-025C` chờ rà độc lập)
+- **Status:** 🟡 In progress (`EPIC-025A..B` Done; `EPIC-025C` Blocked: chờ owner)
 - **Origin:** Owner (`2026-11-29`) nâng thẳng ý tưởng `PRO-013` (*"Vạy ko pahri final thì chỉ cần chất lượng 10 frame/s và 480p là được"*, *"PRO-012 , PRO-013 nên là epic luôn ko cần proposal"*) và yêu cầu rà toàn bộ nâng cấp `vidkit` rút ra khi dựng video dài `VP-022_en` (`14.702` khung hình, `1.737 s` render, RAM chạm `96%`).
 - **North star:** [`tools/vidkit/docs/SPEC.md`](../../../tools/vidkit/docs/SPEC.md) (`VK-32`, `VK-91`, và các mã `VK-94..97` sẽ khóa ở `EPIC-025A`), [`tools/vidkit/docs/SAD.md`](../../../tools/vidkit/docs/SAD.md) và quy tắc mã [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md).
 - **Phases:** Charter: skipped — phạm vi `480p @ 10 fps` + tối ưu GPU/RAM + vá điểm nghẽn `VP-022_en` đã được Owner chốt trực tiếp ngày `2026-11-29` · Discover: skipped — các điểm nghẽn đã đo thực nghiệm trên `VP-022_en` (`116 ms/khung`, RAM `94–96%`, benchmark RTX 3060 `gl=angle` nhanh hơn `gl=null` ~`23.2%`, bỏ sót va chạm nhãn `stop_*` của `HistoricalMap` trên `SC-21`) · De-risk: thực thi benchmark A/B ở `EPIC-025A/C` · Decisions: khóa đặc tả `VK-94..97` trong `EPIC-025A`.
@@ -31,7 +31,7 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-025A](completed/EPIC-025A_design-preview-profile-and-gpu-pipeline.md) | Thiết kế & khóa đặc tả `VK-94..97`: hồ sơ `--quality preview`, pre-warm `motion_cache`, cấu hình GPU `angle`, lint `stop_*` bản đồ và đường nhanh compositor (`Design` · Reasoning: `High`) | None | 🟡 | ✅ Done |
 | [EPIC-025B](completed/EPIC-025B_implement-preview-gpu-and-lint-upgrades.md) | Cài đặt `--quality preview` (`480p @ 10 fps`), pre-warm + prune động, GPU `gl="angle"`, `TextOverlapRule` cho `stop_*` & tối ưu compositor (`Execution` · Reasoning: `Medium`) | EPIC-025A | 🟡 | ✅ Done |
-| [EPIC-025C](incomplete/EPIC-025C_benchmark-and-review-pipeline.md) | Đo benchmark trên `VP-022_en`, rà soát độc lập `D-070`, kiểm định 4 tầng test và cập nhật `USAGE.md` (`Review` · Reasoning: `High`) | EPIC-025B | 🟡 | 🔵 Ready |
+| [EPIC-025C](incomplete/EPIC-025C_benchmark-and-review-pipeline.md) | Đo benchmark trên `VP-022_en`, rà soát độc lập `D-070`, kiểm định 4 tầng test và cập nhật `USAGE.md` (`Review` · Reasoning: `High`) | EPIC-025B | 🟡 | 🔴 Blocked |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
@@ -47,3 +47,4 @@
 ## Notes (newest first)
 - **2026-11-29** — Khởi tạo `EPIC-025` trực tiếp theo chỉ đạo của Owner (`PRO-013 -> epic luôn`) kết hợp danh sách nâng cấp `vidkit` phát hiện trong quá trình dựng `VP-022_en`; mở sẵn `EPIC-025A` ở trạng thái `Ready`.
 - **2026-11-29** — `A` và `B` xong; các mục tiêu và giả định đã đổi theo số đo ghi ở D-175/D-176 và ghi chú của `B`. Epic chưa đóng: `C` chưa chạy.
+- **2026-11-29** — `C` rà hai vòng: FAIL, không còn lỗi chặn; chờ owner quyết (xem biên bản trong tác vụ `C`).

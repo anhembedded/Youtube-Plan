@@ -56,6 +56,9 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "16-bit colour was read as 8-bit and cut out without a word (second D-070 review, 2026-11-29)": ("test_regression_sixteen_bit_colour_is_refused", None),
+    "a contact sheet path equal to a cut-out destroyed it and two photographs shared one cut-out in the report (second D-070 review, 2026-11-29)": ("test_regression_outputs_never_replace_each_other_and_a_replaced_cutout_loses_its_old_row", None),
+    "an unreadable earlier photograph stopped the cut-out report being written (second D-070 review, 2026-11-29)": ("test_regression_a_bad_earlier_photograph_does_not_cost_the_report", None),
     "a second build trimmed motion sequences a running build was drawing from (D-070 review, 2026-11-29)": ("test_regression_a_sequence_another_build_used_just_now_is_kept", None),
     "frames of the null GL fallback were cached as angle frames (D-070 review, 2026-11-29)": ("test_regression_fallback_frames_are_never_filed_under_the_failed_backend", None),
     "video-make --quality preview rewrote the subtitle input of the project (D-070 review, 2026-11-29)": ("test_regression_a_preview_or_draft_make_never_rewrites_the_subtitles", None),

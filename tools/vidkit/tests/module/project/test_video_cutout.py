@@ -1,14 +1,17 @@
 """VK-93: `video-cutout` on files and folders, with a report, a sheet, kept outputs and a clear stop when the matting packages are missing."""
 import json
+import struct
 import tempfile
 import unittest
+import zlib
 from pathlib import Path
+from unittest.mock import patch
 
 from PIL import Image
 
 from tests.fakes.doubles import RecordingReporter
 from tests.fakes.matting import BoxAlphaPredictor, MissingPredictor, PaintingEstimator
-from vidkit.assets import PillowCutoutSheet, StandardArtifactMatter
+from vidkit.assets import AssetError, PillowCutoutSheet, RembgAlphaPredictor, StandardArtifactMatter
 from vidkit.project.impl.video_cutout_cli import StandardCutoutCommand
 from vidkit.project.models.options import CutoutOptions
 
@@ -109,6 +112,64 @@ class TestVideoCutout(unittest.TestCase):
         self.assertEqual(sorted(self.report()["items"]), ["VA-1.jpg", "VA-2.png"])
         self.assertIn("error", self.report()["items"]["VA-1.jpg"])
         self.assertEqual(list((self.root / "out").glob("*.part")), [])
+
+    @staticmethod
+    def png16(path: Path) -> None:
+        """A 40x30 PNG with 16 bits a channel in colour, which Pillow cannot write itself."""
+        rows = b"".join(b"\x00" + b"\x12\xff" * 3 * 40 for _ in range(30))
+        chunk = lambda kind, data: struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data))
+        path.write_bytes(b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", struct.pack(">IIBBBBB", 40, 30, 16, 2, 0, 0, 0)) + chunk(b"IDAT", zlib.compress(rows)) + chunk(b"IEND", b""))
+
+    def test_regression_sixteen_bit_colour_is_refused(self):
+        """VK-93: incident of the second 2026-11-29 review: 16-bit colour was read as 8-bit and cut out with exit 0."""
+        self.png16(self.photos / "VA-16.png")
+        code, reporter = self.run_command(inputs=(self.photos / "VA-16.png",))
+        self.assertEqual(code, 1)
+        self.assertIn("more than 8 bits", reporter.errors[0])
+        self.assertFalse((self.root / "out" / "VA-16-cutout.png").exists())
+
+    def test_regression_outputs_never_replace_each_other_and_a_replaced_cutout_loses_its_old_row(self):
+        """VK-93: incident of the second 2026-11-29 review: a sheet path equal to a cut-out destroyed it, and two photographs shared one cut-out in the report."""
+        out = self.root / "out"
+        self.assertEqual(self.run_command(sheet=out / "VA-1-cutout.png")[0], 1)
+        self.assertEqual(self.run_command()[0], 0)
+        kept = (out / "VA-2-cutout.png").read_bytes()
+        extra = self.root / "extra"
+        extra.mkdir()
+        Image.new("RGB", (40, 30), (1, 1, 200)).save(extra / "VA-1.png")
+        self.assertEqual(self.run_command(inputs=(extra,), sheet=out / "VA-2-cutout.png", force=True)[0], 1)
+        self.assertEqual((out / "VA-2-cutout.png").read_bytes(), kept)
+        self.assertEqual(self.run_command(inputs=(extra,), force=True)[0], 0)
+        self.assertEqual(sorted(self.report()["items"]), ["VA-1.png", "VA-2.png"])
+
+    def test_regression_a_bad_earlier_photograph_does_not_cost_the_report(self):
+        """VK-93: incident of the second 2026-11-29 review: one unreadable earlier photograph stopped the report being written."""
+        self.assertEqual(self.run_command()[0], 0)
+        (self.photos / "VA-1.jpg").write_bytes(b"broken")
+        extra = self.root / "extra"
+        extra.mkdir()
+        Image.new("RGB", (40, 30), (1, 1, 200)).save(extra / "VA-3.png")
+        code, reporter = self.run_command(inputs=(extra,))
+        self.assertEqual(code, 0)
+        self.assertIn("VA-3.png", self.report()["items"])
+        self.assertIn("left off the contact sheet", reporter.errors[0])
+
+    def test_a_failed_save_leaves_no_part_file_and_an_unreadable_report_is_not_replaced(self):
+        """VK-93: a cut-out that cannot be put in place leaves nothing behind; a report that cannot be read is kept and the run refused."""
+        with patch.object(Path, "replace", side_effect=OSError("disk full")):
+            self.assertEqual(self.run_command()[0], 1)
+        self.assertEqual(list((self.root / "out").glob("*.part")), [])
+        report = self.root / "out" / "cutout-report.json"
+        report.write_text("not json", encoding="utf-8")
+        self.assertEqual(self.run_command(force=True)[0], 1)
+        self.assertEqual(report.read_text(encoding="utf-8"), "not json")
+
+    def test_an_error_of_the_model_runtime_is_an_asset_error(self):
+        """VK-93, VK-42: what the model runtime raises reaches the caller as a vidkit error with a fix."""
+        def boom(image, session, only_mask):
+            raise RuntimeError("allocation failed")
+        with patch.object(RembgAlphaPredictor, "_open", return_value=boom), self.assertRaises(AssetError):
+            RembgAlphaPredictor("m", None).alpha(Image.new("RGB", (4, 4)))
 
     def test_one_bad_photograph_does_not_stop_the_others(self):
         """VK-93: a broken file is reported and the rest are cut."""

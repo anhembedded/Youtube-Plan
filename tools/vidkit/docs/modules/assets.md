@@ -102,7 +102,7 @@ Nhập `core` (`FontSource`, `Picture`, `VidkitError`), `niche` (`ImageSource`),
 - Cổng (`contracts/matting.py`): `AlphaPredictor.alpha(image) -> L`, `ForegroundEstimator.foreground(image, alpha) -> RGB`, `ArtifactMatter.cut(image, CutoutSettings) -> Cutout`, `CutoutSheet.write(rows, out, background)`.
 - Cài đặt: `StandardArtifactMatter` (chỉ Pillow), `RembgAlphaPredictor`, `PymattingForegroundEstimator` (hai adapter nhập muộn), `PillowCutoutSheet`.
 - Bất biến: đầu ra cùng khổ hoặc là phần cắt của ảnh gốc; mặt nạ `>= 250` chốt thành 255 và `<= 5` thành 0 (`CutoutSettings.opaque_from`, `clear_to`); mọi pixel `alpha == 255` trùng `RGB` gốc, sai thì `AssetError`.
-- Lỗi: thiếu gói hay model là `MattingUnavailable` (dừng cả lần chạy); mặt nạ rỗng, ảnh 16 bit/CMYK/trong suốt, hay model lỗi trên một ảnh là `AssetError` (ghi vào báo cáo, chạy tiếp).
+- Lỗi: thiếu gói hay model là `MattingUnavailable` (dừng cả lần chạy); mặt nạ rỗng, ảnh hơn 8 bit mỗi kênh, CMYK hay trong suốt, hay model lỗi trên một ảnh là `AssetError` (ghi vào báo cáo, chạy tiếp).
 - CLI: `video-cutout <ảnh hoặc thư mục>... --out T [--model] [--erode] [--no-defringe] [--crop-margin] [--contact-sheet] [--background] [--force]`; không đầu ra nào được trùng ảnh đầu vào.
 - Tầng test: đơn vị và mô-đun có; chưa có test tích hợp hay hồi quy chạy model thật (đo tay, ghi ở EPIC-024).
 - Test: `tests/unit/assets/test_artifact_matter.py`, `tests/module/project/test_video_cutout.py`, đối tượng giả `tests/fakes/matting.py`.

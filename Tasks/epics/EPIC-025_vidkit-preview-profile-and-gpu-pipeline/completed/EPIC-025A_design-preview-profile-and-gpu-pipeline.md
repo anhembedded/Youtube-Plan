@@ -67,6 +67,8 @@ Quá trình dựng bản `1080p @ 30 fps` của `VP-022_en` (*silk-road-persia-t
 ## 4. Approach
 
 ### 4.1 Selected solution
+> Đã thay bằng [D-176](../../../../Docs/Decisions/D-176_vidkit-preview-motion-phase-and-gl.md) sau khi đo (đệm theo dung lượng, `angle` chỉ cho `preview`, đường nhanh chỉ ở FX-17); phần dưới giữ làm lịch sử.
+
 - **Locked option / approach:**
   1. **`--quality preview` (`VK-94`):** Mở rộng `--quality` thành `("preview", "sample", "final")`. Khi chọn `preview`: `scaled_project` đưa cạnh ngắn về `480 px` (làm tròn chẵn: `854×480` với `16:9`, `480×854` với `9:16`), giữ `fps = 10` (hoặc `--fps` nếu thiết kế mở cho `preview`), chọn `EncodeProfile.preview()` (`fast/ultrafast`), xuất `<name>_preview.mp4` / `_preview.srt` / `_preview_mix.wav` và **không** ghi đè `build-manifest.json` chính của `video-make` (hoặc tách manifest preview riêng).
   2. **Pre-warm tuần tự & LRU động (`VK-95`):** Bổ sung phương thức chuẩn bị trước (pre-warm) cho mọi khóa `MotionSpec` trước khi pool worker dựng khung bắt đầu, để mỗi lần chỉ một tiến trình `node`/`chrome-headless-shell` chạy tuần tự ở cấu hình `concurrency` có kiểm soát; tự động tính `auto_prune_entries = max(64, len(project_motions) * 2)` thay vì hằng số nhỏ.

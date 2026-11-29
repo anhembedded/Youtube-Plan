@@ -99,20 +99,39 @@ class StandardCutoutCommand(CutoutCommand):
             raise VidkitError(f"the earlier report cannot be read and would be lost: {e}", file=str(report), fix="move the file away, or use another --out") from e
 
     def _guard(self, options: CutoutOptions, files: list[Path], sheet: Path, earlier: dict) -> None:
-        """No file this run writes may be one of its photographs, and a sheet path that holds some other file is not replaced without --force."""
+        """No file this run writes may be one of its photographs or another of its outputs, and a sheet path that holds some other file is not replaced without --force."""
         inputs = {f.resolve() for f in files}
         outputs = [options.out / f"{f.stem}{SUFFIX}" for f in files] + [options.out / REPORT, sheet]
         clash = next((o for o in outputs if o.resolve() in inputs), None)
         if clash is not None:
             raise VidkitError("an output of this run would replace one of its photographs", file=str(clash), fix="choose another --out or --contact-sheet")
+        written = [os.path.normcase(o.resolve()) for o in outputs]
+        known = {os.path.normcase((options.out / e["cutout"]).resolve()) for e in earlier.get("items", {}).values() if "cutout" in e}
+        if len(set(written)) != len(written) or os.path.normcase(sheet.resolve()) in known:
+            raise VidkitError("the contact sheet would replace a cut-out or the report", file=str(sheet), fix="choose another --contact-sheet")
         if sheet.suffix.lower() != ".png":
             raise VidkitError("the contact sheet is a PNG file", file=str(sheet), fix="end --contact-sheet with .png")
         ours = earlier.get("sheet") == self._stored(sheet, options.out)
         if sheet.exists() and not ours and not options.force:
             raise VidkitError("a file that is not a sheet of this folder is already there and is kept", file=str(sheet), fix="choose another --contact-sheet, or use --force")
 
+    @staticmethod
+    def _deeper_than_8_bits(source: Path, opened: Image.Image) -> bool:
+        """Pillow opens 16-bit colour as 8-bit RGB without a word, so the depth is read from the file: the PNG header, or TIFF tag 258."""
+        if opened.format == "PNG":
+            with source.open("rb") as file:
+                header = file.read(25)
+            return len(header) == 25 and header[24] > 8
+        if opened.format == "TIFF":
+            bits = opened.tag_v2.get(258, 8)
+            return max(bits if isinstance(bits, tuple) else (bits,)) > 8
+        return False
+
     def _one(self, source: Path, target: Path, settings: CutoutSettings) -> dict:
         with Image.open(source) as opened:
+            if self._deeper_than_8_bits(source, opened):
+                raise VidkitError("a picture with more than 8 bits a channel cannot be cut out without changing its pixels", file=str(source),
+                                  fix="export it as an 8-bit RGB JPEG, PNG or TIFF (with its colour profile) first")
             icc = opened.info.get("icc_profile") if opened.mode in ("RGB", "RGBA", "P") else None
             cut = self._matter.cut(ImageOps.exif_transpose(opened), settings)
         part = target.with_name(f"{target.name}.part")
@@ -160,20 +179,35 @@ class StandardCutoutCommand(CutoutCommand):
             if source.name not in items or "error" in items[source.name]:
                 items[source.name] = {"source": self._stored(source, options.out), "error": str(e)}
             return False
+        for other in [name for name, e in items.items() if name != source.name and e.get("cutout") == target.name]:
+            del items[other]        # its cut-out has just been replaced, so its row would pair it with another photograph
         items[source.name] = {**entry, "settings": {"model": options.model, "erode_px": options.erode_px, "defringe": options.defringe}}
         self._reporter.info(f"{target.name}: {'; '.join(entry['warnings']) if entry['warnings'] else 'no warning'}")
         return True
 
     def _finish(self, options: CutoutOptions, sheet: Path, items: dict, made: int) -> None:
-        rows = [(name, options.out / e["source"], options.out / e["cutout"], tuple(e["warnings"])) for name, e in sorted(items.items()) if "cutout" in e]
-        rows = [row for row in rows if row[1].is_file() and row[2].is_file()]
+        """The report first, so a cut-out is never left unrecorded; then the sheet of the rows whose pictures can still be read."""
+        rows = [(name, options.out / e["source"], options.out / e["cutout"], tuple(e.get("warnings", ()))) for name, e in sorted(items.items()) if "cutout" in e]
+        rows = [row for row in rows if self._readable(row[1]) and self._readable(row[2])]
+        draws = bool(rows) and bool(made or sheet.exists())
         report = {"model": options.model, "erode_px": options.erode_px, "defringe": options.defringe, "items": items}
-        if rows and (made or sheet.exists()):
-            self._sheet.write(rows, sheet, options.background)
-            self._reporter.info(f"look at every row before using the cut-outs: {sheet}")
-        if sheet.exists():
+        if draws or sheet.exists():
             report["sheet"] = self._stored(sheet, options.out)
         (options.out / REPORT).write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+        if draws:
+            self._sheet.write(rows, sheet, options.background)
+            self._reporter.info(f"look at every row before using the cut-outs: {sheet}")
+
+    def _readable(self, path: Path) -> bool:
+        if not path.is_file():
+            return False
+        try:
+            with Image.open(path) as picture:
+                picture.load()
+            return True
+        except Exception as e:          # an earlier photograph that went bad must not cost this run its report or its sheet
+            self._reporter.error(f"{path.name} is left off the contact sheet: {type(e).__name__}: {e}")
+            return False
 
 
 def run_video_cutout(args: argparse.Namespace) -> int:
