@@ -10,9 +10,9 @@
     "fps": 24
   },
   "inputs": {
-    "script": "../../long/vi/preview/ced01-scene/trial_script.md",
-    "voice": "../../long/vi/preview/ced01-scene/timing_silence.wav",
-    "subtitles": "../../long/vi/preview/ced01-scene/timing.srt",
+    "script": "../../long/vi/preview/ced01-scene/trial_script_68s.md",
+    "voice": "../../long/vi/preview/ced01-scene/timing_68s.wav",
+    "subtitles": "../../long/vi/preview/ced01-scene/timing_68s.srt",
     "images": "images",
     "sounds": "repo:Docs/Resources/Audio/SFX",
     "music_dir": "repo:Docs/Resources/Audio/BGM"

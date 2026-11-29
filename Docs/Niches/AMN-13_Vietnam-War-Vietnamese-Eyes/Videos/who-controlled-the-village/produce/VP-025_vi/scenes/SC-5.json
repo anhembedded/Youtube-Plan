@@ -1,0 +1,52 @@
+{
+  "name": "SC-5",
+  "source": "",
+  "subtitles": false,
+  "cameras": {
+    "doc": {
+      "picture": "VA-35",
+      "ease": "smooth",
+      "keys": [
+        { "t": 0, "x": 850, "y": 1100, "w": 1600 },
+        { "t": 12, "x": 850, "y": 820, "w": 1350 },
+        { "t": 18, "x": 850, "y": 820, "w": 1350 }
+      ]
+    }
+  },
+  "layers": [
+    {
+      "fx": "FX-02",
+      "camera": "doc",
+      "picture": "VA-35",
+      "span": [0, "end"]
+    },
+    {
+      "fx": "FX-07",
+      "span": [1.5, 16.0],
+      "y": 0.72,
+      "size": 34,
+      "column": [0.54, 0.95],
+      "opacity": 0.92,
+      "panel": true,
+      "lines": [
+        { "text": "PENTAGON PAPERS · JCS 11/5/1963", "style": "accent" },
+        { "text": "~6.000 ấp (4/1963) → 8.500 (7/1963) · < 0,2% bị tràn ngập", "style": "body" }
+      ]
+    },
+    {
+      "fx": "FX-19",
+      "category": "record",
+      "badge": "",
+      "text": "Tư liệu giải mật · Hồ sơ Lầu Năm Góc (T1)",
+      "x": 0.035,
+      "y": 0.045,
+      "size": 24,
+      "edge": 0.0,
+      "panel": false,
+      "span": [0, "end"]
+    }
+  ],
+  "sounds": [
+    { "id": "SFX-04", "at": 0.3, "below_db": 6 }
+  ]
+}

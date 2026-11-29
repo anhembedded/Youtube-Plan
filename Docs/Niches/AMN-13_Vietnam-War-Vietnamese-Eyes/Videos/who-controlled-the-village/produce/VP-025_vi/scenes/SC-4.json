@@ -1,0 +1,57 @@
+{
+  "name": "SC-4",
+  "source": "",
+  "subtitles": false,
+  "cameras": {
+    "chart": {
+      "picture": "VA-GFX02",
+      "ease": "smooth",
+      "keys": [
+        { "t": 0, "x": 960, "y": 540, "w": 1920 },
+        { "t": 14, "x": 960, "y": 540, "w": 1800 }
+      ]
+    }
+  },
+  "layers": [
+    {
+      "fx": "FX-02",
+      "camera": "chart",
+      "picture": "VA-GFX02",
+      "span": [0, "end"]
+    },
+    {
+      "fx": "FX-07",
+      "span": [6.8, "end"],
+      "y": 0.76,
+      "size": 34,
+      "column": [0.14, 0.86],
+      "opacity": 0.94,
+      "panel": true,
+      "lines": [
+        { "text": "EARL YOUNG · FRUS IV/352", "style": "accent" },
+        { "text": "Ít bị đánh hơn không đồng nghĩa an ninh vững hơn", "style": "body" }
+      ]
+    },
+    {
+      "fx": "FX-19",
+      "category": "record",
+      "badge": "",
+      "text": "Đồ họa số liệu biên tập · FRUS IV/352 (T4)",
+      "x": 0.035,
+      "y": 0.045,
+      "size": 24,
+      "edge": 0.0,
+      "panel": false,
+      "span": [0, "end"]
+    }
+  ],
+  "sounds": [
+    { "id": "SFX-02", "at": 0.5, "below_db": 6 },
+    { "id": "SFX-04", "at": 6.8, "below_db": 6 }
+  ],
+  "music": {
+    "id": "BGM-19",
+    "below_db": 8,
+    "fade": 0.5
+  }
+}

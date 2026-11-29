@@ -33,7 +33,11 @@
 ### Bảng Tên riêng & Thuật ngữ (`adapt-video-vietnamese` §3a)
 | Thuật ngữ / Tên riêng gốc | Dạng tiếng Việt chuẩn | Căn cứ |
 | :--- | :--- | :--- |
-| [Chờ điền khi chuyển thể] | — | — |
+| Strategic Hamlet Program | Chương trình Ấp chiến lược | Thuật ngữ lịch sử VN chuẩn |
+| Earl Young | Earl Young (quan chức viện trợ Mỹ tại Long An) | Tên riêng giữ nguyên; alias `<= 5` từ |
+| Pentagon Papers | Hồ sơ Lầu Năm Góc *(Pentagon Papers)* | Tên tài liệu lịch sử VN quen dùng |
+| Joint Chiefs of Staff | Hội đồng Tham mưu trưởng Liên quân Mỹ | Thuật ngữ quân sự chuẩn |
+| Overrun | Bị tràn ngập | Thuật ngữ quân sự trong `VA-35` |
 
 ---
 
@@ -45,11 +49,37 @@
 
 ### `SEQ-01` · Mở đầu, Cầu nối Series & Nghịch lý (`0:00 - ~0:38`)
 
-#### Beat `B01` (0:00 - 0:20) — [Chờ chuyển thể sau khi `../en/05_SCRIPT.md` đạt `QG-5`]
-- **Tín hiệu hình ảnh 2D Comic (`Channel-vi/`):** [Tham khảo `images/` làm mẫu vẽ 2D *ligne-claire* + thẻ Polaroid `T1` nếu cần bằng chứng gốc]
+#### Beat `B01` (0:00 - 0:20) — [Chờ chuyển thể toàn tập; Pilot `EPIC-032I` chuyển thể đoạn rủi ro cao `B05–B06` bên dưới]
+- **Tín hiệu hình ảnh 2D Comic (`Channel-vi/`):** [Tham khảo `images/` làm mẫu vẽ `CED-01` + `T8-ILLUSTRATIVE-RECONSTRUCTION` / `T1-ARCHIVE`]
 - **Tín hiệu âm thanh (`Audio Cue`):** [Tái sử dụng `SFX`/`BGM` từ bản EN]
 - **Lời dẫn (`Narration`):**
-  > [Chờ chuyển thể theo D-127 & `adapt-video-vietnamese`]
+  > [Chờ chuyển thể toàn tập theo D-127 & `adapt-video-vietnamese`]
+
+---
+
+### `SEQ-02` · Điều tra & Bước ngoặt Đầu tiên — Đoạn Chuyển thể Pilot `EPIC-032I` (`B05–B06`, `1:35.3 - 2:43.3` · `68.0 s`)
+
+#### Beat `B05` (1:35.3 - 2:10.3 · `35.0 s`) — Ít bị đánh hơn không có nghĩa là an toàn hơn
+- **Tín hiệu hình ảnh (`CED-01` Pilot `B05`):** `SC-1` (`T8-ILLUSTRATIVE-RECONSTRUCTION` · `VA-24b` cổng ấp Long An 2 lớp `L1/L2`, nhãn gọn `"Minh họa tái hiện"`) → `SC-2` (`T8-ILLUSTRATIVE-RECONSTRUCTION` · `S03` cận cảnh người dân bên hàng rào ấp lúc chạng vạng, nhãn gọn `"Minh họa tái hiện"`) → `SC-3` (`T4-EXPLANATORY` · `FX-08` bản đồ Long An & hành lang ĐBSCL) → `SC-4` (`T4-EXPLANATORY` · bảng số liệu đối chiếu **`77` ấp bị đánh tháng `6/1963` → `27` ấp tháng `11/1963`**).
+- **Tín hiệu âm thanh (`Audio Cue`):** `BGM-19` (`-22 dB`), nhịp điều tra rành mạch.
+- **Lời dẫn (`Narration`):**
+  > Các nghiên cứu lịch sử Việt Nam cho thấy lực lượng cộng sản kết hợp đánh bên ngoài với vận động chính trị bên trong và binh vận dân vệ. [I-08]
+  > Có nơi ban ngày chính quyền vẫn giữ cổng, nhưng ban đêm du kích nắm ảnh hưởng. [I-08]
+  > Ở nhiều ấp khác, người dân cùng cán bộ tự tháo rào hoặc chiếm lại công sự. [I-08]
+  > Tại Long An, số ấp bị tấn công giảm từ bảy mươi bảy hồi tháng Sáu xuống còn hai mươi bảy vào tháng Mười Một. [F-03]
+  > Theo lập luận của Earl Young, nhiều ấp thực ra đã mất khả năng tự vệ từ trước. [I-01]
+  > Ít bị đánh hơn không đồng nghĩa với an ninh vững hơn. [I-01][SF-01]
+
+#### Beat `B06` (2:10.3 - 2:43.3 · `33.0 s` · gồm `1.8 s` Khoảng lặng 2) — Washington đã nhìn thấy gì? *(Re-Hook #1)*
+- **Tín hiệu hình ảnh (`CED-01` Pilot `B06`):** `SC-5` (`T1-ARCHIVE` · `VA-35` biểu đồ `TABLE 2` ngày `11/5/1963` trong *Pentagon Papers* tr. 47: zoom đường liền `~6.000` ấp tháng `4/1963` → đường nét đứt `8.500` tháng `7/1963` + thẻ `< 0.2%` bị tràn ngập, giữ `1.8 s` khoảng lặng).
+- **Tín hiệu âm thanh (`Audio Cue`):** `SFX-04` lật thẻ/tài liệu khi mở `VA-35`; `BGM-19` rút hết nhường **`1.8 s` Khoảng lặng 2 (`SFX-25` `-36 dB`)**.
+- **Lời dẫn (`Narration`):**
+  > Đầu năm đó, Washington vẫn nhận được những báo cáo đầy lạc quan. [F-02]
+  > Biểu đồ này — về sau được in lại trong Hồ sơ Lầu Năm Góc — ghi nhận khoảng sáu nghìn ấp hoàn thành tính đến tháng Tư. [F-02][SF-05]
+  > Đường nét đứt còn phóng lên tám nghìn năm trăm ấp vào tháng Bảy. [F-02][SF-05]
+  > Các tướng lĩnh Mỹ dẫn báo cáo rằng chưa tới hai phần nghìn số ấp bị tràn ngập. [F-02]
+  > Nhưng đếm số hàng rào xây xong không cho họ biết ai mới thực sự nắm lòng người bên trong. [F-02][H-01]
+- **Ghi chú dựng (`video-retime`):** Giữ `1.8 s` khoảng lặng `-36 dB` trên trang biểu đồ `VA-35` trước khi sang `SEQ-03`.
 
 ---
 

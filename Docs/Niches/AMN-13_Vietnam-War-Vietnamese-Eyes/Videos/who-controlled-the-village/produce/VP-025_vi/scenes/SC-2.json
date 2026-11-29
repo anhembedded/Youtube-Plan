@@ -1,0 +1,40 @@
+{
+  "name": "SC-2",
+  "source": "",
+  "subtitles": false,
+  "cameras": {
+    "main": {
+      "picture": "VA-30",
+      "ease": "smooth",
+      "keys": [
+        { "t": 0, "x": 705, "y": 540, "w": 1380 },
+        { "t": 12, "x": 715, "y": 520, "w": 1280 }
+      ]
+    }
+  },
+  "layers": [
+    {
+      "fx": "FX-02",
+      "camera": "main",
+      "picture": "VA-30",
+      "span": [0, "end"]
+    },
+    {
+      "fx": "FX-19",
+      "category": "photo",
+      "text": "Ảnh tư liệu minh họa (T2) · Chờ mẫu S03",
+      "badge": "",
+      "x": 0.035,
+      "y": 0.045,
+      "size": 24,
+      "edge": 0.0,
+      "panel": false,
+      "span": [0, "end"]
+    }
+  ],
+  "music": {
+    "id": "BGM-19",
+    "below_db": 8,
+    "fade": 0.5
+  }
+}

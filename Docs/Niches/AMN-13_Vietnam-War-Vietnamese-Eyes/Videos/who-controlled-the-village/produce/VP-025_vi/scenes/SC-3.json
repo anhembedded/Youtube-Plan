@@ -1,0 +1,55 @@
+{
+  "name": "SC-3",
+  "source": "",
+  "subtitles": false,
+  "cameras": {},
+  "layers": [
+    {
+      "fx": "FX-08",
+      "style": "plate",
+      "look": "glass",
+      "fill": true,
+      "tilt": false,
+      "label_scale": 1.35,
+      "border_policy": "dashed",
+      "subtitle_top": 0.78,
+      "span": [0.0, "end"],
+      "window": [105.5, 107.6, 10.0, 11.4],
+      "places": [
+        { "name": "Sài Gòn", "lon": 106.66, "lat": 10.78, "side": "right", "tier": "major" },
+        { "name": "Long An (77 -> 27)", "lon": 106.4, "lat": 10.55, "side": "right", "tier": "major" }
+      ],
+      "push": 0.06,
+      "fig": "",
+      "footer": "LONG AN 1963 · BẢN ĐỒ ĐỐI CHIẾU TƯ LIỆU (D-108/D-147)",
+      "map": {
+        "layers": ["coast", "dashed_borders", "places", "tracks"],
+        "names": ["Sài Gòn", "Long An (77 -> 27)"]
+      },
+      "descend_from": [103.5, 109.2, 8.8, 12.8],
+      "tracks": [
+        {
+          "points": [[106.66, 10.78], [106.4, 10.55]],
+          "span": [1.5, 6.0]
+        }
+      ]
+    },
+    {
+      "fx": "FX-19",
+      "category": "record",
+      "badge": "",
+      "text": "Bản đồ lịch sử · Long An 1963 (T4)",
+      "x": 0.035,
+      "y": 0.045,
+      "size": 24,
+      "edge": 0.0,
+      "panel": false,
+      "span": [0, "end"]
+    }
+  ],
+  "music": {
+    "id": "BGM-19",
+    "below_db": 8,
+    "fade": 0.5
+  }
+}
