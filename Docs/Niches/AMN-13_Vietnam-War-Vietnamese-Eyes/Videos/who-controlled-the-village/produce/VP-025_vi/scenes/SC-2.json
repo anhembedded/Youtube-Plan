@@ -3,20 +3,50 @@
   "source": "",
   "subtitles": false,
   "cameras": {
-    "main": {
-      "picture": "VA-03",
+    "bg": {
+      "picture": "VA-03-BG",
       "ease": "smooth",
       "keys": [
-        { "t": 0, "x": 1024, "y": 576, "w": 2000 },
-        { "t": 12, "x": 1038, "y": 566, "w": 1880 }
+        { "t": 0, "x": 1024, "y": 576, "w": 2040 },
+        { "t": 12, "x": 1034, "y": 576, "w": 2000 }
+      ]
+    },
+    "mg": {
+      "picture": "VA-03-MG",
+      "ease": "smooth",
+      "keys": [
+        { "t": 0, "x": 1024, "y": 576, "w": 2040 },
+        { "t": 12, "x": 1012, "y": 576, "w": 1940 }
+      ]
+    },
+    "fg": {
+      "picture": "VA-03-FG",
+      "ease": "smooth",
+      "keys": [
+        { "t": 0, "x": 1024, "y": 576, "w": 2040 },
+        { "t": 12, "x": 992, "y": 576, "w": 1880 }
       ]
     }
   },
   "layers": [
     {
       "fx": "FX-02",
-      "camera": "main",
-      "picture": "VA-03",
+      "camera": "bg",
+      "picture": "VA-03-BG",
+      "span": [0, "end"]
+    },
+    {
+      "fx": "FX-02",
+      "camera": "mg",
+      "picture": "VA-03-MG",
+      "transparent": true,
+      "span": [0, "end"]
+    },
+    {
+      "fx": "FX-02",
+      "camera": "fg",
+      "picture": "VA-03-FG",
+      "transparent": true,
       "span": [0, "end"]
     },
     {

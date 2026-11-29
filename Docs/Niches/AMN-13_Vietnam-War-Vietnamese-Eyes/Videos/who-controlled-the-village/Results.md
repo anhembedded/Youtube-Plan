@@ -21,3 +21,15 @@ Chưa có bản phát hành công khai hoặc số liệu người xem (đang ch
   - `MO-10` Longest near-static run: `344 s, 20 s` (`REVIEW` — giữ khung nền tư liệu `FX-02` zoom chậm dưới đồ họa USIA ở `344–364 s`)
   - `Contact sheets`: Đã tạo & kiểm tra mẫu `45/45` (`sheet_01.png..sheet_45.png`, `0.0s..533.0s`)
   - `FLAG`: `0`
+
+## Kiểm định pilot CED-01 phương án C (VP-025_vi, 2026-11-29)
+
+| Bản dựng | SHA-256 (12 ký tự) | Kiểm tra |
+| --- | --- | --- |
+| [Mẫu 16 giây](long/vi/preview/ced01-scene/CED01_optionC_16s_sample.mkv) | `caa82f2771d5` | 384 khung, kiểm 19 khung trên 2 contact sheet. Cảnh cận phủ kín khung ở giây 8–16 và bỏ lớp bụi, sương trên cảnh cận. |
+| [Pilot 68 giây](long/vi/preview/ced01-scene/CED01_pilot_optionC_68s_sample.mkv) | `a97d4f715b6e` | 1.632 khung, kiểm 77 khung trên 7 contact sheet. Cảnh cận phủ kín khung ở giây 12–24, gồm nền, nhân vật và hàng rào chuyển động lệch nhẹ. |
+
+- Cả hai tệp là MKV 1920×1080, 24 fps, H.264/AAC, BT.709. Âm thanh là nhạc thử. SRT `timing_*.srt` dùng để canh thời gian. Phụ đề lời dẫn và kiểm khớp lời đều N/A.
+- Probe không phát hiện chuỗi khung đen từ 0,1 s hoặc nhấp nháy trong cả hai tệp. Có một khung gần đen lúc vào bản đồ ở giây 24 của pilot. Nhãn minh họa mờ dần khoảng 0,3 s ở đầu và cuối cảnh do FX-19. Chưa chạy kiểm tra va chạm chữ theo từng khung hoặc xem trên điện thoại.
+- Pilot đo −14,7 LUFS và −1,9 dBTP. VI-2 báo giữ hình tại 64,0 s và 66,0 s, sau khi camera SC-5 dừng trên biểu đồ. Mẫu 16 giây đo −15,3 LUFS. TE-1 và TE-9 áp dụng mục tiêu khung dọc và cơ chế fast-start MP4 của probe.
+- Trước HG-2, cần nguồn ảnh native 1080p, Việt hóa đồ họa 77 → 27 ở SC-4, dời thẻ đang che chữ gốc ở SC-5 và kiểm lại nhãn qua điểm cắt.
