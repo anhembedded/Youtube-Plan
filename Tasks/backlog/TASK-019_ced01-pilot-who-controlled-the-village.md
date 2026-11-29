@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **ID** | `TASK-019` |
 | **Priority** | `P1` |
-| **Status** | 🟡 In progress (`EPIC-032I`: `4/5` mẫu §14 + `2` motion test + moving preview `68.0 s` đạt `video-review`; còn `S03` Human close-up chờ `image-generator` reset `429`) |
+| **Status** | 🟡 In progress (`5/5` mẫu §14 + `2` motion test + moving preview `68.0 s` đạt `video-review`; chờ Owner duyệt khóa `CED-01 v1.0`) |
 | **Niche / Track** | `AMN-13 VI` (*Hồ Sơ Bằng Tranh*) & Khung dự án `CED-01` |
 | **Căn cứ** | [CED-01](../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) · [D-181](../../Docs/Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md) · [D-175](../../Docs/Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md) · [`who-controlled-the-village/long/en/05_SCRIPT.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/en/05_SCRIPT.md) |
 
@@ -24,7 +24,7 @@ Xác thực đặc tả đề xuất [`CED-01` v1.0](../../Docs/Project-Manageme
 ## 3. Tiêu chí nghiệm thu Pilot (`CED-01 §14`)
 1. **5 mẫu khung hình / tổ hợp tiêu chuẩn (`1920×1080`):**
    - [x] `1 × S01` Establishing shot *(bối cảnh ấp chiến lược Long An `SC-1`, `CED01_gate_12s_sample.mp4`)*
-   - [ ] `1 × S03` Human close-up *(**Open / Blocked:** `image-generator` báo `HTTP 429 RESOURCE_EXHAUSTED`, reset sau `4h3m23s`; `SC-2` tạm dùng `VA-30` gắn nhãn `T2` chờ `S03`)*
+   - [x] `1 × S03` Human close-up *(`SC-2`: `KF_villager_cu_v001.jpg` từ Owner `1024×576` -> `VA-03_ai-villager-cu.png` `2048×1152`, nhãn `T8` `"Minh họa tái hiện"`, `pilot_frame_18s.png` & `sheet_02.png` đạt)*
    - [x] `1 × Clean plate + OBJ cutout composite` *(`BG_gate_clean_v002.png` + `FG_berm_stakes_v002.png` RGBA `[0, 255]` trong `SC-1`)*
    - [x] `1 × Instrument / Editorial Data graphic` *(`SC-4`: `EP03_gfx02` + `FX-07` `77 → 27`, `FRUS IV/352`)*
    - [x] `1 × S05/S06` Evidence / Map screen *(`SC-3`: `FX-08` HistoricalMap Long An `D-108/D-147`; `SC-5`: `VA-35` Pentagon Papers `T1-ARCHIVE`)*
