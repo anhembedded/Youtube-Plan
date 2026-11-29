@@ -57,6 +57,8 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-031](epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | Storyboard không cần giọng; ảnh phương án bằng `--scenes` | ✅ Done (2026-11-29; 4/4) | D-180, `VK-101` |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 | [EPIC-032](epics/EPIC-032_ced01-layered-production-method/README.md) | Phương pháp sản xuất CED-01: master frame → layers → motion/sound → MP4, kiểm định trước khi mở rộng | 🟡 In progress (`7/10`: Phase 1–2 `A–G` Done) | `D-184` mở Phase 3 (`EPIC-032H` tích hợp workflow/hướng dẫn) |
+| [EPIC-033](epics/EPIC-033_vidkit-per-beat-build/README.md) | Mỗi beat một thư mục có `preview.png`; sửa beat nào thì lần dựng sau chỉ vẽ lại beat đó | 🔵 Planned (0/8, A, B Ready) | EPIC-033A: đo bản final, quyết cổng D-188 §3.6 |
+| [EPIC-033](epics/EPIC-033_vidkit-per-beat-build/README.md) | Mỗi beat một thư mục có `preview.png`; sửa beat nào thì lần dựng sau chỉ vẽ lại beat đó | 🔵 Planned (0/8, A, B Ready) | EPIC-033A: đo bản final, quyết cổng D-187 §3.6 |
 
 ## Standalone tasks
 
