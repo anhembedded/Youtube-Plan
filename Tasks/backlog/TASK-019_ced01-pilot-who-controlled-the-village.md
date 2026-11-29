@@ -33,4 +33,9 @@ Xác thực đặc tả đề xuất [`CED-01` v1.0](../../Docs/Project-Manageme
    - [x] Xuất **2 đoạn motion test** (`CED01_gate_12s_sample.mp4` `12 s` & `CED01_pilot_MT2_map_8s.mp4` `8 s`) + moving preview `68.0 s` (`CED01_pilot_B05_B06_68s_preview.mp4`, `video-review`: `AU-1 -14.7 LUFS`, `AU-2 -1.9 dBTP`, `VI-1/3` PASS, `MO-0/10` PASS, `0` `FLAG`).
    - [x] Kiểm tra trực quan & tự động: phát hiện và sửa camera `SC-2` (`VA-30` `1410×1122`), xác nhận `sheet_01..06.png` & `pilot_frame_18s.png` sạch biên. *(Lưu ý còn tồn tại: trần `1376×768` của `image-generator` cần nguồn `>= 1920×1080` native trước `HG-2`.)*
 3. **Đầu ra khóa chuẩn:**
-   - [ ] Giữ trạng thái `CED-01` ở `Proposed` cho đến khi hoàn tất `S03` Human close-up và `EPIC-032J` + Owner duyệt khóa chuẩn.
+   - [ ] Giữ trạng thái `CED-01` ở `Proposed` cho đến khi Owner duyệt khóa chuẩn. S03 đã có và EPIC-032J đã hoàn tất. Xem [kết quả kiểm lại](../epics/EPIC-032_ced01-layered-production-method/completed/EPIC-032J_review-production-readiness.md#7-kiểm-lại-sau-khi-bổ-sung-s03-2026-11-29).
+
+## Resume
+
+- Đã có 5/5 mẫu pilot và hai motion test. Bản 68 giây có S03 được probe và đo lại, 0 FLAG và VI-2 còn REVIEW tại giây 62 và 66.
+- Còn quyết định khóa CED-01 v1.0 của Owner. Hồ sơ HG-2 vẫn cần kiểm nguồn native và các lỗi đã ghi trong EPIC-032J.

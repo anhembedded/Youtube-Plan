@@ -76,3 +76,5 @@ Commits/push chưa được yêu cầu trong lượt lập kế hoạch này. Kh
 | Chứng minh toàn tập | Ngoài epic | Sau verdict J mới lên kế hoạch | Deferred → Plan phase |
 
 **Next:** Rà và review độc lập C/D; không mở production trước handoff D-181.
+
+**Tái kiểm:** Bản pilot sau commit `86abd177` đã có S03. Đủ 5/5 mẫu theo TASK-019, còn điều kiện khóa chuẩn và HG-2. Xem [EPIC-032J §7](completed/EPIC-032J_review-production-readiness.md#7-kiểm-lại-sau-khi-bổ-sung-s03-2026-11-29).

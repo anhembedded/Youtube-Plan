@@ -13,12 +13,12 @@
 
 ## At a glance
 
-Hợp đồng nháp, chưa làm; đầu ra và giới hạn ở §1.4/§5, tiêu chí ở §3. Chờ scope và upstream trước khi khóa input để chuyển Ready.
+Review đã hoàn tất với verdict CONDITIONAL PASS. Bản pilot cập nhật đã có S03. Xem §7 để đối chiếu bản dựng mới và các điều kiện còn mở.
 
 ## 1. Context and problem
 
 ### 1.1 Context
-Đề bài, phạm vi và tiêu chí: [PRO-012 §1–2](../../../proposal/PRO-012.md). Đây là hợp đồng nháp; phần chưa khóa không được coi là thông số triển khai.
+Đề bài, phạm vi và tiêu chí: [PRO-012 §1–2](../../../proposal/PRO-012.md). Kết quả review ban đầu nằm ở §5–6. §7 ghi kết quả kiểm lại sau khi S03 được bổ sung.
 
 ### 1.2 Core problems
 | ID | Problem statement | Failure mode | Affects |
@@ -89,8 +89,12 @@ Hợp đồng nháp, chưa làm; đầu ra và giới hạn ở §1.4/§5, tiêu
 
 - **Independent review:** Completed — phiên độc lập (`87efa4a5-dec4-4d01-93ba-f614a199072f`, cùng loại model) chấm **`CONDITIONAL PASS`**; nhật ký ghi tại [TRACKING.md](../TRACKING.md).
 
-## Resume
-- **Last verified (2026-11-29):** Review độc lập `87efa4a5` chấm **`CONDITIONAL PASS`** cho `EPIC-032J`; toàn bộ `EPIC-032` (`A–J`, `10/10`) đã hoàn tất trong phạm vi bằng chứng thực tế.
-- **Unchecked criteria:** Không (`S03` Human close-up được theo dõi mở tại `TASK-019` sau khi `image-generator` reset `429`).
-- **Blocker:** Không cho `EPIC-032J` (`S03` `429` là điều kiện mở lại `TASK-019` trước khi khóa `CED-01 v1.0`).
-- **Next action:** Owner chọn retry `S03` sau reset `429` để chốt `TASK-019` (`5/5`) và quyết định khóa `CED-01 v1.0`.
+## 7. Kiểm lại sau khi bổ sung S03 (2026-11-29)
+
+Đối chiếu [TASK-019](../../../backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) và commit `86abd177` trên `wip/amn13`. Commit này tích hợp cảnh cận T8 S03 vào SC-2 của pilot `VP-025_vi`. TASK-019 ghi nhận đủ 5/5 mẫu và hai motion test. Lỗi giới hạn lượt tạo ảnh 429 thuộc review ban đầu và đã được gỡ cho S03.
+
+Kiểm lại tệp `CED01_pilot_B05_B06_68s_preview.mp4` trong `long/vi/preview/ced01-scene/` trên worktree AMN-13 (SHA-256 `276f8e7b6e776cf9e8600efedfd2bbcd4c0bb0b2e502504b80ad336b3663d992`). ffprobe xác nhận 68.000 s, 1920×1080, 24 fps, 1.632 khung và có luồng âm thanh. Đây là thời lượng tệp, khác số 91.33 s đã ghi trong bảng cũ của EPIC-032I.
+
+`vidkit video-review --niche AMN-13 --no-sheets` chạy thành công, 0 FLAG, -14.7 LUFS và -1.9 dBTP. VI-2 ghi REVIEW cho hai khoảng giữ hình bắt đầu ở giây 62 và 66, cần xem trong ngữ cảnh. Lần kiểm lại này dùng phép đo tự động. Review độc lập ở §6 áp dụng cho bản pilot trước khi bổ sung S03.
+
+**Verdict hiện tại: CONDITIONAL PASS ở mức pilot.** TASK-019 chờ Owner quyết định khóa CED-01 v1.0. Ảnh gốc S03 1024×576 được upscale lên 2048×1152 nên vẫn thiếu nguồn native theo điều kiện đã ghi ở §5. Trước HG-2, còn kiểm hai khoảng giữ hình, nguồn native, Việt hóa EP03_gfx02 và chỉnh vị trí FX-07 ở SC-5 theo verdict ban đầu. Full-film readiness vẫn chưa được kiểm.

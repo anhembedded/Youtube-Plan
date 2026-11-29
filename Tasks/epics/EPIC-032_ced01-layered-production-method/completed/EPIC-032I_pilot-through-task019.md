@@ -81,7 +81,7 @@ Artifacts trong video folder của worktree AMN-13; cập nhật TASK-019, CED-0
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Đối chiếu deliverable với tiêu chí 1 ở §3, kiểm tra `long/vi/05_SCRIPT.md` (`B05–B06`) và bảng nghiệm thu `TASK-019` | Đủ bằng chứng, không hai nơi cùng khai báo sản xuất | `long/vi/05_SCRIPT.md` (`B05–B06` chuyển thể), [TASK-019](../../../backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) ghi nhận `4/5` mẫu + `MT-1/MT-2` + `S03` `Blocked 429` | Pass (với `S03` ghi rõ mở) |
-| 2 | Chạy `python -m vidkit video-build <VP-025_vi> --quality sample --workers 4 --json`, `python -m vidkit video-review <mp4> --niche AMN-13 --json`, và `python .github/scripts/check_docs.py --skip-tests` | MP4 `60–90 s` `24 fps` `0` lỗi lint/disclosure, `0` lỗi mới docs | `CED01_pilot_B05_B06_68s_preview.mp4` (`91.33 s`, `1632` frames @ `24 fps`), `CED01_pilot_MT2_map_8s.mp4`, `video-review` (`AU-1 -14.7`, `AU-2 -1.9`, `VI-1/3` PASS, `MO-0/10` PASS, `0` `FLAG`), kiểm `sheet_01..06.png` & `pilot_frame_18s.png` | Pass |
+| 2 | Chạy `python -m vidkit video-build <VP-025_vi> --quality sample --workers 4 --json`, `python -m vidkit video-review <mp4> --niche AMN-13 --json`, và `python .github/scripts/check_docs.py --skip-tests` | MP4 `60–90 s` `24 fps` `0` lỗi lint/disclosure, `0` lỗi mới docs | `CED01_pilot_B05_B06_68s_preview.mp4` (`68.000 s` theo ffprobe, `1632` frames @ `24 fps`), `CED01_pilot_MT2_map_8s.mp4`, `video-review` (`AU-1 -14.7`, `AU-2 -1.9`, `VI-1/3` PASS, `MO-0/10` PASS, `0` `FLAG`), kiểm `sheet_01..06.png` & `pilot_frame_18s.png` | Pass |
 
 - **Independent review:** Chuyển giao sang `EPIC-032J` để đánh giá readiness độc lập.
 
