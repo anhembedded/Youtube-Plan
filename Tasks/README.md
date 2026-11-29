@@ -74,3 +74,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-016](backlog/TASK-016_amn13-cinematic-refinement-and-credibility.md) | Hướng AMN-13, bản final Tập 3 (`90e3caeb2012`) & kiểm MP4 cục bộ Tập 1–2 đã xong; còn chờ URL YouTube công bố của Tập 1–2. | P1 | 🟡 In progress |
 | [TASK-017](backlog/TASK-017_layer5-scriptwriting-refinement.md) | Ba lượt viết theo giọng ngách, khớp bản lời và bàn giao timing theo tình trạng đo thực. | P1 | ✅ Done (2026-11-27) |
 | [TASK-018](backlog/TASK-018_layer6-visual-and-sonic-craft.md) | Dùng mạch hình và âm theo ý đồ ngách, xác minh tài sản, preview và bàn giao. | P1 | ✅ Done (2026-11-27) |
+| [TASK-019](backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) | Kiểm định Pilot `CED-01` (`Cinematic Editorial 2D`, `16:9 @ 24 fps`, §14) trên *Who Controlled the Village?* (`long/en/05_SCRIPT.md`); chờ Owner bàn giao pipeline visual Tầng 5 $\rightarrow$ Tầng 6. | P1 | 🔵 Backlog *(chờ pipeline Tầng 5 $\rightarrow$ 6)* |

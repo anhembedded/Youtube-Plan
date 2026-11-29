@@ -1,30 +1,22 @@
-# Style Bible 2D Comic & Quy trình Sản xuất Nhánh Tiếng Việt (`Channel-vi/`)
+# Style Bible & Quy trình Sản xuất Nhánh Tiếng Việt (`Channel-vi/`)
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.0 (2026-11-24: khởi tạo theo [D-153](../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md)) |
-| Trạng thái | **Chính thức phần cấu trúc rẽ nhánh**; lựa chọn phương án bản đồ (`OPT-A/B/C`) chờ Owner chốt từ [EPIC-020](../../../../Tasks/epics/EPIC-020_vietnamese-comic-visual-spike/README.md) |
+| Phiên bản | 2.0 (2026-11-29: chuyển từ *Ligne-Claire* thuần sang chuẩn dự án [`CED-01 — Cinematic Editorial 2D`](../../../Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) theo [D-181](../../../Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md) và [D-175](../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md)) · 1.0 (2026-11-24: [D-153](../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md)) |
+| Trạng thái | **Baseline cho Pilot §14** trên [`who-controlled-the-village`](../Videos/who-controlled-the-village/long/en/05_SCRIPT.md) ([TASK-019](../../../../Tasks/backlog/TASK-019_ced01-pilot-who-controlled-the-village.md)), chờ pipeline visual Tầng 5 $\rightarrow$ Tầng 6 của Owner |
 | Kênh song hành (EN) | [`Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md) (kênh EN thuần tư liệu gốc, **không dùng hình AI**) |
 
 ---
 
-## 1. Style Bible 2D Comic (*Ligne-Claire*)
+## 1. Chuẩn Thị giác & Hoạt hình CED-01
 
-### 1.1. Nguyên tắc thị giác cốt lõi (`CH-8` của `Channel-vi/`)
-- **Nét vẽ thống nhất:** Tranh minh họa lịch sử 2D phong cách *ligne-claire* (viền mực đen đều và sắc nét, mảng màu phẳng kết hợp đổ bóng cel-shading hai sắc độ, bảng màu dịu mang không khí thập niên 1955–1975: xanh rêu quân sự, cát vàng, xanh xám hải quân và gỗ trầm).
-- **Khung hình kế thừa bản EN gốc:** Video tiếng Việt làm lại từ bản `short/en` sử dụng đúng khổ dọc `9:16` (`1080×1920`, `30 fps`); bản `long/en` sử dụng đúng khổ ngang `16:9` (`1920×1080`, `30 fps`).
-- **Tranh nền sạch không chứa chữ sinh tự động:** Toàn bộ chữ viết tiếng Việt, ngày tháng, trích dẫn và nhãn nguồn **không để công cụ vẽ ảnh tự viết vào tranh**, mà được đóng bằng công cụ hậu kỳ chuẩn hóa (`comic_compositor.py` / `vidkit`) để bảo đảm không sai dấu tiếng Việt.
-- **Vùng thoáng an toàn (đồng bộ V3 Format Profile):**
-  - Khổ `9:16`: Giữ chủ thể chính (`FOCUS_Y`) và toàn bộ chữ/tem/thẻ ngoài phụ đề trong vùng an toàn **`top >= 12%` (`y >= 230`), `bottom >= 28%` (`y <= 1382`), `right >= 15%` (`x <= 918`)** để tránh bị thanh tiêu đề, phụ đề tiếng Việt và cột nút Like/Share của Shorts/Reels che khuất; phần đỉnh (`y = 0..230`) chỉ đặt tem ngày/nguồn khi đã kiểm không chạm UI trên thiết bị thật.
-  - Nhịp đổi trạng thái & đứng hình: Bản ngắn `9:16` đổi trạng thái hình mỗi `1.5–3.5 s` (hook) / `3–5 s` (body); bản dài `16:9` đứng hình tối đa `7,5 giây` (`lint.still_seconds`), dùng chuyển động camera chậm (`FX-01` `dz: 0.03..0.06`).
+Nhánh `Channel-vi/` không duy trì bộ style vẽ tay rời nữa mà kế thừa toàn bộ chuẩn dự án **[`CED-01 — Cinematic Editorial 2D`](../../../Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md)** (một nguồn sự thật duy nhất; quyết định [D-181](../../../Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md)):
 
-### 1.2. Đặc tả phong cách chuẩn cho công cụ sinh ảnh
-Mỗi khung tranh nền dùng chung một mô tả phong cách cố định:
-- **Khóa phong cách (`OPT-A` — Khuyên dùng):** `2D ligne-claire historical editorial comic book illustration, clean bold uniform black ink linework, flat muted cel-shaded colors, warm olive drab, sandstone, slate blue and warm wood palette, clear historical architectural and military detail, European bande dessinée history style, no speech bubbles, no text, no watermark.`
-
-### 1.3. Quy tắc Tem ngày tháng & Bản đồ (`CH-12`)
-- Mọi bản đồ bao gồm khu vực Biển Đông phải thể hiện rõ quần đảo Hoàng Sa, Trường Sa ([D-147](../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md)), đường biên giới đất liền ([D-108](../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md)) và gắn chú giải phạm vi/nguồn rõ ràng.
-- Tem ngày tháng tiếng Việt kiểu sticker comic (`ĐÊM 4/8/1964`, `NGÀY 5/8/1964`) được đóng tự động bằng `comic_compositor.py date-stamp` (chữ đậm trên nền sticker trắng ngà kèm nét gạch chân bút đỏ). Phương án phối hợp bản đồ (`OPT-A` 100% Comic, `OPT-B` `FX-08` Dark, hoặc `OPT-C` `FX-08` Paper) thực hiện theo lựa chọn của Owner tại `Q-034`.
+- **Định hướng sáng tạo & Ngôn ngữ hình (`CED-01 §1–§2`):** *Cinematic Motion Illustration* phong cách tạp chí lịch sử giữa thế kỷ XX (`40%` Ligne Claire · `30%` Mid-Century Editorial · `20%` Cinematic Illustration · `10%` Archival Print Texture); viền mực `#252C2B`, màu phẳng `2–3` sắc độ, thớ giấy nhẹ; **không** dùng hiệu ứng sơn mài/vàng lá (*no lacquer or gold leaf*) và không dùng hoạt hình khung-nối-khung tốn kém.
+- **Bảng màu & Chữ (`CED-01 §3, §9`):** Dùng bộ 9 mã màu `INK #252C2B`..`RADAR_GREEN #91B67B`; phông đề xuất `Barlow Condensed` (tiêu đề), `IBM Plex Sans` (nhãn/thân), `IBM Plex Mono` (mã thời gian/lưu trữ) — bắt buộc kiểm đủ dấu tiếng Việt trước khi khóa và chỉ kết xuất chữ trong `vidkit` / Remotion, **không** để công cụ sinh ảnh vẽ chữ vào tranh.
+- **Nguyên tắc chuyển động & Tầng kỹ thuật (`CED-01 §8`, `D-175`):** *Animate meaning, attention, atmosphere, and narrative progression* qua mức `L0–L4` (ưu tiên `L1` parallax & `L2` cutout trên nền sạch `overscan 15–30%` với alpha RGBA thật; giữ `L3`/`L4` rất chọn lọc cho cảnh đinh), giao nhận mặc định `16:9` (`1920×1080 @ 24 fps`) qua cầu nối Hybrid `vidkit` + Remotion (`VK-91`).
+- **Quy tắc Bản đồ & Dữ liệu (`CH-12`, `CED-01 §4, §9`):** Mọi bản đồ Biển Đông thể hiện đầy đủ Hoàng Sa, Trường Sa ([D-147](../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md)) và biên giới đất liền ([D-108](../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md)); phân biệt mức chắc chắn dữ kiện bằng quy ước nét (`solid` = xác nhận, `dashed` = báo cáo/đề xuất, `dotted`/`hatched` = bất định).
+- **Khu vực chữ & Phụ đề an toàn (`CED-01 §9`):** Chừa lề an toàn `5–8%` cho bản `16:9`; riêng bản cắt phân phối `9:16` giữ chủ thể chính và đồ họa ngoài phụ đề nằm trên dải phụ đề dưới (`bottom <= 0.72`) và tránh cột nút tương tác bên phải.
 
 ---
 
