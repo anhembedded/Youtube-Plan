@@ -111,10 +111,26 @@ Cảnh là ứng viên thử kỹ thuật. Không được đánh dấu E/F Read
 
 ## 7. Handoff and blockers
 
-**Prérequis D-181 :** Avant toute ouverture de E/F, consigner la remise du pipeline Tầng 5 → 6 par Owner et les éléments concrets verrouillés. Le statut « technical sample » ne dispense pas de cette condition. SRC-523 fournit la proposition, mais sa complétude doit être vérifiée et enregistrée.
+**Điều kiện D-181:** Ghi bằng chứng bàn giao pipeline Tầng 5 → 6 và các đầu vào đã khóa trước mở E/F. SRC-523 là đề bài đã nhận; D-182/D-183 chốt phạm vi và định nghĩa. Chỉ ghi đầy đủ khi asset, reference và cấu hình thực đã có.
 
 **Design/implementation boundary:** Mapping và giới hạn đã rõ; E chưa Ready khi creative brief chưa bind và chưa có exact schema/test baseline. Không gọi việc chưa chọn renderer treatment là “capability missing”.
 
 **Creative dependency tìm được:** Bản VI 05_SCRIPT hiện Draft, shared Blueprint đang EN. Trước mở I cần xác định scope revalidation của hướng VI CED ở HG-1; script VI theo bản EN F+ cần kiểm lại. Trước F, trial visual brief phải đúng hướng đã duyệt hoặc được ghi rõ là technical sample không phải pre-production pass của cả phim. Không dùng approval epic hoặc D-183 để ký sẵn gate nội dung.
 
 **Next:** Review độc lập C/D; khóa visual pilot brief/variant theo gate hiện hữu; rồi làm Ready contract E/F với exact symbols/assets/timing đã chốt. Chưa có generation/render hoặc final build từ tài liệu này.
+
+## 8. Actual trial — 2026-11-29
+
+Theo yêu cầu Owner tiếp tục và dựng thử, đã lưu phần kế hoạch ở commit `03e87499` và fast-forward worktree `wip/amn13` từ main. Trial artifacts nằm tại `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/preview/ced01-scene/` của worktree, dự án tạo bằng video-new: `produce/VP-025_vi`.
+
+Reference thực: VA-24b từ `the-fence-around-the-village/assets/clips/VA-24b_NARA_652988_hamlet-gate-watchtower.mp4`, khung 6 và 14 giây. Đã xem reference: chi tiết là cổng/chốt thấp và hàng rào, không xác minh được tháp cao. Vì vậy master dùng guard shelter thấp; minh họa khái quát, không gán chính xác cho một ấp Long An.
+
+Ba generation call thành công: master; inpaint clean background; extract foreground RGBA. Native 1672×941, cùng canvas; alpha foreground 0..255. Assets không tự là chứng cứ. Không phát sinh dịch vụ/model/paid plan mới; chi phí generation chưa đo.
+
+**Mapping đã chạy:** `scenes.SC-1.cameras.bg` và `.fg` gắn pictures; hai `FX-02`, lớp fg `transparent:true`, cùng span `[0,end]`. Camera bg x836→848, y470.5, w1600→1540; fg x836→820, y470.5, w1600→1510; keys t0→12 giây. Nhạc BGM-19; silence/SRT là timing anchor, không có lời dẫn. Native source label FX-19 có text “Minh họa nghệ thuật · Thử nghiệm CED-01”.
+
+`video-build --quality sample --workers 2 --json` hoàn tất 57.24 giây; ffprobe xác nhận 1920×1080, 24 fps, 288 khung, 12.0 giây, có audio; 2,237,383 bytes. Dùng native vidkit hiện có, chưa cần CinematicLayerScene mới. Đề xuất component §4 chỉ giữ làm phương án nếu scene khác chứng minh gap.
+
+**Giới hạn:** Native source thấp hơn 1080p, output sample có upscale; chưa được coi đạt final resolution. Đã xem một khung giữa, chưa review toàn motion hoặc nghe mix. Master/layer registration cần review tiếp. C/D và E/F không tự hoàn thành chỉ vì build thành công.
+
+**Next:** Review độc lập contract và actual sample; khóa contract E/F từ file cấu hình thực. Giữ mọi tiêu chí chưa được kiểm là chưa đạt.

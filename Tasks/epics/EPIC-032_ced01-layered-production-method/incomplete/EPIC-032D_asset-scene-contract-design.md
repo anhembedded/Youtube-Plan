@@ -79,7 +79,7 @@ Thiết kế contract trong Research, sau duyệt trỏ về CED-01 §10 và cá
 - **Independent review:** Pending fresh reviewer context; không được tác giả tự ký. Task Review phải có người kiểm độc lập tác giả sản phẩm.
 
 ## Resume
-- **Last verified:** Đã đối chiếu script VI còn Draft và dossier F-04/SRC-444; ghi envelope cảnh thử 12 giây, camera, layer, audio và cách so master trong contract §6.1. Review độc lập yêu cầu khóa input thực và handoff D-181. Đã viết bản nháp phương pháp và contract tại `Docs/Project-Management/Initiation-phase/Discover/Research/CED-01_Asset-Production-and-Playbook.md` và `CED-01_Asset-and-Scene-Contract.md`; chưa review độc lập.
-- **Unchecked:** Cả hai tiêu chí task, đối chiếu source và review độc lập; chưa đưa thành quy định chính thức.
-- **Blocker:** Handoff E/F chưa đủ: reference, claim/shot, timing/endpoints, asset source và tiêu chuẩn so master chưa khóa; cần xác minh bàn giao D-181.
-- **Next action:** Rà hai bản nháp với D-183, D-181 và khả năng vidkit thực tế; review độc lập rồi cập nhật contract E/F.
+- **Last verified:** Kế hoạch đã commit `03e87499`; worktree AMN-13 cập nhật main. Có reference VA-24b và master/clean plate/RGBA foreground thật. Trial VP-025_vi render thành công 12 giây/288 khung/24 fps bằng FX-02 native, xem contract §8.
+- **Unchecked:** Review độc lập mapping, master registration, coverage, toàn motion và sound; contract E/F phải được khóa từ cấu hình thực. C/D chưa được đóng.
+- **Blocker:** Native asset 1672×941 chưa đạt final resolution; chưa review toàn motion, không được gọi final QC Pass.
+- **Next action:** Review sample `long/vi/preview/ced01-scene/CED01_gate_12s_sample.mp4` trong worktree AMN-13; ghi defect và phép sửa, hoàn thiện DoR E/F trước nghiệm thu.

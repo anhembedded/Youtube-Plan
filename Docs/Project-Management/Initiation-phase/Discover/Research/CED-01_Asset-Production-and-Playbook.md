@@ -126,6 +126,6 @@ PROFILE/style/palette/motion policy tiếp tục ở CED-01; visual development 
 
 **Design exit:** đủ phương pháp để D khóa scene/asset contract và F thực hiện thử, không còn bước “tự nghĩ cách gen/ghép” không có hướng xử lý. **Readiness exit:** chỉ sau sample và pilot đạt với evidence; hiện chưa đạt.
 
-**Prérequis D-181:** Avant E/F, ghi bằng chứng Owner bàn giao pipeline Tầng 5 → 6 và kiểm các đầu vào cụ thể; nhãn technical sample không miễn điều kiện này.
+**Điều kiện D-181:** Trước E/F, ghi bằng chứng Owner bàn giao pipeline Tầng 5 → 6 và kiểm các đầu vào cụ thể; nhãn technical sample không miễn điều kiện này.
 
 **Next:** D chọn scene và contract hữu hạn; E chỉ làm gap có bằng chứng; F/G kiểm một cảnh. H chuẩn hóa guide chính thức theo bài học thực tế rồi I/J kiểm đoạn dài. Không mở toàn tập trong epic này.
