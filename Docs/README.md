@@ -389,6 +389,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-182 | Duyệt PRO-012 / EPIC-032 OPT-B: phương pháp CED-01, tích hợp và pilot; chưa bao gồm toàn tập — [chi tiết](Decisions/D-182_ced01-production-method-epic-scope.md) | C2, C3, C5, O2, O3, AC3, Q-039 | Accepted | 2026-11-29 |
 | D-183 | Duyệt T8 không làm bằng chứng, binding profile riêng và 24 fps riêng CED-01 — [chi tiết](Decisions/D-183_ced01-t8-profile-and-frame-rate.md) | C5, O2, AC3, Q-040 | Accepted | 2026-11-29 |
 | D-185 | MKV cho đầu ra video; Long soft-sub không burn-in, Short burn-in và soft track mặc định tắt — [chi tiết](Decisions/D-185_mkv-master-and-format-specific-subtitles.md) | O2, AC3, C5, R-8 | Accepted | 2026-11-29 |
+| D-186 | Thiết kế vidkit cho D-185: định dạng suy từ khung hình, track ghép lúc mã hóa, kiểm DL và VO — [chi tiết](Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md) | O2, AC3, C5, R-8 | Proposed | 2026-11-29 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
