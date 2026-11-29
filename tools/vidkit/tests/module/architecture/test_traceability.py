@@ -56,6 +56,7 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a test copied the build folder of a real project into Temp, tens of gigabytes a run (owner's report, 2026-11-29)": ("test_regression_tests_never_copy_the_build_folder_of_a_project", None),
     "a scenes.json holding a list stopped every command with a raw AttributeError (D-070 review of EPIC-033B, 2026-11-29)": ("test_regression_a_scene_file_that_is_a_list_is_a_reported_error", None),
     "a grey photograph lost its colour profile when cut out (second D-070 review of EPIC-024, 2026-11-29)": ("test_regression_a_grey_photograph_keeps_its_colour_profile", None),
     "474 unknown-key warnings on documented keys hid a real one (scan of 21 projects, D-178, 2026-11-29)": ("test_regression_real_projects_have_only_the_known_warnings", None),

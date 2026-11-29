@@ -22,6 +22,13 @@ def runner_levels() -> tuple[str, ...]:
 
 
 class TestScaffold(unittest.TestCase):
+    def test_regression_tests_never_copy_the_build_folder_of_a_project(self):
+        """A test copied the 20 to 40 GB `build/` of VP-022 into Temp on every run and left 80 GB behind when stopped (owner's report, 2026-11-29)."""
+        for path in sorted((ROOT / "tests").rglob("*.py")):
+            for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+                if isinstance(node, ast.Call) and getattr(node.func, "attr", "") == "copytree":
+                    self.assertIn("ignore", [k.arg for k in node.keywords], f"{path.name}:{node.lineno} copies a folder without `ignore=` (leave out `build`)")
+
     def test_four_levels_in_order_with_fakes_in_one_place(self):
         """VK-45: tests/unit, module, integration and regression exist, the runner runs them in that order, fakes live in tests/fakes."""
         self.assertEqual(runner_levels(), ("unit", "module", "integration", "regression"))

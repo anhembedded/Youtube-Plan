@@ -31,7 +31,7 @@ class TestVideoScenesSplit(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             proj = root / "VP-022_en"
-            shutil.copytree(VP_022, proj)
+            shutil.copytree(VP_022, proj, ignore=shutil.ignore_patterns("build"))
             reader = SceneFileReader()
             before_en = reader.read(proj / "scenes.json", "en")
 
