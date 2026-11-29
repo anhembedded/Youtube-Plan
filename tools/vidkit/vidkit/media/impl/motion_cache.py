@@ -66,9 +66,10 @@ class ContentAddressedMotionCache(MotionCache):
     'cache'
     """
 
-    def __init__(self, cache_dir: Path, renderer: MotionRenderer | None) -> None:
+    def __init__(self, cache_dir: Path, renderer: MotionRenderer | None, keep_recent_seconds: float = 3600.0) -> None:
         self._cache = Path(cache_dir).resolve()
         self._renderer = renderer
+        self._keep_recent = max(0.0, keep_recent_seconds)    # another build on this folder may be drawing from them; the longest measured build took 1737 s (2026-11-29)
 
     @property
     def cache_dir(self) -> Path:
@@ -173,6 +174,8 @@ class ContentAddressedMotionCache(MotionCache):
     def prune(self, max_entries: int | None = None, max_bytes: int | None = None, pinned: Collection[Path] = ()) -> int:
         keep = {Path(p).resolve() for p in pinned}
         entries = self._entries()
+        recent = time.time_ns() - int(self._keep_recent * 1e9)
+        keep |= {sub for stamp, _, sub in entries if self._keep_recent and stamp >= recent}
         held = [size for _, size, sub in entries if sub in keep]
         kept_n, kept_b, removed = len(held), sum(held), 0
         for _, size, sub in entries:

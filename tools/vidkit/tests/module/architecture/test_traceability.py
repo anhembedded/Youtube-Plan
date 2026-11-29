@@ -56,6 +56,12 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a second build trimmed motion sequences a running build was drawing from (D-070 review, 2026-11-29)": ("test_regression_a_sequence_another_build_used_just_now_is_kept", None),
+    "frames of the null GL fallback were cached as angle frames (D-070 review, 2026-11-29)": ("test_regression_fallback_frames_are_never_filed_under_the_failed_backend", None),
+    "video-make --quality preview rewrote the subtitle input of the project (D-070 review, 2026-11-29)": ("test_regression_a_preview_or_draft_make_never_rewrites_the_subtitles", None),
+    "video-cutout turned a 16-bit scan white and shifted CMYK with exit 0 (D-070 review, 2026-11-29)": ("test_regression_pictures_whose_pixels_would_change_are_refused", None),
+    "video-cutout emptied its report on a rerun and could replace a photograph (D-070 review, 2026-11-29)": ("test_regression_no_photograph_is_ever_overwritten_and_the_report_keeps_earlier_runs", None),
+    "a matting model error ended the batch with a traceback and no report (D-070 review, 2026-11-29)": ("test_regression_a_failing_model_or_save_is_reported_and_leaves_no_part_file", None),
     "a mask of 250 to 254 inside the object let the edge clean-up recolour the artifact (video-cutout trial on AMN-8 photographs, 2026-11-29)": ("test_regression_a_nearly_opaque_interior_keeps_the_pixels_of_the_photograph", None),
     "video-make --draft-scale deleted the build manifest of the delivery build (EPIC-025, 2026-11-29)": ("test_regression_a_preview_or_draft_make_keeps_the_manifest_of_the_delivery_build", None),
     "the motion cache count cap could prune a sequence the running build needed (VP-022, 2026-11-29)": ("test_regression_a_build_never_loses_its_own_sequences_to_the_trim", None),

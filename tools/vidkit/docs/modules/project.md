@@ -134,7 +134,8 @@ Lỗi là `VidkitError` hay con của nó, nêu tệp, cảnh, giây và cách s
 ## 12. Hồ sơ dựng, pha chuyển động và `video-cutout` (VK-93 đến VK-96, [D-176](../../../../Docs/Decisions/D-176_vidkit-preview-motion-phase-and-gl.md))
 - `models/render_profile.py`: `RenderProfile`, `MotionSettings`; `impl/render_adapters.py`: `render_profile`, `scaled_project`, `encode_profile`, `resolve_gl`.
 - `contracts/motion_preparer.py`: `MotionPreparer.prepare(built, max_bytes, windows)`; cài đặt `SequentialMotionPreparer` đọc `Layer.footage_clips()` và gọi `FootageClip.prepare()`.
-- `video-build`: lint, pha chuyển động, trộn âm, dựng khung. `video-scene` chỉ chuẩn bị các cảnh được chọn.
+- `video-build`: lint, trộn âm, pha chuyển động, dựng khung; chỉ bản đầy đủ `sample`/`final` truyền trần đệm cho `prepare`. `video-scene` chỉ chuẩn bị các cảnh được chọn và không dọn. `video-make` ở `preview` hoặc nháp không chạy bước phụ đề khi tệp đã có.
+- Test thêm: `tests/module/project/test_motion_wiring.py`, `tests/integration/test_sample_project.py` (dựng `preview` thật, bản chính không đổi).
 - `impl/video_cutout_cli.py`: `StandardCutoutCommand(ArtifactMatter, CutoutSheet, Reporter)`.
 
 ```mermaid

@@ -1,4 +1,4 @@
-"""Fakes of the matting ports (VK-93) and of a motion footage clip (VK-95)."""
+"""Fakes of the matting ports (VK-93)."""
 from __future__ import annotations
 
 from pathlib import Path

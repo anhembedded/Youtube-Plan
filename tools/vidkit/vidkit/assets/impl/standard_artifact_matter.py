@@ -9,6 +9,7 @@ from ..models.matting import Cutout, CutoutReport, CutoutSettings
 
 __all__ = ["StandardArtifactMatter"]
 
+LOSSLESS_MODES = ("RGB", "RGBA", "L", "LA", "P", "1")    # modes whose 8-bit values reach RGB unchanged; 16-bit, float and CMYK would be clipped or shifted
 SOLID = 128             # alpha from which a pixel counts as part of the subject
 THUMB = 256             # side of the mask copy the parts are counted on
 
@@ -59,7 +60,7 @@ class StandardArtifactMatter(ArtifactMatter):
         self._predictor, self._estimator = predictor, estimator
 
     def cut(self, image: Image.Image, settings: CutoutSettings) -> Cutout:
-        source = image.convert("RGB")
+        source = self._photograph(image)
         alpha = self._mask(source, settings)
         solid = alpha.point(lambda v: 255 if v >= SOLID else 0)
         coverage = _count(solid) / (source.width * source.height)
@@ -74,10 +75,21 @@ class StandardArtifactMatter(ArtifactMatter):
         result.putalpha(alpha)
         self._check_core(result, source, core)
         if settings.crop_margin is not None:
-            x0, y0, x1, y1 = report.box
+            x0, y0, x1, y1 = alpha.getbbox()      # every visible pixel, soft edges included; `report.box` is the solid subject
             m = settings.crop_margin
             result = result.crop((max(0, x0 - m), max(0, y0 - m), min(source.width, x1 + m), min(source.height, y1 + m)))
         return Cutout(result, report)
+
+    @staticmethod
+    def _photograph(image: Image.Image) -> Image.Image:
+        """The RGB pixels of the photograph, only when getting them changes no value: a 16-bit, float, CMYK or partly transparent picture is refused, because the
+        opaque pixels of the result could not be the photograph's own."""
+        if image.mode not in LOSSLESS_MODES:
+            raise AssetError(f"a {image.mode} picture cannot be cut out without changing its pixels", fix="export it as an 8-bit RGB JPEG, PNG or TIFF (with its colour profile) first")
+        if image.mode in ("RGBA", "LA", "P") or "transparency" in image.info:
+            if image.convert("RGBA").getchannel("A").getextrema()[0] < 255:
+                raise AssetError("the picture is already partly transparent", fix="give the original photograph without transparency")
+        return image.convert("RGB")
 
     def _mask(self, source: Image.Image, settings: CutoutSettings) -> Image.Image:
         raw = self._same_size(self._predictor.alpha(source), source).convert("L")

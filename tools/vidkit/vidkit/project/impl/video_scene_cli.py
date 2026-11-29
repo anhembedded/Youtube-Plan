@@ -36,7 +36,7 @@ def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("folder", type=Path, help="the project folder (holds project.json and scenes.json)")
     parser.add_argument("scenes", nargs="+", help="the scenes to render, by name as in the script (SC-2 SC-5)")
     add_quality_argument(parser)
-    add_motion_arguments(parser)
+    add_motion_arguments(parser, trims=False)
     add_encoder_argument(parser)
     add_acceleration_argument(parser)
     add_draft_scale_argument(parser)
@@ -108,7 +108,7 @@ class StandardSceneCommand(SceneCommand):
             encoder = make_encoder(options, encode_profile(options.quality))
             renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
             windows = tuple((first / fps, (first + frames) / fps) for _, first, frames in wanted)
-            self._preparer.prepare(built, int(options.motion.cache_gb * 2**30), windows)
+            self._preparer.prepare(built, None, windows)
             for name, first, frames in wanted:
                 sound = self._track_cutter.cut(mix, first / fps, frames / fps, out / f"{project.name}_{name}{suffix}.wav")
                 clip = out / f"{project.name}_{name}{suffix}.mp4"

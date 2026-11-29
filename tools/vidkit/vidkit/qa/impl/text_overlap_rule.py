@@ -92,7 +92,7 @@ class TextOverlapRule(LintRule):
             chrome = [(name, r) for name, r in rects if name in MAP_CHROME]
             for stop, sr in (pair for pair in rects if pair[0].startswith("stop_")):
                 for name, cr in chrome:
-                    key = ("chrome", m.scene, stop, name)
+                    key = ("chrome", id(m.layer), stop, name)
                     if sr.intersects(cr) and key not in seen:
                         seen.add(key)
                         found.append(Finding(self.code, f"map label {stop!r} covers the map's {name}", m.scene, t, severity="warning"))

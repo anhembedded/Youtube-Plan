@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from dataclasses import asdict
 from pathlib import Path
@@ -23,6 +24,7 @@ __all__ = ["StandardCutoutCommand", "add_cutout_arguments", "run_video_cutout"]
 PICTURES = (".jpg", ".jpeg", ".png", ".tif", ".tiff", ".webp")
 SUFFIX = "-cutout.png"
 REPORT = "cutout-report.json"
+SHEET = "contact-sheet.png"
 
 
 def _colour(text: str) -> tuple[int, int, int]:
@@ -44,7 +46,7 @@ def add_cutout_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--erode", type=int, default=0, metavar="PX", help="pull the mask edge in by PX pixels")
     parser.add_argument("--no-defringe", action="store_true", help="keep the edge colours as photographed (no pymatting clean-up)")
     parser.add_argument("--crop-margin", type=int, default=None, metavar="PX", help="crop to the object plus PX pixels (default: keep the frame)")
-    parser.add_argument("--contact-sheet", type=Path, default=None, help="the before and after sheet (default: contact-sheet.png in --out)")
+    parser.add_argument("--contact-sheet", type=Path, default=None, help="the before and after sheet, a .png (default: contact-sheet.png in --out); it covers every cut-out the report lists")
     parser.add_argument("--background", type=_colour, default=CutoutOptions.background, help="R,G,B of the dark card on the sheet")
     parser.add_argument("--force", action="store_true", help="replace cut-outs that already exist")
 
@@ -60,11 +62,11 @@ class StandardCutoutCommand(CutoutCommand):
         self._matter, self._sheet, self._reporter = matter, sheet, reporter
 
     @staticmethod
-    def _files(inputs: tuple[Path, ...]) -> list[Path]:
+    def _files(inputs: tuple[Path, ...], ours: Path | None) -> list[Path]:
         found: list[Path] = []
         for path in map(Path, inputs):
             if path.is_dir():
-                found += sorted(p for p in path.iterdir() if p.suffix.lower() in PICTURES and not p.name.endswith(SUFFIX))
+                found += sorted(p for p in path.iterdir() if p.suffix.lower() in PICTURES and not p.name.endswith(SUFFIX) and p.resolve() != ours)
             elif path.is_file():
                 found.append(path)
             else:
@@ -76,53 +78,102 @@ class StandardCutoutCommand(CutoutCommand):
                               fix=f"give files with different names, of type {', '.join(PICTURES)}")
         return found
 
-    def _one(self, source: Path, target: Path, settings: CutoutSettings) -> tuple[str, ...]:
+    @staticmethod
+    def _stored(path: Path, base: Path) -> str:
+        """`path` as the report writes it: relative to the output folder when the two share a drive, so no user folder is recorded."""
+        try:
+            return Path(os.path.relpath(path.resolve(), base.resolve())).as_posix()
+        except ValueError:
+            return path.resolve().as_posix()
+
+    @staticmethod
+    def _earlier(report: Path) -> dict:
+        if not report.is_file():
+            return {}
+        try:
+            data = json.loads(report.read_text(encoding="utf-8"))
+            if not isinstance(data.get("items"), dict):
+                raise ValueError("no `items` object")
+            return data
+        except (OSError, ValueError, AttributeError) as e:
+            raise VidkitError(f"the earlier report cannot be read and would be lost: {e}", file=str(report), fix="move the file away, or use another --out") from e
+
+    def _guard(self, options: CutoutOptions, files: list[Path], sheet: Path, earlier: dict) -> None:
+        """No file this run writes may be one of its photographs, and a sheet path that holds some other file is not replaced without --force."""
+        inputs = {f.resolve() for f in files}
+        outputs = [options.out / f"{f.stem}{SUFFIX}" for f in files] + [options.out / REPORT, sheet]
+        clash = next((o for o in outputs if o.resolve() in inputs), None)
+        if clash is not None:
+            raise VidkitError("an output of this run would replace one of its photographs", file=str(clash), fix="choose another --out or --contact-sheet")
+        if sheet.suffix.lower() != ".png":
+            raise VidkitError("the contact sheet is a PNG file", file=str(sheet), fix="end --contact-sheet with .png")
+        ours = earlier.get("sheet") == self._stored(sheet, options.out)
+        if sheet.exists() and not ours and not options.force:
+            raise VidkitError("a file that is not a sheet of this folder is already there and is kept", file=str(sheet), fix="choose another --contact-sheet, or use --force")
+
+    def _one(self, source: Path, target: Path, settings: CutoutSettings) -> dict:
         with Image.open(source) as opened:
-            icc = opened.info.get("icc_profile") if opened.mode in ("RGB", "RGBA") else None
-            picture = ImageOps.exif_transpose(opened).convert("RGB")
-        cut = self._matter.cut(picture, settings)
+            icc = opened.info.get("icc_profile") if opened.mode in ("RGB", "RGBA", "P") else None
+            cut = self._matter.cut(ImageOps.exif_transpose(opened), settings)
         part = target.with_name(f"{target.name}.part")
-        cut.image.save(part, format="PNG", icc_profile=icc)
-        part.replace(target)
-        self._entries[source.name] = {"source": source.as_posix(), "cutout": target.name, **asdict(cut.report)}
-        return cut.report.warnings
+        try:
+            cut.image.save(part, format="PNG", icc_profile=icc)
+            part.replace(target)
+        finally:
+            part.unlink(missing_ok=True)
+        return {"source": self._stored(source, target.parent), "cutout": target.name, **asdict(cut.report)}
 
     def run(self, options: CutoutOptions) -> int:
         """Write the cut-outs, the report and the sheet; 1 when any photograph failed."""
         try:
-            files = self._files(options.inputs)
+            sheet = options.sheet or options.out / SHEET
+            earlier = self._earlier(options.out / REPORT)
+            ours = (options.out / earlier["sheet"]).resolve() if "sheet" in earlier else None      # a sheet an earlier run wrote is not a photograph
+            files = self._files(options.inputs, ours)
+            self._guard(options, files, sheet, earlier)
             settings = CutoutSettings(erode_px=options.erode_px, defringe=options.defringe, crop_margin=options.crop_margin)
             options.out.mkdir(parents=True, exist_ok=True)
-            rows, failed, self._entries = [], 0, {}
-            for source in files:
-                target = options.out / f"{source.stem}{SUFFIX}"
-                if (target.exists() and not options.force) or target.resolve() == source.resolve():
-                    self._reporter.error(f"{target} exists and is kept (use --force to replace it)")
-                    failed += 1
-                    continue
-                try:
-                    warnings = self._one(source, target, settings)
-                except MattingUnavailable:
-                    raise
-                except (VidkitError, OSError) as e:
-                    self._reporter.error(f"{source.name}: {e}")
-                    self._entries[source.name] = {"source": source.as_posix(), "error": str(e)}
-                    failed += 1
-                    continue
-                rows.append((source.name, source, target, warnings))
-                self._reporter.info(f"{target.name}: {'; '.join(warnings) if warnings else 'no warning'}")
-            self._finish(options, rows)
+            items, made, failed = dict(earlier.get("items", {})), 0, 0
+            try:
+                for source in files:
+                    done = self._attempt(source, options, settings, items)
+                    made, failed = made + done, failed + (not done)
+            finally:
+                if made or failed:
+                    self._finish(options, sheet, items, made)
             return 1 if failed else 0
         except (VidkitError, OSError, ValueError) as e:
             print(f"ERROR: {e}", file=sys.stderr)
             return 1
 
-    def _finish(self, options: CutoutOptions, rows: list) -> None:
-        report = {"model": options.model, "erode_px": options.erode_px, "defringe": options.defringe, "items": self._entries}
-        (options.out / REPORT).write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-        if rows:
-            sheet = self._sheet.write(rows, options.sheet or options.out / "contact-sheet.png", options.background)
+    def _attempt(self, source: Path, options: CutoutOptions, settings: CutoutSettings, items: dict) -> bool:
+        target = options.out / f"{source.stem}{SUFFIX}"
+        if target.exists() and not options.force:
+            self._reporter.error(f"{target} exists and is kept (use --force to replace it)")
+            return False
+        try:
+            entry = self._one(source, target, settings)
+        except MattingUnavailable:
+            raise
+        except Exception as e:          # a decoder, Pillow's size guard or memory: report this photograph and go on with the others
+            self._reporter.error(f"{source.name}: {type(e).__name__}: {e}")
+            if source.name not in items or "error" in items[source.name]:
+                items[source.name] = {"source": self._stored(source, options.out), "error": str(e)}
+            return False
+        items[source.name] = {**entry, "settings": {"model": options.model, "erode_px": options.erode_px, "defringe": options.defringe}}
+        self._reporter.info(f"{target.name}: {'; '.join(entry['warnings']) if entry['warnings'] else 'no warning'}")
+        return True
+
+    def _finish(self, options: CutoutOptions, sheet: Path, items: dict, made: int) -> None:
+        rows = [(name, options.out / e["source"], options.out / e["cutout"], tuple(e["warnings"])) for name, e in sorted(items.items()) if "cutout" in e]
+        rows = [row for row in rows if row[1].is_file() and row[2].is_file()]
+        report = {"model": options.model, "erode_px": options.erode_px, "defringe": options.defringe, "items": items}
+        if rows and (made or sheet.exists()):
+            self._sheet.write(rows, sheet, options.background)
             self._reporter.info(f"look at every row before using the cut-outs: {sheet}")
+        if sheet.exists():
+            report["sheet"] = self._stored(sheet, options.out)
+        (options.out / REPORT).write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def run_video_cutout(args: argparse.Namespace) -> int:

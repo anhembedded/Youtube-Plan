@@ -46,6 +46,70 @@ class TestVideoCutout(unittest.TestCase):
         self.assertEqual((code, len(reporter.errors)), (1, 2))
         self.assertEqual(self.run_command(force=True)[0], 0)
 
+    def report(self):
+        return json.loads((self.root / "out" / "cutout-report.json").read_text(encoding="utf-8"))
+
+    def test_regression_no_photograph_is_ever_overwritten_and_the_report_keeps_earlier_runs(self):
+        """VK-93: incident of the 2026-11-29 review: a rerun emptied the report, and --force or --contact-sheet could replace a photograph."""
+        out = self.root / "out"
+        self.assertEqual(self.run_command()[0], 0)
+        self.assertEqual(self.run_command()[0], 1)
+        self.assertEqual(sorted(self.report()["items"]), ["VA-1.jpg", "VA-2.png"])
+        self.assertTrue(all("cutout" in e and not Path(e["source"]).is_absolute() for e in self.report()["items"].values()))
+        extra = self.root / "extra"
+        extra.mkdir()
+        Image.new("RGB", (40, 30), (1, 1, 200)).save(extra / "VA-3.png")
+        self.assertEqual(self.run_command(inputs=(extra,))[0], 0)
+        self.assertEqual(sorted(self.report()["items"]), ["VA-1.jpg", "VA-2.png", "VA-3.png"])
+        with Image.open(out / "contact-sheet.png") as sheet:
+            self.assertGreaterEqual(sheet.height, 3 * 32)
+        photo = self.photos / "VA-1.jpg"
+        before = photo.read_bytes()
+        self.assertEqual(self.run_command(sheet=photo, force=True)[0], 1)
+        Image.new("RGB", (40, 30)).save(self.photos / "VA-1-cutout.png")
+        clash = (self.photos / "VA-1-cutout.png").read_bytes()
+        code, _ = self.run_command(inputs=(photo, self.photos / "VA-1-cutout.png"), force=True)
+        reporter_out = StandardCutoutCommand(StandardArtifactMatter(BoxAlphaPredictor((10, 8, 30, 22)), None), PillowCutoutSheet(cell=32), RecordingReporter())
+        self.assertEqual(reporter_out.run(CutoutOptions((photo, self.photos / "VA-1-cutout.png"), self.photos, force=True)), 1)
+        self.assertEqual((photo.read_bytes(), (self.photos / "VA-1-cutout.png").read_bytes()), (before, clash))
+        mine = self.root / "mine"
+        mine.mkdir()
+        for name in ("VA-5.png", "board.png"):
+            Image.new("RGB", (40, 30), (3, 3, 3)).save(mine / name)
+        board = (mine / "board.png").read_bytes()
+        self.assertEqual(self.run_command(inputs=(mine,), sheet=mine / "board.png", force=True)[0], 1)
+        self.assertEqual((mine / "board.png").read_bytes(), board)
+        again = StandardCutoutCommand(StandardArtifactMatter(BoxAlphaPredictor((10, 8, 30, 22)), None), PillowCutoutSheet(cell=32), RecordingReporter())
+        for _ in range(2):
+            self.assertEqual(again.run(CutoutOptions((mine,), mine, force=True)), 0)
+        self.assertEqual(sorted(p.name for p in mine.glob("*-cutout.png")), ["VA-5-cutout.png", "board-cutout.png"])
+        other = self.root / "keep.png"
+        other.write_bytes(before)
+        self.assertEqual(self.run_command(sheet=other)[0], 1)
+        self.assertEqual(other.read_bytes(), before)
+
+    def test_orientation_and_colour_profile_are_carried(self):
+        """VK-93: the EXIF orientation is applied and the colour profile of an RGB photograph stays with the cut-out."""
+        exif = Image.Exif()
+        exif[0x0112] = 6
+        Image.new("RGB", (40, 30), (5, 6, 7)).save(self.photos / "VA-9.jpg", exif=exif, icc_profile=b"profile-bytes")
+        self.assertEqual(self.run_command(predictor=BoxAlphaPredictor((5, 5, 20, 30)), inputs=(self.photos / "VA-9.jpg",))[0], 0)
+        with Image.open(self.root / "out" / "VA-9-cutout.png") as cut:
+            self.assertEqual((cut.size, cut.info.get("icc_profile")), ((30, 40), b"profile-bytes"))
+
+    def test_regression_a_failing_model_or_save_is_reported_and_leaves_no_part_file(self):
+        """VK-93, VK-42: incident of the 2026-11-29 review: a model error ended the batch with a traceback and no report."""
+        class Fails(BoxAlphaPredictor):
+            def alpha(self, image):
+                if image.getpixel((0, 0))[0] > 100:
+                    raise RuntimeError("out of memory")
+                return super().alpha(image)
+        code, reporter = self.run_command(Fails((10, 8, 30, 22)))
+        self.assertEqual((code, len(reporter.errors)), (1, 1))
+        self.assertEqual(sorted(self.report()["items"]), ["VA-1.jpg", "VA-2.png"])
+        self.assertIn("error", self.report()["items"]["VA-1.jpg"])
+        self.assertEqual(list((self.root / "out").glob("*.part")), [])
+
     def test_one_bad_photograph_does_not_stop_the_others(self):
         """VK-93: a broken file is reported and the rest are cut."""
         (self.photos / "VA-0.jpg").write_bytes(b"not a picture")

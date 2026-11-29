@@ -16,6 +16,8 @@
 3. Tham số hóa backend đồ họa GPU cho `RemotionMotionRenderer` (`gl="angle"` mặc định trên máy có GPU tương thích + dự phòng an toàn, đo thực tế `4710 ms` so với `6135 ms` khi `gl=null` trên RTX 3060 ở `VA-31p_sc23_plinth`).
 4. Vá lỗ hổng lint `LINT-OVERLAP` phát hiện ở `SC-21` (`VP-022_en`): mở rộng `layoutMath.mjs` + `TextOverlapRule` để kiểm cả va chạm giữa nhãn điểm dừng (`stop_*`) với `title_cartouche`, `compass_scale` và `legend_box` ngay bên trong `HistoricalMap`, đồng thời đánh giá đường nóng ghép khung đục toàn màn hình (`SequenceFootageClip` / `CvFrameBlender`) nhằm hạ mức `116 ms/khung` ở bản `1080p`.
 
+> **Đổi sau khi đo (2026-11-29, [D-176](../../../Docs/Decisions/D-176_vidkit-preview-motion-phase-and-gl.md), chờ owner duyệt):** thay cho các điểm 2 đến 4 ở trên và các mục tiêu liên quan dưới đây: đệm theo dung lượng thay cho số mục động; `angle` chỉ tự bật cho `preview`; lint nhãn bản đồ làm ở `TextOverlapRule` (không sửa `layoutMath.mjs`); đường nhanh chỉ ở FX-17; mục tiêu hạ 116 ms mỗi khung của bản 1080p **bỏ và chưa đo**.
+
 ## 2. Goals — measurable
 | Metric | Today (measured 2026-11-29 on `VP-022_en`) | When the epic is done |
 | :--- | :-: | :-: |

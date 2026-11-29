@@ -6,7 +6,7 @@ from PIL import Image
 from vidkit.core import Reporter
 
 from ..contracts.matting import AlphaPredictor
-from ..models.errors import MattingUnavailable
+from ..models.errors import AssetError, MattingUnavailable
 
 __all__ = ["RembgAlphaPredictor"]
 
@@ -27,7 +27,7 @@ class RembgAlphaPredictor(AlphaPredictor):
     def _open(self):
         try:
             from rembg import new_session, remove
-        except ImportError as e:
+        except (ImportError, SystemExit) as e:        # rembg calls sys.exit when no onnxruntime backend is installed
             raise MattingUnavailable(f"cutting out needs rembg, which cannot be imported: {e}", fix=INSTALL) from e
         if self._session is None:
             if self._reporter is not None:
@@ -40,4 +40,7 @@ class RembgAlphaPredictor(AlphaPredictor):
 
     def alpha(self, image: Image.Image) -> Image.Image:
         remove = self._open()
-        return remove(image, session=self._session, only_mask=True)
+        try:
+            return remove(image, session=self._session, only_mask=True)
+        except Exception as e:          # the model runtime raises its own types; one photograph's failure must not look like a crash of the tool
+            raise AssetError(f"the matting model failed: {type(e).__name__}: {e}", fix="check free memory, or try a smaller picture or another --model") from e

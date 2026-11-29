@@ -8,8 +8,8 @@ from pathlib import Path
 
 from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
 from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
-from vidkit.core import Ctx, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
-from vidkit.media import ContentAddressedMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
+from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
+from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
     AiDisclosureRule, AspectRatioRule, FootageFitRule, MapContentRule, ProbeFactsChecker, RuleLinter,
     SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
@@ -70,14 +70,17 @@ def _map_source(project) -> CachedNaturalEarthSource:
     return CachedNaturalEarthSource(search_dirs=dirs)
 
 
-def _motion_cache(project, motion: MotionSettings, quality: str) -> ContentAddressedMotionCache | None:
+def _motion_cache(project, motion: MotionSettings, quality: str) -> MotionCache | None:
     proj_dir = Path(project.folder)
     try:
         repo = find_repo_root(proj_dir)
     except VidkitError:
         return None
-    renderer = RemotionMotionRenderer(repo / "tools" / "vidkit" / "remotion", gl=resolve_gl(motion.gl, sys.platform, quality), reporter=ConsoleReporter())
-    return ContentAddressedMotionCache(proj_dir / "build" / "motion_cache", renderer)
+    gl, root, folder = resolve_gl(motion.gl, sys.platform, quality), repo / "tools" / "vidkit" / "remotion", proj_dir / "build" / "motion_cache"
+    cache = ContentAddressedMotionCache(folder, RemotionMotionRenderer(root, gl=gl))
+    if gl == "null":
+        return cache
+    return FallbackMotionCache(cache, ContentAddressedMotionCache(folder, RemotionMotionRenderer(root, gl="null")), ConsoleReporter())
 
 
 def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None):
@@ -159,6 +162,13 @@ class StandardBuildCommand(BuildCommand):
         self._remuxer = remuxer or FfmpegRemuxer()
         self._preparer = motion_preparer or SequentialMotionPreparer(reporter, MonotonicStopwatch())
 
+    @staticmethod
+    def _cache_limit(options: BuildOptions) -> int | None:
+        """Only a full delivery build trims the motion cache: a preview or draft must not throw away the sequences of the delivery build (VK-95)."""
+        if not render_profile(options.quality, options.draft_scale).delivers:
+            return None
+        return int(options.motion.cache_gb * 2**30)
+
     def _render_or_remux(self, options: BuildOptions, built, ctx, video: Path, track: Path, watch: MonotonicStopwatch) -> None:
         t3 = watch.seconds()
         if options.audio_only:
@@ -171,7 +181,7 @@ class StandardBuildCommand(BuildCommand):
             self._remuxer.remux_audio(video, track, video)
             self._reporter.info(f"phase audio remux: {watch.seconds() - t3:.2f} s")
             return
-        self._preparer.prepare(built, int(options.motion.cache_gb * 2**30))
+        self._preparer.prepare(built, self._cache_limit(options))
         self._reporter.info(f"phase motion render: {watch.seconds() - t3:.2f} s")
         t3 = watch.seconds()
         encoder = make_encoder(options, encode_profile(options.quality))

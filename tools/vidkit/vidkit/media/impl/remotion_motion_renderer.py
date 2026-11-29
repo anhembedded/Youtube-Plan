@@ -8,7 +8,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from vidkit.core import MotionRenderer, Reporter, validate_bridge_manifest
+from vidkit.core import MotionRenderer, validate_bridge_manifest
 
 from ..models.errors import MediaError, ToolNotFound
 
@@ -20,8 +20,8 @@ GL_BACKENDS = ("angle", "angle-egl", "egl", "swangle", "swiftshader", "vulkan", 
 class RemotionMotionRenderer(MotionRenderer):
     """Runs `tools/vidkit/remotion/scripts/render_bridge.mjs` with Node.js to produce deterministic PNG sequences or single-frame stills (VK-91).
 
-    `gl` is the Chromium GL backend (one of `GL_BACKENDS`; `null` is Remotion's own default). A render that fails with another backend is tried once more with
-    `null` and reported (VK-96).
+    `gl` is the Chromium GL backend (one of `GL_BACKENDS`; `null` is Remotion's own default). A failure is an error; `FallbackMotionCache` decides about a second
+    try, so pixels of two backends never share a cache key (VK-96).
 
     >>> RemotionMotionRenderer(Path("remotion")).node_executable
     'node'
@@ -29,12 +29,12 @@ class RemotionMotionRenderer(MotionRenderer):
     {'gl': 'angle'}
     """
 
-    def __init__(self, remotion_root: Path, node_executable: str = "node", gl: str = "null", reporter: Reporter | None = None) -> None:
+    def __init__(self, remotion_root: Path, node_executable: str = "node", gl: str = "null") -> None:
         if gl not in GL_BACKENDS:
             raise MediaError(f"unknown GL backend {gl!r}", fix=f"use one of: {', '.join(GL_BACKENDS)}")
         self._root = Path(remotion_root)
         self.node_executable = node_executable
-        self._gl, self._reporter = gl, reporter
+        self._gl = gl
 
     def render_settings(self) -> dict:
         return {"gl": self._gl}
@@ -70,18 +70,6 @@ class RemotionMotionRenderer(MotionRenderer):
         return h.hexdigest()[:16]
 
     def _run_bridge(self, mode: str, request: dict, out_path: Path, frame: int = 0) -> None:
-        try:
-            self._call_bridge(mode, request, out_path, frame, self._gl)
-        except ToolNotFound:
-            raise
-        except MediaError as e:
-            if self._gl == "null":
-                raise
-            if self._reporter is not None:
-                self._reporter.warn(f"Remotion render with gl={self._gl} failed, trying again with gl=null: {e}")
-            self._call_bridge(mode, request, out_path, frame, "null")
-
-    def _call_bridge(self, mode: str, request: dict, out_path: Path, frame: int, gl: str) -> None:
         exe = shutil.which(self.node_executable)
         if exe is None:
             raise ToolNotFound("node was not found on PATH", fix="install Node.js and ensure `node` is on PATH")
@@ -93,7 +81,7 @@ class RemotionMotionRenderer(MotionRenderer):
             json.dump(request, tf, ensure_ascii=False)
             req_path = Path(tf.name).resolve()
         try:
-            cmd = [exe, str(script), "--mode", mode, "--request", str(req_path), "--out", str(abs_out), "--frame", str(frame), "--gl", gl]
+            cmd = [exe, str(script), "--mode", mode, "--request", str(req_path), "--out", str(abs_out), "--frame", str(frame), "--gl", self._gl]
             run = subprocess.run(cmd, cwd=str(self._root.resolve()), capture_output=True)
             if run.returncode != 0:
                 said = (run.stderr.decode("utf-8", "replace") or run.stdout.decode("utf-8", "replace")).strip()

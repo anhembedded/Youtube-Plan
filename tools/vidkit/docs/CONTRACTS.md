@@ -225,7 +225,8 @@ Các thành phần này làm `Layer` và `TextRenderer` có thêm phương thứ
 | `MotionRenderer.render_settings() -> dict` | `core` | cài đặt làm đổi điểm ảnh, nằm trong khóa đệm |
 | `MotionCache.prune(max_entries, max_bytes, pinned) -> int` | `core` | không bao giờ xóa thư mục được ghim |
 | `AlphaPredictor`, `ForegroundEstimator`, `ArtifactMatter`, `CutoutSheet` | `assets` | xem [thiết kế `assets`](modules/assets.md) |
-| `MotionPreparer` | `project` | xem [thiết kế `project`](modules/project.md) |
+| `MotionPreparer` | `project` | `prepare(built, max_bytes, windows)`: `max_bytes` `None` là không dọn; lỗi dựng là `MediaError` |
+| `ArtifactMatter.cut(image, settings) -> Cutout` | `assets` | trước: ảnh 8 bit đục; sau: pixel `alpha == 255` bằng ảnh gốc; lỗi `AssetError`, `MattingUnavailable` |
 
 ### 5.6. Sổ đăng ký
 Hiệu ứng, chuyển cảnh, quy tắc lint, tình huống mẫu cần thêm được mà không sửa lõi (VK-14), trong khi quy tắc mã cấm trạng thái cấp mô-đun. Hợp đồng:

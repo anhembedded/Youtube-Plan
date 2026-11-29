@@ -21,5 +21,7 @@ Chọn A. Tách ba cổng: mặt nạ (`AlphaPredictor`), ước lượng màu v
 ## 3a. Phạm vi và hoàn tác
 Gói mới đã được owner duyệt ở `D-174`; hai danh sách ngoại lệ trong test kiến trúc (`VK-41`: gói được phép, `VK-49`: lớp giá trị) được mở thêm và **chờ owner xác nhận**. Không tốn tiền, không đăng gì, không dùng tư liệu mới; hoàn tác bằng git.
 
+Rà độc lập 2026-11-29 thêm hai ràng buộc: chỉ nhận ảnh có pixel 8 bit giữ nguyên được khi đổi sang RGB, và không đầu ra nào được ghi lên ảnh đầu vào. Giới hạn của model còn lại: chốt đỡ mảnh và mép răng cưa (`USAGE`).
+
 ## 4. Consequences
 Thêm `VK-93` vào [SPEC](../../tools/vidkit/docs/SPEC.md). Ảnh cutout vẫn phải được người xem duyệt bằng tờ đối chiếu trước khi đưa vào `scenes.json`.

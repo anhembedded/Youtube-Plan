@@ -85,3 +85,5 @@ Xem [EPIC-025A](EPIC-025A_design-preview-profile-and-gpu-pipeline.md#12-core-pro
 - Chưa đo: bản 1080p `final` sau thay đổi.
 - Lỗi có sẵn chưa sửa: lần chạy integration đầu trước khi sửa mã đỏ vì `PermissionError` khi đổi tên thư mục cắt footage trên Windows (lần sau xanh khi đã có đệm).
 - Rà soát độc lập `D-070` **chưa chạy**: chuyển cho tác vụ `C`.
+- Rà độc lập vòng 1 (2026-11-29): **FAIL**; đã sửa `video-make` làm lại phụ đề, dọn đệm đụng lần dựng khác, khung `null` lưu dưới khóa `angle`, và thêm test cho phần nối dây. Việc dọn đệm và đường lùi GL khác ghi chú ở trên: xem D-176 và `VK-95`, `VK-96`.
+- Remotion: chỉ chạy `tsc --noEmit` và test tích hợp, không có bước smoke riêng.

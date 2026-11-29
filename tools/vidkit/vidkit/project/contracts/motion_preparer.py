@@ -14,6 +14,6 @@ class MotionPreparer(ABC):
     """
 
     @abstractmethod
-    def prepare(self, built, max_bytes: int, windows: tuple[tuple[float, float], ...] | None = None) -> int:
-        """Prepare the clips of the layers of `built.scene` shown inside any of `windows` (video seconds; None: all) and trim `built.motion_cache` to `max_bytes`,
-        keeping what was prepared. Return how many cache folders the frames depend on."""
+    def prepare(self, built, max_bytes: int | None, windows: tuple[tuple[float, float], ...] | None = None) -> int:
+        """Prepare the clips of the layers of `built.scene` shown inside any of `windows` (video seconds; None: all) and trim `built.motion_cache` to `max_bytes`
+        (None: trim nothing), keeping what was prepared. Return how many cache folders the frames depend on."""

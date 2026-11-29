@@ -144,5 +144,7 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 
 ## 12. Đệm chuyển động và backend GL (VK-95, VK-96, [D-176](../../../../Docs/Decisions/D-176_vidkit-preview-motion-phase-and-gl.md))
 - `ContentAddressedMotionCache` không tự dọn khi dựng; `prune(max_entries, max_bytes, pinned)` do `project` gọi sau pha chuyển động.
-- `RemotionMotionRenderer(root, node_executable, gl, reporter)`: `render_settings()` vào khóa đệm; backend khác `null` lỗi thì thử lại một lần với `null`.
+- `RemotionMotionRenderer(root, node_executable, gl)`: `render_settings()` vào khóa đệm; lỗi dựng là `MediaError`.
+- `FallbackMotionCache(primary, fallback, reporter)`: `primary` lỗi dựng (không phải thiếu công cụ) thì hỏi `fallback` cùng thư mục, khóa khác.
+- `prune` không xóa chuỗi được ghim hay chuỗi dùng trong `keep_recent_seconds` (mặc định 3600).
 - `LazyMotionFootageClip.prepare()` dựng cả chuỗi và giữ danh sách khung. `EncodeProfile.preview()`.

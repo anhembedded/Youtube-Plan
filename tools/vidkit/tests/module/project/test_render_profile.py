@@ -44,15 +44,32 @@ class TestRenderProfile(unittest.TestCase):
         parser = argparse.ArgumentParser()
         add_motion_arguments(parser)
         self.assertEqual(motion_settings(parser.parse_args(["--gl", "swangle", "--motion-cache-gb", "5"])).cache_gb, 5.0)
-        with self.assertRaises(VidkitError):
-            motion_settings(parser.parse_args(["--motion-cache-gb", "-1"]))
+        for bad in ("-1", "inf", "nan"):
+            with self.assertRaises(VidkitError):
+                motion_settings(parser.parse_args(["--motion-cache-gb", bad]))
+
+    def test_regression_a_preview_or_draft_make_never_rewrites_the_subtitles(self):
+        """VK-94: incident of the 2026-11-29 review: `video-make --quality preview` replaced a hand-corrected subtitle file."""
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            subtitles = folder / "s.srt"
+            subtitles.write_text("corrected by hand", encoding="utf-8")
+            made = []
+            command = StandardMakeCommand(
+                project_loader=SimpleNamespace(load=lambda _f: _Project(folder, subtitles)),
+                pack_loader=SimpleNamespace(load=lambda _n: SimpleNamespace(script=SimpleNamespace(dropped=()))),
+                checker_factory=SimpleNamespace(check=lambda _p: []), manifest_factory=SimpleNamespace(NAME="build-manifest.json", check=lambda _p: ["stale"]),
+                subtitles_cmd=SimpleNamespace(run=lambda _o: made.append(1) or 0), build_cmd=SimpleNamespace(run=lambda o: 0),
+                reviewer=SimpleNamespace(review=lambda o: ReviewResult((), None, None, 0)), reporter=RecordingReporter(), repo_finder=lambda _f: folder)
+            for options in (MakeOptions(folder, quality="preview"), MakeOptions(folder, draft_scale=0.5)):
+                self.assertEqual(command.run(options), 0)
+            self.assertEqual(made, [])
 
     def test_regression_a_preview_or_draft_make_keeps_the_manifest_of_the_delivery_build(self):
         """VK-94, VK-31: found 2026-11-29 (EPIC-025): `video-make --draft-scale` deleted build-manifest.json of the delivery build in its subtitle step."""
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
             (folder / "build-manifest.json").write_text("{}", encoding="utf-8")
-            project = SimpleNamespace(folder=folder, output=folder / "build", name="demo", niche="n", width=1920, height=1080, fps=30)
             project = _Project(folder)
             manifest = SimpleNamespace(NAME="build-manifest.json", check=lambda _p: ["stale"], write=lambda *a, **k: self.fail("a preview wrote the manifest"))
             seen = []
@@ -72,6 +89,7 @@ class TestRenderProfile(unittest.TestCase):
 @dataclass(frozen=True)
 class _Project:
     folder: Path
+    subtitles: Path = Path("none.srt")
     name: str = "demo"
     niche: str = "n"
     width: int = 1920
@@ -105,6 +123,7 @@ class TestMotionPreparer(unittest.TestCase):
         self.assertEqual(preparer.prepare(built, 100, ((2.5, 3.0), (4.1, 4.2))), 2)
         self.assertEqual((log, trims), (["b", "c"], [(100, ["b", "c"])]))
         self.assertEqual(preparer.prepare(SimpleNamespace(scene=scene, motion_cache=None), 100), 0)
+        self.assertEqual((preparer.prepare(built, None), len(trims)), (3, 1))
 
 
 if __name__ == "__main__":

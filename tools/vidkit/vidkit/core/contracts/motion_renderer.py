@@ -54,4 +54,5 @@ class MotionCache(ABC):
 
     @abstractmethod
     def prune(self, max_entries: int | None = None, max_bytes: int | None = None, pinned: Collection[Path] = ()) -> int:
-        """Remove least-recently-used sequence folders exceeding the limits (None: no limit), never one of `pinned`; return the count removed (VK-95)."""
+        """Remove least-recently-used sequence folders exceeding the limits (None: no limit), never one of `pinned` nor one another build may still be using; return
+        the count removed (VK-95)."""

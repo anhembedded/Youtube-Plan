@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import math
 from dataclasses import replace
 
 from vidkit.core import CvCubicSampler, CvFrameBlender, FrameBlender, ImageSampler, PaddedLanczosSampler, PillowFrameBlender, VidkitError
@@ -108,15 +109,17 @@ def add_quality_argument(parser: argparse.ArgumentParser) -> None:
                         help="preview: 480p at 10 fps in files marked _preview, for a quick look; sample: full size draft (default); final: delivery quality, slower and larger")
 
 
-def add_motion_arguments(parser: argparse.ArgumentParser) -> None:
-    """Adds `--gl` and `--motion-cache-gb`.
+def add_motion_arguments(parser: argparse.ArgumentParser, trims: bool = True) -> None:
+    """Adds `--gl` and, for a command that trims the motion cache, `--motion-cache-gb`.
 
     >>> p = argparse.ArgumentParser(); add_motion_arguments(p); motion_settings(p.parse_args([])).gl
     'auto'
     """
     parser.add_argument("--gl", choices=("auto", *GL_BACKENDS), default="auto", help="GL backend of the motion renderer; auto: angle for --quality preview on Windows and macOS, null otherwise (VK-96)")
-    parser.add_argument("--motion-cache-gb", type=float, default=MotionSettings().cache_gb, metavar="GIB",
-                        help="after a build, remove old motion sequences until the cache is at most this big; sequences the build used are kept (default: %(default)s)")
+    if trims:
+        parser.add_argument("--motion-cache-gb", type=float, default=MotionSettings().cache_gb, metavar="GIB",
+                            help="after a full sample or final build, remove old motion sequences until the cache is at most this big; sequences of this build and "
+                                 "those used within the last hour are kept (default: %(default)s)")
 
 
 def motion_settings(args: argparse.Namespace) -> MotionSettings:
@@ -127,7 +130,7 @@ def motion_settings(args: argparse.Namespace) -> MotionSettings:
     """
     default = MotionSettings()
     size = getattr(args, "motion_cache_gb", default.cache_gb)
-    if size < 0:
+    if not math.isfinite(size) or size < 0:
         raise VidkitError(f"motion-cache-gb must be 0 or more, got {size}", fix="pass e.g. --motion-cache-gb 20")
     return MotionSettings(getattr(args, "gl", default.gl), size)
 

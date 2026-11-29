@@ -39,12 +39,33 @@ class TestArtifactMatter(unittest.TestCase):
         with self.assertRaises(ValueError):
             CutoutSettings(opaque_from=4)
 
+    def test_regression_pictures_whose_pixels_would_change_are_refused(self):
+        """VK-93: incident of the 2026-11-29 review: a 16-bit scan came out all white and CMYK shifted, with exit 0."""
+        see_through = Image.new("RGBA", (40, 30), (9, 9, 9, 120))
+        for bad in (Image.new("I;16", (40, 30), 20000), Image.new("CMYK", (40, 30)), Image.new("F", (40, 30)), see_through):
+            with self.assertRaises(AssetError, msg=bad.mode):
+                self.cut(bad, (10, 8, 30, 22))
+        grey = self.cut(Image.new("L", (40, 30), 77), (10, 8, 30, 22))
+        self.assertEqual(grey.image.getpixel((15, 10)), (77, 77, 77, 255))
+        self.assertEqual(self.cut(Image.new("RGBA", (40, 30), (9, 9, 9, 255)), (10, 8, 30, 22)).report.core_pixels, 280)
+
+    def test_the_opaque_pixel_check_rejects_a_changed_pixel(self):
+        """VK-93: the guard itself fails when an opaque pixel differs."""
+        source = noise()
+        changed = source.copy()
+        changed.putpixel((3, 3), tuple(255 - v for v in source.getpixel((3, 3))))
+        core = Image.new("L", source.size, 255)
+        StandardArtifactMatter._check_core(source.convert("RGBA"), source, core)
+        with self.assertRaises(AssetError):
+            StandardArtifactMatter._check_core(changed.convert("RGBA"), source, core)
+
     def test_erode_and_crop_margin(self):
         """VK-93: erosion pulls the edge in; the crop keeps the subject plus the margin and never leaves the frame."""
         src = noise()
         self.assertEqual(self.cut(src, (10, 8, 30, 22), erode_px=1).report.box, (11, 9, 29, 21))
         self.assertEqual(self.cut(src, (10, 8, 30, 22), crop_margin=3).image.size, (26, 20))
         self.assertEqual(self.cut(src, (0, 0, 20, 20), crop_margin=5).image.size, (25, 25))
+        self.assertEqual(self.cut(src, (10, 8, 30, 22), soft=2, crop_margin=0).image.size, (24, 18))
 
     def test_report_warns_about_parts_edges_soft_haze_and_a_kept_background(self):
         """VK-93: the report names what a person must look at."""

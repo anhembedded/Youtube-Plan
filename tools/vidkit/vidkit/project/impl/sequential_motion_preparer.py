@@ -34,7 +34,7 @@ class SequentialMotionPreparer(MotionPreparer):
                 found.extend((placed.scene_name, clip) for clip in clips)
         return found
 
-    def prepare(self, built, max_bytes: int, windows: tuple[tuple[float, float], ...] | None = None) -> int:
+    def prepare(self, built, max_bytes: int | None, windows: tuple[tuple[float, float], ...] | None = None) -> int:
         cache = getattr(built, "motion_cache", None)
         if cache is None:
             return 0
@@ -46,7 +46,7 @@ class SequentialMotionPreparer(MotionPreparer):
             if folder is not None:
                 pinned.add(Path(folder))
                 self._reporter.info(f"motion {number}/{len(wanted)} {scene_name}: {Path(folder).name} in {self._watch.seconds() - started:.1f} s")
-        if pinned:
+        if pinned and max_bytes is not None:
             removed = cache.prune(max_bytes=max_bytes, pinned=pinned)
             if removed:
                 self._reporter.info(f"motion cache: removed {removed} old sequence(s) to stay within {max_bytes / 2**30:.1f} GiB")

@@ -83,3 +83,4 @@ Xem [EPIC-024A](EPIC-024A_design-artifact-ai-matting.md#12-core-problems-prb-1pr
 - Chưa kiểm: 14 cutout `VA-30*` cũ (làm bằng lệnh rời, đã thu nhỏ) có thật giữ 100% pixel gốc hay không.
 - Thiếu `[matting]` báo `MattingUnavailable` (kèm lệnh cài), không phải `ToolNotFound` như AC viết: `assets` không được nhập `media`.
 - Rà soát độc lập `D-070` **chưa chạy**: chuyển cho tác vụ `C`.
+- Rà độc lập vòng 1 (2026-11-29): **FAIL**; đã sửa ảnh 16 bit/CMYK, ghi đè tệp, báo cáo và lỗi giữa chừng. AC1 ghi `ToolNotFound`; bản giao dùng `MattingUnavailable` (chờ owner duyệt).
