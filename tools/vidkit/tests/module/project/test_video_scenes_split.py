@@ -117,3 +117,16 @@ class TestVideoScenesSplit(unittest.TestCase):
             self.assertEqual(updated["pictures"], {"VA-01": "a.png"})
             self.assertEqual(updated["camera"], {"zoom": 1.1})
             self.assertEqual(updated["scenes"], [{"include": "scenes/SC-1.json"}, {"include": "scenes/SC-2.json"}])
+
+    def test_folder_layout_keeps_the_spec_and_writes_one_folder_per_scene(self):
+        """VK-102: `--layout folders` writes `scenes/<name>/scene.json` and reads back as before."""
+        with tempfile.TemporaryDirectory() as tmp:
+            proj = Path(tmp) / "VP-022_en"
+            shutil.copytree(VP_022, proj, ignore=shutil.ignore_patterns("build"))
+            reader = SceneFileReader()
+            before = reader.read(proj / "scenes.json", "en")
+            self.assertEqual(main(["video-scenes-split", str(proj), "--layout", "folders", "--repo", str(REPO)]), 0)
+            self.assertEqual(reader.read(proj / "scenes.json", "en"), before)
+            entries = json.loads((proj / "scenes.json").read_text(encoding="utf-8"))["scenes"]
+            self.assertEqual(entries[0], {"include": f"scenes/{before.scenes[0].name}/scene.json"})
+            self.assertEqual(len(list((proj / "scenes").glob("*/scene.json"))), len(before.scenes))

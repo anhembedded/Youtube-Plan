@@ -285,6 +285,8 @@ class StoryboardOptions:
     out: Path | None = None
     repo: Path | None = None
     motion: MotionSettings = field(default_factory=MotionSettings)
+    only: tuple[str, ...] = ()
+    previews: bool = False
 
 
 @dataclass(frozen=True)
@@ -294,6 +296,7 @@ class SplitOptions:
     dir: str = "scenes"
     force: bool = False
     repo: Path | None = None
+    layout: str = "flat"
 
 
 @dataclass(frozen=True)

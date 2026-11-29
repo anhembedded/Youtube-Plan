@@ -27,6 +27,7 @@ def add_split_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("folder", type=Path, help="the project folder")
     parser.add_argument("--dir", default="scenes", help="subdirectory under the project for child scene files (default: scenes)")
     parser.add_argument("--force", action="store_true", help="overwrite existing child scene files")
+    parser.add_argument("--layout", choices=("flat", "folders"), default="flat", help="flat: <dir>/<scene>.json; folders: <dir>/<scene>/scene.json (D-188)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     add_json_argument(parser)
 
@@ -37,7 +38,11 @@ def _safe_name(name: object, idx: int) -> str:
     return cleaned or f"scene_{idx}"
 
 
-def _plan_targets(scenes: list, base_dir: Path, dir_name: str, force: bool, scene_file: Path) -> list[tuple[dict, Path, str]]:
+def _relative(dir_name: str, stem: str, layout: str) -> str:
+    return f"{dir_name}/{stem}/scene.json" if layout == "folders" else f"{dir_name}/{stem}.json"
+
+
+def _plan_targets(scenes: list, base_dir: Path, dir_name: str, force: bool, scene_file: Path, layout: str = "flat") -> list[tuple[dict, Path, str]]:
     seen: set[Path] = set()
     plan: list[tuple[dict, Path, str]] = []
     for idx, entry in enumerate(scenes):
@@ -46,13 +51,14 @@ def _plan_targets(scenes: list, base_dir: Path, dir_name: str, force: bool, scen
         if "include" in entry:
             raise VidkitError("`scenes.json` already uses `include`", file=str(scene_file), fix="the scene file is already split")
         stem = _safe_name(entry.get("name"), idx)
-        target = (base_dir / dir_name / f"{stem}.json").resolve()
+        rel = _relative(dir_name, stem, layout)
+        target = (base_dir / rel).resolve()
         if target in seen:
             raise VidkitError(f"duplicate scene filename {target.name}", file=str(scene_file), fix="give each scene a unique name before splitting")
         if target.exists() and not force:
             raise VidkitError(f"scene file already exists: {target}", file=str(target), fix="pass --force to overwrite existing scene files")
         seen.add(target)
-        plan.append((entry, target, f"{dir_name}/{stem}.json"))
+        plan.append((entry, target, rel))
     return plan
 
 
@@ -74,7 +80,7 @@ class StandardSplitCommand(SplitCommand):
             scenes = raw.get("scenes")
             if not isinstance(scenes, list):
                 raise VidkitError("`scenes` must be a list", file=str(scene_file), fix="write `scenes`: [...] in scenes.json")
-            plan = _plan_targets(scenes, scene_file.parent, options.dir.strip("/\\"), options.force, scene_file)
+            plan = _plan_targets(scenes, scene_file.parent, options.dir.strip("/\\"), options.force, scene_file, options.layout)
             for entry, target, _ in plan:
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text(json.dumps(entry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
@@ -97,6 +103,6 @@ def run_video_scenes_split(args: argparse.Namespace, reporter=None) -> int:
     >>> run_video_scenes_split.__name__
     'run_video_scenes_split'
     """
-    opts = SplitOptions(folder=args.folder, dir=getattr(args, "dir", "scenes"), force=getattr(args, "force", False), repo=getattr(args, "repo", None))
+    opts = SplitOptions(folder=args.folder, dir=getattr(args, "dir", "scenes"), force=getattr(args, "force", False), repo=getattr(args, "repo", None), layout=getattr(args, "layout", "flat"))
     repo = opts.repo or find_repo_root(opts.folder)
     return StandardSplitCommand(JsonProjectLoader(repo), reporter or ConsoleReporter()).run(opts)
