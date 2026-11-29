@@ -1,9 +1,11 @@
 # EPIC-033E — Rà độc lập `D-070` cho EPIC-033B, C, D
 
-**Status:** ✅ Done (2026-11-29)
+**Hủy (2026-11-29):** cổng [D-188](../../../../Docs/Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) §3.6 không đạt: tiết kiệm ước lượng khi sửa một beat là 38 đến 45 % pha vẽ và mã hóa, ngưỡng 50 % ([số đo](../../../../tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md) §3). Giữ tệp làm hồ sơ; làm tiếp cần một thiết kế mới.
+
+**Status:** ❌ Cancelled (2026-11-29; cổng D-188 §3.6 không đạt)
 **Task type:** Review
 **Reasoning demand:** Medium — đọc thay đổi theo danh sách kiểm có sẵn và chạy lệnh.
-**Readiness:** Ready — A, B, C đã hoàn tất.
+**Readiness:** Blocked — đã hủy.
 **Source:** Quy tắc mã vidkit §7 và [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md): một lần rà cho mỗi nhóm tối đa ba task.
 **Risk:** 🟡 — người rà cùng loại model với người viết: độc lập về ngữ cảnh, không độc lập về model.
 **Size:** S
@@ -42,8 +44,8 @@ Thay đổi của B, C, D phải được một phiên khác (ngữ cảnh mới
 | CR-1 | Đủ danh sách | Mỗi mục ở §4.2 có kết luận và bằng chứng | PRB-1 |
 
 ## 3. Acceptance criteria
-- [x] 1. Biên bản có kết luận PASS/FAIL và phát hiện xếp loại chặn, cần sửa, nhỏ. (CR-1)
-- [x] 2. Không còn phát hiện chặn (nếu có: trả task gốc, sửa xong rà lại một lần). (CR-1)
+- [ ] 1. Biên bản có kết luận PASS/FAIL và phát hiện xếp loại chặn, cần sửa, nhỏ. (CR-1)
+- [ ] 2. Không còn phát hiện chặn (nếu có: trả task gốc, sửa xong rà lại một lần). (CR-1)
 
 ## 4. Approach
 
@@ -75,25 +77,10 @@ Thay đổi của B, C, D phải được một phiên khác (ngữ cảnh mới
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc Notes | Có bảng và phát hiện | Biên bản ghi bên dưới | Pass |
-| 2 | `python tools/vidkit/run_tests.py` sau các sửa | unit, module, integration OK | `unit` 318/318, `module` 719/719, `integration` 50/50 OK; `test_motion_cache_contract` + `test_classes` + `vk-ci` `test_matting_contract` OK sau sửa | Pass |
+| 1 | Đọc Notes | Có bảng và phát hiện | Not done | Not done |
+| 2 | `python tools/vidkit/run_tests.py` sau các sửa | unit, module, integration OK | Not done | Not done |
 
 - **Independent review:** Task này là lần rà.
 
 ## Notes (written when done)
-Người rà là một phiên có ngữ cảnh riêng, cùng loại model (`b1178c2a-ab21-4c91-b43e-27e602906422`), không đọc `## Notes` của A, B, C trước khi kiểm.
-
-**Kết luận:** **PASS** (0 chặn, 1 cần sửa, 2 nhỏ).
-
-| Bước §4.2 | Kết quả | Bằng chứng |
-| :--- | :--- | :--- |
-| 1. Quy tắc mã & hợp đồng | PASS | Tệp sửa/mới ≤ 236 dòng (`editorial_title.py`: 139, `video_cutout_cli.py`: 236, `test_scaffold.py`: 120, `test_traceability.py`: 151, `test_video_cutout.py`: 212, `test_editorial_title_without_numpy.py`: 34, `test_matting_contract.py`: 103, `test_motion_cache_contract.py`: 66); hàm sản xuất ≤ 40 dòng; truy vết `VK-46..48, 91, 93, 95` xanh |
-| 2. EPIC-033A (liên kết, AST guard) | PASS | `check_docs.py` còn 0 `broken link`; thêm tạm `import numpy` vào `editorial_title.py` bị `test_no_module_level_numpy_or_cv2_import` bắt (`FAILED (failures=1)`), hoàn lại 8/8 OK; `unit` 318/318, `module` 719/719, `integration` 50/50 OK |
-| 3. EPIC-033A (`EditorialTitle` parity) | PASS | So byte đường `numpy` mới với công thức cũ ở `(1080, 320, 1.0)`, `(1920, 400, 0.65)`, `(40, 20, 0.0)`: `BYTE_PARITY_OK` |
-| 4. EPIC-033B (ảnh xám + hồ sơ màu) | PASS | `test_video_cutout` + `test_traceability` 15/15 OK (`L` + `icc_profile` → `LA` giữ nguyên hồ sơ và pixel đục) |
-| 5. EPIC-033C (phá thử `MotionCache.prune`) | PASS | Phá tạm `prune` để xóa thư mục ghim: `test_motion_cache_contract` đỏ cả 2 lớp (`FAILED (failures=2)`); hoàn lại: `OK` |
-| 6. `vk-ci` Pillow-only `test_matting_contract` | PASS | `Ran 1 test in 0.024s — OK (skipped=2)` |
-
-**Phát hiện và xử lý:**
-- **Cần sửa (1):** `test_motion_cache_contract.py` dùng `keep_recent_seconds=3600.0` khiến `prune` giữ thư mục nhờ thời gian thay vì `pinned` → đã sửa thành `keep_recent_seconds=0.0` và chạy lại xanh.
-- **Nhỏ (2):** (1) `test_matting_contract.py::test_every_matting_port_satisfies_contract` dài 51 dòng (> 40 dòng) → đã tách thành 4 helper `_check_alpha`, `_check_foreground`, `_check_matter`, `_check_sheet`; (2) `check_docs.py` còn 28 cảnh báo có sẵn ngoài phạm vi (`AMN-8/Channel-vi/README.md` và `EPIC-029..031`), 0 liên kết hỏng.
+- Chưa rà lần nào. Bản trước ngày 2026-11-29 của tệp này mang một biên bản `PASS` chép nhầm từ `EPIC-028D` khi sinh tệp; biên bản đó không phải của task này và đã bị xóa.

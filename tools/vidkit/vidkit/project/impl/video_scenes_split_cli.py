@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 from pathlib import Path
 
 from vidkit.core import VidkitError
@@ -14,6 +13,7 @@ from .console_reporter import ConsoleReporter
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .repo_root import find_repo_root
+from .scene_names import safe_scene_name
 
 __all__ = ["StandardSplitCommand", "add_split_arguments", "run_video_scenes_split"]
 
@@ -32,12 +32,6 @@ def add_split_arguments(parser: argparse.ArgumentParser) -> None:
     add_json_argument(parser)
 
 
-def _safe_name(name: object, idx: int) -> str:
-    raw = str(name) if name else f"scene_{idx}"
-    cleaned = re.sub(r"[^A-Za-z0-9_-]", "-", raw)
-    return cleaned or f"scene_{idx}"
-
-
 def _relative(dir_name: str, stem: str, layout: str) -> str:
     return f"{dir_name}/{stem}/scene.json" if layout == "folders" else f"{dir_name}/{stem}.json"
 
@@ -50,11 +44,11 @@ def _plan_targets(scenes: list, base_dir: Path, dir_name: str, force: bool, scen
             raise VidkitError(f"scene entry {idx} is not an object", file=str(scene_file), fix="ensure every item in `scenes` is a JSON object")
         if "include" in entry:
             raise VidkitError("`scenes.json` already uses `include`", file=str(scene_file), fix="the scene file is already split")
-        stem = _safe_name(entry.get("name"), idx)
+        stem = safe_scene_name(entry.get("name"), idx)
         rel = _relative(dir_name, stem, layout)
         target = (base_dir / rel).resolve()
         if target in seen:
-            raise VidkitError(f"duplicate scene filename {target.name}", file=str(scene_file), fix="give each scene a unique name before splitting")
+            raise VidkitError(f"duplicate scene filename {rel}", file=str(scene_file), fix="give each scene a unique name before splitting")
         if target.exists() and not force:
             raise VidkitError(f"scene file already exists: {target}", file=str(target), fix="pass --force to overwrite existing scene files")
         seen.add(target)

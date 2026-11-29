@@ -58,11 +58,21 @@ def _still_only(scene) -> None:
                 clip.still_only = True
 
 
-def _default_out(project, estimated: bool, scenes: Path | None) -> Path:
+def _default_out(project, estimated: bool, scenes: Path | None, only: bool = False) -> Path:
     name = "storyboard_estimated" if estimated else "storyboard"
     if scenes is not None:
         name = f"{name}_{scenes.stem}"
-    return project.output / name
+    return project.output / (f"{name}_only" if only else name)
+
+
+def _check_options(options: StoryboardOptions) -> None:
+    if not 1 <= options.per_scene <= 4:
+        raise VidkitError(f"--per-scene must be 1 to 4 (got {options.per_scene})", fix="pass --per-scene between 1 and 4")
+    if options.rate is not None and options.rate <= 0:
+        raise VidkitError(f"--rate must be above 0 (got {options.rate})", fix="pass a positive --rate")
+    if options.previews and options.scenes is not None:
+        raise VidkitError("--previews cannot be used with --scenes: a proposal file would overwrite the previews of the real beats",
+                          fix="drop --previews to draw the proposal, or drop --scenes to refresh the previews")
 
 
 class StandardStoryboardCommand(StoryboardCommand):
@@ -91,20 +101,17 @@ class StandardStoryboardCommand(StoryboardCommand):
     def run(self, options: StoryboardOptions) -> int:
         """Render storyboard frames and sheets and return exit code."""
         try:
-            if not 1 <= options.per_scene <= 4:
-                raise VidkitError(f"--per-scene must be 1 to 4 (got {options.per_scene})", fix="pass --per-scene between 1 and 4")
-            if options.rate is not None and options.rate <= 0:
-                raise VidkitError(f"--rate must be above 0 (got {options.rate})", fix="pass a positive --rate")
+            _check_options(options)
             repo = options.repo or self._repo_finder(options.folder)
             project = _scene_override(self._project_loader.load(options.folder), options.scenes)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
-            targets = preview_targets(project) if options.previews else {}
             estimated = options.estimate or not Path(project.subtitles).is_file()
             voices, marks = script_readers(pack)
             subs = EstimatedSubtitleReader(voices, marks, project.script, project.lang, pack.pacing, options.rate) if estimated else None
             built, ctx, _ = compose_video(project, pack, motion=options.motion, reporter=self._reporter, subtitles=subs, audio_planner=SilentAudioPlanner())
+            targets = preview_targets(project) if options.previews else {}    # after the scene file passed the reader
             _still_only(built.scene)
-            out = options.out or _default_out(project, estimated, options.scenes)
+            out = options.out or _default_out(project, estimated, options.scenes, bool(options.only))
             spans = chosen_spans(built.scene_spans, options.only)
             tiles = self._render_tiles(built, ctx, out, options.per_scene, spans)
             for preview in write_previews(built, ctx, targets, [s.name for s in spans]):

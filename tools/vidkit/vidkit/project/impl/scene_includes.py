@@ -63,6 +63,8 @@ def resolve_includes(raw: dict, main: Path) -> tuple[dict, tuple[Path, ...]]:
     >>> resolve_includes({"scenes": [{"name": "SC-1"}]}, Path("scenes.json"))[0]["scenes"][0]["name"]
     'SC-1'
     """
+    if not isinstance(raw, dict):
+        raise VidkitError("the scene file must hold a JSON object", file=str(main), fix='write {"pictures": {...}, "scenes": [...]}')
     scenes_raw = raw.get("scenes")
     if not isinstance(scenes_raw, list):
         return raw, ()

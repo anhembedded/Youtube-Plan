@@ -1,9 +1,11 @@
 # EPIC-033D — Mỗi beat có một khóa nội dung: đổi gì làm khác hình của beat thì khóa đổi, đổi chỗ khác thì không
 
-**Status:** 🔵 Backlog
+**Hủy (2026-11-29):** cổng [D-188](../../../../Docs/Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) §3.6 không đạt: tiết kiệm ước lượng khi sửa một beat là 38 đến 45 % pha vẽ và mã hóa, ngưỡng 50 % ([số đo](../../../../tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md) §3). Giữ tệp làm hồ sơ; làm tiếp cần một thiết kế mới.
+
+**Status:** ❌ Cancelled (2026-11-29; cổng D-188 §3.6 không đạt)
 **Task type:** Execution
 **Reasoning demand:** Medium — gom tám nhóm dữ liệu theo danh sách đã khóa; nhiều ca test.
-**Readiness:** Blocked — chờ cổng §3.6 của [EPIC-033A](EPIC-033A_measure-final-render-and-segment-cache.md) và [EPIC-033C](EPIC-033C_lossless-segment-cache.md) (`render.Segment`).
+**Readiness:** Blocked — đã hủy.
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🔴 — khóa thiếu một đầu vào thì đệm cũ được dùng và video sai mà không ai biết; test phải đổi từng đầu vào.
 **Size:** M

@@ -1,6 +1,6 @@
 # EPIC-033A — Có số đo để quyết có làm đệm khung theo beat: thời gian vẽ khung 1080p và kích thước, tốc độ của một đoạn đệm không suy hao
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-29)
 **Task type:** Execution
 **Reasoning demand:** Low — chạy lệnh theo thứ tự và ghi số.
 **Readiness:** Ready — DoR-1..7 đủ.
@@ -42,10 +42,10 @@
 | CR-1 | Đủ số | Có thời gian từng pha của bản final khi đệm chuyển động ấm; thời gian vẽ khung (không mã hóa); kích thước, thời gian ghi và đọc một đoạn không suy hao; kiểm đúng byte | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Bảng pha của `video-build --quality final` (đệm chuyển động ấm) của `VP-022_en`. (CR-1)
-- [ ] 2. Thời gian vẽ khung riêng (ms mỗi khung từ `video-bench`, nhân số khung). (CR-1)
-- [ ] 3. Một đoạn 300 khung 1080 × 1920 mã hóa bằng lệnh D-188 §3.2: kích thước, thời gian ghi, thời gian đọc, và đọc lại **đúng byte**. (CR-1)
-- [ ] 4. Kết luận đạt hay không đạt từng ngưỡng D-188 §3.6, ghi vào tệp kết quả và Notes của epic. (CR-1)
+- [x] 1. Bảng pha của `video-build --quality final` (đệm chuyển động ấm) của `VP-022_en`. (CR-1)
+- [x] 2. Thời gian vẽ khung riêng (ms mỗi khung từ `video-bench`, nhân số khung). (CR-1)
+- [x] 3. Một đoạn 300 khung 1080 × 1920 mã hóa bằng lệnh D-188 §3.2: kích thước, thời gian ghi, thời gian đọc, và đọc lại **đúng byte**. (CR-1)
+- [x] 4. Kết luận đạt hay không đạt từng ngưỡng D-188 §3.6, ghi vào tệp kết quả và Notes của epic. (CR-1)
 
 ## 4. Approach
 
@@ -79,11 +79,13 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `Get-Content tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md` | Bảng pha final | Not done | Not done |
-| 2 | Cùng lệnh: `Get-Content tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md` | Có ms mỗi khung | Not done | Not done |
-| 3 | `python <scratch>\segment_test.py` | In `identical: True`, kích thước, thời gian | Not done | Not done |
-| 4 | `Select-String -Path Tasks/epics/EPIC-033_vidkit-per-beat-build/README.md -Pattern "Cổng"` | Có dòng kết luận | Not done | Not done |
+| 1 | `Get-Content tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md` | Bảng pha final | Bảng pha trong tệp số đo §1 | Pass |
+| 2 | Cùng lệnh: `Get-Content tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md` | Có ms mỗi khung | §1: 48,5 ms một tiến trình; 24 ms mỗi khung trong lần dựng | Pass |
+| 3 | `python <scratch>\segment_test.py` | In `identical: True`, kích thước, thời gian | §2: `identical: true`, 300/300 khung ở ba cảnh | Pass |
+| 4 | `Select-String -Path Tasks/epics/EPIC-033_vidkit-per-beat-build/README.md -Pattern "Cổng"` | Có dòng kết luận | README epic, mục Notes | Pass |
 
 - **Independent review:** Not required (số đo, không mã).
 
 ## Notes (written when done)
+- Số đo: [2026-12_final-render-and-segment-cache.md](../../../../tools/vidkit/docs/benchmarks/2026-12_final-render-and-segment-cache.md). Cổng D-188 §3.6: **không đạt** ở điều kiện tiết kiệm (ước lượng 38 đến 45 %, ngưỡng 50 %); ba điều kiện còn lại đạt.
+- Khác với bước 4 của kế hoạch: đoạn thử lấy khung **vẽ thật** từ ba cảnh thay vì giải mã từ MP4 đã nén (khung nén làm sai kích thước đệm); thêm một phép đo đường dùng đệm (giải mã rồi mã hóa).
