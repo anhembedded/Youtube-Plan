@@ -2,7 +2,7 @@
 
 **Scope:** Project (`tools/vidkit`, thực thi ở [TASK-021](../../Tasks/backlog/TASK-021_vidkit-mkv-subtitle-implementation.md))
 **Date:** 2026-11-29
-**Status:** Proposed — chờ rà độc lập (D-070) trước khi thực thi
+**Status:** Accepted
 **Decided by:** Trợ lý, trong phạm vi [D-185](D-185_mkv-master-and-format-specific-subtitles.md) đã được owner duyệt.
 
 | Label | Meaning |
@@ -28,7 +28,10 @@ Chính sách ở [WORKFLOW08](../Documentary-System/common/workflows/P3_producti
 | `ProbeFactsChecker`, `FfprobeProbe`, `FfmpegInfoProbe` | Cỡ, fps, độ dài, một hình, một tiếng | Không thấy container và track phụ đề |
 | `StandardMakeCommand` → `to_review_options` | Không truyền SRT cho bước rà | Không có dòng kiểm phụ đề |
 | `JsonBuildManifest.write` | Không ghi cách giao phụ đề | Không có bằng chứng phạm vi QC |
-| Ngoài vidkit: `check_docs.py` mục 7d, `prepublish.py` | Chỉ tìm `final/*.mp4`, `build/*.mp4` | Bỏ sót bản `.mkv` |
+| Ngoài vidkit: `check_docs.py` mục 7d, 7e (cấm bản dựng cuối trong Git) và phép kiểm bảng tư liệu; `prepublish.py` | Chỉ tìm `final/*.mp4`, `build/*.mp4` | Bỏ sót bản `.mkv`; `final/*.mkv` lọt vào Git không bị chặn |
+| `review-video` `probe.py`, `rubric.md` | `TE-9` đòi `moov` đầu tệp; `TE-7` đọc `stream.duration` | Mọi MKV bị FLAG ở `TE-9`, `TE-7` đạt rỗng |
+| `project/impl/cli.py`, `demos/fx/demo_vfx_showcase.py`, `QUALITY_GATES_QG0_TO_QG8.md`, README của P3, `docs/SPEC.md` (VK-59, VK-85), `docs/CONTRACTS.md` | Ghi `.mp4`, `+faststart` | Chữ lệch chính sách |
+| Nơi dựng `FileProjectChecker` (`video-check`, `video-next`, `video-make`) | Không truyền chính sách giao | Checker phải tự có chính sách mặc định |
 
 ✅ Phép thử ngày 2026-11-29, ffmpeg 9.0.2 trên Windows, tệp tổng hợp 2 giây:
 
@@ -38,6 +41,7 @@ Chính sách ở [WORKFLOW08](../Documentary-System/common/workflows/P3_producti
 | Remux sao chép track, tiếng mới, `-shortest` | Mất cue thứ hai | Không dùng `-shortest`; đọc SRT mới, dùng `-t` |
 | Cue đã cắt, ghép mới và remux với tiếng 3 s | 2,023 s cả hai (dung sai một khung ở 30 fps: 0,033 s) | Giữ phép kiểm độ dài hiện có |
 | `-default_mode passthrough`, `-disposition:s:0 0` hoặc `default` | ffprobe đọc đúng 0 và 1 | Ghi rõ hai cờ này |
+| Độ dài container MKV so luồng hình (video 2 s) | 2,023 s so 2,000 s; từ khoảng 47 fps vượt một khung (rà 2026-11-29) | Đo độ dài theo luồng hình |
 | `-default_mode infer` | Track bị đặt default=1 | Không dựa vào mặc định của muxer |
 | `language=vie`, tiêu đề và chữ có dấu | ffprobe đọc đúng; trích SRT ra giữ nguyên dấu | Kiểm bằng probe và trích track |
 
@@ -47,7 +51,7 @@ Chính sách ở [WORKFLOW08](../Documentary-System/common/workflows/P3_producti
 | :--- | :--- | :--- | :--- |
 | A. Ghép track ngay trong lệnh mã hóa | Một lần ghi tệp; không đổi hợp đồng `Encoder` | Mỗi clip cảnh cần một encoder riêng | Phép thử §1 |
 | B. Mã hóa như cũ rồi remux thêm track | Ít sửa bộ mã hóa | Hai lần ghi, có tệp dở dang | Mã `FfmpegRemuxer` |
-| C. Khai `format` trong `project.json` | Rõ chữ | Trùng với `composition`, có thể mâu thuẫn | 20 dự án đều 1080×1920 hoặc 1920×1080 (đếm 2026-11-29) |
+| C. Khai `format` trong `project.json` | Rõ chữ | Trùng với `composition`, có thể mâu thuẫn | 24 dự án trong Git không khung vuông: 13 dọc 1080×1920, 10 ngang 1920×1080, 1 mẫu 540×960 (đếm 2026-11-29) |
 
 ## 3. Decision
 
@@ -55,14 +59,16 @@ Chính sách ở [WORKFLOW08](../Documentary-System/common/workflows/P3_producti
 
 | Quy tắc | Nội dung |
 | :--- | :--- |
-| Định dạng | `width > height`: Long. `height > width`: Short. Bằng nhau: lỗi khi dựng |
-| Không lời | `project.json` thêm `"delivery": {"speech": false}` (mặc định `true`). Khi `false`: không in, không track, không SRT giao, ghi `N/A — no speech`; `inputs.subtitles` vẫn dùng làm khung thời gian |
+| Định dạng | `width > height`: Long. `height > width`: Short. Bằng nhau: lỗi `PROJECT-DELIVERY` ở `video-check` và lỗi ở mọi lệnh dựng cảnh (kể cả `bench --override-size` vuông) |
+| Không lời | `project.json` thêm `"delivery": {"speech": false}` (mặc định `true`, không phải bool là lỗi). Khi `false`: không in, không track, xóa SRT giao cũ cùng suffix, ghi `N/A — no speech`; `inputs.subtitles` vẫn là khung thời gian |
 | In lên hình | Short theo khóa cảnh `subtitles`; Long không bao giờ in. Chữ nguồn, ngày, nhãn minh họa giữ nguyên |
-| Track | Một track SubRip UTF-8. `en` → `eng`, "English"; `vi` → `vie`, "Tiếng Việt"; ngôn ngữ khác: lỗi. Long `default`, Short `0`; không bao giờ `forced`. Short vẫn có đủ cue kể cả cảnh tắt in |
-| SRT giao | `<name><suffix>.srt`: bỏ cue bắt đầu sau khi video hết, cắt cue cuối theo độ dài, giữ ngắt dòng; cùng nội dung với track |
-| Clip cảnh | Cue giao thoa với đoạn, cắt và dời về 0; đoạn không có cue thì không track và báo rõ |
+| Track | Một track SubRip UTF-8. `en` → `eng`, "English"; `vi` → `vie`, "Tiếng Việt"; ngôn ngữ khác: lỗi khi có lời. Long `default`, Short `0`; không bao giờ `forced`. Short vẫn đủ cue kể cả cảnh tắt in |
+| Cue giao | Sắp theo giờ bắt đầu; bỏ cue ngoài đoạn; kẹp mọi cue vào đoạn rồi dời về 0; bỏ cue dài 0 ms; cắt khoảng trắng và dòng rỗng; giữ ngắt dòng. Chữ chứa `<`, `{\`, `\N`, `\n`, `\h` là lỗi (ffmpeg sẽ đổi chữ). Bản có lời mà không còn cue: lỗi |
+| Tên SRT giao | Short `<name><suffix>_CC_youtube.srt` (trình phát không tự nạp thành lớp chữ thứ hai, theo WORKFLOW08 bước đổi tên); Long `<name><suffix>.srt`. Ghi vào tệp tạm, chỉ đổi tên sau khi mux xong |
+| Clip cảnh | Cue của đoạn; không ghi SRT cạnh clip; đoạn không có cue thì 0 track và báo rõ |
 | Đầu ra | Mọi video của công cụ là `.mkv` (dựng, preview, draft, cảnh, demo, skeleton, benchmark); bỏ `+faststart`; codec và hồ sơ chất lượng không đổi |
-| `--audio-only` | Cần `.mkv` đã có. Mốc cue (ms) của track cũ phải trùng SRT mới, nếu không thì yêu cầu dựng lại; Short còn phải trùng chữ (chữ đã in vào hình); Long được thay chữ |
+| Độ dài | Cả hai probe lấy độ dài luồng hình (thẻ `DURATION`), thiếu thẻ mới lấy độ dài container. Dung sai một khung không đổi |
+| `--audio-only` | Cần `.mkv` và hồ sơ giao `<name><suffix>.delivery.json`. Hồ sơ giữ dấu vân tay: `speech`, in hay không, mốc cue (ms); nếu có in thì thêm cỡ, vị trí, kiểu từng cảnh và chữ. Khác dấu vân tay: từ chối, yêu cầu dựng lại; video, SRT giao, hồ sơ giao và manifest cũ giữ nguyên. Long được thay chữ |
 | Bản cũ | `.mp4` đã nghiệm thu giữ nguyên, không đổi tên |
 
 Kiểm sau dựng, tách khỏi kiểm giọng:
@@ -71,11 +77,12 @@ Kiểm sau dựng, tách khỏi kiểm giọng:
 | :--- | :--- | :--- |
 | DL-1 | Container thực là Matroska | PASS / FLAG |
 | DL-2 | Số track, `subrip`, ngôn ngữ, default, forced đúng định dạng; không lời: 0 track | PASS / FLAG |
-| DL-3 | Track trích ra trùng SRT giao (mốc và chữ) | PASS / FLAG |
-| DL-4 | Mở bằng trình phát: Long tắt và bật được; Short không hiện chữ đôi, chữ in đọc được | REVIEW |
-| VO-1 | Giọng và bản trộn so với kịch bản đã duyệt: công cụ không kiểm; không có ASR được duyệt | REVIEW (không lời: INFO N/A) |
+| DL-3 | Track trích ra trùng cue giao (mốc ms và chữ) | PASS / FLAG; không lời: INFO |
+| DL-4 | Trình phát: Long khung sạch khi tắt, bật lại được; Short không chữ đôi, chữ in đọc được, đúng vùng an toàn | REVIEW; không lời: INFO |
+| DL-5 | Chữ phụ đề so kịch bản, mốc so giọng thật, dấu tiếng Việt hiển thị đúng | REVIEW; không lời: INFO |
+| VO-1 | Giọng và bản trộn so kịch bản đã duyệt: công cụ không kiểm; không có ASR được duyệt | REVIEW; không lời: INFO |
 
-Manifest (schema 1, chỉ thêm khóa) ghi `output.container`, `output.subtitle` (`speech`, `burned`, `default`, `language`, `srt_sha256_12`). DL-3 so SRT với track, **không** chứng minh giọng đọc đúng; VO-1 chỉ đóng bằng bản ghi nghe của người rà (take, hash, người rà, sai lệch, kết luận).
+`video-build` chạy DL-1 đến DL-3 và thoát mã 1 khi có FLAG. `video-make` và `video-review --project` ghi đủ sáu dòng; `video-review` không `--project` chỉ ghi DL-1. Manifest (schema 1, chỉ thêm khóa) ghi `output.container` và `output.subtitle` (`speech`, `burned`, `default`, `language`, `srt_file`, `srt_sha256_12`). DL-3 **không** chứng minh giọng đọc đúng; VO-1 chỉ đóng bằng bản ghi nghe của người rà (take, hash, người rà, sai lệch, kết luận).
 
 ## 3a. Kiểm điều kiện quyết định của trợ lý
 
@@ -90,10 +97,10 @@ Manifest (schema 1, chỉ thêm khóa) ghi `output.container`, `output.subtitle`
 
 ## 4. Consequences
 
-Hợp đồng thực thi ở TASK-021. Video Long dựng mới sẽ khác hình so với bản cũ (không còn chữ in). Nền tảng có nhận MKV và hiển thị track hay không chưa được kiểm: phải xác minh ở bước đăng, bản dẫn xuất là việc riêng.
+Hợp đồng thực thi ở TASK-021. `probe.py`, `rubric.md`, `check_docs.py`, `prepublish.py` đổi cùng lượt. Video Long dựng mới sẽ khác hình so với bản cũ (không còn chữ in). Nền tảng có nhận MKV và hiển thị track hay không chưa được kiểm: phải xác minh ở bước đăng, bản dẫn xuất là việc riêng.
 
 ## 5. Open questions
 
 | ID | Question | Blocks | Asked on |
 | :--- | :--- | :--- | :--- |
-| — | Không có câu hỏi mở chặn thiết kế | — | — |
+| — | Không còn câu hỏi mở; ba giá trị mới đã được owner duyệt (Q-042, [D-187](D-187_vidkit-delivery-value-types-allowlist.md)) | — | — |

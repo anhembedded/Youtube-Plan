@@ -57,6 +57,8 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-031](epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | Storyboard không cần giọng; ảnh phương án bằng `--scenes` | ✅ Done (2026-11-29; 4/4) | D-180, `VK-101` |
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 | [EPIC-032](epics/EPIC-032_ced01-layered-production-method/README.md) | Phương pháp sản xuất CED-01: master frame → layers → motion/sound → MP4, kiểm định trước khi mở rộng | ✅ Done (2026-11-29; `10/10` · `CONDITIONAL PASS`) | `68.0 s` slice `B05–B06` đạt (`0` `FLAG`); **HOLD** khóa `CED-01 v1.0` & toàn tập đến khi xong `S03` (sau `429`) & `HG-2` |
+| [EPIC-033](epics/EPIC-033_vidkit-per-beat-build/README.md) | Mỗi beat một thư mục có `preview.png`; sửa beat nào thì lần dựng sau chỉ vẽ lại beat đó | 🔵 Planned (0/8, A, B Ready) | EPIC-033A: đo bản final, quyết cổng D-188 §3.6 |
+| [EPIC-033](epics/EPIC-033_vidkit-per-beat-build/README.md) | Mỗi beat một thư mục có `preview.png`; sửa beat nào thì lần dựng sau chỉ vẽ lại beat đó | 🔵 Planned (0/8, A, B Ready) | EPIC-033A: đo bản final, quyết cổng D-187 §3.6 |
 
 ## Standalone tasks
 
@@ -81,5 +83,5 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-017](backlog/TASK-017_layer5-scriptwriting-refinement.md) | Ba lượt viết theo giọng ngách, khớp bản lời và bàn giao timing theo tình trạng đo thực. | P1 | ✅ Done (2026-11-27) |
 | [TASK-018](backlog/TASK-018_layer6-visual-and-sonic-craft.md) | Dùng mạch hình và âm theo ý đồ ngách, xác minh tài sản, preview và bàn giao. | P1 | ✅ Done (2026-11-27) |
 | [TASK-019](backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) | Kiểm định Pilot `CED-01` (`Cinematic Editorial 2D`, `16:9 @ 24 fps`, §14) trên *Who Controlled the Village?* (`long/vi/05_SCRIPT.md` `B05–B06`). | P1 | 🟡 In progress (`4/5` mẫu + `68s` + `MT-1/2` đạt; `S03` chờ `429`) |
-| [TASK-020](backlog/TASK-020_mkv-and-format-subtitle-output.md) | Thiết kế MKV/mux phụ đề: Long không burn-in, Short có; kiểm audio độc lập | P1 | 🟡 In progress — chờ rà độc lập |
-| [TASK-021](backlog/TASK-021_vidkit-mkv-subtitle-implementation.md) | Cài đặt D-186: mọi đầu ra `.mkv` có track phụ đề, Long không in chữ, kiểm DL và VO | P1 | 🔵 Backlog — Draft |
+| [TASK-020](backlog/TASK-020_mkv-and-format-subtitle-output.md) | Thiết kế D-186 và hợp đồng TASK-021 đạt rà độc lập lần 3; chưa cài đặt mã | P1 | ✅ Done (2026-11-29) |
+| [TASK-021](backlog/TASK-021_vidkit-mkv-subtitle-implementation.md) | Cài đặt D-186: mọi đầu ra `.mkv` có track phụ đề, Long không in chữ, kiểm DL và VO | P1 | 🔵 Backlog — Ready |
