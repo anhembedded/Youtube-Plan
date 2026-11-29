@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — một cổng, một mô hình, một cài đặt gọi ffmpeg theo mẫu `FfmpegEncoder`.
-**Readiness:** Blocked — chờ cổng §3.6 của [EPIC-033A](EPIC-033A_measure-final-render-and-segment-cache.md) đạt và owner duyệt `render.Segment` (Q-043).
+**Readiness:** Blocked — chờ cổng §3.6 của [EPIC-033A](EPIC-033A_measure-final-render-and-segment-cache.md) đạt; owner đã duyệt `render.Segment` (Q-043, SRC-527).
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟡 — đọc sai số khung làm hình lệch tiếng; test bắt buộc đếm khung.
 **Size:** M
 **Epic:** [EPIC-033](../README.md)
 **Gate:** Implement · Toolkit
-**Depends on:** EPIC-033A (cổng), Q-043, [D-188](../../../../Docs/Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) §3.2
+**Depends on:** EPIC-033A (cổng), Q-043 (đã duyệt, SRC-527), [D-188](../../../../Docs/Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) §3.2
 
 ---
 

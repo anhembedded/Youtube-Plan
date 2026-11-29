@@ -81,7 +81,7 @@ Không có đệm (lần đầu hay `--no-frame-cache`) thì video ra như hiệ
 Phần 2 chỉ làm khi task đo (EPIC-033A) cho thấy, trên `VP-022_en --quality final` với đệm chuyển động đã ấm: **thời gian vẽ khung ≥ 60 s**; **ước lượng tiết kiệm khi sửa một beat ≥ 50 % pha vẽ khung và mã hóa**; **đệm cả video ≤ 25 GiB**; ffmpeg có `libx264rgb` và đọc lại đúng byte, đúng số khung. Không đạt thì dừng sau phần 1, ghi số đo và báo owner.
 
 ### 3.7 Danh sách ngoại lệ `VK-49`
-Lớp dữ liệu mới: `render.Segment`. ❓ Cần owner (Q-043). Thêm trường vào `SplitOptions`, `StoryboardOptions`, `BuildOptions`, `BuiltVideo` không cần mục mới.
+Lớp dữ liệu mới: `render.Segment`. 🟢 Owner đã duyệt ngày 2026-11-29: *"Duyệt Q-043"* ([SRC-527](../README.md#7-source-register)). Thêm trường vào `SplitOptions`, `StoryboardOptions`, `BuildOptions`, `BuiltVideo` không cần mục mới.
 
 ## 3a. Phạm vi và hoàn tác
 Mọi tính năng là tùy chọn hoặc tắt được (`--no-frame-cache`); xóa `build/frame_cache/` là về như cũ. Không thêm gói (ffmpeg đã có `libx264rgb` trong bản dựng thường của ffmpeg; task A kiểm).

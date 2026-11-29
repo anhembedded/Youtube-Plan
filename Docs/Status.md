@@ -12,13 +12,12 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | AMN-8 kênh tiếng Việt `Đọc Cổ Vật` ([D-172](Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md)): tạo tài khoản YouTube/Facebook/TikTok, xác minh trực tiếp handle `@doccovat`, chọn 1 video hiện vật châu Á xuất bản thử để đo `KPI-7` & nghe kiểm giọng `Trung` | Chọn 1 bản VI sẵn (`VP-015` Hoàng hậu Trịnh Thị Ngọc Trúc, `VP-020` Bộ bàn đèn Đông Dương, hoặc `VP-006` Cuộn Nam tuần) và kiểm tra chính sách `Q-036` | Tạo kênh `@doccovat` trước khi đăng công khai; thử bản sẵn để đo `KPI-7` ngay | 2026-11-28 |
 | AMN-8 tách kênh tiếng Việt ([PRO-010](../Tasks/proposal/PRO-010.md)) | A giữ nguyên; B đo trước rồi quyết; C tách ngay | B | 2026-11-28 |
-| `vidkit` Q-043: thêm `render.Segment` vào ngoại lệ `VK-49` cho [EPIC-033](../Tasks/epics/EPIC-033_vidkit-per-beat-build/README.md) | Duyệt; hoặc dùng tuple thường (mất kiểu) | Duyệt | 2026-11-29 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (`EPIC-023B` mở `QG-3` / `HG-1`))
-- Việc chờ owner: 7 (§1).
+- Việc chờ owner: 6 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -89,7 +88,6 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-034 | (AMN-13 Channel-vi) Đã chọn tên `Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam` (`@HoSoBangTranh`) & mô tả chuyên biệt Chiến tranh Việt Nam; còn chờ Owner chốt phương án bản đồ (`OPT-A/B/C` từ `EPIC-020`), tạo kênh YouTube VI thật và chọn quy tắc bật nhãn `Altered content` | The owner | Open |
 | Q-036 | (AMN-8) Nếu có kênh YouTube tiếng Việt riêng dùng chung hình với `Objects of Asia`, chính sách nội dung dùng lại và kiếm tiền của YouTube xử lý ra sao ([PRO-010](../Tasks/proposal/PRO-010.md) `CR-4`) | Trợ lý đọc trang chính thức; owner quyết | Open |
 | Q-037 | (`vidkit`) 23 mục FX-01 có `focus` ở `VP-012_en`, `VP-013_en` không có tác dụng: bỏ khóa khỏi hai tệp, hay làm FX-01 đẩy về điểm đó (đổi hình đã duyệt)? ([D-178](Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §5) | The owner | Open |
-| Q-043 | (`vidkit`) Thêm `render.Segment` (lớp dữ liệu đông cứng) vào danh sách ngoại lệ `VK-49` ([D-188](Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) §3.7)? | The owner | Open |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).

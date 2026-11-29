@@ -28,7 +28,7 @@
 | [EPIC-033A](incomplete/EPIC-033A_measure-final-render-and-segment-cache.md) | Đo bản final và một đoạn đệm không suy hao; quyết cổng §3.6 (`Execution` · Reasoning: `Low`) | None | 🟢 | 🔵 Planned (`Ready`) |
 | [EPIC-033B](incomplete/EPIC-033B_per-beat-folders-and-previews.md) | Mỗi beat một thư mục, `preview.png`, `--only` (`Execution` · Reasoning: `Low`) | None | 🟢 | 🔵 Planned (`Ready`) |
 | [EPIC-033D](incomplete/EPIC-033D_beat-keys.md) | Khóa nội dung của từng beat (`Execution` · Reasoning: `Medium`) | A, C | 🔴 | 🔵 Planned (`Blocked`) |
-| [EPIC-033C](incomplete/EPIC-033C_lossless-segment-cache.md) | Đệm đoạn khung không suy hao (`Execution` · Reasoning: `Medium`) | A, Q-043 | 🟡 | 🔵 Planned (`Blocked`) |
+| [EPIC-033C](incomplete/EPIC-033C_lossless-segment-cache.md) | Đệm đoạn khung không suy hao (`Execution` · Reasoning: `Medium`) | A | 🟡 | 🔵 Planned (`Blocked`) |
 | [EPIC-033E](incomplete/EPIC-033E_review-b-to-d.md) | Rà độc lập `D-070` cho B, C, D (`Review` · Reasoning: `Medium`) | B, C, D | 🟡 | 🔵 Planned (`Blocked`) |
 | [EPIC-033F](incomplete/EPIC-033F_cached-segment-renderer.md) | Bộ dựng dùng đệm, một nhóm tiến trình (`Execution` · Reasoning: `Medium`) | E | 🟡 | 🔵 Planned (`Blocked`) |
 | [EPIC-033G](incomplete/EPIC-033G_video-build-uses-frame-cache.md) | `video-build` dùng đệm; đo thật trên `VP-022_en` (`Execution` · Reasoning: `Medium`) | F | 🟡 | 🔵 Planned (`Blocked`) |
@@ -46,3 +46,4 @@ Nối MP4 theo beat; đổi thư mục tài liệu 05 đến 10 của quy trình
 
 ## Notes (newest first)
 - **2026-11-29** — Lập epic theo lời owner (SRC-526); D-188 rà vòng 1 (FAIL, 4 lỗi chặn), đã sửa trước khi chia task.
+- **2026-11-29** — Owner duyệt Q-043 (SRC-527); `EPIC-033C` chỉ còn chờ cổng của A.
