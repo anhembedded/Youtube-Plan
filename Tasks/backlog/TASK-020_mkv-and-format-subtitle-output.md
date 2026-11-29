@@ -52,11 +52,11 @@ Thiết kế và contract thực thi cho tools/vidkit; cập nhật SPEC/CONTRAC
 
 | Nhóm | Phát hiện | Đã sửa ở |
 | :--- | :--- | :--- |
-| Chặn (3) | Giá trị mới cần owner duyệt; chữ ký còn bỏ ngỏ; phạm vi thiếu tệp | Q-041; TASK-021 §1.4, §4.2 |
+| Chặn (3) | Giá trị mới cần owner duyệt; chữ ký còn bỏ ngỏ; phạm vi thiếu tệp | D-187; TASK-021 §1.4, §4.2 |
 | Lớn (7) | Độ dài MKV từ khoảng 47 fps; `probe.py` bị sót; ca `--audio-only`; ca biên cue; thiếu ca kiểm; lệnh kiểm không chạy được; thiếu dòng kiểm và quy tắc tên SRT | D-186 §1, §3; TASK-021 §4.2, §6 |
 | Nhỏ (8) | Chữ `.mp4` còn lại, số dự án sai, thẻ màu, lệnh kiểm dự án, khung cuối, clip cảnh | D-186; TASK-021 |
 
 Người rà chưa kiểm: trình phát thật, ffmpeg trên CI, mã hóa phần cứng, trọn bộ test.
 
 ## Resume
-Kết quả đã kiểm: rà lần 1 không đạt; [D-186](../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md) và [TASK-021](TASK-021_vidkit-mkv-subtitle-implementation.md) đã sửa, bản sửa chưa được rà. Còn thiếu: ba tiêu chí. Vướng: rà lại (D-070) và Q-041. Việc kế tiếp: rà lại; đạt thì đóng TASK-020, đặt D-186 Accepted, mở TASK-021. Chưa có mã MKV nào được cài đặt.
+Kết quả đã kiểm: rà lần 1 không đạt; [D-186](../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md) và [TASK-021](TASK-021_vidkit-mkv-subtitle-implementation.md) đã sửa, bản sửa chưa được rà. Còn thiếu: ba tiêu chí. Vướng: rà lại (D-070). Việc kế tiếp: rà lại; đạt thì đóng TASK-020, đặt D-186 Accepted, mở TASK-021. Chưa có mã MKV nào được cài đặt.

@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — cách làm đã khóa, nhưng đụng nhiều lệnh và test.
-**Readiness:** Blocked — chờ Q-041 và rà lại D-186.
+**Readiness:** Blocked — chờ rà lại D-186.
 **Priority:** P1
 **Board:** Cài đặt D-186: mọi đầu ra `.mkv` có track phụ đề, Long không in chữ, kiểm DL và VO
 **Source:** Owner yêu cầu MKV và phụ đề (D-185, 2026-11-29); thiết kế ở TASK-020.
@@ -39,7 +39,7 @@ Công cụ còn ra `.mp4` và in phụ đề lên mọi định dạng. Hiện t
 ### 1.4 Scope
 - **In-scope:** tệp ở §4.2; `__init__.py` của `core`, `audio`, `media`, `qa`, `project` để xuất tên mới; `tools/vidkit/tests/`; `tools/vidkit/docs/`.
 - **Out-of-scope:** bản dẫn xuất cho nền tảng không nhận MKV; ASR; đổi tên hay dựng lại video đã nghiệm thu; Remotion (chữ `subtitle` ở đó là tiêu đề đồ họa); script dựng riêng trong thư mục từng video.
-- **Invariants to preserve:** codec, hồ sơ chất lượng, âm lượng, dung sai độ dài không đổi; khung hình Short giống từng điểm ảnh, golden không đổi; chữ ký `Encoder.encode`, `Renderer.render`, `CommandBuilder.build`, `FactsChecker.check` không đổi; tham số mới của hàm khởi tạo có mặc định; mỗi tệp tối đa 400 dòng, mỗi hàm tối đa 40 dòng; hành vi mới là lớp `abc.ABC` ở `contracts/` và lớp cài ở `impl/`; `models/` chỉ thêm ba giá trị của Q-041 vào `DATA_ALLOWLIST`; `qa` chỉ import `core`, `scene`; import qua gốc mô-đun, chỉ `project` ghép adapter; lớp và hàm công khai có docstring kèm ví dụ chạy được; `final/*.mp4` cũ vẫn hợp lệ.
+- **Invariants to preserve:** codec, hồ sơ chất lượng, âm lượng, dung sai độ dài không đổi; khung hình Short giống từng điểm ảnh, golden không đổi; chữ ký `Encoder.encode`, `Renderer.render`, `CommandBuilder.build`, `FactsChecker.check` không đổi; tham số mới của hàm khởi tạo có mặc định; mỗi tệp tối đa 400 dòng, mỗi hàm tối đa 40 dòng; hành vi mới là lớp `abc.ABC` ở `contracts/` và lớp cài ở `impl/`; `models/` chỉ thêm ba giá trị của D-187 vào `DATA_ALLOWLIST`; `qa` chỉ import `core`, `scene`; import qua gốc mô-đun, chỉ `project` ghép adapter; lớp và hàm công khai có docstring kèm ví dụ chạy được; `final/*.mp4` cũ vẫn hợp lệ.
 
 ## 2. Evaluation criteria (CR-1, CR-2...)
 
@@ -67,7 +67,7 @@ Công cụ còn ra `.mp4` và in phụ đề lên mọi định dạng. Hiện t
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
 | 1 | `docs/SPEC.md`, `docs/CONTRACTS.md` | Thêm `VK-102` (đóng gói, track, cue), `VK-103` (in theo định dạng, `--audio-only`), `VK-104` (DL, VO, manifest), số đã dùng thì lấy kế tiếp; sửa chữ `.mp4`, `+faststart` ở VK-59, VK-85 và CONTRACTS | SPEC khớp D-186 |
-| 2 | `core/models/types.py`; `tests/module/architecture/test_classes.py` `DATA_ALLOWLIST` | Giá trị `SubtitleTrack(path, language, title, default)`, `SubtitleStreamFacts(codec, language, default, forced)`, `DeliveryPlan(speech, burned, track_default, language, title)`; `MediaFacts` thêm `container: str = ""`, `subtitles: tuple = ()`; ghi ba tên kèm Q-041 | Test kiến trúc xanh |
+| 2 | `core/models/types.py`; `tests/module/architecture/test_classes.py` `DATA_ALLOWLIST` | Giá trị `SubtitleTrack(path, language, title, default)`, `SubtitleStreamFacts(codec, language, default, forced)`, `DeliveryPlan(speech, burned, track_default, language, title)`; `MediaFacts` thêm `container: str = ""`, `subtitles: tuple = ()`; ghi ba tên kèm D-187 | Test kiến trúc xanh |
 | 3 | `project/contracts/delivery.py` `DeliveryPolicy`; `project/impl/composition_delivery_policy.py` | `plan(project) -> DeliveryPlan`, `srt_name(name, suffix, plan) -> str`; `VidkitError` có `fix` cho khung vuông, ngôn ngữ lạ khi có lời | Đúng D-186 |
 | 4 | `project/models/video_project.py`, `project/impl/json_project_loader.py`, `file_project_checker.py` | `VideoProject.speech: bool = True` (trường cuối); đọc `delivery.speech`, không phải bool là lỗi; checker nhận `policy=None`, thêm lỗi `PROJECT-DELIVERY` | `video-check` báo lỗi |
 | 5 | `audio/contracts/speech.py` `CueClipper`, `SubtitleWriter.write`; `audio/impl/delivery_cue_clipper.py`, `srt_writer.py` | `clip(cues, start, length) -> list[Cue]` theo dòng "Cue giao" của D-186 (lỗi `AudioError`); `write(cues, path, keep_lines=False)` | `video-subtitles` ghi như cũ |
@@ -125,4 +125,4 @@ Ca kiểm bắt buộc (mỗi test ghi `VK-102`, `VK-103` hoặc `VK-104` trong 
 - **Independent review:** Pending fresh reviewer context (D-070).
 
 ## Resume
-Chưa bắt đầu. Vướng: Q-041 (owner) và rà lại D-186 cùng bản hợp đồng đã sửa. Cả hai đạt thì đối chiếu §1.3 với `main` rồi đặt `Ready`.
+Chưa bắt đầu. Vướng: rà lại D-186 cùng bản hợp đồng đã sửa (Q-042 đã đóng, [D-187](../../Docs/Decisions/D-187_vidkit-delivery-value-types-allowlist.md)). Đạt thì đối chiếu §1.3 với `main` rồi đặt `Ready`.

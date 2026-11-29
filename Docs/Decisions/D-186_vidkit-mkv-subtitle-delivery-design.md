@@ -2,7 +2,7 @@
 
 **Scope:** Project (`tools/vidkit`, thực thi ở [TASK-021](../../Tasks/backlog/TASK-021_vidkit-mkv-subtitle-implementation.md))
 **Date:** 2026-11-29
-**Status:** Proposed — rà độc lập lần 1 (2026-11-29) không đạt, đã sửa; chờ rà lại và Q-041
+**Status:** Proposed — rà độc lập lần 1 (2026-11-29) không đạt, đã sửa; chờ rà lại
 **Decided by:** Trợ lý, trong phạm vi [D-185](D-185_mkv-master-and-format-specific-subtitles.md) đã được owner duyệt.
 
 | Label | Meaning |
@@ -102,4 +102,4 @@ Hợp đồng thực thi ở TASK-021. `probe.py`, `rubric.md`, `check_docs.py`,
 
 | ID | Question | Blocks | Asked on |
 | :--- | :--- | :--- | :--- |
-| Q-041 | Cho thêm ba giá trị bất biến `core.SubtitleTrack`, `core.SubtitleStreamFacts`, `core.DeliveryPlan` vào danh sách lớp không cần lớp trừu tượng (`DATA_ALLOWLIST`, D-072)? Khuyến nghị: đồng ý | TASK-021 | 2026-11-29 |
+| — | Không còn câu hỏi mở; ba giá trị mới đã được owner duyệt (Q-042, [D-187](D-187_vidkit-delivery-value-types-allowlist.md)) | — | — |
