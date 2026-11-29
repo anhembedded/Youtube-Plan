@@ -1,6 +1,6 @@
 # 04 — Đánh Giá Nghiệm Thu `SPIKE-01` (11 Tiêu Chí), Chi Phí Thực Đo & Đề Xuất Kiến Trúc
 
-- **Thuộc task:** [EPIC-027E](../../../../../Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/incomplete/EPIC-027E_evaluate-spike-and-godot-comparison.md) (`🟡 In progress` — Chờ Owner chấm trực tiếp sau khi xem `.mp4` & chọn nhánh quyết định)
+- **Thuộc task:** [EPIC-027E](../../../../../Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/completed/EPIC-027E_evaluate-spike-and-godot-comparison.md) (`✅ Done` — Owner đã chốt **`OPT-A`** tại [D-175](../../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md))
 - **Ngày tổng hợp số đo:** `2026-11-29`
 - **Vật phẩm kiểm chứng:** [spike-01-village-in-motion.mp4](produce/VP-901_vi/build/spike-01-village-in-motion.mp4) (`30.00 s`, `1920×1080`, `24 fps`, `11.38 MiB`, git-ignored trong `build/`) · 6 khung trích kiểm mắt: [out/render_frames/](out/render_frames/frame_03s.png) (`03, 10, 14, 18, 25, 29 s`) · Mã nguồn Remotion: [`VillageMotionSpike.tsx`](../../../../../tools/vidkit/remotion/src/components/VillageMotionSpike.tsx) (`372` dòng).
 
@@ -46,3 +46,9 @@
 | **`OPT-A`** **Chốt Hybrid `vidkit` + Remotion cho Pilot `AMN-13 VI`, bỏ qua Godot ở v1** | Khóa Decision Record (`D-nnn`): (1) `AMN-13 VI` dùng quy trình *Master Scene First* + cầu nối `VK-91` Remotion; (2) chỉ dựng Remotion cho **cảnh khí quyển / xe / toàn cảnh / nhân vật trung-xa (`30–90s/tập`)**, phần giải thích/tư liệu giữ `vidkit` (`FX-01/02/19/24..29`); (3) chưa tích hợp Godot cho tới khi gặp nhu cầu nhân vật diễn cận bắt buộc xương 2D | Tận dụng 100% code vừa kiểm chứng; không thêm dependency mới hay học lại pipeline; tốc độ dựng cả tập `8–10 phút` giữ dưới ngưỡng ngân sách `C3` | Không có xương nhân vật `Skeleton2D` mượt hoặc đổ bóng `PointLight2D` thật trên từng vách tre | **Khuyến nghị chọn (`OPT-A`)** nếu xem `spike-01-village-in-motion.mp4` thấy chuyển động & không khí đã đủ sức thuyết phục khán giả lịch sử |
 | **`OPT-B`** **Mở nhánh đối chứng `Godot` trên đúng cảnh `8–20s`** | Tải/cài **Godot 4 headless CLI**, dựng lại **đúng phân đoạn `SC-2` (`8–20s`)** với cùng `14` PNG + `Skeleton2D` cho nhân vật nữ + đèn `PointLight2D` rồi xuất PNG vào `vidkit` để so A/B trực tiếp | Có bằng chứng đối chứng thực nghiệm 1-1 cho chuyện *walk cycle* mượt và ánh sáng động | Tốn thêm `1` tool mới + thời gian dựng cảnh mẫu trên Godot (`~1–2 ngày`) trước khi qua Pilot thật của kênh | Chọn nếu sau khi xem `.mp4`, bạn thấy chuyển động 4 dáng đi ở `8–20s` hoặc ánh sáng `20–30s` **chưa đủ mượt** |
 | **`OPT-C`** **Giữ tranh tĩnh có camera/FX nhẹ, chưa dùng Motion Comic nhiều lớp** | Dừng hướng tách 14 lớp nhân vật/xe cho tập dài; quay về tranh minh họa *Ligne-Claire* + camera pan/zoom (`FX-01/02`) + VFX phủ mờ (`FX-17/25`) | Chi phí tạo asset thấp nhất (`1` ảnh/cảnh thay vì `10–15` lớp tách Alpha) | Bỏ mất chiều sâu điện ảnh đặc trưng của *Hồ Sơ Bằng Tranh* | Chỉ chọn nếu bạn thấy công tách/gen nhiều lớp vượt quá quỹ thời gian hàng tuần (`C3`) |
+
+---
+
+## 4. Phê duyệt của Owner (`2026-11-29`)
+
+- **Kết quả chốt:** Owner đã duyệt nhánh đối chứng **`OPT-B`** trước để kiểm chứng `Godot 4.7.2` (`05_GODOT_COMPARISON_8_20S.md`), sau đó chốt quyết định cuối là **`OPT-A`** (*"Vậy làm OPT-A thui, OPT-C nó rủi ro quá"*) → ghi nhận chính thức tại [D-175](../../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md).

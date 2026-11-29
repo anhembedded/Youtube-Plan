@@ -1,6 +1,6 @@
 # 05 — Đối Chứng Thực Nghiệm 1-1: Remotion vs. Godot `4.7.2` trên Cảnh `SC-2` (`8–20s`)
 
-- **Thuộc task:** [EPIC-027E](../../../../../Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/incomplete/EPIC-027E_evaluate-spike-and-godot-comparison.md) (nhánh `OPT-B` do Owner phê duyệt ngày `2026-11-29`)
+- **Thuộc task:** [EPIC-027E](../../../../../Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/completed/EPIC-027E_evaluate-spike-and-godot-comparison.md) (`✅ Done` — đối chứng `OPT-B` & chốt **`OPT-1` / `OPT-A`** tại [D-175](../../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md))
 - **Độ dài đối chứng:** Đúng phân đoạn `SC-2` (`8.0s → 20.0s`, `12.00 s` = `288 khung` @ `1920×1080`, `24 fps`) dùng cùng bộ ảnh nền/xe/cây/tiền cảnh (`VA-01..14`) và cùng công thức quỹ đạo camera/xe/gió.
 - **Vật phẩm đối chứng:**
   - Clip Godot cục bộ (git-ignored trong `godot_bench/build/`): `godot_sc2_8_20s.mp4` (`13.40 MiB`) · Mã nguồn Godot: [`godot_bench/Main.gd`](godot_bench/Main.gd) & [`build_godot_rig_parts.py`](godot_bench/scripts/build_godot_rig_parts.py)

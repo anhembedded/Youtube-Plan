@@ -1,7 +1,7 @@
 # EPIC-027 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (`EPIC-027A..D` Done; `EPIC-027E` In progress — chờ Owner xem `.mp4` & chốt `OPT-A/B/C`)
+- **Status:** ✅ Done (`2026-11-29` — hoàn tất 5/5 task con `EPIC-027A..E`, chốt `D-175`)
 - **Target completion:** None — no deadline (Clarify §5.1)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -24,7 +24,7 @@ gantt
 
     section Phase 2 Code and Evaluation
     EPIC-027D Remotion 30s spike and audio   :done,    d, after m1, 1d
-    EPIC-027E Criteria eval and Godot option :active,  e, after d, 2d
+    EPIC-027E Criteria eval and Godot option :done,    e, after d, 1d
     Framework Decision Gate                  :milestone, m2, after e, 0d
 ```
 
@@ -38,7 +38,7 @@ gantt
 | [EPIC-027B](completed/EPIC-027B_generate-and-normalize-spike-assets.md) | Hoàn thiện bộ asset `RGBA` animation-ready & chuẩn hóa Python | `main` | 🔴 | ✅ Done | 2026-11-29 |
 | [EPIC-027C](completed/EPIC-027C_static-composite-and-owner-gate.md) | Ghép cảnh tĩnh `0–30s` & trình Owner duyệt đồng bộ thị giác | `main` | 🟡 | ✅ Done | 2026-11-29 |
 | [EPIC-027D](completed/EPIC-027D_program-remotion-spike-and-vidkit-render.md) | Lập trình Remotion `30s` `SPIKE-01` & xuất phim qua `vidkit` | `main` | 🔴 | ✅ Done | 2026-11-29 |
-| [EPIC-027E](incomplete/EPIC-027E_evaluate-spike-and-godot-comparison.md) | Chấm 11 tiêu chí, đối chứng Godot (nếu cần) & Decision Record | `main` | 🟡 | 🟡 In progress | — |
+| [EPIC-027E](completed/EPIC-027E_evaluate-spike-and-godot-comparison.md) | Chấm 11 tiêu chí, đối chứng Godot (`v1` + `v2`) & Decision Record `D-175` | `main` | 🟡 | ✅ Done | 2026-11-29 |
 
 ---
 
@@ -46,6 +46,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-29 | `EPIC-027E` | ✅ Done: hoàn tất đối chứng Godot `4.7.2` `8–20s` (`v1` + `v2` rig 8 mảnh, `.avi` `23.89s`), Owner chốt **`OPT-A`** tại [D-175](../../../Docs/Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md), đóng toàn epic `EPIC-027`. |
 | 2026-11-29 | `EPIC-027E` | 🟡 In progress: hoàn tất `04_SPIKE_EVALUATION.md` với đủ số đo thực & 3 phương án `OPT-A/B/C`; dừng chờ Owner xem `spike-01-village-in-motion.mp4` (`Tier C`). |
 | 2026-11-29 | `EPIC-027D` | ✅ Done: cài `VillageMotionSpike.tsx` (`1.0.0`), dựng `VP-901_vi` (`30.00 s`, `1920×1080`, `24 fps`, `11.38 MiB`, `162.32 s` `h264_nvenc`), `video-review` / `typecheck` / `run_tests.py` PASS, mở khóa `EPIC-027E` `Ready`. |
 | 2026-11-29 | `EPIC-027C` | ✅ Done: Owner duyệt `"OK"` 3 khung ghép tĩnh `static_01..03*.png`, mở khóa `EPIC-027D` `Ready`. |
