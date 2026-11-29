@@ -17,12 +17,13 @@ gantt
     todayMarker off
     section Scope
     Owner selects scope :milestone, done, scope, 2026-11-29, 0d
+    Technical preview produced :milestone, done, preview, 2026-11-29, 0d
     section Audit and design
     EPIC-032A Audit :done, a, 2026-11-29, 1d
     EPIC-032B Integrity and profile :done, b, 2026-11-29, 1d
-    Owner policy Q-040 :milestone, policy, after b, 0d
-    EPIC-032C Asset method and playbook :c, after policy, 1d
-    EPIC-032D Scene contract :d, after c, 1d
+    Owner policy Q-040 :milestone, done, policy, after b, 0d
+    EPIC-032C Asset method and playbook :active, c, 2026-11-29, 1d
+    EPIC-032D Scene contract :active, d, 2026-11-29, 1d
     Design exit :milestone, p1, after d, 0d
     section One scene proof
     EPIC-032E Minimal capabilities :e, after p1, 1d
@@ -44,9 +45,9 @@ gantt
 | [EPIC-032B](completed/EPIC-032B_visual-integrity-and-profile-design.md) | Thiết kế phân loại minh họa và ràng buộc profile nhất quán | `main` — project documents/toolkit; no PR | 🔴 | ✅ Done (2026-11-29) |
 | [EPIC-032C](incomplete/EPIC-032C_asset-method-and-playbook-design.md) | Phương pháp làm asset và playbook có thao tác, QA và fallback | `main` — project documents/toolkit; no PR | 🟡 | 🟡 In progress / Ready |
 | [EPIC-032D](incomplete/EPIC-032D_asset-scene-contract-design.md) | Contract từ shot và layer plan đến cấu hình dựng hiện có | `main` — project documents/toolkit; no PR | 🔴 | 🟡 In progress / Ready |
-| [EPIC-032E](incomplete/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh | `main` — project documents/toolkit; no PR | 🔴 | 🔵 Planned / Draft |
-| [EPIC-032F](incomplete/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh | `wip/amn13` — production artifacts | 🔴 | 🔵 Planned / Draft |
-| [EPIC-032G](incomplete/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm | `wip/amn13` — production artifacts | 🟡 | 🔵 Planned / Draft |
+| [EPIC-032E](incomplete/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh | `main` — project documents/toolkit; no PR | 🔴 | Native capability sample có bằng chứng; chưa đóng / Draft |
+| [EPIC-032F](incomplete/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh | `wip/amn13` — production artifacts | 🔴 | Preview built; needs fixes / Blocked |
+| [EPIC-032G](incomplete/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm | `wip/amn13` — production artifacts | 🟡 | Static review có; motion/audio pending / Draft |
 | [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử | `main` — project documents/toolkit; no PR | 🔴 | 🔵 Planned / Draft |
 | [EPIC-032I](incomplete/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây | `wip/amn13` — production artifacts | 🔴 | 🔵 Planned / Draft |
 | [EPIC-032J](incomplete/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ | `wip/amn13` — production artifacts | 🟡 | 🔵 Planned / Draft |
@@ -57,6 +58,7 @@ Commits/push chưa được yêu cầu trong lượt lập kế hoạch này. Kh
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-29 | VP-025_vi | Sample native 12s/24fps/288frames đã commit và push wip/amn13; review ba khung/config, chưa đạt final QC. |
 | 2026-11-29 | D-182 / A / B | Scope accepted; audit và thiết kế được review độc lập Pass, Q-040 còn mở. |
 | 2026-11-29 | Review kế hoạch | Kiểm riêng và Mermaid pass; review độc lập không còn finding. Guard toàn repo còn lỗi ngoài scope, ghi ở README §7. |
 | 2026-11-29 | Scaffold | Tạo kế hoạch và 10 child Draft để Owner duyệt; chưa thực thi. |

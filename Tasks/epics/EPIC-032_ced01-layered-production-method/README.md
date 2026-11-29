@@ -38,9 +38,9 @@
 | [EPIC-032B](completed/EPIC-032B_visual-integrity-and-profile-design.md) | Thiết kế phân loại minh họa và ràng buộc profile nhất quán (`Design` · Reasoning: `High` · Size: `M`) | A | 🔴 | ✅ Done (2026-11-29) |
 | [EPIC-032C](incomplete/EPIC-032C_asset-method-and-playbook-design.md) | Phương pháp làm asset và playbook có thao tác, QA và fallback (`Design` · Reasoning: `High` · Size: `L`) | A, B | 🟡 | 🟡 In progress (`Ready`) |
 | [EPIC-032D](incomplete/EPIC-032D_asset-scene-contract-design.md) | Contract từ shot và layer plan đến cấu hình dựng hiện có (`Design` · Reasoning: `High` · Size: `M`) | B, C | 🔴 | 🟡 In progress (`Ready`) |
-| [EPIC-032E](incomplete/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh (`Execution` · Reasoning: `Medium` · Size: `M`) | D | 🔴 | 🔵 Planned (`Draft`) |
-| [EPIC-032F](incomplete/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh (`Execution` · Reasoning: `High` · Size: `M`) | B, C, D, E | 🔴 | 🔵 Planned (`Draft`) |
-| [EPIC-032G](incomplete/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm (`Review` · Reasoning: `High` · Size: `S`) | F | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-032E](incomplete/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh (`Execution` · Reasoning: `Medium` · Size: `M`) | D | 🔴 | Có bằng chứng native capability; chưa đóng task (`Draft`) |
+| [EPIC-032F](incomplete/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh (`Execution` · Reasoning: `High` · Size: `M`) | B, C, D, E | 🔴 | Preview đã dựng; chờ sửa và nghiệm thu (`Blocked`) |
+| [EPIC-032G](incomplete/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm (`Review` · Reasoning: `High` · Size: `S`) | F | 🟡 | Đã review khung/config; còn motion/audio (`Draft`) |
 | [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử (`Execution` · Reasoning: `Medium` · Size: `L`) | B, C, D, G | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-032I](incomplete/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây (`Execution` · Reasoning: `High` · Size: `L`) | G, H; prerequisites TASK-019 | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-032J](incomplete/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ (`Review` · Reasoning: `High` · Size: `M`) | I | 🟡 | 🔵 Planned (`Draft`) |
@@ -82,6 +82,8 @@ Toàn tập, rollout, engine mới, paid plan mới, publish và sửa việc d�
 - Máy này python3 là alias Microsoft Store không chạy được; dùng python cho cùng các script. Chưa commit/push, chưa thực thi bất kỳ task con nào.
 
 ## Notes (newest first)
+- **2026-11-29** — Đã commit/push kế hoạch `03e87499`, tiếp tục bằng chứng `db10ce46` trên main; worktree cập nhật và có sample VP-025_vi 12 giây (`cd838257`), review độc lập `57d39cea`. Hai plane native có bằng chứng; F/G chưa nghiệm thu, còn resolution/disclosure/motion/audio.
+
 - **2026-11-29** — D-182 duyệt OPT-B; A audit và B thiết kế đã review độc lập Pass. Nguồn SRC-524, Q-040 chờ chọn T8/profile/fps trước áp dụng.
 
 - **2026-11-29** — Soạn kế hoạch để Owner xem trước; 10 child Draft, chưa có execution, generation hoặc render; PRO-012/Q-039 còn pending.

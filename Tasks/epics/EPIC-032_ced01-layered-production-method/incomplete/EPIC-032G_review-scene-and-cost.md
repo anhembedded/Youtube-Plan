@@ -1,6 +1,6 @@
 # EPIC-032G — Scene thử có review độc lập và verdict về cách làm
 
-**Status:** 🔵 Backlog
+**Status:** 🔵 Backlog — đã review độc lập ba khung/config; còn review toàn chuyển động và âm thanh
 **Task type:** Review
 **Reasoning demand:** High — cần tổng hợp các ràng buộc, craft và bằng chứng chưa khóa.
 **Readiness:** Draft — PRO-012 OPT-B đã duyệt (D-182); chờ đầu vào upstream và khóa contract trước thực thi.
@@ -37,7 +37,7 @@ Danh sách input cụ thể, version và symbol nguồn được bổ sung từ 
 ### 1.4 Scope
 - **In-scope:** Reviewer đọc brief, master, composite, cấu hình và MP4 trong ngữ cảnh mới; xem toàn bộ chuyển động và audio, kiểm evidence/alpha/overscan/occlusion/texture; đối chiếu nhật ký thao tác/chi phí. Phân lỗi asset, design, execution; trả đúng nơi sửa.
 - **Out-of-scope:** Phần việc của task khác; toàn tập, rollout, công cụ mới, chi phí mới hoặc xuất bản.
-- **Invariants to preserve:** 8 tầng, 5 role, storyboard 10 trường và parser; cấm T7/skeletal; giữ AMN-13 EN thuần tư liệu; chưa coi T8 được duyệt; paid voice/final build sau HG-2. Mỗi file dưới 50 MiB; production AMN-13 trong worktree wip/amn13, không merge trước toàn tập trừ Owner yêu cầu. Không sửa thay đổi đang dở của công việc khác.
+- **Invariants to preserve:** 8 tầng, 5 role, storyboard 10 trường và parser; cấm T7/skeletal; giữ AMN-13 EN thuần tư liệu; T8 được duyệt theo D-183; chưa coi sản phẩm đã nghiệm thu; paid voice/final build sau HG-2. Mỗi file dưới 50 MiB; production AMN-13 trong worktree wip/amn13, không merge trước toàn tập trừ Owner yêu cầu. Không sửa thay đổi đang dở của công việc khác.
 
 ## 2. Evaluation criteria
 | ID | Criterion | Target & Measurement | Addresses |
@@ -79,7 +79,8 @@ Báo cáo review cạnh scene preview trong video folder; cập nhật task/trac
 - **Independent review:** Pending fresh reviewer context; không được tác giả tự ký. Task Review phải có người kiểm độc lập tác giả sản phẩm.
 
 ## Resume
-- **Last verified:** Chỉ tạo hợp đồng nháp ngày 2026-11-29, chưa thực hiện task.
-- **Unchecked criteria:** Cả hai AC.
-- **Blocker:** PRO-012 đã duyệt; chờ upstream F.
-- **Next action:** Trong phạm vi đã được Owner duyệt, khóa input/solution/verification cho task sắp mở; không thực thi từ bản Draft.
+- **Last verified (2026-11-29):** Có VP-025_vi trong `wip/amn13`, commit sản phẩm `cd838257`, review record `57d39cea`. MP4 sample 12.0 giây, 1920×1080, 24 fps, 288 khung, có audio. Hai FX-02/camera riêng; foreground RGBA transparent. Build mất 57.24 giây; không sửa core hoặc tạo engine mới.
+- **Evidence:** `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/preview/ced01-scene/` trên `wip/amn13`: MP4, master, clean plate, foreground, manifest, probe, frame 0/6/11.9 và README review độc lập. Cấu hình thực ở `produce/VP-025_vi/scenes.json`.
+- **Unchecked criteria:** Không đổi dấu AC thành đạt chỉ từ sample. Chưa review liên tục motion/audio, chưa khóa hoàn toàn handoff/contract và master fidelity. Native 1672×941 có upscale ở output; chưa đạt final-resolution acceptance.
+- **Blocker / defects:** Disclosure không hiện ở frame0, mờ ở 11.9s do fade; cần sửa/kiểm thời gian đọc rõ. Native resolution và full motion/audio review còn mở. Không gọi final QC Pass.
+- **Next action:** D hoàn thiện contract từ cấu hình thực; F xử lý disclosure/native resolution và xem toàn clip; G review độc lập motion/audio rồi mới quyết định đóng các tiêu chí. Giữ sản phẩm ở wip/amn13, không merge bản dở về main.
