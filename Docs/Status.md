@@ -12,13 +12,12 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
 | AMN-8 kênh tiếng Việt `Đọc Cổ Vật` ([D-172](Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md)): tạo tài khoản YouTube/Facebook/TikTok, xác minh trực tiếp handle `@doccovat`, chọn 1 video hiện vật châu Á xuất bản thử để đo `KPI-7` & nghe kiểm giọng `Trung` | Chọn 1 bản VI sẵn (`VP-015` Hoàng hậu Trịnh Thị Ngọc Trúc, `VP-020` Bộ bàn đèn Đông Dương, hoặc `VP-006` Cuộn Nam tuần) và kiểm tra chính sách `Q-036` | Tạo kênh `@doccovat` trước khi đăng công khai; thử bản sẵn để đo `KPI-7` ngay | 2026-11-28 |
 | AMN-8 tách kênh tiếng Việt ([PRO-010](../Tasks/proposal/PRO-010.md)) | A giữ nguyên; B đo trước rồi quyết; C tách ngay | B | 2026-11-28 |
-| `vidkit` Q-038: thêm 4 lớp dữ liệu vào ngoại lệ `VK-49` cho [EPIC-029](../Tasks/epics/EPIC-029_vidkit-scene-file-authoring/README.md), [EPIC-031](../Tasks/epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | Duyệt; hoặc gộp tùy chọn thành tham số thường (mã dài hơn, lệch mẫu lệnh hiện có) | Duyệt | 2026-11-29 |
 | Ảnh chụp thông số kênh YouTube, để kiểm theo [Discover thông số](Niches/AMN-8_Museum-Object-Stories/Research/YouTube-Channel-Settings.md) (EPIC-006C tiêu chí 4) | Gửi ảnh chụp; hoặc bỏ qua bước kiểm | Gửi ảnh chụp: thiết lập sai (ví dụ "made for kids") khó sửa sau khi đăng | 2026-11-05 |
 
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (`EPIC-023B` mở `QG-3` / `HG-1`))
-- Việc chờ owner: 7 (§1).
+- Việc chờ owner: 6 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -89,7 +88,6 @@ Nguồn: [Docs/README.md §5](README.md#5-open-question-register).
 | Q-034 | (AMN-13 Channel-vi) Đã chọn tên `Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam` (`@HoSoBangTranh`) & mô tả chuyên biệt Chiến tranh Việt Nam; còn chờ Owner chốt phương án bản đồ (`OPT-A/B/C` từ `EPIC-020`), tạo kênh YouTube VI thật và chọn quy tắc bật nhãn `Altered content` | The owner | Open |
 | Q-036 | (AMN-8) Nếu có kênh YouTube tiếng Việt riêng dùng chung hình với `Objects of Asia`, chính sách nội dung dùng lại và kiếm tiền của YouTube xử lý ra sao ([PRO-010](../Tasks/proposal/PRO-010.md) `CR-4`) | Trợ lý đọc trang chính thức; owner quyết | Open |
 | Q-037 | (`vidkit`) 23 mục FX-01 có `focus` ở `VP-012_en`, `VP-013_en` không có tác dụng: bỏ khóa khỏi hai tệp, hay làm FX-01 đẩy về điểm đó (đổi hình đã duyệt)? ([D-178](Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §5) | The owner | Open |
-| Q-038 | (`vidkit`) Thêm `project.KeySpec`, `project.DescribeOptions`, `project.SplitOptions`, `project.StoryboardOptions` (lớp dữ liệu đông cứng) vào danh sách ngoại lệ `VK-49` (D-072)? ([D-178](Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §3.6, [D-180](Decisions/D-180_vidkit-storyboard-with-estimated-timing.md)) | The owner | Open |
 
 ## 6. Epic
 Nguồn: [Bảng công việc](../Tasks/README.md).
@@ -123,7 +121,7 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-026](../Tasks/epics/EPIC-026_vidkit-qc-and-handoff/README.md) | QC theo ngách, chỉ dẫn bàn giao và bảo toàn bản dựng tốt trong Vidkit | 🔵 Planned (0/6, A Ready) | EPIC-026A chốt hợp đồng trạng thái và bằng chứng QC |
 | [EPIC-027](../Tasks/epics/EPIC-027_motion-comic-spike-village-in-motion/README.md) | Technical & Artistic Spike Motion Comic lập trình bằng code (`SPIKE-01 — A Village in Motion`, `AMN-13 VI`) | ✅ Done (2026-11-29; `5/5` task con `A–E` xong) | Chốt mô hình Hybrid `vidkit` + Remotion (`VK-91`) tại [D-175](Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md), chưa gắn Godot vào lõi `vidkit` |
 | [EPIC-028](../Tasks/epics/EPIC-028_vidkit-ci-and-open-points/README.md) | CI của `main` xanh lại; đóng điểm còn mở của EPIC-024, EPIC-025 | 🔵 Planned (0/6, A, B, C, E, F Ready) | EPIC-028A: sửa 11 liên kết hỏng, `numpy` không bắt buộc |
-| [EPIC-029](../Tasks/epics/EPIC-029_vidkit-scene-file-authoring/README.md) | AI viết `scenes.json` chắc tay: danh mục khóa, giản đồ JSON, `video-describe`, mỗi cảnh một tệp | 🔵 Planned (0/8) | Owner duyệt Q-038, rồi EPIC-029A |
+| [EPIC-029](../Tasks/epics/EPIC-029_vidkit-scene-file-authoring/README.md) | AI viết `scenes.json` chắc tay: danh mục khóa, giản đồ JSON, `video-describe`, mỗi cảnh một tệp | 🔵 Planned (0/8, A Ready) | EPIC-029A: danh mục khóa cốt lõi |
 | [EPIC-030](../Tasks/epics/EPIC-030_vidkit-json-output/README.md) | AI đọc kết quả mọi lệnh `vidkit` bằng JSON (`--json`) | 🔵 Planned (0/4, A Ready) | EPIC-030A: khung JSON |
 | [EPIC-031](../Tasks/epics/EPIC-031_vidkit-storyboard-without-voice/README.md) | Storyboard không cần giọng; ảnh phương án bằng `--scenes` | 🔵 Planned (0/4, A Ready) | EPIC-031A: thời gian ước lượng |
 | [EPIC-009](../Tasks/epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |

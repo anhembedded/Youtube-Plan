@@ -26,7 +26,7 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-031A](incomplete/EPIC-031A_estimated-timing-and-silent-audio.md) | Thời gian ước lượng, âm thanh im, số trong `pacing` (`Execution` · Reasoning: `Medium`) | None | 🟡 | 🔵 Planned (`Ready`) |
-| [EPIC-031B](incomplete/EPIC-031B_storyboard-command-and-sheet.md) | Lệnh `video-storyboard` và tờ khung (`Execution` · Reasoning: `Medium`) | A, Q-038 | 🟢 | 🔵 Planned (`Blocked`) |
+| [EPIC-031B](incomplete/EPIC-031B_storyboard-command-and-sheet.md) | Lệnh `video-storyboard` và tờ khung (`Execution` · Reasoning: `Medium`) | A | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-031C](incomplete/EPIC-031C_scenes-override-and-guide.md) | `--scenes` cho `video-frame`, `video-storyboard`; hướng dẫn bước 3 và 7 (`Execution` · Reasoning: `Low`) | B | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-031D](incomplete/EPIC-031D_review-a-to-c.md) | Rà độc lập `D-070` cho A, B, C (`Review` · Reasoning: `Medium`) | A, B, C | 🟡 | 🔵 Planned (`Blocked`) |
 
@@ -41,3 +41,4 @@ Chỉnh tốc độ ước lượng theo giọng thật (cần số đo của ow
 
 ## Notes (newest first)
 - **2026-11-29** — Lập epic; thiết kế D-180 rà vòng 1 (FAIL, một lỗi chặn: vẫn chạy lên lịch âm thanh), đã sửa trước khi chia task.
+- **2026-11-29** — Owner duyệt Q-038 (SRC-522).

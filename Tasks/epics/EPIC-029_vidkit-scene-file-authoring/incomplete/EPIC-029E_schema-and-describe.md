@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — hai bộ sinh theo luật đã viết; một lệnh theo mẫu lệnh có sẵn.
-**Readiness:** Blocked — chờ [EPIC-029D](EPIC-029D_review-a-to-c.md) (danh mục đã rà) và owner duyệt `project.DescribeOptions` (Q-038).
+**Readiness:** Blocked — chờ [EPIC-029D](EPIC-029D_review-a-to-c.md) (danh mục đã rà); owner đã duyệt `project.DescribeOptions` (Q-038, SRC-522).
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟢
 **Size:** M
 **Epic:** [EPIC-029](../README.md)
 **Gate:** Implement · Toolkit
-**Depends on:** EPIC-029C, EPIC-029D; Q-038; [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §3.3
+**Depends on:** EPIC-029C, EPIC-029D; Q-038 (đã duyệt); [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §3.3
 
 ---
 
@@ -72,7 +72,7 @@ D-178 §3.3. AI và trình soạn thảo cần giản đồ để kiểm kiểu 
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** một dự án thật không hợp giản đồ ở bước 6 vì một dạng giá trị hợp lệ mà giản đồ chưa có: sửa `kind_schema` cho nhận dạng đó (không sửa dự án), ghi vào Notes. Một câu hướng dẫn của bảng cũ không có chỗ trong `doc` (quá dài): chuyển thành gạch đầu dòng ở §4.
-- **Stop conditions:** owner chưa duyệt Q-038; cần thêm gói.
+- **Stop conditions:** cần thêm gói.
 
 ## 5. Output
 | File or place | Change |

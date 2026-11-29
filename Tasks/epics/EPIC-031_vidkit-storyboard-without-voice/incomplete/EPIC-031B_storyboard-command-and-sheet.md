@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — một lệnh và một bộ vẽ tờ theo mô tả.
-**Readiness:** Blocked — chờ [EPIC-031A](EPIC-031A_estimated-timing-and-silent-audio.md) và owner duyệt `project.StoryboardOptions` (Q-038).
+**Readiness:** Blocked — chờ [EPIC-031A](EPIC-031A_estimated-timing-and-silent-audio.md); owner đã duyệt `project.StoryboardOptions` (Q-038, SRC-522).
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟢 — lệnh mới, không đụng đường dựng cũ.
 **Size:** M
 **Epic:** [EPIC-031](../README.md)
 **Gate:** Implement · Toolkit
-**Depends on:** EPIC-031A; Q-038; [D-180](../../../../Docs/Decisions/D-180_vidkit-storyboard-with-estimated-timing.md) §3.2
+**Depends on:** EPIC-031A; Q-038 (đã duyệt); [D-180](../../../../Docs/Decisions/D-180_vidkit-storyboard-with-estimated-timing.md) §3.2
 
 ---
 
@@ -69,7 +69,7 @@ D-180 §3.2. Cổng storyboard của owner (D-119) cần một khung mỗi cản
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** dự án mẫu không có tệp tiếng động để xóa: bỏ bước xóa đó, giữ phần còn lại.
-- **Stop conditions:** owner chưa duyệt Q-038; lệnh cần ghi vào thư mục ngoài `build/`.
+- **Stop conditions:** lệnh cần ghi vào thư mục ngoài `build/`.
 
 ## 5. Output
 | File or place | Change |

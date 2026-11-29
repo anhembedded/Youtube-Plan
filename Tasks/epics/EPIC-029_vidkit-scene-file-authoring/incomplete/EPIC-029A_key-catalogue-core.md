@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — chép dữ liệu từ mã và USAGE vào bảng có sẵn khuôn; phải đọc đúng mặc định.
-**Readiness:** Blocked — chờ owner duyệt thêm `project.KeySpec` vào danh sách ngoại lệ `VK-49` (Q-038).
+**Readiness:** Ready — DoR-1..7 đủ; owner đã duyệt `project.KeySpec` (Q-038, SRC-522).
 **Source:** Owner, 2026-11-29 (xem [Origin của epic](../README.md)).
 **Risk:** 🟡 — sai `kind` hay `default` làm bộ kiểm báo sai; test ở EPIC-029C bắt lại.
 **Size:** M
 **Epic:** [EPIC-029](../README.md)
 **Gate:** Implement · Toolkit
-**Depends on:** [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §3.1; Q-038
+**Depends on:** [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) §3.1; Q-038 (đã duyệt, SRC-522)
 
 ---
 
@@ -71,7 +71,7 @@ Xem [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-a
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** một khóa có nhiều dạng giá trị trong mã: `kind="any"` và ghi các dạng trong `doc`. `default` khác nhau giữa bộ đọc và nhà máy lớp: ghi giá trị mà nhà máy lớp thực sự dùng và ghi vào Notes.
-- **Stop conditions:** owner chưa duyệt Q-038; tệp sẽ quá 400 dòng (báo Planner để tách).
+- **Stop conditions:** tệp sẽ quá 400 dòng (báo Planner để tách).
 
 ## 5. Output
 | File or place | Change |
@@ -83,7 +83,8 @@ Xem [D-178](../../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-a
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1, 2 | `python -m unittest tests.module.project.test_scene_keys -v` (trong `tools/vidkit`) | 4 OK | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_scene_keys -v` (trong `tools/vidkit`) | 4 OK | Not done | Not done |
+| 2 | `python -m unittest tests.module.project.test_scene_keys -v` (trong `tools/vidkit`) | `test_fx01_has_no_focus_key` OK | Not done | Not done |
 | 3 | `python run_tests.py` | unit, module, integration OK | Not done | Not done |
 
 - **Independent review:** Pending — [EPIC-029D](EPIC-029D_review-a-to-c.md).

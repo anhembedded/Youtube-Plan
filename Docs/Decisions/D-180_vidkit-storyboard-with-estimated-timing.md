@@ -3,7 +3,7 @@
 **Scope:** [EPIC-031](../../Tasks/epics/EPIC-031_vidkit-storyboard-without-voice/README.md)
 **Date:** 2026-11-29
 **Status:** Accepted
-**Decided by:** Trợ lý, trong phạm vi bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md) và cổng storyboard [D-119](D-119_vidkit-storyboard-preview-gate-before-full-render.md). Lớp `project.StoryboardOptions` thêm vào danh sách ngoại lệ `VK-49` cần owner duyệt (Q-038).
+**Decided by:** Trợ lý, trong phạm vi bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md) và cổng storyboard [D-119](D-119_vidkit-storyboard-preview-gate-before-full-render.md). Lớp `project.StoryboardOptions` thêm vào danh sách ngoại lệ `VK-49` cần owner duyệt (Q-038); owner đã duyệt (SRC-522).
 
 | Label | Meaning |
 | :--- | :--- |

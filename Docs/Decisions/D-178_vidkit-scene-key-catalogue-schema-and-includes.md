@@ -3,7 +3,7 @@
 **Scope:** [EPIC-029](../../Tasks/epics/EPIC-029_vidkit-scene-file-authoring/README.md)
 **Date:** 2026-11-29
 **Status:** Accepted
-**Decided by:** Trợ lý, trong phạm vi bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md). Riêng ba lớp dữ liệu mới thêm vào danh sách ngoại lệ `VK-49` (§3.6) cần owner duyệt (D-072, Q-038).
+**Decided by:** Trợ lý, trong phạm vi bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md). Riêng ba lớp dữ liệu mới thêm vào danh sách ngoại lệ `VK-49` (§3.6) cần owner duyệt (D-072, Q-038); owner đã duyệt (SRC-522).
 
 | Label | Meaning |
 | :--- | :--- |

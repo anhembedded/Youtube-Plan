@@ -52,6 +52,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-29 | Q-038 | Owner duyệt (SRC-522). |
 | 2026-11-29 | Scaffold | Thiết kế, rà thiết kế vòng 1 và sửa; chia 8 task. |
 
 ---
@@ -60,4 +61,4 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Owner duyệt Q-038 (ngoại lệ `VK-49`) | A, E, G | Owner | 🟡 Open |
+| Owner duyệt Q-038 (ngoại lệ `VK-49`) | A, E, G | Owner | ✅ Resolved (SRC-522) |
