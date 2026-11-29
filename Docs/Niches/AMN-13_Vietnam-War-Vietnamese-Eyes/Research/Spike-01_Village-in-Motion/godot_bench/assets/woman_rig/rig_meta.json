@@ -1,0 +1,110 @@
+{
+  "source": "VA-11_char_woman_walk_s01.png",
+  "canvas_size": [
+    269,
+    480
+  ],
+  "foot_bottom_y": 465,
+  "pivots_px": {
+    "hip": [
+      146,
+      255
+    ],
+    "torso_top": [
+      148,
+      102
+    ],
+    "head": [
+      148,
+      96
+    ],
+    "arm_front_shoulder": [
+      165,
+      134
+    ],
+    "arm_basket_shoulder": [
+      118,
+      132
+    ],
+    "leg_front_hip": [
+      154,
+      255
+    ],
+    "leg_front_knee": [
+      176,
+      344
+    ],
+    "leg_front_ankle": [
+      224,
+      434
+    ],
+    "leg_back_hip": [
+      134,
+      258
+    ],
+    "leg_back_knee": [
+      108,
+      348
+    ],
+    "leg_back_ankle": [
+      70,
+      440
+    ]
+  },
+  "parts": {
+    "head": {
+      "file": "head.png",
+      "bbox": [
+        85,
+        22,
+        209,
+        108
+      ]
+    },
+    "torso": {
+      "file": "torso.png",
+      "bbox": [
+        104,
+        92,
+        185,
+        264
+      ]
+    },
+    "arm_front": {
+      "file": "arm_front.png",
+      "bbox": [
+        156,
+        122,
+        246,
+        267
+      ]
+    },
+    "arm_basket": {
+      "file": "arm_basket.png",
+      "bbox": [
+        26,
+        115,
+        138,
+        368
+      ]
+    },
+    "leg_back": {
+      "file": "leg_back.png",
+      "bbox": [
+        32,
+        245,
+        154,
+        465
+      ]
+    },
+    "leg_front": {
+      "file": "leg_front.png",
+      "bbox": [
+        126,
+        245,
+        250,
+        466
+      ]
+    }
+  }
+}

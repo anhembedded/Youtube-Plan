@@ -236,3 +236,8 @@ tools/vidkit/examples/sample-video/**/build-manifest.json
 tools/vidkit/remotion/node_modules/
 tools/vidkit/remotion/.bundle_cache/
 tools/vidkit/cache/natural_earth/*.zip
+
+# Godot benchmark build & editor cache (EPIC-027E OPT-B)
+.godot/
+Docs/Niches/*/Research/*/godot_bench/.godot/
+Docs/Niches/*/Research/*/godot_bench/build/
