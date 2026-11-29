@@ -84,7 +84,9 @@ D-178 §1: tệp cảnh tới 7.221 dòng; đọc một cảnh là mở cả t�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–3 | `python -m unittest tests.module.project.test_scene_includes -v` (trong `tools/vidkit`) | 5 OK | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_scene_includes -v` (trong `tools/vidkit`) | 5 OK | Not done | Not done |
+| 2 | `python -m unittest tests.module.project.test_scene_includes -v` (trong `tools/vidkit`) | 5 OK | Not done | Not done |
+| 3 | `python -m unittest tests.module.project.test_scene_includes -v` (trong `tools/vidkit`) | 5 OK | Not done | Not done |
 | — | `python run_tests.py`; `python ../../.github/scripts/check_docs.py --diff` | OK; 0 phát hiện | Not done | Not done |
 
 - **Independent review:** Pending — [EPIC-029H](EPIC-029H_review-e-to-g.md).
