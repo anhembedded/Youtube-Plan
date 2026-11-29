@@ -33,3 +33,10 @@ Chưa có bản phát hành công khai hoặc số liệu người xem (đang ch
 - Probe không phát hiện chuỗi khung đen từ 0,1 s hoặc nhấp nháy trong cả hai tệp. Có một khung gần đen lúc vào bản đồ ở giây 24 của pilot. Nhãn minh họa mờ dần khoảng 0,3 s ở đầu và cuối cảnh do FX-19. Chưa chạy kiểm tra va chạm chữ theo từng khung hoặc xem trên điện thoại.
 - Pilot đo −14,7 LUFS và −1,9 dBTP. VI-2 báo giữ hình tại 64,0 s và 66,0 s, sau khi camera SC-5 dừng trên biểu đồ. Mẫu 16 giây đo −15,3 LUFS. TE-1 và TE-9 áp dụng mục tiêu khung dọc và cơ chế fast-start MP4 của probe.
 - Trước HG-2, cần nguồn ảnh native 1080p, Việt hóa đồ họa 77 → 27 ở SC-4, dời thẻ đang che chữ gốc ở SC-5 và kiểm lại nhãn qua điểm cắt.
+
+## Phúc kiểm pilot CED-01 (VP-025_vi, 2026-11-29)
+
+- [Pilot QC02, MKV](long/vi/preview/ced01-scene/CED01_pilot_optionC_68s_qc02.mkv), SHA-256 `890e2a773282`, 1.632 khung, 1920×1080 @ 24 fps, 68,021 s tính theo container. Lint 0 finding. Đã xem 77 khung lấy mẫu trên 7 contact sheet của tệp giao.
+- SC-1 và SC-2 hiện nhãn minh họa từ khung đầu đến sát điểm cắt. Không còn khung gần đen lúc vào SC-3 ở giây 24. SC-4 dùng đồ họa tiếng Việt, giữ nguyên số ấp bị tấn công và mốc tháng theo F-03. SC-5 dời thẻ lên khoảng trống bên phải và tách số báo cáo tháng 4 khỏi con số dự phóng tháng 7 theo F-02.
+- AU-1 −14,7 LUFS, AU-2 −1,9 dBTP. VI-1/2/3 đạt. Hai khoảng giữ hình ở giây 64 và 66 không còn bị VI-2 đánh dấu. MO-10 vẫn yêu cầu kiểm nhịp từ giây 44–50, khi giữ đồ họa và lời giải thích trên thẻ. Sẽ đánh giá nhịp cùng giọng dẫn. TE-1 và TE-9 dùng mục tiêu khung dọc và cơ chế fast-start MP4 của probe.
+- Phụ đề và kiểm khớp lời N/A vì pilot dùng nhạc thử. Chưa kiểm trên điện thoại. Nguồn ảnh SC-1 có bản gốc 1376×768 theo [ghi nhận sản xuất](long/vi/preview/ced01-scene/README.md). Đo tệp gốc SC-2 được 1024×576. Cả hai bản 2048×1152 dùng để thử parallax đều qua phóng ảnh và chưa đạt điều kiện ảnh gốc 1080p trước HG-2.

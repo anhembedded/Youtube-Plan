@@ -11,7 +11,7 @@
     "VA-03-FG": "VA-03v2_fg-fence.png",
     "VA-30": "VA-30_USArmy_CC22506_children-strategic-hamlet.jpg",
     "VA-35": "VA-35_PentagonPapers_IV-B-2_p46.jpg",
-    "VA-GFX02": "EP03_gfx02_attacks-77-27.png"
+    "VA-GFX02": "EP03_gfx02_attacks-77-27_vi.png"
   },
   "scenes": [
     { "include": "scenes/SC-1.json" },

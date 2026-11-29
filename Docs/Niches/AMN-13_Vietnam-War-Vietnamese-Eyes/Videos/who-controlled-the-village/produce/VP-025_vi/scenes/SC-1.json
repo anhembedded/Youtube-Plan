@@ -70,10 +70,7 @@
       "size": 24,
       "edge": 0.0,
       "panel": false,
-      "span": [
-        0,
-        "end"
-      ]
+      "span": [-0.3, 12.3]
     }
   ],
   "music": {

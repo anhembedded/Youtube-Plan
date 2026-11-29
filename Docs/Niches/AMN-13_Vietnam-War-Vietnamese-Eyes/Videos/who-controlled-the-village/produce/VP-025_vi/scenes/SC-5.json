@@ -8,7 +8,7 @@
       "ease": "smooth",
       "keys": [
         { "t": 0, "x": 850, "y": 1100, "w": 1600 },
-        { "t": 12, "x": 850, "y": 820, "w": 1350 },
+        { "t": 12, "x": 850, "y": 850, "w": 1400 },
         { "t": 18, "x": 850, "y": 820, "w": 1350 }
       ]
     }
@@ -23,14 +23,16 @@
     {
       "fx": "FX-07",
       "span": [1.5, 16.0],
-      "y": 0.72,
+      "y": 0.19,
       "size": 34,
-      "column": [0.54, 0.95],
-      "opacity": 0.92,
+      "column": [0.61, 0.95],
+      "opacity": 1.0,
       "panel": true,
       "lines": [
         { "text": "PENTAGON PAPERS · JCS 11/5/1963", "style": "accent" },
-        { "text": "~6.000 ấp (4/1963) → 8.500 (7/1963) · < 0,2% bị tràn ngập", "style": "body" }
+        { "text": "Tháng 4: khoảng 6.000 ấp đã xong", "style": "body" },
+        { "text": "Ngày 1/7: dự phóng 8.500 ấp", "style": "body" },
+        { "text": "Dưới 0,2% số ấp bị tràn ngập", "style": "body" }
       ]
     },
     {
@@ -43,7 +45,7 @@
       "size": 24,
       "edge": 0.0,
       "panel": false,
-      "span": [0, "end"]
+      "span": [-0.3, 18.3]
     }
   ],
   "sounds": [
