@@ -1,0 +1,14 @@
+SRC-523 — Owner cung cấp hai đề xuất về CED-01 và yêu cầu lập epic để duyệt trước
+Date: 2026-11-29
+Type: Owner-provided design proposals and planning instruction; not verified production evidence.
+
+Owner instruction (verbatim):
+“tui nghĩ bạn nên lập epic, bạn sẽ làm những gì, trình tui trước. và ở mức độ nào”
+
+Inputs supplied in this chat:
+1. Attachment a968b2e5-07cd-47f0-ba13-ff4f5b72ef08/Pasted text.txt: giữ kiến trúc 8 tầng, đề xuất T8, realization profile, layer contract, tích hợp workflow 03/06/07/08 và kiểm thử 60–90 giây.
+2. Attachment d682eff9-e4b1-4253-9611-0c57dc45c8b9/Pasted text.txt: bổ sung Master Frame–Driven Layered Production, visual development, asset decomposition, consistency/reuse, routes, motion recipes, playbook, thử một cảnh 10–15 giây rồi đoạn 60–90 giây.
+
+The attachments contain proposed methods, sample schemas and illustrative asset IDs; they do not prove renderer capabilities, actual costs, scene readiness, or approval of T8.
+This instruction authorizes preparing a reviewable epic. It does not approve execution, new spending, workflow changes or final film production.
+Durable planning synthesis: Tasks/proposal/PRO-012.md.

@@ -1,0 +1,104 @@
+SRC-524 — CED-01 repository audit baseline
+Date: 2026-11-29
+Kind: local primary code/document/asset evidence; read-only inspection, no new render or generation.
+Git HEAD: 071bb207d856f4c0717ed006217d9e0e7b49db85
+Baseline: HEAD plus uncommitted working tree; hashes below identify actual inspected contents. Other work is changing concurrently; refresh symbols before implementation.
+
+Source SHA256:
+.agents/skills/write-storyboard/scripts/check_stock.py 207326f9a1ffa8cfcb8d10521e30ee94a6a04bbf7281949a5df07358861c34f5
+.agents/skills/write-storyboard/scripts/comic_compositor.py 5f428f64f95cb6eff942c803bcfc28890de43b1a3c9001ef83f99a6fe03b8d9c
+.agents/skills/write-storyboard/scripts/craft_signals.py 7099d820d2e3ac5faddbef7426e7818d589b153eff6ae09ff6efbc20c2177e29
+.agents/skills/write-storyboard/scripts/storyboard_html.py 6005c3af5fcc942a9011a29aef38ace6ac243fab2f3e78adfd92e6079a72fa99
+.agents/skills/write-storyboard/scripts/war_room_glass.py 21469d64682996992718b775502212790f75b9645de63f17e7a5aae57058cd32
+Docs/Documentary-System/common/artifact-templates/02_SOURCE_DOSSIER.template.md 0578daea24bcf346c206131a9b9045c8c73ba71131e5c73d2d5c4aff20d7221f
+Docs/Documentary-System/common/artifact-templates/06_VISUAL_STORYBOARD.template.md e756519ab99fd7e058b5fd3a4753412417db85ffec4f2cfc01e5ffb1d0b00147
+Docs/Documentary-System/common/gates/QUALITY_GATES_QG0_TO_QG8.md 3868e8291e54e6c2ba1464dee5a313d44591856dd5eb2587223ef09899339528
+Docs/Documentary-System/common/guides/GUIDE_VISUAL_STORYTELLING.md b2c2127382e303290c96986c6ef124a1f73c76b97241993537ff22900b5bc393
+Docs/Documentary-System/common/workflows/P1_editorial-and-evidence/README.md 5498160be7962214ea8b53a1cdf17b9ddbaf9a3105f3650dc428c58dacecad96
+Docs/Documentary-System/common/workflows/P1_editorial-and-evidence/WORKFLOW_01_EDITORIAL_DIRECTION.md 6c0d8eb54501c4f4fcad0ddbbeeeb2e16eeab2e9c7b98c198a444a47ae92b1bd
+Docs/Documentary-System/common/workflows/P1_editorial-and-evidence/WORKFLOW_02_RESEARCH_AND_EVIDENCE.md b94ac4231481e294b4debec0ea43463dcbcf51b28c8b1a5962023966f6b9a8c8
+Docs/Documentary-System/common/workflows/P2_directing-and-creation/README.md 750a8e1b6b73d50cbb891938b619f6aa59fb96b3802ad9902415bc185619322f
+Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md 86b6c8dac9613975e5f90106f4cd1b9b9ccfd9cb4d18f2b5a73b3143f19534a1
+Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_04_STORY_ARCHITECTURE.md 103994d8c9be736cbbe7164f6fc0a8178dea47e9126a0d4f5803036173d98f76
+Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_05_SCRIPTWRITING.md cc29176f0ad914e51d363ce227f7aa21f7dfde049f8c25c1e56bef7dc590977e
+Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md b26882ac408e50a98fda7d37565d134258bf5a6819e7e0f53ceb4215cd003c58
+Docs/Documentary-System/common/workflows/P3_production-and-qc/README.md 89744cfe5564ad33ced8637266042f57d0db274cfc50dfefd26478e148b9480b
+Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_07_EDITORIAL_REVIEW.md 9fc57e1fa96eadfe6e89ca94d2f64fb2ef6c56dd68bec76f0ba2f940144e2f69
+Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md 64efe0dd566b204c619b2aadcc106eab102114a6a5f90964de486790f0e48df7
+tools/vidkit/remotion/src/components/VillageMotionSpike.tsx 62359662592a39ba0f8fcca1c8844a441049dec82e1e899112a278114c7b4945
+tools/vidkit/remotion/src/core/layoutMath.mjs 949598d6a0aa2cf0176632d9e50da91efdc531fe4cdb60f58e550f6e0d63a044
+tools/vidkit/remotion/src/core/schema.ts b785cac4e4cac486f713d5ef251a4fe9af07eea57c1a404da73c32a0189938e2
+tools/vidkit/remotion/src/Root.tsx dce6ffb47caea6cf51d9eec4529aa6a036dae5a366b0ca3dca97c50112359d52
+tools/vidkit/vidkit/project/impl/motion_bridge.py fdf20695560ca4d96c7e892fe3f0a09d5da2ecb87add211302511c2d3e290a08
+tools/vidkit/vidkit/project/impl/scene_file_reader.py 9c12261a7e5e1ebeed18267264a9448b69a6072980a7442e2e1c6b63e7b1dedf
+tools/vidkit/vidkit/project/impl/scene_key_checker.py 91cf07fb13c6e6aeffcb9047b260249cbe1a95e6009a804e341324a937f8986e
+tools/vidkit/vidkit/project/impl/scene_schema.py a9c5f9e4d3ed14fce5d1763c3ee88a996612af83f95534561544465ef6c56885
+tools/vidkit/vidkit/project/impl/video_cutout_cli.py c82e1614c6d838a30fd5dc15f05c6d5984c933e672b0451c7019540a2cbb6081
+tools/vidkit/vidkit/project/impl/video_storyboard_cli.py 3f256d20f72b75459e65f8637a0bb309e518d754cdc31ad5c756f9bdbe97c638
+tools/vidkit/vidkit/project/models/fx_keys_core.py d4786df8f634ca72d1fcc1bf4ebf822578a28bc1eb0ea9687b9ca4f201ebc690
+tools/vidkit/vidkit/project/models/fx_keys_rich.py 3df2bfb4e455f9107f77efd712b1380ff6dc6dc849e8199ded8809d445b18e65
+tools/vidkit/vidkit/project/models/scene_keys.py 8295aff194df28e883506bc977f8b41d40a675564fa94bb56090fbb29c6903ff
+
+Existing sample MP4 (not a CED-01 new pilot):
+Docs\Niches\AMN-13_Vietnam-War-Vietnamese-Eyes\Research\Spike-01_Village-in-Motion\produce\VP-901_vi\build\spike-01-village-in-motion.mp4
+bytes=11933676
+sha256=0294223f9accc199a012656a2bc19379a3c15efc6dbb08847b087c2ba0f36c75
+ffprobe exit=0
+{
+    "programs": [
+
+    ],
+    "stream_groups": [
+
+    ],
+    "streams": [
+        {
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "24/1"
+        },
+        {
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+        }
+    ],
+    "format": {
+        "duration": "30.000000"
+    }
+}
+
+
+Re-read normalized asset manifest / alpha channels:
+{"id": "bg_village_16x9", "file": "bg_village_16x9.png", "mode": "RGBA", "size": [1920, 1080], "alpha_extrema": [255, 255], "declared_alpha_verified": false}
+{"id": "prop_stilt_huts", "file": "prop_stilt_huts.png", "mode": "RGBA", "size": [1024, 443], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "char_woman_walk_f01", "file": "char_woman_walk_f01.png", "mode": "RGBA", "size": [561, 997], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "char_woman_buckets_idle", "file": "char_woman_buckets_idle.png", "mode": "RGBA", "size": [644, 1004], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "veg_coconut_palm", "file": "veg_coconut_palm.png", "mode": "RGBA", "size": [660, 1023], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "vfx_smoke_plume", "file": "vfx_smoke_plume.png", "mode": "RGBA", "size": [265, 646], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "vfx_dust_puff", "file": "vfx_dust_puff.png", "mode": "RGBA", "size": [759, 247], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "vehicle_jeep_3q", "file": "vehicle_jeep_3q.png", "mode": "RGBA", "size": [992, 576], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "char_woman_walk_s01", "file": "char_woman_walk_s01.png", "mode": "RGBA", "size": [269, 480], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "char_woman_walk_s02", "file": "char_woman_walk_s02.png", "mode": "RGBA", "size": [269, 480], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "char_woman_walk_s03", "file": "char_woman_walk_s03.png", "mode": "RGBA", "size": [269, 480], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "char_woman_walk_s04", "file": "char_woman_walk_s04.png", "mode": "RGBA", "size": [269, 480], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "vehicle_jeep_chassis", "file": "vehicle_jeep_chassis.png", "mode": "RGBA", "size": [963, 525], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "vehicle_jeep_wheel", "file": "vehicle_jeep_wheel.png", "mode": "RGBA", "size": [235, 235], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "fg_village_fence_16x9", "file": "fg_village_fence_16x9.png", "mode": "RGBA", "size": [1920, 1080], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+{"id": "sky_dusk_16x9", "file": "sky_dusk_16x9.png", "mode": "RGB", "size": [1920, 1080], "alpha_extrema": null, "declared_alpha_verified": false}
+{"id": "prop_oil_lamp", "file": "prop_oil_lamp.png", "mode": "RGBA", "size": [200, 458], "alpha_extrema": [0, 255], "declared_alpha_verified": true}
+
+Generation/time claims in 04_SPIKE_EVALUATION.md are historical reported figures, not remeasured for CED-01. Alpha extrema prove channel transparency only, not correct cut edges or historical/style fidelity. No new preview, motion QA or whole-film test performed.
+
+Additional inspected sources after review:
+Docs/Documentary-System/common/artifact-templates/04_STORY_ARCHITECTURE.template.md e5fd79abad99cd8519712f20c0cd8d973b4211b07ff6bae1f9fa6373493fbfa3
+Docs/Documentary-System/common/artifact-templates/08_FINAL_QC.template.md 2cc16af55b011cd66bea1b1a9ab08e19e948354da74ba444ebc0f8ae3f99647b
+Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel-vi/Visual-Style-and-Workflow.md 6a7d74e72ccd9df8b0f5fbafcfd8a86940cf058bc4bb216e8a86fe7410d53f82
+Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/00_PROJECT_CONSTITUTION.md 0aa484eba2bdc5a194c780542d06c2e808ffed3388e4996e745fb35d3cf0b6c1
+Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/02_ART_BIBLE_V01.md 24364bde47e137c9686ba12091e59e395f2fdf8614f64dea295149ce46f4db65
+Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Research/Spike-01_Village-in-Motion/04_SPIKE_EVALUATION.md fc41265448fa901a0720ea3ae8a0665d0889ca4342a4d35d853cd3d2f388ce18
+tools/vidkit/vidkit/project/impl/silent_audio_planner.py 767a92dc1fff831fdd8088d81e756a01be9ce605a7dee0c218d2884add8b4019
+tools/vidkit/vidkit/assets/models/matting.py 74160be4378885b2f7da31b8fba7292773f02dbcf4f455cea11a221cb7a0af38
+.agents/skills/build-evidence-ledger/SKILL.md 29e75d3c4ceefb09e65c6314a65151dfbdfe5b9b2ee8c4a9ee7a82bffd559b3d
+.agents/skills/review-preproduction/SKILL.md 1fd416627b70ce49133b5ffbcec3e45dadca2017868985e48297d7500c1897f9
+Docs/Documentary-System/common/artifact-templates/07_REVIEW_REPORT.template.md 80977747e68b39266e58eef4c6c6521928495b050be35216846881f0f6a5382e
