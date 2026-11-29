@@ -2,7 +2,7 @@
 
 **Scope:** Project (`tools/vidkit`, thực thi ở [TASK-021](../../Tasks/backlog/TASK-021_vidkit-mkv-subtitle-implementation.md))
 **Date:** 2026-11-29
-**Status:** Proposed — rà độc lập lần 1 (2026-11-29) không đạt, đã sửa; chờ rà lại
+**Status:** Proposed — rà độc lập lần 1 và 2 (2026-11-29) không đạt, đã sửa; chờ rà lại
 **Decided by:** Trợ lý, trong phạm vi [D-185](D-185_mkv-master-and-format-specific-subtitles.md) đã được owner duyệt.
 
 | Label | Meaning |
@@ -28,9 +28,10 @@ Chính sách ở [WORKFLOW08](../Documentary-System/common/workflows/P3_producti
 | `ProbeFactsChecker`, `FfprobeProbe`, `FfmpegInfoProbe` | Cỡ, fps, độ dài, một hình, một tiếng | Không thấy container và track phụ đề |
 | `StandardMakeCommand` → `to_review_options` | Không truyền SRT cho bước rà | Không có dòng kiểm phụ đề |
 | `JsonBuildManifest.write` | Không ghi cách giao phụ đề | Không có bằng chứng phạm vi QC |
-| Ngoài vidkit: `check_docs.py` mục 7d, `prepublish.py` | Chỉ tìm `final/*.mp4`, `build/*.mp4` | Bỏ sót bản `.mkv` |
+| Ngoài vidkit: `check_docs.py` mục 7d, 7e (cấm bản dựng cuối trong Git) và phép kiểm bảng tư liệu; `prepublish.py` | Chỉ tìm `final/*.mp4`, `build/*.mp4` | Bỏ sót bản `.mkv`; `final/*.mkv` lọt vào Git không bị chặn |
 | `review-video` `probe.py`, `rubric.md` | `TE-9` đòi `moov` đầu tệp; `TE-7` đọc `stream.duration` | Mọi MKV bị FLAG ở `TE-9`, `TE-7` đạt rỗng |
 | `project/impl/cli.py`, `demos/fx/demo_vfx_showcase.py`, `QUALITY_GATES_QG0_TO_QG8.md`, README của P3, `docs/SPEC.md` (VK-59, VK-85), `docs/CONTRACTS.md` | Ghi `.mp4`, `+faststart` | Chữ lệch chính sách |
+| Nơi dựng `FileProjectChecker` (`video-check`, `video-next`, `video-make`) | Không truyền chính sách giao | Checker phải tự có chính sách mặc định |
 
 ✅ Phép thử ngày 2026-11-29, ffmpeg 9.0.2 trên Windows, tệp tổng hợp 2 giây:
 
@@ -67,7 +68,7 @@ Chính sách ở [WORKFLOW08](../Documentary-System/common/workflows/P3_producti
 | Clip cảnh | Cue của đoạn; không ghi SRT cạnh clip; đoạn không có cue thì 0 track và báo rõ |
 | Đầu ra | Mọi video của công cụ là `.mkv` (dựng, preview, draft, cảnh, demo, skeleton, benchmark); bỏ `+faststart`; codec và hồ sơ chất lượng không đổi |
 | Độ dài | Cả hai probe lấy độ dài luồng hình (thẻ `DURATION`), thiếu thẻ mới lấy độ dài container. Dung sai một khung không đổi |
-| `--audio-only` | Cần `.mkv` và hồ sơ giao `<name><suffix>.delivery.json`. Hồ sơ giữ dấu vân tay: `speech`, in hay không, mốc cue (ms); nếu có in thì thêm cỡ, vị trí, kiểu từng cảnh và chữ. Khác dấu vân tay: từ chối, yêu cầu dựng lại, và chưa ghi gì vào bản cũ. Long được thay chữ |
+| `--audio-only` | Cần `.mkv` và hồ sơ giao `<name><suffix>.delivery.json`. Hồ sơ giữ dấu vân tay: `speech`, in hay không, mốc cue (ms); nếu có in thì thêm cỡ, vị trí, kiểu từng cảnh và chữ. Khác dấu vân tay: từ chối, yêu cầu dựng lại; video, SRT giao, hồ sơ giao và manifest cũ giữ nguyên. Long được thay chữ |
 | Bản cũ | `.mp4` đã nghiệm thu giữ nguyên, không đổi tên |
 
 Kiểm sau dựng, tách khỏi kiểm giọng:
