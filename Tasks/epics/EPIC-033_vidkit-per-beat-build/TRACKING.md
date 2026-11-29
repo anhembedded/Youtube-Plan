@@ -55,6 +55,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-11-29 | Q-043 | Owner duyệt (SRC-527). |
 | 2026-11-29 | Scaffold | Thiết kế D-188, rà vòng 1 và sửa; chia 8 task. |
 
 ---
@@ -64,4 +65,4 @@ gantt
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
 | Cổng D-188 §3.6 (số đo của A) | C, D, F, G, H | Executor của A | 🟡 Open |
-| Owner duyệt Q-043 (`render.Segment` vào `VK-49`) | C | Owner | 🟡 Open |
+| Owner duyệt Q-043 (`render.Segment` vào `VK-49`) | C | Owner | ✅ Resolved (SRC-527) |
