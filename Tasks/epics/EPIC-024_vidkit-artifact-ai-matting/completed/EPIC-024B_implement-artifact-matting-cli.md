@@ -75,7 +75,7 @@ Xem [EPIC-024A](EPIC-024A_design-artifact-ai-matting.md#12-core-problems-prb-1pr
 | 2 | `test_artifact_matter.py` + so pixel đục với 4 ảnh thật: 0 khác biệt | PASS | Như hàng 1 | Pass |
 | 3 | `run_tests.py`, `check_docs.py` | PASS | Như hàng 1 | Pass |
 
-- **Independent review:** Chuyển cho [EPIC-024C](../incomplete/EPIC-024C_review-and-verify-matting.md).
+- **Independent review:** Chuyển cho [EPIC-024C](EPIC-024C_review-and-verify-matting.md).
 
 ## Notes (written when done)
 - Đo thật 2026-11-29: 4 ảnh mất khoảng 2 phút (CPU); sau khi chốt mặt nạ, pixel đục chiếm 16,8% đến 22,7% khung, không pixel đục nào khác ảnh gốc, 1 mảnh, không chạm cạnh. Tờ đối chiếu đã được trợ lý xem; **owner chưa xem**.
@@ -83,7 +83,7 @@ Xem [EPIC-024A](EPIC-024A_design-artifact-ai-matting.md#12-core-problems-prb-1pr
 - Chưa kiểm: 14 cutout `VA-30*` cũ (làm bằng lệnh rời, đã thu nhỏ) có thật giữ 100% pixel gốc hay không.
 - Thiếu `[matting]` báo `MattingUnavailable` (kèm lệnh cài), không phải `ToolNotFound` như AC viết: `assets` không được nhập `media`.
 - Rà soát độc lập `D-070` **chưa chạy**: chuyển cho tác vụ `C`.
-- Rà độc lập vòng 1 (2026-11-29): **FAIL**; đã sửa ảnh 16 bit/CMYK, ghi đè tệp, báo cáo và lỗi giữa chừng. AC1 ghi `ToolNotFound`; bản giao dùng `MattingUnavailable` (chờ owner duyệt).
+- Rà độc lập vòng 1 (2026-11-29): **FAIL**; đã sửa ảnh 16 bit/CMYK, ghi đè tệp, báo cáo và lỗi giữa chừng. AC1 ghi `ToolNotFound`; bản giao dùng `MattingUnavailable` (owner đã duyệt (SRC-520)).
 - Sau các sửa ngày 2026-11-29: unit 305 OK, module 678 OK (2 bỏ qua), integration 44 OK, regression 46 có 16 lỗi golden giống hệt trên checkout chưa sửa.
 - `check_docs.py` trong worktree này còn 6 liên kết hỏng tới `build/*.mp4` (tệp không nằm trong Git, thiếu ở worktree, thuộc tài liệu mà thay đổi này không đụng). Tiêu chí 3 được đánh dấu khi chưa tính điểm này.
 - Ảnh màu 16 bit chỉ bị từ chối từ sau vòng rà 2.

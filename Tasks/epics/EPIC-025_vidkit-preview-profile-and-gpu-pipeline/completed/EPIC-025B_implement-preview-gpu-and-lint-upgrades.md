@@ -43,7 +43,7 @@ Xem [EPIC-025A](EPIC-025A_design-preview-profile-and-gpu-pipeline.md#12-core-pro
 - [x] 2. `MotionCache` pre-warm tuần tự và tự mở rộng `auto_prune_entries`; `RemotionMotionRenderer` truyền `gl_backend` sạch theo DI (`R-40`, `D-171`).
 - [x] 3. `TextOverlapRule` bắt được va chạm nhãn `stop_*` nội bộ bản đồ; fast-path compositor qua kiểm tra byte-equivalence; toàn bộ test & `USAGE.md` xanh (`AC3`, `D-146`).
 
-> Tiêu chí 2 và 3 được viết lại bởi thiết kế `EPIC-025A` ([D-176](../../../../Docs/Decisions/D-176_vidkit-preview-motion-phase-and-gl.md), owner cho phép thiết kế lại, **chờ owner xác nhận**): "`auto_prune_entries` động" thành trần đệm theo dung lượng có ghim; fast-path nằm ở FX-17 chứ không viết lại compositor.
+> Tiêu chí 2 và 3 được viết lại bởi thiết kế `EPIC-025A` ([D-176](../../../../Docs/Decisions/D-176_vidkit-preview-motion-phase-and-gl.md), owner cho phép thiết kế lại, owner đã duyệt (SRC-520)): "`auto_prune_entries` động" thành trần đệm theo dung lượng có ghim; fast-path nằm ở FX-17 chứ không viết lại compositor.
 
 ## 4. Approach
 
@@ -76,7 +76,7 @@ Xem [EPIC-025A](EPIC-025A_design-preview-profile-and-gpu-pipeline.md#12-core-pro
 | 2 | `test_motion_cache_budget.py`, `test_render_profile.py` | PASS | Như hàng 1 | Pass |
 | 3 | `test_map_chrome_overlap.py`, `test_footage_fast_path.py`, `run_tests.py` | PASS | Như hàng 1 | Pass |
 
-- **Independent review:** Chuyển cho [EPIC-025C](../incomplete/EPIC-025C_benchmark-and-review-pipeline.md).
+- **Independent review:** Chuyển cho [EPIC-025C](EPIC-025C_benchmark-and-review-pipeline.md).
 
 ## Notes (written when done)
 - Đo `--quality preview` trên `VP-022_en` (RTX 3060, 2026-11-29): đệm lạnh 321 giây (pha chuyển động 244 giây, dựng khung 52 giây), đệm ấm 66 giây; mốc so sánh 1.737 giây là bản 1080p đã ghi trong epic. RAM toàn máy đỉnh 98,8% (lạnh, nền 13,5 GiB đang dùng) và 99,1% (ấm, nền 11,3 GiB): **đỉnh RAM chưa giảm**, ở pha dựng khung là các tiến trình Python (tổng working set công cụ 4,1 GiB, cộng trùng bộ nhớ chia sẻ).

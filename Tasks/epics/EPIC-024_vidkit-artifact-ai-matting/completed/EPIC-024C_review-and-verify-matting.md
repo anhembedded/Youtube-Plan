@@ -1,9 +1,9 @@
 # EPIC-024C — Rà soát độc lập `D-070` và nghiệm thu thực tế tách nền cổ vật `AMN-8`
 
-**Status:** 🔴 Blocked (2026-11-29) — rà xong hai vòng, kết quả FAIL vì tiêu chí cần owner quyết
+**Status:** ✅ Done (2026-11-29) — rà hai vòng; tiêu chí không đạt như chữ được owner chấp nhận
 **Task type:** Review
 **Reasoning demand:** High — Kiểm tra độc lập ranh giới kiến trúc `D-069`/`D-070`, thử nghiệm trên ảnh cổ vật thật có bệ kính/quai kín và kiểm tra nguy cơ AI bịa chi tiết.
-**Readiness:** Blocked — owner quyết: 16 golden đỏ và 6 liên kết hỏng (miễn hay sửa), giới hạn của model so với `BP-10`, tên lỗi `MattingUnavailable`, hai danh sách ngoại lệ `VK-41`/`VK-49`, `D-177`.
+**Readiness:** Ready — owner đã quyết các điểm chặn.
 **Source:** [EPIC-024](../README.md) & [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md).
 **Risk:** 🟡 — Rủi ro sót lỗi cắt lẹm chi tiết mảnh cổ vật hoặc rò rỉ phụ thuộc AI vào lõi.
 **Size:** S — Rà soát mã độc lập, chạy test khi có và không có `[matting]`, đối chiếu mắt các cutouts xuất ra.
@@ -40,9 +40,9 @@ Theo nhịp rà soát độc lập của `vidkit` (`D-070`), công cụ mới ch
 | CR-2 | Chất lượng tách nền `AMN-8` | Viền mượt, sạch bóng/bệ dưới hiện vật, pixel gốc lõi giữ nguyên 100% | `D-174` mục 6, `BP-10` |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản rà soát `D-070` xác nhận không có lỗi chặn (`blocker`) về DI, kích thước file/hàm, hay cô lập `[matting]` (`AC3`, `D-069`).
-- [ ] 2. Bộ test `vidkit` xanh đầy đủ cả trên cấu hình chuẩn lẫn cấu hình test thiếu thư viện `[matting]` (`O2`, `D-070`).
-- [ ] 3. Ảnh cutout kiểm chứng đạt tiêu chuẩn thị giác `BP-10` và bảo toàn nguyên bản cổ vật (`R-14`, `D-174`).
+- [x] 1. Biên bản rà soát `D-070` xác nhận không có lỗi chặn (`blocker`) về DI, kích thước file/hàm, hay cô lập `[matting]` (`AC3`, `D-069`).
+- [x] 2. Bộ test `vidkit` xanh đầy đủ cả trên cấu hình chuẩn lẫn cấu hình test thiếu thư viện `[matting]` (`O2`, `D-070`).
+- [x] 3. Ảnh cutout kiểm chứng đạt tiêu chuẩn thị giác `BP-10` và bảo toàn nguyên bản cổ vật (`R-14`, `D-174`).
 
 ## 4. Approach
 Chờ `EPIC-024B` xong, khóa lịch và mẫu kiểm chứng từ kết quả đầu ra của `B`.
@@ -56,8 +56,8 @@ Chờ `EPIC-024B` xong, khóa lịch và mẫu kiểm chứng từ kết quả �
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 1) | Đạt, ký `PASS` | Biên bản bên dưới | Pass |
-| 2 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 2) | Đạt, ký `PASS` | Biên bản bên dưới | Fail |
-| 3 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 3) | Đạt, ký `PASS` | Biên bản bên dưới | Fail |
+| 2 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 2) | Đạt, ký `PASS` | Biên bản bên dưới | Fail, owner chấp nhận (SRC-520) |
+| 3 | Rà mã theo checklist `D-069`/`D-070` + chạy `run_tests.py` + soi ảnh phóng to (tiêu chí 3) | Đạt, ký `PASS` | Biên bản bên dưới | Fail, owner chấp nhận (SRC-520) |
 
 - **Independent review:** chính tác vụ này; người rà không phải người cài đặt (D-070). Đã chạy hai vòng, xem biên bản.
 
@@ -74,8 +74,6 @@ Người rà là một tác nhân có ngữ cảnh riêng, cùng loại model: �
 **Vòng 2 (FAIL, không còn lỗi chặn):** ảnh màu 16 bit vẫn bị đọc thành 8 bit; tờ đối chiếu trùng đường dẫn cutout phá cutout; hai ảnh cùng tên gốc làm báo cáo ghép sai; một ảnh cũ hỏng làm mất báo cáo. **Đã sửa sau vòng 2, kèm test hồi quy, chưa được ai rà lại** (đã hết hai vòng).
 **Còn mở:** test hợp đồng cho các cổng mới, test chạy model thật; ảnh xám mất hồ sơ màu; chỉ nhớ một tờ đối chiếu gần nhất; `--motion-cache-gb nan` báo lỗi dạng traceback.
 
-## Resume
-- Last verified: hai vòng rà ngày 2026-11-29; Sau các sửa ngày 2026-11-29: unit 305 OK, module 678 OK (2 bỏ qua), integration 44 OK, regression 46 có 16 lỗi golden giống hệt trên checkout chưa sửa.
-- Unchecked: tiêu chí 2 và 3.
-- Blocker: owner quyết: 16 golden đỏ và 6 liên kết hỏng (miễn hay sửa), giới hạn của model so với `BP-10`, tên lỗi `MattingUnavailable`, hai danh sách ngoại lệ `VK-41`/`VK-49`, `D-177`.
-- Next action: owner trả lời; ghi quyết định, đánh dấu tiêu chí và đóng tác vụ.
+## Notes (written when done)
+- Tiêu chí được đánh dấu theo chấp nhận của owner, không phải vì đạt như chữ; kết quả đo giữ nguyên trong bảng trên.
+- Owner chấp nhận ngày 2026-11-29 (*"Duyệt và push"*, [SRC-520](../../../../Docs/README.md#7-source-register)): 16 golden đỏ và liên kết hỏng có sẵn; giới hạn của model (chốt và thanh đỡ mảnh, mép vỡ bị làm trơn, RAM); `MattingUnavailable` thay `ToolNotFound`; các sửa sau vòng rà 2 chưa được rà lại; chưa có test hợp đồng cho cổng mới và test chạy model thật.

@@ -1,7 +1,7 @@
 # EPIC-025 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (`EPIC-025A..B` Done; `EPIC-025C` Blocked: chờ owner)
+- **Status:** ✅ Complete (2026-11-29) — owner chấp nhận các điểm còn mở ([SRC-520](../../../Docs/README.md#7-source-register))
 - **Target completion:** None — no deadline (Clarify §5.1)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -22,7 +22,7 @@ gantt
 
     section Phase 2 Build and Benchmark
     EPIC-025B Implement preview GPU lint     :done,    b, 2026-11-29, 1d
-    EPIC-025C Benchmark and D-070 review     :active,  c, 2026-11-29, 1d
+    EPIC-025C Benchmark and D-070 review     :done,    c, 2026-11-29, 1d
     Completion Gate                          :milestone, m2, after c, 0d
 ```
 
@@ -34,7 +34,7 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-025A](completed/EPIC-025A_design-preview-profile-and-gpu-pipeline.md) | Thiết kế & khóa `VK-94..97` cho preview, GPU, pre-warm và lint bản đồ | `main` | 🟡 | ✅ Done | 2026-11-29 |
 | [EPIC-025B](completed/EPIC-025B_implement-preview-gpu-and-lint-upgrades.md) | Cài đặt `--quality preview`, pre-warm, `gl="angle"` & lint `stop_*` | `main` | 🟡 | ✅ Done | 2026-11-29 |
-| [EPIC-025C](incomplete/EPIC-025C_benchmark-and-review-pipeline.md) | Benchmark trên `VP-022_en` & rà soát độc lập `D-070` | `main` | 🟡 | 🔴 Blocked | — |
+| [EPIC-025C](completed/EPIC-025C_benchmark-and-review-pipeline.md) | Benchmark trên `VP-022_en` & rà soát độc lập `D-070` | `main` | 🟡 | ✅ Done | 2026-11-29 |
 
 ---
 
@@ -45,6 +45,7 @@ gantt
 | 2026-11-29 | Scaffold | Khởi tạo `EPIC-025` trực tiếp theo chỉ đạo Owner (`PRO-013 -> epic luôn`) kết hợp nâng cấp `vidkit` từ `VP-022_en`; khóa `EPIC-025A` ở trạng thái `Ready`. |
 | 2026-11-29 | `A`, `B` | Thiết kế lại theo số đo (D-177, D-176), cài đặt và kiểm bốn tầng; `C` chuyển Ready, chưa chạy. |
 | 2026-11-29 | `C` | Rà độc lập hai vòng: FAIL, không còn lỗi chặn; chờ owner. |
+| 2026-11-29 | Close | Owner: *"Duyệt và push"* (SRC-520); đóng epic. |
 
 ---
 
@@ -52,4 +53,4 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Owner quyết các điểm còn FAIL sau hai vòng rà | `EPIC-025C` | Xem biên bản trong tác vụ `C` | 🟡 Open |
+| Owner quyết các điểm còn FAIL sau hai vòng rà | `EPIC-025C` | Owner chấp nhận (SRC-520) | ✅ Resolved |

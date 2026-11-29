@@ -2,8 +2,8 @@
 
 **Scope:** [EPIC-025](../../Tasks/epics/EPIC-025_vidkit-preview-profile-and-gpu-pipeline/README.md)
 **Date:** 2026-11-29
-**Status:** Proposed
-**Decided by:** trợ lý, trong phạm vi epic đã duyệt; the owner asked for 480p at 10 fps and allowed a redesign (chat, 2026-11-29)
+**Status:** Accepted
+**Decided by:** trợ lý, trong phạm vi epic đã duyệt; the owner asked for 480p at 10 fps and allowed a redesign (chat, 2026-11-29) Owner duyệt ngày 2026-11-29: *"Duyệt và push"* ([SRC-520](../README.md#7-source-register)).
 
 ## 1. Context
 Epic giả định 116 ms mỗi khung của `VP-022_en` là chi phí ghép hình, và đề xuất giới hạn đệm theo số mục cùng `gl="angle"` mặc định. Đo ngày 2026-11-29 trên máy owner (RTX 3060, 12 luồng, 15,4 GiB RAM) cho thấy khác:
@@ -28,7 +28,7 @@ Chọn B:
 6. Va chạm nhãn bản đồ là `warning` vì hộp bao là ước lượng.
 
 ## 3a. Phạm vi và hoàn tác
-Không đổi điểm ảnh của `final`, không đổi nội dung `AMN-8`; hai lớp giá trị mới được thêm vào danh sách ngoại lệ `VK-49` và **chờ owner xác nhận**. Không tốn tiền, không đăng gì, không dùng tư liệu mới; hoàn tác bằng git.
+Không đổi điểm ảnh của `final`, không đổi nội dung `AMN-8`; hai lớp giá trị mới được thêm vào danh sách ngoại lệ `VK-49`, owner đã đồng ý ([SRC-520](../README.md#7-source-register)). Không tốn tiền, không đăng gì, không dùng tư liệu mới; hoàn tác bằng git.
 
 ## 4. Consequences
 Thêm `VK-94` đến `VK-97` vào [SPEC](../../tools/vidkit/docs/SPEC.md). Khóa đệm chuyển động đổi nên lần dựng đầu sau thay đổi dựng lại mọi chuỗi.

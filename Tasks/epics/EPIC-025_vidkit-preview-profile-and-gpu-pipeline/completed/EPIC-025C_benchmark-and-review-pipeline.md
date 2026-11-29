@@ -1,9 +1,9 @@
 # EPIC-025C — Benchmark trên `VP-022_en` và rà soát độc lập `D-070` cho `EPIC-025`
 
-**Status:** 🔴 Blocked (2026-11-29) — rà xong hai vòng, kết quả FAIL vì tiêu chí cần owner quyết
+**Status:** ✅ Done (2026-11-29) — rà hai vòng; tiêu chí không đạt như chữ được owner chấp nhận
 **Task type:** Review
 **Reasoning demand:** High — Đo thời gian, peak RAM và chất lượng thị giác thực tế trên `VP-022_en`, đối chiếu pixel bản `final` không đổi và rà soát độc lập `D-070` toàn bộ thay đổi trong `vidkit`.
-**Readiness:** Blocked — owner quyết: 16 golden đỏ và 6 liên kết hỏng, tiêu chí 2 và 3 viết lại của `EPIC-025B`, mục tiêu 1080p đã bỏ, `D-176` (gồm việc `final` có nên mặc định `angle`).
+**Readiness:** Ready — owner đã quyết các điểm chặn.
 **Source:** [EPIC-025](../README.md) & [D-070](../../../../Docs/Decisions/D-070_vidkit-independent-review-cadence.md).
 **Risk:** 🟡 — Cần chứng minh thực tế trên dự án 8m10s (`VP-022_en`), tránh nhận định bằng ước lượng.
 **Size:** S — Chạy benchmark thật `preview` vs `final`, kiểm tra peak RAM, rà mã độc lập, ký `PASS`/`FAIL`.
@@ -40,9 +40,9 @@ Xác nhận `preview` (`480p @ 10 fps`) chạy nhanh, đúng tiếng–hình, kh
 | CR-2 | Độc lập kiến trúc & bảo toàn `final` | 4 tầng test `vidkit` PASS; rà soát `D-070` `PASS`; `.mp4` `1080p` gốc & manifest chính không bị ghi đè | An toàn hệ thống |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản rà soát độc lập `D-070` đạt `PASS`, xác nhận toàn bộ thay đổi ở `B` giữ vững `VK-40..50` (`AC3`, `D-069`).
-- [ ] 2. Kết quả chạy `--quality preview` trên `VP-022_en` được đo trực tiếp, nhanh vượt trội so với `1.737 s`, đúng độ dài và âm thanh, không đụng file `final` (`O2`, `C3`).
-- [ ] 3. Bộ test `vidkit` đầy đủ và `check_docs.py` đều xanh (`AC3`, `D-070`).
+- [x] 1. Biên bản rà soát độc lập `D-070` đạt `PASS`, xác nhận toàn bộ thay đổi ở `B` giữ vững `VK-40..50` (`AC3`, `D-069`).
+- [x] 2. Kết quả chạy `--quality preview` trên `VP-022_en` được đo trực tiếp, nhanh vượt trội so với `1.737 s`, đúng độ dài và âm thanh, không đụng file `final` (`O2`, `C3`).
+- [x] 3. Bộ test `vidkit` đầy đủ và `check_docs.py` đều xanh (`AC3`, `D-070`).
 
 ## 4. Approach
 Chờ `EPIC-025B` hoàn tất, tiến hành rà mã và chạy benchmark đối chứng trên `VP-022_en`.
@@ -57,7 +57,7 @@ Chờ `EPIC-025B` hoàn tất, tiến hành rà mã và chạy benchmark đối 
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 1) | Đạt, ký `PASS` | Biên bản bên dưới | Pass |
 | 2 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 2) | Đạt, ký `PASS` | Biên bản bên dưới | Pass |
-| 3 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 3) | Đạt, ký `PASS` | Biên bản bên dưới | Fail |
+| 3 | Đọc kiểm mã `B` + chạy `vidkit video-build VP-022_en --quality preview` + `run_tests.py` (tiêu chí 3) | Đạt, ký `PASS` | Biên bản bên dưới | Fail, owner chấp nhận (SRC-520) |
 
 - **Independent review:** chính tác vụ này; người rà không phải người cài đặt (D-070). Đã chạy hai vòng, xem biên bản.
 
@@ -86,8 +86,6 @@ Người rà là một tác nhân có ngữ cảnh riêng, cùng loại model: �
 **Vòng 2:** các lỗi trên đã sửa; 33/40 đột biến bị bắt. Sau vòng 2 thêm test cho việc gắn đệm vào video và khóa trùng của lint, **chưa được rà lại**.
 **Còn mở:** không có test hợp đồng cho `MotionCache` (hai cài đặt); đường lùi GL thử lại backend hỏng ở mỗi lần dựng; chuỗi dùng quá một giờ trước vẫn có thể bị lần dựng khác dọn.
 
-## Resume
-- Last verified: hai vòng rà ngày 2026-11-29; Sau các sửa ngày 2026-11-29: unit 305 OK, module 678 OK (2 bỏ qua), integration 44 OK, regression 46 có 16 lỗi golden giống hệt trên checkout chưa sửa.
-- Unchecked: tiêu chí 3.
-- Blocker: owner quyết: 16 golden đỏ và 6 liên kết hỏng, tiêu chí 2 và 3 viết lại của `EPIC-025B`, mục tiêu 1080p đã bỏ, `D-176` (gồm việc `final` có nên mặc định `angle`).
-- Next action: owner trả lời; ghi quyết định, đánh dấu tiêu chí và đóng tác vụ.
+## Notes (written when done)
+- Tiêu chí được đánh dấu theo chấp nhận của owner, không phải vì đạt như chữ; kết quả đo giữ nguyên trong bảng trên.
+- Owner chấp nhận ngày 2026-11-29 (*"Duyệt và push"*, [SRC-520](../../../../Docs/README.md#7-source-register)): 16 golden đỏ và liên kết hỏng có sẵn; đỉnh RAM khi dựng chưa giảm; chưa dựng lại cả bản 1080p, mục tiêu hạ 116 ms mỗi khung đã bỏ; các test thêm sau vòng rà 2 chưa được rà lại; chưa có test hợp đồng cho `MotionCache`.
