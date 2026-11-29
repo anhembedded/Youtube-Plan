@@ -38,3 +38,17 @@
 | **`OPT-1` (Khuyến nghị)** | **Phân tầng thực dụng — Remotion làm mặc định `AMN-13 VI` v1; giữ `godot_bench` (`.avi` → `FX-17`) làm engine dự phòng có điều kiện.** Cảnh toàn/trung, parallax, cây/khói, xe, bóng đèn dùng Remotion (`VK-91`); chỉ gọi Godot `Skeleton2D` cho phân cảnh nào **bắt buộc nhân vật diễn cử động cận kéo dài** (khi đó đầu tư vẽ/tách khớp có phần bù riêng). Chưa tích hợp Godot vào lõi Python `vidkit`. | Muốn làm ngay Pilot thật của `Hồ Sơ Bằng Tranh` với chi phí làm asset thấp, giữ 100% nét vẽ nguyên bản và không tăng gánh bảo trì hệ thống |
 | **`OPT-2`** | **Dùng Godot `--write-movie *.avi` → `FX-17` ngay cho mọi cảnh có nhân vật/ánh sáng động ở Pilot `AMN-13 VI`**, còn Remotion chỉ dùng cho đồ họa vector/bản đồ/thẻ chữ. | Bạn chấm nặng tiêu chí mượt `24 fps` của `Skeleton2D` + `PointLight2D` và chấp nhận thêm bước vẽ bù phần khớp tay/áo trước khi dựng |
 | **`OPT-3`** | **Bỏ hoàn toàn đường `Skeleton2D`, quay lại *Limited Animation* + tranh tĩnh *Ligne-Claire* nâng cao** (`6–8` dáng sprite hoặc camera/pan + VFX nhẹ trên `vidkit`). | Bạn thấy độ phức tạp tách mảnh khớp & quản lý 2 engine vượt quá ngân sách `C3` |
+
+---
+
+## 4. Kết quả thí nghiệm kiểm chứng bộ Asset có phần bù khớp (`Godot v2`, `Modular Bleed Rig`)
+
+Theo yêu cầu của Owner (*kiểm chứng xem khi đầu tư đúng bộ asset có phần bù khớp ở vai/cổ/hông/gối thì `Skeleton2D` có hết hẳn vết rách và tốn bao nhiêu công chuẩn bị*):
+
+1. **Cách tạo & chuẩn hóa bộ asset mới:**
+   - Sinh `1` bảng sprite rig 8 mảnh tách rời trên nền trắng từ tham chiếu `VA-11` ([gen_02_woman_skeleton2d_sheet.jpg](assets/seed/gen_02_woman_skeleton2d_sheet.jpg)): `head` (cổ tròn), `torso` (áo bà ba nguyên vẹn không dính tay + hông tròn), `arm_basket`, `arm_front`, `thigh_back`, `thigh_front`, `shin_back`, `shin_front` (có mũ gối tròn và dép nguyên vẹn).
+   - Chạy script [build_modular_rig_from_sheet.py](godot_bench/scripts/build_modular_rig_from_sheet.py): tách thành phần liên thông lớn nhất, đục lỗ trắng kín trong quai giỏ (`clear_basket_handle_hole`), làm dịu viền mực ngang trên chóp khớp tròn (`soften_interior_cap_ink`) và nối chuỗi xương gối/vai (`Hip -> Thigh -> Shin`, `Torso -> Shoulder/Head`) trong [Main.gd](godot_bench/Main.gd).
+2. **Kết quả đối chiếu 3 chiều `1:1` ([compare_3way_10s.png](out/comparison/compare_3way_10s.png), [compare_3way_14s.png](out/comparison/compare_3way_14s.png), [compare_3way_18s.png](out/comparison/compare_3way_18s.png)) & clip cục bộ `godot_v2_sc2_8_20s.mp4` (`26.46 MiB`):**
+   - **Sạch 100% vết rách áo ngực & khớp:** Khác với `Godot v1` (cắt trực tiếp `VA-11`, hở ngực rõ ở `14s`), bản `Godot v2` liền lạc hoàn toàn qua mọi góc vung tay/bước gối ở `10s`, `14s`, `18s`.
+   - **Bụi đường & gập gối tự nhiên:** Đầu gối co thật khi nhấc chân (`10s`, `18s`), khói/bụi `GPUParticles2D` dịu tiệp màu đường đất (`23.89 s` tổng render `.avi`, GPU `3.49 ms/khung`).
+   - **Chi phí thực tế đo được:** Tốn thêm `+1` lượt gen bảng rig rời + công viết & cân 8 tọa độ pivot/bleed khớp (~gấp `~3×` công chuẩn bị asset so với thả 4 frame rời vào Remotion). Điều này xác nhận hoàn toàn nhận định cho mô hình **`OPT-1`**: dùng `Skeleton2D` trên Godot **rất đẹp khi đã chuẩn bị đúng bộ mảnh có phần bù**, nhưng nên dành cho nhân vật/cảnh điểm nhấn thay vì làm rig 8 mảnh cho mọi diễn viên phụ.

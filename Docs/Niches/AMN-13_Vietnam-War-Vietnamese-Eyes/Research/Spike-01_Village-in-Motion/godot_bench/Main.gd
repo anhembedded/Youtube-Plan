@@ -21,12 +21,25 @@ var _torso_bone: Bone2D
 var _head_bone: Bone2D
 var _arm_front_bone: Bone2D
 var _arm_basket_bone: Bone2D
-var _leg_front_bone: Bone2D
-var _leg_back_bone: Bone2D
+var _leg_front_thigh: Bone2D
+var _leg_front_shin: Bone2D
+var _leg_back_thigh: Bone2D
+var _leg_back_shin: Bone2D
 var _fg_node: Node2D
 var _sun_light: PointLight2D
 var _canvas_mod: CanvasModulate
 var _dusk_sky: Sprite2D
+
+func _attach_part_sprite(bone: Bone2D, tex: Texture2D, pivot_norm: Vector2, sc: float, z: int) -> Sprite2D:
+	var sp := Sprite2D.new()
+	sp.texture = tex
+	sp.centered = false
+	var sz := tex.get_size()
+	sp.scale = Vector2(sc, sc)
+	sp.position = Vector2(-pivot_norm.x * sz.x * sc, -pivot_norm.y * sz.y * sc)
+	sp.z_index = z
+	bone.add_child(sp)
+	return sp
 
 func _load_tex(abs_path: String) -> ImageTexture:
 	var img := Image.load_from_file(abs_path)
@@ -58,7 +71,7 @@ func _ease_in_out_cubic(x: float) -> float:
 func _ready() -> void:
 	var proj_dir := ProjectSettings.globalize_path("res://")
 	var img_dir := proj_dir.path_join("../produce/VP-901_vi/images").simplify_path()
-	var rig_dir := proj_dir.path_join("assets/woman_rig").simplify_path()
+	var rig_dir := proj_dir.path_join("assets/woman_rig_v2").simplify_path()
 
 	var tex_bg := _load_tex(img_dir.path_join("VA-01_bg_village_16x9.png"))
 	var tex_dusk := _load_tex(img_dir.path_join("VA-02_sky_dusk_16x9.png"))
@@ -111,9 +124,9 @@ func _ready() -> void:
 	smoke_mat.scale_min = 0.13
 	smoke_mat.scale_max = 0.25
 	var smoke_grad := Gradient.new()
-	smoke_grad.set_color(0, Color(1, 1, 1, 0.0))
-	smoke_grad.add_point(0.25, Color(1, 1, 1, 0.72))
-	smoke_grad.set_color(1, Color(1, 1, 1, 0.0))
+	smoke_grad.set_color(0, Color(0.95, 0.93, 0.88, 0.0))
+	smoke_grad.add_point(0.25, Color(0.94, 0.91, 0.86, 0.42))
+	smoke_grad.set_color(1, Color(0.92, 0.89, 0.84, 0.0))
 	var smoke_ramp := GradientTexture1D.new()
 	smoke_ramp.gradient = smoke_grad
 	smoke_mat.color_ramp = smoke_ramp
@@ -122,7 +135,7 @@ func _ready() -> void:
 	smoke_p.position = Vector2(442, 468)
 	smoke_p.texture = tex_smoke
 	smoke_p.process_material = smoke_mat
-	smoke_p.amount = 8
+	smoke_p.amount = 6
 	smoke_p.lifetime = 4.4
 	smoke_p.preprocess = 4.4
 	smoke_p.fixed_fps = 24
@@ -156,9 +169,9 @@ func _ready() -> void:
 	dust_mat.scale_min = 0.12
 	dust_mat.scale_max = 0.28
 	var dust_grad := Gradient.new()
-	dust_grad.set_color(0, Color(0.95, 0.90, 0.80, 0.0))
-	dust_grad.add_point(0.2, Color(0.95, 0.90, 0.80, 0.65))
-	dust_grad.set_color(1, Color(0.95, 0.90, 0.80, 0.0))
+	dust_grad.set_color(0, Color(0.84, 0.75, 0.62, 0.0))
+	dust_grad.add_point(0.25, Color(0.84, 0.75, 0.62, 0.42))
+	dust_grad.set_color(1, Color(0.82, 0.73, 0.60, 0.0))
 	var dust_ramp := GradientTexture1D.new()
 	dust_ramp.gradient = dust_grad
 	dust_mat.color_ramp = dust_ramp
@@ -167,8 +180,8 @@ func _ready() -> void:
 	_dust_particles.position = Vector2(760, 446)
 	_dust_particles.texture = tex_dust
 	_dust_particles.process_material = dust_mat
-	_dust_particles.amount = 10
-	_dust_particles.lifetime = 1.5
+	_dust_particles.amount = 6
+	_dust_particles.lifetime = 1.4
 	_dust_particles.fixed_fps = 24
 	_jeep_node.add_child(_dust_particles)
 
@@ -205,7 +218,7 @@ func _ready() -> void:
 	palm_spr.position = Vector2(-0.37 * 475.0, -0.99 * 1023.0 * palm_sc)
 	_palm_pivot.add_child(palm_spr)
 
-	# Layer 5: Woman Skeleton2D Articulated Walk Cycle (24 fps continuous bone kinematics)
+	# Layer 5: Woman Multi-Bone Skeleton2D Modular Bleed Rig v2 (8 bleed parts, 24 fps)
 	_woman_root = Node2D.new()
 	_woman_root.z_index = 5
 	_world.add_child(_woman_root)
@@ -216,80 +229,68 @@ func _ready() -> void:
 	_woman_shadow.scale = Vector2(1.4, 0.34)
 	_woman_root.add_child(_woman_shadow)
 
+	var base_sc := 0.455
+	var leg_sc := base_sc * 1.06
+
 	var skel := Skeleton2D.new()
-	skel.position = Vector2(-134.5, -465.0)
+	skel.position = Vector2(0.0, -252.0)
 	_woman_root.add_child(skel)
 
 	_hip_bone = Bone2D.new()
-	_hip_bone.position = Vector2(146, 255)
+	_hip_bone.position = Vector2(0, 0)
 	_hip_bone.rest = Transform2D(0.0, _hip_bone.position)
 	skel.add_child(_hip_bone)
 
-	_leg_back_bone = Bone2D.new()
-	_leg_back_bone.position = Vector2(-12, 3)
-	_leg_back_bone.rest = Transform2D(0.0, _leg_back_bone.position)
-	_hip_bone.add_child(_leg_back_bone)
-	var sp_leg_back := Sprite2D.new()
-	sp_leg_back.texture = _load_tex(rig_dir.path_join("leg_back.png"))
-	sp_leg_back.centered = false
-	sp_leg_back.position = Vector2(-134, -258)
-	sp_leg_back.z_index = -1
-	_leg_back_bone.add_child(sp_leg_back)
+	# Back Leg Chain (Hip -> Thigh -> Shin behind Thigh)
+	_leg_back_thigh = Bone2D.new()
+	_leg_back_thigh.position = Vector2(-4, 22)
+	_leg_back_thigh.rest = Transform2D(0.0, _leg_back_thigh.position)
+	_hip_bone.add_child(_leg_back_thigh)
+	_attach_part_sprite(_leg_back_thigh, _load_tex(rig_dir.path_join("thigh_back.png")), Vector2(0.50, 0.16), leg_sc, -1)
 
-	_leg_front_bone = Bone2D.new()
-	_leg_front_bone.position = Vector2(8, 0)
-	_leg_front_bone.rest = Transform2D(0.0, _leg_front_bone.position)
-	_hip_bone.add_child(_leg_front_bone)
-	var sp_leg_front := Sprite2D.new()
-	sp_leg_front.texture = _load_tex(rig_dir.path_join("leg_front.png"))
-	sp_leg_front.centered = false
-	sp_leg_front.position = Vector2(-154, -255)
-	sp_leg_front.z_index = 0
-	_leg_front_bone.add_child(sp_leg_front)
+	_leg_back_shin = Bone2D.new()
+	_leg_back_shin.position = Vector2(0, 108)
+	_leg_back_shin.rest = Transform2D(0.0, _leg_back_shin.position)
+	_leg_back_thigh.add_child(_leg_back_shin)
+	_attach_part_sprite(_leg_back_shin, _load_tex(rig_dir.path_join("shin_back.png")), Vector2(0.50, 0.16), leg_sc, -2)
 
+	# Front Leg Chain (Hip -> Thigh -> Shin behind Thigh)
+	_leg_front_thigh = Bone2D.new()
+	_leg_front_thigh.position = Vector2(4, 22)
+	_leg_front_thigh.rest = Transform2D(0.0, _leg_front_thigh.position)
+	_hip_bone.add_child(_leg_front_thigh)
+	_attach_part_sprite(_leg_front_thigh, _load_tex(rig_dir.path_join("thigh_front.png")), Vector2(0.50, 0.16), leg_sc, 1)
+
+	_leg_front_shin = Bone2D.new()
+	_leg_front_shin.position = Vector2(0, 108)
+	_leg_front_shin.rest = Transform2D(0.0, _leg_front_shin.position)
+	_leg_front_thigh.add_child(_leg_front_shin)
+	_attach_part_sprite(_leg_front_shin, _load_tex(rig_dir.path_join("shin_front.png")), Vector2(0.50, 0.16), leg_sc, 0)
+
+	# Torso + Head + Far Arm + Near Basket Arm
 	_torso_bone = Bone2D.new()
 	_torso_bone.position = Vector2(0, 0)
 	_torso_bone.rest = Transform2D(0.0, _torso_bone.position)
 	_hip_bone.add_child(_torso_bone)
-	var sp_torso := Sprite2D.new()
-	sp_torso.texture = _load_tex(rig_dir.path_join("torso.png"))
-	sp_torso.centered = false
-	sp_torso.position = Vector2(-146, -255)
-	sp_torso.z_index = 1
-	_torso_bone.add_child(sp_torso)
+	_attach_part_sprite(_torso_bone, _load_tex(rig_dir.path_join("torso.png")), Vector2(0.56, 0.78), base_sc, 2)
 
 	_arm_front_bone = Bone2D.new()
-	_arm_front_bone.position = Vector2(19, -121)
+	_arm_front_bone.position = Vector2(5, -104)
 	_arm_front_bone.rest = Transform2D(0.0, _arm_front_bone.position)
 	_torso_bone.add_child(_arm_front_bone)
-	var sp_arm_front := Sprite2D.new()
-	sp_arm_front.texture = _load_tex(rig_dir.path_join("arm_front.png"))
-	sp_arm_front.centered = false
-	sp_arm_front.position = Vector2(-165, -134)
-	sp_arm_front.z_index = 0
-	_arm_front_bone.add_child(sp_arm_front)
+	_attach_part_sprite(_arm_front_bone, _load_tex(rig_dir.path_join("arm_front.png")), Vector2(0.36, 0.14), base_sc, -3)
 
 	_head_bone = Bone2D.new()
-	_head_bone.position = Vector2(2, -159)
+	_head_bone.position = Vector2(5, -124)
 	_head_bone.rest = Transform2D(0.0, _head_bone.position)
 	_torso_bone.add_child(_head_bone)
-	var sp_head := Sprite2D.new()
-	sp_head.texture = _load_tex(rig_dir.path_join("head.png"))
-	sp_head.centered = false
-	sp_head.position = Vector2(-148, -96)
-	sp_head.z_index = 2
-	_head_bone.add_child(sp_head)
+	_attach_part_sprite(_head_bone, _load_tex(rig_dir.path_join("head.png")), Vector2(0.58, 0.90), base_sc, 3)
 
 	_arm_basket_bone = Bone2D.new()
-	_arm_basket_bone.position = Vector2(-28, -123)
+	_arm_basket_bone.position = Vector2(-15, -104)
 	_arm_basket_bone.rest = Transform2D(0.0, _arm_basket_bone.position)
 	_torso_bone.add_child(_arm_basket_bone)
-	var sp_arm_basket := Sprite2D.new()
-	sp_arm_basket.texture = _load_tex(rig_dir.path_join("arm_basket.png"))
-	sp_arm_basket.centered = false
-	sp_arm_basket.position = Vector2(-118, -132)
-	sp_arm_basket.z_index = 3
-	_arm_basket_bone.add_child(sp_arm_basket)
+	_attach_part_sprite(_arm_basket_bone, _load_tex(rig_dir.path_join("arm_basket.png")), Vector2(0.48, 0.14), base_sc, 4)
 
 	# Dynamic PointLight2D afternoon sun accent tracking road activity
 	_sun_light = PointLight2D.new()
@@ -315,7 +316,7 @@ func _ready() -> void:
 	var ui := CanvasLayer.new()
 	add_child(ui)
 	var lbl := Label.new()
-	lbl.text = "Godot 4.7.2 Benchmark · SC-2 (8–20s) · Skeleton2D + GPUParticles2D + PointLight2D"
+	lbl.text = "Godot 4.7.2 · SC-2 (8–20s) · Modular Bleed Rig v2 (8-part Skeleton2D)"
 	lbl.position = Vector2(0, 32)
 	lbl.size = Vector2(1920, 44)
 	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -371,18 +372,19 @@ func _apply_frame(idx: int) -> void:
 	_woman_root.scale = Vector2(walk_sc, walk_sc)
 	_woman_root.modulate = Color(1, 1, 1, clampf(walk_vis, 0.0, 1.0))
 
-	# Gait cycle period 0.82s -> continuous smooth bone articulation at 24 fps
-	var theta := (t / 0.82) * TAU
+	# Gait cycle period 0.82s + phase shift 0.9 rad -> crisp stride visibility at 10s, 14s, 18s
+	var theta := (t / 0.82) * TAU + 0.9
 	var stride := sin(theta)
 	var lift := absf(cos(theta))
-	# Neutralize VA-11 rest angles (~ -19 deg front leg, +17 deg back leg) to swing smoothly both sides
-	_leg_front_bone.rotation_degrees = 19.0 - stride * 20.0
-	_leg_back_bone.rotation_degrees = -17.0 + stride * 20.0
-	_hip_bone.position = Vector2(146.0, 255.0 - lift * 6.0)
-	_torso_bone.rotation_degrees = 2.5 + cos(theta * 2.0) * 1.5
-	_head_bone.rotation_degrees = -2.0 - cos(theta * 2.0) * 1.2
-	_arm_front_bone.rotation_degrees = -14.0 - stride * 15.0
-	_arm_basket_bone.rotation_degrees = 7.0 + stride * 11.0
+	_leg_front_thigh.rotation_degrees = -stride * 24.0
+	_leg_front_shin.rotation_degrees = clampf(cos(theta) * 20.0 + 10.0, 2.0, 30.0)
+	_leg_back_thigh.rotation_degrees = stride * 24.0
+	_leg_back_shin.rotation_degrees = clampf(-cos(theta) * 20.0 + 10.0, 2.0, 30.0)
+	_hip_bone.position = Vector2(0.0, -lift * 5.0)
+	_torso_bone.rotation_degrees = -2.0 + cos(theta * 2.0) * 1.4
+	_head_bone.rotation_degrees = 1.8 - cos(theta * 2.0) * 1.1
+	_arm_front_bone.rotation_degrees = -stride * 20.0 - 6.0
+	_arm_basket_bone.rotation_degrees = stride * 12.0 + 2.0
 
 	# Jeep motion matching VillageMotionSpike.tsx (10.0s..19.2s)
 	var jeep_u := clampf((t - 10.0) / 9.2, 0.0, 1.0)
