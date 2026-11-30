@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — bốn luật, ngưỡng có nguồn, ít bắt nhầm, đổi hợp đồng `Layer.protected_regions`.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.1 sau rà vòng 1; bắt đầu sau EPIC-034E (chuỗi hình).
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.2 sau rà vòng 2; bắt đầu sau EPIC-034E (một chuỗi).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — bắt nhầm nhiều khiến người dùng tắt luật.
 **Size:** M — bốn luật, một khóa cảnh mới.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034E](EPIC-034E_frame-inspect-data.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.3
+**Depends on:** [EPIC-034E](EPIC-034E_frame-inspect-data.md) (D-191 bản 1.2 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.3
 
 ---
 
@@ -34,9 +34,11 @@
 | `tools/vidkit/vidkit/core/contracts/camera.py`, `tools/vidkit/vidkit/core/contracts/fonts.py` | `Camera.transform_at`, `FontSource.load_role` | Reference | `25e4c695` |
 | `tools/vidkit/vidkit/project/models/scene_keys.py`, `tools/vidkit/vidkit/project/models/niche_pack.py` | `TOP_KEYS`; khối `lint` | Reference | `25e4c695` |
 | `Docs/Decisions/D-076_vidkit-no-hard-assumptions.md` | §2 | Authoritative | `25e4c695` |
+| `tools/vidkit/vidkit/project/impl/layer_factories.py`, `tools/vidkit/vidkit/project/models/video_build.py` | nhà máy `ImageLayer` và `FX-02` (dòng 44 đến 57), `SceneScope` | Reference | `25e4c695` |
+| `tools/vidkit/vidkit/qa/models/finding.py` | `Finding` (dòng 12 đến 23) | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** bốn luật trong `qa/impl/` (mỗi luật một tệp), nhận `Mapping[int, str]` (lớp → `"<tệp>#<pointer>"`) qua hàm khởi tạo; `qa.Finding.pointer`; `protected_regions(t, size)` ở hợp đồng `Layer`, `TimedLayer`, `ImageLayer` và lớp ảnh dùng camera (trừ phần cắt `picture_tones`); `FontSource.faces` (không trừu tượng) và `RoleFontSource.faces`; khóa `subjects` ở `scene_keys` và giản đồ (`video-describe --write-docs`); `lint.safe_area`, `lint.contrast` ở gói; `lint_rules` truyền bảng gốc lớp; USAGE §6; `tools/vidkit/docs/modules/scene.md` (dòng 112), `modules/qa.md`; test; tài liệu.
+- **In-scope:** bốn luật trong `qa/impl/` (mỗi luật một tệp), nhận `Mapping[int, str]` từ `BuiltVideo.origins` qua hàm khởi tạo; `qa.Finding.pointer` và `qa.Finding.fix`; chuyển tiếp `pointer`, `fix` ở chỗ gọi `record_finding` của `video_build_cli.py`, `video_make_cli.py`, `video_project_cli.py`, `video_scene_cli.py`; `protected_regions(t, size)` ở hợp đồng `Layer`, `TimedLayer`; `subjects` đi `SceneFileSpec` → `SceneScope` → `layer_factories.py` → `ImageLayer` và `PanTiltReveal`; `Layer.glyph_only` (không trừu tượng; `TextLayer`, `SubtitleLayer`, `EditorialTitle` trả `True`); `FontSource.faces` và `RoleFontSource.faces`; khóa `subjects` ở `scene_keys` và giản đồ; `lint.safe_area`, `lint.contrast` ở gói; `lint_rules`; USAGE §6 (kể cả giới hạn của `LINT-GLYPH`); `tools/vidkit/docs/modules/scene.md` dòng 112, `modules/qa.md`, `CONTRACTS.md` dòng 217; test; tài liệu.
 - **Out-of-scope:** sửa nội dung video đang bị bắt; đặt số `safe_area` hay `contrast` cho gói ngách nào (việc của owner).
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 
@@ -53,7 +55,7 @@
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** D-191 §3.3: `LINT-SUBJECT` (bật khi có `subjects`), `LINT-SAFE-AREA` và `LINT-CONTRAST` (bật khi gói khai, không mặc định), `LINT-GLYPH` (luôn bật, `warning`). Tương phản: một thời điểm mỗi lớp chữ, vẽ riêng lớp lấy mặt nạ, màu chữ và viền; đạt khi `C(chữ, nền) >= min` hoặc có viền và `C(chữ, viền) >= min`; bỏ qua thời điểm có lớp chuyển động. Phông: so bitmap với U+10FFFD trên `FontSource.faces()`; không kiểm được thì ghi `messages`.
+- **Locked option / approach:** D-191 §3.3: `LINT-SUBJECT` (khi có `subjects`, hệ tọa độ của khóa camera, sau khi cắt), `LINT-SAFE-AREA` và `LINT-CONTRAST` (khi gói khai), `LINT-GLYPH` (luôn bật, `warning`, ký tự thiếu ở mọi phông của `faces()`). Tương phản: chỉ lớp `glyph_only`, một thời điểm mỗi lớp, `ring` và viền theo khổ khung; đạt khi `C(chữ, nền) >= min` hoặc có viền và `C(chữ, viền) >= min`; bỏ qua thời điểm có lớp chuyển động.
 - **Rationale:** mở rộng thứ đã có, không làm bản thứ hai (D-191 §2, CR-1 của EPIC-034A).
 - **Decision / authority reference:** [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.3; SRC-530.
 
@@ -61,11 +63,11 @@
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
 | 1 | `scene/contracts/layer.py`, `timed_layer.py`, `modules/scene.md` | `protected_regions(t, size)`; sửa dòng 112 của tài liệu | Mọi lớp còn đạt test hợp đồng |
-| 2 | `image_layer.py` và lớp ảnh dùng camera | Trả vùng `subjects` đổi sang điểm ảnh khung, sau khi trừ phần cắt `picture_tones` | Vùng đúng vị trí |
+| 2 | `scene_model.py`, `video_build.py` (`SceneScope`), `layer_factories.py`, `image_layer.py`, `pan_tilt_reveal.py` | `subjects` đi tới lớp ảnh; lớp trả vùng đổi sang điểm ảnh khung | Vùng đúng vị trí |
 | 3 | `core/contracts/fonts.py` | `faces()` không trừu tượng; `RoleFontSource` thêm phông vai trò | Danh sách phông |
-| 4 | `qa/models/finding.py`, `qa/impl/subject_overlap_rule.py`, `safe_area_rule.py`, `contrast_rule.py`, `glyph_rule.py` | `Finding.pointer`; bốn luật theo D-191 §3.3, nhận bảng gốc lớp qua hàm khởi tạo | Mỗi luật một mã |
-| 5 | `scene_keys.py`, `niche_pack.py`, `video_build_cli.py` (`lint_rules`) | Khóa `subjects`; `lint.safe_area`, `lint.contrast`; đăng ký luật và truyền bảng gốc lớp từ `origins` của EPIC-034E | `video-describe --write-docs` sinh lại giản đồ |
-| 6 | Test | Mỗi luật ca dương và ca âm; luật không khai thì không chạy; ảnh cắt bằng `picture_tones`; chữ trắng viền đen trên nền sáng là ca âm; chữ có dấu trên phông thiếu dấu; phông `.notdef` rỗng ghi `messages` | Ca của D-191 §3.10 |
+| 4 | `qa/models/finding.py`, bốn tệp luật trong `qa/impl/`, `text_layer.py`, `subtitle_layer.py`, `editorial_title.py` | `Finding.pointer`, `Finding.fix`; `glyph_only`; bốn luật theo D-191 §3.3 | Mỗi luật một mã |
+| 5 | `scene_keys.py`, `niche_pack.py`, `video_build_cli.py` (`lint_rules`), `video_make_cli.py`, `video_project_cli.py`, `video_scene_cli.py` | Khóa `subjects`; `lint.safe_area`, `lint.contrast`; đăng ký luật với bảng gốc lớp; chuyển tiếp `pointer`, `fix` | `video-describe --write-docs` sinh lại giản đồ |
+| 6 | Test | Mỗi luật ca dương và ca âm; luật không khai thì không chạy; ảnh cắt bằng `picture_tones` (vùng sau khi cắt); thẻ có tấm nền bị bỏ qua; chữ trắng viền đen trên nền sáng là ca âm; ký tự thiếu ở mọi phông; phông `.notdef` rỗng ghi `messages` | Ca của D-191 §3.10 |
 | 7 | Dự án thật | `video-build --lint-only` trên ba dự án (một dọc, `VP-021_en`, một có `motions`); xếp từng phát hiện đúng hay nhầm; đo thời gian thêm vào `--lint-only` của `VP-021_en` | Bảng trong Notes |
 | 8 | `tools/vidkit/docs/SPEC.md` hàng `VK-108`; `tools/vidkit/docs/USAGE.md` §2 (và §6 nếu có mã mới); `.agents/skills/use-vidkit/SKILL.md` | Đổi mốc `S` thành `B`; thêm hàng lệnh; một câu trong hướng dẫn ở bước dùng tính năng | Tài liệu khớp mã |
 | 9 | Thuật ngữ mới | Thêm vào `Docs/VOCABULARY/README.md` §4 | Quy tắc mã §8 |

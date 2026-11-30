@@ -88,7 +88,22 @@ Người rà đối chiếu D-191 với mã `tools/vidkit` và xác nhận phầ
 
 Người rà chưa kiểm: chạy test hay lệnh; đọc trực tiếp D-072, D-076, D-186, SRC-531; `tests/fakes` có giả của `MediaMeter` không; `Camera.transform_at` phụ thuộc khổ khung; toàn bộ bảng DoR của B, J, K.
 
+## Rà độc lập lần 2 (2026-11-30, ngữ cảnh rà mới, chỉ đọc, phạm vi phần sửa của lần 1): không đạt
+
+Người rà xác nhận đã sửa xong: tệp trộn phụ không chuẩn hóa và đơn vị `mean_db`; ngưỡng so ảnh 0; ước lượng `sample`; bảng thiết kế cũ; đích thời gian tờ 20 khung. Còn lại:
+
+| Nhóm | Phát hiện | Đã sửa ở |
+| :--- | :--- | :--- |
+| Chặn (1) | Phân loại cue theo thư mục sai: `VP-021_en`, `VP-014_en`, `VP-016_en` để nhạc và tiếng động chung một thư mục | D-191 §3.5: phân loại theo tệp cảnh (`voice`, `music`, tên `<m.id>_`, tên `<sfx.id>_`); hợp đồng H |
+| Lớn (4) | Hai chuỗi vẫn chung tệp mã; gốc lớp không tới được bộ dựng và lint; pointer sai trong tệp `include` và hai dạng khác nhau; `subjects` thiếu đường đi dữ liệu, mâu thuẫn hệ tọa độ, `LINT-CONTRAST` đo nhầm tấm nền của thẻ | D-191 §3.0 (một chuỗi D → E → F → G → C → H → I), §3.2 (`SceneSpec.origin`, `BuiltVideo.origins`, một dạng pointer), §3.3 (`subjects` sau khi cắt, đường đi qua `SceneScope` và nhà máy lớp, `glyph_only`); hợp đồng C đến I |
+| Nhỏ (7) | Phông theo vai trò; `Finding.fix`; `CONTRACTS.md` dòng 217; `ring` và viền cố định điểm ảnh; lệnh kiểm cần `prepare.py`, dự án có nhạc, chỗ trống `<bản cũ>`; `SOUND-UNDER` thiếu ngưỡng giọng và biên; ca biên (cảnh rỗng, mọi khung có chuyển động, bộ mã hóa `auto`, doctest `MediaMeter`) | D-191 §3.1, §3.3, §3.5, §3.7, §3.8, §3.9, §3.10; hợp đồng |
+
+Người rà chưa kiểm: chạy test hay lệnh; Remotion có dùng phông vai trò của gói không; bên trong `CheckRow`, `EncoderChooser`, `RoleFontSource`, `TextLayer`; từng bước của J; `$lang` trong mảng `layers`; 13 lỗi nhỏ của vòng 1 từng cái một.
+
+**Đã hết hai vòng rà theo quy tắc `develop-vidkit`.** Phần sửa của vòng 2 chưa được ai rà. Chạy vòng 3 hay không là quyết định của owner.
+
 ## Resume
-- **Kết quả đã kiểm:** vòng 1 FAIL; mọi phát hiện đã sửa ở D-191 bản 1.1 và các hợp đồng (2026-11-30).
+- **Kết quả đã kiểm:** vòng 1 và vòng 2 FAIL; mọi phát hiện đã sửa ở D-191 bản 1.2 và các hợp đồng (2026-11-30).
 - **Tiêu chí chưa đạt:** 1 (vòng cuối không còn lỗi chặn hay lỗi lớn), 2, 3.
-- **Việc kế tiếp:** rà vòng 2 trong ngữ cảnh mới, phạm vi phần sửa của vòng 1 (D-191 §3.0 đến §3.10, hợp đồng C đến J).
+- **Chặn:** hết hai vòng rà; cần owner quyết: rà vòng 3 phần sửa của vòng 2, hay chấp nhận rủi ro và để rà mã EPIC-034K bắt lỗi còn lại.
+- **Việc kế tiếp:** theo quyết định của owner.

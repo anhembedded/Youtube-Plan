@@ -28,11 +28,11 @@ gantt
     EPIC-034B Ra thiet ke                   :active, b, 2026-11-30, 2d
 
     section Work
-    EPIC-034C Kiem moi truong               :c, after d, 1d
+    EPIC-034C Kiem moi truong               :c, after g, 1d
     EPIC-034D Dai khung va to ghep          :d, after b, 2d
     EPIC-034E Doc khung bang du lieu        :e, after d, 2d
     EPIC-034F Lint bo cuc                   :f, after e, 2d
-    EPIC-034G So truoc va sau               :g, after d e, 1d
+    EPIC-034G So truoc va sau               :g, after f, 1d
     EPIC-034H Am thanh thanh bang chu       :h, after c, 2d
     EPIC-034I Uoc luong thoi gian dung      :i, after h, 2d
     EPIC-034J Huong dan va quy trinh        :j, after f g h i c, 1d
@@ -47,7 +47,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) | Thiết kế bảy tính năng | `main` / không PR | 🟡 | ✅ Done | 2026-11-30 |
-| [EPIC-034B](incomplete/EPIC-034B_review-design.md) | Rà thiết kế | `main` / không PR | 🟡 | 🟡 In progress (vòng 1 FAIL) | — |
+| [EPIC-034B](incomplete/EPIC-034B_review-design.md) | Rà thiết kế | `main` / không PR | 🟡 | 🟡 In progress (vòng 1, 2 FAIL; chờ owner) | — |
 | [EPIC-034E](incomplete/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034F](incomplete/EPIC-034F_layout-lint.md) | Lint bố cục | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ | `main` / không PR | 🟡 | 🔵 Backlog | — |
@@ -68,6 +68,7 @@ gantt
 | 2026-11-30 | EPIC-034A | Xong: D-191, sửa D-179 §4, `VK-106` đến `VK-112`, Q-045; D và J `Ready`, sáu task `Blocked` vì Q-045. |
 | 2026-11-30 | Q-045 | Owner duyệt (SRC-532); C, E, F, G, H, I `Ready`. |
 | 2026-11-30 | EPIC-034B | Rà vòng 1 FAIL (2 chặn, 9 lớn, 13 nhỏ); sửa ở D-191 bản 1.1 và hợp đồng; thứ tự làm theo hai chuỗi (D-191 §3.0). |
+| 2026-11-30 | EPIC-034B | Rà vòng 2 FAIL (1 chặn, 4 lớn, 7 nhỏ); sửa ở D-191 bản 1.2; một chuỗi D → E → F → G → C → H → I; hết hai vòng rà, chờ owner quyết vòng 3. |
 
 ---
 
@@ -75,5 +76,5 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| D-191 đạt rà (B) | C đến J | Planner | Open |
+| D-191 đạt rà (B): hết hai vòng, owner quyết vòng 3 | C đến J | Owner | Open |
 | Owner trả lời Q-045 (bảy lớp dữ liệu vào danh sách ngoại lệ `VK-49`) | C, E, F, G, H, I | Owner | ✅ Resolved (SRC-532) |

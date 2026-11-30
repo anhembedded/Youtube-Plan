@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Low — đọc phiên bản và sự có mặt của công cụ, ghi vào khung JSON.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.1 sau rà vòng 1; bắt đầu sau EPIC-034D (chuỗi lệnh).
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.2 sau rà vòng 2; bắt đầu sau EPIC-034G (một chuỗi).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — chỉ đọc môi trường.
 **Size:** S — một lệnh, một phát hiện.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034D](EPIC-034D_frame-ranges-and-sheets.md) (chuỗi lệnh D → C → H → I, D-191 §3.0); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.6
+**Depends on:** [EPIC-034G](EPIC-034G_compare-before-after.md) (D-191 bản 1.2 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.6
 
 ---
 
@@ -33,7 +33,7 @@ Ngày 2026-11-30, `video-frame` trên `VP-022_en` hỏng sau 5,6 giây với `ER
 | `tools/vidkit/vidkit/project/impl/cli.py` | đăng ký lệnh `video-*` (dòng 71 đến 100) | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** `project/contracts/environment.py` (`EnvironmentProbe`), `project/impl/environment_probe.py`, `project/impl/video_doctor_cli.py`, `project/models/options.py` (`DoctorOptions`), `project/impl/cli.py` (đăng ký), `video_project_cli.py` (phát hiện `CHECK-MOTION-DEPS`); test bốn mức; tài liệu. `tools/vidkit/docs/modules/project.md` (lệnh mới).
+- **In-scope:** `project/contracts/environment.py` (`EnvironmentProbe`), `project/impl/environment_probe.py`, `project/impl/video_doctor_cli.py`, `project/models/options.py` (`DoctorOptions`), `project/impl/cli.py` (đăng ký), `video_project_cli.py` (phát hiện `CHECK-MOTION-DEPS`); test bốn mức; tài liệu. `tools/vidkit/docs/modules/project.md` (lệnh mới). Tệp chung với task khác của chuỗi (sửa lần lượt): `project/models/options.py`, `video_build_cli.py`, `tests/module/architecture/test_classes.py`, SPEC, USAGE, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `modules/*.md`, Vocabulary §4.
 - **Out-of-scope:** tự cài phụ thuộc; sửa `RemotionMotionRenderer`.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 

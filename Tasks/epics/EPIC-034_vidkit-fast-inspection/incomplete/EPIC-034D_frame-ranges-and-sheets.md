@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — thêm cờ cho lệnh đã có và tách phần ghép tờ của `video-review`.
-**Readiness:** Ready — không dùng lớp dữ liệu mới (chỉ thêm trường vào `FrameOptions`); D-191 bản 1.1 §3.1, §3.2a; task đầu của cả hai chuỗi.
+**Readiness:** Ready — không dùng lớp dữ liệu mới; D-191 bản 1.2 §3.1, §3.2a; task đầu của chuỗi.
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — dùng mã vẽ khung đã có; ảnh vàng không đổi.
 **Size:** M — nhiều cờ, một đầu ra tờ ghép, `record_data`.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034B](EPIC-034B_review-design.md) (task đầu của cả hai chuỗi, D-191 §3.0); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.0, §3.1, §3.2a
+**Depends on:** [EPIC-034B](EPIC-034B_review-design.md) (D-191 bản 1.2 §3.0: một chuỗi D → E → F → G → C → H → I; D đứng đầu); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.0, §3.1, §3.2a
 
 ---
 
@@ -35,7 +35,7 @@
 | `tools/vidkit/vidkit/core/contracts/reporter.py`, `tools/vidkit/vidkit/project/impl/json_reporter.py` | `Reporter.record_finding`, `JsonReporter.envelope` | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** `video_frame_cli.py` (cờ, chọn giây; tách phần chọn giây sang `project/impl/frame_times.py` nếu tệp vượt 400 dòng), `FrameOptions` (trường mới có mặc định), `qa.SheetMaker.tile` và `GridSheetMaker.tile`; `core.Reporter.record_data` và `record_finding(pointer=None)` (không trừu tượng), `JsonReporter` ghi khóa mới, từ chối khóa của khung, ghi `pointer` của phát hiện; `tools/vidkit/docs/CONTRACTS.md`, `tools/vidkit/docs/modules/qa.md` (`SheetMaker`, `GridSheetMaker`); test; tài liệu.
+- **In-scope:** `video_frame_cli.py` (cờ, chọn giây; tách phần chọn giây sang `project/impl/frame_times.py` nếu tệp vượt 400 dòng), `FrameOptions` (trường mới có mặc định), `qa.SheetMaker.tile` và `GridSheetMaker.tile`; `core.Reporter.record_data` và `record_finding(pointer=None)` (không trừu tượng), `JsonReporter` ghi khóa mới, từ chối khóa của khung, ghi `pointer` của phát hiện; `tools/vidkit/docs/CONTRACTS.md`, `tools/vidkit/docs/modules/qa.md` (`SheetMaker`, `GridSheetMaker`); test; tài liệu. Tệp chung với task khác của chuỗi (sửa lần lượt): `project/models/options.py`, `video_build_cli.py`, `tests/module/architecture/test_classes.py`, SPEC, USAGE, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `modules/*.md`, Vocabulary §4.
 - **Out-of-scope:** `--info` (EPIC-034E), `--compare` (EPIC-034G).
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 
@@ -53,7 +53,7 @@
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** D-191 §3.1: cờ `--from/--to` kèm `--every` hay `--count`, `--scene` (khung cuối `end − 1/fps`), `--join` (chuyển cảnh: vùng chồng; cắt thẳng: ±0,5 giây quanh ranh giới; cảnh cuối là lỗi), `--scale`, `--sheet`, `--max-frames` (60); `SheetMaker.tile(frames, out)` và `make` gọi `tile`. D-191 §3.2a: `Reporter.record_data(key, value)`, `record_finding(pointer=None)`.
+- **Locked option / approach:** D-191 §3.1: cờ `--from/--to` kèm `--every` hay `--count`, `--scene` (giới hạn từ `SequentialScene.slots()`, khung cuối `end − 1/fps`), `--join` (chuyển cảnh: vùng chồng; cắt thẳng: ±0,5 giây quanh ranh giới tính từ `slots()`; cảnh cuối là lỗi), `--scale`, `--sheet`, `--max-frames` (60); `SheetMaker.tile(frames, out)` và `make` gọi `tile`. D-191 §3.2a: `Reporter.record_data(key, value)`, `record_finding(pointer=None)`.
 - **Rationale:** mở rộng thứ đã có, không làm bản thứ hai (D-191 §2, CR-1 của EPIC-034A).
 - **Decision / authority reference:** [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.0, §3.1, §3.2a; SRC-530.
 
@@ -64,7 +64,7 @@
 | 2 | `qa/contracts/review.py`, `qa/impl/grid_sheet_maker.py` | Thêm `tile(frames: Sequence[tuple[str, Image]], out: Path) -> Sheets`; `make` lấy khung rồi gọi `tile` với nhãn `f"{t:.1f}s"` | Tờ của `video-review` giữ nguyên byte |
 | 3 | `options.py` | `FrameOptions` thêm `start`, `end`, `every`, `count`, `scenes_named`, `join`, `scale`, `sheet`, `max_frames` có mặc định | Người gọi cũ không đổi |
 | 4 | `video_frame_cli.py` | Nhóm loại trừ `--at` với `--from`, `--scene`, `--join`; tính danh sách giây từ cảnh (`placed_layers` và tên cảnh) và `joins()`; kiểm trần; vẽ; thu nhỏ; `--sheet` gọi `GridSheetMaker(None, tile=..., columns=...).tile` | Ảnh hay tờ trong `build/frames/`; `record_output` |
-| 5 | Test | Unit: phép chọn giây (bước, số khung, đầu giữa cuối, khung cuối của cảnh cuối, chuyển cảnh, cắt thẳng, cảnh cuối, vượt trần); `record_data` từ chối khóa của khung; module: `tile` nhãn và số trang; so byte tờ `video-review` trên khung giả; integration: `--scene ... --sheet --json` trên dự án mẫu; đo tờ 20 khung trên `VP-021_en` | Ca của D-191 §3.10 |
+| 5 | Test | Unit: phép chọn giây (bước, số khung, đầu giữa cuối, khung cuối của cảnh cuối, cảnh rỗng, chuyển cảnh, cắt thẳng, cảnh cuối, vượt trần); `record_data` từ chối khóa của khung; module: `tile` nhãn và số trang; so byte tờ `video-review` trên khung giả; integration: `--scene ... --sheet --json` trên dự án mẫu; đo tờ 20 khung trên `VP-021_en` | Ca của D-191 §3.10 |
 | 6 | `tools/vidkit/docs/SPEC.md` hàng `VK-106`; `tools/vidkit/docs/USAGE.md` §2 (và §6 nếu có mã mới); `.agents/skills/use-vidkit/SKILL.md` | Đổi mốc `S` thành `B`; thêm hàng lệnh; một câu trong hướng dẫn ở bước dùng tính năng | Tài liệu khớp mã |
 | 7 | Thuật ngữ mới | Thêm vào `Docs/VOCABULARY/README.md` §4 | Quy tắc mã §8 |
 | 8 | Toàn bộ | Chạy `cd tools/vidkit && python run_tests.py` và `python .github/scripts/check_docs.py`; chạy lệnh trên dự án thật, ghi số đo vào Notes | Bốn mức đạt; guard OK |
@@ -81,7 +81,7 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --from 0 --to 10 --every 0.5 --sheet --scale 0.5 --json` | Một tờ, `outputs` kind `sheet` | Not done | Not done |
+| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --from 0 --to 10 --every 0.5 --sheet --scale 0.5 --json` | Một tờ, `outputs` kind `sheet` | Not done | Not done |
 | 2 | `cd tools/vidkit && python run_tests.py`; đo trên `VP-021_en` và một dự án dọc | Bốn mức đạt; số đo trong Notes | Not done | Not done |
 | 3 | `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --from 0 --to 100 --every 0.1`; test unit của `record_data` | Thoát 1, lỗi có `fix`; test đạt | Not done | Not done |
 | 4 | `grep -n "VK-106" tools/vidkit/docs/SPEC.md`; `grep -n "\-\-sheet" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Mốc `B`; có dòng | Not done | Not done |

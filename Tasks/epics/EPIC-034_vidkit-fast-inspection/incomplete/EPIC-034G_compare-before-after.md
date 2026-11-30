@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Low — vẽ cùng giây từ hai tệp cảnh và đo khác nhau.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.1 sau rà vòng 1; bắt đầu sau EPIC-034D và EPIC-034E.
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.2 sau rà vòng 2; bắt đầu sau EPIC-034F (một chuỗi).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — chỉ đọc hai tệp cảnh.
 **Size:** S — một cờ, một tờ hai cột.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034D](EPIC-034D_frame-ranges-and-sheets.md), [EPIC-034E](EPIC-034E_frame-inspect-data.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.4
+**Depends on:** [EPIC-034F](EPIC-034F_layout-lint.md) (D-191 bản 1.2 §3.0: một chuỗi D → E → F → G → C → H → I; cần cả D và E); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.4
 
 ---
 
@@ -32,7 +32,7 @@
 | `tools/vidkit/vidkit/qa/impl/grid_sheet_maker.py` | `GridSheetMaker.tile` (EPIC-034D) | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** `--compare` ở `video-frame`; phép đo khác nhau ở `project/impl/frame_diff.py` (lớp trừu tượng `FrameDiff` ở `project/contracts`); tờ hai cột; `frames[].diff`; test; tài liệu.
+- **In-scope:** `--compare` ở `video-frame`; phép đo khác nhau ở `project/impl/frame_diff.py` (lớp trừu tượng `FrameDiff` ở `project/contracts`); tờ hai cột; `frames[].diff`; test; tài liệu. Tệp chung với task khác của chuỗi (sửa lần lượt): `project/models/options.py`, `video_build_cli.py`, `tests/module/architecture/test_classes.py`, SPEC, USAGE, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `modules/*.md`, Vocabulary §4.
 - **Out-of-scope:** lấy bản cũ từ Git trong lệnh; quyết bản nào tốt hơn.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 
@@ -75,7 +75,7 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --scene SC-1 --compare <bản cũ> --json` | Tờ hai cột; `diff` có số | Not done | Not done |
+| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --scene SC-1 --compare examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en/scenes.json --json` | Tờ hai cột; mọi `diff` bằng 0 (so với chính nó) | Not done | Not done |
 | 2 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
 | 3 | `grep -n "\-\-compare" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
 

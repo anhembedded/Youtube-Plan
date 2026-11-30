@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — ước lượng từ lịch sử và lần vẽ thử, đo sai số trên dự án thật.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.1 sau rà vòng 1; bắt đầu sau EPIC-034H (chuỗi lệnh).
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.2 sau rà vòng 2; bắt đầu sau EPIC-034H (một chuỗi).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — ước lượng lệch nhiều làm chọn sai mức chất lượng.
 **Size:** M — sổ thời gian, ước lượng, đo.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034H](EPIC-034H_audio-as-text.md) (chuỗi lệnh, D-191 §3.0); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
+**Depends on:** [EPIC-034H](EPIC-034H_audio-as-text.md) (D-191 bản 1.2 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
 
 ---
 
@@ -33,7 +33,7 @@
 | `tools/vidkit/vidkit/render/contracts/stopwatch.py` | `Stopwatch` | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** `project/contracts/` (`RunEstimator`, `RunHistory`), `project/impl/` (ước lượng, sổ `build/run-times.jsonl`); `RunEstimate`; `--estimate-only` ở `video-build` và `video-make`; khóa `estimate`; test; tài liệu. `tools/vidkit/docs/modules/project.md`.
+- **In-scope:** `project/contracts/` (`RunEstimator`, `RunHistory`), `project/impl/` (ước lượng, sổ `build/run-times.jsonl`); `RunEstimate`; `--estimate-only` ở `video-build` và `video-make`; khóa `estimate`; test; tài liệu. `tools/vidkit/docs/modules/project.md`. Tệp chung với task khác của chuỗi (sửa lần lượt): `project/models/options.py`, `video_build_cli.py`, `tests/module/architecture/test_classes.py`, SPEC, USAGE, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `modules/*.md`, Vocabulary §4.
 - **Out-of-scope:** làm dựng nhanh hơn.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 
@@ -58,7 +58,7 @@
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
 | 1 | `project/contracts/`, `project/impl/`, `project/models/`, `DATA_ALLOWLIST` | `RunHistory` (đọc, thêm dòng ở `project.output`), `RunEstimator` (`history`, `sample`), `RunEstimate` | Hai cách ước lượng |
-| 2 | `video_build_cli.py`, `video_make_cli.py` | In ước lượng trước pha vẽ; ghi khóa `estimate`; ghi sổ khi dựng xong; `--estimate-only` thoát 0 không ghi gì | Ước lượng hiện ra |
+| 2 | `video_build_cli.py`, `video_make_cli.py` | Chọn bộ mã hóa thật trước; in ước lượng trước pha vẽ; ghi khóa `estimate`; ghi sổ khi dựng xong; `--estimate-only` thoát 0 không ghi gì | Ước lượng hiện ra |
 | 3 | Test | Lịch sử giả cho đúng phép nhân; `--estimate-only` (kể cả dự án có `motions`) không ghi tệp nào; `encoder` ghi bộ mã hóa thật; khung JSON | Ca của D-191 §3.10 |
 | 4 | Dự án thật | Hai dự án, mỗi dự án hai mức chất lượng: ước lượng và thời gian thật | Bảng sai số trong Notes |
 | 5 | `tools/vidkit/docs/SPEC.md` hàng `VK-112`; `tools/vidkit/docs/USAGE.md` §2 (và §6 nếu có mã mới); `.agents/skills/use-vidkit/SKILL.md` | Đổi mốc `S` thành `B`; thêm hàng lệnh; một câu trong hướng dẫn ở bước dùng tính năng | Tài liệu khớp mã |
@@ -77,7 +77,7 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python -m vidkit video-build examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --estimate-only --json` | Khóa `estimate`; không tệp mới trong `build/` | Not done | Not done |
+| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-build examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --estimate-only --json` | Khóa `estimate`; không tệp mới trong `build/` | Not done | Not done |
 | 2 | `cd tools/vidkit && python run_tests.py`; dựng hai dự án thật | Bốn mức đạt; bảng sai số | Not done | Not done |
 | 3 | `grep -n "estimate-only" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
 

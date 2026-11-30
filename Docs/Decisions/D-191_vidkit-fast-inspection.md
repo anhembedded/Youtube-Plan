@@ -2,7 +2,7 @@
 
 **Scope:** [EPIC-034](../../Tasks/epics/EPIC-034_vidkit-fast-inspection/README.md)
 **Date:** 2026-11-30
-**Status:** Accepted, bản 1.1 sau rà vòng 1 (FAIL, đã sửa; chờ rà lại phần sửa ở [EPIC-034B](../../Tasks/epics/EPIC-034_vidkit-fast-inspection/incomplete/EPIC-034B_review-design.md))
+**Status:** Accepted, bản 1.2 sau rà vòng 2 (FAIL, đã sửa; phần sửa của vòng 2 chưa được rà, xem §6; rà ở [EPIC-034B](../../Tasks/epics/EPIC-034_vidkit-fast-inspection/incomplete/EPIC-034B_review-design.md))
 **Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-530](../README.md#7-source-register)) và bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md). Bảy giá trị mới: owner duyệt [Q-045](../README.md#5-open-question-register) ngày 2026-11-30 (SRC-532).
 **Answers:** EPIC-034A
 
@@ -51,20 +51,15 @@
 
 ## 3. Decision
 
-🤖 Chọn các phương án in đậm. Các số `VK-106` đến `VK-112` mới trong `tools/vidkit/docs/SPEC.md` (mốc `S` cho tới khi task cài đặt chuyển thành `B`). Bản 1.1 sau rà vòng 1 (§6).
+🤖 Chọn các phương án in đậm. Các số `VK-106` đến `VK-112` mới trong `tools/vidkit/docs/SPEC.md` (mốc `S` cho tới khi task cài đặt chuyển thành `B`). Bản 1.2 sau rà vòng 2 (§6).
 
 ### 3.0 Thứ tự làm và tệp chung
-Các task sửa chung tệp, nên chạy **lần lượt** theo chuỗi; không chạy hai task của cùng chuỗi cùng lúc trong một thư mục làm việc.
-- **D trước hết:** D thêm `Reporter.record_data` (§3.2a), cái mà E, H, I cần.
-- **Chuỗi hình:** D → E → F, và E → G (D và E cùng sửa `video_frame_cli.py`, `FrameOptions`).
-- **Chuỗi lệnh:** D → C → H → I (C, H, I cùng sửa `project/impl/cli.py`, `project/models/options.py`, `video_build_cli.py`).
-- Hai chuỗi chạy song song được chỉ khi mỗi chuỗi ở worktree riêng và rebase trước khi push: chúng còn chung `SPEC.md`, USAGE §2, `use-vidkit/SKILL.md`, `CONTRACTS.md`, Vocabulary §4 (sửa ở các hàng khác nhau).
-- J sau khi C đến I xong.
+Các task sửa chung nhiều tệp mã (`project/models/options.py`, `video_build_cli.py`, `video_make_cli.py`, `video_project_cli.py`, `video_scene_cli.py`, `tests/module/architecture/test_classes.py`) và tài liệu (`SPEC.md`, USAGE, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `modules/*.md`, Vocabulary §4). Vì vậy chạy **một chuỗi, lần lượt**: D → E → F → G → C → H → I, rồi J. D đứng đầu vì nó thêm `Reporter.record_data` (§3.2a) mà E, H, I cần. Mỗi hợp đồng liệt kê các tệp chung nó sửa.
 
 ### 3.1 Chọn giây, thu nhỏ, tờ ghép (tính năng 3, `VK-106`, EPIC-034D)
 - `video-frame` nhận thêm, loại trừ nhau với `--at`: `--from A --to B` kèm `--every S` hoặc `--count N`; `--scene SC-n [SC-m ...]`; `--join SC-n`. Giây ngoài `[0, độ dài)` là lỗi như hiện nay.
-  - `--scene`: mặc định ba khung: `start`, giữa, và `end − 1/fps` của cảnh (khung cuối luôn nằm trong video, kể cả cảnh cuối); với `--count N` thì N khung đều trong `[start, end − 1/fps]`.
-  - `--join SC-n`: chỗ nối giữa `SC-n` và cảnh sau, ở giây ranh giới hai cảnh tính từ `placed_layers` (offset của cảnh sau). Có chuyển cảnh (`Join.frames > 0`): N khung (mặc định 6) đều qua vùng chồng `frames / fps`; cắt thẳng (`Join.frames == 0`): N khung đều trong `[ranh giới − 0.5, ranh giới + 0.5)` giây, kẹp vào video. `SC-n` là cảnh cuối thì lỗi có `fix`.
+  - `--scene`: giới hạn cảnh lấy từ `SequentialScene.slots()` (cảnh rỗng không có lớp vẫn có khe); mặc định ba khung: `start`, giữa, và `end − 1/fps` của cảnh (khung cuối luôn nằm trong video, kể cả cảnh cuối); với `--count N` thì N khung đều trong `[start, end − 1/fps]`.
+  - `--join SC-n`: chỗ nối giữa `SC-n` và cảnh sau, ở giây ranh giới hai cảnh tính từ `SequentialScene.slots()`. Có chuyển cảnh (`Join.frames > 0`): N khung (mặc định 6) đều qua vùng chồng `frames / fps`; cắt thẳng (`Join.frames == 0`): N khung đều trong `[ranh giới − 0.5, ranh giới + 0.5)` giây, kẹp vào video. `SC-n` là cảnh cuối thì lỗi có `fix`.
 - `--scale F` (`0 < F <= 1`): ảnh ra thu nhỏ theo `F`, cạnh làm tròn chẵn. Khung vẫn vẽ đủ khổ rồi mới thu.
 - `--sheet`: ghi tờ thay cho từng PNG: `build/frames/sheet_01.png`... Ô rộng bằng khung nhân `F`, cột mặc định 4 (khung dọc) hay 3 (khung ngang), nhãn ô là giây và tên cảnh (`12.5s SC-3`). `--join` mặc định ghi tờ một hàng.
 - Trần `--max-frames` mặc định 60: giới hạn của công cụ để một lệnh gõ nhầm không vẽ hàng nghìn khung; vượt trần là `VidkitError` có `fix`. Đây là số của công cụ, không phải luật kênh (D-076).
@@ -77,9 +72,12 @@ Các task sửa chung tệp, nên chạy **lần lượt** theo chuỗi; không 
   `{"second", "scene", "image", "layers": [{"fx", "kind", "text", "box", "pointer"}], "subtitle": {"text", "box", "burned"} | null}`.
   `box` là `[x0, y0, x1, y1]` điểm ảnh của khung (từ `Layer.bounds`; nhãn của lớp bản đồ từ `qa.ink_rects`), `null` khi lớp không biết. `image` là đường dẫn PNG hay `null`. `subtitle.box` là `null` khi phụ đề không in vào hình (Long, D-186). `--no-image` bỏ việc vẽ. Chế độ chữ in một dòng cho mỗi lớp. Không có trường `beat`: dự án tách thư mục theo beat dùng tên cảnh làm tên thư mục (D-188), nên `scene` đã là beat.
 - **Gốc của lớp (`LayerOrigin(file, pointer, scene)`):**
-  - `resolve_includes` (`project/impl/scene_includes.py`) trả thêm, cho mỗi cảnh, chỉ số của cảnh trong tệp chứa nó (hôm nay chỉ trả đường dẫn tệp).
-  - `SceneGraphBuilder.build_scene` nhận thêm tham số tùy chọn `origins: dict[int, LayerOrigin] | None = None`; `ProjectSceneBuilder` ghi vào đó, với khóa `id()` của chính đối tượng lớp nó tạo, giá trị là tệp và JSON Pointer (RFC 6901) `/scenes/<chỉ số trong tệp>/layers/<chỉ số lớp>`. Kiểu trả về không đổi. Lớp phụ đề và lớp công cụ tự thêm không có trong bảng (`pointer` `null`).
-  - `TimedLayer` (bọc lớp để đo thời gian) chỉ dùng trong `video-bench`, nên `id()` của lớp ở `video-frame` và lint là của lớp gốc; test giữ điều đó.
+  - `resolve_includes` (`project/impl/scene_includes.py`) trả thêm, cho mỗi cảnh, chỉ số và dạng của nó trong tệp chứa nó (tệp chính: phần tử của `scenes`; tệp `include` là danh sách: phần tử của danh sách; tệp `include` là một đối tượng: chính đối tượng).
+  - `SceneSpec` (`project/models/scene_model.py`) thêm trường `origin: tuple[str, str] | None` (tệp tính từ thư mục dự án, JSON Pointer RFC 6901 của cảnh); `SceneFileReader.read` (`scene_file_reader.py`) điền từ kết quả trên, thay vì bỏ đi như hôm nay.
+  - Pointer của cảnh theo dạng tệp: `/scenes/<i>` (tệp chính), `/<i>` (tệp `include` là danh sách), rỗng (tệp `include` là đối tượng); pointer của lớp thêm `/layers/<j>`. Cảnh dùng `$lang` cho `layers`: pointer chỉ tới cảnh, không tới lớp.
+  - Một dạng duy nhất ở mọi chỗ (`--info`, phát hiện lint): `"<tệp tính từ thư mục dự án>#<pointer>"`, ví dụ `scenes/SC-3/scene.json#/layers/2`.
+  - `SceneGraphBuilder.build_scene` nhận thêm tham số tùy chọn `origins: dict[int, LayerOrigin] | None = None`; `ProjectSceneBuilder` ghi vào đó với khóa `id()` của chính đối tượng lớp nó tạo. `ProjectVideoBuilder.build` (`project_video_builder.py`, người gọi duy nhất) giữ bảng và đưa vào kết quả dựng: `BuiltVideo` (`project/models/video_build.py`) thêm trường `origins`. `compose_video` (`video_build_cli.py`) trả kết quả đó cho `video-frame` và cho `lint_rules` (§3.3).
+  - Lớp phụ đề và lớp công cụ tự thêm không có trong bảng (`pointer` `null`). `TimedLayer` chỉ dùng trong `video-bench`, nên `id()` ở `video-frame` và lint là của lớp gốc; test giữ điều đó.
 - Hàm lấy hộp mực của lớp bản đồ trong `TextOverlapRule._map_rects` tách thành `qa.ink_rects(layer, t, ctx, size)` dùng chung; lint và `--info` cho cùng một hộp.
 - Mục tiêu: `--info --no-image` hai giây trên `VP-021_en` dưới 5 giây.
 
@@ -89,25 +87,27 @@ Các task sửa chung tệp, nên chạy **lần lượt** theo chuỗi; không 
 
 ### 3.3 Lint bố cục (tính năng 2, `VK-108`, EPIC-034F)
 Bốn luật, mỗi luật một mã, chạy trong `video-build --lint-only` và lint của `video-make`. Phát hiện có `scene`, `second`, `pointer` và `fix`.
-- **Đưa `pointer` vào `qa`:** `qa` không được nhập `project`, nên `lint_rules` (ở `project`) truyền cho từng luật mới một `Mapping[int, str]` (khóa `id()` của lớp, giá trị `"<tệp>#<pointer>"`) qua hàm khởi tạo; `qa.Finding` thêm trường `pointer: str | None = None`.
+- **Đưa `pointer` vào `qa`:** `qa` không được nhập `project`, nên `lint_rules` (ở `project`) nhận `BuiltVideo.origins` và truyền cho từng luật mới một `Mapping[int, str]` (khóa `id()` của lớp, giá trị dạng `"<tệp>#<pointer>"` của §3.2) qua hàm khởi tạo; `qa.Finding` thêm trường `pointer: str | None = None` và `fix: str | None = None` (hôm nay `Finding` không có `fix`). Các chỗ gọi `record_finding` với phát hiện lint chuyển tiếp `pointer` và `fix`: `video_build_cli.py` (dòng 241), `video_make_cli.py` (dòng 201), `video_project_cli.py` (dòng 89), `video_scene_cli.py` (dòng 139).
 
 | Mã | Bắt | Bật khi | Ngưỡng và nguồn |
 | :--- | :--- | :--- | :--- |
-| `LINT-SUBJECT` | Mực chữ đè vùng hình chính | Tệp cảnh có khóa mới `subjects`: `{"VA-01": [[x0, y0, x1, y1], ...]}`, điểm ảnh của ảnh gốc như khóa camera | Không ngưỡng: vùng do người viết cảnh khai |
+| `LINT-SUBJECT` | Mực chữ đè vùng hình chính | Tệp cảnh có khóa mới `subjects`: `{"VA-01": [[x0, y0, x1, y1], ...]}`, cùng hệ tọa độ với khóa camera (điểm ảnh của ảnh sau khi cắt bằng `picture_tones`, vì camera dựng trên ảnh đã cắt) | Không ngưỡng: vùng do người viết cảnh khai |
 | `LINT-SAFE-AREA` | Mực chữ (trừ phụ đề, đã có dải riêng) nằm trong vùng giao diện nền tảng che | `pack.json` có `lint.safe_area` `{"top", "bottom", "left", "right"}` (điểm ảnh của khung tham chiếu `Theme`) | Không có mặc định: YouTube không công bố vùng này trong trang trợ giúp; owner đo trên ảnh chụp màn hình |
 | `LINT-CONTRAST` | Chữ khó đọc trên nền | `pack.json` có `lint.contrast` `{"min": số}` | Gợi ý 4.5 (WCAG chữ thường, SRC-531); WCAG viết cho trang web, nên chỉ là điểm bắt đầu |
 | `LINT-GLYPH` | Ký tự không có trong phông | Luôn bật, mức `warning` | Không ngưỡng: lỗi của dữ liệu |
 
 - `LINT-SAFE-AREA` khác lề `safe_left`, `safe_right` của `Theme`: lề `Theme` là chỗ công cụ đặt chữ (bố cục); `lint.safe_area` là vùng nút và chú thích của ứng dụng nền tảng che lên video. Hai số không thay nhau.
-- `LINT-SUBJECT`: `Layer.protected_regions(t)` đổi thành `protected_regions(t, size)` (hôm nay chỉ `TimedLayer` chuyển tiếp nó; `tools/vidkit/docs/modules/scene.md` sửa cùng commit). `ImageLayer` và lớp ảnh dùng khóa `camera` trả vùng `subjects` của ảnh mình, đổi sang điểm ảnh khung: trước hết trừ phần cắt `crop` của `picture_tones` (nếu ảnh bị cắt), rồi qua `Camera.transform_at(t)` (lớp có camera) hay tỉ lệ và tâm như `ImageLayer.draw` (ảnh vừa khung). Thời điểm kiểm như `LINT-OVERLAP`.
+- `LINT-SUBJECT`: `Layer.protected_regions(t)` đổi thành `protected_regions(t, size)` (hôm nay chỉ `TimedLayer` chuyển tiếp nó; `tools/vidkit/docs/modules/scene.md` dòng 112 và `tools/vidkit/docs/CONTRACTS.md` dòng 217 sửa cùng commit). Đường đi của dữ liệu: `SceneFileSpec.subjects` → `SceneScope` (`project/models/video_build.py`) → các nhà máy lớp ảnh trong `layer_factories.py` (`ImageLayer` và `FX-02` `PanTiltReveal`) → lớp nhận vùng qua hàm khởi tạo. Lớp đổi vùng sang điểm ảnh khung qua `Camera.transform_at(t)` (lớp có camera) hay tỉ lệ và tâm như `ImageLayer.draw` (ảnh vừa khung). Không cần trừ phần cắt vì vùng đã ở hệ tọa độ sau khi cắt. Thời điểm kiểm như `LINT-OVERLAP`.
 - `LINT-CONTRAST`, một thời điểm cho mỗi lớp chữ (giữa khoảng hiện của nó):
-  - Vẽ riêng lớp chữ lên khung trong suốt (`Layer.draw` trên canvas trong suốt): lấy mặt nạ, màu chữ (màu đục nhiều nhất ở lõi mặt nạ) và màu viền (màu ở mép mặt nạ, nếu viền dày từ 2 điểm ảnh).
-  - Vẽ khung đủ ở thời điểm đó; nền là trung vị độ sáng tương đối của các điểm ảnh trong vành rộng `ring` điểm ảnh (mặc định 6, tham số của luật) quanh mặt nạ.
+  - Chỉ xét lớp chỉ có nét chữ: `Layer` thêm thuộc tính không trừu tượng `glyph_only` (mặc định `False`; `TextLayer`, `SubtitleLayer`, `EditorialTitle` trả `True`). Thẻ, `mini_map`, `timeline`, `ruler_timeline` có tấm nền riêng nên không xét.
+  - Vẽ riêng lớp chữ lên khung trong suốt (`Layer.draw` trên canvas trong suốt): lấy mặt nạ, màu chữ (màu đục nhiều nhất ở lõi mặt nạ) và màu viền (màu ở mép mặt nạ, nếu viền dày từ 2 × (bề rộng khung ÷ `Theme.reference_width`) điểm ảnh).
+  - Vẽ khung đủ ở thời điểm đó; nền là trung vị độ sáng tương đối của các điểm ảnh trong vành rộng `ring` điểm ảnh quanh mặt nạ; `ring` = 6 × (bề rộng khung ÷ `Theme.reference_width`), tham số của luật.
   - Đạt khi `C(chữ, nền) >= min`, hoặc có viền và `C(chữ, viền) >= min` (viền tách chữ khỏi nền). `C` là tỉ số WCAG.
   - Bỏ qua thời điểm có lớp chuyển động (Remotion) đang hiện, vì lint chạy trước pha dựng chuyển động; số lớp bỏ qua in ở `messages`.
   - Mức `warning`. Đích thời gian: thêm dưới 30 giây vào `--lint-only` của `VP-021_en` (F đo).
 - `LINT-GLYPH`:
-  - `FontSource` thêm phương thức không trừu tượng `faces() -> tuple[ImageFont, ...]` (mặc định `(load(48), load(48, bold=True))`; `RoleFontSource` thêm phông các vai trò). Lớp chữ và thẻ dùng `load(px, bold)`, nên ký tự được so với phông thường và phông đậm; chữ trong `props` của `motions` được so với phông các vai trò của gói (trình duyệt của Remotion dùng các phông này).
+  - `FontSource` thêm phương thức không trừu tượng `faces() -> tuple[ImageFont, ...]` (mặc định `(load(48), load(48, bold=True))`; `RoleFontSource` thêm phông các vai trò). Lớp chữ dùng `load(px, bold)`, còn thẻ, `object_caption` và lớp bản đồ dùng `load_role`; lớp không cho biết phông nó dùng.
+  - Vì vậy luật báo một ký tự khi nó thiếu ở **mọi** phông của `faces()`: không báo nhầm khi chỉ một phông vai trò thiếu dấu. Giới hạn ghi ở USAGE §6: ký tự có trong một phông nhưng thiếu trong đúng phông lớp đang dùng thì luật không bắt; `--info` và mắt người vẫn cần.
   - Ký tự thiếu: bitmap của nó (`font.getmask`) trùng bitmap của U+10FFFD (vùng dùng riêng, chắc chắn không có). Phông không phải `FreeTypeFont`, hoặc ô `.notdef` rỗng, thì luật không kiểm được phông đó và ghi một dòng `messages` thay vì phát hiện.
   - Chữ của lớp chữ, thẻ, phụ đề và `props` chữ của `motions`; bỏ khoảng trắng.
 - Khóa `subjects` vào `scene_keys` và giản đồ JSON (`video-describe --write-docs`); bảng mã ở USAGE §6.
@@ -121,12 +121,12 @@ Bốn luật, mỗi luật một mã, chạy trong `video-build --lint-only` và
 
 ### 3.5 Âm thanh dạng chữ (tính năng 5, `VK-110`, EPIC-034H)
 - Lệnh mới `video-sound <dự án> [--scenes <tệp>] [--json]`: dựng cảnh (không vẽ khung), lập kế hoạch âm thanh, trộn vào `<output>/sound/`. Không đụng video, manifest hay bản rà.
-- **Loại của cue:** `SoundCue` không mang loại, và không đổi. `video-sound` phân loại theo đường dẫn: bằng `project.voice` là giọng; bằng `project.music` hoặc nằm trong `project.music_dir` là nhạc; còn lại là tiếng động.
+- **Loại của cue:** `SoundCue` không mang loại, và không đổi. `video-sound` phân loại theo tệp cảnh, như cách `ProjectAudioPlanner` chọn tệp: bằng `project.voice` là giọng; bằng `project.music`, hoặc tên tệp bắt đầu bằng `"<m.id>_"` của một mục `music` trong cảnh, là nhạc; tên bắt đầu bằng `"<sfx.id>_"` của một mục `sfx` là tiếng động. Không theo thư mục: `VP-021_en`, `VP-014_en`, `VP-016_en` để nhạc và tiếng động chung một thư mục (`sounds` bằng `music_dir`).
 - **Ba lần trộn:** tệp đủ dùng `built.loudness` (như `video-build`); tệp chỉ giọng và tệp chỉ nhạc trộn **không** chuẩn hóa độ to (`loudness=None`), để giữ chênh lệch thật giữa hai bên.
 - **Đo:** `qa.MediaMeter` thêm hai phương thức trừu tượng: `levels_between(path, start, end) -> Levels` (ebur128 của đoạn) và `mean_between(path, start, end) -> float | None` (`volumedetect` của đoạn, cùng loại số `mean_db` mà bộ lập kế hoạch nhạc nền dùng). Cài ở `FfmpegMeter`, giả ở `tests/fakes/`.
 - Khóa `sound`: `{"scenes": [{"scene", "start", "end", "lufs", "peak_dbfs", "voice_mean_db", "music_mean_db", "voice_over_music_db", "silences": [[s, e]], "cues": [{"file", "kind", "start", "end", "gain_db"}]}], "whole": {"lufs", "peak_dbfs"}}`. `lufs` và `peak_dbfs` đo trên tệp đủ; `peak_dbfs` là đỉnh mẫu (`Levels.peak`), không phải đỉnh thật. Chế độ chữ in một bảng theo cảnh.
 - **Phát hiện** (mức `warning`; `video-sound` thoát 0 trừ khi lỗi):
-  - `SOUND-UNDER`: cảnh có cả giọng và nhạc mà `voice_over_music_db` (hiệu hai `mean_db`, cùng đơn vị với `bed_below_db`) nhỏ hơn cận dưới của `bed_below_db` trong gói (mặc định 26 dB).
+  - `SOUND-UNDER`: cảnh có giọng (`voice_mean_db` cao hơn `silence_noise_db` của hồ sơ rà; `volumedetect` trả khoảng −91 dB khi im) và có nhạc, mà `voice_over_music_db` (hiệu hai `mean_db`, cùng đơn vị với `bed_below_db`) nhỏ hơn cận dưới của `bed_below_db` trong gói trừ một biên `under_margin_db`. Biên là tham số của lệnh; giá trị mặc định do EPIC-034H đặt từ độ dao động đo được giữa các cảnh của `VP-021_en` và ghi nguồn ở USAGE, vì mức trung bình theo cảnh dao động vài dB.
   - `SOUND-SILENCE`: khoảng lặng trong cảnh có giọng dài hơn `silence_seconds` (mức dưới `silence_noise_db`) của hồ sơ rà, như hàng `AU-4`.
 - Lint `LINT-SFX-*` chạy kèm như ở `video-build`.
 
@@ -140,17 +140,18 @@ Bốn luật, mỗi luật một mã, chạy trong `video-build --lint-only` và
 - Trước khi dựng, `video-build` (và `video-make`) in `estimate: khoảng N s` và ghi khóa `estimate` `{"seconds", "method", "parts"}`:
   - **`history`** (có lần dựng trước cùng `quality` và `encoder`): mỗi pha của lần gần nhất nhân tỉ lệ số khung; pha `render and encode` chia thêm tỉ lệ số tiến trình.
   - **`sample`** (chưa có lịch sử): vẽ trong bộ nhớ 3 khung không có lớp chuyển động, đều trong video, trên một tiến trình; `render and encode` ≈ trung bình × số khung ÷ số tiến trình. `motion render`, `audio mix` và phần mã hóa không ước được khi chưa có lịch sử: ghi trong `parts` là `null` và in "chưa biết".
+- Ước lượng chạy sau khi `EncoderChooser` đã chọn bộ mã hóa thật (để so lịch sử theo `encoder`). Video mà mọi khung đều có lớp chuyển động: `sample` không vẽ được khung nào, `render and encode` là `null`.
 - `--estimate-only`: in ước lượng rồi thoát 0; không dựng chuyển động, không ghi tệp nào (kể cả `motion_cache` và sổ thời gian).
 - Đích: với `history`, sai số dưới 30% trên mỗi dự án trong hai dự án thật, mỗi dự án hai mức chất lượng (EPIC-034I đo). 30% là đích của thiết kế, không phải số đo; `sample` chỉ ghi sai số đo được.
 
 ### 3.8 Giá trị mới
-Bảy lớp dữ liệu đông cứng vào danh sách ngoại lệ `VK-49` (D-072), owner duyệt Q-045 (SRC-532): `project.LayerOrigin`, `project.LayerInfo`, `project.FrameInfo`, `project.SceneSound`, `project.RunEstimate`, `project.SoundOptions`, `project.DoctorOptions`. Trường mới của lớp đã có: `FrameOptions` (các cờ ở §3.1, §3.2, §3.4), `qa.Finding.pointer`. Thay đổi hợp đồng: `Reporter.record_data` và `record_finding(pointer=)` (không trừu tượng), `SheetMaker.tile`, `Layer.protected_regions(t, size)`, `FontSource.faces` (không trừu tượng), `MediaMeter.levels_between`, `MediaMeter.mean_between`, `SceneGraphBuilder.build_scene(origins=)`, `resolve_includes` trả thêm chỉ số. Mỗi task thêm lớp của mình vào `DATA_ALLOWLIST` cùng commit với lớp đó.
+Bảy lớp dữ liệu đông cứng vào danh sách ngoại lệ `VK-49` (D-072), owner duyệt Q-045 (SRC-532): `project.LayerOrigin`, `project.LayerInfo`, `project.FrameInfo`, `project.SceneSound`, `project.RunEstimate`, `project.SoundOptions`, `project.DoctorOptions`. Trường mới của lớp đã có: `FrameOptions` (các cờ ở §3.1, §3.2, §3.4), `qa.Finding.pointer` và `qa.Finding.fix`, `SceneSpec.origin`, `SceneFileSpec.subjects`, `SceneScope.subjects`, `BuiltVideo.origins`. Thay đổi hợp đồng: `Reporter.record_data` và `record_finding(pointer=)` (không trừu tượng), `SheetMaker.tile`, `Layer.protected_regions(t, size)`, `FontSource.faces` và `Layer.glyph_only` (không trừu tượng), `MediaMeter.levels_between`, `MediaMeter.mean_between` (doctest của `MediaMeter` liệt kê phương thức trừu tượng, sửa theo), `SceneGraphBuilder.build_scene(origins=)`, `resolve_includes` trả thêm chỉ số. Mỗi task thêm lớp của mình vào `DATA_ALLOWLIST` cùng commit với lớp đó.
 
 ### 3.9 Thiết kế cũ phải sửa
 | Tài liệu | Mục | Sửa | Ai làm |
 | :--- | :--- | :--- | :--- |
 | [D-179](D-179_vidkit-json-output-envelope.md) | §3.1, §3.2 | Khóa `frames`, `sound`, `estimate`; `pointer` trong phát hiện; `record_data` | Task này (D-179 §4); mã ở D, E, H, I |
-| `tools/vidkit/docs/CONTRACTS.md` | giản đồ khung | Các khóa mới | D, E, H, I |
+| `tools/vidkit/docs/CONTRACTS.md` | giản đồ khung; dòng 217 `protected_regions(t)` | Các khóa mới; chữ ký mới | D, E, H, I; F |
 | `tools/vidkit/docs/modules/qa.md` | sơ đồ lớp `MediaMeter`, `SheetMaker` (dòng 131, 134); bảng `GridSheetMaker` (dòng 147) | `tile`, `levels_between`, `mean_between`, bốn luật mới | D, F, H |
 | `tools/vidkit/docs/modules/scene.md` | dòng 112 `protected_regions(t)` | Chữ ký mới; bỏ câu "đã cài (EPIC-009O)" vì chỉ `TimedLayer` chuyển tiếp | F |
 | `tools/vidkit/docs/modules/project.md` | lệnh, bộ dựng cảnh | `video-sound`, `video-doctor`, `--info`, `origins`, ước lượng | C, E, H, I |
@@ -168,12 +169,12 @@ Bảy lớp dữ liệu đông cứng vào danh sách ngoại lệ `VK-49` (D-07
 | [D-119](D-119_vidkit-storyboard-preview-gate-before-full-render.md), [D-180](D-180_vidkit-storyboard-with-estimated-timing.md) | cổng storyboard | Không đổi: tờ của `video-frame` là công cụ kiểm, không thay tờ owner duyệt | — |
 
 ### 3.10 Ca test bắt buộc
-- 3.1: dải theo bước và theo số khung; `--scene` đầu, giữa, cuối, kể cả khung cuối của cảnh cuối; `--join` qua chuyển cảnh và qua cắt thẳng; `--join` ở cảnh cuối là lỗi; vượt trần; tờ của `video-review` không đổi byte.
-- 3.2: hộp của lớp chữ khớp vùng điểm ảnh khác nền trên khung vẽ thật (sai số tối đa 2 điểm ảnh: làm tròn tọa độ và khử răng cưa ở mép chữ); `pointer` với dự án một tệp, với dự án tách `include`, và với cảnh đứng đầu một tệp `include`; `--no-image` không ghi PNG.
+- 3.1: cảnh rỗng (không có lớp) vẫn chọn được bằng `--scene`; dải theo bước và theo số khung; `--scene` đầu, giữa, cuối, kể cả khung cuối của cảnh cuối; `--join` qua chuyển cảnh và qua cắt thẳng; `--join` ở cảnh cuối là lỗi; vượt trần; tờ của `video-review` không đổi byte.
+- 3.2: hộp của lớp chữ khớp vùng điểm ảnh khác nền trên khung vẽ thật (sai số tối đa 2 điểm ảnh: làm tròn tọa độ và khử răng cưa ở mép chữ); `pointer` (dạng `"<tệp>#<pointer>"`) với dự án một tệp, với tệp `include` là danh sách, với tệp `include` là đối tượng, và với cảnh đứng đầu một tệp `include`; `--no-image` không ghi PNG.
 - 3.2a: `record_data` từ chối khóa của khung; chữ (không `--json`) của các lệnh cũ không đổi byte.
-- 3.3: mỗi luật một ca dương, một ca âm; `LINT-SAFE-AREA`, `LINT-CONTRAST` không chạy khi gói không khai; `LINT-SUBJECT` với ảnh bị cắt bằng `picture_tones`; `LINT-CONTRAST` chữ trắng viền đen trên nền sáng là ca âm; `LINT-GLYPH` với chữ có dấu tiếng Việt trên phông thiếu dấu, và phông `.notdef` rỗng cho dòng `messages`.
+- 3.3: mỗi luật một ca dương, một ca âm; `LINT-SAFE-AREA`, `LINT-CONTRAST` không chạy khi gói không khai; `LINT-SUBJECT` với ảnh bị cắt bằng `picture_tones` (vùng khai theo hệ tọa độ sau khi cắt); `LINT-CONTRAST` bỏ qua thẻ có tấm nền; `LINT-CONTRAST` chữ trắng viền đen trên nền sáng là ca âm; `LINT-GLYPH` với chữ có dấu tiếng Việt trên phông thiếu dấu, và phông `.notdef` rỗng cho dòng `messages`.
 - 3.4: hai tệp giống nhau cho 0; đổi một hộp camera chỉ đổi giây của cảnh đó; hai bản dài khác nhau và giây ngoài bản ngắn là lỗi.
-- 3.5: tệp chỉ giọng và tệp chỉ nhạc không qua `loudnorm` (kiểm lệnh ffmpeg); `lufs` cả video khớp `AU-` của `video-review` trong 1 LU (đích; 1 LU là sai số làm tròn chấp nhận được giữa hai lần đo cùng bộ lọc ebur128 trên hai tệp trộn cùng kế hoạch); cảnh không giọng hay không nhạc không có `SOUND-UNDER`; phân loại cue theo đường dẫn.
+- 3.5: tệp chỉ giọng và tệp chỉ nhạc không qua `loudnorm` (kiểm lệnh ffmpeg); `lufs` cả video khớp `AU-` của `video-review` trong 1 LU (đích; 1 LU là sai số làm tròn chấp nhận được giữa hai lần đo cùng bộ lọc ebur128 trên hai tệp trộn cùng kế hoạch); cảnh không giọng hay không nhạc không có `SOUND-UNDER`; phân loại cue theo tệp cảnh, kể cả dự án có `sounds` bằng `music_dir`; cảnh im không tính là có giọng.
 - 3.6: thiếu `node_modules` (thư mục tạm) cho `FLAG` và `CHECK-MOTION-DEPS`; đủ thì không; chỉ có `INFO` thì thoát 0.
 - 3.7: lịch sử giả cho đúng phép nhân; `--estimate-only` (kể cả dự án có `motions`) không ghi tệp nào; `encoder` ghi bộ mã hóa thật.
 - Mọi lệnh và cờ mới: test khung `--json` (D-179); chữ không đổi khi không có cờ mới.
@@ -201,3 +202,4 @@ Bảy lớp dữ liệu đông cứng vào danh sách ngoại lệ `VK-49` (D-07
 
 ## 6. Review log
 - **2026-11-30, vòng 1** (EPIC-034B; phiên có ngữ cảnh riêng, chỉ đọc, cùng loại model): FAIL, 2 lỗi chặn, 9 lỗi lớn, 13 lỗi nhỏ. Chặn: cue không mang loại (sửa §3.5: phân loại theo đường dẫn); các task song song sửa chung tệp và cần `record_data` trước (sửa §3.0, §3.2a). Lớn: trộn phụ bị chuẩn hóa độ to và đơn vị so với `bed_below_db` (§3.5); gốc lớp chưa đủ cụ thể (§3.2); `qa` không lấy được `pointer` (§3.3); `LINT-GLYPH`, `LINT-CONTRAST` cần dữ liệu lớp không có, cách đo tương phản báo nhầm và tốn thời gian (§3.3); ngưỡng 8 mức không có nguồn (§3.4, đổi thành 0); `sample` ghi tệp và thiếu định nghĩa (§3.7); bảng §3.9 thiếu tài liệu mô-đun, mẫu QC và thang rà; thiếu đích thời gian tờ 20 khung (§3.1). Nhỏ: đã sửa ở §3.1 đến §3.7, §3.10. Chưa rà lại phần sửa.
+- **2026-11-30, vòng 2** (EPIC-034B; phiên mới, chỉ đọc): FAIL, 1 lỗi chặn, 4 lỗi lớn, 7 lỗi nhỏ. Đã xác nhận sửa xong: trộn phụ và đơn vị, ngưỡng so ảnh, ước lượng `sample`, bảng §3.9, đích thời gian. Chặn: phân loại cue theo thư mục sai ở `VP-021_en` (nhạc và tiếng động chung thư mục), sửa §3.5 theo tệp cảnh. Lớn: hai chuỗi vẫn chung tệp mã (§3.0 đổi thành một chuỗi); gốc lớp không tới được bộ dựng và lint (§3.2: `SceneSpec.origin`, `BuiltVideo.origins`); pointer sai trong tệp `include` và hai dạng khác nhau (§3.2: một dạng, theo dạng tệp); `subjects` thiếu đường đi dữ liệu và mâu thuẫn hệ tọa độ, `LINT-CONTRAST` đo nhầm tấm nền của thẻ (§3.3). Nhỏ: phông theo vai trò (báo khi thiếu ở mọi phông, ghi giới hạn), `Finding.fix`, `CONTRACTS.md` dòng 217, `ring` và viền theo khổ khung, lệnh kiểm cần `prepare.py` và dự án có nhạc, `SOUND-UNDER` cần ngưỡng giọng và biên, cảnh rỗng và các ca biên của ước lượng: đã sửa ở §3.1 đến §3.10. **Đã hết hai vòng rà (quy tắc `develop-vidkit`); phần sửa của vòng 2 chưa được rà.**
