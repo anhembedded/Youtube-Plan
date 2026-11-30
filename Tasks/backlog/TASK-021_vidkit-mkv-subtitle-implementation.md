@@ -125,13 +125,13 @@ Ca kiểm bắt buộc (mỗi test ghi `VK-102`, `VK-103` hoặc `VK-104` trong 
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py` | Xanh bốn tầng, gồm `test_mkv_delivery`; máy thiếu libraqm đặt `VIDKIT_SKIP_REGRESSION=1` và ghi rõ golden chưa kiểm | 2026-11-30, Windows: unit 334, module 742, integration 59 test OK; regression NOT RUN (`raqm=False`), golden chưa kiểm | Pass, trừ golden |
+| 1 | `python tools/vidkit/run_tests.py` | Xanh bốn tầng, gồm `test_mkv_delivery`; máy thiếu libraqm đặt `VIDKIT_SKIP_REGRESSION=1` và ghi rõ golden chưa kiểm | 2026-11-30, Windows, sau khi sửa theo rà mã: unit 334, module 750, integration 59 OK; regression 46 test, 16 lỗi giống hệt bản trước thay đổi (`e4b9ef94`, `raqm=False`); golden chưa kiểm | Pass, trừ golden |
 | 2 | `python tools/vidkit/run_tests.py` trên máy có libraqm hoặc CI, không bỏ tầng regression | `test_delivery_outputs` xanh, golden không đổi | 2026-11-30: `test_delivery_outputs` xanh trong tầng module; regression chưa chạy | Not done |
 | 3 | `PYTHONPATH=tools/vidkit python -m vidkit video-make <P> --quality sample --repo <bản chép> --json` cho Short và Long | `rows` có DL-1 đến DL-5, VO-1 đúng bảng D-186; manifest có `output.subtitle` | 2026-11-30, bản chép ở `build/task021/` (không vào Git): cả Short và Long có DL-1 đến DL-3 PASS, DL-4, DL-5, VO-1 REVIEW; manifest có `output.container` và `output.subtitle` | Pass |
 | 4 | `python .github/scripts/check_docs.py --full`; tạo tạm `final/x.mkv` trong một thư mục video của ngách đang De-risk, có `Pilot-Brief.md` hoặc `01_EDITORIAL_DIRECTION.md`, không thuộc `FINAL_IN_REPO_ALLOWED`, rồi chạy lại, sau đó xóa; `python .agents/skills/review-video/scripts/probe.py <P>/build/<mkv>`; chép mkv vào `<thư mục video của bản chép>/final/` rồi `python .agents/skills/publish-video/scripts/prepublish.py <thư mục đó>` (không `--cut`) | Lần đầu 0 lỗi mới; lần hai có lỗi 7e; `TE-7`, `TE-9` không FLAG; PP-1 nêu đúng tệp `.mkv` | 2026-11-30: `check_docs.py --full` OK 1249 tệp; `final/x.mkv` tạm ở `crowned-buddha-altarpiece-2026` bị 7e chặn rồi đã xóa; `probe.py` trên hai bản mẫu: TE-7 PASS, TE-9 INFO; `prepublish.py` không `--cut`: PP-1 nêu đúng `.mkv` | Pass |
 | 5 | `ffprobe -v error -show_streams -of json <P>/build/<mkv>`; owner mở hai tệp, ghi trình phát, phiên bản, tắt và bật track | Cờ đúng; quan sát của owner có ngày | 2026-11-30: `ffprobe`: Short phụ đề default=0, Long default=1, forced=0, `eng`; xem một khung: Short có chữ in, Long không. Owner chưa mở bằng trình phát | Not done |
 
-- **Independent review:** Pending fresh reviewer context (D-070) cho mã sau khi cài đặt.
+- **Independent review:** Pending fresh reviewer context (D-070): lần 1 (2026-11-30) không đạt, đã sửa, bản sửa chưa được rà lại.
 
 ## Notes
 2026-11-30, khác so với §4.2 (cần người rà xét):
@@ -146,5 +146,26 @@ Ca kiểm bắt buộc (mỗi test ghi `VK-102`, `VK-103` hoặc `VK-104` trong 
 | Dự án mẫu | Phải tạo thư mục `sounds` trước khi dựng; bản Long bỏ FX-07, FX-10, FX-15 trong bản chép vì lint chồng chữ | §4.3 |
 | Ngoài phạm vi, chưa làm | Thuật ngữ mới (kế hoạch giao, SRT giao, hồ sơ giao) chưa vào [Vocabulary](../../Docs/VOCABULARY/README.md) | §1.4 không gồm tệp đó |
 
+## Rà mã lần 1 (2026-11-30, ngữ cảnh rà mới, chỉ đọc, commit `0d1e4d90`): không đạt
+
+| Phát hiện | Xử lý |
+| :--- | :--- |
+| Chặn: một test hồi quy không phải golden bị hỏng vì `DL-1`, bị che do bỏ cả tầng regression | Đã sửa test; đã chạy cả tầng regression |
+| Lớn: ghi SRT thất bại sau khi dựng để lại hồ sơ cũ, `--audio-only` nhận chữ in cũ | Hồ sơ bị xóa trước khi video bị ghi đè; có test hồi quy |
+| Lớn: tiếng mới thành công rồi bước rà lỗi để lại manifest cũ | Manifest bị xóa ngay khi video đổi (chặt hơn bước 16) |
+| Lớn: bốn đột biến mã sống sót qua test | Thêm test ở mức lệnh; năm đột biến thử lại đều bị bắt |
+| Nhỏ: hàng DL ghi hai lần; đổi khung hình vẫn được nhận; thiếu SRT giao thì `video-review --project` dừng; hợp đồng `DeliveryFiles` thiếu thuộc tính; chữ cũ trong tài liệu vidkit | Đã sửa; thiếu SRT thì `DL-3` là `REVIEW` |
+
+Còn mở, chưa sửa:
+
+| Điểm | Vì sao |
+| :--- | :--- |
+| `video-review` trên `.mp4` cũ không `--project` cho `DL-1` `FLAG`, thoát 1 | Đúng chữ D-186; đổi là sửa thiết kế, owner quyết |
+| Đổi phông hay màu của gói ngách không bị `--audio-only` phát hiện | Dấu vân tay D-186 không gồm chúng |
+| Chữ `.mp4` ở `Docs/Documentary-System/README.md`, `TRACKING.template.md`, `.agents/templates/workflow.md`, `.agents/rules/vidkit-code-rules.md`; thuật ngữ mới chưa vào Vocabulary | Ngoài phạm vi §1.4 |
+| `TE-4` của `probe.py` FLAG bản mẫu trên ffmpeg 9.0.2 (primaries, transfer không đọc được) | Người rà thấy ở cả MP4 và MKV; không do thay đổi này |
+
+Người rà chưa kiểm: golden, CI Linux và ffmpeg cũ, trình phát thật, mã hóa phần cứng.
+
 ## Resume
-Kết quả đã kiểm: bước 1 đến 21 đã làm; §6 hàng 1, 3, 4 đạt (golden chưa kiểm), mã ở nhánh `claude/task-25-bc7024`, chưa lên `main`. Còn thiếu: tiêu chí 2 (golden trên máy có libraqm hoặc CI), tiêu chí 5 (owner mở hai `.mkv` trong `build/task021/`), rà độc lập mã (D-070). Vướng: chờ owner. Việc kế tiếp: rà độc lập khi owner đồng ý, rồi đưa lên `main` và đọc kết quả CI.
+Kết quả đã kiểm: bước 1 đến 21 đã làm, rà mã lần 1 không đạt và đã sửa; §6 hàng 1, 3, 4 đạt (golden chưa kiểm); mã gốc `0d1e4d90` đã lên `main` cùng lần push `7ca2cb14` của một phiên khác (2026-11-30, trước khi rà, còn test hồi quy hỏng); bản sửa nằm ở nhánh `claude/task-25-bc7024`. Còn thiếu: rà lại bản sửa (D-070), tiêu chí 2 (golden trên máy có libraqm hoặc CI), tiêu chí 5 (owner mở hai `.mkv` trong `build/task021/`). Vướng: chờ owner. Việc kế tiếp: đưa bản sửa lên `main`, đọc kết quả CI, rà lại khi owner đồng ý.

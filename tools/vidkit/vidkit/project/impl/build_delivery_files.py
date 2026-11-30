@@ -25,26 +25,41 @@ class BuildDeliveryFiles(DeliveryFiles):
 
     def __init__(self, policy: DeliveryPolicy, reader: SubtitleReader, writer: SubtitleWriter, clipper: CueClipper, record: DeliveryRecord) -> None:
         self._policy, self._reader, self._writer, self._clipper, self._record = policy, reader, writer, clipper, record
-        self.plan: DeliveryPlan | None = None
-        self.srt: Path | None = None
+        self._plan: DeliveryPlan | None = None
+        self._srt: Path | None = None
+        self._expected: list[SubtitleLine] | None = None
         self.track: SubtitleTrack | None = None
-        self.expected: list[SubtitleLine] | None = None
         self._pending: tuple = ()
 
+    @property
+    def plan(self) -> DeliveryPlan:
+        return self._plan
+
+    @property
+    def srt(self) -> Path | None:
+        return self._srt
+
+    @property
+    def expected(self) -> list[SubtitleLine] | None:
+        return self._expected
+
+    def invalidate(self) -> None:
+        self._pending[1].unlink(missing_ok=True)
+
     def prepare(self, project: VideoProject, suffix: str, setup: tuple, seconds: float) -> None:
-        self.plan = self._policy.plan(project)
+        self._plan = self._policy.plan(project)
         source = self._reader.read(project.subtitles)
         cues = self._clipper.clip(source, 0.0, seconds) if self.plan.speech else []
         if self.plan.speech and not cues:
             raise AudioError("no subtitle cue is inside the video", file=str(project.subtitles), fix="run video-subtitles, or check the times of the cues")
         base = Path(project.output)
         names = [base / f"{project.name}{suffix}.srt", base / f"{project.name}{suffix}_CC_youtube.srt"]
-        self.srt = base / self._policy.srt_name(project.name, suffix, self.plan) if self.plan.speech else None
+        self._srt = base / self._policy.srt_name(project.name, suffix, self.plan) if self.plan.speech else None
         stale = [p for p in names if p != self.srt and p.resolve() != Path(project.subtitles).resolve()]
         record = base / f"{project.name}{suffix}.delivery.json"
         fingerprint = self._record.fingerprint(self.plan, setup, cues if self.plan.speech else source)
         self._pending = (stale, record, fingerprint, cues)
-        self.expected = [SubtitleLine(c.start, c.end, c.lines or (c.text,)) for c in cues] if self.plan.speech else None
+        self._expected = [SubtitleLine(c.start, c.end, c.lines or (c.text,)) for c in cues] if self.plan.speech else None
 
     def check_audio_only(self, video: Path) -> None:
         if not Path(video).exists():
@@ -71,6 +86,7 @@ class BuildDeliveryFiles(DeliveryFiles):
 
     def commit(self) -> SubtitleTrack | None:
         stale, record, fingerprint, _ = self._pending
+        self.invalidate()                      # first: if anything below fails, no record vouches for a picture it does not describe
         if self.track is not None:
             os.replace(self.track.path, self.srt)
         for path in stale:

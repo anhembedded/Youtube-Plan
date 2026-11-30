@@ -226,7 +226,7 @@ class StandardMakeCommand(MakeCommand):
         code = self._build_cmd.run(options.to_build_options())
         if not code:
             self._reporter.info(f"step 3 completed in {watch.seconds() - t3:.2f} s")
-        elif replaces and _sha_of(video) != before:             # the video was replaced and then failed: its old manifest describes another file
+        if replaces and _sha_of(video) != before:    # the old manifest describes another file now; step 5 writes the new one if the review gets there
             (project.folder / manifest.NAME).unlink(missing_ok=True)
         return code
 

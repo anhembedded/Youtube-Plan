@@ -40,5 +40,6 @@ class ProjectReviewTargetResolver(ReviewTargetResolver):
         plan = self._policy.plan(project)
         srt = options.srt
         if srt is None and plan.speech:
-            srt = project.output / self._policy.srt_name(project.name, suffix, plan)
+            made = project.output / self._policy.srt_name(project.name, suffix, plan)
+            srt = made if made.is_file() else None               # an older build has none: DL-3 then asks for a person
         return replace(options, plan=plan, srt=srt if plan.speech else None)

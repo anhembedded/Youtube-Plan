@@ -31,7 +31,7 @@ class TestRegressionEpic016B(unittest.TestCase):
         with patch("vidkit.project.impl.video_review_cli.FallbackProbe") as mock_probe, \
              patch("vidkit.project.impl.video_review_cli.MeterVideoChecks") as mock_checks, \
              patch("vidkit.project.impl.video_review_cli.table", return_value=""):
-            mock_facts = MagicMock(duration=10.0, fps=30.0, width=1080, height=1920)
+            mock_facts = MagicMock(duration=10.0, fps=30.0, width=1080, height=1920, container="matroska,webm", subtitles=())
             mock_probe.return_value.facts.return_value = mock_facts
             mock_checks.return_value.rows.return_value = []
             # This must run without NameError ('_repo_root')

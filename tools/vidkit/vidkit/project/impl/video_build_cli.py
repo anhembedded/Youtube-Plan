@@ -202,7 +202,11 @@ class StandardBuildCommand(BuildCommand):
         if options.audio_only:
             if not video.exists():
                 raise VidkitError(f"cannot use --audio-only: {video} does not exist", file=str(video), fix="run a full build before --audio-only")
-            existing_sec = self._probe.facts(video).duration
+            facts, composition = self._probe.facts(video), built.scene.composition
+            if (facts.width, facts.height) != (composition.width, composition.height):
+                raise VidkitError(f"cannot use --audio-only: existing video is {facts.width}x{facts.height} but the composition is {composition.width}x{composition.height}",
+                                  file=str(video), fix="run a full build because the frame size changed")
+            existing_sec = facts.duration
             frame_tol = 1.0 / max(1, built.scene.composition.fps)
             if abs(existing_sec - built.seconds) > frame_tol:
                 raise VidkitError(f"cannot use --audio-only: existing video is {existing_sec:.2f} s but scenes total {built.seconds:.2f} s (exceeds +/-1 frame)", file=str(video), fix="run a full build because video duration changed")
@@ -256,6 +260,8 @@ class StandardBuildCommand(BuildCommand):
         track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
         self._reporter.info(f"phase audio mix: {watch.seconds() - t2:.2f} s")
         try:
+            if not options.audio_only:                     # the old video is overwritten from here on
+                files.invalidate()
             self._render_or_remux(options, built, ctx, video, track, watch, files.open())
             files.commit()
         finally:

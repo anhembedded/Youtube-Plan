@@ -7,7 +7,7 @@ from pathlib import Path
 from tests.module.project.test_video_builder import builder, make_project, scenes_file
 from vidkit.audio import AudioError, DeliveryCueClipper, SrtReader, SrtWriter
 from vidkit.core import VidkitError
-from vidkit.fx import SourceLineLayer, SubtitleLayer
+from vidkit.fx import Dateline, SourceLineLayer, SubtitleLayer
 from vidkit.project import BuildDeliveryFiles, CompositionDeliveryPolicy, JsonDeliveryRecord
 
 SRT = "1\n00:00:00,000 --> 00:00:04,000\nOne two three four\n\n2\n00:00:04,000 --> 00:00:09,500\nFive six seven eight\n"
@@ -44,10 +44,17 @@ class TestLayersByFormat(DeliveryCase):
         return [p.layer for p in builder().build(project).scene.placed_layers()]
 
     def test_a_long_video_draws_no_words_and_keeps_its_source_lines(self):
-        """VK-104: also true for single frames and storyboards, which compose the same scene."""
+        """VK-104: the composed scene is the one single frames and storyboards draw."""
         found = self.layers(self.long)
         self.assertFalse([x for x in found if isinstance(x, SubtitleLayer)])
         self.assertTrue([x for x in found if isinstance(x, SourceLineLayer)])
+
+    def test_a_long_video_keeps_its_date_label(self):
+        """VK-104"""
+        data = scenes_file()
+        data["scenes"][0]["layers"].append({"fx": "FX-20", "text": "1964"})
+        (self.tmp / "scenes.json").write_text(__import__("json").dumps(data), encoding="utf-8")
+        self.assertTrue([x for x in self.layers(self.long) if isinstance(x, Dateline)])
 
     def test_a_short_video_draws_words_and_a_silent_one_does_not(self):
         """VK-104"""

@@ -4,7 +4,8 @@ from __future__ import annotations
 from abc import ABC, abstractmethod
 from pathlib import Path
 
-from vidkit.core import SubtitleTrack
+from vidkit.core import DeliveryPlan, SubtitleTrack
+from vidkit.qa import SubtitleLine
 
 from ..models.video_project import VideoProject
 
@@ -15,8 +16,27 @@ class DeliveryFiles(ABC):
     """Prepares the subtitle file of a build under a temporary name and puts it in place only when the video was made.
 
     >>> sorted(DeliveryFiles.__abstractmethods__)
-    ['check_audio_only', 'commit', 'discard', 'open', 'prepare']
+    ['check_audio_only', 'commit', 'discard', 'expected', 'invalidate', 'open', 'plan', 'prepare', 'srt']
     """
+
+    @property
+    @abstractmethod
+    def plan(self) -> DeliveryPlan:
+        """The delivery plan of the prepared build."""
+
+    @property
+    @abstractmethod
+    def srt(self) -> Path | None:
+        """The delivery SRT of the prepared build; `None` without speech."""
+
+    @property
+    @abstractmethod
+    def expected(self) -> list[SubtitleLine] | None:
+        """The cues the track must hold; `None` without speech."""
+
+    @abstractmethod
+    def invalidate(self) -> None:
+        """Forget the delivery record of the old video, because that video is about to be overwritten."""
 
     @abstractmethod
     def prepare(self, project: VideoProject, suffix: str, setup: tuple, seconds: float) -> None:

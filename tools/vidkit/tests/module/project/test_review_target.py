@@ -24,7 +24,10 @@ class TestReviewTarget(unittest.TestCase):
 
     def test_each_build_suffix_finds_its_own_subtitle_file(self):
         """VK-105"""
+        (self.folder / "build").mkdir()
+        self.assertIsNone(self.resolve("v.mkv").srt)                    # no delivery file: the review still runs
         for suffix in ("", "_preview", "_draft"):
+            (self.folder / "build" / f"v{suffix}_CC_youtube.srt").write_text("1\n", encoding="utf-8")
             found = self.resolve(f"v{suffix}.mkv")
             self.assertEqual((found.plan.burned, found.srt.name), (True, f"v{suffix}_CC_youtube.srt"))
 

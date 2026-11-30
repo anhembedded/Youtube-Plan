@@ -161,7 +161,7 @@ sequenceDiagram
 | :--- | :--- | :--- |
 | `DeliveryPolicy` | `CompositionDeliveryPolicy` | Suy `DeliveryPlan` và tên SRT giao từ dự án |
 | `DeliveryRecord` | `JsonDeliveryRecord` | Dấu vân tay phần phụ đề của một bản dựng, `<name><suffix>.delivery.json` |
-| `DeliveryFiles` | `BuildDeliveryFiles` | Một đối tượng cho một bản dựng: `prepare`, `check_audio_only`, `open`, `commit`, `discard`; SRT chỉ được đặt tên chính thức sau khi video xong |
+| `DeliveryFiles` | `BuildDeliveryFiles` | Một đối tượng cho một bản dựng: `prepare`, `check_audio_only`, `open`, `commit`, `discard`; SRT chỉ được đặt tên chính thức sau khi video xong; hồ sơ giao bị xóa trước khi video cũ bị ghi đè và ghi lại sau cùng |
 | `ReviewTargetResolver` | `ProjectReviewTargetResolver` | `video-review --project`: tìm kế hoạch và SRT giao theo hậu tố tên tệp |
 
 `ProjectSceneBuilder` tắt lớp phụ đề khi `plan.burned` là sai, nên `video-build`, `video-scene`, `video-frame`, `video-storyboard` và `bench` cho cùng khung hình; `subtitle_setup` đưa kiểu chữ từng cảnh vào dấu vân tay. Test: `tests/module/project/test_delivery_outputs.py`, `test_review_target.py`, `tests/integration/test_mkv_delivery.py`.

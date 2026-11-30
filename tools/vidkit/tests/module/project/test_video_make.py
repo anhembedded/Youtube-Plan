@@ -1,5 +1,6 @@
 import contextlib
 import io
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -68,7 +69,8 @@ class TestVideoMake(unittest.TestCase):
             self.assertLess(out.index("step 1"), out.index("step 2"))
             self.assertLess(out.index("step 3"), out.index("step 4"))
             self.assertLess(out.index("step 4"), out.index("step 5"))
-            self.assertTrue((folder / "build-manifest.json").is_file())
+            doc = json.loads((folder / "build-manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual((doc["output"]["subtitle"]["srt_file"], doc["output"]["subtitle"]["burned"]), ("v_CC_youtube.srt", True))
 
     def test_a_failing_step_stops_the_pipeline_before_the_next_one_and_writes_no_manifest(self):
         """VK-31: a subtitle step that fails (exit 1) means no build and no manifest; a failing build means no review and no manifest."""
@@ -121,3 +123,14 @@ class TestVideoMake(unittest.TestCase):
             self.assertEqual((manifest.read_bytes(), video.read_bytes()), before)
             self.assertEqual(run_make(tmp, folder, build=1, extra=("--audio-only",))[0], 1)
             self.assertFalse(manifest.exists())
+
+    def test_a_new_sound_followed_by_a_failing_review_leaves_no_manifest_of_the_old_file(self):
+        """VK-104: the video was replaced, so the manifest of the file before it must not stay."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = prepare(tmp)
+            run_make(tmp, folder)
+            (folder / "build" / "v.mkv").write_bytes(b"older")
+            with mock.patch("vidkit.project.impl.video_review_cli.StandardVideoReviewer.review", side_effect=OSError("disk")):
+                self.assertEqual(run_make(tmp, folder, extra=("--audio-only",))[0], 1)
+            self.assertFalse((folder / "build-manifest.json").exists())

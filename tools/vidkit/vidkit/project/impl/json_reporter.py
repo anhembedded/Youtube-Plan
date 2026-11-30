@@ -45,7 +45,8 @@ class JsonReporter(Reporter):
         self._findings.append({"code": code, "severity": severity, "message": message, "scene": scene, "second": second, "file": file, "fix": fix})
 
     def record_row(self, row_id: str, check: str, value: str, verdict: str) -> None:
-        """Store one structured review row."""
+        """Store one structured review row; a row already stored under the same id is replaced (a later step measured it again)."""
+        self._rows = [r for r in self._rows if r["id"] != row_id]
         self._rows.append({"id": row_id, "check": check, "value": value, "verdict": verdict})
 
     def record_output(self, kind: str, path: object) -> None:

@@ -249,7 +249,7 @@ Mọi tệp dữ liệu JSON vidkit ghi hoặc đọc có trường `schema` là
 
 | Tệp | Giản đồ | Trường (phiên bản 1) | Nơi ghi |
 | :--- | :--- | :--- | :--- |
-| `vidkit-manifest.json` | 1 | `schema`, `built_at` (UTC, `…Z`), `output.file_name`, `output.size_bytes`, `output.duration_s`, `output.sha256_12` (12 ký tự đầu của SHA-256 byte tệp `.mp4`); đầu vào `scenes` băm qua `scenes_digest` (gộp tệp con `include` nếu có, không có thì bằng `_hash`, D-178 §3.4) | `project.JsonManifestWriter` |
+| `vidkit-manifest.json` | 1 | `schema`, `built_at` (UTC, `…Z`), `output.file_name`, `output.size_bytes`, `output.duration_s`, `output.sha256_12` (12 ký tự đầu của SHA-256 byte tệp video); đầu vào `scenes` băm qua `scenes_digest` (gộp tệp con `include` nếu có, không có thì bằng `_hash`, D-178 §3.4) | `project.JsonManifestWriter` |
 | Khung JSON `--json` | `vidkit: 1` | `vidkit` (1), `command`, `status` (`"error"` khi `error != null`, `"flag"` khi có hàng `FLAG`/phát hiện `error`/`exit_code != 0`, ngược lại `"ok"`), `exit_code`, `error` (`message`, `file`, `scene`, `second`, `fix`), `findings`, `rows`, `outputs` (`kind`, `path` POSIX tuyệt đối), `messages` (`level`, `text`) | `project.JsonReporter` (D-179) |
 | Hồ sơ ngách (tệp dữ liệu) | chưa có (VK-39 mức Sau) | do thiết kế `niche` quyết | — |
 

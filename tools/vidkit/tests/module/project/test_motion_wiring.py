@@ -87,13 +87,16 @@ class TestCommandWiring(unittest.TestCase):
         """VK-94, VK-95: `video-scene` asks for the windows of its scenes and writes `_preview` clips."""
         mixer, renderer, _ = self.fakes()
         cutter = SimpleNamespace(cut=lambda mix, a, b, out: self.seen.setdefault("cut", out))
-        encoder = lambda options, profile, reporter=None, subtitle=None: self.seen.update(profile=profile.name)
+        encoder = lambda options, profile, reporter=None, subtitle=None: self.seen.update(profile=profile.name, subtitle=subtitle)
+        said = RecordingReporter()
         with patch.object(video_scene_cli, "compose_video", self.compose), patch.object(video_scene_cli, "make_encoder", encoder), \
              patch.object(video_scene_cli, "slices_of", return_value=[("SC-2", 10, 5)]), patch.object(video_scene_cli, "SceneSlice", lambda *a: None):
-            StandardSceneCommand(SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), renderer, RecordingReporter(),
+            StandardSceneCommand(SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), renderer, said,
                                  lambda _f: self.folder, mixer, cutter, motion_preparer=self.preparer, srt_reader=SimpleNamespace(read=lambda _p: [])).run(
                 SceneOptions(self.folder, ("SC-2",), quality="preview", repo=self.folder))
         self.assertEqual(self.preparer.calls, [(None, ((1.0, 1.5),))])
+        self.assertIsNone(self.seen["subtitle"])                  # no cue in the scene: no track, and it is said (VK-103)
+        self.assertIn("no speech in this scene", str(vars(said)))
         self.assertEqual((self.seen["mp4"].name, self.seen["cut"].name, self.seen["profile"]), ("demo_SC-2_preview.mkv", "demo_SC-2_preview.wav", "preview"))
 
     def test_command_lines_carry_the_motion_options_to_the_build(self):
