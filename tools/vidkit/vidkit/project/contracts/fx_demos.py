@@ -30,4 +30,4 @@ class FxDemoSuite(ABC):
 
     @abstractmethod
     def build(self, images: Path, sounds: Path, out: Path) -> list[Path]:
-        """Write one `.mp4` per demo into `out` and return their paths, in the order of the effect catalogue."""
+        """Write one `.mkv` per demo into `out` and return their paths, in the order of the effect catalogue."""

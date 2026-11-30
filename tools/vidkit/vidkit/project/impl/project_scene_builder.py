@@ -13,6 +13,7 @@ from vidkit.fx import ArtilleryFlash, ChartTone, NightGrade, SourceLineLayer, Su
 from vidkit.niche import ImageSource
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
 
+from ..contracts.delivery import DeliveryPolicy
 from ..contracts.map_checker import MapChecker
 from ..contracts.scene_builder import SceneGraphBuilder
 from ..contracts.video_builder import MomentResolver
@@ -21,6 +22,7 @@ from ..models.scene_model import CameraSpec, SceneFileSpec, SceneSpec
 from ..models.video_build import SceneScope
 from ..models.video_project import VideoProject
 
+from .composition_delivery_policy import CompositionDeliveryPolicy
 from .entry_source_lines import entry_source, entry_source_lines
 from .motion_bridge import MAP_MOTION_COMPONENTS, resolve_project_motions
 from .scene_file_guard import guarded
@@ -40,7 +42,8 @@ class ProjectSceneBuilder(SceneGraphBuilder):
                  sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory,
                  scheduler: Scheduler, pack: NichePack | None = None,
                  maps: MapChecker | None = None, footage: FootageSource | None = None,
-                 motion_cache: MotionCache | None = None) -> None:
+                 motion_cache: MotionCache | None = None, delivery_policy: DeliveryPolicy | None = None) -> None:
+        self._delivery = delivery_policy or CompositionDeliveryPolicy()
         self._images, self._layers, self._transitions = images, layers, transitions
         self._sampler, self._blender, self._cameras, self._scheduler = sampler, blender, cameras, scheduler
         self._pack, self._maps, self._footage, self._motion_cache = pack or NichePack("default"), maps, footage, motion_cache
@@ -61,6 +64,8 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def build_scene(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
                     resolver: MomentResolver, cues: list[Cue]) -> tuple[SequentialScene, float]:
         name = str(project.scenes or project.folder / "scenes.json")
+        if not self._delivery.plan(project).burned:             # a long video, or one without speech: no words are drawn into the picture (VK-104)
+            spec = dataclasses.replace(spec, scenes=tuple(dataclasses.replace(s, subtitles=False) for s in spec.scenes))
         pictures = {va: self._images.load(project.images / n) for va, n in spec.pictures.items()}
         for va in spec.picture_tones:
             if va not in pictures:
@@ -86,6 +91,15 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
         return video, total / fps
+
+    def subtitle_setup(self, spec: SceneFileSpec, project: VideoProject) -> tuple:
+        """`(scene, burned, size, bottom, edge, highlight)` of every scene: all that decides how the words look in the picture."""
+        burned = self._delivery.plan(project).burned
+        return tuple((s.name, burned and s.subtitles, *self._subtitle_style(s)) for s in spec.scenes)
+
+    def _subtitle_style(self, spec: SceneSpec) -> tuple:
+        st, ovr = self._pack.subtitles, spec.subtitle_override
+        return tuple(getattr(ovr, key) if ovr is not None and getattr(ovr, key) is not None else getattr(st, key) for key in ("size", "bottom", "edge", "highlight"))
 
     @staticmethod
     def _clip_path(path: Path, va: str, file: str) -> Path:
@@ -213,11 +227,5 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             out.append(TextLayer(t.text, (scope.at(t.at), scope.at(t.until or (scope.seconds + 1.0))), base_size=t.size))
         if spec.subtitles:
             mine = [(c.start - span.start, c.end - span.start, c.text) for c in cues if c.end > span.start and c.start < span.end]
-            st = self._pack.subtitles
-            ovr = spec.subtitle_override
-            sz = ovr.size if ovr and ovr.size is not None else st.size
-            bt = ovr.bottom if ovr and ovr.bottom is not None else st.bottom
-            ed = ovr.edge if ovr and ovr.edge is not None else st.edge
-            hl = ovr.highlight if ovr and ovr.highlight is not None else st.highlight
-            out.append(SubtitleLayer(mine, whole, sz, bt, ed, hl))
+            out.append(SubtitleLayer(mine, whole, *self._subtitle_style(spec)))
         return out

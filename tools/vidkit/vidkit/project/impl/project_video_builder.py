@@ -101,4 +101,5 @@ class ProjectVideoBuilder(VideoBuilder):
         video, total_seconds = self._scene_builder.build_scene(spec, project, spans, resolver, cues)
         sound_cues = self._audio_planner.plan_sounds(spec, project, spans, resolver, name)
         loudness = self._audio_planner.plan_loudness(spec)
-        return BuiltVideo(video, sound_cues, project.voice, total_seconds, loudness, scene_spans=tuple(spans.values()))
+        return BuiltVideo(video, sound_cues, project.voice, total_seconds, loudness, scene_spans=tuple(spans.values()),
+                          subtitle_setup=self._scene_builder.subtitle_setup(spec, project))

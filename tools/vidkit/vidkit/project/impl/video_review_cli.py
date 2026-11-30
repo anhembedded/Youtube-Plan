@@ -7,16 +7,17 @@ from pathlib import Path
 
 from vidkit.audio import SrtReader
 from vidkit.core import VidkitError
-from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfprobeProbe
-from vidkit.qa import CheckRow, GridSheetMaker, MeterVideoChecks, ReviewProfile, SubtitleLine
+from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfmpegSubtitleExtractor, FfprobeProbe
+from vidkit.qa import CheckRow, DeliveryChecker, DeliveryChecks, GridSheetMaker, MeterVideoChecks, ReviewProfile, SubtitleLine
 
 from ..contracts.commands import ReviewCommand
-from ..contracts.review import VideoReviewer
+from ..contracts.review import ReviewTargetResolver, VideoReviewer
 from ..models.options import ReviewOptions, ReviewResult
 from .console_reporter import ConsoleReporter
 from .json_niche_pack_loader import JsonNichePackLoader
 from .output_mode import add_json_argument
 from .repo_root import find_repo_root
+from .review_target_resolver import ProjectReviewTargetResolver
 
 __all__ = ["StandardReviewCommand", "StandardVideoReviewer", "add_review_arguments", "run_video_review", "sample_times", "table"]
 
@@ -32,6 +33,7 @@ def add_review_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--out", type=Path, default=Path("review_out"), help="folder for the contact sheets")
     parser.add_argument("--step", type=float, default=None, help="seconds between the frames of the sheets (default: the niche pack, else every second)")
     parser.add_argument("--no-sheets", action="store_true", help="only the table of checks")
+    parser.add_argument("--project", type=Path, default=None, help="the project folder the video was built from: adds the delivery rows (DL-n, VO-1)")
     parser.add_argument("--niche", default=None, help="the niche whose pack gives the thresholds (default: the tool's own defaults)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     add_json_argument(parser)
@@ -70,7 +72,9 @@ class StandardVideoReviewer(VideoReviewer):
         srt_reader,
         reporter,
         repo_finder=find_repo_root,
+        delivery_checks: DeliveryChecker | None = None,
     ) -> None:
+        self._delivery = delivery_checks or DeliveryChecks(FfmpegSubtitleExtractor())
         self._probe = probe
         self._pack_loader = pack_loader
         self._meter = meter
@@ -88,6 +92,8 @@ class StandardVideoReviewer(VideoReviewer):
         if self._reporter:
             self._reporter.info(f"phase quality checks: measuring audio and video quality on {options.video.name}...")
         rows = MeterVideoChecks(self._meter, profile, reporter=self._reporter).rows(options.video, facts.duration, facts.fps, cues)
+        spoken = options.plan is not None and options.plan.speech
+        rows = rows + self._delivery.rows(options.video, facts, options.plan, cues if spoken else None)
         if self._reporter:
             for r in rows:
                 self._reporter.record_row(r.id, r.check, r.value, r.verdict)
@@ -118,14 +124,15 @@ class StandardVideoReviewer(VideoReviewer):
 class StandardReviewCommand(ReviewCommand):
     """The numbered checks and contact sheets of a rendered video (EPIC-016C)."""
 
-    def __init__(self, reviewer: VideoReviewer, reporter) -> None:
+    def __init__(self, reviewer: VideoReviewer, reporter, resolver: ReviewTargetResolver | None = None) -> None:
+        self._resolver = resolver or ProjectReviewTargetResolver()
         self._reviewer = reviewer
         self._reporter = reporter
 
     def run(self, options: ReviewOptions) -> int:
         """Run video review and return exit code."""
         try:
-            return self._reviewer.review(options).exit_code
+            return self._reviewer.review(self._resolver.resolve(options)).exit_code
         except (VidkitError, OSError) as e:
             self._reporter.error(f"ERROR: {e}")
             self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
@@ -148,6 +155,7 @@ def run_video_review(args: argparse.Namespace, reporter=None) -> int:
         no_sheets=getattr(args, "no_sheets", False),
         niche=getattr(args, "niche", None),
         repo=getattr(args, "repo", None),
+        project=getattr(args, "project", None),
     )
     probe = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe())
     meter = FfmpegMeter()

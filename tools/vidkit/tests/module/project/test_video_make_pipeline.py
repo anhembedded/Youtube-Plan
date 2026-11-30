@@ -102,7 +102,7 @@ class FakeManifest:
     def check(self, project) -> list:
         return ["STALE"]
 
-    def write(self, project, video, facts, levels, rows, sampler=None) -> Path:
+    def write(self, project, video, facts, levels, rows, sampler=None, delivery=None, srt=None) -> Path:
         self.written.append((project, video, facts, levels, rows))
         return Path("fake/manifest.json")
 

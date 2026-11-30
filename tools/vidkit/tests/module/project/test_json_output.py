@@ -200,7 +200,7 @@ class TestJsonOutput(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root, project, env = self._prepare_sample(tmp)
             subprocess.run([sys.executable, "-m", "vidkit", "video-build", project, "--quality", "preview", "--repo", str(root)], check=True, env=env, capture_output=True)
-            mp4 = Path(project) / "build" / "hello-object-2026_preview.mp4"
+            mp4 = Path(project) / "build" / "hello-object-2026_preview.mkv"
             sheets = Path(project) / "build" / "sheets_review"
             run = subprocess.run([sys.executable, "-m", "vidkit", "video-review", str(mp4), "--out", str(sheets), "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
             self.assertEqual(run.returncode, 0, run.stderr)

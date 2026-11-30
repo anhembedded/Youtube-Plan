@@ -13,7 +13,7 @@ FPS = 24
 DURATION = 8.0
 TOTAL_FRAMES = int(FPS * DURATION)
 OUT_DIR = "tools/vidkit/demos/fx/frames_tmp"
-OUT_VIDEO = "tools/vidkit/demos/fx/DEMO_VFX_1964_showcase.mp4"
+OUT_VIDEO = "tools/vidkit/demos/fx/DEMO_VFX_1964_showcase.mkv"
 
 os.makedirs(OUT_DIR, exist_ok=True)
 

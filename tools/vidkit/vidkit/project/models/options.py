@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from pathlib import Path
+
+from vidkit.core import DeliveryPlan
 from typing import TYPE_CHECKING
 
 from .render_profile import MotionSettings
@@ -91,13 +93,15 @@ class MakeOptions:
             longest_pauses=self.longest_pauses,
         )
 
-    def to_review_options(self, video: Path, out: Path | None = None) -> ReviewOptions:
+    def to_review_options(self, video: Path, out: Path | None = None, plan: DeliveryPlan | None = None, srt: Path | None = None) -> ReviewOptions:
         """Forward applicable options to `ReviewOptions`."""
         return ReviewOptions(
             video=video,
             out=out or Path("review_out"),
             no_sheets=self.no_sheets,
             repo=self.repo,
+            plan=plan,
+            srt=srt,
         )
 
 
@@ -145,6 +149,8 @@ class ReviewOptions:
     no_sheets: bool = False
     niche: str | None = None
     repo: Path | None = None
+    plan: DeliveryPlan | None = None
+    project: Path | None = None
 
 
 @dataclass(frozen=True)

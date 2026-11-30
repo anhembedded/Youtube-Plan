@@ -5,7 +5,7 @@ from abc import ABC, abstractmethod
 
 from ..models.options import ReviewOptions, ReviewResult
 
-__all__ = ["VideoReviewer"]
+__all__ = ["ReviewTargetResolver", "VideoReviewer"]
 
 
 class VideoReviewer(ABC):
@@ -14,3 +14,15 @@ class VideoReviewer(ABC):
     @abstractmethod
     def review(self, options: ReviewOptions) -> ReviewResult:
         """Execute review and return structured findings and measurements."""
+
+
+class ReviewTargetResolver(ABC):
+    """Fills in what a review needs to know from the project a video was built from.
+
+    >>> sorted(ReviewTargetResolver.__abstractmethods__)
+    ['resolve']
+    """
+
+    @abstractmethod
+    def resolve(self, options: ReviewOptions) -> ReviewOptions:
+        """The options unchanged without a project; with one, with the delivery plan and the delivery SRT of that build."""

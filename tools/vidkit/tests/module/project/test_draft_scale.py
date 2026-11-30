@@ -118,7 +118,7 @@ class TestDraftScale(unittest.TestCase):
             code = cmd.run(MakeOptions(folder=vp.folder, draft_scale=0.5, repo=repo))
             self.assertEqual(code, 0)
             self.assertEqual(build_cmd.seen_opts.draft_scale, 0.5)
-            self.assertEqual(reviewer.seen_opts.video, vp.output / "demo_draft.mp4")
+            self.assertEqual(reviewer.seen_opts.video, vp.output / "demo_draft.mkv")
             self.assertEqual(reviewer.seen_opts.out, vp.output / "sheets_draft")
             self.assertFalse((vp.folder / "build-manifest.json").exists())
 
@@ -127,6 +127,7 @@ class TestDraftScale(unittest.TestCase):
 
     def test_build_and_scene_commands_write_draft_outputs_at_scaled_size(self):
         from unittest.mock import patch
+        from vidkit.audio import Cue
         from vidkit.project.impl.video_build_cli import StandardBuildCommand
         from vidkit.project.impl.video_scene_cli import StandardSceneCommand
         from vidkit.project.models.options import BuildOptions, SceneOptions
@@ -141,7 +142,7 @@ class TestDraftScale(unittest.TestCase):
                 seen["size"] = (project.width, project.height)
                 comp = Composition(project.width, project.height, 30, 1.0)
                 scene = SimpleNamespace(composition=comp)
-                built = SimpleNamespace(scene=scene, cues=(), seconds=1.0, loudness=None)
+                built = SimpleNamespace(scene=scene, cues=(), seconds=1.0, loudness=None, subtitle_setup=())
                 return built, SimpleNamespace(), SimpleNamespace(run=lambda _s: ())
 
             class _FakeMixer:
@@ -168,15 +169,17 @@ class TestDraftScale(unittest.TestCase):
                     renderer=_FakeRenderer(),
                     probe=probe,
                     sound_mixer=_FakeMixer(),
-                    srt_reader=SimpleNamespace(read=lambda _p: ()),
-                    srt_writer=SimpleNamespace(write=lambda _c, out_srt: seen.update(srt=out_srt)),
+                    srt_reader=SimpleNamespace(read=lambda _p: [Cue(0.0, 0.5, "hi")]),
+                    srt_writer=SimpleNamespace(write=lambda _c, out_srt, keep_lines=False: (seen.update(srt=out_srt), out_srt.write_text("srt", encoding="utf-8"))),
                     repo_finder=lambda _f: repo,
+                    delivery_checks=SimpleNamespace(rows=lambda *a: []),
                 ).run(BuildOptions(folder=vp.folder, draft_scale=0.5, repo=repo))
                 self.assertEqual(b_code, 0)
                 self.assertEqual(seen["size"], (540, 960))
                 self.assertEqual(seen["mix"].name, "demo_draft_mix.wav")
-                self.assertEqual(seen["srt"].name, "demo_draft.srt")
-                self.assertEqual(seen["mp4"].name, "demo_draft.mp4")
+                self.assertEqual(seen["srt"].name, ".demo_draft_CC_youtube.tmp.srt")
+                self.assertTrue((vp.output / "demo_draft_CC_youtube.srt").is_file())
+                self.assertEqual(seen["mp4"].name, "demo_draft.mkv")
 
                 with patch("vidkit.project.impl.video_scene_cli.slices_of", return_value=[("SC-1", 0, 15)]):
                     s_code = StandardSceneCommand(
@@ -187,7 +190,8 @@ class TestDraftScale(unittest.TestCase):
                         repo_finder=lambda _f: repo,
                         sound_mixer=_FakeMixer(),
                         track_cutter=_FakeCutter(),
+                        srt_reader=SimpleNamespace(read=lambda _p: []),
                     ).run(SceneOptions(folder=vp.folder, scenes=("SC-1",), draft_scale=0.5, repo=repo))
                 self.assertEqual(s_code, 0)
                 self.assertEqual(seen["cut"].name, "demo_SC-1_draft.wav")
-                self.assertEqual(seen["mp4"].name, "demo_SC-1_draft.mp4")
+                self.assertEqual(seen["mp4"].name, "demo_SC-1_draft.mkv")

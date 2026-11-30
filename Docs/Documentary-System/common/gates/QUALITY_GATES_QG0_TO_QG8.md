@@ -20,7 +20,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 1. 🔴 **HG-1 (tại Cổng QG-3):** Owner duyệt Bản thiết kế đạo diễn (`03_DIRECTOR_BLUEPRINT.md`) trước khi bắt đầu Tầng 4.
 2. 🔴 **HG-2 (sau Cổng QG-7):** Owner duyệt **Gói Tiền kỳ hoàn chỉnh** (Kịch bản, Storyboard, Kế hoạch âm thanh và Bản đọc thử nháp `audio_dry_run`).
    - **Quy tắc D-053:** Owner chỉ duyệt `HG-2` **sau khi Hội đồng phản biện 5 vai ở Tầng 7 (`QG-7`) đã thẩm tra và ký PASS**. Cấm trình nộp sản phẩm chưa qua phản biện độc lập.
-3. 🔴 **HG-3 (tại Cổng QG-8):** Owner nghiệm thu bản dựng video hoàn chỉnh (`.mp4`) trên thiết bị di động thật và duyệt gói xuất bản trước khi công chiếu.
+3. 🔴 **HG-3 (tại Cổng QG-8):** Owner nghiệm thu bản dựng video hoàn chỉnh (`.mkv`) trên thiết bị di động thật và duyệt gói xuất bản trước khi công chiếu.
 
 ### 1.2. Cơ chế Quay lui (Backtrack Matrix) & Quy tắc Hủy Hiệu lực (Reset Rule)
 - Khi phát hiện lỗ hổng ở tầng sau, cấm tự ý vá víu cục bộ; bắt buộc quay lui về tầng chịu trách nhiệm gốc:
@@ -124,7 +124,7 @@ Nhằm bảo vệ thời gian của Owner và bảo đảm chất lượng tác 
 
 ### Cổng QG-8: Kiểm định Bản dựng Cuối & Xuất bản (Final QC) — 🔴 HUMAN GATE 3
 - **Tầng sở hữu:** Tầng 8 (Quy trình 3: Sản xuất & Kiểm định).
-- **Hồ sơ đầu vào:** Video hoàn chỉnh (`produce/final_render.mp4`) + `Publish-Pack.md`.
+- **Hồ sơ đầu vào:** Video hoàn chỉnh (`produce/final_render.mkv`) + `Publish-Pack.md`.
 - **Hồ sơ đầu ra:** `08_FINAL_QC.md` và gói phát hành sẵn sàng công chiếu.
 
 - **Tiêu chí kiểm:** bảng ACCEPTANCE của [WORKFLOW_08](../workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md), mã `[QG8-CRIT-k]`. Đó là nguồn duy nhất; file này không lặp lại các tiêu chí để hai nơi không thể mâu thuẫn nhau.

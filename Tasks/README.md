@@ -83,4 +83,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-018](backlog/TASK-018_layer6-visual-and-sonic-craft.md) | Dùng mạch hình và âm theo ý đồ ngách, xác minh tài sản, preview và bàn giao. | P1 | ✅ Done (2026-11-27) |
 | [TASK-019](backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) | Kiểm định Pilot `CED-01` (`Cinematic Editorial 2D`, `16:9 @ 24 fps`, §14) trên *Who Controlled the Village?* (`long/vi/05_SCRIPT.md` `B05–B06`). | P1 | 🟡 In progress (`5/5` mẫu, hai motion test, QC02 trên `wip/amn13`; còn ảnh gốc 1080p và quyết định khóa CED-01) |
 | [TASK-020](backlog/TASK-020_mkv-and-format-subtitle-output.md) | Thiết kế D-186 và hợp đồng TASK-021 đạt rà độc lập lần 3; chưa cài đặt mã | P1 | ✅ Done (2026-11-29) |
-| [TASK-021](backlog/TASK-021_vidkit-mkv-subtitle-implementation.md) | Cài đặt D-186: mọi đầu ra `.mkv` có track phụ đề, Long không in chữ, kiểm DL và VO | P1 | 🔵 Backlog — Ready |
+| [TASK-021](backlog/TASK-021_vidkit-mkv-subtitle-implementation.md) | Cài đặt D-186: mọi đầu ra `.mkv` có track phụ đề, Long không in chữ, kiểm DL và VO | P1 | 🟡 In progress — mã xong trên nhánh, chờ rà và owner |

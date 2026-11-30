@@ -69,7 +69,7 @@ classDiagram
 | `SceneReader` (cổng), `SceneFileReader` | `read(path, lang, reporter)` | Đọc và kiểm tra giản đồ `scenes.json` một lượt (single-pass), báo mọi lỗi cùng lúc (VK-42), cảnh báo khóa gõ sai với gợi ý `difflib`, phiên bản giản đồ tùy chọn mặc định 1 (EPIC-016D, CR-5) | `VidkitError` gom mọi lỗi kèm tệp, cảnh, khóa và cách sửa |
 | `SceneGraphBuilder` (cổng), `ProjectSceneBuilder` | `build_scene(spec, project, spans, resolver, cues)` | Dựng cây cảnh hình học `SequentialScene`, camera, chuyển cảnh và các lớp hiệu ứng; độc lập hoàn toàn với âm thanh (EPIC-016D, CR-5) | `VidkitError` |
 | `AudioPlanner` (cổng), `ProjectAudioPlanner` | `plan_sounds(spec, project, spans, resolver, file)`, `plan_loudness(spec)` | Lập danh sách `SoundCue` (giọng, nhạc nền, nhạc cảnh, SFX) và tính loudness; hỗ trợ `until` theo cảnh (`{"scene": "SC-n", "at": ...}`) và `continue: true` không reset đầu track (`VK-86`, D-154) | `VidkitError` |
-| `MediaRemuxer` (cổng ở `media`), `FfmpegRemuxer` | `remux_audio(video_in, audio_in, video_out)` | Tái sử dụng luồng hình `-c:v copy` của `.mp4` hiện có khi chạy `video-make --audio-only` (`VK-85`, D-154) | `VidkitError` khi thiếu `.mp4` gốc hoặc lệch thời lượng |
+| `MediaRemuxer` (cổng ở `media`), `FfmpegRemuxer` | `remux_audio(video_in, audio_in, video_out, seconds, subtitle=None)` | Giữ luồng hình `-c:v copy` của `.mkv` đã có khi chạy `--audio-only`, thay tiếng và track (`VK-85`, `VK-104`) | `VidkitError` khi thiếu `.mkv`, thiếu hay lệch hồ sơ giao, lệch thời lượng |
 | Mô hình tệp cảnh (`SceneFileSpec`, `SceneSpec`...) | `models/scene_model.py` | Các kiểu giá trị bất biến đại diện cho toàn bộ tệp cảnh, thay thế 136 chỗ đọc `dict` thô; 17 họ hiệu ứng có lớp tùy chọn có kiểu (`PushLayerSpec`, `PanLayerSpec`...) và giá trị mặc định tập trung (EPIC-016D, CR-5) | |
 
 ## 4. Phụ thuộc
@@ -154,3 +154,14 @@ sequenceDiagram
     P->>C: prune(max bytes, pinned folders)
     B->>R: draw frames from cached sequences
 ```
+
+## 13. Giao MKV và phụ đề (VK-104, VK-105, [D-186](../../../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md))
+
+| Hợp đồng | Lớp cài | Việc |
+| :--- | :--- | :--- |
+| `DeliveryPolicy` | `CompositionDeliveryPolicy` | Suy `DeliveryPlan` và tên SRT giao từ dự án |
+| `DeliveryRecord` | `JsonDeliveryRecord` | Dấu vân tay phần phụ đề của một bản dựng, `<name><suffix>.delivery.json` |
+| `DeliveryFiles` | `BuildDeliveryFiles` | Một đối tượng cho một bản dựng: `prepare`, `check_audio_only`, `open`, `commit`, `discard`; SRT chỉ được đặt tên chính thức sau khi video xong |
+| `ReviewTargetResolver` | `ProjectReviewTargetResolver` | `video-review --project`: tìm kế hoạch và SRT giao theo hậu tố tên tệp |
+
+`ProjectSceneBuilder` tắt lớp phụ đề khi `plan.burned` là sai, nên `video-build`, `video-scene`, `video-frame`, `video-storyboard` và `bench` cho cùng khung hình; `subtitle_setup` đưa kiểu chữ từng cảnh vào dấu vân tay. Test: `tests/module/project/test_delivery_outputs.py`, `test_review_target.py`, `tests/integration/test_mkv_delivery.py`.

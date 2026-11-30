@@ -15,8 +15,8 @@ description: The copy-paste publishing sheet for one video across YouTube Shorts
 ## At a glance — File cần lấy để tải lên & Truy vết Góc nhìn Người xem (`AX` & `SRC`)
 | Hạng mục | Giá trị / Đường dẫn file | Căn cứ & Góc nhìn người xem (`AX-n`, `SRC-n`) |
 | :--- | :--- | :--- |
-| **File video cuối (`.mp4`)** | `{final/file.mp4}` | 1080×1920, H.264, BT.709, ≈ −14 LUFS, không C2PA (`grep -c -a c2pa` = 0, `D-033`) |
-| **File phụ đề (`.srt`)** | `{clips/VA-nn_subtitles.srt}` | Giúp người xem tắt tiếng hoặc nghe tên riêng không quen vẫn hiểu 100% (`AX-10`, `SRC-206`) |
+| **File video cuối (`.mkv`)** | `{final/file.mkv}` | 1080×1920, H.264, BT.709, ≈ −14 LUFS, không C2PA (`grep -c -a c2pa` = 0, `D-033`) |
+| **File phụ đề (`.srt`)** | `{build/<name>.srt (Long) hoặc build/<name>_CC_youtube.srt (Short)}` | Giúp người xem tắt tiếng hoặc nghe tên riêng không quen vẫn hiểu 100% (`AX-10`, `SRC-206`) |
 | **Ảnh bìa 9:16 (`.jpg`)** | `{images/VA-nn_thumbnail.jpg hoặc khung mở đầu}` | Tạo khoảng trống tò mò ở giây 0–2 (`AX-1`, `SRC-204`), chữ không đè vùng mặt (`CS-007`) |
 | **Quy tắc chống quên `AX` trên điện thoại** | Kiểm cơ học bởi `check_docs.py` | 1. **Title (`AX-1`, `AX-7`, `SRC-204`):** Hiển thị trọn ý cốt lõi trước mốc bị cắt (~50–60 ký tự trên điện thoại).<br>2. **Caption TikTok/Reels (`AX-1`, `AX-8`, `D-029`):** Dòng 1 bắt buộc **≤ 90 ký tự** để người xem đọc trọn vẹn mà không cần bấm `...more` (tránh bung hộp chữ che mất nửa dưới video và phụ đề `y = 1460`); phần nguồn và `"Narration: AI voice"` tách xuống dưới sau 1 dòng trống.<br>3. **Pinned Comment (`AX-9`, `AX-8`, `D-033`):** Bắt buộc tách **2 đoạn riêng biệt** (Đoạn 1 là câu hỏi tương tác kết thúc bằng dấu `?` để người xem trả lời ngay cho `AX-9`; cách 1 dòng trống mới đến Đoạn 2 ghi nguồn và lời mời sửa lỗi cho `AX-8`).<br>4. **Tags YouTube (`SRC-204`):** Chỉ điền các từ dễ gõ sai chính tả hoặc tên riêng không dấu theo đúng hướng dẫn của YouTube (`SRC-204`). |
 

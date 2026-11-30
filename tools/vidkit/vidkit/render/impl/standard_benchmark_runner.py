@@ -82,7 +82,7 @@ class StandardBenchmarkRunner(BenchmarkRunner):
     def render_benchmark(self, scene: Scene, ctx: Ctx, workers: int, encoder: Encoder, audio: Path | None = None) -> dict:
         total = scene.composition.frames
         with tempfile.TemporaryDirectory() as tmp_dir:
-            out_file = Path(tmp_dir) / "bench.mp4"
+            out_file = Path(tmp_dir) / "bench.mkv"
             t_cpu_0 = time.process_time()
             t_wall_0 = self._watch.seconds()
             self._renderer_for(workers).render(scene, ctx, encoder, audio, out_file)

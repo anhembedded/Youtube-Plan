@@ -29,6 +29,7 @@ class BuiltVideo:
     loudness: Loudness | None = None
     motion_cache: MotionCache | None = None
     scene_spans: tuple = ()
+    subtitle_setup: tuple = ()
 
 
 @dataclass(frozen=True)

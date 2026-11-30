@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 
+from vidkit.core import SubtitleTrack
 from vidkit.media import ENCODER_CHOICES, EncodeProfile, EncoderChooser, FfmpegCommandBuilder, FfmpegEncoder, ProbingEncoderChooser
 
 __all__ = ["add_encoder_argument", "make_encoder"]
@@ -18,7 +19,8 @@ def add_encoder_argument(parser: argparse.ArgumentParser) -> None:
                         help="auto: a hardware H.264 encoder (nvenc, amf, qsv) when one really works on this machine, else the CPU (default); cpu: always the CPU (libx264)")
 
 
-def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: EncoderChooser | None = None, reporter=None) -> FfmpegEncoder:
+def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: EncoderChooser | None = None, reporter=None,
+                 subtitle: SubtitleTrack | None = None) -> FfmpegEncoder:
     """The encoder for `args.encoder` (`auto` when the command has no such option): a hardware one that passed a test encode, or `libx264`. Prints which one is used.
 
     >>> make_encoder(argparse.Namespace(encoder="cpu"), EncodeProfile.sample()).executable
@@ -31,4 +33,4 @@ def make_encoder(args: argparse.Namespace, profile: EncodeProfile, chooser: Enco
         reporter.info(msg)
     else:
         print(msg)
-    return FfmpegEncoder(profile=profile, builder=FfmpegCommandBuilder(codec))
+    return FfmpegEncoder(profile=profile, builder=FfmpegCommandBuilder(codec, subtitle))

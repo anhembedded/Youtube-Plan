@@ -159,3 +159,7 @@ classDiagram
 
 ## 13. Nhãn bản đồ động (VK-97)
 `TextOverlapRule` cảnh báo (`warning`) khi hộp `stop_*` của một FX-17 chạm `title_cartouche`, `compass_scale` hoặc `legend_box` của cùng lớp.
+
+## 14. Hàng giao video (VK-105, [D-186](../../../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md))
+
+`DeliveryChecker` / `DeliveryChecks(extractor)`: `DL-1` container, `DL-2` track, `DL-3` track trùng SRT giao; `DL-4`, `DL-5`, `VO-1` luôn cần người (`REVIEW`), không lời thì `INFO`. `video-build` chạy `DL-1` đến `DL-3` và thoát 1 khi `FLAG`. `DL-3` không chứng minh giọng đọc đúng.

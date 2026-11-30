@@ -14,7 +14,7 @@ __all__ = ["StandardClipBuilder"]
 
 
 class StandardClipBuilder(ClipBuilder):
-    """Builds `skeleton.mp4` and `vidkit-manifest.json` in the output folder.
+    """Builds `skeleton.mkv` and `vidkit-manifest.json` in the output folder.
 
     >>> StandardClipBuilder.build.__name__
     'build'
@@ -34,7 +34,7 @@ class StandardClipBuilder(ClipBuilder):
                              second=errors[0].second, fix="give every picture a source and a matching source line")
         out.mkdir(parents=True, exist_ok=True)
         silence = d.tracks.silence(out / "silence.wav", request.composition.seconds)
-        video = out / "skeleton.mp4"
+        video = out / "skeleton.mkv"
         d.renderer.render(scene, d.ctx, d.encoder, silence, video)
         facts = d.probe.facts(video)
         found = d.checker.check(video, request.composition)

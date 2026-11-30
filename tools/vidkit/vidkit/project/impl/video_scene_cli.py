@@ -5,13 +5,16 @@ import argparse
 import sys
 from pathlib import Path
 
-from vidkit.core import VidkitError
+from vidkit.audio import CueClipper, DeliveryCueClipper, SrtReader, SrtWriter, SubtitleReader, SubtitleWriter
+from vidkit.core import DeliveryPlan, SubtitleTrack, VidkitError
 from vidkit.media import FfmpegEncoder, FfmpegSoundMixer, FfmpegTrackCutter
 from vidkit.render import MonotonicStopwatch
 from vidkit.scene import SceneSlice
 
 from ..contracts.commands import SceneCommand
+from ..contracts.delivery import DeliveryPolicy
 from ..models.options import SceneOptions
+from .composition_delivery_policy import CompositionDeliveryPolicy
 from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument, make_encoder
 from .json_niche_pack_loader import JsonNichePackLoader
@@ -77,7 +80,15 @@ class StandardSceneCommand(SceneCommand):
         sound_mixer=None,
         track_cutter=None,
         motion_preparer=None,
+        delivery_policy: DeliveryPolicy | None = None,
+        cue_clipper: CueClipper | None = None,
+        srt_reader: SubtitleReader | None = None,
+        srt_writer: SubtitleWriter | None = None,
     ) -> None:
+        self._policy = delivery_policy or CompositionDeliveryPolicy()
+        self._clipper = cue_clipper or DeliveryCueClipper()
+        self._srt_reader = srt_reader or SrtReader()
+        self._srt_writer = srt_writer or SrtWriter()
         self._project_loader = project_loader
         self._pack_loader = pack_loader
         self._renderer = renderer
@@ -86,6 +97,31 @@ class StandardSceneCommand(SceneCommand):
         self._sound_mixer = sound_mixer or FfmpegSoundMixer()
         self._track_cutter = track_cutter or FfmpegTrackCutter()
         self._preparer = motion_preparer or SequentialMotionPreparer(reporter, MonotonicStopwatch())
+
+    def _track_of(self, plan: DeliveryPlan, cues: list, temp: Path) -> SubtitleTrack | None:
+        """The track of one clip, written to `temp`; none when it has no cue."""
+        if not cues:
+            return None
+        self._srt_writer.write(cues, temp, keep_lines=True)
+        return SubtitleTrack(temp, plan.language, plan.title, plan.track_default)
+
+    def _render_clip(self, options: SceneOptions, project, ctx, part, sound: Path, clip: Path, window: tuple[float, float], name: str) -> None:
+        """Render one scene with the cues heard in it, timed from its start, as its own subtitle track."""
+        start, length = window
+        plan = self._policy.plan(project)
+        mine = self._clipper.clip(self._srt_reader.read(project.subtitles), start, length) if plan.speech else []
+        if plan.speech and not mine:
+            self._reporter.info(f"{name}: no speech in this scene, so the clip has no subtitle track")
+        temp = clip.with_name(f".{clip.stem}.tmp.srt")
+        try:
+            track = self._track_of(plan, mine, temp)
+            encoder = make_encoder(options, encode_profile(options.quality), reporter=self._reporter, subtitle=track)
+            renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
+            renderer_inst.render(part, ctx, encoder, sound, clip)
+        finally:
+            temp.unlink(missing_ok=True)
+        self._reporter.info(f"{clip}: {name} from {start:.1f} s to {start + length:.1f} s of the video")
+        self._reporter.record_output("clip", clip)
 
     def run(self, options: SceneOptions) -> int:
         """Render each scene asked for to a short clip."""
@@ -108,16 +144,13 @@ class StandardSceneCommand(SceneCommand):
             out = options.out or project.output / "scenes"
             out.mkdir(parents=True, exist_ok=True)
             mix = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
-            encoder = make_encoder(options, encode_profile(options.quality), reporter=self._reporter)
-            renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
             windows = tuple((first / fps, (first + frames) / fps) for _, first, frames in wanted)
             self._preparer.prepare(built, None, windows)
             for name, first, frames in wanted:
-                sound = self._track_cutter.cut(mix, first / fps, frames / fps, out / f"{project.name}_{name}{suffix}.wav")
-                clip = out / f"{project.name}_{name}{suffix}.mp4"
-                renderer_inst.render(SceneSlice(built.scene, first, frames, f"{project.name} {name}"), ctx, encoder, sound, clip)
-                self._reporter.info(f"{clip}: {name} from {first / fps:.1f} s to {(first + frames) / fps:.1f} s of the video")
-                self._reporter.record_output("clip", clip)
+                stem = f"{project.name}_{name}{suffix}"
+                sound = self._track_cutter.cut(mix, first / fps, frames / fps, out / f"{stem}.wav")
+                part = SceneSlice(built.scene, first, frames, f"{project.name} {name}")
+                self._render_clip(options, project, ctx, part, sound, out / f"{stem}.mkv", (first / fps, frames / fps), name)
             return 0
         except (VidkitError, OSError) as e:
             self._reporter.error(f"ERROR: {e}")
@@ -126,7 +159,7 @@ class StandardSceneCommand(SceneCommand):
 
 
 def run_video_scene(args: argparse.Namespace, workers: int | None = None, reporter=None) -> int:
-    """Render each scene asked for to `<project name>_<scene>.mp4` with its own part of the sound.
+    """Render each scene asked for to `<project name>_<scene>.mkv` with its own part of the sound and subtitles.
 
     >>> run_video_scene.__name__
     'run_video_scene'

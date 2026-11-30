@@ -9,6 +9,8 @@ from vidkit.assets import AssetRegister
 from vidkit.core import VidkitError
 from vidkit.qa import Finding
 
+from ..contracts.delivery import DeliveryPolicy
+from .composition_delivery_policy import CompositionDeliveryPolicy
 from ..contracts.video_projects import ProjectChecker
 from ..models.video_project import VideoProject
 
@@ -23,8 +25,8 @@ class FileProjectChecker(ProjectChecker):
     'check'
     """
 
-    def __init__(self, register: AssetRegister) -> None:
-        self._register = register
+    def __init__(self, register: AssetRegister, policy: DeliveryPolicy | None = None) -> None:
+        self._register, self._policy = register, policy or CompositionDeliveryPolicy()
 
     def check(self, project: VideoProject) -> list[Finding]:
         found = []
@@ -33,10 +35,18 @@ class FileProjectChecker(ProjectChecker):
         for name, path, is_file in wanted:
             if path is not None and not (path.is_file() if is_file else path.is_dir()):
                 found.append(Finding("PROJECT-INPUT", f"input `{name}` does not exist: {path}", project.name, None, file=str(path)))
+        found.extend(self._delivery(project))
         holder = project.register or project.script
         if holder.is_file():
             found.extend(self._assets(project, holder))
         return found
+
+    def _delivery(self, project: VideoProject) -> list[Finding]:
+        try:
+            self._policy.plan(project)
+        except VidkitError as e:
+            return [Finding("PROJECT-DELIVERY", str(e), project.name, None, file=str(project.folder / "project.json"))]
+        return []
 
     def _assets(self, project: VideoProject, holder) -> list[Finding]:
         try:

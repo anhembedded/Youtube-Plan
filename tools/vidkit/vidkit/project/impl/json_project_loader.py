@@ -67,4 +67,13 @@ class JsonProjectLoader(ProjectLoader):
                             register=self._path(folder, register) if register else None,
                             scenes=self._path(folder, data["inputs"]["scenes"]) if data["inputs"].get("scenes") else None,
                             music=self._path(folder, data["inputs"]["music"]) if data["inputs"].get("music") else None,
-                            music_dir=self._path(folder, data["inputs"]["music_dir"]) if data["inputs"].get("music_dir") else None)
+                            music_dir=self._path(folder, data["inputs"]["music_dir"]) if data["inputs"].get("music_dir") else None,
+                            speech=self._speech(data, file))
+
+    @staticmethod
+    def _speech(data: dict, file: Path) -> bool:
+        delivery = data.get("delivery", {})
+        speech = delivery.get("speech", True) if isinstance(delivery, dict) else None
+        if not isinstance(speech, bool):
+            raise VidkitError("`delivery.speech` must be true or false", file=str(file), fix='write "delivery": {"speech": false} only for a video with no spoken words')
+        return speech

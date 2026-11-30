@@ -83,7 +83,7 @@ class TestRenderProfile(unittest.TestCase):
             for options in (MakeOptions(folder, quality="preview"), MakeOptions(folder, draft_scale=0.5)):
                 self.assertEqual(command.run(options), 0)
                 self.assertTrue((folder / "build-manifest.json").exists())
-            self.assertEqual(seen, ["demo_preview.mp4", "demo_draft.mp4"])
+            self.assertEqual(seen, ["demo_preview.mkv", "demo_draft.mkv"])
 
 
 @dataclass(frozen=True)
@@ -95,6 +95,8 @@ class _Project:
     width: int = 1920
     height: int = 1080
     fps: int = 30
+    lang: str = "en"
+    speech: bool = True
 
     @property
     def output(self) -> Path:

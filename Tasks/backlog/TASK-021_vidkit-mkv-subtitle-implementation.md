@@ -1,6 +1,6 @@
 # TASK-021 — Vidkit dựng ra MKV, phụ đề đúng theo Long và Short
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Execution
 **Reasoning demand:** Medium — cách làm đã khóa, nhưng đụng nhiều lệnh và test.
 **Readiness:** Ready — đủ bảy cổng DoR; hợp đồng đạt rà độc lập lần 3 (2026-11-29, ghi ở TASK-020).
@@ -55,10 +55,10 @@ Công cụ còn ra `.mp4` và in phụ đề lên mọi định dạng. Hiện t
 | CR-2 | Bằng chứng QC đúng phạm vi (từ TASK-020) | DL tách khỏi VO | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Mọi lệnh tạo video của vidkit ra Matroska thật; đầu ra có cue lời có đúng một track UTF-8 theo D-186 §3; không lời, hoặc clip cảnh không có cue, có 0 track (O2, AC3).
+- [x] 1. Mọi lệnh tạo video của vidkit ra Matroska thật; đầu ra có cue lời có đúng một track UTF-8 theo D-186 §3; không lời, hoặc clip cảnh không có cue, có 0 track (O2, AC3).
 - [ ] 2. Khung Long không có chữ phụ đề; khung Short như cũ; `--audio-only` không làm mất track và từ chối đúng các ca D-186 §3 (AC3).
-- [ ] 3. Bản rà (`rows`) có DL-1 đến DL-5 và VO-1, DL-4, DL-5, VO-1 không bao giờ tự PASS; manifest ghi `output.container`, `output.subtitle` và, như hiện nay, mã các dòng FLAG, REVIEW (C5, R-8).
-- [ ] 4. `check_docs.py`, `prepublish.py` và `probe.py` nhận cả `.mkv` và `.mp4` cũ; MKV đúng không bị FLAG ở `TE-7`, `TE-9` (AC3).
+- [x] 3. Bản rà (`rows`) có DL-1 đến DL-5 và VO-1, DL-4, DL-5, VO-1 không bao giờ tự PASS; manifest ghi `output.container`, `output.subtitle` và, như hiện nay, mã các dòng FLAG, REVIEW (C5, R-8).
+- [x] 4. `check_docs.py`, `prepublish.py` và `probe.py` nhận cả `.mkv` và `.mp4` cũ; MKV đúng không bị FLAG ở `TE-7`, `TE-9` (AC3).
 - [ ] 5. Một bản mẫu Long và một bản mẫu Short được mở bằng trình phát thật, ghi tên trình phát, phiên bản, tắt và bật track (AC3).
 
 ## 4. Approach
@@ -125,13 +125,26 @@ Ca kiểm bắt buộc (mỗi test ghi `VK-102`, `VK-103` hoặc `VK-104` trong 
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py` | Xanh bốn tầng, gồm `test_mkv_delivery`; máy thiếu libraqm đặt `VIDKIT_SKIP_REGRESSION=1` và ghi rõ golden chưa kiểm | Not done | Not done |
-| 2 | `python tools/vidkit/run_tests.py` trên máy có libraqm hoặc CI, không bỏ tầng regression | `test_delivery_outputs` xanh, golden không đổi | Not done | Not done |
-| 3 | `PYTHONPATH=tools/vidkit python -m vidkit video-make <P> --quality sample --repo <bản chép> --json` cho Short và Long | `rows` có DL-1 đến DL-5, VO-1 đúng bảng D-186; manifest có `output.subtitle` | Not done | Not done |
-| 4 | `python .github/scripts/check_docs.py --full`; tạo tạm `final/x.mkv` trong một thư mục video của ngách đang De-risk, có `Pilot-Brief.md` hoặc `01_EDITORIAL_DIRECTION.md`, không thuộc `FINAL_IN_REPO_ALLOWED`, rồi chạy lại, sau đó xóa; `python .agents/skills/review-video/scripts/probe.py <P>/build/<mkv>`; chép mkv vào `<thư mục video của bản chép>/final/` rồi `python .agents/skills/publish-video/scripts/prepublish.py <thư mục đó>` (không `--cut`) | Lần đầu 0 lỗi mới; lần hai có lỗi 7e; `TE-7`, `TE-9` không FLAG; PP-1 nêu đúng tệp `.mkv` | Not done | Not done |
-| 5 | `ffprobe -v error -show_streams -of json <P>/build/<mkv>`; owner mở hai tệp, ghi trình phát, phiên bản, tắt và bật track | Cờ đúng; quan sát của owner có ngày | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py` | Xanh bốn tầng, gồm `test_mkv_delivery`; máy thiếu libraqm đặt `VIDKIT_SKIP_REGRESSION=1` và ghi rõ golden chưa kiểm | 2026-11-30, Windows: unit 334, module 742, integration 59 test OK; regression NOT RUN (`raqm=False`), golden chưa kiểm | Pass, trừ golden |
+| 2 | `python tools/vidkit/run_tests.py` trên máy có libraqm hoặc CI, không bỏ tầng regression | `test_delivery_outputs` xanh, golden không đổi | 2026-11-30: `test_delivery_outputs` xanh trong tầng module; regression chưa chạy | Not done |
+| 3 | `PYTHONPATH=tools/vidkit python -m vidkit video-make <P> --quality sample --repo <bản chép> --json` cho Short và Long | `rows` có DL-1 đến DL-5, VO-1 đúng bảng D-186; manifest có `output.subtitle` | 2026-11-30, bản chép ở `build/task021/` (không vào Git): cả Short và Long có DL-1 đến DL-3 PASS, DL-4, DL-5, VO-1 REVIEW; manifest có `output.container` và `output.subtitle` | Pass |
+| 4 | `python .github/scripts/check_docs.py --full`; tạo tạm `final/x.mkv` trong một thư mục video của ngách đang De-risk, có `Pilot-Brief.md` hoặc `01_EDITORIAL_DIRECTION.md`, không thuộc `FINAL_IN_REPO_ALLOWED`, rồi chạy lại, sau đó xóa; `python .agents/skills/review-video/scripts/probe.py <P>/build/<mkv>`; chép mkv vào `<thư mục video của bản chép>/final/` rồi `python .agents/skills/publish-video/scripts/prepublish.py <thư mục đó>` (không `--cut`) | Lần đầu 0 lỗi mới; lần hai có lỗi 7e; `TE-7`, `TE-9` không FLAG; PP-1 nêu đúng tệp `.mkv` | 2026-11-30: `check_docs.py --full` OK 1249 tệp; `final/x.mkv` tạm ở `crowned-buddha-altarpiece-2026` bị 7e chặn rồi đã xóa; `probe.py` trên hai bản mẫu: TE-7 PASS, TE-9 INFO; `prepublish.py` không `--cut`: PP-1 nêu đúng `.mkv` | Pass |
+| 5 | `ffprobe -v error -show_streams -of json <P>/build/<mkv>`; owner mở hai tệp, ghi trình phát, phiên bản, tắt và bật track | Cờ đúng; quan sát của owner có ngày | 2026-11-30: `ffprobe`: Short phụ đề default=0, Long default=1, forced=0, `eng`; xem một khung: Short có chữ in, Long không. Owner chưa mở bằng trình phát | Not done |
 
 - **Independent review:** Pending fresh reviewer context (D-070) cho mã sau khi cài đặt.
 
+## Notes
+2026-11-30, khác so với §4.2 (cần người rà xét):
+
+| Điểm | Thực tế | Lý do |
+| :--- | :--- | :--- |
+| Mã yêu cầu | `VK-103`, `VK-104`, `VK-105` | `VK-102` đã được EPIC-033 dùng (bước 1 cho phép lấy số kế) |
+| Tệp mới ngoài kế hoạch | `project/contracts/delivery_files.py`, `impl/build_delivery_files.py`, `media/impl/subtitle_args.py` | Gom việc tệp giao để giữ giới hạn 40 dòng mỗi hàm; encoder và remuxer dùng chung cờ |
+| `command_wiring.py` | Chỉ `review_command` truyền bộ giải; `build_command`, `reviewer` dùng mặc định bản thật | Mặc định tương đương |
+| Test cũ đã sửa theo §4.3 | Test lệnh encoder, remux, audio-only, draft, motion, render profile, video-make và pipeline, fx demos, JSON, banner, `video-scene`, build clip, dự án mẫu; `epic016d_baseline.json` bỏ lớp phụ đề của `VP-010_en` | Đuôi `.mkv`, chữ ký, Long không in chữ |
+| Chưa kiểm | `test_epic016d_baseline` bỏ qua dự án thiếu giọng ở máy này, gồm `VP-010_en` | Tệp giọng không có trong bản chép |
+| Dự án mẫu | Phải tạo thư mục `sounds` trước khi dựng; bản Long bỏ FX-07, FX-10, FX-15 trong bản chép vì lint chồng chữ | §4.3 |
+| Ngoài phạm vi, chưa làm | Thuật ngữ mới (kế hoạch giao, SRT giao, hồ sơ giao) chưa vào [Vocabulary](../../Docs/VOCABULARY/README.md) | §1.4 không gồm tệp đó |
+
 ## Resume
-Chưa bắt đầu. Không vướng. Việc kế tiếp: đối chiếu mốc ở §1.3 với `main`, rồi làm bước 1 của §4.2.
+Kết quả đã kiểm: bước 1 đến 21 đã làm; §6 hàng 1, 3, 4 đạt (golden chưa kiểm), mã ở nhánh `claude/task-25-bc7024`, chưa lên `main`. Còn thiếu: tiêu chí 2 (golden trên máy có libraqm hoặc CI), tiêu chí 5 (owner mở hai `.mkv` trong `build/task021/`), rà độc lập mã (D-070). Vướng: chờ owner. Việc kế tiếp: rà độc lập khi owner đồng ý, rồi đưa lên `main` và đọc kết quả CI.

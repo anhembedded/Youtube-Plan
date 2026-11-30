@@ -28,6 +28,11 @@ def sh(cmd):
     if cmd[0] == 'ffmpeg': cmd = [FFMPEG_EXE] + cmd[1:]
     return subprocess.run(cmd, capture_output=True, text=True)
 
+def banner_tags(text, match):
+    """The DURATION tag printed under a stream's line of `ffmpeg -i`, as ffprobe would report it."""
+    found = re.search(r'DURATION *: *([0-9:.]+)', text[match.end():].split('Stream #')[0])
+    return {'DURATION': found.group(1)} if found else {}
+
 def probe(path):
     if shutil.which('ffprobe'):
         r = sh(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', path])
@@ -49,16 +54,17 @@ def probe(path):
             'codec_type': 'video', 'codec_name': mv.group(1), 'profile': (mv.group(2) or '').split()[0] if mv.group(2) else '',
             'pix_fmt': mv.group(3).strip(), 'width': int(mv.group(5)), 'height': int(mv.group(6)),
             'r_frame_rate': fps_str, 'avg_frame_rate': fps_str, 'duration': dur,
-            'color_range': rng, 'color_space': cs, 'color_primaries': cs, 'color_transfer': cs,
+            'color_range': rng, 'color_space': cs, 'color_primaries': cs, 'color_transfer': cs, 'tags': banner_tags(err, mv),
         })
     ma = re.search(r'Stream #\d+:\d+[^\n]*?Audio:\s*(\S+)(?:\s*\(([^)]+)\))?(?:\s*\([^)]+\))?,\s*(\d+)\s*Hz,\s*(\w+)', err)
     if ma:
         ch = 2 if 'stereo' in ma.group(4) else (1 if 'mono' in ma.group(4) else 2)
         streams.append({
             'codec_type': 'audio', 'codec_name': ma.group(1), 'profile': ma.group(2) or '',
-            'sample_rate': ma.group(3), 'channels': ch, 'duration': dur,
+            'sample_rate': ma.group(3), 'channels': ch, 'duration': dur, 'tags': banner_tags(err, ma),
         })
-    return {'format': {'duration': dur, 'bit_rate': br}, 'streams': streams}
+    mc = re.search(r'Input #0, ([^ ]+), from', err)
+    return {'format': {'duration': dur, 'bit_rate': br, 'format_name': mc.group(1) if mc else ''}, 'streams': streams}
 
 def fnum(x, d=None):
     try:
@@ -78,6 +84,12 @@ def sha12(path):
         for ch in iter(lambda: f.read(1 << 20), b''):
             h.update(ch)
     return h.hexdigest()[:12]
+
+def tag_seconds(stream):
+    """Seconds of the DURATION tag of a Matroska stream, or None."""
+    tag = (stream.get('tags') or {}).get('DURATION')
+    if not tag: return None
+    h, m, s = tag.split(':'); return int(h) * 3600 + int(m) * 60 + float(s)
 
 def moov_first(path):
     """True when the moov atom precedes mdat (fast start)."""
@@ -252,10 +264,17 @@ def main():
     row('TE-4', 'Colour tags BT.709 (primaries/transfer/matrix), limited range', tags, v.get('color_primaries') == 'bt709' and v.get('color_transfer') == 'bt709' and v.get('color_space') == 'bt709' and v.get('color_range') == 'tv')
     row('TE-5', 'AAC-LC 48 kHz', '%s %s %s Hz %s ch' % (au and au['codec_name'], au and au.get('profile'), au and au.get('sample_rate'), au and au.get('channels')), bool(au and au['codec_name'] == 'aac' and au.get('sample_rate') == '48000'))
     row('TE-6', 'Duration in the brief range (s)', '%.1f (%g to %g)' % (dur, a.min_s, a.max_s), a.min_s <= dur <= a.max_s)
-    vd = fnum(v.get('duration'), dur); ad = fnum(au.get('duration'), dur) if au else None
-    row('TE-7', 'Audio and video lengths agree (<= 0.1 s)', 'v=%.2f a=%s' % (vd, '%.2f' % ad if ad else '-'), ad is not None and abs(vd - ad) <= 0.1)
+    mkv = 'matroska' in (fmt.get('format_name') or '') or a.video.lower().endswith('.mkv')
+    if mkv:     # Matroska keeps each stream's length in its DURATION tag; without it there is nothing to compare
+        vd, ad = tag_seconds(v), tag_seconds(au) if au else None
+        if vd is None or (au and ad is None): R.append(('TE-7', 'Audio and video lengths agree (<= 0.1 s)', 'no DURATION tag', 'INFO'))
+        else: row('TE-7', 'Audio and video lengths agree (<= 0.1 s)', 'v=%.2f a=%s' % (vd, '%.2f' % ad if ad is not None else '-'), ad is not None and abs(vd - ad) <= 0.1)
+    else:
+        vd = fnum(v.get('duration'), dur); ad = fnum(au.get('duration'), dur) if au else None
+        row('TE-7', 'Audio and video lengths agree (<= 0.1 s)', 'v=%.2f a=%s' % (vd, '%.2f' % ad if ad else '-'), ad is not None and abs(vd - ad) <= 0.1)
     row('TE-8', 'Size <= 50 MiB (D-028)', '%.1f MiB, %.2f Mbit/s' % (size, (fnum(fmt.get('bit_rate'), 0)) / 1e6), size <= 50)
-    mf = moov_first(a.video); row('TE-9', 'Fast start (moov before mdat)', str(mf), mf is True)
+    if mkv: R.append(('TE-9', 'Fast start (moov before mdat)', 'N/A - Matroska', 'INFO'))
+    else: mf = moov_first(a.video); row('TE-9', 'Fast start (moov before mdat)', str(mf), mf is True)
     c2 = open(a.video, 'rb').read().count(b'c2pa'); row('TE-10', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
     L = loudness(a.video)
     row('AU-1', 'Integrated loudness (LUFS) target %.0f +/- %.1f' % (a.target_lufs, a.tol), str(L['I']), L['I'] is not None and abs(L['I'] - a.target_lufs) <= a.tol)

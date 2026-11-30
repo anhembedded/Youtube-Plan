@@ -64,12 +64,12 @@ Không in gì và thoát 0 nghĩa là các quy tắc của gói ngách (hình đ
 python3 -m vidkit video-make $P --repo $R
 ```
 Năm bước con in ra lần lượt: kiểm đầu vào, phụ đề (còn mới thì "nothing to do"), dựng 351 khung, bảng kiểm video, manifest. Kết quả:
-- `$P/build/hello-object-2026.mp4`: video 23,4 giây, −14,0 LUFS (kit chuẩn hóa độ lớn theo `loudness` của gói).
+- `$P/build/hello-object-2026.mkv`: video 23,4 giây, −14,0 LUFS (kit chuẩn hóa độ lớn theo `loudness` của gói).
 - `$P/build/sheets/`: tờ ghép từng giây để xem lướt cả video.
 - `$P/build-manifest.json`: mã băm của kịch bản, giọng, phụ đề, `scenes.json`, `project.json` và số đo của video.
-Bảng kiểm có các hàng `PASS`, `INFO`, `REVIEW` (cần người xem) hoặc `FLAG` (ngoài ngưỡng, lệnh thoát 1). Dự án mẫu cho toàn `PASS` và `INFO`.
+Dự án mẫu khổ dọc nên chữ được in lên hình, và `.mkv` có thêm một track phụ đề tắt sẵn cùng tệp `build/hello-object-2026_CC_youtube.srt`. Bảng kiểm có các hàng `PASS`, `INFO`, `REVIEW` (cần người xem) hoặc `FLAG` (ngoài ngưỡng, lệnh thoát 1); `DL-4`, `DL-5` và `VO-1` luôn là `REVIEW`. Thư mục `sounds` của mẫu không vào Git: tạo nó (để trống) trước khi chạy.
 
-> **Mẹo dựng nháp nhanh khi chỉnh cắt:** truyền `--draft-scale 0.5` cho `video-build`, `video-make` hoặc `video-scene` để vẽ ở nửa khổ (`_draft.mp4`, không ghi `build-manifest.json`). Chỉ dựng đủ khổ (`--draft-scale 1.0`, mặc định) khi rà soát chi tiết cuối hoặc trước khi giao.
+> **Mẹo dựng nháp nhanh khi chỉnh cắt:** truyền `--draft-scale 0.5` cho `video-build`, `video-make` hoặc `video-scene` để vẽ ở nửa khổ (`_draft.mkv`, không ghi `build-manifest.json`). Chỉ dựng đủ khổ (`--draft-scale 1.0`, mặc định) khi rà soát chi tiết cuối hoặc trước khi giao.
 
 ## 3. Đọc `scenes.json` của mẫu
 Mỗi cảnh một khối; độ dài cảnh lấy từ giọng, không viết tay. Ba cảnh dùng sáu hiệu ứng của danh mục ([fx/README](fx/README.md)):
