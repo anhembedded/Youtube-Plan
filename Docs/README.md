@@ -17,6 +17,7 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| AMN-14 Pilot 01: duyệt HG-1 cho [Blueprint v0.5](Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) đã qua rà TASK-022 | Duyệt, yêu cầu sửa | Trình v0.5; D-190 chỉ duyệt kiến trúc | 2026-11-30 |
 | AMN-13: nghe thử kịch bản S1 (PB-19); tải các tài liệu Mỹ để chốt F-nn Chờ; xem trường "Use Restriction(s)" của ảnh NARA trên catalog; duyệt từng tư liệu bên thứ ba | Làm theo danh sách trong [sổ nguồn](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md) | Làm cả ba; không có thì kịch bản không phát hành | 2026-11-14 |
 | AMN-8 video cuộn Nam tuần ([Sound-Design](Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md)): kịch bản Việt 1.3 đã KHÓA ngày 2026-11-17 (32 cảnh, owner: "khoá đi"); việc tiếp theo là nghiên cứu hình, storyboard và thiết kế âm thanh (bản cũ lỗi thời), owner đọc to khi có thời gian; chọn take bằng tai cho `SFX-34` đến `SFX-47` (đã có file, dùng lại nếu hợp); nghe thử nhạc nền đã chọn (D-117, Q-029 đã đóng); đọc to bản Short [S3](Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/S3_short_script_vi.md); gạch những câu chưa có nguồn ở §11.2 nếu không muốn giữ | Làm cả ba theo thứ tự đọc, tạo tiếng, chọn nhạc | Đọc to trước; tạo tiếng sau khi duyệt lời; nhạc đề nghị M1 | 2026-11-15 |
 | AMN-11: owner thu một mẫu 30–45 giây đọc đoạn thử ([S-2](Niches/AMN-11_Software-Engineering-Thinking/Research/S2_voice-test.md) §2, D-045) để kiểm độ ồn và âm lượng (EPIC-008C); owner tạo kênh YouTube riêng trước video thử đầu (D-043) | Tạo kênh ngay; hoặc chờ sau thử giọng | Tạo kênh trước khi đăng video 1; mời người nghe khi có mẫu giọng | 2026-11-10 |
@@ -204,6 +205,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | 2026-11-29 | Khóa hướng Master Look `CED-01` ưu tiên tham chiếu vật thật từ tư liệu, nhãn disclosure T8 cố định không fade/không hộp to và mở bàn giao Phase 2 `E/F/G` ([D-184](Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)) | The owner | [SRC-525](#7-source-register), trả lời Q-041 |
 | 2026-11-29 | Duyệt chính sách container/subtitle theo yêu cầu trực tiếp ([D-185](Decisions/D-185_mkv-master-and-format-specific-subtitles.md)) | The owner | Chat 2026-11-29 |
 | 2026-11-29 | Duyệt ba giá trị mới của vidkit cho MKV và phụ đề ([D-187](Decisions/D-187_vidkit-delivery-value-types-allowlist.md)) | The owner | Chat 2026-11-29 |
+| 2026-11-30 | Duyệt phương án B: AMN-14 Edutainment, hai engine và persona trong cấu trúc hiện có; sửa Pilot 01 trình lại HG-1 ([D-190](Decisions/D-190_amn14-edutainment-and-dual-engine.md)) | The owner | Chat: “OK duyệt”; không phải chữ ký HG-1 cho phim |
 
 ## 4. Decision log
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
@@ -397,6 +399,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-187 | Duyệt thêm ba giá trị giao video của vidkit vào danh sách lớp không cần lớp trừu tượng — [chi tiết](Decisions/D-187_vidkit-delivery-value-types-allowlist.md) | O2, AC3 | Accepted | 2026-11-29 |
 | D-188 | `vidkit`: mỗi beat một thư mục `scenes/SC-n/` có `preview.png`; đệm khung thuần của từng beat ở dạng không suy hao, lần dựng sau chỉ vẽ lại beat đổi và vùng chuyển cảnh kề (`VK-102`, `VK-103`), phần đệm chỉ làm khi số đo đạt — [chi tiết](Decisions/D-188_vidkit-per-beat-folders-and-frame-segment-cache.md) | EPIC-033, `tools/vidkit` | Accepted | 2026-11-29 |
 | D-189 | AMN-13: mở rộng `[SCOPE-POST]` cho trụ cột *Collective Memory, Historical Education & Post-War Lessons* neo vào `1954–1975`; phân định `Evidentiary Assets` (`T1/T3/T4` thật) vs. `Illustrative Assets` (`T8 CED-01`) áp dụng cho tập `how-vietnam-explains-victory-1975` và đề xuất phạm vi kênh EN tại `Q-044` — [chi tiết](Decisions/D-189_amn13-memory-scope-and-evidentiary-vs-illustrative-t8.md) | `AMN-13`, `D-153`, `D-181`, `Q-044` | Accepted (tập pilot & `[SCOPE-POST]`); Proposed (toàn `Channel/` EN) | 2026-11-29 |
+| D-190 | AMN-14 Edutainment: hai engine trong một narrative, persona ConMeoBietBoi, thử trên Pilot 01 — [chi tiết](Decisions/D-190_amn14-edutainment-and-dual-engine.md) | O2, O4, AC3, AC5, C7 | Accepted | 2026-11-30 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

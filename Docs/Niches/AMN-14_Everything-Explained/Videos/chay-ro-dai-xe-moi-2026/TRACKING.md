@@ -3,7 +3,8 @@
 - **Video:** Xe máy mới mua: 3 điều cần biết trong những km đầu (`chay-ro-dai-xe-moi-2026` · **Pilot 01 — Cấp 1 `KNOW`**)
 - **Ngách:** `AMN-14_Everything-Explained`
 - **Ngày khởi tạo:** 2026-11-26 *(tái cấu trúc Pilot 01 Cấp 1 ngày 2026-11-27 theo `D-170`)*
-- **Trạng thái tổng thể:** 🟡 In progress (`EPIC-023B` — Hoàn tất tinh chỉnh `01_EDITORIAL_DIRECTION.md` `v0.6`, rà soát lại `02_SOURCE_DOSSIER.md`, và thiết kế `long/03_DIRECTOR_BLUEPRINT.md` `v0.4` **chờ Owner duyệt `🔴 HG-1`**)
+- **Cập nhật 2026-11-30:** D-190 duyệt kiến trúc Edutainment; 01 v0.7 và 03 v0.5 đã soạn, đã rà độc lập, chờ Owner HG-1 riêng. Không claim/nguồn mới; QG-2 giữ phạm vi cũ.
+- **Trạng thái tổng thể:** 🟡 In progress (`EPIC-023B` — Đã sửa Edutainment `01` v0.7 và `03` v0.5; **đã rà, chờ Owner HG-1 v0.5**)
 
 ---
 
@@ -12,7 +13,7 @@
 | Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái | Ngày hoàn thành | Ghi chú & Biên bản |
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | `topic-pool/Topic-Pool.md` (`TOPIC-09`) | Biên tập | 🟢 PASS | 2026-11-27 | Chuyển sang Cụm `KNOW → UNDERSTAND → APPLY` (`D-170`, Pilot 01 là Cấp 1 `KNOW`) |
-| **QG-1** | Định hướng Biên tập | `01_EDITORIAL_DIRECTION.md` | Biên tập | 🟢 PASS | 2026-11-27 | Bản `v0.6` tinh chỉnh (`VD-14`): mô hình tư duy `MÁY · LỐP · PHANH`, tiêu đề `51` ký tự, 4 lăng kính lời khuyên, bỏ giả định sai |
+| **QG-1** | Định hướng Biên tập | `01_EDITORIAL_DIRECTION.md` | Biên tập | 🟢 PASS | 2026-11-30 | v0.7 đã rà hai engine (TASK-022); lịch sử bản `v0.6` tinh chỉnh (`VD-14`): mô hình tư duy `MÁY · LỐP · PHANH`, tiêu đề `51` ký tự, 4 lăng kính lời khuyên, bỏ giả định sai |
 | **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | 🟢 PASS | 2026-11-27 | Revalidated `VD-14`: tách làm ấm vs nổ quá lâu (`F-08`), bỏ giả định tách khuôn đồng loạt (`F-11`) & suy diễn bán hàng (`I-06`), giữ chặt §1.1 |
 
 ---
@@ -23,7 +24,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 | Cổng QG-4 | Cổng QG-5 | Cổng QG-6 | Cổng QG-7 | 🔴 HG-2 | Dựng `vidkit` / Thu âm | 🔴 HG-3 / QG-8 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Pilot 01 Cấp 1 (`long/vi`)** | 🟡 Chờ Owner duyệt (`HG-1` `v0.4`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Pilot 01 Cấp 1 (`long/vi`)** | 🟡 Chờ Owner HG-1 `v0.5` | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Định dạng phân phối (`short/vi`)** | ⚪ Tùy chọn hậu Pilot 01 | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 ---
@@ -58,3 +59,6 @@
 | 2026-11-26 | `long/vi` | Viết lại `05_SCRIPT.md` + `05b` (`v0.3`) gỡ toàn bộ từ ngầm định kỹ thuật cho chuẩn lớp 9 (`VD-12`, `SRC-509`, `0 REVIEW`) | 0.5 (trợ lý) · 0.0 (owner) | Trợ lý | `long/vi/05_SCRIPT.md` `v0.3` (`1.492` từ, `83` câu, `~10:22`), `long/vi/05b_VOICE_PRODUCTION.md` `v0.3` |
 | 2026-11-27 | Chung / `long/vi` | Lưu trữ bản hỗn hợp cũ (`01 v0.5`, `03/04/05/05b v0.3`), rà soát lại `02_SOURCE_DOSSIER.md` §1.1 & lập mới `01_EDITORIAL_DIRECTION.md` `v0.6` (`Level 1 KNOW`, `D-170`, `VD-13`) | 0.8 (trợ lý) · 0.0 (owner) | Trợ lý | `archive/mixed-single-video-2026-11-26/`, `01_EDITORIAL_DIRECTION.md` `v0.6`, `02_SOURCE_DOSSIER.md` §1.1 |
 | 2026-11-27 | `long/vi` | Tinh chỉnh `01_EDITORIAL_DIRECTION.md` `v0.6`, rà soát `02_SOURCE_DOSSIER.md` (`F-04..11`, `I-02..06`) & thiết kế `long/03_DIRECTOR_BLUEPRINT.md` `v0.4` (`VD-14`) | 0.7 (trợ lý) · 0.0 (owner) | Trợ lý | `01` `v0.6`, `02` Revalidated, `long/03_DIRECTOR_BLUEPRINT.md` `v0.4` (`🟡 Chờ HG-1`) |
+
+## 6. Cập nhật 2026-11-30 — D-190
+01 v0.7 và 03 v0.5 đã qua rà độc lập TASK-022; QG-1 PASS phạm vi sửa, QG-2 giữ nguồn. QG-3 tiêu chí 1–7 đạt thiết kế, 8 còn chờ Owner. Tầng 4–8 chưa mở; chưa đo giọng, hình, thời lượng hay phản ứng khán giả.

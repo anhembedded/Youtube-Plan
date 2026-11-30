@@ -3,13 +3,13 @@
 <!-- SCHEMA: EDITORIAL_DIRECTION_V3 -->
 - **Video:** Xe máy mới mua: 3 điều cần biết trong những km đầu (`chay-ro-dai-xe-moi-2026` · **Pilot 01 — Cấp 1 `KNOW`**)
 - **Ngách:** `AMN-14` · *Everything Explained / ConMeoBietBoi* (`TOPIC-09`)
-- **Phiên bản:** `v0.6` *(Cập nhật tinh chỉnh trọng tâm Cấp 1 ngày 2026-11-27 theo chỉ đạo tinh chỉnh của Owner & [D-170](../../../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md); thay thế bản hỗn hợp `v0.5` cũ và các bản `03/04/05` `v0.3` tại [archive/mixed-single-video-2026-11-26/](archive/mixed-single-video-2026-11-26/README.md))*
+- **Phiên bản:** `v0.7` (2026-11-30, Edutainment theo D-190; giữ bằng chứng và phạm vi Cấp 1) · lịch sử `v0.6` *(Cập nhật tinh chỉnh trọng tâm Cấp 1 ngày 2026-11-27 theo chỉ đạo tinh chỉnh của Owner & [D-170](../../../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md); thay thế bản hỗn hợp `v0.5` cũ và các bản `03/04/05` `v0.3` tại [archive/mixed-single-video-2026-11-26/](archive/mixed-single-video-2026-11-26/README.md))*
 - **Quy chuẩn áp dụng:** [Tầng 0A — Tôn chỉ & Lằn ranh đỏ](../../rules/00_PROJECT_CONSTITUTION.md) · [Tầng 0B — Quy chuẩn biên tập](../../rules/01_EDITORIAL_RULES.md) · [Tầng 0C — Quy chuẩn bằng chứng](../../rules/02_EVIDENCE_RULES.md) · [Tầng 0D — Diện mạo nghe nhìn](../../rules/03_STYLE_GUIDE.md)
 - **Chế độ & Cấp kiến thức (`D-170`):** **Chế độ A — Cụm Thực hành 3 Cấp (`KNOW → UNDERSTAND → APPLY`) · Tập Pilot 01: Cấp 1 (`KNOW`)**
 - **Đối tượng khán giả mục tiêu (`AUDIENCE-CONTRACT`):** `Domestic-VN` — người Việt chuẩn bị hoặc vừa nhận xe máy mới (cả xe xăng và người cân nhắc xe điện), trình độ tiếp nhận **mức học sinh lớp 9**, cần **một khung tư duy khái niệm rõ ràng** cho những ki-lô-mét đầu tiên (*điều gì quan trọng, vì sao quan trọng, lợi ích–rủi ro, đâu là nguyên tắc chung và đâu là quyết định phụ thuộc từng mẫu xe*), không biến video thành buổi đọc sổ tay khô khan hay giảng bài cơ khí đại học ([SRC-480](../../../../README.md#7-source-register)).
 - **Phạm vi phương tiện & ranh giới nguồn:** Bao quát bức tranh xe máy tại Việt Nam trong **giai đoạn vận hành ban đầu** (*những km đầu tiên*, không hứa hẹn hướng dẫn trọn vòng đời sở hữu xe); tách bạch **3 hệ thống độc lập** (**Máy/Động lực · Lốp mới · Phanh mới**) và sự khác nhau giữa **xe máy xăng** vs **xe máy điện**; mọi ví dụ bám sát nguồn Việt Nam trong [02_SOURCE_DOSSIER.md §1.1](02_SOURCE_DOSSIER.md#11-bảng-khóa-biên-giới-nguồn-theo-từng-mẫu-xe--phạm-vi-tái-sử-dụng-cụm-d-170).
 - **Cổng chất lượng:** `QG-1`
-- **Trạng thái:** 🟢 Pass (`QG-1` v0.6 tinh chỉnh 2026-11-27 — đã rà soát kỹ thuật & biên giới nguồn tại `02_SOURCE_DOSSIER.md`, sẵn sàng thiết kế Tầng 3 `long/03_DIRECTOR_BLUEPRINT.md` trình `🔴 HG-1`)
+- **Trạng thái:** 🟢 PASS (`QG-1` v0.7 — phạm vi engine/trải nghiệm đã rà độc lập 2026-11-30; biên bản ở TASK-022). Nền chứng cứ QG-2 giữ theo bản 2026-11-27, không thêm claim.
 
 ---
 
@@ -29,7 +29,10 @@
 ## 1. Bảy Câu hỏi Sàng lọc Chủ đề (`Level 1 — KNOW`)
 
 1. **Điểm neo cụ thể (Narrative Anchor):** Tình huống thực tế khi **vừa dắt một chiếc xe máy mới nhận về nhà** — đứng trước câu hỏi nên vận hành ra sao trong những km đầu tiên (không ép tạo nghịch lý nhân tạo; các quan điểm trái chiều trên diễn đàn/mạng được đặt như **giả thuyết cần đối chiếu**, không mặc định người xem nào cũng hiểu sai).
-2. **Động cơ Kể chuyện (`Narrative Engine` — `Conceptual Mental Model` từ tình huống thực tế):**
+2. **Động cơ Kể chuyện (`Narrative Engine` — khám phá từ tình huống nhận xe mới):**
+   - **Knowledge Engine:** `MÁY · LỐP · PHANH` là bản đồ kiến thức, không tự làm câu chuyện tiến triển.
+   - **Entertainment Engine:** nhận ra sự chăm chút hơi quá mức với đồ mới; tò mò khi một lời dặn không đủ cho cả chiếc xe; khám phá bằng hình, phản ứng tỉnh và callback cuối. Đây là giả thuyết sáng tạo theo D-190, không khẳng định hành vi/tâm lý mọi người mua xe.
+   - **Tiến triển:** người dẫn bắt đầu từ tình huống nhận xe → kiểm sự tiện lợi của một công thức chung → tách ba hệ thống → nhận ra phần nào phải kiểm đúng mẫu → quay lại tình huống đầu với cách nhìn khác. Không diễn thử các mẹo nguy hiểm; không giấu chỉ dẫn an toàn cho cuối phim.
    - *Không phải* bài đọc lại từng dòng sách HDSD, cũng *không phải* chuỗi bác bỏ tin đồn kéo dài.
    - *Mục tiêu cốt lõi:* Xây dựng cho người xem một **bản đồ tư duy 3 hệ thống** (**Máy · Lốp · Phanh**) và **hai lớp quy tắc** (*Nguyên tắc nền tảng chung về hành vi lái êm – kiểm soát* vs *Thông số phụ thuộc từng mẫu xe*):
      - **Điều gì quan trọng & Tại sao:** Xe mới nhận có 3 nhóm hệ thống chịu tải và ma sát khác nhau hoàn toàn — **(1) Động cơ & truyền động** (nếu là xe xăng thì chi tiết kim loại mới cần giai đoạn chạy rà đầu theo HDSD; xe điện không có quá trình rà piston nhưng vẫn có yêu cầu vận hành/bảo dưỡng ban đầu riêng của hãng `F-10`), **(2) Lốp mới** (bề mặt cao su đúc từ nhà máy ban đầu còn bóng/chưa ăn nhám với mặt đường — và ở một số quy trình như Michelin có thêm chất tách khuôn `F-11`), **(3) Phanh mới** (hai bề mặt ma sát cần thời gian rà khớp khi phanh nhẹ nhàng, tránh phanh gấp `F-12`). Tuyệt đối **không** khẳng định *"mọi chi tiết cơ khí hay ma sát mới đều phải chạy rà"* và **không** áp một cơ chế tải–nhiệt chung cho cả 3 hệ thống.
@@ -37,7 +40,7 @@
      - **Gia công hiện đại (nói chuẩn xác, có giới hạn):** Trong động cơ piston, công nghệ gia công như `plateau honing` được thiết kế để **rút ngắn giai đoạn rà ban đầu** (`F-04`), giúp mức độ rủi ro thấp hơn công nghệ cũ, nhưng không thay thế hoàn toàn hướng dẫn vận hành ban đầu của từng hãng xe (`F-05`, `F-06`).
 3. **Câu hỏi cốt lõi (Central Question):** **Trong những ki-lô-mét đầu sau khi nhận xe máy mới, điều gì thực sự quan trọng ở phần Máy, Lốp và Phanh — vì sao chúng khác nhau, lợi ích–rủi ro nằm ở đâu, và đâu là nguyên tắc chung vs phần bạn buộc phải mở đúng sổ tay mẫu xe mình?**
 4. **Khả thi về chứng cứ & Bản quyền (Evidence Feasibility):** Dùng trực tiếp nền đã rà soát tại [02_SOURCE_DOSSIER.md](02_SOURCE_DOSSIER.md) (`SRC-486..503` lưu cục bộ, `0` `Tier C`). Ưu tiên ví dụ **thị trường Việt Nam** (`Wave Alpha 2025`, `Vision 2025`, `Winner X 2024`, `VinFast Feliz 2020`, `Honda VN FAQ 2021`). Không đối chiếu trực tiếp `500 km` Honda VN với `1.600 km` Exciter Maldives như hai giai đoạn giống nhau (`F-06`), và **tuyệt đối không suy diễn động cơ bán hàng/thương mại** của các trang mạng nếu không có chứng cứ (`I-06`). Hình ảnh chủ yếu là **cảnh quay Hybrid xe máy/HDSD thật của owner (`VA-21..VA-26`) + minh họa trực quan khái niệm `PRO-007`** (không phụ thuộc hoạt ảnh vi mô sâu của Cấp 2).
-5. **Sức hút & Nhịp giữ chân (`Profile B` — Thời lượng tham chiếu tạm `~6–8 phút`):** Mở thẳng bằng tình huống nhận xe mới → vẽ mô hình tư duy 3 hệ thống (`Máy · Lốp · Phanh`) → làm rõ nguyên tắc chung, lợi ích/rủi ro, ranh giới làm ấm máy vs nổ tại chỗ quá lâu, xe xăng vs xe điện → đối chiếu nhanh 4 loại lời khuyên thường gặp (*sai · đúng theo mẫu riêng · chưa có căn cứ · mất an toàn ngoài điều kiện*) → chốt khung tự ra quyết định độc lập.
+5. **Ý đồ thưởng thức & Nhịp (`Profile B` — Thời lượng tham chiếu tạm `~6–8 phút`):** Mở thẳng bằng tình huống nhận xe mới → vẽ mô hình tư duy 3 hệ thống (`Máy · Lốp · Phanh`) → làm rõ nguyên tắc chung, lợi ích/rủi ro, ranh giới làm ấm máy vs nổ tại chỗ quá lâu, xe xăng vs xe điện → đối chiếu nhanh 4 loại lời khuyên thường gặp (*sai · đúng theo mẫu riêng · chưa có căn cứ · mất an toàn ngoài điều kiện*) → chốt khung tự ra quyết định độc lập. Hình/đạo cụ mở đầu được trở lại ở kết với ý nghĩa mới; persona và timing theo `rules/03 §2a`. Không viết punchline hoặc shot tại tầng này; không xem ý đồ đó là bằng chứng tăng giữ chân.
 6. **Thông điệp đọng lại (Takeaway Insight):** *Xe máy mới không vận hành theo một công thức truyền miệng chung — nắm đúng ba cơ chế tách biệt của Máy, Lốp và Phanh giúp bạn biết đâu là nguyên tắc an toàn dùng chung và đâu là thông số phải tra đúng theo chiếc xe mình đi.*
 7. **Kết luận Định dạng & Biên giới Phạm vi:** Bản dài `16:9` (`vi`, thời lượng tự nhiên theo nội dung `D-163`, tham chiếu tạm `~6–8 phút`), thuộc `PIL-02` (`Chế độ A — Cấp 1 KNOW`); tuân thủ `[RED-01..09]` và ranh giới khái niệm không giấu thông tin thiết yếu.
 
@@ -57,7 +60,7 @@
 | Phương án | Cách kể cho Cấp 1 (`KNOW`) | Ưu điểm | Đánh đổi | Quyết định |
 | :--- | :--- | :--- | :--- | :---: |
 | **Phương án A (Đọc HDSD hoặc Bắt lỗi mạng)** | Liệt kê quy tắc từng mục sổ tay hoặc liệt kê 4–5 tin đồn trên mạng rồi bác bỏ | Rõ đúng/sai từng mẹo | Người xem nhớ rời rạc, không có khung tư duy tự đánh giá khi gặp xe khác hay lời khuyên mới; dễ sa vào rao giảng (`R-17`) | ⚪ Loại bỏ |
-| **Phương án B (Chọn — `Conceptual Mental Model`)** | **Tình huống nhận xe mới → Mô hình 3 hệ thống tách biệt (`Máy · Lốp · Phanh`) → Nguyên tắc chung, Lợi ích & Rủi ro → Phân loại 4 nhóm lời khuyên theo điều kiện → Tự tra HDSD xe mình** | Xây đúng năng lực tư duy độc lập cho người xem (`KNOW`), giải thích kỹ thuật vừa đủ để an toàn mà không nhồi sâu như Cấp 2, gọn nhẹ cho Pilot 01 | Cần trực quan hóa khéo bằng đạo cụ/xe thật và sơ đồ gọn để khái niệm tầng cao không bị khô | 🟢 **Được chọn (`D-170`)** |
+| **Phương án B (Chọn — khám phá có bản đồ kiến thức)** | **Tình huống nhận xe mới → Mô hình 3 hệ thống tách biệt (`Máy · Lốp · Phanh`) → Nguyên tắc chung, Lợi ích & Rủi ro → Phân loại 4 nhóm lời khuyên theo điều kiện → Tự tra HDSD xe mình** | Xây đúng năng lực tư duy độc lập cho người xem (`KNOW`), giải thích kỹ thuật vừa đủ để an toàn mà không nhồi sâu như Cấp 2, gọn nhẹ cho Pilot 01 | Cần diễn xuất tiết chế và hình biết tạo phát hiện, không chỉ minh họa lời; tận dụng đạo cụ/Hybrid và sơ đồ đã dự kiến để tránh tăng công | 🟢 **Được chọn (`D-170`)** |
 
 ---
 
@@ -73,24 +76,34 @@
 
 ---
 
-## 5. Biên giới Nội dung & Rà soát Cổng `QG-1` (`v0.6` Tinh chỉnh)
+## 5. Biên giới Nội dung & Rà soát Cổng `QG-1` (`v0.7`)
 
 - **In-Scope:** Tình huống nhận xe máy mới (km đầu) → khung tư duy 3 hệ thống tách biệt (*Máy/Động lực · Lốp · Phanh*) + xe xăng vs xe điện → lợi ích, rủi ro, làm ấm ngắn vs nổ tại chỗ quá lâu, gia công hiện đại ở mức có điều kiện → phân biệt nguyên tắc chung vs thông số theo xe → đối chiếu khách quan bằng 4 loại lời khuyên → thông điệp tự ra quyết định độc lập.
 - **Out-of-Scope:** Không giảng giải phẫu vi mô `crosshatch`/`plateau` (thuộc **Cấp 2**); không phân tích lịch bảo dưỡng trọn gói hay từng đời xe cụ thể (thuộc **Cấp 3**); không dùng mốc km phanh ô tô `SRC-496/497` cho xe máy; không dùng `500 km` Honda VN vs `1.600 km` Exciter Maldives như cùng một giai đoạn so sánh ngang; không suy diễn động cơ thương mại (`I-06`); không chèn link video đồng hành khi video đó chưa tồn tại.
 
-### Checklist `QG-1` (`v0.6` Tinh chỉnh)
-- [x] `[QG1-CRIT-1]`: Khóa Chế độ A — Cấp 1 (`KNOW`), trọng tâm mô hình tư duy khái niệm + đáp ứng nhiệm vụ độc lập.
-- [x] `[QG1-CRIT-2]`: Tiêu đề chính `Xe máy mới mua: 3 điều cần biết trong những km đầu` (`51` ký tự) + Thumbnail `MÁY · LỐP · PHANH` đúng phạm vi km đầu.
-- [x] `[QG1-CRIT-3]`: So sánh Phương án A (đọc HDSD/bắt lỗi) vs Phương án B (*Conceptual Mental Model*).
-- [x] `[QG1-CRIT-4]`: Giữ ranh giới Cấp 1/2/3 theo `D-170`, thời lượng `~6–8 phút` là tham chiếu lập kế hoạch tạm thời.
-- [x] `[QG1-CRIT-5]`: Sửa toàn bộ điểm khái quát kỹ thuật (tách máy/lốp/phanh, làm ấm vs nổ lâu, lốp mới không mặc định chất tách khuôn, xe điện có yêu cầu riêng) & gỡ suy diễn động cơ thương mại.
-- [x] `[QG1-CRIT-6]`: Nằm trong Cụm `TOPIC-09` (`D-170`), hoàn chỉnh độc lập cho Pilot 01.
+### Đối chiếu `QG-1` v0.7 theo workflow hiện hành
+
+`REVALIDATION_SCOPE`: engine, trải nghiệm và hướng người dẫn; phạm vi nguồn/claim và cấp KNOW giữ nguyên. Khán giả có thể mới với chủ đề; `Audience Starting Point = NO PRIOR MODEL`, không mặc định tin mẹo sai. `Channel Familiarity = Unknown`; ngôn ngữ Việt mức lớp 9; discovery context chưa kiểm; `Performance Confidence = Unvalidated`. Nguồn đã đọc ở QG-2 được kế thừa theo §1.1 dossier, không đổi nhãn độ chắc chắn.
+
+| Mã chuẩn | Bằng chứng / trạng thái thiết kế |
+| :--- | :--- |
+| QG1-CRIT-01 | Rules 00–03 và D-190 ràng buộc, không nhập persona ngách khác |
+| QG1-CRIT-02 | Audience Contract ở đầu, điểm xuất phát và giới hạn ngôn ngữ ở đoạn trên; không bịa niềm tin |
+| QG1-CRIT-03 | §1.2 phân biệt bản đồ kiến thức và hành trình khám phá, có niềm vui theo dõi cụ thể |
+| QG1-CRIT-04 | Kế thừa dossier QG-2 2026-11-27, SRC-486..503 với biên giới §1.1; không có claim mới |
+| QG1-CRIT-05 | §3 giữ hai hướng đọc HDSD/bắt lỗi và khám phá theo tình huống, có đánh đổi |
+| QG1-CRIT-06 | §2 giữ hai phương án packaging; title/thumbnail chưa khóa HG-1; dự báo chưa kiểm chứng |
+| QG1-CRIT-07 | Long 16:9, thời lượng tự nhiên; Hybrid VA-21..26 và VM-K01..05 vẫn là dự kiến cần quay/dựng, không gọi là đã có; công sản xuất chưa đo |
+| QG1-CRIT-08 | §5 giữ phạm vi, khuyến cáo theo mẫu và phản chứng: gia công hiện đại, xe điện, làm ấm/ngồi nổ lâu; không che phản chứng trong phần loại trừ |
+| QG1-CRIT-09 | Không lời thoại/shot. Bàn giao nghiên cứu: không thêm nguồn cho ý đồ thuần sáng tạo; claim mới phải vào dossier trước khi dùng; không tự mua/quay thử nguy hiểm, mở lại khi bằng chứng bác quan hệ cốt lõi hoặc nguồn không đúng mẫu |
+
+Bảng này đã qua rà độc lập phạm vi Edutainment (TASK-022, 2026-11-30); không chứng minh khán giả thấy vui. Chưa mở Tầng 4 trước HG-1 mới.
 
 ---
 
 ## 6. Trải nghiệm người xem (`AX`)
 
-| ID | Áp dụng vào Pilot 01 `Level 1 KNOW` (`v0.6` Tinh chỉnh) | Tham chiếu |
+| ID | Áp dụng vào Pilot 01 `Level 1 KNOW` (`v0.7`) | Tham chiếu |
 | :--- | :--- | :--- |
 | AX-1 | Ngay phần đầu, neo đúng tình huống thật khi vừa nhận xe máy mới và mở ra bức tranh 3 hệ thống **`MÁY · LỐP · PHANH`** trong những km đầu | `Discover AMN-14 §4.2a`, `D-170` |
 | AX-2 | Giải thích trực quan mức lớp 9 từ góc nhìn hệ thống; dùng thuật ngữ kỹ thuật vừa đủ khi cần để hiểu an toàn, không ép cấm từ và không giảng bài hàn lâm | `Discover AMN-14 §4.2a`, `SRC-480` |

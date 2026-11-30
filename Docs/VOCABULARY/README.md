@@ -27,6 +27,11 @@ Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa 
 | **Master frame / Master keyframe** | Khung hình hoàn chỉnh làm chuẩn bố cục, phối cảnh, ánh sáng và nhận diện khi tạo/ghép các lớp; phương pháp triển khai đang được đề xuất và kiểm định trong [PRO-012](../../Tasks/proposal/PRO-012.md). |
 | **Production route / Motion recipe** | Production route là cách có asset cho shot; motion recipe là tổ hợp kỹ thuật camera/layer/FX/sound có thể chỉnh theo ý đồ. Hai khái niệm đang được thiết kế trong [PRO-012](../../Tasks/proposal/PRO-012.md), không phải hai hệ quality gate mới. |
 
+| **Knowledge Engine** | Tổ chức điều người xem cần hiểu, bằng chứng và giới hạn; định nghĩa chuẩn tại WORKFLOW_01 (D-190). |
+| **Entertainment Engine** | Thiết kế niềm vui theo dõi qua khám phá, kỳ vọng, cảm xúc, vẻ đẹp, cá tính hoặc humor phù hợp ngách; không đồng nghĩa quota câu đùa (D-190). |
+| **Narrative Engine** | Động lực làm hành trình tiến triển, kết nối Knowledge Engine và Entertainment Engine; không chỉ là bảng phân loại kiến thức (D-190). |
+| **Edutainment** | Định vị AMN-14 kết hợp giá trị hiểu biết với trải nghiệm thưởng thức, giữ tiêu chuẩn bằng chứng (D-190). |
+
 ## 2. Thuật ngữ YouTube & Kiếm tiền (Monetization)
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |

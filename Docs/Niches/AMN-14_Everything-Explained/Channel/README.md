@@ -9,4 +9,6 @@
 | `CH-3` | Khóa 2 trụ cột khởi động: `PIL-01` (Công nghệ & Hệ thống số) + `PIL-02` (Kỹ thuật & Thế giới vật lý); chuẩn đọc hiểu mức lớp 9; người dẫn kỹ sư cơ điện tử xuất hiện Hybrid | [rules/00_PROJECT_CONSTITUTION.md](../rules/00_PROJECT_CONSTITUTION.md), [Q-035](../../../README.md#5-open-question-register), `SRC-480` |
 | `CH-4` | Tài sản dùng chung (nhạc nền, tiếng động, logo, outro) đặt tại `Channel/assets/` | `assets/` |
 
+| `CH-5` | Edutainment; chuẩn hai engine và persona theo rules ngách, không quota humor | [D-190](../../../Decisions/D-190_amn14-edutainment-and-dual-engine.md), [rules/01 §1a](../rules/01_EDITORIAL_RULES.md), [rules/03 §2a](../rules/03_STYLE_GUIDE.md) |
+
 *(Xem bộ nguyên tắc trải nghiệm người xem `AX-1..AX-8` tại [Discover §4.2a](../Research/Discover.md#42a-trải-nghiệm-người-xem-ax).)*

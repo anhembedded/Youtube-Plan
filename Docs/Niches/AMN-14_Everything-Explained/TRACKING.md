@@ -9,7 +9,7 @@
 
 | Mã Video | Tên Video (`slug` · Cấp/Chế độ) | Định dạng | Ngôn ngữ | Cổng hiện tại | Trạng thái | Ngày phát hành dự kiến | URL công khai |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| `VID-01` | [chay-ro-dai-xe-moi-2026](Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) (`TOPIC-09` · **Cấp 1 `KNOW`**) | `long` `16:9` *(Shorts `9:16` tùy chọn)* | `vi` | `QG-1` (`v0.6`) & `QG-2` PASS → **`QG-3` `v0.4` chờ `🔴 HG-1`** | 🟡 Chờ Owner duyệt `HG-1` | — | — |
+| `VID-01` | [chay-ro-dai-xe-moi-2026](Videos/chay-ro-dai-xe-moi-2026/01_EDITORIAL_DIRECTION.md) (`TOPIC-09` · **Cấp 1 `KNOW`**) | `long` `16:9` *(Shorts `9:16` tùy chọn)* | `vi` | `QG-1` v0.7 PASS, `QG-2` giữ nguồn; `QG-3` v0.5 đã rà → chờ `🔴 HG-1` mới | 🟡 Chờ Owner duyệt `HG-1` | — | — |
 | `VID-02` | *(Backlog Cụm `TOPIC-09` · **Cấp 2 `UNDERSTAND`** — cơ chế bên trong động cơ)* | `long` `16:9` | `vi` | Chờ học từ Pilot 01 | ⚪ Planned (Post-Pilot) | — | — |
 | `VID-03+` | *(Backlog Cụm `TOPIC-09` · **Cấp 3 `APPLY`** — standalone từng mẫu xe VN ~4–5 phút: Vision, Wave Alpha, Sirius, Future...)* | `long` `16:9` *(+ Shorts từ mọi cấp)* | `vi` | Chờ nghiên cứu Search VN & xong Pilot 01 | ⚪ Planned (Post-Pilot) | — | — |
 

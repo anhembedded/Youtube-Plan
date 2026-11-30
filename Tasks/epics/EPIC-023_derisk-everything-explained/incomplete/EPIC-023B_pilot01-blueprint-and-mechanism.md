@@ -64,7 +64,7 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 - **Independent review:** Chạy ở `EPIC-023C` (Tầng 7, `review-preproduction`).
 
 ## Resume
-- **Last verified (2026-11-27):** Thực thi `D-170` (`SRC-510`, `VD-13`, `VD-14`): tinh chỉnh `01_EDITORIAL_DIRECTION.md` `v0.6` (*Pilot 01 Cấp 1 `KNOW`*: tiêu đề `Xe máy mới mua: 3 điều cần biết trong những km đầu`, Thumbnail `MÁY · LỐP · PHANH`); rà soát `02_SOURCE_DOSSIER.md` (`QG-2 PASS` kèm Bảng Khóa Biên giới §1.1, gỡ suy diễn bán hàng `I-06` & tách cơ chế `F-04..F-11`); hoàn tất `long/03_DIRECTOR_BLUEPRINT.md` `v0.4` (`QG-3` tiêu chí `1–7` PASS, đặt trạng thái `🟡 Chờ Owner duyệt (HG-1)`).
-- **Unchecked:** Tiêu chí 1 (`long/vi` **Pilot 01 Cấp 1 `KNOW`** đang chờ Owner duyệt `🔴 HG-1`), Tiêu chí 2 (Tầng 4–6 cho Cấp 1 sau khi qua `HG-1`).
-- **Blocker:** Chờ phê duyệt `🔴 HG-1` từ Owner (`C7`) cho `long/03_DIRECTOR_BLUEPRINT.md` `v0.4`.
-- **Next action:** Sau khi Owner duyệt `🔴 HG-1`, ghi chữ ký duyệt vào `long/03_DIRECTOR_BLUEPRINT.md` (`[QG3-CRIT-8]` -> `PASS`, `PACKAGING-LOCKED`), rồi chạy `architect-story` (Tầng 4) cho `long/04_STORY_ARCHITECTURE.md`.
+- **Last verified (2026-11-30):** Owner duyệt D-190 cho kiến trúc Edutainment. TASK-022 soạn 01 v0.7 / 03 v0.5, giữ nguồn và mô hình KNOW. Đã rà độc lập tại TASK-022; QG-1 PASS phạm vi sửa, QG-3 1–7 đạt thiết kế, 8 Pending.
+- **Unchecked:** HG-1 cho đúng bản v0.5 và Tầng 4–6.
+- **Blocker:** Owner HG-1 cho v0.5; phê duyệt D-190 không thay chữ ký phim.
+- **Next action:** Trình 03 v0.5 cho Owner (TASK-022 đã rà đạt). Chỉ sau HG-1 mới mở Tầng 4; không gọi nguồn/asset Hybrid là đã sẵn sàng khi chưa kiểm.

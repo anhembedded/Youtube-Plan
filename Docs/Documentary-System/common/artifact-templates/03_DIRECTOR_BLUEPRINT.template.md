@@ -31,6 +31,7 @@
 
 - **Hướng sáng tạo của video:** [Dẫn mục đã duyệt của Layer 0 cho lời hứa, thế giới quan, giọng kể, quan hệ với khán giả, cảm xúc, lối kể, hình, âm, triết lý nhịp và những lối kể ngách tránh. Nêu lựa chọn giữ và điều chỉnh. Ghi chiều chưa có quy định.]
 - **Narrative Engine & câu hỏi trung tâm:** [Kế thừa Tầng 1, liên kết điểm tựa và điều khán giả sẽ hiểu, cảm nhận hoặc có thể tự giải thích]
+- **Hai engine & payoff thưởng thức:** [Knowledge Engine kế thừa; Entertainment Engine phù hợp ngách và nguyên liệu cụ thể; Narrative Engine nối hai phần. Nêu điều thích thú ở hành trình, không lặp khẩu hiệu. Không mặc định người dẫn hài ở ngách khác.]
 - **Kết quả nhận thức (`Supported Payoff / Final Understanding`):** [Giá trị và mã chứng cứ, kể cả câu hỏi vẫn còn bỏ ngỏ có căn cứ]
 - **Hướng đề xuất & đánh đổi:** [So sánh các hướng khả thi khi có đánh đổi trọng yếu về trải nghiệm, bản sắc, chứng cứ, hình và công sức. Nếu chỉ một hướng phù hợp, ghi lý do.]
 - **Dấu ấn & biến thể:** [Kỹ thuật nhận diện cần giữ, lựa chọn riêng của chủ đề, đối chiếu tác phẩm cùng ngách nếu có]
@@ -43,13 +44,13 @@
 
 ### Module 3 — Trình tự Thông tin, Khả năng hiểu & Tiến triển
 
-| Chặng | Người xem học gì và vì sao quan trọng | Giá trị nhận được & lý do đi tiếp | Bằng chứng và cấp thông tin |
+| Chặng | Người xem học gì và vì sao quan trọng | Giá trị, kỳ vọng/cảm xúc & lý do đi tiếp | Bằng chứng và cấp thông tin |
 | :--- | :--- | :--- | :--- |
-| [Chặng chủ đạo] | [Điều đã hiểu, thời điểm cấp bối cảnh] | [Quan sát, giải thích, đối chiếu, đồng cảm hoặc câu hỏi tiếp theo nếu phù hợp] | [Mã nguồn, thiết yếu / bổ trợ / mở rộng] |
+| [Chặng chủ đạo] | [Điều đã hiểu, thời điểm cấp bối cảnh] | [Thay đổi kỳ vọng/cảm xúc và chất liệu tạo thưởng thức hoặc payoff khi phù hợp; không buộc mỗi chặng có twist/joke] | [Mã nguồn, thiết yếu / bổ trợ / mở rộng] |
 
 ### Module 4 — Bản sắc Hình ảnh, Tư liệu & Visual Payoff
 
-- **Ngôn ngữ thị giác:** [Khung hình, motif, đồ họa, bảng màu và dụng ý]
+- **Ngôn ngữ thị giác:** [Khung hình, motif, đồ họa, bảng màu và dụng ý; khám phá bằng hình, visual comedy/callback nếu hợp ngách, không chỉ minh họa lời]
 - **Điểm nhìn thấy được:**
 
 | Khám phá, giải thích hoặc chuyển biến | Hình cần thấy, loại thể hiện và mã claim/asset | Sẵn sàng / quyền / nhãn công khai | Tầng phụ trách, năng lực và phương án dự phòng |
@@ -59,7 +60,7 @@
 ### Module 5 — Bản sắc Âm thanh & Trải nghiệm Nghe
 
 - **Thiết kế nghe:** [Giọng, nhạc, môi trường, âm thanh thiết kế theo chặng. Phân biệt tư liệu âm thanh xác thực với minh họa hoặc âm tổng hợp.]
-- **Silence Map:** [Vị trí và chức năng khoảng lặng nếu có, hoặc chủ ý không dùng. Bàn giao cue và đo âm lượng ở tầng sau.]
+- **Silence Map:** [Vị trí và chức năng khoảng lặng nếu có, hoặc chủ ý không dùng; anticipation/reveal/reaction nếu hợp ý đồ, không quota. Bàn giao cue và đo âm lượng ở tầng sau.]
 
 ### Module 6 — Góc nhìn Biên tập, Tiếp cận & Storytelling Fuel
 

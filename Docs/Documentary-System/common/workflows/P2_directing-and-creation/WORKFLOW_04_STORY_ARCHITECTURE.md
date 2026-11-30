@@ -60,7 +60,7 @@ Write `04_STORY_ARCHITECTURE.md` with a Sequence Map, eight-column Beat Sheet an
 
 ## ACCEPTANCE (QG-4 Evaluation Matrix)
 
-- [ ] `[QG4-CRIT-1]`: The Sequence Map is coherent and fulfils the approved niche identity, Narrative Engine, packaging promise and supported payoff.
+- [ ] `[QG4-CRIT-1]`: The Sequence Map is coherent and fulfils the approved niche identity, Narrative Engine, packaging promise and supported payoff. Existing Psychological Function, Loop State and timing fields carry the approved enjoyment progression and experiential payoff where relevant; no extra beat fields or compulsory jokes. Reserve non-VO time for observation/reaction holds when they require it.
 - [ ] `[QG4-CRIT-2]`: All eight fields are present. Beat windows reconcile with runtime and VO budgets account for reference rate, unit, pauses and holds without double-counting.
 - [ ] `[QG4-CRIT-3]`: Claims and implied relationships stay within the dossier. Visuals serve the observations and payoff with accurate classifications, disclosure and traceable source or plan.
 - [ ] `[QG4-CRIT-4]`: Beats implement the approved blueprint, including relevant human dimensions, and map audience prerequisites, Required Context and Mandatory Counter-Evidence to delivery points.

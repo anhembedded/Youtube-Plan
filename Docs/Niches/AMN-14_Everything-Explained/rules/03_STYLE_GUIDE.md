@@ -24,3 +24,18 @@ Vì `AMN-14` giải thích cơ chế của các sự kiện và hệ thống hi�
 - **Mỏ neo nhận diện cho tên `ConMeoBietBoi`:** Vì tên kênh mang tính chơi chữ không tự mô tả lĩnh vực, banner kênh, câu giới thiệu 3 giây đầu và tiêu đề tập phải nêu rõ lời hứa cơ chế/kỹ thuật để tránh nhầm sang kênh thú cưng hoặc vlog giải trí.
 - **Nhịp dẫn & Tông kể ([SRC-482](../../../README.md#7-source-register)):** Tự nhiên, tò mò và hào hứng khám phá cùng người xem (*"mở hộp đen ra xem bên trong chạy gì"*), **tránh giọng đọc giảng bài học thuật**; ưu tiên câu ngắn dễ nghe khi chuyển bước nhân quả, có khoảng nghỉ 0,5–1,0 giây sau mỗi mắt xích cơ chế để khán giả kịp "à!" lên hiểu ý.
 - **Nhạc nền & Tiếng động:** Theo chuẩn chung toàn dự án ([D-135](../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md), [D-138](../../../Decisions/D-138_all-channels-music-range-12-to-26.md)); nhạc nền không lấn giọng giải thích và không dùng nhịp điệu kịch tính giả tạo.
+
+## 2a. Cá tính ConMeoBietBoi (D-190)
+
+**Kỹ sư tò mò, gần gũi, dí dỏm:** chuyên môn giúp quan sát và thử hiểu; người dẫn có thể sửa dự đoán công khai. Không đóng vai người luôn đúng đi sửa sai khán giả.
+
+| Chất giọng / thủ pháp | Cách thể hiện | Giới hạn |
+| :--- | :--- | :--- |
+| Observational humor | Nhận thấy điều hơi vô lý trong thói quen, đồ vật hoặc khoảng cách giữa lời dặn và hoàn cảnh | Không gán thói quen cho mọi người, không lấy giả thuyết làm sự kiện |
+| Dry humor | Nhận xét tỉnh, tiết chế; để hình hoặc phản ứng hoàn tất ý | Không cần cười nhấn, nhạc meme hay SFX báo cười |
+| Tự trào | Thói quen phân tích hơi kỹ của chính người dẫn, nếu hợp người thật | Không bịa trải nghiệm hoặc làm mất tin cậy chuyên môn |
+| Visual comedy / timing | Đối lập hình, phát hiện trước lời, nhịp chờ và reaction, callback đổi nghĩa | Đạo cụ/minh họa phân biệt rõ với chứng minh kỹ thuật; không diễn hành vi lái nguy hiểm |
+
+Nụ cười đến từ tình huống và góc nhìn, không từ làm nhục người mới, nạn nhân hoặc người đưa lời khuyên. Đoạn an toàn cần diễn đạt trực tiếp, không dùng mỉa mai gây hiểu ngược. Không bắt mật độ joke, meme, câu cửa miệng hay mascot. Đoạn nghiêm túc và hài nhẹ có thể xen kẽ theo nội dung; không cố định tỷ lệ.
+
+Tầng 3 nêu ý đồ người dẫn và timing; Tầng 4 bố trí chức năng/hold trong beat; Tầng 5 cụ thể hóa bằng lời tự nhiên; Tầng 6 dùng hình, cut và âm. Dùng thử giọng và moving preview vốn có để xem cách diễn có hợp owner không, ghi trong Results; chưa có phản ứng thực thì chỉ gọi là ý đồ, không kết luận hài hoặc tăng giữ chân.

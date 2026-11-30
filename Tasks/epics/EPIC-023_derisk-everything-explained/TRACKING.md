@@ -57,3 +57,6 @@ gantt
 | :--- | :--- | :--- | :--- |
 | Nguồn sơ cấp chính hãng (sổ tay Honda/Yamaha/VinFast + FAA/MAHLE) lưu cục bộ cho `QG-2` | `EPIC-023A` | Đã lưu `SRC-486..497` (`< 50 MiB`) & khóa `02_SOURCE_DOSSIER.md` | 🟢 Closed |
 | Duyệt `HG-1` (Tầng 3), thu giọng/quay Hybrid & tạo kênh `@ConMeoBietBoi` | `EPIC-023B`, `EPIC-023C` | Owner duyệt theo từng Human Gate (`C7`) | 🔵 Upcoming |
+
+## Cập nhật Edutainment 2026-11-30
+D-190 được Owner duyệt; TASK-022 đã rà đạt 01 v0.7 / 03 v0.5. HG-1 vẫn Pending, chưa mở QG-4. Không đổi các mốc hoàn thành lịch sử ở trên.

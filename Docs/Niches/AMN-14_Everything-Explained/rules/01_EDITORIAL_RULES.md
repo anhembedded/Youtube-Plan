@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Sáu Nguyên tắc Biên tập Cốt lõi (Six Core Principles)
+## 1. Nguyên tắc Biên tập Cốt lõi
 
 1. **`[ED-01]` Mechanism over Headlines:** Ưu tiên giải thích cơ chế hơn việc kể lại tiêu đề.
 2. **`[ED-02]` Evidence before Explanation:** Mọi lời giải thích phải có cơ sở nguồn kiểm chứng được.
@@ -17,6 +17,14 @@
 7. **`[ED-07]` Problem-First & Practical Decision Alignment (Áp dụng theo Chế độ Biên tập — [D-170](../../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md)):** Với các tập thuộc **Chế độ A — Cấp 1 (`KNOW`) và Cấp 3 (`APPLY`)** (chủ đề gắn hành vi sử dụng/an toàn đời thực), mở đầu từ vấn đề hoặc câu hỏi thực tế người xem gặp → giải thích lượng chi tiết kỹ thuật **vừa đủ** để hiểu đúng và quyết định an toàn → kết thúc độc lập trọn vẹn lời hứa. **Không cấm cứng thuật ngữ kỹ thuật ở Cấp 1** và không ép các tập **Chế độ B (Giải mã cơ chế thuần)** hay **Cấp 2 (`UNDERSTAND`)** phải mở bằng *Action-First*.
 
 ---
+
+## 1a. Hai engine trong một hành trình Edutainment (D-190)
+
+- **Knowledge Engine:** kiến thức cần hiểu, mô hình, bằng chứng và giới hạn. Giữ KNOW – UNDERSTAND – APPLY và kiểm nguồn hiện hành.
+- **Entertainment Engine:** tình huống đời thường, sự nhận ra, dự đoán, nghịch lý có thật, bất ngờ, niềm vui khám phá, quan hệ với người dẫn, observational/dry humor và payoff hình/âm khi tự nhiên. Không bắt mọi đoạn phải gây cười. Khoảnh khắc thưởng thức hoặc đồng hành có giá trị riêng, không bắt mỗi câu đùa dạy thêm một dữ kiện.
+- **Narrative Engine:** nối hai phần thành tiến triển; bảng phân loại kiến thức không tự tạo hành trình. Tầng 1 nêu ngắn vì sao đáng theo dõi và chất liệu nào tạo ra điều đó; Tầng 3 thiết kế diễn tiến, vai người dẫn và payoff trong sáu module sẵn có.
+- Tính đúng và an toàn là biên giới; không bịa mâu thuẫn, trải nghiệm chủ kênh hay tâm lý khán giả. Không trì hoãn chỉ dẫn an toàn để câu giờ, không biến người mới thành đối tượng chế nhạo. Không quota joke, meme, callback hay nhịp cắt. Mọi claim trong câu đùa vẫn phải đúng theo phạm vi nguồn.
+- KNOW có thể vui từ nhận ra điều quen; UNDERSTAND từ dự đoán và khám phá; APPLY từ giải quyết một tình huống cụ thể. Đây là lựa chọn, không phải ba công thức cứng. Persona chuẩn ở `03_STYLE_GUIDE.md` §2a.
 
 ## 2. Năm Trụ cột Nội dung (Content Pillars) & Giả thuyết Tỷ trọng
 
@@ -71,6 +79,8 @@ Kênh đi theo chiến lược **trend-driven, nhưng mechanism-first**. Không 
   3. `Evidence` **(Điều kiện bắt buộc — Cổng cứng):** Có đủ nguồn đáng tin để xác minh không? *Không được dùng điểm cao ở 4 tiêu chí khác để bù cho việc thiếu bằng chứng.*
   4. `Visual Potential`: Có thể trực quan hóa cơ chế bằng sơ đồ/đồ họa không?
   5. `Learning Value`: Người xem học được gì có giá trị lâu dài?
+
+Trong phần Narrative Engine/Viewer Value hiện có, nêu chất liệu thưởng thức theo §1a; không thêm tiêu chí chấm thứ sáu. Evidence vẫn là điều kiện không được bù điểm.
 - **Đầu ra bắt buộc (`Topic Brief` tại `topic-pool/` hoặc Tầng 1 `01_EDITORIAL_DIRECTION.md` theo `WORKFLOW_01` & `D-161`):** Chủ đề · Trend signal · `Audience Contract` (`Domestic-VN` chuẩn lớp 9, phân biệt kiến thức nền kỹ thuật) · `Narrative Engine` (ưu tiên *Hidden Mechanism* / *Transformation* / *Problem-First* — **không ép** tạo nghịch lý hay mâu thuẫn giả) · Câu hỏi trung tâm & `Takeaway Insight` áp dụng được · Sổ nguồn sơ bộ `PRE-SRC-xx` & `Visual Feasibility` · `Mandatory Counter-Evidence` / cách giải thích cạnh tranh · Định dạng & thời lượng tự nhiên · `Research Handoff Contract` (`Research Budget` & `Disconfirmation Criteria`) · Quyết định cổng `QG-1` (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT`).
 - **Quy tắc cho hiện tượng từ trò chơi điện tử / giải trí số ([SRC-481](../../../README.md#7-source-register)):** Một hiện tượng xuất hiện trong trò chơi điện tử (ví dụ *GTA 6*) là đề tài hợp lệ khi thỏa cả 3 điều kiện:
   1. Thực chất giải thích được cơ chế công nghệ, phần mềm hoặc kỹ thuật thuộc `PIL-01` / `PIL-02` (không làm review gameplay, cốt truyện, ending, easter egg, hay doanh thu game).
