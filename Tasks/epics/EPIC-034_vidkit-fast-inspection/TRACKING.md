@@ -25,16 +25,16 @@ gantt
 
     section Design
     EPIC-034A Thiet ke bay tinh nang        :done, a, 2026-11-30, 1d
-    EPIC-034B Ra thiet ke                   :b, after a, 1d
+    EPIC-034B Ra thiet ke                   :active, b, 2026-11-30, 2d
 
     section Work
-    EPIC-034C Kiem moi truong               :c, after b, 1d
+    EPIC-034C Kiem moi truong               :c, after d, 1d
     EPIC-034D Dai khung va to ghep          :d, after b, 2d
-    EPIC-034E Doc khung bang du lieu        :e, after b, 2d
+    EPIC-034E Doc khung bang du lieu        :e, after d, 2d
     EPIC-034F Lint bo cuc                   :f, after e, 2d
     EPIC-034G So truoc va sau               :g, after d e, 1d
-    EPIC-034H Am thanh thanh bang chu       :h, after b, 2d
-    EPIC-034I Uoc luong thoi gian dung      :i, after b, 2d
+    EPIC-034H Am thanh thanh bang chu       :h, after c, 2d
+    EPIC-034I Uoc luong thoi gian dung      :i, after h, 2d
     EPIC-034J Huong dan va quy trinh        :j, after f g h i c, 1d
     EPIC-034K Ra doc lap C den J            :k, after j, 1d
     Dong epic                               :milestone, m1, after k, 0d
@@ -47,7 +47,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) | Thiết kế bảy tính năng | `main` / không PR | 🟡 | ✅ Done | 2026-11-30 |
-| [EPIC-034B](incomplete/EPIC-034B_review-design.md) | Rà thiết kế | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-034B](incomplete/EPIC-034B_review-design.md) | Rà thiết kế | `main` / không PR | 🟡 | 🟡 In progress (vòng 1 FAIL) | — |
 | [EPIC-034E](incomplete/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034F](incomplete/EPIC-034F_layout-lint.md) | Lint bố cục | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ | `main` / không PR | 🟡 | 🔵 Backlog | — |
@@ -67,6 +67,7 @@ gantt
 | 2026-11-30 | Scaffold | Owner duyệt phạm vi bảy tính năng (SRC-530); lập epic, 11 task; thiết kế để ở task A. |
 | 2026-11-30 | EPIC-034A | Xong: D-191, sửa D-179 §4, `VK-106` đến `VK-112`, Q-045; D và J `Ready`, sáu task `Blocked` vì Q-045. |
 | 2026-11-30 | Q-045 | Owner duyệt (SRC-532); C, E, F, G, H, I `Ready`. |
+| 2026-11-30 | EPIC-034B | Rà vòng 1 FAIL (2 chặn, 9 lớn, 13 nhỏ); sửa ở D-191 bản 1.1 và hợp đồng; thứ tự làm theo hai chuỗi (D-191 §3.0). |
 
 ---
 

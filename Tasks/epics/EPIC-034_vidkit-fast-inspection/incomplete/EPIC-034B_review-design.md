@@ -1,6 +1,6 @@
 # EPIC-034B — Thiết kế EPIC-034A đạt rà độc lập
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Review
 **Reasoning demand:** High — rà bảy tính năng và các thiết kế cũ bị sửa, trong ngữ cảnh mới, chỉ đọc.
 **Readiness:** Ready — D-191 đã viết (EPIC-034A).
@@ -75,3 +75,20 @@ Quy tắc rà độc lập của `vidkit` (D-070): người rà không phải ng
 | 3 | Đọc biên bản | Tiêu chí 3 đạt | Not done | Not done |
 
 - **Independent review:** Đây là task rà.
+
+## Rà độc lập lần 1 (2026-11-30, ngữ cảnh rà mới, chỉ đọc): không đạt
+
+Người rà đối chiếu D-191 với mã `tools/vidkit` và xác nhận phần lớn dữ kiện ở §1; thiếu một dữ kiện quan trọng: `SoundCue` không mang loại giọng, nhạc hay tiếng động.
+
+| Nhóm | Phát hiện | Đã sửa ở |
+| :--- | :--- | :--- |
+| Chặn (2) | Cue không mang loại nên `video-sound` không tách giọng và nhạc; C, D, E, H, I sửa chung tệp và E, H, I cần `record_data` trước | D-191 §3.5 (phân loại theo đường dẫn), §3.0 (hai chuỗi D → E → F, E → G và D → C → H → I), §3.2a (D làm `record_data`); README epic, TRACKING, hợp đồng C đến I |
+| Lớn (9) | Tệp trộn phụ bị chuẩn hóa độ to, `bed_below_db` là hiệu `mean_db` chứ không phải LUFS; gốc lớp chưa đủ cụ thể; `qa` không lấy được `pointer`; `LINT-GLYPH`, `LINT-CONTRAST` cần dữ liệu lớp không có; cách đo tương phản báo nhầm chữ có viền và vẽ khung quá nhiều; ngưỡng 8 mức không có nguồn; `sample` ghi tệp và thiếu định nghĩa; bảng thiết kế cũ thiếu tài liệu mô-đun, mẫu QC, thang rà; thiếu đích thời gian tờ 20 khung | D-191 §3.1, §3.2, §3.3, §3.4, §3.5, §3.7, §3.9; hợp đồng D đến J |
+| Nhỏ (13) | Vùng an toàn khác lề `Theme`; khung cuối của cảnh; `--join` ở cắt thẳng; `subjects` với ảnh bị cắt; khóa trùng của `record_data`; `frames` khi chỉ có `--compare`; `pointer` làm đổi JSON cũ; mức và mã thoát của `SOUND-*`; `subtitle.box` khi không in; điều kiện dừng của I; sổ thời gian theo `project.output`; lệnh kiểm chưa chạy được; chữ cũ trong E và J; phông `.notdef` rỗng | D-191 §3.1 đến §3.7, §3.10; hợp đồng |
+
+Người rà chưa kiểm: chạy test hay lệnh; đọc trực tiếp D-072, D-076, D-186, SRC-531; `tests/fakes` có giả của `MediaMeter` không; `Camera.transform_at` phụ thuộc khổ khung; toàn bộ bảng DoR của B, J, K.
+
+## Resume
+- **Kết quả đã kiểm:** vòng 1 FAIL; mọi phát hiện đã sửa ở D-191 bản 1.1 và các hợp đồng (2026-11-30).
+- **Tiêu chí chưa đạt:** 1 (vòng cuối không còn lỗi chặn hay lỗi lớn), 2, 3.
+- **Việc kế tiếp:** rà vòng 2 trong ngữ cảnh mới, phạm vi phần sửa của vòng 1 (D-191 §3.0 đến §3.10, hợp đồng C đến J).

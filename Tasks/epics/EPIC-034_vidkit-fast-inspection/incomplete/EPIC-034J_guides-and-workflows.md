@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — đổi quy trình của nhiều hướng dẫn theo bảng của D-191.
-**Readiness:** Ready — các câu cần sửa nằm ở D-191 §3.9; chỉ bắt đầu khi C đến I xong (Depends on).
+**Readiness:** Ready — các câu cần sửa nằm ở D-191 bản 1.1 §3.9; bắt đầu khi C đến I xong (Depends on).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — chỉ sửa tài liệu.
 **Size:** M — sáu hướng dẫn, hai quy trình, `TUTORIAL.md`.
@@ -26,11 +26,11 @@ Mỗi task C đến I thêm câu của mình vào USAGE và hướng dẫn `use-
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.9, §3.8, §3.9, §3.10 | Authoritative | 2026-11-30 |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.9 | Authoritative | bản 1.1, 2026-11-30 |
 | `.agents/skills/use-vidkit/SKILL.md` | §2 bước 2, 3, 7; §3 | Authoritative | `25e4c695` |
 | `.agents/skills/use-vidkit/references/scene-design.md` | khai cảnh | Authoritative | `25e4c695` |
-| `.agents/skills/write-storyboard/SKILL.md`, `.agents/skills/review-video/SKILL.md`, `.agents/skills/validate-production/SKILL.md`, `.agents/skills/develop-vidkit/SKILL.md` | các mục ở D-191 §3.9 | Authoritative | `25e4c695` |
-| `Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md`, `Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md`, `tools/vidkit/docs/TUTORIAL.md` | các bước dùng `vidkit` | Authoritative | `25e4c695` |
+| `.agents/skills/write-storyboard/SKILL.md`, `.agents/skills/review-video/SKILL.md`, `.agents/skills/review-video/references/rubric.md`, `.agents/skills/validate-production/SKILL.md`, `.agents/skills/develop-vidkit/SKILL.md` | các mục ở D-191 §3.9 | Authoritative | `25e4c695` |
+| `Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md`, `Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md`, `Docs/Documentary-System/common/artifact-templates/08_FINAL_QC.template.md`, `tools/vidkit/docs/TUTORIAL.md` | các bước dùng `vidkit` | Authoritative | `25e4c695` |
 
 ### 1.4 Scope
 - **In-scope:** sửa từng hàng của D-191 §3.9 ở đúng tệp và đúng bước; sơ đồ Mermaid nào đổi thì kiểm lại.

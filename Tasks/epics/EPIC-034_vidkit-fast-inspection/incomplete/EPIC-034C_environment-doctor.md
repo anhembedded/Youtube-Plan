@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Low — đọc phiên bản và sự có mặt của công cụ, ghi vào khung JSON.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); thiết kế D-191 §3.6.
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.1 sau rà vòng 1; bắt đầu sau EPIC-034D (chuỗi lệnh).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — chỉ đọc môi trường.
 **Size:** S — một lệnh, một phát hiện.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.6
+**Depends on:** [EPIC-034D](EPIC-034D_frame-ranges-and-sheets.md) (chuỗi lệnh D → C → H → I, D-191 §3.0); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.6
 
 ---
 
@@ -26,14 +26,14 @@ Ngày 2026-11-30, `video-frame` trên `VP-022_en` hỏng sau 5,6 giây với `ER
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.6, §3.8, §3.9, §3.10 | Authoritative | 2026-11-30 |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.6, §3.8, §3.9, §3.10 | Authoritative | bản 1.1, 2026-11-30 |
 | `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `25e4c695` |
 | `tools/vidkit/vidkit/project/impl/video_project_cli.py` | `StandardCheckCommand.run`, `run_video_check` | Reference | `25e4c695` |
 | `tools/vidkit/vidkit/media/impl/remotion_motion_renderer.py` | `RemotionMotionRenderer.__init__` và các kiểm `components.json`, `render_bridge.mjs` | Reference | `25e4c695` |
 | `tools/vidkit/vidkit/project/impl/cli.py` | đăng ký lệnh `video-*` (dòng 71 đến 100) | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** `project/contracts/environment.py` (`EnvironmentProbe`), `project/impl/environment_probe.py`, `project/impl/video_doctor_cli.py`, `project/models/options.py` (`DoctorOptions`), `project/impl/cli.py` (đăng ký), `video_project_cli.py` (phát hiện `CHECK-MOTION-DEPS`); test bốn mức; tài liệu.
+- **In-scope:** `project/contracts/environment.py` (`EnvironmentProbe`), `project/impl/environment_probe.py`, `project/impl/video_doctor_cli.py`, `project/models/options.py` (`DoctorOptions`), `project/impl/cli.py` (đăng ký), `video_project_cli.py` (phát hiện `CHECK-MOTION-DEPS`); test bốn mức; tài liệu. `tools/vidkit/docs/modules/project.md` (lệnh mới).
 - **Out-of-scope:** tự cài phụ thuộc; sửa `RemotionMotionRenderer`.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 
@@ -78,7 +78,7 @@ Ngày 2026-11-30, `video-frame` trên `VP-022_en` hỏng sau 5,6 giây với `ER
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python -m vidkit video-doctor --json` | Khung JSON có hàng `ENV-n` cho mọi mục; máy này có `raqm` thiếu thì `FLAG` | Not done | Not done |
+| 1 | `cd tools/vidkit && python -m vidkit video-doctor --json` | Khung JSON có hàng `ENV-n` cho mọi mục; thoát 0 khi chỉ có `PASS` và `INFO`, 1 khi có `FLAG` | Not done | Not done |
 | 2 | Test module thư mục Remotion tạm; `cd tools/vidkit && python run_tests.py` | Phát hiện có `fix`; bốn mức đạt | Not done | Not done |
 | 3 | `git show --stat HEAD`; `grep -n "video-doctor" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Cùng commit; có dòng | Not done | Not done |
 

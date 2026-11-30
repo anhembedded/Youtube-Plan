@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Low — vẽ cùng giây từ hai tệp cảnh và đo khác nhau.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); bắt đầu sau EPIC-034D và EPIC-034E (Depends on).
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.1 sau rà vòng 1; bắt đầu sau EPIC-034D và EPIC-034E.
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — chỉ đọc hai tệp cảnh.
 **Size:** S — một cờ, một tờ hai cột.
@@ -26,7 +26,7 @@
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.4, §3.8, §3.9, §3.10 | Authoritative | 2026-11-30 |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.4, §3.8, §3.9, §3.10 | Authoritative | bản 1.1, 2026-11-30 |
 | `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `25e4c695` |
 | `tools/vidkit/vidkit/project/impl/video_frame_cli.py` | `--scenes`, cờ của EPIC-034D và EPIC-034E | Reference | `25e4c695` |
 | `tools/vidkit/vidkit/qa/impl/grid_sheet_maker.py` | `GridSheetMaker.tile` (EPIC-034D) | Reference | `25e4c695` |
@@ -49,7 +49,7 @@
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** D-191 §3.4: `--compare <tệp cảnh cũ>`, tờ `cũ | mới`, `mean` và `changed` (ngưỡng 8 mức).
+- **Locked option / approach:** D-191 §3.4: `--compare <tệp cảnh cũ>`, tờ `cũ | mới`, `mean` và `changed` (ngưỡng 0); `frames[]` có `diff`, cộng trường §3.2 khi có `--info`; giây ngoài một trong hai bản là lỗi.
 - **Rationale:** mở rộng thứ đã có, không làm bản thứ hai (D-191 §2, CR-1 của EPIC-034A).
 - **Decision / authority reference:** [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.4; SRC-530.
 
@@ -58,7 +58,7 @@
 | :--- | :--- | :--- | :--- |
 | 1 | `project/contracts/`, `project/impl/frame_diff.py` | `FrameDiff.measure(a, b) -> (mean, changed)` | Hai ảnh giống nhau cho 0 |
 | 2 | `video_frame_cli.py` | Dựng hai bản (bản cũ thay `scenes` như `--scenes`), vẽ cùng giây, ghép tờ hai cột (nhãn `12.5s Δ3.2`), ghi `diff` vào `frames` | Tờ và JSON |
-| 3 | Test | Giống nhau cho 0; đổi một hộp camera chỉ đổi giây của cảnh đó; `--compare` cùng `--scenes` là lỗi | Ca của D-191 §3.10 |
+| 3 | Test | Giống nhau cho 0; đổi một hộp camera chỉ đổi giây của cảnh đó; hai bản dài khác nhau và giây ngoài bản ngắn là lỗi; `--compare` cùng `--scenes` là lỗi | Ca của D-191 §3.10 |
 | 4 | `tools/vidkit/docs/SPEC.md` hàng `VK-109`; `tools/vidkit/docs/USAGE.md` §2 (và §6 nếu có mã mới); `.agents/skills/use-vidkit/SKILL.md` | Đổi mốc `S` thành `B`; thêm hàng lệnh; một câu trong hướng dẫn ở bước dùng tính năng | Tài liệu khớp mã |
 | 5 | Thuật ngữ mới | Thêm vào `Docs/VOCABULARY/README.md` §4 | Quy tắc mã §8 |
 | 6 | Toàn bộ | Chạy `cd tools/vidkit && python run_tests.py` và `python .github/scripts/check_docs.py`; chạy lệnh trên dự án thật, ghi số đo vào Notes | Bốn mức đạt; guard OK |
@@ -75,7 +75,7 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --scene SC-1 --compare <bản cũ> --json` | Tờ hai cột; `diff` có số | Not done | Not done |
+| 1 | `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --scene SC-1 --compare <bản cũ> --json` | Tờ hai cột; `diff` có số | Not done | Not done |
 | 2 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
 | 3 | `grep -n "\-\-compare" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
 
