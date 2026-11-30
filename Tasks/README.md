@@ -58,7 +58,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-009](epics/EPIC-009_vidkit-video-toolkit/README.md) | Bộ công cụ dựng video `vidkit`: walking skeleton trước, rồi từng mô-đun | 🔵 Planned (26 task: X-Y-Z skeleton, A đến L thiết kế, M đến W cài đặt) | EPIC-009X: thiết kế lát cắt walking skeleton |
 | [EPIC-032](epics/EPIC-032_ced01-layered-production-method/README.md) | Phương pháp sản xuất CED-01: master frame → layers → motion/sound → bản dựng, kiểm định trước khi mở rộng | ✅ Done (2026-11-29; `10/10` · `CONDITIONAL PASS`) | `68.0 s` slice `B05–B06` đạt (`0` `FLAG`); **HOLD** khóa `CED-01 v1.0` & toàn tập đến khi Owner quyết định khóa chuẩn và đủ điều kiện HG-2. S03 đã bổ sung, pilot đủ 5/5 mẫu |
 | [EPIC-033](epics/EPIC-033_vidkit-per-beat-build/README.md) | Mỗi beat một thư mục có `preview.png`; sửa beat nào thì lần dựng sau chỉ vẽ lại beat đó | ✅ Done (2026-11-29; A, B xong; C đến H hủy) | Xong; đệm khung theo beat chỉ làm tiếp nếu owner muốn một thiết kế khác |
-| [EPIC-034](epics/EPIC-034_vidkit-fast-inspection/README.md) | Kiểm video nhanh bằng dữ liệu và tờ ghép: đọc khung, lint bố cục, dải khung, so trước sau, âm thanh dạng chữ, kiểm môi trường, ước lượng thời gian | 🟡 In progress (1/11; A xong) | D-191 bản 1.2; hai vòng rà thiết kế FAIL, đã sửa; chờ owner quyết vòng 3 |
+| [EPIC-034](epics/EPIC-034_vidkit-fast-inspection/README.md) | Kiểm video nhanh bằng dữ liệu và tờ ghép: đọc khung, lint bố cục, dải khung, so trước sau, âm thanh dạng chữ, kiểm môi trường, ước lượng thời gian | 🟡 In progress (2/11; A, B xong) | D-191 bản 1.3 đạt rà vòng 3; kế tiếp EPIC-034D |
 
 ## Standalone tasks
 

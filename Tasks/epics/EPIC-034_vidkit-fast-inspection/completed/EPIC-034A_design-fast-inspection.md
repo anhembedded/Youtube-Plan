@@ -108,7 +108,7 @@ Ngày 2026-11-30, `video-frame <dự án> --at 12.5 40 --json` đã vẽ đượ
 | 4 | `python3 .github/scripts/check_docs.py` | Không lỗi DoR ở task `Ready` | 2026-11-30: C đến J đủ DoR; D và J `Ready`, sáu task `Blocked` vì Q-045; `check_docs.py` OK | Pass |
 | 5 | `grep -n "VK-1" tools/vidkit/docs/SPEC.md` | Số mới trỏ về D-191 | 2026-11-30: `VK-106` đến `VK-112` mốc `S`, mỗi hàng trỏ D-191 | Pass |
 
-- **Independent review:** Pending — [EPIC-034B](../incomplete/EPIC-034B_review-design.md) (task rà riêng, ngữ cảnh mới).
+- **Independent review:** Pending — [EPIC-034B](EPIC-034B_review-design.md) (task rà riêng, ngữ cảnh mới).
 
 ## Notes (2026-11-30)
 - Thiết kế ở [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md). Đọc mã `main` `25e4c695`: hộp mực của lớp (`Layer.bounds`), hộp nhãn bản đồ, `Layer.protected_regions` (có trong hợp đồng, chưa ai cài), `GridSheetMaker`, `SoundMixer.mix`, `FfmpegMeter`, `RemotionMotionRenderer` đều đã có; thiết kế nối vào chúng, không thêm lệnh vẽ khung thứ hai.

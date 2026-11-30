@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — dùng lại bộ trộn và bộ đo, thêm đo theo đoạn.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.2 sau rà vòng 2; bắt đầu sau EPIC-034C (một chuỗi).
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034C (một chuỗi).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — số đo theo cảnh lệch tệp trộn thật.
 **Size:** M — một lệnh, một khóa JSON, hai phương thức đo.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034C](EPIC-034C_environment-doctor.md) (D-191 bản 1.2 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.5
+**Depends on:** [EPIC-034C](EPIC-034C_environment-doctor.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.5
 
 ---
 
@@ -26,7 +26,7 @@ Hàng `AU-` của `video-review` đo âm thanh cả video và cần video đã d
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.5, §3.8, §3.9, §3.10 | Authoritative | bản 1.1, 2026-11-30 |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.5, §3.8, §3.9, §3.10 | Authoritative | bản 1.3, 2026-11-30 |
 | `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `25e4c695` |
 | `tools/vidkit/vidkit/project/impl/video_build_cli.py` | `compose_video`, `StandardBuildCommand._deliver` (dòng 250 đến 262: `SoundMixer.mix`) | Reference | `25e4c695` |
 | `tools/vidkit/vidkit/qa/contracts/review.py`, `tools/vidkit/vidkit/media/impl/ffmpeg_meter.py` | `MediaMeter`, `FfmpegMeter.levels`, `silence` | Reference | `25e4c695` |
@@ -37,7 +37,7 @@ Hàng `AU-` của `video-review` đo âm thanh cả video và cần video đã d
 | `tools/vidkit/vidkit/project/impl/project_audio_planner.py` | `plan_sounds`, `_bed` (`mean_db`) | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** `MediaMeter.levels_between` và `mean_between` (hợp đồng, `FfmpegMeter`, giả trong `tests/fakes/`); `project/impl/video_sound_cli.py`; phân loại cue theo đường dẫn; `SceneSound`, `SoundOptions` và `DATA_ALLOWLIST`; đăng ký lệnh ở `cli.py`, `options.py`; khóa `sound` (qua `record_data`); `SOUND-UNDER`, `SOUND-SILENCE`; `tools/vidkit/docs/modules/qa.md`, `modules/project.md`; test; tài liệu. Tệp chung với task khác của chuỗi (sửa lần lượt): `project/models/options.py`, `video_build_cli.py`, `tests/module/architecture/test_classes.py`, SPEC, USAGE, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `modules/*.md`, Vocabulary §4.
+- **In-scope:** `MediaMeter.levels_between` và `mean_between` (hợp đồng, `FfmpegMeter`, giả trong `tests/fakes/`); `project/impl/video_sound_cli.py`; phân loại cue theo tệp cảnh (`voice`, `music`, tên `<m.id>_`, tên `<sfx.id>_`), không theo thư mục; `SceneSound`, `SoundOptions` và `DATA_ALLOWLIST`; đăng ký lệnh ở `cli.py`, `options.py`; khóa `sound` (qua `record_data`); `SOUND-UNDER`, `SOUND-SILENCE`; `tools/vidkit/docs/modules/qa.md`, `modules/project.md`; test; tài liệu. Tệp chung với task khác của chuỗi (sửa lần lượt): `project/models/options.py`, `video_build_cli.py`, `tests/module/architecture/test_classes.py`, SPEC, USAGE, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `modules/*.md`, Vocabulary §4. Số đo trên `VP-021_en` chạy ở thư mục làm việc chính của repo: giọng và phụ đề của nó (`voice_en.wav`, `subtitles_en.srt`) không có trong worktree.
 - **Out-of-scope:** nghe thay người, nhận diện giọng (`VO-1` vẫn là việc của người, D-186).
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 

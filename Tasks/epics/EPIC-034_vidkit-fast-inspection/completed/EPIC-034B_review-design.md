@@ -1,6 +1,6 @@
 # EPIC-034B — Thiết kế EPIC-034A đạt rà độc lập
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-11-30)
 **Task type:** Review
 **Reasoning demand:** High — rà bảy tính năng và các thiết kế cũ bị sửa, trong ngữ cảnh mới, chỉ đọc.
 **Readiness:** Ready — D-191 đã viết (EPIC-034A).
@@ -9,7 +9,7 @@
 **Size:** M — một bản ghi lớn, có thể nhiều vòng.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034A](../completed/EPIC-034A_design-fast-inspection.md)
+**Depends on:** [EPIC-034A](EPIC-034A_design-fast-inspection.md)
 
 ---
 
@@ -27,7 +27,7 @@ Quy tắc rà độc lập của `vidkit` (D-070): người rà không phải ng
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
 | `Docs/Decisions/D-191_vidkit-fast-inspection.md` | toàn bộ | Authoritative | bản của A |
-| [EPIC-034A](../completed/EPIC-034A_design-fast-inspection.md) | §2 CR-1 đến CR-4, §3 | Authoritative | bản của A |
+| [EPIC-034A](EPIC-034A_design-fast-inspection.md) | §2 CR-1 đến CR-4, §3 | Authoritative | bản của A |
 | `Docs/Decisions/D-070_vidkit-independent-review-cadence.md` | toàn bộ | Authoritative | `936f8664` |
 
 ### 1.4 Scope
@@ -41,9 +41,9 @@ Quy tắc rà độc lập của `vidkit` (D-070): người rà không phải ng
 | CR-1 | Không còn lỗi chặn | 0 lỗi chặn, lỗi lớn có chỗ sửa | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản rà ghi từng phát hiện theo nhóm chặn, lớn, nhỏ; vòng cuối không còn lỗi chặn hay lỗi lớn (CR-1).
-- [ ] 2. Người rà xác nhận CR-1 đến CR-4 của A và bảng thiết kế cũ phải sửa không sót bản ghi, quy trình hay hướng dẫn nào nhắc tới lệnh bị đổi.
-- [ ] 3. Mỗi hợp đồng C đến J đặt `Ready` có lệnh kiểm chạy được.
+- [x] 1. Biên bản rà ghi từng phát hiện theo nhóm chặn, lớn, nhỏ; vòng cuối không còn lỗi chặn hay lỗi lớn (CR-1).
+- [x] 2. Người rà xác nhận CR-1 đến CR-4 của A và bảng thiết kế cũ phải sửa không sót bản ghi, quy trình hay hướng dẫn nào nhắc tới lệnh bị đổi.
+- [x] 3. Mỗi hợp đồng C đến J đặt `Ready` có lệnh kiểm chạy được.
 
 ## 4. Approach
 
@@ -70,9 +70,9 @@ Quy tắc rà độc lập của `vidkit` (D-070): người rà không phải ng
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc biên bản | Tiêu chí 1 đạt | Not done | Not done |
-| 2 | Đọc biên bản | Tiêu chí 2 đạt | Not done | Not done |
-| 3 | Đọc biên bản | Tiêu chí 3 đạt | Not done | Not done |
+| 1 | Đọc biên bản | Tiêu chí 1 đạt | 2026-11-30: ba vòng rà trong tệp này; vòng 3 không lỗi chặn, không lỗi lớn | Pass |
+| 2 | Đọc biên bản | Tiêu chí 2 đạt | 2026-11-30: vòng 3 xác nhận mọi phát hiện vòng 2 đã sửa trên mã; bảng D-191 §3.9 đủ (vòng 2) | Pass |
+| 3 | Đọc biên bản | Tiêu chí 3 đạt | 2026-11-30: vòng 3 kiểm lệnh kiểm của C đến J (đường dẫn mẫu, `prepare.py`, `--repo`); lệnh kiểm trần khung của D đã sửa | Pass |
 
 - **Independent review:** Đây là task rà.
 
@@ -102,8 +102,16 @@ Người rà chưa kiểm: chạy test hay lệnh; Remotion có dùng phông vai
 
 **Đã hết hai vòng rà theo quy tắc `develop-vidkit`.** Phần sửa của vòng 2 chưa được ai rà. Chạy vòng 3 hay không là quyết định của owner.
 
-## Resume
-- **Kết quả đã kiểm:** vòng 1 và vòng 2 FAIL; mọi phát hiện đã sửa ở D-191 bản 1.2 và các hợp đồng (2026-11-30).
-- **Tiêu chí chưa đạt:** 1 (vòng cuối không còn lỗi chặn hay lỗi lớn), 2, 3.
-- **Chặn:** hết hai vòng rà; cần owner quyết: rà vòng 3 phần sửa của vòng 2, hay chấp nhận rủi ro và để rà mã EPIC-034K bắt lỗi còn lại.
-- **Việc kế tiếp:** theo quyết định của owner.
+## Rà độc lập lần 3 (2026-11-30, ngữ cảnh rà mới, chỉ đọc, phạm vi phần sửa của lần 2; owner cho chạy thêm vòng này): đạt
+
+Không lỗi chặn, không lỗi lớn; mọi phát hiện của vòng 2 xác nhận đã sửa trên mã (phân loại cue theo tệp cảnh khớp cách `ProjectAudioPlanner` chọn tệp; một chuỗi task; gốc lớp đi tới bộ dựng và lint; pointer theo dạng tệp; `subjects` có đường đi dữ liệu).
+
+| Nhóm | Phát hiện | Đã sửa ở |
+| :--- | :--- | :--- |
+| Nhỏ (11) | F thiếu `scene_file_reader.py`, `project_scene_builder.py`; đường dẫn tệp gốc tính ở chỗ không biết thư mục dự án; tiêu đề và dòng nguồn không có pointer; cờ `$lang`; chữ của `motions` không tới `LINT-GLYPH`; `slots` là thuộc tính, bước 4 của D còn `placed_layers`; lệnh kiểm trần khung của D sai; số phiên bản cũ trong hợp đồng; chữ phân loại cũ ở H; E, F thiếu câu tệp chung và E thiếu `options.py`; `subjects` chỉ điểm ảnh, phương tiện của `VP-021_en` chỉ có ở thư mục làm việc chính | D-191 bản 1.3 §3.1, §3.2, §3.3, §3.8; hợp đồng D, E, F, H và mọi hợp đồng (số phiên bản) |
+
+Người rà chưa kiểm: chạy test hay lệnh; đích thời gian; bên trong `EncoderChooser`, `CheckRow`, `Stopwatch`; từng bước của J; nhà máy lớp ngoài FX-01, FX-02 có hiện ảnh có `subjects` không; chiều cao tham chiếu của `Theme` cho vùng an toàn khung ngang; vị trí theo cảnh của cue có `seconds` rỗng; giới hạn 400 dòng và 40 dòng trên thay đổi dự kiến; hợp đồng K.
+
+## Notes (2026-11-30)
+- Ba vòng rà, mỗi vòng một phiên mới, chỉ đọc, cùng loại model (độc lập về ngữ cảnh, không độc lập về model). Vòng 1 và 2 FAIL, vòng 3 PASS. Vòng 3 do owner cho chạy sau khi hết hai vòng của quy tắc `develop-vidkit`.
+- Phần sửa 11 lỗi nhỏ của vòng 3 không được rà lại; rà mã EPIC-034K đọc lại các chỗ đó.

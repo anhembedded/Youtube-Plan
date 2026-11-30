@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — ước lượng từ lịch sử và lần vẽ thử, đo sai số trên dự án thật.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.2 sau rà vòng 2; bắt đầu sau EPIC-034H (một chuỗi).
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034H (một chuỗi).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — ước lượng lệch nhiều làm chọn sai mức chất lượng.
 **Size:** M — sổ thời gian, ước lượng, đo.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034H](EPIC-034H_audio-as-text.md) (D-191 bản 1.2 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
+**Depends on:** [EPIC-034H](EPIC-034H_audio-as-text.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
 
 ---
 
@@ -26,7 +26,7 @@
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.7, §3.8, §3.9, §3.10 | Authoritative | bản 1.1, 2026-11-30 |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.7, §3.8, §3.9, §3.10 | Authoritative | bản 1.3, 2026-11-30 |
 | `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `25e4c695` |
 | `tools/vidkit/vidkit/project/impl/video_build_cli.py` | `StandardBuildCommand.run`, `_deliver`, dòng `phase ...` | Reference | `25e4c695` |
 | `tools/vidkit/vidkit/project/impl/video_make_cli.py` | bước dựng | Reference | `25e4c695` |

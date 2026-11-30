@@ -1,6 +1,6 @@
 # EPIC-034 — Kiểm video nhanh bằng dữ liệu và tờ ghép, không cần dựng cả video
 
-- **Status:** 🟡 In progress · 1/11 task (A xong; B: hai vòng rà không đạt, đã sửa; chờ owner quyết vòng 3).
+- **Status:** 🟡 In progress · 2/11 task (A, B xong; D-191 bản 1.3 đạt rà vòng 3; kế tiếp D).
 - **Origin:** Owner, 2026-11-30: hỏi `video-frame` có xuất được một khung hay một dải khung từ JSON để kiểm nhanh không; hỏi một AI dùng `vidkit` mong có tính năng gì; rồi *"Ok, viết Epic triển khai 7 ý đó"*, kèm yêu cầu các hướng dẫn dùng `vidkit` phải biết các tính năng mới, và khi thiết kế, phần thiết kế cũ nào phải đổi vì tính năng mới thì sửa luôn ([SRC-530](../../../Docs/README.md#7-source-register)).
 - **North star:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) (bộ công cụ trong repo), khung JSON chung [D-179](../../../Docs/Decisions/D-179_vidkit-json-output-envelope.md), cổng storyboard [D-119](../../../Docs/Decisions/D-119_vidkit-storyboard-preview-gate-before-full-render.md).
 - **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi bảy tính năng (SRC-530) · Discover: bỏ, mọi dữ kiện nằm trong mã `tools/vidkit` và số đo 2026-11-30 ở mục 2 · De-risk: bỏ, hai giả định rủi ro (lint bắt nhầm, ước lượng thời gian lệch) được đo trong chính task F và I · Decisions: [D-191](../../../Docs/Decisions/D-191_vidkit-fast-inspection.md), do [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) viết.
@@ -39,7 +39,7 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) | Thiết kế bảy tính năng; liệt kê và sửa thiết kế cũ bị ảnh hưởng (`Design` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-11-30) |
-| [EPIC-034B](incomplete/EPIC-034B_review-design.md) | Rà độc lập thiết kế A (`Review` · Reasoning: `High`) | A | 🟡 | 🟡 In progress (vòng 1, 2 FAIL, đã sửa; chờ owner) |
+| [EPIC-034B](completed/EPIC-034B_review-design.md) | Rà độc lập thiết kế A (`Review` · Reasoning: `High`) | A | 🟡 | ✅ Done (2026-11-30; vòng 3 PASS) |
 | [EPIC-034E](incomplete/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu (tính năng 1) (`Execution` · Reasoning: `Medium`) | D | 🟡 | 🔵 Backlog (`Ready`) |
 | [EPIC-034F](incomplete/EPIC-034F_layout-lint.md) | Lint bố cục: hình chính, vùng an toàn, tương phản, phông (tính năng 2) (`Execution` · Reasoning: `High`) | E | 🟡 | 🔵 Backlog (`Ready`) |
 | [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ theo cảnh (tính năng 5) (`Execution` · Reasoning: `Medium`) | C | 🟡 | 🔵 Backlog (`Ready`) |
@@ -64,6 +64,7 @@ Các task sửa chung nhiều tệp mã, nên chạy một chuỗi, lần lượ
 Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây 20 thấy lúc đo); nhận diện giọng nói hay nghe thay người (`VO-1` vẫn là việc của người, D-186); lệnh tự sửa `scenes.json`; thay cổng duyệt của owner (D-119); dịch vụ hay công cụ trả phí.
 
 ## Notes (newest first)
+- **2026-11-30** — Rà vòng 3 (owner cho chạy): PASS, 11 lỗi nhỏ đã sửa ở D-191 bản 1.3. EPIC-034B xong. Kế tiếp: EPIC-034D, đầu chuỗi D → E → F → G → C → H → I.
 - **2026-11-30** — Rà vòng 2: FAIL, 1 lỗi chặn (phân loại cue theo thư mục), 4 lỗi lớn; đã sửa ở D-191 bản 1.2; thứ tự làm đổi thành một chuỗi. Hết hai vòng rà; phần sửa của vòng 2 chưa được rà.
 - **2026-11-30** — Rà thiết kế vòng 1 (EPIC-034B): FAIL, 2 lỗi chặn, 9 lỗi lớn; đã sửa ở D-191 bản 1.1 (thêm §3.0 thứ tự làm, §3.2a) và các hợp đồng; chờ rà lại phần sửa.
 - **2026-11-30** — Owner duyệt Q-045 (SRC-532); C, E, F, G, H, I chuyển `Ready`.

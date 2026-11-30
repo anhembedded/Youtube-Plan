@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Low — đọc phiên bản và sự có mặt của công cụ, ghi vào khung JSON.
-**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.2 sau rà vòng 2; bắt đầu sau EPIC-034G (một chuỗi).
+**Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034G (một chuỗi).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — chỉ đọc môi trường.
 **Size:** S — một lệnh, một phát hiện.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034G](EPIC-034G_compare-before-after.md) (D-191 bản 1.2 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.6
+**Depends on:** [EPIC-034G](EPIC-034G_compare-before-after.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.6
 
 ---
 
@@ -26,7 +26,7 @@ Ngày 2026-11-30, `video-frame` trên `VP-022_en` hỏng sau 5,6 giây với `ER
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.6, §3.8, §3.9, §3.10 | Authoritative | bản 1.1, 2026-11-30 |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.6, §3.8, §3.9, §3.10 | Authoritative | bản 1.3, 2026-11-30 |
 | `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `25e4c695` |
 | `tools/vidkit/vidkit/project/impl/video_project_cli.py` | `StandardCheckCommand.run`, `run_video_check` | Reference | `25e4c695` |
 | `tools/vidkit/vidkit/media/impl/remotion_motion_renderer.py` | `RemotionMotionRenderer.__init__` và các kiểm `components.json`, `render_bridge.mjs` | Reference | `25e4c695` |
