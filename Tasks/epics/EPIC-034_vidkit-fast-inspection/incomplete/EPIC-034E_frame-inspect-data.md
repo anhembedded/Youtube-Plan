@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — gom dữ liệu từ bộ dựng cảnh, ghi gốc JSON của lớp.
-**Readiness:** Blocked — chờ owner trả lời Q-045 (`LayerOrigin`, `LayerInfo`, `FrameInfo`); hợp đồng đủ DoR.
+**Readiness:** Ready — Q-045 duyệt (SRC-532); thiết kế D-191 §3.2.
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — hộp sai với hình thật làm người dùng tin nhầm.
 **Size:** M — ba lớp dữ liệu, một khóa JSON mới.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); Q-045; thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.2
+**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.2
 
 ---
 

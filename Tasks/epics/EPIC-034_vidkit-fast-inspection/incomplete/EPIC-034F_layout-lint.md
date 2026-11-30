@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — bốn luật, ngưỡng có nguồn, ít bắt nhầm, đổi hợp đồng `Layer.protected_regions`.
-**Readiness:** Blocked — cần `LayerOrigin` và `Finding.pointer` của EPIC-034E (Q-045); hợp đồng đủ DoR.
+**Readiness:** Ready — Q-045 duyệt (SRC-532); bắt đầu sau EPIC-034E (Depends on).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — bắt nhầm nhiều khiến người dùng tắt luật.
 **Size:** M — bốn luật, một khóa cảnh mới.

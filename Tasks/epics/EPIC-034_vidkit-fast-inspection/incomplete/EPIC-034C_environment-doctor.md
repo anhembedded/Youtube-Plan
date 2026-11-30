@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Low — đọc phiên bản và sự có mặt của công cụ, ghi vào khung JSON.
-**Readiness:** Blocked — chờ owner trả lời Q-045 (`project.DoctorOptions`); hợp đồng đủ DoR.
+**Readiness:** Ready — Q-045 duyệt (SRC-532); thiết kế D-191 §3.6.
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — chỉ đọc môi trường.
 **Size:** S — một lệnh, một phát hiện.

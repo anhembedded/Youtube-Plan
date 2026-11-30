@@ -66,6 +66,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-11-30 | Scaffold | Owner duyệt phạm vi bảy tính năng (SRC-530); lập epic, 11 task; thiết kế để ở task A. |
 | 2026-11-30 | EPIC-034A | Xong: D-191, sửa D-179 §4, `VK-106` đến `VK-112`, Q-045; D và J `Ready`, sáu task `Blocked` vì Q-045. |
+| 2026-11-30 | Q-045 | Owner duyệt (SRC-532); C, E, F, G, H, I `Ready`. |
 
 ---
 
@@ -74,4 +75,4 @@ gantt
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
 | D-191 đạt rà (B) | C đến J | Planner | Open |
-| Owner trả lời Q-045 (bảy lớp dữ liệu vào danh sách ngoại lệ `VK-49`) | C, E, F, G, H, I | Owner | Open |
+| Owner trả lời Q-045 (bảy lớp dữ liệu vào danh sách ngoại lệ `VK-49`) | C, E, F, G, H, I | Owner | ✅ Resolved (SRC-532) |

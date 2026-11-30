@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — ước lượng từ lịch sử và lần vẽ thử, đo sai số trên dự án thật.
-**Readiness:** Blocked — chờ owner trả lời Q-045 (`RunEstimate`); hợp đồng đủ DoR.
+**Readiness:** Ready — Q-045 duyệt (SRC-532); thiết kế D-191 §3.7.
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — ước lượng lệch nhiều làm chọn sai mức chất lượng.
 **Size:** M — sổ thời gian, ước lượng, đo.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); Q-045; thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
+**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
 
 ---
 

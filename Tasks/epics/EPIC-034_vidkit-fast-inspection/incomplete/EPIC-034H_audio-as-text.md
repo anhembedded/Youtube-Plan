@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — dùng lại bộ trộn và bộ đo, thêm đo theo đoạn.
-**Readiness:** Blocked — chờ owner trả lời Q-045 (`SceneSound`, `SoundOptions`); hợp đồng đủ DoR.
+**Readiness:** Ready — Q-045 duyệt (SRC-532); thiết kế D-191 §3.5.
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — số đo theo cảnh lệch tệp trộn thật.
 **Size:** M — một lệnh, một khóa JSON.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); Q-045; thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.5
+**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.5
 
 ---
 

@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Low — vẽ cùng giây từ hai tệp cảnh và đo khác nhau.
-**Readiness:** Blocked — cần khóa `frames` (`FrameInfo`) của EPIC-034E (Q-045) và tờ của EPIC-034D; hợp đồng đủ DoR.
+**Readiness:** Ready — Q-045 duyệt (SRC-532); bắt đầu sau EPIC-034D và EPIC-034E (Depends on).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟢 — chỉ đọc hai tệp cảnh.
 **Size:** S — một cờ, một tờ hai cột.

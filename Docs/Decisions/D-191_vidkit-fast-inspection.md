@@ -3,7 +3,7 @@
 **Scope:** [EPIC-034](../../Tasks/epics/EPIC-034_vidkit-fast-inspection/README.md)
 **Date:** 2026-11-30
 **Status:** Accepted (thiết kế; chờ rà độc lập [EPIC-034B](../../Tasks/epics/EPIC-034_vidkit-fast-inspection/incomplete/EPIC-034B_review-design.md))
-**Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-530](../README.md#7-source-register)) và bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md). Bảy giá trị mới cần owner duyệt qua [Q-045](../README.md#5-open-question-register) trước khi dùng.
+**Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-530](../README.md#7-source-register)) và bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md). Bảy giá trị mới: owner duyệt [Q-045](../README.md#5-open-question-register) ngày 2026-11-30 (SRC-532).
 **Answers:** EPIC-034A
 
 | Label | Meaning |
@@ -110,7 +110,7 @@ Bốn luật, mỗi luật một mã, chạy trong `video-build --lint-only` và
 - Đích: với `history`, sai số dưới 30% trên hai dự án thật ở hai mức chất lượng (đo ở EPIC-034I). 30% là đích của thiết kế này, không phải số đo; `sample` chỉ ghi sai số đo được.
 
 ### 3.8 Giá trị mới
-Bảy lớp dữ liệu đông cứng (frozen dataclass) cần vào danh sách ngoại lệ `VK-49` (D-072): `project.LayerOrigin`, `project.LayerInfo`, `project.FrameInfo`, `project.SceneSound`, `project.RunEstimate`, `project.SoundOptions`, `project.DoctorOptions` (câu hỏi Q-045). Trường mới của lớp đã có: `FrameOptions` (các cờ ở §3.1, §3.2, §3.4), `qa.Finding.pointer` (mặc định `None`). Task dùng một lớp mới giữ `Blocked` tới khi owner trả lời.
+Bảy lớp dữ liệu đông cứng (frozen dataclass) cần vào danh sách ngoại lệ `VK-49` (D-072): `project.LayerOrigin`, `project.LayerInfo`, `project.FrameInfo`, `project.SceneSound`, `project.RunEstimate`, `project.SoundOptions`, `project.DoctorOptions` (câu hỏi Q-045). Trường mới của lớp đã có: `FrameOptions` (các cờ ở §3.1, §3.2, §3.4), `qa.Finding.pointer` (mặc định `None`). Owner đã duyệt (SRC-532).
 
 ### 3.9 Thiết kế cũ phải sửa
 | Tài liệu | Mục | Sửa | Ai làm |
@@ -157,7 +157,7 @@ Bảy lớp dữ liệu đông cứng (frozen dataclass) cần vào danh sách n
 ## 5. Open questions
 | ID | Question | Blocks | Asked on |
 | :--- | :--- | :--- | :--- |
-| Q-045 | Thêm bảy lớp dữ liệu đông cứng ở §3.8 vào danh sách ngoại lệ `VK-49`? | EPIC-034C, E, F, G, H, I | 2026-11-30 |
+| Q-045 | Thêm bảy lớp dữ liệu đông cứng ở §3.8 vào danh sách ngoại lệ `VK-49`? ✅ Owner duyệt 2026-11-30 (SRC-532); task cài đặt thêm từng lớp vào `DATA_ALLOWLIST` cùng commit với lớp đó | EPIC-034C, E, F, G, H, I | 2026-11-30 |
 
 ## 6. Review log
 Chưa rà. Rà độc lập ở EPIC-034B.
