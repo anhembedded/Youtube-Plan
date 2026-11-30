@@ -27,3 +27,6 @@
 
 ## 2026-11-30 — Edutainment (D-190)
 Owner duyệt phương án B của audit chung: giữ KNOW – UNDERSTAND – APPLY, bổ sung hai engine và persona. 01 v0.7/03 v0.5 được sửa để trình HG-1 mới; không ghi đây là Owner đã duyệt phim. Nguyên liệu và timing còn là ý đồ, asset Hybrid chưa xác minh đã quay; nguồn không thêm claim.
+
+## 2026-11-30 — Guided Discovery (D-192)
+Owner yêu cầu cập nhật toàn kênh theo triết lý mới. Hướng C thay B của Pilot; 01 v0.8 / 03 v0.6 trình lại HG-1 riêng. Mô hình Máy–Lốp–Phanh giữ làm đích hiểu biết và chuẩn bị nội bộ, không là mở đầu bắt buộc. Bản nghiên cứu và archive không viết lại; không đưa ví dụ thoại của Owner thành narration đã duyệt.

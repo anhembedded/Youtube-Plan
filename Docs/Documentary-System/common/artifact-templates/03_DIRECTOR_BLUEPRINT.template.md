@@ -30,6 +30,7 @@
 ### Module 1 — Hướng Sáng tạo, Narrative Engine & Lời hứa Người xem
 
 - **Hướng sáng tạo của video:** [Dẫn mục đã duyệt của Layer 0 cho lời hứa, thế giới quan, giọng kể, quan hệ với khán giả, cảm xúc, lối kể, hình, âm, triết lý nhịp và những lối kể ngách tránh. Nêu lựa chọn giữ và điều chỉnh. Ghi chiều chưa có quy định.]
+- **Trình tự khám phá:** [Phân biệt cấu trúc tri thức nội bộ và thứ tự khán giả tiếp cận; khi nào mô hình hình thành và vì sao. Không ép bí ẩn, không chậm thông tin an toàn, không giả vờ khám phá.]
 - **Narrative Engine & câu hỏi trung tâm:** [Kế thừa Tầng 1, liên kết điểm tựa và điều khán giả sẽ hiểu, cảm nhận hoặc có thể tự giải thích]
 - **Hai engine & payoff thưởng thức:** [Knowledge Engine kế thừa; Entertainment Engine phù hợp ngách và nguyên liệu cụ thể; Narrative Engine nối hai phần. Nêu điều thích thú ở hành trình, không lặp khẩu hiệu. Không mặc định người dẫn hài ở ngách khác.]
 - **Kết quả nhận thức (`Supported Payoff / Final Understanding`):** [Giá trị và mã chứng cứ, kể cả câu hỏi vẫn còn bỏ ngỏ có căn cứ]

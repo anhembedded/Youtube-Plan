@@ -7,6 +7,8 @@ Bể chứa các đề tài thuộc 2 trụ cột mũi nhọn khởi động (**
 
 ---
 
+> Triết lý hiện hành: Discovery-first theo [rules/01 §1b](../rules/01_EDITORIAL_RULES.md#1b-discovery-first-storytelling-philosophy-d-192). Các tên cơ chế bên dưới là đề tài nghiên cứu, chưa là thứ tự kể hay hook đã kiểm chứng.
+
 ## 1. Danh sách Đề tài theo Hai Chế độ Biên tập (`D-170`)
 
 *(Chú thích: **Chế độ A** = Cụm Thực hành `KNOW → UNDERSTAND → APPLY` khi chủ đề gắn quyết định sử dụng đời thực; **Chế độ B** = Giải mã Cơ chế / Hiện tượng thuần `Curiosity / Mechanism-First`, không ép tách 3 cấp hay `Action-First`.)*
@@ -32,3 +34,5 @@ Mỗi đề tài muốn mở thư mục video phải có `Topic Brief` đạt đ
 - [ ] Đạt 5 tiêu chí (`Relevance`, `Mechanism`, **`Evidence` cổng cứng**, `Visual Potential`, `Learning Value`), trong đó `Evidence` có nguồn cấp 1–3 xác minh được (`02_EVIDENCE_RULES.md`).
 - [ ] Minh họa được 100% bằng sơ đồ tự dựng (`PRO-007`) + quay Hybrid của owner (`Mức B`), không lệ thuộc clip tin tức có bản quyền (`C1`).
 - [ ] Vẽ được mô hình cơ chế mức người trẻ lớp 9 hiểu được trước khi viết kịch bản (`01_EDITORIAL_RULES.md` §5).
+
+D-192: trong Topic Brief hiện có, nêu quan sát/câu hỏi khiến đáng khám phá và đích hiểu biết; không lấy danh sách thành phần làm dàn bài mặc định. Giữ năm tiêu chí và Evidence cổng cứng, không thêm quota twist/joke.

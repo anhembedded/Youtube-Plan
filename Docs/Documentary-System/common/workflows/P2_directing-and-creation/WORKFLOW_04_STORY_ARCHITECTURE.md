@@ -41,7 +41,7 @@ Declare `ACTIVE_ARCHITECTURE_PROFILE` as Short 9:16 or Long 16:9. Use `PHASE-n` 
 
 0. **Confirm the handoff.** Identify the approved blueprint revision and allowed upstream scope. Route missing inputs or material decisions to the owning layer.
 1. **Build the Sequence Map.** Cover the runtime from opening to supported payoff and ending. For complex sections state the prior understanding needed and the new understanding delivered. Separate essential, supporting and optional material. Allocate Required Context and Mandatory Counter-Evidence to beats or approved visual explanations and identify what Layers 5 and 6 must deliver.
-2. **Plan transitions and structural choices.** Describe what each section adds and how it connects. Record meaningful options, the selected structure and relevant signatures. Repeated viewer functions are valid when each beat adds value.
+2. **Plan transitions and structural choices.** Describe what each section adds and how it connects. Keep Knowledge Architecture distinct from the viewer-facing discovery path: the existing Core Action and Psychological Function fields can show how an answer changes understanding or motivates a next question; do not copy the mechanism-model checklist as the default sequence. Direct answers remain valid when appropriate to the approved intent, especially safety. Record meaningful options, the selected structure and relevant signatures. Repeated viewer functions are valid when each beat adds value.
 3. **Fill the existing eight Beat Sheet fields:**
    1. `Beat Code` (`B01`, `B02`, …).
    2. `Sequence / Phase ID` (`SEQ-n` or `PHASE-n`).

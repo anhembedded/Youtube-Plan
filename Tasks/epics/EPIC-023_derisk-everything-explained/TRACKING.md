@@ -60,3 +60,6 @@ gantt
 
 ## Cập nhật Edutainment 2026-11-30
 D-190 được Owner duyệt; TASK-022 đã rà đạt 01 v0.7 / 03 v0.5. HG-1 vẫn Pending, chưa mở QG-4. Không đổi các mốc hoàn thành lịch sử ở trên.
+
+## Discovery-first 2026-11-30 (D-192)
+TASK-023 đồng bộ toàn kênh, 01 v0.8 / 03 v0.6 đã rà. HG-1 vẫn Pending, không mở QG-4. Các mốc D-190/TASK-022 là lịch sử trước thay hướng kể.

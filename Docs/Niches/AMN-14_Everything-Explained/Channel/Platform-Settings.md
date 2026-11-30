@@ -13,7 +13,7 @@
 - **Đối tượng người xem:** Không dành riêng cho trẻ em (`No, it's not made for kids`, `SRC-86`, `SRC-95`).
 - **Giấy phép:** Giấy phép chuẩn của YouTube (`Standard YouTube License`).
 - **Khai báo nội dung AI (Altered / Synthetic Content):** Mặc định `No` vì dùng giọng thật + quay Hybrid của owner + đồ họa sơ đồ thông tin (`SRC-192`); chỉ bật `Yes` nếu có cảnh tổng hợp trông như sự kiện/người thật (vốn bị cấm theo `[RED-04]`).
-- **Từ khóa kênh (Channel Keywords — nháp):** `ConMeoBietBoi`, `giải thích cơ chế`, `công nghệ`, `kỹ thuật`, `cơ điện tử`, `hệ thống nhúng`, `vật lý đời thường`.
+- **Từ khóa kênh (Channel Keywords — nháp):** `ConMeoBietBoi`, `giải thích cơ chế`, `công nghệ`, `kỹ thuật`, `cơ điện tử`, `hệ thống nhúng`, `vật lý đời thường`, `khám phá`, `edutainment`.
 
 ---
 

@@ -64,7 +64,7 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 - **Independent review:** Chạy ở `EPIC-023C` (Tầng 7, `review-preproduction`).
 
 ## Resume
-- **Last verified (2026-11-30):** Owner duyệt D-190 cho kiến trúc Edutainment. TASK-022 soạn 01 v0.7 / 03 v0.5, giữ nguồn và mô hình KNOW. Đã rà độc lập tại TASK-022; QG-1 PASS phạm vi sửa, QG-3 1–7 đạt thiết kế, 8 Pending.
-- **Unchecked:** HG-1 cho đúng bản v0.5 và Tầng 4–6.
-- **Blocker:** Owner HG-1 cho v0.5; phê duyệt D-190 không thay chữ ký phim.
-- **Next action:** Trình 03 v0.5 cho Owner (TASK-022 đã rà đạt). Chỉ sau HG-1 mới mở Tầng 4; không gọi nguồn/asset Hybrid là đã sẵn sàng khi chưa kiểm.
+- **Last verified (2026-11-30):** Owner duyệt D-192 cập nhật toàn kênh. 01 v0.8 / 03 v0.6 Guided Discovery đã rà TASK-023, QG-1 PASS phạm vi sửa, QG-3 1–7 đạt thiết kế; nghiên cứu/Mechanism Modeling giữ làm cấu trúc nội bộ, không là trình tự kể.
+- **Unchecked:** HG-1 bản v0.6; Tầng 4–6.
+- **Blocker:** Owner HG-1 đúng bản; duyệt triết lý không thay chữ ký phim.
+- **Next action:** TASK-023 đã rà đạt; trình 03 v0.6; sau HG-1 mới triển khai Story Architecture theo Discovery Architecture, không sao chép câu hỏi Mechanism Modeling thành sequence.

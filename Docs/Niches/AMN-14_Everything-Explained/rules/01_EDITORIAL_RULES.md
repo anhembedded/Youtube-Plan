@@ -26,6 +26,16 @@
 - Tính đúng và an toàn là biên giới; không bịa mâu thuẫn, trải nghiệm chủ kênh hay tâm lý khán giả. Không trì hoãn chỉ dẫn an toàn để câu giờ, không biến người mới thành đối tượng chế nhạo. Không quota joke, meme, callback hay nhịp cắt. Mọi claim trong câu đùa vẫn phải đúng theo phạm vi nguồn.
 - KNOW có thể vui từ nhận ra điều quen; UNDERSTAND từ dự đoán và khám phá; APPLY từ giải quyết một tình huống cụ thể. Đây là lựa chọn, không phải ba công thức cứng. Persona chuẩn ở `03_STYLE_GUIDE.md` §2a.
 
+## 1b. Discovery-First Storytelling Philosophy (D-192)
+
+**Curiosity First, Understanding Follows.** ConMeoBietBoi là kỹ sư đồng hành khám phá, người xem được tham gia quan sát và suy luận, có cơ hội nhận ra trước lời kết luận. Niềm vui đến từ thế giới thú vị và cách cùng tìm hiểu nó; observational humor, dry humor và visual comedy phục vụ mạch khám phá theo §1a và rules/03 §2a.
+
+- **Knowledge Architecture:** hiểu biết nội bộ, mô hình cơ chế và bằng chứng. **Discovery Architecture:** hành trình khán giả tiếp cận, kiểm một cách giải thích, gặp giới hạn và thay đổi cách nhìn. Ghi trong các mục engine/progression sẵn có, không thêm mẫu hoặc engine thứ ba.
+- Ưu tiên quan sát/câu hỏi thực chất; câu trả lời có thể mở một câu hỏi tiếp theo có căn cứ. Không buộc mỗi chặng có cliffhanger, twist, joke hoặc đúng chu trình quan sát→suy luận→kiểm chứng. Mô hình có thể xuất hiện từng phần, không cần đợi đến cuối và không lặp để câu giờ.
+- Người dẫn đã nghiên cứu nhưng mời khán giả cùng kiểm tra lời giải; không diễn như mới phát hiện thật, không bịa thí nghiệm hoặc ký ức. Minh họa và tình huống dàn dựng không tự là bằng chứng.
+- KNOW – UNDERSTAND – APPLY xác định độ sâu, giá trị và phạm vi, không ấn định thứ tự kể. `[ED-07]` xác nhận đúng vấn đề thực dụng không đồng nghĩa công bố sơ đồ đáp án ngay đầu. APPLY có thể đưa chỉ dẫn cần thiết sớm rồi khám phá lý do.
+- Không cấm answer-first khi đó là cách phục vụ chủ đề tốt hơn; giải thích lựa chọn trong phần trade-off có sẵn. Không tạo bí ẩn giả, ép hook, trì hoãn thông tin an toàn hay che phản chứng.
+
 ## 2. Năm Trụ cột Nội dung (Content Pillars) & Giả thuyết Tỷ trọng
 
 > **Khóa loạt thử đầu ([D-157](../../../Decisions/D-157_open-amn14-everything-explained-discover.md), [Q-035](../../../README.md#5-open-question-register)):** Trong **10–20 video đầu**, kênh chỉ chạy **2 trụ cột mũi nhọn: `PIL-01` (Technology & Digital Systems) và `PIL-02` (Engineering & Physical World)** để giữ tín hiệu thuật toán và tận dụng chuyên môn kỹ sư nhúng + guitar của owner. Các trụ cột `PIL-03..PIL-05` giữ ở dạng mở rộng dài hạn sau khi có tệp khán giả ổn định. Tỷ trọng bên dưới là giả thuyết dài hạn toàn thương hiệu và sẽ điều chỉnh theo số đo giữ chân, CTR và năng lực sản xuất (`C3`).
@@ -102,6 +112,8 @@ Trước khi chuyển sang Tầng 5 (`WORKFLOW_05` viết lời kịch bản), T
 7. Điều gì **đã biết** và điều gì **chưa biết**?
 8. Có thể dùng **ví dụ hoặc hình ảnh ẩn dụ** nào để người mới hiểu đúng bản chất?
 
+Mô hình trên là tài liệu chuẩn bị để hiểu đúng, **không phải thứ tự lên hình bắt buộc**. Tầng 3 chọn hành trình khám phá; Tầng 4 chỉ triển khai sau HG-1 theo §1b.
+
 - **Hình thức mô hình khuyến khích:** System diagrams, Cause-effect diagrams, State machines, Process flows, Feedback loops, Physical models, Data visualizations.
 - **Quy tắc cổng cứng:** *Nếu người viết chưa hiểu cơ chế đủ để tự vẽ sơ đồ giải thích, chưa được phép chuyển sang viết kịch bản.*
 
@@ -116,5 +128,5 @@ Ngoài kiểm định ngữ điệu và độ dài câu (`check_narration.py`), 
   3. Phân biệt rạch ròi các hệ thống/cơ chế không dùng chung một quy luật (vd động cơ vs lốp vs phanh; xe xăng vs xe điện; mẫu này vs mẫu khác).
   4. Tự hoàn thành trọn vẹn lời hứa của tập đó (biết lấy thông tin chuẩn theo mẫu ở đâu, nên làm gì và tránh gì) — không giữ lại thông tin cốt lõi để ép xem tập sau.
 - **Với Chế độ A — Cấp 2 (`UNDERSTAND`) & Chế độ B (Cơ chế thuần):**
-  1. Giữ câu hỏi tò mò/nghịch lý trung tâm rõ ràng, mạch nhân quả trực quan mức lớp 9 không giảng bài học thuật, và trả lời trọn vẹn cơ chế đã hứa.
+  1. Giữ câu hỏi tò mò trung tâm rõ ràng (nghịch lý chỉ khi tự nhiên và có căn cứ), mạch nhân quả trực quan mức lớp 9 không giảng bài học thuật, và trả lời trọn vẹn cơ chế đã hứa.
   2. Có bài học nguyên lý hoặc cách quan sát thực tế đọng lại (`O4`, `AC5`).

@@ -1,10 +1,18 @@
-# 04 — Cấu trúc Chuyện kể (Story Architecture — Pilot 01 `Level 1 KNOW`)
+# 04_STORY_ARCHITECTURE — Hồ sơ chưa thực thi
 
 <!-- SCHEMA: STORY_ARCHITECTURE_V3 -->
-- **Video:** Xe máy mới mua: 3 điều cần biết trong những km đầu (`chay-ro-dai-xe-moi-2026` · **Pilot 01 — Cấp 1 `KNOW`**)
+- **Video:** Xe máy mới mua: Chạy những km đầu thế nào? (`chay-ro-dai-xe-moi-2026`)
 - **Định dạng:** Bản dài 16:9
-- **Ngách:** `AMN-14_Everything-Explained` (`ConMeoBietBoi` · `TOPIC-09`)
-- **Phiên bản:** `v0.4` *(Reset Draft — Chờ `03_DIRECTOR_BLUEPRINT.md` Cấp 1 qua `🔴 HG-1`; bản hỗn hợp `v0.3` cũ đã lưu trữ tại [archive/mixed-single-video-2026-11-26/](../archive/mixed-single-video-2026-11-26/long_04_STORY_ARCHITECTURE_v0.3.md))*
-- **Ngày lập:** 2026-11-27
-- **Cổng chất lượng:** `QG-4`
-- **Trạng thái:** 🟡 Draft *(chờ Tầng 3 `HG-1`)*
+- **Ngách:** AMN-14 · ConMeoBietBoi
+- **Ngôn ngữ:** Tiếng Việt
+- **Ngày cập nhật:** 2026-11-30
+- **Trạng thái:** Draft — chưa thực thi, chưa PASS cổng tương ứng.
+- **Phụ thuộc:** D-192; 01 v0.8 / long/03 v0.6 đã rà, HG-1 phim Pending. Chỉ mở công việc tầng sau khi đúng cổng trước đã đạt.
+- **Triết lý:** Discovery-first theo rules/01 §1b; Knowledge Architecture chuẩn bị nội bộ, không là thứ tự kể mặc định.
+
+## 1. Sequence Map
+Chưa lập. Chỉ sau HG-1 đúng biến thể/phiên bản mới triển khai trình tự đã duyệt. Câu trả lời có thể mở câu hỏi mới, nhưng không bắt mọi beat phải có loop hoặc chờ tới cuối để trả mô hình.
+## 2. Beat Sheet
+Chưa viết. Dùng tám trường hiện hành của WORKFLOW_04: Core Action/Psychological Function mô tả thay đổi nhận thức; Loop State chỉ khi hữu ích. Không sao chép 0+8 câu Mechanism Modeling thành sequence.
+## 3. Timing & QG-4
+Chưa phân bổ thời gian/VO/hold, chưa có PASS. Timing theo nội dung và read-through, không tỷ lệ late climax bắt buộc.

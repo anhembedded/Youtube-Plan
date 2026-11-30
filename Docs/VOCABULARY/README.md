@@ -32,6 +32,10 @@ Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa 
 | **Narrative Engine** | Động lực làm hành trình tiến triển, kết nối Knowledge Engine và Entertainment Engine; không chỉ là bảng phân loại kiến thức (D-190). |
 | **Edutainment** | Định vị AMN-14 kết hợp giá trị hiểu biết với trải nghiệm thưởng thức, giữ tiêu chuẩn bằng chứng (D-190). |
 
+| **Knowledge Architecture** | Cấu trúc kiến thức nội bộ dùng nghiên cứu/kiểm chứng; không mặc định là trình tự kể (D-192). |
+| **Discovery Architecture** | Thứ tự khán giả quan sát, suy luận, kiểm lời giải và thay đổi nhận thức trong hồ sơ hiện có; không phải engine/tầng/quy trình mới (D-192). |
+| **Guided Discovery** | Hướng kể AMN-14: kỹ sư dẫn người xem cùng kiểm lời giải, mô hình hình thành dần khi có ích; không giả thí nghiệm/phát hiện hoặc ép mọi tập theo một công thức (D-192). |
+
 ## 2. Thuật ngữ YouTube & Kiếm tiền (Monetization)
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |

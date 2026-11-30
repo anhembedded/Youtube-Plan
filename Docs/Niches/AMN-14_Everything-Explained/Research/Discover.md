@@ -1,5 +1,7 @@
 # Discover — AMN-14 Everything Explained / ConMeoBietBoi (epic theo dõi: EPIC-022)
 
+> Bản nghiên cứu/sổ nguồn giữ lịch sử dữ kiện, không phải nơi khóa bản sắc hiện hành. D-192 và [Channel/README](../Channel/README.md#ax) là chuẩn mới cho trải nghiệm. Không sửa nhận định/nguồn để hợp hướng kể.
+
 | Field | Value |
 | :--- | :--- |
 | Version | 0.2 (2026-11-26: hoàn tất Discover mỏng `DA-1..DA-10`, đo YouTube VN `SRC-479`, chốt `Q-035`) · 0.1 (2026-11-26: khởi tạo khung) |
