@@ -9,7 +9,7 @@
 **Size:** M — nhiều tệp mã, có thể nhiều vòng.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034C](EPIC-034C_environment-doctor.md) đến [EPIC-034J](EPIC-034J_guides-and-workflows.md); thiết kế [EPIC-034A](EPIC-034A_design-fast-inspection.md) (bản ghi `D-nnn` do A viết)
+**Depends on:** [EPIC-034C](EPIC-034C_environment-doctor.md) đến [EPIC-034J](EPIC-034J_guides-and-workflows.md); thiết kế [EPIC-034A](../completed/EPIC-034A_design-fast-inspection.md) (D-191 do A viết)
 
 ---
 
@@ -26,7 +26,7 @@ Quy tắc rà độc lập của `vidkit` (D-070). Bài học TASK-021 (2026-11-
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-nnn_vidkit-fast-inspection.md` | toàn bộ | Authoritative | bản sau EPIC-034B |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | toàn bộ | Authoritative | bản sau EPIC-034B |
 | Commit của C đến J | diff | Authoritative | khi C đến J xong |
 | `Docs/Decisions/D-070_vidkit-independent-review-cadence.md` | toàn bộ | Authoritative | `936f8664` |
 

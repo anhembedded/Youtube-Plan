@@ -1,6 +1,6 @@
 # EPIC-034A — Thiết kế bảy tính năng kiểm nhanh của `vidkit`, kèm danh sách thiết kế cũ phải sửa
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-11-30)
 **Task type:** Design
 **Reasoning demand:** High — bảy tính năng chạm vào mô hình cảnh, lint, tờ ảnh, âm thanh, môi trường và lịch dựng; phải nối vào thứ đã có thay vì làm bản thứ hai.
 **Readiness:** Ready — phạm vi do owner duyệt (SRC-530); đầu vào liệt kê đủ; không phụ thuộc task nào.
@@ -45,7 +45,7 @@ Ngày 2026-11-30, `video-frame <dự án> --at 12.5 40 --json` đã vẽ đượ
 | `Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_06_VISUAL_AND_SOUND.md`, `Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md` | các bước dùng `vidkit` | Reference | `936f8664` |
 
 ### 1.4 Scope
-- **In-scope:** một bản ghi `Docs/Decisions/D-nnn_vidkit-fast-inspection.md` (số kế tiếp trong `Docs/README.md` §4 lúc viết) có, cho từng tính năng: lệnh hay cờ, đầu vào, dạng JSON, lớp trừu tượng và lớp cài đặt, giá trị mới, giới hạn, mã lỗi, ca test; số `VK-nnn` mới trong `tools/vidkit/docs/SPEC.md`; câu hỏi `Q-nnn` cho mọi giá trị mới cần vào danh sách ngoại lệ `VK-49`; bảng "thiết kế cũ phải sửa" và chính các bản sửa đó (bản ghi quyết định có lịch sử sửa); hợp đồng đủ DoR cho C đến J.
+- **In-scope:** một bản ghi [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) có, cho từng tính năng: lệnh hay cờ, đầu vào, dạng JSON, lớp trừu tượng và lớp cài đặt, giá trị mới, giới hạn, mã lỗi, ca test; số `VK-nnn` mới trong `tools/vidkit/docs/SPEC.md`; câu hỏi `Q-nnn` cho mọi giá trị mới cần vào danh sách ngoại lệ `VK-49`; bảng "thiết kế cũ phải sửa" và chính các bản sửa đó (bản ghi quyết định có lịch sử sửa); hợp đồng đủ DoR cho C đến J.
 - **Out-of-scope:** viết mã (C đến I); sửa các hướng dẫn và quy trình dùng `vidkit` (J làm theo bảng của task này).
 - **Invariants to preserve:** khung JSON giản đồ 1 (D-179) chỉ được thêm khóa, không đổi khóa cũ; luật ngách mặc định tắt và mọi ngưỡng có nguồn hoặc là giả định `A-n` (D-076); ảnh vàng không đổi; tính năng mới không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng, lớp trừu tượng trong `contracts/`, cài đặt trong `impl/`, dữ liệu trong `models/`; không công cụ hay dịch vụ trả phí.
 
@@ -58,11 +58,11 @@ Ngày 2026-11-30, `video-frame <dự án> --at 12.5 40 --json` đã vẽ đượ
 | CR-4 | AI dùng được ngay | Kết quả trong khung D-179; mỗi lỗi có đường dẫn JSON và `fix` | PRB-1..5 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Bản ghi `D-nnn` thiết kế đủ bảy tính năng theo phạm vi ở §1.4, nêu thứ mỗi tính năng mở rộng (CR-1), có ngưỡng và ca test (CR-2, CR-3), dạng JSON (CR-4).
-- [ ] 2. Bảng "thiết kế cũ phải sửa": mỗi hàng một bản ghi quyết định, quy trình hay hướng dẫn bị đổi, mục bị đổi và lý do. Bản ghi quyết định cũ được sửa trong task này (có lịch sử sửa); hướng dẫn và quy trình giao cho J với câu cần thêm.
-- [ ] 3. Mọi giá trị mới cần vào danh sách ngoại lệ `VK-49` có câu hỏi `Q-nnn` cho owner trong `Docs/README.md` §5; task phụ thuộc giữ `Blocked` tới khi owner trả lời.
-- [ ] 4. C đến J có đủ DoR-1 đến DoR-7 và được đặt `Ready` (trừ task chờ `Q-nnn`); README và TRACKING của epic cập nhật.
-- [ ] 5. Số `VK-nnn` mới trong `tools/vidkit/docs/SPEC.md`, mỗi số trỏ về `D-nnn`.
+- [x] 1. Bản ghi D-191 thiết kế đủ bảy tính năng theo phạm vi ở §1.4, nêu thứ mỗi tính năng mở rộng (CR-1), có ngưỡng và ca test (CR-2, CR-3), dạng JSON (CR-4).
+- [x] 2. Bảng "thiết kế cũ phải sửa": mỗi hàng một bản ghi quyết định, quy trình hay hướng dẫn bị đổi, mục bị đổi và lý do. Bản ghi quyết định cũ được sửa trong task này (có lịch sử sửa); hướng dẫn và quy trình giao cho J với câu cần thêm.
+- [x] 3. Mọi giá trị mới cần vào danh sách ngoại lệ `VK-49` có câu hỏi `Q-nnn` cho owner trong `Docs/README.md` §5; task phụ thuộc giữ `Blocked` tới khi owner trả lời.
+- [x] 4. C đến J có đủ DoR-1 đến DoR-7 và được đặt `Ready` (trừ task chờ `Q-nnn`); README và TRACKING của epic cập nhật.
+- [x] 5. Số `VK-nnn` mới trong `tools/vidkit/docs/SPEC.md`, mỗi số trỏ về D-191.
 
 ## 4. Approach
 
@@ -81,10 +81,10 @@ Ngày 2026-11-30, `video-frame <dự án> --at 12.5 40 --json` đã vẽ đượ
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | Các tệp ở §1.3 | Đọc; ghi thứ đã có cho từng tính năng | Bảng "đã có / còn thiếu" trong `D-nnn` §1 |
-| 2 | `Docs/Decisions/D-nnn_vidkit-fast-inspection.md` | Viết từ `.agents/templates/decision.md`: phương án, lựa chọn, dạng JSON, lớp, ca test | Tiêu chí 1 |
+| 1 | Các tệp ở §1.3 | Đọc; ghi thứ đã có cho từng tính năng | Bảng "đã có / còn thiếu" trong D-191 §1 |
+| 2 | `Docs/Decisions/D-191_vidkit-fast-inspection.md` | Viết từ `.agents/templates/decision.md`: phương án, lựa chọn, dạng JSON, lớp, ca test | Tiêu chí 1 |
 | 3 | Bản ghi quyết định cũ, quy trình, hướng dẫn ở §1.3 | Lập bảng "thiết kế cũ phải sửa"; sửa bản ghi quyết định cũ | Tiêu chí 2 |
-| 4 | `Docs/README.md` §4, §5; `tools/vidkit/docs/SPEC.md` | Ghi `D-nnn`, `Q-nnn`, `VK-nnn` | Tiêu chí 3, 5 |
+| 4 | `Docs/README.md` §4, §5; `tools/vidkit/docs/SPEC.md` | Ghi D-191, `Q-nnn`, `VK-nnn` | Tiêu chí 3, 5 |
 | 5 | `incomplete/EPIC-034C..J` | Điền DoR, đặt `Ready` hoặc `Blocked` | Tiêu chí 4 |
 
 ### 4.3 Conditional handling and stop conditions
@@ -94,7 +94,7 @@ Ngày 2026-11-30, `video-frame <dự án> --at 12.5 40 --json` đã vẽ đượ
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Docs/Decisions/D-nnn_vidkit-fast-inspection.md` | Mới |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | Mới |
 | Bản ghi quyết định cũ bị ảnh hưởng | Sửa, có lịch sử sửa |
 | `Docs/README.md` §4, §5; `tools/vidkit/docs/SPEC.md` | Thêm hàng |
 | `Tasks/epics/EPIC-034_vidkit-fast-inspection/` | Hợp đồng C đến J, README, TRACKING |
@@ -102,10 +102,16 @@ Ngày 2026-11-30, `video-frame <dự án> --at 12.5 40 --json` đã vẽ đượ
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc `D-nnn` đối chiếu §4.1 và CR-1 đến CR-4 | Mỗi câu hỏi thiết kế có câu trả lời | Not done | Not done |
-| 2 | Đọc bảng "thiết kế cũ phải sửa"; `git diff` các bản ghi cũ | Mỗi hàng có bản sửa hoặc câu giao cho J | Not done | Not done |
-| 3 | `grep -n "Q-" Docs/README.md` | Có câu hỏi cho mỗi giá trị mới | Not done | Not done |
-| 4 | `python3 .github/scripts/check_docs.py` | Không lỗi DoR ở task `Ready` | Not done | Not done |
-| 5 | `grep -n "VK-1" tools/vidkit/docs/SPEC.md` | Số mới trỏ về `D-nnn` | Not done | Not done |
+| 1 | Đọc D-191 đối chiếu §4.1 và CR-1 đến CR-4 | Mỗi câu hỏi thiết kế có câu trả lời | 2026-11-30: [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §1 (đã có và còn thiếu), §2 (phương án), §3.1 đến §3.7, §3.10 | Pass |
+| 2 | Đọc bảng "thiết kế cũ phải sửa"; `git diff` các bản ghi cũ | Mỗi hàng có bản sửa hoặc câu giao cho J | 2026-11-30: D-191 §3.9 (12 hàng); [D-179](../../../../Docs/Decisions/D-179_vidkit-json-output-envelope.md) §4 ghi phần thêm khóa; hướng dẫn và quy trình giao EPIC-034J | Pass |
+| 3 | `grep -n "Q-" Docs/README.md` | Có câu hỏi cho mỗi giá trị mới | 2026-11-30: Q-045 trong `Docs/README.md` §5 (bảy lớp, D-191 §3.8); C, E, F, G, H, I đặt `Blocked` | Pass |
+| 4 | `python3 .github/scripts/check_docs.py` | Không lỗi DoR ở task `Ready` | 2026-11-30: C đến J đủ DoR; D và J `Ready`, sáu task `Blocked` vì Q-045; `check_docs.py` OK | Pass |
+| 5 | `grep -n "VK-1" tools/vidkit/docs/SPEC.md` | Số mới trỏ về D-191 | 2026-11-30: `VK-106` đến `VK-112` mốc `S`, mỗi hàng trỏ D-191 | Pass |
 
-- **Independent review:** Pending — EPIC-034B.
+- **Independent review:** Pending — [EPIC-034B](../incomplete/EPIC-034B_review-design.md) (task rà riêng, ngữ cảnh mới).
+
+## Notes (2026-11-30)
+- Thiết kế ở [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md). Đọc mã `main` `25e4c695`: hộp mực của lớp (`Layer.bounds`), hộp nhãn bản đồ, `Layer.protected_regions` (có trong hợp đồng, chưa ai cài), `GridSheetMaker`, `SoundMixer.mix`, `FfmpegMeter`, `RemotionMotionRenderer` đều đã có; thiết kế nối vào chúng, không thêm lệnh vẽ khung thứ hai.
+- Ngưỡng tương phản 4.5:1 (WCAG 2.2 SC 1.4.3) đọc từ kho nguồn `w3c/wcag` (SRC-531) vì trang w3.org chặn truy cập tự động; WCAG viết cho trang web, nên trong gói chỉ là điểm bắt đầu, luật mặc định tắt.
+- Vùng an toàn của Shorts không có số mặc định: không tìm thấy số chính thức; owner đo rồi ghi vào gói.
+- Bảy lớp dữ liệu mới cần owner duyệt (Q-045). D (dải khung, tờ ghép) và J (hướng dẫn) không cần, nên D làm được ngay sau rà B.

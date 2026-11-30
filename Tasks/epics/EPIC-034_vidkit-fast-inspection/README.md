@@ -1,11 +1,11 @@
 # EPIC-034 — Kiểm video nhanh bằng dữ liệu và tờ ghép, không cần dựng cả video
 
-- **Status:** 🔵 Backlog · 0/11 task.
+- **Status:** 🟡 In progress · 1/11 task (A xong; B rà thiết kế kế tiếp; chờ owner trả lời Q-045).
 - **Origin:** Owner, 2026-11-30: hỏi `video-frame` có xuất được một khung hay một dải khung từ JSON để kiểm nhanh không; hỏi một AI dùng `vidkit` mong có tính năng gì; rồi *"Ok, viết Epic triển khai 7 ý đó"*, kèm yêu cầu các hướng dẫn dùng `vidkit` phải biết các tính năng mới, và khi thiết kế, phần thiết kế cũ nào phải đổi vì tính năng mới thì sửa luôn ([SRC-530](../../../Docs/README.md#7-source-register)).
 - **North star:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) (bộ công cụ trong repo), khung JSON chung [D-179](../../../Docs/Decisions/D-179_vidkit-json-output-envelope.md), cổng storyboard [D-119](../../../Docs/Decisions/D-119_vidkit-storyboard-preview-gate-before-full-render.md).
-- **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi bảy tính năng (SRC-530) · Discover: bỏ, mọi dữ kiện nằm trong mã `tools/vidkit` và số đo 2026-11-30 ở mục 2 · De-risk: bỏ, hai giả định rủi ro (lint bắt nhầm, ước lượng thời gian lệch) được đo trong chính task F và I · Decisions: một bản ghi `D-nnn` do [EPIC-034A](incomplete/EPIC-034A_design-fast-inspection.md) viết.
+- **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi bảy tính năng (SRC-530) · Discover: bỏ, mọi dữ kiện nằm trong mã `tools/vidkit` và số đo 2026-11-30 ở mục 2 · De-risk: bỏ, hai giả định rủi ro (lint bắt nhầm, ước lượng thời gian lệch) được đo trong chính task F và I · Decisions: [D-191](../../../Docs/Decisions/D-191_vidkit-fast-inspection.md), do [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) viết.
 - **Tracking:** [TRACKING.md](TRACKING.md)
-- **Decisions:** chưa có; EPIC-034A viết thiết kế và danh sách thiết kế cũ phải sửa.
+- **Decisions:** [D-191](../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) — `video-frame` thêm chọn giây, tờ ghép, `--info`, `--compare`; bốn luật lint; `video-sound`, `video-doctor`; ước lượng thời gian (`VK-106` đến `VK-112`). Câu hỏi [Q-045](../../../Docs/README.md#5-open-question-register): bảy lớp dữ liệu mới.
 - **Dependencies:** dùng khung `--json` của [EPIC-030](../EPIC-030_vidkit-json-output/README.md), tờ lưới `GridSheetMaker` của `video-review`, `video-storyboard` của [EPIC-031](../EPIC-031_vidkit-storyboard-without-voice/README.md), luật `LINT-OVERLAP` hiện có, `video-bench` (`VK-79`) và `video-pacing` (`VK-65`).
 
 ---
@@ -38,24 +38,24 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-034A](incomplete/EPIC-034A_design-fast-inspection.md) | Thiết kế bảy tính năng; liệt kê và sửa thiết kế cũ bị ảnh hưởng (`Design` · Reasoning: `High`) | None | 🟡 | 🔵 Backlog (`Ready`) |
-| [EPIC-034B](incomplete/EPIC-034B_review-design.md) | Rà độc lập thiết kế A (`Review` · Reasoning: `High`) | A | 🟡 | 🔵 Backlog (`Draft`) |
-| [EPIC-034E](incomplete/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu (tính năng 1) (`Execution` · Reasoning: `Medium`) | B | 🟡 | 🔵 Backlog (`Draft`) |
-| [EPIC-034F](incomplete/EPIC-034F_layout-lint.md) | Lint bố cục: hình chính, vùng an toàn, tương phản, phông (tính năng 2) (`Execution` · Reasoning: `High`) | E | 🟡 | 🔵 Backlog (`Draft`) |
-| [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ theo cảnh (tính năng 5) (`Execution` · Reasoning: `Medium`) | B | 🟡 | 🔵 Backlog (`Draft`) |
-| [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Báo trước thời gian dựng (tính năng 7) (`Execution` · Reasoning: `Medium`) | B | 🟡 | 🔵 Backlog (`Draft`) |
+| [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) | Thiết kế bảy tính năng; liệt kê và sửa thiết kế cũ bị ảnh hưởng (`Design` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-11-30) |
+| [EPIC-034B](incomplete/EPIC-034B_review-design.md) | Rà độc lập thiết kế A (`Review` · Reasoning: `High`) | A | 🟡 | 🔵 Backlog (`Ready`) |
+| [EPIC-034E](incomplete/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu (tính năng 1) (`Execution` · Reasoning: `Medium`) | B | 🟡 | 🔵 Backlog (`Blocked`, Q-045) |
+| [EPIC-034F](incomplete/EPIC-034F_layout-lint.md) | Lint bố cục: hình chính, vùng an toàn, tương phản, phông (tính năng 2) (`Execution` · Reasoning: `High`) | E | 🟡 | 🔵 Backlog (`Blocked`, Q-045) |
+| [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ theo cảnh (tính năng 5) (`Execution` · Reasoning: `Medium`) | B | 🟡 | 🔵 Backlog (`Blocked`, Q-045) |
+| [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Báo trước thời gian dựng (tính năng 7) (`Execution` · Reasoning: `Medium`) | B | 🟡 | 🔵 Backlog (`Blocked`, Q-045) |
 | [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập mã và hướng dẫn C đến J (`Review` · Reasoning: `Medium`) | C to J | 🟡 | 🔵 Backlog (`Draft`) |
-| [EPIC-034D](incomplete/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, gọi theo cảnh, thu nhỏ, tờ ghép, dải chuyển động (tính năng 3) (`Execution` · Reasoning: `Medium`) | B | 🟢 | 🔵 Backlog (`Draft`) |
-| [EPIC-034G](incomplete/EPIC-034G_compare-before-after.md) | So trước và sau (tính năng 4) (`Execution` · Reasoning: `Low`) | D | 🟢 | 🔵 Backlog (`Draft`) |
-| [EPIC-034C](incomplete/EPIC-034C_environment-doctor.md) | Kiểm môi trường; `video-check` báo thiếu phụ thuộc (tính năng 6) (`Execution` · Reasoning: `Low`) | B | 🟢 | 🔵 Backlog (`Draft`) |
-| [EPIC-034J](incomplete/EPIC-034J_guides-and-workflows.md) | Đưa tính năng vào các hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | C to I | 🟢 | 🔵 Backlog (`Draft`) |
+| [EPIC-034D](incomplete/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, gọi theo cảnh, thu nhỏ, tờ ghép, dải chuyển động (tính năng 3) (`Execution` · Reasoning: `Medium`) | B | 🟢 | 🔵 Backlog (`Ready`) |
+| [EPIC-034G](incomplete/EPIC-034G_compare-before-after.md) | So trước và sau (tính năng 4) (`Execution` · Reasoning: `Low`) | D, E | 🟢 | 🔵 Backlog (`Blocked`, Q-045) |
+| [EPIC-034C](incomplete/EPIC-034C_environment-doctor.md) | Kiểm môi trường; `video-check` báo thiếu phụ thuộc (tính năng 6) (`Execution` · Reasoning: `Low`) | B | 🟢 | 🔵 Backlog (`Blocked`, Q-045) |
+| [EPIC-034J](incomplete/EPIC-034J_guides-and-workflows.md) | Đưa tính năng vào các hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | C to I | 🟢 | 🔵 Backlog (`Ready`) |
 
 Sau B, các task C, D, E, H, I làm song song được: mỗi task một nhóm tệp riêng.
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Thiết kế | Bản ghi `D-nnn` đạt rà độc lập; giá trị mới cần owner duyệt đã có câu hỏi `Q-nnn` và câu trả lời; các task C đến J được đặt `Ready` | Biên bản B; DoR của từng task |
+| Thiết kế | D-191 đạt rà độc lập; giá trị mới cần owner duyệt đã có câu hỏi `Q-nnn` và câu trả lời; các task C đến J được đặt `Ready` | Biên bản B; DoR của từng task |
 | Triển khai | Bảy tính năng chạy được trên một dự án dọc và một dự án ngang thật; ảnh vàng không đổi; USAGE và hướng dẫn `use-vidkit` có từng lệnh | Test và số đo trong mục 6 của C đến I |
 | Đưa vào quy trình | Mỗi hướng dẫn dùng `vidkit` nêu tính năng ở đúng bước của nó | Mục 6 của J |
 | Rà | K không còn lỗi chặn | Biên bản K |
@@ -64,4 +64,5 @@ Sau B, các task C, D, E, H, I làm song song được: mỗi task một nhóm t
 Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây 20 thấy lúc đo); nhận diện giọng nói hay nghe thay người (`VO-1` vẫn là việc của người, D-186); lệnh tự sửa `scenes.json`; thay cổng duyệt của owner (D-119); dịch vụ hay công cụ trả phí.
 
 ## Notes (newest first)
+- **2026-11-30** — EPIC-034A xong: thiết kế [D-191](../../../Docs/Decisions/D-191_vidkit-fast-inspection.md), ghi phần thêm khóa ở D-179 §4, `VK-106` đến `VK-112` (mốc `S`), câu hỏi Q-045. D và J `Ready`; C, E, F, G, H, I `Blocked` tới khi owner trả lời Q-045.
 - **2026-11-30** — Lập epic. Số đo ban đầu: test unit 334, module 750, integration 59 đều đạt; `video-frame` 3 khung trên dự án mẫu mất 1,2 giây, 2 khung trên `VP-021_en` mất 3,7 giây; `VP-022_en` hỏng trong một worktree không có `node_modules` của Remotion.

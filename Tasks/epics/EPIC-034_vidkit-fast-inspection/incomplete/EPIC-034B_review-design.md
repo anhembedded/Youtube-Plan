@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Review
 **Reasoning demand:** High — rà bảy tính năng và các thiết kế cũ bị sửa, trong ngữ cảnh mới, chỉ đọc.
-**Readiness:** Draft — chờ EPIC-034A xong.
+**Readiness:** Ready — D-191 đã viết (EPIC-034A).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — thiết kế lọt lỗi chặn vào các task mã chạy song song.
 **Size:** M — một bản ghi lớn, có thể nhiều vòng.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034A](EPIC-034A_design-fast-inspection.md)
+**Depends on:** [EPIC-034A](../completed/EPIC-034A_design-fast-inspection.md)
 
 ---
 
@@ -26,8 +26,8 @@ Quy tắc rà độc lập của `vidkit` (D-070): người rà không phải ng
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-nnn_vidkit-fast-inspection.md` | toàn bộ | Authoritative | bản của A |
-| [EPIC-034A](EPIC-034A_design-fast-inspection.md) | §2 CR-1 đến CR-4, §3 | Authoritative | bản của A |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | toàn bộ | Authoritative | bản của A |
+| [EPIC-034A](../completed/EPIC-034A_design-fast-inspection.md) | §2 CR-1 đến CR-4, §3 | Authoritative | bản của A |
 | `Docs/Decisions/D-070_vidkit-independent-review-cadence.md` | toàn bộ | Authoritative | `936f8664` |
 
 ### 1.4 Scope

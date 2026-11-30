@@ -1,7 +1,7 @@
 # EPIC-034 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🔵 Backlog
+- **Status:** 🟡 In progress
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-Ngày dự kiến, chưa ai bắt đầu; các bar dời khi task bắt đầu hay xong.
+A xong 2026-11-30; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
 
 ```mermaid
 gantt
@@ -19,12 +19,12 @@ gantt
     todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
 
     section Phases
-    Thiet ke va ra thiet ke                 :s1, 2026-12-01, 3d
+    Thiet ke va ra thiet ke                 :active, s1, 2026-11-30, 2d
     Trien khai                              :s2, after s1, 4d
     Dua vao huong dan va ra                 :s3, after s2, 2d
 
     section Design
-    EPIC-034A Thiet ke bay tinh nang        :a, 2026-12-01, 2d
+    EPIC-034A Thiet ke bay tinh nang        :done, a, 2026-11-30, 1d
     EPIC-034B Ra thiet ke                   :b, after a, 1d
 
     section Work
@@ -32,7 +32,7 @@ gantt
     EPIC-034D Dai khung va to ghep          :d, after b, 2d
     EPIC-034E Doc khung bang du lieu        :e, after b, 2d
     EPIC-034F Lint bo cuc                   :f, after e, 2d
-    EPIC-034G So truoc va sau               :g, after d, 1d
+    EPIC-034G So truoc va sau               :g, after d e, 1d
     EPIC-034H Am thanh thanh bang chu       :h, after b, 2d
     EPIC-034I Uoc luong thoi gian dung      :i, after b, 2d
     EPIC-034J Huong dan va quy trinh        :j, after f g h i c, 1d
@@ -46,7 +46,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-034A](incomplete/EPIC-034A_design-fast-inspection.md) | Thiết kế bảy tính năng | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) | Thiết kế bảy tính năng | `main` / không PR | 🟡 | ✅ Done | 2026-11-30 |
 | [EPIC-034B](incomplete/EPIC-034B_review-design.md) | Rà thiết kế | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034E](incomplete/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034F](incomplete/EPIC-034F_layout-lint.md) | Lint bố cục | `main` / không PR | 🟡 | 🔵 Backlog | — |
@@ -65,6 +65,7 @@ gantt
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
 | 2026-11-30 | Scaffold | Owner duyệt phạm vi bảy tính năng (SRC-530); lập epic, 11 task; thiết kế để ở task A. |
+| 2026-11-30 | EPIC-034A | Xong: D-191, sửa D-179 §4, `VK-106` đến `VK-112`, Q-045; D và J `Ready`, sáu task `Blocked` vì Q-045. |
 
 ---
 
@@ -72,5 +73,5 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Thiết kế `D-nnn` đạt rà (A, B) | C đến J | Planner | Open |
-| Owner duyệt giá trị mới vào danh sách ngoại lệ `VK-49` (nếu A cần) | Task dùng giá trị đó | Owner | Open |
+| D-191 đạt rà (B) | C đến J | Planner | Open |
+| Owner trả lời Q-045 (bảy lớp dữ liệu vào danh sách ngoại lệ `VK-49`) | C, E, F, G, H, I | Owner | Open |

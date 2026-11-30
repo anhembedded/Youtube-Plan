@@ -2,14 +2,14 @@
 
 **Status:** 🔵 Backlog
 **Task type:** Execution
-**Reasoning demand:** Low — vẽ cùng các giây từ hai tệp cảnh và đo khác nhau.
-**Readiness:** Draft — chờ thiết kế và EPIC-034D.
+**Reasoning demand:** Low — vẽ cùng giây từ hai tệp cảnh và đo khác nhau.
+**Readiness:** Blocked — cần khóa `frames` (`FrameInfo`) của EPIC-034E (Q-045) và tờ của EPIC-034D; hợp đồng đủ DoR.
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
-**Risk:** 🟢 — chỉ đọc hai tệp cảnh, dùng tờ ghép của D.
+**Risk:** 🟢 — chỉ đọc hai tệp cảnh.
 **Size:** S — một cờ, một tờ hai cột.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034D](EPIC-034D_frame-ranges-and-sheets.md); thiết kế [EPIC-034A](EPIC-034A_design-fast-inspection.md) (bản ghi `D-nnn` do A viết)
+**Depends on:** [EPIC-034D](EPIC-034D_frame-ranges-and-sheets.md), [EPIC-034E](EPIC-034E_frame-inspect-data.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.4
 
 ---
 
@@ -21,54 +21,62 @@
 ### 1.2 Core problems
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
-| PRB-1 | Không biết ngay một lần sửa có trúng ý và có làm hỏng chỗ khác không | Không có tờ đặt hai bản cạnh nhau kèm số đo | EPIC-034 §2 |
+| PRB-1 | Không biết ngay một lần sửa có trúng ý và có làm hỏng chỗ khác không | D-191 §1, hàng của tính năng | EPIC-034 §2 |
 
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-nnn_vidkit-fast-inspection.md` | mục của tính năng này | Authoritative | bản sau EPIC-034B |
-| `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `936f8664` |
-| `tools/vidkit/vidkit/project/impl/video_frame_cli.py` | `--scenes` | Reference | `936f8664` |
-| `Docs/Decisions/D-180_vidkit-storyboard-with-estimated-timing.md` | §3.3 | Reference | `936f8664` |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.4, §3.8, §3.9, §3.10 | Authoritative | 2026-11-30 |
+| `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `25e4c695` |
+| `tools/vidkit/vidkit/project/impl/video_frame_cli.py` | `--scenes`, cờ của EPIC-034D và EPIC-034E | Reference | `25e4c695` |
+| `tools/vidkit/vidkit/qa/impl/grid_sheet_maker.py` | `GridSheetMaker.tile` (EPIC-034D) | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** cờ so sánh theo thiết kế; tờ hai cột; số đo khác nhau từng khung; test; USAGE và hướng dẫn `use-vidkit`.
-- **Out-of-scope:** tự quyết bản nào tốt hơn.
-- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng trong `contracts/`, cài đặt trong `impl/`, dữ liệu trong `models/`, nhập qua gốc mô-đun; giá trị mới chỉ dùng sau khi owner duyệt `Q-nnn` của EPIC-034A; test đủ bốn mức (unit, module, integration, regression); ảnh vàng không đổi; khung `--json` giản đồ 1 (D-179) chỉ thêm khóa; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; lệnh hay cờ mới được ghi vào `tools/vidkit/docs/USAGE.md` §2 và hướng dẫn `.agents/skills/use-vidkit/SKILL.md` trong cùng commit.
+- **In-scope:** `--compare` ở `video-frame`; phép đo khác nhau ở `project/impl/frame_diff.py` (lớp trừu tượng `FrameDiff` ở `project/contracts`); tờ hai cột; `frames[].diff`; test; tài liệu.
+- **Out-of-scope:** lấy bản cũ từ Git trong lệnh; quyết bản nào tốt hơn.
+- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 
 ## 2. Evaluation criteria
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
-| CR-1 | Một lệnh | Ra một tờ hai cột và số đo khác nhau từng khung trong JSON | PRB-1 |
+| CR-1 | Một lệnh | Ra một tờ hai cột và `diff` từng khung | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Một lệnh vẽ cùng các giây từ bản cũ và bản mới ra tờ hai cột, có số đo khác nhau từng khung trong khung JSON (CR-1).
-- [ ] 2. Hai tệp cảnh giống nhau cho số đo bằng 0; test có ca đó.
-- [ ] 3. Lệnh hay cờ mới có hàng trong `tools/vidkit/docs/USAGE.md` §2 và được nêu trong hướng dẫn `.agents/skills/use-vidkit/SKILL.md`, cùng commit với mã.
+- [ ] 1. `video-frame --compare` ra tờ hai cột và `frames[].diff` theo D-191 §3.4 (CR-1).
+- [ ] 2. Hai tệp giống nhau cho `mean` 0 và `changed` 0; test có ca đó.
+- [ ] 3. SPEC `VK-109` mốc `B`; USAGE §2 (kèm cách lấy bản cũ bằng Git) và hướng dẫn `use-vidkit` bước 7, cùng commit với mã.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** chưa khóa; EPIC-034A chọn phương án và điền mục này, §4.2 và §4.3 trước khi đặt `Ready`.
-- **Rationale:** thiết kế trước, rồi mới viết mã (EPIC-034 §1).
-- **Decision / authority reference:** SRC-530; `D-nnn` của EPIC-034A.
+- **Locked option / approach:** D-191 §3.4: `--compare <tệp cảnh cũ>`, tờ `cũ | mới`, `mean` và `changed` (ngưỡng 8 mức).
+- **Rationale:** mở rộng thứ đã có, không làm bản thứ hai (D-191 §2, CR-1 của EPIC-034A).
+- **Decision / authority reference:** [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.4; SRC-530.
 
 ### 4.2 Execution plan
-EPIC-034A điền khi khóa thiết kế.
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | `project/contracts/`, `project/impl/frame_diff.py` | `FrameDiff.measure(a, b) -> (mean, changed)` | Hai ảnh giống nhau cho 0 |
+| 2 | `video_frame_cli.py` | Dựng hai bản (bản cũ thay `scenes` như `--scenes`), vẽ cùng giây, ghép tờ hai cột (nhãn `12.5s Δ3.2`), ghi `diff` vào `frames` | Tờ và JSON |
+| 3 | Test | Giống nhau cho 0; đổi một hộp camera chỉ đổi giây của cảnh đó; `--compare` cùng `--scenes` là lỗi | Ca của D-191 §3.10 |
+| 4 | `tools/vidkit/docs/SPEC.md` hàng `VK-109`; `tools/vidkit/docs/USAGE.md` §2 (và §6 nếu có mã mới); `.agents/skills/use-vidkit/SKILL.md` | Đổi mốc `S` thành `B`; thêm hàng lệnh; một câu trong hướng dẫn ở bước dùng tính năng | Tài liệu khớp mã |
+| 5 | Thuật ngữ mới | Thêm vào `Docs/VOCABULARY/README.md` §4 | Quy tắc mã §8 |
+| 6 | Toàn bộ | Chạy `cd tools/vidkit && python run_tests.py` và `python .github/scripts/check_docs.py`; chạy lệnh trên dự án thật, ghi số đo vào Notes | Bốn mức đạt; guard OK |
 
 ### 4.3 Conditional handling and stop conditions
-EPIC-034A điền khi khóa thiết kế.
+- **Conditional handling:** tệp vượt 400 dòng thì tách theo việc sang tệp mới cùng thư mục `impl/`; mọi lệch khác là stop condition.
+- **Stop conditions:** Dựng hai bản cùng lúc vượt bộ nhớ trên dự án thật (dừng, báo Planner). Thêm: một lớp dữ liệu chưa có trong `DATA_ALLOWLIST`; một test cũ phải đổi kết quả ngoài phạm vi; ảnh vàng đổi.
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `tools/vidkit/` (mã, test, USAGE), `.agents/skills/use-vidkit/SKILL.md` | Cờ mới, tài liệu |
+| Các tệp ở §1.4 In-scope | Mã, test, tài liệu |
 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Do EPIC-034A điền lệnh kiểm | Tiêu chí 1 đạt | Not done | Not done |
-| 2 | Do EPIC-034A điền lệnh kiểm | Tiêu chí 2 đạt | Not done | Not done |
-| 3 | Do EPIC-034A điền lệnh kiểm | Tiêu chí 3 đạt | Not done | Not done |
+| 1 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --scene SC-1 --compare <bản cũ> --json` | Tờ hai cột; `diff` có số | Not done | Not done |
+| 2 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
+| 3 | `grep -n "\-\-compare" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
 
 - **Independent review:** Pending — EPIC-034K.

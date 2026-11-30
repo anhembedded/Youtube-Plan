@@ -2,73 +2,83 @@
 
 **Status:** 🔵 Backlog
 **Task type:** Execution
-**Reasoning demand:** Medium — ước lượng từ số đo tốc độ và kiểm sai số trên dự án thật.
-**Readiness:** Draft — chờ thiết kế (EPIC-034A, EPIC-034B).
+**Reasoning demand:** Medium — ước lượng từ lịch sử và lần vẽ thử, đo sai số trên dự án thật.
+**Readiness:** Blocked — chờ owner trả lời Q-045 (`RunEstimate`); hợp đồng đủ DoR.
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
-**Risk:** 🟡 — ước lượng lệch nhiều làm người dùng chọn sai mức chất lượng.
-**Size:** M — ước lượng, in ra, đo sai số.
+**Risk:** 🟡 — ước lượng lệch nhiều làm chọn sai mức chất lượng.
+**Size:** M — sổ thời gian, ước lượng, đo.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); thiết kế [EPIC-034A](EPIC-034A_design-fast-inspection.md) (bản ghi `D-nnn` do A viết)
+**Depends on:** [EPIC-034B](EPIC-034B_review-design.md); Q-045; thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
 
 ---
 
 ## 1. Context and problem
 
 ### 1.1 Context
-`video-build` không cho biết trước sẽ chạy bao lâu ở `preview`, `sample` hay `final`. `video-bench` (`VK-79`) đã đo được mili giây mỗi khung.
+`video-build` không cho biết trước sẽ chạy bao lâu ở `preview`, `sample` hay `final`; chỉ in thời gian từng pha sau khi chạy.
 
 ### 1.2 Core problems
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
-| PRB-1 | Không biết trước lệnh dựng chạy bao lâu | Không có ước lượng; chỉ biết sau khi chạy | EPIC-034 §2 |
+| PRB-1 | Không biết trước lệnh dựng chạy bao lâu | D-191 §1, hàng của tính năng | EPIC-034 §2 |
 
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `Docs/Decisions/D-nnn_vidkit-fast-inspection.md` | mục của tính năng này | Authoritative | bản sau EPIC-034B |
-| `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `936f8664` |
-| `tools/vidkit/vidkit/project/impl/video_bench_cli.py` | đo mili giây mỗi khung | Reference | `936f8664` |
-| `tools/vidkit/vidkit/project/impl/video_build_cli.py` | luồng dựng | Reference | `936f8664` |
+| `Docs/Decisions/D-191_vidkit-fast-inspection.md` | §3.7, §3.8, §3.9, §3.10 | Authoritative | 2026-11-30 |
+| `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `25e4c695` |
+| `tools/vidkit/vidkit/project/impl/video_build_cli.py` | `StandardBuildCommand.run`, `_deliver`, dòng `phase ...` | Reference | `25e4c695` |
+| `tools/vidkit/vidkit/project/impl/video_make_cli.py` | bước dựng | Reference | `25e4c695` |
+| `tools/vidkit/vidkit/render/contracts/stopwatch.py` | `Stopwatch` | Reference | `25e4c695` |
 
 ### 1.4 Scope
-- **In-scope:** ước lượng theo thiết kế; in trước khi dựng và trong khung JSON; đo sai số; USAGE và hướng dẫn `use-vidkit`.
+- **In-scope:** `project/contracts/` (`RunEstimator`, `RunHistory`), `project/impl/` (ước lượng, sổ `build/run-times.jsonl`); `RunEstimate`; `--estimate-only` ở `video-build` và `video-make`; khóa `estimate`; test; tài liệu.
 - **Out-of-scope:** làm dựng nhanh hơn.
-- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng trong `contracts/`, cài đặt trong `impl/`, dữ liệu trong `models/`, nhập qua gốc mô-đun; giá trị mới chỉ dùng sau khi owner duyệt `Q-nnn` của EPIC-034A; test đủ bốn mức (unit, module, integration, regression); ảnh vàng không đổi; khung `--json` giản đồ 1 (D-179) chỉ thêm khóa; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; lệnh hay cờ mới được ghi vào `tools/vidkit/docs/USAGE.md` §2 và hướng dẫn `.agents/skills/use-vidkit/SKILL.md` trong cùng commit.
+- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng (test kiến trúc); lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, lớp dữ liệu đông cứng trong `models/`, nhập giữa mô-đun qua gốc mô-đun; chỉ `project` được nối lớp cài đặt; không `print` ngoài `project`; mỗi lớp và hàm công khai có docstring kèm ví dụ chạy được; tên và chú thích mã bằng tiếng Anh; lớp dữ liệu mới chỉ dùng khi đã có trong danh sách ngoại lệ `VK-49` (`DATA_ALLOWLIST` của `tests/module/architecture/test_classes.py`, owner duyệt Q-045); test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; ảnh vàng không đổi; khung `--json` giản đồ 1 chỉ thêm khóa (D-179); không có cờ mới thì chữ, tệp ra và mã thoát giữ nguyên; không ghi vào đầu vào của dự án, `build-manifest.json` hay bản rà soát; không thêm gói bên thứ ba; số của kênh chỉ đến từ gói ngách hay hồ sơ (D-076).
 
 ## 2. Evaluation criteria
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
-| CR-1 | Đủ chính xác để chọn mức chất lượng | Sai số trong ngưỡng của thiết kế trên hai dự án thật, mỗi dự án hai mức chất lượng | PRB-1 |
+| CR-1 | Đủ chính xác để chọn mức chất lượng | `history` sai số dưới 30% trên hai dự án, hai mức chất lượng | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Lệnh dựng in ước lượng trước khi chạy, trong chữ và trong khung JSON (CR-1).
-- [ ] 2. Ước lượng và thời gian thật của hai dự án, mỗi dự án hai mức chất lượng, ghi trong Notes; sai số trong ngưỡng.
-- [ ] 3. Lệnh hay cờ mới có hàng trong `tools/vidkit/docs/USAGE.md` §2 và được nêu trong hướng dẫn `.agents/skills/use-vidkit/SKILL.md`, cùng commit với mã.
+- [ ] 1. `video-build` và `video-make` in ước lượng và ghi khóa `estimate`; `--estimate-only` không ghi tệp nào (CR-1).
+- [ ] 2. Bảng ước lượng và thời gian thật (hai dự án, hai mức) trong Notes; `history` dưới 30%.
+- [ ] 3. SPEC `VK-112` mốc `B`; USAGE §2 và hướng dẫn `use-vidkit` có cờ, cùng commit với mã.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** chưa khóa; EPIC-034A chọn phương án và điền mục này, §4.2 và §4.3 trước khi đặt `Ready`.
-- **Rationale:** thiết kế trước, rồi mới viết mã (EPIC-034 §1).
-- **Decision / authority reference:** SRC-530; `D-nnn` của EPIC-034A.
+- **Locked option / approach:** D-191 §3.7: sổ `build/run-times.jsonl`; `history` nhân tỉ lệ khung và tiến trình; `sample` vẽ thử 3 khung; `--estimate-only`.
+- **Rationale:** mở rộng thứ đã có, không làm bản thứ hai (D-191 §2, CR-1 của EPIC-034A).
+- **Decision / authority reference:** [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7; SRC-530.
 
 ### 4.2 Execution plan
-EPIC-034A điền khi khóa thiết kế.
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | `project/contracts/`, `project/impl/` | `RunHistory` (đọc, thêm dòng), `RunEstimator` (`history`, `sample`) | Hai cách ước lượng |
+| 2 | `video_build_cli.py`, `video_make_cli.py` | In ước lượng trước pha vẽ; ghi khóa `estimate`; ghi sổ khi dựng xong; `--estimate-only` thoát 0 không ghi gì | Ước lượng hiện ra |
+| 3 | Test | Lịch sử giả cho đúng phép nhân; `--estimate-only` không ghi tệp; khung JSON | Ca của D-191 §3.10 |
+| 4 | Dự án thật | Hai dự án, mỗi dự án hai mức chất lượng: ước lượng và thời gian thật | Bảng sai số trong Notes |
+| 5 | `tools/vidkit/docs/SPEC.md` hàng `VK-112`; `tools/vidkit/docs/USAGE.md` §2 (và §6 nếu có mã mới); `.agents/skills/use-vidkit/SKILL.md` | Đổi mốc `S` thành `B`; thêm hàng lệnh; một câu trong hướng dẫn ở bước dùng tính năng | Tài liệu khớp mã |
+| 6 | Thuật ngữ mới | Thêm vào `Docs/VOCABULARY/README.md` §4 | Quy tắc mã §8 |
+| 7 | Toàn bộ | Chạy `cd tools/vidkit && python run_tests.py` và `python .github/scripts/check_docs.py`; chạy lệnh trên dự án thật, ghi số đo vào Notes | Bốn mức đạt; guard OK |
 
 ### 4.3 Conditional handling and stop conditions
-EPIC-034A điền khi khóa thiết kế.
+- **Conditional handling:** tệp vượt 400 dòng thì tách theo việc sang tệp mới cùng thư mục `impl/`; mọi lệch khác là stop condition.
+- **Stop conditions:** Sai số `history` trên dự án thật vượt 30% ở cả hai dự án (dừng, báo Planner xem lại cách ước lượng). Thêm: một lớp dữ liệu chưa có trong `DATA_ALLOWLIST`; một test cũ phải đổi kết quả ngoài phạm vi; ảnh vàng đổi.
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `tools/vidkit/` (mã, test, USAGE), `.agents/skills/use-vidkit/SKILL.md` | Ước lượng, tài liệu |
+| Các tệp ở §1.4 In-scope | Mã, test, tài liệu |
 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Do EPIC-034A điền lệnh kiểm | Tiêu chí 1 đạt | Not done | Not done |
-| 2 | Do EPIC-034A điền lệnh kiểm | Tiêu chí 2 đạt | Not done | Not done |
-| 3 | Do EPIC-034A điền lệnh kiểm | Tiêu chí 3 đạt | Not done | Not done |
+| 1 | `cd tools/vidkit && python -m vidkit video-build <dự án mẫu> --estimate-only --json` | Khóa `estimate`; không tệp mới trong `build/` | Not done | Not done |
+| 2 | `cd tools/vidkit && python run_tests.py`; dựng hai dự án thật | Bốn mức đạt; bảng sai số | Not done | Not done |
+| 3 | `grep -n "estimate-only" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
 
 - **Independent review:** Pending — EPIC-034K.
