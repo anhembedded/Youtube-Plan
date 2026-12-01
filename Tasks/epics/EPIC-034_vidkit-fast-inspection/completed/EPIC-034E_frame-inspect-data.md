@@ -1,6 +1,6 @@
 # EPIC-034E — Đọc khung bằng dữ liệu: cảnh, beat, lớp, hộp, chữ, phụ đề ở một giây
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-01)
 **Task type:** Execution
 **Reasoning demand:** Medium — gom dữ liệu từ bộ dựng cảnh, ghi gốc JSON của lớp.
 **Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034D (một chuỗi).
@@ -84,8 +84,23 @@ Muốn biết ở giây t trên hình có gì, người dùng phải đọc `sce
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --at 2 --info --no-image --json` | Khóa `frames` có lớp, hộp, `pointer`; không có PNG | Not done | Not done |
-| 2 | `cd tools/vidkit && python run_tests.py`; đo `--info --no-image --at 5 20` trên `VP-021_en` | Bốn mức đạt; dưới 5 giây | Not done | Not done |
-| 3 | `grep -n "VK-107" tools/vidkit/docs/SPEC.md`; `grep -n "\-\-info" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Mốc `B`; có dòng | Not done | Not done |
+| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --at 2 --info --no-image --json` | Khóa `frames` có lớp, hộp, `pointer`; không có PNG | `video-frame ... --at 2 --info --no-image --json` trên `VP-901_en`: khóa `frames` có 3 lớp, hộp, `pointer` (`scenes.json#/scenes/0/layers/0`, `/title`, `/source`) và phụ đề `burned`; không có PNG, `outputs` rỗng. Test `tests/integration/test_video_frame_info.py`, `tests/module/project/test_frame_inspect.py` | Pass |
+| 2 | `cd tools/vidkit && python run_tests.py`; đo `--info --no-image --at 5 20` trên `VP-021_en` | Bốn mức đạt; dưới 5 giây | `run_tests.py` (nạp raqm): unit 347, module 766, integration 72, regression 46 đạt. `--info --no-image --at 5 20` trên `VP-021_en`: 2,79; 2,78; 2,63 giây (đích dưới 5 giây) | Pass |
+| 3 | `grep -n "VK-107" tools/vidkit/docs/SPEC.md`; `grep -n "\-\-info" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Mốc `B`; có dòng | `grep VK-107 SPEC.md`: mốc `B`; `--info` có trong `USAGE.md`, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `modules/project.md`; cùng commit | Pass |
 
 - **Independent review:** Pending — EPIC-034K.
+
+## Notes (2026-12-01)
+- Cài đúng D-191 §3.2: `LayerOrigin`, `LayerInfo`, `FrameInfo` (đã thêm vào `DATA_ALLOWLIST`, Q-045); `resolve_includes` trả thêm `(chỉ số, dạng)`; `SceneSpec.origin`; `build_scene(..., origins=None)`; `BuiltVideo.origins`; `qa.ink_rects` và `TextOverlapRule` gọi nó; `video-frame --info`, `--no-image`; chế độ chữ in một dòng mỗi lớp. Mã mới: `project/impl/frame_inspector.py`, `qa/impl/ink_rects.py`. `qa.items` và `qa.Item` được xuất ở gốc `qa`.
+- Lệch nhỏ trong phạm vi, ghi để F, H, I đọc:
+  - `resolve_includes` thành ba phần tử trả về; chỗ gọi duy nhất ngoài đọc tệp cảnh là `storyboard_previews.py` (đổi cách bóc tuple, không đổi hành vi).
+  - `SceneSpec.origin` không tính vào so sánh (`compare=False`), để test cũ "tệp tách và tệp liền ra cùng spec" không phải đổi.
+  - `SubtitleLayer.current(t)` (công khai, mới) cho chữ của cue đang hiện; `fx` thêm một phương thức, không đổi `core` hay `scene`.
+  - Hộp của phụ đề là mực của glyph; bóng đổ và viền của phụ đề rộng thêm tới 3 điểm ảnh, nên test dùng sai số 4 cho phụ đề (2 cho chữ tiêu đề và dòng nguồn, đúng D-191 §3.10). Chữ trong USAGE nói rõ điều này.
+  - Nhãn của lớp bản đồ ra thành các mục riêng (`kind` `label`) cùng `pointer` của lớp mẹ; D-191 không nói rõ chỗ này.
+  - Phụ đề không in vào hình (video dài): chữ lấy từ tệp `.srt` của dự án, `burned` false, `box` null. Không có `beat`, đúng D-191 §3.2 (tên cảnh đã là beat).
+  - `--no-image` mà không có `--info`, hay cùng `--sheet`, là lỗi có `fix`.
+- Số đo: `--info --no-image --at 5 20` trên `VP-021_en` 2,6 đến 2,8 giây ba lần (máy Windows này), đích dưới 5 giây đạt.
+- Chạy test cần `PYTHONUTF8=1` và nạp raqm (xem Notes của EPIC-034D). Tầng test vẫn tạo `build-manifest.json` trong `VP-022_en`; đã xoá, không commit.
+- Chưa kiểm: `$lang` cho `layers` trên một dự án thật (có test đọc tệp, không có test trên khung vẽ); `TimedLayer` (chỉ `video-bench`).
+- Rà độc lập: chờ EPIC-034K.

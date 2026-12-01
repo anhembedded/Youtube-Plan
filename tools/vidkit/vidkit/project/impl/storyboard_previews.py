@@ -53,7 +53,7 @@ def preview_targets(project: VideoProject) -> dict[str, Path]:
     'preview_targets'
     """
     scene_file = Path(project.scenes or (project.folder / "scenes.json")).resolve()
-    merged, origins = resolve_includes(_read_scene_file(scene_file), scene_file)
+    merged, origins, _ = resolve_includes(_read_scene_file(scene_file), scene_file)
     out: dict[str, Path] = {}
     seen: set[Path] = set()
     for scene, origin in zip(merged.get("scenes", []), origins):

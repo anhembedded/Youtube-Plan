@@ -8,12 +8,14 @@ from pathlib import Path
 
 from PIL import Image
 
+from vidkit.audio import SrtReader
 from vidkit.core import Reporter, VidkitError
 from vidkit.qa import GridSheetMaker
 
 from ..contracts.commands import FrameCommand
 from ..models.options import FrameOptions
 from .console_reporter import ConsoleReporter
+from .frame_inspector import frame_info, frame_lines
 from .frame_times import join_seconds, label_for, range_seconds, scene_at, scene_seconds
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
@@ -42,6 +44,8 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--count", type=int, default=None, help="how many frames: of the stretch, of each scene, or of the join")
     parser.add_argument("--scale", type=float, default=1.0, help="draw the frames at this fraction of the frame size, 0 < F <= 1 (default 1)")
     parser.add_argument("--sheet", action="store_true", help="write contact sheets (sheet_01.png ...) instead of one PNG per frame; each tile shows its second and scene")
+    parser.add_argument("--info", action="store_true", help="also give, for each second, the scene, the layers shown with box, text and place in the scene file, and the subtitle (JSON key `frames`)")
+    parser.add_argument("--no-image", dest="no_image", action="store_true", help="with --info: draw no PNG, only the data")
     parser.add_argument("--max-frames", dest="max_frames", type=int, default=60, help="most frames one command draws (default 60; a guard against a mistyped step)")
     add_acceleration_argument(parser)
     add_motion_arguments(parser, trims=False)
@@ -78,14 +82,9 @@ class StandardFrameCommand(FrameCommand):
             out = options.out or project.output / "frames"
             out.mkdir(parents=True, exist_ok=True)
             times = self._seconds(options, built)
-            if options.sheet:
-                self._sheet(options, built, ctx, times, out)
-            else:
-                for t in times:
-                    path = out / f"t{t:08.3f}.png"
-                    self._draw(options, built, ctx, t).save(path)
-                    self._reporter.info(str(path))
-                    self._reporter.record_output("frame", path)
+            images = self._images(options, built, ctx, times, out)
+            if options.info:
+                self._inspect(built, ctx, times, images, project.subtitles)
             return 0
         except (VidkitError, OSError) as e:
             self._reporter.error(f"ERROR: {e}")
@@ -106,6 +105,10 @@ class StandardFrameCommand(FrameCommand):
             times = join_seconds(built.scene, options.join, options.count, fps, built.seconds)
         else:
             times = list(options.at)
+        if options.no_image and not options.info:
+            raise VidkitError("--no-image draws nothing and asks for no data", fix="add --info, or drop --no-image")
+        if options.no_image and options.sheet:
+            raise VidkitError("--sheet and --no-image contradict each other", fix="drop one of them")
         if not 0 < options.scale <= 1:
             raise VidkitError(f"--scale {options.scale:g} is not between 0 and 1", fix="give --scale larger than 0 and at most 1")
         if not options.at and len(times) > options.max_frames:
@@ -114,6 +117,34 @@ class StandardFrameCommand(FrameCommand):
             if not 0 <= t < built.seconds:
                 raise VidkitError(f"the second {t:g} is outside the video (0 to {built.seconds:g} s)", fix="ask for a second inside the video")
         return times
+
+    def _images(self, options: FrameOptions, built, ctx, times: list[float], out: Path) -> dict[float, str]:
+        """Draw the frames as PNG files, or as sheets, or not at all (`--no-image`); `second -> picture path` for the PNG files."""
+        if options.no_image:
+            return {}
+        if options.sheet:
+            self._sheet(options, built, ctx, times, out)
+            return {}
+        paths: dict[float, str] = {}
+        for t in times:
+            path = out / f"t{t:08.3f}.png"
+            self._draw(options, built, ctx, t).save(path)
+            self._reporter.info(str(path))
+            self._reporter.record_output("frame", path)
+            paths[t] = path.resolve().as_posix()
+        return paths
+
+    def _inspect(self, built, ctx, times: list[float], images: dict[float, str], subtitles: Path | None) -> None:
+        """Give the data of each second (VK-107): one text line a layer, and the JSON key `frames`."""
+        try:
+            cues = SrtReader().read(subtitles) if subtitles and Path(subtitles).is_file() else []
+        except (VidkitError, OSError):
+            cues = []
+        infos = [frame_info(built, ctx, t, images.get(t), cues) for t in times]
+        for info in infos:
+            for line in frame_lines(info):
+                self._reporter.info(line)
+        self._reporter.record_data("frames", [info.to_dict() for info in infos])
 
     @staticmethod
     def _draw(options: FrameOptions, built, ctx, t: float) -> Image.Image:
@@ -156,6 +187,8 @@ def run_video_frame(args: argparse.Namespace, reporter: Reporter | None = None) 
         scale=getattr(args, "scale", 1.0),
         sheet=getattr(args, "sheet", False),
         max_frames=getattr(args, "max_frames", 60),
+        info=getattr(args, "info", False),
+        no_image=getattr(args, "no_image", False),
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
         accel=getattr(args, "accel", "auto"),

@@ -131,6 +131,8 @@ class FrameOptions:
     scale: float = 1.0
     sheet: bool = False
     max_frames: int = 60
+    info: bool = False
+    no_image: bool = False
 
 
 @dataclass(frozen=True)

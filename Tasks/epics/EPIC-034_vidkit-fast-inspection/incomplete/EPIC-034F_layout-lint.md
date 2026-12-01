@@ -9,7 +9,7 @@
 **Size:** M — bốn luật, một khóa cảnh mới.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034E](EPIC-034E_frame-inspect-data.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.3
+**Depends on:** [EPIC-034E](../completed/EPIC-034E_frame-inspect-data.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.3
 
 ---
 

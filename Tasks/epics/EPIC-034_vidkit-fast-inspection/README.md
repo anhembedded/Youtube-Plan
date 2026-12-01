@@ -40,7 +40,7 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) | Thiết kế bảy tính năng; liệt kê và sửa thiết kế cũ bị ảnh hưởng (`Design` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-11-30) |
 | [EPIC-034B](completed/EPIC-034B_review-design.md) | Rà độc lập thiết kế A (`Review` · Reasoning: `High`) | A | 🟡 | ✅ Done (2026-11-30; vòng 3 PASS) |
-| [EPIC-034E](incomplete/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu (tính năng 1) (`Execution` · Reasoning: `Medium`) | D | 🟡 | 🔵 Backlog (`Ready`) |
+| [EPIC-034E](completed/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu (tính năng 1) (`Execution` · Reasoning: `Medium`) | D | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034F](incomplete/EPIC-034F_layout-lint.md) | Lint bố cục: hình chính, vùng an toàn, tương phản, phông (tính năng 2) (`Execution` · Reasoning: `High`) | E | 🟡 | 🔵 Backlog (`Ready`) |
 | [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ theo cảnh (tính năng 5) (`Execution` · Reasoning: `Medium`) | C | 🟡 | 🔵 Backlog (`Ready`) |
 | [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Báo trước thời gian dựng (tính năng 7) (`Execution` · Reasoning: `Medium`) | H | 🟡 | 🔵 Backlog (`Ready`) |
@@ -64,6 +64,7 @@ Các task sửa chung nhiều tệp mã, nên chạy một chuỗi, lần lượ
 Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây 20 thấy lúc đo); nhận diện giọng nói hay nghe thay người (`VO-1` vẫn là việc của người, D-186); lệnh tự sửa `scenes.json`; thay cổng duyệt của owner (D-119); dịch vụ hay công cụ trả phí.
 
 ## Notes (newest first)
+- **2026-12-01** — EPIC-034E xong: `video-frame --info [--no-image]` cho khóa `frames` (lớp, hộp, chữ, `pointer`, phụ đề); `origins` và `qa.ink_rects` sẵn cho F. Kế tiếp: EPIC-034F.
 - **2026-12-01** — EPIC-034D xong: `video-frame` có dải, cảnh, chỗ nối, `--scale`, `--sheet`; `record_data` và `pointer` sẵn cho E. Kế tiếp: EPIC-034E.
 - **2026-11-30** — Rà vòng 3 (owner cho chạy): PASS, 11 lỗi nhỏ đã sửa ở D-191 bản 1.3. EPIC-034B xong. Kế tiếp: EPIC-034D, đầu chuỗi D → E → F → G → C → H → I.
 - **2026-11-30** — Rà vòng 2: FAIL, 1 lỗi chặn (phân loại cue theo thư mục), 4 lỗi lớn; đã sửa ở D-191 bản 1.2; thứ tự làm đổi thành một chuỗi. Hết hai vòng rà; phần sửa của vòng 2 chưa được rà.

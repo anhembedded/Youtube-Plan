@@ -1,6 +1,7 @@
 """Orchestrates scene reading, visual scene graph construction, and audio cue planning (EPIC-016D)."""
 from __future__ import annotations
 
+import dataclasses
 from pathlib import Path
 
 from vidkit.audio import LevelMeter, SceneAligner, ScriptVoiceReader, SubtitleReader
@@ -12,7 +13,9 @@ from ..contracts.map_checker import MapChecker
 from ..contracts.audio_planner import AudioPlanner
 from ..contracts.scene_reader import SceneReader
 from ..contracts.video_builder import VideoBuilder
+from ..models.frame_info import LayerOrigin
 from ..models.niche_pack import NichePack
+from ..models.scene_model import SceneFileSpec
 from ..models.video_build import BuiltVideo
 from ..models.video_project import VideoProject
 from .project_audio_planner import ProjectAudioPlanner
@@ -21,7 +24,23 @@ from .scene_file_guard import guarded
 from .scene_file_reader import SceneFileReader
 from .speech_moment_resolver import SpeechMomentResolver
 
-__all__ = ["ProjectVideoBuilder", "fade_of"]
+__all__ = ["ProjectVideoBuilder", "fade_of", "relative_origins"]
+
+
+def relative_origins(spec: SceneFileSpec, folder: Path) -> SceneFileSpec:
+    """The scene file with each scene's file written from the project folder with `/`; a file outside the folder keeps its absolute path (written with `/`).
+
+    >>> relative_origins(SceneFileSpec(), Path(".")).scenes
+    ()
+    """
+    base = Path(folder).resolve()
+
+    def rel(origin):
+        if origin is None:
+            return None
+        file = Path(origin[0])
+        return (file.relative_to(base).as_posix() if file.is_relative_to(base) else file.as_posix(), origin[1], origin[2])
+    return dataclasses.replace(spec, scenes=tuple(dataclasses.replace(s, origin=rel(s.origin)) for s in spec.scenes))
 
 
 class ProjectVideoBuilder(VideoBuilder):
@@ -98,8 +117,9 @@ class ProjectVideoBuilder(VideoBuilder):
         cross_lang = spec.lang is not None and project.lang != spec.lang
         resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans, phrases, cross_lang)
 
-        video, total_seconds = self._scene_builder.build_scene(spec, project, spans, resolver, cues)
+        origins: dict[int, LayerOrigin] = {}
+        video, total_seconds = self._scene_builder.build_scene(relative_origins(spec, project.folder), project, spans, resolver, cues, origins)
         sound_cues = self._audio_planner.plan_sounds(spec, project, spans, resolver, name)
         loudness = self._audio_planner.plan_loudness(spec)
         return BuiltVideo(video, sound_cues, project.voice, total_seconds, loudness, scene_spans=tuple(spans.values()),
-                          subtitle_setup=self._scene_builder.subtitle_setup(spec, project))
+                          subtitle_setup=self._scene_builder.subtitle_setup(spec, project), origins=origins)

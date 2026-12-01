@@ -7,6 +7,7 @@ from vidkit.audio import Cue, SceneSpan
 from vidkit.scene import SequentialScene
 
 from .video_builder import MomentResolver
+from ..models.frame_info import LayerOrigin
 from ..models.scene_model import SceneFileSpec
 from ..models.video_project import VideoProject
 
@@ -22,5 +23,5 @@ class SceneGraphBuilder(ABC):
 
     @abstractmethod
     def build_scene(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
-                    resolver: MomentResolver, cues: list[Cue]) -> tuple[SequentialScene, float]:
-        """Builds the visual composition and calculates total duration in seconds."""
+                    resolver: MomentResolver, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None) -> tuple[SequentialScene, float]:
+        """Builds the visual composition and calculates total duration in seconds; when `origins` is given, writes into it `id(layer) -> LayerOrigin` for every layer made from the scene file."""

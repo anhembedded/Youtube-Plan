@@ -9,6 +9,8 @@ from typing import TYPE_CHECKING
 from vidkit.core import Camera, CameraFactory, FootageSource, FrameBlender, ImageSampler, Loudness, MotionCache, Picture, SoundCue
 from vidkit.scene import Scene
 
+from .frame_info import LayerOrigin
+
 if TYPE_CHECKING:
     from ..contracts.video_builder import MomentResolver
 
@@ -30,6 +32,7 @@ class BuiltVideo:
     motion_cache: MotionCache | None = None
     scene_spans: tuple = ()
     subtitle_setup: tuple = ()
+    origins: Mapping[int, LayerOrigin] = field(default_factory=dict)    # `id()` of each layer made from the scene file -> where it was written (VK-107)
 
 
 @dataclass(frozen=True)

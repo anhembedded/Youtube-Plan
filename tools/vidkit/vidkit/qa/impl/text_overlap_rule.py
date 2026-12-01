@@ -6,6 +6,7 @@ from vidkit.scene import LayerKind, Scene
 
 from ..contracts.checks import LintRule
 from ..models.finding import Finding
+from .ink_rects import ink_rects
 from .timeline import items
 
 __all__ = ["TextOverlapRule"]
@@ -29,15 +30,6 @@ class TextOverlapRule(LintRule):
     @property
     def code(self) -> str:
         return "LINT-OVERLAP"
-
-    @staticmethod
-    def _map_rects(layer, local_t: float, ctx: Ctx, size: tuple[int, int]) -> list[tuple[str, Rect]]:
-        cur = layer._pushed(local_t) if hasattr(layer, "_pushed") else layer
-        if hasattr(cur, "text_rects"):
-            return cur.text_rects(ctx, size)
-        if hasattr(cur, "label_rects"):
-            return [(f"label[{k}]", Rect(*r)) for k, r in enumerate(cur.label_rects(size, ctx))]
-        return []
 
     def check(self, scene: Scene) -> list[Finding]:
         if self._ctx is None:
@@ -72,7 +64,7 @@ class TextOverlapRule(LintRule):
         for m in maps:
             if m.start <= t < m.end:
                 is_fx17 = getattr(m.layer, "fx_id", None) == "FX-17"
-                for label_name, mr in self._map_rects(m.layer, t - m.origin, self._ctx, size):
+                for label_name, mr in ink_rects(m.layer, t - m.origin, self._ctx, size):
                     if is_fx17 and self._band is not None and mr.intersects(self._band) and ("map-band", id(m.layer), label_name) not in seen:
                         seen.add(("map-band", id(m.layer), label_name))
                         found.append(Finding(self.code, f"map label {label_name!r} covers the subtitle band", m.scene, t))
@@ -88,7 +80,7 @@ class TextOverlapRule(LintRule):
         for m in maps:
             if not m.start <= t < m.end or getattr(m.layer, "fx_id", None) != "FX-17":
                 continue
-            rects = self._map_rects(m.layer, t - m.origin, self._ctx, size)
+            rects = ink_rects(m.layer, t - m.origin, self._ctx, size)
             chrome = [(name, r) for name, r in rects if name in MAP_CHROME]
             for stop, sr in (pair for pair in rects if pair[0].startswith("stop_")):
                 for name, cr in chrome:

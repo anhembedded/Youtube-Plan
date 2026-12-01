@@ -52,6 +52,14 @@ class SubtitleLayer(Overlay):
     def _current(self, t: float) -> str | None:
         return next((text for s, e, text in self._cues if s <= t < e), None)
 
+    def current(self, t: float) -> str | None:
+        """The text of the cue shown at second `t` of the scene, or `None` when none is.
+
+        >>> SubtitleLayer([(0.0, 1.0, "Hello")], (0.0, 2.0)).current(0.5)
+        'Hello'
+        """
+        return self._current(t)
+
     def _lines(self, text: str, size: tuple[int, int], ctx: Ctx):
         k = size[0] / ctx.theme.reference_width
         font = ctx.fonts.load(max(8, round(self._size * k)), bold=False)

@@ -6,7 +6,7 @@ from pathlib import Path
 
 from vidkit.core import VidkitError
 
-__all__ = ["include_files", "resolve_includes"]
+__all__ = ["include_files", "resolve_includes", "scene_pointer"]
 
 
 def _has_lang_include(node: object) -> bool:
@@ -41,7 +41,7 @@ def _child_path(rel: object, main: Path) -> Path:
     return child
 
 
-def _load_child(child: Path) -> list[dict]:
+def _load_child(child: Path) -> tuple[list[dict], bool]:
     if not child.is_file():
         raise VidkitError(f"included scene file does not exist: {child}", file=str(child), fix="create the included scene file or fix the `include` path")
     try:
@@ -54,11 +54,22 @@ def _load_child(child: Path) -> list[dict]:
     for item in items:
         if "include" in item:
             raise VidkitError("nested `include` is not allowed inside an included scene file", file=str(child), fix="put scenes directly in the included file")
-    return items
+    return items, isinstance(data, list)
 
 
-def resolve_includes(raw: dict, main: Path) -> tuple[dict, tuple[Path, ...]]:
-    """Expand `{"include": "..."}` items in `raw["scenes"]` and return `(merged_raw, (origin_path, ...))` indexed by scene.
+def scene_pointer(position: tuple[int, str]) -> str:
+    """JSON Pointer (RFC 6901) of a scene in the file that holds it: `/scenes/<i>` in the main file, `/<i>` in an included list, empty for an included object.
+
+    >>> [scene_pointer(p) for p in ((2, "main"), (0, "list"), (0, "object"))]
+    ['/scenes/2', '/0', '']
+    """
+    index, kind = position
+    return {"main": f"/scenes/{index}", "list": f"/{index}"}.get(kind, "")
+
+
+def resolve_includes(raw: dict, main: Path) -> tuple[dict, tuple[Path, ...], tuple[tuple[int, str], ...]]:
+    """Expand `{"include": "..."}` items in `raw["scenes"]` and return `(merged_raw, (origin_path, ...), ((index, kind), ...))`, both tuples indexed by scene; `kind` is `main` (index in `scenes`),
+    `list` (index in an included list) or `object` (an included file holding one scene).
 
     >>> resolve_includes({"scenes": [{"name": "SC-1"}]}, Path("scenes.json"))[0]["scenes"][0]["name"]
     'SC-1'
@@ -67,24 +78,28 @@ def resolve_includes(raw: dict, main: Path) -> tuple[dict, tuple[Path, ...]]:
         raise VidkitError("the scene file must hold a JSON object", file=str(main), fix='write {"pictures": {...}, "scenes": [...]}')
     scenes_raw = raw.get("scenes")
     if not isinstance(scenes_raw, list):
-        return raw, ()
+        return raw, (), ()
     if _has_lang_include(scenes_raw):
         raise VidkitError("`include` cannot appear inside `$lang`", file=str(main), fix="put `$lang` inside the included scene file instead")
     merged_scenes: list = []
     origins: list[Path] = []
-    for entry in scenes_raw:
+    positions: list[tuple[int, str]] = []
+    for at, entry in enumerate(scenes_raw):
         if isinstance(entry, dict) and "include" in entry:
             extra_keys = set(entry) - {"include", "comment"}
             if extra_keys:
                 raise VidkitError(f"extra keys {sorted(extra_keys)} next to `include`", file=str(main), fix="keep only `include` (and optional `comment`)")
             child = _child_path(entry["include"], main)
-            for item in _load_child(child):
+            items, is_list = _load_child(child)
+            for k, item in enumerate(items):
                 merged_scenes.append(item)
                 origins.append(child)
+                positions.append((k, "list") if is_list else (0, "object"))
         else:
             merged_scenes.append(entry)
             origins.append(main)
-    return {**raw, "scenes": merged_scenes}, tuple(origins)
+            positions.append((at, "main"))
+    return {**raw, "scenes": merged_scenes}, tuple(origins), tuple(positions)
 
 
 def include_files(main: Path) -> tuple[tuple[str, Path], ...]:

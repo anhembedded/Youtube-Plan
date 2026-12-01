@@ -332,6 +332,8 @@ class SceneSpec:
     music: tuple[SceneMusicSpec, ...] = ()
     source_y: float | None = None
     source_column: str | tuple[float, float] | None = None
+    # (absolute file, JSON Pointer of the scene, whether its layers can be pointed at: false when `$lang` picks the whole scene or its `layers`); not part of equality, so a split and an unsplit scene file read as equal
+    origin: tuple[str, str, bool] | None = field(default=None, compare=False)
 
 
 @dataclass(frozen=True)

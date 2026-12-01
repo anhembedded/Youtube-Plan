@@ -73,6 +73,8 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
+| **Gốc của lớp (`LayerOrigin`)** | Chỗ một lớp được viết trong tệp cảnh: tệp (tính từ thư mục dự án) và JSON Pointer (RFC 6901); dạng chung `"<tệp>#<pointer>"`, ví dụ `scenes/SC-3/scene.json#/layers/2`. `video-frame --info` in nó và phát hiện lint sẽ dùng nó (D-191 §3.2, VK-107). |
+| **Dữ liệu của khung (`FrameInfo`, `LayerInfo`)** | Những gì có trên khung ở một giây, dưới dạng dữ liệu: cảnh, các lớp đang hiện kèm chữ, hộp điểm ảnh, gốc, và phụ đề; khóa `frames` của `video-frame --info` (D-191 §3.2, VK-107). |
 | **Dải khung (`video-frame --from/--scene/--join`)** | Cách chọn nhiều giây trong một lệnh: khoảng và bước, cảnh, hay chỗ nối hai cảnh; `--sheet` ghép chúng thành một tờ có nhãn giây và cảnh, trần `--max-frames` chặn lệnh gõ nhầm (D-191 §3.1, VK-106). |
 | **vidkit** | Bộ công cụ Python dựng video của dự án (Pillow và ffmpeg), khổ và độ dài bất kỳ, dùng được cho mọi ngách; không có giả định cứng của kênh (D-067, D-076). |
 | **Gói ngách** (niche pack) | Một mô-đun riêng gom mọi thứ của một ngách (hồ sơ, hồ sơ mã hóa, bộ quy tắc kiểm định, tình huống mẫu), đăng ký theo tên và cắm vào bộ dựng mà không sửa lõi (D-077). Gói đầu tiên là AMN-8. |
