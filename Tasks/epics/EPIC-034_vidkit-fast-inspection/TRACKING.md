@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-A, B, D, E, F, G xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
+A, B, D, E, F, G, C xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
 
 ```mermaid
 gantt
@@ -28,7 +28,7 @@ gantt
     EPIC-034B Ra thiet ke                   :done, b, 2026-11-30, 1d
 
     section Work
-    EPIC-034C Kiem moi truong               :c, after g, 1d
+    EPIC-034C Kiem moi truong               :done, c, 2026-12-01, 1d
     EPIC-034D Dai khung va to ghep          :done, d, 2026-12-01, 1d
     EPIC-034E Doc khung bang du lieu        :done, e, 2026-12-01, 1d
     EPIC-034F Lint bo cuc                   :done, f, 2026-12-01, 1d
@@ -55,7 +55,7 @@ gantt
 | [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập C đến J | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, tờ ghép | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
 | [EPIC-034G](completed/EPIC-034G_compare-before-after.md) | So trước và sau | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
-| [EPIC-034C](incomplete/EPIC-034C_environment-doctor.md) | Kiểm môi trường | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-034C](completed/EPIC-034C_environment-doctor.md) | Kiểm môi trường | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
 | [EPIC-034J](incomplete/EPIC-034J_guides-and-workflows.md) | Hướng dẫn và quy trình | `main` / không PR | 🟢 | 🔵 Backlog | — |
 
 ---
@@ -77,6 +77,8 @@ gantt
 | 2026-12-01 | EPIC-034F | Xong: bốn luật lint bố cục, `Finding.pointer`/`fix`, `subjects`; `VK-108` mốc `B`; ba dự án thật 0 phát hiện nhầm. |
 
 | 2026-12-01 | EPIC-034G | Xong: `video-frame --compare`, `FrameDiff`, `frames[].diff`; `VK-109` mốc `B`; bốn giây trên `VP-021_en` 6,6 giây. |
+
+| 2026-12-01 | EPIC-034C | Xong: `video-doctor`, `EnvironmentProbe`, `CHECK-MOTION-DEPS`; `VK-111` mốc `B`; trên máy này thấy thiếu `raqm`, Node.js, `node_modules`. |
 
 ---
 

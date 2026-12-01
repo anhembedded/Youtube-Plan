@@ -113,6 +113,13 @@ class CheckOptions:
 
 
 @dataclass(frozen=True)
+class DoctorOptions:
+    """Options for `video-doctor`: a project folder (to check the fonts of its niche pack too) and the repository root."""
+    project: Path | None = None
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
 class FrameOptions:
     """Options for `video-frame`."""
     folder: Path

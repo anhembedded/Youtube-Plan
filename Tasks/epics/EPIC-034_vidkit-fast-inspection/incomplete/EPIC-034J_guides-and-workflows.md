@@ -9,7 +9,7 @@
 **Size:** M — sáu hướng dẫn, hai quy trình, `TUTORIAL.md`.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034C](EPIC-034C_environment-doctor.md) đến [EPIC-034I](EPIC-034I_run-time-estimate.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.9
+**Depends on:** [EPIC-034C](../completed/EPIC-034C_environment-doctor.md) đến [EPIC-034I](EPIC-034I_run-time-estimate.md); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.9
 
 ---
 

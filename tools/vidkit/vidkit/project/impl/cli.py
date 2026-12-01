@@ -22,6 +22,7 @@ from .console_reporter import ConsoleReporter
 from .json_reporter import JsonReporter
 from .output_mode import make_reporter, run_with_json
 from .video_build_cli import add_build_arguments, run_video_build
+from .video_doctor_cli import add_doctor_arguments, run_video_doctor
 from .video_frame_cli import add_frame_arguments, run_video_frame
 from .video_scene_cli import add_scene_arguments, run_video_scene
 from .video_project_cli import add_video_arguments, run_video_check
@@ -72,6 +73,7 @@ def _add_video_commands(sub) -> None:
     add_fx_demo_arguments(sub.add_parser("fx-demos", help="render one demo clip per effect, with its sounds"))
     add_video_arguments(sub.add_parser("video-check", help="check the vidkit project of a video folder"))
     add_build_arguments(sub.add_parser("video-build", help="build, lint, render and check the video of a project"))
+    add_doctor_arguments(sub.add_parser("video-doctor", help="check this machine for vidkit: Python, Pillow with raqm, ffmpeg, Node.js and Remotion, the encoder, the fonts of a pack"))
     add_frame_arguments(sub.add_parser("video-frame", help="render single frames of a project (seconds of the video)"))
     add_scene_arguments(sub.add_parser("video-scene", help="render only the scenes named, to short clips to look at before the whole video is built"))
     add_new_arguments(sub.add_parser("video-new", help="make the folder of a new video project (project.json, scenes.json, README) in one step"))
@@ -93,7 +95,7 @@ def _add_video_commands(sub) -> None:
 def _run_video_command(args: argparse.Namespace, reporter=None) -> int | None:
     """Run the command of a project or a rendered file and return its exit code; `None` when the command is another one."""
     active = reporter or ConsoleReporter()
-    runs = {"fx-demos": lambda: _fx_demos(args), "video-cutout": lambda: run_video_cutout(args, reporter=active), "video-check": lambda: run_video_check(args, reporter=active), "video-frame": lambda: run_video_frame(args, reporter=active), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers), reporter=active),
+    runs = {"fx-demos": lambda: _fx_demos(args), "video-cutout": lambda: run_video_cutout(args, reporter=active), "video-check": lambda: run_video_check(args, reporter=active), "video-doctor": lambda: run_video_doctor(args, reporter=active), "video-frame": lambda: run_video_frame(args, reporter=active), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers), reporter=active),
             "video-review": lambda: run_video_review(args, reporter=active), "video-storyboard": lambda: run_video_storyboard(args, reporter=active), "video-scenes-split": lambda: run_video_scenes_split(args, reporter=active), "video-describe": lambda: run_video_describe(args, reporter=active), "video-new": lambda: run_video_new(args, reporter=active), "video-next": lambda: run_video_next(args), "video-pacing": lambda: run_video_pacing(args, reporter=active), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers), reporter=active), "video-subtitles": lambda: run_video_subtitles(args, reporter=active), "video-retime": lambda: run_video_retime(args),
             "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers), reporter=active),
             "video-bench": lambda: run_video_bench(args, workers_for(available_cores(), args.workers)),

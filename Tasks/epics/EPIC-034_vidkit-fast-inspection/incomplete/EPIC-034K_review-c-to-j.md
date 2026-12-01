@@ -9,7 +9,7 @@
 **Size:** M — nhiều tệp mã, có thể nhiều vòng.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034C](EPIC-034C_environment-doctor.md) đến [EPIC-034J](EPIC-034J_guides-and-workflows.md); thiết kế [EPIC-034A](../completed/EPIC-034A_design-fast-inspection.md) (D-191 do A viết)
+**Depends on:** [EPIC-034C](../completed/EPIC-034C_environment-doctor.md) đến [EPIC-034J](EPIC-034J_guides-and-workflows.md); thiết kế [EPIC-034A](../completed/EPIC-034A_design-fast-inspection.md) (D-191 do A viết)
 
 ---
 

@@ -9,6 +9,7 @@ from ..models.options import (
     CheckOptions,
     CutoutOptions,
     DescribeOptions,
+    DoctorOptions,
     FrameOptions,
     FxDemoOptions,
     JoinVoiceOptions,
@@ -68,6 +69,14 @@ class CheckCommand(ABC):
     @abstractmethod
     def run(self, options: CheckOptions) -> int:
         """Run video check with typed options and return exit code."""
+
+
+class DoctorCommand(ABC):
+    """Check what this machine has for vidkit."""
+
+    @abstractmethod
+    def run(self, options: DoctorOptions) -> int:
+        """Print the checks and return 1 when something required is missing, else 0."""
 
 
 class FrameCommand(ABC):

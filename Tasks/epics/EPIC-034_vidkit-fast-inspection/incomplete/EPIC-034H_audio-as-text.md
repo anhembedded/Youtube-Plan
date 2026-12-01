@@ -9,7 +9,7 @@
 **Size:** M — một lệnh, một khóa JSON, hai phương thức đo.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034C](EPIC-034C_environment-doctor.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.5
+**Depends on:** [EPIC-034C](../completed/EPIC-034C_environment-doctor.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.5
 
 ---
 

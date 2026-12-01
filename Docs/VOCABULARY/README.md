@@ -73,6 +73,7 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
+| **Kiểm môi trường (`video-doctor`)** | Lệnh in một hàng `ENV-n` cho mỗi thứ vidkit cần trên máy này (Python, Pillow và `raqm`, ffmpeg, Node.js và Remotion, bộ mã hóa, phông của gói); `FLAG` là thiếu thứ bắt buộc kèm cách sửa, `INFO` là thiếu thứ tùy chọn; thoát 1 khi có `FLAG`. `video-check` thêm `CHECK-MOTION-DEPS` khi dự án có `motions` mà Remotion chưa sẵn (D-191 §3.6, VK-111). |
 | **So trước sau (`video-frame --compare`)** | Vẽ cùng các giây từ tệp cảnh cũ và từ tệp của dự án, ghi tờ hai cột `cũ \| mới` và số đo khác nhau `mean`, `changed` của từng khung; chỉ đọc hai tệp cảnh, không quyết bản nào tốt hơn (D-191 §3.4, VK-109). |
 | **Hình chính (`subjects`)** | Khóa của tệp cảnh khai vùng chủ thể của mỗi ảnh (`{"VA-01": [[x0, y0, x1, y1]]}`, điểm ảnh của ảnh sau khi cắt); `LINT-SUBJECT` báo chữ đè lên đó (D-191 §3.3, VK-108). |
 | **Vùng an toàn của nền tảng (`lint.safe_area`)** | Dải của khung mà nút và chú thích của ứng dụng nền tảng che; do gói ngách khai, không có mặc định; khác lề `safe_left`, `safe_right` của `Theme` (chỗ công cụ đặt chữ); `LINT-SAFE-AREA` (D-191 §3.3, VK-108). |

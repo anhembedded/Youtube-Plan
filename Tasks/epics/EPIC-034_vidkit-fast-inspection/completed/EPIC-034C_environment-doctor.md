@@ -1,6 +1,6 @@
 # EPIC-034C — Một lệnh kiểm môi trường; `video-check` báo thiếu thứ dự án cần
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-01)
 **Task type:** Execution
 **Reasoning demand:** Low — đọc phiên bản và sự có mặt của công cụ, ghi vào khung JSON.
 **Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034G (một chuỗi).
@@ -78,8 +78,20 @@ Ngày 2026-11-30, `video-frame` trên `VP-022_en` hỏng sau 5,6 giây với `ER
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python -m vidkit video-doctor --json` | Khung JSON có hàng `ENV-n` cho mọi mục; thoát 0 khi chỉ có `PASS` và `INFO`, 1 khi có `FLAG` | Not done | Not done |
-| 2 | Test module thư mục Remotion tạm; `cd tools/vidkit && python run_tests.py` | Phát hiện có `fix`; bốn mức đạt | Not done | Not done |
-| 3 | `git show --stat HEAD`; `grep -n "video-doctor" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Cùng commit; có dòng | Not done | Not done |
+| 1 | `cd tools/vidkit && python -m vidkit video-doctor --json` | Khung JSON có hàng `ENV-n` cho mọi mục; thoát 0 khi chỉ có `PASS` và `INFO`, 1 khi có `FLAG` | `python -m vidkit video-doctor --json` trên máy này (2026-12-01, không nạp raqm): 11 hàng `ENV-1` đến `ENV-11`; `ENV-3` (thiếu `raqm`), `ENV-7` (thiếu Node.js), `ENV-8` (thiếu `node_modules`) là `FLAG` kèm cách sửa; thoát 1. Với `--project` thêm `ENV-12` (phông của gói, `PASS`, 6 vai trò). Test `tests/module/project/test_environment_probe.py` (12 ca), `tests/integration/test_video_doctor_cli.py` | Pass |
+| 2 | Test module thư mục Remotion tạm; `cd tools/vidkit && python run_tests.py` | Phát hiện có `fix`; bốn mức đạt | `video-check` trên `VP-022_en` (có `motions`, máy này thiếu Node.js và `node_modules`): `ERROR CHECK-MOTION-DEPS ... Remotion node_modules: missing: run `npm install` in tools/vidkit/remotion`, `1 problem(s)`; trên `VP-001_en` (không có `motions`): `complete`. Test có `fix`. `run_tests.py` (nạp raqm): unit 352, module 808, integration 80, regression 46 đạt | Pass |
+| 3 | `git show --stat HEAD`; `grep -n "video-doctor" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Cùng commit; có dòng | `grep VK-111 SPEC.md`: mốc `B`; `video-doctor` có trong `USAGE.md` (hai chỗ) và `use-vidkit/SKILL.md`; cùng commit | Pass |
 
 - **Independent review:** Pending — EPIC-034K.
+
+## Notes (2026-12-01)
+- Cài đúng D-191 §3.6: `EnvironmentProbe` (cổng) và `SystemEnvironmentProbe`; `ToolRunner` (cổng) và `SubprocessToolRunner`; lệnh `video-doctor [--project] [--repo] [--json]` (`video_doctor_cli.py`, `DoctorCommand`); `DoctorOptions` (thêm vào `DATA_ALLOWLIST`, Q-045); `video-check` thêm `CHECK-MOTION-DEPS` (`error`, `fix` `npm install`). Hàng: `ENV-1` Python (từ 3.12, theo `requires-python`), `ENV-2` Pillow, `ENV-3` `raqm`, `ENV-4` ffmpeg, `ENV-5` ffprobe, `ENV-6` OpenCV (`INFO` khi thiếu), `ENV-7` Node.js, `ENV-8` `node_modules`, `ENV-9` `components.json`, `ENV-10` `render_bridge.mjs`, `ENV-11` bộ mã hóa, `ENV-12` phông của gói (chỉ với `--project`).
+- Lệch nhỏ, ghi để rà K đọc:
+  - `video-check` đọc `motions` từ tệp cảnh chính bằng JSON (không dựng cảnh, không đọc tệp `include`): `motions` là khóa cấp cao nhất của tệp chính. Tệp cảnh không đọc được thì không báo gì (các kiểm khác báo).
+  - `ENV-3` `raqm` là `FLAG` (bắt buộc): thiếu nó thì chữ có dấu xếp khác và ảnh vàng hỏng, như đã gặp. Cách sửa trong hàng nói rõ trên Windows phải chép DLL từ MSYS2 và nạp trước Pillow.
+  - Node.js và các tệp Remotion luôn là `FLAG` khi thiếu, kể cả khi người dùng không có dự án nào dùng `motions`; D-191 không tách trường hợp này. Với `--repo` trỏ vào một repo không có `tools/vidkit/remotion` (như dự án mẫu), ba hàng Remotion hiện `FLAG`: đúng với cách bản dựng tìm thư mục đó (`repo/tools/vidkit/remotion`).
+  - Bộ mã hóa chỉ báo `PASS` kèm tên (`h264_qsv` ở máy này); không có `FLAG` vì `auto` luôn rơi về `libx264`.
+- Số đo: `video-doctor` mất khoảng 2 giây trên máy này (chạy `ffmpeg -version`, `ffprobe -version`, `node --version` và thử mã hóa phần cứng); chưa đo chính xác.
+- Chưa kiểm: máy Linux hay macOS (chỉ chạy trên Windows này); `ProbingEncoderChooser` khi `ffmpeg` có mà không mã hóa được (có test thay bằng giả).
+- Chạy test cần `PYTHONUTF8=1` và nạp raqm; tầng test vẫn tạo `build-manifest.json` trong `VP-022_en`, đã xoá.
+- Rà độc lập: chờ EPIC-034K.
