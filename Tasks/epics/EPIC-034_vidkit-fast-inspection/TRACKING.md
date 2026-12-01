@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-A, B, D, E, F xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
+A, B, D, E, F, G xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
 
 ```mermaid
 gantt
@@ -32,7 +32,7 @@ gantt
     EPIC-034D Dai khung va to ghep          :done, d, 2026-12-01, 1d
     EPIC-034E Doc khung bang du lieu        :done, e, 2026-12-01, 1d
     EPIC-034F Lint bo cuc                   :done, f, 2026-12-01, 1d
-    EPIC-034G So truoc va sau               :g, after f, 1d
+    EPIC-034G So truoc va sau               :done, g, 2026-12-01, 1d
     EPIC-034H Am thanh thanh bang chu       :h, after c, 2d
     EPIC-034I Uoc luong thoi gian dung      :i, after h, 2d
     EPIC-034J Huong dan va quy trinh        :j, after f g h i c, 1d
@@ -54,7 +54,7 @@ gantt
 | [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Ước lượng thời gian dựng | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập C đến J | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, tờ ghép | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
-| [EPIC-034G](incomplete/EPIC-034G_compare-before-after.md) | So trước và sau | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-034G](completed/EPIC-034G_compare-before-after.md) | So trước và sau | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
 | [EPIC-034C](incomplete/EPIC-034C_environment-doctor.md) | Kiểm môi trường | `main` / không PR | 🟢 | 🔵 Backlog | — |
 | [EPIC-034J](incomplete/EPIC-034J_guides-and-workflows.md) | Hướng dẫn và quy trình | `main` / không PR | 🟢 | 🔵 Backlog | — |
 
@@ -75,6 +75,8 @@ gantt
 | 2026-12-01 | EPIC-034E | Xong: `video-frame --info [--no-image]`, gốc của lớp, `origins`, `qa.ink_rects`; `VK-107` mốc `B`; hai giây trên `VP-021_en` 2,7 giây. |
 
 | 2026-12-01 | EPIC-034F | Xong: bốn luật lint bố cục, `Finding.pointer`/`fix`, `subjects`; `VK-108` mốc `B`; ba dự án thật 0 phát hiện nhầm. |
+
+| 2026-12-01 | EPIC-034G | Xong: `video-frame --compare`, `FrameDiff`, `frames[].diff`; `VK-109` mốc `B`; bốn giây trên `VP-021_en` 6,6 giây. |
 
 ---
 

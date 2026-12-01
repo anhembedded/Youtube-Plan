@@ -1,6 +1,6 @@
 # EPIC-034G — So trước và sau một lần sửa `scenes.json` bằng một lệnh
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-01)
 **Task type:** Execution
 **Reasoning demand:** Low — vẽ cùng giây từ hai tệp cảnh và đo khác nhau.
 **Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034F (một chuỗi).
@@ -75,8 +75,21 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --scene SC-1 --compare examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en/scenes.json --json` | Tờ hai cột; mọi `diff` bằng 0 (so với chính nó) | Not done | Not done |
-| 2 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
-| 3 | `grep -n "\-\-compare" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
+| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --scene SC-1 --compare examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en/scenes.json --json` | Tờ hai cột; mọi `diff` bằng 0 (so với chính nó) | `video-frame ... --scene SC-1 --compare scenes.json --json` trên `VP-901_en`: một tờ (`outputs` kind `sheet`), `frames[].diff` bằng `{mean: 0.0, changed: 0.0}` cho cả ba giây. Test `tests/integration/test_video_frame_compare.py` | Pass |
+| 2 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | `tests/unit/project/test_frame_diff.py` (hai ảnh giống nhau cho (0, 0); một điểm đổi một kênh cho `changed` 0,25; ngưỡng 0) và ca tệp so với chính nó ở integration đạt; `run_tests.py` (nạp raqm): unit 352, module 796, integration 78, regression 46 | Pass |
+| 3 | `grep -n "\-\-compare" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | `grep -n "\-\-compare"` USAGE.md và `use-vidkit/SKILL.md`: có dòng; `VK-109` mốc `B`; cùng commit | Pass |
 
 - **Independent review:** Pending — EPIC-034K.
+
+## Notes (2026-12-01)
+- Cài đúng D-191 §3.4: `--compare <tệp cảnh cũ>` dùng chung mọi cờ chọn giây; `FrameDiff` (cổng, `project/contracts/frame_diff.py`) và `PillowFrameDiff` (`project/impl/frame_diff.py`); tờ hai cột `cũ | mới` qua `GridSheetMaker.tile`; `frames[].diff` `{mean, changed}`, cộng các trường của `--info` khi có. Bản cũ dựng như `--scenes` (thay `scenes` của dự án). Không lớp dữ liệu mới. `video_frame_cli.py` 278 dòng.
+- Lệch nhỏ, ghi để rà K đọc:
+  - `--compare` cùng `--sheet` là lỗi có `fix` (tờ hai cột đã là tờ); D-191 không nói rõ chỗ này.
+  - `frames` có cả khi không có `--info` (chỉ `second`, `scene`, `image`, `diff`); `image` là đường dẫn của tờ. `--compare --no-image` vẫn vẽ trong bộ nhớ để đo, không ghi tờ.
+  - Nhãn ô: `12.5s SC-3 old` và `12.5s SC-3 new Δ3.2`; D-191 viết `12.5s Δ3.2`, ghi thêm cảnh và `old`/`new` để đọc tờ không cần biết cột nào là cột nào.
+  - Hai dự án khác độ dài: giây ngoài bản cũ là lỗi (có test với đối tượng giả; hai bản cùng giọng đọc hầu như luôn dài bằng nhau nên chưa gặp ca thật).
+  - `_inspect` nay trả danh sách thay vì tự ghi `frames`; người gọi duy nhất ghi.
+- Số đo trên `VP-021_en` (cảnh bản `ba07e452` ngày 2026-11-27 so với bản hiện tại, bốn giây 5, 20, 60, 120, `--scale 0.5`): 6,6 giây cả lệnh, thoát 0; giây 5 (SC-1) `mean` 105,06, `changed` 0,9985 (bản cũ khác hẳn); ba giây còn lại `mean` 0,33 đến 0,49, `changed` 0,009 đến 0,012. Dựng hai bản cùng lúc không gặp giới hạn bộ nhớ (không đo mức dùng bộ nhớ).
+- Chưa kiểm: dự án tách `include` với `git worktree` (cách ghi ở USAGE); bộ nhớ đỉnh khi dựng hai bản của một dự án có `motions`.
+- Chạy test cần `PYTHONUTF8=1` và nạp raqm; tầng test vẫn tạo `build-manifest.json` trong `VP-022_en`, đã xoá.
+- Rà độc lập: chờ EPIC-034K.

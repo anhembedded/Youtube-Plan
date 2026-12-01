@@ -73,6 +73,7 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
+| **So trước sau (`video-frame --compare`)** | Vẽ cùng các giây từ tệp cảnh cũ và từ tệp của dự án, ghi tờ hai cột `cũ \| mới` và số đo khác nhau `mean`, `changed` của từng khung; chỉ đọc hai tệp cảnh, không quyết bản nào tốt hơn (D-191 §3.4, VK-109). |
 | **Hình chính (`subjects`)** | Khóa của tệp cảnh khai vùng chủ thể của mỗi ảnh (`{"VA-01": [[x0, y0, x1, y1]]}`, điểm ảnh của ảnh sau khi cắt); `LINT-SUBJECT` báo chữ đè lên đó (D-191 §3.3, VK-108). |
 | **Vùng an toàn của nền tảng (`lint.safe_area`)** | Dải của khung mà nút và chú thích của ứng dụng nền tảng che; do gói ngách khai, không có mặc định; khác lề `safe_left`, `safe_right` của `Theme` (chỗ công cụ đặt chữ); `LINT-SAFE-AREA` (D-191 §3.3, VK-108). |
 | **Tương phản chữ (`LINT-CONTRAST`)** | Tỉ số WCAG giữa màu chữ và độ sáng nền quanh nét chữ, một thời điểm mỗi lớp chữ thuần nét; ngưỡng `lint.contrast.min` do gói khai (D-191 §3.3, VK-108). |

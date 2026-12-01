@@ -133,6 +133,7 @@ class FrameOptions:
     max_frames: int = 60
     info: bool = False
     no_image: bool = False
+    compare: Path | None = None
 
 
 @dataclass(frozen=True)
