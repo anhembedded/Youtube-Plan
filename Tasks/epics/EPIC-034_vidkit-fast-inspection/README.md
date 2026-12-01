@@ -21,7 +21,7 @@
    7. **Báo trước thời gian chạy** của lệnh dựng.
 2. Mọi tính năng in kết quả trong khung JSON chung (D-179). Lỗi có `file`, `scene`, `second` và `fix`.
 3. Tính năng mới mở rộng thứ đã có, không làm bản thứ hai: tờ lưới của `video-review`, `LINT-OVERLAP`, `video-bench`, `video-pacing`, cờ `--scenes`.
-4. Task nào thêm lệnh hay cờ thì sửa `tools/vidkit/docs/USAGE.md` và hướng dẫn `.agents/skills/use-vidkit/SKILL.md` trong cùng commit, để AI dùng được ngay khi tính năng có. [EPIC-034J](incomplete/EPIC-034J_guides-and-workflows.md) đưa các tính năng vào quy trình của các hướng dẫn khác.
+4. Task nào thêm lệnh hay cờ thì sửa `tools/vidkit/docs/USAGE.md` và hướng dẫn `.agents/skills/use-vidkit/SKILL.md` trong cùng commit, để AI dùng được ngay khi tính năng có. [EPIC-034J](completed/EPIC-034J_guides-and-workflows.md) đưa các tính năng vào quy trình của các hướng dẫn khác.
 5. Thiết kế cũ nào phải đổi vì tính năng mới thì EPIC-034A ghi rõ và sửa: bản ghi quyết định, quy trình, hướng dẫn.
 
 ## 2. Goals — measurable
@@ -48,7 +48,7 @@
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, gọi theo cảnh, thu nhỏ, tờ ghép, dải chuyển động (tính năng 3) (`Execution` · Reasoning: `Medium`) | B | 🟢 | ✅ Done (2026-12-01) |
 | [EPIC-034G](completed/EPIC-034G_compare-before-after.md) | So trước và sau (tính năng 4) (`Execution` · Reasoning: `Low`) | F | 🟢 | ✅ Done (2026-12-01) |
 | [EPIC-034C](completed/EPIC-034C_environment-doctor.md) | Kiểm môi trường; `video-check` báo thiếu phụ thuộc (tính năng 6) (`Execution` · Reasoning: `Low`) | G | 🟢 | ✅ Done (2026-12-01) |
-| [EPIC-034J](incomplete/EPIC-034J_guides-and-workflows.md) | Đưa tính năng vào các hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | C to I | 🟢 | 🔵 Backlog (`Ready`) |
+| [EPIC-034J](completed/EPIC-034J_guides-and-workflows.md) | Đưa tính năng vào các hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | C to I | 🟢 | ✅ Done (2026-12-01) |
 
 Các task sửa chung nhiều tệp mã, nên chạy một chuỗi, lần lượt (D-191 §3.0): D → E → F → G → C → H → I, rồi J, rồi K.
 
@@ -89,6 +89,7 @@ Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây
 ## Notes (newest first)
 - **2026-12-01** — Cập nhật trạng thái: lập bảng lỗi đã biết chưa sửa (§4a, 17 mục nhỏ, không lỗi chặn); sổ theo dõi và bảng task cập nhật; I và J chưa làm, K chờ hai task đó.
 - **2026-12-01** — Rà sớm C đến H (phiên mới chỉ đọc, owner yêu cầu; không thay EPIC-034K): không lỗi chặn; C và E đạt; F, G, H đạt kèm lỗi lớn, đã sửa cùng ngày (xem Notes từng task); các lỗi nhỏ còn lại nằm trong Notes, rà chính thức K đọc lại.
+- **2026-12-01** — EPIC-034J xong: mười tệp hướng dẫn, quy trình và mẫu trỏ về `inspection.md` và USAGE ở đúng bước. Kế tiếp: EPIC-034K (rà độc lập C đến J).
 - **2026-12-01** — EPIC-034I xong: `--estimate-only`, `estimate`, `run-times.jsonl`; `history` lệch dưới 9% trên hai dự án thật, hai mức; `sample` lệch +54% đến +743%. Kế tiếp: EPIC-034J.
 - **2026-12-01** — EPIC-034H xong: `video-sound` (bảng âm thanh theo cảnh, khóa `sound`, `SOUND-UNDER`, `SOUND-SILENCE`), `MediaMeter.levels_between`, `mean_between`. Kế tiếp: EPIC-034I.
 - **2026-12-01** — EPIC-034C xong: `video-doctor` (`ENV-1` đến `ENV-12`) và `CHECK-MOTION-DEPS` của `video-check`. Kế tiếp: EPIC-034H.

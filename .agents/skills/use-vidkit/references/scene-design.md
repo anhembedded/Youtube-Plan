@@ -12,6 +12,7 @@ Mỗi cảnh là một câu trả lời cho: "người xem vừa nghe câu này,
 2. Lấy kiểu cảnh gần nhất ở phần dưới làm điểm xuất phát. Một cảnh nhắc hai điều thì chia thành hai nhịp, mỗi nhịp một kiểu.
 3. Chọn tư liệu. Ảnh bên thứ ba chỉ dùng khi CC0 hoặc miền công cộng và owner đã duyệt từng ảnh; chưa có ảnh đạt thì nói với owner, đừng lấy ảnh có bản quyền.
 4. Đưa khung hình đề xuất (bằng `video-frame`) cho owner trước khi dựng cả video. Đừng dựng nguyên video khi owner chưa chọn hướng.
+5. Khai `subjects` cho ảnh có chủ thể chính (điểm ảnh của ảnh gốc sau khi cắt) để `LINT-SUBJECT` bắt khung cắt mất chủ thể; trước khi đưa cho owner, kiểm hộp và vị trí các lớp bằng `video-frame --info` và xem cả cảnh trên một tờ bằng `--scene SC-n --sheet` (cách dùng: `.agents/skills/use-vidkit/references/inspection.md`, cú pháp: `tools/vidkit/docs/USAGE.md`).
 
 ## Điều bạn luôn để mắt tới
 - **Một cảnh, một ý.** Cảnh nặng quá một ý thì tách hoặc nói với owner.

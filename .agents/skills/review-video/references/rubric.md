@@ -23,6 +23,8 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | VI-3 | Flash screening | no more than three opposing luma swings in one second (SRC-280). The probe uses the whole-frame mean, so it screens only: local or red flashes need a real analyser |
 
 ## 2. Audio (AU)
+Read `video-sound` (`.agents/skills/use-vidkit/references/inspection.md`) beside this table: it measures each scene's loudness, voice against music and silences from the project, before the cut exists or beside it; `AU-1` here stays the row of the delivered file.
+
 | ID | Check | Pass |
 | :--- | :--- | :--- |
 | AU-1 | Integrated loudness | −14 LUFS ± 1 (`CH-8`). YouTube publishes no target (SRC-196); the EBU broadcast target is −23 LUFS ± 0.5 LU (SRC-279), which a phone video does not follow |
