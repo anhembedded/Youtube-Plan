@@ -77,9 +77,13 @@ class SheetMaker(ABC):
     """Draws contact sheets: many frames of one video on a page, each labelled with its second.
 
     >>> sorted(SheetMaker.__abstractmethods__)
-    ['make']
+    ['make', 'tile']
     """
 
     @abstractmethod
     def make(self, path: Path, times: Sequence[float], out: Path) -> Sheets:
         """Write the sheets (`sheet_01.png`, ...) into `out`; every time that has a frame is on exactly one sheet, a time without a frame is listed as skipped."""
+
+    @abstractmethod
+    def tile(self, frames: Sequence[tuple[str, Image.Image]], out: Path) -> Sheets:
+        """Write the sheets (`sheet_01.png`, ...) into `out` from frames already in hand, each under its own label; `make` takes its frames from a video file and calls this (D-191 3.1)."""

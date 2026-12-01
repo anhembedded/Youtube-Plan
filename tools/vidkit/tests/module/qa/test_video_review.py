@@ -145,3 +145,16 @@ class TestReviewFindings(unittest.TestCase):
         self.assertEqual({got[i].verdict for i in ("AU-1", "AU-2", "AU-4", "AU-5")}, {"FLAG"})
         self.assertEqual(got["AU-4"].value, "no audio stream")
         self.assertEqual(got["AU-3"].verdict, "INFO")
+
+
+class TestTileFromFramesInHand(unittest.TestCase):
+    def test_make_and_tile_write_the_same_bytes_and_tile_labels_as_given(self):
+        """VK-106: `make` hands its frames to `tile` with the label of the second, so a `video-review` sheet is byte for byte what `tile` writes; `tile` takes any label."""
+        times = [1.0, 2.0, 3.0]
+        with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b, tempfile.TemporaryDirectory() as c:
+            made = GridSheetMaker(FakeGrabber(), tile=20, columns=2).make(PATH, times, Path(a)).pages[0].read_bytes()
+            frames = [(f"{t:.1f}s", FakeGrabber().grab(PATH, t, 20)) for t in times]
+            tiled = GridSheetMaker(None, tile=20, columns=2).tile(frames, Path(b)).pages[0].read_bytes()
+            other = GridSheetMaker(None, tile=20, columns=2).tile([("1.0s SC-1", frames[0][1])] + frames[1:], Path(c)).pages[0].read_bytes()
+        self.assertEqual(made, tiled)
+        self.assertNotEqual(tiled, other)

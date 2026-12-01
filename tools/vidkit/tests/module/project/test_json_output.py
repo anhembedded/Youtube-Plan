@@ -232,3 +232,23 @@ class TestJsonOutput(unittest.TestCase):
             data = json.loads(run.stdout)
             self.assertEqual(data["command"], "video-subtitles")
             self.assertTrue(any(o["kind"] == "subtitles" for o in data["outputs"]))
+
+
+class TestRecordData(unittest.TestCase):
+    """VK-106 (D-191 3.2a): `record_data` adds keys to the envelope and `pointer` rides on findings."""
+
+    def test_record_data_adds_a_key_and_refuses_the_keys_of_the_envelope(self):
+        """VK-106: a result key is written; a key the envelope owns is a `ValueError`."""
+        rep = JsonReporter()
+        rep.record_data("frames", [{"second": 1.0}])
+        self.assertEqual(rep.envelope("video-frame", 0)["frames"], [{"second": 1.0}])
+        for key in JsonReporter.ENVELOPE_KEYS:
+            with self.assertRaises(ValueError):
+                rep.record_data(key, 1)
+
+    def test_finding_carries_a_pointer_that_is_null_when_not_given(self):
+        """VK-106: every finding has a `pointer` key."""
+        rep = JsonReporter()
+        rep.record_finding("X", "error", "m")
+        rep.record_finding("Y", "warn", "m", pointer="scenes.json#/scenes/1")
+        self.assertEqual([f["pointer"] for f in rep.envelope("c", 1)["findings"]], [None, "scenes.json#/scenes/1"])

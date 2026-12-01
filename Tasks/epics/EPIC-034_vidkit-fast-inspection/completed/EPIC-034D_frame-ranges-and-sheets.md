@@ -1,6 +1,6 @@
 # EPIC-034D — Dải khung, gọi theo cảnh, thu nhỏ, tờ ghép và dải chuyển cảnh trong `video-frame`
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-01)
 **Task type:** Execution
 **Reasoning demand:** Medium — thêm cờ cho lệnh đã có và tách phần ghép tờ của `video-review`.
 **Readiness:** Ready — không dùng lớp dữ liệu mới; D-191 bản 1.3 §3.1, §3.2a; task đầu của chuỗi.
@@ -81,9 +81,17 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --from 0 --to 10 --every 0.5 --sheet --scale 0.5 --json` | Một tờ, `outputs` kind `sheet` | Not done | Not done |
-| 2 | `cd tools/vidkit && python run_tests.py`; đo trên `VP-021_en` và một dự án dọc | Bốn mức đạt; số đo trong Notes | Not done | Not done |
-| 3 | `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --from 0 --to 20 --every 0.1`; test unit của `record_data` | 200 khung vượt trần 60: thoát 1, lỗi có `fix`; test đạt | Not done | Not done |
-| 4 | `grep -n "VK-106" tools/vidkit/docs/SPEC.md`; `grep -n "\-\-sheet" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Mốc `B`; có dòng | Not done | Not done |
+| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --from 0 --to 10 --every 0.5 --sheet --scale 0.5 --json` | Một tờ, `outputs` kind `sheet` | `video-frame ... --from 0 --to 10 --every 0.5 --sheet --scale 0.5 --json` trên `VP-901_en` (2026-12-01): `outputs` có một mục kind `sheet`; ảnh xem bằng mắt có 20 ô, nhãn như `7.0s SC-2`; test `tests/integration/test_video_frame_ranges.py`, `tests/unit/project/test_frame_times.py` | Pass |
+| 2 | `cd tools/vidkit && python run_tests.py`; đo trên `VP-021_en` và một dự án dọc | Bốn mức đạt; số đo trong Notes | `run_tests.py` (PYTHONUTF8=1): unit 345, module 753, integration 64 đạt; regression 16 lỗi ảnh vàng (thiếu `raqm`), nền chưa sửa cũng 16 lỗi (kiểm bằng `git stash`). Tờ 20 khung `VP-021_en` (0,5 tỷ lệ): 11,5 giây; dự án mẫu dọc `VP-901_en`: tờ 20 khung 3,8 giây gồm cả khởi động | Pass |
+| 3 | `cd tools/vidkit && python -m vidkit video-frame examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --from 0 --to 20 --every 0.1`; test unit của `record_data` | 200 khung vượt trần 60: thoát 1, lỗi có `fix`; test đạt | `--from 0 --to 20 --every 0.1`: thoát 1, `ERROR: 200 frames asked, the limit is 60 - fix: ...`; `TestRecordData` và `test_video_frame_ranges` đạt | Pass |
+| 4 | `grep -n "VK-106" tools/vidkit/docs/SPEC.md`; `grep -n "\-\-sheet" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Mốc `B`; có dòng | `grep -n "VK-106" SPEC.md` mốc `B`; `--sheet` có trong `USAGE.md` và `use-vidkit/SKILL.md`; cùng commit | Pass |
 
 - **Independent review:** Pending — EPIC-034K.
+
+## Notes (2026-12-01)
+- Cài đúng D-191 §3.1, §3.2a: cờ `--from/--to` với `--every` hay `--count`, `--scene`, `--join`, `--scale`, `--sheet`, `--max-frames`; `Reporter.record_data`, `record_finding(pointer=)`; `SheetMaker.tile`. Chọn giây ở `project/impl/frame_times.py` (tệp mới); không lớp dữ liệu mới.
+- Lệch nhỏ trong phạm vi, ghi để E đọc: thuộc tính `GridSheetMaker.tile` (độ rộng ô) trùng tên phương thức `tile` mới, nên đổi thành `tile_width`; tham số khởi tạo `tile=` giữ nguyên, không nơi nào khác đọc thuộc tính. Một lệnh `--sheet` luôn ra một trang (`per_sheet` bằng số khung, tối đa 60) vì tiêu chí CR-1 là một ảnh.
+- Số đo (đích, không phải cam kết): tờ 20 khung `VP-021_en` 11,5 giây (máy Windows này, lúc `check_docs.py` chạy nền, nên số đo có thể cao hơn lúc yên). Đích dưới 40 giây đạt.
+- 16 ảnh vàng của tầng regression hỏng vì Pillow 13.0.0 ở máy này thiếu `raqm`, `fribidi`, `harfbuzz`; hỏng y hệt trước khi sửa. Đó là việc của EPIC-034C (báo thiếu), không sửa ở đây. Tầng test tạo `build-manifest.json` trong `VP-022_en` (tệp chưa theo dõi); đã xoá, không commit.
+- Chạy `run_tests.py` trên Windows cần `PYTHONUTF8=1` (nếu không, `UnicodeDecodeError` ở bộ chạy).
+- Rà độc lập: chờ EPIC-034K.

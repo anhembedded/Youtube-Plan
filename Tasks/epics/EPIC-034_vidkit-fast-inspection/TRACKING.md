@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-A xong 2026-11-30; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
+A, B, D xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
 
 ```mermaid
 gantt
@@ -29,7 +29,7 @@ gantt
 
     section Work
     EPIC-034C Kiem moi truong               :c, after g, 1d
-    EPIC-034D Dai khung va to ghep          :d, after b, 2d
+    EPIC-034D Dai khung va to ghep          :done, d, 2026-12-01, 1d
     EPIC-034E Doc khung bang du lieu        :e, after d, 2d
     EPIC-034F Lint bo cuc                   :f, after e, 2d
     EPIC-034G So truoc va sau               :g, after f, 1d
@@ -53,7 +53,7 @@ gantt
 | [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Ước lượng thời gian dựng | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập C đến J | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-034D](incomplete/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, tờ ghép | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, tờ ghép | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
 | [EPIC-034G](incomplete/EPIC-034G_compare-before-after.md) | So trước và sau | `main` / không PR | 🟢 | 🔵 Backlog | — |
 | [EPIC-034C](incomplete/EPIC-034C_environment-doctor.md) | Kiểm môi trường | `main` / không PR | 🟢 | 🔵 Backlog | — |
 | [EPIC-034J](incomplete/EPIC-034J_guides-and-workflows.md) | Hướng dẫn và quy trình | `main` / không PR | 🟢 | 🔵 Backlog | — |
@@ -70,6 +70,7 @@ gantt
 | 2026-11-30 | EPIC-034B | Rà vòng 1 FAIL (2 chặn, 9 lớn, 13 nhỏ); sửa ở D-191 bản 1.1 và hợp đồng; thứ tự làm theo hai chuỗi (D-191 §3.0). |
 | 2026-11-30 | EPIC-034B | Rà vòng 2 FAIL (1 chặn, 4 lớn, 7 nhỏ); sửa ở D-191 bản 1.2; một chuỗi D → E → F → G → C → H → I; hết hai vòng rà, chờ owner quyết vòng 3. |
 | 2026-11-30 | EPIC-034B | Owner cho chạy vòng 3: PASS, 11 lỗi nhỏ sửa ở D-191 bản 1.3; B xong. |
+| 2026-12-01 | EPIC-034D | Xong: `video-frame` dải, cảnh, chỗ nối, `--scale`, `--sheet`; `record_data`; `VK-106` mốc `B`; tờ 20 khung `VP-021_en` 11,5 giây. |
 
 ---
 

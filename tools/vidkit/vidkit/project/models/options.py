@@ -116,12 +116,21 @@ class CheckOptions:
 class FrameOptions:
     """Options for `video-frame`."""
     folder: Path
-    at: tuple[float, ...]
+    at: tuple[float, ...] = ()
     out: Path | None = None
     repo: Path | None = None
     accel: str = "auto"
     motion: MotionSettings = field(default_factory=MotionSettings)
     scenes: Path | None = None
+    start: float | None = None
+    end: float | None = None
+    every: float | None = None
+    count: int | None = None
+    scenes_named: tuple[str, ...] = ()
+    join: str | None = None
+    scale: float = 1.0
+    sheet: bool = False
+    max_frames: int = 60
 
 
 @dataclass(frozen=True)

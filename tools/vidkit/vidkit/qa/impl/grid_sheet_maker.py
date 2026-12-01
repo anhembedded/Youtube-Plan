@@ -25,13 +25,21 @@ class GridSheetMaker(SheetMaker):
     def __init__(self, grabber: FrameGrabber, tile: int = 270, columns: int = 4, per_sheet: int = 12, reporter=None) -> None:
         if tile < 1 or columns < 1 or per_sheet < 1:
             raise ValueError("a sheet needs a tile width, a column count and a page size of at least 1")
-        self._grabber, self.tile, self.columns, self.per_sheet, self._reporter = grabber, tile, columns, per_sheet, reporter
+        self._grabber, self.tile_width, self.columns, self.per_sheet, self._reporter = grabber, tile, columns, per_sheet, reporter
 
     def make(self, path: Path, times: Sequence[float], out: Path) -> Sheets:
+        grabbed = list(zip(times, self._grabber.grab_many(path, times, self.tile_width)))
+        sheets = self.tile([(f"{t:.1f}s", image) for t, image in grabbed if image is not None], out)
+        return Sheets(sheets.pages, tuple(t for t, image in grabbed if image is None))
+
+    def tile(self, frames: Sequence[tuple[str, Image.Image]], out: Path) -> Sheets:
+        """Page the labelled frames `per_sheet` to a page; nothing is skipped here.
+
+        >>> import tempfile; d = tempfile.mkdtemp(); len(GridSheetMaker(None, tile=4).tile([("a", Image.new("RGB", (4, 4)))], Path(d)).pages)
+        1
+        """
         out = Path(out)
         out.mkdir(parents=True, exist_ok=True)
-        grabbed = list(zip(times, self._grabber.grab_many(path, times, self.tile)))
-        frames = [(t, image) for t, image in grabbed if image is not None]
         total_pages = (len(frames) + self.per_sheet - 1) // self.per_sheet if frames else 0
         pages = []
         for k in range(0, len(frames), self.per_sheet):
@@ -41,15 +49,15 @@ class GridSheetMaker(SheetMaker):
             pages.append(page)
             if self._reporter:
                 self._reporter.info(f"contact sheet {page_idx}/{total_pages} saved: {page.name}")
-        return Sheets(tuple(pages), tuple(t for t, image in grabbed if image is None))
+        return Sheets(tuple(pages), ())
 
-    def _page(self, part: Sequence[tuple[float, Image.Image]]) -> Image.Image:
+    def _page(self, part: Sequence[tuple[str, Image.Image]]) -> Image.Image:
         height = max(image.height for _, image in part)
         rows = (len(part) + self.columns - 1) // self.columns
-        sheet = Image.new("RGB", (self.columns * self.tile, rows * (height + self.LABEL)), (24, 24, 24))
+        sheet = Image.new("RGB", (self.columns * self.tile_width, rows * (height + self.LABEL)), (24, 24, 24))
         draw = ImageDraw.Draw(sheet)
-        for j, (t, image) in enumerate(part):
-            x, y = (j % self.columns) * self.tile, (j // self.columns) * (height + self.LABEL)
+        for j, (label, image) in enumerate(part):
+            x, y = (j % self.columns) * self.tile_width, (j // self.columns) * (height + self.LABEL)
             sheet.paste(image.convert("RGB"), (x, y + self.LABEL))
-            draw.text((x + 4, y + 3), f"{t:.1f}s", fill=(255, 255, 0))
+            draw.text((x + 4, y + 3), label, fill=(255, 255, 0))
         return sheet

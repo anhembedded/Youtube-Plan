@@ -6,11 +6,15 @@ from dataclasses import replace
 import sys
 from pathlib import Path
 
+from PIL import Image
+
 from vidkit.core import VidkitError
+from vidkit.qa import GridSheetMaker
 
 from ..contracts.commands import FrameCommand
 from ..models.options import FrameOptions
 from .console_reporter import ConsoleReporter
+from .frame_times import join_seconds, label_for, range_seconds, scene_at, scene_seconds
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
@@ -28,7 +32,17 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     [1.5, 2.0]
     """
     parser.add_argument("folder", type=Path, help="the project folder")
-    parser.add_argument("--at", type=float, nargs="+", required=True, help="video seconds to render")
+    pick = parser.add_mutually_exclusive_group(required=True)
+    pick.add_argument("--at", type=float, nargs="+", help="video seconds to render")
+    pick.add_argument("--from", dest="start", type=float, help="first second of a stretch (with --to and --every or --count)")
+    pick.add_argument("--scene", dest="scenes_named", nargs="+", metavar="SC-n", help="frames of these scenes (default 3: start, middle, last; --count N for N)")
+    pick.add_argument("--join", metavar="SC-n", help="frames across the join of this scene and the next (default 6; --count N for N)")
+    parser.add_argument("--to", dest="end", type=float, default=None, help="end second of the stretch (not drawn)")
+    parser.add_argument("--every", type=float, default=None, help="step in seconds of the stretch")
+    parser.add_argument("--count", type=int, default=None, help="how many frames: of the stretch, of each scene, or of the join")
+    parser.add_argument("--scale", type=float, default=1.0, help="draw the frames at this fraction of the frame size, 0 < F <= 1 (default 1)")
+    parser.add_argument("--sheet", action="store_true", help="write contact sheets (sheet_01.png ...) instead of one PNG per frame; each tile shows its second and scene")
+    parser.add_argument("--max-frames", dest="max_frames", type=int, default=60, help="most frames one command draws (default 60; a guard against a mistyped step)")
     add_acceleration_argument(parser)
     add_motion_arguments(parser, trims=False)
     parser.add_argument("--scenes", type=Path, default=None, help="read this scene file instead of the project's (proposals, D-180)")
@@ -63,18 +77,64 @@ class StandardFrameCommand(FrameCommand):
                         clip.still_only = True
             out = options.out or project.output / "frames"
             out.mkdir(parents=True, exist_ok=True)
-            for t in options.at:
-                if not 0 <= t < built.seconds:
-                    raise VidkitError(f"the second {t:g} is outside the video (0 to {built.seconds:g} s)", fix="ask for a second inside the video")
-                path = out / f"t{t:08.3f}.png"
-                built.scene.frame(t, ctx).convert("RGB").save(path)
-                self._reporter.info(str(path))
-                self._reporter.record_output("frame", path)
+            times = self._seconds(options, built)
+            if options.sheet:
+                self._sheet(options, built, ctx, times, out)
+            else:
+                for t in times:
+                    path = out / f"t{t:08.3f}.png"
+                    self._draw(options, built, ctx, t).save(path)
+                    self._reporter.info(str(path))
+                    self._reporter.record_output("frame", path)
             return 0
         except (VidkitError, OSError) as e:
             self._reporter.error(f"ERROR: {e}")
             self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
+
+    @staticmethod
+    def _seconds(options: FrameOptions, built) -> list[float]:
+        """The seconds to draw, each inside the video, no more than `max_frames` (D-191 3.1)."""
+        fps = built.scene.composition.fps
+        if options.start is not None:
+            if options.end is None:
+                raise VidkitError("--from needs --to", fix="add --to SECOND, and --every SECONDS or --count N")
+            times = range_seconds(options.start, options.end, options.every, options.count)
+        elif options.scenes_named:
+            times = scene_seconds(built.scene, options.scenes_named, options.count, fps, built.seconds)
+        elif options.join:
+            times = join_seconds(built.scene, options.join, options.count, fps, built.seconds)
+        else:
+            times = list(options.at)
+        if not 0 < options.scale <= 1:
+            raise VidkitError(f"--scale {options.scale:g} is not between 0 and 1", fix="give --scale larger than 0 and at most 1")
+        if len(times) > options.max_frames:
+            raise VidkitError(f"{len(times)} frames asked, the limit is {options.max_frames}", fix="ask for fewer (a larger --every, a smaller --count) or raise --max-frames")
+        for t in times:
+            if not 0 <= t < built.seconds:
+                raise VidkitError(f"the second {t:g} is outside the video (0 to {built.seconds:g} s)", fix="ask for a second inside the video")
+        return times
+
+    @staticmethod
+    def _draw(options: FrameOptions, built, ctx, t: float) -> Image.Image:
+        """The frame at `t` as RGB, drawn at full size and then scaled down to even sides."""
+        image = built.scene.frame(t, ctx).convert("RGB")
+        if options.scale < 1:
+            w, h = (max(2, 2 * round(side * options.scale / 2)) for side in image.size)
+            image = image.resize((w, h), Image.LANCZOS)
+        return image
+
+    def _sheet(self, options: FrameOptions, built, ctx, times: list[float], out: Path) -> None:
+        """Write the frames as contact sheets: a tile is the frame times `scale`, 4 columns for a tall frame, 3 for a wide one, one row for a join; all on one page."""
+        fps = built.scene.composition.fps
+        frames = [(t, self._draw(options, built, ctx, t)) for t in times]
+        precision = 1 if len({f"{t:.1f}" for t in times}) == len(times) else 2
+        labelled = [(label_for(t, scene_at(built.scene, t, fps), precision), image) for t, image in frames]
+        width, height = frames[0][1].size if frames else (1, 1)
+        columns = len(frames) if options.join else (4 if height > width else 3)
+        maker = GridSheetMaker(None, tile=width, columns=max(1, columns), per_sheet=max(1, len(frames)), reporter=self._reporter)
+        for page in maker.tile(labelled, out).pages:
+            self._reporter.record_output("sheet", page)
 
 
 def run_video_frame(args: argparse.Namespace, reporter=None) -> int:
@@ -86,7 +146,16 @@ def run_video_frame(args: argparse.Namespace, reporter=None) -> int:
     from ..models.options import FrameOptions
     opts = FrameOptions(
         folder=args.folder,
-        at=tuple(args.at),
+        at=tuple(args.at or ()),
+        start=getattr(args, "start", None),
+        end=getattr(args, "end", None),
+        every=getattr(args, "every", None),
+        count=getattr(args, "count", None),
+        scenes_named=tuple(getattr(args, "scenes_named", None) or ()),
+        join=getattr(args, "join", None),
+        scale=getattr(args, "scale", 1.0),
+        sheet=getattr(args, "sheet", False),
+        max_frames=getattr(args, "max_frames", 60),
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
         accel=getattr(args, "accel", "auto"),

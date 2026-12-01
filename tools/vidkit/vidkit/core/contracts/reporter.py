@@ -25,8 +25,16 @@ class Reporter(ABC):
         """An error finding or command failure."""
         self.warn(message)
 
-    def record_finding(self, code: str, severity: str, message: str, scene: str | None = None, second: float | None = None, file: str | None = None, fix: str | None = None) -> None:
-        """Structured copy for `--json` (D-179); the default keeps nothing."""
+    def record_finding(self, code: str, severity: str, message: str, scene: str | None = None, second: float | None = None, file: str | None = None, fix: str | None = None, pointer: str | None = None) -> None:
+        """Structured copy for `--json` (D-179); the default keeps nothing. `pointer` is `"<file>#<JSON Pointer>"` of the scene-file item at fault (D-191 3.2a)."""
+        return None
+
+    def record_data(self, key: str, value: object) -> None:
+        """Structured result under a key of its own in the `--json` envelope (D-191 3.2a, VK-106); the default keeps nothing.
+
+        >>> Reporter.record_data.__name__
+        'record_data'
+        """
         return None
 
     def record_row(self, row_id: str, check: str, value: str, verdict: str) -> None:

@@ -9,7 +9,7 @@
 **Size:** M — ba lớp dữ liệu, một khóa JSON mới, gốc lớp.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034D](EPIC-034D_frame-ranges-and-sheets.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.2
+**Depends on:** [EPIC-034D](../completed/EPIC-034D_frame-ranges-and-sheets.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.2
 
 ---
 

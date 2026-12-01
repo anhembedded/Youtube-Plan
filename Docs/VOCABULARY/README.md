@@ -73,6 +73,7 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
+| **Dải khung (`video-frame --from/--scene/--join`)** | Cách chọn nhiều giây trong một lệnh: khoảng và bước, cảnh, hay chỗ nối hai cảnh; `--sheet` ghép chúng thành một tờ có nhãn giây và cảnh, trần `--max-frames` chặn lệnh gõ nhầm (D-191 §3.1, VK-106). |
 | **vidkit** | Bộ công cụ Python dựng video của dự án (Pillow và ffmpeg), khổ và độ dài bất kỳ, dùng được cho mọi ngách; không có giả định cứng của kênh (D-067, D-076). |
 | **Gói ngách** (niche pack) | Một mô-đun riêng gom mọi thứ của một ngách (hồ sơ, hồ sơ mã hóa, bộ quy tắc kiểm định, tình huống mẫu), đăng ký theo tên và cắm vào bộ dựng mà không sửa lõi (D-077). Gói đầu tiên là AMN-8. |
 | **Dự án video** (video project) | Một bản dựng có số `VP-nnn` của một video bằng một ngôn ngữ: thư mục `produce/VP-nnn_<tên>/` trong thư mục của video, có `project.json` (đầu vào, khổ khung, nơi ra) và `README.md` theo dõi tiến độ chuyển cảnh (D-079, D-080). |
