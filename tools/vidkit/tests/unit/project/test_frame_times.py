@@ -41,7 +41,27 @@ class TestFrameTimes(unittest.TestCase):
 
     def test_an_empty_scene_without_layers_still_has_a_slot(self):
         """VK-106: scenes come from the slots, not from the layers, so a scene with no layer can be named."""
-        self.assertEqual(len(scene_seconds(NS(scene_names=("E",), slots=(NS(start=0, frames=1),)), ["E"], None, FPS, 0.1)), 3)
+        self.assertEqual(scene_seconds(NS(scene_names=("E",), slots=(NS(start=0, frames=1),)), ["E"], None, FPS, 0.1), [0.0])
+
+    def test_a_count_below_one_is_an_error_not_the_default(self):
+        """VK-106: `--count 0` or a negative count is refused for scenes and joins too."""
+        for count in (0, -2):
+            with self.assertRaises(VidkitError):
+                scene_seconds(SCENE, ["A"], count, FPS, SECONDS)
+            with self.assertRaises(VidkitError):
+                join_seconds(SCENE, "A", count, FPS, SECONDS)
+
+    def test_join_frames_of_a_real_sequence_lie_in_the_overlap(self):
+        """VK-106: on a real `SequentialScene` the frames of a join over a transition are the ones where the two scenes are mixed: the first is still the earlier scene, the later ones differ from both scenes alone."""
+        from vidkit.core import Composition, PillowFrameBlender, SmoothStep
+        from vidkit.scene import Crossfade, Join, LayeredScene, SequentialScene, Slot
+        ease = SmoothStep()
+        comp = Composition(4, 4, 10, 5.0)
+        mk = lambda n: LayeredScene(n, Composition(4, 4, 10, 2.0), ())
+        seq = SequentialScene("S", comp, [mk("A"), mk("B")], [Slot(0, 25), Slot(25, 25)], [Join(4, Crossfade(PillowFrameBlender()))], ease)
+        got = join_seconds(seq, "A", 4, 10, 5.0)
+        self.assertEqual([round(t, 3) for t in got], [2.5, 2.6, 2.7, 2.8])
+        self.assertEqual({scene_at(seq, t, 10) for t in got}, {"B"})
 
     def test_unknown_scene_names_the_ones_there_are(self):
         """VK-106: an unknown scene is an error whose fix lists the scene names."""

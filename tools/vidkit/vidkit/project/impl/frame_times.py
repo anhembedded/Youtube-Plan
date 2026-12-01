@@ -4,6 +4,7 @@ from __future__ import annotations
 from collections.abc import Sequence
 
 from vidkit.core import VidkitError
+from vidkit.scene import Scene
 
 __all__ = ["join_seconds", "label_for", "range_seconds", "scene_at", "scene_seconds"]
 
@@ -45,7 +46,20 @@ def range_seconds(start: float, end: float, every: float | None, count: int | No
     return [start + (end - start) * i / count for i in range(count)]
 
 
-def _slot_of(scene, name: str) -> tuple[int, str]:
+def _frames(count: int | None, default: int) -> int:
+    """How many frames to draw: `count`, or the default when it is not given; under 1 is an error.
+
+    >>> _frames(None, 3), _frames(5, 3)
+    (3, 5)
+    """
+    if count is None:
+        return default
+    if count < 1:
+        raise VidkitError(f"--count {count} is not a number of frames", fix="give --count of at least 1")
+    return count
+
+
+def _slot_of(scene: Scene, name: str) -> tuple[int, str]:
     names = getattr(scene, "scene_names", None)
     if not names:
         raise VidkitError("this video is not a sequence of named scenes", fix="use --at or --from/--to instead")
@@ -55,7 +69,7 @@ def _slot_of(scene, name: str) -> tuple[int, str]:
     raise VidkitError(f"the video has no scene {name}", fix=f"use one of {', '.join(names)}")
 
 
-def scene_seconds(scene, names: Sequence[str], count: int | None, fps: float, seconds: float) -> list[float]:
+def scene_seconds(scene: Scene, names: Sequence[str], count: int | None, fps: float, seconds: float) -> list[float]:
     """The frames of each scene asked for: `count` evenly from its start to its last frame, or three (start, middle, last) by default.
 
     >>> from types import SimpleNamespace as NS
@@ -68,11 +82,11 @@ def scene_seconds(scene, names: Sequence[str], count: int | None, fps: float, se
         k, _ = _slot_of(scene, name)
         slot = scene.slots[k]
         first, last = slot.start / fps, min((slot.start + slot.frames - 1) / fps, seconds - 1 / fps)
-        out.extend(_even(first, max(first, last), count or DEFAULT_SCENE_FRAMES))
+        out.extend(dict.fromkeys(_even(first, max(first, last), _frames(count, DEFAULT_SCENE_FRAMES))))
     return out
 
 
-def join_seconds(scene, name: str, count: int | None, fps: float, seconds: float) -> list[float]:
+def join_seconds(scene: Scene, name: str, count: int | None, fps: float, seconds: float) -> list[float]:
     """The frames across the join of scene `name` and the one after it: evenly over the overlap of a transition, or over half a second either side of a hard cut.
 
     >>> from types import SimpleNamespace as NS
@@ -83,7 +97,7 @@ def join_seconds(scene, name: str, count: int | None, fps: float, seconds: float
     k, n = _slot_of(scene, name)
     if k + 1 >= len(scene.slots):
         raise VidkitError(f"{n} is the last scene, there is no join after it", fix=f"name a scene before the last, e.g. {scene.scene_names[-2] if len(scene.scene_names) > 1 else 'a longer video'}")
-    n_frames = count or DEFAULT_JOIN_FRAMES
+    n_frames = _frames(count, DEFAULT_JOIN_FRAMES)
     boundary = scene.slots[k + 1].start / fps
     overlap = scene.joins[k].frames
     if overlap > 0:
@@ -97,7 +111,7 @@ def join_seconds(scene, name: str, count: int | None, fps: float, seconds: float
     return seen
 
 
-def scene_at(scene, t: float, fps: float) -> str | None:
+def scene_at(scene: Scene, t: float, fps: float) -> str | None:
     """The scene whose frame shows at second `t` (the one `Scene.frame` picks), or `None` for a video that is not a sequence.
 
     >>> from types import SimpleNamespace as NS

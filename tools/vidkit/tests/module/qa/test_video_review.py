@@ -148,13 +148,28 @@ class TestReviewFindings(unittest.TestCase):
 
 
 class TestTileFromFramesInHand(unittest.TestCase):
-    def test_make_and_tile_write_the_same_bytes_and_tile_labels_as_given(self):
-        """VK-106: `make` hands its frames to `tile` with the label of the second, so a `video-review` sheet is byte for byte what `tile` writes; `tile` takes any label."""
-        times = [1.0, 2.0, 3.0]
-        with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b, tempfile.TemporaryDirectory() as c:
-            made = GridSheetMaker(FakeGrabber(), tile=20, columns=2).make(PATH, times, Path(a)).pages[0].read_bytes()
-            frames = [(f"{t:.1f}s", FakeGrabber().grab(PATH, t, 20)) for t in times]
-            tiled = GridSheetMaker(None, tile=20, columns=2).tile(frames, Path(b)).pages[0].read_bytes()
-            other = GridSheetMaker(None, tile=20, columns=2).tile([("1.0s SC-1", frames[0][1])] + frames[1:], Path(c)).pages[0].read_bytes()
-        self.assertEqual(made, tiled)
-        self.assertNotEqual(tiled, other)
+    # SHA-256 (first 16 hex) of the pixels of each page, recorded from `GridSheetMaker.make` before `tile` existed (commit 5c2a3214, FakeGrabber)
+    RECORDED = {
+        "default": (None, [float(i) for i in range(30)], ["7bc79830ce3bd953", "3ddde096a2496ffc", "d3b163ec20879916"]),
+        "small": (dict(tile=20, columns=2, per_sheet=3), [1.0, 2.0, 3.0, 4.0], ["63ce73a313a8e4bf", "c3139a07bf579c5c"]),
+    }
+
+    def test_review_sheets_keep_the_pixels_they_had_before_tile_existed(self):
+        """VK-106: the pages `make` writes today have the pixels recorded from the code before this change (two layouts), so a `video-review` sheet did not change."""
+        import hashlib
+        for name, (kw, times, recorded) in self.RECORDED.items():
+            with self.subTest(name), tempfile.TemporaryDirectory() as d:
+                pages = GridSheetMaker(FakeGrabber(), **(kw or {})).make(PATH, times, Path(d)).pages
+                got = []
+                for page in pages:
+                    with Image.open(page) as im:
+                        got.append(hashlib.sha256(im.convert("RGB").tobytes()).hexdigest()[:16])
+                self.assertEqual(got, recorded)
+
+    def test_tile_labels_each_frame_as_given(self):
+        """VK-106: `tile` writes the label it is given: the same frames under another label make another page."""
+        frames = [(f"{t:.1f}s", FakeGrabber().grab(PATH, t, 20)) for t in (1.0, 2.0)]
+        with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b:
+            one = GridSheetMaker(None, tile=20, columns=2).tile(frames, Path(a)).pages[0].read_bytes()
+            two = GridSheetMaker(None, tile=20, columns=2).tile([("1.0s SC-1", frames[0][1]), frames[1]], Path(b)).pages[0].read_bytes()
+        self.assertNotEqual(one, two)

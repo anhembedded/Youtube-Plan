@@ -8,7 +8,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from vidkit.core import VidkitError
+from vidkit.core import Reporter, VidkitError
 from vidkit.qa import GridSheetMaker
 
 from ..contracts.commands import FrameCommand
@@ -94,7 +94,7 @@ class StandardFrameCommand(FrameCommand):
 
     @staticmethod
     def _seconds(options: FrameOptions, built) -> list[float]:
-        """The seconds to draw, each inside the video, no more than `max_frames` (D-191 3.1)."""
+        """The seconds to draw, each inside the video; a stretch, scene or join is capped at `max_frames`, `--at` is not (its seconds are typed one by one; D-191 3.1)."""
         fps = built.scene.composition.fps
         if options.start is not None:
             if options.end is None:
@@ -108,7 +108,7 @@ class StandardFrameCommand(FrameCommand):
             times = list(options.at)
         if not 0 < options.scale <= 1:
             raise VidkitError(f"--scale {options.scale:g} is not between 0 and 1", fix="give --scale larger than 0 and at most 1")
-        if len(times) > options.max_frames:
+        if not options.at and len(times) > options.max_frames:
             raise VidkitError(f"{len(times)} frames asked, the limit is {options.max_frames}", fix="ask for fewer (a larger --every, a smaller --count) or raise --max-frames")
         for t in times:
             if not 0 <= t < built.seconds:
@@ -137,7 +137,7 @@ class StandardFrameCommand(FrameCommand):
             self._reporter.record_output("sheet", page)
 
 
-def run_video_frame(args: argparse.Namespace, reporter=None) -> int:
+def run_video_frame(args: argparse.Namespace, reporter: Reporter | None = None) -> int:
     """Render the frames at the given seconds to PNG files named by second, and say where they are.
 
     >>> run_video_frame.__name__

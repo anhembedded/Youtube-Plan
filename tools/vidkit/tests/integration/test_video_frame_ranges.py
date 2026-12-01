@@ -46,13 +46,35 @@ class TestVideoFrameRanges(unittest.TestCase):
                 self.assertEqual(sheet.width % 2, 0)
                 self.assertGreater(sheet.height, sheet.width)
 
-    def test_scene_and_join_write_frames(self):
-        """VK-106: `--scene SC-2` writes the default three PNGs; `--join SC-1 --count 3` writes more."""
+    def test_scene_writes_the_default_three_frames_and_join_the_count_asked(self):
+        """VK-106: `--scene SC-2` writes exactly three PNGs; `--join SC-1 --count 3` exactly three in a folder of its own."""
+        with tempfile.TemporaryDirectory() as o1, tempfile.TemporaryDirectory() as o2:
+            self.assertEqual(self._run("--scene", "SC-2", "--out", o1).returncode, 0)
+            self.assertEqual(len(list(Path(o1).glob("t*.png"))), 3)
+            self.assertEqual(self._run("--join", "SC-1", "--count", "3", "--out", o2).returncode, 0)
+            self.assertEqual(len(list(Path(o2).glob("t*.png"))), 3)
+
+    def test_join_sheet_is_one_row_of_its_tiles(self):
+        """VK-106: `--join SC-1 --count 3 --sheet` is one row: three tiles wide, one tile and a label strip high."""
+        with tempfile.TemporaryDirectory() as out, tempfile.TemporaryDirectory() as out2:
+            data = json.loads(self._run("--join", "SC-1", "--count", "3", "--sheet", "--scale", "0.25", "--out", out, "--json").stdout)
+            full = json.loads(self._run("--at", "1", "--scale", "0.25", "--out", out2, "--json").stdout)
+            with Image.open(data["outputs"][0]["path"]) as sheet, Image.open(full["outputs"][0]["path"]) as one:
+                self.assertEqual((sheet.width, sheet.height), (3 * one.width, one.height + 18))
+
+    def test_scale_outside_zero_to_one_is_an_error_with_a_fix(self):
+        """VK-106: `--scale` 0 and 1.5 stop with exit 1 and a fix."""
+        for value in ("0", "1.5"):
+            r = self._run("--at", "1", "--scale", value, "--json")
+            self.assertEqual(r.returncode, 1)
+            self.assertTrue(json.loads(r.stdout)["error"]["fix"])
+
+    def test_at_has_no_frame_limit(self):
+        """VK-106: more seconds than `--max-frames` given with `--at` still draw (the old command had no limit)."""
         with tempfile.TemporaryDirectory() as out:
-            self.assertEqual(self._run("--scene", "SC-2", "--out", out).returncode, 0)
-            self.assertEqual(len(list(Path(out).glob("t*.png"))), 3)
-            self.assertEqual(self._run("--join", "SC-1", "--count", "3", "--out", out).returncode, 0)
-            self.assertGreaterEqual(len(list(Path(out).glob("t*.png"))), 5)
+            seconds = [str(round(i * 0.1, 1)) for i in range(61)]
+            self.assertEqual(self._run("--at", *seconds, "--scale", "0.1", "--out", out).returncode, 0)
+            self.assertEqual(len(list(Path(out).glob("t*.png"))), 61)
 
     def test_join_of_the_last_scene_is_an_error_with_a_fix(self):
         """VK-106: no join after the last scene."""
