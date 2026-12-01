@@ -89,6 +89,7 @@ Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây
 ## Notes (newest first)
 - **2026-12-01** — Cập nhật trạng thái: lập bảng lỗi đã biết chưa sửa (§4a, 17 mục nhỏ, không lỗi chặn); sổ theo dõi và bảng task cập nhật; I và J chưa làm, K chờ hai task đó.
 - **2026-12-01** — Rà sớm C đến H (phiên mới chỉ đọc, owner yêu cầu; không thay EPIC-034K): không lỗi chặn; C và E đạt; F, G, H đạt kèm lỗi lớn, đã sửa cùng ngày (xem Notes từng task); các lỗi nhỏ còn lại nằm trong Notes, rà chính thức K đọc lại.
+- **2026-12-01** — Tìm và sửa nguyên nhân `DL-3` (extractor phụ đề thiếu `-copyts`, lệch +21 ms do AAC khởi động): bốn mức test sạch lần đầu (356 / 828 / 88 / 47).
 - **2026-12-01** — Owner quyết sau rà K ([D-193](../../../Docs/Decisions/D-193_vidkit-doctor-node-info.md)): `ENV-7`, `ENV-8` thành `INFO`; giữ nguyên F-1, F-06, `sample` của ước lượng.
 - **2026-12-01** — EPIC-034K xong: rà độc lập hai vòng (vòng 1: 0 chặn, 1 lớn, 12 nhỏ; vòng 2: PASS). Còn chờ owner: C-1, F-1, F-06; bốn test `DL-3` có sẵn. Epic chưa đóng.
 - **2026-12-01** — EPIC-034J xong: mười tệp hướng dẫn, quy trình và mẫu trỏ về `inspection.md` và USAGE ở đúng bước. Kế tiếp: EPIC-034K (rà độc lập C đến J).

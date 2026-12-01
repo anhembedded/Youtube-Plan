@@ -138,6 +138,7 @@ Không có mục "Ghi nhận" nào bị người rà vòng 2 nâng thành chặn
 ## Notes (2026-12-01)
 - K đóng với hai vòng; vòng cuối không còn lỗi chặn hay lớn (tiêu chí 1).
 - **Owner đã quyết (2026-12-01, [D-193](../../../../Docs/Decisions/D-193_vidkit-doctor-node-info.md)):** hạ `ENV-7`, `ENV-8` xuống `INFO` (đóng C-1, F-11 mục 3, R2-2); giữ nguyên các mục còn lại (F-1 mức `error`, F-06, `sample`). Danh sách ngay dưới là bản trước quyết định.
+- **Cập nhật 2026-12-01:** bốn test `DL-3` hết lỗi: `FfmpegSubtitleExtractor` thiếu `-copyts` (AAC khởi động đẩy mốc container xuống -0,021 s, cue lệch +21 ms); đã sửa kèm test hồi quy; bốn mức sạch (unit 356, module 828, integration 88, regression 47). Hai test `test_video_review_json_...` và `test_video_make_json_...` cũng đạt. Các dòng "`DL-3` có sẵn" ở trên là trạng thái lúc rà.
 - **Còn treo, cần owner hay Planner (không chặn K):** C-1 (`ENV-3`, `ENV-7`, `ENV-8` luôn `FLAG` khi thiếu; kéo theo F-11 mục 3 và R2-2), F-1 (`LINT-SUBJECT`, `LINT-SAFE-AREA` mức `error` chặn dựng), F-06 (`video-doctor` ngoài Git), bốn test `DL-3` có sẵn ở bản gốc (nguyên nhân chưa tìm), `sample` của ước lượng lệch +54% đến +743% (Notes của I).
 - **Chưa làm, ghi nhận:** F-02, F-05, F-08, F-09, F-10, F-12, F-13; 17 lỗi nhỏ của README §4a (10 còn, 7 chưa kiểm lại).
 - `check_docs.py` chưa chạy trọn trên cả hai vòng: chỉ bản `--diff` cho phần tài liệu; phần test của nó phụ thuộc vào cùng bốn test `DL-3` có sẵn.

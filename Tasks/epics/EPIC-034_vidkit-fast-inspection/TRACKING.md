@@ -79,6 +79,7 @@ gantt
 | 2026-12-01 | EPIC-034I | Xong: `--estimate-only`, khóa `estimate`, `run-times.jsonl`; `VK-112` mốc `B`; `history` lệch -3,9% đến +8,9% trên `VP-021_en` và `VP-011_en`, hai mức; `sample` lệch +54% đến +743%. |
 | 2026-12-01 | EPIC-034J | Xong: mười tệp hướng dẫn, quy trình và mẫu nêu `video-doctor`, `--sheet`, `--info`, `--compare`, `video-sound`, `--estimate-only` ở đúng bước; Mermaid không đổi. |
 | 2026-12-01 | EPIC-034K | Xong: rà độc lập hai vòng; vòng 1 0 chặn, 1 lớn (thiếu test `--estimate-only` với `motions`), 12 nhỏ; vòng 2 PASS. Còn chờ owner: C-1, F-1, F-06. |
+| 2026-12-01 | `DL-3` | Nguyên nhân: extractor phụ đề thiếu `-copyts`; sửa kèm test hồi quy; bốn mức test sạch (356 / 828 / 88 / 47). |
 | 2026-12-01 | Rà sớm D | Phiên mới chỉ đọc (owner yêu cầu): PASS, 4 lỗi lớn đã sửa (`44b99bcb`), lỗi nhỏ ghi ở README §4a. |
 | 2026-12-01 | Rà sớm C đến H | Phiên mới chỉ đọc (owner yêu cầu): không lỗi chặn; lỗi lớn của F, G, H đã sửa (`06cc25a0`); 17 lỗi nhỏ chưa sửa ở README §4a, K đọc lại. |
 
