@@ -269,7 +269,8 @@ class StandardBuildCommand(BuildCommand):
             if options.lint_only or any(f.severity == "error" for f in findings):
                 return 1 if any(f.severity == "error" for f in findings) else 0
             codec = None if options.audio_only else choose_codec(options, reporter=self._reporter)
-            if self._estimate(options, project, built, ctx, codec, phases) or options.estimate_only:
+            self._estimate(options, project, built, ctx, codec, phases)
+            if options.estimate_only:
                 return 0
             return self._deliver(options, project, built, ctx, profile.suffix, watch, t_start, phases, codec)
         except (VidkitError, OSError) as e:
@@ -277,19 +278,18 @@ class StandardBuildCommand(BuildCommand):
             self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
-    def _estimate(self, options: BuildOptions, project, built, ctx, codec: str | None, phases: dict[str, float]) -> bool:
-        """Print and record the estimate before the build (VK-112); `True` when there is none to give (`--audio-only` draws no frames). Writes no file."""
+    def _estimate(self, options: BuildOptions, project, built, ctx, codec: str | None, phases: dict[str, float]) -> None:
+        """Print and record the estimate before the build (VK-112); `--audio-only` draws no frames, so it has none. Writes no file."""
         if codec is None:
             if options.estimate_only:
                 self._reporter.info("estimate: none, --audio-only draws no frames")
-            return True
+            return
         workers = workers_for(available_cores(), options.workers)
         renderer = self._renderer(1) if callable(self._renderer) else self._renderer
         history = self._history_for(project.output)
         found = self._estimator.estimate(built, ctx, renderer, options.quality, codec, workers, phases, history)
         self._reporter.info(found.line())
         self._reporter.record_data("estimate", found.to_dict())
-        return False
 
     def _remember(self, options: BuildOptions, project, built, codec: str | None, phases: dict[str, float]) -> None:
         """Add this build to the run-time history."""
