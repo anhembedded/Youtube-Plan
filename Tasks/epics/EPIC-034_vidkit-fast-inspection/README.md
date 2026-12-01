@@ -43,7 +43,7 @@
 | [EPIC-034E](completed/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu (tính năng 1) (`Execution` · Reasoning: `Medium`) | D | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034F](completed/EPIC-034F_layout-lint.md) | Lint bố cục: hình chính, vùng an toàn, tương phản, phông (tính năng 2) (`Execution` · Reasoning: `High`) | E | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034H](completed/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ theo cảnh (tính năng 5) (`Execution` · Reasoning: `Medium`) | C | 🟡 | ✅ Done (2026-12-01) |
-| [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Báo trước thời gian dựng (tính năng 7) (`Execution` · Reasoning: `Medium`) | H | 🟡 | 🔵 Backlog (`Ready`) |
+| [EPIC-034I](completed/EPIC-034I_run-time-estimate.md) | Báo trước thời gian dựng (tính năng 7) (`Execution` · Reasoning: `Medium`) | H | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập mã và hướng dẫn C đến J (`Review` · Reasoning: `Medium`) | C to J | 🟡 | 🔵 Backlog (`Draft`) |
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, gọi theo cảnh, thu nhỏ, tờ ghép, dải chuyển động (tính năng 3) (`Execution` · Reasoning: `Medium`) | B | 🟢 | ✅ Done (2026-12-01) |
 | [EPIC-034G](completed/EPIC-034G_compare-before-after.md) | So trước và sau (tính năng 4) (`Execution` · Reasoning: `Low`) | F | 🟢 | ✅ Done (2026-12-01) |
@@ -89,6 +89,7 @@ Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây
 ## Notes (newest first)
 - **2026-12-01** — Cập nhật trạng thái: lập bảng lỗi đã biết chưa sửa (§4a, 17 mục nhỏ, không lỗi chặn); sổ theo dõi và bảng task cập nhật; I và J chưa làm, K chờ hai task đó.
 - **2026-12-01** — Rà sớm C đến H (phiên mới chỉ đọc, owner yêu cầu; không thay EPIC-034K): không lỗi chặn; C và E đạt; F, G, H đạt kèm lỗi lớn, đã sửa cùng ngày (xem Notes từng task); các lỗi nhỏ còn lại nằm trong Notes, rà chính thức K đọc lại.
+- **2026-12-01** — EPIC-034I xong: `--estimate-only`, `estimate`, `run-times.jsonl`; `history` lệch dưới 9% trên hai dự án thật, hai mức; `sample` lệch +54% đến +743%. Kế tiếp: EPIC-034J.
 - **2026-12-01** — EPIC-034H xong: `video-sound` (bảng âm thanh theo cảnh, khóa `sound`, `SOUND-UNDER`, `SOUND-SILENCE`), `MediaMeter.levels_between`, `mean_between`. Kế tiếp: EPIC-034I.
 - **2026-12-01** — EPIC-034C xong: `video-doctor` (`ENV-1` đến `ENV-12`) và `CHECK-MOTION-DEPS` của `video-check`. Kế tiếp: EPIC-034H.
 - **2026-12-01** — EPIC-034G xong: `video-frame --compare` (tờ hai cột `cũ | mới`, `frames[].diff`). Kế tiếp: EPIC-034C.

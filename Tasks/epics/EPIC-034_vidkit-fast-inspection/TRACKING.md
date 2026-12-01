@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-A, B, D, E, F, G, C, H xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
+A, B, D, E, F, G, C, H, I xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
 
 ```mermaid
 gantt
@@ -34,7 +34,7 @@ gantt
     EPIC-034F Lint bo cuc                   :done, f, 2026-12-01, 1d
     EPIC-034G So truoc va sau               :done, g, 2026-12-01, 1d
     EPIC-034H Am thanh thanh bang chu       :done, h, 2026-12-01, 1d
-    EPIC-034I Uoc luong thoi gian dung      :i, after h, 2d
+    EPIC-034I Uoc luong thoi gian dung      :done, i, 2026-12-01, 1d
     EPIC-034J Huong dan va quy trinh        :j, after f g h i c, 1d
     EPIC-034K Ra doc lap C den J            :k, after j, 1d
     Dong epic                               :milestone, m1, after k, 0d
@@ -51,7 +51,7 @@ gantt
 | [EPIC-034E](completed/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
 | [EPIC-034F](completed/EPIC-034F_layout-lint.md) | Lint bố cục | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
 | [EPIC-034H](completed/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
-| [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Ước lượng thời gian dựng | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-034I](completed/EPIC-034I_run-time-estimate.md) | Ước lượng thời gian dựng | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
 | [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập C đến J | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, tờ ghép | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
 | [EPIC-034G](completed/EPIC-034G_compare-before-after.md) | So trước và sau | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
@@ -76,6 +76,7 @@ gantt
 | 2026-12-01 | EPIC-034G | Xong: `video-frame --compare`, `FrameDiff`, `frames[].diff`; `VK-109` mốc `B`; bốn giây trên `VP-021_en` 6,6 giây. |
 | 2026-12-01 | EPIC-034C | Xong: `video-doctor`, `EnvironmentProbe`, `CHECK-MOTION-DEPS`; `VK-111` mốc `B`; trên máy này thấy thiếu `raqm`, Node.js, `node_modules`. |
 | 2026-12-01 | EPIC-034H | Xong: `video-sound`, `MediaMeter.levels_between`/`mean_between`, `SOUND-UNDER`, `SOUND-SILENCE`; `VK-110` mốc `B`; `lufs` lệch `AU-1` 0,2 LU trên `VP-021_en`. |
+| 2026-12-01 | EPIC-034I | Xong: `--estimate-only`, khóa `estimate`, `run-times.jsonl`; `VK-112` mốc `B`; `history` lệch -3,9% đến +8,9% trên `VP-021_en` và `VP-011_en`, hai mức; `sample` lệch +54% đến +743%. |
 | 2026-12-01 | Rà sớm D | Phiên mới chỉ đọc (owner yêu cầu): PASS, 4 lỗi lớn đã sửa (`44b99bcb`), lỗi nhỏ ghi ở README §4a. |
 | 2026-12-01 | Rà sớm C đến H | Phiên mới chỉ đọc (owner yêu cầu): không lỗi chặn; lỗi lớn của F, G, H đã sửa (`06cc25a0`); 17 lỗi nhỏ chưa sửa ở README §4a, K đọc lại. |
 
@@ -88,4 +89,4 @@ gantt
 | D-191 đạt rà (B) | C đến J | Owner cho vòng 3 | ✅ Resolved (vòng 3 PASS) |
 | Owner trả lời Q-045 (bảy lớp dữ liệu vào danh sách ngoại lệ `VK-49`) | C, E, F, G, H, I | Owner | ✅ Resolved (SRC-532) |
 | 17 lỗi nhỏ chưa sửa của rà sớm D, C đến H ([README §4a](README.md)) | K | K đọc lại; owner quyết C-1 (`ENV-3`, `ENV-7` mức `FLAG`) và F-1 (mức `error` của `LINT-SUBJECT`, `LINT-SAFE-AREA`) | 🟡 Open (không chặn) |
-| EPIC-034I và EPIC-034J chưa làm | K | Làm I rồi J, sau đó K | 🔵 Pending |
+| EPIC-034J chưa làm | K | Làm J, sau đó K | 🔵 Pending |

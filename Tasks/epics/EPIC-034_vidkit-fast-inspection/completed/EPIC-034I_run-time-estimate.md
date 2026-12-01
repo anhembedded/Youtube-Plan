@@ -1,6 +1,6 @@
 # EPIC-034I — Lệnh dựng báo trước thời gian chạy
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-01)
 **Task type:** Execution
 **Reasoning demand:** Medium — ước lượng từ lịch sử và lần vẽ thử, đo sai số trên dự án thật.
 **Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034H (một chuỗi).
@@ -43,9 +43,9 @@
 | CR-1 | Đủ chính xác để chọn mức chất lượng | `history` sai số dưới 30% trên hai dự án, hai mức chất lượng | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `video-build` và `video-make` in ước lượng và ghi khóa `estimate`; `--estimate-only` không ghi tệp nào (CR-1).
-- [ ] 2. Bảng ước lượng và thời gian thật (hai dự án, hai mức) trong Notes; `history` dưới 30%.
-- [ ] 3. SPEC `VK-112` mốc `B`; USAGE §2 và hướng dẫn `use-vidkit` có cờ, cùng commit với mã.
+- [x] 1. `video-build` và `video-make` in ước lượng và ghi khóa `estimate`; `--estimate-only` không ghi tệp nào (CR-1).
+- [x] 2. Bảng ước lượng và thời gian thật (hai dự án, hai mức) trong Notes; `history` dưới 30%.
+- [x] 3. SPEC `VK-112` mốc `B`; USAGE §2 và hướng dẫn `use-vidkit` có cờ, cùng commit với mã.
 
 ## 4. Approach
 
@@ -77,14 +77,25 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-build examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --estimate-only --json` | Khóa `estimate`; không tệp mới trong `build/` | Not done | Not done |
-| 2 | `cd tools/vidkit && python run_tests.py`; dựng hai dự án thật | Bốn mức đạt; bảng sai số | Not done | Not done |
-| 3 | `grep -n "estimate-only" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
+| 1 | `cd tools/vidkit && python examples/sample-video/prepare.py` (tạo ảnh và clip của dự án mẫu, Git bỏ qua), rồi `cd tools/vidkit && python -m vidkit video-build examples/sample-video/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en --repo examples/sample-video --estimate-only --json` | Khóa `estimate`; không tệp mới trong `build/` | `tests/integration/test_video_build_estimate.py` (2026-12-01): `--estimate-only` thoát 0, danh sách tệp không đổi, khóa `estimate` có `seconds`, `method`, `parts` | Pass |
+| 2 | `cd tools/vidkit && python run_tests.py`; dựng hai dự án thật | Bốn mức đạt; bảng sai số | Bảng trong Notes; unit 356 đạt; module 824: 1 lỗi có sẵn (`DL-3`); integration 88: 3 lỗi có sẵn (`DL-3`); regression 46 đạt | Pass cho `history` (4 phép đo dưới 30%); bốn mức chưa sạch vì `DL-3` có sẵn |
+| 3 | `grep -n "estimate-only" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | USAGE §2 hàng `video-build` và `.agents/skills/use-vidkit/SKILL.md` bước 5 có `--estimate-only` | Pass |
 
 - **Independent review:** Pending — EPIC-034K.
 
-## Resume
-- **Last verified (2026-12-01):** mã và tài liệu đã viết (bước 1, 2, 3, 5, 6 của §4.2); unit 356 đạt; 4 test integration/module mới của ước lượng đạt; trên dự án mẫu `history` 3,7 s so với thật 3,85 s.
-- **Chưa xong:** (a) `cd tools/vidkit && python run_tests.py` bốn mức chưa chạy hết (4 test lỗi cũ do thiếu OpenCV đã được cài `opencv-python-headless`; cần xác nhận hết); (b) bước 4: bảng sai số trên hai dự án thật, mỗi dự án hai mức (không dùng dự án có `motions`: máy này thiếu Node.js; `sample` của VP-021_en cho 2051 s, nghi quá cao, cần đo thật); (c) `status_page.py`, `check_docs.py`; (d) ghi Notes, AC, chuyển sang `completed/`, board, TRACKING, README epic.
-- **Đã sửa ngoài kế hoạch:** vẽ mẫu ở tiến trình cha làm `ParallelSceneRenderer` treo khi OpenCV có mặt, nên ước lượng ép OpenCV một luồng (`_one_thread_for_pictures`). Ba test cũ chỉ đổi chỗ nối dây (`FakeRunEstimator`, `codec=None`); khớp lịch sử thêm cỡ khung `size` (ngoài `quality` và `encoder` của D-191 §3.7), vì `--draft-scale` đổi cỡ.
-- **Next action:** chạy `python run_tests.py`, đo bảng sai số, rồi hoàn tất §7 của execute-task.
+## Notes (2026-12-01)
+- Cài đúng D-191 §3.7: `RunEstimate` (thêm vào `DATA_ALLOWLIST`, Q-045), `RunHistory`/`JsonlRunHistory`, `RunEstimator`/`StandardRunEstimator` (`history`, `sample`), `choose_codec` tách khỏi `make_encoder` để ước lượng dùng bộ mã hóa thật, `--estimate-only` ở `video-build` và `video-make` (video-make chỉ kiểm đầu vào rồi ước lượng, bỏ bước phụ đề vì nó ghi tệp), khóa `estimate`, sổ `<output>/run-times.jsonl` ghi sau mỗi lần dựng. Sai số đo là ước lượng so với `video-build total` thật.
+- **Bảng sai số** (máy này, 2026-12-01, `libx264`, lần 1 chưa có lịch sử nên là `sample`, lần 2 là `history`; ước lượng trừ thật chia thật):
+
+| Dự án | Mức | `sample`: ước / thật | `history`: ước / thật |
+| :--- | :--- | :--- | :--- |
+| `VP-021_en` (5336 khung) | `preview` | 288 s / 140,3 s (+105%) | 140 s / 128,6 s (+8,9%) |
+| `VP-021_en` | `sample` | 1931 s / 1253 s (+54%) | 1252 s / 1278 s (-2,0%) |
+| `VP-011_en` | `preview` | 165 s / 19,6 s (+743%) | 18 s / 18,7 s (-3,9%) |
+| `VP-011_en` | `sample` | 542 s / 119,6 s (+353%) | 118 s / 120,5 s (-2,1%) |
+
+  `history` đạt đích dưới 30% trên cả hai dự án, hai mức (đích là của thiết kế, không phải số đo; `VP-021_en` và `VP-011_en` đều ở cùng một máy, mỗi ô một lần đo: không có độ lặp). `sample` đo được lệch rất lớn về phía thừa (+54% đến +743%), đúng như D-191 §3.7 chỉ cho ghi sai số của nó. Nguyên nhân nghi ngờ, chưa kiểm: mỗi khung mẫu vẽ lạnh (nạp và co ảnh lần đầu), trong khi khi dựng thật ảnh được giữ trong bộ nhớ; có thể sửa bằng cách vẽ khung khởi động trước khi đo (việc của Planner).
+- **Ngoài kế hoạch:** (1) vẽ khung mẫu ở tiến trình cha khi OpenCV đã nạp làm `ParallelSceneRenderer` treo (fork sau khi cha dùng luồng OpenCV), nên bộ ước lượng ép OpenCV một luồng trước khi vẽ mẫu. (2) Khớp lịch sử thêm cỡ khung `size` ngoài `quality` và `encoder` của D-191 §3.7, vì `--draft-scale` đổi cỡ. (3) Ba test cũ đổi ở chỗ nối dây (thêm `FakeRunEstimator`, thêm `codec=None` vào một lambda `make_encoder`), kết quả không đổi; `FakeRunEstimator` ở `tests/fakes/doubles.py`.
+- **Test có sẵn đang lỗi, không do task này:** 4 test lỗi vì hàng `DL-3` (`first difference at cue 1`) FLAG làm `video-build`/`video-make` thoát 1 (`test_json_output.test_video_make_json_has_rows_sheets_video_and_manifest`, `test_mkv_delivery` hai test, `test_sample_project` một test); cũng FLAG trên bản chưa sửa (kiểm bằng stash). Cần Planner xem. Máy này thiếu OpenCV lúc đầu nên mức `preview` và `final` lỗi; đã cài `opencv-python-headless`. Với OpenCV, `tests/module/render/test_parallel` treo khi chạy cùng cả bộ vì tiến trình test đã dùng luồng OpenCV rồi fork; chạy bộ với `OPENCV_FOR_THREADS_NUM=1` thì qua.
+- Chưa kiểm: dự án có `motions` ở máy thật (máy này thiếu Node.js; `VP-022_en` chỉ ước lượng `sample` ra 425 s, không dựng); mức `final`; máy có bộ mã hóa phần cứng (`encoder` ghi `libx264`).
+- Rà độc lập: chờ EPIC-034K.
