@@ -9,7 +9,7 @@
 **Size:** M — sổ thời gian, ước lượng, đo.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034H](EPIC-034H_audio-as-text.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
+**Depends on:** [EPIC-034H](../completed/EPIC-034H_audio-as-text.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.7
 
 ---
 

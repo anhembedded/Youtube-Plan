@@ -136,13 +136,24 @@ FACTS_OK = MediaFacts(1080, 1920, 30.0, 2.0, 1, 1)
 class FakeMeter(MediaMeter):
     """A meter that returns what it was given and records how often each question was asked."""
 
-    def __init__(self, levels=Levels(-14.0, 5.0, -2.0), black=(), freeze=(), silence=(), luma=([100.0] * 300, [1.0] * 300)):
+    def __init__(self, levels=Levels(-14.0, 5.0, -2.0), black=(), freeze=(), silence=(), luma=([100.0] * 300, [1.0] * 300), means=None):
         self._levels, self._black, self._freeze, self._silence, self._luma = levels, list(black), list(freeze), list(silence), luma
+        self._means = {} if means is None else means      # file name -> mean volume of any stretch of it, or one number for every file
         self.asked: list[str] = []
 
     def levels(self, path):
         self.asked.append("levels")
         return self._levels
+
+    def levels_between(self, path, start, end):
+        self.asked.append("levels_between")
+        return self._levels
+
+    def mean_between(self, path, start, end):
+        self.asked.append("mean_between")
+        if callable(self._means):
+            return self._means(Path(path).name, start, end)
+        return self._means.get(Path(path).name, -30.0) if isinstance(self._means, dict) else self._means
 
     def black(self, path, seconds, picture):
         self.asked.append("black")

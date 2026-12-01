@@ -16,12 +16,20 @@ class MediaMeter(ABC):
     """Measures a rendered video file (the only part of the review that runs a media tool).
 
     >>> sorted(MediaMeter.__abstractmethods__)
-    ['black', 'freeze', 'levels', 'luma', 'silence']
+    ['black', 'freeze', 'levels', 'levels_between', 'luma', 'mean_between', 'silence']
     """
 
     @abstractmethod
     def levels(self, path: Path) -> Levels:
         """Integrated loudness, loudness range and peak of the audio; `MediaError` naming the file when it cannot be measured."""
+
+    @abstractmethod
+    def levels_between(self, path: Path, start: float, end: float) -> Levels:
+        """Integrated loudness, loudness range and sample peak of the audio between `start` and `end` seconds of the file (`video-sound` reads a scene this way, VK-110)."""
+
+    @abstractmethod
+    def mean_between(self, path: Path, start: float, end: float) -> float | None:
+        """The mean volume (`volumedetect`, dB) of the audio between `start` and `end` seconds, the kind of number the music bed is planned with; `None` when the stretch is silent (the filter reports about -91 dB for zeros)."""
 
     @abstractmethod
     def black(self, path: Path, seconds: float, picture: float) -> list[tuple[float, float]]:

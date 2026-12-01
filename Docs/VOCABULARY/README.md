@@ -73,6 +73,7 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
+| **Âm thanh theo cảnh (`video-sound`)** | Lệnh trộn âm thanh không dựng hình rồi in một bảng theo cảnh (độ to, đỉnh, mức giọng và nhạc, hiệu hai mức `voice_over_music_db`, khoảng lặng, cue) và khóa JSON `sound`; cảnh báo `SOUND-UNDER` (nhạc quá gần giọng) và `SOUND-SILENCE` (lặng trong lời). Dành cho người không nghe được; `VO-1` vẫn là việc của người (D-191 §3.5, D-186, VK-110). |
 | **Kiểm môi trường (`video-doctor`)** | Lệnh in một hàng `ENV-n` cho mỗi thứ vidkit cần trên máy này (Python, Pillow và `raqm`, ffmpeg, Node.js và Remotion, bộ mã hóa, phông của gói); `FLAG` là thiếu thứ bắt buộc kèm cách sửa, `INFO` là thiếu thứ tùy chọn; thoát 1 khi có `FLAG`. `video-check` thêm `CHECK-MOTION-DEPS` khi dự án có `motions` mà Remotion chưa sẵn (D-191 §3.6, VK-111). |
 | **So trước sau (`video-frame --compare`)** | Vẽ cùng các giây từ tệp cảnh cũ và từ tệp của dự án, ghi tờ hai cột `cũ \| mới` và số đo khác nhau `mean`, `changed` của từng khung; chỉ đọc hai tệp cảnh, không quyết bản nào tốt hơn (D-191 §3.4, VK-109). |
 | **Hình chính (`subjects`)** | Khóa của tệp cảnh khai vùng chủ thể của mỗi ảnh (`{"VA-01": [[x0, y0, x1, y1]]}`, điểm ảnh của ảnh sau khi cắt); `LINT-SUBJECT` báo chữ đè lên đó (D-191 §3.3, VK-108). |

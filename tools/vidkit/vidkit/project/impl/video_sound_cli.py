@@ -1,0 +1,97 @@
+"""The `video-sound` command: the sound of each scene as a table, before the video is drawn (D-191 3.5, VK-110)."""
+from __future__ import annotations
+
+import argparse
+from dataclasses import replace
+from pathlib import Path
+
+from vidkit.core import SoundMixer, VidkitError
+from vidkit.media import FfmpegMeter, FfmpegSoundMixer
+from vidkit.qa import MediaMeter
+
+from ..contracts.commands import SoundCommand
+from ..models.options import SoundOptions
+from .console_reporter import ConsoleReporter
+from .json_niche_pack_loader import JsonNichePackLoader
+from .json_project_loader import JsonProjectLoader
+from .output_mode import add_json_argument
+from .repo_root import find_repo_root
+from .scene_file_reader import SceneFileReader
+from .scene_sound_report import DEFAULT_UNDER_MARGIN_DB, classify, cue_row, measure_scenes, sound_findings, table_lines
+from .video_build_cli import compose_video
+
+__all__ = ["StandardSoundCommand", "add_sound_arguments", "run_video_sound"]
+
+
+def add_sound_arguments(parser: argparse.ArgumentParser) -> None:
+    """Options of `video-sound`.
+
+    >>> p = argparse.ArgumentParser(); add_sound_arguments(p); p.parse_args(["f", "--under-margin", "4"]).under_margin
+    4.0
+    """
+    parser.add_argument("folder", type=Path, help="the project folder")
+    parser.add_argument("--scenes", type=Path, default=None, help="read this scene file instead of the project's")
+    parser.add_argument("--under-margin", dest="under_margin", type=float, default=None, help=f"dB of slack below the niche pack's lower bed limit before SOUND-UNDER (default {DEFAULT_UNDER_MARGIN_DB:g}: the mean level of a scene moves a few dB)")
+    parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
+    add_json_argument(parser)
+
+
+class StandardSoundCommand(SoundCommand):
+    """Builds the scenes without drawing, mixes the sound three times into `<output>/sound/` (the full mix as `video-build` makes it, the voice alone and the music alone, both left at their real levels) and measures
+    each scene. It touches no video, manifest or review (VK-110)."""
+
+    def __init__(self, project_loader, pack_loader, meter: MediaMeter, mixer: SoundMixer, reporter, repo_finder=find_repo_root) -> None:
+        self._project_loader, self._pack_loader, self._meter, self._mixer, self._reporter, self._repo_finder = project_loader, pack_loader, meter, mixer, reporter, repo_finder
+
+    def _mix(self, built, rows, out: Path, name: str) -> dict[str, Path | None]:
+        """The full mix (normalised as the build does), the voice alone and the music alone (not normalised, so the real difference between them stays)."""
+        out.mkdir(parents=True, exist_ok=True)
+        voice, music = [c for c, kind, _ in rows if kind == "voice"], [c for c, kind, _ in rows if kind == "music"]
+        mixes = {"full": self._mixer.mix(built.cues, built.seconds, out / f"{name}_all.wav", built.loudness),
+                 "voice": self._mixer.mix(voice, built.seconds, out / f"{name}_voice.wav", None),
+                 "music": self._mixer.mix(music, built.seconds, out / f"{name}_music.wav", None) if music else None}
+        for kind, path in mixes.items():
+            if path is not None:
+                self._reporter.record_output(f"sound-{kind}", path)
+        return mixes
+
+    def run(self, options: SoundOptions) -> int:
+        """Mix, measure, print the table, record the `sound` key and the findings; returns 0 unless an error stops it."""
+        try:
+            repo = options.repo or self._repo_finder(options.folder)
+            project = self._project_loader.load(options.folder)
+            if options.scenes is not None:
+                if not options.scenes.is_file():
+                    raise VidkitError(f"scene file not found: {options.scenes}", file=str(options.scenes), fix="pass an existing scenes.json path to --scenes")
+                project = replace(project, scenes=options.scenes.resolve())
+            pack = self._pack_loader.load(project.niche)
+            built, _, _ = compose_video(project, pack, reporter=self._reporter)
+            spec = SceneFileReader().read(Path(project.scenes or project.folder / "scenes.json"), project.lang)
+            rows = [(cue, kind, cue_row(cue, kind, built.seconds)) for cue in built.cues for kind in [classify(cue, project, spec)]]
+            mixes = self._mix(built, rows, project.output / "sound", project.name)
+            scenes = measure_scenes(self._meter, mixes, built.scene_spans, rows, built.seconds, pack.review.silence_seconds, pack.review.silence_noise_db)
+            whole = self._meter.levels(mixes["full"])
+            margin = DEFAULT_UNDER_MARGIN_DB if options.under_margin_db is None else options.under_margin_db
+            for line in table_lines(scenes, (whole.integrated, whole.peak)):
+                self._reporter.info(line)
+            for code, message, scene, second, fix in sound_findings(scenes, pack.review.silence_noise_db, *pack.bed_below_db, margin):
+                self._reporter.info(f"WARNING {code} {scene} {second:.1f} s: {message}")
+                self._reporter.record_finding(code, "warning", message, scene, second, None, fix)
+            self._reporter.record_data("sound", {"scenes": [s.to_dict() for s in scenes], "whole": {"lufs": whole.integrated, "peak_dbfs": whole.peak}})
+            return 0
+        except (VidkitError, OSError) as e:
+            self._reporter.error(f"ERROR: {e}")
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
+            return 1
+
+
+def run_video_sound(args: argparse.Namespace, reporter=None) -> int:
+    """Measure the sound of each scene of a project and return the exit code.
+
+    >>> run_video_sound.__name__
+    'run_video_sound'
+    """
+    options = SoundOptions(args.folder, getattr(args, "scenes", None), getattr(args, "repo", None), getattr(args, "under_margin", None))
+    repo = options.repo or find_repo_root(options.folder)
+    command = StandardSoundCommand(JsonProjectLoader(repo), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegSoundMixer(), reporter or ConsoleReporter(), find_repo_root)
+    return command.run(options)

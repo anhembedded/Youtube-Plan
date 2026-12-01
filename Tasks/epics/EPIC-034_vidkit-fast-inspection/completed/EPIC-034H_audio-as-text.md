@@ -1,6 +1,6 @@
 # EPIC-034H — Âm thanh thành bảng chữ theo cảnh: độ to, khoảng lặng, cue, giọng so nhạc
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-01)
 **Task type:** Execution
 **Reasoning demand:** Medium — dùng lại bộ trộn và bộ đo, thêm đo theo đoạn.
 **Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034C (một chuỗi).
@@ -82,8 +82,21 @@ Hàng `AU-` của `video-review` đo âm thanh cả video và cần video đã d
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python -m vidkit video-sound ../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/produce/VP-021_en --json` | Khóa `sound` có mỗi cảnh; cue phân loại đúng (nhạc và tiếng động chung thư mục) | Not done | Not done |
-| 2 | `cd tools/vidkit && python run_tests.py`; so `video-review` trên một dự án thật | Bốn mức đạt; lệch < 1 LU | Not done | Not done |
-| 3 | `grep -n "video-sound" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
+| 1 | `cd tools/vidkit && python -m vidkit video-sound ../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/produce/VP-021_en --json` | Khóa `sound` có mỗi cảnh; cue phân loại đúng (nhạc và tiếng động chung thư mục) | `python -m vidkit video-sound .../VP-021_en --json` (2026-12-01): khóa `sound` có đủ 15 cảnh `SC-1` đến `SC-15`, mỗi cảnh có `lufs`, `peak_dbfs`, `voice_mean_db`, `music_mean_db`, `voice_over_music_db`, `silences`, `cues`; cue phân loại đúng (`BGM-22`, `BGM-19` là music, `SFX-12`, `SFX-25`, `SFX-28` là sfx, `voice_en.wav` là voice) dù nhạc và tiếng động chung thư mục; không phát hiện nào. Test `tests/module/project/test_video_sound.py` (12 ca), `tests/integration/test_video_sound_cli.py` | Pass |
+| 2 | `cd tools/vidkit && python run_tests.py`; so `video-review` trên một dự án thật | Bốn mức đạt; lệch < 1 LU | `run_tests.py` (nạp raqm): unit 352, module 820, integration 83, regression 46 đạt. `lufs` cả video của `video-sound` trên `VP-021_en` -14,4 LUFS; `video-review` trên `who-controlled-the-village.mp4` (bản dựng ngày 2026-11-27) `AU-1` -14,6 LUFS: lệch 0,2 LU, dưới 1 LU | Pass |
+| 3 | `grep -n "video-sound" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | `grep video-sound` USAGE.md (hai chỗ) và `use-vidkit/SKILL.md`: có dòng; `VK-110` mốc `B`; cùng commit | Pass |
 
 - **Independent review:** Pending — EPIC-034K.
+
+## Notes (2026-12-01)
+- Cài đúng D-191 §3.5: `MediaMeter.levels_between` và `mean_between` (hợp đồng, `FfmpegMeter`, `FakeMeter`; doctest của `MediaMeter` sửa); `video-sound` (`video_sound_cli.py`, `scene_sound_report.py`); `SceneSound` và `SoundOptions` (thêm vào `DATA_ALLOWLIST`, Q-045); `SoundCommand` ở hợp đồng lệnh; ba lần trộn vào `<output>/sound/`; khóa `sound` qua `Reporter.record_data` của D; `SOUND-UNDER`, `SOUND-SILENCE` mức `warning`, thoát 0. Không đụng video, manifest hay bản rà.
+- Số đo trên `VP-021_en` (15 cảnh, 2026-12-01; lệnh 33,7 giây gồm cả ba lần trộn và dựng cảnh): hiệu giọng trừ nhạc `voice_over_music_db` từ -2,0 (SC-15) đến 7,8 dB (SC-9); mục `music` xin 4 dB (`below_db: 4`), nên lệch lớn nhất so với mức xin là 6,0 dB (SC-15). Từ đó biên mặc định `under_margin_db` = 6 dB (USAGE §5 ghi nguồn). Cận dưới `bed_below_db` của gói AMN-13 là -10 dB (không phải 26 như mặc định của lớp `NichePack`), nên `SOUND-UNDER` không bắt cảnh nào của dự án này (ngưỡng -16 dB).
+- Lệch nhỏ, ghi để rà K đọc:
+  - Khoảng lặng của `SOUND-SILENCE` đo trên tệp trộn đủ (điều người nghe nghe), không trên tệp giọng: nhạc nền che khoảng lặng của giọng, như hàng `AU-4`. Cảnh có giọng là cảnh có `voice_mean_db` cao hơn `silence_noise_db` của hồ sơ rà.
+  - Một cue không có `seconds` (giọng, nhạc nền chạy hết video, tiếng động không khai độ dài) được coi là phát đến hết video, nên nó xuất hiện trong `cues` của mọi cảnh sau điểm bắt đầu của nó; tiếng động ngắn thật chỉ hiện đúng cảnh nếu có `seconds` hay `until`.
+  - `levels_between` trên đoạn im trả về -70 LUFS (sàn của ebur128), không phải `None` như `levels` của cả tệp khi không đo được; `mean_between` trả `None` khi im.
+  - Dự án mẫu `VP-901_en` cho một `SOUND-SILENCE` ở SC-3 từ 20,4 s đến 23,4 s vì tệp giọng mẫu ngắn hơn video: đúng với dữ liệu, không phải lỗi của lệnh.
+  - `lufs` khác `AU-1` 0,2 LU vì bản dựng `.mp4` ngày 2026-11-27 được trộn từ tệp cảnh cũ hơn; không có bản dựng mới hơn để so cùng đầu vào.
+- Chưa kiểm: một dự án có `sounds` bằng `music_dir` và nhiều mục `music` chồng nhau (chỉ có test với tệp giả cho phân loại); cảnh im thật trên dự án thật (chỉ có test với số giả và đoạn im nhân tạo).
+- Chạy test cần `PYTHONUTF8=1` và nạp raqm; tầng test vẫn tạo `build-manifest.json` trong `VP-022_en`, đã xoá. Thư mục `build/sound/` của `VP-021_en` (ba tệp wav lớn, Git bỏ qua) đã xoá sau khi đo.
+- Rà độc lập: chờ EPIC-034K.

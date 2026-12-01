@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-A, B, D, E, F, G, C xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
+A, B, D, E, F, G, C, H xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
 
 ```mermaid
 gantt
@@ -33,7 +33,7 @@ gantt
     EPIC-034E Doc khung bang du lieu        :done, e, 2026-12-01, 1d
     EPIC-034F Lint bo cuc                   :done, f, 2026-12-01, 1d
     EPIC-034G So truoc va sau               :done, g, 2026-12-01, 1d
-    EPIC-034H Am thanh thanh bang chu       :h, after c, 2d
+    EPIC-034H Am thanh thanh bang chu       :done, h, 2026-12-01, 1d
     EPIC-034I Uoc luong thoi gian dung      :i, after h, 2d
     EPIC-034J Huong dan va quy trinh        :j, after f g h i c, 1d
     EPIC-034K Ra doc lap C den J            :k, after j, 1d
@@ -50,7 +50,7 @@ gantt
 | [EPIC-034B](completed/EPIC-034B_review-design.md) | Rà thiết kế | `main` / không PR | 🟡 | ✅ Done | 2026-11-30 |
 | [EPIC-034E](completed/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
 | [EPIC-034F](completed/EPIC-034F_layout-lint.md) | Lint bố cục | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
-| [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-034H](completed/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
 | [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Ước lượng thời gian dựng | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập C đến J | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, tờ ghép | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
@@ -79,6 +79,8 @@ gantt
 | 2026-12-01 | EPIC-034G | Xong: `video-frame --compare`, `FrameDiff`, `frames[].diff`; `VK-109` mốc `B`; bốn giây trên `VP-021_en` 6,6 giây. |
 
 | 2026-12-01 | EPIC-034C | Xong: `video-doctor`, `EnvironmentProbe`, `CHECK-MOTION-DEPS`; `VK-111` mốc `B`; trên máy này thấy thiếu `raqm`, Node.js, `node_modules`. |
+
+| 2026-12-01 | EPIC-034H | Xong: `video-sound`, `MediaMeter.levels_between`/`mean_between`, `SOUND-UNDER`, `SOUND-SILENCE`; `VK-110` mốc `B`; `lufs` lệch `AU-1` 0,2 LU trên `VP-021_en`. |
 
 ---
 

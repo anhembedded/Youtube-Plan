@@ -20,6 +20,7 @@ from ..models.options import (
     RetimeOptions,
     ReviewOptions,
     SceneOptions,
+    SoundOptions,
     SplitOptions,
     StoryboardOptions,
     SubtitlesOptions,
@@ -69,6 +70,14 @@ class CheckCommand(ABC):
     @abstractmethod
     def run(self, options: CheckOptions) -> int:
         """Run video check with typed options and return exit code."""
+
+
+class SoundCommand(ABC):
+    """Measure the sound of each scene before the video is drawn."""
+
+    @abstractmethod
+    def run(self, options: SoundOptions) -> int:
+        """Mix and measure; return 0 unless an error stops it (the `SOUND-*` findings are warnings)."""
 
 
 class DoctorCommand(ABC):

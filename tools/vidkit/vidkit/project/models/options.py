@@ -113,6 +113,15 @@ class CheckOptions:
 
 
 @dataclass(frozen=True)
+class SoundOptions:
+    """Options for `video-sound`: the project, an alternative scene file, and the margin (dB) `SOUND-UNDER` allows below the pack's bed limit (`None`: the tool's default)."""
+    folder: Path
+    scenes: Path | None = None
+    repo: Path | None = None
+    under_margin_db: float | None = None
+
+
+@dataclass(frozen=True)
 class DoctorOptions:
     """Options for `video-doctor`: a project folder (to check the fonts of its niche pack too) and the repository root."""
     project: Path | None = None

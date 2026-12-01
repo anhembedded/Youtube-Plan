@@ -42,7 +42,7 @@
 | [EPIC-034B](completed/EPIC-034B_review-design.md) | Rà độc lập thiết kế A (`Review` · Reasoning: `High`) | A | 🟡 | ✅ Done (2026-11-30; vòng 3 PASS) |
 | [EPIC-034E](completed/EPIC-034E_frame-inspect-data.md) | Đọc khung bằng dữ liệu (tính năng 1) (`Execution` · Reasoning: `Medium`) | D | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034F](completed/EPIC-034F_layout-lint.md) | Lint bố cục: hình chính, vùng an toàn, tương phản, phông (tính năng 2) (`Execution` · Reasoning: `High`) | E | 🟡 | ✅ Done (2026-12-01) |
-| [EPIC-034H](incomplete/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ theo cảnh (tính năng 5) (`Execution` · Reasoning: `Medium`) | C | 🟡 | 🔵 Backlog (`Ready`) |
+| [EPIC-034H](completed/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ theo cảnh (tính năng 5) (`Execution` · Reasoning: `Medium`) | C | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034I](incomplete/EPIC-034I_run-time-estimate.md) | Báo trước thời gian dựng (tính năng 7) (`Execution` · Reasoning: `Medium`) | H | 🟡 | 🔵 Backlog (`Ready`) |
 | [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập mã và hướng dẫn C đến J (`Review` · Reasoning: `Medium`) | C to J | 🟡 | 🔵 Backlog (`Draft`) |
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, gọi theo cảnh, thu nhỏ, tờ ghép, dải chuyển động (tính năng 3) (`Execution` · Reasoning: `Medium`) | B | 🟢 | ✅ Done (2026-12-01) |
@@ -64,6 +64,7 @@ Các task sửa chung nhiều tệp mã, nên chạy một chuỗi, lần lượ
 Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây 20 thấy lúc đo); nhận diện giọng nói hay nghe thay người (`VO-1` vẫn là việc của người, D-186); lệnh tự sửa `scenes.json`; thay cổng duyệt của owner (D-119); dịch vụ hay công cụ trả phí.
 
 ## Notes (newest first)
+- **2026-12-01** — EPIC-034H xong: `video-sound` (bảng âm thanh theo cảnh, khóa `sound`, `SOUND-UNDER`, `SOUND-SILENCE`), `MediaMeter.levels_between`, `mean_between`. Kế tiếp: EPIC-034I.
 - **2026-12-01** — EPIC-034C xong: `video-doctor` (`ENV-1` đến `ENV-12`) và `CHECK-MOTION-DEPS` của `video-check`. Kế tiếp: EPIC-034H.
 - **2026-12-01** — EPIC-034G xong: `video-frame --compare` (tờ hai cột `cũ | mới`, `frames[].diff`). Kế tiếp: EPIC-034C.
 - **2026-12-01** — EPIC-034F xong: bốn luật lint bố cục (`LINT-SUBJECT`, `LINT-SAFE-AREA`, `LINT-CONTRAST`, `LINT-GLYPH`), `Finding.pointer`/`fix`, khóa `subjects`. Kế tiếp: EPIC-034G.

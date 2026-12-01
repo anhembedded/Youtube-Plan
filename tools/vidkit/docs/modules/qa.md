@@ -130,7 +130,7 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 
 ```mermaid
 classDiagram
-  class MediaMeter { <<abstract>> levels black freeze silence luma }
+  class MediaMeter { <<abstract>> levels levels_between mean_between black freeze silence luma }
   class FrameGrabber { <<abstract>> grab(path, second, width) / grab_many(path, seconds, width) }
   class VideoChecks { <<abstract>> rows(path, seconds, fps, cues) }
   class SheetMaker { <<abstract>> make(path, times, out) / tile(frames, out) }
