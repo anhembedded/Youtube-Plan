@@ -86,7 +86,7 @@ class StandardCheckCommand(CheckCommand):
                 findings = findings + self._checker_factory(dropped).check(project) + self._manifest_factory(repo).check(project)
                 for f in findings:
                     self._reporter.info(f"{f.severity.upper()} {f.code}: {f.message}")
-                    self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
+                    self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None), getattr(f, "pointer", None))
                 self._reporter.info(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")
                 worst = max(worst, 1 if any(f.severity == "error" for f in findings) else 0)
             return worst

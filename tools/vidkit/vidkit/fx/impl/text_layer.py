@@ -19,6 +19,7 @@ class TextLayer(Layer):
     'text'
     """
     kind = LayerKind.TEXT
+    glyph_only = True
     source = ""
 
     def __init__(self, text: str, span: Span | tuple[float, float], fade: float = 0.3, base_size: int = 64) -> None:

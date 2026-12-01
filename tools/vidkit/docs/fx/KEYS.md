@@ -21,6 +21,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `voice_mean_db` | `number` | — | Mức âm lượng trung bình của giọng đọc (dB). |
 | `music_below_db` | `number` | — | Số dB nhạc nền nằm dưới giọng đọc. |
 | `source_size` | `integer` | — | Cỡ chữ mặc định của dòng nguồn. |
+| `subjects` | `object` | — | Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này. |
 | `picture_tones` | `object` | — | Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`. |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
 | `schema` | `integer` | — | Phiên bản giản đồ `scenes.json` (bí danh của `version`). |

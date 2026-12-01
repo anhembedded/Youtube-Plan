@@ -73,6 +73,10 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
+| **Hình chính (`subjects`)** | Khóa của tệp cảnh khai vùng chủ thể của mỗi ảnh (`{"VA-01": [[x0, y0, x1, y1]]}`, điểm ảnh của ảnh sau khi cắt); `LINT-SUBJECT` báo chữ đè lên đó (D-191 §3.3, VK-108). |
+| **Vùng an toàn của nền tảng (`lint.safe_area`)** | Dải của khung mà nút và chú thích của ứng dụng nền tảng che; do gói ngách khai, không có mặc định; khác lề `safe_left`, `safe_right` của `Theme` (chỗ công cụ đặt chữ); `LINT-SAFE-AREA` (D-191 §3.3, VK-108). |
+| **Tương phản chữ (`LINT-CONTRAST`)** | Tỉ số WCAG giữa màu chữ và độ sáng nền quanh nét chữ, một thời điểm mỗi lớp chữ thuần nét; ngưỡng `lint.contrast.min` do gói khai (D-191 §3.3, VK-108). |
+| **Ký tự thiếu (`LINT-GLYPH`)** | Ký tự mà mọi phông của dự án (`FontSource.faces()`) đều không có nên hiện thành ô trống (D-191 §3.3, VK-108). |
 | **Gốc của lớp (`LayerOrigin`)** | Chỗ một lớp được viết trong tệp cảnh: tệp (tính từ thư mục dự án) và JSON Pointer (RFC 6901); dạng chung `"<tệp>#<pointer>"`, ví dụ `scenes/SC-3/scene.json#/layers/2`. `video-frame --info` in nó và phát hiện lint sẽ dùng nó (D-191 §3.2, VK-107). |
 | **Dữ liệu của khung (`FrameInfo`, `LayerInfo`)** | Những gì có trên khung ở một giây, dưới dạng dữ liệu: cảnh, các lớp đang hiện kèm chữ, hộp điểm ảnh, gốc, và phụ đề; khóa `frames` của `video-frame --info` (D-191 §3.2, VK-107). |
 | **Dải khung (`video-frame --from/--scene/--join`)** | Cách chọn nhiều giây trong một lệnh: khoảng và bước, cảnh, hay chỗ nối hai cảnh; `--sheet` ghép chúng thành một tờ có nhãn giây và cảnh, trần `--max-frames` chặn lệnh gõ nhầm (D-191 §3.1, VK-106). |

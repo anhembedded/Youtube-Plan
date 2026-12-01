@@ -354,3 +354,4 @@ class SceneFileSpec:
     source_size: int | None = None
     picture_tones: dict[str, dict] = field(default_factory=dict)
     motions: dict[str, dict] = field(default_factory=dict)
+    subjects: dict[str, tuple[tuple[float, float, float, float], ...]] = field(default_factory=dict)

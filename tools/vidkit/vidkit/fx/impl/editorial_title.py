@@ -21,6 +21,7 @@ class EditorialTitle(Overlay):
 
     fx_id, title = "FX-29", "Editorial title"
     kind = LayerKind.OVERLAY
+    glyph_only = True
     known = True
 
     def __init__(self, title: str, span: tuple[float, float], eyebrow: str = "", subtitle: str = "",

@@ -6601,6 +6601,26 @@
       ],
       "description": "Cỡ chữ mặc định của dòng nguồn."
     },
+    "subjects": {
+      "anyOf": [
+        {
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "$lang": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "$lang"
+          ],
+          "type": "object"
+        }
+      ],
+      "description": "Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này."
+    },
     "tail": {
       "anyOf": [
         {

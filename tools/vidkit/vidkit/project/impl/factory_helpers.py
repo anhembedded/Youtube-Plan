@@ -1,12 +1,12 @@
 """Small helpers the layer factories share: reading a value, a span, a box or a card line from a scene entry."""
 from __future__ import annotations
 
-from vidkit.core import Span, VidkitError
+from vidkit.core import Rect, Span, VidkitError
 from vidkit.fx import CARD_STYLES, CardLine, HighlightMark
 
 from ..models.video_build import SceneScope
 
-__all__ = ["box_of", "card_emphasis", "card_line", "highlight_mark", "lookup", "need", "span_of", "two_of"]
+__all__ = ["box_of", "card_emphasis", "card_line", "highlight_mark", "lookup", "need", "span_of", "subjects_of", "two_of"]
 
 
 def need(spec, key: str, scope: SceneScope):
@@ -91,3 +91,12 @@ def highlight_mark(entry, scope: SceneScope) -> HighlightMark:
     until_raw, col_raw = g("until"), g("colour")
     return HighlightMark(box_of(entry, scope), scope.at(g("start", 0.0)), scope.at(until_raw) if until_raw is not None else None,
                          str(g("kind", "underline")), float(g("grow", 0.35)), tuple(int(v) for v in col_raw) if col_raw is not None else None)
+
+
+def subjects_of(scope: SceneScope, va: str) -> tuple[Rect, ...]:
+    """The boxes the scene file declares as the main subject of picture `va`, as rectangles of picture pixels.
+
+    >>> subjects_of.__name__
+    'subjects_of'
+    """
+    return tuple(Rect(*box) for box in scope.subjects.get(va, ()))

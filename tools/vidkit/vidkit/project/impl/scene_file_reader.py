@@ -114,7 +114,8 @@ class SceneFileReader(SceneReader):
 
         tones = dict(data.get("picture_tones", {})) if isinstance(data.get("picture_tones", {}), dict) else {}
         motions = dict(data.get("motions", {})) if isinstance(data.get("motions", {}), dict) else {}
-        return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size, tones, motions)
+        subjects = self._parse_subjects(data.get("subjects", {}), pictures, file, diags) if top_ok else {}
+        return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size, tones, motions, subjects)
 
     def _parse_scene(self, s: dict, idx: int, file: str, diags: list[Diagnostic], origin: tuple[str, str, bool] | None = None) -> SceneSpec:
         name = str(s.get("name", f"scene_{idx}"))
@@ -315,6 +316,27 @@ class SceneFileReader(SceneReader):
             fade = (float(m["fade"][0]), float(m["fade"][1])) if isinstance(m.get("fade"), (list, tuple)) else (float(m.get("fade", 1.5)), float(m.get("fade", 1.5)))
             below = float(m["below_db"]) if "below_db" in m else None
             out.append(SceneMusicSpec(str(m.get("id", "")), below, m.get("from", 0.0), m.get("until", "end"), fade, bool(m.get("continue", False))))
+        return out
+
+    @staticmethod
+    def _parse_subjects(raw: Any, pictures: dict, file: str, diags: list[Diagnostic]) -> dict[str, tuple[tuple[float, float, float, float], ...]]:
+        """`subjects`: `{"VA-01": [[x0, y0, x1, y1], ...]}`, pixels of the picture (percentages are not accepted); a box that is not four numbers with `x0 < x1` and `y0 < y1`, or a VA id not in `pictures`, is an error."""
+        out: dict[str, tuple[tuple[float, float, float, float], ...]] = {}
+        if not isinstance(raw, dict):
+            diags.append(Diagnostic("error", file, None, None, "subjects", "`subjects` must be an object", 'write {"VA-01": [[x0, y0, x1, y1]]}'))
+            return out
+        for va, boxes in raw.items():
+            if va not in pictures:
+                diags.append(Diagnostic("error", file, None, None, "subjects", f"`subjects` names {va!r}, which is not in `pictures`", "use a VA id of the `pictures` table"))
+                continue
+            good = []
+            for box in boxes if isinstance(boxes, list) else [None]:
+                ok = isinstance(box, list) and len(box) == 4 and all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in box) and box[0] < box[2] and box[1] < box[3]
+                if not ok:
+                    diags.append(Diagnostic("error", file, None, None, "subjects", f"`subjects[{va!r}]` has a box that is not [x0, y0, x1, y1] in pixels with x0 < x1 and y0 < y1: {box!r}", "write each box as four pixel numbers of the picture"))
+                    continue
+                good.append(tuple(float(v) for v in box))
+            out[va] = tuple(good)
         return out
 
     def _parse_join(self, spec: dict | None, file: str, diags: list[Diagnostic]) -> JoinSpec | None:

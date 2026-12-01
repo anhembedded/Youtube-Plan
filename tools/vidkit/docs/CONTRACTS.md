@@ -214,7 +214,9 @@ Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đíc
 | `moving` | `bool`: lớp có chuyển động theo `t`; chỉ có nghĩa khi `known` | lint đứng yên quá lâu (VK-15) |
 | `transitions` | `tuple[Span, ...]`: đoạn lớp đang trong chuyển cảnh hợp lệ | lint chuyển camera hợp lệ (AX-12) |
 | `min_luma` | `float` 0 đến 255 hoặc `None`: độ sáng thấp nhất lớp có thể cho ở khung đầu và cuối của nó | lint khung gần đen (VK-28) |
-| `protected_regions(t)` | danh sách `Rect` (tọa độ khung) mà chữ không được đè (vùng khuôn mặt, D-029); rỗng khi không có | lint "chữ trên vùng bảo vệ" (thay `protect`, `VIOLATIONS` của mã cũ) |
+| `protected_regions(t, size)` | danh sách `Rect` (điểm ảnh của khung cỡ `size`) mà chữ không được đè; rỗng khi không có; lớp ảnh trả `subjects` của tệp cảnh đã đổi sang khung (`ImageLayer` theo tỉ lệ vừa khung, `PanTiltReveal` qua `Camera.transform_at`); `TimedLayer` chuyển tiếp (D-191 §3.3) | `LINT-SUBJECT` (VK-108) |
+| `glyph_only` | `bool` không trừu tượng, mặc định `False`: lớp chỉ vẽ nét chữ, không tấm nền (`TextLayer`, `SubtitleLayer`, `EditorialTitle` trả `True`) | `LINT-CONTRAST` (VK-108) |
+| `FontSource.faces()` | không trừu tượng: mọi phông nguồn cho được (mặc định `load(48)` và `load(48, bold=True)`; `RoleFontSource` thêm phông mỗi vai trò tìm được) | `LINT-GLYPH` (VK-108) |
 | `plane` | chuỗi định danh mặt phẳng camera hoặc `None` | lint chuyển camera hợp lệ (AX-12, thay `orient`) |
 | `TextRenderer.wrap(text, font, max_width, balance=True)` | trả danh sách dòng (xuống dòng tham lam, cân hai dòng có thưởng dấu câu, như `_wrap` và `_balance` của mã cũ); `render` hiện vẽ một dòng, không cắt hay xuống dòng (giới hạn của skeleton) | chữ nhiều dòng (chi tiết ở `modules/core.md`) |
 | `TextRenderer.measure(lines, font, line_height=1.15)`, `ink_bounds(layer)` | `(rộng, cao)` điểm ảnh; hình bao điểm có alpha lớn hơn 32 | `bounds` (chi tiết ở `modules/core.md`) |

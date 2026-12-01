@@ -198,7 +198,7 @@ class StandardMakeCommand(MakeCommand):
         problems = checker.check(project)
         for f in problems:
             self._reporter.info(f"{f.severity.upper()} {f.code}: {f.message}")
-            self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
+            self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None), getattr(f, "pointer", None))
         if any(f.severity == "error" for f in problems):
             return False
         self._reporter.info(f"step 1 completed in {watch.seconds() - t1:.2f} s")

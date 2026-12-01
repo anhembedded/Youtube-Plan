@@ -9,7 +9,7 @@
 **Size:** S — một cờ, một tờ hai cột.
 **Epic:** [EPIC-034](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-034F](EPIC-034F_layout-lint.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I; cần cả D và E); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.4
+**Depends on:** [EPIC-034F](../completed/EPIC-034F_layout-lint.md) (D-191 §3.0: một chuỗi D → E → F → G → C → H → I; cần cả D và E); thiết kế [D-191](../../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) §3.4
 
 ---
 

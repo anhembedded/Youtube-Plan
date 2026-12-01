@@ -11,8 +11,8 @@ from vidkit.audio import CueClipper, DeliveryCueClipper, MarkdownPauseMarkReader
 from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, SubtitleTrack, VidkitError
 from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfmpegSubtitleExtractor, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
-    AiDisclosureRule, AspectRatioRule, DeliveryChecker, DeliveryChecks, FootageFitRule, MapContentRule, ProbeFactsChecker, RuleLinter,
-    SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+    AiDisclosureRule, AspectRatioRule, ContrastRule, DeliveryChecker, DeliveryChecks, FootageFitRule, GlyphRule, MapContentRule, ProbeFactsChecker, RuleLinter,
+    SafeAreaRule, SourceLineRule, StillnessRule, SubjectRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 )
 from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
@@ -115,16 +115,19 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
                                   WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
                                   PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache, audio_planner=audio_planner)
-    return replace(builder.build(project), motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx))
+    built = builder.build(project)
+    return replace(built, motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx, built.origins, built.motion_texts))
 
 
-def lint_rules(pack, ctx) -> tuple:
-    """The lint rules a niche switched on, each with its limit; the check for layers the lint does not know always runs.
+def lint_rules(pack, ctx, origins=None, motion_texts=()) -> tuple:
+    """The lint rules a niche switched on, each with its limit; the check for layers the lint does not know always runs, and so do `LINT-SUBJECT` (it finds nothing unless the scene file has `subjects`)
+    and `LINT-GLYPH`. `origins` is `BuiltVideo.origins` (where each layer was written, for the `pointer` of a finding) and `motion_texts` the strings of the `motions` (VK-108).
 
     >>> lint_rules.__name__
     'lint_rules'
     """
     lint, rules = pack.lint, []
+    pointers = {key: origin.ref for key, origin in (origins or {}).items()}
     if lint.source_line:
         rules.append(SourceLineRule())
         rules.append(AiDisclosureRule())
@@ -140,6 +143,12 @@ def lint_rules(pack, ctx) -> tuple:
         rules.append(MapContentRule())
     if getattr(lint, "footage_fit", None):
         rules.append(FootageFitRule(lint.footage_fit))
+    rules.append(SubjectRule(ctx, pointers))
+    if getattr(lint, "safe_area", None):
+        rules.append(SafeAreaRule(ctx, lint.safe_area, pointers))
+    if getattr(lint, "contrast", None):
+        rules.append(ContrastRule(ctx, float(lint.contrast["min"]), pointers))
+    rules.append(GlyphRule(ctx, motion_texts, pointers))
     return tuple(rules) + (UnknownLayerRule(),)
 
 
@@ -238,7 +247,7 @@ class StandardBuildCommand(BuildCommand):
             self._reporter.info(f"phase lint: {watch.seconds() - t1:.2f} s")
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
-                self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
+                self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None), getattr(f, "pointer", None))
             if options.lint_only or any(f.severity == "error" for f in findings):
                 return 1 if any(f.severity == "error" for f in findings) else 0
             return self._deliver(options, project, built, ctx, profile.suffix, watch, t_start)

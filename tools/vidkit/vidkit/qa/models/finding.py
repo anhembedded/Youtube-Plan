@@ -21,6 +21,8 @@ class Finding:
     second: float | None = None
     severity: str = "error"
     file: str | None = None
+    pointer: str | None = None    # "<file>#<JSON Pointer>" of the scene-file entry at fault (D-191 3.3)
+    fix: str | None = None        # what to change
 
 
 class QaError(VidkitError):

@@ -109,7 +109,8 @@ Quy ước chung ở CONTRACTS. **Hiện có** nghĩa là skeleton đã có mã;
 | `known` | `bool`: siêu dữ liệu đáng tin; `False` ở `FnLayer` | — | đã cài (EPIC-009O) |
 | `moving` | `bool`: có chuyển động theo `t`; chỉ có nghĩa khi `known` | — | đã cài (EPIC-009O) |
 | `min_luma` | `float` 0..255 hoặc `None`: độ sáng thấp nhất ở khung đầu và cuối | mức xám | đã cài (EPIC-009O) |
-| `protected_regions(t)` | danh sách `Rect` mà chữ không được đè | điểm ảnh, tọa độ khung | đã cài (EPIC-009O) |
+| `protected_regions(t, size)` | danh sách `Rect` mà chữ không được đè, điểm ảnh của khung cỡ `size`; mặc định rỗng; `ImageLayer` và `PanTiltReveal` trả `subjects` của tệp cảnh; `TimedLayer` chuyển tiếp | điểm ảnh, tọa độ khung | đã cài (EPIC-034F, VK-108) |
+| `glyph_only` | `bool`: lớp chỉ vẽ nét chữ, không tấm nền; mặc định `False` | — | đã cài (EPIC-034F, VK-108) |
 | `plane` | định danh mặt phẳng camera hoặc `None` | chuỗi | đã cài (EPIC-009O) |
 | `transitions` | các `Span` (thời gian cảnh) mà lớp đang trong một chuyển cảnh hợp lệ; rỗng khi không có; `qa` dùng thay cờ `_CTX['transition']` của `orient` cũ | `tuple[Span, ...]` | đã cài (EPIC-009O) |
 

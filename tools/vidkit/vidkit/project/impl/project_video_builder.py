@@ -24,7 +24,30 @@ from .scene_file_guard import guarded
 from .scene_file_reader import SceneFileReader
 from .speech_moment_resolver import SpeechMomentResolver
 
-__all__ = ["ProjectVideoBuilder", "fade_of", "relative_origins"]
+__all__ = ["ProjectVideoBuilder", "fade_of", "motion_texts", "relative_origins"]
+
+
+def motion_texts(motions: dict) -> tuple[tuple[str, str], ...]:
+    """`(VA id, text)` for every string in the `props` of the `motions`, each once; the missing-character lint reads them because a motion layer has no text of its own.
+
+    >>> motion_texts({"VA-9": {"component": "HistoricalMap", "props": {"stops": [{"name": "Hà Nội"}], "title": "Map"}}})
+    (('VA-9', 'Hà Nội'), ('VA-9', 'Map'))
+    """
+    out: list[tuple[str, str]] = []
+
+    def walk(va: str, node: object) -> None:
+        if isinstance(node, str):
+            out.append((va, node))
+        elif isinstance(node, dict):
+            for value in node.values():
+                walk(va, value)
+        elif isinstance(node, (list, tuple)):
+            for value in node:
+                walk(va, value)
+    for va, entry in motions.items():
+        if isinstance(entry, dict):
+            walk(va, entry.get("props", {}))
+    return tuple(dict.fromkeys(out))
 
 
 def relative_origins(spec: SceneFileSpec, folder: Path) -> SceneFileSpec:
@@ -122,4 +145,4 @@ class ProjectVideoBuilder(VideoBuilder):
         sound_cues = self._audio_planner.plan_sounds(spec, project, spans, resolver, name)
         loudness = self._audio_planner.plan_loudness(spec)
         return BuiltVideo(video, sound_cues, project.voice, total_seconds, loudness, scene_spans=tuple(spans.values()),
-                          subtitle_setup=self._scene_builder.subtitle_setup(spec, project), origins=origins)
+                          subtitle_setup=self._scene_builder.subtitle_setup(spec, project), origins=origins, motion_texts=motion_texts(spec.motions))

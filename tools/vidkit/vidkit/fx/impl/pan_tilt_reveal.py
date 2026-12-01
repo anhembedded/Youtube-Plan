@@ -1,7 +1,7 @@
 """FX-02: the picture seen through a moving camera."""
 from __future__ import annotations
 
-from vidkit.core import Affine, Camera, Canvas, Ctx, ImageSampler, Picture, Span
+from vidkit.core import Affine, Camera, Canvas, Ctx, ImageSampler, Picture, Rect, Span
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
@@ -20,7 +20,8 @@ class PanTiltReveal(Overlay):
     kind, text = LayerKind.IMAGE, ""
 
     def __init__(self, picture: Picture, camera: Camera, sampler: ImageSampler, source: str, span: Span | tuple[float, float],
-                 transparent: bool = False) -> None:
+                 transparent: bool = False, subjects: tuple[Rect, ...] = ()) -> None:
+        self._subjects = tuple(subjects)
         self._picture, self._camera, self._sampler, self._source, self._span = picture, camera, sampler, source, Span.from_value(span)
         self._transparent = bool(transparent)
 
@@ -38,6 +39,17 @@ class PanTiltReveal(Overlay):
 
     def amount(self, t: float) -> float:
         return 1.0 if self._span[0] <= t < self._span[1] else 0.0
+
+    def protected_regions(self, t: float, size: tuple[int, int]) -> tuple[Rect, ...]:
+        """The `subjects` the scene file declares for this picture, mapped to the frame through the camera at `t`.
+
+        >>> PanTiltReveal(None, None, None, "x", (0.0, 1.0)).protected_regions(0.0, (4, 4))
+        ()
+        """
+        if not self._subjects:
+            return ()
+        transform = self._camera.transform_at(t)
+        return tuple(transform.map_rect(r) for r in self._subjects)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         if not self._transparent:

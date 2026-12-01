@@ -68,8 +68,12 @@ class TimedLayer(Layer):
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         return self._layer.bounds(t, ctx, size)
 
-    def protected_regions(self, t: float) -> tuple[Rect, ...]:
-        return self._layer.protected_regions(t)
+    def protected_regions(self, t: float, size: tuple[int, int]) -> tuple[Rect, ...]:
+        return self._layer.protected_regions(t, size)
+
+    @property
+    def glyph_only(self) -> bool:
+        return self._layer.glyph_only
 
     def active(self, t: float) -> bool:
         return self._layer.active(t)

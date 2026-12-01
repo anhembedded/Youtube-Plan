@@ -32,6 +32,7 @@ class BuiltVideo:
     motion_cache: MotionCache | None = None
     scene_spans: tuple = ()
     subtitle_setup: tuple = ()
+    motion_texts: tuple[tuple[str, str], ...] = ()    # `(VA id, text)` of every string in the `props` of the `motions`, for the missing-character lint (VK-108)
     origins: Mapping[int, LayerOrigin] = field(default_factory=dict)    # `id()` of each layer made from the scene file -> where it was written (VK-107)
 
 
@@ -59,6 +60,7 @@ class SceneScope:
     source_size: int = 30
     motions: Mapping[str, dict] = field(default_factory=dict)
     motion_cache: MotionCache | None = None
+    subjects: Mapping[str, tuple] = field(default_factory=dict)    # VA id -> boxes `(x0, y0, x1, y1)` of the main subject in picture pixels (VK-108)
 
     def at(self, moment: object) -> float:
         """Scene seconds of a time written in the scene file."""

@@ -87,7 +87,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         for k, s in enumerate(spec.scenes):
             f_count = slots[k].frames + (join.frames if k < len(slots) - 1 else 0)
             with guarded(name, s.name):
-                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins))
+                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects))
 
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
@@ -128,11 +128,11 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
                pictures: dict[str, Picture], resolver: MomentResolver, cues: list[Cue],
                lang: str | None = None, clips: dict[str, Path] | None = None, source_size: int = 30,
-               motions: dict[str, dict] | None = None, origins: dict[int, LayerOrigin] | None = None) -> Scene:
+               motions: dict[str, dict] | None = None, origins: dict[int, LayerOrigin] | None = None, subjects: dict | None = None) -> Scene:
         seconds = span.end - span.start
-        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache)
+        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects or {})
         cameras = {n: self._camera(n, c, scope) for n, c in spec.cameras.items()}
-        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache)
+        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects or {})
         self._check_maps(spec, span.name, lang)
         layers = self._entry_layers(spec, scope, origins) + self._frame_layers(spec, scope, span, cues, origins)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))

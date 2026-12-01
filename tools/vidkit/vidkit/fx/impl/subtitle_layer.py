@@ -25,6 +25,7 @@ class SubtitleLayer(Overlay):
     """
     fx_id, title = "FX-14", "Subtitles"
     kind, source = LayerKind.TEXT, ""
+    glyph_only = True
 
     # Defaults of the old build (`render_lib.py`) for the 1080 x 1920 frame of the AMN-8 channel (CH-9 safe zone): text size 48 px at the reference frame, the last line
     # ending at 84 % of the height, fades of 0.12 s. With `highlight` the word being said is drawn again in the accent colour (VK-24). A video that needs other values passes them (D-076).
