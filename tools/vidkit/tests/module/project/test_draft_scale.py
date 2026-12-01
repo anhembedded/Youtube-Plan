@@ -162,6 +162,7 @@ class TestDraftScale(unittest.TestCase):
 
             probe = SimpleNamespace(facts=lambda _p: SimpleNamespace(width=540, height=960, fps=30.0, frames=30, duration=1.0, video_streams=1, audio_streams=1))
             with patch("vidkit.project.impl.video_build_cli.compose_video", side_effect=_fake_compose), \
+                 patch("vidkit.project.impl.video_build_cli.choose_codec", return_value="libx264"), \
                  patch("vidkit.project.impl.video_scene_cli.compose_video", side_effect=_fake_compose):
                 b_code = StandardBuildCommand(
                     project_loader=SimpleNamespace(load=lambda _f: vp),

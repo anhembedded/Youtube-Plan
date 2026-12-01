@@ -1,9 +1,9 @@
 # EPIC-034K — Mã và hướng dẫn C đến J đạt rà độc lập
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Review
 **Reasoning demand:** Medium — rà mã bảy tính năng và các hướng dẫn, ngữ cảnh mới, chỉ đọc.
-**Readiness:** Draft — chờ C đến J.
+**Readiness:** Ready — C đến J xong (2026-12-01).
 **Source:** Owner, 2026-11-30, *"Ok, viết Epic triển khai 7 ý đó"* (SRC-530).
 **Risk:** 🟡 — lỗi mã hay hướng dẫn sai lọt vào quy trình làm video.
 **Size:** M — nhiều tệp mã, có thể nhiều vòng.
@@ -75,3 +75,42 @@ Quy tắc rà độc lập của `vidkit` (D-070). Đã có hai lần rà sớm 
 | 3 | Đọc biên bản | Tiêu chí 3 đạt | Not done | Not done |
 
 - **Independent review:** Đây là task rà.
+
+## Biên bản vòng 1 (2026-12-01)
+**Người rà:** một phiên mới, ngữ cảnh sạch, chỉ đọc (không phải người viết I hay J; người viết I và J không tự rà, stop condition của task). Giới hạn: độc lập về ngữ cảnh, không về mô hình (code rules §7.2). Biên bản gốc do phiên rà trả về dạng chữ vì công cụ ghi tệp của phiên đó bị từ chối; dưới đây là bản chép lại đầy đủ phần phát hiện.
+
+**Kết luận:** PASS có điều kiện. 0 chặn, 1 lớn, 12 nhỏ. Không có gì làm hỏng đầu ra hay hạ cổng owner (D-119, D-186). Bốn mức test không khác lần chạy gốc.
+
+| Mức | Test (nay / gốc `d54fbaa~1`) | Lỗi nay | Lỗi gốc | Có ở gốc? |
+| :--- | :--- | :--- | :--- | :--- |
+| unit | 356 / 352 | 0 | 0 | |
+| module | 824 / 796 | 2 | 2 | cả hai: `test_json_output` hai test (`DL-3 FLAG`) |
+| integration | 88 / 78 | 3 | 3 | cả ba: `test_mkv_delivery` hai test, `test_sample_project` một test |
+| regression | 46 / 46 | 0 | 0 | không đổi (không đụng thư mục regression, `core`, `fx`, `scene`, `render`, `audio`) |
+
+Chạy từng mức riêng với `OPENCV_FOR_THREADS_NUM=1`, Linux, Python 3.13, ffmpeg 6.1.1, OpenCV 5.1. `check_docs.py` không chạy xong (12 phút, bị dừng): không có kết quả guard từ phiên rà.
+
+| ID | Mức | Phát hiện | Xử lý vòng 1 |
+| :--- | :--- | :--- | :--- |
+| F-01 | Lớn | Thiếu ca test bắt buộc D-191 §3.10 "`--estimate-only` không ghi tệp, kể cả dự án có `motions`" (chạy tay trên `VP-022_en` đúng); hàng SPEC `VK-110` ghi "khớp `AU-` trong 1 LU" mà test chỉ đo lại cùng tệp | Sửa: `test_estimate_only_wiring` (dự án có lớp chuyển động: `prepare` không gọi, không tệp mới, khung mẫu ngoài lớp chuyển động); SPEC `VK-110` ghi đúng điều được kiểm |
+| F-02 | Nhỏ | `cv2.setNumThreads(1)` là trạng thái chung của tiến trình, hợp đồng `RunEstimator` không nói | Ghi nhận; chưa sửa (đổi hợp đồng) |
+| F-03 | Nhỏ | `run-times.jsonl` có UTF-8 hỏng làm lệnh dựng đổ traceback | Sửa: đọc `errors="replace"`; test trong `test_estimate_only_wiring` |
+| F-04 | Nhỏ | Ghi sổ lỗi `OSError` làm lần dựng xong thoát 1 | Sửa: cảnh báo, giữ mã thoát; test ở `test_delivery_commands` |
+| F-05 | Nhỏ | `video-sound` ngoài Git in traceback ở chế độ chữ (`video_frame_cli.py` có sẵn cùng kiểu) | Ghi nhận |
+| F-06 | Nhỏ | `video-doctor` ngoài Git không in hàng nào (đúng C-3 của §4a) | Ghi nhận; cần owner/Planner (D-191 chọn lệnh riêng để kiểm máy trước mọi dự án) |
+| F-07 | Nhỏ | Ba test mức module chạy `ffmpeg` thật (6 lần thăm bộ mã hóa phần cứng) vì chỉ vá `make_encoder` | Sửa: vá `choose_codec` ở ba tệp test |
+| F-08 | Nhỏ | Hợp đồng `levels_between` không nói đoạn im trả -70 LUFS | Ghi nhận |
+| F-09 | Nhỏ | Ước lượng không báo thiếu Remotion; `history` có thể ước `motion render` gần 0 sau lần dựng nóng bộ đệm | Ghi nhận |
+| F-10 | Nhỏ | Sai số `history` đo trên dựng lại không đổi, chưa đo sau khi sửa cảnh | Ghi nhận (Notes của I đã nói đo lại cùng dự án) |
+| F-11 | Nhỏ | Ba câu hướng dẫn sai: (1) "mỗi phát hiện có `pointer`" (`LINT-GLYPH` của `motions` không có); (2) `review-video` bước 3 thiếu thư mục chạy; (3) hàng `08_FINAL_QC` đòi `video-doctor` không `FLAG` trong khi `ENV-3/7/8` luôn `FLAG` | Sửa (1), (2). (3) chờ owner quyết C-1 |
+| F-12 | Nhỏ | `video-sound` tốn thời gian theo cảnh x độ dài (72 s trên `VP-021_en` khi máy bận) | Ghi nhận; không có đích thời gian |
+| F-13 | Nhỏ | Ước lượng của `video-make` có lẽ thiếu bước rà (`quality checks`, `contact sheets` không được ghi sổ) | Ghi nhận; chưa đo |
+
+Trong 17 lỗi nhỏ của README §4a: 10 vẫn còn (D-2, D-4, C-1, C-2, C-3, E-2, F-1, F-2, F-3, H-2), 7 chưa kiểm lại (D-1, D-3, E-1, F-4, G-1, H-1, X-1), không cái nào đã được sửa. F-1 (`LINT-SUBJECT`, `LINT-SAFE-AREA` mức `error` chặn dựng) và C-1 cần owner quyết.
+
+Thử từng tính năng trên dự án thật (phiên rà): `video-doctor` (11 hàng, `ENV-8 FLAG`); `video-check` `VP-022_en` (`CHECK-MOTION-DEPS` đúng); `video-frame --sheet`, `--info --no-image` (4,5 s), `--compare` (diff 0 khi giống, 1,39 khi đổi `y`); `--lint-only` với gói thử có `safe_area` và `contrast` (62 phát hiện `LINT-SAFE-AREA` đúng); `video-sound` `VP-021_en` (-14,4 LUFS bằng `ebur128` của bản dựng thật); `--estimate-only` trên `VP-021_en` và `VP-022_en` không tạo tệp; `video-make --estimate-only` bỏ phụ đề, rà, manifest.
+
+Chưa kiểm (theo phiên rà): `check_docs.py`; mọi thứ cần Node/Remotion; dựng đủ `VP-021_en` rồi `video-review` để so `AU-1` mới; `--join` qua chuyển cảnh; `SOUND-UNDER`/`SOUND-SILENCE` bắt được trên dự án thật; `LINT-SAFE-AREA`, `LINT-CONTRAST` với số đo của owner; macOS, Windows, bộ mã hóa phần cứng; thời gian bước rà của `video-make`; đọc từng dòng mã E, F, G (trước `d54fbaa`) và phần lớn test C đến H.
+
+**Việc tiếp theo:** vòng 2 rà phần đã sửa (F-01, F-03, F-04, F-07, F-11 mục 1 và 2). Đóng K khi vòng 2 không còn chặn hay lớn.
+

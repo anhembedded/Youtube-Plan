@@ -27,6 +27,7 @@ class TestBuildCommandDelivery(unittest.TestCase):
         self.project = make_project(self.tmp, scenes_file())
         self.project.subtitles.write_text(SRT, encoding="utf-8")
         self.verdict, self.remuxed, self.size = "PASS", 0, (90, 160)
+        self.reporter = RecordingReporter()
 
     def compose(self, project, _pack, **_kw):
         built = builder().build(project)
@@ -36,15 +37,16 @@ class TestBuildCommandDelivery(unittest.TestCase):
         self.remuxed += 1
         video_out.write_bytes(b"new sound")
 
-    def run_build(self, audio_only=False):
+    def run_build(self, audio_only=False, history=None):
         render = SimpleNamespace(render=lambda scene, ctx, enc, track, out: out.write_bytes(b"picture"))
         probe = SimpleNamespace(facts=lambda _p: MediaFacts(*self.size, 10.0, 9.0, 1, 1, "matroska,webm"))
         command = StandardBuildCommand(
-            SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), RecordingReporter(), render, probe,
+            SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), self.reporter, render, probe,
             SimpleNamespace(mix=lambda cues, seconds, out, loud: out), SrtReader(), SrtWriter(), lambda _f: self.tmp,
-            remuxer=SimpleNamespace(remux_audio=self.remux), motion_preparer=SimpleNamespace(prepare=lambda *a: 0), run_estimator=FakeRunEstimator(),
+            remuxer=SimpleNamespace(remux_audio=self.remux), motion_preparer=SimpleNamespace(prepare=lambda *a: 0), run_estimator=FakeRunEstimator(), history_factory=history,
             delivery_checks=SimpleNamespace(rows=lambda *a: [CheckRow("DL-2", "track", "x", self.verdict)]))
-        with patch.object(video_build_cli, "compose_video", self.compose), patch.object(video_build_cli, "make_encoder", lambda *a, **k: None):
+        with patch.object(video_build_cli, "compose_video", self.compose), patch.object(video_build_cli, "make_encoder", lambda *a, **k: None), \
+             patch.object(video_build_cli, "choose_codec", lambda *a, **k: "libx264"):
             return command.run(BuildOptions(self.tmp, repo=self.tmp, audio_only=audio_only))
 
     def snapshot(self):
@@ -91,6 +93,18 @@ class TestBuildCommandDelivery(unittest.TestCase):
         self.project.subtitles.write_text(SRT, encoding="utf-8")
         self.refused()
         self.assertFalse(list(self.project.output.glob(".*.tmp.srt")))
+
+    def test_vk112_a_history_that_cannot_be_written_does_not_fail_a_finished_build(self):
+        """VK-112 (EPIC-034K review F-04): `run-times.jsonl` refusing the line after the video was written and checked: a warning and exit 0, not `ERROR` and exit 1."""
+        class _Full:
+            def latest(self, *a):
+                return None
+
+            def append(self, entry):
+                raise OSError("disk full")
+        self.assertEqual(self.run_build(history=lambda _out: _Full()), 0)
+        self.assertTrue(any("not written" in w for w in self.reporter.warns), self.reporter.warns)
+        self.assertEqual(self.reporter.errors, [])
 
 
 class TestJsonRows(unittest.TestCase):

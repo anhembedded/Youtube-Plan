@@ -324,7 +324,10 @@ class StandardBuildCommand(BuildCommand):
         else:
             self._reporter.record_output("subtitles", files.srt)
         code = self._check_output(video, built.scene.composition, watch.seconds(), t_start, watch, files, phases)
-        self._remember(options, project, built, codec, phases or {})
+        try:
+            self._remember(options, project, built, codec, phases or {})
+        except OSError as e:                        # the video is built and checked: a history that cannot be written does not fail it
+            self._reporter.warn(f"run-times.jsonl not written: {e}")
         return code
 
     def _delivery_findings(self, video: Path, files: BuildDeliveryFiles) -> bool:

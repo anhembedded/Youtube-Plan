@@ -11,7 +11,7 @@ __all__ = ["JsonlRunHistory"]
 
 
 class JsonlRunHistory(RunHistory):
-    """One JSON object per line in `path` (`<project.output>/run-times.jsonl`); a line that cannot be read is skipped, so a half-written line never stops a build.
+    """One JSON object per line in `path` (`<project.output>/run-times.jsonl`); a line that cannot be read (bad JSON, bad UTF-8) is skipped, so a half-written line never stops a build.
 
     >>> import tempfile
     >>> folder = Path(tempfile.mkdtemp()); h = JsonlRunHistory(folder / "run-times.jsonl")
@@ -29,7 +29,7 @@ class JsonlRunHistory(RunHistory):
         if not self._path.is_file():
             return None
         found = None
-        for line in self._path.read_text(encoding="utf-8").splitlines():
+        for line in self._path.read_text(encoding="utf-8", errors="replace").splitlines():
             try:
                 entry = json.loads(line)
             except ValueError:
