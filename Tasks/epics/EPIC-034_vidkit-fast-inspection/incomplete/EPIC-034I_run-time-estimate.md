@@ -1,6 +1,6 @@
 # EPIC-034I — Lệnh dựng báo trước thời gian chạy
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Execution
 **Reasoning demand:** Medium — ước lượng từ lịch sử và lần vẽ thử, đo sai số trên dự án thật.
 **Readiness:** Ready — Q-045 duyệt (SRC-532); D-191 bản 1.3 (rà vòng 3 đạt); bắt đầu sau EPIC-034H (một chuỗi).
@@ -82,3 +82,9 @@
 | 3 | `grep -n "estimate-only" tools/vidkit/docs/USAGE.md .agents/skills/use-vidkit/SKILL.md` | Có dòng | Not done | Not done |
 
 - **Independent review:** Pending — EPIC-034K.
+
+## Resume
+- **Last verified (2026-12-01):** mã và tài liệu đã viết (bước 1, 2, 3, 5, 6 của §4.2); unit 356 đạt; 4 test integration/module mới của ước lượng đạt; trên dự án mẫu `history` 3,7 s so với thật 3,85 s.
+- **Chưa xong:** (a) `cd tools/vidkit && python run_tests.py` bốn mức chưa chạy hết (4 test lỗi cũ do thiếu OpenCV đã được cài `opencv-python-headless`; cần xác nhận hết); (b) bước 4: bảng sai số trên hai dự án thật, mỗi dự án hai mức (không dùng dự án có `motions`: máy này thiếu Node.js; `sample` của VP-021_en cho 2051 s, nghi quá cao, cần đo thật); (c) `status_page.py`, `check_docs.py`; (d) ghi Notes, AC, chuyển sang `completed/`, board, TRACKING, README epic.
+- **Đã sửa ngoài kế hoạch:** vẽ mẫu ở tiến trình cha làm `ParallelSceneRenderer` treo khi OpenCV có mặt, nên ước lượng ép OpenCV một luồng (`_one_thread_for_pictures`). Ba test cũ chỉ đổi chỗ nối dây (`FakeRunEstimator`, `codec=None`); khớp lịch sử thêm cỡ khung `size` (ngoài `quality` và `encoder` của D-191 §3.7), vì `--draft-scale` đổi cỡ.
+- **Next action:** chạy `python run_tests.py`, đo bảng sai số, rồi hoàn tất §7 của execute-task.

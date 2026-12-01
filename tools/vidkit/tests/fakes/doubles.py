@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont
 from vidkit.core import Affine, Camera, Canvas, Composition, Crop, Ctx, FontSource, FootageClip, FootageSource, MapSource, MediaFacts, MotionRenderer, Picture, Reporter, RoleFontSource, Span, Theme, VidkitError
 from vidkit.core import PillowTextRenderer
 from vidkit.niche import ImageSource
-from vidkit.project import Clock
+from vidkit.project import Clock, RunEstimate, RunEstimator
 from vidkit.audio import AudioDecoder, Pause, PauseDetector, Pauses
 from vidkit.qa import FrameGrabber, Levels, MediaMeter, MediaProbe
 from vidkit.render import Encoder, Stopwatch
@@ -340,3 +340,10 @@ class FakeMotionRenderer(MotionRenderer):
         output_path.parent.mkdir(parents=True, exist_ok=True)
         Image.new("RGBA", (int(request["width"]), int(request["height"])), (10, 20, 30, 255)).save(output_path)
         return output_path
+
+
+class FakeRunEstimator(RunEstimator):
+    """An estimator that always says the same thing and draws nothing, for tests that build a command around a scene that cannot be drawn."""
+
+    def estimate(self, built, ctx, renderer, quality, encoder, workers, measured, history):
+        return RunEstimate(0.0, "sample")

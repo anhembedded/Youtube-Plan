@@ -12,6 +12,8 @@ from .contracts.manifest import BuildManifest
 from .contracts.map_checker import MapChecker
 from .contracts.next_steps import NextStepAdvisor
 from .contracts.niche_packs import NichePackLoader
+from .contracts.run_estimator import RunEstimator
+from .contracts.run_history import RunHistory
 from .contracts.scaffolder import ProjectScaffolder
 from .contracts.video_projects import ProjectChecker, ProjectLoader
 from .impl.cli import available_cores, compose, main, renderer, workers_for
@@ -37,15 +39,18 @@ from .impl.json_project_loader import JsonProjectLoader
 from .impl.standard_clip_builder import StandardClipBuilder
 from .impl.console_reporter import ConsoleReporter
 from .impl.json_reporter import JsonReporter
+from .impl.jsonl_run_history import JsonlRunHistory
+from .impl.standard_run_estimator import StandardRunEstimator
 from .impl.system_clock import SystemClock
 from .models.build import BuildRequest, BuildResult
 from .models.dependencies import Dependencies
 from .models.fx_demo import DemoArt, FxDemo
 from .models.next_step import NextStep
+from .models.run_estimate import RunEstimate
 from .models.scaffold import ScaffoldRequest
 from .models.scene_keys import KeySpec, fx_keys
 from .models.niche_pack import AssetSettings, JoinSettings, LintSettings, MapPolicy, NichePack, ScriptTemplate, SubtitleStyle, VoiceSettings
 from .models.video_project import VideoProject
 
-__all__ = ["EnvironmentProbe", "ToolRunner", "SystemEnvironmentProbe", "SubprocessToolRunner", "FrameDiff", "PillowFrameDiff", "BuildDeliveryFiles", "DeliveryFiles", "DeliveryRecord", "JsonDeliveryRecord", "ProjectReviewTargetResolver", "ReviewTargetResolver", "CompositionDeliveryPolicy", "DeliveryPolicy", "FileNextStepAdvisor", "KeySpec", "NextStep", "NextStepAdvisor", "FileProjectChecker", "JsonProjectLoader", "ProjectChecker", "ProjectLoader", "ProjectVideoBuilder", "VideoProject", "AmnFxDemoSpecs", "DemoArt", "FxDemo", "FxDemoSpecs", "FxDemoSuite", "StandardFxDemoSuite", "AssetSettings", "BuildManifest", "FileProjectScaffolder", "ProjectScaffolder", "ScaffoldRequest", "JoinSettings", "JsonNichePackLoader", "JsonReporter", "LintSettings", "MapChecker", "MapPolicy", "NichePack", "NichePackLoader", "PolicyMapChecker", "ScriptTemplate", "SubtitleStyle", "VoiceSettings", "BuildRequest", "BuildResult", "JsonBuildManifest", "ClipBuilder", "Clock", "ConsoleReporter", "Dependencies", "JsonManifestWriter", "ManifestWriter",
+__all__ = ["RunEstimate", "RunEstimator", "RunHistory", "JsonlRunHistory", "StandardRunEstimator", "EnvironmentProbe", "ToolRunner", "SystemEnvironmentProbe", "SubprocessToolRunner", "FrameDiff", "PillowFrameDiff", "BuildDeliveryFiles", "DeliveryFiles", "DeliveryRecord", "JsonDeliveryRecord", "ProjectReviewTargetResolver", "ReviewTargetResolver", "CompositionDeliveryPolicy", "DeliveryPolicy", "FileNextStepAdvisor", "KeySpec", "NextStep", "NextStepAdvisor", "FileProjectChecker", "JsonProjectLoader", "ProjectChecker", "ProjectLoader", "ProjectVideoBuilder", "VideoProject", "AmnFxDemoSpecs", "DemoArt", "FxDemo", "FxDemoSpecs", "FxDemoSuite", "StandardFxDemoSuite", "AssetSettings", "BuildManifest", "FileProjectScaffolder", "ProjectScaffolder", "ScaffoldRequest", "JoinSettings", "JsonNichePackLoader", "JsonReporter", "LintSettings", "MapChecker", "MapPolicy", "NichePack", "NichePackLoader", "PolicyMapChecker", "ScriptTemplate", "SubtitleStyle", "VoiceSettings", "BuildRequest", "BuildResult", "JsonBuildManifest", "ClipBuilder", "Clock", "ConsoleReporter", "Dependencies", "JsonManifestWriter", "ManifestWriter",
            "StandardClipBuilder", "SystemClock", "available_cores", "compose", "fx_keys", "main", "renderer", "resolve_project_motions", "serialize_pack_tokens", "workers_for"]

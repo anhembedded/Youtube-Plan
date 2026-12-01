@@ -6,7 +6,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from tests.fakes.doubles import RecordingReporter
+from tests.fakes.doubles import FakeRunEstimator, RecordingReporter
 from tests.module.project.test_video_builder import builder, make_project, scenes_file
 from vidkit.core import MediaFacts
 from vidkit.project import JsonReporter
@@ -42,7 +42,7 @@ class TestBuildCommandDelivery(unittest.TestCase):
         command = StandardBuildCommand(
             SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), RecordingReporter(), render, probe,
             SimpleNamespace(mix=lambda cues, seconds, out, loud: out), SrtReader(), SrtWriter(), lambda _f: self.tmp,
-            remuxer=SimpleNamespace(remux_audio=self.remux), motion_preparer=SimpleNamespace(prepare=lambda *a: 0),
+            remuxer=SimpleNamespace(remux_audio=self.remux), motion_preparer=SimpleNamespace(prepare=lambda *a: 0), run_estimator=FakeRunEstimator(),
             delivery_checks=SimpleNamespace(rows=lambda *a: [CheckRow("DL-2", "track", "x", self.verdict)]))
         with patch.object(video_build_cli, "compose_video", self.compose), patch.object(video_build_cli, "make_encoder", lambda *a, **k: None):
             return command.run(BuildOptions(self.tmp, repo=self.tmp, audio_only=audio_only))

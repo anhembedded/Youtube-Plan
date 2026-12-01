@@ -60,6 +60,7 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--longest-pauses", nargs="+", default=[], metavar="SC-n", help="with --clips: scenes whose sentence ends are their longest pauses (see video-subtitles)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux it, with the subtitle track, onto the existing MKV without re-rendering video frames")
+    parser.add_argument("--estimate-only", action="store_true", help="check the inputs, print how long the build would take and stop: no subtitles are made and no file is written")
     add_json_argument(parser)
 
 
@@ -81,6 +82,7 @@ class _BuildMockBridge(BuildCommand):
             lint_only=options.lint_only,
             draft_scale=options.draft_scale,
             audio_only=options.audio_only,
+            estimate_only=options.estimate_only,
             gl=options.motion.gl,
             motion_cache_gb=options.motion.cache_gb,
         )
@@ -264,6 +266,9 @@ class StandardMakeCommand(MakeCommand):
             if not self._run_step1(project, pack, watch):
                 return 1
             manifest = self._manifest_factory(repo) if callable(self._manifest_factory) else self._manifest_factory
+            if options.estimate_only:                       # writes nothing: no subtitles are made, and no review or manifest follows
+                self._reporter.info("estimate only: the subtitles step is skipped (it writes files); the review and the manifest do not run")
+                return self._run_step3(options, watch)
             code = self._run_step2(project, repo, options, manifest, watch) or self._run_step3(options, watch, project, manifest)
             if code:
                 return code
@@ -288,6 +293,7 @@ def _options_from_args(args: argparse.Namespace, workers: int | None = None) -> 
         repo=getattr(args, "repo", None),
         draft_scale=getattr(args, "draft_scale", 1.0),
         audio_only=getattr(args, "audio_only", False),
+        estimate_only=getattr(args, "estimate_only", False),
         motion=motion_settings(args),
     )
 

@@ -7,7 +7,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from tests.fakes.doubles import RecordingReporter
+from tests.fakes.doubles import FakeRunEstimator, RecordingReporter
 from vidkit.audio import Cue
 from vidkit.core import Composition, PillowFrameBlender, SmoothStep
 from vidkit.fx import FootageLayer
@@ -69,11 +69,12 @@ class TestCommandWiring(unittest.TestCase):
     def build(self, quality):
         self.seen.clear()
         mixer, renderer, probe = self.fakes()
-        encoder = lambda options, profile, reporter=None, subtitle=None: self.seen.update(profile=profile.name)
+        encoder = lambda options, profile, reporter=None, subtitle=None, codec=None: self.seen.update(profile=profile.name)
         with patch.object(video_build_cli, "compose_video", self.compose), patch.object(video_build_cli, "make_encoder", encoder):
             StandardBuildCommand(SimpleNamespace(load=lambda _f: self.project), SimpleNamespace(load=lambda _n: None), RecordingReporter(), renderer, probe, mixer,
                                  SimpleNamespace(read=lambda _p: [Cue(0.0, 0.5, "hi")]), FakeSrtWriter(self.seen), lambda _f: self.folder,
-                                 motion_preparer=self.preparer, delivery_checks=SimpleNamespace(rows=lambda *a: [])).run(BuildOptions(self.folder, quality=quality, repo=self.folder, motion=MotionSettings(cache_gb=2.0)))
+                                 motion_preparer=self.preparer, run_estimator=FakeRunEstimator(),
+                                 delivery_checks=SimpleNamespace(rows=lambda *a: [])).run(BuildOptions(self.folder, quality=quality, repo=self.folder, motion=MotionSettings(cache_gb=2.0)))
 
     def test_video_build_prepares_motion_and_marks_every_preview_file(self):
         """VK-94, VK-95: a preview prepares motion without trimming and writes only `_preview` files; a final trims to the asked size."""

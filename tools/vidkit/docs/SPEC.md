@@ -168,7 +168,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-109 | `video-frame --compare <tệp cảnh cũ>`: tờ hai cột và `frames[].diff` (`mean`, `changed`) | D-191 §3.4 | Test: giống nhau cho 0; đổi một camera chỉ đổi giây của cảnh đó | M4 · B |
 | VK-110 | `video-sound`: trộn không dựng hình, khóa `sound` theo cảnh (LUFS, đỉnh, giọng so nhạc, khoảng lặng, cue); `SOUND-UNDER`, `SOUND-SILENCE` theo ngưỡng gói | D-191 §3.5 | Test: tổng khớp `AU-` trong 1 LU; cảnh không giọng không có `SOUND-UNDER` | M4 · B |
 | VK-111 | `video-doctor` kiểm máy (`ENV-n`); `video-check` báo `CHECK-MOTION-DEPS` khi dự án có `motions` mà Remotion chưa sẵn | D-191 §3.6 | Test: thiếu `node_modules` cho `FLAG` và phát hiện; đủ thì không | M4 · B |
-| VK-112 | `video-build` ghi `build/run-times.jsonl` và in ước lượng trước khi dựng (`history` hay `sample`); `--estimate-only` | D-191 §3.7 | Test: lịch sử giả cho đúng phép nhân; `--estimate-only` không ghi tệp | M4 · S |
+| VK-112 | `video-build` ghi `build/run-times.jsonl` và in ước lượng trước khi dựng (`history` hay `sample`); `--estimate-only` | D-191 §3.7 | Test: lịch sử giả cho đúng phép nhân; `--estimate-only` không ghi tệp | M4 · B |
 
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |

@@ -48,6 +48,7 @@ class BuildOptions:
     lint_only: bool = False
     draft_scale: float = 1.0
     audio_only: bool = False
+    estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
 
 
@@ -66,6 +67,7 @@ class MakeOptions:
     repo: Path | None = None
     draft_scale: float = 1.0
     audio_only: bool = False
+    estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
 
     def to_build_options(self, lint_only: bool = False) -> BuildOptions:
@@ -80,6 +82,7 @@ class MakeOptions:
             lint_only=lint_only,
             draft_scale=self.draft_scale,
             audio_only=self.audio_only,
+            estimate_only=self.estimate_only,
             motion=self.motion,
         )
 

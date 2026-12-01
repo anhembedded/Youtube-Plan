@@ -8,6 +8,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import MagicMock
 
+from tests.fakes.doubles import FakeRunEstimator
 from vidkit.core import VidkitError
 from vidkit.project.impl.file_next_step_advisor import FileNextStepAdvisor
 from vidkit.project.impl.json_build_manifest import JsonBuildManifest
@@ -173,6 +174,7 @@ class TestDraftScale(unittest.TestCase):
                     srt_writer=SimpleNamespace(write=lambda _c, out_srt, keep_lines=False: (seen.update(srt=out_srt), out_srt.write_text("srt", encoding="utf-8"))),
                     repo_finder=lambda _f: repo,
                     delivery_checks=SimpleNamespace(rows=lambda *a: []),
+                    run_estimator=FakeRunEstimator(),
                 ).run(BuildOptions(folder=vp.folder, draft_scale=0.5, repo=repo))
                 self.assertEqual(b_code, 0)
                 self.assertEqual(seen["size"], (540, 960))
