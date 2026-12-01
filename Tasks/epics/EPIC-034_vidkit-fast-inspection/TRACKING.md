@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-A, B, D, E, F, G, C, H, I, J xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
+A đến K xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
 
 ```mermaid
 gantt
@@ -36,7 +36,7 @@ gantt
     EPIC-034H Am thanh thanh bang chu       :done, h, 2026-12-01, 1d
     EPIC-034I Uoc luong thoi gian dung      :done, i, 2026-12-01, 1d
     EPIC-034J Huong dan va quy trinh        :done, j, 2026-12-01, 1d
-    EPIC-034K Ra doc lap C den J            :k, after j, 1d
+    EPIC-034K Ra doc lap C den J            :done, k, 2026-12-01, 1d
     Dong epic                               :milestone, m1, after k, 0d
 ```
 
@@ -52,7 +52,7 @@ gantt
 | [EPIC-034F](completed/EPIC-034F_layout-lint.md) | Lint bố cục | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
 | [EPIC-034H](completed/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
 | [EPIC-034I](completed/EPIC-034I_run-time-estimate.md) | Ước lượng thời gian dựng | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
-| [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập C đến J | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-034K](completed/EPIC-034K_review-c-to-j.md) | Rà độc lập C đến J | `main` / không PR | 🟡 | ✅ Done | 2026-12-01 |
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, tờ ghép | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
 | [EPIC-034G](completed/EPIC-034G_compare-before-after.md) | So trước và sau | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
 | [EPIC-034C](completed/EPIC-034C_environment-doctor.md) | Kiểm môi trường | `main` / không PR | 🟢 | ✅ Done | 2026-12-01 |
@@ -78,6 +78,7 @@ gantt
 | 2026-12-01 | EPIC-034H | Xong: `video-sound`, `MediaMeter.levels_between`/`mean_between`, `SOUND-UNDER`, `SOUND-SILENCE`; `VK-110` mốc `B`; `lufs` lệch `AU-1` 0,2 LU trên `VP-021_en`. |
 | 2026-12-01 | EPIC-034I | Xong: `--estimate-only`, khóa `estimate`, `run-times.jsonl`; `VK-112` mốc `B`; `history` lệch -3,9% đến +8,9% trên `VP-021_en` và `VP-011_en`, hai mức; `sample` lệch +54% đến +743%. |
 | 2026-12-01 | EPIC-034J | Xong: mười tệp hướng dẫn, quy trình và mẫu nêu `video-doctor`, `--sheet`, `--info`, `--compare`, `video-sound`, `--estimate-only` ở đúng bước; Mermaid không đổi. |
+| 2026-12-01 | EPIC-034K | Xong: rà độc lập hai vòng; vòng 1 0 chặn, 1 lớn (thiếu test `--estimate-only` với `motions`), 12 nhỏ; vòng 2 PASS. Còn chờ owner: C-1, F-1, F-06. |
 | 2026-12-01 | Rà sớm D | Phiên mới chỉ đọc (owner yêu cầu): PASS, 4 lỗi lớn đã sửa (`44b99bcb`), lỗi nhỏ ghi ở README §4a. |
 | 2026-12-01 | Rà sớm C đến H | Phiên mới chỉ đọc (owner yêu cầu): không lỗi chặn; lỗi lớn của F, G, H đã sửa (`06cc25a0`); 17 lỗi nhỏ chưa sửa ở README §4a, K đọc lại. |
 

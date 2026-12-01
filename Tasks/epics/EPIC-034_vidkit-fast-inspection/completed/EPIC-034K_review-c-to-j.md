@@ -1,6 +1,6 @@
 # EPIC-034K — Mã và hướng dẫn C đến J đạt rà độc lập
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-01)
 **Task type:** Review
 **Reasoning demand:** Medium — rà mã bảy tính năng và các hướng dẫn, ngữ cảnh mới, chỉ đọc.
 **Readiness:** Ready — C đến J xong (2026-12-01).
@@ -41,9 +41,9 @@ Quy tắc rà độc lập của `vidkit` (D-070). Đã có hai lần rà sớm 
 | CR-1 | Không còn lỗi chặn | 0 lỗi chặn, lỗi lớn có chỗ sửa | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản rà theo nhóm chặn, lớn, nhỏ; vòng cuối không còn lỗi chặn hay lỗi lớn (CR-1).
-- [ ] 2. Bốn mức test chạy trọn, kết quả so với lần chạy gốc, ghi trong biên bản.
-- [ ] 3. Người rà thử mỗi tính năng trên một dự án thật theo đúng câu trong hướng dẫn `use-vidkit`.
+- [x] 1. Biên bản rà theo nhóm chặn, lớn, nhỏ; vòng cuối không còn lỗi chặn hay lỗi lớn (CR-1).
+- [x] 2. Bốn mức test chạy trọn, kết quả so với lần chạy gốc, ghi trong biên bản.
+- [x] 3. Người rà thử mỗi tính năng trên một dự án thật theo đúng câu trong hướng dẫn `use-vidkit`.
 
 ## 4. Approach
 
@@ -70,9 +70,9 @@ Quy tắc rà độc lập của `vidkit` (D-070). Đã có hai lần rà sớm 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc biên bản | Tiêu chí 1 đạt | Not done | Not done |
-| 2 | Đọc biên bản | Tiêu chí 2 đạt | Not done | Not done |
-| 3 | Đọc biên bản | Tiêu chí 3 đạt | Not done | Not done |
+| 1 | Đọc biên bản | Tiêu chí 1 đạt | Biên bản vòng 1 (0 chặn, 1 lớn) và vòng 2 (0 chặn, 0 lớn, 2 nhỏ) bên dưới | Pass |
+| 2 | Đọc biên bản | Tiêu chí 2 đạt | Bảng so với `d54fbaa~1` ở vòng 1; vòng 2 chạy lại unit (356) và module (827) | Pass: hai mức chưa sạch vì lỗi `DL-3` có sẵn ở bản gốc, không do C đến J |
+| 3 | Đọc biên bản | Tiêu chí 3 đạt | Nhật ký chạy từng tính năng trên `VP-021_en`, `VP-022_en` ở vòng 1 | Pass |
 
 - **Independent review:** Đây là task rà.
 
@@ -114,3 +114,29 @@ Chưa kiểm (theo phiên rà): `check_docs.py`; mọi thứ cần Node/Remotion
 
 **Việc tiếp theo:** vòng 2 rà phần đã sửa (F-01, F-03, F-04, F-07, F-11 mục 1 và 2). Đóng K khi vòng 2 không còn chặn hay lớn.
 
+
+## Biên bản vòng 2 (2026-12-01)
+**Người rà:** một phiên mới khác, chỉ đọc, chỉ rà phần sửa của vòng 1 (commit `ab47963e`) và những gì nó có thể làm hỏng; cùng giới hạn độc lập về ngữ cảnh, không về mô hình.
+
+**Kết luận:** PASS. 0 chặn, 0 lớn, 2 nhỏ mới. Unit 356 đạt; module 827 test, 2 lỗi `DL-3` có sẵn ở bản gốc, không lỗi nào khác. Không chạy: `check_docs.py`, mức integration và regression.
+
+| Sửa | Kết luận | Bằng chứng của người rà |
+| :--- | :--- | :--- |
+| F-01 | Đã sửa | Làm hỏng có chủ đích ba cách trên bản sao: gọi `prepare`, ghi một tệp, bỏ thoát sớm của `--estimate-only`: test mới thất bại cả ba. Hàng SPEC `VK-110` nay khớp `test_video_sound_cli.py` (tự nhất quán) |
+| F-03 | Đã sửa | Mã cũ làm test mới lỗi `UnicodeDecodeError`; mã mới bỏ qua dòng hỏng; dòng hỏng không thể thành mục hợp lệ nhưng sai khớp bộ lọc |
+| F-04 | Đã sửa | Mã cũ làm test mới thất bại `1 != 0`; cảnh báo không che lỗi dựng vì mã thoát tính trước |
+| F-07 | Đã sửa một phần | `test_delivery_commands` 0 lệnh con (36 trước), `test_motion_wiring` 0 (12 trước), `test_estimate_only_wiring` 0, `test_draft_scale` còn 6 (R2-1) |
+| F-11 mục 1, 2 | Đã sửa | Câu mới khớp `glyph_rule.py` và `__main__.py` |
+
+| ID | Mức | Phát hiện | Xử lý |
+| :--- | :--- | :--- | :--- |
+| R2-1 | Nhỏ | `test_draft_scale` còn gọi `ffmpeg` thật. Người rà nêu test `video_make`, nhưng dò lại bằng cách bắt `subprocess.run` thì lệnh gọi nằm ở test `test_build_and_scene_commands_write_draft_outputs_at_scaled_size`: `video-scene` gọi `make_encoder` của `encoder_choice` (không phải của `video_build_cli`) | Sửa: vá thêm `vidkit.project.impl.encoder_choice.choose_codec`; số lệnh con của tệp còn 0 |
+| R2-2 | Nhỏ | `validate-production/SKILL.md` và `use-vidkit/SKILL.md` đòi "fix every `FLAG`" của `video-doctor`, khi `ENV-3/7/8` luôn `FLAG` nếu thiếu: cổng không thể thỏa. Cùng gốc với F-11 mục 3 | Chờ owner quyết C-1 |
+
+Không có mục "Ghi nhận" nào bị người rà vòng 2 nâng thành chặn hay lớn.
+
+## Notes (2026-12-01)
+- K đóng với hai vòng; vòng cuối không còn lỗi chặn hay lớn (tiêu chí 1).
+- **Còn treo, cần owner hay Planner (không chặn K):** C-1 (`ENV-3`, `ENV-7`, `ENV-8` luôn `FLAG` khi thiếu; kéo theo F-11 mục 3 và R2-2), F-1 (`LINT-SUBJECT`, `LINT-SAFE-AREA` mức `error` chặn dựng), F-06 (`video-doctor` ngoài Git), bốn test `DL-3` có sẵn ở bản gốc (nguyên nhân chưa tìm), `sample` của ước lượng lệch +54% đến +743% (Notes của I).
+- **Chưa làm, ghi nhận:** F-02, F-05, F-08, F-09, F-10, F-12, F-13; 17 lỗi nhỏ của README §4a (10 còn, 7 chưa kiểm lại).
+- `check_docs.py` chưa chạy trọn trên cả hai vòng: chỉ bản `--diff` cho phần tài liệu; phần test của nó phụ thuộc vào cùng bốn test `DL-3` có sẵn.

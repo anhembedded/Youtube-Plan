@@ -44,7 +44,7 @@
 | [EPIC-034F](completed/EPIC-034F_layout-lint.md) | Lint bố cục: hình chính, vùng an toàn, tương phản, phông (tính năng 2) (`Execution` · Reasoning: `High`) | E | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034H](completed/EPIC-034H_audio-as-text.md) | Âm thanh thành bảng chữ theo cảnh (tính năng 5) (`Execution` · Reasoning: `Medium`) | C | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034I](completed/EPIC-034I_run-time-estimate.md) | Báo trước thời gian dựng (tính năng 7) (`Execution` · Reasoning: `Medium`) | H | 🟡 | ✅ Done (2026-12-01) |
-| [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) | Rà độc lập mã và hướng dẫn C đến J (`Review` · Reasoning: `Medium`) | C to J | 🟡 | 🔵 Backlog (`Draft`) |
+| [EPIC-034K](completed/EPIC-034K_review-c-to-j.md) | Rà độc lập mã và hướng dẫn C đến J (`Review` · Reasoning: `Medium`) | C to J | 🟡 | ✅ Done (2026-12-01) |
 | [EPIC-034D](completed/EPIC-034D_frame-ranges-and-sheets.md) | Dải khung, gọi theo cảnh, thu nhỏ, tờ ghép, dải chuyển động (tính năng 3) (`Execution` · Reasoning: `Medium`) | B | 🟢 | ✅ Done (2026-12-01) |
 | [EPIC-034G](completed/EPIC-034G_compare-before-after.md) | So trước và sau (tính năng 4) (`Execution` · Reasoning: `Low`) | F | 🟢 | ✅ Done (2026-12-01) |
 | [EPIC-034C](completed/EPIC-034C_environment-doctor.md) | Kiểm môi trường; `video-check` báo thiếu phụ thuộc (tính năng 6) (`Execution` · Reasoning: `Low`) | G | 🟢 | ✅ Done (2026-12-01) |
@@ -61,7 +61,7 @@ Các task sửa chung nhiều tệp mã, nên chạy một chuỗi, lần lượ
 | Rà | K không còn lỗi chặn | Biên bản K |
 
 ## 4a. Lỗi đã biết, chưa sửa (rà sớm D, C đến H, 2026-12-01)
-Không lỗi chặn; mọi lỗi lớn đã sửa (chi tiết ở `Notes` của từng task). Còn lại là lỗi nhỏ, đã được ghi để rà chính thức [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) đọc lại; hai mục cần owner quyết (C-1, F-1).
+Không lỗi chặn; mọi lỗi lớn đã sửa (chi tiết ở `Notes` của từng task). Còn lại là lỗi nhỏ, đã được ghi để rà chính thức [EPIC-034K](completed/EPIC-034K_review-c-to-j.md) đọc lại; hai mục cần owner quyết (C-1, F-1).
 
 | ID | Task | Lỗi | Mức | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
@@ -89,6 +89,7 @@ Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây
 ## Notes (newest first)
 - **2026-12-01** — Cập nhật trạng thái: lập bảng lỗi đã biết chưa sửa (§4a, 17 mục nhỏ, không lỗi chặn); sổ theo dõi và bảng task cập nhật; I và J chưa làm, K chờ hai task đó.
 - **2026-12-01** — Rà sớm C đến H (phiên mới chỉ đọc, owner yêu cầu; không thay EPIC-034K): không lỗi chặn; C và E đạt; F, G, H đạt kèm lỗi lớn, đã sửa cùng ngày (xem Notes từng task); các lỗi nhỏ còn lại nằm trong Notes, rà chính thức K đọc lại.
+- **2026-12-01** — EPIC-034K xong: rà độc lập hai vòng (vòng 1: 0 chặn, 1 lớn, 12 nhỏ; vòng 2: PASS). Còn chờ owner: C-1, F-1, F-06; bốn test `DL-3` có sẵn. Epic chưa đóng.
 - **2026-12-01** — EPIC-034J xong: mười tệp hướng dẫn, quy trình và mẫu trỏ về `inspection.md` và USAGE ở đúng bước. Kế tiếp: EPIC-034K (rà độc lập C đến J).
 - **2026-12-01** — EPIC-034I xong: `--estimate-only`, `estimate`, `run-times.jsonl`; `history` lệch dưới 9% trên hai dự án thật, hai mức; `sample` lệch +54% đến +743%. Kế tiếp: EPIC-034J.
 - **2026-12-01** — EPIC-034H xong: `video-sound` (bảng âm thanh theo cảnh, khóa `sound`, `SOUND-UNDER`, `SOUND-SILENCE`), `MediaMeter.levels_between`, `mean_between`. Kế tiếp: EPIC-034I.
