@@ -89,25 +89,25 @@ class TestEnvironmentProbe(unittest.TestCase):
             self.assertIn("libraqm", row.value)
             self.assertIn("missing", row.value)
 
-    def test_a_missing_node_modules_is_a_flag_with_npm_install_and_motion_ready_lists_it(self):
-        """VK-111, CR-1: no `node_modules` (the case that broke `video-frame` after 5.6 s): `ENV-8` is `FLAG` with the `npm install` fix, and `motion_ready()` names it; with all present it is empty."""
+    def test_a_missing_node_modules_is_info_with_npm_install_and_motion_ready_lists_it(self):
+        """VK-111, CR-1, D-193: no `node_modules` (the case that broke `video-frame` after 5.6 s): `ENV-8` is `INFO` (only a project with `motions` needs it) with the `npm install` fix, and `motion_ready()` still names it; with all present it is empty."""
         with tempfile.TemporaryDirectory() as tmp:
             remotion(Path(tmp), modules=False)
             p = probe(Path(tmp))
-            self.assertEqual(verdicts(p.rows())["ENV-8"], "FLAG")
+            self.assertEqual(verdicts(p.rows())["ENV-8"], "INFO")
             self.assertIn("npm install", next(r for r in p.rows() if r.id == "ENV-8").value)
             self.assertTrue(any("node_modules" in line for line in p.motion_ready()))
         with tempfile.TemporaryDirectory() as tmp:
             remotion(Path(tmp))
             self.assertEqual(probe(Path(tmp)).motion_ready(), [])
 
-    def test_missing_ffmpeg_node_and_remotion_files_are_flags_and_opencv_is_only_info(self):
-        """VK-111: ffmpeg, ffprobe, Node.js, `components.json` and `render_bridge.mjs` are required (`FLAG`); OpenCV is optional (`INFO`)."""
+    def test_missing_ffmpeg_and_remotion_files_are_flags_and_opencv_and_node_are_only_info(self):
+        """VK-111, D-193: ffmpeg, ffprobe, `components.json` and `render_bridge.mjs` are required (`FLAG`); OpenCV and Node.js are optional (`INFO`)."""
         with tempfile.TemporaryDirectory() as tmp:
             remotion(Path(tmp), components=False, bridge=False)
             rows = verdicts(SystemEnvironmentProbe(Path(tmp), FakeRunner(), FakeChooser(), pillow=FakePillow(True), modules=lambda n: None, python=(3, 12, 0)).rows())
-            self.assertEqual({k: rows[k] for k in ("ENV-4", "ENV-5", "ENV-7", "ENV-9", "ENV-10")}, {k: "FLAG" for k in ("ENV-4", "ENV-5", "ENV-7", "ENV-9", "ENV-10")})
-            self.assertEqual(rows["ENV-6"], "INFO")
+            self.assertEqual({k: rows[k] for k in ("ENV-4", "ENV-5", "ENV-9", "ENV-10")}, {k: "FLAG" for k in ("ENV-4", "ENV-5", "ENV-9", "ENV-10")})
+            self.assertEqual((rows["ENV-6"], rows["ENV-7"]), ("INFO", "INFO"))
 
     def test_an_old_python_is_a_flag(self):
         """VK-111: below the `requires-python` of the kit."""
@@ -148,11 +148,11 @@ class TestDoctorCommand(unittest.TestCase):
     def test_exit_is_1_with_a_flag_and_the_rows_are_in_the_json(self):
         """VK-111: a `FLAG` row: exit 1, status `flag`, every row in `rows` with its verdict."""
         with tempfile.TemporaryDirectory() as tmp:
-            remotion(Path(tmp), modules=False)
+            remotion(Path(tmp), components=False)
             code, out = self._run(probe(Path(tmp)))
         self.assertEqual((code, out["status"]), (1, "flag"))
         self.assertEqual(len(out["rows"]), 11)
-        self.assertEqual({r["id"]: r["verdict"] for r in out["rows"]}["ENV-8"], "FLAG")
+        self.assertEqual({r["id"]: r["verdict"] for r in out["rows"]}["ENV-9"], "FLAG")
 
     def test_only_pass_and_info_exit_0(self):
         """VK-111: only `PASS` and `INFO` rows: exit 0."""
@@ -161,6 +161,17 @@ class TestDoctorCommand(unittest.TestCase):
             code, out = self._run(probe(Path(tmp), opencv=None))
         self.assertEqual((code, out["status"]), (0, "ok"))
         self.assertIn("INFO", {r["verdict"] for r in out["rows"]})
+
+    def test_without_node_and_node_modules_the_doctor_exits_0_and_motion_ready_still_names_both(self):
+        """VK-111, D-193: no Node.js and no `node_modules` give `INFO` (exit 0) because only a project with `motions` needs them; `motion_ready()`, which `video-check` turns into `CHECK-MOTION-DEPS`, still lists both."""
+        with tempfile.TemporaryDirectory() as tmp:
+            remotion(Path(tmp), modules=False)
+            p = SystemEnvironmentProbe(Path(tmp), FakeRunner(ffmpeg="ffmpeg 6", ffprobe="ffprobe 6"), FakeChooser(), pillow=FakePillow(True), modules=lambda n: "1", python=(3, 12, 0))
+            code, out = self._run(p)
+            verdict = {r["id"]: r["verdict"] for r in out["rows"]}
+            self.assertEqual((code, verdict["ENV-7"], verdict["ENV-8"]), (0, "INFO", "INFO"))
+            lines = p.motion_ready()
+            self.assertTrue(any("Node.js" in line for line in lines) and any("node_modules" in line for line in lines), lines)
 
     def test_the_command_runs_from_the_cli_and_gives_the_json_envelope(self):
         """VK-111: `video-doctor --json` on this machine prints one envelope with the 11 rows; the exit code follows the `FLAG` rows."""

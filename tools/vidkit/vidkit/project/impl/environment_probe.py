@@ -38,7 +38,7 @@ def module_version(name: str) -> str | None:
 class SystemEnvironmentProbe(EnvironmentProbe):
     """Reads the machine through what it is given, so a test can put a fake in each place: `runner` for tools, `chooser` for the encoder, `pillow` (an object with `check` and `version`, as `PIL.features`),
     `modules` for optional Python packages, `python` for the interpreter version, `pack_loader` for the fonts of a project's niche. A missing thing that vidkit cannot run without is a `FLAG` with the fix in the row; a
-    missing optional one is `INFO`.
+    missing optional one is `INFO`: OpenCV, and Node.js with the `node_modules` of Remotion, which only a project with `motions` needs (`video-check` reports `CHECK-MOTION-DEPS` for it, owner D-193).
 
     >>> SystemEnvironmentProbe(Path("."), None, None).motion_ready.__name__
     'motion_ready'
@@ -76,8 +76,8 @@ class SystemEnvironmentProbe(EnvironmentProbe):
     def _remotion_rows(self) -> list[CheckRow]:
         root = self._remotion
         return [
-            self._row(7, "Node.js (Remotion)", self._tool(["node", "--version"]), "install Node.js (nodejs.org) and put it on the PATH"),
-            self._row(8, "Remotion node_modules", "present" if (root / "node_modules").is_dir() else None, NPM_FIX),
+            self._row(7, "Node.js (Remotion, only for a project with `motions`)", self._tool(["node", "--version"]), "install Node.js (nodejs.org) and put it on the PATH", required=False),
+            self._row(8, "Remotion node_modules (only for a project with `motions`)", "present" if (root / "node_modules").is_dir() else None, NPM_FIX, required=False),
             self._row(9, "Remotion components.json", "present" if (root / "components.json").is_file() else None, "restore tools/vidkit/remotion/components.json from Git"),
             self._row(10, "Remotion render_bridge.mjs", "present" if (root / "scripts" / "render_bridge.mjs").is_file() else None, "restore tools/vidkit/remotion/scripts/render_bridge.mjs from Git"),
         ]

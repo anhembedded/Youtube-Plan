@@ -61,7 +61,7 @@ Các task sửa chung nhiều tệp mã, nên chạy một chuỗi, lần lượ
 | Rà | K không còn lỗi chặn | Biên bản K |
 
 ## 4a. Lỗi đã biết, chưa sửa (rà sớm D, C đến H, 2026-12-01)
-Không lỗi chặn; mọi lỗi lớn đã sửa (chi tiết ở `Notes` của từng task). Còn lại là lỗi nhỏ, đã được ghi để rà chính thức [EPIC-034K](completed/EPIC-034K_review-c-to-j.md) đọc lại; hai mục cần owner quyết (C-1, F-1).
+Không lỗi chặn; mọi lỗi lớn đã sửa (chi tiết ở `Notes` của từng task). Còn lại là lỗi nhỏ, đã được ghi để rà chính thức [EPIC-034K](completed/EPIC-034K_review-c-to-j.md) đọc lại; C-1 đã quyết ([D-193](../../../Docs/Decisions/D-193_vidkit-doctor-node-info.md)); F-1 owner giữ nguyên (`error`).
 
 | ID | Task | Lỗi | Mức | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
@@ -69,7 +69,7 @@ Không lỗi chặn; mọi lỗi lớn đã sửa (chi tiết ở `Notes` của 
 | D-2 | D | `--to` đi với `--at`, `--every` đi với `--scene` hay `--join` bị bỏ qua không báo | Nhỏ | Cờ thừa không báo lỗi |
 | D-3 | D | `--sheet` đủ khổ với 60 khung tạo tờ rất lớn | Nhỏ | Dễ vượt 50 MiB mỗi tệp và cảnh báo của Pillow khi mở |
 | D-4 | D | Doctest của `Reporter.record_data` chỉ kiểm tên phương thức; `--at 1 99` báo lỗi trước khi vẽ nên không để lại PNG giây 1 | Nhỏ | Test yếu; thay đổi nhỏ so với lệnh cũ |
-| C-1 | C | `ENV-3` (raqm) và `ENV-7` (Node.js) luôn là `FLAG`, kể cả với người không dùng `motions` | Nhỏ | D-191 §3.6 không tách trường hợp; owner quyết có hạ xuống `INFO` không |
+| C-1 | C | `ENV-3` (raqm) và `ENV-7` (Node.js) luôn là `FLAG`, kể cả với người không dùng `motions` | Nhỏ | Đã xử lý 2026-12-01 ([D-193](../../../Docs/Decisions/D-193_vidkit-doctor-node-info.md)): `ENV-7` và `ENV-8` thành `INFO`; `ENV-3` giữ `FLAG` theo owner |
 | C-2 | C | Chữ cách sửa của `ENV-3` nhắc ảnh vàng (mối quan tâm của người phát triển) | Nhỏ | Viết lại cho người dùng |
 | C-3 | C | Chưa thử `video-doctor` ngoài một repo (không `--repo`, cwd ngoài Git) | Nhỏ | Chưa kiểm |
 | E-1 | E | Hộp phụ đề sai số 4 điểm ảnh (bóng đổ), D-191 §3.10 nói 2 | Nhỏ | Đã nêu trong USAGE và Notes |
@@ -89,6 +89,7 @@ Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây
 ## Notes (newest first)
 - **2026-12-01** — Cập nhật trạng thái: lập bảng lỗi đã biết chưa sửa (§4a, 17 mục nhỏ, không lỗi chặn); sổ theo dõi và bảng task cập nhật; I và J chưa làm, K chờ hai task đó.
 - **2026-12-01** — Rà sớm C đến H (phiên mới chỉ đọc, owner yêu cầu; không thay EPIC-034K): không lỗi chặn; C và E đạt; F, G, H đạt kèm lỗi lớn, đã sửa cùng ngày (xem Notes từng task); các lỗi nhỏ còn lại nằm trong Notes, rà chính thức K đọc lại.
+- **2026-12-01** — Owner quyết sau rà K ([D-193](../../../Docs/Decisions/D-193_vidkit-doctor-node-info.md)): `ENV-7`, `ENV-8` thành `INFO`; giữ nguyên F-1, F-06, `sample` của ước lượng.
 - **2026-12-01** — EPIC-034K xong: rà độc lập hai vòng (vòng 1: 0 chặn, 1 lớn, 12 nhỏ; vòng 2: PASS). Còn chờ owner: C-1, F-1, F-06; bốn test `DL-3` có sẵn. Epic chưa đóng.
 - **2026-12-01** — EPIC-034J xong: mười tệp hướng dẫn, quy trình và mẫu trỏ về `inspection.md` và USAGE ở đúng bước. Kế tiếp: EPIC-034K (rà độc lập C đến J).
 - **2026-12-01** — EPIC-034I xong: `--estimate-only`, `estimate`, `run-times.jsonl`; `history` lệch dưới 9% trên hai dự án thật, hai mức; `sample` lệch +54% đến +743%. Kế tiếp: EPIC-034J.

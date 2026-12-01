@@ -32,7 +32,7 @@ P=$R/Docs/Niches/DEMO_Sample/Videos/hello-object-2026/produce/VP-901_en
 ```bash
 python3 -m vidkit video-doctor
 ```
-Mỗi hàng `ENV-n` là `PASS`, `FLAG` (thiếu thứ bắt buộc, cách sửa nằm trong hàng) hay `INFO` (thiếu thứ tùy chọn). Sửa mọi `FLAG` rồi mới đi tiếp. Riêng `FLAG` về Node.js hay `node_modules` của Remotion không chặn dự án mẫu (mẫu không có `motions`), nhưng một video thật có `motions` thì phải sửa (`video-check` cũng báo `CHECK-MOTION-DEPS`). Chi tiết: `docs/USAGE.md`.
+Mỗi hàng `ENV-n` là `PASS`, `FLAG` (thiếu thứ bắt buộc, cách sửa nằm trong hàng) hay `INFO` (thiếu thứ tùy chọn). Sửa mọi `FLAG` rồi mới đi tiếp. Node.js và `node_modules` của Remotion chỉ là `INFO` vì dự án mẫu không có `motions`; một video thật có `motions` thì phải cài chúng (`video-check` báo lỗi `CHECK-MOTION-DEPS` nếu thiếu). Chi tiết: `docs/USAGE.md`.
 
 **Bước 1: tạo đầu vào.**
 ```bash
