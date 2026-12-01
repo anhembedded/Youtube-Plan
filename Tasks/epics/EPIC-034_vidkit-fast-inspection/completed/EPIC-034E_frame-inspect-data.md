@@ -103,4 +103,5 @@ Muốn biết ở giây t trên hình có gì, người dùng phải đọc `sce
 - Số đo: `--info --no-image --at 5 20` trên `VP-021_en` 2,6 đến 2,8 giây ba lần (máy Windows này), đích dưới 5 giây đạt.
 - Chạy test cần `PYTHONUTF8=1` và nạp raqm (xem Notes của EPIC-034D). Tầng test vẫn tạo `build-manifest.json` trong `VP-022_en`; đã xoá, không commit.
 - Chưa kiểm: `$lang` cho `layers` trên một dự án thật (có test đọc tệp, không có test trên khung vẽ); `TimedLayer` (chỉ `video-bench`).
+- Rà độc lập sớm C đến H (2026-12-01, phiên mới chỉ đọc; không thay EPIC-034K): E đạt, chỉ lỗi nhỏ. Đã sửa: `--sheet --info` để `image` là `null` (nay là tờ chứa giây đó). Chưa sửa (ghi nhận): sai số hộp phụ đề 4 điểm ảnh (đã nêu), `ink_rects` chưa có ca dương trên lớp bản đồ thật.
 - Rà độc lập: chờ EPIC-034K.

@@ -7,11 +7,11 @@ Read this when a step of `SKILL.md` points here. Every command runs from `tools/
 
 ## Look at frames: ranges, sheets, data (VK-106, VK-107)
 - A stretch, a scene or a join in one image: `video-frame <project> --from A --to B --every S --sheet --scale 0.5`, `--scene SC-n --sheet`, `--join SC-n --sheet`. Tiles carry the second and the scene; at most `--max-frames` (60) frames per command, except `--at`.
-- What is on a frame without opening it: `video-frame <project> --at 12.5 --info --no-image --json`. The `frames` key lists each layer with its box in picture pixels, its text and a `pointer` (`scenes/SC-3/scene.json#/layers/2`) to the entry in the scene file to edit, plus the subtitle (`burned` or not).
+- What is on a frame without opening it: `video-frame <project> --at 12.5 --info --no-image --json`. The `frames` key lists each layer with its box in pixels of the frame, its text and a `pointer` (`scenes/SC-3/scene.json#/layers/2`) to the entry in the scene file to edit, plus the subtitle (`burned` or not).
 
 ## Layout lint (VK-108)
 Four rules run in `video-build --lint-only`:
-- `LINT-SUBJECT`: declare the main subject of a picture in `subjects` of the scene file (pixels of the picture after the crop); text may not cover it.
+- `LINT-SUBJECT`: declare the main subject of a picture in `subjects` of the scene file (pixels of the source picture after the crop, not of the frame: do not paste a `--info` box here); text may not cover it.
 - `LINT-SAFE-AREA` and `LINT-CONTRAST`: only when the niche pack has `lint.safe_area` or `lint.contrast`.
 - `LINT-GLYPH`: always on; a character no font has. It cannot see a character missing only from the face a layer really uses, so still look at the frame with `--info`.
 Each finding has the `pointer` of the entry to edit and a `fix`.

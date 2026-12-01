@@ -64,6 +64,7 @@ Các task sửa chung nhiều tệp mã, nên chạy một chuỗi, lần lượ
 Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây 20 thấy lúc đo); nhận diện giọng nói hay nghe thay người (`VO-1` vẫn là việc của người, D-186); lệnh tự sửa `scenes.json`; thay cổng duyệt của owner (D-119); dịch vụ hay công cụ trả phí.
 
 ## Notes (newest first)
+- **2026-12-01** — Rà sớm C đến H (phiên mới chỉ đọc, owner yêu cầu; không thay EPIC-034K): không lỗi chặn; C và E đạt; F, G, H đạt kèm lỗi lớn, đã sửa cùng ngày (xem Notes từng task); các lỗi nhỏ còn lại nằm trong Notes, rà chính thức K đọc lại.
 - **2026-12-01** — EPIC-034H xong: `video-sound` (bảng âm thanh theo cảnh, khóa `sound`, `SOUND-UNDER`, `SOUND-SILENCE`), `MediaMeter.levels_between`, `mean_between`. Kế tiếp: EPIC-034I.
 - **2026-12-01** — EPIC-034C xong: `video-doctor` (`ENV-1` đến `ENV-12`) và `CHECK-MOTION-DEPS` của `video-check`. Kế tiếp: EPIC-034H.
 - **2026-12-01** — EPIC-034G xong: `video-frame --compare` (tờ hai cột `cũ | mới`, `frames[].diff`). Kế tiếp: EPIC-034C.

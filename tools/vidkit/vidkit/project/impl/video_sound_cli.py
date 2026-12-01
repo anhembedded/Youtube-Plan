@@ -5,17 +5,19 @@ import argparse
 from dataclasses import replace
 from pathlib import Path
 
-from vidkit.core import SoundMixer, VidkitError
+from vidkit.core import SoundCue, SoundMixer, VidkitError
 from vidkit.media import FfmpegMeter, FfmpegSoundMixer
 from vidkit.qa import MediaMeter
 
 from ..contracts.commands import SoundCommand
+from ..contracts.environment import ToolRunner
 from ..models.options import SoundOptions
 from .console_reporter import ConsoleReporter
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .repo_root import find_repo_root
+from .subprocess_tool_runner import SubprocessToolRunner
 from .scene_file_reader import SceneFileReader
 from .scene_sound_report import DEFAULT_UNDER_MARGIN_DB, classify, cue_row, measure_scenes, sound_findings, table_lines
 from .video_build_cli import compose_video
@@ -40,8 +42,19 @@ class StandardSoundCommand(SoundCommand):
     """Builds the scenes without drawing, mixes the sound three times into `<output>/sound/` (the full mix as `video-build` makes it, the voice alone and the music alone, both left at their real levels) and measures
     each scene. It touches no video, manifest or review (VK-110)."""
 
-    def __init__(self, project_loader, pack_loader, meter: MediaMeter, mixer: SoundMixer, reporter, repo_finder=find_repo_root) -> None:
+    def __init__(self, project_loader, pack_loader, meter: MediaMeter, mixer: SoundMixer, reporter, repo_finder=find_repo_root, runner: ToolRunner | None = None) -> None:
         self._project_loader, self._pack_loader, self._meter, self._mixer, self._reporter, self._repo_finder = project_loader, pack_loader, meter, mixer, reporter, repo_finder
+        self._runner = runner
+
+    def _length(self, cue: SoundCue) -> float | None:
+        """The seconds of the file of a cue that has no length of its own and does not loop (asked of ffprobe); `None` when it cannot be told."""
+        if cue.seconds is not None or cue.loop or self._runner is None:
+            return None
+        done = self._runner.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", cue.path.as_posix()])
+        try:
+            return float(done[1]) if done and done[0] == 0 else None
+        except ValueError:
+            return None
 
     def _mix(self, built, rows, out: Path, name: str) -> dict[str, Path | None]:
         """The full mix (normalised as the build does), the voice alone and the music alone (not normalised, so the real difference between them stays)."""
@@ -67,7 +80,7 @@ class StandardSoundCommand(SoundCommand):
             pack = self._pack_loader.load(project.niche)
             built, _, _ = compose_video(project, pack, reporter=self._reporter)
             spec = SceneFileReader().read(Path(project.scenes or project.folder / "scenes.json"), project.lang)
-            rows = [(cue, kind, cue_row(cue, kind, built.seconds)) for cue in built.cues for kind in [classify(cue, project, spec)]]
+            rows = [(cue, kind, cue_row(cue, kind, built.seconds, self._length(cue))) for cue in built.cues for kind in [classify(cue, project, spec)]]
             mixes = self._mix(built, rows, project.output / "sound", project.name)
             scenes = measure_scenes(self._meter, mixes, built.scene_spans, rows, built.seconds, pack.review.silence_seconds, pack.review.silence_noise_db)
             whole = self._meter.levels(mixes["full"])
@@ -93,5 +106,5 @@ def run_video_sound(args: argparse.Namespace, reporter=None) -> int:
     """
     options = SoundOptions(args.folder, getattr(args, "scenes", None), getattr(args, "repo", None), getattr(args, "under_margin", None))
     repo = options.repo or find_repo_root(options.folder)
-    command = StandardSoundCommand(JsonProjectLoader(repo), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegSoundMixer(), reporter or ConsoleReporter(), find_repo_root)
+    command = StandardSoundCommand(JsonProjectLoader(repo), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegSoundMixer(), reporter or ConsoleReporter(), find_repo_root, SubprocessToolRunner())
     return command.run(options)

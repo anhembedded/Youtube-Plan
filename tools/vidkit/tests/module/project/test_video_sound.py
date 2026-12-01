@@ -14,11 +14,12 @@ from tests.fakes.doubles import FakeMeter
 from tests.module.project.test_video_project import make
 from vidkit.audio import SceneSpan
 from vidkit.core import Loudness, SoundCue, SoundMixer, VidkitError
+from vidkit.project import ToolRunner
 from vidkit.media import FfmpegSoundMixer
 from vidkit.project import JsonNichePackLoader, JsonProjectLoader, JsonReporter
 from vidkit.project.impl import video_sound_cli
 from vidkit.project.impl.scene_file_reader import SceneFileReader
-from vidkit.project.impl.scene_sound_report import DEFAULT_UNDER_MARGIN_DB, classify, cue_row, has_voice, sound_findings, table_lines
+from vidkit.project.impl.scene_sound_report import DEFAULT_UNDER_MARGIN_DB, classify, cue_end, cue_row, has_voice, sound_findings, table_lines
 from vidkit.project.impl.video_sound_cli import StandardSoundCommand
 from vidkit.project.models.options import SoundOptions
 from vidkit.project.models.scene_sound import SceneSound
@@ -71,6 +72,16 @@ class TestClassify(unittest.TestCase):
             self.assertIn("other.mp3", str(c.exception))
             self.assertTrue(c.exception.fix)
 
+    def test_a_cue_stops_with_its_seconds_its_loop_or_its_file(self):
+        """VK-110 (review of 2026-12-01): `seconds` ends a cue; a loop runs to the end of the video; otherwise the cue ends when its file ends (the mixer cuts only with `seconds`), capped at the video, with a clip and a speed counted; unknown length: the end of the video."""
+        cue = lambda **kw: SoundCue(Path("a.mp3"), 1.0, **kw)
+        self.assertEqual(cue_end(cue(seconds=2.0), 10.0), 3.0)
+        self.assertEqual(cue_end(cue(loop=True), 10.0, 1.5), 10.0)
+        self.assertEqual(cue_end(cue(), 10.0, 1.5), 2.5)
+        self.assertEqual(cue_end(cue(), 10.0, 30.0), 10.0)
+        self.assertEqual(cue_end(cue(clip=(0.0, 2.0), speed=2.0), 10.0, 30.0), 2.0)
+        self.assertEqual(cue_end(cue(), 10.0), 10.0)
+
     def test_a_cue_row_ends_at_its_length_or_the_end_of_the_video(self):
         """VK-110: `end` is `start + seconds`, or the end of the video for a cue with no length."""
         self.assertEqual(cue_row(SoundCue(Path("a.mp3"), 1.0, -6.0, seconds=2.0), "sfx", 10.0), {"file": "a.mp3", "kind": "sfx", "start": 1.0, "end": 3.0, "gain_db": -6.0})
@@ -108,15 +119,15 @@ class TestFindings(unittest.TestCase):
 
 
 class TestCommand(unittest.TestCase):
-    def _run(self, tmp: Path, means, under_margin=None):
+    def _run(self, tmp: Path, means, under_margin=None, runner=None, sfx_seconds=0.5):
         folder = make(tmp)
         (folder / "scenes.json").write_text(json.dumps(SCENES), encoding="utf-8")
         project = JsonProjectLoader(tmp).load(folder)
         shared = tmp / "sounds"
-        cues = (SoundCue(project.voice, 0.0), SoundCue(shared / "BGM-01_solemn.mp3", 0.0, -20.0, seconds=5.0), SoundCue(shared / "SFX-02_hit.mp3", 1.0, -10.0, seconds=0.5))
+        cues = (SoundCue(project.voice, 0.0), SoundCue(shared / "BGM-01_solemn.mp3", 0.0, -20.0, seconds=5.0), SoundCue(shared / "SFX-02_hit.mp3", 1.0, -10.0, seconds=sfx_seconds))
         built = NS(cues=cues, seconds=10.0, loudness=Loudness(-14.0, -1.0), scene_spans=(SceneSpan("SC-1", 0.0, 5.0), SceneSpan("SC-2", 5.0, 10.0)))
         mixer, meter, reporter = SpyMixer(), FakeMeter(levels=Levels(-14.2, 5.0, -2.0), means=means), JsonReporter()
-        command = StandardSoundCommand(JsonProjectLoader(tmp), JsonNichePackLoader(tmp), meter, mixer, reporter, repo_finder=lambda p: tmp)
+        command = StandardSoundCommand(JsonProjectLoader(tmp), JsonNichePackLoader(tmp), meter, mixer, reporter, repo_finder=lambda p: tmp, runner=runner)
         with mock.patch.object(video_sound_cli, "compose_video", return_value=(built, None, None)), contextlib.redirect_stderr(io.StringIO()):
             code = command.run(SoundOptions(folder, repo=tmp, under_margin_db=under_margin))
         return code, reporter.envelope("video-sound", code), mixer, project
@@ -147,6 +158,18 @@ class TestCommand(unittest.TestCase):
         self.assertIsNone(sc2["music_mean_db"])
         self.assertEqual(out["sound"]["whole"], {"lufs": -14.2, "peak_dbfs": -2.0})
         self.assertEqual({o["kind"] for o in out["outputs"]}, {"sound-full", "sound-voice", "sound-music"})
+
+    def test_a_short_effect_without_seconds_is_heard_only_where_its_file_plays(self):
+        """VK-110 (review of 2026-12-01): an effect with no `seconds` ends when its file ends (asked of ffprobe through the runner): a 0.5 s file at 1 s is heard in SC-1 only; with no way to tell its length it is taken to play to the end of the video."""
+        class Runner(ToolRunner):
+            def run(self, command):
+                return (0, "0.5" if "SFX-02" in command[-1] else "10")
+        with tempfile.TemporaryDirectory() as tmp:
+            _, short, _, _ = self._run(Path(tmp), -30.0, runner=Runner(), sfx_seconds=None)
+        with tempfile.TemporaryDirectory() as tmp:
+            _, unknown, _, _ = self._run(Path(tmp), -30.0, runner=None, sfx_seconds=None)
+        self.assertEqual([c["kind"] for c in short["sound"]["scenes"][1]["cues"]], ["voice"])
+        self.assertEqual([c["kind"] for c in unknown["sound"]["scenes"][1]["cues"]], ["voice", "sfx"])
 
     def test_a_scene_with_music_too_close_to_the_voice_gets_a_warning_and_the_exit_stays_0(self):
         """VK-110: `SOUND-UNDER` is a warning with the scene, second and fix; the exit code is 0. The default pack has a lower bed limit of 26 dB."""

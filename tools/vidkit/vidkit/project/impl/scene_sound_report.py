@@ -36,13 +36,28 @@ def classify(cue: SoundCue, project: VideoProject, spec: SceneFileSpec) -> str:
                       fix="check `music`, `sfx` and the inputs of project.json: every sound in the plan must come from one of them")
 
 
-def cue_row(cue: SoundCue, kind: str, total: float) -> dict[str, object]:
-    """The JSON row of a cue; a cue with no length plays to the end of the video.
+def cue_end(cue: SoundCue, total: float, length: float | None = None) -> float:
+    """When a cue stops: after `seconds` when it has them; at the end of the video when it loops; else when its file ends (`length`, the seconds of the file; `None` when unknown, then the end of the video). The
+    mixer cuts a cue only when it has `seconds` or loops, so a short effect without `seconds` ends with its file.
+
+    >>> (cue_end(SoundCue(Path("a.mp3"), 1.0, seconds=2.0), 10.0), cue_end(SoundCue(Path("a.mp3"), 1.0), 10.0, 1.5), cue_end(SoundCue(Path("a.mp3"), 1.0, loop=True), 10.0, 1.5))
+    (3.0, 2.5, 10.0)
+    """
+    if cue.seconds is not None:
+        return min(total, cue.start + cue.seconds)
+    if cue.loop or length is None:
+        return total
+    played = (cue.clip[1] - cue.clip[0] if cue.clip else length) / cue.speed
+    return min(total, cue.start + played)
+
+
+def cue_row(cue: SoundCue, kind: str, total: float, length: float | None = None) -> dict[str, object]:
+    """The JSON row of a cue (see `cue_end` for where it stops).
 
     >>> cue_row(SoundCue(Path("a.mp3"), 1.0, -6.0, seconds=2.0), "sfx", 10.0)["end"]
     3.0
     """
-    return {"file": cue.path.name, "kind": kind, "start": round(cue.start, 3), "end": round(cue.start + cue.seconds if cue.seconds is not None else total, 3), "gain_db": round(cue.gain_db, 2)}
+    return {"file": cue.path.name, "kind": kind, "start": round(cue.start, 3), "end": round(cue_end(cue, total, length), 3), "gain_db": round(cue.gain_db, 2)}
 
 
 def _clip(silences: Sequence[tuple[float, float | None]], start: float, end: float, total: float, shortest: float) -> tuple[tuple[float, float], ...]:

@@ -79,6 +79,13 @@ class TestSubjectRule(unittest.TestCase):
         self.assertEqual(SubjectRule(make_ctx()).check(self._scene((0, 0, 270, 100))), [])
         self.assertEqual(SubjectRule(make_ctx()).check(scene(flat((90, 90, 90)), Ink((20, 200, 120, 240), (255, 255, 255)))), [])
 
+    def test_a_burned_subtitle_is_not_a_text_to_move(self):
+        """VK-108 (review of 2026-12-01): a subtitle layer over the subject box is not reported (its band is `LINT-OVERLAP`, and it has no `y` to move); a title over the same box still is."""
+        picture = ImageLayer(Picture(Image.new("RGBA", SIZE, (90, 90, 90, 255)), (90, 90, 90)), (0.0, 4.0), "x", MicroPush(0.0), subjects=(Rect(0, 300, 270, 480),))
+        subs = SubtitleLayer([(0.0, 4.0, "Hello there")], (0.0, 4.0), bottom=0.95)
+        self.assertEqual(SubjectRule(make_ctx()).check(scene(picture, subs)), [])
+        self.assertEqual(len(SubjectRule(make_ctx()).check(scene(picture, Ink((20, 330, 120, 370), (255, 255, 255))))), 1)
+
     def test_the_box_is_in_picture_pixels_after_the_crop(self):
         """VK-108: the region is in the coordinates of the picture the layer holds (the picture after `picture_tones` cropped it), mapped to the frame as the picture is fitted: a box over the left half of
         a cropped 135 x 240 picture lands on the left half of a 270 x 480 frame."""
@@ -126,6 +133,12 @@ class TestContrastRule(unittest.TestCase):
     def test_white_letters_with_a_black_outline_on_a_light_picture_pass(self):
         """VK-108: the negative case the design names: an outline that separates the letters from the background."""
         self.assertEqual(ContrastRule(make_ctx(), 4.5).check(scene(flat((235, 235, 235)), Ink(self.BOX, (255, 255, 255), outline=(0, 0, 0)))), [])
+
+    def test_big_letters_with_a_thin_outline_pass(self):
+        """VK-108 (review of 2026-12-01): the outline test is about thickness, not a share of the pixels: a large white block with a 4 px outline on a light picture has an outline that is a small share of its
+        solid pixels, and it passes because the outline separates it from the background."""
+        self.assertEqual(ContrastRule(make_ctx(), 4.5).check(scene(flat((235, 235, 235)), Ink((20, 100, 250, 400), (255, 255, 255), outline=(0, 0, 0)))), [])
+        self.assertEqual(len(ContrastRule(make_ctx(), 4.5).check(scene(flat((235, 235, 235)), Ink((20, 100, 250, 400), (255, 255, 255))))), 1)
 
     def test_dark_letters_on_a_light_picture_pass_and_the_limit_is_the_pack_s(self):
         """VK-108: dark on light passes at 4.5; the same text fails at a limit of 21 (the rule uses the pack's number)."""

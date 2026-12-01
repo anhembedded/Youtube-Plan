@@ -28,6 +28,8 @@ from .video_build_cli import compose_video, load_pack
 
 __all__ = ["StandardFrameCommand", "add_frame_arguments", "run_video_frame"]
 
+PAIRS_PER_PAGE = 8      # rows of an old | new sheet on one page: a page of 60 rows would be too tall to open
+
 
 def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     """Options of `video-frame`.
@@ -129,11 +131,14 @@ class StandardFrameCommand(FrameCommand):
         rows = []
         for t in times:
             a, b = self._draw(options, old, old_ctx, t), self._draw(options, built, ctx, t)
-            rows.append((t, a, b, *self._differ.measure(a, b)))
+            try:
+                rows.append((t, a, b, *self._differ.measure(a, b)))
+            except ValueError as e:
+                raise VidkitError(f"the second {t:g} cannot be compared: {e}", second=t, fix="the two versions must draw frames of the same size") from e
         return rows
 
     def _sheet_pairs(self, options: FrameOptions, built, times: list[float], rows, out: Path) -> dict[float, str]:
-        """The sheet of two columns, old | new, one row a second: `12.5s SC-1 old` and `12.5s SC-1 new Δ3.2`; `--no-image` writes none. Every `image` is the sheet."""
+        """The sheet of two columns, old | new, one row a second: `12.5s SC-1 old` and `12.5s SC-1 new diff 3.2`; `--no-image` writes none. A page holds 8 rows, so a long stretch makes several pages; `image` is the page of the second."""
         if options.no_image or not rows:
             return {}
         fps = built.scene.composition.fps
@@ -141,11 +146,12 @@ class StandardFrameCommand(FrameCommand):
         tiles = []
         for t, a, b, mean, _ in rows:
             base = label_for(t, scene_at(built.scene, t, fps), precision)
-            tiles += [(f"{base} old", a), (f"{base} new Δ{mean:.1f}", b)]
-        maker = GridSheetMaker(None, tile=rows[0][2].width, columns=2, per_sheet=len(tiles), reporter=self._reporter)
-        (page,) = maker.tile(tiles, out).pages
-        self._reporter.record_output("sheet", page)
-        return {t: page.resolve().as_posix() for t in times}
+            tiles += [(f"{base} old", a), (f"{base} new diff {mean:.1f}", b)]
+        maker = GridSheetMaker(None, tile=rows[0][2].width, columns=2, per_sheet=2 * PAIRS_PER_PAGE, reporter=self._reporter)
+        pages = maker.tile(tiles, out).pages
+        for page in pages:
+            self._reporter.record_output("sheet", page)
+        return {t: pages[k // PAIRS_PER_PAGE].resolve().as_posix() for k, t in enumerate(times)}
 
     def _frames(self, options: FrameOptions, built, ctx, times: list[float], images: dict[float, str], subtitles, rows) -> list[dict] | None:
         """The JSON `frames` key: the data of `--info` (VK-107), with `diff` (VK-109) when comparing; `None` when neither is asked."""
@@ -195,8 +201,7 @@ class StandardFrameCommand(FrameCommand):
         if options.no_image:
             return {}
         if options.sheet:
-            self._sheet(options, built, ctx, times, out)
-            return {}
+            return self._sheet(options, built, ctx, times, out)
         paths: dict[float, str] = {}
         for t in times:
             path = out / f"t{t:08.3f}.png"
@@ -227,7 +232,7 @@ class StandardFrameCommand(FrameCommand):
             image = image.resize((w, h), Image.LANCZOS)
         return image
 
-    def _sheet(self, options: FrameOptions, built, ctx, times: list[float], out: Path) -> None:
+    def _sheet(self, options: FrameOptions, built, ctx, times: list[float], out: Path) -> dict[float, str]:
         """Write the frames as contact sheets: a tile is the frame times `scale`, 4 columns for a tall frame, 3 for a wide one, one row for a join; all on one page."""
         fps = built.scene.composition.fps
         frames = [(t, self._draw(options, built, ctx, t)) for t in times]
@@ -236,8 +241,10 @@ class StandardFrameCommand(FrameCommand):
         width, height = frames[0][1].size if frames else (1, 1)
         columns = len(frames) if options.join else (4 if height > width else 3)
         maker = GridSheetMaker(None, tile=width, columns=max(1, columns), per_sheet=max(1, len(frames)), reporter=self._reporter)
-        for page in maker.tile(labelled, out).pages:
+        pages = maker.tile(labelled, out).pages
+        for page in pages:
             self._reporter.record_output("sheet", page)
+        return {t: pages[0].resolve().as_posix() for t in times} if pages else {}
 
 
 def run_video_frame(args: argparse.Namespace, reporter: Reporter | None = None) -> int:

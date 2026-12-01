@@ -16,7 +16,7 @@ from .timeline import items
 __all__ = ["ContrastRule", "contrast_ratio", "luminance"]
 
 SOLID = 250           # alpha from which a pixel of the stroke is its own colour
-BORDER_SHARE = 0.2    # a layer has a border when this share of its solid pixels is not the colour of the letters
+BORDER_THICKNESS = 2.0  # a layer has a border when its solid pixels of another colour are at least this many reference pixels thick (scaled to the frame, D-191 3.3)
 FAR = 64              # distance (sum of channel differences / 3) from the letter colour from which a solid pixel belongs to a border
 
 
@@ -59,7 +59,7 @@ def _far(a: tuple, b: tuple) -> bool:
 
 class ContrastRule(LintRule):
     """For each layer that draws only letters (`glyph_only`), at one moment in the middle of the time it is shown (or the first moment it has ink), draws the layer alone on black and on white to get
-    its strokes, takes the colour of the letters (the most common solid colour) and of a border (solid pixels far from it, when they are a fifth or more of the solid pixels), and the background as the
+    its strokes, takes the colour of the letters (the most common solid colour) and of a border (solid pixels far from it, when their average thickness around the letters is at least 2 reference pixels), and the background as the
     median luminance of the frame in a ring of `ring` reference pixels around the strokes (scaled to the frame; 6 of the reference frame). The text passes when its contrast ratio with the background is
     `minimum` or more, or when it has a border whose ratio with the letters is. A moment at which a motion (Remotion) layer is shown is skipped, because lint runs before motions are rendered. A warning.
     WCAG 4.5 for normal text is a place to start, not a law: it was written for web pages (SRC-531).
@@ -99,6 +99,14 @@ class ContrastRule(LintRule):
         black, white = drawn
         return ImageChops.invert(ImageChops.subtract(white, black).split()[1]), black
 
+    @staticmethod
+    def _thickness(alpha: Image.Image, black: Image.Image, letters: tuple, other: int) -> float:
+        """The average thickness, in pixels, of the solid pixels that are not the letter colour: their number over the length of the edge of the letters (the letter pixels that touch a pixel that is not one)."""
+        data = bytes(255 if a >= SOLID and not _far(px, letters) else 0 for a, px in zip(alpha.tobytes(), _colours(black)))
+        mask = Image.frombytes("L", alpha.size, data)
+        edge = sum(1 for v in ImageChops.subtract(mask, mask.filter(ImageFilter.MinFilter(3))).tobytes() if v)
+        return other / max(1, edge)
+
     def _verdict(self, scene: Scene, item, t: float, size: tuple[int, int]) -> float | None:
         """The best contrast ratio the layer reaches at `t` (against the background, or its border), or `None` when it has no solid strokes."""
         layer, local = item.layer, t - item.origin
@@ -111,7 +119,7 @@ class ContrastRule(LintRule):
             return None
         letters = Counter(solid).most_common(1)[0][0]
         other = [px for px in solid if _far(px, letters)]
-        border = Counter(other).most_common(1)[0][0] if len(other) >= BORDER_SHARE * len(solid) else None
+        border = Counter(other).most_common(1)[0][0] if other and self._thickness(alpha, black, letters, len(other)) >= BORDER_THICKNESS * size[0] / self._ctx.theme.reference_width else None
         mask = alpha.point(lambda v: 255 if v > 8 else 0)
         around = ImageChops.subtract(mask.filter(ImageFilter.MaxFilter(2 * ring + 1)), mask)
         frame = scene.frame(t, self._ctx).convert("RGB").crop(region)

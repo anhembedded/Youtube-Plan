@@ -14,7 +14,7 @@ __all__ = ["SubjectRule"]
 
 
 class SubjectRule(LintRule):
-    """Every `step` seconds and at the moment each text appears, the ink of the text and source-line layers shown must not overlap a region a picture layer of the same scene protects (the
+    """Every `step` seconds and at the moment each text appears, the ink of the text and source-line layers shown (the subtitle is left out: it has its own band, `LINT-OVERLAP`, and no `y` to move) must not overlap a region a picture layer of the same scene protects (the
     `subjects` boxes of the scene file, in the coordinates of the picture after `picture_tones` cropped it). A scene file with no `subjects` has no regions, so the rule finds nothing.
     `pointers` maps `id(layer)` to `"<file>#<pointer>"` of its entry in the scene file.
 
@@ -36,7 +36,7 @@ class SubjectRule(LintRule):
             return []
         total, size = scene.composition.frames / scene.composition.fps, scene.composition.size
         every = items(scene)
-        texts = [i for i in every if i.layer.kind in (LayerKind.TEXT, LayerKind.SOURCE_LINE) or getattr(i.layer, "fx_id", None) in ("FX-19", "FX-20")]
+        texts = [i for i in every if (i.layer.kind in (LayerKind.TEXT, LayerKind.SOURCE_LINE) or getattr(i.layer, "fx_id", None) in ("FX-19", "FX-20")) and getattr(i.layer, "fx_id", None) != "FX-14"]
         pictures = [i for i in every if i.layer.kind == LayerKind.IMAGE]
         found, seen = [], set()
         moments = sorted({n * self._step for n in range(int(total / self._step) + 1)} | {i.start for i in texts if i.start < total})

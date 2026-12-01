@@ -94,4 +94,5 @@ Ngày 2026-11-30, `video-frame` trên `VP-022_en` hỏng sau 5,6 giây với `ER
 - Số đo: `video-doctor` mất khoảng 2 giây trên máy này (chạy `ffmpeg -version`, `ffprobe -version`, `node --version` và thử mã hóa phần cứng); chưa đo chính xác.
 - Chưa kiểm: máy Linux hay macOS (chỉ chạy trên Windows này); `ProbingEncoderChooser` khi `ffmpeg` có mà không mã hóa được (có test thay bằng giả).
 - Chạy test cần `PYTHONUTF8=1` và nạp raqm; tầng test vẫn tạo `build-manifest.json` trong `VP-022_en`, đã xoá.
+- Rà độc lập sớm C đến H (2026-12-01, phiên mới chỉ đọc, theo yêu cầu của owner; không thay EPIC-034K): C đạt, chỉ lỗi nhỏ. Chưa sửa (ghi nhận): `ENV-3` và `ENV-7` luôn là `FLAG` kể cả với người không dùng `motions`; chữ cách sửa của `ENV-3` nhắc ảnh vàng (mối quan tâm của người phát triển); chưa thử `video-doctor` ngoài một repo.
 - Rà độc lập: chờ EPIC-034K.

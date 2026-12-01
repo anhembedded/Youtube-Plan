@@ -70,6 +70,15 @@ class TestVideoFrameCompare(unittest.TestCase):
             self.assertIn("layers", first)                  # the data of --info comes with the diff
             self.assertEqual(list(Path(out).glob("*.png")), [])
 
+    def test_a_long_stretch_makes_pages_of_eight_rows_and_each_second_names_its_page(self):
+        """VK-109 (review of 2026-12-01): 20 seconds are 20 rows, so 3 pages of at most 8 rows; `image` of each second is the page it is on."""
+        with tempfile.TemporaryDirectory() as out:
+            r, data = self._run("--from", "0", "--to", "20", "--every", "1", "--compare", str(self.proj / "scenes.json"), "--scale", "0.1", "--out", out)
+            self.assertEqual(r.returncode, 0, data["error"])
+            pages = [o["path"] for o in data["outputs"] if o["kind"] == "sheet"]
+            self.assertEqual(len(pages), 3)
+            self.assertEqual([f["image"] for f in data["frames"]], [pages[k // 8] for k in range(20)])
+
     def test_compare_with_scenes_or_sheet_or_a_missing_file_is_an_error_with_a_fix(self):
         """VK-109: `--compare` with `--scenes`, with `--sheet`, or naming a file that is not there stops with exit 1 and a fix."""
         scenes = str(self.proj / "scenes.json")

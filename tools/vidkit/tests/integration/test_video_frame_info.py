@@ -77,6 +77,13 @@ class TestVideoFrameInfo(unittest.TestCase):
         self.assertIn("scenes/SC-1/scene.json#/title", first_pointers)
         self.assertTrue(any(p and p.startswith("scenes/rest.json#/") and "/layers/" in p for p in second_pointers), second_pointers)
 
+    def test_a_sheet_with_info_names_the_sheet_in_image(self):
+        """VK-107 (review of 2026-12-01): with `--sheet --info` the `image` of each second is the sheet, not `null`."""
+        with tempfile.TemporaryDirectory() as out:
+            data = json.loads(self._run("--at", "1", "3", "--sheet", "--scale", "0.25", "--info", "--out", out, "--json").stdout)
+            sheet = data["outputs"][0]["path"]
+            self.assertEqual([f["image"] for f in data["frames"]], [sheet, sheet])
+
     def test_text_form_has_a_line_for_each_layer(self):
         """VK-107: without `--json` the layers are lines of text."""
         r = self._run("--at", "2", "--info", "--no-image")
