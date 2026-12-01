@@ -71,16 +71,13 @@ gantt
 | 2026-11-30 | EPIC-034B | Rà vòng 2 FAIL (1 chặn, 4 lớn, 7 nhỏ); sửa ở D-191 bản 1.2; một chuỗi D → E → F → G → C → H → I; hết hai vòng rà, chờ owner quyết vòng 3. |
 | 2026-11-30 | EPIC-034B | Owner cho chạy vòng 3: PASS, 11 lỗi nhỏ sửa ở D-191 bản 1.3; B xong. |
 | 2026-12-01 | EPIC-034D | Xong: `video-frame` dải, cảnh, chỗ nối, `--scale`, `--sheet`; `record_data`; `VK-106` mốc `B`; tờ 20 khung `VP-021_en` 11,5 giây. |
-
 | 2026-12-01 | EPIC-034E | Xong: `video-frame --info [--no-image]`, gốc của lớp, `origins`, `qa.ink_rects`; `VK-107` mốc `B`; hai giây trên `VP-021_en` 2,7 giây. |
-
 | 2026-12-01 | EPIC-034F | Xong: bốn luật lint bố cục, `Finding.pointer`/`fix`, `subjects`; `VK-108` mốc `B`; ba dự án thật 0 phát hiện nhầm. |
-
 | 2026-12-01 | EPIC-034G | Xong: `video-frame --compare`, `FrameDiff`, `frames[].diff`; `VK-109` mốc `B`; bốn giây trên `VP-021_en` 6,6 giây. |
-
 | 2026-12-01 | EPIC-034C | Xong: `video-doctor`, `EnvironmentProbe`, `CHECK-MOTION-DEPS`; `VK-111` mốc `B`; trên máy này thấy thiếu `raqm`, Node.js, `node_modules`. |
-
 | 2026-12-01 | EPIC-034H | Xong: `video-sound`, `MediaMeter.levels_between`/`mean_between`, `SOUND-UNDER`, `SOUND-SILENCE`; `VK-110` mốc `B`; `lufs` lệch `AU-1` 0,2 LU trên `VP-021_en`. |
+| 2026-12-01 | Rà sớm D | Phiên mới chỉ đọc (owner yêu cầu): PASS, 4 lỗi lớn đã sửa (`44b99bcb`), lỗi nhỏ ghi ở README §4a. |
+| 2026-12-01 | Rà sớm C đến H | Phiên mới chỉ đọc (owner yêu cầu): không lỗi chặn; lỗi lớn của F, G, H đã sửa (`06cc25a0`); 17 lỗi nhỏ chưa sửa ở README §4a, K đọc lại. |
 
 ---
 
@@ -90,3 +87,5 @@ gantt
 | :--- | :--- | :--- | :--- |
 | D-191 đạt rà (B) | C đến J | Owner cho vòng 3 | ✅ Resolved (vòng 3 PASS) |
 | Owner trả lời Q-045 (bảy lớp dữ liệu vào danh sách ngoại lệ `VK-49`) | C, E, F, G, H, I | Owner | ✅ Resolved (SRC-532) |
+| 17 lỗi nhỏ chưa sửa của rà sớm D, C đến H ([README §4a](README.md)) | K | K đọc lại; owner quyết C-1 (`ENV-3`, `ENV-7` mức `FLAG`) và F-1 (mức `error` của `LINT-SUBJECT`, `LINT-SAFE-AREA`) | 🟡 Open (không chặn) |
+| EPIC-034I và EPIC-034J chưa làm | K | Làm I rồi J, sau đó K | 🔵 Pending |

@@ -16,7 +16,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-Quy tắc rà độc lập của `vidkit` (D-070). Bài học TASK-021 (2026-11-30): chạy trọn mức regression và so với lần chạy gốc, không chỉ đọc kết quả đã lọc.
+Quy tắc rà độc lập của `vidkit` (D-070). Đã có hai lần rà sớm (D ngày 2026-12-01 và C đến H cùng ngày, theo yêu cầu của owner, không thay K): mọi lỗi lớn đã sửa, 17 lỗi nhỏ chưa sửa nằm ở [README của epic §4a](../README.md); K đọc lại các mục đó và cả hai phần sửa. Bài học TASK-021 (2026-11-30): chạy trọn mức regression và so với lần chạy gốc, không chỉ đọc kết quả đã lọc.
 
 ### 1.2 Core problems
 | ID | Problem statement | Root cause / Failure mode | Affects |

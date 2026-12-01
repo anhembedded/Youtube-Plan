@@ -60,10 +60,34 @@ Các task sửa chung nhiều tệp mã, nên chạy một chuỗi, lần lượ
 | Đưa vào quy trình | Mỗi hướng dẫn dùng `vidkit` nêu tính năng ở đúng bước của nó | Mục 6 của J |
 | Rà | K không còn lỗi chặn | Biên bản K |
 
+## 4a. Lỗi đã biết, chưa sửa (rà sớm D, C đến H, 2026-12-01)
+Không lỗi chặn; mọi lỗi lớn đã sửa (chi tiết ở `Notes` của từng task). Còn lại là lỗi nhỏ, đã được ghi để rà chính thức [EPIC-034K](incomplete/EPIC-034K_review-c-to-j.md) đọc lại; hai mục cần owner quyết (C-1, F-1).
+
+| ID | Task | Lỗi | Mức | Ghi chú |
+| :--- | :--- | :--- | :--- | :--- |
+| D-1 | D | Nhãn ô của một chỗ nối có chuyển cảnh chỉ ghi cảnh sau | Nhỏ | `--join` qua chuyển cảnh ghi cùng tên cảnh sau cho mọi ô |
+| D-2 | D | `--to` đi với `--at`, `--every` đi với `--scene` hay `--join` bị bỏ qua không báo | Nhỏ | Cờ thừa không báo lỗi |
+| D-3 | D | `--sheet` đủ khổ với 60 khung tạo tờ rất lớn | Nhỏ | Dễ vượt 50 MiB mỗi tệp và cảnh báo của Pillow khi mở |
+| D-4 | D | Doctest của `Reporter.record_data` chỉ kiểm tên phương thức; `--at 1 99` báo lỗi trước khi vẽ nên không để lại PNG giây 1 | Nhỏ | Test yếu; thay đổi nhỏ so với lệnh cũ |
+| C-1 | C | `ENV-3` (raqm) và `ENV-7` (Node.js) luôn là `FLAG`, kể cả với người không dùng `motions` | Nhỏ | D-191 §3.6 không tách trường hợp; owner quyết có hạ xuống `INFO` không |
+| C-2 | C | Chữ cách sửa của `ENV-3` nhắc ảnh vàng (mối quan tâm của người phát triển) | Nhỏ | Viết lại cho người dùng |
+| C-3 | C | Chưa thử `video-doctor` ngoài một repo (không `--repo`, cwd ngoài Git) | Nhỏ | Chưa kiểm |
+| E-1 | E | Hộp phụ đề sai số 4 điểm ảnh (bóng đổ), D-191 §3.10 nói 2 | Nhỏ | Đã nêu trong USAGE và Notes |
+| E-2 | E | `ink_rects` chưa có ca dương trên lớp bản đồ thật | Nhỏ | Chỉ có ca âm |
+| F-1 | F | `LINT-SUBJECT` và `LINT-SAFE-AREA` mức `error` mặc định, có thể chặn dựng; D-191 §3.3 không nêu mức | Nhỏ | Owner quyết có hạ xuống `warning` không |
+| F-2 | F | Vùng an toàn dùng tỉ lệ bề rộng khung cho cả hai trục | Nhỏ | Đúng khi khung có cùng tỉ lệ với khung tham chiếu |
+| F-3 | F | `PanTiltReveal.protected_regions` chỉ test với camera giả; test pointer `$lang` chỉ kiểm cờ | Nhỏ | Thêm test trên camera thật và pointer thật |
+| F-4 | F | `LINT-CONTRAST` chưa kiểm trên khung thật khi có lớp chuyển động; ba luật còn lại chưa có ca dương trên dự án thật | Nhỏ | Cần dự án khai `subjects` và số `lint.*` của owner |
+| G-1 | G | Ca thử "đổi hộp camera" làm bằng đổi tiêu đề; ca hai bản khác độ dài chỉ có test với đối tượng giả | Nhỏ | Thêm ca thật |
+| H-1 | H | `SOUND-SILENCE` cho 5 cảnh báo ở đuôi cảnh của `VP-001_en` (khoảng 0,9 giây) | Nhỏ | Có thể là nhịp bình thường; owner xem |
+| H-2 | H | `SOUND-UNDER` gần như không bắt gì với hai gói thật (cận dưới `bed_below_db` là -10 dB) | Nhỏ | Số của gói, việc của owner; đã ghi ở USAGE |
+| X-1 | C đến H | Mọi số đo thời gian chỉ đo trên máy Windows này; chưa chạy trên Linux hay macOS; chạy test cần nạp raqm và `PYTHONUTF8=1` | Nhỏ | Đưa raqm vào môi trường thường trực cần quyền (hook bị chặn); xem `video-doctor` |
+
 ## 5. Out of scope
 Sửa nội dung video (kể cả lỗi nhãn đè trên khung `VP-021_en` giây 20 thấy lúc đo); nhận diện giọng nói hay nghe thay người (`VO-1` vẫn là việc của người, D-186); lệnh tự sửa `scenes.json`; thay cổng duyệt của owner (D-119); dịch vụ hay công cụ trả phí.
 
 ## Notes (newest first)
+- **2026-12-01** — Cập nhật trạng thái: lập bảng lỗi đã biết chưa sửa (§4a, 17 mục nhỏ, không lỗi chặn); sổ theo dõi và bảng task cập nhật; I và J chưa làm, K chờ hai task đó.
 - **2026-12-01** — Rà sớm C đến H (phiên mới chỉ đọc, owner yêu cầu; không thay EPIC-034K): không lỗi chặn; C và E đạt; F, G, H đạt kèm lỗi lớn, đã sửa cùng ngày (xem Notes từng task); các lỗi nhỏ còn lại nằm trong Notes, rà chính thức K đọc lại.
 - **2026-12-01** — EPIC-034H xong: `video-sound` (bảng âm thanh theo cảnh, khóa `sound`, `SOUND-UNDER`, `SOUND-SILENCE`), `MediaMeter.levels_between`, `mean_between`. Kế tiếp: EPIC-034I.
 - **2026-12-01** — EPIC-034C xong: `video-doctor` (`ENV-1` đến `ENV-12`) và `CHECK-MOTION-DEPS` của `video-check`. Kế tiếp: EPIC-034H.
