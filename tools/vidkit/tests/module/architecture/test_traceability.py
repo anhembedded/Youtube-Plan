@@ -72,6 +72,7 @@ KNOWN_DEFECTS = {
     "video-cutout turned a 16-bit scan white and shifted CMYK with exit 0 (D-070 review, 2026-11-29)": ("test_regression_pictures_whose_pixels_would_change_are_refused", None),
     "video-cutout emptied its report on a rerun and could replace a photograph (D-070 review, 2026-11-29)": ("test_regression_no_photograph_is_ever_overwritten_and_the_report_keeps_earlier_runs", None),
     "a matting model error ended the batch with a traceback and no report (D-070 review, 2026-11-29)": ("test_regression_a_failing_model_or_save_is_reported_and_leaves_no_part_file", None),
+    "DL-3 flagged every build: reading the track back shifted each cue by the 21 ms AAC priming offset (EPIC-034 review, 2026-12-01)": ("test_regression_the_track_read_back_keeps_its_times_when_the_audio_starts_before_zero", None),
     "a mask of 250 to 254 inside the object let the edge clean-up recolour the artifact (video-cutout trial on AMN-8 photographs, 2026-11-29)": ("test_regression_a_nearly_opaque_interior_keeps_the_pixels_of_the_photograph", None),
     "video-make --draft-scale deleted the build manifest of the delivery build (EPIC-025, 2026-11-29)": ("test_regression_a_preview_or_draft_make_keeps_the_manifest_of_the_delivery_build", None),
     "the motion cache count cap could prune a sequence the running build needed (VP-022, 2026-11-29)": ("test_regression_a_build_never_loses_its_own_sequences_to_the_trim", None),

@@ -15,7 +15,8 @@ __all__ = ["FfmpegSubtitleExtractor"]
 
 
 class FfmpegSubtitleExtractor(SubtitleExtractor):
-    """Writes stream `0:s:0` to a temporary SRT file and reads it.
+    """Writes stream `0:s:0` to a temporary SRT file and reads it. The times are the packet times of the track (`-copyts`): without it ffmpeg moves the start of the container to 0, and an AAC track that starts at
+    -0.021 s (encoder priming) would shift every cue by 21 ms.
 
     >>> FfmpegSubtitleExtractor("ffmpeg").executable
     'ffmpeg'
@@ -30,7 +31,7 @@ class FfmpegSubtitleExtractor(SubtitleExtractor):
             raise ToolNotFound("ffmpeg was not found on PATH", fix="install ffmpeg")
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "track.srt"
-            run = subprocess.run([exe, "-y", "-loglevel", "error", "-i", Path(video).as_posix(), "-map", "0:s:0", "-f", "srt", out.as_posix()],
+            run = subprocess.run([exe, "-y", "-loglevel", "error", "-copyts", "-i", Path(video).as_posix(), "-map", "0:s:0", "-f", "srt", out.as_posix()],
                                  capture_output=True, text=True, errors="replace")
             if run.returncode != 0:
                 raise MediaError("ffmpeg could not read a subtitle track: " + run.stderr.strip(), file=str(video), fix="build the video again")
