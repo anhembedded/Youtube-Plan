@@ -17,7 +17,7 @@ def guarded(file: str, scene: str | None = None) -> Iterator[None]:
     except VidkitError as e:
         if e.file is not None and (e.scene is not None or scene is None):
             raise
-        raise VidkitError(e.message, file=e.file or file, scene=e.scene or scene, second=e.second, fix=e.fix) from e
+        raise VidkitError(e.message, file=e.file or file, scene=e.scene or scene, second=e.second, fix=e.fix, pointer=getattr(e, "pointer", None)) from e
 
 
 def localize(data, lang: str, file: str, where: str = "$"):

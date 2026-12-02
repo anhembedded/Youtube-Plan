@@ -20,6 +20,13 @@ def items(scene: Scene) -> list[Item]:
     out = []
     for placed in scene.placed_layers():
         origin = placed.offset / fps
-        span = placed.layer.span
-        out.append(Item(placed.layer, placed.scene_name, origin + span[0], origin + span[1], origin))
+        out.extend(_with_children(placed.layer, placed.scene_name, origin, origin + placed.layer.span[0], origin + placed.layer.span[1]))
     return out
+
+
+def _with_children(layer, scene: str, origin: float, start: float, end: float) -> list[Item]:
+    """`layer` and, when it holds layers of its own (a group), those too, each cut to the span of its holder, so every lint rule sees them."""
+    found = [Item(layer, scene, start, end, origin)]
+    for child in getattr(layer, "children", ()):
+        found.extend(_with_children(child, scene, origin, max(start, origin + child.span[0]), min(end, origin + child.span[1])))
+    return found

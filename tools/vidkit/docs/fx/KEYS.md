@@ -23,7 +23,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `source_size` | `integer` | — | Cỡ chữ mặc định của dòng nguồn. |
 | `subjects` | `object` | — | Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này. |
 | `picture_tones` | `object` | — | Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`. |
-| `pack` | `object` | — | Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`). |
+| `pack` | `object` | — | Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`); `pack.defaults` điền các số lớp để trống (`effect`, `effect_params`, `react`, `depth`, VK-144). |
 | `registry` | `object` | — | Sổ tra cứu dùng chung của video (`places`, `credits`, `pictures`, `regions`). |
 | `look` | `string` | — | Tên tông màu ngách áp dụng khi dựng bản cuối (`D-197`, `VK-116`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
@@ -118,7 +118,16 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `enter` | `string` | — | Kiểu vào có tên cho lớp (`rise`, `fade`, `pop`, `slide_left`, `slide_right`). |
 | `exit` | `string` | — | Kiểu ra có tên cho lớp (`fade`, `sink`). |
 | `emphasis` | `any` | — | Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`. |
-| `keys` | `list` | — | Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate}]`. |
+| `keys` | `list` | — | Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`). |
+| `id` | `string` | — | Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần. |
+| `parent` | `string` | — | Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha. |
+| `parent_offset` | `any` | — | Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha. |
+| `depth` | `number` | — | Độ sâu của lớp so với điểm lấy nét; lớp càng xa `focus_depth` càng mờ (VK-138). |
+| `focus_depth` | `number` | — | Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ. |
+| `blur_max` | `number` | — | Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12). |
+| `tilt_deg` | `number` | — | Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60). |
+| `track` | `object` | — | Lớp đi theo vật bám bằng `video-track`: `{"file": "track.json", "name": "car", "from": 0}` (VK-135); `from` là giây của clip tại đầu cảnh; lớp giữ vị trí cuối khi mất dấu, `--info` ghi `track car LOST`. |
+| `react` | `object` | — | Lớp đập theo âm thanh `{"to": "voice" hoặc "music", "amount": 0.1, "property": "scale" hoặc "opacity"}` (VK-139); `music` cần file WAV. |
 | `mask` | `object` | — | Mặt nạ theo chủ thể `{"subject": ..., "feather": ...}` hoặc hộp `box`. |
 | `blend` | `string` | — | Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
@@ -343,6 +352,9 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `rect` | `box` | — | Hộp đặt clip góc nhỏ (ưu tiên hơn `box`). |
 | `border` | `bool` | `True` | Vẽ viền quanh clip góc nhỏ. |
 | `transparent` | `bool` | `False` | Ghép kênh alpha thẳng RGBA lên lớp dưới. |
+| `freeze` | `number` | — | Giữ nguyên một khung từ giây này của lớp trở đi (VK-134). |
+| `reverse` | `bool` | — | Chạy ngược đoạn clip đã mở (VK-134). |
+| `time_map` | `list` | — | Neo thời gian `[[giây của lớp, giây của clip], ...]`, tăng dần (VK-134). |
 | `map` | `object` | — | Khai báo lớp và địa danh bản đồ cho chính sách ngách. |
 
 ## Hiệu ứng `FX-18`
@@ -419,7 +431,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
 | `camera` | `string` | — | Tên camera (bỏ trống khi đánh dấu trực tiếp theo khung). |
-| `marks` | `list` | — | Danh sách dấu gạch chân, tô sáng hoặc khoanh tròn. |
+| `marks` | `list` | — | Danh sách dấu gạch chân, tô sáng, khung hoặc khoanh tròn; mỗi dấu nhận thêm `trim: [đầu, cuối]` (0 đến 1) và `write_on: giây` (+ `ease`) để vẽ dần đường (VK-131). |
 | `dim` | `number` | `0.0` | Độ tối nền ngoài vùng đánh dấu. |
 | `edge` | `number` | `0.3` | Thời gian mờ vào/ra (giây). |
 
@@ -487,3 +499,54 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `y` | `number` | — | Tọa độ dọc của tiêu đề. |
 | `size` | `integer` | — | Cỡ chữ tiêu đề. |
 | `edge` | `number` | — | Thời gian mờ vào/ra (giây). |
+
+## Hiệu ứng `adjust`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `look` | `string` | — | Tên tông màu trong `pack.looks` (thay bằng các số bên dưới khi đọc cảnh). |
+| `brightness` | `number` | — | Độ sáng của mọi lớp bên dưới (1 = giữ nguyên). |
+| `contrast` | `number` | — | Độ tương phản (1 = giữ nguyên). |
+| `saturation` | `number` | — | Độ bão hòa màu (1 = giữ nguyên, 0 = trắng đen). |
+| `blur` | `number` | — | Bán kính làm mờ, pixel. |
+| `tint` | `any` | — | Màu phủ `[r, g, b]`. |
+| `tint_amount` | `number` | — | Mức phủ màu từ 0 đến 1. |
+| `strength` | `number` | — | Mức áp chung từ 0 đến 1 (1 = đủ). |
+
+## Hiệu ứng `effect`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `effects` | `list` | — | Hiệu ứng ánh sáng theo thứ tự: tên (`glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`) hoặc `{name, ...số}`. |
+| `strength` | `number` | — | Mức trộn kết quả với ảnh gốc từ 0 đến 1 (1 = đủ). |
+
+## Hiệu ứng `group`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `layers` | `list` | — | Các lớp của nhóm, vẽ từ dưới lên trên một tờ trong suốt; `adjust`, `effect`, `warp` trong nhóm chỉ đọc các lớp bên dưới nó trong nhóm (VK-142). Khoá của lớp con kiểm khi dựng, không có cảnh báo khoá lạ. |
+
+## Hiệu ứng `null`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+
+## Hiệu ứng `particles`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `preset` | `string` | — | Loại hạt: `dust`, `embers`, `snow`, `rain` hoặc tên trong `pack.particle_presets`. |
+| `count` | `integer` | — | Số hạt (0 đến 500; bản xem trước tối đa 100); mặc định theo loại hạt. |
+| `seed` | `integer` | `0` | Hạt giống: cùng hạt giống thì cùng hình. |
+| `region` | `any` | — | Vùng rắc hạt `[x0, y0, x1, y1]` theo phần khung (0 đến 1); mặc định cả khung. |
+| `preset_def` | `any` | — | Do trình đọc điền từ `pack.particle_presets`; không tự viết. |
+
+## Hiệu ứng `warp`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `wave` | `any` | — | Sóng chạy dọc ảnh: `{amplitude, wavelength, speed}` (phần khung). |
+| `bend` | `number` | — | Độ cong ngang của ảnh, phần bề rộng khung (giữa ảnh lệch nhiều nhất). |
+| `pins` | `list` | — | Ghim kéo ảnh: `[{at: [x, y], to: [x, y]}]`, tọa độ theo phần khung (0 đến 1). |
+| `grid` | `integer` | `8` | Số ô mỗi cạnh của lưới biến dạng (2 đến 64). |
+| `ease` | `string` | `linear` | Đường cong tăng độ biến dạng từ 0 đến 1 trong khoảng của lớp. |

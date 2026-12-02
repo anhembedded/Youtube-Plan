@@ -18,13 +18,16 @@ class PillowCanvas(Canvas):
     >>> c.composite(Image.new("RGBA", (4, 4), (255, 255, 255, 128)))
     >>> c.image.getpixel((0, 0))
     (133, 138, 143, 255)
+    >>> PillowCanvasFactory().create_clear((2, 2)).image.getpixel((0, 0))
+    (0, 0, 0, 0)
     >>> c.paste(Image.new("RGB", (2, 2), (1, 2, 3)), (1, 1))
     >>> c.image.getpixel((1, 1))
     (1, 2, 3, 255)
     """
 
-    def __init__(self, size: tuple[int, int], background: Colour = (0, 0, 0)) -> None:
-        self._image = Image.new("RGBA", size, background + (255,))
+    def __init__(self, size: tuple[int, int], background: Colour = (0, 0, 0), clear: bool = False) -> None:
+        self._image = Image.new("RGBA", size, background + (0 if clear else 255,))
+        self._clear = clear
 
     @property
     def image(self) -> Image.Image:
@@ -36,6 +39,14 @@ class PillowCanvas(Canvas):
 
     def fill(self, colour: Colour) -> None:
         self._image.paste(colour + (255,), (0, 0, *self._image.size))
+
+    def replace(self, image: Image.Image) -> None:
+        if image.size != self._image.size:
+            raise ValueError(f"image size {image.size} differs from canvas size {self._image.size}")
+        rgba = image.convert("RGBA")
+        if not self._clear:
+            rgba.putalpha(255)
+        self._image.paste(rgba, (0, 0))
 
     def composite(self, layer: Image.Image | ImagePatch, opacity: float = 1.0) -> None:
         if opacity <= 0.0:
@@ -105,3 +116,6 @@ class PillowCanvasFactory(CanvasFactory):
 
     def create(self, size: tuple[int, int], background: Colour | None = None) -> Canvas:
         return PillowCanvas(size) if background is None else PillowCanvas(size, background)
+
+    def create_clear(self, size: tuple[int, int]) -> Canvas:
+        return PillowCanvas(size, (0, 0, 0), clear=True)

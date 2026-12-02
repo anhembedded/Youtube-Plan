@@ -56,6 +56,18 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "Lint rules never read the layers inside a GroupLayer because items() stopped at the group (D-200 review B1, 2026-12-02)": ("test_regression_lint_rules_see_layers_inside_a_group", None),
+    "AnimatedLayer cut its tile at bounds and dropped ink drawn outside the box (D-200 review B2, 2026-12-02)": ("test_regression_an_animated_layer_keeps_ink_past_its_bounds", None),
+    "AnimatedLayer scaled and turned a whole-frame sheet about the frame centre, so a corner label drifted and a scaled label cost 60 ms a frame (D-200 section 2, 2026-12-02)": ("test_regression_a_scaled_small_layer_grows_about_its_own_centre", None),
+    "a shorter alpha PNG export left the frames of the earlier longer export in the folder (independent review of EPIC-036 C..P, 2026-12-02)": ("test_regression_a_shorter_png_export_leaves_no_old_frames", None),
+    "AnimatedLayer with a scale other than 1 used `canvas.width`, which does not exist, so `react` and scaled `keys` crashed when a frame was drawn (independent review of EPIC-036 C..P, 2026-12-02)": ("test_regression_scaled_animation_draws_a_real_frame", None),
+    "an `adjust`, `effect` or `warp` layer with `enter`, `keys`, `depth` or other wrapper keys read a clear canvas and turned the picture black with no error (independent review of EPIC-036 C..P, 2026-12-02)": ("test_regression_a_layer_that_reads_below_rejects_wrapper_keys", None),
+    "a wrapping layer (animation, mask, depth) drew its inner layer on an opaque black surface, so a layer smaller than the frame hid everything under it (found while building EPIC-036O, 2026-12-02)": ("test_regression_a_wrapped_small_layer_keeps_what_lies_under_it", None),
+    "`freeze: 0` was dropped because 0 == False, so a clip meant to hold its first frame played on (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_freeze_zero_is_a_freeze", None),
+    "an untrimmed anchored circle changed from a 4 px ellipse to a 72-segment line (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_untrimmed_anchored_shape_matches_the_old_ellipse", None),
+    "an adjust layer was marked Done with no test that the layers above stay unchanged and the span limits it (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_adjust_changes_only_what_is_below_and_only_inside_its_span", None),
+    "bad numbers in warp, effect, particles and parent_offset ended as raw Python errors with no fix (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_marks_that_cannot_be_trimmed_say_so_and_bad_numbers_name_the_scene", None),
+    "the five light effects had no regression level (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_light_effects_keep_their_measured_look", None),
     "a subtitle file that could not be replaced after a full build left the old record, so a new sound accepted stale burned words (D-070 review of TASK-021, 2026-11-30)": ("test_regression_a_locked_subtitle_file_leaves_no_record_of_the_old_picture", None),
     "a new sound muxed with `-shortest` and a copied track lost the last subtitle cue (design test of D-186, 2026-11-29)": ("test_regression_a_new_sound_keeps_the_last_cue_and_the_flags", None),
     "a test copied the build folder of a real project into Temp, tens of gigabytes a run (owner's report, 2026-11-29)": ("test_regression_tests_never_copy_the_build_folder_of_a_project", None),

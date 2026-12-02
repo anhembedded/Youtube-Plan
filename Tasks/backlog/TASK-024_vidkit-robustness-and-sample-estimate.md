@@ -87,10 +87,10 @@ Sau EPIC-034 còn bốn chỗ dễ vỡ đã tái hiện được và một số
 | 1 | `cd tools/vidkit && python run_tests.py` (không `OPENCV_FOR_THREADS_NUM`) | Bốn mức đạt | 2026-12-02, không `OPENCV_FOR_THREADS_NUM`: unit 357, module 832, integration 88, regression 48, đều OK | Pass |
 | 2 | `tests/module/project/test_commands_outside_a_repository.py`, `TestDoctorOutsideARepository` | Đạt | Trong lần chạy bốn mức trên | Pass |
 | 3 | `tests/unit/project/test_frame_times.py` | Đạt | Trong lần chạy bốn mức trên | Pass |
-| 4 | Bảng sai số trong Notes | `sample` lệch dưới 50% | Bảng trong Notes | Cách cũ Fail trên `VP-021_en`; owner chọn D-195; bảng của thời gian còn lại ghi trong Notes |
-| 5 | Đọc diff | Khớp | Người rà đối chiếu USAGE, `render.md`, `project.md`, D-194 với mã | Pass |
+| 4 | Đọc bảng sai số trong `## Notes` (`grep -n "sai số" Tasks/backlog/TASK-024_vidkit-robustness-and-sample-estimate.md`) | `sample` lệch dưới 50% | Bảng trong Notes | Cách cũ Fail trên `VP-021_en`; owner chọn D-195; bảng của thời gian còn lại ghi trong Notes |
+| 5 | `git show --stat a22e0076`; đối chiếu USAGE, `render.md`, `project.md` | Khớp | Người rà đối chiếu USAGE, `render.md`, `project.md`, D-194 với mã | Pass |
 
-- **Independent review:** Completed 2026-12-02: một phiên mới chỉ đọc, PASS (0 chặn, 0 lớn, 6 nhỏ); biên bản ở Notes.
+- **Independent review:** Completed 2026-12-02: một phiên mới chỉ đọc, PASS (0 chặn, 0 lớn, 6 nhỏ); biên bản ở `## Notes` của chính tệp này (`Tasks/backlog/TASK-024_vidkit-robustness-and-sample-estimate.md`).
 
 ## Notes (2026-12-02)
 - **Kết quả cuối (sau D-195).** Owner chọn phương án (b): `sample` bị bỏ, không vẽ khung nào để ước lượng; trước khi dựng chỉ có `history` (không có thì `estimate: none yet`); trong lúc vẽ, từ 5% số khung, dòng tiến độ in `about N s left` theo tốc độ đo từ khi khung đầu ra. Độ chính xác của dòng này, đo một lần mỗi dự án trên máy này (`spawn`, `libx264`; "thật" là từ dòng đó tới khi vẽ xong):

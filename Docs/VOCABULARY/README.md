@@ -73,6 +73,9 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
+| **Lớp nhóm (`group`, `GroupLayer`)** | Lớp gom nhiều lớp con vẽ lên một tờ trong suốt rồi ghép một lần (VK-142); bộ lọc trong nhóm chỉ tác động lên tờ đó. Không lồng nhóm trong nhóm. |
+| **Chuyển động ghép (`ComposedMotion`)** | Các nguồn chuyển động của một lớp (`keys`, `react`, `track`) gộp thành một biến đổi: vị trí cộng, tỉ lệ và độ mờ nhân (VK-141). |
+| **Bộ lọc giữ alpha** | `adjust`, `effect`, `warp` và làm mờ độ sâu chạy trên ảnh RGBA và giữ kênh alpha, nên đặt trong nhóm không làm mất nền trong suốt (VK-142). |
 | **Âm thanh theo cảnh (`video-sound`)** | Lệnh trộn âm thanh không dựng hình rồi in một bảng theo cảnh (độ to, đỉnh, mức giọng và nhạc, hiệu hai mức `voice_over_music_db`, khoảng lặng, cue) và khóa JSON `sound`; cảnh báo `SOUND-UNDER` (nhạc quá gần giọng) và `SOUND-SILENCE` (lặng trong lời). Dành cho người không nghe được; `VO-1` vẫn là việc của người (D-191 §3.5, D-186, VK-110). |
 | **Ước lượng thời gian dựng (`estimate`)** | Dòng `estimate: about N s` và khóa JSON `estimate` `{seconds, method, parts}` mà `video-build` và `video-make` cho trước khi dựng. `history`: lấy từ sổ `run-times.jsonl` của lần dựng gần nhất cùng mức chất lượng, bộ mã hóa và cỡ khung; chưa có lịch sử thì không ước (`none`), lệnh dựng in thời gian còn lại sau 5% số khung. `--estimate-only` chỉ ước lượng, không ghi tệp (D-191 §3.7, D-195, VK-112). |
 | **Kiểm môi trường (`video-doctor`)** | Lệnh in một hàng `ENV-n` cho mỗi thứ vidkit cần trên máy này (Python, Pillow và `raqm`, ffmpeg, Node.js và Remotion, bộ mã hóa, phông của gói); `FLAG` là thiếu thứ bắt buộc kèm cách sửa, `INFO` là thiếu thứ tùy chọn (OpenCV; Node.js và `node_modules` của Remotion vì chỉ dự án có `motions` cần, D-193); thoát 1 khi có `FLAG`. `video-check` thêm `CHECK-MOTION-DEPS` khi dự án có `motions` mà Remotion chưa sẵn (D-191 §3.6, VK-111). |

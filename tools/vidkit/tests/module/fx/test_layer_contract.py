@@ -6,11 +6,11 @@ from tests.contracts import check_samples
 from tests.fakes.doubles import FakeCamera, FakeMapSource, flat_footage, make_ctx, make_picture
 from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
-from vidkit.fx import (AnchoredShapeLayer, AnimatedTextLayer, ArtilleryFlash, CellGrid, NightGrade, ParallaxLayer, SonarRings, Dateline, DocumentHighlight, EditorialTitle, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
+from vidkit.fx import (DepthLayer, WarpLayer, BendField, ParticleField, ParticlePreset, EffectLayer, Glow, Vignette, AnchoredShapeLayer, AnimatedTextLayer, ArtilleryFlash, CellGrid, NightGrade, ParallaxLayer, SonarRings, Dateline, DocumentHighlight, EditorialTitle, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.core import PillowBlender, PillowFrameBlender, SmoothStep, Span, TextStyle
 from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch, TimedLayer
-from vidkit.scene import AnimatedLayer, Crossfade, DissolveLayer, FnLayer, KeyframeLayerMotion, Layer, MaskedLayer, named_motion_keys
+from vidkit.scene import AnimatedLayer, Crossfade, DissolveLayer, FnLayer, GroupLayer, KeyframeLayerMotion, Layer, MaskedLayer, NullLayer, AdjustSpec, AdjustmentLayer, named_motion_keys
 
 SPAN = (0.0, 3.0)
 PIC = make_picture()
@@ -48,6 +48,13 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            AnimatedTextLayer: lambda: AnimatedTextLayer("Hello world", Span(*SPAN), (20, 20), TextStyle((255, 255, 255))),
            AnchoredShapeLayer: lambda: AnchoredShapeLayer(CAMERA, BOX, Span(*SPAN), shape="circle", label="Target"),
            ParallaxLayer: lambda: ParallaxLayer(((PIC, 0.2), (PIC, 1.0)), Span(*SPAN), "The Met"),
+           NullLayer: lambda: NullLayer(Span(*SPAN)),
+           GroupLayer: lambda: GroupLayer(Span(*SPAN), [TextLayer("In group", SPAN), AdjustmentLayer(Span(*SPAN), AdjustSpec(brightness=0.9))]),
+           ParticleField: lambda: ParticleField(Span(*SPAN), ParticlePreset("p", 3.0, 0.0, 0.1, 0.0, (255, 255, 255), 0.5, "dot", 0.0, 20), 20, 1),
+           DepthLayer: lambda: DepthLayer(EffectLayer(Span(*SPAN), []), 4.0, 10.0),
+           WarpLayer: lambda: WarpLayer(Span(*SPAN), BendField(0.05), 4),
+           EffectLayer: lambda: EffectLayer(Span(*SPAN), [Vignette(0.4), Glow(8.0, 0.4, 170)]),
+           AdjustmentLayer: lambda: AdjustmentLayer(Span(*SPAN), AdjustSpec(brightness=0.8, blur=1.0)),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 
 

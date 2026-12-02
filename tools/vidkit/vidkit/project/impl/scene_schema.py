@@ -227,7 +227,9 @@ def describe_text(target: str | None = None, all_keys: bool = False) -> tuple[st
         title, specs = secs[low]
         lines = [f"{low}: {title}", *[f"  {s.name} ({s.kind}): {s.doc}" for s in specs]]
         return "\n".join(lines), {"target": low, "title": title, "keys": _spec_dicts(specs)}
-    if up in fx_codes:
+    code = next((c for c in fx_codes if c.upper() == up), None)
+    if code is not None:
+        up = code
         specs = fx_keys(up)
         lines = [f"{up} (plus common layer keys):", *[f"  {s.name} ({s.kind}): {s.doc}" for s in specs]]
         return "\n".join(lines), {"target": up, "keys": _spec_dicts(specs), "common_layer_keys": _spec_dicts(COMMON_LAYER_KEYS)}

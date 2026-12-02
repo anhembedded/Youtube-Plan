@@ -35,10 +35,20 @@ class LayerInfo:
     text: str
     box: tuple[float, float, float, float] | None
     pointer: str | None
+    transform: tuple[float, float, float, float, float] | None = None
+    follows: str | None = None
+    detail: str | None = None
 
     def to_dict(self) -> dict[str, object]:
-        """The JSON form: `box` as `[x0, y0, x1, y1]`."""
-        return {"fx": self.fx, "kind": self.kind, "text": self.text, "box": None if self.box is None else [round(v, 1) for v in self.box], "pointer": self.pointer}
+        """The JSON form: `box` as `[x0, y0, x1, y1]`; `transform` `[dx, dy, scale, opacity, rotate]` and `follows` appear only for a moving layer (VK-128) and `detail` only for a layer that describes itself (VK-129)."""
+        out: dict[str, object] = {"fx": self.fx, "kind": self.kind, "text": self.text, "box": None if self.box is None else [round(v, 1) for v in self.box], "pointer": self.pointer}
+        if self.transform is not None:
+            out["transform"] = [round(v, 2) for v in self.transform]
+        if self.follows is not None:
+            out["follows"] = self.follows
+        if self.detail is not None:
+            out["detail"] = self.detail
+        return out
 
 
 @dataclass(frozen=True)

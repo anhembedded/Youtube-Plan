@@ -99,6 +99,11 @@ class Layer(ABC):
         """True when the layer draws only letter strokes and no panel behind them (a title, a subtitle); the contrast lint reads only such layers (VK-108)."""
         return False
 
+    @property
+    def blank(self) -> bool:
+        """True when the layer draws nothing (a `null` handle), so a wrapper need not draw it (D-200 PRB-1)."""
+        return False
+
     def active(self, t: float) -> bool:
         s = self.span
         return s.contains(t) if isinstance(s, Span) else s[0] <= t < s[1]
