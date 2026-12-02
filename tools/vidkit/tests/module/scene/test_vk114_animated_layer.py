@@ -1,7 +1,7 @@
 """Tests for `AnimatedLayer`, `KeyframeLayerMotion`, `named_motion_keys` (VK-114)."""
 import unittest
 
-from vidkit.core import Composition, Ctx, PillowCanvas, PillowTextRenderer, Span, Theme
+from vidkit.core import Composition, Ctx, PillowCanvas, PillowCanvasFactory, PillowTextRenderer, Span, Theme
 from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, LayerKind, named_motion_keys
 
 
@@ -26,7 +26,7 @@ class TestVk114AnimatedLayer(unittest.TestCase):
         self.assertTrue(layer.moving)
         self.assertEqual(layer.transform_at(0.0)[1], 40.0)
         self.assertEqual(layer.transform_at(1.0)[3], 1.0)
-        ctx = Ctx(Theme(), None, None, PillowTextRenderer())
+        ctx = Ctx(Theme(), None, None, PillowTextRenderer(), canvas_factory=PillowCanvasFactory())
         samples = layer.motion_samples((0.0, 0.2, 0.4), ctx)
         self.assertEqual(len(samples), 3)
         canvas = PillowCanvas((32, 32), (0, 0, 0))

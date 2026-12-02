@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-12-02)
 **Task type:** Design
 **Reasoning demand:** High — 14 khả năng chạm mô hình lớp, máy quay, màu, âm thanh, Remotion và định dạng.
-**Readiness:** Ready — `EPIC-035A` đã xong ([D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md)).
+**Readiness:** Ready — đã mở và hoàn thành.
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🔴 — thiết kế làm `scenes.json` dài thêm hay dựng chậm hẳn.
 **Size:** L — một bản ghi, 14 mục, đo chi phí.

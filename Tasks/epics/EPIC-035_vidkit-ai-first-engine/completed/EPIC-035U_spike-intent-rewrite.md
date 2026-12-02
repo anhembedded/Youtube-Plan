@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-12-02)
 **Task type:** Research
 **Reasoning demand:** High — phải tự thiết kế cú pháp ý định tạm và bộ dịch đủ để bung đúng một cảnh thật.
-**Readiness:** Ready — owner yêu cầu spike trước khi thiết kế (chat 2026-12-02).
+**Readiness:** Ready — đã mở và hoàn thành.
 **Source:** Owner, chat 2026-12-02: *"khả thi ko, tui can co task spike cho y dinh đó, có before, afert luôn"* (cần một spike chứng minh ý định khả thi, có trước và sau).
 **Risk:** 🔴 — nếu ý định không diễn tả được cảnh thật, hướng của cả epic sai.
 **Size:** S — một cảnh, mã tạm ngoài `tools/vidkit`.

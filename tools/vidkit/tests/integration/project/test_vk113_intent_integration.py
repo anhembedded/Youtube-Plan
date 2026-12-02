@@ -47,3 +47,12 @@ class TestVk113IntentIntegration(unittest.TestCase):
             self.assertEqual(env["status"], "ok")
             self.assertIn("intent_expansion", env["frames"][0])
             self.assertEqual([e["fx"] for e in env["frames"][0]["intent_expansion"]], ["FX-02", "FX-26"])
+
+            buf2 = io.StringIO()
+            with contextlib.redirect_stdout(buf2):
+                code2 = main(["video-motion", str(root), "--repo", str(repo_root), "--json"])
+            self.assertEqual(code2, 0, buf2.getvalue())
+            env2 = json.loads(buf2.getvalue())
+            self.assertEqual(env2["status"], "ok")
+            self.assertIn("motion", env2)
+            self.assertEqual(env2["motion"]["scenes"][0]["name"], "SC-1")

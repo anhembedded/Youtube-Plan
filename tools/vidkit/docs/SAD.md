@@ -4,7 +4,7 @@
 
 ## At a glance
 - **Vấn đề:** cảnh hiện nay là hàm đóng chỉ dựng được, không nhìn vào trong được; trạng thái dùng chung làm khung hình không thuần; mọi thứ nằm trong một tệp `render_lib.py` (756 dòng) và các `segments.py` rời.
-- **Giải pháp:** mười mô-đun xếp tầng, phụ thuộc một chiều. Cảnh là danh sách lớp có siêu dữ liệu (khoảng thời gian, hộp bao, có chuyển động không, dòng nguồn) để kiểm lỗi mà không dựng. Hiệu ứng, chuyển cảnh, ngách và tình huống mẫu là phần cắm thêm được.
+- **Giải pháp:** mười một mô-đun xếp tầng, phụ thuộc một chiều. Cảnh là danh sách lớp có siêu dữ liệu (khoảng thời gian, hộp bao, có chuyển động không, dòng nguồn) để kiểm lỗi mà không dựng. Hiệu ứng, chuyển cảnh, ngách và tình huống mẫu là phần cắm thêm được.
 - **Không làm:** giao diện đồ họa, tạo AI (SPEC §5).
 - **Giới hạn:** Python, Pillow, ffmpeg; Windows và Linux. Hỗ trợ tăng tốc phần cứng GPU (NVENC/AMF/QSV) và thư viện tùy chọn (OpenCV, NumPy) kèm cơ chế tự động lùi về CPU/Pillow (D-116).
 - **Xong khi:** mốc 1 chạy video 07 qua kiến trúc này, hình trùng bản 2026-11-11 (VK-30).

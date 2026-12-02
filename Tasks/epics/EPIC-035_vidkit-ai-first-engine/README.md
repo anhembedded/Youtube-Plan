@@ -1,6 +1,6 @@
 # EPIC-035 — `vidkit` thành engine dựng AI-first: một triết lý chung, một module dịch ý định, và 14 khả năng còn thiếu
 
-- **Status:** 🟡 Phase Triển khai (`5/21` task: U, A, B, C, D xong); kế tiếp `EPIC-035E` (`Ready`).
+- **Status:** ✅ Done (`2026-12-02`, `21/21` task xong; `VP-021_en` `651 → 90,6` dòng/phút, `-86,1%`).
 - **Origin:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* ([SRC-533](../../../Docs/README.md#7-source-register)); rồi *"duyệt hướng AI-first. chăc phải có 1 module để lo cái này nhỉ? chưa module nào cũng phải lo AI first, tui nghĩ là phải có 1 triêt lý chung chứ?"* (duyệt hướng AI-first; muốn một triết lý chung cho mọi module, và một module lo việc này). Lập epic thẳng, không qua proposal, như EPIC-033 và EPIC-034.
 - **North star:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) (bộ công cụ trong repo), [D-076](../../../Docs/Decisions/D-076_vidkit-no-hard-assumptions.md) (lõi không biết kênh), [D-077](../../../Docs/Decisions/D-077_vidkit-niche-packs.md) (gói ngách), [D-178](../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) (danh mục khóa có kiểu), [D-191](../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) (kiểm bằng dữ liệu); kiến trúc `tools/vidkit/docs/SAD.md`.
 - **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi trong chat (SRC-533) · Discover: bỏ, dữ kiện là mã hiện có, khảo sát ngày 2026-12-02 ghi ở §2 · De-risk: viết, [S-1](../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-035_vidkit-intent/S1_intent-rewrite-sc3.md) (ý định dựng đúng `VP-021_en` SC-3, -85% dòng; owner yêu cầu), và EPIC-035B đo chi phí dựng của motion blur, 2.5D trước khi khóa · Decisions: hai bản ghi, triết lý và module `intent` (EPIC-035A), 14 khả năng (EPIC-035B).
@@ -43,22 +43,22 @@
 | [EPIC-035B](completed/EPIC-035B_design-fourteen-capabilities.md) | Thiết kế 14 khả năng theo bản ghi triết lý của A (một bản ghi mới), đo chi phí dựng, thứ tự làm (`Design` · Reasoning: `High`) | A | 🔴 | ✅ Done (2026-12-02) |
 | [EPIC-035C](completed/EPIC-035C_review-design.md) | Rà độc lập bản ghi của A và B (`Review` · Reasoning: `High`) | B | 🟡 | ✅ Done (2026-12-02, Vòng 2 PASS) |
 | [EPIC-035D](completed/EPIC-035D_intent-module-and-ai-first-rules.md) | Cài module `intent` và các luật AI-first có test (`Execution` · Reasoning: `High`) | C | 🔴 | ✅ Done (2026-12-02) |
-| [EPIC-035E](incomplete/EPIC-035E_animation-for-every-layer.md) | Kiểu vào ra có tên và keyframe cho mọi lớp (`Execution` · Reasoning: `High`) | D | 🔴 | 🔵 Planned (`Ready`) |
-| [EPIC-035K](incomplete/EPIC-035K_parallax-depth.md) | 2.5D parallax từ lớp đã tách (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035N](incomplete/EPIC-035N_scene-templates.md) | Mẫu cảnh có tham số (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035O](incomplete/EPIC-035O_two-formats.md) | Một dự án hai định dạng (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035H](incomplete/EPIC-035H_motion-blur.md) | Motion blur tự động (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035F](incomplete/EPIC-035F_masks-and-blend.md) | Mask và blend theo hiện vật (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035G](incomplete/EPIC-035G_niche-look.md) | Tông màu của ngách, lint lệch màu (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035I](incomplete/EPIC-035I_text-animation.md) | Hoạt họa chữ có tên, khớp lời (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035L](incomplete/EPIC-035L_dynamic-audio.md) | Âm thanh động: tự hạ nhạc, tiếng nền (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035R](incomplete/EPIC-035R_shared-remotion-components.md) | Component Remotion dùng chung, props có kiểu và lint (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-035J](incomplete/EPIC-035J_anchored-shapes.md) | Hình vẽ neo vào hiện vật (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
-| [EPIC-035M](incomplete/EPIC-035M_footage-speed-and-stabilize.md) | Footage chống rung và đổi tốc độ neo vào lời (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
-| [EPIC-035P](incomplete/EPIC-035P_video-motion-report.md) | `video-motion`: chuyển động bằng số (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
-| [EPIC-035Q](incomplete/EPIC-035Q_named-transitions.md) | Chuyển cảnh có tên trong gói ngách (`Execution` · Reasoning: `Low`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
-| [EPIC-035S](incomplete/EPIC-035S_guides-and-workflows.md) | Đưa vào hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | D đến R | 🟢 | 🔵 Planned (`Blocked`) |
-| [EPIC-035T](incomplete/EPIC-035T_review-d-to-s.md) | Rà độc lập D đến S, đo mục tiêu §2 trên một video dựng lại (`Review` · Reasoning: `High`) | S | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-035E](completed/EPIC-035E_animation-for-every-layer.md) | Kiểu vào ra có tên và keyframe cho mọi lớp (`Execution` · Reasoning: `High`) | D | 🔴 | ✅ Done (2026-12-02) |
+| [EPIC-035K](completed/EPIC-035K_parallax-depth.md) | 2.5D parallax từ lớp đã tách (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035N](completed/EPIC-035N_scene-templates.md) | Mẫu cảnh có tham số (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035O](completed/EPIC-035O_two-formats.md) | Một dự án hai định dạng (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035H](completed/EPIC-035H_motion-blur.md) | Motion blur tự động (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035F](completed/EPIC-035F_masks-and-blend.md) | Mask và blend theo hiện vật (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035G](completed/EPIC-035G_niche-look.md) | Tông màu của ngách, lint lệch màu (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035I](completed/EPIC-035I_text-animation.md) | Hoạt họa chữ có tên, khớp lời (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035L](completed/EPIC-035L_dynamic-audio.md) | Âm thanh động: tự hạ nhạc, tiếng nền (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035R](completed/EPIC-035R_shared-remotion-components.md) | Component Remotion dùng chung, props có kiểu và lint (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-035J](completed/EPIC-035J_anchored-shapes.md) | Hình vẽ neo vào hiện vật (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
+| [EPIC-035M](completed/EPIC-035M_footage-speed-and-stabilize.md) | Footage chống rung và đổi tốc độ neo vào lời (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
+| [EPIC-035P](completed/EPIC-035P_video-motion-report.md) | `video-motion`: chuyển động bằng số (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
+| [EPIC-035Q](completed/EPIC-035Q_named-transitions.md) | Chuyển cảnh có tên trong gói ngách (`Execution` · Reasoning: `Low`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
+| [EPIC-035S](completed/EPIC-035S_guides-and-workflows.md) | Đưa vào hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | D đến R | 🟢 | ✅ Done (2026-12-02) |
+| [EPIC-035T](completed/EPIC-035T_review-d-to-s.md) | Rà độc lập D đến S, đo mục tiêu §2 trên một video dựng lại (`Review` · Reasoning: `High`) | S | 🟡 | ✅ Done (2026-12-02) |
 
 Thứ tự chạy của E đến R do B chốt; D luôn đi trước vì mọi khả năng dựa trên module `intent` và các luật AI-first.
 

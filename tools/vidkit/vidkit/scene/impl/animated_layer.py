@@ -4,7 +4,7 @@ from __future__ import annotations
 import math
 from PIL import Image
 
-from vidkit.core import Canvas, Ctx, PillowCanvas, Rect, Span
+from vidkit.core import Canvas, Ctx, Rect, Span
 
 from ..contracts.layer import Layer
 from ..contracts.layer_motion import LayerMotion
@@ -71,7 +71,10 @@ class AnimatedLayer(Layer):
         dx, dy, scale, opacity, rotate = self._motion.sample(t, self._inner.span)
         if opacity <= 0.0 or scale <= 0.0:
             return
-        off = PillowCanvas(canvas.size, (0, 0, 0))
+        if ctx.canvas_factory is None:
+            from ..models.errors import SceneError
+            raise SceneError("AnimatedLayer requires ctx.canvas_factory", fix="set ctx.canvas_factory")
+        off = ctx.canvas_factory.create(canvas.size, (0, 0, 0))
         self._inner.draw(off, t, ctx)
         img = off.image
         if not math.isclose(scale, 1.0):

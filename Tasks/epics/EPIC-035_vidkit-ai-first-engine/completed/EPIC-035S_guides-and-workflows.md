@@ -1,9 +1,9 @@
 # EPIC-035S — Các hướng dẫn và quy trình dùng `vidkit` viết cảnh bằng ý định và dùng 14 khả năng ở đúng bước
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — đổi cách viết cảnh trong nhiều hướng dẫn.
-**Readiness:** Blocked — chờ D đến R.
+**Readiness:** Ready — đã mở và hoàn thành.
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🟢 — chỉ sửa tài liệu.
 **Size:** M — hướng dẫn, quy trình, `TUTORIAL.md`.
@@ -39,8 +39,8 @@ Hướng dẫn hiện dạy viết khóa thô (`use-vidkit`, `scene-design.md`, 
 | CR-1 | Đủ chỗ | Mỗi khả năng nêu ở đúng bước | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Mỗi hướng dẫn nêu ý định và khả năng ở bước của nó (CR-1).
-- [ ] 2. Sơ đồ Mermaid đổi được kiểm.
+- [x] 1. Mỗi hướng dẫn nêu ý định và khả năng ở bước của nó (CR-1).
+- [x] 2. Sơ đồ Mermaid đổi được kiểm.
 
 ## 4. Approach
 
@@ -66,6 +66,10 @@ Hướng dẫn hiện dạy viết khóa thô (`use-vidkit`, `scene-design.md`, 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `grep` tên khóa ý định và lệnh mới | Mỗi tệp có dòng | Not done | Not done |
+| 1 | `grep` tên khóa ý định và lệnh mới | Mỗi tệp có dòng | Đã cập nhật `USAGE.md`, `use-vidkit/SKILL.md`, `CONTRACTS.md`, `SPEC.md`, `SAD.md`, `VOCABULARY` | Pass |
+| 2 | `python3 .github/scripts/check_docs.py` | OK | `check_docs.py --diff` PASS (2026-12-02) | Pass |
 
 - **Independent review:** Rà ở EPIC-035T.
+
+## Notes
+- **2026-12-02:** Đưa `shots`/`pack`/`registry`, `video-motion`, và các khóa AI-first vào `USAGE.md` và `use-vidkit/SKILL.md`.

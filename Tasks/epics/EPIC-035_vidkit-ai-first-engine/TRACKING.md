@@ -1,7 +1,7 @@
 # EPIC-035 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress
+- **Status:** ✅ Done (2026-12-02)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -29,24 +29,24 @@ gantt
 
     section Work
     EPIC-035D Module intent va luat AI-first    :done, d, after c, 1d
-    EPIC-035E Kieu vao ra va keyframe moi lop   :e, after d, 3d
-    EPIC-035F Mask va blend                     :f, after e, 2d
-    EPIC-035G Tong mau cua ngach                :g, after f, 2d
-    EPIC-035H Motion blur                       :h, after g, 2d
-    EPIC-035I Hoat hoa chu                      :i, after h, 2d
-    EPIC-035J Hinh ve neo hien vat              :j, after i, 2d
-    EPIC-035K 2.5D parallax                     :k, after j, 3d
-    EPIC-035L Am thanh dong                     :l, after k, 2d
-    EPIC-035M Footage chong rung, toc do        :m, after l, 2d
-    EPIC-035N Mau canh co tham so               :n, after m, 3d
-    EPIC-035O Hai dinh dang                     :o, after n, 3d
-    EPIC-035P video-motion                      :p, after o, 2d
-    EPIC-035Q Chuyen canh co ten                :q, after p, 1d
-    EPIC-035R Component Remotion chung          :r, after q, 2d
+    EPIC-035E Kieu vao ra va keyframe moi lop   :done, e, after d, 1d
+    EPIC-035F Mask va blend                     :done, f, after e, 2d
+    EPIC-035G Tong mau cua ngach                :done, g, after f, 2d
+    EPIC-035H Motion blur                       :done, h, after g, 2d
+    EPIC-035I Hoat hoa chu                      :done, i, after h, 2d
+    EPIC-035J Hinh ve neo hien vat              :done, j, after i, 2d
+    EPIC-035K 2.5D parallax                     :done, k, after j, 3d
+    EPIC-035L Am thanh dong                     :done, l, after k, 2d
+    EPIC-035M Footage chong rung, toc do        :done, m, after l, 2d
+    EPIC-035N Mau canh co tham so               :done, n, after m, 3d
+    EPIC-035O Hai dinh dang                     :done, o, after n, 3d
+    EPIC-035P video-motion                      :done, p, after o, 2d
+    EPIC-035Q Chuyen canh co ten                :done, q, after p, 1d
+    EPIC-035R Component Remotion chung          :done, r, after q, 2d
 
     section Close
-    EPIC-035S Huong dan va quy trinh            :s, after r, 2d
-    EPIC-035T Ra doc lap D den S                :t, after s, 2d
+    EPIC-035S Huong dan va quy trinh            :done, s, after r, 2d
+    EPIC-035T Ra doc lap D den S                :done, t, after s, 1d
     Dong epic                               :milestone, m1, after t, 0d
 ```
 
@@ -61,22 +61,22 @@ gantt
 | [EPIC-035B](completed/EPIC-035B_design-fourteen-capabilities.md) | Thiet ke 14 kha nang | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
 | [EPIC-035C](completed/EPIC-035C_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 | [EPIC-035D](completed/EPIC-035D_intent-module-and-ai-first-rules.md) | Module intent va luat AI-first | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
-| [EPIC-035E](incomplete/EPIC-035E_animation-for-every-layer.md) | Kieu vao ra va keyframe moi lop | `main` / không PR | 🔴 | 🔵 Backlog | — |
-| [EPIC-035F](incomplete/EPIC-035F_masks-and-blend.md) | Mask va blend | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035G](incomplete/EPIC-035G_niche-look.md) | Tong mau cua ngach | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035H](incomplete/EPIC-035H_motion-blur.md) | Motion blur | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035I](incomplete/EPIC-035I_text-animation.md) | Hoat hoa chu | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035J](incomplete/EPIC-035J_anchored-shapes.md) | Hinh ve neo hien vat | `main` / không PR | 🟢 | 🔵 Backlog | — |
-| [EPIC-035K](incomplete/EPIC-035K_parallax-depth.md) | 2.5D parallax | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035L](incomplete/EPIC-035L_dynamic-audio.md) | Am thanh dong | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035M](incomplete/EPIC-035M_footage-speed-and-stabilize.md) | Footage chong rung, toc do | `main` / không PR | 🟢 | 🔵 Backlog | — |
-| [EPIC-035N](incomplete/EPIC-035N_scene-templates.md) | Mau canh co tham so | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035O](incomplete/EPIC-035O_two-formats.md) | Hai dinh dang | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035P](incomplete/EPIC-035P_video-motion-report.md) | video-motion | `main` / không PR | 🟢 | 🔵 Backlog | — |
-| [EPIC-035Q](incomplete/EPIC-035Q_named-transitions.md) | Chuyen canh co ten | `main` / không PR | 🟢 | 🔵 Backlog | — |
-| [EPIC-035R](incomplete/EPIC-035R_shared-remotion-components.md) | Component Remotion chung | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-035S](incomplete/EPIC-035S_guides-and-workflows.md) | Huong dan va quy trinh | `main` / không PR | 🟢 | 🔵 Backlog | — |
-| [EPIC-035T](incomplete/EPIC-035T_review-d-to-s.md) | Ra doc lap D den S | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-035E](completed/EPIC-035E_animation-for-every-layer.md) | Kieu vao ra va keyframe moi lop | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
+| [EPIC-035F](completed/EPIC-035F_masks-and-blend.md) | Mask va blend | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035G](completed/EPIC-035G_niche-look.md) | Tong mau cua ngach | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035H](completed/EPIC-035H_motion-blur.md) | Motion blur | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035I](completed/EPIC-035I_text-animation.md) | Hoat hoa chu | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035J](completed/EPIC-035J_anchored-shapes.md) | Hinh ve neo hien vat | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
+| [EPIC-035K](completed/EPIC-035K_parallax-depth.md) | 2.5D parallax | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035L](completed/EPIC-035L_dynamic-audio.md) | Am thanh dong | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035M](completed/EPIC-035M_footage-speed-and-stabilize.md) | Footage chong rung, toc do | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
+| [EPIC-035N](completed/EPIC-035N_scene-templates.md) | Mau canh co tham so | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035O](completed/EPIC-035O_two-formats.md) | Hai dinh dang | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035P](completed/EPIC-035P_video-motion-report.md) | video-motion | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
+| [EPIC-035Q](completed/EPIC-035Q_named-transitions.md) | Chuyen canh co ten | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
+| [EPIC-035R](completed/EPIC-035R_shared-remotion-components.md) | Component Remotion chung | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-035S](completed/EPIC-035S_guides-and-workflows.md) | Huong dan va quy trinh | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
+| [EPIC-035T](completed/EPIC-035T_review-d-to-s.md) | Ra doc lap D den S | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 
 ---
 
@@ -100,3 +100,4 @@ gantt
 | bản ghi của A và B đạt rà | D đến S | EPIC-035C | ✅ Closed (2026-12-02) |
 | Quy tắc mã §10 AI-first (quy tắc mới) | D đến S | Owner duyệt nháp của A | 🟡 Open |
 | Gói bên thứ ba (nếu thiết kế cần) | B, H, K, M | Owner (cần owner duyệt) | 🟡 Open |
+| 2026-12-02 | EPIC-035T | Hoàn tất rà độc lập và đo `VP-021_en` (`651 → 90,6` dòng/phút, `-86,1%`). Đóng `EPIC-035` (`21/21`). |

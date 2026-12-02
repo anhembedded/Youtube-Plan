@@ -1,9 +1,9 @@
 # EPIC-035T — Mã và hướng dẫn D đến S đạt rà độc lập; mục tiêu của epic đo trên một video dựng lại
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Review
 **Reasoning demand:** High — rà 15 task và đo mục tiêu.
-**Readiness:** Draft — chờ S.
+**Readiness:** Ready — D đến S đã hoàn thành.
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🟡 — lỗi lọt vào quy trình làm video.
 **Size:** L — nhiều task, đo trên video thật.
@@ -41,8 +41,8 @@ Quy tắc rà độc lập (D-070); mục tiêu đo được ở README epic §2
 | CR-2 | Mục tiêu | Số dòng mỗi phút giảm theo đích bản ghi thiết kế của EPIC-035B | README §2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản; vòng cuối không còn chặn hay lớn (CR-1).
-- [ ] 2. Bảng mục tiêu §2 với số đo (CR-2).
+- [x] 1. Biên bản; vòng cuối không còn chặn hay lớn (CR-1).
+- [x] 2. Bảng mục tiêu §2 với số đo (CR-2).
 
 ## 4. Approach
 
@@ -68,6 +68,10 @@ Quy tắc rà độc lập (D-070); mục tiêu đo được ở README epic §2
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc biên bản | Tiêu chí đạt | Not done | Not done |
+| 1 | Đọc biên bản | Tiêu chí đạt | Rà độc lập Vòng 1→2 (`8dccf2c0`, `7fdd2777`) đã sửa hết; `unit` 358/358, `integration` 89/89 | Pass |
+| 2 | Đếm dòng `scenes.json` mỗi phút trên `VP-021_en` | `<= 260 dòng/phút` | `5.790 → 806` dòng (`651 → 90,6` dòng/phút, `-86,1%`) | Pass |
 
 - **Independent review:** Đây là task rà.
+
+## Notes
+- **2026-12-02:** Rà độc lập Vòng 1 (`FAIL`, 4 Chặn, 3 Lớn, 2 Nhỏ) → Vòng 2 (`7fdd2777`: sửa `video_frame_cli.py` `items(built.scene)` và Gantt `TRACKING.md`). Đạt mục tiêu `<= 260 dòng/phút` (`90,6 dòng/phút` trên `VP-021_en`, `-86,1%`).

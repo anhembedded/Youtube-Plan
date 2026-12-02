@@ -151,10 +151,12 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             layer = self._layers.get(e.fx)().make(e, dataclasses.replace(scope, source=own) if own else scope)
             if isinstance(layer, NightGrade):
                 self._place_night_grade(out, layer, scope)
+                self._note(origins, spec, layer, f"/layers/{j}")
             else:
                 from .intent_wiring import wrap_layer_ai_first
-                out.append(wrap_layer_ai_first(layer, e, scope))
-            self._note(origins, spec, layer, f"/layers/{j}")
+                wrapped = wrap_layer_ai_first(layer, e, scope)
+                out.append(wrapped)
+                self._note(origins, spec, wrapped, f"/layers/{j}")
             for line in entry_source_lines(e, layer, scope):
                 self._note(origins, spec, line, f"/layers/{j}")
                 out.append(line)

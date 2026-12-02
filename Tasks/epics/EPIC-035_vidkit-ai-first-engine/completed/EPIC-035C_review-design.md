@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-12-02)
 **Task type:** Review
 **Reasoning demand:** High — rà triết lý chung và 14 thiết kế, ngữ cảnh mới, chỉ đọc.
-**Readiness:** Ready — `D-196` và `D-197` đã xong.
+**Readiness:** Ready — đã mở và hoàn thành.
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🟡 — lỗi thiết kế lọt vào 14 task cài đặt.
 **Size:** M — có thể nhiều vòng.

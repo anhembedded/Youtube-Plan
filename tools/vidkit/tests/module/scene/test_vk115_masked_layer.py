@@ -2,7 +2,7 @@
 import unittest
 from PIL import Image
 
-from vidkit.core import Composition, Ctx, PillowBlender, PillowCanvas, PillowTextRenderer, Span, Theme
+from vidkit.core import Composition, Ctx, PillowBlender, PillowCanvas, PillowCanvasFactory, PillowTextRenderer, Span, Theme
 from vidkit.scene import Layer, LayerKind, MaskedLayer
 
 
@@ -28,7 +28,7 @@ class TestVk115MaskedLayer(unittest.TestCase):
         self.assertLess(out.getpixel((8, 8))[0], 120)
 
         canvas = PillowCanvas((16, 16), (200, 200, 200))
-        ctx = Ctx(Theme(), None, None, PillowTextRenderer())
+        ctx = Ctx(Theme(), None, None, PillowTextRenderer(), canvas_factory=PillowCanvasFactory())
         masked = MaskedLayer(_SolidLayer(), PillowBlender(), mode="normal", mask_box=(4, 4, 12, 12))
         masked.draw(canvas, 0.5, ctx)
         self.assertEqual(canvas.image.getpixel((0, 0))[:3], (200, 200, 200))

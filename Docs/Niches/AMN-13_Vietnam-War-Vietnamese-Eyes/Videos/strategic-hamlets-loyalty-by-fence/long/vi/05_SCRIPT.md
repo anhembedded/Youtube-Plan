@@ -47,13 +47,13 @@
 - **Tín hiệu hình ảnh (Visual Cue):** Tranh `CED-01` (`VA-08`, `T8`, gắn nhãn `"Minh họa tái hiện"` `0.0s → end`): `0:00–0:08` cận cảnh hàng rào tre và kẽm gai bao quanh làng; `0:08–0:16` camera trượt chậm từ ngoài xuyên qua cổng vào sân trong.
 - **Tín hiệu âm thanh (Audio Cue):** Giữ `1.5 s` gió nhẹ trên cánh đồng (âm thanh thiết kế) trước câu mở đầu.
 - **Lời dẫn (Narration):**
-  > Con người dựng hàng rào vì hai lý do: ngăn thứ gì đó đi vào, hoặc ngăn thứ gì đó đi ra. Nhìn từ xa, hai loại rào ấy chẳng khác mấy.
+  > Có lẽ ai cũng biết rằng người ta dựng hàng rào vì hai lý do: ngăn thứ gì đó đi vào... hoặc là ngăn thứ gì đó đi ra.
 
 #### Beat `B02` (0:16 - 0:30 · 14s · `non_vo=1.5s` Khoảng lặng 1 ở `~0:28.5–0:30` · `available=12.5s`) — Điều thứ ba của năm 1962
 - **Tín hiệu hình ảnh (Visual Cue):** Thẻ Polaroid `FRUS II/323` (`VA-06`, `T4`) và trang `21` ấn phẩm Sài Gòn `2/1963` (`VA-02b`, `T1`) ghim góc trên mặt bàn hồ sơ; giữ `1.5 s` cuối cùng trên hồ sơ năm `1962`.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng lật tập hồ sơ nhẹ khi thẻ hiện; khép bằng **Khoảng lặng 1 (`1.5 s`, Room Tone `-36 dB`)**.
 - **Lời dẫn (Narration):**
-  > Nhưng năm 1962 ở miền Nam Việt Nam, có người tin hàng rào còn dạy dân cách tự do [F-01, F-02].
+  > Nhưng năm 1962 ở miền Nam Việt Nam, có người tin hàng rào còn còn có một công dụng thứ ba: dạy dân cách tự do [F-01, F-02].
 
 ---
 
@@ -63,7 +63,8 @@
 - **Tín hiệu hình ảnh (Visual Cue):** Bản đồ miền Nam Việt Nam `FX-08` (`VA-09`, `T4`, đầy đủ biên giới & quần đảo) mở sang thẻ tài liệu `FRUS II/323` (`VA-06`, `T4`, mốc `1/12/1962`).
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc dây trầm tối giản vào êm dưới giọng (`18 dB` dưới giọng đọc); tiếng máy đánh chữ nhẹ khi hiện dòng ghi chép hội đàm.
 - **Lời dẫn (Narration):**
-  > Người mang ý tưởng ấy là Cố vấn Ngô Đình Nhu, em trai Tổng thống Ngô Đình Diệm [F-01, F-08]. Ngày 1 tháng 12 năm 1962, ông tiếp các thượng nghị sĩ Mỹ tại Dinh Gia Long [F-01, F-08]. Biên bản ghi ông Nhu nêu tỷ lệ 87 phần trăm dân sống ở nông thôn và ba vấn đề lớn [F-08]. Đó là mặc cảm nhục nhã, tâm trí chia rẽ và chiến tranh lật đổ [F-08].
+  > Người mang ý tưởng ấy là Cố vấn Ngô Đình Nhu, em trai Tổng thống Ngô Đình Diệm [F-01, F-08]. Ngày 1 tháng 12 năm 1962, ông tiếp các thượng nghị sĩ Mỹ tại Dinh Gia Long [F-01, F-08]. Lúc bấy giờ ông Nhu nêu ra tỷ lệ 87 phần trăm dân sống ở nông thôn và ba vấn đề lớn [F-08].
+  > Đó là mặc cảm nhục nhã..., tâm trí chia rẽ... và chiến tranh lật đổ [F-08].
 
 #### Beat `B04` (1:10 - 1:50 · 40s · `available=40s`) — Hai dòng điện và chủ nghĩa Nhân vị
 - **Tín hiệu hình ảnh (Visual Cue):** Minh họa `CED-01` Dinh Gia Long (`VA-08`, `T8`) đặt song song sơ đồ khái niệm *"hai dòng điện âm–dương"* (`VA-07`, `T4`) và trang `21` sách *Viet Nam's Strategic Hamlets* (`VA-02b`, `T1`).

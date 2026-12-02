@@ -5,9 +5,9 @@ import difflib
 
 from vidkit.core import PillowBlender
 from vidkit.intent import (
-    CLIP_INTENT_KEYS, DefaultIntentExpander, INTENT_SCENE_KEYS,
+    CLIP_INTENT_KEYS, DefaultIntentExpander, DefaultTemplateExpander, INTENT_SCENE_KEYS,
     MAP_INTENT_KEYS, PICTURE_INTENT_KEYS, SHOT_KEYS,
-    expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry,
+    expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry, resolve_named_transition,
 )
 from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, MaskedLayer, named_motion_keys
 
@@ -52,8 +52,13 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
         reg_raw["pictures"] = pics
     registry = parse_video_registry(reg_raw)
     expander = DefaultIntentExpander()
+    tpl_expander = DefaultTemplateExpander()
+    templates = data.get("templates", {}) if isinstance(data.get("templates"), dict) else {}
+    pack_transitions = data.get("pack", {}).get("transitions", {}) if isinstance(data.get("pack"), dict) else {}
     out, reports = [], {}
     for idx, sc in enumerate(raw_scenes):
+        if isinstance(sc, dict) and "template" in sc and "shots" not in sc:
+            sc = tpl_expander.expand_template(str(sc["template"]), dict(sc.get("params", {})), templates, str(sc.get("name", f"scene_{idx}")), file)
         if not isinstance(sc, dict) or "shots" not in sc:
             out.append(sc)
             continue
@@ -61,6 +66,8 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
         _check_intent_keys(sc, INTENT_SCENE_KEYS, file, name, f"/scenes/{name}", diags)
         for s_idx, shot in enumerate(sc.get("shots", ()) if isinstance(sc.get("shots"), list) else ()):
             _check_shot(shot, s_idx, file, name, diags)
+            if isinstance(shot, dict) and "transition" in shot and pack_transitions:
+                resolve_named_transition(str(shot["transition"]), pack_transitions, f"/scenes/{name}/shots/{s_idx}/transition", name, file)
         if any(d.severity == "error" and d.scene == name for d in diags):
             out.append({k: v for k, v in sc.items() if k != "shots"})
             continue
@@ -77,7 +84,7 @@ def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope) -> Layer:
     extra = getattr(spec, "extra", {}) or {}
     mask_cfg, blend_mode = extra.get("mask"), extra.get("blend")
     if mask_cfg or blend_mode:
-        box = None
+        box, missing_subj = None, None
         feather = float(mask_cfg.get("feather", 0.0)) if isinstance(mask_cfg, dict) else 0.0
         if isinstance(mask_cfg, dict) and "box" in mask_cfg:
             box = tuple(int(v) for v in mask_cfg["box"])
@@ -86,7 +93,9 @@ def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope) -> Layer:
             subj = scope.subjects.get(pic_id, {}).get(mask_cfg["subject"])
             if subj:
                 box = tuple(int(v) for v in subj)
-        layer = MaskedLayer(layer, PillowBlender(), mode=str(blend_mode or "normal"), mask_box=box, feather=feather)
+            else:
+                missing_subj = str(mask_cfg["subject"])
+        layer = MaskedLayer(layer, PillowBlender(), mode=str(blend_mode or "normal"), mask_box=box, feather=feather, missing_subject=missing_subj)
     enter, exit_n, emph_raw, raw_keys = extra.get("enter"), extra.get("exit"), extra.get("emphasis"), extra.get("keys")
     emph = emph_raw if isinstance(emph_raw, str) else None
     if enter or exit_n or emph or raw_keys:

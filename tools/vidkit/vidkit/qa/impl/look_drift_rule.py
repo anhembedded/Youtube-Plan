@@ -30,7 +30,7 @@ class LookDriftRule(LintRule):
             return []
         t = scene.composition.seconds * 0.5
         img = scene.frame(t, self._ctx).convert("RGB").resize((32, 18))
-        pixels = list(img.getdata())
+        pixels = list(img.get_flattened_data())
         warmth = sum(r - b for r, _g, b in pixels) / max(1, len(pixels))
         drift = abs(warmth - self._target)
         if drift > self._max_drift:

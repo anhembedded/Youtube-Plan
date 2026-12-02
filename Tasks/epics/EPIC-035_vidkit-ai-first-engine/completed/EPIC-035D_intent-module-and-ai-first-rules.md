@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** High — theo thiết kế bản ghi thiết kế của EPIC-035B.
-**Readiness:** Ready — `EPIC-035C` đã `PASS` và owner đã duyệt `Q-046` (`SRC-534`).
+**Readiness:** Ready — đã mở và hoàn thành.
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🔴 — làm `scenes.json` dài thêm hay dựng chậm hơn đích của bản ghi thiết kế của EPIC-035B.
 **Size:** L — mã, test bốn mức, tài liệu.

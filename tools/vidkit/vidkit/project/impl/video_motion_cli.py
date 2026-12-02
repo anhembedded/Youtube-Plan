@@ -4,15 +4,15 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-from vidkit.core import Ctx, PillowTextRenderer, Theme, VidkitError
+from vidkit.core import VidkitError
 from vidkit.qa import DefaultMotionAnalyzer
 
-from .command_wiring import CommandWiring
 from .console_reporter import ConsoleReporter
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .repo_root import find_repo_root
+from .video_build_cli import compose_video
 
 __all__ = ["add_motion_arguments", "run_video_motion"]
 
@@ -37,11 +37,10 @@ def run_video_motion(args: argparse.Namespace, reporter=None) -> int:
     """
     rep = reporter or ConsoleReporter()
     try:
-        repo = find_repo_root(args.folder, args.repo)
-        proj = JsonProjectLoader().load(args.folder)
+        repo = args.repo or find_repo_root(args.folder)
+        proj = JsonProjectLoader(repo).load(args.folder)
         pack = JsonNichePackLoader(repo).load(proj.niche)
-        built = CommandWiring.create(repo, reporter=rep).build(proj, pack)
-        ctx = Ctx(Theme(), None, rep, PillowTextRenderer())
+        built, ctx, _ = compose_video(proj, pack, reporter=rep)
         rows = DefaultMotionAnalyzer().analyze(built.scene, ctx)
         if args.scene:
             wanted = set(args.scene)

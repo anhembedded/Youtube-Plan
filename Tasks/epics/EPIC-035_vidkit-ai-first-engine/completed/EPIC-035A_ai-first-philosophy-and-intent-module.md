@@ -3,7 +3,7 @@
 **Status:** ✅ Done (2026-12-02)
 **Task type:** Design
 **Reasoning demand:** High — đặt nguyên tắc cho mọi module và một tầng mới trong kiến trúc; phải dùng lại thứ đã có (`niche`, danh mục khóa, `--info`).
-**Readiness:** Ready — phạm vi owner duyệt (SRC-533, hướng AI-first 2026-12-02); đầu vào đủ; không phụ thuộc task nào.
+**Readiness:** Ready — đã mở và hoàn thành.
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🔴 — triết lý chung sai hay mơ hồ thì mọi task sau xây lệch.
 **Size:** L — một bản ghi quyết định, một mục quy tắc mã, sửa SAD, thiết kế một module.

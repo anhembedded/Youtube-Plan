@@ -222,12 +222,17 @@ class StandardFrameCommand(FrameCommand):
         for info in infos:
             for line in frame_lines(info):
                 self._reporter.info(line)
+        from vidkit.qa import items
         reports = dict(getattr(built, "intent_reports", ()))
+        scene_items = items(built.scene)
         out = []
         for info in infos:
             d = info.to_dict()
             if info.scene in reports:
                 d["intent_expansion"] = [{"layer": idx, "fx": fx, "source": src, "detail": det} for idx, fx, src, det in reports[info.scene]]
+            transforms = [list(tr) for i in scene_items if i.start <= info.second < i.end and (tr := i.layer.transform_at(info.second - i.origin)) is not None]
+            if transforms:
+                d["transforms"] = transforms
             out.append(d)
         return out
 

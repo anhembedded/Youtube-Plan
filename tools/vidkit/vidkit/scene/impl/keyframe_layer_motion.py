@@ -19,6 +19,28 @@ def _ease_out(u: float) -> float:
     return 1.0 - (1.0 - u) ** 3
 
 
+def _preset_states(enter: str | None, exit_name: str | None, emphasis: str | None) -> tuple[list[float], list[float], list[float]]:
+    start_s = [0.0, 0.0, 1.0, 1.0, 0.0]
+    mid_s = [0.0, 0.0, 1.0, 1.0, 0.0]
+    end_s = [0.0, 0.0, 1.0, 1.0, 0.0]
+    enter_map = {"rise": [0.0, 40.0, 1.0, 0.0, 0.0], "fade": [0.0, 0.0, 1.0, 0.0, 0.0], "pop": [0.0, 0.0, 0.85, 0.0, 0.0], "slide_left": [80.0, 0.0, 1.0, 0.0, 0.0], "slide_right": [-80.0, 0.0, 1.0, 0.0, 0.0]}
+    if enter is not None:
+        if enter not in enter_map:
+            raise VidkitError(f"unknown enter preset {enter!r}", fix="use rise, fade, pop, slide_left, or slide_right")
+        start_s = enter_map[enter]
+    if exit_name == "fade":
+        end_s[3] = 0.0
+    elif exit_name == "sink":
+        end_s[1], end_s[3] = 40.0, 0.0
+    elif exit_name is not None:
+        raise VidkitError(f"unknown exit preset {exit_name!r}", fix="use fade or sink")
+    if emphasis == "pulse":
+        mid_s[2] = 1.06
+    elif emphasis is not None:
+        raise VidkitError(f"unknown emphasis preset {emphasis!r}", fix="use pulse")
+    return start_s, mid_s, end_s
+
+
 def named_motion_keys(enter: str | None = None, exit_name: str | None = None,
                       emphasis: str | None = None, span: Span = Span(0.0, 2.0),
                       dur_s: float = 0.4) -> tuple[tuple[float, float, float, float, float, float], ...]:
@@ -30,31 +52,7 @@ def named_motion_keys(enter: str | None = None, exit_name: str | None = None,
     """
     s, e = span.start, span.end
     d = min(dur_s, max(0.05, (e - s) * 0.4))
-    start_state = [0.0, 0.0, 1.0, 1.0, 0.0]
-    mid_state = [0.0, 0.0, 1.0, 1.0, 0.0]
-    end_state = [0.0, 0.0, 1.0, 1.0, 0.0]
-    if enter == "rise":
-        start_state = [0.0, 40.0, 1.0, 0.0, 0.0]
-    elif enter == "fade":
-        start_state = [0.0, 0.0, 1.0, 0.0, 0.0]
-    elif enter == "pop":
-        start_state = [0.0, 0.0, 0.85, 0.0, 0.0]
-    elif enter == "slide_left":
-        start_state = [80.0, 0.0, 1.0, 0.0, 0.0]
-    elif enter == "slide_right":
-        start_state = [-80.0, 0.0, 1.0, 0.0, 0.0]
-    elif enter is not None:
-        raise VidkitError(f"unknown enter preset {enter!r}", fix="use rise, fade, pop, slide_left, or slide_right")
-    if exit_name == "fade":
-        end_state[3] = 0.0
-    elif exit_name == "sink":
-        end_state[1], end_state[3] = 40.0, 0.0
-    elif exit_name is not None:
-        raise VidkitError(f"unknown exit preset {exit_name!r}", fix="use fade or sink")
-    if emphasis == "pulse":
-        mid_state[2] = 1.06
-    elif emphasis is not None:
-        raise VidkitError(f"unknown emphasis preset {emphasis!r}", fix="use pulse")
+    start_state, mid_state, end_state = _preset_states(enter, exit_name, emphasis)
     keys = [(s, *start_state), (s + d, 0.0, 0.0, 1.0, 1.0, 0.0)]
     if emphasis:
         keys.append(((s + e) / 2.0, *mid_state))
