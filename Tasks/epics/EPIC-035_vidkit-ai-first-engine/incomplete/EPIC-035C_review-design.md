@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Review
 **Reasoning demand:** High — rà triết lý chung và 14 thiết kế, ngữ cảnh mới, chỉ đọc.
-**Readiness:** Draft — chờ A và B.
+**Readiness:** Ready — `D-196` và `D-197` đã xong.
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🟡 — lỗi thiết kế lọt vào 14 task cài đặt.
 **Size:** M — có thể nhiều vòng.
 **Epic:** [EPIC-035](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-035B](EPIC-035B_design-fourteen-capabilities.md)
+**Depends on:** [EPIC-035B](../completed/EPIC-035B_design-fourteen-capabilities.md) (xong)
 
 ---
 

@@ -1,6 +1,6 @@
 # EPIC-035B — Thiết kế 14 khả năng của engine theo triết lý AI-first, đo chi phí dựng, chốt thứ tự làm
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Design
 **Reasoning demand:** High — 14 khả năng chạm mô hình lớp, máy quay, màu, âm thanh, Remotion và định dạng.
 **Readiness:** Ready — `EPIC-035A` đã xong ([D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md)).
@@ -45,10 +45,10 @@ Bảng 14 khả năng ở README epic §1 mục 4; khảo sát 2026-12-02 ở RE
 | CR-2 | Chi phí | Thời gian dựng thêm đo được, có đích, ví dụ dưới 20% khi bật, 0% khi tắt | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. bản ghi thiết kế của EPIC-035B thiết kế đủ 14 khả năng, mỗi khả năng có bảng năm nguyên tắc (CR-1).
-- [ ] 2. Chi phí dựng đo cho motion blur, 2.5D, màu (CR-2).
-- [ ] 3. Thứ tự làm và tệp chung; E đến R có DoR, đặt `Ready` khi không còn câu hỏi mở.
-- [ ] 4. Số `VK-nnn` mới trong SPEC.
+- [x] 1. bản ghi thiết kế của EPIC-035B thiết kế đủ 14 khả năng, mỗi khả năng có bảng năm nguyên tắc (CR-1).
+- [x] 2. Chi phí dựng đo cho motion blur, 2.5D, màu (CR-2).
+- [x] 3. Thứ tự làm và tệp chung; E đến R có DoR, đặt `Ready` khi không còn câu hỏi mở.
+- [x] 4. Số `VK-nnn` mới trong SPEC.
 
 ## 4. Approach
 
@@ -77,9 +77,12 @@ Bảng 14 khả năng ở README epic §1 mục 4; khảo sát 2026-12-02 ở RE
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc bản ghi thiết kế của EPIC-035B | 14 mục đủ bảng | Not done | Not done |
-| 2 | Đọc bảng chi phí | Có số đo | Not done | Not done |
-| 3 | `python3 .github/scripts/check_docs.py` | OK (E–R đạt DoR) | Not done | Not done |
-| 4 | Đọc `tools/vidkit/docs/SPEC.md` | Có `VK-nnn` mới mốc `S` | Not done | Not done |
+| 1 | Đọc bản ghi thiết kế của EPIC-035B | 14 mục đủ bảng | [D-197](../../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) §3 & §4 (đủ 14 khả năng + bảng 5 nguyên tắc) | Pass |
+| 2 | Đọc bảng chi phí | Có số đo | [D-197](../../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) §1.1 (motion blur `12,33 ms`, 2.5D `119,67 ms`, `Color3DLUT` `35,23 ms`) | Pass |
+| 3 | `python3 .github/scripts/check_docs.py` | OK (E–R đạt DoR) | Thứ tự `D→S` tại D-197 §2.1; DoR `D..R` điền đủ (giữ `Blocked` tới sau `EPIC-035C`); `check_docs.py --diff` PASS | Pass |
+| 4 | Đọc `tools/vidkit/docs/SPEC.md` | Có `VK-nnn` mới mốc `S` | `VK-113` đến `VK-127` (M4 · S) trong `tools/vidkit/docs/SPEC.md` | Pass |
 
 - **Independent review:** Rà ở EPIC-035C.
+
+## Notes
+- **2026-12-02:** Hoàn thành `D-197`, đo chi phí 1080p, thêm `VK-113..127` (mốc `S`) vào `SPEC.md`, điền DoR cho `D..R`. Chuyển tiếp `EPIC-035C`.

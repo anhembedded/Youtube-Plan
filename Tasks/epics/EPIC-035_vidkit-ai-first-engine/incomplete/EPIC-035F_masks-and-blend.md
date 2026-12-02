@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — theo thiết kế bản ghi thiết kế của EPIC-035B.
-**Readiness:** Blocked — chờ bản ghi của A và B đạt rà (EPIC-035C); DoR điền ở EPIC-035B.
+**Readiness:** Blocked — DoR đã điền từ `D-196`/`D-197`; chờ rà độc lập ở `EPIC-035C` (và `Q-046`).
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🟡 — làm `scenes.json` dài thêm hay dựng chậm hơn đích của bản ghi thiết kế của EPIC-035B.
 **Size:** M — mã, test bốn mức, tài liệu.
@@ -51,7 +51,7 @@ Không có mask, matte, blend dùng chung; chỉ mask nội bộ trong vài FX.
 ### 4.1 Selected solution
 - **Locked option / approach:** theo mục của khả năng này trong bản ghi thiết kế của EPIC-035B.
 - **Rationale:** bản ghi của A và B.
-- **Decision / authority reference:** bản ghi thiết kế của EPIC-035B (chờ).
+- **Decision / authority reference:** [D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md), [D-197](../../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (D-197 §3.2, `VK-115`).
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
@@ -73,6 +73,7 @@ Không có mask, matte, blend dùng chung; chỉ mask nội bộ trong vài FX.
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và một dự án thật | Kết quả ở AC 1 | Not done | Not done |
+| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-115` đạt | Not done | Not done |
+| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Not done | Not done |
 
 - **Independent review:** Rà ở EPIC-035T.
