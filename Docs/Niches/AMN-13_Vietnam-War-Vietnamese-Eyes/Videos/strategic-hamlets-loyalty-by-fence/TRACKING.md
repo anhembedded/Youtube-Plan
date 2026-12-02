@@ -50,3 +50,4 @@
 | Ngày | Biến thể | Khâu công việc | Số giờ | Người thực hiện | Sản phẩm đạt được |
 | :---: | :---: | :--- | :---: | :--- | :--- |
 | 2026-12-02 | Chung | Khởi tạo thư mục, kiểm chứng `FRUS`/`SEP`/`Scott` và lập `01_EDITORIAL_DIRECTION.md` + `02_SOURCE_DOSSIER.md` | — *(Trợ lý thực thi; chưa ghi giờ Owner)* | Trợ lý AI | `D-197`, `SRC-534..539`, `01` (`QG-1 PASS`), `02` (`QG-2 PASS`) |
+| 2026-12-02 | `long/vi` | Thiết kế và chỉnh sửa `03_DIRECTOR_BLUEPRINT.md` (`v1.0 → v1.1`) theo review `HG-1` lần 1 của Owner (`8/10`, giữ `1A`, `REVISE` Discovery/Entertainment/Interpretation) | — *(Trợ lý thực thi; chưa ghi giờ Owner)* | Trợ lý AI | `03_DIRECTOR_BLUEPRINT.md v1.1` tái trình `🔴 HG-1` |
