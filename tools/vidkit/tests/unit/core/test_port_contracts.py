@@ -8,10 +8,15 @@ from vidkit.fx import ColumnCanvas
 from vidkit.core import (Canvas, CanvasFactory, Crop, CvCubicSampler, CvFrameBlender, CvLanczos4Sampler, Easing, FrameBlender, ImagePatch, ImageSampler,
                          Interpolator, LinearEasing, LinearInterpolator, PaddedLanczosSampler,
                          PillowCanvas, PillowCanvasFactory, PillowFrameBlender, Picture, SmoothStep, SpringEasing)
+from vidkit.core import BackEasing, BounceEasing, CubicBezierEasing, ElasticEasing, ExpoEasing, HoldEasing, PowerEasing
 
 
 class TestEveryEasing(unittest.TestCase):
-    SAMPLES = {SmoothStep: SmoothStep, LinearEasing: LinearEasing, SpringEasing: lambda: SpringEasing(0.6)}
+    SAMPLES = {SmoothStep: SmoothStep, LinearEasing: LinearEasing, SpringEasing: lambda: SpringEasing(0.6),
+               PowerEasing: lambda: PowerEasing(3, "in_out"), ExpoEasing: lambda: ExpoEasing("out"), BackEasing: lambda: BackEasing("in_out"),
+               ElasticEasing: lambda: ElasticEasing("out"), BounceEasing: lambda: BounceEasing("out"),
+               CubicBezierEasing: lambda: CubicBezierEasing(0.25, 0.1, 0.25, 1.0), HoldEasing: HoldEasing}
+    STEPS = (HoldEasing,)  # a deliberate step: exempt from the no-jump check only (VK-130)
 
     def test_every_easing_satisfies_the_contract(self):
         """VK-47, VK-09: each registered easing starts at 0, ends at exactly 1, clamps its input and has no jump."""
@@ -19,6 +24,8 @@ class TestEveryEasing(unittest.TestCase):
             with self.subTest(cls.__name__):
                 self.assertEqual((e.value(0.0), e.value(1.0)), (0.0, 1.0))
                 self.assertEqual((e.value(-3.0), e.value(7.0)), (0.0, 1.0))
+                if cls in self.STEPS:
+                    continue
                 vals = [e.value(i / 1000) for i in range(1001)]
                 self.assertLess(max(abs(b - a) for a, b in zip(vals, vals[1:])), 0.05)
 

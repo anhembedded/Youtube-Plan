@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
-**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà (Q-047 đến Q-049 đã đóng, SRC-543).
+**Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🟢 — làm dựng chậm hơn đích hay đổi ảnh vàng không có lý do.
 **Size:** M — mã, test bốn mức, tài liệu.

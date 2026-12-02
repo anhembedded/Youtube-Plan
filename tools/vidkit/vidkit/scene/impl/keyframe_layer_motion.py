@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import math
 
-from vidkit.core import Span, VidkitError
+from vidkit.core import Easing, Span, VidkitError
 
 from ..contracts.layer_motion import LayerMotion
 
@@ -70,10 +70,17 @@ class KeyframeLayerMotion(LayerMotion):
     (0.0, 0.0, 1.0, 1.0, 0.0)
     """
 
-    def __init__(self, keys: tuple[tuple[float, float, float, float, float, float], ...]) -> None:
+    def __init__(self, keys: tuple[tuple[float, float, float, float, float, float], ...], eases: tuple[Easing | None, ...] | None = None) -> None:
         if not keys:
             raise VidkitError("KeyframeLayerMotion needs at least one keyframe", fix="provide at least one keyframe")
-        self._keys = tuple(sorted(keys, key=lambda k: k[0]))
+        order = sorted(range(len(keys)), key=lambda i: keys[i][0])
+        self._keys = tuple(keys[i] for i in order)
+        self._eases = tuple((eases[i] if eases is not None and i < len(eases) else None) for i in order)
+
+    @property
+    def eases(self) -> tuple[Easing | None, ...]:
+        """The curve of the segment that starts at each keyframe (`None` = the default ease-out), VK-130."""
+        return self._eases
 
     def sample(self, t: float, span: Span) -> tuple[float, float, float, float, float]:
         """Return `(dx, dy, scale, opacity, rotate_deg)` at `t`."""
@@ -84,6 +91,11 @@ class KeyframeLayerMotion(LayerMotion):
         for i in range(len(self._keys) - 1):
             a, b = self._keys[i], self._keys[i + 1]
             if a[0] <= t <= b[0]:
-                u = 0.0 if math.isclose(a[0], b[0]) else _ease_out((t - a[0]) / (b[0] - a[0]))
+                u = 0.0 if math.isclose(a[0], b[0]) else self._curve(i, (t - a[0]) / (b[0] - a[0]))
                 return tuple(a[j] + (b[j] - a[j]) * u for j in range(1, 6))  # type: ignore[return-value]
         return self._keys[-1][1:]
+
+    def _curve(self, i: int, progress: float) -> float:
+        """Progress 0..1 through segment `i`, shaped by its easing or by the default ease-out."""
+        ease = self._eases[i]
+        return _ease_out(progress) if ease is None else ease.value(progress)

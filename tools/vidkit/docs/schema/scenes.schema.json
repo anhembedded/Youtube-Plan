@@ -5818,6 +5818,180 @@
                           }
                         }
                       }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "const": "adjust"
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "blur": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Bán kính làm mờ, pixel."
+                          },
+                          "brightness": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Độ sáng của mọi lớp bên dưới (1 = giữ nguyên)."
+                          },
+                          "contrast": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Độ tương phản (1 = giữ nguyên)."
+                          },
+                          "look": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Tên tông màu trong `pack.looks` (thay bằng các số bên dưới khi đọc cảnh)."
+                          },
+                          "saturation": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Độ bão hòa màu (1 = giữ nguyên, 0 = trắng đen)."
+                          },
+                          "strength": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Mức áp chung từ 0 đến 1 (1 = đủ)."
+                          },
+                          "tint": {
+                            "description": "Màu phủ `[r, g, b]`."
+                          },
+                          "tint_amount": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Mức phủ màu từ 0 đến 1."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "const": "null"
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {}
+                      }
                     }
                   ],
                   "properties": {
@@ -5887,29 +6061,6 @@
                       ],
                       "description": "Kiểu ra có tên cho lớp (`fade`, `sink`)."
                     },
-                    "follow": {
-                      "anyOf": [
-                        {
-                          "type": "string"
-                        },
-                        {
-                          "additionalProperties": false,
-                          "properties": {
-                            "$lang": {
-                              "type": "object"
-                            }
-                          },
-                          "required": [
-                            "$lang"
-                          ],
-                          "type": "object"
-                        }
-                      ],
-                      "description": "Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha."
-                    },
-                    "follow_offset": {
-                      "description": "Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha."
-                    },
                     "fx": {
                       "description": "Mã hiệu ứng hình ảnh.",
                       "enum": [
@@ -5937,7 +6088,9 @@
                         "FX-26",
                         "FX-27",
                         "FX-28",
-                        "FX-29"
+                        "FX-29",
+                        "adjust",
+                        "null"
                       ]
                     },
                     "id": {
@@ -5958,7 +6111,7 @@
                           "type": "object"
                         }
                       ],
-                      "description": "Tên của lớp trong cảnh để lớp khác đi theo (`follow`); mỗi tên dùng một lần."
+                      "description": "Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần."
                     },
                     "keys": {
                       "anyOf": [
@@ -5978,7 +6131,7 @@
                           "type": "object"
                         }
                       ],
-                      "description": "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate}]`."
+                      "description": "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`)."
                     },
                     "mask": {
                       "anyOf": [
@@ -5999,6 +6152,29 @@
                         }
                       ],
                       "description": "Mặt nạ theo chủ thể `{\"subject\": ..., \"feather\": ...}` hoặc hộp `box`."
+                    },
+                    "parent": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "$lang": {
+                              "type": "object"
+                            }
+                          },
+                          "required": [
+                            "$lang"
+                          ],
+                          "type": "object"
+                        }
+                      ],
+                      "description": "Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha."
+                    },
+                    "parent_offset": {
+                      "description": "Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha."
                     },
                     "source": {
                       "anyOf": [

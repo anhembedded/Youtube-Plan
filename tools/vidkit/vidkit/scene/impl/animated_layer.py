@@ -49,6 +49,13 @@ class AnimatedLayer(Layer):
         return self._motion
 
     @property
+    def detail(self) -> str | None:
+        """The named easings of the keyframes, for `--info` (VK-130); `None` when the motion uses only the default."""
+        eases = getattr(self._motion, "eases", ())
+        names = [type(e).__name__ for e in eases if e is not None]
+        return None if not names else "ease " + ",".join(names)
+
+    @property
     def follows(self) -> str | None:
         """The id of the parent layer this one follows, or `None` (VK-128)."""
         return self._follows

@@ -9,11 +9,12 @@ from vidkit.intent import (
     MAP_INTENT_KEYS, PICTURE_INTENT_KEYS, SHOT_KEYS,
     expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry, resolve_named_transition,
 )
+from vidkit.core import StandardEasingResolver
 from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
 
 from ..models.scene_model import BaseLayerSpec, Diagnostic
 
-__all__ = ["expand_intent_scenes", "wrap_layer_ai_first"]
+__all__ = ["expand_intent_scenes", "resolve_easings", "resolve_looks", "wrap_layer_ai_first"]
 
 
 def _check_intent_keys(obj: dict, allowed: tuple[str, ...], file: str, scene: str, ptr: str, diags: list[Diagnostic]) -> None:
@@ -37,12 +38,40 @@ def _check_shot(shot: object, idx: int, file: str, scene: str, diags: list[Diagn
             _check_intent_keys(shot[key], allowed, file, scene, f"{ptr}/{key}", diags)
 
 
-def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tuple[list, dict[int, tuple[tuple[int, str, str, str], ...]]]:
-    """Expand any scene dict with `shots` into low-level `cameras` and `layers`."""
-    raw_scenes = data.get("scenes", [])
-    if not isinstance(raw_scenes, list) or not any(isinstance(s, dict) and "shots" in s for s in raw_scenes):
-        return raw_scenes, {}
-    pack = parse_intent_pack(data.get("pack", {}) if isinstance(data.get("pack"), dict) else {})
+def resolve_easings(scenes: object, easings: object) -> None:
+    """Replace an `ease` alias on a raw keyframe by its definition from `pack.easings` (VK-130); other names are left for the resolver."""
+    table = easings if isinstance(easings, dict) else {}
+    if not table or not isinstance(scenes, list):
+        return
+    for sc in scenes:
+        for layer in sc.get("layers", []) if isinstance(sc, dict) and isinstance(sc.get("layers"), list) else []:
+            for key in layer.get("keys", []) if isinstance(layer, dict) and isinstance(layer.get("keys"), list) else []:
+                if isinstance(key, dict) and isinstance(key.get("ease"), str) and key["ease"] in table:
+                    key["ease"] = str(table[key["ease"]])
+
+
+def resolve_looks(scenes: object, looks: object, file: str, diags: list[Diagnostic]) -> None:
+    """Replace `look: <name>` on `adjust` layers by the numbers of `pack.looks[name]` (VK-129); an unknown name becomes an error with the known names."""
+    if not isinstance(scenes, list):
+        return
+    table = looks if isinstance(looks, dict) else {}
+    for sc in scenes:
+        for ei, layer in enumerate(sc.get("layers", []) if isinstance(sc, dict) and isinstance(sc.get("layers"), list) else []):
+            if not (isinstance(layer, dict) and layer.get("fx") == "adjust" and isinstance(layer.get("look"), str)):
+                continue
+            name = layer["look"]
+            if name not in table or not isinstance(table[name], dict):
+                near = difflib.get_close_matches(name, list(table), n=1, cutoff=0.5)
+                fix = f"use `{near[0]}`" if near else "define it under `pack.looks` in scenes.json"
+                diags.append(Diagnostic("error", file, str(sc.get("name", "")), ei, "look", f"unknown look {name!r} (known: {', '.join(sorted(table)) or 'none'})", fix))
+                continue
+            layer.pop("look")
+            for k, v in table[name].items():
+                layer.setdefault(k, v)
+
+
+def _registry_with_subjects(data: dict) -> dict:
+    """Return the raw registry with the top-level `subjects` boxes merged into its pictures."""
     reg_raw = dict(data.get("registry", {})) if isinstance(data.get("registry"), dict) else {}
     if "subjects" in data and isinstance(data["subjects"], dict):
         pics = dict(reg_raw.get("pictures", {}))
@@ -50,7 +79,19 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
             if pid in pics and "subjects" not in pics[pid] and isinstance(boxes, dict):
                 pics[pid] = {**pics[pid], "subjects": boxes}
         reg_raw["pictures"] = pics
-    registry = parse_video_registry(reg_raw)
+    return reg_raw
+
+
+def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tuple[list, dict[int, tuple[tuple[int, str, str, str], ...]]]:
+    """Expand any scene dict with `shots` into low-level `cameras` and `layers`."""
+    raw_scenes = data.get("scenes", [])
+    pack_raw = data.get("pack", {}) if isinstance(data.get("pack"), dict) else {}
+    resolve_looks(raw_scenes, pack_raw.get("looks", {}), file, diags)
+    resolve_easings(raw_scenes, pack_raw.get("easings", {}))
+    if not isinstance(raw_scenes, list) or not any(isinstance(s, dict) and "shots" in s for s in raw_scenes):
+        return raw_scenes, {}
+    pack = parse_intent_pack(data.get("pack", {}) if isinstance(data.get("pack"), dict) else {})
+    registry = parse_video_registry(_registry_with_subjects(data))
     expander = DefaultIntentExpander()
     tpl_expander = DefaultTemplateExpander()
     templates = data.get("templates", {}) if isinstance(data.get("templates"), dict) else {}
@@ -101,21 +142,23 @@ def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: Paren
     if enter or exit_n or emph or raw_keys:
         if raw_keys:
             keys = tuple((float(k["t"]), float(k.get("x", 0.0)), float(k.get("y", 0.0)), float(k.get("scale", 1.0)), float(k.get("opacity", 1.0)), float(k.get("rotate", 0.0))) for k in raw_keys)
+            resolver = StandardEasingResolver()
+            eases = tuple(resolver.resolve(str(k["ease"]), f"{pointer}/keys/{i}/ease") if "ease" in k else None for i, k in enumerate(raw_keys))
         else:
-            keys = named_motion_keys(enter=enter, exit_name=exit_n, emphasis=emph, span=layer.span)
-        layer = AnimatedLayer(layer, KeyframeLayerMotion(keys))
+            keys, eases = named_motion_keys(enter=enter, exit_name=exit_n, emphasis=emph, span=layer.span), None
+        layer = AnimatedLayer(layer, KeyframeLayerMotion(keys, eases))
     return _parent_layer(layer, extra, parents, pointer)
 
 
 def _parent_layer(layer: Layer, extra: dict, parents: ParentRegistry | None, pointer: str) -> Layer:
-    """Apply `follow` (add the parent's motion) and `id` (let later layers follow this one), VK-128."""
-    if parents is None or not (extra.get("id") or extra.get("follow")):
+    """Apply `parent` (add the parent's motion) and `id` (let later layers follow this one), VK-128."""
+    if parents is None or not (extra.get("id") or extra.get("parent")):
         return layer
     own = layer.motion if isinstance(layer, AnimatedLayer) else None
     inner = layer.inner if isinstance(layer, AnimatedLayer) else layer
-    if extra.get("follow"):
-        raw = extra.get("follow_offset", (0.0, 0.0))
-        link = ParentLink(str(extra.get("id", "")), str(extra["follow"]), (float(raw[0]), float(raw[1])))
+    if extra.get("parent"):
+        raw = extra.get("parent_offset", (0.0, 0.0))
+        link = ParentLink(str(extra.get("id", "")), str(extra["parent"]), (float(raw[0]), float(raw[1])))
         own = parents.follow(link, own, pointer)
         layer = AnimatedLayer(inner, own, link.parent)
     if extra.get("id"):

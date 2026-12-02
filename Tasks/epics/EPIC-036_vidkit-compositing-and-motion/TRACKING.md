@@ -1,7 +1,7 @@
 # EPIC-036 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (1/17)
+- **Status:** 🟡 In progress (5/17)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -23,12 +23,12 @@ gantt
 
     section Design
     EPIC-036A Thiet ke 13 kha nang          :done, a, 2026-12-02, 1d
-    EPIC-036B Ra doc lap thiet ke           :b, after a, 2d
+    EPIC-036B Ra doc lap thiet ke           :done, b, 2026-12-02, 1d
 
     section Work
-    EPIC-036C Lop cha va null               :c, after b, 2d
-    EPIC-036D Adjustment layer              :d, after c, 2d
-    EPIC-036E Duong cong easing             :e, after d, 1d
+    EPIC-036C Lop cha va null               :done, c, 2026-12-02, 1d
+    EPIC-036D Adjustment layer              :done, d, 2026-12-02, 1d
+    EPIC-036E Duong cong easing             :done, e, 2026-12-02, 1d
     EPIC-036F Trim path va write-on         :f, after e, 2d
     EPIC-036G Hieu ung anh sang chat lieu   :g, after f, 2d
     EPIC-036H Particle                      :h, after g, 2d
@@ -53,10 +53,10 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-036A](completed/EPIC-036A_design-thirteen-capabilities.md) | Thiet ke 13 kha nang | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
-| [EPIC-036B](incomplete/EPIC-036B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-036C](incomplete/EPIC-036C_parenting-and-null.md) | Lop cha va null | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-036D](incomplete/EPIC-036D_adjustment-layer.md) | Adjustment layer | `main` / không PR | 🟡 | 🔵 Backlog | — |
-| [EPIC-036E](incomplete/EPIC-036E_easing-curves.md) | Duong cong easing | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-036B](completed/EPIC-036B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-036C](completed/EPIC-036C_parenting-and-null.md) | Lop cha va null | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-036D](completed/EPIC-036D_adjustment-layer.md) | Adjustment layer | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-036E](completed/EPIC-036E_easing-curves.md) | Duong cong easing | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
 | [EPIC-036F](incomplete/EPIC-036F_trim-path-and-write-on.md) | Trim path va write-on | `main` / không PR | 🟢 | 🔵 Backlog | — |
 | [EPIC-036G](incomplete/EPIC-036G_light-and-texture-effects.md) | Hieu ung anh sang chat lieu | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-036H](incomplete/EPIC-036H_particles.md) | Particle | `main` / không PR | 🟡 | 🔵 Backlog | — |
@@ -78,6 +78,10 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
 | 2026-12-02 | EPIC-036A | Đo trước ba chỗ (banding: ghép 16 bit không thêm mức xám; bám chuyển động: Lucas-Kanade 1,18 px; chi phí dựng); viết D-199 (Proposed), `VK-128..140`, DoR của C đến O; mở Q-047, Q-048, Q-049; C đến O giữ `Blocked` |
+| 2026-12-02 | EPIC-036E | Đường cong easing có tên (VK-130) |
+| 2026-12-02 | EPIC-036D | Lớp điều chỉnh (VK-129) |
+| 2026-12-02 | EPIC-036C | Gắn lớp cha và lớp rỗng (VK-128) |
+| 2026-12-02 | EPIC-036B | Rà độc lập D-199 ba vòng, đạt; D-199 Accepted |
 
 ---
 

@@ -21,7 +21,7 @@
 ## 2. Goals — measurable
 | Metric | Today (soát mã 2026-12-02) | When the epic is done |
 | :--- | :-: | :-: |
-| Lớp đi theo lớp khác (parenting) | Không có | Có, khai bằng `follow` |
+| Lớp đi theo lớp khác (parenting) | Không có | Có, khai bằng `parent` |
 | Ghi chú bám vật đang chuyển động trong clip | Không có | Có; sai số vị trí đo được (A đặt đích, ví dụ dưới 2% chiều rộng khung) |
 | Hiệu ứng áp cho một đoạn mọi lớp bên dưới | Không có | Có (adjustment layer) |
 | Kiểu easing | 3 kiểu cố định (`smooth`, `linear`, `curve`) | Đường cong tùy ý có tên trong gói; `video-motion` báo đỉnh tốc độ |
@@ -37,16 +37,16 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-036A](completed/EPIC-036A_design-thirteen-capabilities.md) | Thiết kế 13 khả năng theo D-196, đo trước banding, bám chuyển động, chi phí dựng; chốt thứ tự (`Design` · Reasoning: `High`) | EPIC-035 | 🔴 | ✅ Done (2026-12-02) |
-| [EPIC-036B](incomplete/EPIC-036B_review-design.md) | Rà độc lập bản thiết kế của A (`Review` · Reasoning: `High`) | A | 🟡 | 🔵 Planned (`Ready`) |
+| [EPIC-036B](completed/EPIC-036B_review-design.md) | Rà độc lập bản thiết kế của A (`Review` · Reasoning: `High`) | A | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036L](incomplete/EPIC-036L_linear-sixteen-bit-compositing.md) | Ghép màu tuyến tính 16 bit, lint banding (`Execution` · Reasoning: `High`) | B (thứ tự) | 🔴 | 🔵 Planned (`Blocked`) |
 | [EPIC-036J](incomplete/EPIC-036J_motion-tracking.md) | Bám chuyển động trên footage (`Execution` · Reasoning: `High`) | B (thứ tự) | 🔴 | 🔵 Planned (`Blocked`) |
-| [EPIC-036C](incomplete/EPIC-036C_parenting-and-null.md) | Lớp cha và null object (`Execution` · Reasoning: `High`) | B | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-036D](incomplete/EPIC-036D_adjustment-layer.md) | Adjustment layer (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
+| [EPIC-036C](completed/EPIC-036C_parenting-and-null.md) | Lớp cha và null object (`Execution` · Reasoning: `High`) | B | 🟡 | ✅ Done (2026-12-02) |
+| [EPIC-036D](completed/EPIC-036D_adjustment-layer.md) | Adjustment layer (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036K](incomplete/EPIC-036K_puppet-and-mesh-warp.md) | Puppet và mesh warp cho ảnh tĩnh (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
 | [EPIC-036M](incomplete/EPIC-036M_camera-3d-and-depth-of-field.md) | Camera 3D, độ sâu trường ảnh (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
 | [EPIC-036G](incomplete/EPIC-036G_light-and-texture-effects.md) | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
 | [EPIC-036H](incomplete/EPIC-036H_particles.md) | Particle có hạt giống cố định (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
-| [EPIC-036E](incomplete/EPIC-036E_easing-curves.md) | Đường cong easing tùy ý có tên (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
+| [EPIC-036E](completed/EPIC-036E_easing-curves.md) | Đường cong easing tùy ý có tên (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
 | [EPIC-036F](incomplete/EPIC-036F_trim-path-and-write-on.md) | Trim path và write-on cho mọi đường (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-036I](incomplete/EPIC-036I_time-remap-freeze-reverse.md) | Time remap, freeze frame, reverse cho footage (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-036N](incomplete/EPIC-036N_audio-reactive-motion.md) | Chuyển động theo âm thanh (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |

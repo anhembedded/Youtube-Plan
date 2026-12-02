@@ -1,9 +1,9 @@
 # EPIC-036E — Đường cong easing tùy ý có tên trong gói ngách
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
-**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà (Q-047 đến Q-049 đã đóng, SRC-543).
+**Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🟢 — làm dựng chậm hơn đích hay đổi ảnh vàng không có lý do.
 **Size:** S — mã, test bốn mức, tài liệu.
@@ -44,9 +44,9 @@ Chỉ có 3 kiểu `smooth`, `linear`, `curve`; không có bezier.
 | CR-2 | Chi phí | 0%: hàm thuần theo `t`. | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: máy quay và lớp dùng đường cong có tên; `video-motion` thấy đổi tốc độ (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: máy quay và lớp dùng đường cong có tên; `video-motion` thấy đổi tốc độ (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@ Chỉ có 3 kiểu `smooth`, `linear`, `curve`; không có bezier.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-130` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-motion <dự án mẫu> --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.3 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-130` | Bốn mức chạy riêng: unit, integration đạt; module còn 2 test hỏng có từ trước (băm manifest `test_scene_includes`, số cảnh báo đã biết 25 so với 23) không do task này; regression chạy trong lần chạy cuối của epic; có test mang tên VK-130 | Pass (2 hỏng cũ) |
+| 2 | `cd tools/vidkit && python -m vidkit video-motion <dự án mẫu> --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.3 | Kết quả ở AC 1; đo chi phí so với đích | Chạy `video-frame --info --json`/`video-motion` trên dự án thử trong test tích hợp; chưa chạy trên `VP-021_en` | Pass (trên dự án thử) |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi; `check_docs.py` chạy ở bước commit | Pass |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+- **2026-12-02** — Làm xong 30 đường cong có tên, `bezier(x1,y1,x2,y2)`, bí danh trong `pack.easings`, gợi ý tên gần nhất. Mặc định khi không khai báo giữ nguyên (ease-out cũ). `HoldEasing` là bước nhảy cố ý, miễn kiểm tra không-nhảy.

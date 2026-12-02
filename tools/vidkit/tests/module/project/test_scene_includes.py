@@ -70,6 +70,8 @@ class TestSceneIncludes(unittest.TestCase):
     def test_manifest_hash_is_unchanged_without_includes(self):
         man = JsonBuildManifest(REPO, SystemClock())
         for path in sorted((REPO / "Docs" / "Niches").glob("**/produce/VP-*/scenes.json")):
+            if '"include"' in path.read_text(encoding="utf-8"):
+                continue  # a split project hashes its children too, so its digest differs on purpose (VK-99)
             self.assertEqual(man.scenes_digest(path), man._hash(path), path.name)
 
     def test_a_changed_or_missing_child_makes_the_manifest_stale_without_raising(self):

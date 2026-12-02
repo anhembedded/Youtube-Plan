@@ -1,8 +1,8 @@
 # D-199 — `vidkit`: thiết kế 13 khả năng ghép lớp và chuyển động, đích chi phí và độ chính xác, thứ tự triển khai
 
-**Scope:** [EPIC-036](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md) ([EPIC-036A](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/incomplete/EPIC-036A_design-thirteen-capabilities.md))
+**Scope:** [EPIC-036](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md) ([EPIC-036A](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/completed/EPIC-036A_design-thirteen-capabilities.md))
 **Date:** 2026-12-02
-**Status:** Proposed (chờ rà độc lập `EPIC-036B`; Q-047 đến Q-049 đã đóng theo [SRC-543](../README.md#7-source-register))
+**Status:** Accepted (rà độc lập `EPIC-036B`, ba vòng, 2026-12-02; Q-047 đến Q-049 đã đóng theo [SRC-543](../README.md#7-source-register))
 **Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-542](../README.md#7-source-register)) và triết lý AI-first của [D-196](D-196_vidkit-ai-first-philosophy-and-intent-module.md). Không thêm gói bên thứ ba; ba điểm cần owner nằm ở §4 (Q-047 đến Q-049).
 **Answers:** EPIC-036A
 
@@ -30,7 +30,7 @@
 ### 1.2 Đích chung
 - **Khi khả năng tắt: 0% chi phí và ảnh vàng không đổi** (README epic §1).
 - **Khi bật:** đích từng khả năng ở §3 (CR-2); khả năng không đạt đích chi phí thì tắt mặc định và ghi lý do (§4.3 của task A).
-- **Gói:** không thêm gói nào vào dự án. NumPy và OpenCV dùng theo D-116 (tuỳ chọn, có đường lùi). Hai điểm cần owner ở §4.
+- **Gói:** không thêm gói nào vào dự án. NumPy và OpenCV dùng theo D-116 (tuỳ chọn, có đường lùi). Ba điểm cần owner ở §4.
 
 ---
 
@@ -55,18 +55,18 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 
 ### 3.1 Lớp cha và null object — task `EPIC-036C` — `VK-128`
 
-- **Khoá:** `follow: <id lớp>` (cộng dồn biến đổi của cha), `follow_offset`; lớp `null` (`{"kind":"null","id":...}`) không vẽ gì, chỉ mang biến đổi.
+- **Khoá:** `parent: <id lớp>` (cộng dồn biến đổi của cha), `parent_offset`; lớp `null` (`{"kind":"null","id":...}`) không vẽ gì, chỉ mang biến đổi.
 - **Nơi đặt:** `scene` (`ParentChain` trong `contracts/`, `ParentTransformResolver` trong `impl/`, giải chuỗi cha một lần mỗi khung theo `t`).
 
 | Nguyên tắc D-196 | Cách thỏa |
 | :--- | :--- |
-| 1 Ý định trước | Ý định trước: `follow` nói "đi theo lớp X", không ghi toạ độ từng khung; toạ độ thô vẫn là lối thoát. |
+| 1 Ý định trước | Ý định trước: `parent` nói "đi theo lớp X", không ghi toạ độ từng khung; toạ độ thô vẫn là lối thoát. |
 | 2 Mặc định ở gói | Mặc định ở gói: không cần; vị trí con tính tương đối so với cha, theo khung và `Theme`. |
 | 3 Kiểm không cần mắt | Kiểm không cần mắt: `video-frame --info` in `parent` và vị trí đã cộng dồn của mọi lớp; lint báo vòng cha-con. |
-| 4 Lỗi chỉ ra cách sửa | Lỗi: vòng cha-con hay `follow` trỏ lớp không có → `pointer` (cảnh, lớp) và `fix` ("bỏ `follow` ở lớp X hoặc đổi cha"). |
-| 5 Sửa nhỏ giữ nhỏ | Sửa nhỏ: đổi nhãn đi theo ảnh là một dòng `follow`, không đụng toạ độ. |
+| 4 Lỗi chỉ ra cách sửa | Lỗi: vòng cha-con hay `parent` trỏ lớp không có → `pointer` (cảnh, lớp) và `fix` ("bỏ `parent` ở lớp X hoặc đổi cha"). |
+| 5 Sửa nhỏ giữ nhỏ | Sửa nhỏ: đổi nhãn đi theo ảnh là một dòng `parent`, không đụng toạ độ. |
 
-- **Chi phí và đích (CR-2):** 0% khi không có `follow`; O(số lớp) mỗi khung khi có (không đo thêm: phép nhân ma trận 2×3).
+- **Chi phí và đích (CR-2):** 0% khi không có `parent`; O(số lớp) mỗi khung khi có (không đo thêm: phép nhân ma trận 2×3).
 - **Test bắt buộc:** Test: cộng dồn đúng với hai và ba cấp; vòng bị bắt; một nhãn đi theo ảnh khi máy quay lia, vị trí đúng mọi khung; ảnh vàng không đổi khi không dùng.
 
 ### 3.2 Adjustment layer — task `EPIC-036D` — `VK-129`
@@ -167,12 +167,12 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 
 ### 3.8 Bám chuyển động trên footage — task `EPIC-036J` — `VK-135`
 
-- **Khoá:** Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `follow: track:<tên>`.
+- **Khoá:** Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `parent: track:<tên>`.
 - **Nơi đặt:** `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`: `project` nạp tệp và dựng một `LayerMotion` (`TrackMotion`) từ các điểm rồi bọc lớp con như lớp cha (§3.1); không đổi `Ctx`, `scene`/`fx`/`core` không đọc tệp.
 
 | Nguyên tắc D-196 | Cách thỏa |
 | :--- | :--- |
-| 1 Ý định trước | Ý định trước: `follow: track:<tên>` như lớp cha thường. |
+| 1 Ý định trước | Ý định trước: `parent: track:<tên>` như lớp cha thường. |
 | 2 Mặc định ở gói | Mặc định ở gói: ngưỡng tin cậy và độ làm mượt theo ngách. |
 | 3 Kiểm không cần mắt | Kiểm: `video-track --json` in sai số tiến-lùi và cờ mất dấu; `--info` in đường bám. |
 | 4 Lỗi chỉ ra cách sửa | Lỗi: mất dấu → `pointer` (clip, khung) và `fix` (đổi vùng, đổi khung đầu). |
@@ -242,13 +242,13 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 | 4 Lỗi chỉ ra cách sửa | Lỗi: thiếu nguồn âm → `pointer` và `fix`. |
 | 5 Sửa nhỏ giữ nhỏ | Sửa nhỏ: đổi `amount` là một số. |
 
-- **Chi phí và đích (CR-2):** Tra bảng O(1) mỗi khung; đường bao tính một lần mỗi lần dựng (đo ở task N).
+- **Chi phí và đích (CR-2):** Tra bảng O(1) mỗi khung; đích: dưới +2% thời gian khung khi bật, 0% khi tắt; đường bao tính một lần mỗi lần dựng.
 - **Test bắt buộc:** Test: đường bao khớp tín hiệu tổng hợp; im lặng thì giá trị đứng yên; cùng âm thanh cùng ảnh.
 
 ### 3.13 Xuất có alpha và proxy — task `EPIC-036O` — `VK-140`
 
 - **Khoá:** `--alpha png|prores4444` cho chuỗi/clip có alpha; `--proxy` chỉ tạo footage proxy (clip nội khung giảm độ phân giải để tua nhanh khi xem trước); bản xem nhanh đã có là `--quality preview`, không làm lại. `--alpha` bỏ nền đục, dựng RGBA, mã hóa `prores_ks` 4444 hoặc chuỗi PNG.
-- **Nơi đặt:** `media` (`ffmpeg_encoder` thêm hồ sơ mã hóa), `project` (cờ), `niche` (hồ sơ xuất).
+- **Nơi đặt:** `media` (`ffmpeg_encoder` thêm hồ sơ mã hóa), `project` (cờ), `niche` (dữ liệu hồ sơ xuất; `project` ánh xạ sang `ExportProfile`).
 
 | Nguyên tắc D-196 | Cách thỏa |
 | :--- | :--- |
@@ -283,10 +283,10 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 ## 4. Điểm cần owner
 
 ### 4.1 Q-047 — Nhóm gói tuỳ chọn `motion` cho bám chuyển động (J) và ghép tuyến tính (L)
-Bám chuyển động cần OpenCV và NumPy khi chạy `video-track`; ghép tuyến tính `--linear` cần NumPy. Chuyển động theo âm thanh (N) không cần: dùng `wave` của thư viện chuẩn. `pyproject.toml` hiện chỉ khai `matting` (có NumPy, D-177); OpenCV dùng không khai (D-116). **Đề xuất:** thêm nhóm tuỳ chọn `motion = ["opencv-python-headless", "numpy"]`, chỉ `video-track` và `--linear` cần; dựng và mọi lệnh khác không cần (dựng đọc `track.json`). Đây là chọn thêm gói (Tier C).
+Bám chuyển động cần OpenCV và NumPy khi chạy `video-track`; ghép tuyến tính `--linear` cần NumPy. Chuyển động theo âm thanh (N) không cần: dùng `wave` của thư viện chuẩn. `pyproject.toml` hiện chỉ khai `matting` (có NumPy, D-177); OpenCV dùng không khai (D-116). **Đề xuất:** thêm nhóm tuỳ chọn `motion = ["opencv-python-headless", "numpy"]`, chỉ `video-track` và `--linear` cần; dựng và mọi lệnh khác không cần (dựng đọc `track.json`). Đây là chọn thêm gói (cần owner duyệt).
 
 ### 4.2 Q-048 — Thu hẹp ghép màu 16 bit (L)
-Đo M1 (chuỗi giả lập, chưa phải chuyển màu `vidkit` sinh) cho thấy ghép số thực không thêm mức xám khi nguồn đã 8 bit; đo M3 cho thấy ghép tuyến tính cả khung tốn khoảng 81 ms mỗi lớp ở 1080p (+70% khung). **Đề xuất:** thay "ghép tuyến tính 16 bit toàn khung" bằng "độ chính xác cao ở lớp tạo chuyển màu và dithering ở lần làm tròn cuối, kèm lint banding"; ghép tuyến tính cả khung chỉ khi gọi `--linear`. Đây là thu hẹp phạm vi đã duyệt (Tier C).
+Đo M1 (chuỗi giả lập, chưa phải chuyển màu `vidkit` sinh) cho thấy ghép số thực không thêm mức xám khi nguồn đã 8 bit; đo M3 cho thấy ghép tuyến tính cả khung tốn khoảng 81 ms mỗi lớp ở 1080p (+70% khung). **Đề xuất:** thay "ghép tuyến tính 16 bit toàn khung" bằng "độ chính xác cao ở lớp tạo chuyển màu và dithering ở lần làm tròn cuối, kèm lint banding"; ghép tuyến tính cả khung chỉ khi gọi `--linear`. Đây là thu hẹp phạm vi đã duyệt (cần owner duyệt).
 
 ### 4.3 Q-049 — Giá trị đông cứng mới trong danh sách ngoại lệ `VK-49`
 13 kiểu giá trị đông cứng không có hành vi (cùng loại Q-045), mỗi kiểu thuộc module ghi bên cạnh:
@@ -315,7 +315,7 @@ Q-047, Q-048, Q-049 đã đóng (owner chọn đề xuất, SRC-543). Cả 13 ta
 
 ## 5. Hệ quả
 - Một chuỗi 13 task; J và L cuối vì chờ owner.
-- `VK-128..140` ở mức `S` đến khi từng task nâng lên `B`.
+- `VK-128..140` ở mức `S` đến khi từng task nâng lên `B` (`VK-128` đã lên `B` cùng task C).
 - Ba số đo trước làm đích chi phí; mỗi task đo lại trên mã thật và báo nếu vượt đích.
 - Quy tắc mã không đổi: không gói mới, tệp ≤400 dòng, hàm ≤40 dòng.
 

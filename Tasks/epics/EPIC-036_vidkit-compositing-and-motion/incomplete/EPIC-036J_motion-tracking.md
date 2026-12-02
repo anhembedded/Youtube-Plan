@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — theo bản ghi thiết kế của EPIC-036A.
-**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà (Q-047 đến Q-049 đã đóng, SRC-543).
+**Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🔴 — làm dựng chậm hơn đích hay đổi ảnh vàng không có lý do.
 **Size:** L — mã, test bốn mức, tài liệu.
@@ -33,7 +33,7 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 | [Bằng chứng đo EPIC-036A](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-036A_vidkit-premeasure/README.md) | M1 đến M3 | Reference | 2026-12-02 |
 
 ### 1.4 Scope
-- **In-scope:** Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `follow: track:<tên>`. Nơi đặt: `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`: `project` nạp tệp và dựng `TrackMotion` (một `LayerMotion`); không đổi `Ctx`. Test bốn mức, `VK-135` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
+- **In-scope:** Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `parent: track:<tên>`. Nơi đặt: `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`: `project` nạp tệp và dựng `TrackMotion` (một `LayerMotion`); không đổi `Ctx`. Test bốn mức, `VK-135` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
 - **Out-of-scope:** khả năng khác của epic; đổi khả năng của EPIC-035.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của D-196 và §10 quy tắc mã (khóa ý định có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`/`--compare`, lỗi có `pointer` và `fix`); dùng lại module `intent` và các khả năng của EPIC-035, không làm bản thứ hai.
 
@@ -52,7 +52,7 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** D-199 §3.8: Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `follow: track:<tên>`. Nơi đặt: `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`: `project` nạp tệp và dựng `TrackMotion` (một `LayerMotion`); không đổi `Ctx`.
+- **Locked option / approach:** D-199 §3.8: Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `parent: track:<tên>`. Nơi đặt: `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`: `project` nạp tệp và dựng `TrackMotion` (một `LayerMotion`); không đổi `Ctx`.
 - **Rationale:** D-196 năm nguyên tắc; ba phép đo trước của EPIC-036A đặt đích chi phí (D-199 §1.1).
 - **Decision / authority reference:** D-199 §3.8; SRC-542.
 
@@ -66,7 +66,7 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 | 5 | SPEC (`VK-135` từ `S` lên `B`), `test_traceability.py`, USAGE, `KEYS.md`, `use-vidkit/SKILL.md` | Cập nhật cùng commit | Tài liệu khớp mã; `check_docs.py` sạch |
 
 ### 4.3 Conditional handling and stop conditions
-- **Conditional handling:** chi phí đo trên mã thật vượt đích của D-199 §3.8 (sai số dưới 2% chiều rộng khung và cờ mất dấu; chạy một lần, dựng không tốn thêm.): tắt mặc định, ghi lý do ở Notes và `GOLDEN.md` nếu ảnh vàng đổi. Không dùng gói ngoài D-116.
+- **Conditional handling:** chi phí đo trên mã thật vượt đích của D-199 §3.8 (sai số dưới 0,5% chiều rộng khung và cờ mất dấu; chạy một lần, dựng không tốn thêm.): tắt mặc định, ghi lý do ở Notes và `GOLDEN.md` nếu ảnh vàng đổi. Không dùng gói ngoài D-116.
 - **Stop conditions:** cần gói bên thứ ba; chi phí vượt đích; ảnh vàng đổi không có lý do.
 
 ## 5. Output

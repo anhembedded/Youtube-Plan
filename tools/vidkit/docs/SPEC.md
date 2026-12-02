@@ -184,9 +184,9 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-125 | Lệnh `video-motion` báo cáo chuyển động bằng số (tốc độ px/s, đoạn đứng yên, độ dài lia, rung) hỗ trợ `--json` | D-197 §3.12 | Test: tính vận tốc/đứng yên; integration `--json` | M4 · B |
 | VK-126 | Chuyển cảnh có tên (`transition` / `join.style`) tra bảng chuyển cảnh trong gói ngách; `--info` in tại điểm nối | D-197 §3.13 | Test: tra tên gói; gợi ý `difflib` khi sai tên | M4 · B |
 | VK-127 | Component Remotion dùng chung (`remotion/src/shared/`) với khai báo props có kiểu để `SceneFileReader` kiểm trước khi dựng | D-197 §3.14 | Test: props sai kiểu có `pointer`+`fix`; integration render 1s | M4 · B |
-| VK-128 | Lớp cha và null object: `follow` cộng dồn biến đổi của lớp cha; lớp `null` không vẽ | D-199 §3.1 | Test: cộng dồn hai-ba cấp; vòng cha-con bị bắt có `pointer`+`fix`; nhãn đi theo ảnh khi máy quay lia | M4 · B |
+| VK-128 | Lớp cha và null object: `parent` cộng dồn biến đổi của lớp cha; lớp `null` không vẽ | D-199 §3.1 | Test: cộng dồn hai-ba cấp; vòng cha-con bị bắt có `pointer`+`fix`; nhãn đi theo ảnh khi máy quay lia | M4 · B |
 | VK-129 | Adjustment layer: `adjust` áp `look` cho kết quả các lớp bên dưới trong khoảng của nó | D-199 §3.2 | Test: chỉ ảnh hưởng lớp bên dưới; `--compare` có/không | M4 · S |
-| VK-130 | Đường cong easing tùy ý có tên và `bezier`; `video-motion` báo đỉnh tốc độ | D-199 §3.3 | Test: hai đầu bằng 0 và 1; `bezier` khớp bảng chuẩn; tên sai có gợi ý `difflib` | M4 · S |
+| VK-130 | Đường cong easing tùy ý có tên và `bezier`; `video-motion` báo đỉnh tốc độ | D-199 §3.3 | Test: hai đầu bằng 0 và 1; `bezier` khớp bảng chuẩn; tên sai có gợi ý `difflib` | M4 · B |
 | VK-131 | Trim path và write-on cho mọi lớp hình vẽ | D-199 §3.4 | Test: độ dài cắt đúng; trim 0..1 giống ảnh vàng | M4 · S |
 | VK-132 | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (glow, film-grain, vignette, light-sweep, chromatic-offset) | D-199 §3.5 | Test: mỗi hiệu ứng có ảnh vàng; hạt giống cố định; hợp đồng `Layer` (VK-47) | M4 · S |
 | VK-133 | Particle có hạt giống cố định, trần số hạt có lint | D-199 §3.6 | Test: cùng hạt giống cùng ảnh; trần hạt bị lint bắt | M4 · S |

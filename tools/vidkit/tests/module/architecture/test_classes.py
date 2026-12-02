@@ -30,6 +30,7 @@ DATA_ALLOWLIST = {
     "project.LayerOrigin": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)", "project.LayerInfo": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)", "project.FrameInfo": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)",
     "project.RunEstimate": "immutable value with two pure conversions (to_dict, line), no behaviour that could vary (EPIC-034I, VK-112; owner Q-045, SRC-532)",
     "project.DoctorOptions": "immutable value (EPIC-034C, VK-111; owner Q-045, SRC-532)",
+    "scene.AdjustSpec": "immutable value with one pure description (EPIC-036D, VK-129; owner Q-049, SRC-543)",
     "scene.ParentLink": "immutable value (EPIC-036C, VK-128; owner Q-049, SRC-543)",
     "intent.PictureMeta": "immutable value (EPIC-035D, VK-113; owner SRC-535)",
     "intent.IntentPack": "immutable value (EPIC-035D, VK-113; owner SRC-535)",

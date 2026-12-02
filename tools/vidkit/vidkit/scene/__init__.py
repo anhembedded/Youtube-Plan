@@ -5,6 +5,7 @@ from .contracts.parent_registry import ParentRegistry
 from .contracts.scene import Scene
 from .contracts.scheduler import Scheduler
 from .contracts.transition import Transition
+from .impl.adjustment_layer import AdjustmentLayer
 from .impl.animated_layer import AnimatedLayer
 from .impl.crossfade import Crossfade
 from .impl.dissolve_layer import DissolveLayer
@@ -17,10 +18,11 @@ from .impl.parented_motion import ParentedMotion, StandardParentRegistry
 from .impl.schedulers import CumulativeBoundary, PerSceneRounding
 from .impl.scene_slice import SceneSlice
 from .impl.sequential_scene import SequentialScene
+from .models.adjust_spec import AdjustSpec
 from .models.errors import SceneError
 from .models.layer_kind import LayerKind
 from .models.parent_link import ParentLink
 from .models.slots import Join, PlacedLayer, Slot
 
-__all__ = ["AnimatedLayer", "Crossfade", "CumulativeBoundary", "DissolveLayer", "FnLayer", "Join", "KeyframeLayerMotion", "Layer", "LayerKind", "LayerMotion", "LayeredScene", "MaskedLayer", "NullLayer", "ParentLink", "ParentRegistry", "ParentedMotion", "PerSceneRounding", "PlacedLayer", "StandardParentRegistry",
+__all__ = ["AdjustSpec", "AdjustmentLayer", "AnimatedLayer", "Crossfade", "CumulativeBoundary", "DissolveLayer", "FnLayer", "Join", "KeyframeLayerMotion", "Layer", "LayerKind", "LayerMotion", "LayeredScene", "MaskedLayer", "NullLayer", "ParentLink", "ParentRegistry", "ParentedMotion", "PerSceneRounding", "PlacedLayer", "StandardParentRegistry",
            "Scene", "SceneError", "SceneSlice", "Scheduler", "SequentialScene", "Slot", "Transition", "named_motion_keys"]

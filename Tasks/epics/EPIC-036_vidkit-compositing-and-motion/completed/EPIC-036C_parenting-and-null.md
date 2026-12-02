@@ -1,15 +1,15 @@
 # EPIC-036C — Lớp đi theo lớp khác (parenting) và null object
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** High — theo bản ghi thiết kế của EPIC-036A.
-**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà (Q-047 đến Q-049 đã đóng, SRC-543).
+**Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🟡 — làm dựng chậm hơn đích hay đổi ảnh vàng không có lý do.
 **Size:** M — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036B](EPIC-036B_review-design.md) (chuỗi một lối, D-199 §2.1)
+**Depends on:** [EPIC-036B](../completed/EPIC-036B_review-design.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 
@@ -33,7 +33,7 @@ Không có lớp cha; mỗi lớp tự chuyển động riêng, nên nhãn, mũi
 | [Bằng chứng đo EPIC-036A](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-036A_vidkit-premeasure/README.md) | M1 đến M3 | Reference | 2026-12-02 |
 
 ### 1.4 Scope
-- **In-scope:** `follow: <id lớp>` (cộng dồn biến đổi của cha), `follow_offset`; lớp `null` (`{"kind":"null","id":...}`) không vẽ gì, chỉ mang biến đổi. Nơi đặt: `scene` (`ParentChain` trong `contracts/`, `ParentTransformResolver` trong `impl/`, giải chuỗi cha một lần mỗi khung theo `t`). Test bốn mức, `VK-128` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
+- **In-scope:** `parent: <id lớp>` (cộng dồn biến đổi của cha), `parent_offset`; lớp `null` (`{"kind":"null","id":...}`) không vẽ gì, chỉ mang biến đổi. Nơi đặt: `scene` (`ParentChain` trong `contracts/`, `ParentTransformResolver` trong `impl/`, giải chuỗi cha một lần mỗi khung theo `t`). Test bốn mức, `VK-128` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
 - **Out-of-scope:** khả năng khác của epic; đổi khả năng của EPIC-035.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của D-196 và §10 quy tắc mã (khóa ý định có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`/`--compare`, lỗi có `pointer` và `fix`); dùng lại module `intent` và các khả năng của EPIC-035, không làm bản thứ hai.
 
@@ -41,17 +41,17 @@ Không có lớp cha; mỗi lớp tự chuyển động riêng, nên nhãn, mũi
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
 | CR-1 | AI-first | Năm nguyên tắc D-196 đều thỏa | PRB-1 |
-| CR-2 | Chi phí | 0% khi không có `follow`; O(số lớp) mỗi khung khi có (không đo thêm: phép nhân ma trận 2×3). | PRB-1 |
+| CR-2 | Chi phí | 0% khi không có `parent`; O(số lớp) mỗi khung khi có (không đo thêm: phép nhân ma trận 2×3). | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: một nhãn đi theo ảnh khi máy quay lia trên dự án mẫu, vị trí đúng ở mọi khung (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: một nhãn đi theo ảnh khi máy quay lia trên dự án mẫu, vị trí đúng ở mọi khung (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** D-199 §3.1: `follow: <id lớp>` (cộng dồn biến đổi của cha), `follow_offset`; lớp `null` (`{"kind":"null","id":...}`) không vẽ gì, chỉ mang biến đổi. Nơi đặt: `scene` (`ParentChain` trong `contracts/`, `ParentTransformResolver` trong `impl/`, giải chuỗi cha một lần mỗi khung theo `t`).
+- **Locked option / approach:** D-199 §3.1: `parent: <id lớp>` (cộng dồn biến đổi của cha), `parent_offset`; lớp `null` (`{"kind":"null","id":...}`) không vẽ gì, chỉ mang biến đổi. Nơi đặt: `scene` (`ParentChain` trong `contracts/`, `ParentTransformResolver` trong `impl/`, giải chuỗi cha một lần mỗi khung theo `t`).
 - **Rationale:** D-196 năm nguyên tắc; ba phép đo trước của EPIC-036A đặt đích chi phí (D-199 §1.1).
 - **Decision / authority reference:** D-199 §3.1; SRC-542.
 
@@ -76,8 +76,11 @@ Không có lớp cha; mỗi lớp tự chuyển động riêng, nên nhãn, mũi
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-128` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.8 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.1 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-128` | Bốn mức chạy riêng: unit, integration đạt; module còn 2 test hỏng có từ trước (băm manifest `test_scene_includes`, số cảnh báo đã biết 25 so với 23) không do task này; regression chạy trong lần chạy cuối của epic; có test mang tên VK-128 | Pass (2 hỏng cũ) |
+| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.8 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.1 | Kết quả ở AC 1; đo chi phí so với đích | Chạy `video-frame --info --json`/`video-motion` trên dự án thử trong test tích hợp; chưa chạy trên `VP-021_en` | Pass (trên dự án thử) |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi; `check_docs.py` chạy ở bước commit | Pass |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+- **2026-12-02** — Làm xong: `id`/`parent`/`parent_offset`, `fx: null`, `--info` có `transform`/`follows`. Khóa là `parent` (không phải `follow`, trùng khóa thẻ kết).

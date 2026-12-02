@@ -118,10 +118,10 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `enter` | `string` | — | Kiểu vào có tên cho lớp (`rise`, `fade`, `pop`, `slide_left`, `slide_right`). |
 | `exit` | `string` | — | Kiểu ra có tên cho lớp (`fade`, `sink`). |
 | `emphasis` | `any` | — | Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`. |
-| `keys` | `list` | — | Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate}]`. |
-| `id` | `string` | — | Tên của lớp trong cảnh để lớp khác đi theo (`follow`); mỗi tên dùng một lần. |
-| `follow` | `string` | — | Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha. |
-| `follow_offset` | `any` | — | Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha. |
+| `keys` | `list` | — | Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`). |
+| `id` | `string` | — | Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần. |
+| `parent` | `string` | — | Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha. |
+| `parent_offset` | `any` | — | Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha. |
 | `mask` | `object` | — | Mặt nạ theo chủ thể `{"subject": ..., "feather": ...}` hoặc hộp `box`. |
 | `blend` | `string` | — | Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
@@ -490,3 +490,21 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `y` | `number` | — | Tọa độ dọc của tiêu đề. |
 | `size` | `integer` | — | Cỡ chữ tiêu đề. |
 | `edge` | `number` | — | Thời gian mờ vào/ra (giây). |
+
+## Hiệu ứng `adjust`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `look` | `string` | — | Tên tông màu trong `pack.looks` (thay bằng các số bên dưới khi đọc cảnh). |
+| `brightness` | `number` | — | Độ sáng của mọi lớp bên dưới (1 = giữ nguyên). |
+| `contrast` | `number` | — | Độ tương phản (1 = giữ nguyên). |
+| `saturation` | `number` | — | Độ bão hòa màu (1 = giữ nguyên, 0 = trắng đen). |
+| `blur` | `number` | — | Bán kính làm mờ, pixel. |
+| `tint` | `any` | — | Màu phủ `[r, g, b]`. |
+| `tint_amount` | `number` | — | Mức phủ màu từ 0 đến 1. |
+| `strength` | `number` | — | Mức áp chung từ 0 đến 1 (1 = đủ). |
+
+## Hiệu ứng `null`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|

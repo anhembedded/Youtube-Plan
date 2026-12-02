@@ -31,7 +31,7 @@ class TestVk128ParentingIntegration(unittest.TestCase):
     def test_vk128_child_box_moves_with_its_parent(self):
         """VK-128: a label that follows the photo moves by the photo's displacement at every frame."""
         with tempfile.TemporaryDirectory() as tmp:
-            root = write_project(Path(tmp) / "VP-999_p", _scenes([MOVING, {"fx": "FX-01", "picture": "VA-01", "follow": "photo", "follow_offset": [0, 0]}]))
+            root = write_project(Path(tmp) / "VP-999_p", _scenes([MOVING, {"fx": "FX-01", "picture": "VA-01", "parent": "photo", "parent_offset": [0, 0]}]))
             _, early = _frame(root, 0.0)
             _, late = _frame(root, 0.8)
             parent_dx = late["frames"][0]["layers"][0]["transform"][0] - early["frames"][0]["layers"][0]["transform"][0]
@@ -44,16 +44,16 @@ class TestVk128ParentingIntegration(unittest.TestCase):
         """VK-128: a `null` layer draws nothing and moves the layer that follows it."""
         with tempfile.TemporaryDirectory() as tmp:
             null = {"fx": "null", "id": "rig", "keys": [{"t": 0.0, "x": 0.0, "y": 0.0}, {"t": 0.9, "x": 0.0, "y": 80.0}]}
-            root = write_project(Path(tmp) / "VP-999_n", _scenes([null, {"fx": "FX-01", "picture": "VA-01", "follow": "rig"}]))
+            root = write_project(Path(tmp) / "VP-999_n", _scenes([null, {"fx": "FX-01", "picture": "VA-01", "parent": "rig"}]))
             _, early = _frame(root, 0.0)
             _, late = _frame(root, 0.8)
             child = lambda env: env["frames"][0]["layers"][1]["transform"][1]
             self.assertGreater(child(late) - child(early), 40.0)
 
     def test_vk128_follow_to_a_missing_parent_fails_with_pointer_and_fix(self):
-        """VK-128: `follow` that names no earlier layer stops the build with a pointer and a fix."""
+        """VK-128: `parent` that names no earlier layer stops the build with a pointer and a fix."""
         with tempfile.TemporaryDirectory() as tmp:
-            root = write_project(Path(tmp) / "VP-999_e", _scenes([{"fx": "FX-01", "picture": "VA-01", "follow": "ghost"}]))
+            root = write_project(Path(tmp) / "VP-999_e", _scenes([{"fx": "FX-01", "picture": "VA-01", "parent": "ghost"}]))
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf):
                 code = main(["video-frame", str(root), "--repo", str(REPO), "--at", "0.2", "--info", "--no-image", "--json"])

@@ -10,7 +10,7 @@ from vidkit.fx import (AnchoredShapeLayer, AnimatedTextLayer, ArtilleryFlash, Ce
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.core import PillowBlender, PillowFrameBlender, SmoothStep, Span, TextStyle
 from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch, TimedLayer
-from vidkit.scene import AnimatedLayer, Crossfade, DissolveLayer, FnLayer, KeyframeLayerMotion, Layer, MaskedLayer, named_motion_keys
+from vidkit.scene import AnimatedLayer, Crossfade, DissolveLayer, FnLayer, KeyframeLayerMotion, Layer, MaskedLayer, NullLayer, AdjustSpec, AdjustmentLayer, named_motion_keys
 
 SPAN = (0.0, 3.0)
 PIC = make_picture()
@@ -48,6 +48,8 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            AnimatedTextLayer: lambda: AnimatedTextLayer("Hello world", Span(*SPAN), (20, 20), TextStyle((255, 255, 255))),
            AnchoredShapeLayer: lambda: AnchoredShapeLayer(CAMERA, BOX, Span(*SPAN), shape="circle", label="Target"),
            ParallaxLayer: lambda: ParallaxLayer(((PIC, 0.2), (PIC, 1.0)), Span(*SPAN), "The Met"),
+           NullLayer: lambda: NullLayer(Span(*SPAN)),
+           AdjustmentLayer: lambda: AdjustmentLayer(Span(*SPAN), AdjustSpec(brightness=0.8, blur=1.0)),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 
 
