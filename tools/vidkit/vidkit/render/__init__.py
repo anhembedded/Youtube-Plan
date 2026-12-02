@@ -2,6 +2,7 @@
 from .contracts.benchmark_runner import BenchmarkRunner
 from .contracts.colour_grader import ColourGrader
 from .contracts.encoder import Encoder
+from .contracts.footage_filter import FootageFilter
 from .contracts.layer_profiler import LayerProfiler
 from .contracts.motion_blur import MotionBlurPolicy
 from .contracts.picture_sharer import PictureSharer
@@ -25,6 +26,7 @@ __all__ = [
     "ColourGrader",
     "DefaultMotionBlurPolicy",
     "Encoder",
+    "FootageFilter",
     "FrameSceneRenderer",
     "LayerProfiler",
     "MemoryLayerProfiler",

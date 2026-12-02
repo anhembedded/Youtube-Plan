@@ -7,7 +7,9 @@ from .impl.fallback_probe import FallbackProbe
 from .impl.probing_encoder_chooser import ProbingEncoderChooser
 from .impl.ffmpeg_audio import FfmpegAudioDecoder, FfmpegLevelMeter, FfmpegPauseDetector, FfmpegTrackCutter
 from .impl.ffmpeg_command_builder import FfmpegCommandBuilder
+from .impl.ffmpeg_ducker import FfmpegDucker
 from .impl.ffmpeg_encoder import FfmpegEncoder
+from .impl.ffmpeg_footage_filter import FfmpegFootageFilter
 from .impl.ffmpeg_footage_source import FfmpegFootageSource, SequenceFootageClip
 from .impl.lazy_motion_clip import LazyMotionFootageClip
 from .impl.motion_cache import ContentAddressedMotionCache
@@ -24,4 +26,4 @@ from .models.errors import MediaError, ToolNotFound
 from .models.profile import EncodeProfile
 
 __all__ = ["FfmpegSubtitleExtractor", "CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "FfmpegSoundMixer", "FfprobeProbe", "FallbackMotionCache", "GL_BACKENDS", "MediaError",
-           "LazyMotionFootageClip", "RemotionMotionRenderer", "SequenceFootageClip", "ToolNotFound", "FfmpegGrader"]
+           "LazyMotionFootageClip", "RemotionMotionRenderer", "SequenceFootageClip", "ToolNotFound", "FfmpegGrader", "FfmpegDucker", "FfmpegFootageFilter"]

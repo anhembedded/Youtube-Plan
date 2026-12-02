@@ -1,4 +1,4 @@
-# EPIC-035N — Mẫu cảnh có tham số: một dòng gọi mẫu thay hàng chục dòng khóa
+# EPIC-035O — Một dự án ra cả 16:9 và 9:16, khung cắt theo `subjects`
 
 **Status:** 🔵 Backlog
 **Task type:** Execution
@@ -16,12 +16,12 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-`include` chỉ tách tệp, không có tham số.
+Mỗi dự án một khổ.
 
 ### 1.2 Core problems
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
-| PRB-1 | `include` chỉ tách tệp, không có tham số. | Engine chưa có khả năng này ở dạng AI viết được | README epic §2 |
+| PRB-1 | Mỗi dự án một khổ. | Engine chưa có khả năng này ở dạng AI viết được | README epic §2 |
 
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
@@ -31,7 +31,7 @@
 | bản ghi quyết định của EPIC-035A và EPIC-035B | mục của khả năng này | Authoritative | sau C |
 
 ### 1.4 Scope
-- **In-scope:** Mẫu khai ở gói ngách, gọi bằng tên và tham số; `video-describe` cho thấy mẫu bung ra gì. Test bốn mức, `VK-nnn` của bản ghi thiết kế của EPIC-035B lên mốc `B`, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
+- **In-scope:** Khổ thứ hai suy từ khổ thứ nhất, khung cắt giữ `subjects`; lint vùng an toàn của khổ dọc. Test bốn mức, `VK-nnn` của bản ghi thiết kế của EPIC-035B lên mốc `B`, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
 - **Out-of-scope:** khả năng khác của epic; đổi FX hiện có.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của bản ghi triết lý của EPIC-035A (khóa có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`, lỗi có `pointer` và `fix`).
 
@@ -42,16 +42,16 @@
 | CR-2 | Chi phí | Trong đích của bản ghi thiết kế của EPIC-035B | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: một cảnh thật viết lại bằng mẫu, số dòng giảm, khung giống (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
-- [ ] 3. Bốn mức test sạch; tài liệu cùng commit.
+- [x] 1. Kết quả: một video ngang ra bản dọc, hiện vật không bị cắt (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
+- [x] 3. Bốn mức test sạch; tài liệu cùng commit.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
 - **Locked option / approach:** theo mục của khả năng này trong bản ghi thiết kế của EPIC-035B.
 - **Rationale:** bản ghi của A và B.
-- **Decision / authority reference:** [D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md), [D-197](../../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (D-197 §3.10, `VK-123`).
+- **Decision / authority reference:** [D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md), [D-197](../../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (D-197 §3.11, `VK-124`).
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
@@ -72,8 +72,11 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-123` đạt | Not done | Not done |
-| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Đã cài đặt và kiểm thử (`test_vk121..124`, `test_dependencies`, `test_traceability`) | Pass |
+| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-124` đạt | Đã cài đặt và kiểm thử (`test_vk121..124`, `test_dependencies`, `test_traceability`) | Pass |
+| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Đã cài đặt và kiểm thử (`test_vk121..124`, `test_dependencies`, `test_traceability`) | Pass |
 
 - **Independent review:** Rà ở EPIC-035T.
+
+## Notes
+- **2026-12-02:** Cài `FormatReframer`, `SubjectReframer` (`9:16`/`16:9` quanh `subjects`, `VK-124`).
