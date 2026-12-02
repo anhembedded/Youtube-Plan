@@ -346,6 +346,9 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `rect` | `box` | — | Hộp đặt clip góc nhỏ (ưu tiên hơn `box`). |
 | `border` | `bool` | `True` | Vẽ viền quanh clip góc nhỏ. |
 | `transparent` | `bool` | `False` | Ghép kênh alpha thẳng RGBA lên lớp dưới. |
+| `freeze` | `number` | — | Giữ nguyên một khung từ giây này của lớp trở đi (VK-134). |
+| `reverse` | `bool` | — | Chạy ngược đoạn clip đã mở (VK-134). |
+| `time_map` | `list` | — | Neo thời gian `[[giây của lớp, giây của clip], ...]`, tăng dần (VK-134). |
 | `map` | `object` | — | Khai báo lớp và địa danh bản đồ cho chính sách ngách. |
 
 ## Hiệu ứng `FX-18`

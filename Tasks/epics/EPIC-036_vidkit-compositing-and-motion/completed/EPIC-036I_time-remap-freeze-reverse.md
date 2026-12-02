@@ -1,6 +1,6 @@
 # EPIC-036I — Time remap, freeze frame, reverse cho footage, neo vào mốc lời
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -44,9 +44,9 @@ Footage chỉ có một tốc độ (EPIC-035 thêm đổi tốc độ theo đo�
 | CR-2 | Chi phí | `speed`/`freeze`: 0% (lọc `ffmpeg`); `reverse` đệm khung vào bộ nhớ nên giới hạn đoạn (đích: tối đa 10 s, A chỉ đề xuất, task I đo lại). | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: một clip đứng hình đúng ở từ được nhắc rồi chạy tiếp (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: một clip đứng hình đúng ở từ được nhắc rồi chạy tiếp (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@ Footage chỉ có một tốc độ (EPIC-035 thêm đổi tốc độ theo đo�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-134` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.7 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-134` | Bốn mức test đạt (check_docs chạy unit, module, integration, regression); test mang tên VK-134 ở unit, module, integration (clip thật đỏ-xanh lá-xanh dương dựng bằng ffmpeg) | Pass |
+| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.7 | Kết quả ở AC 1; đo chi phí so với đích | `video-frame --info --json` trên dự án thử có clip thật: `detail` ghi `freeze at 0.5s ... clip 0.50s`, `reverse ... clip 2.50s`, `time_map ... clip 0.50s`; chưa chạy trên `VP-021_en` (không có footage ở đó) | Pass (dự án thử) |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi (không dùng khóa mới thì `index` tính y như cũ); chi phí 0% vì chỉ đổi chỉ số khung | Pass |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+- **2026-12-02** — Làm xong `freeze`, `reverse`, `time_map` ở FX-17. Lệch so với D-199 §3.7: (1) toàn bộ phép tính thời gian nằm ở `fx` (`TimeRemapper`), không sửa `media`/`ffmpeg_footage_filter` vì đoạn clip đã được tách khung theo `from` và độ dài cần, nên chạy ngược chỉ đổi chỉ số khung (không `setpts`/`reverse` của ffmpeg); (2) chưa có trần 10 s cho đoạn chạy ngược và chưa có lint 'kéo vượt độ dài nguồn' riêng, lỗi sẵn có `the clip has only ...` vẫn bắt trường hợp đó; (3) âm thanh của clip không đi cùng (footage trong vidkit không phát tiếng). `FootageFactory` tách ra tệp riêng vì `layer_factories.py` chạm trần 400 dòng.

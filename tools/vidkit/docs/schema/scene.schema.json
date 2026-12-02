@@ -3394,6 +3394,26 @@
                   ],
                   "description": "Điểm trọng tâm `[x, y]` khi cắt khung."
                 },
+                "freeze": {
+                  "anyOf": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "Giữ nguyên một khung từ giây này của lớp trở đi (VK-134)."
+                },
                 "from": {
                   "anyOf": [
                     {
@@ -3524,6 +3544,26 @@
                   ],
                   "description": "Hộp đặt clip góc nhỏ (ưu tiên hơn `box`)."
                 },
+                "reverse": {
+                  "anyOf": [
+                    {
+                      "type": "boolean"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "Chạy ngược đoạn clip đã mở (VK-134)."
+                },
                 "seed": {
                   "anyOf": [
                     {
@@ -3565,6 +3605,26 @@
                   ],
                   "default": 1.0,
                   "description": "Tốc độ phát clip."
+                },
+                "time_map": {
+                  "anyOf": [
+                    {
+                      "type": "array"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "Neo thời gian `[[giây của lớp, giây của clip], ...]`, tăng dần (VK-134)."
                 },
                 "transparent": {
                   "anyOf": [

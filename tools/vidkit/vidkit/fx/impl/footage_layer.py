@@ -9,6 +9,7 @@ from vidkit.core import Affine, Canvas, Crop, Ctx, FootageClip, ImagePatch, Imag
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
+from ..contracts.time_remapper import TimeRemapper
 from .surface_texture import apply_grain, grain_tile, vignette_mask
 
 __all__ = ["FootageLayer"]
@@ -32,7 +33,7 @@ class FootageLayer(Overlay):
 
     def __init__(self, clip: FootageClip, sampler: ImageSampler, source: str, span: Span | tuple[float, float], speed: float = 1.0, fit: str = "cover",
                  focus: tuple[float, float] = (0.5, 0.5), push: float = 0.0, grain: float = 0.0, vignette: float = 0.0, fade: tuple[float, float] = (0.0, 0.0), seed: int = 0,
-                 rect: tuple[float, float, float, float] | None = None, border: bool = True, transparent: bool = False) -> None:
+                 rect: tuple[float, float, float, float] | None = None, border: bool = True, transparent: bool = False, remap: TimeRemapper | None = None) -> None:
         if span[1] <= span[0]:
             raise VidkitError(f"FX-17 needs a span that ends after it starts, got {span}", fix="write `span` as [from, to] with to after from")
         if speed <= 0 or fit not in FITS or not all(0.0 <= v <= 1.0 for v in (*focus, grain, vignette)) or min(fade) < 0 or sum(fade) > span[1] - span[0]:
@@ -45,6 +46,7 @@ class FootageLayer(Overlay):
         self._clip, self._sampler, self._source, self._span, self._speed, self._fit = clip, sampler, source, Span.from_value(span), speed, fit
         self._focus, self._push, self._grain, self._vignette, self._fade = focus, push, grain, vignette, fade
         self._rect, self._border, self._transparent = rect, border, bool(transparent)
+        self._remap = remap
         self._tile = grain_tile(grain, seed) if grain > 0 else None
         self._vignette_cache: OrderedDict = OrderedDict()
 
@@ -79,7 +81,15 @@ class FootageLayer(Overlay):
 
     def index(self, t: float) -> int:
         """The clip frame shown at scene time `t`."""
-        return max(0, min(self._clip.frames - 1, int((t - self._span[0]) * self._speed * self._clip.fps + 1e-6)))
+        local = t - self._span[0]
+        source = self._remap.source_time(local) if self._remap is not None else local * self._speed
+        return max(0, min(self._clip.frames - 1, int(source * self._clip.fps + 1e-6)))
+
+    def detail_at(self, t: float) -> str | None:
+        """For `--info`: the time map and the clip second and frame shown at `t` (VK-134); `None` when the layer only plays at its speed."""
+        if self._remap is None:
+            return None
+        return f"{self._remap.describe()}; clip {self._remap.source_time(t - self._span[0]):.2f}s frame {self.index(t)}"
 
     def _crop(self, size: tuple[int, int], frame: tuple[int, int], t: float) -> Crop:
         (w, h), (iw, ih) = size, frame

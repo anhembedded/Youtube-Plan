@@ -27,6 +27,7 @@ FACTORY_FX = {
     "TimelineFactory": ("FX-15",),
     "GridFactory": ("FX-16",),
     "FootageFactory": ("FX-17",),
+    "remapper_of": ("FX-17",),
     "TrackFactory": ("FX-18",),
     "SourceTagFactory": ("FX-19",),
     "DatelineFactory": ("FX-20",),
@@ -90,7 +91,7 @@ def _keys_in_node(node: ast.AST) -> set[str]:
 
 def _collect_factory_reads() -> dict[str, set[str]]:
     by_fx: dict[str, set[str]] = {fx: set() for fx, _ in FX_KEYS}
-    for fname in ("layer_factories.py", "card_factory.py", "gap_factories.py", "plate_options.py", "caption_factories.py", "adjust_factory.py", "effect_factory.py", "particles_factory.py"):
+    for fname in ("layer_factories.py", "card_factory.py", "gap_factories.py", "plate_options.py", "caption_factories.py", "adjust_factory.py", "effect_factory.py", "particles_factory.py", "footage_factory.py", "footage_remap.py"):
         tree = ast.parse((IMPL / fname).read_text(encoding="utf-8"))
         for node in tree.body:
             if isinstance(node, (ast.ClassDef, ast.FunctionDef)) and node.name in FACTORY_FX:
