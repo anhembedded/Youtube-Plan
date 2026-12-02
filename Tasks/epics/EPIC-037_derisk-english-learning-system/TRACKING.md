@@ -40,6 +40,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-02 | `Character Bible` | Lưu `ZODIAC UNIVERSE — Character Bible v0.1` (`6` nhân vật chính `Gemma, Cap, Rio, Leo, Archer, Sage`, *The Corner Café*, `15` cặp chemistry, Visual Canon không skeletal animation) tại `Research/Zodiac-Universe_Character-Bible.md`; chưa mở sản xuất. |
 | 2026-12-02 | `ZUP-01` | Lưu ý tưởng vũ trụ `12` nhân vật cung hoàng đạo & mỹ thuật *Zodiac Urban Pop* (`Season 1`: `Gemma, Cap, Rio, Leo`; `pose swapping / freeze-frame / impact frame`) vào `Research/Character-Universe_Zodiac-Urban-Pop_ZUP01.md` (chưa chốt sản xuất). |
 | 2026-12-02 | `M-01 v0.2` | Revise mẫu `M-01` thành mini-story *Jessica's Unlucky Day* (4 Act *running gag* + 1 cảnh *Transfer* ngoài), thêm `Intention → Consequence → Reaction`, tách `Watch & Discover` / `Listen & Answer` / `Story Episode` (`SL-04 v0.4`), cập nhật `QA-1..QA-10` và sửa *Linguistic QA*; chờ hồ sơ `4` nhân vật từ owner, chưa mở sản xuất. |
 | 2026-12-02 | `M-01` | Soạn xong mẫu `1` cảnh *Show, Don't Explain* (`Sample_Show-Dont-Explain_I-Didnt-Mean-To.md`, `~75–85s`, `11` lượt thoại ElevenLabs `Jessica` + `Mark`, `0` lời dẫn Việt, `0` nhân vật trẻ em); giữ khóa sản xuất chờ owner test nghe & chốt bước tiếp. |

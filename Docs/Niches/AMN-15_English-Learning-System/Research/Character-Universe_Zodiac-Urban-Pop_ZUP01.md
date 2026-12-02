@@ -1,7 +1,7 @@
 # Ý tưởng Vũ trụ Nhân vật & Mỹ thuật — *Zodiac Urban Pop* (`ZUP-01`) (`AMN-15`)
 
-**Trạng thái:** Ý tưởng lưu trữ trong `Research/` (**chưa duyệt sản xuất, chưa thay quy chuẩn `Channel/`**; owner yêu cầu lưu lại ngày `2026-12-02` để làm nguồn tham chiếu khi mở rộng tầm nhìn Level 3 *Character World*).
-**Liên quan:** [Niche.md](../Niche.md) · [SL-04 v0.4](Series-28-Day-Evaluation.md#2a-phân-biệt-3-hình-thức-thực-hành--4-kiểu-kiểm-tra-không-ép-1-video-làm-mọi-việc) · [Sample M-01 v0.2](Sample_Show-Dont-Explain_I-Didnt-Mean-To.md)
+**Trạng thái:** Ý tưởng lưu trữ trong `Research/` (**chưa duyệt sản xuất, chưa thay quy chuẩn `Channel/`**; owner yêu cầu lưu lại ngày `2026-12-02` và đã phát triển tiếp thành bộ `6` nhân vật chính tại [Zodiac-Universe_Character-Bible.md](Zodiac-Universe_Character-Bible.md)).
+**Liên quan:** [Character Bible (6 nhân vật chính)](Zodiac-Universe_Character-Bible.md) · [Niche.md](../Niche.md) · [SL-04 v0.4](Series-28-Day-Evaluation.md#2a-phân-biệt-3-hình-thức-thực-hành--4-kiểu-kiểm-tra-không-ép-1-video-làm-mọi-việc) · [Sample M-01 v0.2](Sample_Show-Dont-Explain_I-Didnt-Mean-To.md)
 
 > **Lưu ý định vị:** Các cung hoàng đạo chỉ được dùng như nguyên mẫu sáng tạo nhân vật hư cấu (*fictional archetypes*), **không** dùng làm cơ sở khoa học phân loại tính cách và không bắt buộc nội dung video phải giảng giải về cung hoàng đạo. Toàn bộ minh họa tham khảo mỹ thuật chỉ phục vụ nghiên cứu ngôn ngữ thị giác, tuyệt đối không sao chép thiết kế của bất kỳ thương hiệu nào (`C1`).
 
