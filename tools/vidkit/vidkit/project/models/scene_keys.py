@@ -142,6 +142,13 @@ FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("effects", "list", "Hiệu ứng ánh sáng theo thứ tự: tên (`glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`) hoặc `{name, ...số}`."),
         KeySpec("strength", "number", "Mức trộn kết quả với ảnh gốc từ 0 đến 1 (1 = đủ).", converted=True),
     )),
+    ("particles", (
+        KeySpec("preset", "string", "Loại hạt: `dust`, `embers`, `snow`, `rain` hoặc tên trong `pack.particle_presets`."),
+        KeySpec("count", "integer", "Số hạt (0 đến 500; bản xem trước tối đa 100); mặc định theo loại hạt.", converted=True),
+        KeySpec("seed", "integer", "Hạt giống: cùng hạt giống thì cùng hình.", default=0, converted=True),
+        KeySpec("region", "any", "Vùng rắc hạt `[x0, y0, x1, y1]` theo phần khung (0 đến 1); mặc định cả khung."),
+        KeySpec("preset_def", "any", "Do trình đọc điền từ `pack.particle_presets`; không tự viết."),
+    )),
 )
 
 FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH + FX_KEYS_MOTION

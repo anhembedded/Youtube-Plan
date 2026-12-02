@@ -70,6 +70,15 @@ def resolve_looks(scenes: object, looks: object, file: str, diags: list[Diagnost
                 layer.setdefault(k, v)
 
 
+def resolve_particle_presets(scenes: object, presets: object) -> None:
+    """Copy the numbers of `pack.particle_presets[name]` onto a `particles` layer as `preset_def` (VK-133); a name the pack lacks is left for the built-in table."""
+    table = presets if isinstance(presets, dict) else {}
+    for sc in scenes if isinstance(scenes, list) else ():
+        for layer in sc.get("layers", []) if isinstance(sc, dict) and isinstance(sc.get("layers"), list) else []:
+            if isinstance(layer, dict) and layer.get("fx") == "particles" and isinstance(table.get(layer.get("preset")), dict):
+                layer.setdefault("preset_def", table[layer["preset"]])
+
+
 def _registry_with_subjects(data: dict) -> dict:
     """Return the raw registry with the top-level `subjects` boxes merged into its pictures."""
     reg_raw = dict(data.get("registry", {})) if isinstance(data.get("registry"), dict) else {}
@@ -88,6 +97,7 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
     pack_raw = data.get("pack", {}) if isinstance(data.get("pack"), dict) else {}
     resolve_looks(raw_scenes, pack_raw.get("looks", {}), file, diags)
     resolve_easings(raw_scenes, pack_raw.get("easings", {}))
+    resolve_particle_presets(raw_scenes, pack_raw.get("particle_presets", {}))
     if not isinstance(raw_scenes, list) or not any(isinstance(s, dict) and "shots" in s for s in raw_scenes):
         return raw_scenes, {}
     pack = parse_intent_pack(data.get("pack", {}) if isinstance(data.get("pack"), dict) else {})

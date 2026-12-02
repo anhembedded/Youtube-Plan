@@ -9,7 +9,7 @@
 **Size:** M — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036H](EPIC-036H_particles.md) (chuỗi một lối, D-199 §2.1)
+**Depends on:** [EPIC-036H](../completed/EPIC-036H_particles.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 

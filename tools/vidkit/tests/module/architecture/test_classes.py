@@ -30,6 +30,7 @@ DATA_ALLOWLIST = {
     "project.LayerOrigin": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)", "project.LayerInfo": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)", "project.FrameInfo": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)",
     "project.RunEstimate": "immutable value with two pure conversions (to_dict, line), no behaviour that could vary (EPIC-034I, VK-112; owner Q-045, SRC-532)",
     "project.DoctorOptions": "immutable value (EPIC-034C, VK-111; owner Q-045, SRC-532)",
+    "fx.ParticlePreset": "immutable value with one range check (EPIC-036H, VK-133; owner Q-049, SRC-543)",
     "fx.EffectSpec": "immutable value with one lookup (EPIC-036G, VK-132; owner Q-049, SRC-543)",
     "fx.TrimRange": "immutable value with one validation and one flag (EPIC-036F, VK-131; owner Q-049, SRC-543)",
     "scene.AdjustSpec": "immutable value with one pure description (EPIC-036D, VK-129; owner Q-049, SRC-543)",

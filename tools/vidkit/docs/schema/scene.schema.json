@@ -5760,6 +5760,89 @@
             "then": {
               "properties": {}
             }
+          },
+          {
+            "if": {
+              "properties": {
+                "fx": {
+                  "const": "particles"
+                }
+              },
+              "required": [
+                "fx"
+              ]
+            },
+            "then": {
+              "properties": {
+                "count": {
+                  "anyOf": [
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "Số hạt (0 đến 500; bản xem trước tối đa 100); mặc định theo loại hạt."
+                },
+                "preset": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "Loại hạt: `dust`, `embers`, `snow`, `rain` hoặc tên trong `pack.particle_presets`."
+                },
+                "preset_def": {
+                  "description": "Do trình đọc điền từ `pack.particle_presets`; không tự viết."
+                },
+                "region": {
+                  "description": "Vùng rắc hạt `[x0, y0, x1, y1]` theo phần khung (0 đến 1); mặc định cả khung."
+                },
+                "seed": {
+                  "anyOf": [
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "default": 0,
+                  "description": "Hạt giống: cùng hạt giống thì cùng hình."
+                }
+              }
+            }
           }
         ],
         "properties": {
@@ -5859,7 +5942,8 @@
               "FX-29",
               "adjust",
               "effect",
-              "null"
+              "null",
+              "particles"
             ]
           },
           "id": {

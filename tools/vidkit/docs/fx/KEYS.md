@@ -515,3 +515,13 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
+
+## Hiệu ứng `particles`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `preset` | `string` | — | Loại hạt: `dust`, `embers`, `snow`, `rain` hoặc tên trong `pack.particle_presets`. |
+| `count` | `integer` | — | Số hạt (0 đến 500; bản xem trước tối đa 100); mặc định theo loại hạt. |
+| `seed` | `integer` | `0` | Hạt giống: cùng hạt giống thì cùng hình. |
+| `region` | `any` | — | Vùng rắc hạt `[x0, y0, x1, y1]` theo phần khung (0 đến 1); mặc định cả khung. |
+| `preset_def` | `any` | — | Do trình đọc điền từ `pack.particle_presets`; không tự viết. |

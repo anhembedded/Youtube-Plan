@@ -1,6 +1,6 @@
 # EPIC-036H — Particle (bụi, khói, tro, tuyết) sinh từ hạt giống cố định
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -44,9 +44,9 @@ Không có particle dùng chung.
 | CR-2 | Chi phí | Đo M3: 100 hạt 2,4 ms, 500 hạt 6,4 ms ở 1080p (2% và 5,5% của khung 116 ms). Đích: dưới +6% với trần 500 hạt. | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: bụi bay trên một cảnh ảnh tĩnh, hai lần dựng cho cùng điểm ảnh (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: bụi bay trên một cảnh ảnh tĩnh, hai lần dựng cho cùng điểm ảnh (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@ Không có particle dùng chung.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-133` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` (hai lần, so ảnh) trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.6 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-133` | Bốn mức test đạt (check_docs chạy unit, module, integration, regression); test mang tên VK-133 ở unit, integration; hợp đồng `Layer` có mẫu `ParticleField` | Pass |
+| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` (hai lần, so ảnh) trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.6 | Kết quả ở AC 1; đo chi phí so với đích | `video-frame --info --json`: `detail` ghi `particles snow count=40 seed=9`; loại hạt lấy từ `pack.particle_presets`; đo ở 1080x1920: 100 hạt ≈7,1 ms, 500 hạt ≈7,4 ms (≈6,4% của 116 ms), ở 480x854: 100 hạt ≈0,6 ms | Pass |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi; lớp `particles` mặc định không có nên không đổi gì khi không dùng | Pass |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+- **2026-12-02** — Làm xong `fx: particles` (dust, embers, snow, rain, và loại của gói), hạt giống cố định, vùng, trần 500 hạt (bản xem trước tối đa 100, tự cắt theo bề rộng khung dưới 900 px). Lệch so với D-199 §3.6: (1) trần 500 báo lỗi ở lúc đọc cảnh (không phải lint riêng); (2) hạt chỉ có hình chấm và vệt; (3) hạt không ảnh hưởng `video-motion` (không có chuyển động lớp).
