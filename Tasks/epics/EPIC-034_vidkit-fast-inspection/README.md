@@ -1,6 +1,6 @@
 # EPIC-034 — Kiểm video nhanh bằng dữ liệu và tờ ghép, không cần dựng cả video
 
-- **Status:** 🟡 In progress · 2/11 task (A, B xong; D-191 bản 1.3 đạt rà vòng 3; kế tiếp D).
+- **Status:** ✅ Done (2026-12-02) · 11/11 task (A đến K); bảy tính năng cài xong, rà độc lập hai vòng đạt; bốn mức test sạch (356 / 828 / 88 / 47). Đóng theo lời owner, còn các lỗi nhỏ đã ghi ở §4a, không chặn.
 - **Origin:** Owner, 2026-11-30: hỏi `video-frame` có xuất được một khung hay một dải khung từ JSON để kiểm nhanh không; hỏi một AI dùng `vidkit` mong có tính năng gì; rồi *"Ok, viết Epic triển khai 7 ý đó"*, kèm yêu cầu các hướng dẫn dùng `vidkit` phải biết các tính năng mới, và khi thiết kế, phần thiết kế cũ nào phải đổi vì tính năng mới thì sửa luôn ([SRC-530](../../../Docs/README.md#7-source-register)).
 - **North star:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) (bộ công cụ trong repo), khung JSON chung [D-179](../../../Docs/Decisions/D-179_vidkit-json-output-envelope.md), cổng storyboard [D-119](../../../Docs/Decisions/D-119_vidkit-storyboard-preview-gate-before-full-render.md).
 - **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi bảy tính năng (SRC-530) · Discover: bỏ, mọi dữ kiện nằm trong mã `tools/vidkit` và số đo 2026-11-30 ở mục 2 · De-risk: bỏ, hai giả định rủi ro (lint bắt nhầm, ước lượng thời gian lệch) được đo trong chính task F và I · Decisions: [D-191](../../../Docs/Decisions/D-191_vidkit-fast-inspection.md), do [EPIC-034A](completed/EPIC-034A_design-fast-inspection.md) viết.

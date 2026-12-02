@@ -1,7 +1,7 @@
 # EPIC-034 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress
+- **Status:** ✅ Done (2026-12-02)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-A đến K xong; các bar khác là ngày dự kiến, dời khi task bắt đầu hay xong.
+Mọi task xong; epic đóng 2026-12-02.
 
 ```mermaid
 gantt
@@ -37,7 +37,7 @@ gantt
     EPIC-034I Uoc luong thoi gian dung      :done, i, 2026-12-01, 1d
     EPIC-034J Huong dan va quy trinh        :done, j, 2026-12-01, 1d
     EPIC-034K Ra doc lap C den J            :done, k, 2026-12-01, 1d
-    Dong epic                               :milestone, m1, after k, 0d
+    Dong epic                               :done, milestone, m1, 2026-12-02, 0d
 ```
 
 ---
@@ -82,6 +82,7 @@ gantt
 | 2026-12-01 | `DL-3` | Nguyên nhân: extractor phụ đề thiếu `-copyts`; sửa kèm test hồi quy; bốn mức test sạch (356 / 828 / 88 / 47). |
 | 2026-12-01 | Rà sớm D | Phiên mới chỉ đọc (owner yêu cầu): PASS, 4 lỗi lớn đã sửa (`44b99bcb`), lỗi nhỏ ghi ở README §4a. |
 | 2026-12-01 | Rà sớm C đến H | Phiên mới chỉ đọc (owner yêu cầu): không lỗi chặn; lỗi lớn của F, G, H đã sửa (`06cc25a0`); 17 lỗi nhỏ chưa sửa ở README §4a, K đọc lại. |
+| 2026-12-02 | Đóng epic | Owner: *"đóng epic luôn đi"*. 11/11 task xong; còn lỗi nhỏ ghi ở README §4a (10 còn, 7 chưa kiểm lại) và F-02, F-05, F-08, F-09, F-10, F-12, F-13 của biên bản K; F-1, F-06 giữ nguyên theo owner (D-193). |
 
 ---
 
