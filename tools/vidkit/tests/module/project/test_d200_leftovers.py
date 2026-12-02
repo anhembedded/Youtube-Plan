@@ -29,7 +29,9 @@ class TestVk145Remaining(unittest.TestCase):
             wav = Path(tmp) / "v.wav"
             write_wav(wav, [(2.0, 0.3), (0.02, 1.0), (2.0, 0.3)], rate=8000)
             env = WaveEnvelopeAnalyst(0.02).envelope(wav)
-            self.assertGreater(sorted(env.values)[len(env.values) // 2], 0.9)
+            tone = [v for v in env.values[: int(1.9 / 0.02)]]
+            self.assertGreater(min(tone[5:]), 0.95)           # the tone is at 0.3 of full scale, the click at 1.0: by the peak the tone would be 0.3
+            self.assertEqual(max(env.values), 1.0)
 
 
 if __name__ == "__main__":

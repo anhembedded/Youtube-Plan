@@ -1,6 +1,6 @@
 # EPIC-036 — `vidkit` có đủ khả năng của một app dựng kiểu After Effects: lớp cha, bám chuyển động, lớp điều chỉnh, hiệu ứng, ghép màu chất lượng cao
 
-- **Status:** 🟡 22/23 task xong; owner chọn OPT-B, còn W (đo lại và rà độc lập) ([D-200](../../../Docs/Decisions/D-200_vidkit-epic-036-design-recheck.md)).
+- **Status:** 🟡 23/23 task xong; chờ owner duyệt đóng epic và các mục còn mở ([D-200](../../../Docs/Decisions/D-200_vidkit-epic-036-design-recheck.md)).
 - **Origin:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* ([SRC-542](../../../Docs/README.md#7-source-register)), sau khi nói rõ chỉ muốn tính năng của app dựng kiểu After Effects, không lấn sang việc của kênh (ảnh bìa, giữ chân, cắt Short không thuộc epic này).
 - **North star:** [D-196](../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) (năm nguyên tắc AI-first, module `intent`; mục §10 quy tắc mã owner đã duyệt), [D-197](../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (14 khả năng của EPIC-035), [D-076](../../../Docs/Decisions/D-076_vidkit-no-hard-assumptions.md); kiến trúc `tools/vidkit/docs/SAD.md`.
 - **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi (SRC-542) · Discover: bỏ, dữ kiện là mã hiện có, soát 2026-12-02 ở §2 · De-risk: trong EPIC-036A (đo banding ở cảnh tối, thử bám chuyển động bằng OpenCV, đo chi phí dựng của particle, puppet warp, DOF trước khi khóa) · Decisions: một bản ghi thiết kế do EPIC-036A viết.
@@ -58,7 +58,7 @@
 | [EPIC-036T](completed/EPIC-036T_track-on-null.md) | Bám chuyển động gắn trên lớp `null` và `LINT-TRACK-LOST` (D-200 PRB-1) (`Execution` · Reasoning: `High`) | R | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036U](completed/EPIC-036U_pack-defaults.md) | Mặc định ở gói cho G, J, K, L, M, N, O (D-200 §4) (`Execution` · Reasoning: `High`) | S, T | 🟢 | ✅ Done (2026-12-02) |
 | [EPIC-036V](completed/EPIC-036V_remaining-deviations.md) | Các lệch còn lại theo D-200 §6 (`Execution` · Reasoning: `High`) | U | 🟡 | ✅ Done (2026-12-02) |
-| [EPIC-036W](incomplete/EPIC-036W_remeasure-and-review.md) | Đo lại D-200 §2 và rà độc lập R đến V (`Review` · Reasoning: `High`) | V | 🟡 | 🔵 Planned |
+| [EPIC-036W](completed/EPIC-036W_remeasure-and-review.md) | Đo lại D-200 §2 và rà độc lập R đến V (`Review` · Reasoning: `High`) | V | 🟡 | ✅ Done (2026-12-02) |
 
 Thứ tự chạy của C đến O do A chốt ([D-199](../../../Docs/Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) §2.1): C, D, E, F, G, H, I, K, M, N, O, J, L; C, D, E làm nền vì J, K, M, N dựa vào lớp cha và đường cong; J và L cuối vì chờ owner (Q-047, Q-048). Q-047 đến Q-049 đã đóng (SRC-543); cả 13 task chờ rà của B.
 

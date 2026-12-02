@@ -56,11 +56,13 @@ class AdjustmentLayer(Layer):
             out = ImageEnhance.Contrast(out).enhance(s.contrast)
         if s.saturation != 1.0:
             out = ImageEnhance.Color(out).enhance(s.saturation)
-        if s.blur > 0.0:
+        if s.blur > 0.0 and alpha is None:
             out = out.filter(ImageFilter.GaussianBlur(s.blur))
-            alpha = alpha.filter(ImageFilter.GaussianBlur(s.blur)) if alpha is not None else None
         if s.tint_amount > 0.0:
             out = Image.blend(out, Image.new("RGB", out.size, s.tint), min(1.0, s.tint_amount))
         if s.strength < 1.0:
             out = Image.blend(below, out, max(0.0, s.strength))
-        canvas.replace(join_alpha(out, alpha))
+        result = join_alpha(out, alpha)
+        if s.blur > 0.0 and alpha is not None:       # blur the colour weighted by its alpha, so a soft edge keeps its colour (no dark fringe)
+            result = result.convert("RGBa").filter(ImageFilter.GaussianBlur(s.blur)).convert("RGBA")
+        canvas.replace(result)

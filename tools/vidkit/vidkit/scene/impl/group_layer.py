@@ -60,8 +60,8 @@ class GroupLayer(Layer):
             c.clear_cache()
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
-        boxes = [b for c in self._children if c.active(t) for b in (c.bounds(t, ctx, size),)]
-        if not boxes or any(c.active(t) and c.bounds(t, ctx, size) is None for c in self._children):
+        boxes = [b for c in self._children if c.active(t) for b in (c.bounds(t, ctx, size),) if b is not None]   # a filter has no box of its own and is left out
+        if not boxes:
             return None
         return Rect(min(b.x0 for b in boxes), min(b.y0 for b in boxes), max(b.x1 for b in boxes), max(b.y1 for b in boxes))
 

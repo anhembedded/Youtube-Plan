@@ -1,5 +1,6 @@
 """Integration (needs ffmpeg): a `group` through the scene file, `--info` and `video-scene --alpha` (VK-142, D-200)."""
 import contextlib
+import json
 import io
 import tempfile
 import unittest
@@ -43,6 +44,17 @@ class TestVk142GroupIntegration(unittest.TestCase):
             self.assertEqual(code, 0, buf.getvalue())
             frame = sorted(next(p for p in out.iterdir() if p.is_dir()).glob("*.png"))[0]
             self.assertEqual(Image.open(frame).getpixel((2, 2))[3], 0)
+
+    def test_vk142_group_errors_carry_a_pointer_and_a_fix(self):
+        """VK-142: a typo key in a child, and a group inside a group, are errors that name where and how to fix."""
+        for child, word in (({"fx": "FX-01", "picure": "VA-01"}, "picture"), ({"fx": "group", "layers": []}, "inside a group")):
+            with self.subTest(word), tempfile.TemporaryDirectory() as tmp:
+                root = write_project(Path(tmp) / "VP-999_j", _scenes([{"fx": "group", "layers": [child]}]))
+                code, env = _frame(root, 0.5)
+                self.assertNotEqual(code, 0)
+                text = json.dumps(env)
+                self.assertIn("group/layers/0", text)
+                self.assertIn(word, text)
 
 
 if __name__ == "__main__":

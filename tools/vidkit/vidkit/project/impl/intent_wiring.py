@@ -102,7 +102,8 @@ def resolve_pack_defaults(scenes: object, defaults: object) -> None:
             for k in ("strength",):
                 if isinstance(table.get("effect"), dict) and k in table["effect"]:
                     layer.setdefault(k, table["effect"][k])
-            layer["effects"] = [_with_params(e, params) for e in layer.get("effects", [])] if isinstance(layer.get("effects"), list) else layer.get("effects")
+            if isinstance(layer.get("effects"), list):
+                layer["effects"] = [_with_params(e, params) for e in layer["effects"]]
         if isinstance(layer.get("react"), dict) and isinstance(table.get("react"), dict):
             for k in ("amount", "property"):
                 if k in table["react"]:
@@ -185,19 +186,19 @@ def _depth_layer(layer: Layer, extra: dict) -> Layer:
 _WRAPPER_KEYS = ("mask", "blend", "enter", "exit", "emphasis", "keys", "depth", "tilt_deg", "parent", "track", "react")
 
 
-def _reject_wrapper_on_reader(spec: BaseLayerSpec, extra: dict, pointer: str) -> None:
+def _reject_wrapper_on_reader(spec: BaseLayerSpec, extra: dict, pointer: str, in_group: bool = False) -> None:
     """A layer that reads what lies below it (`adjust`, `effect`, `warp`) cannot be wrapped: the wrapper draws it on a clear canvas, so it would read nothing (VK-129)."""
     if getattr(spec, "fx", None) not in ("adjust", "effect", "warp"):
         return
     bad = [k for k in _WRAPPER_KEYS if k in extra]
     if bad:
-        raise VidkitError(f"layer `fx: {spec.fx}` reads what lies below it, so it cannot have {', '.join('`' + k + '`' for k in bad)}", pointer=pointer, fix='put the layer in a group: {"fx": "group", "layers": [...], "enter": ...}, so the keys move the group and the grade reads only what is in it')
+        raise VidkitError(f"layer `fx: {spec.fx}` reads what lies below it, so it cannot have {', '.join('`' + k + '`' for k in bad)}", pointer=pointer, fix=("remove those keys from it and put them on the group that holds it" if in_group else 'put the layer in a group: {"fx": "group", "layers": [...], "enter": ...}, so the keys move the group and the grade reads only what is in it'))
 
 
-def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: ParentRegistry | None = None, pointer: str = "") -> Layer:
+def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: ParentRegistry | None = None, pointer: str = "", in_group: bool = False) -> Layer:
     """Wrap `layer` with `MaskedLayer`, `AnimatedLayer` and parenting when AI-first keys are present (`VK-114`, `VK-115`, `VK-128`)."""
     extra = getattr(spec, "extra", {}) or {}
-    _reject_wrapper_on_reader(spec, extra, pointer)
+    _reject_wrapper_on_reader(spec, extra, pointer, in_group)
     mask_cfg, blend_mode = extra.get("mask"), extra.get("blend")
     if mask_cfg or blend_mode:
         box, missing_subj = None, None

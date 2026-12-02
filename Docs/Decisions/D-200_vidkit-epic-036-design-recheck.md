@@ -126,6 +126,8 @@ Nguyên tắc 2 của D-196 (mặc định ở gói) chỉ có ở `looks`, `eas
 - **`VK-114`, `VK-128`..`VK-140`:** test mới cho chồng lớp, điểm neo và alpha; ảnh vàng có `scale` ngoài tâm sẽ đổi, có lý do trong `GOLDEN.md`.
 - **Video đang làm:** chưa video nào của kênh dùng `react`, `track`, `group`; cảnh có `keys` với `scale` hoặc `rotate` ngoài tâm khung sẽ đổi vị trí sau R, nên R phải liệt kê các cảnh đó trước khi sửa.
 
+- **Khác với §5.2 khi làm (rà độc lập R đến V):** R dựng bằng `AnimatedLayer` + `ComposedMotion` chứ không thêm `TransformedLayer`/`LayerTransform` có trường neo; điểm neo cố định ở tâm hộp lớp. Chi phí đo lại bởi người rà: lớp 300×100 có `scale` 1,3 từ 68,6 ms còn 7,7–8,3 ms (vẽ thẳng 5,8 ms). Nhóm cộng thêm khoảng 11,6 ms so với vẽ tối thiểu, nhưng nhóm kèm `adjust` đo 53 ms, kèm `glow` 73 ms, kèm `adjust` có `blur` 119 ms (bộ lọc chạy trên cả tờ nhóm cỡ khung); `adjust` ở cấp cảnh 25,8 ms. Con số "+3 ms" chỉ đúng so với một lớp vẽ rất nhẹ.
+
 ## 8. Giới hạn
 - Số đo trên máy phiên làm việc, không phải máy Windows của owner; tỉ lệ so với khung 116 ms là ước tính theo D-199 §1.1.
 - Lần dò này do một mô hình khác với mô hình đã viết mã EPIC-036, nhưng cùng phiên và có ngữ cảnh của người viết; chưa phải rà độc lập theo D-070.

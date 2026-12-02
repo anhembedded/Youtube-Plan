@@ -73,17 +73,17 @@ class DepthLayer(Layer):
 
     def _blurred(self, img: Image.Image) -> Image.Image:
         """Blur at a quarter of the size (D-199 3.11)."""
-        small = img.reduce(BLUR_SCALE).filter(ImageFilter.GaussianBlur(max(0.5, self._blur / BLUR_SCALE)))
-        return small.resize(img.size, Image.BILINEAR)
+        small = img.convert("RGBa").reduce(BLUR_SCALE).filter(ImageFilter.GaussianBlur(max(0.5, self._blur / BLUR_SCALE)))   # weighted by alpha: no dark fringe
+        return small.resize(img.size, Image.BILINEAR).convert("RGBA")
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         off = ctx.canvas_factory.create_clear(canvas.size)
         self._inner.draw(off, t, ctx)
         img, origin = off.image, (0, 0)
-        b = self._inner.bounds(t, ctx, canvas.size) if self._blur > 0.0 and not self._tilt else None
-        if b is not None:                       # blur only the part that holds the layer, plus room for the blur to spread
+        ink = img.getchannel("A").getbbox() if self._blur > 0.0 and not self._tilt else None
+        if ink is not None:                     # blur only the part that holds what the layer drew, plus room for the blur to spread
             pad = round(self._blur * 3) + BLUR_SCALE
-            box = (max(0, int(b.x0) - pad), max(0, int(b.y0) - pad), min(canvas.size[0], int(b.x1) + pad + 1), min(canvas.size[1], int(b.y1) + pad + 1))
+            box = (max(0, ink[0] - pad), max(0, ink[1] - pad), min(canvas.size[0], ink[2] + pad), min(canvas.size[1], ink[3] + pad))
             if box[2] > box[0] and box[3] > box[1]:
                 canvas.composite(ImagePatch(self._blurred(img.crop(box)), box[:2]))
             return

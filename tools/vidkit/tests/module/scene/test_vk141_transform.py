@@ -52,7 +52,17 @@ class TestVk141Transform(unittest.TestCase):
         canvas = PillowCanvasFactory().create((200, 200), (0, 0, 255))
         AnimatedLayer(_Box((255, 0, 0, 255), (20, 20, 40, 40)), _key(scale=1.2)).draw(canvas, 0.5, make_ctx())
         far = canvas.image.crop((120, 120, 200, 200))
-        self.assertIsNone(ImageChops.difference(far, Image.new("RGBA", far.size, (0, 0, 255, 255))).getbbox())
+        self.assertIsNone(ImageChops.difference(far.convert("RGB"), Image.new("RGB", far.size, (0, 0, 255))).getbbox())
+
+    def test_vk141_ink_past_the_bounds_is_not_cut_off(self):
+        """VK-141: a layer that dims the whole frame but reports a small box (like a timeline) keeps its dimming when it is animated with no motion."""
+        class Dimmer(_Flat):
+            def bounds(self, t, ctx, size):
+                return Rect(80, 80, 120, 120)
+        layer = Dimmer((0, 0, 0, 160))
+        direct = PillowCanvasFactory().create((200, 200), (200, 200, 200)); layer.draw(direct, 0.5, make_ctx())
+        moved = PillowCanvasFactory().create((200, 200), (200, 200, 200)); AnimatedLayer(layer, _key()).draw(moved, 0.5, make_ctx())
+        self.assertIsNone(ImageChops.difference(direct.image.convert("RGB"), moved.image.convert("RGB")).getbbox())
 
 
 if __name__ == "__main__":

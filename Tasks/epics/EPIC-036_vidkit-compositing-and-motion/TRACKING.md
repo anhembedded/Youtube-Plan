@@ -1,7 +1,7 @@
 # EPIC-036 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (22/23)
+- **Status:** 🟡 In progress (23/23)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -49,7 +49,7 @@ gantt
     EPIC-036T Bám chuyển động gắn trên lớp null  :done, t, 2026-12-02, 1d
     EPIC-036U Mặc định ở gói cho G, J, K, L, M,   :done, u, 2026-12-02, 1d
     EPIC-036V Các lệch còn lại theo D-200 §6  :done, v, 2026-12-02, 1d
-    EPIC-036W Đo lại D-200 §2 và rà độc lập R đế  :w, after v, 1d
+    EPIC-036W Đo lại D-200 §2 và rà độc lập R đế  :done, w, 2026-12-02, 1d
     Dong epic                              :milestone, m1, after w, 0d
 ```
 
@@ -81,7 +81,7 @@ gantt
 | [EPIC-036T](completed/EPIC-036T_track-on-null.md) | Bám chuyển động gắn trên lớp `null` và ` | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 | [EPIC-036U](completed/EPIC-036U_pack-defaults.md) | Mặc định ở gói cho G, J, K, L, M, N, O ( | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
 | [EPIC-036V](completed/EPIC-036V_remaining-deviations.md) | Các lệch còn lại theo D-200 §6 | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
-| [EPIC-036W](incomplete/EPIC-036W_remeasure-and-review.md) | Đo lại D-200 §2 và rà độc lập R đến V | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036W](completed/EPIC-036W_remeasure-and-review.md) | Đo lại D-200 §2 và rà độc lập R đến V | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 
 ---
 
@@ -91,6 +91,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
 | 2026-12-02 | EPIC-036A | Đo trước ba chỗ (banding: ghép 16 bit không thêm mức xám; bám chuyển động: Lucas-Kanade 1,18 px; chi phí dựng); viết D-199 (Proposed), `VK-128..140`, DoR của C đến O; mở Q-047, Q-048, Q-049; C đến O giữ `Blocked` |
+| 2026-12-02 | EPIC-036W | Rà độc lập R đến V, sửa B1, B2, N1 đến N6, đo lại chi phí; đóng EPIC-036W |
 | 2026-12-02 | EPIC-036V | Các lệch còn lại (một phần). |
 | 2026-12-02 | EPIC-036U | Mặc định ở gói (VK-144). |
 | 2026-12-02 | EPIC-036T | Bám trên lớp null và LINT-TRACK-LOST (VK-143). |

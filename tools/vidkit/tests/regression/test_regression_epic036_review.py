@@ -151,6 +151,28 @@ class TestRegressionEpic036Review(unittest.TestCase):
         box = canvas.image.convert("RGB").getbbox()
         self.assertTrue(26 <= box[2] <= 34, box)      # centred on (10,10), 40 px wide: spans -10..30 and is cut at 0 (about the frame centre it would be off the frame)
 
+    def test_regression_lint_rules_see_layers_inside_a_group(self):
+        """Review of 2026-12-02, D-200 B1: `items()` stopped at a `GroupLayer`, so lint rules never read the layers inside it."""
+        from vidkit.core import Composition, Span
+        from vidkit.qa.impl.timeline import items
+        from vidkit.scene import GroupLayer, LayeredScene
+        inner = _Flat((255, 0, 0, 255), (0, 0, 9, 9))
+        scene = LayeredScene("SC-1", Composition(40, 40, 10, 2.0), (GroupLayer(Span(0.0, 2.0), [inner]),))
+        self.assertIn(inner, [i.layer for i in items(scene)])
+
+    def test_regression_an_animated_layer_keeps_ink_past_its_bounds(self):
+        """Review of 2026-12-02, D-200 B2: the tile cut at `bounds` removed ink a layer draws outside its box (a timeline dimming the frame)."""
+        from vidkit.core import Rect
+        from vidkit.scene import AnimatedLayer, KeyframeLayerMotion
+
+        class Dimmer(_Flat):
+            def bounds(self, t, ctx, size):
+                return Rect(80, 80, 120, 120)
+        layer = Dimmer((0, 0, 0, 160))
+        canvas = PillowCanvasFactory().create((200, 200), (200, 200, 200))
+        AnimatedLayer(layer, KeyframeLayerMotion(((0.0, 0.0, 0.0, 1.0, 1.0, 0.0),))).draw(canvas, 0.5, make_ctx())
+        self.assertLess(canvas.image.getpixel((5, 5))[0], 150)
+
 
 if __name__ == "__main__":
     unittest.main()

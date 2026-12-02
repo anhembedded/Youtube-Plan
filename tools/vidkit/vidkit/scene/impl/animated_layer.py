@@ -12,8 +12,6 @@ from ..models.layer_kind import LayerKind
 
 __all__ = ["AnimatedLayer"]
 
-TILE_PAD = 0.02   # share of the reference frame width added around a layer's bounds when it is cut out
-
 
 class AnimatedLayer(Layer):
     """Wraps any `Layer` and applies `(dx, dy, scale, opacity, rotate_deg)` from `LayerMotion`.
@@ -99,13 +97,15 @@ class AnimatedLayer(Layer):
         return Rect(cx - hw, cy - hh, cx + hw, cy + hh)
 
     def _tile(self, off: Canvas, t: float, ctx: Ctx, size: tuple[int, int]) -> tuple[Image.Image, tuple[float, float]]:
-        """Cut from the drawn layer a tile that is symmetric about its anchor (the centre of the layer's bounds, or of the frame when it has none); only the tile is scaled and turned."""
+        """Cut from the drawn layer a tile that is symmetric about its anchor (the centre of the layer's bounds, or of the frame when it has none) and holds everything it drew
+        (the bounds plus the ink the layer put beyond them: a shadow, a dimmed backdrop); only the tile is scaled and turned."""
         b = self._inner.bounds(t, ctx, size)
         if b is None:
             return off.image, (size[0] / 2.0, size[1] / 2.0)
         ax, ay = (b.x0 + b.x1) / 2.0, (b.y0 + b.y1) / 2.0
-        pad = max(1.0, ctx.theme.reference_width * TILE_PAD)       # room for a blur or a glow past the bounds
-        hw, hh = (b.x1 - b.x0) / 2.0 + pad, (b.y1 - b.y0) / 2.0 + pad
+        ink = off.image.getchannel("A").getbbox() or (b.x0, b.y0, b.x1, b.y1)
+        hw = max(ax - min(b.x0, ink[0]), max(b.x1, ink[2]) - ax) + 1
+        hh = max(ay - min(b.y0, ink[1]), max(b.y1, ink[3]) - ay) + 1
         box = (round(ax - hw), round(ay - hh), round(ax + hw), round(ay + hh))
         return off.image.crop(box), ((box[0] + box[2]) / 2.0, (box[1] + box[3]) / 2.0)
 
