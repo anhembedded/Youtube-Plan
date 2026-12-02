@@ -21,12 +21,12 @@
 | **B.** Chỉ khảo sát một nhánh (thuần THPT SGK hoặc thuần Shorts-first) | Phạm vi khảo sát hẹp hơn | Có nguy cơ bỏ sót khoảng trống tốt hơn ở phân khúc còn lại hoặc kẹt ngưỡng `20M` Shorts ([SRC-340](../README.md#7-source-register)) | [Discover AMN-15 §3](../Niches/AMN-15_English-Learning-System/Research/Discover.md#3-solution-landscape-góc-của-ngách) |
 
 ## 3. Decision
-🟢 Phê duyệt phương án đề xuất của **[Q-047](../README.md#5-open-question-register)** để mở khóa [EPIC-036A](../../Tasks/epics/EPIC-036_discover-english-learning-system/incomplete/EPIC-036A_research-areas.md):
+🟢 Phê duyệt phương án đề xuất của **[Q-047](../README.md#5-open-question-register)** để mở khóa [EPIC-036A](../../Tasks/epics/EPIC-036_discover-english-learning-system/completed/EPIC-036A_research-areas.md):
 1. **Phân khúc khảo sát:** Ưu tiên **người lớn / sinh viên học lại (`SL-04`)** làm hướng chính; giữ **THPT bám SGK (`SL-01`)** làm hướng khảo sát phụ (không gộp hai đối tượng thành một nội dung).
 2. **Trục định dạng:** **Long-form làm chính** (khảo sát `4–6`, `8–10`, `12–15` phút theo mục tiêu học tập, không khóa cứng thời lượng theo mid-roll) + **`Shorts` bổ trợ**.
 3. **Giọng đọc:** **AI song ngữ (EN + VI)** với kiểm duyệt ngôn ngữ bắt buộc (*linguistic QA*).
 4. **Ranh giới cổng:** Giữ `AMN-15` ở Discover mỏng (`4–6` giờ đề xuất, ưu tiên `Mức 0`); chưa lập kênh, chưa sản xuất video hay xây `Vocabulary Database` trước **Gate 2**.
 
 ## 4. Consequences
-- Đóng [Q-047](../README.md#5-open-question-register) và mở khóa [EPIC-036A](../../Tasks/epics/EPIC-036_discover-english-learning-system/incomplete/EPIC-036A_research-areas.md) (`Ready` → thực thi `DA-1..DA-9`).
+- Đóng [Q-047](../README.md#5-open-question-register) và mở khóa [EPIC-036A](../../Tasks/epics/EPIC-036_discover-english-learning-system/completed/EPIC-036A_research-areas.md) (`Ready` → thực thi `DA-1..DA-9`).
 - Cập nhật `EPIC-036/README.md`, `EPIC-036/TRACKING.md`, `Docs/README.md` (§1a, §4, §5) và `Docs/Status.md`.

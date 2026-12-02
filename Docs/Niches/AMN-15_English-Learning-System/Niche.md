@@ -2,44 +2,45 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 0.3 (2026-12-02: chỉnh sửa ứng viên series `SL-04` lên `v0.2` — tách YPP vs mid-roll `SRC-57`, MVP `20` cụm, `4` format đa dạng, giữ nhánh THPT SGK để khảo sát phụ) · 0.2 (2026-12-02) · 0.1 (2026-12-02) |
-| Trạng thái | Ứng viên ở **Discover mỏng** ([D-199](../../Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md)); **chờ owner chốt [Q-047](../../README.md#5-open-question-register)** trước khi chạy `EPIC-036A`; chưa vào De-risk, chưa lập kênh, chưa cam kết sản xuất hay xây cơ sở dữ liệu |
-| Nối với | [Discover của ngách](Research/Discover.md) · [Nguồn riêng](Sources.md) · [EPIC-036](../../../Tasks/epics/EPIC-036_discover-english-learning-system/README.md) · [Clarify G1, G2, G3](../../Project-Management/Initiation-phase/Clarify/Clarify.md) · [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) |
+| Phiên bản | 1.0 (2026-12-02: hoàn tất Discover mỏng `EPIC-036A/B`, đo YouTube VN `SRC-544.tsv`, chốt đề xuất góc `SL-04` trình Gate 2) · 0.3 · 0.2 · 0.1 |
+| Trạng thái | **Discover mỏng xong — chờ owner duyệt Gate 2** ([Discover §8](Research/Discover.md#8-conclusion-and-gate-2)); mở theo [D-199](../../Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md) & [D-200](../../Decisions/D-200_amn15-discover-scope-q047.md); chưa vào De-risk |
+| Nối với | [Discover của ngách](Research/Discover.md) · [Ứng viên SL-04](Research/Series-28-Day-Evaluation.md) · [Nguồn riêng](Sources.md) · [EPIC-036](../../../Tasks/epics/EPIC-036_discover-english-learning-system/README.md) · [Clarify G1, G2, G3](../../Project-Management/Initiation-phase/Clarify/Clarify.md) · [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) |
 
 ## At a glance
 | | |
 | :--- | :--- |
-| Ngách & phân cấp giá trị | Hệ thống học tiếng Anh cho người Việt với 4 tầng tách biệt: **Giá trị cốt lõi (`Core Value`)** là *Natural English* (dùng tiếng Anh tự nhiên trong đời thực); **Động cơ học (`Learning Engine`)** là *Spaced Repetition + Active Recall*; **Kênh thu hút (`Acquisition`)** là *Curriculum-based Learning*; **Hạ tầng (`Enabling Infrastructure`)** là `Vocabulary Database + vidkit` (chỉ là công cụ hỗ trợ, chưa cam kết xây dựng ở giai đoạn này). |
-| Triết lý giáo dục (giả thuyết) | Người học không chỉ xem video để biết thêm tiếng Anh; mỗi video là một buổi thực hành được thiết kế để họ ghi nhớ, hiểu và sử dụng tiếng Anh tự nhiên hơn (chưa khóa thành quy chuẩn chính thức). |
-| Điểm cần kiểm chứng | (1) Phân khúc: ưu tiên khảo sát **người lớn / sinh viên học lại (`SL-04`)**, giữ **THPT bám SGK (`SL-01`)** ở phạm vi phụ (không gộp chung một nội dung); (2) Chính sách *Made for Kids* ([SRC-86](../../README.md#7-source-register), [SRC-95](../../README.md#7-source-register)) và *Inauthentic Content* ([SRC-228](../../README.md#7-source-register)); (3) Mô hình *Learning Coverage Matrix* (`Re-exposure / Recognition / Active Recall / Transfer`, `MVP 20` cụm nếu vào De-risk) và `4` format đa dạng; (4) Tải thực tế + *linguistic QA* so với quỹ `C3 = 35 giờ/tuần` chia cho `4` ngách ([D-199](../../Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md)). |
-| Cần owner | Trả lời [Q-047](../../README.md#5-open-question-register) để khóa phân khúc ưu tiên, định dạng, giọng đọc và điểm vào trước `EPIC-036A`; xét Gate 2 sau `EPIC-036B`. |
-| Tiếp theo | Khảo sát mỏng `EPIC-036A` (ngân sách đề xuất `4–6` giờ, ưu tiên `Mức 0`) sau khi `Q-047` đóng; chưa mở De-risk, chưa lập kênh, chưa xây `Vocabulary Database` hay kế hoạch `30` video. |
+| Ngách & định vị đề xuất | Hệ thống thực hành tiếng Anh giao tiếp tự nhiên cho **người lớn / sinh viên mất gốc** (`SL-04`), kết hợp *Natural English* (`Core Value`), *Active Recall + Cross-video Spacing* (`Learning Engine`, Level 1–2) và `4` format *Learning by Entertainment* (*Situation, Nuance, Stories, Memory Challenge*). |
+| Kết quả Discover | **Đủ cơ sở đề xuất Gate 2 PASS có điều kiện** theo `SL-04`: cầu giao tiếp/phản xạ/truyện song ngữ đạt `100k–3,6M` lượt xem (`SRC-544.tsv`) và còn khoảng trống kết hợp *Story + Nuance + Recall*. Ngược lại, nhánh từ vựng SGK THPT *Global Success* (`SL-01`) bão hòa nặng (`25–923` lượt cho video mới), không nên làm mũi nhọn chính. |
+| Điều kiện & rủi ro chính | Giữ phạm vi De-risk bước 1 ở **`1` Spike giọng AI (`A41`) + `1` tập Pilot đo giờ (`A43`)** (hoặc tạm dừng 1 ngách khác) để không làm vỡ tổng quỹ `35 giờ/tuần` chia `4` ngách (`C3`, `R-42`); kiểm soát *Inauthentic Content* (`R-43`, `A40`) và tụt giữ chân ở khoảng chờ *Active Recall* (`R-45`, `A39`). |
+| Cần owner | Duyệt **Gate 2** cho `AMN-15` (OPT-A vào De-risk hẹp `1` Spike giọng + `1` Pilot, hay OPT-B giữ ở Discover). |
+| Tiếp theo | Chờ quyết định Gate 2 của owner; chưa lập kênh, chưa dựng video và chưa xây `Vocabulary Database`. |
 
 ## 1. Định vị, tâm lý, xã hội (DA-1, DA-2, DA-3)
-Chưa khảo sát (`TODO → Discover phase`, [EPIC-036A](../../../Tasks/epics/EPIC-036_discover-english-learning-system/incomplete/EPIC-036A_research-areas.md)). Định hướng cần kiểm chứng: biến từng video thành buổi thực hành chủ động (*Level 1 Within-video Recall* độc lập thứ tự xem + *Level 2 Cross-video Spacing* giữa các bài), tách rạch ròi nhu cầu của **THPT** với **sinh viên / người đi làm học lại** ([Discover §1a–§1c](Research/Discover.md#1a-phân-cấp-giá-trị--triết-lý-giáo-dục)).
+Khoảng trống thị trường nằm ở trải nghiệm *"À, hóa ra mình hiểu được!"* (*Discovery-first*) kết hợp thực hành sắc thái tự nhiên và gợi nhớ chủ động cho người Việt trưởng thành (`ND-2`, `CR-30` ✅, `CR-36` ✅); tách hẳn khỏi học sinh nhỏ để né *Made for Kids* ([SRC-86](../../README.md#7-source-register)). Xem bảng `AX-1..AX-7` tại [Discover §4.2a](Research/Discover.md#42a-trải-nghiệm-người-xem-ax-1ax-7).
 
 ## 2. Hành vi trên nền tảng và thị trường (DA-4, DA-5)
-Chưa khảo sát (`TODO → Discover phase`). Đã xác minh nguồn chính thức: ngưỡng YPP mới từ `2027-02-01` (`1.000` sub + `8.000` giờ xem hoặc `20 triệu` Shorts trong 90 ngày, [SRC-340](../../README.md#7-source-register) — video dài dưới `8` phút vẫn tính giờ xem), còn `≥ 8` phút chỉ là điều kiện bật quảng cáo giữa video ([SRC-57](../../README.md#7-source-register)). Khảo sát cả `3` dải `4–6`, `8–10` và `12–15` phút + `Shorts` bổ trợ ở `EPIC-036A` (`Mức 0`).
+Nhu cầu kế bên đã chứng minh qua nhiều video `100k–3,6M` lượt xem ở các dải `4–6`, `8–15` và `20+` phút (`SRC-544.tsv`, `CR-32` ✅). YPP mở cho Việt Nam ([SRC-114](../../README.md#7-source-register)), từ `2027-02-01` cần `1.000` sub + `8.000` giờ xem ([SRC-340](../../README.md#7-source-register) — video `< 8` phút vẫn tính giờ xem; `≥ 8` phút mở mid-roll [SRC-57](../../README.md#7-source-register)). RPM giáo dục tiếng Anh VN giữ `❔` (`R-46`).
 
 ## 3. Nguồn và quyền (DA-6)
-Chưa khảo sát (`TODO → Discover phase`). Meta-analysis của **Kim & Webb (2022)** (`48` thí nghiệm, `3.411` người học, [SRC-543](../../README.md#7-source-register)) xác nhận tác động trung bình–lớn của *spaced practice* trong học ngoại ngữ nói chung, nhưng **không chứng minh** hiệu quả triển khai bằng video YouTube của `AMN-15`. Bản quyền sách giáo khoa (*Global Success*) cần kiểm tra riêng nếu dùng hướng thu hút theo chương trình (`Mức 0`).
+Kho câu nói và tình huống tự viết vượt `50+` tập (`CR-23` ✅, `CR-34` ✅, [SRC-54](../../README.md#7-source-register)); cấm tuyệt đối dùng clip BBC/VOA hoặc sách giáo khoa. Owner hiểu tiếng Anh nhưng không phải bản ngữ nên cần *linguistic QA* (`CR-41` 🟡, `R-44`). Nghiên cứu Kim & Webb (2022) ([SRC-543](../../README.md#7-source-register)) chỉ xác nhận nguyên lý học ngắt quãng nói chung.
 
 ## 4. Đối thủ (DA-7)
-Chưa khảo sát (`TODO → Discover phase`). Bảng `5` video trong [SRC-542](../../README.md#7-source-register) gộp lẫn kênh thương hiệu cá nhân tổng hợp (`The Present Writer`) và tổ chức lớn (`BBC`); cần đo lại trực tiếp trên YouTube Việt Nam cho các truy vấn `Mức 0` ở `EPIC-036A`.
+`SRC-544.tsv` cho thấy `3` nhóm đối thủ lớn tách rời nhau (nói mẹo *Active Recall*, đọc 100 câu thụ động lặp khuôn, và truyện song ngữ thiếu gợi nhớ), để ngỏ khoảng trống cho `SL-04` (`CR-31` 🟡). Riêng mảng từ vựng SGK THPT đã phủ dày (`VietJack`, `OLM`) với lượt xem mới rất thấp (`25–923`).
 
 ## 5. Chính sách và rủi ro (DA-8)
-Chưa khảo sát theo ngách (`TODO → Discover phase`). Đã đối chiếu nguồn chính thức của YouTube:
-- **Made for Kids ([SRC-86](../../README.md#7-source-register), [SRC-95](../../README.md#7-source-register)):** YouTube/FTC đánh giá tổng thể mục đích, đối tượng (dưới `13` tuổi, gồm cả *mixed audience*), chủ đề, ngôn ngữ, hình ảnh và cách thể hiện — không chỉ dựa vào nhãn lớp học.
-- **Inauthentic Content ([SRC-228](../../README.md#7-source-register)):** Dùng chung khuôn mẫu không mặc nhiên vi phạm nếu từng video có trọng tâm, câu chuyện hoặc giá trị giáo dục khác biệt thực chất thay vì *"cảm giác giống hệt nhau giữa các video"*.
+Không vướng *Made for Kids* khi nhắm người lớn/SV và bỏ hình ảnh trẻ em ([SRC-86](../../README.md#7-source-register), [SRC-95](../../README.md#7-source-register)); *Inauthentic Content* ([SRC-228](../../README.md#7-source-register)) kiểm soát bằng `4` format đa dạng nhưng vẫn cần đo khi xét duyệt (`R-43`, `A40`). Sáu rủi ro riêng `R-42..R-47` đã ghi vào `Approach §7`.
 
 ## 6. Sản xuất và chi phí (DA-9)
-Chưa khảo sát (`TODO → Discover phase`). Chưa cam kết xây `Vocabulary Database`, ứng dụng học tập hay kế hoạch `30` video; cần kiểm chứng khả năng đảm bảo ngữ điệu tự nhiên (*Natural English*) và tải giờ thực tế (`Mức 1`).
+Dùng ElevenLabs đã có (`SRC-27`, `D-006`) + đồ họa tự dựng bằng `vidkit` (`CR-35` ✅, `CR-37` 🟡). Giờ làm `CR-22` (`❔`) và chất lượng ngữ điệu AI (`A41`) chuyển đo ở De-risk; biến số nghẽn chính là quỹ `35 giờ/tuần` chia `4` ngách (`C3`, `R-42`).
 
 ## 7. Hệ thống và phản chứng (DA-10, TR-1 đến TR-5)
-Chưa tổng hợp (`TODO → Discover phase`, [EPIC-036B](../../../Tasks/epics/EPIC-036_discover-english-learning-system/incomplete/EPIC-036B_synthesis.md)). Đã khóa `6` giả thuyết có thể bác bỏ `H1..H6` chia theo cổng kiểm chứng (`Discover` vs `De-risk`) tại [Discover §2a](Research/Discover.md#2a-giả-thuyết-có-thể-bác-bỏ-h1h6).
+Đã kiểm `3` câu hỏi bác bỏ, `3` bẫy hệ thống và `TR-1..TR-5` tại [Discover §4 DA-10](Research/Discover.md#da-10-hệ-thống-và-phản-chứng), khóa `6` giả thuyết bác bỏ `H1..H6` (`H1` yếu cho SGK THPT; `H2–H6` chuyển kiểm thực địa ở Pilot/MVP).
 
 ## 8. Chấm theo Niche-Criteria
-Toàn bộ tiêu chí giữ ở trạng thái `❔` (`Unknown`) cho tới khi `EPIC-036A` có bằng chứng ([Discover §5](Research/Discover.md#5-chấm-theo-niche-criteria)).
+- **Lớp 0:** `CR-36, CR-35, CR-40` ✅; `CR-42, CR-41` 🟡.
+- **Lớp 1:** `CR-30, CR-32` ✅; `CR-31, CR-33, CR-43` 🟡.
+- **Lớp 2:** `CR-23, CR-34` ✅; `CR-39, CR-37, CR-44` 🟡; `CR-38, CR-22` ❔; `CR-24` `N/A`.
+Chi tiết: [Discover §5](Research/Discover.md#5-chấm-theo-niche-criteria).
 
 ## 9. Kết luận và bước tiếp
-`AMN-15` ở trạng thái **Discover mỏng** (`D-199`). Bước tiếp theo: owner chốt [Q-047](../../README.md#5-open-question-register) → chạy `EPIC-036A` (`4–6` giờ đề xuất, ưu tiên `Mức 0`) → `EPIC-036B` → owner xét Gate 2. Không lập kênh, không mở De-risk, không sản xuất video và không xây `Vocabulary Database` trước Gate 2.
+**Chờ owner quyết Gate 2** ([Discover §8](Research/Discover.md#8-conclusion-and-gate-2)): khuyến nghị `Gate 2 PASS có điều kiện` theo góc `SL-04`, bước 1 chỉ chạy `1` Spike kiểm giọng AI + `1` tập Pilot đo `KPI-7` dưới trần `C3`.

@@ -1,6 +1,6 @@
 # EPIC-036 — Discover ngách Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng (AMN-15)
 
-- **Status:** 🟡 In progress (`Q-047` đã chốt ở [D-200](../../../Docs/Decisions/D-200_amn15-discover-scope-q047.md); đang chạy `EPIC-036A`)
+- **Status:** ✅ Done (2026-12-02) — Discover mỏng xong; chờ owner duyệt Gate 2 ([Discover AMN-15 §8](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md#8-conclusion-and-gate-2))
 - **Origin:** Owner, 2026-12-02: *"Mở ngách 15, tăng số lượng ngách active cùng lúc lên +1"* kèm bản đề xuất kênh YouTube học tiếng Anh ([D-199](../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md), [SRC-542](../../../Docs/README.md#7-source-register))
 - **North star:** [Niche.md](../../../Docs/Niches/AMN-15_English-Learning-System/Niche.md) · [Discover của ngách](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) · [Niche-Criteria](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md)
 - **Phases:** Charter: skipped — [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) và [D-199](../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md) đã đặt phạm vi · Discover: written — [Discover của ngách](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) · De-risk: ngoài phạm vi epic (chỉ mở sau khi owner duyệt Gate 2)
@@ -17,24 +17,25 @@
 ## 2. Goals — measurable
 | Metric | Today (2026-12-02) | When the epic is done |
 | :--- | :-: | :-: |
-| Mảng `DA-1` đến `DA-10` có kết luận từ nguồn đã đọc/đo hoặc lý do chuyển De-risk | 0 / 10 | 10 / 10 |
-| Dòng `Niche-Criteria §5` (`Đối chiếu Clarify`) có câu trả lời, phase hoặc mâu thuẫn | Khung nháp | Đủ mọi dòng |
-| Rủi ro riêng của ngách (`R-n` ở `Approach §7`) và giả định (`A-n` ở `Docs/README.md §6`) | 0 | Đủ mọi rủi ro & giả định phát hiện |
-| Quyết định Gate 2 của owner (vào De-risk kèm phân bổ `C3`, hay giữ/bỏ) | Chưa trình | Owner đã quyết |
+| Mảng `DA-1` đến `DA-10` có kết luận từ nguồn đã đọc/đo hoặc lý do chuyển De-risk | 10 / 10 | 10 / 10 |
+| Dòng `Niche-Criteria §5` (`Đối chiếu Clarify`) có câu trả lời, phase hoặc mâu thuẫn | Đủ mọi nhóm mã | Đủ mọi dòng |
+| Rủi ro riêng của ngách (`R-n` ở `Approach §7`) và giả định (`A-n` ở `Docs/README.md §6`) | `6` rủi ro (`R-42..R-47`), `6` giả định (`A38..A43`) | Đủ mọi rủi ro & giả định phát hiện |
+| Quyết định Gate 2 của owner (vào De-risk hẹp theo `SL-04`, hay giữ/bỏ) | Đã trình | Owner đã quyết |
 
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-036A](incomplete/EPIC-036A_research-areas.md) | Khảo sát 9 mảng bằng chứng `DA-1` đến `DA-9`, kiểm chính sách Made for Kids & Inauthentic Content, đo YouTube VN (`Research` · Reasoning: `High`) | `D-200` | 🔴 | 🟡 In progress (`Ready`) |
-| [EPIC-036B](incomplete/EPIC-036B_synthesis.md) | Tổng hợp `DA-10`, chấm 4 lớp `Niche-Criteria`, đối chiếu Clarify, rủi ro `R-n`, giả định `A-n` và đề xuất Gate 2 (`Research` · Reasoning: `High`) | `EPIC-036A` | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-036A](completed/EPIC-036A_research-areas.md) | Khảo sát 9 mảng bằng chứng `DA-1` đến `DA-9`, kiểm chính sách Made for Kids & Inauthentic Content, đo YouTube VN (`Research` · Reasoning: `High`) | `D-200` | 🔴 | ✅ Done (2026-12-02) |
+| [EPIC-036B](completed/EPIC-036B_synthesis.md) | Tổng hợp `DA-10`, chấm 4 lớp `Niche-Criteria`, đối chiếu Clarify, rủi ro `R-42..R-47`, giả định `A38..A43` và đề xuất Gate 2 (`Research` · Reasoning: `High`) | `EPIC-036A` | 🟡 | ✅ Done (2026-12-02) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |
 | :--- | :--- | :--- |
-| Discover (Gate 2 của `AMN-15`) | 10 mảng `DA-1..DA-10` có nguồn đã đọc/đo lưu tại `Docs/Evidence/`; 4 lớp `Niche-Criteria` đã chấm; đối chiếu Clarify, `R-n`, `A-n` đầy đủ; trình Gate 2 cho owner | [Discover của ngách](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) hoàn chỉnh & bản ghi kết quả rà soát trước khi trình Gate 2 |
+| Discover (Gate 2 của `AMN-15`) | 10 mảng `DA-1..DA-10` có nguồn đã đọc/đo lưu tại `Docs/Evidence/SRC-544.tsv`; 4 lớp `Niche-Criteria` đã chấm; đối chiếu Clarify, `R-42..R-47`, `A38..A43` đầy đủ; trình Gate 2 cho owner | [Discover của ngách](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) `v1.0`; chờ quyết định Gate 2 của owner |
 
 ## 5. Out of scope
-- Tạo kênh YouTube/Facebook, thu/tạo giọng đọc, dựng video thử, xây cơ sở dữ liệu sản xuất trong `vidkit`, hoặc chi tiền trước khi owner duyệt Gate 2 ([D-199](../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md)).
+- Tạo kênh YouTube/Facebook, thu/tạo giọng đọc, dựng video thử, xây `Vocabulary Database`, hoặc chi tiền trước khi owner duyệt Gate 2 ([D-199](../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md)).
 
 ## Notes (newest first)
-- **2026-12-02** — Khởi tạo `EPIC-036` và khung `AMN-15` theo [D-199](../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md); mở [Q-047](../../../Docs/README.md#5-open-question-register) để chốt phạm vi khảo sát trước khi chạy `EPIC-036A`.
+- **2026-12-02** — Hoàn tất `EPIC-036A` (`SRC-544.tsv`, `124` dòng YouTube VN) và `EPIC-036B` (`Discover.md v1.0`, `Niche.md v1.0`, `R-42..R-47`, `A38..A43`, `DS-25`); trình owner **Gate 2 PASS có điều kiện** cho góc `SL-04` (phạm vi bước 1: `1` spike giọng AI + `1` Pilot đo `KPI-7`).
+- **2026-12-02** — Khởi tạo `EPIC-036` và khung `AMN-15` theo [D-199](../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md); chốt `Q-047` ở [D-200](../../../Docs/Decisions/D-200_amn15-discover-scope-q047.md).

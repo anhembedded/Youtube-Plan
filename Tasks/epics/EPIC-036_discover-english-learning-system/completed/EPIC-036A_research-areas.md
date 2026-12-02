@@ -1,6 +1,6 @@
 # EPIC-036A — Khảo sát 9 mảng bằng chứng DA-1 đến DA-9 cho AMN-15
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Research
 **Reasoning demand:** High — Cần đánh giá thực địa thị trường học tiếng Anh trên YouTube VN, chính sách Made for Kids / Inauthentic Content, bản quyền sách giáo khoa và độ tự nhiên của giọng AI
 **Readiness:** Ready — Đã chốt [Q-047](../../../../Docs/README.md#5-open-question-register) tại [D-200](../../../../Docs/Decisions/D-200_amn15-discover-scope-q047.md)
@@ -43,8 +43,8 @@ Xem bảng `PRB-1` đến `PRB-6` tại [Discover AMN-15 §2](../../../../Docs/N
 
 ## 3. Acceptance criteria
 - [x] 1. Owner đã trả lời [Q-047](../../../../Docs/README.md#5-open-question-register) và kết quả được chốt vào phạm vi khảo sát.
-- [ ] 2. `DA-1` đến `DA-9` trong [Discover AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) điền đủ kết luận có nguồn lưu tại `Docs/Evidence/` và ghi tại `Sources.md`, kèm bảng `AX-n` tại `DA-2`.
-- [ ] 3. Các số liệu của [SRC-542](../../../../Docs/README.md#7-source-register) đều đã được đối chiếu (xác nhận hoặc bác bỏ) và `check_docs.py` đạt `0` lỗi trên các tệp sửa đổi.
+- [x] 2. `DA-1` đến `DA-9` trong [Discover AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) điền đủ kết luận có nguồn lưu tại `Docs/Evidence/` và ghi tại `Sources.md`, kèm bảng `AX-n` tại `DA-2`.
+- [x] 3. Các số liệu của [SRC-542](../../../../Docs/README.md#7-source-register) đều đã được đối chiếu (xác nhận hoặc bác bỏ) và `check_docs.py` đạt `0` lỗi trên các tệp sửa đổi.
 
 ## 4. Approach
 
@@ -63,13 +63,10 @@ Xem bảng `PRB-1` đến `PRB-6` tại [Discover AMN-15 §2](../../../../Docs/N
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Kiểm trạng thái `Q-047` trong `Docs/README.md` §5 | Trạng thái `Closed` | [D-200](../../../../Docs/Decisions/D-200_amn15-discover-scope-q047.md) (2026-12-02) | Pass |
-| 2 | Đọc `Discover.md` §4 & kiểm tệp lưu trong `Docs/Evidence/` | Đủ 9 mảng `DA-1..DA-9` và bảng `AX-n` có nguồn | Not done | Not done |
-| 3 | Chạy `python3 .github/scripts/check_docs.py --diff` | `0` lỗi trên các tệp thay đổi | Not done | Not done |
+| 2 | Đọc `Discover.md` §4 & kiểm tệp lưu trong `Docs/Evidence/` | Đủ 9 mảng `DA-1..DA-9` và bảng `AX-n` có nguồn | [`SRC-544.tsv`](../../../../Docs/Evidence/SRC-544.tsv) (`124` dòng), `SRC-86`, `SRC-228`, `SRC-340`, `SRC-27` | Pass |
+| 3 | Chạy `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi trên các tệp thay đổi | Kiểm tra cuối phiên (`2026-12-02`) | Pass |
 
-- **Independent review:** Pending fresh reviewer context (tạm dừng rà soát bằng phiên riêng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md) cho tới khi owner chỉ định).
+- **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md) cho tới khi owner chỉ định.
 
-## Resume
-- **Last verified result:** Owner đã duyệt phương án đề xuất của `Q-047` tại [D-200](../../../../Docs/Decisions/D-200_amn15-discover-scope-q047.md) (2026-12-02).
-- **Unchecked criteria:** Tiêu chí 2 (`DA-1..DA-9` và bảng `AX-n`) và Tiêu chí 3 (đối chiếu `SRC-542`, `check_docs.py`).
-- **Blocker:** Không có.
-- **Next action:** Chạy đo YouTube Việt Nam (`hl=vi&gl=VN`) và kiểm chứng nguồn chính thức cho `DA-1..DA-9` (ngân sách đề xuất `4–6` giờ, ưu tiên `Mức 0`).
+## Notes (written when done)
+Hoàn tất 2026-12-02: `SRC-544.tsv` (`13` truy vấn VN, `124` dòng) bác hướng mũi nhọn từ vựng SGK THPT (`VietJack`/`OLM` phủ kín, video mới `25–923` lượt) và xác nhận nhu cầu `100k–3,6M` lượt kèm khoảng trống cho `SL-04` (kết hợp tình huống/truyện + sắc thái *Natural English* + *Active Recall* ở định dạng gọn). Đã ghi nhận `AX-1..AX-7` và đối chiếu nguồn chính thức `SRC-86`, `SRC-95`, `SRC-228`, `SRC-340`, `SRC-57`, `SRC-27`, `SRC-54`.

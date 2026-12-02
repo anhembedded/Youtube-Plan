@@ -175,3 +175,4 @@ Quan sát khi lưu: tiêu đề hiện tại của SRC-6 là "Disclosing use of 
 | SRC-374 | archive.seattletimes.com (AP, McNamara gặp Giáp 1995) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
 | SRC-375 | spokesman.com (AP, McNamara gặp Giáp 1995) | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
 | SRC-376 | archives.gov/milestone-documents/tonkin-gulf-resolution | 200 | .txt (tóm tắt, đọc 2026-11-13) | — |
+| SRC-544 | https://www.youtube.com/results (`hl=vi&gl=VN`, `13` truy vấn học tiếng Anh & `Global Success`, đo `2026-12-02`) | 200 | .tsv (`124` kết quả trang đầu) | — |

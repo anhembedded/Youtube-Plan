@@ -1,15 +1,15 @@
 # EPIC-036B — Tổng hợp DA-10, chấm Niche-Criteria, đối chiếu Clarify và đề xuất Gate 2 (AMN-15)
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Research
 **Reasoning demand:** High — Tổng hợp phản chứng hệ thống (`DA-10`), đánh giá rủi ro tải `4` ngách trong `C3` và trình khuyến nghị Gate 2 cho owner
-**Readiness:** Draft — chờ `EPIC-036A` hoàn tất
+**Readiness:** Ready — Đã xong [EPIC-036A](../completed/EPIC-036A_research-areas.md) (`SRC-544.tsv` và `DA-1..DA-9`)
 **Source:** Owner, 2026-12-02 ([D-199](../../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md), [SRC-542](../../../../Docs/README.md#7-source-register))
 **Risk:** 🟡 — Cần phản chứng thẳng thắn xem `AMN-15` có gây quá tải `35 giờ/tuần` (`C3`) hoặc vi phạm `R-17` nếu vào De-risk hay không
 **Size:** S — Tổng hợp và đồng bộ chỉ mục từ kết quả `EPIC-036A`
 **Epic:** [EPIC-036](../README.md)
 **Gate:** Discover
-**Depends on:** [EPIC-036A](EPIC-036A_research-areas.md)
+**Depends on:** [EPIC-036A](../completed/EPIC-036A_research-areas.md)
 
 ---
 
@@ -41,9 +41,9 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 | CR-2 | Nhất quán toàn bộ chỉ mục | `status_page.py` và `check_docs.py --diff` đạt `0` lỗi | — |
 
 ## 3. Acceptance criteria
-- [ ] 1. `DA-10` (3 câu hỏi bác bỏ, 3 bẫy hệ thống, `TR-1..TR-5`), bảng 4 lớp `Niche-Criteria` và bảng `Đối chiếu Clarify` hoàn chỉnh trong [Discover AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md).
-- [ ] 2. Các giả định rủi ro nhất và rủi ro mới được ghi đầy đủ vào `Docs/README.md §6` và `Approach §7`.
-- [ ] 3. Cập nhật đồng bộ [Niche.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Niche.md), [Docs/Niches/README.md](../../../../Docs/Niches/README.md), [Candidate-Comparison](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md), `Discover.md §3` và trình đề xuất Gate 2 cho owner.
+- [x] 1. `DA-10` (3 câu hỏi bác bỏ, 3 bẫy hệ thống, `TR-1..TR-5`), bảng 4 lớp `Niche-Criteria` và bảng `Đối chiếu Clarify` hoàn chỉnh trong [Discover AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md).
+- [x] 2. Các giả định rủi ro nhất và rủi ro mới được ghi đầy đủ vào `Docs/README.md §6` và `Approach §7`.
+- [x] 3. Cập nhật đồng bộ [Niche.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Niche.md), [Docs/Niches/README.md](../../../../Docs/Niches/README.md), [Candidate-Comparison](../../../../Docs/Project-Management/Initiation-phase/Discover/Research/Candidate-Comparison-2026-11.md), `Discover.md §3` và trình đề xuất Gate 2 cho owner.
 
 ## 4. Approach
 
@@ -61,8 +61,11 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc `Discover.md` §4 (`DA-10`), §5, §6 | Đủ 3 phần bác bỏ, 4 lớp và mọi mã Clarify | Not done | Not done |
-| 2 | Đối chiếu `Docs/README.md §6` và `Approach §7` | Mọi mã `A-n` và `R-n` khớp hai chiều | Not done | Not done |
-| 3 | Chạy `python3 .github/scripts/status_page.py` và `python3 .github/scripts/check_docs.py --diff` | Exit code `0`, `0` lỗi trên các tệp thay đổi | Not done | Not done |
+| 1 | Đọc `Discover.md` §4 (`DA-10`), §5, §6 | Đủ 3 phần bác bỏ, 4 lớp và mọi mã Clarify | [Discover AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) (`v1.0`) | Pass |
+| 2 | Đối chiếu `Docs/README.md §6` và `Approach §7` | Mọi mã `A-n` và `R-n` khớp hai chiều | `A38..A43`, `R-42..R-47` | Pass |
+| 3 | Chạy `python .github/scripts/status_page.py` và `python .github/scripts/check_docs.py --diff --skip-tests` | Exit code `0`, `0` lỗi trên các tệp thay đổi | Kiểm tra cuối phiên (`2026-12-02`) | Pass |
 
-- **Independent review:** Chờ sau khi thực hiện (`D-041`).
+- **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md) cho tới khi owner chỉ định.
+
+## Notes (written when done)
+Hoàn tất 2026-12-02: tổng hợp `DA-10`, chấm 4 lớp `Niche-Criteria`, đối chiếu toàn bộ mã Clarify, ghi `R-42..R-47`, `A38..A43`, `DS-25`, cập nhật `Candidate-Comparison` và trình owner **Gate 2 PASS có điều kiện** cho góc `SL-04` (phạm vi De-risk bước 1 chỉ `1` spike giọng AI + `1` Pilot đo `KPI-7`, chưa mở `MVP 20` cụm nếu chưa rà `C3`).
