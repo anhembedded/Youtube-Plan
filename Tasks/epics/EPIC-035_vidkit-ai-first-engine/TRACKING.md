@@ -23,7 +23,7 @@ gantt
 
     section Design
     EPIC-035U Spike y dinh truoc va sau      :done, u, 2026-12-02, 1d
-    EPIC-035A Triet ly AI-first va module intent:a, after u, 2d
+    EPIC-035A Triet ly AI-first va module intent:done, a, after u, 1d
     EPIC-035B Thiet ke 14 kha nang              :b, after a, 3d
     EPIC-035C Ra doc lap thiet ke               :c, after b, 2d
 
@@ -57,7 +57,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-035U](completed/EPIC-035U_spike-intent-rewrite.md) | Spike y dinh truoc va sau | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
-| [EPIC-035A](incomplete/EPIC-035A_ai-first-philosophy-and-intent-module.md) | Triet ly AI-first va module intent | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-035A](completed/EPIC-035A_ai-first-philosophy-and-intent-module.md) | Triet ly AI-first va module intent | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
 | [EPIC-035B](incomplete/EPIC-035B_design-fourteen-capabilities.md) | Thiet ke 14 kha nang | `main` / không PR | 🔴 | 🔵 Backlog | — |
 | [EPIC-035C](incomplete/EPIC-035C_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-035D](incomplete/EPIC-035D_intent-module-and-ai-first-rules.md) | Module intent va luat AI-first | `main` / không PR | 🔴 | 🔵 Backlog | — |
@@ -86,6 +86,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner duyệt phạm vi 14 khả năng (SRC-533) và hướng AI-first; lập epic 20 task: A, B thiết kế, C rà, D nền `intent`, E đến R 14 khả năng, S hướng dẫn, T rà. |
 | 2026-12-02 | EPIC-035U | Spike: SC-3 của `VP-021_en` viết bằng ý định, 12/12 khung `diff` 0, 487 → 75 dòng; owner yêu cầu trước khi thiết kế. |
+| 2026-12-02 | EPIC-035A | Xong thiết kế triết lý AI-first & module `intent` (`D-196`), nháp quy tắc mã §10, cập nhật `SAD.md`, mở `Q-046` chờ owner duyệt. |
 
 ---
 

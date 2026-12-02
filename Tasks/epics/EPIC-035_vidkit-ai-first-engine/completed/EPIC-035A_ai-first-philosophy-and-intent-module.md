@@ -1,6 +1,6 @@
 # EPIC-035A — Triết lý AI-first chung cho mọi module của `vidkit` và thiết kế module `intent` dịch ý định thành lớp
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Design
 **Reasoning demand:** High — đặt nguyên tắc cho mọi module và một tầng mới trong kiến trúc; phải dùng lại thứ đã có (`niche`, danh mục khóa, `--info`).
 **Readiness:** Ready — phạm vi owner duyệt (SRC-533, hướng AI-first 2026-12-02); đầu vào đủ; không phụ thuộc task nào.
@@ -48,10 +48,10 @@ AI viết `scenes.json`; `VP-021_en` 5.790 dòng cho 533,6 s (đo 2026-12-02). �
 | CR-3 | Đơn giản hơn cho AI | Ví dụ: một cảnh thật của `VP-021_en` viết lại bằng ý định, số dòng trước và sau | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. bản ghi triết lý của EPIC-035A có năm nguyên tắc, mỗi cái kèm cách kiểm bằng máy (CR-2).
-- [ ] 2. Thiết kế `intent` so ít nhất hai phương án (module mới hay mở rộng `niche`) và chọn một, có sơ đồ mũi tên nhập (CR-1).
-- [ ] 3. Một cảnh thật của `VP-021_en` viết lại bằng ý định trong bản ghi triết lý của EPIC-035A, số dòng trước và sau (CR-3).
-- [ ] 4. Nháp mục `§10 AI-first` của quy tắc mã và hàng SAD; câu hỏi owner ghi ở `Docs/README.md` §5.
+- [x] 1. bản ghi triết lý của EPIC-035A có năm nguyên tắc, mỗi cái kèm cách kiểm bằng máy (CR-2).
+- [x] 2. Thiết kế `intent` so ít nhất hai phương án (module mới hay mở rộng `niche`) và chọn một, có sơ đồ mũi tên nhập (CR-1).
+- [x] 3. Một cảnh thật của `VP-021_en` viết lại bằng ý định trong bản ghi triết lý của EPIC-035A, số dòng trước và sau (CR-3).
+- [x] 4. Nháp mục `§10 AI-first` của quy tắc mã và hàng SAD; câu hỏi owner ghi ở `Docs/README.md` §5.
 
 ## 4. Approach
 
@@ -80,9 +80,12 @@ AI viết `scenes.json`; `VP-021_en` 5.790 dòng cho 533,6 s (đo 2026-12-02). �
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc bản ghi triết lý của EPIC-035A | Năm nguyên tắc, mỗi cái có cách kiểm | Not done | Not done |
-| 2 | Đọc bản ghi triết lý của EPIC-035A §phương án | Hai phương án, một được chọn, có sơ đồ | Not done | Not done |
-| 3 | Đếm dòng trong ví dụ | Có số trước và sau | Not done | Not done |
-| 4 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
+| 1 | Đọc bản ghi triết lý của EPIC-035A | Năm nguyên tắc, mỗi cái có cách kiểm | [D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) §2 (2026-12-02) | Pass |
+| 2 | Đọc bản ghi triết lý của EPIC-035A §phương án | Hai phương án, một được chọn, có sơ đồ | [D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) §3.1–3.2 (3 phương án, chọn B `intent`, có sơ đồ Mermaid) | Pass |
+| 3 | Đếm dòng trong ví dụ | Có số trước và sau | [D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) §3.4 (`SC-3` `VP-021_en`: 487 → 75 dòng Mức 1 / 66 dòng Mức 2) | Pass |
+| 4 | `python3 .github/scripts/check_docs.py` | OK | `vidkit-code-rules.md` §10 (Draft), `SAD.md` §1 & §4, `Docs/README.md` (`D-196`, `Q-046`); `check_docs.py` PASS (2026-12-02) | Pass |
 
 - **Independent review:** Rà ở EPIC-035C.
+
+## Notes
+- **2026-12-02:** Hoàn thành `D-196`, nháp `vidkit-code-rules.md` §10, cập nhật `SAD.md` và mở `Q-046` chờ owner duyệt quy tắc mới. Chuyển tiếp `EPIC-035B`.

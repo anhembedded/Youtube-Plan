@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Design
 **Reasoning demand:** High — 14 khả năng chạm mô hình lớp, máy quay, màu, âm thanh, Remotion và định dạng.
-**Readiness:** Draft — chờ bản ghi của EPIC-035A.
+**Readiness:** Ready — `EPIC-035A` đã xong ([D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md)).
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🔴 — thiết kế làm `scenes.json` dài thêm hay dựng chậm hẳn.
 **Size:** L — một bản ghi, 14 mục, đo chi phí.
 **Epic:** [EPIC-035](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-035A](EPIC-035A_ai-first-philosophy-and-intent-module.md)
+**Depends on:** [EPIC-035A](../completed/EPIC-035A_ai-first-philosophy-and-intent-module.md) (xong)
 
 ---
 
@@ -79,6 +79,7 @@ Bảng 14 khả năng ở README epic §1 mục 4; khảo sát 2026-12-02 ở RE
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Đọc bản ghi thiết kế của EPIC-035B | 14 mục đủ bảng | Not done | Not done |
 | 2 | Đọc bảng chi phí | Có số đo | Not done | Not done |
-| 3 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
+| 3 | `python3 .github/scripts/check_docs.py` | OK (E–R đạt DoR) | Not done | Not done |
+| 4 | Đọc `tools/vidkit/docs/SPEC.md` | Có `VK-nnn` mới mốc `S` | Not done | Not done |
 
 - **Independent review:** Rà ở EPIC-035C.
