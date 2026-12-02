@@ -24,6 +24,7 @@ from .motion_bridge import open_motion_clip
 from .null_factory import NullFactory
 from .adjust_factory import AdjustFactory
 from .effect_factory import EffectFactory
+from .warp_factory import WarpFactory
 from .particles_factory import ParticlesFactory
 from .scene_file_reader import parse_layer_spec
 
@@ -354,6 +355,7 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
     registry.register("null", NullFactory)
     registry.register("adjust", AdjustFactory)
     registry.register("effect", EffectFactory)
+    registry.register("warp", WarpFactory)
     registry.register("particles", ParticlesFactory)
     registry.register("FX-19", lambda s=card_style: SourceTagFactory(style=s))
     registry.register("FX-20", lambda s=card_style: DatelineFactory(style=s))

@@ -142,6 +142,13 @@ FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("effects", "list", "Hiệu ứng ánh sáng theo thứ tự: tên (`glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`) hoặc `{name, ...số}`."),
         KeySpec("strength", "number", "Mức trộn kết quả với ảnh gốc từ 0 đến 1 (1 = đủ).", converted=True),
     )),
+    ("warp", (
+        KeySpec("wave", "any", "Sóng chạy dọc ảnh: `{amplitude, wavelength, speed}` (phần khung)."),
+        KeySpec("bend", "number", "Độ cong ngang của ảnh, phần bề rộng khung (giữa ảnh lệch nhiều nhất).", converted=True),
+        KeySpec("pins", "list", "Ghim kéo ảnh: `[{at: [x, y], to: [x, y]}]`, tọa độ theo phần khung (0 đến 1)."),
+        KeySpec("grid", "integer", "Số ô mỗi cạnh của lưới biến dạng (2 đến 64).", default=8, converted=True),
+        KeySpec("ease", "string", "Đường cong tăng độ biến dạng từ 0 đến 1 trong khoảng của lớp.", default="linear", converted=True),
+    )),
     ("particles", (
         KeySpec("preset", "string", "Loại hạt: `dust`, `embers`, `snow`, `rain` hoặc tên trong `pack.particle_presets`."),
         KeySpec("count", "integer", "Số hạt (0 đến 500; bản xem trước tối đa 100); mặc định theo loại hạt.", converted=True),

@@ -9,7 +9,7 @@
 **Size:** L — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036K](EPIC-036K_puppet-and-mesh-warp.md) (chuỗi một lối, D-199 §2.1)
+**Depends on:** [EPIC-036K](../completed/EPIC-036K_puppet-and-mesh-warp.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 

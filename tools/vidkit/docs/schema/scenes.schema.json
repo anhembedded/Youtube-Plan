@@ -6191,6 +6191,107 @@
                           }
                         }
                       }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "const": "warp"
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "bend": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Độ cong ngang của ảnh, phần bề rộng khung (giữa ảnh lệch nhiều nhất)."
+                          },
+                          "ease": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "default": "linear",
+                            "description": "Đường cong tăng độ biến dạng từ 0 đến 1 trong khoảng của lớp."
+                          },
+                          "grid": {
+                            "anyOf": [
+                              {
+                                "type": "integer"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "default": 8,
+                            "description": "Số ô mỗi cạnh của lưới biến dạng (2 đến 64)."
+                          },
+                          "pins": {
+                            "anyOf": [
+                              {
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Ghim kéo ảnh: `[{at: [x, y], to: [x, y]}]`, tọa độ theo phần khung (0 đến 1)."
+                          },
+                          "wave": {
+                            "description": "Sóng chạy dọc ảnh: `{amplitude, wavelength, speed}` (phần khung)."
+                          }
+                        }
+                      }
                     }
                   ],
                   "properties": {
@@ -6291,7 +6392,8 @@
                         "adjust",
                         "effect",
                         "null",
-                        "particles"
+                        "particles",
+                        "warp"
                       ]
                     },
                     "id": {

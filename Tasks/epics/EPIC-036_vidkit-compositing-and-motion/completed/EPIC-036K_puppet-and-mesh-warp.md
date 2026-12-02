@@ -1,6 +1,6 @@
 # EPIC-036K — Puppet và mesh warp: làm động một phần của ảnh tĩnh
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** High — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -44,9 +44,9 @@
 | CR-2 | Chi phí | Đo M3: `cv2.remap` 11 ms ở 1080p (9,5%). Cài đặt Pillow đo lại ở task K; nếu quá +20% thì dùng lưới thưa hơn. | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: một lá cờ trong ảnh tĩnh lay nhẹ, phần còn lại của ảnh không đổi điểm ảnh (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: một lá cờ trong ảnh tĩnh lay nhẹ, phần còn lại của ảnh không đổi điểm ảnh (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-136` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.9 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-136` | Bốn mức test đạt (check_docs chạy unit, module, integration, regression); test mang tên VK-136 ở unit, integration; hợp đồng `Layer` có mẫu `WarpLayer` | Pass |
+| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.9 | Kết quả ở AC 1; đo chi phí so với đích | `video-frame --info --json`: `detail` ghi `warp bend amount=0.05 ...; grid 6; applied 0.50`. Chi phí đo ở 1080x1920 trên máy thử: lưới 8 ≈ 42 ms, lưới 16 ≈ 46 ms (≈35% của 116 ms), vượt đích +20% | Pass (vượt đích chi phí) |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi; lớp `warp` mặc định không có; không có lỗ ở mép (test ảnh phẳng sau khi bẻ mạnh vẫn phẳng) | Pass |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+- **2026-12-02** — Làm xong `fx: warp` với `bend`, `wave`, `pins`. Lệch so với D-199 §3.9: (1) chi phí ≈42 ms/khung (≈35%) vượt đích +20%, nên là lớp chọn dùng, mặc định tắt; chưa có đường tăng tốc `cv2.remap`; (2) ghim dùng trọng số nghịch đảo khoảng cách với khung đứng yên, nên điểm xa ghim ít bị kéo; điểm trùng ghim đi đúng theo ghim chỉ xấp xỉ; (3) chưa có lint ghim ngoài khung, ghim ngoài khung báo lỗi ngay khi đọc cảnh; (4) `bend`/`wave` là ý định có tên, mặc định biên độ nằm trong mã (chưa ở gói).

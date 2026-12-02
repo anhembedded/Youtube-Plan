@@ -528,3 +528,13 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `seed` | `integer` | `0` | Hạt giống: cùng hạt giống thì cùng hình. |
 | `region` | `any` | — | Vùng rắc hạt `[x0, y0, x1, y1]` theo phần khung (0 đến 1); mặc định cả khung. |
 | `preset_def` | `any` | — | Do trình đọc điền từ `pack.particle_presets`; không tự viết. |
+
+## Hiệu ứng `warp`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `wave` | `any` | — | Sóng chạy dọc ảnh: `{amplitude, wavelength, speed}` (phần khung). |
+| `bend` | `number` | — | Độ cong ngang của ảnh, phần bề rộng khung (giữa ảnh lệch nhiều nhất). |
+| `pins` | `list` | — | Ghim kéo ảnh: `[{at: [x, y], to: [x, y]}]`, tọa độ theo phần khung (0 đến 1). |
+| `grid` | `integer` | `8` | Số ô mỗi cạnh của lưới biến dạng (2 đến 64). |
+| `ease` | `string` | `linear` | Đường cong tăng độ biến dạng từ 0 đến 1 trong khoảng của lớp. |
