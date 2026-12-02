@@ -6,6 +6,7 @@ from PIL import Image, ImageEnhance, ImageFilter
 from vidkit.core import Canvas, Ctx, Span
 
 from ..contracts.layer import Layer
+from .alpha_filter import join_alpha, split_alpha
 from ..models.adjust_spec import AdjustSpec
 from ..models.layer_kind import LayerKind
 
@@ -47,7 +48,7 @@ class AdjustmentLayer(Layer):
         s = self._spec
         if s.is_identity:
             return
-        below = canvas.image.convert("RGB")
+        below, alpha = split_alpha(canvas.image)
         out = below
         if s.brightness != 1.0:
             out = ImageEnhance.Brightness(out).enhance(s.brightness)
@@ -57,8 +58,9 @@ class AdjustmentLayer(Layer):
             out = ImageEnhance.Color(out).enhance(s.saturation)
         if s.blur > 0.0:
             out = out.filter(ImageFilter.GaussianBlur(s.blur))
+            alpha = alpha.filter(ImageFilter.GaussianBlur(s.blur)) if alpha is not None else None
         if s.tint_amount > 0.0:
             out = Image.blend(out, Image.new("RGB", out.size, s.tint), min(1.0, s.tint_amount))
         if s.strength < 1.0:
             out = Image.blend(below, out, max(0.0, s.strength))
-        canvas.paste(out.convert("RGBA"), (0, 0))
+        canvas.replace(join_alpha(out, alpha))

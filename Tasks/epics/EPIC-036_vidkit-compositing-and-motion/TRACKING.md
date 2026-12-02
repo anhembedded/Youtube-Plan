@@ -1,7 +1,7 @@
 # EPIC-036 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (17/17)
+- **Status:** 🟡 In progress (22/23)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -43,7 +43,14 @@ gantt
     section Close
     EPIC-036P Huong dan va quy trinh        :done, p, 2026-12-02, 1d
     EPIC-036Q Ra doc lap C den P            :done, q, 2026-12-02, 1d
-    Dong epic                              :milestone, m1, after q, 0d
+    section Sua thiet ke D-200
+    EPIC-036R Một biến đổi cho mỗi lớp, có điểm   :done, r, 2026-12-02, 1d
+    EPIC-036S Lớp nhóm và bộ lọc giữ kênh alpha   :done, s, 2026-12-02, 1d
+    EPIC-036T Bám chuyển động gắn trên lớp null  :done, t, 2026-12-02, 1d
+    EPIC-036U Mặc định ở gói cho G, J, K, L, M,   :done, u, 2026-12-02, 1d
+    EPIC-036V Các lệch còn lại theo D-200 §6  :done, v, 2026-12-02, 1d
+    EPIC-036W Đo lại D-200 §2 và rà độc lập R đế  :w, after v, 1d
+    Dong epic                              :milestone, m1, after w, 0d
 ```
 
 ---
@@ -69,6 +76,12 @@ gantt
 | [EPIC-036O](completed/EPIC-036O_alpha-export-and-proxy.md) | Xuat alpha va proxy | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
 | [EPIC-036P](completed/EPIC-036P_guides-and-workflows.md) | Huong dan va quy trinh | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
 | [EPIC-036Q](completed/EPIC-036Q_review-c-to-p.md) | Ra doc lap C den P | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-036R](completed/EPIC-036R_transform-per-layer.md) | Một biến đổi cho mỗi lớp, có điểm neo (D | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
+| [EPIC-036S](completed/EPIC-036S_group-layer-and-alpha.md) | Lớp nhóm và bộ lọc giữ kênh alpha (D-200 | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-036T](completed/EPIC-036T_track-on-null.md) | Bám chuyển động gắn trên lớp `null` và ` | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-036U](completed/EPIC-036U_pack-defaults.md) | Mặc định ở gói cho G, J, K, L, M, N, O ( | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
+| [EPIC-036V](completed/EPIC-036V_remaining-deviations.md) | Các lệch còn lại theo D-200 §6 | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
+| [EPIC-036W](incomplete/EPIC-036W_remeasure-and-review.md) | Đo lại D-200 §2 và rà độc lập R đến V | `main` / không PR | 🟡 | 🔵 Backlog | — |
 
 ---
 
@@ -78,6 +91,11 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
 | 2026-12-02 | EPIC-036A | Đo trước ba chỗ (banding: ghép 16 bit không thêm mức xám; bám chuyển động: Lucas-Kanade 1,18 px; chi phí dựng); viết D-199 (Proposed), `VK-128..140`, DoR của C đến O; mở Q-047, Q-048, Q-049; C đến O giữ `Blocked` |
+| 2026-12-02 | EPIC-036V | Các lệch còn lại (một phần). |
+| 2026-12-02 | EPIC-036U | Mặc định ở gói (VK-144). |
+| 2026-12-02 | EPIC-036T | Bám trên lớp null và LINT-TRACK-LOST (VK-143). |
+| 2026-12-02 | EPIC-036S | Lớp nhóm và bộ lọc giữ alpha (VK-142). |
+| 2026-12-02 | EPIC-036R | Một biến đổi mỗi lớp (VK-141). |
 | 2026-12-02 | EPIC-036Q | Rà C đến P; sửa 2 lỗi chặn và N1 đến N4, N7. |
 | 2026-12-02 | EPIC-036P | Cập nhật 6 hướng dẫn. |
 | 2026-12-02 | EPIC-036L | L: vignette số thực + dithering, lint LINT-BANDING; không làm --linear |

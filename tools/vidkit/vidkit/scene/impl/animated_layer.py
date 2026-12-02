@@ -4,13 +4,15 @@ from __future__ import annotations
 import math
 from PIL import Image
 
-from vidkit.core import Canvas, Ctx, Rect, Span
+from vidkit.core import Canvas, Ctx, ImagePatch, Rect, Span
 
 from ..contracts.layer import Layer
 from ..contracts.layer_motion import LayerMotion
 from ..models.layer_kind import LayerKind
 
 __all__ = ["AnimatedLayer"]
+
+TILE_PAD = 0.02   # share of the reference frame width added around a layer's bounds when it is cut out
 
 
 class AnimatedLayer(Layer):
@@ -96,26 +98,30 @@ class AnimatedLayer(Layer):
         hw, hh = (b.x1 - b.x0) * scale / 2.0, (b.y1 - b.y0) * scale / 2.0
         return Rect(cx - hw, cy - hh, cx + hw, cy + hh)
 
+    def _tile(self, off: Canvas, t: float, ctx: Ctx, size: tuple[int, int]) -> tuple[Image.Image, tuple[float, float]]:
+        """Cut from the drawn layer a tile that is symmetric about its anchor (the centre of the layer's bounds, or of the frame when it has none); only the tile is scaled and turned."""
+        b = self._inner.bounds(t, ctx, size)
+        if b is None:
+            return off.image, (size[0] / 2.0, size[1] / 2.0)
+        ax, ay = (b.x0 + b.x1) / 2.0, (b.y0 + b.y1) / 2.0
+        pad = max(1.0, ctx.theme.reference_width * TILE_PAD)       # room for a blur or a glow past the bounds
+        hw, hh = (b.x1 - b.x0) / 2.0 + pad, (b.y1 - b.y0) / 2.0 + pad
+        box = (round(ax - hw), round(ay - hh), round(ax + hw), round(ay + hh))
+        return off.image.crop(box), ((box[0] + box[2]) / 2.0, (box[1] + box[3]) / 2.0)
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         dx, dy, scale, opacity, rotate = self._motion.sample(t, self._inner.span)
-        if opacity <= 0.0 or scale <= 0.0:
+        if opacity <= 0.0 or scale <= 0.0 or self._inner.blank:
             return
         if ctx.canvas_factory is None:
             from ..models.errors import SceneError
             raise SceneError("AnimatedLayer requires ctx.canvas_factory", fix="set ctx.canvas_factory")
         off = ctx.canvas_factory.create_clear(canvas.size)
         self._inner.draw(off, t, ctx)
-        img = off.image
+        img, (cx, cy) = self._tile(off, t, ctx, canvas.size)
         if not math.isclose(scale, 1.0):
-            nw, nh = max(1, round(img.width * scale)), max(1, round(img.height * scale))
-            scaled = img.resize((nw, nh), Image.Resampling.BILINEAR)
-            frame = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-            frame.paste(scaled, ((canvas.size[0] - nw) // 2, (canvas.size[1] - nh) // 2))
-            img = frame
+            img = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.Resampling.BILINEAR)
         if not math.isclose(rotate, 0.0):
-            img = img.rotate(-rotate, resample=Image.Resampling.BILINEAR, expand=False)
-        if not (math.isclose(dx, 0.0) and math.isclose(dy, 0.0)):
-            shifted = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-            shifted.paste(img, (round(dx), round(dy)))
-            img = shifted
-        canvas.composite(img, opacity=max(0.0, min(1.0, opacity)))
+            img = img.rotate(-rotate, resample=Image.Resampling.BILINEAR, expand=True)
+        origin = (round(cx + dx - img.width / 2.0), round(cy + dy - img.height / 2.0))
+        canvas.composite(ImagePatch(img, origin), opacity=max(0.0, min(1.0, opacity)))

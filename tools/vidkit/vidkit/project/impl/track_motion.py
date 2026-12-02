@@ -35,6 +35,16 @@ class TrackMotion(LayerMotion):
         u = (ct - a[0]) / (b[0] - a[0]) if b[0] > a[0] else 0.0
         return a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u
 
+    @property
+    def lost_at_second(self) -> float | None:
+        """The clip second the path is lost from, or `None` when it never is."""
+        return min(self._lost) if self._lost else None
+
+    @property
+    def origin(self) -> float:
+        """The clip second that is layer second 0."""
+        return self._origin
+
     def is_lost(self, ct: float) -> bool:
         """True when the path ended or the region could not be followed at clip second `ct`."""
         return bool(self._lost) and ct >= min(self._lost) - 1e-9

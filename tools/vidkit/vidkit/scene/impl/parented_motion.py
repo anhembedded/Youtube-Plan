@@ -28,6 +28,11 @@ class ParentedMotion(LayerMotion):
     def __init__(self, own: LayerMotion | None, parent: LayerMotion, parent_span: Span, offset: tuple[float, float] = (0.0, 0.0)) -> None:
         self._own, self._parent, self._parent_span, self._offset = own, parent, parent_span, offset
 
+    @property
+    def own(self) -> LayerMotion | None:
+        """The child's own motion before the parent's is added."""
+        return self._own
+
     def sample(self, t: float, span: Span) -> _Sample:
         pdx, pdy, psc, pop, prot = self._parent.sample(t, self._parent_span)
         cdx, cdy, csc, cop, crot = self._own.sample(t, span) if self._own is not None else (0.0, 0.0, 1.0, 1.0, 0.0)

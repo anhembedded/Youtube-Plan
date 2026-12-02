@@ -21,6 +21,7 @@ from .gap_factories import CellGridFactory, EditorialTitleFactory, NightGradeFac
 from .plate_options import map_style_named, plate_options
 from .factory_helpers import checked_make, box_of, highlight_mark, lookup, need, span_of, subjects_of, two_of
 from .motion_bridge import open_motion_clip
+from .group_factory import GroupFactory
 from .null_factory import NullFactory
 from .adjust_factory import AdjustFactory
 from .effect_factory import EffectFactory
@@ -354,6 +355,7 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
     painter = EditorialCardPainter() if style_name == "editorial" else LabelCardPainter() if style_name == "label" else PanelCardPainter()
     card_style = LabelCardStyle() if style_name == "label" else PanelCardStyle()
     registry.register("null", NullFactory)
+    registry.register("group", GroupFactory)
     registry.register("adjust", AdjustFactory)
     registry.register("effect", EffectFactory)
     registry.register("warp", WarpFactory)

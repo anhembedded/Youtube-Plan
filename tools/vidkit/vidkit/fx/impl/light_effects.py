@@ -21,6 +21,8 @@ class Glow(LightEffect):
     def __init__(self, radius: float, strength: float, threshold: float) -> None:
         self._radius, self._strength, self._threshold = radius, strength, threshold
 
+    grows = True   # the light it adds past the shape raises the alpha, so a glow on a clear sheet shows
+
     def apply(self, image: Image.Image, t: float, local: float) -> Image.Image:
         small = image.reduce(4)   # a sixteenth of the pixels: the blur is soft anyway
         lut = [round(v * self._strength) if v >= self._threshold else 0 for v in range(256)] * 3

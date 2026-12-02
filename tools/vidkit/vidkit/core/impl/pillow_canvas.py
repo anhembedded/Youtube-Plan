@@ -27,6 +27,7 @@ class PillowCanvas(Canvas):
 
     def __init__(self, size: tuple[int, int], background: Colour = (0, 0, 0), clear: bool = False) -> None:
         self._image = Image.new("RGBA", size, background + (0 if clear else 255,))
+        self._clear = clear
 
     @property
     def image(self) -> Image.Image:
@@ -38,6 +39,14 @@ class PillowCanvas(Canvas):
 
     def fill(self, colour: Colour) -> None:
         self._image.paste(colour + (255,), (0, 0, *self._image.size))
+
+    def replace(self, image: Image.Image) -> None:
+        if image.size != self._image.size:
+            raise ValueError(f"image size {image.size} differs from canvas size {self._image.size}")
+        rgba = image.convert("RGBA")
+        if not self._clear:
+            rgba.putalpha(255)
+        self._image.paste(rgba, (0, 0))
 
     def composite(self, layer: Image.Image | ImagePatch, opacity: float = 1.0) -> None:
         if opacity <= 0.0:

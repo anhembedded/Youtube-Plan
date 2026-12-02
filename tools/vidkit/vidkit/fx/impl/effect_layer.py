@@ -6,7 +6,7 @@ from collections.abc import Sequence
 from PIL import Image
 
 from vidkit.core import Canvas, Ctx, Span
-from vidkit.scene import Layer, LayerKind
+from vidkit.scene import Layer, LayerKind, grow_alpha, join_alpha, split_alpha
 
 from ..contracts.light_effect import LightEffect
 
@@ -47,11 +47,13 @@ class EffectLayer(Layer):
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         if not self._effects or self._strength <= 0.0:
             return
-        below = canvas.image.convert("RGB")
+        below, alpha = split_alpha(canvas.image)
         local = min(1.0, max(0.0, (t - self._span[0]) / max(1e-9, self._span[1] - self._span[0])))
         out = below
         for effect in self._effects:
-            out = effect.apply(out, t, local)
+            before, out = out, effect.apply(out, t, local)
+            if getattr(effect, "grows", False):
+                alpha = grow_alpha(alpha, before, out)
         if self._strength < 1.0:
             out = Image.blend(below, out, self._strength)
-        canvas.paste(out.convert("RGBA"), (0, 0))
+        canvas.replace(join_alpha(out, alpha))

@@ -30,7 +30,7 @@ class FootageFactory(LayerFactory):
             raise VidkitError(f"the FX-17 entry names the clip {va}, which `clips` of the scene file does not list", scene=scope.name,
                               fix='add "clips": {"%s": "../clips/<file>.mp4"} to the scene file, relative to the images folder' % va)
         span, speed = span_of(spec, scope), spec.speed
-        remap = remapper_of(spec.extra, span[1] - span[0], speed, scope.name)
+        remap = remapper_of(spec.extra, span[1] - span[0], speed, scope.name, scope.at, span[0])
         seconds, start = (remap.max_source(span[1] - span[0]) if remap else (span[1] - span[0]) * speed), spec.from_sec
         if seconds <= 0 or start < 0:
             raise VidkitError(f"the FX-17 entry plays {seconds:g} s from {start:g} s", scene=scope.name, fix="use a `span` that ends after it starts, a `speed` above 0 and a `from` of 0 or more")

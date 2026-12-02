@@ -23,7 +23,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `source_size` | `integer` | — | Cỡ chữ mặc định của dòng nguồn. |
 | `subjects` | `object` | — | Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này. |
 | `picture_tones` | `object` | — | Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`. |
-| `pack` | `object` | — | Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`). |
+| `pack` | `object` | — | Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`); `pack.defaults` điền các số lớp để trống (`effect`, `effect_params`, `react`, `depth`, VK-144). |
 | `registry` | `object` | — | Sổ tra cứu dùng chung của video (`places`, `credits`, `pictures`, `regions`). |
 | `look` | `string` | — | Tên tông màu ngách áp dụng khi dựng bản cuối (`D-197`, `VK-116`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
@@ -519,6 +519,12 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 |---|---|---|---|
 | `effects` | `list` | — | Hiệu ứng ánh sáng theo thứ tự: tên (`glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`) hoặc `{name, ...số}`. |
 | `strength` | `number` | — | Mức trộn kết quả với ảnh gốc từ 0 đến 1 (1 = đủ). |
+
+## Hiệu ứng `group`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `layers` | `list` | — | Các lớp của nhóm, vẽ từ dưới lên trên một tờ trong suốt; `adjust`, `effect`, `warp` trong nhóm chỉ đọc các lớp bên dưới nó trong nhóm (VK-142). Khoá của lớp con kiểm khi dựng, không có cảnh báo khoá lạ. |
 
 ## Hiệu ứng `null`
 

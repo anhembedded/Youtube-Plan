@@ -35,5 +35,9 @@ class NullLayer(Layer):
     def text(self) -> str:
         return ""
 
+    @property
+    def blank(self) -> bool:
+        return True
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         return None

@@ -13,6 +13,9 @@ from ..models.envelope_samples import EnvelopeSamples
 
 __all__ = ["WaveEnvelopeAnalyst"]
 
+REFERENCE_PERCENTILE = 0.98
+REFERENCE_MIN_HOPS = 50
+
 
 class WaveEnvelopeAnalyst(EnvelopeAnalyst):
     """RMS of every `hop` seconds of a 16-bit WAV file, channels averaged, scaled to 0..1.
@@ -38,8 +41,15 @@ class WaveEnvelopeAnalyst(EnvelopeAnalyst):
         data.frombytes(raw[: len(raw) - len(raw) % 2])
         step = max(1, round(rate * self.hop)) * ch
         rms = [self._rms(data[i:i + step]) for i in range(0, len(data), step)]
-        peak = max(rms, default=0.0)
-        return EnvelopeSamples(step / ch / rate, tuple(v / peak if peak > 0 else 0.0 for v in rms))
+        ref = self._reference(rms)
+        return EnvelopeSamples(step / ch / rate, tuple(min(1.0, v / ref) if ref > 0 else 0.0 for v in rms))
+
+    @staticmethod
+    def _reference(rms: list[float]) -> float:
+        """The loudness that counts as 1: the 98th percentile of the hops, so one click or plosive does not flatten the rest (the peak is used when there are fewer than 50 hops)."""
+        if len(rms) < REFERENCE_MIN_HOPS:
+            return max(rms, default=0.0)
+        return sorted(rms)[min(len(rms) - 1, int(len(rms) * REFERENCE_PERCENTILE))]
 
     @staticmethod
     def _rms(block: array.array) -> float:

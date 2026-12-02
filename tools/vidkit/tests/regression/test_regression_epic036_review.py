@@ -138,6 +138,19 @@ class TestRegressionEpic036Review(unittest.TestCase):
             PngSequenceEncoder().encode(iter([frame] * 2), comp, None, out)
             self.assertEqual(len(list(out.glob("*.png"))), 2)
 
+    def test_regression_a_scaled_small_layer_grows_about_its_own_centre(self):
+        """Incident of 2026-12-02, D-200 section 2.2: `AnimatedLayer` scaled and turned the whole frame about the frame centre, so a label at a corner drifted to the edge and cost 60 ms a frame; it now grows about its own centre."""
+        from vidkit.core import Rect
+        from vidkit.scene import AnimatedLayer, KeyframeLayerMotion
+
+        class Corner(_Flat):
+            def bounds(self, t, ctx, size):
+                return Rect(0, 0, 20, 20)
+        canvas = PillowCanvasFactory().create((200, 200), (0, 0, 0))
+        AnimatedLayer(Corner((255, 0, 0, 255), (0, 0, 20, 20)), KeyframeLayerMotion(((0.0, 0.0, 0.0, 2.0, 1.0, 0.0),))).draw(canvas, 0.5, make_ctx())
+        box = canvas.image.convert("RGB").getbbox()
+        self.assertTrue(26 <= box[2] <= 34, box)      # centred on (10,10), 40 px wide: spans -10..30 and is cut at 0 (about the frame centre it would be off the frame)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -38,7 +38,7 @@ TOP_KEYS: tuple[KeySpec, ...] = (
     KeySpec("source_size", "integer", "Cỡ chữ mặc định của dòng nguồn.", converted=True),
     KeySpec("subjects", "object", "Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này."),
     KeySpec("picture_tones", "object", "Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`."),
-    KeySpec("pack", "object", "Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`)."),
+    KeySpec("pack", "object", "Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`); `pack.defaults` điền các số lớp để trống (`effect`, `effect_params`, `react`, `depth`, VK-144)."),
     KeySpec("registry", "object", "Sổ tra cứu dùng chung của video (`places`, `credits`, `pictures`, `regions`)."),
     KeySpec("look", "string", "Tên tông màu ngách áp dụng khi dựng bản cuối (`D-197`, `VK-116`)."),
     KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
@@ -134,6 +134,9 @@ COMMON_LAYER_KEYS: tuple[KeySpec, ...] = (
 
 FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
     ("null", ()),
+    ("group", (
+        KeySpec("layers", "list", "Các lớp của nhóm, vẽ từ dưới lên trên một tờ trong suốt; `adjust`, `effect`, `warp` trong nhóm chỉ đọc các lớp bên dưới nó trong nhóm (VK-142). Khoá của lớp con kiểm khi dựng, không có cảnh báo khoá lạ.", converted=True),
+    )),
     ("adjust", (
         KeySpec("look", "string", "Tên tông màu trong `pack.looks` (thay bằng các số bên dưới khi đọc cảnh)."),
         KeySpec("brightness", "number", "Độ sáng của mọi lớp bên dưới (1 = giữ nguyên).", converted=True),

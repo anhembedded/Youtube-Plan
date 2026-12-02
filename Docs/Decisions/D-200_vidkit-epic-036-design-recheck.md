@@ -2,7 +2,7 @@
 
 **Scope:** [EPIC-036](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md), thiết kế [D-199](D-199_vidkit-thirteen-compositing-and-motion-capabilities.md)
 **Date:** 2026-12-02
-**Status:** Proposed (cần owner duyệt phương án ở §5 trước khi mở task sửa)
+**Status:** Accepted (owner chọn OPT-B trong chat ngày 2026-12-02: "chọn OPT-B, chạy hết R đến W luôn")
 **Decided by:** Trợ lý đề xuất; owner quyết. Không thêm gói bên thứ ba.
 **Answers:** yêu cầu của owner trong chat ngày 2026-12-02: *"Do lai dessign cua ca epic nay"*
 

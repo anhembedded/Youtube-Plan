@@ -52,4 +52,4 @@ class WarpLayer(Layer):
         amount = self._amount(t)
         if amount <= 0.0:
             return
-        canvas.paste(self._mesh.apply(canvas.image.convert("RGB"), self._field, t, amount).convert("RGBA"), (0, 0))
+        canvas.replace(self._mesh.apply(canvas.image, self._field, t, amount))

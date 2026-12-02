@@ -8,7 +8,7 @@ from pathlib import Path
 
 from vidkit.audio import CueClipper, DeliveryCueClipper, SrtReader, SrtWriter, SubtitleReader, SubtitleWriter
 from vidkit.core import DeliveryPlan, SubtitleTrack, TransparentCanvasFactory, VidkitError
-from vidkit.media import FfmpegEncoder, FfmpegSoundMixer, FfmpegTrackCutter, PngSequenceEncoder, ProResAlphaEncoder
+from vidkit.media import FfmpegEncoder, FfprobeAlphaProbe, FfmpegSoundMixer, FfmpegTrackCutter, PngSequenceEncoder, ProResAlphaEncoder
 from vidkit.render import AlphaSceneRenderer, MonotonicStopwatch
 from vidkit.scene import SceneSlice
 
@@ -133,6 +133,8 @@ class StandardSceneCommand(SceneCommand):
             renderer = AlphaSceneRenderer(MonotonicStopwatch())
             target = out / f"{stem}_{name}_alpha" if options.alpha == "png" else out / f"{stem}_{name}_alpha.mov"
             renderer.render(SceneSlice(built.scene, first, frames, f"{stem} {name}"), ctx, encoder, None, target)
+            if options.alpha != "png" and not FfprobeAlphaProbe().has_alpha(target):
+                raise VidkitError(f"{target.name} has no alpha channel although it was exported with `--alpha {options.alpha}`", file=str(target), fix="use `--alpha png`, or an ffmpeg build with the `prores_ks` encoder")
             self._reporter.info(f"{target}: {name} alpha {options.alpha}, {renderer.transparent_share * 100:.1f}% of the pixels are transparent, lowest alpha of the first frame {renderer.first_alpha_min}")
             self._reporter.record_output("alpha", target)
         return 0

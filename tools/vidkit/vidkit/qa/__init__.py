@@ -6,6 +6,7 @@ from .contracts.storyboard import StoryboardSheet
 from .impl.ai_disclosure_rule import AiDisclosureRule
 from .impl.aspect_ratio_rule import AspectRatioRule
 from .impl.banding_rule import BandingRule
+from .impl.track_lost_rule import TrackLostRule
 from .impl.contrast_rule import ContrastRule
 from .impl.default_motion_analyzer import DefaultMotionAnalyzer
 from .impl.delivery_checks import DeliveryChecks
@@ -33,4 +34,4 @@ from .models.review import CheckRow, Levels, ReviewProfile, Sheets, SubtitleLine
 from .models.timeline_item import Item
 
 __all__ = ["DeliveryChecker", "DeliveryChecks", "SubtitleExtractor", "AiDisclosureRule", "AspectRatioRule", "CheckFailed", "CheckRow", "FactsChecker", "Finding", "FootageFitRule", "FrameGrabber", "GridSheetMaker", "Levels", "LintFailed", "LintRule", "Linter", "MapContentRule", "MediaMeter", "MediaProbe", "MeterVideoChecks", "PillowStoryboardSheet", "ReviewProfile", "SheetMaker", "Sheets", "StoryboardSheet", "SubtitleLine", "VideoChecks", "ProbeFactsChecker", "QaError", "RuleLinter",
-           "BandingRule", "ContrastRule", "DefaultMotionAnalyzer", "GlyphRule", "Item", "LookDriftRule", "MaskSubjectRule", "MotionAnalyzer", "SafeAreaRule", "SourceLineRule", "StillnessRule", "SubjectRule", "TextOverlapRule", "TransitionFloorRule", "UnknownLayerRule", "ink_rects", "items"]
+           "BandingRule", "ContrastRule", "DefaultMotionAnalyzer", "GlyphRule", "Item", "LookDriftRule", "MaskSubjectRule", "MotionAnalyzer", "SafeAreaRule", "SourceLineRule", "StillnessRule", "SubjectRule", "TextOverlapRule", "TrackLostRule", "TransitionFloorRule", "UnknownLayerRule", "ink_rects", "items"]

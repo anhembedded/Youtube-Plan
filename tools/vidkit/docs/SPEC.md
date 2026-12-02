@@ -196,6 +196,10 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-137 | Vignette tính bằng số thực có dithering (`precision`, `dither`) và lint banding (`LINT-BANDING`); không có ghép tuyến tính `--linear` (xem Notes EPIC-036L) | D-199 §3.10 | Test: cùng hạt giống cùng ảnh; lint bắt gradient có bậc dài | M4 · B |
 | VK-138 | Camera 3D và độ sâu trường ảnh (`depth`, `focus_depth`) | D-199 §3.11 | Test: lớp ở tiêu cự không mờ; lớp tĩnh chỉ mờ một lần | M4 · B |
 | VK-139 | Chuyển động theo âm thanh (`react`) qua đường bao âm lượng | D-199 §3.12 | Test: đường bao khớp tín hiệu; im lặng thì đứng yên | M4 · B |
+| VK-144 | Mặc định ở gói (`pack.defaults`): cường độ và số của hiệu ứng có tên, `react`, `depth` | D-200 §4 | Test: khoá lớp tự viết thắng mặc định; lớp trong nhóm cũng được điền | M4 · B |
+| VK-143 | Bám chuyển động trên lớp `null` và luật `LINT-TRACK-LOST` | D-200 §5.2 | Test: lớp con đi theo `null` có `track`; luật báo giây mất dấu | M4 · B |
+| VK-142 | Lớp nhóm (`group`) và bộ lọc giữ kênh alpha | D-200 §5.2 | Test: bộ lọc trong nhóm chỉ chạm lớp trong nhóm; `adjust`, `effect`, `warp` giữ nền trong suốt; `--alpha` ra nền trong suốt | M4 · B |
+| VK-141 | Một biến đổi cho mỗi lớp: mọi nguồn chuyển động (`keys`, `react`, `track`, `parent`) gộp một lần, phóng và xoay quanh tâm của chính lớp, chỉ vẽ phần chứa lớp | D-200 §5.2 | Test: phóng lấy tâm lớp; con theo toàn bộ chuyển động của cha; chi phí thêm không quá 3 ms ở 1080p | M4 · B |
 | VK-140 | Xuất có alpha (`video-scene --alpha`) và proxy (lệnh `video-proxy`) | D-199 §3.13 | Test: tệp có kênh alpha; chuỗi PNG đúng số khung; proxy nhỏ hơn nguồn | M4 · B |
 
 ## 4. Mốc và yêu cầu

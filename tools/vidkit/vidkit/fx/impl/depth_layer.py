@@ -5,7 +5,7 @@ import math
 
 from PIL import Image, ImageFilter
 
-from vidkit.core import Canvas, Ctx, Rect, Span, VidkitError
+from vidkit.core import Canvas, Ctx, ImagePatch, Rect, Span, VidkitError
 from vidkit.scene import Layer, LayerKind
 
 __all__ = ["DepthLayer", "MAX_TILT"]
@@ -71,13 +71,24 @@ class DepthLayer(Layer):
         quad = (-top, 0, w + top, 0, w + bottom, h, -bottom, h)   # source corners NW, NE, SE, SW as seen by the target rectangle
         return img.transform(img.size, Image.QUAD, quad, Image.BILINEAR)
 
+    def _blurred(self, img: Image.Image) -> Image.Image:
+        """Blur at a quarter of the size (D-199 3.11)."""
+        small = img.reduce(BLUR_SCALE).filter(ImageFilter.GaussianBlur(max(0.5, self._blur / BLUR_SCALE)))
+        return small.resize(img.size, Image.BILINEAR)
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         off = ctx.canvas_factory.create_clear(canvas.size)
         self._inner.draw(off, t, ctx)
-        img = off.image
+        img, origin = off.image, (0, 0)
+        b = self._inner.bounds(t, ctx, canvas.size) if self._blur > 0.0 and not self._tilt else None
+        if b is not None:                       # blur only the part that holds the layer, plus room for the blur to spread
+            pad = round(self._blur * 3) + BLUR_SCALE
+            box = (max(0, int(b.x0) - pad), max(0, int(b.y0) - pad), min(canvas.size[0], int(b.x1) + pad + 1), min(canvas.size[1], int(b.y1) + pad + 1))
+            if box[2] > box[0] and box[3] > box[1]:
+                canvas.composite(ImagePatch(self._blurred(img.crop(box)), box[:2]))
+            return
         if self._blur > 0.0:
-            small = img.reduce(BLUR_SCALE).filter(ImageFilter.GaussianBlur(max(0.5, self._blur / BLUR_SCALE)))
-            img = small.resize(img.size, Image.BILINEAR)
+            img = self._blurred(img)
         if self._tilt:
             img = self._keystone(img, self._tilt)
         canvas.composite(img)

@@ -5810,6 +5810,42 @@
             "if": {
               "properties": {
                 "fx": {
+                  "const": "group"
+                }
+              },
+              "required": [
+                "fx"
+              ]
+            },
+            "then": {
+              "properties": {
+                "layers": {
+                  "anyOf": [
+                    {
+                      "type": "array"
+                    },
+                    {
+                      "additionalProperties": false,
+                      "properties": {
+                        "$lang": {
+                          "type": "object"
+                        }
+                      },
+                      "required": [
+                        "$lang"
+                      ],
+                      "type": "object"
+                    }
+                  ],
+                  "description": "Các lớp của nhóm, vẽ từ dưới lên trên một tờ trong suốt; `adjust`, `effect`, `warp` trong nhóm chỉ đọc các lớp bên dưới nó trong nhóm (VK-142). Khoá của lớp con kiểm khi dựng, không có cảnh báo khoá lạ."
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "fx": {
                   "const": "null"
                 }
               },
@@ -6163,6 +6199,7 @@
               "FX-29",
               "adjust",
               "effect",
+              "group",
               "null",
               "particles",
               "warp"

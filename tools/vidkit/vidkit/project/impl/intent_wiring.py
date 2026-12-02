@@ -11,13 +11,13 @@ from vidkit.intent import (
 )
 from vidkit.core import StandardEasingResolver
 from vidkit.fx import DepthLayer
-from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
+from vidkit.scene import AnimatedLayer, ComposedMotion, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
 
 from .envelope_motion import react_motion
 from .track_motion import track_motion
 from ..models.scene_model import BaseLayerSpec, Diagnostic
 
-__all__ = ["expand_intent_scenes", "resolve_easings", "resolve_looks", "wrap_layer_ai_first"]
+__all__ = ["resolve_pack_defaults", "expand_intent_scenes", "resolve_easings", "resolve_looks", "wrap_layer_ai_first"]
 
 
 def _check_intent_keys(obj: dict, allowed: tuple[str, ...], file: str, scene: str, ptr: str, diags: list[Diagnostic]) -> None:
@@ -82,6 +82,45 @@ def resolve_particle_presets(scenes: object, presets: object) -> None:
                 layer.setdefault("preset_def", table[layer["preset"]])
 
 
+def _walk_layers(scenes: object):
+    """Every layer dict of every scene, the layers inside a `group` included."""
+    def inside(layers):
+        for layer in layers if isinstance(layers, list) else ():
+            if isinstance(layer, dict):
+                yield layer
+                yield from inside(layer.get("layers"))
+    for sc in scenes if isinstance(scenes, list) else ():
+        yield from inside(sc.get("layers") if isinstance(sc, dict) else None)
+
+
+def resolve_pack_defaults(scenes: object, defaults: object) -> None:
+    """Fill what a layer leaves out from `pack.defaults` (D-196 principle 2, VK-144): `effect.strength`, `effect_params.<name>` (for the named light effects), `react.amount` and `react.property`, `depth.blur_max` and `depth.focus_depth`. A key the layer writes always wins."""
+    table = defaults if isinstance(defaults, dict) else {}
+    params = table.get("effect_params") if isinstance(table.get("effect_params"), dict) else {}
+    for layer in _walk_layers(scenes):
+        if layer.get("fx") == "effect":
+            for k in ("strength",):
+                if isinstance(table.get("effect"), dict) and k in table["effect"]:
+                    layer.setdefault(k, table["effect"][k])
+            layer["effects"] = [_with_params(e, params) for e in layer.get("effects", [])] if isinstance(layer.get("effects"), list) else layer.get("effects")
+        if isinstance(layer.get("react"), dict) and isinstance(table.get("react"), dict):
+            for k in ("amount", "property"):
+                if k in table["react"]:
+                    layer["react"].setdefault(k, table["react"][k])
+        if ("depth" in layer or "tilt_deg" in layer) and isinstance(table.get("depth"), dict):
+            for k in ("blur_max", "focus_depth"):
+                if k in table["depth"]:
+                    layer.setdefault(k, table["depth"][k])
+
+
+def _with_params(entry: object, params: dict) -> object:
+    """A named light effect with the pack's numbers under it; the layer's own numbers win."""
+    name = entry if isinstance(entry, str) else entry.get("name") if isinstance(entry, dict) else None
+    if not isinstance(name, str) or not isinstance(params.get(name), dict):
+        return entry
+    return {**params[name], **({"name": name} if isinstance(entry, str) else entry)}
+
+
 def _registry_with_subjects(data: dict) -> dict:
     """Return the raw registry with the top-level `subjects` boxes merged into its pictures."""
     reg_raw = dict(data.get("registry", {})) if isinstance(data.get("registry"), dict) else {}
@@ -101,6 +140,7 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
     resolve_looks(raw_scenes, pack_raw.get("looks", {}), file, diags)
     resolve_easings(raw_scenes, pack_raw.get("easings", {}))
     resolve_particle_presets(raw_scenes, pack_raw.get("particle_presets", {}))
+    resolve_pack_defaults(raw_scenes, pack_raw.get("defaults", {}))
     if not isinstance(raw_scenes, list) or not any(isinstance(s, dict) and "shots" in s for s in raw_scenes):
         return raw_scenes, {}
     pack = parse_intent_pack(data.get("pack", {}) if isinstance(data.get("pack"), dict) else {})
@@ -151,7 +191,7 @@ def _reject_wrapper_on_reader(spec: BaseLayerSpec, extra: dict, pointer: str) ->
         return
     bad = [k for k in _WRAPPER_KEYS if k in extra]
     if bad:
-        raise VidkitError(f"layer `fx: {spec.fx}` reads what lies below it, so it cannot have {', '.join('`' + k + '`' for k in bad)}", pointer=pointer, fix="remove those keys, or put the effect on the layer that should move and use `span` to time the grade")
+        raise VidkitError(f"layer `fx: {spec.fx}` reads what lies below it, so it cannot have {', '.join('`' + k + '`' for k in bad)}", pointer=pointer, fix='put the layer in a group: {"fx": "group", "layers": [...], "enter": ...}, so the keys move the group and the grade reads only what is in it')
 
 
 def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: ParentRegistry | None = None, pointer: str = "") -> Layer:
@@ -172,46 +212,41 @@ def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: Paren
             else:
                 missing_subj = str(mask_cfg["subject"])
         layer = MaskedLayer(layer, PillowBlender(), mode=str(blend_mode or "normal"), mask_box=box, feather=feather, missing_subject=missing_subj)
+    layer = _depth_layer(layer, extra)
+    return _parent_layer(layer, _own_motion(layer, extra, scope, pointer), extra, parents, pointer)
+
+
+def _key_motion(layer: Layer, extra: dict, pointer: str):
+    """The motion of `enter`, `exit`, `emphasis` or `keys`, or `None`."""
     enter, exit_n, emph_raw, raw_keys = extra.get("enter"), extra.get("exit"), extra.get("emphasis"), extra.get("keys")
     emph = emph_raw if isinstance(emph_raw, str) else None
-    if enter or exit_n or emph or raw_keys:
-        if raw_keys:
-            keys = tuple((float(k["t"]), float(k.get("x", 0.0)), float(k.get("y", 0.0)), float(k.get("scale", 1.0)), float(k.get("opacity", 1.0)), float(k.get("rotate", 0.0))) for k in raw_keys)
-            resolver = StandardEasingResolver()
-            eases = tuple(resolver.resolve(str(k["ease"]), f"{pointer}/keys/{i}/ease") if "ease" in k else None for i, k in enumerate(raw_keys))
-        else:
-            keys, eases = named_motion_keys(enter=enter, exit_name=exit_n, emphasis=emph, span=layer.span), None
-        layer = AnimatedLayer(layer, KeyframeLayerMotion(keys, eases))
-    return _track_layer(_react_layer(_parent_layer(_depth_layer(layer, extra), extra, parents, pointer), extra, scope, pointer), extra, scope, pointer)
+    if not (enter or exit_n or emph or raw_keys):
+        return None
+    if raw_keys:
+        keys = tuple((float(k["t"]), float(k.get("x", 0.0)), float(k.get("y", 0.0)), float(k.get("scale", 1.0)), float(k.get("opacity", 1.0)), float(k.get("rotate", 0.0))) for k in raw_keys)
+        resolver = StandardEasingResolver()
+        eases = tuple(resolver.resolve(str(k["ease"]), f"{pointer}/keys/{i}/ease") if "ease" in k else None for i, k in enumerate(raw_keys))
+        return KeyframeLayerMotion(keys, eases)
+    return KeyframeLayerMotion(named_motion_keys(enter=enter, exit_name=exit_n, emphasis=emph, span=layer.span), None)
 
 
-def _track_layer(layer: Layer, extra: dict, scope, pointer: str) -> Layer:
-    """Make the layer follow a path made by `video-track` when the scene file has `track` (VK-135)."""
-    if "track" not in extra:
-        return layer
-    return AnimatedLayer(layer, track_motion(extra["track"], scope, f"{pointer}/track"))
+def _own_motion(layer: Layer, extra: dict, scope, pointer: str):
+    """All motion sources of one layer (`keys`, then `react`, then `track`) as one `LayerMotion`, or `None` (D-200 PRB-1)."""
+    parts = [m for m in (_key_motion(layer, extra, pointer),
+                         react_motion(extra["react"], scope, f"{pointer}/react") if "react" in extra else None,
+                         track_motion(extra["track"], scope, f"{pointer}/track") if "track" in extra else None) if m is not None]
+    return parts[0] if len(parts) == 1 else ComposedMotion(parts) if parts else None
 
 
-def _react_layer(layer: Layer, extra: dict, scope, pointer: str) -> Layer:
-    """Make the layer pulse with the voice or the music when the scene file has `react` (VK-139)."""
-    if "react" not in extra:
-        return layer
-    return AnimatedLayer(layer, react_motion(extra["react"], scope, f"{pointer}/react"))
-
-
-def _parent_layer(layer: Layer, extra: dict, parents: ParentRegistry | None, pointer: str) -> Layer:
-    """Apply `parent` (add the parent's motion) and `id` (let later layers follow this one), VK-128."""
-    if parents is None or not (extra.get("id") or extra.get("parent")):
-        return layer
-    own = layer.motion if isinstance(layer, AnimatedLayer) else None
-    inner = layer.inner if isinstance(layer, AnimatedLayer) else layer
-    if extra.get("parent"):
+def _parent_layer(layer: Layer, own, extra: dict, parents: ParentRegistry | None, pointer: str) -> Layer:
+    """Wrap the layer once with its motion; apply `parent` (add the parent's final motion) and `id` (let later layers follow this one), VK-128."""
+    follows = None
+    if parents is not None and extra.get("parent"):
         raw = extra.get("parent_offset", (0.0, 0.0))
         if not (isinstance(raw, (list, tuple)) and len(raw) == 2 and all(isinstance(v, (int, float)) for v in raw)):
             raise VidkitError(f"`parent_offset` {raw!r} is not a pair of numbers", pointer=pointer, fix='write `"parent_offset": [dx, dy]` in pixels')
         link = ParentLink(str(extra.get("id", "")), str(extra["parent"]), (float(raw[0]), float(raw[1])))
-        own = parents.follow(link, own, pointer)
-        layer = AnimatedLayer(inner, own, link.parent)
-    if extra.get("id"):
-        parents.declare(str(extra["id"]), own, inner.span, pointer)
-    return layer
+        own, follows = parents.follow(link, own, pointer), link.parent
+    if parents is not None and extra.get("id"):
+        parents.declare(str(extra["id"]), own, layer.span, pointer)
+    return layer if own is None else AnimatedLayer(layer, own, follows)
