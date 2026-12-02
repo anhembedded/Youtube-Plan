@@ -30,6 +30,7 @@ DATA_ALLOWLIST = {
     "project.LayerOrigin": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)", "project.LayerInfo": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)", "project.FrameInfo": "immutable value (EPIC-034E, VK-107; owner Q-045, SRC-532)",
     "project.RunEstimate": "immutable value with two pure conversions (to_dict, line), no behaviour that could vary (EPIC-034I, VK-112; owner Q-045, SRC-532)",
     "project.DoctorOptions": "immutable value (EPIC-034C, VK-111; owner Q-045, SRC-532)",
+    "media.TrackResult": "immutable path of a tracked region with one range check (EPIC-036J, VK-135)",
     "audio.EnvelopeSamples": "immutable list of loudness values with one range check (EPIC-036N, VK-139)",
     "fx.WarpPin": "immutable value with one range check (EPIC-036K, VK-136; owner Q-049, SRC-543)",
     "fx.TimeMapPoint": "immutable value with one range check (EPIC-036I, VK-134; owner Q-049, SRC-543)",

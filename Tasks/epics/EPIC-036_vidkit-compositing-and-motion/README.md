@@ -39,7 +39,7 @@
 | [EPIC-036A](completed/EPIC-036A_design-thirteen-capabilities.md) | Thiết kế 13 khả năng theo D-196, đo trước banding, bám chuyển động, chi phí dựng; chốt thứ tự (`Design` · Reasoning: `High`) | EPIC-035 | 🔴 | ✅ Done (2026-12-02) |
 | [EPIC-036B](completed/EPIC-036B_review-design.md) | Rà độc lập bản thiết kế của A (`Review` · Reasoning: `High`) | A | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036L](incomplete/EPIC-036L_linear-sixteen-bit-compositing.md) | Ghép màu tuyến tính 16 bit, lint banding (`Execution` · Reasoning: `High`) | B (thứ tự) | 🔴 | 🔵 Planned (`Blocked`) |
-| [EPIC-036J](incomplete/EPIC-036J_motion-tracking.md) | Bám chuyển động trên footage (`Execution` · Reasoning: `High`) | B (thứ tự) | 🔴 | 🔵 Planned (`Blocked`) |
+| [EPIC-036J](completed/EPIC-036J_motion-tracking.md) | Bám chuyển động trên footage (`Execution` · Reasoning: `High`) | B (thứ tự) | 🔴 | ✅ Done (2026-12-02) |
 | [EPIC-036C](completed/EPIC-036C_parenting-and-null.md) | Lớp cha và null object (`Execution` · Reasoning: `High`) | B | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036D](completed/EPIC-036D_adjustment-layer.md) | Adjustment layer (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036K](completed/EPIC-036K_puppet-and-mesh-warp.md) | Puppet và mesh warp cho ảnh tĩnh (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |

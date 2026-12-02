@@ -62,6 +62,7 @@ class SceneScope:
     motions: Mapping[str, dict] = field(default_factory=dict)
     motion_cache: MotionCache | None = None
     envelopes: Mapping[str, object] = field(default_factory=dict)  # sound name (`voice`, `music`) -> object with `get()` giving its `EnvelopeSamples` (VK-139)
+    folder: Path | None = None                                      # the project folder: where files named in a layer (a track file) are read from
     sound_start: float = 0.0                                        # second of the sound at which this scene starts
     subjects: Mapping[str, tuple] = field(default_factory=dict)    # VA id -> boxes `(x0, y0, x1, y1)` of the main subject in picture pixels (VK-108)
 

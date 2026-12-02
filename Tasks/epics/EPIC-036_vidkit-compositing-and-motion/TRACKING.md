@@ -1,7 +1,7 @@
 # EPIC-036 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (13/17)
+- **Status:** 🟡 In progress (14/17)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -37,7 +37,7 @@ gantt
     EPIC-036M Camera 3D va DOF              :done, m, 2026-12-02, 1d
     EPIC-036N Chuyen dong theo am thanh     :done, n, 2026-12-02, 1d
     EPIC-036O Xuat alpha va proxy           :done, o, 2026-12-02, 1d
-    EPIC-036J Bam chuyen dong               :j, after o, 3d
+    EPIC-036J Bam chuyen dong               :done, j, 2026-12-02, 1d
     EPIC-036L Ghep mau 16 bit               :l, after j, 3d
 
     section Close
@@ -61,7 +61,7 @@ gantt
 | [EPIC-036G](completed/EPIC-036G_light-and-texture-effects.md) | Hieu ung anh sang chat lieu | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 | [EPIC-036H](completed/EPIC-036H_particles.md) | Particle | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 | [EPIC-036I](completed/EPIC-036I_time-remap-freeze-reverse.md) | Time remap freeze reverse | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
-| [EPIC-036J](incomplete/EPIC-036J_motion-tracking.md) | Bam chuyen dong | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-036J](completed/EPIC-036J_motion-tracking.md) | Bam chuyen dong | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
 | [EPIC-036K](completed/EPIC-036K_puppet-and-mesh-warp.md) | Puppet va mesh warp | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 | [EPIC-036L](incomplete/EPIC-036L_linear-sixteen-bit-compositing.md) | Ghep mau 16 bit | `main` / không PR | 🔴 | 🔵 Backlog | — |
 | [EPIC-036M](completed/EPIC-036M_camera-3d-and-depth-of-field.md) | Camera 3D va DOF | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
@@ -78,6 +78,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
 | 2026-12-02 | EPIC-036A | Đo trước ba chỗ (banding: ghép 16 bit không thêm mức xám; bám chuyển động: Lucas-Kanade 1,18 px; chi phí dựng); viết D-199 (Proposed), `VK-128..140`, DoR của C đến O; mở Q-047, Q-048, Q-049; C đến O giữ `Blocked` |
+| 2026-12-02 | EPIC-036J | J: video-track (Lucas-Kanade), khóa track, đo M2b trên clip thật |
 | 2026-12-02 | EPIC-036O | O: xuất alpha (PNG và ProRes 4444) + video-proxy; sửa lớp bọc làm đen nền |
 | 2026-12-02 | EPIC-036N | N: react theo giọng/nhạc, EnvelopeSamples + WaveEnvelopeAnalyst + EnvelopeMotion |
 | 2026-12-02 | EPIC-036C–K | Rà độc lập mã C–K (phiên mới chỉ đọc, độc lập về ngữ cảnh): 3 lỗi chặn và nhiều điểm cần sửa, đã sửa trong cùng commit; còn lại ghi ở Notes từng task |

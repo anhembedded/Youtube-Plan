@@ -125,6 +125,7 @@ COMMON_LAYER_KEYS: tuple[KeySpec, ...] = (
     KeySpec("focus_depth", "number", "Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ.", converted=True),
     KeySpec("blur_max", "number", "Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12).", converted=True),
     KeySpec("tilt_deg", "number", "Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60).", converted=True),
+    KeySpec("track", "object", "Lớp đi theo vật bám bằng `video-track`: `{\"file\": \"track.json\", \"name\": \"car\", \"from\": 0}` (VK-135); `from` là giây của clip tại đầu cảnh; lớp giữ vị trí cuối khi mất dấu, `--info` ghi `track car LOST`.", converted=True),
     KeySpec("react", "object", "Lớp đập theo âm thanh `{\"to\": \"voice\" hoặc \"music\", \"amount\": 0.1, \"property\": \"scale\" hoặc \"opacity\"}` (VK-139); `music` cần file WAV.", converted=True),
     KeySpec("mask", "object", "Mặt nạ theo chủ thể `{\"subject\": ..., \"feather\": ...}` hoặc hộp `box`."),
     KeySpec("blend", "string", "Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`)."),

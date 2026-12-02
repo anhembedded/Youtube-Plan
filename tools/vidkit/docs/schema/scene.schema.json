@@ -6358,6 +6358,26 @@
               }
             ],
             "description": "Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60)."
+          },
+          "track": {
+            "anyOf": [
+              {
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "Lớp đi theo vật bám bằng `video-track`: `{\"file\": \"track.json\", \"name\": \"car\", \"from\": 0}` (VK-135); `from` là giây của clip tại đầu cảnh; lớp giữ vị trí cuối khi mất dấu, `--info` ghi `track car LOST`."
           }
         },
         "required": [

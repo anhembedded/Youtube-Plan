@@ -14,6 +14,7 @@ from vidkit.fx import DepthLayer
 from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
 
 from .envelope_motion import react_motion
+from .track_motion import track_motion
 from ..models.scene_model import BaseLayerSpec, Diagnostic
 
 __all__ = ["expand_intent_scenes", "resolve_easings", "resolve_looks", "wrap_layer_ai_first"]
@@ -168,7 +169,14 @@ def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: Paren
         else:
             keys, eases = named_motion_keys(enter=enter, exit_name=exit_n, emphasis=emph, span=layer.span), None
         layer = AnimatedLayer(layer, KeyframeLayerMotion(keys, eases))
-    return _react_layer(_parent_layer(_depth_layer(layer, extra), extra, parents, pointer), extra, scope, pointer)
+    return _track_layer(_react_layer(_parent_layer(_depth_layer(layer, extra), extra, parents, pointer), extra, scope, pointer), extra, scope, pointer)
+
+
+def _track_layer(layer: Layer, extra: dict, scope, pointer: str) -> Layer:
+    """Make the layer follow a path made by `video-track` when the scene file has `track` (VK-135)."""
+    if "track" not in extra:
+        return layer
+    return AnimatedLayer(layer, track_motion(extra["track"], scope, f"{pointer}/track"))
 
 
 def _react_layer(layer: Layer, extra: dict, scope, pointer: str) -> Layer:

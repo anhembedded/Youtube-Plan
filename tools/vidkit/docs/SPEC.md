@@ -191,7 +191,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-132 | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (glow, film-grain, vignette, light-sweep, chromatic-offset) | D-199 §3.5 | Test: độ sáng trung bình mỗi hiệu ứng giữ trong ±1,5 so với số đo (golden/epic036_effect_means.json); hạt giống cố định; hợp đồng `Layer` (VK-47) | M4 · B |
 | VK-133 | Particle có hạt giống cố định, trần số hạt báo lỗi lúc đọc cảnh | D-199 §3.6 | Test: cùng hạt giống cùng ảnh; trần hạt bị bắt có `fix` | M4 · B |
 | VK-134 | Time remap, freeze frame và reverse cho footage neo vào mốc lời | D-199 §3.7 | Test: ánh xạ thời gian đúng; đoạn đảo đúng thứ tự (footage của vidkit không phát tiếng, nên không có đồng bộ âm thanh) | M4 · B |
-| VK-135 | Bám chuyển động `video-track` ghi `track.json`, dựng không cần OpenCV | D-199 §3.8 | Test: sai số dưới đích trên đường biết trước; cờ mất dấu; dựng không import OpenCV | M4 · S |
+| VK-135 | Bám chuyển động `video-track` ghi `track.json` (lớp dùng khóa `track`), dựng không cần OpenCV | D-199 §3.8 | Test: sai số dưới đích trên đường biết trước; cờ mất dấu; dựng không import OpenCV | M4 · B |
 | VK-136 | Puppet và mesh warp cho ảnh tĩnh theo ghim | D-199 §3.9 | Test: ghim cố định đứng yên; không có lỗ trong ảnh (VK-05) | M4 · B |
 | VK-137 | Ghép màu độ chính xác cao (16 bit) và lint banding; phạm vi chốt ở Q-048 | D-199 §3.10 | Test: cùng hạt giống cùng ảnh; lint bắt gradient có bậc dài | M4 · S |
 | VK-138 | Camera 3D và độ sâu trường ảnh (`depth`, `focus`) | D-199 §3.11 | Test: lớp ở tiêu cự không mờ; lớp tĩnh chỉ mờ một lần | M4 · B |

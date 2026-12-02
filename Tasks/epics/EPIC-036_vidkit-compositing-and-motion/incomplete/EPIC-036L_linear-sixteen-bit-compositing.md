@@ -9,7 +9,7 @@
 **Size:** L — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036J](EPIC-036J_motion-tracking.md) (chuỗi một lối, D-199 §2.1)
+**Depends on:** [EPIC-036J](../completed/EPIC-036J_motion-tracking.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 

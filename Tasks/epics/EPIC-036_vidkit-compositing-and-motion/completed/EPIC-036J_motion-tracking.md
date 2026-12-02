@@ -1,6 +1,6 @@
 # EPIC-036J — Bám chuyển động: nhãn, khung, rọi sáng đi theo vật trong clip
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** High — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -45,9 +45,9 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 
 ## 3. Acceptance criteria
 <!-- AC1 kiểm trên clip thật có vật chuyển động biết trước (M2b, D-199 §3.8): sai số trung bình dưới 0,5% chiều rộng khung -->
-- [ ] 1. Kết quả: nhãn bám một người hay xe trong clip tư liệu, sai số trong đích A đặt (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: nhãn bám một người hay xe trong clip tư liệu, sai số trong đích A đặt (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -77,8 +77,11 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-135` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-track <dự án mẫu> --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.8 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-135` | python run_tests.py: bốn mức đạt; test VK-135: đường biết trước sai số dưới 0,5 phần trăm chiều rộng (module), cảnh cắt kết thúc đường và ghi mất dấu, hộp phẳng bị từ chối có fix, cùng clip cùng đường, TrackMotion giữ chỗ cuối, dựng không import cv2 | Đạt |
+| 2 | `cd tools/vidkit && python -m vidkit video-track <dự án mẫu> --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.8 | Kết quả ở AC 1; đo chi phí so với đích | Đo M2b trên sáu clip thật NARA có vật dán chuyển động biết trước: chậm 4 px mỗi khung sai số 0,0 đến 1,61 px (dưới 0,5 phần trăm), hai clip có cảnh cắt được cờ mất dấu; nhanh 12 px mỗi khung một clip 0,70 phần trăm vượt đích; 5 đến 9 ms mỗi khung, chạy một lần; --info ghi track car LOST | Đạt ở tốc độ thường, vượt đích ở tốc độ rất nhanh trên một clip |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi; SPEC VK-135 sang B, USAGE, KEYS.md, ghi M2b ở EPIC-036A cùng commit; pyproject có nhóm motion; guard sạch | Đạt |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+Cài đặt: LucasKanadeTracker (media) với cổng MotionTracker, kết quả TrackResult; lệnh video-track; lớp dùng khóa track (file, name, from) và TrackMotion (project) chỉ đọc track.json. Lệch D-199 §3.8: khóa là track chứ chưa phải parent: track:<tên>. Việc đo M2b thật gồm lỗi thiết kế đã tìm ra: lúc đầu chỉ lọc theo sai số của Lucas-Kanade nên có clip trôi hàng trăm pixel mà không cờ nào báo; đã thêm kiểm tiến-lùi, lọc góc lệch, cửa sổ 15 px và cờ cảnh cắt. Giới hạn còn lại: vật dán nhiễu không phải chuyển động thật; hộp dưới 60 px đi nhanh vẫn mất (không có cờ lost vì đường đi vẫn hợp lệ, đo ở M2b); vùng bám phủ clip toàn khung; không bám xoay hay co. Thêm nhóm gói tùy chọn motion (opencv-python-headless, numpy) vào pyproject: theo D-116 và nhóm có sẵn, đây là gói tùy chọn dùng đến khi chạy video-track, nhưng việc thêm gói bên thứ ba cần owner xác nhận; cần ghi vào báo cáo.

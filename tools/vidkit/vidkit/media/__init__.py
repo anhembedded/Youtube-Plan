@@ -2,6 +2,9 @@
 from .contracts.command_builder import CommandBuilder
 from .contracts.encoder_chooser import ENCODER_CHOICES, EncoderChooser
 from .contracts.remuxer import MediaRemuxer
+from .contracts.motion_tracker import MotionTracker
+from .impl.lucas_kanade_tracker import LucasKanadeTracker
+from .models.track_result import TrackResult
 from .contracts.proxy_maker import ProxyMaker
 from .impl.ffmpeg_proxy_maker import FfmpegProxyMaker
 from .impl.alpha_encoders import PngSequenceEncoder, ProResAlphaEncoder
@@ -28,5 +31,5 @@ from .impl.ffprobe_probe import FfprobeProbe
 from .models.errors import MediaError, ToolNotFound
 from .models.profile import EncodeProfile
 
-__all__ = ["FfmpegProxyMaker", "ProxyMaker", "PngSequenceEncoder", "ProResAlphaEncoder", "FfmpegSubtitleExtractor", "CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "FfmpegSoundMixer", "FfprobeProbe", "FallbackMotionCache", "GL_BACKENDS", "MediaError",
+__all__ = ["LucasKanadeTracker", "MotionTracker", "TrackResult", "FfmpegProxyMaker", "ProxyMaker", "PngSequenceEncoder", "ProResAlphaEncoder", "FfmpegSubtitleExtractor", "CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "FfmpegSoundMixer", "FfprobeProbe", "FallbackMotionCache", "GL_BACKENDS", "MediaError",
            "LazyMotionFootageClip", "RemotionMotionRenderer", "SequenceFootageClip", "ToolNotFound", "FfmpegGrader", "FfmpegDucker", "FfmpegFootageFilter"]
