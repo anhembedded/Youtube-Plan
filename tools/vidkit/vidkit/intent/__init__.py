@@ -5,7 +5,7 @@ from .contracts import FormatReframer, FramingPolicy, IntentExpander, TemplateEx
 from .impl import (
     DefaultIntentExpander, DefaultTemplateExpander, SubjectFramingPolicy,
     SubjectReframer, expansion_to_dict,
-    parse_intent_pack, parse_intent_scene, parse_video_registry,
+    parse_intent_pack, parse_intent_scene, parse_video_registry, resolve_named_transition,
 )
 from .models import (
     CLIP_INTENT_KEYS, ExpandedEntry, ExpansionResult, INTENT_SCENE_KEYS,
@@ -19,5 +19,5 @@ __all__ = [
     "IntentScene", "MAP_INTENT_KEYS", "PICTURE_INTENT_KEYS", "PictureMeta",
     "SHOT_KEYS", "ShotIntent", "SubjectFramingPolicy", "SubjectReframer", "TemplateExpander", "VideoRegistry",
     "expansion_to_dict", "parse_intent_pack", "parse_intent_scene",
-    "parse_video_registry",
+    "parse_video_registry", "resolve_named_transition",
 ]

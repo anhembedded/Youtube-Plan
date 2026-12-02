@@ -12,7 +12,7 @@ from ..models.intent_models import (
 
 __all__ = [
     "DefaultIntentExpander", "expansion_to_dict",
-    "parse_intent_pack", "parse_intent_scene", "parse_video_registry",
+    "parse_intent_pack", "parse_intent_scene", "parse_video_registry", "resolve_named_transition",
 ]
 
 
@@ -239,3 +239,18 @@ def parse_intent_scene(raw: dict) -> IntentScene:
     )
     keep = tuple((k, v) for k, v in raw.items() if k not in ("name", "shots"))
     return IntentScene(raw["name"], shots, keep)
+
+
+def resolve_named_transition(name: str, transitions: dict[str, dict],
+                             pointer: str = "", scene: str = "", file: str = "") -> dict:
+    """Resolve a named transition from niche pack `transitions` with `difflib` fix on typo (VK-126).
+
+    >>> resolve_named_transition("dissolve", {"dissolve": {"kind": "crossfade", "seconds": 0.4}})["kind"]
+    'crossfade'
+    """
+    import difflib
+    if name in transitions:
+        return dict(transitions[name])
+    near = difflib.get_close_matches(name, list(transitions), n=1, cutoff=0.5)
+    fix = f"use {near[0]!r}" if near else f"choose one of {sorted(transitions) or ['dissolve']}"
+    raise VidkitError(f"unknown transition {name!r}", file=file or None, scene=scene or None, pointer=pointer or None, fix=fix)

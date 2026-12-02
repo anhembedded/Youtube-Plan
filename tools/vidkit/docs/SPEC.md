@@ -181,9 +181,9 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-122 | Footage chống rung (`vidstab`) và đổi tốc độ khớp lời (`fit_to_speech`); `--info` và `video-motion` báo `speed` | D-197 §3.9 | Test: tính `speed` từ lời; integration clip 2s | M4 · B |
 | VK-123 | Mẫu cảnh có tham số (`TemplateExpander`) từ thư mục mẫu của gói; `ExpansionReport` và `--info` ghi mẫu đã dùng | D-197 §3.10 | Test: thay tham số; đối chiếu cảnh sinh ra với cảnh tay | M4 · B |
 | VK-124 | Một dự án hai định dạng (`--format 9x16\|16x9`, `FormatReframer`) cắt khung quanh `subjects` và lấy vùng an toàn theo định dạng | D-197 §3.11 | Test: hộp cắt quanh `subjects`; integration dựng `16:9` và `9:16` | M4 · B |
-| VK-125 | Lệnh `video-motion` báo cáo chuyển động bằng số (tốc độ px/s, đoạn đứng yên, độ dài lia, rung) hỗ trợ `--json` | D-197 §3.12 | Test: tính vận tốc/đứng yên; integration `--json` | M4 · S |
-| VK-126 | Chuyển cảnh có tên (`transition` / `join.style`) tra bảng chuyển cảnh trong gói ngách; `--info` in tại điểm nối | D-197 §3.13 | Test: tra tên gói; gợi ý `difflib` khi sai tên | M4 · S |
-| VK-127 | Component Remotion dùng chung (`remotion/src/shared/`) với khai báo props có kiểu để `SceneFileReader` kiểm trước khi dựng | D-197 §3.14 | Test: props sai kiểu có `pointer`+`fix`; integration render 1s | M4 · S |
+| VK-125 | Lệnh `video-motion` báo cáo chuyển động bằng số (tốc độ px/s, đoạn đứng yên, độ dài lia, rung) hỗ trợ `--json` | D-197 §3.12 | Test: tính vận tốc/đứng yên; integration `--json` | M4 · B |
+| VK-126 | Chuyển cảnh có tên (`transition` / `join.style`) tra bảng chuyển cảnh trong gói ngách; `--info` in tại điểm nối | D-197 §3.13 | Test: tra tên gói; gợi ý `difflib` khi sai tên | M4 · B |
+| VK-127 | Component Remotion dùng chung (`remotion/src/shared/`) với khai báo props có kiểu để `SceneFileReader` kiểm trước khi dựng | D-197 §3.14 | Test: props sai kiểu có `pointer`+`fix`; integration render 1s | M4 · B |
 
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |

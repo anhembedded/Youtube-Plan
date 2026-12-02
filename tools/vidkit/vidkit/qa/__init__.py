@@ -1,10 +1,12 @@
 """qa: lint rules and file checks (SAD section 4); every channel rule is switchable (D-076)."""
 from .contracts.checks import DeliveryChecker, FactsChecker, Linter, LintRule, MediaProbe, SubtitleExtractor
+from .contracts.motion_analyzer import MotionAnalyzer
 from .contracts.review import FrameGrabber, MediaMeter, SheetMaker, VideoChecks
 from .contracts.storyboard import StoryboardSheet
 from .impl.ai_disclosure_rule import AiDisclosureRule
 from .impl.aspect_ratio_rule import AspectRatioRule
 from .impl.contrast_rule import ContrastRule
+from .impl.default_motion_analyzer import DefaultMotionAnalyzer
 from .impl.delivery_checks import DeliveryChecks
 from .impl.footage_fit_rule import FootageFitRule
 from .impl.glyph_rule import GlyphRule
@@ -29,4 +31,4 @@ from .models.review import CheckRow, Levels, ReviewProfile, Sheets, SubtitleLine
 from .models.timeline_item import Item
 
 __all__ = ["DeliveryChecker", "DeliveryChecks", "SubtitleExtractor", "AiDisclosureRule", "AspectRatioRule", "CheckFailed", "CheckRow", "FactsChecker", "Finding", "FootageFitRule", "FrameGrabber", "GridSheetMaker", "Levels", "LintFailed", "LintRule", "Linter", "MapContentRule", "MediaMeter", "MediaProbe", "MeterVideoChecks", "PillowStoryboardSheet", "ReviewProfile", "SheetMaker", "Sheets", "StoryboardSheet", "SubtitleLine", "VideoChecks", "ProbeFactsChecker", "QaError", "RuleLinter",
-           "ContrastRule", "GlyphRule", "Item", "LookDriftRule", "SafeAreaRule", "SourceLineRule", "StillnessRule", "SubjectRule", "TextOverlapRule", "TransitionFloorRule", "UnknownLayerRule", "ink_rects", "items"]
+           "ContrastRule", "DefaultMotionAnalyzer", "GlyphRule", "Item", "LookDriftRule", "MotionAnalyzer", "SafeAreaRule", "SourceLineRule", "StillnessRule", "SubjectRule", "TextOverlapRule", "TransitionFloorRule", "UnknownLayerRule", "ink_rects", "items"]
