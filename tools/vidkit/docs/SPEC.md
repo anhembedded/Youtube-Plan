@@ -184,13 +184,13 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-125 | Lệnh `video-motion` báo cáo chuyển động bằng số (tốc độ px/s, đoạn đứng yên, độ dài lia, rung) hỗ trợ `--json` | D-197 §3.12 | Test: tính vận tốc/đứng yên; integration `--json` | M4 · B |
 | VK-126 | Chuyển cảnh có tên (`transition` / `join.style`) tra bảng chuyển cảnh trong gói ngách; `--info` in tại điểm nối | D-197 §3.13 | Test: tra tên gói; gợi ý `difflib` khi sai tên | M4 · B |
 | VK-127 | Component Remotion dùng chung (`remotion/src/shared/`) với khai báo props có kiểu để `SceneFileReader` kiểm trước khi dựng | D-197 §3.14 | Test: props sai kiểu có `pointer`+`fix`; integration render 1s | M4 · B |
-| VK-128 | Lớp cha và null object: `parent` cộng dồn biến đổi của lớp cha; lớp `null` không vẽ | D-199 §3.1 | Test: cộng dồn hai-ba cấp; vòng cha-con bị bắt có `pointer`+`fix`; nhãn đi theo ảnh khi máy quay lia | M4 · B |
-| VK-129 | Adjustment layer: `adjust` áp `look` cho kết quả các lớp bên dưới trong khoảng của nó | D-199 §3.2 | Test: chỉ ảnh hưởng lớp bên dưới; `--compare` có/không | M4 · S |
+| VK-128 | Lớp cha và null object: `parent` cộng dồn biến đổi của lớp cha; lớp `null` không vẽ | D-199 §3.1 | Test: cộng dồn hai-ba cấp; cha phải khai báo trước con nên vòng không xảy ra, tham chiếu tới cha chưa có hay chính nó bị bắt có `pointer`+`fix`; nhãn đi theo ảnh khi ảnh chuyển động | M4 · B |
+| VK-129 | Adjustment layer: `adjust` áp `look` cho kết quả các lớp bên dưới trong khoảng của nó | D-199 §3.2 | Test: chỉ ảnh hưởng lớp bên dưới và chỉ trong khoảng của nó (lớp phía trên không đổi); số ngoài khoảng bị bắt. `over`, `blend` và LUT 3D chưa làm | M4 · B |
 | VK-130 | Đường cong easing tùy ý có tên và `bezier`; `video-motion` báo đỉnh tốc độ | D-199 §3.3 | Test: hai đầu bằng 0 và 1; `bezier` khớp bảng chuẩn; tên sai có gợi ý `difflib` | M4 · B |
-| VK-131 | Trim path và write-on cho mọi lớp hình vẽ | D-199 §3.4 | Test: độ dài cắt đúng; trim 0..1 giống ảnh vàng | M4 · B |
-| VK-132 | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (glow, film-grain, vignette, light-sweep, chromatic-offset) | D-199 §3.5 | Test: mỗi hiệu ứng có ảnh vàng; hạt giống cố định; hợp đồng `Layer` (VK-47) | M4 · B |
-| VK-133 | Particle có hạt giống cố định, trần số hạt có lint | D-199 §3.6 | Test: cùng hạt giống cùng ảnh; trần hạt bị lint bắt | M4 · B |
-| VK-134 | Time remap, freeze frame và reverse cho footage neo vào mốc lời | D-199 §3.7 | Test: ánh xạ thời gian đúng; đoạn đảo đúng thứ tự; âm thanh đồng bộ | M4 · B |
+| VK-131 | Trim path và write-on cho dấu FX-24 `underline`/`box` và `AnchoredShapeLayer` (FX-18 chưa chuyển sang) | D-199 §3.4 | Test: độ dài cắt đúng; hình không trim giữ nguyên từng điểm ảnh | M4 · B |
+| VK-132 | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (glow, film-grain, vignette, light-sweep, chromatic-offset) | D-199 §3.5 | Test: độ sáng trung bình mỗi hiệu ứng giữ trong ±1,5 so với số đo (golden/epic036_effect_means.json); hạt giống cố định; hợp đồng `Layer` (VK-47) | M4 · B |
+| VK-133 | Particle có hạt giống cố định, trần số hạt báo lỗi lúc đọc cảnh | D-199 §3.6 | Test: cùng hạt giống cùng ảnh; trần hạt bị bắt có `fix` | M4 · B |
+| VK-134 | Time remap, freeze frame và reverse cho footage neo vào mốc lời | D-199 §3.7 | Test: ánh xạ thời gian đúng; đoạn đảo đúng thứ tự (footage của vidkit không phát tiếng, nên không có đồng bộ âm thanh) | M4 · B |
 | VK-135 | Bám chuyển động `video-track` ghi `track.json`, dựng không cần OpenCV | D-199 §3.8 | Test: sai số dưới đích trên đường biết trước; cờ mất dấu; dựng không import OpenCV | M4 · S |
 | VK-136 | Puppet và mesh warp cho ảnh tĩnh theo ghim | D-199 §3.9 | Test: ghim cố định đứng yên; không có lỗ trong ảnh (VK-05) | M4 · B |
 | VK-137 | Ghép màu độ chính xác cao (16 bit) và lint banding; phạm vi chốt ở Q-048 | D-199 §3.10 | Test: cùng hạt giống cùng ảnh; lint bắt gradient có bậc dài | M4 · S |

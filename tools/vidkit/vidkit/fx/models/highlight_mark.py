@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from vidkit.core import Colour, VidkitError
+from vidkit.core import Colour, StandardEasingResolver, VidkitError
 
 from .trim_range import TrimRange
 
@@ -32,6 +32,10 @@ class HighlightMark:
     def __post_init__(self) -> None:
         if self.trim is not None:
             TrimRange(*self.trim)
+        if (self.trim is not None or self.write_on > 0) and self.kind not in ("underline", "box"):
+            raise VidkitError(f"FX-24: `trim` and `write_on` work on `underline` and `box` marks, not on {self.kind!r}", fix="use kind underline or box, or remove `trim` and `write_on`")
+        if self.write_on > 0:
+            StandardEasingResolver().resolve(self.ease, "marks/ease")
         if self.write_on < 0:
             raise VidkitError(f"FX-24: mark write_on must be >= 0, got {self.write_on}", fix="use write_on >= 0 seconds")
         if len(self.box) != 4 or not (self.box[2] > self.box[0] and self.box[3] > self.box[1]):

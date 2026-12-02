@@ -56,6 +56,11 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "`freeze: 0` was dropped because 0 == False, so a clip meant to hold its first frame played on (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_freeze_zero_is_a_freeze", None),
+    "an untrimmed anchored circle changed from a 4 px ellipse to a 72-segment line (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_untrimmed_anchored_shape_matches_the_old_ellipse", None),
+    "an adjust layer was marked Done with no test that the layers above stay unchanged and the span limits it (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_adjust_changes_only_what_is_below_and_only_inside_its_span", None),
+    "bad numbers in warp, effect, particles and parent_offset ended as raw Python errors with no fix (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_marks_that_cannot_be_trimmed_say_so_and_bad_numbers_name_the_scene", None),
+    "the five light effects had no regression level (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_light_effects_keep_their_measured_look", None),
     "a subtitle file that could not be replaced after a full build left the old record, so a new sound accepted stale burned words (D-070 review of TASK-021, 2026-11-30)": ("test_regression_a_locked_subtitle_file_leaves_no_record_of_the_old_picture", None),
     "a new sound muxed with `-shortest` and a copied track lost the last subtitle cue (design test of D-186, 2026-11-29)": ("test_regression_a_new_sound_keeps_the_last_cue_and_the_flags", None),
     "a test copied the build folder of a real project into Temp, tens of gigabytes a run (owner's report, 2026-11-29)": ("test_regression_tests_never_copy_the_build_folder_of_a_project", None),

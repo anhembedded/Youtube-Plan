@@ -78,6 +78,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
 | 2026-12-02 | EPIC-036A | Đo trước ba chỗ (banding: ghép 16 bit không thêm mức xám; bám chuyển động: Lucas-Kanade 1,18 px; chi phí dựng); viết D-199 (Proposed), `VK-128..140`, DoR của C đến O; mở Q-047, Q-048, Q-049; C đến O giữ `Blocked` |
+| 2026-12-02 | EPIC-036C–K | Rà độc lập mã C–K (phiên mới chỉ đọc, độc lập về ngữ cảnh): 3 lỗi chặn và nhiều điểm cần sửa, đã sửa trong cùng commit; còn lại ghi ở Notes từng task |
 | 2026-12-02 | EPIC-036M | Độ sâu trường ảnh và nghiêng (VK-138) |
 | 2026-12-02 | EPIC-036K | Mesh warp (VK-136) |
 | 2026-12-02 | EPIC-036I | Time remap, freeze, reverse (VK-134) |

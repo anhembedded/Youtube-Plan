@@ -67,9 +67,18 @@ class AnchoredShapeLayer(Layer):
         r = self._anchor.to_screen(self._cam, t, self._box, canvas.size)
         overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
         draw = ImageDraw.Draw(overlay)
-        pts = TrimPath().trim(TrimPath().outline(self._shape, (r.x0, r.y0, r.x1, r.y1)), self._schedule.range_at(t))
-        if len(pts) >= 2:
-            draw.line(pts, fill=(*self._colour, 235), width=4, joint="curve")
+        share = self._schedule.range_at(t)
+        if share.is_full:   # untrimmed shapes keep their original drawing, pixel for pixel
+            col = (*self._colour, 235)
+            if self._shape == "arrow":
+                mx = (r.x0 + r.x1) / 2.0
+                draw.line([(mx, max(0.0, r.y0 - 40.0)), (mx, r.y0)], fill=col, width=4)
+            else:
+                draw.ellipse([r.x0, r.y0, r.x1, r.y1], outline=col, width=4)
+        else:
+            pts = TrimPath().trim(TrimPath().outline(self._shape, (r.x0, r.y0, r.x1, r.y1)), share)
+            if len(pts) >= 2:
+                draw.line(pts, fill=(*self._colour, 235), width=4, joint="curve")
         canvas.composite(overlay)
         if self._label:
             style = TextStyle(self._colour)

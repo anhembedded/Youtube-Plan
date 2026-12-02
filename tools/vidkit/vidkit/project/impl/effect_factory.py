@@ -8,7 +8,7 @@ from vidkit.scene import Layer
 from ..contracts.video_builder import LayerFactory
 from ..models.scene_model import BaseLayerSpec
 from ..models.video_build import SceneScope
-from .factory_helpers import span_of
+from .factory_helpers import checked_make, span_of
 
 __all__ = ["EffectFactory", "effect_spec_of"]
 
@@ -33,6 +33,7 @@ class EffectFactory(LayerFactory):
     'make'
     """
 
+    @checked_make
     def make(self, spec: BaseLayerSpec | dict, scope: SceneScope) -> Layer:
         from .scene_file_reader import parse_layer_spec
         if isinstance(spec, dict):
@@ -42,4 +43,7 @@ class EffectFactory(LayerFactory):
             raise VidkitError("the `effect` layer has no `effects` list", scene=scope.name, fix='add `"effects": ["vignette", {"name": "glow", "radius": 10}]`')
         catalogue = StandardLightEffects()
         built = [catalogue.make(effect_spec_of(e, f"{scope.name}/effects/{i}"), f"{scope.name}/effects/{i}") for i, e in enumerate(raw)]
-        return EffectLayer(span_of(spec, scope), built, float(spec.extra.get("strength", 1.0)))
+        strength = float(spec.extra.get("strength", 1.0))
+        if not 0.0 <= strength <= 1.0:
+            raise VidkitError(f"`strength` {strength:g} of the `effect` layer is outside 0..1", scene=scope.name, fix="write `strength` between 0 and 1")
+        return EffectLayer(span_of(spec, scope), built, strength)

@@ -19,8 +19,10 @@ class TestVk136MeshWarp(unittest.TestCase):
 
     def test_vk136_a_pin_that_stays_keeps_its_point_and_a_moving_pin_moves_content(self):
         """VK-136: a pin with at == to leaves the picture alone; a pin pulling right moves the bright side towards the right."""
-        still = MeshWarp(16).apply(GRAD, PinField([WarpPin((0.5, 0.5), (0.5, 0.5))]), 0.0)
-        self.assertLess(max(ImageChops.difference(still, GRAD).getextrema())[1], 3)
+        two = PinField([WarpPin((0.2, 0.5), (0.2, 0.5)), WarpPin((0.8, 0.5), (0.9, 0.5))])
+        out = MeshWarp(16).apply(GRAD, two, 0.0)
+        self.assertLess(abs(out.getpixel((13, 32))[0] - GRAD.getpixel((13, 32))[0]), 6)     # next to the fixed pin: stays
+        self.assertGreater(abs(out.getpixel((51, 32))[0] - GRAD.getpixel((51, 32))[0]), 6)  # next to the moving pin: moves
         moved = MeshWarp(16).apply(GRAD, PinField([WarpPin((0.5, 0.5), (0.7, 0.5))]), 0.0)
         self.assertLess(moved.getpixel((36, 32))[0], GRAD.getpixel((36, 32))[0])   # content moved right, so this point now shows darker (left) content
 

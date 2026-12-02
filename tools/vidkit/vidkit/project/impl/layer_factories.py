@@ -19,7 +19,7 @@ from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, 
 from .entry_source_lines import paired_sources
 from .gap_factories import CellGridFactory, EditorialTitleFactory, NightGradeFactory, SonarRingsFactory, options_of
 from .plate_options import map_style_named, plate_options
-from .factory_helpers import box_of, highlight_mark, lookup, need, span_of, subjects_of, two_of
+from .factory_helpers import checked_make, box_of, highlight_mark, lookup, need, span_of, subjects_of, two_of
 from .motion_bridge import open_motion_clip
 from .null_factory import NullFactory
 from .adjust_factory import AdjustFactory
@@ -303,6 +303,7 @@ class TimelineFactory(LayerFactory):
 
 class DocumentHighlightFactory(LayerFactory):
     """FX-24: timed underline, highlight, and box annotations on documents."""
+    @checked_make
     def make(self, spec: DocumentHighlightLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)

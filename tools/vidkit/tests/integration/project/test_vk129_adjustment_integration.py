@@ -1,4 +1,5 @@
 """Integration: an `adjust` layer with a `pack.looks` name, through the real scene file and `video-frame --info --json` (VK-129)."""
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -27,6 +28,9 @@ class TestVk129AdjustmentIntegration(unittest.TestCase):
             root = write_project(Path(tmp) / "VP-999_b", scenes)
             code, env = _frame(root, 0.5)
             self.assertNotEqual(code, 0)
+            text = json.dumps(env)
+            self.assertIn("dusk", text)
+            self.assertIn("use `dusk`", text)
 
 
 if __name__ == "__main__":

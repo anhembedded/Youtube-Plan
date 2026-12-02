@@ -84,3 +84,4 @@ Chỉ tuyến trên bản đồ tự vẽ ra.
 
 ## Notes
 - **2026-12-02** — Làm xong cho dấu FX-24 (`underline`, `box`) và `AnchoredShapeLayer` (`circle`, `arrow`): `trim: [đầu, cuối]`, `write_on: giây` + `ease`, `KeyedTrim` cho keyframe ở cấp lớp. Chưa nối: khóa `trim`/`write_on` cho lớp `AnchoredShapeLayer` từ tệp cảnh (lớp này chưa có nhà máy trong tệp cảnh từ trước, ngoài phạm vi); tuyến bản đồ FX-18 vẫn dùng `cut` của nó (đã là mã dùng chung, `TrimPath` gọi lại chính hàm đó). Chi phí không đo riêng.
+- **Rà độc lập C–K (2026-12-02):** lỗi chặn B2 đã sửa: hình không trim vẽ lại đúng như cũ (elip 4 px), chỉ hình bị cắt mới dùng đường gấp khúc; có test điểm-ảnh-bằng-nhau với elip cũ. `trim`/`write_on` trên dấu `ring`/`highlight` giờ báo lỗi (trước đó bị bỏ qua lặng lẽ). `KeyedTrim` chưa nối vào tệp cảnh; SPEC đã sửa chữ 'mọi lớp hình vẽ'.

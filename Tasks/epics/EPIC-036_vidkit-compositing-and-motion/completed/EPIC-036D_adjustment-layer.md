@@ -84,3 +84,4 @@ Không có; hiệu ứng gắn từng lớp.
 
 ## Notes
 - **2026-12-02** — Làm xong `fx: adjust` với `look` lấy từ `pack.looks`. Chưa làm: danh sách `over` theo id, và LUT 3D; cả hai ghi lại để owner quyết định, không mở rộng phạm vi.
+- **Rà độc lập C–K (2026-12-02):** lỗi chặn B3 đã sửa: thêm test lớp phía trên không đổi và chỉ đổi trong khoảng (`test_regression_epic036_review`), kiểm số ngoài khoảng ở `AdjustSpec`, nâng VK-129 lên `B` ở SPEC, ghi `over`/`blend`/LUT 3D chưa làm vào SPEC và USAGE. `--compare` chưa chạy riêng.

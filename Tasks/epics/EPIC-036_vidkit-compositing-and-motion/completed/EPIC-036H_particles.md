@@ -84,3 +84,4 @@ Không có particle dùng chung.
 
 ## Notes
 - **2026-12-02** — Làm xong `fx: particles` (dust, embers, snow, rain, và loại của gói), hạt giống cố định, vùng, trần 500 hạt (bản xem trước tối đa 100, tự cắt theo bề rộng khung dưới 900 px). Lệch so với D-199 §3.6: (1) trần 500 báo lỗi ở lúc đọc cảnh (không phải lint riêng); (2) hạt chỉ có hình chấm và vệt; (3) hạt không ảnh hưởng `video-motion` (không có chuyển động lớp).
+- **Rà độc lập C–K (2026-12-02):** chi phí 500 hạt ≈6,4% so với đích 6%: nhích vượt đích, ghi nhận ở đây. Lỗi giá trị sai kiểu giờ ra `VidkitError` có `fix`.

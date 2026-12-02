@@ -8,7 +8,7 @@ from vidkit.scene import Layer
 from ..contracts.video_builder import LayerFactory
 from ..models.scene_model import FootageLayerSpec
 from ..models.video_build import SceneScope
-from .factory_helpers import span_of
+from .factory_helpers import checked_make, span_of
 from .footage_remap import remapper_of
 from .motion_bridge import open_motion_clip
 from .scene_file_reader import parse_layer_spec
@@ -19,6 +19,7 @@ __all__ = ["FootageFactory"]
 class FootageFactory(LayerFactory):
     """FX-17: B-roll video clip."""
 
+    @checked_make
     def make(self, spec: FootageLayerSpec | dict, scope: SceneScope) -> Layer:
         if isinstance(spec, dict):
             spec = parse_layer_spec(spec)

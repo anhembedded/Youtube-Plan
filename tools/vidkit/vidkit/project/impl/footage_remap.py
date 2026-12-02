@@ -13,7 +13,7 @@ def remapper_of(extra: dict, length: float, speed: float, scene: str) -> TimeRem
     >>> remapper_of({"freeze": 1.0}, 4.0, 1.0, "SC-1").describe()
     'freeze at 1s, speed 1'
     """
-    asked = [k for k in ("time_map", "freeze", "reverse") if extra.get(k) not in (None, False)]
+    asked = [k for k in ("time_map", "freeze", "reverse") if k in extra and extra[k] is not None and extra[k] is not False]
     if len(asked) > 1:
         raise VidkitError(f"the FX-17 entry sets {' and '.join(asked)} together", scene=scene, fix="keep only one of `time_map`, `freeze` and `reverse`")
     if "time_map" in asked:

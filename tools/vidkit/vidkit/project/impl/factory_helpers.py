@@ -1,12 +1,13 @@
 """Small helpers the layer factories share: reading a value, a span, a box or a card line from a scene entry."""
 from __future__ import annotations
 
+import functools
 from vidkit.core import Rect, Span, VidkitError
 from vidkit.fx import CARD_STYLES, CardLine, HighlightMark
 
 from ..models.video_build import SceneScope
 
-__all__ = ["box_of", "card_emphasis", "card_line", "highlight_mark", "lookup", "need", "span_of", "subjects_of", "two_of"]
+__all__ = ["checked_make", "box_of", "card_emphasis", "card_line", "highlight_mark", "lookup", "need", "span_of", "subjects_of", "two_of"]
 
 
 def need(spec, key: str, scope: SceneScope):
@@ -101,3 +102,24 @@ def subjects_of(scope: SceneScope, va: str) -> tuple[Rect, ...]:
     'subjects_of'
     """
     return tuple(Rect(*box) for box in scope.subjects.get(va, ()))
+
+
+def checked_make(make):
+    """Decorate a `LayerFactory.make` so a missing or wrong-typed value, or a value-object error with no place, becomes a `VidkitError` naming the scene and the layer with a fix (code rules 10.4).
+
+    >>> checked_make.__name__
+    'checked_make'
+    """
+    @functools.wraps(make)
+    def wrapper(self, spec, scope):
+        fx = getattr(spec, "fx", None) or (spec.get("fx") if isinstance(spec, dict) else "layer")
+        try:
+            return make(self, spec, scope)
+        except VidkitError as e:
+            if e.scene or e.pointer:
+                raise
+            raise VidkitError(e.message, scene=scope.name, pointer=f"{scope.name}/{fx}", fix=e.fix) from e
+        except (KeyError, ValueError, TypeError, IndexError, AttributeError) as e:
+            raise VidkitError(f"the {fx} entry has a missing or wrong-typed value ({type(e).__name__}: {e})", scene=scope.name, pointer=f"{scope.name}/{fx}",
+                              fix="check the numbers and lists of this entry against `video-describe` for its `fx` (a number where a number is expected, a list of the right length)") from e
+    return wrapper

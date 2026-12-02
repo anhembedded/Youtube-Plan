@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+from vidkit.core import VidkitError
+
 __all__ = ["AdjustSpec"]
 
 
@@ -20,6 +22,12 @@ class AdjustSpec:
     tint: tuple[int, int, int] = (0, 0, 0)
     tint_amount: float = 0.0
     strength: float = 1.0
+
+    def __post_init__(self) -> None:
+        low = min(self.brightness, self.contrast, self.saturation, self.blur)
+        if low < 0 or not 0.0 <= self.tint_amount <= 1.0 or not 0.0 <= self.strength <= 1.0:
+            raise VidkitError(f"adjust numbers are out of range: brightness {self.brightness}, contrast {self.contrast}, saturation {self.saturation}, blur {self.blur}, tint_amount {self.tint_amount}, strength {self.strength}",
+                              fix="use brightness, contrast, saturation and blur of 0 or more, and tint_amount and strength between 0 and 1")
 
     @property
     def is_identity(self) -> bool:

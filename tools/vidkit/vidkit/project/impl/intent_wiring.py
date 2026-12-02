@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import difflib
 
-from vidkit.core import PillowBlender
+from vidkit.core import PillowBlender, VidkitError
 from vidkit.intent import (
     CLIP_INTENT_KEYS, DefaultIntentExpander, DefaultTemplateExpander, INTENT_SCENE_KEYS,
     MAP_INTENT_KEYS, PICTURE_INTENT_KEYS, SHOT_KEYS,
@@ -178,6 +178,8 @@ def _parent_layer(layer: Layer, extra: dict, parents: ParentRegistry | None, poi
     inner = layer.inner if isinstance(layer, AnimatedLayer) else layer
     if extra.get("parent"):
         raw = extra.get("parent_offset", (0.0, 0.0))
+        if not (isinstance(raw, (list, tuple)) and len(raw) == 2 and all(isinstance(v, (int, float)) for v in raw)):
+            raise VidkitError(f"`parent_offset` {raw!r} is not a pair of numbers", pointer=pointer, fix='write `"parent_offset": [dx, dy]` in pixels')
         link = ParentLink(str(extra.get("id", "")), str(extra["parent"]), (float(raw[0]), float(raw[1])))
         own = parents.follow(link, own, pointer)
         layer = AnimatedLayer(inner, own, link.parent)

@@ -7,7 +7,7 @@ from vidkit.scene import AdjustSpec, AdjustmentLayer, Layer
 from ..contracts.video_builder import LayerFactory
 from ..models.scene_model import BaseLayerSpec
 from ..models.video_build import SceneScope
-from .factory_helpers import span_of
+from .factory_helpers import checked_make, span_of
 
 __all__ = ["AdjustFactory"]
 
@@ -19,6 +19,7 @@ class AdjustFactory(LayerFactory):
     'make'
     """
 
+    @checked_make
     def make(self, spec: BaseLayerSpec | dict, scope: SceneScope) -> Layer:
         from .scene_file_reader import parse_layer_spec
         if isinstance(spec, dict):

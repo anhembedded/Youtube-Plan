@@ -37,8 +37,8 @@ class TestVk130EasingIntegration(unittest.TestCase):
                 with contextlib.redirect_stdout(buf):
                     code = main(["video-motion", str(root), "--repo", str(REPO), "--json"])
                 self.assertEqual(code, 0, buf.getvalue())
-                peaks[ease] = json.dumps(json.loads(buf.getvalue())["motion"])
-        self.assertNotEqual(peaks["linear"], peaks["in_quint"])
+                peaks[ease] = json.loads(buf.getvalue())["motion"]["scenes"][0]["max_speed_px_s"]
+        self.assertGreater(peaks["in_quint"], peaks["linear"] * 1.5)
 
 
 if __name__ == "__main__":

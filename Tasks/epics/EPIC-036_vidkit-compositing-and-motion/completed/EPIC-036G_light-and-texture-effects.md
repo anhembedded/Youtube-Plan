@@ -84,3 +84,4 @@ Glow, chớp sáng chỉ nằm trong vài FX riêng (bản đồ, chớp pháo).
 
 ## Notes
 - **2026-12-02** — Làm xong 5 hiệu ứng ở lớp `fx: effect` (không phải `fx: [...]`, vì `fx` đã là khóa loại lớp). Lệch so với D-199 §3.5: (1) không đăng ký thành `FX-nn` mới trong `fx/README.md` (lớp `effect` đứng như `adjust` và `null`); (2) mặc định theo ngách (`pack`) chưa nối, số mặc định nằm ở bảng của `StandardLightEffects` và ghi rõ nguồn; (3) glow ≈28 ms/khung (≈24% so với 116 ms), vượt đích 15%, nên để mặc định tắt và dựng ở 1/16 điểm ảnh. Grain và vignette đã tách khỏi FX-17 vào `surface_texture.py`, FX-17 gọi lại, ảnh vàng không đổi.
+- **Rà độc lập C–K (2026-12-02):** chữ 'guard chạy integration' ở Notes đúng từ commit task H trở đi (trước đó thư mục `tests/integration/project/` thiếu `__init__.py`). Đã thêm kiểm số ngoài khoảng cho `strength` và số đo độ sáng trung bình mỗi hiệu ứng (`golden/epic036_effect_means.json`). Glow dựng ở 1/16 điểm ảnh, không phải 1/2 như D-199 viết.

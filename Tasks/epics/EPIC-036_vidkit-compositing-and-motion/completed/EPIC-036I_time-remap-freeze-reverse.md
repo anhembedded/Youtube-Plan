@@ -84,3 +84,4 @@ Footage chỉ có một tốc độ (EPIC-035 thêm đổi tốc độ theo đo�
 
 ## Notes
 - **2026-12-02** — Làm xong `freeze`, `reverse`, `time_map` ở FX-17. Lệch so với D-199 §3.7: (1) toàn bộ phép tính thời gian nằm ở `fx` (`TimeRemapper`), không sửa `media`/`ffmpeg_footage_filter` vì đoạn clip đã được tách khung theo `from` và độ dài cần, nên chạy ngược chỉ đổi chỉ số khung (không `setpts`/`reverse` của ffmpeg); (2) chưa có trần 10 s cho đoạn chạy ngược và chưa có lint 'kéo vượt độ dài nguồn' riêng, lỗi sẵn có `the clip has only ...` vẫn bắt trường hợp đó; (3) âm thanh của clip không đi cùng (footage trong vidkit không phát tiếng). `FootageFactory` tách ra tệp riêng vì `layer_factories.py` chạm trần 400 dòng.
+- **Rà độc lập C–K (2026-12-02):** lỗi chặn B1 đã sửa: `freeze: 0` trước đó bị bỏ qua (0 == False), nay là một freeze ở khung đầu; có test hồi quy. SPEC bỏ chữ 'âm thanh đồng bộ'.

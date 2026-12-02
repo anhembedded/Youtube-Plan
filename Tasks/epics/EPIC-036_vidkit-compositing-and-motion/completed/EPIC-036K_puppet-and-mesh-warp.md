@@ -84,3 +84,4 @@
 
 ## Notes
 - **2026-12-02** — Làm xong `fx: warp` với `bend`, `wave`, `pins`. Lệch so với D-199 §3.9: (1) chi phí ≈42 ms/khung (≈35%) vượt đích +20%, nên là lớp chọn dùng, mặc định tắt; chưa có đường tăng tốc `cv2.remap`; (2) ghim dùng trọng số nghịch đảo khoảng cách với khung đứng yên, nên điểm xa ghim ít bị kéo; điểm trùng ghim đi đúng theo ghim chỉ xấp xỉ; (3) chưa có lint ghim ngoài khung, ghim ngoài khung báo lỗi ngay khi đọc cảnh; (4) `bend`/`wave` là ý định có tên, mặc định biên độ nằm trong mã (chưa ở gói).
+- **Rà độc lập C–K (2026-12-02):** điều kiện dừng 'chi phí vượt đích' đã xảy ra (≈42 ms, ≈35% so với đích +20%): AC 2 ghi là Pass nhưng thực chất là Pass có lệch, lớp để chọn dùng, chưa thử lưới thưa hơn (đo lưới 8 và 16 gần bằng nhau, nên chi phí nằm ở chuyển đổi và dán ảnh hơn là ở lưới). Test ghim cố định đã đổi sang hai ghim (một đứng, một kéo).
