@@ -92,6 +92,21 @@ Sau EPIC-034 còn bốn chỗ dễ vỡ đã tái hiện được và một số
 
 - **Independent review:** cần (mã `vidkit`, D-070): một phiên mới chỉ đọc, trước khi đóng.
 
+## Notes (2026-12-02)
+- **Bảng sai số của `sample`** (máy này, Linux, `libx264`, tiến trình vẽ bằng `spawn`; "ước" là lần `--estimate-only` rồi lần ước trong chính lệnh dựng; "thật" là `video-build total` của lần dựng đó):
+
+| Dự án / mức | Trước TASK-024 (3 khung, không khởi động) | Nay: ước / thật | Lệch |
+| :--- | :--- | :--- | :--- |
+| `VP-011_en` `preview` | 165 s / 19,6 s (+743%) | 16 s, 22 s / 19,2 s | -17%, +15% |
+| `VP-011_en` `sample` | 542 s / 119,6 s (+353%) | 75 s, 70 s / 104,5 s | -28%, -33% |
+| `VP-021_en` `preview` | 288 s / 140,3 s (+105%) | 415 s, 190 s / 115,9 s | +258%, +64% |
+
+  Ba lần `--estimate-only` nữa trên `VP-021_en` `preview` (đĩa đã nóng): 183, 189, 213 s, tức +58% đến +84%. Lần 415 s là lần đầu, đĩa còn lạnh. **Đích CR-3 (e.g. dưới 50%) không đạt trên `VP-021_en`.** Khung khởi động cải thiện cả ba dòng so với trước, nên giữ.
+- **Thử, không giữ (không commit):** 15 khung thay 3: `VP-021_en` 106 đến 117 s (đúng) nhưng `VP-011_en` `preview` 60 s (+212%), `sample` 187 s (+79%). Cụm khung liền nhau (3 x 8, 5 x 8, 3 x 16; khung đầu mỗi cụm không tính): `VP-011_en` `preview` 3 đến 4 s (-80%), `sample` 14 đến 20 s (-81% đến -87%), `VP-021_en` 80 đến 177 s (-31% đến +53%). Không cách nào ổn định trên cả hai dự án. Kết luận: vẽ vài khung trong tiến trình cha không phản ánh được lần dựng thật (bộ đệm theo cụm của tiến trình vẽ, mã hóa, khởi động tiến trình, trộn âm thanh). `history` vẫn là cách tin được (EPIC-034I: -3,9% đến +8,9%).
+- **Đề xuất cho owner (chưa làm):** (a) giữ `sample` như hiện tại và ghi trong USAGE là ước lượng thô, sai đến khoảng gấp 2 đến 3 lần; hoặc (b) thay bằng ước lượng trong lúc dựng: sau khoảng 5% số khung, in thời gian còn lại theo tốc độ đo thật (chính xác hơn nhiều, nhưng không còn cho biết trước khi dựng).
+- `spawn` làm mỗi lần dựng song song chậm thêm khoảng 1 s lúc khởi động (`VP-011_en` `preview` 20,3 s so với 18,7 đến 19,6 s trước đây; mỗi bên một lần đo, máy có thể bận khác nhau).
+- Test cũ đổi chỗ nối dây: bản giả `InProcessPool` của `tests/module/render/test_parallel.py` nhận thêm `mp_context`; unit test của ước lượng đếm 4 khung vẽ (1 khởi động + 3 đo).
+
 ## Resume
 - **Last verified (2026-12-02):** mã và test của bước 1 đến 3 viết xong; các test mới đạt; mức module chạy hết không biến môi trường (trước khi viết test mới).
 - **Chưa xong:** bảng sai số (bước 4, đang đo); bốn mức đầy đủ; rà độc lập.
