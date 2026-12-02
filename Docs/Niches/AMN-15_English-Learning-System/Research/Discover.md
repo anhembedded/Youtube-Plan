@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| Version | 1.0 (2026-12-02: hoàn tất `EPIC-036A` đo `13` truy vấn YouTube VN `SRC-544.tsv` và `EPIC-036B` tổng hợp `DA-10`, chấm `Niche-Criteria`, đối chiếu Clarify, lập `R-42..R-47`, `A38..A43`, trình Gate 2) · 0.3 · 0.2 · 0.1 |
+| Version | 1.1 (2026-12-02: cập nhật triết lý **`Meaning Through Experience` & `No Vietnamese Narration`** theo chỉ đạo của owner trên bản `SL-04 v0.3` — cấm lời dẫn tiếng Việt giải thích trong video chính, thêm tiêu chí hiểu không cần bản dịch và ghi nhận khoảng trống cần đối chứng đối thủ *Comprehensible Input* quốc tế; giữ nguyên trạng thái chưa mở sản xuất) · 1.0 (2026-12-02) · 0.3 · 0.2 · 0.1 |
 | Độ dày | Mỏng (mặc định, [D-015](../../../Decisions/D-015_operating-system-thin-discover-independent-review.md)): ưu tiên bằng chứng ảnh hưởng trực tiếp tới Gate 2 (`Mức 0`) |
 | Time-box | Đề xuất `4–6` giờ làm việc (đã hoàn tất trong `1` phiên làm việc 2026-12-02) |
-| Status | **Xong Discover mỏng — chờ owner quyết Gate 2** (chưa kiểm độc lập, tạm dừng từ [D-041](../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md)) |
+| Status | **Cập nhật v1.1 (`Meaning Through Experience`) — giữ rà soát Discover / tạm dừng mở sản xuất** (chờ owner chốt đối chứng `DA-7` quốc tế & bước tiếp theo; kiểm độc lập tạm dừng từ [D-041](../../../Decisions/D-041_amn11-gate2-pass-to-derisk.md)) |
 | Inputs | [SRC-544](../../../Evidence/SRC-544.tsv), [SRC-542](../../../README.md#7-source-register), [SRC-543](../../../README.md#7-source-register), [SRC-27](../../../README.md#7-source-register), [SRC-54](../../../README.md#7-source-register), [SRC-56](../../../README.md#7-source-register), [SRC-57](../../../README.md#7-source-register), [SRC-86](../../../README.md#7-source-register), [SRC-95](../../../README.md#7-source-register), [SRC-114](../../../README.md#7-source-register), [SRC-228](../../../README.md#7-source-register), [SRC-340](../../../README.md#7-source-register), [SRC-341](../../../README.md#7-source-register), [D-199](../../../Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md), [D-200](../../../Decisions/D-200_amn15-discover-scope-q047.md), [Niche-Criteria](../../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) |
 | Next step | Owner quyết **Gate 2** của `AMN-15` (mở De-risk hẹp theo `SL-04` kèm thu xếp `C3`, hoặc giữ ở Discover) |
 
@@ -23,17 +23,17 @@
 ## 1. Context
 [D-199](../../../Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md) mở `AMN-15` vào Discover mỏng (nâng trần active lên `4` ngách) và [D-200](../../../Decisions/D-200_amn15-discover-scope-q047.md) chốt phạm vi `Q-047`: ưu tiên khảo sát `SL-04` (người lớn / sinh viên học lại), giữ THPT SGK (`SL-01`) ở phạm vi phụ để đối chứng, long-form làm chính (`4–6`, `8–10`, `12–15` phút) + `Shorts` bổ trợ, giọng AI song ngữ kèm *linguistic QA*.
 
-### 1a. Phân cấp giá trị & Triết lý giáo dục
-Bốn tầng vai trò tách biệt (xem chi tiết tại [Series-28-Day-Evaluation](Series-28-Day-Evaluation.md)):
+### 1a. Phân cấp giá trị & Triết lý giáo dục (`Meaning Through Experience`)
+Bốn tầng vai trò tách biệt (xem chi tiết tại [Series-28-Day-Evaluation v0.3](Series-28-Day-Evaluation.md)):
 
 | Tầng | Thành phần | Vai trò với `AMN-15` |
 | :--- | :--- | :--- |
-| **Core Value** | *Natural English* | Học cách chọn từ, cụm từ, sắc thái và ngữ điệu tự nhiên trong đời thực. |
-| **Learning Engine** | *Spaced Repetition + Active Recall* | Giúp người học tự gợi nhớ và vận dụng qua từng phiên học. |
-| **Acquisition** | *Learning by Entertainment* & tìm kiếm tình huống (thay SGK) | Thu hút người xem bằng câu chuyện/tình huống thú vị thay vì phụ thuộc sách giáo khoa đã bão hòa. |
-| **Enabling Infrastructure** | *Learning Coverage Matrix* (`Markdown/CSV`) + `vidkit` | Công cụ theo dõi độ phủ cụm câu; **chưa xây phần mềm hay `Vocabulary Database`**. |
+| **Core Value** | *Natural English* + *Comprehensible Input* | Người học trực tiếp hiểu ý nghĩa, sắc thái và cách dùng tự nhiên qua tình huống, hành động, biểu cảm và ngữ điệu (**No Vietnamese Narration**). |
+| **Learning Engine** | *Meaning Through Experience* (`5` chức năng) + *Spaced Repetition* | Đáp ứng linh hoạt `5` chức năng (*Experience, Discover, Reinforce, Participate, Transfer*), kết hợp *Active Recall* theo tình huống thay cho dịch Việt–Anh và *Learning Coverage Matrix*. |
+| **Acquisition** | *Learning by Entertainment* (`4` format linh hoạt) | Thu hút khán giả toàn cầu và Việt Nam bằng trải nghiệm *"Ủa, mình hiểu được người ta đang nói gì rồi!"*; phụ đề bản địa hóa chỉ là lớp `CC` tùy chọn. |
+| **Enabling Infrastructure** | *Learning Coverage Matrix* (`Markdown/CSV`) + `vidkit` + `ElevenLabs` Dialogue | Công cụ quản lý độ phủ cụm câu và dựng cảnh trực quan *Show, Don't Explain*; **chưa xây phần mềm hay `Vocabulary Database`**. |
 
-**Triết lý giáo dục đề xuất (giả thuyết cần kiểm chứng):** *"Người học không chỉ xem video để biết thêm tiếng Anh. Mỗi video là một buổi thực hành được thiết kế để họ có thể ghi nhớ, hiểu và sử dụng tiếng Anh tự nhiên hơn."*
+**Triết lý giáo dục cốt lõi (`SL-04 v0.3`):** *"Đừng bán lời giải thích — hãy bán trải nghiệm hiểu được tiếng Anh."* Video học chính cấm lời dẫn tiếng Việt (`No Vietnamese Narration`); chỉ dùng tiếng Anh đơn giản khi ngữ cảnh hình ảnh không đủ truyền đạt khái niệm trừu tượng, và phải đạt tiêu chí người học mục tiêu (`A2→B1`) **hiểu và vận dụng cụm câu khi không có bản dịch**.
 
 ### 1b. Ba cấp độ triển khai Spaced Repetition
 | Cấp độ | Cơ chế | Trạng thái phạm vi |
@@ -92,17 +92,17 @@ Bốn tầng vai trò tách biệt (xem chi tiết tại [Series-28-Day-Evaluati
 - **Kết luận:** Không loại ngách; chuyển giả thuyết giữ chân đoạn *Active Recall* (`A39`) và hiệu quả *Coverage Matrix* (`A42`) sang De-risk; đầu ra là bảng `AX-1..AX-7`.
 
 #### §4.2a Trải nghiệm người xem (`AX-1..AX-7`)
-*(Bản nháp cho `AMN-15`; mọi brief video kế thừa khi qua Gate 2.)*
+*(Cập nhật theo triết lý `Meaning Through Experience` & `No Vietnamese Narration`, `SL-04 v0.3`.)*
 
 | ID | Người xem cần | Bằng chứng / Cơ sở | Đo bằng |
 | :--- | :--- | :--- | :--- |
-| AX-1 | Trong 15–30 giây đầu thấy ngay một tình huống giao tiếp sống hoặc câu hỏi sắc thái gợi tò mò, không mở bằng bài giảng ngữ pháp khô | `SRC-56` (Intro 30s); `SL-04` §3 | `Intro 30s` (`YouTube Studio`); `KPI-1` |
-| AX-2 | Được nghe ngữ cảnh trước (*Discovery-first*) để tự đoán ý trước khi nghe giải thích nghĩa và sắc thái | Triết lý `SL-04` (`Series-28-Day-Evaluation` §3) | Giữ chân đoạn đầu (`KPI-2`) |
-| AX-3 | Hiểu rõ **tại sao** người bản xứ chọn cụm câu đó theo sắc thái, mức trang trọng, cảm xúc — không bị dạy kiểu *"câu đúng ngữ pháp là sai"* | `Series-28-Day-Evaluation` §3 (sắc thái) | Bình luận phản hồi; kiểm *linguistic QA* |
-| AX-4 | Có cơ hội chủ động bật ra câu trả lời (*Active Recall*) với thời gian chờ hợp độ khó (`2–15s`), dùng được cả khi chỉ nghe tai nghe | `SRC-543` (nguyên lý *active practice*); `SL-04` §4 | Giữ chân quanh đoạn dừng (`A39`) |
-| AX-5 | Nghe được ngữ điệu, trọng âm và nối âm tự nhiên, tin tưởng độ chuẩn ngôn ngữ dù là giọng AI | `CR-37`, `R-44` | Test nghe trước đăng (`A41`); tỷ lệ bình luận sửa lỗi |
-| AX-6 | Xem trọn một tập **độc lập 100%** không cần xem tập trước, nhưng người xem cũ vẫn nhận ra cụm quen trong bối cảnh mới | `CR-42`, `SL-04` §4 (*Discovery Order*) | Tỷ lệ thoát đầu video; người xem quay lại (`A42`) |
-| AX-7 | Rút ra được một tình huống áp dụng ngay trong đời thật (*Transfer*: nói được `1` câu phản xạ tự nhiên cuối video) (`O4`, `AC5`) | Clarify `O4`, `AC5` | Bình luận đặt câu; lượt lưu (`KPI-4`) |
+| AX-1 | Ngay những giây đầu bước vào một tình huống giao tiếp sống có hành động/cảm xúc gợi tò mò (`Experience`), không mở bằng giải thích ngữ pháp | `SRC-56` (Intro 30s); `SL-04 v0.3` §1–§2 | `Intro 30s` (`YouTube Studio`); `KPI-1` |
+| AX-2 | Tự nhận ra nghĩa và cách dùng qua chuỗi tình huống biến thiên (*Context First* + *Contextual Variation* + *Discovery Before Answer*) mà **không cần lời dẫn hay bản dịch tiếng Việt** | `SL-04 v0.3` §1a (*Show, Don't Explain*) | Tỷ lệ người học `A2→B1` hiểu không cần `CC` (`A38`); giữ chân đầu video (`KPI-2`) |
+| AX-3 | Cảm nhận rõ sự khác biệt sắc thái, mức trang trọng, chân thành hay mỉa mai qua ngữ điệu và hoàn cảnh điện ảnh (như cùng câu *"That's great!"*), không dạy *"Đừng nói X"* | `SL-04 v0.3` §1a (*Natural Speech*) | Phản hồi người học thử; kiểm *Show, Don't Explain QA* |
+| AX-4 | Tham gia hội thoại / gợi nhớ qua tình huống (*Meaningful Recall* `2–15s`, không dịch Việt–Anh) để tự bật câu đáp trước khi xem phản ứng tiếp theo | `SRC-543` (*active practice*); `SL-04 v0.3` §1a | Đường giữ chân quanh nhịp *Participate* (`A39`) |
+| AX-5 | Nghe được ngữ điệu, nối âm và cảm xúc tự nhiên của hội thoại EN (`Jessica` + `Mark`), vượt kiểm tra *linguistic QA* | `CR-37`, `R-44` | Test nghe trước đăng (`A41`) & tỷ lệ bình luận sửa lỗi |
+| AX-6 | Xem trọn một tập **độc lập 100%** (*Discovery Order*) với cảm giác *"Ủa, mình hiểu được người ta đang nói gì rồi!"*, đồng thời người xem cũ gặp lại cụm quen trong bối cảnh mới (*Reinforce*) | `CR-42`, `SL-04 v0.3` §2 | Tỷ lệ thoát đầu video; người xem quay lại (`A42`) |
+| AX-7 | Vận dụng cụm câu vào một tình huống mới chưa từng gặp (*Transfer*) ở cuối tình huống tương tác (`O4`, `AC5`) | Clarify `O4`, `AC5`; `SL-04 v0.3` §2 | Bình luận đặt câu/ứng biến; lượt lưu (`KPI-4`) |
 
 ### DA-3 Xã hội và văn hóa
 - **Khán giả mục tiêu:** Người Việt trưởng thành (sinh viên, người đi làm, người mất gốc A2→B1) muốn nói tiếng Anh tự nhiên hơn thay vì dịch từng chữ.
@@ -183,7 +183,7 @@ Bốn tầng vai trò tách biệt (xem chi tiết tại [Series-28-Day-Evaluati
 | 2 | CR-37 Hợp một người, giọng AI | 🟡 | DA-9 | ElevenLabs trong `C2` (`SRC-27`), nhưng ngữ điệu AI tự nhiên cần test thực tế (`A41`) |
 | 2 | CR-22 Chi phí hình mỗi video | ❔ | DA-9 | Đo giờ và chi phí trên Pilot 01 ở De-risk (`A43`) |
 | 2 | CR-44 Nhịp đăng của loạt thử | 🟡 | DA-6, DA-9 | Chưa đo giờ làm 1 tập dưới trần `C3 = 35 giờ/tuần` chia `4` ngách (`R-42`, `A43`) |
-| 2 | CR-24 Khoảng trống tiếng Anh theo mẫu | — | — | `N/A` — kênh dạy tiếng Anh cho khán giả Việt Nam (`Domestic-VN`) |
+| 2 | CR-24 Khoảng trống tiếng Anh theo mẫu | ❔ | DA-5, DA-7 | **Cần đo bổ sung:** chuyển sang `No Vietnamese Narration` mở đường ra thị trường quốc tế (*Comprehensible Input*), nhưng `SRC-544.tsv` mới đo `hl=vi&gl=VN` (`TODO` đo nhóm đối thủ CI tiếng Anh toàn cầu trước khi chốt mở rộng) |
 
 ## 6. Đối chiếu Clarify
 | Mã Clarify | Với ngách này | Trạng thái |
@@ -205,22 +205,22 @@ Bốn tầng vai trò tách biệt (xem chi tiết tại [Series-28-Day-Evaluati
 
 | A | Giả định | Kiểm bằng (spike S hoặc KPI) |
 | :--- | :--- | :--- |
-| A38 | (AMN-15) Người lớn / sinh viên VN xem hết video thực hành *Natural English* (`SL-04`) chứ không chỉ xem video mẹo học hay đọc 100 câu thụ động (`H2`, `H6`, `CR-31`) | `Intro 30s` (`SRC-56`), `KPI-1`, `KPI-2` trên Pilot 01 |
-| A39 | (AMN-15) Khoảng chờ *Active Recall* (`2–15s` theo độ khó) trong video dài không làm sụt biểu đồ giữ chân và người xem chịu tự bật câu (`H3`, `CR-39`) | Đường giữ chân tại các mốc Recall & bình luận thực hành của Pilot 01 |
-| A40 | (AMN-15) Chuỗi `4` format dùng giọng AI song ngữ vẫn qua xét duyệt *Inauthentic Content* (`SRC-228`, `C5 c`, `R-43`) | Kiểm đối chiếu `CR-7` / `SRC-228` trên bản dựng thử & kết quả xét duyệt YPP |
-| A41 | (AMN-15) Giọng AI ElevenLabs kết hợp *linguistic QA* cho ngữ điệu, nối âm và sắc thái tự nhiên đủ thuyết phục người học nhại theo (`CR-37`, `CR-41`, `R-44`) | Spike test âm thanh AI (`S-1` trước dựng Pilot) + phản hồi nghe của owner |
-| A42 | (AMN-15) *Learning Coverage Matrix* trên `MVP 20` cụm (`12–16` video) tạo được hành vi quay lại xem chuỗi tập tiếp theo (`Level 2`, `H4`, `A9`) | Tỷ lệ người xem quay lại & CTR màn hình kết / danh sách phát trong loạt thử |
-| A43 | (AMN-15) Sản xuất `1` video `AMN-15` + `Shorts` bổ trợ nằm trong phần tải phân bổ bền vững từ `C3 = 35 giờ/tuần` chia cho `4` ngách (`H5`, `CR-22`, `R-42`) | Đo giờ thực tế (`KPI-7`) trên Pilot 01 |
+| A38 | (AMN-15) Người học mục tiêu (`A2→B1`) thực sự **hiểu đúng nghĩa, sắc thái và vận dụng được cụm câu mà không cần bản dịch/lời dẫn tiếng Việt** (`Meaning Through Experience`, `H2`, `H6`, `CR-31`) | Thử nghiệm hiểu không cần `CC` + `Intro 30s` (`SRC-56`), `KPI-1`, `KPI-2` |
+| A39 | (AMN-15) Khoảng chờ *Meaningful Recall* (`2–15s` đặt trong tình huống hội thoại, không dịch Việt–Anh) không làm sụt biểu đồ giữ chân và người xem chịu tự bật câu (`H3`, `CR-39`) | Đường giữ chân tại các mốc *Participate* & phản hồi hoàn thành câu |
+| A40 | (AMN-15) Chuỗi `4` format dùng giọng AI tiếng Anh và tình huống tự dựng `vidkit` vẫn qua xét duyệt *Inauthentic Content* (`SRC-228`, `C5 c`, `R-43`) | Kiểm đối chiếu `CR-7` / `SRC-228` trên bản dựng thử & kết quả xét duyệt YPP |
+| A41 | (AMN-15) Cặp giọng EN `Jessica - Playful, Bright, Warm` + `Mark - Natural Conversations` kèm *linguistic QA* & kịch bản điện ảnh *Show, Don't Explain* truyền tải trọn sắc thái (chân thành, mỉa mai, đùa nhẹ) mà không cần lời giảng tiếng Việt (`CR-37`, `CR-41`, `R-44`) | Test nghe thực tế (`S-1` đã đạt phần thoại EN `2026-12-02`) + kiểm duyệt cảnh không có `CC` |
+| A42 | (AMN-15) *Learning Coverage Matrix* trên `MVP 20` cụm (`14` video gồm `8` dài + `6` Shorts) tạo được hành vi quay lại xem chuỗi tập tiếp theo (`Level 2`, `H4`, `A9`) | Tỷ lệ người xem quay lại & CTR màn hình kết / danh sách phát trong loạt thử |
+| A43 | (AMN-15) Thiết kế cảnh đa ngữ cảnh (*Contextual Variation* + *Show, Don't Explain*) bằng `vidkit` vẫn nằm trong phần tải phân bổ bền vững từ `C3 = 35 giờ/tuần` chia cho `4` ngách (`H5`, `CR-22`, `R-42`) | Đo giờ thực tế thiết kế cảnh & dựng (`KPI-7`) trên mẫu thử đầu tiên |
 
 ## 6a2. Rủi ro (ghi ở Approach §7)
 | R | Rủi ro của ngách | Cách xử lý |
 | :--- | :--- | :--- |
-| R-42 | (AMN-15) Mở De-risk thứ `4` song song `AMN-8`, `AMN-13`, `AMN-14` làm vỡ quỹ `35 giờ/tuần` (`C3`) | Thử hẹp (`1` spike giọng + `1` Pilot đo `KPI-7`) hoặc tạm dừng 1 ngách ít ưu tiên trước khi mở `MVP 20` cụm (`A43`) |
-| R-43 | (AMN-15) Bị YouTube đánh *Inauthentic Content* (`SRC-228`) nếu video bài học/Quiz dùng giọng AI lặp khuôn thiếu khác biệt | Luân phiên `4` format (`Situation / Nuance / Stories / Memory Challenge`), mỗi tập có tình huống mới độc lập (`A40`) |
-| R-44 | (AMN-15) Giọng AI thiếu tự nhiên về ngữ điệu/nối âm hoặc kiểm duyệt sắc thái thiếu chuẩn xác làm mất uy tín *Natural English* | Spike test giọng AI (`A41`) + quy trình *linguistic QA* bắt buộc đối chiếu từ điển/ngữ cảnh (`D-200`) |
-| R-45 | (AMN-15) Người xem tua qua đoạn *Active Recall* (`H3`) hoặc không quay lại chuỗi bài (`H4`) | Thử nghiệm thời lượng chờ theo độ khó (`2–15s`), câu chuyện lôi cuốn (*Discovery-first*) và đo retention từng đoạn (`A39`, `A42`) |
-| R-46 | (AMN-15) RPM mảng học tiếng Anh tiếng Việt thấp (`CR-38 = Unknown`), đạt YPP nhưng doanh thu quảng cáo thấp (`O1`) | Theo dõi RPM thật khi đủ ngưỡng; tính sản phẩm học tập/bổ trợ ở Plan |
-| R-47 | (AMN-15) Dùng tư liệu SGK/BBC/VOA (`C1`) hoặc để lọt dấu hiệu nhắm trẻ em dưới `13` tuổi (*Made for Kids*, `SRC-86`) | `100%` hội thoại/tình huống tự viết; đối tượng người lớn/SV, không hình ảnh/nhân vật trẻ em |
+| R-42 | (AMN-15) Dựng `3–4` tình huống điện ảnh *Show, Don't Explain* bằng `vidkit` tốn giờ thiết kế cao, cộng thêm tải song song `AMN-8`, `AMN-13`, `AMN-14` làm vỡ quỹ `35 giờ/tuần` (`C3`) | Chưa mở sản xuất chuỗi; nếu thử nghiệm, chỉ làm `1` mẫu/Pilot hẹp đo `KPI-7` hoặc tạm dừng 1 ngách khác (`A43`) |
+| R-43 | (AMN-15) Bị YouTube đánh *Inauthentic Content* (`SRC-228`) nếu video bài học/Quiz dùng giọng AI lặp khuôn thiếu khác biệt | Luân phiên `4` format (*Situation / Nuance / Stories / Memory Challenge*) theo `5` chức năng linh hoạt, không khóa template cứng (`A40`) |
+| R-44 | (AMN-15) Ngữ cảnh hình ảnh/ngữ điệu không đủ rõ khiến người học `A2→B1` đoán sai nghĩa hoặc mất sắc thái khi bỏ lời dẫn tiếng Việt | Kiểm *Show, Don't Explain QA*, cho phép giải thích ngắn bằng tiếng Anh đơn giản với khái niệm trừu tượng, và test tiêu chí hiểu không cần bản dịch (`A38`, `A41`) |
+| R-45 | (AMN-15) Người xem tua qua đoạn *Meaningful Recall* (`H3`) hoặc không quay lại chuỗi bài (`H4`) | Thử nghiệm thời lượng chờ trong dòng chảy hội thoại, đặt cốt truyện lôi cuốn trước đáp án và đo retention từng đoạn (`A39`, `A42`) |
+| R-46 | (AMN-15) Chuyển sang tiếng Anh không lời dẫn Việt làm thay đổi bản đồ đối thủ (`DA-7` quốc tế chưa đo) trong khi RPM Việt Nam thấp (`CR-38`) | Bổ sung khảo sát nhóm kênh *Comprehensible Input* quốc tế trước khi mở rộng; giữ `CC` đa ngữ tùy chọn để đón cả VN lẫn quốc tế |
+| R-47 | (AMN-15) Dùng tư liệu SGK/BBC/VOA (`C1`) hoặc để lọt dấu hiệu nhắm trẻ em dưới `13` tuổi (*Made for Kids*, `SRC-86`) | `100%` hội thoại/tình huống tự viết; đối tượng người lớn/SV `A2→B1`, không hình ảnh/nhân vật trẻ em |
 
 ## 6b. Discover findings (`AMN-15 DS`)
 | ID | Phát hiện | Ảnh hưởng (mã P, O, AC, C, G, A, R) | Chứng minh bằng |
@@ -240,11 +240,10 @@ Bốn tầng vai trò tách biệt (xem chi tiết tại [Series-28-Day-Evaluati
 | `1` video long-form `AMN-15` + `Shorts` bổ trợ tốn bao nhiêu giờ trong quỹ `C3`? | Phải bấm giờ sản xuất thực tế | `A43`, `CR-22`, `KPI-7` |
 
 ## 8. Conclusion and Gate 2
-- **Kết luận:** Không có tiêu chí Lớp 0 nào loại góc **`SL-04`** (người lớn / sinh viên học lại, `4` format *Learning by Entertainment*, `100%` tình huống tự viết). Ngược lại, nhánh THPT SGK (`SL-01`) không đủ khoảng trống để làm mũi nhọn chính (`DS-1`). Biến số chặn lớn nhất là tải công suất `C3 = 35 giờ/tuần` khi đã có `3` ngách De-risk đang mở (`DS-5`).
-- **Đề xuất cho owner (Gate 2):**
-  - **Phương án A (Khuyến nghị PM — *Gate 2 PASS có điều kiện*):** Duyệt `AMN-15` qua Gate 2 theo góc **`SL-04`** (bỏ mũi nhọn SGK), nhưng **khóa phạm vi De-risk bước 1 chỉ gồm `1` Spike kiểm âm thanh giọng AI (`A41`) + `1` tập Pilot đầu tiên đo `KPI-7` (`A43`)** (chưa mở `MVP 20` cụm `12–16` video nếu chưa rà tải `C3` hoặc tạm dừng 1 ngách ít ưu tiên trong `AMN-8`/`AMN-14`).
-  - **Phương án B (*Giữ ở Discover*):** Giữ `AMN-15` ở Discover chờ `AMN-13` hoặc `AMN-14` hoàn tất loạt thử rồi mới mở De-risk.
-- **Owner duyệt:** Gate 2 của `AMN-15` (mở De-risk hẹp theo A hay giữ theo B).
+- **Cập nhật 2026-12-02 (`SL-04 v0.3`):** Owner thống nhất nguyên tắc cốt lõi **`Meaning Through Experience` & `No Vietnamese Narration`** (cấm lời dẫn tiếng Việt trong video học chính, thay khuôn cố định bằng `5` chức năng *Experience / Discover / Reinforce / Participate / Transfer*, thêm tiêu chí kiểm chứng *hiểu không cần bản dịch*) và yêu cầu **giữ nguyên trạng thái Discover, chưa mở sản xuất**.
+- **Khoảng trống mới cần owner chốt bước tiếp theo:**
+  1. **Rà `DA-7` quốc tế (`CR-24`):** Vì video chính bỏ lời dẫn tiếng Việt để mở đường tiếp cận người học toàn cầu (*Comprehensible Input*), `SRC-544.tsv` (mới đo `hl=vi&gl=VN`) chưa phản ánh cạnh tranh từ các kênh CI/Story tiếng Anh quốc tế.
+  2. **Kiểm khả năng thiết kế cảnh *Show, Don't Explain*:** Trước khi mở sản xuất Pilot 01 (`EPIC-037B` đang giữ khóa), cần xác nhận có rà `DA-7` quốc tế trong `Discover` trước hay dựng `1` bài kiểm chứng mẫu ngắn (*"I didn't mean to"* / *"That's great"*) để đo `A38` (*người học A2→B1 hiểu không cần bản dịch*) và `A43` (giờ dựng `vidkit`).
 
 ## Sources
 - **[SRC-544](../../../Evidence/SRC-544.tsv):** Kết quả trang đầu tìm kiếm YouTube Việt Nam (`hl=vi&gl=VN`, `13` truy vấn, `124` dòng, đo `2026-12-02`).
