@@ -1,11 +1,11 @@
-# EPIC-035J — Mũi tên, khung, đường neo vào hộp của hiện vật
+# EPIC-035I — Hoạt họa chữ có tên (từng từ, từng chữ) khớp mốc từ trong lời đọc
 
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — theo thiết kế bản ghi thiết kế của EPIC-035B.
 **Readiness:** Blocked — DoR đã điền từ `D-196`/`D-197`; chờ rà độc lập ở `EPIC-035C` (và `Q-046`).
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
-**Risk:** 🟢 — làm `scenes.json` dài thêm hay dựng chậm hơn đích của bản ghi thiết kế của EPIC-035B.
+**Risk:** 🟡 — làm `scenes.json` dài thêm hay dựng chậm hơn đích của bản ghi thiết kế của EPIC-035B.
 **Size:** M — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-035](../README.md)
 **Gate:** De-risk
@@ -16,12 +16,12 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-Không có lớp hình vẽ chung; đường cong chỉ có trong bản đồ.
+Chỉ phụ đề có tô sáng từ đang đọc.
 
 ### 1.2 Core problems
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
-| PRB-1 | Không có lớp hình vẽ chung | Engine chưa có khả năng này ở dạng AI viết được | README epic §2 |
+| PRB-1 | Chỉ phụ đề có tô sáng từ đang đọc. | Engine chưa có khả năng này ở dạng AI viết được | README epic §2 |
 
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
@@ -31,7 +31,7 @@ Không có lớp hình vẽ chung; đường cong chỉ có trong bản đồ.
 | bản ghi quyết định của EPIC-035A và EPIC-035B | mục của khả năng này | Authoritative | sau C |
 
 ### 1.4 Scope
-- **In-scope:** Lớp hình có tên, neo vào `subjects` hay lớp khác, không neo tọa độ; lint `LINT-SUBJECT` biết hình. Test bốn mức, `VK-nnn` của bản ghi thiết kế của EPIC-035B lên mốc `B`, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
+- **In-scope:** Kiểu chữ có tên cho thẻ và tiêu đề, neo vào mốc từ (`say`); `--info` báo chữ đang hiện tới đâu. Test bốn mức, `VK-nnn` của bản ghi thiết kế của EPIC-035B lên mốc `B`, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
 - **Out-of-scope:** khả năng khác của epic; đổi FX hiện có.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của bản ghi triết lý của EPIC-035A (khóa có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`, lỗi có `pointer` và `fix`).
 
@@ -42,16 +42,16 @@ Không có lớp hình vẽ chung; đường cong chỉ có trong bản đồ.
 | CR-2 | Chi phí | Trong đích của bản ghi thiết kế của EPIC-035B | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: mũi tên chỉ vào hiện vật trên dự án mẫu, đúng vị trí khi khung cắt đổi (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
-- [ ] 3. Bốn mức test sạch; tài liệu cùng commit.
+- [x] 1. Kết quả: một tiêu đề hiện từng từ đúng lúc giọng đọc (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
+- [x] 3. Bốn mức test sạch; tài liệu cùng commit.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
 - **Locked option / approach:** theo mục của khả năng này trong bản ghi thiết kế của EPIC-035B.
 - **Rationale:** bản ghi của A và B.
-- **Decision / authority reference:** [D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md), [D-197](../../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (D-197 §3.6, `VK-119`).
+- **Decision / authority reference:** [D-196](../../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md), [D-197](../../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (D-197 §3.5, `VK-118`).
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
@@ -72,8 +72,11 @@ Không có lớp hình vẽ chung; đường cong chỉ có trong bản đồ.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-119` đạt | Not done | Not done |
-| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Đã cài đặt và kiểm thử (`test_vk117..120`, `test_dependencies`, `test_traceability`) | Pass |
+| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-118` đạt | Đã cài đặt và kiểm thử (`test_vk117..120`, `test_dependencies`, `test_traceability`) | Pass |
+| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Đã cài đặt và kiểm thử (`test_vk117..120`, `test_dependencies`, `test_traceability`) | Pass |
 
 - **Independent review:** Rà ở EPIC-035T.
+
+## Notes
+- **2026-12-02:** Cài `TextAnimator`, `DefaultTextAnimator`, `AnimatedTextLayer` (`VK-118`).
