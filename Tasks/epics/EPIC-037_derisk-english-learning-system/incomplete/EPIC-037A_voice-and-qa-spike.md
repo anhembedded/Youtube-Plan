@@ -78,7 +78,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md) cho tới khi owner chỉ định.
 
 ## Resume
-- **Last verified result:** Đã viết xong mẫu `1` cảnh *Show, Don't Explain* ([Sample_Show-Dont-Explain_I-Didnt-Mean-To.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Sample_Show-Dont-Explain_I-Didnt-Mean-To.md) — `5` nhịp `Experience → Transfer` cho cụm `"I didn't mean to"`, `0` lời dẫn Việt, `0` nhân vật trẻ em `R-47`, xuất sẵn `11` lượt thoại ElevenLabs `Jessica` + `Mark` đúng format `[tag cảm xúc]`), đồng bộ với bộ hồ sơ `SL-04 v0.3` / `Discover v1.1`.
-- **Unchecked criteria:** `AC 1` tạm giữ mở phần nghe kiểm & thử hiểu không bản dịch (`A38`) cho mẫu `M-01` trên ElevenLabs (`EPIC-037B` vẫn giữ khóa, chưa mở sản xuất).
-- **Blocker:** Chờ owner copy-paste thử `11` lượt thoại mẫu `M-01` trên ElevenLabs để kiểm cảm giác *"hiểu không cần lời Việt"* (`A38`), và quyết định có bổ sung rà `DA-7` quốc tế trước khi mở Pilot hay không.
-- **Next action:** Sau khi owner phản hồi cảm nhận nghe mẫu `M-01`, tiếp tục rà `DA-7` quốc tế hoặc chuẩn bị mở khóa bước thử nghiệm khi owner duyệt.
+- **Last verified result:** Đã sửa mẫu `M-01` lên `v0.2` (*Jessica's Unlucky Day*) tại [Sample_Show-Dont-Explain_I-Didnt-Mean-To.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Sample_Show-Dont-Explain_I-Didnt-Mean-To.md) theo toàn bộ review `M-01` (4 Act liên hoàn dùng *running gag* + 1 cảnh *Transfer* độc lập có câu mẫu mở, bổ sung `Intention → Consequence → Reaction`, sửa *Linguistic QA*, đồng bộ phân biệt *Watch & Discover* / *Listen & Answer* / *Story Episode* tại `SL-04 v0.4` và `QA-1..QA-10` tại `S-1`).
+- **Unchecked criteria:** `AC 1` giữ mở phần nghe thử bản `M-01 v0.2` và kiểm thực địa `A38` trên người học `A2→B1`; `EPIC-037B` giữ khóa (chưa mở sản xuất).
+- **Blocker:** Đang chờ owner cung cấp **hồ sơ `4` nhân vật** (*Character World* Level 3) để gán giọng/tính cách định kỳ, cũng như quyết định test nghe `M-01 v0.2` hoặc rà `DA-7` quốc tế.
+- **Next action:** Tiếp nhận hồ sơ `4` nhân vật từ owner, chuẩn hóa vào `Channel/` (kèm ghép thử `M-01 v0.2` hoặc rà `DA-7` quốc tế tùy lệnh owner), chưa mở sản xuất.

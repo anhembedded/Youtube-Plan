@@ -79,16 +79,21 @@ Oh, I'm sorry! I didn't mean to! Are you okay?
 
 ---
 
-## 3. Quy trình *Linguistic & Experience QA* bắt buộc (`CR-41`, `R-44`, `AX-2`, `AX-3`, `AX-5`)
-Mọi kịch bản `AMN-15` trước khi tạo audio phải qua đủ `5` bước kiểm tra sau:
+## 3. Quy trình *Linguistic & Experience QA* nội bộ (`CR-41`, `R-44`, `AX-2`, `AX-3`, `AX-5`)
+Mọi kịch bản `AMN-15` trước khi tạo audio rà theo checklist nội bộ sau (giữ gọn thành checklist thiết kế, không tạo cổng kiểm mới; `A38` vẫn giữ **Chưa kiểm chứng** cho tới khi test người học thật):
 
 | Bước | Kiểm tra gì | Cách kiểm chứng | Tiêu chí chặn |
 | :---: | :--- | :--- | :--- |
-| **QA-1** | Collocation & ngữ cảnh | Tra đối chiếu từ điển Anh–Anh (*Oxford / Cambridge / Longman*) hoặc corpus thực tế cho từng cụm | Loại bỏ mọi câu ghép tự suy luận không có trong dùng thật |
-| **QA-2** | Sắc thái & mức trang trọng | Ghi rõ `[tag cảm xúc]` và ngữ cảnh quan hệ giữa 2 nhân vật (`AX-3`) | Không dạy câu đúng ngữ pháp là "sai" (cấm *"Đừng nói X"*) |
-| **QA-3** | **Show, Don't Explain** (không cần dịch) | Che hoàn toàn phụ đề/lời Việt, đọc kịch bản cùng mô tả cảnh để kiểm xem người học `A2→B1` có đoán đúng nghĩa không | Loại bỏ mọi câu giảng tiếng Việt; nếu ngữ cảnh hình chưa đủ rõ, sửa cảnh hoặc thêm tối đa 1 câu tiếng Anh đơn giản |
+| **QA-1** | Collocation & nghĩa cốt lõi | Tra từ điển Anh–Anh (*Oxford / Cambridge / Longman*) cho từng cụm; không khóa nghĩa theo 1 ngữ cảnh hẹp và không gán nhãn tần suất nếu chưa tra nguồn | Loại bỏ câu ghép tự suy luận; giữ định nghĩa cốt lõi chính xác |
+| **QA-2** | Sắc thái & mức trang trọng | Ghi rõ `[tag cảm xúc]` và ngữ cảnh quan hệ giữa 2 nhân vật (`AX-3`); tách phần tag diễn xuất khỏi từ vựng dạy người học | Không dạy câu đúng ngữ pháp là "sai" (cấm *"Đừng nói X"*) |
+| **QA-3** | **Show, Don't Explain** (không cần dịch) | Che hoàn toàn phụ đề Việt để kiểm xem cảnh có tự truyền đạt nghĩa mà không cần lời dẫn tiếng Việt | Loại bỏ mọi lời giảng tiếng Việt; sửa cảnh nếu ngữ cảnh chưa đủ |
 | **QA-4** | Nhịp nhấn & tốc độ `A2→B1` | Đánh dấu từ mang nghĩa chính, chỗ nối âm và khoảng ngừng chờ tự bật câu (*Participate*) | Không đọc quá nhanh nuốt chữ hoặc đọc rời rạc thiếu cảm xúc |
-| **QA-5** | Nghe kiểm âm thanh | Nghe lại 100% audio sau khi xuất, đặc biệt độ khớp giữa `[tag cảm xúc]` và ngữ cảnh cảnh quay | Bắt buộc tạo lại lượt thoại nếu ngữ điệu lệch sắc thái (ví dụ mỉa mai nghe thành vui thật) |
+| **QA-5** | Nghe kiểm âm thanh | Nghe lại 100% audio sau khi xuất, đặc biệt độ khớp giữa `[tag cảm xúc]` và ngữ cảnh cảnh quay | Bắt buộc tạo lại lượt thoại nếu ngữ điệu lệch sắc thái |
+| **QA-6** | **Visual Semantics** | Kiểm bảng đạo diễn có đủ `Intention → Consequence → Reaction` để tránh nhầm nghĩa (vd `"I didn't mean to"` ≠ `"I'm sorry"`) | Bổ sung khung hình thể hiện ý định ban đầu nếu dễ hiểu nhầm |
+| **QA-7** | **Comprehensible Input** xung quanh | Rà từ vựng phụ quanh cụm chính theo trình độ `A2→B1` | Giản lược các câu phụ quá khó hoặc mơ hồ không cần thiết |
+| **QA-8** | **Entertainment** & mạch truyện | Đọc kịch bản khi bỏ nhãn "dạy học": tình huống có diễn biến, bất ngờ hoặc *running gag* đáng xem không? | Tránh chuỗi ví dụ rời rạc lặp cấu trúc |
+| **QA-9** | Phân biệt `4` kiểu kiểm tra | Xác định rõ lượt chờ kiểm *Comprehension / Targeted Recall / Free Response / Transfer*; có câu mẫu tham khảo sau khi chờ mở | Không chấm sai một câu tự nhiên khác ở bài *Free Response* |
+| **QA-10** | Xác nhận thực địa (`A38`) | Đo trực tiếp xem người học `A2→B1` thật có hiểu không cần dịch và còn nhớ sau `1` ngày / `7` ngày không | Không kết luận `A38` đạt chỉ từ cảm nhận nội bộ |
 
 ---
 

@@ -1,6 +1,6 @@
 # Đánh giá thiết kế ứng viên `SL-04` — Series tiếng Anh giao tiếp tự nhiên (`Meaning Through Experience`)
 
-**Phiên bản:** 0.3 (2026-12-02: **chuyển trục triết lý sang *Meaning Through Experience* & *No Vietnamese Narration*** — bỏ cấu trúc 4 bước *Nghe → Giải nghĩa → Phân tích → Luyện tập*, thay bằng `5` chức năng giáo dục *Experience / Discover / Reinforce / Participate / Transfer*, thêm tiêu chí hiểu không cần bản dịch, giữ nguyên trạng thái chưa mở sản xuất) · 0.2 (2026-12-02) · 0.1 (2026-12-02)
+**Phiên bản:** 0.4 (2026-12-02: phân biệt **Watch & Discover** với **Listen & Answer** kiểu A.J. Hoge và **Story Episode**, tách `4` kiểu kiểm tra *Comprehension / Targeted Recall / Free Response / Transfer*, thêm tầm nhìn *Character World*, giữ trạng thái chưa mở sản xuất) · 0.3 · 0.2 · 0.1
 **Trạng thái:** Bản sửa đổi thiết kế trong `Research/` — **giữ trạng thái rà soát Discover, chưa mở sản xuất** theo chỉ đạo của owner (2026-12-02).
 
 ## At a glance
@@ -50,7 +50,18 @@ Bỏ hoàn toàn khung *Nghe → Giải nghĩa → Phân tích → Luyện tập
 4. **Participate:** Tham gia hội thoại, gợi nhớ chủ động (*Active Recall* qua tình huống, không dịch thô) và tự hoàn thành lời thoại.
 5. **Transfer:** Vận dụng cụm câu vào tình huống mới chưa từng gặp.
 
-*Ghi chú cấu trúc:* Không khóa trước thời lượng (`4–6`, `8–10`, `12–15` phút vẫn do mục tiêu từng tập quyết định; `< 8` phút vẫn tính vào `8.000` giờ xem YPP [SRC-340](../../../README.md#7-source-register), `≥ 8` phút chỉ mở thêm mid-roll [SRC-57](../../../README.md#7-source-register)), không khóa số tình huống, và vẫn đa dạng hóa trên `4` format (*Situation, Nuance, Stories, Memory Challenge / Quiz* — hợp lệ theo [SRC-228](../../../README.md#7-source-register)).
+*Ghi chú cấu trúc:* Không khóa trước thời lượng (`4–6`, `8–10`, `12–15` phút vẫn do mục tiêu từng tập quyết định; `< 8` phút vẫn tính vào `8.000` giờ xem YPP [SRC-340](../../../README.md#7-source-register), `≥ 8` phút chỉ mở thêm mid-roll [SRC-57](../../../README.md#7-source-register)), không khóa số tình huống, và vẫn đa dạng hóa trên `4` góc nội dung (*Situation, Nuance, Stories, Memory Challenge / Quiz* — hợp lệ theo [SRC-228](../../../README.md#7-source-register)).
+
+### 2a. Phân biệt `3` hình thức thực hành & `4` kiểu kiểm tra (không ép 1 video làm mọi việc)
+Từ review `M-01` (`2026-12-02`), tách rõ vai trò của từng hình thức để tránh nhồi *Listen & Answer* phá nhịp kể chuyện của *Watch & Discover*:
+
+| Hình thức (thời lượng giả định) | Mục tiêu chính | Vai trò nhân vật & storytelling |
+| :--- | :--- | :--- |
+| **Watch & Discover** (`~60–90s`) | Hiểu nghĩa trực tiếp qua `1` mini-story ngắn, ưu tiên trải nghiệm xem & *running gag* | Dẫn dắt bằng chuỗi `Intention → Consequence → Reaction` |
+| **Listen & Answer** (A.J. Hoge, `~3–5p`) | Nghe chuyện + trả lời chuỗi câu hỏi ngắn liên hoàn để luyện phản xạ & học sâu cụm đã gặp | Chủ động đáp nhiều lần ngay trong dòng truyện |
+| **Story Episode** (`~5–10p`) | Câu chuyện hoàn chỉnh giàu ngữ cảnh lồng nhiều cụm cũ và mới (*Level 3 Character World*) | Thế giới `4` nhân vật định kỳ để khán giả quay lại theo dõi diễn biến nhân vật |
+
+Ngoài ra, mọi phần tương tác cuối/giữa video phải phân biệt rõ `4` kiểu kiểm tra: **Comprehension** (hiểu cụm), **Targeted Recall** (nhớ đúng cụm vừa học), **Free Response** (tự phản hồi tự nhiên theo nhiều cách khác nhau — kèm `1` câu mẫu sau khoảng chờ, không tuyên bố duy nhất), và **Transfer** (dùng ở bối cảnh mới ngoài câu chuyện của cặp nhân vật).
 
 ---
 
