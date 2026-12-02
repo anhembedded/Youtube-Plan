@@ -31,6 +31,7 @@ class BuiltVideo:
     loudness: Loudness | None = None
     motion_cache: MotionCache | None = None
     scene_spans: tuple = ()
+    intent_reports: tuple[tuple[str, tuple[tuple[int, str, str, str], ...]], ...] = ()
     subtitle_setup: tuple = ()
     motion_texts: tuple[tuple[str, str], ...] = ()    # `(VA id, text)` of every string in the `props` of the `motions`, for the missing-character lint (VK-108)
     origins: Mapping[int, LayerOrigin] = field(default_factory=dict)    # `id()` of each layer made from the scene file -> where it was written (VK-107)

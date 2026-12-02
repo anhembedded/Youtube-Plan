@@ -169,6 +169,21 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-110 | `video-sound`: trộn không dựng hình, khóa `sound` theo cảnh (LUFS, đỉnh, giọng so nhạc, khoảng lặng, cue); `SOUND-UNDER`, `SOUND-SILENCE` theo ngưỡng gói | D-191 §3.5 | Test: `lufs` cả video bằng số đo lại của chính tệp `_all.wav` bằng cùng bộ đo (tự nhất quán, không so với `video-review`; so tay trên `VP-021_en` ghi ở EPIC-034H Notes); cảnh không giọng không có `SOUND-UNDER` | M4 · B |
 | VK-111 | `video-doctor` kiểm máy (`ENV-n`); `video-check` báo `CHECK-MOTION-DEPS` khi dự án có `motions` mà Remotion chưa sẵn | D-191 §3.6 | Test: thiếu `node_modules` cho `FLAG` và phát hiện; đủ thì không | M4 · B |
 | VK-112 | `video-build` ghi `build/run-times.jsonl` và in ước lượng trước khi dựng từ lịch sử (`history`, không có thì `none`); trong lúc vẽ, dòng tiến độ in thời gian còn lại sau 5% số khung; `--estimate-only` | D-191 §3.7, D-195 | Test: lịch sử giả cho đúng phép nhân; không lịch sử cho `none`; dòng tiến độ có thời gian còn lại từ 5%; `--estimate-only` không ghi tệp | M4 · B |
+| VK-113 | Module `intent` (`IntentExpander`) dịch ý định 3 tầng (`pack` + `registry` + `shots`) thành lớp cấp thấp kèm `ExpansionReport`; 5 test kiến trúc AI-first (`test_ai_first_capabilities.py`, lỗi có `pointer`+`fix`) | D-196 | Test: `IntentExpander` trên cảnh mẫu; `test_ai_first_capabilities.py` đỏ khi thiếu kiểm; mọi lỗi có `pointer`+`fix` | M4 · B |
+| VK-114 | Mọi lớp animate được bằng kiểu vào/ra có tên (`enter`/`exit`/`emphasis`) và khóa thô (`keys`); `--info` in giá trị transform tại `t` | D-197 §3.1 | Test: nội suy/kẹp; golden không đổi khi không khai; `--info` có transform | M4 · B |
+| VK-115 | Mask và blend theo `subject` (`MaskSpec`, `BlendMode`, `MaskedLayer`); `LINT-MASK-EMPTY` khi thiếu `subject` | D-197 §3.2 | Test: alpha/blend; golden; lint `subject` thiếu có `pointer`+`fix` | M4 · B |
+| VK-116 | Tông màu ngách (`LookProfile`) áp qua `ffmpeg` ở `final` (bỏ qua ở `preview`); `LINT-LOOK-DRIFT` báo cảnh lệch tông | D-197 §3.3 | Test: parse profile; integration `lut3d`; lint lệch màu | M4 · B |
+| VK-117 | Motion blur tự động (`MotionBlurPolicy`: chỉ bật ở `final` khi vận tốc > ngưỡng, tắt ở `preview`); `--info` và `video-motion` báo trạng thái | D-197 §3.4 | Test: ngưỡng vận tốc; so ảnh có/không blur; `preview` không đổi | M4 · B |
+| VK-118 | Hoạt họa chữ có tên (`TextAnimator`: từng từ/dòng khớp cue lời, không cần Node.js); `LINT-OVERLAP` kiểm trên hộp bao toàn câu | D-197 §3.5 | Test: tách từ theo thời gian; golden; lint overlap | M4 · B |
+| VK-119 | Hình vẽ neo vào `subject` (`AnchoredShapeLayer`) tự quy đổi tọa độ qua `Camera`; `LINT-SUBJECT` kiểm `target` | D-197 §3.6 | Test: biến đổi tọa độ; golden; lint `target` thiếu | M4 · B |
+| VK-120 | 2.5D parallax (`ParallaxLayer`) từ 2–3 lớp ảnh đã tách theo `depth`; `--info` và `video-motion` báo dịch/tốc độ từng lớp | D-197 §3.7 | Test: tỉ lệ dịch theo `depth`; golden; 0% chi phí khi tắt | M4 · B |
+| VK-121 | Âm thanh động: tự hạ nhạc khi có giọng (`AudioDucker`, `sidechaincompress`) và tiếng nền `ambience`; `video-sound` đo LUFS/cảnh | D-197 §3.8 | Test: kế hoạch ducking; integration `video-sound` đo chênh giọng/nhạc | M4 · B |
+| VK-122 | Footage chống rung (`vidstab`) và đổi tốc độ khớp lời (`fit_to_speech`); `--info` và `video-motion` báo `speed` | D-197 §3.9 | Test: tính `speed` từ lời; integration clip 2s | M4 · B |
+| VK-123 | Mẫu cảnh có tham số (`TemplateExpander`) từ thư mục mẫu của gói; `ExpansionReport` và `--info` ghi mẫu đã dùng | D-197 §3.10 | Test: thay tham số; đối chiếu cảnh sinh ra với cảnh tay | M4 · B |
+| VK-124 | Một dự án hai định dạng (`--format 9x16\|16x9`, `FormatReframer`) cắt khung quanh `subjects` và lấy vùng an toàn theo định dạng | D-197 §3.11 | Test: hộp cắt quanh `subjects`; integration dựng `16:9` và `9:16` | M4 · B |
+| VK-125 | Lệnh `video-motion` báo cáo chuyển động bằng số (tốc độ px/s, đoạn đứng yên, độ dài lia, rung) hỗ trợ `--json` | D-197 §3.12 | Test: tính vận tốc/đứng yên; integration `--json` | M4 · B |
+| VK-126 | Chuyển cảnh có tên (`transition` / `join.style`) tra bảng chuyển cảnh trong gói ngách; `--info` in tại điểm nối | D-197 §3.13 | Test: tra tên gói; gợi ý `difflib` khi sai tên | M4 · B |
+| VK-127 | Component Remotion dùng chung (`remotion/src/shared/`) với khai báo props có kiểu để `SceneFileReader` kiểm trước khi dựng | D-197 §3.14 | Test: props sai kiểu có `pointer`+`fix`; integration render 1s | M4 · B |
 
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
@@ -180,7 +195,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | M4 | `niche`, tình huống mẫu | VK-17, 36 đến 38 | Hồ sơ AMN-8 và năm tình huống mẫu có test |
 | M5 | Video 06 và tài liệu | Toàn bộ yêu cầu B còn lại | Video 06 dựng lại bằng vidkit; `render_lib.py` có thể gỡ |
 
-Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng.
+Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng (riêng `VK-113..127` của `EPIC-035` giữ tạm mức `S` ở pha thiết kế để `test_traceability.py` không đỏ sớm, và từng task `EPIC-035D..R` nâng lên `B` cùng commit với test của nó).
 
 ## 5. Ngoài phạm vi
 - Giao diện đồ họa xem trước (Remotion Studio, SRC-333): đã có dựng một khung (VK-02) và tờ ghép từng giây (VK-27).

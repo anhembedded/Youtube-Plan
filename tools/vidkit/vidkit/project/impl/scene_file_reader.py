@@ -22,6 +22,7 @@ from ..models.scene_model import (
 from ..models.caption_layer_specs import DatelineLayerSpec, EndCardLayerSpec, MiniMapLayerSpec, ObjectCaptionLayerSpec, SourceTagLayerSpec
 from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightLayerSpec
 from .scene_file_guard import localize
+from .intent_wiring import expand_intent_scenes
 from .scene_includes import resolve_includes, scene_pointer
 from .scene_key_checker import check_keys, check_kinds
 
@@ -104,7 +105,8 @@ class SceneFileReader(SceneReader):
         pictures = dict(data.get("pictures", {})) if isinstance(data.get("pictures", {}), dict) else {}
         clips = dict(data.get("clips", {})) if isinstance(data.get("clips", {}), dict) else {}
 
-        scenes = tuple(self._parse_scene(s, k, str(origins[k] if k < len(origins) else file), diags, where[k] if k < len(where) else None) for k, s in enumerate(data.get("scenes", [])) if isinstance(s, dict)) if top_ok else ()
+        raw_scenes, intent_reports = expand_intent_scenes(data, file, diags) if top_ok else (data.get("scenes", []), {})
+        scenes = tuple(self._parse_scene(s, k, str(origins[k] if k < len(origins) else file), diags, where[k] if k < len(where) else None, intent_reports.get(k, ())) for k, s in enumerate(raw_scenes) if isinstance(s, dict)) if top_ok else ()
         join = self._parse_join(data.get("join"), file, diags)
         loudness = self._parse_loudness(data.get("loudness"), file, diags)
         levels = self._parse_sound_levels(data.get("sound_levels", {}), file, diags)
@@ -117,7 +119,8 @@ class SceneFileReader(SceneReader):
         subjects = self._parse_subjects(data.get("subjects", {}), pictures, file, diags) if top_ok else {}
         return SceneFileSpec(version, tail, lang, phrases, pictures, clips, scenes, join, loudness, levels, voice_db, music_db, source_size, tones, motions, subjects)
 
-    def _parse_scene(self, s: dict, idx: int, file: str, diags: list[Diagnostic], origin: tuple[str, str, bool] | None = None) -> SceneSpec:
+    def _parse_scene(self, s: dict, idx: int, file: str, diags: list[Diagnostic], origin: tuple[str, str, bool] | None = None,
+                     intent_report: tuple[tuple[int, str, str, str], ...] = ()) -> SceneSpec:
         name = str(s.get("name", f"scene_{idx}"))
         check_keys(s, scene_keys.SCENE_KEYS, file, name, None, diags)
         ok = check_kinds(s, scene_keys.SCENE_KEYS, file, name, None, diags)
@@ -130,7 +133,7 @@ class SceneFileReader(SceneReader):
         sfx = tuple(self._parse_sfx(item, k, name, file, diags) for k, item in enumerate(s.get("sfx", [])))
         music = tuple(self._parse_music(s.get("music"), name, file, diags))
         sy = float(s["source_y"]) if ok and "source_y" in s else None
-        return SceneSpec(name, source, cameras, layers, title, subtitles, sub_override, sfx, music, sy, s.get("source_column"), origin)
+        return SceneSpec(name, source, cameras, layers, title, subtitles, sub_override, sfx, music, sy, s.get("source_column"), origin, intent_report)
 
     def _parse_camera(self, name: str, spec: dict, scene: str, file: str, diags: list[Diagnostic]) -> CameraSpec:
         check_keys(spec, scene_keys.CAMERA_KEYS, file, scene, None, diags)

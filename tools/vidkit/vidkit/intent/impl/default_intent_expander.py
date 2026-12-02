@@ -1,0 +1,256 @@
+"""Default intent-to-layer expander (D-196, VK-113): pure translation, zero I/O."""
+from __future__ import annotations
+
+from vidkit.core import VidkitError
+
+from ..contracts.framing_policy import FramingPolicy
+from ..contracts.intent_expander import IntentExpander
+from ..models.intent_models import (
+    ExpandedEntry, ExpansionResult, IntentPack, IntentScene,
+    PictureMeta, ShotIntent, VideoRegistry,
+)
+
+__all__ = [
+    "DefaultIntentExpander", "expansion_to_dict",
+    "parse_intent_pack", "parse_intent_scene", "parse_video_registry", "resolve_named_transition",
+]
+
+
+def _say(val: object) -> object:
+    return val if val == "end" or isinstance(val, (int, float, dict)) else {"say": str(val)}
+
+
+def _card_layer(lines: tuple[str, ...], pack_card: dict, span: list) -> dict:
+    styles = pack_card.get("line_styles", ["title", "body"])
+    return {
+        "fx": "FX-07", "span": span, "y": pack_card["y"], "size": pack_card["size"],
+        "column": pack_card["column"], "opacity": pack_card["opacity"], "panel": pack_card["panel"],
+        "lines": [{"text": t, "style": styles[min(i, len(styles) - 1)]} for i, t in enumerate(lines)],
+    }
+
+
+def _credit_layer(cid: str, pack_credit: dict, credits: dict, span: list, ptr: str, scene: str, file: str) -> dict:
+    if cid not in credits:
+        raise VidkitError(
+            f"unknown credit {cid!r}", file=file or None, scene=scene or None, pointer=ptr,
+            fix=f"add {cid!r} to registry.credits",
+        )
+    rec = credits[cid]
+    pos = pack_credit.get("right", pack_credit) if rec.get("at") == "right" else pack_credit
+    return {
+        "fx": "FX-19", "category": rec["category"], "badge": rec["badge"],
+        "country": pack_credit["country"], "text": rec["text"],
+        "y": pos["y"], "x": pos["x"], "size": pos["size"], "span": span,
+    }
+
+
+def _map_layer(m: dict, pack_map: dict, places_reg: dict, regions_reg: dict, span: list, ptr: str, scene: str, file: str) -> dict:
+    places = []
+    for name in m.get("places", []):
+        if name not in places_reg:
+            raise VidkitError(f"unknown place {name!r}", file=file or None, scene=scene or None, pointer=ptr, fix=f"add {name!r} to registry.places")
+        lon, lat = places_reg[name]
+        places.append({"name": name, "lon": lon, "lat": lat, "side": "right", "tier": "major"})
+    base_layers = list(pack_map.get("base_layers", ["coast", "dashed_borders"]))
+    map_layers = base_layers + ["places"] + (["tracks"] if m.get("route") else []) + (["zones"] if m.get("zone") else [])
+    out = {
+        "fx": "FX-08", "style": pack_map["style"], "look": pack_map["look"], "fill": pack_map["fill"],
+        "tilt": pack_map["tilt"], "label_scale": pack_map["label_scale"], "border_policy": pack_map["border_policy"],
+        "subtitle_top": pack_map["subtitle_top"], "span": span, "window": m["window"], "places": places,
+        "push": pack_map["push"], "fig": pack_map.get("fig", ""), "footer": m.get("footer", ""),
+        "map": {"layers": map_layers, "names": list(m.get("places", []))},
+        "land_dataset": pack_map["land_dataset"], "border_dataset": pack_map["border_dataset"],
+        "region_datasets": list(regions_reg.get("datasets", [])), "region_styles": regions_reg.get("styles", {}),
+    }
+    if m.get("route"):
+        a, b = (list(places_reg[n]) for n in m["route"])
+        out["tracks"] = [{"points": [a, b], "kind": "arc", "label": "", "bend": pack_map.get("route_bend", -0.25)}]
+        out["route_span"] = list(pack_map.get("route_span", [0.4, 3.8]))
+    if m.get("zone"):
+        z = m["zone"]
+        lon, lat = places_reg[z["at"]]
+        colour = regions_reg.get("styles", {}).get(z["at"], {}).get("colour", [192, 57, 43])
+        out["zones"] = [{"lon": lon, "lat": lat, "radius_km": z["km"], "label": z["label"], "colour": colour, "start": pack_map.get("route_span", [0.4])[0]}]
+    return out
+
+
+def _picture_layers(shot: ShotIntent, idx: int, span: list, scene_name: str, pack: IntentPack,
+                    pics_reg: dict, framing: FramingPolicy, ptr: str, file: str) -> tuple[list[dict], dict[str, dict], list[ExpandedEntry]]:
+    layers, cams, entries = [], {}, []
+    if shot.picture is not None:
+        p = dict(shot.picture)
+        pid = p["id"]
+        if pid not in pics_reg:
+            raise VidkitError(f"unknown picture {pid!r}", file=file or None, scene=scene_name, pointer=f"{ptr}/picture/id", fix=f"register {pid!r} in registry.pictures")
+        cam = f"{scene_name}_s{idx + 1}"
+        x, y, w0, w1 = tuple(p["frame"]) if "frame" in p else framing.frame(pics_reg[pid], p["move"], p.get("focus"), pack, f"{ptr}/picture", scene_name, file)
+        cams[cam] = {"picture": pid, "keys": [{"t": 0.0, "x": float(x), "y": float(y), "w": float(w0)}, {"t": "end", "x": float(x), "y": float(y), "w": float(w1)}]}
+        layer = {"fx": "FX-02", "camera": cam, "picture": pid, "span": span}
+        pack_pic = dict(pack.picture_defaults)
+        if shot.over is None and "backdrop" in pack_pic:
+            layer["backdrop"] = pack_pic["backdrop"]
+        layers.append(layer)
+        entries.append(ExpandedEntry(len(layers) - 1, "FX-02", "shot+pack+registry", f"picture {pid} -> {cam}"))
+    if shot.over is not None:
+        cam = f"{scene_name}_s{idx + 1}_over"
+        cams[cam] = {"picture": shot.over, "keys": [{"t": 0.0, "x": 960.0, "y": 540.0, "w": 1920.0}, {"t": "end", "x": 960.0, "y": 540.0, "w": 1920.0}]}
+        layers.append({"fx": "FX-02", "camera": cam, "picture": shot.over, "span": span, "transparent": dict(pack.over_defaults).get("transparent", True)})
+        entries.append(ExpandedEntry(len(layers) - 1, "FX-02", "shot+pack", f"over {shot.over}"))
+    return layers, cams, entries
+
+
+def _expand_shot(shot: ShotIntent, idx: int, span: list, scene_name: str,
+                 pack: IntentPack, reg_maps: tuple[dict, dict, dict, dict],
+                 framing: FramingPolicy, file: str) -> tuple[list[dict], dict[str, dict], list[ExpandedEntry]]:
+    places_reg, credits_reg, pics_reg, regions_reg = reg_maps
+    pack_clip, moods = dict(pack.clip_defaults), {k: dict(v) for k, v in pack.moods}
+    layers, cams, entries = [], {}, []
+    ptr = f"/scenes/{scene_name}/shots/{idx}"
+    if shot.map_data is not None:
+        layers.append(_map_layer(dict(shot.map_data), dict(pack.map_defaults), places_reg, regions_reg, span, f"{ptr}/map", scene_name, file))
+        entries.append(ExpandedEntry(len(layers) - 1, "FX-08", "shot+pack+registry", "map"))
+    if shot.clip is not None:
+        c = dict(shot.clip)
+        layers.append({"fx": "FX-17", "clip": c["id"], "from": c["from"], "speed": pack_clip.get("speed", 1.0), "fit": pack_clip.get("fit", "cover"), "push": pack_clip.get("push", 0.0), "span": span})
+        entries.append(ExpandedEntry(len(layers) - 1, "FX-17", "shot+pack", f"clip {c['id']}"))
+    p_layers, p_cams, p_entries = _picture_layers(shot, idx, span, scene_name, pack, pics_reg, framing, ptr, file)
+    base = len(layers)
+    layers.extend(p_layers); cams.update(p_cams)
+    entries.extend(ExpandedEntry(base + e.layer_index, e.fx, e.source_kind, e.detail) for e in p_entries)
+    if shot.mood is not None:
+        if shot.mood not in moods:
+            raise VidkitError(f"unknown mood {shot.mood!r}", file=file or None, scene=scene_name, pointer=f"{ptr}/mood", fix=f"define {shot.mood!r} under pack.moods")
+        layers.append({"fx": "FX-26", "span": span, **moods[shot.mood]})
+        entries.append(ExpandedEntry(len(layers) - 1, "FX-26", "shot+pack", f"mood {shot.mood}"))
+    if shot.card is not None:
+        layers.append(_card_layer(shot.card, dict(pack.card), span))
+        entries.append(ExpandedEntry(len(layers) - 1, "FX-07", "shot+pack", "card"))
+    if shot.credit is not None:
+        layers.append(_credit_layer(shot.credit, dict(pack.credit), credits_reg, span, f"{ptr}/credit", scene_name, file))
+        entries.append(ExpandedEntry(len(layers) - 1, "FX-19", "shot+pack+registry", f"credit {shot.credit}"))
+    return layers, cams, entries
+
+
+class DefaultIntentExpander(IntentExpander):
+    """Expands `IntentScene` shots into low-level `cameras` and `layers` dicts.
+
+    >>> exp = DefaultIntentExpander()
+    >>> sc = IntentScene("SC-1", (ShotIntent("end", mood="night"),))
+    >>> pk = IntentPack("T", moods=(("night", (("strength", 0.5),)),))
+    >>> dict(exp.expand(sc, pk, VideoRegistry()).scene_items)["layers"][0]["fx"]
+    'FX-26'
+    """
+
+    def __init__(self, framing: FramingPolicy | None = None) -> None:
+        self._framing = framing
+
+    def expand(self, scene: IntentScene, pack: IntentPack, registry: VideoRegistry, file: str = "") -> ExpansionResult:
+        """Expand intent shots into low-level layers, cameras, and an expansion report."""
+        from .subject_framing_policy import SubjectFramingPolicy
+        framing = self._framing or SubjectFramingPolicy()
+        reg_maps = (
+            dict(registry.places),
+            {k: dict(v) for k, v in registry.credits},
+            {p.picture_id: p for p in registry.pictures},
+            {"datasets": list(registry.region_datasets), "styles": {k: dict(v) for k, v in registry.region_styles}},
+        )
+        layers, cameras, report, start = [], {}, [], 0.0
+        for idx, shot in enumerate(scene.shots):
+            end = _say(shot.until)
+            s_layers, s_cams, s_entries = _expand_shot(shot, idx, [start, end], scene.name, pack, reg_maps, framing, file)
+            base = len(layers)
+            layers.extend(s_layers)
+            cameras.update(s_cams)
+            for e in s_entries:
+                report.append(ExpandedEntry(base + e.layer_index, e.fx, e.source_kind, e.detail))
+            start = end
+        raw = dict(scene.raw)
+        raw.update({"name": scene.name, "cameras": cameras, "layers": layers})
+        return ExpansionResult(tuple(raw.items()), tuple(report))
+
+
+def expansion_to_dict(result: ExpansionResult) -> dict:
+    """Convert `ExpansionResult.scene_items` into a plain dict for `SceneFileReader`.
+
+    >>> expansion_to_dict(ExpansionResult((("name", "SC-1"),), ()))
+    {'name': 'SC-1'}
+    """
+    return dict(result.scene_items)
+
+
+def parse_intent_pack(raw: dict, name: str = "pack") -> IntentPack:
+    """Parse a JSON pack dictionary into an immutable `IntentPack`.
+
+    >>> parse_intent_pack({"moods": {"night": {"strength": 0.4}}}, "AMN-13").name
+    'AMN-13'
+    """
+    moods = tuple((k, tuple(v.items())) for k, v in raw.get("moods", {}).items())
+    moves = tuple((k, tuple(v.items())) for k, v in raw.get("moves", {}).items())
+    return IntentPack(
+        name=raw.get("name", name),
+        aspect=tuple(raw.get("aspect", (16, 9))),
+        card=tuple(raw.get("card", {}).items()),
+        credit=tuple(raw.get("credit", {}).items()),
+        map_defaults=tuple(raw.get("map", {}).items()),
+        clip_defaults=tuple(raw.get("clip", {}).items()),
+        picture_defaults=tuple(raw.get("picture", {}).items()),
+        over_defaults=tuple(raw.get("over", {}).items()),
+        moods=moods,
+        moves=moves,
+    )
+
+
+def parse_video_registry(raw: dict) -> VideoRegistry:
+    """Parse a JSON video registry dictionary into an immutable `VideoRegistry`.
+
+    >>> parse_video_registry({"places": {"Saigon": [106.66, 10.78]}}).places[0][0]
+    'Saigon'
+    """
+    places = tuple((k, (float(v[0]), float(v[1]))) for k, v in raw.get("places", {}).items())
+    credits = tuple((k, tuple(v.items())) for k, v in raw.get("credits", {}).items())
+    pics = tuple(
+        PictureMeta(pid, (int(m["size"][0]), int(m["size"][1])), tuple((sk, tuple(int(c) for c in sv)) for sk, sv in m.get("subjects", {}).items()))
+        for pid, m in raw.get("pictures", {}).items()
+    )
+    reg = raw.get("regions", {})
+    r_styles = tuple((k, tuple(v.items())) for k, v in reg.get("styles", {}).items())
+    return VideoRegistry(places, credits, pics, tuple(reg.get("datasets", ())), r_styles)
+
+
+def parse_intent_scene(raw: dict) -> IntentScene:
+    """Parse a JSON scene dict containing `shots` into an immutable `IntentScene`.
+
+    >>> parse_intent_scene({"name": "SC-1", "shots": [{"until": "end"}]}).name
+    'SC-1'
+    """
+    shots = tuple(
+        ShotIntent(
+            until=s["until"],
+            picture=tuple(s["picture"].items()) if "picture" in s else None,
+            over=s.get("over"),
+            mood=s.get("mood"),
+            clip=tuple(s["clip"].items()) if "clip" in s else None,
+            map_data=tuple(s["map"].items()) if "map" in s else None,
+            card=tuple(s["card"]) if "card" in s else None,
+            credit=s.get("credit"),
+            transition=s.get("transition"),
+        )
+        for s in raw.get("shots", [])
+    )
+    keep = tuple((k, v) for k, v in raw.items() if k not in ("name", "shots"))
+    return IntentScene(raw["name"], shots, keep)
+
+
+def resolve_named_transition(name: str, transitions: dict[str, dict],
+                             pointer: str = "", scene: str = "", file: str = "") -> dict:
+    """Resolve a named transition from niche pack `transitions` with `difflib` fix on typo (VK-126).
+
+    >>> resolve_named_transition("dissolve", {"dissolve": {"kind": "crossfade", "seconds": 0.4}})["kind"]
+    'crossfade'
+    """
+    import difflib
+    if name in transitions:
+        return dict(transitions[name])
+    near = difflib.get_close_matches(name, list(transitions), n=1, cutoff=0.5)
+    fix = f"use {near[0]!r}" if near else f"choose one of {sorted(transitions) or ['dissolve']}"
+    raise VidkitError(f"unknown transition {name!r}", file=file or None, scene=scene or None, pointer=pointer or None, fix=fix)

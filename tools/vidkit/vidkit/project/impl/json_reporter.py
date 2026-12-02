@@ -66,9 +66,9 @@ class JsonReporter(Reporter):
         """Store one generated output artifact with an absolute POSIX path."""
         self._outputs.append({"kind": kind, "path": Path(str(path)).resolve().as_posix()})
 
-    def record_error(self, message: str, file: str | None = None, scene: str | None = None, second: float | None = None, fix: str | None = None) -> None:
+    def record_error(self, message: str, file: str | None = None, scene: str | None = None, second: float | None = None, fix: str | None = None, pointer: str | None = None) -> None:
         """Store the structured error that stopped the command."""
-        self._error = {"message": message, "file": file, "scene": scene, "second": second, "fix": fix}
+        self._error = {"message": message, "file": file, "scene": scene, "second": second, "fix": fix, "pointer": pointer}
 
     def envelope(self, command: str, exit_code: int) -> dict[str, object]:
         """Build the schema-1 JSON envelope for `command` and `exit_code`."""

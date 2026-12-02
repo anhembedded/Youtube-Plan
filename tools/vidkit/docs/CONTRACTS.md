@@ -359,6 +359,8 @@ Quy tắc đổi giản đồ:
 | 2026-11-29 | EPIC-032E (phiên ngữ cảnh riêng `4156a1f3`, cùng loại mô hình với người viết) | 0 chặn, 0 cần sửa, 4 nhỏ (`country` chồng khi `badge=""`, dấu ` · ` đầu ở `SourceTag.text`, bổ sung test `SourceTagFactory` + `AiDisclosureRule`, `panel` chưa đặt `converted=True`). Đã sửa 3 điểm đầu và chạy lại test | PASS (72/72 test ở 7 module + test `AiDisclosureRule` & `SourceTagFactory` OK) |
 | 2026-11-29 | EPIC-028D (phiên ngữ cảnh riêng, cùng loại mô hình với người viết) | 0 chặn, 1 cần sửa (`test_motion_cache_contract.py` đặt `keep_recent_seconds=3600.0` làm `prune` giữ nhờ thời gian thay vì `pinned`, đã sửa thành `0.0`), 2 nhỏ (`test_matting_contract.py` tách hàm ≤ 40 dòng, 28 cảnh báo `check_docs.py` ngoài phạm vi) | PASS (`unit` 318/318, `module` 719/719, `integration` 50/50, `vk-ci` Pillow-only `test_matting_contract` 1/1 OK, `BYTE_PARITY_OK`) |
 
+| 2026-12-02 | EPIC-035C (`5200485a`, ngữ cảnh riêng, cùng mô hình) | 0 chặn, 0 cần sửa, 2 nhỏ (`SAD.md` dòng 80 `FX-01..29`, đã sửa; cập nhật `CONTRACTS.md` cho `error.pointer` và `frames[].intent_expansion` theo `D-196` §3.3) | PASS (`D-196`, `D-197` Accepted) |
+
 ## 13. Chờ và tiếp theo
 - **Chờ:** owner xem cùng bộ thiết kế ở EPIC-009L, kể cả D-074.
-- **Tiếp theo:** EPIC-009B, thiết kế `core`, theo các quy ước ở đây.
+- **Tiếp theo:** EPIC-009B, thiết kế `core`, theo các quy ước ở đây; khung `--json` (`D-179`) bổ sung tùy chọn `error.pointer` và `frames[].intent_expansion` (`D-196`, `VK-113`).

@@ -1,0 +1,10 @@
+{
+  "LowerThird": {
+    "required": ["title"],
+    "props": {
+      "title": "string",
+      "subtitle": "string",
+      "accent": "string"
+    }
+  }
+}

@@ -4,11 +4,15 @@ from .contracts.card_style import CardStyle
 from .contracts.map_style import MapStyle
 from .contracts.motion import Motion
 from .contracts.overlay import Overlay
+from .contracts.parallax_policy import ParallaxPolicy
+from .contracts.shape_anchor import ShapeAnchor
+from .contracts.text_animator import TextAnimator
 from .contracts.track_snapper import TrackSnapper
 from .models.card_line import CARD_STYLES, CardLine
 from .models.grid_cell import GridCell
 from .models.highlight_mark import MARK_KINDS, HighlightMark
 from .models.track import TRACK_KINDS, Track
+from .impl.anchored_shape import AnchoredShapeLayer, CameraShapeAnchor
 from .impl.artillery_flash import ArtilleryFlash
 from .impl.bare_card_painter import BareCardPainter
 from .impl.cell_grid import CellGrid
@@ -38,6 +42,7 @@ from .contracts.picture_tone import PictureTone
 from .impl.micro_push import MicroPush
 from .impl.panel_card_painter import PanelCardPainter
 from .impl.pan_tilt_reveal import PanTiltReveal
+from .impl.parallax_layer import DriftParallaxPolicy, ParallaxLayer
 from .impl.ridge_snapper import RidgeSnapper
 from .impl.ruler_timeline import RulerTimeline
 from .impl.scale_bracket import ScaleBracket
@@ -46,10 +51,11 @@ from .impl.source_tag import SOURCE_CATEGORIES, SourceTag
 from .impl.subtitle_layer import SubtitleLayer
 from .impl.split_compare import SplitCompare
 from .impl.spotlight import Spotlight
+from .impl.text_animators import AnimatedTextLayer, DefaultTextAnimator
 from .impl.text_layer import TextLayer
 from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["ArtilleryFlash", "BareCardPainter", "CellGrid", "NightGrade", "SonarRings", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EditorialCardPainter", "EditorialTitle", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
+__all__ = ["AnchoredShapeLayer", "AnimatedTextLayer", "ArtilleryFlash", "BareCardPainter", "CameraShapeAnchor", "CellGrid", "DefaultTextAnimator", "DriftParallaxPolicy", "NightGrade", "ParallaxLayer", "ParallaxPolicy", "ShapeAnchor", "SonarRings", "TextAnimator", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EditorialCardPainter", "EditorialTitle", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
            "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "VellumMapStyle", "Wipe"]

@@ -24,6 +24,7 @@ Lấy từ đặc tả; mỗi dòng nói thiết kế đáp ứng bằng cách n
 | Mở rộng được | VK-14, 36, 37 | Đăng ký hiệu ứng, chuyển cảnh, hồ sơ ngách, tình huống mẫu; không sửa lõi |
 | Chạy mọi nơi | VK-18, 34 | Mọi lệnh ffmpeg và đường dẫn qua `media`; font tìm từ thư mục repo |
 | Chuyển dần được | VK-30 | `FnLayer` bọc hàm cũ; `render_lib.py` giữ đến mốc 5 |
+| AI viết ý định, kiểm không cần mắt (D-196) | `EPIC-035` | Mô-đun `intent` dịch ý định + gói ngách thành lớp cấp thấp kèm báo cáo `ExpansionReport`; mọi khả năng xuất dữ liệu cho `--info`/lint/`video-motion` |
 
 ## 2. Ràng buộc
 - Mặc định chạy được với chỉ Pillow và ffmpeg trên mọi môi trường (Windows và Linux, CI headless). Theo D-116 (2026-11-15, EPIC-014), cho phép sử dụng các thư viện tăng tốc tùy chọn (OpenCV `cv2`, `numpy`) và bộ mã hóa phần cứng GPU (`h264_nvenc`, `h264_amf`, `h264_qsv`) kèm bộ nhớ dùng chung IPC (`multiprocessing.shared_memory`), với yêu cầu bắt buộc phải có đường lùi tự động (CPU fallback) về `Pillow` và `libx264` khi môi trường không hỗ trợ. Theo [D-171](../../../Docs/Decisions/D-171_pro009-remotion-supplementary-motion-engine.md) ([PRO-009](../../../Tasks/proposal/PRO-009.md), 2026-11-28), các cảnh khai mục `motions` được kết xuất thành chuỗi PNG không suy hao qua cổng `MotionRenderer` (`RemotionMotionRenderer` gọi Node.js/Remotion cục bộ ngoại tuyến) và ghép qua `FX-17`; các dự án không khai `motions` không cần Node.js. Theo [D-177](../../../Docs/Decisions/D-177_vidkit-artifact-cutout-design.md), lệnh `video-cutout` dùng nhóm gói tùy chọn `[matting]` (`rembg`, `onnxruntime`, `pymatting`, `numpy`) sau cổng của `assets`; không cài `rembg` và `pymatting` thì mọi lệnh khác vẫn chạy (`numpy` còn được `FX` tiêu đề nhập trực tiếp, có từ trước `D-177`).
@@ -38,21 +39,26 @@ Người dùng là trợ lý dựng video theo yêu cầu của owner; owner xem
 ```mermaid
 flowchart TB
   project["project<br/>CLI, quy trình, manifest"]
+  intent["intent<br/>dịch ý định -> lớp + ExpansionReport"]
   niche["niche<br/>hồ sơ ngách, tình huống mẫu"]
   qa["qa<br/>lint, probe, tờ ghép"]
   render["render<br/>khung, mã hóa, song song"]
   audio["audio<br/>cắt nghỉ, trộn, phụ đề"]
-  fx["fx<br/>FX-01 đến FX-23, chuyển cảnh"]
+  fx["fx<br/>FX-01 đến FX-29, chuyển cảnh"]
   scene["scene<br/>Scene, Layer, Sequence, Timeline"]
   assets["assets<br/>font, ảnh, bản đồ, sổ VA"]
   core["core<br/>hình học, thời gian, ghép lớp, chữ"]
   media["media<br/>ffmpeg và ffprobe"]
+  project --> intent
   project --> niche
   project --> qa
   project --> render
   project --> audio
   project --> assets
   project --> media
+  intent --> core
+  intent --> scene
+  intent --> fx
   niche --> fx
   niche --> scene
   fx --> scene
@@ -71,13 +77,14 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 | :--- | :--- | :--- | :--- | :--- |
 | `core` | Toán và vẽ, kiểu dùng chung, không biết gì về video | `Composition`, `Span`, `Rect`, `Registry`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn, cổng tài nguyên `MapSource` | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
 | `scene` | Mô hình dòng thời gian | `Scene`, `Layer` (giao diện), `FnLayer`, `SequentialScene` (chuỗi cảnh, `Join`), `Transition` (giao diện), `DissolveLayer`, `Scheduler`, `SceneError` | `core` | `SEGMENTS`, `crossfade`, `orient` |
-| `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-22` (`FX-11` ở `scene`), thẻ nguồn `FX-19`, định vị `FX-20` (VK-70), thẻ kết hồ sơ `FX-21` (VK-73), chú thích hiện vật `FX-22` (VK-74), mini map `FX-23` (VK-75); thước thời gian `RulerTimeline` mở rộng `FX-15` (VK-71); tấm bản đồ nhãn bảo tàng `MapPlate` mở rộng `FX-08` (VK-72; nhiều tuyến, vùng sáng, cú hạ, kính chiến thuật, EPIC-018H), tông ảnh hải đồ `ChartTone`; vẽ thẻ qua `CardPainter` (`PanelCardPainter`, `LabelCardPainter`, VK-69), thẻ chữ có độ mờ và nhấn cụm chữ (VK-80); chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
+| `fx` | Hiệu ứng và chuyển cảnh | `FX-01` đến `FX-29` (`FX-11` ở `scene`), thẻ nguồn `FX-19`, định vị `FX-20` (VK-70), thẻ kết hồ sơ `FX-21` (VK-73), chú thích hiện vật `FX-22` (VK-74), mini map `FX-23` (VK-75); thước thời gian `RulerTimeline` mở rộng `FX-15` (VK-71); tấm bản đồ nhãn bảo tàng `MapPlate` mở rộng `FX-08` (VK-72; nhiều tuyến, vùng sáng, cú hạ, kính chiến thuật, EPIC-018H), tông ảnh hải đồ `ChartTone`; vẽ thẻ qua `CardPainter` (`PanelCardPainter`, `LabelCardPainter`, VK-69), thẻ chữ có độ mờ và nhấn cụm chữ (VK-80); chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
 | `assets` | Nạp và quản tài nguyên | font đa vai trò (`RoleFontSource`, VK-18, VK-68), ảnh (màu nền, cỡ), dữ liệu bản đồ (`CachedNaturalEarthSource`, VK-72), sổ `VA-nn`, `SFX-nn`, `BGM-nn` | `core`, `niche` (cổng `ImageSource`) | `maps.py`, nạp ảnh, tìm `FONTS` |
 | `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, mức nhạc nền, SRT, phụ đề từ giọng và gióng câu (khai báo cổng cho `media` cài) | `core` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
 | `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng; cài các cổng của `render`, `qa` và `audio` | `core`, `render`, `qa`, `audio` | các lệnh `subprocess` rải rác |
 | `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa (cổng `Encoder`), dựng song song theo dãy khung liên tiếp, mức nháp và cuối, (sau) bộ nhớ đệm | `core`, `scene` | `encode`, `run`, `Clip`, `jobs` |
 | `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây (khai báo cổng đo cho `media` cài) | `core`, `scene` | `probe.py`, `report`, `test_orient_rules` |
 | `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font), hàm "dữ liệu thành cảnh" (vùng an toàn, thẻ cuối và kiểm bản đồ do gói ngách ở `project` giữ, VK-17, 36, 38): hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `core`, `scene`, `fx` | `sc1` đến `sc8` của `segments.py` |
+| `intent` | Dịch ý định thành lớp cấp thấp và báo cáo đã dịch gì (`ExpansionReport`) | `IntentExpander`, `FramingPolicy`, `IntentPack`, `VideoRegistry`, `IntentScene`, `intent_keys` | `core`, `scene`, `fx` | Tách mới cho `EPIC-035` (không trộn vào `niche`) |
 | `project` | Ghép thành quy trình | CLI, quy trình D-056 (`video-make`), manifest, gói ngách; **nhập mọi mô-đun** (gốc ghép nối) | tất cả | `build.py` |
 
 ## 5. Giao diện của các khái niệm chính

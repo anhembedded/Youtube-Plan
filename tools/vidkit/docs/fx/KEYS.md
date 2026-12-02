@@ -23,6 +23,9 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `source_size` | `integer` | — | Cỡ chữ mặc định của dòng nguồn. |
 | `subjects` | `object` | — | Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này. |
 | `picture_tones` | `object` | — | Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`. |
+| `pack` | `object` | — | Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`). |
+| `registry` | `object` | — | Sổ tra cứu dùng chung của video (`places`, `credits`, `pictures`, `regions`). |
+| `look` | `string` | — | Tên tông màu ngách áp dụng khi dựng bản cuối (`D-197`, `VK-116`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
 | `schema` | `integer` | — | Phiên bản giản đồ `scenes.json` (bí danh của `version`). |
 | `$schema` | `string` | — | Đường dẫn tới giản đồ JSON cho trình soạn thảo. |
@@ -35,6 +38,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `source` | `string` | — | Dòng nguồn mặc định cho các ảnh trong cảnh. |
 | `cameras` | `object` | — | Bảng camera của cảnh, khóa là tên camera. |
 | `layers` | `list` | — | Danh sách lớp hiệu ứng từ dưới lên trên. |
+| `shots` | `list` | — | Danh sách shot viết bằng ý định (`D-196`). |
 | `title` | `object` | — | Tiêu đề của cảnh (`text`, `at`, `until`, `size`). |
 | `subtitles` | `bool` | `True` | Bật hoặc tắt phụ đề trong cảnh. |
 | `subtitle` | `object` | — | Ghi đè kiểu phụ đề riêng cho cảnh. |
@@ -111,6 +115,12 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `span` | `span` | — | Khoảng thời gian hiện `[bắt_đầu, kết_thúc]`. |
 | `source_y` | `number` | — | Tọa độ dọc dòng nguồn cho lớp này. |
 | `source_column` | `any` | — | Cột ngang cho dòng nguồn (`[x0, x1]` hoặc tên). |
+| `enter` | `string` | — | Kiểu vào có tên cho lớp (`rise`, `fade`, `pop`, `slide_left`, `slide_right`). |
+| `exit` | `string` | — | Kiểu ra có tên cho lớp (`fade`, `sink`). |
+| `emphasis` | `any` | — | Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`. |
+| `keys` | `list` | — | Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate}]`. |
+| `mask` | `object` | — | Mặt nạ theo chủ thể `{"subject": ..., "feather": ...}` hoặc hộp `box`. |
+| `blend` | `string` | — | Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
 
 ## Hiệu ứng `FX-01`

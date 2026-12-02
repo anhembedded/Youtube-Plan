@@ -86,6 +86,14 @@ class Layer(ABC):
         """Regions that text must not cover at `t`, in pixels of a frame of `size`; empty when the layer has none (a picture layer gives the `subjects` its scene file declares, VK-108)."""
         return ()
 
+    def transform_at(self, t: float) -> tuple[float, float, float, float, float] | None:
+        """Return `(dx, dy, scale, opacity, rotate_deg)` at scene second `t`, or None when not animated (VK-114)."""
+        return None
+
+    def motion_samples(self, times: tuple[float, ...], ctx: Ctx) -> tuple[tuple[float, float, float, float, bool], ...]:
+        """Return `(t, x, y, speed_px_s, blur_active)` samples for `video-motion` without `qa` importing `fx`/`render` (VK-125)."""
+        return ()
+
     @property
     def glyph_only(self) -> bool:
         """True when the layer draws only letter strokes and no panel behind them (a title, a subtitle); the contrast lint reads only such layers (VK-108)."""

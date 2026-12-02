@@ -1,0 +1,16 @@
+# Mô-đun `intent` — Dịch ý định thành lớp cấp thấp (`VK-113`)
+
+**Trạng thái:** v0.1, đã cài đặt (`EPIC-035D`, `D-196`). **Đặc tả:** [SPEC](../SPEC.md) (`VK-113`). **Kiến trúc:** [SAD](../SAD.md). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
+
+## 1. Hợp đồng
+- `IntentExpander` (`contracts/intent_expander.py`): `expand(scene, pack, registry, file="") -> ExpansionResult` — dịch `IntentScene` 3 tầng (`pack` + `registry` + `shots`) thành cấu trúc `cameras`/`layers` cấp thấp và `ExpansionReport` (`ExpandedEntry`), không I/O.
+- `FramingPolicy` (`contracts/framing_policy.py`): `frame(picture, move_name, focus, pack, pointer="", scene="", file="") -> (cx, cy, w0, w1)` theo điểm ảnh nguồn.
+- `models/`: `PictureMeta`, `IntentPack`, `VideoRegistry`, `ShotIntent`, `IntentScene`, `ExpandedEntry`, `ExpansionResult` (đều là `@dataclass(frozen=True)`, `DATA_ALLOWLIST` `SRC-535`).
+
+## 2. Phụ thuộc
+- Nhập: `core` (`VidkitError`). Thuần, không I/O (`test_dependencies.py` `PURE`).
+- Được nhập bởi: `project` (`intent_wiring.py`).
+
+## 3. Lỗi & Kiểm thử
+- Mọi lỗi đầu vào ném `VidkitError` có `pointer` và `fix`.
+- 4 mức test `test_vk113_*`: unit (`tests/unit/intent/`), module + AST khóa + `test_ai_first_capabilities.py` (`tests/module/`), integration `video-frame --info --json` (`tests/integration/project/`), regression (cảnh khóa thô giữ nguyên ảnh vàng).

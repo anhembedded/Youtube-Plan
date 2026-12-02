@@ -57,7 +57,7 @@ def run_with_json(reporter: JsonReporter, command: str, run: Callable[[], int]) 
         with contextlib.redirect_stdout(sys.stderr):
             code = run()
     except VidkitError as e:
-        reporter.record_error(e.message, e.file, e.scene, e.second, e.fix)
+        reporter.record_error(e.message, e.file, e.scene, e.second, e.fix, getattr(e, "pointer", None))
         code = 1
     except Exception as e:
         reporter.record_error(f"{type(e).__name__}: {e}")
