@@ -18,7 +18,7 @@
 | Option | Benefit | Cost and risk | Evidence |
 | :--- | :--- | :--- | :--- |
 | A. Giữ `fork`, ép OpenCV một luồng ở mọi chỗ trước khi vẽ | Không đổi thời gian khởi động | Chỉ chặn OpenCV; thư viện có luồng khác vẫn gây treo; trạng thái chung của cả tiến trình | F-02 của rà K |
-| B. `spawn` trên mọi hệ điều hành (chọn) | Không mang trạng thái luồng sang tiến trình con; giống đường chạy trên Windows của owner (đã dùng `spawn`, `modules/render.md` §5.4) | Khởi động tiến trình con chậm hơn khoảng 1 s mỗi lần dựng | ✅ VP-011_en `preview` 20,3 s với `spawn` so với 18,7 đến 19,6 s với `fork` (máy này, 2026-12-02, một lần mỗi bên); bộ test module chạy hết không cần biến môi trường |
+| B. `spawn` trên mọi hệ điều hành (chọn) | Không mang trạng thái luồng sang tiến trình con; giống đường chạy trên Windows của owner (đã dùng `spawn`, `modules/render.md` §5.4) | Khởi động tiến trình con chậm hơn khoảng 1 s mỗi lần dựng | Số đo một lần mỗi bên, máy có thể bận khác nhau (không phải dữ kiện chắc): VP-011_en `preview` 20,3 s với `spawn` so với 18,7 đến 19,6 s với `fork` (máy này, 2026-12-02); ✅ bốn mức test chạy hết không cần biến môi trường (2026-12-02) |
 | C. `forkserver` | Khởi động nhanh hơn `spawn` | Không có trên Windows, nên hai đường chạy khác nhau | — |
 
 ## 3. Decision

@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from vidkit.core import VidkitError
+from vidkit.core import Reporter, VidkitError
 
 __all__ = ["find_repo_root", "repo_or_report"]
 
@@ -24,7 +24,7 @@ def find_repo_root(path: Path) -> Path:
     raise VidkitError("no repository root found above the video folder", file=str(path), fix="pass --repo")
 
 
-def repo_or_report(repo: Path | None, folder: Path, reporter) -> Path | None:
+def repo_or_report(repo: Path | None, folder: Path, reporter: Reporter) -> Path | None:
     """`repo`, else the root found above `folder`; when there is none, the error is reported like any other (`ERROR ...` and the JSON `error`) and `None` comes back, so a command exits 1
     without a traceback (TASK-024).
 

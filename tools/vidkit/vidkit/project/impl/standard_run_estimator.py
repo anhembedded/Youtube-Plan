@@ -79,7 +79,7 @@ class StandardRunEstimator(RunEstimator):
             return None
         count = min(self._samples, len(free))
         picks = [free[int((k + 0.5) * len(free) / count)] for k in range(count)]
-        renderer.frame(scene, picks[0], ctx)              # warm-up, not timed: the first frame loads and scales the pictures that a real build keeps in memory
+        renderer.frame(scene, picks[0], ctx)              # warm-up, not timed: loads the first sampled frame's pictures and the samplers' caches once (the other picks may still load cold, review T24-1)
         total = 0.0
         for i in picks:
             started = self._watch.seconds()

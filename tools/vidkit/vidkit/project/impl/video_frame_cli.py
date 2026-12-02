@@ -76,6 +76,7 @@ class StandardFrameCommand(FrameCommand):
             repo = options.repo or self._repo_finder(options.folder)
             project = self._project_loader.load(options.folder)
             self._check_compare(options)
+            check_selection(options.at, options.start, options.end, options.scenes_named, options.join, options.every, options.count)   # before the scene build (review T24-4)
             if options.scenes is not None:
                 project = replace(project, scenes=self._scene_file(options.scenes, "--scenes"))
             built, ctx = self._build(options, project, repo)
@@ -173,7 +174,6 @@ class StandardFrameCommand(FrameCommand):
     def _seconds(options: FrameOptions, built) -> list[float]:
         """The seconds to draw, each inside the video; a stretch, scene or join is capped at `max_frames`, `--at` is not (its seconds are typed one by one; D-191 3.1)."""
         fps = built.scene.composition.fps
-        check_selection(options.at, options.start, options.end, options.scenes_named, options.join, options.every, options.count)
         if options.start is not None:
             if options.end is None:
                 raise VidkitError("--from needs --to", fix="add --to SECOND, and --every SECONDS or --count N")

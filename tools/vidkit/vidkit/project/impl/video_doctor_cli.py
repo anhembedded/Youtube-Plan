@@ -63,7 +63,9 @@ class StandardDoctorCommand(DoctorCommand):
             self._reporter.info(f"{row.id} {row.verdict} {row.check}: {row.value}")
             self._reporter.record_row(row.id, row.check, row.value, row.verdict)
         flagged = [row for row in rows if row.verdict == "FLAG"]
-        self._reporter.info(f"{len(rows)} checks: {len(flagged)} to fix" if flagged else f"{len(rows)} checks: everything vidkit needs is here")
+        unknown = [row.id for row in rows if row.value.startswith("unknown")]
+        tail = f"; not checked: {', '.join(unknown)} (no repository)" if unknown else ""
+        self._reporter.info((f"{len(rows)} checks: {len(flagged)} to fix" if flagged else f"{len(rows)} checks: everything checked is here") + tail if unknown or flagged else f"{len(rows)} checks: everything vidkit needs is here")
         return 1 if flagged else 0
 
 
