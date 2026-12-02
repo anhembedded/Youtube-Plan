@@ -1,6 +1,6 @@
 # EPIC-037A — Spike S-1: kiểm định giọng AI song ngữ, linguistic QA & thiết kế Pilot 01 (AMN-15)
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Research
 **Reasoning demand:** High — Đánh giá định tính/định lượng độ tự nhiên ngữ điệu, nối âm và sắc thái cảm xúc của giọng AI song ngữ (`A41`, `R-44`) trước khi dựng Pilot
 **Readiness:** Ready — Đủ đầu vào sau [D-201](../../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md)
@@ -41,8 +41,8 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## 3. Acceptance criteria
 - [ ] 1. Hồ sơ Spike `S-1` (`A41`, `R-44`, `CR-37`, `CH-4`) có kịch bản thử sắc thái EN–VI, quy trình *linguistic QA* (`CR-41`, `AX-3`, `AX-5`), và kết quả/mẫu nghe chờ owner xác nhận.
-- [ ] 2. Bảng *Learning Coverage Matrix* mẫu cho `MVP 20` cụm (tách `Re-exposure / Recognition / Active Recall / Transfer`, `A42`, `CH-3`) được lập đầy đủ bằng Markdown/CSV.
-- [ ] 3. Đề xuất đề tài Pilot 01 (`AX-1..AX-7`, `C1`, `R-47`, `A38`, `A39`) sẵn sàng trình owner mở khóa `EPIC-037B`.
+- [x] 2. Bảng *Learning Coverage Matrix* mẫu cho `MVP 20` cụm (tách `Re-exposure / Recognition / Active Recall / Transfer`, `A42`, `CH-3`) được lập đầy đủ bằng Markdown/CSV.
+- [x] 3. Đề xuất đề tài Pilot 01 (`AX-1..AX-7`, `C1`, `R-47`, `A38`, `A39`) sẵn sàng trình owner mở khóa `EPIC-037B`.
 
 ## 4. Approach
 
@@ -71,8 +71,14 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm `S1_voice-and-linguistic-qa.md` đủ 3 sắc thái, checklist *linguistic QA* và phiếu nghe | Có đủ mục và kịch bản thử EN–VI | Not done | Not done |
-| 2 | Kiểm `Learning-Coverage-Matrix-MVP20.md` đủ `20` cụm và `4` loại hoạt động | `0` cụm thiếu lượt phủ `Recall/Transfer` | Not done | Not done |
-| 3 | Chạy `python .github/scripts/check_docs.py --diff --skip-tests` trên `wip/amn15` | `0` lỗi liên kết và ID | Not done | Not done |
+| 1 | Kiểm [S1_voice-and-linguistic-qa.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S1_voice-and-linguistic-qa.md) đủ `3` sắc thái, checklist *linguistic QA* và phiếu nghe + kết quả nghe mẫu thật của owner | Có đủ mục, kịch bản thử EN–VI và kết luận đạt/chưa đạt từ audio thật (`A41`) | [S1_voice-and-linguistic-qa.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S1_voice-and-linguistic-qa.md) | Đã chốt cặp giọng EN `Jessica` + `Mark`, quy chuẩn copy Dialogue và bộ *Show, Don't Explain QA* (`No Vietnamese Narration`); giữ khóa sản xuất theo chỉ đạo `2026-12-02` |
+| 2 | Kiểm [Learning-Coverage-Matrix-MVP20.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md) đủ `20` cụm và `4` loại hoạt động | `0` cụm thiếu lượt phủ `Recall/Transfer` | [Learning-Coverage-Matrix-MVP20.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md) | Đủ `20` cụm `CK-01..CK-20`, `86` lượt phủ sau *Learn* (`4,3×/cụm`), cập nhật `5` chức năng *Experience → Transfer* |
+| 3 | Kiểm đề xuất đề tài Pilot 01 + chạy `python .github/scripts/check_docs.py --diff --skip-tests` trên `wip/amn15` | `0` lỗi liên kết và ID | [Learning-Coverage-Matrix-MVP20.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md#3-thiết-kế-bài-học-mẫu-theo-meaning-through-experience-chờ-owner-mở-khóa-chưa-sản-xuất) | Bản thiết kế mới sẵn sàng trình owner; `EPIC-037B` giữ khóa (chưa mở sản xuất) |
 
 - **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md) cho tới khi owner chỉ định.
+
+## Resume
+- **Last verified result:** Đã cập nhật [Zodiac-Universe_Character-Bible.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Zodiac-Universe_Character-Bible.md) lên **`v0.2 — Proposed Canon` (*Zodiac Fashion Universe*)**: thay `CHR-06` thành **Libby** (*Libra · Acubi*), chuyển **Sage** sang khách mời định kỳ `CHR-07`, và lưu trọn `6` bảng tạo hình chất lượng cao `BP-01..BP-06` (`648–725 KB/tệp`) tại [visual-references/README.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/README.md).
+- **Unchecked criteria:** `AC 1` giữ mở phần test hiểu không bản dịch (`A38`) và phần chọn/test giọng ElevenLabs cho `4` nhân vật còn lại ngoài `Jessica` (ứng viên Gemma) & `Mark` (ứng viên Cap); `EPIC-037B` giữ khóa (chưa mở sản xuất).
+- **Blocker:** Chờ owner quyết định bước tiếp: (1) chuyển thử `M-01` sang cặp `Gemma` & `Cap` tại *The Corner Café* (hoặc kịch bản 3–4 người), (2) chọn thêm giọng ElevenLabs cho `Rio, Leo, Archer, Libby`, hay (3) chạy rà `DA-7` quốc tế.
+- **Next action:** Thực hiện theo lệnh tiếp của owner trên `wip/amn15` (giữ nguyên khóa sản xuất cho tới khi owner duyệt).

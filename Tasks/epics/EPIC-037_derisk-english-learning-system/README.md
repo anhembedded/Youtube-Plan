@@ -1,7 +1,7 @@
 # EPIC-037 — De-risk AMN-15: Spike giọng AI song ngữ (`S-1`) & Pilot 01 (`SL-04`)
 
-- **Status:** 🟡 In progress (`EPIC-037A` `Ready` để chạy `S-1` trên worktree `wip/amn15`)
-- **Origin:** Owner, 2026-12-02: *"Chốt AMN-15"* ([D-201](../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md))
+- **Status:** 🟡 In progress — **Tạm giữ khóa sản xuất (`EPIC-037B` giữ Draft)** để cập nhật triết lý **`Meaning Through Experience` & `No Vietnamese Narration`** (`SL-04 v0.3`, owner chỉ đạo 2026-12-02) trên worktree `wip/amn15`
+- **Origin:** Owner, 2026-12-02: *"Chốt AMN-15"* ([D-201](../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md)) → cập nhật định hướng *No Vietnamese Narration* (2026-12-02)
 - **North star:** [Niche.md](../../../Docs/Niches/AMN-15_English-Learning-System/Niche.md) · [Channel/README](../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md) · [Discover của ngách](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) · [Ứng viên SL-04](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Series-28-Day-Evaluation.md)
 - **Phases:** Charter: skipped — [Clarify](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) và [D-201](../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md) đã đặt phạm vi · Discover: done — [EPIC-036](../EPIC-036_discover-english-learning-system/README.md) · De-risk: active (`EPIC-037A..C`, khóa hẹp `1` spike giọng + `1` Pilot)
 - **Tracking:** [TRACKING.md](TRACKING.md)
@@ -24,7 +24,7 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-037A](incomplete/EPIC-037A_voice-and-qa-spike.md) | Spike `S-1`: kiểm định giọng AI song ngữ (`A41`), lập quy trình *linguistic QA* (`R-44`), phác *Learning Coverage Matrix* `20` cụm & chọn đề tài Pilot 01 (`Research` · Reasoning: `High`) | `D-201` | 🔴 | 🔵 Planned (`Ready`) |
+| [EPIC-037A](incomplete/EPIC-037A_voice-and-qa-spike.md) | Spike `S-1`: kiểm định giọng AI song ngữ (`A41`), lập quy trình *linguistic QA* (`R-44`), phác *Learning Coverage Matrix* `20` cụm & chọn đề tài Pilot 01 (`Research` · Reasoning: `High`) | `D-201` | 🔴 | 🟡 In progress (chờ owner nghe `S-1` & chốt `L1`) |
 | [EPIC-037B](incomplete/EPIC-037B_pilot01-production-and-timebox.md) | Dựng Pilot 01 trên `wip/amn15` (`01..08`), đo giờ `KPI-7` (`A43`, `R-42`) và kiểm đối chiếu `SRC-228` (`A40`, `R-43`) (`Execution` · Reasoning: `High`) | `EPIC-037A` & owner duyệt `S-1` | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-037C](incomplete/EPIC-037C_pilot01-review-and-mvp-gate.md) | Nghiệm thu Pilot 01 (`HG-3`), test phản hồi người học thử (`A38`, `A39`) và rà tải `C3` để quyết mở `MVP 20` cụm hay lập kênh (`Review` · Reasoning: `High`) | `EPIC-037B` | 🟡 | 🔵 Planned (`Draft`) |
 
@@ -37,4 +37,6 @@
 - Mở ngay chuỗi `MVP 20` cụm (`12–16` video), xây `Vocabulary Database` / phần mềm riêng, tạo kênh YouTube/Facebook công khai hoặc chi tiền mua công cụ mới trước khi xong `EPIC-037A/B` ([D-201](../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md)).
 
 ## Notes (newest first)
+- **2026-12-02** — Owner cập nhật triết lý cốt lõi **`Meaning Through Experience` & `No Vietnamese Narration`** (`SL-04 v0.3`) và giữ trạng thái chưa mở sản xuất: đã đồng bộ [Series-28-Day-Evaluation](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Series-28-Day-Evaluation.md), [Discover](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md), [Channel/README](../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md), [S1_voice-and-linguistic-qa](../../../Docs/Niches/AMN-15_English-Learning-System/Research/S1_voice-and-linguistic-qa.md) và [Learning-Coverage-Matrix-MVP20](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md); khóa `EPIC-037B` chờ owner chốt rà `DA-7` quốc tế hay thử mẫu `Show, Don't Explain`.
+- **2026-12-02** — Khởi chạy `EPIC-037A` trên `wip/amn15`: xong bản thảo `S-1` ([S1_voice-and-linguistic-qa.md](../../../Docs/Niches/AMN-15_English-Learning-System/Research/S1_voice-and-linguistic-qa.md)), *Learning Coverage Matrix* `MVP 20` & đề xuất Pilot 01 `L1` ([Learning-Coverage-Matrix-MVP20.md](../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md)); `AC 2–3` hoàn thành, `AC 1` chờ owner tạo & nghe audio `S-1`.
 - **2026-12-02** — Khởi tạo `EPIC-037` theo [D-201](../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md) (`Gate 2 PASS` có điều kiện `OPT-A`); chuẩn bị mở worktree `wip/amn15` ([D-173](../../../Docs/Decisions/D-173_per-niche-git-worktree-production.md)).
