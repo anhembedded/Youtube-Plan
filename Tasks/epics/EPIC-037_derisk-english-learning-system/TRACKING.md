@@ -40,6 +40,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-02 | `M-01` | Soạn xong mẫu `1` cảnh *Show, Don't Explain* (`Sample_Show-Dont-Explain_I-Didnt-Mean-To.md`, `~75–85s`, `11` lượt thoại ElevenLabs `Jessica` + `Mark`, `0` lời dẫn Việt, `0` nhân vật trẻ em); giữ khóa sản xuất chờ owner test nghe & chốt bước tiếp. |
 | 2026-12-02 | `SL-04 v0.3` | Chuyển toàn bộ hồ sơ `AMN-15` trên `wip/amn15` sang **`Meaning Through Experience` & `No Vietnamese Narration`** (`5` chức năng giáo dục, tiêu chí hiểu không cần dịch); giữ khóa sản xuất (`EPIC-037B` chưa chạy) chờ owner chốt bước rà `DA-7` quốc tế hay thử mẫu `Show, Don't Explain`. |
 | 2026-12-02 | `EPIC-037A` | Owner xác nhận test nghe ElevenLabs *"rất đạt, mọi thứ rất tuyệt vời"*, chốt cặp giọng EN `Jessica - Playful, Bright, Warm` + `Mark - Natural Conversations` và format Dialogue (tên giọng để ngoài, trong ô copy chỉ giữ `[tag cảm xúc]`); còn chờ chốt giọng dẫn VI & đề tài `L1`. |
 | 2026-12-02 | `EPIC-037A` | Hoàn tất bản thảo `S-1` (giọng AI + *linguistic QA*), `Learning-Coverage-Matrix-MVP20.md` (`20` cụm, `86` lượt phủ) và đề xuất Pilot 01 `L1`; giữ `🟡 In progress` chờ owner test âm thanh ElevenLabs (`A41`) và duyệt đề tài. |
