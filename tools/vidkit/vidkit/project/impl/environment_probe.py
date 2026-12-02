@@ -44,9 +44,9 @@ class SystemEnvironmentProbe(EnvironmentProbe):
     'motion_ready'
     """
 
-    def __init__(self, repo: Path, runner: ToolRunner, chooser: EncoderChooser, pack_loader: NichePackLoader | None = None,
+    def __init__(self, repo: Path | None, runner: ToolRunner, chooser: EncoderChooser, pack_loader: NichePackLoader | None = None,
                  pillow=features, modules: Callable[[str], str | None] = module_version, python: tuple[int, ...] = tuple(sys.version_info[:3])) -> None:
-        self._remotion = Path(repo) / "tools" / "vidkit" / "remotion"
+        self._remotion = None if repo is None else Path(repo) / "tools" / "vidkit" / "remotion"
         self._runner, self._chooser, self._packs, self._pillow, self._modules, self._python = runner, chooser, pack_loader, pillow, modules, python
 
     @staticmethod
@@ -75,8 +75,13 @@ class SystemEnvironmentProbe(EnvironmentProbe):
 
     def _remotion_rows(self) -> list[CheckRow]:
         root = self._remotion
+        node = self._row(7, "Node.js (Remotion, only for a project with `motions`)", self._tool(["node", "--version"]), "install Node.js (nodejs.org) and put it on the PATH", required=False)
+        if root is None:                                   # no repository here: the Remotion files cannot be looked for (TASK-024)
+            unknown = "unknown: no repository found from this folder; run from the repository or pass --repo"
+            return [node, *(CheckRow(f"ENV-{n}", check, unknown, "INFO") for n, check in ((8, "Remotion node_modules (only for a project with `motions`)"),
+                                                                                         (9, "Remotion components.json"), (10, "Remotion render_bridge.mjs")))]
         return [
-            self._row(7, "Node.js (Remotion, only for a project with `motions`)", self._tool(["node", "--version"]), "install Node.js (nodejs.org) and put it on the PATH", required=False),
+            node,
             self._row(8, "Remotion node_modules (only for a project with `motions`)", "present" if (root / "node_modules").is_dir() else None, NPM_FIX, required=False),
             self._row(9, "Remotion components.json", "present" if (root / "components.json").is_file() else None, "restore tools/vidkit/remotion/components.json from Git"),
             self._row(10, "Remotion render_bridge.mjs", "present" if (root / "scripts" / "render_bridge.mjs").is_file() else None, "restore tools/vidkit/remotion/scripts/render_bridge.mjs from Git"),

@@ -5,7 +5,7 @@ import unittest
 from types import SimpleNamespace as NS
 
 from vidkit.core import VidkitError
-from vidkit.project.impl.frame_times import join_seconds, label_for, range_seconds, scene_at, scene_seconds
+from vidkit.project.impl.frame_times import check_selection, join_seconds, label_for, range_seconds, scene_at, scene_seconds
 
 # three scenes at 10 fps: A 0..1 s, B 1..3 s (a 4-frame transition into C), C 3..5 s; A to B is a hard cut
 SCENE = NS(scene_names=("A", "B", "C"), slots=(NS(start=0, frames=10), NS(start=10, frames=20), NS(start=30, frames=20)), joins=(NS(frames=0), NS(frames=4)))
@@ -100,6 +100,18 @@ class TestFrameTimes(unittest.TestCase):
         self.assertIsNone(scene_at(NS(), 1.0, FPS))
         self.assertEqual(label_for(12.5, "SC-3", 1), "12.5s SC-3")
         self.assertEqual(label_for(1.0, None, 1), "1.0s")
+
+
+    def test_a_flag_the_chosen_selection_would_ignore_is_refused(self):
+        """VK-106, TASK-024 (finding D-2 of EPIC-034): `--every` with `--scene` or `--join`, `--to` with `--at`, `--count` with `--at`, and two ways of picking seconds are errors with a fix; valid sets pass."""
+        bad = [((), None, None, ("A",), None, 1.0, None), ((), None, None, (), "A", 0.5, None), ((1.0,), None, 9.0, (), None, None, None),
+               ((1.0,), None, None, (), None, None, 3), ((1.0,), 0.0, 2.0, (), None, 1.0, None), ((), None, None, ("A",), "B", None, None)]
+        for args in bad:
+            with self.subTest(args=args), self.assertRaises(VidkitError) as caught:
+                check_selection(*args)
+            self.assertTrue(caught.exception.fix)
+        for args in [((1.0, 2.0), None, None, (), None, None, None), ((), 0.0, 4.0, (), None, None, 3), ((), None, None, ("A",), None, None, 5), ((), None, None, (), "A", None, None)]:
+            check_selection(*args)
 
 
 if __name__ == "__main__":

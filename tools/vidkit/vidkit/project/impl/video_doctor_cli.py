@@ -38,10 +38,20 @@ class StandardDoctorCommand(DoctorCommand):
     def __init__(self, probe_factory, project_loader, reporter) -> None:
         self._probe_factory, self._project_loader, self._reporter = probe_factory, project_loader, reporter
 
+    def _repo(self, options: DoctorOptions) -> Path | None:
+        """The repository root; outside a repository the machine is still checked (a project needs one, so `--project` without it stays an error)."""
+        try:
+            return find_repo_root(options.project or Path.cwd())
+        except VidkitError:
+            if options.project:
+                raise
+            self._reporter.info("no repository found from this folder: the Remotion files are not checked (pass --repo to check them)")
+            return None
+
     def run(self, options: DoctorOptions) -> int:
         """Print and record the rows and return the exit code."""
         try:
-            repo = options.repo or find_repo_root(options.project or Path.cwd())
+            repo = options.repo or self._repo(options)
             project = self._project_loader(repo).load(options.project) if options.project else None
             probe: EnvironmentProbe = self._probe_factory(repo)
             rows = probe.rows(project)
@@ -64,6 +74,6 @@ def run_video_doctor(args: argparse.Namespace, reporter=None) -> int:
     'run_video_doctor'
     """
     def probe(repo: Path) -> EnvironmentProbe:
-        return SystemEnvironmentProbe(repo, SubprocessToolRunner(), ProbingEncoderChooser(), JsonNichePackLoader(repo))
+        return SystemEnvironmentProbe(repo, SubprocessToolRunner(), ProbingEncoderChooser(), None if repo is None else JsonNichePackLoader(repo))
     command = StandardDoctorCommand(probe, JsonProjectLoader, reporter or ConsoleReporter())
     return command.run(DoctorOptions(project=getattr(args, "project", None), repo=getattr(args, "repo", None)))

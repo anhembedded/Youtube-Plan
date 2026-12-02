@@ -18,12 +18,12 @@ from ..models.options import FrameOptions
 from .console_reporter import ConsoleReporter
 from .frame_diff import PillowFrameDiff
 from .frame_inspector import frame_info, frame_lines
-from .frame_times import join_seconds, label_for, range_seconds, scene_at, scene_seconds
+from .frame_times import check_selection, join_seconds, label_for, range_seconds, scene_at, scene_seconds
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .render_adapters import add_acceleration_argument, add_motion_arguments, motion_settings
-from .repo_root import find_repo_root
+from .repo_root import find_repo_root, repo_or_report
 from .video_build_cli import compose_video, load_pack
 
 __all__ = ["StandardFrameCommand", "add_frame_arguments", "run_video_frame"]
@@ -173,6 +173,7 @@ class StandardFrameCommand(FrameCommand):
     def _seconds(options: FrameOptions, built) -> list[float]:
         """The seconds to draw, each inside the video; a stretch, scene or join is capped at `max_frames`, `--at` is not (its seconds are typed one by one; D-191 3.1)."""
         fps = built.scene.composition.fps
+        check_selection(options.at, options.start, options.end, options.scenes_named, options.join, options.every, options.count)
         if options.start is not None:
             if options.end is None:
                 raise VidkitError("--from needs --to", fix="add --to SECOND, and --every SECONDS or --count N")
@@ -275,11 +276,14 @@ def run_video_frame(args: argparse.Namespace, reporter: Reporter | None = None) 
         motion=motion_settings(args),
         scenes=getattr(args, "scenes", None),
     )
-    repo = opts.repo or find_repo_root(opts.folder)
+    reporter = reporter or ConsoleReporter()
+    repo = repo_or_report(opts.repo, opts.folder, reporter)
+    if repo is None:
+        return 1
     cmd = StandardFrameCommand(
         project_loader=JsonProjectLoader(repo),
         pack_loader=JsonNichePackLoader(repo),
-        reporter=reporter or ConsoleReporter(),
+        reporter=reporter,
         repo_finder=find_repo_root,
     )
     return cmd.run(opts)

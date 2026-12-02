@@ -6,7 +6,7 @@ from collections.abc import Sequence
 from vidkit.core import VidkitError
 from vidkit.scene import Scene
 
-__all__ = ["join_seconds", "label_for", "range_seconds", "scene_at", "scene_seconds"]
+__all__ = ["check_selection", "join_seconds", "label_for", "range_seconds", "scene_at", "scene_seconds"]
 
 CUT_HALF_WINDOW = 0.5  # seconds either side of a hard cut that `--join` shows (D-191 3.1)
 DEFAULT_JOIN_FRAMES = 6
@@ -22,6 +22,27 @@ def _even(first: float, last: float, n: int) -> list[float]:
     if n == 1:
         return [first]
     return [first + (last - first) * i / (n - 1) for i in range(n)]
+
+
+def check_selection(at: Sequence[float], start: float | None, end: float | None, scenes: Sequence[str], join: str | None, every: float | None, count: int | None) -> None:
+    """Refuse a flag the chosen way of picking seconds would ignore: one of `--at`, `--from/--to`, `--scene`, `--join`; `--to` only with `--from`; `--every` only with `--from`;
+    `--count` not with `--at` (the D-2 finding of EPIC-034: these were dropped without a word; TASK-024).
+
+    >>> check_selection((), 0.0, 4.0, (), None, 1.0, None)
+    >>> check_selection((), None, None, ("SC-1",), None, 2.0, None)
+    Traceback (most recent call last):
+    ...
+    vidkit.core.models.errors.VidkitError: --every only goes with --from/--to - fix: use --count N to choose how many frames of a scene or join
+    """
+    ways = [name for name, used in (("--at", bool(at)), ("--from", start is not None), ("--scene", bool(scenes)), ("--join", join is not None)) if used]
+    if len(ways) > 1:
+        raise VidkitError(f"{' and '.join(ways)} pick seconds in different ways", fix="keep one of them")
+    if end is not None and start is None:
+        raise VidkitError("--to only goes with --from", fix="add --from SECOND, or drop --to")
+    if every is not None and start is None:
+        raise VidkitError("--every only goes with --from/--to", fix="use --count N to choose how many frames of a scene or join")
+    if count is not None and at:
+        raise VidkitError("--count does not go with --at", fix="list the seconds after --at, or use --from/--to with --count")
 
 
 def range_seconds(start: float, end: float, every: float | None, count: int | None) -> list[float]:

@@ -183,6 +183,42 @@ class TestDoctorCommand(unittest.TestCase):
         self.assertEqual(code, 1 if any(r["verdict"] == "FLAG" for r in data["rows"]) else 0)
 
 
+class TestDoctorOutsideARepository(unittest.TestCase):
+    """TASK-024 (finding F-06 of the EPIC-034 review, 2026-12-01): `video-doctor` run outside a repository printed only an error and checked nothing."""
+
+    def setUp(self):
+        import os
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        here = os.getcwd()
+        os.chdir(self._tmp.name)
+        self.addCleanup(os.chdir, here)
+
+    def run_doctor(self, project=None):
+        reporter, seen = JsonReporter(), []
+        def factory(repo):
+            seen.append(repo)
+            return probe(repo)
+        with contextlib.redirect_stderr(io.StringIO()):
+            code = StandardDoctorCommand(factory, JsonProjectLoader, reporter).run(DoctorOptions(project=project))
+        return code, reporter.envelope("video-doctor", code), seen
+
+    def test_outside_a_repository_the_machine_is_checked_and_the_remotion_files_are_unknown(self):
+        """VK-111, TASK-024: no repository: all 11 rows, exit 0, `ENV-8` to `ENV-10` are `INFO` saying to pass `--repo`; the probe got no repository."""
+        code, out, seen = self.run_doctor()
+        rows = {r["id"]: r for r in out["rows"]}
+        self.assertEqual((code, len(rows), seen), (0, 11, [None]))
+        self.assertEqual({rows[f"ENV-{n}"]["verdict"] for n in (8, 9, 10)}, {"INFO"})
+        self.assertIn("--repo", rows["ENV-9"]["value"])
+        self.assertEqual(rows["ENV-4"]["verdict"], "PASS")
+
+    def test_a_project_outside_a_repository_is_still_an_error(self):
+        """VK-111, TASK-024: `--project` needs the repository of its niche pack: a reported error, no rows."""
+        code, out, _ = self.run_doctor(project=Path("somewhere"))
+        self.assertEqual((code, out["status"], out["rows"]), (1, "error", []))
+        self.assertIn("--repo", out["error"]["fix"])
+
+
 class TestMotionDepsInVideoCheck(unittest.TestCase):
     def _check(self, tmp: Path, scenes: dict | str, missing: list[str]):
         folder = make(tmp)

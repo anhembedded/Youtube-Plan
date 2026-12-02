@@ -1,0 +1,98 @@
+# TASK-024 — `vidkit` không treo, không đổ traceback, không bỏ cờ thừa; ước lượng `sample` dùng được
+
+**Status:** 🟡 In progress
+**Task type:** Execution
+**Reasoning demand:** Medium — năm sửa nhỏ đã rõ chỗ, một số đo phải lấy lại.
+**Readiness:** Ready — các phát hiện có chỗ và cách tái hiện trong biên bản rà EPIC-034K; cách làm khóa ở §4.1 và [D-194](../../Docs/Decisions/D-194_vidkit-render-workers-spawn.md).
+**Priority:** P2
+**Board:** `vidkit` chạy song song bằng `spawn`, lỗi ngoài repo có thông báo, cờ thừa là lỗi, ước lượng `sample` có khung khởi động
+**Source:** Owner, chat 2026-12-02: *"mở task nhóm 1 và 2 rồi làm luôn đi"* (làm nhóm 1, sửa chỗ dễ vỡ, và nhóm 2, ước lượng `sample`, trong danh sách nâng cấp trợ lý đề xuất sau EPIC-034).
+**Risk:** 🟡 — đổi cách khởi động tiến trình vẽ khung chạm mọi lần dựng song song.
+**Size:** M — sáu tệp mã, bảy tệp test, tài liệu.
+**Gate:** De-risk
+**Depends on:** [EPIC-034](../epics/EPIC-034_vidkit-fast-inspection/README.md) (đã đóng); biên bản [EPIC-034K](../epics/EPIC-034_vidkit-fast-inspection/completed/EPIC-034K_review-c-to-j.md)
+
+---
+
+## 1. Context and problem
+
+### 1.1 Context
+Sau EPIC-034 còn bốn chỗ dễ vỡ đã tái hiện được và một số đo kém, ghi ở biên bản rà EPIC-034K và Notes của EPIC-034I.
+
+### 1.2 Core problems
+| ID | Problem statement | Root cause / Failure mode | Affects |
+| :--- | :--- | :--- | :--- |
+| PRB-1 | Bộ test và lệnh dựng treo mãi trên Linux khi có OpenCV | Tiến trình vẽ khung tạo bằng `fork` từ tiến trình đã dùng luồng OpenCV; vá tạm bằng `cv2.setNumThreads(1)` (F-02) và biến môi trường | `VK-32`, `VK-112` |
+| PRB-2 | `video-sound`, `video-frame` ngoài repo đổ traceback (F-05) | Tìm gốc repo nằm ngoài khối bắt lỗi | `VK-110`, `VK-106` |
+| PRB-3 | `video-doctor` ngoài repo không kiểm gì (F-06, C-3) | Không có repo thì dừng trước mọi hàng | `VK-111` |
+| PRB-4 | Cờ thừa của `video-frame` bị bỏ qua không báo (D-2) | Không kiểm tổ hợp cờ | `VK-106` |
+| PRB-5 | Ước lượng `sample` lệch +54% đến +743% | Nghi khung mẫu đầu vẽ lạnh (nạp, co ảnh lần đầu) | `VK-112` |
+
+### 1.3 Required inputs
+| Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
+| :--- | :--- | :--- | :--- |
+| `Tasks/epics/EPIC-034_vidkit-fast-inspection/completed/EPIC-034K_review-c-to-j.md` | F-02, F-05, F-06; README §4a D-2, C-3 | Authoritative | `2e76f061` |
+| `Tasks/epics/EPIC-034_vidkit-fast-inspection/completed/EPIC-034I_run-time-estimate.md` | Notes, bảng sai số | Authoritative | `2e76f061` |
+| `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `2e76f061` |
+| `tools/vidkit/vidkit/render/impl/parallel_scene_renderer.py`, `tools/vidkit/vidkit/project/impl/{standard_run_estimator,video_doctor_cli,environment_probe,video_sound_cli,video_frame_cli,frame_times,repo_root}.py` | toàn tệp | Reference | `2e76f061` |
+
+### 1.4 Scope
+- **In-scope:** sáu tệp mã ở §1.3; test ở bốn mức; `tools/vidkit/docs/USAGE.md`, `tools/vidkit/docs/modules/render.md`, `tools/vidkit/docs/modules/project.md`; D-194.
+- **Out-of-scope:** các lỗi nhỏ khác của EPIC-034 (F-08, F-09, F-10, F-12, F-13; README §4a trừ D-2, C-3); tốc độ `video-sound`; F-1 và mức `ENV-3` (owner giữ nguyên, D-193).
+- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng trong `contracts/`, cài đặt trong `impl/`; không thêm gói bên thứ ba; khung `--json` chỉ thêm khóa; ảnh vàng không đổi; khung vẽ song song giống từng byte bản tuần tự.
+
+## 2. Evaluation criteria
+| ID | Criterion | Target & Measurement | Addresses |
+| :--- | :--- | :--- | :--- |
+| CR-1 | Không treo | Bốn mức test chạy hết **không** đặt `OPENCV_FOR_THREADS_NUM` | PRB-1 |
+| CR-2 | Lỗi có thông báo | Ngoài repo: `ERROR` kèm `fix`, thoát 1, không traceback; `video-doctor` in đủ 11 hàng | PRB-2, PRB-3 |
+| CR-3 | Ước lượng `sample` dùng được | e.g. lệch dưới 50% trên hai dự án thật (đích của task này, không phải số đo) | PRB-5 |
+
+## 3. Acceptance criteria
+- [ ] 1. Tiến trình vẽ khung khởi động bằng `spawn`; bỏ `cv2.setNumThreads(1)`; test hồi quy; bốn mức test sạch không cần biến môi trường (CR-1).
+- [ ] 2. `video-sound`, `video-frame` ngoài repo báo lỗi kèm `--repo`; `video-doctor` ngoài repo in 11 hàng, `ENV-8` đến `ENV-10` là `INFO`; `--project` ngoài repo vẫn là lỗi (CR-2).
+- [ ] 3. Cờ thừa của `video-frame` là lỗi kèm cách sửa; tổ hợp hợp lệ vẫn chạy.
+- [ ] 4. Ước lượng `sample` vẽ một khung khởi động không tính giờ; bảng sai số mới trên hai dự án thật trong Notes (CR-3).
+- [ ] 5. USAGE, `modules/render.md`, `modules/project.md` khớp mã cùng commit.
+
+## 4. Approach
+
+### 4.1 Selected solution
+- **Locked option / approach:** `spawn` cho mọi hệ điều hành ([D-194](../../Docs/Decisions/D-194_vidkit-render-workers-spawn.md)); hàm `repo_or_report` báo lỗi thay traceback; `video-doctor` không repo thì kiểm máy, tệp Remotion là `INFO` "unknown"; `check_selection` từ chối tổ hợp cờ; một khung khởi động không tính giờ trước ba khung đo.
+- **Rationale:** sửa đúng cơ chế đã tái hiện, không thêm tính năng; `spawn` là đường đã chạy trên Windows của owner.
+- **Decision / authority reference:** D-194; biên bản EPIC-034K; owner 2026-12-02.
+
+### 4.2 Execution plan
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | `parallel_scene_renderer.py`, `standard_run_estimator.py` | `spawn`; bỏ vá OpenCV; khung khởi động | Không treo; ước lượng mới |
+| 2 | `repo_root.py`, `video_sound_cli.py`, `video_frame_cli.py`, `video_doctor_cli.py`, `environment_probe.py`, `frame_times.py` | Báo lỗi ngoài repo; doctor không repo; kiểm tổ hợp cờ | CR-2 |
+| 3 | Test | Hồi quy `spawn`; module ngoài repo; unit tổ hợp cờ; doctor không repo | Ca của §3 |
+| 4 | Dự án thật | `VP-011_en` (`preview`, `sample`), `VP-021_en` (`preview`): ước lượng `sample` rồi dựng thật | Bảng sai số |
+| 5 | Tài liệu | USAGE, `modules/render.md`, `modules/project.md` | Khớp mã |
+| 6 | Toàn bộ | `cd tools/vidkit && python run_tests.py` không biến môi trường; `python3 .github/scripts/check_docs.py` | Bốn mức đạt |
+
+### 4.3 Conditional handling and stop conditions
+- **Conditional handling:** tệp vượt 400 dòng thì tách theo việc; một test cũ chỉ đổi chỗ nối dây (thêm tham số cho bản giả) thì sửa và ghi ở Notes.
+- **Stop conditions:** khung song song khác bản tuần tự; ảnh vàng đổi; `spawn` làm một lần dựng chậm hơn 20%.
+
+## 5. Output
+| File or place | Change |
+| :--- | :--- |
+| Các tệp ở §1.4 In-scope | Mã, test, tài liệu |
+
+## 6. Verification
+| AC | Check method | Expected result | Evidence | Actual result |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | `cd tools/vidkit && python run_tests.py` (không `OPENCV_FOR_THREADS_NUM`) | Bốn mức đạt | Not done | Not done |
+| 2 | `tests/module/project/test_commands_outside_a_repository.py`, `TestDoctorOutsideARepository` | Đạt | Not done | Not done |
+| 3 | `tests/unit/project/test_frame_times.py` | Đạt | Not done | Not done |
+| 4 | Bảng sai số trong Notes | `sample` lệch dưới 50% | Not done | Not done |
+| 5 | Đọc diff | Khớp | Not done | Not done |
+
+- **Independent review:** cần (mã `vidkit`, D-070): một phiên mới chỉ đọc, trước khi đóng.
+
+## Resume
+- **Last verified (2026-12-02):** mã và test của bước 1 đến 3 viết xong; các test mới đạt; mức module chạy hết không biến môi trường (trước khi viết test mới).
+- **Chưa xong:** bảng sai số (bước 4, đang đo); bốn mức đầy đủ; rà độc lập.
+- **Next action:** ghi bảng sai số, chạy bốn mức, rà độc lập, đóng.

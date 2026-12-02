@@ -16,7 +16,7 @@ from .console_reporter import ConsoleReporter
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
-from .repo_root import find_repo_root
+from .repo_root import find_repo_root, repo_or_report
 from .subprocess_tool_runner import SubprocessToolRunner
 from .scene_file_reader import SceneFileReader
 from .scene_sound_report import DEFAULT_UNDER_MARGIN_DB, classify, cue_row, measure_scenes, sound_findings, table_lines
@@ -105,6 +105,9 @@ def run_video_sound(args: argparse.Namespace, reporter=None) -> int:
     'run_video_sound'
     """
     options = SoundOptions(args.folder, getattr(args, "scenes", None), getattr(args, "repo", None), getattr(args, "under_margin", None))
-    repo = options.repo or find_repo_root(options.folder)
-    command = StandardSoundCommand(JsonProjectLoader(repo), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegSoundMixer(), reporter or ConsoleReporter(), find_repo_root, SubprocessToolRunner())
+    reporter = reporter or ConsoleReporter()
+    repo = repo_or_report(options.repo, options.folder, reporter)
+    if repo is None:
+        return 1
+    command = StandardSoundCommand(JsonProjectLoader(repo), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegSoundMixer(), reporter, find_repo_root, SubprocessToolRunner())
     return command.run(options)

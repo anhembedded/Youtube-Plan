@@ -58,11 +58,12 @@ class TestRunEstimate(unittest.TestCase):
         self.assertAlmostEqual(found.seconds, 43.0)
 
     def test_vk112_sample_draws_three_free_frames_and_leaves_unknown_phases_null(self):
-        """VK-112: with no history, three frames are drawn here (0.5 s each on the fake stopwatch); `render and encode` = mean x frames / workers; motion render and audio mix are `None`."""
+        """VK-112: with no history, one warm-up frame and then three timed frames are drawn here (0.5 s each on the fake stopwatch; TASK-024); `render and encode` = mean x frames / workers;
+        motion render and audio mix are `None`."""
         watch = FakeStopwatch()
         renderer = _Renderer(watch)
         found = StandardRunEstimator(watch).estimate(SimpleNamespace(scene=_Scene(30)), None, renderer, "sample", "libx264", 2, {"scene build": 1.0, "lint": 0.25}, _History(None))
-        self.assertEqual(len(renderer.drawn), 3)
+        self.assertEqual((len(renderer.drawn), renderer.drawn[0]), (4, renderer.drawn[1]))
         self.assertEqual((found.method, dict(found.parts)), ("sample", {"scene build": 1.0, "lint": 0.25, "motion render": None, "audio mix": None, "render and encode": 7.5}))
         self.assertAlmostEqual(found.seconds, 8.75)
 

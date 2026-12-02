@@ -25,18 +25,9 @@ def size_text(composition: Composition) -> str:
     return f"{composition.width}x{composition.height}"
 
 
-def _one_thread_for_pictures() -> None:
-    """OpenCV, when installed, works on one thread here, as each render process does: a process that has used OpenCV threads and then forks leaves its children stuck, and the frame workers fork after this estimate."""
-    try:
-        import cv2
-    except ImportError:
-        return
-    cv2.setNumThreads(1)
-
-
 class StandardRunEstimator(RunEstimator):
     """`history`: each phase of the latest build with the same quality, encoder and size, times the ratio of frames; `render and encode` also times the ratio of processes. `sample`: `samples` frames
-    that no motion layer covers, spread over the video and drawn one by one in this process.
+    that no motion layer covers, spread over the video and drawn one by one in this process after one warm-up frame that is not timed.
 
     >>> from vidkit.render import MonotonicStopwatch
     >>> StandardRunEstimator(MonotonicStopwatch()).estimate.__name__
@@ -86,9 +77,9 @@ class StandardRunEstimator(RunEstimator):
     def _mean_frame_seconds(self, scene, ctx: Ctx, renderer: SceneRenderer, free: list[int]) -> float | None:
         if not free:
             return None
-        _one_thread_for_pictures()
         count = min(self._samples, len(free))
         picks = [free[int((k + 0.5) * len(free) / count)] for k in range(count)]
+        renderer.frame(scene, picks[0], ctx)              # warm-up, not timed: the first frame loads and scales the pictures that a real build keeps in memory
         total = 0.0
         for i in picks:
             started = self._watch.seconds()
