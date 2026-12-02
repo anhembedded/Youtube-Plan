@@ -1,6 +1,6 @@
 # EPIC-036 — `vidkit` có đủ khả năng của một app dựng kiểu After Effects: lớp cha, bám chuyển động, lớp điều chỉnh, hiệu ứng, ghép màu chất lượng cao
 
-- **Status:** 🔵 Planned · 0/17 task; kế tiếp EPIC-036A (thiết kế 13 khả năng).
+- **Status:** 🟡 17/17 task xong; dò lại thiết kế tìm ba lỗi chung, chờ owner chọn cách sửa ([D-200](../../../Docs/Decisions/D-200_vidkit-epic-036-design-recheck.md)).
 - **Origin:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* ([SRC-542](../../../Docs/README.md#7-source-register)), sau khi nói rõ chỉ muốn tính năng của app dựng kiểu After Effects, không lấn sang việc của kênh (ảnh bìa, giữ chân, cắt Short không thuộc epic này).
 - **North star:** [D-196](../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) (năm nguyên tắc AI-first, module `intent`; mục §10 quy tắc mã owner đã duyệt), [D-197](../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (14 khả năng của EPIC-035), [D-076](../../../Docs/Decisions/D-076_vidkit-no-hard-assumptions.md); kiến trúc `tools/vidkit/docs/SAD.md`.
 - **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi (SRC-542) · Discover: bỏ, dữ kiện là mã hiện có, soát 2026-12-02 ở §2 · De-risk: trong EPIC-036A (đo banding ở cảnh tối, thử bám chuyển động bằng OpenCV, đo chi phí dựng của particle, puppet warp, DOF trước khi khóa) · Decisions: một bản ghi thiết kế do EPIC-036A viết.
@@ -67,4 +67,5 @@ Thứ tự chạy của C đến O do A chốt ([D-199](../../../Docs/Decisions/
 Việc của kênh: ảnh bìa, đọc số giữ chân, cắt Short từ video dài, sổ nguồn bản quyền (chờ đề xuất riêng nếu owner muốn). Rotoscoping bằng mô hình AI, ước độ sâu bằng mô hình (cần gói mới, owner duyệt). Giao diện kéo thả.
 
 ## Notes (newest first)
+- **2026-12-02** — Dò lại thiết kế cả epic ([D-200](../../../Docs/Decisions/D-200_vidkit-epic-036-design-recheck.md)): một nhãn có `scale` tốn 60 ms mỗi khung 1080p (đích `react` dưới +2%), phóng và xoay lấy tâm khung thay vì tâm lớp, bộ lọc làm mất alpha, lớp đọc phần bên dưới không bọc được. Đề xuất OPT-B, sáu task R đến W, chờ owner.
 - **2026-12-02** — Lập epic. Soát mã sau EPIC-035: không có lớp cha, bám chuyển động, adjustment layer, easing bezier, particle dùng chung, warp ngoài affine, time remap, trim path ngoài bản đồ, camera 3D, DOF, chuyển động theo âm thanh, ghép 16 bit, xuất có alpha.

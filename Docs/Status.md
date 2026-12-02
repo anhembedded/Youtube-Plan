@@ -7,6 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| `vidkit` EPIC-036: chọn cách sửa thiết kế ([D-200](Decisions/D-200_vidkit-epic-036-design-recheck.md) §5) và quyết các lệch còn lại (§6) | OPT-A vá triệu chứng, OPT-B một biến đổi mỗi lớp và lớp nhóm, OPT-C bộ ghép NumPy | OPT-B, sáu task R đến W | 2026-12-02 |
 | AMN-14 Pilot 01: duyệt HG-1 cho [Blueprint v0.6](Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) đã rà TASK-023 | Duyệt, yêu cầu sửa | Trình v0.6; D-192 chỉ duyệt triết lý | 2026-11-30 |
 | AMN-13: nghe thử kịch bản S1 (PB-19); tải các tài liệu Mỹ để chốt F-nn Chờ; xem trường "Use Restriction(s)" của ảnh NARA trên catalog; duyệt từng tư liệu bên thứ ba | Làm theo danh sách trong [sổ nguồn](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md) | Làm cả ba; không có thì kịch bản không phát hành | 2026-11-14 |
 | AMN-8 video cuộn Nam tuần ([Sound-Design](Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md)): kịch bản Việt 1.3 đã KHÓA ngày 2026-11-17 (32 cảnh, owner: "khoá đi"); việc tiếp theo là nghiên cứu hình, storyboard và thiết kế âm thanh (bản cũ lỗi thời), owner đọc to khi có thời gian; chọn take bằng tai cho `SFX-34` đến `SFX-47` (đã có file, dùng lại nếu hợp); nghe thử nhạc nền đã chọn (D-117, Q-029 đã đóng); đọc to bản Short [S3](Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/S3_short_script_vi.md); gạch những câu chưa có nguồn ở §11.2 nếu không muốn giữ | Làm cả ba theo thứ tự đọc, tạo tiếng, chọn nhạc | Đọc to trước; tạo tiếng sau khi duyệt lời; nhạc đề nghị M1 | 2026-11-15 |
@@ -18,7 +19,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (EPIC-023B))
-- Việc chờ owner: 7 (§1).
+- Việc chờ owner: 8 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -131,4 +132,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-033](../Tasks/epics/EPIC-033_vidkit-per-beat-build/README.md) | Mỗi beat một thư mục có `preview.png`; sửa beat nào thì lần dựng sau chỉ vẽ lại beat đó | ✅ Done (2026-11-29; A, B xong; C đến H hủy) | Xong; đệm khung theo beat chỉ làm tiếp nếu owner muốn một thiết kế khác |
 | [EPIC-034](../Tasks/epics/EPIC-034_vidkit-fast-inspection/README.md) | Kiểm video nhanh bằng dữ liệu và tờ ghép: đọc khung, lint bố cục, dải khung, so trước sau, âm thanh dạng chữ, kiểm môi trường, ước lượng thời gian | ✅ Done (2026-12-02; 11/11, A đến K) | Xong: bảy tính năng, rà độc lập hai vòng đạt, bốn mức test sạch; còn lỗi nhỏ ghi ở [README epic §4a](../Tasks/epics/EPIC-034_vidkit-fast-inspection/README.md), không chặn |
 | [EPIC-035](../Tasks/epics/EPIC-035_vidkit-ai-first-engine/README.md) | `vidkit` thành engine AI-first: một triết lý chung cho mọi module, module `intent` dịch ý định thành lớp, và 14 khả năng còn thiếu so với app dựng (keyframe mọi lớp, màu, motion blur, 2.5D, âm thanh động, hai định dạng…) | ✅ Done (2026-12-02, 21/21) | Hoàn tất `VK-113..127` (`D-196`, `D-197`), `VP-021_en` `651 → 90,6` dòng/phút (`-86,1%`) |
-| [EPIC-036](../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md) | `vidkit` có đủ khả năng của app dựng kiểu After Effects: lớp cha, bám chuyển động, adjustment layer, easing, hiệu ứng ánh sáng, particle, puppet warp, time remap, trim path, camera 3D, chuyển động theo âm thanh, ghép 16 bit, xuất alpha | 🟡 In progress (17/17) | Kế tiếp EPIC-036A: thiết kế 13 khả năng và đo trước |
+| [EPIC-036](../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md) | `vidkit` có đủ khả năng của app dựng kiểu After Effects: lớp cha, bám chuyển động, adjustment layer, easing, hiệu ứng ánh sáng, particle, puppet warp, time remap, trim path, camera 3D, chuyển động theo âm thanh, ghép 16 bit, xuất alpha | 🟡 In progress (17/17) | Dò lại thiết kế ([D-200](Decisions/D-200_vidkit-epic-036-design-recheck.md)): chờ owner chọn OPT-A, B hoặc C |
