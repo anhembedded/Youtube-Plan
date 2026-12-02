@@ -504,6 +504,13 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `tint_amount` | `number` | — | Mức phủ màu từ 0 đến 1. |
 | `strength` | `number` | — | Mức áp chung từ 0 đến 1 (1 = đủ). |
 
+## Hiệu ứng `effect`
+
+| Khóa | Kiểu | Mặc định | Mô tả |
+|---|---|---|---|
+| `effects` | `list` | — | Hiệu ứng ánh sáng theo thứ tự: tên (`glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`) hoặc `{name, ...số}`. |
+| `strength` | `number` | — | Mức trộn kết quả với ảnh gốc từ 0 đến 1 (1 = đủ). |
+
 ## Hiệu ứng `null`
 
 | Khóa | Kiểu | Mặc định | Mô tả |

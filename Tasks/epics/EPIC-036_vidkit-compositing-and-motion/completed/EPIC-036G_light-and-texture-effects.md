@@ -1,6 +1,6 @@
 # EPIC-036G — Bộ hiệu ứng ánh sáng và chất liệu dùng chung
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -44,9 +44,9 @@ Glow, chớp sáng chỉ nằm trong vài FX riêng (bản đồ, chớp pháo).
 | CR-2 | Chi phí | Glow dựng ở nửa độ phân giải; grain từ bảng nhiễu sinh sẵn theo hạt giống. Đích: dưới +15% mỗi hiệu ứng khi bật, 0% khi tắt. | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: một ảnh tư liệu có glow và light leak, chữ phía trên đọc được (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: một ảnh tư liệu có glow và light leak, chữ phía trên đọc được (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@ Glow, chớp sáng chỉ nằm trong vài FX riêng (bản đồ, chớp pháo).
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-132` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.5 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-132` | Bốn mức test đạt (check_docs chạy unit, module, integration, regression); test mang tên VK-132 ở unit, integration; ảnh vàng FX-17 không đổi sau khi tách grain và vignette sang `surface_texture.py` | Pass |
+| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.5 | Kết quả ở AC 1; đo chi phí so với đích | `video-frame --info --json`: `detail` ghi `effects: vignette amount=0.4 ; glow radius=10 …`. Chi phí đo trên khung ngẫu nhiên 1080x1920 trên máy thử: glow ≈28 ms, grain ≈12, vignette ≈6, light-sweep ≈13, chromatic ≈7 (so với 116 ms của EPIC-036A, chỉ mang tính chỉ báo) | Pass (glow vượt đích 15%) |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi (regression sạch); lớp `effect` mặc định không có nên không đổi gì khi không dùng | Pass |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+- **2026-12-02** — Làm xong 5 hiệu ứng ở lớp `fx: effect` (không phải `fx: [...]`, vì `fx` đã là khóa loại lớp). Lệch so với D-199 §3.5: (1) không đăng ký thành `FX-nn` mới trong `fx/README.md` (lớp `effect` đứng như `adjust` và `null`); (2) mặc định theo ngách (`pack`) chưa nối, số mặc định nằm ở bảng của `StandardLightEffects` và ghi rõ nguồn; (3) glow ≈28 ms/khung (≈24% so với 116 ms), vượt đích 15%, nên để mặc định tắt và dựng ở 1/16 điểm ảnh. Grain và vignette đã tách khỏi FX-17 vào `surface_texture.py`, FX-17 gọi lại, ảnh vàng không đổi.

@@ -2,19 +2,18 @@
 from __future__ import annotations
 
 from collections import OrderedDict
-import random
 
-from PIL import Image, ImageChops, ImageDraw
+from PIL import Image, ImageDraw
 
 from vidkit.core import Affine, Canvas, Crop, Ctx, FootageClip, ImagePatch, ImageSampler, Picture, Rect, Span, VidkitError
 from vidkit.scene import LayerKind
 
 from ..contracts.overlay import Overlay
+from .surface_texture import apply_grain, grain_tile, vignette_mask
 
 __all__ = ["FootageLayer"]
 
 FITS = ("cover", "contain")
-TILE = 256                        # side of the grain tile in pixels
 
 
 class FootageLayer(Overlay):
@@ -46,14 +45,8 @@ class FootageLayer(Overlay):
         self._clip, self._sampler, self._source, self._span, self._speed, self._fit = clip, sampler, source, Span.from_value(span), speed, fit
         self._focus, self._push, self._grain, self._vignette, self._fade = focus, push, grain, vignette, fade
         self._rect, self._border, self._transparent = rect, border, bool(transparent)
-        self._tile = self._grain_tile(grain, seed) if grain > 0 else None
+        self._tile = grain_tile(grain, seed) if grain > 0 else None
         self._vignette_cache: OrderedDict = OrderedDict()
-
-    @staticmethod
-    def _grain_tile(grain: float, seed: int) -> Image.Image:
-        """A square of grey noise around mid grey, drawn from `seed` alone."""
-        rng, sigma = random.Random(seed), grain * 64.0
-        return Image.frombytes("L", (TILE, TILE), bytes(min(255, max(0, round(rng.gauss(128, sigma)))) for _ in range(TILE * TILE)))
 
     @property
     def moving(self) -> bool:
@@ -100,20 +93,14 @@ class FootageLayer(Overlay):
 
     def _shade(self, image: Image.Image, n: int) -> Image.Image:
         if self._tile is not None:
-            noise = Image.new("L", image.size, 128)
-            ox, oy = (n * 97) % TILE, (n * 61) % TILE
-            for y in range(-oy, image.size[1], TILE):
-                for x in range(-ox, image.size[0], TILE):
-                    noise.paste(self._tile, (x, y))
-            image = ImageChops.add(image, Image.merge("RGB", (noise, noise, noise)), 1.0, -128)
+            image = apply_grain(image, self._tile, n)
         if self._vignette > 0:
             hit = self._vignette_cache.get(image.size)
             if hit is not None:
                 self._vignette_cache.move_to_end(image.size)
                 mask, black = hit
             else:
-                ramp = Image.radial_gradient("L").resize(image.size, Image.BILINEAR)
-                mask = ramp.point(lambda v: round(self._vignette * max(0, v - 96) * 255 / 159))
+                mask = vignette_mask(image.size, self._vignette)
                 black = Image.new("RGB", image.size, (0, 0, 0))
                 self._vignette_cache[image.size] = (mask, black)
                 while len(self._vignette_cache) > 2:

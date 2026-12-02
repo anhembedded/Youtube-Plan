@@ -22,6 +22,7 @@ from .factory_helpers import box_of, highlight_mark, lookup, need, span_of, subj
 from .motion_bridge import open_motion_clip
 from .null_factory import NullFactory
 from .adjust_factory import AdjustFactory
+from .effect_factory import EffectFactory
 from .scene_file_reader import parse_layer_spec
 
 __all__ = ["ArtilleryFlashFactory", "BracketFactory", "CardFactory", "DatelineFactory", "DocumentHighlightFactory", "EndCardFactory", "FootageFactory", "GridFactory", "JourneyFactory", "LoupeFactory", "MiniMapFactory", "ObjectCaptionFactory", "PanFactory", "PushFactory", "SpotlightFactory", "SplitFactory", "SourceTagFactory", "TimelineFactory", "TrackFactory", "standard_layer_registry"]
@@ -389,6 +390,7 @@ def standard_layer_registry(theme: Theme | None = None, map_source: MapSource | 
     card_style = LabelCardStyle() if style_name == "label" else PanelCardStyle()
     registry.register("null", NullFactory)
     registry.register("adjust", AdjustFactory)
+    registry.register("effect", EffectFactory)
     registry.register("FX-19", lambda s=card_style: SourceTagFactory(style=s))
     registry.register("FX-20", lambda s=card_style: DatelineFactory(style=s))
     for fx_id, card in CARDS:

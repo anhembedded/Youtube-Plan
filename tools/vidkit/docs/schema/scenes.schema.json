@@ -5982,6 +5982,62 @@
                       "if": {
                         "properties": {
                           "fx": {
+                            "const": "effect"
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "effects": {
+                            "anyOf": [
+                              {
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Hiệu ứng ánh sáng theo thứ tự: tên (`glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`) hoặc `{name, ...số}`."
+                          },
+                          "strength": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Mức trộn kết quả với ảnh gốc từ 0 đến 1 (1 = đủ)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
                             "const": "null"
                           }
                         },
@@ -6090,6 +6146,7 @@
                         "FX-28",
                         "FX-29",
                         "adjust",
+                        "effect",
                         "null"
                       ]
                     },

@@ -138,6 +138,10 @@ FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("tint_amount", "number", "Mức phủ màu từ 0 đến 1.", converted=True),
         KeySpec("strength", "number", "Mức áp chung từ 0 đến 1 (1 = đủ).", converted=True),
     )),
+    ("effect", (
+        KeySpec("effects", "list", "Hiệu ứng ánh sáng theo thứ tự: tên (`glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`) hoặc `{name, ...số}`."),
+        KeySpec("strength", "number", "Mức trộn kết quả với ảnh gốc từ 0 đến 1 (1 = đủ).", converted=True),
+    )),
 )
 
 FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH + FX_KEYS_MOTION

@@ -9,7 +9,7 @@
 **Size:** M — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036G](EPIC-036G_light-and-texture-effects.md) (chuỗi một lối, D-199 §2.1)
+**Depends on:** [EPIC-036G](../completed/EPIC-036G_light-and-texture-effects.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 
