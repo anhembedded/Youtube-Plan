@@ -6027,8 +6027,48 @@
             ],
             "description": "Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`)."
           },
+          "blur_max": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12)."
+          },
           "comment": {
             "description": "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."
+          },
+          "depth": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "Độ sâu của lớp so với điểm lấy nét; lớp càng xa `focus_depth` càng mờ (VK-138)."
           },
           "emphasis": {
             "description": "Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`."
@@ -6072,6 +6112,26 @@
               }
             ],
             "description": "Kiểu ra có tên cho lớp (`fade`, `sink`)."
+          },
+          "focus_depth": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ."
           },
           "fx": {
             "description": "Mã hiệu ứng hình ảnh.",
@@ -6258,6 +6318,26 @@
               }
             ],
             "description": "Khoảng thời gian hiện `[bắt_đầu, kết_thúc]`."
+          },
+          "tilt_deg": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60)."
           }
         },
         "required": [

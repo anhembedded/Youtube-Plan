@@ -194,7 +194,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-135 | Bám chuyển động `video-track` ghi `track.json`, dựng không cần OpenCV | D-199 §3.8 | Test: sai số dưới đích trên đường biết trước; cờ mất dấu; dựng không import OpenCV | M4 · S |
 | VK-136 | Puppet và mesh warp cho ảnh tĩnh theo ghim | D-199 §3.9 | Test: ghim cố định đứng yên; không có lỗ trong ảnh (VK-05) | M4 · B |
 | VK-137 | Ghép màu độ chính xác cao (16 bit) và lint banding; phạm vi chốt ở Q-048 | D-199 §3.10 | Test: cùng hạt giống cùng ảnh; lint bắt gradient có bậc dài | M4 · S |
-| VK-138 | Camera 3D và độ sâu trường ảnh (`depth`, `focus`) | D-199 §3.11 | Test: lớp ở tiêu cự không mờ; lớp tĩnh chỉ mờ một lần | M4 · S |
+| VK-138 | Camera 3D và độ sâu trường ảnh (`depth`, `focus`) | D-199 §3.11 | Test: lớp ở tiêu cự không mờ; lớp tĩnh chỉ mờ một lần | M4 · B |
 | VK-139 | Chuyển động theo âm thanh (`react`) qua đường bao âm lượng | D-199 §3.12 | Test: đường bao khớp tín hiệu; im lặng thì đứng yên | M4 · S |
 | VK-140 | Xuất có alpha (`--alpha`) và proxy (`--proxy`) | D-199 §3.13 | Test: tệp có kênh alpha; chuỗi PNG đúng số khung; proxy nhỏ hơn nguồn | M4 · S |
 

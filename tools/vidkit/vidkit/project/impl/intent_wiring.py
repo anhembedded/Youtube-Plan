@@ -10,6 +10,7 @@ from vidkit.intent import (
     expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry, resolve_named_transition,
 )
 from vidkit.core import StandardEasingResolver
+from vidkit.fx import DepthLayer
 from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
 
 from ..models.scene_model import BaseLayerSpec, Diagnostic
@@ -130,6 +131,15 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
     return out, reports
 
 
+def _depth_layer(layer: Layer, extra: dict) -> Layer:
+    """Wrap `layer` in a `DepthLayer` when it has `depth` or `tilt_deg` (VK-138); the blur is `blur_max` times how far `depth` is from `focus_depth`, capped at 1."""
+    if "depth" not in extra and "tilt_deg" not in extra:
+        return layer
+    depth, focus = float(extra.get("depth", 0.0)), float(extra.get("focus_depth", 0.0))
+    blur = float(extra.get("blur_max", 12.0)) * min(1.0, abs(depth - focus))
+    return DepthLayer(layer, blur, float(extra.get("tilt_deg", 0.0)), depth, focus)
+
+
 def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: ParentRegistry | None = None, pointer: str = "") -> Layer:
     """Wrap `layer` with `MaskedLayer`, `AnimatedLayer` and parenting when AI-first keys are present (`VK-114`, `VK-115`, `VK-128`)."""
     extra = getattr(spec, "extra", {}) or {}
@@ -157,7 +167,7 @@ def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: Paren
         else:
             keys, eases = named_motion_keys(enter=enter, exit_name=exit_n, emphasis=emph, span=layer.span), None
         layer = AnimatedLayer(layer, KeyframeLayerMotion(keys, eases))
-    return _parent_layer(layer, extra, parents, pointer)
+    return _parent_layer(_depth_layer(layer, extra), extra, parents, pointer)
 
 
 def _parent_layer(layer: Layer, extra: dict, parents: ParentRegistry | None, pointer: str) -> Layer:

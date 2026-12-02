@@ -43,7 +43,7 @@
 | [EPIC-036C](completed/EPIC-036C_parenting-and-null.md) | Lớp cha và null object (`Execution` · Reasoning: `High`) | B | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036D](completed/EPIC-036D_adjustment-layer.md) | Adjustment layer (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036K](completed/EPIC-036K_puppet-and-mesh-warp.md) | Puppet và mesh warp cho ảnh tĩnh (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
-| [EPIC-036M](incomplete/EPIC-036M_camera-3d-and-depth-of-field.md) | Camera 3D, độ sâu trường ảnh (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
+| [EPIC-036M](completed/EPIC-036M_camera-3d-and-depth-of-field.md) | Camera 3D, độ sâu trường ảnh (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036G](completed/EPIC-036G_light-and-texture-effects.md) | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036H](completed/EPIC-036H_particles.md) | Particle có hạt giống cố định (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | ✅ Done (2026-12-02) |
 | [EPIC-036E](completed/EPIC-036E_easing-curves.md) | Đường cong easing tùy ý có tên (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |

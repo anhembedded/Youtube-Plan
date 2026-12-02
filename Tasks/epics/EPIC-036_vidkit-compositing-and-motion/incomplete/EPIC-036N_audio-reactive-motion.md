@@ -9,7 +9,7 @@
 **Size:** M — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036M](EPIC-036M_camera-3d-and-depth-of-field.md) (chuỗi một lối, D-199 §2.1)
+**Depends on:** [EPIC-036M](../completed/EPIC-036M_camera-3d-and-depth-of-field.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 

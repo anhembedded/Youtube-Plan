@@ -122,6 +122,10 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `id` | `string` | — | Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần. |
 | `parent` | `string` | — | Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha. |
 | `parent_offset` | `any` | — | Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha. |
+| `depth` | `number` | — | Độ sâu của lớp so với điểm lấy nét; lớp càng xa `focus_depth` càng mờ (VK-138). |
+| `focus_depth` | `number` | — | Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ. |
+| `blur_max` | `number` | — | Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12). |
+| `tilt_deg` | `number` | — | Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60). |
 | `mask` | `object` | — | Mặt nạ theo chủ thể `{"subject": ..., "feather": ...}` hoặc hộp `box`. |
 | `blend` | `string` | — | Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
