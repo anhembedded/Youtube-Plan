@@ -27,7 +27,7 @@ def _layer_infos(item, t: float, ctx: Ctx, size: tuple[int, int], origins: Mappi
     layer, local = item.layer, t - item.origin
     fx = getattr(layer, "fx_id", None) or type(layer).__name__
     pointer = _pointer(origins, layer)
-    out = [LayerInfo(fx, str(getattr(layer.kind, "value", layer.kind)), layer.text, _box(layer.bounds(local, ctx, size)), pointer)]
+    out = [LayerInfo(fx, str(getattr(layer.kind, "value", layer.kind)), layer.text, _box(layer.bounds(local, ctx, size)), pointer, layer.transform_at(local), getattr(layer, "follows", None))]
     out.extend(LayerInfo(fx, "label", name, _box(rect), pointer) for name, rect in ink_rects(layer, local, ctx, size))
     return out
 

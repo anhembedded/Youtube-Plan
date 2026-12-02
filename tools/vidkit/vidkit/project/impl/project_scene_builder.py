@@ -11,7 +11,7 @@ from vidkit.core import (
 )
 from vidkit.fx import ArtilleryFlash, ChartTone, NightGrade, SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.niche import ImageSource
-from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
+from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene, StandardParentRegistry
 
 from ..contracts.delivery import DeliveryPolicy
 from ..contracts.map_checker import MapChecker
@@ -146,6 +146,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
 
     def _entry_layers(self, spec: SceneSpec, scope: SceneScope, origins: dict[int, LayerOrigin] | None = None) -> list[Layer]:
         out: list[Layer] = []
+        parents = StandardParentRegistry()
         for j, e in enumerate(spec.layers):
             own = entry_source(e, scope)
             layer = self._layers.get(e.fx)().make(e, dataclasses.replace(scope, source=own) if own else scope)
@@ -154,7 +155,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
                 self._note(origins, spec, layer, f"/layers/{j}")
             else:
                 from .intent_wiring import wrap_layer_ai_first
-                wrapped = wrap_layer_ai_first(layer, e, scope)
+                wrapped = wrap_layer_ai_first(layer, e, scope, parents, f"{spec.name}/layers/{j}")
                 out.append(wrapped)
                 self._note(origins, spec, wrapped, f"/layers/{j}")
             for line in entry_source_lines(e, layer, scope):

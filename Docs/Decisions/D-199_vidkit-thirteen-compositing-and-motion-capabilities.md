@@ -1,9 +1,9 @@
 # D-199 — `vidkit`: thiết kế 13 khả năng ghép lớp và chuyển động, đích chi phí và độ chính xác, thứ tự triển khai
 
-**Scope:** [EPIC-036](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md) ([EPIC-036A](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/completed/EPIC-036A_design-thirteen-capabilities.md))
+**Scope:** [EPIC-036](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md) ([EPIC-036A](../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/incomplete/EPIC-036A_design-thirteen-capabilities.md))
 **Date:** 2026-12-02
-**Status:** Proposed (chờ rà độc lập `EPIC-036B` và câu trả lời của owner cho Q-047, Q-048)
-**Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-542](../README.md#7-source-register)) và triết lý AI-first của [D-196](D-196_vidkit-ai-first-philosophy-and-intent-module.md). Không thêm gói bên thứ ba; hai điểm cần owner nằm ở §4.
+**Status:** Proposed (chờ rà độc lập `EPIC-036B`; Q-047 đến Q-049 đã đóng theo [SRC-543](../README.md#7-source-register))
+**Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-542](../README.md#7-source-register)) và triết lý AI-first của [D-196](D-196_vidkit-ai-first-philosophy-and-intent-module.md). Không thêm gói bên thứ ba; ba điểm cần owner nằm ở §4 (Q-047 đến Q-049).
 **Answers:** EPIC-036A
 
 | Label | Meaning |
@@ -23,8 +23,8 @@
 
 | Phép đo | Kết quả | Quyết định thiết kế |
 | :--- | :--- | :--- |
-| M1 banding, 9 khung tối của `VP-021_en` | Số mức xám bằng nhau ở ghép 8 bit và số thực; sai số cộng dồn 0,52 đến 0,59 mức | Không ghép tuyến tính mặc định; thu hẹp L thành độ chính xác cao ở lớp tạo chuyển màu và dithering (§3.10, Q-048) |
-| M2 bám chuyển động, 12 ảnh, đường biết trước | Lucas-Kanade: trung bình 1,18 px (3,7 ms/khung); so khớp mẫu: 10,9 px, trôi | Chọn Lucas-Kanade; kiểm tin cậy tiến-lùi và cờ mất dấu (§3.8) |
+| M1 banding, 9 khung tối của `VP-021_en` (chuỗi giả lập, không phải đường dựng thật) | Số mức xám xấp xỉ bằng nhau (lệch tối đa 1 mức) ở ghép 8 bit và số thực; sai số cộng dồn 0,52 đến 0,59 mức. Chưa đo chuyển màu do `vidkit` tự sinh | Không ghép tuyến tính mặc định (chi phí, M3). 🔵 Đề xuất thu hẹp L thành độ chính xác cao ở lớp tạo chuyển màu cộng dithering; bước đầu của L là đo M1b trên chuyển màu `vidkit` sinh (§3.10, Q-048) |
+| M2 bám chuyển động, 12 ảnh, đường biết trước | Lucas-Kanade: trung bình 1,18 px (3,7 ms/khung); so khớp mẫu: 10,9 px, trôi | Chọn Lucas-Kanade làm cài đặt đầu (so với một biến thể so khớp mẫu ngây thơ, không bù xoay và co; chưa chứng minh hơn bộ bám đã chỉnh); kiểm tin cậy tiến-lùi và cờ mất dấu (§3.8) |
 | M3 chi phí (1080p) | 100 hạt 2,4 ms; 500 hạt 6,4 ms; mesh warp 11 ms; DOF 5 lớp 265 ms; ghép tuyến tính 81,2 ms (so với 0,7 ms) | Đích chi phí ở từng khả năng; DOF và ghép tuyến tính có cách giảm (§3.10, §3.11) |
 
 ### 1.2 Đích chung
@@ -82,7 +82,7 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 | 4 Lỗi chỉ ra cách sửa | Lỗi: `over` trỏ lớp không có, `look` không có trong gói → `pointer` và `fix` (gợi ý tên gần nhất). |
 | 5 Sửa nhỏ giữ nhỏ | Sửa nhỏ: đổi `look` một cảnh là một khoá. |
 
-- **Chi phí và đích (CR-2):** Một lượt thêm toàn khung: ghép 8 bit ~0,7 ms (1080p); chỉnh màu Pillow `Color3DLUT` ~35 ms (D-197 §1.1), nên chỉnh màu cả cảnh đi qua `ffmpeg`. Đích: dưới +10% khi bật, 0% khi tắt.
+- **Chi phí và đích (CR-2):** Một lượt thêm toàn khung: ghép `alpha_composite` của `vidkit` 5,07 ms (D-197 §1.1, máy owner); chỉnh màu Pillow `Color3DLUT` ~35 ms (+30% của khung 116 ms). Chỉnh màu **cả cảnh hoặc cả video** đi qua `lut3d` của `ffmpeg` ở bước mã hóa (không tốn ms trong Python); adjustment **có giới hạn thời gian hay lớp** chạy trong Python. Đích: một lượt ghép hay mờ dưới +10%; chỉnh màu LUT trong Python +30% nên chỉ khi khai `adjust` (0% khi tắt).
 - **Test bắt buộc:** Test: adjustment chỉ ảnh hưởng lớp bên dưới; thứ tự lớp đúng; so khung `--compare` có/không; ảnh vàng không đổi khi tắt.
 
 ### 3.3 Đường cong easing tùy ý có tên — task `EPIC-036E` — `VK-130`
@@ -120,7 +120,7 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 ### 3.5 Bộ hiệu ứng ánh sáng và chất liệu dùng chung — task `EPIC-036G` — `VK-132`
 
 - **Khoá:** Hiệu ứng có tên gắn được vào mọi lớp: `glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`; khoá `fx: [{name, ...}]` hay `look` của gói.
-- **Nơi đặt:** `fx` (mỗi hiệu ứng một lớp trong `impl/`, đăng ký thành `FX-nn` mới, cùng bảng `fx/README.md`).
+- **Nơi đặt:** `fx` (mỗi hiệu ứng một lớp trong `impl/`, đăng ký thành `FX-nn` mới, cùng bảng `fx/README.md`). **Dùng lại, không làm bản thứ hai:** FX-17 (`footage_layer.py`) đã có `grain`, `vignette`, `seed`; `film-grain` và `vignette` mới tách phần tính đó thành lớp dùng chung và FX-17 gọi lại, ảnh vàng của FX-17 không đổi.
 
 | Nguyên tắc D-196 | Cách thỏa |
 | :--- | :--- |
@@ -146,7 +146,7 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 | 4 Lỗi chỉ ra cách sửa | Lỗi: số hạt vượt trần (lint, mặc định 500) → `pointer` và `fix`. |
 | 5 Sửa nhỏ giữ nhỏ | Sửa nhỏ: đổi mật độ là một số. |
 
-- **Chi phí và đích (CR-2):** Đo M3: 100 hạt 2,4 ms, 500 hạt 6,4 ms ở 1080p (2% và 5,5% của khung 116 ms). Đích: dưới +6% với trần 500 hạt.
+- **Chi phí và đích (CR-2):** Đo M3: 100 hạt 2,4 ms, 500 hạt 6,4 ms ở 1080p (2% và 5,5% của khung 116 ms của máy owner). Ở `preview` 854×480 (khung thật 16,5 ms) 500 hạt là khoảng +32%. Đích: dưới +6% ở 1080p với trần 500 hạt; ở `preview` trần 100 hạt.
 - **Test bắt buộc:** Test: cùng hạt giống cùng ảnh; hạt ngoài vùng không vẽ; trần hạt bị lint bắt.
 
 ### 3.7 Time remap, freeze frame và reverse cho footage — task `EPIC-036I` — `VK-134`
@@ -168,7 +168,7 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 ### 3.8 Bám chuyển động trên footage — task `EPIC-036J` — `VK-135`
 
 - **Khoá:** Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `follow: track:<tên>`.
-- **Nơi đặt:** `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`, không cần OpenCV.
+- **Nơi đặt:** `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`: `project` nạp tệp và dựng một `LayerMotion` (`TrackMotion`) từ các điểm rồi bọc lớp con như lớp cha (§3.1); không đổi `Ctx`, `scene`/`fx`/`core` không đọc tệp.
 
 | Nguyên tắc D-196 | Cách thỏa |
 | :--- | :--- |
@@ -178,7 +178,7 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 | 4 Lỗi chỉ ra cách sửa | Lỗi: mất dấu → `pointer` (clip, khung) và `fix` (đổi vùng, đổi khung đầu). |
 | 5 Sửa nhỏ giữ nhỏ | Sửa nhỏ: bám lại một vùng chạy lại một lệnh, không sửa cảnh. |
 
-- **Chi phí và đích (CR-2):** Đo M2: Lucas-Kanade 3,7 ms/khung ở 1080p, sai số trung bình 1,18 px; so khớp mẫu có cập nhật trôi 10,9 px (loại). Đích: sai số dưới 2% chiều rộng khung và cờ mất dấu; chạy một lần, dựng không tốn thêm.
+- **Chi phí và đích (CR-2):** Đo M2: Lucas-Kanade 3,7 ms/khung ở 1080p, sai số trung bình 1,18 px; so khớp mẫu có cập nhật trôi 10,9 px (loại). Đích đề xuất: sai số trung bình dưới 0,5% chiều rộng khung (khoảng 10 px ở 1080p; M2 đo 0,06% trên chuyển động tổng hợp) trên một clip thật có vật chuyển động biết trước, cộng cờ mất dấu; chạy một lần, dựng không tốn thêm.
 - **Test bắt buộc:** Test: trên đường biết trước sai số dưới đích; ảnh ít chi tiết bị cờ mất dấu; dựng không import OpenCV.
 
 ### 3.9 Puppet và mesh warp cho ảnh tĩnh — task `EPIC-036K` — `VK-136`
@@ -210,13 +210,13 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 | 4 Lỗi chỉ ra cách sửa | Lỗi: `--linear` khi thiếu NumPy → `pointer` và `fix` nêu cài đặt. |
 | 5 Sửa nhỏ giữ nhỏ | Sửa nhỏ: tắt dithering là một khoá. |
 
-- **Chi phí và đích (CR-2):** Đo M1/M3: ghép tuyến tính float 81,2 ms ở 1080p so với 0,7 ms ghép 8 bit, nên không bật mặc định. Chưa có cách đo giảm banding bằng mắt; ảnh vàng đổi chỉ khi bật và có lý do ở `GOLDEN.md`.
+- **Chi phí và đích (CR-2):** Đo M3: ghép tuyến tính float 81,2 ms ở 1080p, khoảng +70% của khung 116 ms (so với 5,07 ms ghép Pillow của `vidkit`), nên không bật mặc định. Chưa có cách đo giảm banding bằng mắt; ảnh vàng đổi chỉ khi bật và có lý do ở `GOLDEN.md`.
 - **Test bắt buộc:** Test: dithering cho cùng ảnh với cùng hạt giống; lint bắt gradient 8 bit có bậc dài; ảnh vàng không đổi khi tắt.
 
 ### 3.11 Camera 3D và độ sâu trường ảnh (DOF) — task `EPIC-036M` — `VK-138`
 
 - **Khoá:** `depth: <số>` ở lớp, camera có `z`, `tilt`, `fov`; `focus: <độ sâu | chủ thể>` làm mờ lớp ngoài tiêu cự.
-- **Nơi đặt:** `scene` (mở rộng `parallax_layer` đã có của EPIC-035: phép chiếu phối cảnh `PERSPECTIVE` của Pillow), `fx` (`DepthBlur`).
+- **Nơi đặt:** `fx` (mở rộng `parallax_layer.py` đã có của EPIC-035: phép chiếu phối cảnh `PERSPECTIVE` của Pillow, và `DepthBlur`; `fx` được import `scene` và `core`).
 
 | Nguyên tắc D-196 | Cách thỏa |
 | :--- | :--- |
@@ -232,7 +232,7 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 ### 3.12 Chuyển động theo âm thanh — task `EPIC-036N` — `VK-139`
 
 - **Khoá:** `react: {to: voice|music, drives: scale|opacity|glow, amount}`: giá trị chạy theo đường bao âm lượng.
-- **Nơi đặt:** `audio` (`AudioEnvelope` tính đường bao một lần, ghi dữ liệu); `core`/`scene` chỉ nhận mảng đường bao qua `ctx` (khung vẫn là hàm của `t` và `ctx`, VK-01).
+- **Nơi đặt:** `audio` (`EnvelopeAnalyst` trừu tượng, cài đặt dùng thư viện chuẩn `wave` và Python thuần, không cần NumPy; tính đường bao một lần). `project` dựng `EnvelopeMotion` (một `LayerMotion`) từ `EnvelopeSamples` và bọc lớp; không đổi `Ctx`, khung vẫn là hàm của `t` (VK-01).
 
 | Nguyên tắc D-196 | Cách thỏa |
 | :--- | :--- |
@@ -247,7 +247,7 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 
 ### 3.13 Xuất có alpha và proxy — task `EPIC-036O` — `VK-140`
 
-- **Khoá:** `--alpha png|prores4444` cho chuỗi/clip có alpha; `--proxy` dựng bản xem nhanh và tạo footage proxy.
+- **Khoá:** `--alpha png|prores4444` cho chuỗi/clip có alpha; `--proxy` chỉ tạo footage proxy (clip nội khung giảm độ phân giải để tua nhanh khi xem trước); bản xem nhanh đã có là `--quality preview`, không làm lại. `--alpha` bỏ nền đục, dựng RGBA, mã hóa `prores_ks` 4444 hoặc chuỗi PNG.
 - **Nơi đặt:** `media` (`ffmpeg_encoder` thêm hồ sơ mã hóa), `project` (cờ), `niche` (hồ sơ xuất).
 
 | Nguyên tắc D-196 | Cách thỏa |
@@ -264,7 +264,6 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 ### 3.14 Lớp học các số đo và bảng `VK-nnn`
 | Mã | Khả năng | Task | Mốc |
 | :--- | :--- | :--- | :--- |
-
 | `VK-128` | Lớp cha và null object | `EPIC-036C` | M4 · S |
 | `VK-129` | Adjustment layer | `EPIC-036D` | M4 · S |
 | `VK-130` | Đường cong easing tùy ý có tên | `EPIC-036E` | M4 · S |
@@ -283,14 +282,34 @@ Mỗi mục có bảng năm nguyên tắc AI-first (CR-1), nơi đặt mã, đí
 
 ## 4. Điểm cần owner
 
-### 4.1 Q-047 — Nhóm gói tuỳ chọn cho bám chuyển động (J)
-Bám chuyển động cần OpenCV và NumPy khi chạy lệnh `video-track`. `pyproject.toml` hiện chỉ khai `matting` (có NumPy, D-177); OpenCV dùng không khai (D-116). **Đề xuất:** thêm nhóm tuỳ chọn `tracking = ["opencv-python-headless", "numpy"]`, chỉ `video-track` cần; dựng và mọi lệnh khác không cần (dựng đọc `track.json`). Đây là chọn thêm gói (cần owner duyệt).
+### 4.1 Q-047 — Nhóm gói tuỳ chọn `motion` cho bám chuyển động (J) và ghép tuyến tính (L)
+Bám chuyển động cần OpenCV và NumPy khi chạy `video-track`; ghép tuyến tính `--linear` cần NumPy. Chuyển động theo âm thanh (N) không cần: dùng `wave` của thư viện chuẩn. `pyproject.toml` hiện chỉ khai `matting` (có NumPy, D-177); OpenCV dùng không khai (D-116). **Đề xuất:** thêm nhóm tuỳ chọn `motion = ["opencv-python-headless", "numpy"]`, chỉ `video-track` và `--linear` cần; dựng và mọi lệnh khác không cần (dựng đọc `track.json`). Đây là chọn thêm gói (Tier C).
 
 ### 4.2 Q-048 — Thu hẹp ghép màu 16 bit (L)
-Đo M1 cho thấy ghép 16 bit không thêm mức xám (nguồn đã 8 bit) và ghép tuyến tính cả khung chậm gấp 115 lần. **Đề xuất:** thay "ghép tuyến tính 16 bit toàn khung" bằng "độ chính xác cao ở lớp tạo chuyển màu và dithering ở lần làm tròn cuối, kèm lint banding"; ghép tuyến tính cả khung chỉ khi gọi `--linear`. Đây là thu hẹp phạm vi đã duyệt (cần owner duyệt).
+Đo M1 (chuỗi giả lập, chưa phải chuyển màu `vidkit` sinh) cho thấy ghép số thực không thêm mức xám khi nguồn đã 8 bit; đo M3 cho thấy ghép tuyến tính cả khung tốn khoảng 81 ms mỗi lớp ở 1080p (+70% khung). **Đề xuất:** thay "ghép tuyến tính 16 bit toàn khung" bằng "độ chính xác cao ở lớp tạo chuyển màu và dithering ở lần làm tròn cuối, kèm lint banding"; ghép tuyến tính cả khung chỉ khi gọi `--linear`. Đây là thu hẹp phạm vi đã duyệt (Tier C).
 
-### 4.3 Khi chưa có câu trả lời
-J và L giữ `Blocked`; C đến I, K, M, N, O đặt `Ready` ngay khi B đạt.
+### 4.3 Q-049 — Giá trị đông cứng mới trong danh sách ngoại lệ `VK-49`
+13 kiểu giá trị đông cứng không có hành vi (cùng loại Q-045), mỗi kiểu thuộc module ghi bên cạnh:
+
+| Kiểu | Module | Lý do |
+| :--- | :--- | :--- |
+| `ParentLink` (C) | `scene` | cha và độ lệch của một lớp đi theo |
+| `AdjustSpec` (D) | `scene` | tên `look`, các lớp bị phủ, chế độ ghép |
+| `TrimRange` (F) | `fx` | khoảng cắt đường `[bắt đầu, kết thúc]` |
+| `EffectSpec` (G) | `fx` | tên hiệu ứng và thông số |
+| `ParticlePreset` (H) | `fx` | cỡ, tốc độ, màu, mật độ |
+| `TimeMapPoint` (I) | `media` | một cặp (giây ra, giây nguồn) |
+| `TrackPoint`, `TrackReport` (J) | `media` | điểm bám; báo cáo tin cậy và cờ mất dấu |
+| `WarpPin` (K) | `fx` | ghim `at` và `to` |
+| `PrecisionSpec` (L) | `core` | số thực hay 8 bit, mức dithering |
+| `DepthSpec` (M) | `fx` | độ sâu, điểm lấy nét, bán kính mờ tối đa |
+| `EnvelopeSamples` (N) | `audio` | mảng đường bao âm lượng (bộ tính `EnvelopeAnalyst` là lớp trừu tượng) |
+| `ExportProfile` (O) | `media` | codec, kênh alpha, đuôi tệp |
+
+`BezierCurve` (E) không xin ngoại lệ: là một cài đặt của `Easing` trong `impl/`. **Đề xuất:** thêm 13 kiểu này vào danh sách ở `test_classes.py`; thêm vào danh sách cần owner (quy tắc mã §1b).
+
+### 4.4 Khi chưa có câu trả lời
+Q-047, Q-048, Q-049 đã đóng (owner chọn đề xuất, SRC-543). Cả 13 task C đến O có đủ DoR và chờ rà độc lập `EPIC-036B` đạt; khi đạt, đặt `Ready`. Phạm vi L thu hẹp vẫn là 🔵 đề xuất: bước đầu của L là đo M1b và ghi kết quả trước khi viết mã.
 
 ---
 

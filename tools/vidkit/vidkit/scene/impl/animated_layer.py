@@ -20,8 +20,8 @@ class AnimatedLayer(Layer):
     'transform_at'
     """
 
-    def __init__(self, inner: Layer, motion: LayerMotion) -> None:
-        self._inner, self._motion = inner, motion
+    def __init__(self, inner: Layer, motion: LayerMotion, follows: str | None = None) -> None:
+        self._inner, self._motion, self._follows = inner, motion, follows
 
     @property
     def kind(self) -> LayerKind:
@@ -42,6 +42,21 @@ class AnimatedLayer(Layer):
     @property
     def moving(self) -> bool:
         return True
+
+    @property
+    def motion(self) -> LayerMotion:
+        """The motion applied to the inner layer (a follower's includes its parent's, VK-128)."""
+        return self._motion
+
+    @property
+    def follows(self) -> str | None:
+        """The id of the parent layer this one follows, or `None` (VK-128)."""
+        return self._follows
+
+    @property
+    def inner(self) -> Layer:
+        """The wrapped layer."""
+        return self._inner
 
     def transform_at(self, t: float) -> tuple[float, float, float, float, float] | None:
         """Return `(dx, dy, scale, opacity, rotate_deg)` at scene second `t`."""

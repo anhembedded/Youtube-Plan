@@ -54,7 +54,7 @@
 | [EPIC-036P](incomplete/EPIC-036P_guides-and-workflows.md) | Đưa vào hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | C đến O | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-036Q](incomplete/EPIC-036Q_review-c-to-p.md) | Rà độc lập C đến P (`Review` · Reasoning: `High`) | P | 🟡 | 🔵 Planned (`Draft`) |
 
-Thứ tự chạy của C đến O do A chốt ([D-199](../../../Docs/Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) §2.1): C, D, E, F, G, H, I, K, M, N, O, J, L; C, D, E làm nền vì J, K, M, N dựa vào lớp cha và đường cong; J và L cuối vì chờ owner (Q-047, Q-048). Cả 13 task chờ Q-049 và rà của B.
+Thứ tự chạy của C đến O do A chốt ([D-199](../../../Docs/Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) §2.1): C, D, E, F, G, H, I, K, M, N, O, J, L; C, D, E làm nền vì J, K, M, N dựa vào lớp cha và đường cong; J và L cuối vì chờ owner (Q-047, Q-048). Q-047 đến Q-049 đã đóng (SRC-543); cả 13 task chờ rà của B.
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

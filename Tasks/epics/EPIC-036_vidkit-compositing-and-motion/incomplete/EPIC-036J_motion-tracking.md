@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — theo bản ghi thiết kế của EPIC-036A.
-**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà và Q-049 và Q-047 owner trả lời (`Docs/README.md` §5).
+**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà (Q-047 đến Q-049 đã đóng, SRC-543).
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🔴 — làm dựng chậm hơn đích hay đổi ảnh vàng không có lý do.
 **Size:** L — mã, test bốn mức, tài liệu.
@@ -21,7 +21,7 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 ### 1.2 Core problems
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
-| PRB-1 | Không có | Engine chưa có khả năng này ở dạng AI viết được | README epic §2 |
+| PRB-1 | Không có | Engine chưa có khả năng này ở dạng AI viết được (D-199 §3.8) | README epic §2 |
 
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
@@ -33,7 +33,7 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 | [Bằng chứng đo EPIC-036A](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-036A_vidkit-premeasure/README.md) | M1 đến M3 | Reference | 2026-12-02 |
 
 ### 1.4 Scope
-- **In-scope:** Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `follow: track:<tên>`. Nơi đặt: `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`, không cần OpenCV. Test bốn mức, `VK-135` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
+- **In-scope:** Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `follow: track:<tên>`. Nơi đặt: `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`: `project` nạp tệp và dựng `TrackMotion` (một `LayerMotion`); không đổi `Ctx`. Test bốn mức, `VK-135` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
 - **Out-of-scope:** khả năng khác của epic; đổi khả năng của EPIC-035.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của D-196 và §10 quy tắc mã (khóa ý định có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`/`--compare`, lỗi có `pointer` và `fix`); dùng lại module `intent` và các khả năng của EPIC-035, không làm bản thứ hai.
 
@@ -41,9 +41,10 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
 | CR-1 | AI-first | Năm nguyên tắc D-196 đều thỏa | PRB-1 |
-| CR-2 | Chi phí | Trong đích của bản ghi A | PRB-1 |
+| CR-2 | Chi phí | Đo M2: Lucas-Kanade 3,7 ms/khung ở 1080p, sai số trung bình 1,18 px; so khớp mẫu có cập nhật trôi 10,9 px (loại). Đích: sai số trung bình dưới 0,5% chiều rộng khung trên clip thật có vật chuyển động biết trước (M2b) và cờ mất dấu; chạy một lần. | PRB-1 |
 
 ## 3. Acceptance criteria
+<!-- AC1 kiểm trên clip thật có vật chuyển động biết trước (M2b, D-199 §3.8): sai số trung bình dưới 0,5% chiều rộng khung -->
 - [ ] 1. Kết quả: nhãn bám một người hay xe trong clip tư liệu, sai số trong đích A đặt (CR-1).
 - [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
 - [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
@@ -51,7 +52,7 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** D-199 §3.8: Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `follow: track:<tên>`. Nơi đặt: `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`, không cần OpenCV.
+- **Locked option / approach:** D-199 §3.8: Lệnh `video-track` tiền xử lý: bám một vùng trong clip, ghi `track.json` (vị trí theo thời gian); lớp dùng `follow: track:<tên>`. Nơi đặt: `media` (cài đặt OpenCV Lucas-Kanade kim tự tháp, cổng `MotionTracker` trừu tượng ở `media/contracts/`), `project` (lệnh). Dựng chỉ đọc `track.json`: `project` nạp tệp và dựng `TrackMotion` (một `LayerMotion`); không đổi `Ctx`.
 - **Rationale:** D-196 năm nguyên tắc; ba phép đo trước của EPIC-036A đặt đích chi phí (D-199 §1.1).
 - **Decision / authority reference:** D-199 §3.8; SRC-542.
 
@@ -77,7 +78,7 @@ Không có; ghi chú trên clip đứng yên trong khi vật chuyển động.
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-135` | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và một dự án thật; đầu ra máy đọc được theo D-199 §3.8 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
+| 2 | `cd tools/vidkit && python -m vidkit video-track <dự án mẫu> --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.8 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
 | 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
 
 - **Independent review:** Rà ở EPIC-036Q.

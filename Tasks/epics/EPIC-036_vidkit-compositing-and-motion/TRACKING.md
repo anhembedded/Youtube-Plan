@@ -87,6 +87,6 @@ gantt
 | :--- | :--- | :--- | :--- |
 | EPIC-035 (module `intent`, keyframe mọi lớp, mask, 2.5D, `video-motion`) | Cả epic | Đã đóng 2026-12-02 | ✅ Resolved |
 | Bản ghi thiết kế của A đạt rà | C đến P | EPIC-036B | 🟡 Open |
-| Nhóm gói `tracking` cho bám chuyển động | J | Q-047, owner | 🟡 Open |
-| Thu hẹp ghép màu 16 bit | L | Q-048, owner | 🟡 Open |
-| 14 kiểu giá trị đông cứng mới (`VK-49`) | C đến O | Q-049, owner | 🟡 Open |
+| Nhóm gói `motion` (OpenCV, NumPy) cho bám chuyển động và `--linear` | J, L | Q-047, owner | ✅ Resolved (SRC-543) |
+| Thu hẹp ghép màu 16 bit | L | Q-048, owner | ✅ Resolved (SRC-543) |
+| 13 kiểu giá trị đông cứng mới (`VK-49`) | C đến O | Q-049, owner | ✅ Resolved (SRC-543) |

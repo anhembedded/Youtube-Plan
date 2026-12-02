@@ -9,7 +9,7 @@ from vidkit.intent import (
     MAP_INTENT_KEYS, PICTURE_INTENT_KEYS, SHOT_KEYS,
     expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry, resolve_named_transition,
 )
-from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, MaskedLayer, named_motion_keys
+from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
 
 from ..models.scene_model import BaseLayerSpec, Diagnostic
 
@@ -79,8 +79,8 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
     return out, reports
 
 
-def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope) -> Layer:
-    """Wrap `layer` with `MaskedLayer` and/or `AnimatedLayer` when AI-first keys are present (`VK-114`, `VK-115`)."""
+def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: ParentRegistry | None = None, pointer: str = "") -> Layer:
+    """Wrap `layer` with `MaskedLayer`, `AnimatedLayer` and parenting when AI-first keys are present (`VK-114`, `VK-115`, `VK-128`)."""
     extra = getattr(spec, "extra", {}) or {}
     mask_cfg, blend_mode = extra.get("mask"), extra.get("blend")
     if mask_cfg or blend_mode:
@@ -104,4 +104,20 @@ def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope) -> Layer:
         else:
             keys = named_motion_keys(enter=enter, exit_name=exit_n, emphasis=emph, span=layer.span)
         layer = AnimatedLayer(layer, KeyframeLayerMotion(keys))
+    return _parent_layer(layer, extra, parents, pointer)
+
+
+def _parent_layer(layer: Layer, extra: dict, parents: ParentRegistry | None, pointer: str) -> Layer:
+    """Apply `follow` (add the parent's motion) and `id` (let later layers follow this one), VK-128."""
+    if parents is None or not (extra.get("id") or extra.get("follow")):
+        return layer
+    own = layer.motion if isinstance(layer, AnimatedLayer) else None
+    inner = layer.inner if isinstance(layer, AnimatedLayer) else layer
+    if extra.get("follow"):
+        raw = extra.get("follow_offset", (0.0, 0.0))
+        link = ParentLink(str(extra.get("id", "")), str(extra["follow"]), (float(raw[0]), float(raw[1])))
+        own = parents.follow(link, own, pointer)
+        layer = AnimatedLayer(inner, own, link.parent)
+    if extra.get("id"):
+        parents.declare(str(extra["id"]), own, inner.span, pointer)
     return layer

@@ -5599,6 +5599,29 @@
             ],
             "description": "Kiểu ra có tên cho lớp (`fade`, `sink`)."
           },
+          "follow": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha."
+          },
+          "follow_offset": {
+            "description": "Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha."
+          },
           "fx": {
             "description": "Mã hiệu ứng hình ảnh.",
             "enum": [
@@ -5628,6 +5651,26 @@
               "FX-28",
               "FX-29"
             ]
+          },
+          "id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "Tên của lớp trong cảnh để lớp khác đi theo (`follow`); mỗi tên dùng một lần."
           },
           "keys": {
             "anyOf": [

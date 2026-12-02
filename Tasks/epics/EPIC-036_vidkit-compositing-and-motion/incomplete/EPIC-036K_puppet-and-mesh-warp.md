@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — theo bản ghi thiết kế của EPIC-036A.
-**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà và Q-049 owner trả lời (`Docs/README.md` §5).
+**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà (Q-047 đến Q-049 đã đóng, SRC-543).
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🟡 — làm dựng chậm hơn đích hay đổi ảnh vàng không có lý do.
 **Size:** L — mã, test bốn mức, tài liệu.
@@ -41,7 +41,7 @@
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
 | CR-1 | AI-first | Năm nguyên tắc D-196 đều thỏa | PRB-1 |
-| CR-2 | Chi phí | Trong đích của bản ghi A | PRB-1 |
+| CR-2 | Chi phí | Đo M3: `cv2.remap` 11 ms ở 1080p (9,5%). Cài đặt Pillow đo lại ở task K; nếu quá +20% thì dùng lưới thưa hơn. | PRB-1 |
 
 ## 3. Acceptance criteria
 - [ ] 1. Kết quả: một lá cờ trong ảnh tĩnh lay nhẹ, phần còn lại của ảnh không đổi điểm ảnh (CR-1).
@@ -77,7 +77,7 @@
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-136` | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và một dự án thật; đầu ra máy đọc được theo D-199 §3.9 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
+| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.9 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
 | 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
 
 - **Independent review:** Rà ở EPIC-036Q.

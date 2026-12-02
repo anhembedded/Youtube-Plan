@@ -18,13 +18,13 @@ Mã đo (ba tệp `m1_banding.py`, `m2_tracking.py`, `m3_cost.py`) nằm cạnh 
 ## Summary
 | ID | Question (short) | Verdict | Effect |
 | :--- | :--- | :--- | :--- |
-| M1 | Ghép 16 bit có giảm banding ở cảnh tối không | Giảm sai số cộng dồn nhưng không thêm mức xám; ghép tuyến tính đắt gấp 80 lần | Không bật mặc định; thu hẹp EPIC-036L (xem [D-199](../../../../Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) §3.10, câu hỏi Q-048) |
-| M2 | OpenCV bám được vùng trên ảnh tư liệu chính xác đến đâu | Lucas-Kanade kim tự tháp đạt sai số trung bình 1,18 px; so khớp mẫu có cập nhật trôi 10,9 px | Chọn Lucas-Kanade; bám là lệnh tiền xử lý, dựng không cần OpenCV |
+| M1 | Ghép 16 bit có giảm banding ở cảnh tối không | Giảm sai số cộng dồn nhưng không thêm mức xám; ghép tuyến tính tốn khoảng 81 ms mỗi lớp (+70% khung 116 ms) | Không bật mặc định; thu hẹp EPIC-036L (xem [D-199](../../../../Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) §3.10, câu hỏi Q-048) |
+| M2 | OpenCV bám được vùng trên ảnh tư liệu chính xác đến đâu | Lucas-Kanade kim tự tháp đạt sai số trung bình 1,18 px; so khớp mẫu có cập nhật trôi 10,9 px | Chọn Lucas-Kanade làm cài đặt đầu (so với biến thể so khớp mẫu ngây thơ); bám là lệnh tiền xử lý, dựng không cần OpenCV |
 | M3 | Chi phí dựng thêm của particle, mesh warp, DOF, ghép tuyến tính | Particle và mesh warp rẻ; DOF năm lớp đầy độ phân giải và ghép tuyến tính quá đắt | Đích chi phí và cách giảm ghi ở D-199 |
 
 ## M1 — Banding và ghép 16 bit
 - **Cách đo.** 12 khung lấy đều từ `VP-021_en` (bản dựng `.mkv`, 1920×1080, 2026-12-02); giữ 9 khung có độ sáng trung bình dưới 90 (cảnh tối). Chuỗi thử bốn phép (làm tối, vignette, phủ màu 60%, nâng sáng 1,8 lần) chạy hai cách: làm tròn về 8 bit sau mỗi phép (như ghép 8 bit hiện tại) và giữ số thực đến phép cuối. Đếm số mức xám dùng trong vùng tối (dưới 64) và tỉ lệ điểm tối nằm ở bậc chênh một mức.
-- **Kết quả.** Số mức xám trong vùng tối **bằng nhau** (54 đến 56 mức) ở cả hai cách, trên cả 9 khung (một khung 54 so với 55). Sai số trung bình do làm tròn cộng dồn của chuỗi 8 bit so với chuỗi số thực: **0,52 đến 0,59 mức** (trên thang 255). Tỉ lệ bậc một mức không giảm khi dùng số thực (0,04 đến 0,32).
+- **Kết quả.** Số mức xám trong vùng tối **xấp xỉ bằng nhau** (54 đến 56 mức, lệch tối đa 1 mức) ở cả hai cách, trên 9 khung. Sai số trung bình do làm tròn cộng dồn của chuỗi 8 bit so với chuỗi số thực: **0,52 đến 0,59 mức** (trên thang 255). Tỉ lệ bậc một mức không giảm khi dùng số thực (0,04 đến 0,32).
 - **Đọc.** Nguồn đã là ảnh 8 bit: số thực không tạo thêm mức mà nguồn không có. Chỗ ghép 16 bit có thể giúp là chuyển màu **do chính `vidkit` tạo ra** (vignette, ánh sáng, chuyển màu nền) và làm tròn sai số cộng dồn dưới một mức. Đó là điều chỉnh bằng dithering ở lần làm tròn cuối, không cần ghép tuyến tính cả khung.
 - **Giới hạn.** Chuỗi thử là bốn phép giả lập, không phải đường dựng thật của `vidkit`; chín khung của một video; đo bằng số, chưa có người xem so sánh; không có đo trên gradient do `vidkit` sinh. Bản mã hóa cuối là `yuv420p` 8 bit nên mọi cách đều bị lượng tử một lần nữa.
 
@@ -48,7 +48,13 @@ Mã đo (ba tệp `m1_banding.py`, `m2_tracking.py`, `m3_cost.py`) nằm cạnh 
 | 500 hạt | 5,3 | 6,4 | khoảng 5,5% |
 | Mesh warp (`cv2.remap`, lưới dày) | 1,5 | 11,0 | khoảng 9,5% |
 | DOF năm lớp độ sâu, Gaussian đầy độ phân giải | 55,7 | 265,1 | khoảng +228% (quá đắt) |
-| Ghép tuyến tính float cho một lớp | 15,7 | 81,2 | gấp khoảng 115 lần ghép 8 bit (0,7 ms) |
+| Ghép tuyến tính float cho một lớp | 15,7 | 81,2 | ghép 8 bit của OpenCV 0,7 ms, của Pillow `vidkit` 5,07 ms (D-197 §1.1); tỉ lệ phụ thuộc mốc chọn |
 
-- **Mốc khung thật.** Lần chạy `preview` 854×480 của `VP-021_en`: 5.336 khung, `render and encode` 87,8 s với 3 tiến trình, tức khoảng 16,5 ms mỗi khung theo đồng hồ tường (`run-times.jsonl`). Mốc 1080p dùng 116 ms/khung của D-197 §1.1, là số của máy owner, không cùng máy với bảng trên: tỉ lệ chỉ để so cỡ.
+- **Mốc khung thật.** Lần chạy `preview` 854×480 của `VP-021_en`: 5.336 khung, `render and encode` 87,8 s với 3 tiến trình, tức khoảng 16,5 ms mỗi khung theo đồng hồ tường (`run-times.jsonl`). Mốc 1080p dùng 116 ms/khung của D-197 §1.1, là số của máy owner, không cùng máy với bảng trên: tỉ lệ chỉ để so cỡ; mọi phần trăm so với 116 ms là chỉ báo (indicative), vì trộn hai máy.
 - **Giới hạn.** Ảnh nền là một khung thật nhưng các phép là phiên bản tối thiểu, chưa phải cài đặt vidkit; DOF thử là cách ngây thơ (không giảm độ phân giải, không lưu lớp tĩnh). Đây là cơ sở đặt đích, không phải kết quả cuối: mỗi task cài đặt đo lại trên mã thật.
+
+## Việc đo bổ sung bắt buộc ở task cài đặt
+- **M1b (task L):** đo banding trên chuyển màu `vidkit` tự sinh (vignette, glow) qua `PillowCanvas`, 8 bit so với số thực có dithering. Ghi vào Notes của L trước khi viết mã.
+- **M2b (task J):** đo bám trên một clip thật có vật chuyển động đã biết vị trí (dán một vật có chuyển động biết trước lên clip thật), không chỉ chuyển động tổng hợp trên ảnh tĩnh.
+- Mã đo cần ảnh khung từ bản dựng `VP-021_en`; lấy bằng `ffmpeg -ss <giây> -i <bản dựng>.mkv -frames:v 1 f<giây>.png` ở các giây 20, 60, 100, 140, 180, 220, 260, 300, 340, 380, 420, 460.
+- **Tái lập:** các tệp bản dựng `VP-021_en` lấy ở thời điểm 2026-12-02 (bản dựng `who-controlled-the-village.mkv` trong `build/`, không có mã băm ghim); nhiễu của M2 dùng hạt giống 7, của M3 hạt giống 1.

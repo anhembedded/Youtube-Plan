@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
-**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà và Q-049 owner trả lời (`Docs/README.md` §5).
+**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà (Q-047 đến Q-049 đã đóng, SRC-543).
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🟢 — làm dựng chậm hơn đích hay đổi ảnh vàng không có lý do.
 **Size:** M — mã, test bốn mức, tài liệu.
@@ -33,7 +33,7 @@ Chỉ ra `.mkv` H.264.
 | [Bằng chứng đo EPIC-036A](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-036A_vidkit-premeasure/README.md) | M1 đến M3 | Reference | 2026-12-02 |
 
 ### 1.4 Scope
-- **In-scope:** `--alpha png|prores4444` cho chuỗi/clip có alpha; `--proxy` dựng bản xem nhanh và tạo footage proxy. Nơi đặt: `media` (`ffmpeg_encoder` thêm hồ sơ mã hóa), `project` (cờ), `niche` (hồ sơ xuất). Test bốn mức, `VK-140` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
+- **In-scope:** `--alpha png|prores4444` cho chuỗi/clip có alpha; `--proxy` chỉ tạo footage proxy (bản xem nhanh đã có là `--quality preview`); `--alpha` bỏ nền đục, mã hóa `prores_ks` 4444 hoặc chuỗi PNG. Nơi đặt: `media` (`ffmpeg_encoder` thêm hồ sơ mã hóa), `project` (cờ), `niche` (hồ sơ xuất). Test bốn mức, `VK-140` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
 - **Out-of-scope:** khả năng khác của epic; đổi khả năng của EPIC-035.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của D-196 và §10 quy tắc mã (khóa ý định có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`/`--compare`, lỗi có `pointer` và `fix`); dùng lại module `intent` và các khả năng của EPIC-035, không làm bản thứ hai.
 
@@ -41,7 +41,7 @@ Chỉ ra `.mkv` H.264.
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
 | CR-1 | AI-first | Năm nguyên tắc D-196 đều thỏa | PRB-1 |
-| CR-2 | Chi phí | Trong đích của bản ghi A | PRB-1 |
+| CR-2 | Chi phí | Proxy tạo một lần mỗi footage; `--alpha` chỉ chạy khi gọi. | PRB-1 |
 
 ## 3. Acceptance criteria
 - [ ] 1. Kết quả: một cảnh xuất ra chuỗi PNG có alpha, mở lại thấy vùng trong suốt đúng (CR-1).
@@ -51,7 +51,7 @@ Chỉ ra `.mkv` H.264.
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** D-199 §3.13: `--alpha png|prores4444` cho chuỗi/clip có alpha; `--proxy` dựng bản xem nhanh và tạo footage proxy. Nơi đặt: `media` (`ffmpeg_encoder` thêm hồ sơ mã hóa), `project` (cờ), `niche` (hồ sơ xuất).
+- **Locked option / approach:** D-199 §3.13: `--alpha png|prores4444` cho chuỗi/clip có alpha; `--proxy` chỉ tạo footage proxy (bản xem nhanh đã có là `--quality preview`); `--alpha` bỏ nền đục, mã hóa `prores_ks` 4444 hoặc chuỗi PNG. Nơi đặt: `media` (`ffmpeg_encoder` thêm hồ sơ mã hóa), `project` (cờ), `niche` (hồ sơ xuất).
 - **Rationale:** D-196 năm nguyên tắc; ba phép đo trước của EPIC-036A đặt đích chi phí (D-199 §1.1).
 - **Decision / authority reference:** D-199 §3.13; SRC-542.
 
@@ -77,7 +77,7 @@ Chỉ ra `.mkv` H.264.
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-140` | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và một dự án thật; đầu ra máy đọc được theo D-199 §3.13 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
+| 2 | `cd tools/vidkit && python -m vidkit video-build <dự án mẫu> --alpha png --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.13 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
 | 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
 
 - **Independent review:** Rà ở EPIC-036Q.
