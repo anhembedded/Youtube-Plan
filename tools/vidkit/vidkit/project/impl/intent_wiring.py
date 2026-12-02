@@ -3,15 +3,17 @@ from __future__ import annotations
 
 import difflib
 
+from vidkit.core import PillowBlender
 from vidkit.intent import (
     CLIP_INTENT_KEYS, DefaultIntentExpander, INTENT_SCENE_KEYS,
     MAP_INTENT_KEYS, PICTURE_INTENT_KEYS, SHOT_KEYS,
     expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry,
 )
+from vidkit.scene import AnimatedLayer, KeyframeLayerMotion, Layer, MaskedLayer, named_motion_keys
 
-from ..models.scene_model import Diagnostic
+from ..models.scene_model import BaseLayerSpec, Diagnostic
 
-__all__ = ["expand_intent_scenes"]
+__all__ = ["expand_intent_scenes", "wrap_layer_ai_first"]
 
 
 def _check_intent_keys(obj: dict, allowed: tuple[str, ...], file: str, scene: str, ptr: str, diags: list[Diagnostic]) -> None:
@@ -68,3 +70,29 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
         out.append(expanded)
         reports[idx] = tuple((e.layer_index, e.fx, e.source_kind, e.detail) for e in res.report)
     return out, reports
+
+
+def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope) -> Layer:
+    """Wrap `layer` with `MaskedLayer` and/or `AnimatedLayer` when AI-first keys are present (`VK-114`, `VK-115`)."""
+    extra = getattr(spec, "extra", {}) or {}
+    mask_cfg, blend_mode = extra.get("mask"), extra.get("blend")
+    if mask_cfg or blend_mode:
+        box = None
+        feather = float(mask_cfg.get("feather", 0.0)) if isinstance(mask_cfg, dict) else 0.0
+        if isinstance(mask_cfg, dict) and "box" in mask_cfg:
+            box = tuple(int(v) for v in mask_cfg["box"])
+        elif isinstance(mask_cfg, dict) and "subject" in mask_cfg:
+            pic_id = getattr(spec, "picture", None) or ""
+            subj = scope.subjects.get(pic_id, {}).get(mask_cfg["subject"])
+            if subj:
+                box = tuple(int(v) for v in subj)
+        layer = MaskedLayer(layer, PillowBlender(), mode=str(blend_mode or "normal"), mask_box=box, feather=feather)
+    enter, exit_n, emph_raw, raw_keys = extra.get("enter"), extra.get("exit"), extra.get("emphasis"), extra.get("keys")
+    emph = emph_raw if isinstance(emph_raw, str) else None
+    if enter or exit_n or emph or raw_keys:
+        if raw_keys:
+            keys = tuple((float(k["t"]), float(k.get("x", 0.0)), float(k.get("y", 0.0)), float(k.get("scale", 1.0)), float(k.get("opacity", 1.0)), float(k.get("rotate", 0.0))) for k in raw_keys)
+        else:
+            keys = named_motion_keys(enter=enter, exit_name=exit_n, emphasis=emph, span=layer.span)
+        layer = AnimatedLayer(layer, KeyframeLayerMotion(keys))
+    return layer

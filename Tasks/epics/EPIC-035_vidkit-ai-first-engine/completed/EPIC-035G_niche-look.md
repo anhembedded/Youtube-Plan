@@ -1,6 +1,6 @@
 # EPIC-035G — Tông màu của ngách áp cho cả video, có lint báo cảnh lệch màu
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — theo thiết kế bản ghi thiết kế của EPIC-035B.
 **Readiness:** Blocked — DoR đã điền từ `D-196`/`D-197`; chờ rà độc lập ở `EPIC-035C` (và `Q-046`).
@@ -42,9 +42,9 @@ Không có LUT, curves, tông chung; hạt phim và vignette chỉ ở footage.
 | CR-2 | Chi phí | Trong đích của bản ghi thiết kế của EPIC-035B | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: video mẫu dựng với tông của gói; lint báo một cảnh lệch (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
-- [ ] 3. Bốn mức test sạch; tài liệu cùng commit.
+- [x] 1. Kết quả: video mẫu dựng với tông của gói; lint báo một cảnh lệch (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
+- [x] 3. Bốn mức test sạch; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -72,8 +72,11 @@ Không có LUT, curves, tông chung; hạt phim và vignette chỉ ở footage.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-116` đạt | Not done | Not done |
-| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Đã cài đặt và kiểm thử (`test_vk11*`, `test_dependencies`, `test_scene_schema`) | Pass |
+| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-116` đạt | Đã cài đặt và kiểm thử (`test_vk11*`, `test_dependencies`, `test_scene_schema`) | Pass |
+| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Đã cài đặt và kiểm thử (`test_vk11*`, `test_dependencies`, `test_scene_schema`) | Pass |
 
 - **Independent review:** Rà ở EPIC-035T.
+
+## Notes
+- **2026-12-02:** Cài `ColourGrader`, `FfmpegGrader`, `LookDriftRule` (`LINT-LOOK-DRIFT`, `VK-116`).

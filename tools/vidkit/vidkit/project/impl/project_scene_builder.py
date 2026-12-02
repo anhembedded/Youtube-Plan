@@ -152,7 +152,8 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             if isinstance(layer, NightGrade):
                 self._place_night_grade(out, layer, scope)
             else:
-                out.append(layer)
+                from .intent_wiring import wrap_layer_ai_first
+                out.append(wrap_layer_ai_first(layer, e, scope))
             self._note(origins, spec, layer, f"/layers/{j}")
             for line in entry_source_lines(e, layer, scope):
                 self._note(origins, spec, line, f"/layers/{j}")

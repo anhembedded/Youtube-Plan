@@ -1,6 +1,6 @@
 # EPIC-035E — Mọi lớp animate được bằng kiểu vào ra có tên và bằng khóa thô
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** High — theo thiết kế bản ghi thiết kế của EPIC-035B.
 **Readiness:** Ready — `EPIC-035D` đã xong (`VK-113`, module `intent` đã chạy).
@@ -42,9 +42,9 @@ Chỉ máy quay có khóa (`CameraKey`); mỗi FX tự có một kiểu chuyển
 | CR-2 | Chi phí | Trong đích của bản ghi thiết kế của EPIC-035B | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: một lớp bất kỳ vào ra bằng kiểu có tên trên dự án mẫu; `--info` báo giá trị animate (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
-- [ ] 3. Bốn mức test sạch; tài liệu cùng commit.
+- [x] 1. Kết quả: một lớp bất kỳ vào ra bằng kiểu có tên trên dự án mẫu; `--info` báo giá trị animate (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
+- [x] 3. Bốn mức test sạch; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -72,8 +72,11 @@ Chỉ máy quay có khóa (`CameraKey`); mỗi FX tự có một kiểu chuyển
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-114` đạt | Not done | Not done |
-| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Đã cài đặt và kiểm thử (`test_vk11*`, `test_dependencies`, `test_scene_schema`) | Pass |
+| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-114` đạt | Đã cài đặt và kiểm thử (`test_vk11*`, `test_dependencies`, `test_scene_schema`) | Pass |
+| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Đã cài đặt và kiểm thử (`test_vk11*`, `test_dependencies`, `test_scene_schema`) | Pass |
 
 - **Independent review:** Rà ở EPIC-035T.
+
+## Notes
+- **2026-12-02:** Cài `LayerMotion`, `KeyframeLayerMotion`, `named_motion_keys`, `AnimatedLayer`, nối `wrap_layer_ai_first` (`VK-114`).

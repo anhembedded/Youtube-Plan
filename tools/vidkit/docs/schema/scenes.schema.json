@@ -104,6 +104,26 @@
       ],
       "description": "Mã ngôn ngữ gốc của tệp cảnh (ví dụ `en`, `vi`)."
     },
+    "look": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "$lang": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "$lang"
+          ],
+          "type": "object"
+        }
+      ],
+      "description": "Tên tông màu ngách áp dụng khi dựng bản cuối (`D-197`, `VK-116`)."
+    },
     "loudness": {
       "anyOf": [
         {
@@ -5801,8 +5821,71 @@
                     }
                   ],
                   "properties": {
+                    "blend": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "$lang": {
+                              "type": "object"
+                            }
+                          },
+                          "required": [
+                            "$lang"
+                          ],
+                          "type": "object"
+                        }
+                      ],
+                      "description": "Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`)."
+                    },
                     "comment": {
                       "description": "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."
+                    },
+                    "emphasis": {
+                      "description": "Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`."
+                    },
+                    "enter": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "$lang": {
+                              "type": "object"
+                            }
+                          },
+                          "required": [
+                            "$lang"
+                          ],
+                          "type": "object"
+                        }
+                      ],
+                      "description": "Kiểu vào có tên cho lớp (`rise`, `fade`, `pop`, `slide_left`, `slide_right`)."
+                    },
+                    "exit": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "$lang": {
+                              "type": "object"
+                            }
+                          },
+                          "required": [
+                            "$lang"
+                          ],
+                          "type": "object"
+                        }
+                      ],
+                      "description": "Kiểu ra có tên cho lớp (`fade`, `sink`)."
                     },
                     "fx": {
                       "description": "Mã hiệu ứng hình ảnh.",
@@ -5833,6 +5916,46 @@
                         "FX-28",
                         "FX-29"
                       ]
+                    },
+                    "keys": {
+                      "anyOf": [
+                        {
+                          "type": "array"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "$lang": {
+                              "type": "object"
+                            }
+                          },
+                          "required": [
+                            "$lang"
+                          ],
+                          "type": "object"
+                        }
+                      ],
+                      "description": "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate}]`."
+                    },
+                    "mask": {
+                      "anyOf": [
+                        {
+                          "type": "object"
+                        },
+                        {
+                          "additionalProperties": false,
+                          "properties": {
+                            "$lang": {
+                              "type": "object"
+                            }
+                          },
+                          "required": [
+                            "$lang"
+                          ],
+                          "type": "object"
+                        }
+                      ],
+                      "description": "Mặt nạ theo chủ thể `{\"subject\": ..., \"feather\": ...}` hoặc hộp `box`."
                     },
                     "source": {
                       "anyOf": [

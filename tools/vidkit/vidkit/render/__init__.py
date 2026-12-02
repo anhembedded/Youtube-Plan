@@ -1,5 +1,6 @@
 """render: turns scenes into frames and files (SAD section 4)."""
 from .contracts.benchmark_runner import BenchmarkRunner
+from .contracts.colour_grader import ColourGrader
 from .contracts.encoder import Encoder
 from .contracts.layer_profiler import LayerProfiler
 from .contracts.picture_sharer import PictureSharer
@@ -19,6 +20,7 @@ from .models.errors import RenderError
 
 __all__ = [
     "BenchmarkRunner",
+    "ColourGrader",
     "Encoder",
     "FrameSceneRenderer",
     "LayerProfiler",

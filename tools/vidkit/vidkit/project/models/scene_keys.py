@@ -40,6 +40,7 @@ TOP_KEYS: tuple[KeySpec, ...] = (
     KeySpec("picture_tones", "object", "Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`."),
     KeySpec("pack", "object", "Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`)."),
     KeySpec("registry", "object", "Sổ tra cứu dùng chung của video (`places`, `credits`, `pictures`, `regions`)."),
+    KeySpec("look", "string", "Tên tông màu ngách áp dụng khi dựng bản cuối (`D-197`, `VK-116`)."),
     KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
     KeySpec("schema", "integer", "Phiên bản giản đồ `scenes.json` (bí danh của `version`).", converted=True),
     KeySpec("$schema", "string", "Đường dẫn tới giản đồ JSON cho trình soạn thảo."),
@@ -113,6 +114,12 @@ COMMON_LAYER_KEYS: tuple[KeySpec, ...] = (
     KeySpec("span", "span", "Khoảng thời gian hiện `[bắt_đầu, kết_thúc]`."),
     KeySpec("source_y", "number", "Tọa độ dọc dòng nguồn cho lớp này.", converted=True),
     KeySpec("source_column", "any", "Cột ngang cho dòng nguồn (`[x0, x1]` hoặc tên)."),
+    KeySpec("enter", "string", "Kiểu vào có tên cho lớp (`rise`, `fade`, `pop`, `slide_left`, `slide_right`)."),
+    KeySpec("exit", "string", "Kiểu ra có tên cho lớp (`fade`, `sink`)."),
+    KeySpec("emphasis", "any", "Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`."),
+    KeySpec("keys", "list", "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate}]`."),
+    KeySpec("mask", "object", "Mặt nạ theo chủ thể `{\"subject\": ..., \"feather\": ...}` hoặc hộp `box`."),
+    KeySpec("blend", "string", "Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`)."),
     KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
 )
 
