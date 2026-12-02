@@ -84,10 +84,10 @@ Sau EPIC-034 còn bốn chỗ dễ vỡ đã tái hiện được và một số
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` (không `OPENCV_FOR_THREADS_NUM`) | Bốn mức đạt | Not done | Not done |
-| 2 | `tests/module/project/test_commands_outside_a_repository.py`, `TestDoctorOutsideARepository` | Đạt | Not done | Not done |
-| 3 | `tests/unit/project/test_frame_times.py` | Đạt | Not done | Not done |
-| 4 | Bảng sai số trong Notes | `sample` lệch dưới 50% | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` (không `OPENCV_FOR_THREADS_NUM`) | Bốn mức đạt | 2026-12-02, không `OPENCV_FOR_THREADS_NUM`: unit 357, module 832, integration 88, regression 48, đều OK | Pass |
+| 2 | `tests/module/project/test_commands_outside_a_repository.py`, `TestDoctorOutsideARepository` | Đạt | Trong lần chạy bốn mức trên | Pass |
+| 3 | `tests/unit/project/test_frame_times.py` | Đạt | Trong lần chạy bốn mức trên | Pass |
+| 4 | Bảng sai số trong Notes | `sample` lệch dưới 50% | Bảng trong Notes | Fail trên `VP-021_en` (+58% đến +84%); đạt trên `VP-011_en` |
 | 5 | Đọc diff | Khớp | Not done | Not done |
 
 - **Independent review:** cần (mã `vidkit`, D-070): một phiên mới chỉ đọc, trước khi đóng.
@@ -108,6 +108,6 @@ Sau EPIC-034 còn bốn chỗ dễ vỡ đã tái hiện được và một số
 - Test cũ đổi chỗ nối dây: bản giả `InProcessPool` của `tests/module/render/test_parallel.py` nhận thêm `mp_context`; unit test của ước lượng đếm 4 khung vẽ (1 khởi động + 3 đo).
 
 ## Resume
-- **Last verified (2026-12-02):** mã và test của bước 1 đến 3 viết xong; các test mới đạt; mức module chạy hết không biến môi trường (trước khi viết test mới).
-- **Chưa xong:** bảng sai số (bước 4, đang đo); bốn mức đầy đủ; rà độc lập.
-- **Next action:** ghi bảng sai số, chạy bốn mức, rà độc lập, đóng.
+- **Last verified (2026-12-02):** bốn mức test sạch không biến môi trường; bảng sai số trong Notes.
+- **Chưa xong:** tiêu chí 4 không đạt trên `VP-021_en` (chờ owner chọn (a) hay (b) ở Notes); rà độc lập (đang chạy); tiêu chí 1, 2, 3, 5 chờ rà.
+- **Next action:** ghi kết quả rà; làm theo lựa chọn (a) hay (b) của owner; đóng.
