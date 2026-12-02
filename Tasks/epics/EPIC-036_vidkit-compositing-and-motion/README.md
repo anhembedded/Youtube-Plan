@@ -36,8 +36,8 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-036A](incomplete/EPIC-036A_design-thirteen-capabilities.md) | Thiết kế 13 khả năng theo D-196, đo trước banding, bám chuyển động, chi phí dựng; chốt thứ tự (`Design` · Reasoning: `High`) | EPIC-035 | 🔴 | 🔵 Planned (`Ready`) |
-| [EPIC-036B](incomplete/EPIC-036B_review-design.md) | Rà độc lập bản thiết kế của A (`Review` · Reasoning: `High`) | A | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-036A](completed/EPIC-036A_design-thirteen-capabilities.md) | Thiết kế 13 khả năng theo D-196, đo trước banding, bám chuyển động, chi phí dựng; chốt thứ tự (`Design` · Reasoning: `High`) | EPIC-035 | 🔴 | ✅ Done (2026-12-02) |
+| [EPIC-036B](incomplete/EPIC-036B_review-design.md) | Rà độc lập bản thiết kế của A (`Review` · Reasoning: `High`) | A | 🟡 | 🔵 Planned (`Ready`) |
 | [EPIC-036L](incomplete/EPIC-036L_linear-sixteen-bit-compositing.md) | Ghép màu tuyến tính 16 bit, lint banding (`Execution` · Reasoning: `High`) | B (thứ tự) | 🔴 | 🔵 Planned (`Blocked`) |
 | [EPIC-036J](incomplete/EPIC-036J_motion-tracking.md) | Bám chuyển động trên footage (`Execution` · Reasoning: `High`) | B (thứ tự) | 🔴 | 🔵 Planned (`Blocked`) |
 | [EPIC-036C](incomplete/EPIC-036C_parenting-and-null.md) | Lớp cha và null object (`Execution` · Reasoning: `High`) | B | 🟡 | 🔵 Planned (`Blocked`) |
@@ -54,7 +54,7 @@
 | [EPIC-036P](incomplete/EPIC-036P_guides-and-workflows.md) | Đưa vào hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | C đến O | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-036Q](incomplete/EPIC-036Q_review-c-to-p.md) | Rà độc lập C đến P (`Review` · Reasoning: `High`) | P | 🟡 | 🔵 Planned (`Draft`) |
 
-Thứ tự chạy của C đến O do A chốt. Gợi ý ban đầu: C (lớp cha), D (adjustment layer), E (easing) làm nền trước, vì J, K, M, N dựa vào lớp cha và đường cong.
+Thứ tự chạy của C đến O do A chốt ([D-199](../../../Docs/Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) §2.1): C, D, E, F, G, H, I, K, M, N, O, J, L; C, D, E làm nền vì J, K, M, N dựa vào lớp cha và đường cong; J và L cuối vì chờ owner (Q-047, Q-048). Cả 13 task chờ Q-049 và rà của B.
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

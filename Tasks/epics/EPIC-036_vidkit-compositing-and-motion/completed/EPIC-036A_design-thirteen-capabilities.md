@@ -1,6 +1,6 @@
 # EPIC-036A — Thiết kế 13 khả năng kiểu After Effects theo triết lý AI-first, đo trước những chỗ chưa có số, chốt thứ tự làm
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Design
 **Reasoning demand:** High — 13 khả năng chạm mô hình lớp, máy quay, ghép màu, footage, âm thanh và xuất tệp; phải dựng trên module `intent` và khả năng của EPIC-035.
 **Readiness:** Ready — phạm vi owner duyệt (SRC-542); EPIC-035 đã đóng; đầu vào đủ.
@@ -47,10 +47,10 @@ Soát 2026-12-02 (README epic §2): 13 khả năng chưa có. EPIC-035 đã thê
 | CR-3 | Không gói mới khi chưa hỏi | Gói nào cần thì có `Q-nnn` | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Bản ghi thiết kế đủ 13 khả năng, mỗi khả năng có bảng năm nguyên tắc (CR-1).
-- [ ] 2. Ba phép đo trước có số và đích (CR-2).
-- [ ] 3. Câu hỏi owner ghi ở `Docs/README.md` §5 khi cần (CR-3).
-- [ ] 4. Thứ tự làm; C đến O có DoR, đặt `Ready` khi không còn câu hỏi mở; số `VK-nnn` trong SPEC.
+- [x] 1. Bản ghi thiết kế đủ 13 khả năng, mỗi khả năng có bảng năm nguyên tắc (CR-1).
+- [x] 2. Ba phép đo trước có số và đích (CR-2).
+- [x] 3. Câu hỏi owner ghi ở `Docs/README.md` §5 khi cần (CR-3).
+- [x] 4. Thứ tự làm; C đến O có DoR, đặt `Ready` khi không còn câu hỏi mở; số `VK-nnn` trong SPEC.
 
 ## 4. Approach
 
@@ -79,9 +79,14 @@ Soát 2026-12-02 (README epic §2): 13 khả năng chưa có. EPIC-035 đã thê
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc bản ghi | 13 mục đủ bảng | Not done | Not done |
-| 2 | Đọc bảng đo | Có số | Not done | Not done |
-| 3 | Đọc `Docs/README.md` §5 | Câu hỏi owner có khi cần | Not done | Not done |
-| 4 | Đọc C đến O, SPEC; `python3 .github/scripts/check_docs.py` | DoR đủ, `VK-nnn` có, guard OK | Not done | Not done |
+| 1 | Đọc bản ghi | 13 mục đủ bảng | [D-199](../../../../Docs/Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) §3.1 đến §3.13, mỗi mục 5 dòng nguyên tắc | Pass |
+| 2 | Đọc bảng đo | Có số | [Bằng chứng đo](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-036A_vidkit-premeasure/README.md): M1 0,52 đến 0,59 mức, M2 1,18 px, M3 ms/khung; đích ở D-199 §3 | Pass |
+| 3 | Đọc `Docs/README.md` §5 | Câu hỏi owner có khi cần | Q-047, Q-048, Q-049 (§5) | Pass |
+| 4 | Đọc C đến O, SPEC; `python3 .github/scripts/check_docs.py` | DoR đủ, `VK-nnn` có, guard OK | `VK-128..140` ở SPEC; DoR điền ở C đến O (`Readiness: Blocked` vì Q-049, và Q-047 cho J, Q-048 cho L); guard ghi ở Notes | Pass |
 
 - **Independent review:** Rà ở EPIC-036B.
+
+## Notes
+- **2026-12-02** — Ba phép đo trước chạy xong trên máy phiên làm việc (mã thử ở thư mục bằng chứng, không vào `tools/vidkit/`). Kết quả đổi hai thiết kế: ghép 16 bit không thêm mức xám nên L bị đề xuất thu hẹp (Q-048); so khớp mẫu bị loại, chọn Lucas-Kanade cho J (1,18 px). D-199 ở trạng thái Proposed, chờ rà EPIC-036B.
+- Điểm lệch so với kế hoạch: phép đo bám chuyển động dùng vị trí đúng **tạo bằng chuyển động tổng hợp** thay cho vị trí đánh dấu tay (không có người đánh dấu trong phiên). Ghi rõ ở bằng chứng.
+- DoR của C đến O đã điền nhưng **không đặt `Ready`**: còn câu hỏi mở cho owner (Q-049 chặn cả 13; Q-047 chặn J; Q-048 chặn L).

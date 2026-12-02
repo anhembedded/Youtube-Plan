@@ -184,6 +184,19 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-125 | Lệnh `video-motion` báo cáo chuyển động bằng số (tốc độ px/s, đoạn đứng yên, độ dài lia, rung) hỗ trợ `--json` | D-197 §3.12 | Test: tính vận tốc/đứng yên; integration `--json` | M4 · B |
 | VK-126 | Chuyển cảnh có tên (`transition` / `join.style`) tra bảng chuyển cảnh trong gói ngách; `--info` in tại điểm nối | D-197 §3.13 | Test: tra tên gói; gợi ý `difflib` khi sai tên | M4 · B |
 | VK-127 | Component Remotion dùng chung (`remotion/src/shared/`) với khai báo props có kiểu để `SceneFileReader` kiểm trước khi dựng | D-197 §3.14 | Test: props sai kiểu có `pointer`+`fix`; integration render 1s | M4 · B |
+| VK-128 | Lớp cha và null object: `follow` cộng dồn biến đổi của lớp cha; lớp `null` không vẽ | D-199 §3.1 | Test: cộng dồn hai-ba cấp; vòng cha-con bị bắt có `pointer`+`fix`; nhãn đi theo ảnh khi máy quay lia | M4 · S |
+| VK-129 | Adjustment layer: `adjust` áp `look` cho kết quả các lớp bên dưới trong khoảng của nó | D-199 §3.2 | Test: chỉ ảnh hưởng lớp bên dưới; `--compare` có/không | M4 · S |
+| VK-130 | Đường cong easing tùy ý có tên và `bezier`; `video-motion` báo đỉnh tốc độ | D-199 §3.3 | Test: hai đầu bằng 0 và 1; `bezier` khớp bảng chuẩn; tên sai có gợi ý `difflib` | M4 · S |
+| VK-131 | Trim path và write-on cho mọi lớp hình vẽ | D-199 §3.4 | Test: độ dài cắt đúng; trim 0..1 giống ảnh vàng | M4 · S |
+| VK-132 | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (glow, film-grain, vignette, light-sweep, chromatic-offset) | D-199 §3.5 | Test: mỗi hiệu ứng có ảnh vàng; hạt giống cố định; hợp đồng `Layer` (VK-47) | M4 · S |
+| VK-133 | Particle có hạt giống cố định, trần số hạt có lint | D-199 §3.6 | Test: cùng hạt giống cùng ảnh; trần hạt bị lint bắt | M4 · S |
+| VK-134 | Time remap, freeze frame và reverse cho footage neo vào mốc lời | D-199 §3.7 | Test: ánh xạ thời gian đúng; đoạn đảo đúng thứ tự; âm thanh đồng bộ | M4 · S |
+| VK-135 | Bám chuyển động `video-track` ghi `track.json`, dựng không cần OpenCV | D-199 §3.8 | Test: sai số dưới đích trên đường biết trước; cờ mất dấu; dựng không import OpenCV | M4 · S |
+| VK-136 | Puppet và mesh warp cho ảnh tĩnh theo ghim | D-199 §3.9 | Test: ghim cố định đứng yên; không có lỗ trong ảnh (VK-05) | M4 · S |
+| VK-137 | Độ chính xác cao ở lớp tạo chuyển màu, dithering ở lần làm tròn cuối và lint banding | D-199 §3.10 | Test: cùng hạt giống cùng ảnh; lint bắt gradient có bậc dài | M4 · S |
+| VK-138 | Camera 3D và độ sâu trường ảnh (`depth`, `focus`) | D-199 §3.11 | Test: lớp ở tiêu cự không mờ; lớp tĩnh chỉ mờ một lần | M4 · S |
+| VK-139 | Chuyển động theo âm thanh (`react`) qua đường bao âm lượng | D-199 §3.12 | Test: đường bao khớp tín hiệu; im lặng thì đứng yên | M4 · S |
+| VK-140 | Xuất có alpha (`--alpha`) và proxy (`--proxy`) | D-199 §3.13 | Test: tệp có kênh alpha; chuỗi PNG đúng số khung; proxy nhỏ hơn nguồn | M4 · S |
 
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
@@ -195,7 +208,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | M4 | `niche`, tình huống mẫu | VK-17, 36 đến 38 | Hồ sơ AMN-8 và năm tình huống mẫu có test |
 | M5 | Video 06 và tài liệu | Toàn bộ yêu cầu B còn lại | Video 06 dựng lại bằng vidkit; `render_lib.py` có thể gỡ |
 
-Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng (riêng `VK-113..127` của `EPIC-035` giữ tạm mức `S` ở pha thiết kế để `test_traceability.py` không đỏ sớm, và từng task `EPIC-035D..R` nâng lên `B` cùng commit với test của nó).
+Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng (riêng `VK-113..127` của `EPIC-035` và `VK-128..140` của `EPIC-036` giữ tạm mức `S` ở pha thiết kế để `test_traceability.py` không đỏ sớm, và từng task `EPIC-035D..R`, `EPIC-036C..O` nâng lên `B` cùng commit với test của nó).
 
 ## 5. Ngoài phạm vi
 - Giao diện đồ họa xem trước (Remotion Studio, SRC-333): đã có dựng một khung (VK-02) và tờ ghép từng giây (VK-27).

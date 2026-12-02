@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Review
 **Reasoning demand:** High — rà 13 thiết kế và ba phép đo, ngữ cảnh mới, chỉ đọc.
-**Readiness:** Draft — chờ A.
+**Readiness:** Ready — D-199 và bằng chứng đo của A đã có.
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🟡 — lỗi thiết kế lọt vào 13 task cài đặt.
 **Size:** M — có thể nhiều vòng.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036A](EPIC-036A_design-thirteen-capabilities.md)
+**Depends on:** [EPIC-036A](../completed/EPIC-036A_design-thirteen-capabilities.md)
 
 ---
 

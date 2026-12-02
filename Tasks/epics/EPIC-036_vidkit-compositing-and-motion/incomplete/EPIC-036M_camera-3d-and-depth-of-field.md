@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — theo bản ghi thiết kế của EPIC-036A.
-**Readiness:** Blocked — chờ bản ghi thiết kế của EPIC-036A đạt rà (EPIC-036B); DoR điền ở EPIC-036A.
+**Readiness:** Blocked — DoR đã điền theo D-199; chờ EPIC-036B đạt rà và Q-049 owner trả lời (`Docs/README.md` §5).
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🟡 — làm dựng chậm hơn đích hay đổi ảnh vàng không có lý do.
 **Size:** L — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** EPIC-036C (thứ tự do A chốt)
+**Depends on:** [EPIC-036K](EPIC-036K_puppet-and-mesh-warp.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 
@@ -29,10 +29,11 @@
 | `.agents/rules/vidkit-code-rules.md` | §1 đến §10 | Authoritative | bản ở `main` 2026-12-02 |
 | `tools/vidkit/docs/SAD.md` | §1, §4, §7 | Authoritative | bản ở `main` 2026-12-02 |
 | `Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md`, `Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md` | toàn bộ | Authoritative | bản ở `main` 2026-12-02 |
-| Bản ghi thiết kế của EPIC-036A | mục của khả năng này | Authoritative | sau B |
+| [D-199](../../../../Docs/Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) | §3.11 (mục của khả năng này), §1.2, §2, §4 | Authoritative | 2026-12-02, sau EPIC-036B |
+| [Bằng chứng đo EPIC-036A](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-036A_vidkit-premeasure/README.md) | M1 đến M3 | Reference | 2026-12-02 |
 
 ### 1.4 Scope
-- **In-scope:** Độ sâu lấy từ thứ tự lớp hay khóa `depth`; tiêu điểm theo hộp chủ thể; DOF làm mờ theo khoảng cách; `video-motion` báo độ sâu và tiêu điểm. Test bốn mức, `VK-nnn` lên mốc `B`, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
+- **In-scope:** `depth: <số>` ở lớp, camera có `z`, `tilt`, `fov`; `focus: <độ sâu | chủ thể>` làm mờ lớp ngoài tiêu cự. Nơi đặt: `scene` (mở rộng `parallax_layer` đã có của EPIC-035: phép chiếu phối cảnh `PERSPECTIVE` của Pillow), `fx` (`DepthBlur`). Test bốn mức, `VK-138` lên mốc `B` ở SPEC, USAGE, `KEYS.md`, `use-vidkit` cùng commit.
 - **Out-of-scope:** khả năng khác của epic; đổi khả năng của EPIC-035.
 - **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của D-196 và §10 quy tắc mã (khóa ý định có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`/`--compare`, lỗi có `pointer` và `fix`); dùng lại module `intent` và các khả năng của EPIC-035, không làm bản thứ hai.
 
@@ -50,19 +51,21 @@
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** theo mục của khả năng này trong bản ghi của EPIC-036A.
-- **Rationale:** D-196 và bản ghi của A.
-- **Decision / authority reference:** bản ghi của EPIC-036A (chờ).
+- **Locked option / approach:** D-199 §3.11: `depth: <số>` ở lớp, camera có `z`, `tilt`, `fov`; `focus: <độ sâu | chủ thể>` làm mờ lớp ngoài tiêu cự. Nơi đặt: `scene` (mở rộng `parallax_layer` đã có của EPIC-035: phép chiếu phối cảnh `PERSPECTIVE` của Pillow), `fx` (`DepthBlur`).
+- **Rationale:** D-196 năm nguyên tắc; ba phép đo trước của EPIC-036A đặt đích chi phí (D-199 §1.1).
+- **Decision / authority reference:** D-199 §3.11; SRC-542.
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | Theo bản ghi A | Cài đặt | Khả năng chạy |
-| 2 | Test | Bốn mức | Sạch |
-| 3 | Tài liệu | USAGE, `KEYS.md`, `use-vidkit` | Khớp mã |
+| 1 | `contracts/` của module ở bảng "Nơi đặt", `models/` (kiểu giá trị theo Q-049) | Viết lớp trừu tượng và kiểu đông cứng, docstring có ví dụ chạy được | Hợp đồng đủ, test hợp đồng tự chạy (VK-47) |
+| 2 | `impl/`, `layer_factories.py`, `scene_keys.py`, `intent_keys.py`, danh mục khoá (`VK-98`) | Cài đặt và đăng ký khoá; mặc định lấy từ gói ngách | Khoá chạy, khoá sai có `pointer` và `fix` |
+| 3 | `--info`, lint, `video-motion` hay `--compare` | Thêm đầu ra máy đọc được theo D-199 §3.11 | Kiểm được không cần mắt |
+| 4 | `tests/unit`, `module`, `integration`, `regression` | Viết test mang tên `VK-138`; đo chi phí trên mã thật | Test: lớp ở tiêu cự không mờ; bán kính mờ tăng theo khoảng cách; lớp tĩnh chỉ mờ một lần (đếm lần gọi). |
+| 5 | SPEC (`VK-138` từ `S` lên `B`), `test_traceability.py`, USAGE, `KEYS.md`, `use-vidkit/SKILL.md` | Cập nhật cùng commit | Tài liệu khớp mã; `check_docs.py` sạch |
 
 ### 4.3 Conditional handling and stop conditions
-- **Conditional handling:** chốt ở EPIC-036A.
+- **Conditional handling:** chi phí đo trên mã thật vượt đích của D-199 §3.11 (dưới +20% chỉ khi khai `focus`, 0% khi không.): tắt mặc định, ghi lý do ở Notes và `GOLDEN.md` nếu ảnh vàng đổi. Không dùng gói ngoài D-116.
 - **Stop conditions:** cần gói bên thứ ba; chi phí vượt đích; ảnh vàng đổi không có lý do.
 
 ## 5. Output
@@ -73,7 +76,8 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và một dự án thật | Kết quả ở AC 1 | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-138` | Not done | Not done |
+| 2 | Chạy trên dự án mẫu và một dự án thật; đầu ra máy đọc được theo D-199 §3.11 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
 
 - **Independent review:** Rà ở EPIC-036Q.

@@ -1,0 +1,54 @@
+# De-risk — EPIC-036A ba phép đo trước cho 13 khả năng của `vidkit`
+
+| Field | Value |
+| :--- | :--- |
+| Version | 0.1 (Complete) |
+| Status | Ba phép đo đã chạy (2026-12-02), trên máy phiên làm việc (Linux, 4 lõi, Python 3.13, NumPy 2.5.3, OpenCV 5.1.0, Pillow 13.0.0) |
+| Inputs | [Task EPIC-036A](../../../../../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/completed/EPIC-036A_design-thirteen-capabilities.md) |
+| Next step | [D-199](../../../../Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) dùng ba kết quả này làm đích chi phí và độ chính xác |
+
+**Revision history**
+
+| Version | Date | Description |
+| :--- | :--- | :--- |
+| 0.1 | 2026-12-02 | M1 banding, M2 bám chuyển động, M3 chi phí dựng |
+
+Mã đo (ba tệp `m1_banding.py`, `m2_tracking.py`, `m3_cost.py`) nằm cạnh tệp này làm bằng chứng, không thuộc `tools/vidkit/`. Mọi số dưới đây là **số đo trên máy này, mã thử**, không phải đo trên máy Windows của owner; số tuyệt đối đổi theo máy, tỉ lệ thì ít đổi hơn.
+
+## Summary
+| ID | Question (short) | Verdict | Effect |
+| :--- | :--- | :--- | :--- |
+| M1 | Ghép 16 bit có giảm banding ở cảnh tối không | Giảm sai số cộng dồn nhưng không thêm mức xám; ghép tuyến tính đắt gấp 80 lần | Không bật mặc định; thu hẹp EPIC-036L (xem [D-199](../../../../Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) §3.10, câu hỏi Q-048) |
+| M2 | OpenCV bám được vùng trên ảnh tư liệu chính xác đến đâu | Lucas-Kanade kim tự tháp đạt sai số trung bình 1,18 px; so khớp mẫu có cập nhật trôi 10,9 px | Chọn Lucas-Kanade; bám là lệnh tiền xử lý, dựng không cần OpenCV |
+| M3 | Chi phí dựng thêm của particle, mesh warp, DOF, ghép tuyến tính | Particle và mesh warp rẻ; DOF năm lớp đầy độ phân giải và ghép tuyến tính quá đắt | Đích chi phí và cách giảm ghi ở D-199 |
+
+## M1 — Banding và ghép 16 bit
+- **Cách đo.** 12 khung lấy đều từ `VP-021_en` (bản dựng `.mkv`, 1920×1080, 2026-12-02); giữ 9 khung có độ sáng trung bình dưới 90 (cảnh tối). Chuỗi thử bốn phép (làm tối, vignette, phủ màu 60%, nâng sáng 1,8 lần) chạy hai cách: làm tròn về 8 bit sau mỗi phép (như ghép 8 bit hiện tại) và giữ số thực đến phép cuối. Đếm số mức xám dùng trong vùng tối (dưới 64) và tỉ lệ điểm tối nằm ở bậc chênh một mức.
+- **Kết quả.** Số mức xám trong vùng tối **bằng nhau** (54 đến 56 mức) ở cả hai cách, trên cả 9 khung (một khung 54 so với 55). Sai số trung bình do làm tròn cộng dồn của chuỗi 8 bit so với chuỗi số thực: **0,52 đến 0,59 mức** (trên thang 255). Tỉ lệ bậc một mức không giảm khi dùng số thực (0,04 đến 0,32).
+- **Đọc.** Nguồn đã là ảnh 8 bit: số thực không tạo thêm mức mà nguồn không có. Chỗ ghép 16 bit có thể giúp là chuyển màu **do chính `vidkit` tạo ra** (vignette, ánh sáng, chuyển màu nền) và làm tròn sai số cộng dồn dưới một mức. Đó là điều chỉnh bằng dithering ở lần làm tròn cuối, không cần ghép tuyến tính cả khung.
+- **Giới hạn.** Chuỗi thử là bốn phép giả lập, không phải đường dựng thật của `vidkit`; chín khung của một video; đo bằng số, chưa có người xem so sánh; không có đo trên gradient do `vidkit` sinh. Bản mã hóa cuối là `yuv420p` 8 bit nên mọi cách đều bị lượng tử một lần nữa.
+
+## M2 — Bám chuyển động bằng OpenCV
+- **Cách đo.** Không có người đánh dấu tay trong phiên này, nên vị trí đúng được **tạo**: lấy 12 khung `VP-021_en`, dịch/phóng/xoay theo một đường biết trước 60 khung (lệch tối đa 120 px, phóng 1,0 đến 1,25 lần, xoay 6 độ), làm mờ 1,2 px và thêm nhiễu Gaussian (độ lệch chuẩn 3), rồi bám tâm khung và so với vị trí đúng. Hai phương pháp: Lucas-Kanade kim tự tháp (25 điểm quanh tâm, khớp phép biến đổi đồng dạng) và so khớp mẫu có cập nhật mẫu mỗi khung.
+- **Kết quả (1920×1080).**
+
+| Phương pháp | Sai số trung bình | Sai số tệ nhất | Sai số ở khung cuối (trung vị) | Khung > 10 px ở cuối | ms/khung |
+| :--- | :-: | :-: | :-: | :-: | :-: |
+| Lucas-Kanade kim tự tháp | 1,18 px | 19,3 px | 0,53 px | 1/12 | 3,7 |
+| So khớp mẫu có cập nhật | 10,88 px | 97 px | 19,06 px | 10/12 | 1,0 |
+
+- **Đọc.** 1,18 px trên khung 1920 px là 0,06% chiều rộng, đạt đích "dưới 2% chiều rộng" của README epic nếu đường thật giống đường thử. Một trong 12 ảnh mất dấu (tệ nhất 19,3 px, ảnh ít chi tiết), nên bám phải có kiểm tra tin cậy (sai số tiến-lùi) và cờ cảnh báo, không im lặng.
+- **Giới hạn.** Chuyển động tổng hợp trên ảnh tĩnh không phải clip có vật chuyển động, bị che khuất hay đổi sáng; chưa có đánh dấu tay; một đường chuyển động; 12 ảnh của một video.
+
+## M3 — Chi phí dựng thêm (ms/khung, trung bình 20 lần, một tiến trình)
+
+| Phép đo | 854×480 | 1920×1080 | So với một khung dựng thật |
+| :--- | :-: | :-: | :--- |
+| 100 hạt (sprite 24 px, `alpha_composite`) | 1,3 | 2,4 | khoảng 2% của 116 ms (mốc `VP-022_en` ở D-197 §1.1) |
+| 500 hạt | 5,3 | 6,4 | khoảng 5,5% |
+| Mesh warp (`cv2.remap`, lưới dày) | 1,5 | 11,0 | khoảng 9,5% |
+| DOF năm lớp độ sâu, Gaussian đầy độ phân giải | 55,7 | 265,1 | khoảng +228% (quá đắt) |
+| Ghép tuyến tính float cho một lớp | 15,7 | 81,2 | gấp khoảng 115 lần ghép 8 bit (0,7 ms) |
+
+- **Mốc khung thật.** Lần chạy `preview` 854×480 của `VP-021_en`: 5.336 khung, `render and encode` 87,8 s với 3 tiến trình, tức khoảng 16,5 ms mỗi khung theo đồng hồ tường (`run-times.jsonl`). Mốc 1080p dùng 116 ms/khung của D-197 §1.1, là số của máy owner, không cùng máy với bảng trên: tỉ lệ chỉ để so cỡ.
+- **Giới hạn.** Ảnh nền là một khung thật nhưng các phép là phiên bản tối thiểu, chưa phải cài đặt vidkit; DOF thử là cách ngây thơ (không giảm độ phân giải, không lưu lớp tĩnh). Đây là cơ sở đặt đích, không phải kết quả cuối: mỗi task cài đặt đo lại trên mã thật.

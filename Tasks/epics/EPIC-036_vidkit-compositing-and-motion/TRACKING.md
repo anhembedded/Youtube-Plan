@@ -1,7 +1,7 @@
 # EPIC-036 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress (1/17)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -9,7 +9,7 @@
 
 ## 1. Schedule (Gantt)
 
-Các bar là ngày dự kiến, chạy một chuỗi; thứ tự C đến O do EPIC-036A chốt và có thể đổi.
+Các bar là ngày dự kiến, chạy một chuỗi; thứ tự C đến O do EPIC-036A chốt (D-199 §2.1): C D E F G H I K M N O J L; J và L cuối vì chờ owner.
 
 ```mermaid
 gantt
@@ -22,7 +22,7 @@ gantt
     Lap epic                               :done, s1, 2026-12-02, 1d
 
     section Design
-    EPIC-036A Thiet ke 13 kha nang          :a, after s1, 3d
+    EPIC-036A Thiet ke 13 kha nang          :done, a, 2026-12-02, 1d
     EPIC-036B Ra doc lap thiet ke           :b, after a, 2d
 
     section Work
@@ -33,15 +33,15 @@ gantt
     EPIC-036G Hieu ung anh sang chat lieu   :g, after f, 2d
     EPIC-036H Particle                      :h, after g, 2d
     EPIC-036I Time remap freeze reverse     :i, after h, 2d
-    EPIC-036J Bam chuyen dong               :j, after i, 3d
-    EPIC-036K Puppet va mesh warp           :k, after j, 3d
-    EPIC-036L Ghep mau 16 bit               :l, after k, 3d
-    EPIC-036M Camera 3D va DOF              :m, after l, 3d
+    EPIC-036K Puppet va mesh warp           :k, after i, 3d
+    EPIC-036M Camera 3D va DOF              :m, after k, 3d
     EPIC-036N Chuyen dong theo am thanh     :n, after m, 2d
     EPIC-036O Xuat alpha va proxy           :o, after n, 2d
+    EPIC-036J Bam chuyen dong               :j, after o, 3d
+    EPIC-036L Ghep mau 16 bit               :l, after j, 3d
 
     section Close
-    EPIC-036P Huong dan va quy trinh        :p, after o, 2d
+    EPIC-036P Huong dan va quy trinh        :p, after l, 2d
     EPIC-036Q Ra doc lap C den P            :q, after p, 2d
     Dong epic                              :milestone, m1, after q, 0d
 ```
@@ -52,7 +52,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-036A](incomplete/EPIC-036A_design-thirteen-capabilities.md) | Thiet ke 13 kha nang | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-036A](completed/EPIC-036A_design-thirteen-capabilities.md) | Thiet ke 13 kha nang | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
 | [EPIC-036B](incomplete/EPIC-036B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-036C](incomplete/EPIC-036C_parenting-and-null.md) | Lop cha va null | `main` / không PR | 🟡 | 🔵 Backlog | — |
 | [EPIC-036D](incomplete/EPIC-036D_adjustment-layer.md) | Adjustment layer | `main` / không PR | 🟡 | 🔵 Backlog | — |
@@ -77,6 +77,7 @@ gantt
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
+| 2026-12-02 | EPIC-036A | Đo trước ba chỗ (banding: ghép 16 bit không thêm mức xám; bám chuyển động: Lucas-Kanade 1,18 px; chi phí dựng); viết D-199 (Proposed), `VK-128..140`, DoR của C đến O; mở Q-047, Q-048, Q-049; C đến O giữ `Blocked` |
 
 ---
 
@@ -86,4 +87,6 @@ gantt
 | :--- | :--- | :--- | :--- |
 | EPIC-035 (module `intent`, keyframe mọi lớp, mask, 2.5D, `video-motion`) | Cả epic | Đã đóng 2026-12-02 | ✅ Resolved |
 | Bản ghi thiết kế của A đạt rà | C đến P | EPIC-036B | 🟡 Open |
-| NumPy hay gói mới (nếu thiết kế cần) | A, J, K, L, M | Owner duyệt qua `Q-nnn` | 🟡 Open |
+| Nhóm gói `tracking` cho bám chuyển động | J | Q-047, owner | 🟡 Open |
+| Thu hẹp ghép màu 16 bit | L | Q-048, owner | 🟡 Open |
+| 14 kiểu giá trị đông cứng mới (`VK-49`) | C đến O | Q-049, owner | 🟡 Open |
