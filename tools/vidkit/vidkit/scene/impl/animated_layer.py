@@ -110,7 +110,7 @@ class AnimatedLayer(Layer):
             nw, nh = max(1, round(img.width * scale)), max(1, round(img.height * scale))
             scaled = img.resize((nw, nh), Image.Resampling.BILINEAR)
             frame = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-            frame.paste(scaled, ((canvas.width - nw) // 2, (canvas.height - nh) // 2))
+            frame.paste(scaled, ((canvas.size[0] - nw) // 2, (canvas.size[1] - nh) // 2))
             img = frame
         if not math.isclose(rotate, 0.0):
             img = img.rotate(-rotate, resample=Image.Resampling.BILINEAR, expand=False)

@@ -61,9 +61,12 @@ def track_motion(cfg: object, scope, pointer: str) -> TrackMotion:
     path = (scope.folder or Path(".")) / str(cfg["file"])
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
-        entry, size = data["tracks"][str(cfg["name"])], data["size"]
-    except (OSError, ValueError, KeyError) as e:
+        entry = data["tracks"][str(cfg["name"])]
+        size = entry.get("size", data.get("size"))               # per track; the old file-wide `size` is the fallback
+        samples = tuple((float(s[0]), float(s[1]), float(s[2])) for s in entry["samples"])
+        if not samples or float(size[0]) <= 0:
+            raise ValueError("no samples or a width of 0")
+    except (OSError, ValueError, KeyError, IndexError, TypeError, AttributeError) as e:
         raise VidkitError(f"cannot read track {cfg['name']!r} from {path.name}: {e!r}", pointer=pointer, file=str(path), fix="make it with `vidkit video-track <clip> --box x0 y0 x1 y1 --name <name> --out <file>`") from e
-    samples = tuple((float(s[0]), float(s[1]), float(s[2])) for s in entry["samples"])
     origin = _number(cfg.get("from", samples[0][0]), "from", pointer)
     return TrackMotion(str(cfg["name"]), samples, tuple(float(v) for v in entry.get("lost", ())), scope.size[0] / float(size[0]), origin)

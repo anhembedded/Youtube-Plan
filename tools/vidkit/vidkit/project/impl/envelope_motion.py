@@ -33,9 +33,7 @@ class LazyEnvelope(EnvelopeSource):
 class EnvelopeMotion(LayerMotion):
     """`scale = 1 + amount * loudness` or `opacity = 1 - amount + amount * loudness`, read at `start + t` of the sound.
 
-    >>> from pathlib import Path
-
-from vidkit.audio import EnvelopeAnalyst, EnvelopeSamples
+    >>> from vidkit.audio import EnvelopeSamples
     >>> from vidkit.core import Span
     >>> EnvelopeMotion(EnvelopeSamples(1.0, (0.0, 1.0)), 0.0, "scale", 0.2).sample(1.0, Span(0, 2))[2]
     1.2

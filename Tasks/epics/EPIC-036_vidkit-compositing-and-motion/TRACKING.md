@@ -1,7 +1,7 @@
 # EPIC-036 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (16/17)
+- **Status:** 🟡 In progress (17/17)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -42,7 +42,7 @@ gantt
 
     section Close
     EPIC-036P Huong dan va quy trinh        :done, p, 2026-12-02, 1d
-    EPIC-036Q Ra doc lap C den P            :q, after p, 2d
+    EPIC-036Q Ra doc lap C den P            :done, q, 2026-12-02, 1d
     Dong epic                              :milestone, m1, after q, 0d
 ```
 
@@ -68,7 +68,7 @@ gantt
 | [EPIC-036N](completed/EPIC-036N_audio-reactive-motion.md) | Chuyen dong theo am thanh | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
 | [EPIC-036O](completed/EPIC-036O_alpha-export-and-proxy.md) | Xuat alpha va proxy | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
 | [EPIC-036P](completed/EPIC-036P_guides-and-workflows.md) | Huong dan va quy trinh | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
-| [EPIC-036Q](incomplete/EPIC-036Q_review-c-to-p.md) | Ra doc lap C den P | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036Q](completed/EPIC-036Q_review-c-to-p.md) | Ra doc lap C den P | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 
 ---
 
@@ -78,6 +78,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
 | 2026-12-02 | EPIC-036A | Đo trước ba chỗ (banding: ghép 16 bit không thêm mức xám; bám chuyển động: Lucas-Kanade 1,18 px; chi phí dựng); viết D-199 (Proposed), `VK-128..140`, DoR của C đến O; mở Q-047, Q-048, Q-049; C đến O giữ `Blocked` |
+| 2026-12-02 | EPIC-036Q | Rà C đến P; sửa 2 lỗi chặn và N1 đến N4, N7. |
 | 2026-12-02 | EPIC-036P | Cập nhật 6 hướng dẫn. |
 | 2026-12-02 | EPIC-036L | L: vignette số thực + dithering, lint LINT-BANDING; không làm --linear |
 | 2026-12-02 | EPIC-036J | J: video-track (Lucas-Kanade), khóa track, đo M2b trên clip thật |

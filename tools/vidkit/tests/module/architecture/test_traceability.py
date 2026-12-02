@@ -56,6 +56,9 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a shorter alpha PNG export left the frames of the earlier longer export in the folder (independent review of EPIC-036 C..P, 2026-12-02)": ("test_regression_a_shorter_png_export_leaves_no_old_frames", None),
+    "AnimatedLayer with a scale other than 1 used `canvas.width`, which does not exist, so `react` and scaled `keys` crashed when a frame was drawn (independent review of EPIC-036 C..P, 2026-12-02)": ("test_regression_scaled_animation_draws_a_real_frame", None),
+    "an `adjust`, `effect` or `warp` layer with `enter`, `keys`, `depth` or other wrapper keys read a clear canvas and turned the picture black with no error (independent review of EPIC-036 C..P, 2026-12-02)": ("test_regression_a_layer_that_reads_below_rejects_wrapper_keys", None),
     "a wrapping layer (animation, mask, depth) drew its inner layer on an opaque black surface, so a layer smaller than the frame hid everything under it (found while building EPIC-036O, 2026-12-02)": ("test_regression_a_wrapped_small_layer_keeps_what_lies_under_it", None),
     "`freeze: 0` was dropped because 0 == False, so a clip meant to hold its first frame played on (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_freeze_zero_is_a_freeze", None),
     "an untrimmed anchored circle changed from a 4 px ellipse to a 72-segment line (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_untrimmed_anchored_shape_matches_the_old_ellipse", None),

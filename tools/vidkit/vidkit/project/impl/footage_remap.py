@@ -20,6 +20,8 @@ def remapper_of(extra: dict, length: float, speed: float, scene: str) -> TimeRem
         raw = extra["time_map"]
         if not isinstance(raw, list) or not all(isinstance(p, (list, tuple)) and len(p) == 2 for p in raw):
             raise VidkitError("`time_map` is not a list of [layer seconds, clip seconds] pairs", scene=scene, fix="write `time_map: [[0, 0], [2, 1.5]]`")
+        if not all(isinstance(v, (int, float)) and not isinstance(v, bool) for p in raw for v in p):
+            raise VidkitError("`time_map` has a pair that is not two numbers", scene=scene, fix="write numbers only: `time_map: [[0, 0], [2, 1.5]]`")
         return PointRemap([TimeMapPoint(float(a), float(b)) for a, b in raw])
     if "freeze" in asked:
         return FreezeRemap(float(extra["freeze"]), speed)

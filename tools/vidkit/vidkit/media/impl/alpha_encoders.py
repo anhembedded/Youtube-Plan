@@ -27,6 +27,8 @@ class PngSequenceEncoder(Encoder):
         out = Path(out)
         made = not out.exists()
         out.mkdir(parents=True, exist_ok=True)
+        for old in out.glob("[0-9][0-9][0-9][0-9][0-9].png"):   # frames of an earlier, longer export
+            old.unlink()
         try:
             for i, raw in enumerate(frames, 1):
                 Image.frombytes("RGBA", composition.size, raw).save(out / f"{i:05d}.png")

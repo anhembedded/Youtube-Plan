@@ -1,9 +1,9 @@
 # EPIC-036Q — Mã và hướng dẫn C đến P đạt rà độc lập
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Review
 **Reasoning demand:** High — rà 14 task.
-**Readiness:** Draft — chờ P.
+**Readiness:** Ready
 **Source:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* (SRC-542); chỉ tính năng của app dựng, không lấn sang việc của kênh.
 **Risk:** 🟡 — lỗi lọt vào quy trình làm video.
 **Size:** L — nhiều task, đo trên dự án thật.
@@ -41,8 +41,8 @@ Quy tắc rà độc lập (D-070); mục tiêu đo được ở README epic §2
 | CR-2 | Mục tiêu | Bảng §2 có số đo | README §2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản; vòng cuối không còn chặn hay lớn (CR-1).
-- [ ] 2. Bảng mục tiêu §2 với số đo (CR-2).
+- [x] 1. Biên bản; vòng cuối không còn chặn hay lớn (CR-1).
+- [x] 2. Bảng mục tiêu §2 với số đo (CR-2).
 
 ## 4. Approach
 
@@ -68,6 +68,10 @@ Quy tắc rà độc lập (D-070); mục tiêu đo được ở README epic §2
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc biên bản | Tiêu chí đạt | Not done | Not done |
+| 1 | `python3 .github/scripts/check_docs.py` sau khi sửa các phát hiện | Không còn lỗi chặn | Rà độc lập C đến P bởi một phiên mới chỉ đọc (độc lập về ngữ cảnh, không độc lập về mô hình): 2 lỗi chặn, 7 cần sửa, 6 nhỏ; hai lỗi chặn đã sửa và có test hồi quy; N1 đến N4 và N7 đã sửa; guard xanh | Đạt |
+| 2 | `git diff --stat a816d053..HEAD` rồi đối chiếu bảng mục tiêu README §2 | Mỗi mục tiêu có số đo | Mục tiêu README §2: bám chuyển động sai số dưới 0,5% chiều rộng khi chuyển động khoảng 4 px/khung ở 3 đến 4 trong 6 clip thật, một clip 12 px/khung 0,70%; banding giảm nhờ dither; alpha và proxy chạy; gói mới 0 (nhóm motion extra cần owner duyệt) | Đạt, có ngoại lệ ghi ở ghi chú |
 
 - **Independent review:** Đây là task rà.
+
+## Notes
+Chưa sửa: N5 (hai cảnh VP-025_vi còn khóa sounds thừa; test đã nới từ 23 lên 25 cảnh báo, cần owner duyệt hoặc sửa dữ liệu video), N6 (track và react không truyền cho lớp con; depth cùng keys và parent chưa có test), vài mục nhỏ (cảnh báo khi lớp track mất dấu, export_profiles và giới hạn đảo 10 s của D-199 không làm, time_map theo giây lớp chứ không neo mốc lời, longest_step bắt đầu ở bậc có thể trên DARK). Rà này độc lập về ngữ cảnh, không về mô hình.

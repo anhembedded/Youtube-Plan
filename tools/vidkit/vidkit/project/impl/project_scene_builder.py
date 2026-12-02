@@ -93,10 +93,11 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         join = self._join(spec, fps)
 
         scenes: list[Scene] = []
+        envelopes = self._envelopes(project)                      # one per build, so each WAV is read once
         for k, s in enumerate(spec.scenes):
             f_count = slots[k].frames + (join.frames if k < len(slots) - 1 else 0)
             with guarded(name, s.name):
-                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects, self._envelopes(project), project.folder))
+                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects, envelopes, project.folder))
 
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())

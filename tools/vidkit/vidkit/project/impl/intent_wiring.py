@@ -142,9 +142,22 @@ def _depth_layer(layer: Layer, extra: dict) -> Layer:
     return DepthLayer(layer, blur, float(extra.get("tilt_deg", 0.0)), depth, focus)
 
 
+_WRAPPER_KEYS = ("mask", "blend", "enter", "exit", "emphasis", "keys", "depth", "tilt_deg", "parent", "track", "react")
+
+
+def _reject_wrapper_on_reader(spec: BaseLayerSpec, extra: dict, pointer: str) -> None:
+    """A layer that reads what lies below it (`adjust`, `effect`, `warp`) cannot be wrapped: the wrapper draws it on a clear canvas, so it would read nothing (VK-129)."""
+    if getattr(spec, "fx", None) not in ("adjust", "effect", "warp"):
+        return
+    bad = [k for k in _WRAPPER_KEYS if k in extra]
+    if bad:
+        raise VidkitError(f"layer `fx: {spec.fx}` reads what lies below it, so it cannot have {', '.join('`' + k + '`' for k in bad)}", pointer=pointer, fix="remove those keys, or put the effect on the layer that should move and use `span` to time the grade")
+
+
 def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: ParentRegistry | None = None, pointer: str = "") -> Layer:
     """Wrap `layer` with `MaskedLayer`, `AnimatedLayer` and parenting when AI-first keys are present (`VK-114`, `VK-115`, `VK-128`)."""
     extra = getattr(spec, "extra", {}) or {}
+    _reject_wrapper_on_reader(spec, extra, pointer)
     mask_cfg, blend_mode = extra.get("mask"), extra.get("blend")
     if mask_cfg or blend_mode:
         box, missing_subj = None, None

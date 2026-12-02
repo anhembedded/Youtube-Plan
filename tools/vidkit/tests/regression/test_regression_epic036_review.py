@@ -103,6 +103,41 @@ class TestRegressionEpic036Review(unittest.TestCase):
             self.assertEqual(canvas.image.getpixel((30, 30)), (0, 0, 255, 255))
             self.assertEqual(canvas.image.getpixel((3, 3)), (255, 0, 0, 255))
 
+    def test_regression_scaled_animation_draws_a_real_frame(self):
+        """Incident of 2026-12-02, independent review of EPIC-036 C..P: `AnimatedLayer` with scale other than 1 read `canvas.width`, which `PillowCanvas` lacks, so `react` (default `scale`) and `keys` with scale crashed on the first drawn frame; the old tests only asked for `--info`."""
+        from vidkit.scene import AnimatedLayer, KeyframeLayerMotion
+        ctx = make_ctx()
+        canvas = PillowCanvasFactory().create((40, 40), (0, 0, 255))
+        motion = KeyframeLayerMotion(((0.0, 0.0, 0.0, 1.5, 1.0, 0.0),))
+        AnimatedLayer(_Flat((255, 0, 0, 255), (0, 0, 40, 40)), motion).draw(canvas, 0.5, ctx)
+        self.assertEqual(canvas.image.getpixel((20, 20)), (255, 0, 0, 255))
+
+    def test_regression_a_layer_that_reads_below_rejects_wrapper_keys(self):
+        """Incident of 2026-12-02, independent review of EPIC-036 C..P: `adjust` with `enter`, `keys` or `depth` was drawn on a clear canvas, read nothing and turned the picture black with no error; now the read stops with a fix."""
+        import tempfile
+        from pathlib import Path
+        from vidkit.core import VidkitError
+        from vidkit.project.impl.intent_wiring import wrap_layer_ai_first
+        from vidkit.project.models.scene_model import BaseLayerSpec
+        spec = BaseLayerSpec(fx="adjust", extra={"enter": "fade"})
+        with self.assertRaises(VidkitError) as cm:
+            wrap_layer_ai_first(_Flat((1, 2, 3, 255), (0, 0, 9, 9)), spec, None, None, "SC-1/layers/1")
+        self.assertIn("enter", str(cm.exception))
+        self.assertTrue(cm.exception.fix)
+
+    def test_regression_a_shorter_png_export_leaves_no_old_frames(self):
+        """Incident of 2026-12-02, independent review of EPIC-036 C..P (VK-140): exporting a scene again after shortening it left the old `00061.png`... beside the new frames, so the sequence had the wrong length."""
+        import tempfile
+        from pathlib import Path
+        from vidkit.core import Composition
+        from vidkit.media.impl.alpha_encoders import PngSequenceEncoder
+        with tempfile.TemporaryDirectory() as tmp:
+            out, comp = Path(tmp) / "seq", Composition(2, 2, 10, 1.0)
+            frame = bytes(2 * 2 * 4)
+            PngSequenceEncoder().encode(iter([frame] * 5), comp, None, out)
+            PngSequenceEncoder().encode(iter([frame] * 2), comp, None, out)
+            self.assertEqual(len(list(out.glob("*.png"))), 2)
+
 
 if __name__ == "__main__":
     unittest.main()

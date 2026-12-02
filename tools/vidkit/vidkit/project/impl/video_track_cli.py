@@ -38,8 +38,7 @@ def run_video_track(args: argparse.Namespace, reporter=None, tracker: MotionTrac
     try:
         result = tracker.track(args.clip, tuple(args.box), args.start, args.end)
         data = json.loads(args.out.read_text(encoding="utf-8")) if args.out.is_file() else {"version": 1, "tracks": {}}
-        data["size"] = list(result.size)
-        data["tracks"][args.name] = {"clip": args.clip.name, "box": list(args.box), "from": args.start, "samples": [[round(v, 3) for v in s] for s in result.samples], "lost": [round(v, 3) for v in result.lost]}
+        data["tracks"][args.name] = {"clip": args.clip.name, "size": list(result.size), "box": list(args.box), "from": args.start, "samples": [[round(v, 3) for v in s] for s in result.samples], "lost": [round(v, 3) for v in result.lost]}
         args.out.parent.mkdir(parents=True, exist_ok=True)
         args.out.write_text(json.dumps(data, indent=1), encoding="utf-8")
         end = result.samples[-1][0]
