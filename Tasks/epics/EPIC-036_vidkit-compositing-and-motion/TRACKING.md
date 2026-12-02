@@ -1,0 +1,89 @@
+# EPIC-036 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — no deadline (Clarify C4).
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+Các bar là ngày dự kiến, chạy một chuỗi; thứ tự C đến O do EPIC-036A chốt và có thể đổi.
+
+```mermaid
+gantt
+    title EPIC-036 - vidkit compositing va chuyen dong
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    Lap epic                               :done, s1, 2026-12-02, 1d
+
+    section Design
+    EPIC-036A Thiet ke 13 kha nang          :a, after s1, 3d
+    EPIC-036B Ra doc lap thiet ke           :b, after a, 2d
+
+    section Work
+    EPIC-036C Lop cha va null               :c, after b, 2d
+    EPIC-036D Adjustment layer              :d, after c, 2d
+    EPIC-036E Duong cong easing             :e, after d, 1d
+    EPIC-036F Trim path va write-on         :f, after e, 2d
+    EPIC-036G Hieu ung anh sang chat lieu   :g, after f, 2d
+    EPIC-036H Particle                      :h, after g, 2d
+    EPIC-036I Time remap freeze reverse     :i, after h, 2d
+    EPIC-036J Bam chuyen dong               :j, after i, 3d
+    EPIC-036K Puppet va mesh warp           :k, after j, 3d
+    EPIC-036L Ghep mau 16 bit               :l, after k, 3d
+    EPIC-036M Camera 3D va DOF              :m, after l, 3d
+    EPIC-036N Chuyen dong theo am thanh     :n, after m, 2d
+    EPIC-036O Xuat alpha va proxy           :o, after n, 2d
+
+    section Close
+    EPIC-036P Huong dan va quy trinh        :p, after o, 2d
+    EPIC-036Q Ra doc lap C den P            :q, after p, 2d
+    Dong epic                              :milestone, m1, after q, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-036A](incomplete/EPIC-036A_design-thirteen-capabilities.md) | Thiet ke 13 kha nang | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-036B](incomplete/EPIC-036B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036C](incomplete/EPIC-036C_parenting-and-null.md) | Lop cha va null | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036D](incomplete/EPIC-036D_adjustment-layer.md) | Adjustment layer | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036E](incomplete/EPIC-036E_easing-curves.md) | Duong cong easing | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-036F](incomplete/EPIC-036F_trim-path-and-write-on.md) | Trim path va write-on | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-036G](incomplete/EPIC-036G_light-and-texture-effects.md) | Hieu ung anh sang chat lieu | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036H](incomplete/EPIC-036H_particles.md) | Particle | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036I](incomplete/EPIC-036I_time-remap-freeze-reverse.md) | Time remap freeze reverse | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-036J](incomplete/EPIC-036J_motion-tracking.md) | Bam chuyen dong | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-036K](incomplete/EPIC-036K_puppet-and-mesh-warp.md) | Puppet va mesh warp | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036L](incomplete/EPIC-036L_linear-sixteen-bit-compositing.md) | Ghep mau 16 bit | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-036M](incomplete/EPIC-036M_camera-3d-and-depth-of-field.md) | Camera 3D va DOF | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-036N](incomplete/EPIC-036N_audio-reactive-motion.md) | Chuyen dong theo am thanh | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-036O](incomplete/EPIC-036O_alpha-export-and-proxy.md) | Xuat alpha va proxy | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-036P](incomplete/EPIC-036P_guides-and-workflows.md) | Huong dan va quy trinh | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-036Q](incomplete/EPIC-036Q_review-c-to-p.md) | Ra doc lap C den P | `main` / không PR | 🟡 | 🔵 Backlog | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| EPIC-035 (module `intent`, keyframe mọi lớp, mask, 2.5D, `video-motion`) | Cả epic | Đã đóng 2026-12-02 | ✅ Resolved |
+| Bản ghi thiết kế của A đạt rà | C đến P | EPIC-036B | 🟡 Open |
+| NumPy hay gói mới (nếu thiết kế cần) | A, J, K, L, M | Owner duyệt qua `Q-nnn` | 🟡 Open |
