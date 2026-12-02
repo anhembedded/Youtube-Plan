@@ -1,10 +1,9 @@
-"""The estimate of a build's running time, from past builds or from a few drawn frames (D-191 3.7, VK-112)."""
+"""The estimate of a build's running time from earlier builds (D-191 3.7, D-195, VK-112)."""
 from __future__ import annotations
 
 from collections.abc import Mapping
 
-from vidkit.core import Composition, Ctx
-from vidkit.render import SceneRenderer, Stopwatch
+from vidkit.core import Composition
 
 from ..contracts.run_estimator import RunEstimator
 from ..contracts.run_history import RunHistory
@@ -26,23 +25,18 @@ def size_text(composition: Composition) -> str:
 
 
 class StandardRunEstimator(RunEstimator):
-    """`history`: each phase of the latest build with the same quality, encoder and size, times the ratio of frames; `render and encode` also times the ratio of processes. `sample`: `samples` frames
-    that no motion layer covers, spread over the video and drawn one by one in this process after one warm-up frame that is not timed.
+    """`history`: each phase of the latest build with the same quality, encoder and size, times the ratio of frames; `render and encode` also times the ratio of processes. With no such build the
+    method is `none`: the build itself prints the time left once it has drawn part of the frames (`FrameSceneRenderer`, D-195).
 
-    >>> from vidkit.render import MonotonicStopwatch
-    >>> StandardRunEstimator(MonotonicStopwatch()).estimate.__name__
+    >>> StandardRunEstimator().estimate.__name__
     'estimate'
     """
 
-    def __init__(self, stopwatch: Stopwatch, samples: int = 3) -> None:
-        self._watch, self._samples = stopwatch, samples
-
-    def estimate(self, built, ctx: Ctx, renderer: SceneRenderer, quality: str, encoder: str, workers: int,
-                 measured: Mapping[str, float], history: RunHistory | None) -> RunEstimate:
+    def estimate(self, built, quality: str, encoder: str, workers: int, history: RunHistory | None) -> RunEstimate:
         composition = built.scene.composition
         entry = history.latest(quality, encoder, size_text(composition)) if history is not None else None
         past = self._from_history(entry, composition.frames, workers) if entry else None
-        return past or self._from_sample(built, ctx, renderer, workers, measured)
+        return past or RunEstimate(None, "none")
 
     @staticmethod
     def _from_history(entry: Mapping[str, object], frames: int, workers: int) -> RunEstimate | None:
@@ -55,34 +49,3 @@ class StandardRunEstimator(RunEstimator):
                 parts[name] = seconds * frames / before * (old_workers / workers if name == "render and encode" else 1.0)
         ordered = tuple((name, parts[name]) for name in (*PHASE_ORDER, *sorted(set(parts) - set(PHASE_ORDER))) if name in parts)
         return RunEstimate(sum(v for _, v in ordered), "history", ordered) if ordered else None
-
-    def _from_sample(self, built, ctx: Ctx, renderer: SceneRenderer, workers: int, measured: Mapping[str, float]) -> RunEstimate:
-        scene = built.scene
-        free = self._frames_without_motion(scene)
-        mean = self._mean_frame_seconds(scene, ctx, renderer, free)
-        render = None if mean is None else mean * scene.composition.frames / workers
-        values = {"scene build": measured.get("scene build"), "lint": measured.get("lint"), "motion render": None, "audio mix": None, "render and encode": render}
-        parts = tuple((name, values[name]) for name in PHASE_ORDER if name not in ("scene build", "lint") or values[name] is not None)
-        return RunEstimate(sum(v for _, v in parts if v is not None), "sample", parts)
-
-    @staticmethod
-    def _frames_without_motion(scene) -> list[int]:
-        """The frames no layer with footage (motion graphics or clips) covers: drawing those starts no motion render."""
-        composition, windows = scene.composition, []
-        for placed in scene.placed_layers():
-            if placed.layer.footage_clips():
-                windows.append((placed.offset / composition.fps + placed.layer.span[0], placed.offset / composition.fps + placed.layer.span[1]))
-        return [i for i in range(composition.frames) if not any(a <= composition.time_of(i) < b for a, b in windows)]
-
-    def _mean_frame_seconds(self, scene, ctx: Ctx, renderer: SceneRenderer, free: list[int]) -> float | None:
-        if not free:
-            return None
-        count = min(self._samples, len(free))
-        picks = [free[int((k + 0.5) * len(free) / count)] for k in range(count)]
-        renderer.frame(scene, picks[0], ctx)              # warm-up, not timed: loads the first sampled frame's pictures and the samplers' caches once (the other picks may still load cold, review T24-1)
-        total = 0.0
-        for i in picks:
-            started = self._watch.seconds()
-            renderer.frame(scene, i, ctx)
-            total += self._watch.seconds() - started
-        return total / count

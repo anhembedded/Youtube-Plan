@@ -206,7 +206,7 @@ class StandardBuildCommand(BuildCommand):
         self._repo_finder = repo_finder
         self._remuxer = remuxer or FfmpegRemuxer()
         self._preparer = motion_preparer or SequentialMotionPreparer(reporter, MonotonicStopwatch())
-        self._estimator = run_estimator or StandardRunEstimator(MonotonicStopwatch())
+        self._estimator = run_estimator or StandardRunEstimator()
         self._history_for = history_factory or (lambda out: JsonlRunHistory(out / "run-times.jsonl"))
 
     @staticmethod
@@ -284,10 +284,8 @@ class StandardBuildCommand(BuildCommand):
             if options.estimate_only:
                 self._reporter.info("estimate: none, --audio-only draws no frames")
             return
-        workers = workers_for(available_cores(), options.workers)
-        renderer = self._renderer(1) if callable(self._renderer) else self._renderer
         history = self._history_for(project.output)
-        found = self._estimator.estimate(built, ctx, renderer, options.quality, codec, workers, phases, history)
+        found = self._estimator.estimate(built, options.quality, codec, workers_for(available_cores(), options.workers), history)
         self._reporter.info(found.line())
         self._reporter.record_data("estimate", found.to_dict())
 

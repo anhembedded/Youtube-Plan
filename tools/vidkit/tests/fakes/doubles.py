@@ -345,5 +345,5 @@ class FakeMotionRenderer(MotionRenderer):
 class FakeRunEstimator(RunEstimator):
     """An estimator that always says the same thing and draws nothing, for tests that build a command around a scene that cannot be drawn."""
 
-    def estimate(self, built, ctx, renderer, quality, encoder, workers, measured, history):
-        return RunEstimate(0.0, "sample")
+    def estimate(self, built, quality, encoder, workers, history):
+        return RunEstimate(None, "none")

@@ -1,4 +1,4 @@
-"""Integration tests for the run-time estimate of `video-build` on the sample project (D-191 3.7, VK-112)."""
+"""Integration tests for the run-time estimate of `video-build` on the sample project (D-191 3.7, D-195, VK-112)."""
 from __future__ import annotations
 
 import json
@@ -37,20 +37,18 @@ class TestVideoBuildEstimate(unittest.TestCase):
         return sorted(p.relative_to(self.root).as_posix() for p in self.root.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
 
     def test_vk112_estimate_only_writes_no_file_and_gives_the_estimate_key(self):
-        """VK-112: `--estimate-only` exits 0, writes nothing (not the history, not `build/`), and the `estimate` key has seconds, method `sample` and null parts that cannot be known."""
+        """VK-112: `--estimate-only` exits 0, writes nothing (not the history, not `build/`), and with no earlier build the `estimate` key says method `none` with no seconds (D-195)."""
         before = self._files()
         r, data = self._build("--estimate-only")
         self.assertEqual((r.returncode, self._files()), (0, before), r.stderr[-400:])
         self.assertEqual(set(data["estimate"]), {"seconds", "method", "parts"})
-        self.assertEqual(data["estimate"]["method"], "sample")
-        self.assertGreater(data["estimate"]["seconds"], 0)
-        self.assertIsNone(data["estimate"]["parts"]["motion render"])
-        self.assertIsNone(data["estimate"]["parts"]["audio mix"])
+        self.assertEqual((data["estimate"]["method"], data["estimate"]["seconds"], data["estimate"]["parts"]), ("none", None, {}))
 
     def test_vk112_a_build_leaves_a_history_line_and_the_next_estimate_comes_from_it(self):
         """VK-112: after a build `build/run-times.jsonl` has one line with the encoder really chosen (never `auto`), the frames and the phase names printed as `phase ...`; the next estimate has method `history`."""
         r, data = self._build()
-        self.assertIn("estimate", data, r.stderr[-400:])     # the exit code is not the point here: the delivery row DL-3 may flag a build made without video-make
+        self.assertIn("estimate", data, r.stderr[-400:])
+        self.assertTrue(any("s left" in m["text"] for m in data["messages"]), "the build gives the time left while it draws (D-195)")
         lines = (self.proj / "build" / "run-times.jsonl").read_text(encoding="utf-8").splitlines()
         entry = json.loads(lines[-1])
         self.assertEqual(set(entry), {"quality", "workers", "encoder", "frames", "size", "phases"})
@@ -69,7 +67,7 @@ class TestVideoBuildEstimate(unittest.TestCase):
                            env=self.env, capture_output=True, text=True)
         data = json.loads(r.stdout)
         self.assertEqual(self._files(), before, r.stderr[-400:])
-        self.assertEqual((r.returncode, data["estimate"]["method"]), (0, "sample"), r.stderr[-400:])
+        self.assertEqual((r.returncode, data["estimate"]["method"]), (0, "none"), r.stderr[-400:])
         self.assertFalse([m for m in data["messages"] if "step 4" in m["text"] or "step 5" in m["text"]])
 
 

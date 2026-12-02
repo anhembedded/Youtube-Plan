@@ -13,10 +13,13 @@ from ..contracts.stopwatch import Stopwatch
 
 __all__ = ["FrameSceneRenderer"]
 
+ETA_AFTER = 0.05  # share of the frames drawn before the progress line gives the time left (owner, D-195): earlier the rate still carries the start-up
+
 
 class FrameSceneRenderer(SceneRenderer):
     """Renders frame by frame; each frame comes from `Scene.frame` alone, so order never matters (VK-01). A progress line is sent every
-    `report_every` frames with the rate, and a last line gives the time per frame (VK-32).
+    `report_every` frames with the rate, and, once `ETA_AFTER` of the frames are drawn, the seconds left at that rate (D-195); a last line gives the time
+    per frame (VK-32).
 
     >>> from vidkit.render import MonotonicStopwatch
     >>> FrameSceneRenderer(MonotonicStopwatch()).frame.__name__
@@ -51,7 +54,9 @@ class FrameSceneRenderer(SceneRenderer):
         for done, raw in enumerate(self._raw(scene, ctx), 1):
             yield raw
             if done % self._every == 0 and done < total:
-                ctx.reporter.info(f"{scene.name}: {done}/{total} frames, {done / max(self._watch.seconds() - start, 1e-9):.1f} frames/s")
+                rate = done / max(self._watch.seconds() - start, 1e-9)
+                left = f", about {(total - done) / rate:.0f} s left" if done >= total * ETA_AFTER else ""
+                ctx.reporter.info(f"{scene.name}: {done}/{total} frames, {rate:.1f} frames/s{left}")
         elapsed = self._watch.seconds() - start
         ctx.reporter.info(f"{scene.name}: {total} frames in {elapsed:.1f} s, {elapsed / total * 1000:.0f} ms per frame")
 
