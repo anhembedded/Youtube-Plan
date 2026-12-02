@@ -35,9 +35,9 @@ AI viết `scenes.json`; `VP-021_en` 5.790 dòng cho 533,6 s (đo 2026-12-02). �
 | `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/produce/VP-021_en/scenes.json` | mẫu cảnh thật, đếm khóa lặp | Reference | bản ở `main` |
 
 ### 1.4 Scope
-- **In-scope:** bản ghi triết lý (A) (triết lý AI-first: năm nguyên tắc, mỗi nguyên tắc có cách kiểm bằng máy; module `intent`: vị trí trong kiến trúc, mũi tên nhập, hợp đồng, cách báo lại đã dịch gì, quan hệ với `niche` và danh mục khóa); mục mới `§10 AI-first` trong `.agents/rules/vidkit-code-rules.md` (cần owner duyệt vì là quy tắc); hàng mới ở SAD §1 và §4; câu hỏi `Q-nnn` cho mọi giá trị mới cần `DATA_ALLOWLIST` hay quy tắc cần owner.
+- **In-scope:** bản ghi triết lý của EPIC-035A (triết lý AI-first: năm nguyên tắc, mỗi nguyên tắc có cách kiểm bằng máy; module `intent`: vị trí trong kiến trúc, mũi tên nhập, hợp đồng, cách báo lại đã dịch gì, quan hệ với `niche` và danh mục khóa); mục mới `§10 AI-first` trong `.agents/rules/vidkit-code-rules.md` (cần owner duyệt vì là quy tắc); hàng mới ở SAD §1 và §4; câu hỏi `Q-nnn` cho mọi giá trị mới cần `DATA_ALLOWLIST` hay quy tắc cần owner.
 - **Out-of-scope:** viết mã; thiết kế từng khả năng (B).
-- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của bản ghi triết lý (A) (khóa có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`, lỗi có `pointer` và `fix`).
+- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của bản ghi triết lý của EPIC-035A (khóa có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`, lỗi có `pointer` và `fix`).
 
 ## 2. Evaluation criteria
 | ID | Criterion | Target & Measurement | Addresses |
@@ -47,25 +47,25 @@ AI viết `scenes.json`; `VP-021_en` 5.790 dòng cho 533,6 s (đo 2026-12-02). �
 | CR-3 | Đơn giản hơn cho AI | Ví dụ: một cảnh thật của `VP-021_en` viết lại bằng ý định, số dòng trước và sau | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. bản ghi triết lý (A) có năm nguyên tắc, mỗi cái kèm cách kiểm bằng máy (CR-2).
+- [ ] 1. bản ghi triết lý của EPIC-035A có năm nguyên tắc, mỗi cái kèm cách kiểm bằng máy (CR-2).
 - [ ] 2. Thiết kế `intent` so ít nhất hai phương án (module mới hay mở rộng `niche`) và chọn một, có sơ đồ mũi tên nhập (CR-1).
-- [ ] 3. Một cảnh thật của `VP-021_en` viết lại bằng ý định trong bản ghi triết lý (A), số dòng trước và sau (CR-3).
+- [ ] 3. Một cảnh thật của `VP-021_en` viết lại bằng ý định trong bản ghi triết lý của EPIC-035A, số dòng trước và sau (CR-3).
 - [ ] 4. Nháp mục `§10 AI-first` của quy tắc mã và hàng SAD; câu hỏi owner ghi ở `Docs/README.md` §5.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** khảo sát mã ở §1.3, đếm khóa lặp trong `VP-021_en`, so phương án theo CR-1 đến CR-3, viết bản ghi triết lý (A) bằng mẫu `.agents/templates/decision.md`.
+- **Locked option / approach:** khảo sát mã ở §1.3, đếm khóa lặp trong `VP-021_en`, so phương án theo CR-1 đến CR-3, viết bản ghi triết lý của EPIC-035A bằng mẫu `.agents/templates/decision.md`.
 - **Rationale:** thiết kế trước khi chia việc, như EPIC-034A.
 - **Decision / authority reference:** SRC-533; hướng AI-first owner duyệt 2026-12-02; D-076, D-077, D-178.
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | Mã ở §1.3 | Khảo sát, đếm | Bảng hiện trạng trong bản ghi triết lý (A) §1 |
-| 2 | bản ghi triết lý (A) | Năm nguyên tắc, cách kiểm, phương án `intent` | Bản ghi |
+| 1 | Mã ở §1.3 | Khảo sát, đếm | Bảng hiện trạng trong bản ghi triết lý của EPIC-035A §1 |
+| 2 | bản ghi triết lý của EPIC-035A | Năm nguyên tắc, cách kiểm, phương án `intent` | Bản ghi |
 | 3 | Quy tắc mã, SAD | Nháp §10, hàng mới | Chờ owner |
-| 4 | `Docs/README.md` | Q-nnn, dòng bản ghi triết lý (A) | Sổ cập nhật |
+| 4 | `Docs/README.md` | Q-nnn, dòng bản ghi triết lý của EPIC-035A | Sổ cập nhật |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** một nguyên tắc chưa có cách kiểm bằng máy thì ghi là đích, nêu task sẽ thêm cách kiểm.
@@ -79,8 +79,8 @@ AI viết `scenes.json`; `VP-021_en` 5.790 dòng cho 533,6 s (đo 2026-12-02). �
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc bản ghi triết lý (A) | Năm nguyên tắc, mỗi cái có cách kiểm | Not done | Not done |
-| 2 | Đọc bản ghi triết lý (A) §phương án | Hai phương án, một được chọn, có sơ đồ | Not done | Not done |
+| 1 | Đọc bản ghi triết lý của EPIC-035A | Năm nguyên tắc, mỗi cái có cách kiểm | Not done | Not done |
+| 2 | Đọc bản ghi triết lý của EPIC-035A §phương án | Hai phương án, một được chọn, có sơ đồ | Not done | Not done |
 | 3 | Đếm dòng trong ví dụ | Có số trước và sau | Not done | Not done |
 | 4 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
 

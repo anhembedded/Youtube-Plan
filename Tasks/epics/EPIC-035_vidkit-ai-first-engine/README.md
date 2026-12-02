@@ -12,7 +12,7 @@
 
 ## 1. Decisions already made
 1. **Người viết cảnh là AI.** AI viết `scenes.json`, không nhìn được chuyển động, chỉ "thấy" qua ảnh tĩnh, `--info`, lint. Owner duyệt bằng mắt trên ảnh và video. Mọi khả năng được thiết kế cho người viết này, không theo kiểu app kéo thả cho người (owner duyệt hướng AI-first, 2026-12-02).
-2. **Một triết lý chung cho mọi module**, kiểm bằng máy, gồm năm nguyên tắc (A viết thành bản ghi triết lý (A) và một mục mới của `.agents/rules/vidkit-code-rules.md`):
+2. **Một triết lý chung cho mọi module**, kiểm bằng máy, gồm năm nguyên tắc (A viết thành bản ghi triết lý của EPIC-035A và một mục mới của `.agents/rules/vidkit-code-rules.md`):
    1. Ý định trước, tọa độ sau: AI viết điều muốn có; engine tính vị trí và thời điểm; khóa thô chỉ là lối thoát.
    2. Mặc định từ gói ngách: gu (màu, tốc độ, cỡ chữ, kiểu vào ra) nằm ở gói, không chỉnh từng cảnh.
    3. Kiểm được không cần mắt: khả năng nào cũng hiện trong `--info`, `--compare` hay lint; chuyển động có số đo.
@@ -38,7 +38,7 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-035A](incomplete/EPIC-035A_ai-first-philosophy-and-intent-module.md) | Triết lý AI-first (bản ghi triết lý (A), mục mới của quy tắc mã, SAD) và thiết kế module `intent` (`Design` · Reasoning: `High`) | None | 🔴 | 🔵 Planned (`Ready`) |
+| [EPIC-035A](incomplete/EPIC-035A_ai-first-philosophy-and-intent-module.md) | Triết lý AI-first (bản ghi triết lý của EPIC-035A, mục mới của quy tắc mã, SAD) và thiết kế module `intent` (`Design` · Reasoning: `High`) | None | 🔴 | 🔵 Planned (`Ready`) |
 | [EPIC-035B](incomplete/EPIC-035B_design-fourteen-capabilities.md) | Thiết kế 14 khả năng theo bản ghi triết lý của A (một bản ghi mới), đo chi phí dựng, thứ tự làm (`Design` · Reasoning: `High`) | A | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-035C](incomplete/EPIC-035C_review-design.md) | Rà độc lập bản ghi của A và B (`Review` · Reasoning: `High`) | B | 🟡 | 🔵 Planned (`Draft`) |
 | [EPIC-035D](incomplete/EPIC-035D_intent-module-and-ai-first-rules.md) | Cài module `intent` và các luật AI-first có test (`Execution` · Reasoning: `High`) | C | 🔴 | 🔵 Planned (`Blocked`) |

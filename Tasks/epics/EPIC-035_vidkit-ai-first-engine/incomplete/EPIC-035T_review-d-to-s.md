@@ -32,13 +32,13 @@ Quy tắc rà độc lập (D-070); mục tiêu đo được ở README epic §2
 ### 1.4 Scope
 - **In-scope:** rà mã, test, hướng dẫn; bốn mức test so với lần chạy gốc; dựng lại một cảnh thật bằng ý định và đo số dòng mỗi phút.
 - **Out-of-scope:** sửa (người viết sửa).
-- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của bản ghi triết lý (A) (khóa có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`, lỗi có `pointer` và `fix`).
+- **Invariants to preserve:** mỗi tệp ≤400 dòng, mỗi hàm ≤40 dòng; lớp trừu tượng (`abc.ABC`) trong `contracts/`, cài đặt trong `impl/`, giá trị đông cứng trong `models/` chỉ khi có trong `DATA_ALLOWLIST` (owner duyệt); chỉ `project` ghép lớp cài đặt; `core`, `scene`, `fx` thuần và không biết kênh (D-076); không thêm gói bên thứ ba (cần owner duyệt); khung `--json` chỉ thêm khóa (D-179); ảnh vàng không đổi trừ khi lý do ghi ở `GOLDEN.md`; test đủ bốn mức, mỗi `VK-nnn` có test mang tên nó; năm nguyên tắc AI-first của bản ghi triết lý của EPIC-035A (khóa có kiểu và mặc định từ gói, khả năng hiện trong `--info`/lint/`video-motion`, lỗi có `pointer` và `fix`).
 
 ## 2. Evaluation criteria
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
 | CR-1 | Không còn lỗi chặn | 0 chặn | PRB-1 |
-| CR-2 | Mục tiêu | Số dòng mỗi phút giảm theo đích bản ghi thiết kế (B) | README §2 |
+| CR-2 | Mục tiêu | Số dòng mỗi phút giảm theo đích bản ghi thiết kế của EPIC-035B | README §2 |
 
 ## 3. Acceptance criteria
 - [ ] 1. Biên bản; vòng cuối không còn chặn hay lớn (CR-1).
