@@ -9,7 +9,7 @@
 **Size:** L — một bản ghi quyết định, một mục quy tắc mã, sửa SAD, thiết kế một module.
 **Epic:** [EPIC-035](../README.md)
 **Gate:** De-risk
-**Depends on:** None
+**Depends on:** [EPIC-035U](../completed/EPIC-035U_spike-intent-rewrite.md) (spike, xong)
 
 ---
 
@@ -29,6 +29,7 @@ AI viết `scenes.json`; `VP-021_en` 5.790 dòng cho 533,6 s (đo 2026-12-02). �
 | :--- | :--- | :--- | :--- |
 | `.agents/rules/vidkit-code-rules.md` | §1 đến §9 | Authoritative | `ab47963e` trở đi, bản ở `main` |
 | `tools/vidkit/docs/SAD.md` | §1, §4, §7 | Authoritative | bản ở `main` |
+| [S-1](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-035_vidkit-intent/S1_intent-rewrite-sc3.md) | Phát hiện, cú pháp shot, ba tầng dữ liệu | Authoritative | 2026-12-02 |
 | `Docs/Decisions/D-076_vidkit-no-hard-assumptions.md`, `D-077_vidkit-niche-packs.md`, `D-178_vidkit-scene-key-catalogue-schema-and-includes.md`, `D-179_vidkit-json-output-envelope.md`, `D-191_vidkit-fast-inspection.md` | toàn bộ | Authoritative | bản ở `main` |
 | `tools/vidkit/vidkit/niche/`, `tools/vidkit/vidkit/project/impl/layer_factories.py`, `scene_file_reader.py`, `standard_clip_builder.py` | toàn bộ | Reference | bản ở `main` |
 | `tools/vidkit/docs/fx/KEYS.md`, `tools/vidkit/docs/USAGE.md` §4 | khóa cảnh | Reference | bản ở `main` |

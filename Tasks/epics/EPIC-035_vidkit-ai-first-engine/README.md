@@ -1,9 +1,9 @@
 # EPIC-035 — `vidkit` thành engine dựng AI-first: một triết lý chung, một module dịch ý định, và 14 khả năng còn thiếu
 
-- **Status:** 🔵 Planned · 0/20 task; kế tiếp EPIC-035A (thiết kế triết lý và module `intent`).
+- **Status:** 🟡 Phase Thiết kế · 1/21 task (spike U xong: ý định khả thi trên một cảnh thật); kế tiếp EPIC-035A.
 - **Origin:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* ([SRC-533](../../../Docs/README.md#7-source-register)); rồi *"duyệt hướng AI-first. chăc phải có 1 module để lo cái này nhỉ? chưa module nào cũng phải lo AI first, tui nghĩ là phải có 1 triêt lý chung chứ?"* (duyệt hướng AI-first; muốn một triết lý chung cho mọi module, và một module lo việc này). Lập epic thẳng, không qua proposal, như EPIC-033 và EPIC-034.
 - **North star:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) (bộ công cụ trong repo), [D-076](../../../Docs/Decisions/D-076_vidkit-no-hard-assumptions.md) (lõi không biết kênh), [D-077](../../../Docs/Decisions/D-077_vidkit-niche-packs.md) (gói ngách), [D-178](../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) (danh mục khóa có kiểu), [D-191](../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) (kiểm bằng dữ liệu); kiến trúc `tools/vidkit/docs/SAD.md`.
-- **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi trong chat (SRC-533) · Discover: bỏ, dữ kiện là mã hiện có, khảo sát ngày 2026-12-02 ghi ở §2 · De-risk: trong task thiết kế (EPIC-035B đo chi phí dựng của motion blur, 2.5D trước khi khóa) · Decisions: hai bản ghi, triết lý và module `intent` (EPIC-035A), 14 khả năng (EPIC-035B).
+- **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi trong chat (SRC-533) · Discover: bỏ, dữ kiện là mã hiện có, khảo sát ngày 2026-12-02 ghi ở §2 · De-risk: viết, [S-1](../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-035_vidkit-intent/S1_intent-rewrite-sc3.md) (ý định dựng đúng `VP-021_en` SC-3, -85% dòng; owner yêu cầu), và EPIC-035B đo chi phí dựng của motion blur, 2.5D trước khi khóa · Decisions: hai bản ghi, triết lý và module `intent` (EPIC-035A), 14 khả năng (EPIC-035B).
 - **Tracking:** [TRACKING.md](TRACKING.md)
 - **Decisions:** chưa có; EPIC-035A viết bản ghi triết lý và module `intent`, EPIC-035B viết bản ghi thiết kế 14 khả năng.
 - **Dependencies:** [EPIC-034](../EPIC-034_vidkit-fast-inspection/README.md) (đã đóng: `--info`, lint bố cục, `--compare`, `video-sound` là cách kiểm mà mọi khả năng mới phải nối vào); [TASK-024](../../backlog/TASK-024_vidkit-robustness-and-sample-estimate.md) (đã đóng).
@@ -38,6 +38,7 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
+| [EPIC-035U](completed/EPIC-035U_spike-intent-rewrite.md) | Spike: một cảnh thật viết bằng ý định, trước và sau (`Research` · Reasoning: `High`) | None | 🔴 | ✅ Done (2026-12-02) |
 | [EPIC-035A](incomplete/EPIC-035A_ai-first-philosophy-and-intent-module.md) | Triết lý AI-first (bản ghi triết lý của EPIC-035A, mục mới của quy tắc mã, SAD) và thiết kế module `intent` (`Design` · Reasoning: `High`) | None | 🔴 | 🔵 Planned (`Ready`) |
 | [EPIC-035B](incomplete/EPIC-035B_design-fourteen-capabilities.md) | Thiết kế 14 khả năng theo bản ghi triết lý của A (một bản ghi mới), đo chi phí dựng, thứ tự làm (`Design` · Reasoning: `High`) | A | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-035C](incomplete/EPIC-035C_review-design.md) | Rà độc lập bản ghi của A và B (`Review` · Reasoning: `High`) | B | 🟡 | 🔵 Planned (`Draft`) |
@@ -73,4 +74,5 @@ Thứ tự chạy của E đến R do B chốt; D luôn đi trước vì mọi k
 Gom và đổi tên FX hiện có (việc sau, khi module `intent` đã có và đo được); giao diện kéo thả hay chế độ `--watch` cho người; mô hình AI ước độ sâu ảnh (cần gói mới, cần owner duyệt); thêm gói bên thứ ba khi owner chưa duyệt; sửa nội dung video đang làm.
 
 ## Notes (newest first)
+- **2026-12-02** — Spike U (owner yêu cầu): `VP-021_en` SC-3 viết lại bằng ý định, bung ra 12/12 khung giống từng điểm ảnh, phần riêng của cảnh 487 → 75 dòng; máy quay từ ý định 66 dòng, `push` khác khung tay ở một shot. Kế tiếp: EPIC-035A.
 - **2026-12-02** — Lập epic. Khảo sát: 29 FX; chỉ máy quay có khóa; không có motion blur, LUT, ducking, hoạt họa chữ, 2.5D, hai định dạng; `scenes.json` của `VP-021_en` 5.790 dòng; module `niche` có tình huống ở mức ý định nhưng đường dựng thật không dùng.
