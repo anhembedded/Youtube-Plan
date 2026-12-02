@@ -222,7 +222,14 @@ class StandardFrameCommand(FrameCommand):
         for info in infos:
             for line in frame_lines(info):
                 self._reporter.info(line)
-        return [info.to_dict() for info in infos]
+        reports = dict(getattr(built, "intent_reports", ()))
+        out = []
+        for info in infos:
+            d = info.to_dict()
+            if info.scene in reports:
+                d["intent_expansion"] = [{"layer": idx, "fx": fx, "source": src, "detail": det} for idx, fx, src, det in reports[info.scene]]
+            out.append(d)
+        return out
 
     @staticmethod
     def _draw(options: FrameOptions, built, ctx, t: float) -> Image.Image:

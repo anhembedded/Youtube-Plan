@@ -164,6 +164,26 @@
       ],
       "description": "Số dB nhạc nền nằm dưới giọng đọc."
     },
+    "pack": {
+      "anyOf": [
+        {
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "$lang": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "$lang"
+          ],
+          "type": "object"
+        }
+      ],
+      "description": "Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`)."
+    },
     "phrases": {
       "anyOf": [
         {
@@ -223,6 +243,26 @@
         }
       ],
       "description": "Bảng ánh xạ mã `VA-nn` tới đường dẫn ảnh."
+    },
+    "registry": {
+      "anyOf": [
+        {
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "$lang": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "$lang"
+          ],
+          "type": "object"
+        }
+      ],
+      "description": "Sổ tra cứu dùng chung của video (`places`, `credits`, `pictures`, `regions`)."
     },
     "scenes": {
       "items": {
@@ -6270,6 +6310,26 @@
                   "type": "object"
                 },
                 "type": "array"
+              },
+              "shots": {
+                "anyOf": [
+                  {
+                    "type": "array"
+                  },
+                  {
+                    "additionalProperties": false,
+                    "properties": {
+                      "$lang": {
+                        "type": "object"
+                      }
+                    },
+                    "required": [
+                      "$lang"
+                    ],
+                    "type": "object"
+                  }
+                ],
+                "description": "Danh sách shot viết bằng ý định (`D-196`)."
               },
               "source": {
                 "anyOf": [

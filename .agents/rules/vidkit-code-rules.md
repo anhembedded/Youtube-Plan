@@ -87,7 +87,7 @@ A change is done only when: it cites the `VK-nn` it serves; its tests exist at t
 3. **Layout scales from the profile, not from literals.** A position or size is computed from the frame size and the reference size of the `Theme`; no `1080`, `1920` or `50 MiB` in the code outside the listed exceptions. **[test]** (`tests/module/architecture/test_no_hard_assumptions.py`; the exception list only shrinks and adding to it needs the owner).
 4. **When adding a constant that looks like a number from the channel, ask: is it the tool's or the channel's?** The channel's goes to a profile or a rule.
 
-## 10. AI-first (Draft — pending owner approval, Q-046, D-196)
+## 10. AI-first (owner, Q-046, D-196)
 
 1. **Intent first, coordinates last.** Scene authoring uses the `intent` layer (`IntentExpander` in `vidkit.intent`) so AI states what happens (`shots`, named moves, subjects, sources); raw coordinates (`cameras`, `layers`, `frame`) remain an escape hatch only. **[test]** (`intent_keys` two-way AST check).
 2. **Defaults live in the niche pack.** Channel look, card/credit placement, map style, mood, and named camera/transition presets live in the niche pack, never duplicated per scene or hard-coded in `core`, `scene`, `fx`, or `intent`. **[test]** (`test_no_hard_assumptions.py`, pack schema check).

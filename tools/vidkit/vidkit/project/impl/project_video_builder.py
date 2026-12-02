@@ -145,4 +145,5 @@ class ProjectVideoBuilder(VideoBuilder):
         sound_cues = self._audio_planner.plan_sounds(spec, project, spans, resolver, name)
         loudness = self._audio_planner.plan_loudness(spec)
         return BuiltVideo(video, sound_cues, project.voice, total_seconds, loudness, scene_spans=tuple(spans.values()),
-                          subtitle_setup=self._scene_builder.subtitle_setup(spec, project), origins=origins, motion_texts=motion_texts(spec.motions))
+                          subtitle_setup=self._scene_builder.subtitle_setup(spec, project), origins=origins, motion_texts=motion_texts(spec.motions),
+                          intent_reports=tuple((s.name, s.intent_report) for s in spec.scenes if s.intent_report))

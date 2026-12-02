@@ -2,7 +2,7 @@
 
 **Scope:** [EPIC-035](../../Tasks/epics/EPIC-035_vidkit-ai-first-engine/README.md) ([EPIC-035B](../../Tasks/epics/EPIC-035_vidkit-ai-first-engine/completed/EPIC-035B_design-fourteen-capabilities.md))
 **Date:** 2026-12-02
-**Status:** Proposed (chờ rà độc lập ở `EPIC-035C`)
+**Status:** Accepted (rà độc lập `EPIC-035C` Vòng 2 `PASS`, 2026-12-02)
 **Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-533](../README.md#7-source-register)) và triết lý AI-first tại [D-196](D-196_vidkit-ai-first-philosophy-and-intent-module.md). Không thêm gói bên thứ ba.
 **Answers:** EPIC-035B
 

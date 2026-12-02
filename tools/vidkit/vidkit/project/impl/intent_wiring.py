@@ -1,0 +1,70 @@
+"""Project-level wiring from intent scenes in scenes.json to SceneFileReader (D-196, VK-113)."""
+from __future__ import annotations
+
+import difflib
+
+from vidkit.intent import (
+    CLIP_INTENT_KEYS, DefaultIntentExpander, INTENT_SCENE_KEYS,
+    MAP_INTENT_KEYS, PICTURE_INTENT_KEYS, SHOT_KEYS,
+    expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry,
+)
+
+from ..models.scene_model import Diagnostic
+
+__all__ = ["expand_intent_scenes"]
+
+
+def _check_intent_keys(obj: dict, allowed: tuple[str, ...], file: str, scene: str, ptr: str, diags: list[Diagnostic]) -> None:
+    for key in obj:
+        if key not in allowed:
+            near = difflib.get_close_matches(key, allowed, n=1, cutoff=0.6)
+            fix = f"rename to '{near[0]}'" if near else f"use one of {', '.join(allowed)}"
+            diags.append(Diagnostic("warning", file, scene, None, f"{ptr}/{key}", f"unknown intent key '{key}'", fix))
+
+
+def _check_shot(shot: object, idx: int, file: str, scene: str, diags: list[Diagnostic]) -> None:
+    if not isinstance(shot, dict):
+        diags.append(Diagnostic("error", file, scene, None, f"/scenes/{scene}/shots/{idx}", "shot must be an object", "write {\"until\": ..., ...}"))
+        return
+    ptr = f"/scenes/{scene}/shots/{idx}"
+    _check_intent_keys(shot, SHOT_KEYS, file, scene, ptr, diags)
+    if "until" not in shot:
+        diags.append(Diagnostic("error", file, scene, None, f"{ptr}/until", "shot is missing 'until'", "add 'until': 'end' or {\"say\": \"...\"}"))
+    for key, allowed in (("picture", PICTURE_INTENT_KEYS), ("map", MAP_INTENT_KEYS), ("clip", CLIP_INTENT_KEYS)):
+        if key in shot and isinstance(shot[key], dict):
+            _check_intent_keys(shot[key], allowed, file, scene, f"{ptr}/{key}", diags)
+
+
+def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tuple[list, dict[int, tuple[tuple[int, str, str, str], ...]]]:
+    """Expand any scene dict with `shots` into low-level `cameras` and `layers`."""
+    raw_scenes = data.get("scenes", [])
+    if not isinstance(raw_scenes, list) or not any(isinstance(s, dict) and "shots" in s for s in raw_scenes):
+        return raw_scenes, {}
+    pack = parse_intent_pack(data.get("pack", {}) if isinstance(data.get("pack"), dict) else {})
+    reg_raw = dict(data.get("registry", {})) if isinstance(data.get("registry"), dict) else {}
+    if "subjects" in data and isinstance(data["subjects"], dict):
+        pics = dict(reg_raw.get("pictures", {}))
+        for pid, boxes in data["subjects"].items():
+            if pid in pics and "subjects" not in pics[pid] and isinstance(boxes, dict):
+                pics[pid] = {**pics[pid], "subjects": boxes}
+        reg_raw["pictures"] = pics
+    registry = parse_video_registry(reg_raw)
+    expander = DefaultIntentExpander()
+    out, reports = [], {}
+    for idx, sc in enumerate(raw_scenes):
+        if not isinstance(sc, dict) or "shots" not in sc:
+            out.append(sc)
+            continue
+        name = str(sc.get("name", f"scene_{idx}"))
+        _check_intent_keys(sc, INTENT_SCENE_KEYS, file, name, f"/scenes/{name}", diags)
+        for s_idx, shot in enumerate(sc.get("shots", ()) if isinstance(sc.get("shots"), list) else ()):
+            _check_shot(shot, s_idx, file, name, diags)
+        if any(d.severity == "error" and d.scene == name for d in diags):
+            out.append({k: v for k, v in sc.items() if k != "shots"})
+            continue
+        res = expander.expand(parse_intent_scene(sc), pack, registry, file=file)
+        expanded = expansion_to_dict(res)
+        expanded.pop("shots", None)
+        out.append(expanded)
+        reports[idx] = tuple((e.layer_index, e.fx, e.source_kind, e.detail) for e in res.report)
+    return out, reports

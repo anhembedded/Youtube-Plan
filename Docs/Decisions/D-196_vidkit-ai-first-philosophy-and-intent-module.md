@@ -2,7 +2,7 @@
 
 **Scope:** [EPIC-035](../../Tasks/epics/EPIC-035_vidkit-ai-first-engine/README.md) ([EPIC-035A](../../Tasks/epics/EPIC-035_vidkit-ai-first-engine/completed/EPIC-035A_ai-first-philosophy-and-intent-module.md))
 **Date:** 2026-12-02
-**Status:** Proposed (chờ rà độc lập ở `EPIC-035C`; mục §10 quy tắc mã chờ owner duyệt ở `Q-046`, không thêm ngoại lệ `VK-49` mới)
+**Status:** Accepted (rà độc lập `EPIC-035C` Vòng 2 `PASS`; owner duyệt `Q-046` ngày 2026-12-02, [SRC-534](../README.md#7-source-register))
 **Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-533](../README.md#7-source-register) và duyệt hướng AI-first ngày 2026-12-02); quy tắc mã §10 và mọi ngoại lệ mới cần owner duyệt.
 **Answers:** EPIC-035A
 

@@ -23,6 +23,8 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `source_size` | `integer` | — | Cỡ chữ mặc định của dòng nguồn. |
 | `subjects` | `object` | — | Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này. |
 | `picture_tones` | `object` | — | Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`. |
+| `pack` | `object` | — | Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`). |
+| `registry` | `object` | — | Sổ tra cứu dùng chung của video (`places`, `credits`, `pictures`, `regions`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |
 | `schema` | `integer` | — | Phiên bản giản đồ `scenes.json` (bí danh của `version`). |
 | `$schema` | `string` | — | Đường dẫn tới giản đồ JSON cho trình soạn thảo. |
@@ -35,6 +37,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `source` | `string` | — | Dòng nguồn mặc định cho các ảnh trong cảnh. |
 | `cameras` | `object` | — | Bảng camera của cảnh, khóa là tên camera. |
 | `layers` | `list` | — | Danh sách lớp hiệu ứng từ dưới lên trên. |
+| `shots` | `list` | — | Danh sách shot viết bằng ý định (`D-196`). |
 | `title` | `object` | — | Tiêu đề của cảnh (`text`, `at`, `until`, `size`). |
 | `subtitles` | `bool` | `True` | Bật hoặc tắt phụ đề trong cảnh. |
 | `subtitle` | `object` | — | Ghi đè kiểu phụ đề riêng cho cảnh. |

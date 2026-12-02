@@ -13,11 +13,12 @@ class VidkitError(Exception):
     """
 
     def __init__(self, message: str, *, file: str | None = None, scene: str | None = None,
-                 second: float | None = None, fix: str | None = None) -> None:
-        self.message, self.file, self.scene, self.second, self.fix = message, file, scene, second, fix
+                 second: float | None = None, fix: str | None = None, pointer: str | None = None) -> None:
+        self.message, self.file, self.scene, self.second, self.fix, self.pointer = message, file, scene, second, fix, pointer
         where = [f"file: {file}"] if file else []
         if scene: where.append(f"scene: {scene}")
         if second is not None: where.append(f"second: {second:.2f}")
+        if pointer: where.append(f"pointer: {pointer}")
         text = message + (f" ({', '.join(where)})" if where else "")
         if fix: text += f" - fix: {fix}"
         super().__init__(text)

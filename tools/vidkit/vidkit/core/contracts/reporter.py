@@ -45,6 +45,6 @@ class Reporter(ABC):
         """Structured copy for `--json` (D-179); the default keeps nothing."""
         return None
 
-    def record_error(self, message: str, file: str | None = None, scene: str | None = None, second: float | None = None, fix: str | None = None) -> None:
-        """Structured copy for `--json` (D-179); the default keeps nothing."""
+    def record_error(self, message: str, file: str | None = None, scene: str | None = None, second: float | None = None, fix: str | None = None, pointer: str | None = None) -> None:
+        """Structured copy for `--json` (D-179, D-196); the default keeps nothing."""
         return None

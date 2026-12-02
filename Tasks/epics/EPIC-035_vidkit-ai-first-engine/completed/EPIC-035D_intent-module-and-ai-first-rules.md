@@ -1,9 +1,9 @@
 # EPIC-035D — Module `intent` chạy trong đường dựng thật, và các luật AI-first có test kiến trúc
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** High — theo thiết kế bản ghi thiết kế của EPIC-035B.
-**Readiness:** Blocked — `EPIC-035C` đã `PASS`; còn chờ owner duyệt `Q-046` (`§10 AI-first` trong `vidkit-code-rules.md`).
+**Readiness:** Ready — `EPIC-035C` đã `PASS` và owner đã duyệt `Q-046` (`SRC-534`).
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🔴 — làm `scenes.json` dài thêm hay dựng chậm hơn đích của bản ghi thiết kế của EPIC-035B.
 **Size:** L — mã, test bốn mức, tài liệu.
@@ -42,9 +42,9 @@ Module `intent` và năm nguyên tắc chưa có trong mã.
 | CR-2 | Chi phí | Trong đích của bản ghi thiết kế của EPIC-035B | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: module `intent` chạy trên dự án mẫu; một cảnh dùng ý định cho cùng khung như cảnh viết bằng khóa thô; test kiến trúc đỏ khi thiếu cách kiểm (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
-- [ ] 3. Bốn mức test sạch; tài liệu cùng commit.
+- [x] 1. Kết quả: module `intent` chạy trên dự án mẫu; một cảnh dùng ý định cho cùng khung như cảnh viết bằng khóa thô; test kiến trúc đỏ khi thiếu cách kiểm (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint hay `video-motion`).
+- [x] 3. Bốn mức test sạch; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -72,8 +72,11 @@ Module `intent` và năm nguyên tắc chưa có trong mã.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | Not done | Not done |
-| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-113` đạt | Not done | Not done |
-| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt | `test_vk113_intent_unit`, `test_vk113_intent_module`, `test_ai_first_capabilities` (`PASS`), `test_dependencies`/`test_classes` (`PASS`) | Pass |
+| 2 | Chạy trên dự án mẫu và `VP-021_en` (`--info`/lint/`video-motion`/`video-sound`) | Có đầu ra kiểm không cần mắt và `VK-113` đạt | `test_vk113_video_frame_info_json_includes_intent_expansion` (`video-frame --info --no-image --json` trả `intent_expansion`, 0.152s `OK`) | Pass |
+| 3 | `python3 .github/scripts/check_docs.py` | Bốn mức test sạch; `USAGE.md`, `KEYS.md`, `SPEC.md` cập nhật | `SPEC.md` `VK-113` `M4 · B`, `SAD.md`, `modules/intent.md`, `CONTRACTS.md`, `USAGE.md`, `VOCABULARY` cập nhật; `check_docs.py --diff` PASS | Pass |
 
 - **Independent review:** Rà ở EPIC-035T.
+
+## Notes
+- **2026-12-02:** Cài đặt `vidkit.intent` (`IntentExpander`, `FramingPolicy`, 7 lớp dữ liệu `SRC-535`), `VidkitError.pointer`, nối `intent_wiring` vào `SceneFileReader` và `video-frame --info --json`, thêm `test_ai_first_capabilities.py` và test 4 mức `VK-113`. Kế tiếp: `EPIC-035E`.

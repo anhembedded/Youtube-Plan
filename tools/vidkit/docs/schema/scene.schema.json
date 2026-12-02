@@ -6043,6 +6043,26 @@
       },
       "type": "array"
     },
+    "shots": {
+      "anyOf": [
+        {
+          "type": "array"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "$lang": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "$lang"
+          ],
+          "type": "object"
+        }
+      ],
+      "description": "Danh sách shot viết bằng ý định (`D-196`)."
+    },
     "source": {
       "anyOf": [
         {
