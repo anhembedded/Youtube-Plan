@@ -9,7 +9,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Channel-vi/`, *Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam*, `Track VI Domestic-VN`)
 - **Ngày lập / Sửa đổi:** 2026-12-02 *(v1.1 — chỉnh sửa theo review `HG-1` lần 1 của Owner)* <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1) [`🟡 Draft` / `REVISE` / `HOLD` / `PIVOT` / `BLOCKED` / `🟡 Chờ Owner duyệt (HG-1)` / `🟢 Owner đã duyệt (HG-1)`]
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1) <!-- ENUM: "🟡 Draft" / `REVISE` / `HOLD` / `PIVOT` / `BLOCKED` / `🟡 Chờ Owner duyệt (HG-1)` / `🟢 Owner đã duyệt (HG-1)` -->
 
 ---
 
@@ -22,8 +22,8 @@
   4. Cuối cùng, không còn chắc câu hỏi ban đầu đã là câu hỏi đúng nhất — mà bước sang một câu hỏi rộng mở hơn về quyền "dạy" người khác cách tự do (`11:40–14:00`).
 - **Điều kiện đầu vào & Trạng thái quy trình:**
   - `01_EDITORIAL_DIRECTION.md` `v1.0` (`🟢 PASS QG-1`), `02_SOURCE_DOSSIER.md` `v1.1` (`🟢 PASS QG-2` — đã có `F-08` từ `SRC-535`).
-  - Ngoại lệ thể loại `[PREC-02]` tại [D-197](../../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md) **hiện vẫn ở trạng thái `🔵 Proposed`** (chưa được duyệt chính thức; chỉ có hiệu lực nếu Owner phê chuẩn cùng lúc với `🔴 HG-1`).
-  - Các quyết định `APPROVED` ở vòng review `HG-1` lần 1: `Creative Direction 1A`, `Philosophical History Essay`, `CED-01 Hybrid`, `Packaging`; bản `v1.1` xử lý toàn bộ các hạng mục `REVISE` (`Discovery Architecture`, `Entertainment Engine`, `Editorial Interpretation`).
+  - Ngoại lệ thể loại `[PREC-02]` tại [D-197](../../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md) **đã được Owner phê chuẩn (`Accepted`, `SRC-541`) đồng thời với `🔴 HG-1`** (ngày `2026-12-02`).
+  - Các quyết định `APPROVED` ở vòng review `HG-1` lần 1: `Creative Direction 1A`, `Philosophical History Essay`, `CED-01 Hybrid`, `Packaging`; bản `v1.1` đã xử lý các hạng mục `REVISE` và được Owner duyệt tiến hành ở vòng 2 (`"Duyệt, move next"`, `2026-12-02`, `SRC-541`).
 - **Ràng buộc định dạng & ngách:** Khóa `Track VI Domestic-VN` (`00_PROJECT_CONSTITUTION.md` §0, `Channel-vi/Visual-Style-and-Workflow.md` v2.0); `0` `T7` ảnh AI giả tư liệu; nhãn cố định `"Minh họa tái hiện"` (`0.0s -> end`, `panel: false`) cho mọi cảnh `T8 CED-01`; không bịa tâm lý cá nhân (`[RED-03]`); không suy diễn vượt phạm vi nguồn.
 - **Phụ thuộc trọng yếu:** Toàn bộ tài sản `Evidence Layer` (`VA-01..VA-07`, `VA-09`) đều `🟢 CLEARED`. Điểm phụ thuộc sản xuất tại Tầng 6–8 là bộ khung hình `CED-01` (`VA-08`, `T8`) phải đạt độ phân giải đầu vào **`>= 1920×1080` native** trước `HG-2` (bài học từ `TASK-019`). Không phát sinh `[TECH-REQUEST]` mới cho `vidkit`.
 
@@ -160,11 +160,11 @@ Dùng bảng ACCEPTANCE gốc trong `Docs/Documentary-System/common/workflows/P2
 | `[QG3-CRIT-5]` | **PASS** — Module 3 & Module 6 hiệu chỉnh đúng `Track VI Domestic-VN`, đi từ vật thể/sự kiện sang khái niệm triết học thay vì biến triết gia thành người giảng bài. |
 | `[QG3-CRIT-6]` | **PASS** — Giữ `Phương án 1A` (đã `APPROVE` ở vòng review lần 1), loại bỏ kiểu kể chứng minh luận đề có sẵn, giữ nguyên sự căng thẳng giữa thiết kế, thực thi và chiến tranh. |
 | `[QG3-CRIT-7]` | **PASS** — Payoff nhận thức chuyển từ kết luận đóng sang câu hỏi mở cuối phim + khoảng lặng trước cánh cổng + `Selected Sources` (`~10 s`) + màn hình kết chuẩn §1.3. |
-| `[QG3-CRIT-8]` | ⚪ **Pending — tái trình Owner duyệt tại `🔴 HG-1`** *(Owner đã `APPROVE` `1A`, thể loại, `CED-01`, `Packaging` ở vòng 1; đang chờ duyệt các phần `REVISE` trong `03_DIRECTOR_BLUEPRINT.md v1.1` và xác nhận độc lập [D-197](../../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md) để mở Tầng 4)*. |
+| `[QG3-CRIT-8]` | **PASS** — Owner đã phê chuẩn `03_DIRECTOR_BLUEPRINT.md v1.1` (`Phương án 1A`, `PACKAGING-LOCKED`) cùng [D-197](../../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md) tại `🔴 HG-1` ngày `2026-12-02` (`"Duyệt, move next"`, `SRC-541`), mở đường sang Tầng 4 (`architect-story`). *(Lưu ý: nguồn & quy trình sẽ được kiểm toán độc lập ở Tầng 7 trước `HG-2`.)* |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
 - **Vòng 1 (2026-12-02):** Owner đánh giá `8/10` — `APPROVE`: `Creative Direction 1A`, `Philosophical History Essay`, `CED-01 Hybrid`, `Packaging`; `REVISE`: `Discovery Architecture`, `Entertainment Engine`, `Editorial Interpretation` *(lưu ý: `D-197` vẫn `🔵 Proposed`; Owner chưa kiểm tra độc lập Sổ bằng chứng `02_SOURCE_DOSSIER.md`)*.
-- **Vòng 2 — Ngày và lời duyệt:** [Chờ Owner duyệt `03_DIRECTOR_BLUEPRINT.md v1.1` & ký `D-197` nếu đồng ý]
-- **Hướng được duyệt, phiên bản và điều kiện:** [Chờ Owner chốt `03_DIRECTOR_BLUEPRINT.md v1.1` (`Phương án 1A`)]
-- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** `PACKAGING-LOCKED` đề xuất: `Ấp chiến lược: Có thể ép buộc con người trở nên tự do?`
+- **Vòng 2 — Ngày và lời duyệt:** `2026-12-02` — Owner: `"Duyệt, move next"` ([`SRC-541`](../../../../../README.md#7-source-register)).
+- **Hướng được duyệt, phiên bản và điều kiện:** **PASS `HG-1`** — Duyệt **`03_DIRECTOR_BLUEPRINT.md v1.1`** (**Phương án `1A` — *Essay qua Va đập Chủ thể***), `CED-01 Hybrid`, cùng ngoại lệ `[PREC-02]` [D-197](../../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md); nguồn trong `02_SOURCE_DOSSIER.md` giữ nguyên kỷ luật kiểm toán độc lập Tầng 7 trước `HG-2`.
+- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** **`PACKAGING-LOCKED`** — Tiêu đề: **`Ấp chiến lược: Có thể ép buộc con người trở nên tự do?`** (`51` ký tự) & Thumbnail `16:9` chia đôi bằng hàng rào (`CED-01` + `T4`).

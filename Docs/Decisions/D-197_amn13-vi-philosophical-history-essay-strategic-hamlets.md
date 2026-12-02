@@ -2,8 +2,8 @@
 
 **Scope:** Ngách [`AMN-13`](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md), kênh tiếng Việt [`Channel-vi/`](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel-vi/README.md) (*Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam*), [Tầng 0A (`00_PROJECT_CONSTITUTION.md`)](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/00_PROJECT_CONSTITUTION.md), [Tầng 0B (`01_EDITORIAL_RULES.md`)](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/01_EDITORIAL_RULES.md), và tập [`strategic-hamlets-loyalty-by-fence`](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/strategic-hamlets-loyalty-by-fence/01_EDITORIAL_DIRECTION.md)
 **Date:** 2026-12-02
-**Status:** `🔵 Proposed` (mở theo chọn lựa hướng đi của Owner ngày `2026-12-02`, [`SRC-540`](../README.md#7-source-register); trình Owner xác nhận chính thức ngoại lệ `[PREC-02]` trước khi vào Tầng 3 / `HG-1`)
-**Decided by:** The owner (chọn mở tập độc lập trên `Channel-vi/` & dùng `CED-01` trên `wip/amn13`, `SRC-540`), chờ ký xác nhận điều kiện ngoại lệ `[PREC-02]`
+**Status:** `Accepted` (Owner chọn hướng triển khai ngày `2026-12-02` [`SRC-540`](../README.md#7-source-register), và duyệt `🔴 HG-1` + tiến tiếp ngày `2026-12-02` trên bản Blueprint `v1.1` [`SRC-541`](../README.md#7-source-register))
+**Decided by:** The owner (`SRC-540`, `SRC-541` — *"Duyệt, move next"*)
 **Amends / Extends:** [D-153](D-153_amn13-separate-vietnamese-comic-channel.md), [D-181](D-181_ced01-cinematic-editorial-2d-and-pilot-target.md), [D-189](D-189_amn13-memory-scope-and-evidentiary-vs-illustrative-t8.md)
 
 | Label | Meaning |
