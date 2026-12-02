@@ -3,7 +3,7 @@
 - **Video:** Ấp chiến lược: Có thể ép buộc con người trở nên tự do? (`strategic-hamlets-loyalty-by-fence`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (Channel-vi)
 - **Ngày khởi tạo:** 2026-12-02
-- **Trạng thái tổng thể:** 🟡 In progress (hoàn tất P1: `QG-1` & `QG-2`; chờ Owner xác nhận `D-197` & mở Tầng 3 `03_DIRECTOR_BLUEPRINT.md`)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-1` & `QG-2` PASS; [03_DIRECTOR_BLUEPRINT.md](long/03_DIRECTOR_BLUEPRINT.md) `🟡 Chờ Owner duyệt (HG-1)` cùng [D-197](../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md))
 
 ---
 
@@ -23,7 +23,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài VI (`long/vi`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài VI (`long/vi`)** | 🟡 Chờ Owner duyệt (HG-1) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Ghi chú: Đề tài khóa `LONG-FIT` tiếng Việt cho `Channel-vi/` theo [SRC-540](../../../../README.md#7-source-register); chưa mở nhánh `en/` hay `short/`.)*
 
