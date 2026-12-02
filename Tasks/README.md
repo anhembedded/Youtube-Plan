@@ -60,6 +60,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-033](epics/EPIC-033_vidkit-per-beat-build/README.md) | Mỗi beat một thư mục có `preview.png`; sửa beat nào thì lần dựng sau chỉ vẽ lại beat đó | ✅ Done (2026-11-29; A, B xong; C đến H hủy) | Xong; đệm khung theo beat chỉ làm tiếp nếu owner muốn một thiết kế khác |
 | [EPIC-034](epics/EPIC-034_vidkit-fast-inspection/README.md) | Kiểm video nhanh bằng dữ liệu và tờ ghép: đọc khung, lint bố cục, dải khung, so trước sau, âm thanh dạng chữ, kiểm môi trường, ước lượng thời gian | ✅ Done (2026-12-02; 11/11, A đến K) | Xong: bảy tính năng, rà độc lập hai vòng đạt, bốn mức test sạch; còn lỗi nhỏ ghi ở [README epic §4a](epics/EPIC-034_vidkit-fast-inspection/README.md), không chặn |
 | [EPIC-035](epics/EPIC-035_vidkit-ai-first-engine/README.md) | `vidkit` thành engine AI-first: một triết lý chung cho mọi module, module `intent` dịch ý định thành lớp, và 14 khả năng còn thiếu so với app dựng (keyframe mọi lớp, màu, motion blur, 2.5D, âm thanh động, hai định dạng…) | ✅ Done (2026-12-02, 21/21) | Hoàn tất `VK-113..127` (`D-196`, `D-197`), `VP-021_en` `651 → 90,6` dòng/phút (`-86,1%`) |
+| [EPIC-036](epics/EPIC-036_discover-english-learning-system/README.md) | Discover ngách Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng (`AMN-15`) | 🟡 In progress (`D-200`) | Đang chạy `EPIC-036A` (`DA-1..DA-9`, ưu tiên `Mức 0`) |
 
 ## Standalone tasks
 
