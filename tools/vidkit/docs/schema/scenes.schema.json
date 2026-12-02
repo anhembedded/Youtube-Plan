@@ -4882,7 +4882,7 @@
                                 "type": "object"
                               }
                             ],
-                            "description": "Danh sách dấu gạch chân, tô sáng hoặc khoanh tròn."
+                            "description": "Danh sách dấu gạch chân, tô sáng, khung hoặc khoanh tròn; mỗi dấu nhận thêm `trim: [đầu, cuối]` (0 đến 1) và `write_on: giây` (+ `ease`) để vẽ dần đường (VK-131)."
                           }
                         }
                       }

@@ -5,7 +5,11 @@ from .contracts.map_style import MapStyle
 from .contracts.motion import Motion
 from .contracts.overlay import Overlay
 from .contracts.parallax_policy import ParallaxPolicy
+from .contracts.path_trimmer import PathTrimmer, TrimSchedule
 from .contracts.shape_anchor import ShapeAnchor
+from .models.trim_range import TrimRange
+from .impl.trim_path import TrimPath
+from .impl.trim_schedules import KeyedTrim, StaticTrim, WriteOnTrim
 from .contracts.text_animator import TextAnimator
 from .contracts.track_snapper import TrackSnapper
 from .models.card_line import CARD_STYLES, CardLine
@@ -57,5 +61,5 @@ from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["AnchoredShapeLayer", "AnimatedTextLayer", "ArtilleryFlash", "BareCardPainter", "CameraShapeAnchor", "CellGrid", "DefaultTextAnimator", "DriftParallaxPolicy", "NightGrade", "ParallaxLayer", "ParallaxPolicy", "ShapeAnchor", "SonarRings", "TextAnimator", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EditorialCardPainter", "EditorialTitle", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
+__all__ = ["KeyedTrim", "PathTrimmer", "StaticTrim", "TrimPath", "TrimRange", "TrimSchedule", "WriteOnTrim", "AnchoredShapeLayer", "AnimatedTextLayer", "ArtilleryFlash", "BareCardPainter", "CameraShapeAnchor", "CellGrid", "DefaultTextAnimator", "DriftParallaxPolicy", "NightGrade", "ParallaxLayer", "ParallaxPolicy", "ShapeAnchor", "SonarRings", "TextAnimator", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EditorialCardPainter", "EditorialTitle", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
            "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "VellumMapStyle", "Wipe"]

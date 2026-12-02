@@ -179,7 +179,7 @@ FX_KEYS_RICH: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
     )),
     ("FX-24", (
         KeySpec("camera", "string", "Tên camera (bỏ trống khi đánh dấu trực tiếp theo khung)."),
-        KeySpec("marks", "list", "Danh sách dấu gạch chân, tô sáng hoặc khoanh tròn."),
+        KeySpec("marks", "list", "Danh sách dấu gạch chân, tô sáng, khung hoặc khoanh tròn; mỗi dấu nhận thêm `trim: [đầu, cuối]` (0 đến 1) và `write_on: giây` (+ `ease`) để vẽ dần đường (VK-131)."),
         KeySpec("dim", "number", "Độ tối nền ngoài vùng đánh dấu.", default=0.0, converted=True),
         KeySpec("edge", "number", "Thời gian mờ vào/ra (giây).", default=0.3, converted=True),
     )),

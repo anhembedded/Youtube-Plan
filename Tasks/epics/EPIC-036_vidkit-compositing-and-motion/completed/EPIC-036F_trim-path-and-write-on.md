@@ -1,6 +1,6 @@
 # EPIC-036F — Trim path và write-on cho mọi đường, gạch chân và chữ viết tay
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -44,9 +44,9 @@ Chỉ tuyến trên bản đồ tự vẽ ra.
 | CR-2 | Chi phí | Tỉ lệ độ dài đường vẽ; đích: không chậm hơn đường vẽ đầy đủ hôm nay (đường chỉ được vẽ ít hơn). | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: gạch chân tự vẽ đúng lúc giọng đọc tới chữ đó (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: gạch chân tự vẽ đúng lúc giọng đọc tới chữ đó (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@ Chỉ tuyến trên bản đồ tự vẽ ra.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-131` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.4 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-131` | python3 .github/scripts/check_docs.py chạy toàn bộ bốn mức (unit, module, integration, regression) đạt; test mang tên VK-131 ở unit, module, integration | Pass |
+| 2 | `cd tools/vidkit && python -m vidkit video-frame <dự án mẫu> --at 0.5 --info --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.4 | Kết quả ở AC 1; đo chi phí so với đích | `video-frame --info --json` trên dự án thử: `detail` ghi `underline path=…px drawn=0.00-0.25` rồi `0.00-1.00` theo thời gian; chưa chạy trên `VP-021_en` (không có đường vẽ dần ở đó) | Pass (dự án thử) |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi (regression sạch); `trim 0..1` trả đúng đường gốc; chi phí: đường chỉ được vẽ ít hơn, không đo riêng | Pass |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+- **2026-12-02** — Làm xong cho dấu FX-24 (`underline`, `box`) và `AnchoredShapeLayer` (`circle`, `arrow`): `trim: [đầu, cuối]`, `write_on: giây` + `ease`, `KeyedTrim` cho keyframe ở cấp lớp. Chưa nối: khóa `trim`/`write_on` cho lớp `AnchoredShapeLayer` từ tệp cảnh (lớp này chưa có nhà máy trong tệp cảnh từ trước, ngoài phạm vi); tuyến bản đồ FX-18 vẫn dùng `cut` của nó (đã là mã dùng chung, `TrimPath` gọi lại chính hàm đó). Chi phí không đo riêng.

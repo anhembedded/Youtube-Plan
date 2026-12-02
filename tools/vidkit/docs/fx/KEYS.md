@@ -422,7 +422,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
 | `camera` | `string` | — | Tên camera (bỏ trống khi đánh dấu trực tiếp theo khung). |
-| `marks` | `list` | — | Danh sách dấu gạch chân, tô sáng hoặc khoanh tròn. |
+| `marks` | `list` | — | Danh sách dấu gạch chân, tô sáng, khung hoặc khoanh tròn; mỗi dấu nhận thêm `trim: [đầu, cuối]` (0 đến 1) và `write_on: giây` (+ `ease`) để vẽ dần đường (VK-131). |
 | `dim` | `number` | `0.0` | Độ tối nền ngoài vùng đánh dấu. |
 | `edge` | `number` | `0.3` | Thời gian mờ vào/ra (giây). |
 

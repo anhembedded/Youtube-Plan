@@ -47,7 +47,7 @@
 | [EPIC-036G](incomplete/EPIC-036G_light-and-texture-effects.md) | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
 | [EPIC-036H](incomplete/EPIC-036H_particles.md) | Particle có hạt giống cố định (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
 | [EPIC-036E](completed/EPIC-036E_easing-curves.md) | Đường cong easing tùy ý có tên (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
-| [EPIC-036F](incomplete/EPIC-036F_trim-path-and-write-on.md) | Trim path và write-on cho mọi đường (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
+| [EPIC-036F](completed/EPIC-036F_trim-path-and-write-on.md) | Trim path và write-on cho mọi đường (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
 | [EPIC-036I](incomplete/EPIC-036I_time-remap-freeze-reverse.md) | Time remap, freeze frame, reverse cho footage (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-036N](incomplete/EPIC-036N_audio-reactive-motion.md) | Chuyển động theo âm thanh (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-036O](incomplete/EPIC-036O_alpha-export-and-proxy.md) | Xuất có alpha và proxy (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |

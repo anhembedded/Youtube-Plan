@@ -55,6 +55,12 @@ class AnimatedLayer(Layer):
         names = [type(e).__name__ for e in eases if e is not None]
         return None if not names else "ease " + ",".join(names)
 
+    def detail_at(self, t: float) -> str | None:
+        """`detail` plus whatever the wrapped layer reports at `t` (for example a drawn path share, VK-131)."""
+        inner = getattr(self._inner, "detail_at", None)
+        parts = [p for p in (self.detail, inner(t) if callable(inner) else None) if p]
+        return "; ".join(parts) or None
+
     @property
     def follows(self) -> str | None:
         """The id of the parent layer this one follows, or `None` (VK-128)."""

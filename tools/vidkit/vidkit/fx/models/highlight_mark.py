@@ -5,6 +5,8 @@ from dataclasses import dataclass
 
 from vidkit.core import Colour, VidkitError
 
+from .trim_range import TrimRange
+
 __all__ = ["HighlightMark", "MARK_KINDS"]
 
 MARK_KINDS = ("underline", "highlight", "box", "ring")
@@ -23,8 +25,15 @@ class HighlightMark:
     kind: str = "underline"
     grow: float = 0.35
     colour: Colour | None = None
+    trim: tuple[float, float] | None = None
+    write_on: float = 0.0
+    ease: str = "smooth"
 
     def __post_init__(self) -> None:
+        if self.trim is not None:
+            TrimRange(*self.trim)
+        if self.write_on < 0:
+            raise VidkitError(f"FX-24: mark write_on must be >= 0, got {self.write_on}", fix="use write_on >= 0 seconds")
         if len(self.box) != 4 or not (self.box[2] > self.box[0] and self.box[3] > self.box[1]):
             raise VidkitError(f"FX-24: mark box {self.box} has no size", fix="give a box [x0, y0, x1, y1] with x1 > x0 and y1 > y0")
         if self.kind not in MARK_KINDS:

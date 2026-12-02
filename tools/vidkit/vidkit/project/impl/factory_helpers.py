@@ -90,7 +90,8 @@ def highlight_mark(entry, scope: SceneScope) -> HighlightMark:
     g = (lambda k, d=None: entry.get(k, d)) if isinstance(entry, dict) else (lambda k, d=None: getattr(entry, k, d))
     until_raw, col_raw = g("until"), g("colour")
     return HighlightMark(box_of(entry, scope), scope.at(g("start", 0.0)), scope.at(until_raw) if until_raw is not None else None,
-                         str(g("kind", "underline")), float(g("grow", 0.35)), tuple(int(v) for v in col_raw) if col_raw is not None else None)
+                         str(g("kind", "underline")), float(g("grow", 0.35)), tuple(int(v) for v in col_raw) if col_raw is not None else None,
+                         tuple(float(v) for v in g("trim")) if g("trim") is not None else None, float(g("write_on", 0.0)), str(g("ease", "smooth")))
 
 
 def subjects_of(scope: SceneScope, va: str) -> tuple[Rect, ...]:

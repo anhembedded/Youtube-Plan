@@ -187,7 +187,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-128 | Lớp cha và null object: `parent` cộng dồn biến đổi của lớp cha; lớp `null` không vẽ | D-199 §3.1 | Test: cộng dồn hai-ba cấp; vòng cha-con bị bắt có `pointer`+`fix`; nhãn đi theo ảnh khi máy quay lia | M4 · B |
 | VK-129 | Adjustment layer: `adjust` áp `look` cho kết quả các lớp bên dưới trong khoảng của nó | D-199 §3.2 | Test: chỉ ảnh hưởng lớp bên dưới; `--compare` có/không | M4 · S |
 | VK-130 | Đường cong easing tùy ý có tên và `bezier`; `video-motion` báo đỉnh tốc độ | D-199 §3.3 | Test: hai đầu bằng 0 và 1; `bezier` khớp bảng chuẩn; tên sai có gợi ý `difflib` | M4 · B |
-| VK-131 | Trim path và write-on cho mọi lớp hình vẽ | D-199 §3.4 | Test: độ dài cắt đúng; trim 0..1 giống ảnh vàng | M4 · S |
+| VK-131 | Trim path và write-on cho mọi lớp hình vẽ | D-199 §3.4 | Test: độ dài cắt đúng; trim 0..1 giống ảnh vàng | M4 · B |
 | VK-132 | Bộ hiệu ứng ánh sáng và chất liệu dùng chung (glow, film-grain, vignette, light-sweep, chromatic-offset) | D-199 §3.5 | Test: mỗi hiệu ứng có ảnh vàng; hạt giống cố định; hợp đồng `Layer` (VK-47) | M4 · S |
 | VK-133 | Particle có hạt giống cố định, trần số hạt có lint | D-199 §3.6 | Test: cùng hạt giống cùng ảnh; trần hạt bị lint bắt | M4 · S |
 | VK-134 | Time remap, freeze frame và reverse cho footage neo vào mốc lời | D-199 §3.7 | Test: ánh xạ thời gian đúng; đoạn đảo đúng thứ tự; âm thanh đồng bộ | M4 · S |
