@@ -1,4 +1,4 @@
-"""Integration: `depth`, `focus_depth`, `blur_max` and `tilt` on a layer through the scene file and `--info` (VK-138)."""
+"""Integration: `depth`, `focus_depth`, `blur_max` and `tilt_deg` on a layer through the scene file and `--info` (VK-138)."""
 import json
 import tempfile
 import unittest
@@ -26,7 +26,7 @@ class TestVk138DepthIntegration(unittest.TestCase):
         code, env = self._run({})
         self.assertEqual(code, 0)
         self.assertIsNone(env["frames"][0]["layers"][0].get("detail"))
-        code, env = self._run({"tilt": 90})
+        code, env = self._run({"tilt_deg": 90})
         self.assertNotEqual(code, 0)
         self.assertIn("between -60 and 60", json.dumps(env))
 
