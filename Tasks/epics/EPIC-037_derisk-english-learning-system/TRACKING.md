@@ -40,6 +40,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-03 | `BP-07..BP-19` | Lưu `13` bảng tham chiếu cảnh truyện, split-screen, POV tương tác và hệ thống đồ họa kênh `AMN-15` (`~532–637 KB/tệp`) vào `Channel/visual-references/`; giữ khóa sản xuất và push nhánh `wip/amn15`. |
 | 2026-12-02 | `Bible v0.2 & BP-01..06` | Cập nhật *Zodiac Fashion Universe — Character Bible v0.2 (Proposed Canon)* (thay `CHR-06 = Libby`, `Sage = CHR-07`) và lưu `6` bảng dossier tạo hình (`~650–725 KB/tệp`) tại `Channel/visual-references/`; giữ khóa sản xuất. |
 | 2026-12-02 | `Character Bible` | Lưu `ZODIAC UNIVERSE — Character Bible v0.1` (`6` nhân vật chính `Gemma, Cap, Rio, Leo, Archer, Sage`, *The Corner Café*, `15` cặp chemistry, Visual Canon không skeletal animation) tại `Research/Zodiac-Universe_Character-Bible.md`; chưa mở sản xuất. |
 | 2026-12-02 | `ZUP-01` | Lưu ý tưởng vũ trụ `12` nhân vật cung hoàng đạo & mỹ thuật *Zodiac Urban Pop* (`Season 1`: `Gemma, Cap, Rio, Leo`; `pose swapping / freeze-frame / impact frame`) vào `Research/Character-Universe_Zodiac-Urban-Pop_ZUP01.md` (chưa chốt sản xuất). |
