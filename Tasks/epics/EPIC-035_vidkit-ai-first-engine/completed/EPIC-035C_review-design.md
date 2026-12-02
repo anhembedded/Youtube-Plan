@@ -1,6 +1,6 @@
 # EPIC-035C — bản ghi của A và B đạt rà độc lập
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Review
 **Reasoning demand:** High — rà triết lý chung và 14 thiết kế, ngữ cảnh mới, chỉ đọc.
 **Readiness:** Ready — `D-196` và `D-197` đã xong.
@@ -40,7 +40,7 @@ Quy tắc rà độc lập của `vidkit` (D-070): một phiên mới, ngữ c�
 | CR-1 | Không còn lỗi chặn | 0 chặn, lỗi lớn có chỗ sửa | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản từng vòng; vòng cuối không còn lỗi chặn hay lớn (CR-1).
+- [x] 1. Biên bản từng vòng; vòng cuối không còn lỗi chặn hay lớn (CR-1).
 
 ## 4. Approach
 
@@ -66,6 +66,10 @@ Quy tắc rà độc lập của `vidkit` (D-070): một phiên mới, ngữ c�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc biên bản | Tiêu chí 1 đạt | Not done | Not done |
+| 1 | Đọc biên bản | Tiêu chí 1 đạt | Vòng 1 (`FAIL`: 5 Chặn, 8 Lớn, 4 Nhỏ — đã sửa hết ở `D-196`, `D-197`, `SPEC.md`, `SAD.md`, `Docs/README.md`) → Vòng 2 (`PASS`: 0 Chặn, 0 Lớn, 2 Nhỏ; rà bởi subagent ngữ cảnh sạch `5200485a`) | Pass |
 
-- **Independent review:** Đây là task rà.
+- **Independent review:** Đã hoàn thành Vòng 1 & Vòng 2 (độc lập về ngữ cảnh, cùng loại mô hình theo `vidkit-code-rules.md` §7.2).
+
+## Notes
+- **2026-12-02 (Vòng 1 — FAIL):** Subagent `83d647e6` phát hiện 5 Chặn (`SPEC.md` `S→B`, `TemplateExpander` I/O, `qa` phụ thuộc `fx`/`render`, thiếu cổng `FootageFilter`, `VidkitError.pointer`), 8 Lớn (hợp đồng/đơn vị, tên test `VK-nnn` & 4 mức test, `MaskedLayer` I/O, `LookDriftRule`, `RemotionPropChecker` ABC, `MotionCurve` dùng chung, khóa `--json`, chốt `MotionBlurRenderer`), 4 Nhỏ. Đã sửa toàn bộ.
+- **2026-12-02 (Vòng 2 — PASS):** Subagent `5200485a` xác nhận 0 Chặn, 0 Lớn, 2 Nhỏ (`SAD.md` dòng 80 `FX-01..22` vs `FX-01..29`; cập nhật `CONTRACTS.md` khi làm `D` & `P`). Chuyển tiếp: chờ owner duyệt `Q-046` để mở `EPIC-035D`.

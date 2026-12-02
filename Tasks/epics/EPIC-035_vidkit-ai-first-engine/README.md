@@ -1,6 +1,6 @@
 # EPIC-035 — `vidkit` thành engine dựng AI-first: một triết lý chung, một module dịch ý định, và 14 khả năng còn thiếu
 
-- **Status:** 🟡 Phase Thiết kế · 3/21 task (U, A, B xong); kế tiếp EPIC-035C (rà độc lập thiết kế).
+- **Status:** 🟡 Phase Thiết kế xong (`4/21` task: U, A, B, C xong; rà độc lập `EPIC-035C` `PASS`); chờ owner duyệt `Q-046` để mở `EPIC-035D`.
 - **Origin:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* ([SRC-533](../../../Docs/README.md#7-source-register)); rồi *"duyệt hướng AI-first. chăc phải có 1 module để lo cái này nhỉ? chưa module nào cũng phải lo AI first, tui nghĩ là phải có 1 triêt lý chung chứ?"* (duyệt hướng AI-first; muốn một triết lý chung cho mọi module, và một module lo việc này). Lập epic thẳng, không qua proposal, như EPIC-033 và EPIC-034.
 - **North star:** [D-067](../../../Docs/Decisions/D-067_video-toolkit-vidkit-python.md) (bộ công cụ trong repo), [D-076](../../../Docs/Decisions/D-076_vidkit-no-hard-assumptions.md) (lõi không biết kênh), [D-077](../../../Docs/Decisions/D-077_vidkit-niche-packs.md) (gói ngách), [D-178](../../../Docs/Decisions/D-178_vidkit-scene-key-catalogue-schema-and-includes.md) (danh mục khóa có kiểu), [D-191](../../../Docs/Decisions/D-191_vidkit-fast-inspection.md) (kiểm bằng dữ liệu); kiến trúc `tools/vidkit/docs/SAD.md`.
 - **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi trong chat (SRC-533) · Discover: bỏ, dữ kiện là mã hiện có, khảo sát ngày 2026-12-02 ghi ở §2 · De-risk: viết, [S-1](../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-035_vidkit-intent/S1_intent-rewrite-sc3.md) (ý định dựng đúng `VP-021_en` SC-3, -85% dòng; owner yêu cầu), và EPIC-035B đo chi phí dựng của motion blur, 2.5D trước khi khóa · Decisions: hai bản ghi, triết lý và module `intent` (EPIC-035A), 14 khả năng (EPIC-035B).
@@ -41,7 +41,7 @@
 | [EPIC-035U](completed/EPIC-035U_spike-intent-rewrite.md) | Spike: một cảnh thật viết bằng ý định, trước và sau (`Research` · Reasoning: `High`) | None | 🔴 | ✅ Done (2026-12-02) |
 | [EPIC-035A](completed/EPIC-035A_ai-first-philosophy-and-intent-module.md) | Triết lý AI-first (bản ghi triết lý của EPIC-035A, mục mới của quy tắc mã, SAD) và thiết kế module `intent` (`Design` · Reasoning: `High`) | None | 🔴 | ✅ Done (2026-12-02) |
 | [EPIC-035B](completed/EPIC-035B_design-fourteen-capabilities.md) | Thiết kế 14 khả năng theo bản ghi triết lý của A (một bản ghi mới), đo chi phí dựng, thứ tự làm (`Design` · Reasoning: `High`) | A | 🔴 | ✅ Done (2026-12-02) |
-| [EPIC-035C](incomplete/EPIC-035C_review-design.md) | Rà độc lập bản ghi của A và B (`Review` · Reasoning: `High`) | B | 🟡 | 🔵 Planned (`Ready`) |
+| [EPIC-035C](completed/EPIC-035C_review-design.md) | Rà độc lập bản ghi của A và B (`Review` · Reasoning: `High`) | B | 🟡 | ✅ Done (2026-12-02, Vòng 2 PASS) |
 | [EPIC-035D](incomplete/EPIC-035D_intent-module-and-ai-first-rules.md) | Cài module `intent` và các luật AI-first có test (`Execution` · Reasoning: `High`) | C | 🔴 | 🔵 Planned (`Blocked`) |
 | [EPIC-035E](incomplete/EPIC-035E_animation-for-every-layer.md) | Kiểu vào ra có tên và keyframe cho mọi lớp (`Execution` · Reasoning: `High`) | D | 🔴 | 🔵 Planned (`Blocked`) |
 | [EPIC-035K](incomplete/EPIC-035K_parallax-depth.md) | 2.5D parallax từ lớp đã tách (`Execution` · Reasoning: `High`) | B (thứ tự) | 🟡 | 🔵 Planned (`Blocked`) |
@@ -74,6 +74,7 @@ Thứ tự chạy của E đến R do B chốt; D luôn đi trước vì mọi k
 Gom và đổi tên FX hiện có (việc sau, khi module `intent` đã có và đo được); giao diện kéo thả hay chế độ `--watch` cho người; mô hình AI ước độ sâu ảnh (cần gói mới, cần owner duyệt); thêm gói bên thứ ba khi owner chưa duyệt; sửa nội dung video đang làm.
 
 ## Notes (newest first)
+- **2026-12-02** — EPIC-035C xong (`PASS` Vòng 2): Vòng 1 `FAIL` (5 Chặn, 8 Lớn, 4 Nhỏ) đã sửa hết trong `D-196`, `D-197`, `SPEC.md`, `SAD.md`, `Docs/README.md`; Vòng 2 `PASS` (0 Chặn, 0 Lớn, 2 Nhỏ). Chờ owner duyệt `Q-046` để mở `EPIC-035D`.
 - **2026-12-02** — EPIC-035B xong: viết [D-197](../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (14 khả năng, đo chi phí 1080p, thứ tự `D→S`), thêm `VK-113..127` (`S`) vào `SPEC.md`, điền DoR `D..R`. Kế tiếp: EPIC-035C.
 - **2026-12-02** — EPIC-035A xong: viết [D-196](../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) (5 nguyên tắc kiểm bằng máy, chọn module mới `intent`, ví dụ `SC-3` giảm 85–86%), nháp `vidkit-code-rules.md` §10, cập nhật `SAD.md` §1/§4, mở `Q-046`. Kế tiếp: EPIC-035B.
 - **2026-12-02** — Spike U (owner yêu cầu): `VP-021_en` SC-3 viết lại bằng ý định, bung ra 12/12 khung giống từng điểm ảnh, phần riêng của cảnh 487 → 75 dòng; máy quay từ ý định 66 dòng, `push` khác khung tay ở một shot. Kế tiếp: EPIC-035A.

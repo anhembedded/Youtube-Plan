@@ -44,7 +44,7 @@ flowchart TB
   qa["qa<br/>lint, probe, tờ ghép"]
   render["render<br/>khung, mã hóa, song song"]
   audio["audio<br/>cắt nghỉ, trộn, phụ đề"]
-  fx["fx<br/>FX-01 đến FX-23, chuyển cảnh"]
+  fx["fx<br/>FX-01 đến FX-29, chuyển cảnh"]
   scene["scene<br/>Scene, Layer, Sequence, Timeline"]
   assets["assets<br/>font, ảnh, bản đồ, sổ VA"]
   core["core<br/>hình học, thời gian, ghép lớp, chữ"]

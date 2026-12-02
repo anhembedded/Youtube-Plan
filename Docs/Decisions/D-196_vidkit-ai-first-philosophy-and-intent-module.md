@@ -2,7 +2,7 @@
 
 **Scope:** [EPIC-035](../../Tasks/epics/EPIC-035_vidkit-ai-first-engine/README.md) ([EPIC-035A](../../Tasks/epics/EPIC-035_vidkit-ai-first-engine/completed/EPIC-035A_ai-first-philosophy-and-intent-module.md))
 **Date:** 2026-12-02
-**Status:** Proposed (chờ rà độc lập ở `EPIC-035C`; mục §10 quy tắc mã và danh sách ngoại lệ chờ owner duyệt ở `Q-046`)
+**Status:** Proposed (chờ rà độc lập ở `EPIC-035C`; mục §10 quy tắc mã chờ owner duyệt ở `Q-046`, không thêm ngoại lệ `VK-49` mới)
 **Decided by:** Trợ lý, trong phạm vi owner duyệt ([SRC-533](../README.md#7-source-register) và duyệt hướng AI-first ngày 2026-12-02); quy tắc mã §10 và mọi ngoại lệ mới cần owner duyệt.
 **Answers:** EPIC-035A
 
@@ -89,12 +89,26 @@ flowchart TB
 
 *Lưu ý phụ thuộc (`D-072`, `VK-43`):* `core`, `scene`, `fx`, `qa` **không bao giờ** nhập `intent` hay `niche`. `intent` chỉ nhập `core` (và kiểu/hợp đồng từ `scene`, `fx` nếu cần tham chiếu tên FX, tuyệt đối không I/O). Chỉ `project` nối `intent` vào `SceneFileReader` và `layer_factories`.
 
-### 3.3 Hợp đồng chính của module `intent` (tóm tắt cho `EPIC-035D`)
+### 3.3 Hợp đồng chính của module `intent`, `pointer` và kế hoạch test (`VK-113`, `EPIC-035D`)
 
-- `contracts/intent_expander.py`: `IntentExpander(abc.ABC)` với `expand(scene_intent, pack, registry) -> ExpansionResult`.
-- `contracts/framing_policy.py`: `FramingPolicy(abc.ABC)` tính khung máy quay `(x, y, w0, w1)` từ `subjects` của ảnh và tên chuyển động (`push`, `pull`, ...).
-- `models/`: frozen dataclasses `IntentPack`, `VideoRegistry`, `IntentScene`, `ShotIntent`, `ExpandedEntry` (lớp/camera đã sinh + nguồn gốc từ `pack`/`registry`/`shot`), `ExpansionResult` (`scene_spec`, `report: tuple[ExpandedEntry, ...]`).
-- `impl/`: `DefaultIntentExpander`, `SubjectFramingPolicy`, `intent_keys` (danh mục khóa ý định).
+- **`contracts/intent_expander.py` — `IntentExpander(abc.ABC)`:**
+  - Chữ ký: `expand(self, scene: IntentScene, pack: IntentPack, registry: VideoRegistry) -> ExpansionResult`
+  - Tiền điều kiện: `scene`, `pack`, `registry` là giá trị bất biến đã kiểm khóa/kiểu (`intent_keys`); `intent` không đọc tệp hay gọi `subprocess`.
+  - Hậu điều kiện: trả `ExpansionResult(scene_spec: SceneSpec, report: tuple[ExpandedEntry, ...])`; mọi lớp sinh ra có `span` hợp lệ và mọi máy quay có khóa trong giới hạn ảnh nguồn; mọi `ExpandedEntry` ghi rõ `(layer_index, fx, source_kind: "shot" | "pack" | "registry", detail)`.
+  - Bất biến & Lỗi: không giữ trạng thái giữa các lần gọi; nếu thiếu `subject`/`credit`/`place` hoặc sai kiểu thì ném `VidkitError` có `pointer` (ví dụ `"/scenes/0/shots/2/picture/focus"`), `file`, `scene`, và `fix` khác rỗng.
+- **`contracts/framing_policy.py` — `FramingPolicy(abc.ABC)`:**
+  - Chữ ký: `frame(self, picture: PictureMeta, move_name: str, focus: str | None, pack: IntentPack) -> tuple[float, float, float, float]`
+  - Đơn vị: trả `(cx, cy, w0, w1)` theo **điểm ảnh của ảnh nguồn** (`cx, cy` là tâm; `w0, w1` là bề rộng khung nhìn tại `t=0` và `t=end` theo tỉ lệ khung của `pack`); `from`/`t` tính bằng **giây**.
+  - Tiền/hậu điều kiện: `move_name` phải có trong `pack.moves`; nếu `move.of == "subject"` thì `focus` phải có trong `picture.subjects`, nếu thiếu ném `VidkitError` có `pointer` và `fix`.
+- **`models/` (chỉ `@dataclass(frozen=True)` không hành vi, hợp lệ theo quy tắc mã §1b.2 — không cần thêm ngoại lệ `VK-49`):** `IntentPack`, `VideoRegistry`, `PictureMeta`, `IntentScene`, `ShotIntent`, `ExpandedEntry`, `ExpansionResult`.
+- **Mở rộng `VidkitError` (`core`) & khung `--json` (`D-179`):**
+  - `VidkitError` thêm tham số tùy chọn `pointer: str | None = None`; khung `error` của `D-179` thêm khóa `"pointer": str | None` (tương thích ngược, giữ `"vidkit": 1`).
+  - `video-frame --info --json` thêm khóa tùy chọn `"intent_expansion": [...]` trong mỗi phần tử `frames[]` (lấy từ `ExpansionReport`, không phá cấu trúc cũ).
+- **Kế hoạch test 4 mức cho `VK-113` (`test_vk113_*`):**
+  - *Unit:* `test_vk113_framing_policy_units_and_bounds`, `test_vk113_intent_error_has_pointer_and_fix`.
+  - *Module:* `test_vk113_intent_expander_matches_sc3_layers`, `test_ai_first_capabilities` (đỏ khi khả năng thiếu `--info`/lint/`video-motion`), `test_intent_keys_two_way_ast`.
+  - *Integration:* `test_vk113_video_frame_info_json_includes_intent_expansion`.
+  - *Regression:* cảnh viết bằng khóa thô cũ giữ nguyên **100% ảnh vàng** (`diff = 0`).
 
 ### 3.4 Ví dụ thực tế trên `VP-021_en` (`SC-3`) — Trước và sau (`CR-3`)
 
@@ -157,4 +171,4 @@ Theo kết quả đo từ [`S-1`](../Project-Management/Initiation-phase/De-risk
 
 | ID | Question | Blocks | Asked on |
 | :--- | :--- | :--- | :--- |
-| Q-046 | Owner duyệt mục `§10 AI-first` mới trong `.agents/rules/vidkit-code-rules.md` (5 nguyên tắc kiểm bằng máy và test kiến trúc `test_ai_first_capabilities.py`)? | `EPIC-035D` | 2026-12-02 |
+| Q-046 | Owner duyệt mục `§10 AI-first` mới trong `.agents/rules/vidkit-code-rules.md` (5 nguyên tắc kiểm bằng máy và test kiến trúc `test_ai_first_capabilities.py`; không thêm ngoại lệ `VK-49` mới)? | `EPIC-035D` | 2026-12-02 |

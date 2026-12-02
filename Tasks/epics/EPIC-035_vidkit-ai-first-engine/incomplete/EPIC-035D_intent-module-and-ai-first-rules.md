@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — theo thiết kế bản ghi thiết kế của EPIC-035B.
-**Readiness:** Blocked — DoR đã điền từ `D-196`/`D-197`; chờ rà độc lập ở `EPIC-035C` (và `Q-046`).
+**Readiness:** Blocked — `EPIC-035C` đã `PASS`; còn chờ owner duyệt `Q-046` (`§10 AI-first` trong `vidkit-code-rules.md`).
 **Source:** Owner, chat 2026-12-02: *"OK, tạo epic, minh se giai quyet 14 vấn đề bạn vừa đưa ra đúng k"* (SRC-533); duyệt hướng AI-first cùng ngày.
 **Risk:** 🔴 — làm `scenes.json` dài thêm hay dựng chậm hơn đích của bản ghi thiết kế của EPIC-035B.
 **Size:** L — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-035](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-035C](EPIC-035C_review-design.md)
+**Depends on:** [EPIC-035C](../completed/EPIC-035C_review-design.md) (xong)
 
 ---
 

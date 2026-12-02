@@ -25,7 +25,7 @@ gantt
     EPIC-035U Spike y dinh truoc va sau      :done, u, 2026-12-02, 1d
     EPIC-035A Triet ly AI-first va module intent:done, a, after u, 1d
     EPIC-035B Thiet ke 14 kha nang              :done, b, after a, 1d
-    EPIC-035C Ra doc lap thiet ke               :c, after b, 2d
+    EPIC-035C Ra doc lap thiet ke               :done, c, after b, 1d
 
     section Work
     EPIC-035D Module intent va luat AI-first    :d, after c, 3d
@@ -59,7 +59,7 @@ gantt
 | [EPIC-035U](completed/EPIC-035U_spike-intent-rewrite.md) | Spike y dinh truoc va sau | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
 | [EPIC-035A](completed/EPIC-035A_ai-first-philosophy-and-intent-module.md) | Triet ly AI-first va module intent | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
 | [EPIC-035B](completed/EPIC-035B_design-fourteen-capabilities.md) | Thiet ke 14 kha nang | `main` / không PR | 🔴 | ✅ Done | 2026-12-02 |
-| [EPIC-035C](incomplete/EPIC-035C_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-035C](completed/EPIC-035C_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 | [EPIC-035D](incomplete/EPIC-035D_intent-module-and-ai-first-rules.md) | Module intent va luat AI-first | `main` / không PR | 🔴 | 🔵 Backlog | — |
 | [EPIC-035E](incomplete/EPIC-035E_animation-for-every-layer.md) | Kieu vao ra va keyframe moi lop | `main` / không PR | 🔴 | 🔵 Backlog | — |
 | [EPIC-035F](incomplete/EPIC-035F_masks-and-blend.md) | Mask va blend | `main` / không PR | 🟡 | 🔵 Backlog | — |
@@ -88,6 +88,7 @@ gantt
 | 2026-12-02 | EPIC-035U | Spike: SC-3 của `VP-021_en` viết bằng ý định, 12/12 khung `diff` 0, 487 → 75 dòng; owner yêu cầu trước khi thiết kế. |
 | 2026-12-02 | EPIC-035A | Xong thiết kế triết lý AI-first & module `intent` (`D-196`), nháp quy tắc mã §10, cập nhật `SAD.md`, mở `Q-046` chờ owner duyệt. |
 | 2026-12-02 | EPIC-035B | Xong thiết kế 14 khả năng (`D-197`), đo chi phí 1080p, thêm `VK-113..127` (`S`), điền DoR `D..R`. Kế tiếp: `EPIC-035C`. |
+| 2026-12-02 | EPIC-035C | Rà độc lập Vòng 1 `FAIL` (5 Chặn, 8 Lớn, 4 Nhỏ — đã sửa hết) → Vòng 2 `PASS`. Chờ owner duyệt `Q-046` để mở `EPIC-035D`. |
 
 ---
 
@@ -95,6 +96,6 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| bản ghi của A và B đạt rà | D đến S | EPIC-035C | 🟡 Open |
+| bản ghi của A và B đạt rà | D đến S | EPIC-035C | ✅ Closed (2026-12-02) |
 | Quy tắc mã §10 AI-first (quy tắc mới) | D đến S | Owner duyệt nháp của A | 🟡 Open |
 | Gói bên thứ ba (nếu thiết kế cần) | B, H, K, M | Owner (cần owner duyệt) | 🟡 Open |
