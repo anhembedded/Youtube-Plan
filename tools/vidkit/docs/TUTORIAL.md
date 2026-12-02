@@ -103,6 +103,9 @@ Ba điều đáng nhớ:
 ## 5. Hai ngôn ngữ một dòng thời gian
 Một video có thể có hai dự án (`VP-001_en`, `VP-002_vi`) dùng chung `scenes.json`. Dự án thứ hai có `project.json` riêng với `"lang": "vi"`, kịch bản, giọng và phụ đề tiếng Việt, và `"scenes"` trỏ vào tệp của dự án đầu. Trong `scenes.json`: viết chữ khác nhau bằng `{"$lang": {"en": [...], "vi": [...]}}`, đặt `"lang": "en"` ở đầu tệp, và thêm bảng `"phrases": {"vi": {"Its pattern": "..."}}` để mọi cụm `say` có bản tiếng Việt. Độ dài cảnh theo giọng của ngôn ngữ đó. Ví dụ thật: video 07 (`Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword-2026/produce/`, VP-001 và VP-002).
 
+## 5b. Khi cần hơn thế
+Sau khi dựng được video mẫu, các khả năng nâng cao đều nằm trong [USAGE](USAGE.md), nêu theo ý định: một chữ bám theo vật đang chuyển động (`track`, lệnh `video-track`), một hình đập theo giọng (`react`), lớp trước/sau (`depth`, `parent`), chỉnh màu hoặc lớp sáng (`fx`, `look`), bớt vệt bậc thang ở nền chuyển màu (`dither`, luật `LINT-BANDING`), xuất một cảnh có nền trong suốt (`video-scene --alpha`) và bản nhỏ của clip dài (`video-proxy`). Chưa cần dùng khi mới bắt đầu.
+
 ## 6. Thêm tiếng động và nhạc
 Đặt tệp `SFX-nn_ten.mp3` vào thư mục `sounds`, rồi trong cảnh thêm `"sfx": [{"id": "SFX-04", "at": {"say": "Its pattern"}}]` và ghi mức vào `"sound_levels": {"SFX-04": -22}` (độ lệch dB so với giọng; kit tự đo mức tệp và mức giọng). Mẫu để trống phần này; AMN-8 dùng bộ tiếng động ở `Docs/Resources/Audio/SFX/`.
 

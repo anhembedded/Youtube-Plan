@@ -9,7 +9,7 @@
 **Size:** L — nhiều task, đo trên dự án thật.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036P](EPIC-036P_guides-and-workflows.md)
+**Depends on:** [EPIC-036P](../completed/EPIC-036P_guides-and-workflows.md)
 
 ---
 
