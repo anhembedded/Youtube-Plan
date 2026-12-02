@@ -5,7 +5,9 @@ import random
 
 from PIL import Image, ImageChops
 
-__all__ = ["TILE", "apply_grain", "grain_tile", "vignette_mask"]
+from vidkit.core import VidkitError
+
+__all__ = ["TILE", "apply_grain", "grain_tile", "real_numbers", "real_vignette_keep", "vignette_mask"]
 
 TILE = 256   # side of the grain tile in pixels
 
@@ -42,3 +44,29 @@ def vignette_mask(size: tuple[int, int], amount: float) -> Image.Image:
     """
     ramp = Image.radial_gradient("L").resize(size, Image.BILINEAR)
     return ramp.point(lambda v: round(amount * max(0, v - 96) * 255 / 159))
+
+
+def real_numbers(what: str):
+    """The numpy module, or an error that names the fix when it is not installed (D-116).
+
+    >>> real_numbers("test").__name__
+    'numpy'
+    """
+    try:
+        import numpy
+    except ImportError as e:
+        raise VidkitError(f"{what} needs numpy, which is not installed", fix="run `pip install numpy` (or `pip install vidkit[motion]`), or leave `precision` out") from e
+    return numpy
+
+
+def real_vignette_keep(np, size: tuple[int, int], amount: float):
+    """How much of each pixel a vignette keeps, as float32 `(h, w, 1)` from 1 in the centre down to `1 - amount` at the corners: the maths of `vignette_mask` without its 8-bit steps.
+
+    >>> import numpy
+    >>> float(real_vignette_keep(numpy, (8, 8), 0.5)[4, 4, 0])
+    1.0
+    """
+    w, h = size
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    r = np.minimum(1.0, np.sqrt(((xx + 0.5 - w / 2.0) / (w / 2.0)) ** 2 + ((yy + 0.5 - h / 2.0) / (h / 2.0)) ** 2) / 2.0 ** 0.5)     # Pillow's radial gradient is 255 at the corners
+    return (1.0 - amount * np.maximum(0.0, 255.0 * r - 96.0) / 159.0)[..., None].astype(np.float32)

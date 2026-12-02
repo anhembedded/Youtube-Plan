@@ -12,7 +12,7 @@ from vidkit.audio import CueClipper, DeliveryCueClipper, MarkdownPauseMarkReader
 from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, SubtitleTrack, VidkitError
 from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfmpegSubtitleExtractor, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
-    AiDisclosureRule, AspectRatioRule, ContrastRule, DeliveryChecker, DeliveryChecks, FootageFitRule, GlyphRule, LookDriftRule, MapContentRule, MaskSubjectRule, ProbeFactsChecker, RuleLinter,
+    AiDisclosureRule, AspectRatioRule, BandingRule, ContrastRule, DeliveryChecker, DeliveryChecks, FootageFitRule, GlyphRule, LookDriftRule, MapContentRule, MaskSubjectRule, ProbeFactsChecker, RuleLinter,
     SafeAreaRule, SourceLineRule, StillnessRule, SubjectRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 )
 from vidkit.render import MonotonicStopwatch
@@ -155,6 +155,8 @@ def lint_rules(pack, ctx, origins=None, motion_texts=()) -> tuple:
     rules.append(LookDriftRule(getattr(lint, "look_target", None), ctx=ctx))
     if getattr(lint, "safe_area", None):
         rules.append(SafeAreaRule(ctx, lint.safe_area, pointers))
+    if getattr(lint, "banding", None):
+        rules.append(BandingRule(ctx, int(lint.banding)))
     if getattr(lint, "contrast", None):
         rules.append(ContrastRule(ctx, float(lint.contrast["min"]), pointers))
     rules.append(GlyphRule(ctx, motion_texts, pointers))

@@ -4,7 +4,7 @@ from __future__ import annotations
 from PIL import Image, ImageChops, ImageFilter
 
 from ..contracts.light_effect import LightEffect
-from .surface_texture import apply_grain, grain_tile, vignette_mask
+from .surface_texture import apply_grain, grain_tile, real_numbers, real_vignette_keep, vignette_mask
 
 __all__ = ["ChromaticOffset", "FilmGrain", "Glow", "LightSweep", "Vignette"]
 
@@ -49,23 +49,38 @@ class FilmGrain(LightEffect):
 
 
 class Vignette(LightEffect):
-    """Darkens the corners (the same mask maths as FX-17).
+    """Darkens the corners (the same mask maths as FX-17). With `precision` 1 the mask and the darkening are worked out as real numbers and rounded once at the end (needs
+    numpy); that alone gives the same grey levels and the same steps as the 8-bit mask (measured in EPIC-036L), so it is the base for `dither`, which adds that many levels of
+    seeded noise before the rounding and breaks the steps up (a dither above 0 implies `precision` 1). Both are off by default.
 
     >>> Vignette(0.4).describe()
     'vignette amount=0.4'
     """
 
-    def __init__(self, amount: float) -> None:
-        self._amount = amount
+    def __init__(self, amount: float, precision: float = 0.0, dither: float = 0.0, seed: int = 0) -> None:
+        self._amount, self._precise, self._dither, self._seed = amount, precision >= 0.5 or dither > 0.0, dither, seed
         self._cached: tuple[tuple[int, int], Image.Image, Image.Image] | None = None   # (size, mask, black) of the last frame size
+        self._real: tuple[tuple[int, int], object] | None = None                       # (size, float mask) of the last frame size
 
     def apply(self, image: Image.Image, t: float, local: float) -> Image.Image:
+        if self._precise:
+            return self._apply_real(image, t)
         if self._cached is None or self._cached[0] != image.size:
             self._cached = (image.size, vignette_mask(image.size, self._amount), Image.new("RGB", image.size, (0, 0, 0)))
         return Image.composite(self._cached[2], image, self._cached[1])
 
+    def _apply_real(self, image: Image.Image, t: float) -> Image.Image:
+        np = real_numbers("the vignette `precision`")
+        if self._real is None or self._real[0] != image.size:
+            self._real = (image.size, real_vignette_keep(np, image.size, self._amount))
+        out = np.asarray(image.convert("RGB"), dtype=np.float32) * self._real[1]
+        if self._dither > 0.0:
+            rng = np.random.default_rng((self._seed, int(round(t * 1000))))
+            out += (rng.random(out.shape[:2], dtype=np.float32) - rng.random(out.shape[:2], dtype=np.float32))[..., None] * self._dither
+        return Image.fromarray(np.clip(np.rint(out), 0, 255).astype(np.uint8), "RGB")
+
     def describe(self) -> str:
-        return f"vignette amount={self._amount:g}"
+        return f"vignette amount={self._amount:g}" + (f" precision=float dither={self._dither:g}" if self._precise else "")
 
 
 class LightSweep(LightEffect):

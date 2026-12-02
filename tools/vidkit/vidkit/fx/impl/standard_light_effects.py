@@ -17,7 +17,7 @@ def _table() -> dict:
     return {
         "glow": (lambda g: Glow(g("radius"), g("strength"), g("threshold")), {"radius": (12.0, 1.0, 200.0), "strength": (0.5, 0.0, 1.0), "threshold": (170.0, 0.0, 255.0)}),
         "film-grain": (lambda g: FilmGrain(g("amount"), int(g("seed"))), {"amount": (0.08, 0.0, 1.0), "seed": (0.0, 0.0, 1e6)}),
-        "vignette": (lambda g: Vignette(g("amount")), {"amount": (0.4, 0.0, 1.0)}),
+        "vignette": (lambda g: Vignette(g("amount"), g("precision"), g("dither"), int(g("seed"))), {"amount": (0.4, 0.0, 1.0), "precision": (0.0, 0.0, 1.0), "dither": (0.0, 0.0, 2.0), "seed": (0.0, 0.0, 1e6)}),
         "light-sweep": (lambda g: LightSweep(g("width"), g("strength")), {"width": (0.25, 0.02, 1.0), "strength": (0.5, 0.0, 1.0)}),
         "chromatic-offset": (lambda g: ChromaticOffset(g("offset")), {"offset": (3.0, 0.0, 40.0)}),
     }

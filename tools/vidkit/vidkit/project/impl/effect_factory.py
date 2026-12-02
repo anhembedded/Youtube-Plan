@@ -23,7 +23,17 @@ def effect_spec_of(entry, pointer: str) -> EffectSpec:
         return EffectSpec(entry)
     if not isinstance(entry, dict) or "name" not in entry:
         raise VidkitError(f"an effect at {pointer} is not a name or an object with `name`", fix='write "vignette" or {"name": "glow", "radius": 10}')
-    return EffectSpec(str(entry["name"]), tuple(sorted((str(k), float(v)) for k, v in entry.items() if k != "name")))
+    return EffectSpec(str(entry["name"]), tuple(sorted((str(k), _number(k, v, pointer)) for k, v in entry.items() if k != "name")))
+
+
+def _number(key: str, value, pointer: str) -> float:
+    """A number of an effect; `"precision": "float"` is written for 1 and `"8bit"` for 0 (VK-137)."""
+    if key == "precision" and value in ("float", "8bit"):
+        return 1.0 if value == "float" else 0.0
+    try:
+        return float(value)
+    except (TypeError, ValueError) as e:
+        raise VidkitError(f"effect number `{key}` {value!r} at {pointer} is not a number", fix=f"write `{key}` as a number" + (' or "float"' if key == "precision" else "")) from e
 
 
 class EffectFactory(LayerFactory):

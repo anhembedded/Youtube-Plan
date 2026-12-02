@@ -27,6 +27,7 @@ class LintSettings:
     footage_fit: str | None = None            # required FX-17 `fit` mode (`'contain'` prevents cropping archival 4:3 clips)
     safe_area: dict[str, float] | None = None # strips of the reference frame the platform covers: top, bottom, left, right in pixels; none: no rule (LINT-SAFE-AREA, VK-108)
     contrast: dict[str, float] | None = None  # {"min": WCAG contrast ratio} letters need against what is behind them; none: no rule (LINT-CONTRAST, VK-108)
+    banding: int | None = None                # longest one-level step, in pixels of a 1080-wide frame, a dark gradient may show; none: no rule (LINT-BANDING, VK-137)
     sound_max_offset_db: dict[str, float] = field(default_factory=dict)   # per-SFX upper offset cap in dB (e.g. room tone <= -32)
 
 

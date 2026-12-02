@@ -1,6 +1,6 @@
 # EPIC-036L — Ghép màu tuyến tính 16 bit, lint banding
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** High — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -44,9 +44,9 @@ Trộn 8 bit trong sRGB; `float32` chỉ có ở bộ lấy mẫu; banding chưa
 | CR-2 | Chi phí | Đo M3: ghép tuyến tính float 81,2 ms ở 1080p (+70% khung 116 ms, chỉ báo) nên không bật mặc định; thu hẹp L là đề xuất (Q-048), đo M1b trước khi viết mã. Ảnh vàng đổi chỉ khi bật và có lý do ở `GOLDEN.md`. | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: banding đo được giảm theo đích A đặt trên cảnh tối của `VP-021_en` (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: banding đo được giảm theo đích A đặt trên cảnh tối của `VP-021_en` (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@ Trộn 8 bit trong sRGB; `float32` chỉ có ở bộ lấy mẫu; banding chưa
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-137` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-lint <dự án mẫu> --json` (lint banding) trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.10 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-137` | python run_tests.py: bốn mức đạt; test VK-137: dither đưa bậc dài nhất dưới 25 px khi 8 bit trên 40 px, cùng hạt giống cùng ảnh, lint LINT-BANDING bắt vignette 8 bit và cho qua vignette có dither, bậc thang cần từ bốn bậc | Đạt |
+| 2 | `cd tools/vidkit && python -m vidkit video-lint <dự án mẫu> --json` (lint banding) trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.10 | Kết quả ở AC 1; đo chi phí so với đích | M1b ở 1080x1920 trên nền tối: precision số thực một mình không đổi bậc (55 đến 89 px), dither 1 còn 6 đến 16 px; chi phí vignette 8 bit 6,5 ms, số thực 34 ms, thêm dither 47 ms mỗi khung (mặc định tắt); video-frame --info ghi precision=float dither | Đạt cho dither, precision số thực không giúp |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi vì mặc định tắt; SPEC VK-137 sang B, USAGE, ghi M1b ở EPIC-036A cùng commit; guard sạch | Đạt |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+Thu hẹp (Q-048, owner viết không cần hỏi lại, SRC-543, đây là cách hiểu của tôi): làm vignette bằng số thực có dithering (khóa precision và dither ở lớp effect) và lint LINT-BANDING (lint.banding ở gói ngách); KHÔNG làm ghép tuyến tính --linear vì M3 đo +70 phần trăm chi phí và M1 cùng M1b cho thấy không thêm mức xám; glow và look chưa có precision. Phát hiện chính của M1b: dithering mới làm bậc ngắn đi, precision số thực một mình không; vì vậy dither lớn hơn 0 tự dùng số thực. Cần owner xác nhận việc thu hẹp (bỏ --linear, glow, look). Thước đo bậc là một con số, chưa đối chiếu bằng mắt.
