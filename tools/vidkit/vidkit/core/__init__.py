@@ -33,6 +33,7 @@ from .impl.image_camera import ImageCamera
 from .impl.linear_interpolator import LinearInterpolator
 from .impl.padded_lanczos_sampler import PaddedLanczosSampler
 from .impl.pillow_blender import PillowBlender
+from .impl.transparent_canvas_factory import TransparentCanvasFactory
 from .impl.pillow_canvas import PillowCanvas, PillowCanvasFactory
 from .impl.pillow_frame_blender import PillowFrameBlender
 from .impl.planned_camera_factory import PlannedCameraFactory
@@ -47,5 +48,5 @@ from .models.span import Span
 from .models.text import TextShadow, TextStyle
 from .models.types import Colour, Composition, DeliveryPlan, Frame, MediaFacts, Picture, SubtitleStreamFacts, SubtitleTrack, Theme
 
-__all__ = ["BackEasing", "BounceEasing", "CubicBezierEasing", "EasingResolver", "ElasticEasing", "ExpoEasing", "HoldEasing", "PowerEasing", "StandardEasingResolver", "Blender", "PillowBlender", "DeliveryPlan", "SubtitleStreamFacts", "SubtitleTrack", "Affine", "CvCubicSampler", "CvFrameBlender", "CvLanczos4Sampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImagePatch", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "CanvasFactory", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas", "PillowCanvasFactory",
+__all__ = ["TransparentCanvasFactory", "BackEasing", "BounceEasing", "CubicBezierEasing", "EasingResolver", "ElasticEasing", "ExpoEasing", "HoldEasing", "PowerEasing", "StandardEasingResolver", "Blender", "PillowBlender", "DeliveryPlan", "SubtitleStreamFacts", "SubtitleTrack", "Affine", "CvCubicSampler", "CvFrameBlender", "CvLanczos4Sampler", "Effect", "FONT_ROLES", "PaddedLanczosSampler", "Camera", "CameraFactory", "CropPath", "CropPlanner", "FixedPointCropPath", "FocusCropPlanner", "HermiteCropPath", "ImageCamera", "ImagePatch", "ImageSampler", "PlannedCameraFactory", "DictRegistry", "Easing", "FootageClip", "FootageSource", "FrameBlender", "Interpolator", "LinearEasing", "LinearInterpolator", "PillowFrameBlender", "Registry", "RoleFontSource", "Loudness", "SoundCue", "SoundMixer", "SmoothStep", "SpringEasing", "CameraBox", "CameraKey", "Canvas", "CanvasFactory", "Crop", "CropKey", "Rect", "Span", "TextShadow", "TextStyle", "Colour", "Composition", "Ctx", "FontSource", "Frame", "MediaFacts", "Picture", "PillowCanvas", "PillowCanvasFactory",
            "MotionCache", "MotionRenderer", "PillowTextRenderer", "Reporter", "TextRenderer", "Theme", "Transform", "VidkitError", "MapSource", "validate_bridge_manifest"]

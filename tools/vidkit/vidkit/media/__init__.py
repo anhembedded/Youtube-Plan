@@ -2,6 +2,9 @@
 from .contracts.command_builder import CommandBuilder
 from .contracts.encoder_chooser import ENCODER_CHOICES, EncoderChooser
 from .contracts.remuxer import MediaRemuxer
+from .contracts.proxy_maker import ProxyMaker
+from .impl.ffmpeg_proxy_maker import FfmpegProxyMaker
+from .impl.alpha_encoders import PngSequenceEncoder, ProResAlphaEncoder
 from .impl.fallback_motion_cache import FallbackMotionCache
 from .impl.fallback_probe import FallbackProbe
 from .impl.probing_encoder_chooser import ProbingEncoderChooser
@@ -25,5 +28,5 @@ from .impl.ffprobe_probe import FfprobeProbe
 from .models.errors import MediaError, ToolNotFound
 from .models.profile import EncodeProfile
 
-__all__ = ["FfmpegSubtitleExtractor", "CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "FfmpegSoundMixer", "FfprobeProbe", "FallbackMotionCache", "GL_BACKENDS", "MediaError",
+__all__ = ["FfmpegProxyMaker", "ProxyMaker", "PngSequenceEncoder", "ProResAlphaEncoder", "FfmpegSubtitleExtractor", "CommandBuilder", "ContentAddressedMotionCache", "ENCODER_CHOICES", "EncoderChooser", "MediaRemuxer", "ProbingEncoderChooser", "EncodeProfile", "FallbackProbe", "FfmpegAudioDecoder", "FfmpegTrackCutter", "FfmpegCommandBuilder", "FfmpegLevelMeter", "FfmpegPauseDetector", "FfmpegEncoder", "FfmpegFootageSource", "FfmpegFrameGrabber", "FfmpegInfoProbe", "FfmpegMeter", "FfmpegRemuxer", "FfmpegSoundMixer", "FfprobeProbe", "FallbackMotionCache", "GL_BACKENDS", "MediaError",
            "LazyMotionFootageClip", "RemotionMotionRenderer", "SequenceFootageClip", "ToolNotFound", "FfmpegGrader", "FfmpegDucker", "FfmpegFootageFilter"]

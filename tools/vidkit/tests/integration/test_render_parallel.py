@@ -53,16 +53,19 @@ class TestEveryEncoder(unittest.TestCase):
         from tests.contracts import check_samples
         from vidkit.render import Encoder
         comp = Composition(16, 16, 30, 0.5)
-        for cls, enc in check_samples(self, Encoder, {FfmpegEncoder: FfmpegEncoder}):
+        from vidkit.media import PngSequenceEncoder, ProResAlphaEncoder
+        samples = {FfmpegEncoder: FfmpegEncoder, PngSequenceEncoder: PngSequenceEncoder, ProResAlphaEncoder: ProResAlphaEncoder}
+        for cls, enc in check_samples(self, Encoder, samples):
+            depth, name = (4, "o.mov") if cls is ProResAlphaEncoder else (4, "o_png") if cls is PngSequenceEncoder else (3, "o.mp4")    # the alpha encoders take RGBA frames (VK-140)
             with self.subTest(cls.__name__), tempfile.TemporaryDirectory() as tmp:
-                out = Path(tmp) / "o.mp4"
-                enc.encode(iter([b"\x20" * (16 * 16 * 3)] * 15), comp, None, out)
-                self.assertTrue(out.is_file())
+                out = Path(tmp) / name
+                enc.encode(iter([b"\x20" * (16 * 16 * depth)] * 15), comp, None, out)
+                self.assertTrue(out.exists())
 
                 def broken():
-                    yield b"\x20" * (16 * 16 * 3)
+                    yield b"\x20" * (16 * 16 * depth)
                     raise RuntimeError("boom")
-                bad = Path(tmp) / "bad.mp4"
+                bad = Path(tmp) / ("bad_" + name)
                 with self.assertRaises(RuntimeError):
                     enc.encode(broken(), comp, None, bad)
                 self.assertFalse(bad.exists())

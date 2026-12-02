@@ -72,7 +72,7 @@ class DepthLayer(Layer):
         return img.transform(img.size, Image.QUAD, quad, Image.BILINEAR)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
-        off = ctx.canvas_factory.create(canvas.size)
+        off = ctx.canvas_factory.create_clear(canvas.size)
         self._inner.draw(off, t, ctx)
         img = off.image
         if self._blur > 0.0:

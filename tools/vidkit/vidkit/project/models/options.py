@@ -168,6 +168,7 @@ class SceneOptions:
     repo: Path | None = None
     draft_scale: float = 1.0
     motion: MotionSettings = field(default_factory=MotionSettings)
+    alpha: str | None = None                       # `png` or `prores4444`: export with a transparent background and no sound (VK-140)
 
 
 @dataclass(frozen=True)

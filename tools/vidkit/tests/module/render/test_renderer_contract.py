@@ -5,7 +5,7 @@ from pathlib import Path
 from tests.contracts import check_samples
 from tests.fakes.doubles import FakeLayer, FakeStopwatch, RecordingEncoder, make_ctx
 from vidkit.core import Composition
-from vidkit.render import FrameSceneRenderer, ParallelSceneRenderer, SceneRenderer
+from vidkit.render import AlphaSceneRenderer, FrameSceneRenderer, ParallelSceneRenderer, SceneRenderer
 from vidkit.scene import LayeredScene
 
 
@@ -14,7 +14,8 @@ def scene():
 
 
 class TestEveryRenderer(unittest.TestCase):
-    SAMPLES = {FrameSceneRenderer: lambda: FrameSceneRenderer(FakeStopwatch()), ParallelSceneRenderer: lambda: ParallelSceneRenderer(FakeStopwatch(), 2, 4)}
+    SAMPLES = {FrameSceneRenderer: lambda: FrameSceneRenderer(FakeStopwatch()), ParallelSceneRenderer: lambda: ParallelSceneRenderer(FakeStopwatch(), 2, 4),
+               AlphaSceneRenderer: lambda: AlphaSceneRenderer(FakeStopwatch())}
 
     def test_every_renderer_satisfies_the_contract(self):
         """VK-47, VK-02, VK-01: each renderer gives frame i equal to frame i of its own full render, refuses frames outside the scene, and hands
@@ -23,7 +24,8 @@ class TestEveryRenderer(unittest.TestCase):
             with self.subTest(cls.__name__), tempfile.TemporaryDirectory() as tmp:
                 enc, sc, ctx = RecordingEncoder(), scene(), make_ctx()
                 r.render(sc, ctx, enc, None, Path(tmp) / "o.bin")
-                self.assertEqual((len(enc.frames), len(enc.frames[0])), (12, 40 * 12 * 3))
-                self.assertEqual(r.frame(sc, 5, ctx).convert("RGB").tobytes(), enc.frames[5])
+                mode, depth = ("RGBA", 4) if cls is AlphaSceneRenderer else ("RGB", 3)       # the alpha renderer keeps the alpha channel (VK-140)
+                self.assertEqual((len(enc.frames), len(enc.frames[0])), (12, 40 * 12 * depth))
+                self.assertEqual(r.frame(sc, 5, ctx).convert(mode).tobytes(), enc.frames[5])
                 with self.assertRaises(ValueError):
                     r.frame(sc, 12, ctx)

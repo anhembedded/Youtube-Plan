@@ -103,7 +103,7 @@ class AnimatedLayer(Layer):
         if ctx.canvas_factory is None:
             from ..models.errors import SceneError
             raise SceneError("AnimatedLayer requires ctx.canvas_factory", fix="set ctx.canvas_factory")
-        off = ctx.canvas_factory.create(canvas.size, (0, 0, 0))
+        off = ctx.canvas_factory.create_clear(canvas.size)
         self._inner.draw(off, t, ctx)
         img = off.image
         if not math.isclose(scale, 1.0):

@@ -9,7 +9,7 @@
 **Size:** L — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036O](EPIC-036O_alpha-export-and-proxy.md) (chuỗi một lối, D-199 §2.1)
+**Depends on:** [EPIC-036O](../completed/EPIC-036O_alpha-export-and-proxy.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 

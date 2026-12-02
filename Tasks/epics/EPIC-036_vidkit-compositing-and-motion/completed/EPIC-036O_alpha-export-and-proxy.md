@@ -1,6 +1,6 @@
 # EPIC-036O — Xuất có kênh alpha (chuỗi PNG hay ProRes 4444) và proxy để xem nhanh
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -44,9 +44,9 @@ Chỉ ra `.mkv` H.264.
 | CR-2 | Chi phí | Proxy tạo một lần mỗi footage; `--alpha` chỉ chạy khi gọi. | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: một cảnh xuất ra chuỗi PNG có alpha, mở lại thấy vùng trong suốt đúng (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: một cảnh xuất ra chuỗi PNG có alpha, mở lại thấy vùng trong suốt đúng (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@ Chỉ ra `.mkv` H.264.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-140` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-build <dự án mẫu> --alpha png --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.13 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-140` | python run_tests.py: bốn mức đạt; test VK-140 tích hợp (cần ffmpeg): chuỗi PNG 10 khung RGBA, góc trong suốt, chữ không trong suốt; mov prores có pix_fmt yuva; proxy 144 px nhỏ hơn nguồn 720p và lần hai báo đã mới | Đạt |
+| 2 | `cd tools/vidkit && python -m vidkit video-build <dự án mẫu> --alpha png --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.13 | Kết quả ở AC 1; đo chi phí so với đích | video-scene --alpha ghi tỉ lệ điểm ảnh trong suốt (99,9 phần trăm ở cảnh chỉ có dòng nguồn) và alpha thấp nhất của khung đầu; ffprobe báo yuva444p12le, nb_frames 10; chi phí ở 480x270: 4 ms mỗi khung PNG, 7 ms mov; chỉ chạy khi gọi | Đạt |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Ảnh vàng không đổi (guard sạch); SPEC VK-140 sang B, USAGE cùng commit; thêm test hồi quy cho lỗi lớp bọc làm đen lớp nền | Đạt |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+Lệch so với D-199 §3.13: (1) `--alpha` là cờ của `video-scene` (xuất từng cảnh) không phải của `video-build`: video-build vẫn ra mkv H.264 mờ đục; (2) `--proxy` là lệnh riêng `video-proxy <clip>` vì nó không dựng cảnh; chưa tự thay footage bằng proxy khi dựng; (3) xuất alpha chạy một tiến trình (không song song), không có tiếng, phụ đề burned-in là lớp nên vẫn có; (4) chuyển cảnh dissolve giữa lớp chưa hỗ trợ nền trong suốt. Trong lúc làm phát hiện lỗi có sẵn: lớp bọc (AnimatedLayer, MaskedLayer, DepthLayer) vẽ lớp trong lên bề mặt đen đặc nên lớp nhỏ hơn khung làm đen mọi thứ bên dưới; đã sửa bằng create_clear (canvas trong suốt) ở contract CanvasFactory và có test hồi quy; ảnh vàng không đổi nên không lớp thật nào dựa vào lỗi đó. Ảnh hưởng cả enter/exit/keys của D-197 và react của VK-139: nên đọc lại khi review Q.

@@ -55,7 +55,7 @@ class MaskedLayer(Layer):
         if ctx.canvas_factory is None:
             from ..models.errors import SceneError
             raise SceneError("MaskedLayer requires ctx.canvas_factory", fix="set ctx.canvas_factory")
-        off = ctx.canvas_factory.create(canvas.size, (0, 0, 0))
+        off = ctx.canvas_factory.create_clear(canvas.size)
         self._inner.draw(off, t, ctx)
         mask = self._mask_img
         if mask is None and self._box is not None:

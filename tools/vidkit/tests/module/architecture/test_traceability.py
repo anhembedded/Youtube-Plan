@@ -56,6 +56,7 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a wrapping layer (animation, mask, depth) drew its inner layer on an opaque black surface, so a layer smaller than the frame hid everything under it (found while building EPIC-036O, 2026-12-02)": ("test_regression_a_wrapped_small_layer_keeps_what_lies_under_it", None),
     "`freeze: 0` was dropped because 0 == False, so a clip meant to hold its first frame played on (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_freeze_zero_is_a_freeze", None),
     "an untrimmed anchored circle changed from a 4 px ellipse to a 72-segment line (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_untrimmed_anchored_shape_matches_the_old_ellipse", None),
     "an adjust layer was marked Done with no test that the layers above stay unchanged and the span limits it (independent review of EPIC-036 C..K, 2026-12-02)": ("test_regression_adjust_changes_only_what_is_below_and_only_inside_its_span", None),

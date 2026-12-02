@@ -92,6 +92,17 @@ class TestRegressionEpic036Review(unittest.TestCase):
         for key, value in means.items():
             self.assertAlmostEqual(value, measured[key], delta=1.5, msg=key)
 
+    def test_regression_a_wrapped_small_layer_keeps_what_lies_under_it(self):
+        """Incident of 2026-12-02, found while building EPIC-036O (VK-140): a layer smaller than the frame, wrapped by an animation, a mask or depth, used to blank everything under it to black."""
+        from vidkit.fx import DepthLayer
+        from vidkit.scene import AnimatedLayer, KeyframeLayerMotion
+        ctx = make_ctx()
+        for wrap in (lambda l: AnimatedLayer(l, KeyframeLayerMotion(((0.0, 0.0, 0.0, 1.0, 1.0, 0.0),))), lambda l: DepthLayer(l, 0.0, 0.0, 0.0, 0.0)):
+            canvas = PillowCanvasFactory().create((40, 40), (0, 0, 255))
+            wrap(_Flat((255, 0, 0, 255), (0, 0, 9, 9))).draw(canvas, 0.5, ctx)
+            self.assertEqual(canvas.image.getpixel((30, 30)), (0, 0, 255, 255))
+            self.assertEqual(canvas.image.getpixel((3, 3)), (255, 0, 0, 255))
+
 
 if __name__ == "__main__":
     unittest.main()

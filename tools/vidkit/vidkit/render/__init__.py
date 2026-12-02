@@ -9,6 +9,7 @@ from .contracts.picture_sharer import PictureSharer
 from .contracts.scene_instrumenter import SceneInstrumenter
 from .contracts.scene_renderer import SceneRenderer
 from .contracts.stopwatch import Stopwatch
+from .impl.alpha_scene_renderer import AlphaSceneRenderer
 from .impl.frame_scene_renderer import FrameSceneRenderer
 from .impl.memory_layer_profiler import MemoryLayerProfiler
 from .impl.motion_blur_renderer import DefaultMotionBlurPolicy
@@ -22,6 +23,7 @@ from .impl.timed_layer import TimedLayer
 from .models.errors import RenderError
 
 __all__ = [
+    "AlphaSceneRenderer",
     "BenchmarkRunner",
     "ColourGrader",
     "DefaultMotionBlurPolicy",
