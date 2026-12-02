@@ -4,7 +4,7 @@ from __future__ import annotations
 import math
 from PIL import Image
 
-from vidkit.core import Canvas, Ctx, Rect, Span
+from vidkit.core import Canvas, Ctx, ImagePatch, Rect, Span
 
 from ..contracts.layer import Layer
 from ..contracts.layer_motion import LayerMotion
@@ -20,8 +20,8 @@ class AnimatedLayer(Layer):
     'transform_at'
     """
 
-    def __init__(self, inner: Layer, motion: LayerMotion) -> None:
-        self._inner, self._motion = inner, motion
+    def __init__(self, inner: Layer, motion: LayerMotion, follows: str | None = None) -> None:
+        self._inner, self._motion, self._follows = inner, motion, follows
 
     @property
     def kind(self) -> LayerKind:
@@ -42,6 +42,35 @@ class AnimatedLayer(Layer):
     @property
     def moving(self) -> bool:
         return True
+
+    @property
+    def motion(self) -> LayerMotion:
+        """The motion applied to the inner layer (a follower's includes its parent's, VK-128)."""
+        return self._motion
+
+    @property
+    def detail(self) -> str | None:
+        """The named easings of the keyframes, for `--info` (VK-130); `None` when the motion uses only the default."""
+        eases = getattr(self._motion, "eases", ())
+        names = [type(e).__name__ for e in eases if e is not None]
+        return None if not names else "ease " + ",".join(names)
+
+    def detail_at(self, t: float) -> str | None:
+        """`detail` plus whatever the wrapped layer reports at `t` (for example a drawn path share, VK-131)."""
+        inner = getattr(self._inner, "detail_at", None)
+        own = getattr(self._motion, "detail_at", None)
+        parts = [p for p in (self.detail, own(t) if callable(own) else None, inner(t) if callable(inner) else None) if p]
+        return "; ".join(parts) or None
+
+    @property
+    def follows(self) -> str | None:
+        """The id of the parent layer this one follows, or `None` (VK-128)."""
+        return self._follows
+
+    @property
+    def inner(self) -> Layer:
+        """The wrapped layer."""
+        return self._inner
 
     def transform_at(self, t: float) -> tuple[float, float, float, float, float] | None:
         """Return `(dx, dy, scale, opacity, rotate_deg)` at scene second `t`."""
@@ -67,26 +96,32 @@ class AnimatedLayer(Layer):
         hw, hh = (b.x1 - b.x0) * scale / 2.0, (b.y1 - b.y0) * scale / 2.0
         return Rect(cx - hw, cy - hh, cx + hw, cy + hh)
 
+    def _tile(self, off: Canvas, t: float, ctx: Ctx, size: tuple[int, int]) -> tuple[Image.Image, tuple[float, float]]:
+        """Cut from the drawn layer a tile that is symmetric about its anchor (the centre of the layer's bounds, or of the frame when it has none) and holds everything it drew
+        (the bounds plus the ink the layer put beyond them: a shadow, a dimmed backdrop); only the tile is scaled and turned."""
+        b = self._inner.bounds(t, ctx, size)
+        if b is None:
+            return off.image, (size[0] / 2.0, size[1] / 2.0)
+        ax, ay = (b.x0 + b.x1) / 2.0, (b.y0 + b.y1) / 2.0
+        ink = off.image.getchannel("A").getbbox() or (b.x0, b.y0, b.x1, b.y1)
+        hw = max(ax - min(b.x0, ink[0]), max(b.x1, ink[2]) - ax) + 1
+        hh = max(ay - min(b.y0, ink[1]), max(b.y1, ink[3]) - ay) + 1
+        box = (round(ax - hw), round(ay - hh), round(ax + hw), round(ay + hh))
+        return off.image.crop(box), ((box[0] + box[2]) / 2.0, (box[1] + box[3]) / 2.0)
+
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         dx, dy, scale, opacity, rotate = self._motion.sample(t, self._inner.span)
-        if opacity <= 0.0 or scale <= 0.0:
+        if opacity <= 0.0 or scale <= 0.0 or self._inner.blank:
             return
         if ctx.canvas_factory is None:
             from ..models.errors import SceneError
             raise SceneError("AnimatedLayer requires ctx.canvas_factory", fix="set ctx.canvas_factory")
-        off = ctx.canvas_factory.create(canvas.size, (0, 0, 0))
+        off = ctx.canvas_factory.create_clear(canvas.size)
         self._inner.draw(off, t, ctx)
-        img = off.image
+        img, (cx, cy) = self._tile(off, t, ctx, canvas.size)
         if not math.isclose(scale, 1.0):
-            nw, nh = max(1, round(img.width * scale)), max(1, round(img.height * scale))
-            scaled = img.resize((nw, nh), Image.Resampling.BILINEAR)
-            frame = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-            frame.paste(scaled, ((canvas.width - nw) // 2, (canvas.height - nh) // 2))
-            img = frame
+            img = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.Resampling.BILINEAR)
         if not math.isclose(rotate, 0.0):
-            img = img.rotate(-rotate, resample=Image.Resampling.BILINEAR, expand=False)
-        if not (math.isclose(dx, 0.0) and math.isclose(dy, 0.0)):
-            shifted = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
-            shifted.paste(img, (round(dx), round(dy)))
-            img = shifted
-        canvas.composite(img, opacity=max(0.0, min(1.0, opacity)))
+            img = img.rotate(-rotate, resample=Image.Resampling.BILINEAR, expand=True)
+        origin = (round(cx + dx - img.width / 2.0), round(cy + dy - img.height / 2.0))
+        canvas.composite(ImagePatch(img, origin), opacity=max(0.0, min(1.0, opacity)))

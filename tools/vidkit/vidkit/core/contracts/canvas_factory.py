@@ -21,3 +21,8 @@ class CanvasFactory(ABC):
     def create(self, size: tuple[int, int], background: Colour | None = None) -> Canvas:
         """Returns a fresh Canvas of `size` (even width/height >= 2), filled with `background` if provided."""
         raise NotImplementedError
+
+    @abstractmethod
+    def create_clear(self, size: tuple[int, int]) -> Canvas:
+        """Returns a fresh Canvas of `size` with every pixel fully transparent: the surface a wrapping layer draws its inner layer on, so what lies under it still shows (VK-140)."""
+        raise NotImplementedError

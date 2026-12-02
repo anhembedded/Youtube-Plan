@@ -6,7 +6,12 @@ from PIL import Image, ImageDraw
 from vidkit.core import Camera, Canvas, Ctx, Rect, Span, TextStyle
 from vidkit.scene import Layer, LayerKind
 
+from ..models.trim_range import TrimRange
+
+from ..contracts.path_trimmer import TrimSchedule
 from ..contracts.shape_anchor import ShapeAnchor
+from .trim_path import TrimPath
+from .trim_schedules import StaticTrim
 
 __all__ = ["AnchoredShapeLayer", "CameraShapeAnchor"]
 
@@ -32,10 +37,11 @@ class AnchoredShapeLayer(Layer):
 
     def __init__(self, camera: Camera, box: tuple[float, float, float, float], span: Span,
                  shape: str = "circle", label: str = "", colour: tuple[int, int, int] = (230, 190, 90),
-                 anchor: ShapeAnchor | None = None) -> None:
+                 anchor: ShapeAnchor | None = None, schedule: TrimSchedule | None = None) -> None:
         self._cam, self._box, self._span = camera, box, span
         self._shape, self._label, self._colour = shape, label, colour
         self._anchor = anchor or CameraShapeAnchor()
+        self._schedule = schedule or StaticTrim(TrimRange())
 
     @property
     def kind(self) -> LayerKind: return LayerKind.OVERLAY
@@ -48,6 +54,12 @@ class AnchoredShapeLayer(Layer):
     @property
     def moving(self) -> bool: return True
 
+    def detail_at(self, t: float) -> str | None:
+        """For `--info`: the path length (pixels of the source box) and the drawn share at `t` (VK-131)."""
+        share = self._schedule.range_at(t)
+        path = TrimPath()
+        return f"{self._shape} path={path.length(path.outline(self._shape, self._box)):.0f}px drawn={share.start:.2f}-{share.end:.2f}"
+
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         return self._anchor.to_screen(self._cam, t, self._box, size)
 
@@ -55,12 +67,18 @@ class AnchoredShapeLayer(Layer):
         r = self._anchor.to_screen(self._cam, t, self._box, canvas.size)
         overlay = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
         draw = ImageDraw.Draw(overlay)
-        col = (*self._colour, 235)
-        if self._shape == "arrow":
-            mx, my = (r.x0 + r.x1) / 2.0, r.y0
-            draw.line([(mx, max(0.0, my - 40.0)), (mx, my)], fill=col, width=4)
+        share = self._schedule.range_at(t)
+        if share.is_full:   # untrimmed shapes keep their original drawing, pixel for pixel
+            col = (*self._colour, 235)
+            if self._shape == "arrow":
+                mx = (r.x0 + r.x1) / 2.0
+                draw.line([(mx, max(0.0, r.y0 - 40.0)), (mx, r.y0)], fill=col, width=4)
+            else:
+                draw.ellipse([r.x0, r.y0, r.x1, r.y1], outline=col, width=4)
         else:
-            draw.ellipse([r.x0, r.y0, r.x1, r.y1], outline=col, width=4)
+            pts = TrimPath().trim(TrimPath().outline(self._shape, (r.x0, r.y0, r.x1, r.y1)), share)
+            if len(pts) >= 2:
+                draw.line(pts, fill=(*self._colour, 235), width=4, joint="curve")
         canvas.composite(overlay)
         if self._label:
             style = TextStyle(self._colour)

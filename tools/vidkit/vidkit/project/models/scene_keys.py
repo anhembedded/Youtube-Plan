@@ -38,7 +38,7 @@ TOP_KEYS: tuple[KeySpec, ...] = (
     KeySpec("source_size", "integer", "Cỡ chữ mặc định của dòng nguồn.", converted=True),
     KeySpec("subjects", "object", "Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này."),
     KeySpec("picture_tones", "object", "Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`."),
-    KeySpec("pack", "object", "Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`)."),
+    KeySpec("pack", "object", "Gói mặc định của ngách cho cảnh viết bằng ý định (`shots`); `pack.defaults` điền các số lớp để trống (`effect`, `effect_params`, `react`, `depth`, VK-144)."),
     KeySpec("registry", "object", "Sổ tra cứu dùng chung của video (`places`, `credits`, `pictures`, `regions`)."),
     KeySpec("look", "string", "Tên tông màu ngách áp dụng khi dựng bản cuối (`D-197`, `VK-116`)."),
     KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
@@ -117,13 +117,57 @@ COMMON_LAYER_KEYS: tuple[KeySpec, ...] = (
     KeySpec("enter", "string", "Kiểu vào có tên cho lớp (`rise`, `fade`, `pop`, `slide_left`, `slide_right`)."),
     KeySpec("exit", "string", "Kiểu ra có tên cho lớp (`fade`, `sink`)."),
     KeySpec("emphasis", "any", "Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`."),
-    KeySpec("keys", "list", "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate}]`."),
+    KeySpec("keys", "list", "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`)."),
+    KeySpec("id", "string", "Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần."),
+    KeySpec("parent", "string", "Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha."),
+    KeySpec("parent_offset", "any", "Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha."),
+    KeySpec("depth", "number", "Độ sâu của lớp so với điểm lấy nét; lớp càng xa `focus_depth` càng mờ (VK-138).", converted=True),
+    KeySpec("focus_depth", "number", "Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ.", converted=True),
+    KeySpec("blur_max", "number", "Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12).", converted=True),
+    KeySpec("tilt_deg", "number", "Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60).", converted=True),
+    KeySpec("track", "object", "Lớp đi theo vật bám bằng `video-track`: `{\"file\": \"track.json\", \"name\": \"car\", \"from\": 0}` (VK-135); `from` là giây của clip tại đầu cảnh; lớp giữ vị trí cuối khi mất dấu, `--info` ghi `track car LOST`.", converted=True),
+    KeySpec("react", "object", "Lớp đập theo âm thanh `{\"to\": \"voice\" hoặc \"music\", \"amount\": 0.1, \"property\": \"scale\" hoặc \"opacity\"}` (VK-139); `music` cần file WAV.", converted=True),
     KeySpec("mask", "object", "Mặt nạ theo chủ thể `{\"subject\": ..., \"feather\": ...}` hoặc hộp `box`."),
     KeySpec("blend", "string", "Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`)."),
     KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
 )
 
-FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH
+FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
+    ("null", ()),
+    ("group", (
+        KeySpec("layers", "list", "Các lớp của nhóm, vẽ từ dưới lên trên một tờ trong suốt; `adjust`, `effect`, `warp` trong nhóm chỉ đọc các lớp bên dưới nó trong nhóm (VK-142). Khoá của lớp con kiểm khi dựng, không có cảnh báo khoá lạ.", converted=True),
+    )),
+    ("adjust", (
+        KeySpec("look", "string", "Tên tông màu trong `pack.looks` (thay bằng các số bên dưới khi đọc cảnh)."),
+        KeySpec("brightness", "number", "Độ sáng của mọi lớp bên dưới (1 = giữ nguyên).", converted=True),
+        KeySpec("contrast", "number", "Độ tương phản (1 = giữ nguyên).", converted=True),
+        KeySpec("saturation", "number", "Độ bão hòa màu (1 = giữ nguyên, 0 = trắng đen).", converted=True),
+        KeySpec("blur", "number", "Bán kính làm mờ, pixel.", converted=True),
+        KeySpec("tint", "any", "Màu phủ `[r, g, b]`."),
+        KeySpec("tint_amount", "number", "Mức phủ màu từ 0 đến 1.", converted=True),
+        KeySpec("strength", "number", "Mức áp chung từ 0 đến 1 (1 = đủ).", converted=True),
+    )),
+    ("effect", (
+        KeySpec("effects", "list", "Hiệu ứng ánh sáng theo thứ tự: tên (`glow`, `film-grain`, `vignette`, `light-sweep`, `chromatic-offset`) hoặc `{name, ...số}`."),
+        KeySpec("strength", "number", "Mức trộn kết quả với ảnh gốc từ 0 đến 1 (1 = đủ).", converted=True),
+    )),
+    ("warp", (
+        KeySpec("wave", "any", "Sóng chạy dọc ảnh: `{amplitude, wavelength, speed}` (phần khung)."),
+        KeySpec("bend", "number", "Độ cong ngang của ảnh, phần bề rộng khung (giữa ảnh lệch nhiều nhất).", converted=True),
+        KeySpec("pins", "list", "Ghim kéo ảnh: `[{at: [x, y], to: [x, y]}]`, tọa độ theo phần khung (0 đến 1)."),
+        KeySpec("grid", "integer", "Số ô mỗi cạnh của lưới biến dạng (2 đến 64).", default=8, converted=True),
+        KeySpec("ease", "string", "Đường cong tăng độ biến dạng từ 0 đến 1 trong khoảng của lớp.", default="linear", converted=True),
+    )),
+    ("particles", (
+        KeySpec("preset", "string", "Loại hạt: `dust`, `embers`, `snow`, `rain` hoặc tên trong `pack.particle_presets`."),
+        KeySpec("count", "integer", "Số hạt (0 đến 500; bản xem trước tối đa 100); mặc định theo loại hạt.", converted=True),
+        KeySpec("seed", "integer", "Hạt giống: cùng hạt giống thì cùng hình.", default=0, converted=True),
+        KeySpec("region", "any", "Vùng rắc hạt `[x0, y0, x1, y1]` theo phần khung (0 đến 1); mặc định cả khung."),
+        KeySpec("preset_def", "any", "Do trình đọc điền từ `pack.particle_presets`; không tự viết."),
+    )),
+)
+
+FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH + FX_KEYS_MOTION
 
 
 def fx_keys(fx: str) -> tuple[KeySpec, ...]:

@@ -13,6 +13,8 @@ from ..contracts.overlay import Overlay
 from ..models.highlight_mark import HighlightMark
 from .drawing import ease, fade
 from .ring_mark import draw_ring
+from .trim_path import TrimPath
+from .trimmed_mark import draw_trimmed, draws_as_path, mark_schedule
 
 __all__ = ["DocumentHighlight", "draw_mark"]
 
@@ -58,6 +60,12 @@ class DocumentHighlight(Overlay):
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)
 
+    def detail_at(self, t: float) -> str | None:
+        """For `--info`: the length (picture pixels) and drawn share of each mark that is trimmed or written on (VK-131)."""
+        trim = TrimPath()
+        parts = [f"{m.kind} path={trim.length(trim.outline(m.kind, m.box)):.0f}px drawn={(r := mark_schedule(m).range_at(t)).start:.2f}-{r.end:.2f}" for m in self._marks if draws_as_path(m)]
+        return "; ".join(parts) or None
+
     def _active_marks(self, t: float) -> list[HighlightMark]:
         return [m for m in self._marks if t >= m.start and (m.until is None or t < m.until)]
 
@@ -93,6 +101,9 @@ def draw_mark(d: ImageDraw.ImageDraw, m: HighlightMark, to_frame, t: float, a: f
         return
     r = to_frame.map_rect(Rect(*m.box))
     col = m.colour or default_colour
+    if draws_as_path(m):
+        draw_trimmed(d, m, r, t, a, k, col)
+        return
     if m.kind == "underline":
         y = r.y1 + 3 * k
         d.line((r.x0, y, r.x0 + (r.x1 - r.x0) * u, y), fill=col + (round(255 * a),), width=max(2, round(5 * k)))

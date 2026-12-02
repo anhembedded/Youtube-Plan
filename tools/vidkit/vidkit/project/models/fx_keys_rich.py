@@ -124,6 +124,9 @@ FX_KEYS_RICH: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("rect", "box", "Hộp đặt clip góc nhỏ (ưu tiên hơn `box`).", converted=True),
         KeySpec("border", "bool", "Vẽ viền quanh clip góc nhỏ.", default=True),
         KeySpec("transparent", "bool", "Ghép kênh alpha thẳng RGBA lên lớp dưới.", default=False),
+        KeySpec("freeze", "number", "Giữ nguyên một khung từ giây này của lớp trở đi (VK-134)."),
+        KeySpec("reverse", "bool", "Chạy ngược đoạn clip đã mở (VK-134)."),
+        KeySpec("time_map", "list", "Neo thời gian `[[giây của lớp, giây của clip], ...]`, tăng dần (VK-134)."),
         KeySpec("map", "object", "Khai báo lớp và địa danh bản đồ cho chính sách ngách."),
     )),
     ("FX-18", (
@@ -179,7 +182,7 @@ FX_KEYS_RICH: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
     )),
     ("FX-24", (
         KeySpec("camera", "string", "Tên camera (bỏ trống khi đánh dấu trực tiếp theo khung)."),
-        KeySpec("marks", "list", "Danh sách dấu gạch chân, tô sáng hoặc khoanh tròn."),
+        KeySpec("marks", "list", "Danh sách dấu gạch chân, tô sáng, khung hoặc khoanh tròn; mỗi dấu nhận thêm `trim: [đầu, cuối]` (0 đến 1) và `write_on: giây` (+ `ease`) để vẽ dần đường (VK-131)."),
         KeySpec("dim", "number", "Độ tối nền ngoài vùng đánh dấu.", default=0.0, converted=True),
         KeySpec("edge", "number", "Thời gian mờ vào/ra (giây).", default=0.3, converted=True),
     )),

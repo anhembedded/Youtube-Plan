@@ -10,7 +10,7 @@ from PIL import Image
 
 from vidkit.audio import SrtReader
 from vidkit.core import Reporter, VidkitError
-from vidkit.qa import GridSheetMaker
+from vidkit.qa import GridSheetMaker, items
 
 from ..contracts.commands import FrameCommand
 from ..contracts.frame_diff import FrameDiff
@@ -222,7 +222,6 @@ class StandardFrameCommand(FrameCommand):
         for info in infos:
             for line in frame_lines(info):
                 self._reporter.info(line)
-        from vidkit.qa import items
         reports = dict(getattr(built, "intent_reports", ()))
         scene_items = items(built.scene)
         out = []

@@ -2,13 +2,14 @@
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import sys
 from pathlib import Path
 
 from vidkit.audio import CueClipper, DeliveryCueClipper, SrtReader, SrtWriter, SubtitleReader, SubtitleWriter
-from vidkit.core import DeliveryPlan, SubtitleTrack, VidkitError
-from vidkit.media import FfmpegEncoder, FfmpegSoundMixer, FfmpegTrackCutter
-from vidkit.render import MonotonicStopwatch
+from vidkit.core import DeliveryPlan, SubtitleTrack, TransparentCanvasFactory, VidkitError
+from vidkit.media import FfmpegEncoder, FfprobeAlphaProbe, FfmpegSoundMixer, FfmpegTrackCutter, PngSequenceEncoder, ProResAlphaEncoder
+from vidkit.render import AlphaSceneRenderer, MonotonicStopwatch
 from vidkit.scene import SceneSlice
 
 from ..contracts.commands import SceneCommand
@@ -46,6 +47,7 @@ def add_scene_arguments(parser: argparse.ArgumentParser) -> None:
     add_draft_scale_argument(parser)
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--out", type=Path, default=None, help="folder for the clips (default: build/scenes in the project)")
+    parser.add_argument("--alpha", choices=("png", "prores4444"), default=None, help="export each scene with a transparent background and no sound: a PNG sequence in a folder, or a ProRes 4444 .mov (VK-140)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     add_json_argument(parser)
 
@@ -123,6 +125,20 @@ class StandardSceneCommand(SceneCommand):
         self._reporter.info(f"{clip}: {name} from {start:.1f} s to {start + length:.1f} s of the video")
         self._reporter.record_output("clip", clip)
 
+    def _export_alpha(self, options: SceneOptions, ctx, built, wanted: list, out: Path, stem: str) -> int:
+        """Export each scene named with a transparent background, as a PNG sequence or a ProRes 4444 file, and say how much of it is clear (VK-140)."""
+        ctx = dataclasses.replace(ctx, canvas_factory=TransparentCanvasFactory())
+        encoder = PngSequenceEncoder() if options.alpha == "png" else ProResAlphaEncoder()
+        for name, first, frames in wanted:
+            renderer = AlphaSceneRenderer(MonotonicStopwatch())
+            target = out / f"{stem}_{name}_alpha" if options.alpha == "png" else out / f"{stem}_{name}_alpha.mov"
+            renderer.render(SceneSlice(built.scene, first, frames, f"{stem} {name}"), ctx, encoder, None, target)
+            if options.alpha != "png" and not FfprobeAlphaProbe().has_alpha(target):
+                raise VidkitError(f"{target.name} has no alpha channel although it was exported with `--alpha {options.alpha}`", file=str(target), fix="use `--alpha png`, or an ffmpeg build with the `prores_ks` encoder")
+            self._reporter.info(f"{target}: {name} alpha {options.alpha}, {renderer.transparent_share * 100:.1f}% of the pixels are transparent, lowest alpha of the first frame {renderer.first_alpha_min}")
+            self._reporter.record_output("alpha", target)
+        return 0
+
     def run(self, options: SceneOptions) -> int:
         """Render each scene asked for to a short clip."""
         try:
@@ -143,6 +159,8 @@ class StandardSceneCommand(SceneCommand):
             wanted = slices_of(built.scene, list(options.scenes))
             out = options.out or project.output / "scenes"
             out.mkdir(parents=True, exist_ok=True)
+            if options.alpha:
+                return self._export_alpha(options, ctx, built, wanted, out, f"{project.name}{suffix}")
             mix = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
             windows = tuple((first / fps, (first + frames) / fps) for _, first, frames in wanted)
             self._preparer.prepare(built, None, windows)
@@ -177,6 +195,7 @@ def run_video_scene(args: argparse.Namespace, workers: int | None = None, report
         repo=getattr(args, "repo", None),
         draft_scale=getattr(args, "draft_scale", 1.0),
         motion=motion_settings(args),
+        alpha=getattr(args, "alpha", None),
     )
     repo = opts.repo or find_repo_root(opts.folder)
     actual_workers = workers_for(available_cores(), opts.workers)

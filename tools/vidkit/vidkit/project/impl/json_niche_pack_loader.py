@@ -166,6 +166,7 @@ class JsonNichePackLoader(NichePackLoader):
                   (pack.lint.luma_floor is None or 0 <= pack.lint.luma_floor <= 255, "lint.luma_floor", "from 0 to 255"),
                   (pack.lint.safe_area is None or (set(pack.lint.safe_area) <= {"top", "bottom", "left", "right"} and all(v >= 0 for v in pack.lint.safe_area.values())), "lint.safe_area", "top, bottom, left, right: numbers of 0 or more"),
                   (pack.lint.contrast is None or (set(pack.lint.contrast) == {"min"} and pack.lint.contrast["min"] > 0), "lint.contrast", '{"min": a number above 0}'),
+                  (pack.lint.banding is None or (type(pack.lint.banding) is int and pack.lint.banding >= 2), "lint.banding", "a whole number of pixels, 2 or more"),
                   (pack.assets.max_image_bytes is None or pack.assets.max_image_bytes > 0, "assets.max_image_bytes", "above 0"),
                   (pack.join.seconds >= 0, "join.seconds", "0 or more"), (pack.bed_below_db[0] <= pack.bed_below_db[1], "bed_below_db", "two numbers from lowest to highest"),
                   (pack.bed_below_db[0] <= pack.bed_default_db <= pack.bed_below_db[1], "bed_default_db", f"between {pack.bed_below_db[0]:g} and {pack.bed_below_db[1]:g} dB"),

@@ -50,6 +50,9 @@ class ColumnCanvas(Canvas):
             return ImagePatch(patch.image, (px + self._x0, py), patch.opaque, patch.ink_bounds, self._parent.size)
         return ImagePatch(patch.image.crop((left, 0, right, patch.height)), (px + left + self._x0, py), patch.opaque, None, self._parent.size)
 
+    def replace(self, image: Image.Image) -> None:
+        self._parent.paste(image.convert("RGB"), (self._x0, 0))
+
     def composite(self, layer: Image.Image | ImagePatch, opacity: float = 1.0) -> None:
         self._parent.composite(self._shifted(layer), opacity)
 

@@ -5,7 +5,29 @@ from .contracts.map_style import MapStyle
 from .contracts.motion import Motion
 from .contracts.overlay import Overlay
 from .contracts.parallax_policy import ParallaxPolicy
+from .contracts.path_trimmer import PathTrimmer, TrimSchedule
+from .contracts.light_effect import LightEffect, LightEffectCatalogue
+from .contracts.particle_presets import ParticlePresetBook
 from .contracts.shape_anchor import ShapeAnchor
+from .contracts.warp_field import WarpField
+from .models.warp_pin import WarpPin
+from .impl.mesh_warp import MeshWarp
+from .impl.warp_fields import BendField, PinField, WaveField
+from .impl.warp_layer import WarpLayer
+from .impl.depth_layer import DepthLayer
+from .contracts.time_remapper import TimeRemapper
+from .models.time_map_point import TimeMapPoint
+from .impl.time_remappers import FreezeRemap, PointRemap, ReverseRemap, SpeedRemap
+from .models.particle_preset import ParticlePreset
+from .impl.particle_field import ParticleField
+from .impl.standard_particle_presets import StandardParticlePresets, preset_from
+from .models.effect_spec import EffectSpec
+from .impl.effect_layer import EffectLayer
+from .impl.standard_light_effects import StandardLightEffects
+from .impl.light_effects import ChromaticOffset, FilmGrain, Glow, LightSweep, Vignette
+from .models.trim_range import TrimRange
+from .impl.trim_path import TrimPath
+from .impl.trim_schedules import KeyedTrim, StaticTrim, WriteOnTrim
 from .contracts.text_animator import TextAnimator
 from .contracts.track_snapper import TrackSnapper
 from .models.card_line import CARD_STYLES, CardLine
@@ -57,5 +79,5 @@ from .impl.timeline import Timeline
 from .impl.track_animation import TrackAnimation
 from .impl.transitions import SoftOpen, Wipe
 
-__all__ = ["AnchoredShapeLayer", "AnimatedTextLayer", "ArtilleryFlash", "BareCardPainter", "CameraShapeAnchor", "CellGrid", "DefaultTextAnimator", "DriftParallaxPolicy", "NightGrade", "ParallaxLayer", "ParallaxPolicy", "ShapeAnchor", "SonarRings", "TextAnimator", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EditorialCardPainter", "EditorialTitle", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
+__all__ = ["DepthLayer", "BendField", "MeshWarp", "PinField", "WarpField", "WarpLayer", "WarpPin", "WaveField", "FreezeRemap", "PointRemap", "ReverseRemap", "SpeedRemap", "TimeMapPoint", "TimeRemapper", "ParticleField", "ParticlePreset", "ParticlePresetBook", "StandardParticlePresets", "preset_from", "ChromaticOffset", "EffectLayer", "EffectSpec", "FilmGrain", "Glow", "LightEffect", "LightEffectCatalogue", "LightSweep", "StandardLightEffects", "Vignette", "KeyedTrim", "PathTrimmer", "StaticTrim", "TrimPath", "TrimRange", "TrimSchedule", "WriteOnTrim", "AnchoredShapeLayer", "AnimatedTextLayer", "ArtilleryFlash", "BareCardPainter", "CameraShapeAnchor", "CellGrid", "DefaultTextAnimator", "DriftParallaxPolicy", "NightGrade", "ParallaxLayer", "ParallaxPolicy", "ShapeAnchor", "SonarRings", "TextAnimator", "CARD_STYLES", "ColumnCanvas", "ColumnCardPainter", "ChartTone", "GlassMapStyle", "PictureTone", "CardLine", "CardPainter", "CardStyle", "DarkMapStyle", "Dateline", "DetailGrid", "DocumentHighlight", "EditorialCardPainter", "EditorialTitle", "EndCard", "FootageLayer", "GridCell", "HighlightMark", "ImageLayer", "InfoCard", "LabelCardPainter", "LabelCardStyle", "Loupe", "MARK_KINDS", "MapJourney", "MapPlate", "MapStyle", "MicroPush", "MiniMap", "Motion", "ObjectCaption", "Overlay", "PanTiltReveal", "PanelCardPainter", "PanelCardStyle", "PaperMapStyle", "QuestionCard", "RidgeSnapper", "RulerTimeline", "ScaleBracket", "SoftOpen",
            "SOURCE_CATEGORIES", "SourceLineLayer", "SourceTag", "SplitCompare", "SubtitleLayer", "Spotlight", "TextLayer", "TRACK_KINDS", "Timeline", "Track", "TrackAnimation", "TrackSnapper", "TwoLayerCard", "VellumMapStyle", "Wipe"]

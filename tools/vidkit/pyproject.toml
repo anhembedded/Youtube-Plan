@@ -7,6 +7,8 @@ dependencies = ["Pillow"]
 
 [project.optional-dependencies]
 # AI cut-out of museum objects (VK-93, D-174, D-177). Lower bounds are the versions measured on 2026-11-29; model files stay in the user's rembg cache (D-028).
+# Tracking a region through a clip with optical flow (VK-135, D-199 section 3.8): OpenCV and numpy, measured in EPIC-036A M2. Building a video never imports them.
+motion = ["opencv-python-headless>=4.9", "numpy>=2.0"]
 matting = ["rembg[cpu]>=2.0.88", "onnxruntime>=1.32", "pymatting>=1.1.16", "numpy>=2.5"]
 
 # Run from this folder: python -m vidkit build ...   and   python run_tests.py
