@@ -63,8 +63,13 @@
 - **Tín hiệu hình ảnh (Visual Cue):** Bản đồ miền Nam Việt Nam `FX-08` (`VA-09`, `T4`, đầy đủ biên giới & quần đảo) mở sang thẻ tài liệu `FRUS II/323` (`VA-06`, `T4`, mốc `1/12/1962`).
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc dây trầm tối giản vào êm dưới giọng (`18 dB` dưới giọng đọc); tiếng máy đánh chữ nhẹ khi hiện dòng ghi chép hội đàm.
 - **Lời dẫn (Narration):**
-  > Người mang ý tưởng ấy là Cố vấn Ngô Đình Nhu, em trai Tổng thống Ngô Đình Diệm [F-01, F-08]. Ngày 1 tháng 12 năm 1962, ông tiếp các thượng nghị sĩ Mỹ tại Dinh Gia Long [F-01, F-08]. Lúc bấy giờ ông Nhu nêu ra tỷ lệ 87 phần trăm dân sống ở nông thôn và ba vấn đề lớn [F-08].
-  > Đó là mặc cảm nhục nhã..., tâm trí chia rẽ... và chiến tranh lật đổ [F-08].
+  > Ngày 1 tháng 12 năm 1962, tại Dinh Gia Long, Ngô Đình Nhu tiếp một đoàn thượng nghị sĩ Mỹ.
+  > Khi đọc lại biên bản cuộc gặp này, có một chi tiết khiến tôi phải dừng lại.
+  > Ông Nhu nói về ba vấn đề lớn của đất nước.
+  > Mặc cảm nhục nhã. Sự chia rẽ trong tâm trí. Và chiến tranh lật đổ.
+  > Chiến tranh lật đổ thì dễ hiểu.
+
+Nhưng tại sao một cố vấn chính trị, giữa một cuộc chiến tranh, lại quan tâm đến cảm giác nhục nhã của con người?
 
 #### Beat `B04` (1:10 - 1:50 · 40s · `available=40s`) — Hai dòng điện và chủ nghĩa Nhân vị
 - **Tín hiệu hình ảnh (Visual Cue):** Minh họa `CED-01` Dinh Gia Long (`VA-08`, `T8`) đặt song song sơ đồ khái niệm *"hai dòng điện âm–dương"* (`VA-07`, `T4`) và trang `21` sách *Viet Nam's Strategic Hamlets* (`VA-02b`, `T1`).
