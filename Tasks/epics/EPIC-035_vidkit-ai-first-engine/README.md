@@ -39,7 +39,7 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-035A](incomplete/EPIC-035A_ai-first-philosophy-and-intent-module.md) | Triết lý AI-first (bản ghi triết lý (A), mục mới của quy tắc mã, SAD) và thiết kế module `intent` (`Design` · Reasoning: `High`) | None | 🔴 | 🔵 Planned (`Ready`) |
-| [EPIC-035B](incomplete/EPIC-035B_design-fourteen-capabilities.md) | Thiết kế 14 khả năng theo bản ghi triết lý (A) (bản ghi thiết kế (B)), đo chi phí dựng, thứ tự làm (`Design` · Reasoning: `High`) | A | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-035B](incomplete/EPIC-035B_design-fourteen-capabilities.md) | Thiết kế 14 khả năng theo bản ghi triết lý của A (một bản ghi mới), đo chi phí dựng, thứ tự làm (`Design` · Reasoning: `High`) | A | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-035C](incomplete/EPIC-035C_review-design.md) | Rà độc lập bản ghi của A và B (`Review` · Reasoning: `High`) | B | 🟡 | 🔵 Planned (`Draft`) |
 | [EPIC-035D](incomplete/EPIC-035D_intent-module-and-ai-first-rules.md) | Cài module `intent` và các luật AI-first có test (`Execution` · Reasoning: `High`) | C | 🔴 | 🔵 Planned (`Blocked`) |
 | [EPIC-035E](incomplete/EPIC-035E_animation-for-every-layer.md) | Kiểu vào ra có tên và keyframe cho mọi lớp (`Execution` · Reasoning: `High`) | D | 🔴 | 🔵 Planned (`Blocked`) |
