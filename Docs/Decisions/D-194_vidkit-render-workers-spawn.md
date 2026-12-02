@@ -3,7 +3,7 @@
 **Scope:** [TASK-024](../../Tasks/backlog/TASK-024_vidkit-robustness-and-sample-estimate.md)
 **Date:** 2026-12-02
 **Status:** Accepted
-**Decided by:** Trợ lý, Tier B (cách cài đặt bên trong bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md)); owner giao việc trong chat 2026-12-02: *"mở task nhóm 1 và 2 rồi làm luôn đi"*.
+**Decided by:** Trợ lý, trong phạm vi bộ công cụ đã duyệt ở [D-067](D-067_video-toolkit-vidkit-python.md) (cách cài đặt bên trong, không tiền, không công cụ mới); owner giao việc trong chat 2026-12-02: *"mở task nhóm 1 và 2 rồi làm luôn đi"*.
 **Answers:** phát hiện F-02 và lỗi treo của bộ test ở biên bản [EPIC-034K](../../Tasks/epics/EPIC-034_vidkit-fast-inspection/completed/EPIC-034K_review-c-to-j.md)
 
 | Label | Meaning |
@@ -24,13 +24,13 @@
 ## 3. Decision
 Phương án B: `ProcessPoolExecutor(..., mp_context=multiprocessing.get_context("spawn"))`. Bỏ `cv2.setNumThreads(1)` của bộ ước lượng (hết F-02). Một đường chạy cho Linux và Windows.
 
-## 3a. Constitution check
-| Invariant (`.agents/rules/constitution.md` §5) | Passes? | Evidence |
+## 3a. Kiểm theo nguyên tắc dự án
+| Nguyên tắc | Passes? | Evidence |
 | :--- | :--- | :--- |
 | 1 Evidence over assertion | ✅ | Thời gian đo trên VP-011_en, một lần mỗi bên, ghi là số đo của máy này |
 | 2 One source of truth | ✅ | Một đường khởi động cho mọi hệ điều hành |
 | 6 Smallest end-to-end first | ✅ | Một dòng mã, không thêm gói |
-| 8 Human gates never bypassed (not Tier C) | ✅ | Không tiền, không công cụ mới, không xuất bản |
+| 8 Human gates never bypassed | ✅ | Không tiền, không công cụ mới, không xuất bản |
 | 12 Remake, never copy | không đụng | Không đụng nội dung |
 | Reversible; no money, account, publishing or third-party material | ✅ | Đổi lại một tham số |
 
