@@ -1,5 +1,8 @@
 """audio: sound tracks, subtitles and the timing of scenes from the voice (SAD section 4)."""
 from .contracts.ducker import AudioDucker
+from .contracts.envelope_analyst import EnvelopeAnalyst
+from .impl.wave_envelope_analyst import WaveEnvelopeAnalyst
+from .models.envelope_samples import EnvelopeSamples
 from .contracts.pacing import PacingAnalyst, PauseMarkReader
 from .contracts.speech import CueClipper, SceneAligner, ScriptVoiceReader, SubtitleReader, SubtitleWriter
 from .contracts.voice import AudioDecoder, BedPlanner, SceneVoiceJoiner, CaptionSplitter, Freshness, LevelMeter, PauseDetector, SentenceSplitter, SentenceTimer, SubtitleMaker, VoiceRetimer, VoiceTimeline
@@ -30,5 +33,5 @@ from .models.errors import AudioError
 from .models.pacing import PacingFinding, PacingReport, PacingRules, PauseMark, SceneStats
 from .models.voice import Pause, Pauses, PausePlan, SentenceSpan, SubtitleDraft
 
-__all__ = ["AudioDucker", "CueClipper", "DeliveryCueClipper", "ClipVoiceTimeline", "LongestPauseSentenceTimer","CuePacingAnalyst", "EstimatedSubtitleReader", "MarkdownPauseMarkReader", "PacingAnalyst", "PacingFinding", "PacingReport", "PacingRules", "PauseMark", "PauseMarkReader", "SceneStats", "TrackCutter", "AbbreviationSentenceSplitter", "AudioDecoder", "SceneVoiceJoiner", "WavSceneVoiceJoiner", "BedPlanner", "BelowVoiceBedPlanner", "CaptionSplitter", "CharShareCaptionSplitter", "Freshness", "LevelMeter", "MtimeFreshness", "Pause", "PauseDetector", "PauseSentenceTimer", "PausePlan", "PauseVoiceTimeline", "Pauses", "SentenceSplitter", "SentenceSpan", "SentenceTimer", "SubtitleDraft", "SubtitleMaker", "VoiceRetimer", "VoiceSubtitleMaker", "VoiceTimeline", "WavVoiceRetimer", "AudioError", "Cue", "MarkdownScriptVoiceReader", "SceneAligner", "SceneSpan", "ScriptVoiceReader", "SrtReader", "SrtWriter", "SubtitleReader", "SubtitleWriter", "TrackWriter",
+__all__ = ["AudioDucker", "EnvelopeAnalyst", "EnvelopeSamples", "WaveEnvelopeAnalyst", "CueClipper", "DeliveryCueClipper", "ClipVoiceTimeline", "LongestPauseSentenceTimer","CuePacingAnalyst", "EstimatedSubtitleReader", "MarkdownPauseMarkReader", "PacingAnalyst", "PacingFinding", "PacingReport", "PacingRules", "PauseMark", "PauseMarkReader", "SceneStats", "TrackCutter", "AbbreviationSentenceSplitter", "AudioDecoder", "SceneVoiceJoiner", "WavSceneVoiceJoiner", "BedPlanner", "BelowVoiceBedPlanner", "CaptionSplitter", "CharShareCaptionSplitter", "Freshness", "LevelMeter", "MtimeFreshness", "Pause", "PauseDetector", "PauseSentenceTimer", "PausePlan", "PauseVoiceTimeline", "Pauses", "SentenceSplitter", "SentenceSpan", "SentenceTimer", "SubtitleDraft", "SubtitleMaker", "VoiceRetimer", "VoiceSubtitleMaker", "VoiceTimeline", "WavVoiceRetimer", "AudioError", "Cue", "MarkdownScriptVoiceReader", "SceneAligner", "SceneSpan", "ScriptVoiceReader", "SrtReader", "SrtWriter", "SubtitleReader", "SubtitleWriter", "TrackWriter",
            "WaveTrackWriter", "WordSceneAligner"]

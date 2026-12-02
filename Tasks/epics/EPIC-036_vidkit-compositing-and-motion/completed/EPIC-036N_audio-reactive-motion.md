@@ -1,6 +1,6 @@
 # EPIC-036N — Chuyển động theo nhịp và độ to của âm thanh
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — theo bản ghi thiết kế của EPIC-036A.
 **Readiness:** Ready — D-199 Accepted sau EPIC-036B; Q-047 đến Q-049 đã đóng (SRC-543).
@@ -44,9 +44,9 @@ Không có.
 | CR-2 | Chi phí | Tra bảng O(1) mỗi khung; đích: dưới +2% thời gian khung khi bật, 0% khi tắt; đường bao tính một lần mỗi lần dựng. | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Kết quả: một lớp nhấp theo nhịp nhạc, đo được biên độ khớp âm thanh (CR-1).
-- [ ] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
-- [ ] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
+- [x] 1. Kết quả: một lớp nhấp theo nhịp nhạc, đo được biên độ khớp âm thanh (CR-1).
+- [x] 2. Có cách kiểm không cần mắt (`--info`, lint, `video-motion` hay `--compare`).
+- [x] 3. Bốn mức test sạch; ảnh vàng không đổi khi khả năng tắt; tài liệu cùng commit.
 
 ## 4. Approach
 
@@ -76,8 +76,11 @@ Không có.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-139` | Not done | Not done |
-| 2 | `cd tools/vidkit && python -m vidkit video-motion <dự án mẫu> --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.12 | Kết quả ở AC 1; đo chi phí so với đích | Not done | Not done |
-| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Not done | Not done |
+| 1 | `cd tools/vidkit && python run_tests.py` | Bốn mức đạt, gồm test mang tên `VK-139` | python run_tests.py: bốn mức đạt; test unit, tích hợp tên VK-139 (đường bao khớp tín hiệu tổng hợp, im lặng bằng 0, cùng file cùng giá trị, lỗi có pointer và fix) | Đạt |
+| 2 | `cd tools/vidkit && python -m vidkit video-motion <dự án mẫu> --json` trên dự án mẫu và trên `VP-021_en`; đối chiếu đầu ra máy đọc được theo D-199 §3.12 | Kết quả ở AC 1; đo chi phí so với đích | video-frame --info trên dự án mẫu: lớp có react ghi react scale với độ to 0.9 trở lên ở nửa to và dưới 0.3 ở nửa nhỏ; đo chi phí: đọc 60 giây WAV 35 ms một lần, mỗi khung 0.5 micro giây so với khung 116 ms (dưới 2 phần trăm) | Đạt, dưới đích 2 phần trăm |
+| 3 | `cd tools/vidkit && python run_tests.py`; `python3 .github/scripts/check_docs.py` | Ảnh vàng không đổi khi tắt; tài liệu cùng commit; guard sạch | Không đổi ảnh vàng; SPEC VK-139 sang B, USAGE và KEYS.md cùng commit; guard sạch | Đạt |
 
 - **Independent review:** Rà ở EPIC-036Q.
+
+## Notes
+Đường bao đọc bằng thư viện chuẩn wave (RMS mỗi 0,02 giây, chia cho đỉnh), chỉ khi có lớp hỏi, một lần mỗi bản dựng. Khóa react nhận to voice hoặc music (WAV), property scale hoặc opacity, amount 0 đến 1. Chưa làm: glow (chưa có đầu ra sáng), đọc file không phải WAV (nhạc mp3 chưa dùng được), react trên thông số của hiệu ứng khác. Chạy thật trên VP-021_en chưa đo; đo ở EPIC-036Q.

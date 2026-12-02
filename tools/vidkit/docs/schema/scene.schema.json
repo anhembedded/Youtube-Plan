@@ -6251,6 +6251,26 @@
           "parent_offset": {
             "description": "Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha."
           },
+          "react": {
+            "anyOf": [
+              {
+                "type": "object"
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "description": "Lớp đập theo âm thanh `{\"to\": \"voice\" hoặc \"music\", \"amount\": 0.1, \"property\": \"scale\" hoặc \"opacity\"}` (VK-139); `music` cần file WAV."
+          },
           "source": {
             "anyOf": [
               {

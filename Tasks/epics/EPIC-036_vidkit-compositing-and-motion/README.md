@@ -49,7 +49,7 @@
 | [EPIC-036E](completed/EPIC-036E_easing-curves.md) | Đường cong easing tùy ý có tên (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
 | [EPIC-036F](completed/EPIC-036F_trim-path-and-write-on.md) | Trim path và write-on cho mọi đường (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
 | [EPIC-036I](completed/EPIC-036I_time-remap-freeze-reverse.md) | Time remap, freeze frame, reverse cho footage (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
-| [EPIC-036N](incomplete/EPIC-036N_audio-reactive-motion.md) | Chuyển động theo âm thanh (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
+| [EPIC-036N](completed/EPIC-036N_audio-reactive-motion.md) | Chuyển động theo âm thanh (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | ✅ Done (2026-12-02) |
 | [EPIC-036O](incomplete/EPIC-036O_alpha-export-and-proxy.md) | Xuất có alpha và proxy (`Execution` · Reasoning: `Medium`) | B (thứ tự) | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-036P](incomplete/EPIC-036P_guides-and-workflows.md) | Đưa vào hướng dẫn và quy trình dùng `vidkit` (`Execution` · Reasoning: `Medium`) | C đến O | 🟢 | 🔵 Planned (`Blocked`) |
 | [EPIC-036Q](incomplete/EPIC-036Q_review-c-to-p.md) | Rà độc lập C đến P (`Review` · Reasoning: `High`) | P | 🟡 | 🔵 Planned (`Draft`) |

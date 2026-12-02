@@ -9,7 +9,7 @@
 **Size:** M — mã, test bốn mức, tài liệu.
 **Epic:** [EPIC-036](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-036N](EPIC-036N_audio-reactive-motion.md) (chuỗi một lối, D-199 §2.1)
+**Depends on:** [EPIC-036N](../completed/EPIC-036N_audio-reactive-motion.md) (chuỗi một lối, D-199 §2.1)
 
 ---
 

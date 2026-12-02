@@ -1,7 +1,7 @@
 # EPIC-036 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (11/17)
+- **Status:** 🟡 In progress (12/17)
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -35,7 +35,7 @@ gantt
     EPIC-036I Time remap freeze reverse     :done, i, 2026-12-02, 1d
     EPIC-036K Puppet va mesh warp           :done, k, 2026-12-02, 1d
     EPIC-036M Camera 3D va DOF              :done, m, 2026-12-02, 1d
-    EPIC-036N Chuyen dong theo am thanh     :n, after m, 2d
+    EPIC-036N Chuyen dong theo am thanh     :done, n, 2026-12-02, 1d
     EPIC-036O Xuat alpha va proxy           :o, after n, 2d
     EPIC-036J Bam chuyen dong               :j, after o, 3d
     EPIC-036L Ghep mau 16 bit               :l, after j, 3d
@@ -65,7 +65,7 @@ gantt
 | [EPIC-036K](completed/EPIC-036K_puppet-and-mesh-warp.md) | Puppet va mesh warp | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
 | [EPIC-036L](incomplete/EPIC-036L_linear-sixteen-bit-compositing.md) | Ghep mau 16 bit | `main` / không PR | 🔴 | 🔵 Backlog | — |
 | [EPIC-036M](completed/EPIC-036M_camera-3d-and-depth-of-field.md) | Camera 3D va DOF | `main` / không PR | 🟡 | ✅ Done | 2026-12-02 |
-| [EPIC-036N](incomplete/EPIC-036N_audio-reactive-motion.md) | Chuyen dong theo am thanh | `main` / không PR | 🟢 | 🔵 Backlog | — |
+| [EPIC-036N](completed/EPIC-036N_audio-reactive-motion.md) | Chuyen dong theo am thanh | `main` / không PR | 🟢 | ✅ Done | 2026-12-02 |
 | [EPIC-036O](incomplete/EPIC-036O_alpha-export-and-proxy.md) | Xuat alpha va proxy | `main` / không PR | 🟢 | 🔵 Backlog | — |
 | [EPIC-036P](incomplete/EPIC-036P_guides-and-workflows.md) | Huong dan va quy trinh | `main` / không PR | 🟢 | 🔵 Backlog | — |
 | [EPIC-036Q](incomplete/EPIC-036Q_review-c-to-p.md) | Ra doc lap C den P | `main` / không PR | 🟡 | 🔵 Backlog | — |
@@ -78,6 +78,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-02 | Scaffold | Owner mở epic (SRC-542) cho 13 khả năng kiểu After Effects còn thiếu sau EPIC-035; 17 task: A thiết kế và đo trước, B rà, C đến O cài đặt, P hướng dẫn, Q rà. |
 | 2026-12-02 | EPIC-036A | Đo trước ba chỗ (banding: ghép 16 bit không thêm mức xám; bám chuyển động: Lucas-Kanade 1,18 px; chi phí dựng); viết D-199 (Proposed), `VK-128..140`, DoR của C đến O; mở Q-047, Q-048, Q-049; C đến O giữ `Blocked` |
+| 2026-12-02 | EPIC-036N | N: react theo giọng/nhạc, EnvelopeSamples + WaveEnvelopeAnalyst + EnvelopeMotion |
 | 2026-12-02 | EPIC-036C–K | Rà độc lập mã C–K (phiên mới chỉ đọc, độc lập về ngữ cảnh): 3 lỗi chặn và nhiều điểm cần sửa, đã sửa trong cùng commit; còn lại ghi ở Notes từng task |
 | 2026-12-02 | EPIC-036M | Độ sâu trường ảnh và nghiêng (VK-138) |
 | 2026-12-02 | EPIC-036K | Mesh warp (VK-136) |

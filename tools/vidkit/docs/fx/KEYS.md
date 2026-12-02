@@ -126,6 +126,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `focus_depth` | `number` | — | Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ. |
 | `blur_max` | `number` | — | Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12). |
 | `tilt_deg` | `number` | — | Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60). |
+| `react` | `object` | — | Lớp đập theo âm thanh `{"to": "voice" hoặc "music", "amount": 0.1, "property": "scale" hoặc "opacity"}` (VK-139); `music` cần file WAV. |
 | `mask` | `object` | — | Mặt nạ theo chủ thể `{"subject": ..., "feather": ...}` hoặc hộp `box`. |
 | `blend` | `string` | — | Chế độ hòa trộn (`normal`, `multiply`, `screen`, `overlay`). |
 | `comment` | `any` | — | Ghi chú tự do cho người đọc, bộ kiểm bỏ qua. |

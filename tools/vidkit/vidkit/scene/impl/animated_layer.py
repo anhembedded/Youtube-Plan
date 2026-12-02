@@ -58,7 +58,8 @@ class AnimatedLayer(Layer):
     def detail_at(self, t: float) -> str | None:
         """`detail` plus whatever the wrapped layer reports at `t` (for example a drawn path share, VK-131)."""
         inner = getattr(self._inner, "detail_at", None)
-        parts = [p for p in (self.detail, inner(t) if callable(inner) else None) if p]
+        own = getattr(self._motion, "detail_at", None)
+        parts = [p for p in (self.detail, own(t) if callable(own) else None, inner(t) if callable(inner) else None) if p]
         return "; ".join(parts) or None
 
     @property

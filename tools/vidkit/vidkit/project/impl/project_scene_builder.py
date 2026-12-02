@@ -4,7 +4,7 @@ from __future__ import annotations
 import dataclasses
 from pathlib import Path
 
-from vidkit.audio import Cue, SceneSpan
+from vidkit.audio import Cue, EnvelopeAnalyst, SceneSpan, WaveEnvelopeAnalyst
 from vidkit.core import (
     CameraBox, CameraFactory, CameraKey, Composition, FootageSource, FrameBlender,
     ImageSampler, LinearEasing, MotionCache, Picture, Registry, SmoothStep, VidkitError,
@@ -24,6 +24,7 @@ from ..models.video_build import SceneScope
 from ..models.video_project import VideoProject
 
 from .composition_delivery_policy import CompositionDeliveryPolicy
+from .envelope_motion import LazyEnvelope
 from .entry_source_lines import entry_source, entry_source_lines
 from .motion_bridge import MAP_MOTION_COMPONENTS, resolve_project_motions
 from .scene_file_guard import guarded
@@ -43,11 +44,19 @@ class ProjectSceneBuilder(SceneGraphBuilder):
                  sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory,
                  scheduler: Scheduler, pack: NichePack | None = None,
                  maps: MapChecker | None = None, footage: FootageSource | None = None,
-                 motion_cache: MotionCache | None = None, delivery_policy: DeliveryPolicy | None = None) -> None:
+                 motion_cache: MotionCache | None = None, delivery_policy: DeliveryPolicy | None = None, envelope_analyst: EnvelopeAnalyst | None = None) -> None:
+        self._analyst = envelope_analyst or WaveEnvelopeAnalyst()
         self._delivery = delivery_policy or CompositionDeliveryPolicy()
         self._images, self._layers, self._transitions = images, layers, transitions
         self._sampler, self._blender, self._cameras, self._scheduler = sampler, blender, cameras, scheduler
         self._pack, self._maps, self._footage, self._motion_cache = pack or NichePack("default"), maps, footage, motion_cache
+
+    def _envelopes(self, project: VideoProject) -> dict[str, LazyEnvelope]:
+        """The sounds a layer may react to (`react.to`, VK-139): the voice, and the music bed when it is a WAV file; each is read only when a layer asks."""
+        out = {"voice": LazyEnvelope(self._analyst, project.voice)}
+        if project.music is not None and project.music.suffix.lower() == ".wav":
+            out["music"] = LazyEnvelope(self._analyst, project.music)
+        return out
 
     @staticmethod
     def _toned(va: str, picture: Picture, tones: dict, file: str) -> Picture:
@@ -87,7 +96,7 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         for k, s in enumerate(spec.scenes):
             f_count = slots[k].frames + (join.frames if k < len(slots) - 1 else 0)
             with guarded(name, s.name):
-                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects))
+                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects, self._envelopes(project)))
 
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
@@ -128,11 +137,11 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
                pictures: dict[str, Picture], resolver: MomentResolver, cues: list[Cue],
                lang: str | None = None, clips: dict[str, Path] | None = None, source_size: int = 30,
-               motions: dict[str, dict] | None = None, origins: dict[int, LayerOrigin] | None = None, subjects: dict | None = None) -> Scene:
+               motions: dict[str, dict] | None = None, origins: dict[int, LayerOrigin] | None = None, subjects: dict | None = None, envelopes: dict | None = None) -> Scene:
         seconds = span.end - span.start
-        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects or {})
+        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects=subjects or {}, envelopes=envelopes or {}, sound_start=span.start)
         cameras = {n: self._camera(n, c, scope) for n, c in spec.cameras.items()}
-        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects or {})
+        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects=subjects or {}, envelopes=envelopes or {}, sound_start=span.start)
         self._check_maps(spec, span.name, lang)
         layers = self._entry_layers(spec, scope, origins) + self._frame_layers(spec, scope, span, cues, origins)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
