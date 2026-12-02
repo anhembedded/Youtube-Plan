@@ -51,11 +51,16 @@ class FrameSceneRenderer(SceneRenderer):
 
     def _reported(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
         total, start = scene.composition.frames, self._watch.seconds()
+        first = None                                     # when the first frame came out: the time left is measured from it, so worker start-up does not count
         for done, raw in enumerate(self._raw(scene, ctx), 1):
             yield raw
+            if first is None:
+                first = self._watch.seconds()
             if done % self._every == 0 and done < total:
-                rate = done / max(self._watch.seconds() - start, 1e-9)
-                left = f", about {(total - done) / rate:.0f} s left" if done >= total * ETA_AFTER else ""
+                now = self._watch.seconds()
+                rate = done / max(now - start, 1e-9)
+                pace = (done - 1) / max(now - first, 1e-9)
+                left = f", about {(total - done) / pace:.0f} s left" if done >= total * ETA_AFTER else ""
                 ctx.reporter.info(f"{scene.name}: {done}/{total} frames, {rate:.1f} frames/s{left}")
         elapsed = self._watch.seconds() - start
         ctx.reporter.info(f"{scene.name}: {total} frames in {elapsed:.1f} s, {elapsed / total * 1000:.0f} ms per frame")

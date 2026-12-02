@@ -1,11 +1,11 @@
 # TASK-024 — `vidkit` không treo, không đổ traceback, không bỏ cờ thừa; ước lượng `sample` dùng được
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-02)
 **Task type:** Execution
 **Reasoning demand:** Medium — năm sửa nhỏ đã rõ chỗ, một số đo phải lấy lại.
-**Readiness:** Blocked — chờ owner chọn hướng cho tiêu chí 4 (Notes). Trước đó: Ready — các phát hiện có chỗ và cách tái hiện trong biên bản rà EPIC-034K; cách làm khóa ở §4.1 và [D-194](../../Docs/Decisions/D-194_vidkit-render-workers-spawn.md).
+**Readiness:** Ready — các phát hiện có chỗ và cách tái hiện trong biên bản rà EPIC-034K; cách làm khóa ở §4.1 và [D-194](../../Docs/Decisions/D-194_vidkit-render-workers-spawn.md).
 **Priority:** P2
-**Board:** `vidkit` chạy song song bằng `spawn`, lỗi ngoài repo có thông báo, cờ thừa là lỗi, ước lượng `sample` có khung khởi động
+**Board:** `vidkit` không treo (`spawn`), lỗi ngoài repo có thông báo, cờ thừa là lỗi; ước lượng chỉ từ lịch sử, lúc dựng in thời gian còn lại (D-195)
 **Source:** Owner, chat 2026-12-02: *"mở task nhóm 1 và 2 rồi làm luôn đi"* (làm nhóm 1, sửa chỗ dễ vỡ, và nhóm 2, ước lượng `sample`, trong danh sách nâng cấp trợ lý đề xuất sau EPIC-034).
 **Risk:** 🟡 — đổi cách khởi động tiến trình vẽ khung chạm mọi lần dựng song song.
 **Size:** M — sáu tệp mã, bảy tệp test, tài liệu.
@@ -52,7 +52,7 @@ Sau EPIC-034 còn bốn chỗ dễ vỡ đã tái hiện được và một số
 - [x] 1. Tiến trình vẽ khung khởi động bằng `spawn`; bỏ `cv2.setNumThreads(1)`; test hồi quy; bốn mức test sạch không cần biến môi trường (CR-1).
 - [x] 2. `video-sound`, `video-frame` ngoài repo báo lỗi kèm `--repo`; `video-doctor` ngoài repo in 11 hàng, `ENV-8` đến `ENV-10` là `INFO`; `--project` ngoài repo vẫn là lỗi (CR-2).
 - [x] 3. Cờ thừa của `video-frame` là lỗi kèm cách sửa; tổ hợp hợp lệ vẫn chạy.
-- [ ] 4. Ước lượng `sample` vẽ một khung khởi động không tính giờ; bảng sai số mới trên hai dự án thật trong Notes (CR-3).
+- [x] 4. ~~Ước lượng `sample` vẽ một khung khởi động không tính giờ; bảng sai số mới trên hai dự án thật trong Notes (CR-3).~~ Đổi theo owner (2026-12-02, [D-195](../../Docs/Decisions/D-195_vidkit-estimate-history-and-time-left.md)): bỏ `sample`; trước khi dựng chỉ ước từ lịch sử (`none` khi chưa có); lúc dựng in thời gian còn lại từ 5% số khung; bảng sai số của dòng này trên hai dự án thật trong Notes.
 - [x] 5. USAGE, `modules/render.md`, `modules/project.md` khớp mã cùng commit.
 
 ## 4. Approach
@@ -87,12 +87,23 @@ Sau EPIC-034 còn bốn chỗ dễ vỡ đã tái hiện được và một số
 | 1 | `cd tools/vidkit && python run_tests.py` (không `OPENCV_FOR_THREADS_NUM`) | Bốn mức đạt | 2026-12-02, không `OPENCV_FOR_THREADS_NUM`: unit 357, module 832, integration 88, regression 48, đều OK | Pass |
 | 2 | `tests/module/project/test_commands_outside_a_repository.py`, `TestDoctorOutsideARepository` | Đạt | Trong lần chạy bốn mức trên | Pass |
 | 3 | `tests/unit/project/test_frame_times.py` | Đạt | Trong lần chạy bốn mức trên | Pass |
-| 4 | Bảng sai số trong Notes | `sample` lệch dưới 50% | Bảng trong Notes | Fail trên `VP-021_en` (+58% đến +84%); đạt trên `VP-011_en` |
+| 4 | Bảng sai số trong Notes | `sample` lệch dưới 50% | Bảng trong Notes | Cách cũ Fail trên `VP-021_en`; owner chọn D-195; bảng của thời gian còn lại ghi trong Notes |
 | 5 | Đọc diff | Khớp | Người rà đối chiếu USAGE, `render.md`, `project.md`, D-194 với mã | Pass |
 
 - **Independent review:** Completed 2026-12-02: một phiên mới chỉ đọc, PASS (0 chặn, 0 lớn, 6 nhỏ); biên bản ở Notes.
 
 ## Notes (2026-12-02)
+- **Kết quả cuối (sau D-195).** Owner chọn phương án (b): `sample` bị bỏ, không vẽ khung nào để ước lượng; trước khi dựng chỉ có `history` (không có thì `estimate: none yet`); trong lúc vẽ, từ 5% số khung, dòng tiến độ in `about N s left` theo tốc độ đo từ khi khung đầu ra. Độ chính xác của dòng này, đo một lần mỗi dự án trên máy này (`spawn`, `libx264`; "thật" là từ dòng đó tới khi vẽ xong):
+
+| Dự án / mức | 5% | 10% | 25% | 50% | 75% |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `VP-021_en` `preview` (5336 khung, vẽ 88 s) | +22% | +59% | +26% | -12% | -3% |
+| `VP-011_en` `sample` (vẽ khoảng 95 s) | -15% | +3% | +37% | +12% | +12% |
+| `VP-011_en` `preview` (vẽ khoảng 10 s) | 5 s / 9 s | 18 s / 7 s | 10 s / 6 s | 5 s / 4 s | 3 s / 2 s |
+
+  Lúc đầu con số còn lệch khi phần đầu video vẽ chậm hay nhanh hơn phần sau (VP-021_en); từ khoảng giữa trở đi lệch dưới 15%. Video ngắn lệch theo phần trăm nhiều nhưng chỉ vài giây. Lần đo đầu tính tốc độ từ lúc bắt đầu vẽ (gồm khởi động tiến trình) cho +69% ở 5%; đổi sang tính từ khung đầu ra.
+- Bốn mức test sau D-195 (trước sửa cách tính tốc độ từ khung đầu): unit 356, module 833, integration 88, regression 48, OK; guard `check_docs.py` 1272 tệp OK.
+- Phần dưới là số đo và thử nghiệm trước khi owner chọn (b).
 - **Bảng sai số của `sample`** (máy này, Linux, `libx264`, tiến trình vẽ bằng `spawn`; "ước" là lần `--estimate-only` rồi lần ước trong chính lệnh dựng; "thật" là `video-build total` của lần dựng đó):
 
 | Dự án / mức | Trước TASK-024 (3 khung, không khởi động) | Nay: ước / thật | Lệch |
@@ -109,8 +120,3 @@ Sau EPIC-034 còn bốn chỗ dễ vỡ đã tái hiện được và một số
 
 - **Rà độc lập (2026-12-02, phiên mới chỉ đọc; độc lập về ngữ cảnh, không về mô hình):** PASS, 0 chặn, 0 lớn, 6 nhỏ. Người rà chạy unit 357 và module 832 không biến môi trường (OK); dựng song song thật trên dự án mẫu (`--workers 3` và `2`) không cảnh báo, không sót bộ nhớ chung; test hồi quy `spawn` thất bại trên mã cũ; thử 9 tổ hợp cờ hợp lệ (chạy) và 5 tổ hợp thừa (lỗi kèm cách sửa); `video-doctor` ngoài repo in đủ 11 hàng. Sáu lỗi nhỏ đã sửa cùng ngày: T24-1 câu chú thích khung khởi động nói quá (chỉ làm ấm khung mẫu đầu); T24-2 thiếu kiểu `Reporter`; T24-3 tóm tắt của `video-doctor` ngoài repo nay nêu hàng chưa kiểm; T24-4 `check_selection` chạy trước khi dựng cảnh; T24-5 USAGE: hai cách chọn giây là lỗi của dòng lệnh (thoát 2); T24-6 D-194 ghi số đo một lần là số đo, không phải dữ kiện chắc.
 - **Ngoài phạm vi, người rà liệt kê (chưa sửa):** chạy ngoài repo vẫn đổ traceback ở `video-make`, `video-storyboard`, `video-scenes-split`, `video-scene`, `video-check`, `video-build`, `video-review`, `video-subtitles`, `video-pacing`, `video-retime`, `video-next`, `video-join-voice`; vài lệnh báo `file: .` (có thể tìm repo từ thư mục hiện tại thay vì thư mục dự án, chưa kiểm). Một quan sát chưa xác nhận: `video-frame` trong vòng lặp shell đọc heredoc báo "ffmpeg did not report a mean volume", có thể vì ffmpeg đọc stdin (thiếu `-nostdin`).
-
-## Resume
-- **Last verified (2026-12-02):** bốn mức test sạch không biến môi trường; bảng sai số trong Notes.
-- **Chưa xong:** tiêu chí 4 không đạt trên `VP-021_en` (chờ owner chọn (a) hay (b) ở Notes). Tiêu chí 1, 2, 3, 5 đạt và đã rà.
-- **Next action:** ghi kết quả rà; làm theo lựa chọn (a) hay (b) của owner; đóng.

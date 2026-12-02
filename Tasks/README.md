@@ -87,4 +87,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-021](backlog/TASK-021_vidkit-mkv-subtitle-implementation.md) | Cài đặt D-186: mọi đầu ra `.mkv` có track phụ đề, Long không in chữ, kiểm DL và VO | P1 | 🟡 In progress — mã xong trên nhánh, chờ rà và owner |
 | [TASK-022](backlog/TASK-022_amn14-edutainment-architecture.md) | Hai engine trong workflow hiện có; persona AMN-14 và Pilot 01 trình lại HG-1 | P1 | ✅ Done (2026-11-30) |
 | [TASK-023](backlog/TASK-023_amn14-discovery-first.md) | Discovery-first toàn AMN-14; Pilot C Guided Discovery, 01 v0.8 / 03 v0.6 chờ HG-1 | P1 | ✅ Done (2026-11-30) |
-| [TASK-024](backlog/TASK-024_vidkit-robustness-and-sample-estimate.md) | `vidkit` chạy song song bằng `spawn`, lỗi ngoài repo có thông báo, cờ thừa là lỗi, ước lượng `sample` có khung khởi động | P2 | 🟡 In progress |
+| [TASK-024](backlog/TASK-024_vidkit-robustness-and-sample-estimate.md) | `vidkit` không treo (`spawn`), lỗi ngoài repo có thông báo, cờ thừa là lỗi; ước lượng chỉ từ lịch sử, lúc dựng in thời gian còn lại (D-195) | P2 | ✅ Done (2026-12-02) |
