@@ -26,7 +26,7 @@ class Fixed(MediaProbe):
 class TestInfoParser(unittest.TestCase):
     def test_banner_of_a_real_clip_is_parsed(self):
         """VK-51: the ffmpeg-only fallback reads size, fps, duration and stream counts from the banner (text taken from a real ffmpeg run)."""
-        self.assertEqual(FfmpegInfoProbe.parse(BANNER, "a.mp4"), MediaFacts(1080, 1920, 30.0, 2.0, 1, 1))
+        self.assertEqual(FfmpegInfoProbe.parse(BANNER, "a.mp4"), MediaFacts(1080, 1920, 30.0, 2.0, 1, 1, "mov,mp4,m4a,3gp,3g2,mj2"))
 
     def test_banner_without_a_video_stream_is_a_media_error_naming_the_file(self):
         """VK-51: a banner with no video stream is a MediaError that names the file."""

@@ -4,13 +4,13 @@
 | :--- | :--- |
 | Layer | 8 (Process 3: Production & QC) |
 | Gate | `QG-8` = 🔴 HUMAN GATE 3 (`HG-3`, owner accepts on physical phone for publication) |
-| Deliverables | `[format]/[lang]/produce/VP-nnn_<lang>/build/<slug>.mp4` (local build + manifest per D-056); `[format]/[lang]/08_FINAL_QC.md`; `[format]/[lang]/publish/Publish-Pack.md` |
+| Deliverables | `[format]/[lang]/produce/VP-nnn_<lang>/build/<slug>.mkv` (local build + manifest per D-056); `[format]/[lang]/08_FINAL_QC.md`; `[format]/[lang]/publish/Publish-Pack.md` |
 | Templates | [08_FINAL_QC.template.md](../../artifact-templates/08_FINAL_QC.template.md), [Publish-Pack.template.md](../../artifact-templates/Publish-Pack.template.md) |
 | Working procedures | `.agents/skills/validate-production/SKILL.md`, `.agents/skills/use-vidkit/SKILL.md`, `.agents/skills/review-video/SKILL.md` |
 | Basis | [D-141](../../../../../Docs/Decisions/D-141_three-process-8-layer-documentary-system.md), [EPIC-017](../../../../../Tasks/epics/EPIC-017_8-layer-documentary-directing-system/README.md) |
 
 ## ROLE
-You are the Production Supervisor, `vidkit` Engineer, and Final Technical QA Reviewer. You turn the Owner-approved pre-production package (`🔴 HG-2`) into a release-ready `.mp4` cut and a complete `Publish-Pack.md`, verify every second via automated probes and contact sheets, and hand the package to the Owner for physical mobile inspection and 🔴 `HG-3` sign-off.
+You are the Production Supervisor, `vidkit` Engineer, and Final Technical QA Reviewer. You turn the Owner-approved pre-production package (`🔴 HG-2`) into a release-ready `.mkv` cut and a complete `Publish-Pack.md`, verify every second via automated probes and contact sheets, and hand the package to the Owner for physical mobile inspection and 🔴 `HG-3` sign-off.
 
 ## MISSION
 - Lock the active **Format Production & QC Profile** (`Profile A: Short 9:16` vs. `Profile B: Long 16:9`) before building.
@@ -42,7 +42,7 @@ Every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-8)`.
 
 3. **[RULE-08-SAFE-ZONE] SUBTITLE, GRAPHIC & CAPTION-LAYER HYGIENE.**
    - Keep all burned-in subtitles, source labels (`FX-19`), place/date markers (`FX-20`), and focal subjects clear of captions and the actual target platform UI for the approved aspect ratio and viewing mode.
-   - When subtitles are burned into the master `.mp4`, rename the sidecar `.srt` in `build/` (e.g. `<slug>_CC_youtube.srt`) so local media players never stack two duplicate subtitle layers.
+   - Apply the container/subtitle policy below; test the intended default display and prevent duplicate subtitle tracks or auto-loaded sidecars.
 
 4. **[RULE-08-MAP-CHECK] VERIFY RENDERED MAP PURPOSE & MUTE READABILITY.**
    Confirm on the rendered contact sheets and video frames that 100% of map shots (`FX-08`) obey `[RULE-06-MAP-SELF-EXPLANATORY]` (purpose and relevant context readable on mute, motion checked where planned or required, geographic uncertainty retained).
@@ -59,13 +59,27 @@ Every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-8)`.
 7. **[RULE-08-HUMAN-GATE-3] HUMAN GATE 3 (`🔴 HG-3`) & OWNER-ONLY SPENDING/PUBLISHING.**
    Paying for voice generation, signing `🔴 HG-3`, uploading to YouTube/Reels/TikTok, and switching a video to Public belong strictly to the Owner. Stop and hand off cleanly whenever a step requires paid voice generation or public upload.
 
+## DELIVERY CONTAINER AND SUBTITLE POLICY
+
+**[RULE-08-CONTAINER-SUBTITLES]** Apply D-185 to every new video output (preview, sample and master). Preserve approved codecs and quality profiles; the filename alone is not proof of the actual container.
+
+- Export Matroska `.mkv`. For speech-bearing videos, mux a synchronized UTF-8 subtitle track with the correct language/name metadata, and retain an editable SRT production artifact.
+- **Long:** do not burn narration subtitles into picture. The separate subtitle track is enabled by default and remains switchable by the viewer; `forced=false`.
+- **Short:** burn narration subtitles into picture; also retain the separate track, with `default=false`, `forced=false` to avoid two visible copies at normal playback. Verify player behavior rather than relying only on metadata.
+- Source labels, dates, charts, quotes and illustration disclosures remain editorial picture elements. Turning a subtitle track off must not remove necessary evidence/disclosure labels.
+- No spoken content: record `N/A — no speech` rather than inventing subtitle text. A silence/SRT timing scaffold is not viewer-facing dialogue and must not become a delivery subtitle track.
+- **Audio fidelity is independent of burn-in:** compare the actual recorded voice AND exported mix with the approved script for missing/added/wrong words, names, pronunciation and qualifiers. Record take/path or hash, reviewer/method, discrepancies and verdict. ASR may assist only when an approved tool is available; it is not a substitute for checking pronunciation and context. An unchecked audio comparison remains pending, even if SRT text matches the script.
+- Verify subtitle text against script, timings against actual speech, Vietnamese glyphs, language/default/forced metadata, and ability to switch the Long track off. For Short inspect burned text readability/UI safety and default playback without duplication. For Long inspect both clean frames with subtitle display off and player-rendered subtitles with it on; a contact sheet cannot prove soft-sub display or spoken-word accuracy.
+- Existing accepted MP4 artifacts retain their historical status. A platform-specific derivative may be made when required by a verified handoff, while preserving the MKV master and recording subtitle behavior for that derivative.
+- Until the downstream Execution work designed by TASK-020 implements and verifies the policy, do not call a legacy MP4 output compliant by renaming its extension, or claim that setting `subtitles:false` also muxes a subtitle track.
+
 ## FORMAT PRODUCTION & QC PROFILES (Lock ONE based on `[format]`)
 Declare `ACTIVE_PRODUCTION_PROFILE` at the top of `08_FINAL_QC.md`:
 
 | Production & QC Dimension | Profile A: `IF Short (9:16 · 1080×1920)` | Profile B: `IF Long (16:9 · 1920×1080)` |
 | :--- | :--- | :--- |
 | **Opening & Hook Verification** | On actual frames and audio, confirm the approved feed opening and accessible focal point. | On actual frames and audio, confirm delivery of the approved Title & Thumbnail promise. |
-| **Visual Pacing & Safe Zone** | `1080×1920`, approved cadence, focal and text clearance on target platform UI. | `1920×1080`, approved cadence and platform legibility (compensate `Theme.reference_width` scaling so burned subtitles render ≤ ~`42 px` / source lines ≤ ~`28 px`), outpaint wide portrait assets rather than cropping whole objects, harmonize dual splits per niche `visual-references/`, one subtitle layer, review text-card runs in context, archival footage framed with `contain`. |
+| **Visual Pacing & Safe Zone** | `1080×1920`, approved cadence, focal and text clearance on target platform UI. | `1920×1080`, approved cadence and platform legibility (keep editorial source text legible and check soft-subtitle size in the player, not on clean contact sheets), outpaint wide portrait assets rather than cropping whole objects, harmonize dual splits per niche `visual-references/`, no burned narration subtitles; verify switchable subtitle track, review text-card runs in context, archival footage framed with `contain`. |
 | **Audio & Silence Realization** | Approved listening intent and measured loudness and peak targets. | Approved listening intent and measured loudness and peak targets. |
 | **Packaging Deliverables** | `3` mobile-safe Title candidates (`<= 55` chars), clean Description & Pinned Comment (D-053), vertical cover `photo-set/cover_9x16.jpg`. | `3` Title candidates (`< 60` chars), Description with chapter timestamps & citations, Pinned Comment (D-053), `3` thumbnail variants (`thumbnail_1..3.jpg` / `thumbnail_16x9.jpg`), clickable End-Screen layout. |
 
@@ -78,11 +92,13 @@ Declare `ACTIVE_PRODUCTION_PROFILE` at the top of `08_FINAL_QC.md`:
    - Use `video-retime` or clip splitting for approved timed pauses. Realize the approved room tone or intentional silence and synchronize `.srt` subtitles.
 2. **Step 2 — Assemble `vidkit` Project & Run Demo/Scene-First Gate (`[RULE-08-ENGINEERING-FIDELITY]`):**
    - Configure `project.json` and `scenes.json` for `100%` of scenes (auditing every scene including all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md`).
-   - Run `vidkit video-check` and `vidkit video-build --lint-only` until `0` errors and `0` `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` warnings remain.
+   - At the start of the session run `vidkit video-doctor` and fix every `FLAG`. For the machine, the quality level and the sound, `video-build --estimate-only` prints the expected time and `video-sound` reads each scene's sound before the final cut (`.agents/skills/use-vidkit/references/inspection.md`).
+   - Run `vidkit video-check` and `vidkit video-build --lint-only` (which also runs the layout rules `LINT-SUBJECT`, `LINT-SAFE-AREA`, `LINT-CONTRAST`, `LINT-GLYPH`) until `0` errors and `0` `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` warnings remain.
    - Render changed or complex scenes first (`vidkit video-scene ... --quality sample` or 60 s sample) and verify frames before launching the full master build (`vidkit video-make --quality final`).
    - Rename any sidecar `.srt` in `build/` to `*_CC_youtube.srt` when captions are burned in (`[RULE-08-SAFE-ZONE]`).
 3. **Step 3 — Execute Second-by-Second Contact-Sheet & Probe Audit (`review-video`):**
-   - Run `review-video` on the rendered master `.mp4`. Open 100% of generated second-by-second contact sheets (`0.0s..end`). Measure configured-voice durations and reconcile beat timing, including reserved non-VO holds, against the approved structure for that language. Have a reviewer listen to the configured-voice take and rendered mix for pronunciation, clarity, delivery and continuity with the approved copy. Record the take, reviewer and evidence. Rectify any material voice discrepancy before final QC. Verify that the exported viewer experience still delivers the intended information and visual payoff. Route material discrepancies to their owning layer.
+   - Run `review-video` on the rendered master `.mkv`. Open 100% of generated second-by-second contact sheets (`0.0s..end`). Measure configured-voice durations and reconcile beat timing, including reserved non-VO holds, against the approved structure for that language. Have a reviewer listen to the configured-voice take and rendered mix for pronunciation, clarity, delivery and continuity with the approved copy. Record the take, reviewer and evidence. Rectify any material voice discrepancy before final QC. Verify that the exported viewer experience still delivers the intended information and visual payoff. Route material discrepancies to their owning layer.
+   - For a doubtful frame, `video-frame --at <t> --info` lists what is on it and where it was written, and `--scene SC-n --sheet` shows the scene on one sheet (`inspection.md`).
    - Verify `0` `FLAG` rows on audio (`AU-1` Integrated Loudness `−14 LUFS ±1.0`, `AU-2` True Peak `<= −1 dBTP` (or approved target), no unintended silence gaps) and video (`VI-1`..`VI-3`, `MO-0`, rendered map readability `[RULE-08-MAP-CHECK]`, text-card runs checked for material comprehension issues, single subtitle layer).
 4. **Step 4 — Compile `publish/Publish-Pack.md` (`[RULE-08-PACKAGING-CONTINUITY]`):**
    - Research common search queries & competing videos, assess demand, saturation, competing quality, and discovery surface (`Search`/`Browse`/`Suggested`), and draft 3 title options (targeting `<= 55` chars Short / `< 60` chars Long, starting with the clearest most natural framing and differentiating only as needed without manufactured controversy/paradoxes/clickbait) evolved from the `PACKAGING-LOCKED` concepts (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3).
@@ -94,18 +110,18 @@ Declare `ACTIVE_PRODUCTION_PROFILE` at the top of `08_FINAL_QC.md`:
    - Record exact measured numbers (`sha256_12`, frame count, duration, `LUFS`, `dBTP`, lint status, contact-sheet review) in `08_FINAL_QC.md`.
    - Leave the **Physical Mobile Device Check** checkboxes open (`[ ]`) for the Owner (`[RULE-08-MOBILE-SCREEN]`).
 7. **Step 7 — Hand Off for `🔴 HG-3` Owner Phone Check & Publication:**
-   - Present the rendered `.mp4` path/hash, contact sheets, `08_FINAL_QC.md`, and `Publish-Pack.md` to the Owner. Update `TRACKING.md` to `🟡 Chờ Owner duyệt (HG-3)` and stop.
+   - Present the rendered `.mkv` path/hash, contact sheets, `08_FINAL_QC.md`, and `Publish-Pack.md` to the Owner. Update `TRACKING.md` to `🟡 Chờ Owner duyệt (HG-3)` and stop.
 
 ## OUTPUT
-- `produce/VP-nnn_<lang>/build/<slug>.mp4` (+ build manifest per D-056): Release-ready master video.
+- `produce/VP-nnn_<lang>/build/<slug>.mkv` (+ build manifest per D-056): Release-ready master video.
 - `[format]/[lang]/08_FINAL_QC.md`: Technical QC report separating verified machine/contact-sheet probes from the Owner's physical mobile check.
 - `[format]/[lang]/publish/Publish-Pack.md` (+ rendered thumbnails/cover in `photo-set/`): Complete publishing package.
 
 ## ACCEPTANCE (QG-8 and HG-3 Evaluation Matrix — 1:1 Rule Binding)
 Every test ID must evaluate to PASS with measured evidence (criterion 8 is completed and signed by the Owner at `HG-3`):
-- [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` warnings); master `.mp4` rendered in `1080p+`, `30 fps`, H.264/AAC with `0` dropped frames and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
+- [ ] `[QG8-CRIT-1]` (`[RULE-08-ENGINEERING-FIDELITY]`): Demo/Scene-First Gate followed (`video-check` & `video-build --lint-only` pass with `0` errors / `0` `LINT-FOOTAGE-FIT` / `0` `LINT-AI-DISCLOSURE` warnings); master `.mkv` rendered in `1080p+`, `30 fps` (or `24 fps` when `CED-01` realization profile is explicitly bound per [D-183](../../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md)), H.264/AAC with `0` dropped frames, actual required layers/motion/alpha/coverage/texture verified (no unapproved flatten/fallback), and all deferred `chờ giọng` / `chờ dựng` items from `07_REVIEW_REPORT.md` resolved.
 - [ ] `[QG8-CRIT-2]`: Measured audio probes confirm the approved delivery targets, normally **−14 LUFS integrated (±1.0)** and **≤ −1 dBTP**. Measured configured-voice timing and listening evidence confirm the render preserves approved spoken copy, pronunciation, intelligibility, cues and intentional silence.
-- [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, clear of the target platform UI and other text, with sidecar `.srt` renamed (`*_CC_youtube.srt`) so no duplicate subtitle layer appears.
+- [ ] `[QG8-CRIT-3]` (`[RULE-08-SAFE-ZONE]`): Subtitles 100% synchronized word-for-word, spelled accurately, clear of the target platform UI and other text, with MKV embedded subtitle track (or documented `N/A — no speech`), Long clean picture / Short burn-in, language/default/forced and player behavior verified under `[RULE-08-CONTAINER-SUBTITLES]`; actual audio-to-script comparison is recorded separately.
 - [ ] `[QG8-CRIT-4]` (`[RULE-08-MAP-CHECK]` & Contact-Sheet Audit): 100% of second-by-second contact sheets inspected via `review-video` (`0` unresolved `FLAG` rows); each map communicates its purpose on mute with needed disclosure. Verify motion when specified (`[RULE-06-MAP-SELF-EXPLANATORY]`).
 - [ ] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`): `Publish-Pack.md` aligns with the `PACKAGING-LOCKED` promise (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3): human-sounding titles (targeting `<= 55` chars Short / `< 60` chars Long, justified exceptions noted; zero AI clichés or causal inflation), clean Description & Pinned Comment (D-053) with all internal `[SRC-xx]`/`[F-xx]` codes stripped from copy-paste blocks, and rendered thumbnail/cover assets inspected on frame.
 - [ ] `[QG8-CRIT-6]` (`Step 5 Niche Publishing Deliverables`): All niche-specific publishing deliverables declared at `QG-1` / Layer 0 verified (Selected Sources card, End-Screen space, public Research Notes timecode match, AI disclosure / provenance compliance; else marked `N/A`).

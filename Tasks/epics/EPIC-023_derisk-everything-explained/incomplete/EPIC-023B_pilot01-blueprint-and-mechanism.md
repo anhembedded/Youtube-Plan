@@ -64,7 +64,7 @@ Xem `PRB-4`, `PRB-5` tại [Discover AMN-14 §2](../../../../Docs/Niches/AMN-14_
 - **Independent review:** Chạy ở `EPIC-023C` (Tầng 7, `review-preproduction`).
 
 ## Resume
-- **Last verified (2026-11-27):** Thực thi `D-170` (`SRC-510`, `VD-13`, `VD-14`): tinh chỉnh `01_EDITORIAL_DIRECTION.md` `v0.6` (*Pilot 01 Cấp 1 `KNOW`*: tiêu đề `Xe máy mới mua: 3 điều cần biết trong những km đầu`, Thumbnail `MÁY · LỐP · PHANH`); rà soát `02_SOURCE_DOSSIER.md` (`QG-2 PASS` kèm Bảng Khóa Biên giới §1.1, gỡ suy diễn bán hàng `I-06` & tách cơ chế `F-04..F-11`); hoàn tất `long/03_DIRECTOR_BLUEPRINT.md` `v0.4` (`QG-3` tiêu chí `1–7` PASS, đặt trạng thái `🟡 Chờ Owner duyệt (HG-1)`).
-- **Unchecked:** Tiêu chí 1 (`long/vi` **Pilot 01 Cấp 1 `KNOW`** đang chờ Owner duyệt `🔴 HG-1`), Tiêu chí 2 (Tầng 4–6 cho Cấp 1 sau khi qua `HG-1`).
-- **Blocker:** Chờ phê duyệt `🔴 HG-1` từ Owner (`C7`) cho `long/03_DIRECTOR_BLUEPRINT.md` `v0.4`.
-- **Next action:** Sau khi Owner duyệt `🔴 HG-1`, ghi chữ ký duyệt vào `long/03_DIRECTOR_BLUEPRINT.md` (`[QG3-CRIT-8]` -> `PASS`, `PACKAGING-LOCKED`), rồi chạy `architect-story` (Tầng 4) cho `long/04_STORY_ARCHITECTURE.md`.
+- **Last verified (2026-11-30):** Owner duyệt D-192 cập nhật toàn kênh. 01 v0.8 / 03 v0.6 Guided Discovery đã rà TASK-023, QG-1 PASS phạm vi sửa, QG-3 1–7 đạt thiết kế; nghiên cứu/Mechanism Modeling giữ làm cấu trúc nội bộ, không là trình tự kể.
+- **Unchecked:** HG-1 bản v0.6; Tầng 4–6.
+- **Blocker:** Owner HG-1 đúng bản; duyệt triết lý không thay chữ ký phim.
+- **Next action:** TASK-023 đã rà đạt; trình 03 v0.6; sau HG-1 mới triển khai Story Architecture theo Discovery Architecture, không sao chép câu hỏi Mechanism Modeling thành sequence.

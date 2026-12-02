@@ -1,7 +1,7 @@
 import unittest
 from pathlib import Path, PureWindowsPath
 
-from vidkit.core import Composition
+from vidkit.core import Composition, SubtitleTrack
 from vidkit.media import EncodeProfile, FfmpegCommandBuilder
 
 C = Composition(1080, 1920, 30, 2.0)
@@ -20,7 +20,7 @@ class TestCommand(unittest.TestCase):
                          ("1080x1920", "30", "-", "rgb24", "high", "4.1"))
         self.assertIn("format=yuv420p", opt(cmd, "-vf"))
         self.assertEqual((opt(cmd, "-colorspace"), opt(cmd, "-color_range"), cmd[0], cmd[-1]), ("bt709", "tv", "ffmpeg", "out.mp4"))
-        self.assertEqual((opt(cmd, "-g"), opt(cmd, "-sc_threshold"), opt(cmd, "-movflags")), ("60", "0", "+faststart"))
+        self.assertEqual((opt(cmd, "-g"), opt(cmd, "-sc_threshold"), "-movflags" in cmd), ("60", "0", False))
 
     def test_key_frame_distance_follows_the_fps_and_level_and_audio_rate_follow_the_profile(self):
         """D-076: nothing is fixed to 30 fps or to one level: 2 s of key frames is 120 frames at 60 fps; level and audio rate come from the profile."""
@@ -60,6 +60,19 @@ class TestCommand(unittest.TestCase):
         silent, voiced = B.build("f", C, None, Path("o.mp4"), EncodeProfile.sample()), B.build("f", C, Path("v.wav"), Path("o.mp4"), EncodeProfile.sample())
         self.assertEqual((silent.count("-i"), "-c:a" in silent), (1, False))
         self.assertEqual((voiced.count("-i"), opt(voiced, "-c:a"), "-shortest" in voiced, opt(voiced, "-t")), (2, "aac", False, "2"))
+
+    def test_a_subtitle_track_is_mapped_named_and_switched_as_asked(self):
+        """VK-103: every stream is named by a map; the track is SubRip with its language and name, on or off as asked, never left to the muxer."""
+        for default, flag in ((True, "default"), (False, "0")):
+            cmd = FfmpegCommandBuilder(subtitle=SubtitleTrack(Path("a.srt"), "vie", "Tieng Viet", default)).build("f", C, Path("v.wav"), Path("o.mkv"), EncodeProfile.sample())
+            self.assertEqual([cmd[i + 1] for i, part in enumerate(cmd) if part == "-map"], ["0:v:0", "1:a:0", "2:s:0"])
+            self.assertEqual((opt(cmd, "-c:s"), opt(cmd, "-disposition:s:0"), opt(cmd, "-disposition:v:0"), opt(cmd, "-disposition:a:0"), opt(cmd, "-default_mode"), opt(cmd, "-t")),
+                             ("srt", flag, "default", "default", "passthrough", "2"))
+            self.assertIn("language=vie", cmd)
+            self.assertIn("title=Tieng Viet", cmd)
+        silent = FfmpegCommandBuilder(subtitle=SubtitleTrack(Path("a.srt"), "eng", "English", True)).build("f", C, None, Path("o.mkv"), EncodeProfile.sample())
+        self.assertEqual(([silent[i + 1] for i, part in enumerate(silent) if part == "-map"], opt(silent, "-t")), (["0:v:0", "1:s:0"], "2"))
+        self.assertNotIn("-c:s", B.build("f", C, None, Path("o.mkv"), EncodeProfile.sample()))
 
     def test_paths_are_written_with_forward_slashes(self):
         """VK-34: a Windows path reaches ffmpeg with `/`, never with a backslash (a manifest and a command line must not depend on the system)."""

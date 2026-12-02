@@ -32,6 +32,11 @@ findings = []
 
 
 # D-056: from video 06 the final cut is built locally and stays out of Git; a build manifest locks what was reviewed.
+def final_cuts(folder):
+    """The rendered cuts in a `final/` folder: Matroska since D-185, MP4 before it."""
+    return glob.glob(os.path.join(folder, "*.mkv")) + glob.glob(os.path.join(folder, "*.mp4"))
+
+
 # Videos made before D-056 keep their final/*.mp4 (owner, 2026-11-11); this list may only shrink.
 FINAL_IN_REPO_ALLOWED = {"dong-duong-planetary-deity-2026", "namban-screen-2026", "vietnam-covered-jar-2026", "duc-pho-tunnel-1967"}
 MANIFEST_KEYS = ("schema", "lang", "script_file", "script_version", "voice_text_sha256_12", "inputs", "output", "probe", "built_at")
@@ -249,17 +254,17 @@ def check_backbone():
                         fail(os.path.relpath(brief, ROOT), f"audience-experience section lacks a row for {ax}")
             if not re.search(r"^\|\s*Insight\s*\|", btext, re.M):
                 fail(os.path.relpath(brief, ROOT), "no 'Insight' row: say in one sentence what the viewer will notice that they did not before (D-035)")
-        # 7d. Any video folder in De-risk that has a rendered final cut (final/*.mp4) must also have its Publish-Pack.md,
+        # 7d. Any video folder in De-risk that has a rendered final cut (final/*.mkv, or an older final/*.mp4) must also have its Publish-Pack.md,
         #     and Publish-Pack.md is mechanically checked against the Audience Experience (AX) and mobile UI rules.
         pp_path = os.path.join(d, "Publish-Pack.md")
         kit_manifests = glob.glob(os.path.join(d, "produce", "VP-*", "build-manifest.json"))
         manifests = glob.glob(os.path.join(d, "build-manifest*.json")) + glob.glob(os.path.join(d, "vi", "build-manifest*.json")) + kit_manifests
-        if (glob.glob(os.path.join(d, "final/*.mp4")) or manifests) and not os.path.exists(pp_path):
-            fail(rel, "video folder has final/*.mp4 but lacks Publish-Pack.md for copy-paste uploading across YouTube, TikTok and Facebook Reels")
+        if (final_cuts(os.path.join(d, "final")) or manifests) and not os.path.exists(pp_path):
+            fail(rel, "video folder has a final cut but lacks Publish-Pack.md for copy-paste uploading across YouTube, TikTok and Facebook Reels")
         # 7e. D-056: a final cut in the repository only for the videos made before it; every build manifest is whole and current.
-        finals = glob.glob(os.path.join(d, "final/*.mp4")) + glob.glob(os.path.join(d, "vi", "final/*.mp4"))
+        finals = final_cuts(os.path.join(d, "final")) + final_cuts(os.path.join(d, "vi", "final"))
         if finals and os.path.basename(os.path.normpath(d)) not in FINAL_IN_REPO_ALLOWED:
-            fail(rel, "final/*.mp4 in the repository: since D-056 the final cut is built locally (build.py) and stays out of Git; commit the build manifest instead")
+            fail(rel, "final/*.mkv or final/*.mp4 in the repository: since D-056 the final cut is built locally (build.py) and stays out of Git; commit the build manifest instead")
         for mp in manifests:
             mp_rel = os.path.relpath(mp, ROOT)
             try:
@@ -317,7 +322,7 @@ def check_backbone():
                     paras = m_pin.group(1).strip().split("\n\n")
                     if len(paras) < 2 or not paras[0].strip().endswith("?") or not paras[1].strip().startswith("Sources:"):
                         fail(pp_rel, f"{pin_hdr} pinned comment must separate Paragraph 1 (viewer question ending with '?' for AX-9) from Paragraph 2 ('Sources: ...' for AX-8) with a blank line")
-        if glob.glob(os.path.join(d, "final/*.mp4")):
+        if final_cuts(os.path.join(d, "final")):
             for script in glob.glob(os.path.join(d, "S*_*.md")):
                 s_rel = os.path.relpath(script, ROOT)
                 s_text = read(s_rel)
@@ -327,7 +332,7 @@ def check_backbone():
                         cells = [c.strip() for c in line.strip().strip("|").split("|")]
                         if len(cells) >= 5 and re.fullmatch(r"VA-\d+", cells[0]):
                             if "chưa làm" in cells[1].lower() or cells[4] in ("", "—", "-"):
-                                fail(s_rel, f"final/*.mp4 exists, but §7 asset row {cells[0]} still says 'chưa làm' or has an empty check date (SRC-248 state drift guard)")
+                                fail(s_rel, f"a final cut exists, but §7 asset row {cells[0]} still says 'chưa làm' or has an empty check date (SRC-248 state drift guard)")
         # 7c. The script the owner is asked to approve is the version last reviewed (D-035, CS-008).
         for script in glob.glob(os.path.join(d, "S*_*.md")):
             stext = read(os.path.relpath(script, ROOT))

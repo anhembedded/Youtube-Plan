@@ -1,6 +1,6 @@
 # Số đo Hiệu quả Video (Video Performance Results)
 
-- **Video:** Xe máy mới mua: 3 điều cần biết trong những km đầu (`chay-ro-dai-xe-moi-2026` · Pilot 01 Cấp 1 `KNOW`)
+- **Video:** Xe máy mới mua: Chạy những km đầu thế nào? (`chay-ro-dai-xe-moi-2026` · Pilot 01 Cấp 1 `KNOW`)
 - **Ngách:** `AMN-14_Everything-Explained`
 - **Status:** Draft *(chưa dựng, chưa đăng)*
 - **Tập hợp bản dựng:** `long/vi` *(bản phân phối `short/vi` tùy chọn từ mọi cấp độ theo `D-170`)*
@@ -40,3 +40,6 @@
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 24h đầu | — | — | — | — | — | — |
 | 7 ngày | — | — | — | — | — | — |
+
+## Kiểm chứng bản sắc D-192 (chưa đo)
+Discovery-first là ý đồ thiết kế, chưa có phản ứng khán giả hoặc retention. Dùng read-through và preview vốn có sau HG-1 để ghi đoạn/timecode, phản ứng thực tế, cơ sở giọng, điều quan sát được và giờ làm vào các mục hiện có. Không bắt mẫu thử mới, quota tiếng cười hoặc suy analytics thành nguyên nhân. Không điền số đo trước khi thử.

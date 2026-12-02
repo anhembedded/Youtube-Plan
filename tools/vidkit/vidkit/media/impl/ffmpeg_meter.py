@@ -9,6 +9,7 @@ from pathlib import Path
 from vidkit.qa import Levels, MediaMeter
 
 from ..models.errors import MediaError, ToolNotFound
+from .ffmpeg_audio import SILENT_FLOOR_DB
 
 __all__ = ["FfmpegMeter"]
 
@@ -58,7 +59,27 @@ class FfmpegMeter(MediaMeter):
         return str(Path(path).resolve()), info.st_size, info.st_mtime_ns
 
     def _measure_levels(self, path: Path) -> Levels:
-        text = self._run(path, ["-af", "ebur128=peak=true"], "loudness").stderr
+        return self._levels_from(self._run(path, ["-af", "ebur128=peak=true"], "loudness").stderr)
+
+    @staticmethod
+    def _cut(start: float, end: float) -> str:
+        """The filters that keep only `start` to `end` seconds of the audio, restarted at 0."""
+        return f"atrim=start={start:g}:end={end:g},asetpts=PTS-STARTPTS"
+
+    def levels_between(self, path: Path, start: float, end: float) -> Levels:
+        return self._levels_from(self._run(path, ["-vn", "-af", f"{self._cut(start, end)},ebur128=peak=true"], "loudness of a stretch").stderr)
+
+    def mean_between(self, path: Path, start: float, end: float) -> float | None:
+        """The mean volume of a stretch; `None` when ffmpeg reports none, `-inf`, or a level at or below the floor of 16-bit samples (silence).
+
+        >>> FfmpegMeter._cut(1.0, 2.5)
+        'atrim=start=1:end=2.5,asetpts=PTS-STARTPTS'
+        """
+        text = self._run(path, ["-vn", "-af", f"{self._cut(start, end)},volumedetect"], "volume of a stretch").stderr
+        found = re.search(r"mean_volume: (-?[0-9.]+) dB", text)
+        return None if not found or float(found.group(1)) <= SILENT_FLOOR_DB else float(found.group(1))
+
+    def _levels_from(self, text: str) -> Levels:
         summary = text[text.rfind("Summary:"):] if "Summary:" in text else ""
         return Levels(self._number(summary, r"I: +(-?[0-9.]+) LUFS"), self._number(summary, r"LRA: +(-?[0-9.]+) LU"), self._number(summary, r"Peak: +(-?[0-9.]+) dBFS"))
 

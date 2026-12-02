@@ -27,11 +27,11 @@ Lấy từ đặc tả; mỗi dòng nói thiết kế đáp ứng bằng cách n
 
 ## 2. Ràng buộc
 - Mặc định chạy được với chỉ Pillow và ffmpeg trên mọi môi trường (Windows và Linux, CI headless). Theo D-116 (2026-11-15, EPIC-014), cho phép sử dụng các thư viện tăng tốc tùy chọn (OpenCV `cv2`, `numpy`) và bộ mã hóa phần cứng GPU (`h264_nvenc`, `h264_amf`, `h264_qsv`) kèm bộ nhớ dùng chung IPC (`multiprocessing.shared_memory`), với yêu cầu bắt buộc phải có đường lùi tự động (CPU fallback) về `Pillow` và `libx264` khi môi trường không hỗ trợ. Theo [D-171](../../../Docs/Decisions/D-171_pro009-remotion-supplementary-motion-engine.md) ([PRO-009](../../../Tasks/proposal/PRO-009.md), 2026-11-28), các cảnh khai mục `motions` được kết xuất thành chuỗi PNG không suy hao qua cổng `MotionRenderer` (`RemotionMotionRenderer` gọi Node.js/Remotion cục bộ ngoại tuyến) và ghép qua `FX-17`; các dự án không khai `motions` không cần Node.js. Theo [D-177](../../../Docs/Decisions/D-177_vidkit-artifact-cutout-design.md), lệnh `video-cutout` dùng nhóm gói tùy chọn `[matting]` (`rembg`, `onnxruntime`, `pymatting`, `numpy`) sau cổng của `assets`; không cài `rembg` và `pymatting` thì mọi lệnh khác vẫn chạy (`numpy` còn được `FX` tiêu đề nhập trực tiếp, có từ trước `D-177`).
-- Mọi tệp trong repo dưới 50 MiB (D-028); bản dựng `.mp4` không nằm trong Git (D-056).
+- Mọi tệp trong repo dưới 50 MiB (D-028); bản dựng `.mkv` (và `.mp4` cũ) không nằm trong Git (D-056).
 - Bản đồ theo D-022; dòng nguồn trên mọi ảnh theo CH-9 mục 7.
 
 ## 3. Bối cảnh
-Người dùng là trợ lý dựng video theo yêu cầu của owner; owner xem file và đăng bài. Vào: kịch bản (`S2_*.md`), giọng, ảnh, tiếng động, hồ sơ ngách. Ra: tệp `.mp4` (không vào Git), manifest, tờ ghép từng giây, báo cáo kiểm. Công cụ ngoài mà bộ công cụ gọi là `ffmpeg`/`ffprobe` (âm thanh, mã hóa, cắt `.mp4`), cùng tùy chọn `node`/Remotion nội bộ (`tools/vidkit/remotion/`, `VK-91`, `VK-92`) khi cảnh khai mục `motions`.
+Người dùng là trợ lý dựng video theo yêu cầu của owner; owner xem file và đăng bài. Vào: kịch bản (`S2_*.md`), giọng, ảnh, tiếng động, hồ sơ ngách. Ra: tệp `.mkv` kèm track phụ đề (không vào Git), manifest, tờ ghép từng giây, báo cáo kiểm. Công cụ ngoài mà bộ công cụ gọi là `ffmpeg`/`ffprobe` (âm thanh, mã hóa, cắt tệp video), cùng tùy chọn `node`/Remotion nội bộ (`tools/vidkit/remotion/`, `VK-91`, `VK-92`) khi cảnh khai mục `motions`.
 
 ## 4. Khối xây dựng
 

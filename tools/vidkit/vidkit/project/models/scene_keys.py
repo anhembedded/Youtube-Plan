@@ -36,6 +36,7 @@ TOP_KEYS: tuple[KeySpec, ...] = (
     KeySpec("voice_mean_db", "number", "Mức âm lượng trung bình của giọng đọc (dB).", converted=True),
     KeySpec("music_below_db", "number", "Số dB nhạc nền nằm dưới giọng đọc.", converted=True),
     KeySpec("source_size", "integer", "Cỡ chữ mặc định của dòng nguồn.", converted=True),
+    KeySpec("subjects", "object", "Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này."),
     KeySpec("picture_tones", "object", "Chỉnh tông/cắt/che mặc định theo mã ảnh `VA-nn`."),
     KeySpec("comment", "any", "Ghi chú tự do cho người đọc, bộ kiểm bỏ qua."),
     KeySpec("schema", "integer", "Phiên bản giản đồ `scenes.json` (bí danh của `version`).", converted=True),

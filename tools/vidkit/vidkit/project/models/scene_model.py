@@ -332,6 +332,8 @@ class SceneSpec:
     music: tuple[SceneMusicSpec, ...] = ()
     source_y: float | None = None
     source_column: str | tuple[float, float] | None = None
+    # (absolute file, JSON Pointer of the scene, whether its layers can be pointed at: false when `$lang` picks the whole scene or its `layers`); not part of equality, so a split and an unsplit scene file read as equal
+    origin: tuple[str, str, bool] | None = field(default=None, compare=False)
 
 
 @dataclass(frozen=True)
@@ -352,3 +354,4 @@ class SceneFileSpec:
     source_size: int | None = None
     picture_tones: dict[str, dict] = field(default_factory=dict)
     motions: dict[str, dict] = field(default_factory=dict)
+    subjects: dict[str, tuple[tuple[float, float, float, float], ...]] = field(default_factory=dict)

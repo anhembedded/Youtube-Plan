@@ -1,5 +1,6 @@
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 
@@ -61,3 +62,17 @@ class TestRender(unittest.TestCase):
         self.assertIn("frames/s", text)
         self.assertNotIn("30/30 frames", text)               # the last frame is reported once, in the summary line
         self.assertRegex(text, r"30 frames in [\d.]+ s, \d+ ms per frame")
+
+    def test_progress_lines_give_the_time_left_once_part_of_the_frames_are_drawn(self):
+        """VK-112, D-195: before `ETA_AFTER` of the frames no time left is given; from then on each progress line gives the seconds left at the measured rate
+        (the fake stopwatch is read once per progress line, 0.5 s each: 5 frames per 0.5 s is 10 frames/s, so 10 frames left at frame 20 is about 1 s)."""
+        from vidkit.render.impl import frame_scene_renderer as module
+        ctx = make_ctx()
+        with mock.patch.object(module, "ETA_AFTER", 0.5):
+            FrameSceneRenderer(FakeStopwatch(0.5), report_every=5).render(self._scene(), ctx, RecordingEncoder(), None, self.out)
+        lines = [m for m in ctx.reporter.infos if "/30 frames" in m]
+        self.assertTrue(lines)
+        for line in lines:
+            done = int(line.split(": ")[1].split("/")[0])
+            self.assertEqual("s left" in line, done >= 15, line)
+        self.assertTrue(any(line.endswith("about 1 s left") for line in lines if "20/30" in line), lines)

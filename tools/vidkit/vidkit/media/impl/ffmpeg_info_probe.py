@@ -6,7 +6,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from vidkit.core import MediaFacts
+from vidkit.core import MediaFacts, SubtitleStreamFacts
 from vidkit.qa import MediaProbe
 
 from ..models.errors import MediaError, ToolNotFound
@@ -38,7 +38,23 @@ class FfmpegInfoProbe(MediaProbe):
         if not size or not fps:
             raise MediaError("ffmpeg gave no frame size or rate for the video", file=file, fix="check that the file is a complete video")
         h, m, s = int(dur.group(1)), int(dur.group(2)), float(dur.group(3))
-        return MediaFacts(int(size.group(1)), int(size.group(2)), float(fps.group(1)), h * 3600 + m * 60 + s, len(video), len(audio))
+        container = re.search(r"Input #0, ([^ ]+), from", text)
+        picture = FfmpegInfoProbe._stream_seconds(text[video[0].end():])
+        seconds = h * 3600 + m * 60 + s if picture is None else picture
+        return MediaFacts(int(size.group(1)), int(size.group(2)), float(fps.group(1)), seconds, len(video), len(audio),
+                          container.group(1) if container else "", FfmpegInfoProbe._subtitles(text))
+
+    @staticmethod
+    def _stream_seconds(after: str) -> float | None:
+        """The `DURATION` metadata between a stream's line and the next stream's line, in seconds; `None` when it has none."""
+        block = after.split("Stream #")[0]
+        tag = re.search(r"DURATION *: *(\d+):(\d+):(\d+(?:\.\d+)?)", block)
+        return None if tag is None else int(tag.group(1)) * 3600 + int(tag.group(2)) * 60 + float(tag.group(3))
+
+    @staticmethod
+    def _subtitles(text: str) -> tuple[SubtitleStreamFacts, ...]:
+        found = re.finditer(r"Stream #\d+:\d+(?:\[[^\]]*\])?(?:\((\w+)\))?: Subtitle: (\w+)([^\n]*)", text)
+        return tuple(SubtitleStreamFacts(m.group(2), m.group(1) or "", "(default)" in m.group(3), "(forced)" in m.group(3)) for m in found)
 
     def facts(self, path: Path) -> MediaFacts:
         exe = shutil.which(self.executable)

@@ -3987,6 +3987,48 @@
                             ],
                             "description": "Quốc gia gắn trên thẻ nguồn."
                           },
+                          "edge": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "default": 0.3,
+                            "description": "Thời gian mờ vào/ra (giây; `0` để giữ nguyên suốt cảnh)."
+                          },
+                          "panel": {
+                            "anyOf": [
+                              {
+                                "type": "boolean"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "default": true,
+                            "description": "Vẽ hộp nền thẻ (`false`: chỉ vẽ dòng chữ gọn có viền)."
+                          },
                           "size": {
                             "anyOf": [
                               {
@@ -6558,6 +6600,26 @@
         }
       ],
       "description": "Cỡ chữ mặc định của dòng nguồn."
+    },
+    "subjects": {
+      "anyOf": [
+        {
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "$lang": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "$lang"
+          ],
+          "type": "object"
+        }
+      ],
+      "description": "Vùng hình chính theo mã ảnh `VA-nn`: danh sách hộp `[x0, y0, x1, y1]` điểm ảnh của ảnh (sau khi cắt bằng `picture_tones`); `LINT-SUBJECT` báo chữ đè lên vùng này."
     },
     "tail": {
       "anyOf": [

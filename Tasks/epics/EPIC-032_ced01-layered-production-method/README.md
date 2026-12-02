@@ -1,6 +1,6 @@
 # EPIC-032 — Phương pháp sản xuất CED-01 nhiều layer được kiểm định bằng pilot
 
-- **Status:** 🟡 Phase 1 in progress — OPT-B đã duyệt (D-182); A/B Done, Q-040 đã duyệt D-183; C/D đang thiết kế.
+- **Status:** ✅ Done (2026-11-29, `10/10` · `CONDITIONAL PASS`). [TASK-019](../../backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) theo dõi phần kiểm định và quyết định khóa chuẩn.
 - **Origin:** [PRO-012](../../proposal/PRO-012.md), kế hoạch theo yêu cầu Owner ngày 2026-11-29 (SRC-523).
 - **North star:** [CED-01](../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/CED-01_Cinematic-Editorial-2D.md) và charter đề xuất [PRO-012 §2](../../proposal/PRO-012.md).
 - **Phases:** Charter: written — PRO-012 Accepted theo D-182 · Discover: đề xuất audit nội bộ ở A, không nghiên cứu chọn ngách/engine mới · De-risk: scene 10–15 giây rồi đoạn 60–90 giây ở F–J, chưa thực hiện · Decisions: kế thừa D-175/D-181; thay đổi định nghĩa/acceptance được B trình Owner trước khi áp dụng.
@@ -36,14 +36,14 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-032A](completed/EPIC-032A_audit-existing-system.md) | Audit cơ sở đã có và phần thiếu có bằng chứng (`Research` · Reasoning: `High` · Size: `M`) | None | 🟡 | ✅ Done (2026-11-29) |
 | [EPIC-032B](completed/EPIC-032B_visual-integrity-and-profile-design.md) | Thiết kế phân loại minh họa và ràng buộc profile nhất quán (`Design` · Reasoning: `High` · Size: `M`) | A | 🔴 | ✅ Done (2026-11-29) |
-| [EPIC-032C](incomplete/EPIC-032C_asset-method-and-playbook-design.md) | Phương pháp làm asset và playbook có thao tác, QA và fallback (`Design` · Reasoning: `High` · Size: `L`) | A, B | 🟡 | 🟡 In progress (`Ready`) |
-| [EPIC-032D](incomplete/EPIC-032D_asset-scene-contract-design.md) | Contract từ shot và layer plan đến cấu hình dựng hiện có (`Design` · Reasoning: `High` · Size: `M`) | B, C | 🔴 | 🟡 In progress (`Ready`) |
-| [EPIC-032E](incomplete/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh (`Execution` · Reasoning: `Medium` · Size: `M`) | D | 🔴 | 🔵 Planned (`Draft`) |
-| [EPIC-032F](incomplete/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh (`Execution` · Reasoning: `High` · Size: `M`) | B, C, D, E | 🔴 | 🔵 Planned (`Draft`) |
-| [EPIC-032G](incomplete/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm (`Review` · Reasoning: `High` · Size: `S`) | F | 🟡 | 🔵 Planned (`Draft`) |
-| [EPIC-032H](incomplete/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử (`Execution` · Reasoning: `Medium` · Size: `L`) | B, C, D, G | 🔴 | 🔵 Planned (`Draft`) |
-| [EPIC-032I](incomplete/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây (`Execution` · Reasoning: `High` · Size: `L`) | G, H; prerequisites TASK-019 | 🔴 | 🔵 Planned (`Draft`) |
-| [EPIC-032J](incomplete/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ (`Review` · Reasoning: `High` · Size: `M`) | I | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-032C](completed/EPIC-032C_asset-method-and-playbook-design.md) | Phương pháp làm asset và playbook có thao tác, QA và fallback (`Design` · Reasoning: `High` · Size: `L`) | A, B | 🟡 | ✅ Done (2026-11-29) |
+| [EPIC-032D](completed/EPIC-032D_asset-scene-contract-design.md) | Contract từ shot và layer plan đến cấu hình dựng hiện có (`Design` · Reasoning: `High` · Size: `M`) | B, C | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032E](completed/EPIC-032E_implement-required-capabilities.md) | Khả năng tối thiểu cho scene thử được xác minh (`Execution` · Reasoning: `Medium` · Size: `M`) | D | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032F](completed/EPIC-032F_produce-one-layered-scene.md) | Một cảnh CED-01 nhiều layer 10–15 giây có âm thanh (`Execution` · Reasoning: `High` · Size: `M`) | B, C, D, E | 🔴 | ✅ Done (2026-11-29) |
+| [EPIC-032G](completed/EPIC-032G_review-scene-and-cost.md) | Scene thử có review độc lập và verdict về cách làm (`Review` · Reasoning: `High` · Size: `S`) | F | 🟡 | ✅ Done (2026-11-29 · PASS) |
+| [EPIC-032H](completed/EPIC-032H_integrate-workflows-and-guidance.md) | Workflow và hướng dẫn thực thi dùng cùng phương pháp đã thử (`Execution` · Reasoning: `Medium` · Size: `L`) | B, C, D, G | 🔴 | ✅ Done (2026-11-29 · PASS) |
+| [EPIC-032I](completed/EPIC-032I_pilot-through-task019.md) | TASK-019 có mẫu chuẩn và moving preview 60–90 giây (`Execution` · Reasoning: `High` · Size: `L`) | G, H; prerequisites TASK-019 | 🔴 | ✅ Done (2026-11-29 · `68s` + `4/5`, `S03` `429`) |
+| [EPIC-032J](completed/EPIC-032J_review-production-readiness.md) | Verdict readiness có bằng chứng và giới hạn rõ (`Review` · Reasoning: `High` · Size: `M`) | I | 🟡 | ✅ Done (2026-11-29 · `CONDITIONAL PASS`) |
 
 B–D xử lý các rủi ro quyết định trước E–I; chưa mở nhiều nhánh sản xuất song song. Research/Design được phép đề xuất lựa chọn; Execution chỉ Ready sau khi giải pháp, symbol nguồn và phép kiểm đã khóa.
 
@@ -82,8 +82,10 @@ Toàn tập, rollout, engine mới, paid plan mới, publish và sửa việc d�
 - Máy này python3 là alias Microsoft Store không chạy được; dùng python cho cùng các script. Chưa commit/push, chưa thực thi bất kỳ task con nào.
 
 ## Notes (newest first)
+- **2026-11-29** — Đã commit/push kế hoạch `03e87499`, tiếp tục bằng chứng `db10ce46` trên main; worktree cập nhật và có sample VP-025_vi 12 giây (`cd838257`), review độc lập `57d39cea`. Hai plane native có bằng chứng; F/G chưa nghiệm thu, còn resolution/disclosure/motion/audio.
+
 - **2026-11-29** — D-182 duyệt OPT-B; A audit và B thiết kế đã review độc lập Pass. Nguồn SRC-524, Q-040 chờ chọn T8/profile/fps trước áp dụng.
 
 - **2026-11-29** — Soạn kế hoạch để Owner xem trước; 10 child Draft, chưa có execution, generation hoặc render; PRO-012/Q-039 còn pending.
 
-**Next:** Rà và review độc lập thiết kế C/D; sau đó khóa contract E/F theo phụ thuộc. Sau verdict pilot: lập kế hoạch toàn tập, chưa chia task thực thi ở epic này.
+**Next:** Tiếp tục [TASK-019](../../backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) theo các điều kiện trong [kết luận EPIC-032J](completed/EPIC-032J_review-production-readiness.md#7-kiểm-lại-sau-khi-bổ-sung-s03-2026-11-29). Owner quyết định khóa CED-01 v1.0. Sau khi đạt điều kiện HG-2, lập kế hoạch sản xuất toàn tập.

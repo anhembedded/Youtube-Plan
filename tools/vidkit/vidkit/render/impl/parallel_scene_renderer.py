@@ -1,6 +1,7 @@
 """Rendering frames on several processes at once (VK-32): possible because a frame is a pure function of its time (VK-01)."""
 from __future__ import annotations
 
+import multiprocessing
 import pickle
 from collections import deque
 from collections.abc import Iterator
@@ -42,7 +43,8 @@ class ParallelSceneRenderer(FrameSceneRenderer):
     """Same frames as `FrameSceneRenderer`, produced by `workers` processes in chunks of `chunk` frames and handed on in order. At most `2 x workers`
     chunks are in flight, so memory stays bounded however long the video is.
 
-    The scene and the context must be picklable (a closure or a lambda inside a layer is not): that is reported as a `RenderError`.
+    The scene and the context must be picklable (a closure or a lambda inside a layer is not): that is reported as a `RenderError`. The workers start with `spawn`, never `fork`: a process that has
+    used threads (OpenCV, a thread pool) and then forks can leave its children stuck for ever (TASK-024; the test suite and a build hung on Linux with OpenCV installed).
 
     >>> from vidkit.render import MonotonicStopwatch
     >>> ParallelSceneRenderer(MonotonicStopwatch(), workers=2).frame.__name__
@@ -92,7 +94,7 @@ class ParallelSceneRenderer(FrameSceneRenderer):
         reporter = getattr(ctx, "reporter", None)
         with self._sharer.sharing(reporter):
             self._sendable(scene, ctx)
-            with ProcessPoolExecutor(self._workers, initializer=_start, initargs=(scene, ctx)) as pool:
+            with ProcessPoolExecutor(self._workers, mp_context=multiprocessing.get_context("spawn"), initializer=_start, initargs=(scene, ctx)) as pool:
                 try:
                     for first in range(0, total, self._chunk):
                         count = min(self._chunk, total - first)

@@ -58,12 +58,12 @@
 
 ---
 
-## 3. Rà soát Bản quyền (5 Trạng thái), Vai trò Thị giác (`T1–T7`) & Độ phủ Định dạng (`RULE-02-VISUAL-CLASSES`)
+## 3. Rà soát Bản quyền (5 Trạng thái), Vai trò Thị giác (`T1–T8`) & Độ phủ Định dạng (`RULE-02-VISUAL-CLASSES`)
 
 <!-- REQUIRED: VISUAL_RIGHTS_TABLE -->
-<!-- CLASSIFICATION: T1-ARCHIVE, T2-ILLUSTRATIVE, T3-RESTORED, T4-EXPLANATORY, T5-RECONSTRUCTION, T6-CONTEMPORARY, T7-AI-SYNTH-PROHIBITED -->
+<!-- CLASSIFICATION: T1-ARCHIVE, T2-ILLUSTRATIVE, T3-RESTORED, T4-EXPLANATORY, T5-RECONSTRUCTION, T6-CONTEMPORARY, T7-AI-SYNTH-PROHIBITED, T8-ILLUSTRATIVE-RECONSTRUCTION -->
 
-| Mã `VA-nn` | Tên tư liệu / Hình ảnh / Bản đồ / Mô hình | Lớp (`T1–T6`) | Vai trò bằng chứng · Biến đổi · Giới hạn hiển thị (`Role · Transform · Limitation`) | Nguồn & Giấy phép | Trạng thái Quyền (`CLEARED` / `WITH CONDITIONS` / `UNVERIFIED` / `PERMISSION REQ` / `BLOCKED`) | Độ sẵn sàng Kỹ thuật (`Effective Crop Res · 9:16/16:9 Fit · Clean In/Out`) |
+| Mã `VA-nn` | Tên tư liệu / Hình ảnh / Bản đồ / Mô hình | Lớp (`T1–T6`, hoặc `T8` nếu track cho phép) | Vai trò bằng chứng · Biến đổi · Giới hạn hiển thị (`Role · Transform · Limitation`) | Nguồn & Giấy phép | Trạng thái Quyền (`CLEARED` / `WITH CONDITIONS` / `UNVERIFIED` / `PERMISSION REQ` / `BLOCKED`) | Độ sẵn sàng Kỹ thuật (`Effective Crop Res · 9:16/16:9 Fit · Clean In/Out`) |
 | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
 | `VA-01` | [Ảnh / Hiện vật / Tài liệu gốc] | `[T1-ARCHIVE]` | `Direct Proof` · `Raw/Crop` · [hiển thị rõ X; không chứng minh Y] | [Nguồn · PD / CC0] | `🟢 CLEARED` | `[2400×3200px · crop 9:16 vẫn >= 1080px · & 16:9]` |
 | `VA-02` | [Ảnh mở cần ghi công / điều kiện] | `[T2-ILLUSTRATIVE]` | `Contextual/Comparative` · `Raw` · [cùng thời kỳ; chú thích bối cảnh] | [Nguồn · `CC BY 4.0`] | `🟢 CLEARED WITH CONDITIONS` *(ghi công tác giả/giấy phép)* | `[3000×2000px · khung 16:9 hoặc contain 9:16]` |
@@ -83,7 +83,7 @@
 - [ ] `[QG2-CRIT-2]` (`[RULE-02-UNCERTAINTY]`, `[RULE-02-MULTI-SOURCE-BALANCE]`): Primary-source bias/context critiqued, source conflicts calibrated (`[RED-01]`), and **Source Independence** verified per niche Layer 0 rules (shared lineages not double-counted; uncontested single-catalog facts distinguished from multi-source claims).
 - [ ] `[QG2-CRIT-3]` (`[RULE-02-LOCAL-STORE]`): Every key source tracks `Archive Status` (`LOCAL STORED` / `PERMALINK LOCKED` / `VERIFIED FOR CLAIM`) in `Evidence/`, with zero unverified/HTTP-blocked leads misrepresented as verified local records.
 - [ ] `[QG2-CRIT-4]` (`[RULE-02-STORYTELLING-FUEL]`): Spoken Attribution tags prioritize clarity & accuracy (`<= 5 words` preferred where clear) on `I-n`; Sub-table 2.1 extracts niche-priority Storytelling Fuel per niche `02_EVIDENCE_RULES.md` (quotes strictly optional / `N/A` allowed; `Speaker Stance & Context` preserved on every quote used).
-- [ ] `[QG2-CRIT-5]` (`[RULE-02-RIGHTS-GATE]`, `[RULE-02-VISUAL-CLASSES]`): Visual Table maps `T1`–`T6` (`0` `T7`), assigns exact 5-state rights status (`CLEARED` .. `BLOCKED`) keeping research leads separate from cleared assets, records **Evidence Role & Transformation** + effective crop resolution, and verifies **Visual Storytelling Coverage** (supporting `T4/T5` primary visual language when appropriate).
+- [ ] `[QG2-CRIT-5]` (`[RULE-02-RIGHTS-GATE]`, `[RULE-02-VISUAL-CLASSES]`): Visual Table maps `T1`–`T6` (plus `T8-ILLUSTRATIVE-RECONSTRUCTION` only on authorized illustration tracks; `0` `T7`), assigns exact 5-state rights status (`CLEARED` .. `BLOCKED`) keeping research leads separate from cleared assets, records **Evidence Role & Transformation** + effective crop resolution, and verifies **Visual Storytelling Coverage** (supporting `T4/T5` primary visual language when appropriate).
 - [ ] `[QG2-CRIT-6]` (`[RULE-02-REVERSE-SYNC]`, `[RULE-02-SEPARATION]`): `PRE-SRC-xx` mapped to `SRC-nn`; `Disconfirmation Criteria` & `PACKAGING-EVIDENCE-COMPATIBLE` checked; `QG-1 CONDITIONAL PASS` status honestly resolved or flagged; bounded Layer 2 facts synced (major `PIVOT`/`REJECT` escalated); zero voice-over prose drafted and Director creative freedom preserved.
 - [ ] `[QG2-CRIT-7]` (`Niche-Specific Handoff Binding`): Additional per-video handoff rules in active niche `02_EVIDENCE_RULES.md` verified (or `N/A — Standard Niche Archive`).
 

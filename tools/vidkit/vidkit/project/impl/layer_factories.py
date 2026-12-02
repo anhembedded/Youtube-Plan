@@ -18,7 +18,7 @@ from .caption_factories import DatelineFactory, EndCardFactory, MiniMapFactory, 
 from .entry_source_lines import paired_sources
 from .gap_factories import CellGridFactory, EditorialTitleFactory, NightGradeFactory, SonarRingsFactory, options_of
 from .plate_options import map_style_named, plate_options
-from .factory_helpers import box_of, highlight_mark, lookup, need, span_of, two_of
+from .factory_helpers import box_of, highlight_mark, lookup, need, span_of, subjects_of, two_of
 from .motion_bridge import open_motion_clip
 from .scene_file_reader import parse_layer_spec
 
@@ -37,7 +37,7 @@ class PushFactory(LayerFactory):
         if spec.backdrop is not None:
             picture = dataclasses.replace(picture, backdrop=spec.backdrop)
         return ImageLayer(picture, span_of(spec, scope), scope.source, MicroPush(spec.dz, max_zoom=spec.max_zoom),
-                          scope.sampler, transparent=bool(spec.extra.get("transparent", False)))
+                          scope.sampler, transparent=bool(spec.extra.get("transparent", False)), subjects=subjects_of(scope, spec.picture))
 
 
 class PanFactory(LayerFactory):
@@ -55,7 +55,7 @@ class PanFactory(LayerFactory):
         if spec.backdrop is not None:
             picture = dataclasses.replace(picture, backdrop=spec.backdrop)
         return PanTiltReveal(picture, camera, scope.sampler, scope.source, span_of(spec, scope),
-                             transparent=bool(spec.extra.get("transparent", False)))
+                             transparent=bool(spec.extra.get("transparent", False)), subjects=subjects_of(scope, spec.picture))
 
 
 class SpotlightFactory(LayerFactory):

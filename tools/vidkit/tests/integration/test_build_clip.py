@@ -23,13 +23,13 @@ class TestBuildClip(unittest.TestCase):
         img.save(d / "in.png")
         code = main(["build", "--image", str(d / "in.png"), "--caption", "Short sword", "--source", "The Met", "--out", str(d / "out")])
         self.assertEqual(code, 0)
-        facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(d / "out" / "skeleton.mp4")
+        facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(d / "out" / "skeleton.mkv")
         self.assertEqual((facts.width, facts.height, facts.video_streams, facts.audio_streams), (1080, 1920, 1, 1))
         self.assertAlmostEqual(facts.fps, 30.0, places=2)
         self.assertLessEqual(abs(facts.duration - 2.0), 1 / 30)
         manifest = json.loads((d / "out" / "vidkit-manifest.json").read_text())
         self.assertEqual(manifest["schema"], 1)
-        self.assertEqual(manifest["output"]["file_name"], "skeleton.mp4")
+        self.assertEqual(manifest["output"]["file_name"], "skeleton.mkv")
         self.assertEqual(len(manifest["output"]["sha256_12"]), 12)
 
     def test_real_encoder_failure_is_a_media_error_naming_the_file(self):
@@ -109,6 +109,6 @@ class TestOtherFrameSize(unittest.TestCase):
             code = main(["build", "--image", str(d / "in.png"), "--caption", "A", "--source", "B", "--out", str(d / "o"), "--width", "1280", "--height", "720",
                          "--fps", "24", "--seconds", "1"])
             self.assertEqual(code, 0)
-            facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(d / "o" / "skeleton.mp4")
+            facts = FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()).facts(d / "o" / "skeleton.mkv")
             self.assertEqual((facts.width, facts.height), (1280, 720))
             self.assertAlmostEqual(facts.fps, 24.0, places=2)

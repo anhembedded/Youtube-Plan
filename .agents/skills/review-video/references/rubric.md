@@ -13,9 +13,9 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | TE-4 | Colour tags | primaries, transfer and matrix all `bt709`, range `tv` (SRC-190 recommends BT.709 for SDR). A missing primaries or transfer tag lets a player guess |
 | TE-5 | Audio codec | AAC-LC 48 kHz (SRC-190) |
 | TE-6 | Length | inside the brief's range (PB-4) |
-| TE-7 | A/V length | audio and video within 0.1 s (e.g.) |
+| TE-7 | A/V length | audio and video within 0.1 s (e.g.); Matroska: from the `DURATION` tag of each stream, `INFO` without it |
 | TE-8 | Size | ≤ 50 MiB (D-028) |
-| TE-9 | Fast start | `moov` before `mdat` (SRC-190) |
+| TE-9 | Fast start | `moov` before `mdat` (SRC-190); a Matroska file is `INFO` N/A |
 | TE-10 | C2PA | `grep -c -a c2pa` = 0 (`CH-9`) |
 | TE-11 | No logo, watermark or editor outro | read from the sheets (Editor-Brief §4) |
 | VI-1 | Black frames | none ≥ 0.1 s unless planned (`blackdetect`, SRC-282) |
@@ -23,6 +23,8 @@ Severity (in a project document write "chặn", "cao", "thấp"; the guard reads
 | VI-3 | Flash screening | no more than three opposing luma swings in one second (SRC-280). The probe uses the whole-frame mean, so it screens only: local or red flashes need a real analyser |
 
 ## 2. Audio (AU)
+Read `video-sound` (`.agents/skills/use-vidkit/references/inspection.md`) beside this table: it measures each scene's loudness, voice against music and silences from the project, before the cut exists or beside it; `AU-1` here stays the row of the delivered file.
+
 | ID | Check | Pass |
 | :--- | :--- | :--- |
 | AU-1 | Integrated loudness | −14 LUFS ± 1 (`CH-8`). YouTube publishes no target (SRC-196); the EBU broadcast target is −23 LUFS ± 0.5 LU (SRC-279), which a phone video does not follow |

@@ -7,7 +7,7 @@ from pathlib import Path
 
 from ..models.cue import Cue, SceneSpan
 
-__all__ = ["SceneAligner", "ScriptVoiceReader", "SubtitleReader", "SubtitleWriter"]
+__all__ = ["CueClipper", "SceneAligner", "ScriptVoiceReader", "SubtitleReader", "SubtitleWriter"]
 
 
 class SubtitleReader(ABC):
@@ -22,6 +22,18 @@ class SubtitleReader(ABC):
         """The cues of `path` in order, seconds on the clock of the voice; `AudioError` naming the file when there are none or a time is wrong."""
 
 
+class CueClipper(ABC):
+    """Cuts the cues of a voice to one stretch of the video, ready to be delivered.
+
+    >>> sorted(CueClipper.__abstractmethods__)
+    ['clip']
+    """
+
+    @abstractmethod
+    def clip(self, cues: Sequence[Cue], start: float, length: float) -> list[Cue]:
+        """The cues heard between `start` and `start + length`, in time order, timed from `start`; empty when none is left."""
+
+
 class SubtitleWriter(ABC):
     """Writes cues to a subtitle file.
 
@@ -30,7 +42,7 @@ class SubtitleWriter(ABC):
     """
 
     @abstractmethod
-    def write(self, cues: Sequence[Cue], path: Path) -> Path:
+    def write(self, cues: Sequence[Cue], path: Path, keep_lines: bool = False) -> Path:
         """Write `path` (parent folders made) with the cues numbered from 1 in the order given and return it; `AudioError` when there are no cues or a cue ends before it starts."""
 
 

@@ -60,9 +60,9 @@ class TestFxDemos(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "out"
             clips = suite.build(Path(tmp), sounds(Path(tmp)), out)
-            self.assertEqual([c.name for c in clips][:3], ["FX-01_micro-push.mp4", "FX-02_pan-and-tilt-reveal.mp4", "FX-03_spotlight.mp4"])
+            self.assertEqual([c.name for c in clips][:3], ["FX-01_micro-push.mkv", "FX-02_pan-and-tilt-reveal.mkv", "FX-03_spotlight.mkv"])
             self.assertEqual(len(clips), 15)
-            self.assertEqual(sorted(p.suffix for p in out.iterdir()), [".mp4"] * 15)
+            self.assertEqual(sorted(p.suffix for p in out.iterdir()), [".mkv"] * 15)
         self.assertEqual([s for _, s in mixer.calls][:2], [5.0, 5.0])
         self.assertEqual(mixer.calls[9][1], 6.0)
 

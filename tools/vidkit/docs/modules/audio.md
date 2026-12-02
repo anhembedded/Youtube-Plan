@@ -135,3 +135,7 @@ Mọi lỗi là `AudioError` (con của `VidkitError`) nêu tệp, cảnh, giây
 | :--- | :--- | :--- | :--- |
 | 2026-11-12 | Agent mới, cùng loại mô hình, ngữ cảnh riêng; 18 đột biến | 1 chặn, 9 cần sửa, 7 nhỏ; đã sửa chặn và cần sửa (xem EPIC-009S, Notes): `no.` viết thường, đầu ra trùng đầu vào, độ dài tệp từ phần đầu, tệp im lặng, nhiều test yếu | Một lượt, cùng loại mô hình |
 | 2026-11-13 | Agent mới, cùng loại mô hình, ngữ cảnh riêng (D-082); nhóm V, W của mốc 5; 12 đột biến (6 bị bắt, 6 không) | Không chặn; 1 cần sửa: cue 0 giây khi hai ranh giới cùng dời tới một khoảng nghỉ (VK-61, tái hiện 35% ca ngẫu nhiên); 1 nhỏ: test chia theo phần giọng yếu | Đã sửa: các cạnh cách nhau ít nhất 0,2 giây, test hồi quy, test kiểm thời điểm cụ thể; phụ đề video 06 không đổi; xem EPIC-009W, Notes |
+
+## 12. Cue giao (VK-103)
+
+`CueClipper` / `DeliveryCueClipper`: sắp theo giờ, bỏ cue ngoài đoạn, kẹp và dời về 0, bỏ cue dài 0 ms, giữ ngắt dòng, từ chối mã đánh dấu mà `ffmpeg` sẽ đổi. `SrtWriter.write(..., keep_lines=True)` ghi SRT giao; `video-subtitles` ghi như cũ.

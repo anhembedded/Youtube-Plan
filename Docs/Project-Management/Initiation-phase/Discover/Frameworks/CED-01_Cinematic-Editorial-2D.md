@@ -4,9 +4,9 @@
 | :--- | :--- |
 | Phiên bản | `1.0` *(proposed — Art direction baseline)* |
 | Trạng thái | **Chính thức làm chuẩn đề xuất cho mọi định dạng minh họa toàn dự án** (`AMN-13 VI` và các ngách minh họa về sau; riêng kênh tiếng Anh `AMN-13 EN` giữ nguyên thuần tư liệu gốc theo [D-153](../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md)); chờ kiểm định qua Pilot §14 trước khi khóa bản chính thức |
-| Quyết định cơ sở | [D-181](../../../../Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md), [D-175](../../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md), [D-153](../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md), [D-147](../../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md), [D-108](../../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md) |
+| Quyết định cơ sở | [D-181](../../../../Decisions/D-181_ced01-cinematic-editorial-2d-and-pilot-target.md), [D-182](../../../../Decisions/D-182_ced01-production-method-epic-scope.md), [D-183](../../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md), [D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md), [D-175](../../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md), [D-153](../../../../Decisions/D-153_amn13-separate-vietnamese-comic-channel.md), [D-147](../../../../Decisions/D-147_amn13-paracel-spratly-allowed-on-maps.md), [D-108](../../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md) |
 | Nguồn gốc & Mục đích | Triết lý đồ họa & hoạt hình biên tập do Owner chốt ngày `2026-11-29` ([SRC-521](../../../../README.md#7-source-register)) · Dùng cho lịch sử tài liệu, lịch sử quân sự, địa chính trị, lịch sử công nghệ, video luận giải triết học và chiến lược |
-| Tập kiểm định (Pilot §14) | *Who Controlled the Village?* ([`who-controlled-the-village/long/en/05_SCRIPT.md`](../../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/en/05_SCRIPT.md) $\rightarrow$ `1920×1080 @ 24 fps`), nối tiếp từ Tầng 5 (`05_SCRIPT`) khi Owner cung cấp pipeline visual Tầng 5 $\rightarrow$ Tầng 6 ([TASK-019](../../../../../Tasks/backlog/TASK-019_ced01-pilot-who-controlled-the-village.md)) |
+| Tập kiểm định (Pilot §14) | *Who Controlled the Village?* ([`who-controlled-the-village/long/vi/05_SCRIPT.md`](../../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/05_SCRIPT.md) $\rightarrow$ `1920×1080 @ 24 fps`), tuyến `Channel-vi` nối tiếp từ Tầng 5 (`05_SCRIPT`) qua `EPIC-032` & [TASK-019](../../../../../Tasks/backlog/TASK-019_ced01-pilot-who-controlled-the-village.md) |
 
 ---
 
@@ -254,7 +254,7 @@ No glossy CGI, photorealistic skin, plastic 3D, exaggerated anime or chibi propo
 ## 14. Pilot Acceptance
 
 Before locking `CED-01 v1.0` as an approved production standard:
-1. Build **5 baseline shot deliverables** on the chosen Pilot (**`who-controlled-the-village`**, `16:9`, `1920×1080 @ 24 fps`, extending from [`05_SCRIPT.md`](../../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/en/05_SCRIPT.md) once the Owner's Layer 5 $\rightarrow$ Layer 6 visual pipeline is provided):
+1. Build **5 baseline shot deliverables** on the chosen Pilot (**`who-controlled-the-village`**, `Channel-vi`, `16:9`, `1920×1080 @ 24 fps`, extending from [`05_SCRIPT.md`](../../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/05_SCRIPT.md)):
    - 1 × `S01` Establishing shot
    - 1 × `S03` Human close-up
    - 1 × Clean plate + `OBJ` cutout composite (`L1`/`L2`)
@@ -262,3 +262,12 @@ Before locking `CED-01 v1.0` as an approved production standard:
    - 1 × `S05`/`S06` Evidence / verified geographic map screen (`D-108`, `D-147`)
 2. Render **`5–10 s` motion tests** from at least **2 asset-driven shots**.
 3. Verify mobile legibility (`Barlow Condensed` / `IBM Plex` Vietnamese diacritics), historical accuracy against `02_SOURCE_DOSSIER.md`, real RGBA alpha quality, layer registration, texture stability, source fidelity, and cross-shot continuity.
+
+---
+
+## 15. Official Production Binding (`D-183`, `D-184`)
+
+- **Visual class `T8-ILLUSTRATIVE-RECONSTRUCTION` ([D-183](../../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md)):** Non-evidentiary narrative illustration (`L0–L4` painted/cutout shots). Permitted **only** on `AMN-13 Channel-vi` and illustration-approved niches; **strictly prohibited on `AMN-13 EN`** (which stays archival `T1–T6`). `T7-AI-SYNTH-PROHIBITED` remains banned everywhere.
+- **Fixed compact disclosure ([D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)):** Every `T8` shot uses `FX-19` with `badge: ""`, `edge: 0.0`, `panel: false`, persistent `0.0s -> end`, text `"Minh họa tái hiện"` (no grey panel box, no fade-in/out).
+- **Scoped `24 fps` delivery ([D-183](../../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md)):** Applies **only** when `CED-01` realization profile is explicitly bound in Layer 3/6/8 and `project.json` (`fps: 24`); non-CED legacy tracks keep `30 fps`.
+- **Canonical Asset Playbook & Scene Contract ([D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)):** Layer extraction, archival reference priority (`VA-nn`), `>= 1920×1080` native + overscan rule, `FX-02` dual-camera + `include` contract live in [CED-01_Asset-Production-and-Playbook.md](../Research/CED-01_Asset-Production-and-Playbook.md) (`v0.2`) and [CED-01_Asset-and-Scene-Contract.md](../Research/CED-01_Asset-and-Scene-Contract.md) (`v0.2`).

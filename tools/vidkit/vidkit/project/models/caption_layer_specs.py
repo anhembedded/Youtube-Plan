@@ -19,6 +19,8 @@ class SourceTagLayerSpec(BaseLayerSpec):
     y: float = 0.08
     x: float | None = None
     size: int = 36
+    edge: float = 0.3
+    panel: bool = True
 
 
 @dataclass(frozen=True)

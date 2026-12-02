@@ -27,6 +27,15 @@ Mỗi thuật ngữ có một cách viết (tiếng Anh) và một ngữ nghĩa 
 | **Master frame / Master keyframe** | Khung hình hoàn chỉnh làm chuẩn bố cục, phối cảnh, ánh sáng và nhận diện khi tạo/ghép các lớp; phương pháp triển khai đang được đề xuất và kiểm định trong [PRO-012](../../Tasks/proposal/PRO-012.md). |
 | **Production route / Motion recipe** | Production route là cách có asset cho shot; motion recipe là tổ hợp kỹ thuật camera/layer/FX/sound có thể chỉnh theo ý đồ. Hai khái niệm đang được thiết kế trong [PRO-012](../../Tasks/proposal/PRO-012.md), không phải hai hệ quality gate mới. |
 
+| **Knowledge Engine** | Tổ chức điều người xem cần hiểu, bằng chứng và giới hạn; định nghĩa chuẩn tại WORKFLOW_01 (D-190). |
+| **Entertainment Engine** | Thiết kế niềm vui theo dõi qua khám phá, kỳ vọng, cảm xúc, vẻ đẹp, cá tính hoặc humor phù hợp ngách; không đồng nghĩa quota câu đùa (D-190). |
+| **Narrative Engine** | Động lực làm hành trình tiến triển, kết nối Knowledge Engine và Entertainment Engine; không chỉ là bảng phân loại kiến thức (D-190). |
+| **Edutainment** | Định vị AMN-14 kết hợp giá trị hiểu biết với trải nghiệm thưởng thức, giữ tiêu chuẩn bằng chứng (D-190). |
+
+| **Knowledge Architecture** | Cấu trúc kiến thức nội bộ dùng nghiên cứu/kiểm chứng; không mặc định là trình tự kể (D-192). |
+| **Discovery Architecture** | Thứ tự khán giả quan sát, suy luận, kiểm lời giải và thay đổi nhận thức trong hồ sơ hiện có; không phải engine/tầng/quy trình mới (D-192). |
+| **Guided Discovery** | Hướng kể AMN-14: kỹ sư dẫn người xem cùng kiểm lời giải, mô hình hình thành dần khi có ích; không giả thí nghiệm/phát hiện hoặc ép mọi tập theo một công thức (D-192). |
+
 ## 2. Thuật ngữ YouTube & Kiếm tiền (Monetization)
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
@@ -64,6 +73,17 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 
 | Thuật ngữ | Ý nghĩa trong dự án |
 | :--- | :--- |
+| **Âm thanh theo cảnh (`video-sound`)** | Lệnh trộn âm thanh không dựng hình rồi in một bảng theo cảnh (độ to, đỉnh, mức giọng và nhạc, hiệu hai mức `voice_over_music_db`, khoảng lặng, cue) và khóa JSON `sound`; cảnh báo `SOUND-UNDER` (nhạc quá gần giọng) và `SOUND-SILENCE` (lặng trong lời). Dành cho người không nghe được; `VO-1` vẫn là việc của người (D-191 §3.5, D-186, VK-110). |
+| **Ước lượng thời gian dựng (`estimate`)** | Dòng `estimate: about N s` và khóa JSON `estimate` `{seconds, method, parts}` mà `video-build` và `video-make` cho trước khi dựng. `history`: lấy từ sổ `run-times.jsonl` của lần dựng gần nhất cùng mức chất lượng, bộ mã hóa và cỡ khung; chưa có lịch sử thì không ước (`none`), lệnh dựng in thời gian còn lại sau 5% số khung. `--estimate-only` chỉ ước lượng, không ghi tệp (D-191 §3.7, D-195, VK-112). |
+| **Kiểm môi trường (`video-doctor`)** | Lệnh in một hàng `ENV-n` cho mỗi thứ vidkit cần trên máy này (Python, Pillow và `raqm`, ffmpeg, Node.js và Remotion, bộ mã hóa, phông của gói); `FLAG` là thiếu thứ bắt buộc kèm cách sửa, `INFO` là thiếu thứ tùy chọn (OpenCV; Node.js và `node_modules` của Remotion vì chỉ dự án có `motions` cần, D-193); thoát 1 khi có `FLAG`. `video-check` thêm `CHECK-MOTION-DEPS` khi dự án có `motions` mà Remotion chưa sẵn (D-191 §3.6, VK-111). |
+| **So trước sau (`video-frame --compare`)** | Vẽ cùng các giây từ tệp cảnh cũ và từ tệp của dự án, ghi tờ hai cột `cũ \| mới` và số đo khác nhau `mean`, `changed` của từng khung; chỉ đọc hai tệp cảnh, không quyết bản nào tốt hơn (D-191 §3.4, VK-109). |
+| **Hình chính (`subjects`)** | Khóa của tệp cảnh khai vùng chủ thể của mỗi ảnh (`{"VA-01": [[x0, y0, x1, y1]]}`, điểm ảnh của ảnh sau khi cắt); `LINT-SUBJECT` báo chữ đè lên đó (D-191 §3.3, VK-108). |
+| **Vùng an toàn của nền tảng (`lint.safe_area`)** | Dải của khung mà nút và chú thích của ứng dụng nền tảng che; do gói ngách khai, không có mặc định; khác lề `safe_left`, `safe_right` của `Theme` (chỗ công cụ đặt chữ); `LINT-SAFE-AREA` (D-191 §3.3, VK-108). |
+| **Tương phản chữ (`LINT-CONTRAST`)** | Tỉ số WCAG giữa màu chữ và độ sáng nền quanh nét chữ, một thời điểm mỗi lớp chữ thuần nét; ngưỡng `lint.contrast.min` do gói khai (D-191 §3.3, VK-108). |
+| **Ký tự thiếu (`LINT-GLYPH`)** | Ký tự mà mọi phông của dự án (`FontSource.faces()`) đều không có nên hiện thành ô trống (D-191 §3.3, VK-108). |
+| **Gốc của lớp (`LayerOrigin`)** | Chỗ một lớp được viết trong tệp cảnh: tệp (tính từ thư mục dự án) và JSON Pointer (RFC 6901); dạng chung `"<tệp>#<pointer>"`, ví dụ `scenes/SC-3/scene.json#/layers/2`. `video-frame --info` in nó và phát hiện lint sẽ dùng nó (D-191 §3.2, VK-107). |
+| **Dữ liệu của khung (`FrameInfo`, `LayerInfo`)** | Những gì có trên khung ở một giây, dưới dạng dữ liệu: cảnh, các lớp đang hiện kèm chữ, hộp điểm ảnh, gốc, và phụ đề; khóa `frames` của `video-frame --info` (D-191 §3.2, VK-107). |
+| **Dải khung (`video-frame --from/--scene/--join`)** | Cách chọn nhiều giây trong một lệnh: khoảng và bước, cảnh, hay chỗ nối hai cảnh; `--sheet` ghép chúng thành một tờ có nhãn giây và cảnh, trần `--max-frames` chặn lệnh gõ nhầm (D-191 §3.1, VK-106). |
 | **vidkit** | Bộ công cụ Python dựng video của dự án (Pillow và ffmpeg), khổ và độ dài bất kỳ, dùng được cho mọi ngách; không có giả định cứng của kênh (D-067, D-076). |
 | **Gói ngách** (niche pack) | Một mô-đun riêng gom mọi thứ của một ngách (hồ sơ, hồ sơ mã hóa, bộ quy tắc kiểm định, tình huống mẫu), đăng ký theo tên và cắm vào bộ dựng mà không sửa lõi (D-077). Gói đầu tiên là AMN-8. |
 | **Dự án video** (video project) | Một bản dựng có số `VP-nnn` của một video bằng một ngôn ngữ: thư mục `produce/VP-nnn_<tên>/` trong thư mục của video, có `project.json` (đầu vào, khổ khung, nơi ra) và `README.md` theo dõi tiến độ chuyển cảnh (D-079, D-080). |

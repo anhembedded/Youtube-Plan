@@ -13,7 +13,7 @@ __all__ = ["StandardFxDemoSuite"]
 
 
 class StandardFxDemoSuite(FxDemoSuite):
-    """For each demo: mix the sounds to the scene's length, render the frames and encode them with that audio into `<FX-nn>_<slug>.mp4`.
+    """For each demo: mix the sounds to the scene's length, render the frames and encode them with that audio into `<FX-nn>_<slug>.mkv`.
 
     >>> StandardFxDemoSuite.build.__name__
     'build'
@@ -30,7 +30,7 @@ class StandardFxDemoSuite(FxDemoSuite):
             for demo in self._specs.demos(images, sounds):
                 slug = demo.title.lower().replace(" ", "-")
                 track = self._mixer.mix(demo.cues, demo.scene.composition.seconds, Path(scratch) / f"{demo.fx_id}_{slug}.wav")
-                clip = out / f"{demo.fx_id}_{slug}.mp4"
+                clip = out / f"{demo.fx_id}_{slug}.mkv"
                 self._ctx.reporter.info(f"{demo.fx_id} {demo.title}: {demo.note}")
                 self._renderer.render(demo.scene, self._ctx, self._encoder, track, clip)
                 clips.append(clip)

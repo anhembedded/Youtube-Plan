@@ -17,3 +17,6 @@
 - [ ] Đạt 1.000 người đăng ký.
 - [ ] Đạt 8.000 giờ xem công khai hợp lệ trong 365 ngày từ video dài (`16:9`) — hoặc 20 triệu lượt xem Shorts trong 90 ngày.
 - [ ] Vượt qua vòng thẩm định Chương trình Đối tác YouTube (YPP).
+
+## Bản sắc Discovery-first (D-192, 2026-11-30)
+Chưa có số đo mới về hiệu quả triết lý này. Giữ các số và mục tiêu cũ như lịch sử; khi có dữ liệu, dùng cột/mốc hiện có và phản hồi theo video, không lập KPI joke hay kết luận nhân quả từ một đường retention.

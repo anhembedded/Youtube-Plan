@@ -18,12 +18,15 @@ class JsonReporter(Reporter):
     'ok'
     """
 
+    ENVELOPE_KEYS = frozenset({"vidkit", "command", "status", "exit_code", "error", "findings", "rows", "outputs", "messages"})
+
     def __init__(self) -> None:
         self._messages: list[dict[str, str]] = []
         self._findings: list[dict[str, object]] = []
         self._rows: list[dict[str, str]] = []
         self._outputs: list[dict[str, str]] = []
         self._error: dict[str, object] | None = None
+        self._data: dict[str, object] = {}
 
     def info(self, message: str) -> None:
         """Record an info line and mirror it to stderr."""
@@ -40,12 +43,23 @@ class JsonReporter(Reporter):
         self._messages.append({"level": "error", "text": message})
         print(message, file=sys.stderr, flush=True)
 
-    def record_finding(self, code: str, severity: str, message: str, scene: str | None = None, second: float | None = None, file: str | None = None, fix: str | None = None) -> None:
+    def record_finding(self, code: str, severity: str, message: str, scene: str | None = None, second: float | None = None, file: str | None = None, fix: str | None = None, pointer: str | None = None) -> None:
         """Store one structured lint or check finding."""
-        self._findings.append({"code": code, "severity": severity, "message": message, "scene": scene, "second": second, "file": file, "fix": fix})
+        self._findings.append({"code": code, "severity": severity, "message": message, "scene": scene, "second": second, "file": file, "fix": fix, "pointer": pointer})
+
+    def record_data(self, key: str, value: object) -> None:
+        """Store a result under its own envelope key; a key the envelope already owns is a `ValueError` (D-191 3.2a).
+
+        >>> j = JsonReporter(); j.record_data("frames", []); j.envelope("video-frame", 0)["frames"]
+        []
+        """
+        if key in self.ENVELOPE_KEYS:
+            raise ValueError(f"{key!r} is a key of the envelope itself; give the data another key")
+        self._data[key] = value
 
     def record_row(self, row_id: str, check: str, value: str, verdict: str) -> None:
-        """Store one structured review row."""
+        """Store one structured review row; a row already stored under the same id is replaced (a later step measured it again)."""
+        self._rows = [r for r in self._rows if r["id"] != row_id]
         self._rows.append({"id": row_id, "check": check, "value": value, "verdict": verdict})
 
     def record_output(self, kind: str, path: object) -> None:
@@ -74,6 +88,7 @@ class JsonReporter(Reporter):
             "rows": list(self._rows),
             "outputs": list(self._outputs),
             "messages": list(self._messages),
+            **self._data,
         }
 
     def emit(self, stream: IO[str], command: str, exit_code: int) -> None:

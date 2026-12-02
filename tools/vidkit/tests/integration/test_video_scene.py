@@ -22,7 +22,7 @@ class TestVideoSceneCommand(unittest.TestCase):
         before = manifest.read_bytes() if manifest.exists() else None
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(main(["video-scene", str(VIDEO), "SC-3", "--out", tmp, "--repo", str(ROOT)]), 0)
-            clip = Path(tmp) / f"{project.name}_SC-3.mp4"
+            clip = Path(tmp) / f"{project.name}_SC-3.mkv"
             facts = probe.facts(clip)
             self.assertEqual((facts.width, facts.height, facts.video_streams), (1080, 1920, 1))
             self.assertAlmostEqual(facts.duration, slot.frames / project.fps, delta=0.1)
@@ -34,7 +34,7 @@ class TestVideoSceneCommand(unittest.TestCase):
             self.assertAlmostEqual(rms(part, 0.0, 3.0) / max(window, 1), 1.0, delta=0.05)
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(main(["video-scene", str(VIDEO), "SC-99", "--out", tmp, "--repo", str(ROOT)]), 1)
-            self.assertEqual(list(Path(tmp).glob("*.mp4")), [])
+            self.assertEqual(list(Path(tmp).glob("*.mkv")), [])
         self.assertEqual(manifest.read_bytes() if manifest.exists() else None, before)
 
 

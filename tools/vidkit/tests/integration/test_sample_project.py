@@ -40,16 +40,16 @@ class TestSampleProject(unittest.TestCase):
             self.assertEqual(code, 0, out)
             self.assertNotIn("| FLAG |", out)
             self.assertTrue((root / PROJECT / "build-manifest.json").is_file())
-            self.assertTrue((root / PROJECT / "build" / "hello-object-2026.mp4").is_file())
+            self.assertTrue((root / PROJECT / "build" / "hello-object-2026.mkv").is_file())
             self.assertEqual(run("video-check", project, "--repo", str(root))[0], 0)
             self.assertIn("subtitles are kept", run("video-make", project, "--repo", str(root), "--no-sheets")[1])
             folder, build = root / PROJECT, root / PROJECT / "build"
-            delivery = (folder / "build-manifest.json", build / "hello-object-2026.mp4", build / "hello-object-2026.srt")
+            delivery = (folder / "build-manifest.json", build / "hello-object-2026.mkv", build / "hello-object-2026_CC_youtube.srt")
             before = [path.read_bytes() for path in delivery]
             code, out = run("video-make", project, "--repo", str(root), "--no-sheets", "--quality", "preview")       # VK-94
             self.assertIn("matches its composition", out)
             self.assertIn("10 fps", out)
-            self.assertTrue((build / "hello-object-2026_preview.mp4").is_file())
+            self.assertTrue((build / "hello-object-2026_preview.mkv").is_file())
             self.assertEqual(run("video-scene", project, "SC-1", "--repo", str(root), "--quality", "preview")[0], 0)
-            self.assertTrue((build / "scenes" / "hello-object-2026_SC-1_preview.mp4").is_file())
+            self.assertTrue((build / "scenes" / "hello-object-2026_SC-1_preview.mkv").is_file())
             self.assertEqual([path.read_bytes() for path in delivery], before)

@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from pathlib import Path
+
+from vidkit.core import DeliveryPlan
 from typing import TYPE_CHECKING
 
 from .render_profile import MotionSettings
@@ -46,6 +48,7 @@ class BuildOptions:
     lint_only: bool = False
     draft_scale: float = 1.0
     audio_only: bool = False
+    estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
 
 
@@ -64,6 +67,7 @@ class MakeOptions:
     repo: Path | None = None
     draft_scale: float = 1.0
     audio_only: bool = False
+    estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
 
     def to_build_options(self, lint_only: bool = False) -> BuildOptions:
@@ -78,6 +82,7 @@ class MakeOptions:
             lint_only=lint_only,
             draft_scale=self.draft_scale,
             audio_only=self.audio_only,
+            estimate_only=self.estimate_only,
             motion=self.motion,
         )
 
@@ -91,13 +96,15 @@ class MakeOptions:
             longest_pauses=self.longest_pauses,
         )
 
-    def to_review_options(self, video: Path, out: Path | None = None) -> ReviewOptions:
+    def to_review_options(self, video: Path, out: Path | None = None, plan: DeliveryPlan | None = None, srt: Path | None = None) -> ReviewOptions:
         """Forward applicable options to `ReviewOptions`."""
         return ReviewOptions(
             video=video,
             out=out or Path("review_out"),
             no_sheets=self.no_sheets,
             repo=self.repo,
+            plan=plan,
+            srt=srt,
         )
 
 
@@ -109,15 +116,43 @@ class CheckOptions:
 
 
 @dataclass(frozen=True)
+class SoundOptions:
+    """Options for `video-sound`: the project, an alternative scene file, and the margin (dB) `SOUND-UNDER` allows below the pack's bed limit (`None`: the tool's default)."""
+    folder: Path
+    scenes: Path | None = None
+    repo: Path | None = None
+    under_margin_db: float | None = None
+
+
+@dataclass(frozen=True)
+class DoctorOptions:
+    """Options for `video-doctor`: a project folder (to check the fonts of its niche pack too) and the repository root."""
+    project: Path | None = None
+    repo: Path | None = None
+
+
+@dataclass(frozen=True)
 class FrameOptions:
     """Options for `video-frame`."""
     folder: Path
-    at: tuple[float, ...]
+    at: tuple[float, ...] = ()
     out: Path | None = None
     repo: Path | None = None
     accel: str = "auto"
     motion: MotionSettings = field(default_factory=MotionSettings)
     scenes: Path | None = None
+    start: float | None = None
+    end: float | None = None
+    every: float | None = None
+    count: int | None = None
+    scenes_named: tuple[str, ...] = ()
+    join: str | None = None
+    scale: float = 1.0
+    sheet: bool = False
+    max_frames: int = 60
+    info: bool = False
+    no_image: bool = False
+    compare: Path | None = None
 
 
 @dataclass(frozen=True)
@@ -145,6 +180,8 @@ class ReviewOptions:
     no_sheets: bool = False
     niche: str | None = None
     repo: Path | None = None
+    plan: DeliveryPlan | None = None
+    project: Path | None = None
 
 
 @dataclass(frozen=True)
@@ -285,6 +322,8 @@ class StoryboardOptions:
     out: Path | None = None
     repo: Path | None = None
     motion: MotionSettings = field(default_factory=MotionSettings)
+    only: tuple[str, ...] = ()
+    previews: bool = False
 
 
 @dataclass(frozen=True)
@@ -294,6 +333,7 @@ class SplitOptions:
     dir: str = "scenes"
     force: bool = False
     repo: Path | None = None
+    layout: str = "flat"
 
 
 @dataclass(frozen=True)

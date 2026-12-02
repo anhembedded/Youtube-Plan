@@ -35,7 +35,7 @@ class _FakeRemuxer(MediaRemuxer):
     def __init__(self) -> None:
         self.calls: list[tuple[Path, Path, Path]] = []
 
-    def remux_audio(self, video_in: Path, audio_in: Path, video_out: Path) -> None:
+    def remux_audio(self, video_in: Path, audio_in: Path, video_out: Path, seconds: float, subtitle=None) -> None:
         self.calls.append((video_in, audio_in, video_out))
 
 

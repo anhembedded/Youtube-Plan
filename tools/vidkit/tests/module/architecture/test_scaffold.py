@@ -22,6 +22,13 @@ def runner_levels() -> tuple[str, ...]:
 
 
 class TestScaffold(unittest.TestCase):
+    def test_regression_tests_never_copy_the_build_folder_of_a_project(self):
+        """A test copied the 20 to 40 GB `build/` of VP-022 into Temp on every run and left 80 GB behind when stopped (owner's report, 2026-11-29)."""
+        for path in sorted((ROOT / "tests").rglob("*.py")):
+            for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
+                if isinstance(node, ast.Call) and getattr(node.func, "attr", "") == "copytree":
+                    self.assertIn("ignore", [k.arg for k in node.keywords], f"{path.name}:{node.lineno} copies a folder without `ignore=` (leave out `build`)")
+
     def test_four_levels_in_order_with_fakes_in_one_place(self):
         """VK-45: tests/unit, module, integration and regression exist, the runner runs them in that order, fakes live in tests/fakes."""
         self.assertEqual(runner_levels(), ("unit", "module", "integration", "regression"))
@@ -48,6 +55,48 @@ class TestScaffold(unittest.TestCase):
                             continue
                         if top and top not in STDLIB | ALLOWED_THIRD_PARTY | {"vidkit", "tests"}:
                             self.fail(f"{path.relative_to(ROOT)} imports {name}")
+
+    def test_no_module_level_numpy_or_cv2_import(self):
+        """D-116: numpy and cv2 are optional accelerators and must never be imported at module level in vidkit."""
+        offences = []
+        for path in py_files(PKG):
+            tree = ast.parse(path.read_text(encoding="utf-8"))
+            for stmt in tree.body:
+                for node in _top_level_import_nodes(stmt):
+                    names = [a.name for a in node.names] if isinstance(node, ast.Import) else [node.module or ""]
+                    for name in names:
+                        if name.split(".")[0] in ("numpy", "cv2"):
+                            offences.append(f"{path.relative_to(ROOT)}:{node.lineno} imports {name}")
+        self.assertEqual(offences, [])
+
+
+def _catches_import_error(handler: ast.ExceptHandler) -> bool:
+    if handler.type is None:
+        return True
+    if isinstance(handler.type, ast.Name):
+        return handler.type.id in ("ImportError", "ModuleNotFoundError", "Exception")
+    if isinstance(handler.type, ast.Tuple):
+        return any(isinstance(elt, ast.Name) and elt.id in ("ImportError", "ModuleNotFoundError", "Exception") for elt in handler.type.elts)
+    return False
+
+
+def _top_level_import_nodes(stmt: ast.stmt) -> list[ast.Import | ast.ImportFrom]:
+    """Return unguarded Import/ImportFrom nodes in a module-body statement (skipping try/except ImportError)."""
+    if isinstance(stmt, (ast.Import, ast.ImportFrom)):
+        return [stmt]
+    if isinstance(stmt, ast.If):
+        nodes: list[ast.Import | ast.ImportFrom] = []
+        for child in (*stmt.body, *stmt.orelse):
+            nodes.extend(_top_level_import_nodes(child))
+        return nodes
+    if isinstance(stmt, ast.Try):
+        if any(_catches_import_error(h) for h in stmt.handlers):
+            return []
+        nodes = []
+        for child in (*stmt.body, *stmt.orelse, *stmt.finalbody):
+            nodes.extend(_top_level_import_nodes(child))
+        return nodes
+    return []
 
 
 class TestCrossPlatform(unittest.TestCase):

@@ -3,26 +3,34 @@ from __future__ import annotations
 
 import argparse
 import sys
+from collections.abc import Callable
 from dataclasses import replace
 from pathlib import Path
 
 from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
-from vidkit.audio import MarkdownPauseMarkReader, MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
-from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, VidkitError
-from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
+from vidkit.audio import CueClipper, DeliveryCueClipper, MarkdownPauseMarkReader, MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
+from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, SubtitleTrack, VidkitError
+from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfmpegSubtitleExtractor, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
-    AiDisclosureRule, AspectRatioRule, FootageFitRule, MapContentRule, ProbeFactsChecker, RuleLinter,
-    SourceLineRule, StillnessRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+    AiDisclosureRule, AspectRatioRule, ContrastRule, DeliveryChecker, DeliveryChecks, FootageFitRule, GlyphRule, MapContentRule, ProbeFactsChecker, RuleLinter,
+    SafeAreaRule, SourceLineRule, StillnessRule, SubjectRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 )
 from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
 
 from ..contracts.commands import BuildCommand
+from ..contracts.delivery import DeliveryPolicy
+from ..contracts.delivery_record import DeliveryRecord
 from ..contracts.motion_preparer import MotionPreparer
+from ..contracts.run_estimator import RunEstimator
+from ..contracts.run_history import RunHistory
 from ..models.options import BuildOptions
 from ..models.render_profile import MotionSettings
+from .build_delivery_files import BuildDeliveryFiles
+from .composition_delivery_policy import CompositionDeliveryPolicy
 from .console_reporter import ConsoleReporter
-from .encoder_choice import add_encoder_argument, make_encoder
+from .json_delivery_record import JsonDeliveryRecord
+from .encoder_choice import add_encoder_argument, choose_codec, make_encoder
 from .output_mode import add_json_argument
 from .render_adapters import (
     add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_blender, make_sampler, motion_settings,
@@ -30,11 +38,14 @@ from .render_adapters import (
 )
 from .sequential_motion_preparer import SequentialMotionPreparer
 from .json_niche_pack_loader import JsonNichePackLoader
+from .jsonl_run_history import JsonlRunHistory
 from .json_project_loader import JsonProjectLoader
 from .policy_map_checker import PolicyMapChecker
 from .layer_factories import standard_layer_registry
 from .project_video_builder import ProjectVideoBuilder
 from .repo_root import find_repo_root
+from .runtime import available_cores, workers_for
+from .standard_run_estimator import StandardRunEstimator, size_text
 from .transition_factories import standard_transition_registry
 
 __all__ = ["StandardBuildCommand", "add_build_arguments", "compose_video", "lint_rules", "load_pack", "run_video_build", "script_readers"]
@@ -54,7 +65,8 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--workers", type=int, default=None, help="how many frames to draw at once (default: the processor cores this machine offers)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--lint-only", action="store_true", help="build the scenes and lint them without rendering")
-    parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux onto the existing MP4 without re-rendering video frames")
+    parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux it, with the subtitle track, onto the existing MKV without re-rendering video frames")
+    parser.add_argument("--estimate-only", action="store_true", help="print how long the build would take and stop: no motion is rendered and no file is written")
     add_json_argument(parser)
 
 
@@ -110,16 +122,19 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
                                   WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
                                   PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
                                   PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache, audio_planner=audio_planner)
-    return replace(builder.build(project), motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx))
+    built = builder.build(project)
+    return replace(built, motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx, built.origins, built.motion_texts))
 
 
-def lint_rules(pack, ctx) -> tuple:
-    """The lint rules a niche switched on, each with its limit; the check for layers the lint does not know always runs.
+def lint_rules(pack, ctx, origins=None, motion_texts=()) -> tuple:
+    """The lint rules a niche switched on, each with its limit; the check for layers the lint does not know always runs, and so do `LINT-SUBJECT` (it finds nothing unless the scene file has `subjects`)
+    and `LINT-GLYPH`. `origins` is `BuiltVideo.origins` (where each layer was written, for the `pointer` of a finding) and `motion_texts` the strings of the `motions` (VK-108).
 
     >>> lint_rules.__name__
     'lint_rules'
     """
     lint, rules = pack.lint, []
+    pointers = {key: origin.ref for key, origin in (origins or {}).items()}
     if lint.source_line:
         rules.append(SourceLineRule())
         rules.append(AiDisclosureRule())
@@ -135,6 +150,12 @@ def lint_rules(pack, ctx) -> tuple:
         rules.append(MapContentRule())
     if getattr(lint, "footage_fit", None):
         rules.append(FootageFitRule(lint.footage_fit))
+    rules.append(SubjectRule(ctx, pointers))
+    if getattr(lint, "safe_area", None):
+        rules.append(SafeAreaRule(ctx, lint.safe_area, pointers))
+    if getattr(lint, "contrast", None):
+        rules.append(ContrastRule(ctx, float(lint.contrast["min"]), pointers))
+    rules.append(GlyphRule(ctx, motion_texts, pointers))
     return tuple(rules) + (UnknownLayerRule(),)
 
 
@@ -163,7 +184,17 @@ class StandardBuildCommand(BuildCommand):
         repo_finder=find_repo_root,
         remuxer=None,
         motion_preparer: MotionPreparer | None = None,
+        delivery_policy: DeliveryPolicy | None = None,
+        cue_clipper: CueClipper | None = None,
+        delivery_record: DeliveryRecord | None = None,
+        delivery_checks: DeliveryChecker | None = None,
+        run_estimator: RunEstimator | None = None,
+        history_factory: Callable[[Path], RunHistory] | None = None,
     ) -> None:
+        self._policy = delivery_policy or CompositionDeliveryPolicy()
+        self._clipper = cue_clipper or DeliveryCueClipper()
+        self._record = delivery_record or JsonDeliveryRecord()
+        self._checks = delivery_checks or DeliveryChecks(FfmpegSubtitleExtractor())
         self._project_loader = project_loader
         self._pack_loader = pack_loader
         self._reporter = reporter
@@ -175,6 +206,8 @@ class StandardBuildCommand(BuildCommand):
         self._repo_finder = repo_finder
         self._remuxer = remuxer or FfmpegRemuxer()
         self._preparer = motion_preparer or SequentialMotionPreparer(reporter, MonotonicStopwatch())
+        self._estimator = run_estimator or StandardRunEstimator()
+        self._history_for = history_factory or (lambda out: JsonlRunHistory(out / "run-times.jsonl"))
 
     @staticmethod
     def _cache_limit(options: BuildOptions) -> int | None:
@@ -183,25 +216,36 @@ class StandardBuildCommand(BuildCommand):
             return None
         return int(options.motion.cache_gb * 2**30)
 
-    def _render_or_remux(self, options: BuildOptions, built, ctx, video: Path, track: Path, watch: MonotonicStopwatch) -> None:
+    def _phase(self, phases: dict[str, float] | None, name: str, seconds: float) -> None:
+        """Print `phase <name>: N s` and keep the seconds for the run-time history."""
+        self._reporter.info(f"phase {name}: {seconds:.2f} s")
+        if phases is not None:
+            phases[name] = seconds
+
+    def _render_or_remux(self, options: BuildOptions, built, ctx, video: Path, track: Path, watch: MonotonicStopwatch,
+                         subtitle: SubtitleTrack | None = None, phases: dict[str, float] | None = None, codec: str | None = None) -> None:
         t3 = watch.seconds()
         if options.audio_only:
             if not video.exists():
                 raise VidkitError(f"cannot use --audio-only: {video} does not exist", file=str(video), fix="run a full build before --audio-only")
-            existing_sec = self._probe.facts(video).duration
+            facts, composition = self._probe.facts(video), built.scene.composition
+            if (facts.width, facts.height) != (composition.width, composition.height):
+                raise VidkitError(f"cannot use --audio-only: existing video is {facts.width}x{facts.height} but the composition is {composition.width}x{composition.height}",
+                                  file=str(video), fix="run a full build because the frame size changed")
+            existing_sec = facts.duration
             frame_tol = 1.0 / max(1, built.scene.composition.fps)
             if abs(existing_sec - built.seconds) > frame_tol:
                 raise VidkitError(f"cannot use --audio-only: existing video is {existing_sec:.2f} s but scenes total {built.seconds:.2f} s (exceeds +/-1 frame)", file=str(video), fix="run a full build because video duration changed")
-            self._remuxer.remux_audio(video, track, video)
+            self._remuxer.remux_audio(video, track, video, built.seconds, subtitle)
             self._reporter.info(f"phase audio remux: {watch.seconds() - t3:.2f} s")
             return
         self._preparer.prepare(built, self._cache_limit(options))
-        self._reporter.info(f"phase motion render: {watch.seconds() - t3:.2f} s")
+        self._phase(phases, "motion render", watch.seconds() - t3)
         t3 = watch.seconds()
-        encoder = make_encoder(options, encode_profile(options.quality), reporter=self._reporter)
+        encoder = make_encoder(options, encode_profile(options.quality), reporter=self._reporter, subtitle=subtitle, codec=codec)
         renderer_inst = self._renderer(options.workers) if callable(self._renderer) else self._renderer
         renderer_inst.render(built.scene, ctx, encoder, track, video)
-        self._reporter.info(f"phase render and encode: {watch.seconds() - t3:.2f} s")
+        self._phase(phases, "render and encode", watch.seconds() - t3)
 
     def run(self, options: BuildOptions) -> int:
         """Run video build pipeline."""
@@ -214,40 +258,95 @@ class StandardBuildCommand(BuildCommand):
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
             built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter)
-            self._reporter.info(f"phase scene build: {watch.seconds() - t0:.2f} s")
+            phases: dict[str, float] = {}
+            self._phase(phases, "scene build", watch.seconds() - t0)
             t1 = watch.seconds()
             findings = linter.run(built.scene)
-            self._reporter.info(f"phase lint: {watch.seconds() - t1:.2f} s")
+            self._phase(phases, "lint", watch.seconds() - t1)
             for f in findings:
                 self._reporter.info(f"{f.severity.upper()} {f.code} {f.scene} {f.second if f.second is None else format(f.second, '.1f')} s: {f.message}")
-                self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
+                self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None), getattr(f, "pointer", None))
             if options.lint_only or any(f.severity == "error" for f in findings):
                 return 1 if any(f.severity == "error" for f in findings) else 0
-            out = project.output
-            out.mkdir(parents=True, exist_ok=True)
-            suffix = profile.suffix
-            t2 = watch.seconds()
-            track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
-            self._reporter.info(f"phase audio mix: {watch.seconds() - t2:.2f} s")
-            video = out / f"{project.name}{suffix}.mp4"
-            self._srt_writer.write(self._srt_reader.read(project.subtitles), out / f"{project.name}{suffix}.srt")
-            self._render_or_remux(options, built, ctx, video, track, watch)
-            return self._check_output(video, built.scene.composition, watch.seconds(), t_start, watch)
+            codec = None if options.audio_only else choose_codec(options, reporter=self._reporter)
+            self._estimate(options, project, built, ctx, codec, phases)
+            if options.estimate_only:
+                return 0
+            return self._deliver(options, project, built, ctx, profile.suffix, watch, t_start, phases, codec)
         except (VidkitError, OSError) as e:
             self._reporter.error(f"ERROR: {e}")
             self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
             return 1
 
-    def _check_output(self, video: Path, comp, t4: float, t_start: float, watch: MonotonicStopwatch) -> int:
+    def _estimate(self, options: BuildOptions, project, built, ctx, codec: str | None, phases: dict[str, float]) -> None:
+        """Print and record the estimate before the build (VK-112); `--audio-only` draws no frames, so it has none. Writes no file."""
+        if codec is None:
+            if options.estimate_only:
+                self._reporter.info("estimate: none, --audio-only draws no frames")
+            return
+        history = self._history_for(project.output)
+        found = self._estimator.estimate(built, options.quality, codec, workers_for(available_cores(), options.workers), history)
+        self._reporter.info(found.line())
+        self._reporter.record_data("estimate", found.to_dict())
+
+    def _remember(self, options: BuildOptions, project, built, codec: str | None, phases: dict[str, float]) -> None:
+        """Add this build to the run-time history."""
+        if options.audio_only or codec is None:
+            return
+        composition = built.scene.composition
+        self._history_for(project.output).append({"quality": options.quality, "workers": workers_for(available_cores(), options.workers), "encoder": codec,
+                                                  "frames": composition.frames, "size": size_text(composition), "phases": phases})
+
+    def _deliver(self, options: BuildOptions, project, built, ctx, suffix: str, watch: MonotonicStopwatch, t_start: float,
+                 phases: dict[str, float] | None = None, codec: str | None = None) -> int:
+        """Mix the sound, make or remux the video with its subtitle track, put the delivery files in place and check the result."""
+        out = project.output
+        out.mkdir(parents=True, exist_ok=True)
+        video = out / f"{project.name}{suffix}.mkv"
+        files = BuildDeliveryFiles(self._policy, self._srt_reader, self._srt_writer, self._clipper, self._record)
+        files.prepare(project, suffix, built.subtitle_setup, built.seconds)
+        if options.audio_only:
+            files.check_audio_only(video)
+        t2 = watch.seconds()
+        track = self._sound_mixer.mix(built.cues, built.seconds, out / f"{project.name}{suffix}_mix.wav", built.loudness)
+        self._phase(phases, "audio mix", watch.seconds() - t2)
+        try:
+            if not options.audio_only:                     # the old video is overwritten from here on
+                files.invalidate()
+            self._render_or_remux(options, built, ctx, video, track, watch, files.open(), phases, codec)
+            files.commit()
+        finally:
+            files.discard()
+        if files.srt is None:
+            self._reporter.info("subtitles: N/A - no speech")
+        else:
+            self._reporter.record_output("subtitles", files.srt)
+        code = self._check_output(video, built.scene.composition, watch.seconds(), t_start, watch, files, phases)
+        try:
+            self._remember(options, project, built, codec, phases or {})
+        except OSError as e:                        # the video is built and checked: a history that cannot be written does not fail it
+            self._reporter.warn(f"run-times.jsonl not written: {e}")
+        return code
+
+    def _delivery_findings(self, video: Path, files: BuildDeliveryFiles) -> bool:
+        """Record `DL-1` to `DL-3` and say whether one of them failed."""
+        rows = [r for r in self._checks.rows(video, self._probe.facts(video), files.plan, files.expected) if r.id in ("DL-1", "DL-2", "DL-3")]
+        for r in rows:
+            self._reporter.info(f"{r.id} {r.verdict}: {r.check}: {r.value}")
+            self._reporter.record_row(r.id, r.check, r.value, r.verdict)
+        return any(r.verdict == "FLAG" for r in rows)
+
+    def _check_output(self, video: Path, comp, t4: float, t_start: float, watch: MonotonicStopwatch, files: BuildDeliveryFiles, phases: dict[str, float] | None = None) -> int:
         problems = ProbeFactsChecker(self._probe).check(video, comp)
-        self._reporter.info(f"phase file probe checks: {watch.seconds() - t4:.2f} s")
+        failed = self._delivery_findings(video, files)
+        self._phase(phases, "file probe checks", watch.seconds() - t4)
         self._reporter.info(f"video-build total: {watch.seconds() - t_start:.2f} s")
         msg = f"{video}: {'matches its composition' if not problems else '; '.join(p.message for p in problems)}"
         self._reporter.info(msg)
         self._reporter.record_output("video", video)
         for p in problems:
             self._reporter.record_finding(getattr(p, "code", "CHECK"), p.severity, p.message, getattr(p, "scene", None), getattr(p, "second", None), str(video))
-        return 1 if any(p.severity == "error" for p in problems) else 0
+        return 1 if failed or any(p.severity == "error" for p in problems) else 0
 
 
 def run_video_build(args: argparse.Namespace, workers: int | None = None, reporter=None) -> int:
@@ -270,5 +369,6 @@ def run_video_build(args: argparse.Namespace, workers: int | None = None, report
         draft_scale=getattr(args, "draft_scale", 1.0),
         motion=motion_settings(args),
         audio_only=getattr(args, "audio_only", False),
+        estimate_only=getattr(args, "estimate_only", False),
     )
     return CommandWiring.create(repo_root=repo, reporter=reporter or ConsoleReporter()).build_command(workers=opts.workers).run(opts)

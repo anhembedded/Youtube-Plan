@@ -21,8 +21,9 @@
 
 ## 1. Sứ mệnh, Tầm nhìn & Lời hứa Biên tập
 
-- **Sứ mệnh (Mission):** Giúp người xem hiểu những sự kiện, hiện tượng và hệ thống quanh họ bằng cách giải thích các cơ chế ẩn phía sau.
+- **Sứ mệnh (Mission):** **Discovery-driven Edutainment** — khám phá cách thế giới vận hành cùng một kỹ sư tò mò, gần gũi và dí dỏm; người xem vừa hiểu thêm, vừa thích thú với hành trình đi đến sự hiểu đó ([D-190](../../../Decisions/D-190_amn14-edutainment-and-dual-engine.md)).
 - **Tầm nhìn (Vision):** Xây dựng một thư viện kiến thức tiếng Việt đáng tin cậy đa lĩnh vực theo nguyên tắc [D-170](../../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md): **một nền tri thức dùng chung — nhiều video độc lập — các mức độ sâu khác nhau — ứng dụng thực tế cho từng sản phẩm cụ thể** (*Biết → Hiểu → Áp dụng* cho chủ đề thực hành, song song giải mã hiện tượng/cơ chế thuần cho chủ đề khoa học–công nghệ).
+- **Triết lý sáng tạo hiện hành (D-192):** *Curiosity First, Understanding Follows.* Quan sát và câu hỏi tự nhiên dẫn đến phát hiện; mô hình tư duy hình thành khi đã có lý do để thấy nó. Không giấu thông tin an toàn hoặc giả vờ khám phá.
 - **Triết lý Biên tập Cốt lõi:**
   > *One shared knowledge foundation. Multiple standalone videos. Different levels of depth.*
   > *(Xu hướng hay câu hỏi đời thực cung cấp điểm chạm; cơ chế và bằng chứng tạo ra giá trị lâu bền.)*
@@ -41,9 +42,10 @@ Thay vì chia theo tuổi hay nghề nghiệp thuần túy, khán giả của `A
 **Đặc điểm trải nghiệm bắt buộc hướng tới:**
 1. Người chưa biết chủ đề vẫn hiểu được bối cảnh ngay từ đầu.
 2. Thuật ngữ bắt buộc được giải thích trước khi dùng nhiều lần.
-3. Cơ chế được trình bày tuần tự theo quan hệ nhân quả.
+3. Quan hệ nhân quả phải đúng và dễ hiểu; thứ tự khán giả khám phá không mặc định theo mục lục phân tích cơ chế. Triết lý Discovery-first theo `01_EDITORIAL_RULES.md` §1b.
 4. Mỗi video có đúng một câu hỏi trung tâm và một câu trả lời xứng đáng (không cố tình giữ lại đáp án để câu thời lượng).
 5. Không tạo cảm giác nhồi nhét kiến thức.
+6. Có giá trị thưởng thức từ tình huống, khám phá, cá tính hoặc hình/âm; không quy đổi thành mật độ câu đùa. Hai engine theo `01_EDITORIAL_RULES.md` §1a, persona theo `03_STYLE_GUIDE.md` §2a.
 
 ---
 

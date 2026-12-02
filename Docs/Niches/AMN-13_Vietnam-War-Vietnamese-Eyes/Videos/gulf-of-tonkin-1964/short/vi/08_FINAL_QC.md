@@ -1,7 +1,7 @@
 # 08 — Nghiệm thu Spike Đồ họa 2D Comic (`EPIC-020`, `VP-017_vi`)
 
 - **Video:** Sự kiện Vịnh Bắc Bộ 1964 (`gulf-of-tonkin-1964`, bản Short tiếng Việt)
-- **Dự án dựng:** [`../../produce/VP-017_vi/build/gulf-of-tonkin-1964.mp4`](../../produce/VP-017_vi/build/gulf-of-tonkin-1964.mp4)
+- **Dự án dựng:** `../../produce/VP-017_vi/build/gulf-of-tonkin-1964.mp4`
 - **Thời lượng & Khung hình:** `87,20 giây`, `1080×1920`, `30 fps`
 - **Ngày dựng:** 2026-11-24
 
@@ -28,4 +28,4 @@
 
 ## 3. Việc còn lại cho Owner
 1. Mở [`06_VISUAL_STORYBOARD_review.html`](06_VISUAL_STORYBOARD_review.html) chọn 1 trong 3 Proposal Bản đồ & Tem ngày (`OPT-A`, `OPT-B`, hoặc `OPT-C`).
-2. Xem trực tiếp tệp [`gulf-of-tonkin-1964.mp4`](../../produce/VP-017_vi/build/gulf-of-tonkin-1964.mp4) trên điện thoại và quyết định có cần gen lại 2 khung dự phòng (`VA-102`, `VA-108`) bằng AI sau khi quota reset hay không.
+2. Xem trực tiếp tệp `gulf-of-tonkin-1964.mp4` (`../../produce/VP-017_vi/build/gulf-of-tonkin-1964.mp4`) trên điện thoại và quyết định có cần gen lại 2 khung dự phòng (`VA-102`, `VA-108`) bằng AI sau khi quota reset hay không.

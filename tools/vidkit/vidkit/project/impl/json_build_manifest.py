@@ -6,7 +6,7 @@ import json
 from collections.abc import Sequence
 from pathlib import Path
 
-from vidkit.core import MediaFacts, VidkitError
+from vidkit.core import DeliveryPlan, MediaFacts, VidkitError
 from vidkit.qa import CheckRow, Finding, Levels
 
 from ..contracts.clock import Clock
@@ -82,7 +82,8 @@ class JsonBuildManifest(BuildManifest):
                               fix="keep the inputs of a video inside the repository")
         return resolved.relative_to(self._repo).as_posix()
 
-    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow], sampler: str | None = None) -> Path:
+    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow], sampler: str | None = None,
+              delivery: DeliveryPlan | None = None, srt: Path | None = None) -> Path:
         if not Path(video).is_file():
             raise VidkitError("the video to describe does not exist", file=str(video), fix="build the video before writing its manifest")
         data = Path(video).read_bytes()
@@ -91,11 +92,19 @@ class JsonBuildManifest(BuildManifest):
                "output": {"file_name": Path(video).name, "kept_in_repo": False, "size_bytes": len(data), "duration_s": round(facts.duration, 3),
                           "integrated_lufs": levels.integrated, "true_peak_db": levels.peak, "sha256_12": hashlib.sha256(data).hexdigest()[:12]},
                "checks": {"flag": [r.id for r in rows if r.verdict == "FLAG"], "review": [r.id for r in rows if r.verdict == "REVIEW"]}}
+        doc["output"]["container"] = facts.container
+        if delivery is not None:
+            doc["output"]["subtitle"] = self._subtitle(delivery, srt)
         if sampler is not None:
             doc["sampler"] = sampler
         path = project.folder / self.NAME
         path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         return path
+
+    def _subtitle(self, plan: DeliveryPlan, srt: Path | None) -> dict:
+        found = srt is not None and Path(srt).is_file()
+        return {"speech": plan.speech, "burned": plan.burned, "default": plan.track_default, "language": plan.language,
+                "srt_file": Path(srt).name if found else None, "srt_sha256_12": self._hash(srt) if found else None}
 
     def check(self, project: VideoProject) -> list[Finding]:
         path = project.folder / self.NAME

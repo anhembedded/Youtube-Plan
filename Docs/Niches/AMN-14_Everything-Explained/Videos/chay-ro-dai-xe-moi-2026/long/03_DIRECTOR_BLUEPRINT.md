@@ -1,29 +1,20 @@
-# 03 — Bản Thiết kế Đạo diễn (Director Blueprint — Pilot 01 `Level 1 KNOW`)
+# 03 — Director Blueprint (Pilot 01 KNOW · Guided Discovery)
 
 <!-- SCHEMA: DIRECTORS_BLUEPRINT_V3 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
-- **Video:** Xe máy mới mua: 3 điều cần biết trong những km đầu (`chay-ro-dai-xe-moi-2026` · **Pilot 01 — Cấp 1 `KNOW`**)
-- **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** `Profile B: Long 16:9` (thời lượng tự nhiên theo nội dung & bằng chứng theo [D-163](../../../../../Decisions/D-163_remove-long-form-duration-cap-natural-runtime.md); tham chiếu lập kế hoạch tạm thời `~6–8 phút`, mốc mở `~0–30 s` và chuyển chặng `~2–3 phút` chỉ mang tính tham khảo nhịp)
-- **Ngách:** `AMN-14_Everything-Explained` (`ConMeoBietBoi` · `TOPIC-09`)
-- **Phiên bản:** `v0.4` *(Thiết kế lại từ đầu cho **Pilot 01 — Cấp 1 `KNOW`** theo [01_EDITORIAL_DIRECTION.md](../01_EDITORIAL_DIRECTION.md) `v0.6`, [02_SOURCE_DOSSIER.md](../02_SOURCE_DOSSIER.md) Revalidated 2026-11-27 & [D-170](../../../../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md))*
-- **Ngày lập:** 2026-11-27 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1) <!-- ENUM: "🟡 Draft", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
+- **Video:** Xe máy mới mua: Chạy những km đầu thế nào? (`chay-ro-dai-xe-moi-2026`)
+- **Định dạng:** Bản dài 16:9
+- **ACTIVE_DIRECTING_PROFILE:** Profile B: Long 16:9
+- **Ngách:** AMN-14 · ConMeoBietBoi
+- **Ngày cập nhật:** 2026-11-30
+- **Phiên bản:** v0.6 — thay hướng kể v0.5 theo [D-192](../../../../../Decisions/D-192_amn14-discovery-first-storytelling.md).
+- **Đầu vào:** 01 v0.8 PASS phạm vi D-192 đã rà; 02 dossier QG-2 2026-11-27 giữ nguyên claim/phạm vi. Packaging mới đã đối chiếu dossier tại 01 §2: PACKAGING-EVIDENCE-COMPATIBLE, chưa khóa HG-1.
+- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1) v0.6 — đã rà độc lập TASK-023; tiêu chí 1–7 đạt thiết kế, 8 Pending. Owner duyệt D-192 là duyệt triết lý, không là chữ ký phim.
+- **REVALIDATION_SCOPE:** engine, cách công bố thông tin, persona ứng dụng và packaging. Tầng 4–8 chưa mở. Không viết beat/lời/shot ở Blueprint.
 
----
+## 1. Tuyên ngôn đạo diễn & tính khả thi
+Cùng một kỹ sư quan sát chiếc xe mới, thử một lời giải thích về động cơ rồi nhận ra giới hạn của nó, mở rộng sang những điều xe điện vẫn có và dùng tài liệu đúng mẫu để ghép mô hình. Người xem có cơ hội thấy trước khi nghe kết luận. Tri thức nội bộ không là mục lục lên hình.
 
-## 1. Tuyên ngôn Đạo diễn & Tính khả thi
-
-- **Trải nghiệm chủ đạo:** Xây dựng cho người vừa nhận xe máy mới một **mô hình tư duy 3 hệ thống tách biệt (`MÁY · LỐP · PHANH`)** qua giọng thật và góc quay xe thực tế của kỹ sư hệ thống (`ConMeoBietBoi`). Thay vì đọc lại quyển HDSD hay biến video thành chuỗi bắt lỗi tin đồn, khán giả rời video với khung phân biệt rành mạch: *điều gì thực sự quan trọng trong những km đầu, vì sao 3 hệ thống cần ứng xử khác nhau, lợi ích–rủi ro nằm ở đâu, đâu là nguyên tắc dùng chung và đâu là phần phụ thuộc mẫu xe*.
-- **Điều kiện đầu vào:**
-  - `01_EDITORIAL_DIRECTION.md` `v0.6` (`🟢 QG-1 PASS` — Chế độ A Cụm 3 cấp, tập **Pilot 01 Cấp 1 `KNOW`**).
-  - `02_SOURCE_DOSSIER.md` (`🟢 QG-2 PASS` Revalidated 2026-11-27 — `18` nguồn `SRC-486..503`, `0` `Tier C`, Bảng khóa biên giới `§1.1` ưu tiên thị trường Việt Nam và giữ phạm vi chặt cho `F-04..F-06`, `F-08`, `F-10`, `F-11`, `I-01..I-06`).
-  - Kế thừa Layer 0 của `AMN-14`: [00_PROJECT_CONSTITUTION.md](../../../rules/00_PROJECT_CONSTITUTION.md) (trung thực `Confirmed/Inferred/Unknown`, chuẩn tiếp nhận lớp 9, `[RED-01..09]`), [01_EDITORIAL_RULES.md](../../../rules/01_EDITORIAL_RULES.md) (`§3.2` `D-170`, `§5` Mechanism Modeling, `[ED-07]` cho Cấp 1 không cấm thuật ngữ giả tạo), [02_EVIDENCE_RULES.md](../../../rules/02_EVIDENCE_RULES.md) (`T4/T5` là ngôn ngữ thị giác chính hợp lệ), [03_STYLE_GUIDE.md](../../../rules/03_STYLE_GUIDE.md) (giọng thật + lộ mặt/bàn tay Hybrid `Q-035`, đồ họa `PRO-007` [D-155](../../../../../Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md)).
-- **Ràng buộc định dạng & ngách:** Khung hình `16:9`, tiếng Việt (`Domestic-VN`), thời lượng tự nhiên theo độ sâu khái niệm Cấp 1 (tham chiếu `~6–8 phút`, `D-163`), `0` dữ kiện phóng đại, không dùng số km phanh ô tô (`VD-08`), không suy diễn động cơ bán hàng (`I-06`), không đối chiếu ngang `500 km` Honda VN với `1.600 km` Exciter Maldives như cùng một giai đoạn (`F-06`), không chèn liên kết chéo sang video Cấp 2/Cấp 3 khi các tập đó chưa phát hành (`D-170`).
-- **Phụ thuộc trọng yếu:** **`Không — Dùng năng lực dựng hiện có`** (`vidkit` + engine đồ họa `PRO-007` [D-155] + cảnh quay Hybrid ngoài đời thật trên xe máy và HDSD giấy của owner `VA-21..VA-26`; chưa cần hoạt ảnh vi mô nặng của Cấp 2).
-
----
+Giữ rules/00–03, D-170 về độ sâu KNOW, D-190 về hai engine, D-192 về Discovery-first; giọng thật/Hybrid và nguyên liệu quay đã dự kiến. VA-21..26 và VM-K01..05 còn cần tạo/kiểm, không gọi đã có. Không thêm công cụ, quota joke hoặc asset; giờ công chưa đo. Dossier và quyền giữ nguyên, câu hỏi không được ngầm thêm khẳng định chưa có nguồn.
 
 ## 2. Trục Nội dung & Điểm tựa
 
@@ -50,89 +41,69 @@
 
 ---
 
-## 3. Sáu Module Đạo diễn
+## 3. Sáu module đạo diễn
 
-### Module 1 — Hướng Sáng tạo, Narrative Engine & Lời hứa Người xem
+### Module 1 — Hướng sáng tạo, engine & payoff
+**Chọn C — Guided Discovery.** A (sổ tay/mẹo) gọn nhưng dễ rời rạc; B (bản đồ trước rồi giải thích) dễ định hướng nhưng công bố sẵn kết quả. C được đề xuất để người xem lần theo các câu hỏi phát sinh từ giới hạn lời giải, không phải giả vờ kỹ sư chưa biết.
 
-- **Hướng sáng tạo của video:** Giữ trọn bản sắc `AMN-14`: giọng kể kỹ sư cơ điện tử điềm tĩnh, thực dụng nhưng tò mò giải mã (`03_STYLE_GUIDE.md §2`), giải thích mức lớp 9 (`00_PROJECT_CONSTITUTION.md §2`), minh bạch `Confirmed / Inferred / Unknown` (`02_EVIDENCE_RULES.md §1`), tránh giọng giảng bài giáo điều hoặc công thức bắt lỗi giật gân (`[ED-04]`, `[ED-05]`).
-- **Narrative Engine & câu hỏi trung tâm:** Khởi phát từ **tình huống thật khi vừa nhận chiếc xe máy mới** (`01_EDITORIAL_DIRECTION.md §1`), xây dựng **Mô hình Tư duy 3 Hệ thống (`Conceptual Mental Model`)** trả lời câu hỏi trung tâm: *Trong những km đầu sau khi nhận xe mới, điều gì thực sự quan trọng ở phần Máy, Lốp và Phanh — vì sao chúng khác nhau, lợi ích–rủi ro nằm ở đâu, và đâu là nguyên tắc chung vs phần phải tra đúng theo sổ tay xe mình?*
-- **Kết quả nhận thức (`Supported Payoff / Final Understanding`):** Khán giả nắm vững bản đồ `MÁY · LỐP · PHANH`, biết tại sao chạy nhẹ nhàng hợp lý vừa bảo vệ động cơ xăng vừa giữ an toàn lốp/phanh (khác hẳn xe điện), hiểu ranh giới làm ấm ngắn vs nổ tại chỗ quá lâu, và tự biết cách dùng 4 lăng kính đối chiếu mọi lời khuyên truyền miệng về quyển HDSD của chiếc xe mình (`F-01`, `F-04`, `F-05`, `F-07..F-12`, `I-01..I-06`).
-- **Hướng đề xuất & đánh đổi:**
+Knowledge Engine giữ ba hệ thống, cơ chế và biên giới nguồn tại §2a. Entertainment Engine là quan sát chăm đồ mới, sự nhận ra bằng hình, humor tỉnh và đồng hành với người dẫn. Narrative Engine nối chúng: xe mới → động cơ giải thích được gì → xe điện kiểm giới hạn lời giải → lốp/phanh còn đó → tài liệu theo mẫu → ghép mô hình.
 
-| Phương án Đạo diễn | Trải nghiệm khán giả | Mức độ khớp Cấp 1 & `D-170` | Công sức `PRO-007` & Khuyến nghị |
+Câu hỏi công khai: vì sao km đầu cần chú ý và biết lời dặn nào hợp chiếc xe mình? Kết quả nhận thức là Máy–Lốp–Phanh và cách kiểm theo mẫu; payoff thưởng thức là trở về chiếc xe/sổ tay với cách nhìn khác. Mô hình hình thành từng phần, không công bố đủ ở cửa mở và không ép giấu đến kết. Humour không bắt buộc ở mỗi đoạn.
+
+### Module 2 — Packaging, cửa mở & nhịp
+Kế thừa ứng viên A của 01 §2: owner/xe, chìa khóa và HDSD, chữ `NHỮNG KM ĐẦU`; không ba nhãn làm mục lục. Title xác nhận nhu cầu dùng xe trong km đầu, không hứa mọi thủ thuật hoặc gợi xe mới kém an toàn. Packaging chưa khóa; đã đối chiếu phạm vi dossier ở 01 §2, không claim mới.
+
+Cửa mở từ quan sát xe mới bên cạnh hướng dẫn vận hành ban đầu: có câu hỏi thật đáng tìm hiểu, chưa là sơ đồ đáp án. Không gán niềm tin “mới là hoàn hảo” cho khán giả; người dẫn có thể đặt giả thuyết như một cách kiểm lời giải. Bối cảnh phải rõ sớm. Nhịp quan sát/giải thích/phát hiện biến thiên theo nội dung; lời an toàn giao trực tiếp khi cần.
+
+Quyển HDSD là motif nhẹ: đầu xuất hiện như thứ đi cùng xe; giữa được mở để giải quyết câu hỏi cụ thể về điều kiện/mốc; kết trở lại như công cụ biết dùng đúng. Callback không đòi thêm cảnh nguy hiểm/asset. CTA hỏi mẫu xe có thể để cuối khi hữu ích; không hứa/link tập chưa tồn tại.
+
+### Module 3 — Discovery Architecture & trình tự thông tin
+Bảng này thay mục lục hệ thống của bản trước, không phải beat sheet. Các câu hỏi là ý đồ, không phải lời đọc chính thức. Cơ hội suy luận không được dùng kéo dài một kết luận khán giả đã rõ.
+
+| Chặng | Câu hỏi / thông tin cần tiếp cận | Thay đổi nhận thức, thưởng thức & cầu nối | Bằng chứng / giới hạn |
 | :--- | :--- | :--- | :--- |
-| **Phương án A (Sổ tay + Tin đồn)** | Chặt chẽ như bản tổng hợp FAQ & đối chiếu tin đồn | Dễ trượt thành hướng dẫn đọc sổ tay hoặc video bóc phốt mẹo mạng; thiếu khung tư duy tổng quát | ⚪ Không khuyến nghị |
-| **Phương án B (Đề xuất — Bản đồ 3 Hệ thống `MÁY · LỐP · PHANH`)** | Người xem có bức tranh lớn dễ nhớ ngay từ 3 hệ thống thật trên xe, đi từ nguyên lý → lợi ích/rủi ro → cách tự kiểm chứng lời khuyên | Khớp 100% vai trò **Cấp 1 (`KNOW`)**, tạo nền tự nhiên cho Cấp 2 (`UNDERSTAND`) & Cấp 3 (`APPLY`) mà vẫn đứng độc lập hoàn chỉnh | 🟢 **Khuyến nghị** — Dùng Hybrid cảnh thật `VA-21..26` + `5` đồ họa khái niệm gọn (`VM-K01..K05`), bảo toàn quỹ giờ đo `A33` |
+| 1 — Xe mới | Vì sao có hướng dẫn cho km đầu ngay khi xe vừa mới? | Nhận ra tình huống; tò mò về điều còn cần hiểu. Không đọc toàn bộ Máy–Lốp–Phanh như đáp án | F-05, F-07; lời dặn theo đúng mẫu, không gán niềm tin khán giả |
+| 2 — Động cơ giải thích được gì? | Cơ chế động cơ xăng ở mức đủ cho KNOW, gia công hiện đại và giới hạn khuyến cáo | Có một lời giải có ích, rồi kiểm phạm vi: nếu không có động cơ đốt trong? Humor từ quan sát/người dẫn, không đùa ngược an toàn | F-04, F-07..09, I-01..02; không giải phẫu plateau/crosshatch, không thử tải |
+| 3 — Câu hỏi xe điện | Thiếu động cơ đốt trong có xóa mọi điều cần chú ý ban đầu không? | Hình gợi lốp và phanh vẫn liên quan trước lời; mở rộng lời giải. Các phần của mô hình xuất hiện dần ở đây, không cần đợi kết | F-10..12, I-05; không đồng nhất ba cơ chế, không dùng km phanh ô tô |
+| 4 — Một con số có đủ? | Mốc nói về việc gì, bộ phận nào, mẫu/đời/thị trường nào? | Mở HDSD để trả nhu cầu mới phát sinh; đối chiếu/phân loại lời khuyên gọn, không làm bài giảng phụ. Người dẫn kiểm cách hiểu, không giả vừa thấy nguồn lần đầu | F-05..06, F-13, I-03..04/I-06, H-01/U-01..02; giữ giới hạn SRC-490, không suy đoán ý đồ shop |
+| 5 — Nhìn lại chiếc xe | Ghép những gì đã khám phá thành bản đồ và cách tự kiểm | Xác nhận mô hình Máy–Lốp–Phanh đã hình thành; quay lại sổ tay/xe cho payoff hiểu và cảm nhận, không giữ thông tin thiết yếu cho tập sau | F-05, F-07, F-10..12, I-04; phạm vi km đầu, không tư vấn mọi mẫu |
 
-- **Dấu ấn & biến thể:** Tập thử đầu tiên (`Pilot 01`) của `AMN-14` *(không có tác phẩm trước đó trong cùng ngách để so sánh trực tiếp)*. Tạo dấu ấn bằng lối trình bày trực diện bên chiếc xe máy thật ngoài đời kết hợp sơ đồ phân tách 3 hệ thống rõ ràng.
+### Module 4 — Hình, tư liệu & payoff
+Dùng T6 Hybrid dự kiến VA-21..26 và T4/T5 VM-K01..05; sơ đồ/minh họa có nhãn, không giả là bằng chứng quan sát. Máy quay hướng sự chú ý để người xem có thể nhận ra; nhãn ba hệ thống được ghép dần thay vì title card đầy đủ ở đầu. VM giải thích đúng cơ chế nhưng không phải cảnh nào cũng minh họa lời đang nói.
 
-### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
+| Chức năng | Asset/treatment dự kiến | Trạng thái / quyền / fallback |
+| :--- | :--- | :--- |
+| Quan sát xe mới và motif HDSD | VA-21/22 Hybrid | Chưa xác minh đã quay; Tầng 6/8 kiểm. Có thể quay tay và sách/đạo cụ sẵn có với nhãn minh họa |
+| Lời giải động cơ và giới hạn | VA-23/24, VM-K02; chỉ phần đủ cho KNOW | Kế hoạch; kiểm claim/phạm vi, không dùng hình thay thử nghiệm. Fallback sơ đồ hai trạng thái rõ nghĩa |
+| Phát hiện xe điện/lốp/phanh | VA-25/26, VM-K03 và ghép VM-K01 từng phần | Kế hoạch; dùng ảnh bộ phận minh họa có nhãn hoặc sơ đồ tự dựng khi chưa quay được; không đổi câu chuyện thành “mọi cơ chế giống nhau” |
+| Tài liệu giúp kiểm lời dặn | VA-22, VM-K04/05 theo mẫu VN | Kế hoạch; ưu tiên quay tư liệu/đồ họa do kênh làm, quyền phải kiểm; không tự lấy screenshot blog |
+| Callback / mô hình hoàn chỉnh | Dùng lại VA-21/22 và VM-K01 | Không asset mới bắt buộc; giữ chức năng khi phải dùng fallback |
 
-- **Packaging và cửa mở (`PACKAGING-EVIDENCE-COMPATIBLE` → chờ khóa `PACKAGING-LOCKED` tại `HG-1`):**
-  - *Tiêu đề:* `Xe máy mới mua: 3 điều cần biết trong những km đầu` (`51` ký tự) · *Thumbnail:* Owner bên xe mới + 3 thẻ rõ nét **`MÁY · LỐP · PHANH`**.
-  - *Cửa mở (`~0–30 s` tham chiếu):* Hình ảnh thật cảnh dắt/đứng cạnh xe máy mới ngoài sân (`VA-21`, `VA-22`) → xác nhận thẳng phạm vi *những ki-lô-mét đầu tiên* (không hứa toàn bộ vòng đời xe) → đặt ngay 3 hệ thống lên màn hình (`MÁY · LỐP · PHANH`) làm la bàn cho cả video. Không dùng câu mở giật gân hay nghịch lý giả tạo.
-- **Nhịp & cầu nối độc lập:** Nhịp đều, mạch lạc kiểu kỹ sư trao đổi trực tiếp, có chuyển cảnh đều giữa người dẫn/xe thật (`T6`) và sơ đồ khái niệm (`T4/T5`), biến chuyển nhịp theo 5 chặng tự nhiên (tham chiếu tổng `~6–8 phút`, không kéo dãn hay cắt xén gượng ép). Độc lập 100%: trả lời đủ nguyên tắc chung và cách tự tra cứu ngay trong tập này.
-- **Kết & hành động sau câu chuyện:** Khép bằng **Khung 3 câu tự kiểm độc lập** (*Tôi đang đi xe xăng hay điện? · Tôi đã tách việc giữ máy, giữ lốp và giữ phanh êm chưa? · HDSD mẫu xe mình ghi mốc vận hành & bảo dưỡng nào?*). Gợi mở khái niệm nhẹ rằng cơ chế vi mô bên trong động cơ là câu chuyện thú vị khác của giải phẫu kỹ thuật, **không** gắn link hay hứa hẹn tập Cấp 2/Cấp 3 cụ thể cho tới khi các tập đó được sản xuất (`D-170`). Có thể kết thúc bằng lời mời bình luận gọn mẫu xe khán giả đang đi (*giúp thu thập dữ liệu nhu cầu thực tế cho Cấp 3 sau này*).
+### Module 5 — Âm thanh, persona & timing
+Giọng thật tò mò, gần gũi, dry/observational humor theo rules/03 §2a–2b. Người dẫn mời suy luận và xác nhận, không đóng vai người ngây ngô. Có đoạn nghiêm túc để hiểu/an toàn; không cần SFX báo cười hay meme.
 
-### Module 3 — Trình tự Thông tin, Khả năng hiểu & Tiến triển
+Nhạc/âm môi trường theo D-135/D-138; provenance của âm giữ rõ. Room tone và khoảng chờ dùng khi cần quan sát, phát hiện hoặc reaction; không đặt cứng số lần/giây. Tầng 4 dự trù non-VO khi không thể nói chồng, Tầng 6 thử timing bằng preview sẵn có, không kết luận từ still. Không ghi tiếng cười/retention là đã đo.
 
-| Chặng | Người xem học gì và vì sao quan trọng | Giá trị nhận được & lý do đi tiếp | Bằng chứng & Cấp thông tin |
-| :--- | :--- | :--- | :--- |
-| **Chặng 1: Tình huống nhận xe & Bản đồ `MÁY · LỐP · PHANH`** | Định vị phạm vi km đầu; nhận ra xe mới không phải một khối đồng nhất mà là **3 hệ thống có logic thích ứng khác nhau**; định nghĩa gọn ranh giới xe xăng vs xe điện | Người xem nắm ngay khung tư duy tổng thể và thấy lý do phải phân tách thay vì gom chung một mẹo | `F-01`, `F-10`, `I-05` *(Thiết yếu)* |
-| **Chặng 2: Máy & Truyền động — Vì sao cần giai đoạn đầu, Lợi ích & Rủi ro** | Trên xe xăng, giai đoạn chạy rà giúp bề mặt kim loại vận hành ổn định; công nghệ gia công hiện đại (`plateau honing`) **rút ngắn** chứ chưa xóa bỏ quy định hãng (`F-04`); tách biệt **làm ấm máy ngắn (`1–5 phút`)** với **nổ máy tại chỗ quá lâu** thiếu gió/không rà được truyền lực (`F-08`); làm rõ xe điện có yêu cầu tay ga/bảo dưỡng ban đầu riêng (`F-10`) | Hiểu rõ lợi ích vận hành êm và 2 rủi ro có thật (ép tải/ga sớm & lạm dụng nổ tại chỗ kéo dài); dùng thuật ngữ vừa đủ (có giải thích ngắn bằng chức năng), nhường cơ chế vi mô cho Cấp 2 | `F-02`, `F-04`, `F-07..F-10`, `I-01`, `I-02` *(Thiết yếu)* + `F-03` *(Hỗ trợ nhẹ nếu cần)* |
-| **Chặng 3: Lốp mới & Phanh mới — Hai cơ chế hoàn toàn tách biệt** | **Lốp mới:** bề mặt cao su đúc ban đầu còn bóng khuôn, chưa ăn nhám với mặt đường (*và tùy quy trình hãng như Michelin có thêm chất tách khuôn*), nên bám đường ban đầu chưa tối đa (`F-11`). **Phanh mới:** má và đĩa cần bóp phanh êm để ăn khớp bề mặt và tránh quá nhiệt (`F-12`) | Giải quyết rủi ro an toàn trực tiếp ngoài đường (trượt bánh khi cua/phanh gấp), nhấn mạnh chúng **độc lập với máy xăng** — xe điện cũng cần chú ý | `F-11`, `F-12`, `I-05` *(Thiết yếu)*; tuyệt đối không dùng số km phanh ô tô `VD-08` |
-| **Chặng 4: Nguyên tắc chung vs Thông số theo xe & 4 Lăng kính đọc Lời khuyên** | So sánh ngay trên **mẫu xe Việt Nam** (`Wave Alpha`, `Vision`, `Winner X` ghi `500 km` lái cẩn thận + `1.000 km` thay dầu; `VinFast Feliz` kiểm tra từ `1.000 km / tháng 1`) và chỉ ra vì sao HDSD khác nhau chia chặng khác nhau (`F-05`, `F-06` giữ rõ giới hạn `SRC-490`). Giới thiệu **4 nhóm phân loại lời khuyên** (*sai · đúng theo mẫu/điều kiện riêng · chưa có căn cứ HDSD · mất an toàn ngoài điều kiện*, `I-04`, `I-06`, `H-01`) | Giúp người xem miễn nhiễm với mâu thuẫn trên mạng mà không quy chụp động cơ thương mại hay gán sai đồng loạt | `F-05`, `F-06`, `F-13`, `I-03`, `I-04`, `I-06`, `H-01`, `U-01`, `U-02` *(Thiết yếu)* |
-| **Chặng 5: Khung tự quyết định Độc lập** | Đúc kết 3 câu hỏi tự kiểm để người xem tự áp dụng ngay trên chiếc xe của mình + lời mời góp ý mẫu xe đang chạy | Rời video với tư duy độc lập hoàn chỉnh, không phụ thuộc tập sau | `F-05`, `F-07`, `F-10..F-12`, `I-04` *(Thiết yếu)* |
+### Module 6 — Góc nhìn, tiếp cận & bàn giao
+Giữ chuẩn lớp 9, độc lập tập KNOW, phản chứng và giới hạn của 01 §5. SF-04 (so mẫu/thị trường), SF-05 (làm ấm/nổ lâu), SF-06 (lốp và giới hạn nguồn) là nguyên liệu để trả câu hỏi, không là thứ tự đoạn bắt buộc. Mỗi claim/hàm ý theo dossier; joke hoặc câu hỏi không được lách phạm vi.
 
-### Module 4 — Bản sắc Hình ảnh, Tư liệu & Visual Payoff
+Sau HG-1, Tầng 4 dùng tám trường beat hiện có để diễn đạt câu hỏi/thay đổi nhận thức và thời gian quan sát; không sao chép 0+8 câu Mechanism Modeling thành sequence. Tầng 5 viết lời sau khi cấu trúc được duyệt; Tầng 6 thể hiện hình/cut/âm. Không đưa đoạn thoại minh họa của Owner vào như script chính thức. Phản ứng tự nhiên của người dẫn/timing chỉ kiểm khi có read-through/preview.
 
-- **Ngôn ngữ thị giác:** Giao thoa giữa **cảnh quay thực tế chân thực (`T6` Hybrid)** ngoài xe máy thật của owner (`VA-21..VA-26`) và **đồ họa khái niệm tối giản nền tối (`T4/T5 PRO-007`)** (`03_STYLE_GUIDE.md §1`). Mọi sơ đồ khái niệm đều mang nhãn *"Minh họa khái niệm"* rõ ràng (`[RED-04]`). Không dựng ảnh AI hiện trường, không chụp màn hình blog/cửa hàng có bản quyền (`Tier C = 0`).
-- **Điểm nhìn thấy được & Kiểm định Sẵn sàng (`[RULE-03-CREATIVE-FEASIBILITY]`):**
+## 4. QG-3 & HG-1
+Theo bảng ACCEPTANCE của WORKFLOW_03, không thêm tiêu chí.
 
-| Khám phá / Khái niệm cần thấy | Hình cần thấy, Loại thể hiện & Mã Claim / Asset | Sẵn sàng / Quyền / Nhãn công khai | Tầng phụ trách & Phương án dự phòng (`Fallback`) |
-| :--- | :--- | :--- | :--- |
-| **1. Bản đồ 3 hệ thống tách biệt (`MÁY · LỐP · PHANH`)** | Cảnh Hybrid đứng cạnh xe thật (`VA-21`) cắt sang thẻ `PRO-007` `VM-K01` `[T4-EXPLANATORY]` tách 3 khối độc lập (kèm nhánh `Xăng vs Điện`) — dựa trên `F-01`, `F-10`, `I-05` | `VA-21` tự quay (`Tier B` 🟢) + `VM-K01` đồ họa dự kiến (`D-155`) · Nhãn *"Minh họa khái niệm"* | Tầng 6 thiết kế storyboard; Tầng 8 render `PRO-007` (`Fallback`: thẻ bảng SVG tĩnh trong `vidkit`) |
-| **2. Logic động cơ, làm ấm ngắn vs nổ tại chỗ quá lâu** | `VA-23`/`VA-24` (tay ga, đồng hồ ODO) + `VM-K02` `[T4/T5]` trực quan hóa dòng khí/gió làm mát khi xe chạy vs đứng yên & truyền lực đứng im (`F-04`, `F-07..F-09`) | `VA-23/24` tự quay (`Tier B` 🟢) + `VM-K02` đồ họa dự kiến · Nhãn *"Minh họa cơ chế làm mát"* | Tầng 6/8 render `PRO-007` (`Fallback`: sơ đồ so sánh 2 khung tĩnh trong `vidkit`) |
-| **3. Cơ chế riêng của Lốp mới & Phanh mới** | Cận cảnh gai/bề mặt lốp thật (`VA-25`) và cụm đĩa–má phanh thật (`VA-26`) kết hợp `VM-K03` `[T5]` minh họa lớp bề mặt khuôn đúc cao su & tiếp xúc má–đĩa phanh (`F-11`, `F-12`) | `VA-25/26` tự quay (`Tier B` 🟢) + `VM-K03` đồ họa dự kiến · Nhãn *"Minh họa khái niệm"* | Nếu chưa kịp quay cận lốp/phanh mới tinh, `Fallback`: quay lốp/đĩa xe đang dùng kèm nhãn minh họa + `VM-K03` |
-| **4. Đối chiếu mẫu xe VN & 4 nhóm phân loại lời khuyên** | Cận lật HDSD giấy (`VA-22`) + thẻ đối chiếu `VM-K04` `[T4]` (*Wave Alpha / Vision / Winner X VN* vs *VinFast Feliz*) + ma trận `VM-K05` `[T4]` **4 lăng kính đánh giá lời khuyên** ẩn danh (`F-05`, `F-10`, `F-13`, `I-04`, `I-06`) | `VA-22` tự quay (`Tier B` 🟢) + `VM-K04/K05` tự dựng (`0` ảnh chụp web `Tier C`) · Ẩn danh `[RED-02]` | Tầng 6/8 render thẻ chữ/bảng chuẩn `vidkit` + `PRO-007` |
-
-*(Ghi chú tài sản cụm `TOPIC-09`: `VA-01` [assets/images/VA-01_faa-piston-fig1-13.jpg] và `VA-02` [assets/images/VA-02_faa-piston-assembly-fig1-14.jpg] cùng các sơ đồ `crosshatch / plateau` vi mô tiếp tục lưu giữ sẵn trong kho để phục vụ trực tiếp **Cấp 2 `UNDERSTAND`** sau Pilot 01; Pilot 01 Cấp 1 không cần đưa hoạt ảnh vi mô nặng vào để giữ nhẹ và đúng trọng tâm khái niệm.)*
-
-### Module 5 — Bản sắc Âm thanh & Trải nghiệm Nghe
-
-- **Thiết kế nghe:**
-  - *Giọng kể:* Giọng thật của owner (`Nathan Tran`), âm sắc trò chuyện trực diện, rõ ràng, tốc độ vừa phải của `Profile B` (khoảng `130–145` từ/phút ở bản tiếng Việt). Không dùng giọng đọc AI.
-  - *Nhạc nền & Tiếng động:* Nhạc nền tối giản, giữ mức chuẩn theo [D-135](../../../../../Decisions/D-135_all-channels-music-and-sfx-standard-levels.md) & [D-138](../../../../../Decisions/D-138_all-channels-music-range-12-to-26.md) để không lấn lời giải thích; kết hợp âm thanh môi trường thật nhẹ khi quay cảnh mở chìa khóa/lật trang HDSD (`T6` âm thanh thật của owner) và tiếng tick/chuyển thẻ đồ họa sạch (ghi nhận tổng hợp cho hiệu ứng giao diện, không giả làm âm động cơ thật).
-- **Silence Map:** Dự kiến đặt `2–3` **khoảng nghỉ ngắn có chủ ý (`~1.0–1.5 s` Room Tone nhẹ tham chiếu)**: (1) sau khi thiết lập bản đồ 3 hệ thống `MÁY · LỐP · PHANH` ở cuối Chặng 1, (2) sau khi tách biệt hoàn toàn Lốp/Phanh khỏi Động cơ ở cuối Chặng 3, giúp người nghe kịp hình dung và ghi nhớ ranh giới trước khi sang phần phân loại lời khuyên. Căn độ dài chính xác và đo LUFS ở Tầng 6 & Tầng 8.
-
-### Module 6 — Góc nhìn Biên tập, Tiếp cận & Storytelling Fuel
-
-- **Góc nhìn & nguyên liệu (`SF-n`):**
-  - Áp dụng `SF-04` (ưu tiên cặp đối chiếu Việt Nam *Wave Alpha / Vision / Winner X* vs *VinFast Feliz*, chỉ nhắc `SRC-490` Maldives như ví dụ ngoài thị trường nếu cần làm rõ sự đa dạng chỉ số mà tuyệt đối không gộp giai đoạn), `SF-05` (*FAQ Honda VN 2021* về nổ tại chỗ quá lâu thiếu gió & truyền lực không rơ-đai), và `SF-06` (được tinh chỉnh: chỉ trích nguyên lý bề mặt lốp mới cần chạy tăng dần đều từ `SRC-495`/`SRC-492`, **không** khái quát mọi lốp đều có chất tách khuôn và **không** áp mốc góc nghiêng).
-  - *Công khai minh bạch:* Mọi đối chiếu lời khuyên trên mạng giữ ẩn danh tên cá nhân/shop (`[RED-02]`); giữ trung lập không suy đoán động cơ thương mại (`I-06`).
-- **Audience Contract (`Handoff Tầng 4–6`):**
-  - Giữ chuẩn **học sinh lớp 9** (`SRC-480`): không cấm thuật ngữ kỹ thuật cần thiết (*như hệ thống truyền lực, màng dầu bôi trơn, làm mát bằng gió hay dung dịch, má phanh*), nhưng giải thích bằng chức năng/hình ảnh thực tế ngay khoảnh khắc nhắc tới.
-  - Không dồn 3 thông số kỹ thuật vào cùng 1 câu nói; mọi biến thiên tốc độ, làm ấm máy ngắn vs nổ quá lâu, và khác biệt xe điện đều gắn liền một tín hiệu nhìn thấy được trên màn hình (`VA-21..26` hoặc `VM-K01..K05`).
-
----
-
-## 4. QG-3 & 🔴 HG-1
-
-Dùng bảng ACCEPTANCE gốc trong [WORKFLOW_03_DOCUMENTARY_DIRECTING.md](../../../../../Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md).
-
-| Mã | Kết quả và bằng chứng tại Blueprint |
+| Mã | Căn cứ / kết quả |
 | :--- | :--- |
-| `[QG3-CRIT-1]` | ✅ **Pass** — Đã khóa theo phạm vi `01` `v0.6` & `02` Revalidated (`0` `Tier C`, giữ chặt ranh giới `SRC-490`, `SRC-495`, `SRC-496/497`, `F-08`, `I-06`), `[TECH-REQUEST] = Không`, giữ toàn bộ 6 module ở cấp kiến trúc (không viết lời thoại hay shot list). |
-| `[QG3-CRIT-2]` | ✅ **Pass** — Kế thừa `AMN-14` (`00..03`), `Narrative Engine` mô hình tư duy 3 hệ thống mở thẳng từ tình huống nhận xe mới, nối trung thực Tiêu đề `Xe máy mới mua: 3 điều cần biết trong những km đầu` + Thumbnail `MÁY · LỐP · PHANH`. |
-| `[QG3-CRIT-3]` | ✅ **Pass** — Cân đối `Macro Axis` (mô hình 3 hệ thống + 4 lăng kính đánh giá lời khuyên) và `Micro Axis` (xe máy/HDSD thật + góc nhìn kỹ sư); `[HUM-SCHEMA]` ghi `N/A` đúng chuẩn không bịa nhân vật đại diện. |
-| `[QG3-CRIT-4]` | ✅ **Pass** — Module 5 xác lập giọng thật owner, BGM tối giản `D-135`/`D-138`, tách âm thật (`T6`) với SFX đồ họa, và `Silence Map` ngắn `~1.0–1.5 s` có chức năng rõ ràng. |
-| `[QG3-CRIT-5]` | ✅ **Pass** — Module 3 & Module 6 giải phóng khái niệm ở mức lớp 9 không cấm thuật ngữ giả tạo, giữ độc lập 100% giá trị Cấp 1 (`KNOW`), phân tách rành mạch Máy/Lốp/Phanh và xe xăng/xe điện. |
-| `[QG3-CRIT-6]` | ✅ **Pass** — Đã đối chiếu Phương án A vs Phương án B và chốt Phương án B (*Bản đồ 3 Hệ thống*), giải thích rõ vì sao giữ đồ họa khái niệm gọn để đo `A33` ở Pilot 01. |
-| `[QG3-CRIT-7]` | ✅ **Pass** — Payoff được chứng cứ hỗ trợ đầy đủ (`F-01..F-13`, `I-01..I-06`); đồ họa `VM-K01..K05` + quay Hybrid `VA-21..26` có phương án dự phòng thực thi được; kết bằng khung 3 câu tự kiểm độc lập (chưa gắn cross-link khi Cấp 2/3 chưa tồn tại). |
-| `[QG3-CRIT-8]` | ⚪ **Pending — chờ quyết định của Owner (`🔴 HG-1`)** |
+| QG3-CRIT-1 | Đầu vào 01 v0.8 và dossier giữ nguồn, sáu module ở cấp blueprint; Pass thiết kế (TASK-023) |
+| QG3-CRIT-2 | Guided Discovery, persona rules/03 §2b, packaging ứng viên mới và cửa mở; Pass thiết kế (TASK-023) |
+| QG3-CRIT-3 | §2 và §2a giữ trục hệ thống/xe/HDSD, không bịa nhân vật; Pass thiết kế (TASK-023) |
+| QG3-CRIT-4 | Module 5, timing có chức năng chưa đo; Pass thiết kế (TASK-023) |
+| QG3-CRIT-5 | Module 3/6, suy luận và context đúng lúc, giữ lời hứa KNOW; Pass thiết kế (TASK-023) |
+| QG3-CRIT-6 | Module 1 so A/B/C, C giữ nguyên liệu hiện có; Pass thiết kế (TASK-023) |
+| QG3-CRIT-7 | Module 3/4, mô hình dần hình thành và callback HDSD có fallback; Pass thiết kế (TASK-023) |
+| QG3-CRIT-8 | Pending — chờ Owner HG-1 v0.6, không dùng phê duyệt triết lý thay chữ ký phim |
 
-### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
-
-- **Ngày và lời duyệt:** *Chờ Owner duyệt (`🔴 HG-1`) trước khi mở Tầng 4 (`architect-story`)*
-- **Hướng được duyệt, phiên bản và điều kiện:** *Chờ Owner chọn/xác nhận Phương án B (`v0.4` — Pilot 01 Cấp 1 `KNOW`), Tiêu đề & Thumbnail `MÁY · LỐP · PHANH`*
-- **Packaging và `REVALIDATION_SCOPE`:** *`PACKAGING-EVIDENCE-COMPATIBLE` (chỉ chuyển sang `PACKAGING-LOCKED` khi Owner ký duyệt `HG-1`)*
+### Owner sign-off HG-1
+- **Ngày và lời duyệt:** Chờ Owner.
+- **Hướng / phiên bản / điều kiện:** C Guided Discovery, 03 v0.6; mới là đề xuất phim theo kiến trúc đã duyệt.
+- **Packaging:** PACKAGING-EVIDENCE-COMPATIBLE theo đối chiếu 01 §2; chỉ PACKAGING-LOCKED khi có HG-1 đúng bản.

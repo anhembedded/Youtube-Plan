@@ -53,6 +53,7 @@
      - Nếu `LONG-FIT`: Title, Thumbnail, cam kết xem và `0:00–0:30` opening.
      - Nếu `SHORT-ONLY`: `0–3 s` độ rõ khung hình đầu, khả năng chống quẹt (`0–15 s`) và payoff ngắn.
      - Nếu `DUAL-SPLIT`: Tách riêng hai lời hứa nội dung giữa Short và Long.
+   - *Hai engine trong cùng hành trình:* [Knowledge Engine: điều cần hiểu + giới hạn; Entertainment Engine: niềm vui theo dõi + chất liệu cụ thể; Narrative Engine: điều gì tiến triển và được trả. Đây là giả thuyết sáng tạo, không bắt hài/nghịch lý, không viết lời/shot.]
    - *Giá trị Người xem (`Viewer Value`):* **Click Promise:** [...] · **Viewing Value:** [...] · **Payoff Value:** [...] · **Memory Value:** [...] · **Channel Value:** [...]
 6. **Thông điệp đọng lại cụ thể (`Takeaway Insight`):** [1–2 câu nhận thức cụ thể, được bằng chứng hỗ trợ và dễ nhớ — không viết câu triết lý chung chung]
 7. **Kết luận Định dạng, Thời lượng Tự nhiên & Phạm vi Layer 0:**

@@ -1,7 +1,7 @@
 """A picture fitted into the frame on its own backdrop colour, with a motion (VK-04, VK-07)."""
 from __future__ import annotations
 
-from vidkit.core import Affine, Canvas, Crop, Ctx, ImageSampler, Picture, Span
+from vidkit.core import Affine, Canvas, Crop, Ctx, ImageSampler, Picture, Rect, Span
 from vidkit.scene import Layer, LayerKind
 
 from ..contracts.motion import Motion
@@ -27,7 +27,8 @@ class ImageLayer(Layer):
     text = ""
 
     def __init__(self, picture: Picture, span: Span | tuple[float, float], source: str, motion: Motion | None = None,
-                 sampler: ImageSampler | None = None, transparent: bool = False) -> None:
+                 sampler: ImageSampler | None = None, transparent: bool = False, subjects: tuple[Rect, ...] = ()) -> None:
+        self._subjects = tuple(subjects)
         self._picture, self._span, self._source, self._sampler = picture, Span.from_value(span), source, sampler
         self._motion = motion if motion is not None else MicroPush()
         self._transparent = bool(transparent)
@@ -47,6 +48,19 @@ class ImageLayer(Layer):
     @property
     def picture(self) -> Picture:
         return self._picture
+
+    def protected_regions(self, t: float, size: tuple[int, int]) -> tuple[Rect, ...]:
+        """The `subjects` the scene file declares for this picture (pixels of the picture), mapped to the frame as `draw` fits and zooms it.
+
+        >>> from PIL import Image
+        >>> pic = Picture(Image.new("RGBA", (8, 4), (0, 0, 0, 255)), (0, 0, 0))
+        >>> ImageLayer(pic, (0.0, 2.0), "x", subjects=(Rect(0, 0, 8, 4),)).protected_regions(0.0, (16, 16))[0]
+        Rect(x0=0.0, y0=4.0, x1=16.0, y1=12.0)
+        """
+        w, h = size
+        iw, ih = self._picture.image.size
+        s = min(w / iw, h / ih) * self._motion.scale_at(t - self._span[0])
+        return tuple(Rect((r.x0 - iw / 2) * s + w / 2, (r.y0 - ih / 2) * s + h / 2, (r.x1 - iw / 2) * s + w / 2, (r.y1 - ih / 2) * s + h / 2) for r in self._subjects)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         w, h = canvas.size

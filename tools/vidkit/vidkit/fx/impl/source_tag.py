@@ -37,7 +37,7 @@ class SourceTag(Overlay):
 
     def __init__(self, category: str, text: str, span: Span | tuple[float, float], country: str = "",
                  badge: str | None = None, y: float = 0.08, x: float | None = None,
-                 edge: float = 0.3, size: int = 36, style: CardStyle | None = None) -> None:
+                 edge: float = 0.3, size: int = 36, style: CardStyle | None = None, panel: bool = True) -> None:
         cat_lower = category.strip().lower()
         if cat_lower not in SOURCE_CATEGORIES:
             raise VidkitError(
@@ -58,6 +58,7 @@ class SourceTag(Overlay):
         self._edge = edge
         self._size = size
         self._style = style if style is not None else PanelCardStyle()
+        self._panel = bool(panel)
         self._cache: OrderedDict = OrderedDict()
 
     @property
@@ -82,12 +83,7 @@ class SourceTag(Overlay):
 
     @property
     def text(self) -> str:
-        parts = [self._badge]
-        if self._country:
-            parts.append(self._country)
-        if self._detail:
-            parts.append(self._detail)
-        return " · ".join(parts)
+        return " · ".join(p for p in (self._badge, self._country, self._detail) if p)
 
     def amount(self, t: float) -> float:
         return fade(t, self._span[0], self._span[1], self._edge)
@@ -134,10 +130,17 @@ class SourceTag(Overlay):
         detail_lines = list(ctx.text.wrap(self._detail, detail_font, max_wrap, balance=False)) if self._detail else []
         pad_bx, pad_by, pad_h, pad_v, gap_c, gap_v = self._spacing(k, bool(detail_lines))
         compact = self._is_compact()
-        badge_w = measure_spaced(self._badge, badge_font, ctx.theme.caps_tracking)
-        pill_w, pill_h = badge_w + pad_bx * 2, round(badge_fs * (1.22 if compact else 1.35)) + pad_by * 2
+        if not self._panel:
+            pad_h, pad_v = 0, 0
+        has_badge = bool(self._badge)
+        has_header = has_badge or bool(self._country)
+        badge_w = measure_spaced(self._badge, badge_font, ctx.theme.caps_tracking) if has_badge else 0.0
+        pill_w = (badge_w + (pad_bx * 2 if self._panel else 0)) if has_badge else 0.0
+        pill_h = (round(badge_fs * (1.22 if compact else 1.35)) + (pad_by * 2 if self._panel else 0)) if has_badge else (round(country_font.size * 1.2) if has_header else 0)
+        if not has_header:
+            gap_v = 0
         country_w = measure_spaced(self._country.upper(), country_font, ctx.theme.caps_tracking) if self._country else 0.0
-        header_w = pill_w + (gap_c + country_w if self._country else 0.0)
+        header_w = pill_w + (gap_c + country_w if self._country and has_badge else country_w)
         detail_w = max((detail_font.getlength(line) for line in detail_lines), default=0.0)
         card_w = max(header_w, detail_w) + pad_h * 2
         line_h = round(detail_fs * (1.22 if compact else 1.30))
@@ -167,7 +170,7 @@ class SourceTag(Overlay):
         px0, py0 = origin
         pill_w, pill_h, pbx, pby, pad_h, pad_v, _, _ = dims
         compact = self._is_compact()
-        if ctx.theme.panel_opacity > 0.0:
+        if self._panel and ctx.theme.panel_opacity > 0.0:
             # Subtle documentary glass fill & outline (0.68 fill cap, 105 outline alpha) when compact.
             panel_op = min(ctx.theme.panel_opacity, 0.68) if compact else ctx.theme.panel_opacity
             card_r = round((min(ctx.theme.corner_radius, 5) if compact else ctx.theme.corner_radius) * k)
@@ -175,12 +178,17 @@ class SourceTag(Overlay):
             d.rounded_rectangle((x0 - px0, y0 - py0, x1 - px0, y1 - py0), radius=card_r,
                                 fill=self._style.fill(ctx.theme) + (round(255 * amount * panel_op),),
                                 outline=self._style.outline(ctx.theme) + (out_a,), width=rule_w)
-        pill_box = (x0 + pad_h - px0, y0 + pad_v - py0, x0 + pad_h + pill_w - px0, y0 + pad_v + pill_h - py0)
-        pill_r, pill_a = max(1, round((2.5 if compact else 4) * k)), round((230 if compact else 255) * amount)
-        d.rounded_rectangle(pill_box, radius=pill_r, fill=self._category_colour(ctx.theme) + (pill_a,))
-        draw_spaced(d, (x0 + pad_h + pbx - px0, y0 + pad_v + pby - py0), self._badge, badge_font, (255, 255, 255, pill_a), ctx.theme.caps_tracking)
+        if self._badge:
+            pill_box = (x0 + pad_h - px0, y0 + pad_v - py0, x0 + pad_h + pill_w - px0, y0 + pad_v + pill_h - py0)
+            pill_r, pill_a = max(1, round((2.5 if compact else 4) * k)), round((230 if compact else 255) * amount)
+            if self._panel:
+                d.rounded_rectangle(pill_box, radius=pill_r, fill=self._category_colour(ctx.theme) + (pill_a,))
+                draw_spaced(d, (x0 + pad_h + pbx - px0, y0 + pad_v + pby - py0), self._badge, badge_font, (255, 255, 255, pill_a), ctx.theme.caps_tracking)
+            else:
+                draw_spaced(d, (x0 + pad_h - px0, y0 + pad_v - py0), self._badge, badge_font, self._style.accent(ctx.theme) + (round(255 * amount),), ctx.theme.caps_tracking)
         if self._country:
-            cx, cy = x0 + pad_h + pill_w + gap_c - px0, y0 + pad_v + round((pill_h - country_font.size) / 2) - py0
+            cx = x0 + pad_h + (pill_w + gap_c if self._badge else 0) - px0
+            cy = y0 + pad_v + (round((pill_h - country_font.size) / 2) if self._badge else 0) - py0
             draw_spaced(d, (cx, cy), self._country.upper(), country_font, self._style.accent(ctx.theme) + (round(255 * amount),), ctx.theme.caps_tracking)
 
     def _paint_patch(self, frame_size: tuple[int, int], ctx: Ctx, amount: float) -> ImagePatch:
@@ -202,8 +210,9 @@ class SourceTag(Overlay):
         gap_c = self._spacing(k, bool(lines))[4]
         self._draw_chrome(d, (px0, py0), box, dims, country_font, badge_font, k, rule_w, amount, ctx, gap_c)
         cur_y = y0 + pad_v + pill_h + gap_v - py0
-        text_col = self._style.ink(ctx.theme) if ctx.theme.panel_opacity > 0.0 else ctx.theme.text
-        stroke_kwargs = {} if ctx.theme.panel_opacity > 0.0 else {"stroke_width": max(1, round(2 * k)), "stroke_fill": ctx.theme.stroke + (round(255 * amount),)}
+        use_panel = self._panel and ctx.theme.panel_opacity > 0.0
+        text_col = self._style.ink(ctx.theme) if use_panel else ctx.theme.text
+        stroke_kwargs = {} if use_panel else {"stroke_width": max(1, round(2 * k)), "stroke_fill": ctx.theme.stroke + (round(255 * amount),)}
         for line in lines:
             d.text((x0 + pad_h - px0, cur_y), line, font=detail_font, fill=text_col + (round(255 * amount),), anchor="lt", **stroke_kwargs)
             cur_y += line_h

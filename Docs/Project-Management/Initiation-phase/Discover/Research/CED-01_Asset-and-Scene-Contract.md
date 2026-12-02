@@ -1,14 +1,14 @@
 # CED-01 — Contract asset, scene và phép thử đầu tiên
 
-**Version:** 0.1 — 2026-11-29
-**Status:** Design proposal; chưa là schema/capability đã chạy. EPIC-032D dùng đầu ra C và [audit](CED-01_Production-Method-Audit.md).
-**Authority:** D-181/D-182/D-183. Engine vẫn là Hybrid vidkit + Remotion VK-91.
+**Version:** 0.2 — 2026-11-29
+**Status:** Design updated after `D-184` and `EPIC-029..031` completion (`b12b1851`); ready for independent review (`EPIC-032D`).
+**Authority:** D-181/D-182/D-183/[D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md). Engine vẫn là Hybrid vidkit + Remotion VK-91.
 
 ## At a glance
 
-Dùng `project.json` + `scenes.json` hiện có. Các lớp native tiếp tục trong `scenes[].layers` theo thứ tự dưới→trên. Cảnh illustration nhiều plane dùng `motions` và FX-17 qua bridge hiện có; chỉ thêm component hữu hạn nếu cần cho treatment được chốt. Không tạo animation engine, registry hoặc YAML timeline thứ hai.
+Dùng `project.json` + `scenes.json` hiện có (giữ nguyên bảng storyboard 10 cột và thang `L0–L4`, không thêm `M0–M4`). Các lớp native tiếp tục trong `scenes[].layers` theo thứ tự dưới→trên. Cảnh illustration nhiều plane dùng `FX-02` nhiều camera/`transparent: true` (đã chạy thực tế ở `VP-025_vi`, §8) hoặc `motions` + `FX-17` qua bridge hiện có; chỉ thêm component hữu hạn nếu gặp gap thật. Không tạo animation engine, registry hoặc YAML timeline thứ hai.
 
-**Trial đề xuất:** Một cảnh không lời 12 giây, camera push chậm nhìn qua fence vào watchtower/rural landscape, có hai hoặc ba plane thật và sound minh họa. Đây là technical preview của treatment, không phải bản final hoặc khẳng định một sự kiện ở Long An đã được quay lại. Chưa tạo ảnh/MP4.
+**Mục tiêu Phase 2 (`D-184`):** Làm lại đúng cảnh thử không lời 12 giây tại `VP-025_vi` (cổng/bốt gác thấp dựa `VA-24b`, bối cảnh đồng bằng Nam Bộ chuẩn `CED-01`, độ phân giải gốc `>= 1920×1080` + overscan, tách tệp cảnh qua `include`, và nhãn disclosure nhỏ gọn cố định `0.0s → cuối cảnh` không hộp xám/không fade). Đây là technical & aesthetic scene proof, không phải bản final của cả tập.
 
 **Gate cần giải quyết:** Blueprint đang approved ở `long/03_DIRECTOR_BLUEPRINT.md` ghi Track EN archive-only. `long/vi/05_SCRIPT.md` còn Draft ngày 25/11; không thể dùng phê duyệt EN như ký sẵn hướng CED VI. Trước F/I cần bind phạm vi creative/treatment của variant VI đúng human gate hiện có, không đổi bản EN.
 
@@ -46,7 +46,7 @@ Sidecar layer plan là thông tin thiết kế/bằng chứng, không phải tim
 | Intent | Current entry / symbol | Mapping | Status |
 | :--- | :--- | :--- | :--- |
 | Frame rate/size/language | project.json composition/lang | 1920×1080, fps24 cho CED VI | Có code/spike, chưa chạy lại CED |
-| Asset locations | scenes.json pictures; motions[id].assets | Key→file trong project.images; hash vào bridge/cache | Có cơ chế |
+| Asset locations & per-beat split | scenes.json pictures/include; motions[id].assets | Key→file trong project.images; từng cảnh có thể tách thành `scenes/<tên_cảnh>.json` (ví dụ `scenes/SC-1.json` qua `video-scenes-split` hoặc `scenes/S001/scene.json`) nhờ `include` (`VK-99`, EPIC-029F) | Đã có & test (`b12b1851`) |
 | Native archive/data | scenes[].layers và fx catalogue | Archive/evidence/map giữ native FX và provenance | Có cơ chế |
 | Illustration composition | motions[id].component/alpha/seconds/props | Bridge payload theo resolve_project_motions; FX-17 plays motion id | Có cơ chế chung, chưa có component CED tổng quát |
 | Native layer order | SCENE_KEYS.layers | Thứ tự list là z-order | Có contract |
@@ -90,31 +90,50 @@ Tên field và exact type sẽ được E khóa trong schema component khi giả
 
 **Commands dự kiến sau khi E khóa đường code:** `node --test tools/vidkit/remotion/tests/cinematic-layer-scene.test.mjs`; `npm --prefix tools/vidkit/remotion run typecheck`; test bridge hiện có phù hợp và actual render qua vidkit. Đây là tên test mới dự kiến, chưa tồn tại/chưa chạy. DoR của E phải chỉ rõ source symbols, các file mới và actual commands trước Ready.
 
-## 6. Trial asset/motion brief to lock before F
+## 6. Trial asset/motion brief to lock for F (`D-184`)
 
-Một master wide 16:9 nhìn qua fence vào tower/rural setting; không người/xe hành động, không hàm ý kiểm tra/đột kích. Master là tranh T8, không phục dựng đúng một ngôi làng được định danh. Period detail phải dựa reference trong dossier; không tạo địa danh/date giả trên tranh.
+Một master wide 16:9 bối cảnh **đồng bằng Nam Bộ phẳng (không đồi núi anime)** nhìn qua hàng rào tre tiền cảnh vào cổng/bốt gác thấp (theo `VA-24b`); không người/xe hành động, không hàm ý kiểm tra/đột kích. Master là tranh T8 bám chuẩn 9 màu & chất liệu báo chí `CED-01`, **ưu tiên truyền trực tiếp tham chiếu vật thật `VA-24b` khi tạo hình**, không phục dựng đúng một ngôi làng được định danh và không tạo địa danh/date giả trên tranh.
 
-Motion economy: background/main landscape+tower có thể gộp; fence foreground độc lập để tạo parallax; chỉ tách sky/distant plane nếu depth motion cần và recomposition vẫn đạt. Không yêu cầu 6 layer theo số lượng vật thể. Camera chậm, displacement đủ thấy depth nhưng không lộ nền; config endpoints khóa sau master chọn. Sound là ambience minh họa đã có quyền, không gunfire/footstep implied event. Nhãn “Minh họa nghệ thuật” được dựng riêng.
+Motion economy: background/main landscape + bốt gác thấp có thể gộp; fence + bụi tre foreground độc lập để tạo parallax; chỉ tách sky/distant plane nếu depth motion cần và recomposition vẫn đạt. Không yêu cầu 6 layer theo số lượng vật thể. Camera chậm, displacement đủ thấy depth nhưng không lộ nền; config endpoints khóa sau master chọn. Sound là ambience minh họa đã có quyền, không gunfire/footstep implied event. Nhãn “Minh họa nghệ thuật” được dựng riêng bằng `FX-19` không hộp/không fade (`E`).
 
-File đích sau khi đủ điều kiện: video folder AMN-13 trong worktree wip/amn13, `long/vi/preview/ced01-scene/` và project VP mới được cấp từ index lúc thực hiện. Master/plates/cutouts giữ dưới 50 MiB mỗi file. Chưa cấp asset/VP ID giả như đã tồn tại.
+File đích: worktree `wip/amn13`, thư mục video `who-controlled-the-village/long/vi/preview/ced01-scene/` và dự án `who-controlled-the-village/produce/VP-025_vi/`. Master/plates/cutouts giữ dưới 50 MiB mỗi file và độ phân giải gốc `>= 1920×1080` (+ overscan).
 
-## 6.1 Candidate test envelope — đề xuất, chưa khóa production
+## 6.1 Trial envelope — sau VP-025_vi & D-184
 
 - **Narrative anchor:** F-04 của `who-controlled-the-village/02_SOURCE_DOSSIER.md`, nguồn SRC-444, đoạn 4–6: báo cáo nêu thiếu quân và chính sách cấm lực lượng chính quy di chuyển sau tối. Tranh không được tự chứng minh bố trí ấp hay hoạt động diễn ra tại một địa điểm cụ thể.
-- **Shot kỹ thuật:** 12.0 giây, 1920×1080, 24 fps (288 khung); không lời, không người, không hành động; bờ rào tiền cảnh tách khỏi mặt đất/chòi canh; nền trời chỉ tách khi cần. Đây là thông số thử đề xuất, không phải timing đã chốt theo narration VI.
-- **Camera envelope đề xuất:** push 1.00→1.04, fence lệch ngang tối đa 2% chiều rộng khung; kiểm đầu, giữa, cuối và toàn video. Ghi lại thông số sau khi master và khả năng engine được khóa.
-- **Source/reference:** dossier có VA-17/18, VA-24 là tư liệu bối cảnh; phải kiểm file gốc, quyền và phạm vi ảnh từng VA trước khi dùng làm reference. Không gán chúng là hình của ấp cụ thể khi record không chứng minh. Master và các PNG layer chưa tồn tại.
+- **Shot kỹ thuật:** 12.0 giây, 1920×1080, 24 fps (288 khung); không lời, không người, không hành động; bờ rào tiền cảnh tách khỏi mặt đất/cổng gác thấp (`VA-24b`). Timing silence/SRT vẫn chỉ là neo kỹ thuật 12s chưa ghép thoại.
+- **Camera envelope:** push chậm (ví dụ w1920→1820 trên bản native `>= 1920×1080` + overscan), foreground dịch chuyển ngang vừa đủ parallax (≤ 2% chiều rộng khung); kiểm đầu, giữa, cuối và toàn video.
+- **Source/reference:** đã kiểm `VA-24b` (`6s`, `14s`) là cổng/chốt thấp và hàng rào, không có tháp canh cao (`§8`). Dùng trực tiếp khung `VA-24b` làm ảnh tham chiếu vật thật theo `D-184`. Bản thử đầu `VP-025_vi` (`1672×941`) còn anime & thấp hơn 1080p nên F sẽ tạo lại bộ master/plates đạt chuẩn.
 - **Đối chiếu master:** khi ghép tại frame gốc phải giữ vị trí tiêu điểm, đường chân trời, tỷ lệ và hướng sáng; kiểm pixel/biên thủ công trên composite, alpha trên nền sáng/tối, vùng lộ khi camera di chuyển và xem video thật. Sai khác có chủ ý phải ghi rõ.
-- **Âm thanh:** ambience minh họa từ stock có quyền, chọn mã sau kiểm; không bước chân, súng hoặc âm thanh hàm ý một sự kiện chưa được chứng minh. Nhãn T8 dựng riêng.
+- **Âm thanh:** ambience minh họa (`BGM-19` hoặc ambience stock có quyền); không bước chân, súng hoặc âm thanh hàm ý sự kiện chưa được chứng minh. Nhãn T8 dùng dòng chú thích nhỏ gọn cố định `0.0s → end`.
 
-Cảnh là ứng viên thử kỹ thuật. Không được đánh dấu E/F Ready cho tới khi ghi evidence bàn giao theo D-181, reference và asset thực được chọn, kiểm track VI và contract chính xác; không biến các thông số đề xuất này thành kết quả đã đo.
+## 7. Handoff and locked DoR for E and F (`D-184`)
 
-## 7. Handoff and blockers
+**Điều kiện D-181 & Bàn giao Phase 2 ([D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)):** Owner đã mở khóa `E/F/G` dùng playbook `C` và bộ `vidkit` hiện có (`include` `VK-99`, `video-storyboard --scenes` `VK-101`, `--json` `VK-100`). Thực nghiệm `VP-025_vi` cho thấy native `FX-02` + `transparent: true` + dual `cameras` đã dựng được 2-plane parallax (`1920×1080 @ 24 fps`), **không cần thêm `CinematicLayerScene` trong Phase 2**. Hai khóa DoR cụ thể cho `E` và `F`:
+1. **Khóa kỹ thuật cho `EPIC-032E` (Disclosure T8 gọn cố định, `D-184`):**
+   - Kiểm tra code cho thấy `FX-19` (`SourceTag` trong `tools/vidkit/vidkit/fx/impl/source_tag.py`) đang cố định `edge=0.3` (mờ ở `0.0s` và `11.9s`) và luôn vẽ hộp nền khi `theme.panel_opacity > 0`; trong khi `FX-07` cũng cố định `edge=0.45`, còn `scene.source` (`SourceLineLayer`) không đáp ứng `AiDisclosureRule` (`tools/vidkit/vidkit/qa/impl/ai_disclosure_rule.py` bắt buộc `FX-19` cho ảnh AI).
+   - **Giải pháp khóa cho `E`:** mở rộng `FX-19` theo đúng mẫu `FX-07/09/10` bằng hai tham số tùy chọn giữ tương thích ngược 100%: `panel: bool = True` (khi `False`, vẽ dòng chữ gọn có viền không hộp nền) và `edge: float = 0.3` (khi `0.0`, `amount(t) == 1.0` suốt `0.0s → end`, không fade). Cập nhật chính xác các symbol: `tools/vidkit/vidkit/fx/impl/source_tag.py` (`SourceTag`), `tools/vidkit/vidkit/project/models/caption_layer_specs.py` (`SourceTagLayerSpec`), `tools/vidkit/vidkit/project/impl/caption_factories.py` (`SourceTagFactory`), `tools/vidkit/vidkit/project/models/fx_keys_rich.py` (`FX-19`), sinh lại `tools/vidkit/docs/fx/KEYS.md` và `tools/vidkit/docs/schema/*.schema.json`.
+   - **Lệnh kiểm cho `E`:** `python -m unittest tests.unit.fx.test_source_tag_dateline tests.module.fx.test_source_tag_dateline tests.module.qa.test_lint_rules tests.module.project.test_scene_key_catalogue tests.module.project.test_scene_schema tests.module.architecture.test_classes tests.module.architecture.test_dependencies -v` (kiểm `FX-19` `panel=False, edge=0.0` giữ đục 100% tại `t=0.0` và `t=end`, không vẽ hộp nền, vẫn qua `AiDisclosureRule`).
+2. **Khóa thực thi cho `EPIC-032F` (Làm lại cảnh thử `VP-025_vi` trên `wip/amn13`):**
+   - Tạo lại `KF_gate_v002` + `BG_gate_clean_v002` + `FG_bamboo_v002` **độ phân giải gốc `>= 1920×1080` (+ overscan)**, **ưu tiên truyền ảnh tham chiếu `VA-24b` (`REF_VA24b_*.png`)**, bám đúng bảng màu/chất liệu `CED-01` và địa hình đồng bằng Nam Bộ phẳng.
+   - Tách cảnh con bằng `include` (`scenes/SC-1.json`, `VK-99`), đặt `FX-19` với `"panel": false, "edge": 0.0`, dựng lại `CED01_gate_12s_sample.mp4` (`24 fps`), chạy `video-review --json` và kiểm các khung `0.0s`, `6.0s`, `12.0s` + toàn video/audio ở `G`.
 
-**Prérequis D-181 :** Avant toute ouverture de E/F, consigner la remise du pipeline Tầng 5 → 6 par Owner et les éléments concrets verrouillés. Le statut « technical sample » ne dispense pas de cette condition. SRC-523 fournit la proposition, mais sa complétude doit être vérifiée et enregistrée.
+**Creative dependency tìm được:** Bản VI 05_SCRIPT hiện Draft, shared Blueprint đang EN. Trước mở pilot dài I vẫn cần xác định scope revalidation của hướng VI CED ở HG-1; không dùng D-183/D-184 để ký sẵn `HG-2`/`HG-3`.
 
-**Design/implementation boundary:** Mapping và giới hạn đã rõ; E chưa Ready khi creative brief chưa bind và chưa có exact schema/test baseline. Không gọi việc chưa chọn renderer treatment là “capability missing”.
+**Next:** Sau khi review độc lập `C/D` PASS, thực thi ngay `E` trên `main`, rồi `F` và `G` trên `wip/amn13`.
 
-**Creative dependency tìm được:** Bản VI 05_SCRIPT hiện Draft, shared Blueprint đang EN. Trước mở I cần xác định scope revalidation của hướng VI CED ở HG-1; script VI theo bản EN F+ cần kiểm lại. Trước F, trial visual brief phải đúng hướng đã duyệt hoặc được ghi rõ là technical sample không phải pre-production pass của cả phim. Không dùng approval epic hoặc D-183 để ký sẵn gate nội dung.
+## 8. Actual trial baseline 1 — 2026-11-29 (technical proof trước `D-184`)
 
-**Next:** Review độc lập C/D; khóa visual pilot brief/variant theo gate hiện hữu; rồi làm Ready contract E/F với exact symbols/assets/timing đã chốt. Chưa có generation/render hoặc final build từ tài liệu này.
+Theo yêu cầu Owner tiếp tục và dựng thử, đã lưu phần kế hoạch ở commit `03e87499` và fast-forward worktree `wip/amn13` từ main. Trial artifacts nằm tại `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/preview/ced01-scene/` và dự án tạo bằng `video-new` tại `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/produce/VP-025_vi/`.
+
+Reference thực: VA-24b từ `the-fence-around-the-village/assets/clips/VA-24b_NARA_652988_hamlet-gate-watchtower.mp4`, khung 6 và 14 giây. Đã xem reference: chi tiết là cổng/chốt thấp và hàng rào, không xác minh được tháp cao. Vì vậy master dùng guard shelter thấp; minh họa khái quát, không gán chính xác cho một ấp Long An.
+
+Ba generation call thành công: master; inpaint clean background; extract foreground RGBA. Native 1672×941, cùng canvas; alpha foreground 0..255. Assets không tự là chứng cứ. Không phát sinh dịch vụ/model/paid plan mới; chi phí generation chưa đo.
+
+**Mapping đã chạy:** `scenes.SC-1.cameras.bg` và `.fg` gắn pictures; hai `FX-02`, lớp fg `transparent:true`, cùng span `[0,end]`. Camera bg x836→848, y470.5, w1600→1540; fg x836→820, y470.5, w1600→1510; keys t0→12 giây. Nhạc BGM-19; silence/SRT là timing anchor, không có lời dẫn. Native source label FX-19 có text “Minh họa nghệ thuật · Thử nghiệm CED-01”.
+
+`video-build --quality sample --workers 2 --json` hoàn tất 57.24 giây; ffprobe xác nhận 1920×1080, 24 fps, 288 khung, 12.0 giây, có audio; 2,237,383 bytes. Dùng native vidkit hiện có, chưa cần CinematicLayerScene mới. Đề xuất component §4 chỉ giữ làm phương án nếu scene khác chứng minh gap.
+
+**Giới hạn:** Native source thấp hơn 1080p, output sample có upscale; chưa được coi đạt final resolution. Đã xem một khung giữa, chưa review toàn motion hoặc nghe mix. Master/layer registration cần review tiếp. C/D và E/F không tự hoàn thành chỉ vì build thành công.
+
+**Next:** Review độc lập contract và actual sample; khóa contract E/F từ file cấu hình thực. Giữ mọi tiêu chí chưa được kiểm là chưa đạt.

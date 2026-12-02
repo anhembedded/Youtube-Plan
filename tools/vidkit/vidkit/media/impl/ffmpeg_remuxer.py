@@ -7,8 +7,11 @@ import subprocess
 import time
 from pathlib import Path
 
+from vidkit.core import SubtitleTrack
+
 from ..contracts.remuxer import MediaRemuxer
 from ..models.errors import MediaError, ToolNotFound
+from .subtitle_args import stream_args
 
 __all__ = ["FfmpegRemuxer"]
 
@@ -16,7 +19,7 @@ __all__ = ["FfmpegRemuxer"]
 class FfmpegRemuxer(MediaRemuxer):
     """Copies the H.264 video stream (`-c:v copy`) and encodes the mixed audio as AAC.
 
-    >>> cmd = FfmpegRemuxer.command("ffmpeg", Path("in.mp4"), Path("mix.wav"), Path("out.mp4"))
+    >>> cmd = FfmpegRemuxer.command("ffmpeg", Path("in.mkv"), Path("mix.wav"), Path("out.mkv"), 2.0)
     >>> ("-c:v" in cmd and "copy" in cmd and "-c:a" in cmd and "aac" in cmd)
     True
     """
@@ -25,21 +28,17 @@ class FfmpegRemuxer(MediaRemuxer):
         self.executable = ffmpeg
 
     @staticmethod
-    def command(exe: str, video_in: Path, audio_in: Path, video_out: Path) -> list[str]:
-        """Build the ffmpeg remux command list (pure)."""
-        return [
-            exe, "-y", "-loglevel", "error",
-            "-i", video_in.as_posix(),
-            "-i", audio_in.as_posix(),
-            "-map", "0:v:0", "-map", "1:a:0",
-            "-c:v", "copy",
-            "-c:a", "aac", "-b:a", "192k",
-            "-movflags", "+faststart",
-            "-shortest",
-            video_out.as_posix(),
-        ]
+    def command(exe: str, video_in: Path, audio_in: Path, video_out: Path, seconds: float, subtitle: SubtitleTrack | None = None) -> list[str]:
+        """Build the ffmpeg remux command list (pure). The old track is never copied and nothing ends at the shortest stream: the last cue would be lost."""
+        inputs = ["-i", video_in.as_posix(), "-i", audio_in.as_posix()]
+        maps = ["-map", "0:v:0", "-map", "1:a:0"]
+        if subtitle is not None:
+            inputs += ["-i", subtitle.path.as_posix()]
+            maps += ["-map", "2:s:0"]
+        return [exe, "-y", "-loglevel", "error", *inputs, *maps, "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                *stream_args(True, subtitle), "-t", f"{seconds:g}", video_out.as_posix()]
 
-    def remux_audio(self, video_in: Path, audio_in: Path, video_out: Path) -> None:
+    def remux_audio(self, video_in: Path, audio_in: Path, video_out: Path, seconds: float, subtitle: SubtitleTrack | None = None) -> None:
         """Mux `audio_in` onto `video_in`'s video stream and write `video_out`."""
         exe = shutil.which(self.executable)
         if exe is None:
@@ -48,7 +47,7 @@ class FfmpegRemuxer(MediaRemuxer):
         in_place = src.resolve() == dst.resolve()
         target = dst.with_name(f".{dst.stem}.remux_tmp{dst.suffix}") if in_place else dst
         try:
-            proc = subprocess.run(self.command(exe, src, aud, target), capture_output=True, text=True)
+            proc = subprocess.run(self.command(exe, src, aud, target, seconds, subtitle), capture_output=True, text=True)
             if proc.returncode != 0:
                 raise MediaError(f"ffmpeg remux failed: {proc.stderr.strip()}", file=str(dst), fix="check that the input video and audio files are valid")
             if in_place:

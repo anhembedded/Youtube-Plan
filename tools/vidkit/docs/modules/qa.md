@@ -59,6 +59,8 @@ flowchart LR
 | `Linter` (cổng), `RuleLinter(rules)` | `run(scene)` | chạy mọi quy tắc theo thứ tự, nối các phát hiện | — |
 | `StillnessRule(max_seconds, ignore_from=None)` | `check` | báo mỗi khoảng dài hơn `max_seconds` (khoảng đúng bằng ngưỡng không bị báo, dung sai 1e-6 giây cho sai số số thực; khoảng bị cắt ở độ dài video; lớp có khoảng hiện rỗng không tính là chuyển động) không lớp nào đang hiện **khai** chuyển động; lớp `known = False` tính như đang chuyển động (và bị `UnknownLayerRule` cảnh báo); không báo sau `ignore_from` (thẻ cuối chủ ý đứng yên) | `ValueError` khi `max_seconds <= 0` |
 | `SourceLineRule` | `check` | mỗi lớp ảnh phải có `source` khác rỗng và một lớp `source_line` cùng cảnh, cùng chữ, phủ hết khoảng hiện của ảnh; thấy cả lớp trong cảnh nối tiếp | — |
+| `SubjectRule(ctx, pointers, step=0.25)`, `SafeAreaRule(ctx, area, pointers, step=0.25)`, `ContrastRule(ctx, minimum, pointers, ring=6, probes=12)`, `GlyphRule(ctx, motion_texts, pointers)` | `LINT-SUBJECT` (chữ đè vùng `subjects`), `LINT-SAFE-AREA` (chữ vào dải nền tảng che), `LINT-CONTRAST` (một thời điểm mỗi lớp `glyph_only`: vẽ lớp trên nền đen và nền trắng lấy nét chữ, màu chữ, viền, nền là trung vị độ sáng trong vành `ring`; đạt khi tỉ số WCAG ≥ min hoặc có viền đạt; bỏ qua lúc có lớp chuyển động), `LINT-GLYPH` (ký tự thiếu ở mọi phông của `faces()`); `pointers` là `id(lớp) -> "<tệp>#<pointer>"`; mỗi `Finding` có `pointer`, `fix` (VK-108) | `ValueError` khi giới hạn sai |
+| `ink_rects(layer, local_t, ctx, size)`, `items(scene)` | hàm chung: hộp mực của lớp bản đồ (`TextOverlapRule` và `video-frame --info` dùng cùng hàm, VK-107); mọi lớp với giây của video (`qa.Item`) | — |
 | `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây **và tại lúc mỗi chữ xuất hiện** (nên chữ ngắn không bị sót), `bounds` của các lớp chữ, nhãn/thẻ bản đồ `MapPlate.label_rects` (`VK-88`, D-154), hộp `FootageLayer.text_rects` (`layout_boxes`, VK-91 — kiểm cả va chạm với phụ đề `FX-14` và `band`), và dòng nguồn đang hiện không được giao nhau; mỗi cặp báo một lần ở **giây lấy mẫu đầu tiên thấy chồng** | `ValueError` khi `step <= 0` |
 | `TransitionFloorRule(floor)` | `check` | mỗi `Join` **có chồng khung (`frames` ≥ 1)** mà chuyển cảnh khai `min_luma` dưới `floor` là một phát hiện (kênh giữ trên 26 của 255; độ sáng tính theo trọng số 0,299/0,587/0,114; cắt cứng thì không có chuyển cảnh để kiểm; **chuỗi lồng trong chuỗi chưa được duyệt**, chỉ các `Join` của cảnh ngoài; khung tối nhất thực tế của một chuyển cảnh N khung sáng hơn sàn vì không có khung nào đúng `u = 0,5`, nên quy tắc thận trọng) | — |
 | `UnknownLayerRule` | `check` | mỗi lớp `known = False` là một cảnh báo | — |
@@ -128,10 +130,10 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 
 ```mermaid
 classDiagram
-  class MediaMeter { <<abstract>> levels black freeze silence luma }
+  class MediaMeter { <<abstract>> levels levels_between mean_between black freeze silence luma }
   class FrameGrabber { <<abstract>> grab(path, second, width) / grab_many(path, seconds, width) }
   class VideoChecks { <<abstract>> rows(path, seconds, fps, cues) }
-  class SheetMaker { <<abstract>> make(path, times, out) }
+  class SheetMaker { <<abstract>> make(path, times, out) / tile(frames, out) }
   VideoChecks <|-- MeterVideoChecks
   SheetMaker <|-- GridSheetMaker
   MeterVideoChecks o-- MediaMeter
@@ -145,6 +147,7 @@ classDiagram
 | `ReviewProfile` | mọi ngưỡng của rubric (−14 LUFS ± 1, đỉnh −1,0 dBTP, nghỉ 0,8 giây, đen 0,1 giây, đứng yên 1,5 giây, nhịp cắt, 20 ký tự mỗi giây, 42 ký tự, 2 dòng, cue 0,8 giây); mỗi ngưỡng ghi hàng rubric của nó; là giá trị của kênh nên gói ngách đưa bản riêng (D-076) | `ValueError` khi dung sai âm hay thời gian không dương |
 | `MeterVideoChecks(meter, profile)` | `rows(path, seconds, fps, cues)`: `AU-1` đến `AU-5`, `VI-1` đến `VI-3`, `MO-0`, `MO-8` đến `MO-10`, và `TX-1` đến `TX-4` khi có cue; mỗi hàng `PASS`, `FLAG`, `REVIEW` hay `INFO`; các khung được đọc một lần cho cả hàng chớp sáng lẫn hàng chuyển động; đo không được thì `FLAG`, không bao giờ `PASS` | `MediaError` từ máy đo |
 | `GridSheetMaker(grabber, tile=270, columns=4, per_sheet=12)` | một khung mỗi giây (lấy cả trang qua `grab_many`, EPIC-014B), ô 270 điểm ảnh, nhãn giây màu vàng trên nền xám đậm, trang `sheet_01.png`...; video 73 giây ra 7 trang (VK-27) | `ValueError` khi cỡ dưới 1 |
+| `GridSheetMaker.tile(frames, out)` | ghép các khung đã có, mỗi khung một nhãn chữ (`12.5s SC-3`); `make` lấy khung từ tệp rồi gọi `tile` với nhãn `f"{t:.1f}s"`, nên tờ của `video-review` giữ nguyên byte (VK-106); độ rộng ô là thuộc tính `tile_width` | — |
 | `FfmpegMeter`, `FfmpegFrameGrabber` (trong `media`) | cài hai cổng bằng ffmpeg | `MediaError` nêu tệp |
 | Lệnh `video-review` (trong `project`) | in bảng Markdown và đường dẫn các trang; thoát 1 khi có hàng `FLAG`, hàng `REVIEW` cần người xem | |
 
@@ -159,3 +162,7 @@ classDiagram
 
 ## 13. Nhãn bản đồ động (VK-97)
 `TextOverlapRule` cảnh báo (`warning`) khi hộp `stop_*` của một FX-17 chạm `title_cartouche`, `compass_scale` hoặc `legend_box` của cùng lớp.
+
+## 14. Hàng giao video (VK-105, [D-186](../../../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md))
+
+`DeliveryChecker` / `DeliveryChecks(extractor)`: `DL-1` container, `DL-2` track, `DL-3` track trùng SRT giao; `DL-4`, `DL-5`, `VO-1` luôn cần người (`REVIEW`), không lời thì `INFO`. `video-build` chạy `DL-1` đến `DL-3` và thoát 1 khi `FLAG`. `DL-3` không chứng minh giọng đọc đúng.

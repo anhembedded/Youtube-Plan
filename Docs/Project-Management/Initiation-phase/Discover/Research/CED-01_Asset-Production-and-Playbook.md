@@ -1,8 +1,8 @@
 # CED-01 — Phương pháp tạo asset và playbook từ shot đến MP4
 
-**Version:** 0.1 — 2026-11-29
-**Status:** Design ready, chưa kiểm định bằng scene CED-01 mới. H chỉ chuyển phần được kiểm sang hướng dẫn chính thức sau F/G.
-**Authority:** D-181, D-182; phân loại/profile/fps theo [D-183](../../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md). Nguồn thực tế: [audit](CED-01_Production-Method-Audit.md), SRC-523/SRC-524.
+**Version:** 0.2 — 2026-11-29
+**Status:** Design updated after `D-184` and `VP-025_vi` findings, ready for independent review (`EPIC-032C`). H chỉ chuyển phần được kiểm sang hướng dẫn chính thức sau F/G.
+**Authority:** D-181, D-182; phân loại/profile/fps theo [D-183](../../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md); Master Look ưu tiên tham chiếu tư liệu, nhãn T8 cố định và mở bàn giao Phase 2 theo [D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md). Nguồn thực tế: [audit](CED-01_Production-Method-Audit.md), SRC-523/SRC-524/SRC-525.
 
 ## At a glance
 
@@ -34,7 +34,7 @@ Shot packet có: stable shot/beat IDs, purpose trong sequence, track/profile/ver
 
 Chỉ phát triển nhân vật/môi trường/đồ vật xuất hiện trong shot/slice. Mỗi subject lặp có identity reference ID/version; địa điểm có horizon/scale/architecture reference; ánh sáng có hướng/thời điểm/palette subset; nét vẽ theo CED-01 §1–3. Reference lịch sử và reference mỹ thuật là hai vai trò riêng, ghi nguồn và giới hạn từng cái.
 
-Khóa một bộ reference tối thiểu cho lần production: style master, subject identity nếu có, environment/object historically significant details, palette subset và lighting direction. Thay identity/style core sau khi đã gen layer là đổi baseline, phải ghi version và review lại những asset chịu tác động. Không bắt turnaround, nhiều góc hoặc nhiều pose nếu shot không dùng.
+Khóa một bộ reference tối thiểu cho lần production: style master, subject identity nếu có, environment/object historically significant details, palette subset và lighting direction. **Quy tắc ưu tiên tham chiếu tư liệu ([D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)):** khi sinh bất kỳ asset minh họa T8 nào (`master frame` hoặc layer bổ sung), ưu tiên truyền trực tiếp ảnh/khung hình tham chiếu vật thật từ hồ sơ tư liệu (`VA-nn`, ví dụ `VA-24b`) vào bước tạo hình thay vì chỉ mô tả bằng chữ, đồng thời giữ đúng chất liệu biên tập `CED-01` (`40% Ligne Claire · 30% Mid-Century Editorial · 20% Cinematic Illustration · 10% Archival Print Texture`, bảng 9 màu, tránh trượt sang anime/Ghibli nắng vàng và bám đúng địa hình lịch sử của cảnh). Thay identity/style core sau khi đã gen layer là đổi baseline, phải ghi version và review lại những asset chịu tác động. Không bắt turnaround, nhiều góc hoặc nhiều pose nếu shot không dùng.
 
 ## 4. Production routes — choose by need
 
@@ -72,7 +72,7 @@ Dùng khả năng chỉnh ảnh đã được phép và công cụ tách alpha �
 
 ## 7. Asset preparation and recomposition QA
 
-Kiểm file tồn tại và hash/version; native dimensions theo footprint/crop/zoom; color space đã khai; alpha thật với vùng không đục. `min alpha < 255` chỉ chứng minh có transparency, không chứng minh đúng contour, không caro/halo hoặc không mất nét.
+Kiểm file tồn tại và hash/version; native dimensions theo footprint/crop/zoom (**tối thiểu `>= 1920×1080` cho master và mọi lớp toàn khung trước camera pan/zoom + overscan, không dùng nguồn thấp hơn rồi upscale như `1672×941` làm bản đạt chuẩn**); color space đã khai; alpha thật với vùng không đục. `min alpha < 255` chỉ chứng minh có transparency, không chứng minh đúng contour, không caro/halo hoặc không mất nét.
 
 Ghép từng lớp trên nền sáng/tối để thấy mép; ghép lại bằng đúng canvas, anchor và thứ tự của scene. So composite với master và đánh dấu khác biệt có chủ đích. Kiểm cả khung và detail: horizon/scale, source identity, texture/ink, cast/contact shadows, vùng che khuất, sự liền mạch mặt đất. Một PNG đẹp riêng không được dùng làm verdict scene.
 
@@ -122,10 +122,21 @@ Mỗi trial tối đa hai vòng repair trước verdict theo PRO-012. Trong mỗ
 
 ## 12. Document responsibility map and readiness
 
-PROFILE/style/palette/motion policy tiếp tục ở CED-01; visual development và asset methodology nằm §3–7; cinematic craft/recipes ở §8; asset contract và scene mapping thuộc D; playbook ở §10–11. Như vậy tám trách nhiệm trong đề bài được đáp ứng mà chưa phải tạo tám file trùng nhau.
+| # | Trách nhiệm đề xuất | Nơi nằm trong hệ thống / tài liệu | Trạng thái |
+| :--- | :--- | :--- | :--- |
+| 1 | Triết lý, style, 9 màu, `24 fps` và phân loại `T8` | [CED-01 Framework](../Frameworks/CED-01_Cinematic-Editorial-2D.md) & [Design B](CED-01_Integrity-and-Profile-Design.md) (`D-181`, `D-183`) | Đã duyệt định nghĩa; H đồng bộ guide |
+| 2 | Gói mô tả cảnh (`shot packet`, 10 cột storyboard, không timeline thứ 2) | Playbook §2 (`this doc`) | Design ready |
+| 3 | Phát triển thị giác & ưu tiên tham chiếu vật thật từ tư liệu (`D-184`) | Playbook §3 & §5 (`this doc`, `D-184`) | Design ready |
+| 4 | Phân luồng Route (Archive / Single / Layered / Modular / Procedural) | Playbook §4 (`this doc`) | Design ready |
+| 5 | Thao tác `EXTRACT / INPAINT / OUTPAINT / REGENERATE` & native `>= 1080p` QA | Playbook §5–§7 (`this doc`) | Design ready |
+| 6 | Thủ pháp & công thức chuyển động (`L0–L4`, giữ nguyên không lập `M0–M4`) | Playbook §8 (`this doc`) | Design ready |
+| 7 | Tái sử dụng 3 cấp (Global / Niche / Episode) & Asset Contract / Bridge `vidkit` | Playbook §9 (`this doc`) & [Scene Contract](CED-01_Asset-and-Scene-Contract.md) (`D`) | Design ready |
+| 8 | Quy trình 8 bước đầu-cuối, đo lường và sửa tối đa 2 vòng | Playbook §10–§11 (`this doc`) | Design ready |
 
-**Design exit:** đủ phương pháp để D khóa scene/asset contract và F thực hiện thử, không còn bước “tự nghĩ cách gen/ghép” không có hướng xử lý. **Readiness exit:** chỉ sau sample và pilot đạt với evidence; hiện chưa đạt.
+Như vậy cả tám trách nhiệm đều có vị trí rõ ràng mà không phải tạo tám file rời trùng lặp hoặc sao chép style bible.
 
-**Prérequis D-181:** Avant E/F, ghi bằng chứng Owner bàn giao pipeline Tầng 5 → 6 và kiểm các đầu vào cụ thể; nhãn technical sample không miễn điều kiện này.
+**Design exit:** đủ phương pháp để D khóa scene/asset contract và F thực hiện thử, không còn bước “tự nghĩ cách gen/ghép” không có hướng xử lý; `EPIC-029/030/031` đã hoàn tất trên `main` (`b12b1851`), cung cấp sẵn tách tệp cảnh `include` (`VK-99`), `video-storyboard --scenes` (`VK-101`), `scene_schema`/`video-describe` (`VK-98`) và `--json` (`VK-100`). **Readiness exit:** chỉ sau sample và pilot đạt với evidence; hiện chưa đạt.
+
+**Điều kiện D-181 ([D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)):** Owner đã mở bàn giao Phase 2 cho `E/F/G` dùng playbook này cùng bộ `vidkit` hiện có (nhãn `Minh họa nghệ thuật` dùng dòng chú thích nhỏ gọn cố định `0.0s → cuối cảnh`, không hộp xám to đè hình và không fade mất). Trước khi mở pilot dài I vẫn giữ `HG-1`/`HG-2` theo quy trình.
 
 **Next:** D chọn scene và contract hữu hạn; E chỉ làm gap có bằng chứng; F/G kiểm một cảnh. H chuẩn hóa guide chính thức theo bài học thực tế rồi I/J kiểm đoạn dài. Không mở toàn tập trong epic này.

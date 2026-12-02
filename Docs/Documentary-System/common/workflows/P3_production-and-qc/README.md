@@ -5,4 +5,4 @@ Each file is a self-contained system prompt for one layer ([D-141](../../../../.
 | Layer | Gate | Prompt | Deliverable |
 | :---: | :---: | :--- | :--- |
 | 7 | `QG-7`, then `HG-2` | [WORKFLOW_07_EDITORIAL_REVIEW.md](WORKFLOW_07_EDITORIAL_REVIEW.md) | `07_REVIEW_REPORT.md` |
-| 8 | `QG-8` = `HG-3` | [WORKFLOW_08_PRODUCTION_VALIDATION.md](WORKFLOW_08_PRODUCTION_VALIDATION.md) | `final_render.mp4`, `08_FINAL_QC.md`, `publish/Publish-Pack.md` |
+| 8 | `QG-8` = `HG-3` | [WORKFLOW_08_PRODUCTION_VALIDATION.md](WORKFLOW_08_PRODUCTION_VALIDATION.md) | `final_render.mkv`, `08_FINAL_QC.md`, `publish/Publish-Pack.md` |

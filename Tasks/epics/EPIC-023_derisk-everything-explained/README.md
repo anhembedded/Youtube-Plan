@@ -1,6 +1,7 @@
 # EPIC-023 — De-risk AMN-14: Kiểm giả định qua tập thử đầu tiên `TOPIC-09` (ConMeoBietBoi)
 
-- **Status:** 🟡 In progress — Theo [D-170](../../../Docs/Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md) (`SRC-510`), `TOPIC-09` đã chuyển sang **Cụm 3 cấp (`KNOW → UNDERSTAND → APPLY`)**: đã hoàn tất tinh chỉnh `01_EDITORIAL_DIRECTION.md` `v0.6`, rà soát lại `02_SOURCE_DOSSIER.md` (`VD-14`) và lập mới `long/03_DIRECTOR_BLUEPRINT.md` `v0.4` **chờ Owner duyệt `🔴 HG-1`**.
+- **Cập nhật 2026-11-30:** Theo D-192, 01 v0.8 / 03 v0.6 Guided Discovery đã rà ở TASK-023; HG-1 mới Pending. TASK-022 là mốc Edutainment trước đổi thứ tự khám phá. Các bản 01 v0.6 / 03 v0.4 bên dưới là mốc trước thay đổi.
+- **Status:** 🟡 In progress — D-192 Discovery-first toàn AMN-14; 01 v0.8 / 03 v0.6 đã rà, HG-1 phim Pending; Tầng 4–6 chưa mở.
 - **Origin:** Owner, 2026-11-26: *"mo video ve chu de nay cho tui 'Tại sao xe mới mua lại cần chạy rô-đai?...'"* + chọn *"C"* ([D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md), [SRC-483](../../../Docs/README.md#7-source-register))
 - **North star:** [Discover AMN-14](../../../Docs/Niches/AMN-14_Everything-Explained/Research/Discover.md) · [Niche.md](../../../Docs/Niches/AMN-14_Everything-Explained/Niche.md) · [Tầng 0 (`rules/`)](../../../Docs/Niches/AMN-14_Everything-Explained/rules/00_PROJECT_CONSTITUTION.md)
 - **Phases:** Charter: skipped — [D-157](../../../Docs/Decisions/D-157_open-amn14-everything-explained-discover.md) và [D-158](../../../Docs/Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) đã đặt phạm vi · Discover: done (`EPIC-022`) · De-risk: written (tập thử `TOPIC-09` tại `Videos/chay-ro-dai-xe-moi-2026/`)

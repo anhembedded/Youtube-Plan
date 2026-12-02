@@ -6,12 +6,13 @@ frame `i` is at `t = i / fps`.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
 
 from PIL import Image
 
 from .errors import VidkitError
 
-__all__ = ["Frame", "Colour", "Composition", "Picture", "Theme", "MediaFacts"]
+__all__ = ["Frame", "Colour", "Composition", "Picture", "Theme", "MediaFacts", "DeliveryPlan", "SubtitleStreamFacts", "SubtitleTrack"]
 
 Frame = Image.Image
 Colour = tuple[int, int, int]
@@ -112,6 +113,47 @@ class Theme:
 
 
 @dataclass(frozen=True)
+class SubtitleTrack:
+    """The subtitle track to mux into a video: an SRT file, its ISO 639-2 language, its name and whether a player shows it by itself.
+
+    >>> SubtitleTrack(Path("a.srt"), "eng", "English", True).language
+    'eng'
+    """
+    path: Path
+    language: str
+    title: str
+    default: bool
+
+
+@dataclass(frozen=True)
+class SubtitleStreamFacts:
+    """What a probe says about one subtitle stream of a file.
+
+    >>> SubtitleStreamFacts("subrip", "vie", False, False).forced
+    False
+    """
+    codec: str
+    language: str
+    default: bool
+    forced: bool
+
+
+@dataclass(frozen=True)
+class DeliveryPlan:
+    """How the speech of one video reaches the viewer (D-186): whether there is speech, whether the words are drawn into the picture, whether the subtitle track
+    is on by itself, and the language code and name of the track (empty without speech).
+
+    >>> DeliveryPlan(True, False, True, "eng", "English").burned
+    False
+    """
+    speech: bool
+    burned: bool
+    track_default: bool
+    language: str
+    title: str
+
+
+@dataclass(frozen=True)
 class MediaFacts:
     """What ffprobe says about a file.
 
@@ -124,3 +166,5 @@ class MediaFacts:
     duration: float
     video_streams: int
     audio_streams: int
+    container: str = ""
+    subtitles: tuple = ()

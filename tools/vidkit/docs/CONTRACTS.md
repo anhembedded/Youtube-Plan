@@ -48,7 +48,8 @@ Kiểu giá trị bất biến (dataclass đóng băng) khai báo ở `core/mode
 | `Composition` | `width`, `height`, `fps`, `seconds` | Rộng, cao chẵn từ 2; `fps` từ 1; `seconds` > 0 và cho ít nhất 1 khung; vi phạm thì `VidkitError` có cách sửa | `project` tạo; `scene`, `fx`, `render`, `qa`, `media` đọc | VK-03 |
 | `Picture` | `image` (RGBA), `backdrop` (`Colour`) | `backdrop` là màu nền của chính ảnh | `ImageSource` tạo; `fx`, `niche` đọc | VK-07 |
 | `Theme` | `background`, `text`, `stroke`, `accent`, `title_y`, `source_y`, `safe_left`, `safe_right`, `reference_width`, `reference_height` | `title_y` và `source_y` tính trên khung tham chiếu `reference_width` × `reference_height` (mặc định 1080 × 1920, giá trị của hồ sơ, D-076) và `fx` co theo tỉ lệ khung thật trên khung tham chiếu; `safe_left`, `safe_right` tính trên khung rộng 1080, co theo `rộng/1080` (**đích**: chưa có mã nào đọc hai trường này, `NicheProfile.to_theme` chưa đặt chúng); `safe_left < safe_right` là quy ước mà skeleton chưa kiểm | `niche` đổi từ `NicheProfile`; `fx` và `scene` đọc | VK-08 |
-| `MediaFacts` | `width`, `height`, `fps`, `duration`, `video_streams`, `audio_streams` | Đo từ tệp thật, không từ khai báo | `media` tạo; `qa` đọc | VK-03 |
+| `MediaFacts` | `width`, `height`, `fps`, `duration` (độ dài luồng hình), `video_streams`, `audio_streams`, `container`, `subtitles` (`SubtitleStreamFacts`) | Đo từ tệp thật, không từ khai báo | `media` tạo; `qa` đọc | VK-03, VK-103 |
+| `SubtitleTrack`, `SubtitleStreamFacts`, `DeliveryPlan` | tệp, ngôn ngữ, tên, default; codec, ngôn ngữ, default, forced; `speech`, `burned`, `track_default`, `language`, `title` | Giá trị bất biến (D-187) | `project` tạo; `media`, `qa` đọc | VK-103, VK-104 |
 | `Ctx` | xem mục 3 | bất biến | `project` tạo; `scene`, `fx`, `render` đọc | VK-44 |
 
 **Hợp đồng đích** (chốt ở đây, mã chưa theo; task nêu bên phải làm cho mã khớp):
@@ -162,7 +163,10 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `CameraFactory.build(keys, image_size, frame_size)` (đã cài) | `keys` sắp xếp; `image_size` đúng cỡ ảnh | một `Camera` | `VidkitError` khi khóa rỗng hay không sắp xếp |
 | `FontSource.load(size, bold)` | `size` điểm ảnh | cùng đối số cho cùng font | lớp con của `VidkitError` nêu tệp (`assets`: `FontNotFound` liệt kê mọi nơi đã tìm) |
 | `Reporter.info(msg)`, `warn(msg)` | — | không trả gì, không ném lỗi | — |
-| `Reporter.record_finding(...)`, `record_row(...)`, `record_output(...)`, `record_error(...)` | — | bản sao có cấu trúc cho `--json` (D-179); mặc định không giữ gì | — |
+| `MediaMeter.levels_between(path, start, end)`, `mean_between(path, start, end)` | `qa`: độ to (ebur128), đỉnh mẫu và nhịp của một đoạn âm thanh; mức trung bình (`volumedetect`, dB) của một đoạn, `None` khi đoạn im (cùng loại số `mean_db` mà bộ lập kế hoạch nhạc nền dùng); `FfmpegMeter` cài | `video-sound` (VK-110) |
+| `RunEstimator.estimate(built, quality, encoder, workers, history)`; `RunHistory.latest(quality, encoder, size)`, `append(entry)` | `project`: ước lượng thời gian dựng từ lịch sử (không có thì `none`, D-195); sổ `run-times.jsonl` của dự án; JSON khóa `estimate` `{seconds, method, parts}` (D-191 §3.7, VK-112) | `video-build`, `video-make` |
+| `EnvironmentProbe.rows(project=None)`, `motion_ready()`; `ToolRunner.run(command)` | `project`: các hàng `ENV-1`... của máy (Python, Pillow, `raqm`, ffmpeg, ffprobe, OpenCV, Node.js, Remotion, bộ mã hóa, phông của gói) với `PASS`/`FLAG`/`INFO`; thứ Remotion còn thiếu; chạy công cụ ngoài qua lớp được tiêm (`None` khi chưa cài) (D-191 §3.6, VK-111) | `video-doctor`, `CHECK-MOTION-DEPS` của `video-check` |
+| `Reporter.record_finding(..., pointer=None)`, `record_row(...)`, `record_output(...)`, `record_error(...)`, `record_data(key, value)` | — | bản sao có cấu trúc cho `--json` (D-179); mặc định không giữ gì; `record_data` thêm một khóa vào khung và `JsonReporter` từ chối khóa của khung (`ValueError`); mỗi phát hiện JSON có `pointer` (`null` khi không có) (D-191 §3.2a) | — |
 | `CanvasFactory.create(size, background)` (EPIC-016G) | `size` chẵn >= 2 | `Canvas` mới cỡ `size`, tô `background` nếu có | `ValueError` |
 | `Layer.kind`, `span`, `source`, `text` | — | `kind` ∈ `LayerKind` (`IMAGE`, `TEXT`, `SOURCE_LINE`, `OVERLAY`, `TRANSITION`, `LEGACY`); `span` là `Span(start, end)` với `start < end`; `source` rỗng khi `kind` không phải `IMAGE` (với lớp ảnh, `source` rỗng là một phát hiện lint `LINT-SOURCE-LINE`, không phải vi phạm hợp đồng); `text` rỗng khi `kind` là `IMAGE` | — |
 | `Layer.active(t)` | — | `span.contains(t)` (`span.start <= t < span.end`) | — |
@@ -183,6 +187,11 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `LintRule.check(scene)` | — | danh sách `Finding`, không dựng khung (được đo chữ qua `ctx`, xem 5.4) | — |
 | `Linter.run(scene)` | — | mọi phát hiện của mọi quy tắc | — |
 | `FactsChecker.check(path, composition)` | — | danh sách `Finding` (khổ, fps, thời lượng sai quá một khung; một luồng hình, và một luồng tiếng khi `expect_audio`, mặc định bật) | lỗi của `MediaProbe` |
+| `DeliveryPolicy.plan(project)`, `.srt_name(name, suffix, plan)` | dự án | `DeliveryPlan`; tên tệp SRT giao | `VidkitError` có `fix`: khung vuông, ngôn ngữ chưa có mã khi có lời |
+| `CueClipper.clip(cues, start, length)`, `SubtitleWriter.write(cues, path, keep_lines=False)` | cue | cue của đoạn, dời về 0; tệp SRT | `AudioError`: chữ chứa mã đánh dấu |
+| `MediaRemuxer.remux_audio(video_in, audio_in, video_out, seconds, subtitle=None)` | — | video với tiếng và track mới, cắt ở `seconds` | `MediaError`, `ToolNotFound` |
+| `SubtitleExtractor.extract(video)`, `DeliveryChecker.rows(path, facts, plan=None, expected=None)` | — | dòng phụ đề của track đầu; hàng `DL-n`, `VO-1` (không `plan`: chỉ `DL-1`) | `MediaError` |
+| `DeliveryRecord`, `DeliveryFiles`, `ReviewTargetResolver` | xem [modules/project](modules/project.md) | dấu vân tay; tệp giao của một bản dựng; tùy chọn rà đã điền | `VidkitError` |
 | `ImageSource.load(path)` | — | `Picture` RGBA kèm màu nền | lớp con của `VidkitError` nêu tệp (`assets`: `AssetError`, `ImageTooLarge`) |
 | `UseCase.build(request)` | `request` hợp lệ | `Scene` có lớp từ dưới lên, lớp ảnh đầu tiên | — |
 | `TrackWriter.silence(path, seconds)` | `seconds > 0` | tệp WAV đơn kênh 16 bit đúng độ dài, trả `path` | — |
@@ -208,7 +217,9 @@ Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đíc
 | `moving` | `bool`: lớp có chuyển động theo `t`; chỉ có nghĩa khi `known` | lint đứng yên quá lâu (VK-15) |
 | `transitions` | `tuple[Span, ...]`: đoạn lớp đang trong chuyển cảnh hợp lệ | lint chuyển camera hợp lệ (AX-12) |
 | `min_luma` | `float` 0 đến 255 hoặc `None`: độ sáng thấp nhất lớp có thể cho ở khung đầu và cuối của nó | lint khung gần đen (VK-28) |
-| `protected_regions(t)` | danh sách `Rect` (tọa độ khung) mà chữ không được đè (vùng khuôn mặt, D-029); rỗng khi không có | lint "chữ trên vùng bảo vệ" (thay `protect`, `VIOLATIONS` của mã cũ) |
+| `protected_regions(t, size)` | danh sách `Rect` (điểm ảnh của khung cỡ `size`) mà chữ không được đè; rỗng khi không có; lớp ảnh trả `subjects` của tệp cảnh đã đổi sang khung (`ImageLayer` theo tỉ lệ vừa khung, `PanTiltReveal` qua `Camera.transform_at`); `TimedLayer` chuyển tiếp (D-191 §3.3) | `LINT-SUBJECT` (VK-108) |
+| `glyph_only` | `bool` không trừu tượng, mặc định `False`: lớp chỉ vẽ nét chữ, không tấm nền (`TextLayer`, `SubtitleLayer`, `EditorialTitle` trả `True`) | `LINT-CONTRAST` (VK-108) |
+| `FontSource.faces()` | không trừu tượng: mọi phông nguồn cho được (mặc định `load(48)` và `load(48, bold=True)`; `RoleFontSource` thêm phông mỗi vai trò tìm được) | `LINT-GLYPH` (VK-108) |
 | `plane` | chuỗi định danh mặt phẳng camera hoặc `None` | lint chuyển camera hợp lệ (AX-12, thay `orient`) |
 | `TextRenderer.wrap(text, font, max_width, balance=True)` | trả danh sách dòng (xuống dòng tham lam, cân hai dòng có thưởng dấu câu, như `_wrap` và `_balance` của mã cũ); `render` hiện vẽ một dòng, không cắt hay xuống dòng (giới hạn của skeleton) | chữ nhiều dòng (chi tiết ở `modules/core.md`) |
 | `TextRenderer.measure(lines, font, line_height=1.15)`, `ink_bounds(layer)` | `(rộng, cao)` điểm ảnh; hình bao điểm có alpha lớn hơn 32 | `bounds` (chi tiết ở `modules/core.md`) |
@@ -239,12 +250,12 @@ Hiệu ứng, chuyển cảnh, quy tắc lint, tình huống mẫu cần thêm �
 Skeleton chưa có sổ đăng ký; thiết kế `scene` (EPIC-009C) và `fx` (EPIC-009D) cài đặt lần đầu.
 
 ## 6. Giản đồ có số phiên bản
-Mọi tệp dữ liệu JSON vidkit ghi hoặc đọc có trường `schema` là số nguyên (không áp dụng cho `.mp4`, `.wav`, `.srt`, ảnh).
+Mọi tệp dữ liệu JSON vidkit ghi hoặc đọc có trường `schema` là số nguyên (không áp dụng cho `.mkv`, `.mp4`, `.wav`, `.srt`, ảnh).
 
 | Tệp | Giản đồ | Trường (phiên bản 1) | Nơi ghi |
 | :--- | :--- | :--- | :--- |
-| `vidkit-manifest.json` | 1 | `schema`, `built_at` (UTC, `…Z`), `output.file_name`, `output.size_bytes`, `output.duration_s`, `output.sha256_12` (12 ký tự đầu của SHA-256 byte tệp `.mp4`); đầu vào `scenes` băm qua `scenes_digest` (gộp tệp con `include` nếu có, không có thì bằng `_hash`, D-178 §3.4) | `project.JsonManifestWriter` |
-| Khung JSON `--json` | `vidkit: 1` | `vidkit` (1), `command`, `status` (`"error"` khi `error != null`, `"flag"` khi có hàng `FLAG`/phát hiện `error`/`exit_code != 0`, ngược lại `"ok"`), `exit_code`, `error` (`message`, `file`, `scene`, `second`, `fix`), `findings`, `rows`, `outputs` (`kind`, `path` POSIX tuyệt đối), `messages` (`level`, `text`) | `project.JsonReporter` (D-179) |
+| `vidkit-manifest.json` | 1 | `schema`, `built_at` (UTC, `…Z`), `output.file_name`, `output.size_bytes`, `output.duration_s`, `output.sha256_12` (12 ký tự đầu của SHA-256 byte tệp video); đầu vào `scenes` băm qua `scenes_digest` (gộp tệp con `include` nếu có, không có thì bằng `_hash`, D-178 §3.4) | `project.JsonManifestWriter` |
+| Khung JSON `--json` | `vidkit: 1` | `vidkit` (1), `command`, `status` (`"error"` khi `error != null`, `"flag"` khi có hàng `FLAG`/phát hiện `error`/`exit_code != 0`, ngược lại `"ok"`), `exit_code`, `error` (`message`, `file`, `scene`, `second`, `fix`), `findings` (mỗi phát hiện có `pointer`), `rows`, `outputs` (`kind` `frame`, `sheet`, ...; `path` POSIX tuyệt đối), `messages` (`level`, `text`), cộng các khóa thêm bằng `record_data`; `video-frame --info` thêm `frames`: danh sách `{second, scene, image, layers: [{fx, kind, text, box, pointer}], subtitle: {text, box, burned} \| null}` (D-191 §3.2, VK-107); `video-sound` thêm khóa `sound` (D-191 §3.5, VK-110); với `--compare` mỗi phần tử thêm `diff: {mean, changed}` và `frames` có cả khi không có `--info` (D-191 §3.4, VK-109) | `project.JsonReporter` (D-179) |
 | Hồ sơ ngách (tệp dữ liệu) | chưa có (VK-39 mức Sau) | do thiết kế `niche` quyết | — |
 
 **Tên tệp khác `build-manifest.json`** của bộ công cụ cũ (D-056): guard (`check_docs.py`, `MANIFEST_KEYS`) đọc các tệp `build-manifest*.json` nằm trong thư mục video dưới `Docs/Niches/*/Videos/` và đòi các khóa `schema`, `lang`, `script_file`, `script_version`, `voice_text_sha256_12`, `inputs`, `output`, `probe`, `built_at`. Manifest của vidkit dùng tên riêng và ghi vào thư mục `--out`, nên guard không đọc nó; khi `project` thay `build.py` (EPIC-009U), hoặc manifest mới giữ các khóa guard cần, hoặc guard được sửa cùng commit.
@@ -270,6 +281,7 @@ Quy tắc đổi giản đồ:
 | Unit | `test_core_text_alpha_leaves_no_hole` (đã có) | font mặc định của Pillow | VK-05 |
 | Module | `test_scene_frame_is_pure_function_of_t` (đã có) | lớp giả | VK-01 |
 | Module | `test_layer_contract_for_every_layer_kind` (đã có, `LayerContract`, ba lớp thật) | không | VK-47 (một phần) |
+| Module | `test_every_motion_cache_satisfies_contract`, `test_every_matting_port_satisfies_contract` | thư mục tạm, `FakeMotionRenderer`, `BoxAlphaPredictor` | VK-47, VK-91, VK-93, VK-95 |
 | Module | `FontSourceContract`, `ReporterContract`, `EncoderContract`, `MediaProbeContract`, `ImageSourceContract`, `ClockContract` (sẽ thêm ở thiết kế và cài đặt mô-đun khai báo cổng đó) | các giả đã có | VK-47 |
 | Module | `test_no_module_level_state_or_instances`, `test_pure_modules_do_no_input_or_output`, `test_import_direction_has_no_cycle_or_backward_edge`, `test_concrete_adapters_imported_only_by_project` (đã có) | không | VK-43, VK-44 |
 | Module | `test_every_behaviour_class_is_abstract_with_implementation_and_exceptions_listed`, `test_layout_one_level_per_directory_and_size_limits` (đã có) | không | VK-49, VK-50 |
@@ -311,7 +323,7 @@ Quy tắc đổi giản đồ:
 | `rect_of`, `cam`, `move`, `wide` | `Camera` ở `core` (EPIC-009B) | Dưới điểm ảnh, không làm tròn (lỗi rung hình ở video 07) |
 | `crossfade`, `spot`, `orient` | `Transition` ở `scene` (C), `fx` (D), lint `qa` (I) | Màu mở trên ngưỡng khung đen; chuyển camera hợp lệ (AX-12) |
 | `_PROT`, `_CTX`, `VIOLATIONS`, `ORIENT` (trạng thái chung) | `Ctx` (mục 3) và `Finding` | Khung không phụ thuộc thứ tự dựng (VK-01) |
-| `encode` (ống `rawvideo`, kiểm kích thước 50 MiB `MAX_BYTES`) | `Encoder` (mục 5.3); kiểm 50 MiB chuyển sang bước kiểm đầu ra của `qa` hoặc `project` (EPIC-009I, 009K) | Giữ ống rawvideo, BT.709, `-movflags +faststart`; giữ giới hạn D-028 |
+| `encode` (ống `rawvideo`, kiểm kích thước 50 MiB `MAX_BYTES`) | `Encoder` (mục 5.3); kiểm 50 MiB chuyển sang bước kiểm đầu ra của `qa` hoặc `project` (EPIC-009I, 009K) | Giữ ống rawvideo, BT.709; đầu ra Matroska có map rõ và track phụ đề (VK-103); giữ giới hạn D-028 |
 | `sys.exit('…')` trong thư viện | `VidkitError` có cách sửa (mục 4) | Thư viện không thoát tiến trình |
 | `FONTS` lấy từ biến môi trường | `FontSource` | Tìm font theo vị trí của mã, không theo thư mục làm việc (lỗi đã gặp trên Windows) |
 | `SW.bg` gán tay | `Picture.backdrop` | Nền khung theo ảnh (yêu cầu owner, VK-07) |
@@ -344,6 +356,8 @@ Quy tắc đổi giản đồ:
 | 2026-11-29 | EPIC-031D (phiên ngữ cảnh riêng, cùng loại mô hình với người viết) | Lượt 1: 1 chặn (`_VOWEL_RUNS = re.compile(...)` ở cấp module `estimated_subtitle_reader.py`), 0 cần sửa, 2 nhỏ (`AudioPlanner` annotation, `rate <= 0` guard). Đã sửa cả ba và chạy lại | PASS sau sửa (19/19 `test_dependencies` + `test_estimated_subtitle_reader` + `test_storyboard_timing` OK) |
 | 2026-11-29 | EPIC-029D (phiên ngữ cảnh riêng, cùng loại mô hình với người viết) | Lượt 1: 3 chặn (`TOP_KEYS` module-level call ở `scene_file_reader.py`, `_KIND_EXAMPLES` dict ở `scene_key_checker.py`, test AST thiếu chiều ngược), 1 cần sửa (`scenes` `converted=True`), 1 nhỏ (`converted` trên chuỗi). Đã sửa các lỗi chặn + cần sửa và chạy lại | PASS sau sửa (10/10 `test_scene_keys` + `test_scene_key_catalogue` OK, `test_dependencies` OK) |
 | 2026-11-29 | EPIC-029H (phiên ngữ cảnh riêng, cùng loại mô hình với người viết) | Lượt 1: 0 chặn, 3 cần sửa (`additionalProperties: False` trái D-178 §3.3 + `comment` trên `include`; `origins` khóa theo `name` thay vì chỉ số; `video-describe --all` chỉ in mục lục), 3 nhỏ. Đã sửa toàn bộ và rà lại | PASS sau sửa (`test_scene_schema` 3/3, `test_scene_includes` 5/5, `test_video_scenes_split` 3/3, `test_classes` + `test_dependencies` 11/11 OK) |
+| 2026-11-29 | EPIC-032E (phiên ngữ cảnh riêng `4156a1f3`, cùng loại mô hình với người viết) | 0 chặn, 0 cần sửa, 4 nhỏ (`country` chồng khi `badge=""`, dấu ` · ` đầu ở `SourceTag.text`, bổ sung test `SourceTagFactory` + `AiDisclosureRule`, `panel` chưa đặt `converted=True`). Đã sửa 3 điểm đầu và chạy lại test | PASS (72/72 test ở 7 module + test `AiDisclosureRule` & `SourceTagFactory` OK) |
+| 2026-11-29 | EPIC-028D (phiên ngữ cảnh riêng, cùng loại mô hình với người viết) | 0 chặn, 1 cần sửa (`test_motion_cache_contract.py` đặt `keep_recent_seconds=3600.0` làm `prune` giữ nhờ thời gian thay vì `pinned`, đã sửa thành `0.0`), 2 nhỏ (`test_matting_contract.py` tách hàm ≤ 40 dòng, 28 cảnh báo `check_docs.py` ngoài phạm vi) | PASS (`unit` 318/318, `module` 719/719, `integration` 50/50, `vk-ci` Pillow-only `test_matting_contract` 1/1 OK, `BYTE_PARITY_OK`) |
 
 ## 13. Chờ và tiếp theo
 - **Chờ:** owner xem cùng bộ thiết kế ở EPIC-009L, kể cả D-074.

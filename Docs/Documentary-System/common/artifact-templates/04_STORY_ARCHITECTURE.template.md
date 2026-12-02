@@ -29,9 +29,9 @@
 
 <!-- REQUIRED: BEAT_SHEET_TABLE -->
 <!-- FIELD_SCHEMA: Beat_ID (Bnn), Sequence_ID (SEQ-nn / PHASE-n), Time_Window, Action_Description, Psychological_Function, Loop_State, Evidence_Codes, Visual_Anchor -->
-<!-- RULE: Cấm viết câu thoại kịch bản ở đây ([RULE-04-SEPARATION]). Giữ cột Loop State (N/A hoặc NONE khi không dùng) và Visual Anchor (VA-nn / T1–T6). -->
+<!-- RULE: Cấm viết câu thoại kịch bản ở đây ([RULE-04-SEPARATION]). Giữ cột Loop State (N/A hoặc NONE khi không dùng) và Visual Anchor (VA-nn / T1–T6, hoặc T8 nếu track cho phép). -->
 
-| Beat # | Phân đoạn / Pha | Thời lượng (`Window & s`) | Mô tả Hành động / Nút Thông tin (Không viết lời thoại) | Chức năng Tâm lý | Trạng thái Vòng lặp (`Loop State`) | Mã Bằng chứng & Fuel (`F/I/H/U`, `SF-n`) | Điểm neo Thị giác (`Visual Anchor: VA-nn & T1–T6`) |
+| Beat # | Phân đoạn / Pha | Thời lượng (`Window & s`) | Mô tả Hành động / Nút Thông tin (Không viết lời thoại) | Chức năng Tâm lý | Trạng thái Vòng lặp (`Loop State`) | Mã Bằng chứng & Fuel (`F/I/H/U`, `SF-n`) | Điểm neo Thị giác (`Visual Anchor: VA-nn & T1–T6/T8`) |
 | :---: | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
 | **`B01`** | [ID] | `0:00 - 0:20 (20s)` `VO[en; non_vo=4s; available=16s; rate=150 words/min; basis=effective; capacity=40 words; draft=36 words]` | [Cửa mở và bối cảnh thiết yếu, quan hệ được chứng minh] | [Định hướng / Trình diễn / Đối chiếu] | `N/A` | [Mã nguồn] | [ID, loại, mục đích, trạng thái và nhãn nếu cần] |
 | **`B02`** | [ID] | [Khung giây và VO theo ngôn ngữ, hoặc `VO=N/A`] | [Điều tiếp theo cần hiểu và phản chứng khi áp dụng] | [Chức năng] | [Mã hoặc `N/A`] | [Mã nguồn] | [Nếu dự kiến: spec hoặc `[TECH-REQUEST]`, tầng xác minh, phương án dự phòng] |

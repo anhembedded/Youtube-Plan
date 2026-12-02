@@ -77,7 +77,9 @@ Phần còn lại của danh mục (D-178 §3.1). FX-26 đến FX-29 không có 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1–3 | `python -m unittest tests.module.project.test_scene_keys -v`; `python run_tests.py` (trong `tools/vidkit`) | OK | Not done | Not done |
+| 1 | `python -m unittest tests.module.project.test_scene_keys -v`; `python run_tests.py` (trong `tools/vidkit`) | OK | Not done | Not done |
+| 2 | `python -m unittest tests.module.project.test_scene_keys -v`; `python run_tests.py` (trong `tools/vidkit`) | OK | Not done | Not done |
+| 3 | `python -m unittest tests.module.project.test_scene_keys -v`; `python run_tests.py` (trong `tools/vidkit`) | OK | Not done | Not done |
 
 - **Independent review:** Pending — [EPIC-029D](EPIC-029D_review-a-to-c.md).
 

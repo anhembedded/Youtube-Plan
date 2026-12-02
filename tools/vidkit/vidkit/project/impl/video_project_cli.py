@@ -2,22 +2,26 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
 from vidkit.assets import MarkdownAssetRegister
 from vidkit.core import VidkitError
+from vidkit.media import ProbingEncoderChooser
 from vidkit.qa import Finding
 
 from ..contracts.commands import CheckCommand
 from ..models.options import CheckOptions
 from .console_reporter import ConsoleReporter
+from .environment_probe import NPM_FIX, SystemEnvironmentProbe
 from .file_project_checker import FileProjectChecker
 from .json_build_manifest import JsonBuildManifest
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .repo_root import find_repo_root
+from .subprocess_tool_runner import SubprocessToolRunner
 from .system_clock import SystemClock
 from ..models.niche_pack import ScriptTemplate
 
@@ -61,6 +65,7 @@ class StandardCheckCommand(CheckCommand):
         repo_finder=find_repo_root,
         checker_factory=None,
         manifest_factory=None,
+        environment_factory=None,
     ) -> None:
         self._project_loader = project_loader
         self._pack_loader = pack_loader
@@ -69,6 +74,19 @@ class StandardCheckCommand(CheckCommand):
         self._repo_finder = repo_finder
         self._checker_factory = checker_factory or (lambda dropped: FileProjectChecker(MarkdownAssetRegister(dropped=dropped)))
         self._manifest_factory = manifest_factory or (lambda r: JsonBuildManifest(r, self._clock))
+        self._environment_factory = environment_factory or (lambda r: SystemEnvironmentProbe(r, SubprocessToolRunner(), ProbingEncoderChooser()))
+
+    def _motion_findings(self, project, repo: Path) -> list:
+        """`CHECK-MOTION-DEPS`: the scene file has `motions` but the Remotion part cannot run on this machine (VK-111). The scene file is read as JSON, not built."""
+        scenes = Path(project.scenes or Path(project.folder) / "scenes.json")
+        try:
+            declared = bool(json.loads(scenes.read_text(encoding="utf-8")).get("motions"))
+        except (OSError, ValueError, AttributeError):
+            return []
+        missing = self._environment_factory(repo).motion_ready() if declared else []
+        if not missing:
+            return []
+        return [Finding("CHECK-MOTION-DEPS", "the scene file has `motions` but the Remotion part is not ready: " + "; ".join(missing), project.name, None, severity="error", fix=NPM_FIX)]
 
     def run(self, options: CheckOptions) -> int:
         """Run video check with typed options."""
@@ -83,10 +101,10 @@ class StandardCheckCommand(CheckCommand):
                 project = loader.load(folder)
                 findings = _pack_findings(project, repo)
                 dropped = ScriptTemplate().dropped if findings else self._pack_loader.load(project.niche).script.dropped
-                findings = findings + self._checker_factory(dropped).check(project) + self._manifest_factory(repo).check(project)
+                findings = findings + self._checker_factory(dropped).check(project) + self._manifest_factory(repo).check(project) + self._motion_findings(project, repo)
                 for f in findings:
                     self._reporter.info(f"{f.severity.upper()} {f.code}: {f.message}")
-                    self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
+                    self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None), getattr(f, "pointer", None))
                 self._reporter.info(f"{project.id} {project.name}: {'complete' if not findings else str(len(findings)) + ' problem(s)'}")
                 worst = max(worst, 1 if any(f.severity == "error" for f in findings) else 0)
             return worst

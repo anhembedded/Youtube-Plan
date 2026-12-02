@@ -56,6 +56,21 @@ class TestChecker(unittest.TestCase):
     def check(self, tmp: Path, video: Path):
         return FileProjectChecker(MarkdownAssetRegister()).check(JsonProjectLoader(tmp).load(video))
 
+    def test_a_square_frame_or_an_unknown_language_with_speech_is_a_delivery_finding(self):
+        """VK-104: `video-check` reports it; without speech the language does not matter; `delivery.speech` must be true or false."""
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = make(Path(tmp))
+            file = folder / "project.json"
+            base = json.loads(file.read_text(encoding="utf-8"))
+            cases = (({"composition": {"width": 90, "height": 90, "fps": 30}}, True), ({"lang": "fr"}, True), ({"lang": "fr", "delivery": {"speech": False}}, False))
+            for change, found in cases:
+                file.write_text(json.dumps({**base, **change}), encoding="utf-8")
+                self.assertEqual("PROJECT-DELIVERY" in [f.code for f in self.check(Path(tmp), folder)], found, change)
+            for bad in ({"speech": "no"}, [], {"speech": 0}):
+                file.write_text(json.dumps({**base, "delivery": bad}), encoding="utf-8")
+                with self.assertRaises(VidkitError):
+                    JsonProjectLoader(Path(tmp)).load(folder)
+
     def test_a_complete_project_has_no_findings(self):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(self.check(Path(tmp), make(Path(tmp))), [])

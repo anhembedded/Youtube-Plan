@@ -1,9 +1,15 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier — Pilot 01 `Level 1 KNOW`)
+# 05b_VOICE_PRODUCTION — Hồ sơ chưa thực thi
 
-- **Video:** Xe máy mới mua: 3 điều cần biết trong những km đầu (`chay-ro-dai-xe-moi-2026` · **Pilot 01 — Cấp 1 `KNOW`**)
+- **Video:** Xe máy mới mua: Chạy những km đầu thế nào? (`chay-ro-dai-xe-moi-2026`)
 - **Định dạng:** Bản dài 16:9
+- **Ngách:** AMN-14 · ConMeoBietBoi
 - **Ngôn ngữ:** Tiếng Việt
-- **Ngách:** `AMN-14_Everything-Explained` (`ConMeoBietBoi` · `TOPIC-09`)
-- **Phiên bản:** `v0.4` *(Reset Draft — Chờ `05_SCRIPT.md` bản Cấp 1 `KNOW` theo `D-170`; bản hỗn hợp `v0.3` cũ đã lưu trữ tại [archive/mixed-single-video-2026-11-26/](../../archive/mixed-single-video-2026-11-26/long_vi_05b_VOICE_PRODUCTION_v0.3.md))*
-- **Ngày lập:** 2026-11-27
-- **Trạng thái:** 🟡 Draft *(chờ `QG-5`)*
+- **Ngày cập nhật:** 2026-11-30
+- **Trạng thái:** Draft — chưa thực thi, chưa PASS cổng tương ứng.
+- **Phụ thuộc:** D-192; 01 v0.8 / long/03 v0.6 đã rà, HG-1 phim Pending. Chỉ mở công việc tầng sau khi đúng cổng trước đã đạt.
+- **Triết lý:** Discovery-first theo rules/01 §1b; Knowledge Architecture chuẩn bị nội bộ, không là thứ tự kể mặc định.
+
+## 1. Bản giọng & phụ thuộc
+Chưa có script hiện hành được duyệt để thu. Dùng giọng thật owner theo bản sắc kênh; persona đồng hành, không giả ngây ngô hoặc cố cười sau câu đùa.
+## 2. Timing / read-through
+Chưa có take, số đo hoặc transcript kiểm. Sau QG-4/5, thử quan sát/reaction/hold trong read-through sẵn có và ghi kết quả thực ở Results; không quota joke hoặc khoảng nghỉ cố định.

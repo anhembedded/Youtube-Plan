@@ -188,6 +188,25 @@ class TestVideoCutout(unittest.TestCase):
         self.assertEqual(self.run_command()[0], 1)
         self.assertEqual(self.run_command(inputs=(self.root / "nothing",))[0], 1)
 
+    def test_regression_a_grey_photograph_keeps_its_colour_profile(self):
+        """VK-93, D-177: a grey photograph lost its colour profile when cut out (second D-070 review of EPIC-024, 2026-11-29)."""
+        grey = Image.new("L", (64, 64), 20)
+        for y in range(16, 48):
+            for x in range(16, 48):
+                grey.putpixel((x, y), 200)
+        src = self.photos / "VA-G.png"
+        grey.save(src, icc_profile=b"grey-profile-test")
+        code, _ = self.run_command(predictor=BoxAlphaPredictor((16, 16, 48, 48)), inputs=(src,))
+        self.assertEqual(code, 0)
+        with Image.open(self.root / "out" / "VA-G-cutout.png") as cut:
+            self.assertEqual(cut.mode, "LA")
+            self.assertEqual(cut.info.get("icc_profile"), b"grey-profile-test")
+            for y in range(64):
+                for x in range(64):
+                    l_val, a_val = cut.getpixel((x, y))
+                    if a_val == 255:
+                        self.assertEqual(l_val, grey.getpixel((x, y)))
+
 
 if __name__ == "__main__":
     unittest.main()

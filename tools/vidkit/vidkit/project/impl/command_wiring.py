@@ -122,8 +122,9 @@ class CommandWiring(CommandFactory):
         )
 
     def review_command(self) -> ReviewCommand:
+        from .review_target_resolver import ProjectReviewTargetResolver
         from .video_review_cli import StandardReviewCommand
-        return StandardReviewCommand(reviewer=self.reviewer(), reporter=self._reporter)
+        return StandardReviewCommand(reviewer=self.reviewer(), reporter=self._reporter, resolver=ProjectReviewTargetResolver())
 
     def subtitles_command(self) -> SubtitlesCommand:
         from .voice_cli import StandardSubtitlesCommand

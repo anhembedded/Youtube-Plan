@@ -6,7 +6,7 @@
 
 ---
 
-## 1. Sáu Nguyên tắc Biên tập Cốt lõi (Six Core Principles)
+## 1. Nguyên tắc Biên tập Cốt lõi
 
 1. **`[ED-01]` Mechanism over Headlines:** Ưu tiên giải thích cơ chế hơn việc kể lại tiêu đề.
 2. **`[ED-02]` Evidence before Explanation:** Mọi lời giải thích phải có cơ sở nguồn kiểm chứng được.
@@ -17,6 +17,24 @@
 7. **`[ED-07]` Problem-First & Practical Decision Alignment (Áp dụng theo Chế độ Biên tập — [D-170](../../../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md)):** Với các tập thuộc **Chế độ A — Cấp 1 (`KNOW`) và Cấp 3 (`APPLY`)** (chủ đề gắn hành vi sử dụng/an toàn đời thực), mở đầu từ vấn đề hoặc câu hỏi thực tế người xem gặp → giải thích lượng chi tiết kỹ thuật **vừa đủ** để hiểu đúng và quyết định an toàn → kết thúc độc lập trọn vẹn lời hứa. **Không cấm cứng thuật ngữ kỹ thuật ở Cấp 1** và không ép các tập **Chế độ B (Giải mã cơ chế thuần)** hay **Cấp 2 (`UNDERSTAND`)** phải mở bằng *Action-First*.
 
 ---
+
+## 1a. Hai engine trong một hành trình Edutainment (D-190)
+
+- **Knowledge Engine:** kiến thức cần hiểu, mô hình, bằng chứng và giới hạn. Giữ KNOW – UNDERSTAND – APPLY và kiểm nguồn hiện hành.
+- **Entertainment Engine:** tình huống đời thường, sự nhận ra, dự đoán, nghịch lý có thật, bất ngờ, niềm vui khám phá, quan hệ với người dẫn, observational/dry humor và payoff hình/âm khi tự nhiên. Không bắt mọi đoạn phải gây cười. Khoảnh khắc thưởng thức hoặc đồng hành có giá trị riêng, không bắt mỗi câu đùa dạy thêm một dữ kiện.
+- **Narrative Engine:** nối hai phần thành tiến triển; bảng phân loại kiến thức không tự tạo hành trình. Tầng 1 nêu ngắn vì sao đáng theo dõi và chất liệu nào tạo ra điều đó; Tầng 3 thiết kế diễn tiến, vai người dẫn và payoff trong sáu module sẵn có.
+- Tính đúng và an toàn là biên giới; không bịa mâu thuẫn, trải nghiệm chủ kênh hay tâm lý khán giả. Không trì hoãn chỉ dẫn an toàn để câu giờ, không biến người mới thành đối tượng chế nhạo. Không quota joke, meme, callback hay nhịp cắt. Mọi claim trong câu đùa vẫn phải đúng theo phạm vi nguồn.
+- KNOW có thể vui từ nhận ra điều quen; UNDERSTAND từ dự đoán và khám phá; APPLY từ giải quyết một tình huống cụ thể. Đây là lựa chọn, không phải ba công thức cứng. Persona chuẩn ở `03_STYLE_GUIDE.md` §2a.
+
+## 1b. Discovery-First Storytelling Philosophy (D-192)
+
+**Curiosity First, Understanding Follows.** ConMeoBietBoi là kỹ sư đồng hành khám phá, người xem được tham gia quan sát và suy luận, có cơ hội nhận ra trước lời kết luận. Niềm vui đến từ thế giới thú vị và cách cùng tìm hiểu nó; observational humor, dry humor và visual comedy phục vụ mạch khám phá theo §1a và rules/03 §2a.
+
+- **Knowledge Architecture:** hiểu biết nội bộ, mô hình cơ chế và bằng chứng. **Discovery Architecture:** hành trình khán giả tiếp cận, kiểm một cách giải thích, gặp giới hạn và thay đổi cách nhìn. Ghi trong các mục engine/progression sẵn có, không thêm mẫu hoặc engine thứ ba.
+- Ưu tiên quan sát/câu hỏi thực chất; câu trả lời có thể mở một câu hỏi tiếp theo có căn cứ. Không buộc mỗi chặng có cliffhanger, twist, joke hoặc đúng chu trình quan sát→suy luận→kiểm chứng. Mô hình có thể xuất hiện từng phần, không cần đợi đến cuối và không lặp để câu giờ.
+- Người dẫn đã nghiên cứu nhưng mời khán giả cùng kiểm tra lời giải; không diễn như mới phát hiện thật, không bịa thí nghiệm hoặc ký ức. Minh họa và tình huống dàn dựng không tự là bằng chứng.
+- KNOW – UNDERSTAND – APPLY xác định độ sâu, giá trị và phạm vi, không ấn định thứ tự kể. `[ED-07]` xác nhận đúng vấn đề thực dụng không đồng nghĩa công bố sơ đồ đáp án ngay đầu. APPLY có thể đưa chỉ dẫn cần thiết sớm rồi khám phá lý do.
+- Không cấm answer-first khi đó là cách phục vụ chủ đề tốt hơn; giải thích lựa chọn trong phần trade-off có sẵn. Không tạo bí ẩn giả, ép hook, trì hoãn thông tin an toàn hay che phản chứng.
 
 ## 2. Năm Trụ cột Nội dung (Content Pillars) & Giả thuyết Tỷ trọng
 
@@ -71,6 +89,8 @@ Kênh đi theo chiến lược **trend-driven, nhưng mechanism-first**. Không 
   3. `Evidence` **(Điều kiện bắt buộc — Cổng cứng):** Có đủ nguồn đáng tin để xác minh không? *Không được dùng điểm cao ở 4 tiêu chí khác để bù cho việc thiếu bằng chứng.*
   4. `Visual Potential`: Có thể trực quan hóa cơ chế bằng sơ đồ/đồ họa không?
   5. `Learning Value`: Người xem học được gì có giá trị lâu dài?
+
+Trong phần Narrative Engine/Viewer Value hiện có, nêu chất liệu thưởng thức theo §1a; không thêm tiêu chí chấm thứ sáu. Evidence vẫn là điều kiện không được bù điểm.
 - **Đầu ra bắt buộc (`Topic Brief` tại `topic-pool/` hoặc Tầng 1 `01_EDITORIAL_DIRECTION.md` theo `WORKFLOW_01` & `D-161`):** Chủ đề · Trend signal · `Audience Contract` (`Domestic-VN` chuẩn lớp 9, phân biệt kiến thức nền kỹ thuật) · `Narrative Engine` (ưu tiên *Hidden Mechanism* / *Transformation* / *Problem-First* — **không ép** tạo nghịch lý hay mâu thuẫn giả) · Câu hỏi trung tâm & `Takeaway Insight` áp dụng được · Sổ nguồn sơ bộ `PRE-SRC-xx` & `Visual Feasibility` · `Mandatory Counter-Evidence` / cách giải thích cạnh tranh · Định dạng & thời lượng tự nhiên · `Research Handoff Contract` (`Research Budget` & `Disconfirmation Criteria`) · Quyết định cổng `QG-1` (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT`).
 - **Quy tắc cho hiện tượng từ trò chơi điện tử / giải trí số ([SRC-481](../../../README.md#7-source-register)):** Một hiện tượng xuất hiện trong trò chơi điện tử (ví dụ *GTA 6*) là đề tài hợp lệ khi thỏa cả 3 điều kiện:
   1. Thực chất giải thích được cơ chế công nghệ, phần mềm hoặc kỹ thuật thuộc `PIL-01` / `PIL-02` (không làm review gameplay, cốt truyện, ending, easter egg, hay doanh thu game).
@@ -92,6 +112,8 @@ Trước khi chuyển sang Tầng 5 (`WORKFLOW_05` viết lời kịch bản), T
 7. Điều gì **đã biết** và điều gì **chưa biết**?
 8. Có thể dùng **ví dụ hoặc hình ảnh ẩn dụ** nào để người mới hiểu đúng bản chất?
 
+Mô hình trên là tài liệu chuẩn bị để hiểu đúng, **không phải thứ tự lên hình bắt buộc**. Tầng 3 chọn hành trình khám phá; Tầng 4 chỉ triển khai sau HG-1 theo §1b.
+
 - **Hình thức mô hình khuyến khích:** System diagrams, Cause-effect diagrams, State machines, Process flows, Feedback loops, Physical models, Data visualizations.
 - **Quy tắc cổng cứng:** *Nếu người viết chưa hiểu cơ chế đủ để tự vẽ sơ đồ giải thích, chưa được phép chuyển sang viết kịch bản.*
 
@@ -106,5 +128,5 @@ Ngoài kiểm định ngữ điệu và độ dài câu (`check_narration.py`), 
   3. Phân biệt rạch ròi các hệ thống/cơ chế không dùng chung một quy luật (vd động cơ vs lốp vs phanh; xe xăng vs xe điện; mẫu này vs mẫu khác).
   4. Tự hoàn thành trọn vẹn lời hứa của tập đó (biết lấy thông tin chuẩn theo mẫu ở đâu, nên làm gì và tránh gì) — không giữ lại thông tin cốt lõi để ép xem tập sau.
 - **Với Chế độ A — Cấp 2 (`UNDERSTAND`) & Chế độ B (Cơ chế thuần):**
-  1. Giữ câu hỏi tò mò/nghịch lý trung tâm rõ ràng, mạch nhân quả trực quan mức lớp 9 không giảng bài học thuật, và trả lời trọn vẹn cơ chế đã hứa.
+  1. Giữ câu hỏi tò mò trung tâm rõ ràng (nghịch lý chỉ khi tự nhiên và có căn cứ), mạch nhân quả trực quan mức lớp 9 không giảng bài học thuật, và trả lời trọn vẹn cơ chế đã hứa.
   2. Có bài học nguyên lý hoặc cách quan sát thực tế đọng lại (`O4`, `AC5`).

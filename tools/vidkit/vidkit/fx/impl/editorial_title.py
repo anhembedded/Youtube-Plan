@@ -1,7 +1,6 @@
 """FX-29: Cinema Letterbox 2.39:1 editorial title screen over archival imagery."""
 from __future__ import annotations
 
-import numpy as np
 from PIL import Image
 
 from vidkit.core import Canvas, Ctx, ImagePatch, Span, TextStyle
@@ -22,6 +21,7 @@ class EditorialTitle(Overlay):
 
     fx_id, title = "FX-29", "Editorial title"
     kind = LayerKind.OVERLAY
+    glyph_only = True
     known = True
 
     def __init__(self, title: str, span: tuple[float, float], eyebrow: str = "", subtitle: str = "",
@@ -102,10 +102,39 @@ class EditorialTitle(Overlay):
         sh = y1 - y0
         if sh <= 0:
             return
+        alpha = EditorialTitle._scrim_alpha(w, sh, a)
+        patch = Image.new("RGBA", (w, sh), (10, 12, 16, 0))
+        patch.putalpha(alpha)
+        canvas.composite(ImagePatch(patch, (0, y0)))
+
+    @staticmethod
+    def _scrim_alpha(w: int, sh: int, a: float) -> Image.Image:
+        """Compute radial center scrim alpha mask using numpy when available, else Pillow (D-116).
+
+        >>> EditorialTitle._scrim_alpha(40, 20, 1.0).size
+        (40, 20)
+        """
+        try:
+            import numpy as np
+        except ImportError:
+            return EditorialTitle._scrim_alpha_pillow(w, sh, a)
         yy, xx = np.ogrid[:sh, :w]
         dist = np.sqrt(((xx - w * 0.5) / max(1.0, w * 0.44)) ** 2 + ((yy - sh * 0.5) / max(1.0, sh * 0.50)) ** 2)
         alpha = (np.clip(1.0 - dist, 0.0, 1.0) ** 1.35 * 145 * a).astype(np.uint8)
-        arr = np.zeros((sh, w, 4), dtype=np.uint8)
-        arr[:, :, :3] = (10, 12, 16)
-        arr[:, :, 3] = alpha
-        canvas.composite(ImagePatch(Image.fromarray(arr, "RGBA"), (0, y0)))
+        return Image.fromarray(alpha, "L")
+
+    @staticmethod
+    def _scrim_alpha_pillow(w: int, sh: int, a: float) -> Image.Image:
+        """Pure-Pillow fallback for the radial center scrim alpha mask (D-116).
+
+        >>> EditorialTitle._scrim_alpha_pillow(40, 20, 1.0).size
+        (40, 20)
+        """
+        g = Image.radial_gradient("L")
+        edge = max(1, g.getpixel((128, 0)))
+        rx, ry = max(1.0, w * 0.44), max(1.0, sh * 0.5)
+        g = g.resize((max(1, round(2 * rx)), max(1, round(2 * ry))), Image.BILINEAR)
+        field = Image.new("L", (w, sh), 255)
+        field.paste(g, (round(w / 2 - rx), round(sh / 2 - ry)))
+        lut = [round(max(0.0, min(1.0, 1.0 - v / edge)) ** 1.35 * 145 * a) for v in range(256)]
+        return field.point(lut)

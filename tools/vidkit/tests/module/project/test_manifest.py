@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from vidkit.core import MediaFacts
+from vidkit.core import DeliveryPlan, MediaFacts
 from vidkit.project import Clock, JsonBuildManifest, VideoProject
 from vidkit.qa import CheckRow, Levels
 
@@ -39,6 +39,26 @@ def write(manifest, project, folder, rows=CLEAN):
 
 
 class TestBuildManifest(unittest.TestCase):
+    def test_the_output_names_its_container_and_how_the_subtitles_are_delivered(self):
+        """VK-105: with a plan and a file, without a file, and the old form without a plan, which is still read."""
+        with tempfile.TemporaryDirectory() as tmp:
+            repo, folder, project = make(Path(tmp))
+            manifest = JsonBuildManifest(repo, FixedClock())
+            facts = MediaFacts(90, 160, 10.0, 5.0, 1, 1, "matroska,webm")
+            srt = folder / "v.srt"
+            srt.write_bytes(b"1\n")
+            plan = DeliveryPlan(True, False, True, "eng", "English")
+            doc = json.loads(manifest.write(project, folder / "out.mp4", facts, Levels(-14.0, 3.0, -1.4), CLEAN, delivery=plan, srt=srt).read_text(encoding="utf-8"))
+            sub = doc["output"]["subtitle"]
+            self.assertEqual((doc["schema"], doc["output"]["container"]), (1, "matroska,webm"))
+            self.assertEqual((sub["speech"], sub["burned"], sub["default"], sub["language"], sub["srt_file"], len(sub["srt_sha256_12"])), (True, False, True, "eng", "v.srt", 12))
+            silent = DeliveryPlan(False, False, False, "", "")
+            doc = json.loads(manifest.write(project, folder / "out.mp4", facts, Levels(-14.0, 3.0, -1.4), CLEAN, delivery=silent).read_text(encoding="utf-8"))
+            self.assertEqual((doc["output"]["subtitle"]["srt_file"], doc["output"]["subtitle"]["srt_sha256_12"]), (None, None))
+            old = json.loads(write(manifest, project, folder).read_text(encoding="utf-8"))
+            self.assertNotIn("subtitle", old["output"])
+            self.assertEqual(manifest.check(project), [])
+
     def test_the_manifest_records_inputs_and_output_with_slashes_and_the_checks_that_were_not_pass(self):
         """VK-31: schema 1, the time of the clock, the project, every input by its path from the repository root written with `/` and a 12-character hash, the output's
         size, length, loudness and peak, and the ids of the FLAG and REVIEW rows only."""

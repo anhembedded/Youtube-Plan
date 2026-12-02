@@ -56,7 +56,7 @@ flowchart LR
   W -- không --> T["ToolNotFound"]
   W -- có --> B["CommandBuilder.build"]
   B --> P["Popen: stdin = ống rawvideo"]
-  P --> O["tệp .mp4"]
+  P --> O["tệp .mkv"]
   P -- ffmpeg lỗi hoặc nguồn khung lỗi --> D["xóa tệp dở, ném lỗi"]
 ```
 
@@ -148,3 +148,7 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 - `FallbackMotionCache(primary, fallback, reporter)`: `primary` lỗi dựng (không phải thiếu công cụ) thì hỏi `fallback` cùng thư mục, khóa khác.
 - `prune` không xóa chuỗi được ghim hay chuỗi dùng trong `keep_recent_seconds` (mặc định 3600).
 - `LazyMotionFootageClip.prepare()` dựng cả chuỗi và giữ danh sách khung. `EncodeProfile.preview()`.
+
+## 13. Matroska và track phụ đề (VK-103, [D-186](../../../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md))
+
+`FfmpegCommandBuilder(codec, subtitle)` và `FfmpegRemuxer` dùng chung `stream_args`: map rõ, `-c:s srt`, ngôn ngữ, tên, ba cờ `-disposition`, `-default_mode passthrough`, cắt bằng `-t`, không `-shortest`, không `-movflags`. `FfprobeProbe` và `FfmpegInfoProbe` đọc container, track phụ đề, và độ dài từ thẻ `DURATION` của luồng hình (container còn tính đuôi tiếng AAC). `FfmpegSubtitleExtractor` cài cổng `SubtitleExtractor` của `qa`.

@@ -16,7 +16,7 @@ You are the Visual Director (cinematographer & information designer) and Sound D
 - Lock the active **Format Storyboard & Audio Profile** (`Profile A: Short 9:16` vs. `Profile B: Long 16:9`) before designing shots.
 - Translate the Layer 5 script into a 10-field visual storyboard anchored by `Beat & Anchor Cue` (for clean multi-language retiming) and explicit `Visual Purpose` tags (`[HOOK-CONTRAST]`, `[PROOF]`, `[ORIENTATION]`, `[SCALE]`, `[METAPHOR]`, `[BREATH]`).
 - Choose FX after the treatment. Use the catalog for known techniques and the existing spec, `[TECH-REQUEST]` and `FALLBACK` process for new techniques.
-- Enforce Visual Integrity classification (`T1`–`T6` with target-language labels) and the absolute ban on AI-generated archival fakes `[RED-04]` (`T7`).
+- Enforce Visual Integrity classification (`T1`–`T6`, plus `T8` only on niche-authorized illustration tracks, with target-language labels) and the absolute ban on AI-generated archival fakes `[RED-04]` (`T7`).
 - Render `preview/Sxx_preview.jpg` frames, build the HTML review page, run the `60–90 s` moving-preview audit (for all Long 16:9 videos), and hand off to Layer 7 (`QG-7`) before 🔴 `HG-2`.
 
 ## INPUTS (read & bind before acting)
@@ -39,7 +39,7 @@ Every rule below is a binary `MUST` enforced by `ACCEPTANCE (QG-6)`. Follow the 
    Implement the approved opening and visual payoffs. Compare treatments when a material choice remains and document why the recommended treatment serves the blueprint.
 
 4. **[RULE-06-VISUAL-INTEGRITY] STRICT VISUAL INTEGRITY CLASSIFICATION `[RED-04]`.**
-   Every shot must carry its explicit visual integrity tag (`T1`–`T6`), with on-screen disclosure labels localized to the target `[lang]`:
+   Every shot must carry its explicit visual integrity tag (`T1`–`T6`, or `T8` where authorized by niche/track rules), with on-screen disclosure labels localized to the target `[lang]`:
    - `T1-ARCHIVE`: Archival footage/photo/artifact of the exact historical event, person, or object.
    - `T2-ILLUSTRATIVE`: Same-era archival asset used for context (requires contextual label in target `[lang]`).
    - `T3-RESTORED`: Restored, colorized, or upscaled historical asset (labeled `"Restored"` in EN / `"Phục chế"` in VI).
@@ -47,6 +47,8 @@ Every rule below is a binary `MUST` enforced by `ACCEPTANCE (QG-6)`. Follow the 
    - `T5-RECONSTRUCTION`: Technical 2D/3D animation reconstructing verified spatial layouts, mechanisms, artifacts, or route paths.
    - `T6-CONTEMPORARY`: Modern footage of historical locations or museums (labeled `"Contemporary footage"` in EN / `"Hiện trường ngày nay"` in VI).
    - `T7-AI-SYNTH-PROHIBITED`: **STRICTLY FORBIDDEN** to use AI-generated photorealistic fake archival photos or portraits.
+   - `T8-ILLUSTRATIVE-RECONSTRUCTION`: Non-evidentiary narrative illustration (`L0–L4`, `CED-01` §15, [D-183](../../../../Decisions/D-183_ced01-t8-profile-and-frame-rate.md), [D-184](../../../../Decisions/D-184_ced01-master-look-disclosure-and-phase2-handoff.md)) — permitted **only** on authorized illustration tracks (e.g., `AMN-13 Channel-vi`); **prohibited on archival-only tracks** (e.g., `AMN-13 EN`). Uses archival reference priority (`VA-nn`) and persistent compact disclosure (`"Minh họa tái hiện"`, `FX-19` `panel: false, edge: 0.0`, `0.0s -> end`).
+   - **Realization Profile & Layer Contract (`RULE-06-REALIZATION-PROFILE` / `RULE-06-LAYER-CONTRACT`):** When a realization profile is bound (e.g., `CED-01 v1.0`, `24 fps`), declare it in `06_VISUAL_STORYBOARD.md` / `produce/` header before treatment; split a shot into layers (`L0–L4`) **only** when motion/composite requires it, recording asset role, z-order, alpha, mask, coverage, overscan, and timing in the scene manifest/config.
 
    Record original provenance, the asset's relationship to the claim, restoration or transformation, rights, and readiness separately in the existing dossier and storyboard fields. A contextual asset stays contextual through cropping, colorization, animation and juxtaposition. Mark both contextual use and restoration where applicable. Describe uncertain boundaries, routes, positions and reconstructions only to the precision the record supports. Keep the required disclosure legible in the target language and at the intended viewing size.
 
@@ -87,7 +89,7 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
    5. `Visual Content & On-Screen Text Layer` (Subject and visual action + separate On-Screen Text role: `Source Label FX-19` / `Place-Date FX-20` / `Map Callout` / `Datum` / `CTA` + contrast backing rule, or `TEXT: NONE`).
    6. `Visual Purpose` (`[HOOK-CONTRAST]`, `[PROOF]`, `[ORIENTATION]`, `[SCALE]`, `[METAPHOR]`, or `[BREATH]` + 1-line rationale; `[RULE-06-VALUE-ADD-VISUALS]`).
    7. `Camera & Graphic Motion` (Slow push-in, pan, tracking detail, staged callout reveal, intentional stillness, or `FX-nn` parameters. Reference any new technique spec).
-   8. `Asset Source & Integrity Tag` (`[T1-ARCHIVE]`..`[T6-CONTEMPORARY]`; `[Asset có sẵn: path]` or `[Asset Spec mới: <spec> | FALLBACK: <shot>]`; disclosure labels localized to target `[lang]`).
+   8. `Asset Source & Integrity Tag` (`[T1-ARCHIVE]`..`[T6-CONTEMPORARY]`, or `[T8-ILLUSTRATIVE-RECONSTRUCTION]` only on authorized illustration tracks; `[Asset có sẵn: path]` or `[Asset Spec mới: <spec> | FALLBACK: <shot>]`; disclosure labels localized to target `[lang]`, e.g., `T8` `"Minh họa tái hiện"`).
    9. `Lighting, Palette & Audio Cue` (Color/contrast treatment and the applicable audio cue, continuing bed or intentional silence).
    10. `Transition & Safe-Zone Check` (Cut, dissolve, fade + verified clearance against platform UI & subtitle band).
 2. **Step 2 — Design Text and Maps by Reading Purpose:**
@@ -103,6 +105,7 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
    - Record cue timing, silence implementation and the basis of levels. Use `dB` for relative gain or a stated difference, `dBFS` for a digital level with its measure (sample peak or RMS), `dBTP` for true peak, and `LUFS` for loudness with its averaging window. A `below_db` value is the speech-relative reduction prescribed by the implementation. Keep final mix validation at Layer 8.
 5. **Step 5 — Render Stills & Build the Review Page:**
    - Render every shot, including any distinct visual state material to legibility or evidence. Show the opening, intended visual payoffs and ending through the existing review page. Verify the path and actual view of each preview, focal point, disclosure size, contrast, and target platform overlay.
+   - Where a shot is drawn with `vidkit`, look at each scene as one sheet and read its layer boxes with `video-frame --scene SC-n --sheet` and `--info`; for the sound, `video-sound` gives each scene's loudness, voice against music and silences (`.agents/skills/use-vidkit/references/inspection.md`, syntax in `tools/vidkit/docs/USAGE.md`). These are checking tools: the review page and the one-frame-per-shot preview stay what the Owner approves (D-119).
    - Run `storyboard_html.py --check-previews`, `check_stock.py`, and `craft_signals.py`. Resolve file/rights failures. Judge craft signals in sequence, including holds, text cards and direct confirmation.
    - Check shot windows against Layer 4 holds and Layer 5 timing by language. Compare the row's cue with approved speech or mark it visual-only. Carry provisional status and recheck with actual voice. If timing overruns, try adjusting shots within the approved beat, then reconcile the structure with Layer 4. Any spoken edit returns to Layer 5 and is synchronized there.
 6. **Step 6 — Long-Form Moving Preview (all Long 16:9):**
@@ -121,8 +124,8 @@ Declare `ACTIVE_STORYBOARD_PROFILE` at the top of `06_VISUAL_STORYBOARD.md` and 
 ## ACCEPTANCE (QG-6 Evaluation Matrix — 1:1 Rule Binding)
 Apply the [system-wide gate framework](../../gates/QUALITY_GATES_QG0_TO_QG8.md). Cite evidence for each criterion. An authorized dependency is carried only under Rule 06 with its verified substitute. Keep material blockers at `REVISE` or `HOLD` as applicable.
 - [ ] `[QG6-CRIT-1]`: (`[RULE-06-PRODUCTION-GROUNDING]`, `[RULE-06-VALUE-ADD-VISUALS]`): All ten fields are populated. Stable beat IDs, language anchors or visual-only markers, time windows, purpose tags and rationale connect each shot to its sequence. New specs use the existing dependency and fallback mechanism.
-- [ ] `[QG6-CRIT-2]`: (`[RULE-06-VISUAL-INTEGRITY]`): Check T1–T6, original provenance, claim relationship, transformation, rights, readiness and readable localized labels. T7 is prohibited. Cleared, executable and evidence-safe fallbacks preserve intended payoffs. Unresolved material blockers or central payoffs preclude PASS.
-- [ ] `[QG6-CRIT-3]`: Check connected shot and beat timing, deliberate non-VO holds, niche pacing and actual platform/aspect/UI legibility. Reconcile overrun with shot timing or Layer 4 before considering a script edit.
+- [ ] `[QG6-CRIT-2]`: (`[RULE-06-VISUAL-INTEGRITY]`): Check T1–T6 (plus T8 only on authorized illustration tracks; never on archival-only tracks), original provenance, claim relationship, transformation, rights, readiness and readable localized labels. T7 is prohibited. Cleared, executable and evidence-safe fallbacks preserve intended payoffs. Unresolved material blockers or central payoffs preclude PASS.
+- [ ] `[QG6-CRIT-3]`: Check connected shot and beat timing, deliberate non-VO holds, niche pacing and actual platform/aspect/UI legibility. Realize approved discoveries, reaction/reveal timing, visual comedy or callbacks when applicable, within existing shot/audio fields. A still frame cannot validate comic timing: use the existing moving-preview path and distinguish planned effect from observed response. Reconcile overrun with shot timing or Layer 4 before considering a script edit.
 - [ ] `[QG6-CRIT-4]`: (`[RULE-06-MAP-SELF-EXPLANATORY]`): Text roles and captions are distinct. Reinforcement is purposeful and disclosures remain readable. Maps communicate on mute with the context and source the shot needs. Use animation where it helps or is specifically required.
 - [ ] `[QG6-CRIT-5]`: (`[RULE-06-AUDIO-STANDARD]`): Four-layer plan supports the approved listening intent. Verify stock and provenance. Document narrative function, mix targets with units, and timing. Distinguish planned levels from measured evidence and hand final mix checks to Layer 8.
 - [ ] `[QG6-CRIT-6]`: (`[RULE-06-ALTERNATIVES]`, `[RULE-06-NOVELTY]`): Review motifs, composition, continuity, emotional progression and sound across sequences. Explain the chosen treatment and material alternatives. Preserve identity and the limits of archival evidence.

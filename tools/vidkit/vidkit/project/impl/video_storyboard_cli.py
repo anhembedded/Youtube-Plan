@@ -17,6 +17,7 @@ from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .render_adapters import add_motion_arguments, motion_settings
 from .repo_root import find_repo_root
+from .storyboard_previews import chosen_spans, preview_targets, write_previews
 from .silent_audio_planner import SilentAudioPlanner
 from .video_build_cli import compose_video, load_pack, script_readers
 
@@ -36,6 +37,8 @@ def add_storyboard_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--scenes", type=Path, default=None, help="read this scene file instead of the project's (proposals, D-180)")
     parser.add_argument("--out", type=Path, default=None, help="output folder (default: build/storyboard or build/storyboard_estimated)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
+    parser.add_argument("--only", nargs="+", default=[], metavar="SC-n", help="draw only these scenes (D-188)")
+    parser.add_argument("--previews", action="store_true", help="also write preview.png next to each scene.json of a project split with --layout folders (D-188)")
     add_motion_arguments(parser, trims=False)
     add_json_argument(parser)
 
@@ -55,11 +58,21 @@ def _still_only(scene) -> None:
                 clip.still_only = True
 
 
-def _default_out(project, estimated: bool, scenes: Path | None) -> Path:
+def _default_out(project, estimated: bool, scenes: Path | None, only: bool = False) -> Path:
     name = "storyboard_estimated" if estimated else "storyboard"
     if scenes is not None:
         name = f"{name}_{scenes.stem}"
-    return project.output / name
+    return project.output / (f"{name}_only" if only else name)
+
+
+def _check_options(options: StoryboardOptions) -> None:
+    if not 1 <= options.per_scene <= 4:
+        raise VidkitError(f"--per-scene must be 1 to 4 (got {options.per_scene})", fix="pass --per-scene between 1 and 4")
+    if options.rate is not None and options.rate <= 0:
+        raise VidkitError(f"--rate must be above 0 (got {options.rate})", fix="pass a positive --rate")
+    if options.previews and options.scenes is not None:
+        raise VidkitError("--previews cannot be used with --scenes: a proposal file would overwrite the previews of the real beats",
+                          fix="drop --previews to draw the proposal, or drop --scenes to refresh the previews")
 
 
 class StandardStoryboardCommand(StoryboardCommand):
@@ -71,12 +84,12 @@ class StandardStoryboardCommand(StoryboardCommand):
         self._reporter = reporter
         self._repo_finder = repo_finder
 
-    def _render_tiles(self, built, ctx, out: Path, per_scene: int) -> list[tuple[Path, str]]:
+    def _render_tiles(self, built, ctx, out: Path, per_scene: int, spans) -> list[tuple[Path, str]]:
         frames_dir = out / "frames"
         frames_dir.mkdir(parents=True, exist_ok=True)
         tiles: list[tuple[Path, str]] = []
         limit = max(0.0, built.seconds - 1e-4)
-        for span in built.scene_spans:
+        for span in spans:
             for k in range(per_scene):
                 t = min(max(0.0, span.start + (k + 0.5) * (span.end - span.start) / per_scene), limit)
                 frame_path = frames_dir / f"{span.name}_{k}.png"
@@ -88,10 +101,7 @@ class StandardStoryboardCommand(StoryboardCommand):
     def run(self, options: StoryboardOptions) -> int:
         """Render storyboard frames and sheets and return exit code."""
         try:
-            if not 1 <= options.per_scene <= 4:
-                raise VidkitError(f"--per-scene must be 1 to 4 (got {options.per_scene})", fix="pass --per-scene between 1 and 4")
-            if options.rate is not None and options.rate <= 0:
-                raise VidkitError(f"--rate must be above 0 (got {options.rate})", fix="pass a positive --rate")
+            _check_options(options)
             repo = options.repo or self._repo_finder(options.folder)
             project = _scene_override(self._project_loader.load(options.folder), options.scenes)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
@@ -99,9 +109,14 @@ class StandardStoryboardCommand(StoryboardCommand):
             voices, marks = script_readers(pack)
             subs = EstimatedSubtitleReader(voices, marks, project.script, project.lang, pack.pacing, options.rate) if estimated else None
             built, ctx, _ = compose_video(project, pack, motion=options.motion, reporter=self._reporter, subtitles=subs, audio_planner=SilentAudioPlanner())
+            targets = preview_targets(project) if options.previews else {}    # after the scene file passed the reader
             _still_only(built.scene)
-            out = options.out or _default_out(project, estimated, options.scenes)
-            tiles = self._render_tiles(built, ctx, out, options.per_scene)
+            out = options.out or _default_out(project, estimated, options.scenes, bool(options.only))
+            spans = chosen_spans(built.scene_spans, options.only)
+            tiles = self._render_tiles(built, ctx, out, options.per_scene, spans)
+            for preview in write_previews(built, ctx, targets, [s.name for s in spans]):
+                self._reporter.info(str(preview))
+                self._reporter.record_output("frame", preview)
             rate = pack.pacing.syllables_per_second if options.rate is None else options.rate
             banner = f"ESTIMATED TIMING - not the voice ({rate:g} syllables/s)" if estimated else None
             for page in PillowStoryboardSheet().make(tiles, out, banner):
@@ -129,6 +144,8 @@ def run_video_storyboard(args: argparse.Namespace, reporter=None) -> int:
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
         motion=motion_settings(args),
+        only=tuple(getattr(args, "only", ()) or ()),
+        previews=getattr(args, "previews", False),
     )
     repo = opts.repo or find_repo_root(opts.folder)
     return StandardStoryboardCommand(JsonProjectLoader(repo), JsonNichePackLoader(repo), reporter or ConsoleReporter(), find_repo_root).run(opts)

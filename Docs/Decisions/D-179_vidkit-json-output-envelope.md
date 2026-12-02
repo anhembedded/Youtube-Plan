@@ -77,6 +77,7 @@ Không có `--json` thì stdout, stderr và mã thoát giữ nguyên từng byte
 ## 4. Consequences
 - `SPEC.md` có `VK-100`; `CONTRACTS.md` có giản đồ khung; `USAGE.md` §2 có dòng `--json`; hướng dẫn `use-vidkit` dặn AI dùng `--json`.
 - Từ nay một lệnh mới phải có `--json` và test khung (ghi ở `develop-vidkit`).
+- 2026-11-30, [D-191](D-191_vidkit-fast-inspection.md) §3.9: thêm khóa `frames` (`video-frame --info`, `--compare`), `sound` (`video-sound`), `estimate` (`video-build`, `video-make`); phát hiện có thêm `pointer` (JSON Pointer trong tệp cảnh); `Reporter` thêm `record_data(key, value)` không trừu tượng. Chỉ thêm trường, nên `vidkit` giữ giá trị 1 (§3.1).
 
 
 Hàng SPEC (task triển khai thêm vào `tools/vidkit/docs/SPEC.md` cùng commit với test của nó):

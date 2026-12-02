@@ -39,11 +39,12 @@ def main():
         parts = os.path.normpath(d).split(os.sep); tag = '-'.join(parts[-2:])
     R = []
     def row(i, c, v, ok, flag='FLAG'): R.append((i, c, v, 'PASS' if ok else flag))
-    cuts = sorted(glob.glob(os.path.join(d, 'final', '*.mp4')), key=os.path.getmtime)
+    videos = lambda *folder: glob.glob(os.path.join(*folder, '*.mkv')) + glob.glob(os.path.join(*folder, '*.mp4'))    # MKV since D-185, MP4 before it
+    cuts = sorted(videos(d, 'final'), key=os.path.getmtime)
     if variant and not cuts:
         lang = parts[-1]
-        cand = glob.glob(os.path.join(root, 'produce', '*_%s' % lang, 'build', '*.mp4')) or glob.glob(os.path.join(root, 'produce', '*', 'build', '*.mp4'))
-        cuts = sorted((c for c in cand if not re.search(r'(_draft|_demo|_preview|_SC-\d+)\.mp4$', c)), key=os.path.getmtime)
+        cand = videos(root, 'produce', '*_%s' % lang, 'build') or videos(root, 'produce', '*', 'build')
+        cuts = sorted((c for c in cand if not re.search(r'(_draft|_demo|_preview|_SC-\d+(_draft|_preview)?)\.(mkv|mp4)$', c)), key=os.path.getmtime)
     cut = a.cut or (cuts[-1] if cuts else None)
     mfs = sorted(glob.glob(os.path.join(root, 'produce', '*_%s' % parts[-1], 'build-manifest*.json')) or glob.glob(os.path.join(root, 'produce', '*', 'build-manifest*.json'))) if variant else sorted(glob.glob(os.path.join(d, 'build-manifest*.json')))
     if variant and cuts: mfs = []     # a cut found in build/ is measured here
@@ -61,7 +62,7 @@ def main():
     row('PP-2', 'No C2PA signature (CH-9)', str(c2), c2 == 0)
     res = os.path.join(root, 'Results.md'); rt = open(res, encoding='utf-8').read() if os.path.exists(res) else ''
     row('PP-3', 'Version lock: Results.md logs a review of exactly this file (sha256)', 'found' if sh in rt else 'not found', sh in rt)
-    srts = glob.glob(os.path.join(d, 'clips', '*.srt')) + (glob.glob(os.path.splitext(cut)[0] + '*.srt') if cut else []); row('PP-4', 'Subtitle file exists (SRT)', ', '.join(os.path.basename(s) for s in srts) or 'none', bool(srts))
+    srts = glob.glob(os.path.join(d, 'clips', '*.srt')) + (glob.glob(glob.escape(os.path.splitext(cut)[0]) + '*.srt') if cut else []); row('PP-4', 'Subtitle file exists (SRT)', ', '.join(os.path.basename(s) for s in srts) or 'none', bool(srts))
     pdir = os.path.join(d, 'publish') if variant else d
     pp = next((x for x in (os.path.join(pdir, 'Publish-Pack.md'), os.path.join(pdir, 'Publish-Pack_vi.md')) if os.path.exists(x)), os.path.join(pdir, 'Publish-Pack.md'))   # a Vietnamese pack lives in vi/ as Publish-Pack_vi.md
     if not os.path.exists(pp):
@@ -86,9 +87,9 @@ def main():
         else:
             has_tr = ('Image:' in desc and 'Script:' in desc and ('Narration:' in desc or 'AI voice' in desc))
             row('PP-9', 'YouTube description has a transparency/archival disclosure block (D-033)', 'yes' if has_tr else 'missing disclosure lines', has_tr)
-        linked = re.findall(r'\]\((final/[^)]+\.mp4)\)', t)
+        linked = re.findall(r'\]\((final/[^)]+\.(?:mkv|mp4))\)', t)
         wrong = [l for l in linked if os.path.basename(l) != os.path.basename(cut)]
-        row('PP-10', 'Every final/*.mp4 link in the Pack points to the cut', 'links: %s' % (sorted(set(os.path.basename(l) for l in linked)) or 'none'), not wrong)
+        row('PP-10', 'Every final/ video link in the Pack points to the cut', 'links: %s' % (sorted(set(os.path.basename(l) for l in linked)) or 'none'), not wrong)
         st = re.search(r'\| Trạng thái đăng \| (.*?) \|', t)
         row('PP-11', 'Status of posting in the Pack (state drift: must match what the owner reported)', (st.group(1)[:90] if st else 'no line'), False, 'REVIEW')
     # PP-12, PP-13: facts comment (D-053): the Pack's trace table covers every F-n the script speaks

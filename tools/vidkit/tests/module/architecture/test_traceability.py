@@ -56,6 +56,11 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a subtitle file that could not be replaced after a full build left the old record, so a new sound accepted stale burned words (D-070 review of TASK-021, 2026-11-30)": ("test_regression_a_locked_subtitle_file_leaves_no_record_of_the_old_picture", None),
+    "a new sound muxed with `-shortest` and a copied track lost the last subtitle cue (design test of D-186, 2026-11-29)": ("test_regression_a_new_sound_keeps_the_last_cue_and_the_flags", None),
+    "a test copied the build folder of a real project into Temp, tens of gigabytes a run (owner's report, 2026-11-29)": ("test_regression_tests_never_copy_the_build_folder_of_a_project", None),
+    "a scenes.json holding a list stopped every command with a raw AttributeError (D-070 review of EPIC-033B, 2026-11-29)": ("test_regression_a_scene_file_that_is_a_list_is_a_reported_error", None),
+    "a grey photograph lost its colour profile when cut out (second D-070 review of EPIC-024, 2026-11-29)": ("test_regression_a_grey_photograph_keeps_its_colour_profile", None),
     "474 unknown-key warnings on documented keys hid a real one (scan of 21 projects, D-178, 2026-11-29)": ("test_regression_real_projects_have_only_the_known_warnings", None),
     "a wrong value type stopped the reader with a raw ValueError (D-178 review, 2026-11-29)": ("test_regression_a_wrong_type_is_a_reported_error_not_a_traceback", None),
     "16-bit colour was read as 8-bit and cut out without a word (second D-070 review, 2026-11-29)": ("test_regression_sixteen_bit_colour_is_refused", None),
@@ -67,6 +72,8 @@ KNOWN_DEFECTS = {
     "video-cutout turned a 16-bit scan white and shifted CMYK with exit 0 (D-070 review, 2026-11-29)": ("test_regression_pictures_whose_pixels_would_change_are_refused", None),
     "video-cutout emptied its report on a rerun and could replace a photograph (D-070 review, 2026-11-29)": ("test_regression_no_photograph_is_ever_overwritten_and_the_report_keeps_earlier_runs", None),
     "a matting model error ended the batch with a traceback and no report (D-070 review, 2026-11-29)": ("test_regression_a_failing_model_or_save_is_reported_and_leaves_no_part_file", None),
+    "the test suite and a build after the run-time estimate hung: frame workers were forked from a process that had used OpenCV threads (EPIC-034, 2026-12-01; TASK-024)": ("test_regression_render_workers_never_fork_a_process_that_has_used_threads", None),
+    "DL-3 flagged every build: reading the track back shifted each cue by the 21 ms AAC priming offset (EPIC-034 review, 2026-12-01)": ("test_regression_the_track_read_back_keeps_its_times_when_the_audio_starts_before_zero", None),
     "a mask of 250 to 254 inside the object let the edge clean-up recolour the artifact (video-cutout trial on AMN-8 photographs, 2026-11-29)": ("test_regression_a_nearly_opaque_interior_keeps_the_pixels_of_the_photograph", None),
     "video-make --draft-scale deleted the build manifest of the delivery build (EPIC-025, 2026-11-29)": ("test_regression_a_preview_or_draft_make_keeps_the_manifest_of_the_delivery_build", None),
     "the motion cache count cap could prune a sequence the running build needed (VP-022, 2026-11-29)": ("test_regression_a_build_never_loses_its_own_sequences_to_the_trim", None),

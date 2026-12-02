@@ -5,7 +5,7 @@ from abc import ABC, abstractmethod
 from collections.abc import Sequence
 from pathlib import Path
 
-from vidkit.core import MediaFacts
+from vidkit.core import DeliveryPlan, MediaFacts
 from vidkit.qa import CheckRow, Finding, Levels
 
 from ..models.video_project import VideoProject
@@ -21,9 +21,10 @@ class BuildManifest(ABC):
     """
 
     @abstractmethod
-    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow], sampler: str | None = None) -> Path:
+    def write(self, project: VideoProject, video: Path, facts: MediaFacts, levels: Levels, rows: Sequence[CheckRow], sampler: str | None = None,
+              delivery: DeliveryPlan | None = None, srt: Path | None = None) -> Path:
         """Write `build-manifest.json` in the project folder and return it: schema version, time, the file and a hash of each input, and the file, size, length,
-        loudness and hash of the output with the ids of the checks that were not `PASS`. Paths are written with `/`."""
+        loudness and hash of the output, its container and how its subtitles are delivered (`delivery`, `srt`), with the ids of the checks that were not `PASS`. Paths are written with `/`."""
 
     @abstractmethod
     def check(self, project: VideoProject) -> list[Finding]:

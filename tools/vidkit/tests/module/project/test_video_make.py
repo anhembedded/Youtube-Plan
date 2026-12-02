@@ -1,5 +1,6 @@
 import contextlib
 import io
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -7,19 +8,24 @@ from unittest import mock
 
 from tests.fakes.doubles import FakeMeter
 from tests.module.project.test_video_project import make
-from vidkit.core import MediaFacts
+from vidkit.core import MediaFacts, SubtitleStreamFacts
 from vidkit.project import main
-from vidkit.qa import Levels
+from vidkit.qa import Levels, SubtitleLine
 
 SRT = "1\n00:00:00,000 --> 00:00:01,000\nhi there\n"
 
 
 class FakeProbe:
     def facts(self, path):
-        return MediaFacts(90, 160, 10.0, 5.0, 1, 1)
+        return MediaFacts(90, 160, 10.0, 5.0, 1, 1, "matroska,webm", (SubtitleStreamFacts("subrip", "eng", False, False),))
 
 
-def run_make(tmp: Path, folder: Path, subtitles=0, build=0, meter=None, extra=()):
+class FakeExtractor:
+    def extract(self, video):
+        return [SubtitleLine(0.0, 1.0, ("hi there",))]
+
+
+def run_make(tmp: Path, folder: Path, subtitles=0, build=0, meter=None, extra=(), writes=True):
     """Run `video-make` with the render, the subtitle step and the meters replaced, so the order of the steps, the exit codes and the manifest are what is tested."""
     calls = []
 
@@ -29,12 +35,16 @@ def run_make(tmp: Path, folder: Path, subtitles=0, build=0, meter=None, extra=()
 
     def fake_build(args, workers):
         calls.append("build")
+        if not writes:
+            return build
         (folder / "build").mkdir(exist_ok=True)
-        (folder / "build" / "v.mp4").write_bytes(b"video")
+        (folder / "build" / "v.mkv").write_bytes(b"video" + str(build).encode())
+        (folder / "build" / "v_CC_youtube.srt").write_text(SRT, encoding="utf-8")
         return build
     out = io.StringIO()
     with mock.patch("vidkit.project.impl.video_make_cli.run_video_subtitles", fake_subtitles), mock.patch("vidkit.project.impl.video_make_cli.run_video_build", fake_build), \
             mock.patch("vidkit.project.impl.video_make_cli.FallbackProbe", lambda *a: FakeProbe()), mock.patch("vidkit.project.impl.video_make_cli.FfmpegMeter", lambda: meter or FakeMeter()), \
+            mock.patch("vidkit.project.impl.video_review_cli.FfmpegSubtitleExtractor", FakeExtractor), \
             contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
         code = main(["video-make", str(folder), "--repo", str(tmp), "--no-sheets", *extra])
     return code, calls, out.getvalue()
@@ -59,7 +69,8 @@ class TestVideoMake(unittest.TestCase):
             self.assertLess(out.index("step 1"), out.index("step 2"))
             self.assertLess(out.index("step 3"), out.index("step 4"))
             self.assertLess(out.index("step 4"), out.index("step 5"))
-            self.assertTrue((folder / "build-manifest.json").is_file())
+            doc = json.loads((folder / "build-manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual((doc["output"]["subtitle"]["srt_file"], doc["output"]["subtitle"]["burned"]), ("v_CC_youtube.srt", True))
 
     def test_a_failing_step_stops_the_pipeline_before_the_next_one_and_writes_no_manifest(self):
         """VK-31: a subtitle step that fails (exit 1) means no build and no manifest; a failing build means no review and no manifest."""
@@ -98,4 +109,28 @@ class TestVideoMake(unittest.TestCase):
             (tmp / "video" / "voice.mp3").write_text("a new voice", encoding="utf-8")
             self.assertEqual(run_make(tmp, folder)[1], ["subtitles", "build"])
             run_make(tmp, folder, build=1)
+            self.assertFalse((folder / "build-manifest.json").exists())
+
+    def test_a_refused_new_sound_keeps_the_manifest_and_a_replaced_video_that_fails_drops_it(self):
+        """VK-104: `--audio-only` through `video-make`: a refusal changes nothing; a video that was replaced and then failed has no manifest any more."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = prepare(tmp)
+            run_make(tmp, folder)
+            manifest, video = folder / "build-manifest.json", folder / "build" / "v.mkv"
+            before = (manifest.read_bytes(), video.read_bytes())
+            self.assertEqual(run_make(tmp, folder, build=1, extra=("--audio-only",), writes=False)[0], 1)
+            self.assertEqual((manifest.read_bytes(), video.read_bytes()), before)
+            self.assertEqual(run_make(tmp, folder, build=1, extra=("--audio-only",))[0], 1)
+            self.assertFalse(manifest.exists())
+
+    def test_a_new_sound_followed_by_a_failing_review_leaves_no_manifest_of_the_old_file(self):
+        """VK-104: the video was replaced, so the manifest of the file before it must not stay."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            folder = prepare(tmp)
+            run_make(tmp, folder)
+            (folder / "build" / "v.mkv").write_bytes(b"older")
+            with mock.patch("vidkit.project.impl.video_review_cli.StandardVideoReviewer.review", side_effect=OSError("disk")):
+                self.assertEqual(run_make(tmp, folder, extra=("--audio-only",))[0], 1)
             self.assertFalse((folder / "build-manifest.json").exists())

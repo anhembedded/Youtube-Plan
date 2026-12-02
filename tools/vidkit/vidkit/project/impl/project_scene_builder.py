@@ -13,14 +13,17 @@ from vidkit.fx import ArtilleryFlash, ChartTone, NightGrade, SourceLineLayer, Su
 from vidkit.niche import ImageSource
 from vidkit.scene import Join, Layer, LayeredScene, Scene, Scheduler, SequentialScene
 
+from ..contracts.delivery import DeliveryPolicy
 from ..contracts.map_checker import MapChecker
 from ..contracts.scene_builder import SceneGraphBuilder
 from ..contracts.video_builder import MomentResolver
+from ..models.frame_info import LayerOrigin
 from ..models.niche_pack import NichePack
 from ..models.scene_model import CameraSpec, SceneFileSpec, SceneSpec
 from ..models.video_build import SceneScope
 from ..models.video_project import VideoProject
 
+from .composition_delivery_policy import CompositionDeliveryPolicy
 from .entry_source_lines import entry_source, entry_source_lines
 from .motion_bridge import MAP_MOTION_COMPONENTS, resolve_project_motions
 from .scene_file_guard import guarded
@@ -40,7 +43,8 @@ class ProjectSceneBuilder(SceneGraphBuilder):
                  sampler: ImageSampler, blender: FrameBlender, cameras: CameraFactory,
                  scheduler: Scheduler, pack: NichePack | None = None,
                  maps: MapChecker | None = None, footage: FootageSource | None = None,
-                 motion_cache: MotionCache | None = None) -> None:
+                 motion_cache: MotionCache | None = None, delivery_policy: DeliveryPolicy | None = None) -> None:
+        self._delivery = delivery_policy or CompositionDeliveryPolicy()
         self._images, self._layers, self._transitions = images, layers, transitions
         self._sampler, self._blender, self._cameras, self._scheduler = sampler, blender, cameras, scheduler
         self._pack, self._maps, self._footage, self._motion_cache = pack or NichePack("default"), maps, footage, motion_cache
@@ -59,8 +63,10 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             raise VidkitError(f"picture_tones[{va!r}]: {e}", file=file, fix="check the picture_tones entry: mode night|dim|none, dim 0 to 1, crop and cover as fractions") from e
 
     def build_scene(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
-                    resolver: MomentResolver, cues: list[Cue]) -> tuple[SequentialScene, float]:
+                    resolver: MomentResolver, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None) -> tuple[SequentialScene, float]:
         name = str(project.scenes or project.folder / "scenes.json")
+        if not self._delivery.plan(project).burned:             # a long video, or one without speech: no words are drawn into the picture (VK-104)
+            spec = dataclasses.replace(spec, scenes=tuple(dataclasses.replace(s, subtitles=False) for s in spec.scenes))
         pictures = {va: self._images.load(project.images / n) for va, n in spec.pictures.items()}
         for va in spec.picture_tones:
             if va not in pictures:
@@ -81,11 +87,20 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         for k, s in enumerate(spec.scenes):
             f_count = slots[k].frames + (join.frames if k < len(slots) - 1 else 0)
             with guarded(name, s.name):
-                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions))
+                scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects))
 
         total = slots[-1].start + slots[-1].frames
         video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
         return video, total / fps
+
+    def subtitle_setup(self, spec: SceneFileSpec, project: VideoProject) -> tuple:
+        """`(scene, burned, size, bottom, edge, highlight)` of every scene: all that decides how the words look in the picture."""
+        burned = self._delivery.plan(project).burned
+        return tuple((s.name, burned and s.subtitles, *self._subtitle_style(s)) for s in spec.scenes)
+
+    def _subtitle_style(self, spec: SceneSpec) -> tuple:
+        st, ovr = self._pack.subtitles, spec.subtitle_override
+        return tuple(getattr(ovr, key) if ovr is not None and getattr(ovr, key) is not None else getattr(st, key) for key in ("size", "bottom", "edge", "highlight"))
 
     @staticmethod
     def _clip_path(path: Path, va: str, file: str) -> Path:
@@ -113,25 +128,35 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def _scene(self, spec: SceneSpec, span: SceneSpan, frames: int, size: tuple[int, int], fps: int,
                pictures: dict[str, Picture], resolver: MomentResolver, cues: list[Cue],
                lang: str | None = None, clips: dict[str, Path] | None = None, source_size: int = 30,
-               motions: dict[str, dict] | None = None) -> Scene:
+               motions: dict[str, dict] | None = None, origins: dict[int, LayerOrigin] | None = None, subjects: dict | None = None) -> Scene:
         seconds = span.end - span.start
-        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache)
+        scope = SceneScope(span.name, spec.source, seconds, size, pictures, {}, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects or {})
         cameras = {n: self._camera(n, c, scope) for n, c in spec.cameras.items()}
-        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache)
+        scope = SceneScope(span.name, scope.source, seconds, size, pictures, cameras, self._sampler, self._blender, self._cameras, resolver, clips or {}, self._footage, fps, source_size, motions or {}, self._motion_cache, subjects or {})
         self._check_maps(spec, span.name, lang)
-        layers = self._entry_layers(spec, scope) + self._frame_layers(spec, scope, span, cues)
+        layers = self._entry_layers(spec, scope, origins) + self._frame_layers(spec, scope, span, cues, origins)
         return LayeredScene(span.name, Composition(*size, fps, max(frames, 1) / fps), tuple(layers))
 
-    def _entry_layers(self, spec: SceneSpec, scope: SceneScope) -> list[Layer]:
+    @staticmethod
+    def _note(origins: dict[int, LayerOrigin] | None, spec: SceneSpec, layer: Layer, tail: str) -> None:
+        """Record where `layer` was written: the scene's pointer plus `tail` (`/layers/2`, `/title`), or the scene's pointer alone when `$lang` picked the scene or its layers (VK-107)."""
+        if origins is not None and spec.origin is not None:
+            file, pointer, reachable = spec.origin
+            origins[id(layer)] = LayerOrigin(file, pointer + tail if reachable else pointer, spec.name)
+
+    def _entry_layers(self, spec: SceneSpec, scope: SceneScope, origins: dict[int, LayerOrigin] | None = None) -> list[Layer]:
         out: list[Layer] = []
-        for e in spec.layers:
+        for j, e in enumerate(spec.layers):
             own = entry_source(e, scope)
             layer = self._layers.get(e.fx)().make(e, dataclasses.replace(scope, source=own) if own else scope)
             if isinstance(layer, NightGrade):
                 self._place_night_grade(out, layer, scope)
             else:
                 out.append(layer)
-            out.extend(entry_source_lines(e, layer, scope))
+            self._note(origins, spec, layer, f"/layers/{j}")
+            for line in entry_source_lines(e, layer, scope):
+                self._note(origins, spec, line, f"/layers/{j}")
+                out.append(line)
         return out
 
     @staticmethod
@@ -205,19 +230,16 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             raise VidkitError(f"camera {name} has `ease` {word!r}", scene=scope.name, fix='write "smooth", "linear" or "curve"')
         return word
 
-    def _frame_layers(self, spec: SceneSpec, scope: SceneScope, span: SceneSpan, cues: list[Cue]) -> list[Layer]:
+    def _frame_layers(self, spec: SceneSpec, scope: SceneScope, span: SceneSpan, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None) -> list[Layer]:
         whole = (0.0, scope.seconds + 1.0)
         out: list[Layer] = [SourceLineLayer(scope.source, whole, scope.source_size, spec.source_y, spec.source_column)] if scope.source else []
+        for line in out:
+            self._note(origins, spec, line, "/source")
         if spec.title is not None:
             t = spec.title
             out.append(TextLayer(t.text, (scope.at(t.at), scope.at(t.until or (scope.seconds + 1.0))), base_size=t.size))
+            self._note(origins, spec, out[-1], "/title")
         if spec.subtitles:
             mine = [(c.start - span.start, c.end - span.start, c.text) for c in cues if c.end > span.start and c.start < span.end]
-            st = self._pack.subtitles
-            ovr = spec.subtitle_override
-            sz = ovr.size if ovr and ovr.size is not None else st.size
-            bt = ovr.bottom if ovr and ovr.bottom is not None else st.bottom
-            ed = ovr.edge if ovr and ovr.edge is not None else st.edge
-            hl = ovr.highlight if ovr and ovr.highlight is not None else st.highlight
-            out.append(SubtitleLayer(mine, whole, sz, bt, ed, hl))
+            out.append(SubtitleLayer(mine, whole, *self._subtitle_style(spec)))
         return out

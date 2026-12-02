@@ -85,7 +85,7 @@ class InProcessPool:
     """Stands in for ProcessPoolExecutor: runs a chunk when its result is asked for, and counts chunks submitted but not yet taken."""
     instances = []
 
-    def __init__(self, workers, initializer=None, initargs=()):
+    def __init__(self, workers, mp_context=None, initializer=None, initargs=()):
         initializer(*initargs)
         self.outstanding, self.peak, self.futures = 0, 0, []
         InProcessPool.instances.append(self)

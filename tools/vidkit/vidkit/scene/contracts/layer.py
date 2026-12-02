@@ -82,9 +82,14 @@ class Layer(ABC):
         """The pixels the layer's ink covers at `t` on a frame of `size`, or None when empty or unknown."""
         return None
 
-    def protected_regions(self, t: float) -> tuple[Rect, ...]:
-        """Regions that text must not cover at `t`."""
+    def protected_regions(self, t: float, size: tuple[int, int]) -> tuple[Rect, ...]:
+        """Regions that text must not cover at `t`, in pixels of a frame of `size`; empty when the layer has none (a picture layer gives the `subjects` its scene file declares, VK-108)."""
         return ()
+
+    @property
+    def glyph_only(self) -> bool:
+        """True when the layer draws only letter strokes and no panel behind them (a title, a subtitle); the contrast lint reads only such layers (VK-108)."""
+        return False
 
     def active(self, t: float) -> bool:
         s = self.span

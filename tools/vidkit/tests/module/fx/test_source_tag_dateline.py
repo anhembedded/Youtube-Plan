@@ -91,6 +91,39 @@ class TestSourceTagModule(unittest.TestCase):
         with self.assertRaises(VidkitError):
             SourceTag("photo", "Detail", (0.0, 2.0), edge=-0.1)
 
+    def test_bare_source_tag_draws_text_without_panel_or_fade(self):
+        """D-184 / EPIC-032E: panel=False, badge='', edge=0.0 draws identical crisp text at t=0 and t=end with no panel box."""
+        ctx = make_ctx(Theme(card_style="panel", reference_width=1920, panel_opacity=0.85))
+        tag = SourceTag("photo", "Minh họa nghệ thuật · Thử nghiệm CED-01", (0.0, 12.0), badge="", x=0.04, y=0.06, edge=0.0, size=24, panel=False)
+        c0 = PillowCanvas((1920, 1080), (40, 60, 80))
+        c6 = PillowCanvas((1920, 1080), (40, 60, 80))
+        c12 = PillowCanvas((1920, 1080), (40, 60, 80))
+        tag.draw(c0, 0.0, ctx)
+        tag.draw(c6, 6.0, ctx)
+        tag.draw(c12, 12.0, ctx)
+        self.assertEqual(c0.image.tobytes(), c6.image.tobytes())
+        self.assertEqual(c6.image.tobytes(), c12.image.tobytes())
+        # Verify text was drawn while pixels outside glyph strokes keep exact background color (no box fill)
+        b = tag.bounds(0.0, ctx, (1920, 1080))
+        self.assertIsNotNone(b)
+        self.assertNotEqual(c0.image.tobytes(), PillowCanvas((1920, 1080), (40, 60, 80)).image.tobytes())
+        self.assertEqual(c0.image.getpixel((round(b.x1) - 1, round(b.y0))), (40, 60, 80, 255)[:len(c0.image.getpixel((0, 0)))])
+
+        from types import SimpleNamespace
+        from PIL import Image
+        from vidkit.core import Composition, Picture
+        from vidkit.fx import ImageLayer
+        from vidkit.project.impl.caption_factories import SourceTagFactory
+        from vidkit.qa import AiDisclosureRule
+        from vidkit.scene import LayeredScene
+        scope = SimpleNamespace(name="SC-1", seconds=12.0, moment=lambda v: 12.0 if v == "end" else float(v))
+        made = SourceTagFactory().make({"fx": "FX-19", "category": "photo", "text": "Minh họa nghệ thuật · CED-01", "badge": "", "edge": 0.0, "panel": False}, scope)
+        self.assertEqual(made.text, "Minh họa nghệ thuật · CED-01")
+        self.assertEqual(made.amount(0.0), 1.0)
+        ai_pic = Picture(Image.new("RGBA", (1920, 1080)), (0, 0, 0), path="VA-01_ai-v002.png")
+        s = LayeredScene("SC-1", Composition(1920, 1080, 24, 12.0), (ImageLayer(ai_pic, (0.0, 12.0), "AI"), made))
+        self.assertEqual(AiDisclosureRule().check(s), [])
+
 
 class TestDatelineModule(unittest.TestCase):
     def test_cr2_dateline_minimum_font_sizes(self):

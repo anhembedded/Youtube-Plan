@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import sys
 from pathlib import Path
 
@@ -12,10 +13,12 @@ from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, Ffm
 from vidkit.render import MonotonicStopwatch
 
 from ..contracts.commands import BuildCommand, MakeCommand, SubtitlesCommand
+from ..contracts.delivery import DeliveryPolicy
 from ..contracts.niche_packs import NichePackLoader
 from ..contracts.review import VideoReviewer
 from ..models.options import BuildOptions, MakeOptions, SubtitlesOptions
 from .runtime import available_cores, renderer, workers_for
+from .composition_delivery_policy import CompositionDeliveryPolicy
 from .console_reporter import ConsoleReporter
 from .encoder_choice import add_encoder_argument
 from .file_project_checker import FileProjectChecker
@@ -56,7 +59,8 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--clips", type=Path, default=None, help="the folder of the scene clips the voice was joined from: the subtitles are timed clip by clip (see video-subtitles --clips)")
     parser.add_argument("--longest-pauses", nargs="+", default=[], metavar="SC-n", help="with --clips: scenes whose sentence ends are their longest pauses (see video-subtitles)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
-    parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux onto the existing MP4 without re-rendering video frames")
+    parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux it, with the subtitle track, onto the existing MKV without re-rendering video frames")
+    parser.add_argument("--estimate-only", action="store_true", help="check the inputs, print how long the build would take and stop: no subtitles are made and no file is written")
     add_json_argument(parser)
 
 
@@ -78,6 +82,7 @@ class _BuildMockBridge(BuildCommand):
             lint_only=options.lint_only,
             draft_scale=options.draft_scale,
             audio_only=options.audio_only,
+            estimate_only=options.estimate_only,
             gl=options.motion.gl,
             motion_cache_gb=options.motion.cache_gb,
         )
@@ -125,12 +130,26 @@ def _prep_subtitles(project, repo: Path, options: MakeOptions, manifest, cmd=Non
     return run_video_subtitles(subtitle_args(folder=options.folder, accept=options.accept, repo=repo, clips=options.clips, longest_pauses=options.longest_pauses))
 
 
+def _delivery_of(project, suffix: str, policy: DeliveryPolicy):
+    """`(video, plan, delivery SRT or None)` of the build of `project` whose outputs carry `suffix`."""
+    plan = policy.plan(project)
+    srt = project.output / policy.srt_name(project.name, suffix, plan) if plan.speech else None
+    return project.output / f"{project.name}{suffix}.mkv", plan, srt
+
+
+def _sha_of(path: Path) -> str | None:
+    if not path.is_file():
+        return None
+    with open(path, "rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
 def _review_and_record(project, repo: Path, options: MakeOptions, pack, watch: MonotonicStopwatch, t_start: float, reviewer=None, manifest=None, reporter=None) -> int:
     rep = reporter or ConsoleReporter()
     profile = render_profile(options.quality, options.draft_scale)
     suffix = profile.suffix
-    video = project.output / f"{project.name}{suffix}.mp4"
-    review_opts = options.to_review_options(video, out=project.output / f"sheets{suffix}")
+    video, plan, srt = _delivery_of(project, suffix, CompositionDeliveryPolicy())
+    review_opts = options.to_review_options(video, out=project.output / f"sheets{suffix}", plan=plan, srt=srt)
     rev = reviewer or StandardVideoReviewer(FallbackProbe(FfprobeProbe(), FfmpegInfoProbe()), JsonNichePackLoader(repo), FfmpegMeter(), FfmpegFrameGrabber(reporter=rep), SrtReader(), rep, find_repo_root)
     res = rev.review(review_opts)
     if not profile.delivers:
@@ -138,7 +157,7 @@ def _review_and_record(project, repo: Path, options: MakeOptions, pack, watch: M
         return res.exit_code
     man = manifest or JsonBuildManifest(repo, SystemClock())
     sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
-    path = man.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name)
+    path = man.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name, delivery=plan, srt=srt)
     rep.info(f"wrote {path}")
     rep.record_output("manifest", path)
     return res.exit_code
@@ -158,7 +177,9 @@ class StandardMakeCommand(MakeCommand):
         reviewer: VideoReviewer,
         reporter,
         repo_finder=find_repo_root,
+        delivery_policy: DeliveryPolicy | None = None,
     ) -> None:
+        self._policy = delivery_policy or CompositionDeliveryPolicy()
         self._project_loader = project_loader
         self._pack_loader = pack_loader
         self._checker_factory = checker_factory
@@ -179,7 +200,7 @@ class StandardMakeCommand(MakeCommand):
         problems = checker.check(project)
         for f in problems:
             self._reporter.info(f"{f.severity.upper()} {f.code}: {f.message}")
-            self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None))
+            self._reporter.record_finding(f.code, f.severity, f.message, getattr(f, "scene", None), getattr(f, "second", None), getattr(f, "file", None), getattr(f, "fix", None), getattr(f, "pointer", None))
         if any(f.severity == "error" for f in problems):
             return False
         self._reporter.info(f"step 1 completed in {watch.seconds() - t1:.2f} s")
@@ -194,16 +215,21 @@ class StandardMakeCommand(MakeCommand):
         code = _prep_subtitles(project, repo, options, manifest, self._subtitles_cmd, reporter=self._reporter)
         if not code:
             self._reporter.info(f"step 2 completed in {watch.seconds() - t2:.2f} s")
-            if delivers:
+            if delivers and not options.audio_only:            # a refused new sound leaves the old build and its manifest as they were
                 (project.folder / manifest.NAME).unlink(missing_ok=True)
         return code
 
-    def _run_step3(self, options, watch) -> int:
+    def _run_step3(self, options, watch, project=None, manifest=None) -> int:
         t3 = watch.seconds()
         self._step(3, "build, lint, render and check the file")
+        replaces = project is not None and options.audio_only and render_profile(options.quality, options.draft_scale).delivers
+        video = project.output / f"{project.name}.mkv" if replaces else None
+        before = _sha_of(video) if replaces else None
         code = self._build_cmd.run(options.to_build_options())
         if not code:
             self._reporter.info(f"step 3 completed in {watch.seconds() - t3:.2f} s")
+        if replaces and _sha_of(video) != before:    # the old manifest describes another file now; step 5 writes the new one if the review gets there
+            (project.folder / manifest.NAME).unlink(missing_ok=True)
         return code
 
     def _run_steps4_5(self, project, repo, options, pack, manifest, watch, t_start) -> int:
@@ -213,8 +239,8 @@ class StandardMakeCommand(MakeCommand):
         suffix = profile.suffix
         self._step(4, "review the video and draw the sheets")
         t4 = watch.seconds()
-        video = project.output / f"{project.name}{suffix}.mp4"
-        review_opts = options.to_review_options(video, out=project.output / f"sheets{suffix}")
+        video, plan, srt = _delivery_of(project, suffix, self._policy)
+        review_opts = options.to_review_options(video, out=project.output / f"sheets{suffix}", plan=plan, srt=srt)
         res = self._reviewer.review(review_opts)
         self._reporter.info(f"review checks completed in {watch.seconds() - t4:.2f} s")
         self._step(5, "manifest")
@@ -223,7 +249,7 @@ class StandardMakeCommand(MakeCommand):
         else:
             t5 = watch.seconds()
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
-            path = manifest.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name)
+            path = manifest.write(project, video, res.facts, res.levels, res.rows, sampler=sampler_name, delivery=plan, srt=srt)
             self._reporter.info(f"wrote {path} in {watch.seconds() - t5:.2f} s")
             self._reporter.record_output("manifest", path)
         self._reporter.info(f"video-make total: {watch.seconds() - t_start:.2f} s")
@@ -240,7 +266,10 @@ class StandardMakeCommand(MakeCommand):
             if not self._run_step1(project, pack, watch):
                 return 1
             manifest = self._manifest_factory(repo) if callable(self._manifest_factory) else self._manifest_factory
-            code = self._run_step2(project, repo, options, manifest, watch) or self._run_step3(options, watch)
+            if options.estimate_only:                       # writes nothing: no subtitles are made, and no review or manifest follows
+                self._reporter.info("estimate only: the subtitles step is skipped (it writes files); the review and the manifest do not run")
+                return self._run_step3(options, watch)
+            code = self._run_step2(project, repo, options, manifest, watch) or self._run_step3(options, watch, project, manifest)
             if code:
                 return code
             return self._run_steps4_5(project, repo, options, pack, manifest, watch, t_start)
@@ -264,6 +293,7 @@ def _options_from_args(args: argparse.Namespace, workers: int | None = None) -> 
         repo=getattr(args, "repo", None),
         draft_scale=getattr(args, "draft_scale", 1.0),
         audio_only=getattr(args, "audio_only", False),
+        estimate_only=getattr(args, "estimate_only", False),
         motion=motion_settings(args),
     )
 

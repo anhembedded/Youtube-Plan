@@ -57,3 +57,6 @@ Tuân thủ nguyên tắc phân tầng tư liệu ([D-113](../../../Decisions/D-
 2. **Hàng rào đỏ (`🔴 UNVERIFIED` / `🔴 PERMISSION REQUIRED` / `🔴 BLOCKED` — `Tier C` Dừng lại hỏi Owner):**
    - Ảnh chụp báo chí hiện đại, ảnh hiện trường tai nạn, ảnh/video màn hình trò chơi điện tử, đoạn cắt từ kênh tin tức, đài truyền hình hoặc tài sản giữ bản quyền (`All Rights Reserved` / `CC BY-NC` / `Undetermined`).
    - Khi gặp tư liệu `Tier C`: chỉ giữ ở mức nguồn tham khảo nếu cần, tuyệt đối không đưa vào cut; ưu tiên thay thế bằng sơ đồ cơ chế `T4/T5` tự vẽ (ghi rõ minh họa cơ chế, không giả làm ảnh hiện trường theo `[RED-04]`) hoặc xin Owner duyệt riêng phương án bản quyền trước `HG-1`.
+
+## 5. Bằng chứng trong hành trình khám phá (D-192)
+Bằng chứng vừa giúp đặt vấn đề vừa kiểm hoặc giới hạn lời giải; không chỉ là đoạn trưng dẫn sau lời giảng. Giữ nguyên bảng claim và độ chắc chắn. Dự đoán được nêu như dự đoán, không phải niềm tin thật của mọi khán giả. Một câu hỏi gợi ý quan hệ mới vẫn cần kiểm quan hệ đó trước khi đưa vào phim. Hình minh họa, visual comedy, đạo cụ và quan sát dàn dựng không được giả làm thí nghiệm xác nhận. Các câu Mechanism Modeling vẫn là chuẩn bị nội bộ; không ép thứ tự trình bày theo bảng claim. Không thêm trường dossier.

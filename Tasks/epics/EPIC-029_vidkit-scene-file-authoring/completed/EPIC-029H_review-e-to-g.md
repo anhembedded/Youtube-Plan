@@ -27,9 +27,9 @@ Thay đổi của E, F, G phải được một phiên khác (ngữ cảnh mới
 | Input path | Section / Scope | Role | Baseline |
 | :--- | :--- | :--- | :--- |
 | Các task E, F, G | §3, §4, §6 | Authoritative | commit cuối của G |
-| `git diff <commit trước E>..<commit cuối G> -- tools/vidkit Docs Tasks` | toàn bộ | Authoritative | |
-| `.agents/rules/vidkit-code-rules.md` | §1 đến §4, §7.3 | Authoritative | |
-| `tools/vidkit/docs/SPEC.md`, `SAD.md`, `CONTRACTS.md` | các phần thay đổi chạm tới | Reference | |
+| `git diff <commit trước E>..<commit cuối G> -- tools/vidkit Docs Tasks` | toàn bộ | Authoritative | theo commit của task trước |
+| `.agents/rules/vidkit-code-rules.md` | §1 đến §4, §7.3 | Authoritative | theo commit của task trước |
+| `tools/vidkit/docs/SPEC.md`, `SAD.md`, `CONTRACTS.md` | các phần thay đổi chạm tới | Reference | theo commit của task trước |
 
 ### 1.4 Scope
 - **In-scope:** đọc diff, chạy lệnh ở §6, ghi biên bản vào Notes của task này.
