@@ -47,8 +47,5 @@
       "panel": false,
       "span": [-0.3, 18.3]
     }
-  ],
-  "sounds": [
-    { "id": "SFX-04", "at": 0.3, "below_db": 6 }
   ]
 }

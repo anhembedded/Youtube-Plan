@@ -135,9 +135,9 @@ class TestSceneKeyCatalogue(unittest.TestCase):
                 self.assertNotIn("should be", w, f"{path.name}: {w}")
                 if "unknown key" in w:
                     unknown_warnings.append(f"{path.parent.name}:{w}")
-        # 23 FX-01 `focus` warnings (D-178) plus 2 `sounds` warnings in VP-025_vi SC-4/SC-5 (a real data defect of that video, not fixed here)
-        self.assertEqual(len(unknown_warnings), 25, unknown_warnings)
-        self.assertTrue(all("unknown key 'focus'" in w or ("VP-025_vi" in w and "unknown key 'sounds'" in w) for w in unknown_warnings), unknown_warnings)
+        # 23 FX-01 `focus` warnings (D-178); the 2 `sounds` warnings of VP-025_vi were removed with the keys (2026-12-02)
+        self.assertEqual(len(unknown_warnings), 23, unknown_warnings)
+        self.assertTrue(all("unknown key 'focus'" in w for w in unknown_warnings), unknown_warnings)
 
     def test_regression_a_wrong_type_is_a_reported_error_not_a_traceback(self):
         """VK-42, VK-98: D-178 review, 2026-11-29: wrong value types on converted keys raise VidkitError with fix, not ValueError."""

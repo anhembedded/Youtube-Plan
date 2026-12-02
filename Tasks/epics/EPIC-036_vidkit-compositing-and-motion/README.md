@@ -1,6 +1,6 @@
 # EPIC-036 — `vidkit` có đủ khả năng của một app dựng kiểu After Effects: lớp cha, bám chuyển động, lớp điều chỉnh, hiệu ứng, ghép màu chất lượng cao
 
-- **Status:** 🟡 23/23 task xong; chờ owner duyệt đóng epic và các mục còn mở ([D-200](../../../Docs/Decisions/D-200_vidkit-epic-036-design-recheck.md)).
+- **Status:** ✅ Done (2026-12-02), 23/23 task xong; owner duyệt đóng ([D-201](../../../Docs/Decisions/D-201_epic-036-closing-approvals.md)).
 - **Origin:** Owner, chat 2026-12-02: *"mở epic mới EPIC-036 đi, viet task hợp lý."* ([SRC-542](../../../Docs/README.md#7-source-register)), sau khi nói rõ chỉ muốn tính năng của app dựng kiểu After Effects, không lấn sang việc của kênh (ảnh bìa, giữ chân, cắt Short không thuộc epic này).
 - **North star:** [D-196](../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) (năm nguyên tắc AI-first, module `intent`; mục §10 quy tắc mã owner đã duyệt), [D-197](../../../Docs/Decisions/D-197_vidkit-fourteen-ai-first-capabilities.md) (14 khả năng của EPIC-035), [D-076](../../../Docs/Decisions/D-076_vidkit-no-hard-assumptions.md); kiến trúc `tools/vidkit/docs/SAD.md`.
 - **Phases:** Charter: bỏ, owner duyệt thẳng phạm vi (SRC-542) · Discover: bỏ, dữ kiện là mã hiện có, soát 2026-12-02 ở §2 · De-risk: trong EPIC-036A (đo banding ở cảnh tối, thử bám chuyển động bằng OpenCV, đo chi phí dựng của particle, puppet warp, DOF trước khi khóa) · Decisions: một bản ghi thiết kế do EPIC-036A viết.

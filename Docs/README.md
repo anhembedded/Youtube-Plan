@@ -129,7 +129,7 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 | [EPIC-033 — Mỗi beat một thư mục; sửa beat nào chỉ vẽ lại beat đó](../Tasks/epics/EPIC-033_vidkit-per-beat-build/README.md) | 3 De-risk / Toolkit | Done (A, B; C đến H hủy: cổng D-188 §3.6 không đạt) |
 | [EPIC-034 — Kiểm video nhanh bằng dữ liệu và tờ ghép, không cần dựng cả video](../Tasks/epics/EPIC-034_vidkit-fast-inspection/README.md) | 3 De-risk / Toolkit | Done (2026-12-02; A đến K: bảy tính năng, rà độc lập hai vòng đạt) |
 | [EPIC-035 — `vidkit` thành engine dựng AI-first: triết lý chung, module `intent`, 14 khả năng](../Tasks/epics/EPIC-035_vidkit-ai-first-engine/README.md) | 3 De-risk / Toolkit | In progress (1/21: spike S-1 xong; kế tiếp A) |
-| [EPIC-036 — `vidkit` có đủ khả năng của app dựng kiểu After Effects](../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md) | 3 De-risk / Toolkit | In progress (23/23; kế tiếp owner duyệt các mục còn mở), hai lần nới test, đưa lên main.)) |
+| [EPIC-036 — `vidkit` có đủ khả năng của app dựng kiểu After Effects](../Tasks/epics/EPIC-036_vidkit-compositing-and-motion/README.md) | 3 De-risk / Toolkit | ✅ Done (23/23), hai lần nới test, đưa lên main.)) |
 | [De-risk EPIC-035: S-1 ý định viết lại một cảnh thật](Project-Management/Initiation-phase/De-risk/EPIC-035_vidkit-intent/De-risk.md) | 3 De-risk / Toolkit | 0.1 Complete: S-1 Confirmed (một cảnh) |
 | [EPIC-035 S-1 — ý định dựng đúng `VP-021_en` SC-3, trước và sau](Project-Management/Initiation-phase/De-risk/EPIC-035_vidkit-intent/S1_intent-rewrite-sc3.md) | 3 De-risk / Toolkit | Confirmed: 12/12 khung `diff` 0; 487 → 75 dòng |
 | [Audit CED-01: capability, impact và handoff B–D](Project-Management/Initiation-phase/Discover/Research/CED-01_Production-Method-Audit.md) | 3 De-risk / EPIC-032 | Research — audit/thiết kế, chưa thay live rules |
@@ -418,6 +418,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-198 | `AMN-13` (`Channel-vi/`): ngoại lệ `[PREC-02]` mở định dạng *Philosophical History Essay* (`T1/T4` + `T8 CED-01`, tách 4 lớp nhận thức) cho tập [`strategic-hamlets-loyalty-by-fence`](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/strategic-hamlets-loyalty-by-fence/01_EDITORIAL_DIRECTION.md) — [chi tiết](Decisions/D-198_amn13-vi-philosophical-history-essay-strategic-hamlets.md) | `AMN-13`, `Channel-vi/`, `[PREC-02]` | Accepted | 2026-12-02 |
 | D-199 | `vidkit`: thiết kế 13 khả năng ghép lớp và chuyển động kiểu After Effects, ba phép đo trước (banding, bám chuyển động, chi phí dựng), thứ tự một chuỗi và mã `VK-128..140` — [chi tiết](Decisions/D-199_vidkit-thirteen-compositing-and-motion-capabilities.md) | EPIC-036, SRC-542 | Accepted | 2026-12-02 |
 | D-200 | `vidkit`: dò lại thiết kế EPIC-036 so với mã đã làm; ba lỗi thiết kế chung (biến đổi không có điểm neo và lớp bọc chồng nhau, lớp đọc phần bên dưới, bộ lọc mất alpha) và thiết kế sửa OPT-B — [chi tiết](Decisions/D-200_vidkit-epic-036-design-recheck.md) | EPIC-036, D-199, `VK-114`, `VK-128..140` | Accepted | 2026-12-02 |
+| D-201 | Duyệt đóng EPIC-036: giữ `motion` và việc thu hẹp L, không nới ngưỡng 25 cảnh báo (trả về 23) — [chi tiết](Decisions/D-201_epic-036-closing-approvals.md) | EPIC-036, D-200, Q-047..049 | Accepted | 2026-12-02 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
