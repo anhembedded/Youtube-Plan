@@ -40,6 +40,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-02 | `Bible v0.2 & BP-01..06` | Cập nhật *Zodiac Fashion Universe — Character Bible v0.2 (Proposed Canon)* (thay `CHR-06 = Libby`, `Sage = CHR-07`) và lưu `6` bảng dossier tạo hình (`~650–725 KB/tệp`) tại `Channel/visual-references/`; giữ khóa sản xuất. |
 | 2026-12-02 | `Character Bible` | Lưu `ZODIAC UNIVERSE — Character Bible v0.1` (`6` nhân vật chính `Gemma, Cap, Rio, Leo, Archer, Sage`, *The Corner Café*, `15` cặp chemistry, Visual Canon không skeletal animation) tại `Research/Zodiac-Universe_Character-Bible.md`; chưa mở sản xuất. |
 | 2026-12-02 | `ZUP-01` | Lưu ý tưởng vũ trụ `12` nhân vật cung hoàng đạo & mỹ thuật *Zodiac Urban Pop* (`Season 1`: `Gemma, Cap, Rio, Leo`; `pose swapping / freeze-frame / impact frame`) vào `Research/Character-Universe_Zodiac-Urban-Pop_ZUP01.md` (chưa chốt sản xuất). |
 | 2026-12-02 | `M-01 v0.2` | Revise mẫu `M-01` thành mini-story *Jessica's Unlucky Day* (4 Act *running gag* + 1 cảnh *Transfer* ngoài), thêm `Intention → Consequence → Reaction`, tách `Watch & Discover` / `Listen & Answer` / `Story Episode` (`SL-04 v0.4`), cập nhật `QA-1..QA-10` và sửa *Linguistic QA*; chờ hồ sơ `4` nhân vật từ owner, chưa mở sản xuất. |

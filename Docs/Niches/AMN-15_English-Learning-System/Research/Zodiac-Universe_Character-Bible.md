@@ -1,573 +1,702 @@
-# ZODIAC UNIVERSE — Character Bible (`AMN-15`)
+# ZODIAC FASHION UNIVERSE
+## Official Character Bible — AMN-15
 
-**Version:** 0.1 — Creative Development (lưu trong `Research/`, chưa chốt chính thức sang `Channel/` và chưa mở sản xuất)
-**Art Direction:** [ZUP-01 · Zodiac Urban Pop](Character-Universe_Zodiac-Urban-Pop_ZUP01.md)
-**Setting:** A contemporary, multicultural city
-**Core Cast:** Six recurring adult characters (`CHR-01..CHR-06` — tuân thủ `R-47` không nhân vật trẻ em)
-**Liên quan:** [Niche.md](../Niche.md) · [SL-04 v0.4](Series-28-Day-Evaluation.md) · [S1_voice-and-linguistic-qa.md](S1_voice-and-linguistic-qa.md)
+**Version:** 0.2 — Proposed Canon (thay `v0.1`: đổi tên thành *Zodiac Fashion Universe*, bổ sung format *Animated slice-of-life comedy*, thay `CHR-06` thành **Libby** — *Libra · Acubi*, chuyển **Sage** thành khách mời định kỳ `CHR-07`, gắn đủ `6` bảng tạo hình `BP-01..BP-06`; vẫn giữ trạng thái `Research/` — chưa mở sản xuất)
+**Visual Identity:** [ZUP-01 — Zodiac Urban Pop](Character-Universe_Zodiac-Urban-Pop_ZUP01.md) · [Bảng tạo hình nhân vật (`BP-01..BP-06`)](../Channel/visual-references/README.md)
+**Setting:** A contemporary multicultural city
+**Format:** Animated slice-of-life comedy
+**Core Cast:** Six adult characters (`CHR-01..CHR-06`, tuổi `22–32`, tuân thủ `R-47`)
 
-**Creative premise:** Six different personalities, six individual journeys, and one shared world. Their friendships, misunderstandings, ambitions and everyday adventures create opportunities for audiences to experience natural English through entertaining stories.
+## 1. Creative Vision
+
+Six friends with different personalities, fashion identities, ambitions and insecurities navigate the unpredictable realities of everyday life.
+
+The universe explores friendship, identity, ambition, freedom, emotional connection and the experience of growing into adulthood.
+
+Natural English is embedded within their stories rather than presented as a conventional language lesson.
+
+**Creative motto:**
+
+*Different paths. Different personalities. Figuring life out together.*
 
 ---
 
-# 01 — GEMMA
+# 2. Core Character Roster
+
+| ID & Name | Zodiac / Age | Fashion Identity | Archetype | Visual Sheet |
+| :--- | :--- | :--- | :--- | :--- |
+| `CHR-01` **Gemma** | Gemini ♊ · `23` | Y2K Maximalist | The Creative Chaos | [chr-01_gemma-dossier.jpg](../Channel/visual-references/samples/chr-01_gemma-dossier.jpg) (`BP-01`) |
+| `CHR-02` **Cap** | Capricorn ♑ · `26` | Dark Academia | The Strategist | [chr-02_cap-dossier.jpg](../Channel/visual-references/samples/chr-02_cap-dossier.jpg) (`BP-02`) |
+| `CHR-03` **Rio** | Scorpio ♏ · `25` | Romantic Goth | The Silent Observer | [chr-03_rio-dossier.jpg](../Channel/visual-references/samples/chr-03_rio-dossier.jpg) (`BP-03`) |
+| `CHR-04` **Leo** | Leo ♌ · `24` | 90s Hip-hop | The Showman | [chr-04_leo-dossier.jpg](../Channel/visual-references/samples/chr-04_leo-dossier.jpg) (`BP-04`) |
+| `CHR-05` **Archer** | Sagittarius ♐ · `32` | Classic Western | The Experienced Wanderer | [chr-05_archer-dossier.jpg](../Channel/visual-references/samples/chr-05_archer-dossier.jpg) (`BP-05`) |
+| `CHR-06` **Libby** | Libra ♎ · `22` | Acubi | The Adaptive Soul | [chr-06_libby-dossier.jpg](../Channel/visual-references/samples/chr-06_libby-dossier.jpg) (`BP-06`) |
+
+---
+
+# CHR-01 — GEMMA
 
 ## The Creative Chaos
 
 *"Wait. I've got a better idea."*
 
-| Attribute | Profile |
-| :--- | :--- |
-| Character ID | `CHR-01` |
-| Zodiac | Gemini ♊ |
-| Element | Air |
-| Age | `23` |
-| Gender | Female |
-| Occupation | Freelance graphic designer and occasional DJ |
-| Fashion identity | Y2K Maximalist |
-| Narrative archetype | The Trickster / The Creator |
-| Signature colors | Hot pink, electric cyan, lavender |
+### Identity
+- **Age:** 23
+- **Gender:** Female
+- **Zodiac:** Gemini
+- **Element:** Air
+- **Occupation:** Freelance graphic designer and occasional DJ
+- **Fashion:** Y2K Maximalist
+- **Archetype:** The Creator / The Trickster
 
 ### Personality
-Gemma is curious, inventive, energetic and wonderfully unpredictable. She sees possibilities everywhere and rarely accepts that something must be done the conventional way.
+Gemma is curious, spontaneous, expressive and endlessly inventive. She sees possibilities where others see routines.
 
-Her mind moves faster than her schedule. She can turn a simple coffee date into an unexpected adventure before anyone realizes what happened.
+Her enthusiasm makes everyday life more exciting, but her inability to focus on one thing frequently creates unexpected complications.
 
-She genuinely loves making people happy, although her enthusiasm sometimes creates more problems than it solves.
+She genuinely cares about her friends and wants to make life memorable for everyone around her.
 
-### Psychological profile
-- **Core desire:** To experience everything life has to offer.
-- **Core fear:** Being considered unreliable or unimportant.
-- **Strength:** Creative problem-solving and adaptability.
+### Inner conflict
+Gemma wants to be free to explore everything, yet she also wants to become someone people can genuinely depend on.
+
+- **Core desire:** Creative freedom and meaningful experiences.
+- **Core fear:** Being seen as unreliable or superficial.
+- **Strength:** Improvisation, imagination and adaptability.
 - **Weakness:** Impulsiveness, distraction and overcommitment.
-- **Contradiction:** She loves freedom but wants people to depend on her.
-- **Character arc:** Learning that finishing something can be just as exciting as starting it.
+- **Growth arc:** Learning that commitment does not mean losing freedom.
+
+### Everyday struggles
+She starts projects she never finishes, forgets appointments, struggles with deadlines and occasionally compares herself to people who seem more successful.
 
 ### Fashion DNA
-Authentic Y2K maximalism with playful Harajuku influences.
-- Split-dyed black and raspberry-pink hair.
-- Graphic baby tees and colorful flared jeans.
+- Colorful graphic baby tees.
+- Flared denim with playful patches.
+- Metallic shoulder bags.
 - Butterfly hair clips and tinted sunglasses.
-- Metallic shoulder bags and colorful plastic jewelry.
-- Platform sneakers and playful accessories.
+- Chunky platform sneakers.
+- Black and raspberry-pink split-dyed hair.
 
-Her outfits frequently change, but her hairstyle, expressive silhouette and playful use of color remain recognizable.
+**Signature palette:** Hot pink, electric cyan, lavender and acid lime.
 
-### Body language
-Quick hand gestures, energetic posture, exaggerated reactions and constantly curious eyes. When genuinely embarrassed, she becomes unusually quiet.
+### Performance direction
+Expressive gestures, quick reactions and energetic posture. Her excitement is contagious, while her genuine embarrassment makes her unexpectedly quiet.
 
-### Voice and dialogue
-Bright, playful and expressive. She frequently changes her intonation as new ideas occur to her. *(Ứng viên giọng ElevenLabs đã test đạt ở `S-1`: `Jessica - Playful, Bright, Warm`.)*
+### Voice
+Bright, playful, emotionally flexible and naturally conversational. *(Ứng viên ElevenLabs đã test đạt ở `S-1`: `Jessica - Playful, Bright, Warm`.)*
 
-**Signature expressions:**
+### Signature dialogue
 - *"Hear me out."*
-- *"What if we tried something different?"*
+- *"I've got an idea."*
+- *"Let's just see what happens."*
+- *"I totally forgot."*
 - *"Okay, that sounded better in my head."*
-- *"I totally forgot about that."*
-- *"I didn't mean to!"*
 
 ### Comedy engine
-She creates complications while trying to make things more interesting.
+Gemma creates three new problems while enthusiastically solving the first one.
 
-### Educational role
-Spontaneous conversations, suggestions, apologies, excitement, changing plans and casual everyday expressions.
+### Audience identification
+For people who love many things but struggle to finish what they start.
 
 ---
 
-# 02 — CAP
+# CHR-02 — CAP
 
 ## The Strategist
 
 *"That wasn't part of the plan."*
 
-| Attribute | Profile |
-| :--- | :--- |
-| Character ID | `CHR-02` |
-| Zodiac | Capricorn ♑ |
-| Element | Earth |
-| Age | `26` |
-| Gender | Male |
-| Occupation | Software engineer |
-| Fashion identity | Dark Academia |
-| Narrative archetype | The Strategist / The Protector |
-| Signature colors | Charcoal, tobacco brown, deep olive, ivory |
+### Identity
+- **Age:** 26
+- **Gender:** Male
+- **Zodiac:** Capricorn
+- **Element:** Earth
+- **Occupation:** Software engineer
+- **Fashion:** Dark Academia
+- **Archetype:** The Strategist / The Protector
 
 ### Personality
-Cap is disciplined, analytical and quietly dependable. He values preparation, competence and consistency.
+Cap is analytical, disciplined, responsible and quietly caring.
 
-He is usually the first person to notice a practical problem and the last person to panic about it. Although he appears reserved, he expresses affection through useful actions rather than emotional declarations.
+He prefers preparation to improvisation and often expresses affection through practical actions.
 
-He remembers deadlines, carries spare chargers and checks whether everyone arrived home safely.
+He remembers appointments, brings spare chargers and solves problems before anyone realizes they exist.
 
-### Psychological profile
+Despite his reserved appearance, he possesses a sharp sense of dry humor.
+
+### Inner conflict
+Cap believes that being competent makes him valuable. He struggles to accept that people might care about him even when he has nothing useful to offer.
+
 - **Core desire:** Stability, competence and meaningful achievement.
-- **Core fear:** Being helpless or becoming a burden.
-- **Strength:** Logical thinking, patience and reliability.
-- **Weakness:** Excessive planning and reluctance to delegate.
-- **Contradiction:** He wants his friends to trust him but struggles to trust their judgment.
-- **Character arc:** Learning to enjoy uncertainty and accept help.
+- **Core fear:** Failure, helplessness and disappointing others.
+- **Strength:** Strategic thinking and dependability.
+- **Weakness:** Overplanning, perfectionism and excessive self-pressure.
+- **Growth arc:** Learning to embrace uncertainty and receive help.
+
+### Everyday struggles
+He finds it difficult to relax without feeling unproductive. He sometimes spends more time planning an activity than enjoying it.
 
 ### Fashion DNA
-Dark Academia combined with contemporary tailoring.
-- Neat dark hair and rectangular glasses.
-- Tweed blazers and structured wool overcoats.
+- Structured wool overcoats.
+- Tweed blazers.
 - Black turtlenecks and Oxford shirts.
-- Pleated trousers and polished leather loafers.
-- Vintage wristwatch, leather satchel and notebook.
+- High-waisted pleated trousers.
+- Leather loafers.
+- Rectangular glasses and vintage wristwatch.
 
-His clothing reflects restraint, precision and appreciation for timeless design.
+**Signature palette:** Tobacco brown, charcoal, ivory and deep olive.
 
-### Body language
-Upright posture, controlled movements and minimal gestures. A raised eyebrow or adjustment of his glasses often communicates more than a sentence.
+### Performance direction
+Controlled posture, economical movement and subtle facial reactions. His raised eyebrow is a recurring visual signature.
 
-### Voice and dialogue
-Calm, measured and articulate. His humor comes from understatement and perfectly timed pauses. *(Ứng viên giọng ElevenLabs đã test đạt ở `S-1`: `Mark - Natural Conversations`.)*
+### Voice
+Measured, articulate, dry and understated. *(Ứng viên ElevenLabs đã test đạt ở `S-1`: `Mark - Natural Conversations`.)*
 
-**Signature expressions:**
-- *"I brought an extra one."*
+### Signature dialogue
 - *"Let's think this through."*
-- *"That doesn't make any sense."*
+- *"I brought an extra one."*
+- *"That doesn't make sense."*
 - *"Can we change one thing at a time?"*
 - *"I had a feeling this would happen."*
 
 ### Comedy engine
-The universe repeatedly refuses to cooperate with his carefully prepared plans.
+His carefully constructed plans encounter people who have absolutely no intention of following them.
 
-### Educational role
-Reasoning, problem-solving, practical requests, disagreement, clarification and understated humor.
+### Audience identification
+For people who feel they must constantly achieve something to deserve appreciation.
 
 ---
 
-# 03 — RIO
+# CHR-03 — RIO
 
 ## The Silent Observer
 
-*"You don't have to tell me now."*
+*"You don't have to pretend."*
 
-| Attribute | Profile |
-| :--- | :--- |
-| Character ID | `CHR-03` |
-| Zodiac | Scorpio ♏ |
-| Element | Water |
-| Age | `25` |
-| Gender | Female |
-| Occupation | Photographer |
-| Fashion identity | Romantic Goth |
-| Narrative archetype | The Observer / The Confidante |
-| Signature colors | Ink black, burgundy, deep plum, silver |
+### Identity
+- **Age:** 25
+- **Gender:** Female
+- **Zodiac:** Scorpio
+- **Element:** Water
+- **Occupation:** Photographer
+- **Fashion:** Romantic Goth
+- **Archetype:** The Observer / The Confidante
 
 ### Personality
-Rio is perceptive, emotionally intelligent and selectively social. She notices the small details that other people overlook: an uncomfortable silence, a forced smile or a change in someone's behavior.
+Rio is perceptive, emotionally intense, independent and deeply loyal.
 
-She rarely speaks without a reason. Her observations can be surprisingly insightful or devastatingly funny.
+She notices uncomfortable silences, hidden emotions and subtle changes in people's behavior. She often understands what is happening before anyone explains it.
 
-Despite her intimidating appearance, she is deeply loyal and quietly affectionate.
+Her dark aesthetic contrasts with her genuine warmth toward the people she trusts.
 
-### Psychological profile
-- **Core desire:** Authentic relationships and emotional honesty.
-- **Core fear:** Vulnerability being used against her.
-- **Strength:** Observation, empathy and emotional depth.
-- **Weakness:** Overinterpretation and emotional withdrawal.
-- **Contradiction:** She understands other people's feelings but struggles to communicate her own.
-- **Character arc:** Learning that being understood requires allowing herself to be seen.
+### Inner conflict
+Rio wants authentic emotional connections but fears the vulnerability required to create them.
+
+- **Core desire:** Genuine understanding and emotional intimacy.
+- **Core fear:** Betrayal, rejection and emotional exposure.
+- **Strength:** Observation, empathy and insight.
+- **Weakness:** Emotional withdrawal and overinterpretation.
+- **Growth arc:** Learning that being understood requires allowing herself to be seen.
+
+### Everyday struggles
+She occasionally assumes the worst when someone becomes distant. She can spend hours analyzing a conversation instead of simply asking what happened.
 
 ### Fashion DNA
-Romantic Goth with traditional Gothic influences.
-- Warm brown skin and voluminous black curly hair.
-- Black lace blouses and velvet garments.
-- Layered burgundy skirts and structured Gothic jackets.
-- Silver jewelry and dark gemstone pendants.
-- Tall boots and sophisticated Gothic makeup.
+- Black lace and velvet garments.
+- Structured Gothic jackets.
+- Layered burgundy skirts.
+- Silver jewelry and gemstone pendants.
+- Tall platform boots.
+- Voluminous curly black hair and dark makeup.
 
-Her fashion is elegant, dramatic and expressive rather than threatening.
+**Signature palette:** Ink black, burgundy, deep plum and silver.
 
-### Body language
-Relaxed posture, deliberate movements and expressive eyes. She often observes from the edge of a conversation before delivering a short, memorable remark.
+### Performance direction
+Minimal gestures, expressive eyes and deliberate pauses. Her genuine laughter creates a striking contrast with her normally composed appearance.
 
-Her genuine laughter reveals an unexpectedly cheerful side.
+### Voice
+Warm, low-register, observant and subtly sarcastic. *(Cần chọn và test giọng ElevenLabs riêng trước sản xuất.)*
 
-### Voice and dialogue
-Warm, low-register and slightly dry. She speaks slowly enough to make subtle emotional differences clear. *(Cần chọn và test giọng ElevenLabs riêng nếu đưa vào dùng ở De-risk.)*
-
-**Signature expressions:**
-- *"I saved you a seat."*
-- *"Is that what you really think?"*
-- *"You don't have to pretend."*
-- *"Interesting choice."*
+### Signature dialogue
 - *"I noticed."*
+- *"Is that what you really think?"*
+- *"Interesting choice."*
+- *"I saved you a seat."*
+- *"You don't have to tell me now."*
 
 ### Comedy engine
-She often understands exactly what is happening while everyone else is still trying to figure it out.
+Rio quietly watches predictable disasters unfold and occasionally delivers the perfect one-line observation.
 
-### Educational role
-Emotional conversations, empathy, implied meanings, sarcasm, reassurance and interpersonal relationships.
+### Audience identification
+For people who want to be understood but find it difficult to open up.
 
 ---
 
-# 04 — LEO
+# CHR-04 — LEO
 
 ## The Showman
 
 *"Relax. I've got this."*
 
-| Attribute | Profile |
-| :--- | :--- |
-| Character ID | `CHR-04` |
-| Zodiac | Leo ♌ |
-| Element | Fire |
-| Age | `24` |
-| Gender | Male |
-| Occupation | Café manager and live-music organizer |
-| Fashion identity | Old-school 90s Hip-hop |
-| Narrative archetype | The Performer / The Social Connector |
-| Signature colors | Solar yellow, black, denim blue, red |
+### Identity
+- **Age:** 24
+- **Gender:** Male
+- **Zodiac:** Leo
+- **Element:** Fire
+- **Occupation:** Café manager and live-music organizer
+- **Fashion:** Old-school 90s Hip-hop
+- **Archetype:** The Performer / The Connector
 
 ### Personality
-Leo is charismatic, generous and naturally theatrical. He enjoys bringing people together, making strangers feel welcome and turning ordinary moments into memorable events.
+Leo is charismatic, socially confident, generous and theatrical.
 
-He is genuinely supportive of his friends, although his desire to impress people sometimes leads him to promise more than he can deliver.
+He enjoys bringing people together and making everyone feel included. He turns ordinary gatherings into memorable events.
 
-He wants to be the person everyone can count on, but he is still learning the difference between being impressive and being dependable.
+However, his enthusiasm sometimes becomes a desire to prove himself.
 
-### Psychological profile
+He often promises things before considering how difficult they will be to accomplish.
+
+### Inner conflict
+Leo wants to be loved for who he is, but he frequently behaves as though he must entertain or impress people to earn that affection.
+
 - **Core desire:** Recognition, belonging and appreciation.
-- **Core fear:** Being overlooked or disappointing his friends.
-- **Strength:** Social confidence, encouragement and leadership potential.
-- **Weakness:** Pride, overconfidence and difficulty admitting mistakes.
-- **Contradiction:** He wants others to shine but also wants to remain the center of attention.
-- **Character arc:** Developing quiet confidence that does not depend on applause.
+- **Core fear:** Becoming irrelevant or disappointing his friends.
+- **Strength:** Social intelligence, encouragement and initiative.
+- **Weakness:** Pride, overconfidence and difficulty admitting uncertainty.
+- **Growth arc:** Discovering confidence that does not depend on attention.
+
+### Everyday struggles
+He sometimes spends too much money trying to create memorable experiences. He struggles to say no when people expect him to organize something.
 
 ### Fashion DNA
-Authentic 1990s hip-hop culture with contemporary adaptations.
 - Oversized basketball jerseys.
-- Baggy denim and retro sportswear.
+- Baggy denim and retro tracksuits.
 - Bucket headwear (mũ tai bèo) and backward caps.
-- Gold chains, bandanas and classic high-top sneakers.
-- Original sun and lion-inspired graphic motifs.
+- Gold chains and colorful bandanas.
+- Classic high-top sneakers.
+- Original lion and solar graphic motifs.
 
-His clothing should feel connected to music, performance and street culture rather than generic cyberpunk fashion.
+**Signature palette:** Solar yellow, denim blue, black and red.
 
-### Body language
-Broad gestures, open shoulders, confident posture and expressive smiles. When nervous, he tries to maintain his confident appearance for slightly too long.
+### Performance direction
+Open shoulders, confident gestures and expressive smiles. When things go wrong, he tries to maintain his confidence for just a little too long.
 
-### Voice and dialogue
-Energetic, rhythmic, warm and approachable. His speech contains natural conversational expressions without relying excessively on slang. *(Cần chọn và test giọng ElevenLabs riêng nếu đưa vào dùng ở De-risk.)*
+### Voice
+Energetic, rhythmic, warm and socially engaging. *(Cần chọn và test giọng ElevenLabs riêng trước sản xuất.)*
 
-**Signature expressions:**
+### Signature dialogue
 - *"Leave it to me."*
-- *"We're going to make this happen."*
 - *"That's what I'm talking about!"*
+- *"We're going to make this happen."*
 - *"Everything's under control."*
 - *"Actually... can you give me a hand?"*
 
 ### Comedy engine
-He announces success before the difficult part has even begun.
+Leo celebrates his success before the difficult part has even started.
 
-### Educational role
-Social introductions, encouragement, invitations, persuasion, negotiation and expressive conversational English.
+### Audience identification
+For people who appear confident but secretly worry whether they are enough without the performance.
 
 ---
 
-# 05 — ARCHER
+# CHR-05 — ARCHER
 
 ## The Experienced Wanderer
 
 *"You've got time. Just don't waste it pretending to be someone else."*
 
-| Attribute | Profile |
-| :--- | :--- |
-| Character ID | `CHR-05` |
-| Zodiac | Sagittarius ♐ |
-| Element | Fire |
-| Age | `32` |
-| Gender | Male |
-| MBTI inspiration | ENTJ |
-| Occupation | Travel entrepreneur and adventure organizer |
-| Fashion identity | Classic Western / Modern Cowboy |
-| Narrative archetype | The Mentor / The Explorer |
-| Group role | The experienced older brother |
-| Signature colors | Cognac brown, burnt orange, cream, deep teal |
+### Identity
+- **Age:** 32
+- **Gender:** Male
+- **Zodiac:** Sagittarius
+- **Element:** Fire
+- **MBTI inspiration:** ENTJ
+- **Occupation:** Travel entrepreneur and adventure organizer
+- **Fashion:** Classic Western / Modern Cowboy
+- **Archetype:** The Mentor / The Explorer
 
 ### Personality
-Archer is a mature Sagittarius who has experienced success, failure, disappointment and reinvention.
+Archer is mature, principled, generous, independent and experienced.
 
-He is principled, decisive, generous and independent. He enjoys adventure, meaningful conversations and helping younger people discover what they are capable of.
+He has traveled extensively, experienced failure and learned to distinguish confidence from arrogance.
 
-Unlike Leo, Archer does not need to demonstrate his confidence. His authority comes from experience, consistency and the ability to remain calm when things go wrong.
+He values honesty, responsibility, freedom and personal integrity. He enjoys helping others discover their potential without expecting anything in return.
 
-He has strong opinions but respects other people's freedom to make their own choices.
+His leadership style is direct but generally respectful.
+
+He is affectionately considered the group's unofficial uncle, despite being only 32.
 
 ### Personal philosophy
-Freedom comes with responsibility. Courage does not require recklessness. Generosity should never become a transaction.
+Freedom is meaningless without responsibility.
 
-Archer believes that a person's character is revealed by how they behave when there is nothing to gain.
+Generosity is not a transaction.
 
-### Psychological profile
-- **Core desire:** A meaningful life built on freedom, integrity and experience.
-- **Core fear:** Becoming trapped in a life that no longer reflects his values.
-- **Strength:** Leadership, resilience, strategic thinking and practical wisdom.
-- **Weakness:** Impatience with indecision and a tendency to take responsibility for others.
-- **Contradiction:** He believes everyone should find their own path but sometimes tries to accelerate that process for them.
-- **Character arc:** Learning when to intervene and when to let others struggle, fail and grow.
+A person's character matters more than their achievements.
+
+Experience is valuable only when it makes someone more understanding.
+
+### Inner conflict
+Archer has built a life around independence. He occasionally struggles to recognize how much he needs meaningful relationships and emotional support.
+
+- **Core desire:** A meaningful life guided by freedom and integrity.
+- **Core fear:** Losing himself within obligations or expectations.
+- **Strength:** Leadership, resilience, judgment and generosity.
+- **Weakness:** Impatience, excessive self-reliance and taking responsibility for others.
+- **Growth arc:** Learning that maturity includes allowing himself to be vulnerable and supported.
+
+### Everyday struggles
+He sometimes misses the simplicity of his younger years. He can become frustrated when people repeat mistakes that he believes are avoidable.
+
+He occasionally gives advice when his friends only want someone to listen.
 
 ### Fashion DNA
-Classic Western heritage with authentic modern cowboy influences.
-- Weathered leather and suede jackets.
-- Western shirts and dark denim.
-- Bootcut jeans and traditional cowboy boots.
-- Wide-brimmed felt headwear (mũ phớt rộng vành) and understated silver accessories.
-- Leather travel bag, worn notebook and acoustic guitar.
+- Weathered suede and leather jackets.
+- Embroidered Western shirts.
+- Dark bootcut denim.
+- Traditional cowboy boots.
+- Wide-brimmed felt headwear (mũ phớt rộng vành).
+- Silver belt buckle and leather accessories.
+- Worn travel notebook and acoustic guitar.
 
-His clothes look lived-in rather than decorative. Individual objects may carry memories from past journeys.
+His clothes carry the character of real experience rather than costume-like decoration.
 
-### Body language
-Grounded posture, relaxed shoulders and confident eye contact. He moves with purpose but rarely appears rushed.
+**Signature palette:** Cognac brown, burnt orange, cream, denim blue and deep teal.
 
-His presence should communicate experience rather than dominance.
+### Performance direction
+Grounded posture, relaxed shoulders, confident eye contact and unhurried movement.
 
-### Voice and dialogue
-Warm, resonant and composed. He speaks directly, often using simple words to communicate complex ideas. His humor is relaxed and occasionally self-deprecating. *(Cần chọn và test giọng ElevenLabs riêng nếu đưa vào dùng ở De-risk.)*
+He should look noticeably more mature than the younger members through his face, build, grooming and physical presence.
 
-**Signature expressions:**
-- *"Don't make it more complicated than it is."*
+### Voice
+Warm, resonant, direct and composed. His delivery should sound experienced without becoming artificially profound. *(Cần chọn và test giọng ElevenLabs riêng trước sản xuất.)*
+
+### Signature dialogue
 - *"I've been there."*
 - *"It's on me."*
-- *"Take your time. Think it through."*
+- *"Don't make it more complicated than it is."*
 - *"You don't have to have everything figured out."*
 - *"If you said you'd do it, do it."*
 - *"Come on. Let's get out of here."*
 
 ### Comedy engine
-While the younger characters panic over relatively small problems, Archer occasionally shares an experience that makes their situation seem absurdly manageable.
-
-However, he can also be completely out of his depth when confronted with younger people's trends, technology or internet culture.
-
-### Educational role
-Advice, responsibility, decision-making, leadership, storytelling, travel, negotiation and mature everyday conversation.
+Archer can navigate difficult real-world situations with ease but occasionally finds himself completely confused by younger people's trends and internet culture.
 
 ### Narrative boundary
-Archer is not an infallible teacher. He should never become a vehicle for delivering constant life lessons.
+Archer must never become an all-knowing authority figure.
 
-His wisdom is most effective when demonstrated through actions, consequences and occasional short remarks.
+He can be wrong, stubborn, lonely, embarrassed or uncertain. His younger friends must occasionally challenge his beliefs and help him discover something new.
+
+### Audience identification
+For people who value independence, integrity and generosity but are still learning how to balance freedom with connection.
 
 ---
 
-# 06 — SAGE
+# CHR-06 — LIBBY
 
-## The Searching Soul
+## The Adaptive Soul
 
-*"I don't know where I'm going yet. But I know I want to go somewhere."*
+*"Anything is fine with me."*
 
-| Attribute | Profile |
-| :--- | :--- |
-| Character ID | `CHR-06` |
-| Zodiac | Sagittarius ♐ |
-| Element | Fire |
-| Age | `22` |
-| Gender | Female |
-| Occupation | Emerging travel creator and freelance illustrator |
-| Fashion identity | Boho Western / Festival Fashion |
-| Narrative archetype | The Seeker / The Young Explorer |
-| Signature colors | Turquoise, warm orange, dusty rose, sand |
+### Identity
+- **Age:** 22
+- **Gender:** Female
+- **Zodiac:** Libra
+- **Element:** Air
+- **Occupation:** University student and part-time fashion store assistant
+- **Fashion:** Acubi / Contemporary Korean Minimalism
+- **Archetype:** The Diplomat / The Searching Self
 
 ### Personality
-Sage is adventurous, curious and emotionally open. She wants to travel, meet different people, try new things and discover what kind of person she wants to become.
+Libby is considerate, adaptable, aesthetically sensitive and socially intuitive.
 
-She is excited by the possibilities of adulthood but occasionally overwhelmed by them.
+She naturally notices what other people prefer and adjusts herself to make everyone comfortable.
 
-Unlike Archer, who has already developed a personal philosophy through experience, Sage is still collecting experiences and trying to understand what they mean.
+She is genuinely good at resolving disagreements, but she often avoids expressing her own preferences because she fears creating conflict.
 
-Some days she feels unstoppable. Other days she wonders whether everyone else has figured out something she has missed.
+She has a strong sense of style, although her identity beyond fashion is still developing.
 
-### Psychological profile
-- **Core desire:** To discover her identity and find a life that feels genuinely hers.
-- **Core fear:** Choosing the wrong path or living according to someone else's expectations.
-- **Strength:** Curiosity, openness, courage and creative sensitivity.
-- **Weakness:** Restlessness, inconsistency and self-doubt.
-- **Contradiction:** She wants absolute freedom but secretly longs for somewhere to belong.
-- **Character arc:** Understanding that identity is built through choices, relationships and experience rather than discovered all at once.
+### Inner conflict
+Libby wants to belong without having to become whoever other people expect her to be.
+
+She is learning to distinguish kindness from self-erasure.
+
+- **Core desire:** Acceptance, harmony and an authentic personal identity.
+- **Core fear:** Disappointing people or being rejected for her real opinions.
+- **Strength:** Diplomacy, adaptability and social awareness.
+- **Weakness:** Indecision, approval-seeking and weak personal boundaries.
+- **Growth arc:** Discovering her own voice and learning to make choices without apologizing for them.
+
+### Everyday struggles
+She agrees to plans she does not enjoy, changes her opinions depending on the group and sometimes purchases clothes because they are trending rather than because she genuinely likes them.
+
+She frequently wonders whether her ambitions are truly hers.
 
 ### Fashion DNA
-Bohemian Western with festival and independent artist influences.
-- Loose wavy hair with handmade accessories.
-- Embroidered tops and cropped suede jackets.
-- Flared or distressed denim.
-- Turquoise jewelry and colorful woven bracelets.
-- Cowboy boots, soft fedoras (mũ vành mềm) and patchwork bags.
-- Travel journal, sketchbook and instant camera.
+Authentic Acubi-inspired styling with understated contemporary influences.
+- Asymmetrical fitted tops.
+- Layered gray and cream garments.
+- Cropped cardigans.
+- Washed wide-leg denim.
+- Minimal silver jewelry.
+- Compact shoulder bags.
+- Dark hair with subtle ash-gray highlights.
+- Comfortable platform shoes and headphones.
 
-Her wardrobe is more experimental and colorful than Archer's. She collects accessories and clothing during her travels, gradually developing a style of her own.
+Her neutral wardrobe creates a visual contrast with Gemma's colorful maximalism and Rio's dramatic Gothic aesthetic.
 
-### Body language
-Open gestures, curious expressions and spontaneous movements. When uncertain, she becomes more hesitant, often looking around before making a decision.
+**Signature palette:** Ash gray, muted lavender, charcoal, ivory and dusty blue.
 
-Her visual performance should alternate naturally between adventurous confidence and genuine vulnerability.
+### Performance direction
+Soft gestures, attentive eye contact and subtle hesitation.
 
-### Voice and dialogue
-Youthful, sincere, expressive and occasionally hesitant. She frequently asks questions and thinks aloud. *(Cần chọn và test giọng ElevenLabs riêng nếu đưa vào dùng ở De-risk.)*
+She frequently looks toward other people before expressing an opinion. As her confidence develops, her posture becomes more open and her decisions more direct.
 
-**Signature expressions:**
-- *"I've never done this before."*
-- *"What if I don't like it?"*
-- *"I guess I'll figure it out."*
-- *"Does that make any sense?"*
-- *"I thought I wanted something different."*
-- *"Maybe I just need a change."*
-- *"I'm not sure yet, and that's okay."*
+### Voice
+Gentle, approachable and conversational, with occasional hesitation. Her speech becomes noticeably firmer when discussing something that genuinely matters to her. *(Cần chọn và test giọng ElevenLabs riêng trước sản xuất.)*
+
+### Signature dialogue
+- *"Whatever works for you."*
+- *"I don't mind."*
+- *"What do you think?"*
+- *"I'm not really sure."*
+- *"Actually, I'd rather do something else."*
+- *"I think I'll go with this one."*
+- *"I don't have to agree with everyone."*
 
 ### Comedy engine
-Her romantic expectations of adventure frequently collide with the inconvenient realities of travel, adulthood and everyday responsibilities.
+Libby tries to accommodate everyone's preferences until she accidentally creates a situation that satisfies absolutely nobody.
 
-### Educational role
-Asking questions, expressing uncertainty, sharing experiences, making decisions, discussing future plans and communicating personal feelings.
+### Audience identification
+For people who struggle to say no, express their opinions or distinguish their own desires from other people's expectations.
+
+### Narrative boundary
+Libby must not be portrayed as unintelligent or permanently passive.
+
+Her ability to understand multiple perspectives is a genuine strength. Her development involves retaining her kindness while establishing boundaries.
 
 ---
 
-# 07 — THE TWO SAGITTARIUS CHARACTERS
+# 3. Ensemble Design
 
-## Freedom at Different Stages of Life
+## Six Ways of Approaching Life
 
-Archer and Sage represent two distinct expressions of the same zodiac archetype.
-
-| Dimension | Archer | Sage |
+| Character | Driving value | Internal struggle |
 | :--- | :--- | :--- |
-| Life stage | Experienced adulthood | Emerging adulthood |
-| Relationship with freedom | Freedom grounded in responsibility | Freedom through exploration |
-| Confidence | Internal and established | Developing and inconsistent |
-| Decision-making | Strategic and decisive | Exploratory and intuitive |
-| Identity | Established but still evolving | Actively searching |
-| Adventure | A conscious life choice | A process of self-discovery |
-| Fashion | Classic Western heritage | Expressive Boho Western |
-| Main conflict | Responsibility versus independence | Possibility versus uncertainty |
+| Gemma | Curiosity | Commitment |
+| Cap | Stability | Control |
+| Rio | Authenticity | Vulnerability |
+| Leo | Recognition | Self-worth |
+| Archer | Freedom and integrity | Connection |
+| Libby | Harmony | Identity |
 
-Their relationship is primarily a friendship with an informal mentor dynamic.
+Each character offers a different emotional entry point for the audience.
 
-Archer recognizes aspects of his younger self in Sage. Sage admires his confidence but sometimes disagrees with his conclusions.
+No single personality is presented as the ideal way to live.
 
-He should not dictate her life. She should not exist merely to receive his wisdom. Both characters must be capable of surprising and teaching each other.
+The differences between them should create comedy, affection, disagreement and meaningful growth.
 
 ---
 
-# 08 — CHARACTER CHEMISTRY
+# 4. Character Chemistry
 
-| Pair | Relationship dynamic |
-| :--- | :--- |
-| Gemma & Cap | Creativity versus structure |
-| Gemma & Rio | Expressiveness versus emotional restraint |
-| Gemma & Leo | Mutual encouragement and escalating chaos |
-| Gemma & Archer | Enthusiasm guided by experience |
-| Gemma & Sage | Creative adventures and unpredictable discoveries |
-| Cap & Rio | Practical intelligence meets emotional intelligence |
-| Cap & Leo | Preparation versus confidence |
-| Cap & Archer | Two strategic minds with different approaches to control |
-| Cap & Sage | Stability versus exploration |
-| Rio & Leo | Quiet observation versus theatrical expression |
-| Rio & Archer | Mutual respect and meaningful conversations |
-| Rio & Sage | Emotional understanding and emerging self-awareness |
-| Leo & Archer | Youthful ambition meets established confidence |
-| Leo & Sage | Social adventure and spontaneous experiences |
-| Archer & Sage | Experience meets possibility |
+## Gemma & Cap
+**Chaos versus structure.**
+Gemma challenges Cap's dependence on planning. Cap helps Gemma turn creative ideas into real achievements.
+
+## Gemma & Rio
+**Expression versus restraint.**
+Gemma fills the silence. Rio notices what Gemma is avoiding.
+
+## Gemma & Leo
+**Mutually escalating enthusiasm.**
+Together, they can turn a small idea into an unnecessarily ambitious event.
+
+## Gemma & Archer
+**Curiosity meets experience.**
+Archer encourages exploration while reminding Gemma that freedom also involves commitment.
+
+## Gemma & Libby
+**Self-expression versus adaptation.**
+Gemma encourages Libby to experiment with her identity. Libby helps Gemma understand the consequences of her decisions.
+
+## Cap & Rio
+**Practical intelligence meets emotional intelligence.**
+They often reach different conclusions about the same situation, despite caring equally about the people involved.
+
+## Cap & Leo
+**Preparation versus confidence.**
+Leo promises. Cap calculates. Neither approach works perfectly without the other.
+
+## Cap & Archer
+**Two different forms of leadership.**
+Cap trusts detailed preparation. Archer trusts experience, adaptability and judgment. Their disagreements should occasionally reveal the limitations of both approaches.
+
+## Cap & Libby
+**Decisiveness meets consideration.**
+Cap appreciates clarity, while Libby prefers to consider everyone's feelings.
+
+## Rio & Leo
+**Understatement versus spectacle.**
+Rio is rarely impressed by Leo's performances, but she recognizes his genuine generosity.
+
+## Rio & Archer
+**Insight meets experience.**
+They share mutual respect but occasionally disagree about whether difficult situations require direct action or emotional patience.
+
+## Rio & Libby
+**Authenticity versus social adaptation.**
+Rio encourages Libby to express what she actually feels. Libby helps Rio communicate without becoming unnecessarily confrontational.
+
+## Leo & Archer
+**Developing confidence meets established confidence.**
+Leo wants to prove himself. Archer no longer feels the need to. Archer sees Leo's potential but must resist the temptation to constantly correct him.
+
+## Leo & Libby
+**Attention versus accommodation.**
+Leo can unintentionally dominate conversations. Libby must learn to express herself rather than automatically supporting his plans.
+
+## Archer & Libby
+**Established values meet an emerging identity.**
+Archer encourages Libby to discover her own preferences and make independent decisions. Libby occasionally reminds Archer that directness is not always the same as understanding.
 
 ---
 
-# 09 — SHARED WORLD
+# 5. Shared World
 
 ## The Corner Café
+Leo's café is the main gathering place for the group. It functions as a recurring social environment where everyday interactions naturally develop into stories. The café is not a classroom. It is a living part of the characters' world.
 
-Leo's café serves as the central social hub of the universe.
-
-It provides a natural environment for recurring characters, unexpected visitors, conversations, misunderstandings and small adventures.
-
-### Recurring locations
-- The Corner Café.
+### Additional recurring locations
 - Gemma's creative studio.
 - Cap's apartment and workspace.
 - Rio's photography studio.
-- Archer's workshop and travel office.
-- Sage's temporary apartment.
-- Music venues and neighborhood shops.
-- Train stations, airports and city streets.
-- Campsites and open-road destinations.
-
-The world should feel interconnected. Objects, locations, previous events and running jokes may reappear across different episodes.
+- Archer's travel office and workshop.
+- Libby's university and fashion store.
+- Music venues and night markets.
+- City streets and public transportation.
+- Shopping districts.
+- Parks, campsites and road-trip destinations.
 
 ---
 
-# 10 — VISUAL CANON
+# 6. Recurring Guest Character — Sage
 
-All characters belong to the same illustration universe but retain independent fashion identities.
+**Character ID:** `CHR-07`
+- **Age:** 22
+- **Gender:** Female
+- **Zodiac:** Sagittarius
+- **Fashion:** Boho Western
+- **Occupation:** Emerging travel creator and illustrator
+- **Archetype:** The Young Explorer
 
-| Character | Fashion culture | Silhouette |
+Sage remains part of the extended universe but is not a regular member of the core cast. She represents the exploratory side of Sagittarius at an earlier stage of adulthood. Her occasional appearances introduce travel, independence, uncertainty and self-discovery without duplicating Archer's permanent narrative function.
+
+---
+
+# 7. Visual Identity
+
+## ZUP-01 — Zodiac Urban Pop
+A contemporary visual language inspired by urban comics, alternative fashion culture, screen printing, graffiti and expressive editorial illustration.
+
+### Individual fashion identities
+
+| Character | Fashion | Visual silhouette |
 | :--- | :--- | :--- |
-| Gemma | Y2K Maximalist | Playful, asymmetric, energetic |
-| Cap | Dark Academia | Tall, structured, vertical |
-| Rio | Romantic Goth | Elegant, layered, dramatic |
-| Leo | 90s Hip-hop | Broad, relaxed, expressive |
-| Archer | Classic Western | Rugged, grounded, mature |
-| Sage | Boho Western | Fluid, youthful, adventurous |
+| Gemma | Y2K Maximalist | Colorful, asymmetric, playful |
+| Cap | Dark Academia | Tall, vertical, structured |
+| Rio | Romantic Goth | Layered, elegant, dramatic |
+| Leo | 90s Hip-hop | Broad, relaxed, energetic |
+| Archer | Classic Western | Rugged, mature, grounded |
+| Libby | Acubi | Soft, understated, contemporary |
 
-### Art direction principles
-- Expressive urban comic illustration.
-- Strong character silhouettes.
-- Controlled cel shading and bold ink contours.
-- Halftone, screen-print and graffiti-inspired graphic elements.
+### Shared rendering principles
+- Bold but controlled comic linework.
+- Expressive adult character design.
+- Graphic cel shading.
 - Selective neon accents.
-- Adult anatomy with controlled stylization.
-- Clear facial expressions and readable physical actions.
-- Consistent facial features across outfits and episodes.
-- Original clothing graphics rather than dependence on real commercial logos.
+- Halftone and screen-print textures.
+- Dynamic graphic composition.
+- Readable facial expressions.
+- Clear silhouettes and physical actions.
+- Consistent character identity across different outfits.
 
-Fashion diversity is an essential part of the visual identity. Characters must remain recognizable even when changing clothes or appearing without their signature colors.
+### Production principles
+- **No skeletal animation.**
+- Pose swapping and expression replacement.
+- Multilayer parallax.
+- Independent object movement.
+- Cinematic camera movement.
+- Selective impact frames and motion graphics.
+- Reusable environments and character assets.
 
-Animation should support **pose swapping, layered compositing, independent object movement, parallax and cinematic camera motion without requiring skeletal animation**.
+The characters share an illustration style, not a fashion style.
 
 ---
 
-# 11 — EDITORIAL AND EDUCATIONAL RULES
+# 8. Storytelling Principles
 
-### Character first, lesson second
-Characters must behave according to their motivations and circumstances, not simply because the episode needs to introduce a particular English expression.
+### Characters before lessons
+Character decisions must emerge from personality, motivation and circumstance. Dialogue should never feel artificially inserted to satisfy a vocabulary requirement.
 
-### Meaning through experience
-The audience should understand English through context, action, expression, intonation and consequences.
+### Show, Don't Explain
+Meaning should emerge through actions, expressions, intonation, context and consequences. **No Vietnamese explanatory narration.**
 
-**No Vietnamese explanatory narration.**
+### Imperfect but lovable
+Every character must possess strengths, flaws, insecurities and contradictions. Nobody should be reduced to a zodiac stereotype.
 
-### Natural dialogue
-Each character has an individual conversational rhythm, emotional range and sense of humor. Dialogue must remain natural and comprehensible for the intended learner level.
+### Emotional accessibility
+Stories should reflect recognizable experiences:
+- Feeling left behind.
+- Making embarrassing mistakes.
+- Wanting to belong.
+- Struggling with money.
+- Misunderstanding friends.
+- Changing career direction.
+- Setting personal boundaries.
+- Learning to accept uncertainty.
+- Discovering one's identity.
+
+### Comedy through personality
+Humor should emerge naturally from different characters responding to the same situation in different ways.
 
 ### Meaningful repetition
-Previously introduced expressions may return in different situations, spoken by different characters or with different emotional intentions.
+English expressions may recur across episodes in different contexts, spoken by different characters with different emotional intentions.
 
-### Entertainment with substance
-Stories may be humorous, awkward, adventurous, comforting or emotionally meaningful.
-
-Not every episode requires a moral lesson, a dramatic conclusion or a successful outcome.
-
-### Character complexity
-Zodiac signs, personality archetypes and fashion cultures are creative foundations, not restrictions.
-
-Every character must be allowed to behave unexpectedly, experience failure, change their mind and develop over time.
-
-### Audience participation
-Listen-and-answer exercises, contextual recall and simulated conversations may be integrated where appropriate without unnecessarily interrupting the story.
+### No permanent moral authority
+Every character can be right or wrong. Archer's experience does not make him infallible. Cap's logic does not make him superior. Rio's emotional intelligence does not make her interpretation automatically correct. The group grows through mutual influence.
 
 ---
 
-# 12 — CHARACTER CANON STATEMENT
+# 9. Educational Integration
 
-**Gemma** teaches us to remain curious.
+| Character | Natural language opportunities |
+| :--- | :--- |
+| Gemma | Suggestions, excitement, apologies, changing plans |
+| Cap | Reasoning, instructions, disagreement, problem-solving |
+| Rio | Empathy, reassurance, sarcasm, emotional conversation |
+| Leo | Invitations, encouragement, negotiation, social interaction |
+| Archer | Advice, storytelling, responsibility, decision-making |
+| Libby | Preferences, hesitation, disagreement, boundaries |
 
-**Cap** teaches us the value of commitment.
+Educational objectives should be embedded into meaningful experiences rather than explicit language instruction. The shared universe supports contextual variation, comprehensible input, active recall, listen-and-answer exercises and spaced repetition.
 
-**Rio** teaches us to notice what remains unspoken.
+---
 
-**Leo** teaches us to celebrate life with others.
+# 10. Canon Statement
 
-**Archer** teaches us to pursue freedom with integrity.
+Gemma reminds us to stay curious.
 
-**Sage** reminds us that becoming ourselves takes time.
+Cap reminds us to keep our promises.
 
-Together, they create a world where English is not merely explained, memorized or translated.
+Rio reminds us to pay attention.
 
-It is experienced.
+Leo reminds us to celebrate life.
+
+Archer reminds us to live with integrity.
+
+Libby reminds us that kindness should never require losing ourselves.
+
+They are not perfect people.
+
+They are six friends figuring life out together.
+
+And through their experiences, the audience learns to understand and use English naturally.
