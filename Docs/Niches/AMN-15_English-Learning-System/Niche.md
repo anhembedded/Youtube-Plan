@@ -2,9 +2,9 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.0 (2026-12-02: hoàn tất Discover mỏng `EPIC-036A/B`, đo YouTube VN `SRC-544.tsv`, chốt đề xuất góc `SL-04` trình Gate 2) · 0.3 · 0.2 · 0.1 |
-| Trạng thái | **Discover mỏng xong — chờ owner duyệt Gate 2** ([Discover §8](Research/Discover.md#8-conclusion-and-gate-2)); mở theo [D-199](../../Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md) & [D-200](../../Decisions/D-200_amn15-discover-scope-q047.md); chưa vào De-risk |
-| Nối với | [Discover của ngách](Research/Discover.md) · [Ứng viên SL-04](Research/Series-28-Day-Evaluation.md) · [Nguồn riêng](Sources.md) · [EPIC-036](../../../Tasks/epics/EPIC-036_discover-english-learning-system/README.md) · [Clarify G1, G2, G3](../../Project-Management/Initiation-phase/Clarify/Clarify.md) · [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) |
+| Phiên bản | 1.1 (2026-12-02: Gate 2 PASS có điều kiện theo `OPT-A` / [D-201](../../Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md), mở De-risk hẹp ở [EPIC-037](../../../Tasks/epics/EPIC-037_derisk-english-learning-system/README.md)) · 1.0 (2026-12-02) · 0.3 · 0.2 · 0.1 |
+| Trạng thái | **Gate 2 đã duyệt (`OPT-A`, [D-201](../../Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md)), ở De-risk hẹp** ([EPIC-037](../../../Tasks/epics/EPIC-037_derisk-english-learning-system/README.md), worktree `wip/amn15`); bước 1: `S-1` kiểm giọng AI + `1` tập Pilot |
+| Nối với | [Hồ sơ Kênh (`Channel/`)](Channel/README.md) · [Discover của ngách](Research/Discover.md) · [Ứng viên SL-04](Research/Series-28-Day-Evaluation.md) · [Nguồn riêng](Sources.md) · [EPIC-036](../../../Tasks/epics/EPIC-036_discover-english-learning-system/README.md) · [EPIC-037](../../../Tasks/epics/EPIC-037_derisk-english-learning-system/README.md) · [Clarify G1, G2, G3](../../Project-Management/Initiation-phase/Clarify/Clarify.md) · [Niche-Criteria](../../Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) |
 
 ## At a glance
 | | |
@@ -43,4 +43,4 @@ Dùng ElevenLabs đã có (`SRC-27`, `D-006`) + đồ họa tự dựng bằng `
 Chi tiết: [Discover §5](Research/Discover.md#5-chấm-theo-niche-criteria).
 
 ## 9. Kết luận và bước tiếp
-**Chờ owner quyết Gate 2** ([Discover §8](Research/Discover.md#8-conclusion-and-gate-2)): khuyến nghị `Gate 2 PASS có điều kiện` theo góc `SL-04`, bước 1 chỉ chạy `1` Spike kiểm giọng AI + `1` tập Pilot đo `KPI-7` dưới trần `C3`.
+**Gate 2 đã duyệt (`D-201`, `OPT-A`):** Đang mở De-risk hẹp tại [EPIC-037](../../../Tasks/epics/EPIC-037_derisk-english-learning-system/README.md) (trên worktree `wip/amn15`): bước 1 là **`S-1` kiểm định giọng AI song ngữ + *linguistic QA* (`A41`)** và **`1` tập Pilot đầu tiên đo `KPI-7` (`A43`)**. Chưa mở chuỗi `MVP 20` cụm (`12–16` video), chưa lập kênh công khai và chưa chi tiền mới.
