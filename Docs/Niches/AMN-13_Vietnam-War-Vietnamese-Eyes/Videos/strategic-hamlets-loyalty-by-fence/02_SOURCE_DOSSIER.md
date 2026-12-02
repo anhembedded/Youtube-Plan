@@ -7,8 +7,8 @@
 - **Ngày lập:** 2026-12-02 <!-- FORMAT: YYYY-MM-DD -->
 - **Hồ sơ Định mức Nghiên cứu (`ACTIVE_RESEARCH_PROFILE`):** `LONG-FIT` (`16:9`, ~12–15 phút tự nhiên; *Philosophical History Essay* bám `Research Budget` tại [Tầng 1](01_EDITORIAL_DIRECTION.md) và `CED-01` + `T1/T4` trên `Channel-vi/`)
 - **Quản lý phiên bản & Hợp đồng Bàn giao Tầng 1 (`Versioning & Upstream Sync`):**
-  - `ARTIFACT_VERSION:` `1.1` *(bổ sung `F-08` & mở rộng `SF-01` từ `SRC-535` tr. 751–755 trước khi vào Tầng 3)* · `UPSTREAM_VERSIONS:` `01_EDITORIAL_DIRECTION v1.0 (QG-1 PASS), D-197` · `LAST_VALIDATED:` `2026-12-02`
-  - `PACKAGING_STATUS:` `PACKAGING-EVIDENCE-COMPATIBLE` · `QG1_CONDITIONS_RESOLVED:` `Yes — mở P1 sạch; D-197 [PREC-02] chờ Owner ký cùng HG-1`
+  - `ARTIFACT_VERSION:` `1.1` *(bổ sung `F-08` & mở rộng `SF-01` từ `SRC-535` tr. 751–755 trước khi vào Tầng 3)* · `UPSTREAM_VERSIONS:` `01_EDITORIAL_DIRECTION v1.0 (QG-1 PASS), D-198` · `LAST_VALIDATED:` `2026-12-02`
+  - `PACKAGING_STATUS:` `PACKAGING-EVIDENCE-COMPATIBLE` · `QG1_CONDITIONS_RESOLVED:` `Yes — mở P1 sạch; D-198 [PREC-02] chờ Owner ký cùng HG-1`
   - `LEVEL_REVISION_LOG:` `v1.1 (2026-12-02): thêm F-08 (lập luận của Nhu trong FRUS II/323 tr. 751–755 về 3 căn bệnh nước chậm phát triển, 87% dân nông thôn, phê phán báo chí Mỹ và câu "freedom acquired oneself vs. Santa Claus")`
 - **Cổng chất lượng:** `QG-2`
 - **Trạng thái:** 🟢 PASS (QG-2) <!-- ENUM: "🟡 Draft", "PASS", "CONDITIONAL PASS", "REVISE", "HOLD", "PIVOT", "REJECT" -->
@@ -69,7 +69,7 @@
 
 ### 2B. Khung Lăng kính Triết học Phân tích (`I-11..I-13` — Tách bạch khỏi Sử liệu Việt Nam) & Bất định (`H/U`)
 
-| Mã ID | Phân loại | Định nghĩa / Lập luận Khung Triết học & Khoảng trống Sử liệu | Ranh giới Sử dụng Bắt buộc (`[D-197]` Tầng 4) | Nguồn (`SRC-xx`) | Nhãn gán nguồn văn nói | Ghi chú Chống Lẫn lộn |
+| Mã ID | Phân loại | Định nghĩa / Lập luận Khung Triết học & Khoảng trống Sử liệu | Ranh giới Sử dụng Bắt buộc (`[D-198]` Tầng 4) | Nguồn (`SRC-xx`) | Nhãn gán nguồn văn nói | Ghi chú Chống Lẫn lộn |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
 | `I-11` | Interpretation *(Analytical Lens)* | **Lăng kính Thomas Hobbes:** Con người chấp nhận từ bỏ quyền tự quyết tuyệt đối trong trạng thái tự nhiên để trao quyền cho nhà nước nhằm thoát nỗi sợ chết chóc và đổi lấy sự bảo vệ; tuy nhiên, theo Hobbes, tính chính danh phụ thuộc vào hiệu lực bảo vệ — **nghĩa vụ phục tùng chấm dứt khi sự bảo vệ không còn** (*"political obligation ends when protection ceases"*). | `Analytical Framework` · **Bắt buộc nêu rõ:** Hobbes (`1651`) là lăng kính soi chiếu cơ chế khế ước bảo vệ, không phải nguồn tư tưởng trực tiếp của Ngô Đình Nhu (dù chính Nhu năm `1962` cũng dùng cụm *"social contract"* trong `F-03`). | `SRC-537` (`SEP Hobbes`, Mục 2, 3, 7) | *"Triết gia Thomas Hobbes"* | 📖 Giữ ranh giới giữa triết lý khế ước phương Tây và hoàn cảnh nông dân miền Nam `1962`. |
 | `I-12` | Interpretation *(Analytical Lens)* | **Lăng kính James C. Scott (*Seeing Like a State*, 1998):** Nhà nước hiện đại cao độ có xu hướng đơn giản hóa thực tế xã hội phức tạp thành các lưới ô đồng nhất, có thể đo đếm và dễ đọc từ trên cao (*legibility*). Trong Dẫn nhập (tr. `2`) và Chương `7`, Scott trực tiếp xếp **Ấp Chiến lược (*strategic hamlets*)** tại Việt Nam vào nhóm dự án tái định cư nhằm làm địa bàn và dân cư trở nên dễ đọc, dễ kiểm soát từ trung tâm. | `Analytical Framework` · **Bắt buộc nêu rõ:** Tác phẩm xuất bản năm `1998` là lăng kính phân tích hồi cứu; hình ảnh so sánh *"làng trong mắt nông dân vs. bản đồ quản lý"* là sơ đồ khái niệm (`T4`), không phải bản đồ một ấp có thật. | `SRC-539` (Dẫn nhập tr. 2 / Para 603–604; Ch. 7 / Para 7469–7470) | *"Học giả James C. Scott"* | 📖 Trực tiếp xác minh Scott có nhắc *strategic hamlets* ngay tr. 2 & Ch. 7. |
@@ -130,5 +130,5 @@
 ### Phán quyết Cổng `QG-2` (`QG-2` Gate Verdict & Condition Register)
 - **Trạng thái cổng `QG-2`:** **`🟢 PASS (QG-2)`**
 - **Điều kiện chuyển tiếp sang Tầng 3 (`03_DIRECTOR_BLUEPRINT.md`) & `HG-1`:**
-  - *Hạng mục cần xác nhận trước khi vượt `HG-1`:* Owner ký xác nhận chính thức ngoại lệ `[PREC-02]` tại [D-197](../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md) (cho phép *Philosophical History Essay* trên `Channel-vi/` với 4 điều kiện tách tầng nhận thức) cùng lúc duyệt `03_DIRECTOR_BLUEPRINT.md` ở `🔴 HG-1`.
+  - *Hạng mục cần xác nhận trước khi vượt `HG-1`:* Owner ký xác nhận chính thức ngoại lệ `[PREC-02]` tại [D-198](../../../../Decisions/D-198_amn13-vi-philosophical-history-essay-strategic-hamlets.md) (cho phép *Philosophical History Essay* trên `Channel-vi/` với 4 điều kiện tách tầng nhận thức) cùng lúc duyệt `03_DIRECTOR_BLUEPRINT.md` ở `🔴 HG-1`.
   - *Quyết định Tầng 2 (`U-01`):* Nếu Owner muốn bổ sung thêm hồi ký/phỏng vấn cá nhân có tên tuổi riêng của một cư dân từng sống trong ấp chiến lược, có thể mở bổ sung ở lần cập nhật `02_SOURCE_DOSSIER.md` v1.1 trước `HG-2`; nếu giữ phương án hiện tại thì neo bằng *Collective Human Anchor* (`Củ Chi`, `1.250` hộ `Long An`, `Bến Tượng`), tuyệt đối không tự sáng tác nhân vật (`[RED-03]`).

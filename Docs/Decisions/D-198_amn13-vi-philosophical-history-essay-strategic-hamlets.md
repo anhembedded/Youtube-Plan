@@ -1,4 +1,4 @@
-# D-197 — AMN-13 (`Channel-vi/`): Ngoại lệ `[PREC-02]` mở định dạng *Philosophical History Essay* cho tập *Ấp chiến lược: Có thể ép buộc con người trở nên tự do?* (`strategic-hamlets-loyalty-by-fence`)
+# D-198 — AMN-13 (`Channel-vi/`): Ngoại lệ `[PREC-02]` mở định dạng *Philosophical History Essay* cho tập *Ấp chiến lược: Có thể ép buộc con người trở nên tự do?* (`strategic-hamlets-loyalty-by-fence`)
 
 **Scope:** Ngách [`AMN-13`](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Niche.md), kênh tiếng Việt [`Channel-vi/`](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel-vi/README.md) (*Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam*), [Tầng 0A (`00_PROJECT_CONSTITUTION.md`)](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/00_PROJECT_CONSTITUTION.md), [Tầng 0B (`01_EDITORIAL_RULES.md`)](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/01_EDITORIAL_RULES.md), và tập [`strategic-hamlets-loyalty-by-fence`](../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/strategic-hamlets-loyalty-by-fence/01_EDITORIAL_DIRECTION.md)
 **Date:** 2026-12-02

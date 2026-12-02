@@ -5,11 +5,11 @@
 - **Video:** Ấp chiến lược: Có thể ép buộc con người trở nên tự do? (`strategic-hamlets-loyalty-by-fence`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (Channel-vi)
 - **Ngày lập:** 2026-12-02 <!-- FORMAT: YYYY-MM-DD -->
-- **Quy chuẩn áp dụng:** [Luật ngách (Tầng 0)](../../rules/) · [Hồ sơ `Channel-vi/`](../../Channel-vi/README.md) · [Đề xuất ngoại lệ `[PREC-02]` (`D-197`)](../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md).
+- **Quy chuẩn áp dụng:** [Luật ngách (Tầng 0)](../../rules/) · [Hồ sơ `Channel-vi/`](../../Channel-vi/README.md) · [Đề xuất ngoại lệ `[PREC-02]` (`D-198`)](../../../../Decisions/D-198_amn13-vi-philosophical-history-essay-strategic-hamlets.md).
 - **Phân loại Series:** Standalone trên `Channel-vi/` *(đề tài độc lập theo thể loại **Philosophical History Essay**, khai thác kho dữ kiện đa phương của 3 tập Ấp Chiến lược `Track EN` theo một câu hỏi triết học chính trị hoàn toàn khác)*
 - **Quản lý phiên bản & Phụ thuộc (`Versioning`):**
   - `ARTIFACT_VERSION:` `1.0`
-  - `UPSTREAM_DEPENDENCIES:` `AMN-13 Layer 0 rules, Channel-vi/ Visual-Style-and-Workflow v2.0 (CED-01), Owner directive (SRC-540), D-197`
+  - `UPSTREAM_DEPENDENCIES:` `AMN-13 Layer 0 rules, Channel-vi/ Visual-Style-and-Workflow v2.0 (CED-01), Owner directive (SRC-540), D-198`
   - `UPSTREAM_VERSIONS:` `rules/00..02 v2026-11-25, Channel-vi v2.0 (2026-11-29)`
   - `LAST_VALIDATED:` `2026-12-02`
   - `GATE_STATUS:` 🟢 PASS (QG-1) <!-- ENUM: "🟡 Draft", "🟢 PASS (QG-1)", "🟡 CONDITIONAL PASS (QG-1)", "🟠 REVISE (QG-1)", "⏸️ HOLD (QG-1)", "🔄 PIVOT (QG-1)", "🔴 REJECT (QG-1)" -->
@@ -33,7 +33,7 @@
 | **`Discovery Context`** | `Browse` / `Suggested` (chủ lực qua câu hỏi nghịch lý phổ quát) · `Search` phụ trợ (`"Ấp chiến lược"`, `"Ngô Đình Nhu Nhân vị"`) |
 | **`Viewer Intent`** | Muốn đi xuyên qua lớp sương mù tuyên truyền/sự kiện quen thuộc để hiểu bản chất triết học và bi kịch thiết kế xã hội đằng sau hàng rào Ấp Chiến lược |
 | **`Prior Knowledge Floor & Ceiling`** | **Tối thiểu được phép giả định:** Biết Ấp Chiến lược là chính sách gom dân lập hàng rào của chính quyền Ngô Đình Diệm đầu thập niên 1960. · **Trần chuyên sâu phù hợp:** Triết học chính trị nhập môn đến trung cấp (Hobbes, Scott, Arendt, Nhân vị) nhưng **mọi khái niệm trừu tượng phải neo vào chi tiết vật chất, văn kiện và thân phận người nông dân có thật** |
-| **`Cultural Sensitivity / Perspective`** | Tuân thủ `[RED-02]`, `[RED-03]` và [D-197](../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md): không tuyên truyền một chiều, không biến người nông dân miền Nam thành con rối minh họa triết học, tách rạch ròi ý đồ nhà nước vs thực tế thực địa vs lăng kính triết học do tác giả chọn sau này |
+| **`Cultural Sensitivity / Perspective`** | Tuân thủ `[RED-02]`, `[RED-03]` và [D-198](../../../../Decisions/D-198_amn13-vi-philosophical-history-essay-strategic-hamlets.md): không tuyên truyền một chiều, không biến người nông dân miền Nam thành con rối minh họa triết học, tách rạch ròi ý đồ nhà nước vs thực tế thực địa vs lăng kính triết học do tác giả chọn sau này |
 | **`Standalone Requirement`** | `Standalone` — tự đứng độc lập hoàn toàn, không yêu cầu khán giả đã xem 3 tập `Track EN` |
 | **`Assumption Status`** | `Verified` đối với các tài liệu nền đã đọc trực tiếp (`PRE-SRC-01..07` + kho Tập 1–3) |
 
@@ -55,7 +55,7 @@
    > **Liệu một nhà nước có thể ép buộc con người trở thành những công dân tự nguyện bằng hàng rào và thiết kế từ trên xuống hay không — và khi lý thuyết "cách mạng Nhân vị" của Ngô Đình Nhu chạm vào đời sống nông dân miền Nam (1962–1963), khoảng cách giữa lý tưởng và bộ máy thực thi đã bộc lộ điều gì?**
 4. **Sơ bộ Chứng cứ & Bản quyền (`Evidence & Rights Summary`):**
    - *Tình trạng chứng cứ:* Các trụ cột của ý tưởng đều đã được kiểm chứng trực tiếp từ văn bản gốc (`FRUS II/227`, `FRUS II/319`, `FRUS II/323`, `FRUS IV/382`, ấn phẩm VNCH `SRC-464`, `RAND RM-3208` `SRC-448`, `SEP Hobbes` & `SEP Arendt`, `Seeing Like a State` 1998, và các nghiên cứu lưu trữ Việt Nam `SRC-451`, `SRC-452`, `SRC-465..469`). Ghi nhận rõ các điểm giới hạn: hình bìa sách trên link tạm OpenAI (`images.openai.com`) không có quyền sử dụng thương mại; lời kể cá nhân có tên tuổi riêng lẻ của cư dân vẫn là khoảng trống tùy chọn (`U-01`), được bù vững bằng khảo sát định danh tập thể (`1.250` gia đình Long An `SRC-473`, phỏng vấn trực tiếp nông dân Củ Chi `SRC-448`, và hồ sơ Bến Tượng `SRC-465`).
-   - *Bản quyền & Kiến trúc Hình ảnh (`Channel-vi/` `CED-01` + `D-197`):* Kết hợp tranh minh họa `T8-ILLUSTRATIVE-RECONSTRUCTION` (`CED-01`, nhãn `"Minh họa tái hiện"`) cho các ẩn dụ triết học và cảnh sinh hoạt, thẻ Polaroid `T1-ARCHIVE` (`SRC-464`, `FRUS`, `Pentagon Papers`, ảnh NARA `VA-07/17/18/24`) cho chứng cứ lịch sử, và sơ đồ `T4-EXPLANATORY` (hai góc nhìn ngôi làng, bộ ba Kiểm soát – Phục tùng – Chính danh). Không dùng `T7`.
+   - *Bản quyền & Kiến trúc Hình ảnh (`Channel-vi/` `CED-01` + `D-198`):* Kết hợp tranh minh họa `T8-ILLUSTRATIVE-RECONSTRUCTION` (`CED-01`, nhãn `"Minh họa tái hiện"`) cho các ẩn dụ triết học và cảnh sinh hoạt, thẻ Polaroid `T1-ARCHIVE` (`SRC-464`, `FRUS`, `Pentagon Papers`, ảnh NARA `VA-07/17/18/24`) cho chứng cứ lịch sử, và sơ đồ `T4-EXPLANATORY` (hai góc nhìn ngôi làng, bộ ba Kiểm soát – Phục tùng – Chính danh). Không dùng `T7`.
 5. **Sức hút Đúng Định dạng & Giá trị Người xem (`Format-Matched Pull & Viewer Value`):**
    - *Format `LONG-FIT` (`16:9`, ~12–15 phút):*
      - **0:00–0:45 (Click Confirmation & Hook):** Mở thẳng từ nghịch lý cốt lõi + ảnh/văn kiện gốc: một chính quyền muốn tạo công dân tự nguyện nhưng lại dựng hàng rào và điều dân cư; lật mở phát biểu của chính Ngô Đình Nhu.
@@ -71,7 +71,7 @@
 7. **Kết luận Định dạng, Thời lượng Tự nhiên & Phạm vi Layer 0:**
    - *Format Fit:* **`LONG-FIT`** (`16:9`, `1920×1080 @ 24 fps` theo `CED-01`).
    - *`ESTIMATED_NATURAL_RUNTIME` (`Provisional until Layer 4–5`):* **`~12–15 phút`** (đủ nhịp cho 5 chương luận điểm + đối chứng sử liệu Việt–Mỹ, không độn chữ). · *`Padding Risk`:* **`LOW`** (mật độ lập luận và chứng cứ đa phương rất dày).
-   - *Scope Layer 0:* `[SCOPE-MAIN]` (`1961–1964`, trọng tâm `1962–1963`); tuân thủ `[RED-01]`..`[RED-07]` và 4 điều kiện ngoại lệ `[PREC-02]` tại [D-197](../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md).
+   - *Scope Layer 0:* `[SCOPE-MAIN]` (`1961–1964`, trọng tâm `1962–1963`); tuân thủ `[RED-01]`..`[RED-07]` và 4 điều kiện ngoại lệ `[PREC-02]` tại [D-198](../../../../Decisions/D-198_amn13-vi-philosophical-history-essay-strategic-hamlets.md).
 
 ---
 
@@ -178,7 +178,7 @@
 
 | Mã tiêu chí | Nhóm | Trạng thái | Căn cứ & Ghi chú |
 | :--- | :---: | :---: | :--- |
-| `[QG1-CRIT-01]` | A | `PASS` | Liên kết đủ `rules/00..02`, `Channel-vi/`, khóa `Track VI Domestic-VN`, lập đề xuất ngoại lệ `[PREC-02]` tại [D-197](../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md). |
+| `[QG1-CRIT-01]` | A | `PASS` | Liên kết đủ `rules/00..02`, `Channel-vi/`, khóa `Track VI Domestic-VN`, lập đề xuất ngoại lệ `[PREC-02]` tại [D-198](../../../../Decisions/D-198_amn13-vi-philosophical-history-essay-strategic-hamlets.md). |
 | `[QG1-CRIT-02]` | A/B | `PASS` | `Audience Contract` đầy đủ cho khán giả Việt Nam; `Audience Starting Point` là `EVIDENCE-SUPPORTED` (không bịa niềm tin giả). |
 | `[QG1-CRIT-03]` | B | `PASS` | `Hybrid: Cognitive Contradiction × Hidden Mechanism × Consequence & Stakes` nối mượt Knowledge Engine và Entertainment Engine. |
 | `[QG1-CRIT-04]` | A/C | `PASS` | 100% `PRE-SRC-01..07` đã mở đọc trực tiếp bản gốc (`Full access`); không lấy tóm tắt AI làm `Verified`. |
@@ -186,9 +186,9 @@
 | `[QG1-CRIT-06]` | B/C | `PASS` | 2 phương án packaging (`51` và `57` ký tự), `Performance Confidence: Unvalidated`, `Takeaway Insight` cụ thể neo chứng cứ. |
 | `[QG1-CRIT-07]` | B/C | `PASS` | `LONG-FIT` `~12–15 phút` tự nhiên, `Padding Risk: LOW`, `VISUAL-RICH` với kiến trúc Hybrid `CED-01` + `T1/T4`. |
 | `[QG1-CRIT-08]` | A/B | `PASS` | Tách rõ `In/Out-of-Scope`, `Required Context`, `Mandatory Counter-Evidence` và ranh giới chống trùng lặp với Tập 1–3. |
-| `[QG1-CRIT-09]` | A/C | `PASS` | Không lấn sang lời thoại/shot list Tầng 5–6; `Research Handoff Contract` đầy đủ; ghi rõ điều kiện ký duyệt `D-197` trước khi vượt `HG-1`. |
+| `[QG1-CRIT-09]` | A/C | `PASS` | Không lấn sang lời thoại/shot list Tầng 5–6; `Research Handoff Contract` đầy đủ; ghi rõ điều kiện ký duyệt `D-198` trước khi vượt `HG-1`. |
 
-- **Phán quyết `QG-1`:** **`🟢 PASS (QG-1)`** *(cho phép mở ngay Tầng 2 `02_SOURCE_DOSSIER.md`; lưu ý trước khi vào Tầng 4 / vượt `HG-1` cần Owner xác nhận chính thức ngoại lệ `[PREC-02]` trong [D-197](../../../../Decisions/D-197_amn13-vi-philosophical-history-essay-strategic-hamlets.md)).*
+- **Phán quyết `QG-1`:** **`🟢 PASS (QG-1)`** *(cho phép mở ngay Tầng 2 `02_SOURCE_DOSSIER.md`; lưu ý trước khi vào Tầng 4 / vượt `HG-1` cần Owner xác nhận chính thức ngoại lệ `[PREC-02]` trong [D-198](../../../../Decisions/D-198_amn13-vi-philosophical-history-essay-strategic-hamlets.md)).*
 
 ---
 

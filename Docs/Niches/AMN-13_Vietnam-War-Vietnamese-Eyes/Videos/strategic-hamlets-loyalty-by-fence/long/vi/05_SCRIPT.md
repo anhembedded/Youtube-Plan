@@ -9,7 +9,7 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Channel-vi/`, *Hồ Sơ Bằng Tranh: Chiến Tranh Việt Nam*, `Track VI Domestic-VN`)
 - **Ngày lập:** 2026-12-02 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.1, 03 v1.1 (HG-1 PASS), 04 v1.1 (QG-4 PASS), D-197 (Accepted)` · `LAST_VALIDATED: 2026-12-02`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.1, 03 v1.1 (HG-1 PASS), 04 v1.1 (QG-4 PASS), D-198 (Accepted)` · `LAST_VALIDATED: 2026-12-02`
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** 🟢 Pass (QG-5) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
