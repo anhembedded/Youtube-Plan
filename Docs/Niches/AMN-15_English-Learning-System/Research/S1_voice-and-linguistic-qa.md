@@ -1,6 +1,6 @@
 # Spike S-1 — Kiểm định giọng AI song ngữ & quy trình Linguistic QA (`AMN-15`)
 
-**Trạng thái:** Blueprint Ready — chưa có file audio thật (chờ owner tạo mẫu trên tài khoản ElevenLabs `D-006` và chấm phiếu nghe ở §4)
+**Trạng thái:** Đã test & chốt `2` giọng hội thoại EN (`Jessica - Playful, Bright, Warm` và `Mark - Natural Conversations`) + quy chuẩn format ElevenLabs Text-to-Dialogue (2026-12-02); chờ chốt giọng dẫn tiếng Việt và đề tài Pilot 01 (`L1`).
 **Phục vụ:** [EPIC-037A](../../../../Tasks/epics/EPIC-037_derisk-english-learning-system/incomplete/EPIC-037A_voice-and-qa-spike.md) · `A41` · `R-44` · `CR-37` · `CR-41` · `CH-4` · `AX-3` · `AX-5`
 **Nhánh làm việc:** `wip/amn15` ([D-173](../../../Decisions/D-173_per-niche-git-worktree-production.md))
 
@@ -37,17 +37,29 @@ Hãy thử nghe lại hai câu sau và tự chọn sắc thái hợp với bạn
 ```
 
 ### Khối B — Hội thoại tiếng Anh tự nhiên 2 nhân vật (`T2` + `T3`)
+*(Quy chuẩn copy-paste cho **ElevenLabs Text-to-Dialogue** theo xác nhận của owner 2026-12-02: tên giọng/nhân vật để **ngoài** khung; trong mỗi khung copy chỉ chứa `[tag cảm xúc]` và lời thoại, **không** đặt `Speaker A/B` trong ngoặc vuông `[...]`.)*
+
+**Lượt 1 — `Jessica - Playful, Bright, Warm`:**
 ```text
-[Speaker A - casual, upbeat]
+[casual, upbeat]
 Hey, are you still up for coffee tonight?
+```
 
-[Speaker B - apologetic, warm]
+**Lượt 2 — `Mark - Natural Conversations`:**
+```text
+[apologetic, warm]
 Ah, something came up at work. Can we take a rain check?
+```
 
-[Speaker A - playful teasing]
+**Lượt 3 — `Jessica - Playful, Bright, Warm`:**
+```text
+[playful teasing]
 Seriously? You're kidding me! ... Nah, I'm just messing with you. Happens to the best of us.
+```
 
-[Speaker B - relieved, conversational]
+**Lượt 4 — `Mark - Natural Conversations`:**
+```text
+[relieved, conversational]
 Thanks! I ended up staying late to fix a bug, and honestly I'm worn out. Let's play it by ear this weekend.
 ```
 
@@ -73,12 +85,12 @@ Mọi kịch bản `AMN-15` trước khi tạo audio phải qua đủ `5` bướ
 ---
 
 ## 4. Phiếu chấm nghe của Owner (`A41`)
-*(Owner nghe trên tai nghe và điện thoại, đánh dấu **Đạt / Chưa đạt** để mở khóa `EPIC-037B`.)*
+*(Owner đã nghe thử trên ElevenLabs `D-006` ngày 2026-12-02 và gửi ảnh cấu hình đối thoại `Jessica - Playful, Bright, Warm` + `Mark - Natural Conversations`.)*
 
 | Tiêu chí nghe | Phương án PA-1 (1 giọng song ngữ) | Phương án PA-2 (tách giọng VI + EN) | Ghi chú của owner |
 | :--- | :---: | :---: | :--- |
-| T1: Phân biệt rõ sắc thái mệt (*tired / worn out / fumes*) | `Chưa chấm` | `Chưa chấm` | — |
-| T2: Nhịp nối âm & đối đáp hội thoại tự nhiên | `Chưa chấm` | `Chưa chấm` | — |
-| T3: Giọng đùa nhẹ (*just messing with you*) nghe thật | `Chưa chấm` | `Chưa chấm` | — |
-| T4: Tiếng Việt chuẩn dấu & bản đọc chậm không méo tiếng | `Chưa chấm` | `Chưa chấm` | — |
-| **Kết luận chọn phương án giọng cho Pilot 01** | `Chờ owner` | `Chờ owner` | Chọn PA-1, PA-2, hay chuyển sang giọng thật của owner (`D-045`) |
+| T1: Phân biệt rõ sắc thái mệt (*tired / worn out / fumes*) | — | `Đạt` | *"Tôi đã nghe, và mọi thứ rất tuyệt vời"* (2026-12-02) |
+| T2: Nhịp nối âm & đối đáp hội thoại tự nhiên | — | `Đạt` (`Jessica` + `Mark`) | `Jessica - Playful, Bright, Warm` & `Mark - Natural Conversations` rất đạt |
+| T3: Giọng đùa nhẹ (*just messing with you*) nghe thật | — | `Đạt` (`Jessica` + `Mark`) | Giữ nguyên format Dialogue: chỉ để `[tag cảm xúc]` trong khung copy, tên giọng để ngoài |
+| T4: Tiếng Việt chuẩn dấu & bản đọc chậm không méo tiếng | `Chờ xác nhận giọng VI` | `Đạt phần nghe` / `Chờ chốt tên giọng VI` | Chờ owner xác nhận dùng `Jessica/Mark` đọc VI hay 1 giọng Việt riêng |
+| **Kết luận chọn phương án giọng cho Pilot 01** | — | **Đạt (EN: `Jessica` + `Mark`)** | Chốt `Jessica - Playful, Bright, Warm` + `Mark - Natural Conversations` cho hội thoại EN; còn xác nhận tên giọng dẫn VI |

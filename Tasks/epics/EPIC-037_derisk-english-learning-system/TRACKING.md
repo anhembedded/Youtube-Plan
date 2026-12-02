@@ -40,6 +40,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-02 | `EPIC-037A` | Owner xác nhận test nghe ElevenLabs *"rất đạt, mọi thứ rất tuyệt vời"*, chốt cặp giọng EN `Jessica - Playful, Bright, Warm` + `Mark - Natural Conversations` và format Dialogue (tên giọng để ngoài, trong ô copy chỉ giữ `[tag cảm xúc]`); còn chờ chốt giọng dẫn VI & đề tài `L1`. |
 | 2026-12-02 | `EPIC-037A` | Hoàn tất bản thảo `S-1` (giọng AI + *linguistic QA*), `Learning-Coverage-Matrix-MVP20.md` (`20` cụm, `86` lượt phủ) và đề xuất Pilot 01 `L1`; giữ `🟡 In progress` chờ owner test âm thanh ElevenLabs (`A41`) và duyệt đề tài. |
 | 2026-12-02 | Scaffold | Khởi tạo `EPIC-037` theo [D-201](../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md); `EPIC-037A` sẵn sàng trên `wip/amn15`. |
 
