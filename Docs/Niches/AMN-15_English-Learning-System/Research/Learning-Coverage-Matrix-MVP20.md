@@ -1,12 +1,12 @@
 # Learning Coverage Matrix — MVP 20 cụm (`AMN-15` `SL-04 v0.3`) & Thiết kế mẫu không lời dẫn Việt
 
 **Trạng thái:** Bản thiết kế cập nhật theo **`Meaning Through Experience` & `No Vietnamese Narration`** (`SL-04 v0.3`, 2026-12-02) — **giữ nguyên trạng thái Discover, chưa mở sản xuất** cho tới khi owner chốt bước tiếp theo.
-**Phục vụ:** [EPIC-037A](../../../../Tasks/epics/EPIC-037_derisk-english-learning-system/incomplete/EPIC-037A_voice-and-qa-spike.md) · `A42` · `A38` · `CH-3` · `AX-1..AX-7` · `C1` · `R-47`
+**Phục vụ:** [EPIC-038A](../../../../Tasks/epics/EPIC-038_derisk-english-learning-system/incomplete/EPIC-038A_voice-and-qa-spike.md) · `A42` · `A38` · `CH-3` · `AX-1..AX-7` · `C1` · `R-47`
 
 ## At a glance
 | | |
 | :--- | :--- |
-| Quy mô MVP | `20` cụm câu nói tự nhiên chọn từ kho `115` cụm ([SRC-542](../../../README.md#7-source-register)), phân bổ trên **`8` video dài (`4` *Situation/Nuance* + `2` *Stories* + `2` *Memory Challenge*) + `6` `Shorts`** (`14` video tổng cộng — **chưa mở sản xuất**). |
+| Quy mô MVP | `20` cụm câu nói tự nhiên chọn từ kho `115` cụm ([SRC-544](../../../README.md#7-source-register)), phân bổ trên **`8` video dài (`4` *Situation/Nuance* + `2` *Stories* + `2` *Memory Challenge*) + `6` `Shorts`** (`14` video tổng cộng — **chưa mở sản xuất**). |
 | Ngôn ngữ & triết lý | `100%` tiếng Anh tự nhiên (*Comprehensible Input*, **No Vietnamese Narration**); phụ đề tiếng Việt/đa ngữ chỉ là lớp `CC` tùy chọn. Mỗi video đáp ứng linh hoạt `5` chức năng giáo dục (**Experience → Discover → Reinforce → Participate → Transfer**), không khóa cứng khuôn 5 phân đoạn. |
 | Kiểm soát toán học | Mỗi cụm có `1` lần giới thiệu ngữ cảnh chính (*Experience/Discover*) + tối thiểu **`3` lượt phủ tiếp theo** phân tách rõ `Re-exposure`, `Recognition`, `Active Recall` và `Transfer` (`86` lượt phủ sau lần gặp chính trên `20` cụm = `4,3×/cụm`; riêng `CK-16..CK-20` gồm `1` lượt *Transfer* cuối `L4` + `2` lượt ở `S2`, `M2`). |
 | Mẫu thử đề xuất | **Mẫu A (*"I didn't mean to"* + *"That's great"*)** hoặc **Tập `L1` (*"When Weekend Plans Fall Through"*)** thiết kế thuần *Show, Don't Explain* qua `3–4` tình huống biến thiên (*Contextual Variation*) để kiểm chứng tiêu chí `A38`: **người học `A2→B1` hiểu được mà không cần bản dịch**. |

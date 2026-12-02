@@ -66,7 +66,7 @@ Ngoài ra, mọi phần tương tác cuối/giữa video phải phân biệt rõ
 ---
 
 ## 3. Toán học *Spaced Repetition* & *Learning Coverage Matrix* (`MVP 20` cụm)
-Giữ nguyên sửa lỗi từ bản `v0.2`: không cam kết `~71–75` video cho `115` cụm ngay (lịch `v0.1` chỉ phủ `129/345` = `37%` nhu cầu, và [SRC-543](../../../README.md#7-source-register) chỉ xác nhận nguyên lý học ngắt quãng nói chung). Khi được mở thử nghiệm, phạm vi mẫu giới hạn ở **`MVP 20` cụm** (`8` video dài + `6` Shorts bổ trợ) theo dõi trên *Learning Coverage Matrix* cấp từng cụm, tách biệt `4` tầng **Re-exposure**, **Recognition**, **Active Recall**, **Transfer** và tách riêng `4` loại lịch (*Learning / Publishing / Review / Discovery Order*).
+Giữ nguyên sửa lỗi từ bản `v0.2`: không cam kết `~71–75` video cho `115` cụm ngay (lịch `v0.1` chỉ phủ `129/345` = `37%` nhu cầu, và [SRC-545](../../../README.md#7-source-register) chỉ xác nhận nguyên lý học ngắt quãng nói chung). Khi được mở thử nghiệm, phạm vi mẫu giới hạn ở **`MVP 20` cụm** (`8` video dài + `6` Shorts bổ trợ) theo dõi trên *Learning Coverage Matrix* cấp từng cụm, tách biệt `4` tầng **Re-exposure**, **Recognition**, **Active Recall**, **Transfer** và tách riêng `4` loại lịch (*Learning / Publishing / Review / Discovery Order*).
 
 ---
 
@@ -74,6 +74,6 @@ Giữ nguyên sửa lỗi từ bản `v0.2`: không cam kết `~71–75` video c
 1. **Lợi thế mới:** Video chính không phụ thuộc lời dẫn tiếng Việt giúp tiếp cận thêm khán giả học tiếng Anh toàn cầu (*Global English learners*), giảm chi phí bản địa hóa (chỉ thêm `CC` tùy chọn), và tạo bản sắc giáo dục rõ rệt (*"Ủa, mình hiểu được người ta đang nói gì rồi!"*).
 2. **Rủi ro mới tăng lên:**
    - **Độ khó sản xuất (`Show, Don't Explain`):** Dựng `3–4` tình huống điện ảnh đủ rõ nghĩa bằng `vidkit` tốn công thiết kế kịch bản hình ảnh/biểu cảm/ngữ điệu hơn hẳn video chỉ giảng giải nghĩa.
-   - **Đối chứng đối thủ quốc tế:** Khảo sát [SRC-544](../../../Evidence/SRC-544.tsv) trước đây mới đo truy vấn tiếng Việt (`hl=vi&gl=VN`), chưa đo nhóm kênh *Comprehensible Input / Show, Don't Explain* tiếng Anh toàn cầu.
+   - **Đối chứng đối thủ quốc tế:** Khảo sát [SRC-546](../../../Evidence/SRC-546.tsv) trước đây mới đo truy vấn tiếng Việt (`hl=vi&gl=VN`), chưa đo nhóm kênh *Comprehensible Input / Show, Don't Explain* tiếng Anh toàn cầu.
    - **Kiểm chứng trình độ `A2→B1`:** Phải kiểm chứng thực tế xem người học `A2→B1` có thực sự hiểu đúng sắc thái mà **không cần bản dịch** hay không.
 3. **Trạng thái hiện tại:** **Giữ trạng thái rà soát Discover. Chưa mở sản xuất.**

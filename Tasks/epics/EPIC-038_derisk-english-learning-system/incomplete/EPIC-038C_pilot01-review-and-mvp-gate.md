@@ -1,15 +1,15 @@
-# EPIC-037C — Nghiệm thu Pilot 01, test người học thử & quyết định mở MVP 20 cụm (AMN-15)
+# EPIC-038C — Nghiệm thu Pilot 01, test người học thử & quyết định mở MVP 20 cụm (AMN-15)
 
 **Status:** 🔵 Backlog
 **Task type:** Review
 **Reasoning demand:** High — Đánh giá phản hồi thực tế về *Active Recall* (`A39`), *Natural English* (`A38`) và cân đối tải `C3` giữa `4` ngách (`R-42`)
-**Readiness:** Draft — chờ [EPIC-037B](EPIC-037B_pilot01-production-and-timebox.md)
-**Source:** Owner, 2026-12-02 ([D-201](../../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md))
+**Readiness:** Draft — chờ [EPIC-038B](EPIC-038B_pilot01-production-and-timebox.md)
+**Source:** Owner, 2026-12-02 ([D-204](../../../../Docs/Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md))
 **Risk:** 🟡 — Đảm bảo không mở rộng sang `12–16` video nếu chưa chứng minh `KPI-7` nằm trong phần tải bền vững
 **Size:** S — Nghiệm thu, tổng hợp số đo và trình quyết định tiếp theo
-**Epic:** [EPIC-037](../README.md)
+**Epic:** [EPIC-038](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-037B](EPIC-037B_pilot01-production-and-timebox.md)
+**Depends on:** [EPIC-038B](EPIC-038B_pilot01-production-and-timebox.md)
 
 ---
 
@@ -24,7 +24,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| [EPIC-037B](EPIC-037B_pilot01-production-and-timebox.md) | `Results.md` & bản dựng Pilot 01 | Authoritative | Sau `EPIC-037B` |
+| [EPIC-038B](EPIC-038B_pilot01-production-and-timebox.md) | `Results.md` & bản dựng Pilot 01 | Authoritative | Sau `EPIC-038B` |
 | [Clarify](../../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) | §5.1 (`C3`, `C7`), §6.1 (`AC3`, `AC6`) | Authoritative | v2.3+ |
 
 ### 1.4 Scope
@@ -46,9 +46,9 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Tổng hợp bằng chứng từ `EPIC-037B` và trình owner chốt hướng tiếp theo.
+- **Locked option / approach:** Tổng hợp bằng chứng từ `EPIC-038B` và trình owner chốt hướng tiếp theo.
 - **Rationale:** Bảo đảm mọi mở rộng quy mô chỉ diễn ra sau khi có bằng chứng thật từ Pilot 01.
-- **Decision / authority reference:** [D-201](../../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md)
+- **Decision / authority reference:** [D-204](../../../../Docs/Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md)
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
@@ -59,7 +59,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** Nếu owner muốn đăng thử Pilot 01 lên kênh mới để đo `KPI-1..3`, mở câu hỏi tạo tài khoản (`C7`) thành bước riêng trước khi đăng.
-- **Stop conditions:** Pilot 01 chưa dựng xong ở `EPIC-037B`.
+- **Stop conditions:** Pilot 01 chưa dựng xong ở `EPIC-038B`.
 
 ## 5. Output
 | File or place | Change |

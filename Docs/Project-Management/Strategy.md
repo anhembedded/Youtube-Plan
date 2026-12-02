@@ -12,7 +12,7 @@
 
 ## 1. Danh mục ngách
 Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạng thái từng ngách). Quy tắc của danh mục:
-- **Tối đa 4 ngách** cùng ở Discover hoặc De-risk (nền tảng ban đầu 2 ngách ở [PRO-002](../../Tasks/proposal/PRO-002.md) / D-015; nới tạm lên 3 ngách ở [D-158](../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md); tăng `+1` lên **4 ngách** theo [D-199](../Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md): hiện `AMN-8`, `AMN-13`, `AMN-14` và `AMN-15` [D-201](../Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md) cùng ở De-risk).
+- **Tối đa 4 ngách** cùng ở Discover hoặc De-risk (nền tảng ban đầu 2 ngách ở [PRO-002](../../Tasks/proposal/PRO-002.md) / D-015; nới tạm lên 3 ngách ở [D-158](../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md); tăng `+1` lên **4 ngách** theo [D-202](../Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md): hiện `AMN-8`, `AMN-13`, `AMN-14` và `AMN-15` [D-204](../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) cùng ở De-risk).
 - **Gate tính theo từng ngách** ([Approach §5](Initiation-phase/Approach.md#5-gates-and-exit-criteria)).
 - **Tiêu chí bỏ một ngách:** sau hai loạt thử mà người xem vẫn không theo dõi (KPI-3, [Chiến lược kiểm chứng §5](Initiation-phase/Discover/Frameworks/Validation-Strategy.md)), hoặc một giả định rủi ro nhất ra False mà không đổi góc được ([Approach §5](Initiation-phase/Approach.md#5-gates-and-exit-criteria)).
 
@@ -40,8 +40,8 @@ Nguồn duy nhất: [Sổ ngách](../Niches/README.md) (thư mục, epic, trạn
 | 2026-11-26 | Mở Discover mỏng AMN-14 (*Everything Explained* / *Kỹ sư chơi ghita*) dưới ngoại lệ tạm thời 3 ngách; tiếng Việt; `16:9` + Shorts phễu | [D-157](../Decisions/D-157_open-amn14-everything-explained-discover.md) |
 | 2026-11-26 | Duyệt Gate 2 AMN-14 (`ConMeoBietBoi`) vào De-risk dưới ngoại lệ tạm thời 3 ngách ở De-risk; mở tập thử `TOPIC-09` (*chạy rô-đai xe mới*) | [D-158](../Decisions/D-158_amn14-gate2-pass-and-topic09-pilot.md) |
 | 2026-11-27 | Chốt chiến lược biên tập 2 chế độ + Cụm `Know → Understand → Apply` linh hoạt cho `AMN-14` (`Cấp 3` standalone `16:9` từng mẫu xe, `Shorts` là định dạng phân phối); làm lại Pilot 01 `Cấp 1`; cập nhật `C3` lên tổng `35 giờ/tuần` toàn bộ các kênh | [D-170](../Decisions/D-170_amn14-two-mode-editorial-and-know-understand-apply-clusters.md) |
-| 2026-12-02 | Mở ngách ứng viên `AMN-15` (Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng) vào Discover mỏng và tăng trần số ngách active cùng lúc lên `+1` (`4` ngách: `AMN-8`, `AMN-13`, `AMN-14` ở De-risk + `AMN-15` ở Discover) | [D-199](../Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md) |
-| 2026-12-02 | Duyệt Gate 2 `AMN-15` (`OPT-A`: vào De-risk hẹp theo góc `SL-04` người lớn/SV, bỏ mũi nhọn SGK THPT; bước 1 chỉ `1` spike giọng AI `S-1` + `1` tập Pilot đo `KPI-7`) | [D-201](../Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md) |
+| 2026-12-02 | Mở ngách ứng viên `AMN-15` (Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng) vào Discover mỏng và tăng trần số ngách active cùng lúc lên `+1` (`4` ngách: `AMN-8`, `AMN-13`, `AMN-14` ở De-risk + `AMN-15` ở Discover) | [D-202](../Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md) |
+| 2026-12-02 | Duyệt Gate 2 `AMN-15` (`OPT-A`: vào De-risk hẹp theo góc `SL-04` người lớn/SV, bỏ mũi nhọn SGK THPT; bước 1 chỉ `1` spike giọng AI `S-1` + `1` tập Pilot đo `KPI-7`) | [D-204](../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) |
 
 ## 4. Checklist đổi hướng
 Khi một quyết định bỏ hay đổi một ngách, một định dạng, một nền tảng hoặc đường kiếm tiền, cùng một lần sửa phải:

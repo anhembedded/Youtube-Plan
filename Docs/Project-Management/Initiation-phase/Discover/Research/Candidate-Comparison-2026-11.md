@@ -96,7 +96,7 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 | :--- | :-: | :-: | :-: | :--- |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | 🟡 | 🟡 | 🟡 | Có; Gate 2 PASS có điều kiện (D-041) |
 | [AMN-14 `ConMeoBietBoi`](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | 🟡 (trục `16:9` + Shorts phễu) | 🟡 | 🟡 | Có; Discover xong, chờ Gate 2 & thu xếp WIP (D-157) |
-| [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | 🟡 (long-form + Shorts bổ trợ) | 🟡 | 🟡 | Có; Discover xong (`EPIC-036`), chờ Gate 2 & rà tải `C3` (D-199) |
+| [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | 🟡 (long-form + Shorts bổ trợ) | 🟡 | 🟡 | Có; Discover xong (`EPIC-037`), chờ Gate 2 & rà tải `C3` (D-202) |
 | N2 Hiện vật bảo tàng | ✅ | ✅ | 🟡 | Có |
 | TP-7 Nghề trước và sau AI | ✅ | ✅ | 🟡 | Có |
 | Dữ liệu tự đo | ✅ | ✅ | 🟡 | Có |

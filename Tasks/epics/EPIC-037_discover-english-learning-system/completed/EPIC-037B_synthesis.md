@@ -1,22 +1,22 @@
-# EPIC-036B — Tổng hợp DA-10, chấm Niche-Criteria, đối chiếu Clarify và đề xuất Gate 2 (AMN-15)
+# EPIC-037B — Tổng hợp DA-10, chấm Niche-Criteria, đối chiếu Clarify và đề xuất Gate 2 (AMN-15)
 
 **Status:** ✅ Done (2026-12-02)
 **Task type:** Research
 **Reasoning demand:** High — Tổng hợp phản chứng hệ thống (`DA-10`), đánh giá rủi ro tải `4` ngách trong `C3` và trình khuyến nghị Gate 2 cho owner
-**Readiness:** Ready — Đã xong [EPIC-036A](../completed/EPIC-036A_research-areas.md) (`SRC-544.tsv` và `DA-1..DA-9`)
-**Source:** Owner, 2026-12-02 ([D-199](../../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md), [SRC-542](../../../../Docs/README.md#7-source-register))
+**Readiness:** Ready — Đã xong [EPIC-037A](../completed/EPIC-037A_research-areas.md) (`SRC-546.tsv` và `DA-1..DA-9`)
+**Source:** Owner, 2026-12-02 ([D-202](../../../../Docs/Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md), [SRC-544](../../../../Docs/README.md#7-source-register))
 **Risk:** 🟡 — Cần phản chứng thẳng thắn xem `AMN-15` có gây quá tải `35 giờ/tuần` (`C3`) hoặc vi phạm `R-17` nếu vào De-risk hay không
-**Size:** S — Tổng hợp và đồng bộ chỉ mục từ kết quả `EPIC-036A`
-**Epic:** [EPIC-036](../README.md)
+**Size:** S — Tổng hợp và đồng bộ chỉ mục từ kết quả `EPIC-037A`
+**Epic:** [EPIC-037](../README.md)
 **Gate:** Discover
-**Depends on:** [EPIC-036A](../completed/EPIC-036A_research-areas.md)
+**Depends on:** [EPIC-037A](../completed/EPIC-037A_research-areas.md)
 
 ---
 
 ## 1. Context and problem
 
 ### 1.1 Context
-Sau khi `EPIC-036A` thu thập xong bằng chứng `DA-1..DA-9`, nhiệm vụ này hoàn tất phản chứng (`DA-10`), chấm 4 lớp [Niche-Criteria](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md), truy vết toàn bộ mã hiệu lực của `Clarify.md`, ghi nhận rủi ro `R-n` vào `Approach §7` và giả định `A-n` vào `Docs/README.md §6`, đồng thời trình khuyến nghị Gate 2 (kèm đánh giá phân bổ công suất `C3` giữa `4` ngách).
+Sau khi `EPIC-037A` thu thập xong bằng chứng `DA-1..DA-9`, nhiệm vụ này hoàn tất phản chứng (`DA-10`), chấm 4 lớp [Niche-Criteria](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md), truy vết toàn bộ mã hiệu lực của `Clarify.md`, ghi nhận rủi ro `R-n` vào `Approach §7` và giả định `A-n` vào `Docs/README.md §6`, đồng thời trình khuyến nghị Gate 2 (kèm đánh giá phân bổ công suất `C3` giữa `4` ngách).
 
 ### 1.2 Core problems (`PRB-1..PRB-6`)
 Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md#2-problems).
@@ -24,7 +24,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| [Discover AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) | §4 (`DA-1..DA-9` sau `EPIC-036A`) | Authoritative | Sau `EPIC-036A` |
+| [Discover AMN-15](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Discover.md) | §4 (`DA-1..DA-9` sau `EPIC-037A`) | Authoritative | Sau `EPIC-037A` |
 | [Niche-Criteria](../../../../Docs/Project-Management/Initiation-phase/Discover/Frameworks/Niche-Criteria.md) | §1 (4 lớp & phản chứng), §5 (truy vết Clarify) | Authoritative | v1.4 |
 | [Clarify](../../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md) | Toàn bộ mã hiệu lực | Authoritative | v2.10+ (`C3 = 35 giờ/tuần`) |
 | [Approach](../../../../Docs/Project-Management/Initiation-phase/Approach.md) | §7 (Risk Register) | Authoritative | v0.6 |
@@ -48,9 +48,9 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Tổng hợp và phản chứng từ kết quả `EPIC-036A`, sau đó đồng bộ chỉ mục dự án.
+- **Locked option / approach:** Tổng hợp và phản chứng từ kết quả `EPIC-037A`, sau đó đồng bộ chỉ mục dự án.
 - **Rationale:** Bảo đảm quyết định Gate 2 của owner dựa trên bằng chứng đo thực tế và đánh giá công suất thực cho 4 ngách.
-- **Decision / authority reference:** [D-199](../../../../Docs/Decisions/D-199_open-amn15-english-learning-discover-and-raise-wip-cap.md)
+- **Decision / authority reference:** [D-202](../../../../Docs/Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md)
 
 ## 5. Output
 | File or place | Change |

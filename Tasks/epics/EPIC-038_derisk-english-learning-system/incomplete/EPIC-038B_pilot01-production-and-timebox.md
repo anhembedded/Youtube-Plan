@@ -1,15 +1,15 @@
-# EPIC-037B — Dựng Pilot 01 AMN-15 & đo giờ thực tế KPI-7 (wip/amn15)
+# EPIC-038B — Dựng Pilot 01 AMN-15 & đo giờ thực tế KPI-7 (wip/amn15)
 
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — Sản xuất trọn gói Pilot 01 (`01_EDITORIAL_DIRECTION` → `08_FINAL_QC`), bấm giờ thật (`A43`) và kiểm đối chiếu *Inauthentic Content* (`A40`)
-**Readiness:** Draft — chờ kết quả `S-1` từ [EPIC-037A](EPIC-037A_voice-and-qa-spike.md) và owner chốt đề tài Pilot 01
-**Source:** Owner, 2026-12-02 ([D-201](../../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md))
+**Readiness:** Draft — chờ kết quả `S-1` từ [EPIC-038A](EPIC-038A_voice-and-qa-spike.md) và owner chốt đề tài Pilot 01
+**Source:** Owner, 2026-12-02 ([D-204](../../../../Docs/Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md))
 **Risk:** 🔴 — Nếu giờ dựng vượt tải `C3` (`R-42`) hoặc thiết kế không đạt tiêu chuẩn khác biệt `SRC-228` (`R-43`), phải chỉnh quy trình trước khi nhân rộng
 **Size:** L — Trọn vòng đời 1 video Pilot dài + `1` Short cắt thử
-**Epic:** [EPIC-037](../README.md)
+**Epic:** [EPIC-038](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-037A](EPIC-037A_voice-and-qa-spike.md)
+**Depends on:** [EPIC-038A](EPIC-038A_voice-and-qa-spike.md)
 
 ---
 
@@ -25,7 +25,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
 | [Channel/README](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md) | `CH-1..CH-5`, `AX-1..AX-7` | Authoritative | v1.0 |
-| [D-201](../../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md) | §3 (ranh giới bước 1 De-risk) | Authoritative | Accepted |
+| [D-204](../../../../Docs/Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) | §3 (ranh giới bước 1 De-risk) | Authoritative | Accepted |
 
 ### 1.4 Scope
 - **In-scope:** Khởi tạo thư mục video Pilot 01 trên `wip/amn15`, hoàn tất hồ sơ tiền kỳ (kế thừa đủ `AX-1..AX-7`, `PB-n`, *linguistic QA*), dựng bản `.mkv` bằng `vidkit` + `1` Short trích thử, ghi đầy đủ giờ làm từng khâu vào `Results.md` (`KPI-7`) và lập `Publish-Pack.md`.
@@ -46,20 +46,20 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Thực hiện trọn vòng đời Pilot 01 trên worktree `wip/amn15` sau khi `EPIC-037A` xong và owner duyệt giọng + đề tài.
+- **Locked option / approach:** Thực hiện trọn vòng đời Pilot 01 trên worktree `wip/amn15` sau khi `EPIC-038A` xong và owner duyệt giọng + đề tài.
 - **Rationale:** Chưa khóa vào chuỗi `12–16` video cho tới khi có số đo `KPI-7` thật.
-- **Decision / authority reference:** [D-201](../../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md)
+- **Decision / authority reference:** [D-204](../../../../Docs/Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md)
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
 | 1 | Thư mục `Videos/<pilot-01>/` (`wip/amn15`) | Lập brief, kịch bản, kiểm *linguistic QA* và storyboard trình owner duyệt | Tiền kỳ đạt chuẩn |
 | 2 | `produce/VP-nnn/` (`wip/amn15`) | Dựng bản `.mkv` bằng `vidkit`, kiểm `video-review` và `prepublish.py` | Bản dựng đạt `0` FLAG |
-| 3 | `Results.md` (`wip/amn15`) | Tổng hợp giờ thực tế `KPI-7` để mở `EPIC-037C` | Dữ liệu đầu vào cho `EPIC-037C` |
+| 3 | `Results.md` (`wip/amn15`) | Tổng hợp giờ thực tế `KPI-7` để mở `EPIC-038C` | Dữ liệu đầu vào cho `EPIC-038C` |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** Nếu giờ làm ước tính ngay từ khâu storyboard vượt xa phần tải `C3` còn lại, dừng dựng full và báo cáo để cắt gọn độ phức tạp đồ họa.
-- **Stop conditions:** `EPIC-037A` chưa xong hoặc owner chưa chốt giọng/đề tài Pilot 01.
+- **Stop conditions:** `EPIC-038A` chưa xong hoặc owner chưa chốt giọng/đề tài Pilot 01.
 
 ## 5. Output
 | File or place | Change |

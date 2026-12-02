@@ -1,7 +1,7 @@
 # Spike S-1 — Kiểm định giọng AI tiếng Anh & quy trình Linguistic / Experience QA (`AMN-15`)
 
 **Trạng thái:** Đã test & chốt `2` giọng hội thoại EN (`Jessica - Playful, Bright, Warm` và `Mark - Natural Conversations`) + quy chuẩn format ElevenLabs Text-to-Dialogue (2026-12-02). Theo định hướng **`No Vietnamese Narration`** (`SL-04 v0.3`), bỏ yêu cầu giọng dẫn giải thích tiếng Việt trong bài học chính; sẵn sàng bổ sung kiểm chứng cảnh *Show, Don't Explain* khi owner mở thử nghiệm.
-**Phục vụ:** [EPIC-037A](../../../../Tasks/epics/EPIC-037_derisk-english-learning-system/incomplete/EPIC-037A_voice-and-qa-spike.md) · `A41` · `A38` · `R-44` · `CR-37` · `CR-41` · `CH-4` · `AX-3` · `AX-5`
+**Phục vụ:** [EPIC-038A](../../../../Tasks/epics/EPIC-038_derisk-english-learning-system/incomplete/EPIC-038A_voice-and-qa-spike.md) · `A41` · `A38` · `R-44` · `CR-37` · `CR-41` · `CH-4` · `AX-3` · `AX-5`
 **Nhánh làm việc:** `wip/amn15` ([D-173](../../../Decisions/D-173_per-niche-git-worktree-production.md))
 
 ## At a glance
