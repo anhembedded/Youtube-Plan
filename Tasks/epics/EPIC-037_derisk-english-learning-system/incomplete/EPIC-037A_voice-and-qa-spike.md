@@ -1,6 +1,6 @@
 # EPIC-037A — Spike S-1: kiểm định giọng AI song ngữ, linguistic QA & thiết kế Pilot 01 (AMN-15)
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Research
 **Reasoning demand:** High — Đánh giá định tính/định lượng độ tự nhiên ngữ điệu, nối âm và sắc thái cảm xúc của giọng AI song ngữ (`A41`, `R-44`) trước khi dựng Pilot
 **Readiness:** Ready — Đủ đầu vào sau [D-201](../../../../Docs/Decisions/D-201_amn15-gate2-pass-sl04-narrow-derisk.md)
@@ -41,8 +41,8 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## 3. Acceptance criteria
 - [ ] 1. Hồ sơ Spike `S-1` (`A41`, `R-44`, `CR-37`, `CH-4`) có kịch bản thử sắc thái EN–VI, quy trình *linguistic QA* (`CR-41`, `AX-3`, `AX-5`), và kết quả/mẫu nghe chờ owner xác nhận.
-- [ ] 2. Bảng *Learning Coverage Matrix* mẫu cho `MVP 20` cụm (tách `Re-exposure / Recognition / Active Recall / Transfer`, `A42`, `CH-3`) được lập đầy đủ bằng Markdown/CSV.
-- [ ] 3. Đề xuất đề tài Pilot 01 (`AX-1..AX-7`, `C1`, `R-47`, `A38`, `A39`) sẵn sàng trình owner mở khóa `EPIC-037B`.
+- [x] 2. Bảng *Learning Coverage Matrix* mẫu cho `MVP 20` cụm (tách `Re-exposure / Recognition / Active Recall / Transfer`, `A42`, `CH-3`) được lập đầy đủ bằng Markdown/CSV.
+- [x] 3. Đề xuất đề tài Pilot 01 (`AX-1..AX-7`, `C1`, `R-47`, `A38`, `A39`) sẵn sàng trình owner mở khóa `EPIC-037B`.
 
 ## 4. Approach
 
@@ -71,8 +71,14 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm `S1_voice-and-linguistic-qa.md` đủ 3 sắc thái, checklist *linguistic QA* và phiếu nghe | Có đủ mục và kịch bản thử EN–VI | Not done | Not done |
-| 2 | Kiểm `Learning-Coverage-Matrix-MVP20.md` đủ `20` cụm và `4` loại hoạt động | `0` cụm thiếu lượt phủ `Recall/Transfer` | Not done | Not done |
-| 3 | Chạy `python .github/scripts/check_docs.py --diff --skip-tests` trên `wip/amn15` | `0` lỗi liên kết và ID | Not done | Not done |
+| 1 | Kiểm [S1_voice-and-linguistic-qa.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S1_voice-and-linguistic-qa.md) đủ `3` sắc thái, checklist *linguistic QA* và phiếu nghe + kết quả nghe mẫu thật của owner | Có đủ mục, kịch bản thử EN–VI và kết luận đạt/chưa đạt từ audio thật (`A41`) | [S1_voice-and-linguistic-qa.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S1_voice-and-linguistic-qa.md) | Blueprint Ready (chưa có audio thật & kết quả owner chấm §4) |
+| 2 | Kiểm [Learning-Coverage-Matrix-MVP20.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md) đủ `20` cụm và `4` loại hoạt động | `0` cụm thiếu lượt phủ `Recall/Transfer` | [Learning-Coverage-Matrix-MVP20.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md) | Đủ `20` cụm `CK-01..CK-20`, `86` lượt phủ sau *Learn* (`4,3×/cụm`), mỗi cụm `≥ 3` lượt |
+| 3 | Kiểm đề xuất đề tài Pilot 01 + chạy `python .github/scripts/check_docs.py --diff --skip-tests` trên `wip/amn15` | `0` lỗi liên kết và ID | [Learning-Coverage-Matrix-MVP20.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md#3-đề-xuất-đề-tài-pilot-01-l1--trình-owner-duyệt-cùng-s-1) | Đề tài `L1` sẵn sàng trình owner; `check_docs.py` `0` lỗi trên file mới/sửa (`wip/amn15`) |
 
 - **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md) cho tới khi owner chỉ định.
+
+## Resume
+- **Last verified result:** Đã dựng hoàn chỉnh `2` tài liệu trên nhánh `wip/amn15`: [S1_voice-and-linguistic-qa.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S1_voice-and-linguistic-qa.md) (`4` bài test `T1–T4`, `3` khối văn bản copy-paste cho ElevenLabs `D-006`, quy trình *linguistic QA* `QA-1..QA-5`, và phiếu chấm §4 cho `PA-1` vs `PA-2`) và [Learning-Coverage-Matrix-MVP20.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Learning-Coverage-Matrix-MVP20.md) (`8` video dài + `6` Shorts, `20` cụm `CK-01..CK-20` đạt `86` lượt phủ sau *Learn*, cùng đề xuất Pilot 01 `L1` *"Khi kế hoạch cuối tuần bể kèo"* bám `AX-1..AX-7`).
+- **Unchecked criteria:** `AC 1` (chờ file/kết quả nghe audio thật từ owner cho `A41`, không được đánh dấu Done khi chưa có đo đạc/artifact thật).
+- **Blocker:** `ELEVENLABS_API_KEY` chưa được cấu hình trong môi trường cục bộ; cần owner tạo âm thanh mẫu từ Khối A/B/C trên gói `D-006`, nghe trên tai nghe/điện thoại, điền đánh giá §4 (`PA-1` vs `PA-2` vs giọng thật `D-045`) và chốt đề tài Pilot 01 `L1`.
+- **Next action:** Sau khi nhận phản hồi nghe mẫu và xác nhận đề tài Pilot 01 từ owner, cập nhật kết luận vào `S1_voice-and-linguistic-qa.md` §4, đánh dấu xong `AC 1` của `EPIC-037A`, rồi mở khóa `EPIC-037B` trên `wip/amn15`.
