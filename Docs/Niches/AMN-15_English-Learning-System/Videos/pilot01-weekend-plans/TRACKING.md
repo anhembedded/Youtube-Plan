@@ -13,7 +13,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | `topic-pool/Topic-Pool.md` | Biên tập | 🟢 PASS | 2026-12-03 | Đã duyệt đề tài |
 | **QG-1** | Định hướng Biên tập | `01_EDITORIAL_DIRECTION.md` | Biên kịch | 🟡 CONDITIONAL PASS | 2026-12-03 | Đạt điều kiện: Tầng 2 phải xác minh từ điển EN-EN cho `CK-01..CK-05` & nguồn SFX `CC0` |
-| **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | 🟡 CONDITIONAL PASS | 2026-12-03 | Đã khóa `5/5` cụm `CK-01..CK-05` qua Cambridge (`SRC-004`); giữ điều kiện khóa tệp SFX `CC0` (`VA-04`) trước `HG-2` |
+| **QG-2** | Sổ Bằng chứng & Nguồn | `02_SOURCE_DOSSIER.md` | Nghiên cứu | 🟡 CONDITIONAL PASS | 2026-12-03 | Đã khóa `5/5` cụm `CK-01..CK-05` qua Cambridge (`SRC-556`); giữ điều kiện khóa tệp SFX `CC0` (`VA-04`) trước `HG-2` |
 
 ---
 

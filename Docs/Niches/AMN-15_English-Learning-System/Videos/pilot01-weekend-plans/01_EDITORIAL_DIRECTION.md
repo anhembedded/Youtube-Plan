@@ -128,6 +128,30 @@
   - *Giáo dục (`A38`):* Không có lời dẫn tiếng Việt có thể khiến người học `A2` yếu trượt nghĩa cụm `take a rain check` (thành ngữ bóng chày Mỹ) nếu hình ảnh/ngữ cảnh không làm rõ ý *"hẹn dịp khác"* — bắt buộc kiểm tra điểm này ở Layer 2 & 3.
 - **Chống trùng lặp Series (`[RULE-01-SERIES-BOUNDARY]`):** Tập mở đầu `L1` của `MVP 20`; tách biệt hoàn toàn với `Spike S-2` (quán café đổ cà phê — `"I didn't mean to"`), không lặp lại cốt truyện đổ cà phê.
 
+### 5.1. Insight, Trải nghiệm người xem (`AX-1..AX-7`) & Truy vết mục tiêu (`O1..O5`, `AC1..AC5`)
+
+- **Insight:** Khi phải hủy hoặc dời hẹn ngoài ý muốn, người bản xứ không dùng từ nặng nề như *"cancel"* mà nối chuỗi `Something came up` → `take a rain check` → `play it by ear` để giữ sự thoải mái cho cả hai bên.
+
+#### Trải nghiệm người xem (`AX-1..AX-7`)
+| Mã | Trải nghiệm mục tiêu trong Pilot 01 |
+| :--- | :--- |
+| `AX-1` | Ngay `0:00–0:20` bước vào tình huống tin nhắn hủy kèo lúc `17:55` (*Experience*), không mở bằng giải thích |
+| `AX-2` | Hiểu `CK-01..CK-05` trực tiếp qua biểu cảm, hành động & ngữ cảnh biến thiên (*Contextual Variation*), `0` lời dẫn Việt |
+| `AX-3` | Cảm nhận rõ sự ấm áp, lịch sự và thái độ chân thành của `Cap` qua giọng `Mark` và biểu cảm |
+| `AX-4` | Pha `POV` `4.0s` cuối tập (*Participate / Meaningful Recall*) để người xem tự bật ra câu đáp |
+| `AX-5` | Nghe rõ nối âm, ngữ điệu tự nhiên (`Jessica` + `Mark`) đạt chuẩn `A2→B1` không cần bản dịch |
+| `AX-6` | Xem trọn tập độc lập `100%` (*Discovery Order*) và rời video với cảm giác tự hiểu trọn câu chuyện |
+| `AX-7` | Vận dụng được `take a rain check` / `play it by ear` vào tình huống mới ở pha *Transfer* cuối tập |
+
+#### Truy vết mục tiêu (`O1..O5`, `AC1..AC5`)
+| Mục tiêu / Tiêu chí Clarify | Đáp ứng ở Pilot 01 |
+| :--- | :--- |
+| `O1` / `AC1` (Khởi động từ con số 0, kiểm chứng ngách) | Đo dữ liệu thực tế `Pilot 01` (`16:9` + `1` Short) làm đầu vào cho `EPIC-038C` |
+| `O2` / `AC2` (Đạt chuẩn chính sách YouTube, `0` lỗi tái sử dụng) | `100%` kịch bản, giọng AI và hình ảnh `vidkit.comic` tự làm (`C1`, `SRC-228`) |
+| `O3` / `AC3` (Quy trình lặp lại trong tải `C3 = 35 giờ/tuần`) | Đo giờ thật từng khâu AI & Owner vào `Results.md` (`KPI-7`, `R-42`) |
+| `O4` / `AC4` (Giá trị & trải nghiệm khán giả) | Đủ `5` chức năng giáo dục + `AX-1..AX-7` |
+| `O5` / `AC5` (Sẵn sàng xuất bản an toàn) | Lập đủ `Publish-Pack.md` (`"Narration: AI voice"`, `Not made for kids`) trước `HG-3` |
+
 ---
 
 ## 6. Hợp đồng Bàn giao Nghiên cứu sang Tầng 2 (`Research Handoff Contract` — `RULE-01-HANDOFF-AND-GATE`)
@@ -137,7 +161,7 @@
 | :--- | :--- |
 | **`CENTRAL QUESTION`** | Làm sao `5` cụm `CK-01..CK-05` tự bộc lộ đúng nghĩa và sắc thái giữ hòa khí khi vỡ kế hoạch cuối tuần hoàn toàn qua ngữ cảnh + diễn xuất (`No Vietnamese Narration`)? |
 | **`WORKING NARRATIVE HYPOTHESIS`** | Mạch truyện 3 hồi (`Gemma × Cap` tối thứ Sáu → sáng thứ Bảy) đủ ngữ cảnh hình ảnh và âm thanh để người học `A2→B1` tự hiểu cả `5` cụm mà không cần giải thích tiếng Việt. |
-| **`VERIFIED OBSERVATIONS` & `PRE-SRC` MAP** | Kế thừa `PRE-SRC-01` (`MVP 20 L1`), `PRE-SRC-02` (`S-1` Khối B `Jessica + Mark`), `PRE-SRC-03` (`S-2` `45.57 ms/khung`) thành `SRC-001..SRC-003`. |
+| **`VERIFIED OBSERVATIONS` & `PRE-SRC` MAP** | Kế thừa `PRE-SRC-01` (`MVP 20 L1`), `PRE-SRC-02` (`S-1` Khối B `Jessica + Mark`), `PRE-SRC-03` (`S-2` `45.57 ms/khung`) thành `SRC-553..SRC-555`. |
 | **`ESSENTIAL CLAIMS`** | (1) Định nghĩa & collocation chính xác của `CK-01..CK-05` từ từ điển Anh–Anh (`Oxford / Cambridge`); (2) Bẫy nghĩa của `take a rain check` (từ chối khéo vs dời hẹn thật); (3) Danh sách SFX Foley & BGM có giấy phép `CC0` / thương mại YouTube hợp lệ (`D-113`). |
 | **`OPEN QUESTIONS` & `ALTERNATIVE EXPLANATIONS`** | `take a rain check` có cần một gợi ý thị giác rõ hơn (ví dụ tờ lịch / tin nhắn dời sang thứ Bảy) để người học `A2` không hiểu nhầm là *"kiểm tra thời tiết"*? |
 | **`DISCONFIRMATION CRITERIA` (Tiêu chí Phản chứng)** | Nếu kiểm tra ngữ dụng cho thấy `take a rain check` không thể tự hiểu qua ngữ cảnh hình ảnh thông thường ở mức `A2` dù đã thêm gợi ý thị giác, phải đơn giản hóa ngữ cảnh hoặc thêm *English-only visual cue* rõ hơn (theo ngoại lệ có kiểm soát `SL-04 §1a`). |

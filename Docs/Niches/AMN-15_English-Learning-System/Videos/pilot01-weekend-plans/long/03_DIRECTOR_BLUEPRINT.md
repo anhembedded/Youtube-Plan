@@ -13,7 +13,7 @@
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
 - **Trải nghiệm chủ đạo:** Một tập sitcom hoạt họa `~4–5 phút` (`1920×1080 @ 24 fps`, *Zodiac Urban Pop*, **No Vietnamese Narration**) đưa người học `A2→B1` đi qua trọn vẹn một cú vỡ kèo tối thứ Sáu của `Gemma` (`Jessica`) và `Cap` (`Mark`) cho tới sáng thứ Bảy — để người xem **hiểu trực tiếp `5` cụm `CK-01..CK-05` qua tình huống, biểu cảm, Foley SFX và khoảng lặng *deadpan*** mà không cần một lời giải thích tiếng Việt nào.
-- **Điều kiện đầu vào:** `01_EDITORIAL_DIRECTION v1.0` (`QG-1 CONDITIONAL PASS`), `02_SOURCE_DOSSIER v1.0` (`QG-2 CONDITIONAL PASS` — đã xác minh `5/5` cụm qua Cambridge `SRC-004`; còn `1` điều kiện mở là khóa tệp Foley SFX `CC0` `VA-04` trước `HG-2`).
+- **Điều kiện đầu vào:** `01_EDITORIAL_DIRECTION v1.0` (`QG-1 CONDITIONAL PASS`), `02_SOURCE_DOSSIER v1.0` (`QG-2 CONDITIONAL PASS` — đã xác minh `5/5` cụm qua Cambridge `SRC-556`; còn `1` điều kiện mở là khóa tệp Foley SFX `CC0` `VA-04` trước `HG-2`).
 - **Ràng buộc định dạng & ngách:** `CH-1..CH-6`, `AX-1..AX-7`, `DS-1..DS-5`, `C1/C5`, `D-204`, `D-207` (*Master-Frame-First* trên `vidkit.comic`, `0` skeletal, `0` hiệu ứng nổ đè lên cụm mục tiêu `LINT-COMIC-SPLIT-ATTENTION`, `Not made for kids`, `"Narration: AI voice"`).
 - **Phụ thuộc trọng yếu:** (1) Owner duyệt `HG-1` & khóa `PACKAGING-LOCKED`; (2) Ở Layer 6 cần khóa tệp Foley SFX `CC0` (`VA-04`) + Owner sinh bộ *Master Frame* theo prompt (kiểm soát `<= 10–12` *Master Frame* tái sử dụng lớp để giữ tải dưới trần `C3`).
 
@@ -22,7 +22,7 @@
 | Trục áp dụng | Điểm tựa cụ thể | Quan hệ với câu chuyện và mã bằng chứng |
 | :--- | :--- | :--- |
 | `Show, Don't Explain` & `Contextual Variation` (`CH-3`) | Chuỗi vỡ kèo & xoay kế hoạch giữa `Gemma` và `Cap` (`CK-01..CK-05`) | Cho thấy rõ ranh giới sử dụng thân mật, thiện chí và linh hoạt của cả `5` cụm (`F-01..F-05`, `I-01`) |
-| `Sitcom Voice Acting & Sound Direction` (`CH-6`) | Tương phản năng lượng `Gemma` (bốc đồng, háo hức) × `Cap` (điềm tĩnh, *deadpan*) | Tạo *Entertainment Engine* và làm rõ sắc thái ngữ điệu không cần dịch (`SRC-002`, `SRC-003`) |
+| `Sitcom Voice Acting & Sound Direction` (`CH-6`) | Tương phản năng lượng `Gemma` (bốc đồng, háo hức) × `Cap` (điềm tĩnh, *deadpan*) | Tạo *Entertainment Engine* và làm rõ sắc thái ngữ điệu không cần dịch (`SRC-554`, `SRC-555`) |
 
 **`[HUM-SCHEMA]`:** `Gemma` (`23t`, `164 cm`, giọng `Jessica`) & `Cap` (`182 cm`, giọng `Mark`) là `2` nhân vật hư cấu chuẩn hóa trong `Character Consistency Bible v1.1` (`VA-01`). Không gán sự kiện lịch sử có thật (`N/A` nhân vật đời thực).
 
