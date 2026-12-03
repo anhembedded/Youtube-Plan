@@ -54,7 +54,7 @@ gantt
 | [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Moc theo loi doc | `main` / không PR | 🟡 | 🟡 In progress | — |
 | [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh (bo chuyen canh cu, D-209) | `main` / không PR | 🔴 | 🟡 In progress | bỏ chuyển cảnh cũ (D-209); còn TUTORIAL |
 | [EPIC-039H](completed/EPIC-039H_adopt-infrastructure.md) | Dua lop nen vao vidkit | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
-| [EPIC-039I](incomplete/EPIC-039I_review-and-remeasure.md) | Ra doc lap va do lai | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-039I](completed/EPIC-039I_review-and-remeasure.md) | Ra doc lap va do lai | `main` / không PR | 🟡 | ✅ Done | — |
 
 ---
 

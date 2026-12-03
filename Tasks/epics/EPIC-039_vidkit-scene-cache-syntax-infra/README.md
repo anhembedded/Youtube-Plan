@@ -77,7 +77,7 @@
 | [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Hiệu ứng có tên, một hệ đơn vị, `note`, mặc định ở gói (`Execution` · Reasoning: `Medium`) | A, B, D | 🟡 | 🟡 In progress (AC1, AC3, AC4 xong; AC2 chờ quyết đơn vị) |
 | [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Mốc thời gian gắn vào lời đọc (`Execution` · Reasoning: `High`) | A, B, D | 🟡 | 🟡 In progress (AC1, AC4 xong; AC2, AC3 một phần) |
 | [EPIC-039H](completed/EPIC-039H_adopt-infrastructure.md) | Đưa lớp nền đã chọn vào vidkit (`Execution` · Reasoning: `High`) | C, D, owner | 🟡 | ✅ Done (2026-12-03; −13% cả lần dựng, D-210) |
-| [EPIC-039I](incomplete/EPIC-039I_review-and-remeasure.md) | Rà độc lập D đến H, đo lại mục tiêu (`Review` · Reasoning: `Medium`) | D đến G, và H nếu owner chọn | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-039I](completed/EPIC-039I_review-and-remeasure.md) | Rà độc lập D đến H, đo lại mục tiêu (`Review` · Reasoning: `Medium`) | D đến G, và H nếu owner chọn | 🟡 | ✅ Done (2026-12-03; 2 lỗi chặn sửa, hai đích đo chưa đạt, xem Notes) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

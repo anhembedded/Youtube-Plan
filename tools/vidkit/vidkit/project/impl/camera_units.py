@@ -35,9 +35,16 @@ def mixed_camera_units(scenes: list, file: str) -> list[Diagnostic]:
     >>> mixed_camera_units([{"cameras": {"a": {"units": "ratio"}, "b": {}}}], "f")[0].severity
     'warning'
     """
-    used = {c.get("units", "px") for _, _, c in _cameras(scenes)}
-    if used >= {"px", "ratio"}:
-        return [Diagnostic("warning", file, None, None, "units", "cameras mix pixel and ratio units", "run `video-scenes-units <folder> --write` to write every camera as ratios")]
+    first_px = None
+    used = set()
+    for scene, name, c in _cameras(scenes):
+        unit = c.get("units", "px")
+        if isinstance(unit, str):                       # a wrong type is the reader's own `units` error
+            used.add(unit)
+            first_px = first_px or ((scene, name) if unit == "px" else None)
+    if used >= {"px", "ratio"} and first_px:
+        return [Diagnostic("warning", file, first_px[0], None, "units", f"cameras mix pixel and ratio units (camera {first_px[1]!r} is in pixels)",
+                           "write every camera with `units: ratio` (`video-scenes-units <folder> --write` converts the plain `cameras` of a file; a `shots` camera needs `units: ratio` and a `frame` or `keys`)")]
     return []
 
 
@@ -63,7 +70,7 @@ def convert_cameras(scenes: list, size_of: SizeOf) -> tuple[int, list[str], floa
             iw, ih = size
             new = [{**k, "x": k["x"] / iw, "y": k["y"] / ih, "w": k["w"] / iw} for k in cam["keys"]]
             err = max((abs(n["x"] * iw - k["x"]) + abs(n["y"] * ih - k["y"]) + abs(n["w"] * iw - k["w"]) for n, k in zip(new, cam["keys"])), default=0.0)
-            if err > TOLERANCE_PX or not all(0 < n["w"] <= 4 for n in new):
+            if not err <= TOLERANCE_PX or not all(0 < n["w"] <= 4 for n in new):      # `not <=` also refuses NaN and infinity
                 kept.append(f"{scene}/{name}: converted values do not round-trip or leave the 0 to 4 width limit")
                 continue
             worst, cam["keys"], cam["units"] = max(worst, err), new, "ratio"

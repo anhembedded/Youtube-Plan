@@ -64,5 +64,39 @@ class TestCameraUnitsConvert(unittest.TestCase):
             self.assertTrue((folder / "scenes.json.before-units").exists())
 
 
+class TestRegressionReviewCrashes(unittest.TestCase):
+    """EPIC-039I review of E: an unhashable `units`, a NaN key and an odd `crop` crashed or slipped through (D-205 section 3.2)."""
+
+    def test_regression_unhashable_units_does_not_crash_the_lint(self):
+        """An unhashable `units` crashed the lint (independent review of EPIC-039 E, 2026-12-03)."""
+        self.assertEqual(mixed_camera_units([{"name": "S", "cameras": {"a": {"units": ["ratio"]}}}], "f"), [])
+
+    def test_regression_mixed_lint_names_the_pixel_camera(self):
+        """The warning names the pixel camera (independent review of EPIC-039 E, 2026-12-03)."""
+        diags = mixed_camera_units([{"name": "S", "cameras": {"a": {"units": "ratio"}, "b": {}}}], "f")
+        self.assertEqual(len(diags), 1)
+        self.assertIn("'b'", diags[0].message)
+
+    def test_regression_nan_key_is_kept_in_pixels(self):
+        """A NaN key is refused by the proof (independent review of EPIC-039 E, 2026-12-03)."""
+        scenes = [{"name": "A", "cameras": {"c": {"picture": "V", "keys": [{"t": 0, "x": float("nan"), "y": 1, "w": 2}]}}}]
+        done, kept, _ = convert_cameras(scenes, lambda va: (10, 10))
+        self.assertEqual((done, len(kept)), (0, 1))
+        self.assertNotIn("units", scenes[0]["cameras"]["c"])
+
+    def test_regression_odd_crop_keeps_pixels(self):
+        """An odd crop keeps pixels (independent review of EPIC-039 E, 2026-12-03)."""
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            (folder / "images").mkdir()
+            Image.new("RGB", (20, 10)).save(folder / "images" / "a.png")
+            (folder / "project.json").write_text("{}", encoding="utf-8")
+            data = {"pictures": {"VA-01": "a.png"}, "picture_tones": {"VA-01": {"crop": "oops"}}, "scenes": [{"name": "S", "cameras": {"c": json.loads(json.dumps(CAM))}}]}
+            (folder / "scenes.json").write_text(json.dumps(data), encoding="utf-8")
+            code = run_video_scenes_units(Namespace(folder=folder, write=True, check=True, json=False))
+            self.assertEqual(code, 1)          # nothing could be proven: the camera stays in pixels and `--check` says so
+            self.assertNotIn("units", json.loads((folder / "scenes.json").read_text(encoding="utf-8"))["scenes"][0]["cameras"]["c"])
+
+
 if __name__ == "__main__":
     unittest.main()

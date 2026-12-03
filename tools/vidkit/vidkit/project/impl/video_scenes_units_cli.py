@@ -62,9 +62,12 @@ def _size_lookup(data: dict, images: Path):
     def size_of(va: str):
         if not isinstance(table.get(va), str) or not (images / table[va]).exists():
             return None          # a missing file or a localized (`$lang`) name: the camera stays in pixels
-        with Image.open(images / table[va]) as im:
-            tone = tones.get(va)
-            return picture_size_after_crop(im.size, tone) if not isinstance(tone, dict) or isinstance(tone.get("crop", []), list) else None
+        try:
+            with Image.open(images / table[va]) as im:
+                size = picture_size_after_crop(im.size, tones.get(va) if isinstance(tones, dict) else None)
+        except (OSError, TypeError, ValueError, IndexError):
+            return None          # an unreadable picture or an odd `crop`: the camera stays in pixels
+        return size if min(size) > 0 else None
     return size_of
 
 

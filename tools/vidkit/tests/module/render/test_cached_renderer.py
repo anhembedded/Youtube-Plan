@@ -4,7 +4,7 @@ from pathlib import Path
 
 from tests.fakes.doubles import FakeStopwatch, FlatLayer, RecordingEncoder, make_ctx
 from tests.fakes.segments import MemorySegmentStore
-from vidkit.core import Composition, PillowFrameBlender, SmoothStep
+from vidkit.core import Composition, PillowFrameBlender, SmoothStep, VidkitError
 from vidkit.render import CachedSceneRenderer, FrameSceneRenderer, RenderError
 from vidkit.scene import Crossfade, Join, LayeredScene, ReflectiveFingerprinter, SequentialScene, Slot
 
@@ -97,3 +97,29 @@ class TestCachedRenderer(unittest.TestCase):
         with self.assertRaises(Exception):
             run(cached(store), sc)
         self.assertEqual(len(store.segments), 1)
+
+class _UnreadableStore(MemorySegmentStore):
+    """A stored segment that cannot be decoded (a truncated file): `read` raises a core error, as the ffmpeg store does."""
+
+    def read(self, key, composition, frames):
+        raise VidkitError(f"scene segment {key} has fewer than {frames} frames", fix="delete it and build again")
+
+
+class TestRegressionUnreadableSegment(unittest.TestCase):
+    def test_regression_unreadable_segment_is_deleted_and_the_next_build_draws_it(self):
+        """EPIC-039I review (2026-12-03): a truncated segment raised an error that skipped `delete`, so every later build failed the same way; now the key is deleted with or without verify."""
+        for verify in (False, True):
+            store = MemorySegmentStore()
+            run(cached(store), video())
+            keys = list(store.segments)
+            bad = _UnreadableStore()
+            bad.segments = dict(store.segments)
+            with self.assertRaises(RenderError) as caught:
+                run(cached(bad, verify=verify), video())
+            self.assertTrue(caught.exception.fix, verify)
+            self.assertLess(len(bad.segments), len(keys), verify)             # the damaged key is gone
+            plain = run(FrameSceneRenderer(FakeStopwatch()), video())
+            healthy = MemorySegmentStore()                                      # the same folder, read by a store that can decode what is left
+            healthy.segments = bad.segments
+            self.assertEqual(run(cached(healthy), video()), plain, verify)     # the next build draws what is missing
+
