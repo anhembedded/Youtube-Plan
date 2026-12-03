@@ -32,26 +32,44 @@ Trước khi đầu tư làm cả một tập Pilot dài (`4–10` phút) hay x�
 | :--- | :--- | :--- | :--- | :--- |
 | **Beat 1 — Setup & Intention**<br>`0.0s – 3.2s` (`3.2s`) | **Full Bleed** (`16:9` quán cà phê ấm áp, `Layer 04` có hơi nước nhẹ) | `Cap` ngồi gõ laptop tập trung; `Gemma` đứng cạnh bàn (`thấp hơn rõ theo chuẩn 164 vs 182 cm`), mắt tươi cười nhìn sang hộp khăn giấy/túi xách bên cạnh (**thể hiện rõ ý định không nhắm vào ly cà phê**, `QA-6`) rồi xoay người vươn tay. | Nhạc nền lo-fi quán cà phê êm nhẹ + tiếng gõ phím nhẹ. Chưa có thoại, chưa có bong bóng chữ. | Thiết lập rõ `Intention` bằng mắt nhìn và hướng tay trước khi tai nạn xảy ra. |
 | **Beat 2 — Impact**<br>`3.2s – 4.4s` (`1.2s`) | **Diagonal Split + Inset Panel** (cắt chéo khuỷu tay chạm ly + khung lớn chiếc cốc nghiêng bắn nước) | `2` khung *Impact Frame* tương phản mạnh lúc chạm $\rightarrow$ `Speed Lines` hướng tâm + vệt cà phê đá văng ra sát mép bàn phím (`Layer 02` cốc & nước tách rời); rung camera ngắn `180 ms` + *Dutch Tilt* nhẹ `4°`. | Chữ tượng thanh **`SPLASH!`** bung nghiêng theo vệt nước; tiếng va cốc + tiếng nước đổ sắc nét; nhạc nền khựng nhỏ lại. **Không đặt lời thoại tiếng Anh đè lên giây nổ này.** | Toàn bộ hiệu ứng mạnh nổ xong trong `1.2s` *trước* khi nhân vật mở miệng nói. |
-| **Beat 3 — Emotional Reaction**<br>`4.4s – 8.6s` (`4.2s`) | **Panel Breaking Close-up** (khung cận `Gemma` hoảng hốt, đầu/tóc hơi vươn qua viền khung trắng) | Hậu cảnh quán cà phê chuyển nhanh sang tông hồng–đỏ ngượng ngùng (*Color Shift*, `Gemma signature`) + `1` giọt mồ hôi & dấu giật mình nhỏ góc thái dương (`Manpu`). Sau `0.4s` chuyển nền, khung giữ ổn định vào nét mặt hối lỗi của `Gemma`. | Giọng `Gemma` vang lên rõ ràng: **`"Oh no! I'm so sorry—I didn't mean to!"`**. Bong bóng thoại viền gai nhẹ (*Panic bubble*) hiện gọn cạnh vai với câu cốt lõi **`I didn't mean to!`**. | Khi `Gemma` phát âm cụm mục tiêu, camera và nền đã dừng nhấp nháy để người học nghe và đọc biểu cảm trọn vẹn. |
-| **Beat 4 — Deadpan Payoff**<br>`8.6s – 15.0s` (`6.4s`) | **Full Bleed / Geometric Clean Cut** (khung cân đối thẳng thớm theo *Cap signature*) | Cắt sang `Cap`. **Tắt hẳn nhạc nền (`BGM hard cut`)** trong `1.0s` im lặng tuyệt đối — mặt `Cap` giữ nguyên vẻ điềm tĩnh tỉnh bơ (*Deadpan*), giọt cà phê nhỏ xuống mép bàn. Sau đó tay `Cap` nhẹ nhàng kéo chiếc laptop đang ướt sang một bên và đặt chiếc laptop dự phòng từ cặp da lên bàn. | `Cap` nói giọng khô, trầm tĩnh: **`"Good thing I brought a spare laptop."`** (`Không` cần bong bóng thoại màu mè, chỉ giữ biểu cảm tĩnh). Cuối nhịp (`13.8–15.0s`) bật nhẹ `1` nốt bass lo-fi khép cảnh (*Freeze Frame* nhẹ). | Khoảng lặng `1.0s` trước thoại làm nổi bật hoàn toàn sắc thái hài *deadpan* của `Cap` mà không cần giải thích. |
+| **Beat 3 — Emotional Reaction**<br>`4.4s – 9.2s` (`4.8s`) | **Panel Breaking Close-up** (khung cận `Gemma` hoảng hốt, đầu/tóc hơi vươn qua viền khung trắng) | Hậu cảnh quán cà phê chuyển nhanh sang tông hồng–đỏ ngượng ngùng (*Color Shift*, `Gemma signature`) + `1` giọt mồ hôi & dấu giật mình nhỏ góc thái dương (`Manpu`). Sau `0.3s` chuyển nền, khung giữ ổn định vào nét mặt chuyển từ sốc sang hối lỗi của `Gemma`. | Giọng `Gemma` (`vo_gemma_sorry.mp3`, đo thực tế **`4.36s`**): **`"Oh no! I'm so sorry—I didn't mean to!"`**. Bong bóng thoại viền gai nhẹ (*Panic bubble*) hiện gọn cạnh vai với câu cốt lõi **`I didn't mean to!`**. | Khi `Gemma` phát âm cụm mục tiêu, camera và nền đã dừng nhấp nháy để người học nghe và đọc biểu cảm trọn vẹn. |
+| **Beat 4 — Deadpan Payoff**<br>`9.2s – 15.0s` (`5.8s`) | **Full Bleed / Geometric Clean Cut** (khung cân đối thẳng thớm theo *Cap signature*) | Cắt sang `Cap`. **Tắt hẳn nhạc nền (`BGM hard cut`)** trong `1.0s` im lặng tuyệt đối (`9.2s–10.2s`, giữ ambience rất nhẹ) — mặt `Cap` giữ nguyên vẻ điềm tĩnh tỉnh bơ (*Deadpan*) bên chiếc laptop ướt bị đẩy sang phải. Sau đó `Cap` đặt chiếc laptop dự phòng lên bàn. | `Cap` (`vo_cap_spare.mp3`, đo thực tế **`1.99s`** tại `10.2s–12.2s`) nói bình thản tuyệt đối: **`"Good thing I brought a spare laptop."`**. Cuối nhịp (`12.2s–15.0s`) giữ hình ngắn, Gemma ngơ ngác để khán giả kịp bật cười (*Freeze Frame* nhẹ). | Khoảng lặng `1.0s` trước thoại (điều khiển bằng timeline dựng video) làm nổi bật hoàn toàn sắc thái hài *deadpan* của `Cap` mà không cần giải thích. |
 
 ---
 
-## 3. Văn bản Xuất thẳng cho **ElevenLabs Text-to-Dialogue** (`D-006`)
+## 3. Văn bản Xuất thẳng cho **ElevenLabs Text-to-Dialogue** (`D-006`) & Sound Direction (`CH-6`)
 
-*(Tuân thủ quy chuẩn đã khóa ở `S-1`: tên giọng/nhân vật đặt **ngoài** khung mã; bên trong mỗi khung copy chỉ chứa `[tag diễn xuất]` và lời thoại tiếng Anh.)*
+*(Tuân thủ `CH-4` & `CH-6`: chỉ đạo diễn xuất theo diễn biến tâm lý ngay trước từ chịu tác động; tên giọng để **ngoài** khung mã; không dùng audio tag thay cho khoảng lặng dài của timeline.)*
 
-**Lượt 1 — Gemma (`Jessica - Playful, Bright, Warm`):** *(dùng cho Beat 3, khoảng `4.6s – 8.2s`)*
+**Lượt 1 — Gemma (`Jessica - Playful, Bright, Warm`):** *(file đo thực tế: `vo_gemma_sorry.mp3` = **`4.36s`**)*
 ```text
-[gasps softly, panicked, genuinely apologetic]
-Oh no! I'm so sorry—I didn't mean to!
+[sharp gasp] [startled] Oh no! [frantically, voice rising] I'm so sorry—[voice softens, genuinely remorseful] I didn't mean to!
 ```
+- **Ý đồ diễn xuất (*Shock → Panic → Remorse*):**
+  - **Oh no!** — Phản ứng bản năng ngay khi nhận ra sự cố.
+  - **I'm so sorry** — Nói nhanh, hơi cuống, muốn lập tức sửa chữa tình hình.
+  - **I didn't mean to!** — Giọng mềm xuống, chân thành và có chút sợ `Cap` giận mình.
 
-**Lượt 2 — Cap (`Mark - Natural Conversations`):** *(dùng cho Beat 4 sau `1.0s` im lặng, khoảng `9.6s – 13.5s`)*
+**Lượt 2 — Cap (`Mark - Natural Conversations`):** *(file đo thực tế: `vo_cap_spare.mp3` = **`1.99s`**)*
 ```text
-[calm pause, completely deadpan, dry humor]
-Good thing I brought a spare laptop.
+[matter-of-fact, effortlessly calm] Good thing I brought a spare laptop.
 ```
+- **Ý đồ diễn xuất:** `Cap` nói như thể việc mang theo một chiếc laptop dự phòng là chuyện hiển nhiên. Không cười, không cố nhấn giọng để gây hài, không tỏ ra mỉa mai `Gemma`; chính sự bình thản bất thường tạo nên tiếng cười.
+
+### Bảng Sound Direction cho Toàn bộ Cảnh (`15s`)
+
+| Thời điểm | Âm thanh | Ý đồ |
+| :--- | :--- | :--- |
+| Trước sự cố (`0.0–3.2s`) | Café ambience, BGM nhẹ nhàng | Không khí đời thường |
+| Cốc bị va chạm (`~3.2s`) | `TAP!` | Tạo tín hiệu bất ngờ |
+| Cà phê đổ (`3.3–4.4s`) | `SPLASH!` | Nhấn hành động |
+| Gemma nhận ra (`4.4–4.7s`) | BGM ngắt đột ngột, tiếng hít vào | Chuyển sang hoảng hốt |
+| `4.7–9.1s` (`4.36s`) | Gemma xin lỗi (`vo_gemma_sorry.mp3`) | Nhịp thoại nhanh rồi dịu xuống |
+| Sau lời xin lỗi (`9.2–10.2s`) | Khoảng lặng trên timeline, giữ ambience rất nhẹ | Tạo cảm giác ngượng ngùng |
+| `10.2–12.2s` (`1.99s`) | Cap trả lời bình thản (`vo_cap_spare.mp3`) | Comedy payoff |
+| Sau câu thoại (`12.2–15.0s`) | Giữ hình ngắn, Gemma ngơ ngác | Cho khán giả thời gian bật cười |
+
+> **Lưu ý kỹ thuật (`CH-6`):** Khoảng lặng giữa `Lượt 1` và `Lượt 2` được điều khiển trực tiếp trên timeline dựng video (`vidkit`) thay vì phụ thuộc hoàn toàn vào audio tag. Thời lượng thoại thực tế đã kiểm tra bằng `ffprobe`: `vo_gemma_sorry.mp3` = `4.36s`, `vo_cap_spare.mp3` = `1.99s`.
 
 ---
 
@@ -71,6 +89,6 @@ Không tạo dư thừa ngoài nhu cầu của `15` giây này:
 | Khâu thực hiện | Giờ của AI / Máy | Giờ của Owner | Ghi chú & Vấn đề phát sinh |
 | :--- | :-: | :-: | :--- |
 | Chuẩn bị & tách nền bộ asset + ghép tĩnh `4` khung (`EPIC-038D`) | `~0.6 giờ` | `~0.08 giờ` *(gen lại `chr_gemma_panic_closeup`, `chr_gemma_reach`, `prop_iced_coffee_upright`)* | Hoàn tất `9/9` PNG sắc nét (`< 3 MB/tệp`), nắp nhựa trong suốt & `composite_4beats_preview.png` đã xử lý toàn bộ lỗi QA hình ảnh. |
-| Tạo `2` lượt thoại ElevenLabs (`D-006`) | `~0.05 giờ` *(chuẩn bị text)* | `TODO` *(Owner bấm tạo 2 file)* | `2` khối Dialogue `Jessica + Mark` đã khóa sẵn ở §3. |
+| Tạo `2` lượt thoại ElevenLabs (`D-006`) | `~0.10 giờ` *(viết chỉ đạo `CH-6` & tách `2` track)* | `~0.05 giờ` *(Owner tạo file `6.43s`)* | **Đã xong:** `vo_gemma_sorry.mp3` (`4.36s`) + `vo_cap_spare.mp3` (`1.99s`) đạt diễn xuất `CH-6`. |
 | Lập trình `Minimum Viable CVLS` trên `vidkit.comic` & render `.mkv` (`EPIC-038E`) | `TODO → EPIC-038E` | `TODO → EPIC-038E` | — |
 | **Tổng cộng cho `15s` & ước tính ngoại suy sang `1` tập `4–6 phút`** | `TODO → EPIC-038E` | `TODO → EPIC-038E` | Đối chiếu trần phân bổ của `AMN-15` trong `C3 = 35 giờ/tuần` |
