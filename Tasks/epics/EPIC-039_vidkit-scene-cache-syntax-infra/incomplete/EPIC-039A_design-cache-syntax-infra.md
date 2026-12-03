@@ -1,6 +1,6 @@
 # EPIC-039A — Bản thiết kế D-205: dựng lại theo cảnh, cú pháp cảnh cho AI, và lớp nền
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Design
 **Reasoning demand:** High — ba phần đụng `project`, `render`, `intent`, giản đồ cảnh và mọi video đang làm; nhiều lựa chọn có đánh đổi
 **Readiness:** Ready — đầu vào là mã và tài liệu hiện có; không cần owner trước khi viết; các chọn lựa cần owner ghi thành Q trong bản thiết kế
@@ -93,3 +93,6 @@ Owner chọn C (2026-12-03): làm cả dựng lại theo cảnh lẫn sửa cú 
 | 4 | đọc README của epic | DoR của D–G điền được | Not done | Not done |
 
 - **Independent review:** Pending — EPIC-039B rà trong ngữ cảnh mới
+
+## Resume (optional; while unfinished)
+Đang đo mốc: `video-build --quality final` VP-025_vi chạy hai lần trên container cloud (4 lõi, Pillow 13.0, ffmpeg có sẵn); log trong thư mục tạm của phiên. Chưa xong: hồ sơ thời gian theo bước, D-205 §1 đến §3, dòng VK-nn ở SPEC, các Q trong Docs/README.md §5. Việc kế: lấy số của hai lần chạy, chạy cProfile, rồi viết D-205.

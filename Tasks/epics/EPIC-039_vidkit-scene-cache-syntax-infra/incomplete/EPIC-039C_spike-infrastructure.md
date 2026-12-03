@@ -1,6 +1,6 @@
 # EPIC-039C — Đo các lớp nền thay thế: Skia, numpy hoặc OpenCV cho bộ lọc, mô hình tách nền, đọc âm thanh
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Research
 **Reasoning demand:** High — so nhiều thư viện bằng số đo và mắt, kết quả dẫn đến quyết định thêm gói
 **Readiness:** Ready — đầu vào là cảnh chậm đã đo ở D-200; owner cho phép thử các lớp nền này (SRC-547); cài chỉ trong môi trường thử ở thư mục tạm của phiên, không vào `pyproject.toml` hay repo; tải mô hình qua mạng thì ghi cỡ và giấy phép
@@ -90,3 +90,6 @@ Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-�
 | 5 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
 
 - **Independent review:** Not required — thử nghiệm đo; owner xem ảnh
+
+## Resume (optional; while unfinished)
+Đã cài môi trường thử ở thư mục tạm của phiên: Python venv với skia-python 144.1 (cần `libegl1`, `libgl1`, `libfontconfig1` qua apt trong container). numpy 2.5.3 và OpenCV 5.1.0 có sẵn. Chưa đo gì. Việc kế: đợi hai lần dựng của task A xong (để khỏi làm lệch thời gian), rồi đo 4 cảnh chậm bằng Pillow, numpy, OpenCV, Skia.
