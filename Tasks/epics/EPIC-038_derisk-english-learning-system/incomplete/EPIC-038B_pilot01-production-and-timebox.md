@@ -76,9 +76,9 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã cập nhật `long/06_VISUAL_STORYBOARD.md` lên **`v2.1`** (*Comic-first / NEUTRAL vs COMIC_PAGE*, `11` ảnh nguồn `MF-01..MF-10` tách `MF-03A/B`, khóa continuity `§2`, bộ Prompt Pack tiếng Anh `§4`, và quy trình **Visual Spike trước** `MF-01`, `MF-03A`, `MF-04`), đồng bộ `short/06` (`MF-03A/B`) và `TRACKING.md`.
+- **Last verified result (`2026-12-03`):** Đã nhận và kiểm duyệt **đạt `6/11` Master Frames đầu (`MF-01`, `MF-02`, `MF-03A`, `MF-03B`, `MF-04`, `MF-05` — `1024×576`, `0` chữ bake, continuity hành lang/bàn làm việc/đồ ngủ/quán café khớp `BP-20`)** lưu tại `pilot01-weekend-plans/assets/images/` (cùng `concept-board_A/B/C` & bản dự phòng `alternates/`).
 - **Unchecked criteria:**
-  - `Visual Spike` (`MF-01`, `MF-03A`, `MF-04`) chờ Owner gen thử để kiểm continuity/crop trước khi gen phần còn lại (`MF-02`, `MF-03B`, `MF-05..MF-10`).
+  - Chờ Owner gen nốt `5` Master Frames còn lại (**`MF-06`..`MF-10`**, dùng `MF-05` làm ref khóa outfit & quán café cho `MF-06..09`).
   - `VA-04` (`SFX-01..07` + `BGM-01` `CC0`) và `3` block thoại ElevenLabs (`long/en/05b`, `short/en/05b`) chờ hoàn tất trước `QG-7 PASS` & `HG-2`.
-- **Blocker:** Chờ Owner chạy **Visual Spike** (`MF-01`, `MF-03A`, `MF-04` trong `long/06 v2.1 §4`), gen thoại ElevenLabs (`05b`) và chốt file `VA-04` (`CC0`).
-- **Next action:** Sau khi Owner gửi kết quả Visual Spike (`MF-01`, `MF-03A`, `MF-04`), kiểm crop/continuity rồi mở gen nốt `MF-02..MF-10`, khóa `VA-04`, chốt `QG-7 PASS` → `HG-2` → dựng `.mkv`.
+- **Blocker:** Chờ Owner gen nốt **`MF-06..MF-10`**, audio ElevenLabs (`05b`) và chốt file `VA-04` (`CC0`).
+- **Next action:** Kiểm duyệt `MF-06..MF-10` ngay khi Owner gửi, cập nhật `VA-02`/`VA-04`, chạy `QG-7` → `HG-2` → dựng `.mkv` bằng `vidkit.comic`.
