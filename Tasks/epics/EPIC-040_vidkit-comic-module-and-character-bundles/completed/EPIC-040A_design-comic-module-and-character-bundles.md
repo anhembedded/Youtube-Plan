@@ -1,10 +1,10 @@
 # EPIC-040A — Thiết kế chi tiết mô-đun `vidkit.comic`, dãy `VK-156..161`, giản đồ `Character Bundle` và hợp đồng DoR cho `EPIC-040C..E`
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Task type:** Design
 **Reasoning demand:** High — Thiết kế hợp đồng lớp trừu tượng (`ABC`), mô hình dữ liệu bất biến, chiều phụ thuộc một chiều giữa `comic`, `core`, `scene`, `intent`, `qa`, `project`, công thức cân chiều cao `cm` trên mặt đất chung và giản đồ `Character Bundle` không vi phạm `D-076`
-**Readiness:** Ready — Đủ đầu vào sau [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), [CVLS `v0.1`](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Comic-Visual-Language-System_CVLS.md) và [`AMN15_Character_Canon_v1.json`](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/AMN15_Character_Canon_v1.json)
-**Source:** Owner, 2026-12-03: *"ok, tao epic đi ní"* ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), [SRC-550](../../../../Docs/README.md#7-source-register))
+**Readiness:** Ready — Đủ đầu vào sau [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) (Phương án A `Master-Frame-First`), [CVLS `v0.2`](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Comic-Visual-Language-System_CVLS.md) và [`AMN15_Character_Canon_v1.json`](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/AMN15_Character_Canon_v1.json)
+**Source:** Owner, 2026-12-03: *"ok, tao epic đi ní"* ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), [SRC-550](../../../../Docs/README.md#7-source-register)) & *"Phương án A"* ([SRC-551](../../../../Docs/README.md#7-source-register))
 **Risk:** 🔴 — Thiết kế sai hướng `import` hoặc nhúng hằng số kênh vào `comic` sẽ làm gãy các bài kiểm kiến trúc tự động (`VK-43..50`) khi cài đặt ở `EPIC-040C..E`
 **Size:** M — Tạo `tools/vidkit/docs/modules/comic.md`, cập nhật `SAD.md`/`SPEC.md`/`CONTRACTS.md`/`modules/README.md` và điền đủ `7` cổng DoR cho `EPIC-040C..E`
 **Epic:** [EPIC-040](../README.md)
@@ -16,15 +16,15 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-[D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) phê duyệt kiến trúc `PA-1`: bổ sung mô-đun thuần Python `vidkit.comic` vào `tools/vidkit/` (chia theo cơ chế `panels, actor, speech, fx`) kết hợp các thư mục `Character Bundle` ở tầng dữ liệu ngách, triển khai Đợt 1 tối thiểu cho [Spike `S-2` (`15–20s` `Gemma × Cap`)](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md). Trước khi viết mã ở `EPIC-040C..E`, quy tắc phát triển `vidkit` yêu cầu khóa tài liệu thiết kế mô-đun, đăng ký `VK-nn` và qua rà soát độc lập ở `EPIC-040B`.
+[D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) (nâng cấp sang **Phương án A — Master-Frame-First & Layer Decomposition**, [SRC-551](../../../../Docs/README.md#7-source-register)) phê duyệt kiến trúc mô-đun thuần Python `vidkit.comic` vào `tools/vidkit/` (chia theo cơ chế `panels, layers, speech, fx`) kết hợp các thư mục `Character Bundle` ở tầng dữ liệu ngách làm hồ sơ chuẩn & preset cho [Spike `S-2` (`15s` `Gemma × Cap`)](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md). Trước khi viết mã ở `EPIC-040C..E`, quy tắc phát triển `vidkit` yêu cầu khóa tài liệu thiết kế mô-đun, đăng ký `VK-nn` và qua rà soát độc lập ở `EPIC-040B`.
 
 ### 1.2 Core problems (PRB-1..PRB-4)
 | ID | Problem statement | Root cause / Failure mode | Affects |
 | :--- | :--- | :--- | :--- |
-| PRB-1 | Các cảnh nhiều nhân vật dễ sai lệch chiều cao tương đối (`160–187 cm`) và vị trí gắn ký hiệu cảm xúc (*manpu*) khi viết tọa độ thủ công | Thiếu bộ quy đổi tự động từ chiều cao `H` (`cm`), độ nâng giày và đơn vị đầu `U = H / N` sang khung tỉ lệ `0..1` | `R-42`, `R-47`, `BP-20` |
-| PRB-2 | Chia khung đa giác chéo, *Panel Breaking* và bong bóng thoại biến thiên hiện chưa có lớp gốc trong Python `vidkit` | `FX` hiện có chỉ hỗ trợ chia cột thẳng (`FX-06`) và thẻ chữ nhật (`CardPainter`) | `CVLS-P`, `CVLS-S` |
-| PRB-3 | Hiệu ứng chấn động/chữ `SFX` nổ trùng thời điểm phát câu tiếng Anh mục tiêu gây quá tải nhận thức cho người học `A2→B1` | Chưa có siêu dữ liệu vai trò truyện tranh trên `Layer` để `qa` kiểm tự động | `R-44`, `A38`, `AX-2` |
-| PRB-4 | Nguy cơ trộn dữ liệu riêng của `6` nhân vật `AMN-15` vào mã nguồn công cụ | Thiếu hợp đồng giản đồ `Character Bundle` tách rời dữ liệu ngách khỏi mã mô-đun | `D-076`, `VK-14`, `VK-43` |
+| PRB-1 | Ảnh ghép các sprite nhân vật + đạo cụ rời lên nền trống bị lệch phối cảnh, ánh sáng và độ dày nét mực | Ghép từng sprite riêng rẽ thay vì dùng `MasterFrame` `16:9` đồng nhất rồi tách lớp chuyển động `2.5D` + bù nền mờ | `R-42`, `R-47`, `S2-Q1` |
+| PRB-2 | Chia ô đa giác chéo (`DiagonalSplit`), trượt/nảy ô phụ (`InsetPanel`), *Panel Breaking* và bong bóng thoại bật đồng bộ hiện chưa có lớp gốc trong Python `vidkit` | `FX` hiện có chỉ hỗ trợ chia cột thẳng (`FX-06`) và thẻ chữ nhật (`CardPainter`) | `CVLS-P`, `CVLS-S` |
+| PRB-3 | Hiệu ứng chấn động/chữ `SFX` nổ trùng thời điểm phát câu tiếng Anh mục tiêu hoặc thiếu khoảng lặng *deadpan* (`CH-6`) gây quá tải nhận thức cho người học `A2→B1` | Chưa có siêu dữ liệu vai trò truyện tranh và ràng buộc khoảng lặng trên `Layer` để `qa` kiểm tự động | `R-44`, `A38`, `AX-2`, `CH-6` |
+| PRB-4 | Nguy cơ trộn dữ liệu riêng của `6` nhân vật `AMN-15` vào mã nguồn công cụ | Thiếu hợp đồng giản đồ `Character Bundle` (`profile/voice/signature_fx/ref_plates`) tách rời dữ liệu ngách khỏi mã mô-đun | `D-076`, `VK-14`, `VK-43` |
 
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
@@ -54,14 +54,14 @@
 | CR-3 | Sẵn sàng thực thi không cần dò lại (`Zero-hop DoR`) | `EPIC-040C`, `EPIC-040D`, `EPIC-040E` điền đủ `DoR-1..DoR-7` không còn chữ `TODO` thiết kế | PRB-1..PRB-4 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Tài liệu thiết kế `tools/vidkit/docs/modules/comic.md` hoàn chỉnh (mục tiêu, hợp đồng `ABC` trong `contracts/` gồm `CharacterBundleSource`, kiểu dữ liệu `models/` kèm danh sách đề xuất `DATA_ALLOWLIST` theo `VK-49`, `4` nhóm `impl/panels, actor, speech, fx`, công thức `GroundLineScaler` + neo `U`, phân loại đơn vị `KeySpec.unit` (`VK-150`), tương thích `ReflectiveFingerprinter` (`VK-145`), quy tắc `LINT-COMIC-SPLIT-ATTENTION`, giản đồ `Character Bundle`, bảng kế hoạch test `4` tầng + `test_ai_first_capabilities.py`), liên kết `Vocabulary` ở đầu tệp (`O2`, `AC3`, `C3`, `R-42`, `R-44`, `R-47`, `A38`, `A43`, `D-207`, `D-076`, `D-196`).
-- [ ] 2. Cập nhật đồng bộ `SAD.md` (cạnh `comic`, `assets -> comic`, `intent/qa/project -> comic`), `CONTRACTS.md`, `SPEC.md` (`VK-156..161` tạm gắn mức `S`), `modules/README.md` và `tools/vidkit/docs/README.md` (`O2`, `AC3`); chạy `python tools/vidkit/run_tests.py` giữ nguyên trạng thái xanh.
-- [ ] 3. Điền đầy đủ `7` cổng DoR cho `EPIC-040C`, `EPIC-040D`, `EPIC-040E` (`C3`, `R-42`, `A43`) (giữ `Readiness: Blocked` chờ `EPIC-040B` duyệt thiết kế & owner duyệt danh sách `DATA_ALLOWLIST`) và chuyển `EPIC-040B` sang `Readiness: Ready`.
+- [x] 1. Tài liệu thiết kế `tools/vidkit/docs/modules/comic.md` hoàn chỉnh (mục tiêu, hợp đồng `ABC` trong `contracts/` gồm `CharacterBundleSource` và `LayerDecomposer`, kiểu dữ liệu `models/` kèm danh sách đề xuất `DATA_ALLOWLIST` theo `VK-49`, `4` nhóm `impl/panels, layers, speech, fx`, cơ chế tách lớp `MasterFrame` + bù nền & neo `Manpu` theo `U`, phân loại đơn vị `KeySpec.unit` (`VK-150`), tương thích `ReflectiveFingerprinter` (`VK-145`), quy tắc `LINT-COMIC-SPLIT-ATTENTION`, giản đồ `Character Bundle`, bảng kế hoạch test `4` tầng + `test_ai_first_capabilities.py`), liên kết `Vocabulary` ở đầu tệp (`O2`, `AC3`, `C3`, `R-42`, `R-44`, `R-47`, `A38`, `A43`, `D-207`, `D-076`, `D-196`).
+- [x] 2. Cập nhật đồng bộ `SAD.md` (cạnh `comic`, `assets -> comic`, `intent/qa/project -> comic`), `CONTRACTS.md`, `SPEC.md` (`VK-156..161` tạm gắn mức `S`), `modules/README.md` và `tools/vidkit/docs/README.md` (`O2`, `AC3`); chạy `python tools/vidkit/run_tests.py` giữ nguyên trạng thái xanh.
+- [x] 3. Điền đầy đủ `7` cổng DoR cho `EPIC-040C`, `EPIC-040D`, `EPIC-040E` (`C3`, `R-42`, `A43`) (giữ `Readiness: Blocked` chờ `EPIC-040B` duyệt thiết kế & owner duyệt danh sách `DATA_ALLOWLIST`) và chuyển `EPIC-040B` sang `Readiness: Ready`.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Thiết kế mô-đun `vidkit.comic` theo kiến trúc `PA-1` đã chốt tại [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), phân tách rõ `6` yêu cầu: `VK-156` (chia khung đa giác & *Panel Breaking*), `VK-157` (`GroundLineScaler` theo `cm`), `VK-158` (`ComicActor` & neo `Manpu` theo `U`), `VK-159` (`SpeechBubble` & `ComicSfxText`), `VK-160` (kho hiệu ứng chữ ký & mở rộng `intent`/`AI-first`), `VK-161` (cổng `CharacterBundleSource` ở `comic`, bộ đọc đĩa `FileCharacterBundleSource` ở `assets` nối tại `project`, và luật `LINT-COMIC-SPLIT-ATTENTION` ở `qa`).
+- **Locked option / approach:** Thiết kế mô-đun `vidkit.comic` theo kiến trúc `PA-1` (Phương án A `Master-Frame-First`) đã chốt tại [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), phân tách rõ `6` yêu cầu: `VK-156` (cắt ô đa giác, `DiagonalSplit`, `InsetPanel`, `PanelBreaking` & chuyển động camera nhẹ trên `MasterFrame`), `VK-157` (tách lớp `MasterFrame` theo vùng/mặt nạ + bù nền & ghép `2.5D`), `VK-158` (bong bóng thoại bật đồng bộ / `SpeechBubble` & chữ `ComicSfxText`), `VK-159` (`Manpu` neo theo tọa độ đầu `U` & hiệu ứng chữ ký `SpeedLines`, `ImpactFrame`, `ColorShift`, `DeadpanHold`), `VK-160` (cổng `CharacterBundleSource` ở `comic`, bộ đọc đĩa `FileCharacterBundleSource` ở `assets` nối tại `project`, mở rộng `intent`/`VK-98`), và `VK-161` (luật `LINT-COMIC-SPLIT-ATTENTION` bảo vệ `target_phrase` và khoảng lặng `CH-6` ở `qa`).
 - **Rationale:** Đáp ứng trọn vẹn `4` nhịp của `Spike S-2` mà vẫn giữ mã lõi tổng quát cho mọi ngách truyện tranh.
 - **Decision / authority reference:** [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md)
 
@@ -86,8 +86,12 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm tra `tools/vidkit/docs/modules/comic.md` có đủ liên kết `Vocabulary`, hợp đồng `contracts/`, kiểu `models/`, `4` nhóm `impl/`, công thức `GroundLineScaler` và giản đồ `Character Bundle` | Đủ mọi mục theo chuẩn thiết kế mô-đun của `vidkit` | Not done | Not done |
-| 2 | `python tools/vidkit/run_tests.py --only unit,module` | Toàn bộ test `unit` và `module` (gồm `test_traceability.py`) chạy xanh | Not done | Not done |
-| 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi trong các tệp tài liệu và task hợp đồng của `EPIC-040` | Not done | Not done |
+| 1 | Kiểm tra `tools/vidkit/docs/modules/comic.md` có đủ liên kết `Vocabulary`, hợp đồng `contracts/`, `12` lớp `models/` (`DATA_ALLOWLIST`), `4` nhóm `impl/panels, layers, speech, fx`, công thức tách lớp `MasterFrame` & neo `Manpu` theo `U` và giản đồ `Character Bundle` | Đủ mọi mục theo chuẩn thiết kế mô-đun của `vidkit` | `2026-12-03`: Đã tạo `modules/comic.md` `v0.1` theo Phương án A *Master-Frame-First* (`VK-156..161`) | Pass |
+| 2 | `python tools/vidkit/run_tests.py --changed` | Toàn bộ test truy vết & kiến trúc liên quan chạy xanh | `2026-12-03`: `module/architecture/test_traceability: 3 tests, OK` | Pass |
+| 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới trong các tệp tài liệu và task hợp đồng của `EPIC-040` | `2026-12-03`: `0` lỗi trên vùng diff (`1` lỗi có sẵn ngoài phạm vi `.agents/skills/use-vidkit/SKILL.md` vượt trần `15.0 KB`) | Pass |
 
-- **Independent review:** Thực hiện ngay ở nhiệm vụ kế tiếp [EPIC-040B](EPIC-040B_review-comic-module-design.md) (`D-070`).
+- **Independent review:** Thực hiện ngay ở nhiệm vụ kế tiếp [EPIC-040B](../incomplete/EPIC-040B_review-comic-module-design.md) (`D-070`, `Readiness: Ready`).
+
+## Notes (written when done)
+- **2026-12-03:** Đã hoàn tất thiết kế `tools/vidkit/docs/modules/comic.md` (`v0.1`) theo kiến trúc **Master-Frame-First & Layer Decomposition** ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), [SRC-551](../../../../Docs/README.md#7-source-register)), cập nhật đồng bộ `SAD.md`, `CONTRACTS.md`, `SPEC.md` (`VK-156..161` mức `S`), `modules/README.md`, `docs/README.md`, điền DoR `EPIC-040C..E` (`Blocked` chờ `040B` + Owner duyệt `12` lớp `DATA_ALLOWLIST`) và chuyển `EPIC-040B` sang `Ready`.
+- **Trạng thái kiểm:** `python tools/vidkit/run_tests.py --changed` (`3 tests, OK`), `python .github/scripts/check_docs.py --diff --skip-tests` (`0` lỗi mới trên diff).

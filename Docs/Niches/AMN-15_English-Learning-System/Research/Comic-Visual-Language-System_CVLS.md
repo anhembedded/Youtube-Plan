@@ -3,7 +3,7 @@
 | Trường | Giá trị |
 | :--- | :--- |
 | **Mã hệ thống** | `CVLS-01` (*Comic Visual Language System*, song hành cùng [Character Bible `v0.2`](Zodiac-Universe_Character-Bible.md) và mỹ thuật [`ZUP-01`](Character-Universe_Zodiac-Urban-Pop_ZUP01.md)) |
-| **Phiên bản & Ngày** | `0.1` (`2026-12-03`) |
+| **Phiên bản & Ngày** | `0.2` (`2026-12-03` — nâng cấp quy trình sản xuất lên **Master-Frame-First & Layer Decomposition** theo [SRC-551](../../../README.md#7-source-register)) |
 | **Trạng thái** | **Proposed Visual Grammar (`Research/`)** — lưu theo [D-206](../../../Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md) ([SRC-549](../../../README.md#7-source-register)); kiểm chứng thực tế qua **Spike `S-2` (`15–20s` `Gemma × Cap`)** ([S2_cvls-coffee-spill-spike.md](S2_cvls-coffee-spill-spike.md)) trước khi mở sản xuất hay xây thư viện mở rộng |
 | **Liên kết** | [Creative Vision (`2026-12-03`)](Creative-Vision-and-Animation-Direction.md) · [Character Consistency Bible (`v1.1`)](../Channel/visual-references/Character-Consistency-Bible.md) · [Visual References (`BP-01..BP-28`)](../Channel/visual-references/README.md) · [D-175](../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md) · [D-204](../../../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) · [D-206](../../../Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md) |
 
@@ -14,7 +14,7 @@
 `AMN-15` không làm trình chiếu ảnh tĩnh pan/zoom đơn điệu (*Level 1 — Illustrated Story*), cũng không gánh chi phí hoạt hình xương khớp hay vẽ từng khung toàn thân truyền thống. Đích đến là:
 
 - **Trải nghiệm đầu ra (*Level 3 — Expressive Comic Animation*):** Toàn bộ khung hình (cách chia ô, bong bóng thoại, ký hiệu cảm xúc, đường tốc độ, ánh sáng, sự thay đổi màu sắc, khoảng lặng và typography) cùng tham gia kể chuyện và truyền tải cảm xúc.
-- **Hạ tầng sản xuất (*Level 2 — Skeletal-Free Motion Comic*):** Dựa trên vài *key pose* đúng chuẩn giải phẫu, thay đổi biểu cảm (*expression swapping*), vật thể chuyển động độc lập, tách lớp bối cảnh (*parallax*), hiệu ứng hình học bằng mã lệnh và thiết kế âm thanh/diễn xuất giọng nói.
+- **Hạ tầng sản xuất (*Level 2 — Master-Frame-First & Layer Decomposition*, [D-207](../../../Decisions/D-207_vidkit-comic-module-and-character-bundles.md)):** Sinh từng nhịp dưới dạng **Master Frame `16:9` đồng nhất toàn cảnh** (khóa ánh sáng, phối cảnh bàn ghế, ánh mắt tương tác và độ dày nét mực giữa mọi nhân vật), sau đó tách các lớp chuyển động (`tách ô đa giác`, `tách bong bóng thoại`, `tách tiền cảnh + bù nền`) để tạo chuyển động `2.5D` nhẹ, hiệu ứng hình học bằng mã (`vidkit.comic`) và lồng âm thanh/diễn xuất sitcom (`CH-6`) — **không ghép các sprite nhân vật + đạo cụ rời rạc lên nền trống**.
 - **Vai trò sư phạm cốt lõi (`Meaning Through Experience`):** Khi video học chính không có lời dẫn tiếng Việt (`No Vietnamese Narration`), `CVLS` đóng vai trò **"bộ phụ đề thị giác"** giúp người học `A2→B1` phân biệt ngay sắc thái câu nói (*ngạc nhiên, mỉa mai, lưỡng lự, lỡ tay, nghĩa ẩn dụ*) mà không cần dịch nghĩa.
 
 ---

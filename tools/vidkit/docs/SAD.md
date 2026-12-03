@@ -45,11 +45,13 @@ flowchart TB
   render["render<br/>khung, mã hóa, song song"]
   audio["audio<br/>cắt nghỉ, trộn, phụ đề"]
   fx["fx<br/>FX-01 đến FX-29, chuyển cảnh"]
+  comic["comic<br/>MasterFrame, tách lớp, thoại, manpu (PURE)"]
   scene["scene<br/>Scene, Layer, Sequence, Timeline"]
-  assets["assets<br/>font, ảnh, bản đồ, sổ VA"]
+  assets["assets<br/>font, ảnh, bản đồ, sổ VA, bundle"]
   core["core<br/>hình học, thời gian, ghép lớp, chữ"]
   media["media<br/>ffmpeg và ffprobe"]
   project --> intent
+  project --> comic
   project --> niche
   project --> qa
   project --> render
@@ -59,26 +61,32 @@ flowchart TB
   intent --> core
   intent --> scene
   intent --> fx
+  intent --> comic
   niche --> fx
   niche --> scene
+  comic --> scene
+  comic --> core
   fx --> scene
   qa --> scene
+  qa --> comic
   render --> scene
   assets --> niche
+  assets --> comic
   media --> render
   media --> qa
   media --> audio
   scene --> core
 ```
 
-Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp trừu tượng nên bộ cài đặt phải nhập mô-đun khai báo cổng của nó (`assets` nhập `niche` để cài `ImageSource`; `media` nhập `render`, `qa` và `audio` để cài `Encoder`, `MediaProbe`, `MediaMeter` và các cổng giọng), còn mô-đun khai báo không bao giờ nhập bộ cài đặt. Ngoài các mũi tên vẽ, mọi mô-đun được nhập `core` (kiểu, lỗi, cổng dùng chung như `Reporter`). Chỉ `project` (gốc ghép nối) nhập `media`, `assets`, `audio` để nối chúng vào. Mô-đun khác chỉ nhập qua gói gốc của mô-đun. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44, VK-50).
+Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp trừu tượng nên bộ cài đặt phải nhập mô-đun khai báo cổng của nó (`assets` nhập `niche` để cài `ImageSource` và nhập `comic` để cài `CharacterBundleSource`; `media` nhập `render`, `qa` và `audio` để cài `Encoder`, `MediaProbe`, `MediaMeter` và các cổng giọng), còn mô-đun khai báo không bao giờ nhập bộ cài đặt. Ngoài các mũi tên vẽ, mọi mô-đun được nhập `core` (kiểu, lỗi, cổng dùng chung như `Reporter`). Chỉ `project` (gốc ghép nối) nhập `media`, `assets`, `audio` để nối chúng vào. Mô-đun khác chỉ nhập qua gói gốc của mô-đun. Test quét các câu `import` và fail khi vi phạm (VK-43, VK-44, VK-50).
 
 | Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
 | :--- | :--- | :--- | :--- | :--- |
 | `core` | Toán và vẽ, kiểu dùng chung, không biết gì về video | `Composition`, `Span`, `Rect`, `Registry`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn, cổng tài nguyên `MapSource` | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
 | `scene` | Mô hình dòng thời gian | `Scene`, `Layer` (giao diện), `FnLayer`, `SequentialScene` (chuỗi cảnh, `Join`), `Transition` (giao diện), `DissolveLayer`, `Scheduler`, `SceneError` | `core` | `SEGMENTS`, `crossfade`, `orient` |
 | `fx` | Hiệu ứng và chuyển cảnh | `micro-push` đến `editorial-title` (`crossfade` ở `scene`), thẻ nguồn `source-tag`, định vị `dateline` (VK-70), thẻ kết hồ sơ `end-card` (VK-73), chú thích hiện vật `object-caption` (VK-74), mini map `mini-map` (VK-75); thước thời gian `RulerTimeline` mở rộng `timeline` (VK-71); tấm bản đồ nhãn bảo tàng `MapPlate` mở rộng `map-journey` (VK-72; nhiều tuyến, vùng sáng, cú hạ, kính chiến thuật, EPIC-018H), tông ảnh hải đồ `ChartTone`; vẽ thẻ qua `CardPainter` (`PanelCardPainter`, `LabelCardPainter`, VK-69), thẻ chữ có độ mờ và nhấn cụm chữ (VK-80); chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
-| `assets` | Nạp và quản tài nguyên | font đa vai trò (`RoleFontSource`, VK-18, VK-68), ảnh (màu nền, cỡ), dữ liệu bản đồ (`CachedNaturalEarthSource`, VK-72), sổ `VA-nn`, `SFX-nn`, `BGM-nn` | `core`, `niche` (cổng `ImageSource`) | `maps.py`, nạp ảnh, tìm `FONTS` |
+| `comic` | Hoạt họa truyện tranh động *Master-Frame-First* (`D-207`, `EPIC-040`) | Khung đa giác (`FullBleed`, `DiagonalSplit`, `InsetPanel`, `PanelBreaking`), tách lớp `MasterFrame` + bù nền (`LayerDecomposer`) & chuyển động `2.5D`, bong bóng thoại & `ComicSfxText`, neo `Manpu` theo đầu `U`, hiệu ứng chữ ký & cổng `CharacterBundleSource` (`VK-156..161`) | `scene`, `core` (`PURE`) | Mới cho `EPIC-040` |
+| `assets` | Nạp và quản tài nguyên | font đa vai trò (`RoleFontSource`, VK-18, VK-68), ảnh (màu nền, cỡ), dữ liệu bản đồ (`CachedNaturalEarthSource`, VK-72), sổ `VA-nn`, `SFX-nn`, `BGM-nn`, bộ đọc `Character Bundle` (`FileCharacterBundleSource`, `VK-160`) | `core`, `niche` (`ImageSource`), `comic` (`CharacterBundleSource`) | `maps.py`, nạp ảnh, tìm `FONTS` |
 | `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, mức nhạc nền, SRT, phụ đề từ giọng và gióng câu (khai báo cổng cho `media` cài) | `core` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
 | `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng; cài các cổng của `render`, `qa` và `audio` | `core`, `render`, `qa`, `audio` | các lệnh `subprocess` rải rác |
 | `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa (cổng `Encoder`), dựng song song theo dãy khung liên tiếp, mức nháp và cuối, (sau) bộ nhớ đệm | `core`, `scene` | `encode`, `run`, `Clip`, `jobs` |

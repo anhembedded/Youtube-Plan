@@ -1,0 +1,169 @@
+# vidkit — Thiết kế mô-đun `comic` (`VK-156..161`)
+
+**Trạng thái:** `v0.1` nháp thiết kế (chờ rà soát độc lập tại `EPIC-040B` và duyệt `DATA_ALLOWLIST` theo `D-072`). **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** [vidkit-code-rules](../../../../.agents/rules/vidkit-code-rules.md). **Hợp đồng chung:** [CONTRACTS](../CONTRACTS.md). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
+
+## At a glance
+- **Việc của mô-đun:** Cung cấp các lớp thuần không I/O cho hoạt họa truyện tranh theo kiến trúc **Master-Frame-First & Layer Decomposition** ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md)): cắt ô đa giác & vượt viền khung trên `MasterFrame` (`panels`), tách lớp chuyển động `2.5D` + bù nền (`layers`), bong bóng thoại bật đồng bộ & chữ `SFX` (`speech`), ký hiệu *manpu* neo theo đơn vị đầu `U` & hiệu ứng chữ ký (`fx`), cùng hợp đồng đọc `Character Bundle` không chứa hằng số kênh (`D-076`).
+- **Không làm:** Đọc đĩa hay sinh ảnh (`assets` cài `FileCharacterBundleSource`), dịch khóa ý định cấp cao (`intent`), kiểm lỗi tĩnh (`qa` chạy `SplitAttentionRule`), lắp ghép CLI (`project`), hay lưu tên/màu/chiều cao riêng của `AMN-15`.
+- **Phụ thuộc:** Chỉ nhập `core` và `scene` (thuộc tập thuần `PURE` của `SAD` §4). Cổng `CharacterBundleSource` do `assets` cài đặt; `intent`, `qa` và `project` nhập `comic` qua gói gốc `vidkit.comic`.
+- **Yêu cầu phục vụ:** `VK-156`, `VK-157`, `VK-158`, `VK-159`, `VK-160`, `VK-161` (tạm gắn mức `S` ở pha thiết kế, nâng lên `B` theo từng task cài đặt `EPIC-040C..E`).
+- **Xong khi:** Đủ bài kiểm `4` tầng (`unit, module, integration, regression`), `test_dependencies.py`, `test_classes.py`, `test_traceability.py`, `test_ai_first_capabilities.py` chạy xanh và dựng thành công cảnh mẫu `Spike S-2`.
+- **Chờ:** Rà soát độc lập ở `EPIC-040B` và Owner duyệt danh sách `DATA_ALLOWLIST` (`12` lớp) trước khi mở `EPIC-040C`.
+- **Tiếp theo:** [EPIC-040B](../../../../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/incomplete/EPIC-040B_review-comic-module-design.md).
+
+---
+
+## 1. Trách nhiệm và ranh giới
+Mô-đun `vidkit.comic` chịu trách nhiệm duy nhất về **ngữ pháp thị giác truyện tranh động trên nền `MasterFrame`**:
+1. **Sở hữu:** Hình học khung truyện đa giác (`FullBleed`, `DiagonalSplit`, `InsetPanel`, `PanelBreaking`), thuật toán tách lớp từ `MasterFrame` kèm bù nền (`LayerDecomposer`) và chuyển động `2.5D`, dựng/bật bong bóng thoại & `ComicSfxText`, neo `Manpu` theo đơn vị đầu `U`, hiệu ứng chữ ký (`SpeedLines`, `ImpactFrame`, `ColorShift`, `DeadpanHold`), cùng hợp đồng dữ liệu `CharacterBundle` và siêu dữ liệu kiểm tĩnh.
+2. **Từ chối:**
+   - Không đọc/ghi JSON hay PNG từ ổ đĩa (`assets` đảm nhận qua `FileCharacterBundleSource`).
+   - Không chạy vòng kiểm lỗi `LintRule` (`qa` đọc siêu dữ liệu lớp do `comic` phát ra để kiểm `LINT-COMIC-SPLIT-ATTENTION`).
+   - Không chứa hằng số kích thước, bảng màu hoặc tên nhân vật của bất kỳ ngách nào (`D-076`).
+   - Không nhập `fx` để tránh lệ thuộc vòng/thừa giữa hai mô-đun anh em cùng tầng `scene`.
+
+---
+
+## 2. Hợp đồng công khai
+
+### 2.1 Kiểu dữ liệu bất biến (`models/`, `@dataclass(frozen=True)` + đề xuất `DATA_ALLOWLIST` `VK-49`)
+Tất cả kiểu giá trị đều đóng băng, chỉ giữ dữ liệu nguyên thủy/tuple tường minh (không lambda/closure, lưu đường dẫn tệp thay vì thư mục mờ để tương thích `ReflectiveFingerprinter` `VK-145`) và tuân thủ đơn vị trong `KeySpec.unit` (`VK-150`):
+
+| Tên (`comic.<Class>`) | Trường chính | Bất biến | Đơn vị | Yêu cầu |
+| :--- | :--- | :--- | :--- | :--- |
+| `PolygonPoint` | `x: float`, `y: float` | Nằm trong vùng hợp lệ `[-0.25, 1.25]` cho phép trượt vào ngoài khung | Tỉ lệ khung `ratio` | `VK-156` |
+| `PanelSpec` | `kind`, `polygon: tuple[PolygonPoint, ...]`, `border_width_ratio: float`, `border_colour: Colour`, `gutter_colour: Colour`, `enter_offset: tuple[float, float]`, `enter_seconds: float` | `len(polygon) >= 3`; `border_width_ratio >= 0`; `enter_seconds >= 0` | `ratio`, `second` | `VK-156` |
+| `LayerRegion` | `name: str`, `mask_path: str \| None`, `polygon: tuple[PolygonPoint, ...] \| None`, `z_order: int`, `depth: float`, `motion_kind`, `amplitude_ratio: float`, `period_seconds: float`, `inpaint_radius_ratio: float` | Ít nhất một trong `mask_path` hoặc `polygon` khác `None`; `period_seconds > 0` khi `motion_kind` chuyển động | `ratio`, `second` | `VK-157` |
+| `MasterFrameSpec` | `image_path: str`, `regions: tuple[LayerRegion, ...]`, `push_zoom: tuple[float, float]`, `tilt_deg: float`, `shake_px_ratio: float` | `image_path` khác rỗng; `push_zoom[0] > 0`, `push_zoom[1] > 0` | `ratio`, `degree` | `VK-156..157` |
+| `SpeechBubbleSpec` | `style` (`normal`, `spiky_shout`, `dashed_whisper`, `cloud_thought`, `hesitation`, `deadpan_minimal`, `extracted_overlay`), `text: str`, `box_ratio: tuple[float, float, float, float]`, `tail_tip_ratio`, `target_phrase: str \| None`, `overlay_image_path: str \| None`, `pop_seconds: float` | Khi `style == "extracted_overlay"`, bắt buộc có `overlay_image_path`; ngược lại `text` khác rỗng; `box_ratio` có `x1 > x0, y1 > y0` | `ratio`, `second` | `VK-158` |
+| `SfxTextSpec` | `text: str`, `anchor_ratio: tuple[float, float]`, `tilt_deg: float`, `scale: float`, `burst_style` | `text` khác rỗng; `scale > 0` | `ratio`, `degree` | `VK-158` |
+| `ManpuAnchorSpec` | `kind: str`, `asset_path: str \| None`, `head_center_ratio: tuple[float, float]`, `head_height_u_ratio: float`, `offset_u: tuple[float, float]`, `size_u: float`, `pulse_hz: float` | `head_height_u_ratio > 0`; `size_u > 0`; `pulse_hz >= 0` | `ratio`, `head_u`, `Hz` | `VK-159` |
+| `CharacterProfile` | `char_id: str`, `display_name: str`, `height_cm: float`, `heads_tall: float`, `footwear_cm: float`, `palette: tuple[tuple[str, Colour], ...]`, `voice_preset: str`, `ref_plate_paths: tuple[str, ...]` | `height_cm > 0`; `heads_tall > 0`; `footwear_cm >= 0` | `cm`, `head_count` | `VK-160` |
+| `SignatureFxPreset` | `name: str`, `kind`, `params: tuple[tuple[str, object], ...]` | `name` dạng kebab-case khác rỗng | Khóa thuần | `VK-159..160` |
+| `CharacterBundle` | `schema_version: str`, `profile: CharacterProfile`, `signature_fx: tuple[SignatureFxPreset, ...]`, `manpu_assets: tuple[tuple[str, str], ...]` | `schema_version` hợp lệ; đủ `profile`; mọi đường dẫn là file tường minh | Chuẩn JSON | `VK-160` |
+| `ComicMotionTag` | `role` (`comic_panel`, `comic_layer`, `comic_speech`, `comic_fx`, `deadpan_hold`), `disruptive: bool`, `target_phrase_span: Span \| None`, `min_silence_seconds: float` | `min_silence_seconds >= 0` | `second` | `VK-161` |
+| `ComicError` | Lớp con của `VidkitError` (`file`, `scene`, `second`, `fix`) | Mọi lỗi người dùng ném kèm hướng khắc phục | — | `VK-42` |
+
+> **Đề xuất phê duyệt `DATA_ALLOWLIST` (`VK-49`, `D-072`, trình Owner trước `EPIC-040C`):** gồm đúng `12` lớp trên (`11` frozen value classes + `ComicError`).
+
+### 2.2 Cổng trừu tượng do `comic` khai báo (`contracts/`, `abc.ABC` + `@abstractmethod` + ví dụ `>>>`)
+Tuân thủ `CONTRACTS.md §5.1` (tuyệt đối không dùng `typing.Protocol`, không tiền tố `I`, không hậu tố `Base`/`Abstract`):
+
+| Cổng | Kế thừa | Phương thức chính | Tiền & hậu điều kiện | Lỗi |
+| :--- | :--- | :--- | :--- | :--- |
+| `PanelFrameLayout` | `Layer` | `panel_polygon(t, size) -> tuple[tuple[float, float], ...]`, `bounds(t, ctx, size) -> Rect`, `draw(canvas, t, ctx)` | Vào ảnh hoặc chuỗi lớp con; ra bề mặt cắt đúng đa giác kèm viền/kênh alpha sạch | `ComicError` |
+| `LayerDecomposer` | `abc.ABC` | `decompose(base: Picture, spec: MasterFrameSpec, masks: dict[str, Picture]) -> tuple[Picture, tuple[Picture, ...]]` | Vào `MasterFrame` RGB/RGBA + mask; trả `(inpainted_bg_plate, fg_cutout_layers)`; tất định | `ComicError` |
+| `MasterFrameMotion` | `Layer` | `comic_tag() -> ComicMotionTag`, `bounds(t, ctx, size) -> Rect`, `draw(canvas, t, ctx)` | Điều khiển camera/parallax/thở/rung `2.5D` giữ alpha sạch | `ComicError` |
+| `ComicSpeechRenderer` | `Layer` | `comic_tag() -> ComicMotionTag`, `text_content() -> str`, `bounds(t, ctx, size) -> Rect`, `draw(canvas, t, ctx)` | Trả hộp bao thật cho `TextOverlapRule` & `SplitAttentionRule` | `ComicError` |
+| `ComicFxEffect` | `Layer` | `comic_tag() -> ComicMotionTag`, `bounds(t, ctx, size) -> Rect`, `draw(canvas, t, ctx)` | Đặt hiệu ứng `Manpu`, `SpeedLines`, `ImpactFrame`, `ColorShift`, `DeadpanHold` đúng vùng/nhịp | `ComicError` |
+| `CharacterBundleSource` | `abc.ABC` | `load(character_id: str) -> CharacterBundle`, `list_ids() -> tuple[str, ...]` | `comic` chỉ gọi cổng; `assets` cài `FileCharacterBundleSource`; test dùng giả trong bộ nhớ | `ComicError` |
+
+### 2.3 Nhóm lớp cài đặt (`impl/`)
+- `impl/panels/`: `PolygonPanelLayout`, `DiagonalSplitLayer`, `InsetPanelLayer`, `PanelBreakingLayer` (`VK-156`)
+- `impl/layers/`: `OpenCvLayerDecomposer` (mặc định khi có `cv2`, `D-116`), `PillowLayerDecomposer` (CPU fallback chuẩn Pillow `VK-157`), `MasterFrameMotionLayer`
+- `impl/speech/`: `VectorSpeechBubbleLayer`, `ExtractedBubbleOverlayLayer`, `ComicSfxTextLayer` (`VK-158`)
+- `impl/fx/`: `ManpuOverlayLayer`, `SpeedLinesLayer`, `ImpactFrameLayer`, `ColorShiftLayer`, `DeadpanHoldLayer` (`VK-159`)
+
+---
+
+## 3. Phụ thuộc & Chiều nhập (`SAD §4`)
+
+```mermaid
+flowchart TB
+  project["project (wiring root)"]
+  intent["intent"]
+  qa["qa"]
+  assets["assets (disk I/O)"]
+  comic["comic (PURE)"]
+  scene["scene (PURE)"]
+  core["core (PURE)"]
+  project --> intent
+  project --> qa
+  project --> assets
+  project --> comic
+  intent --> comic
+  qa --> comic
+  assets --> comic
+  comic --> scene
+  comic --> core
+  scene --> core
+```
+
+*(Lưu ý kiểm định sơ đồ: trình `mmdc` chưa chạy được trên máy Windows do chưa cài `Node.js`; bảng phụ thuộc tương đương bên dưới là bản chuẩn đối chiếu.)*
+
+| Mô-đun | Được phép nhập | Vai trò |
+| :--- | :--- | :--- |
+| `comic` (`PURE`) | `core`, `scene` | Lớp truyện tranh thuần không I/O, khai báo `CharacterBundleSource` |
+| `assets` | `core`, `niche`, `comic` | Cài đặt `FileCharacterBundleSource` đọc đĩa |
+| `intent` | `core`, `scene`, `fx`, `comic` | Dịch từ khóa ý định truyện tranh (`VK-98`) |
+| `qa` | `core`, `scene`, `comic` | Chạy `SplitAttentionRule` (`LINT-COMIC-SPLIT-ATTENTION`) |
+| `project` | Toàn bộ trừ `project` | Gốc ghép nối registry và `bundle_source` |
+
+- **Quy tắc nhập:** `comic` thêm vào tập `PURE` trong `tests/module/architecture/test_dependencies.py` (`ALLOWED["comic"] = {"core", "scene"}`).
+- **Cập nhật cạnh khác:** `assets -> {"core", "niche", "comic"}` (cài `FileCharacterBundleSource`), `intent -> {"core", "scene", "fx", "comic"}` (mở rộng `shots` truyện tranh & danh mục khóa `VK-98`), `qa -> {"core", "scene", "comic"}` (`SplitAttentionRule`), `project` nhập `comic` để nối registry/CLI.
+
+---
+
+## 4. Hành vi, Công thức Toán học & Quy chuẩn Tương thích
+
+### 4.1 Tách lớp `MasterFrame` & bù nền (`LayerDecomposer`, `VK-157`)
+1. Với mỗi `LayerRegion`, dựng mặt nạ `uint8` từ `mask_path` (nếu có) hoặc raster hóa `polygon` trên lưới kích thước `base`.
+2. Vùng nền lộ ra khi tiền cảnh dịch chuyển ±`amplitude_ratio` được bù trước bằng `cv2.inpaint(..., cv2.INPAINT_NS)` và làm mịn biên qua mặt nạ feather (khi không bật `cv2`, `PillowLayerDecomposer` lùi CPU bằng `ImageFilter.BoxBlur` lặp trên vùng mặt nạ theo `D-116`).
+3. Mọi chuyển động (`breath`, `bob`, `slide_in`, `parallax`) tính hoàn toàn từ `(t - span.start)` dưới dạng hàm tuần hoàn có kẹp theo tỉ lệ khung hình (`0..1`), bảo đảm khung tại `t` cố định luôn tất định (`VK-01`).
+
+### 4.2 Công thức Neo `Manpu` theo đơn vị đầu `U` (`ManpuOverlayLayer`, `VK-159`)
+- Cho tâm đầu chuẩn hóa `head_center_ratio = (hx, hy)` và chiều cao một đầu tính theo chiều cao khung hình `hu = head_height_u_ratio`:
+  - Độ dịch đứng: `dy = offset_u[1] * hu`
+  - Độ dịch ngang (hiệu chỉnh theo tỉ lệ khung `aspect = W / H`): `dx = offset_u[0] * hu / aspect`
+  - Tọa độ tâm `manpu` chuẩn hóa: `(hx + dx, hy + dy)`
+  - Chiều cao `manpu`: `size_u * hu * H` (pixel).
+- Khi cần quy chiếu tỷ lệ giải phẫu `BP-20` cho nhãn phụ trợ/kiểm tra từ `CharacterProfile`, đơn vị đầu gốc là `U_cm = height_cm / heads_tall` và tổng chiều cao mặc giày là `height_cm + footwear_cm`.
+
+### 4.3 Luật `LINT-COMIC-SPLIT-ATTENTION` (`qa`, `VK-161`, bảo vệ `A38`, `R-44`, `CH-6`)
+- `SplitAttentionRule` duyệt phẳng toàn bộ lớp của `Scene` (bao gồm lớp con trong `GroupLayer` theo hồi quy `D-200`).
+- **Lỗi (`severity="error"`):** Nếu có lớp mang `role == "comic_fx"` với `disruptive == True` (`SpeedLines`, `ImpactFrame`, `ColorShift`, `ComicSfxText`) mà `layer.span` giao với khoảng `target_phrase_span` của bất kỳ `ComicSpeechRenderer` nào trong cùng cảnh (`s0 < s1`), phát `Finding` kèm `scene`, `second = overlap_start` và `fix` đề nghị dời hiệu ứng ra ngoài khoảng thoại tối thiểu `0.3s`.
+- **Cảnh báo (`severity="warning"`):** Nếu có lớp mang `role == "deadpan_hold"` có `min_silence_seconds > 0` mà trước `speech_span.start` không đủ khoảng nghỉ trống giữa kết thúc lớp thoại trước và bắt đầu lớp thoại sau, báo `Finding` nhắc kiểm soát khoảng lặng trên timeline (`CH-6`).
+
+### 4.4 Tương thích `EPIC-039` (`VK-145` & `VK-150`)
+- **Dấu vân tay cảnh (`VK-145`):** Không lớp nào trong `comic` lưu `lambda`, closure hay hàm cục bộ trên thuộc tính; `MasterFrameSpec` và `CharacterBundle` chỉ giữ chuỗi đường dẫn tệp (`image_path`, `mask_path`, `overlay_image_path`, `ref_plate_paths`) để `ReflectiveFingerprinter` băm chính xác cỡ tệp & mtime.
+- **Đơn vị chuẩn (`VK-150`):** Toàn bộ trường tọa độ/kích thước mới trong `scene_keys` (`VK-98`) dùng `KeySpec.unit = "ratio"`, trường neo đầu dùng `KeySpec.unit = "head_u"`, thời lượng dùng `KeySpec.unit = "second"`.
+
+---
+
+## 5. Giản đồ `Character Bundle` (`Docs/Niches/<niche>/Channel/characters/<id>/`)
+Mỗi thư mục nhân vật gồm đúng `3` tệp JSON tường minh + `1` thư mục ảnh tham chiếu:
+1. `profile.json`: `schema_version`, `char_id`, `display_name`, `height_cm`, `heads_tall`, `footwear_cm`, `palette` (đối tượng `{tên_màu: [R, G, B]}`), `ref_plates` (mảng đường dẫn tương đối tới `ref_plates/*.png|jpg`).
+2. `voice.json`: `provider` (vd `"elevenlabs"`), `voice_preset`, `acting_style`, `notes`.
+3. `signature_fx.json`: danh sách preset hiệu ứng chữ ký mặc định (`name`, `kind`, `params`).
+4. `ref_plates/`: ảnh tờ nhân vật / khung chuẩn giữ nhận diện khi sinh `MasterFrame` (mỗi tệp `< 50 MiB`, `D-028`).
+
+---
+
+## 6. Lỗi (`ComicError`, `VK-42`)
+Mọi lỗi đầu vào ở `comic` hoặc `FileCharacterBundleSource` ném `ComicError` (kế thừa `VidkitError`), bắt buộc có: `message` mô tả sai phạm cụ thể + `file` + `scene` + `second` (nếu có) + `fix` chỉ dẫn cách sửa một dòng rõ ràng. Không ném `ValueError` thô cho lỗi cấu hình hay đường dẫn người dùng.
+
+---
+
+## 7. Kế hoạch Test `4` Tầng & Kiểm năng lực AI-First
+| Tầng | Ca kiểm (`test_vk156..161_*`) | Giả lập cần | Yêu cầu |
+| :--- | :--- | :--- | :--- |
+| **Unit** | `test_vk156_panel_geometry`, `test_vk157_layer_decomposer_math`, `test_vk158_speech_bubble_bounds`, `test_vk159_manpu_head_u_anchor`, `test_vk160_bundle_schema_validation`, `test_vk161_split_attention_rule_unit` | Ảnh `Picture` tổng hợp nhỏ trong bộ nhớ, `InMemoryCharacterBundleSource` | `VK-156..161` |
+| **Module** | Hợp đồng `LayerContract` cho mọi lớp mới, `test_dependencies.py` (`PURE`, cạnh `SAD §4`), `test_classes.py` (`DATA_ALLOWLIST`), `test_traceability.py`, `test_ai_first_capabilities.py` (kiểm hợp đồng `PanelFrameLayout`, `LayerDecomposer`, `CharacterBundleSource` + `FX_KEYS` + `SplitAttentionRule.code == "LINT-COMIC-SPLIT-ATTENTION"`) | `FakeLayer`/ảnh mẫu | `VK-43..50`, `VK-113`, `VK-156..161` |
+| **Integration** | `test_vk160_comic_scene_make_and_describe` (`video-make` / `video-frame --info --json` trên cảnh thử `2s` dùng `MasterFrame` + tách lớp + bong bóng thoại + `gemma`/`cap` bundle + kiểm lỗi `LINT-COMIC-SPLIT-ATTENTION`) | Thư mục dự án tạm với ảnh PNG & bundle mẫu | `VK-156..161`, `D-191`, `D-196` |
+| **Regression** | `test_regression_comic_master_frame_preserves_alpha_and_fingerprint` (xác nhận tách lớp giữ nguyên alpha sạch + tương thích `ReflectiveFingerprinter` `VK-145`) | Golden / băm cảnh | `VK-145`, `VK-157` |
+
+---
+
+## 8. Phủ Yêu cầu (`SPEC.md`)
+- `VK-156`: Bố cục khung truyện đa giác (`FullBleed`, `DiagonalSplit`, `InsetPanel`, `PanelBreaking`) trên `MasterFrame`.
+- `VK-157`: Tách lớp `LayerDecomposer` (mặt nạ/đa giác + bù nền OpenCV có CPU fallback Pillow) & chuyển động `2.5D` nhẹ (`breath`, `bob`, `slide_in`, `parallax`).
+- `VK-158`: Bong bóng thoại bật đồng bộ (`VectorSpeechBubbleLayer` `6` kiểu + `ExtractedBubbleOverlayLayer`) và chữ tượng thanh `ComicSfxTextLayer`.
+- `VK-159`: Neo ký hiệu cảm xúc `ManpuOverlayLayer` theo đơn vị đầu `U` và hiệu ứng chữ ký (`SpeedLines`, `ImpactFrame`, `ColorShift`, `DeadpanHold`).
+- `VK-160`: Cổng `CharacterBundleSource` (`comic`), bộ nạp đĩa `FileCharacterBundleSource` (`assets`), mở rộng `intent`/`VK-98` & nối dây `project`.
+- `VK-161`: Luật kiểm tự động `SplitAttentionRule` (`LINT-COMIC-SPLIT-ATTENTION`) ở `qa` bảo vệ *Tách nhịp Nghe – Nhìn* (`A38`, `R-44`) và khoảng lặng *deadpan* (`CH-6`).
+
+---
+
+## 9. Điều còn mở & Nhật ký rà soát độc lập (`EPIC-040B`)
+- **Cần Owner duyệt trước `EPIC-040C`:** Danh sách `12` lớp mới thêm vào `DATA_ALLOWLIST` (`test_classes.py`, `D-072`) nêu ở §2.1.
+- **Nhật ký rà soát (`EPIC-040B`):** *(Chờ thực thi ở bước tiếp theo)*.

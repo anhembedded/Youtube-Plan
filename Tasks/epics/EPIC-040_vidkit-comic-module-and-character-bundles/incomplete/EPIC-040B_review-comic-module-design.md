@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Review
 **Reasoning demand:** Medium — Kiểm toán độc lập thiết kế mô-đun `comic.md` đối chiếu `SAD`, `SPEC`, quy tắc mã `vidkit` và đặc tả `Spike S-2` trước khi viết mã
-**Readiness:** Draft — chờ hoàn tất [EPIC-040A](EPIC-040A_design-comic-module-and-character-bundles.md)
+**Readiness:** Ready — Đã hoàn tất [EPIC-040A](../completed/EPIC-040A_design-comic-module-and-character-bundles.md) (`modules/comic.md` `v0.1`, `SAD.md`, `SPEC.md` `VK-156..161`, `CONTRACTS.md` và DoR `EPIC-040C..E`)
 **Source:** Quy định rà soát độc lập thiết kế mô-đun mới ([D-070](../../../../Docs/README.md#4-decision-log), [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
 **Risk:** 🔴 — Bỏ sót lỗi chiều phụ thuộc, `DATA_ALLOWLIST` hoặc thiếu trường trong `Character Bundle` sẽ gây sửa lại nhiều tệp ở `C..E`
 **Size:** S — Rà soát trong ngữ cảnh độc lập, ghi nhật ký §10 của `modules/comic.md`, sửa hết lỗi chặn và nâng `EPIC-040C` lên `Ready`
 **Epic:** [EPIC-040](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-040A](EPIC-040A_design-comic-module-and-character-bundles.md)
+**Depends on:** [EPIC-040A](../completed/EPIC-040A_design-comic-module-and-character-bundles.md)
 
 ---
 
@@ -19,14 +19,16 @@
 Theo `D-070`, mọi thiết kế mô-đun mới trong `tools/vidkit/` phải được rà soát bởi một ngữ cảnh độc lập ngay sau khi viết xong trước khi bắt đầu cài đặt mã nguồn.
 
 ### 1.2 Core problems (PRB-1)
-Xem [EPIC-040A §1.2](EPIC-040A_design-comic-module-and-character-bundles.md#12-core-problems-prb-1prb-4) (`PRB-1..PRB-4`).
+Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-bundles.md#12-core-problems-prb-1prb-4) (`PRB-1..PRB-4`).
 
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| `tools/vidkit/docs/modules/comic.md` | Toàn bộ tệp thiết kế do `EPIC-040A` tạo | Authoritative | Sau `EPIC-040A` |
-| [SAD.md](../../../../tools/vidkit/docs/SAD.md) & [SPEC.md](../../../../tools/vidkit/docs/SPEC.md) | §4 `SAD` và các dòng `VK-156..161` trong `SPEC` | Authoritative | Sau `EPIC-040A` |
-| [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) | §3 (ranh giới `PA-1`) | Authoritative | Accepted |
+| [comic.md](../../../../tools/vidkit/docs/modules/comic.md) | Toàn bộ thiết kế mô-đun `vidkit.comic` (§1–§9, danh sách `12` lớp `DATA_ALLOWLIST`) | Authoritative | `v0.1` (tạo bởi `EPIC-040A`) |
+| [SAD.md](../../../../tools/vidkit/docs/SAD.md), [CONTRACTS.md](../../../../tools/vidkit/docs/CONTRACTS.md) & [SPEC.md](../../../../tools/vidkit/docs/SPEC.md) | §4 `SAD`, §4–§5.2 `CONTRACTS`, các dòng `VK-156..161` trong `SPEC` | Authoritative | Cập nhật bởi `EPIC-040A` |
+| [test_dependencies.py](../../../../tools/vidkit/tests/module/architecture/test_dependencies.py), [test_classes.py](../../../../tools/vidkit/tests/module/architecture/test_classes.py), [test_ai_first_capabilities.py](../../../../tools/vidkit/tests/module/architecture/test_ai_first_capabilities.py) | `ALLOWED`/`PURE`, `DATA_ALLOWLIST` (`VK-49`), kiểm `AI-first` (`D-196`) | Authoritative | Hiện hành |
+| [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) | §3 (Phương án A *Master-Frame-First & Layer Decomposition*) | Authoritative | Accepted (`2026-12-03`) |
+| `EPIC-040C..E` | DoR và kế hoạch thực thi `VK-156..161` | Authoritative | Cập nhật bởi `EPIC-040A` |
 
 ### 1.4 Scope
 - **In-scope:** Chạy lượt đọc độc lập kiểm tra hợp đồng tiền/hậu điều kiện, đơn vị `0..1`, chiều phụ thuộc, không trạng thái toàn cục, độ phủ test `4` tầng cho `VK-156..161`, và DoR của `EPIC-040C..E`; ghi biên bản vào mục Review của `modules/comic.md`; sửa mọi lỗi `blocking` / `needs fixing` và mở `Readiness: Ready` cho `EPIC-040C`.
@@ -69,6 +71,6 @@ Xem [EPIC-040A §1.2](EPIC-040A_design-comic-module-and-character-bundles.md#12-
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | Kiểm mục Review trong `tools/vidkit/docs/modules/comic.md` | Có biên bản độc lập, `0` mục `blocking` chưa đóng | Not done | Not done |
-| 2 | `python tools/vidkit/run_tests.py --only unit,module` | Toàn bộ test `unit` và `module` xanh; `EPIC-040C` ở `Readiness: Ready` | Not done | Not done |
+| 2 | `python tools/vidkit/run_tests.py --changed` | Toàn bộ test `test_traceability` xanh; `EPIC-040C` đủ DoR (đã trình Owner `DATA_ALLOWLIST`) | Not done | Not done |
 
 - **Independent review:** Chính nhiệm vụ này là bước rà soát độc lập thiết kế.

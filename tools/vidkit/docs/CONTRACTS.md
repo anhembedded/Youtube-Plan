@@ -93,6 +93,7 @@ VidkitError                    core    gốc; message, file, scene, second, fix
 └── QaError                    qa      gốc lỗi của qa
     ├── LintFailed             qa      lint có lỗi, dừng trước khi dựng
     └── CheckFailed            qa      tệp dựng ra không khớp khung
+ComicError                     comic   lỗi đầu vào/mặt nạ/bundle của comic (hợp đồng đích EPIC-040C)
 ```
 
 Quy tắc:
@@ -139,6 +140,7 @@ Quy tắc:
 | `Registry` (đã cài) | `core` | `register`, `get`, `names` | `DictRegistry` | VK-14 |
 | `Easing`, `Interpolator` (đã cài) | `core` | `value`; `blend` | `SmoothStep`, `LinearEasing`, `SpringEasing`; `LinearInterpolator` | VK-09 |
 | `CropPlanner`, `CropPath`, `Camera`, `CameraFactory`, `ImageSampler` (đã cài) | `core` | `plan`, `whole_image`; `crop_at`; `crop_at`, `transform_at`; `build`; `sample` | `FocusCropPlanner`, `FixedPointCropPath`, `ImageCamera`, `PlannedCameraFactory`, `PaddedLanczosSampler` | VK-06, VK-07 |
+| `PanelFrameLayout`, `LayerDecomposer`, `CharacterBundleSource` (hợp đồng đích `EPIC-040C..E`) | `comic` | `panel_polygon`/`draw`; `decompose`; `load`, `list_ids` | `PolygonPanelLayout`; `OpenCvLayerDecomposer`/`PillowLayerDecomposer`; `assets.FileCharacterBundleSource`, `InMemoryCharacterBundleSource` | VK-156..160 |
 
 ### 5.3. Hợp đồng từng cổng
 Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện là điều bên cài đặt bảo đảm. Đơn vị: điểm ảnh, giây, trừ khi nói khác. **Lỗi ở mức cổng** là một lớp con của `VidkitError` nêu tệp (mô-đun khai báo cổng không nhập được lỗi của bộ cài đặt); lớp lỗi cụ thể của từng bộ cài đặt ghi ở bảng sau và bộ test hợp đồng chỉ kiểm "lớp con của `VidkitError` có nêu tệp".

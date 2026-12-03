@@ -3,7 +3,7 @@
 **Scope:** [EPIC-040](../../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md), `tools/vidkit/`, [AMN-15](../Niches/AMN-15_English-Learning-System/Niche.md), [EPIC-038](../../Tasks/epics/EPIC-038_derisk-english-learning-system/README.md) (`EPIC-038E`)
 **Date:** 2026-12-03
 **Status:** Accepted
-**Decided by:** The owner: *"ok, tao epic đi ní"* ("OK, create the epic", chat 2026-12-03, [SRC-550](../README.md#7-source-register), phê duyệt đề xuất **`PA-1`** sau câu hỏi kiến trúc tại [SRC-549](../README.md#7-source-register)).
+**Decided by:** The owner: *"ok, tao epic đi ní"* (`PA-1`, chat 2026-12-03, [SRC-550](../README.md#7-source-register)) $\rightarrow$ cập nhật sang **Phương án A (`Master-Frame-First + Layer Decomposition`)**: *"Đây mới đúng là thứ chúng ta cần. các master frame, sau đó tách layer hình để tạo animation nhẹ, chứ ko có dùng từ asset riêng lẽ, nó sẽ ko ăn nhập vs nhau"* $\rightarrow$ *"Phương án A"* ([SRC-551](../README.md#7-source-register)).
 **Supersedes / updates:** Chốt hướng thực thi kỹ thuật cho [Spike `S-2`](../Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) và `EPIC-038E` (thay vì phụ thuộc `Remotion VK-91` trên máy chưa cài `Node.js`, xây dựng lát cắt mỏng của mô-đun `vidkit.comic` thuần Python); giữ nguyên quy tắc không hằng số kênh trong mã lõi của [D-076](../README.md).
 **Answers:** Câu hỏi kiến trúc của owner tại `Docs/README.md §1a` (`2026-12-03`, `PA-1` vs `PA-2` vs `PA-3`).
 
@@ -29,15 +29,15 @@ Kiểm tra thực địa kho mã `tools/vidkit/` và môi trường máy Windows
 | **`PA-3`.** Không tạo mô-đun Python `vidkit.comic`, chỉ viết trong `Remotion VK-91` | Tận dụng CSS/SVG trình duyệt | Buộc cài `Node.js`/Chromium cục bộ, tốc độ `222 ms/khung` chậm hơn khi dựng tập dài, không tích hợp trực tiếp đồ thị `Layer` Python | [D-175](D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md) |
 
 ## 3. Decision
-🟢 Phê duyệt **`PA-1`** và mở **[EPIC-040](../../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md)**:
+🟢 Phê duyệt **`PA-1` (nâng cấp sang Phương án A — Master-Frame-First & Layer Decomposition)** và mở **[EPIC-040](../../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md)**:
 1. **Kiến trúc Mô-đun `vidkit.comic` (`tools/vidkit/vidkit/comic/`):**
    - Tuân thủ đầy đủ cấu trúc `contracts/`, `models/`, `impl/` (`≤ 400` dòng/tệp, `≤ 40` dòng/hàm, không thêm thư viện bên thứ ba mới ngoài `Pillow` mặc định và `OpenCV` tùy chọn có đường lùi CPU theo [D-116](D-116_vidkit-hardware-and-library-acceleration-with-cpu-fallback.md)).
-   - Trong `impl/`, phân nhóm theo **cơ chế thị giác truyện tranh**: `panels` (chia ô đa giác, *Inset*, *Panel Breaking*, quy đổi chiều cao `cm` trên mặt đất chung), `actor` (ghép tư thế + biểu cảm + neo ký hiệu cảm xúc *manpu* theo đơn vị đầu `U`), `speech` (bong bóng thoại động & chữ tượng thanh `SFX`), và `fx` (kho hiệu ứng chữ ký gọi theo tên).
-   - Bổ sung quy tắc kiểm tự động ở `qa` (*Split-Attention Guard*) cảnh báo khi hiệu ứng chấn động/chữ `SFX` nổ đè lên khoảng thời gian phát câu thoại mục tiêu (`A38`, `R-44`).
+   - Trong `impl/`, phân nhóm theo **cơ chế thị giác Master-Frame-First**: `panels` (cắt ô đa giác, *Diagonal Split*, *Inset Panel*, *Panel Breaking*, di chuyển camera nhẹ trên `MasterFrame`), `layers` (tách lớp tiền cảnh/ô phụ/bong bóng từ chính `MasterFrame` kèm mặt nạ & bù nền mờ, tạo chuyển động `2.5D` nhẹ đồng bộ thay vì ghép sprite nhân vật rời trên nền trống), `speech` (bong bóng thoại pop-in đồng bộ với track thoại thật + chữ tượng thanh `SFX`), và `fx` (*Manpu* gắn theo tọa độ đầu `U`, *Speed Lines*, *Impact Frame*, *Color Shift*, hiệu ứng chữ ký gọi theo tên).
+   - Bổ sung quy tắc kiểm tự động ở `qa` (*Split-Attention Guard*) cảnh báo khi hiệu ứng chấn động/chữ `SFX` nổ đè lên khoảng thời gian phát câu thoại mục tiêu (`A38`, `R-44`) hoặc thiếu khoảng lặng *deadpan* (`CH-6`).
 2. **Kiến trúc Gói Nhân vật Độc lập (`Docs/Niches/<niche>/Channel/characters/<id>/`):**
-   - Mỗi nhân vật sở hữu `1` thư mục dữ liệu và cấu hình riêng (`profile.json` nối từ `AMN15_Character_Canon_v1.json`, `signature_fx.json`, `voice.json`, `poses/`, `expressions/`), cho phép chỉnh sửa từng nhân vật độc lập và ghi đè hiệu ứng linh hoạt theo từng cảnh.
+   - Mỗi nhân vật sở hữu `1` thư mục dữ liệu và preset riêng (`profile.json` nối từ `AMN15_Character_Canon_v1.json`, `signature_fx.json`, `voice.json`, `ref_plates/` làm ảnh tham chiếu giữ nhận diện khi sinh `MasterFrame`), cho phép chuẩn hóa prompt và ghi đè hiệu ứng linh hoạt theo từng cảnh mà không ép ghép sprite nhân vật rời. Cổng đọc `CharacterBundleSource` đặt ở `comic`, bộ đọc đĩa `FileCharacterBundleSource` đặt ở `assets/`, nối dây tại `project`.
 3. **Lộ trình `2` đợt gắn chặt với cổng kiểm chứng `Spike S-2` (`EPIC-038`):**
-   - **Đợt 1 (`EPIC-040A..F`):** Thiết kế, rà độc lập, cài đặt tập con tối thiểu (`Minimum Viable CVLS`) cùng `2` gói `characters/gemma/` và `characters/cap/` để phục vụ trực tiếp việc dựng video `15–20s` ở `EPIC-038E`.
+   - **Đợt 1 (`EPIC-040A..F`):** Thiết kế, rà độc lập, cài đặt tập con tối thiểu (`Minimum Viable CVLS` trên `4` Master Frames `S-2`) cùng `2` gói `characters/gemma/` và `characters/cap/` để phục vụ trực tiếp việc dựng video `15–20s` ở `EPIC-038E`.
    - **Đợt 2 (`EPIC-040G`, giữ `Draft`):** Chỉ mở rộng nốt `4` gói nhân vật (`rio, leo, archer, libby`) và các mẫu hiệu ứng nâng cao sau khi owner xem bản dựng `S-2` và xác nhận số giờ `KPI-7` khả thi trong trần `C3`.
 
 ## 4. Post-decision re-evaluation (`Clarify`, `Approach §7`, `Assumptions`)

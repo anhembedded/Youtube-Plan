@@ -15,6 +15,7 @@ Mỗi mô-đun một tệp, theo mẫu `.agents/templates/module-design.md`: h�
 | `core` | [core.md](core.md) | v0.4, hai lượt rà soát; đã cài đặt (EPIC-009N) | EPIC-009B, EPIC-009N |
 | `scene` | [scene.md](scene.md) | v0.4, một lượt rà soát; đã cài đặt | EPIC-009C, EPIC-009O |
 | `fx` | [fx.md](fx.md); danh mục hiệu ứng: [fx/README.md](../fx/README.md) | v0.2, một lượt rà soát; 15 hiệu ứng trong danh mục (14 trong `fx`, `Crossfade` ở `scene`), clip mẫu, ảnh vàng | EPIC-009P |
+| `comic` | [comic.md](comic.md) | v0.1 nháp thiết kế (`D-207`, Master-Frame-First & Layer Decomposition, `VK-156..161`), chờ rà soát `EPIC-040B` | EPIC-040A |
 | `assets` | [assets.md](assets.md) | v0.1, chưa rà soát độc lập; font, ảnh, sổ tài sản | EPIC-009Q |
 | `audio` | [audio.md](audio.md) | v0.2, một lượt rà soát; đọc và ghi SRT, gióng, phụ đề từ giọng, cắt nối giọng, nhạc nền | EPIC-009S |
 | `media` | [media.md](media.md) | v0.1, chưa rà soát độc lập; hồ sơ chất lượng và bộ dựng lệnh đã cài | EPIC-009O |

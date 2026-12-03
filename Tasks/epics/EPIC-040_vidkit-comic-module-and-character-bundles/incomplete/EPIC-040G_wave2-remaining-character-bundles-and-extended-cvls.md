@@ -29,14 +29,14 @@ Mở rộng đủ dàn `6` nhân vật chính mà không phải sửa đổi mã
 | [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) | Kết quả nghiệm thu của owner | Authoritative | Sau `EPIC-038E` |
 
 ### 1.4 Scope
-- **In-scope:** Tạo `4` thư mục `Channel/characters/rio/`, `leo/`, `archer/`, `libby/` (xử lý sạch chi tiết trang phục/giày của `Leo` theo `C1`); bổ sung các preset hiệu ứng chữ ký còn lại trong `impl/fx/` nếu tập tiếp theo cần dùng; kiểm thử nạp đủ `6/6` nhân vật đứng chung mặt đất theo `BP-20`.
+- **In-scope:** Tạo `4` thư mục `Channel/characters/rio/`, `leo/`, `archer/`, `libby/` (`profile.json`, `voice.json`, `signature_fx.json`, `ref_plates/` khớp `C1`); bổ sung các preset hiệu ứng chữ ký còn lại nếu tập tiếp theo cần dùng; kiểm thử nạp đủ `6/6` gói nhân vật qua `FileCharacterBundleSource`.
 - **Out-of-scope:** Mở chuỗi sản xuất `12–16` video khi chưa qua cổng Pilot 01 (`EPIC-038C`).
-- **Invariants to preserve:** Thêm `4` nhân vật mới ở tầng dữ liệu không được sửa đổi logic của `ComicActor` hay `GroundLineScaler`; tuân thủ `C1` và `R-47` (`7.25–7.75` đầu, không *chibi*).
+- **Invariants to preserve:** Thêm `4` nhân vật mới ở tầng dữ liệu không được sửa đổi mã lõi của `vidkit.comic`; tuân thủ `C1` và `R-47` (`7.25–7.75` đầu, không *chibi*).
 
 ## 2. Evaluation criteria (CR-1)
 | ID | Criterion | Target & Measurement | Addresses |
 | :--- | :--- | :--- | :--- |
-| CR-1 | Đủ `6/6` gói nhân vật khớp `BP-20` | Bài kiểm nạp cả `6` gói nhân vật lên mặt đất chung cho thứ tự chiều cao chính xác `160 < 164 < 170 < 179 < 182 < 187 cm` | `BP-20`, `D-207` |
+| CR-1 | Đủ `6/6` gói nhân vật khớp `BP-20` & `CH-6` | Bài kiểm nạp cả `6` gói nhân vật hợp lệ theo giản đồ (`ref_plates/` tồn tại, `height_cm` khớp `160..187 cm`) mà `0` sửa mã Python | `BP-20`, `D-207`, `D-076` |
 
 ## 3. Acceptance criteria
 - [ ] 1. Đủ `6/6` thư mục `Character Bundle` (`gemma, cap, rio, leo, archer, libby`) hợp lệ theo giản đồ, khớp `AMN15_Character_Canon_v1.json` và đạt kiểm tra `C1`, `R-47`, `A43`, `KPI-7`, `C3` (`BP-20`, `D-207`).

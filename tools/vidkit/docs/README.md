@@ -15,8 +15,8 @@ Bộ công cụ dựng video dọc của dự án (D-067). Thuật ngữ thống
 | :--- | :--- | :--- |
 | Hướng dẫn từng bước | [TUTORIAL](TUTORIAL.md) | làm một video từ đầu đến cuối với dự án mẫu `examples/sample-video` (khoảng 20 giây) |
 | Cách dùng | [USAGE](USAGE.md) | chạy một video từ đầu đến cuối, các lệnh, `project.json`, `pack.json`, `scenes.json`, lỗi thường gặp |
-| Yêu cầu | [SPEC](SPEC.md) | 51 yêu cầu `VK-nn`, mốc M0 đến M5, ngoài phạm vi |
-| Kiến trúc | [SAD](SAD.md) | kiểu kiến trúc, mười mô-đun và chiều phụ thuộc, quyết định thiết kế AD-n |
+| Yêu cầu | [SPEC](SPEC.md) | yêu cầu `VK-nn` (tới `VK-161`), mốc M0 đến M5, ngoài phạm vi |
+| Kiến trúc | [SAD](SAD.md) | kiểu kiến trúc, các mô-đun và chiều phụ thuộc, quyết định thiết kế AD-n |
 | Quy ước chung | [CONTRACTS](CONTRACTS.md) | quy ước, mô hình thời gian, kiểu dùng chung, `Ctx`, cây lỗi, hợp đồng từng cổng, giản đồ |
 | Bộ khung | [SKELETON](SKELETON.md) | lát cắt walking skeleton, phần thật và phần giả, kết quả chạy |
 | Soát xét | [reviews/2026-11](reviews/2026-11_design-and-performance.md) | soát xét thiết kế và tốc độ: 17 vấn đề `PRB-n`, số đo, tiêu chí cho đợt tái cấu trúc (D-134) |
