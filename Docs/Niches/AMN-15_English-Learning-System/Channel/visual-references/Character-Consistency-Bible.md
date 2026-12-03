@@ -4,7 +4,7 @@
 - **Version:** `1.1`, 3 December 2026
 - **Status:** `Proposed design standard` *(đã lưu từ tài liệu thiết kế của Owner ngày `2026-12-03`)*
 - **JSON Companion:** [`AMN15_Character_Canon_v1.json`](AMN15_Character_Canon_v1.json) (`schema_version: 1.1`, `status: proposed_art_direction_targets`)
-- **Related Indexes:** [Visual References (`BP-01..BP-20`)](README.md) · [Zodiac Universe Character Bible (`v0.2`)](../../Research/Zodiac-Universe_Character-Bible.md)
+- **Related Indexes:** [Visual References (`BP-01..BP-28`)](README.md) · [Zodiac Universe Character Bible (`v0.2`)](../../Research/Zodiac-Universe_Character-Bible.md)
 
 Use these targets to establish a neutral model for each of the six adults, then preserve that model in later scenes. Height, facial identity and underlying anatomy stay fixed while clothing, acting, camera and lighting vary.
 
