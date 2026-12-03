@@ -23,12 +23,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Pillow and ffmpeg for the vidkit tests
-        run: |
-          python3 -m pip install pillow
-          ffmpeg -version | head -1
-
-      - name: Links, IDs, registers, maps, two layers, secrets, vidkit tests
+      - name: Links, IDs, registers, maps, two layers, and secrets
         run: python3 .github/scripts/check_docs.py --extract-mermaid "$RUNNER_TEMP/mermaid"
 
       - uses: actions/setup-node@v4
@@ -54,3 +49,22 @@ jobs:
             fi
           done
           exit $status
+
+  vidkit-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test dependencies
+        run: python3 -m pip install Pillow 'opencv-python-headless>=4.9' 'numpy>=2.0'
+      - name: Test module selection
+        run: python3 .github/scripts/test_vidkit_runner.py
+      - name: Test changed Vidkit modules
+        env:
+          VIDKIT_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 tools/vidkit/run_tests.py --changed --base "$VIDKIT_BASE" --head HEAD

@@ -99,10 +99,10 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | ID | Yêu cầu | Nguồn | Cách kiểm | Mốc |
 | :--- | :--- | :--- | :--- | :--- |
 | VK-40 | Mọi lớp công khai có docstring và ví dụ chạy được; thiếu thì test fail | D-067 §3 | Test quét lớp công khai | M1 · B |
-| VK-41 | Test dùng `unittest` có sẵn trong Python, không thêm gói; guard chạy test trước khi cho commit; thời gian chạy test đo ở M1 | D-067 §3; thêm gói là việc chọn công cụ, owner quyết | Guard fail khi test fail | M1 · B |
+| VK-41 | Test dùng `unittest` có sẵn trong Python, không thêm gói; runner riêng chọn mô-đun từ diff hoặc chạy toàn bộ; thời gian chạy test đo ở M1 | D-067 §3; thêm gói là việc chọn công cụ, owner quyết | Runner trả mã lỗi khi test lỗi | M1 · B |
 | VK-43 | Hướng phụ thuộc giữa các mô-đun theo các cạnh của SAD §4, không vòng, nhập qua gói gốc (`media` là chỗ duy nhất gọi ffmpeg) | SAD §4, D-068 | Test quét câu `import`, fail khi có vòng hay đi ngược | M1 · B |
 | VK-44 | Tiêm phụ thuộc: lớp nhận cộng tác viên qua hàm khởi tạo; `core`, `scene`, `fx` không vào ra tệp hay tiến trình; không biến toàn cục có trạng thái; chỉ `project` và test được nhập lớp cụ thể (gốc ghép nối) | D-069; `render_lib.py` đang dùng `_PROT`, `_CTX` toàn cục | Test quét `import` và biến cấp mô-đun | M1 · B |
-| VK-45 | Bốn tầng test trong bốn thư mục `unit`, `module`, `integration`, `regression`, đối tượng giả trong `tests/fakes/`; guard chạy theo thứ tự đó | D-069 | Cấu trúc thư mục và guard; tầng media không được bỏ qua âm thầm | M1 · B |
+| VK-45 | Bốn tầng test trong bốn thư mục `unit`, `module`, `integration`, `regression`, đối tượng giả trong `tests/fakes/`; chế độ full chạy theo thứ tự đó | D-069 | Cấu trúc thư mục và runner; tầng media không được bỏ qua âm thầm | M1 · B |
 | VK-46 | Mỗi yêu cầu `VK-nn` mức B hoặc N được nêu tên trong ít nhất một test | Bất biến "cơ chế hơn trí nhớ" | Test đối chiếu SPEC với các test, fail khi thiếu | M1 · B |
 | VK-47 | Mọi triển khai đã đăng ký của một cổng (`Layer`, `Transition`, bộ mã hóa) qua cùng bộ test hợp đồng (Liskov) | D-069 | Test hợp đồng tự chạy trên mọi triển khai trong sổ đăng ký | M1 · B |
 | VK-48 | Mỗi lỗi đã sửa để lại một test hồi quy `test_regression_<lỗi>` ghi sự cố; các lỗi đã biết của video 07 là test đầu tiên | D-067 §1 | Danh sách lỗi có test tương ứng | M1 · B |

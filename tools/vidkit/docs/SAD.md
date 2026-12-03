@@ -144,7 +144,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 - **Tất định:** không số ngẫu nhiên không gieo hạt; thứ tự dựng không ảnh hưởng kết quả (VK-01, 12).
 - **Lỗi:** mỗi lỗi nêu tệp, cảnh, giây (VK-42).
 - **Đường dẫn:** ghi `/` trong mọi tệp lưu; mở tệp bằng `pathlib`; không dùng cú pháp của một shell (VK-34).
-- **Chạy test:** `unittest` có sẵn, bốn tầng `unit`, `module`, `integration`, `regression`; guard chạy trước khi cho commit (VK-41, VK-45).
+- **Chạy test:** `unittest` có sẵn, bốn tầng `unit`, `module`, `integration`, `regression`; runner tách khỏi kiểm tài liệu, chạy test theo mô-đun hoặc đủ bốn tầng (VK-41, VK-45; D-208).
 
 ## 9. Rủi ro
 | Rủi ro | Mức | Cách giảm |

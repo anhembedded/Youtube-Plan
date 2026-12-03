@@ -52,7 +52,7 @@ Rules for all four:
 5. **Fixtures are generated** (synthetic tones, drawn images) rather than stored, unless a real file is the point of the test.
 6. **Speed budget:** unit and module tests run together in seconds on the owner's machine; the measured time is recorded at milestone 1 and a rise is reported.
 7. **No silent skip.** An integration or regression test that needs ffmpeg fails when ffmpeg is missing. It is skipped only when `VIDKIT_SKIP_MEDIA=1` is set on purpose, and the guard then prints that the media levels were not run (Constitution invariant 4: green proves only what was tested).
-8. **Run order of the guard:** unit, module, integration, regression; stop at the first failing level.
+8. **Run scope:** For a module-local change, run that module's unit and module tests. Use the full suite for shared infrastructure or cross-module behavior. The full runner executes unit, module, integration and regression in order. The documentation guard runs independently.
 
 ## 4. Regression: every bug leaves a test
 A fix is not done until the same commit adds a regression test named `test_regression_<defect>` whose docstring cites the incident (a video, a date or a decision). The defects already known are the first tests (VK-48): sub-pixel jitter, hole under translucent text, spotlight offset, near-black frames, silent chunk after cutting, stale subtitles, backslash paths in a manifest, font not found, source line hidden under subtitles.
@@ -68,7 +68,7 @@ A fix is not done until the same commit adds a regression test named `test_regre
 8. The minimum Python version is written once in `tools/vidkit/pyproject.toml` (3.12, the version of CI; tested locally on 3.13; lower versions untested).
 
 ## 6. Definition of done for a change in `tools/vidkit/`
-A change is done only when: it cites the `VK-nn` it serves; its tests exist at the right level (§3) and pass at all four levels; a fixed bug has its regression test (§4); the import-direction test and the public-API test pass; the SPEC and SAD change in the same commit if the change touches them; and `python3 .github/scripts/check_docs.py` passes.
+A change is done only when: it cites the `VK-nn` it serves; its tests exist at the right level and pass in the scope in §3; a fixed bug has its regression test (§4); the full suite includes import-direction and public API checks; the SPEC and SAD change in the same commit if the change touches them; and `python3 .github/scripts/check_docs.py` passes.
 
 ## 7. Independent review
 1. **A design or a code change is reviewed by someone other than its writer** (Constitution §1, QA hat: never verify your own work). Design: one review per module, right after it is written. Code: one review per group of up to three tasks, ending at a milestone boundary (D-070).

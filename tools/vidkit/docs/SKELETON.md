@@ -135,7 +135,7 @@ EPIC-009Y chỉ đóng khi tất cả cùng đúng, mỗi điều có bằng ch�
 3. Bốn lệnh `python -m unittest discover` (một cho mỗi thư mục tầng) đều xanh; số ca kiểm mỗi tầng được ghi.
 4. Các test kiến trúc (§5: hướng phụ thuộc, lớp cụ thể chỉ nhập ở `project`, không trạng thái cấp mô-đun) xanh; test docstring cùng ví dụ chạy được xanh.
 5. Dựng hai lần cho cùng băm khung (tất định trên cùng máy).
-6. `check_docs.py` qua và guard chạy bốn tầng (EPIC-009Y làm phần chạy test trong guard; khung test đầy đủ ở EPIC-009M). Thiếu ffmpeg thì tầng integration fail, trừ khi đặt `VIDKIT_SKIP_MEDIA=1` và khi đó guard in ra là chưa chạy.
+6. `check_docs.py` kiểm tài liệu. `run_tests.py --full` chạy bốn tầng và ghi rõ nếu `VIDKIT_SKIP_MEDIA=1` bỏ qua integration (D-208).
 7. Số đo được ghi ở Notes của EPIC-009Y: thời gian dựng clip, kích thước tệp, thời gian chạy từng tầng test.
 8. Không thêm gói ngoài Pillow và ffmpeg.
 

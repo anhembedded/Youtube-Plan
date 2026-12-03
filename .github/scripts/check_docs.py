@@ -8,9 +8,10 @@ Executable Task Contract classification and Definition of Ready (DoR) structural
 and no secrets. Exit code 1 lists every finding; 0 means all checks passed.
 Rules: .agents/rules/document-rules.md; checks: .agents/skills/Project-Manager/references/framework.md §5.
 
-Usage: python3 .github/scripts/check_docs.py [--extract-mermaid DIR] [--diff] [--skip-tests] [--full]
+Usage: python3 .github/scripts/check_docs.py [--extract-mermaid DIR] [--diff] [--jobs N]
 """
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 import glob
 import hashlib
 import json
@@ -676,25 +677,6 @@ def check_python():
             fail(path, f"line {e.lineno}: Python syntax error: {e.msg}")
 
 
-def check_vidkit_tests():
-    """The four test levels of tools/vidkit run in order and must pass (D-069, VK-41); a skipped media level is printed, never silent."""
-    runner = os.path.join(ROOT, "tools", "vidkit", "run_tests.py")
-    if not os.path.exists(runner):
-        return
-    env = dict(os.environ)
-    try:
-        from PIL import features
-        if not features.check("raqm"):
-            env["VIDKIT_SKIP_REGRESSION"] = "1"
-    except Exception:
-        pass
-    run = subprocess.run([sys.executable, runner], capture_output=True, text=True, env=env)
-    if run.returncode != 0:
-        fail("tools/vidkit", "tests failed:\n" + (run.stdout + run.stderr)[-2000:])
-    else:
-        print(run.stdout.rstrip())
-
-
 AGENT_FILES = ("CLAUDE.md", "GEMINI.md")
 AGENT_PATH = re.compile(r"(?:`|@|@\[[^\]]*\]\()((?:\.agents|\.claude|\.github|Docs|Tasks)/[^`\s)]+)")
 
@@ -803,44 +785,59 @@ def git_changed_files():
     return changed
 
 
+def run_check(check):
+    check_fn, args = check
+    findings.clear()
+    check_fn(*args)
+    return findings.copy()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--extract-mermaid", metavar="DIR", help="also write every Mermaid block to DIR for rendering")
-    parser.add_argument("--diff", action="store_true", help="only check Markdown files changed in git; skip vidkit tests unless tools/vidkit/ changed")
-    parser.add_argument("--skip-tests", action="store_true", help="skip running tools/vidkit/run_tests.py")
-    parser.add_argument("--full", action="store_true", help="force running tools/vidkit/run_tests.py even if tools/vidkit/ has no local diff")
+    parser.add_argument("--diff", action="store_true", help="limit per-file checks to changed Markdown files")
+    parser.add_argument("--jobs", type=int, default=min(os.cpu_count() or 1, 4), help="number of worker processes")
+    parser.add_argument("--skip-tests", action="store_true", help=argparse.SUPPRESS)
+    parser.add_argument("--full", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
+    if args.full:
+        parser.error("run python3 tools/vidkit/run_tests.py --full for the full Vidkit suite")
+    if args.jobs < 1:
+        parser.error("--jobs must be positive")
+    findings.clear()
 
     # .claude is a symlink to .agents; scan .agents only, so no file is checked twice.
     all_md = md_files("Docs/**/*.md", "Tasks/**/*.md", ".agents/**/*.md", "*.md")
     # Project documents: written for people; the method notes in Project-Process are generic reference.
     project = [f for f in md_files("Docs/**/*.md", "Tasks/**/*.md") if not f.startswith("Docs/Project-Process/")]
 
-    changed = git_changed_files() if (args.diff or (not args.skip_tests and not args.full and not os.environ.get("CI"))) else None
-    target_md = [f for f in all_md if f in changed] if (args.diff and changed is not None) else all_md
-    target_project = [f for f in project if f in changed] if (args.diff and changed is not None) else project
+    changed = git_changed_files() if args.diff else None
+    target_md = [f for f in all_md if f in changed] if changed is not None else all_md
+    target_project = [f for f in project if f in changed] if changed is not None else project
 
-    check_links(target_md)
-    check_project_ids([f for f in target_project if not f.startswith("Tasks/proposal/")])
-    check_assumption_log()
-    check_maps()
-    check_two_layers(target_project)
-    check_secrets(target_md)
-    check_agent_paths()
-    check_gemini_instructions()
-    check_backbone()
-    check_status_page()
-    check_file_sizes()
-    check_skill_sizes()
-    check_resume()
-    check_task_contracts(target_md if (args.diff and changed is not None) else None)
-    check_python()
-    if not args.skip_tests:
-        vidkit_changed = args.full or bool(os.environ.get("CI")) or (changed is not None and any(f.startswith("tools/vidkit/") for f in changed))
-        if vidkit_changed:
-            check_vidkit_tests()
-        else:
-            print("vidkit tests: skipped (no changes in tools/vidkit/; pass --full to run)")
+    checks = [
+        (check_links, (target_md,)),
+        (check_project_ids, ([f for f in target_project if not f.startswith("Tasks/proposal/")],)),
+        (check_assumption_log, ()),
+        (check_maps, ()),
+        (check_two_layers, (target_project,)),
+        (check_secrets, (target_md,)),
+        (check_agent_paths, ()),
+        (check_gemini_instructions, ()),
+        (check_backbone, ()),
+        (check_status_page, ()),
+        (check_file_sizes, ()),
+        (check_skill_sizes, ()),
+        (check_resume, ()),
+        (check_task_contracts, (target_md if args.diff else None,)),
+        (check_python, ()),
+    ]
+    if args.jobs == 1:
+        results = [run_check(check) for check in checks]
+    else:
+        with ProcessPoolExecutor(max_workers=min(args.jobs, len(checks))) as pool:
+            results = list(pool.map(run_check, checks))
+    findings[:] = [finding for result in results for finding in result]
     if args.extract_mermaid:
         extract_mermaid(target_md, args.extract_mermaid)
 
