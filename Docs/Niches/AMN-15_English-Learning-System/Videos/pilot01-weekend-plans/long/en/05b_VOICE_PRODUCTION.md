@@ -119,3 +119,14 @@
 ```text
 [polite, genuinely apologetic] I'd love to, but something came up—can I take a rain check?
 ```
+
+---
+
+## 3. Đo lường Thực tế File Giọng ElevenLabs Đã Thu (`assets/audio/` — `2026-12-03`)
+
+| Tệp gốc ElevenLabs (`44.1 kHz mono`) | Phạm vi (`05 v2.0`) | Thời lượng đo (`ffprobe`) | Độ lớn (`ebur128`) | Clip tách lượt (`assets/audio/lines/`, `48 kHz mono`) |
+| :--- | :---: | :---: | :---: | :--- |
+| `VO-L01_block1_b01-b04.mp3` (`439,911 B`) | `B01–B04` (`7` lượt tách) | `26.44s` | `-22.9 LUFS` | `T01a` (`2.55s`), `T01b` (`1.64s`), `T02` (`6.78s`), `T03` (`3.60s`), `T04` (`2.60s`), `T05` (`4.24s`), `T06` (`5.03s`) |
+| `VO-L02_block2_b05-b07.mp3` (`529,354 B`) | `B05–B07` (`9` lượt tách) | `32.03s` | `-24.0 LUFS` | `T07` (`3.78s`), `T08` (`4.64s`), `T09` (`3.81s`), `T10` (`4.21s`), `T11` (`3.76s`), `T12` (`4.96s`), `T13` (`2.40s`), `T14` (`2.40s`), `T15` (`2.06s`) |
+| `VO-L03_block3_b08-transfer.mp3` (`128,950 B`) | `B08` (`2` lượt tách) | `7.00s` | `-24.0 LUFS` | `T16` (`3.07s`), `T17` (`3.93s`) |
+| **Tổng lời thoại đo thực tế** | **`18` clip (`17` lượt nói)** | **`65.46s`** | *(Chuẩn hóa `-14 LUFS` khi mix)* | Khớp `100%` (`205/205` từ `05_SCRIPT.md v2.0`), tốc độ nói tự nhiên `~188 WPM` |

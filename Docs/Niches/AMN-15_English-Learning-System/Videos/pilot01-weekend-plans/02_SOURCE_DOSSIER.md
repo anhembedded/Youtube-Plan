@@ -60,13 +60,13 @@
 | Mã `VA-nn` | Tên tư liệu / Hình ảnh / Âm thanh | Lớp (`T1–T8`) | Vai trò bằng chứng · Biến đổi · Giới hạn hiển thị | Nguồn & Giấy phép | Trạng thái Quyền | Độ sẵn sàng Kỹ thuật |
 | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
 | `VA-01` | Bộ `Character Bundles` (`gemma/`, `cap/`, `ref_plates`) | `[T5-RECONSTRUCTION]` | `Contextual` · `Synthesized` (`Zodiac Urban Pop`, `BP-20`) · `0%` trẻ em (`R-47`) | Tự tạo `100%` (`C1`, `D-207`) | `🟢 CLEARED` | `Sẵn sàng (6/6 bundles)` |
-| `VA-02` | Bối cảnh & Master Frames gốc của Pilot 01 (sẽ sinh ở Layer 6) | `[T5-RECONSTRUCTION]` | `Explanatory` · `Synthesized` · `1920×1080` tách lớp `2.5D` | Tự tạo `100%` (`C1`, Owner gen) | `🟢 CLEARED` | `Chờ prompt ở Layer 6` |
-| `VA-03` | Giọng thoại `Jessica` (`Gemma`) & `Mark` (`Cap`) | `[T4-EXPLANATORY]` | `Direct Proof` (phát âm & sắc thái `CH-6`) · ElevenLabs | Tài khoản dự án (`D-006`, `"Narration: AI voice"`) | `🟢 CLEARED` | `Sẵn sàng gen ở Layer 5/6` |
-| `VA-04` | Bộ Foley SFX & BGM nền (`cafe ambience`, `rain`, `phone buzz`, `typing`, `cup clink`, `footsteps`) | `[T6-CONTEMPORARY]` | `Contextual` (tăng trải nghiệm `S-2` theo yêu cầu Owner) | Freesound `CC0` (`SRC-557`) hoặc tự tổng hợp | `🔴 UNVERIFIED` *(lead `DISCOVERED`, chưa tải file có URL `CC0` xác thực)* | `Chờ khóa file `CC0` trước `HG-2`` |
+| `VA-02` | Bối cảnh & Master Frames gốc của Pilot 01 (`MF-01..MF-10`, `MF-01B`, `MF-04B`, `MF-05A` trong `assets/images/`) | `[T5-RECONSTRUCTION]` | `Explanatory` · `Synthesized` · `1024×576` nâng tỷ lệ `1920×1080` tách lớp `2.5D` | Tự tạo `100%` (`C1`, Owner gen) | `🟢 CLEARED` | `Đã lưu đủ 100% (assets/images/)` |
+| `VA-03` | Giọng thoại `Jessica` (`Gemma`) & `Mark` (`Cap`) bản Long (`VO-L01..L03` + `18` clip thoại tách nhịp trong `assets/audio/`) | `[T4-EXPLANATORY]` | `Direct Proof` (phát âm & sắc thái `CH-6`, `65.46s` thực đo) · ElevenLabs | Tài khoản dự án (`D-006`, `"Narration: AI voice"`) | `🟢 CLEARED` | `Đã lưu đủ bản Long (chờ Short 9:16 sau)` |
+| `VA-04` | Bộ `7/7` Foley SFX tự tổng hợp qua ElevenLabs (`SFX-01..07` trong `assets/audio/sfx/`) + `SFX-25` phòng tĩnh (`Docs/Resources/Audio/SFX/`) | `[T6-CONTEMPORARY]` | `Contextual` (môi trường đời thường sạch `0%` bản quyền thứ ba) | Owner tự tạo bằng ElevenLabs (`D-039`, `D-100`) + kho dự án `CC0` | `🟢 CLEARED` | `SFX 7/7 + phòng tĩnh sẵn sàng (BGM-01 tùy chọn)` |
 
 - **Kết luận Độ phủ Thị giác (`Visual Storytelling Coverage`):**
-  - *Tổng quan tư liệu sạch (`🟢 CLEARED`):* `VA-01..03` phủ `100%` phần hình ảnh & giọng đọc chính (`T4/T5`); riêng `VA-04` (Foley SFX `CC0`) đang ở `🔴 UNVERIFIED` và bắt buộc chuyển sang `🟢 CLEARED` (tải file `CC0` kèm URL/tác giả hoặc tự tổng hợp) trước khi qua `HG-2`.
-  - *Đánh giá độ phủ:* `SUFFICIENT WITH T4-T5 VISUAL LANGUAGE` (kèm điều kiện khóa `VA-04` trước `HG-2`).
+  - *Tổng quan tư liệu sạch (`🟢 CLEARED`):* `VA-01..04` cho bản **Long 16:9** đều đã đạt `🟢 CLEARED` với file vật lý lưu tại kho (`0` tài sản bên thứ ba chưa xác minh); riêng `BGM-01` để ở mức **tùy chọn bổ sung** nếu Owner muốn thêm nhạc nền lo-fi ngoài lớp Foley môi trường (`SFX-04`, `SFX-05`, `SFX-06`).
+  - *Đánh giá độ phủ:* `SUFFICIENT WITH T4-T5 VISUAL LANGUAGE` (bản Long 16:9 đủ điều kiện `Assembly Test` và tiến tới `QG-7 PASS` / `HG-2`).
 
 ---
 

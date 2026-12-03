@@ -25,7 +25,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟡 REVISE (`v2.0` 2026-12-03: đóng `ERR-S02..03`, còn `ERR-S01` `VA-04`) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
-| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 + Addendum 2026-12-03) | 🟢 PASS (`v1.1` 2026-12-03) | 🟢 PASS (`v2.0` 2026-12-03) | 🟡 `READY FOR VISUAL SPIKE` (`v2.1` 2026-12-03) | ⚪ Pending (`v2.1` chờ spike) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 + Addendum 2026-12-03) | 🟢 PASS (`v1.1` 2026-12-03) | 🟢 PASS (`v2.0` 2026-12-03) | 🟢 `Assembly Test v1` (`94.0s`, `0` lỗi `SplitAttentionRule`, `2026-12-03`) | 🟡 Chờ chốt `QG-7` sau Owner xem `Assembly Test` | ⚪ Pending | 🟡 Preview `.mkv` (`-14.7 LUFS`, `-1.1 dBFS`) | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
 
 ---

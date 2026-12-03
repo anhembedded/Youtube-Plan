@@ -76,8 +76,11 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã nhận, kiểm duyệt và lưu bộ **5 khung mới nâng cấp cho `S02–S05`** (`MF-02` laptop chỉ còn biểu tượng `!` đồng bộ 100% bàn làm việc với `MF-03B`, `MF-03A` Gemma nhìn điện thoại ở hành lang khớp *"Huh? A text?"*, `MF-04B` sofa mưa full-bleed, `MF-05` cảnh rộng quán cà phê sạch chữ; các bản cũ giữ tại `assets/images/alternates/`), hoàn tất `100%` bộ ảnh Master Frame **`MF-01..MF-10`** (`12` ảnh chính + `alternates/`) trong `assets/images/`.
+- **Last verified result (`2026-12-03`):** Đã hoàn tất lưu & kiểm thử **Phần 1 (`long/en`) Assembly Test v1**:
+  - Âm thanh: Lưu đủ `VO-L01..L03` + `18` clip tách lượt (`65.46s`, `17` lượt thoại) và `14` tệp ElevenLabs SFX (`SFX-01..07`) + `SFX-25` (`VA-02..04` cho Long `🟢 CLEARED`).
+  - Dựng bản xem trước `vidkit.comic` (`pilot01_long_assembly_v1.mkv` tại `build/`, `SHA256[:16]: f0968baaa2dcbae8`, `94.02s`, `1920×1080 @ 24 fps`, `-14.7 LUFS`, `True Peak -1.1 dBFS`, `SplitAttentionRule = 0 findings`) + `assembly_contact_sheet_v1.jpg` (`20/20` khung sạch).
 - **Unchecked criteria:**
-  - `3` block thoại ElevenLabs (`long/en/05b`, `short/en/05b`) và `VA-04` (`SFX-01..07` + `BGM-01` `CC0`/tự gen) chờ hoàn tất trước `QG-7 PASS` & `HG-2`.
-- **Blocker:** Chờ Owner gửi file audio thoại ElevenLabs (`05b`) và file `VA-04` (`SFX-01..07` + `BGM-01` `CC0`).
-- **Next action:** Kiểm file audio ElevenLabs + `VA-04`, cập nhật `VA-02`/`VA-04` + bảng `MF-08A/B` trong `long/06`, chạy `QG-7 PASS` → xin Owner duyệt `HG-2` → dựng `.mkv` bằng `vidkit.comic`.
+  - Owner xem bản `.mkv` Phần 1 (`Long 16:9`) để duyệt nhịp & quyết định có cần thêm nhạc nền `BGM-01` hay tinh chỉnh gì không, rồi chạy `QG-7 PASS` & ký `HG-2` + `HG-3`.
+  - Phần 2 (`short/en` `9:16`): chờ Owner gen `3` lượt thoại ở `short/en/05b_VOICE_PRODUCTION.md`.
+- **Blocker:** Chờ Owner xem & góp ý `build/pilot01_long_assembly_v1.mkv` (và quyết định `BGM-01` / duyệt `HG-2`).
+- **Next action:** Sau khi Owner xem `pilot01_long_assembly_v1.mkv`, tinh chỉnh (nếu có) hoặc thêm `BGM-01`, chạy độc lập `QG-7 PASS` → xin Owner ký `HG-2`/`HG-3` → chuyển sang dựng Phần 2 (`short/en`).
