@@ -1,6 +1,6 @@
 # EPIC-038B — Dựng Pilot 01 AMN-15 & đo giờ thực tế KPI-7 (wip/amn15)
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress (`QG-1..QG-6` xong, `HG-1` đã duyệt)
 **Task type:** Execution
 **Reasoning demand:** High — Sản xuất trọn gói Pilot 01 (`01_EDITORIAL_DIRECTION` → `08_FINAL_QC`), bấm giờ thật (`A43`) và kiểm đối chiếu *Inauthentic Content* (`A40`)
 **Readiness:** Ready — Đã hoàn tất Spike `S-2` tại [EPIC-038E](../completed/EPIC-038E_program-cvls-spike-and-evaluate.md) & `6/6` `Character Bundles` tại [EPIC-040G](../../EPIC-040_vidkit-comic-module-and-character-bundles/completed/EPIC-040G_wave2-remaining-character-bundles-and-extended-cvls.md); owner đã nghiệm thu `S-2` (`2026-12-03`, lưu ý bổ sung kho SFX Foley phong phú hơn cho Pilot 01)
@@ -73,4 +73,11 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 | 2 | Chạy kiểm tra `vidkit` và `prepublish.py` trên bản dựng Pilot 01 | `0` FLAG chặn xuất bản | Not done | Not done |
 | 3 | Đọc `Results.md` đối chiếu `C3 = 35 giờ/tuần` | Có số giờ thật `KPI-7` | Not done | Not done |
 
-- **Independent review:** Chờ sau khi thực hiện (`D-041`).
+- **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
+
+## Resume
+- **Last verified result (`2026-12-03`):** Đã khởi tạo `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/` (*When Weekend Plans Fall Through*, `CK-01..CK-05`), hoàn tất `QG-1..QG-6` (`HG-1` duyệt bởi Owner, `PACKAGING-LOCKED`, `10` prompt *Master Frame*, `3` block ElevenLabs `CH-6`, bảng Foley `SFX-01..07` + `BGM-01`), và đồng bộ lên `main`.
+- **Unchecked criteria:**
+  - AC 2–3: chưa chạy `QG-7` (`07_REVIEW_REPORT.md`), chưa tải file Foley SFX `CC0` (`VA-04`) và chưa có audio/Master Frames thật từ Owner để dựng `.mkv`, `Publish-Pack.md`, `Results.md`.
+- **Blocker:** Chờ Owner gen `3` block thoại ElevenLabs (`05b`), gen `10` Master Frames (`06`), và khóa tệp Foley SFX `CC0` (`06b` / `VA-04`) trước `HG-2`.
+- **Next action:** Chạy phản biện độc lập 5 vai (`review-preproduction`, `QG-7`) cho `long/` và `short/`, rồi thu gom asset để qua `HG-2` và dựng `.mkv` bằng `vidkit.comic`.
