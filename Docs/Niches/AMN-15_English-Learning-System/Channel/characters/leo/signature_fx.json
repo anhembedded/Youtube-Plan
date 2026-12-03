@@ -1,0 +1,16 @@
+[
+  {
+    "name": "leo-golden-burst",
+    "kind": "speed_lines",
+    "params": {
+      "count": 18
+    }
+  },
+  {
+    "name": "leo-warm-glow",
+    "kind": "color_shift",
+    "params": {
+      "opacity": 0.18
+    }
+  }
+]

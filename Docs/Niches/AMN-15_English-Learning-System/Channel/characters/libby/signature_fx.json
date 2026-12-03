@@ -1,0 +1,9 @@
+[
+  {
+    "name": "libby-lavender-tint",
+    "kind": "color_shift",
+    "params": {
+      "opacity": 0.14
+    }
+  }
+]

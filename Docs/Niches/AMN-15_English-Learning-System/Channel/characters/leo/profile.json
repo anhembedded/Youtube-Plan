@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "char_id": "leo",
+  "display_name": "Leo",
+  "height_cm": 179.0,
+  "heads_tall": 7.5,
+  "footwear_cm": 3.0,
+  "palette": {
+    "skin_base": [
+      201,
+      138,
+      89
+    ],
+    "chart_accent": [
+      210,
+      161,
+      42
+    ]
+  },
+  "ref_plates": [
+    "ref_plates/leo_dossier.jpg"
+  ]
+}

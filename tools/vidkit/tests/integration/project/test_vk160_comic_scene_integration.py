@@ -46,3 +46,20 @@ class TestVk160ComicSceneIntegration(unittest.TestCase):
         img = scene.frame(0.5, make_ctx())
         self.assertEqual(img.size, (320, 180))
         _ = canvas
+
+    def test_vk160_all_six_amn15_bundles_load_and_preserve_height_order(self):
+        """EPIC-040G CR-1: all 6 AMN-15 bundles load, ref_plates exist, and height_cm matches BP-20 order."""
+        char_root = Path(__file__).resolve().parents[5] / "Docs" / "Niches" / "AMN-15_English-Learning-System" / "Channel" / "characters"
+        src = FileCharacterBundleSource(char_root)
+        expected_order = ("libby", "gemma", "rio", "leo", "cap", "archer")
+        self.assertEqual(set(src.list_ids()), set(expected_order))
+        bundles = [src.load(cid) for cid in expected_order]
+        heights = [b.profile.height_cm for b in bundles]
+        self.assertEqual(heights, sorted(heights))
+        self.assertEqual(heights, [160.0, 164.0, 170.0, 179.0, 182.0, 187.0])
+        for b in bundles:
+            self.assertGreaterEqual(b.profile.heads_tall, 7.25)
+            self.assertLessEqual(b.profile.heads_tall, 7.75)
+            self.assertTrue(b.profile.ref_plate_paths)
+            for plate in b.profile.ref_plate_paths:
+                self.assertTrue(plate.is_file(), f"missing ref plate: {plate}")

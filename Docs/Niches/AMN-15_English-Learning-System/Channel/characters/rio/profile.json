@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "char_id": "rio",
+  "display_name": "Rio",
+  "height_cm": 170.0,
+  "heads_tall": 7.5,
+  "footwear_cm": 4.0,
+  "palette": {
+    "skin_base": [
+      169,
+      107,
+      79
+    ],
+    "chart_accent": [
+      129,
+      59,
+      100
+    ]
+  },
+  "ref_plates": [
+    "ref_plates/rio_dossier.jpg"
+  ]
+}

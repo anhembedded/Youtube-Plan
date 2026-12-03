@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "char_id": "libby",
+  "display_name": "Libby",
+  "height_cm": 160.0,
+  "heads_tall": 7.25,
+  "footwear_cm": 2.5,
+  "palette": {
+    "skin_base": [
+      227,
+      179,
+      147
+    ],
+    "chart_accent": [
+      137,
+      134,
+      190
+    ]
+  },
+  "ref_plates": [
+    "ref_plates/libby_dossier.jpg"
+  ]
+}

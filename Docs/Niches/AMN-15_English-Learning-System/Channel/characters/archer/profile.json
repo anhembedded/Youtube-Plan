@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "char_id": "archer",
+  "display_name": "Archer",
+  "height_cm": 187.0,
+  "heads_tall": 7.75,
+  "footwear_cm": 3.5,
+  "palette": {
+    "skin_base": [
+      185,
+      130,
+      95
+    ],
+    "chart_accent": [
+      150,
+      99,
+      58
+    ]
+  },
+  "ref_plates": [
+    "ref_plates/archer_dossier.jpg"
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "name": "archer-steady-hold",
+    "kind": "deadpan_hold",
+    "params": {
+      "min_silence_seconds": 0.8
+    }
+  }
+]

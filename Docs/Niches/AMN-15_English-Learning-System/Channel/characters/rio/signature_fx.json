@@ -1,0 +1,9 @@
+[
+  {
+    "name": "rio-warm-shadow",
+    "kind": "color_shift",
+    "params": {
+      "opacity": 0.16
+    }
+  }
+]

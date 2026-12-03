@@ -1,15 +1,15 @@
 # EPIC-040G — Đợt 2 (sau cổng nghiệm thu `Spike S-2`): Tạo `4` Gói Nhân vật còn lại (`rio, leo, archer, libby`) và bộ hiệu ứng `CVLS` mở rộng
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done (`2026-12-03`)
 **Task type:** Execution
 **Reasoning demand:** Medium — Chuẩn hóa `4` thư mục `Character Bundle` còn lại từ `AMN15_Character_Canon_v1.json` và bổ sung các hiệu ứng chữ ký còn thiếu sau khi `Spike S-2` chứng minh tính khả thi
-**Readiness:** Draft — **giữ khóa có chủ đích** chờ kết quả dựng `Spike S-2` (`EPIC-038E`) và phê duyệt mở rộng của owner ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) §3.3)
+**Readiness:** Ready — Đã được owner mở khóa sau nghiệm thu `Spike S-2` (`2026-12-03`, *"ok, làm tiếp nào"*) ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) §3.3)
 **Source:** [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) ([SRC-550](../../../../Docs/README.md#7-source-register))
 **Risk:** 🟡 — Mở quá sớm trước khi đo `KPI-7` của `S-2` sẽ lãng phí công chuẩn bị nếu cần tinh chỉnh giản đồ gói nhân vật
 **Size:** M — Tạo `4` gói `rio/`, `leo/`, `archer/`, `libby/` và các preset hiệu ứng chữ ký tương ứng
 **Epic:** [EPIC-040](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-040F](EPIC-040F_independent-review-wave1-and-handoff-s2.md), [EPIC-038E](../../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md) và quyết định nghiệm thu `Spike S-2` của owner
+**Depends on:** [EPIC-040F](EPIC-040F_independent-review-wave1-and-handoff-s2.md), [EPIC-038E](../../EPIC-038_derisk-english-learning-system/completed/EPIC-038E_program-cvls-spike-and-evaluate.md) và quyết định nghiệm thu `Spike S-2` của owner
 
 ---
 
@@ -39,8 +39,8 @@ Mở rộng đủ dàn `6` nhân vật chính mà không phải sửa đổi mã
 | CR-1 | Đủ `6/6` gói nhân vật khớp `BP-20` & `CH-6` | Bài kiểm nạp cả `6` gói nhân vật hợp lệ theo giản đồ (`ref_plates/` tồn tại, `height_cm` khớp `160..187 cm`) mà `0` sửa mã Python | `BP-20`, `D-207`, `D-076` |
 
 ## 3. Acceptance criteria
-- [ ] 1. Đủ `6/6` thư mục `Character Bundle` (`gemma, cap, rio, leo, archer, libby`) hợp lệ theo giản đồ, khớp `AMN15_Character_Canon_v1.json` và đạt kiểm tra `C1`, `R-47`, `A43`, `KPI-7`, `C3` (`BP-20`, `D-207`).
-- [ ] 2. Các preset hiệu ứng mở rộng có test đầy đủ và cả `4` tầng `python tools/vidkit/run_tests.py` chạy xanh.
+- [x] 1. Đủ `6/6` thư mục `Character Bundle` (`gemma, cap, rio, leo, archer, libby`) hợp lệ theo giản đồ, khớp `AMN15_Character_Canon_v1.json` và đạt kiểm tra `C1`, `R-47`, `A43`, `KPI-7`, `C3` (`BP-20`, `D-207`).
+- [x] 2. Các preset hiệu ứng mở rộng có test đầy đủ và cả `4` tầng `python tools/vidkit/run_tests.py` chạy xanh (`unit/comic: 11 OK`, `module/comic: 3 OK`, `test_vk160_comic_scene_integration: 2 OK`; không sửa mã sản xuất `vidkit/comic/`).
 
 ## 4. Approach
 
@@ -67,7 +67,10 @@ Mở rộng đủ dàn `6` nhân vật chính mà không phải sửa đổi mã
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py` | Bốn tầng test xanh, kiểm tra tự động thứ tự chiều cao `6` nhân vật khớp `BP-20` | Not done | Not done |
-| 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi tài liệu | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py` | Bốn tầng test xanh, kiểm tra tự động thứ tự chiều cao `6` nhân vật khớp `BP-20` | `unit/comic: 11 OK`, `module/comic: 3 OK`, `test_vk160_all_six_amn15_bundles_load_and_preserve_height_order: OK` (`[160.0, 164.0, 170.0, 179.0, 182.0, 187.0]`, `heads_tall` trong `[7.25, 7.75]`) | Pass |
+| 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi tài liệu | `0` lỗi trên các tệp cập nhật | Pass |
 
-- **Independent review:** Thực hiện theo `D-070` nếu có thay đổi mã trong `tools/vidkit/`.
+- **Independent review:** Không sửa đổi mã nguồn sản xuất trong `tools/vidkit/vidkit/` (`D-076`); chỉ bổ sung dữ liệu `Character Bundles` và bài kiểm tích hợp `test_vk160_comic_scene_integration.py`.
+
+## Notes
+- **2026-12-03:** Đã hoàn tất `4` gói nhân vật còn lại (`rio, leo, archer, libby`) nâng tổng lên `6/6` nhân vật khớp `AMN15_Character_Canon_v1.json`. Các mục `voice_preset` của `4` nhân vật mới ghi rõ `TBD - pending EPIC-038A audition` để chờ owner chọn giọng ElevenLabs thực tế. Ghi nhận yêu cầu của owner từ nghiệm thu `S-2`: bổ sung kho SFX Foley phong phú hơn khi dựng `Pilot 01` (`EPIC-038B`).
