@@ -3,88 +3,91 @@
 <!-- SCHEMA: DIRECTORS_BLUEPRINT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`]
+- **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** `Profile B: Long 16:9`
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Draft [`🟡 Draft` / `REVISE` / `HOLD` / `PIVOT` / `BLOCKED` / `🟡 Chờ Owner duyệt (HG-1)` / `🟢 Owner đã duyệt (HG-1)`]
+- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1)
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
-- **Trải nghiệm chủ đạo:** [Tóm tắt hướng đề xuất từ Module 1]
-- **Điều kiện đầu vào:** [Phiên bản `01`, `02`, kết quả QG-1/2, điều kiện còn áp dụng và phạm vi cho phép]
-- **Ràng buộc định dạng & ngách:** [Nguồn, vùng an toàn, thời lượng dự kiến và yêu cầu đã được duyệt]
-- **Phụ thuộc trọng yếu:** [Tham chiếu các hàng Module 4 cần quyết định hoặc `[TECH-REQUEST]`]
+- **Trải nghiệm chủ đạo:** Một tập sitcom hoạt họa `~4–5 phút` (`1920×1080 @ 24 fps`, *Zodiac Urban Pop*, **No Vietnamese Narration**) đưa người học `A2→B1` đi qua trọn vẹn một cú vỡ kèo tối thứ Sáu của `Gemma` (`Jessica`) và `Cap` (`Mark`) cho tới sáng thứ Bảy — để người xem **hiểu trực tiếp `5` cụm `CK-01..CK-05` qua tình huống, biểu cảm, Foley SFX và khoảng lặng *deadpan*** mà không cần một lời giải thích tiếng Việt nào.
+- **Điều kiện đầu vào:** `01_EDITORIAL_DIRECTION v1.0` (`QG-1 CONDITIONAL PASS`), `02_SOURCE_DOSSIER v1.0` (`QG-2 CONDITIONAL PASS` — đã xác minh `5/5` cụm qua Cambridge `SRC-004`; còn `1` điều kiện mở là khóa tệp Foley SFX `CC0` `VA-04` trước `HG-2`).
+- **Ràng buộc định dạng & ngách:** `CH-1..CH-6`, `AX-1..AX-7`, `DS-1..DS-5`, `C1/C5`, `D-204`, `D-207` (*Master-Frame-First* trên `vidkit.comic`, `0` skeletal, `0` hiệu ứng nổ đè lên cụm mục tiêu `LINT-COMIC-SPLIT-ATTENTION`, `Not made for kids`, `"Narration: AI voice"`).
+- **Phụ thuộc trọng yếu:** (1) Owner duyệt `HG-1` & khóa `PACKAGING-LOCKED`; (2) Ở Layer 6 cần khóa tệp Foley SFX `CC0` (`VA-04`) + Owner sinh bộ *Master Frame* theo prompt (kiểm soát `<= 10–12` *Master Frame* tái sử dụng lớp để giữ tải dưới trần `C3`).
 
 ## 2. Trục Nội dung & Điểm tựa
 
-| Trục áp dụng (dẫn Layer 0) | Điểm tựa cụ thể | Quan hệ với câu chuyện và mã bằng chứng |
+| Trục áp dụng | Điểm tựa cụ thể | Quan hệ với câu chuyện và mã bằng chứng |
 | :--- | :--- | :--- |
-| [Trục của ngách hoặc N/A có lý do] | [Người, nhóm, hiện vật, cơ chế, thí nghiệm hoặc chi tiết] | [Cách điểm tựa làm rõ chủ đề và bối cảnh cần thiết] |
+| `Show, Don't Explain` & `Contextual Variation` (`CH-3`) | Chuỗi vỡ kèo & xoay kế hoạch giữa `Gemma` và `Cap` (`CK-01..CK-05`) | Cho thấy rõ ranh giới sử dụng thân mật, thiện chí và linh hoạt của cả `5` cụm (`F-01..F-05`, `I-01`) |
+| `Sitcom Voice Acting & Sound Direction` (`CH-6`) | Tương phản năng lượng `Gemma` (bốc đồng, háo hức) × `Cap` (điềm tĩnh, *deadpan*) | Tạo *Entertainment Engine* và làm rõ sắc thái ngữ điệu không cần dịch (`SRC-002`, `SRC-003`) |
 
-**`[HUM-SCHEMA]` (khi nhân vật có tên là trọng tâm):** [Vai trò, sự việc đã trải qua, hành động/quyết định, hệ quả, tiếng nói đã xác minh và mã nguồn. Dùng `UNKNOWN` hoặc `N/A` đúng nghĩa. Với điểm tựa phi nhân vật, ghi lý do áp dụng hoặc không áp dụng hồ sơ.]
+**`[HUM-SCHEMA]`:** `Gemma` (`23t`, `164 cm`, giọng `Jessica`) & `Cap` (`182 cm`, giọng `Mark`) là `2` nhân vật hư cấu chuẩn hóa trong `Character Consistency Bible v1.1` (`VA-01`). Không gán sự kiện lịch sử có thật (`N/A` nhân vật đời thực).
 
 ## 3. Sáu Module Đạo diễn
 
 ### Module 1 — Hướng Sáng tạo, Narrative Engine & Lời hứa Người xem
 
-- **Hướng sáng tạo của video:** [Dẫn mục đã duyệt của Layer 0 cho lời hứa, thế giới quan, giọng kể, quan hệ với khán giả, cảm xúc, lối kể, hình, âm, triết lý nhịp và những lối kể ngách tránh. Nêu lựa chọn giữ và điều chỉnh. Ghi chiều chưa có quy định.]
-- **Trình tự khám phá:** [Phân biệt cấu trúc tri thức nội bộ và thứ tự khán giả tiếp cận; khi nào mô hình hình thành và vì sao. Không ép bí ẩn, không chậm thông tin an toàn, không giả vờ khám phá.]
-- **Narrative Engine & câu hỏi trung tâm:** [Kế thừa Tầng 1, liên kết điểm tựa và điều khán giả sẽ hiểu, cảm nhận hoặc có thể tự giải thích]
-- **Hai engine & payoff thưởng thức:** [Knowledge Engine kế thừa; Entertainment Engine phù hợp ngách và nguyên liệu cụ thể; Narrative Engine nối hai phần. Nêu điều thích thú ở hành trình, không lặp khẩu hiệu. Không mặc định người dẫn hài ở ngách khác.]
-- **Kết quả nhận thức (`Supported Payoff / Final Understanding`):** [Giá trị và mã chứng cứ, kể cả câu hỏi vẫn còn bỏ ngỏ có căn cứ]
-- **Hướng đề xuất & đánh đổi:** [So sánh các hướng khả thi khi có đánh đổi trọng yếu về trải nghiệm, bản sắc, chứng cứ, hình và công sức. Nếu chỉ một hướng phù hợp, ghi lý do.]
-- **Dấu ấn & biến thể:** [Kỹ thuật nhận diện cần giữ, lựa chọn riêng của chủ đề, đối chiếu tác phẩm cùng ngách nếu có]
+- **Hướng sáng tạo của video:** Giữ nguyên phong cách *Zodiac Urban Pop* (`BP-20`), nhịp kể *Watch & Discover* sống động (`AX-1`), `0` lời dẫn tiếng Việt (`CH-2`), `0` hook *"Đừng nói X"*. Nâng cấp mạnh lớp âm thanh Foley SFX (`VA-04`) so với `Spike S-2` (tiếng mưa, chuông tin nhắn, gõ phím vội, chuông cửa café, tách cà phê) để mỗi hành động đều có sức nặng vật lý.
+- **Trình tự khám phá:** Người xem bước thẳng vào sự cố (`17:55` tối thứ Sáu `Gemma` đã xỏ giày sẵn sàng thì nhận tin `"Something came up"`), đoán lý do và cảm xúc của hai người qua biểu cảm + ngữ cảnh, gặp lại cụm câu ở sáng thứ Bảy (`Reinforce`), rồi tự bật câu trả lời ở tình huống `Transfer` cuối tập (`Discovery Before Answer`).
+- **Narrative Engine & câu hỏi trung tâm:** `Hybrid: Human Conflict + Transformation` — giải đáp câu hỏi `CK-01..CK-05` giữ hòa khí và mở đường hẹn lại như thế nào hoàn toàn qua ngữ cảnh.
+- **Hai engine & payoff thưởng thức:** **Knowledge Engine:** nắm đúng chức năng từng cụm trong chuỗi hủy–dời–kể lại (`F-01..F-05`). **Entertainment Engine:** tương phản *sitcom* giữa sự nôn nóng của `Gemma` và phản ứng điềm tĩnh của `Cap`, cộng tiếng Foley giòn và *deadpan pause*. **Narrative Engine:** khép vòng từ vỡ kèo thứ Sáu sang buổi café thư giãn sáng thứ Bảy.
+- **Kết quả nhận thức (`Supported Payoff`):** Người xem tự hiểu `5/5` cụm (`F-01..F-05`, `I-01`) và thử trả lời tình huống `Transfer` cuối tập (`U-01` sẽ kiểm thực nghiệm ở `EPIC-038C`).
+- **Hướng đề xuất & đánh đổi:** Chọn **câu chuyện liên hoàn 3 hồi + pha *Transfer* cuối (`10–12` Master Frames tái sử dụng lớp `2.5D`)** thay vì `5` tiểu phẩm rời. *Đánh đổi:* ít thay đổi bối cảnh hơn (`3` bối cảnh: căn hộ Gemma, góc laptop Cap, The Corner Café) nhưng giữ vững tải giờ dưới trần `C3` (`F-06`) và tăng chiều sâu nhân vật.
+- **Dấu ấn & biến thể:** Giữ nhịp *Split-Attention* sạch (`0` SFX nổ đè cụm mục tiêu), bong bóng thoại bật đúng nhịp nhấn, và `1.0s` cắt nhạc *deadpan* ở cú chốt hài.
 
 ### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
 
-- **Packaging và cửa mở:** [Phương án, lời hứa có căn cứ, điều hình/âm đầu tiên truyền tải. Giữ `PACKAGING-EVIDENCE-COMPATIBLE` đến khi Owner duyệt và ghi `PACKAGING-LOCKED`.]
-- **Nhịp & cầu nối độc lập:** [Hướng nhịp, bối cảnh học trước khi cần và giới hạn trùng lặp nếu là series]
-- **Kết & hành động sau câu chuyện:** [CTA, cầu nối tập sau hoặc chủ ý bỏ qua, vị trí và lý do]
+- **Packaging và cửa mở:** Khung mở `0:00–0:20` khớp trực tiếp **Phương án A** (`When Weekend Plans Fall Through`): nửa khung `Gemma` háo hức soi gương cầm túi, nửa khung đồng hồ `17:55` & màn hình laptop `Cap` báo lỗi đỏ + tiếng chuông tin nhắn (`BUZZ!`). Giữ `PACKAGING-EVIDENCE-COMPATIBLE` cho tới khi Owner ký `HG-1` thành `PACKAGING-LOCKED`.
+- **Nhịp & cầu nối độc lập:** Tự hiểu `100%` không cần tập trước (`AX-6`); không nhồi phụ đề Việt cứng lên khung hình (chỉ dùng `CC` tùy chọn).
+- **Kết & hành động sau câu chuyện:** Kết bằng pha **Participate / Transfer (`AX-4`, `AX-7`)** dài `~30s`: đặt người xem vào góc nhìn `POV` gặp tình huống dời hẹn mới, chừa **`4.0s`** im lặng gợi nhớ trước khi đưa `1` câu đáp gợi ý tự nhiên.
 
 ### Module 3 — Trình tự Thông tin, Khả năng hiểu & Tiến triển
 
 | Chặng | Người xem học gì và vì sao quan trọng | Giá trị, kỳ vọng/cảm xúc & lý do đi tiếp | Bằng chứng và cấp thông tin |
 | :--- | :--- | :--- | :--- |
-| [Chặng chủ đạo] | [Điều đã hiểu, thời điểm cấp bối cảnh] | [Thay đổi kỳ vọng/cảm xúc và chất liệu tạo thưởng thức hoặc payoff khi phù hợp; không buộc mỗi chặng có twist/joke] | [Mã nguồn, thiết yếu / bổ trợ / mở rộng] |
+| **Chặng 1 — Vỡ kèo thứ Sáu (`0:00–1:15`)** | Gặp `CK-03` (*Something came up*) & `CK-04` (*Can we take a rain check?*) khi `Cap` kẹt bug lúc `17:55`, kèm gợi ý lịch thứ Bảy để tránh hiểu nhầm từ chối thẳng (`SF-02`) | Háo hức → Hụt hẫng → Tò mò xem `Gemma` phản ứng ra sao và tối thứ Sáu của cô trôi đi thế nào | `F-01`, `F-03`, `I-01` (Thiết yếu) |
+| **Chặng 2 — Tối mưa & Sáng thứ Bảy (`1:15–2:45`)** | Gặp `CK-01` (*I ended up...*), `CK-02` (*It was pretty chill.*) & `CK-05` (*Let's play it by ear.*) khi hai người gặp lại tại *The Corner Café* và kể chuyện tối qua | Ấm áp, hài hước nhẹ (*Gemma* lỡ thức cày phim/nấu ăn hỏng nhẹ nhưng vẫn vui; tương phản *Cap* điềm tĩnh) | `F-02`, `F-04`, `F-05`, `SF-01` (Thiết yếu) |
+| **Chặng 3 — Củng cố & Tự đáp (`2:45–4:15`)** | Tái xuất hiện tự nhiên `5` cụm trong biến thể mới (*Reinforce*) + pha `POV` `4.0s` để người học tự bật câu (*Participate / Transfer*) | Cảm giác *"Ủa, mình hiểu hết và tự nói được rồi!"* (`AX-6`, `AX-7`) | `F-01..F-05`, `U-01` (Thiết yếu) |
 
 ### Module 4 — Bản sắc Hình ảnh, Tư liệu & Visual Payoff
 
-- **Ngôn ngữ thị giác:** [Khung hình, motif, đồ họa, bảng màu và dụng ý; khám phá bằng hình, visual comedy/callback nếu hợp ngách, không chỉ minh họa lời]
+- **Ngôn ngữ thị giác:** *Master-Frame-First* (`vidkit.comic`), tỷ lệ người lớn `7.25–7.75H` (`BP-20`), phân tách rõ ánh sáng ấm của quán café sáng thứ Bảy với ánh đèn màn hình lạnh tối thứ Sáu (`SF-01`).
 - **Điểm nhìn thấy được:**
 
-| Khám phá, giải thích hoặc chuyển biến | Hình cần thấy, loại thể hiện và mã claim/asset | Sẵn sàng / quyền / nhãn công khai | Tầng phụ trách, năng lực và phương án dự phòng |
+| Khám phá / chuyển biến | Hình cần thấy, loại thể hiện & mã | Sẵn sàng / quyền | Tầng phụ trách & dự phòng |
 | :--- | :--- | :--- | :--- |
-| [Payoff] | [Trực tiếp / so sánh / bối cảnh / phục dựng / đồ họa] | [Đã có và đã duyệt / đồ họa dự kiến / năng lực chưa xác minh] | [Bước xác minh, `[TECH-REQUEST]` nếu cần, cách thay thế trung thực] |
+| Hiểu `take a rain check` là dời hẹn | Tin nhắn + icon lịch chuyển từ *Fri 6PM* → *Sat 10AM* (`T5`) | `🟢 CLEARED` (`VA-02`) | Layer 6 prompt Master Frame + `ExtractedBubbleOverlay` |
+| Hiểu `ended up` + `pretty chill` | Khung chia chéo `DiagonalSplit`: dự định đi tiệc vs cảnh mặc đồ ngủ ăn mì xem phim (`T5`) | `🟢 CLEARED` (`VA-02`) | `DiagonalSplitLayer` + `MasterFrameMotion` |
+| Pha `Transfer` cuối tập | Khung `POV` đồng nghiệp rủ đi ăn trưa nhưng kẹt lịch + đồng hồ đếm `4.0s` (`T5`) | `🟢 CLEARED` (`VA-02`) | `DeadpanHold` + `VectorSpeechBubble` |
 
 ### Module 5 — Bản sắc Âm thanh & Trải nghiệm Nghe
 
-- **Thiết kế nghe:** [Giọng, nhạc, môi trường, âm thanh thiết kế theo chặng. Phân biệt tư liệu âm thanh xác thực với minh họa hoặc âm tổng hợp.]
-- **Silence Map:** [Vị trí và chức năng khoảng lặng nếu có, hoặc chủ ý không dùng; anticipation/reveal/reaction nếu hợp ý đồ, không quota. Bàn giao cue và đo âm lượng ở tầng sau.]
+- **Thiết kế nghe:** Giọng `Jessica` + `Mark` (`VA-03`, `CH-6`), nhạc nền lo-fi ấm chuyển nhịp theo 3 chặng, và **bộ Foley SFX `CC0` đa lớp** (mưa rơi bên cửa sổ, tiếng gõ phím gấp, tiếng *ping* tin nhắn, chuông cửa quán café, tiếng đặt tách sứ, tiếng bước chân).
+- **Silence Map:** (1) Ngắt nhạc `0.6s` ngay lúc tin nhắn `"Something came up"` nổ *ping* ở Chặng 1; (2) Khoảng lặng `1.0s` *deadpan* trước câu chốt của `Cap` ở Chặng 2; (3) Khoảng im lặng nền nhẹ `4.0s` ở pha *Participate / Transfer* Chặng 3.
 
 ### Module 6 — Góc nhìn Biên tập, Tiếp cận & Storytelling Fuel
 
-- **Góc nhìn & nguyên liệu:** [Quy tắc ngách, `SF-n` phù hợp, giới hạn và cách ghi nguồn cho người xem]
-- **Audience Contract:** [Kiến thức nền, ngôn ngữ, chức năng thuật ngữ, vùng địa lý xuất hiện dần và tín hiệu hình/âm cần bàn giao]
+- **Góc nhìn & nguyên liệu:** Giữ `SF-01` (tương phản tối thứ Sáu vs sáng thứ Bảy) và `SF-02` (visual cue lịch hẹn để khóa nghĩa `rain check`).
+- **Audience Contract:** Hội thoại tốc độ `A2→B1`, nhấn rõ các từ khóa `CK-01..CK-05` trong kịch bản giọng nhưng không tách rời thành đọc chép; tuyệt đối `0` lời dẫn Việt.
 
 ## 4. QG-3 & 🔴 HG-1
 
-Dùng bảng ACCEPTANCE gốc trong `Docs/Documentary-System/common/workflows/P2_directing-and-creation/WORKFLOW_03_DOCUMENTARY_DIRECTING.md`. Ghi kết quả và bằng chứng riêng cho mỗi mã. Giữ mục 8 chờ cho đến khi có quyết định thực tế.
-
 | Mã | Kết quả và bằng chứng tại Blueprint |
 | :--- | :--- |
-| `[QG3-CRIT-1]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-2]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-3]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-4]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-5]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-6]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-7]` | [Kết quả, tham chiếu] |
-| `[QG3-CRIT-8]` | ⚪ Pending — chờ quyết định của Owner |
+| `[QG3-CRIT-1]` | Pass — Bám `01_EDITORIAL_DIRECTION v1.0` & `02_SOURCE_DOSSIER v1.0`; giữ điều kiện khóa `VA-04` trước `HG-2` |
+| `[QG3-CRIT-2]` | Pass — `Narrative Engine` + `6` modules đầy đủ, không viết lời thoại hay shot list |
+| `[QG3-CRIT-3]` | Pass — `Module 3` bảo đảm tự hiểu `100%` không cần bản dịch (`CH-2`, `AX-1..AX-7`) |
+| `[QG3-CRIT-4]` | Pass — Mọi Visual Payoff bám `F-01..F-05` & giới hạn `10–12` Master Frames (`F-06`) |
+| `[QG3-CRIT-5]` | Pass — `Module 5` thiết kế rõ Foley SFX & `3` điểm *Silence Map* |
+| `[QG3-CRIT-6]` | Pass — `Packaging` khớp khung mở `0:00–0:20`, giữ `PACKAGING-EVIDENCE-COMPATIBLE` chờ `HG-1` |
+| `[QG3-CRIT-7]` | Pass — Bàn giao rõ ràng sang Layer 4 (`architect-story`) |
+| `[QG3-CRIT-8]` | ⚪ Pending — chờ quyết định của Owner tại `🔴 HG-1` |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** [Chờ Owner]
+- **Ngày và lời duyệt:** [Chờ Owner duyệt hướng Blueprint `Long 16:9` & `Packaging` Phương án A]
 - **Hướng được duyệt, phiên bản và điều kiện:** [Chờ Owner]
-- **Packaging và `REVALIDATION_SCOPE` (nếu đổi trọng yếu):** [Lời hứa được duyệt, tầng/biến thể bị tác động]
+- **Packaging và `REVALIDATION_SCOPE`:** [Chờ Owner khóa `PACKAGING-LOCKED`]
