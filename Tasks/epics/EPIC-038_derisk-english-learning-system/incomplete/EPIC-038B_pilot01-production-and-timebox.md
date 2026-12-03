@@ -76,9 +76,9 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã nhận và kiểm duyệt **đạt `MF-01..MF-08B`** (`MF-06` quyển lịch không chữ + Cap deadpan, `MF-07` cửa khóa xích `CLOSED`, `MF-08A` chợ nghệ thuật *lưu ý crop bỏ chi tiết nắm tay mép dưới*, `MF-08B` ôm tranh + ống cuộn) lưu tại `pilot01-weekend-plans/assets/images/`. Từ chối tấm `9cd1b4b5` làm `MF-10` vì sai bối cảnh POV bàn làm việc & thừa Cap.
+- **Last verified result (`2026-12-03`):** Đã nhận và kiểm duyệt **đạt đủ khung `MF-06..MF-10`** (`MF-09` phố nắng ôm cuộn tranh `9c4bc116`, `MF-10` POV bàn làm việc sạch chữ `368f5d83`, giữ `1784a3f7` có bubble làm dự phòng ở `alternates/`), nâng tổng số khung đã lưu tại `assets/images/` lên đủ **`MF-01..MF-10`** (`11/11`). Owner đang gen lại `6` cảnh đầu để nâng đồng bộ hơn nữa.
 - **Unchecked criteria:**
-  - Còn thiếu **`2` Master Frames cuối (`MF-09` rời chợ cất điện thoại & `MF-10` POV bàn làm việc văn phòng chỉ có Gemma ở cửa)** để đủ bộ hình `100%`.
+  - Chờ nhận bộ `6` cảnh đầu mới Owner đang gen lại để kiểm & thay vào `assets/images/` nếu tốt hơn.
   - `VA-04` (`SFX-01..07` + `BGM-01` `CC0`) và `3` block thoại ElevenLabs (`long/en/05b`, `short/en/05b`) chờ hoàn tất trước `QG-7 PASS` & `HG-2`.
-- **Blocker:** Chờ Owner gen nốt **`MF-09`**, **`MF-10`**, audio ElevenLabs (`05b`) và chốt file `VA-04` (`CC0`).
-- **Next action:** Kiểm duyệt `MF-09` & `MF-10` khi Owner gửi, cập nhật `VA-02`/`VA-04` + bảng `MF-08A/B` trong `long/06`, chạy `QG-7 PASS` → `HG-2` → dựng `.mkv`.
+- **Blocker:** Chờ Owner gửi bộ `6` cảnh đầu mới, audio ElevenLabs (`05b`) và chốt file `VA-04` (`CC0`).
+- **Next action:** Đối chiếu bộ `6` cảnh đầu mới của Owner, cập nhật `VA-02`/`VA-04` + bảng `MF-08A/B` trong `long/06`, chạy `QG-7 PASS` → `HG-2` → dựng `.mkv`.
