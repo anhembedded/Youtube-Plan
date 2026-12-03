@@ -106,3 +106,14 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 - **PERSPECTIVE:** SC-3 của VP-025_vi có `"tilt": false`, không gọi PERSPECTIVE lần nào; không `scenes*.json` nào trong repo dùng `"tilt": true` hoặc `tilt_deg`. Pillow 61 ms mỗi lần ở 1080×1920; OpenCV 1,5 ms với alpha thẳng (viền lem) nhưng 59 ms khi nhân alpha trước bằng float. Không có video hưởng lợi nên không làm.
 - **Làm mờ Gauss (owner duyệt 2026-12-03, sau số đo dưới đây chưa viết mã):** Pillow gần như không đổi theo bán kính (khoảng 43 ms ở 1080×1920, 105 đến 120 ms ở 2048×2048). `cv2.GaussianBlur` nhanh ở bán kính nhỏ (r 5 đến 7: 14 ms, nhanh gấp 3 đến 8 lần), ngang ở r 16, và **chậm hơn nhiều ở bán kính lớn** (r 46: 303 đến 538 ms; r 110: 1,8 đến 2,2 s). Chênh lệch điểm ảnh so với Pillow: tối đa 3 trên 255, trung bình dưới 0,2. Ở SC-3 bốn chỗ làm mờ tốn nhất là `_bloom` (r khoảng 7), `_reflection` (r khoảng 15), `_hatch_land` (r khoảng 5) và nền sáng ở `paint_clean_dark_chart` (r khoảng 46); chỉ hai chỗ đầu có lợi, ước tiết kiệm vài chục ms mỗi khung, khoảng vài phần trăm một cảnh bản đồ ngắn, không đủ để cả video từ −22% lên −26%. Khác biệt lớn hơn cần làm mờ trên ảnh thu nhỏ (xấp xỉ, không phải bản sao của Pillow), việc cần owner duyệt riêng.
 - **Kết luận:** AC2 của H vẫn chưa đạt đích 26% (đo được −22% cả video, chưa phải cả lần dựng `--quality final`). Quyết định đang chờ owner: chấp nhận số đo hiện có, hoặc duyệt làm mờ ảnh thu nhỏ, hoặc đo lại cả lần dựng `--quality final` rồi quyết.
+
+**Đo cả lần dựng `--quality final` (2026-12-03, VP-025_vi, 67 s, `video-build --quality final --scene-cache off`, máy cloud 4 nhân, mỗi bản 2 lần xen kẽ cũ, mới, cũ, mới, mỗi bản một thư mục riêng, OpenCV 5.1.0 cài tạm ở `/tmp`):** bản cũ là mã ngay trước warper OpenCV (commit `bc93284`, Pillow `Affine.warp`); bản mới là mã hiện tại (`CvImageWarper`).
+
+| Bản | Lần 1 | Lần 2 | Trung bình | Pha "render and encode" (lần 1, lần 2) |
+| :--- | :-: | :-: | :-: | :-: |
+| Cũ (Pillow) | 135,8 s | 133,4 s | 134,6 s | 131,6 s, 129,3 s |
+| Mới (OpenCV warp) | 117,0 s | 116,9 s | 116,9 s | 112,8 s, 112,4 s |
+
+Bớt **13,2%** cả lần dựng và **13,6%** pha vẽ và mã hóa (trung bình hai lần; hai lần mỗi bản chênh nhau dưới 2%). **Chưa đạt đích 26%** của S1 (đích ước từ hồ sơ vẽ, chưa từng đo cả lần dựng). Bốn mốc đo khác nhau: `video-frame` cho −22% (chưa trừ hết nhiễu khởi động), cả lần dựng sớm là −8% (một lần), nay −13%. Hạn chế: một máy, một video, hai lần mỗi bản; chưa so điểm ảnh của hai video (lần trước PSNR 48,9 dB trung bình, 41,8 dB thấp nhất).
+
+Quyết định cần owner cho AC2: chấp nhận −13% (đích 26% là ước từ hồ sơ, chưa phải tiêu chí đo; chỉ owner được đổi), hoặc duyệt làm mờ ảnh thu nhỏ ở bản đồ để thêm vài phần trăm, hoặc giữ H mở.
