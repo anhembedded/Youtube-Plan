@@ -1,0 +1,76 @@
+# EPIC-039H — Đưa lớp nền đã chọn vào vidkit (theo kết quả EPIC-039C và lựa chọn của owner)
+
+**Status:** 🔵 Backlog
+**Task type:** Execution
+**Reasoning demand:** High — thêm bộ vẽ hoặc bộ lọc mới sau cổng có sẵn, giữ ảnh vàng
+**Readiness:** Blocked — chờ kết quả EPIC-039C và owner trả lời các câu hỏi gói mới
+**Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
+**Risk:** 🟡 — bộ vẽ mới cho hình khác ảnh vàng
+**Size:** L
+**Epic:** [EPIC-039](../README.md)
+**Gate:** Implement (bộ công cụ)
+**Depends on:** [EPIC-039C](EPIC-039C_spike-infrastructure.md), câu hỏi owner của C
+
+---
+
+## 1. Context and problem
+
+### 1.1 Context
+Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §5.7).
+
+### 1.2 Core problems (PRB-1, PRB-2...)
+| ID | Problem statement | Root cause / Failure mode | Affects |
+| :--- | :--- | :--- | :--- |
+| PRB-1 | Xem PRB-1..4 của EPIC-039C | — | thời gian dựng, chất lượng hình |
+
+### 1.3 Required inputs
+| Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
+| :--- | :--- | :--- | :--- |
+| `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | khuyến nghị | Authoritative | sau C |
+| .agents/rules/vidkit-code-rules.md | §1, §2, §5.7 | Authoritative | main |
+
+### 1.4 Scope
+- **In-scope:** cài đặt mới sau cổng `Canvas` hoặc bộ lọc; chọn bằng tham số; gói khai trong `pyproject.toml` như owner chọn
+- **Out-of-scope:** gói owner không chọn
+- **Invariants to preserve:** tệp mã tối đa 400 dòng, hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; `core`, `scene`, `fx` thuần (không đọc ghi tệp); chỉ `project` nối bộ phận cụ thể; test bốn mức (unit, module, integration, regression), mỗi `VK-nn` có test; lỗi có `pointer` và `fix`; không thêm gói bên thứ ba khi owner chưa duyệt; ảnh vàng (golden) không đổi trừ khi có lý do ghi ở `GOLDEN.md`; tài liệu SPEC, SAD, USAGE, KEYS, Vocabulary đổi cùng commit; Pillow vẫn là mặc định cho tới khi owner đổi
+
+## 2. Evaluation criteria (CR-1, CR-2...)
+| ID | Criterion | Target & Measurement | Addresses |
+| :--- | :--- | :--- | :--- |
+| CR-1 | Tốc độ | đạt số đo ở C | PRB-1 |
+| CR-2 | Hình | owner xem trên điện thoại | PRB-1 |
+
+## 3. Acceptance criteria
+- [ ] 1. Cài đặt mới qua test hợp đồng của cổng (CR-1, C3)
+- [ ] 2. Đo lại 4 cảnh chậm đạt số ở C (CR-2)
+- [ ] 3. Ảnh vàng của cài đặt cũ không đổi (CR-2)
+
+## 4. Approach
+
+### 4.1 Selected solution
+- **Locked option / approach:** Theo câu trả lời owner sau C
+- **Rationale:** Thêm gói cần owner
+- **Decision / authority reference:** S1 (EPIC-039)
+
+### 4.2 Execution plan
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | theo S1 (EPIC-039) | Planner điền sau owner | — |
+
+### 4.3 Conditional handling and stop conditions
+- **Conditional handling:** None — any deviation triggers a stop condition.
+- **Stop conditions:** dừng nếu cần gói owner chưa duyệt
+
+## 5. Output
+| File or place | Change |
+| :--- | :--- |
+| `tools/vidkit/` | mã, test, pyproject |
+
+## 6. Verification
+| AC | Check method | Expected result | Evidence | Actual result |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | `python3 tools/vidkit/run_tests.py` | OK | Not done | Not done |
+| 2 | đo 4 cảnh | đạt | Not done | Not done |
+| 3 | so ảnh vàng | không đổi | Not done | Not done |
+
+- **Independent review:** Pending — EPIC-039I

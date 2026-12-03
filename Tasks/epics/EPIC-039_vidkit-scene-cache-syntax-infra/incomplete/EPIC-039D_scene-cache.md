@@ -1,0 +1,78 @@
+# EPIC-039D — Dựng lại chỉ cảnh đã đổi (đệm theo cảnh)
+
+**Status:** 🔵 Backlog
+**Task type:** Execution
+**Reasoning demand:** High — đệm sai cho ra video cũ mà không báo
+**Readiness:** Draft — chờ thiết kế EPIC-039A và rà EPIC-039B chốt; khi chốt, Planner điền lại §1.3, §4.1, §4.2 theo bản thiết kế của EPIC-039A
+**Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
+**Risk:** 🔴 — đoạn đệm lỗi thời lọt vào bản cuối
+**Size:** L
+**Epic:** [EPIC-039](../README.md)
+**Gate:** Implement (bộ công cụ)
+**Depends on:** [EPIC-039A](EPIC-039A_design-cache-syntax-infra.md), [EPIC-039B](EPIC-039B_review-design.md)
+
+---
+
+## 1. Context and problem
+
+### 1.1 Context
+PRB-1 của A: sửa một cảnh vẽ lại cả video.
+
+### 1.2 Core problems (PRB-1, PRB-2...)
+| ID | Problem statement | Root cause / Failure mode | Affects |
+| :--- | :--- | :--- | :--- |
+| PRB-1 | Xem PRB-1 của EPIC-039A | — | thời gian của owner |
+
+### 1.3 Required inputs
+| Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
+| :--- | :--- | :--- | :--- |
+| bản thiết kế EPIC-039A viết ở `Docs/Decisions/` | phần của task này | Authoritative | sau EPIC-039B |
+| .agents/rules/vidkit-code-rules.md | §1 đến §10 | Authoritative | main |
+
+### 1.4 Scope
+- **In-scope:** dấu vân tay mỗi cảnh, thư mục đệm, ghép đoạn, lệnh báo cảnh nào dựng lại, dọn đệm cũ; test dựng từng phần bằng dựng toàn bộ
+- **Out-of-scope:** đổi cú pháp (E, F, G)
+- **Invariants to preserve:** tệp mã tối đa 400 dòng, hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; `core`, `scene`, `fx` thuần (không đọc ghi tệp); chỉ `project` nối bộ phận cụ thể; test bốn mức (unit, module, integration, regression), mỗi `VK-nn` có test; lỗi có `pointer` và `fix`; không thêm gói bên thứ ba khi owner chưa duyệt; ảnh vàng (golden) không đổi trừ khi có lý do ghi ở `GOLDEN.md`; tài liệu SPEC, SAD, USAGE, KEYS, Vocabulary đổi cùng commit; tệp ra giống dựng toàn bộ
+
+## 2. Evaluation criteria (CR-1, CR-2...)
+| ID | Criterion | Target & Measurement | Addresses |
+| :--- | :--- | :--- | :--- |
+| CR-1 | Thời gian khi sửa 1/5 cảnh | đích do A đặt | PRB-1 |
+| CR-2 | Giống dựng toàn bộ | so băm khung hoặc khung | PRB-1 |
+
+## 3. Acceptance criteria
+- [ ] 1. `video-build` chỉ vẽ lại cảnh có dấu vân tay đổi và in danh sách cảnh dựng lại (CR-1, C3)
+- [ ] 2. Test integration: dựng từng phần sau khi sửa một cảnh ra cùng khung như dựng toàn bộ (CR-2)
+- [ ] 3. Đo thời gian khi sửa 1 trong 5 cảnh của VP-025_vi so với mốc của A (CR-2)
+- [ ] 4. USAGE, SPEC, SAD cập nhật (CR-2)
+
+## 4. Approach
+
+### 4.1 Selected solution
+- **Locked option / approach:** Theo bản thiết kế của EPIC-039A
+- **Rationale:** Chốt ở A, rà ở B
+- **Decision / authority reference:** bản thiết kế của EPIC-039A
+
+### 4.2 Execution plan
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | theo bản thiết kế của EPIC-039A | Planner điền sau B | — |
+
+### 4.3 Conditional handling and stop conditions
+- **Conditional handling:** None — any deviation triggers a stop condition.
+- **Stop conditions:** dừng nếu khung khác dựng toàn bộ
+
+## 5. Output
+| File or place | Change |
+| :--- | :--- |
+| `tools/vidkit/` | mã, test, tài liệu |
+
+## 6. Verification
+| AC | Check method | Expected result | Evidence | Actual result |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | `python3 tools/vidkit/run_tests.py` | bốn mức OK | Not done | Not done |
+| 2 | test integration so khung | giống | Not done | Not done |
+| 3 | đo VP-025_vi | đạt CR-1 | Not done | Not done |
+| 4 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
+
+- **Independent review:** Pending — EPIC-039I

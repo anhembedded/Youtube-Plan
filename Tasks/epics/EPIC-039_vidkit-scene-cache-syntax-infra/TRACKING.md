@@ -1,0 +1,72 @@
+# EPIC-039 — Tracking
+
+- **Epic:** [README](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** None — no deadline (Clarify C4).
+- **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
+
+---
+
+## 1. Schedule (Gantt)
+
+Các bar là ngày dự kiến. A và C chạy song song; D, E, F, G chạy một chuỗi sau B; H chờ owner sau C.
+
+```mermaid
+gantt
+    title EPIC-039 - vidkit dung lai theo canh, cu phap, lop nen
+    dateFormat  YYYY-MM-DD
+    axisFormat  %d/%m
+    todayMarker stroke-width:2px,stroke:#d33,opacity:0.6
+
+    section Phases
+    Lap epic                                :done, s1, 2026-12-03, 1d
+
+    section Design and spike
+    EPIC-039A Thiet ke chung                 :a, 2026-12-04, 2d
+    EPIC-039B Ra doc lap thiet ke            :b, after a, 1d
+    EPIC-039C Do lop nen thay the            :c, 2026-12-04, 2d
+
+    section Work
+    EPIC-039D Dung lai theo canh             :d, after b, 3d
+    EPIC-039E Ten hieu ung don vi mac dinh   :e, after d, 2d
+    EPIC-039F Moc theo loi doc               :f, after e, 2d
+    EPIC-039G Shots mac dinh va chuyen canh  :g, after f, 3d
+    EPIC-039H Dua lop nen vao vidkit         :h, after c, 3d
+
+    section Close
+    EPIC-039I Ra doc lap va do lai           :i, after g, 1d
+    Dong epic                                :milestone, m1, after i, 0d
+```
+
+---
+
+## 2. Task matrix
+
+| Id | Task | Branch / PR | Risk | Status | Target / Merged |
+| :--- | :--- | :--- | :-: | :--- | :--- |
+| [EPIC-039A](incomplete/EPIC-039A_design-cache-syntax-infra.md) | Thiet ke chung | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-039B](incomplete/EPIC-039B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-039C](incomplete/EPIC-039C_spike-infrastructure.md) | Do lop nen thay the | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-039D](incomplete/EPIC-039D_scene-cache.md) | Dung lai theo canh | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Ten hieu ung, don vi, mac dinh | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Moc theo loi doc | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh va chuyen canh | `main` / không PR | 🔴 | 🔵 Backlog | — |
+| [EPIC-039H](incomplete/EPIC-039H_adopt-infrastructure.md) | Dua lop nen vao vidkit | `main` / không PR | 🟡 | 🔵 Backlog | — |
+| [EPIC-039I](incomplete/EPIC-039I_review-and-remeasure.md) | Ra doc lap va do lai | `main` / không PR | 🟡 | 🔵 Backlog | — |
+
+---
+
+## 3. Log
+
+| Date | Item | Event and outcome |
+| :--- | :--- | :--- |
+| 2026-12-03 | Scaffold | Owner chọn C và các đề xuất lớp nền (SRC-547); 9 task: A thiết kế, B rà, C đo lớp nền, D đến H cài đặt, I rà và đo lại. |
+
+---
+
+## 4. Blockers and dependencies
+
+| Blocker or dependency | Tasks affected | Resolution / owner | Status |
+| :--- | :--- | :--- | :--- |
+| bản thiết kế của EPIC-039A đạt rà | D, E, F, G | EPIC-039B | 🟡 Open |
+| Owner chọn gói mới sau số đo | H | Câu hỏi của EPIC-039C, owner | 🟡 Open |
