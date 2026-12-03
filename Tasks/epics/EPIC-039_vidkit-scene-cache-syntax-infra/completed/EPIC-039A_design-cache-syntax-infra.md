@@ -92,7 +92,7 @@ Owner chọn C (2026-12-03): làm cả dựng lại theo cảnh lẫn sửa cú 
 | 3 | `python3 .github/scripts/check_docs.py` | OK | Q-051 đến Q-054 ở `Docs/README.md` §5; guard chạy ở bước đóng | Pass |
 | 4 | đọc README của epic | DoR của D–G điền được | D-205 §3.3 chốt thứ tự D, E, F, G, H; DoR của D–G còn `Draft`, Planner điền sau EPIC-039B | Partial: thứ tự và phạm vi chốt, DoR chưa điền (đúng quy trình: sau khi rà) |
 
-- **Independent review:** Pending — [EPIC-039B](../incomplete/EPIC-039B_review-design.md) rà trong ngữ cảnh mới; EPIC-039A chưa được dùng để mở D đến G cho tới khi B qua
+- **Independent review:** Pending — [EPIC-039B](../completed/EPIC-039B_review-design.md) rà trong ngữ cảnh mới; EPIC-039A chưa được dùng để mở D đến G cho tới khi B qua
 
 ## Notes
 - Mốc cho CR-1 và C ở D-205 §1. Phát hiện làm đổi thiết kế: lớp nền ít đổi hơn dự kiến (S1): chỗ chậm nhất là `Affine.warp` của Pillow, không phải chữ hay gradient; Skia không có lợi ở chỗ nóng.

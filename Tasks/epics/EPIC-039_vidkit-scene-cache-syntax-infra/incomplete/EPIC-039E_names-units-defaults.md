@@ -9,7 +9,7 @@
 **Size:** M
 **Epic:** [EPIC-039](../README.md)
 **Gate:** Implement (bộ công cụ)
-**Depends on:** [EPIC-039A](../completed/EPIC-039A_design-cache-syntax-infra.md), [EPIC-039B](EPIC-039B_review-design.md), [EPIC-039D](EPIC-039D_scene-cache.md) (dấu vân tay tính trên dạng cảnh đã chuẩn hóa)
+**Depends on:** [EPIC-039A](../completed/EPIC-039A_design-cache-syntax-infra.md), [EPIC-039B](../completed/EPIC-039B_review-design.md), [EPIC-039D](EPIC-039D_scene-cache.md) (dấu vân tay tính trên dạng cảnh đã chuẩn hóa)
 
 ---
 

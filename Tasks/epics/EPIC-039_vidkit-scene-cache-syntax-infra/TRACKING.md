@@ -23,7 +23,7 @@ gantt
 
     section Design and spike
     EPIC-039A Thiet ke chung                 :done, a, 2026-12-03, 1d
-    EPIC-039B Ra doc lap thiet ke            :b, after a, 1d
+    EPIC-039B Ra doc lap thiet ke            :done, b, 2026-12-03, 1d
     Thiet ke duyet                           :milestone, mb, after b, 0d
     EPIC-039C Do lop nen thay the            :done, c, 2026-12-03, 1d
 
@@ -47,7 +47,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-039A](completed/EPIC-039A_design-cache-syntax-infra.md) | Thiet ke chung | `main` / không PR | 🔴 | ✅ Done | 2026-12-03 |
-| [EPIC-039B](incomplete/EPIC-039B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🟡 In progress | — |
+| [EPIC-039B](completed/EPIC-039B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
 | [EPIC-039C](completed/EPIC-039C_spike-infrastructure.md) | Do lop nen thay the | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
 | [EPIC-039D](incomplete/EPIC-039D_scene-cache.md) | Dung lai theo canh | `main` / không PR | 🔴 | 🔵 Planned | — |
 | [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Ten hieu ung, don vi, mac dinh | `main` / không PR | 🟡 | 🔵 Planned | — |
@@ -64,6 +64,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-03 | EPIC-039A | D-205 viết (Proposed): thiết kế đệm theo cảnh, cú pháp, lớp nền; Q-051 đến Q-054 cho owner; SPEC VK-145 đến VK-155 ở mức S. Chờ EPIC-039B rà. |
 | 2026-12-03 | EPIC-039C | S1: `Affine.warp` bằng OpenCV nhanh 6 đến 10 lần; Skia, mô hình tách nền khác, numpy âm thanh không đề xuất; Q-054 cho owner. |
+| 2026-12-03 | EPIC-039B | Ba lần rà độc lập D-205, không còn lỗi chặn; owner trả lời Q-051 đến Q-054 (SRC-548). D, E, F, G chờ Planner điền DoR. |
 | 2026-12-03 | Scaffold | Owner chọn C và các đề xuất lớp nền (SRC-547); 9 task: A thiết kế, B rà, C đo lớp nền, D đến H cài đặt, I rà và đo lại. |
 
 ---
@@ -72,5 +73,5 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| D-205 đạt rà | D, E, F, G | EPIC-039B | 🟡 Open |
+| D-205 đạt rà | D, E, F, G | EPIC-039B (xong 2026-12-03) | ✅ Closed |
 | Owner chọn gói mới sau số đo | H | Câu hỏi của EPIC-039C, owner | 🟡 Open |

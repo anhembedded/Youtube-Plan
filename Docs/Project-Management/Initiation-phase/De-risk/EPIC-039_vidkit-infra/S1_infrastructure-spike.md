@@ -11,7 +11,7 @@
 | ID | Câu hỏi | Kết luận | Tác động |
 | :--- | :--- | :--- | :--- |
 | S1-1 | Chỗ nào trong lúc vẽ chậm nhất | Hàm làm méo ảnh `Affine.warp` (Pillow, 142 đến 148 ms mỗi lần) và làm mờ (Pillow, 51 ms) | Hai chỗ này là đích thay |
-| S1-2 | OpenCV thay `Affine.warp` được không | Nhanh gấp 6 đến 10 lần, sai khác trung bình 0,2 đến 0,5 trên thang 255 | Đề xuất làm; ước tính bớt khoảng 26% thời gian vẽ và mã hóa của VP-025_vi (chưa đo cả lần dựng; chỉ cho lớp trong suốt, xem giới hạn) |
+| S1-2 | OpenCV thay `Affine.warp` được không | Nhanh gấp 6 đến 10 lần, sai khác trung bình 0,2 đến 0,5 trên thang 255 | Đề xuất làm; ước tính bớt khoảng 26% thời gian vẽ và mã hóa (gồm cả làm mờ bằng OpenCV, chưa duyệt; chỉ `Affine.warp` khoảng 30% thời gian vẽ, xem D-205 §2.4) của VP-025_vi (chưa đo cả lần dựng; chỉ cho lớp trong suốt, xem giới hạn) |
 | S1-3 | Skia thay Pillow được không | Không có lợi ở chỗ nóng: làm mờ cả khung chậm hơn OpenCV 9 lần; chữ và gradient không đẹp hơn thấy được | Không đề xuất |
 | S1-4 | Mô hình tách nền khác | Ba mô hình nhẹ hơn cho hình gần như giống nhau trên một ảnh minh họa; mô hình đang dùng không chạy được ở đây (hết bộ nhớ) | Không đề xuất đổi |
 | S1-5 | Đọc độ to âm thanh bằng numpy | Nhanh gấp khoảng 42 lần nhưng chỉ tiết kiệm 0,23 s mỗi lần đọc | Không đề xuất |

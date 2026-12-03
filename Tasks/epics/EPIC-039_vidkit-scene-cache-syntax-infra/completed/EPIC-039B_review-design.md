@@ -1,6 +1,6 @@
 # EPIC-039B — Rà độc lập thiết kế D-205
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-03)
 **Task type:** Review
 **Reasoning demand:** Medium — đối chiếu thiết kế với mã, quy tắc và video đang làm
 **Readiness:** Ready
@@ -41,7 +41,7 @@ Quy tắc vidkit §7: thiết kế do người khác rà, ngữ cảnh mới, ch
 
 ## 3. Acceptance criteria
 - [x] 1. Nhật ký rà có lỗi phân loại chặn, cần sửa, nhỏ (CR-1, C3)
-- [ ] 2. Mọi lỗi chặn đã sửa và rà lại (CR-1)
+- [x] 2. Mọi lỗi chặn đã sửa và rà lại (CR-1)
 
 ## 4. Approach
 
@@ -69,9 +69,10 @@ Quy tắc vidkit §7: thiết kế do người khác rà, ngữ cảnh mới, ch
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | đọc nhật ký rà | có ba nhóm | [D-205 §7](../../../../Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md): 4 chặn, 8 cần sửa, mục nhỏ | Pass |
-| 2 | đọc nhật ký rà | 0 lỗi chặn mở | Not done | Not done |
+| 2 | đọc nhật ký rà | 0 lỗi chặn mở | [D-205 §7](../../../../Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md): rà lần 3 không còn lỗi chặn; các mục cần sửa đã sửa | Pass |
 
-- **Independent review:** Pending — lần 1 xong (nhật ký ở Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md §7), chờ rà lại bản sửa; độc lập về ngữ cảnh, không độc lập về mô hình
+- **Independent review:** Completed — ba lần rà độc lập về ngữ cảnh (không độc lập về mô hình), nhật ký ở Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md §7
 
-## Resume (optional; while unfinished)
-Rà lần 1 xong (2026-12-03, tác tử Sonnet ngữ cảnh mới): 4 lỗi chặn B1 đến B4 và 8 mục cần sửa, đều đã sửa trong D-205, SPEC (VK-145, 147, 149, 151, 152, 155), S1 và Vocabulary; nhật ký ở D-205 §7. Chưa xong: tiêu chí 2, **rà lại bản sửa** bằng tác tử mới (kiểm B1 đến B4 và N1, N2, N5, N7 đã được sửa đúng, không sinh lỗi mới). Việc kế: chạy rà lại, ghi kết quả vào D-205 §7, rồi đóng B; sau đó Planner điền DoR của D đến G.
+## Notes
+- Ba lần rà tìm 4 lỗi chặn (phụ đề trong cảnh, đường bao `react` theo cả tệp, thời điểm tuyệt đối, băm tệp) rồi 4 lỗi chặn do bản sửa (pha dưới khung, đường bao nhạc, ước tính cặp cảnh), cuối cùng không còn lỗi chặn. Đã sửa hết trong D-205, SPEC, S1.
+- Còn mở cho D: bảng CR-1 theo từng cảnh thật và số lớp `fx` thật, đo cỡ ffv1 (ghi ở D-205 §2.4, §3.1).
