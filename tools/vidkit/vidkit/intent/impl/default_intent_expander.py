@@ -37,6 +37,8 @@ def _card_layer(lines: tuple[str, ...] | dict, pack_card: dict, span: list, ptr:
             raise VidkitError("card layout is out of range", file=file or None, scene=scene, pointer=ptr, fix="use y and opacity from 0 to 1, a positive size up to 4096 and an ordered column inside the frame")
         return {"fx": "FX-07", **effective}
     styles = pack_card.get("line_styles", ["title", "body"])
+    if any(key not in pack_card for key in ("y", "size", "column", "opacity", "panel")) or not isinstance(styles, (list, tuple)) or not styles:
+        raise VidkitError("pack.card is incomplete", file=file or None, scene=scene, pointer=ptr, fix="define y, size, column, opacity and panel in pack.card")
     return {
         "fx": "FX-07", "span": span, "y": pack_card["y"], "size": pack_card["size"],
         "column": pack_card["column"], "opacity": pack_card["opacity"], "panel": pack_card["panel"],
@@ -61,6 +63,8 @@ def _credit_layer(cid: str | dict, pack_credit: dict, credits: dict, span: list,
         )
     rec = credits[cid]
     pos = pack_credit.get("right", pack_credit) if rec.get("at") == "right" else pack_credit
+    if not isinstance(pos, dict) or any(key not in pos for key in ("y", "x", "size")) or any(key not in rec for key in ("category", "badge", "text")):
+        raise VidkitError("credit defaults or registry entry are incomplete", file=file or None, scene=scene, pointer=ptr, fix="define x, y and size in pack.credit and category, badge and text in registry.credits")
     return {
         "fx": "FX-19", "category": rec["category"], "badge": rec["badge"],
         **({"country": pack_credit["country"]} if "country" in pack_credit else {}), "text": rec["text"],
@@ -70,6 +74,8 @@ def _credit_layer(cid: str | dict, pack_credit: dict, credits: dict, span: list,
 
 
 def _map_layer(m: dict, pack_map: dict, places_reg: dict, regions_reg: dict, span: list, ptr: str, scene: str, file: str) -> dict:
+    if any(key not in pack_map for key in ("style", "look", "fill", "tilt", "label_scale", "border_policy", "subtitle_top", "push", "land_dataset", "border_dataset")):
+        raise VidkitError("pack.map is incomplete", file=file or None, scene=scene, pointer=ptr, fix="define the map defaults in pack.map")
     places = []
     for name in m.get("places", []):
         if name not in places_reg:
@@ -326,6 +332,8 @@ def resolve_named_transition(name: str, transitions: dict[str, dict],
     """
     import difflib
     if name in transitions:
+        if not isinstance(transitions[name], dict):
+            raise VidkitError(f"transition {name!r} must be an object", file=file or None, scene=scene or None, pointer=pointer or None, fix="define the transition as an object")
         return dict(transitions[name])
     near = difflib.get_close_matches(name, list(transitions), n=1, cutoff=0.5)
     fix = f"use {near[0]!r}" if near else f"choose one of {sorted(transitions) or ['dissolve']}"

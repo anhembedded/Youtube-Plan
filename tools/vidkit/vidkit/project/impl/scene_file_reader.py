@@ -112,7 +112,7 @@ class SceneFileReader(SceneReader):
         pictures = dict(data.get("pictures", {})) if isinstance(data.get("pictures", {}), dict) else {}
         clips = dict(data.get("clips", {})) if isinstance(data.get("clips", {}), dict) else {}
 
-        raw_scenes, intent_reports = expand_intent_scenes(data, file, diags) if top_ok else (data.get("scenes", []), {})
+        raw_scenes, intent_reports = expand_intent_scenes(data, file, diags, where) if top_ok else (data.get("scenes", []), {})
         scenes = tuple(replace(self._parse_scene(s, k, str(origins[k] if k < len(origins) else file), diags, where[k] if k < len(where) else None, intent_reports.get(k, ())), error_origin=error_where[k] if k < len(error_where) else None) for k, s in enumerate(raw_scenes) if isinstance(s, dict)) if top_ok else ()
         join = self._parse_join(data.get("join"), file, diags)
         loudness = self._parse_loudness(data.get("loudness"), file, diags)

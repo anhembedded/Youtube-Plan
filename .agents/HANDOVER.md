@@ -1,17 +1,24 @@
-# Handover — EPIC-039 (vidkit: per-scene cache, syntax, infrastructure)
+# Handover — EPIC-039 (2026-12-03)
 
-Written 2026-12-03 by the outgoing assistant at the owner's request ("push current status so another AI continues"). Delete this file when the work is taken over and the Resume sections are current.
+Owner requested direct commit/push to `main` and handoff to another AI. Continue EPIC-039; do not mark it complete until its acceptance criteria and independent review are satisfied. Read each unfinished task's `## Resume` and `review-D-H.md` first.
 
-## State (all on `main`)
-- **A, B, C, D done** (D-205; scene cache, default off; measured on VP-025_vi: warm 53%, one edited scene 76% of baseline, break-even after ~2 edit builds).
-- **E, F, H partial**, **G partial**: each task file under `Tasks/epics/EPIC-039_vidkit-scene-cache-syntax-infra/incomplete/` has a `## Resume` with the exact open criteria. In short: E AC2 (one unit system) needs a Planner/owner decision; F AC2 lacks `pointer`, AC3 proven only at resolver level; H gives 8% speed-up (target 26%), owner phone check pending, blur untouched; G: `video-scenes-migrate` exists, VP-025_vi migrates 0 of 5 scenes until the `shots` vocabulary gains `ease`, multi-key cameras, optional `country`, span margins, `edge`/`panel`.
-- **I partly done:** the independent review exists at `Tasks/epics/EPIC-039_vidkit-scene-cache-syntax-infra/review-D-H.md` (2 blocking, 10 needs fixing, 9 minor; same-model, independent in context only). Blocking: B1 map data (.geojson) not in the scene fingerprint; B2 clip folders hashed by name only (stale frames possible). Nothing from it is fixed yet. Then remeasure and decide default-on (keep off until B1, B2 are fixed).
+## Verified state
 
-## Next actions, in order
-1. Run `python3 tools/vidkit/run_tests.py`, `python3 .github/scripts/status_page.py`, `python3 .github/scripts/check_docs.py` (about 9 min); fix findings.
-2. Do EPIC-039I: fix B1, B2 and the needs-fixing items (N1 bad segment stays in store after verify; N4, N5 OpenCV alpha/size edge cases; N6 migrate ignores effect names; N7 unhashable `fx`), record in D-205 §7; decide default-on of the scene cache (evidence suggests keep off).
-3. Ask the owner: extend the `shots` vocabulary (G)? unit system for E AC2? phone check for H?
-4. Not enforced yet: a guard rule against `FX-nn` in docs (`.github/scripts/rename_fx_docs.py --check`); 35 range lines left for a person.
+- A–D are done; scene cache remains **off by default**. Review findings B1/B2 received byte-based fingerprints and regression coverage; other EPIC-039I findings, review and remeasurement remain open. The old cloud benchmark is indicative, not a new measurement.
+- E is partial: owner approved camera coordinates relative to the picture and frame-relative text/cards. `units: ratio` is implemented (`902e16b6`), preserving legacy pixel cameras. Ratio `curve` and named moves are temporarily refused; the conversion command and mixed-unit lint are still missing. Picture ratios use dimensions **after** `picture_tones.crop`.
+- F is partial: missing spoken phrases in authored layer spans report the source file and precise span pointer where possible (`0f292a0b`); generated/localized sources fall back to scene root. A real new-voice rebuild and full AC2/AC3 verification are still needed.
+- G is partial: `video-scenes-migrate` conservatively refuses localized data, templates, pack defaults and unsafe includes (`cdaf584b`). Multi-key cameras, layered pictures, credits and cards have been added (`a0a478b0`, `565d8627`, `d0196290`). VP-025_vi report on a temporary copy: 4/5 scenes migrate, 269 → 217 keys. Sampled every second at native resolution in ranges 0–21 s and 36–67 s: 54 frames with zero differences. No production scene files were modified. SC-3 map remains; other active videos and full migration checks are unfinished.
+- G latest work fixes typed `shots` expansion/transition/template errors to report the source scene file and valid scene-root JSON pointer, rejects empty or malformed shot structures, and reports missing pack defaults. Exact shot-key pointers are still unfinished. The target `tests.integration.test_video_frame_info` includes real CLI cases for an included file. See the commit accompanying this handoff for the final changes and review.
+- H is partial: owner viewed the provided still comparisons and said they looked the same. Four slow-scene measurements and motion review remain; original 144.7 s vs 157 s was one cloud run (8%, target 26%). OpenCV blur was not approved.
+- I remains open/Draft pending D–H: update the full three-tier findings log, repair remaining issues and remeasure; keep cache default off until the decision is justified. The independent reviewers in this session had separate context but used the same model.
 
-## Limits to disclose
-Measurements are from a cloud container (indicative); reviews are same-model; G's proof is "expands back identical", not a frame hash.
+## Next actions
+
+1. Continue G: design map intent support (SC-3 `descend_from`, track spans and actual existing map fields), demonstrate exact expansion and full-resolution per-second comparisons. Address exact pointers for localized/included `shots`; preserve the conservative migration safeguards until full preprocessing equivalence is proven. Complete TUTORIAL and remaining active-video acceptance criteria.
+2. Complete E: design and implement pixel-to-ratio conversion with `--check` and mixed-unit lint; verify after crop, preserve old files and render frames before/after. Do not loosen the ratio safeguards without evidence.
+3. Complete F real voice change verification and outstanding pointer cases; finish H four-scene measurements; then I independent review and target table.
+4. Regenerate `Docs/Status.md`, run `python3 .github/scripts/check_docs.py` and the appropriate Vidkit test levels; global tasks commit/push directly to main (D-173). Do not change niche production files outside the correct niche worktree.
+
+## Environment
+
+Python has Pillow and ffmpeg. The optional OpenCV used in this session was installed under `/tmp/epic39-python`; set `PYTHONPATH=/tmp/epic39-python` when available. A sandbox-created `/tmp/.git` can make repository-discovery tests fail; `TMPDIR=/dev/shm` avoids it. Last pre-handoff module runs: 41 unit/project, 2 unit/intent, 399 module/project, 4 module/intent passed; latest targeted integration/module/architecture run is recorded in the handoff commit. `/tmp` media comparisons are temporary and not tracked.

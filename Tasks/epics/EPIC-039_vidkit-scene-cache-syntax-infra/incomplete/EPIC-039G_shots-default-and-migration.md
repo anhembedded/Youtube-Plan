@@ -101,3 +101,5 @@ Chưa làm / cần quyết (Planner): mở rộng từ vựng `shots` (khóa `ea
 **Thử thẻ 2026-12-03:** `shots.card` giữ kiểu từng dòng và bố cục riêng; trên bản sao VP-025 báo cáo 4/5 cảnh, 269 → 217 khóa. So từng giây 36–67 s ở độ phân giải gốc bằng Pillow: 32 khung SC-4/SC-5 sai khác trung bình 0, tỉ lệ pixel đổi 0; SC-3 bản đồ chưa chuyển. Chưa sửa file video sản xuất.
 
 Review độc lập cho thay đổi thẻ (cùng mô hình, ngữ cảnh riêng): không thấy lỗi chặn sau khi kiểm giá trị kế thừa từ `pack.card`; test dự án mẫu và so ba khung 25% qua. Giới hạn: pointer của lỗi shot còn chưa trỏ đúng file include.
+
+**Tiến độ 2026-12-03 — lỗi shot:** lỗi sinh cảnh và chuyển cảnh trong `shots` dùng tệp nguồn gốc của cảnh (kể cả include) cùng pointer về cảnh; cấu trúc `shots` rỗng/sai, `picture`, `clip`, `map`, `card` sai kiểu được từ chối có cách sửa. Chưa hứa pointer tới đúng khóa con khi dữ liệu qua `$lang`/template. Có test lệnh `video-frame --json` với file include.

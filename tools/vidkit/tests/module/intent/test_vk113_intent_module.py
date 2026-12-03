@@ -11,6 +11,16 @@ from vidkit.intent import (
 
 
 class TestVk113IntentModule(unittest.TestCase):
+    def test_vk113_missing_template_name_and_optional_null_mood(self):
+        from vidkit.project.impl.intent_wiring import _template, _validate_shot_shapes
+
+        class Expander:
+            def expand_template(self, template, params, templates, scene, file):
+                return scene
+
+        self.assertEqual(_template(Expander(), {"template": "t"}, {}, "f", "scene_3"), "scene_3")
+        _validate_shot_shapes({"shots": [{"until": "end", "mood": None}]}, "f", (), 0, "scene_3")
+
     def test_vk113_intent_expander_matches_sc3_layers(self):
         """VK-113: expanding a multi-shot intent scene produces exact `FX-08`, `FX-17`, `FX-02`, `FX-26`, `FX-07`, `FX-19` layers and report."""
         pack = parse_intent_pack({

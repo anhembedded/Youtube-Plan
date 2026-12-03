@@ -48,7 +48,9 @@ class DefaultTemplateExpander(TemplateExpander):
                 fix=f"choose one of {sorted(templates) or ['(none loaded)']}",
             )
         out = _subst(templates[name], params, name, scene_name, file)
-        assert isinstance(out, dict)
+        if not isinstance(out, dict):
+            raise VidkitError(f"template {name!r} must be an object", file=file or None, scene=scene_name or None,
+                              fix="define the template as a scene object")
         if scene_name:
             out["name"] = scene_name
         return out

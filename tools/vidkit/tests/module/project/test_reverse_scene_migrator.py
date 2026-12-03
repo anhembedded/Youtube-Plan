@@ -171,6 +171,11 @@ class TestReverseSceneMigrator(unittest.TestCase):
         with self.assertRaises(VidkitError):
             DefaultIntentExpander().expand(parse_intent_scene(scene), parse_intent_pack({**PACK, "card": {**PACK["card"], "y": 1e308}}), parse_video_registry(REGISTRY))
 
+    def test_vk153_legacy_card_accepts_tuple_line_styles(self):
+        pack = {**PACK, "card": {**PACK["card"], "line_styles": ("title", "body")}}
+        result = DefaultIntentExpander().expand(parse_intent_scene(SHOTS), parse_intent_pack(pack), parse_video_registry(REGISTRY))
+        self.assertTrue(expansion_to_dict(result)["layers"])
+
     def test_vk153_invalid_credit_overrides_are_reported(self):
         for override in ({"span": None}, {"span": [0, {"say": ""}]}, {"edge": "bad"}, {"panel": "false"}):
             scene = {"name": "SC-1", "shots": [{"until": "end", "credit": {"id": "Photo credit", **override}}]}

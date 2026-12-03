@@ -75,6 +75,73 @@ class TestVideoFrameInfo(unittest.TestCase):
         self.assertEqual(error["pointer"], "/layers/0/layers/0/span/1")
         self.assertEqual(Path(error["file"]).name, child.name)
 
+    def test_vk153_invalid_shot_in_included_scene_reports_source(self):
+        """VK-153: errors in an included shot name its file and an existing JSON pointer."""
+        proj = self.proj
+        path = proj / "scenes.json"
+        original = path.read_text(encoding="utf-8")
+        self.addCleanup(lambda: path.write_text(original, encoding="utf-8"))
+        child = proj / "vk153-child.json"
+        self.addCleanup(child.unlink, missing_ok=True)
+        main = json.loads(original)
+        first = main["scenes"][0]
+        first.pop("layers", None)
+        first.pop("cameras", None)
+        first["shots"] = [{"until": "end", "picture": {"id": "VA-01", "keys": None}}]
+        child.write_text(json.dumps(first), encoding="utf-8")
+        main["scenes"][0] = {"include": child.name}
+        main["registry"] = {"pictures": {"VA-01": {"size": [1600, 1200]}}}
+        path.write_text(json.dumps(main), encoding="utf-8")
+        result = self._run("--at", "1", "--json")
+        self.assertNotEqual(result.returncode, 0)
+        error = json.loads(result.stdout)["error"]
+        self.assertEqual(Path(error["file"]).name, child.name)
+        self.assertEqual(error["pointer"], "")
+        for shots in (None, {}, [], [None], [{}], [{"until": "end", "picture": None}], [{"until": "end", "picture": {}}],
+                      [{"until": "end", "card": None}], [{"until": "end", "clip": {}}], [{"until": "end", "map": None}],
+                      [{"until": {"say": "hello", "plus": "oops"}}], [{"until": "end", "mood": []}],
+                      [{"until": "end", "card": ["title"]}], [{"until": "end", "map": {"window": [0, 1, 0, 1]}}]):
+            first["shots"] = shots
+            child.write_text(json.dumps(first), encoding="utf-8")
+            result = self._run("--at", "1", "--json")
+            self.assertNotEqual(result.returncode, 0, shots)
+            error = json.loads(result.stdout)["error"]
+            self.assertEqual((Path(error["file"]).name, error["pointer"]), (child.name, ""))
+            self.assertTrue(error["fix"])
+        main["pack"] = {"transitions": {"cut": {"fx": "crossfade", "seconds": 0.1}}}
+        path.write_text(json.dumps(main), encoding="utf-8")
+        first["shots"] = [{"until": "end", "transition": "not-a-transition"}]
+        child.write_text(json.dumps(first), encoding="utf-8")
+        result = self._run("--at", "1", "--json")
+        self.assertNotEqual(result.returncode, 0)
+        error = json.loads(result.stdout)["error"]
+        self.assertEqual((Path(error["file"]).name, error["pointer"]), (child.name, ""))
+        main["pack"]["transitions"]["bad"] = None
+        path.write_text(json.dumps(main), encoding="utf-8")
+        first["shots"][0]["transition"] = "bad"
+        child.write_text(json.dumps(first), encoding="utf-8")
+        result = self._run("--at", "1", "--json")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(Path(json.loads(result.stdout)["error"]["file"]).name, child.name)
+        first.pop("shots")
+        first["template"] = "missing"
+        main["scenes"][1] = {"name": "SC-2", "shots": [{"until": "end"}]}
+        main["templates"] = {"bad": []}
+        path.write_text(json.dumps(main), encoding="utf-8")
+        for params in ({}, None):
+            first["params"] = params
+            child.write_text(json.dumps(first), encoding="utf-8")
+            result = self._run("--at", "1", "--json")
+            self.assertNotEqual(result.returncode, 0)
+            error = json.loads(result.stdout)["error"]
+            self.assertEqual((Path(error["file"]).name, error["pointer"]), (child.name, ""))
+            self.assertTrue(error["fix"])
+        first["template"], first["params"] = "bad", {}
+        child.write_text(json.dumps(first), encoding="utf-8")
+        result = self._run("--at", "1", "--json")
+        self.assertNotEqual(result.returncode, 0)
+        self.assertEqual(Path(json.loads(result.stdout)["error"]["file"]).name, child.name)
+
     def test_pointers_follow_an_included_object_and_an_included_list(self):
         """VK-107: with SC-1 in an included file holding one scene and SC-2, SC-3 in an included list the pointers are `<file>#` plus empty, `/0` and `/1`."""
         proj, original = self.proj, (self.proj / "scenes.json").read_text(encoding="utf-8")

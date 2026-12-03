@@ -14,6 +14,7 @@ from vidkit.fx import DepthLayer
 from vidkit.scene import AnimatedLayer, ComposedMotion, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
 
 from .fx_names import canonical_fx
+from .scene_key_checker import _is_moment
 from .envelope_motion import react_motion
 from .track_motion import track_motion
 from ..models.scene_model import BaseLayerSpec, Diagnostic
@@ -145,7 +146,66 @@ def _registry_with_subjects(data: dict) -> dict:
     return reg_raw
 
 
-def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tuple[list, dict[int, tuple[tuple[int, str, str, str], ...]]]:
+def _expand_one(expander, scene, pack, registry, file: str, origins: tuple, idx: int, name: str):
+    try:
+        return expander.expand(parse_intent_scene({**scene, "name": name}), pack, registry, file=file)
+    except VidkitError as exc:
+        if idx >= len(origins):
+            raise
+        source, pointer, _ = origins[idx]
+        raise VidkitError(exc.message, file=source, scene=exc.scene or name, second=exc.second, fix=exc.fix, pointer=pointer) from exc
+
+
+def _at_scene(operation, origins: tuple, idx: int, name: str):
+    try:
+        return operation()
+    except VidkitError as exc:
+        if idx >= len(origins):
+            raise
+        source, pointer, _ = origins[idx]
+        raise VidkitError(exc.message, file=source, scene=exc.scene or name, second=exc.second, fix=exc.fix, pointer=pointer) from exc
+
+
+def _template(expander, scene: dict, templates: dict, file: str, name: str):
+    params = scene.get("params", {})
+    if not isinstance(params, dict):
+        raise VidkitError("template params must be an object", scene=str(scene.get("name", "")), fix="write params as an object")
+    return expander.expand_template(str(scene["template"]), params, templates, name, file)
+
+
+def _validate_shot_shapes(scene: dict, file: str, origins: tuple, idx: int, name: str) -> None:
+    shots = scene.get("shots")
+    reason = "shots must be a nonempty list" if not isinstance(shots, list) or not shots else None
+    for shot in shots if isinstance(shots, list) else ():
+        if not isinstance(shot, dict) or "until" not in shot:
+            reason = "each shot must be an object with until"
+            break
+        until = shot["until"]
+        if not ((isinstance(until, str) and bool(until.strip())) or _is_moment(until)):
+            reason = "shot until must be a valid time or spoken phrase"
+            break
+        if any(key in shot and shot[key] is not None and not isinstance(shot[key], str) for key in ("mood", "transition")):
+            reason = "shot mood and transition must be names"
+            break
+        picture = shot.get("picture")
+        if "picture" in shot and (not isinstance(picture, dict) or not isinstance(picture.get("id"), str) or not picture["id"]):
+            reason = "a shot picture must be an object with a picture id"
+            break
+        for key, required in (("clip", ("id", "from")), ("map", ("window",))):
+            if key in shot and (not isinstance(shot[key], dict) or not all(field in shot[key] for field in required)):
+                reason = f"a shot {key} must be an object with {', '.join(required)}"
+                break
+        card = shot.get("card")
+        if "card" in shot and not (isinstance(card, dict) or isinstance(card, list) and all(isinstance(line, str) for line in card)):
+            reason = "a shot card must be a list of text or a card object"
+        if reason:
+            break
+    if reason:
+        source, pointer, _ = origins[idx] if idx < len(origins) else (file, None, False)
+        raise VidkitError(reason, file=source, scene=name, pointer=pointer, fix="use shots with until and a registered picture id")
+
+
+def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic], origins: tuple = ()) -> tuple[list, dict[int, tuple[tuple[int, str, str, str], ...]]]:
     """Expand any scene dict with `shots` into low-level `cameras` and `layers`."""
     raw_scenes = data.get("scenes", [])
     pack_raw = data.get("pack", {}) if isinstance(data.get("pack"), dict) else {}
@@ -164,20 +224,21 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic]) -> tupl
     out, reports = [], {}
     for idx, sc in enumerate(raw_scenes):
         if isinstance(sc, dict) and "template" in sc and "shots" not in sc:
-            sc = tpl_expander.expand_template(str(sc["template"]), dict(sc.get("params", {})), templates, str(sc.get("name", f"scene_{idx}")), file)
+            sc = _at_scene(lambda: _template(tpl_expander, sc, templates, file, str(sc.get("name", f"scene_{idx}"))), origins, idx, str(sc.get("name", f"scene_{idx}")))
         if not isinstance(sc, dict) or "shots" not in sc:
             out.append(sc)
             continue
         name = str(sc.get("name", f"scene_{idx}"))
+        _validate_shot_shapes(sc, file, origins, idx, name)
         _check_intent_keys(sc, INTENT_SCENE_KEYS, file, name, f"/scenes/{name}", diags)
         for s_idx, shot in enumerate(sc.get("shots", ()) if isinstance(sc.get("shots"), list) else ()):
             _check_shot(shot, s_idx, file, name, diags)
             if isinstance(shot, dict) and "transition" in shot and pack_transitions:
-                resolve_named_transition(str(shot["transition"]), pack_transitions, f"/scenes/{name}/shots/{s_idx}/transition", name, file)
+                _at_scene(lambda: resolve_named_transition(str(shot["transition"]), pack_transitions, f"/scenes/{name}/shots/{s_idx}/transition", name, file), origins, idx, name)
         if any(d.severity == "error" and d.scene == name for d in diags):
             out.append({k: v for k, v in sc.items() if k != "shots"})
             continue
-        res = expander.expand(parse_intent_scene(sc), pack, registry, file=file)
+        res = _expand_one(expander, sc, pack, registry, file, origins, idx, name)
         expanded = expansion_to_dict(res)
         expanded.pop("shots", None)
         out.append(expanded)
