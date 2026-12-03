@@ -238,7 +238,10 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             return keys
         a, b = keys[-2], keys[-1]
         f = extra / (b.time - a.time)
-        box = CameraBox(b.box.cx + (b.box.cx - a.box.cx) * f, b.box.cy + (b.box.cy - a.box.cy) * f, b.box.height + (b.box.height - a.box.height) * f)
+        height = b.box.height + (b.box.height - a.box.height) * f
+        if height <= 0:
+            raise VidkitError("camera through extends its width to zero or below", fix="reduce through or adjust the last camera keys")
+        box = CameraBox(b.box.cx + (b.box.cx - a.box.cx) * f, b.box.cy + (b.box.cy - a.box.cy) * f, height)
         return [*keys, CameraKey(b.time + extra, box)]
 
     @staticmethod

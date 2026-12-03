@@ -10,6 +10,8 @@ from PIL import Image
 
 from vidkit.intent import DefaultIntentExpander, expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry
 from vidkit.project import main
+from vidkit.core import CameraBox, CameraKey, VidkitError
+from vidkit.project.impl.project_scene_builder import ProjectSceneBuilder
 from vidkit.project.impl.reverse_scene_migrator import ReverseSceneMigrator
 from vidkit.project.impl.video_scenes_migrate_cli import infer_pack_and_registry
 
@@ -33,13 +35,44 @@ class TestReverseSceneMigrator(unittest.TestCase):
         self.assertEqual(new["shots"][0]["picture"]["frame"], [1024.0, 576.0, 2000.0, 1900.0])
         self.assertLess(ReverseSceneMigrator.keys_of(new), ReverseSceneMigrator.keys_of(old))
 
-    def test_a_key_the_intent_layer_cannot_say_keeps_layers_and_names_it(self):
+    def test_vk153_camera_keys_and_easing_round_trip(self):
         old = _expand(SHOTS)
         old.pop("shots", None)
         old["cameras"]["SC-1_s1"]["ease"] = "smooth"
+        old["cameras"]["SC-1_s1"]["keys"].insert(1, {"t": 1, "x": 1000, "y": 550, "w": 1950})
         new, why = ReverseSceneMigrator().migrate(old, PACK, REGISTRY)
-        self.assertIsNone(new)
-        self.assertIn("ease", why)
+        self.assertEqual(why, "")
+        self.assertEqual(_expand(new)["cameras"]["SC-1_s1"], old["cameras"]["SC-1_s1"])
+
+    def test_vk153_explicit_key_times_are_preserved(self):
+        old = _expand(SHOTS)
+        old.pop("shots", None)
+        old["cameras"]["SC-1_s1"]["keys"][0]["t"] = 1
+        old["cameras"]["SC-1_s1"]["keys"][1]["t"] = 3
+        new, why = ReverseSceneMigrator().migrate(old, PACK, REGISTRY)
+        self.assertIsNotNone(new, why)
+        self.assertEqual(_expand(new)["cameras"], old["cameras"])
+
+    def test_vk153_invalid_camera_keys_report_pointer(self):
+        for keys in (None, [None], [{}], [{"t": {"say": "hi", "plus": "oops"}, "x": 1, "y": 1, "w": 10}],
+                     [{"t": {"say": ""}, "x": 1, "y": 1, "w": 10}], [{"t": {"say": "—"}, "x": 1, "y": 1, "w": 10}], [{"t": 0, "x": 10**309, "y": 1, "w": 10}]):
+            scene = {"name": "SC-1", "shots": [{"until": "end", "picture": {"id": "VA-01", "keys": keys}}]}
+            with self.assertRaises(VidkitError) as caught:
+                _expand(scene)
+            self.assertTrue(caught.exception.pointer.endswith("/picture/keys"))
+
+        for field, value in (("ease", "invalid"), ("through", "oops")):
+            scene = {"name": "SC-1", "shots": [{"until": "end", "picture": {"id": "VA-01", "frame": [1, 1, 10, 9], field: value}}]}
+            with self.assertRaises(VidkitError) as caught:
+                _expand(scene)
+            self.assertTrue(caught.exception.pointer.endswith("/picture/" + field))
+
+    def test_vk153_through_cannot_extend_camera_to_negative_width(self):
+        keys = [CameraKey(0, CameraBox(1, 1, 1500)), CameraKey(1, CameraBox(1, 1, 300))]
+        with self.assertRaises(VidkitError) as caught:
+            ProjectSceneBuilder._carry_on(keys, 1)
+        self.assertIn("through", caught.exception.message)
+        self.assertTrue(caught.exception.fix)
 
     def test_unknown_effect_and_parallax_are_listed_not_guessed(self):
         sc = {"name": "S", "layers": [{"fx": "FX-08", "span": [0, "end"]}]}
@@ -61,6 +94,14 @@ class TestReverseSceneMigrator(unittest.TestCase):
             self.assertIsNone(new)
             self.assertIn("pack.defaults", reason)
         self.assertIsNone(ReverseSceneMigrator().migrate(old, {"$lang": {"en": PACK}}, REGISTRY)[0])
+
+    def test_vk153_credit_country_can_be_absent(self):
+        pack = {**PACK, "credit": {k: v for k, v in PACK["credit"].items() if k != "country"}}
+        expanded = expansion_to_dict(DefaultIntentExpander().expand(parse_intent_scene(SHOTS), parse_intent_pack(pack), parse_video_registry(REGISTRY)))
+        self.assertNotIn("country", next(layer for layer in expanded["layers"] if layer["fx"] == "FX-19"))
+        expanded.pop("shots", None)
+        migrated, why = ReverseSceneMigrator().migrate(expanded, pack, REGISTRY)
+        self.assertIsNotNone(migrated, why)
 
     def test_new_effect_names_still_infer_the_card_and_credit_pack_defaults(self):
         """VK-149, VK-153, N6: canonical effect names retain the pack metadata required for reverse migration."""

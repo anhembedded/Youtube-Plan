@@ -1,6 +1,9 @@
 """Default intent-to-layer expander (D-196, VK-113): pure translation, zero I/O."""
 from __future__ import annotations
 
+import copy
+import math
+
 from vidkit.core import VidkitError
 
 from ..contracts.framing_policy import FramingPolicy
@@ -39,7 +42,7 @@ def _credit_layer(cid: str, pack_credit: dict, credits: dict, span: list, ptr: s
     pos = pack_credit.get("right", pack_credit) if rec.get("at") == "right" else pack_credit
     return {
         "fx": "FX-19", "category": rec["category"], "badge": rec["badge"],
-        "country": pack_credit["country"], "text": rec["text"],
+        **({"country": pack_credit["country"]} if "country" in pack_credit else {}), "text": rec["text"],
         "y": pos["y"], "x": pos["x"], "size": pos["size"], "span": span,
     }
 
@@ -74,6 +77,36 @@ def _map_layer(m: dict, pack_map: dict, places_reg: dict, regions_reg: dict, spa
     return out
 
 
+def _number(value: object) -> bool:
+    try:
+        return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
+    except OverflowError:
+        return False
+
+
+def _camera_moment(value: object) -> bool:
+    return (_number(value) or value == "end" or isinstance(value, dict) and isinstance(value.get("say"), str) and any(c.isalnum() for c in value["say"])
+            and ("plus" not in value or _number(value["plus"])) and ("end" not in value or isinstance(value["end"], bool)))
+
+
+def _picture_camera(p: dict, pid: str, meta: PictureMeta, pack: IntentPack, framing: FramingPolicy, ptr: str, scene: str, file: str) -> dict:
+    at = f"{ptr}/picture"
+    if "keys" in p:
+        keys = p["keys"]
+        valid = isinstance(keys, list) and bool(keys) and all(isinstance(k, dict) and set(k) == {"t", "x", "y", "w"} and all(_number(k[n]) for n in ("x", "y", "w")) and k["w"] > 0 and _camera_moment(k["t"]) for k in keys)
+        if not valid or "frame" in p or "move" in p:
+            raise VidkitError("picture.keys must be a nonempty list of camera keys and cannot be combined with frame or move", file=file or None, scene=scene, pointer=f"{at}/keys", fix="write keys with t, x, y and w only")
+        result = {"picture": pid, "keys": copy.deepcopy(keys)}
+    else:
+        x, y, w0, w1 = tuple(p["frame"]) if "frame" in p else framing.frame(meta, p["move"], p.get("focus"), pack, at, scene, file)
+        result = {"picture": pid, "keys": [{"t": 0.0, "x": float(x), "y": float(y), "w": float(w0)}, {"t": "end", "x": float(x), "y": float(y), "w": float(w1)}]}
+    for key, valid in (("ease", p.get("ease") in ("smooth", "linear", "curve")), ("through", _number(p.get("through")))):
+        if key in p and not valid:
+            raise VidkitError(f"invalid camera {key}", file=file or None, scene=scene, pointer=f"{at}/{key}", fix="use smooth, linear or curve for ease and seconds for through")
+    result.update({k: p[k] for k in ("ease", "through") if k in p})
+    return result
+
+
 def _picture_layers(shot: ShotIntent, idx: int, span: list, scene_name: str, pack: IntentPack,
                     pics_reg: dict, framing: FramingPolicy, ptr: str, file: str) -> tuple[list[dict], dict[str, dict], list[ExpandedEntry]]:
     layers, cams, entries = [], {}, []
@@ -83,8 +116,7 @@ def _picture_layers(shot: ShotIntent, idx: int, span: list, scene_name: str, pac
         if pid not in pics_reg:
             raise VidkitError(f"unknown picture {pid!r}", file=file or None, scene=scene_name, pointer=f"{ptr}/picture/id", fix=f"register {pid!r} in registry.pictures")
         cam = f"{scene_name}_s{idx + 1}"
-        x, y, w0, w1 = tuple(p["frame"]) if "frame" in p else framing.frame(pics_reg[pid], p["move"], p.get("focus"), pack, f"{ptr}/picture", scene_name, file)
-        cams[cam] = {"picture": pid, "keys": [{"t": 0.0, "x": float(x), "y": float(y), "w": float(w0)}, {"t": "end", "x": float(x), "y": float(y), "w": float(w1)}]}
+        cams[cam] = _picture_camera(p, pid, pics_reg[pid], pack, framing, ptr, scene_name, file)
         layer = {"fx": "FX-02", "camera": cam, "picture": pid, "span": span}
         pack_pic = dict(pack.picture_defaults)
         if shot.over is None and "backdrop" in pack_pic:
