@@ -15,6 +15,8 @@ from .reverse_scene_migrator import ReverseSceneMigrator, _localized
 from .fx_names import canonical_fx
 from .scene_includes import resolve_includes
 
+_MAP_DEFAULTS = ("style", "look", "fill", "tilt", "label_scale", "border_policy", "subtitle_top", "push", "fig", "land_dataset", "border_dataset")
+
 __all__ = ["add_migrate_arguments", "infer_pack_and_registry", "run_video_scenes_migrate", "save_scene_json", "scene_files"]
 
 
@@ -57,6 +59,9 @@ def infer_pack_and_registry(scenes: list[dict], data: dict, picture_dir: Path) -
                 with Image.open(picture_dir / table[layer["picture"]]) as im:
                     pics[layer["picture"]] = {"size": list(im.size)}
             effect = canonical_fx(layer.get("fx")) if isinstance(layer.get("fx"), str) else None
+            if effect == "FX-08":
+                pack.setdefault("map", {k: layer[k] for k in _MAP_DEFAULTS if k in layer})
+                reg.setdefault("places", {}).update({p["name"]: [p["lon"], p["lat"]] for p in layer.get("places", []) if isinstance(p, dict) and {"name", "lon", "lat"} <= set(p)})
             if effect == "FX-19" and "credit" not in pack:
                 pack["credit"] = {k: layer[k] for k in ("y", "x", "size", "country") if k in layer}
             if effect == "FX-07" and "card" not in pack:

@@ -73,8 +73,19 @@ def _credit_layer(cid: str | dict, pack_credit: dict, credits: dict, span: list,
     }
 
 
+def _traces(items: object, places_reg: dict, ptr: str, scene: str, file: str) -> list[dict]:
+    """`trace: [{"between": [place, place], "span": [start, end]}]` as straight map tracks between two registry places."""
+    out = []
+    for k, t in enumerate(items if isinstance(items, list) else []):
+        names = t.get("between") if isinstance(t, dict) else None
+        if not isinstance(names, list) or len(names) != 2 or any(n not in places_reg for n in names) or "span" not in t:
+            raise VidkitError("invalid map trace", file=file or None, scene=scene, pointer=f"{ptr}/trace/{k}", fix='write {"between": [place, place], "span": [start, end]} with both places in registry.places')
+        out.append({"points": [list(places_reg[n]) for n in names], "span": copy.deepcopy(t["span"])})
+    return out
+
+
 def _map_layer(m: dict, pack_map: dict, places_reg: dict, regions_reg: dict, span: list, ptr: str, scene: str, file: str) -> dict:
-    if any(key not in pack_map for key in ("style", "look", "fill", "tilt", "label_scale", "border_policy", "subtitle_top", "push", "land_dataset", "border_dataset")):
+    if any(key not in pack_map for key in ("style", "look", "fill", "tilt", "label_scale", "border_policy", "subtitle_top", "push")):
         raise VidkitError("pack.map is incomplete", file=file or None, scene=scene, pointer=ptr, fix="define the map defaults in pack.map")
     places = []
     for name in m.get("places", []):
@@ -83,16 +94,22 @@ def _map_layer(m: dict, pack_map: dict, places_reg: dict, regions_reg: dict, spa
         lon, lat = places_reg[name]
         places.append({"name": name, "lon": lon, "lat": lat, "side": "right", "tier": "major"})
     base_layers = list(pack_map.get("base_layers", ["coast", "dashed_borders"]))
-    map_layers = base_layers + ["places"] + (["tracks"] if m.get("route") else []) + (["zones"] if m.get("zone") else [])
+    traces = _traces(m.get("trace", []), places_reg, ptr, scene, file)
+    map_layers = base_layers + ["places"] + (["tracks"] if m.get("route") or traces else []) + (["zones"] if m.get("zone") else [])
     out = {
         "fx": "FX-08", "style": pack_map["style"], "look": pack_map["look"], "fill": pack_map["fill"],
         "tilt": pack_map["tilt"], "label_scale": pack_map["label_scale"], "border_policy": pack_map["border_policy"],
-        "subtitle_top": pack_map["subtitle_top"], "span": span, "window": m["window"], "places": places,
+        "subtitle_top": pack_map["subtitle_top"], "span": copy.deepcopy(m.get("span", span)), "window": m["window"], "places": places,
         "push": pack_map["push"], "fig": pack_map.get("fig", ""), "footer": m.get("footer", ""),
         "map": {"layers": map_layers, "names": list(m.get("places", []))},
-        "land_dataset": pack_map["land_dataset"], "border_dataset": pack_map["border_dataset"],
-        "region_datasets": list(regions_reg.get("datasets", [])), "region_styles": regions_reg.get("styles", {}),
+        **{k: pack_map[k] for k in ("land_dataset", "border_dataset") if k in pack_map},
+        **({"region_datasets": list(regions_reg["datasets"])} if regions_reg.get("datasets") else {}),
+        **({"region_styles": regions_reg["styles"]} if regions_reg.get("styles") else {}),
     }
+    if "descend_from" in m:
+        out["descend_from"] = list(m["descend_from"])
+    if traces:
+        out["tracks"] = traces
     if m.get("route"):
         a, b = (list(places_reg[n]) for n in m["route"])
         out["tracks"] = [{"points": [a, b], "kind": "arc", "label": "", "bend": pack_map.get("route_bend", -0.25)}]

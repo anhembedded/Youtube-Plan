@@ -6,5 +6,5 @@ __all__ = ["CLIP_INTENT_KEYS", "INTENT_SCENE_KEYS", "MAP_INTENT_KEYS", "PICTURE_
 INTENT_SCENE_KEYS = ("name", "shots", "sfx", "music", "title", "subtitle", "subtitles", "source", "comment")
 SHOT_KEYS = ("until", "picture", "over", "mood", "clip", "map", "card", "credit", "transition")
 PICTURE_INTENT_KEYS = ("id", "focus", "move", "frame", "keys", "ease", "through", "units")
-MAP_INTENT_KEYS = ("window", "places", "route", "zone", "footer")
+MAP_INTENT_KEYS = ("window", "places", "route", "zone", "footer", "span", "descend_from", "trace")
 CLIP_INTENT_KEYS = ("id", "from")

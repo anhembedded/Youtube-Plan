@@ -113,8 +113,23 @@ class TestReverseSceneMigrator(unittest.TestCase):
         self.assertTrue(caught.exception.fix)
 
     def test_unknown_effect_and_parallax_are_listed_not_guessed(self):
-        sc = {"name": "S", "layers": [{"fx": "FX-08", "span": [0, "end"]}]}
+        sc = {"name": "S", "layers": [{"fx": "FX-05", "span": [0, "end"]}]}
         self.assertIn("no intent form", ReverseSceneMigrator().migrate(sc, PACK, REGISTRY)[1])
+
+    def test_vk153_a_map_with_trace_span_and_descent_round_trips(self):
+        """EPIC-039G: FX-08 with `descend_from`, a timed straight track and its own span is said as a map shot, and only when it expands back the same."""
+        pack = {**PACK, "map": {"style": "plate", "look": "glass", "fill": True, "tilt": False, "label_scale": 1.35, "border_policy": "dashed", "subtitle_top": 0.78, "push": 0.06, "fig": ""}}
+        reg = {**REGISTRY, "places": {"A": [106.66, 10.78], "B": [106.4, 10.55]}}
+        layer = {"fx": "FX-08", "style": "plate", "look": "glass", "fill": True, "tilt": False, "label_scale": 1.35, "border_policy": "dashed", "subtitle_top": 0.78,
+                 "span": [-0.4, 12.4], "window": [105.5, 107.6, 10.0, 11.4],
+                 "places": [{"name": "A", "lon": 106.66, "lat": 10.78, "side": "right", "tier": "major"}, {"name": "B", "lon": 106.4, "lat": 10.55, "side": "right", "tier": "major"}],
+                 "push": 0.06, "fig": "", "footer": "F", "map": {"layers": ["coast", "dashed_borders", "places", "tracks"], "names": ["A", "B"]},
+                 "descend_from": [103.5, 109.2, 8.8, 12.8], "tracks": [{"points": [[106.66, 10.78], [106.4, 10.55]], "span": [1.5, 6.0]}]}
+        new, why = ReverseSceneMigrator().migrate({"name": "S", "layers": [layer], "cameras": {}}, pack, reg)
+        self.assertEqual(why, "")
+        self.assertEqual(new["shots"][0]["map"]["trace"], [{"between": ["A", "B"], "span": [1.5, 6.0]}])
+        odd = {**layer, "tracks": [{"points": [[1, 2], [3, 4]], "span": [1, 2]}]}       # an end that is not a listed place stays as layers
+        self.assertIsNone(ReverseSceneMigrator().migrate({"name": "S", "layers": [odd], "cameras": {}}, pack, reg)[0])
 
     def test_the_input_scene_is_not_changed(self):
         old = _expand(SHOTS)

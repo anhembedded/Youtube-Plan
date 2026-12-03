@@ -12,7 +12,7 @@ from .fx_names import canonical_fx
 
 __all__ = ["ReverseSceneMigrator"]
 
-_PICTURE, _CARD, _CREDIT = "FX-02", "FX-07", "FX-19"
+_PICTURE, _CARD, _CREDIT, _MAP = "FX-02", "FX-07", "FX-19", "FX-08"
 _PICTURE_KEYS = ("fx", "camera", "picture", "span", "transparent")
 
 
@@ -47,6 +47,13 @@ def _first_difference(a: object, b: object, path: str = "") -> str:
                 return _first_difference(x, y, f"{path}[{i}]")
         return ""
     return f"{path}: {a!r} (original) vs {b!r} (expanded)" if a != b else ""
+
+
+def _ends(track: dict, layer: dict) -> list[int]:
+    """Indices in `places` of the two end points of a straight track, or `[]` when an end is not a listed place."""
+    pts = track.get("points")
+    spots = [[p.get("lon"), p.get("lat")] for p in layer.get("places", []) if isinstance(p, dict)]
+    return [spots.index(list(q)) for q in pts] if isinstance(pts, list) and len(pts) == 2 and all(list(q) in spots for q in pts) else []
 
 
 def _count_keys(node: object) -> int:
@@ -107,13 +114,15 @@ class ReverseSceneMigrator(SceneMigrator):
                 why = self._picture(shot, layer, cams, pics, i)
             elif code in (_CARD, _CREDIT):
                 why = self._text(shot, layer, code, pack, registry, i)
+            elif code == _MAP:
+                why = self._map(shot, layer, i)
             else:
                 why = f"/layers/{i}: effect {layer.get('fx')!r} has no intent form"
             if why:
                 return None, why
             if code == _PICTURE and span != [0, "end"]:
                 return None, f"/layers/{i}/span: {span!r} is not the whole shot"
-        if not any(k in shot for k in ("picture", "over", "card", "credit")):
+        if not any(k in shot for k in ("picture", "over", "card", "credit", "map")):
             return None, "nothing recognised"
         return shot, ""
 
@@ -138,6 +147,19 @@ class ReverseSceneMigrator(SceneMigrator):
         simple = len(keys) == 2 and keys[0].get("t") == 0 and keys[1].get("t") == "end" and keys[0].get("x") == keys[1].get("x") and keys[0].get("y") == keys[1].get("y") and set(cam) == {"picture", "keys"}
         shot["picture"] = ({"id": pid, "frame": [keys[0]["x"], keys[0]["y"], keys[0]["w"], keys[1]["w"]]} if simple
                            else {"id": pid, **{k: copy.deepcopy(cam[k]) for k in ("keys", "ease", "through", "units") if k in cam}})
+        return ""
+
+    @staticmethod
+    def _map(shot: dict, layer: dict, i: int) -> str:
+        if "map" in shot or "window" not in layer:
+            return f"/layers/{i}: a map needs one map with a window"
+        places = [p.get("name") for p in layer.get("places", []) if isinstance(p, dict)]
+        traces = [{"between": [places[j] for j in _ends(t, layer)], "span": copy.deepcopy(t["span"])} for t in layer.get("tracks", []) if isinstance(t, dict) and "span" in t and _ends(t, layer)]
+        m = {"window": copy.deepcopy(layer["window"]), "places": places, "footer": layer.get("footer", "")}
+        m.update({k: copy.deepcopy(layer[k]) for k in ("span", "descend_from") if k in layer})
+        if traces:
+            m["trace"] = traces
+        shot["map"] = m
         return ""
 
     @staticmethod
