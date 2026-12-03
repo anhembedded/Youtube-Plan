@@ -132,27 +132,32 @@
 
 | Trường | Nội dung |
 | :--- | :--- |
-| **Insight** | Khi phải hủy hoặc dời hẹn ngoài ý muốn, người bản xứ không dùng từ nặng nề như *"cancel"* mà nối chuỗi `Something came up` → `take a rain check` → `play it by ear` để giữ sự thoải mái cho cả hai bên. |
+| Insight | Khi phải hủy hoặc dời hẹn ngoài ý muốn, người bản xứ không dùng từ nặng nề như *"cancel"* mà nối chuỗi `Something came up` → `take a rain check` → `play it by ear` để giữ sự thoải mái cho cả hai bên. |
 
 ## Trải nghiệm người xem
 | Mã | Trải nghiệm mục tiêu trong Pilot 01 |
 | :--- | :--- |
-| `AX-1` | Ngay `0:00–0:20` bước vào tình huống tin nhắn hủy kèo lúc `17:55` (*Experience*), không mở bằng giải thích |
-| `AX-2` | Hiểu `CK-01..CK-05` trực tiếp qua biểu cảm, hành động & ngữ cảnh biến thiên (*Contextual Variation*), `0` lời dẫn Việt |
-| `AX-3` | Cảm nhận rõ sự ấm áp, lịch sự và thái độ chân thành của `Cap` qua giọng `Mark` và biểu cảm |
-| `AX-4` | Pha `POV` `4.0s` cuối tập (*Participate / Meaningful Recall*) để người xem tự bật ra câu đáp |
-| `AX-5` | Nghe rõ nối âm, ngữ điệu tự nhiên (`Jessica` + `Mark`) đạt chuẩn `A2→B1` không cần bản dịch |
-| `AX-6` | Xem trọn tập độc lập `100%` (*Discovery Order*) và rời video với cảm giác tự hiểu trọn câu chuyện |
-| `AX-7` | Vận dụng được `take a rain check` / `play it by ear` vào tình huống mới ở pha *Transfer* cuối tập |
+| AX-1 | Ngay `0:00–0:20` bước vào tình huống tin nhắn hủy kèo lúc `17:55` (*Experience*), không mở bằng giải thích |
+| AX-2 | Hiểu `CK-01..CK-05` trực tiếp qua biểu cảm, hành động & ngữ cảnh biến thiên (*Contextual Variation*), `0` lời dẫn Việt |
+| AX-3 | Cảm nhận rõ sự ấm áp, lịch sự và thái độ chân thành của `Cap` qua giọng `Mark` và biểu cảm |
+| AX-4 | Pha `POV` `4.0s` cuối tập (*Participate / Meaningful Recall*) để người xem tự bật ra câu đáp |
+| AX-5 | Nghe rõ nối âm, ngữ điệu tự nhiên (`Jessica` + `Mark`) đạt chuẩn `A2→B1` không cần bản dịch |
+| AX-6 | Xem trọn tập độc lập `100%` (*Discovery Order*) và rời video với cảm giác tự hiểu trọn câu chuyện |
+| AX-7 | Vận dụng được `take a rain check` / `play it by ear` vào tình huống mới ở pha *Transfer* cuối tập |
 
 ## Truy vết mục tiêu
-| Mục tiêu / Tiêu chí Clarify | Đáp ứng ở Pilot 01 |
+| Mã | Đáp ứng ở Pilot 01 |
 | :--- | :--- |
-| `O1` / `AC1` (Khởi động từ con số 0, kiểm chứng ngách) | Đo dữ liệu thực tế `Pilot 01` (`16:9` + `1` Short) làm đầu vào cho `EPIC-038C` |
-| `O2` / `AC2` (Đạt chuẩn chính sách YouTube, `0` lỗi tái sử dụng) | `100%` kịch bản, giọng AI và hình ảnh `vidkit.comic` tự làm (`C1`, `SRC-228`) |
-| `O3` / `AC3` (Quy trình lặp lại trong tải `C3 = 35 giờ/tuần`) | Đo giờ thật từng khâu AI & Owner vào `Results.md` (`KPI-7`, `R-42`) |
-| `O4` / `AC4` (Giá trị & trải nghiệm khán giả) | Đủ `5` chức năng giáo dục + `AX-1..AX-7` |
-| `O5` / `AC5` (Sẵn sàng xuất bản an toàn) | Lập đủ `Publish-Pack.md` (`"Narration: AI voice"`, `Not made for kids`) trước `HG-3` |
+| O1 | Đo dữ liệu thực tế `Pilot 01` (`16:9` + `1` Short) làm đầu vào cho `EPIC-038C` |
+| O2 | `100%` kịch bản, giọng AI và hình ảnh `vidkit.comic` tự làm (`C1`, `SRC-228`) |
+| O3 | Đo giờ thật từng khâu AI & Owner vào `Results.md` (`KPI-7`, `R-42`) |
+| O4 | Đủ `5` chức năng giáo dục + `AX-1..AX-7` |
+| O5 | Lập đủ `Publish-Pack.md` (`"Narration: AI voice"`, `Not made for kids`) trước `HG-3` |
+| AC1 | Pilot 01 hoàn chỉnh (`Long` + `Short`) để kiểm chứng ngách `AMN-15` |
+| AC3 | Giờ làm thực tế nằm trong trần `C3 = 35 giờ/tuần` |
+| AC4 | Người xem `A2→B1` hiểu trực tiếp qua ngữ cảnh không cần dịch (`A38`) |
+| AC5 | Sẵn sàng xuất bản an toàn (`Publish-Pack.md` + `prepublish.py` `0` FLAG) |
+| AC6 | Đầy đủ hồ sơ từ `01` đến `08` truy vết được trên `wip/amn15` |
 
 ---
 
