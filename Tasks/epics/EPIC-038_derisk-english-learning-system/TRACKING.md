@@ -29,7 +29,7 @@
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-038A](incomplete/EPIC-038A_voice-and-qa-spike.md) | Spike `S-1`: giọng EN (`A41`), *linguistic QA*, ma trận `20` cụm | `main` | 🔴 | 🟡 In progress (đã đạt `Jessica + Mark`; còn `4` giọng sau `S-2`) | — |
 | [EPIC-038D](completed/EPIC-038D_cvls-spike-assets-and-voice.md) | Chuẩn bị `8` asset `RGBA`, ghép tĩnh `4` khung & thoại ElevenLabs cho Spike `S-2` (`15–20s` `Gemma × Cap`) | `main` | 🔴 | ✅ Done (`2026-12-03`) | — |
-| [EPIC-038E](incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md) | Dựng video Spike `S-2` (`15–20s` bằng `vidkit.comic` Đợt 1), kiểm duyệt & đo giờ `KPI-7` (`S2-Q1..Q4`) | `main` | 🔴 | 🔵 Planned (`Draft` — chờ `038D` & `EPIC-040F`) | — |
+| [EPIC-038E](completed/EPIC-038E_program-cvls-spike-and-evaluate.md) | Dựng video Spike `S-2` (`15–20s` bằng `vidkit.comic` Đợt 1), kiểm duyệt & đo giờ `KPI-7` (`S2-Q1..Q4`) | `main` | 🔴 | 🔵 Planned (`Draft` — chờ `038D` & `EPIC-040F`) | — |
 | [EPIC-038B](incomplete/EPIC-038B_pilot01-production-and-timebox.md) | Dựng Pilot 01 & đo giờ `KPI-7` (`A43`), kiểm `SRC-228` (`A40`) | `main` | 🔴 | 🔵 Planned (`Draft` — chờ nghiệm thu `S-2`) | — |
 | [EPIC-038C](incomplete/EPIC-038C_pilot01-review-and-mvp-gate.md) | Nghiệm thu Pilot 01 & rà tải `C3` cho `MVP 20` cụm | `main` | 🟡 | 🔵 Planned (`Draft`) | — |
 

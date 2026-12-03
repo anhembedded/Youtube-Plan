@@ -1,7 +1,7 @@
 # EPIC-040 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (`5/7`) — `EPIC-040A..E` hoàn tất (`VK-156..161` mức `B`), `EPIC-040F` (`Ready`); Đợt 1 (`A..F`) phục vụ trực tiếp [Spike `S-2` (`EPIC-038E`)](../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md)
+- **Status:** 🟡 In progress (`5/7`) — `EPIC-040A..E` hoàn tất (`VK-156..161` mức `B`), `EPIC-040F` (`Ready`); Đợt 1 (`A..F`) phục vụ trực tiếp [Spike `S-2` (`EPIC-038E`)](../EPIC-038_derisk-english-learning-system/completed/EPIC-038E_program-cvls-spike-and-evaluate.md)
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** Bảng lịch trình Markdown bên dưới *(trình kiểm định Mermaid CLI `mmdc` không chạy được trên máy Windows hiện tại do chưa cài đặt `Node.js`/`npm`; hiển thị bằng bảng theo quy tắc kiểm định sơ đồ)*.
 
@@ -32,8 +32,8 @@
 | [EPIC-040C](completed/EPIC-040C_implement-panels-and-ground-line-scaler.md) | Cài đặt `impl/panels/` & `impl/layers/` tách lớp `MasterFrame` (`VK-156`, `VK-157`) | `main` | 🔴 | 🟢 Done | `2026-12-03` |
 | [EPIC-040D](completed/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md) | Cài đặt `impl/speech/` & `impl/fx/` cơ bản + `Manpu` (`VK-158`, `VK-159`) | `main` | 🔴 | 🟢 Done | `2026-12-03` |
 | [EPIC-040E](completed/EPIC-040E_implement-signature-fx-lint-and-gemma-cap-bundles.md) | Nối `FileCharacterBundleSource`/`intent`/`qa`/`project` & tạo gói `gemma/`, `cap/` (`VK-160`, `VK-161`) | `main` | 🟡 | 🟢 Done | `2026-12-03` |
-| [EPIC-040F](incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) | Rà soát độc lập mã Đợt 1 (`C..E`), đo ms/khung & mở khóa `EPIC-038E` | `main` | 🟡 | 🔵 Planned (`Ready`) | — |
-| [EPIC-040G](incomplete/EPIC-040G_wave2-remaining-character-bundles-and-extended-cvls.md) | Đợt 2: tạo `4` gói nhân vật còn lại (`rio, leo, archer, libby`) & preset mở rộng | `main` | 🟡 | 🔵 Planned (`Draft` — chờ cổng `S-2`) | — |
+| [EPIC-040F](completed/EPIC-040F_independent-review-wave1-and-handoff-s2.md) | Rà soát độc lập mã Đợt 1 (`C..E`), đo ms/khung & mở khóa `EPIC-038E` | `main` | 🟡 | 🔵 Planned (`Ready`) | — |
+| [EPIC-040G](completed/EPIC-040G_wave2-remaining-character-bundles-and-extended-cvls.md) | Đợt 2: tạo `4` gói nhân vật còn lại (`rio, leo, archer, libby`) & preset mở rộng | `main` | 🟡 | 🔵 Planned (`Draft` — chờ cổng `S-2`) | — |
 
 ---
 

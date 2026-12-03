@@ -41,7 +41,7 @@ Theo `D-070`, sau nhóm `3` task cài đặt mã (`EPIC-040C..E`) tại ranh gi�
 
 ## 3. Acceptance criteria
 - [x] 1. Hoàn tất biên bản rà soát độc lập mã nguồn `EPIC-040C..E` (`D-070`, `O2`, `AC3`, `R-42`, `R-44`, `R-47`), sửa sạch mọi lỗi chặn và cả `4` tầng `python tools/vidkit/run_tests.py` chạy xanh (`unit/comic: 11/11`, `module/comic: 3/3`, `test_vk160_comic_scene_integration: 1/1`, `test_comic_alpha_fingerprint: 1/1`; phần lỗi nền có sẵn ngoài `EPIC-040` trong `--full` đã ghi rõ phạm vi).
-- [x] 2. Ghi nhận số đo thực tế `ms/khung` ở `1080p` của `vidkit.comic` vào `Notes` và cập nhật hợp đồng [EPIC-038E](../../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md) sẵn sàng dựng `Spike S-2` (`D-207`, `A43`, `KPI-7`).
+- [x] 2. Ghi nhận số đo thực tế `ms/khung` ở `1080p` của `vidkit.comic` vào `Notes` và cập nhật hợp đồng [EPIC-038E](../../EPIC-038_derisk-english-learning-system/completed/EPIC-038E_program-cvls-spike-and-evaluate.md) sẵn sàng dựng `Spike S-2` (`D-207`, `A43`, `KPI-7`).
 
 ## 4. Approach
 
@@ -65,7 +65,7 @@ Theo `D-070`, sau nhóm `3` task cài đặt mã (`EPIC-040C..E`) tại ranh gi�
 | File or place | Change |
 | :--- | :--- |
 | `tools/vidkit/docs/modules/comic.md` & `Notes` của task này | Ghi biên bản rà mã độc lập và số đo `ms/khung` |
-| `Tasks/epics/EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md` | Hoàn thiện DoR dùng `vidkit.comic` |
+| `Tasks/epics/EPIC-038_derisk-english-learning-system/completed/EPIC-038E_program-cvls-spike-and-evaluate.md` | Hoàn thiện DoR dùng `vidkit.comic` |
 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |

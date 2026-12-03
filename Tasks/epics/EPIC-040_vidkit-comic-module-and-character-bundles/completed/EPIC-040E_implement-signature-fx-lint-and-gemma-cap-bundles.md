@@ -74,7 +74,7 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 | 2 | Kiểm tra đọc gói `gemma` và `cap` trong `test_vk160_comic_scene_integration` | Khớp `164 cm / 7.25H` và `182 cm / 7.75H` từ `AMN15_Character_Canon_v1.json` | `2026-12-03`: Đọc thật `Channel/characters/gemma/` và `cap/` đạt | Pass |
 | 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới trên các tệp thay đổi | `2026-12-03`: `SPEC.md` nâng `VK-160..161` lên `B`, `USAGE.md` cập nhật, `check_docs` `0` lỗi mới | Pass |
 
-- **Independent review:** Thực hiện ngay tại [EPIC-040F](../incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`, `Readiness: Ready`).
+- **Independent review:** Thực hiện ngay tại [EPIC-040F](../completed/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`, `Readiness: Ready`).
 
 ## Notes (written when done)
 - **2026-12-03:** Đã cài đặt `CharacterBundleSource` (`comic/contracts/`), `FileCharacterBundleSource` (`assets/impl/`), `SplitAttentionRule` (`qa/impl/`, `LINT-COMIC-SPLIT-ATTENTION`), tạo `2` gói `Channel/characters/gemma/` và `cap/`, cập nhật `test_dependencies.py`, `test_ai_first_capabilities.py`, `USAGE.md`, `SPEC.md` (`VK-160..161` mức `B`) và mở `EPIC-040F` sang `Ready`.

@@ -71,7 +71,7 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 | 1 | `python tools/vidkit/run_tests.py --module comic` & kiểm kiến trúc/hồi quy | Toàn bộ test `VK-156..157`, `LayerContract`, `LayerDecomposerContract` và kiểm kiến trúc (`test_dependencies`, `test_classes`, `test_traceability`) xanh | `2026-12-03`: `unit/comic: 4 tests, OK`, `module/comic: 3 tests, OK`, `test_classes/dependencies/traceability/ai_first/scaffold/no_hard_assumptions + test_comic_alpha_fingerprint: Ran 24 tests in 53.950s - OK` | Pass |
 | 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới trong vùng diff, `VK-156..157` ở mức `B` | `2026-12-03`: `SPEC.md` nâng `VK-156..157` lên `B`, `check_docs` `0` lỗi mới | Pass |
 
-- **Independent review:** Thực hiện chung cho nhóm `3` task `C..E` tại [EPIC-040F](../incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
+- **Independent review:** Thực hiện chung cho nhóm `3` task `C..E` tại [EPIC-040F](../completed/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
 
 ## Notes (written when done)
 - **2026-12-03:** Đã khởi tạo `tools/vidkit/vidkit/comic/` (`models/comic_types.py` đủ `12` lớp khớp `DATA_ALLOWLIST`, `contracts/`, `impl/` `1` cấp thư mục với CPU fallback `PillowLayerDecomposer` + `OpenCvLayerDecomposer` `D-116`), đăng ký `comic` vào `PURE` & `DATA_ALLOWLIST`, thêm `5` lớp mới vào `tests/module/fx/test_layer_contract.py`, nâng `VK-156..157` lên `B` và chuyển `EPIC-040D` sang `Ready`.

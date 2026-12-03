@@ -27,7 +27,7 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-038A](incomplete/EPIC-038A_voice-and-qa-spike.md) | Spike `S-1`: kiểm định giọng EN (`A41`), lập quy trình *linguistic / experience QA* (`R-44`), phác *Learning Coverage Matrix* `20` cụm (`Research` · Reasoning: `High`) | `D-204` | 🔴 | 🟡 In progress (đã chốt `Jessica + Mark`; còn mở rộng `4` giọng sau `S-2`) |
 | [EPIC-038D](completed/EPIC-038D_cvls-spike-assets-and-voice.md) | Chuẩn bị `8` asset tách nền `RGBA` khớp `BP-20`, bảng ghép tĩnh `4` khung & `2` lượt thoại ElevenLabs cho Spike `S-2` (`15–20s` `Gemma × Cap`) (`Execution` · Reasoning: `Medium`) | `D-206` | 🔴 | ✅ Done (2026-12-03) |
-| [EPIC-038E](incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md) | Dựng video Spike `S-2` (`15–20s` bằng `vidkit.comic` Đợt 1), kiểm duyệt & đo giờ `KPI-7` / `S2-Q1..Q4` (`Execution` · Reasoning: `High`) | `EPIC-038D`, `EPIC-040F` | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-038E](completed/EPIC-038E_program-cvls-spike-and-evaluate.md) | Dựng video Spike `S-2` (`15–20s` bằng `vidkit.comic` Đợt 1), kiểm duyệt & đo giờ `KPI-7` / `S2-Q1..Q4` (`Execution` · Reasoning: `High`) | `EPIC-038D`, `EPIC-040F` | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-038B](incomplete/EPIC-038B_pilot01-production-and-timebox.md) | Dựng trọn tập Pilot 01, đo giờ `KPI-7` (`A43`, `R-42`) và kiểm đối chiếu `SRC-228` (`A40`, `R-43`) (`Execution` · Reasoning: `High`) | `EPIC-038E` & owner nghiệm thu `S-2` | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-038C](incomplete/EPIC-038C_pilot01-review-and-mvp-gate.md) | Nghiệm thu Pilot 01 (`HG-3`), test phản hồi người học thử (`A38`, `A39`) và rà tải `C3` để quyết mở `MVP 20` cụm hay lập kênh (`Review` · Reasoning: `High`) | `EPIC-038B` | 🟡 | 🔵 Planned (`Draft`) |
 

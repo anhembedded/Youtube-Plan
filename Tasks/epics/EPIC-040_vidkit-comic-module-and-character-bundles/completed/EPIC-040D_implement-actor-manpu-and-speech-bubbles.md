@@ -72,7 +72,7 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 | 1 | `python tools/vidkit/run_tests.py --module comic` & `test_layer_contract` + kiểm kiến trúc | Toàn bộ bài kiểm `VK-158`, `VK-159`, `LayerContract` và kiểm kiến trúc đạt | `2026-12-03`: `unit/comic: 8 tests, OK`, `module/comic: 3 tests, OK`, `test_vk158 + test_vk159 + test_layer_contract + test_classes/dependencies/traceability: Ran 21 tests in 72.385s - OK` | Pass |
 | 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới, `VK-158..159` ở mức `B` | `2026-12-03`: `SPEC.md` nâng `VK-158..159` lên `B`, `check_docs` `0` lỗi mới | Pass |
 
-- **Independent review:** Thực hiện tại [EPIC-040F](../incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
+- **Independent review:** Thực hiện tại [EPIC-040F](../completed/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
 
 ## Notes (written when done)
 - **2026-12-03:** Đã cài đặt `contracts/comic_speech_renderer.py`, `contracts/comic_fx_effect.py`, `impl/vector_speech_bubble.py`, `impl/extracted_bubble_overlay.py`, `impl/comic_sfx_text.py`, `impl/manpu_overlay.py`, `impl/signature_fx.py`, thêm đủ `8` lớp vào `test_layer_contract.py`, nâng `VK-158..159` lên `B` và chuyển `EPIC-040E` sang `Ready`.
