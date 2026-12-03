@@ -5,7 +5,7 @@
 **Reasoning demand:** Medium — Kiểm toán độc lập thiết kế mô-đun `comic.md` đối chiếu `SAD`, `SPEC`, quy tắc mã `vidkit` và đặc tả `Spike S-2` trước khi viết mã
 **Readiness:** Draft — chờ hoàn tất [EPIC-040A](EPIC-040A_design-comic-module-and-character-bundles.md)
 **Source:** Quy định rà soát độc lập thiết kế mô-đun mới ([D-070](../../../../Docs/README.md#4-decision-log), [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
-**Risk:** 🟡 — Bỏ sót lỗi chiều phụ thuộc hoặc thiếu trường trong `Character Bundle` sẽ gây sửa lại nhiều tệp ở `C..E`
+**Risk:** 🔴 — Bỏ sót lỗi chiều phụ thuộc, `DATA_ALLOWLIST` hoặc thiếu trường trong `Character Bundle` sẽ gây sửa lại nhiều tệp ở `C..E`
 **Size:** S — Rà soát trong ngữ cảnh độc lập, ghi nhật ký §10 của `modules/comic.md`, sửa hết lỗi chặn và nâng `EPIC-040C` lên `Ready`
 **Epic:** [EPIC-040](../README.md)
 **Gate:** De-risk

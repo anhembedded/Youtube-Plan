@@ -16,7 +16,7 @@ Trước khi đầu tư làm cả một tập Pilot dài (`4–10` phút) hay x�
 
 | Mã | Câu hỏi cần đo | Cách kiểm chứng | Ngưỡng Đạt (`Pass`) / Điều kiện Dừng (`Stop`) |
 | :--- | :--- | :--- | :--- |
-| **`S2-Q1` (Visual Feel)** | Kết hợp `Minimum Viable CVLS` trên Remotion/`VK-91` có tạo ra cảm giác *"truyện tranh sống động có cảm xúc"* (*Level 3 look trên hạ tầng Level 2*) thay vì slideshow ảnh tĩnh không? | Owner xem trực tiếp bản `.mkv` `15–20s` có đầy đủ âm thanh | **Đạt:** Owner xác nhận nhịp dựng, bong bóng thoại, va chạm và *deadpan* đạt chất lượng mong muốn. |
+| **`S2-Q1` (Visual Feel)** | Kết hợp `Minimum Viable CVLS` trên `vidkit.comic` thuần Python ([D-207](../../../Decisions/D-207_vidkit-comic-module-and-character-bundles.md)) có tạo ra cảm giác *"truyện tranh sống động có cảm xúc"* (*Level 3 look trên hạ tầng Level 2*) thay vì slideshow ảnh tĩnh không? | Owner xem trực tiếp bản `.mkv` `15–20s` có đầy đủ âm thanh | **Đạt:** Owner xác nhận nhịp dựng, bong bóng thoại, va chạm và *deadpan* đạt chất lượng mong muốn. |
 | **`S2-Q2` (Consistency & Cutout)** | Tách nền `RGBA` cho tóc hai màu của `Gemma`, kính/áo khoác của `Cap` và giữ tỷ lệ chiều cao `164 cm` vs `182 cm` (`BP-20`) qua `4` nhịp cắt có bị lem viền hoặc lệch nhân vật không? | Kiểm tĩnh `4` khung chính (`EPIC-038D`) + chạy `video-review` trên bản dựng (`EPIC-038E`) | **Đạt:** `0` lỗi viền trắng bẩn, mặt và tỷ lệ khớp `Character Consistency Bible v1.1`, giữ nguyên giải phẫu người lớn (`R-47`). |
 | **`S2-Q3` (`A38` Comprehension)** | Khi **tắt hoàn toàn phụ đề tiếng Việt** và tuân thủ *Quy tắc Tách nhịp Nghe – Nhìn*, người xem `A2→B1` có hiểu ngay nghĩa `"I didn't mean to!"` (vô tình làm đổ, không cố ý) và câu đùa tỉnh bơ của `Cap` không? | Đưa clip không phụ đề cho người học mục tiêu xem và hỏi lại ý nghĩa tình huống | **Đạt:** Hiểu đúng sự đối lập giữa *ý định lấy đồ/xoay người* và *sự cố đổ nước*, không nhầm thành cố tình hay xin lỗi xã giao chung chung. |
 | **`S2-Q4` (`A43` / `KPI-7` Time-box)** | Chuẩn bị asset + lập trình/ghép cảnh cho `15–20 giây` tốn bao nhiêu giờ thực tế của AI và của Owner? Khi ngoại suy lên tập `4–6 phút` (có tái sử dụng component), có nằm trong phần tải bền vững của `C3 = 35 giờ/tuần` chia `4` ngách không? | Ghi nhật ký bấm giờ thật từng khâu ở `EPIC-038D` & `EPIC-038E` | **Dừng/Chỉnh nếu:** Công chuẩn bị asset thủ công cho `15s` quá lớn khiến ngoại suy `1` tập dài vượt trần phân bổ tuần của `AMN-15` (`R-42`). |
@@ -70,7 +70,7 @@ Không tạo dư thừa ngoài nhu cầu của `15` giây này:
 
 | Khâu thực hiện | Giờ của AI / Máy | Giờ của Owner | Ghi chú & Vấn đề phát sinh |
 | :--- | :-: | :-: | :--- |
-| Chuẩn bị & tách nền bộ asset + ghép tĩnh `4` khung (`EPIC-038D`) | `TODO → EPIC-038D` | `TODO → EPIC-038D` | — |
-| Tạo `2` lượt thoại ElevenLabs (`D-006`) | `TODO → EPIC-038D` | `TODO → EPIC-038D` | — |
-| Lập trình `Minimum Viable CVLS` trên Remotion/`VK-91` & render `.mkv` (`EPIC-038E`) | `TODO → EPIC-038E` | `TODO → EPIC-038E` | — |
+| Chuẩn bị & tách nền bộ asset + ghép tĩnh `4` khung (`EPIC-038D`) | `~0.4 giờ` | `0 giờ` *(chờ duyệt)* | Hoàn tất `8` PNG (`< 3 MB/tệp`) + `composite_4beats_preview.png`. Riêng `chr_gemma_panic_closeup.png` trích tạm từ `BP-23` (`460×665`, hơi mờ khi phóng to) do lượt tạo ảnh thứ `6` chạm hạn mức `429` — có thể thay thế 1-đổi-1 khi mở lại hạn mức hoặc dùng ngay để đo nhịp ở `EPIC-038E`. |
+| Tạo `2` lượt thoại ElevenLabs (`D-006`) | `~0.05 giờ` *(chuẩn bị text)* | `TODO` *(Owner bấm tạo 2 file)* | `2` khối Dialogue `Jessica + Mark` đã khóa sẵn ở §3. |
+| Lập trình `Minimum Viable CVLS` trên `vidkit.comic` & render `.mkv` (`EPIC-038E`) | `TODO → EPIC-038E` | `TODO → EPIC-038E` | — |
 | **Tổng cộng cho `15s` & ước tính ngoại suy sang `1` tập `4–6 phút`** | `TODO → EPIC-038E` | `TODO → EPIC-038E` | Đối chiếu trần phân bổ của `AMN-15` trong `C3 = 35 giờ/tuần` |

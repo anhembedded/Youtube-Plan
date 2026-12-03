@@ -3,20 +3,20 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — Cài đặt tập con `Minimum Viable CVLS` theo kiến trúc module `comic` được owner chốt, đồng bộ nhịp thoại/hiệu ứng theo *Quy tắc Tách nhịp Nghe – Nhìn* và đo trọn gói thời gian dựng (`A43`)
-**Readiness:** Draft — chờ hoàn tất asset & thoại từ [EPIC-038D](EPIC-038D_cvls-spike-assets-and-voice.md) và hoàn tất Đợt 1 của mô-đun `vidkit.comic` tại [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
+**Readiness:** Draft — chờ hoàn tất asset & thoại từ [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md) và hoàn tất Đợt 1 của mô-đun `vidkit.comic` tại [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
 **Source:** Owner, 2026-12-03: *"Lam B nhé"* ([D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md), [SRC-549](../../../../Docs/README.md#7-source-register)) & *"ok, tao epic đi ní"* ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), [SRC-550](../../../../Docs/README.md#7-source-register))
 **Risk:** 🔴 — Nếu hiệu ứng làm người xem `A2→B1` nghe trượt câu thoại (`R-44`) hoặc tổng thời gian làm `15s` quá lớn (`R-42`), phải điều chỉnh thiết kế trước khi mở `EPIC-038B`
 **Size:** M — Lập trình `4` nhịp `15–20s`, ghép âm thanh `-14 LUFS`, chạy kiểm định và tổng hợp bảng đo `S2-Q1..Q4`
 **Epic:** [EPIC-038](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-038D](EPIC-038D_cvls-spike-assets-and-voice.md), [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md)
+**Depends on:** [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md), [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md)
 
 ---
 
 ## 1. Context and problem
 
 ### 1.1 Context
-Sau khi [EPIC-038D](EPIC-038D_cvls-spike-assets-and-voice.md) hoàn tất bộ asset `RGBA`, bảng ghép tĩnh `4` khung và `2` lượt thoại ElevenLabs (`Jessica` + `Mark`), nhiệm vụ này hiện thực hóa đoạn video hoàn chỉnh **`15–20 giây` (`1920×1080 @ 24 fps`)** theo đặc tả [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) và đánh giá đủ `4` tiêu chí `S2-Q1..Q4` trước khi quyết định mở Pilot 01 (`EPIC-038B`) hay xây dựng module `comic` hoàn chỉnh.
+Sau khi [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md) hoàn tất bộ asset `RGBA`, bảng ghép tĩnh `4` khung và `2` lượt thoại ElevenLabs (`Jessica` + `Mark`), nhiệm vụ này hiện thực hóa đoạn video hoàn chỉnh **`15–20 giây` (`1920×1080 @ 24 fps`)** theo đặc tả [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) và đánh giá đủ `4` tiêu chí `S2-Q1..Q4` trước khi quyết định mở Pilot 01 (`EPIC-038B`) hay xây dựng module `comic` hoàn chỉnh.
 
 ### 1.2 Core problems (PRB-1, PRB-2)
 | ID | Problem statement | Root cause / Failure mode | Affects |
@@ -27,7 +27,8 @@ Sau khi [EPIC-038D](EPIC-038D_cvls-spike-assets-and-voice.md) hoàn tất bộ a
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| [D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md) | §3 (quy tắc `CVLS` và ranh giới `S-2`) | Authoritative | Accepted (2026-12-03) |
+| [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) | §3 (kiến trúc `vidkit.comic` thuần Python + `Character Bundles`) | Authoritative | Accepted (`2026-12-03`) |
+| [D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md) | §3 (quy tắc `CVLS` và ranh giới `S-2`) | Authoritative | Accepted (`2026-12-03`) |
 | [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) | §1–§5 (bảng đạo diễn `4` nhịp & `4` câu hỏi đo) | Authoritative | Sau `EPIC-038D` |
 | [Comic-Visual-Language-System_CVLS.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Comic-Visual-Language-System_CVLS.md) | §2, §5 (`Minimum Viable CVLS` & `7` lớp ghép cảnh) | Authoritative | v0.1 |
 
@@ -49,9 +50,9 @@ Sau khi [EPIC-038D](EPIC-038D_cvls-spike-assets-and-voice.md) hoàn tất bộ a
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** `TODO` — điền chi tiết trước khi chuyển `Readiness: Ready` sau khi owner chốt kiến trúc thực thi (`Python vidkit/comic` cục bộ vs `Remotion VK-91`) và duyệt bảng ghép tĩnh ở `EPIC-038D`.
-- **Rationale:** Tránh viết mã dựng cảnh trước khi chốt tầng công cụ và duyệt asset tĩnh.
-- **Decision / authority reference:** [D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md)
+- **Locked option / approach:** Dựng cảnh `15–20s` bằng mô-đun `vidkit.comic` thuần Python (`Pillow + OpenCV` cục bộ) cùng `2` gói `characters/gemma/` và `characters/cap/` đã rà ở `EPIC-040F`, không dùng `Remotion VK-91`.
+- **Rationale:** Đã chốt tại `D-207` (`PA-1`); chạy trực tiếp trên máy Windows không cần `Node.js` và tích hợp sẵn với `LINT-COMIC-SPLIT-ATTENTION`.
+- **Decision / authority reference:** [D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md), [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md)
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
@@ -61,8 +62,8 @@ Sau khi [EPIC-038D](EPIC-038D_cvls-spike-assets-and-voice.md) hoàn tất bộ a
 | 3 | [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) | Ghi tổng giờ thực tế, phân tích tải `C3` và trình owner xem video | Đủ đầu vào quyết định mở `EPIC-038B` |
 
 ### 4.3 Conditional handling and stop conditions
-- **Conditional handling:** Nếu chọn đường `Remotion VK-91` trên máy chưa cài `Node.js`, cần cài `Node.js` + `npm ci` trong `tools/vidkit/remotion/` trước khi chạy; nếu chọn đường module `vidkit/comic` thuần Python (`Pillow + OpenCV + FFmpeg` đã có sẵn trên máy), tách riêng task thiết kế/mã `vidkit` theo quy chuẩn `develop-vidkit`.
-- **Stop conditions:** Chưa có asset đã duyệt từ `EPIC-038D` hoặc chưa chốt hướng kiến trúc module `comic` → giữ `Draft`, không thực thi.
+- **Conditional handling:** Tận dụng đường lùi CPU `Pillow` theo `D-116` nếu cần trên môi trường không dùng tăng tốc `OpenCV`.
+- **Stop conditions:** Chưa có asset đã duyệt từ `EPIC-038D` hoặc chưa xong Đợt 1 của `vidkit.comic` tại `EPIC-040F` → giữ `Draft`, không thực thi.
 
 ## 5. Output
 | File or place | Change |

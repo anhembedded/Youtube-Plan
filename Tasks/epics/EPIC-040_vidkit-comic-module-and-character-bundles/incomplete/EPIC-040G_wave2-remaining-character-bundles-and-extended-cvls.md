@@ -39,7 +39,7 @@ Mở rộng đủ dàn `6` nhân vật chính mà không phải sửa đổi mã
 | CR-1 | Đủ `6/6` gói nhân vật khớp `BP-20` | Bài kiểm nạp cả `6` gói nhân vật lên mặt đất chung cho thứ tự chiều cao chính xác `160 < 164 < 170 < 179 < 182 < 187 cm` | `BP-20`, `D-207` |
 
 ## 3. Acceptance criteria
-- [ ] 1. Đủ `6/6` thư mục `Character Bundle` (`gemma, cap, rio, leo, archer, libby`) hợp lệ theo giản đồ, khớp `AMN15_Character_Canon_v1.json` và đạt kiểm tra `C1`, `R-47` (`BP-20`, `D-207`).
+- [ ] 1. Đủ `6/6` thư mục `Character Bundle` (`gemma, cap, rio, leo, archer, libby`) hợp lệ theo giản đồ, khớp `AMN15_Character_Canon_v1.json` và đạt kiểm tra `C1`, `R-47`, `A43`, `KPI-7`, `C3` (`BP-20`, `D-207`).
 - [ ] 2. Các preset hiệu ứng mở rộng có test đầy đủ và cả `4` tầng `python tools/vidkit/run_tests.py` chạy xanh.
 
 ## 4. Approach

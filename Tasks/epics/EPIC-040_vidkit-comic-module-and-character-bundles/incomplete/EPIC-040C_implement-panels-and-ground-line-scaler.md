@@ -9,7 +9,7 @@
 **Size:** M — Khởi tạo cây `tools/vidkit/vidkit/comic/` và `tests/unit/comic/`, `tests/module/comic/` cho `VK-156`, `VK-157`
 **Epic:** [EPIC-040](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-040A](EPIC-040A_design-comic-module-and-character-bundles.md), [EPIC-040B](EPIC-040B_review-comic-module-design.md)
+**Depends on:** [EPIC-040A](EPIC-040A_design-comic-module-and-character-bundles.md), [EPIC-040B](EPIC-040B_review-comic-module-design.md) & owner duyệt danh sách `DATA_ALLOWLIST` (`VK-49`)
 
 ---
 
@@ -36,7 +36,7 @@ Xem [EPIC-040A §1.2](EPIC-040A_design-comic-module-and-character-bundles.md#12-
 Xem [EPIC-040A §2](EPIC-040A_design-comic-module-and-character-bundles.md#2-evaluation-criteria-cr-1cr-3) (`CR-1`, `CR-2`).
 
 ## 3. Acceptance criteria
-- [ ] 1. Các lớp khung truyện (`FullBleed`, `DiagonalSplit`, `InsetPanel`, `PanelBreaking`) và `GroundLineScaler` vượt qua đầy đủ bài kiểm hợp đồng `Layer` (`VK-47`), kiểm hướng nhập (`VK-43`) và kiểm tỷ lệ chiều cao (`VK-156`, `VK-157`, `O2`, `AC3`, `R-47`, `A40`, `D-207`, `BP-20`).
+- [ ] 1. Các lớp khung truyện (`FullBleed`, `DiagonalSplit`, `InsetPanel`, `PanelBreaking`) và `GroundLineScaler` vượt qua đầy đủ bài kiểm hợp đồng `Layer` (`VK-47`), kiểm hướng nhập (`VK-43`) và kiểm tỷ lệ chiều cao (`VK-156`, `VK-157`, `O2`, `AC3`, `R-42`, `R-47`, `D-207`, `BP-20`).
 - [ ] 2. Nâng `VK-156`, `VK-157` lên `B` trong `SPEC.md` (`O2`) và toàn bộ `python tools/vidkit/run_tests.py` chạy xanh.
 
 ## 4. Approach

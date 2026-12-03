@@ -29,7 +29,7 @@ Xem [EPIC-040A §1.2](EPIC-040A_design-comic-module-and-character-bundles.md#12-
 | [SPEC.md](../../../../tools/vidkit/docs/SPEC.md) | `VK-160`, `VK-161` | Authoritative | Sau `EPIC-040D` |
 
 ### 1.4 Scope
-- **In-scope:** Cài đặt `impl/fx/`, bộ nạp `Character Bundle`, quy tắc `LINT-COMIC-SPLIT-ATTENTION` trong `qa`, mở rộng từ khóa trong `intent` & `VK-98`, nối dây tại `project`, cập nhật `tools/vidkit/docs/USAGE.md` (và tài liệu hướng dẫn dùng công cụ tương ứng dưới `.agents/` trong giới hạn dung lượng tệp), tạo `Docs/Niches/AMN-15_English-Learning-System/Channel/characters/gemma/` và `cap/`, viết test tích hợp `2s` và nâng `EPIC-040F` lên `Ready`.
+- **In-scope:** Cài đặt `impl/fx/`, bộ nạp `FileCharacterBundleSource` ở `assets/`, quy tắc `LINT-COMIC-SPLIT-ATTENTION` trong `qa`, mở rộng từ khóa trong `intent` & `VK-98`, nối dây tại `project`, cập nhật `test_dependencies.py` & `test_ai_first_capabilities.py`, cập nhật `tools/vidkit/docs/USAGE.md` (giữ nguyên dung lượng `use-vidkit/SKILL.md` dưới trần `15 KB`), tạo `Docs/Niches/AMN-15_English-Learning-System/Channel/characters/gemma/` và `cap/`, viết test tích hợp `2s` và nâng `EPIC-040F` lên `Ready`.
 - **Out-of-scope:** `4` gói nhân vật còn lại (`rio, leo, archer, libby` — thuộc `EPIC-040G` sau cổng `S-2`).
 - **Invariants to preserve:** Chỉ `project` làm gốc ghép nối nhập bộ cài đặt cụ thể (`D-069`); `LINT-COMIC-SPLIT-ATTENTION` kèm `pointer` và `fix` rõ ràng (`VK-42`, `D-196`); không lưu hằng số của `Gemma` hay `Cap` trong `tools/vidkit/`.
 
@@ -52,7 +52,7 @@ Xem [EPIC-040A §2](EPIC-040A_design-comic-module-and-character-bundles.md#2-eva
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
 | 1 | `tests/unit/`, `tests/module/`, `tests/integration/` | Viết bài kiểm trước cho `VK-160`, `VK-161` và `LINT-COMIC-SPLIT-ATTENTION` | Bài kiểm chạy và báo đỏ đúng chỗ |
-| 2 | `vidkit/comic/impl/fx/`, `niche`, `intent`, `qa`, `project` | Cài đặt hiệu ứng, bộ đọc `Character Bundle`, luật lint và nối dây | Cảnh thử `2s` dựng thành công |
+| 2 | `vidkit/comic/impl/fx/`, `assets`, `intent`, `qa`, `project`, `tests/` | Cài đặt hiệu ứng, `FileCharacterBundleSource` ở `assets`, luật lint, nối dây `project` và cập nhật `test_dependencies.py` + `test_ai_first_capabilities.py` | Cảnh thử `2s` dựng thành công, kiểm kiến trúc xanh |
 | 3 | `Channel/characters/gemma/`, `cap/`, `SPEC.md`, `USAGE.md` | Khởi tạo `2` gói nhân vật, nâng `VK-160..161` lên `B` và mở `Ready` cho `EPIC-040F` | Đủ `4` tầng test xanh |
 
 ### 4.3 Conditional handling and stop conditions
@@ -69,7 +69,7 @@ Xem [EPIC-040A §2](EPIC-040A_design-comic-module-and-character-bundles.md#2-eva
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py` | Cả `4` tầng kiểm thử (`unit, module, integration, regression`) xanh | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py` | Cả `4` tầng kiểm thử (`unit, module, integration, regression`, gồm `test_dependencies.py` và `test_ai_first_capabilities.py`) xanh | Not done | Not done |
 | 2 | Kiểm tra đọc gói `gemma` và `cap` trong bài test mô-đun | Khớp `164 cm / 7.25H` và `182 cm / 7.75H` từ `AMN15_Character_Canon_v1.json` | Not done | Not done |
 | 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi trên các tệp thay đổi | Not done | Not done |
 

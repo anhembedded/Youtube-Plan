@@ -1,6 +1,6 @@
 # EPIC-038D — Chuẩn bị bộ asset tách nền RGBA, bảng ghép tĩnh 4 khung & âm thanh thoại cho Spike S-2 (Gemma × Cap, 15s)
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-03)
 **Task type:** Execution
 **Reasoning demand:** Medium — Dẫn xuất và chuẩn hóa kích thước/kênh alpha cho tư thế `Gemma × Cap` theo tỷ lệ `BP-20` (`164 cm` vs `182 cm`), ghép tĩnh 4 khung kiểm tra đồng nhất trước khi lập trình chuyển động
 **Readiness:** Ready — Đủ đầu vào sau [D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md) và đặc tả [Spike S-2](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md)
@@ -44,9 +44,9 @@
 | CR-2 | Đủ tín hiệu ngữ nghĩa `Intention → Consequence → Reaction → Deadpan` | Bảng ghép tĩnh `4` khung đọc rõ câu chuyện ngay cả khi che chữ, sẵn sàng cho `EPIC-038E` | PRB-2, A38 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Bộ `8` tệp ảnh của Spike `S-2` tại `Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/assets/` đạt chuẩn kích thước, mode `RGBA`, dung lượng `< 50 MiB` (`D-028`, `C1`, `R-47`) và khớp nhận diện `Gemma × Cap` (`BP-01`, `BP-02`, `BP-20`).
-- [ ] 2. Ảnh ghép tĩnh `4` nhịp (`composite_4beats_preview.png`) thể hiện đầy đủ `Setup (Intention) → Impact → Reaction → Deadpan Payoff` (`A38`, `AX-2`, `R-44`) để owner duyệt mắt nhìn trước khi dựng chuyển động.
-- [ ] 3. Gói kịch bản/âm thanh `2` lượt thoại (`Gemma` + `Cap`) sẵn sàng cho bước dựng (hoặc có hướng dẫn bấm xuất `1` bước cho owner trên tài khoản `D-006`), đồng thời ghi giờ thực tế của khâu chuẩn bị asset vào [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) §5 (`A43`, `KPI-7`, `C3`).
+- [x] 1. Bộ `8` tệp ảnh của Spike `S-2` tại `Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/assets/` đạt chuẩn kích thước, mode `RGBA`, dung lượng `< 50 MiB` (`D-028`, `C1`, `R-47`) và khớp nhận diện `Gemma × Cap` (`BP-01`, `BP-02`, `BP-20`).
+- [x] 2. Ảnh ghép tĩnh `4` nhịp (`composite_4beats_preview.png`) thể hiện đầy đủ `Setup (Intention) → Impact → Reaction → Deadpan Payoff` (`A38`, `AX-2`, `R-44`) để owner duyệt mắt nhìn trước khi dựng chuyển động.
+- [x] 3. Gói kịch bản/âm thanh `2` lượt thoại (`Gemma` + `Cap`) sẵn sàng cho bước dựng (có `2` khối text copy-paste chuẩn ElevenLabs Dialogue cho owner trên tài khoản `D-006`), đồng thời ghi giờ thực tế của khâu chuẩn bị asset vào [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) §5 (`A43`, `KPI-7`, `C3`).
 
 ## 4. Approach
 
@@ -76,8 +76,13 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python -c "from PIL import Image; import glob, os; fs=sorted(glob.glob('Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/assets/*.png')); assert len(fs)==8; [print(os.path.basename(f), Image.open(f).mode, Image.open(f).size, os.path.getsize(f)) for f in fs]"` | `8` tệp tồn tại, mọi tệp `< 50 MiB`, các tệp tách nền có mode `RGBA` | Not done | Not done |
-| 2 | `python -c "from PIL import Image; im=Image.open('Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/composite_4beats_preview.png'); print(im.size, im.mode)"` | Tệp xem trước `4` khung tồn tại, mở hợp lệ để owner duyệt | Not done | Not done |
-| 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi liên kết/ID; bảng §5 của `S2_cvls-coffee-spill-spike.md` có số giờ thực tế khâu asset | Not done | Not done |
+| 1 | `python -c "from PIL import Image; import glob, os; fs=sorted(glob.glob('Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/assets/*.png')); assert len(fs)==8; [print(os.path.basename(f), Image.open(f).mode, Image.open(f).size, os.path.getsize(f)) for f in fs]"` | `8` tệp tồn tại, mọi tệp `< 50 MiB`, các tệp tách nền có mode `RGBA` | `2026-12-03`: `8` tệp `1.4 KB–2.97 MB`, `7` tệp `RGBA` + `bg_cafe_table_1080p.png` `RGB (1920, 1080)` | Pass |
+| 2 | `python -c "from PIL import Image; im=Image.open('Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/composite_4beats_preview.png'); print(im.size, im.mode)"` | Tệp xem trước `4` khung tồn tại, mở hợp lệ để owner duyệt | `2026-12-03`: `(1920, 1080) RGB`, kiểm tra bằng mắt đạt bố cục `4` nhịp | Pass |
+| 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi liên kết/ID; bảng §5 của `S2_cvls-coffee-spill-spike.md` có số giờ thực tế khâu asset | `2026-12-03`: `S2_cvls-coffee-spill-spike.md` §5 ghi `~0.4 giờ` AI + `2` lượt thoại `D-006` | Pass |
 
 - **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md); owner trực tiếp duyệt bảng ghép tĩnh `composite_4beats_preview.png` trước khi mở `EPIC-038E`.
+
+## Notes (written when done)
+- **2026-12-03:** Hoàn tất `8` tệp PNG (`bg_cafe_table_1080p.png` `1920×1080`, `chr_gemma_reach.png`, `chr_gemma_panic_closeup.png`, `chr_cap_typing.png`, `chr_cap_deadpan_spare.png`, `prop_iced_coffee_tilt.png`, `fx_coffee_splash.png`, `fx_manpu_sweat.png`) và bảng ghép tĩnh `composite_4beats_preview.png`.
+- **Ghi chú chất lượng:** `7/8` tệp đạt độ phân giải sắc nét; riêng `chr_gemma_panic_closeup.png` (`460×665 RGBA`) được trích tạm từ `BP-23` do lượt tạo ảnh thứ `6` chạm hạn mức `429 RESOURCE_EXHAUSTED` — đủ dùng cho dựng/đo nhịp `S-2` và có thể thay 1-đổi-1 bằng ảnh cận mặt sắc nét hơn khi hạn mức phục hồi.
+- **Bước chờ Owner:** Xem duyệt `composite_4beats_preview.png` và bấm xuất `2` file thoại ElevenLabs (`Jessica` + `Mark`) theo văn bản tại `S2_cvls-coffee-spill-spike.md` §3.

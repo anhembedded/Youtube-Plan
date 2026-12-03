@@ -40,7 +40,7 @@ Theo `D-070`, sau nhóm `3` task cài đặt mã (`EPIC-040C..E`) tại ranh gi�
 | CR-2 | Hiệu năng vẽ khung `1080p` | Báo cáo số đo thật `ms/khung` trên máy làm việc (so với mốc `222 ms/khung` của Remotion tại `D-175`) | `D-207`, `R-42` |
 
 ## 3. Acceptance criteria
-- [ ] 1. Hoàn tất biên bản rà soát độc lập mã nguồn `EPIC-040C..E` (`D-070`), sửa sạch mọi lỗi chặn và cả `4` tầng `python tools/vidkit/run_tests.py` chạy xanh.
+- [ ] 1. Hoàn tất biên bản rà soát độc lập mã nguồn `EPIC-040C..E` (`D-070`, `O2`, `AC3`, `R-42`, `R-44`, `R-47`), sửa sạch mọi lỗi chặn và cả `4` tầng `python tools/vidkit/run_tests.py` chạy xanh.
 - [ ] 2. Ghi nhận số đo thực tế `ms/khung` ở `1080p` của `vidkit.comic` vào `Notes` và cập nhật hợp đồng [EPIC-038E](../../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md) sẵn sàng dựng `Spike S-2` (`D-207`, `A43`, `KPI-7`).
 
 ## 4. Approach
