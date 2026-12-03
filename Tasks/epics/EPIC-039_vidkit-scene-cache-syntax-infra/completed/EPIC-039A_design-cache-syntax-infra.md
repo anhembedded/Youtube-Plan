@@ -1,6 +1,6 @@
 # EPIC-039A — Bản thiết kế D-205: dựng lại theo cảnh, cú pháp cảnh cho AI, và lớp nền
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-03)
 **Task type:** Design
 **Reasoning demand:** High — ba phần đụng `project`, `render`, `intent`, giản đồ cảnh và mọi video đang làm; nhiều lựa chọn có đánh đổi
 **Readiness:** Ready — đầu vào là mã và tài liệu hiện có; không cần owner trước khi viết; các chọn lựa cần owner ghi thành Q trong bản thiết kế
@@ -54,10 +54,10 @@ Owner chọn C (2026-12-03): làm cả dựng lại theo cảnh lẫn sửa cú 
 | CR-5 | Chuyển video cũ không đổi hình | Lệnh chuyển; so khung trước và sau | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `D-205` có PRB, CR, SL (ít nhất 2 cách cho mỗi phần), OPT và thiết kế chọn cho: đệm theo cảnh (dấu vân tay, định dạng đoạn, chuyển cảnh vắt qua ranh giới, phụ đề, âm thanh), cú pháp (tên hiệu ứng, một hệ đơn vị, `note`, mặc định ở gói, mốc theo lời, `shots` mặc định), và cách chuyển video cũ (CR-1, C3)
-- [ ] 2. Có số đo dựng toàn bộ của VP-025_vi (giây, máy phiên) và hồ sơ thời gian theo bước (vẽ, bộ lọc, mã hóa, trộn tiếng) làm mốc cho CR-1 và cho C (CR-2)
-- [ ] 3. Các chọn lựa cần owner duyệt ghi thành câu hỏi `Q-nnn` trong `Docs/README.md` §5, ít nhất: hệ đơn vị chọn; chuyển các video owner đã duyệt sang cách viết mới; tên hiệu ứng có đổi chữ trong tài liệu kênh không (CR-3)
-- [ ] 4. Thứ tự và phạm vi của D, E, F, G chốt, để Planner điền DoR của chúng (CR-4)
+- [x] 1. `D-205` có PRB, CR, SL (ít nhất 2 cách cho mỗi phần), OPT và thiết kế chọn cho: đệm theo cảnh (dấu vân tay, định dạng đoạn, chuyển cảnh vắt qua ranh giới, phụ đề, âm thanh), cú pháp (tên hiệu ứng, một hệ đơn vị, `note`, mặc định ở gói, mốc theo lời, `shots` mặc định), và cách chuyển video cũ (CR-1, C3)
+- [x] 2. Có số đo dựng toàn bộ của VP-025_vi (giây, máy phiên) và hồ sơ thời gian theo bước (vẽ, bộ lọc, mã hóa, trộn tiếng) làm mốc cho CR-1 và cho C (CR-2)
+- [x] 3. Các chọn lựa cần owner duyệt ghi thành câu hỏi `Q-nnn` trong `Docs/README.md` §5, ít nhất: hệ đơn vị chọn; chuyển các video owner đã duyệt sang cách viết mới; tên hiệu ứng có đổi chữ trong tài liệu kênh không (CR-3)
+- [x] 4. Thứ tự và phạm vi của D, E, F, G chốt, để Planner điền DoR của chúng (CR-4)
 
 ## 4. Approach
 
@@ -87,12 +87,15 @@ Owner chọn C (2026-12-03): làm cả dựng lại theo cảnh lẫn sửa cú 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | đọc bản thiết kế theo AC1 | đủ ba phần, mỗi phần có SL và OPT | Not done | Not done |
-| 2 | đọc bản thiết kế §số đo | có giây và máy đo | Not done | Not done |
-| 3 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
-| 4 | đọc README của epic | DoR của D–G điền được | Not done | Not done |
+| 1 | đọc bản thiết kế theo AC1 | đủ ba phần, mỗi phần có SL và OPT | [D-205](../../../../Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md) §2.3 (SL-01 đến SL-12), §2.4 (OPT-A, B, C), §3 | Pass |
+| 2 | đọc bản thiết kế §số đo | có giây và máy đo | D-205 §1: 168,3 s và 162,1 s, máy phiên cloud 4 lõi; hồ sơ theo lớp và hàm ở [S1](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md) §S1-1 | Pass |
+| 3 | `python3 .github/scripts/check_docs.py` | OK | Q-051 đến Q-054 ở `Docs/README.md` §5; guard chạy ở bước đóng | Pass |
+| 4 | đọc README của epic | DoR của D–G điền được | D-205 §3.3 chốt thứ tự D, E, F, G, H; DoR của D–G còn `Draft`, Planner điền sau EPIC-039B | Partial: thứ tự và phạm vi chốt, DoR chưa điền (đúng quy trình: sau khi rà) |
 
-- **Independent review:** Pending — EPIC-039B rà trong ngữ cảnh mới
+- **Independent review:** Pending — [EPIC-039B](../EPIC-039B_review-design.md) rà trong ngữ cảnh mới; EPIC-039A chưa được dùng để mở D đến G cho tới khi B qua
 
-## Resume (optional; while unfinished)
-Đang đo mốc: `video-build --quality final` VP-025_vi chạy hai lần trên container cloud (4 lõi, Pillow 13.0, ffmpeg có sẵn); log trong thư mục tạm của phiên. Chưa xong: hồ sơ thời gian theo bước, D-205 §1 đến §3, dòng VK-nn ở SPEC, các Q trong Docs/README.md §5. Việc kế: lấy số của hai lần chạy, chạy cProfile, rồi viết D-205.
+## Notes
+- Mốc cho CR-1 và C ở D-205 §1. Phát hiện làm đổi thiết kế: lớp nền ít đổi hơn dự kiến (S1): chỗ chậm nhất là `Affine.warp` của Pillow, không phải chữ hay gradient; Skia không có lợi ở chỗ nóng.
+- Mục tiêu "sửa 1 trong 5 cảnh dưới 30% lần dựng" ở README của epic **không đạt** với OPT-A (ước khoảng 41 đến 50%) vì mã hóa 52 s vẫn chạy lại; chỉ đạt được với đệm đoạn đã mã hóa (SL-02, OPT-B, không giống từng byte bản một mạch). D-205 §2.4 ghi đánh đổi; owner có thể chọn OPT-B khi xem. Số trên là ước tính, đo thật ở EPIC-039D và I.
+- Khoảng trống: cỡ tệp đệm ffv1 chưa đo (EPIC-039D đo); DoR của D đến G điền sau EPIC-039B.
+

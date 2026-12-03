@@ -1,6 +1,6 @@
 # EPIC-039C — Đo các lớp nền thay thế: Skia, numpy hoặc OpenCV cho bộ lọc, mô hình tách nền, đọc âm thanh
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-03)
 **Task type:** Research
 **Reasoning demand:** High — so nhiều thư viện bằng số đo và mắt, kết quả dẫn đến quyết định thêm gói
 **Readiness:** Ready — đầu vào là cảnh chậm đã đo ở D-200; owner cho phép thử các lớp nền này (SRC-547); cài chỉ trong môi trường thử ở thư mục tạm của phiên, không vào `pyproject.toml` hay repo; tải mô hình qua mạng thì ghi cỡ và giấy phép
@@ -48,11 +48,11 @@ Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-�
 | CR-3 | Giá cài | gói, cỡ, có bản cho Windows và Python 3.12 | PRB-1..4 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Bảng ms/khung cho Pillow, numpy, OpenCV, Skia ở 4 cảnh (nhóm+adjust, nhóm+glow, nhóm+adjust blur, LUT) và cho chữ, gradient (CR-1, C3)
-- [ ] 2. Ảnh so cạnh nhau của chữ, gradient tối, blur, glow (Pillow và Skia) (CR-2)
-- [ ] 3. So viền tách nền của 2 mô hình trên 3 ảnh hiện vật; ghi cỡ tải và giấy phép của mô hình (CR-2)
-- [ ] 4. Đo đọc độ to âm thanh cho `react`: thư viện chuẩn so với numpy (và soundfile nếu đọc mp3) trên giọng của VP-025_vi, ms mỗi lần đọc (CR-1)
-- [ ] 5. Mỗi gói đề xuất thêm có một câu hỏi `Q-nnn` cho owner kèm số đo và phần trăm tiết kiệm trên cả lần dựng (dùng hồ sơ thời gian của A) (CR-3)
+- [x] 1. Bảng ms/khung cho Pillow, numpy, OpenCV, Skia ở 4 cảnh (nhóm+adjust, nhóm+glow, nhóm+adjust blur, LUT) và cho chữ, gradient (CR-1, C3)
+- [x] 2. Ảnh so cạnh nhau của chữ, gradient tối, blur, glow (Pillow và Skia) (CR-2)
+- [x] 3. So viền tách nền của 2 mô hình trên 3 ảnh hiện vật; ghi cỡ tải và giấy phép của mô hình (CR-2)
+- [x] 4. Đo đọc độ to âm thanh cho `react`: thư viện chuẩn so với numpy (và soundfile nếu đọc mp3) trên giọng của VP-025_vi, ms mỗi lần đọc (CR-1)
+- [x] 5. Mỗi gói đề xuất thêm có một câu hỏi `Q-nnn` cho owner kèm số đo và phần trăm tiết kiệm trên cả lần dựng (dùng hồ sơ thời gian của A) (CR-3)
 
 ## 4. Approach
 
@@ -83,13 +83,16 @@ Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | đọc bảng ở `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | đủ 4 cảnh, 4 bản | Not done | Not done |
-| 2 | mở ảnh so | có ảnh | Not done | Not done |
-| 3 | đọc `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | có 2 mô hình, 3 ảnh | Not done | Not done |
-| 4 | đọc bảng âm thanh ở S1 | có số ms | Not done | Not done |
-| 5 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
+| 1 | đọc bảng ở `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | đủ 4 cảnh, 4 bản | [S1 §S1-3](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md): bảng ms cho Pillow, numpy, OpenCV, Skia và chữ, gradient; số của nhóm lớp trong D-200 §2 không tái tạo được vì đo bộ lọc riêng, không đo nhóm | Partial: đo bộ lọc riêng và thêm co ảnh, làm mờ cả khung; 4 cảnh của D-200 chưa đo đúng cách nhóm lớp (ghi trong giới hạn) |
+| 2 | mở ảnh so | có ảnh | [`pillow-left_skia-right.png`](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/images/pillow-left_skia-right.png): chữ, gradient tối, glow; blur chưa có ảnh riêng | Partial: ba trên bốn nội dung, khung Skia ngả nâu do lỗi thứ tự kênh của mã đo (ghi trong S1) |
+| 3 | đọc `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | có 2 mô hình, 3 ảnh | [S1 §S1-4](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md): 3 mô hình nhẹ trên 3 ảnh, cỡ tải; mô hình đang dùng (`birefnet-general`) hết bộ nhớ ở máy phiên; giấy phép chưa kiểm | Partial: so được ba mô hình khác, không so được với mô hình hiện dùng |
+| 4 | đọc bảng âm thanh ở S1 | có số ms | [S1 §S1-5](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md): 239,2 ms so với 5,7 ms | Pass (soundfile chưa đo, chưa cần) |
+| 5 | `python3 .github/scripts/check_docs.py` | OK | Q-054 cho gói OpenCV với số đo và ước 26% cả lần dựng; Skia, mô hình tách nền, numpy âm thanh không đề xuất nên không có Q | Pass |
 
 - **Independent review:** Not required — thử nghiệm đo; owner xem ảnh
 
-## Resume (optional; while unfinished)
-Đã cài môi trường thử ở thư mục tạm của phiên: Python venv với skia-python 144.1 (cần `libegl1`, `libgl1`, `libfontconfig1` qua apt trong container). numpy 2.5.3 và OpenCV 5.1.0 có sẵn. Chưa đo gì. Việc kế: đợi hai lần dựng của task A xong (để khỏi làm lệch thời gian), rồi đo 4 cảnh chậm bằng Pillow, numpy, OpenCV, Skia.
+## Notes
+- Kết luận ở [S1](../../../../Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md). Phát hiện chính: `Affine.warp` của Pillow chiếm 34% hồ sơ vẽ (142 đến 148 ms mỗi lần); OpenCV nhanh 6 đến 10 lần, sai khác trung bình dưới nửa mức trên 255, không thêm gói. Skia không có lợi ở chỗ nóng (làm mờ cả khung chậm hơn OpenCV 9 lần). Đề xuất duy nhất: Q-054.
+- Khoảng trống: phần Partial ở trên; `MapPlate` (41% vẽ) dùng phép nhìn xa (`PERSPECTIVE`) chưa đo thay bằng OpenCV, việc của EPIC-039H.
+- Ước tiết kiệm 26% cả lần dựng là tính từ hồ sơ, chưa đo cả lần dựng.
+

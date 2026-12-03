@@ -83,7 +83,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | :--- | :--- | :--- | :--- | :--- |
 | VK-31 | Quy trình sáu bước của D-056; manifest giản đồ 1, đường dẫn ghi bằng `/`; lỗi khi giọng, phụ đề hoặc kịch bản mới hơn manifest; manifest mang số phiên bản giản đồ | D-056; lỗi đường dẫn Windows ở video 06 | Test: manifest viết trên Windows đọc được trên Linux | M3 · B |
 | VK-32 | Hai mức chất lượng (nháp, cuối); báo tiến độ và thời gian từng bước; dựng song song nhiều khung vì khung là hàm thuần (VK-01); số tiến trình mặc định là số nhân trừ một (owner, 2026-11-12), chỉnh được bằng `--workers`. Không đặt mục tiêu tốc độ trước khi đo | Manim mức chất lượng (SRC-335); hai bản dựng hiện mất khoảng 6 phút, owner phải chờ | Test: nháp nhanh hơn cuối; số khung hai chế độ bằng nhau; đo thời gian ghi vào `Results` mỗi mốc | M3 · N |
-| VK-33 | Bộ nhớ đệm: chỉ dựng lại cảnh có mã hay dữ liệu đổi (khóa là băm của đầu vào). Chỉ làm khi đo thấy dựng lại quá chậm | Manim bộ nhớ đệm (SRC-335); bất biến "không thêm công cụ khi chưa có lý do đo được" | Test: sửa một cảnh chỉ dựng lại cảnh đó | M3 · S |
+| VK-33 | Bộ nhớ đệm: chỉ dựng lại cảnh có mã hay dữ liệu đổi (khóa là băm của đầu vào). Chỉ làm khi đo thấy dựng lại quá chậm (đã đo ở EPIC-039A; thiết kế ở VK-145 đến VK-148, D-205) | Manim bộ nhớ đệm (SRC-335); bất biến "không thêm công cụ khi chưa có lý do đo được" | Test: sửa một cảnh chỉ dựng lại cảnh đó | M3 · S |
 | VK-34 | Chạy được và test được trên Windows và Linux; đường dẫn, mã hóa tệp, lệnh gọi ffmpeg không phụ thuộc hệ điều hành | D-067 §3 | Test chạy ở cả hai hệ điều hành | M1 · B |
 | VK-35 | Xuất dòng thời gian ra tệp mô tả (JSON, mô hình track, clip, marker, metadata, tham chiếu tệp) cho người dựng thuê ngoài; chuyển sang định dạng chuẩn như OpenTimelineIO chỉ khi có người dùng thật | R-19; OpenTimelineIO (SRC-336) | Test: tệp xuất đọc lại ra đúng dòng thời gian | M3 · S |
 
@@ -201,6 +201,17 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-142 | Lớp nhóm (`group`) và bộ lọc giữ kênh alpha | D-200 §5.2 | Test: bộ lọc trong nhóm chỉ chạm lớp trong nhóm; `adjust`, `effect`, `warp` giữ nền trong suốt; `--alpha` ra nền trong suốt | M4 · B |
 | VK-143 | Bám chuyển động trên lớp `null` và luật `LINT-TRACK-LOST` | D-200 §5.2 | Test: lớp con đi theo `null` có `track`; luật báo giây mất dấu | M4 · B |
 | VK-144 | Mặc định ở gói (`pack.defaults`): cường độ và số của hiệu ứng có tên, `react`, `depth` | D-200 §4 | Test: khoá lớp tự viết thắng mặc định; lớp trong nhóm cũng được điền | M4 · B |
+| VK-145 | Dấu vân tay của từng cảnh: băm nội dung cảnh sau gộp `include`, `shots` và mặc định gói; thời điểm bắt đầu tuyệt đối và độ dài; mốc theo lời đã giải ra giây; đoạn âm thanh mà `react`, tiếng động, nhạc đọc; gói, theme; ảnh, clip, phông, proxy, đường bám; tham số Remotion và khóa bộ đệm motion; hạt giống; mã bộ vẽ; phiên bản, khổ hình, tốc độ khung, chất lượng | D-205 §3.1 | Test: đổi từng thành phần của danh sách thì dấu vân tay đổi; đổi `note` thì không | M4 · S |
+| VK-146 | Chuyển cảnh qua ranh giới hai cảnh: dấu vân tay của cảnh có thêm dấu vân tay cảnh kề qua `Join` và độ dài vùng chuyển | D-205 §3.1 | Test: sửa cảnh kề đổi dấu vân tay; sửa cảnh xa không đổi | M4 · S |
+| VK-147 | Đệm theo cảnh: khung không mất dữ liệu cho từng cảnh trong `build/cache/scenes/`, ghép rồi mã hóa cuối một mạch; cảnh không băm được tự tắt đệm và báo lý do | D-205 §3.1 | Test: tệp ra của dựng từng phần giống từng byte dựng toàn bộ trên dự án nhỏ | M4 · S |
+| VK-148 | Quản lý đệm: trần dung lượng, bỏ đoạn lâu không dùng, lệnh dọn, `--no-scene-cache`, `--verify-scene-cache` so băm từng khung | D-205 §3.1 | Test: vượt trần thì bỏ đoạn cũ nhất; cờ kiểm báo khung lệch | M4 · S |
+| VK-149 | Tên hiệu ứng kebab-case sinh từ danh mục `docs/fx/README.md`; `fx` nhận tên và `FX-nn`; lệnh chuyển viết lại tên | D-205 §3.2 | Test: tên và mã hai chiều khớp bảng; tệp cũ vẫn đọc được | M4 · S |
+| VK-150 | Một hệ đơn vị trong tệp cảnh (tỉ lệ khung; cỡ chữ theo `Theme`): `KeySpec` ghi đơn vị, khóa pixel cũ đọc được và có lint, lệnh chuyển có `--check` | D-205 §3.2 (Q-051) | Test: chuyển đổi giữ băm khung bằng nhau | M4 · S |
+| VK-151 | Mốc theo lời đọc: đầu và cuối `span` nhận neo `s3`, `s3.end`, `w:<từ>` và độ lệch; neo không giải được là lỗi có `pointer` và `fix` | D-205 §3.2 | Test: đổi lời đọc của cảnh khác không đổi dấu vân tay; neo sai nêu câu gần nhất | M4 · S |
+| VK-152 | Khóa `note` cho cảnh và lớp: bỏ qua khi dựng và khi băm | D-205 §3.2 | Test: thêm `note` không đổi khung và dấu vân tay | M4 · S |
+| VK-153 | `shots` là cách viết mặc định; lệnh `video-scenes-migrate` chuyển `layers` mẫu nhận ra được và chỉ giữ khi băm khung bằng nhau | D-205 §3.2 | Test: mẫu chuyển được và mẫu không chuyển được | M4 · S |
+| VK-154 | Mặc định theo hiệu ứng ở gói ngách (`pack.defaults`), gộp trước khi kiểm khóa | D-205 §3.2, VK-144 | Test: cảnh chỉ viết khác biệt vẫn ra cùng khung | M4 · S |
+| VK-155 | `Affine.warp` dùng OpenCV khi có và rơi về Pillow; hình đổi nhẹ, ảnh vàng ghi lại (chờ Q-054) | D-205 §3.2, S1-2 | Test: sai khác trung bình dưới 0,5 trên 255 so với Pillow trên ảnh mẫu | M4 · S |
 
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
@@ -212,7 +223,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | M4 | `niche`, tình huống mẫu | VK-17, 36 đến 38 | Hồ sơ AMN-8 và năm tình huống mẫu có test |
 | M5 | Video 06 và tài liệu | Toàn bộ yêu cầu B còn lại | Video 06 dựng lại bằng vidkit; `render_lib.py` có thể gỡ |
 
-Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng (riêng `VK-113..127` của `EPIC-035` và `VK-128..140` của `EPIC-036` giữ tạm mức `S` ở pha thiết kế để `test_traceability.py` không đỏ sớm, và từng task `EPIC-035D..R`, `EPIC-036C..O` nâng lên `B` cùng commit với test của nó).
+Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng (riêng `VK-113..127` của `EPIC-035` và `VK-128..140` của `EPIC-036`, `VK-145..155` của `EPIC-039` giữ tạm mức `S` ở pha thiết kế để `test_traceability.py` không đỏ sớm, và từng task `EPIC-035D..R`, `EPIC-036C..O` nâng lên `B` cùng commit với test của nó).
 
 ## 5. Ngoài phạm vi
 - Giao diện đồ họa xem trước (Remotion Studio, SRC-333): đã có dựng một khung (VK-02) và tờ ghép từng giây (VK-27).
