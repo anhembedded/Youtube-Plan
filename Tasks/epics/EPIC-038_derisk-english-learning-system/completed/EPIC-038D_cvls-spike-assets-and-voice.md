@@ -84,5 +84,5 @@
 
 ## Notes (written when done)
 - **2026-12-03:** Hoàn tất `8` tệp PNG (`bg_cafe_table_1080p.png` `1920×1080`, `chr_gemma_reach.png`, `chr_gemma_panic_closeup.png`, `chr_cap_typing.png`, `chr_cap_deadpan_spare.png`, `prop_iced_coffee_tilt.png`, `fx_coffee_splash.png`, `fx_manpu_sweat.png`) và bảng ghép tĩnh `composite_4beats_preview.png`.
-- **Ghi chú chất lượng:** `7/8` tệp đạt độ phân giải sắc nét; riêng `chr_gemma_panic_closeup.png` (`460×665 RGBA`) được trích tạm từ `BP-23` do lượt tạo ảnh thứ `6` chạm hạn mức `429 RESOURCE_EXHAUSTED` — đủ dùng cho dựng/đo nhịp `S-2` và có thể thay 1-đổi-1 bằng ảnh cận mặt sắc nét hơn khi hạn mức phục hồi.
+- **Ghi chú chất lượng:** `8/8` tệp đều đạt độ phân giải sắc nét (`chr_gemma_panic_closeup.png` đã được thay bằng bản cận sắc nét do owner gen và tách nền `RGBA` khớp `BP-01` & `chr_gemma_reach.png`).
 - **Bước chờ Owner:** Xem duyệt `composite_4beats_preview.png` và bấm xuất `2` file thoại ElevenLabs (`Jessica` + `Mark`) theo văn bản tại `S2_cvls-coffee-spill-spike.md` §3.

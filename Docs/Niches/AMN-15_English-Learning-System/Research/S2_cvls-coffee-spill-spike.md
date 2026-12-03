@@ -70,7 +70,7 @@ Không tạo dư thừa ngoài nhu cầu của `15` giây này:
 
 | Khâu thực hiện | Giờ của AI / Máy | Giờ của Owner | Ghi chú & Vấn đề phát sinh |
 | :--- | :-: | :-: | :--- |
-| Chuẩn bị & tách nền bộ asset + ghép tĩnh `4` khung (`EPIC-038D`) | `~0.4 giờ` | `0 giờ` *(chờ duyệt)* | Hoàn tất `8` PNG (`< 3 MB/tệp`) + `composite_4beats_preview.png`. Riêng `chr_gemma_panic_closeup.png` trích tạm từ `BP-23` (`460×665`, hơi mờ khi phóng to) do lượt tạo ảnh thứ `6` chạm hạn mức `429` — có thể thay thế 1-đổi-1 khi mở lại hạn mức hoặc dùng ngay để đo nhịp ở `EPIC-038E`. |
+| Chuẩn bị & tách nền bộ asset + ghép tĩnh `4` khung (`EPIC-038D`) | `~0.4 giờ` | `~0.05 giờ` *(gen lại `chr_gemma_panic_closeup`)* | Hoàn tất `8/8` PNG sắc nét (`< 3 MB/tệp`) + `composite_4beats_preview.png`. |
 | Tạo `2` lượt thoại ElevenLabs (`D-006`) | `~0.05 giờ` *(chuẩn bị text)* | `TODO` *(Owner bấm tạo 2 file)* | `2` khối Dialogue `Jessica + Mark` đã khóa sẵn ở §3. |
 | Lập trình `Minimum Viable CVLS` trên `vidkit.comic` & render `.mkv` (`EPIC-038E`) | `TODO → EPIC-038E` | `TODO → EPIC-038E` | — |
 | **Tổng cộng cho `15s` & ước tính ngoại suy sang `1` tập `4–6 phút`** | `TODO → EPIC-038E` | `TODO → EPIC-038E` | Đối chiếu trần phân bổ của `AMN-15` trong `C3 = 35 giờ/tuần` |
