@@ -131,6 +131,23 @@ class TestReverseSceneMigrator(unittest.TestCase):
         odd = {**layer, "tracks": [{"points": [[1, 2], [3, 4]], "span": [1, 2]}]}       # an end that is not a listed place stays as layers
         self.assertIsNone(ReverseSceneMigrator().migrate({"name": "S", "layers": [odd], "cameras": {}}, pack, reg)[0])
 
+    def test_vk153_picture_backdrop_and_source_round_trip(self):
+        """EPIC-039G: a base picture with `backdrop` (pack default or its own) and `source` is said in shots and expands back the same."""
+        pack = {**PACK, "picture": {"backdrop": [10, 10, 10]}}
+        cam = {"picture": "VA-01", "keys": [{"t": 0, "x": 1024, "y": 576, "w": 2000}, {"t": "end", "x": 1024, "y": 576, "w": 1900}]}
+        base = {"fx": "FX-02", "camera": "c", "picture": "VA-01", "span": [0, "end"]}
+        for extra, has_backdrop in (({"backdrop": [10, 10, 10]}, False), ({"backdrop": [18, 22, 26], "source": "A museum"}, True), ({"source": "A museum"}, None)):
+            sc = {"name": "S", "cameras": {"c": cam}, "layers": [{**base, **extra}]}
+            new, why = ReverseSceneMigrator().migrate(sc, pack, REGISTRY)
+            if has_backdrop is None:
+                self.assertIsNone(new, "the pack default would add a backdrop the original does not have")
+                continue
+            self.assertEqual(why, "")
+            self.assertEqual("backdrop" in new["shots"][0]["picture"], has_backdrop)
+        over = {"fx": "FX-02", "camera": "o", "picture": "VA-01", "span": [0, "end"], "transparent": True, "source": "x"}
+        sc = {"name": "S", "cameras": {"c": cam, "o": cam}, "layers": [base, over]}
+        self.assertIn("overlay", ReverseSceneMigrator().migrate(sc, pack, REGISTRY)[1])
+
     def test_the_input_scene_is_not_changed(self):
         old = _expand(SHOTS)
         old.pop("shots", None)

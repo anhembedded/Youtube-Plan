@@ -59,6 +59,8 @@ def infer_pack_and_registry(scenes: list[dict], data: dict, picture_dir: Path) -
                 with Image.open(picture_dir / table[layer["picture"]]) as im:
                     pics[layer["picture"]] = {"size": list(im.size)}
             effect = canonical_fx(layer.get("fx")) if isinstance(layer.get("fx"), str) else None
+            if effect == "FX-02" and "backdrop" in layer and not layer.get("transparent") and "picture" not in pack:
+                pack["picture"] = {"backdrop": layer["backdrop"]}
             if effect == "FX-08":
                 pack.setdefault("map", {k: layer[k] for k in _MAP_DEFAULTS if k in layer})
                 reg.setdefault("places", {}).update({p["name"]: [p["lon"], p["lat"]] for p in layer.get("places", []) if isinstance(p, dict) and {"name", "lon", "lat"} <= set(p)})

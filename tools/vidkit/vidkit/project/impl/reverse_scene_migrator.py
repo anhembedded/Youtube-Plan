@@ -13,7 +13,7 @@ from .fx_names import canonical_fx
 __all__ = ["ReverseSceneMigrator"]
 
 _PICTURE, _CARD, _CREDIT, _MAP = "FX-02", "FX-07", "FX-19", "FX-08"
-_PICTURE_KEYS = ("fx", "camera", "picture", "span", "transparent")
+_PICTURE_KEYS = ("fx", "camera", "picture", "span", "transparent", "backdrop", "source")
 
 
 def _norm(scene: dict) -> dict:
@@ -122,6 +122,9 @@ class ReverseSceneMigrator(SceneMigrator):
                 return None, why
             if code == _PICTURE and span != [0, "end"]:
                 return None, f"/layers/{i}/span: {span!r} is not the whole shot"
+        pic = shot.get("picture")
+        if pic and "backdrop" in pic and "over" not in shot and (pack.get("picture") or {}).get("backdrop") == pic["backdrop"]:
+            del pic["backdrop"]                 # the pack's picture default says it
         if not any(k in shot for k in ("picture", "over", "card", "credit", "map")):
             return None, "nothing recognised"
         return shot, ""
@@ -136,6 +139,8 @@ class ReverseSceneMigrator(SceneMigrator):
             return f"/layers/{i}/picture: {pid!r} is not in registry.pictures (add its size)"
         keys = cam.get("keys", [])
         if layer.get("transparent"):
+            if "backdrop" in layer or "source" in layer:
+                return f"/layers/{i}/{'backdrop' if 'backdrop' in layer else 'source'}: an overlay picture cannot carry it in shots"
             if set(cam) - {"picture", "keys", "ease", "through", "units"} or not isinstance(keys, list) or not keys:
                 return f"/cameras/{layer.get('camera')}: unsupported overlay camera"
             shot.setdefault("over", []).append({"id": pid, **{k: copy.deepcopy(cam[k]) for k in ("keys", "ease", "through", "units") if k in cam}})
@@ -147,6 +152,7 @@ class ReverseSceneMigrator(SceneMigrator):
         simple = len(keys) == 2 and keys[0].get("t") == 0 and keys[1].get("t") == "end" and keys[0].get("x") == keys[1].get("x") and keys[0].get("y") == keys[1].get("y") and set(cam) == {"picture", "keys"}
         shot["picture"] = ({"id": pid, "frame": [keys[0]["x"], keys[0]["y"], keys[0]["w"], keys[1]["w"]]} if simple
                            else {"id": pid, **{k: copy.deepcopy(cam[k]) for k in ("keys", "ease", "through", "units") if k in cam}})
+        shot["picture"].update({k: copy.deepcopy(layer[k]) for k in ("backdrop", "source") if k in layer})
         return ""
 
     @staticmethod

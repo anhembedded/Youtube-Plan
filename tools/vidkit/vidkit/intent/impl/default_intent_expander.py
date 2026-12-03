@@ -138,6 +138,8 @@ def _picture_camera(p: dict, pid: str, meta: PictureMeta, pack: IntentPack, fram
     at = ptr
     if set(p) - set(PICTURE_INTENT_KEYS):
         raise VidkitError("unknown picture camera keys", file=file or None, scene=scene, pointer=at, fix="use only documented picture keys")
+    if ("backdrop" in p and not (isinstance(p["backdrop"], list) and len(p["backdrop"]) == 3 and all(isinstance(c, int) and not isinstance(c, bool) and 0 <= c <= 255 for c in p["backdrop"]))) or ("source" in p and not isinstance(p["source"], str)):
+        raise VidkitError("invalid picture backdrop or source", file=file or None, scene=scene, pointer=at, fix="write backdrop as [R, G, B] with integers 0..255 and source as text")
     if "frame" in p and (not isinstance(p["frame"], (list, tuple)) or len(p["frame"]) != 4 or not all(_number(n) for n in p["frame"]) or min(p["frame"][2:]) <= 0 or "move" in p):
         raise VidkitError("invalid picture frame", file=file or None, scene=scene, pointer=f"{at}/frame", fix="write four numbers [x, y, from_width, to_width] with positive widths")
     if "keys" not in p and "frame" not in p and not isinstance(p.get("move"), str):
@@ -176,8 +178,12 @@ def _picture_layers(shot: ShotIntent, idx: int, span: list, scene_name: str, pac
         cams[cam] = _picture_camera(p, pid, pics_reg[pid], pack, framing, f"{ptr}/picture", scene_name, file)
         layer = {"fx": "FX-02", "camera": cam, "picture": pid, "span": span}
         pack_pic = dict(pack.picture_defaults)
-        if shot.over is None and "backdrop" in pack_pic:
+        if "backdrop" in p:
+            layer["backdrop"] = list(p["backdrop"])
+        elif shot.over is None and "backdrop" in pack_pic:
             layer["backdrop"] = pack_pic["backdrop"]
+        if "source" in p:
+            layer["source"] = p["source"]
         layers.append(layer)
         entries.append(ExpandedEntry(len(layers) - 1, "FX-02", "shot+pack+registry", f"picture {pid} -> {cam}"))
     if isinstance(shot.over, str):
