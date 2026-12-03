@@ -1,15 +1,15 @@
 # EPIC-039B — Rà độc lập thiết kế D-205
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Review
 **Reasoning demand:** Medium — đối chiếu thiết kế với mã, quy tắc và video đang làm
-**Readiness:** Draft — chờ EPIC-039A
+**Readiness:** Ready
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🟡 — bỏ sót chỗ làm dựng từng phần khác dựng toàn bộ
 **Size:** M
 **Epic:** [EPIC-039](../README.md)
 **Gate:** Implement (bộ công cụ)
-**Depends on:** [EPIC-039A](EPIC-039A_design-cache-syntax-infra.md)
+**Depends on:** [EPIC-039A](../completed/EPIC-039A_design-cache-syntax-infra.md)
 
 ---
 
@@ -40,7 +40,7 @@ Quy tắc vidkit §7: thiết kế do người khác rà, ngữ cảnh mới, ch
 | CR-1 | Lỗi chặn | 0 sau khi sửa | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Nhật ký rà có lỗi phân loại chặn, cần sửa, nhỏ (CR-1, C3)
+- [x] 1. Nhật ký rà có lỗi phân loại chặn, cần sửa, nhỏ (CR-1, C3)
 - [ ] 2. Mọi lỗi chặn đã sửa và rà lại (CR-1)
 
 ## 4. Approach
@@ -68,7 +68,10 @@ Quy tắc vidkit §7: thiết kế do người khác rà, ngữ cảnh mới, ch
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | đọc nhật ký rà | có ba nhóm | Not done | Not done |
+| 1 | đọc nhật ký rà | có ba nhóm | [D-205 §7](../../../../Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md): 4 chặn, 8 cần sửa, mục nhỏ | Pass |
 | 2 | đọc nhật ký rà | 0 lỗi chặn mở | Not done | Not done |
 
 - **Independent review:** Completed khi có nhật ký; độc lập về ngữ cảnh, không độc lập về mô hình
+
+## Resume (optional; while unfinished)
+Rà lần 1 xong (2026-12-03, tác tử Sonnet ngữ cảnh mới): 4 lỗi chặn B1 đến B4 và 8 mục cần sửa, đều đã sửa trong D-205, SPEC (VK-145, 147, 149, 151, 152, 155), S1 và Vocabulary; nhật ký ở D-205 §7. Chưa xong: tiêu chí 2, **rà lại bản sửa** bằng tác tử mới (kiểm B1 đến B4 và N1, N2, N5, N7 đã được sửa đúng, không sinh lỗi mới). Việc kế: chạy rà lại, ghi kết quả vào D-205 §7, rồi đóng B; sau đó Planner điền DoR của D đến G.

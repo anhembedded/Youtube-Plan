@@ -26,13 +26,13 @@ Owner chọn làm cả ba việc (SRC-547): dựng lại chỉ cảnh đã đổ
 | PRB-1 | Sửa một cảnh buộc vẽ lại và mã hóa cả video | Đơn vị đệm nhỏ nhất là cả dự án (`build-manifest.json` chỉ nói "có đổi" hay không) | Thời gian của owner (C3), mỗi lần xem lại một cảnh |
 | PRB-2 | Tệp cảnh khó cho AI viết đúng | Hiệu ứng gọi bằng số, hai hệ đơn vị, mặc định lặp, tầng ý định `shots` không ai dùng | Lỗi dựng, thời gian sửa; trái D-196 §10 |
 | PRB-3 | Đổi lời đọc làm lệch mọi mốc | Mốc ghi bằng giây | Mọi cảnh có chữ hay chuyển động theo lời |
-| PRB-4 | Vẽ chậm ở vài chỗ | `Affine.warp` của Pillow 142 đến 148 ms mỗi lần (34% hồ sơ), làm mờ Pillow 51 ms (15%) | Thời gian dựng (S1) |
+| PRB-4 | Vẽ chậm ở vài chỗ (số đo trên VP-025_vi, có 3 lớp `transparent`; `Affine.warp` chỉ chạy cho lớp trong suốt, lớp mờ đục đi qua `CvCubicSampler`; hồ sơ lấy bằng `video-bench` mức `sample` một tiến trình, áp lên lần dựng `final` là giả định) | `Affine.warp` của Pillow 142 đến 148 ms mỗi lần (34% hồ sơ), làm mờ Pillow 51 ms (15%) | Thời gian dựng (S1) |
 
 ### 2.2 Tiêu chí (CR)
 | ID | Tiêu chí | Đích và cách đo | Cho |
 | :--- | :--- | :--- | :--- |
-| CR-1 | Sửa 1 trong 5 cảnh dựng nhanh hơn rõ | e.g. dưới 60% thời gian dựng toàn bộ cùng thời điểm (đo trên `VP-025_vi` với `--quality final`, sau khi D xong); EPIC-039 README đặt e.g. dưới 30%, xem §2.4 | PRB-1 |
-| CR-2 | Dựng từng phần bằng dựng toàn bộ | Băm từng khung trước bước mã hóa: bằng nhau 100% khung và tệp ra giống từng byte khi cùng bộ mã hóa | PRB-1 |
+| CR-1 | Sửa 1 trong 5 cảnh dựng nhanh hơn rõ | e.g. dưới 60% thời gian dựng toàn bộ cùng thời điểm với cảnh không có bản đồ; báo riêng cảnh bản đồ (đo trên `VP-025_vi` với `--quality final`, sau khi D xong); EPIC-039 README đặt e.g. dưới 30%, xem §2.4 | PRB-1 |
+| CR-2 | Dựng từng phần bằng dựng toàn bộ | Băm từng khung (byte RGB thô, hoặc `-f framemd5` của tệp ra): bằng nhau 100% khung. Không so băm tệp: Matroska ghi UID ngẫu nhiên nên hai lần dựng toàn bộ cùng đầu vào cho md5 khác nhau (reviewer thử với ffmpeg; `-fflags +bitexact` làm giống hệt nhưng chưa dùng trong vidkit và đổi băm đầu ra hiện có) | PRB-1 |
 | CR-3 | AI viết ít lỗi | Mỗi khái niệm một cách viết: một hệ đơn vị, hiệu ứng bằng tên, ít khóa lặp; số khóa mỗi cảnh giảm; mọi lỗi có `pointer` và `fix` | PRB-2 |
 | CR-4 | Đổi lời đọc không lệch mốc | Mốc gắn câu hay từ; cảnh không đổi lời không phải dựng lại | PRB-3 |
 | CR-5 | Chuyển video cũ không đổi hình | Lệnh chuyển; băm khung trước và sau bằng nhau | PRB-2 |
@@ -42,15 +42,15 @@ Owner chọn làm cả ba việc (SRC-547): dựng lại chỉ cảnh đã đổ
 **Đệm theo cảnh.**
 | ID | Cách | CR-1 | CR-2 | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
-| SL-01 | Đệm khung không mất dữ liệu cho từng cảnh (ffv1 trong `build/cache/scenes/`), ghép rồi mã hóa cuối như cũ | 🟡 bỏ vẽ, giữ mã hóa 52 s | ✅ khung bằng nhau; tệp ra giống từng byte | Cỡ tệp lớn (ước vài GB), cần trần và dọn |
-| SL-02 | Đệm đoạn đã mã hóa theo cấu hình cuối, ghép bằng `-c copy` | ✅ bỏ cả vẽ và mã hóa | ❌ tệp ra khác bản mã hóa một mạch (không tham chiếu qua ranh giới, tốc độ bit); chất lượng và phụ đề cần xét riêng | Biến thể sau, khi mã hóa thành nút cổ chai |
+| SL-01 | Đệm khung không mất dữ liệu cho từng cảnh (ffv1 trong `build/cache/scenes/`), ghép rồi mã hóa cuối như cũ | 🟡 bỏ vẽ, giữ mã hóa 52 s | ✅ khung giải mã bằng nhau | Cỡ tệp lớn (ước vài GB), cần trần và dọn |
+| SL-02 | Đệm đoạn đã mã hóa theo cấu hình cuối, ghép bằng `-c copy` | ✅ bỏ cả vẽ và mã hóa | ❌ khung giải mã khác bản mã hóa một mạch (không tham chiếu qua ranh giới, tốc độ bit); chất lượng và phụ đề cần xét riêng | Biến thể sau, khi mã hóa thành nút cổ chai |
 | SL-03 | Chỉ vẽ lại cảnh đổi, giữ nguyên mọi thứ còn lại, không đệm đĩa (chạy trong một lần) | ❌ không giữ giữa các lần | — | Không giải quyết PRB-1 |
 | SL-04 | Thay đệm bằng chất lượng thấp khi xem (`--quality sample`) | ✅ nhanh, nhưng không phải bản cuối | — | Đã có; không thay được bản cuối |
 
 **Cú pháp cảnh.**
 | ID | Cách | CR-3 | CR-5 | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
-| SL-05 | Giữ `layers` nhưng thêm tên hiệu ứng, một hệ đơn vị, mặc định ở gói, `note` | ✅ | ✅ chuyển tự động | Đổi ít, rủi ro thấp |
+| SL-05 | Giữ `layers` nhưng thêm tên hiệu ứng, một hệ đơn vị, mặc định ở gói, `comment` đã có | ✅ | ✅ chuyển tự động | Đổi ít, rủi ro thấp |
 | SL-06 | Dùng `shots` làm mặc định và chuyển từ `layers` | ✅ tốt nhất cho AI | 🟡 chỉ chuyển được mẫu nhận ra; phần còn lại giữ `layers` | Đã có bộ mở rộng (EPIC-035) |
 | SL-07 | Thay JSON bằng ngôn ngữ khác (YAML, Python) | 🟡 | ❌ chuyển cả 1734 chỗ | Không có lợi đo được; bỏ |
 
@@ -70,35 +70,36 @@ Owner chọn làm cả ba việc (SRC-547): dựng lại chỉ cảnh đã đổ
 ### 2.4 Phương án chọn (OPT)
 | ID | Gồm | Đánh giá |
 | :--- | :--- | :--- |
-| OPT-A | SL-01 + SL-05 + SL-06 + SL-08 + SL-10 | Chọn. Sửa một cảnh ước còn khoảng 50% lần dựng toàn bộ hiện tại khi chỉ có SL-01; kết hợp SL-10 thì khoảng 41% của lần dựng hôm nay (ước, xem dưới) |
+| OPT-A | SL-01 + SL-05 + SL-06 + SL-08 + SL-10 | Chọn. Sửa một cảnh ước còn khoảng 50% lần dựng toàn bộ hiện tại khi chỉ có SL-01; kết hợp SL-10 cho cảnh không bản đồ thì khoảng 41% của lần dựng hôm nay; cảnh bản đồ khoảng 63% (ước, xem dưới) |
 | OPT-B | SL-02 thay SL-01 | Không chọn lúc này: không đạt CR-2; xem lại khi mã hóa còn là nút cổ chai sau OPT-A |
 | OPT-C | Chỉ cú pháp, bỏ đệm và lớp nền | Không chọn: bỏ PRB-1 và PRB-4, hai việc owner đã chọn |
 
-**Ước tính CR-1 (Assumption, tính từ mốc, chưa đo; EPIC-039D và EPIC-039I đo thật).** Chi phí vẽ chia theo số khung (cảnh `MapPlate` đắt hơn, nên sửa cảnh có bản đồ tiết kiệm ít hơn). Sửa SC-1 (288 trên 1632 khung, 17,6%): vẽ 105 s giảm còn khoảng 18,5 s; mã hóa 52 s và trộn âm 3 s giữ nguyên; tổng khoảng 78 s trên 157 s, tức khoảng 50%. Sau khi SL-10 giảm vẽ khoảng 40% (S1-2): lần dựng toàn bộ khoảng 115 s, sửa một cảnh khoảng 65 s (57% của 115 s, 41% của 157 s hôm nay). Mục tiêu "dưới 30%" của EPIC-039 chỉ đạt được bằng SL-02 (OPT-B), nên CR-1 ở trên đặt dưới 60% và ghi rõ đánh đổi; owner có thể muốn OPT-B sau.
-
-## 3. Thiết kế chọn
+**Ước tính CR-1 (Assumption, tính từ mốc, chưa đo; EPIC-039D và EPIC-039I đo thật; đã sửa sau rà).** Mẫu số là "render and encode" 157 s; trộn âm 3 s cộng riêng. Chi phí vẽ **không** chia đều theo khung: `MapPlate` chiếm 41% thời gian vẽ (S1-1) nhưng nằm ở cảnh bản đồ (cảnh có bản đồ: ghi trường hợp xấu nhất). Cảnh không có bản đồ, ví dụ SC-1 (288 trên 1632 khung): vẽ khoảng 105 × 0,176 = 18,5 s; mã hóa 52 s, đọc lại bốn cảnh đệm (chi phí chưa đo) và trộn âm 3 s: khoảng 73,5 s cộng chi phí đọc đệm, tức khoảng 47% lần dựng 157 s (không tính chi phí đọc đệm, chưa đo). Cảnh bản đồ (mốc xấu nhất): vẽ khoảng 105 × 0,41 = 43 s, cộng 55 s, khoảng 98 s, tức khoảng 63%. Lần dựng đầu có bật đệm chậm hơn hôm nay (ghi ffv1). Sau SL-10 chưa có số cho cảnh bản đồ vì VK-155 chưa đụng `MapPlate` (dùng `PERSPECTIVE`, `BILINEAR`; chưa đo). CR-1 vì vậy đặt: e.g. dưới 60% cho cảnh không bản đồ, báo riêng cảnh bản đồ. Mục tiêu "dưới 30%" của EPIC-039 README chỉ đạt được với SL-02 (OPT-B); owner có thể muốn OPT-B sau.
 
 ### 3.1 Đệm theo cảnh (VK-145 đến VK-148)
 - **Đơn vị.** Một cảnh là một `Slot` của `SequentialScene` (khung đầu, số khung). `ParallelSceneRenderer` đã vẽ theo khoảng khung nên chỉ cần vẽ khoảng của cảnh đổi.
-- **Dấu vân tay của cảnh (VK-145)** là băm của: nội dung JSON cảnh sau khi gộp `include`, `shots` đã mở và mặc định của gói; thời điểm bắt đầu tuyệt đối và độ dài (khung); các mốc theo lời đã giải ra giây; đoạn âm thanh của cảnh mà `react`, tiếng động hay nhạc đọc; gói ngách, theme và mặc định sau gộp; ảnh, clip, phông, bản proxy footage và đường bám mà cảnh dùng; tham số Remotion và khóa của bộ đệm motion; hạt giống ngẫu nhiên; mã bộ vẽ (lớp nền: Pillow hay OpenCV); phiên bản vidkit, khổ hình, tốc độ khung, mức chất lượng. Khóa `note` không vào dấu vân tay (VK-152).
-- **Chuyển cảnh vắt qua ranh giới (VK-146).** Khung nằm trong vùng chuyển cảnh (`Join`) phụ thuộc cả hai cảnh kề nhau: dấu vân tay của cảnh có thêm dấu vân tay của cảnh kề ở phía có `Join`, và độ dài vùng chuyển. Một cảnh đổi buộc dựng lại chính nó và cảnh kề qua `Join` (tối đa 3 cảnh, nhưng thường chỉ vùng chuyển của cảnh kề, không cả cảnh).
-- **Đoạn đệm (VK-147).** Khung lưu không mất dữ liệu (ffv1 trong `.mkv`, một tệp mỗi cảnh, tên là dấu vân tay) ở `build/cache/scenes/`; phụ đề đốt vào hình và mã hóa cuối vẫn chạy một mạch trên các khung ghép, nên tệp ra bằng dựng toàn bộ. Âm thanh trộn cả video như cũ (khoảng 3 s), không đệm.
+- **Dấu vân tay của cảnh (VK-145)** là băm của **cảnh đã dựng** (không phải JSON thô: giây của mốc `say`/`plus` chỉ giải khi tạo lớp, và `shots` mở qua `IntentExpander`), cộng các đầu vào ngoài cảnh. Gồm: lớp đã dựng và tham số của chúng (hạt giống ngẫu nhiên nằm trong tham số lớp); **pha dưới khung và độ dài khung của cảnh** (`span.start × fps − slot.start`, làm tròn như `CumulativeBoundary`), không dùng thời điểm bắt đầu tuyệt đối, để sửa cảnh khác không đổi dấu vân tay; **phụ đề**: cue SRT chồng lên cảnh (chữ và thời điểm), cờ `burned` từ `delivery.plan` và kiểu chữ (`pack.subtitles`, `subtitle_override`), vì `SubtitleLayer` là một lớp bên trong từng cảnh (`project_scene_builder.py`) và phụ đề đốt nằm trong khung đệm; **`react`**: đường bao âm lượng chuẩn hóa theo phân vị 98 của **cả tệp** giọng (`wave_envelope_analyst.py` `_reference`), nên cảnh dùng `react` phải có giá trị tham chiếu toàn cục, `hop` và đoạn âm thanh của cảnh (SFX và nhạc không vào khung, không băm); các bảng cấp video ngoài JSON cảnh (`pictures`, `picture_tones`, `clips`, `motions`, `subjects`, `source_size`, `join`, `look`, `phrases`, `tail`); gói ngách, theme và mặc định sau gộp; byte của ảnh, clip, phông, đường bám và bản proxy footage; dữ liệu bản đồ Natural Earth (băm bộ dữ liệu, hoặc cho phép bản sao trong thư mục dự án, nếu không cảnh `MapPlate` luôn tắt đệm); tham số Remotion và khóa bộ đệm motion; **lớp bộ chọn** (sampler, blender, canvas, bộ vẽ chữ) cùng phiên bản Pillow, OpenCV, FreeType, numpy và ffmpeg; phiên bản vidkit, khổ hình, tốc độ khung, chất lượng. Khóa `comment` không vào dấu vân tay (VK-152).
+- **Chuyển cảnh vắt qua ranh giới (VK-146).** Khung trong vùng `Join` đầu cảnh k trộn cảnh k−1 với cảnh k (`sequential_scene.py`); cảnh k−1 không phụ thuộc cảnh k. Dấu vân tay của cảnh k thêm dấu vân tay cảnh k−1 (khi có `Join` ở đầu cảnh k), độ dài vùng chuyển, `Join.transition`, easing và lớp blender. Sửa cảnh k buộc dựng lại cảnh k và cảnh k+1 (tối đa 2 cảnh). v1 dựng lại cả cảnh k+1; đoạn đệm riêng cho vùng chuyển là biến thể sau.
+- **Đoạn đệm (VK-147).** Khung lưu không mất dữ liệu (ffv1 trong `.mkv`, một tệp mỗi cảnh, tên là dấu vân tay) ở `build/cache/scenes/`; phụ đề đốt đã nằm trong khung đệm (xem VK-145); mã hóa cuối chạy một mạch trên các khung ghép nên các khung giải mã bằng dựng toàn bộ. Ghi ffv1 và đọc lại cùng ghim `-pix_fmt`. Âm thanh trộn cả video như cũ (khoảng 3 s), không đệm.
 - **Quản lý (VK-148).** Đệm nằm trong `build/` (đã bỏ khỏi Git, D-028); trần dung lượng mặc định ghi ở hồ sơ của dự án (e.g. 8 GB, TODO → Implement phase: EPIC-039D đo cỡ ffv1 thật trên VP-025_vi rồi chốt), bỏ đoạn lâu không dùng nhất trước; lệnh dọn đệm; lệnh `--no-scene-cache` luôn dựng lại cả video.
 - **Kiểm (CR-2).** Cờ `video-build --verify-scene-cache` dựng toàn bộ và so băm từng khung với bản ghép từ đệm; test tích hợp trên dự án nhỏ sửa từng cảnh một và so băm tệp ra.
 - **Chỗ không đệm.** Cảnh có lớp không băm được (ví dụ nguồn ngoài không có bản sao trong thư mục dự án) tự tắt đệm cho cảnh đó và báo lý do; không đoán.
 
 ### 3.2 Cú pháp cảnh (VK-149 đến VK-154)
-- **Tên hiệu ứng (VK-149).** Mỗi hiệu ứng có tên kebab-case sinh từ cột "Tên" của `docs/fx/README.md` (ví dụ `info-card`, `source-tag`); `"fx"` nhận cả tên lẫn `FX-nn` (mã vĩnh viễn vẫn đúng, không gãy tệp cũ); bảng danh mục là nguồn duy nhất, test khóa tên với `FX-nn`. Lệnh chuyển đổi viết lại `FX-nn` thành tên; lint nhẹ nhắc dùng tên.
-- **Một hệ đơn vị (VK-150).** Vị trí và cỡ khung dùng **tỉ lệ khung hình** (0 đến 1 theo chiều rộng và chiều cao); cỡ chữ giữ đơn vị tham chiếu của `Theme` (đã tự co theo khổ). Danh mục khóa (`KeySpec`) ghi đơn vị của từng khóa; khóa pixel cũ vẫn đọc được và lint báo, lệnh chuyển đổi đổi sang tỉ lệ. Lựa chọn này cần owner: Q-051.
-- **Mặc định ở gói (VK-154).** Mở rộng `pack.defaults` (đã có ở VK-144): mặc định của từng hiệu ứng (cỡ chữ, `edge`, `panel`, vị trí thẻ nguồn) nằm ở gói ngách và được gộp trước khi kiểm khóa; cảnh chỉ viết khác biệt. Không đặt mặc định trong `core`, `scene`, `fx` (vidkit-code-rules §10.2).
+- **Tên hiệu ứng (VK-149).** Mỗi hiệu ứng có tên kebab-case **khai báo trong mã đăng ký ở `project`** (không sinh từ Markdown khi chạy: AD-6, VK-98), và test so tên với cột "Tên" của `docs/fx/README.md`; tên không va với tên đã có (`group`, `adjust`, `effect`, `warp`, `particles`, `null`); `"fx"` nhận cả tên lẫn `FX-nn` (mã vĩnh viễn vẫn đúng, không gãy tệp cũ); bảng danh mục là nguồn duy nhất, test khóa tên với `FX-nn`. Lệnh chuyển đổi viết lại `FX-nn` thành tên; lint nhẹ nhắc dùng tên.
+- **Một hệ đơn vị (VK-150).** Vị trí và cỡ khung dùng tỉ lệ khung hình; cỡ chữ giữ đơn vị tham chiếu của `Theme` (đã tự co theo khổ), và vài khóa khoảng cách (`parent_offset`, `blur_max`) vẫn là pixel tham chiếu: "một hệ" nghĩa là mỗi khóa có **một** đơn vị ghi ở `KeySpec` (trường đơn vị mới, hiện chưa có). `x`, `y` hiện nhận "tỉ lệ hoặc pixel", nên cần quy tắc phân biệt giá trị cũ (ví dụ giá trị lớn hơn 1) trước khi viết lệnh chuyển; khóa pixel cũ vẫn đọc được và lint báo. Cần owner: Q-051.
+- **Mặc định ở gói (VK-154).** Mở rộng `pack.defaults` (VK-144, nằm ở khóa `pack` của tệp cảnh; mặc định theo gói ngách là chỗ khác, EPIC-039E chốt một nơi gộp): mặc định của từng hiệu ứng (cỡ chữ, `edge`, `panel`, vị trí thẻ nguồn) nằm ở gói ngách và được gộp trước khi kiểm khóa; cảnh chỉ viết khác biệt. Không đặt mặc định trong `core`, `scene`, `fx` (vidkit-code-rules §10.2).
 - **`shots` làm mặc định (VK-153).** Cảnh mới viết bằng `shots`; lệnh `video-scenes-migrate` chuyển `layers` thành `shots` chỉ cho mẫu nhận ra được (ảnh nền cộng ảnh nổi, thẻ, dòng nguồn, bản đồ) và **chỉ giữ kết quả khi băm khung trước và sau bằng nhau**; phần còn lại giữ `layers` và được liệt kê. `layers` vẫn là lối thoát (D-196).
-- **`note` (VK-152).** Khóa chú thích tự do cho cảnh và lớp, danh mục khóa ghi là bỏ qua khi dựng và khi băm dấu vân tay; cho AI để lại lý do ở đúng chỗ.
-- **Mốc theo lời đọc (VK-151).** Hai đầu của `span` nhận số giây (như cũ), `"end"`, hoặc neo: `"s3"` (đầu câu thứ 3 của lời đọc cảnh), `"s3.end"`, `"w:làng"` (đầu từ khớp đầu tiên), cộng độ lệch `"s3+0.3"`. Neo giải ra giây từ bộ căn từ khi dựng; neo không giải được là lỗi có `pointer` và `fix` nêu câu hay từ gần nhất. Dấu vân tay (VK-145) dùng giây đã giải, nên cảnh có lời không đổi thì không dựng lại.
-- **Lớp nền (VK-155).** `Affine.warp` dùng OpenCV khi có, nối với `CvCubicSampler`, và rơi về Pillow như hiện nay (cùng cơ chế `accel`); phải qua owner (Q-054) vì hình đổi nhẹ và ảnh vàng ghi lại.
+- **Ghi chú (VK-152).** Dùng khóa `comment` đã có ở ba cấp (`scene_keys.py`, `intent_keys.py`), không thêm `note` (thêm khóa trái CR-3); quy tắc mới chỉ là `comment` không vào dấu vân tay.
+- **Mốc theo lời đọc (VK-151).** Đã có `{"say": cụm, "plus": x}` (`speech_moment_resolver.py`, qua bảng `phrases`, xử lý chéo ngôn ngữ). Thiết kế mở rộng cách này, không thêm cú pháp thứ hai: thêm neo `{"say": cụm, "end": true}` (cuối cụm) cho hai đầu của `span`; không dùng chỉ số câu `s3` (gãy khi chèn câu) hay `w:` (không qua `phrases`). Neo không giải được là lỗi có `pointer` và `fix`. Dấu vân tay dùng giây đã giải (nhờ băm cảnh đã dựng), nên cảnh có lời không đổi thì không dựng lại; phần lệch giây thật do đổi giọng vẫn thuộc cảnh đó.
+- **Lớp nền (VK-155).** `Affine.warp` là phương thức tĩnh của kiểu giá trị `Affine`, gọi trực tiếp từ ba lớp `fx` (không có điểm tiêm), nên **không** đặt `try: import cv2` trong nó (trái vidkit-code-rules §2.2, §2.5 và đổi pixel theo máy). Thiết kế: một cổng trừu tượng cho việc làm méo ảnh (mở rộng `ImageSampler` hoặc cổng mới ở `core`), cài đặt Pillow và OpenCV, chọn bởi `project` cùng cơ chế `accel`; `final` dùng OpenCV như `CvCubicSampler` (D-146). Làm mờ bằng `cv2.GaussianBlur` chưa có VK và chưa hỏi owner: bán kính Pillow và sigma OpenCV khác nghĩa, pixel đổi nhiều hơn; để EPIC-039H đo rồi hỏi riêng. Phải qua owner (Q-054) vì hình đổi nhẹ và ảnh vàng ghi lại.
+
+### 3.2b Mô-đun và cổng (theo SAD §4, AD-4)
+Cổng là lớp trừu tượng ở `contracts/`, tiêm qua hàm khởi tạo, nối ở `project`: băm cảnh (`SceneFingerprinter`, `scene`, thuần), kho đoạn đệm (`SceneSegmentStore`, khai báo ở `render`, cài ở `media` vì ffmpeg chỉ đi qua `media`), bộ ghi và đọc ffv1 (`media`), làm méo ảnh (§3.2). Dùng lại `SceneSlice` (`scene/impl/scene_slice.py`, VK-59) cho khoảng khung của một cảnh; `ParallelSceneRenderer._raw` hiện luôn chạy từ 0 đến hết, nên cần một lối vào theo khoảng (mỗi cảnh một pool `spawn` sẽ pickle lại cả cảnh: dùng một pool cho các cảnh đổi). Cập nhật SAD và Vocabulary §4 ("dấu vân tay", "đệm theo cảnh") cùng commit với mã (vidkit-code-rules §6, §8.2). Đệm có đầu ra đọc được bằng máy: báo trúng, trượt và lý do trong `--json` (§10.3).
 
 ### 3.3 Kế hoạch chuyển đổi
 1. D: đệm theo cảnh, mặc định tắt cho tới khi `--verify-scene-cache` xanh trên các video thật, rồi bật mặc định.
-2. E: tên, một hệ đơn vị, `note`, mặc định ở gói; đọc được cả cách cũ; lệnh chuyển có cờ `--check` trước khi ghi.
+2. E: tên, một hệ đơn vị, `comment`, mặc định ở gói; đọc được cả cách cũ; lệnh chuyển có cờ `--check` trước khi ghi.
 3. F: neo theo lời; G: `shots` mặc định và `video-scenes-migrate`.
 4. Chuyển video: chỉ video **đang làm**; video owner đã duyệt giữ nguyên tệp cho tới khi owner đồng ý chuyển (Q-052), và đã chuyển thì băm khung bằng nhau (CR-5).
 5. H (nếu owner duyệt Q-054) rồi I: đo lại cả lần dựng và so với bảng ước ở §2.4.
@@ -112,11 +113,24 @@ Owner chọn làm cả ba việc (SRC-547): dựng lại chỉ cảnh đã đổ
 | [Q-054](../README.md#5-open-question-register) | Cho `Affine.warp` dùng OpenCV (hình đổi trung bình 0,2 đến 0,5 trên 255; ghi lại ảnh vàng) | Duyệt; không thêm gói mới |
 
 ## 5. Giới hạn
+- Nhãn: mọi số đo ở §1, §2.1 và §2.3 là **Fact của người đo, mức L2, 2 lần dựng trên một máy phiên** (không có SRC riêng; bằng chứng là S1); số "6 đến 10 lần" là cận trên (chưa tính chuyển Pillow sang numpy); "1734 chỗ `FX-nn`" là đếm trên `Docs/` ngày 2026-12-03; cỡ ffv1 chưa đo (1632 khung RGB thô khoảng 10,2 GB; trần "e.g. 8 GB" chỉ đúng nếu ffv1 nén tốt hơn 25%: đo ở EPIC-039D trước khi chọn).
 - Mọi số đo ở máy phiên làm việc, không phải máy owner; ước tính ở §2.4 chưa đo cả lần dựng.
 - Cỡ tệp đệm ffv1 chưa đo (TODO → Implement phase, EPIC-039D). Nếu quá lớn, xét lại SL-02 hoặc đệm theo nén khác.
 - Giấy phép của mô hình tách nền chưa kiểm (S1 §S1-4); không ảnh hưởng quyết định này vì không đề xuất đổi.
-- Bản này rà trong ngữ cảnh mới ở EPIC-039B, độc lập về ngữ cảnh, không độc lập về mô hình.
+- Bản này đã rà trong ngữ cảnh mới ở EPIC-039B (§7), độc lập về ngữ cảnh, không độc lập về mô hình.
 
 ## 6. Tác động ngược
 - Dòng `VK-145` đến `VK-155` ở `tools/vidkit/docs/SPEC.md` (mức `S` cho tới khi D đến H nâng lên `B`); `VK-33` dẫn tới các dòng này.
 - C3 (14 giờ mỗi tuần): đệm theo cảnh giảm thời gian chờ mỗi lần sửa.
+
+## 7. Nhật ký rà (EPIC-039B, 2026-12-03)
+Người rà: một tác tử Sonnet, ngữ cảnh mới, chỉ đọc SPEC, SAD, quy tắc, D-205 và S1, kiểm lại với mã. **Độc lập về ngữ cảnh, không độc lập về mô hình.** Trạng thái: tất cả lỗi chặn đã sửa ở bản này; cần rà lại bản sửa trước khi mở EPIC-039D.
+
+| Mức | Phát hiện | Xử lý |
+| :--- | :--- | :--- |
+| Chặn | B1: phụ đề là một lớp trong từng cảnh, dấu vân tay thiếu cue, `burned`, kiểu chữ | Sửa §3.1 VK-145 |
+| Chặn | B2: `react` chuẩn hóa theo cả tệp giọng | Sửa §3.1: thêm giá trị tham chiếu toàn cục và `hop` |
+| Chặn | B3: "bắt đầu tuyệt đối" làm hỏng test VK-146, VK-151 | Thay bằng pha dưới khung và độ dài khung |
+| Chặn | B4: băm tệp mp4/mkv không ổn định (UID Matroska) | CR-2 và test VK-147 đổi sang băm khung |
+| Cần sửa | N1 hướng của `Join` (tối đa 2 cảnh); N2 ước tính CR-1 theo cảnh, cảnh bản đồ 63%, chi phí đệm; N3 phạm vi của số đo S1; N4 đầu vào còn thiếu; N5 mô-đun, cổng, băm cảnh đã dựng, SAD và Vocabulary; N6 dùng `say` và `comment` sẵn có, tên khai báo ở mã, mặc định ở `pack`, đơn vị theo khóa; N7 cổng cho `Affine.warp`; N8 nhãn | Sửa §2, §3, §5; S1 và Q-054 chỉnh theo N3 |
+| Nhỏ | ghim `-pix_fmt` ffv1; băm byte RGB thô; trần dung lượng theo chất lượng; đầu ra đọc được bằng máy (§10.3) | Ghi ở §3.1 và §3.2b; trần theo chất lượng do EPIC-039D |

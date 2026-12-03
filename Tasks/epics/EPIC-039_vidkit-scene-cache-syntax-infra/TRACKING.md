@@ -47,7 +47,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-039A](completed/EPIC-039A_design-cache-syntax-infra.md) | Thiet ke chung | `main` / không PR | 🔴 | ✅ Done | 2026-12-03 |
-| [EPIC-039B](incomplete/EPIC-039B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🔵 Planned | — |
+| [EPIC-039B](incomplete/EPIC-039B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | 🟡 In progress | — |
 | [EPIC-039C](completed/EPIC-039C_spike-infrastructure.md) | Do lop nen thay the | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
 | [EPIC-039D](incomplete/EPIC-039D_scene-cache.md) | Dung lai theo canh | `main` / không PR | 🔴 | 🔵 Planned | — |
 | [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Ten hieu ung, don vi, mac dinh | `main` / không PR | 🟡 | 🔵 Planned | — |

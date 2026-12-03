@@ -11,7 +11,7 @@
 | ID | Câu hỏi | Kết luận | Tác động |
 | :--- | :--- | :--- | :--- |
 | S1-1 | Chỗ nào trong lúc vẽ chậm nhất | Hàm làm méo ảnh `Affine.warp` (Pillow, 142 đến 148 ms mỗi lần) và làm mờ (Pillow, 51 ms) | Hai chỗ này là đích thay |
-| S1-2 | OpenCV thay `Affine.warp` được không | Nhanh gấp 6 đến 10 lần, sai khác trung bình 0,2 đến 0,5 trên thang 255 | Đề xuất làm; ước tính bớt khoảng 20% thời gian vẽ và mã hóa của VP-025_vi (chưa đo cả lần dựng) |
+| S1-2 | OpenCV thay `Affine.warp` được không | Nhanh gấp 6 đến 10 lần, sai khác trung bình 0,2 đến 0,5 trên thang 255 | Đề xuất làm; ước tính bớt khoảng 26% thời gian vẽ và mã hóa của VP-025_vi (chưa đo cả lần dựng; chỉ cho lớp trong suốt, xem giới hạn) |
 | S1-3 | Skia thay Pillow được không | Không có lợi ở chỗ nóng: làm mờ cả khung chậm hơn OpenCV 9 lần; chữ và gradient không đẹp hơn thấy được | Không đề xuất |
 | S1-4 | Mô hình tách nền khác | Ba mô hình nhẹ hơn cho hình gần như giống nhau trên một ảnh minh họa; mô hình đang dùng không chạy được ở đây (hết bộ nhớ) | Không đề xuất đổi |
 | S1-5 | Đọc độ to âm thanh bằng numpy | Nhanh gấp khoảng 42 lần nhưng chỉ tiết kiệm 0,23 s mỗi lần đọc | Không đề xuất |
@@ -35,7 +35,7 @@ Mã đo nằm cạnh tệp này làm bằng chứng, không thuộc `tools/vidki
 
 - **Đọc.** Nguồn chậm nhất của bước vẽ nhanh gấp 6 đến 10 lần mà không thêm gói mới: OpenCV đã nằm trong extra `motion` và `CvCubicSampler` đã dùng nó cho cắt ảnh. Hình đổi nhẹ (sai khác trung bình dưới nửa mức trên 255), nên các ảnh vàng (`golden`) của test hồi quy phải ghi lại và video owner đã duyệt đổi vài điểm ảnh: việc đó cần owner ([Q-054](../../../../README.md#5-open-question-register)).
 - **Ước tính cả lần dựng (Assumption, chưa đo).** Nếu `transform` (34% hồ sơ) giảm khoảng 90% và `gaussian_blur` (15%) giảm khoảng 60% bằng `cv2.GaussianBlur` (S1-3), phần vẽ giảm khoảng 40% = 105 s xuống khoảng 63 s, tức "render and encode" từ 157 s xuống khoảng 115 s (khoảng 26%). Chỉ đo thật được khi mã đã viết (EPIC-039H, EPIC-039I).
-- **Giới hạn.** Một ảnh minh họa, ba hệ số tỉ lệ; ảnh nhiễu ngẫu nhiên không dùng (so khác thuật toán lấy mẫu, cho sai khác lớn vô nghĩa). `MapPlate` (41%) dùng `transform` kiểu `PERSPECTIVE` và `BILINEAR` ở tệp khác (`map_glass.py`, `map_view.py`): chưa đo thay bằng `cv2.warpPerspective`, việc của EPIC-039H.
+- **Giới hạn.** Một ảnh minh họa mờ đục RGB (cutout có alpha thật chưa đo; "lệch 255" ở viền alpha là một phần của kết quả, nên Q-054 nêu cả điều này); thời gian OpenCV không gồm chuyển Pillow sang numpy, nên "6 đến 10 lần" là cận trên; `Affine.warp` chỉ chạy cho lớp trong suốt (VP-025_vi có 3), lớp mờ đục đã đi qua `CvCubicSampler`; hồ sơ lấy bằng `video-bench` mức `sample` một tiến trình, áp lên lần dựng `final` là giả định; OpenCV đo là 5.1.0, `pyproject.toml` ghi `>=4.9`; ba hệ số tỉ lệ; ảnh nhiễu ngẫu nhiên không dùng (so khác thuật toán lấy mẫu, cho sai khác lớn vô nghĩa). `MapPlate` (41%) dùng `transform` kiểu `PERSPECTIVE` và `BILINEAR` ở tệp khác (`map_glass.py`, `map_view.py`): chưa đo thay bằng `cv2.warpPerspective`, việc của EPIC-039H.
 
 ## S1-3 — Bộ lọc, chữ, gradient: Pillow, numpy, OpenCV, Skia
 - **Cách đo.** `s1_filters.py`: lớp 300×100 đặt lên khung 1080p (bộ lọc riêng, không gồm chép cả khung của nhóm lớp); `s1_text_gradient.py`: chữ, gradient tối, glow 960×270. Skia dùng một bề mặt giữ nguyên giữa các lần đo (bề mặt tạo lại mỗi lần cho kết quả sai lệch lớn: tải khung lên 0,64 ms, tải xuống 4,5 ms mỗi khung 1080p).
@@ -50,7 +50,7 @@ Mã đo nằm cạnh tệp này làm bằng chứng, không thuộc `tools/vidki
 | Chữ (960×270) | 2,73 | — | — | 4,58 |
 | Gradient tối (960×270) | 0,94 | — | — | 6,92 |
 
-- **Đọc.** Skia nhanh nhất ở phép nhỏ (0,25 ms) nhưng đó là phần không đáng kể; ở chỗ đắt (làm mờ cả khung) Skia CPU chậm gấp 9 lần OpenCV. Pillow vẫn nhanh nhất ở LUT, chữ và gradient. OpenCV thắng rõ ở co ảnh (40 lần) và làm mờ cả khung (2,5 lần), cả hai nằm trong hồ sơ S1-1.
+- **Đọc.** Skia nhanh nhất ở phép nhỏ (0,25 ms) nhưng đó là phần không đáng kể; ở chỗ đắt (làm mờ cả khung) Skia CPU chậm gấp 9 lần OpenCV. Pillow vẫn nhanh nhất ở LUT, chữ và gradient. OpenCV thắng rõ ở co ảnh (40 lần) và làm mờ cả khung (2,5 lần), làm mờ nằm trong hồ sơ S1-1; phép co ảnh không có trong hồ sơ đó (chỉ để tham khảo).
 - **Hình.** [Cạnh nhau: Pillow trái, Skia phải](images/pillow-left_skia-right.png). Hình dạng chữ giống nhau; hai gradient cùng 33 mức xám trên 270 hàng (không đỡ banding); glow của hai bên dùng hai công thức khác nhau nên chỉ so hình dạng. Khung Skia trong ảnh ngả nâu vì mã đo đọc BGRA như RGB (lỗi của mã đo, không phải của Skia): chỉ so nét chữ.
 - **Giới hạn.** Các phép đo bộ lọc là vi đo riêng từng phép; số 53, 73 và 119 ms của nhóm lớp trong [D-200](../../../../Decisions/D-200_vidkit-epic-036-design-recheck.md) §2 là chi phí cả nhóm (gồm chép cả khung) và **không tái tạo được ở đây** nếu không gọi mã nhóm lớp; phần đó của tiêu chí 1 chỉ đạt một phần. Chữ đo một câu, một phông (Source Serif 4 nghiêng).
 

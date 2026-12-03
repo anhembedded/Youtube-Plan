@@ -156,6 +156,7 @@ Bộ công cụ nằm ở [`tools/vidkit/`](../../tools/vidkit/docs/README.md) (
 | **Bốn tầng test** | unit, module, integration, regression, mỗi tầng chứng minh một việc khác nhau (quy tắc mã §3). |
 | **Mã `VK-nn`** | Yêu cầu của bộ công cụ ([SPEC](../../tools/vidkit/docs/SPEC.md)). |
 | **Mốc M0 đến M5** | Các mốc cài đặt của vidkit (D-067, D-071); M0 là walking skeleton. |
+| **Dấu vân tay của cảnh / đệm theo cảnh** | Dấu vân tay: băm mọi thứ làm đổi khung của một cảnh (`VK-145`, [D-205](../Decisions/D-205_vidkit-scene-cache-syntax-infra.md) §3.1). Đệm theo cảnh: đoạn khung không mất dữ liệu của một cảnh, lưu trong `build/cache/scenes/` và dùng lại khi dấu vân tay không đổi (`VK-147`). |
 | **Mô-đun `intent` (`IntentExpander`, `ExpansionReport`)** | Mô-đun thuần không I/O của `vidkit` (`D-196`, `VK-113`): dịch cảnh viết bằng ý định (`shots`, `pack`, `registry`) thành lớp/máy quay cấp thấp và xuất báo cáo `ExpansionReport` cho `video-frame --info`. |
 
 ## 5. Thuật ngữ đã ngừng sử dụng (Retired terms)
