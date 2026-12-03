@@ -85,3 +85,5 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 
 
 - **So sánh chuẩn bị 2026-12-03:** dựng lại VP-025_vi tại 3, 15, 30, 45 và 60 giây bằng `video-frame --accel pillow` và `--accel fast` (OpenCV 5.1.0.95); tờ so sánh tạm tại `/workspace/epic39-review/`. Owner chưa duyệt hình; so sánh này là khung tĩnh, chưa thay cho kiểm tra chuyển động hoặc phép đo bốn cảnh.
+
+- **Owner xem (chat 2026-12-03):** nhận xét hai ảnh giống nhau, không thấy khác biệt. Đây là nhận xét trên các ảnh được trình, chưa phải phép đo chuyển động hoặc bốn cảnh chậm.
