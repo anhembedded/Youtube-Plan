@@ -87,3 +87,17 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 - **So sánh chuẩn bị 2026-12-03:** dựng lại VP-025_vi tại 3, 15, 30, 45 và 60 giây bằng `video-frame --accel pillow` và `--accel fast` (OpenCV 5.1.0.95); tờ so sánh tạm tại `/workspace/epic39-review/`. Owner chưa duyệt hình; so sánh này là khung tĩnh, chưa thay cho kiểm tra chuyển động hoặc phép đo bốn cảnh.
 
 - **Owner xem (chat 2026-12-03):** nhận xét hai ảnh giống nhau, không thấy khác biệt. Đây là nhận xét trên các ảnh được trình, chưa phải phép đo chuyển động hoặc bốn cảnh chậm.
+
+**Đo VP-025_vi theo cảnh (2026-12-03, `video-frame`, OpenCV 5.1.0 cài tạm ở `/tmp`, trung vị 5 lần, 1 lần chạy nóng trước, máy 4 nhân của phiên cloud; mỗi lần đo gồm khoảng 1,8 s khởi động tiến trình):**
+
+| Trường hợp | `pillow` | `fast` (OpenCV) | Sau khi trừ 1,8 s khởi động |
+| :--- | :-: | :-: | :-: |
+| 1 khung giây 0,1 (chỉ khởi động) | 1,84 s | 1,82 s | — |
+| SC-1 (3 khung) | 3,59 s | 3,20 s | 1,75 → 1,38 s (−21%) |
+| SC-2 (3 khung) | 4,06 s | 3,23 s | 2,22 → 1,41 s (−36%) |
+| SC-3 bản đồ (3 khung) | 2,22 s | 2,22 s | không đổi |
+| SC-4 (3 khung) | 1,29 s | 1,31 s | không đổi (khung này nhẹ) |
+| SC-5 (3 khung) | 1,99 s | 2,03 s | không đổi |
+| Cả video, 23 khung (mỗi 3 s) | 12,08 s | 9,83 s | 10,2 → 8,0 s (−22%) |
+
+Đọc: lợi ở cảnh có lớp biến đổi `warp` (SC-1, SC-2); bản đồ (`MapPlate`, phép nhìn xa `PERSPECTIVE`) và cảnh nhẹ không đổi. Tổng cả video −22% (bỏ khởi động) so với đích 26%: **chưa đạt AC2**, và đây chưa phải 4 cảnh chậm của D-200 §2 (đó là phép đo vi mô, S1 đã ghi không tái tạo được) mà là khung thật của VP-025_vi. Việc làm tiếp cho đủ đích: thay `PERSPECTIVE` của `MapPlate` bằng OpenCV (đo SC-3), đo ảnh có alpha thật, đo lại cả lần dựng `--quality final`. Hạn chế: một máy, một video, một người đo; số đo tính cả khởi động nên ratio thô thấp hơn thực.
