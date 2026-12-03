@@ -1,0 +1,24 @@
+# Cấu hình Kênh & Hồ sơ Thương hiệu (`AMN-15` — English Learning System)
+
+> **Trạng thái kích hoạt:** Đang cập nhật theo triết lý **Meaning Through Experience & No Vietnamese Narration** (`SL-04 v0.3`, owner chỉ đạo 2026-12-02) — **tạm dừng mở sản xuất (`EPIC-038B` giữ khóa)**, chưa đặt tên kênh và chưa tạo tài khoản công khai cho tới khi owner chốt bước tiếp theo.
+
+| Mã | Quy chuẩn thiết kế (`SL-04 v0.3`) | Nguồn xuất xứ (`Research/` & Quyết định) |
+| :--- | :--- | :--- |
+| `CH-1` | Định vị **`SL-04` (`Meaning Through Experience`):** Tiếng Anh giao tiếp tự nhiên cho người học `A2→B1` hiểu ý nghĩa và sắc thái trực tiếp qua trải nghiệm tình huống; mở rộng khả năng tiếp cận toàn cầu thay vì chỉ bó hẹp `Domestic-VN` (cần rà lại `DA-7` quốc tế & cập nhật quyết định phạm vi). | [Series-28-Day-Evaluation v0.3](../Research/Series-28-Day-Evaluation.md), [Discover §1a](../Research/Discover.md#1a-phân-cấp-giá-trị--triết-lý-giáo-dục-meaning-through-experience) |
+| `CH-2` | **No Vietnamese Narration:** Video học chính hoàn toàn bằng tiếng Anh tự nhiên (*Comprehensible Input*); phụ đề tiếng Việt/bản địa hóa là lớp `CC` tùy chọn và video phải hiểu được độc lập không cần bật phụ đề; trục chính Long-form + `Shorts` bổ trợ, đặt kênh `Not made for kids` ([SRC-86](../../../README.md#7-source-register)). | [Series-28-Day-Evaluation v0.3 §1](../Research/Series-28-Day-Evaluation.md#1-thay-đổi-mô-hình-giáo-dục-meaning-through-experience), [Discover §4 DA-4/DA-8](../Research/Discover.md#da-4-hành-vi-trên-nền-tảng) |
+| `CH-3` | Triết lý **`Meaning Through Experience`**: áp dụng `Show, Don't Explain`, `Context First`, `Contextual Variation`, `Discovery Before Answer`, `Meaningful Recall`, `Natural Speech`, `Spaced Repetition`; `5` chức năng giáo dục (*Experience, Discover, Reinforce, Participate, Transfer*) linh hoạt trên `4` format (*Situation, Nuance, Stories, Memory Challenge*), không khóa cấu trúc/thời lượng, bỏ hook *"Đừng nói X"*. | [Series-28-Day-Evaluation v0.3 §1a–§2](../Research/Series-28-Day-Evaluation.md), [Discover §1a](../Research/Discover.md#1a-phân-cấp-giá-trị--triết-lý-giáo-dục-meaning-through-experience) |
+| `CH-4` | Giọng đọc AI tiếng Anh (**không lời dẫn tiếng Việt**) kèm quy trình *linguistic QA* & *Show, Don't Explain QA* (`R-44`): chốt cặp giọng **`Jessica - Playful, Bright, Warm`** + **`Mark - Natural Conversations`** (owner kiểm nghe đạt 2026-12-02); xuất script theo format *ElevenLabs Text-to-Dialogue* (tên giọng để ngoài khung, trong ngoặc vuông `[...]` chỉ ghi `[tag cảm xúc]`, không ghi `Speaker A/B`); khai báo `"Narration: AI voice"` trong mô tả (`C5 d`, [D-018](../../../Decisions/D-018_pilot01-script-font-and-q009.md)). | [S1_voice-and-linguistic-qa](../Research/S1_voice-and-linguistic-qa.md), [Discover §4 DA-8/DA-9](../Research/Discover.md#da-8-chính-sách-và-rủi-ro) |
+| `CH-5` | Toàn bộ tình huống, hội thoại, biểu cảm và hình ảnh tự viết/tự dựng `100%` bằng `vidkit` (`C1`, [SRC-54](../../../README.md#7-source-register)); cấm dùng clip `BBC`, `VOA`, `British Council` hay tư liệu SGK `Global Success` (`R-47`); chống *Inauthentic Content* ([SRC-228](../../../README.md#7-source-register)) bằng bối cảnh điện ảnh riêng ở từng tập. | [Discover §4 DA-6/DA-8](../Research/Discover.md#da-6-nguồn-và-quyền), [D-204](../../../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) |
+
+## AX
+Trải nghiệm người xem kế thừa từ [Discover §4.2a](../Research/Discover.md#42a-trải-nghiệm-người-xem-ax-1ax-7). Dùng lại `AX-1..AX-7` cho mọi thiết kế thử nghiệm `AMN-15`.
+
+| ID | Trải nghiệm cần thiết kế |
+| :--- | :--- |
+| `AX-1` | Ngay những giây đầu bước vào một tình huống giao tiếp sống có hành động, cảm xúc hoặc hiểu lầm gợi tò mò (`Experience`), không mở bằng giải thích hay định nghĩa. |
+| `AX-2` | Hiểu nghĩa trực tiếp qua ngữ cảnh, biểu cảm, hệ quả hội thoại và nhiều bối cảnh lặp biến thiên (*Contextual Variation* & *Discovery Before Answer*) mà **không cần lời dẫn hay dịch tiếng Việt**. |
+| `AX-3` | Cảm nhận rõ sự khác biệt sắc thái, mức độ cảm xúc, chân thành hay mỉa mai qua ngữ điệu và hoàn cảnh điện ảnh (ví dụ cùng câu *"That's great!"*), không dạy máy móc kiểu *"Đừng nói X"*. |
+| `AX-4` | Tham gia trực tiếp vào hội thoại / gợi nhớ qua tình huống (*Meaningful Recall*, chừa nhịp `2–15s` phù hợp để tự bật ra câu đáp trước khi xem phản ứng tiếp theo), không phụ thuộc dịch Việt–Anh. |
+| `AX-5` | Nghe được ngữ điệu, nối âm và sắc thái cảm xúc tự nhiên (`Jessica` + `Mark`), vượt kiểm duyệt bản địa và tiêu chí **"người học `A2→B1` hiểu được không cần bản dịch"**. |
+| `AX-6` | Xem trọn một tập độc lập `100%` (*Discovery Order*) và rời video với cảm giác *"Ủa, mình hiểu được người ta đang nói gì rồi!"*, đồng thời người xem cũ vẫn gặp lại cụm quen trong ngữ cảnh mới (*Reinforce*). |
+| `AX-7` | Tự vận dụng được cụm câu vào một tình huống mới chưa từng gặp (*Transfer*) ở cuối tình huống tương tác (`O4`, `AC5`). |

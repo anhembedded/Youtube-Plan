@@ -18,6 +18,7 @@
 | :--- | :-: | :-: | :-: | :-: |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | 🟡 | 🟡 | 🟡 | 🟡 |
 | [AMN-14 `ConMeoBietBoi` (Công nghệ + Kỹ thuật/Vật lý)](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | 🟡 | 🟡 | ✅ | ✅ |
+| [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | ✅ | 🟡 | ✅ | 🟡 |
 | [TP-1 Đời thường Việt Nam xưa](Niche-Screening-2026-11.md) (gồm TP-4, TP-5, DT-3, DT-4, DT-5) | ✅ | ✅ | ✅ | ✅ |
 | [AMN-5 Truyện cổ Việt Nam để ngủ](../../../../Niches/AMN-5_Vietnamese-Legends-for-Sleep/Niche.md) (gồm DT-1, DT-2, N5) | ✅ | ✅ | ✅ | ✅ |
 | [TP-7 Nghề trước và sau AI](Niche-Screening-2026-11.md) | ✅ | ✅ | ✅ | 🟡 |
@@ -40,6 +41,7 @@
 | :--- | :-: | :-: | :-: | :-: |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ✅ | 🟡 | 🟡 | 🟡 |
 | [AMN-14 `ConMeoBietBoi`](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | ✅ | ✅ | ✅ | 🟡 |
+| [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | ✅ | ✅ | ✅ | 🟡 |
 | TP-1 Đời thường Việt Nam xưa | ❔ | 🟡 | ✅ | ✅ |
 | AMN-5 Truyện cổ Việt Nam để ngủ | 🟡 | 🟡 | 🟡 | 🟡 |
 | TP-7 Nghề trước và sau AI | 🟡 | ✅ | 🟡 | 🟡 |
@@ -64,6 +66,7 @@ CR-40 và CR-41 là cổng (lớp 0): một ❌ là loại.
 | :--- | :-: | :-: | :-: | :-: |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | ❔ | 🟡 | ✅ (ngoại lệ C1, D-041) | ✅ |
 | [AMN-14 `ConMeoBietBoi`](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | ❔ | 🟡 | ✅ | ✅ |
+| [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | ❔ | 🟡 | ✅ | 🟡 |
 | TP-1 Đời thường Việt Nam xưa | ❔ | ✅ | 🟡 | ✅ |
 | AMN-5 Truyện cổ Việt Nam để ngủ | ❔ | ✅ | ✅ | 🟡 |
 | TP-7 Nghề trước và sau AI | ❔ | 🟡 | ✅ | 🟡 |
@@ -93,6 +96,7 @@ CR-42 là cổng (lớp 0). Mọi ô là nhận định, chưa đo; CR-43 đo sa
 | :--- | :-: | :-: | :-: | :--- |
 | [AMN-11 Tư duy kỹ sư phần mềm thời AI](../../../../Niches/AMN-11_Software-Engineering-Thinking/Niche.md) | 🟡 | 🟡 | 🟡 | Có; Gate 2 PASS có điều kiện (D-041) |
 | [AMN-14 `ConMeoBietBoi`](../../../../Niches/AMN-14_Everything-Explained/Niche.md) | 🟡 (trục `16:9` + Shorts phễu) | 🟡 | 🟡 | Có; Discover xong, chờ Gate 2 & thu xếp WIP (D-157) |
+| [AMN-15 Tiếng Anh giao tiếp tự nhiên (`SL-04`)](../../../../Niches/AMN-15_English-Learning-System/Niche.md) | 🟡 (long-form + Shorts bổ trợ) | 🟡 | 🟡 | Có; Discover xong (`EPIC-037`), chờ Gate 2 & rà tải `C3` (D-202) |
 | N2 Hiện vật bảo tàng | ✅ | ✅ | 🟡 | Có |
 | TP-7 Nghề trước và sau AI | ✅ | ✅ | 🟡 | Có |
 | Dữ liệu tự đo | ✅ | ✅ | 🟡 | Có |
