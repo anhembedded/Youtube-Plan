@@ -34,6 +34,14 @@ class TestCameraUnitsConvert(unittest.TestCase):
         self.assertEqual((done, len(kept)), (0, 2))
         self.assertNotIn("units", scenes[0]["cameras"]["curve"])
 
+    def test_vk150_localized_values_stay_in_pixels_without_crashing(self):
+        """EPIC-039G: VP-003/VP-004 hold `$lang` objects in camera keys; the converter kept crashing on them (TypeError)."""
+        cam = {"picture": {"$lang": {"en": "VA-01"}}, "keys": [{"t": 0, "x": {"$lang": {"en": 1}}, "y": 5, "w": 10}]}
+        cam2 = {"picture": "VA-01", "keys": [{"t": 0, "x": {"$lang": {"en": 1}}, "y": 5, "w": 10}]}
+        scenes = [{"name": "A", "cameras": {"a": cam, "b": cam2}}]
+        done, kept, _ = convert_cameras(scenes, lambda va: (100, 100))
+        self.assertEqual((done, len(kept)), (0, 2))
+
     def test_vk150_mixed_units_are_reported_once(self):
         scenes = [{"cameras": {"a": {"units": "ratio"}}}, {"cameras": {"b": {}}}]
         self.assertEqual(len(mixed_camera_units(scenes, "f")), 1)

@@ -25,8 +25,8 @@ def picture_size_after_crop(size: tuple[int, int], tone: object) -> tuple[int, i
 
 
 def _cameras(scenes: list) -> list[tuple[str, str, dict]]:
-    return [(str(s.get("name", i)), k, c) for i, s in enumerate(scenes) if isinstance(s, dict)
-            for k, c in (s.get("cameras") or {}).items() if isinstance(c, dict)]
+    return [(str(s.get("name", i)), k, c) for i, s in enumerate(scenes) if isinstance(s, dict) and isinstance(s.get("cameras"), dict)
+            for k, c in s["cameras"].items() if isinstance(c, dict)]
 
 
 def mixed_camera_units(scenes: list, file: str) -> list[Diagnostic]:
@@ -52,12 +52,12 @@ def convert_cameras(scenes: list, size_of: SizeOf) -> tuple[int, list[str], floa
     for scene, name, cam in _cameras(scenes):
         if cam.get("units", "px") != "px":
             continue
-        size = size_of(str(cam.get("picture", "")))
+        size = size_of(cam["picture"]) if isinstance(cam.get("picture"), str) else None
         if size is None:
             kept.append(f"{scene}/{name}: picture {cam.get('picture')!r} not found")
         elif cam.get("ease") == "curve":
             kept.append(f"{scene}/{name}: ease curve is not allowed with ratio units yet")
-        elif not all(isinstance(k, dict) and {"x", "y", "w"} <= set(k) for k in cam.get("keys", [])):
+        elif not (isinstance(cam.get("keys"), list) and cam["keys"] and all(isinstance(k, dict) and all(isinstance(k.get(a), (int, float)) and not isinstance(k.get(a), bool) for a in "xyw") for k in cam["keys"])):
             kept.append(f"{scene}/{name}: keys are not plain x, y, w numbers")
         else:
             iw, ih = size

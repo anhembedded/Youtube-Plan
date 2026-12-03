@@ -34,10 +34,11 @@ def _size_lookup(data: dict, images: Path):
     table, tones = data.get("pictures", {}), data.get("picture_tones", {})
 
     def size_of(va: str):
-        if va not in table or not (images / table[va]).exists():
-            return None
+        if not isinstance(table.get(va), str) or not (images / table[va]).exists():
+            return None          # a missing file or a localized (`$lang`) name: the camera stays in pixels
         with Image.open(images / table[va]) as im:
-            return picture_size_after_crop(im.size, tones.get(va))
+            tone = tones.get(va)
+            return picture_size_after_crop(im.size, tone) if not isinstance(tone, dict) or isinstance(tone.get("crop", []), list) else None
     return size_of
 
 
