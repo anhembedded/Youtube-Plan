@@ -1,63 +1,122 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
 
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài tài liệu (16:9) (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
+- **Định dạng:** Bản dài 16:9
+- **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03
-- **Trạng thái:** 🟡 Draft / 🟢 Pass
-- **Phiên bản kịch bản đối chiếu:** [Phiên bản `05_SCRIPT.md` đã dùng để chuẩn bị lời đọc]
+- **Trạng thái:** 🟢 Pass (sẵn sàng cho Owner gen ElevenLabs)
+- **Phiên bản kịch bản đối chiếu:** `05_SCRIPT.md v1.0`
 
 ---
 
-## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
+## 1. Phương án & Cấu hình Giọng đọc (ElevenLabs Text-to-Dialogue)
 
-### Phương án Giọng đọc:
-- [ ] Giọng đọc AI (Theo nhà cung cấp đã được duyệt trong danh mục công cụ của dự án).
-- [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
+- [x] Giọng đọc AI đã duyệt ở `S-1` (`SRC-554`):
+  - **Gemma:** `Jessica - Playful, Bright, Warm`
+  - **Cap / Đồng nghiệp POV:** `Mark - Natural Conversations`
+- **Ghi chú công khai (`C5 d`):** Khai báo `"Narration: AI voice"` trong phần mô tả video.
 
-### Thông số Kỹ thuật:
-| Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
-| :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | [Tên giọng đọc] | [Giọng kể đã duyệt] |
-| **Engine / Model và ngôn ngữ** | [Tên, phiên bản, ngôn ngữ hoặc giọng người] | [Nguồn xác nhận cú pháp khi dùng TTS] |
-| **Tốc độ đọc (Speed)** | [Ví dụ: 0.95 - 1.0] | Theo nhịp nghe và giọng kể đã duyệt |
-| **Sắc thái biểu cảm** | [Theo Blueprint] | [Tác dụng mong muốn] |
-| **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm <80Hz | Đảm bảo âm thanh sạch trước khi đưa vào bộ trộn |
+## 2. Bản Text Copy-Paste Chuẩn ElevenLabs (`CH-4`, `CH-6`)
+*(Tên giọng đặt NGOÀI khung; trong khung chỉ chứa `[tag cảm xúc]` và lời thoại.)*
+
+### Block 1 — `SEQ-01` (`B01–B03`: Vỡ kèo thứ Sáu)
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[upbeat, excited] Five fifty-five! [playful] Ready for coffee and cake— [curious] Huh? A text from Cap?
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[stressed, apologetic] Hey Gemma... [sincere, slightly rushed] I'm so sorry—[apologetic] something came up at work right before I logged off. [hopeful, warm] Can we take a rain check on tonight?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[disappointed sigh] Oh... seriously? [softening, understanding] Okay, wait—is everything alright?
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[reassuring, warm] Just a messy bug. [brightening slightly] How about tomorrow morning at ten? My treat.
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[relieved, playful] Tomorrow at ten works! [teasing] You owe me a pastry.
+```
+
+### Block 2 — `SEQ-02` (`B04–B05`: Sáng thứ Bảy tại *The Corner Café*)
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[warm, genuinely curious] Morning! Sorry again about last night. What did you end up doing?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[bright, laughing] Honestly? [cozy, relaxed] With that rain outside, I ended up staying in and watching a whole show in my pajamas. [content] It was pretty chill.
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[sympathetic] What about you? Did you get out on time?
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[matter-of-fact, deadpan] Nope. [calmly] I ended up fixing that bug at eleven, then ate cold cereal for dinner.
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[amused gasp] Cold cereal?! [warm] So what's the plan after coffee?
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[effortlessly calm] No strict plan. [relaxed] Let's just play it by ear.
+```
+
+### Block 3 — `SEQ-03` & `PHASE-04` (`B06–B07`: Củng cố & *Transfer*)
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[cheerful] Look—an outdoor art market! [playful] Good thing we didn't stick to a rigid schedule.
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[easygoing] Right? [warm] Playing it by ear actually worked out.
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[teasing] Hey, if another bug comes up next Friday—
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[dryly] I'll take a rain check in advance.
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[laughing] Fair enough! Honestly, this whole morning feels pretty chill.
+```
+
+**Đồng nghiệp POV (`Mark - Natural Conversations`):**
+```text
+[friendly, upbeat] Hey! A few of us are grabbing lunch downstairs. Wanna join?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm` — sau khoảng lặng `4.0s`):**
+```text
+[warm, natural] Sorry, something came up with this report! Can I take a rain check for tomorrow?
+```
 
 ---
 
-## 2. Từ điển Phiên âm & Xử lý Phát âm (Pronunciation Glossary)
-
-Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc cho các trường hợp có rủi ro. Chỉ dùng cú pháp máy đã xác nhận hỗ trợ trong đúng model và ngôn ngữ. Kiểm trên âm thanh khi có bản thu.
-
-| Từ ngữ gốc | Hướng dẫn đọc cho người | Cú pháp máy đã xác minh (nếu dùng) | Cơ sở và trạng thái nghe |
-| :--- | :--- | :--- | :--- |
-| [Tên, số, mã hoặc thuật ngữ] | [Cách đọc, trọng âm hoặc IPA chú giải] | [Cú pháp, model và nguồn xác nhận, hoặc không dùng] | [Cơ sở chọn và vị trí cần nghe lại] |
-
----
-
-## 3. Quy ước Điểm dừng, Nhịp thở & Chia lớp Timeline (`SRC-153`, [`GUIDE_VOICEOVER_WRITING.md` §4.3](../guides/GUIDE_VOICEOVER_WRITING.md))
-
-- **Chuẩn gửi model đã cấu hình:** Chỉ dùng cú pháp đã xác minh. Ghi các khoảng lặng đo chính xác ngoài khối chữ.
-  - Dấu phẩy `,` / gạch ngang `—`: Ngắt nhịp ngắn giữa các vế câu (`—` sắc hơn `,`; độ dài theo ngữ cảnh giọng, không phải đồng hồ giây cứng).
-  - Dấu chấm `.`: Ngắt trọn câu trần thuật.
-  - Dấu ba chấm `…` / xuống dòng đôi: Tăng độ ngân, tạo khoảng thở chuyển ý.
-  - Thẻ diễn xuất chỉ dùng khi model hỗ trợ và ngách cho phép. Kiểm tra sạch thẻ cấm bằng `.github/scripts/strip_voice_tags.py`.
-- **Chuẩn Khoảng lặng chính xác cho Tầng 8 (`video-retime`):** Khoảng lặng đo theo giây theo Bản đồ khoảng lặng đã duyệt ghi thành chú thích cho khâu dựng **ngoài** phần text TTS, tách chính xác bằng `vidkit video-retime` hoặc chia clip thu âm:
-  - `[Ghi chú dựng — Khoảng lặng 1]: Chèn/giữ [X.Xs] sau Beat [Bnn].`
-
----
-
-**Bản chép tạo giọng:** Ghi một khối `text` theo từng beat có lời. Khối chỉ chứa lời khớp bản đang duyệt trong `05` và chỉ dẫn diễn xuất được phép. Chuẩn hóa khi so sánh theo `AA-22`. Đặt ghi chú `video-retime` bên ngoài và bỏ khối chữ cho beat chỉ có hình.
-
-## 4. Thời lượng & Trạng thái Nghe
-
-| Hạng mục | Kết quả / trạng thái | Minh chứng |
-| :--- | :--- | :--- |
-| Thời lượng tính | [Tạm tính theo `05` và `AA-23`] | [Phiên bản, số đơn vị, tốc độ và cửa sổ beat] |
-| Giọng thử | [Chưa đo / số giây đo] | [Giọng, model, tệp và đoạn đo nếu có] |
-| Giọng đúng cấu hình | [Chưa đo / số giây đo] | [Giọng, model, tệp và đoạn đo nếu có] |
-| Nghe kiểm tra | [Chưa nghe / người nghe và kết quả] | [Tệp hoặc take đã nghe và các điểm về phát âm, độ rõ, nhịp, diễn xuất] |
-
-**Bàn giao phụ thuộc được phép:** [Hạng mục, tầng chịu trách nhiệm, kết quả cần xác minh và cách xử lý nếu không đạt. Giữ các cổng Owner hiện hành.]
+## 3. Quy ước Khoảng lặng (`CH-6`)
+- Khoảng lặng `0.6s` (B01/B02), `1.0s deadpan` (B05), và `4.0s Transfer` (B07) **điều khiển bằng timeline `vidkit`**, không ép trong ElevenLabs. Đo độ dài thực tế từng file `.mp3` sau khi tạo giọng.

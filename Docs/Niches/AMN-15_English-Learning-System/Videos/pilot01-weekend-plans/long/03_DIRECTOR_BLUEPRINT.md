@@ -8,7 +8,7 @@
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1)
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1)
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
@@ -84,10 +84,10 @@
 | `[QG3-CRIT-5]` | Pass — `Module 5` thiết kế rõ Foley SFX & `3` điểm *Silence Map* |
 | `[QG3-CRIT-6]` | Pass — `Packaging` khớp khung mở `0:00–0:20`, giữ `PACKAGING-EVIDENCE-COMPATIBLE` chờ `HG-1` |
 | `[QG3-CRIT-7]` | Pass — Bàn giao rõ ràng sang Layer 4 (`architect-story`) |
-| `[QG3-CRIT-8]` | ⚪ Pending — chờ quyết định của Owner tại `🔴 HG-1` |
+| `[QG3-CRIT-8]` | Pass — Owner duyệt `HG-1` (`2026-12-03`: *"Duyet"*) |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** [Chờ Owner duyệt hướng Blueprint `Long 16:9` & `Packaging` Phương án A]
-- **Hướng được duyệt, phiên bản và điều kiện:** [Chờ Owner]
-- **Packaging và `REVALIDATION_SCOPE`:** [Chờ Owner khóa `PACKAGING-LOCKED`]
+- **Ngày và lời duyệt:** `2026-12-03` — Owner: *"Duyet"*
+- **Hướng được duyệt, phiên bản và điều kiện:** `Blueprint v1.0` (`Long 16:9`, 3 hồi + pha Transfer, giữ điều kiện khóa `VA-04` Foley SFX `CC0` trước `HG-2`)
+- **Packaging và `REVALIDATION_SCOPE`:** `PACKAGING-LOCKED` (*When Weekend Plans Fall Through*)

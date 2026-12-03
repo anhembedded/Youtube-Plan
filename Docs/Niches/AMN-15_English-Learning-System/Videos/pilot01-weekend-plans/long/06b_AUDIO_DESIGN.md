@@ -1,68 +1,26 @@
-# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape)
+# 06b — Thiết kế Âm thanh & Kho Foley SFX (`CC0`) — Long 16:9
 
-<!-- SCHEMA: AUDIO_DESIGN_V3 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`]. Thực hiện đúng ý đồ nghe đã duyệt.
-- **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Định dạng:** Bản dài 16:9 (`-14 LUFS`, `True Peak <= -1.0 dBFS`)
+- **Ngày lập:** 2026-12-03
+- **Mục tiêu:** Nâng cấp mạnh lớp **Foley SFX đa lớp** theo phản hồi `Spike S-2` của Owner, đồng thời đóng điều kiện `VA-04` (`SRC-557`) trước `HG-2`.
 
 ---
 
-## 1. Ý đồ Nghe và Diễn tiến Âm thanh
+## 1. Bảng Danh mục Foley SFX & BGM Cần Tải (`CC0` — `VA-04`, `SRC-557`)
 
-- **Bản sắc và mạch:** [Ghi giọng, nhạc, môi trường, motif âm, nhịp lặng và cách chúng nối các chặng. Chọn theo Blueprint và yêu cầu ngách.]
-- **Cách dùng:** [Ghi mục đích cue, âm duy trì, thiết kế tối giản, khoảng lặng và lớp không dùng. Ghi nhạc và âm theo chức năng, không đổi cue chỉ vì đến mốc thời gian.]
-- **Nguồn:** [Phân biệt bản ghi lịch sử đã xác minh với âm thiết kế, tái tạo hoặc minh họa. Ghi nguồn, quyền và nhãn cần dùng. Âm minh họa không xác nhận điều kiện lịch sử.]
-- **Khoảng lặng:** [Beat/shot, giây, âm được giữ hoặc bỏ và cách thực hiện. Phân biệt khoảng lặng có chủ đích với mất tín hiệu.]
+| ID Âm thanh | Beat sử dụng | Mô tả âm thanh | Nguồn tìm kiếm (`CC0` bắt buộc) | Trạng thái |
+| :--- | :--- | :--- | :--- | :---: |
+| `SFX-01` | `B01a` | Tiếng khóa cửa / bước chân nhẹ chuẩn bị ra ngoài | Freesound `CC0` (`footsteps indoor wood`) | ⚪ Cần tải & ghi URL |
+| `SFX-02` | `B01b` | Tiếng *BUZZ + PING* tin nhắn điện thoại sắc nét | Freesound `CC0` (`phone notification chime`) | ⚪ Cần tải & ghi URL |
+| `SFX-03` | `B02` | Tiếng gõ phím laptop nhanh + tiếng thở dài | Freesound `CC0` (`keyboard typing fast`) | ⚪ Cần tải & ghi URL |
+| `SFX-04` | `B03–B04` | Tiếng mưa rơi ngoài cửa sổ + sấm rền rất nhẹ | Freesound `CC0` (`rain window gentle thunder`) | ⚪ Cần tải & ghi URL |
+| `SFX-05` | `B05` | Không khí quán café êm (ly tách chạm nhẹ, chuông cửa) | Freesound `CC0` (`coffee shop ambience`, `ceramic cup`) | ⚪ Cần tải & ghi URL |
+| `SFX-06` | `B06` | Không khí phố sáng cuối tuần + bước chân vỉa hè | Freesound `CC0` (`morning street birds footsteps`) | ⚪ Cần tải & ghi URL |
+| `SFX-07` | `B07` | Tiếng gõ cửa gỗ 2 nhịp + *ting* hiện câu gợi ý | Freesound `CC0` (`wooden door knock`) | ⚪ Cần tải & ghi URL |
+| `BGM-01` | `B01–B07` | Nhạc nền lo-fi acoustic nhẹ, dễ ngắt nhịp (*ducking* `-18 dB` dưới thoại) | YouTube Audio Library / Freesound `CC0` | ⚪ Cần tải & ghi URL |
 
----
-
-## 2. Kế hoạch Âm thanh 4 Lớp Chi tiết (Four-Layer Audio Plan)
-
-### Lớp 1: Giọng đọc (Voiceover — VO)
-<!-- REQUIRED: VO_PARAMS -->
-- **Giọng và cách nghe:** [Mức lời, dải động, nguy cơ che lời, méo/clipping, cao độ và mức dễ nghe. Ghi cơ sở và đơn vị đo, cùng bước kiểm bằng tai khi có giọng.]
-- **Ducking:** [Khi dùng: nguồn kích, mức giảm tương đối theo `below_db` hoặc cách chỉnh khác. Ghi mục đích và chỗ nghe kiểm.]
-
-### Lớp 2: Nhạc nền, độ liền mạch và điểm chuyển (BGM Track & Reset Plan)
-<!-- REQUIRED: BGM_TRACKS_TABLE -->
-| Khung thời gian / Chặng | Phân đoạn hoặc Beat | Mã & Tên bản nhạc (`BGM-nn` trong kho) | Vai trò kể chuyện | Mức âm khi không VO | Mức giảm khi có VO (dB tương đối) | Chuyển nhạc (`Transition / Reset`) |
-| :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| [0:00 - ...] | `SEQ-01` (`B01..`) | `BGM-..` | [Mở không gian & giữ sức căng ban đầu] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Giữ qua chặng hoặc chuyển có chủ đích] |
-| [... - ...] | `SEQ-02` (`B0..`) | `BGM-..` | [Đổi nhịp/màu nhạc nếu phục vụ chặng] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Hạ sâu trước khoảng lặng / cao trào] |
-| [Cảnh cuối] | `Outro / End Card` | [Cue kết nếu có] | [Dư âm kết thúc & bàn giao CTA] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Fade out mượt về cuối] |
-
-### Lớp 3: Âm thanh Môi trường & Room Tone (Ambience / Room Tone Bed)
-<!-- REQUIRED: AMBIENCE_TABLE -->
-| Khung thời gian | Không gian âm thanh | Mã / Tệp âm thanh nguồn | Mức âm lượng | Vai trò kỹ thuật |
-| :---: | :--- | :--- | :---: | :--- |
-| Toàn bộ video | Room tone nền tĩnh | `[Tệp room tone / ambience có sẵn]` | [Nếu dùng, mức và cơ sở] | [Kết nối không gian hay giữ lặng chủ ý] |
-
-### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues — Kiểm bằng `check_stock.py`)
-<!-- REQUIRED: SFX_TABLE -->
-| Thời điểm / Cụm từ neo | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Chức năng và nguồn gốc |
-| :---: | :---: | :--- | :--- | :--- |
-| [Khung theo Blueprint] | [Cảnh] | [Mã nếu dùng] | [Tệp, xuất xứ, hoặc spec] | [Chức năng trong trải nghiệm nghe] |
-| [Beat/hold theo Blueprint] | `S..` | `Khoảng lặng chiến lược` | [Nguồn room tone nếu dùng] | Ngắt VO & BGM tạo độ rơi nhận thức theo Silence Map |
-
-### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create` — nếu chưa có trong kho)
-| Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết để tạo mới | Trạng thái |
-| :---: | :---: | :---: | :--- | :---: |
-| `[Không có — 100% dùng kho có sẵn]` | — | — | — | 🟢 Đủ trong kho |
-
----
-
-## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications — `RULE-06-AUDIO-STANDARD`)
-
-<!-- REQUIRED: MASTERING_SPECS_TABLE -->
-| Kênh | Kế hoạch và đơn vị | Kiểm tra cần làm | Kết quả đo/nghe nếu có |
-| :--- | :--- | :--- | :--- |
-| Giọng | [LUFS khi phù hợp, dBTP để kiểm đỉnh] | Lời rõ và dễ nghe, dải động, clipping và che lời | [Tạm tính / tệp đã đo và kết quả] |
-| Nhạc, môi trường và SFX | [dB tương đối và mốc tham chiếu, dBFS nếu có đo và ghi peak/RMS] | Cân bằng, nhịp ducking và khoảng lặng | [Tạm tính / tệp đã đo hoặc nghe] |
-| Tổng thể xuất bản | `−14 LUFS integrated (±1.0 LUFS)`, `≤ −1 dBTP`, theo yêu cầu nền tảng/ngách đã duyệt | Tầng 8 đo file xuất, nghe bản phối và ghi vào `08_FINAL_QC.md` | [Chờ bản xuất / đường dẫn và số đo] |
-
-`dB` cho mức thay đổi hay chênh lệch có tham chiếu. `dBFS` cho mức tín hiệu số với cách đo ghi rõ. `dBTP` dành cho đỉnh thực. `LUFS` dùng cùng khoảng đo (integrated, short-term hoặc momentary). Kiểm đỉnh, mức lời, dải động và độ rõ khi nghe như các kết quả riêng.
+## 2. Bản đồ Khoảng lặng (*Silence Map*, `CH-6`)
+1. **`0:12.0 - 0:12.6` (`0.6s`):** Ngắt `BGM-01` ngay khi `SFX-02` (*PING!*) vang lên ở `B01b`.
+2. **`2:34.0 - 2:35.0` (`1.0s`):** Ngắt toàn bộ `BGM-01`, giữ phòng café siêu nhẹ trước câu *"No strict plan. Let's just play it by ear."* (`B05b`).
+3. **`3:48.0 - 3:52.0` (`4.0s`):** Khoảng im lặng nền nhẹ để người xem tự bật câu ở pha *Participate / Transfer* (`B07`).

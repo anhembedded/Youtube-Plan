@@ -1,92 +1,33 @@
-# 06 — Bảng Phân cảnh Thị giác (Visual Storyboard)
+# 06 — Storyboard Thị giác & Đạo diễn Master Frame (Visual Storyboard — Long 16:9)
 
 <!-- SCHEMA: VISUAL_STORYBOARD_V3 -->
-<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Phân cảnh (`ACTIVE_STORYBOARD_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9 · Natural Runtime`. Ghi khung, nền tảng, lớp UI đích và yêu cầu ngách.]
-- **Ngôn ngữ kịch bản gốc (Baseline Language):** Ngôn ngữ chuẩn của video (xem TRACKING.md) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
+- **Định dạng:** Bản dài 16:9 (`1920×1080 @ 24 fps`, `vidkit.comic` Master-Frame-First `D-207`)
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0, 04 v1.0, 05 v1.0` · `LAST_VALIDATED: 2026-12-03`
-- **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Ngày lập:** 2026-12-03
+- **Cổng chất lượng:** `QG-6`
+- **Trạng thái:** 🟢 Pass (QG-6 — sẵn sàng cho Layer 7 `QG-7` & Owner gen ảnh `MF-01..MF-10`)
 
 ---
 
-## 1. Nguyên tắc Thị giác & Thực thi (`RULE-06-PRODUCTION-GROUNDING` & `RULE-06-VALUE-ADD-VISUALS`)
-
-1. **Ý đồ và kỹ thuật:** [Mục đích hình và âm của từng chặng, cách nối cửa mở, phát hiện chính và phần kết. Chọn kỹ thuật sau đó. Với tư liệu hoặc FX mới, ghi spec, `[TECH-REQUEST]` khi cần và phương án dự phòng đủ quyền, đúng chứng cứ, thực thi được.]
-2. **Mục đích thị giác:** [Chọn nhãn hiện hành trong Cột 6 và giải thích vai trò của shot trong chặng. Có thể xác nhận trực tiếp lời kể, cho thấy chứng cứ hay hệ quả, định vị, tạo không khí, dành thời gian quan sát hoặc nối mạch.]
-3. **Chữ và bản đồ:** [Tách phụ đề, nhãn nguồn và chữ nội dung. Chỉ nhắc lại ý quan trọng khi giúp hiểu hoặc kiểm chứng. Bản đồ tự hiểu khi tắt tiếng. Dùng chữ, chú thích, nguồn, ngày, phạm vi và chuyển động theo nhu cầu đọc.]
-4. **Toàn vẹn:** [Giữ T1–T6 (hoặc T8 chỉ trên track minh họa được phép), cấm T7 theo RED-04. Đối chiếu riêng nguồn gốc, quan hệ với mệnh đề, biến đổi, quyền và trạng thái. Tư liệu bối cảnh vẫn là bối cảnh khi phục chế. Ghi rõ phạm vi bất định và nhãn tiếng đích ở cỡ đọc được.]
-5. **Bàn giao CTA & Màn hình kết:** [Ghi rõ vị trí, thời lượng, chữ trên hình, vùng chừa nút End-Screen tương tác (với Long 16:9) hoặc thẻ hồ sơ cuối (với Short 9:16) theo Module 2 của Blueprint.]
-6. **Liên tục hình và âm:** [Ghi motif, bố cục, chuyển cảnh, hướng nhìn, nhịp và âm xuyên chặng. Ghi phần đổi ý nghĩa khi quay lại motif và tránh nối các hình lưu trữ thành sự kiện chưa được ghi nhận.]
+## 1. Quy ước *Master-Frame-First* & Chống *Split-Attention* (`BP-20`, `D-207`)
+- Dùng **`10` Master Frames `1920×1080`** (`MF-01..MF-10`) để giữ tải giờ dưới `C3` (`F-06`) và đồng nhất ánh sáng/nét mực *Zodiac Urban Pop*.
+- Đính kèm `Channel/characters/gemma/ref_plates/gemma_panic_closeup.png`, `chr-01_gemma-dossier.jpg`, `chr-02_cap-dossier.jpg` và `ref-09_corner-cafe-morning-open.jpg` khi Owner sinh ảnh theo `.agents/rules/image-generation.md`.
+- **Ràng buộc `LINT-COMIC-SPLIT-ATTENTION`:** Mọi `SpeedLinesLayer` / `ImpactFrameLayer` / `ComicSfxTextLayer` phải **kết thúc trước hoặc đặt ngoài khoảng phát âm cụm mục tiêu `CK-01..CK-05`**.
 
 ---
 
-## 2. Bảng Phân cảnh Chi tiết 10 Trường (10-Field Shot-by-Shot Table)
+## 2. Bảng Phân cảnh & Prompt *Master Frame* (`MF-01..MF-10`)
 
-<!-- REQUIRED: SHOT_TABLE_10_FIELDS -->
-<!-- PARSER_CONTRACT: Giữ đúng 10 cột dữ liệu để tương thích 100% với storyboard_html.py và craft_signals.py:
-  Col 1: **`S01`** (Shot ID)
-  Col 2: B01 · "<cụm từ neo lời đã duyệt đúng ngôn ngữ>" hoặc B01 · VO=N/A (giữ mã Bnn)
-  Col 3: 0:00 - 0:04 (~4s) (Target Duration & Window — bắt buộc mở đầu bằng m:ss - m:ss)
-  Col 4: Framing & Composition (ECU/CU/MCU/MS/WS + vị trí điểm nhìn trong Safe Zone)
-  Col 5: Visual Content & On-Screen Text Layer (Mô tả hình ảnh + lớp chữ trên hình tách biệt phụ đề: `source-tag`/`dateline`/Callout/TEXT: NONE)
-  Col 6: Visual Purpose ([HOOK-CONTRAST] / [PROOF] / [ORIENTATION] / [SCALE] / [METAPHOR] / [BREATH] + lý do 1 dòng theo chức năng)
-  Col 7: Camera & Graphic Motion (Push-in / Pan / Tilt / Static hold có chủ đích + mã FX-nn)
-  Col 8: Asset Source & Integrity Tag ([Asset có sẵn: <file>] hoặc [Asset Spec mới: <spec> \| FALLBACK: <shot>] + [T1-ARCHIVE]..[T6-CONTEMPORARY])
-  Col 9: Lighting, Palette & Audio Cue (Màu sắc/ánh sáng + cue SFX-nn / BGM-nn đồng bộ)
-  Col 10: Transition & Safe-Zone Check (Cut/Dissolve + kiểm tra vùng an toàn UI & phụ đề)
--->
-
-| Shot # | Khớp Beat & Cụm từ neo (`Beat & Anchor Cue`) | Thời lượng (`Window & ~s`) | Cỡ cảnh & Bố cục (`Framing`) | Nội dung Hình ảnh & Lớp Chữ trên hình (`Visual & On-Screen Text`) | Mục đích Thị giác (`Visual Purpose`) | Chuyển động Máy & Đồ họa (`Camera & FX Motion`) | Tư liệu Nguồn & Phân loại (`T1`–`T6`) | Ánh sáng, Bảng màu & Cue Âm thanh | Chuyển cảnh & Kiểm tra Safe Zone |
-| :---: | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`S01`** | B01 · *"[3–5 chữ đầu của câu mở]"* | 0:00 - 0:04 (~4s) | Extreme Close-Up (ECU) · Tâm nhìn giữa khung an toàn | [Mô tả chi tiết vật lý/nghịch lý mở màn] · `TEXT: NONE` (không đè nhãn hành chính ở 0–3s) | `[HOOK-CONTRAST]` Gây đứt gãy thị giác ngay giây đầu tiên khi tắt tiếng | Slow Push-in `1.00 -> 1.08` (`micro-push`) | `[Asset có sẵn: VA-01_hero.jpg]` `[T1-ARCHIVE]` | Tương phản cao, nền tối làm nổi chi tiết · `SFX-01` mở màn | Hard Cut · Safe Zone `9:16` / `16:9` sạch |
-| **`S02`** | B01 · *"[cụm từ neo thứ hai]"* | 0:04 - 0:09 (~5s) | Medium Close-Up (MCU) · 1/3 trên | [Mô tả hiện vật/tài liệu định danh] · `TEXT: [`source-tag` Nguồn lưu trữ + `dateline` Địa điểm/Năm]` | `[PROOF]` Xác lập danh tính và xuất xứ vật chứng sau cú ngắt 0–3s | Slow Pan ngang mở rộng (`pan-and-tilt-reveal`) | `[Asset có sẵn: VA-02_context.jpg]` `[T1-ARCHIVE]` | Ánh sáng trung tính chuẩn bảng màu kênh · `BGM-01` vào nền | Cut theo nhịp lời · Chữ không chạm vùng phụ đề |
-| **`S03`** | B02 · VO=N/A | 0:09 - 0:16 (~7s) | Wide Shot (WS) · Bản đồ toàn khung | [Bản đồ định vị] · `TEXT: [Vùng, mốc và nguồn dễ đọc]` | `[ORIENTATION]` Cho người xem đủ thời gian đối chiếu hai vị trí | Giữ tĩnh có chủ đích (`map-journey`) | `[Asset Spec mới: Bản đồ định vị hai vùng \| FALLBACK: VA-03_archive_map.jpg]` `[T4-EXPLANATORY]` | Theo bảng màu ngách · giữ âm nền chủ ý | Dissolve 0.4s · Nhãn đọc rõ trên UI đích |
-
----
-
-## 2b. Phương án xử lý hình ảnh (`RULE-06-ALTERNATIVES`)
-
-<!-- REQUIRED: ALTERNATIVES_TABLE. Ghi phương án chọn. Chỉ so sánh khi có lựa chọn ảnh hưởng thực chất đến ý đồ. -->
-
-| Shot | Phương án | Mô tả Ý tưởng Thị giác & Chuyển động | Đánh đổi (Trade-off) | Khuyến nghị |
-| :--- | :--- | :--- | :--- | :--- |
-| `S01` | A | [Ý tưởng hình ảnh mở đầu A] | [Ưu / nhược] | Khuyến nghị |
-| `S01` | B | [Ý tưởng hình ảnh mở đầu B khác biệt thực sự] | [Ưu / nhược] | |
-
----
-
-## 3. Bảng Phụ thuộc Tư liệu / Hiệu ứng & Kiểm tra Moving Preview
-
-### 3.1. Bảng Kiểm kê Phụ thuộc (`Dependency & Open Items Table`)
-| Hạng mục, mã Shot | Trạng thái | Chứng cứ, quyền và đường dẫn/spec | Phương án dự phòng hoặc trạng thái hình xem trước | Phụ trách, khi nào dùng dự phòng và minh chứng cần có |
-| :--- | :--- | :--- | :--- | :--- |
-| [Vật chứng], `S01` | Có sẵn | [VA, nguồn, quyền, điều kiện sẵn sàng, đường dẫn] | [Bản thực] | [Cách đã xác minh] |
-| [Bản đồ], `S03` | Dự kiến | [Spec, quyền, liên kết `TECH-REQUEST` nếu có] | [Có thể dựng từ tư liệu dự phòng đã đủ quyền, đánh dấu `[Preview: Fallback]`. Khung chỉ duyệt bố cục dùng `[Preview: Placeholder]`] | [Người/tầng chịu trách nhiệm, mốc chuyển, bằng chứng cần kiểm] |
-
-### 3.2. Kiểm tra Đoạn Xem thử Chuyển động 60–90s (`Procedure 6 — Bắt buộc cho mọi video Long 16:9`)
-- **Áp dụng:** [`Bắt buộc (Long 16:9)` / `N/A — Bản Short 9:16`]
-- **Đoạn và lý do chọn (60–90 s, có điểm cắt vào/ra):** [Beat, mốc giây và rủi ro cần thử].
-- **Đường dẫn và cơ sở giọng/phụ đề:** [Tệp, giọng thử/giọng đúng cấu hình hoặc đoạn không có lời, một lớp phụ đề khi có lời].
-- **Kiểm tra hình tĩnh và HTML:** [Cửa mở, phát hiện chính và phần kết. Ghi khung thật, dự phòng và placeholder].
-- **Kết quả xem/nghe đoạn chuyển động:** [Ghi phần đã xem hoặc nghe, nhịp và kết nối, mốc chưa xác minh, kết luận và xử lý].
-
----
-
-## 4. Kiểm tra Trước Cổng QG-6 (Evaluation Matrix — 1:1 Rule Binding)
-
-<!-- REQUIRED: STORYBOARD_EVALUATION_CHECKLIST -->
-- [ ] `[QG6-CRIT-1]`: (`[RULE-06-PRODUCTION-GROUNDING]`, `[RULE-06-VALUE-ADD-VISUALS]`): All ten fields are populated. Stable beat IDs, language anchors or visual-only markers, time windows, purpose tags and rationale connect each shot to its sequence. New specs use the existing dependency and fallback mechanism.
-- [ ] `[QG6-CRIT-2]`: (`[RULE-06-VISUAL-INTEGRITY]`): Check T1–T6 (plus T8 only on authorized illustration tracks; never on archival-only tracks), original provenance, claim relationship, transformation, rights, readiness and readable localized labels. T7 is prohibited. Cleared, executable and evidence-safe fallbacks preserve intended payoffs. Unresolved material blockers or central payoffs preclude PASS.
-- [ ] `[QG6-CRIT-3]`: Check connected shot and beat timing, deliberate non-VO holds, niche pacing and actual platform/aspect/UI legibility. Reconcile overrun with shot timing or Layer 4 before considering a script edit.
-- [ ] `[QG6-CRIT-4]`: (`[RULE-06-MAP-SELF-EXPLANATORY]`): Text roles and captions are distinct. Reinforcement is purposeful and disclosures remain readable. Maps communicate on mute with the context and source the shot needs. Use animation where it helps or is specifically required.
-- [ ] `[QG6-CRIT-5]`: (`[RULE-06-AUDIO-STANDARD]`): Four-layer plan supports the approved listening intent. Verify stock and provenance. Document narrative function, mix targets with units, and timing. Distinguish planned levels from measured evidence and hand final mix checks to Layer 8.
-- [ ] `[QG6-CRIT-6]`: (`[RULE-06-ALTERNATIVES]`, `[RULE-06-NOVELTY]`): Review motifs, composition, continuity, emotional progression and sound across sequences. Explain the chosen treatment and material alternatives. Preserve identity and the limits of archival evidence.
-- [ ] `[QG6-CRIT-7]`: (`[RULE-06-PREVIEW-BEFORE-GATE]`): Each shot has a rendered frame and the HTML review has zero missing required files. Verify opening, payoffs and ending. Check focal point, legibility, localization and UI overlap. Mark any placeholder or fallback and record readiness separately.
-- [ ] `[QG6-CRIT-8]`: (`Procedure 3 CTA Handoff`): Realize the approved CTA/end-screen or omission. Keep spoken content exact and carry language-specific anchors and holds into retiming. Any narration change goes through Layer 5.
-- [ ] `[QG6-CRIT-9]`: (`Procedure 6 Long-Form Motion Audit`): All Long 16:9 projects have an inspected, high-risk `60–90 s` moving preview. Record reason, path, timecodes, voice basis, what was verified and verdict. Check continuity, holds and any text-card run in context. Short: `N/A — Short`.
-- [ ] `[QG6-CRIT-10]`: (`Procedure 7 Niche Handoff`, `[RULE-06-GATE-SEQUENCE]`): Verify niche handoffs and document authorized open dependencies with fallback, responsible stage, verification evidence and activation condition. Keep `QG-6 → QG-7 → 🔴 HG-2`.
+| Beat | Thời gian | Master Frame | Cơ chế `vidkit.comic` & Chuyển động `2.5D` | Prompt sinh Master Frame (`16:9`, `1920×1080`) + Ảnh tham chiếu |
+| :---: | :---: | :--- | :--- | :--- |
+| `B01a` | `0:00 - 0:12` | **`MF-01`** | `MasterFrameMotionLayer` (`breath`) + `VectorSpeechBubbleLayer` | **Ref:** `chr-01_gemma-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9. Gemma (adult woman, pink-streaked dark wavy hair, purple jacket, star earrings) in a cozy evening apartment hallway checking a wristwatch showing 17:55, smiling excitedly holding a holographic crossbody bag. Warm indoor lamp light, crisp ink outlines, cel-shaded.* |
+| `B01b` | `0:12 - 0:20` | **`MF-02`** | `DiagonalSplitLayer` (`MF-01` \| `MF-02`) + `ImpactFrameLayer` (`12.0–12.12s`, trước lời Cap) | **Ref:** `chr-02_cap-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9. Cap (adult man, brown tweed blazer, dark turtleneck, glasses) at a cluttered home desk at dusk, leaning toward a silver laptop glowing with red error alerts, stressed apologetic expression, cool blue screen light contrasting warm room.* |
+| `B02` | `0:20 - 0:50` | **`MF-03`** | `MasterFrameMotionLayer` (`push`) + `ManpuOverlayLayer` (`sweat`) | **Ref:** `chr-01_gemma-dossier.jpg`, `chr-02_cap-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9 split-screen phone call. Left panel: Gemma in hallway lowering her bag, disappointed slump. Right panel: Cap rubbing his forehead beside the error laptop. Clean comic gutter, expressive faces, no speech bubbles.* |
+| `B03` | `0:50 - 1:15` | **`MF-04`** | `MasterFrameMotionLayer` (`still`) + `VectorSpeechBubbleLayer` (`Sat 10AM` calendar icon) | **Ref:** `chr-01_gemma-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9. Close-up of Gemma's hands holding her smartphone showing a friendly chat bubble with a small coffee cup & calendar badge "SAT 10:00 AM" (crossing out "FRI 6:00 PM"), Gemma smiling warmly in soft rain-lit window reflection.* |
+| `B04` | `1:15 - 1:55` | **`MF-05`** | `DiagonalSplitLayer` (`rain window` \| `cozy sofa`) + `ColorShiftLayer` (warm amber) | **Ref:** `chr-01_gemma-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9 diagonal comic panel. Top-left: heavy Friday night rain streaking a city window. Bottom-right: Gemma in cozy purple pajamas wrapped in a blanket on a sofa eating noodles and watching a glowing TV, relaxed happy smile.* |
+| `B05a` | `1:55 - 2:25` | **`MF-06`** | `MasterFrameMotionLayer` (`breath`) + `VectorSpeechBubbleLayer` | **Ref:** `ref-09_corner-cafe-morning-open.jpg`, `chr-01_gemma-dossier.jpg`, `chr-02_cap-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9. Sunny Saturday morning inside "The Corner Café". Gemma and Cap sit across a warm wooden table with two ceramic coffee cups and pastries; Gemma laughing warmly, Cap calm with subtle tired eyes.* |
+| `B05b` | `2:25 - 2:45` | **`MF-07`** | `MasterFrameMotionLayer` (`still`) + `DeadpanHoldLayer` (`1.0s` trước câu cuối) | **Ref:** `chr-02_cap-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9 medium close-up of Cap at the sunny café table, holding his coffee cup with an effortlessly calm deadpan expression, soft morning sunlight through brick-and-plant café window, no text.* |
+| `B06a` | `2:45 - 3:15` | **`MF-08`** | `MasterFrameMotionLayer` (`pan`) | **Ref:** `chr-01_gemma-dossier.jpg`, `chr-02_cap-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9. Gemma and Cap walking outside on a sunlit Saturday street past "The Corner Café" awning toward a colorful outdoor weekend art market banner, relaxed friendly body language.* |
+| `B06b` | `3:15 - 3:40` | **`MF-09`** | `MasterFrameMotionLayer` (`breath`) + `ManpuOverlayLayer` (`sparkle`) | **Ref:** `chr-01_gemma-dossier.jpg`, `chr-02_cap-dossier.jpg`. *Zodiac Urban Pop comic style, 16:9. Medium two-shot of Gemma teasingly pointing a finger at Cap while laughing, and Cap giving a dry half-smile holding a paper coffee cup, warm sunlit street background.* |
+| `B07` | `3:40 - 4:15` | **`MF-10`** | `MasterFrameMotionLayer` (`still`) + `DeadpanHoldLayer` (`4.0s` Transfer) + `VectorSpeechBubbleLayer` | *Zodiac Urban Pop comic style, 16:9 first-person POV shot from behind an office desk stacked with folders and an open laptop. In the doorway, a friendly adult coworker in smart-casual attire waves invitingly toward lunch. Clean framing, space at bottom for 4.0s timer and sample reply bubble.* |

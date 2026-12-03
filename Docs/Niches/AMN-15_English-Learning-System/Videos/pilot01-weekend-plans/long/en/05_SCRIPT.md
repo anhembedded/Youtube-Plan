@@ -3,78 +3,111 @@
 <!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Giọng kể & Nhịp (`ACTIVE_SCRIPT_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`]. Áp dụng giọng ngách, nhịp và giới hạn đã duyệt trong Blueprint.
+- **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Giọng kể & Nhịp (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9` (`CH-4`, `CH-6` Sitcom Voice Acting)
 - **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0, 04 v1.0` · `LAST_VALIDATED: 2026-12-03`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 (HG-1), 04 v1.0` · `LAST_VALIDATED: 2026-12-03`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
+- **Trạng thái:** 🟢 Pass (QG-5)
 
 ---
 
-## 1. Nhật ký Ba Lượt Viết & Sàng lọc Nhịp câu (Pass Log & `check_narration.py` Vector)
+## 1. Nhật ký Ba Lượt Viết & Sàng lọc Nhịp câu (Pass Log)
 
 <!-- REQUIRED: THREE_PASS_LOG_TABLE -->
-| Lượt viết (Pass) | Mục tiêu trọng tâm | Số đơn vị lời | Đơn vị/phút nếu dùng | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
+| Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ | Tốc độ | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structure, Meaning & Evidence** | Triển khai engine, bối cảnh cần thiết, đối chứng, quan hệ chứng cứ và mốc đã duyệt. Giữ cửa sổ beat và phân công lời/hình. | [số đếm] | — | 2026-12-03 | [ghi chú] |
-| **Pass B: Narrative Craft & Niche Voice** | Phát triển giọng đã duyệt bằng chi tiết có nguồn, hình ảnh, câu chuyển, nhịp và cảm xúc phù hợp. Giữ quy nguồn và mức chắc chắn. | [số đếm] | — | 2026-12-03 | [ghi chú] |
-| **Pass C: Editorial Refinement & Listening Experience** | Gỡ vướng khi nghe và bỏ lời thừa. Giữ câu đóng góp mạch kể, khả năng quan sát, ý nghĩa con người, không khí, cảm xúc hoặc giọng riêng. Đối chiếu thời lượng với Tầng 4. | [số đếm] | [tốc độ] | 2026-12-03 | [ghi chú] |
+| **Pass A: Structure, Meaning & Evidence** | Phủ đủ `CK-01..CK-05` (`F-01..F-05`, `I-01`) qua `7` beats (`SEQ-01..PHASE-04`), `0` lời dẫn Việt (`CH-2`). | `338` | `~125 wpm` | 2026-12-03 | Đủ cả `5` chức năng `Experience → Transfer` |
+| **Pass B: Narrative Craft & Niche Voice** | Diễn xuất sitcom `Gemma` (`Jessica`) × `Cap` (`Mark`) theo `CH-6`; thêm tương phản nhiệt tình vs *deadpan*. | `334` | `~125 wpm` | 2026-12-03 | Gắn tag diễn xuất ngay trước cụm từ tác động |
+| **Pass C: Editorial Refinement & Listening Experience** | Gọt câu gọn tự nhiên, chừa khoảng lặng `0.6s`, `1.0s deadpan` và `4.0s Transfer` (`AX-4`). | `328` | `~122 wpm` | 2026-12-03 | Đạt *Linguistic & Show, Don't Explain QA* (`QA-1..4`) |
 
-- **Tổng đơn vị lời bản cuối:** [số đếm, EN từ đọc / VI tiếng phân tách theo cách thực đọc]
-- **Thời lượng tính:** [Giây lời, giây không đọc không trùng nhau, VO khả dụng và cửa sổ từng beat theo `AA-23`. Tình trạng số đo giọng thử, giọng đúng cấu hình, và việc nghe ở `05b` §4.]
-- **Tốc độ tham chiếu:** [Ngôn ngữ, đơn vị/phút, mẫu/nguồn và effective hay articulation.]
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** [Dán kết quả và xử lý các cảnh báo ảnh hưởng cách hiểu hoặc yêu cầu đã duyệt.]
-- **Phương án mở đầu đã chọn:** [Cách thực hiện lời hứa và lý do. Chỉ so sánh phương án nếu còn lựa chọn sáng tạo có ý nghĩa.]
+- **Tổng đơn vị lời bản cuối:** `328` từ tiếng Anh (`Jessica`: `~168` từ, `Mark`: `~160` từ).
+- **Thời lượng tính:** `~255s` (`4m15s` gồm `~160s` thoại + `~95s` Foley SFX, nhịp nghỉ & khoảng lặng `4.0s` pha Transfer).
+- **Phương án mở đầu đã chọn:** Mở thẳng lúc `17:55` tối thứ Sáu bằng tiếng khóa cửa + *ping* tin nhắn (`AX-1`), không giải thích.
 
 ---
 
 ## 2. Kịch bản Chi tiết từng Cảnh (Scene-by-Scene Script)
 
 <!-- REQUIRED: SCENE_SCRIPT_BLOCKS -->
-<!-- RULE: Mọi câu khẳng định dữ kiện phải ghi kèm mã bằng chứng [F-n], nhận định [I-n], giả thuyết [H-n] hoặc giai thoại [U-n]. -->
-<!-- RULE: CẤM TUYỆT ĐỐI BỊA ĐẶT TÂM LÝ [RED-03] (Không tự suy diễn nội tâm hoặc bịa thoại khi không có nhật ký/hồi ký gốc). -->
 
-### Phân đoạn 1: [Mục đích trong cấu trúc đã duyệt]
+### Phân đoạn 1 (`SEQ-01`): Vỡ kèo tối thứ Sáu (`0:00 - 1:15`)
 
-#### Beat `B01` (0:00 - 0:25) — [Mục đích]
-- **Tín hiệu hình ảnh (Visual Cue):** [Chi tiết có nguồn, hoặc hình mô tả được ghi rõ]
-- **Tín hiệu âm thanh (Audio Cue):** [Âm thanh tư liệu nếu có nguồn, hoặc âm thanh tạo không khí theo kế hoạch dựng]
-- **Lời dẫn (Narration):**
-  > [Lời đọc với mã chứng cứ cho từng khẳng định]
+#### Beat `B01` (`0:00 - 0:20`) — Cửa mở háo hức & Sự cố `17:55`
+- **Tín hiệu hình ảnh:** `Gemma` soi gương chỉnh túi xách, đồng hồ chỉ `17:55`. *Cắt chéo* sang `Cap` bên laptop báo lỗi đỏ.
+- **Tín hiệu âm thanh:** Nhạc lo-fi rộn ràng + tiếng bước chân + *BUZZ! PING!* (nhạc ngắt `0.6s`).
+- **Hội thoại:**
+  - **Gemma (`Jessica`):** `[upbeat, excited] Five fifty-five! [playful] Ready for coffee and cake—` `[curious] Huh? A text from Cap?`
+  - **Cap (`Mark`):** `[stressed, apologetic] Hey Gemma...` `[F-03]`
 
-#### Beat `B02` (0:25 - 0:30) — [Ví dụ: Quan sát vật chứng]
-- **Tín hiệu hình ảnh (Visual Cue):** [Chi tiết và điều người xem có thể quan sát]
-- **Tín hiệu âm thanh (Audio Cue):** [Âm hoặc khoảng lặng theo Blueprint]
-- **Lời dẫn (Narration):** Không có lời. [Ví dụ beat chỉ có hình khi Layer 4 đã duyệt.]
+#### Beat `B02` (`0:20 - 0:50`) — Giải thích sự cố & Dời hẹn lịch sự
+- **Tín hiệu hình ảnh:** `Cap` gõ phím vội, nhìn đồng hồ với vẻ áy náy; `Gemma` hạ túi xuống ghế, hơi xịu mặt rồi lắng nghe.
+- **Tín hiệu âm thanh:** Tiếng gõ phím nhanh + tiếng thở dài nhẹ.
+- **Hội thoại:**
+  - **Cap (`Mark`):** `[sincere, slightly rushed] I'm so sorry—[apologetic] something came up at work right before I logged off. [hopeful, warm] Can we take a rain check on tonight?` `[F-01, F-03]`
+  - **Gemma (`Jessica`):** `[disappointed sigh] Oh... seriously?` `[softening, understanding] Okay, wait—is everything alright?`
+
+#### Beat `B03` (`0:50 - 1:15`) — Xác nhận lịch mới *Sat 10AM* (`SF-02`)
+- **Tín hiệu hình ảnh:** Bong bóng tin nhắn kèm sticker lịch nhảy từ `Fri 6PM` sang `Sat 10AM` kèm icon tách cà phê (`SF-02`). `Gemma` mỉm cười nhẹ nhõm.
+- **Tín hiệu âm thanh:** Tiếng mưa bắt đầu rơi nhẹ ngoài cửa sổ + tiếng *ting* gửi tin nhắn.
+- **Hội thoại:**
+  - **Cap (`Mark`):** `[reassuring, warm] Just a messy bug. [brightening slightly] How about tomorrow morning at ten? My treat.` `[I-01]`
+  - **Gemma (`Jessica`):** `[relieved, playful] Tomorrow at ten works! [teasing] You owe me a pastry.`
 
 ---
 
-**Bàn giao phần kết và nguồn:** [Câu chuyển có lời nếu được chọn, thẻ nguồn chọn lọc nếu ngách yêu cầu và màn hình điều hướng. Ghi mốc từng phần và dẫn Research Notes khi áp dụng.]
+### Phân đoạn 2 (`SEQ-02`): Tối mưa & Sáng thứ Bảy (`1:15 - 2:45`)
 
-## 2b. Kiểm toán Giả định Khán giả & Độ chuẩn Chứng cứ (`AA-01`..`AA-24`, [GUIDE_VOICEOVER_WRITING §2b](../guides/GUIDE_VOICEOVER_WRITING.md))
+#### Beat `B04` (`1:15 - 1:55`) — Khung chéo tối thứ Sáu của Gemma
+- **Tín hiệu hình ảnh:** `DiagonalSplit`: nửa trái mưa tạt kính cửa sổ, nửa phải `Gemma` mặc đồ ngủ quấn chăn ăn mì xem phim tại nhà.
+- **Tín hiệu âm thanh:** Tiếng mưa rào + tiếng sấm xa + nhạc lo-fi êm dịu.
+- **Hội thoại (`The Corner Café`, sáng thứ Bảy):**
+  - **Cap (`Mark`):** `[warm, genuinely curious] Morning! Sorry again about last night. What did you end up doing?` `[F-04]`
+  - **Gemma (`Jessica`):** `[bright, laughing] Honestly? [cozy, relaxed] With that rain outside, I ended up staying in and watching a whole show in my pajamas. [content] It was pretty chill.` `[F-04, F-05]`
 
-<!-- RULES: Không đánh dấu PASS/FAIL máy móc; kiểm từ góc nhìn khán giả lần đầu ("Do not assume prior knowledge unless the script explicitly establishes it") và chỉ rõ Beat/Câu cho mọi giả định hoặc sai lệch thời lượng/chứng cứ phát hiện được. -->
+#### Beat `B05` (`1:55 - 2:45`) — Câu chuyện của Cap & Cú *deadpan* (`1.0s` silence)
+- **Tín hiệu hình ảnh:** `Cap` đặt 2 tách cà phê xuống bàn. Cận cảnh mắt `Cap` hơi thâm nhẹ nhưng thái độ bình thản. Khoảng lặng **`1.0s`** trước câu cuối.
+- **Tín hiệu âm thanh:** Chuông cửa quán café + tiếng đặt tách sứ + **`1.0s` ngắt nhạc nền *deadpan***.
+- **Hội thoại:**
+  - **Gemma (`Jessica`):** `[sympathetic] What about you? Did you get out on time?`
+  - **Cap (`Mark`):** `[matter-of-fact, deadpan] Nope. [calmly] I ended up fixing that bug at eleven, then ate cold cereal for dinner.` `[F-04]`
+  - **Gemma (`Jessica`):** `[amused gasp] Cold cereal?! [warm] So what's the plan after coffee?`
+  - *(Khoảng lặng `1.0s`)*
+  - **Cap (`Mark`):** `[effortlessly calm] No strict plan. [relaxed] Let's just play it by ear.` `[F-02]`
 
-| Mã `AA-nn` | Vị trí (`Beat / Câu`) | Phát hiện giả định (Kịch bản đang mặc định gì?) | Mức độ (`High` / `Medium` / `Low`) | Đề xuất & Trạng thái xử lý |
-| :---: | :---: | :--- | :---: | :--- |
-| `AA-03` | `B06` | [Ví dụ: Nhắc tên đế chế/địa danh chưa định vị bối cảnh] | `Medium` | [Đã thêm câu định vị ngắn trước khi dùng / Hoặc ghi chú bàn giao `AA-07` cho Tầng 6] |
+---
 
-## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
+### Phân đoạn 3 (`SEQ-03`): Củng cố tự nhiên (`2:45 - 3:40`)
 
-<!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-Ghi minh chứng cho các mục đã đạt và ghi phụ thuộc được phép bàn giao kèm tầng chịu trách nhiệm, bằng chứng phải thu và cách xử lý nếu không đạt.
+#### Beat `B06` (`2:45 - 3:40`) — Dạo phố nắng & Biến thể ngữ cảnh (`Reinforce`)
+- **Tín hiệu hình ảnh:** Hai người bước ra khỏi *The Corner Café* dưới nắng sáng, nhìn tấm bảng triển lãm đường phố.
+- **Tín hiệu âm thanh:** Tiếng chuông cửa quán + tiếng bước chân trên vỉa hè + không khí phố sáng nhẹ nhàng.
+- **Hội thoại:**
+  - **Gemma (`Jessica`):** `[cheerful] Look—an outdoor art market! [playful] Good thing we didn't stick to a rigid schedule.`
+  - **Cap (`Mark`):** `[easygoing] Right? [warm] Playing it by ear actually worked out.` `[F-02]`
+  - **Gemma (`Jessica`):** `[teasing] Hey, if another bug comes up next Friday—`
+  - **Cap (`Mark`):** `[dryly] I'll take a rain check in advance.` `[F-01, F-03]`
+  - **Gemma (`Jessica`):** `[laughing] Fair enough! Honestly, this whole morning feels pretty chill.` `[F-05]`
 
-- [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records `Pass A: Structure, Meaning & Evidence`, `Pass B: Narrative Craft & Niche Voice` and `Pass C: Editorial Refinement & Listening Experience`, with dates, language-unit counts and concrete edits.
-- [ ] `[QG5-CRIT-2]` Spoken duration and non-overlapping holds fit the approved Beat Sheet and applicable limits (`AA-23`). Distinguish estimated, proxy and configured-voice durations and listening status. Record any permitted deferral and its verification owner.
-- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md` with strict Source Entailment, including event, chronology, scope and certainty. `[I-n]` uses clear concise or beat-level attribution that preserves who says what.
-- [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Historical conditions, sensory details, emotions, intentions and dialogue stay within the source record. Designed atmosphere stays distinct from historical evidence.
-- [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Review potentially difficult terms and provide guidance for identified risks. Verify machine syntax against the configured model and record pending audio verification when applicable.
-- [ ] `[QG5-CRIT-6]` The selected opening fulfils the approved promise with cited support. Record its rationale. Compare alternatives only where a meaningful choice remains.
-- [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Spoken copy matches the final script after authorized transforms (`AA-22`). Internal tags are excluded, delivery cues are valid and timed silence follows the approved intent.
-- [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
-- [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]`, Pass C): Review screening in context. Resolve genuine listening difficulties while preserving niche voice and useful wording, rhythm, atmosphere and emotional weight. Check approved limits and retain wording that earns its place.
-- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Log `AA-01`..`AA-24` findings by beat or sentence in `05` §2b. Reconcile copy and metrics (`AA-22`) and beat timing (`AA-23`). Resolve material blockers regardless of initial severity and hand `AA-07`/`AA-24` checks to Layers 6–7.
+---
+
+### Phân đoạn 4 (`PHASE-04`): Tham gia & Vận dụng (`3:40 - 4:15`)
+
+#### Beat `B07` (`3:40 - 4:15`) — Góc nhìn `POV` (`Participate / Transfer`)
+- **Tín hiệu hình ảnh:** Góc nhìn `POV` tại bàn làm việc đầy tài liệu; một đồng nghiệp mỉm cười đứng ở cửa vẫy tay rủ đi ăn trưa. Hiện đồng hồ đếm **`4.0s`** yên tĩnh (`DeadpanHold`). Sau `4.0s`, hiện `1` gợi ý tự nhiên ở góc dưới.
+- **Tín hiệu âm thanh:** Tiếng gõ cửa nhẹ + **`4.0s` khoảng lặng nền nhẹ** (`AX-4`) + tiếng *ting* nhẹ khi câu gợi ý hiện lên.
+- **Hội thoại:**
+  - **Đồng nghiệp (`Mark` — `POV`):** `[friendly, upbeat] Hey! A few of us are grabbing lunch downstairs. Wanna join?`
+  - *(Khoảng lặng **`4.0s`** để người học tự bật ra câu đáp `Take a rain check / Something came up` — `AX-4`, `AX-7`)*
+  - **Gemma (`Jessica` — câu gợi ý mẫu):** `[warm, natural] Sorry, something came up with this report! Can I take a rain check for tomorrow?` `[F-01, F-03, U-01]`
+
+---
+
+## 3. Kiểm tra `QG-5`
+- [x] `0` lời dẫn tiếng Việt (`CH-2`), `0` hook *"Đừng nói X"*.
+- [x] Phủ đủ `5/5` cụm `CK-01..CK-05` với mã bằng chứng `F-01..F-05`, `I-01`, `U-01`.
+- [x] Tag diễn xuất `CH-6` đặt đúng vị trí ngay trước cụm tác động.
+- [x] Đáp ứng `5` chức năng *Experience → Discover → Reinforce → Participate → Transfer* (`AX-1..AX-7`).

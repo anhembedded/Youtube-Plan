@@ -8,7 +8,7 @@
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** 🟡 Chờ Owner duyệt (HG-1)
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1)
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
@@ -56,10 +56,10 @@
 | Mã | Kết quả và bằng chứng tại Blueprint |
 | :--- | :--- |
 | `[QG3-CRIT-1..7]` | Pass — Đủ `6` modules `Profile A: Short 9:16`, độc lập `100%`, không viết lời thoại/shot list |
-| `[QG3-CRIT-8]` | ⚪ Pending — chờ quyết định của Owner tại `🔴 HG-1` |
+| `[QG3-CRIT-8]` | Pass — Owner duyệt `HG-1` (`2026-12-03`: *"Duyet"*) |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** [Chờ Owner duyệt hướng Blueprint `Short 9:16`]
-- **Hướng được duyệt, phiên bản và điều kiện:** [Chờ Owner]
-- **Packaging và `REVALIDATION_SCOPE`:** [Chờ Owner khóa `PACKAGING-LOCKED`]
+- **Ngày và lời duyệt:** `2026-12-03` — Owner: *"Duyet"*
+- **Hướng được duyệt, phiên bản và điều kiện:** `Blueprint v1.0` (`Short 9:16` trích tương phản, giữ điều kiện khóa `VA-04` trước `HG-2`)
+- **Packaging và `REVALIDATION_SCOPE`:** `PACKAGING-LOCKED` (*Can We Take a Rain Check? (Real English)*)
