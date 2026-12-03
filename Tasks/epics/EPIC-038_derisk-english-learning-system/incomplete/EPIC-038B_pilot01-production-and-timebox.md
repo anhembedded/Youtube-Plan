@@ -76,8 +76,9 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã khởi tạo `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/` (*When Weekend Plans Fall Through*, `CK-01..CK-05`), hoàn tất `QG-1..QG-6` (`HG-1` duyệt bởi Owner, `PACKAGING-LOCKED`, `10` prompt *Master Frame*, `3` block ElevenLabs `CH-6`, bảng Foley `SFX-01..07` + `BGM-01`), và đồng bộ lên `main`.
+- **Last verified result (`2026-12-03`):** Đã chạy phản biện độc lập `QG-7` (*Idea Stage*) cho gói `v1.0` (`long/` và `short/` đều `🟡 REVISE`, lỗi `Major`: thiếu file Foley SFX `CC0` `VA-04`, `short/05b` lệch thoại so với `long/05`, `short/06` lệch `MF-02/MF-04`). Ngay sau đó, Owner gửi bản sửa **`long/04_STORY_ARCHITECTURE.md v1.1`** (Phương án B `~220s`, `8` beats `B01..B08`, triển lãm đóng cửa → chợ nghệ thuật → callback `CK-05`, `7s` Transfer) và đã được đưa vào repo cùng bản ghi quay lui trong `TRACKING.md`.
 - **Unchecked criteria:**
-  - AC 2–3: chưa chạy `QG-7` (`07_REVIEW_REPORT.md`), chưa tải file Foley SFX `CC0` (`VA-04`) và chưa có audio/Master Frames thật từ Owner để dựng `.mkv`, `Publish-Pack.md`, `Results.md`.
-- **Blocker:** Chờ Owner gen `3` block thoại ElevenLabs (`05b`), gen `10` Master Frames (`06`), và khóa tệp Foley SFX `CC0` (`06b` / `VA-04`) trước `HG-2`.
-- **Next action:** Chạy phản biện độc lập 5 vai (`review-preproduction`, `QG-7`) cho `long/` và `short/`, rồi thu gom asset để qua `HG-2` và dựng `.mkv` bằng `vidkit.comic`.
+  - `long/en`: chờ tái kiểm upstream & Owner chốt `long/04 v1.1` (`QG-4` / rà `HG-1` cho bối cảnh mới), rồi viết lại `long/05`, `long/06` và chạy lại `QG-7`.
+  - `short/en`: sửa `ERR-S01..S03` trong `short/07_REVIEW_REPORT.md` và khóa tệp Foley SFX `CC0` (`VA-04`).
+- **Blocker:** Chờ Owner duyệt `long/04_STORY_ARCHITECTURE.md v1.1` (xác nhận mở rộng bối cảnh triển lãm/chợ nghệ thuật + `Selective Reinforcement` ở `B06` + `7s` Transfer), sau đó mới viết lại `long/05–06` và gen asset.
+- **Next action:** Chờ Owner chốt `long/04 v1.1` (hoặc giao viết lại `long/05` & `long/06` theo `v1.1` ngay nếu đồng ý các điểm bàn giao §4.2), đồng thời sửa `short/` và chốt nguồn `VA-04` (`CC0`).
