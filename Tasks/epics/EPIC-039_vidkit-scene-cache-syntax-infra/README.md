@@ -5,7 +5,7 @@
 - **North star:** [D-196](../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) (năm nguyên tắc AI-first, module `intent`) và [D-200](../../../Docs/Decisions/D-200_vidkit-epic-036-design-recheck.md) (số đo chi phí); bản thiết kế của epic là D-205, do EPIC-039A viết.
 - **Phases:** Charter: bỏ, owner duyệt phạm vi trong chat (SRC-547) và nói không cần đề xuất · Discover: bỏ, dữ kiện là mã hiện có (soát 2026-12-03 ở §2) · De-risk: sẽ viết ở EPIC-039C (`Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md`), đo lớp nền thay thế trước khi thêm gói
 - **Tracking:** [TRACKING.md](TRACKING.md)
-- **Decisions:** [D-205](../../../Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md) (Proposed; EPIC-039A viết xong, chờ EPIC-039B rà và Q-051 đến Q-054).
+- **Decisions:** [D-205](../../../Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md) (Proposed; EPIC-039A viết xong, owner đã trả lời Q-051 đến Q-054, chờ EPIC-039B qua rà lại).
 - **Dependencies:** [EPIC-036](../EPIC-036_vidkit-compositing-and-motion/README.md) (đã đóng 2026-12-02, D-201).
 
 ---
