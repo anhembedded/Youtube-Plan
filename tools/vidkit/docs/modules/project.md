@@ -174,3 +174,9 @@ sequenceDiagram
 ### Mốc lời không tìm thấy (VK-151)
 
 Lỗi ở `span` nêu tệp gốc và JSON Pointer tới đầu mốc khi xác định được; cảnh sinh từ `shots`, template, selector ngôn ngữ hay mặc định FX dùng vị trí cảnh làm dự phòng. Các lệnh JSON truyền pointer này trong `error`.
+
+### Đơn vị camera (VK-150)
+
+`CameraSpec.units` mặc định `px` cho cảnh cũ; `ratio` đổi `x`, `y`, `w` từ tỉ lệ kích thước ảnh sau crop sang pixel trước khi lập crop camera. Tọa độ phải hữu hạn; bề rộng dương và tối đa bốn lần bề rộng ảnh, kể cả sau `through`. Test so khung trên dự án mẫu với pixel và tỉ lệ. Công cụ chuyển và lint vẫn chưa xong.
+
+Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.picture.move` với ratio được từ chối cho đến khi kiểm soát được độ vượt biên khi nội suy và chuyển đơn vị.

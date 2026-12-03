@@ -133,11 +133,11 @@ class ReverseSceneMigrator(SceneMigrator):
             return ""
         if "picture" in shot:
             return f"/layers/{i}: a second base picture (parallax stack)"
-        if set(cam) - {"picture", "keys", "ease", "through"} or not isinstance(keys, list) or not keys or not all(isinstance(k, dict) and {"t", "x", "y", "w"} <= set(k) for k in keys):
+        if set(cam) - {"picture", "keys", "ease", "through", "units"} or not isinstance(keys, list) or not keys or not all(isinstance(k, dict) and {"t", "x", "y", "w"} <= set(k) for k in keys):
             return f"/cameras/{layer.get('camera')}: unsupported camera keys"
         simple = len(keys) == 2 and keys[0].get("t") == 0 and keys[1].get("t") == "end" and keys[0].get("x") == keys[1].get("x") and keys[0].get("y") == keys[1].get("y") and set(cam) == {"picture", "keys"}
         shot["picture"] = ({"id": pid, "frame": [keys[0]["x"], keys[0]["y"], keys[0]["w"], keys[1]["w"]]} if simple
-                           else {"id": pid, **{k: copy.deepcopy(cam[k]) for k in ("keys", "ease", "through") if k in cam}})
+                           else {"id": pid, **{k: copy.deepcopy(cam[k]) for k in ("keys", "ease", "through", "units") if k in cam}})
         return ""
 
     @staticmethod

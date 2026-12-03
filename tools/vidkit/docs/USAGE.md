@@ -228,3 +228,7 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 | cảnh viết bằng `shots` (`pack`, `registry`) | `scenes.json` dùng ý định (`D-196`, `VK-113`); `video-frame --info --json` trả thêm `intent_expansion` cho từng lớp sinh ra; lỗi nêu `pointer` và `fix` | kiểm tra báo cáo `intent_expansion` hoặc chỉnh khóa trong `shots` |
 | `video-motion <dự án> [--scene ...] [--json]` | báo cáo chuyển động bằng số (`max_speed_px_s`, `still_seconds`, `pan_px`, `blur_active`) theo `D-197`, `VK-125` | kiểm tra cảnh đứng yên hoặc bật/tắt `enter`/`exit`/`keys`/`parallax` |
 | `enter`, `exit`, `emphasis`, `keys`, `mask`, `blend`, `look`, `id`, `parent`, `parent_offset` | các khóa AI-first dùng chung cho mọi lớp và tông màu ngách (`VK-114..116`); `id` đặt tên lớp, `parent` cho lớp đi theo lớp cha khai trước, `{"fx": "null"}` là lớp không vẽ chỉ để làm cha (`VK-128`) | khai báo trực tiếp trong lớp hoặc gói ngách |
+
+Camera có thể khai `"units": "ratio"` để `x` và `w` tính theo bề rộng ảnh, `y` theo chiều cao ảnh sau `picture_tones.crop`; `w` lớn hơn 0 và tối đa 4 lần bề rộng ảnh, kể cả sau `through`. Bỏ `units` hoặc dùng `"px"` giữ tọa độ pixel cũ. Chuyển file cũ cần kiểm tra khung trước và sau; công cụ chuyển tự động đang phát triển (VK-150).
+
+Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.picture.move` với ratio được từ chối cho đến khi kiểm soát được độ vượt biên khi nội suy và chuyển đơn vị.

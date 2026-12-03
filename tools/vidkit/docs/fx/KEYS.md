@@ -56,15 +56,16 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `keys` | `list` | — | Danh sách khóa camera theo thời gian. |
 | `ease` | `string` | `smooth` | Đường nội suy giữa các khóa (`smooth`, `linear`, `curve`). (chọn: `smooth`, `linear`, `curve`) |
 | `through` | `number` | `0.0` | Số giây kéo tiếp quỹ đạo sang đoạn chuyển cảnh sau. |
+| `units` | `string` | `px` | Đơn vị camera: px hoặc tỉ lệ ảnh (ratio). (chọn: `px`, `ratio`) |
 
 ## Khóa điểm dừng camera (`cameras.<tên>.keys[]`)
 
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
 | `t` | `moment` | — | Thời điểm khóa trong cảnh (giây, `end`, hoặc `{"say": ...}`). |
-| `x` | `number` | — | Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel). Đơn vị: ratio of picture, or px if above 1. |
-| `y` | `number` | — | Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel). Đơn vị: ratio of picture, or px if above 1. |
-| `w` | `number` | — | Bề rộng khung cắt theo chiều rộng ảnh. |
+| `x` | `number` | — | Tâm ngang trên ảnh, theo units của camera. Đơn vị: px or ratio by camera units. |
+| `y` | `number` | — | Tâm dọc trên ảnh, theo units của camera. Đơn vị: px or ratio by camera units. |
+| `w` | `number` | — | Bề rộng khung cắt theo units của camera. Đơn vị: px or ratio by camera units. |
 
 ## Khóa tiêu đề cảnh (`title`)
 

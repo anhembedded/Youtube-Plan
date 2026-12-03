@@ -78,7 +78,7 @@
                           "type": "object"
                         }
                       ],
-                      "description": "Bề rộng khung cắt theo chiều rộng ảnh."
+                      "description": "Bề rộng khung cắt theo units của camera."
                     },
                     "x": {
                       "anyOf": [
@@ -98,7 +98,7 @@
                           "type": "object"
                         }
                       ],
-                      "description": "Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel)."
+                      "description": "Tâm ngang trên ảnh, theo units của camera."
                     },
                     "y": {
                       "anyOf": [
@@ -118,7 +118,7 @@
                           "type": "object"
                         }
                       ],
-                      "description": "Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel)."
+                      "description": "Tâm dọc trên ảnh, theo units của camera."
                     }
                   },
                   "type": "object"
@@ -179,6 +179,30 @@
             ],
             "default": 0.0,
             "description": "Số giây kéo tiếp quỹ đạo sang đoạn chuyển cảnh sau."
+          },
+          "units": {
+            "anyOf": [
+              {
+                "enum": [
+                  "px",
+                  "ratio"
+                ]
+              },
+              {
+                "additionalProperties": false,
+                "properties": {
+                  "$lang": {
+                    "type": "object"
+                  }
+                },
+                "required": [
+                  "$lang"
+                ],
+                "type": "object"
+              }
+            ],
+            "default": "px",
+            "description": "Đơn vị camera: px hoặc tỉ lệ ảnh (ratio)."
           }
         },
         "type": "object"

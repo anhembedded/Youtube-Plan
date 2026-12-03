@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import dataclasses
+import math
 from pathlib import Path
 
 from vidkit.audio import Cue, EnvelopeAnalyst, SceneSpan, WaveEnvelopeAnalyst
@@ -214,6 +215,8 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         pic_id = spec.picture if not isinstance(spec, dict) else spec["picture"]
         picture = scope.pictures[pic_id]
         ratio = scope.size[1] / scope.size[0]
+        units = spec.units if not isinstance(spec, dict) else spec.get("units", "px")
+        iw, ih = picture.image.size
         raw_keys = spec.keys if not isinstance(spec, dict) else spec["keys"]
         keys = []
         for k in raw_keys:
@@ -221,15 +224,25 @@ class ProjectSceneBuilder(SceneGraphBuilder):
             x = k.x if not isinstance(k, dict) else float(k["x"])
             y = k.y if not isinstance(k, dict) else float(k["y"])
             w = k.w if not isinstance(k, dict) else float(k["w"])
+            if units == "ratio":
+                if not 0 < w <= 4:
+                    raise VidkitError(f"camera {name} has an invalid ratio width", scene=scope.name, fix="set w above 0 and at most 4 times the picture width")
+                x, y, w = x * iw, y * ih, w * iw
+                if not all(math.isfinite(v) for v in (x, y, w, w * ratio)) or w <= 0 or w * ratio <= 0:
+                    raise VidkitError(f"camera {name} has invalid ratio coordinates", scene=scope.name, fix="use finite x and y and a positive finite width relative to the picture")
             keys.append(CameraKey(scope.at(t), CameraBox(x, y, w * ratio)))
         through = spec.through if not isinstance(spec, dict) else float(spec.get("through", 0.0))
         keys = self._carry_on(keys, through)
+        if units == "ratio" and any(not all(math.isfinite(v) for v in (key.box.cx, key.box.cy, key.box.height)) or key.box.height > 4 * iw * ratio for key in keys):
+            raise VidkitError(f"camera {name} through exceeds the ratio width limit", scene=scope.name, fix="reduce through or adjust the last camera keys")
         late = next((i for i, (a, b) in enumerate(zip(keys, keys[1:]), 1) if b.time < a.time), None)
         if late is not None:
             raise VidkitError(f"the keys of camera {name} are not in time order: key {late + 1} ({keys[late].time:.2f} s) comes before key {late} ({keys[late - 1].time:.2f} s) once the cues of the voice are resolved "
                               "(the camera would go back and forth between them)", scene=scope.name, fix="change the `plus` of the keys so each one is later than the one before, or reorder them (VK-62)")
         ease_val = spec.ease if not isinstance(spec, dict) else spec.get("ease", "smooth")
         word = self._ease(name, ease_val, scope)
+        if units == "ratio" and word == "curve":
+            raise VidkitError(f"camera {name} cannot use curve with ratio units yet", scene=scope.name, fix="use smooth or linear, or keep pixel units")
         return self._cameras.build(keys, picture.image.size, scope.size, LinearEasing() if word == "linear" else None, curve=word == "curve")
 
     @staticmethod

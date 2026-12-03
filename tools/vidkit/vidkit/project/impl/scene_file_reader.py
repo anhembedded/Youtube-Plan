@@ -1,14 +1,11 @@
 """Single-pass reader and schema validator for scenes.json (EPIC-016D, CR-5, VK-42)."""
 from __future__ import annotations
-
 import difflib
 import json
 from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any
-
 from vidkit.core import Reporter, VidkitError
-
 from ..contracts.scene_reader import SceneReader
 from ..models import scene_keys
 from ..models.scene_model import (
@@ -158,7 +155,10 @@ class SceneFileReader(SceneReader):
                 keys.append(CameraKeySpec(k["t"], float(k["x"]), float(k["y"]), float(k["w"])))
         ease = spec.get("ease", "smooth")
         through = float(spec.get("through", 0.0)) if ok else 0.0
-        return CameraSpec(name, picture, tuple(keys), ease, through)
+        units = spec.get("units", "px")
+        if units not in ("px", "ratio"):
+            diags.append(Diagnostic("error", file, scene, None, "units", "camera units must be px or ratio", "set units to px or ratio"))
+        return CameraSpec(name, picture, tuple(keys), ease, through, units)
 
     def _parse_layer(self, spec: dict, idx: int, scene: str, file: str, diags: list[Diagnostic]) -> BaseLayerSpec:
         raw_fx = spec.get("fx", "")

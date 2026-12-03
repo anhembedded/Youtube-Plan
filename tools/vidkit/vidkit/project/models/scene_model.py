@@ -43,6 +43,7 @@ class CameraSpec:
     keys: tuple[CameraKeySpec, ...]
     ease: str = "smooth"
     through: float = 0.0
+    units: str = "px"
 
 
 @dataclass(frozen=True)

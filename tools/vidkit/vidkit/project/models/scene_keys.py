@@ -67,13 +67,14 @@ CAMERA_KEYS: tuple[KeySpec, ...] = (
     KeySpec("keys", "list", "Danh sách khóa camera theo thời gian."),
     KeySpec("ease", "string", "Đường nội suy giữa các khóa (`smooth`, `linear`, `curve`).", default="smooth", choices=("smooth", "linear", "curve")),
     KeySpec("through", "number", "Số giây kéo tiếp quỹ đạo sang đoạn chuyển cảnh sau.", default=0.0, converted=True),
+    KeySpec("units", "string", "Đơn vị camera: px hoặc tỉ lệ ảnh (ratio).", default="px", choices=("px", "ratio")),
 )
 
 CAMERA_KEY_KEYS: tuple[KeySpec, ...] = (
     KeySpec("t", "moment", "Thời điểm khóa trong cảnh (giây, `end`, hoặc `{\"say\": ...}`)."),
-    KeySpec("x", "number", "Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel).", converted=True, unit="ratio of picture, or px if above 1"),
-    KeySpec("y", "number", "Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel).", converted=True, unit="ratio of picture, or px if above 1"),
-    KeySpec("w", "number", "Bề rộng khung cắt theo chiều rộng ảnh.", converted=True),
+    KeySpec("x", "number", "Tâm ngang trên ảnh, theo units của camera.", converted=True, unit="px or ratio by camera units"),
+    KeySpec("y", "number", "Tâm dọc trên ảnh, theo units của camera.", converted=True, unit="px or ratio by camera units"),
+    KeySpec("w", "number", "Bề rộng khung cắt theo units của camera.", converted=True, unit="px or ratio by camera units"),
 )
 
 TITLE_KEYS: tuple[KeySpec, ...] = (

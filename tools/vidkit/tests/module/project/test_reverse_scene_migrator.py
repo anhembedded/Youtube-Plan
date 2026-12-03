@@ -53,6 +53,24 @@ class TestReverseSceneMigrator(unittest.TestCase):
         self.assertIsNotNone(new, why)
         self.assertEqual(_expand(new)["cameras"], old["cameras"])
 
+    def test_vk150_ratio_camera_units_survive_migration(self):
+        old = _expand(SHOTS)
+        old.pop("shots", None)
+        old["cameras"]["SC-1_s1"]["units"] = "ratio"
+        for key in old["cameras"]["SC-1_s1"]["keys"]:
+            key["x"], key["y"], key["w"] = key["x"] / 2048, key["y"] / 1152, key["w"] / 2048
+        new, why = ReverseSceneMigrator().migrate(old, PACK, REGISTRY)
+        self.assertIsNotNone(new, why)
+        self.assertEqual(_expand(new)["cameras"], old["cameras"])
+
+    def test_vk150_ratio_rejects_named_move_curve_and_extreme_width(self):
+        for picture in ({"id": "VA-01", "units": "ratio", "move": "push"},
+                        {"id": "VA-01", "units": "ratio", "ease": "curve", "frame": [0.5, 0.5, 1, 1]},
+                        {"id": "VA-01", "units": "ratio", "frame": [0.5, 0.5, 1200, 1]}):
+            scene = {"name": "SC-1", "shots": [{"until": "end", "picture": picture}]}
+            with self.assertRaises(VidkitError):
+                _expand(scene)
+
     def test_vk153_invalid_camera_keys_report_pointer(self):
         for keys in (None, [None], [{}], [{"t": {"say": "hi", "plus": "oops"}, "x": 1, "y": 1, "w": 10}],
                      [{"t": {"say": ""}, "x": 1, "y": 1, "w": 10}], [{"t": {"say": "—"}, "x": 1, "y": 1, "w": 10}], [{"t": 0, "x": 10**309, "y": 1, "w": 10}]):

@@ -91,6 +91,8 @@ def _camera_moment(value: object) -> bool:
 
 def _picture_camera(p: dict, pid: str, meta: PictureMeta, pack: IntentPack, framing: FramingPolicy, ptr: str, scene: str, file: str) -> dict:
     at = f"{ptr}/picture"
+    if p.get("units") == "ratio" and "move" in p:
+        raise VidkitError("ratio camera cannot use a named move yet", file=file or None, scene=scene, pointer=f"{at}/move", fix="use frame or keys with ratio units, or keep pixel units")
     if "keys" in p:
         keys = p["keys"]
         valid = isinstance(keys, list) and bool(keys) and all(isinstance(k, dict) and set(k) == {"t", "x", "y", "w"} and all(_number(k[n]) for n in ("x", "y", "w")) and k["w"] > 0 and _camera_moment(k["t"]) for k in keys)
@@ -100,10 +102,14 @@ def _picture_camera(p: dict, pid: str, meta: PictureMeta, pack: IntentPack, fram
     else:
         x, y, w0, w1 = tuple(p["frame"]) if "frame" in p else framing.frame(meta, p["move"], p.get("focus"), pack, at, scene, file)
         result = {"picture": pid, "keys": [{"t": 0.0, "x": float(x), "y": float(y), "w": float(w0)}, {"t": "end", "x": float(x), "y": float(y), "w": float(w1)}]}
-    for key, valid in (("ease", p.get("ease") in ("smooth", "linear", "curve")), ("through", _number(p.get("through")))):
+    for key, valid in (("ease", p.get("ease") in ("smooth", "linear", "curve")), ("through", _number(p.get("through"))), ("units", p.get("units") in ("px", "ratio"))):
         if key in p and not valid:
-            raise VidkitError(f"invalid camera {key}", file=file or None, scene=scene, pointer=f"{at}/{key}", fix="use smooth, linear or curve for ease and seconds for through")
-    result.update({k: p[k] for k in ("ease", "through") if k in p})
+            raise VidkitError(f"invalid camera {key}", file=file or None, scene=scene, pointer=f"{at}/{key}", fix="use smooth, linear or curve for ease; seconds for through; px or ratio for units")
+    result.update({k: p[k] for k in ("ease", "through", "units") if k in p})
+    if result.get("units") == "ratio" and result.get("ease") == "curve":
+        raise VidkitError("curve cannot be combined with ratio camera units yet", file=file or None, scene=scene, pointer=f"{at}/ease", fix="use smooth or linear, or keep pixel units")
+    if result.get("units") == "ratio" and any(not 0 < k["w"] <= 4 for k in result["keys"]):
+        raise VidkitError("ratio camera width must be above 0 and at most 4", file=file or None, scene=scene, pointer=f"{at}/keys", fix="set each width to at most four times the picture width")
     return result
 
 

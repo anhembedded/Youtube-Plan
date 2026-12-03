@@ -70,6 +70,24 @@ class TestVideoFrameCompare(unittest.TestCase):
             self.assertIn("layers", first)                  # the data of --info comes with the diff
             self.assertEqual(list(Path(out).glob("*.png")), [])
 
+    def test_vk150_ratio_camera_matches_pixel_camera_on_real_frames(self):
+        """VK-150: image-relative camera coordinates preserve the rendered frames."""
+        data = json.loads((self.proj / "scenes.json").read_text(encoding="utf-8"))
+        camera = data["scenes"][0]["cameras"]["main"]
+        image_dir = json.loads((self.proj / "project.json").read_text())["inputs"]["images"]
+        with Image.open(self.proj / image_dir / data["pictures"][camera["picture"]]) as image:
+            width, height = image.size
+        for key in camera["keys"]:
+            key["x"], key["y"], key["w"] = key["x"] / width, key["y"] / height, key["w"] / width
+        camera["units"] = "ratio"
+        ratio_file = self.proj / "ratio-scene.json"
+        ratio_file.write_text(json.dumps(data), encoding="utf-8")
+        self.addCleanup(ratio_file.unlink)
+        with tempfile.TemporaryDirectory() as out:
+            r, result = self._run("--at", "1", "3", "--compare", str(ratio_file), "--scale", "0.25", "--out", out)
+            self.assertEqual(r.returncode, 0, result["error"])
+            self.assertTrue(all(f["diff"] == {"mean": 0.0, "changed": 0.0} for f in result["frames"]))
+
     def test_a_long_stretch_makes_pages_of_eight_rows_and_each_second_names_its_page(self):
         """VK-109 (review of 2026-12-01): 20 seconds are 20 rows, so 3 pages of at most 8 rows; `image` of each second is the page it is on."""
         with tempfile.TemporaryDirectory() as out:

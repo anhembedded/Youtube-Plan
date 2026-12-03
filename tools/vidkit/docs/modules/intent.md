@@ -16,3 +16,5 @@
 - 4 mức test `test_vk113_*`: unit (`tests/unit/intent/`), module + AST khóa + `test_ai_first_capabilities.py` (`tests/module/`), integration `video-frame --info --json` (`tests/integration/project/`), regression (cảnh khóa thô giữ nguyên ảnh vàng).
 
 `shots[].picture` nhận `keys` theo dạng khóa camera (`t`, `x`, `y`, `w`), cùng `ease` và `through`; `keys` không đi cùng `frame` hoặc `move`. Bộ chuyển chỉ giữ cảnh khi mở lại đúng camera và lớp (VK-153). `pack.credit.country` có thể bỏ.
+
+Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.picture.move` với ratio được từ chối cho đến khi kiểm soát được độ vượt biên khi nội suy và chuyển đơn vị.

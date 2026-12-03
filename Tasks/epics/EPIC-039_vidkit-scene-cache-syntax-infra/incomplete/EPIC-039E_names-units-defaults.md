@@ -92,3 +92,5 @@ PRB-2 của A: hiệu ứng gọi bằng số, pixel trộn tỉ lệ, mặc đ�
 
 
 - **Owner duyệt (chat 2026-12-03):** tọa độ camera dùng tỉ lệ ảnh gốc; chữ và thẻ dùng tỉ lệ khung. Cần công cụ chuyển pixel cũ có kiểm tra khung trước/sau, giữ video cũ dựng như trước. Chưa triển khai lint hoặc chuyển đổi.
+
+- **Tiến độ 2026-12-03:** camera hỗ trợ `units: ratio` (x/w theo bề rộng, y theo chiều cao ảnh sau crop); không ghi đơn vị giữ pixel cũ. Đã có test so pixel và tỉ lệ trên cảnh mẫu. Chưa có lệnh chuyển và lint hỗn hợp; AC2 vẫn mở.
