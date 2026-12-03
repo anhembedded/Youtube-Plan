@@ -129,7 +129,8 @@
 | `VO-L01_block1_b01-b04.mp3` (`439,911 B`) | `B01–B04` (`7` lượt tách) | `26.44s` | `-22.9 LUFS` | `T01a` (`2.55s`), `T01b` (`1.64s`), `T02` (`6.78s`), `T03` (`3.60s`), `T04` (`2.60s`), `T05` (`4.24s`), `T06` (`5.03s`) |
 | `VO-L02_block2_b05-b07.mp3` (`529,354 B`) | `B05–B07` (`9` lượt tách) | `32.03s` | `-24.0 LUFS` | `T07` (`3.78s`), `T08` (`4.64s`), `T09` (`3.81s`), `T10` (`4.21s`), `T11` (`3.76s`), `T12` (`4.96s`), `T13` (`2.40s`), `T14` (`2.40s`), `T15` (`2.06s`) |
 | `VO-L03_block3_b08-transfer.mp3` (`128,950 B`) | `B08` (`2` lượt tách) | `7.00s` | `-24.0 LUFS` | `T16` (`3.07s`), `T17` (`3.93s`) |
-| **Tổng lời thoại `Phase 01 + 03` đã đo** | **`18` clip (`17` lượt nói)** | **`65.46s`** | *(Chuẩn hóa `-14 LUFS` khi mix)* | Khớp `100%` (`205/205` từ `05_SCRIPT.md`), tốc độ nói tự nhiên `~188 WPM` |
+| `VO-L04_block4_recall-ending.mp3` (`313,270 B`) | `B07b` + `B09` (`MF-11`) | `18.52s` | `-23.2 LUFS` | `T18` (`4.23s`), `T19` (`2.51s`), `T21` (`2.81s`), `T22` (`3.98s`), `T23` (`2.46s`), `T24` (`1.53s`), `T25` (`1.01s`) · *(ElevenLabs bỏ sót 1 câu Recall 3 `"So, what happened to my cozy night?"`, xử lý sạch bằng câu gốc `T20` của Cap `"What did you end up doing?"` `1.26s` + `R01..R05` đáp án trích thẳng từ `VO-L01/02`)* |
+| **Tổng lời thoại bản Long `4-Phase` đã đo** | **`31` clip (`T01a..T25`, `R01..R05`)** | **`83.98s`** *(gồm `65.46s` `VO-L01..03` + `18.52s` `VO-L04`)* | *(Chuẩn hóa `-14 LUFS` khi mix)* | Khớp `05_SCRIPT.md v2.1`, đáp án Recall dùng chính file thoại gốc |
 
 ---
 

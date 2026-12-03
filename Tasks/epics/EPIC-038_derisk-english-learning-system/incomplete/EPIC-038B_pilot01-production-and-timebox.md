@@ -76,12 +76,11 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):**
-  - Đã nâng cấp bản dài `16:9` lên **kiến trúc 4 Phase (`CH-7`, `~150s = 2m30s` theo audio thật):** cập nhật `Channel/README.md`, `long/04 v1.2`, `long/en/05 v2.1` + `05b`, `long/06 v2.2` (bổ sung `Phase 02 Comic Recall RV-01..03` tái sử dụng MF sẵn có & `Phase 04 MF-11` + `END-01`) và `long/06b` (`AUD-END`).
-  - Đã dựng & kiểm định **`pilot01_fx_test_20s.mkv`** (`19.80s`, `1920×1080 @ 24 fps`, `-14.5 LUFS`, `Peak -1.1 dBFS`) chứng minh **Motion Comic mượt trong `vidkit`**: *Clean Diagonal Wipe*, *ParticleField* (`dust`), *Subpixel AFFINE Camera* + *Spotlight* (`FX-03`), `0` lỗi `SplitAttentionRule` (`fx_test_20s_sheet.jpg`).
-  - Đã lưu đủ bộ nhạc acoustic tự tạo **`BGM-01` & `AUD-END`** tại `assets/audio/music/` (`30.04s` mỗi bản, `-15.1` / `-14.5 LUFS`), khóa **`VA-04 = 100% 🟢 CLEARED`** (`SFX-01..07` + `BGM-01` + `AUD-END` + `SFX-25`).
+- **Last verified result (`2026-12-04`):**
+  - Đã lưu đủ **`MF-11` (`MF-11_cafe-until-next-time.jpg`, `1024×576`, `516,143 B`)** và **`VO-L04` (`18.52s`, `-23.2 LUFS`)** kèm các clip cắt `T18..T25`, `R01..R05`, khóa **`VA-01..04` = 100% `🟢 CLEARED`** cho bản **Long `16:9` `4` Phases** (lưu ý minh bạch: ElevenLabs bỏ sót `1` câu dẫn Recall 3 *"So, what happened to my cozy night?"*, đã dùng sạch câu `T20` gốc của Cap *"What did you end up doing?"*).
+  - Đã dựng & kiểm định hoàn tất **`pilot01_long_4phase_v1.mkv`** tại `build/` (`SHA256[:16]: 50e1434b20120ea7`, `152.0s = 2m32s`, `3,648` khung `1920×1080 @ 24 fps`, **`I = -14.8 LUFS`**, **`Peak = -1.7 dBFS`**, `SplitAttentionRule = 0 findings`) + `long_4phase_contact_sheet_v1.jpg` (`20/20` khung sạch) + `.srt`.
 - **Unchecked criteria:**
-  - Owner đã duyệt định dạng `4` Phases & chất lượng chuyển động `pilot01_fx_test_20s.mkv` (`"Tốt r"`, `2026-12-04`) và đã gửi đủ `BGM-01` + `AUD-END`; chỉ còn chờ **`1` ảnh `MF-11`** và **`1` block thoại ngắn `VO-L04` (`05b §4`)** rồi chạy `QG-7 PASS` & ký `HG-2`/`HG-3`.
+  - Chờ Owner kiểm xem bản `.mkv` `4` Phase (`long`) trên điện thoại/máy tính, quyết định có cần gen bù `1` câu Gemma ở Recall 3 không, rồi chạy độc lập `QG-7 PASS` + chốt `HG-2` / `HG-3` & `08_FINAL_QC` + `Publish-Pack`.
   - Phần 2 (`short/en` `9:16`): chờ Owner gen `3` lượt thoại ở `short/en/05b`.
-- **Blocker:** Chờ Owner gửi `MF-11` và `VO-L04` để ráp bản `4` Phase hoàn chỉnh (`~150s`) và chạy `QG-7 PASS` → `HG-2`/`HG-3`.
-- **Next action:** Sau khi nhận `MF-11` + `VO-L04`, ráp toàn tập `pilot01` 4-Phase (`~150s`) bằng bộ `Subpixel AFFINE` + `Spotlight` + `BGM-01` + `AUD-END` (`0` lỗi `SplitAttentionRule`), chạy độc lập `QG-7 PASS` → xin Owner ký `HG-2`/`HG-3` → làm Phần 2 (`short/en`).
+- **Blocker:** Chờ Owner xem `build/pilot01_long_4phase_v1.mkv` và xác nhận sang `QG-7 PASS` / `HG-2` / `HG-3` (hoặc gửi bổ sung thoại `short/en`).
+- **Next action:** Sau khi Owner xem `pilot01_long_4phase_v1.mkv` (và quyết định câu Recall 3 nếu muốn), chạy phản biện độc lập `QG-7 PASS`, hoàn thiện `08_FINAL_QC` + `Publish-Pack`, xin Owner ký `HG-2`/`HG-3`, rồi dựng Phần 2 (`short/en`).

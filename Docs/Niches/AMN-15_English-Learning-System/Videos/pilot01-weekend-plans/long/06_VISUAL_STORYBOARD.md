@@ -265,7 +265,7 @@ A new fictional workplace situation shown from the viewer's first-person perspec
 
 **Voice/interaction note:** Gemma là người mời, người xem là người trả lời. Giọng model answer do 05 quy định; dùng Mark/Cap làm giọng mẫu ngoài khung POV.
 
-### 4.13. `MF-11` — Until Next Time (`Phase 04: Episode Closure`) *(CẦN GEN MỚI)*
+### 4.13. `MF-11` — Until Next Time (`Phase 04: Episode Closure`) *(🟢 ĐÃ LƯU: `assets/images/MF-11_cafe-until-next-time.jpg`, `1024×576`, `516,143 B`)*
 
 - **Output:** `NEUTRAL` · friendly direct-to-viewer café two-shot (`16:9`).
 - **Ref:** `chr-01_gemma-dossier.jpg`, `chr-02_cap-dossier.jpg`, và **`MF-05_cafe-reunion.jpg`** (khóa ngoại hình & không gian quán café sáng thứ Bảy).
