@@ -152,3 +152,6 @@ Nhập `core` qua gói gốc (`Composition`, `MediaFacts`, `VidkitError`), `rend
 ## 13. Matroska và track phụ đề (VK-103, [D-186](../../../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md))
 
 `FfmpegCommandBuilder(codec, subtitle)` và `FfmpegRemuxer` dùng chung `stream_args`: map rõ, `-c:s srt`, ngôn ngữ, tên, ba cờ `-disposition`, `-default_mode passthrough`, cắt bằng `-t`, không `-shortest`, không `-movflags`. `FfprobeProbe` và `FfmpegInfoProbe` đọc container, track phụ đề, và độ dài từ thẻ `DURATION` của luồng hình (container còn tính đuôi tiếng AAC). `FfmpegSubtitleExtractor` cài cổng `SubtitleExtractor` của `qa`.
+
+## 14. Kho đoạn cảnh ffv1 (VK-147, VK-148, [D-205](../../../../Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md))
+`Ffv1SegmentStore` cài `SegmentStore` của `render`: mỗi cảnh một tệp `<khóa>.mkv` không mất dữ liệu; ghi qua ffmpeg ở dạng `.part` rồi đổi tên, đọc lại thành byte RGB thô, `read` cập nhật thời điểm dùng, `prune` bỏ tệp lâu không dùng nhất trước, `clear` xóa hết. Test: `tests/integration/test_scene_cache.py`.

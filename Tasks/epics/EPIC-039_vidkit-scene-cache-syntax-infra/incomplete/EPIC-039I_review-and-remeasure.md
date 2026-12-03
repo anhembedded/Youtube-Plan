@@ -9,7 +9,7 @@
 **Size:** M
 **Epic:** [EPIC-039](../README.md)
 **Gate:** Implement (bộ công cụ)
-**Depends on:** [EPIC-039D](EPIC-039D_scene-cache.md) đến [EPIC-039G](EPIC-039G_shots-default-and-migration.md), và [EPIC-039H](EPIC-039H_adopt-infrastructure.md) nếu owner chọn lớp nền mới
+**Depends on:** [EPIC-039D](../completed/EPIC-039D_scene-cache.md) đến [EPIC-039G](EPIC-039G_shots-default-and-migration.md), và [EPIC-039H](EPIC-039H_adopt-infrastructure.md) nếu owner chọn lớp nền mới
 
 ---
 

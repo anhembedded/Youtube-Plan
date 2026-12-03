@@ -61,6 +61,10 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux it, with the subtitle track, onto the existing MKV without re-rendering video frames")
     parser.add_argument("--estimate-only", action="store_true", help="check the inputs, print how long the build would take and stop: no subtitles are made and no file is written")
+    parser.add_argument("--scene-cache", choices=("off", "on"), default="off", help="draw only the scenes that changed and read the others from build/cache/scenes (D-205)")
+    parser.add_argument("--scene-cache-gb", type=float, default=8.0, help="the most the scene cache may hold, in GiB")
+    parser.add_argument("--verify-scene-cache", action="store_true", help="draw every scene and compare each stored segment frame by frame")
+    parser.add_argument("--clear-scene-cache", action="store_true", help="delete the scene cache before the build")
     add_json_argument(parser)
 
 
@@ -85,6 +89,10 @@ class _BuildMockBridge(BuildCommand):
             estimate_only=options.estimate_only,
             gl=options.motion.gl,
             motion_cache_gb=options.motion.cache_gb,
+            scene_cache=options.scene_cache,
+            scene_cache_gb=options.scene_cache_gb,
+            verify_scene_cache=options.verify_scene_cache,
+            clear_scene_cache=options.clear_scene_cache,
         )
         return self._func(ns, workers=self._workers)
 
@@ -295,6 +303,10 @@ def _options_from_args(args: argparse.Namespace, workers: int | None = None) -> 
         audio_only=getattr(args, "audio_only", False),
         estimate_only=getattr(args, "estimate_only", False),
         motion=motion_settings(args),
+        scene_cache=getattr(args, "scene_cache", "off"),
+        scene_cache_gb=getattr(args, "scene_cache_gb", 8.0),
+        verify_scene_cache=getattr(args, "verify_scene_cache", False),
+        clear_scene_cache=getattr(args, "clear_scene_cache", False),
     )
 
 

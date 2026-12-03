@@ -1,0 +1,88 @@
+import tempfile
+import unittest
+from pathlib import Path
+
+from tests.fakes.doubles import FakeStopwatch, FlatLayer, RecordingEncoder, make_ctx
+from tests.fakes.segments import MemorySegmentStore
+from vidkit.core import Composition, PillowFrameBlender, SmoothStep
+from vidkit.render import CachedSceneRenderer, FrameSceneRenderer, RenderError
+from vidkit.scene import Crossfade, Join, LayeredScene, ReflectiveFingerprinter, SequentialScene, Slot
+
+COMP = Composition(8, 8, 10, 1.0)
+
+
+def video(colours=((10, 0, 0), (0, 20, 0)), join=0):
+    scenes = [LayeredScene(f"SC-{i + 1}", Composition(8, 8, 10, 0.5), (FlatLayer(c, (0.0, 5.0)),)) for i, c in enumerate(colours)]
+    return SequentialScene("V", COMP, scenes, [Slot(0, 5), Slot(5, 5)], [Join(join, Crossfade(PillowFrameBlender()) if join else None)], SmoothStep() if join else None)
+
+
+def run(renderer, sc):
+    enc = RecordingEncoder()
+    with tempfile.TemporaryDirectory() as tmp:
+        renderer.render(sc, make_ctx(), enc, None, Path(tmp) / "o.bin")
+    return enc.frames
+
+
+def cached(store, verify=False, salt="s"):
+    source = FrameSceneRenderer(FakeStopwatch())
+    return CachedSceneRenderer(FakeStopwatch(), source, store, ReflectiveFingerprinter(), salt, 1 << 30, verify)
+
+
+class TestCachedRenderer(unittest.TestCase):
+    def test_a_warm_build_gives_the_same_frames_and_reads_every_scene_from_the_store(self):
+        """VK-147, VK-148: the second build draws nothing, and its frames equal an uncached build byte for byte."""
+        store, plain = MemorySegmentStore(), run(FrameSceneRenderer(FakeStopwatch()), video())
+        self.assertEqual(run(cached(store), video()), plain)
+        self.assertEqual(len(store.segments), 2)
+        warm = cached(store)
+        self.assertEqual(run(warm, video()), plain)
+        self.assertEqual([p["cached"] for p in warm.plan], [True, True])
+        self.assertEqual(len(store.reads), 2)
+
+    def test_editing_one_scene_redraws_only_that_scene(self):
+        """VK-147: a colour changed in SC-2 keeps the segment of SC-1 and draws a new one for SC-2."""
+        store = MemorySegmentStore()
+        run(cached(store), video())
+        r = cached(store)
+        frames = run(r, video(((10, 0, 0), (0, 99, 0))))
+        self.assertEqual([p["cached"] for p in r.plan], [True, False])
+        self.assertEqual(frames, run(FrameSceneRenderer(FakeStopwatch()), video(((10, 0, 0), (0, 99, 0)))))
+
+    def test_the_join_into_a_scene_is_part_of_its_key_and_changes_the_neighbour_only_through_it(self):
+        """VK-146: with a 2-frame join the key of SC-2 holds SC-1 too, so editing SC-1 redraws both; SC-1 alone stays when only SC-2 changes."""
+        store = MemorySegmentStore()
+        run(cached(store), video(join=2))
+        r = cached(store)
+        run(r, video(((11, 0, 0), (0, 20, 0)), join=2))
+        self.assertEqual([p["cached"] for p in r.plan], [False, False])
+        r2 = cached(store)
+        run(r2, video(((11, 0, 0), (0, 21, 0)), join=2))
+        self.assertEqual([p["cached"] for p in r2.plan], [True, False])
+
+    def test_a_different_salt_misses_every_segment(self):
+        """VK-147: a changed library version, quality or theme (the salt) never reuses an old segment."""
+        store = MemorySegmentStore()
+        run(cached(store, salt="a"), video())
+        r = cached(store, salt="b")
+        run(r, video())
+        self.assertEqual([p["cached"] for p in r.plan], [False, False])
+
+    def test_verify_mode_draws_everything_and_fails_on_a_segment_that_differs(self):
+        """VK-148: a stored segment that no longer equals the drawn frame stops the build and names the scene and the fix."""
+        store = MemorySegmentStore()
+        run(cached(store), video())
+        run(cached(store, verify=True), video())
+        key = next(iter(store.segments))
+        store.segments[key][2] = b"\x00" * len(store.segments[key][2])
+        with self.assertRaises(RenderError) as cm:
+            run(cached(store, verify=True), video())
+        self.assertIn("--scene-cache off", str(cm.exception))
+
+    def test_a_failure_while_drawing_leaves_no_segment(self):
+        """VK-147: a segment is stored only after its last frame, so a crash in the middle never leaves half a scene."""
+        store = MemorySegmentStore()
+        sc = video()
+        sc.scenes[1].layers[0].draw = lambda *a, **k: (_ for _ in ()).throw(ValueError("boom"))
+        with self.assertRaises(Exception):
+            run(cached(store), sc)
+        self.assertEqual(len(store.segments), 1)

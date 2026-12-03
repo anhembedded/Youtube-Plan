@@ -70,7 +70,7 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-039A](completed/EPIC-039A_design-cache-syntax-infra.md) | Bản thiết kế D-205 cho cả ba phần (`Design` · Reasoning: `High`) | None | 🔴 | ✅ Done (2026-12-03) |
-| [EPIC-039D](incomplete/EPIC-039D_scene-cache.md) | Dựng lại chỉ cảnh đã đổi (`Execution` · Reasoning: `High`) | A, B | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-039D](completed/EPIC-039D_scene-cache.md) | Dựng lại chỉ cảnh đã đổi (`Execution` · Reasoning: `High`) | A, B | 🔴 | ✅ Done (2026-12-03) |
 | [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | `shots` mặc định và lệnh chuyển cảnh cũ (`Execution` · Reasoning: `High`) | E, F | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-039B](completed/EPIC-039B_review-design.md) | Rà độc lập D-205 (`Review` · Reasoning: `Medium`) | A | 🟡 | ✅ Done (2026-12-03) |
 | [EPIC-039C](completed/EPIC-039C_spike-infrastructure.md) | Đo lớp nền thay thế (`Research` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-12-03) |

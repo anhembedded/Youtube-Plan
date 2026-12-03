@@ -50,6 +50,10 @@ class BuildOptions:
     audio_only: bool = False
     estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
+    scene_cache: str = "off"
+    scene_cache_gb: float = 8.0
+    verify_scene_cache: bool = False
+    clear_scene_cache: bool = False
 
 
 @dataclass(frozen=True)
@@ -69,6 +73,10 @@ class MakeOptions:
     audio_only: bool = False
     estimate_only: bool = False
     motion: MotionSettings = field(default_factory=MotionSettings)
+    scene_cache: str = "off"
+    scene_cache_gb: float = 8.0
+    verify_scene_cache: bool = False
+    clear_scene_cache: bool = False
 
     def to_build_options(self, lint_only: bool = False) -> BuildOptions:
         """Forward applicable options to `BuildOptions` without manual Namespace construction."""
@@ -84,6 +92,10 @@ class MakeOptions:
             audio_only=self.audio_only,
             estimate_only=self.estimate_only,
             motion=self.motion,
+            scene_cache=self.scene_cache,
+            scene_cache_gb=self.scene_cache_gb,
+            verify_scene_cache=self.verify_scene_cache,
+            clear_scene_cache=self.clear_scene_cache,
         )
 
     def to_subtitles_options(self) -> SubtitlesOptions:

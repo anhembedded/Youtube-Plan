@@ -81,6 +81,16 @@ class SequentialScene(Scene):
         return self._slots
 
     @property
+    def scenes(self) -> tuple[Scene, ...]:
+        """The child scenes, in order (the cache of rendered scenes fingerprints them one by one, VK-145)."""
+        return tuple(self._scenes)
+
+    @property
+    def easing(self) -> Easing | None:
+        """The easing of the joins."""
+        return self._easing
+
+    @property
     def scene_names(self) -> tuple[str, ...]:
         """The names of the scenes, in order."""
         return tuple(s.name for s in self._scenes)

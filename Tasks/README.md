@@ -63,7 +63,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-036](epics/EPIC-036_vidkit-compositing-and-motion/README.md) | `vidkit` có đủ khả năng của app dựng kiểu After Effects: lớp cha, bám chuyển động, adjustment layer, easing, hiệu ứng ánh sáng, particle, puppet warp, time remap, trim path, camera 3D, chuyển động theo âm thanh, ghép 16 bit, xuất alpha | ✅ Done (23/23) | Đã đóng ([D-201](../Docs/Decisions/D-201_epic-036-closing-approvals.md)) |
 | [EPIC-037](epics/EPIC-037_discover-english-learning-system/README.md) | Discover ngách Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng (`AMN-15`) | ✅ Done (2026-12-02, Gate 2 PASS `D-204`) | De-risk hẹp chuyển sang [EPIC-038](epics/EPIC-038_derisk-english-learning-system/README.md) |
 | [EPIC-038](epics/EPIC-038_derisk-english-learning-system/README.md) | De-risk hẹp `AMN-15` (`SL-04` *Meaning Through Experience*, `No Vietnamese Narration`): Spike giọng EN (`Jessica` + `Mark`), *Character Bible* `ZUP-01` & Pilot 01 | 🟡 In progress (`EPIC-038A`, giữ khóa sản xuất) | Đã lưu `M-01 v0.2`, `Character Bible v0.2` & `19` ảnh `BP-01..BP-19`; chờ owner chốt bước tiếp |
-| [EPIC-039](epics/EPIC-039_vidkit-scene-cache-syntax-infra/README.md) | `vidkit` dựng lại chỉ cảnh đã đổi, cú pháp cảnh dễ cho AI viết, lớp nền tốt hơn ở chỗ chậm | 🟡 In progress (3/9) | A, B, C xong; owner đã trả lời Q-051 đến Q-054; kế tiếp điền DoR của D đến G |
+| [EPIC-039](epics/EPIC-039_vidkit-scene-cache-syntax-infra/README.md) | `vidkit` dựng lại chỉ cảnh đã đổi, cú pháp cảnh dễ cho AI viết, lớp nền tốt hơn ở chỗ chậm | 🟡 In progress (4/9) | A, B, C, D xong (đệm theo cảnh, mặc định tắt; đo sửa một cảnh 76% mốc, không phải 45%); kế tiếp điền DoR của E đến G |
 
 ## Standalone tasks
 

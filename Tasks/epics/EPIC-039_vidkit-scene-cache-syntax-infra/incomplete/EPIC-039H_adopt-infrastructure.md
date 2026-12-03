@@ -9,7 +9,7 @@
 **Size:** L
 **Epic:** [EPIC-039](../README.md)
 **Gate:** Implement (bộ công cụ)
-**Depends on:** [EPIC-039C](../completed/EPIC-039C_spike-infrastructure.md), [EPIC-039D](EPIC-039D_scene-cache.md) (mã lớp nền nằm trong dấu vân tay), câu hỏi owner của C
+**Depends on:** [EPIC-039C](../completed/EPIC-039C_spike-infrastructure.md), [EPIC-039D](../completed/EPIC-039D_scene-cache.md) (mã lớp nền nằm trong dấu vân tay), câu hỏi owner của C
 
 ---
 

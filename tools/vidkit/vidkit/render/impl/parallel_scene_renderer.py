@@ -4,7 +4,7 @@ from __future__ import annotations
 import multiprocessing
 import pickle
 from collections import deque
-from collections.abc import Iterator
+from collections.abc import Iterator, Sequence
 from concurrent.futures import Future, ProcessPoolExecutor
 from concurrent.futures.process import BrokenProcessPool
 
@@ -79,6 +79,12 @@ class ParallelSceneRenderer(FrameSceneRenderer):
         import gc
         gc.collect()
 
+    def _chunks(self, ranges: Sequence[tuple[int, int]]) -> Iterator[tuple[int, int]]:
+        """Each run cut into chunks of at most `chunk` frames, run after run."""
+        for first, count in ranges:
+            for at in range(first, first + count, self._chunk):
+                yield at, min(self._chunk, first + count - at)
+
     @staticmethod
     def _sendable(scene: Scene, ctx: Ctx) -> None:
         try:
@@ -87,8 +93,11 @@ class ParallelSceneRenderer(FrameSceneRenderer):
             raise RenderError(f"the scene cannot be sent to worker processes: {e}", scene=scene.name,
                               fix="render with one worker, or replace the closure or lambda in a layer with a class") from e
 
-    def _raw(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
+    def raw_ranges(self, scene: Scene, ctx: Ctx, ranges: Sequence[tuple[int, int]]) -> Iterator[bytes]:
         total = scene.composition.frames
+        for first, count in ranges:
+            if first < 0 or count < 0 or first + count > total:
+                raise ValueError(f"frames {first}..{first + count - 1} are outside the scene ({total} frames)")
         pending: deque[tuple[Future, int, int]] = deque()
         self._clear_caches(scene)
         reporter = getattr(ctx, "reporter", None)
@@ -96,8 +105,7 @@ class ParallelSceneRenderer(FrameSceneRenderer):
             self._sendable(scene, ctx)
             with ProcessPoolExecutor(self._workers, mp_context=multiprocessing.get_context("spawn"), initializer=_start, initargs=(scene, ctx)) as pool:
                 try:
-                    for first in range(0, total, self._chunk):
-                        count = min(self._chunk, total - first)
+                    for first, count in self._chunks(ranges):
                         pending.append((pool.submit(_chunk, first, count), first, count))
                         while len(pending) >= 2 * self._workers:
                             yield from self._result(scene, *pending.popleft())

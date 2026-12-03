@@ -5,8 +5,9 @@ from pathlib import Path
 from tests.contracts import check_samples
 from tests.fakes.doubles import FakeLayer, FakeStopwatch, RecordingEncoder, make_ctx
 from vidkit.core import Composition
-from vidkit.render import AlphaSceneRenderer, FrameSceneRenderer, ParallelSceneRenderer, SceneRenderer
-from vidkit.scene import LayeredScene
+from tests.fakes.segments import MemorySegmentStore
+from vidkit.render import AlphaSceneRenderer, CachedSceneRenderer, FrameSceneRenderer, ParallelSceneRenderer, SceneRenderer
+from vidkit.scene import LayeredScene, ReflectiveFingerprinter
 
 
 def scene():
@@ -15,7 +16,8 @@ def scene():
 
 class TestEveryRenderer(unittest.TestCase):
     SAMPLES = {FrameSceneRenderer: lambda: FrameSceneRenderer(FakeStopwatch()), ParallelSceneRenderer: lambda: ParallelSceneRenderer(FakeStopwatch(), 2, 4),
-               AlphaSceneRenderer: lambda: AlphaSceneRenderer(FakeStopwatch())}
+               AlphaSceneRenderer: lambda: AlphaSceneRenderer(FakeStopwatch()),
+               CachedSceneRenderer: lambda: CachedSceneRenderer(FakeStopwatch(), FrameSceneRenderer(FakeStopwatch()), MemorySegmentStore(), ReflectiveFingerprinter(), "s", 1 << 30)}
 
     def test_every_renderer_satisfies_the_contract(self):
         """VK-47, VK-02, VK-01: each renderer gives frame i equal to frame i of its own full render, refuses frames outside the scene, and hands

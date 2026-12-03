@@ -28,7 +28,7 @@ gantt
     EPIC-039C Do lop nen thay the            :done, c, 2026-12-03, 1d
 
     section Work
-    EPIC-039D Dung lai theo canh             :d, after b, 3d
+    EPIC-039D Dung lai theo canh             :done, d, 2026-12-03, 1d
     EPIC-039E Ten hieu ung don vi mac dinh   :e, after d, 2d
     EPIC-039F Moc theo loi doc               :f, after e, 2d
     EPIC-039G Shots mac dinh va chuyen canh  :g, after f, 3d
@@ -49,7 +49,7 @@ gantt
 | [EPIC-039A](completed/EPIC-039A_design-cache-syntax-infra.md) | Thiet ke chung | `main` / không PR | 🔴 | ✅ Done | 2026-12-03 |
 | [EPIC-039B](completed/EPIC-039B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
 | [EPIC-039C](completed/EPIC-039C_spike-infrastructure.md) | Do lop nen thay the | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
-| [EPIC-039D](incomplete/EPIC-039D_scene-cache.md) | Dung lai theo canh | `main` / không PR | 🔴 | 🔵 Planned | — |
+| [EPIC-039D](completed/EPIC-039D_scene-cache.md) | Dung lai theo canh | `main` / không PR | 🔴 | ✅ Done | 2026-12-03 |
 | [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Ten hieu ung, don vi, mac dinh | `main` / không PR | 🟡 | 🔵 Planned | — |
 | [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Moc theo loi doc | `main` / không PR | 🟡 | 🔵 Planned | — |
 | [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh va chuyen canh | `main` / không PR | 🔴 | 🔵 Planned | — |

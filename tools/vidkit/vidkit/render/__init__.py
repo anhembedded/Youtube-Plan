@@ -6,10 +6,13 @@ from .contracts.footage_filter import FootageFilter
 from .contracts.layer_profiler import LayerProfiler
 from .contracts.motion_blur import MotionBlurPolicy
 from .contracts.picture_sharer import PictureSharer
+from .contracts.range_frame_source import RangeFrameSource
 from .contracts.scene_instrumenter import SceneInstrumenter
 from .contracts.scene_renderer import SceneRenderer
+from .contracts.segment_store import SegmentStore, SegmentWriter
 from .contracts.stopwatch import Stopwatch
 from .impl.alpha_scene_renderer import AlphaSceneRenderer
+from .impl.cached_scene_renderer import CachedSceneRenderer
 from .impl.frame_scene_renderer import FrameSceneRenderer
 from .impl.memory_layer_profiler import MemoryLayerProfiler
 from .impl.motion_blur_renderer import DefaultMotionBlurPolicy
@@ -25,6 +28,7 @@ from .models.errors import RenderError
 __all__ = [
     "AlphaSceneRenderer",
     "BenchmarkRunner",
+    "CachedSceneRenderer",
     "ColourGrader",
     "DefaultMotionBlurPolicy",
     "Encoder",
@@ -37,9 +41,12 @@ __all__ = [
     "NullPictureSharer",
     "ParallelSceneRenderer",
     "PictureSharer",
+    "RangeFrameSource",
     "RenderError",
     "SceneInstrumenter",
     "SceneRenderer",
+    "SegmentStore",
+    "SegmentWriter",
     "SharedMemoryPictureSharer",
     "StandardBenchmarkRunner",
     "StandardSceneInstrumenter",

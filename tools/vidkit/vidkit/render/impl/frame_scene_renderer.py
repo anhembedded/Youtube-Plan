@@ -1,13 +1,14 @@
 """Sequential rendering of one scene."""
 from __future__ import annotations
 
-from collections.abc import Iterator
+from collections.abc import Iterator, Sequence
 from pathlib import Path
 
 from vidkit.core import Ctx, Frame
 from vidkit.scene import Scene
 
 from ..contracts.encoder import Encoder
+from ..contracts.range_frame_source import RangeFrameSource
 from ..contracts.scene_renderer import SceneRenderer
 from ..contracts.stopwatch import Stopwatch
 
@@ -16,7 +17,7 @@ __all__ = ["FrameSceneRenderer"]
 ETA_AFTER = 0.05  # share of the frames drawn before the progress line gives the time left (owner, D-195): earlier the rate still carries the start-up
 
 
-class FrameSceneRenderer(SceneRenderer):
+class FrameSceneRenderer(SceneRenderer, RangeFrameSource):
     """Renders frame by frame; each frame comes from `Scene.frame` alone, so order never matters (VK-01). A progress line is sent every
     `report_every` frames with the rate, and, once `ETA_AFTER` of the frames are drawn, the seconds left at that rate (D-195); a last line gives the time
     per frame (VK-32).
@@ -44,10 +45,14 @@ class FrameSceneRenderer(SceneRenderer):
         self._check(scene, first, count)                 # at the call, not at the first frame
         return (scene.frame(scene.composition.time_of(i), ctx) for i in range(first, first + count))
 
+    def raw_ranges(self, scene: Scene, ctx: Ctx, ranges: Sequence[tuple[int, int]]) -> Iterator[bytes]:
+        for first, count in ranges:
+            for frame in self.frames(scene, ctx, first, count):
+                yield frame.convert("RGB").tobytes()
+
     def _raw(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
-        """RGB bytes of every frame in order; a parallel renderer replaces this."""
-        for frame in self.frames(scene, ctx, 0, scene.composition.frames):
-            yield frame.convert("RGB").tobytes()
+        """RGB bytes of every frame in order."""
+        return self.raw_ranges(scene, ctx, [(0, scene.composition.frames)])
 
     def _reported(self, scene: Scene, ctx: Ctx) -> Iterator[bytes]:
         total, start = scene.composition.frames, self._watch.seconds()
