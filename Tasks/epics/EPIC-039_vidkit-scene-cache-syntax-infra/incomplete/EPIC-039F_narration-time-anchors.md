@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — cần căn thời gian từ ngữ của giọng và phụ đề
-**Readiness:** Draft — chờ thiết kế EPIC-039A và rà EPIC-039B chốt; khi chốt, Planner điền lại §1.3, §4.1, §4.2 theo bản thiết kế của EPIC-039A
+**Readiness:** Draft — chờ thiết kế EPIC-039A và rà EPIC-039B chốt; khi chốt, Planner điền lại §1.3, §4.1, §4.2 theo D-205
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🟡 — căn sai từ làm chữ hiện lệch lời
 **Size:** M
@@ -26,8 +26,10 @@ PRB-3 của A: đổi lời đọc làm lệch mọi mốc.
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| bản thiết kế EPIC-039A viết ở `Docs/Decisions/` | phần của task này | Authoritative | sau EPIC-039B |
+| `Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md` | phần của task này | Authoritative | sau EPIC-039B |
 | .agents/rules/vidkit-code-rules.md | §1 đến §10 | Authoritative | main |
+| `tools/vidkit/vidkit/project/impl/intent_wiring.py` | `expand_intent_scenes` | Reference | main 2026-12-03 |
+| `tools/vidkit/docs/SPEC.md` | VK-32, VK-91, VK-98, VK-99, VK-113 | Authoritative | main 2026-12-03 |
 
 ### 1.4 Scope
 - **In-scope:** mốc `at` hoặc `span` viết bằng câu hoặc từ của lời đọc; báo lỗi khi không tìm thấy từ; dấu vân tay cảnh dùng đoạn lời của cảnh
@@ -44,19 +46,19 @@ PRB-3 của A: đổi lời đọc làm lệch mọi mốc.
 - [ ] 1. Mốc viết bằng câu hoặc từ tính ra giây đúng trong sai lệch A đặt (CR-1, C3)
 - [ ] 2. Từ không có trong lời báo lỗi có `pointer` và `fix` (CR-2)
 - [ ] 3. Đổi lời một cảnh chỉ dựng lại cảnh đó (dùng D) (CR-2)
-- [ ] 4. Tài liệu cập nhật (CR-2)
+- [ ] 4. Dòng `VK-nn` của mốc theo lời đổi từ `S` sang `B` cùng test; tài liệu cập nhật (CR-2)
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Theo bản thiết kế của EPIC-039A
+- **Locked option / approach:** Theo D-205
 - **Rationale:** Chốt ở A, rà ở B
-- **Decision / authority reference:** bản thiết kế của EPIC-039A
+- **Decision / authority reference:** D-205
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | theo bản thiết kế của EPIC-039A | Planner điền sau B | — |
+| 1 | theo D-205 | Planner điền sau B | — |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** None — any deviation triggers a stop condition.

@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Research
 **Reasoning demand:** High — so nhiều thư viện bằng số đo và mắt, kết quả dẫn đến quyết định thêm gói
-**Readiness:** Ready — đầu vào là cảnh chậm đã đo ở D-200; cài thư viện chỉ trong môi trường thử, không vào `pyproject.toml`
+**Readiness:** Ready — đầu vào là cảnh chậm đã đo ở D-200; owner cho phép thử các lớp nền này (SRC-547); cài chỉ trong môi trường thử ở thư mục tạm của phiên, không vào `pyproject.toml` hay repo; tải mô hình qua mạng thì ghi cỡ và giấy phép
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🟡 — số đo ở máy phiên khác máy owner
 **Size:** M
@@ -50,8 +50,9 @@ Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-�
 ## 3. Acceptance criteria
 - [ ] 1. Bảng ms/khung cho Pillow, numpy, OpenCV, Skia ở 4 cảnh (nhóm+adjust, nhóm+glow, nhóm+adjust blur, LUT) và cho chữ, gradient (CR-1, C3)
 - [ ] 2. Ảnh so cạnh nhau của chữ, gradient tối, blur, glow (Pillow và Skia) (CR-2)
-- [ ] 3. So viền tách nền của 2 mô hình trên 3 ảnh hiện vật (CR-3)
-- [ ] 4. Mỗi gói đề xuất thêm có một câu hỏi `Q-nnn` cho owner kèm số đo (CR-3)
+- [ ] 3. So viền tách nền của 2 mô hình trên 3 ảnh hiện vật; ghi cỡ tải và giấy phép của mô hình (CR-2)
+- [ ] 4. Đo đọc độ to âm thanh cho `react`: thư viện chuẩn so với numpy (và soundfile nếu đọc mp3) trên giọng của VP-025_vi, ms mỗi lần đọc (CR-1)
+- [ ] 5. Mỗi gói đề xuất thêm có một câu hỏi `Q-nnn` cho owner kèm số đo và phần trăm tiết kiệm trên cả lần dựng (dùng hồ sơ thời gian của A) (CR-3)
 
 ## 4. Approach
 
@@ -64,9 +65,10 @@ Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-�
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
 | 1 | môi trường thử | cài skia-python, numpy, opencv; viết bộ đo | chạy được |
-| 2 | 4 cảnh chậm | đo 5 lần mỗi bản | bảng số |
+| 2 | 4 cảnh chậm: lớp 300×100 trên khung 1080p theo cách đo của D-200 §2 (nhóm kèm `adjust`, nhóm kèm `glow`, nhóm kèm `adjust` có `blur`) và LUT toàn khung; thêm khung giây 7 của SC-4 VP-025_vi | đo 5 lần mỗi bản, lấy trung vị | bảng số |
 | 3 | ảnh | xuất cạnh nhau | tệp PNG |
-| 4 | S1 (EPIC-039) | viết kết quả, Q cho owner | bản đo |
+| 4 | đọc âm thanh | đo thư viện chuẩn và numpy trên tệp giọng VP-025_vi | ms mỗi lần |
+| 5 | `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | viết kết quả, Q cho owner | bản đo |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** Nếu Skia không cài được trên máy phiên, ghi lý do và đo phần còn lại
@@ -81,9 +83,10 @@ Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | đọc bảng ở S1 (EPIC-039) | đủ 4 cảnh, 4 bản | Not done | Not done |
+| 1 | đọc bảng ở `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | đủ 4 cảnh, 4 bản | Not done | Not done |
 | 2 | mở ảnh so | có ảnh | Not done | Not done |
-| 3 | đọc S1 (EPIC-039) | có 2 mô hình, 3 ảnh | Not done | Not done |
-| 4 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
+| 3 | đọc `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | có 2 mô hình, 3 ảnh | Not done | Not done |
+| 4 | đọc bảng âm thanh ở S1 | có số ms | Not done | Not done |
+| 5 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
 
 - **Independent review:** Not required — thử nghiệm đo; owner xem ảnh

@@ -2,14 +2,14 @@
 
 **Status:** 🔵 Backlog
 **Task type:** Review
-**Reasoning demand:** Medium — đối chiếu mã với bản thiết kế của EPIC-039A và đo
+**Reasoning demand:** Medium — đối chiếu mã với D-205 và đo
 **Readiness:** Draft — chờ D đến H
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🟡 — bỏ sót lỗi đệm
 **Size:** M
 **Epic:** [EPIC-039](../README.md)
 **Gate:** Implement (bộ công cụ)
-**Depends on:** [EPIC-039D](EPIC-039D_scene-cache.md) đến [EPIC-039H](EPIC-039H_adopt-infrastructure.md)
+**Depends on:** [EPIC-039D](EPIC-039D_scene-cache.md) đến [EPIC-039G](EPIC-039G_shots-default-and-migration.md), và [EPIC-039H](EPIC-039H_adopt-infrastructure.md) nếu owner chọn lớp nền mới
 
 ---
 
@@ -26,7 +26,7 @@ Quy tắc vidkit §7: mã do người khác rà; đo lại các mục tiêu ở 
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| bản thiết kế EPIC-039A viết ở `Docs/Decisions/` | cả bản | Authoritative | sau B |
+| `Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md` | cả bản | Authoritative | sau B |
 | .agents/rules/vidkit-code-rules.md | §6, §7 | Authoritative | main |
 
 ### 1.4 Scope

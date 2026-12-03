@@ -429,6 +429,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-202 | Mở ngách ứng viên `AMN-15` (*Hệ thống học tiếng Anh tự nhiên & lặp lại ngắt quãng*) vào Discover mỏng và tăng trần số ngách active cùng lúc lên `+1` (`4` ngách: `AMN-8`, `AMN-13`, `AMN-14` ở De-risk + `AMN-15` ở Discover) — [chi tiết](Decisions/D-202_open-amn15-english-learning-discover-and-raise-wip-cap.md) | Project (`Strategy §1`), `AMN-15`, `EPIC-037`, `G1` | Accepted (Discover mỏng) | 2026-12-02 |
 | D-203 | Chốt phạm vi Discover mỏng `AMN-15` (trả lời `Q-050`): ưu tiên `SL-04` người lớn/SV + giữ THPT SGK phụ; long-form chính (`4–6`/`8–10`/`12–15`p) + Shorts bổ trợ; AI song ngữ kèm *linguistic QA* bắt buộc — [chi tiết](Decisions/D-203_amn15-discover-scope-q050.md) | `AMN-15`, `EPIC-037`, `Q-050`, `G2`, `G3`, `Q-009` | Accepted | 2026-12-02 |
 | D-204 | Duyệt Gate 2 `AMN-15` (`OPT-A`: vào De-risk hẹp theo góc `SL-04`, bước 1 chỉ `1` Spike giọng AI `S-1` + `1` tập Pilot đo `KPI-7` trên `wip/amn15`) — [chi tiết](Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) | `AMN-15`, `EPIC-038`, `G1`, `C3` | Accepted | 2026-12-02 |
+| D-205 | `vidkit`: dựng lại chỉ cảnh đã đổi, cú pháp cảnh cho AI, cách thử lớp nền (giữ số; EPIC-039A viết) — [chi tiết](Decisions/D-205_vidkit-scene-cache-syntax-infra.md) | EPIC-039, C3 | Proposed | 2026-12-03 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

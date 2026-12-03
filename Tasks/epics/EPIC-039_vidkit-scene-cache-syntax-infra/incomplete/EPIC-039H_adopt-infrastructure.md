@@ -9,7 +9,7 @@
 **Size:** L
 **Epic:** [EPIC-039](../README.md)
 **Gate:** Implement (bộ công cụ)
-**Depends on:** [EPIC-039C](EPIC-039C_spike-infrastructure.md), câu hỏi owner của C
+**Depends on:** [EPIC-039C](EPIC-039C_spike-infrastructure.md), [EPIC-039D](EPIC-039D_scene-cache.md) (mã lớp nền nằm trong dấu vân tay), câu hỏi owner của C
 
 ---
 
@@ -32,7 +32,7 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 ### 1.4 Scope
 - **In-scope:** cài đặt mới sau cổng `Canvas` hoặc bộ lọc; chọn bằng tham số; gói khai trong `pyproject.toml` như owner chọn
 - **Out-of-scope:** gói owner không chọn
-- **Invariants to preserve:** tệp mã tối đa 400 dòng, hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; `core`, `scene`, `fx` thuần (không đọc ghi tệp); chỉ `project` nối bộ phận cụ thể; test bốn mức (unit, module, integration, regression), mỗi `VK-nn` có test; lỗi có `pointer` và `fix`; không thêm gói bên thứ ba khi owner chưa duyệt; ảnh vàng (golden) không đổi trừ khi có lý do ghi ở `GOLDEN.md`; tài liệu SPEC, SAD, USAGE, KEYS, Vocabulary đổi cùng commit; Pillow vẫn là mặc định cho tới khi owner đổi
+- **Invariants to preserve:** tệp mã tối đa 400 dòng, hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; `core`, `scene`, `fx` thuần (không đọc ghi tệp); chỉ `project` nối bộ phận cụ thể; test bốn mức (unit, module, integration, regression), mỗi `VK-nn` có test; lỗi có `pointer` và `fix`; không thêm gói bên thứ ba khi owner chưa duyệt; ảnh vàng (golden) không đổi trừ khi có lý do ghi ở `GOLDEN.md`; tài liệu SPEC, SAD, USAGE, KEYS, Vocabulary đổi cùng commit; Pillow vẫn là mặc định, lớp nền mới là cài đặt chọn thêm bằng tham số; ảnh vàng của Pillow không đổi; ảnh vàng hay sai lệch riêng cho lớp nền mới cần owner duyệt (sai lệch chỉ được siết); câu hỏi gói ghi thành `Q-nnn` trong `Docs/README.md` §5
 
 ## 2. Evaluation criteria (CR-1, CR-2...)
 | ID | Criterion | Target & Measurement | Addresses |
@@ -43,19 +43,19 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 ## 3. Acceptance criteria
 - [ ] 1. Cài đặt mới qua test hợp đồng của cổng (CR-1, C3)
 - [ ] 2. Đo lại 4 cảnh chậm đạt số ở C (CR-2)
-- [ ] 3. Ảnh vàng của cài đặt cũ không đổi (CR-2)
+- [ ] 3. Ảnh vàng của Pillow không đổi; ảnh vàng của lớp nền mới có lý do ở `GOLDEN.md` và owner đã duyệt (CR-2)
 
 ## 4. Approach
 
 ### 4.1 Selected solution
 - **Locked option / approach:** Theo câu trả lời owner sau C
 - **Rationale:** Thêm gói cần owner
-- **Decision / authority reference:** S1 (EPIC-039)
+- **Decision / authority reference:** `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md`
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | theo S1 (EPIC-039) | Planner điền sau owner | — |
+| 1 | theo `Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md` | Planner điền sau owner | — |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** None — any deviation triggers a stop condition.

@@ -1,4 +1,4 @@
-# EPIC-039B — Rà độc lập thiết kế bản thiết kế của EPIC-039A
+# EPIC-039B — Rà độc lập thiết kế D-205
 
 **Status:** 🔵 Backlog
 **Task type:** Review
@@ -26,11 +26,11 @@ Quy tắc vidkit §7: thiết kế do người khác rà, ngữ cảnh mới, ch
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| bản thiết kế EPIC-039A viết ở `Docs/Decisions/` | cả bản | Authoritative | bản Proposed |
+| `Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md` | cả bản | Authoritative | bản Proposed |
 | .agents/rules/vidkit-code-rules.md | §7 Independent review | Authoritative | main |
 
 ### 1.4 Scope
-- **In-scope:** nhật ký rà trong bản thiết kế của EPIC-039A (chặn, cần sửa, nhỏ)
+- **In-scope:** nhật ký rà trong D-205 (chặn, cần sửa, nhỏ)
 - **Out-of-scope:** sửa thiết kế (trả về A)
 - **Invariants to preserve:** tệp mã tối đa 400 dòng, hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; `core`, `scene`, `fx` thuần (không đọc ghi tệp); chỉ `project` nối bộ phận cụ thể; test bốn mức (unit, module, integration, regression), mỗi `VK-nn` có test; lỗi có `pointer` và `fix`; không thêm gói bên thứ ba khi owner chưa duyệt; ảnh vàng (golden) không đổi trừ khi có lý do ghi ở `GOLDEN.md`; tài liệu SPEC, SAD, USAGE, KEYS, Vocabulary đổi cùng commit
 
@@ -53,8 +53,8 @@ Quy tắc vidkit §7: thiết kế do người khác rà, ngữ cảnh mới, ch
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | bản thiết kế của EPIC-039A | đọc và ghi nhật ký rà | nhật ký |
-| 2 | bản thiết kế của EPIC-039A | A sửa, rà lại | 0 lỗi chặn |
+| 1 | D-205 | đọc và ghi nhật ký rà | nhật ký |
+| 2 | D-205 | A sửa, rà lại | 0 lỗi chặn |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** None — any deviation triggers a stop condition.
@@ -63,7 +63,7 @@ Quy tắc vidkit §7: thiết kế do người khác rà, ngữ cảnh mới, ch
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| bản thiết kế EPIC-039A viết ở `Docs/Decisions/` | nhật ký rà |
+| `Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md` | nhật ký rà |
 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |

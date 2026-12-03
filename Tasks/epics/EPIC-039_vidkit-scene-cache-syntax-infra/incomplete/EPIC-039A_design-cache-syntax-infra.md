@@ -1,4 +1,4 @@
-# EPIC-039A — Bản thiết kế bản thiết kế của EPIC-039A: dựng lại theo cảnh, cú pháp cảnh cho AI, và lớp nền
+# EPIC-039A — Bản thiết kế D-205: dựng lại theo cảnh, cú pháp cảnh cho AI, và lớp nền
 
 **Status:** 🔵 Backlog
 **Task type:** Design
@@ -54,9 +54,9 @@ Owner chọn C (2026-12-03): làm cả dựng lại theo cảnh lẫn sửa cú 
 | CR-5 | Chuyển video cũ không đổi hình | Lệnh chuyển; so khung trước và sau | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `bản thiết kế của EPIC-039A` có PRB, CR, SL (ít nhất 2 cách cho mỗi phần), OPT và thiết kế chọn cho: đệm theo cảnh (dấu vân tay, định dạng đoạn, chuyển cảnh vắt qua ranh giới, phụ đề, âm thanh), cú pháp (tên hiệu ứng, một hệ đơn vị, `note`, mặc định ở gói, mốc theo lời, `shots` mặc định), và cách chuyển video cũ (CR-1, C3)
-- [ ] 2. Có số đo dựng toàn bộ của VP-025_vi (giây, máy phiên) làm mốc cho CR-1 (CR-2)
-- [ ] 3. Các chọn lựa cần owner duyệt (gói mới, đổi định dạng cảnh làm đổi video đã duyệt) ghi thành câu hỏi `Q-nnn` trong `Docs/README.md` §5 (CR-3)
+- [ ] 1. `D-205` có PRB, CR, SL (ít nhất 2 cách cho mỗi phần), OPT và thiết kế chọn cho: đệm theo cảnh (dấu vân tay, định dạng đoạn, chuyển cảnh vắt qua ranh giới, phụ đề, âm thanh), cú pháp (tên hiệu ứng, một hệ đơn vị, `note`, mặc định ở gói, mốc theo lời, `shots` mặc định), và cách chuyển video cũ (CR-1, C3)
+- [ ] 2. Có số đo dựng toàn bộ của VP-025_vi (giây, máy phiên) và hồ sơ thời gian theo bước (vẽ, bộ lọc, mã hóa, trộn tiếng) làm mốc cho CR-1 và cho C (CR-2)
+- [ ] 3. Các chọn lựa cần owner duyệt ghi thành câu hỏi `Q-nnn` trong `Docs/README.md` §5, ít nhất: hệ đơn vị chọn; chuyển các video owner đã duyệt sang cách viết mới; tên hiệu ứng có đổi chữ trong tài liệu kênh không (CR-3)
 - [ ] 4. Thứ tự và phạm vi của D, E, F, G chốt, để Planner điền DoR của chúng (CR-4)
 
 ## 4. Approach
@@ -69,9 +69,9 @@ Owner chọn C (2026-12-03): làm cả dựng lại theo cảnh lẫn sửa cú 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | `tools/vidkit` (VP-025_vi) | chạy `video-build --quality final` hai lần, ghi giây | có mốc thời gian dựng |
-| 2 | `Docs/Decisions/` (bản thiết kế mới) | viết từ `.agents/templates/decision.md` | bản ghi Proposed |
-| 3 | `tools/vidkit/docs/SPEC.md` | thêm dòng `VK-nn` mới | SPEC khớp bản thiết kế của EPIC-039A |
+| 1 | `tools/vidkit` (VP-025_vi) | chạy `video-build --quality final` hai lần, ghi giây; chạy lại với `python3 -m cProfile` để có thời gian theo bước | có mốc và hồ sơ thời gian |
+| 2 | `Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md` | điền §1 đến §3 (đã giữ số, trạng thái Proposed) | bản ghi đủ |
+| 3 | `tools/vidkit/docs/SPEC.md` | thêm dòng `VK-nn` mới ở trạng thái `S` (chưa làm, được miễn kiểm truy vết); task D đến G đổi sang `B` cùng test của chúng; không thêm vào `PENDING` (cần owner) | SPEC khớp D-205 |
 | 4 | `Docs/README.md` §4, §5 | dòng bản thiết kế và các Q | sổ cập nhật |
 
 ### 4.3 Conditional handling and stop conditions
@@ -81,7 +81,7 @@ Owner chọn C (2026-12-03): làm cả dựng lại theo cảnh lẫn sửa cú 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| bản thiết kế EPIC-039A viết ở `Docs/Decisions/` | bản thiết kế |
+| `Docs/Decisions/D-205_vidkit-scene-cache-syntax-infra.md` | bản thiết kế |
 | `tools/vidkit/docs/SPEC.md` | yêu cầu mới |
 
 ## 6. Verification
