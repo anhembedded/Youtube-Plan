@@ -62,10 +62,10 @@
 | `VA-01` | Bộ `Character Bundles` (`gemma/`, `cap/`, `ref_plates`) | `[T5-RECONSTRUCTION]` | `Contextual` · `Synthesized` (`Zodiac Urban Pop`, `BP-20`) · `0%` trẻ em (`R-47`) | Tự tạo `100%` (`C1`, `D-207`) | `🟢 CLEARED` | `Sẵn sàng (6/6 bundles)` |
 | `VA-02` | Bối cảnh & Master Frames gốc của Pilot 01 (`MF-01..MF-10`, `MF-01B`, `MF-04B`, `MF-05A` trong `assets/images/`) | `[T5-RECONSTRUCTION]` | `Explanatory` · `Synthesized` · `1024×576` nâng tỷ lệ `1920×1080` tách lớp `2.5D` | Tự tạo `100%` (`C1`, Owner gen) | `🟢 CLEARED` | `Đã lưu đủ 100% (assets/images/)` |
 | `VA-03` | Giọng thoại `Jessica` (`Gemma`) & `Mark` (`Cap`) bản Long (`VO-L01..L03` + `18` clip thoại tách nhịp trong `assets/audio/`) | `[T4-EXPLANATORY]` | `Direct Proof` (phát âm & sắc thái `CH-6`, `65.46s` thực đo) · ElevenLabs | Tài khoản dự án (`D-006`, `"Narration: AI voice"`) | `🟢 CLEARED` | `Đã lưu đủ bản Long (chờ Short 9:16 sau)` |
-| `VA-04` | Bộ `7/7` Foley SFX tự tổng hợp qua ElevenLabs (`SFX-01..07` trong `assets/audio/sfx/`) + `SFX-25` phòng tĩnh (`Docs/Resources/Audio/SFX/`) | `[T6-CONTEMPORARY]` | `Contextual` (môi trường đời thường sạch `0%` bản quyền thứ ba) | Owner tự tạo bằng ElevenLabs (`D-039`, `D-100`) + kho dự án `CC0` | `🟢 CLEARED` | `SFX 7/7 + phòng tĩnh sẵn sàng (BGM-01 tùy chọn)` |
+| `VA-04` | Bộ `7/7` Foley SFX (`assets/audio/sfx/`) + `2` bản nhạc acoustic `BGM-01` & `AUD-END` (`assets/audio/music/`) + `SFX-25` phòng tĩnh (`Docs/Resources/Audio/SFX/`) | `[T6-CONTEMPORARY]` | `Contextual` (môi trường & nhạc nền sitcom sạch `0%` bản quyền thứ ba) | Owner tự tạo bằng ElevenLabs (`D-039`, `D-100`) + kho dự án `CC0` | `🟢 CLEARED` | `SFX 7/7 + BGM-01 + AUD-END đã lưu đủ` |
 
 - **Kết luận Độ phủ Thị giác (`Visual Storytelling Coverage`):**
-  - *Tổng quan tư liệu sạch (`🟢 CLEARED`):* `VA-01..04` cho bản **Long 16:9** đều đã đạt `🟢 CLEARED` với file vật lý lưu tại kho (`0` tài sản bên thứ ba chưa xác minh); riêng `BGM-01` để ở mức **tùy chọn bổ sung** nếu Owner muốn thêm nhạc nền lo-fi ngoài lớp Foley môi trường (`SFX-04`, `SFX-05`, `SFX-06`).
+  - *Tổng quan tư liệu sạch (`🟢 CLEARED`):* Toàn bộ **`VA-01..04`** (bao gồm `SFX-01..07`, `BGM-01`, `AUD-END`, `MF-01..MF-10` và `VO-L01..L03`) đều đã **`🟢 CLEARED`** với tệp vật lý lưu tại kho (`0` tài sản bên thứ ba chưa xác minh). Chỉ còn chờ `MF-11` & `VO-L04` tự tạo cho phần `Phase 02 + Phase 04`.
   - *Đánh giá độ phủ:* `SUFFICIENT WITH T4-T5 VISUAL LANGUAGE` (bản Long 16:9 đủ điều kiện `Assembly Test` và tiến tới `QG-7 PASS` / `HG-2`).
 
 ---

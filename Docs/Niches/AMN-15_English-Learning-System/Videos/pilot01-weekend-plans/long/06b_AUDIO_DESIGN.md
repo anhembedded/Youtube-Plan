@@ -19,8 +19,8 @@
 | `SFX-06` | `B06–B07` | Không khí phố sáng + chợ nghệ thuật ngoài trời rộn ràng nhẹ | Owner gen ElevenLabs: `SFX-06_street-market_take2.mp3` (`10.88s`, `-38.2 LUFS`; `take1`: `-39.3 LUFS`) | `🟢 CLEARED` |
 | `SFX-07` | `B08` | Tiếng gõ cửa gỗ 2 nhịp (`0..1.35s`) + *ting* dịu (`1.45..2.85s`) sau `7.0s` | Owner gen ElevenLabs: `SFX-07_door-knock-chime_take2.mp3` (`2.88s`, `-29.2 LUFS`; `take1`: `-35.2 LUFS`) | `🟢 CLEARED` |
 | `SFX-25` | `B08` | Nền phòng văn phòng yên tĩnh dưới `7.0s` Free Response | Kho dùng chung dự án: `Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3` (`-38 dB`, ElevenLabs dự án) | `🟢 CLEARED` |
-| `BGM-01` | `B01–B08` | Nhạc nền lo-fi acoustic nhẹ *(tùy chọn bổ sung nếu Owner muốn lót thêm dưới Foley)* | Chờ Owner gen nếu cần thêm nhạc nền; Assembly Test `v1` dùng sạch lớp Foley môi trường | `🟡 Tùy chọn` |
-| `AUD-END` | `B09` (`MF-11` & `END-01`) | Nhạc hiệu kết tập **AMN-15 (`12–15s`)** — acoustic guitar + marimba / soft beat ấm áp vui tươi kết mở, dùng lại cho mọi tập dài | **Owner gen ElevenLabs Music/SFX (2026-12-03)** theo prompt bên dưới | `⚪ Cần gen` |
+| `BGM-01` | `B01–B08` | Nhạc nền acoustic ấm nhẹ (`44.1 kHz stereo`, ducking dưới thoại `-24 dB`, ngắt theo Silence Map) | Owner gen ElevenLabs (`2026-12-04`): `assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3` (`30.04s`, `-15.1 LUFS`, `Peak -1.2 dBFS`) | `🟢 CLEARED` |
+| `AUD-END` | `B09` (`MF-11` & `END-01`) | Nhạc hiệu kết tập **AMN-15 (`30.04s`)** — acoustic guitar tươi vui kết mở, dùng lại giữa các tập dài | Owner gen ElevenLabs (`2026-12-04`): `assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3` (`30.04s`, `-14.5 LUFS`, `Peak -1.1 dBFS`) | `🟢 CLEARED` |
 
 ### Prompt tạo `AUD-END` (ElevenLabs — chọn duration `15.0 s`)
 ```text
