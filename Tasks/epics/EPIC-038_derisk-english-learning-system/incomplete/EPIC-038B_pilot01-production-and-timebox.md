@@ -76,9 +76,8 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã nhận và kiểm duyệt **đạt đủ khung `MF-06..MF-10`** (`MF-09` phố nắng ôm cuộn tranh `9c4bc116`, `MF-10` POV bàn làm việc sạch chữ `368f5d83`, giữ `1784a3f7` có bubble làm dự phòng ở `alternates/`), nâng tổng số khung đã lưu tại `assets/images/` lên đủ **`MF-01..MF-10`** (`11/11`). Owner đang gen lại `6` cảnh đầu để nâng đồng bộ hơn nữa.
+- **Last verified result (`2026-12-03`):** Đã nhận, kiểm duyệt và lưu bộ **5 khung mới nâng cấp cho `S02–S05`** (`MF-02` laptop chỉ còn biểu tượng `!` đồng bộ 100% bàn làm việc với `MF-03B`, `MF-03A` Gemma nhìn điện thoại ở hành lang khớp *"Huh? A text?"*, `MF-04B` sofa mưa full-bleed, `MF-05` cảnh rộng quán cà phê sạch chữ; các bản cũ giữ tại `assets/images/alternates/`), hoàn tất `100%` bộ ảnh Master Frame **`MF-01..MF-10`** (`12` ảnh chính + `alternates/`) trong `assets/images/`.
 - **Unchecked criteria:**
-  - Chờ nhận bộ `6` cảnh đầu mới Owner đang gen lại để kiểm & thay vào `assets/images/` nếu tốt hơn.
-  - `VA-04` (`SFX-01..07` + `BGM-01` `CC0`) và `3` block thoại ElevenLabs (`long/en/05b`, `short/en/05b`) chờ hoàn tất trước `QG-7 PASS` & `HG-2`.
-- **Blocker:** Chờ Owner gửi bộ `6` cảnh đầu mới, audio ElevenLabs (`05b`) và chốt file `VA-04` (`CC0`).
-- **Next action:** Đối chiếu bộ `6` cảnh đầu mới của Owner, cập nhật `VA-02`/`VA-04` + bảng `MF-08A/B` trong `long/06`, chạy `QG-7 PASS` → `HG-2` → dựng `.mkv`.
+  - `3` block thoại ElevenLabs (`long/en/05b`, `short/en/05b`) và `VA-04` (`SFX-01..07` + `BGM-01` `CC0`/tự gen) chờ hoàn tất trước `QG-7 PASS` & `HG-2`.
+- **Blocker:** Chờ Owner gửi file audio thoại ElevenLabs (`05b`) và file `VA-04` (`SFX-01..07` + `BGM-01` `CC0`).
+- **Next action:** Kiểm file audio ElevenLabs + `VA-04`, cập nhật `VA-02`/`VA-04` + bảng `MF-08A/B` trong `long/06`, chạy `QG-7 PASS` → xin Owner duyệt `HG-2` → dựng `.mkv` bằng `vidkit.comic`.
