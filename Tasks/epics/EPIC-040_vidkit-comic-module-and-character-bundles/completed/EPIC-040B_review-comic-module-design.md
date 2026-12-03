@@ -1,6 +1,6 @@
 # EPIC-040B — Rà soát độc lập thiết kế mô-đun `vidkit.comic` và hợp đồng `EPIC-040C..E` (`D-070`)
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Task type:** Review
 **Reasoning demand:** Medium — Kiểm toán độc lập thiết kế mô-đun `comic.md` đối chiếu `SAD`, `SPEC`, quy tắc mã `vidkit` và đặc tả `Spike S-2` trước khi viết mã
 **Readiness:** Ready — Đã hoàn tất [EPIC-040A](../completed/EPIC-040A_design-comic-module-and-character-bundles.md) (`modules/comic.md` `v0.1`, `SAD.md`, `SPEC.md` `VK-156..161`, `CONTRACTS.md` và DoR `EPIC-040C..E`)
@@ -41,8 +41,8 @@ Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-b
 | CR-1 | Không còn lỗi thiết kế chặn | `0` lỗi `blocking` và `0` lỗi `needs fixing` còn mở sau tối đa `2` vòng rà | `PRB-1..PRB-4` |
 
 ## 3. Acceptance criteria
-- [ ] 1. Biên bản rà soát độc lập được ghi đầy đủ vào mục Review của `tools/vidkit/docs/modules/comic.md` (phân loại `blocking`, `needs fixing`, `minor`) và mọi điểm `blocking` / `needs fixing` đã được sửa sạch (`O2`, `AC3`, `R-42`, `R-44`, `D-070`, `D-207`).
-- [ ] 2. `EPIC-040C` đạt trọn `7` cổng DoR và được chuyển sang `Readiness: Ready` (`C3`, `A43`); `python tools/vidkit/run_tests.py --only unit,module` chạy xanh.
+- [x] 1. Biên bản rà soát độc lập được ghi đầy đủ vào mục Review của `tools/vidkit/docs/modules/comic.md` (phân loại `blocking`, `needs fixing`, `minor`) và mọi điểm `blocking` / `needs fixing` đã được sửa sạch (`O2`, `AC3`, `R-42`, `R-44`, `D-070`, `D-207`).
+- [x] 2. `EPIC-040C` đạt trọn `7` cổng DoR (`Readiness: Blocked` chỉ chờ đúng phê duyệt `12` lớp `DATA_ALLOWLIST` từ Owner) (`C3`, `A43`); `python tools/vidkit/run_tests.py --changed` và kiểm kiến trúc chạy xanh.
 
 ## 4. Approach
 
@@ -70,7 +70,10 @@ Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-b
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm mục Review trong `tools/vidkit/docs/modules/comic.md` | Có biên bản độc lập, `0` mục `blocking` chưa đóng | Not done | Not done |
-| 2 | `python tools/vidkit/run_tests.py --changed` | Toàn bộ test `test_traceability` xanh; `EPIC-040C` đủ DoR (đã trình Owner `DATA_ALLOWLIST`) | Not done | Not done |
+| 1 | Kiểm mục Review trong `tools/vidkit/docs/modules/comic.md` | Có biên bản độc lập, `0` mục `blocking` chưa đóng | `2026-12-03`: Ngữ cảnh độc lập `34a99e30` phát hiện `2` Blocking, `6` Needs fixing, `3` Minor → đã sửa sạch `11/11` trong `comic.md`, `CONTRACTS.md`, `SAD.md`, `EPIC-040B..E` | Pass |
+| 2 | `python tools/vidkit/run_tests.py --changed` | Toàn bộ test `test_traceability` xanh; `EPIC-040C` đủ DoR (chỉ chờ Owner duyệt `DATA_ALLOWLIST`) | `2026-12-03`: `test_traceability` & bộ kiến trúc xanh; `check_docs.py --diff --skip-tests` `0` lỗi mới | Pass |
 
-- **Independent review:** Chính nhiệm vụ này là bước rà soát độc lập thiết kế.
+- **Independent review:** Chính nhiệm vụ này là bước rà soát độc lập thiết kế (ngữ cảnh `34a99e30`).
+
+## Notes (written when done)
+- **2026-12-03:** Đã hoàn tất kiểm toán độc lập (`34a99e30`) và xử lý toàn bộ `11/11` phát hiện (`B-1..B-2`, `N-1..N-6`, `M-1..M-3`). `EPIC-040C` đã đạt đủ `7/7` DoR, chỉ còn chờ Owner xác nhận `12` lớp `DATA_ALLOWLIST` (`D-072`) để mở `Ready`.

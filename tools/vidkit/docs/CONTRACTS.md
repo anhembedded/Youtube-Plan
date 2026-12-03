@@ -140,7 +140,7 @@ Quy tắc:
 | `Registry` (đã cài) | `core` | `register`, `get`, `names` | `DictRegistry` | VK-14 |
 | `Easing`, `Interpolator` (đã cài) | `core` | `value`; `blend` | `SmoothStep`, `LinearEasing`, `SpringEasing`; `LinearInterpolator` | VK-09 |
 | `CropPlanner`, `CropPath`, `Camera`, `CameraFactory`, `ImageSampler` (đã cài) | `core` | `plan`, `whole_image`; `crop_at`; `crop_at`, `transform_at`; `build`; `sample` | `FocusCropPlanner`, `FixedPointCropPath`, `ImageCamera`, `PlannedCameraFactory`, `PaddedLanczosSampler` | VK-06, VK-07 |
-| `PanelFrameLayout`, `LayerDecomposer`, `CharacterBundleSource` (hợp đồng đích `EPIC-040C..E`) | `comic` | `panel_polygon`/`draw`; `decompose`; `load`, `list_ids` | `PolygonPanelLayout`; `OpenCvLayerDecomposer`/`PillowLayerDecomposer`; `assets.FileCharacterBundleSource`, `InMemoryCharacterBundleSource` | VK-156..160 |
+| `PanelFrameLayout`, `LayerDecomposer`, `MasterFrameMotion`, `ComicSpeechRenderer`, `ComicFxEffect`, `CharacterBundleSource` (hợp đồng đích `EPIC-040C..E`) | `comic` | `panel_polygon`/`draw`; `decompose`; `comic_tag`/`draw`; `text`/`bounds`/`draw`; `comic_tag`/`draw`; `load`, `list_ids` | `PolygonPanelLayout`; `OpenCvLayerDecomposer`/`PillowLayerDecomposer`; `MasterFrameMotionLayer`; `VectorSpeechBubbleLayer`/`ExtractedBubbleOverlayLayer`/`ComicSfxTextLayer`; `ManpuOverlayLayer`/`SpeedLinesLayer`/`ImpactFrameLayer`/`ColorShiftLayer`/`DeadpanHoldLayer`; `assets.FileCharacterBundleSource`, `InMemoryCharacterBundleSource` | VK-156..161 |
 
 ### 5.3. Hợp đồng từng cổng
 Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện là điều bên cài đặt bảo đảm. Đơn vị: điểm ảnh, giây, trừ khi nói khác. **Lỗi ở mức cổng** là một lớp con của `VidkitError` nêu tệp (mô-đun khai báo cổng không nhập được lỗi của bộ cài đặt); lớp lỗi cụ thể của từng bộ cài đặt ghi ở bảng sau và bộ test hợp đồng chỉ kiểm "lớp con của `VidkitError` có nêu tệp".
@@ -203,6 +203,12 @@ Tiền điều kiện là điều bên gọi bảo đảm; hậu điều kiện 
 | `Registry.get(name)` (đã cài) | — | trả **nhà máy**, bên gọi gọi nó với đối số của mình | `VidkitError` liệt kê tên đang có khi không thấy |
 | `Registry.names()` (đã cài) | — | danh sách tên đã sắp xếp | — |
 | `ClipBuilder.build(request)` | — | trả `BuildResult`; thứ tự: nạp ảnh, lint, dựng, kiểm, ghi manifest | `LintFailed` trước khi dựng; `CheckFailed` sau khi dựng; lỗi của mô-đun khác |
+| `PanelFrameLayout.panel_polygon(t, size)`, `bounds(t, ctx, size)` (hợp đồng đích `EPIC-040C`) | `comic`: `t` giây cảnh, `size` chẵn >= 2 | trả đa giác tọa độ tỉ lệ `0..1` và `Rect \| None`; vẽ giữ alpha sạch trên biên cắt | `ComicError` |
+| `LayerDecomposer.decompose(base, spec, masks)` (hợp đồng đích `EPIC-040C`) | `comic`: `base` (`Picture`), `spec` (`MasterFrameSpec`), `masks` (`dict[str, Picture]`) | trả `(inpainted_bg_plate, fg_cutout_layers)` tất định; không I/O tệp | `ComicError` |
+| `MasterFrameMotion.comic_tag()`, `bounds(t, ctx, size)` (hợp đồng đích `EPIC-040C`) | `comic`: nhận `Picture` đã nạp từ `ImageSource` | trả `ComicMotionTag` và `Rect \| None`; chuyển động `2.5D` tất định | `ComicError` |
+| `ComicSpeechRenderer.comic_tag()`, `bounds(t, ctx, size)` (hợp đồng đích `EPIC-040D`) | `comic`: nội dung thoại đọc qua `Layer.text` | trả `ComicMotionTag` và hộp bao thật `Rect \| None` cho `qa` | `ComicError` |
+| `ComicFxEffect.comic_tag()`, `bounds(t, ctx, size)` (hợp đồng đích `EPIC-040D`) | `comic`: nhận `Picture` đã nạp nếu là `Manpu` ảnh | trả `ComicMotionTag` (gắn `disruptive` / `min_silence_seconds`) và `Rect \| None` | `ComicError` |
+| `CharacterBundleSource.load(character_id)`, `list_ids()` (hợp đồng đích `EPIC-040E`) | `comic`: `character_id` khác rỗng | trả `CharacterBundle` hợp lệ với đường dẫn `Path`; `assets` cài đọc đĩa | `ComicError` |
 
 **Lỗi cụ thể của bộ cài đặt hiện có:** `FileFontSource` → `FontNotFound`; `ImageStore` → `AssetError`, `ImageTooLarge`; `FfmpegEncoder`, `FfprobeProbe`, `FfmpegInfoProbe` → `MediaError`, `ToolNotFound`; `project` → `LintFailed`, `CheckFailed` (qua `qa`).
 

@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — Cài đặt hình học mặt nạ khung đa giác giữ kênh alpha (`FullBleed`, `DiagonalSplit`, `InsetPanel`, `PanelBreaking`), thuật toán tách lớp `MasterFrame` kèm bù nền OpenCV/Pillow (`D-116`) và chuyển động `2.5D` tương thích `VK-145`
-**Readiness:** Blocked — Đã điền đủ DoR từ `EPIC-040A`; chỉ chờ [EPIC-040B](EPIC-040B_review-comic-module-design.md) duyệt thiết kế và Owner duyệt danh sách `12` lớp `DATA_ALLOWLIST` (`VK-49`)
+**Readiness:** Blocked — Đã điền đủ DoR từ `EPIC-040A`; chỉ chờ [EPIC-040B](../completed/EPIC-040B_review-comic-module-design.md) duyệt thiết kế và Owner duyệt danh sách `12` lớp `DATA_ALLOWLIST` (`VK-49`)
 **Source:** [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) ([SRC-550](../../../../Docs/README.md#7-source-register), [SRC-551](../../../../Docs/README.md#7-source-register))
 **Risk:** 🔴 — Lỗi làm mất kênh alpha ở ranh giới ô chéo hoặc làm sai vân tay cảnh `VK-145` sẽ ảnh hưởng toàn bộ dựng `Spike S-2`
 **Size:** M — Khởi tạo cây `tools/vidkit/vidkit/comic/` (`contracts/`, `models/`, `impl/panels/`, `impl/layers/`) và `tests/unit/comic/`, `tests/module/comic/` cho `VK-156`, `VK-157`
 **Epic:** [EPIC-040](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-040A](../completed/EPIC-040A_design-comic-module-and-character-bundles.md), [EPIC-040B](EPIC-040B_review-comic-module-design.md) & owner duyệt `DATA_ALLOWLIST` (`12` lớp)
+**Depends on:** [EPIC-040A](../completed/EPIC-040A_design-comic-module-and-character-bundles.md), [EPIC-040B](../completed/EPIC-040B_review-comic-module-design.md) & owner duyệt `DATA_ALLOWLIST` (`12` lớp)
 
 ---
 
@@ -29,7 +29,7 @@ Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-b
 | [test_dependencies.py](../../../../tools/vidkit/tests/module/architecture/test_dependencies.py) & [test_classes.py](../../../../tools/vidkit/tests/module/architecture/test_classes.py) | `PURE`, `ALLOWED`, `DATA_ALLOWLIST` | Authoritative | Hiện hành |
 
 ### 1.4 Scope
-- **In-scope:** Tạo `tools/vidkit/vidkit/comic/` (`__init__.py`, `contracts/`, `models/`, `impl/panels/`, `impl/layers/`); đăng ký `comic` vào `PURE` và `ALLOWED["comic"] = {"core", "scene"}` trong `test_dependencies.py`; thêm các lớp `models/` đã được Owner duyệt vào `DATA_ALLOWLIST` trong `test_classes.py`; nâng `VK-156`, `VK-157` từ `S` lên `B` trong `SPEC.md` cùng lúc với bài kiểm `unit` (`tests/unit/comic/`) và `module` (`tests/module/comic/`, `LayerContract` + test hồi quy `VK-145` alpha/vân tay); nâng `EPIC-040D` lên `Ready`.
+- **In-scope:** Tạo `tools/vidkit/vidkit/comic/` (`__init__.py`, `contracts/`, `models/` gồm đủ `12` lớp bất biến/lỗi để khớp `test_classes.py` dòng 94, `impl/panels/`, `impl/layers/`); đăng ký `comic` vào `PURE` và `ALLOWED["comic"] = {"core", "scene"}` trong `test_dependencies.py`; thêm đủ `12` lớp đã được Owner duyệt vào `DATA_ALLOWLIST` trong `test_classes.py`; nâng `VK-156`, `VK-157` từ `S` lên `B` trong `SPEC.md` cùng lúc với bài kiểm `unit` (`tests/unit/comic/`) và `module` (`tests/module/comic/`, `LayerContract`, `LayerDecomposerContract` + test hồi quy `VK-145` alpha/vân tay); nâng `EPIC-040D` lên `Ready`.
 - **Out-of-scope:** `SpeechBubble`, `ComicSfxText`, `Manpu` và hiệu ứng chữ ký (`EPIC-040D`..`E`); bộ đọc `FileCharacterBundleSource` và nối dây `intent`/`qa`/`project` (`EPIC-040E`).
 - **Invariants to preserve:** Tối đa `400` dòng/tệp, `40` dòng/hàm; mọi lớp có hành vi kế thừa `abc.ABC` ở `contracts/` kèm docstring `>>>` (`VK-40`); `comic` chỉ nhập `core` và `scene` qua gói gốc; `0` hằng số kênh `AMN-15` (`D-076`); không lưu lambda/closure trên thuộc tính (`VK-145`); luôn có đường lùi CPU Pillow khi thiếu `OpenCV` (`D-116`).
 
@@ -68,7 +68,7 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py --module comic` | Toàn bộ test `VK-156..157`, `LayerContract` và bài kiểm kiến trúc xanh | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py --module comic` & `python -m unittest discover -s tools/vidkit/tests/module/architecture -t tools/vidkit` | Toàn bộ test `VK-156..157`, `LayerContract`, `LayerDecomposerContract` và kiểm kiến trúc (`test_dependencies`, `test_classes`, `test_traceability`) xanh | Not done | Not done |
 | 2 | `python tools/vidkit/run_tests.py --full` | Cả `4` tầng test xanh | Not done | Not done |
 
 - **Independent review:** Thực hiện chung cho nhóm `3` task `C..E` tại [EPIC-040F](EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).

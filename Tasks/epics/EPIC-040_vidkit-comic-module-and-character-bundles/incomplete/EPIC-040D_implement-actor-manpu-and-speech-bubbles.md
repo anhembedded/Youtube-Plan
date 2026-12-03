@@ -69,7 +69,7 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py --module comic` | Toàn bộ bài kiểm `VK-158`, `VK-159` và hợp đồng `Layer` đạt | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py --module comic` & `python -m unittest discover -s tools/vidkit/tests/module/architecture -t tools/vidkit` | Toàn bộ bài kiểm `VK-158`, `VK-159`, `LayerContract` và kiểm kiến trúc đạt | Not done | Not done |
 | 2 | `python tools/vidkit/run_tests.py --full` | Cả `4` tầng test xanh | Not done | Not done |
 
 - **Independent review:** Thực hiện tại [EPIC-040F](EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).

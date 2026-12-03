@@ -90,7 +90,7 @@
 | 2 | `python tools/vidkit/run_tests.py --changed` | Toàn bộ test truy vết & kiến trúc liên quan chạy xanh | `2026-12-03`: `module/architecture/test_traceability: 3 tests, OK` | Pass |
 | 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới trong các tệp tài liệu và task hợp đồng của `EPIC-040` | `2026-12-03`: `0` lỗi trên vùng diff (`1` lỗi có sẵn ngoài phạm vi `.agents/skills/use-vidkit/SKILL.md` vượt trần `15.0 KB`) | Pass |
 
-- **Independent review:** Thực hiện ngay ở nhiệm vụ kế tiếp [EPIC-040B](../incomplete/EPIC-040B_review-comic-module-design.md) (`D-070`, `Readiness: Ready`).
+- **Independent review:** Thực hiện ngay ở nhiệm vụ kế tiếp [EPIC-040B](EPIC-040B_review-comic-module-design.md) (`D-070`, `Done`).
 
 ## Notes (written when done)
 - **2026-12-03:** Đã hoàn tất thiết kế `tools/vidkit/docs/modules/comic.md` (`v0.1`) theo kiến trúc **Master-Frame-First & Layer Decomposition** ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), [SRC-551](../../../../Docs/README.md#7-source-register)), cập nhật đồng bộ `SAD.md`, `CONTRACTS.md`, `SPEC.md` (`VK-156..161` mức `S`), `modules/README.md`, `docs/README.md`, điền DoR `EPIC-040C..E` (`Blocked` chờ `040B` + Owner duyệt `12` lớp `DATA_ALLOWLIST`) và chuyển `EPIC-040B` sang `Ready`.

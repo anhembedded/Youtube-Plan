@@ -1,12 +1,12 @@
-# EPIC-040E — Cài đặt `impl/fx/` Đợt 1, nối dây `intent`/`qa` (`LINT-COMIC-SPLIT-ATTENTION`)/`project` và tạo `2` Gói Nhân vật `gemma/`, `cap/` (`VK-160`, `VK-161`)
+# EPIC-040E — Nối `FileCharacterBundleSource` (`assets/`), `intent`/`qa` (`LINT-COMIC-SPLIT-ATTENTION`)/`project` và tạo `2` Gói Nhân vật `gemma/`, `cap/` (`VK-160`, `VK-161`)
 
 **Status:** 🔵 Backlog
 **Task type:** Execution
-**Reasoning demand:** High — Tích hợp xuyên suốt `vidkit.comic` vào `intent`, `niche`/`assets`, `qa` và gốc ghép nối `project`, đồng thời khởi tạo `2` gói dữ liệu nhân vật đầu tiên khớp `AMN15_Character_Canon_v1.json`
+**Reasoning demand:** High — Tích hợp xuyên suốt `vidkit.comic` vào `intent`, `assets`, `qa` và gốc ghép nối `project`, đồng thời khởi tạo `2` gói dữ liệu nhân vật đầu tiên khớp `AMN15_Character_Canon_v1.json`
 **Readiness:** Blocked — Đã điền đủ DoR từ `EPIC-040A`; chờ hoàn tất [EPIC-040D](EPIC-040D_implement-actor-manpu-and-speech-bubbles.md)
 **Source:** [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) ([SRC-550](../../../../Docs/README.md#7-source-register), [SRC-551](../../../../Docs/README.md#7-source-register))
-**Risk:** 🟡 — Quên đăng ký khóa mới vào danh mục khóa `VK-98` hoặc quên cập nhật `USAGE.md` sẽ làm gãy kiểm tra tích hợp
-**Size:** M — Cài đặt `impl/fx/`, bộ đọc `Character Bundle`, luật `LINT-COMIC-SPLIT-ATTENTION`, nối `project`/`intent`, cập nhật `USAGE.md` và tạo `characters/gemma/`, `characters/cap/`
+**Risk:** 🟡 — Quên đăng ký khóa mới vào danh mục khóa `VK-98`/`docs/fx/KEYS.md`/`docs/schema/*.json` hoặc quên cập nhật `USAGE.md` sẽ làm gãy kiểm tra tích hợp
+**Size:** M — Cài đặt `FileCharacterBundleSource`, luật `LINT-COMIC-SPLIT-ATTENTION`, nối `project`/`intent`, cập nhật `USAGE.md` và tạo `characters/gemma/`, `characters/cap/`
 **Epic:** [EPIC-040](../README.md)
 **Gate:** De-risk
 **Depends on:** [EPIC-040D](EPIC-040D_implement-actor-manpu-and-speech-bubbles.md)
@@ -16,7 +16,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-Nhiệm vụ cuối của nhóm cài đặt Đợt 1: hoàn thiện các hiệu ứng chữ ký cần cho `Spike S-2` (`speed_lines`, `color_shift`, `pink_glitch`, `deadpan_freeze`), nối `vidkit.comic` vào tầng ý định `intent`, bộ kiểm `qa` (`LINT-COMIC-SPLIT-ATTENTION` bảo vệ *Quy tắc Tách nhịp Nghe – Nhìn*) và gốc ghép nối `project`, đồng thời tạo `2` thư mục `Character Bundle` đầu tiên cho `Gemma` và `Cap`.
+Nhiệm vụ cuối của nhóm cài đặt Đợt 1: nối `vidkit.comic` (các lớp `panels/`, `layers/`, `speech/`, `fx/` đã cài ở `040C..D`) vào bộ đọc đĩa `FileCharacterBundleSource` (`assets/`), tầng ý định `intent`, bộ kiểm `qa` (`LINT-COMIC-SPLIT-ATTENTION` bảo vệ *Quy tắc Tách nhịp Nghe – Nhìn* & khoảng lặng `CH-6`) và gốc ghép nối `project`, đồng thời tạo `2` thư mục `Character Bundle` đầu tiên cho `Gemma` và `Cap` (với preset ánh xạ tới `ColorShiftLayer`, `DeadpanHoldLayer`, `SpeedLinesLayer`).
 
 ### 1.2 Core problems (PRB-3, PRB-4)
 Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-bundles.md#12-core-problems-prb-1prb-4) (`PRB-3`, `PRB-4`).
@@ -30,7 +30,7 @@ Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-b
 | [SPEC.md](../../../../tools/vidkit/docs/SPEC.md) | `VK-160`, `VK-161` | Authoritative | Sau `EPIC-040D` |
 
 ### 1.4 Scope
-- **In-scope:** Cài đặt `impl/fx/`, bộ nạp `FileCharacterBundleSource` ở `assets/`, quy tắc `LINT-COMIC-SPLIT-ATTENTION` trong `qa`, mở rộng từ khóa trong `intent` & `VK-98`, nối dây tại `project`, cập nhật `test_dependencies.py` & `test_ai_first_capabilities.py`, cập nhật `tools/vidkit/docs/USAGE.md` (giữ nguyên dung lượng `use-vidkit/SKILL.md` dưới trần `15 KB`), tạo `Docs/Niches/AMN-15_English-Learning-System/Channel/characters/gemma/` và `cap/`, viết test tích hợp `2s` và nâng `EPIC-040F` lên `Ready`.
+- **In-scope:** Cài đặt bộ nạp `FileCharacterBundleSource` ở `assets/`, quy tắc `LINT-COMIC-SPLIT-ATTENTION` trong `qa`, mở rộng từ khóa trong `intent` & `VK-98` (đồng bộ `standard_layer_registry`, `docs/fx/KEYS.md` và `docs/schema/*.json` cho `test_ai_first_capabilities.py`), nối dây tại `project`, cập nhật `test_dependencies.py` & `test_ai_first_capabilities.py`, cập nhật `tools/vidkit/docs/USAGE.md` (giữ nguyên dung lượng `use-vidkit/SKILL.md` dưới trần `15 KB`), tạo `Docs/Niches/AMN-15_English-Learning-System/Channel/characters/gemma/` và `cap/` (`profile.json`, `voice.json`, `signature_fx.json`, `ref_plates/`), viết test tích hợp `2s` và nâng `EPIC-040F` lên `Ready`.
 - **Out-of-scope:** `4` gói nhân vật còn lại (`rio, leo, archer, libby` — thuộc `EPIC-040G` sau cổng `S-2`).
 - **Invariants to preserve:** Chỉ `project` làm gốc ghép nối nhập bộ cài đặt cụ thể (`D-069`); `LINT-COMIC-SPLIT-ATTENTION` kèm `pointer` và `fix` rõ ràng (`VK-42`, `D-196`); không lưu hằng số của `Gemma` hay `Cap` trong `tools/vidkit/`.
 

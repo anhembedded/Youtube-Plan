@@ -4,7 +4,7 @@
 
 ## At a glance
 - **Vấn đề:** cảnh hiện nay là hàm đóng chỉ dựng được, không nhìn vào trong được; trạng thái dùng chung làm khung hình không thuần; mọi thứ nằm trong một tệp `render_lib.py` (756 dòng) và các `segments.py` rời.
-- **Giải pháp:** mười một mô-đun xếp tầng, phụ thuộc một chiều. Cảnh là danh sách lớp có siêu dữ liệu (khoảng thời gian, hộp bao, có chuyển động không, dòng nguồn) để kiểm lỗi mà không dựng. Hiệu ứng, chuyển cảnh, ngách và tình huống mẫu là phần cắm thêm được.
+- **Giải pháp:** mười hai mô-đun xếp tầng, phụ thuộc một chiều. Cảnh là danh sách lớp có siêu dữ liệu (khoảng thời gian, hộp bao, có chuyển động không, dòng nguồn) để kiểm lỗi mà không dựng. Hiệu ứng, chuyển cảnh, ngách và tình huống mẫu là phần cắm thêm được.
 - **Không làm:** giao diện đồ họa, tạo AI (SPEC §5).
 - **Giới hạn:** Python, Pillow, ffmpeg; Windows và Linux. Hỗ trợ tăng tốc phần cứng GPU (NVENC/AMF/QSV) và thư viện tùy chọn (OpenCV, NumPy) kèm cơ chế tự động lùi về CPU/Pillow (D-116).
 - **Xong khi:** mốc 1 chạy video 07 qua kiến trúc này, hình trùng bản 2026-11-11 (VK-30).
@@ -90,9 +90,9 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 | `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, mức nhạc nền, SRT, phụ đề từ giọng và gióng câu (khai báo cổng cho `media` cài) | `core` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
 | `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng; cài các cổng của `render`, `qa` và `audio` | `core`, `render`, `qa`, `audio` | các lệnh `subprocess` rải rác |
 | `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa (cổng `Encoder`), dựng song song theo dãy khung liên tiếp, mức nháp và cuối, (sau) bộ nhớ đệm | `core`, `scene` | `encode`, `run`, `Clip`, `jobs` |
-| `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây (khai báo cổng đo cho `media` cài) | `core`, `scene` | `probe.py`, `report`, `test_orient_rules` |
+| `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây (khai báo cổng đo cho `media` cài) | `core`, `scene`, `comic` | `probe.py`, `report`, `test_orient_rules` |
 | `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font), hàm "dữ liệu thành cảnh" (vùng an toàn, thẻ cuối và kiểm bản đồ do gói ngách ở `project` giữ, VK-17, 36, 38): hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `core`, `scene`, `fx` | `sc1` đến `sc8` của `segments.py` |
-| `intent` | Dịch ý định thành lớp cấp thấp và báo cáo đã dịch gì (`ExpansionReport`) | `IntentExpander`, `FramingPolicy`, `IntentPack`, `VideoRegistry`, `IntentScene`, `intent_keys` | `core`, `scene`, `fx` | Tách mới cho `EPIC-035` (không trộn vào `niche`) |
+| `intent` | Dịch ý định thành lớp cấp thấp và báo cáo đã dịch gì (`ExpansionReport`) | `IntentExpander`, `FramingPolicy`, `IntentPack`, `VideoRegistry`, `IntentScene`, `intent_keys` | `core`, `scene`, `fx`, `comic` | Tách mới cho `EPIC-035` (không trộn vào `niche`) |
 | `project` | Ghép thành quy trình | CLI, quy trình D-056 (`video-make`), manifest, gói ngách; **nhập mọi mô-đun** (gốc ghép nối) | tất cả | `build.py` |
 
 ## 5. Giao diện của các khái niệm chính
