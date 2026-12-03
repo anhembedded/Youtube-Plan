@@ -1,6 +1,6 @@
 # Visual References & Character Sheets (`AMN-15` — Zodiac Urban Pop `ZUP-01`)
 
-- **Quy chuẩn:** Chứa bảng tạo hình nhân vật & mẫu phong cách thị giác cho ngách `AMN-15` theo [Zodiac-Universe_Character-Bible.md](../../Research/Zodiac-Universe_Character-Bible.md) (`v0.2 — Proposed Canon`).
+- **Quy chuẩn:** Chứa bảng tạo hình nhân vật & mẫu phong cách thị giác cho ngách `AMN-15` theo [Zodiac-Universe_Character-Bible.md](../../Research/Zodiac-Universe_Character-Bible.md) (`v0.2 — Proposed Canon`), **Character Consistency Bible (`v1.1` — Proposed design standard)** ([Character-Consistency-Bible.md](Character-Consistency-Bible.md)) và tệp thông số chuẩn máy đọc [`AMN15_Character_Canon_v1.json`](AMN15_Character_Canon_v1.json) *(chưa tích hợp vào mã nguồn `vidkit`)*.
 - **Ràng buộc sản xuất:** Mọi tệp dưới `50 MiB` (`D-028`); áp dụng pose swapping, layered compositing, parallax và camera motion (**không skeletal animation**); không sao chép logo thương hiệu thật (`C1` — lưu ý xóa/đổi chi tiết giống logo giày trên bản sprite trích xuất cuối của `Leo` sang họa tiết sư tử/mặt trời riêng).
 
 | ID | Thành phần / Tài liệu | Trạng thái | Tệp mẫu (`samples/`) | Ghi chú sử dụng |
@@ -24,3 +24,4 @@
 | `BP-17` | Hệ thống đồ họa kênh `AMN-15` | `Reference` | [ref-11_brand-graphic-system-board.jpg](samples/ref-11_brand-graphic-system-board.jpg) | Tham chiếu thumbnail, callout/badge, khung end-screen, bảng màu & icon set |
 | `BP-18` | Poster *Leo's Café* (`Story-First Learning`) | `Reference` | [ref-12_brand-leos-cafe-poster.jpg](samples/ref-12_brand-leos-cafe-poster.jpg) | Bảng tên đầy đủ `6` nhân vật & tinh thần *Watch / Learn / Use / Enjoy!* |
 | `BP-19` | Cảnh 4 khung đổ cà phê (*"No worries!"*) | `Reference` | [ref-13_cafe-spill-no-worries.jpg](samples/ref-13_cafe-spill-no-worries.jpg) | Chuỗi `4` khung sự cố đổ cà phê & hòa giải tập thể tại *The Corner Café* |
+| `BP-20` | Biểu đồ chiều cao & tỷ lệ đầu `6` nhân vật + Bộ thông số hình thể (`v1.1`) | `Proposed design standard v1.1` | [chr-00_barefoot-height-head-scale.png](samples/chr-00_barefoot-height-head-scale.png) · [Bible](Character-Consistency-Bible.md) · [JSON](AMN15_Character_Canon_v1.json) | Chuẩn chiều cao chân trần (`160–187 cm`), `7.25–7.75` đầu, mặt–thân–chu vi, prompt nhận diện & ngưỡng kiểm duyệt mẫu trung tính (`AMN15-CHARACTER-CONSISTENCY-V1`) |

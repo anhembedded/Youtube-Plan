@@ -2,7 +2,7 @@
 ## Official Character Bible — AMN-15
 
 **Version:** 0.2 — Proposed Canon (thay `v0.1`: đổi tên thành *Zodiac Fashion Universe*, bổ sung format *Animated slice-of-life comedy*, thay `CHR-06` thành **Libby** — *Libra · Acubi*, chuyển **Sage** thành khách mời định kỳ `CHR-07`, gắn đủ `6` bảng tạo hình `BP-01..BP-06`; vẫn giữ trạng thái `Research/` — chưa mở sản xuất)
-**Visual Identity:** [ZUP-01 — Zodiac Urban Pop](Character-Universe_Zodiac-Urban-Pop_ZUP01.md) · [Bảng tạo hình nhân vật (`BP-01..BP-06`)](../Channel/visual-references/README.md)
+**Visual Identity:** [ZUP-01 — Zodiac Urban Pop](Character-Universe_Zodiac-Urban-Pop_ZUP01.md) · [Bảng tạo hình nhân vật (`BP-01..BP-20`)](../Channel/visual-references/README.md) · [Character Consistency Bible (`v1.1` — Proposed design standard)](../Channel/visual-references/Character-Consistency-Bible.md) · [`AMN15_Character_Canon_v1.json`](../Channel/visual-references/AMN15_Character_Canon_v1.json)
 **Setting:** A contemporary multicultural city
 **Format:** Animated slice-of-life comedy
 **Core Cast:** Six adult characters (`CHR-01..CHR-06`, tuổi `22–32`, tuân thủ `R-47`)
