@@ -95,5 +95,16 @@ Theo định hướng mới của Owner (`2026-12-03`): **không ghép các spri
 | :--- | :-: | :-: | :--- |
 | Chuẩn bị & tách nền bộ asset + ghép tĩnh `4` khung (`EPIC-038D`) | `~0.6 giờ` | `~0.08 giờ` *(gen lại `chr_gemma_panic_closeup`, `chr_gemma_reach`, `prop_iced_coffee_upright`)* | Hoàn tất `9/9` PNG sắc nét (`< 3 MB/tệp`), nắp nhựa trong suốt & `composite_4beats_preview.png` đã xử lý toàn bộ lỗi QA hình ảnh. |
 | Tạo `2` lượt thoại ElevenLabs (`D-006`) | `~0.10 giờ` *(viết chỉ đạo `CH-6` & tách `2` track)* | `~0.05 giờ` *(Owner tạo file `6.43s`)* | **Đã xong:** `vo_gemma_sorry.mp3` (`4.36s`) + `vo_cap_spare.mp3` (`1.99s`) đạt diễn xuất `CH-6`. |
-| Lập trình `Minimum Viable CVLS` trên `vidkit.comic` & render `.mkv` (`EPIC-038E`) | `TODO → EPIC-038E` | `TODO → EPIC-038E` | — |
-| **Tổng cộng cho `15s` & ước tính ngoại suy sang `1` tập `4–6 phút`** | `TODO → EPIC-038E` | `TODO → EPIC-038E` | Đối chiếu trần phân bổ của `AMN-15` trong `C3 = 35 giờ/tuần` |
+| Lập trình `Minimum Viable CVLS` trên `vidkit.comic` & render `.mkv` (`EPIC-038E`) | `~0.15 giờ` *(lập trình cảnh `4` nhịp + `mix` `-14 LUFS`, render `31.68s`)* | `~0.00 giờ` *(chờ Owner xem `.mkv`)* | `SplitAttentionRule`: `0` lỗi; `ffprobe`: `1920×1080 @ 24 fps`, `15.011s`, `I: -14.2 LUFS`; [contact_sheet.jpg](Spike-02_CVLS-Coffee-Spill/contact_sheet.jpg) |
+| **Tổng cộng cho `15s` & ước tính ngoại suy sang `1` tập `4–6 phút`** | `~0.85 giờ` *(AI/máy)* | `~0.13 giờ` *(Owner)* | Tổng `~0.98 giờ / 15s` (tính cả thời gian thử nghiệm đầu tiên). Ngoại suy tuyến tính `4–6 phút` (`16–24×`): `~15.7–23.5 giờ` máy/AI và `~2.1–3.1 giờ` Owner/tập — nằm gọn dưới trần `C3 = 35 giờ/tuần` của Owner; `45.57–88.00 ms/khung` CPU (`4.87×` nhanh hơn Remotion). |
+
+---
+
+## 6. Kết quả thực nghiệm `S2-Q1..Q4` (`EPIC-038E`, `2026-12-03`)
+
+| Câu hỏi | Kết quả đo / kiểm chứng | Trạng thái |
+| :--- | :--- | :---: |
+| **S2-Q1** *(Nghe hiểu không cần thuyết minh Việt)* | `2` lượt thoại `vo_gemma_sorry.mp3` (`4.36s`) + `vo_cap_spare.mp3` (`1.99s`) tách biệt hoàn toàn khỏi `ImpactFrame`/`SpeedLines` (`3.2–4.35s`) và có `1.0s` khoảng lặng *deadpan* (`9.2–10.2s`); `LINT-COMIC-SPLIT-ATTENTION` đạt `0` lỗi (`A38`, `R-44`). | Đạt kiểm tra máy (chờ Owner xác nhận cảm nhận khi xem `.mkv`) |
+| **S2-Q2** *(Nhân vật nhất quán giữa `4` khung)* | Kiến trúc **Master-Frame-First & Layer Decomposition** (`D-207`, `4` Master Frames + `layers/`) giữ nhất quán trang phục, ánh sáng và nét vẽ giữa `4` nhịp; `CharacterBundle` (`gemma/`, `cap/`) lưu đủ `profile.json`, `voice.json`, `signature_fx.json` (`R-43`, `R-47`). | Đạt |
+| **S2-Q3** *(Tốc độ dựng & tải `C3`)* | Render `360` khung `1080p` hết `31.68s` (`88.00 ms/khung` tính cả pipe `ffmpeg`; `45.57 ms/khung` thuần `scene.frame()`), tổng giờ Owner cho `15s` là `~0.13 giờ` (ngoại suy `~2.1–3.1 giờ` Owner / tập `4–6 phút` — trong trần `C3`). | Đạt (`R-42`) |
+| **S2-Q4** *(Sẵn sàng mở `EPIC-040G` & `EPIC-038B`)* | Toàn bộ đường ống `vidkit.comic` Đợt 1 + âm thanh `-14.2 LUFS` chạy trơn tru từ đầu đến cuối; chờ Owner xem bản `.mkv` để chốt cổng sang `EPIC-040G` (Đợt 2 `4` nhân vật còn lại) và `EPIC-038B`. | Chờ Owner duyệt `.mkv` |

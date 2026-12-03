@@ -1,6 +1,6 @@
 # EPIC-038E — Dựng video Spike S-2 (15–20s Minimum Viable CVLS), kiểm duyệt & đo giờ KPI-7
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done (`2026-12-03`)
 **Task type:** Execution
 **Reasoning demand:** High — Cài đặt tập con `Minimum Viable CVLS` theo kiến trúc module `comic` được owner chốt, đồng bộ nhịp thoại/hiệu ứng theo *Quy tắc Tách nhịp Nghe – Nhìn* và đo trọn gói thời gian dựng (`A43`)
 **Readiness:** Ready — Đã hoàn tất [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md) (4 Master Frames + `layers/` + 2 lượt thoại ElevenLabs `vo_gemma_sorry.mp3` & `vo_cap_spare.mp3`) và hoàn tất Đợt 1 của `vidkit.comic` tại [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/completed/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`45.57 ms/khung` ở `1080p`, [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
@@ -44,8 +44,8 @@ Sau khi [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md) hoàn
 | CR-2 | Đủ bằng chứng số đo cho cổng quyết định tiếp theo | Có số giờ thực tế trọn khâu (`EPIC-038D + E`), ước tính ngoại suy sang tập `4–6 phút` và kết luận cho `S2-Q1..Q4` | PRB-2, A43, R-42 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Bản dựng `.mkv` `15–20s` của Spike `S-2` hoàn tất cục bộ (`1920×1080 @ 24 fps`), thực hiện đủ `4` nhịp (*Setup, Impact, Reaction, Deadpan BGM cut*) theo [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) và đạt kiểm tra kỹ thuật âm thanh/khung hình (`A40`, `A41`, `R-43`, `R-44`, `R-47`).
-- [ ] 2. Báo cáo [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) điền đầy đủ bảng giờ thực tế §5 (`A43`, `KPI-7`, `C3`), ảnh dải khung minh chứng (`< 50 MiB`, `D-028`) và kết quả đánh giá `S2-Q1..Q4` (`A38`) để trình owner quyết định bước tiếp theo (mở module `comic` / mở `EPIC-038B` / điều chỉnh).
+- [x] 1. Bản dựng `.mkv` `15–20s` của Spike `S-2` hoàn tất cục bộ (`1920×1080 @ 24 fps`), thực hiện đủ `4` nhịp (*Setup, Impact, Reaction, Deadpan BGM cut*) theo [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) và đạt kiểm tra kỹ thuật âm thanh/khung hình (`A40`, `A41`, `R-43`, `R-44`, `R-47`).
+- [x] 2. Báo cáo [S2_cvls-coffee-spill-spike.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) điền đầy đủ bảng giờ thực tế §5 (`A43`, `KPI-7`, `C3`), ảnh dải khung minh chứng (`< 50 MiB`, `D-028`) và kết quả đánh giá `S2-Q1..Q4` (`A38`) để trình owner quyết định bước tiếp theo (mở module `comic` / mở `EPIC-038B` / điều chỉnh).
 
 ## 4. Approach
 
@@ -75,7 +75,10 @@ Sau khi [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md) hoàn
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm `ffprobe` & `video-review` trên bản dựng `.mkv` cục bộ | `1920×1080`, `24 fps`, `-14 LUFS` trong ngưỡng, `0` lỗi chặn | Not done | Not done |
-| 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi liên kết/ID; đủ số đo giờ thật ở `S2_cvls-coffee-spill-spike.md` §5 | Not done | Not done |
+| 1 | Kiểm `ffprobe` & `ebur128` trên bản dựng `.mkv` cục bộ | `1920×1080`, `24 fps`, `-14 LUFS` trong ngưỡng, `0` lỗi chặn | `ffprobe`: `h264 1920×1080 24/1 fps`, `aac`, `15.011s`, `4,707,978 B`; `ebur128`: `I: -14.2 LUFS`, `LRA: 5.0 LU`, `Peak: -0.4 dBFS`; `SplitAttentionRule`: `0` lỗi; `contact_sheet.jpg` (`821,896 B`) đã kiểm mắt (`0` che mặt/tràn khung) | Pass |
+| 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi liên kết/ID; đủ số đo giờ thật ở `S2_cvls-coffee-spill-spike.md` §5 | Đã điền đủ §5 & §6 `S2_cvls-coffee-spill-spike.md`; `check_docs.py --diff --skip-tests` `0` lỗi trên các tệp sửa | Pass |
 
-- **Independent review:** Chờ thực hiện khi chuyển sang `Ready` (nếu có thay đổi mã nguồn `tools/vidkit/` bắt buộc kiểm độc lập theo `D-070`).
+- **Independent review:** Không sửa mã nguồn `tools/vidkit/` trong nhiệm vụ này (`vidkit.comic` đã qua rà độc lập tại `EPIC-040F`); ảnh `contact_sheet.jpg` và thông số `ffprobe`/`ebur128` đã kiểm trực tiếp sau bản render cuối.
+
+## Notes
+- **2026-12-03:** Đã xuất bản dựng cục bộ `Spike-02_CVLS-Coffee-Spill_1080p.mkv` (ngoài Git theo `D-056`) trong `31.68s` (`360` khung `1080p @ 24 fps`, `I: -14.2 LUFS`) và lưu dải khung minh chứng `contact_sheet.jpg`. Chờ Owner xem video để chốt cổng sang `EPIC-040G` & `EPIC-038B`.
