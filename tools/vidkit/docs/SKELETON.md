@@ -5,7 +5,7 @@
 ## At a glance
 - **Vấn đề:** thiết kế mười mô-đun trên giấy có thể sai ở chỗ giao nhau (cổng, kiểu dùng chung, cách đẩy khung vào ffmpeg) mà chỉ lộ ra khi chạy.
 - **Mục tiêu:** một lát cắt mỏng nhất chạy xuyên cả mười mô-đun: một lệnh dựng clip 2 giây từ một ảnh, ra `.mp4`, manifest và kết quả kiểm; có test ở cả bốn tầng.
-- **Không làm:** cảnh thứ hai, chuyển cảnh, phụ đề, giọng, tiếng động, bản đồ, dựng song song, hiệu ứng khác ngoài `FX-01`, tệp hồ sơ JSON, chuyển video 07 (xem §8).
+- **Không làm:** cảnh thứ hai, chuyển cảnh, phụ đề, giọng, tiếng động, bản đồ, dựng song song, hiệu ứng khác ngoài `micro-push`, tệp hồ sơ JSON, chuyển video 07 (xem §8).
 - **Giới hạn:** chỉ Pillow và ffmpeg (D-067); Python chuẩn cho test (`unittest`); chạy được trên Linux ở môi trường dựng, Windows do owner kiểm.
 - **Xong khi:** các điều kiện đo được ở §6 đều đạt.
 - **Chờ:** rà soát độc lập (D-070), rồi EPIC-009Y dựng.
@@ -18,7 +18,7 @@ Clip dựng ra: 1080 × 1920, 30 fps, 2,0 giây (60 khung), một cảnh, gồm 
 
 | Z | Lớp | Nội dung | Yêu cầu |
 | :--- | :--- | :--- | :--- |
-| 1 | Ảnh | Ảnh vừa khung kiểu "chứa trọn" (contain), canh giữa; khoảng đệm quanh ảnh mang màu nền của ảnh; đẩy chậm `FX-01`: tỉ lệ phóng tăng 0,03 mỗi giây (dưới trần 0,04 mỗi giây của CH-15, hiểu dz là tỉ lệ phóng mỗi giây), tức 1,00 đến 1,06 sau 2 giây; tiêu điểm là tâm ảnh, quy tắc `FOCUS_Y` của CH-15 chưa áp dụng | VK-04, VK-07, `FX-01` |
+| 1 | Ảnh | Ảnh vừa khung kiểu "chứa trọn" (contain), canh giữa; khoảng đệm quanh ảnh mang màu nền của ảnh; đẩy chậm `micro-push`: tỉ lệ phóng tăng 0,03 mỗi giây (dưới trần 0,04 mỗi giây của CH-15, hiểu dz là tỉ lệ phóng mỗi giây), tức 1,00 đến 1,06 sau 2 giây; tiêu điểm là tâm ảnh, quy tắc `FOCUS_Y` của CH-15 chưa áp dụng | VK-04, VK-07, `micro-push` |
 | 2 | Dòng nguồn | Chữ nhỏ cố định ở trên cùng; nội dung bằng trường `source` của lớp ảnh | VK-16 |
 | 3 | Chữ | Một dòng chữ có viền ở vị trí tiêu đề (`TITLE_CY` = 400 trong `render_lib.py`), tránh dải phụ đề để không vi phạm lint VK-08 về sau; hiện dần trong 0,3 giây | VK-05 |
 
@@ -46,7 +46,7 @@ Chỉ những gì lát cắt cần. EPIC-009A sẽ mở rộng và chốt chính
 | :--- | :--- | :--- | :--- |
 | `core` | `Affine` (dịch, co giãn, tự lấy trung bình khối khi thu nhỏ từ 2 lần trở lên), ghép lớp RGBA không để lỗ, chữ vẽ trên lớp trong suốt, cổng `FontSource` và `Reporter` | Camera nhiều khóa, lò xo, xoay, vùng an toàn đầy đủ | EPIC-009B |
 | `scene` | `Composition`; giao diện `Layer` chỉ với `kind` (`image`, `text` hoặc `source_line`), `span` (khoảng thời gian), `source` (chuỗi nguồn của lớp ảnh), `text` (chuỗi của lớp dòng nguồn) và `draw(canvas, t, ctx)`; `Scene.frame(t, ctx)` | `bounds`, `moving`, `min_luma`, sổ đăng ký hiệu ứng, `Sequence`, `Transition`, `FnLayer`, mốc theo phụ đề | EPIC-009C |
-| `fx` | `FX-01` (đẩy chậm), lớp ảnh, lớp chữ, lớp dòng nguồn | `FX-02` đến `FX-10`, chuyển cảnh | EPIC-009D |
+| `fx` | `micro-push` (đẩy chậm), lớp ảnh, lớp chữ, lớp dòng nguồn | `pan-and-tilt-reveal` đến `two-layer-card`, chuyển cảnh | EPIC-009D |
 | `assets` | Tìm font Be Vietnam Pro từ thư mục repo (VK-18); nạp ảnh, đo màu nền ảnh (tạm: trung bình bốn góc), từ chối tệp trên 50 MiB (VK-19) | Bản đồ, sổ `VA-nn`, `SFX-nn`, `BGM-nn` | EPIC-009F |
 | `audio` | Tạo track im lặng 2,0 giây (tệp WAV, thư viện chuẩn `wave`; chưa dùng `media`, nên mũi tên `audio` đến `media` của SAD chưa được chạy thử) | Cắt nghỉ, trộn, chuẩn hóa, phụ đề | EPIC-009G |
 | `media` | Bộ mã hóa ffmpeg nhận chuỗi khung và tệp âm thanh, ghi `.mp4`; đo thông tin tệp bằng ffprobe; tìm ffmpeg, đường dẫn đa hệ điều hành | Đo âm lượng, cắt, nối, trích khung | EPIC-009E |
@@ -108,7 +108,7 @@ Bốn thư mục trong `tools/vidkit/tests/` (quy tắc mã §3). Tên ca kiểm
 | Module `assets` | `test_missing_font_error_names_searched_paths` | thư mục tạm | VK-18, VK-42 |
 | Module `scene` | `test_scene_frame_is_pure_function_of_t` (gọi `frame` theo hai thứ tự, cùng byte; khung riêng bằng khung trong chuỗi) | lớp giả | VK-01 |
 | Module `scene` | `test_layer_contract_for_every_layer_kind` (bộ test hợp đồng của `Layer` chạy trên lớp ảnh, chữ và dòng nguồn: `span` hợp lệ, `draw` không đổi trạng thái chung, `kind` khớp trường bắt buộc) | không | VK-47 (một phần) |
-| Module `fx` | `test_push_scale_grows_linearly_with_time` (tỉ lệ phóng 1,00 đến 1,06 theo `t`, không làm tròn) | ảnh tổng hợp | `FX-01`, VK-04 |
+| Module `fx` | `test_push_scale_grows_linearly_with_time` (tỉ lệ phóng 1,00 đến 1,06 theo `t`, không làm tròn) | ảnh tổng hợp | `micro-push`, VK-04 |
 | Module `fx` | `test_composition_change_reaches_every_real_layer` (đổi khổ thành 540 × 960, các lớp ảnh, chữ và dòng nguồn thật đều theo) | ảnh và font giả | VK-03 |
 | Module `fx` | `test_image_padding_uses_backdrop_colour` (khoảng đệm bằng màu nền của `Picture`) | `Picture` giả | VK-07 |
 | Module `render` | `test_two_renders_give_identical_frames` (băm từng khung; chỉ kiểm tất định trên cùng một máy, chưa phải bằng chứng VK-12 giữa Windows và Linux) | `Scene` giả và `Encoder` giả ghi lại khung | VK-12 (một phần) |
@@ -154,7 +154,7 @@ Các câu hỏi thiết kế còn mở, được trả lời bằng số đo ho�
 | Phiên bản Python tối thiểu | Bản thấp nhất mã chạy được | Kiểm khi dựng; ghi vào siêu dữ liệu gói |
 
 ## 8. Ngoài phạm vi skeleton
-Cảnh thứ hai và cảnh lồng cảnh, chuyển cảnh, phụ đề và giọng đọc, tiếng động và nhạc nền, bản đồ, `FX-02` đến `FX-10`, dựng song song, mức nháp, bộ nhớ đệm, tệp hồ sơ JSON, bốn tình huống mẫu khác, bốn dòng kiểm video của `qa`, và chuyển video 07 (EPIC-009R). Mỗi thứ thuộc task ở bảng §3; skeleton không làm sẵn.
+Cảnh thứ hai và cảnh lồng cảnh, chuyển cảnh, phụ đề và giọng đọc, tiếng động và nhạc nền, bản đồ, `pan-and-tilt-reveal` đến `two-layer-card`, dựng song song, mức nháp, bộ nhớ đệm, tệp hồ sơ JSON, bốn tình huống mẫu khác, bốn dòng kiểm video của `qa`, và chuyển video 07 (EPIC-009R). Mỗi thứ thuộc task ở bảng §3; skeleton không làm sẵn.
 
 ## 9. Phủ yêu cầu của lát cắt
 Phần mỏng của các yêu cầu sau chạy trong skeleton; phần còn lại nằm ở task mô-đun. VK-01, VK-03, VK-04, VK-05, VK-07 phần lõi; VK-12 một phần (cùng máy, chưa Windows so Linux); VK-16; VK-18, VK-19 (không gồm phần giữ ảnh đã nạp trong bộ nhớ đệm); VK-29 (ảnh vàng đầu tiên); VK-31 (manifest tối thiểu); VK-40; VK-42; VK-43, VK-44; VK-45 (cấu trúc bốn thư mục và test); VK-47 (một phần: hợp đồng của `Layer`); VK-48 (hai ca hồi quy đầu tiên). VK-34: không chạy được ở M0, chỉ chuẩn bị đường dẫn và lệnh không phụ thuộc hệ điều hành. VK-41 và VK-46 hoàn thiện ở EPIC-009M. SPEC §4 dòng M0 được mở rộng theo danh sách này trong cùng commit.

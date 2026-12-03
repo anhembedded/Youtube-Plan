@@ -28,7 +28,7 @@
 | **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` (hoặc `24 fps` nếu dùng profile `CED-01` theo D-183) ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | [Số frame & thời lượng thực tế] | 🟢 Đạt |
 | **Kiểm tra Contact Sheet từng giây (`review-video`)** | Soi 100% contact sheet (`0.0s..end`): `VI-1..VI-3` PASS, không chớp đen/trắng, đã đóng 100% mục `chờ giọng`/`chờ dựng` từ Tầng 7 | [Số tấm contact sheet đã mở kiểm; kết quả `VI-1..3`] | 🟢 Đạt |
 | **Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt | [Dẫn các shot bản đồ `Sxx` đã kiểm trên contact sheet] | 🟢 Đạt |
-| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | MKV: Long không burn-in, track riêng default on; Short burn-in, track riêng default off; forced off; thử player không chồng chữ; `0` chuỗi thẻ chữ `FX-07` lặp lời thoại | [Xác nhận trên frame xuất] | 🟢 Đạt |
+| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | MKV: Long không burn-in, track riêng default on; Short burn-in, track riêng default off; forced off; thử player không chồng chữ; `0` chuỗi thẻ chữ `info-card` lặp lời thoại | [Xác nhận trên frame xuất] | 🟢 Đạt |
 
 ---
 

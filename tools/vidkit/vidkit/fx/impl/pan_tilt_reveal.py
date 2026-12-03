@@ -4,6 +4,7 @@ from __future__ import annotations
 from vidkit.core import Affine, Camera, Canvas, Ctx, ImageSampler, Picture, Rect, Span
 from vidkit.scene import LayerKind
 
+from .drawing import warp_in
 from ..contracts.overlay import Overlay
 
 __all__ = ["PanTiltReveal"]
@@ -58,7 +59,7 @@ class PanTiltReveal(Overlay):
         crop = self._camera.crop_at(t)
         w, h = canvas.size
         to_frame = Affine.translate(-crop.left, -crop.top).then(Affine.scale(w / crop.width))
-        canvas.composite(to_frame.warp(self._picture.image, (w, h)))
+        canvas.composite(warp_in(ctx, to_frame, self._picture.image, (w, h)))
 
     def clear_cache(self) -> None:
         """Clears transient sampler cache (PRB-5, EPIC-016F)."""

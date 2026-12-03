@@ -41,7 +41,7 @@ gantt
 | [EPIC-021D](completed/EPIC-021D_amn13-ep3-workflow-and-pack-hardening.md) | Chuẩn hóa quy chuẩn Tập 3+ `AMN-13` | `main` | 🟢 | ✅ Done | 2026-11-24 |
 | [EPIC-021A](completed/EPIC-021A_design-vidkit-ep2-upgrades.md) | Thiết kế 4 nâng cấp `vidkit` & khóa hợp đồng B–C | `main` | 🟡 | ✅ Done | 2026-11-24 |
 | [EPIC-021B](completed/EPIC-021B_vidkit-audio-only-remux-and-scene-music.md) | Cài đặt `--audio-only` remux & nhạc nối cảnh | `main` | 🟡 | ✅ Done | 2026-11-24 |
-| [EPIC-021C](completed/EPIC-021C_vidkit-alpha-overlay-and-map-hud-lint.md) | Cài đặt `ImageLayer` `RGBA` & kiểm nhãn `FX-08` | `main` | 🟡 | ✅ Done | 2026-11-24 |
+| [EPIC-021C](completed/EPIC-021C_vidkit-alpha-overlay-and-map-hud-lint.md) | Cài đặt `ImageLayer` `RGBA` & kiểm nhãn `map-journey` | `main` | 🟡 | ✅ Done | 2026-11-24 |
 | [EPIC-021E](completed/EPIC-021E_pro007-html-gsap-motion-pilot.md) | Thí điểm `PRO-007` HTML5/SVG/GSAP trên `S13`, `S33` | `main` | 🔴 | ✅ Done | 2026-11-24 |
 | [EPIC-021F](completed/EPIC-021F_independent-vidkit-and-ep2-pilot-review.md) | Rà soát độc lập `D-070` & hồi quy `VP-016_en` | `main` | 🟡 | ✅ Done | 2026-11-24 |
 

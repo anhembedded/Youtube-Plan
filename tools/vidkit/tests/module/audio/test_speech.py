@@ -192,3 +192,32 @@ class TestReviewFixes(unittest.TestCase):
         with self.assertRaises(AudioError) as cm:
             WordSceneAligner().align([("SC-1", "one two"), ("SC-2", "three FIVE")], cues)
         self.assertEqual((cm.exception.scene, cm.exception.second), ("SC-2", 4.0))
+
+
+class TestPhraseEnd(unittest.TestCase):
+    CUES = TestAligner.CUES
+    SCENES = TestAligner.SCENES
+
+    def test_vk151_end_of_a_phrase_is_where_its_last_word_is_done(self):
+        """VK-151: "the handle" (words 2 and 3 of seven spread over 3.0 to 5.0) is done at 3.0 + 4 x 2/7; the last word of a cue is done at the end of the cue."""
+        aligner = WordSceneAligner()
+        spans = aligner.align(self.SCENES, self.CUES)
+        self.assertAlmostEqual(aligner.time_of("the handle", self.SCENES[1][1], spans[1], self.CUES, end=True), 3.0 + 4 * 2.0 / 7, places=9)
+        self.assertAlmostEqual(aligner.time_of("not the blade", self.SCENES[1][1], spans[1], self.CUES, end=True), 5.0, places=9)
+        self.assertLess(aligner.time_of("the handle", self.SCENES[1][1], spans[1], self.CUES), aligner.time_of("the handle", self.SCENES[1][1], spans[1], self.CUES, end=True))
+        with self.assertRaises(AudioError):
+            aligner.time_of("no such phrase", self.SCENES[1][1], spans[1], self.CUES, end=True)
+
+    def test_vk151_a_moment_of_scene_two_does_not_move_when_scene_one_is_said_longer(self):
+        """VK-151: `{"say": ..., "end": true}` is relative to the start of its own scene, so lengthening the voice-over of scene 1 (every later cue moves) leaves it unchanged."""
+        from vidkit.project.impl.speech_moment_resolver import SpeechMomentResolver
+        moment = {"say": "the handle", "end": True, "plus": 0.1}
+
+        def at(cues, scenes):
+            aligner = WordSceneAligner()
+            spans = aligner.align(scenes, cues)
+            return SpeechMomentResolver(aligner, cues, dict(scenes), {s.name: s for s in spans}).at("SC-2", moment)
+
+        later = [Cue(0.5, 4.5, "This sword is old."), Cue(5.0, 7.0, "Look at the handle, not the blade."), Cue(8.0, 10.0, "Follow us.")]
+        self.assertAlmostEqual(at(self.CUES, self.SCENES), at(later, self.SCENES), places=9)
+        self.assertAlmostEqual(at(self.CUES, self.SCENES), 4 * 2.0 / 7 + 0.1, places=9)

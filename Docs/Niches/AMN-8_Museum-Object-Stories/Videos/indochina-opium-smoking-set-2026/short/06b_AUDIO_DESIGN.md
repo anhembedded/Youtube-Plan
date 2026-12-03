@@ -40,7 +40,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
 | `0:00 – 0:54` | `PHASE-1`–`B04` (`S01`–`S13`) | **`BGM-02`** (`BGM-02_piano-cello-history-take1_75s.mp3`) | Piano mộc & solo cello trầm lạnh kiểu hồ sơ tài liệu, giữ độ điềm tĩnh khi giải phẫu khay sứ và ảnh `1914–1917` | `-6 dB` | `-6 dB` dưới VO | Fade-in `0.4 s` ở `0:00`; crossfade `1.0 s` sang `BGM-09` tại `0:54` |
 | `0:54 – 1:36` | `B05`–`B07` (`S14`–`S20`) | **`BGM-09`** (`BGM-09_tense-build.mp3`) | Dây trầm căng tăng dần không trống, tạo áp lực lạnh khi bẻ góc Luật `1916` và công bố `20%–30%` ngân sách | `-6 dB` | `-6 dB` dưới VO | Crossfade `1.0 s` từ `BGM-02`; crossfade `1.0 s` sang `BGM-12` tại `1:36` |
-| `1:36 – 2:00` | `B08`–`B09` (`S21`–`S25` & thẻ kết `FX-21`) | **`BGM-12`** (`BGM-12_unresolved-afterimage.mp3`) | Hợp âm treo không giải quyết, đọng dư âm ám ảnh cho cú chốt *"cỗ máy thu ngân"*, câu hỏi kết và `3.5 s` thẻ `FX-21` | `-6 dB → -∞` | `-6 dB` dưới VO | Tắt/hạ sâu vào nền tại `S23` (`1.0 s` lặng), rồi fade-out `1.2 s` ở cuối `S25` (**không SFX per `D-156`**) |
+| `1:36 – 2:00` | `B08`–`B09` (`S21`–`S25` & thẻ kết `end-card`) | **`BGM-12`** (`BGM-12_unresolved-afterimage.mp3`) | Hợp âm treo không giải quyết, đọng dư âm ám ảnh cho cú chốt *"cỗ máy thu ngân"*, câu hỏi kết và `3.5 s` thẻ `end-card` | `-6 dB → -∞` | `-6 dB` dưới VO | Tắt/hạ sâu vào nền tại `S23` (`1.0 s` lặng), rồi fade-out `1.2 s` ở cuối `S25` (**không SFX per `D-156`**) |
 
 ### Lớp 3: Âm thanh Môi trường & Room Tone Bed (Ambience / Room Tone Bed)
 <!-- REQUIRED: AMBIENCE_TABLE -->
@@ -54,11 +54,11 @@
 | :---: | :---: | :--- | :--- | :---: | :--- |
 | `0:00.2` · *"Người ta hay né..."* | `S01` | **`SFX-06`** (`ceramic`) | `SFX-06_ceramic-resonance.mp3` | `-18 dB` | **Sonic Entry Hook (`0–2 s`):** tiếng gõ cực khẽ lên chất liệu chén sứ |
 | `0:09.5`, `0:15.0`, `0:28.0` | `S04`, `S06`, `S09` | **`SFX-01`** (`whoosh`) | `SFX-01_whoosh-soft.mp3` | `-19 dB` | Chuyển góc giữa `VA-01`, `VA-02` và ảnh màu `VA-03` |
-| `0:24.0`, `0:39.0`, `0:54.0`, `1:24.0` | `S08`, `S11`, `S14`, `S19` | **`SFX-04`** (`tick`) | `SFX-04_tick-card.mp3` | `-22 dB` | Nhịp gõ giấy/thẻ khi mở cột mốc lệnh cấm, 2 bản đồ `FX-08` và trích `02/09/1945` |
+| `0:24.0`, `0:39.0`, `0:54.0`, `1:24.0` | `S08`, `S11`, `S14`, `S19` | **`SFX-04`** (`tick`) | `SFX-04_tick-card.mp3` | `-22 dB` | Nhịp gõ giấy/thẻ khi mở cột mốc lệnh cấm, 2 bản đồ `map-journey` và trích `02/09/1945` |
 | `0:45.0`, `1:05.0`, `1:09.0` | `S12`, `S15`, `S16` | **`SFX-02`** (`chime`) | `SFX-02_chime-spotlight.mp3` | `-20 dB` | Một nốt chuông trầm điểm mâm bạc `VA-05`, vế đối lập Đông Dương và số `20%–25%` |
-| `1:30.0` · *"...không kể nhiều về người hút."* | `S20` | **`SFX-48`** (`focus_breath`) | `SFX-48_focus-breath.mp3` | `-30 dB` | Hơi thở tiêu điểm trước khi làm tối nền rọi mã `LSb.38536` (`FX-03`) |
+| `1:30.0` · *"...không kể nhiều về người hút."* | `S20` | **`SFX-48`** (`focus_breath`) | `SFX-48_focus-breath.mp3` | `-30 dB` | Hơi thở tiêu điểm trước khi làm tối nền rọi mã `LSb.38536` (`spotlight`) |
 | `1:48.0 – 1:49.0` | `S23` | `Khoảng lặng chiến lược` (`1.0 s`) | Giữ Room Tone `SFX-25` `-36 dBFS` | `-36 dBFS` | Điểm rơi nhận thức duy nhất sau *"Bên dưới là một cỗ máy thu ngân."* |
-| `1:56.5 – 2:00.0` | `S25` | *(Không gắn SFX per `D-156`)* | — | — | Thẻ hồ sơ bảo tàng `FX-21` chỉ giữ `BGM-12` fade-out + `SFX-25` |
+| `1:56.5 – 2:00.0` | `S25` | *(Không gắn SFX per `D-156`)* | — | — | Thẻ hồ sơ bảo tàng `end-card` chỉ giữ `BGM-12` fade-out + `SFX-25` |
 
 ### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create`)
 | Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết để tạo mới | Trạng thái |
@@ -95,7 +95,7 @@
 | **`S22`** | `1:41 – 1:48` | `B08` (phần 2) | `BGM-12` `-6 dB` | `SFX-25` `-36 dB` | — |
 | **`S23`** | `1:48 – 1:49` | — *(Khoảng lặng `1.0 s`)* | Hạ sâu chờ `S24` | `SFX-25` `-36 dB` | — |
 | **`S24`** | `1:49 – 1:56.5` | `B09` | `BGM-12` `-6 dB` | `SFX-25` `-36 dB` | — |
-| **`S25`** | `1:56.5 – 2:00` | — *(Thẻ `FX-21` im lặng)* | `BGM-12` fade-out `1.2 s` | `SFX-25` fade-out cuối | *(Không SFX per `D-156`)* |
+| **`S25`** | `1:56.5 – 2:00` | — *(Thẻ `end-card` im lặng)* | `BGM-12` fade-out `1.2 s` | `SFX-25` fade-out cuối | *(Không SFX per `D-156`)* |
 
 ---
 

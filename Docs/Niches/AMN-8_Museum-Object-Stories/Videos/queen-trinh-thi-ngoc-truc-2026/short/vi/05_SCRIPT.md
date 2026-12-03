@@ -120,8 +120,8 @@
   > "Một pho tượng, hai thế giới tưởng như khác biệt. [I-01] Nhưng chính sự hiện diện của cả hai mới là điều khiến pho tượng này đáng để dừng lại và nhìn lâu hơn. [I-01, I-02] Ở quê bạn, có ngôi chùa nào còn giữ một pho tượng cổ như thế không? Follow để cùng xem cổ vật tiếp theo." [CH-12, D-062, D-066]
 
 #### Beat `B10` (`1:55 – 2:00`) — Thẻ hồ sơ bảo tàng 2 lớp (`FX-21`)
-- **Tín hiệu hình ảnh (Visual Cue):** Hiện thẻ hồ sơ bảo tàng 2 lớp `FX-21` (`VA-05`) trên nền tối `#111215`: Lớp trên ghi *Tượng Hoàng hậu Trịnh Thị Ngọc Trúc · Gỗ mít sơn son thếp vàng · Cao 111 cm · Bảo tàng Mỹ thuật Việt Nam (Gốc chùa Mật Sơn)*; đường kẻ mảnh tách lớp dưới ghi *Nghiên cứu & biên tập: Objects of Asia* và *Giọng đọc: AI voice* (`CH-9`).
-- **Tín hiệu âm thanh (Audio Cue):** Giữ nhạc nền êm rút dần và tắt sạch hiệu ứng SFX ở thẻ hồ sơ `FX-21` theo chỉ đạo của Owner.
+- **Tín hiệu hình ảnh (Visual Cue):** Hiện thẻ hồ sơ bảo tàng 2 lớp `end-card` (`VA-05`) trên nền tối `#111215`: Lớp trên ghi *Tượng Hoàng hậu Trịnh Thị Ngọc Trúc · Gỗ mít sơn son thếp vàng · Cao 111 cm · Bảo tàng Mỹ thuật Việt Nam (Gốc chùa Mật Sơn)*; đường kẻ mảnh tách lớp dưới ghi *Nghiên cứu & biên tập: Objects of Asia* và *Giọng đọc: AI voice* (`CH-9`).
+- **Tín hiệu âm thanh (Audio Cue):** Giữ nhạc nền êm rút dần và tắt sạch hiệu ứng SFX ở thẻ hồ sơ `end-card` theo chỉ đạo của Owner.
 - **Lời dẫn (Narration):**
   *(Không lời — giữ thẻ hồ sơ để người xem đọc trọn thông tin bảo tàng).*
 

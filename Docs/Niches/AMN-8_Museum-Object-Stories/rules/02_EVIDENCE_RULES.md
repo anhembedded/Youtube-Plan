@@ -61,10 +61,10 @@ Tầng 2 ưu tiên khai thác những nhóm chất liệu phù hợp với hiệ
 ## 4. Năm Dấu hiệu Tin cậy Bắt buộc (`CH-9`, [D-033](../../../Decisions/D-033_trust-signals-and-c2pa.md), [D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md))
 
 1. **`0–3` giây đầu:** Hiển thị dòng chú thích ảnh thật nhỏ, chữ trơn không hộp ở góc trên vùng an toàn khung hình (ví dụ: `Real museum photograph · Public Domain`).
-2. **`3–4` giây cuối (`FX-21` — Thẻ hồ sơ bảo tàng hai lớp, im lặng):**
+2. **`3–4` giây cuối (`end-card` — Thẻ hồ sơ bảo tàng hai lớp, im lặng):**
    - **Lớp trên:** Hồ sơ hiện vật bảo tàng (Tên hiện vật, loại hình & chất liệu, kích thước `cao × rộng`, tên bảo tàng lưu giữ, mã số hiệu `Accession Number`).
    - **Lớp dưới (ngăn cách bằng đường kẻ ngang mảnh):** `"Research & editorial: Objects of Asia"` (`"Nghiên cứu & biên tập: Objects of Asia"`) và `"Narration: AI voice"` (`"Giọng đọc: AI"`), kèm dòng mời theo dõi ngắn gọn ([D-066](../../../Decisions/D-066_amn8-closing-line-follow-only.md)).
-   - **Quy tắc âm thanh thẻ kết ([D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md)):** Thẻ `FX-21` hiển thị trong `3–4 s` cuối **không có lời đọc thuyết minh và không gắn tiếng động SFX (`SFX-05`, `SFX-07`)**; chỉ giữ nhạc nền hạ êm và room tone (`SFX-25`).
+   - **Quy tắc âm thanh thẻ kết ([D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md)):** Thẻ `end-card` hiển thị trong `3–4 s` cuối **không có lời đọc thuyết minh và không gắn tiếng động SFX (`SFX-05`, `SFX-07`)**; chỉ giữ nhạc nền hạ êm và room tone (`SFX-25`).
 3. **Mô tả video (`Publish-Pack.md`):** Khối minh bạch nguồn gốc ở đầu mô tả, danh mục nguồn học thuật/bảo tàng đã quy đổi sang tên nguồn sạch cho khán giả đọc (không để mã nội bộ `[SRC-nn]` thô trong khối copy-paste công khai theo `RULE-08-PACKAGING-CONTINUITY`), và tuyên bố độc lập không đại diện cho bảo tàng.
 4. **Bình luận ghim (`AX-9`, `CH-12`):** Lặp lại câu hỏi mở gắn với chi tiết hiện vật ở đoạn 1 và tóm tắt nguồn bảo tàng/sử liệu chính ở đoạn 2.
 5. **Thông số kỹ thuật & Nhãn nền tảng (`CH-5`):** Video xuất bằng `vidkit`/FFmpeg không nhúng siêu dữ liệu C2PA giả tạo (`c2pa = 0`); cấu hình nhãn AI trên từng nền tảng tuân thủ đúng `CH-5` ([D-031](../../../Decisions/D-031_ai-label-and-reels-pilot.md)).

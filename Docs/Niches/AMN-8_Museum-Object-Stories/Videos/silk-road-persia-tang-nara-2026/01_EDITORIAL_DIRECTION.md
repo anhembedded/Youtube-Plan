@@ -131,7 +131,7 @@
 | PB-2 | Phân biệt rạch ròi Fact (`F-n`) và diễn giải học giả (`I-n`, `H-n`); không bịa tâm lý nghệ nhân (`[RED-03]`, `CH-16`) | R-8, CH-13, CH-16 | Sổ bằng chứng `02_SOURCE_DOSSIER.md` & Tầng 5 | 🟢 Khóa Tầng 2 (`28` mệnh đề); chờ Tầng 5 |
 | PB-4 | Thời lượng `Long 16:9` chuẩn `8–15 phút` (`D-114`), chia 5 Phân đoạn (`SEQ-01..05`) với Open-Loop Re-hook mỗi `2–3 phút` | AX-2, AX-3, CH-8 | Tầng 3–4 & bản dựng Tầng 8 | 🟡 Chờ Tầng 3–8 |
 | PB-7 | `100%` ảnh hiện vật thật `CC0`/`PD`, không AI sinh cổ vật (`[RED-04]`), `c2pa = 0` | C5, R-6, AX-8, CH-9 | Tầng 2, 6, 8 | 🟢 `29` ảnh `CC0`/`PD` đã lưu `assets/images/`; chờ Tầng 6–8 |
-| PB-11 | Đủ 5 dấu hiệu tin cậy (`CH-9`, `D-033`), thẻ hồ sơ `FX-21` im lặng không SFX ở cuối (`D-156`) | AX-8, CH-9 | Tầng 6 & Tầng 8 | 🟡 Chờ Tầng 6–8 |
+| PB-11 | Đủ 5 dấu hiệu tin cậy (`CH-9`, `D-033`), thẻ hồ sơ `end-card` im lặng không SFX ở cuối (`D-156`) | AX-8, CH-9 | Tầng 6 & Tầng 8 | 🟡 Chờ Tầng 6–8 |
 | PB-12 | Nguồn gốc sạch trước `17/11/1970` cho 5/5 hiện vật Cleveland (`1931`, `1949`, `1951`, `1955`, `1967`) & toàn bộ ảnh đối chứng CMA/Met | CH-6, D-014, R-15 | Lưu biên bản tại `Docs/Evidence/SRC-505.txt`, `SRC-506.txt` & `02_SOURCE_DOSSIER.md` | 🟢 PASS (5/5 CMA + 13/13 đối chứng trước 1970) |
 | PB-15 | Kiểm phản biện 5 vai ở Tầng 7 (`07_REVIEW_REPORT.md`) trước khi trình Owner `HG-2` | D-035, D-141, CH-7 | Tầng 7 | 🟡 Chờ Tầng 7 |
 | PB-16 | Câu hỏi kết mở neo vào chi tiết hiện vật (`CH-12`, `D-054`), không mồi tương tác thô | AX-9, CH-12 | Tầng 5 & `Publish-Pack.md` | 🟡 Chờ Tầng 5 & 8 |
@@ -144,12 +144,12 @@
 | :--- | :--- | :--- | :--- |
 | AX-1 | `0–30 s`: Cận gương mặt mặt nạ *Gigaku* `1949.158` và xác nhận ngay lời hứa nghịch lý "cậu bé Ba Tư trong lễ chùa Nhật thế kỷ 8" | PB-4 | Giữ chân 30s đầu |
 | AX-2 | Duy trì câu hỏi cốt lõi xuyên 4 hồi tới đỉnh ở `85–92%` thời lượng; đóng-mở vòng lặp mỗi `2–3 phút` | PB-4 | Biểu đồ retention |
-| AX-3 | Chuyển nhịp thị giác đều qua 5 cổ vật chính (`1949.158`, `1951.396`, `1931.450`, `1967.147`, `1955.295`), bản đồ `FX-08` và đối chứng `FX-06` | PB-4, PB-12 | Nhịp cảnh Tầng 4–6 |
+| AX-3 | Chuyển nhịp thị giác đều qua 5 cổ vật chính (`1949.158`, `1951.396`, `1931.450`, `1967.147`, `1955.295`), bản đồ `map-journey` và đối chứng `split-compare` | PB-4, PB-12 | Nhịp cảnh Tầng 4–6 |
 | AX-4 | Khoảnh khắc kinh ngạc: đặt cạnh nhau quy mô địa lý Ba Tư → Trường An → Nara và độ tinh xảo chạm bạc Sasanian–Đường `1951.396` | PB-1 | Shares / Saves |
 | AX-5 | Văn phong tiếng Anh tự nhiên, trò chuyện kiểu dẫn khán giả quan sát hiện vật (`80%` căng thẳng trò chuyện / `20%` lắng đọng văn học, `CH-17`) | PB-2 | Retention theo đoạn |
 | AX-6 | Từng chi tiết nhắc trong lời kể (râu/mũi mặt nạ, chân đế chén bạc, khung đàn hạc góc, 2 bướu lạc đà) có cận cảnh vật thật đi kèm | PB-12 | Kiểm bản dựng 16:9 |
 | AX-7 | Người xem rút ra cách nhìn mới: "di sản quốc gia" trong bảo tàng thường chứa lớp giao thoa xuyên lục địa | PB-2 | Bình luận |
-| AX-8 | Dòng nguồn ảnh thật từng bảo tàng, thẻ cuối `FX-21` đủ 5 mã kiểm kê CMA + khai báo AI | PB-7, PB-11 | Tin cậy bình luận |
+| AX-8 | Dòng nguồn ảnh thật từng bảo tàng, thẻ cuối `end-card` đủ 5 mã kiểm kê CMA + khai báo AI | PB-7, PB-11 | Tin cậy bình luận |
 | AX-9 | Câu hỏi cuối mời người xem quan sát chi tiết mang dấu ấn "từ xa đến" ngay trong chính đồ vật quen thuộc quanh mình | PB-16 | Bình luận / 1.000 views |
 | AX-10 | Giải thích tự nhiên các tên riêng *Gigaku*, *Sasanian*, *Shōsō-in*, *Kentōshi* ngay trong câu nói cho khán giả EN | PB-1, PB-4 | Kịch bản Tầng 5 |
 | AX-11 | Gắn tầng `Surface / Context / Insight` từng phân đoạn; giữ Lưỡi dao cắt bỏ chi tiết thừa | PB-1, PB-2 | Cấu trúc Tầng 4 |

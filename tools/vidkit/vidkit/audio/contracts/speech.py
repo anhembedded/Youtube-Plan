@@ -71,5 +71,5 @@ class SceneAligner(ABC):
         plus `tail` seconds. `AudioError` when the words of the script and of the cues do not match."""
 
     @abstractmethod
-    def time_of(self, phrase: str, scene_text: str, span: SceneSpan, cues: Sequence[Cue]) -> float:
-        """The second (voice clock) at which `phrase`, which must occur in `scene_text`, is said; `AudioError` when it does not occur."""
+    def time_of(self, phrase: str, scene_text: str, span: SceneSpan, cues: Sequence[Cue], end: bool = False) -> float:
+        """The second (voice clock) at which `phrase`, which must occur in `scene_text`, starts being said, or with `end` the second its last word is done; `AudioError` when it does not occur."""

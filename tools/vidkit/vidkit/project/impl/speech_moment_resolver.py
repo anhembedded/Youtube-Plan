@@ -12,7 +12,7 @@ __all__ = ["SpeechMomentResolver"]
 
 
 class SpeechMomentResolver(MomentResolver):
-    """A number is scene seconds, `"end"` the length of the scene, and `{"say": phrase, "plus": x}` the second the phrase is said (looked up in the subtitles by
+    """A number is scene seconds, `"end"` the length of the scene, and `{"say": phrase, "plus": x}` the second the phrase starts to be said (`"end": true`: the second its last word is done) (looked up in the subtitles by
     the injected aligner) relative to the start of the scene, plus `x`; a phrase that has a version in `phrases` (the table of the language of the voice) is looked up by that.
 
     >>> SpeechMomentResolver.at.__name__
@@ -37,6 +37,6 @@ class SpeechMomentResolver(MomentResolver):
             if self._translated and str(moment["say"]) not in self._phrases:
                 raise VidkitError(f"the phrase {moment['say']!r} has no version in `phrases` for the language of the voice", scene=scene,
                                   fix=f'add "{moment["say"]}" to `phrases.<language>` in the scene file, written as the voice says it')
-            said = self._aligner.time_of(phrase, self._texts[scene], span, self._cues)
+            said = self._aligner.time_of(phrase, self._texts[scene], span, self._cues, end=moment.get("end") is True)
             return said - span.start + float(moment.get("plus", 0.0))
         raise VidkitError(f"a time must be a number, \"end\" or {{\"say\": ...}}, got {moment!r}", scene=scene, fix="write the time as seconds or as a phrase of the voice-over")

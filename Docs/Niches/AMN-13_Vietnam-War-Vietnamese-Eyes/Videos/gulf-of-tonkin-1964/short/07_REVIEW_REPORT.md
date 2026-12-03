@@ -27,7 +27,7 @@
 - **Điểm rủi ro:** Blueprint và kịch bản nói "nền đen, dòng teletype"; khung xem trước S01 là thẻ giấy sáng của bộ công cụ trên nền than (đã ghi ở storyboard §3.3, chưa phải lỗi mới). Khung S07 hiện nhãn khác storyboard (`ERR-04`). Mất khả năng đọc `TWO SHIPS` trên bản quét thấp độ phân giải ở kích thước điện thoại (`ERR-08`).
 
 ### Vai 4: Kỹ sư Khả thi Sản xuất & Dựng
-- **Đánh giá tổng quan:** Dự án `VP-011_en` có `scenes.json`, 13 khung xem trước; mọi hiệu ứng cần (FX-07, FX-08, FX-19, FX-20, FX-24) đã có trong bộ công cụ. Không thấy hiệu ứng nào đòi mã mới.
+- **Đánh giá tổng quan:** Dự án `VP-011_en` có `scenes.json`, 13 khung xem trước; mọi hiệu ứng cần (`info-card`, `map-journey`, `source-tag`, `dateline`, `document-highlight`) đã có trong bộ công cụ. Không thấy hiệu ứng nào đòi mã mới.
 - **Đề xuất kỹ thuật:** (1) Trục kinh độ ở khung S09 in `-80°E … -74°E` cho bờ đông Hoa Kỳ (đáng ra W): lỗi nhãn trục của lớp bản đồ cho kinh độ âm (`ERR-06`); chuyển phiên viết mã (`develop-vidkit`), hoặc tắt nhãn trục ở S09. (2) Vị trí nhãn nguồn và phụ đề trong khung xem trước (nhãn y≈100, phụ đề y≈1695) lệch khỏi chính hướng dẫn của storyboard (nhãn tiêu đề ≥240 điểm ảnh từ mép trên; dòng đáy ≈1460) (`ERR-05`). (3) Chưa có giọng nên chưa có animatic: nhịp S05 (3 giây cho 7 từ), S07 (5 giây cho 12 từ) rất sát (`ERR-12`).
 
 ### Vai 5: Chuyên viên Chính sách Nền tảng & Bản quyền

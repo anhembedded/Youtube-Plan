@@ -132,3 +132,14 @@ def check_positive(value: float, name: str, effect: str) -> None:
     """
     if not value > 0:
         raise VidkitError(f"{effect}: {name} is {value}", fix=f"use a {name} above 0 seconds")
+
+
+def warp_in(ctx, transform, image, size):
+    """`image` warped by `transform` with the context's warper, or by the transform itself when the context has none (VK-155).
+
+    >>> from vidkit.core import Affine, Ctx, Theme
+    >>> warp_in(Ctx(Theme(), None, None, None), Affine.translate(1, 0), Image.new("RGBA", (2, 2), (9, 9, 9, 255)), (4, 2)).size
+    (4, 2)
+    """
+    return ctx.warper.warp(transform, image, size) if ctx.warper is not None else transform.warp(image, size)
+

@@ -14,15 +14,15 @@ Mỗi tệp `Sxx_preview.jpg` là một khung hình của shot `Sxx` trong [`06_
 
 | Shot | Còn thiếu | Khung đang hiện |
 | :--- | :--- | :--- |
-| S01 | Theme sa bàn kính chỉ là tập lệnh `war_room_glass.py`, chưa là hiệu ứng của bộ công cụ; `zoom_from` của FX-08 chạy từ khung chặt ra khung rộng (ngược hướng "hạ từ Đông Nam Á xuống vịnh") | `S01a` bản đồ tối FX-08 có `zoom_from`; `S01b` cùng bản đồ không `zoom_from` |
-| S04, S51, S73 | FX-06 chia khung trên và dưới, storyboard ghi trái và phải | Hai nửa trên dưới |
+| S01 | Theme sa bàn kính chỉ là tập lệnh `war_room_glass.py`, chưa là hiệu ứng của bộ công cụ; `zoom_from` của `map-journey` chạy từ khung chặt ra khung rộng (ngược hướng "hạ từ Đông Nam Á xuống vịnh") | `S01a` bản đồ tối `map-journey` có `zoom_from`; `S01b` cùng bản đồ không `zoom_from` |
+| S04, S51, S73 | `split-compare` chia khung trên và dưới, storyboard ghi trái và phải | Hai nửa trên dưới |
 | S25, S63, S72 | Thẻ hai cột cạnh nhau | Hai thẻ xếp dọc |
-| S26 | Chữ số mờ không khung giấy | Thẻ FX-07 độ mờ 35%, hiện thành hai hộp xám |
+| S26 | Chữ số mờ không khung giấy | Thẻ `info-card` độ mờ 35%, hiện thành hai hộp xám |
 | S29 | Chỉnh màu đêm (hạ sáng, giảm màu) cho ảnh | Ảnh gốc, chưa hạ sáng |
-| S34 | Vòng sonar lan rộng (FX-18 chỉ chạy trên ảnh có camera) | Chỉ thẻ chữ |
-| S53 | Lưới 59 ô, sáu ô sáng (FX-16 chỉ có hai ảnh xếp dọc) | Thẻ số `59` và dòng chữ |
+| S34 | Vòng sonar lan rộng (`moving-tracks` chỉ chạy trên ảnh có camera) | Chỉ thẻ chữ |
+| S53 | Lưới 59 ô, sáu ô sáng (`detail-grid` chỉ có hai ảnh xếp dọc) | Thẻ số `59` và dòng chữ |
 
-Còn thiếu một phần: S33 (clip radar không có chấm lạ, nên không có gì để khoanh bằng FX-24, đã bỏ vòng nhấn); S35 và S36 (FX-25 là quầng sáng toàn khung, không có chớp ở chân trời); S39 (kính lúp FX-05 cần một ảnh, thẻ gõ máy không có); S20 (thẻ không có viền đỏ); S42 (không có con trỏ chạy dọc); S45 và S58 (FX-08 chỉ vẽ một tuyến, storyboard có hai cung và nhiều vệt máy bay); S51 (không nhấn chữ trên hai trang nửa khung); S74 (không có hai vùng sáng, chỉ có hai điểm và một tuyến).
+Còn thiếu một phần: S33 (clip radar không có chấm lạ, nên không có gì để khoanh bằng `document-highlight`, đã bỏ vòng nhấn); S35 và S36 (`artillery-flash` là quầng sáng toàn khung, không có chớp ở chân trời); S39 (kính lúp `loupe-inset` cần một ảnh, thẻ gõ máy không có); S20 (thẻ không có viền đỏ); S42 (không có con trỏ chạy dọc); S45 và S58 (`map-journey` chỉ vẽ một tuyến, storyboard có hai cung và nhiều vệt máy bay); S51 (không nhấn chữ trên hai trang nửa khung); S74 (không có hai vùng sáng, chỉ có hai điểm và một tuyến).
 
 ## 3. Tư liệu thiếu hoặc lệch với storyboard
 
@@ -37,17 +37,17 @@ Còn thiếu một phần: S33 (clip radar không có chấm lạ, nên không c
 
 ## 4. Lỗi thật tìm thấy khi xem từng khung (F-1 đến F-4)
 
-- S02, S21, S59 (F-2, F-3): FX-22 hiện chữ nhỏ ở sát mép trái, ngoài vùng an toàn, xa vật thể được ghi nhãn; không đọc được ở cỡ điện thoại.
-- Mọi bản đồ FX-08 (S01b, S08, S17, S31, S45, S58, S74) (F-2): tên địa danh và nhãn tuyến nhỏ dưới ngưỡng đọc trên điện thoại.
+- S02, S21, S59 (F-2, F-3): `object-caption` hiện chữ nhỏ ở sát mép trái, ngoài vùng an toàn, xa vật thể được ghi nhãn; không đọc được ở cỡ điện thoại.
+- Mọi bản đồ `map-journey` (S01b, S08, S17, S31, S45, S58, S74) (F-2): tên địa danh và nhãn tuyến nhỏ dưới ngưỡng đọc trên điện thoại.
 - Cùng các bản đồ (F-3): thước tỉ lệ và nhãn trục nằm dưới vùng phụ đề; ở S01a bản đồ chỉ chiếm khoảng 30% chiều ngang khung.
 - S01a (F-1, F-4): bản đồ nhỏ giữa khung đen, không giống cú hạ độ cao toàn khung; `S01b` lấp đầy khung nhưng mất địa hình và zoom.
 - S48, S49, S50, S51, S64 (F-3): dòng nguồn đè lên dòng chữ đầu của trang, và phụ đề chạy qua các dòng chữ của trang tài liệu.
-- S04, S51, S73 (F-3): nhãn đo của FX-06 vẽ lên ảnh hoặc chữ trang (S51 đã bỏ nhãn để tránh).
+- S04, S51, S73 (F-3): nhãn đo của `split-compare` vẽ lên ảnh hoặc chữ trang (S51 đã bỏ nhãn để tránh).
 - S13 (F-3): thẻ nguồn dài hai dòng sát ba thẻ `Warning shot`; đã dời thẻ xuống, vẫn đông phần trên khung.
 - S19 (F-1): ảnh VOV phóng lớn thành mảng đen trắng mờ, mắt không tìm được tàu.
 - S26 (F-1, F-4): hai hộp xám thay cho hai chữ số mờ trên nền đen.
 - S29 (F-4): ảnh sáng ban ngày trong khi dòng định vị ghi `NIGHT`.
-- Thẻ nguồn FX-19 (mọi shot có thẻ): nhãn mặc định bằng tiếng Việt (`ẢNH`, `LỜI KỂ`, `HỒ SƠ`); khung này đã đặt `badge` tiếng Anh, `scenes.json` thật phải làm tương tự.
+- Thẻ nguồn `source-tag` (mọi shot có thẻ): nhãn mặc định bằng tiếng Việt (`ẢNH`, `LỜI KỂ`, `HỒ SƠ`); khung này đã đặt `badge` tiếng Anh, `scenes.json` thật phải làm tương tự.
 
 Các khung còn lại không có lỗi bố cục hay chữ đáng ghi thêm ở bốn câu hỏi, ngoài các điểm ở mục 2 và 3.
 

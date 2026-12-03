@@ -55,7 +55,7 @@
 <!-- REQUIRED: SFX_TABLE -->
 | Thời điểm (`@140 WPM`) | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Mức âm | Mục đích giữ chân / Điểm nhấn tâm lý |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| `0:04.5` | `S02` | `SFX-12` (`hit_low`) | `SFX-12_hit-low.mp3` | `-22 dB` | Nhấn điểm vào cụm tựa chính `FX-29` |
+| `0:04.5` | `S02` | `SFX-12` (`hit_low`) | `SFX-12_hit-low.mp3` | `-22 dB` | Nhấn điểm vào cụm tựa chính `editorial-title` |
 | `0:31.5 – 0:33.0` | `S07` | Khoảng lặng 1 (`1.5 s`) | Giữ `SFX-25` Room Tone | `-36 dB` | Dư âm câu hỏi trung tâm *"But who controlled those communities after dark?"* |
 | `0:50.5` | `S10` | `SFX-27` (`teleprinter`) | `SFX-27_teleprinter.mp3` | `-28 dB` | Chấm nhẹ 1,5s mở bức điện mật `1122` (`FRUS IV/352`, không đè chữ) |
 | `2:23.0` | `S20` | `SFX-28` (`paper_rustle`) | `SFX-28_paper-rustle.mp3` | `-26 dB` | Lật mở trang biểu đồ tháng `5/1963` (`VA-35`) |
@@ -78,7 +78,7 @@
 | Nhóm Shot | Beat | Khung thời gian (`@140 WPM`) | VO | BGM | Ambience | SFX |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
 | `S01` | `B01` | `0:00.0 - 0:04.5` | Câu 1 `B01` (vào) | — | `SFX-25` `-36 dB` | — |
-| `S02` | `B01` | `0:04.5 - 0:11.5` | Câu 1 (hết) `B01` | `BGM-22` vào `-24 dB` | `SFX-25` `-36 dB` | `SFX-12` `-22 dB` ở `FX-29` |
+| `S02` | `B01` | `0:04.5 - 0:11.5` | Câu 1 (hết) `B01` | `BGM-22` vào `-24 dB` | `SFX-25` `-36 dB` | `SFX-12` `-22 dB` ở `editorial-title` |
 | `S03–S06` | `B01–B02` | `0:11.5 - 0:31.5` | Câu 2 `B01` & `B02` | `BGM-22` `-22 dB` (rút hết cuối `S06`) | `SFX-25` `-36 dB` | — |
 | `S07` | `B02` | `0:31.5 - 0:33.0` | — *(Dừng VO)* | — *(Dừng nhạc)* | `SFX-25` `-36 dB` | Khoảng lặng 1 (`1.5 s`) |
 | `S08–S09` | `B03` | `0:33.0 - 0:50.5` | Câu 1–4 `B03` | `BGM-22` vào lại `-22 dB` | `SFX-25` `-36 dB` | — |

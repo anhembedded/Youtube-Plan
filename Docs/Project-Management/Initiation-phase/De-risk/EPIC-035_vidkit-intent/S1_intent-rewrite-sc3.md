@@ -8,7 +8,7 @@
 - **Verdict:** **Confirmed** cho cảnh thử (chi tiết ở Kết quả); chưa đo cả video.
 
 ## Cách làm
-- **Cảnh:** `SC-3` của [`VP-021_en`](../../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/produce/VP-021_en/README.md), 12 lớp: bản đồ FX-08 có tuyến và vùng, hai thẻ FX-07, bốn dòng nguồn FX-19, một clip FX-17, ba ảnh FX-02 (một ảnh phủ trong suốt), một tông đêm FX-26; ba máy quay.
+- **Cảnh:** `SC-3` của [`VP-021_en`](../../../../Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/produce/VP-021_en/README.md), 12 lớp: bản đồ `map-journey` có tuyến và vùng, hai thẻ `info-card`, bốn dòng nguồn `source-tag`, một clip `footage-clip`, ba ảnh `pan-and-tilt-reveal` (một ảnh phủ trong suốt), một tông đêm `night-grade`; ba máy quay.
 - **Bộ dịch tạm** (`expand.py`, ở phụ lục; không vào `tools/vidkit`): đọc ý định của cảnh, mặc định của gói ngách, sổ dữ liệu của video, rồi viết lại `scenes.json` với `SC-3` đã bung. Dữ liệu chia ba tầng:
   1. **Gói ngách** (viết một lần cho AMN-13): kiểu thẻ, vị trí dòng nguồn, kiểu bản đồ, tông "night", luật chuyển động `push`/`pull`.
   2. **Sổ của video** (dùng chung cho mọi cảnh của video): tọa độ địa danh, bảng màu vùng năm 1963, danh sách nguồn (`FRUS-352`…), cỡ ảnh và hộp chủ thể.
@@ -58,7 +58,7 @@
  },
  "layers": [
   {
-   "fx": "FX-08",
+   "fx": "map-journey",
    "style": "plate",
    "look": "glass",
    "fill": true,
@@ -185,7 +185,7 @@
    }
   },
   {
-   "fx": "FX-07",
+   "fx": "info-card",
    "span": [
     0.0,
     {
@@ -212,7 +212,7 @@
    ]
   },
   {
-   "fx": "FX-19",
+   "fx": "source-tag",
    "category": "record",
    "badge": "PRIMARY CABLE",
    "country": "",
@@ -391,7 +391,7 @@
 1. **Ý định diễn tả được cả một cảnh thật nhiều lớp** mà không mất thông tin: mức 1 cho cùng điểm ảnh. Phần còn phải viết là nội dung thật (chữ trên thẻ, khung bản đồ, nguồn nào, đến lời nào), không còn kiểu dáng hay tọa độ.
 2. **Phần lớn độ dài cũ là thứ lặp lại hay tra được:** kiểu dáng (về gói), bảng màu vùng và tọa độ địa danh (về sổ video, viết một lần), chữ của dòng nguồn (về sổ nguồn), màu của vùng sáng lấy từ bảng màu vùng của chính tỉnh đó.
 3. **Máy quay từ ý định làm được cho chuyển động đơn giản** (`pull` ra đúng khung tay). Khung chặt vào chi tiết cần hộp chủ thể khai một lần trong sổ; luật `push` chung cho khung hơi khác khung tay, nên cần cách chỉnh nhẹ (ví dụ `tight`) hay vẫn dùng khóa thô.
-4. **Bộ dịch cần thứ mà vidkit chưa có:** sổ nguồn (nay chữ nguồn nằm trong từng FX-19), bảng địa danh, hộp chủ thể theo ảnh (đã có khóa `subjects` cho lint của EPIC-034F, nhưng theo tệp cảnh, không theo ảnh), bảng màu vùng theo video.
+4. **Bộ dịch cần thứ mà vidkit chưa có:** sổ nguồn (nay chữ nguồn nằm trong từng `source-tag`), bảng địa danh, hộp chủ thể theo ảnh (đã có khóa `subjects` cho lint của EPIC-034F, nhưng theo tệp cảnh, không theo ảnh), bảng màu vùng theo video.
 5. **Công cụ:** `video-frame --compare` không dùng chung với `--scenes`; spike phải so theo chiều ngược (bản bung làm "cũ"). Nên cho dùng chung.
 
 ## Giới hạn
@@ -411,18 +411,18 @@ def say(x):
 
 def card(lines, pack, span):
     c = pack["card"]
-    return {"fx": "FX-07", "span": span, "y": c["y"], "size": c["size"], "column": c["column"], "opacity": c["opacity"], "panel": c["panel"],
+    return {"fx": "info-card", "span": span, "y": c["y"], "size": c["size"], "column": c["column"], "opacity": c["opacity"], "panel": c["panel"],
             "lines": [{"text": t, "style": c["line_styles"][min(i, 1)]} for i, t in enumerate(lines)]}
 
 def credit(cid, pack, reg, span):
     r, c = reg["credits"][cid], pack["credit"]
     pos = c["right"] if r.get("at") == "right" else c
-    return {"fx": "FX-19", "category": r["category"], "badge": r["badge"], "country": c["country"], "text": r["text"], "y": pos["y"], "x": pos["x"], "size": pos["size"], "span": span}
+    return {"fx": "source-tag", "category": r["category"], "badge": r["badge"], "country": c["country"], "text": r["text"], "y": pos["y"], "x": pos["x"], "size": pos["size"], "span": span}
 
 def map_layer(m, pack, reg, span):
     p = pack["map"]
     places = [{"name": n, "lon": reg["places"][n][0], "lat": reg["places"][n][1], "side": "right", "tier": "major"} for n in m["places"]]
-    out = {"fx": "FX-08", "style": p["style"], "look": p["look"], "fill": p["fill"], "tilt": p["tilt"], "label_scale": p["label_scale"], "border_policy": p["border_policy"],
+    out = {"fx": "map-journey", "style": p["style"], "look": p["look"], "fill": p["fill"], "tilt": p["tilt"], "label_scale": p["label_scale"], "border_policy": p["border_policy"],
            "subtitle_top": p["subtitle_top"], "span": span, "window": m["window"], "places": places, "push": p["push"], "fig": p["fig"], "footer": m["footer"],
            "map": {"layers": p["base_layers"] + ["places"] + (["tracks"] if m.get("route") else []) + (["zones"] if m.get("zone") else []), "names": m["places"]}}
     if m.get("route"):
@@ -453,21 +453,21 @@ def expand(intent, pack, reg):
         if "map" in shot:
             layers.append(map_layer(shot["map"], pack, reg, span))
         if "clip" in shot:
-            c = shot["clip"]; layers.append({"fx": "FX-17", "clip": c["id"], "from": c["from"], "speed": pack["clip"]["speed"], "fit": pack["clip"]["fit"], "push": pack["clip"]["push"], "span": span})
+            c = shot["clip"]; layers.append({"fx": "footage-clip", "clip": c["id"], "from": c["from"], "speed": pack["clip"]["speed"], "fit": pack["clip"]["fit"], "push": pack["clip"]["push"], "span": span})
         if "picture" in shot:
             pic = shot["picture"]; cam = f"{intent['name']}_s{n}"
             x, y, w0, w1 = pic["frame"] if "frame" in pic else framing(pic, pack, reg)
             cameras[cam] = {"picture": pic["id"], "keys": [{"t": 0.0, "x": float(x), "y": float(y), "w": float(w0)}, {"t": "end", "x": float(x), "y": float(y), "w": float(w1)}]}
-            layer = {"fx": "FX-02", "camera": cam, "picture": pic["id"], "span": span}
+            layer = {"fx": "pan-and-tilt-reveal", "camera": cam, "picture": pic["id"], "span": span}
             if "over" not in shot and n == len(intent["shots"]):
-                layer = {"fx": "FX-02", "camera": cam, "picture": pic["id"], "backdrop": pack["picture"]["backdrop"], "span": span}
+                layer = {"fx": "pan-and-tilt-reveal", "camera": cam, "picture": pic["id"], "backdrop": pack["picture"]["backdrop"], "span": span}
             layers.append(layer)
         if "over" in shot:
             cam = f"{intent['name']}_s{n}_over"
             cameras[cam] = {"picture": shot["over"], "keys": [{"t": 0.0, "x": 960.0, "y": 540.0, "w": 1920.0}, {"t": "end", "x": 960.0, "y": 540.0, "w": 1920.0}]}
-            layers.append({"fx": "FX-02", "camera": cam, "picture": shot["over"], "span": span, "transparent": pack["over"]["transparent"]})
+            layers.append({"fx": "pan-and-tilt-reveal", "camera": cam, "picture": shot["over"], "span": span, "transparent": pack["over"]["transparent"]})
         if "mood" in shot:
-            layers.append({"fx": "FX-26", "span": span, **pack["moods"][shot["mood"]]})
+            layers.append({"fx": "night-grade", "span": span, **pack["moods"][shot["mood"]]})
         if "card" in shot:
             layers.append(card(shot["card"], pack, span))
         if "credit" in shot:

@@ -51,13 +51,13 @@
 ### Vai 4: Kỹ sư Khả thi Sản xuất, Khung hình & Xem Tắt tiếng (Production Viability, Frame & Mute-Comprehension Engineer)
 <!-- REQUIRED: PRODUCTION_VIABILITY_REPORT -->
 - **Kiểm tra trực tiếp `preview/Sxx_preview.jpg` (4 tiêu chí F-1..F-4) & `Platform Readiness`:** [Trích dẫn ít nhất 2–3 shot tiêu biểu đã soi; xác nhận không dùng ảnh `LOW-RES` làm hero shot toàn khung mà thiếu xử lý `T3`/`contain`]
-- **Kiểm tra tắt tiếng:** [Cửa mở Short và bản đồ FX-08 đọc được theo mục đích thiết kế, trong vùng an toàn.]
+- **Kiểm tra tắt tiếng:** [Cửa mở Short và bản đồ `map-journey` đọc được theo mục đích thiết kế, trong vùng an toàn.]
 - **Các hạng mục ghi nhận `chờ giọng` / `chờ dựng` cho Tầng 8:** [Ghi rõ mục được phép bàn giao, trạng thái nghe và đo, tầng chịu trách nhiệm, bằng chứng cần thu và hành động nếu không đạt]
 
 ### Vai 5: Chuyên viên Chính sách Nền tảng, Bản quyền & Chống Slideshow (Platform Policy, Rights & Anti-Slideshow Specialist)
 <!-- REQUIRED: POLICY_COPYRIGHT_REPORT -->
 - **Phân loại tư liệu (`T1–T6`, hoặc `T8` nếu track minh họa cho phép; cấm `T7`) & Pháp lý Bản quyền:** [Xác nhận 100% `VA-nn` và `BGM/SFX` có nguồn sạch hoặc đã được Owner duyệt; `0` `T7`]
-- **Minh bạch AI, Truy vết `Research Notes` & Chống lỗi *Inauthentic / Repetitious Content*:** [Xác nhận quy tắc khai báo AI/`C2PA`, truy vết nguồn công khai (nếu ngách yêu cầu) và xác nhận không có chuỗi slide tĩnh hay hộp chữ `FX-07` lặp lời thoại]
+- **Minh bạch AI, Truy vết `Research Notes` & Chống lỗi *Inauthentic / Repetitious Content*:** [Xác nhận quy tắc khai báo AI/`C2PA`, truy vết nguồn công khai (nếu ngách yêu cầu) và xác nhận không có chuỗi slide tĩnh hay hộp chữ `info-card` lặp lời thoại]
 
 ---
 
@@ -81,7 +81,7 @@
 - [ ] **Quay lui về Tầng 3 (`QG-3`):** Hỏng bản đồ Open-Loop / Silence Map hoặc chệch tầm nhìn `HG-1`.
 - [ ] **Quay lui về Tầng 4 (`QG-4`):** Vỡ cấu trúc phân đoạn hoặc mất cân đối thời lượng Beat.
 - [ ] **Quay lui về Tầng 5 (`QG-5`):** Thoại mang giọng văn viết/bách khoa, thiếu tương phản độ dài câu hoặc lặp cụm gán nguồn `[I-n]`.
-- [ ] **Quay lui về Tầng 6 (`QG-6`):** Lỗi khung hình preview, bản đồ tĩnh/không tự hiểu khi tắt tiếng, hoặc hộp chữ `FX-07` lặp lời thoại.
+- [ ] **Quay lui về Tầng 6 (`QG-6`):** Lỗi khung hình preview, bản đồ tĩnh/không tự hiểu khi tắt tiếng, hoặc hộp chữ `info-card` lặp lời thoại.
 
 ---
 

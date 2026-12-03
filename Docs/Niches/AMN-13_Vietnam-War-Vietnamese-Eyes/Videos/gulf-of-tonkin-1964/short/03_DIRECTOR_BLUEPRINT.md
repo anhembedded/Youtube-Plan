@@ -55,10 +55,10 @@
 
 ### Module 4: Ngữ pháp Thị giác & Bảng màu (9:16)
 - **Bảng màu:** Battlefield Bronze (nền than `#0F1216`, chữ trắng ngà `#F2EFE6`, nhãn vàng đồng `#D6A84E`) theo [`03_STYLE_GUIDE.md` §1.1](../../../rules/03_STYLE_GUIDE.md).
-- **Chất liệu có sẵn:** trang 208 thật (`VA-05b`); thẻ giấy FX-07 viết lại bản tin; thẻ nguồn FX-19 ("Robert Hanyok, nghiên cứu cho NSA"); dòng định vị FX-20; có thể thêm bản đồ nhỏ hai trạm nghe lén dựng bằng bộ công cụ nếu cần. Không dùng ảnh tàu hay trận đánh làm trung tâm.
+- **Chất liệu có sẵn:** trang 208 thật (`VA-05b`); thẻ giấy `info-card` viết lại bản tin; thẻ nguồn `source-tag` ("Robert Hanyok, nghiên cứu cho NSA"); dòng định vị `dateline`; có thể thêm bản đồ nhỏ hai trạm nghe lén dựng bằng bộ công cụ nếu cần. Không dùng ảnh tàu hay trận đánh làm trung tâm.
 - **Cú máy:** đẩy chậm dọc trang giấy từ trên xuống, từ đoạn bản tin xuống đoạn bình của Hanyok; một lần đổi chữ `COMRADES` sang `BOATS` làm điểm nhấn.
 - **Vùng an toàn 9:16:** điểm nhìn chính ở đường tiêu điểm của khung dọc (y khoảng 860, D-029); chữ đồ họa trong vùng an toàn (cách làm của D-033 ở AMN-8, áp dụng tương tự cho AMN-13).
-- **Phụ thuộc:** gạch chân và làm nổi bật chữ trên trang tài liệu là hiệu ứng owner đã chọn ở S08 và S31 của bản dài, đang ở [EPIC-018C](../../../../../../Tasks/epics/EPIC-018_war-documentary-vidkit-effects/completed/EPIC-018C_document-highlight-and-underline.md). Chưa có thì dùng FX-05 (kính lúp) làm bản tạm.
+- **Phụ thuộc:** gạch chân và làm nổi bật chữ trên trang tài liệu là hiệu ứng owner đã chọn ở S08 và S31 của bản dài, đang ở [EPIC-018C](../../../../../../Tasks/epics/EPIC-018_war-documentary-vidkit-effects/completed/EPIC-018C_document-highlight-and-underline.md). Chưa có thì dùng `loupe-inset` (kính lúp) làm bản tạm.
 
 ### Module 5: Ngữ pháp Âm thanh & Bản đồ Khoảng lặng
 - **Nhạc nền:** dàn dây trầm, rất thấp dưới giọng ([D-100](../../../../../Decisions/D-100_amn13-sound-self-made.md)).

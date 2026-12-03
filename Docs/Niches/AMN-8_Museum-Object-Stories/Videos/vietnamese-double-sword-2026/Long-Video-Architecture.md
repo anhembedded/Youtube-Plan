@@ -45,7 +45,7 @@
   - **Tiết diện tam giác & Rãnh mài lõm (Hollow-ground Triangular Section):** Mặt ngoài của mỗi lưỡi kiếm được mài vát lõm tinh xảo dẫn về sống lưng trung tâm, tạo độ cứng vững tối đa khi va đập mà vẫn giữ trọng lượng nhẹ để thi triển bằng một tay (`F-5`).
   - Mũi kiếm vát nhọn theo phong cách kiếm chiến (male-style piercing point) thời Lê–Nguyễn (`SRC-415`).
 - **Tư liệu hình ảnh:**
-  - Đồ họa kỹ thuật 3D / HUD caliper (`FX-04`, `FX-05`): mô phỏng mặt cắt tiết diện tam giác, đo độ khít giữa hai mặt phẳng.
+  - Đồ họa kỹ thuật 3D / HUD caliper (`scale-bracket`, `loupe-inset`): mô phỏng mặt cắt tiết diện tam giác, đo độ khít giữa hai mặt phẳng.
   - `VA-03` chụp macro các rãnh mài lõm trên thân lưỡi thép.
 
 ---
@@ -127,9 +127,9 @@
 ## 3. Kế hoạch Dựng & Công cụ (vidkit Pipeline)
 1. **Khung hình:** `1920 × 1080` (16:9 ngang), chữ phụ đề cỡ `34 px` đặt tại đáy màn hình an toàn (`y = 960`), dòng nguồn góc trên bên trái (`y = 80`).
 2. **Sử dụng vidkit FX:**
-   - `FX-01` (Cinematic Ken Burns ngang).
-   - `FX-03` (Rake lighting / Spotlight quét bề mặt lưỡi kiếm).
-   - `FX-04` & `FX-05` (Technical HUD Callout & Loupe phóng đại mặt phẳng ghép).
-   - `FX-06` (Split screen so sánh vỏ và hai kiếm).
-   - `FX-07` (Glassmorphic cards cho 6 chất liệu).
-   - `FX-17` (Footage clip / B-roll mộc bản Oger mờ chuyển động nhẹ, [D-101](../../../../Decisions/D-101_vidkit-fx17-footage-clip.md)).
+   - `micro-push` (Cinematic Ken Burns ngang).
+   - `spotlight` (Rake lighting / Spotlight quét bề mặt lưỡi kiếm).
+   - `scale-bracket` & `loupe-inset` (Technical HUD Callout & Loupe phóng đại mặt phẳng ghép).
+   - `split-compare` (Split screen so sánh vỏ và hai kiếm).
+   - `info-card` (Glassmorphic cards cho 6 chất liệu).
+   - `footage-clip` (Footage clip / B-roll mộc bản Oger mờ chuyển động nhẹ, [D-101](../../../../Decisions/D-101_vidkit-fx17-footage-clip.md)).

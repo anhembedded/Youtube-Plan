@@ -8,7 +8,7 @@
 - **Chờ:** (1) giọng và phụ đề cho kịch bản 0.5.0 (hiện `clips/VA-07_voice.mp3` là giọng của bản 0.4.3); (2) bản đồ `VA-03` hợp D-022; (3) hàng `VA-02` của sổ tài sản.
 - **Giới hạn:** `scenes.json` được viết theo ảnh và kịch bản, chưa thử với giọng thật: các hộp camera đọc từ ảnh, mốc thời gian đặt theo cụm lời (`say`), cụm trong thẻ SC-5 dùng độ lệch giây phải chỉnh sau khi có giọng.
 - **Bản đồ `VA-03` hiện vẽ đường ranh giới giữa các nước và nhãn CAMBODIA, VIETNAM**, trái D-022 (không đường biên quốc gia); `scenes.json` khai đúng điều bản đồ vẽ (`country_borders`) nên gói ngách AMN-8 từ chối dựng SC-6 (`MAP-LAYER`) cho tới khi có bản đồ mới chỉ có đường bờ biển; kịch bản 0.5.0 cũng đổi điểm đến thành vùng TP. Hồ Chí Minh (bản đồ cũ đánh dấu Biên Hòa).
-- **Sổ tài sản:** `video-check` báo `VA-02` (đồ họa thước đo, nay là FX-04 của vidkit) không có tệp; hàng này nên ghi "bỏ" hoặc nêu tệp.
+- **Sổ tài sản:** `video-check` báo `VA-02` (đồ họa thước đo, nay là `scale-bracket` của vidkit) không có tệp; hàng này nên ghi "bỏ" hoặc nêu tệp.
 - **Tiếp theo:** khi có giọng và bản đồ mới: `video-subtitles`, chỉnh mốc và hộp bằng `video-frame`, rồi `video-make`.
 
 ## 1. Kiểm và dựng

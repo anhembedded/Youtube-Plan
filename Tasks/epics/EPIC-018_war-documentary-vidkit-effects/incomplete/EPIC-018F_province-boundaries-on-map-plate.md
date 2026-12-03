@@ -13,7 +13,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-Khung xem trước của Short (`short/en/preview/S03_preview.jpg`, `S04`, `S10`) đã có địa danh nổi tiếng (Hà Nội, Hải Phòng, Hạ Long, Thanh Hóa, Vinh, Hòn Mê, Bạch Long Vĩ, Haikou, Hainan), lưới tọa độ và thước tỷ lệ, do lớp `MapPlate` (FX-08) có sẵn vẽ. Lớp này chỉ vẽ đường bờ biển, đất, biên giới quốc gia (`border_policy`), địa danh, lưới và thước tỷ lệ ([`fx.md`](../../../../tools/vidkit/docs/modules/fx.md) dòng `MapPlate`); không có ranh giới tỉnh.
+Khung xem trước của Short (`short/en/preview/S03_preview.jpg`, `S04`, `S10`) đã có địa danh nổi tiếng (Hà Nội, Hải Phòng, Hạ Long, Thanh Hóa, Vinh, Hòn Mê, Bạch Long Vĩ, Haikou, Hainan), lưới tọa độ và thước tỷ lệ, do lớp `MapPlate` (`map-journey`) có sẵn vẽ. Lớp này chỉ vẽ đường bờ biển, đất, biên giới quốc gia (`border_policy`), địa danh, lưới và thước tỷ lệ ([`fx.md`](../../../../tools/vidkit/docs/modules/fx.md) dòng `MapPlate`); không có ranh giới tỉnh.
 
 ### 1.2 Core problems (PRB-1, PRB-2...)
 | ID | Problem statement | Root cause / Failure mode | Affects |

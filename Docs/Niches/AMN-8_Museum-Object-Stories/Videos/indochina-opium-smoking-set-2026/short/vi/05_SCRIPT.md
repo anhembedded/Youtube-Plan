@@ -26,7 +26,7 @@
 | **Pass C: Compression & `S/M/L` Rhythm** | Đồng bộ bản sửa thoại trực tiếp của Owner tại `05b` (đổi *"nhà nước"* → *"chính quyền thực dân"* ở `B08`, chốt lại câu kết `B09` theo lựa chọn của Owner ngày `2026-11-26`), kiểm tự động qua `check_narration.py` | 323 token (`~326` âm tiết đọc) | ~170 | 2026-11-26 | Cập nhật thoại `B09` sang câu hỏi *"tủ nhà xưa"* (`11/11` `PASS`, `0` REVIEW) |
 
 - **Tổng số âm tiết bản hoàn thiện:** `323` token từ theo `check_narration.py` (`28` câu; `~326` âm tiết đọc thực tế khi phát âm `Paris` -> `Pa-ri` và `Philippe Le Failler` -> `Phi-líp Lơ Phai-dơ`; viết chữ đầy đủ mọi con số để TTS đọc chuẩn theo `PM-17`)
-- **Thời lượng đọc dự kiến (`âm tiết ÷ WPM + khoảng lặng + thẻ kết im lặng`):** `~120 giây` (`2:00`, tại `~170` âm tiết/phút = `~115.1 s` nói + `1.0 s` lặng + `3.5 s` thẻ `FX-21` = `~119.6 s`, khớp `120 s` của `04_STORY_ARCHITECTURE.md`; `PHASE-4` sau Epiphany = `~11 s <= 14 s`)
+- **Thời lượng đọc dự kiến (`âm tiết ÷ WPM + khoảng lặng + thẻ kết im lặng`):** `~120 giây` (`2:00`, tại `~170` âm tiết/phút = `~115.1 s` nói + `1.0 s` lặng + `3.5 s` thẻ `end-card` = `~119.6 s`, khớp `120 s` của `04_STORY_ARCHITECTURE.md`; `PHASE-4` sau Epiphany = `~11 s <= 14 s`)
 - **Tốc độ đọc tham chiếu (WPM):** `~170` âm tiết/phút (nằm trong trần nhịp nhanh `Short 9:16`)
 - **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `11 16 14 7 17 7 10 21 4 18 11 15 7 13 9 7 9 8 2 18 12 22 11 7 19 8 7 13` *(`0` REVIEW)*
 
@@ -111,15 +111,15 @@
 ### `PHASE-4`: Punch Exit & Profile Card (`1:49 – 2:00`)
 
 #### Beat `B09` (1:49 - 2:00) — Câu hỏi xem lại chi tiết & Thẻ hồ sơ im lặng `FX-21` (`11 s`)
-- **Tín hiệu hình ảnh (Visual Cue):** `7.5 s` đầu lướt nhanh qua các món trên `VA-01`, rồi chuyển sang `3.5 s` **Thẻ hồ sơ bảo tàng hai lớp `FX-21`** (Lớp trên: *Bộ Bàn đèn Thuốc phiện · Gỗ, kim loại, sứ, thủy tinh · Thế kỷ 20 · Bảo tàng Lịch sử Quốc gia · `LSb.38536`*; Lớp dưới: *Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI · Theo dõi để đọc tiếp những cổ vật thật trong bảo tàng*).
-- **Tín hiệu âm thanh (Audio Cue):** Đọc gọn câu hỏi trong `7.5 s` đầu; **`3.5 s` cuối thẻ `FX-21` giữ im lặng không lời đọc, không SFX** (`D-156`), chỉ hạ êm BGM + room tone.
+- **Tín hiệu hình ảnh (Visual Cue):** `7.5 s` đầu lướt nhanh qua các món trên `VA-01`, rồi chuyển sang `3.5 s` **Thẻ hồ sơ bảo tàng hai lớp `end-card`** (Lớp trên: *Bộ Bàn đèn Thuốc phiện · Gỗ, kim loại, sứ, thủy tinh · Thế kỷ 20 · Bảo tàng Lịch sử Quốc gia · `LSb.38536`*; Lớp dưới: *Nghiên cứu & biên tập: Objects of Asia · Giọng đọc: AI · Theo dõi để đọc tiếp những cổ vật thật trong bảo tàng*).
+- **Tín hiệu âm thanh (Audio Cue):** Đọc gọn câu hỏi trong `7.5 s` đầu; **`3.5 s` cuối thẻ `end-card` giữ im lặng không lời đọc, không SFX** (`D-156`), chỉ hạ êm BGM + room tone.
 - **Lời dẫn (Narration):**
   > Nhìn kỹ từng món trên khay này. [F-02] Có chi tiết nào trông quen hệt đồ bày tủ nhà xưa không? [F-02]
 
 ---
 
 **Bàn giao phần kết và nguồn (`QG5-CRIT-8`):**
-- **Nhãn nguồn hiển thị trên hình (`T1`/`T2`):** `0–3 s` dòng chữ nhỏ *"Ảnh hiện vật bảo tàng · CC0"*; ở `VA-03`/`VA-05` gắn nhãn *"Hà Nội, 1914–1917 · Tư liệu lưu trữ"*; thẻ cuối `FX-21` hiển thị hồ sơ `LSb.38536` và miễn trừ AI im lặng (`D-156`).
+- **Nhãn nguồn hiển thị trên hình (`T1`/`T2`):** `0–3 s` dòng chữ nhỏ *"Ảnh hiện vật bảo tàng · CC0"*; ở `VA-03`/`VA-05` gắn nhãn *"Hà Nội, 1914–1917 · Tư liệu lưu trữ"*; thẻ cuối `end-card` hiển thị hồ sơ `LSb.38536` và miễn trừ AI im lặng (`D-156`).
 - **Định hướng mô tả & bình luận ghim cho Tầng 8 (`Publish-Pack.md`, không để mã nội bộ):** Khối minh bạch nguồn sạch trích Bảo tàng Lịch sử Quốc gia (Hà Nội), Musée Albert-Kahn (`1914–1917`), Chantal Descours-Gatin (`1992`), Philippe Le Failler (`2001`), Luật Pháp ngày `12/07/1916` và *Tuyên ngôn Độc lập* `02/09/1945`; bình luận ghim hỏi theo đúng kiểu *Rewatch Detail Pointer* như câu kết + ghi chú rõ hồ sơ hiện vật chưa công bố kích thước từng món.
 
 ---
@@ -128,11 +128,11 @@
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
 - [x] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Bảng §1 ghi nhận đủ `Pass A → Pass B → Pass C` với ngày, số âm tiết thực tế và thay đổi cụ thể.
-- [x] `[QG5-CRIT-2]` (`Format Runtime Fit`): `323` token từ (`~326` âm tiết đọc) tại `~170` âm tiết/phút (`~115.1 s` thoại) + `1.0 s` khoảng lặng + `3.5 s` thẻ `FX-21` = `~120 s` (`2:00`, khớp `04_STORY_ARCHITECTURE.md`; `PHASE-4` dài `11 s <= 14 s`).
+- [x] `[QG5-CRIT-2]` (`Format Runtime Fit`): `323` token từ (`~326` âm tiết đọc) tại `~170` âm tiết/phút (`~115.1 s` thoại) + `1.0 s` khoảng lặng + `3.5 s` thẻ `end-card` = `~120 s` (`2:00`, khớp `04_STORY_ARCHITECTURE.md`; `PHASE-4` dài `11 s <= 14 s`).
 - [x] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): `100%` câu khẳng định gắn mã `[F-01]`..`[F-07]`, `[I-01]`..`[I-02]`, `[H-01]`, `[U-01]`; `[I-01]`, `[I-02]` dùng *Spoken Alias* `<= 5` từ (*"sử gia Philippe Le Failler"*, *"Tuyên ngôn Độc lập"*); không nâng cấp `H-01`/`U-01`.
 - [x] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): `0` chi tiết bịa đặt tâm lý (`[RED-03]`); giữ trung thực khoảng trống tên chủ nhân (`U-01`) và kích thước không công bố.
 - [x] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Đã lập đầy đủ từ điển phát âm tại [`05b_VOICE_PRODUCTION.md`](05b_VOICE_PRODUCTION.md) §2 cho tên riêng tiếng Pháp, địa danh và số liệu.
 - [x] `[QG5-CRIT-6]` (`[RULE-05-ALTERNATIVES]`): Có `2` mở đầu khác biệt thực sự (`1A` vs `1B`) trong §2; Owner đã chọn **`1B`** (`VD-04`), không vi phạm `[RED-*]`.
 - [x] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Cả `05_SCRIPT.md` và `05b_VOICE_PRODUCTION.md` sạch thẻ SSML/cấm, tách riêng ghi chú khoảng lặng `1.0 s` cho `vidkit video-retime`, gỡ sạch mã `[F/I/H/U]` trong bản chép TTS của `05b`.
-- [x] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Đã ánh xạ nhãn nguồn công khai, thẻ `FX-21` và định hướng `Publish-Pack` sạch mã nội bộ.
+- [x] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Đã ánh xạ nhãn nguồn công khai, thẻ `end-card` và định hướng `Publish-Pack` sạch mã nội bộ.
 - [x] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]` & Format Retention Check): Đã sàng lọc qua `check_narration.py` (`11/11` `PASS`, `0` REVIEW, `0` chuỗi `> 3` câu `M`/`L`); Owner đã chốt `1B` + giọng AI (`VD-04`).

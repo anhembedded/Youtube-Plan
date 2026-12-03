@@ -29,7 +29,7 @@
 | Dòng `scenes.json` mỗi phút video | `VP-021_en`: 5.790 dòng cho 533,6 s, khoảng 651 dòng/phút | e.g. giảm ít nhất một nửa trên một video dựng lại bằng ý định (B đặt đích, đo ở T) |
 | Thuộc tính animate được | Chỉ máy quay (`CameraKey`); mỗi FX một kiểu chuyển động cố định | Mọi lớp, qua kiểu có tên và khóa thô |
 | Khả năng mới kiểm được không cần mắt | — | 14/14 có đầu ra trong `--info`, `--compare`, lint hay `video-motion`; test kiến trúc bắt khả năng thiếu |
-| Tông màu chung một video | Không (hạt phim, vignette chỉ ở footage; FX-26 chỉ tông đêm) | Tông của gói ngách áp cả video; lint báo cảnh lệch |
+| Tông màu chung một video | Không (hạt phim, vignette chỉ ở footage; `night-grade` chỉ tông đêm) | Tông của gói ngách áp cả video; lint báo cảnh lệch |
 | Nhạc dưới giọng | Một mức cố định | Tự hạ khi có giọng; đo bằng `video-sound` |
 | Định dạng từ một dự án | Một | Hai (16:9 và 9:16), khung cắt theo `subjects` |
 | Chuyển động dạng số | Không có | `video-motion` báo tốc độ, đoạn đứng yên, độ dài cú lia theo cảnh |

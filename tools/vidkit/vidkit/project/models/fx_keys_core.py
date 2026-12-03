@@ -21,6 +21,7 @@ class KeySpec:
     default: object = None
     choices: tuple[str, ...] = ()
     converted: bool = False
+    unit: str = ""
 
     def __post_init__(self) -> None:
         if self.kind not in KINDS:

@@ -4,6 +4,7 @@ from __future__ import annotations
 from vidkit.core import Affine, Canvas, Crop, Ctx, ImageSampler, Picture, Rect, Span
 from vidkit.scene import Layer, LayerKind
 
+from .drawing import warp_in
 from ..contracts.motion import Motion
 from .micro_push import MicroPush
 
@@ -73,7 +74,7 @@ class ImageLayer(Layer):
         to_frame = (Affine.translate(-iw / 2, -ih / 2).then(Affine.scale(s)).then(Affine.translate(w / 2, h / 2)))
         if not self._transparent:
             canvas.fill(self._picture.backdrop)
-        canvas.composite(to_frame.warp(self._picture.image, (w, h)))
+        canvas.composite(warp_in(ctx, to_frame, self._picture.image, (w, h)))
 
     def clear_cache(self) -> None:
         """Clears transient sampler cache if attached (PRB-5, EPIC-016F)."""

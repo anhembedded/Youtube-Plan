@@ -10,7 +10,7 @@
 ---
 
 ## 1. Decisions already made
-1. Chữ trên hình trơn, nhỏ, không hộp; không dùng `FX-07`, `FX-09`, `FX-19`, `FX-20` làm nhãn ([D-121](../../../Docs/Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md)). EPIC-015B lan quyết định này tới các chỗ còn sót.
+1. Chữ trên hình trơn, nhỏ, không hộp; không dùng `info-card`, `question-card`, `source-tag`, `dateline` làm nhãn ([D-121](../../../Docs/Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md)). EPIC-015B lan quyết định này tới các chỗ còn sót.
 2. Dựng video bằng `vidkit` từ khi kịch bản và tài nguyên đã sẵn (D-081, D-083); cách dựng cũ chỉ còn cho các video chưa chuyển.
 3. Thay đổi quy trình đã duyệt (D-026, D-048, D-053, D-055) là việc owner quyết (EPIC-015G).
 
@@ -28,7 +28,7 @@
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-015A](completed/EPIC-015A_gemini-loads-core-rules.md) | Phiên Gemini nạp các quy tắc gốc và đọc bàn giao giống phiên Claude; máy kiểm bắt lỗi khi mất | None | 🔴 | ✅ Done (2026-11-16) |
-| [EPIC-015B](completed/EPIC-015B_fix-contradictions-with-decisions.md) | Sửa các mâu thuẫn đang làm sai video: `FX-09` theo D-121, ai làm bản đồ, số hiệu và chỗ chứa SFX | EPIC-015A | 🔴 | ✅ Done (2026-11-16) |
+| [EPIC-015B](completed/EPIC-015B_fix-contradictions-with-decisions.md) | Sửa các mâu thuẫn đang làm sai video: `question-card` theo D-121, ai làm bản đồ, số hiệu và chỗ chứa SFX | EPIC-015A | 🔴 | ✅ Done (2026-11-16) |
 | [EPIC-015G](completed/EPIC-015G_process-rules-decision.md) | Owner quyết các luật quy trình còn vênh: ngôn ngữ nguồn, video ngắn và dài, kiểm độc lập, nhãn giọng, tên file kịch bản | None | 🔴 | ✅ Done (2026-11-16) |
 | [EPIC-015C](completed/EPIC-015C_small-defects.md) | Sửa lỗi nhỏ: đánh số bước, mô tả sai, API cũ, TikTok cho bản tiếng Anh | EPIC-015A | 🟡 | ✅ Done (2026-11-16) |
 | [EPIC-015D](completed/EPIC-015D_split-produce-video.md) | Tách hướng dẫn làm video: đưa đường dựng cũ ra ngoài, đưa luật riêng của ngách về ngách, đặt trần dung lượng | EPIC-015B, EPIC-015C | 🟡 | ✅ Done (2026-11-16) |

@@ -28,7 +28,7 @@ Mỗi khung hình của `Channel-vi/` phải thuộc rõ 1 trong 3 nhóm sau đ�
 | :--- | :--- | :--- |
 | **Lớp 1 — Tranh minh họa 2D Comic dựa trên ảnh thật** | Bắt buộc ghép cặp ít nhất 1 ảnh tư liệu thật từ `Videos/<tập>/images/` hoặc nguồn CC0/Public Domain làm mẫu tham khảo về dáng khí tài, quân phục, kiến trúc trước khi sinh tranh. Nhìn vào phải thấy rõ là **tranh vẽ minh họa**, không giả làm ảnh chụp năm 1964. | Phòng trực radio (`VA-05c` → `VA-101`), tàu khu trục DD-731 (`VA-01` → `VA-103`), Phòng Bầu Dục (`VA-16` → `VA-107`) |
 | **Lớp 2 — Thẻ bằng chứng tài liệu thật (Polaroid Overlay)** | Mọi văn bản giải mật, trang nghiên cứu, số liệu gốc hoặc chân dung nhân vật lịch sử cần trưng bày làm chứng cứ **không để công cụ vẽ lại**, mà cắt từ ảnh/PDF thật đã duyệt bản quyền và ghim thành thẻ giấy/Polaroid đính băng dính lên trên nền tranh 2D comic kèm dòng chú thích tiếng Việt + mã lưu trữ ở chân thẻ. | Trang Hanyok p. 207–208 (`VA-05b`, `VA-67`, `VA-05d`, `VA-68` → `VA-113a`, `VA-113b`, `VA-115a`, `VA-115b`) |
-| **Lớp 3 — Bản đồ & Thẻ tóm tắt đồ họa** | Dùng bản đồ vẽ tay 2D comic dựa trên hải đồ thật (`VA-65`, `VA-27`) hoặc bản đồ `FX-08` của `vidkit`, kèm tem ngày tiếng Việt chuẩn. | Bản đồ sóng vô tuyến Vịnh Bắc Bộ – Luzon (`VA-104`) |
+| **Lớp 3 — Bản đồ & Thẻ tóm tắt đồ họa** | Dùng bản đồ vẽ tay 2D comic dựa trên hải đồ thật (`VA-65`, `VA-27`) hoặc bản đồ `map-journey` của `vidkit`, kèm tem ngày tiếng Việt chuẩn. | Bản đồ sóng vô tuyến Vịnh Bắc Bộ – Luzon (`VA-104`) |
 
 ---
 

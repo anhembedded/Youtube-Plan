@@ -35,9 +35,9 @@
 | **`SFX-02`** | `'chime'` | `SFX-02_chime-spotlight.mp3` | **`-20 dB`** | **Đã có:** Điểm nhấn nhẹ ở nhịp nghỉ trước khi rọi sáng (`R.spot`) vào chi tiết phát hiện |
 | **`SFX-03`** | `'sea'` | `SFX-03_sea-waves.mp3` | **`-27 dB`** | **Đã có:** Tiếng sóng biển nhẹ làm nền dưới các cảnh hàng hải, bản đồ viễn dương |
 | **`SFX-04`** | `'tick'` | `SFX-04_tick-card.mp3` | **`-22 dB`** | **Đã có:** Tiếng chuyển thẻ chữ / đổi bố cục / chấm bản đồ nhẹ |
-| **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Ngừng gắn lên thẻ kết từ [D-156](../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md):** trước đây dùng khi mở thẻ kết cuối (`CH-9`); từ 2026-11-25 thẻ kết `FX-21` bỏ SFX |
+| **`SFX-05`** | `'card'` | `SFX-05_card-close.mp3` | **`-16 dB`** | **Ngừng gắn lên thẻ kết từ [D-156](../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md):** trước đây dùng khi mở thẻ kết cuối (`CH-9`); từ 2026-11-25 thẻ kết `end-card` bỏ SFX |
 | **`SFX-06`** | `'ceramic'` | `SFX-06_ceramic-resonance.mp3` | **`-18 dB`** | **Đã có (`Docs/Resources/Audio/SFX/`):** Tiếng gõ tay thật khẽ, ấm lên gốm sành men khi soi cổ/chân đế hoặc chuyển sang hiện vật gốm đối chứng |
-| **`SFX-07`** | `'linger'` | `SFX-07_wistful-linger.mp3` | **`-16 dB`** | **Ngừng gắn lên thẻ kết từ [D-156](../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md):** từ 2026-11-25, thẻ kết cuối (`FX-21`) trên toàn kênh AMN-8 không chèn SFX (giữ file cũ trong kho để tham chiếu lịch sử) |
+| **`SFX-07`** | `'linger'` | `SFX-07_wistful-linger.mp3` | **`-16 dB`** | **Ngừng gắn lên thẻ kết từ [D-156](../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md):** từ 2026-11-25, thẻ kết cuối (`end-card`) trên toàn kênh AMN-8 không chèn SFX (giữ file cũ trong kho để tham chiếu lịch sử) |
 | **`SFX-08`** | `'bowl'` / `'singing_bowl'` | `SFX-08_singing-bowl.mp3` | **`-22 dB`** | **Đã có (`Docs/Resources/Audio/SFX/`):** Tiếng chuông xoay đồng Tây Tạng (Tibetan singing bowl) gõ đơn, ngân sâu trầm ấm với dải sóng điều biến chậm 2,2 Hz, ngân dài 3,5 giây tan dần vào tĩnh lặng. Dùng khi ngắm tượng Phật ngồi thiền, rọi sáng tán lá Bồ đề hoặc mở ra cõi Báo thân Mật tông. |
 
 ---

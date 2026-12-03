@@ -25,4 +25,4 @@
 ## Visual Provenance
 - **Main object (`1916.720`, `VA-01` & `VA-01b`):** The Cleveland Museum of Art Open Access (`CC0 1.0`) — https://clevelandart.org/art/1916.720
 - **Companion object (`1916.719`, `VA-02` & `VA-02b`):** The Cleveland Museum of Art Open Access (`CC0 1.0`) — https://clevelandart.org/art/1916.719
-- **Coastal map (`S10`):** Rendered internally via `vidkit` (`FX-08`) from **Natural Earth** public-domain geographic data (`border_policy: "none"`, `D-022`).
+- **Coastal map (`S10`):** Rendered internally via `vidkit` (`map-journey`) from **Natural Earth** public-domain geographic data (`border_policy: "none"`, `D-022`).

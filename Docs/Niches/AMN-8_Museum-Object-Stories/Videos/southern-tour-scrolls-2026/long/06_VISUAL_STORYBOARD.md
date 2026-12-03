@@ -25,7 +25,7 @@
 2. **Voice-over:** "Ai đang đứng dưới chiếc lọng vàng này?"
 3. **Visual / Asset:** VA-03 (AS-004)
 4. **Composition:** Chiếc lọng và người dưới lọng ở giữa khung, hơi lệch phải; xung quanh còn tường thành để nhận ra đây là tranh cổ. Lọng trong `VA-03` chỉ rộng khoảng 70 đến 100 px (đo bằng mắt trên lưới), nên khung xuất phát rộng khoảng 1.600 px.
-5. **Motion:** Đẩy rất chậm (FX-01) từ khung khoảng 1.600 px tới khung khoảng 900 px (khoảng 1,8 lần); không đẩy tiếp, vì khung 900 px đã phóng khoảng 2,1 lần ở 1080p; không rung, không xoay.
+5. **Motion:** Đẩy rất chậm (`micro-push`) từ khung khoảng 1.600 px tới khung khoảng 900 px (khoảng 1,8 lần); không đẩy tiếp, vì khung 900 px đã phóng khoảng 2,1 lần ở 1080p; không rung, không xoay.
 6. **Transition:** Giữ nguyên hình, mở rộng khung sang `SC-2` (cùng một chuyển động lùi).
 7. **SFX:** SFX-34 gió tường thành
 8. **Music / BG:** BGM-01 (rất nhỏ)
@@ -37,7 +37,7 @@
 2. **Voice-over:** "Giữa cổng thành, cây cầu đá và đoàn kỵ mã đông đúc, chiếc lọng là nơi ánh mắt ta dừng lại."
 3. **Visual / Asset:** VA-03 (AS-004)
 4. **Composition:** Khung rộng dần: từ lọng xuống cổng thành, cầu đá, đoàn kỵ mã, rồi quay lại lọng. Thứ tự hình theo đúng thứ tự lời: cổng, cầu, đoàn người, lọng.
-5. **Motion:** Lùi và lia (FX-02): lia nhanh vừa phải qua ba vật rồi dừng ở chiếc lọng; ba vật phải hiện rõ ít nhất một giây để gieo cho `SC-26`.
+5. **Motion:** Lùi và lia (`pan-and-tilt-reveal`): lia nhanh vừa phải qua ba vật rồi dừng ở chiếc lọng; ba vật phải hiện rõ ít nhất một giây để gieo cho `SC-26`.
 6. **Transition:** Cắt hòa chậm sang `SC-3` (cùng hình, thêm chữ).
 7. **SFX:** SFX-35 vó ngựa trên cầu (rất khẽ); SFX-34 gió tường thành (tiếp từ `SC-1`)
 8. **Music / BG:** BGM-01
@@ -48,7 +48,7 @@
 1. **Timecode:** 0:15–0:27 (ước tính)
 2. **Voice-over:** "Theo tạp chí Humanities của Hoa Kỳ, dưới chiếc lọng ấy là hoàng đế Khang Hy, trong chuyến tuần phương Nam năm một nghìn sáu trăm tám mươi chín."
 3. **Visual / Asset:** VA-03 (AS-004)
-4. **Composition:** Trở lại chiếc lọng; nền dịu đi (FX-03) để lọng nổi lên mà không phát sáng thêm.
+4. **Composition:** Trở lại chiếc lọng; nền dịu đi (`spotlight`) để lọng nổi lên mà không phát sáng thêm.
 5. **Motion:** Giữ gần như tĩnh; rọi nhẹ bằng làm tối nền (không thêm sáng).
 6. **Transition:** Từ từ lùi khung sang `SC-4`.
 7. **SFX:** SFX-48 hơi thở tiêu điểm; SFX-34 (tiếp)
@@ -61,7 +61,7 @@
 2. **Voice-over:** "Nhưng chiếc lọng chỉ là một chi tiết nhỏ. Cuộn lụa này dài gần mười bốn mét."
 3. **Visual / Asset:** VA-01 (AS-001), thước 13,9 m (AS-029, tự dựng)
 4. **Composition:** Từ chiếc lọng lùi ra cho tới khi cả cuộn dài hiện thành một dải; thước tỷ lệ 13,9 m nằm dưới dải, không che hình.
-5. **Motion:** Từ `VA-03` hòa chéo sang `VA-01` (FX-11, 2 giây đầu của cú lùi), rồi kéo lùi dài (FX-01, FX-02) khoảng 6 giây gần như không lời; thước 13,9 m dựng bằng FX-04 Scale bracket; mini map chưa hiện.
+5. **Motion:** Từ `VA-03` hòa chéo sang `VA-01` (`crossfade`, 2 giây đầu của cú lùi), rồi kéo lùi dài (`micro-push`, `pan-and-tilt-reveal`) khoảng 6 giây gần như không lời; thước 13,9 m dựng bằng `scale-bracket` Scale bracket; mini map chưa hiện.
 6. **Transition:** Dải cuộn nằm ngang giữ nguyên sang `SC-5`.
 7. **SFX:** SFX-38 lụa mở dài; SFX-34 tắt dần ở cuối cảnh
 8. **Music / BG:** BGM-01 → BGM-02
@@ -88,7 +88,7 @@
 2. **Voice-over:** "Năm một nghìn sáu trăm tám mươi chín, đoàn xa giá rời Bắc Kinh và đi xuống phía nam suốt bảy mươi hai ngày. Xuôi theo Đại Vận Hà, vượt Hoàng Hà, băng qua Trường Giang, tới những thành phố vùng hạ lưu. Hơn hai nghìn dặm, theo bài viết trên Humanities."
 3. **Visual / Asset:** VA-05 (AS-025), VA-36 (AS-030, tùy chọn)
 4. **Composition:** Bản đồ nét bảo tàng, không biên giới; tuyến chạy từ Bắc Kinh xuống tới vùng hạ lưu Trường Giang.
-5. **Motion:** Bản đồ chạy theo nhịp lời (FX-08 Map journey): Đại Vận Hà, Hoàng Hà, Trường Giang; tên Dương Châu, Nam Kinh, Tô Châu, Hàng Châu chỉ hiện trên bản đồ.
+5. **Motion:** Bản đồ chạy theo nhịp lời (`map-journey` Map journey): Đại Vận Hà, Hoàng Hà, Trường Giang; tên Dương Châu, Nam Kinh, Tô Châu, Hàng Châu chỉ hiện trên bản đồ.
 6. **Transition:** Giữ bản đồ sang `SC-7`.
 7. **SFX:** SFX-46 nét bút vẽ đường
 8. **Music / BG:** BGM-02
@@ -112,7 +112,7 @@
 2. **Voice-over:** "Nhưng đây là điều khiến ta chững lại. Cả chuyến đi dài hơn hai nghìn dặm. Cuộn lụa trước mắt ta chỉ giữ lại ba mươi dặm của nó. Từ Tế Nam tới Thái Sơn."
 3. **Visual / Asset:** VA-05 (AS-025), VA-01 (AS-001)
 4. **Composition:** Bản đồ cả chuyến đi; mọi thứ mờ đi trừ đoạn Tế Nam tới Thái Sơn; đoạn sáng đó 'trượt xuống' thành dải cuộn `VA-01`.
-5. **Motion:** Hình đi trước lời (FX-08, FX-03): đoạn ba mươi dặm sáng lên trước khi nói 'ba mươi dặm'; rồi ghép khớp với toàn cuộn, cả hai cùng sáng.
+5. **Motion:** Hình đi trước lời (`map-journey`, `spotlight`): đoạn ba mươi dặm sáng lên trước khi nói 'ba mươi dặm'; rồi ghép khớp với toàn cuộn, cả hai cùng sáng.
 6. **Transition:** Dải cuộn giữ lại, camera dừng ở mép phải cuộn (`SC-9`).
 7. **SFX:** SFX-46 (một nét ngắn khi đoạn sáng lên)
 8. **Music / BG:** BGM-02
@@ -124,7 +124,7 @@
 2. **Voice-over:** "Cuộn tranh mở từ bên phải. Trang đề chữ Hán hiện ra trước. Rồi đến tường thành Tế Nam, với cổng thành, cầu đá, đoàn kỵ mã, nơi một ngày hành trình của nhà vua vừa bắt đầu."
 3. **Visual / Asset:** VA-01 (AS-001), VA-31 (AS-008); AS-006 nếu cần nét hơn
 4. **Composition:** Từ trang đề chữ Hán ở mép phải, cuộn mở dần sang trái tới tường thành Tế Nam; khung 16:9 trùm hết chiều cao cuộn.
-5. **Motion:** Lia ngang đều, chậm (FX-02) từ đầu cuộn (x khoảng 26.700 trên `VA-01`) tới tường thành Tế Nam (x khoảng 24.000): khoảng 2.700 px trong 17 giây, tức khoảng 160 px/giây; mini map FX-23 bắt đầu chạy. Vị trí lấy từ F-55 (ước tính, kiểm lại trên `VA-01`).
+5. **Motion:** Lia ngang đều, chậm (`pan-and-tilt-reveal`) từ đầu cuộn (x khoảng 26.700 trên `VA-01`) tới tường thành Tế Nam (x khoảng 24.000): khoảng 2.700 px trong 17 giây, tức khoảng 160 px/giây; mini map `mini-map` bắt đầu chạy. Vị trí lấy từ F-55 (ước tính, kiểm lại trên `VA-01`).
 6. **Transition:** Liền mạch sang `SC-10` (cùng cú lia).
 7. **SFX:** SFX-35 vó ngựa trên cầu (khi tới cầu)
 8. **Music / BG:** BGM-02
@@ -136,7 +136,7 @@
 2. **Voice-over:** "Ở đây, ta không nhìn cả hành trình cùng một lúc. Thành phố hiện ra, rồi lùi lại. Đường đi mở dần, và ta chỉ biết điều gì chờ phía trước khi đoạn lụa kế tiếp được mở ra."
 3. **Visual / Asset:** VA-41, VA-42, VA-43 (AS-007), VA-01 (mini map)
 4. **Composition:** Ba chi tiết Met nối tiếp thay cho một cú lia liền: làng và chợ (`VA-41`), cầu đá vòm bắc qua suối (`VA-42`), thị trấn (`VA-43`); cắt bỏ viền đen và thang màu ở đáy mỗi ảnh.
-5. **Motion:** Mỗi chi tiết khoảng 10 đến 11 giây, trôi rất chậm (không quá 120 px/giây trên ảnh 4.000 px, phóng 1,1 đến 1,25 lần), hòa chéo 1,5 giây; mini map FX-23 nhảy theo vị trí. Lý do: cả đoạn từ tường thành tới Thái Sơn dài khoảng 17.000 px trên `VA-01` (theo F-55, ước tính); đi hết trong khoảng 40 giây thì nhanh khoảng 425 px/giây, gấp hơn hai lần tốc độ chậm đã duyệt cho bản Short.
+5. **Motion:** Mỗi chi tiết khoảng 10 đến 11 giây, trôi rất chậm (không quá 120 px/giây trên ảnh 4.000 px, phóng 1,1 đến 1,25 lần), hòa chéo 1,5 giây; mini map `mini-map` nhảy theo vị trí. Lý do: cả đoạn từ tường thành tới Thái Sơn dài khoảng 17.000 px trên `VA-01` (theo F-55, ước tính); đi hết trong khoảng 40 giây thì nhanh khoảng 425 px/giây, gấp hơn hai lần tốc độ chậm đã duyệt cho bản Short.
 6. **Transition:** Liền mạch sang `SC-11`.
 7. **SFX:** SFX-44 suối và làng xa; SFX-47 bước chân (rất khẽ)
 8. **Music / BG:** BGM-02 (dâng nhẹ)
@@ -345,8 +345,8 @@
 1. **Timecode:** 6:51–7:16 (ước tính)
 2. **Voice-over:** "Hoàng đế đã đổi. Họa sĩ đã đổi. Nhưng chiếc lọng vàng vẫn ở đó. Trên tường thành. Bên mép nước. Giữa đoàn người đang tiến vào cổng. Những khung cảnh khác nhau, nhưng dường như đang kể lại cùng một câu chuyện."
 3. **Visual / Asset:** VA-03 (AS-004), VA-09 (AS-010), VA-12 (AS-014)
-4. **Composition:** Ba khung cạnh nhau, mỗi khung là khung cắt từ ảnh gốc theo điểm ảnh thật: `VA-03` (1900, 400, 2700, 850); `VA-09` (1500, 350, 2900, 1138); `VA-12` (1700, 600, 2200, 881). Mỗi lần lời nói 'trên tường thành', 'bên mép nước', 'giữa đoàn người', chiếc lọng ở khung ấy sáng lên (FX-03), phần còn lại mờ đi. Lọng ở `VA-03` và `VA-12` nhỏ (khoảng 70 đến 145 px), ở `VA-09` lớn (khoảng 500 px): không cắt cho bằng nhau; lọng nhỏ của `VA-12` có thêm lớp phóng FX-05 (Loupe).
-5. **Motion:** Ba nhịp làm sáng ứng với ba dòng lời (khoảng 7,5; 9,2; 11 giây kể từ đầu cảnh), rồi cả ba cùng hiện (FX-06).
+4. **Composition:** Ba khung cạnh nhau, mỗi khung là khung cắt từ ảnh gốc theo điểm ảnh thật: `VA-03` (1900, 400, 2700, 850); `VA-09` (1500, 350, 2900, 1138); `VA-12` (1700, 600, 2200, 881). Mỗi lần lời nói 'trên tường thành', 'bên mép nước', 'giữa đoàn người', chiếc lọng ở khung ấy sáng lên (`spotlight`), phần còn lại mờ đi. Lọng ở `VA-03` và `VA-12` nhỏ (khoảng 70 đến 145 px), ở `VA-09` lớn (khoảng 500 px): không cắt cho bằng nhau; lọng nhỏ của `VA-12` có thêm lớp phóng `loupe-inset` (Loupe).
+5. **Motion:** Ba nhịp làm sáng ứng với ba dòng lời (khoảng 7,5; 9,2; 11 giây kể từ đầu cảnh), rồi cả ba cùng hiện (`split-compare`).
 6. **Transition:** Làm tối còn một khung `VA-02` sang `SC-28`.
 7. **SFX:** SFX-37 vải lọng lay (ba lần, khớp ba nhịp sáng)
 8. **Music / BG:** BGM-03 (dâng)
@@ -397,7 +397,7 @@
 2. **Voice-over:** "Vậy khi nhìn vào một cuộn tranh như thế này, ta đang nhìn thấy lịch sử đã diễn ra, hay lịch sử được lựa chọn để lưu truyền?"
 3. **Visual / Asset:** VA-01 (AS-001)
 4. **Composition:** Cuộn kéo lùi tới khi cả cuộn nằm gọn trong khung: một dải mỏng (khoảng 1.920 × 98 px) giữa nền đen; câu hỏi hiện bằng chữ trơn (không hộp) phía trên và dưới dải, lấp khung.
-5. **Motion:** Kéo lùi chậm (FX-01, FX-02) trong khoảng 6 giây đầu; sau đó giữ yên, câu hỏi hiện chậm từng dòng (CH-12); im lặng ba giây sau câu.
+5. **Motion:** Kéo lùi chậm (`micro-push`, `pan-and-tilt-reveal`) trong khoảng 6 giây đầu; sau đó giữ yên, câu hỏi hiện chậm từng dòng (CH-12); im lặng ba giây sau câu.
 6. **Transition:** Dải mờ đi và mép lụa chiếm cả khung ở `SC-32`.
 7. **SFX:** Không (khoảng lặng ba giây)
 8. **Music / BG:** BGM-03 (hạ nhẹ)
@@ -409,7 +409,7 @@
 2. **Voice-over:** "Và điều gì đã bị bỏ lại bên ngoài mép lụa?"
 3. **Visual / Asset:** VA-01 (AS-001); thẻ hồ sơ hai lớp (tự dựng)
 4. **Composition:** Mép trái của `VA-01` (mép lụa) chiếm cả khung, rồi tối; thẻ hồ sơ bảo tàng hai lớp giữ bốn giây.
-5. **Motion:** Phóng vào mép trái của cuộn rồi tối dần; thẻ hiện (FX-10, FX-21).
+5. **Motion:** Phóng vào mép trái của cuộn rồi tối dần; thẻ hiện (`two-layer-card`, `end-card`).
 6. **Transition:** Kết thúc: giữ thẻ, không lời kêu gọi bằng giọng.
 7. **SFX:** SFX-05 hợp âm thẻ; SFX-07 âm vang kết
 8. **Music / BG:** BGM-12 nhạc kết thúc

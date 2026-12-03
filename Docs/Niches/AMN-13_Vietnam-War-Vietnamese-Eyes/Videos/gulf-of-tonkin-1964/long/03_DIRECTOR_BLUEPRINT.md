@@ -15,7 +15,7 @@
 - **Tầm nhìn tổng thể:** Đưa người xem bước lên mặt biển động của Vịnh Bắc Bộ trong ba ngày đầu tháng 8/1964 — bắt đầu từ vị trí thực địa của những người lính hải quân Việt Nam trên ba chiếc tàu phóng lôi nhỏ tiến về đảo Hòn Mê, rồi đối chiếu trực diện với màn hình radar mập mờ trên boong tàu khu trục Mỹ đêm 4/8 và một chữ dịch sai trong bức điện chặn nghe của NSA.
 - **Đối chiếu Tiêu chí Human Gate 1 cho Phim Tác chiến ([`00_PROJECT_CONSTITUTION.md` §3.5](../../../rules/00_PROJECT_CONSTITUTION.md)):**
   1. *Diễn biến:* Tái dựng rõ 3 mốc thời gian tách biệt — Chiều 2/8 (trận giao tranh có thật giữa Phân đội 3 và tàu Maddox), Đêm 4/8 (cơn bão tín hiệu radar/sonar ngoài khơi xa và bức điện chặn nghe bị dịch lệch), Ngày 5/8 (chiến dịch không kích Pierce Arrow từ góc nhìn thuyền viên Đỗ Xuân Cát ở Sông Gianh và quyết định tại Washington).
-  2. *Bản đồ:* Sử dụng hệ thống bản đồ tác chiến 3 cấp có đường biên giới đất liền (`VA-63` đến `VA-66`, [D-108](../../../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md)) kết hợp hải đồ gốc của Hải quân Mỹ có đường chạy sa bàn động (`VA-20b`, `VA-27`, `FX-18`).
+  2. *Bản đồ:* Sử dụng hệ thống bản đồ tác chiến 3 cấp có đường biên giới đất liền (`VA-63` đến `VA-66`, [D-108](../../../../../Decisions/D-108_amn13-maps-borders-and-zoom-in.md)) kết hợp hải đồ gốc của Hải quân Mỹ có đường chạy sa bàn động (`VA-20b`, `VA-27`, `moving-tracks`).
   3. *Góc nhìn các bên:* Mở đầu và kết thúc từ nơi người Việt đứng ([D-095](../../../../../Decisions/D-095_amn13-story-begins-where-vietnamese-stood.md)); các phân đoạn phía Mỹ được đặt xen giữa để giải thích vì sao một đêm không có tàu đối phương lại dẫn tới cuộc ném bom xuống bờ biển Việt Nam ngày hôm sau.
   4. *Áp lực chiến trường & Con người:* Khắc họa rõ tương quan "trứng chọi đá" của 3 tàu phóng lôi 19 tấn trước khu trục hạm hiện đại, tình thế mất ăng-ten liên lạc trên tàu 333 của Nguyễn Xuân Bột, sự hoang mang của thuyền trưởng Herrick trước màn hình radar đêm 4/8, và thương vong thực tế của những thủy thủ có tên tuổi.
 
@@ -48,8 +48,8 @@
 - **Bảng màu chủ đạo (`03_STYLE_GUIDE.md` §1.1):** **Battlefield Bronze** — nền than vi phim `#0F1216`, chữ trắng ngà `#F2EFE6`, nhãn hồ sơ vàng đồng `#D6A84E`. Phân biệt tinh tế hai tuyến bằng sắc độ thẻ: phía Việt Nam mang sắc vàng đất trầm, phía Hoa Kỳ mang sắc xanh xám kim khí.
 - **Hệ thống chất liệu thị giác (`Military Documentary` kết hợp `Contemporary footage`):**
   1. *Bản đồ tác chiến 4 cấp (`VA-63`..`VA-66`):* Mở đầu bằng cú hạ độ cao từ toàn cảnh Đông Nam Á xuống vùng biển Hòn Mê và cửa Sông Gianh (có vẽ biên giới đất liền, không ghi tên vùng biển tranh chấp theo D-022, D-108).
-  2. *Hải đồ gốc Hải quân Mỹ chạy động (`VA-20b`, `VA-27`, `FX-18`):* Tái hiện đường rẽ sóng của tàu Maddox và đội hình bậc thang của 3 tàu phóng lôi chiều 2/8.
-  3. *Tư liệu lưu trữ gốc hai phía (`VA-01`..`VA-35`, `VA-05b`):* Ảnh chụp tàu phóng lôi từ boong tàu Maddox (`NHHC`), ảnh TTXVN/VOV, chân dung Đại tá Nguyễn Xuân Bột (`VA-35`), trang 208 báo cáo giải mật NSA của Hanyok (`VA-05b`), bản gốc Nghị quyết Vịnh Bắc Bộ (`VA-22`) và 4 đoạn phim họp báo Lầu Năm Góc ngày 5/8/1964 (`VA-40`..`VA-43`, xử lý qua `FX-17`).
+  2. *Hải đồ gốc Hải quân Mỹ chạy động (`VA-20b`, `VA-27`, `moving-tracks`):* Tái hiện đường rẽ sóng của tàu Maddox và đội hình bậc thang của 3 tàu phóng lôi chiều 2/8.
+  3. *Tư liệu lưu trữ gốc hai phía (`VA-01`..`VA-35`, `VA-05b`):* Ảnh chụp tàu phóng lôi từ boong tàu Maddox (`NHHC`), ảnh TTXVN/VOV, chân dung Đại tá Nguyễn Xuân Bột (`VA-35`), trang 208 báo cáo giải mật NSA của Hanyok (`VA-05b`), bản gốc Nghị quyết Vịnh Bắc Bộ (`VA-22`) và 4 đoạn phim họp báo Lầu Năm Góc ngày 5/8/1964 (`VA-40`..`VA-43`, xử lý qua `footage-clip`).
   4. *Hình ảnh bờ biển ngày nay (`VA-50`..`VA-59`):* Ảnh Hòn Nẹ, Sầm Sơn, Cửa Lò, Sông Gianh hiện đại dùng ở đoạn mở không gian và đoạn kết chiêm nghiệm.
 
 ### Module 5: Ngữ pháp Âm thanh & Bản đồ Khoảng lặng (Audio Grammar & Silence Mapping)

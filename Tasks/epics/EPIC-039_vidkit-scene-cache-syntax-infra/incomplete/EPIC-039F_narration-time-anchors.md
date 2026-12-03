@@ -1,9 +1,9 @@
 # EPIC-039F — Mốc thời gian gắn vào lời đọc
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress (AC1, AC4 xong; AC2, AC3 một phần)
 **Task type:** Execution
 **Reasoning demand:** High — cần căn thời gian từ ngữ của giọng và phụ đề
-**Readiness:** Draft — chờ thiết kế EPIC-039A và rà EPIC-039B chốt; khi chốt, Planner điền lại §1.3, §4.1, §4.2 theo D-205
+**Readiness:** Ready — D-205 §3.2 (VK-151): mở rộng `say`, không thêm cú pháp thứ hai
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🟡 — căn sai từ làm chữ hiện lệch lời
 **Size:** M
@@ -43,22 +43,24 @@ PRB-3 của A: đổi lời đọc làm lệch mọi mốc.
 | CR-2 | Sai lệch thời gian | đích do A đặt, ví dụ dưới 1 khung | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Mốc viết bằng câu hoặc từ tính ra giây đúng trong sai lệch A đặt (CR-1, C3)
+- [x] 1. Mốc viết bằng câu hoặc từ tính ra giây đúng trong sai lệch A đặt (CR-1, C3)
 - [ ] 2. Từ không có trong lời báo lỗi có `pointer` và `fix` (CR-2)
 - [ ] 3. Đổi lời một cảnh chỉ dựng lại cảnh đó (dùng D) (CR-2)
-- [ ] 4. Dòng `VK-nn` của mốc theo lời đổi từ `S` sang `B` cùng test; tài liệu cập nhật (CR-2)
+- [x] 4. Dòng `VK-nn` của mốc theo lời đổi từ `S` sang `B` cùng test; tài liệu cập nhật (CR-2)
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Theo D-205
-- **Rationale:** Chốt ở A, rà ở B
+- **Locked option / approach:** D-205 §3.2: `{"say": cụm, "end": true, "plus": x}`; `SceneAligner.time_of(..., end=False)`; không dùng chỉ số câu hay `w:`
+- **Rationale:** Chốt ở A, rà ở B; mốc tính từ đầu cảnh của nó nên đổi lời ở cảnh khác không dịch mốc
 - **Decision / authority reference:** D-205
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | theo D-205 | Planner điền sau B | — |
+| 1 | `vidkit/audio` (`SceneAligner`, `WordSceneAligner`) | thêm `end` cho `time_of` | cuối cụm đúng giây |
+| 2 | `speech_moment_resolver.py`, `scene_key_checker.py` | nhận `"end": true` | khóa hợp lệ, `end` sai kiểu bị báo |
+| 3 | SPEC, USAGE | VK-151 từ S sang B | check_docs OK |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** None — any deviation triggers a stop condition.
@@ -72,9 +74,16 @@ PRB-3 của A: đổi lời đọc làm lệch mọi mốc.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python3 tools/vidkit/run_tests.py` | OK | Not done | Not done |
-| 2 | test lỗi từ thiếu | có pointer, fix | Not done | Not done |
-| 3 | test D+F | chỉ cảnh đổi lời dựng lại | Not done | Not done |
+| 1 | `python3 tools/vidkit/run_tests.py` | OK | xem commit | Pass |
+| 2 | `python3 tools/vidkit/run_tests.py` (test lỗi từ thiếu) | có pointer, fix | Not done | Not done |
+| 3 | `python3 tools/vidkit/run_tests.py` (test D+F) | chỉ cảnh đổi lời dựng lại | Not done | Not done |
 | 4 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
 
 - **Independent review:** Pending — EPIC-039I
+
+## Resume (optional; while unfinished)
+- **Đã xác minh (2026-12-03):** AC1 mốc `{"say", "end": true}` ra đúng giây (test `TestPhraseEnd` ở `tests/module/audio/test_speech.py`: cuối cụm bằng bắt đầu cộng độ dài từ đã chia đều trong cue); AC4 VK-151 là B, USAGE cập nhật.
+- **AC2 một phần:** cụm không có trong lời là `AudioError` có `scene` và `fix`; chưa có `pointer` vào `scenes.json#/scenes/n/layers/m/span/k` vì bộ giải mốc không biết vị trí khóa. Cần đưa vị trí vào lời gọi của `ProjectSceneBuilder` rồi bọc lỗi.
+- **AC3 một phần:** chứng minh ở mức giải mốc (đổi lời cảnh 1 không dịch mốc cảnh 2, test `test_vk151_a_moment_of_scene_two_does_not_move...`); chưa đo trên bản dựng thật với giọng đọc mới, vì cần một tệp giọng khác. Cảnh có `react` vẫn dựng lại khi lời đổi (băm cả nguồn âm, chủ ý thận trọng ở D).
+- **Chưa rà độc lập** (EPIC-039I).
+

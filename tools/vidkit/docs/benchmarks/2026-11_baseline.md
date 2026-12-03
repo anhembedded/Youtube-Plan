@@ -32,13 +32,13 @@ vidkit bench tools/vidkit/examples/sample-video/Docs/Niches/DEMO_Sample/Videos/h
 | :--- | :---: | :---: | :--- |
 | **Vẽ khung trung bình (`scene.frame`)** | 136.4 ms / khung | 133.0 ms / khung | Lệch dưới 2.5 %; cấu trúc vi xử lý và xung nhịp đơn nhân tương đương |
 | **Đổi khung sang RGB byte (`tobytes`)** | 6.0 ms / khung | 6.3 ms / khung | Khớp thực tế; chi phí copy ~6.2 MB pixel buffer trong RAM |
-| **`InfoCard` (FX-07, 09, 10)** | 93.4 ms / lần gọi (37.2 %) | 91.3 ms / lần gọi (23.2 %) | Lớp nặng nhất do làm mờ `GaussianBlur` nền thẻ trên toàn khung hình |
-| **`SplitCompare` (FX-06)** | 80.0 ms / lần gọi (21.0 %) | 71.1 ms / lần gọi (19.1 %) | Chi phí lấy mẫu ảnh `resize` Lanczos |
-| **`ImageLayer` (FX-01)** | 69.4 ms / lần gọi (19.8 %) | 65.2 ms / lần gọi (19.1 %) | Chi phí lấy mẫu ảnh `resize` Lanczos |
-| **`PanTiltReveal` (FX-02)** | 56.1 ms / lần gọi (12.7 %) | 51.1 ms / lần gọi (11.9 %) | Crop và lấy mẫu ảnh |
-| **`Spotlight` (FX-03)** | 33.0 ms / lần gọi (3.5 %) | 38.2 ms / lần gọi (4.1 %) | Mặt nạ quầng sáng |
-| **`Timeline` (FX-15)** | 44.8 ms / lần gọi (3.3 %) | 43.0 ms / lần gọi (3.2 %) | Vẽ thanh thời gian |
-| **`SubtitleLayer` (FX-14)** | 3.1 ms / lần gọi (2.4 %) | 3.4 ms / lần gọi (2.7 %) | Đệm chữ đã tối ưu từ EPIC-014A |
+| **`InfoCard` (`info-card`, 09, 10)** | 93.4 ms / lần gọi (37.2 %) | 91.3 ms / lần gọi (23.2 %) | Lớp nặng nhất do làm mờ `GaussianBlur` nền thẻ trên toàn khung hình |
+| **`SplitCompare` (`split-compare`)** | 80.0 ms / lần gọi (21.0 %) | 71.1 ms / lần gọi (19.1 %) | Chi phí lấy mẫu ảnh `resize` Lanczos |
+| **`ImageLayer` (`micro-push`)** | 69.4 ms / lần gọi (19.8 %) | 65.2 ms / lần gọi (19.1 %) | Chi phí lấy mẫu ảnh `resize` Lanczos |
+| **`PanTiltReveal` (`pan-and-tilt-reveal`)** | 56.1 ms / lần gọi (12.7 %) | 51.1 ms / lần gọi (11.9 %) | Crop và lấy mẫu ảnh |
+| **`Spotlight` (`spotlight`)** | 33.0 ms / lần gọi (3.5 %) | 38.2 ms / lần gọi (4.1 %) | Mặt nạ quầng sáng |
+| **`Timeline` (`timeline`)** | 44.8 ms / lần gọi (3.3 %) | 43.0 ms / lần gọi (3.2 %) | Vẽ thanh thời gian |
+| **`SubtitleLayer` (`subtitles`)** | 3.1 ms / lần gọi (2.4 %) | 3.4 ms / lần gọi (2.7 %) | Đệm chữ đã tối ưu từ EPIC-014A |
 
 ### 2.2 Dựng đa tiến trình (`video-build`)
 
@@ -141,7 +141,7 @@ vidkit bench Docs/Niches/AMN-8_Museum-Object-Stories/Videos/dong-son-short-sword
      - Ảnh cuộn `VA-01_kangxi-scroll3-1979.5-full-scroll-full-res.jpg` (`56250 × 2858 → 1080 × 1920`, `N = 50`): Pillow LANCZOS **233.48 ms/lần**, OpenCV `INTER_CUBIC` **8.19 ms/lần** (nhanh gấp 28.5×), OpenCV `INTER_LANCZOS4` **21.02 ms/lần**.
      - `vidkit bench --profile-only --every-k 6` với `CvCubicSampler`: `VP-001_en` giảm từ **120.2 ms/khung** xuống **59.2 ms/khung** (`PanTiltReveal` 24.9 ms, `SplitCompare` 57.2 ms, `ImageLayer` 12.3 ms); `VP-901_en` giảm từ **129.4 ms/khung** xuống **40.5 ms/khung** (`SplitCompare` 23.5 ms, `ImageLayer` 12.9 ms, `PanTiltReveal` 10.9 ms).
      - Owner chọn **OPT-D** ([D-146](../../../../Docs/Decisions/D-146_vidkit-reference-sampler-opencv-cubic.md)): `CvCubicSampler` (`cv2.INTER_CUBIC`) là bộ lấy mẫu chuẩn cho cả bản nháp lẫn bản cuối.
-2. **`FootageLayer` (FX-17) không làm bẩn `ImageSampler._cache` (Tiêu chí 5):**
+2. **`FootageLayer` (`footage-clip`) không làm bẩn `ImageSampler._cache` (Tiêu chí 5):**
    - `FootageLayer` gọi `sampler.sample_uncached(...)` và truyền thẳng khung RGB (hoặc RGBA) vào `Picture` không qua `RGB -> RGBA -> RGB`.
    - Kiểm chứng với 30 khung `1080p → 1080×1920`: `ImageSampler._cache` giữ nguyên kích thước trước đó (`cache_len = 2`, 0 mục mới chèn thêm).
 3. **Đo `vidkit bench --profile-only --every-k 6` ở `1080 × 1920` sau sửa (2026-11-19):**

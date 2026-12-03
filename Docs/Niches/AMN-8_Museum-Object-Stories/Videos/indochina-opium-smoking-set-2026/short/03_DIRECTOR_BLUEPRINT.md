@@ -66,10 +66,10 @@
 - **Đường cong Nhịp điệu theo `Profile A — Short 9:16` (3 chặng nén, mục tiêu `~95–110 s`):**
   1. `Chặng 1 (0–15 s)`: `0–3 s` Ngắt mẫu thị giác "đồ trà cổ" (`VA-01`, `SF-01`) → `5–10 s` Định danh nhanh đây là bộ bàn đèn thời Pháp thuộc tại bảo tàng (`F-01`, `F-02`) → `10–15 s` Lock-in đặt câu hỏi vì sao thứ này lại từng được bán công khai để thu thuế.
   2. `Chặng 2 (15 s – ~80%)`: Chứng minh hiện diện công khai qua ảnh màu Hà Nội `1914–1917` đặt đèn cạnh ấm trà (`VA-03`, `VA-05`, `F-03`, `SF-02`) → vén chuỗi nhập Ấn Độ/Vân Nam và nấu ở Nhà máy Sài Gòn (`F-05`) → **Mid-Shift Re-hook (`45–60%`)**: lật nghịch lý Luật ngày `12/07/1916` cấm ở chính quốc Pháp nhưng bỏ ngỏ ở Đông Dương (`F-07`, `I-01`).
-  3. `Chặng 3 (~80% – 100%)`: **Late Climax + `1` khoảng lặng duy nhất (`1.0 s`)** ngay tại điểm rơi số liệu `~20%–25%` (đỉnh `>30%`) Ngân sách Chung Đông Dương (`F-06`) và đối chứng `1945` (`I-02`, `SF-04`) → chốt Insight và thoát gọn trong `<= 8–14 s` gồm câu hỏi kết neo vật lý + thẻ `FX-21` im lặng (`3–4 s`, `D-156`).
+  3. `Chặng 3 (~80% – 100%)`: **Late Climax + `1` khoảng lặng duy nhất (`1.0 s`)** ngay tại điểm rơi số liệu `~20%–25%` (đỉnh `>30%`) Ngân sách Chung Đông Dương (`F-06`) và đối chứng `1945` (`I-02`, `SF-04`) → chốt Insight và thoát gọn trong `<= 8–14 s` gồm câu hỏi kết neo vật lý + thẻ `end-card` im lặng (`3–4 s`, `D-156`).
 - **Cầu nối Series & Hành động sau câu chuyện (`CTA Plan`, `[QG3-CRIT-7]`):**
   - *Series Bridge:* `N/A — Standalone`.
-  - *Post-Story Action:* Đặt ở `~88–96%` trước thẻ kết `FX-21` im lặng (`D-156`): **1 câu hỏi gợi xem lại chi tiết** neo thẳng vào khay hiện vật (kiểu *Rewatch Detail Pointer* theo `packaging-and-hooks.md` §3 — hỏi xem chi tiết nào trên khay dễ khiến người xem lướt qua tưởng nhầm là đồ trà nhất, **không** dùng mẫu khảo sát hai vế đối xứng và **không** phán xét đạo đức cá nhân), đi kèm dòng mời theo dõi ngắn gọn bằng chữ trên thẻ `FX-21` (`D-066`) và bình luận ghim tóm nguồn sạch không mã nội bộ.
+  - *Post-Story Action:* Đặt ở `~88–96%` trước thẻ kết `end-card` im lặng (`D-156`): **1 câu hỏi gợi xem lại chi tiết** neo thẳng vào khay hiện vật (kiểu *Rewatch Detail Pointer* theo `packaging-and-hooks.md` §3 — hỏi xem chi tiết nào trên khay dễ khiến người xem lướt qua tưởng nhầm là đồ trà nhất, **không** dùng mẫu khảo sát hai vế đối xứng và **không** phán xét đạo đức cá nhân), đi kèm dòng mời theo dõi ngắn gọn bằng chữ trên thẻ `end-card` (`D-066`) và bình luận ghim tóm nguồn sạch không mã nội bộ.
 
 ### Module 3: Kiến trúc Phơi bày Thông tin & Bảng Mốc Giữ chân (`Open Loops & Retention Checkpoints`)
 <!-- REQUIRED: PLANTING_INFO, DELAYED_REVEAL, RETENTION_CHECKPOINT_TABLE, MODULE3_ALTERNATIVES -->
@@ -94,15 +94,15 @@
 | **Phương án 4B** | **Thuần macro hiện vật bảo tàng (`VA-01`, `VA-02`) + chữ số liệu `T4`:** không đưa ảnh màu thực địa `1914–1917`, chỉ xoay chuyển góc cắt trên hai ảnh tủ kính. | Chỉ dùng `T1-ARCHIVE` (`VA-01`, `VA-02`) và `T4` (`VA-06`). | An toàn tuyệt đối khỏi mọi hình ảnh bối cảnh sử dụng, nhưng dễ lặp lại góc ảnh ở nửa sau video và mất đi bằng chứng đắt giá về sự hiện diện công khai bên ấm trà. | ⚪ Dự phòng |
 
 - **Bảng màu & Tỷ lệ cỡ cảnh (`03_STYLE_GUIDE.md`):**
-  - *Bảng màu:* Nền tối bảo tàng `#111215` / `#1A1B1E`, bảo toàn trọn vẹn màu gốc trắng ngà của sứ, ánh bạc xỉn của khay, nâu gỗ ống tẩu và sắc ảnh màu `1914–1917` (cấm áp filter u tối); chữ trơn `Be Vietnam Pro` trắng `#EDEDED` và nhấn vàng đồng `#C5A059` (không hộp chữ trừ thẻ kết `FX-21`).
-  - *Tỷ lệ cỡ cảnh:* `~55%` Macro/ECU vào từng món chi tiết (`AX-6`), `~25%` khung trung/đứng `VA-03`/`VA-05`, `~20%` đồ họa `T4` (`VA-06`) và thẻ hồ sơ `FX-21`. Chuyển động một hướng thẳng, dứt khoát (cấm zoom-out giật ngược).
+  - *Bảng màu:* Nền tối bảo tàng `#111215` / `#1A1B1E`, bảo toàn trọn vẹn màu gốc trắng ngà của sứ, ánh bạc xỉn của khay, nâu gỗ ống tẩu và sắc ảnh màu `1914–1917` (cấm áp filter u tối); chữ trơn `Be Vietnam Pro` trắng `#EDEDED` và nhấn vàng đồng `#C5A059` (không hộp chữ trừ thẻ kết `end-card`).
+  - *Tỷ lệ cỡ cảnh:* `~55%` Macro/ECU vào từng món chi tiết (`AX-6`), `~25%` khung trung/đứng `VA-03`/`VA-05`, `~20%` đồ họa `T4` (`VA-06`) và thẻ hồ sơ `end-card`. Chuyển động một hướng thẳng, dứt khoát (cấm zoom-out giật ngược).
 
 ### Module 5: Ngữ pháp Âm thanh & Bản đồ Khoảng lặng theo Định dạng (`Format-Safe Silence Map`)
 <!-- REQUIRED: BGM_CHARACTER, FOLEY_AMBIENCE, SILENCE_MAPPING -->
 - **Nhạc nền chủ đạo (BGM Character):** Âm hưởng mộc trầm lạnh kết hợp cello/piano tối giản, giữ mức ngang chuẩn kênh (`bed_default_db: 6.0` theo `D-156`) để rõ nét trên loa điện thoại; chuyển sắc thái căng – lạnh hơn tại cú bẻ góc Luật `1916` (`45–60%`) và lắng ám ảnh ở đoạn kết thay vì ấm áp ru ngủ.
 - **Tiếng động & Không gian nền (SFX & Ambience):**
   - *Sonic Hook (`0–2 s`):* Tiếng chạm khẽ của sứ/kim loại thật để bật nhịp ngay từ khung hình đầu (`03_STYLE_GUIDE.md` §2.1).
-  - *Thân bài:* Chỉ dùng tiếng chuyển cảnh êm (`SFX-01`) hoặc điểm nhấn dữ kiện nhẹ (`SFX-02`); **cấm** dùng âm thanh quân sự hoặc tiếng rít lửa thuốc phiện; **cấm** gắn bất kỳ SFX nào ở thẻ kết `FX-21` (`D-156`).
+  - *Thân bài:* Chỉ dùng tiếng chuyển cảnh êm (`SFX-01`) hoặc điểm nhấn dữ kiện nhẹ (`SFX-02`); **cấm** dùng âm thanh quân sự hoặc tiếng rít lửa thuốc phiện; **cấm** gắn bất kỳ SFX nào ở thẻ kết `end-card` (`D-156`).
 - **Bản đồ Khoảng lặng (`Silence Mapping` — tuân thủ trần `Profile A: Short 9:16`):**
   - *Khoảng lặng 1 (duy nhất — `1.0 s`, giữ nền phòng `-36 dB`):* Đặt đúng tại điểm rơi cú lật số liệu `~20%–25%` (đỉnh `>30%`) Ngân sách Chung Đông Dương (`~80–85%` thời lượng), tạo một nhịp khựng nhận thức trước khi khép lại bằng Insight và câu hỏi kết. Các nhịp nối còn lại giữ liền mạch `0.25–0.5 s` để không bị tưởng video đơ trên feed TikTok.
 
@@ -133,7 +133,7 @@
 - [x] `[QG3-CRIT-4]` (Module 5 Silence Map): Chỉ dùng duy nhất `1` khoảng lặng `1.0 s` (`-36 dB`) tại điểm rơi số liệu ngân sách `~80–85%`, tuân thủ trần `Profile A`.
 - [x] `[QG3-CRIT-5]` (`[RULE-03-AUDIENCE-CALIBRATION]`): Giải mã đủ 4 điểm mù `Domestic-VN` bằng hình ảnh/chức năng, bản đồ gọn `<= 3` vùng.
 - [x] `[QG3-CRIT-6]` (`[RULE-03-ALTERNATIVES]`, `[RULE-03-NOVELTY]`): Đủ `>= 2` phương án khác biệt rõ ở Module 1, 3, 4; đã nêu rõ điểm mới so với `queen-trinh-thi-ngoc-truc-2026` và `tlingit-warrior-dagger-2026`.
-- [x] `[QG3-CRIT-7]` (Module 2 CTA Plan): Đã khóa kế hoạch câu hỏi xem lại chi tiết neo vào hiện vật + dòng theo dõi nhẹ trên thẻ `FX-21` im lặng + bình luận ghim nguồn sạch.
+- [x] `[QG3-CRIT-7]` (Module 2 CTA Plan): Đã khóa kế hoạch câu hỏi xem lại chi tiết neo vào hiện vật + dòng theo dõi nhẹ trên thẻ `end-card` im lặng + bình luận ghim nguồn sạch.
 - [x] `[QG3-CRIT-8]` (`[RULE-03-HUMAN-GATE]`): Đã ghi nhận phê duyệt chính thức của Owner (`PASS 🔴 HG-1`, 2026-11-25) để mở Tầng 4 (`architect-story`) và Tầng 5 (`write-script`).
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)

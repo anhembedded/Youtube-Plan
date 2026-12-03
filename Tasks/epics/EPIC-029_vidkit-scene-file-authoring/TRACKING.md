@@ -21,7 +21,7 @@ gantt
 
     section Work
     EPIC-029A Danh muc khoa cot loi               :done,    a, after s1, 2d
-    EPIC-029B Danh muc khoa FX-08 den FX-29       :done,    b, after a, 2d
+    EPIC-029B Danh muc khoa `map-journey` den `editorial-title`       :done,    b, after a, 2d
     EPIC-029C Bo doc dung danh muc                :done,    c, after b, 2d
     EPIC-029D Ra doc lap A den C                  :done,    d, after c, 1d
     EPIC-029F Moi canh mot tep                    :done,    f, after d, 2d

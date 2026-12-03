@@ -227,7 +227,7 @@ Skeleton chỉ có `kind`, `span`, `source`, `text`, `draw`. Hợp đồng đíc
 Các thành phần này làm `Layer` và `TextRenderer` có thêm phương thức trừu tượng; đó là thay đổi phá vỡ có chủ ý, ghi ở D-074, và task nêu bên trên cập nhật mọi bộ cài đặt cùng commit.
 
 ### 5.5. Cổng sẽ thêm (do thiết kế mô-đun quyết, không chốt ở đây)
-`FX-02` đến `FX-10` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader` và các tình huống mẫu khác (niche, J); các bước quy trình sáu bước (project, K). Mỗi cổng mới vào bảng 5.2 và 5.3 trong cùng commit với thiết kế của nó.
+`pan-and-tilt-reveal` đến `two-layer-card` (fx, D); `Executor` và mức chất lượng (render, H); `MapBuilder`, `AssetRegister`, `SfxLibrary` (assets, F); `Retimer`, `Mixer`, `SubtitleMaker` (audio, G); các dòng kiểm video, `ContactSheet` (qa, I); `ProfileLoader` và các tình huống mẫu khác (niche, J); các bước quy trình sáu bước (project, K). Mỗi cổng mới vào bảng 5.2 và 5.3 trong cùng commit với thiết kế của nó.
 
 ### 5.5b. Phần thêm ở EPIC-024 và EPIC-025
 | Cổng hay phương thức | Mô-đun | Hợp đồng |
@@ -359,7 +359,7 @@ Quy tắc đổi giản đồ:
 | 2026-11-29 | EPIC-032E (phiên ngữ cảnh riêng `4156a1f3`, cùng loại mô hình với người viết) | 0 chặn, 0 cần sửa, 4 nhỏ (`country` chồng khi `badge=""`, dấu ` · ` đầu ở `SourceTag.text`, bổ sung test `SourceTagFactory` + `AiDisclosureRule`, `panel` chưa đặt `converted=True`). Đã sửa 3 điểm đầu và chạy lại test | PASS (72/72 test ở 7 module + test `AiDisclosureRule` & `SourceTagFactory` OK) |
 | 2026-11-29 | EPIC-028D (phiên ngữ cảnh riêng, cùng loại mô hình với người viết) | 0 chặn, 1 cần sửa (`test_motion_cache_contract.py` đặt `keep_recent_seconds=3600.0` làm `prune` giữ nhờ thời gian thay vì `pinned`, đã sửa thành `0.0`), 2 nhỏ (`test_matting_contract.py` tách hàm ≤ 40 dòng, 28 cảnh báo `check_docs.py` ngoài phạm vi) | PASS (`unit` 318/318, `module` 719/719, `integration` 50/50, `vk-ci` Pillow-only `test_matting_contract` 1/1 OK, `BYTE_PARITY_OK`) |
 
-| 2026-12-02 | EPIC-035C (`5200485a`, ngữ cảnh riêng, cùng mô hình) | 0 chặn, 0 cần sửa, 2 nhỏ (`SAD.md` dòng 80 `FX-01..29`, đã sửa; cập nhật `CONTRACTS.md` cho `error.pointer` và `frames[].intent_expansion` theo `D-196` §3.3) | PASS (`D-196`, `D-197` Accepted) |
+| 2026-12-02 | EPIC-035C (`5200485a`, ngữ cảnh riêng, cùng mô hình) | 0 chặn, 0 cần sửa, 2 nhỏ (`SAD.md` dòng 80 ``micro-push`..29`, đã sửa; cập nhật `CONTRACTS.md` cho `error.pointer` và `frames[].intent_expansion` theo `D-196` §3.3) | PASS (`D-196`, `D-197` Accepted) |
 
 ## 13. Chờ và tiếp theo
 - **Chờ:** owner xem cùng bộ thiết kế ở EPIC-009L, kể cả D-074.

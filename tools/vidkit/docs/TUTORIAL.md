@@ -82,9 +82,9 @@ Mỗi cảnh một khối; độ dài cảnh lấy từ giọng, không viết t
 
 | Cảnh | Khai báo | Hiệu ứng |
 | :--- | :--- | :--- |
-| SC-1 | camera `main` trượt từ cả ảnh đến vành đĩa; tiêu đề `LOOK AT THE RIM`; ánh sáng rọi vào vành từ lúc nói "Its pattern" | FX-02, FX-03 |
-| SC-2 | hai ảnh trên dưới (đĩa, bình), thẻ tên hai vật từ lúc nói "Beside a clay vase" | FX-06, FX-07 |
-| SC-3 | đẩy chậm vào đĩa; mốc thời gian hai mục và con số `3` lúc nói "made over three generations"; thẻ kết lúc nói "Which one" | FX-01, FX-15, FX-10 |
+| SC-1 | camera `main` trượt từ cả ảnh đến vành đĩa; tiêu đề `LOOK AT THE RIM`; ánh sáng rọi vào vành từ lúc nói "Its pattern" | `pan-and-tilt-reveal`, `spotlight` |
+| SC-2 | hai ảnh trên dưới (đĩa, bình), thẻ tên hai vật từ lúc nói "Beside a clay vase" | `split-compare`, `info-card` |
+| SC-3 | đẩy chậm vào đĩa; mốc thời gian hai mục và con số `3` lúc nói "made over three generations"; thẻ kết lúc nói "Which one" | `micro-push`, `timeline`, `two-layer-card` |
 
 Ba điều đáng nhớ:
 1. **Thời điểm theo lời:** `{"say": "Its pattern"}` là giây cụm đó được đọc, tính từ đầu cảnh; thêm `"plus": 0.5` để lệch nửa giây. Cụm phải có trong lời của đúng cảnh đó.

@@ -9,6 +9,7 @@ from .types import Theme
 if TYPE_CHECKING:
     from ..contracts.canvas_factory import CanvasFactory
     from ..contracts.fonts import FontSource
+    from ..contracts.image_warper import ImageWarper
     from ..contracts.reporter import Reporter
     from ..contracts.text import TextRenderer
 
@@ -28,3 +29,4 @@ class Ctx:
     reporter: "Reporter"
     text: "TextRenderer"
     canvas_factory: "CanvasFactory | None" = None
+    warper: "ImageWarper | None" = None

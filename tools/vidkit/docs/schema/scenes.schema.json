@@ -483,7 +483,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-01"
+                            "enum": [
+                              "FX-01",
+                              "micro-push"
+                            ]
                           }
                         },
                         "required": [
@@ -609,7 +612,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-02"
+                            "enum": [
+                              "FX-02",
+                              "pan-and-tilt-reveal"
+                            ]
                           }
                         },
                         "required": [
@@ -714,7 +720,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-03"
+                            "enum": [
+                              "FX-03",
+                              "spotlight"
+                            ]
                           }
                         },
                         "required": [
@@ -805,7 +814,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-04"
+                            "enum": [
+                              "FX-04",
+                              "scale-bracket"
+                            ]
                           }
                         },
                         "required": [
@@ -916,7 +928,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-05"
+                            "enum": [
+                              "FX-05",
+                              "loupe-inset"
+                            ]
                           }
                         },
                         "required": [
@@ -1142,7 +1157,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-06"
+                            "enum": [
+                              "FX-06",
+                              "split-compare"
+                            ]
                           }
                         },
                         "required": [
@@ -1426,7 +1444,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-07"
+                            "enum": [
+                              "FX-07",
+                              "info-card"
+                            ]
                           }
                         },
                         "required": [
@@ -1661,7 +1682,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-08"
+                            "enum": [
+                              "FX-08",
+                              "map-journey"
+                            ]
                           }
                         },
                         "required": [
@@ -2511,7 +2535,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-09"
+                            "enum": [
+                              "FX-09",
+                              "question-card"
+                            ]
                           }
                         },
                         "required": [
@@ -2710,7 +2737,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-10"
+                            "enum": [
+                              "FX-10",
+                              "two-layer-card"
+                            ]
                           }
                         },
                         "required": [
@@ -2917,7 +2947,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-15"
+                            "enum": [
+                              "FX-15",
+                              "timeline"
+                            ]
                           }
                         },
                         "required": [
@@ -3269,7 +3302,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-16"
+                            "enum": [
+                              "FX-16",
+                              "detail-grid"
+                            ]
                           }
                         },
                         "required": [
@@ -3522,7 +3558,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-17"
+                            "enum": [
+                              "FX-17",
+                              "footage-clip"
+                            ]
                           }
                         },
                         "required": [
@@ -3962,7 +4001,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-18"
+                            "enum": [
+                              "FX-18",
+                              "moving-tracks"
+                            ]
                           }
                         },
                         "required": [
@@ -4038,7 +4080,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-19"
+                            "enum": [
+                              "FX-19",
+                              "source-tag"
+                            ]
                           }
                         },
                         "required": [
@@ -4238,7 +4283,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-20"
+                            "enum": [
+                              "FX-20",
+                              "dateline"
+                            ]
                           }
                         },
                         "required": [
@@ -4357,7 +4405,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-21"
+                            "enum": [
+                              "FX-21",
+                              "end-card"
+                            ]
                           }
                         },
                         "required": [
@@ -4553,7 +4604,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-22"
+                            "enum": [
+                              "FX-22",
+                              "object-caption"
+                            ]
                           }
                         },
                         "required": [
@@ -4697,7 +4751,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-23"
+                            "enum": [
+                              "FX-23",
+                              "mini-map"
+                            ]
                           }
                         },
                         "required": [
@@ -4853,7 +4910,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-24"
+                            "enum": [
+                              "FX-24",
+                              "document-highlight"
+                            ]
                           }
                         },
                         "required": [
@@ -4951,7 +5011,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-25"
+                            "enum": [
+                              "FX-25",
+                              "artillery-flash"
+                            ]
                           }
                         },
                         "required": [
@@ -5210,7 +5273,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-26"
+                            "enum": [
+                              "FX-26",
+                              "night-grade"
+                            ]
                           }
                         },
                         "required": [
@@ -5334,7 +5400,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-27"
+                            "enum": [
+                              "FX-27",
+                              "sonar-rings"
+                            ]
                           }
                         },
                         "required": [
@@ -5526,7 +5595,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-28"
+                            "enum": [
+                              "FX-28",
+                              "cell-grid"
+                            ]
                           }
                         },
                         "required": [
@@ -5727,7 +5799,10 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "FX-29"
+                            "enum": [
+                              "FX-29",
+                              "editorial-title"
+                            ]
                           }
                         },
                         "required": [
@@ -5883,7 +5958,9 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "adjust"
+                            "enum": [
+                              "adjust"
+                            ]
                           }
                         },
                         "required": [
@@ -6042,7 +6119,9 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "effect"
+                            "enum": [
+                              "effect"
+                            ]
                           }
                         },
                         "required": [
@@ -6098,7 +6177,9 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "group"
+                            "enum": [
+                              "group"
+                            ]
                           }
                         },
                         "required": [
@@ -6134,7 +6215,9 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "null"
+                            "enum": [
+                              "null"
+                            ]
                           }
                         },
                         "required": [
@@ -6149,7 +6232,9 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "particles"
+                            "enum": [
+                              "particles"
+                            ]
                           }
                         },
                         "required": [
@@ -6232,7 +6317,9 @@
                       "if": {
                         "properties": {
                           "fx": {
-                            "const": "warp"
+                            "enum": [
+                              "warp"
+                            ]
                           }
                         },
                         "required": [
@@ -6458,7 +6545,7 @@
                       "description": "Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ."
                     },
                     "fx": {
-                      "description": "Mã hiệu ứng hình ảnh.",
+                      "description": "Tên hoặc mã hiệu ứng hình ảnh.",
                       "enum": [
                         "FX-01",
                         "FX-02",
@@ -6486,10 +6573,35 @@
                         "FX-28",
                         "FX-29",
                         "adjust",
+                        "artillery-flash",
+                        "cell-grid",
+                        "dateline",
+                        "detail-grid",
+                        "document-highlight",
+                        "editorial-title",
                         "effect",
+                        "end-card",
+                        "footage-clip",
                         "group",
+                        "info-card",
+                        "loupe-inset",
+                        "map-journey",
+                        "micro-push",
+                        "mini-map",
+                        "moving-tracks",
+                        "night-grade",
                         "null",
+                        "object-caption",
+                        "pan-and-tilt-reveal",
                         "particles",
+                        "question-card",
+                        "scale-bracket",
+                        "sonar-rings",
+                        "source-tag",
+                        "split-compare",
+                        "spotlight",
+                        "timeline",
+                        "two-layer-card",
                         "warp"
                       ]
                     },

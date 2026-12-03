@@ -43,7 +43,7 @@
 | :--- | :--- | :--- |
 | **`B02` (cuối câu hỏi)** | Khoảng lặng nhận thức 1 | Nghỉ tự nhiên sau câu hỏi *"Vì sao một bà Hoàng hậu lại mang ngôn ngữ tạo hình của Phật giáo?"* để người xem kịp nhìn toàn thân pho tượng. |
 | **`B08` (cuối định nghĩa)** | Khoảng lặng nhận thức 2 | Nghỉ tự nhiên sau câu kết giải mã *tượng hậu Phật* trước khi bước vào 2 câu kết tổng hợp `B09`. |
-| **`B10`** | Thẻ hồ sơ bảo tàng | Không lời, hiện thẻ hồ sơ 2 lớp `FX-21` trong ~5 giây cuối. |
+| **`B10`** | Thẻ hồ sơ bảo tàng | Không lời, hiện thẻ hồ sơ 2 lớp `end-card` trong ~5 giây cuối. |
 
 ---
 

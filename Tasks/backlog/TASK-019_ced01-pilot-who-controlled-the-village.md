@@ -16,7 +16,7 @@ Xác thực đặc tả đề xuất [`CED-01` v1.0](../../Docs/Project-Manageme
 ---
 
 ## 2. Đầu vào chặn mở (Blocker / Prerequisite)
-- [x] **Owner bàn giao pipeline visual Tầng 5 $\rightarrow$ Tầng 6:** Đã khóa theo `D-181`, `D-182`, `D-183`, `D-184` (`CED-01` playbook + `vidkit` `FX-02` dual cameras + `include` `scenes/*.json` + `FX-19` `panel: false`).
+- [x] **Owner bàn giao pipeline visual Tầng 5 $\rightarrow$ Tầng 6:** Đã khóa theo `D-181`, `D-182`, `D-183`, `D-184` (`CED-01` playbook + `vidkit` `pan-and-tilt-reveal` dual cameras + `include` `scenes/*.json` + `source-tag` `panel: false`).
 - [x] **Chốt bản dịch/chuyển thể VI (`D-127`) hoặc phạm vi ngữ liệu thử nghiệm:** Đã chuyển thể đoạn rủi ro cao `B05–B06` (`68.0 s`) tại [`long/vi/05_SCRIPT.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/who-controlled-the-village/long/vi/05_SCRIPT.md).
 
 ---
@@ -26,10 +26,10 @@ Xác thực đặc tả đề xuất [`CED-01` v1.0](../../Docs/Project-Manageme
    - [x] `1 × S01` Establishing shot *(bối cảnh ấp chiến lược Long An `SC-1`, `CED01_gate_12s_sample.mp4`)*
    - [x] `1 × S03` Human close-up *(`SC-2`: `KF_villager_cu_v001.jpg` từ Owner `1024×576` -> `VA-03_ai-villager-cu.png` `2048×1152`, nhãn `T8` `"Minh họa tái hiện"`, `pilot_frame_18s.png` & `sheet_02.png` đạt)*
    - [x] `1 × Clean plate + OBJ cutout composite` *(`BG_gate_clean_v002.png` + `FG_berm_stakes_v002.png` RGBA `[0, 255]` trong `SC-1`)*
-   - [x] `1 × Instrument / Editorial Data graphic` *(`SC-4`: `EP03_gfx02` + `FX-07` `77 → 27`, `FRUS IV/352`)*
-   - [x] `1 × S05/S06` Evidence / Map screen *(`SC-3`: `FX-08` HistoricalMap Long An `D-108/D-147`; `SC-5`: `VA-35` Pentagon Papers `T1-ARCHIVE`)*
+   - [x] `1 × Instrument / Editorial Data graphic` *(`SC-4`: `EP03_gfx02` + `info-card` `77 → 27`, `FRUS IV/352`)*
+   - [x] `1 × S05/S06` Evidence / Map screen *(`SC-3`: `map-journey` HistoricalMap Long An `D-108/D-147`; `SC-5`: `VA-35` Pentagon Papers `T1-ARCHIVE`)*
 2. **Kiểm định chuyển động (`24 fps` trên `vidkit`):**
-   - [x] **Tuân thủ chính sách `CED-MOTION-001` (Skeletal-Free Production Policy):** `0` skeletal/rigging; chỉ dùng `FX-02` dual cameras (`L1`/`L2`), `FX-08`, `FX-07`, `FX-19`.
+   - [x] **Tuân thủ chính sách `CED-MOTION-001` (Skeletal-Free Production Policy):** `0` skeletal/rigging; chỉ dùng `pan-and-tilt-reveal` dual cameras (`L1`/`L2`), `map-journey`, `info-card`, `source-tag`.
    - [x] Xuất **2 đoạn motion test** (`CED01_gate_12s_sample.mp4` `12 s` & `CED01_pilot_MT2_map_8s.mp4` `8 s`) + moving preview `68.0 s` (`CED01_pilot_B05_B06_68s_preview.mp4`, `video-review`: `AU-1 -14.7 LUFS`, `AU-2 -1.9 dBTP`, `VI-1/3` PASS, `MO-0/10` PASS, `0` `FLAG`).
    - [x] Kiểm tra trực quan & tự động: phát hiện và sửa camera `SC-2` (`VA-30` `1410×1122`), xác nhận `sheet_01..06.png` & `pilot_frame_18s.png` sạch biên. *(Lưu ý còn tồn tại: trần `1376×768` của `image-generator` cần nguồn `>= 1920×1080` native trước `HG-2`.)*
 3. **Đầu ra khóa chuẩn:**

@@ -38,4 +38,4 @@ Qua đọc mã nguồn thực tế của `vidkit`:
 
 3. **Kiểm tra quy tắc `lint` của `AMN-13/pack.json`:**
    - `AMN-13/pack.json` (`#L6-L16`) bật `"source_line": true`, `"text_overlap": false`, `"still_seconds": 7.5`, `"luma_floor": 18.0`, `"footage_fit": "contain"`, và `"sound_max_offset_db": {"SFX-25": -27.0, "AMB-FIELD": -20.0}`.
-   - **Hành động bắt buộc trong `scenes.json` của Spike:** mỗi layer `FX-17` khai `"fit": "contain"`, gắn dòng nguồn minh bạch `"source": "Technical Spike · Ligne-Claire Motion Comic Test (Non-Documentary)"` (`source_y: 0.042`, `source_size: 14`), và giữ trần `SFX-25 <= -27 dB`, `AMB-FIELD <= -20 dB`.
+   - **Hành động bắt buộc trong `scenes.json` của Spike:** mỗi layer `footage-clip` khai `"fit": "contain"`, gắn dòng nguồn minh bạch `"source": "Technical Spike · Ligne-Claire Motion Comic Test (Non-Documentary)"` (`source_y: 0.042`, `source_size: 14`), và giữ trần `SFX-25 <= -27 dB`, `AMB-FIELD <= -20 dB`.

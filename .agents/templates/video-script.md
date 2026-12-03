@@ -62,7 +62,7 @@ The question that makes a viewer want to share their own thought (`CH-12`, `D-06
 Which principle of the Editorial Manifesto (`CH-13`) the video shows. {…}
 
 ## 2. Script (audio and video)
-<!-- One sub-heading per segment SC-n (document rules 5), in order. The heading starts with the scene name and may carry the layer and the estimated seconds. Voice-over, picture and facts as bullets under it. Name every image, clip and text asset by its VA-n from section 7, never by file name; every scene cites at least one VA. Visual timeline check (CH-15, Visual-Effects-Checklist.md): designate active technical visual effects [FX-01]..[FX-10] in each scene; anti-freeze rule: no frame remains static >= 3s. The words in **Lời đọc** are the words the voice says: put in no stage direction, only the pause marks listed in the format rules. -->
+<!-- One sub-heading per segment SC-n (document rules 5), in order. The heading starts with the scene name and may carry the layer and the estimated seconds. Voice-over, picture and facts as bullets under it. Name every image, clip and text asset by its VA-n from section 7, never by file name; every scene cites at least one VA. Visual timeline check (CH-15, Visual-Effects-Checklist.md): designate active technical visual effects [`micro-push`]..[`two-layer-card`] in each scene; anti-freeze rule: no frame remains static >= 3s. The words in **Lời đọc** are the words the voice says: put in no stage direction, only the pause marks listed in the format rules. -->
 ### SC-1 · {0:00–0:05}
 - **Lời đọc:** {the words the voice says}
 - **Hình và chữ trên màn hình:** {asset IDs VA-n; [FX-xx]; shot; motion; exact on-screen words}

@@ -1,9 +1,9 @@
 # EPIC-039E — Cú pháp cảnh: hiệu ứng có tên, một hệ đơn vị, trường `note`, mặc định ở gói
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress (AC1, AC3, AC4 xong; AC2 chờ)
 **Task type:** Execution
 **Reasoning demand:** Medium — đổi giản đồ nhưng giữ khóa cũ dùng được
-**Readiness:** Draft — chờ thiết kế EPIC-039A và rà EPIC-039B chốt; khi chốt, Planner điền lại §1.3, §4.1, §4.2 theo D-205
+**Readiness:** Ready — AC1, AC3, AC4 đã thực hiện; AC2 (một hệ đơn vị) bị chặn ở thiết kế, xem Resume
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🟡 — đổi đơn vị làm lệch vị trí trong video cũ
 **Size:** M
@@ -45,22 +45,25 @@ PRB-2 của A: hiệu ứng gọi bằng số, pixel trộn tỉ lệ, mặc đ�
 | CR-2 | Một hệ đơn vị | lint báo khi trộn | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Mọi FX-nn có tên; `"fx": "<tên>"` dựng giống `"fx": "FX-nn"` (CR-1, C3)
+- [x] 1. Mọi FX-nn có tên; `"fx": "<tên>"` dựng giống `"fx": "FX-nn"` (CR-1, C3)
 - [ ] 2. Vị trí và cỡ viết được bằng một hệ đơn vị theo D-205; lint báo tệp trộn hai hệ (CR-2)
-- [ ] 3. `note` được nhận ở cảnh và lớp, không cảnh báo (CR-2)
-- [ ] 4. Ảnh vàng không đổi; danh mục khóa (VK-98) và `KEYS.md` khớp; tài liệu cập nhật (CR-2)
+- [x] 3. `note` được nhận ở cảnh và lớp, không cảnh báo (CR-2)
+- [x] 4. Ảnh vàng không đổi; danh mục khóa (VK-98) và `KEYS.md` khớp; tài liệu cập nhật (CR-2)
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Theo D-205
-- **Rationale:** Chốt ở A, rà ở B
+- **Locked option / approach:** D-205 §3.2: bảng tên khai báo ở `project/models/fx_names.py`, đọc tên ở `scene_file_reader` (một chỗ chuẩn hóa về mã), `pack.defaults.fx`, trường `KeySpec.unit`
+- **Rationale:** Chốt ở A, rà ở B; `comment` đã là khóa có sẵn nên chỉ cần kiểm chứng nó không đổi khung
 - **Decision / authority reference:** D-205
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | theo D-205 | Planner điền sau B | — |
+| 1 | `project/models/fx_names.py`, `impl/fx_names.py`, `scene_file_reader.py`, `scene_schema.py` | bảng tên, đọc tên ở lớp và `join`, schema nhận tên | `"fx": "micro-push"` dựng như `FX-01` |
+| 2 | `intent_wiring.py` | `pack.defaults.fx.<tên hoặc mã>` | khóa lớp bỏ trống được điền |
+| 3 | `.github/scripts/rename_fx_docs.py` | đổi `FX-nn` thành tên trong tài liệu (`--check`, `--write`) | `--check` không còn tệp cần đổi |
+| 4 | SPEC, USAGE, Vocabulary, KEYS.md | cập nhật cùng commit | check_docs OK |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** None — any deviation triggers a stop condition.
@@ -74,12 +77,16 @@ PRB-2 của A: hiệu ứng gọi bằng số, pixel trộn tỉ lệ, mặc đ�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python3 tools/vidkit/run_tests.py` | OK | Not done | Not done |
-| 2 | test so khung tên và số | giống | Not done | Not done |
-| 3 | test `note` | không cảnh báo | Not done | Not done |
-| 4 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
+| 1 | `python3 tools/vidkit/run_tests.py` | OK | xem commit | Pass |
+| 2 | `python3 -m unittest tests.module.project.test_fx_names_table tests.integration.project.test_vk149_names_integration` (chạy trong `tools/vidkit`) | giống (phần tên); phần đơn vị chưa | tên: Pass; `KeySpec.unit` có, lệnh chuyển và lint chưa làm | Partial |
+| 3 | `python3 -m unittest tests.integration.project.test_vk149_names_integration` (chạy trong `tools/vidkit`) | không cảnh báo | test `comment` (VK-152) | Pass |
+| 4 | `python3 .github/scripts/check_docs.py` | OK | xem commit | Pass |
 
 - **Independent review:** Pending — EPIC-039I
 
 ## Resume (optional; while unfinished)
-Owner đã trả lời (SRC-548, 2026-12-03, D-205 §4): Q-053 đổi `FX-nn` thành tên ở mọi nơi, kể cả tài liệu kênh và niche (khoảng 256 tệp `.md` dưới `Docs/` nhắc `FX-nn`); đưa bước đổi tài liệu (lệnh chuyển có `--check`, guard giữ liên kết) vào phạm vi khi Planner điền DoR. Q-051: tỉ lệ khung hình. Chưa làm: DoR, chờ EPIC-039B rà lại.
+- **Kết quả đã xác minh (2026-12-03):** tên hiệu ứng (VK-149, 29 tên khớp cột Tên của danh mục, tên và mã dựng ra cùng cảnh ở lớp và `join`), `comment` không đổi khung (VK-152), `pack.defaults.fx` (VK-154), trường `KeySpec.unit` hiện ở `video-describe` và KEYS.md, 232 tệp `.md` đổi `FX-nn` thành tên bằng `.github/scripts/rename_fx_docs.py` (không đụng bản ghi quyết định, bằng chứng, nhật ký nguồn và kết quả, việc đã xong, danh mục `fx/` và SPEC; 16 dòng có khoảng `FX-nn đến FX-mm` để lại cho người).
+- **Chưa xong, AC2:** một hệ đơn vị. Chặn ở thiết kế: owner chọn tỉ lệ khung hình (Q-051) nhưng `x`, `y` của khóa máy quay là tọa độ trên ảnh (tỉ lệ ảnh hoặc pixel ảnh, không phải khung), nên đổi sang tỉ lệ khung đổi nghĩa; thẻ và chữ đã dùng tỉ lệ khung. Cần Planner chốt: (a) khóa trên ảnh dùng tỉ lệ ảnh (không đổi nghĩa; chỉ bỏ nhận pixel khi giá trị > 1, lệnh chuyển cần cỡ ảnh) hay (b) khác. Rồi viết lint báo pixel và lệnh chuyển có `--check` giữ băm khung bằng nhau.
+- **Guard:** chưa bắt `FX-nn` mới viết vào tài liệu (sẽ làm các phiên đang chạy ở niche khác hỏng); nếu owner muốn, thêm `rename_fx_docs.py --check` vào `check_docs.py`.
+- **Độc lập rà:** chưa (EPIC-039I).
+

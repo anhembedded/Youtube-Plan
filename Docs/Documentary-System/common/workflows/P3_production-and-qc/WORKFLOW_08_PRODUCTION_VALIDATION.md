@@ -41,11 +41,11 @@ Every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-8)`.
    - Verify the exported audio implements the approved sonic cues and any timed silence or room tone. Investigate unintended silence, clipping and timing faults.
 
 3. **[RULE-08-SAFE-ZONE] SUBTITLE, GRAPHIC & CAPTION-LAYER HYGIENE.**
-   - Keep all burned-in subtitles, source labels (`FX-19`), place/date markers (`FX-20`), and focal subjects clear of captions and the actual target platform UI for the approved aspect ratio and viewing mode.
+   - Keep all burned-in subtitles, source labels (`source-tag`), place/date markers (`dateline`), and focal subjects clear of captions and the actual target platform UI for the approved aspect ratio and viewing mode.
    - Apply the container/subtitle policy below; test the intended default display and prevent duplicate subtitle tracks or auto-loaded sidecars.
 
 4. **[RULE-08-MAP-CHECK] VERIFY RENDERED MAP PURPOSE & MUTE READABILITY.**
-   Confirm on the rendered contact sheets and video frames that 100% of map shots (`FX-08`) obey `[RULE-06-MAP-SELF-EXPLANATORY]` (purpose and relevant context readable on mute, motion checked where planned or required, geographic uncertainty retained).
+   Confirm on the rendered contact sheets and video frames that 100% of map shots (`map-journey`) obey `[RULE-06-MAP-SELF-EXPLANATORY]` (purpose and relevant context readable on mute, motion checked where planned or required, geographic uncertainty retained).
 
 5. **[RULE-08-PACKAGING-CONTINUITY] ETHICAL PACKAGING & CLEAN PUBLIC COPY (`[PLAT-RETENTION]`).**
    - Build `Publish-Pack.md` titles (preferring `<= 55` chars Short / `< 60` chars Long for mobile truncation safety, allowing justified precision exceptions; zero AI-cliché colons/em-dashes or causal inflation) and thumbnail/cover assets from the **`PACKAGING-LOCKED`** promise (`03` Module 2 & `01_EDITORIAL_DIRECTION.md` §3) using **Minimum Necessary Differentiation** (`.agents/skills/publish-video/references/packaging-and-hooks.md` §1): research search queries & competitors, weigh demand/saturation/quality/surface (`Search`/`Browse`/`Suggested`), start from the clearest most natural framing, preserve simplicity when sufficient, add contrast only where it improves appeal without manufactured controversy/paradoxes/urgency/clickbait, and preserve niche credibility, visual identity, and editorial personality so the Packaging-to-Opening Bridge holds from click to frame 1. Marketing-only title/thumbnail tweaks (including post-publish A/B variants) may proceed without re-running upstream layers as long as the factual promise stays unchanged; editorial promise changes require revalidation.

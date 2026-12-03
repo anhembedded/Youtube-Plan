@@ -24,7 +24,7 @@
 Cả hai phương án không có chữ `follow` hay `subscribe`, nên câu hỏi mở `Follow` hay `Subscribe` của Blueprint không còn chặn bản dài. Tiếng Việt: dùng clip `OUTRO-01` đã thu (`Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Follow để khám phá câu chuyện tiếp theo!`) chỉ khi owner muốn; nếu theo nhận xét trên thì bản Việt cần một câu tương ứng (ví dụ `Objects of Asia. Một cổ vật khác. Một câu chuyện khác.`), phải thu mới.
 
 ## 2. Thẻ kết bằng chữ (hai hình để xem, khung cuối của video, 1920 × 1080)
-Hai hình dựng bằng chính FX-21 của vidkit trên khung cuối của `VP-010_en`:
+Hai hình dựng bằng chính `end-card` của vidkit trên khung cuối của `VP-010_en`:
 - **A, chỉ chữ (đề xuất):** [proposal/end-card_A_text-only.png](proposal/end-card_A_text-only.png): thẻ hồ sơ bảo tàng, dòng `Each artifact, one thing most people miss.` ở cuối thẻ, không thanh Follow.
 - **B, có thanh Follow:** [proposal/end-card_B_with-follow-bar.png](proposal/end-card_B_with-follow-bar.png): như A kèm thanh `FOLLOW OBJECTS OF ASIA`. Rõ lời mời hơn, nhưng đúng loại chữ mà nhận xét thấy giống quảng cáo.
 

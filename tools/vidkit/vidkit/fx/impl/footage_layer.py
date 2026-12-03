@@ -8,6 +8,7 @@ from PIL import Image, ImageDraw
 from vidkit.core import Affine, Canvas, Crop, Ctx, FootageClip, ImagePatch, ImageSampler, Picture, Rect, Span, VidkitError
 from vidkit.scene import LayerKind
 
+from .drawing import warp_in
 from ..contracts.overlay import Overlay
 from ..contracts.time_remapper import TimeRemapper
 from .surface_texture import apply_grain, grain_tile, vignette_mask
@@ -155,7 +156,7 @@ class FootageLayer(Overlay):
         if crop.left == 0 and crop.top == 0 and abs(crop.width - rw) < 1e-6 and frame.size == (rw, rh):
             warped = frame.convert("RGBA")
         else:
-            warped = Affine.translate(-crop.left, -crop.top).then(Affine.scale(rw / crop.width)).warp(frame.convert("RGBA"), (rw, rh))
+            warped = warp_in(ctx, Affine.translate(-crop.left, -crop.top).then(Affine.scale(rw / crop.width)), frame.convert("RGBA"), (rw, rh))
         if self._tile is not None or self._vignette > 0:
             rgb = self._shade(warped.convert("RGB"), n)
             warped = Image.merge("RGBA", (*rgb.split(), warped.getchannel("A")))

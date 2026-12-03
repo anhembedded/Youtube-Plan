@@ -102,7 +102,7 @@ Nguồn: [Review-1](Owner-Review/Review-1.md) (owner, 2026-11-16) và [D-123](..
 - Cần owner quyết: giữ hay rút ngắn cú kéo lùi SC-5 đến SC-7, vì phần tổng quan đã có ở đầu.
 
 ### 5.2. Tế Nam và Thái Sơn còn tồn tại (góp ý 2 và 5): SC-2, SC-21, SC-22
-- Đề xuất chia đôi màn hình (`FX-06`): bản ngang đặt tranh bên trái, ảnh hiện nay bên phải, có chú thích "trong tranh" và "ngày nay".
+- Đề xuất chia đôi màn hình (`split-compare`): bản ngang đặt tranh bên trái, ảnh hiện nay bên phải, có chú thích "trong tranh" và "ngày nay".
 - Ảnh đã được duyệt cho bản Short ([D-122](../../../../Decisions/D-122_amn8-short-two-modern-photos-cc0-pd.md)): cổng hồ Đại Minh (`VA-25`, CC0) và sườn Thái Sơn có cáp treo (`VA-26`, miền công cộng). **Cần owner xác nhận dùng cho bản dài**; ảnh hiện đại toàn cảnh rộng hơn trên Commons đều là CC BY hoặc CC BY-SA nên chưa dùng được.
 
 ### 5.3. Trang chữ Hán (góp ý 3): SC-17

@@ -143,7 +143,7 @@ Ca kiểm bắt buộc (mỗi test ghi `VK-102`, `VK-103` hoặc `VK-104` trong 
 | `command_wiring.py` | Chỉ `review_command` truyền bộ giải; `build_command`, `reviewer` dùng mặc định bản thật | Mặc định tương đương |
 | Test cũ đã sửa theo §4.3 | Test lệnh encoder, remux, audio-only, draft, motion, render profile, video-make và pipeline, fx demos, JSON, banner, `video-scene`, build clip, dự án mẫu; `epic016d_baseline.json` bỏ lớp phụ đề của `VP-010_en` | Đuôi `.mkv`, chữ ký, Long không in chữ |
 | Chưa kiểm | `test_epic016d_baseline` bỏ qua dự án thiếu giọng ở máy này, gồm `VP-010_en` | Tệp giọng không có trong bản chép |
-| Dự án mẫu | Phải tạo thư mục `sounds` trước khi dựng; bản Long bỏ FX-07, FX-10, FX-15 trong bản chép vì lint chồng chữ | §4.3 |
+| Dự án mẫu | Phải tạo thư mục `sounds` trước khi dựng; bản Long bỏ `info-card`, `two-layer-card`, `timeline` trong bản chép vì lint chồng chữ | §4.3 |
 | Ngoài phạm vi, chưa làm | Thuật ngữ mới (kế hoạch giao, SRT giao, hồ sơ giao) chưa vào [Vocabulary](../../Docs/VOCABULARY/README.md) | §1.4 không gồm tệp đó |
 
 ## Rà mã lần 1 (2026-11-30, ngữ cảnh rà mới, chỉ đọc, commit `0d1e4d90`): không đạt

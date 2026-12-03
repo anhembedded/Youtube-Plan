@@ -60,7 +60,7 @@
 ### `SEQ-02` · Điều tra & Bước ngoặt Đầu tiên — Đoạn Chuyển thể Pilot `EPIC-032I` (`B05–B06`, `1:35.3 - 2:43.3` · `68.0 s`)
 
 #### Beat `B05` (1:35.3 - 2:10.3 · `35.0 s`) — Ít bị đánh hơn không có nghĩa là an toàn hơn
-- **Tín hiệu hình ảnh (`CED-01` Pilot `B05`):** `SC-1` (`T8-ILLUSTRATIVE-RECONSTRUCTION` · `VA-24b` cổng ấp Long An 2 lớp `L1/L2`, nhãn gọn `"Minh họa tái hiện"`) → `SC-2` (`T8-ILLUSTRATIVE-RECONSTRUCTION` · `S03` cận cảnh người dân bên hàng rào ấp lúc chạng vạng, nhãn gọn `"Minh họa tái hiện"`) → `SC-3` (`T4-EXPLANATORY` · `FX-08` bản đồ Long An & hành lang ĐBSCL) → `SC-4` (`T4-EXPLANATORY` · bảng số liệu đối chiếu **`77` ấp bị đánh tháng `6/1963` → `27` ấp tháng `11/1963`**).
+- **Tín hiệu hình ảnh (`CED-01` Pilot `B05`):** `SC-1` (`T8-ILLUSTRATIVE-RECONSTRUCTION` · `VA-24b` cổng ấp Long An 2 lớp `L1/L2`, nhãn gọn `"Minh họa tái hiện"`) → `SC-2` (`T8-ILLUSTRATIVE-RECONSTRUCTION` · `S03` cận cảnh người dân bên hàng rào ấp lúc chạng vạng, nhãn gọn `"Minh họa tái hiện"`) → `SC-3` (`T4-EXPLANATORY` · `map-journey` bản đồ Long An & hành lang ĐBSCL) → `SC-4` (`T4-EXPLANATORY` · bảng số liệu đối chiếu **`77` ấp bị đánh tháng `6/1963` → `27` ấp tháng `11/1963`**).
 - **Tín hiệu âm thanh (`Audio Cue`):** `BGM-19` (`-22 dB`), nhịp điều tra rành mạch.
 - **Lời dẫn (`Narration`):**
   > Các nghiên cứu lịch sử Việt Nam cho thấy lực lượng cộng sản kết hợp đánh bên ngoài với vận động chính trị bên trong và binh vận dân vệ. [I-08]

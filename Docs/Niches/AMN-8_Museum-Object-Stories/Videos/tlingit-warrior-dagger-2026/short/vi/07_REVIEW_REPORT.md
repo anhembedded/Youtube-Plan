@@ -18,7 +18,7 @@
 
 ### Vai 1: Thẩm tra viên Dữ kiện & Sự thật (Fact & Evidence Auditor)
 <!-- REQUIRED: FACT_AUDIT_REPORT -->
-- **Đánh giá tổng quan:** **PASS.** Toàn bộ 10 beat `B01`–`B10` trong [`05_SCRIPT.md`](05_SCRIPT.md) (Bản `0.2`, `317 từ` / `319 âm tiết`) giữ đúng 100% nhãn `[F-01]`..`[F-06]`, `[I-01]`..`[I-02]`, `[H-01]`, `[U-01]` đối chiếu với [`02_SOURCE_DOSSIER.md`](../../02_SOURCE_DOSSIER.md). Giữ nguyên rào đón `"vỏ trai ánh xanh"` (`F-02`, không suy sang `"abalone"`), `"giám tuyển cho rằng có thể là cá hồi"` (`H-01`), `"nhiều con dao đã đổi vai. Chúng trở thành biểu tượng địa vị"` (`I-01`, không khẳng định dao mất hẳn vai trò chiến đấu), và `"bảo tàng không khẳng định điều đó cho riêng con dao này"` (`U-01`). Bảng `§3a` đủ 13 hàng theo thang bậc quy chuẩn. Sau khi sửa `DEF-VI-02` và `DEF-VI-03`, dòng chân bản đồ `S10` và trục `FX-15` `S13` đồng bộ hoàn toàn với `ERR-04` và `B07`.
+- **Đánh giá tổng quan:** **PASS.** Toàn bộ 10 beat `B01`–`B10` trong [`05_SCRIPT.md`](05_SCRIPT.md) (Bản `0.2`, `317 từ` / `319 âm tiết`) giữ đúng 100% nhãn `[F-01]`..`[F-06]`, `[I-01]`..`[I-02]`, `[H-01]`, `[U-01]` đối chiếu với [`02_SOURCE_DOSSIER.md`](../../02_SOURCE_DOSSIER.md). Giữ nguyên rào đón `"vỏ trai ánh xanh"` (`F-02`, không suy sang `"abalone"`), `"giám tuyển cho rằng có thể là cá hồi"` (`H-01`), `"nhiều con dao đã đổi vai. Chúng trở thành biểu tượng địa vị"` (`I-01`, không khẳng định dao mất hẳn vai trò chiến đấu), và `"bảo tàng không khẳng định điều đó cho riêng con dao này"` (`U-01`). Bảng `§3a` đủ 13 hàng theo thang bậc quy chuẩn. Sau khi sửa `DEF-VI-02` và `DEF-VI-03`, dòng chân bản đồ `S10` và trục `timeline` `S13` đồng bộ hoàn toàn với `ERR-04` và `B07`.
 - **Điểm rủi ro & Bất định:** `U-01` và `H-01` giữ nguyên trạng thái khuyết danh và giả thuyết giám tuyển, không thổi phồng.
 - **Kiểm tra ranh giới tâm lý `[RED-03]`:** **Đạt (`0` vi phạm).**
 
@@ -33,12 +33,12 @@
 
 ### Vai 4: Kỹ sư Khả thi Sản xuất & Dựng (Production & Assembly Viability)
 <!-- REQUIRED: PRODUCTION_VIABILITY_REPORT -->
-- **Đánh giá tổng quan:** **PASS.** Đối chiếu từng chữ `05_SCRIPT.md` vs `05b_VOICE_PRODUCTION.md` §4 (`B01`–`B09`) khớp 1:1; `strip_voice_tags.py` xác nhận `0` thẻ cấm và `0` mã `[F-n]` lọt vào bản TTS; `check_stock.py` exit `0`. Khởi tạo [`VP-019_vi`](../../produce/VP-019_vi/README.md) giữ nguyên bộ khung camera/hiệu ứng `VP-018_en`, Việt hóa chữ trên hình kèm `border_policy: "dashed"` (`D-084`), chạy `--lint-only` `0` lỗi và kiểm khung hình xem trước (đã sửa lỗi rớt chữ đơn `"20"`/`"vật:"` tại `S12` `FX-07`, `S17` `FX-09`, `S18` `FX-21`).
+- **Đánh giá tổng quan:** **PASS.** Đối chiếu từng chữ `05_SCRIPT.md` vs `05b_VOICE_PRODUCTION.md` §4 (`B01`–`B09`) khớp 1:1; `strip_voice_tags.py` xác nhận `0` thẻ cấm và `0` mã `[F-n]` lọt vào bản TTS; `check_stock.py` exit `0`. Khởi tạo [`VP-019_vi`](../../produce/VP-019_vi/README.md) giữ nguyên bộ khung camera/hiệu ứng `VP-018_en`, Việt hóa chữ trên hình kèm `border_policy: "dashed"` (`D-084`), chạy `--lint-only` `0` lỗi và kiểm khung hình xem trước (đã sửa lỗi rớt chữ đơn `"20"`/`"vật:"` tại `S12` `info-card`, `S17` `question-card`, `S18` `end-card`).
 
 ### Vai 5: Chuyên viên Chính sách Nền tảng & Bản quyền (Platform Policy & Copyright)
 <!-- REQUIRED: POLICY_COPYRIGHT_REPORT -->
-- **Đánh giá tổng quan:** **PASS.** Tuân thủ khóa `VD-02` trên [`Publish-Pack.md`](publish/Publish-Pack.md) và [`Episode-Research-Notes.md`](publish/Episode-Research-Notes.md); khai báo minh bạch giọng AI và ảnh chụp bảo tàng thật `CC0` (`0%` `T7`, `c2pa = 0`); giữ `D-156` (`BGM -6 dB`, không SFX ở `FX-21`).
-- **Tình trạng phân loại tư liệu (T1–T6) `[RED-04]`:** 100% hợp lệ (`VA-01`/`VA-01b` `T1-ARCHIVE`, `VA-02`/`VA-02b` `T2-ILLUSTRATIVE`, `FX-08`/`FX-21` `T4-EXPLANATORY`).
+- **Đánh giá tổng quan:** **PASS.** Tuân thủ khóa `VD-02` trên [`Publish-Pack.md`](publish/Publish-Pack.md) và [`Episode-Research-Notes.md`](publish/Episode-Research-Notes.md); khai báo minh bạch giọng AI và ảnh chụp bảo tàng thật `CC0` (`0%` `T7`, `c2pa = 0`); giữ `D-156` (`BGM -6 dB`, không SFX ở `end-card`).
+- **Tình trạng phân loại tư liệu (T1–T6) `[RED-04]`:** 100% hợp lệ (`VA-01`/`VA-01b` `T1-ARCHIVE`, `VA-02`/`VA-02b` `T2-ILLUSTRATIVE`, `map-journey`/`end-card` `T4-EXPLANATORY`).
 
 ---
 
@@ -50,8 +50,8 @@
 | Mã lỗi | Vị trí & Biến thể | Vai phản biện | Mức độ | Mô tả lỗi & Cơ chế gốc | Hệ quả nếu giữ nguyên | Đề xuất xử lý | Đánh đổi (Trade-off) | Trạng thái |
 | :---: | :--- | :--- | :---: | :--- | :--- | :--- | :--- | :---: |
 | `DEF-VI-01` | `short/vi/05b_VOICE_PRODUCTION.md` d.53 (§3) | Production Viability | Minor | Mục §3 vẫn trích câu chốt cũ của Bản `0.1` (`"…định nghĩa hết một hiện vật."`), lệch với Bản `0.2` (`"…về một hiện vật."`). | Người dựng tìm nhầm cụm chữ khi căn mốc `video-retime` `1.5s`. | Sửa d.53 thành `"…về một hiện vật."`. | Không có. | 🟢 Đã sửa |
-| `DEF-VI-02` | `short/vi/05_SCRIPT.md` d.87 (`S10`) & `VP-019_vi/scenes.json` | Fact Auditor & Production Viability | Minor | Dòng chân `S10` chưa đồng bộ `ERR-04` (`07_REVIEW_REPORT.md` d.65) và chưa ghi đủ chữ Việt cho `subtitle` / `zones` của `FX-08`. | Lệch chuẩn đối chứng `ERR-04` trên bản đồ `S10`. | Cập nhật dòng chân `S10` thành `"HÌNH TƯỢNG GIA HUY TLINGIT PHẢN ÁNH ĐỜI SỐNG DUYÊN HẢI & HUYẾT THỐNG"` và ghi đủ `subtitle`/`zones` Việt ở cả `05_SCRIPT.md` và `VP-019_vi/scenes.json`. | Thêm 1 dòng đặc tả cho `S10`. | 🟢 Đã sửa |
-| `DEF-VI-03` | `short/vi/05_SCRIPT.md` d.103 (`S13`) & d.149 (`§3a`) | Fact Auditor | Minor | Trục `FX-15` ở `d.103` còn ghi `"thợ rèn"` (khác `"người thợ"` ở `B07`/`Publish-Pack`), và ghi chú `§3a` d.149 còn trích câu Bản `0.1`. | Lệch từ vựng giữa thẻ `FX-15` và lời đọc `B07`. | Đổi `"thợ rèn"` thành `"người thợ"` và đồng bộ trích dẫn `"giám tuyển cho rằng có thể là cá hồi"` ở `§3a`. | Không có. | 🟢 Đã sửa |
+| `DEF-VI-02` | `short/vi/05_SCRIPT.md` d.87 (`S10`) & `VP-019_vi/scenes.json` | Fact Auditor & Production Viability | Minor | Dòng chân `S10` chưa đồng bộ `ERR-04` (`07_REVIEW_REPORT.md` d.65) và chưa ghi đủ chữ Việt cho `subtitle` / `zones` của `map-journey`. | Lệch chuẩn đối chứng `ERR-04` trên bản đồ `S10`. | Cập nhật dòng chân `S10` thành `"HÌNH TƯỢNG GIA HUY TLINGIT PHẢN ÁNH ĐỜI SỐNG DUYÊN HẢI & HUYẾT THỐNG"` và ghi đủ `subtitle`/`zones` Việt ở cả `05_SCRIPT.md` và `VP-019_vi/scenes.json`. | Thêm 1 dòng đặc tả cho `S10`. | 🟢 Đã sửa |
+| `DEF-VI-03` | `short/vi/05_SCRIPT.md` d.103 (`S13`) & d.149 (`§3a`) | Fact Auditor | Minor | Trục `timeline` ở `d.103` còn ghi `"thợ rèn"` (khác `"người thợ"` ở `B07`/`Publish-Pack`), và ghi chú `§3a` d.149 còn trích câu Bản `0.1`. | Lệch từ vựng giữa thẻ `timeline` và lời đọc `B07`. | Đổi `"thợ rèn"` thành `"người thợ"` và đồng bộ trích dẫn `"giám tuyển cho rằng có thể là cá hồi"` ở `§3a`. | Không có. | 🟢 Đã sửa |
 
 ---
 

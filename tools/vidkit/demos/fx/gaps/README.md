@@ -13,7 +13,7 @@
 ## 1. Danh sách khung
 | Khung | Khóa | Nên nhìn gì |
 | :--- | :--- | :--- |
-| `columns_split_marks_sources.jpg` | FX-06 `layout: "columns"`, `marks`, `labels`; dòng nguồn `source_column` và `source_y` | hai ảnh cạnh nhau, vạch chia dọc, khung và tô sáng FX-24 trong từng nửa, dòng nguồn riêng giữa mỗi nửa |
-| `cards_left_right.jpg` | FX-07 `column: "left"` và `"right"` với thẻ giấy; `source_column` | hai thẻ đứng cạnh nhau, chữ giữ cỡ, mỗi thẻ một dòng nguồn riêng |
-| `caption_near_object.jpg` | FX-22 `at` | chú thích đặt cạnh vật thể, trong vùng an toàn, cỡ chữ đọc được |
+| `columns_split_marks_sources.jpg` | `split-compare` `layout: "columns"`, `marks`, `labels`; dòng nguồn `source_column` và `source_y` | hai ảnh cạnh nhau, vạch chia dọc, khung và tô sáng `document-highlight` trong từng nửa, dòng nguồn riêng giữa mỗi nửa |
+| `cards_left_right.jpg` | `info-card` `column: "left"` và `"right"` với thẻ giấy; `source_column` | hai thẻ đứng cạnh nhau, chữ giữ cỡ, mỗi thẻ một dòng nguồn riêng |
+| `caption_near_object.jpg` | `object-caption` `at` | chú thích đặt cạnh vật thể, trong vùng an toàn, cỡ chữ đọc được |
 | `source_line_below_page_text.jpg` | `source_y` | dòng nguồn ở chân trang, không đè dòng chữ đầu của trang tài liệu |

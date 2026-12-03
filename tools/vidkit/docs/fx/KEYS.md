@@ -62,8 +62,8 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
 | `t` | `moment` | — | Thời điểm khóa trong cảnh (giây, `end`, hoặc `{"say": ...}`). |
-| `x` | `number` | — | Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel). |
-| `y` | `number` | — | Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel). |
+| `x` | `number` | — | Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel). Đơn vị: ratio of picture, or px if above 1. |
+| `y` | `number` | — | Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel). Đơn vị: ratio of picture, or px if above 1. |
 | `w` | `number` | — | Bề rộng khung cắt theo chiều rộng ảnh. |
 
 ## Khóa tiêu đề cảnh (`title`)
@@ -121,10 +121,10 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `keys` | `list` | — | Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`). |
 | `id` | `string` | — | Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần. |
 | `parent` | `string` | — | Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha. |
-| `parent_offset` | `any` | — | Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha. |
+| `parent_offset` | `any` | — | Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha. Đơn vị: px. |
 | `depth` | `number` | — | Độ sâu của lớp so với điểm lấy nét; lớp càng xa `focus_depth` càng mờ (VK-138). |
 | `focus_depth` | `number` | — | Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ. |
-| `blur_max` | `number` | — | Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12). |
+| `blur_max` | `number` | — | Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12). Đơn vị: px. |
 | `tilt_deg` | `number` | — | Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60). |
 | `track` | `object` | — | Lớp đi theo vật bám bằng `video-track`: `{"file": "track.json", "name": "car", "from": 0}` (VK-135); `from` là giây của clip tại đầu cảnh; lớp giữ vị trí cuối khi mất dấu, `--info` ghi `track car LOST`. |
 | `react` | `object` | — | Lớp đập theo âm thanh `{"to": "voice" hoặc "music", "amount": 0.1, "property": "scale" hoặc "opacity"}` (VK-139); `music` cần file WAV. |
@@ -508,7 +508,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `brightness` | `number` | — | Độ sáng của mọi lớp bên dưới (1 = giữ nguyên). |
 | `contrast` | `number` | — | Độ tương phản (1 = giữ nguyên). |
 | `saturation` | `number` | — | Độ bão hòa màu (1 = giữ nguyên, 0 = trắng đen). |
-| `blur` | `number` | — | Bán kính làm mờ, pixel. |
+| `blur` | `number` | — | Bán kính làm mờ, pixel. Đơn vị: px. |
 | `tint` | `any` | — | Màu phủ `[r, g, b]`. |
 | `tint_amount` | `number` | — | Mức phủ màu từ 0 đến 1. |
 | `strength` | `number` | — | Mức áp chung từ 0 đến 1 (1 = đủ). |

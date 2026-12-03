@@ -3,9 +3,9 @@
 **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Danh mục hiệu ứng:** [fx/README.md](../../docs/fx/README.md). **Quyết định:** [D-078](../../../../Docs/Decisions/D-078_vidkit-fx-catalog.md).
 
 ## At a glance
-- **Việc:** 13 clip mẫu, mỗi hiệu ứng một clip 5 giây (FX-10: 6 giây), dựng bằng chính bộ công cụ, kèm tiếng động của kênh đặt đúng chỗ; `FX-all_reel.mp4` nối cả 13 clip (66 giây) để xem một mạch.
+- **Việc:** 13 clip mẫu, mỗi hiệu ứng một clip 5 giây (`two-layer-card`: 6 giây), dựng bằng chính bộ công cụ, kèm tiếng động của kênh đặt đúng chỗ; `FX-all_reel.mp4` nối cả 13 clip (66 giây) để xem một mạch.
 - **Không làm:** đây không phải video của kênh, không có giọng đọc, không đăng ở đâu cả. Chữ trong clip ("00 cm (demo)", "c. 500 BCE (demo text)") là chữ giữ chỗ, không phải dữ kiện.
-- **Giới hạn:** bản chỉnh lần 1 (sau nhận xét của owner: thẻ FX-07 không đè nhãn, tuyến FX-08 cong và máy theo, thước FX-04 ngang và lớn, lề FX-06 rộng hơn); bản cài đặt đầu tiên của từng hiệu ứng; chưa có ảnh vàng (VK-13), chưa qua rà soát hình ảnh; khổ 720 × 1280, 30 fps, hồ sơ mã hóa `sample`; ảnh lấy từ video 07 (`dong-son-short-sword-2026`, ảnh bảo tàng đã có trong repo).
+- **Giới hạn:** bản chỉnh lần 1 (sau nhận xét của owner: thẻ `info-card` không đè nhãn, tuyến `map-journey` cong và máy theo, thước `scale-bracket` ngang và lớn, lề `split-compare` rộng hơn); bản cài đặt đầu tiên của từng hiệu ứng; chưa có ảnh vàng (VK-13), chưa qua rà soát hình ảnh; khổ 720 × 1280, 30 fps, hồ sơ mã hóa `sample`; ảnh lấy từ video 07 (`dong-son-short-sword-2026`, ảnh bảo tàng đã có trong repo).
 - **Xong khi:** owner xem và cho biết hiệu ứng nào giữ, sửa, bỏ; chốt mức tiếng động.
 - **Chờ:** ý kiến của owner.
 - **Tiếp theo:** sửa theo nhận xét, rồi ảnh vàng cho từng hiệu ứng (VK-13).

@@ -40,7 +40,7 @@
 ### Bối cảnh — Context
 
 #### Beat B02 / SC-2 (0:07 - 0:19) — Đêm 4/8
-- **Tín hiệu hình ảnh (9:16):** Khu trục hạm Mỹ khai hỏa trong đêm + góc radar (`VA-103`) → bản đồ khu vực Vịnh Bắc Bộ tới Philippines (`VA-104` hoặc `FX-08` theo Proposal A/B/C), tem ngày `ĐÊM 4/8/1964`.
+- **Tín hiệu hình ảnh (9:16):** Khu trục hạm Mỹ khai hỏa trong đêm + góc radar (`VA-103`) → bản đồ khu vực Vịnh Bắc Bộ tới Philippines (`VA-104` hoặc `map-journey` theo Proposal A/B/C), tem ngày `ĐÊM 4/8/1964`.
 - **Tín hiệu âm thanh:** Tiếng sóng, gió biển, tiếng sonar ping, tiếng máy teletype.
 - **Lời dẫn:**
   > Đêm mùng 4 tháng 8. Các tàu khu trục Mỹ đang nã pháo vào những tín hiệu trên màn hình radar. [F-10]
@@ -58,7 +58,7 @@
   > Sử gia Robert Hanyok về sau cho rằng bản dịch ấy có thể đã gộp các bức điện riêng rẽ làm một. [F-40]
 
 #### Beat B04 / SC-4 (0:35 - 0:48) — Washington
-- **Tín hiệu hình ảnh (9:16):** Cảnh Phòng làm việc Washington có bản đồ Đông Nam Á trên bàn (`VA-107`) → cảnh không kích bờ biển Việt Nam ngày 5/8 (`VA-108` hoặc `FX-08` theo Proposal A/B/C), tem ngày `NGÀY 5/8/1964`.
+- **Tín hiệu hình ảnh (9:16):** Cảnh Phòng làm việc Washington có bản đồ Đông Nam Á trên bàn (`VA-107`) → cảnh không kích bờ biển Việt Nam ngày 5/8 (`VA-108` hoặc `map-journey` theo Proposal A/B/C), tem ngày `NGÀY 5/8/1964`.
 - **Tín hiệu âm thanh:** Nhạc dây trầm dưới giọng đọc; nghỉ 0,5 giây trước câu cuối; tiếng động cơ máy bay từ xa ở câu cuối.
 - **Lời dẫn:**
   > Tại Washington, các quan chức đang cân nhắc những nghi vấn quanh vụ tấn công. [F-40]

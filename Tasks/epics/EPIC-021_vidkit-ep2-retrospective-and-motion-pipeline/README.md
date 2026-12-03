@@ -20,18 +20,18 @@
 | :--- | :-: | :-: |
 | Thời gian kiểm lại audio khi đổi BGM / dB trên `VP-016_en` | ~`663 s` (phải render lại 12.803 khung hình) | `< 30 s` với chế độ remix/remux giữ nguyên luồng hình |
 | Cue nhạc liên tục qua ranh giới cảnh (`ProjectAudioPlanner`) | Phải điền tay số giây `until` ở `SC-1`, cắt scene là reset nhạc | Hỗ trợ `until` theo cảnh / nối liền cảnh, không reset giữa chừng và giữ tách biệt nhạc kết |
-| Ghép lớp PNG trong suốt (`ImageLayer`) đè lên video `FX-17` | `canvas.paste` đè kín khung, phải nướng nền tĩnh vào `.png` | Hỗ trợ `RGBA` composite trong suốt đè lên clip `FX-17` chạy bên dưới |
-| An toàn chồng chữ bản đồ `FX-08` & cấu hình nét đứt biên giới | Màu/độ dày biên giới cố định; linter chưa kiểm nhãn trong bản đồ đè HUD trên | Khai báo được tham số viền, và linter báo va chạm nhãn bản đồ với `FX-19`/`FX-20` |
-| Chuẩn quy trình Tập 3+ `AMN-13` | Vẫn ước lượng `130 WPM`, thiếu bước khóa `In/Out` clip ở Tầng 2 và chưa cấm `FX-07` lặp lời thoại trong quy chuẩn ngách | Cập nhật đầy đủ vào `03_STYLE_GUIDE.md` và biểu mẫu nghiên cứu/xuất bản ngách |
+| Ghép lớp PNG trong suốt (`ImageLayer`) đè lên video `footage-clip` | `canvas.paste` đè kín khung, phải nướng nền tĩnh vào `.png` | Hỗ trợ `RGBA` composite trong suốt đè lên clip `footage-clip` chạy bên dưới |
+| An toàn chồng chữ bản đồ `map-journey` & cấu hình nét đứt biên giới | Màu/độ dày biên giới cố định; linter chưa kiểm nhãn trong bản đồ đè HUD trên | Khai báo được tham số viền, và linter báo va chạm nhãn bản đồ với `source-tag`/`dateline` |
+| Chuẩn quy trình Tập 3+ `AMN-13` | Vẫn ước lượng `130 WPM`, thiếu bước khóa `In/Out` clip ở Tầng 2 và chưa cấm `info-card` lặp lời thoại trong quy chuẩn ngách | Cập nhật đầy đủ vào `03_STYLE_GUIDE.md` và biểu mẫu nghiên cứu/xuất bản ngách |
 | Sơ đồ động không nền trơn (`PRO-007` — chờ Owner duyệt) | 6 sơ đồ tĩnh Pillow zoom chậm | Pilot `S13` & `S33` của `VP-016_en` chạy overlay HTML5/SVG/GSAP trong suốt trên clip thật |
 
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-021D](completed/EPIC-021D_amn13-ep3-workflow-and-pack-hardening.md) | Chuẩn hóa quy chuẩn Tập 3+ cho `AMN-13`: khóa `In/Out` clip từ Tầng 2, tốc độ `~148–150 WPM`, cấm `FX-07` lặp thoại, nhạc kết tách riêng và mẫu Research Notes sạch mã nội bộ (`Execution` · Reasoning: `Low`) | None | 🟢 | ✅ Done (2026-11-24) |
+| [EPIC-021D](completed/EPIC-021D_amn13-ep3-workflow-and-pack-hardening.md) | Chuẩn hóa quy chuẩn Tập 3+ cho `AMN-13`: khóa `In/Out` clip từ Tầng 2, tốc độ `~148–150 WPM`, cấm `info-card` lặp thoại, nhạc kết tách riêng và mẫu Research Notes sạch mã nội bộ (`Execution` · Reasoning: `Low`) | None | 🟢 | ✅ Done (2026-11-24) |
 | [EPIC-021A](completed/EPIC-021A_design-vidkit-ep2-upgrades.md) | Thiết kế & khóa đặc tả 4 nâng cấp `vidkit` (`--audio-only`, `_one_music` xuyên cảnh, `ImageLayer` `RGBA`, `MapPlate` HUD clearance) kèm bản hợp đồng chi tiết cho B và C (`Design` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-11-24) |
 | [EPIC-021B](completed/EPIC-021B_vidkit-audio-only-remux-and-scene-music.md) | Cài đặt chế độ remix/remux audio nhanh (`--audio-only`) và cue nhạc nối cảnh / `until` theo cảnh trong `project` & `media` (`Execution` · Reasoning: `Medium`) | EPIC-021A | 🟡 | ✅ Done (2026-11-24) |
-| [EPIC-021C](completed/EPIC-021C_vidkit-alpha-overlay-and-map-hud-lint.md) | Cài đặt `ImageLayer` `RGBA` composite đè lên `FX-17`, tham số viền `MapPlate` và kiểm va chạm nhãn bản đồ với `FX-19`/`FX-20` (`Execution` · Reasoning: `Medium`) | EPIC-021A | 🟡 | ✅ Done (2026-11-24) |
+| [EPIC-021C](completed/EPIC-021C_vidkit-alpha-overlay-and-map-hud-lint.md) | Cài đặt `ImageLayer` `RGBA` composite đè lên `footage-clip`, tham số viền `MapPlate` và kiểm va chạm nhãn bản đồ với `source-tag`/`dateline` (`Execution` · Reasoning: `Medium`) | EPIC-021A | 🟡 | ✅ Done (2026-11-24) |
 | [EPIC-021E](completed/EPIC-021E_pro007-html-gsap-motion-pilot.md) | Triển khai thí điểm `PRO-007` (HTML5/SVG/GSAP + Playwright overlay trong suốt trên footage `S13` & `S33` của Tập 2) (`Execution` · Reasoning: `Medium`) | [PRO-007](../../proposal/PRO-007.md) ([D-155](../../../Docs/Decisions/D-155_pro007-html5-svg-gsap-playwright-motion-overlay.md)), EPIC-021C | 🔴 | ✅ Done (2026-11-24) |
 | [EPIC-021F](completed/EPIC-021F_independent-vidkit-and-ep2-pilot-review.md) | Rà soát độc lập `D-070` thiết kế, mã, 4 tầng kiểm định `vidkit` và hồi quy trên `VP-016_en` (`Review` · Reasoning: `High`) | EPIC-021B, EPIC-021C, EPIC-021D | 🟡 | ✅ Done (2026-11-24) |
 

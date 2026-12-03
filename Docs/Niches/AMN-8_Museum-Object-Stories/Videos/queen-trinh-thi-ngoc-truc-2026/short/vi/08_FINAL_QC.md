@@ -34,7 +34,7 @@
 | **Độ to tổng thể (Integrated Loudness)** | `-14 LUFS (±1.0 LUFS)` | `-14,4 LUFS` (`AU-1`: PASS; LRA `4,1 LU`) | 🟢 Đạt |
 | **Đỉnh âm lượng thực (True Peak)** | $\le -1.0\text{ dBTP}$ (tiêu chuẩn gói `-2.0 dBTP`) | `-1,6 dBTP` (`AU-2`: PASS) | 🟢 Đạt |
 | **Đồng bộ âm hình (A/V Sync) & Nhạc nền** | Lời vào $\le 0,5\text{ s}$; nhạc `BGM-20` theo mức `music_below_db: 6` (chỉ đạo Owner theo `VP-014_en`) | `AU-5`: `0,00 s` (PASS); `AU-4` silence `61,2–62,0 s` (REVIEW: khoảng nghỉ chuyển cảnh tự nhiên giữa `SC-5` và `SC-6`, `BGM-20` dẫn liên tục) | 🟢 Đạt |
-| **Khoảng lặng & Cue SFX** | Khoảng lặng 1 (`21,6–23,6s`), Khoảng lặng 2 (`129,0–131,3s`); `SFX-08` (`SC-1`, `SC-8`); đã tắt SFX ở `SC-9` `FX-21` | Khớp mốc `say` trong `scenes.json`; phụ đề tắt hoàn toàn trong 2 khoảng lặng và trước khi mở thẻ `FX-21` (`sheet_13.png`) | 🟢 Đạt |
+| **Khoảng lặng & Cue SFX** | Khoảng lặng 1 (`21,6–23,6s`), Khoảng lặng 2 (`129,0–131,3s`); `SFX-08` (`SC-1`, `SC-8`); đã tắt SFX ở `SC-9` `end-card` | Khớp mốc `say` trong `scenes.json`; phụ đề tắt hoàn toàn trong 2 khoảng lặng và trước khi mở thẻ `end-card` (`sheet_13.png`) | 🟢 Đạt |
 | **Độ trong trẻo qua tai & loa ngoài (`AU-7`, `AU-8`)** | Nghe rõ tên riêng lịch sử, cân bằng giọng đọc / nhạc `-6 dB` | Máy đo xác nhận thông số; **độ dễ nghe qua loa điện thoại & phát âm tên riêng chờ Owner nghe trực tiếp (`RULE-08-MOBILE-SCREEN`)** | 🟡 Chờ điện thoại Owner |
 
 ---
@@ -45,7 +45,7 @@
 - [ ] Video đã được chuyển sang điện thoại thật của người phụ trách để xem thử trong điều kiện thực tế.
 - [ ] Phụ đề đọc rõ ràng ở khoảng cách cầm tay thông thường (30–40 cm).
 - [ ] Âm lượng giọng đọc và nhạc nền `BGM-20` (`-6 dB` dưới giọng) nghe cân bằng qua loa ngoài của điện thoại.
-- [ ] Không có chi tiết đồ họa, nhãn nguồn hay minimap `FX-23` nào bị che khuất bởi giao diện ứng dụng TikTok / Shorts / Reels.
+- [ ] Không có chi tiết đồ họa, nhãn nguồn hay minimap `mini-map` nào bị che khuất bởi giao diện ứng dụng TikTok / Shorts / Reels.
 
 ---
 

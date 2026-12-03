@@ -70,6 +70,6 @@ Sources: The Cleveland Museum of Art — Dagger (Gwálaa), 1916.720 & 1916.719 (
 ## 6. CTA và màn hình kết
 
 - **Hành động / lý do:** Câu hỏi mở nội hàm rút từ Insight (`SC-9` / `S17`: *"What says more—what it was made to do, or the meaning people placed on it?"*), không dùng mệnh lệnh xin comment/like/subscribe (`CH-12`), không hứa hẹn đăng lên kênh thương hiệu châu Á (`VD-02`).
-- **Thẻ nguồn chọn lọc (`FX-21` tại `SC-9` `104.26 s – 107.07 s`):** Thẻ hồ sơ bảo tàng hai lớp ghi `Dagger (Gwálaa) · Tlingit · Southeast Alaska · Late 19th–Early 20th C.`, chất liệu, kích thước (`Blade 19.1 cm; Pommel 3.8 × 4.8 cm`), nguồn `Cleveland Museum of Art · 1916.720 (CC0)`, tách rõ lớp biên tập `Research & editorial: Independent experimental draft · Narration: AI voice`.
+- **Thẻ nguồn chọn lọc (`end-card` tại `SC-9` `104.26 s – 107.07 s`):** Thẻ hồ sơ bảo tàng hai lớp ghi `Dagger (Gwálaa) · Tlingit · Southeast Alaska · Late 19th–Early 20th C.`, chất liệu, kích thước (`Blade 19.1 cm; Pommel 3.8 × 4.8 cm`), nguồn `Cleveland Museum of Art · 1916.720 (CC0)`, tách rõ lớp biên tập `Research & editorial: Independent experimental draft · Narration: AI voice`.
 - **Âm thanh tại thẻ kết (`D-156`):** **Không chèn SFX** (`SFX-05` & `SFX-07` đã bỏ theo quy chuẩn toàn kênh AMN-8 mới), chỉ giữ nhạc nền `BGM-12` fade-out êm và `SFX-25` room tone.
 - **Khi đăng:** Đang khóa đăng công khai theo `VD-02`; chỉ chuyển sang quy trình đăng khi Owner dỡ bỏ rào chắn `VD-02` bằng văn bản/quyết định mới.

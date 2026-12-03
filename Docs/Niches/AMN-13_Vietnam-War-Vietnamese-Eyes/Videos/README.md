@@ -29,7 +29,7 @@ Cách kết và CTA dùng chung cho ba tập nằm ở [định hướng series 
 ## 1. Dự án video
 | ID | Video | Bản | Thư mục dự án | Trạng thái |
 | :--- | :--- | :--- | :--- | :--- |
-| VP-005 | `gulf-of-tonkin-1964` | tiếng Việt | [`gulf-of-tonkin-1964/produce/VP-005_vi/`](gulf-of-tonkin-1964/produce/VP-005_vi/README.md) | đã khai; `scenes.json` nháp cho SC-4 và SC-5 dùng FX-17; chờ giọng và phụ đề |
+| VP-005 | `gulf-of-tonkin-1964` | tiếng Việt | [`gulf-of-tonkin-1964/produce/VP-005_vi/`](gulf-of-tonkin-1964/produce/VP-005_vi/README.md) | đã khai; `scenes.json` nháp cho SC-4 và SC-5 dùng `footage-clip`; chờ giọng và phụ đề |
 | VP-011 | `gulf-of-tonkin-1964` | en | [`gulf-of-tonkin-1964/produce/VP-011_en/`](gulf-of-tonkin-1964/produce/VP-011_en/README.md) | just made by `video-new`, not built |
 | VP-012 | `gulf-of-tonkin-1964` | long en | [`gulf-of-tonkin-1964/produce/VP-012_en/`](gulf-of-tonkin-1964/produce/VP-012_en/README.md) | Bản dựng chuẩn 27 beat thuần tư liệu đã xuất `build/gulf-of-tonkin-1964.mp4` và 46 contact sheets |
 | VP-013 | `gulf-of-tonkin-1964` | long en (A/B AI visual) | [`gulf-of-tonkin-1964/produce/VP-013_en/`](gulf-of-tonkin-1964/produce/VP-013_en/README.md) | Bản dựng đối chiếu A/B tích hợp 14 tranh minh họa AI (`VA-81`..`VA-94`) và hiệu ứng động, đã xuất `build/gulf-of-tonkin-1964.mp4` |

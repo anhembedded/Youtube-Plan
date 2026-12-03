@@ -5,7 +5,7 @@ import argparse
 import math
 from dataclasses import replace
 
-from vidkit.core import CvCubicSampler, CvFrameBlender, FrameBlender, ImageSampler, PaddedLanczosSampler, PillowFrameBlender, VidkitError
+from vidkit.core import CvCubicSampler, CvFrameBlender, CvImageWarper, FrameBlender, ImageSampler, ImageWarper, PaddedLanczosSampler, PillowFrameBlender, PillowImageWarper, VidkitError
 from vidkit.media import GL_BACKENDS, EncodeProfile
 
 from ..models.render_profile import QUALITIES, MotionSettings, RenderProfile
@@ -74,6 +74,17 @@ def make_blender(accel: str = "auto") -> FrameBlender:
     if has_opencv():
         return CvFrameBlender()
     return PillowFrameBlender()
+
+
+def make_warper(accel: str = "auto", quality: str = "sample") -> ImageWarper:
+    """Returns the ImageWarper for a build: OpenCV at `final` quality (owner Q-054, D-205), else by `accel` like the sampler; Pillow when OpenCV is missing or asked for.
+
+    >>> isinstance(make_warper("pillow"), PillowImageWarper)
+    True
+    """
+    if accel == "pillow" and quality != "final":
+        return PillowImageWarper()
+    return CvImageWarper() if has_opencv() else PillowImageWarper()
 
 
 def add_draft_scale_argument(parser: argparse.ArgumentParser) -> None:

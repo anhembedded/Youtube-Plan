@@ -6,7 +6,7 @@
 | Kịch bản gốc | [S2_facts-and-script.md](../S2_facts-and-script.md) (bản tiếng Anh v0.3, owner đã duyệt) |
 | Quy chuẩn áp dụng | [Platform-Settings.md](../../../Channel/Platform-Settings.md) (`CH-5`), [Editorial-and-Trust.md](../../../Channel/Editorial-and-Trust.md) (`CH-9`, `CH-10`, `CH-12`) |
 | Nền tảng | **YouTube Shorts và Facebook Reels** (`D-046`, TikTok đã bỏ; YouTube là kênh thanh toán chính thức tại VN theo `Clarify C8`) |
-| Trạng thái đăng | Đã dựng xong bản `VP-007_vi` bằng `vidkit` (video-make exit 0), đã kiểm 5 tín hiệu minh bạch (`D-033`, `c2pa = 0`, thẻ kết `FX-21`), chờ owner xem thử trên điện thoại (`D-055`) |
+| Trạng thái đăng | Đã dựng xong bản `VP-007_vi` bằng `vidkit` (video-make exit 0), đã kiểm 5 tín hiệu minh bạch (`D-033`, `c2pa = 0`, thẻ kết `end-card`), chờ owner xem thử trên điện thoại (`D-055`) |
 | File tải lên | Bản dựng cục bộ `produce/VP-007_vi/build/vietnamese-double-sword-2026-vi.mp4` (không nằm trong Git, `D-056`) + phụ đề `vi/clips/subtitles_vi.srt` |
 
 ## At a glance — File cần lấy để tải lên & Truy vết Góc nhìn Người xem (`AX` & `SRC`)

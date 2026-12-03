@@ -18,7 +18,7 @@ def _kind_example(kind: str) -> str:
         ("rgb", "write [R, G, B] with integers 0..255"),
         ("box", "write [x0, y0, x1, y1] with 4 numbers"),
         ("point", "write [x, y] with 2 numbers"),
-        ("moment", 'write seconds, "end", or {"say": "..."}'),
+        ("moment", 'write seconds, "end", or {"say": "...", "end": true, "plus": 0.2} (end and plus are optional)'),
         ("span", "write [start, end] with 2 moments"),
         ("list", "write a JSON array [...]"),
         ("object", "write a JSON object {...}"),
@@ -43,7 +43,7 @@ def _is_moment(val: Any) -> bool:
     if not isinstance(val, dict):
         return False
     if "say" in val:
-        return isinstance(val["say"], str) and ("plus" not in val or _is_num(val["plus"]))
+        return isinstance(val["say"], str) and ("plus" not in val or _is_num(val["plus"])) and ("end" not in val or isinstance(val["end"], bool))
     if "scene" in val and "at" in val:
         return isinstance(val["scene"], str) and _is_moment(val["at"])
     return False

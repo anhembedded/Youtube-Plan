@@ -14,7 +14,7 @@
 
 ### Phương án Giọng đọc (Owner chọn trước khi tạo file âm thanh — `D-045`, `D-048`, `VD-12`):
 - [ ] Giọng đọc AI tiếng Việt (Model **Eleven v4** / **Eleven v3** hoặc giọng AI đã duyệt của Owner; thử trước mẫu `20 giây` chứa `Tlingit` và `gwálaa` theo `vi-rules` §7).
-- [ ] Giọng đọc người thật / Owner tự thu (theo quyết định `D-045`, `D-127`; nếu Owner tự thu thì sửa dòng ghi công trên thẻ kết `FX-21` và mô tả thành giọng người thật).
+- [ ] Giọng đọc người thật / Owner tự thu (theo quyết định `D-045`, `D-127`; nếu Owner tự thu thì sửa dòng ghi công trên thẻ kết `end-card` và mô tả thành giọng người thật).
 
 ### Thông số Kỹ thuật (`03_STYLE_GUIDE.md` §2.3 — `FORMAT VOICE & PACING PROFILES`):
 | Thông số | Giá trị cấu hình (`Profile A: Short 9:16`) | Tác dụng cảm xúc & Phong cách |
@@ -23,7 +23,7 @@
 | **Tốc độ đọc mục tiêu (Speed / WPM)** | ~`0.95 – 1.0` (`~155 âm tiết/phút`, nằm giữa khung Short `150–165 âm tiết/phút`; `314 từ` / `316 âm tiết`) | Nhịp sắc gọn giữ áp lực tò mò trên feed dọc, vẫn rõ từng thanh điệu và có độ lắng ở cú chốt `B08` |
 | **Trần câu & Tương phản nhịp (`S/M/L`)** | Trần câu thực tế `23 âm tiết` ($\le 25$); `6` câu `S`, `12` câu `M`, `4` câu `L` (`0` chuỗi $> 3$ câu `M`/`L` liên tiếp) | Nghe lần đầu hiểu ngay, không bị đều nhịp gây buồn ngủ |
 | **Ngân sách khoảng nghỉ (`Silence Budget`)** | **1 khoảng lặng chủ đích `1.5 s` tại đỉnh `B08`** (`S16`); nhịp lật mặt `B02` (`S04`) nối mượt `0.5–0.8 s` có `SFX-01` đỡ | Không tạo Dead Air ở nửa đầu làm người xem tưởng video bị đơ |
-| **Chuẩn âm lượng & Phối nhạc ([D-156](../../../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md))** | Giọng đọc chuẩn hóa 2 lượt `loudnorm` về **−14 LUFS** (`True Peak ≤ −1.0 dBTP`); nhạc nền `bed_default_db: 6.0` (`-6 dB` dưới giọng); thẻ kết `FX-21` không lời, **không SFX**, `c2pa = 0` | Nghe rõ cả giọng và nhạc nền trên loa điện thoại, thẻ kết tĩnh lặng thanh lịch |
+| **Chuẩn âm lượng & Phối nhạc ([D-156](../../../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md))** | Giọng đọc chuẩn hóa 2 lượt `loudnorm` về **−14 LUFS** (`True Peak ≤ −1.0 dBTP`); nhạc nền `bed_default_db: 6.0` (`-6 dB` dưới giọng); thẻ kết `end-card` không lời, **không SFX**, `c2pa = 0` | Nghe rõ cả giọng và nhạc nền trên loa điện thoại, thẻ kết tĩnh lặng thanh lịch |
 
 ---
 
@@ -88,7 +88,7 @@
 ### `B09` (`1:54 – 2:04`)
 > [calm, open] Với bạn, điều gì nói lên giá trị của một hiện vật: công dụng ban đầu, hay ý nghĩa con người gửi gắm?
 
-*(Beat `B10`: không lời thoại — thẻ hồ sơ bảo tàng `FX-21` hiển thị `3 giây` trong khung chuẩn `3–4 s` của `CH-9`, không gắn SFX theo [D-156](../../../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md).)*
+*(Beat `B10`: không lời thoại — thẻ hồ sơ bảo tàng `end-card` hiển thị `3 giây` trong khung chuẩn `3–4 s` của `CH-9`, không gắn SFX theo [D-156](../../../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md).)*
 
 ---
 
@@ -96,4 +96,4 @@
 - [ ] Owner đọc to toàn bộ [`05_SCRIPT.md`](05_SCRIPT.md) (`D-055`) để kiểm tra độ trôi tai và quyết định chọn giọng AI hay giọng người thật.
 - [ ] Nếu dùng giọng AI: chạy thử đoạn mẫu `20 giây` chứa `Tlingit`, `gwálaa`, `Alaska`, `Cleveland` để kiểm phát âm trước khi sinh cả bài (`vi-rules` §7).
 - [ ] Nghe lại bản thu hoàn chỉnh (`audio_dry_run.mp3`) không nhìn chữ để kiểm độ kịp hiểu và độ rõ qua loa ngoài.
-- [ ] Chuẩn hóa âm lượng `−14 LUFS`, True Peak $\le -1.0\text{ dBTP}$, giữ nhạc nền `bed_default_db: 6.0` (`−6 dB` dưới giọng) và tắt SFX tại thẻ kết `FX-21` ([D-156](../../../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md)).
+- [ ] Chuẩn hóa âm lượng `−14 LUFS`, True Peak $\le -1.0\text{ dBTP}$, giữ nhạc nền `bed_default_db: 6.0` (`−6 dB` dưới giọng) và tắt SFX tại thẻ kết `end-card` ([D-156](../../../../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md)).

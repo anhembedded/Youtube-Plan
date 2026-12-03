@@ -74,10 +74,10 @@ Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặ
 
 | Mã chuẩn V3 & Chất liệu | Ví dụ cụ thể | Quy tắc minh bạch nguồn gốc |
 | :--- | :--- | :--- |
-| **`T1-ARCHIVE`** | Ảnh chiến trường gốc, chân dung lịch sử, văn bản/hồ sơ/thư từ gốc của đúng sự kiện. | Hiển thị nhãn nguồn lưu trữ, mã hồ sơ và năm ngay trên khung hình (`FX-19`). |
+| **`T1-ARCHIVE`** | Ảnh chiến trường gốc, chân dung lịch sử, văn bản/hồ sơ/thư từ gốc của đúng sự kiện. | Hiển thị nhãn nguồn lưu trữ, mã hồ sơ và năm ngay trên khung hình (`source-tag`). |
 | **`T2-ILLUSTRATIVE`** | Ảnh/phim thật cùng thời kỳ nhưng khác địa điểm/sự kiện. | Bắt buộc ghi nhãn `"ILLUSTRATIVE PHOTO / FILM"` kèm địa danh/năm thực của tư liệu. |
 | **`T3-RESTORED`** | Ảnh/phim lưu trữ khử nhiễu, nâng độ phân giải hoặc tô màu. | Bắt buộc ghi `"Restored"` (EN) / `"Phục chế"` (VI); không sửa chi tiết sự thật. |
-| **`T4-EXPLANATORY`** | Bản đồ `FX-08`, trục thời gian (*timeline*), sơ đồ cơ chế/số liệu `FX-07`, hoặc trích dẫn nguyên văn SGK/văn kiện bằng typography. | Dựng dựa trên tọa độ và dữ kiện đã kiểm trong `02_SOURCE_DOSSIER.md`; trích dẫn nguyên văn có nguồn. |
+| **`T4-EXPLANATORY`** | Bản đồ `map-journey`, trục thời gian (*timeline*), sơ đồ cơ chế/số liệu `info-card`, hoặc trích dẫn nguyên văn SGK/văn kiện bằng typography. | Dựng dựa trên tọa độ và dữ kiện đã kiểm trong `02_SOURCE_DOSSIER.md`; trích dẫn nguyên văn có nguồn. |
 | **`T5-RECONSTRUCTION`** | Hoạt họa kỹ thuật 2D/3D (lộ trình, cấu trúc công sự) hoặc tranh 2D Comic của `Channel-vi/`. | Thể hiện rõ là tái hiện/minh họa kỹ thuật, không ngụy trang thành ảnh chụp gốc. |
 | **`T6-CONTEMPORARY`** | Cảnh quay/chụp hiện tại tại di tích lịch sử, bảo tàng. | Ghi rõ `"Contemporary footage"` (EN) / `"Hiện trường ngày nay"` (VI). |
 | **`T8-ILLUSTRATIVE-RECONSTRUCTION`** | Minh họa *Ligne-Claire* / `CED-01` cho lớp học, ký ức liên thế hệ, câu chuyện con người, trường đoạn ẩn dụ (`Channel-vi/` & tập `Track EN` thuộc `D-189`). | **Không dùng làm bằng chứng lịch sử**; gắn nhãn gọn cố định `"Minh họa tái hiện"` (VI) / `"Illustrative reconstruction"` (EN) suốt cảnh (`D-184`). |
@@ -91,7 +91,7 @@ Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặ
 
 ## 5. Công khai chứng cứ cho khán giả (CH-9)
 
-1. **Trong phim:** Hiện thẻ nguồn tại số liệu, quyết định, trích dẫn hoặc bất đồng làm thay đổi cách hiểu; ảnh/phim/văn kiện lưu trữ luôn có nhãn xuất xứ tại chỗ (`FX-19`).
+1. **Trong phim:** Hiện thẻ nguồn tại số liệu, quyết định, trích dẫn hoặc bất đồng làm thay đổi cách hiểu; ảnh/phim/văn kiện lưu trữ luôn có nhãn xuất xứ tại chỗ (`source-tag`).
 2. **Cuối phim dài:** Đặt `Selected Sources` (`3–4` tài liệu trụ cột, đủ thời gian đọc trên điện thoại) trước End Screen và dẫn đến Research Notes trong mô tả.
 3. **Research Notes mỗi tập:** Dùng [mẫu của kênh](../Channel/Episode-Research-Notes.template.md) viết bản công khai, **loại bỏ 100% mã nội bộ (`SRC-n`, `VA-n`, `F-n`, `Bnn`) và link giữ chỗ** trước khi xuất bản.
 4. **Cấp kênh:** Dẫn đến [Editorial Standards](../Channel/Editorial-Standards.md) và [Corrections & Updates](../Channel/Corrections-and-Updates.md).

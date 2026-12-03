@@ -71,8 +71,8 @@ CAMERA_KEYS: tuple[KeySpec, ...] = (
 
 CAMERA_KEY_KEYS: tuple[KeySpec, ...] = (
     KeySpec("t", "moment", "Thời điểm khóa trong cảnh (giây, `end`, hoặc `{\"say\": ...}`)."),
-    KeySpec("x", "number", "Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel).", converted=True),
-    KeySpec("y", "number", "Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel).", converted=True),
+    KeySpec("x", "number", "Tâm ngang trên ảnh (tỉ lệ 0 đến 1 hoặc pixel).", converted=True, unit="ratio of picture, or px if above 1"),
+    KeySpec("y", "number", "Tâm dọc trên ảnh (tỉ lệ 0 đến 1 hoặc pixel).", converted=True, unit="ratio of picture, or px if above 1"),
     KeySpec("w", "number", "Bề rộng khung cắt theo chiều rộng ảnh.", converted=True),
 )
 
@@ -120,10 +120,10 @@ COMMON_LAYER_KEYS: tuple[KeySpec, ...] = (
     KeySpec("keys", "list", "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`)."),
     KeySpec("id", "string", "Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần."),
     KeySpec("parent", "string", "Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha."),
-    KeySpec("parent_offset", "any", "Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha."),
+    KeySpec("parent_offset", "any", "Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha.", unit="px"),
     KeySpec("depth", "number", "Độ sâu của lớp so với điểm lấy nét; lớp càng xa `focus_depth` càng mờ (VK-138).", converted=True),
     KeySpec("focus_depth", "number", "Độ sâu đang nét (mặc định 0): lớp có `depth` bằng số này không bị mờ.", converted=True),
-    KeySpec("blur_max", "number", "Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12).", converted=True),
+    KeySpec("blur_max", "number", "Bán kính mờ tối đa (pixel) khi lệch tiêu cự từ 1 trở lên (mặc định 12).", converted=True, unit="px"),
     KeySpec("tilt_deg", "number", "Nghiêng phối cảnh quanh trục ngang, độ (-60 đến 60).", converted=True),
     KeySpec("track", "object", "Lớp đi theo vật bám bằng `video-track`: `{\"file\": \"track.json\", \"name\": \"car\", \"from\": 0}` (VK-135); `from` là giây của clip tại đầu cảnh; lớp giữ vị trí cuối khi mất dấu, `--info` ghi `track car LOST`.", converted=True),
     KeySpec("react", "object", "Lớp đập theo âm thanh `{\"to\": \"voice\" hoặc \"music\", \"amount\": 0.1, \"property\": \"scale\" hoặc \"opacity\"}` (VK-139); `music` cần file WAV.", converted=True),
@@ -142,7 +142,7 @@ FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("brightness", "number", "Độ sáng của mọi lớp bên dưới (1 = giữ nguyên).", converted=True),
         KeySpec("contrast", "number", "Độ tương phản (1 = giữ nguyên).", converted=True),
         KeySpec("saturation", "number", "Độ bão hòa màu (1 = giữ nguyên, 0 = trắng đen).", converted=True),
-        KeySpec("blur", "number", "Bán kính làm mờ, pixel.", converted=True),
+        KeySpec("blur", "number", "Bán kính làm mờ, pixel.", converted=True, unit="px"),
         KeySpec("tint", "any", "Màu phủ `[r, g, b]`."),
         KeySpec("tint_amount", "number", "Mức phủ màu từ 0 đến 1.", converted=True),
         KeySpec("strength", "number", "Mức áp chung từ 0 đến 1 (1 = đủ).", converted=True),

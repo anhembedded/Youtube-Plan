@@ -320,9 +320,9 @@ Thành phần	Phụ thuộc	Trạng thái nên quản lý
 Bản đồ tối S03	EPIC-018A	Required visual target
 Bản đồ mở rộng Luzon S04	Bản đồ mới	Required asset
 Bản đồ Bắc Mỹ S09	Bản đồ mới	Required asset
-Highlight chữ S02, S05, S07, S11	EPIC-018C	Enhancement; FX-05 fallback
-Typewriter S01	FX-07	Required effect
-Thẻ nguồn S08, S12, S13	FX-19	Required information
+Highlight chữ S02, S05, S07, S11	EPIC-018C	Enhancement; `loupe-inset` fallback
+Typewriter S01	`info-card`	Required effect
+Thẻ nguồn S08, S12, S13	`source-tag`	Required information
 
 Điểm quan trọng: EPIC-018A chưa hoàn thành không nên tự động chặn toàn bộ sản xuất, nếu một phương án thay thế vẫn đáp ứng chất lượng.
 

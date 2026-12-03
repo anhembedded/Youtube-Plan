@@ -43,7 +43,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-015A](completed/EPIC-015A_gemini-loads-core-rules.md) | Phiên Gemini nạp quy tắc gốc; máy kiểm bắt lỗi khi mất | `main` | 🔴 | ✅ Done | 2026-11-16 |
-| [EPIC-015B](completed/EPIC-015B_fix-contradictions-with-decisions.md) | `FX-09` theo D-121, ai làm bản đồ (D-128), SFX | `main` | 🔴 | ✅ Done | 2026-11-16 |
+| [EPIC-015B](completed/EPIC-015B_fix-contradictions-with-decisions.md) | `question-card` theo D-121, ai làm bản đồ (D-128), SFX | `main` | 🔴 | ✅ Done | 2026-11-16 |
 | [EPIC-015G](completed/EPIC-015G_process-rules-decision.md) | Quyết định luật quy trình (D-127, owner) | `main` | 🔴 | ✅ Done | 2026-11-16 |
 | [EPIC-015C](completed/EPIC-015C_small-defects.md) | Lỗi nhỏ | `main` | 🟡 | ✅ Done | 2026-11-16 |
 | [EPIC-015D](completed/EPIC-015D_split-produce-video.md) | Tách hướng dẫn làm video, trần dung lượng | `main` | 🟡 | ✅ Done | 2026-11-16 |
@@ -59,7 +59,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-11-16 | Scaffold | Rà soát các file hướng dẫn trợ lý, quy tắc tài liệu và Video-Workflow AMN-8: 6 mâu thuẫn, 6 quy tắc chép lặp, phiên Gemini không nạp quy tắc gốc. Lập epic với 8 task con. |
 | 2026-11-16 | EPIC-015A | `GEMINI.md` nạp `constitution.md` và `project-context.md` bằng cú pháp `@[...]`; thêm bước đọc `HANDOVER.md` và `Resume`; `check_docs.py` kiểm tra tự động và bắt đúng khi thiếu. |
-| 2026-11-16 | EPIC-015B | Sửa mâu thuẫn FX-09 theo D-121; viết quyết định D-128 cho phép trợ lý dựng bản đồ tuân thủ D-022 duyệt trên storyboard; chuẩn hóa nhà SFX toàn dự án ở Docs/Resources/Audio/SFX/. |
+| 2026-11-16 | EPIC-015B | Sửa mâu thuẫn `question-card` theo D-121; viết quyết định D-128 cho phép trợ lý dựng bản đồ tuân thủ D-022 duyệt trên storyboard; chuẩn hóa nhà SFX toàn dự án ở Docs/Resources/Audio/SFX/. |
 | 2026-11-16 | EPIC-015C | Đánh số lại các bước trong `use-vidkit`; sửa mô tả và cập nhật API vidkit cho `documentary-script-review`; gỡ TikTok khỏi bản tiếng Anh trong `produce-video` và `Video-Workflow.md` theo D-046. |
 | 2026-11-16 | EPIC-015G | Owner duyệt 5 phương án khuyến nghị; lập quyết định D-127; cập nhật ngôn ngữ nguồn, định dạng ngắn/dài, bảng rà soát độc lập, nhãn giọng thực tế và quy ước kịch bản trong các hướng dẫn. |
 | 2026-11-16 | EPIC-015D | Tách các hướng dẫn dựng cũ sang `references/legacy-render.md`; chuyển quy tắc AMN-8 về `Editorial-and-Trust.md`; rút gọn `produce-video/SKILL.md` từ 26.4 KB xuống 8.5 KB; bổ sung `check_skill_sizes()` trần 15 KB trong `check_docs.py`. |

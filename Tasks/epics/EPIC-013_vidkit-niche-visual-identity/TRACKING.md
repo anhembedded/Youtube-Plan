@@ -39,10 +39,10 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-013A](completed/EPIC-013A_theme-properties.md) | Thuộc tính diện mạo mới trong `Theme` và `pack.json` | `main` | 🟡 | 🟢 Done | None |
 | [EPIC-013B](completed/EPIC-013B_font-roles.md) | Vai trò chữ và họ chữ thứ hai | `main` | 🟡 | 🟢 Done | None |
-| [EPIC-013C](completed/EPIC-013C_label-card-painter.md) | Lớp vẽ thẻ nhãn phẳng cho FX-07, FX-09, FX-10 | `main` | 🔴 | 🟢 Done | None |
+| [EPIC-013C](completed/EPIC-013C_label-card-painter.md) | Lớp vẽ thẻ nhãn phẳng cho `info-card`, `question-card`, `two-layer-card` | `main` | 🔴 | 🟢 Done | None |
 | [EPIC-013D](completed/EPIC-013D_source-tag-dateline.md) | Thẻ nguồn và dòng định vị (hai hiệu ứng mới) | `main` | 🟡 | 🟢 Done | None |
-| [EPIC-013E](completed/EPIC-013E_ruler-timeline.md) | Thang thời gian kiểu thước (FX-15) | `main` | 🟡 | 🟢 Done | None |
-| [EPIC-013F](completed/EPIC-013F_museum-label-map.md) | Kiểu bản đồ nhãn bảo tàng (FX-08) | `main` | 🔴 | 🟢 Done | None |
+| [EPIC-013E](completed/EPIC-013E_ruler-timeline.md) | Thang thời gian kiểu thước (`timeline`) | `main` | 🟡 | 🟢 Done | None |
+| [EPIC-013F](completed/EPIC-013F_museum-label-map.md) | Kiểu bản đồ nhãn bảo tàng (`map-journey`) | `main` | 🔴 | 🟢 Done | None |
 | [EPIC-013G](incomplete/EPIC-013G_pack-values-and-trial.md) | AMN-8: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-8) | `main` | 🟡 | 🟡 In progress | None |
 | [EPIC-013H](incomplete/EPIC-013H_amn13-pack-values-and-trial.md) | AMN-13: ghi giá trị vào gói, dựng thử, owner duyệt (phiên ngách AMN-13) | `main` | 🟡 | 🟡 In progress | None |
 

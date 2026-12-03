@@ -24,6 +24,7 @@ from ..models.war_layer_specs import ArtilleryFlashLayerSpec, DocumentHighlightL
 from .scene_file_guard import localize
 from .intent_wiring import expand_intent_scenes
 from .scene_includes import resolve_includes, scene_pointer
+from .fx_names import canonical_fx
 from .scene_key_checker import check_keys, check_kinds
 
 __all__ = ["SceneFileReader", "parse_layer_spec"]
@@ -31,7 +32,7 @@ __all__ = ["SceneFileReader", "parse_layer_spec"]
 
 def parse_layer_spec(s: dict) -> BaseLayerSpec:
     """Parse a raw layer dict into its corresponding typed BaseLayerSpec subclass."""
-    fx = s.get("fx", "")
+    fx = canonical_fx(s.get("fx", ""))
     source = s.get("source")
     span = tuple(s["span"]) if "span" in s else None
     return SceneFileReader()._build_layer_spec(fx, s, source, span)
@@ -151,9 +152,9 @@ class SceneFileReader(SceneReader):
         return CameraSpec(name, picture, tuple(keys), ease, through)
 
     def _parse_layer(self, spec: dict, idx: int, scene: str, file: str, diags: list[Diagnostic]) -> BaseLayerSpec:
-        fx = spec.get("fx", "")
+        fx = canonical_fx(spec.get("fx", ""))
         if not fx:
-            diags.append(Diagnostic("error", file, scene, idx, "fx", "layer entry missing 'fx'", "add 'fx': 'FX-xx'"))
+            diags.append(Diagnostic("error", file, scene, idx, "fx", "layer entry missing 'fx'", "add 'fx': a name such as 'micro-push' or a code such as 'FX-01'"))
             return BaseLayerSpec("unknown")
         allowed = scene_keys.COMMON_LAYER_KEYS + scene_keys.fx_keys(fx)
         check_keys(spec, allowed, file, scene, idx, diags)
@@ -343,7 +344,7 @@ class SceneFileReader(SceneReader):
         return out
 
     def _parse_join(self, spec: dict | None, file: str, diags: list[Diagnostic]) -> JoinSpec | None:
-        return JoinSpec(spec["fx"], float(spec["seconds"])) if spec and "fx" in spec else None
+        return JoinSpec(canonical_fx(spec["fx"]), float(spec["seconds"])) if spec and "fx" in spec else None
 
     def _parse_loudness(self, spec: dict | None, file: str, diags: list[Diagnostic]) -> LoudnessSpec | None:
         if not spec or "lufs" not in spec:

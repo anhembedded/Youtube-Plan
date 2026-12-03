@@ -133,7 +133,7 @@ Các mốc dưới đây là mốc cấu trúc. Ghi chú hình phục vụ nhậ
 
 #### Beat `B10` (3:45 - 4:20) — The household list
 
-- **Hình và nguồn:** Contextual meal footage VA-24g (location unverified · NARA 652988, 1963, `00:06–00:11`); separate explanatory overlay FX-07 for the wall lists
+- **Hình và nguồn:** Contextual meal footage VA-24g (location unverified · NARA 652988, 1963, `00:06–00:11`); separate explanatory overlay `info-card` for the wall lists
 - **Narration:**
   > [precise, slightly firmer]
   > A new census could change where a family lived inside the fence. [I-09]

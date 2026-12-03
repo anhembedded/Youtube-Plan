@@ -13,7 +13,7 @@
 | **VO** | Bản thu EN 1.008 từ (73 câu) từ [05b_VOICE_PRODUCTION.md](en/05b_VOICE_PRODUCTION.md), không chỉnh lời trên file thu. Canh lại mốc shot theo waveform thật. |
 | **BGM** | **`BGM-22`** (`BGM-22_solemn-cinema-strings.mp3`, `240,04 s`, Mean `-18,0 dB`) đặt ở `SC-1` (`0:00`, `"until": 398.5`, `fade: [0.8, 2.5]`, `below_db: 3`) chạy mượt liên tục suốt mạch chuyện chính (không ngắt/đổi nhạc ở `6:29` `SC-20`). Tại `SC-21` (`S54` *Episode 3 · Next* $\rightarrow$ `S55` *Selected Sources*), **`BGM-11`** (`BGM-11_reflective-end.mp3`, `30,0 s`, `below_db: 3`, `fade: [1.5, 3.5]`, `until` cuối thẻ nguồn) vào làm nhạc kết đồng mức âm lượng. |
 | **Ambience** | `SFX-25` (`SFX-25_room-tone-quiet.mp3`) làm lớp nền mỏng −36 dBFS xuyên suốt 4 khoảng lặng và vùng thẻ hồ sơ. Điểm khẽ `SFX-44` (`SFX-44_stream-village.mp3`, −34 dBFS dưới lời) ở đoạn kênh rạch Kiến Hòa (`S40`), ghi rõ là âm thanh thiết kế trên phim câm `NARA 652988`. |
-| **Foley & Nhấn** | `SFX-12` (`SFX-12_hit-low.mp3`, −22 dB) khớp đúng điểm vào cụm tựa `FX-29` tại `S02`. `SFX-28` (`SFX-28_paper-rustle.mp3`, −26 dB) chấm nhẹ 1 lần ở cú chuyển sang ấn phẩm trang 13 (`S06`) và 1 lần lúc lật về hồ sơ 16/11/1963 (`S45`). Không đặt tiếng súng hay hiệu ứng đóng cổng sắt giả trên ảnh Long An. |
+| **Foley & Nhấn** | `SFX-12` (`SFX-12_hit-low.mp3`, −22 dB) khớp đúng điểm vào cụm tựa `editorial-title` tại `S02`. `SFX-28` (`SFX-28_paper-rustle.mp3`, −26 dB) chấm nhẹ 1 lần ở cú chuyển sang ấn phẩm trang 13 (`S06`) và 1 lần lúc lật về hồ sơ 16/11/1963 (`S45`). Không đặt tiếng súng hay hiệu ứng đóng cổng sắt giả trên ảnh Long An. |
 
 Mục tiêu bản xuất cuối: **−14 LUFS ±1**, **true peak ≤ −1 dBTP**. Phối theo tai và đo trên file xuất thật ở Tầng 8 (`VP-015_en`).
 
@@ -26,7 +26,7 @@ Mục tiêu bản xuất cuối: **−14 LUFS ±1**, **true peak ≤ −1 dBTP**
 | **`B09` (Khoảng lặng 2)** | 3:43.00 - 3:45.00 | 2,0 s | Rút hết nhạc nền trước cú cắt; giữ `SFX-25` −36 dBFS trên cận cảnh `VA-24d`. |
 | **`B12` (Giữ hình 5s)** | 4:59.00 - 5:04.00 | 5,0 s | Ngừng VO trong lúc kim giờ `18:00–06:00` (`S33`) chạy hết cung; giữ `SFX-25` −36 dBFS + nốt bass nền mờ từ `BGM-19`. |
 | **`B14` (Khoảng lặng 3)** | 5:45.00 - 5:46.50 | 1,5 s | Tắt VO và BGM; giữ `SFX-25` −36 dBFS trên cận bàn tay kiểm giấy `VA-25k`. |
-| **`B18` (Khoảng lặng 4)** | 7:38.50 - 7:40.50 | 2,0 s | Tắt VO và BGM; giữ `SFX-25` −36 dBFS trên vệt đồng `FX-24` trang 13 trước khi bước sang 1964. |
+| **`B18` (Khoảng lặng 4)** | 7:38.50 - 7:40.50 | 2,0 s | Tắt VO và BGM; giữ `SFX-25` −36 dBFS trên vệt đồng `document-highlight` trang 13 trước khi bước sang 1964. |
 | **`B19` (Giữ hình 6s)** | 8:09.50 - 8:15.50 | 6,0 s | Ngừng VO cho mũi tên hồi hương `1962 -> 1964` (`S52`) khép vòng; giữ `BGM-19` Take 2 nhẹ cuối đoạn rồi chuyển `BGM-11` ở `S53`. |
 
 ## 3. Cue theo 56 Shot
@@ -34,7 +34,7 @@ Mục tiêu bản xuất cuối: **−14 LUFS ±1**, **true peak ≤ −1 dBTP**
 | Shot | Beat | Mốc EN dự kiến | VO | BGM | Nền (`Ambience`) | Foley / Điểm nhấn |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
 | `S01` | B01 | 0:00.00 - 0:05.00 | Câu 1 B01 | — | `SFX-25` −36 dBFS | — |
-| `S02` | B01 | 0:05.00 - 0:13.00 | Câu 2 B01 | — | `SFX-25` −36 dBFS | `SFX-12` −22 dB vào đúng nhịp cụm tựa `FX-29` |
+| `S02` | B01 | 0:05.00 - 0:13.00 | Câu 2 B01 | — | `SFX-25` −36 dBFS | `SFX-12` −22 dB vào đúng nhịp cụm tựa `editorial-title` |
 | `S03` | B01 | 0:13.00 - 0:20.00 | Câu hỏi cuối B01 | — | `SFX-25` −36 dBFS | — |
 | `S04` | B02 | 0:20.00 - 0:28.00 | Câu 1–2 B02 | — | `SFX-25` −36 dBFS | — |
 | `S05` | B02 | 0:28.00 - 0:34.00 | Câu 3 B02 | — | `SFX-25` −36 dBFS | — |
@@ -93,5 +93,5 @@ Mục tiêu bản xuất cuối: **−14 LUFS ±1**, **true peak ≤ −1 dBTP**
 ## 4. Kiểm trước `QG-6`
 
 - [ ] Khớp 56 shot với waveform thật khi có bản thu EN chính thức ở Tầng 8.
-- [ ] Kiểm độ rõ lời qua loa điện thoại tại `S02` (`SFX-12` + `FX-29`) và `S40` (`SFX-44` −34 dBFS).
+- [ ] Kiểm độ rõ lời qua loa điện thoại tại `S02` (`SFX-12` + `editorial-title`) và `S40` (`SFX-44` −34 dBFS).
 - [ ] Kiểm 4 khoảng lặng (`S07, S25, S38, S49`) và 3 điểm giữ (`S13, S33, S52`) không có tiếng rít nền hoặc vết cắt nhạc đột ngột.

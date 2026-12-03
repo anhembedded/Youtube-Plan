@@ -33,7 +33,7 @@ from .json_delivery_record import JsonDeliveryRecord
 from .encoder_choice import add_encoder_argument, choose_codec, make_encoder
 from .output_mode import add_json_argument
 from .render_adapters import (
-    add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_blender, make_sampler, motion_settings,
+    add_acceleration_argument, add_draft_scale_argument, add_motion_arguments, add_quality_argument, encode_profile, make_blender, make_sampler, make_warper, motion_settings,
     render_profile, resolve_gl, scaled_project,
 )
 from .sequential_motion_preparer import SequentialMotionPreparer
@@ -121,7 +121,7 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
     """
     rep = reporter or ConsoleReporter()
     cache = _motion_cache(project, motion or MotionSettings(), quality, reporter=rep)
-    ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), rep, PillowTextRenderer(), PillowCanvasFactory())
+    ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), rep, PillowTextRenderer(), PillowCanvasFactory(), warper=make_warper(accel, quality))
     voices, _ = script_readers(pack)
     builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), subtitles or SrtReader(), voices,
                                   WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),

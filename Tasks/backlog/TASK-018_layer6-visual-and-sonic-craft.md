@@ -24,7 +24,7 @@ Layer 6 cần theo ý đồ phim đã duyệt qua Tầng 3–5. Các quy tắc c
 
 ### 1.4 Scope
 
-- **In-scope:** Layer 6, mẫu, hướng dẫn, bộ sinh trang HTML, trình sàng lọc, FX-08 và các điểm bàn giao phụ thuộc.
+- **In-scope:** Layer 6, mẫu, hướng dẫn, bộ sinh trang HTML, trình sàng lọc, `map-journey` và các điểm bàn giao phụ thuộc.
 - **Out-of-scope:** Chỉnh kịch bản, video đã duyệt, album preview sản xuất hay bản đã đăng.
 - **Invariants to preserve:** Mười trường, nhãn chức năng, T1–T7 và RED-04, mã tài sản, bốn lớp âm, mười tiêu chí QG-6, trang review và QG-6 → QG-7 → HG-2.
 
@@ -41,7 +41,7 @@ Layer 6 cần theo ý đồ phim đã duyệt qua Tầng 3–5. Các quy tắc c
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | So workflow và template | Cùng 10 hàng tiêu chí, schema và mã quy tắc | Tất cả hàng giống nội dung, giữ T1–T7 và mười trường. | Pass |
 | 2 | Ca thử HTML và tín hiệu craft | Mốc lời VI, khung không lời, phụ thuộc và thứ tự | Thử hai dạng FALLBACK, riêng nhãn fallback/placeholder, thiếu khung lỗi ở chế độ kiểm, ghép đúng ID khi có S03 và S30, hiển thị thứ tự theo thời gian. CR-11 chỉ cảnh báo để xem trong chặng. | Pass |
-| 3 | `init_video.py`, lint và dựng tấm FX-08 | Cùng hồ sơ sinh và mã lint. Tấm có mục đích qua lint, tấm trống vẫn bị bắt. | Sinh Long/Short với EN/VI. Dựng một hình FX-08 tĩnh đủ tiêu đề và hai nhãn, xem trực tiếp. Ca hồi quy VK-28, kiểm ranh giới 3 giây cùng 50 phép kiểm tập trung kiểm qua vòng hai. | Pass |
+| 3 | `init_video.py`, lint và dựng tấm `map-journey` | Cùng hồ sơ sinh và mã lint. Tấm có mục đích qua lint, tấm trống vẫn bị bắt. | Sinh Long/Short với EN/VI. Dựng một hình `map-journey` tĩnh đủ tiêu đề và hai nhãn, xem trực tiếp. Ca hồi quy VK-28, kiểm ranh giới 3 giây cùng 50 phép kiểm tập trung kiểm qua vòng hai. | Pass |
 | 4 | Sinh lại HTML ra thư mục tạm và đối chiếu file | Đọc bốn bộ hình đã có, ghi riêng dự án mới ở mức blueprint | 77 + 70 + 56 + 62 = 265 shot có tệp khung, 0 tệp nguồn đã khai bị thiếu trong bốn ca. Stock cũng cho 0 mã thiếu chưa khai. Đối chiếu khung chọn lọc và mẫu theo thời gian từ hai MP4. | Pass trong phạm vi bên dưới |
 
 - **Independent review:** Agent đọc ngữ cảnh riêng kiểm phần Vidkit. Vòng 1 thấy lỗi truy vết hồi quy, tên vị trí rỗng và thiếu ca khóa nhánh subtitle. Đã bổ sung. Vòng 2 đạt 50 test tập trung và 11 ca đối chiếu trực tiếp. Không còn lỗi cần sửa trong phạm vi map lint.

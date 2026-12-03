@@ -128,7 +128,7 @@ Rubric MO-7 yêu cầu "có điều mới mỗi 15 đến 20 giây" (mốc của
 | EX-1 | Thời gian đọc chữ trên hình | Mỗi thẻ chữ ở lại ≥ 1 giây cộng 0,3 giây mỗi từ (TX-8) | Nặng | ⚪ |
 | EX-2 | Cỡ chữ và tương phản | Đọc được trên điện thoại ở 30 đến 40 cm; tương phản ≥ 4,5:1 (CO-3) | Nặng | ⚪ |
 | EX-3 | Không chồng lấn, không che | Phụ đề, thẻ nguồn, thẻ đồ họa không chồng nhau; không che mặt người và chi tiết tài liệu then chốt (S27, S31) (IM-5) | Nặng | ⚪ |
-| EX-4 | Làm nổi bật đúng chỗ | Highlight và kính lúp (FX-05) rơi đúng chữ cần đọc, đúng lúc lời nhắc tới (S27, S31) | Nặng | ⚪ |
+| EX-4 | Làm nổi bật đúng chỗ | Highlight và kính lúp (`loupe-inset`) rơi đúng chữ cần đọc, đúng lúc lời nhắc tới (S27, S31) | Nặng | ⚪ |
 | EX-5 | Bản đồ nhất quán | Phía bắc ở trên; màu Việt Nam (vàng đất) và Hoa Kỳ (xanh thép) cố định; biên giới đất liền có đủ; địa danh nói trong lời đều có trên bản đồ, đúng chính tả (IM-8) | Chặn | ⚪ |
 | EX-6 | Số và đơn vị | Số, ngày, tên không bị tách thành mảnh gây hiểu sai giữa các cue phụ đề (TX-10); khớp `02_SOURCE_DOSSIER.md (§1 đến §6)` | Chặn | ⚪ |
 

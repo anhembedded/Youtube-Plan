@@ -33,7 +33,7 @@
   Col 2: B01 · "<cụm từ neo lời đã duyệt đúng ngôn ngữ>" hoặc B01 · VO=N/A (giữ mã Bnn)
   Col 3: 0:00 - 0:04 (~4s) (Target Duration & Window — bắt buộc mở đầu bằng m:ss - m:ss)
   Col 4: Framing & Composition (ECU/CU/MCU/MS/WS + vị trí điểm nhìn trong Safe Zone)
-  Col 5: Visual Content & On-Screen Text Layer (Mô tả hình ảnh + lớp chữ trên hình tách biệt phụ đề: FX-19/FX-20/Callout/TEXT: NONE)
+  Col 5: Visual Content & On-Screen Text Layer (Mô tả hình ảnh + lớp chữ trên hình tách biệt phụ đề: `source-tag`/`dateline`/Callout/TEXT: NONE)
   Col 6: Visual Purpose ([HOOK-CONTRAST] / [PROOF] / [ORIENTATION] / [SCALE] / [METAPHOR] / [BREATH] + lý do 1 dòng theo chức năng)
   Col 7: Camera & Graphic Motion (Push-in / Pan / Tilt / Static hold có chủ đích + mã FX-nn)
   Col 8: Asset Source & Integrity Tag ([Asset có sẵn: <file>] hoặc [Asset Spec mới: <spec> \| FALLBACK: <shot>] + [T1-ARCHIVE]..[T6-CONTEMPORARY])
@@ -43,9 +43,9 @@
 
 | Shot # | Khớp Beat & Cụm từ neo (`Beat & Anchor Cue`) | Thời lượng (`Window & ~s`) | Cỡ cảnh & Bố cục (`Framing`) | Nội dung Hình ảnh & Lớp Chữ trên hình (`Visual & On-Screen Text`) | Mục đích Thị giác (`Visual Purpose`) | Chuyển động Máy & Đồ họa (`Camera & FX Motion`) | Tư liệu Nguồn & Phân loại (`T1`–`T6`) | Ánh sáng, Bảng màu & Cue Âm thanh | Chuyển cảnh & Kiểm tra Safe Zone |
 | :---: | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`S01`** | B01 · *"[3–5 chữ đầu của câu mở]"* | 0:00 - 0:04 (~4s) | Extreme Close-Up (ECU) · Tâm nhìn giữa khung an toàn | [Mô tả chi tiết vật lý/nghịch lý mở màn] · `TEXT: NONE` (không đè nhãn hành chính ở 0–3s) | `[HOOK-CONTRAST]` Gây đứt gãy thị giác ngay giây đầu tiên khi tắt tiếng | Slow Push-in `1.00 -> 1.08` (`FX-01`) | `[Asset có sẵn: VA-01_hero.jpg]` `[T1-ARCHIVE]` | Tương phản cao, nền tối làm nổi chi tiết · `SFX-01` mở màn | Hard Cut · Safe Zone `9:16` / `16:9` sạch |
-| **`S02`** | B01 · *"[cụm từ neo thứ hai]"* | 0:04 - 0:09 (~5s) | Medium Close-Up (MCU) · 1/3 trên | [Mô tả hiện vật/tài liệu định danh] · `TEXT: [FX-19 Nguồn lưu trữ + FX-20 Địa điểm/Năm]` | `[PROOF]` Xác lập danh tính và xuất xứ vật chứng sau cú ngắt 0–3s | Slow Pan ngang mở rộng (`FX-02`) | `[Asset có sẵn: VA-02_context.jpg]` `[T1-ARCHIVE]` | Ánh sáng trung tính chuẩn bảng màu kênh · `BGM-01` vào nền | Cut theo nhịp lời · Chữ không chạm vùng phụ đề |
-| **`S03`** | B02 · VO=N/A | 0:09 - 0:16 (~7s) | Wide Shot (WS) · Bản đồ toàn khung | [Bản đồ định vị] · `TEXT: [Vùng, mốc và nguồn dễ đọc]` | `[ORIENTATION]` Cho người xem đủ thời gian đối chiếu hai vị trí | Giữ tĩnh có chủ đích (`FX-08`) | `[Asset Spec mới: Bản đồ định vị hai vùng \| FALLBACK: VA-03_archive_map.jpg]` `[T4-EXPLANATORY]` | Theo bảng màu ngách · giữ âm nền chủ ý | Dissolve 0.4s · Nhãn đọc rõ trên UI đích |
+| **`S01`** | B01 · *"[3–5 chữ đầu của câu mở]"* | 0:00 - 0:04 (~4s) | Extreme Close-Up (ECU) · Tâm nhìn giữa khung an toàn | [Mô tả chi tiết vật lý/nghịch lý mở màn] · `TEXT: NONE` (không đè nhãn hành chính ở 0–3s) | `[HOOK-CONTRAST]` Gây đứt gãy thị giác ngay giây đầu tiên khi tắt tiếng | Slow Push-in `1.00 -> 1.08` (`micro-push`) | `[Asset có sẵn: VA-01_hero.jpg]` `[T1-ARCHIVE]` | Tương phản cao, nền tối làm nổi chi tiết · `SFX-01` mở màn | Hard Cut · Safe Zone `9:16` / `16:9` sạch |
+| **`S02`** | B01 · *"[cụm từ neo thứ hai]"* | 0:04 - 0:09 (~5s) | Medium Close-Up (MCU) · 1/3 trên | [Mô tả hiện vật/tài liệu định danh] · `TEXT: [`source-tag` Nguồn lưu trữ + `dateline` Địa điểm/Năm]` | `[PROOF]` Xác lập danh tính và xuất xứ vật chứng sau cú ngắt 0–3s | Slow Pan ngang mở rộng (`pan-and-tilt-reveal`) | `[Asset có sẵn: VA-02_context.jpg]` `[T1-ARCHIVE]` | Ánh sáng trung tính chuẩn bảng màu kênh · `BGM-01` vào nền | Cut theo nhịp lời · Chữ không chạm vùng phụ đề |
+| **`S03`** | B02 · VO=N/A | 0:09 - 0:16 (~7s) | Wide Shot (WS) · Bản đồ toàn khung | [Bản đồ định vị] · `TEXT: [Vùng, mốc và nguồn dễ đọc]` | `[ORIENTATION]` Cho người xem đủ thời gian đối chiếu hai vị trí | Giữ tĩnh có chủ đích (`map-journey`) | `[Asset Spec mới: Bản đồ định vị hai vùng \| FALLBACK: VA-03_archive_map.jpg]` `[T4-EXPLANATORY]` | Theo bảng màu ngách · giữ âm nền chủ ý | Dissolve 0.4s · Nhãn đọc rõ trên UI đích |
 
 ---
 

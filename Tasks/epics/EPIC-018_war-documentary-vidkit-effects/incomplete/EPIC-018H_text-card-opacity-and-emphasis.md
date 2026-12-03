@@ -1,7 +1,7 @@
 # EPIC-018H — Thẻ chữ FX-07 có độ mờ và nhấn cụm chữ (khung S01, S02 của Short "Two Readings, One Report")
 
 **Status:** 🟡 In progress
-**Source:** Phiên điều phối của Owner, 2026-11-19: Storyboard Tầng 6 đã duyệt cần S01 (đoạn trích San Miguel ở độ tương phản thấp như kết cấu tài liệu, chỉ nhãn nguồn bình thường) và S02 (cụm `TWO COMRADES` đổi màu và tăng tương phản trước, rồi `WE SACRIFICED TWO COMRADES BUT ALL ARE BRAVE`, không glow). Owner duyệt đề xuất mở rộng FX-07 thay vì thêm FX mới (chat, 2026-11-19: *"Duyệt, mở rộng FX-07 và làm đi"*) và duyệt hình phác (*"Ổn rồi, làm đi"*).
+**Source:** Phiên điều phối của Owner, 2026-11-19: Storyboard Tầng 6 đã duyệt cần S01 (đoạn trích San Miguel ở độ tương phản thấp như kết cấu tài liệu, chỉ nhãn nguồn bình thường) và S02 (cụm `TWO COMRADES` đổi màu và tăng tương phản trước, rồi `WE SACRIFICED TWO COMRADES BUT ALL ARE BRAVE`, không glow). Owner duyệt đề xuất mở rộng `info-card` thay vì thêm FX mới (chat, 2026-11-19: *"Duyệt, mở rộng `info-card` và làm đi"*) và duyệt hình phác (*"Ổn rồi, làm đi"*).
 **Risk:** 🟢
 **Size:** S — mã trong `vidkit` (`InfoCard`, `CardLine`, hai painter, nhà máy thẻ), SPEC VK-80, SAD, `fx.md`, `USAGE.md`, Vocabulary, test bốn cấp
 **Epic:** [EPIC-018](../README.md)
@@ -28,7 +28,7 @@
 - [x] 4. Khung thử S01 (t=1.5 s) và S02 (t=5.0 s) của VP-011_en ra đúng mô tả; `check_docs.py` không thêm lỗi.
 
 ## 4. Decision
-Mở rộng FX-07 (cùng lớp cơ sở cho FX-09, FX-10) bằng khóa tùy chọn, không thêm FX mới: cùng một thẻ, không chép bố cục, ảnh cũ giữ nguyên.
+Mở rộng `info-card` (cùng lớp cơ sở cho `question-card`, `two-layer-card`) bằng khóa tùy chọn, không thêm FX mới: cùng một thẻ, không chép bố cục, ảnh cũ giữ nguyên.
 
 ## Resume
-Xong, chờ Owner duyệt (2026-11-19, chưa commit). Đã có: `opacity`, `emphasis` cho FX-07/09/10 (`cards.py`, `card_runs.py`, hai painter, `card_factory.py` tách khỏi `layer_factories.py` vì vượt 400 dòng), VK-80, tài liệu, test (đơn vị `test_card_runs`, mô-đun `test_card_emphasis`, tích hợp `test_card_emphasis_frames`); SC-1 của VP-011_en khai `opacity` 0.4 cho đoạn trích và `emphasis` theo giây (3.0 và 4.2; đổi sang `{"say": ...}` khi có giọng thật). Khung thử `short/en/preview/S01_preview.jpg` (1.5 s) và `S02_preview.jpg` (5.0 s) đã dựng lại. Chưa làm: review độc lập (code rules §7); ảnh vàng tầng hồi quy lệch máy từ trước.
+Xong, chờ Owner duyệt (2026-11-19, chưa commit). Đã có: `opacity`, `emphasis` cho `info-card`/09/10 (`cards.py`, `card_runs.py`, hai painter, `card_factory.py` tách khỏi `layer_factories.py` vì vượt 400 dòng), VK-80, tài liệu, test (đơn vị `test_card_runs`, mô-đun `test_card_emphasis`, tích hợp `test_card_emphasis_frames`); SC-1 của VP-011_en khai `opacity` 0.4 cho đoạn trích và `emphasis` theo giây (3.0 và 4.2; đổi sang `{"say": ...}` khi có giọng thật). Khung thử `short/en/preview/S01_preview.jpg` (1.5 s) và `S02_preview.jpg` (5.0 s) đã dựng lại. Chưa làm: review độc lập (code rules §7); ảnh vàng tầng hồi quy lệch máy từ trước.

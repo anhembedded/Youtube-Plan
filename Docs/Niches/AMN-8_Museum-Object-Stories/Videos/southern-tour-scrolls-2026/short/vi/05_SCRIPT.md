@@ -29,21 +29,21 @@ Dữ kiện truy về [Facts.md](../../Facts.md): F-01 (cuộn dài khoảng 13,
 ## 2. Script (audio and video)
 Mốc là **ước tính** (3,8 âm tiết/giây cộng giây lặng ghi ở mục hình), không phải số đo. Khung dọc 1080 × 1920: chữ từ 40 px, trong vùng an toàn của khung dọc, không đè vùng phụ đề; ảnh ngang của Met cắt dọc theo chi tiết (không kéo méo).
 
-Mỗi cảnh là một mục con `### SC-n` với bốn dòng: **Lời đọc**, **Hình và chữ trên màn hình**, **Dữ kiện**. Sửa lời ở dòng **Lời đọc** (bộ công cụ đọc lời từ dòng này, thẻ trong ngoặc vuông như `[FX-01]` bị bỏ khi đọc).
+Mỗi cảnh là một mục con `### SC-n` với bốn dòng: **Lời đọc**, **Hình và chữ trên màn hình**, **Dữ kiện**. Sửa lời ở dòng **Lời đọc** (bộ công cụ đọc lời từ dòng này, thẻ trong ngoặc vuông như `[`micro-push`]` bị bỏ khi đọc).
 
 ### SC-1 (S) · 0:00–0:10
 - **Lời đọc:** Ai đang đứng dưới chiếc lọng vàng này? Giữa một cuộn lụa dài gần mười bốn mét, người ấy chỉ là một chấm nhỏ. Vậy mà mọi thứ trong tranh đều xoay quanh người ấy.
-- **Hình và chữ trên màn hình:** [FX-01] `VA-03` cận cảnh lọng vàng rồi lùi ra; dòng nguồn `Real museum photograph · The Metropolitan Museum of Art · 1979.5a–d · Public Domain`
+- **Hình và chữ trên màn hình:** [`micro-push`] `VA-03` cận cảnh lọng vàng rồi lùi ra; dòng nguồn `Real museum photograph · The Metropolitan Museum of Art · 1979.5a–d · Public Domain`
 - **Dữ kiện:** F-42, F-52, F-01; chưa nguồn (a)
 
 ### SC-2 (S) · 0:10–0:18
 - **Lời đọc:** Theo tạp chí Humanities của Hoa Kỳ, đó là hoàng đế Khang Hy, trong chuyến tuần du phương Nam năm một nghìn sáu trăm tám mươi chín.
-- **Hình và chữ trên màn hình:** `VA-03` toàn cảnh tường thành; thẻ nguồn FX-19 `Humanities (NEH, 2009)`; dòng định vị FX-20 `TẾ NAM · 1689`
+- **Hình và chữ trên màn hình:** `VA-03` toàn cảnh tường thành; thẻ nguồn `source-tag` `Humanities (NEH, 2009)`; dòng định vị `dateline` `TẾ NAM · 1689`
 - **Dữ kiện:** F-42, F-16, F-10
 
 ### SC-3 (C) · 0:18–0:39
 - **Lời đọc:** Nhưng người dựng nên cảnh tượng ấy lại không phải người chứng kiến nó. Họa gia Vương Huy, người được nhà vua giao trọng trách chỉ đạo bộ tranh. Ông không đi theo đoàn xa giá; ông dựng lại cảnh từ nhật ký triều đình, bản đồ và lời kể của những người có mặt. Phía sau ông còn có cả một nhóm họa sĩ, phụ trách nhân vật, kiến trúc và phong cảnh.
-- **Hình và chữ trên màn hình:** `VA-01` lia dài từ trang đề chữ Hán (đầu cuộn) sang trái; chữ `NGƯỜI DỰNG NÊN CẢNH ẤY KHÔNG PHẢI NGƯỜI CHỨNG KIẾN`; thẻ FX-07 `WANG HUI (1632–1717)`; thẻ `A scholar writes` ở câu nhóm họa sĩ
+- **Hình và chữ trên màn hình:** `VA-01` lia dài từ trang đề chữ Hán (đầu cuộn) sang trái; chữ `NGƯỜI DỰNG NÊN CẢNH ẤY KHÔNG PHẢI NGƯỜI CHỨNG KIẾN`; thẻ `info-card` `WANG HUI (1632–1717)`; thẻ `A scholar writes` ở câu nhóm họa sĩ
 - **Dữ kiện:** F-13, F-14, F-43; chưa nguồn (b)
 
 ### SC-4 (C) · 0:39–0:45
@@ -53,7 +53,7 @@ Mỗi cảnh là một mục con `### SC-n` với bốn dòng: **Lời đọc**,
 
 ### SC-5 (C) · 0:45–0:58
 - **Lời đọc:** Trước khi lên lụa, những bản phác thảo đúng kích thước phải được trình hoàng đế chuẩn y. Chỉ sau cái gật đầu ấy, lụa quý và màu khoáng mới được cấp phát. Ở đây, màu sắc đến sau sự chuẩn thuận của nhà vua.
-- **Hình và chữ trên màn hình:** `VA-01` tiếp tục lia; thẻ FX-07 `BẢN NHÁP · CHUẨN Y · LỤA VÀ MÀU`; ở "sự chuẩn thuận" khung tối một nhịp
+- **Hình và chữ trên màn hình:** `VA-01` tiếp tục lia; thẻ `info-card` `BẢN NHÁP · CHUẨN Y · LỤA VÀ MÀU`; ở "sự chuẩn thuận" khung tối một nhịp
 - **Dữ kiện:** F-13, F-15; chưa nguồn (d)
 
 ### SC-6 (C) · 0:58–1:04
@@ -63,12 +63,12 @@ Mỗi cảnh là một mục con `### SC-n` với bốn dòng: **Lời đọc**,
 
 ### SC-7 (C) · 1:04–1:17
 - **Lời đọc:** Với các hoàng đế Trung Hoa, Thái Sơn không chỉ là một ngọn núi. Nơi đây gắn với nghi lễ tế trời, biểu thị tính chính thống của bậc quân vương. Khang Hy đã đến Thái Sơn, nhưng không thực hiện nghi lễ ấy.
-- **Hình và chữ trên màn hình:** `VA-02` (Thái Sơn); thẻ FX-07 `THÁI SƠN` (`A scholar writes`); không hình nghi lễ
+- **Hình và chữ trên màn hình:** `VA-02` (Thái Sơn); thẻ `info-card` `THÁI SƠN` (`A scholar writes`); không hình nghi lễ
 - **Dữ kiện:** F-16, F-17; chưa nguồn (f)
 
 ### SC-8 (C) · 1:17–1:34
 - **Lời đọc:** Theo nghiên cứu của Columbia, chuyến viếng thăm vẫn mang một thông điệp chính trị: vị hoàng đế người Mãn Châu muốn được nhìn nhận như một quân vương thuộc truyền thống chính trị Hán. Thái Sơn vì thế không chỉ khép lại hành trình. Nó còn là nơi Khang Hy gửi gắm tuyên ngôn về chính danh của mình.
-- **Hình và chữ trên màn hình:** `VA-02` giữ; thẻ FX-07 `CHÍNH DANH` (`A scholar writes`: nghiên cứu của dự án Met–Columbia)
+- **Hình và chữ trên màn hình:** `VA-02` giữ; thẻ `info-card` `CHÍNH DANH` (`A scholar writes`: nghiên cứu của dự án Met–Columbia)
 - **Dữ kiện:** F-12, F-17; chưa nguồn (g)
 
 ### SC-9 (C) · 1:34–1:48
@@ -78,17 +78,17 @@ Mỗi cảnh là một mục con `### SC-n` với bốn dòng: **Lời đọc**,
 
 ### SC-10 (C) · 1:48–2:04
 - **Lời đọc:** Hơn sáu mươi năm sau, cháu nội Khang Hy là hoàng đế Càn Long cũng noi gương ông, thực hiện những chuyến tuần du phương Nam và cho thực hiện bộ tranh mười hai cuộn. Ngày nay, Bảo tàng Metropolitan lưu giữ một cuộn tranh của Khang Hy và hai cuộn của Càn Long.
-- **Hình và chữ trên màn hình:** `VA-09` (người dưới lọng vàng của cuộn Càn Long, vần với SC-1); thẻ FX-07 `QIANLONG · CÀN LONG` và `1979.5a–d · 1984.16a–c · 1988.350a–d`
+- **Hình và chữ trên màn hình:** `VA-09` (người dưới lọng vàng của cuộn Càn Long, vần với SC-1); thẻ `info-card` `QIANLONG · CÀN LONG` và `1979.5a–d · 1984.16a–c · 1988.350a–d`
 - **Dữ kiện:** F-30, F-31, F-34, F-36; chưa nguồn (i)
 
 ### SC-11 (I) · 2:04–2:30
 - **Lời đọc:** Lụa nào cũng có mép. Những gì được đưa vào tranh cho thấy điều người ta muốn lưu giữ. Nhưng những gì nằm ngoài mép lụa đôi khi cũng quan trọng không kém. Bởi một bức tranh không chỉ kể lại những gì đã diễn ra. Nó còn cho thấy người tạo ra nó muốn hậu thế nhìn thấy điều gì. Nếu một ngày trong đời bạn được người khác dựng lại từ nhật ký và lời kể, bạn muốn họ giữ lại điều gì, và bỏ đi điều gì?
-- **Hình và chữ trên màn hình:** `VA-01` toàn cuộn lùi xa; một đường chỉ vàng kẻ theo mép lụa; câu hỏi hiện từng dòng (FX-09, `CH-12`)
+- **Hình và chữ trên màn hình:** `VA-01` toàn cuộn lùi xa; một đường chỉ vàng kẻ theo mép lụa; câu hỏi hiện từng dòng (`question-card`, `CH-12`)
 - **Dữ kiện:** chưa nguồn (j)
 
 ### SC-12 (A) · 2:30–2:38
 - **Lời đọc:** Objects of Asia. Mỗi cổ vật, một điều ít ai để ý. Theo dõi kênh để tiếp tục khám phá những câu chuyện ẩn sau các hiện vật.
-- **Hình và chữ trên màn hình:** [FX-21] thẻ kết hồ sơ (`CH-9`, D-062, D-066) trên `VA-04`; giữ 4 giây
+- **Hình và chữ trên màn hình:** [`end-card`] thẻ kết hồ sơ (`CH-9`, D-062, D-066) trên `VA-04`; giữ 4 giây
 - **Dữ kiện:** D-062, D-066; chưa nguồn (k)
 
 ## 3. Âm thanh và nhạc (nhạc nền và nhạc kết thúc bắt buộc, D-117)

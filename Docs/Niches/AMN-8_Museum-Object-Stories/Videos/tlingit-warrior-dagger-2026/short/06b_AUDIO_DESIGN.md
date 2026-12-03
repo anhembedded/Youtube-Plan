@@ -35,7 +35,7 @@
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
 | 0:00 – 1:29 | `PH-1`..`PH-4` (`S01`–`S13`) | **`BGM-02`** (`BGM-02_piano-cello-history-take1_75s.mp3`) | Piano nhẹ & solo cello trầm ấm kiểu tài liệu bảo tàng, không trống, nối vòng mượt | `-6 dB` | `-6 dB` dưới VO | Fade-in `0.8s`; chuyển chéo êm sang `BGM-12` sau `SC-7` |
 | 1:29 – 1:57 | `PH-4`–`PH-5` (`S14`–`S17`) | **`BGM-12`** (`BGM-12_unresolved-afterimage.mp3`) | Hợp âm treo trầm lắng, dư ba không khép tròn, giữ nguyên nhịp chiêm nghiệm của câu Insight và câu hỏi mở | `-6 dB` | `-6 dB` dưới VO | Crossfade `1.5s` từ `BGM-02` vào `SC-8`; hạ nhẹ cuối `SC-9` |
-| 1:57 – 2:00 | `PH-5` (`S18` Thẻ kết) | **`BGM-12`** *(cue kết nối mượt sang thẻ cuối, không SFX per `D-156`)* | Tiếp âm vang nhẹ của hợp âm treo dưới thẻ `FX-21` và fade-out êm `1.2s` ở cuối video | `-6 dB → 0` | — | Fade-out `1.2s` tại `tail = 3.0s`; **không chèn SFX kết (`D-156`)** |
+| 1:57 – 2:00 | `PH-5` (`S18` Thẻ kết) | **`BGM-12`** *(cue kết nối mượt sang thẻ cuối, không SFX per `D-156`)* | Tiếp âm vang nhẹ của hợp âm treo dưới thẻ `end-card` và fade-out êm `1.2s` ở cuối video | `-6 dB → 0` | — | Fade-out `1.2s` tại `tail = 3.0s`; **không chèn SFX kết (`D-156`)** |
 
 ### Lớp 3: Âm thanh Môi trường & Không gian (Ambience / Room Tone)
 <!-- REQUIRED: AMBIENCE_TABLE -->
@@ -47,14 +47,14 @@
 <!-- REQUIRED: SFX_TABLE -->
 | Thời điểm | Khớp Shot | Tên hiệu ứng âm thanh | Tệp nguồn (trong kho) | Mức chuẩn kho | Tác dụng tâm lý |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| 0:11.0 | `S03` | Chạm thẻ định danh & thước đo `FX-04` | **`SFX-04`** (`SFX-04_tick-card.mp3`) | `-22 dB` | Gõ nhẹ gọn khi thước tỷ lệ `19.1 CM` xuất hiện |
+| 0:11.0 | `S03` | Chạm thẻ định danh & thước đo `scale-bracket` | **`SFX-04`** (`SFX-04_tick-card.mp3`) | `-22 dB` | Gõ nhẹ gọn khi thước tỷ lệ `19.1 CM` xuất hiện |
 | 0:20.0 | `S04` | Chuyển lật mặt từ `VA-01` sang `VA-01b` | **`SFX-01`** (`SFX-01_whoosh-soft.mp3`) | `-19 dB` | Luồng không khí rất êm khi con dao lật sang mặt lưng |
-| 0:28.0 | `S06` | Hơi thở tiêu điểm trước khi làm dịu nền rọi quai da (`FX-03`) | **`SFX-48`** (`SFX-48_focus-breath.mp3`) | `-30 dB` | Đưa mắt tập trung vào quai dây da mà không gây giật mình (`CH-11`, thay `SFX-02`) |
+| 0:28.0 | `S06` | Hơi thở tiêu điểm trước khi làm dịu nền rọi quai da (`spotlight`) | **`SFX-48`** (`SFX-48_focus-breath.mp3`) | `-30 dB` | Đưa mắt tập trung vào quai dây da mà không gây giật mình (`CH-11`, thay `SFX-02`) |
 | 0:44.0 | `S08` | Chuyển khung sang hiện vật đối chứng `1916.719` | **`SFX-01`** (`SFX-01_whoosh-soft.mp3`) | `-19 dB` | Báo hiệu chuyển sang mẫu vật thứ hai trong bảo tàng |
-| 0:59.0 | `S10` | Mở tấm bản đồ địa lý `FX-08` Đông Nam Alaska | **`SFX-04`** (`SFX-04_tick-card.mp3`) | `-22 dB` | Tiếng lật thẻ gọn khi mở khung bản đồ |
-| 1:20.0 | `S13` | Xuất hiện trục thời gian `? → 1916` (`FX-15`) | **`SFX-04`** (`SFX-04_tick-card.mp3`) | `-22 dB` | Nhấn nhẹ ranh giới tư liệu trước năm 1916 |
-| 1:29.0 | `S14` | Hơi thở tiêu điểm rọi sáng mặt gấu ở cao trào (`FX-03`) | **`SFX-48`** (`SFX-48_focus-breath.mp3`) | `-30 dB` | Mở tia sáng Climax tĩnh tâm trên nền tối 68% |
-| 1:57.0 | `S18` | Thẻ hồ sơ bảo tàng hai lớp `FX-21` | *(Không gắn SFX per `D-156`)* | — | Thẻ kết đóng khung sạch sẽ chỉ với `BGM-12` fade-out và room tone `SFX-25` |
+| 0:59.0 | `S10` | Mở tấm bản đồ địa lý `map-journey` Đông Nam Alaska | **`SFX-04`** (`SFX-04_tick-card.mp3`) | `-22 dB` | Tiếng lật thẻ gọn khi mở khung bản đồ |
+| 1:20.0 | `S13` | Xuất hiện trục thời gian `? → 1916` (`timeline`) | **`SFX-04`** (`SFX-04_tick-card.mp3`) | `-22 dB` | Nhấn nhẹ ranh giới tư liệu trước năm 1916 |
+| 1:29.0 | `S14` | Hơi thở tiêu điểm rọi sáng mặt gấu ở cao trào (`spotlight`) | **`SFX-48`** (`SFX-48_focus-breath.mp3`) | `-30 dB` | Mở tia sáng Climax tĩnh tâm trên nền tối 68% |
+| 1:57.0 | `S18` | Thẻ hồ sơ bảo tàng hai lớp `end-card` | *(Không gắn SFX per `D-156`)* | — | Thẻ kết đóng khung sạch sẽ chỉ với `BGM-12` fade-out và room tone `SFX-25` |
 
 ---
 
@@ -71,15 +71,15 @@
 | **`S07`** | `0:34 – 0:44` | `B04` | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | — |
 | **`S08`** | `0:44 – 0:53` | `B05` (phần 1) | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | `SFX-01` (chuyển sang `1916.719`) |
 | **`S09`** | `0:53 – 0:59` | `B05` (phần 2) | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | — |
-| **`S10`** | `0:59 – 1:05` | `B05` (phần 3) | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | `SFX-04` (mở bản đồ `FX-08`) |
+| **`S10`** | `0:59 – 1:05` | `B05` (phần 3) | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | `SFX-04` (mở bản đồ `map-journey`) |
 | **`S11`** | `1:05 – 1:11` | `B06` (phần 1) | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | — |
 | **`S12`** | `1:11 – 1:18` | `B06` (phần 2) | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | — |
-| **`S13`** | `1:18 – 1:29` | `B07` | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | `SFX-04` (mở trục `? → 1916` `FX-15`) |
-| **`S14`** | `1:29 – 1:39` | `B08` (phần 1) | Crossfade sang `BGM-12` `-6 dB` | `SFX-25` `-36 dB` | `SFX-48` (rọi sáng Climax `FX-03`) |
+| **`S13`** | `1:18 – 1:29` | `B07` | `BGM-02` `-6 dB` | `SFX-25` `-36 dB` | `SFX-04` (mở trục `? → 1916` `timeline`) |
+| **`S14`** | `1:29 – 1:39` | `B08` (phần 1) | Crossfade sang `BGM-12` `-6 dB` | `SFX-25` `-36 dB` | `SFX-48` (rọi sáng Climax `spotlight`) |
 | **`S15`** | `1:39 – 1:45.5` | `B08` (phần 2) | `BGM-12` `-6 dB` | `SFX-25` `-36 dB` | — |
 | **`S16`** | `1:45.5 – 1:47` | — *(Khoảng lặng 2)* | `BGM-12` `-6 dB` | `SFX-25` `-36 dB` | — |
 | **`S17`** | `1:47 – 1:57` | `B09` | `BGM-12` `-6 dB` | `SFX-25` `-36 dB` | — |
-| **`S18`** | `1:57 – 2:00` | — *(Thẻ hồ sơ `FX-21`)* | `BGM-12` fade-out `1.2s` | `SFX-25` fade-out cùng cuối clip | *(Không SFX per `D-156`)* |
+| **`S18`** | `1:57 – 2:00` | — *(Thẻ hồ sơ `end-card`)* | `BGM-12` fade-out `1.2s` | `SFX-25` fade-out cùng cuối clip | *(Không SFX per `D-156`)* |
 
 ### 3b. Âm thanh Cần Tạo Mới
 - **Không có (`0` tệp cần tạo mới):** Toàn bộ `BGM-02`, `BGM-12`, `SFX-01`, `SFX-04`, `SFX-25`, `SFX-48` đều đã có sẵn trong kho dự án `Docs/Resources/Audio/` (`SFX-05` & `SFX-07` đã bỏ trên thẻ kết cuối theo `D-156`).

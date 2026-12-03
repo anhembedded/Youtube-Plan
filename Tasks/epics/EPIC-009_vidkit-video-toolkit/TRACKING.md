@@ -97,7 +97,7 @@ Ngày và số ngày là ví dụ (e.g.), không phải cam kết; không có de
 | 2026-11-12 | EPIC-009V | Xong: gói ngách `pack.json`, chính sách bản đồ, năm tình huống mẫu, hai ngôn ngữ một dòng thời gian, phụ đề tô từ, `USAGE.md`; một lượt rà soát độc lập (bốn chặn đã sửa). |
 | 2026-11-12 | EPIC-009U | Xong: manifest bản dựng (VK-31), `video-make` một lệnh dựng video 07 (6 phút 5 giây), đo mức tiếng động tự động; một lượt rà soát độc lập (không chặn). |
 | 2026-11-12 | EPIC-009S, EPIC-009T | Xong: `audio` (giọng, phụ đề từ giọng, nhạc nền) và `qa` đầy đủ (kiểm video, tờ ghép); một lượt rà soát độc lập (một chặn đã sửa); phụ đề video 07 làm lại giống hệt tệp đã duyệt. |
-| 2026-11-12 | EPIC-009R | Xong: video 07 dựng lại bằng vidkit (72,5 s, 124 ms mỗi khung, −14 LUFS), FX-15, bảy chỗ thiếu đã sửa, một lượt rà soát độc lập (ba chặn đã sửa). |
+| 2026-11-12 | EPIC-009R | Xong: video 07 dựng lại bằng vidkit (72,5 s, 124 ms mỗi khung, −14 LUFS), `timeline`, bảy chỗ thiếu đã sửa, một lượt rà soát độc lập (ba chặn đã sửa). |
 | 2026-11-12 | EPIC-009Q | Xong: năm quy tắc lint, sổ tài sản, `assets.md` và `qa.md`, một lượt rà soát độc lập (đã sửa, 38 đột biến). |
 | 2026-11-12 | EPIC-009P | Xong: 13 hiệu ứng, danh mục FX-nn, ảnh vàng, clip mẫu kèm tiếng động được owner duyệt, một lượt rà soát độc lập (đã sửa). |
 | 2026-11-12 | EPIC-009O | Xong: `scene`, `media`, `render` cài cùng thiết kế, một lượt rà soát độc lập cho M, N, O (4 mục cần sửa đã sửa, mọi đột biến sống sót đã bị bắt). |

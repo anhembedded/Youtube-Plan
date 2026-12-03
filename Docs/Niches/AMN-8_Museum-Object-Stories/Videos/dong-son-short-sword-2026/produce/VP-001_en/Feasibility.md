@@ -35,7 +35,7 @@ Giới hạn của số đo: một máy, một lần chạy, cảnh có ảnh 40
 | 1 | Tiêu đề SC-5 tràn khỏi khung | `TextLayer` không ngắt dòng hay thu nhỏ | **Đã sửa**: ngắt dòng và thu nhỏ trong vùng an toàn |
 | 2 | Thẻ câu hỏi SC-7 che phụ đề và che ảnh | thẻ chưa khai vùng chiếm nên lint không thấy | **Đã sửa**: thẻ khai `bounds`, kiểm chồng chữ tính cả thẻ; thẻ SC-7 rút gọn dòng |
 | 3 | SC-7: hai thanh kiếm nhỏ, không cùng tỉ lệ; không có thước | `SplitCompare` không có tỉ lệ chung | **Đã sửa**: `real_widths` (cm) đặt hai nửa cùng px/cm, `labels` vẽ thước đo (trên cho nửa trên, dưới cho nửa dưới, cùng hướng về đường chia, tránh phụ đề) |
-| 4 | SC-6 dùng thẻ chữ thay mốc thời gian | kit chưa có hiệu ứng mốc thời gian | **Đã sửa**: hiệu ứng mới FX-15 `Timeline` |
+| 4 | SC-6 dùng thẻ chữ thay mốc thời gian | kit chưa có hiệu ứng mốc thời gian | **Đã sửa**: hiệu ứng mới `timeline` `Timeline` |
 | 5 | Âm thanh chưa chuẩn hóa độ lớn | chưa có chuẩn hóa | **Đã sửa một phần**: `Loudness` (−14 LUFS, đỉnh thật −1,5 dBTP) trong `scenes.json`, đo bằng `ebur128` trong test; nhạc nền dưới giọng và mã `SFX-nn` (phần còn lại của VK-23) ở EPIC-009S |
 | 6 | Không xuất tệp SRT | chưa có bộ ghi | **Đã sửa một phần**: `SrtWriter` ghi tệp `.srt` cạnh video; việc tạo thời điểm từ giọng (VK-24) cần công cụ nhận dạng giọng, cần owner quyết định chọn công cụ nên chưa làm |
 | 7 | Chỉnh hộp camera phải dựng lại cả video | chưa có lệnh dựng một khung | **Đã sửa**: lệnh `video-frame --at <giây>` |

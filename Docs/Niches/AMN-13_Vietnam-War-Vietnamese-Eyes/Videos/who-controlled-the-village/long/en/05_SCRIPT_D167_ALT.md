@@ -51,8 +51,8 @@
 
 ### 2.2. Ghi chú phân cảnh đi kèm của Bản B (`long/06_VISUAL_STORYBOARD.md` tại `fe5a772b`)
 
-- **`S01`:** Nhãn `FX-19: ARCHIVAL PHOTO · Long An · official publication, Feb 1963, p. 37` (đồng bộ với `S15`).
-- **`S06` (`FX-09`):** *"Who controlled these villages after dark?"*
-- **`S23` (`FX-09`):** *"What did a completion count tell you about who controlled a village?"*
-- **`S59` (`FX-07`):** `WHO CONTROLLED THE VILLAGE? / Counted by day · Unguarded after dark`
+- **`S01`:** Nhãn ``source-tag`: ARCHIVAL PHOTO · Long An · official publication, Feb 1963, p. 37` (đồng bộ với `S15`).
+- **`S06` (`question-card`):** *"Who controlled these villages after dark?"*
+- **`S23` (`question-card`):** *"What did a completion count tell you about who controlled a village?"*
+- **`S59` (`info-card`):** `WHO CONTROLLED THE VILLAGE? / Counted by day · Unguarded after dark`
 - **Nguyên tắc motif ghi tại đầu bảng của `fe5a772b`:** Dùng cổng tư liệu để mở, chòi canh làm hình minh họa giới hạn bảo vệ, rồi trở lại cổng ở phần kết để tách khả năng đi qua khỏi sự ủng hộ chính trị.

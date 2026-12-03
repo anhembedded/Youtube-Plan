@@ -18,7 +18,7 @@
 ## 2. Goals — measurable
 | Metric | Today (measured 2026-11-29) | When the epic is done |
 | :--- | :-: | :-: |
-| Cảnh báo "unknown key" sai trên 21 dự án | 474 | 0 (còn đúng 23 cảnh báo thật FX-01 `focus`) |
+| Cảnh báo "unknown key" sai trên 21 dự án | 474 | 0 (còn đúng 23 cảnh báo thật `micro-push` `focus`) |
 | Nơi ghi khóa của một hiệu ứng | 3 trở lên, lệch nhau | 1 (danh mục), test hai chiều |
 | Giản đồ JSON cho `scenes.json` | Không | Có, sinh ra, được test |
 | Giá trị sai kiểu | Traceback `ValueError` | `VidkitError` có `fix` |
@@ -43,7 +43,7 @@
 | Giản đồ và tách tệp | E, F, G xong; manifest của 21 dự án không đổi trạng thái | Test của E, F, G; biên bản H |
 
 ## 5. Out of scope
-- Sửa `scenes.json` của các video (kể cả 23 FX-01 `focus`, chờ owner: Q-037).
+- Sửa `scenes.json` của các video (kể cả 23 `micro-push` `focus`, chờ owner: Q-037).
 - Tách các dự án thật bằng `video-scenes-split` (người làm video quyết khi nào).
 - Kiểm bằng thư viện `jsonschema` (không thêm gói).
 

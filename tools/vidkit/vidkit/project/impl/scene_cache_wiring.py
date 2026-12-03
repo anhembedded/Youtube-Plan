@@ -64,7 +64,8 @@ def scene_cache_salt(ctx: Ctx, quality: str, sampler: str, blender: str) -> str:
     from vidkit import __version__
     theme = ReflectiveFingerprinter().fingerprint((ctx.theme, [] if ctx.fonts is None else _font_files(ctx)))
     text = type(ctx.text).__name__ if ctx.text is not None else "-"
-    return "|".join((__version__, platform.python_version(), _library_versions(), _ffmpeg_version(), quality, f"{sampler}/{blender}/{text}", theme))
+    warper = type(ctx.warper).__name__ if ctx.warper is not None else "-"
+    return "|".join((__version__, platform.python_version(), _library_versions(), _ffmpeg_version(), quality, f"{sampler}/{blender}/{text}/{warper}", theme))
 
 
 def cached_renderer(inner: SceneRenderer, folder: Path, salt: str, max_gb: float, verify: bool, stopwatch) -> SceneRenderer:

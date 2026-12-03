@@ -18,14 +18,14 @@
 
 ### 1.2. Kiểu chữ, Vùng An toàn Khung hình & Typography (`CH-8`, `CH-15`, [D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md), [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md))
 - **Chữ trên màn hình là chữ trơn, nhỏ, không hộp (`CH-15`, [D-121](../../../Decisions/D-121_amn8-on-screen-text-plain-small-no-boxes.md)):**
-  - Mọi nhãn thời gian, địa danh, kích thước và chú thích trên hình (`FX-02`, `FX-03`, `FX-09`) phải dùng **chữ trơn, nhỏ, thanh lịch, tuyệt đối không đóng khung hộp viền dày** che khuất hiện vật.
-  - Chỉ duy nhất **thẻ kết thúc hồ sơ bảo tàng hai lớp ở `3–4 s` cuối (`FX-21`)** được phép dùng khung thẻ hồ sơ.
+  - Mọi nhãn thời gian, địa danh, kích thước và chú thích trên hình (`pan-and-tilt-reveal`, `spotlight`, `question-card`) phải dùng **chữ trơn, nhỏ, thanh lịch, tuyệt đối không đóng khung hộp viền dày** che khuất hiện vật.
+  - Chỉ duy nhất **thẻ kết thúc hồ sơ bảo tàng hai lớp ở `3–4 s` cuối (`end-card`)** được phép dùng khung thẻ hồ sơ.
   - **Font chữ chuẩn:** `Be Vietnam Pro` (hỗ trợ đầy đủ dấu tiếng Việt và bảng chữ Latinh thanh lịch, [D-018](../../../Decisions/D-018_pilot01-script-font-and-q009.md)); có thể kết hợp `Cinzel` / `Playfair Display` cho tiêu đề trưng bày tiếng Anh.
 - **Vùng an toàn (`Safe Zone`) & Tọa độ Khung dọc `9:16` (`1080×1920`, `WORKFLOW-06 V3`):**
   - **Safe Box `9:16`:** Mọi chữ trên hình và chi tiết hiện vật quan trọng phải nằm ngoài vùng giao diện của Shorts/Reels: cách lề trên **`top >= 12%`** (`>= 230 px`), cách lề dưới **`bottom >= 28%`** (tránh cụm tên kênh, mô tả và thanh tiến trình), cách lề phải **`right >= 15%`** (tránh cột nút Like/Comment/Share).
   - **Tâm điểm thị giác (`Focal Point`):** Đặt chi tiết chính của hiện vật quanh cao độ **`y = 860`** ([D-029](../../../Decisions/D-029_subtitles-lower-focal-point-higher.md)).
   - **Phụ đề (`Subtitles`):** Cỡ chữ `48 px`, căn giữa tại **`y = 1460`**, tối đa `3–5` từ mỗi nhịp hiển thị; tuyệt đối không đè lên khuôn mặt nhân vật, chữ khắc hoặc chi tiết trung tâm của cổ vật.
-- **Bản đồ lịch sử & Sơ đồ (`FX-08`, `[RULE-06-MAP-SELF-EXPLANATORY]`):**
+- **Bản đồ lịch sử & Sơ đồ (`map-journey`, `[RULE-06-MAP-SELF-EXPLANATORY]`):**
   - Mọi cảnh bản đồ hoặc sơ đồ đường giao thương phải **tự hiểu khi tắt tiếng** (có tiêu đề/chú giải ngắn trực quan, ghim vị trí rõ ràng) và **bắt buộc có chuyển động** (đường vẽ hành trình, điểm sáng nhịp thở hoặc camera push-in mượt), không dùng ảnh bản đồ tĩnh chết.
 
 ### 1.3. Quy chuẩn Nhịp Cắt, Chuyển động Máy & Chống chết hình (`CH-15`, `AX-12`, `WORKFLOW-06 V3`)
@@ -56,8 +56,8 @@
   - `SFX-02_chime`: Điểm nhấn tinh tế khi mở khóa chi tiết đặc biệt hoặc xuất hiện nhãn dữ kiện trong thân bài.
   - `SFX-07_linger`: Ngân vang sâu lắng khi mở khóa câu hỏi triết học hoặc đỉnh Twist trong thân bài.
   - `SFX-08_bowl`: Tiếng chuông đồng thiền ngân sâu cho các hiện vật tâm linh/Phật giáo.
-- **Luật Cấm SFX ở Thẻ kết Hồ sơ Bảo tàng (`FX-21`, [D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md)):**
-  - **Tuyệt đối không gắn `SFX-05`, `SFX-07` hay bất kỳ hiệu ứng tiếng động nào vào cảnh thẻ kết `FX-21` ở `3–4 s` cuối video.** Cảnh thẻ kết chỉ giữ nhạc nền hạ êm và tiếng nền phòng (`SFX-25` room tone).
+- **Luật Cấm SFX ở Thẻ kết Hồ sơ Bảo tàng (`end-card`, [D-156](../../../Decisions/D-156_amn8-silent-end-card-and-amn13-music-level.md)):**
+  - **Tuyệt đối không gắn `SFX-05`, `SFX-07` hay bất kỳ hiệu ứng tiếng động nào vào cảnh thẻ kết `end-card` ở `3–4 s` cuối video.** Cảnh thẻ kết chỉ giữ nhạc nền hạ êm và tiếng nền phòng (`SFX-25` room tone).
 
 ### 2.3. Giọng đọc, Tốc độ Phát ngôn & Khoảng nghỉ theo Định dạng (`CH-8`, [D-025](../../../Decisions/D-025_amn8-pilot-voice-nichalia-schwartz.md), [D-114](../../../Decisions/D-114_amn8-video-durations-shorts-2min-long-8-to-15min.md), `WORKFLOW-05 V3`)
 - **Giọng mẫu chuẩn:** `Nichalia Schwartz` (ElevenLabs `eleven_v3` / v4, giọng kể chuyện ấm áp, điềm đạm, tự tin).

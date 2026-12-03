@@ -60,7 +60,7 @@
 ### Phân đoạn 2 (`SEQ-02`): Người đàn ông muốn dạy một quốc gia cách tự do (`0:30 – 3:10`)
 
 #### Beat `B03` (0:30 - 1:10 · 40s · `available=40s`) — Bài toán 87% nông thôn tại Dinh Gia Long
-- **Tín hiệu hình ảnh (Visual Cue):** Bản đồ miền Nam Việt Nam `FX-08` (`VA-09`, `T4`, đầy đủ biên giới & quần đảo) mở sang thẻ tài liệu `FRUS II/323` (`VA-06`, `T4`, mốc `1/12/1962`).
+- **Tín hiệu hình ảnh (Visual Cue):** Bản đồ miền Nam Việt Nam `map-journey` (`VA-09`, `T4`, đầy đủ biên giới & quần đảo) mở sang thẻ tài liệu `FRUS II/323` (`VA-06`, `T4`, mốc `1/12/1962`).
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc dây trầm tối giản vào êm dưới giọng (`18 dB` dưới giọng đọc); tiếng máy đánh chữ nhẹ khi hiện dòng ghi chép hội đàm.
 - **Lời dẫn (Narration):**
   > Ngày 1 tháng 12 năm 1962, tại Dinh Gia Long, Ngô Đình Nhu tiếp một đoàn thượng nghị sĩ Mỹ.
@@ -94,7 +94,7 @@ Nhưng tại sao một cố vấn chính trị, giữa một cuộc chiến tran
 ### Phân đoạn 3 (`SEQ-03`): Một lời đề nghị không hẳn vô lý (`3:10 – 5:30`)
 
 #### Beat `B07` (3:10 - 3:46 · 36s · `available=36s`) — Nơi hàng rào thực sự chặn được mối đe dọa
-- **Tín hiệu hình ảnh (Visual Cue):** Bản đồ `FX-08` (`VA-09`, `T4`) sáng vùng Vĩnh Long và Kiến Hòa, nối sang minh họa `CED-01` (`VA-08`, `T8`) cảnh đường làng sáng sủa có gia đình sum họp dịp Tết đầu `1962`.
+- **Tín hiệu hình ảnh (Visual Cue):** Bản đồ `map-journey` (`VA-09`, `T4`) sáng vùng Vĩnh Long và Kiến Hòa, nối sang minh họa `CED-01` (`VA-08`, `T8`) cảnh đường làng sáng sủa có gia đình sum họp dịp Tết đầu `1962`.
 - **Tín hiệu âm thanh (Audio Cue):** Âm sắc nhạc ấm lại nhẹ, tạo cảm giác công tâm khi lắng nghe mặt tích cực có thật.
 - **Lời dẫn (Narration):**
   > Để công bằng, ta hãy nhìn vùng nông thôn thời chiến [I-08]. Đầu năm 1962, thư Theodore Heavner và khảo sát Mỹ ghi nhận đổi khác ở Vĩnh Long và Kiến Hòa [I-08]. Nơi từng bất an ban đêm bỗng yên ổn hơn, người thân từ Sài Gòn về ăn Tết sau nhiều năm [I-08]. Nhóm khảo sát Mỹ nhận xét nơi nào chặn được đe dọa trực tiếp thì dân thấy rõ lợi ích [I-08].

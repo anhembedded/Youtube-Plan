@@ -67,14 +67,14 @@
   - *Trước khi xem:* Nhìn `1916.720` như một con dao cổ đẹp mắt hoặc một món vũ khí chiến binh bản địa đơn thuần.
   - *Sau khi xem:* Biết tách bạch hai nửa trên hiện vật (công năng thép vs. hình tượng gắn với bản sắc gia tộc Tlingit), hiểu ranh giới trung thực giữa điều bảo tàng biết và điều lịch sử còn bỏ ngỏ, và mang theo thói quen đọc phần "ý nghĩa cộng đồng đặt lên vật" ở những cổ vật khác (`AX-7`).
 - **Hành động mong muốn sau câu chuyện (Intended Post-Story Action — `QG3-CRIT-7`):**
-  - *Hình thức & Vị trí:* Nén gọn vào Pha 5 (`~108–120s`, tổng ~10–12 giây gồm câu hỏi mở `AX-9` và 3–4 giây thẻ hồ sơ bảo tàng 2 lớp `FX-21` chạy song song khi câu cuối hạ giọng để tránh tụt giữ chân ở cuối Shorts).
+  - *Hình thức & Vị trí:* Nén gọn vào Pha 5 (`~108–120s`, tổng ~10–12 giây gồm câu hỏi mở `AX-9` và 3–4 giây thẻ hồ sơ bảo tàng 2 lớp `end-card` chạy song song khi câu cuối hạ giọng để tránh tụt giữ chân ở cuối Shorts).
   - *Chủ ý tiết chế CTA đăng ký:* Vì đây là **bản thử nghiệm nội bộ ngoài kênh châu Á (`VD-02`, `VD-04`)**, **không** đặt lời kêu gọi đăng ký/theo dõi chuỗi video châu Á ở đây (tránh hứa hẹn sai phạm vi nếu chưa mở kênh riêng; chỉ kích hoạt bình luận ghim liệt kê nguồn `SRC-472`..`SRC-475` nếu về sau Owner chọn xuất bản ở kênh mới).
 - **Cung bậc cảm xúc 5 pha (120 giây):**
   1. **Pha 1 — Nghịch lý thị giác & Ngắt nhịp tĩnh (`0–15s`, ~12,5% — `[RULE-03-OPENING-HOOK]`):** Mở trực tiếp ở giây `0–3s` bằng cận cảnh macro vào nghịch lý vật liệu hoặc tạo hình ngay trên `1916.720` (vỏ bào ngư mỏng manh và khối ngà chạm đầu gấu đối lập với lưỡi thép `19,1 cm`), đi bằng cú nghiêng máy dọc thẳng (*vertical tilt*) hoặc cắt sạch sang toàn cảnh (`AX-12`, tránh zoom lùi kéo dài gây chóng mặt); trì hoãn việc định danh hiện vật (*gwálaa* của người Tlingit ở Đông Nam Alaska, bảo tàng Cleveland) sang giây `6–10s` thay vì mở bài kiểu nhãn bảo tàng, rồi chốt bằng câu hỏi hai nửa đối lập ngay trước nhịp thở ngắn `0,7–1,0s` ghép liền với cú lật mặt sau `VA-01b` (`F-01`, `F-02`).
   2. **Pha 2 — Đọc manh mối vật chất (`15–40s`, ~20,8%):** Tránh lặp lại kiểu "kiểm kê" những gì đã lộ ở Pha 1; đóng khung mỗi chi tiết trên hai mặt dao (`VA-01` & `VA-01b`) như **một manh mối thị giác trả lời một câu hỏi nhỏ**: gờ sống giữa trên lưỡi thép và dây quấn chắc tay cho thấy kết cấu của một con dao thực thụ; quai dây da gợi cách đeo kiểu bao da treo trước ngực trong truyền thống Tlingit (`F-05`, `I-01` — giữ ranh giới `U-01`, không khẳng định riêng chiếc `1916.720` đã từng được ai đeo); và hình chạm đầu gấu trùm lên hình người nằm ngửa đặt câu hỏi về câu chuyện ẩn trên tay cầm (`F-02`, `H-01`).
   3. **Pha 3 — Mở khóa lớp văn hóa (`40–75s`, ~29,2%):** Chuyển sang đối chứng với chiếc `1916.719` (`VA-02`, `VA-02b`: mặt người và hình cá khảm vỏ bào ngư, `F-03`), nối vào bối cảnh duyên hải Đông Nam Alaska (`VA-03`) để giải thích bằng ngôn ngữ đơn giản: hình chạm gắn với biểu tượng dòng tộc (*crest*) chứ không chỉ để trang trí, và nêu dè dặt nhận định của bảo tàng về sự thay đổi vai trò dao găm khi súng xuất hiện (`I-01`, `I-02`, `H-01`).
   4. **Pha 4 — Giới hạn bằng chứng & Bùng nổ nhận thức (`75–108s`, ~27,5%):** Thừa nhận khoảng trống lịch sử (`U-01`: không rõ tên chủ nhân, chưa chắc riêng `1916.720` từng trải qua chuyển đổi đó) thật **gọn trong khoảng 6–8 giây** như một nét trung thực sắc lạnh, rồi **lật ngay sang cảm xúc và nhận thức**: những cái tên đã thất lạc, nhưng biểu tượng gia tộc vẫn còn ở lại — công năng ban đầu không định nghĩa trọn vẹn một hiện vật (`D2`).
-  5. **Pha 5 — Lắng đọng dứt khoát & Thẻ hồ sơ (`108–120s`, ~10% — nén còn 8–12s):** Trở lại toàn cảnh `1916.720` dưới ánh nhìn mới, đặt câu hỏi mở gọn (`AX-9`) và hiện thẻ hồ sơ bảo tàng `1916.720` (`FX-21`, `CH-9`) song hành ngay khi câu cuối hạ giọng để giữ chỉ số xem hết (*APV*).
+  5. **Pha 5 — Lắng đọng dứt khoát & Thẻ hồ sơ (`108–120s`, ~10% — nén còn 8–12s):** Trở lại toàn cảnh `1916.720` dưới ánh nhìn mới, đặt câu hỏi mở gọn (`AX-9`) và hiện thẻ hồ sơ bảo tàng `1916.720` (`end-card`, `CH-9`) song hành ngay khi câu cuối hạ giọng để giữ chỉ số xem hết (*APV*).
 
 ---
 
@@ -116,7 +116,7 @@
 - **Hệ tiếng động (SFX Families — không gọi tên tệp cụ thể ở Tầng 3):**
   - Âm chuyển không gian mềm khi đổi góc từ toàn cảnh sang cận cảnh hoặc lật mặt sau.
   - Âm sắc kim loại mảnh, tiết chế khi camera soi dọc lưỡi thép `19,1 cm` (tuyệt đối không dùng tiếng chém giết hay trống trận giật gân).
-  - Âm chuông/nhấn nhẹ trung tính khi hiện thẻ hồ sơ bảo tàng cuối video (`FX-21`).
+  - Âm chuông/nhấn nhẹ trung tính khi hiện thẻ hồ sơ bảo tàng cuối video (`end-card`).
 - **Bản đồ khoảng lặng (`[QG3-CRIT-4]`):**
   - *Khoảng lặng 1 (~cuối Pha 1, khoảng giây 14–15):* Rút thành nhịp thở ngắn **`0,7–1,0 giây`** (giữ âm nền phòng trưng bày khoảng **−36 dB**) ghép liền với cú lật sang mặt sau `VA-01b` hoặc tiếng kim loại mảnh để không bị khựng retention trên Shorts.
   - *Khoảng lặng 2 (~Pha 4, khoảng giây 100–102):* Giữ khoảng lặng sâu **`1,5 giây`** (nền **−36 dB**) ngay sau khi thừa nhận khoảng trống lịch sử `U-01` và lật sang nhận thức cốt lõi (*tên người mất đi, biểu tượng còn lại*) trước khi vào Pha 5 nén gọn.
@@ -145,7 +145,7 @@
 - [x] `[QG3-CRIT-3]` Cân bằng hai trục (Công năng vật chất & Ý nghĩa cộng đồng) với hồ sơ con người tập thể (`[HUM-SCHEMA]`), không hư cấu tên nhân vật.
 - [x] `[QG3-CRIT-4]` Bản đồ khoảng lặng chỉ rõ 2 vị trí (~14–15s dài `0,7–1,0s` ghép lật mặt sau và ~100–102s dài `1,5s`), giữ lớp nền khoảng −36 dB tránh Dead Air.
 - [x] `[QG3-CRIT-6]` Đã đưa ra 2 phương án thực sự khác biệt cho Module 1 (`OPT-1A`/`1B`), Module 3 (`OPT-3A`/`3B`) và Module 4 (`OPT-4A`/`4B`), đánh dấu phương án đề xuất và nêu rõ 3 điểm khác biệt so với 2 video gần nhất (`queen-trinh-thi-ngoc-truc-2026` & `southern-tour-scrolls-2026`).
-- [x] `[QG3-CRIT-7]` Đã chốt ý đồ hành động sau phim (câu hỏi mở `AX-9` + thẻ `FX-21`, chủ ý bỏ CTA theo dõi chuỗi châu Á vì là thử nghiệm nội bộ `VD-02`).
+- [x] `[QG3-CRIT-7]` Đã chốt ý đồ hành động sau phim (câu hỏi mở `AX-9` + thẻ `end-card`, chủ ý bỏ CTA theo dõi chuỗi châu Á vì là thử nghiệm nội bộ `VD-02`).
 - [x] `[QG3-CRIT-5]` **Phê duyệt chính thức của Owner (`PASS 🔴 HG-1`)** — Owner đã phê duyệt `OPT-1A + OPT-3A + OPT-4A` (kèm chỉnh sửa nhịp độ `VD-06`) để mở Tầng 4 (`04_STORY_ARCHITECTURE.md`) và Tầng 5 (`05_SCRIPT.md`).
 
 - **Ý kiến của Owner:** *"approved, next"* (tức *"duyệt, làm tiếp"*, chat ngày 2026-11-25)

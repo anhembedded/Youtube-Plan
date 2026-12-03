@@ -27,7 +27,7 @@
 1. **Mỗi khoảnh khắc hình ảnh phải làm việc mà lời không làm được.** Hình để người xem *tự thấy* điều, rồi lời chỉ gọi tên nó. Nếu bỏ hình đi mà lời vẫn đủ nghĩa, khoảnh khắc đó là minh họa và phải đổi.
 2. **Một motif, một luận điểm.** Chiếc lọng vàng, cổng thành, cầu đá, đoàn kỵ mã: người xem phải *nhận ra* chúng quay lại trước khi nghe ai nói chúng quay lại (`SC-26`, `SC-27`).
 3. **Quy mô là bằng chứng.** Cả cuộn dài gần mười bốn mét, cả chuyến đi hơn hai nghìn dặm, cuộn chỉ giữ ba mươi dặm. Người xem phải *cảm* được kích thước bằng khung hình (kéo lùi, thước, bản đồ), không bằng con số đọc lên.
-4. **Chuyển động theo cách người ta mở cuộn ngang:** từ mép phải sang trái (F-55), đều, chậm, không đột ngột; camera không bao giờ "nhảy" như xem ảnh tĩnh. Mini map (`FX-23`) cho người xem biết mình đang ở đoạn nào của cuộn.
+4. **Chuyển động theo cách người ta mở cuộn ngang:** từ mép phải sang trái (F-55), đều, chậm, không đột ngột; camera không bao giờ "nhảy" như xem ảnh tĩnh. Mini map (`mini-map`) cho người xem biết mình đang ở đoạn nào của cuộn.
 5. **Không giải thích thứ người xem đã thấy.** Khi hình đã nói, lời ngừng hoặc đổi sang điều hình không nói được (nguồn, thời gian, ai).
 6. **Tiết chế cảm xúc.** Nhạc nền chỉ dâng ở hai chỗ (`SC-10`, `SC-30`), hạ ở `SC-11`, `SC-14` và `SC-22`; không có chỗ nào tắt hẳn quá vài giây; còn lại giữ thấp để câu hỏi không bị che.
 

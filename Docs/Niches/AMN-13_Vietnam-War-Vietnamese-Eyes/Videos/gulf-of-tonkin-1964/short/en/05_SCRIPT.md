@@ -46,12 +46,12 @@ Draft 0.1 was reviewed by the owner on 2026-11-19; this draft 0.2 applies the re
 - **Narration:**
   > A radio message, caught in the dark. [F-39]
   > “We sacrificed two comrades but all are brave…” [F-39]
-- **On-screen text:** the teletype line above (kit paper card, FX-07); the label.
+- **On-screen text:** the teletype line above (kit paper card, `info-card`); the label.
 
 ### Context
 
 #### Beat B02 (0:07 - 0:19) — The Night
-- **Visual Cue:** Kit map (dark style, EPIC-018A) zoomed from the Gulf to open sea; points moving far from the coast. Dateline `GULF OF TONKIN · AUGUST 4, NIGHT` (FX-20). Then a radio-wave arc from the Gulf to a small station dot in the Philippines (the dot is not named on screen). No photograph.
+- **Visual Cue:** Kit map (dark style, EPIC-018A) zoomed from the Gulf to open sea; points moving far from the coast. Dateline `GULF OF TONKIN · AUGUST 4, NIGHT` (`dateline`). Then a radio-wave arc from the Gulf to a small station dot in the Philippines (the dot is not named on screen). No photograph.
 - **Audio Cue:** Sea and distant wind, a sonar ping, then teletype ticks as the arc appears.
 - **Narration:**
   > Night, August 4. American destroyers are firing at radar contacts. [F-10]
@@ -81,7 +81,7 @@ Draft 0.1 was reviewed by the owner on 2026-11-19; this draft 0.2 applies the re
 ### Outro / Loop
 
 #### Beat B05 (0:48 - 1:07) — What We Cannot Know
-- **Visual Cue:** The real page 208 of Hanyok's study (`VA-05b`), slow push down to his sentence that how the translation changed from "comrades" to "boats" is unknown; the key phrase is highlighted (FX-05 magnifier now; the underline effect when EPIC-018C exists). Source card: `Robert Hanyok, NSA historian`.
+- **Visual Cue:** The real page 208 of Hanyok's study (`VA-05b`), slow push down to his sentence that how the translation changed from "comrades" to "boats" is unknown; the key phrase is highlighted (`loupe-inset` magnifier now; the underline effect when EPIC-018C exists). Source card: `Robert Hanyok, NSA historian`.
 - **Audio Cue:** Room tone only; one sustained cello note under the last sentence.
 - **Narration:**
   > How the word “comrades” changed is unknown. [F-41]

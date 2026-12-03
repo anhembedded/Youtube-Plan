@@ -6,7 +6,7 @@
 - **Master Frame (`KF_gate_v002.png`):** dựng lại theo đúng phong cách `CED-01` (nét mực `#252C2B`, bảng màu trầm `DEEP_TEAL` / `SLATE_BLUE` / `PAPER_CREAM` / `WARM_OCHRE` / `RUST_RED`), đồng bằng Nam Bộ phẳng không đồi núi anime, và **tham chiếu trực tiếp vật thật `VA-24b`** (`REF_VA24b_6s.png` mái tôn/gỗ mở hông + hàng rào cọc thẳng; `REF_VA24b_14s.png` bờ đất + chông tre + dây thép gai).
 - **Tách lớp & ghép kiểm:** `BG_gate_clean_v002.png` (`2048×1152` RGB) và `FG_berm_stakes_v002.png` (`2048×1152` RGBA, alpha extrema `[0, 255]`, đã khử viền trắng và các hốc kín giữa dây thép gai); `composite_check_v002.png` khớp Master.
 - **Giới hạn độ phân giải ghi nhận trung thực:** tool `image-generator` xuất gốc `1376×768`, được scale sạch Lanczos lên `2048×1152` để thử overscan/parallax; trước khi đóng toàn tập (`final` sau `HG-2`) có thể thay bằng ảnh gốc `>= 1920×1080` nếu dùng nguồn/tool 2K ngoài.
-- **Tách cảnh `include` (`VK-99`) & nhãn T8 (`FX-19` `panel: false, edge: 0.0`):** `produce/VP-025_vi/scenes.json` trỏ `{"include": "scenes/SC-1.json"}`; nhãn `"Minh họa nghệ thuật · Thử nghiệm CED-01"` hiện gọn cố định từ `0.0s` đến `12.0s` ở góc trên trái, không hộp xám và không mờ ở đầu/cuối.
+- **Tách cảnh `include` (`VK-99`) & nhãn T8 (`source-tag` `panel: false, edge: 0.0`):** `produce/VP-025_vi/scenes.json` trỏ `{"include": "scenes/SC-1.json"}`; nhãn `"Minh họa nghệ thuật · Thử nghiệm CED-01"` hiện gọn cố định từ `0.0s` đến `12.0s` ở góc trên trái, không hộp xám và không mờ ở đầu/cuối.
 
 ## 2. Kết quả dựng & kiểm (`2026-11-29`)
 - **`video-build --quality sample --workers 4 --json`:** `50.10 s` (`render+encode: 47.57 s`, `h264_nvenc`, `0` lint warnings/errors, `LINT-AI-DISCLOSURE` PASS).

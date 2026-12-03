@@ -71,7 +71,7 @@
   2. **Pha 2 — Đọc pho tượng (`15–35s`, 16,7%):** Dẫn mắt đọc rõ gương mặt (kết hợp tả thực và ước lệ trang nghiêm, `I-02`), cổ cao ba ngấn, áo vân kiên rồng chầu phượng, hai ấn tay và kích thước thật `111 cm` bằng gỗ mít sơn son thếp vàng (`F-01`, `F-03`, `F-04`).
   3. **Pha 3 — Cuộc đời & Biến cố 1630 (`35–70s`, 29,2%):** Chỉ giữ thông tin cần thiết để hiểu hoàn cảnh nhân vật: thân thế con chúa Trịnh Tráng, từng là vợ Lê Trụ (`F-05`), việc lập hậu năm 1630 cùng vua Lê Thần Tông và sự phản đối của các quan Nho giáo (`F-06`, `H-01`) — giữ giọng điềm tĩnh, không biến thành phiên tòa scandal.
   4. **Pha 4 — Cuối đời & Giải mã Tượng hậu Phật (`70–105s`, 29,2%):** Bước ngoặt quy y và công đức trùng tu chùa Bút Tháp năm 1647 cùng con gái Lê Thị Ngọc Duyên (`F-07`, đối chứng ảnh `VA-02`), nối mạch từ nơi thờ gốc chùa Mật Sơn về Bảo tàng Mỹ thuật Việt Nam năm 1992 (`F-02`), và **giải thích rõ ràng, dễ hiểu khái niệm *tượng hậu Phật* (`F-08`, `I-01`)**.
-  5. **Pha 5 — Trở lại pho tượng & Kết (`105–120s`, 12,5%):** Trở lại toàn cảnh pho tượng với một nhận thức mới hoàn chỉnh (`AX-7`), câu hỏi mở `CH-12` và thẻ hồ sơ bảo tàng `FX-21` (`VA-05`).
+  5. **Pha 5 — Trở lại pho tượng & Kết (`105–120s`, 12,5%):** Trở lại toàn cảnh pho tượng với một nhận thức mới hoàn chỉnh (`AX-7`), câu hỏi mở `CH-12` và thẻ hồ sơ bảo tàng `end-card` (`VA-05`).
 
 ---
 
@@ -96,7 +96,7 @@
 ### Module 5: Ngữ pháp Âm thanh & Bản đồ Khoảng lặng (Audio Grammar & Silence Mapping)
 <!-- REQUIRED: BGM_CHARACTER, FOLEY_AMBIENCE, SILENCE_MAPPING -->
 - **Nhạc nền chủ đạo (BGM — [D-117](../../../../../Decisions/D-117_amn8-southern-tour-background-music-required.md)):** Nhạc cụ mộc phương Đông trầm tĩnh (đàn tranh/tỳ bà thưa nhịp phối pad/cello ambient ở mức −22 dB đến −25 dB dưới giọng đọc).
-- **Tiếng động (`CH-11`, `SFX-01`..`SFX-08`):** `SFX-08_bowl` (chuông đồng thiền trầm) mở đầu trên hình tượng Phật A Di Đà và đặt ở Pha 4 khi giải thích *tượng hậu Phật*; `SFX-02_chime` chuyển nhịp; `SFX-05_card` & `SFX-07_linger` cho thẻ hồ sơ cuối `FX-21`.
+- **Tiếng động (`CH-11`, `SFX-01`..`SFX-08`):** `SFX-08_bowl` (chuông đồng thiền trầm) mở đầu trên hình tượng Phật A Di Đà và đặt ở Pha 4 khi giải thích *tượng hậu Phật*; `SFX-02_chime` chuyển nhịp; `SFX-05_card` & `SFX-07_linger` cho thẻ hồ sơ cuối `end-card`.
 - **Bản đồ khoảng lặng (`[QG3-CRIT-4]`):**
   - *Khoảng lặng 1 (cuối Pha 1, ~giây 14–15,5):* Nghỉ giọng `1,5 giây` ngay sau khi đặt câu hỏi *"Vì sao một Hoàng hậu lại được tạc như Phật?"*, giữ âm nền bảo tàng (−36 dB) và dư âm chuông đồng trên toàn cảnh pho tượng.
   - *Khoảng lặng 2 (Pha 4, ~giây 98–99,5):* Nghỉ giọng `1,5 giây` ngay sau khi giải thích xong khái niệm *tượng hậu Phật* để người xem kịp nhìn lại sự hòa quyện giữa áo rồng phượng và đôi tay kết ấn trước khi vào phần kết.

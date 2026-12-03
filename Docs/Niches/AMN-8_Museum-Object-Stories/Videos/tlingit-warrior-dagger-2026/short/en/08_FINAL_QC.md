@@ -21,8 +21,8 @@
 | **Độ phân giải (Resolution)** | 1080p hoặc 4K (`1080×1920` cho bản ngắn 9:16) | `1080×1920`, aspect 9:16 (`tlingit-warrior-dagger-2026.mp4`) | 🟢 Đạt |
 | **Tốc độ khung hình (FPS)** | `30 fps` ổn định, không drop frame | `30 fps`, 3.212 khung hình (`h264_qsv`, `--quality final`, `CvCubicSampler`) | 🟢 Đạt |
 | **Bộ giải mã (Codec) & Siêu dữ liệu** | H.264 / AAC trong container `.mp4`; `c2pa = 0` (`CH-9`) | `c2pa = 0`; `26,991,758 bytes` (`< 50 MiB`, `D-028`) | 🟢 Đạt |
-| **Chất lượng hình ảnh & Kiểm định `review-video`** | 0 khung đen (`VI-1`), 0 khung treo (`VI-2`), 0 nháy flash (`VI-3`), đúng sửa lỗi `S07` zoom & `S10` bản đồ động | Kiểm đủ 9 contact sheet (`sheet_01.png`–`sheet_09.png`, 108 mẫu): `S07` kính lúp `FX-05` phóng thực `~2.4x` sắc nét; `S10` bản đồ `FX-08` `descend_from` + `push: 0.14` + tuyến `Klukwan → Sitka` + vùng sáng `TLINGIT COASTAL CREST HOMELAND` đọc hiểu không cần voice (`[RULE-06-MAP-SELF-EXPLANATORY]`); 0 frame xám trống ở mọi điểm nối `FX-11` | 🟢 Đạt |
-| **Vùng an toàn giao diện (Safe Zone)** | Phụ đề (`y = 1460`, `VA-01_subtitles_en.srt`, 39 captions) và đồ họa (`FX-04`, `FX-22`, `FX-23`, `FX-15`, `FX-09`, `FX-21`) không đè chi tiết chính và sạch vùng UI | Đã kiểm cả 9 contact sheet; `SC-9` (`FX-09` & `FX-21`) tắt phụ đề tránh lặp thừa | 🟢 Đạt |
+| **Chất lượng hình ảnh & Kiểm định `review-video`** | 0 khung đen (`VI-1`), 0 khung treo (`VI-2`), 0 nháy flash (`VI-3`), đúng sửa lỗi `S07` zoom & `S10` bản đồ động | Kiểm đủ 9 contact sheet (`sheet_01.png`–`sheet_09.png`, 108 mẫu): `S07` kính lúp `loupe-inset` phóng thực `~2.4x` sắc nét; `S10` bản đồ `map-journey` `descend_from` + `push: 0.14` + tuyến `Klukwan → Sitka` + vùng sáng `TLINGIT COASTAL CREST HOMELAND` đọc hiểu không cần voice (`[RULE-06-MAP-SELF-EXPLANATORY]`); 0 frame xám trống ở mọi điểm nối `crossfade` | 🟢 Đạt |
+| **Vùng an toàn giao diện (Safe Zone)** | Phụ đề (`y = 1460`, `VA-01_subtitles_en.srt`, 39 captions) và đồ họa (`scale-bracket`, `object-caption`, `mini-map`, `timeline`, `question-card`, `end-card`) không đè chi tiết chính và sạch vùng UI | Đã kiểm cả 9 contact sheet; `SC-9` (`question-card` & `end-card`) tắt phụ đề tránh lặp thừa | 🟢 Đạt |
 
 ---
 
@@ -34,7 +34,7 @@
 | **Độ to tổng thể (Integrated Loudness)** | `-14 LUFS (±1.0 LUFS)` | `-14.1 LUFS` (`AU-1`, `LRA: 3.9 LU`) | 🟢 Đạt |
 | **Đỉnh âm lượng thực (True Peak)** | `<= -1.0 dBTP` | `-1.9 dBTP` (`AU-2`) | 🟢 Đạt |
 | **Giọng đọc & Đồng bộ âm hình (A/V Sync)** | `Nichalia Schwartz` Eleven v4 (9 clip `SC-1`..`SC-9` do Owner cung cấp), ghép thành `VA-01_voice_en.wav` (`104.66 s`, `sha256_12: 626b828d1ec4`); bắt đầu `<= 0.5 s` (`AU-5`) | `AU-5 = 0.00 s`; `AU-4` (không khoảng lặng `>= 0.8s` trong lời): `none`; `video-pacing`: `no finding`; phụ đề 39 đoạn khớp từng nhịp thở | 🟢 Đạt |
-| **Mức nhạc nền & Quy chuẩn thẻ kết (`D-156`)** | `bed_default_db: 6.0` (nâng ngang `AMN-13`); thẻ kết cuối `FX-21` **không gắn SFX** (`D-156`); `SFX-25` `-36 dB` chống Dead Air | `BGM-02` (`SC-1..7`) & `BGM-12` (`SC-8..9`) đặt ở `below_db: 6.0`; `SC-9` đã bỏ `SFX-05` & `SFX-07` tại `FX-21`, giữ `SFX-25` fade-out `[0.1, 0.4]` | 🟢 Đạt |
+| **Mức nhạc nền & Quy chuẩn thẻ kết (`D-156`)** | `bed_default_db: 6.0` (nâng ngang `AMN-13`); thẻ kết cuối `end-card` **không gắn SFX** (`D-156`); `SFX-25` `-36 dB` chống Dead Air | `BGM-02` (`SC-1..7`) & `BGM-12` (`SC-8..9`) đặt ở `below_db: 6.0`; `SC-9` đã bỏ `SFX-05` & `SFX-07` tại `end-card`, giữ `SFX-25` fade-out `[0.1, 0.4]` | 🟢 Đạt |
 | **Độ trong trẻo & Không rè trên thông số đo** | Không cắt đỉnh (`True Peak <= -1.0`), không rè/lỗi mix ở hai lượt `loudnorm` | Thông số đo đạt chuẩn (`-1.9 dBTP`, `-14.1 LUFS`); chờ Owner nghe trực tiếp loa ngoài điện thoại tại mục §3 | 🟡 Chờ kiểm loa điện thoại |
 
 ---
@@ -44,7 +44,7 @@
 <!-- REQUIRED: MOBILE_CHECKLIST -->
 - [ ] Video `produce/VP-018_en/build/tlingit-warrior-dagger-2026.mp4` đã được chuyển sang điện thoại thật của Owner để xem thử trong điều kiện thực tế.
 - [ ] Phụ đề (`48 px`, đáy `y = 1460`), chữ trên bản đồ `S10` và kính lúp `S07` đọc rõ ràng ở khoảng cách cầm tay thông thường (`30–40 cm`).
-- [ ] Âm lượng nhạc nền mới (`-6 dB` dưới giọng theo chuẩn `AMN-13` / `D-156`) và giọng đọc `Nichalia Schwartz` nghe cân bằng, rõ chữ qua loa ngoài điện thoại; thẻ kết `FX-21` im lặng SFX nghe êm tự nhiên.
+- [ ] Âm lượng nhạc nền mới (`-6 dB` dưới giọng theo chuẩn `AMN-13` / `D-156`) và giọng đọc `Nichalia Schwartz` nghe cân bằng, rõ chữ qua loa ngoài điện thoại; thẻ kết `end-card` im lặng SFX nghe êm tự nhiên.
 - [ ] Không có chi tiết đồ họa hoặc chữ nào bị che khuất bởi giao diện ứng dụng Shorts / Reels (`Safe Zone`).
 
 ---

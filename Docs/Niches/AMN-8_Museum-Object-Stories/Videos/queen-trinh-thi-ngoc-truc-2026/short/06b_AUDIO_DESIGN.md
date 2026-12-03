@@ -17,7 +17,7 @@
 | **VO (Giọng đọc)** | Bản tiếng Việt (`vi/05_SCRIPT.md` Bản 0.2, `266 từ` chia theo `B01`–`B09`), giữ chuẩn `−14 LUFS`. |
 | **BGM (Nhạc nền — [D-117](../../../../../Decisions/D-117_amn8-southern-tour-background-music-required.md))** | Dùng **`BGM-02`** (`BGM-02_piano-cello-history-take1.mp3` — piano & cello trầm ấm, tránh nhạc phương Đông gượng ép như `BGM-06` theo [`Editorial-and-Trust §12`](../../../Channel/Editorial-and-Trust.md#12-quy-tắc-vận-hành-và-kiểm-tra-sản-xuất-amn-8-bổ-sung-2026-11-15)) hoặc bản tạo mới **`BGM-20`** (mới, §4) chạy êm dưới lời ở `−24 dB` dưới VO; giữ ổn định qua `B05–B06`; chuyển hòa âm nhẹ ở `B07` (`S10`); rút nhẹ xuống ở `B09` (`S13`); fade-out vào `B10` (`S14`). |
 | **Ambience (Nền không gian)** | `SFX-25` (`SFX-25_room-tone-quiet.mp3`) giữ ở mức `−36 dBFS` dưới toàn bộ phần phòng trưng bày và trong 2 khoảng lặng nhận thức (`S04`, `S12`). |
-| **SFX / Foley (Tiết chế tối đa)** | **Đã bỏ** `SFX-02` (chime ở `B03`), `SFX-01` (whoosh ở `B04`), `SFX-04` (tick ở `B06`), và **đã tắt `SFX-05` + `SFX-07` ở `S14` (`FX-21`)** theo chỉ đạo của Owner (`2026-11-22`). Chỉ giữ `SFX-08` (`singing_bowl`) nhẹ và ngắn ở mở đầu `S01` và ở khoảnh khắc nhận thức `S12` (`B08`). |
+| **SFX / Foley (Tiết chế tối đa)** | **Đã bỏ** `SFX-02` (chime ở `B03`), `SFX-01` (whoosh ở `B04`), `SFX-04` (tick ở `B06`), và **đã tắt `SFX-05` + `SFX-07` ở `S14` (`end-card`)** theo chỉ đạo của Owner (`2026-11-22`). Chỉ giữ `SFX-08` (`singing_bowl`) nhẹ và ngắn ở mở đầu `S01` và ở khoảnh khắc nhận thức `S12` (`B08`). |
 
 Mục tiêu bản xuất: **`−14 LUFS ±1`** và **True Peak `≤ −1.0 dBTP`**.
 

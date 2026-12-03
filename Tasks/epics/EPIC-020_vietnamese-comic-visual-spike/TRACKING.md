@@ -40,7 +40,7 @@ gantt
 | [EPIC-020A](completed/EPIC-020A_vietnamese-script-and-voice-adaptation.md) | Chuyển thể kịch bản `short/vi/05_SCRIPT.md` từ bản EN đã duyệt và tạo giọng AI tiếng Việt + phụ đề `.srt` (3 phương án lời dẫn & 3 phương án giọng) | `main` | 🟢 | ✅ Done | 2026-11-24 |
 | [EPIC-020B](incomplete/EPIC-020B_comic-style-bible-and-reference-mapping.md) | Thiết lập Style Bible 2D Comic, ghép cặp ảnh tham khảo thật (`Reference Pack`) và sinh bộ tranh nền `VA-101`..`VA-110` (3 phương án phong cách `OPT-A/B/C`) | `main` | 🟡 | 🟡 Active | — |
 | [EPIC-020C](completed/EPIC-020C_evidence-card-and-polaroid-compositing.md) | Ghim thẻ bằng chứng tài liệu thật (`VA-05c`, `VA-67`, `VA-05d`, `VA-68`) lên nền tranh 2D Comic cho `SC-3` & `SC-5` (3 phương án bố cục `OPT-A/B/C`) | `main` | 🟢 | ✅ Done | 2026-11-24 |
-| [EPIC-020D](completed/EPIC-020D_map-and-date-stamp-three-proposals.md) | Dựng 3 bản Proposal Bản đồ & Tem ngày tháng (`OPT-A` 100% Comic, `OPT-B` `FX-08` Dark, `OPT-C` `FX-08` Paper) và xuất trang HTML so sánh trực quan | `main` | 🟡 | ✅ Done | 2026-11-24 |
+| [EPIC-020D](completed/EPIC-020D_map-and-date-stamp-three-proposals.md) | Dựng 3 bản Proposal Bản đồ & Tem ngày tháng (`OPT-A` 100% Comic, `OPT-B` `map-journey` Dark, `OPT-C` `map-journey` Paper) và xuất trang HTML so sánh trực quan | `main` | 🟡 | ✅ Done | 2026-11-24 |
 | [EPIC-020E](incomplete/EPIC-020E_vidkit-assembly-and-spike-evaluation.md) | Đóng gói dự án `produce/VP-017_vi`, lắp âm thanh `SFX/BGM` từ `VP-011_en`, dựng video Spike `.mp4` (3 phương án chuyển động `OPT-A/B/C`) và ghi số đo giờ làm | `main` | 🟢 | 🟡 Active | — |
 
 ---

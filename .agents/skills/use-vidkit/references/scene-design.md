@@ -27,10 +27,10 @@ Mỗi cảnh là một câu trả lời cho: "người xem vừa nghe câu này,
 ## Các kiểu cảnh thường gặp
 Đây là mẫu thường hiệu quả, không phải khuôn bắt buộc.
 
-**Mở đầu.** Cho người xem thấy cả hiện vật trước (vài giây, một toàn cảnh hoặc ảnh cả vật), rồi zoom vào chi tiết mà câu hỏi đầu nói tới; khi đã đủ gần, làm tối nền quanh chi tiết (`FX-03`) đúng lúc giọng nhắc tới nó. Thêm một dòng chữ nói hiện vật là gì và đang ở đâu, đặt sau khi toàn cảnh đã hiện để không che nó. Mở bằng cận cảnh khi người xem chưa biết nó thuộc vật nào thường làm họ lạc.
+**Mở đầu.** Cho người xem thấy cả hiện vật trước (vài giây, một toàn cảnh hoặc ảnh cả vật), rồi zoom vào chi tiết mà câu hỏi đầu nói tới; khi đã đủ gần, làm tối nền quanh chi tiết (`spotlight`) đúng lúc giọng nhắc tới nó. Thêm một dòng chữ nói hiện vật là gì và đang ở đâu, đặt sau khi toàn cảnh đã hiện để không che nó. Mở bằng cận cảnh khi người xem chưa biết nó thuộc vật nào thường làm họ lạc.
 
 **Mẫu chú thích hiện vật (dòng nói hiện vật là gì và ở đâu).** Đây là một chú thích riêng, không thay dòng nguồn ảnh. Dòng nguồn ảnh (`CH-9`, mục 7 của `Editorial-and-Trust.md`) vẫn ở góc trên, giữ tên gốc của bảo tàng và mã hiện vật, ví dụ "The Metropolitan Museum of Art · 1979.5a–d". Chú thích hiện vật là câu người xem lạ đọc được ngay:
-- Kiểu đã duyệt (owner, 2026-11-16): hiệu ứng `FX-22` ở góc trên trái dưới dòng nguồn ảnh: vạch vàng, tên hiện vật chữ có chân, rồi các dòng chữ không chân: bảo tàng và thành phố, số hiệu và nguồn ảnh. Ví dụ: "Nam tuần đồ" / "Bảo tàng Metropolitan, New York" / "Số hiệu 1979.5a–d · Ảnh từ bảo tàng". Khai trong `scenes.json`: `{"fx": "FX-22", "name": ..., "lines": [...], "span": [...]}`.
+- Kiểu đã duyệt (owner, 2026-11-16): hiệu ứng `object-caption` ở góc trên trái dưới dòng nguồn ảnh: vạch vàng, tên hiện vật chữ có chân, rồi các dòng chữ không chân: bảo tàng và thành phố, số hiệu và nguồn ảnh. Ví dụ: "Nam tuần đồ" / "Bảo tàng Metropolitan, New York" / "Số hiệu 1979.5a–d · Ảnh từ bảo tàng". Khai trong `scenes.json`: `{"fx": "object-caption", "name": ..., "lines": [...], "span": [...]}`.
 - Viết tên bảo tàng đầy đủ, không viết tắt kiểu "Met" vì người xem không biết nó là gì; dùng tên tiếng Việt thông dụng nếu có, thêm thành phố (và nước nếu cần).
 - Tên hiện vật là tên người xem hiểu; chỉ viết điều nguồn đã nói (không thêm niên đại hay chất liệu chưa có trong hồ sơ).
 - Chữ trơn, nhỏ, không hộp (D-121), cỡ khoảng 36 đến 44, một đến hai dòng; kiểm khung hình xem câu có ngắt dòng ở chỗ xấu không (ví dụ tách "BẢO / TÀNG") và chỉnh cỡ hoặc cách viết.
@@ -40,13 +40,13 @@ Mỗi cảnh là một câu trả lời cho: "người xem vừa nghe câu này,
 
 **Người được gọi tên.** Zoom từ ngoài vào: từ cả nhóm hay cả bối cảnh vào đúng người, kết thúc ở người và vật đi cùng. Hiện tên khi giọng đọc tên. Nếu người đó vắng mặt trong hình, cho thấy dấu vết họ để lại (trang đề, ấn, bản nháp) thay vì bịa hình.
 
-**Nơi chốn còn tồn tại ngày nay.** Chia đôi màn hình (`FX-06`): trên là tranh hay ảnh xưa, dưới là ảnh hiện nay, hai chú thích ngắn ("trong tranh", "ngày nay"). Chọn hai khung cùng tỉ lệ và cùng loại chi tiết. Nếu ảnh hiện nay chụp chỗ khác (ví dụ cổng hồ thay cho tường thành), ghi rõ đó là chỗ nào. Không có ảnh đạt thì dùng bản đồ vị trí do bộ công cụ vẽ. Giữ đủ lâu để mắt so hai nửa.
+**Nơi chốn còn tồn tại ngày nay.** Chia đôi màn hình (`split-compare`): trên là tranh hay ảnh xưa, dưới là ảnh hiện nay, hai chú thích ngắn ("trong tranh", "ngày nay"). Chọn hai khung cùng tỉ lệ và cùng loại chi tiết. Nếu ảnh hiện nay chụp chỗ khác (ví dụ cổng hồ thay cho tường thành), ghi rõ đó là chỗ nào. Không có ảnh đạt thì dùng bản đồ vị trí do bộ công cụ vẽ. Giữ đủ lâu để mắt so hai nửa.
 
 **Chữ hoặc văn bản trên hiện vật.** Giữ nguyên chữ, lia chậm theo chiều đọc, chú thích một dòng nói đó là gì và nằm ở đâu trên vật, đặt chú thích vào chỗ trống chứ không đè nét chữ.
 
 **Hành trình hay hiện vật dài (cuộn, phù điêu).** Lia một hướng theo đúng thứ tự lời kể, tới đích mà lời nói. Nhanh hơn chuyển động thường, đổi độ rộng nhẹ cho có chiều sâu, dừng ngắn ở chi tiết được nhắc. Nếu bạn thấy mình đang lia một tốc độ đều hơn chục giây mà chẳng nhắc chi tiết nào, hãy thêm một đích hoặc rút ngắn.
 
-**Bản đồ lịch sử & đồ họa động (`FX-17` + `motions`, [PRO-009](../../../../Tasks/proposal/PRO-009.md)).** Dùng component `HistoricalMap` (thông số tại [USAGE.md §4](../../../../tools/vidkit/docs/USAGE.md#4-scenesjson)) khi cần bản đồ tuyến nhiều tầng, chữ cong `textPath` và địa hình DEM. Quy tắc đúc kết qua nghiệm thu Phase 1A (`v3`): (1) không đặt dòng `source` ở đáy (`0.89..1.00`, dễ bị thanh tua YouTube nuốt mất), ưu tiên khoảng trống đỉnh giữa (`source_y: 0.042`, `source_column: [0.39, 0.81]`) và giữ `legendBox` có đáy `y1 <= 0.85`; (2) nâng `labelOffset` thoát khỏi cung tuyến nhánh, bật `"tone": "sea"` cho nhãn đặt trên biển tối (`KYUSHU`), đặt tên vùng/biển lọt hoàn toàn trong lòng nước hoặc bình nguyên thoáng (né hồ lớn như Balkhash); (3) khi cắt từ ảnh tối sang bản đồ vellum sáng, thêm `"fade": [0.35, 0]` kèm kéo dài lớp nền trước `+0.35 s` để tránh gắt sáng; (4) đồng bộ `endAt` giữa trục chính và nhánh phụ để không có đầu dây treo lơ lửng giữa biển, và khóa `motifProgressRange` vào đúng chặng biển/sa mạc trống.
+**Bản đồ lịch sử & đồ họa động (`footage-clip` + `motions`, [PRO-009](../../../../Tasks/proposal/PRO-009.md)).** Dùng component `HistoricalMap` (thông số tại [USAGE.md §4](../../../../tools/vidkit/docs/USAGE.md#4-scenesjson)) khi cần bản đồ tuyến nhiều tầng, chữ cong `textPath` và địa hình DEM. Quy tắc đúc kết qua nghiệm thu Phase 1A (`v3`): (1) không đặt dòng `source` ở đáy (`0.89..1.00`, dễ bị thanh tua YouTube nuốt mất), ưu tiên khoảng trống đỉnh giữa (`source_y: 0.042`, `source_column: [0.39, 0.81]`) và giữ `legendBox` có đáy `y1 <= 0.85`; (2) nâng `labelOffset` thoát khỏi cung tuyến nhánh, bật `"tone": "sea"` cho nhãn đặt trên biển tối (`KYUSHU`), đặt tên vùng/biển lọt hoàn toàn trong lòng nước hoặc bình nguyên thoáng (né hồ lớn như Balkhash); (3) khi cắt từ ảnh tối sang bản đồ vellum sáng, thêm `"fade": [0.35, 0]` kèm kéo dài lớp nền trước `+0.35 s` để tránh gắt sáng; (4) đồng bộ `endAt` giữa trục chính và nhánh phụ để không có đầu dây treo lơ lửng giữa biển, và khóa `motifProgressRange` vào đúng chặng biển/sa mạc trống.
 
 **Quy mô và toàn cảnh.** Đồ họa tự làm dùng gần hết khung; số đoạn tùy vật, không cần cố định. Đánh dấu các điểm lời nhắc và ghi "ước lượng" nếu vị trí chỉ là ước lượng. Chừa dải trống ở đáy cho phụ đề. Cho nó ở lại lâu hơn một cảnh thường vì người xem phải đọc hình.
 
@@ -56,7 +56,7 @@ Mỗi cảnh là một câu trả lời cho: "người xem vừa nghe câu này,
 
 **Câu hỏi cuối.** Lùi máy ra để người xem nhìn lại cả vật; hiện câu hỏi đúng lúc giọng hỏi, và chỉ ở một nơi (chữ trên hình hoặc phụ đề), không hai nơi cùng lúc.
 
-**Thẻ kết.** Thẻ hồ sơ `FX-21` theo `CH-9`; nếu thẻ che phụ đề lời cuối thì ghi rõ đó là chủ ý.
+**Thẻ kết.** Thẻ hồ sơ `end-card` theo `CH-9`; nếu thẻ che phụ đề lời cuối thì ghi rõ đó là chủ ý.
 
 ## Khi nói với owner
 Nói bằng tiếng Việt, kết luận trước. Nói rõ cái gì bạn đã nhìn thấy bằng khung hình thật và cái gì chỉ là suy ra từ số liệu. Các mức thời gian trong tài liệu này (vài giây, hơn chục giây) là mức khởi đầu, chưa đo; nếu bản dựng cho thấy mức khác hợp hơn, nói với owner để cập nhật tài liệu.

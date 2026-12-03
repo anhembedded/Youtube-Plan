@@ -65,7 +65,7 @@
   > Two months later, a new assessment estimated that only about forty-five met the required standards. [F-03]
 
 #### Beat `B02` (0:15.4 - 0:29.8) — The Central Question *(gồm `1.5 s` Khoảng lặng 1)*
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` `[T4-EXPLANATORY]` (bản đồ 3 cấp hạ xuống Long An ngay phía Nam Sài Gòn kèm nhãn `STRATEGIC HAMLET PROGRAM`) → `VA-17h` `[T2-ILLUSTRATIVE]` (dây thép gai qua đồng lúa, thẻ mục tiêu chương trình) → `VA-17e` `[T2-ILLUSTRATIVE]` (chòi canh chạng vạng phủ `FX-26` Night Grade giữ trong `1.5 s` khoảng lặng).
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` `[T4-EXPLANATORY]` (bản đồ 3 cấp hạ xuống Long An ngay phía Nam Sài Gòn kèm nhãn `STRATEGIC HAMLET PROGRAM`) → `VA-17h` `[T2-ILLUSTRATIVE]` (dây thép gai qua đồng lúa, thẻ mục tiêu chương trình) → `VA-17e` `[T2-ILLUSTRATIVE]` (chòi canh chạng vạng phủ `night-grade` Night Grade giữ trong `1.5 s` khoảng lặng).
 - **Tín hiệu âm thanh (Audio Cue):** Giọng đọc và nhạc ngắt sạch ở cuối câu hỏi, nhường **`1.5 s` Khoảng lặng 1 (`SFX-25` Room Tone `-36 dB`)**.
 - **Lời dẫn (Narration):**
   > Backed by the United States, South Vietnam launched the Strategic Hamlet Program to protect rural communities and separate them from communist Viet Cong guerrillas. [F-01][I-09]
@@ -77,7 +77,7 @@
 ### `SEQ-02` · Investigation & First Turn · Who Held the Night? (`0:29.8 – 2:43.3` @144 WPM)
 
 #### Beat `B03` (0:29.8 - 1:02.8) — The Failure of Reinforcements
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` `[T4-EXPLANATORY]` (`Vùng 1: Long An`, báo cáo tháng `12/1963` của USOM · MAAG · Major Dao) → `VA-24a` `[T2-ILLUSTRATIVE]` (hào đất và chông tre) → `EP03_gfx03` (nêu đủ 2 rào cản trong `FRUS IV/352` tr. 688: quân chủ lực mỏng + lệnh cấm điều quân sau khi trời tối) → `VA-29` `[T2-ILLUSTRATIVE]` (phục kích đêm phủ `FX-26`).
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` `[T4-EXPLANATORY]` (`Vùng 1: Long An`, báo cáo tháng `12/1963` của USOM · MAAG · Major Dao) → `VA-24a` `[T2-ILLUSTRATIVE]` (hào đất và chông tre) → `EP03_gfx03` (nêu đủ 2 rào cản trong `FRUS IV/352` tr. 688: quân chủ lực mỏng + lệnh cấm điều quân sau khi trời tối) → `VA-29` `[T2-ILLUSTRATIVE]` (phục kích đêm phủ `night-grade`).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng điện tín ngắn (`SFX-27`) khi mở bức điện mật `7/12/1963`; BGM điều tra nhịp đều (`BGM-22`, `-22 dB`).
 - **Lời dẫn (Narration):**
   > In December, American aid official Earl Young reported on conditions in Long An. [F-03]
@@ -89,7 +89,7 @@
   > For many settlements, help came the next morning, if it came at all. [F-04][SF-02]
 
 #### Beat `B04` (1:02.8 - 1:35.3) — The People Behind the Fences
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-24i` `[T2-ILLUSTRATIVE]` (`00:00–00:09`, dân vệ tập hợp trong ấp) → `VA-17e` `[T2-ILLUSTRATIVE]` (tháp canh cô độc lúc sẩm tối phủ `FX-26`) → `VA-18f` `[T2-ILLUSTRATIVE]` (hàng rào và vọng gác đồng trống) → `EP03_va25k_left.png` (`50 of 219` ấp từng có dân vệ vũ trang hồi tháng `9` còn giữ được vũ khí đầu tháng `12`).
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-24i` `[T2-ILLUSTRATIVE]` (`00:00–00:09`, dân vệ tập hợp trong ấp) → `VA-17e` `[T2-ILLUSTRATIVE]` (tháp canh cô độc lúc sẩm tối phủ `night-grade`) → `VA-18f` `[T2-ILLUSTRATIVE]` (hàng rào và vọng gác đồng trống) → `EP03_va25k_left.png` (`50 of 219` ấp từng có dân vệ vũ trang hồi tháng `9` còn giữ được vũ khí đầu tháng `12`).
 - **Tín hiệu âm thanh (Audio Cue):** Giữ nền dây trầm lắng (`BGM-22`, `-22 dB` đến `-24 dB`) dưới giọng kể điềm tĩnh.
 - **Lời dẫn (Narration):**
   > Young described village defenses manned by as few as ten or twelve poorly trained farmers with shotguns. [I-01][U-01]
@@ -100,7 +100,7 @@
   > By early December, only fifty of the two hundred nineteen hamlets that had armed defenders in September still had them. [F-03]
 
 #### Beat `B05` (1:35.3 - 2:10.3) — When Fewer Attacks Did Not Mean Greater Security
-- **Tín hiệu hình ảnh (Visual Cue):** `EP03_gfx04` `[T4-EXPLANATORY]` (sơ đồ 3 hình thức phá ấp của Mặt trận Dân tộc Giải phóng — *không trình bày thành trình tự bắt buộc*: *Phá lỏng · Phá banh · Phá dứt điểm*) → `VA-18c` `[T2-ILLUSTRATIVE]` (cổng tre phủ `FX-26`) → `VA-18a` `[T2-ILLUSTRATIVE]` (chông rào) → `EP03_gfx02` `[T4-EXPLANATORY]` (đối chiếu **`77` ấp bị đánh tháng `6/1963` vs. `27` ấp bị đánh tháng `11/1963`**, khoanh đỏ `27` theo nhận định của Earl Young).
+- **Tín hiệu hình ảnh (Visual Cue):** `EP03_gfx04` `[T4-EXPLANATORY]` (sơ đồ 3 hình thức phá ấp của Mặt trận Dân tộc Giải phóng — *không trình bày thành trình tự bắt buộc*: *Phá lỏng · Phá banh · Phá dứt điểm*) → `VA-18c` `[T2-ILLUSTRATIVE]` (cổng tre phủ `night-grade`) → `VA-18a` `[T2-ILLUSTRATIVE]` (chông rào) → `EP03_gfx02` `[T4-EXPLANATORY]` (đối chiếu **`77` ấp bị đánh tháng `6/1963` vs. `27` ấp bị đánh tháng `11/1963`**, khoanh đỏ `27` theo nhận định của Earl Young).
 - **Tín hiệu âm thanh (Audio Cue):** Giữ nhịp điều tra rành mạch (`BGM-22`, `-22 dB`).
 - **Lời dẫn (Narration):**
   > Vietnamese historical studies describe how communist forces combined attacks outside the hamlets with political organizing among residents and efforts to persuade local guards. [I-08]
@@ -111,7 +111,7 @@
   > Fewer attacks did not necessarily mean greater security. [I-01][SF-01]
 
 #### Beat `B06` (2:10.3 - 2:43.3) — What Washington Saw *(Re-Hook #1 · gồm `1.8 s` Khoảng lặng 2)*
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-35` `[T1-ARCHIVE]` (biểu đồ `TABLE 2` ngày `11/5/1963` của JCS trong *Pentagon Papers* PDF tr. 47: zoom đường liền báo cáo `~6,000` ấp tháng `4/1963`, trượt lên nét đứt dự phóng `8,500` ấp vào `1/7/1963`, kèm thẻ trích **`< 0.2% overrun`** — *"fewer than two-tenths of one percent"* — JCS ngày `11/5/1963`) → `VA-17e` (chòi canh tối kèm câu hỏi mở `FX-09`) → giữ cận trang `VA-35` trong `1.8 s` khoảng lặng.
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-35` `[T1-ARCHIVE]` (biểu đồ `TABLE 2` ngày `11/5/1963` của JCS trong *Pentagon Papers* PDF tr. 47: zoom đường liền báo cáo `~6,000` ấp tháng `4/1963`, trượt lên nét đứt dự phóng `8,500` ấp vào `1/7/1963`, kèm thẻ trích **`< 0.2% overrun`** — *"fewer than two-tenths of one percent"* — JCS ngày `11/5/1963`) → `VA-17e` (chòi canh tối kèm câu hỏi mở `question-card`) → giữ cận trang `VA-35` trong `1.8 s` khoảng lặng.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng lật giấy nhẹ (`SFX-28`) khi mở `VA-35`; `BGM-22` rút hết nhường **`1.8 s` Khoảng lặng 2 (`SFX-25` `-36 dB`)**.
 - **Lời dẫn (Narration):**
   > Earlier that year, Washington had received encouraging reports. [F-02]
@@ -164,7 +164,7 @@
   > Local officials were left with little direction at a time when rural security was deteriorating. [I-03]
 
 #### Beat `B10` (4:37.9 - 5:19.5) — Different Places, Different Outcomes *(Re-Hook #2)*
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` (bản đồ phân hóa vùng miền tháng `3/1964`: An Giang / duyên hải miền Trung giữ được vs. vành đai quanh Sài Gòn suy sụp) → `VA-24i` `[T2-ILLUSTRATIVE]` (`00:21.0–00:32.5`, dân vệ Bình Dương bị giải giáp) → `VA-17g` `[T2-ILLUSTRATIVE]` (lô cốt đất & kẽm gai bên cảnh báo Hilsman) → `VA-30` `[T2-ILLUSTRATIVE]` (người dân và trẻ nhỏ trong ấp + thẻ câu hỏi mở `FX-09`).
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` (bản đồ phân hóa vùng miền tháng `3/1964`: An Giang / duyên hải miền Trung giữ được vs. vành đai quanh Sài Gòn suy sụp) → `VA-24i` `[T2-ILLUSTRATIVE]` (`00:21.0–00:32.5`, dân vệ Bình Dương bị giải giáp) → `VA-17g` `[T2-ILLUSTRATIVE]` (lô cốt đất & kẽm gai bên cảnh báo Hilsman) → `VA-30` `[T2-ILLUSTRATIVE]` (người dân và trẻ nhỏ trong ấp + thẻ câu hỏi mở `question-card`).
 - **Tín hiệu âm thanh (Audio Cue):** `BGM-19` hạ dần ở 2 giây cuối nhường sang không khí lắng đọng của `SEQ-04`.
 - **Lời dẫn (Narration):**
   > Yet the situation was not the same everywhere. [I-06]
@@ -194,7 +194,7 @@
 - **Ghi chú dựng (`video-retime`):** Tắt giọng và nhạc, giữ `2.0 s` Room Tone `-36 dB` (`SFX-25`) trên `VA-24j` sau câu kết `no answer` (tuyệt đối không gán thêm suy diễn im lặng là sợ hãi, trung lập hay khuynh hướng chính trị).
 
 #### Beat `B12` (5:52.8 - 6:24.9) — A New Program
-- **Tín hiệu hình ảnh (Visual Cue):** `EP03_gfx08` (Sắc lệnh `103-SL/CT` ngày `9/3/1964` lập *Ấp Tân Sinh* vs. số liệu Sóc Trăng–Bạc Liêu pháo kích `10x` / không kích `3x` so với `1963`) → `VA-36` `[T2-ILLUSTRATIVE]` (phi đội `UH-1B` Vĩnh Long `4/10/1964`, `contain`) → `EP03_va38_framed.png` (`VA-38` `LOW-RES` lồng khung + câu hỏi phép thử `FX-09`).
+- **Tín hiệu hình ảnh (Visual Cue):** `EP03_gfx08` (Sắc lệnh `103-SL/CT` ngày `9/3/1964` lập *Ấp Tân Sinh* vs. số liệu Sóc Trăng–Bạc Liêu pháo kích `10x` / không kích `3x` so với `1963`) → `VA-36` `[T2-ILLUSTRATIVE]` (phi đội `UH-1B` Vĩnh Long `4/10/1964`, `contain`) → `EP03_va38_framed.png` (`VA-38` `LOW-RES` lồng khung + câu hỏi phép thử `question-card`).
 - **Tín hiệu âm thanh (Audio Cue):** `BGM-22` dâng lực trở lại (`-22 dB`); tiếng máy bay xa thoảng nhẹ có kiểm soát (`SFX-14` `-28 dB`, công khai âm thanh thiết kế).
 - **Lời dẫn (Narration):**
   > By March nineteen sixty-four, the South Vietnamese government had begun reorganizing the program. [F-06]
@@ -206,7 +206,7 @@
   > Its name was Bến Tượng. [I-11]
 
 #### Beat `B13` (6:24.9 - 7:08.6) — Returning Home
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` (`Vùng 2: Bến Cát · Bến Tượng`, tỉnh Bình Dương phía Bắc Sài Gòn) → `VA-17b` `[T2-ILLUSTRATIVE]` + trục `FX-15` `92-DAY CAMPAIGN · MAY – SEPT 1964` → `VA-17f` `[T2-ILLUSTRATIVE]` (đánh chiếm vũ khí bên trong & phiên tòa tháng `8/1964`) → `VA-36` `[T2-ILLUSTRATIVE]` (một thiếu tướng VNCH & tỉnh trưởng bay trực thăng xuống đầu tháng `9/1964`) → `VA-28` `[T2-ILLUSTRATIVE]` (dỡ mái tôn, gỗ về xóm cũ — tạm bỏ số `85/201` trên thẻ cho tới khi đối chứng thêm nguồn `[6]` của `SRC-465`).
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` (`Vùng 2: Bến Cát · Bến Tượng`, tỉnh Bình Dương phía Bắc Sài Gòn) → `VA-17b` `[T2-ILLUSTRATIVE]` + trục `timeline` `92-DAY CAMPAIGN · MAY – SEPT 1964` → `VA-17f` `[T2-ILLUSTRATIVE]` (đánh chiếm vũ khí bên trong & phiên tòa tháng `8/1964`) → `VA-36` `[T2-ILLUSTRATIVE]` (một thiếu tướng VNCH & tỉnh trưởng bay trực thăng xuống đầu tháng `9/1964`) → `VA-28` `[T2-ILLUSTRATIVE]` (dỡ mái tôn, gỗ về xóm cũ — tạm bỏ số `85/201` trên thẻ cho tới khi đối chứng thêm nguồn `[6]` của `SRC-465`).
 - **Tín hiệu âm thanh (Audio Cue):** Căng thẳng đẩy lên đỉnh ở chiến dịch `92` ngày, hạ nhẹ ở cảnh các hộ dân dỡ nhà quay về (`BGM-22`, `-22 dB` → `-24 dB`).
 - **Lời dẫn (Narration):**
   > Bến Tượng had housed relocated families since nineteen sixty-two. [I-11]
@@ -218,7 +218,7 @@
   > The settlement built to separate villagers from the insurgency was coming apart. [I-11]
 
 #### Beat `B14` (7:08.6 - 7:54.0) — The Historical Verdict *(gồm `2.0 s` Khoảng lặng 4 · mốc `83.2%–92.0%`)*
-- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` (bản đồ kiểm soát lãnh thổ `1964` theo `FRUS I/84`: ghi rõ `~40% South Vietnamese territory` và `90% land area of Long An & Bình Dương` — đúng đơn vị diện tích) → `EP03_gfx09` (đối xứng sử học Việt Nam vs. 3 lớp kết luận *Pentagon Papers*) → `VA-16c` `[T1-ARCHIVE]` (trang `v` giải mật *Pentagon Papers*: đoạn `"fatally flawed in its conception"` rồi `FX-03` Spotlight + `FX-24` gạch chân đồng đúng 3 chữ `"case not proved"`, giữ tĩnh `2.0 s` khoảng lặng 4).
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-04_MAP_CH12` (bản đồ kiểm soát lãnh thổ `1964` theo `FRUS I/84`: ghi rõ `~40% South Vietnamese territory` và `90% land area of Long An & Bình Dương` — đúng đơn vị diện tích) → `EP03_gfx09` (đối xứng sử học Việt Nam vs. 3 lớp kết luận *Pentagon Papers*) → `VA-16c` `[T1-ARCHIVE]` (trang `v` giải mật *Pentagon Papers*: đoạn `"fatally flawed in its conception"` rồi `spotlight` Spotlight + `document-highlight` gạch chân đồng đúng 3 chữ `"case not proved"`, giữ tĩnh `2.0 s` khoảng lặng 4).
 - **Tín hiệu âm thanh (Audio Cue):** `BGM-22` lắng dần rồi rút sạch trước **`2.0 s` Khoảng lặng 4 (`SFX-25` `-36 dB`)**; cue nhạc kết `BGM-11` bắt đầu ngay sau khoảng lặng.
 - **Lời dẫn (Narration):**
   > [thoughtfully]

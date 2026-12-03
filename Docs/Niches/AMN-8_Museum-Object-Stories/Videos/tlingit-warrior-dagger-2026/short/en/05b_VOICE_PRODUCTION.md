@@ -36,7 +36,7 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 | **Alaska** | `uh-LASS-kuh` | `/əˈlæskə/` | Bang Hoa Kỳ vùng duyên hải Tây Bắc. |
 | **Cleveland** | `KLEEV-lund` | `/ˈkliːvlənd/` | Tên bảo tàng Cleveland Museum of Art. |
 | **nineteen sixteen** | `NAYN-teen SIKS-teen` | `/ˌnaɪnˈtiːn ˌsɪksˈtiːn/` | Năm bảo tàng nhận hiện vật `1916` (viết bằng chữ để TTS đọc đúng nhịp năm). |
-| **nineteen centimeters** | `NAYN-teen SEN-tuh-mee-terz` | `/ˌnaɪnˈtiːn ˈsɛntɪˌmiːtərz/` | Độ dài lưỡi thép `19,1 cm` (nói tròn tự nhiên `nineteen centimeters` trong thoại, giữ số lẻ `19.1 cm` trên thẻ hồ sơ `FX-21`). |
+| **nineteen centimeters** | `NAYN-teen SEN-tuh-mee-terz` | `/ˌnaɪnˈtiːn ˈsɛntɪˌmiːtərz/` | Độ dài lưỡi thép `19,1 cm` (nói tròn tự nhiên `nineteen centimeters` trong thoại, giữ số lẻ `19.1 cm` trên thẻ hồ sơ `end-card`). |
 
 ---
 
@@ -86,7 +86,7 @@ Lưu ý quy tắc Eleven v4 (`SRC-153`, `CH-8`): đặt phiên âm IPA giữa ha
 ### `B09` (`1:47 – 1:57`)
 > [calm, open] With an object like this, what says more—what it was made to do, or the meaning people placed on it?
 
-*(Beat `B10` `1:57 – 2:00`: không lời thoại — thẻ hồ sơ bảo tàng `FX-21` hiển thị `3 giây` trong khung chuẩn `3–4s` của `CH-9`.)*
+*(Beat `B10` `1:57 – 2:00`: không lời thoại — thẻ hồ sơ bảo tàng `end-card` hiển thị `3 giây` trong khung chuẩn `3–4s` của `CH-9`.)*
 
 ---
 

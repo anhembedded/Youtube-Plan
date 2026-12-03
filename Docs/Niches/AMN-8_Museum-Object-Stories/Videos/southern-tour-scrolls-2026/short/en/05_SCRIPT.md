@@ -83,7 +83,7 @@ Here, color comes after the emperor's consent.
 
 ### SC-12 (A)
 - **Lời đọc:** Objects of Asia. Each artifact, one thing most people miss. Follow for the stories behind museum objects.
-- **Hình và chữ trên màn hình:** the museum record end card `FX-21` over the pan (`CH-9`): fields `Artist` Wang Hui, `Date` about 1698, `Medium` ink and color on silk, `Height` 67.9 cm, `Accession` 1979.5a–d, `The Metropolitan Museum of Art`, `Research & editorial: Objects of Asia · Narration: AI voice`, the channel's promise line and `Follow Objects of Asia`
+- **Hình và chữ trên màn hình:** the museum record end card `end-card` over the pan (`CH-9`): fields `Artist` Wang Hui, `Date` about 1698, `Medium` ink and color on silk, `Height` 67.9 cm, `Accession` 1979.5a–d, `The Metropolitan Museum of Art`, `Research & editorial: Objects of Asia · Narration: AI voice`, the channel's promise line and `Follow Objects of Asia`
 - **Dữ kiện:** D-062, D-130; unsourced (k)
 
 ## 3. Sound and music

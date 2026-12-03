@@ -37,6 +37,15 @@ def _times(cues: Sequence[Cue]) -> list[tuple[str, float]]:
     return out
 
 
+def _ends(cues: Sequence[Cue]) -> list[float]:
+    """The second each word of the cues is done: the start of its neighbour in the cue, or the end of the cue for the last word."""
+    out = []
+    for cue in cues:
+        n = len(_tokens(cue.text))
+        out.extend(cue.start + (cue.end - cue.start) * (k + 1) / n for k in range(n))
+    return out
+
+
 class WordSceneAligner(SceneAligner):
     """The subtitles are a transcript of the script, so the words match one for one; a mismatch is an error naming the word. A scene starts at the second its
     first word is said (the first scene starts at 0) and ends where the next begins.
@@ -67,7 +76,7 @@ class WordSceneAligner(SceneAligner):
         ends = starts[1:] + [cues[-1].end + tail]
         return [SceneSpan(n, s, e) for n, s, e in zip(names, starts, ends)]
 
-    def time_of(self, phrase: str, scene_text: str, span: SceneSpan, cues: Sequence[Cue]) -> float:
+    def time_of(self, phrase: str, scene_text: str, span: SceneSpan, cues: Sequence[Cue], end: bool = False) -> float:
         words, target = _tokens(scene_text), _tokens(phrase)
         norm = [_norm(w) for w in words]
         want = [_norm(w) for w in target]
@@ -76,4 +85,4 @@ class WordSceneAligner(SceneAligner):
             raise AudioError(f"the phrase {phrase!r} is not in the scene text", scene=span.name, fix="use words that appear in the voice-over of that scene")
         spoken = _times(cues)
         first = bisect_left([t for _, t in spoken], span.start - 1e-9)
-        return spoken[first + k][1]
+        return _ends(cues)[first + k + len(want) - 1] if end else spoken[first + k][1]

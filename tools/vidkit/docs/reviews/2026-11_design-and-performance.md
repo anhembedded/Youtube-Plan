@@ -47,15 +47,15 @@ Thời gian vẽ chia theo phép tính của Pillow (cùng lượt đo 702 khung
 ### 2.3 Thời gian vẽ theo lớp
 | Lớp | Dự án mẫu 1080 × 1920: phần thời gian, ms mỗi lần vẽ | `VP-001_en`: phần thời gian, ms mỗi lần vẽ |
 | :--- | :-: | :-: |
-| `InfoCard` (FX-07, 09, 10) | 37,2 %; 93,4 | 3,0 %; 11,0 |
-| `SplitCompare` (FX-06) | 21,0 %; 80,0 | 30,1 %; 172,2 |
-| `ImageLayer` (FX-01) | 19,8 %; 69,4 | 6,4 %; 106,7 |
-| `PanTiltReveal` (FX-02) | 12,7 %; 56,1 | 44,7 %; 66,2 |
-| `Spotlight` (FX-03) | 3,5 %; 33,0 | 1,5 %; 35,4 |
-| `Timeline` (FX-15) | 3,3 %; 44,8 | 4,0 %; 55,9 |
-| `SubtitleLayer` (FX-14) | 2,4 %; 3,1 | 6,4 %; 7,3 |
-| `MapJourney` (FX-08) | không có | 2,8 %; 70,6 |
-| `Loupe` (FX-05) | không có | 1,1 %; 22,8 |
+| `InfoCard` (`info-card`, 09, 10) | 37,2 %; 93,4 | 3,0 %; 11,0 |
+| `SplitCompare` (`split-compare`) | 21,0 %; 80,0 | 30,1 %; 172,2 |
+| `ImageLayer` (`micro-push`) | 19,8 %; 69,4 | 6,4 %; 106,7 |
+| `PanTiltReveal` (`pan-and-tilt-reveal`) | 12,7 %; 56,1 | 44,7 %; 66,2 |
+| `Spotlight` (`spotlight`) | 3,5 %; 33,0 | 1,5 %; 35,4 |
+| `Timeline` (`timeline`) | 3,3 %; 44,8 | 4,0 %; 55,9 |
+| `SubtitleLayer` (`subtitles`) | 2,4 %; 3,1 | 6,4 %; 7,3 |
+| `MapJourney` (`map-journey`) | không có | 2,8 %; 70,6 |
+| `Loupe` (`loupe-inset`) | không có | 1,1 %; 22,8 |
 | `SourceLineLayer`, `TextLayer` | 0,3 %; dưới 0,5 | 0,2 %; dưới 0,5 |
 
 `VP-001_en` vẽ trung bình 121,4 ms mỗi khung (363 khung được đo). Con số cơ sở ghi ở EPIC-009R cho cùng video là khoảng 124 ms mỗi khung: ở khổ thật, đường Pillow một tiến trình chưa nhanh hơn trước EPIC-014 một cách đo được.
@@ -94,8 +94,8 @@ Mỗi vấn đề chỉ nêu chỗ đau và nguyên nhân; cách sửa nằm ở
 | ID | Vấn đề | Bằng chứng | Hậu quả |
 | :--- | :--- | :--- | :--- |
 | PRB-13 | Lấy mẫu ảnh chiếm phần lớn thời gian và không có bản nháp khổ nhỏ | Đo: `resize` 49 % ở dự án mẫu; ba lớp lấy mẫu chiếm 81 % ở `VP-001_en`, 56 đến 172 ms mỗi lần vẽ. `--quality sample` chỉ đổi bộ mã hóa, không đổi khổ vẽ | Xem thử một lần cắt cũng tốn như bản cuối |
-| PRB-14 | Nội dung đứng yên vẫn bị vẽ lại ở mọi khung | Đo: `InfoCard` 93 ms mỗi lần vẽ ở 1080 × 1920 (nền thẻ, làm mờ quầng sáng trên cả khung, từng dòng chữ), `Spotlight` 33 đến 35 ms, `Timeline` 45 đến 56 ms; `gaussian_blur` 26 % tổng thời gian. Đọc mã: phụ đề vẽ lại ở mỗi bước mờ dần vì khóa đệm chứa độ mờ (`subtitle_layer.py`, `_render`); mặt nạ tối viền của FX-17 dựng lại mỗi khung | Một thẻ hiện 5 giây tốn như 150 khung hình khác nhau |
-| PRB-15 | `FootageLayer` làm bẩn bộ đệm của bộ lấy mẫu | Đọc mã (`footage_layer.py`, `draw`): mỗi khung tạo một `Picture` mới, mà bộ đệm 16 chỗ của bộ lấy mẫu lấy khóa theo danh tính của `Picture`; ảnh còn bị đổi RGB sang RGBA rồi lại sang RGB. Chưa đo (hai dự án đo không có FX-17) | Trong cảnh có phim tư liệu, bản chuẩn bị sẵn của ảnh tĩnh bị đẩy khỏi bộ đệm và phải làm lại |
+| PRB-14 | Nội dung đứng yên vẫn bị vẽ lại ở mọi khung | Đo: `InfoCard` 93 ms mỗi lần vẽ ở 1080 × 1920 (nền thẻ, làm mờ quầng sáng trên cả khung, từng dòng chữ), `Spotlight` 33 đến 35 ms, `Timeline` 45 đến 56 ms; `gaussian_blur` 26 % tổng thời gian. Đọc mã: phụ đề vẽ lại ở mỗi bước mờ dần vì khóa đệm chứa độ mờ (`subtitle_layer.py`, `_render`); mặt nạ tối viền của `footage-clip` dựng lại mỗi khung | Một thẻ hiện 5 giây tốn như 150 khung hình khác nhau |
+| PRB-15 | `FootageLayer` làm bẩn bộ đệm của bộ lấy mẫu | Đọc mã (`footage_layer.py`, `draw`): mỗi khung tạo một `Picture` mới, mà bộ đệm 16 chỗ của bộ lấy mẫu lấy khóa theo danh tính của `Picture`; ảnh còn bị đổi RGB sang RGBA rồi lại sang RGB. Chưa đo (hai dự án đo không có `footage-clip`) | Trong cảnh có phim tư liệu, bản chuẩn bị sẵn của ảnh tĩnh bị đẩy khỏi bộ đệm và phải làm lại |
 | PRB-16 | Dựng song song không dùng hết máy và chưa tỉ lệ với số tiến trình | Đo: 3 tiến trình cho 2,44 lần và chỉ dùng 79 % của 4 nhân; thêm tiến trình thứ tư nhanh hơn 13 %. Đọc mã: `workers_for` (`project/impl/cli.py:38-46`) chọn một nửa số luồng trên máy nhiều hơn 4 luồng (12 luồng thì 6 tiến trình), mỗi tiến trình vẽ chỉ chạy một luồng; card đồ họa chỉ làm việc mã hóa, không vẽ. Mỗi khung (6,2 MB) đi từ tiến trình con về tiến trình cha bằng `pickle`, rồi đi tiếp qua ống vào ffmpeg; chưa tách được phần của việc chuyển khung và phần của bộ mã hóa | Owner thấy khi dựng không tài nguyên nào chạy hết (chat 2026-11-17): trên máy 12 luồng, tối đa khoảng một nửa CPU được dùng để vẽ; thêm nhân không thêm tốc độ tương ứng; video dài 8 đến 15 phút (D-114) chịu nặng nhất |
 | PRB-17 | Hậu kiểm giải mã cả tệp một lần cho mỗi câu hỏi | Đo: 16,1 s cho video 23,4 s. Đọc mã: `ffmpeg_meter.py` chạy 5 lượt (độ lớn, khoảng lặng, độ sáng, khung đen, khung đứng); tờ ghép chạy một tiến trình ffmpeg cho mỗi khung. D-116 mục 3 đã định gộp vào một lượt nhưng mới bỏ được lượt đo lặp | Thời gian hậu kiểm tăng theo độ dài video (chưa đo trên video dài) |
 

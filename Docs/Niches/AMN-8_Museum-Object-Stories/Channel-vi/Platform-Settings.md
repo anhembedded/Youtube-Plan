@@ -516,7 +516,7 @@ Không xuất bản nếu còn trường bắt buộc chưa điền, quyền s�
 - [ ] Kiểm tra nhãn AI theo từng nền tảng.
 - [ ] Kiểm tra bản dựng trên điện thoại.
 - [ ] Kiểm tra tình trạng Copyright Checks và hạn chế phân phối nếu có.
-- [ ] Xác nhận `FX-21` đúng quy chuẩn.
+- [ ] Xác nhận `end-card` đúng quy chuẩn.
 - [ ] Owner phê duyệt chuyển Private sang Public hoặc Schedule.
 
 ---

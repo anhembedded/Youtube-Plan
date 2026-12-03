@@ -12,7 +12,7 @@
 ## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
 
 ### Phương án Giọng đọc (Owner đã chọn `VD-04`):
-- [x] Giọng đọc AI (ElevenLabs `eleven_v3` / `eleven_v4` tiếng Việt — khai báo AI trên thẻ `FX-21` và nhãn nền tảng theo `CH-5`, `CH-9`, `VD-04`).
+- [x] Giọng đọc AI (ElevenLabs `eleven_v3` / `eleven_v4` tiếng Việt — khai báo AI trên thẻ `end-card` và nhãn nền tảng theo `CH-5`, `CH-9`, `VD-04`).
 - [ ] Giọng đọc người thật / Owner tự thu (không áp dụng cho tập này theo lựa chọn ngày 2026-11-25).
 
 ### Thông số Kỹ thuật (Theo ngoại lệ giọng [`VD-03`](../../DECISIONS.md)):
@@ -48,7 +48,7 @@
   - Dùng thẻ Audio Tag ngoặc vuông `[ ]` hợp lệ chuẩn Eleven v3/v4 (`[calm, dry, slightly provocative]`, `[wry, steady]`, `[steady, clear]`, `[observant, slightly sarcastic]`, `[dry, pointed]`, `[steady, matter-of-fact]`, `[observant, sharp]`, `[cold, sarcastic]`, `[dry, candid]`, `[steady, informative]`, `[low, steady]`, `[quietly, candid]`, `[quietly, cold]`, `[low, somber]`, `[calm, curious]`, `[short pause]`) để giữ đúng sắc thái `VD-03` (sắc lạnh, tỉnh táo, châm biếm nhẹ từ sự thật). Không dùng các thẻ bị cấm về hơi thở hoặc cảm xúc giả (đã kiểm bằng `.github/scripts/strip_voice_tags.py`). Nếu giọng AI tiếng Việt đọc thành tiếng hoặc bị gượng ở thẻ nào khi chạy thử mẫu, Owner gỡ thẻ `[…]` đó và giữ lại văn bản sạch + dấu câu tự nhiên.
 - **Chuẩn Khoảng lặng chính xác cho Tầng 8 (`video-retime`):**
   - `[Ghi chú dựng — Khoảng lặng 1 (duy nhất theo Profile A)]: Chèn/giữ đúng 1.0 s Room Tone (-36 dBFS) sau câu cuối của Beat B08 ("Bên dưới là một cỗ máy thu ngân.") trước khi vào B09.`
-  - `[Ghi chú dựng — Thẻ kết FX-21]: Sau câu hỏi cuối ở B09 ("Có chi tiết nào trông quen hệt đồ bày tủ nhà xưa không?"), giữ 3.5 s thẻ hồ sơ im lặng không lời đọc và không SFX theo D-156.`
+  - `[Ghi chú dựng — Thẻ kết `end-card`]: Sau câu hỏi cuối ở B09 ("Có chi tiết nào trông quen hệt đồ bày tủ nhà xưa không?"), giữ 3.5 s thẻ hồ sơ im lặng không lời đọc và không SFX theo D-156.`
 
 ---
 
@@ -88,7 +88,7 @@
 > **B09 (`1:49 – 2:00`):**
 > [calm, curious] Nhìn kỹ từng món trên khay này. Có chi tiết nào trông quen hệt đồ bày tủ nhà xưa không?
 
-*(Ghi chú dựng `vidkit` — KHÔNG đưa vào TTS: nối tiếp `3.5 s` thẻ hồ sơ `FX-21` im lặng, không lời đọc, không SFX theo `D-156`.)*
+*(Ghi chú dựng `vidkit` — KHÔNG đưa vào TTS: nối tiếp `3.5 s` thẻ hồ sơ `end-card` im lặng, không lời đọc, không SFX theo `D-156`.)*
 
 ---
 

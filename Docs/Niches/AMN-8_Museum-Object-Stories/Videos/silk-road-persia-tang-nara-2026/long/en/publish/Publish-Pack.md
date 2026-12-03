@@ -93,7 +93,7 @@ Between the Nara mask, the silver cup, and the angular harp, which connection su
 ## 6. CTA và màn hình kết
 
 - **Hành động / lý do:** Một câu hỏi mở duy nhất neo thẳng vào 3 vật chứng (`CH-12`, `D-054`), không dùng *"comment/like/subscribe"* hay khuôn *"Next time you see..."* (`D-061`).
-- **Thẻ nguồn chọn lọc:** Hiển thị đủ 5 mã bảo tàng CMA + kích thước + ghi chú CC0/PD (CMA, The Met, Wikimedia, Tokyo Imperial Museum 1900, Natural Earth) & AI voice trên thẻ hai lớp `FX-21` (`VA-22`).
-- **Trong video:** Câu hỏi hiển thị ở `S76` (`8:01.5–8:07.0`, căn trái `VA-22a`), nối tiếp bằng `~3.1 s` thẻ `FX-21` im lặng hoàn toàn (`8:07.0–8:10.1`, `0` VO, `0` SFX theo `[D-156]`), chỉ giữ nhạc nền `BGM-05` tan êm.
+- **Thẻ nguồn chọn lọc:** Hiển thị đủ 5 mã bảo tàng CMA + kích thước + ghi chú CC0/PD (CMA, The Met, Wikimedia, Tokyo Imperial Museum 1900, Natural Earth) & AI voice trên thẻ hai lớp `end-card` (`VA-22`).
+- **Trong video:** Câu hỏi hiển thị ở `S76` (`8:01.5–8:07.0`, căn trái `VA-22a`), nối tiếp bằng `~3.1 s` thẻ `end-card` im lặng hoàn toàn (`8:07.0–8:10.1`, `0` VO, `0` SFX theo `[D-156]`), chỉ giữ nhạc nền `BGM-05` tan êm.
 - **Khi đăng (YouTube End-Screen `AA-24`):** Gắn `1–2` thẻ End-Screen YouTube ở nửa phải (`x=1228..1920`) trong khoảng **`10–14 s` cuối (`7:56–8:10`, gồm cuối `S75`, `S76`, `S77`)** — vùng này đã giữ trống hoàn toàn trên cả `VA-22a` và `VA-22`.
 - **Kiểm tra:** Vùng End-Screen không đè chữ, phụ đề hoặc thông tin ghi công; kiểm tra trực quan trên màn hình trước khi xuất bản.

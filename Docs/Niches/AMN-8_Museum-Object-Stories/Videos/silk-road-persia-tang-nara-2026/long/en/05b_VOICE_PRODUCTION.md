@@ -63,7 +63,7 @@
 | :--- | :---: | :---: | :--- |
 | **Khoảng lặng 1** | Cuối phần đầu `B08` (`"...only part of this exchange."`) | **`1.5 s`** | Chèn `1.5 s` giữ Room Tone `-36 dB` giữa Track A và Track B bằng `video-retime` để mắt soi cận hoa văn chạm bạc trên `VA-02` trước câu chuyển sang dàn nhạc. |
 | **Khoảng lặng 2** | Cuối cao trào `B19` (`"...still be recognized in Japanese wood."`) | **`2.0 s`** | Chèn `2.0 s` giữ Room Tone `-36 dB` giữa Track B và Track C ngay sau phát hiện Bo Lawergren trước khi `B20` mở mạch đối chiều gốm TK 9. |
-| **Thẻ Kết Im lặng `FX-21`** | Cuối `B23` (`"...which connection surprised you most?"` → hết video) | **`3.5 s`** | **Không VO, không SFX (`D-156`)**: kết thúc Track C trước `3.5 s` cuối cùng của video (`8:07.5–8:11.0`) trên thẻ `FX-21`, vùng phải chừa sẵn cho YouTube End-Screen suốt `15 s` cuối (`7:56–8:11`). |
+| **Thẻ Kết Im lặng `end-card`** | Cuối `B23` (`"...which connection surprised you most?"` → hết video) | **`3.5 s`** | **Không VO, không SFX (`D-156`)**: kết thúc Track C trước `3.5 s` cuối cùng của video (`8:07.5–8:11.0`) trên thẻ `end-card`, vùng phải chừa sẵn cho YouTube End-Screen suốt `15 s` cuối (`7:56–8:11`). |
 
 ---
 

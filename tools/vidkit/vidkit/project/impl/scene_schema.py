@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from vidkit.core import VidkitError
 
+from ..models.fx_names import FX_NAMES
 from ..models.scene_keys import (
     CAMERA_KEY_KEYS,
     CAMERA_KEYS,
@@ -89,10 +90,11 @@ def _object_schema(specs: tuple[KeySpec, ...], extra_props: dict[str, dict] | No
 
 def _layer_schema() -> dict:
     common = {s.name: _key_to_schema(s) for s in COMMON_LAYER_KEYS}
-    common["fx"] = {"enum": sorted(code for code, _ in FX_KEYS), "description": "Mã hiệu ứng hình ảnh."}
+    names = {code: name for name, code in FX_NAMES}
+    common["fx"] = {"enum": sorted({*(code for code, _ in FX_KEYS), *(names[c] for c, _ in FX_KEYS if c in names)}), "description": "Tên hoặc mã hiệu ứng hình ảnh."}
     branches = [
         {
-            "if": {"properties": {"fx": {"const": code}}, "required": ["fx"]},
+            "if": {"properties": {"fx": {"enum": [code, names[code]] if code in names else [code]}}, "required": ["fx"]},
             "then": {"properties": {s.name: _key_to_schema(s) for s in fx_keys(code)}},
         }
         for code, _ in sorted(FX_KEYS)
@@ -168,7 +170,8 @@ def _sections() -> dict[str, tuple[str, tuple[KeySpec, ...]]]:
 def _spec_row(s: KeySpec) -> str:
     default = "—" if s.default is None else f"`{s.default}`"
     choices = "" if not s.choices else f" (chọn: {', '.join(f'`{c}`' for c in s.choices)})"
-    return f"| `{s.name}` | `{s.kind}` | {default} | {s.doc}{choices} |"
+    unit = f" Đơn vị: {s.unit}." if s.unit else ""
+    return f"| `{s.name}` | `{s.kind}` | {default} | {s.doc}{choices}{unit} |"
 
 
 def _table_lines(heading: str, specs: tuple[KeySpec, ...]) -> list[str]:
@@ -199,7 +202,7 @@ def describe_markdown() -> str:
 
 def _spec_dicts(specs: tuple[KeySpec, ...]) -> list[dict]:
     return [
-        {"name": s.name, "kind": s.kind, "default": s.default, "choices": list(s.choices), "doc": s.doc}
+        {"name": s.name, "kind": s.kind, "default": s.default, "choices": list(s.choices), "doc": s.doc, "unit": s.unit}
         for s in specs
     ]
 
@@ -225,13 +228,14 @@ def describe_text(target: str | None = None, all_keys: bool = False) -> tuple[st
     up = key.upper()
     if low in secs:
         title, specs = secs[low]
-        lines = [f"{low}: {title}", *[f"  {s.name} ({s.kind}): {s.doc}" for s in specs]]
+        lines = [f"{low}: {title}", *[f"  {s.name} ({s.kind}{', ' + s.unit if s.unit else ''}): {s.doc}" for s in specs]]
         return "\n".join(lines), {"target": low, "title": title, "keys": _spec_dicts(specs)}
+    up = next((code for name, code in FX_NAMES if name.upper() == up), up)
     code = next((c for c in fx_codes if c.upper() == up), None)
     if code is not None:
         up = code
         specs = fx_keys(up)
-        lines = [f"{up} (plus common layer keys):", *[f"  {s.name} ({s.kind}): {s.doc}" for s in specs]]
+        lines = [f"{up} (plus common layer keys):", *[f"  {s.name} ({s.kind}{', ' + s.unit if s.unit else ''}): {s.doc}" for s in specs]]
         return "\n".join(lines), {"target": up, "keys": _spec_dicts(specs), "common_layer_keys": _spec_dicts(COMMON_LAYER_KEYS)}
     known = ", ".join([*secs.keys(), *fx_codes])
     raise VidkitError(f"unknown describe target {target!r}", fix=f"choose one of: {known}")

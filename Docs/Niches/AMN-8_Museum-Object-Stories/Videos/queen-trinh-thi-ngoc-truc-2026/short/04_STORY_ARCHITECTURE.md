@@ -40,7 +40,7 @@
 | **`PH-3` (`CONTEXT`)** | The Woman Behind the Statue | `0:35 – 1:05` | `30s` (25,0%) | Kể gọn thân thế và biến cố `1630` (biến cố $\rightarrow$ phản ứng $\rightarrow$ hệ quả) mà vẫn giữ pho tượng làm nhân vật thị giác xuyên suốt. | Giữ máy trên `VA-01` (gương mặt khi nói gia đình $\rightarrow$ áo rồng phượng khi nói ngôi Hoàng hậu `1630` $\rightarrow$ khung tĩnh khi nói phản ứng triều đình). |
 | **`PH-4a` (`SHIFT`)** | A Different Chapter | `1:05 – 1:25` | `20s` (16,7%) | Cầu nối cảm xúc chuyển sang không gian cửa Phật, gắn với chùa Bút Tháp (`1647`) và con gái Lê Thị Ngọc Duyên. | Chùa Bút Tháp (`VA-09` lan can đá `1647`) $\rightarrow$ Tượng Công chúa Lê Thị Ngọc Duyên (`VA-02`). |
 | **`PH-4b` (`SYNTHESIS`)** | Understanding the Object | `1:25 – 1:48` | `23s` (19,2%) | Cao trào nhận thức: giải thích truyền thống *tượng hậu Phật*, đối chứng có chọn lọc để thấy đây là truyền thống chứ không phải ngoại lệ, rồi trở lại `VA-01`. | Tượng hậu Phật Quận chúa Yên (`VA-08`) $\rightarrow$ Trở lại toàn cảnh `VA-01` (chùa Mật Sơn $\rightarrow$ BTMV `1992`) + chuông `SFX-08` + **Khoảng lặng 2**. |
-| **`PH-5` (`RETURN`)** | A New Way to See | `1:48 – 2:00` | `12s` (10,0%) | Kết thúc tổng hợp (không ép chọn nhị nguyên), trả người xem về lại chính pho tượng (`AX-7`) và hiện thẻ hồ sơ 2 lớp (`CH-9`). | Toàn cảnh `VA-01` đẩy zoom êm vào gương mặt & tư thế $\rightarrow$ Thẻ hồ sơ bảo tàng `FX-21` (`VA-05`). |
+| **`PH-5` (`RETURN`)** | A New Way to See | `1:48 – 2:00` | `12s` (10,0%) | Kết thúc tổng hợp (không ép chọn nhị nguyên), trả người xem về lại chính pho tượng (`AX-7`) và hiện thẻ hồ sơ 2 lớp (`CH-9`). | Toàn cảnh `VA-01` đẩy zoom êm vào gương mặt & tư thế $\rightarrow$ Thẻ hồ sơ bảo tàng `end-card` (`VA-05`). |
 
 ---
 
@@ -61,7 +61,7 @@
 | **`B07`** | `PH-4a` | `1:05 – 1:25` (`20s`) | Mở cầu nối chuyển giai đoạn sang cửa Phật (không suy diễn tâm lý), giới thiệu pháp hiệu Pháp Tính và việc cùng con gái Công chúa Lê Thị Ngọc Duyên trùng tu chùa Bút Tháp năm `1647` (`VA-09` lan can đá `1647`, `VA-02` tượng con gái). | Chuyển mạch cảm xúc êm ái sang chương cuối đời và mở rộng không gian văn hóa chùa Bút Tháp. | `F-07` |
 | **`B08`** | `PH-4b` | `1:25 – 1:48` (`23s`) | Giải thích định nghĩa *tượng hậu Phật* (minh họa 1 tượng đối chứng `VA-08` để thấy đây là một truyền thống), quay lại `VA-01` xác nhận gốc chùa Mật Sơn $\rightarrow$ BTMV (`1992`), và liên kết trực tiếp định nghĩa ấy với hình tượng Hoàng hậu trong không gian Phật giáo; kết thúc bằng **Khoảng lặng 2**. | Cao trào nhận thức (Epiphany): giải mã trọn vẹn câu hỏi đầu phim bằng chính dữ kiện vừa quan sát. | `F-02`, `F-08`, `I-01` |
 | **`B09`** | `PH-5` | `1:48 – 1:55` (`7s`) | Giữ toàn cảnh `VA-01` và nhấn vào gương mặt, tư thế: đúc kết nhận thức tổng hợp (*chính sự hiện diện của cả hai thế giới mới là điều khiến pho tượng đáng nhìn lâu hơn*). | Trả người xem về với hiện vật với một cách nhìn mới hoàn chỉnh (`AX-7`). | `I-01`, `I-02` |
-| **`B10`** | `PH-5` | `1:55 – 2:00` (`5s`) | Hiện thẻ hồ sơ bảo tàng 2 lớp `FX-21` (`VA-05`: Tên, chất liệu, `111 cm`, Bảo tàng Mỹ thuật VN, gốc chùa Mật Sơn; tách gạch ngang với dòng nghiên cứu & giọng AI). | Khóa dấu hiệu tin cậy (`CH-9`, `AX-8`) và để lại dư âm. | `F-01`, `F-02` |
+| **`B10`** | `PH-5` | `1:55 – 2:00` (`5s`) | Hiện thẻ hồ sơ bảo tàng 2 lớp `end-card` (`VA-05`: Tên, chất liệu, `111 cm`, Bảo tàng Mỹ thuật VN, gốc chùa Mật Sơn; tách gạch ngang với dòng nghiên cứu & giọng AI). | Khóa dấu hiệu tin cậy (`CH-9`, `AX-8`) và để lại dư âm. | `F-01`, `F-02` |
 
 ---
 

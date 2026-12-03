@@ -43,7 +43,7 @@ flowchart LR
   T --> C["TextOverlapRule: bounds của chữ giao nhau hay chạm dải phụ đề"]
   S --> D["TransitionFloorRule: min_luma của chuyển cảnh"]
   T --> E["UnknownLayerRule: lớp known = False"]
-  T --> F["FootageFitRule: FX-17 đúng fit của gói"]
+  T --> F["FootageFitRule: `footage-clip` đúng fit của gói"]
   A --> F["Finding: mã, thông điệp, cảnh, giây"]
   B --> F
   C --> F
@@ -61,11 +61,11 @@ flowchart LR
 | `SourceLineRule` | `check` | mỗi lớp ảnh phải có `source` khác rỗng và một lớp `source_line` cùng cảnh, cùng chữ, phủ hết khoảng hiện của ảnh; thấy cả lớp trong cảnh nối tiếp | — |
 | `SubjectRule(ctx, pointers, step=0.25)`, `SafeAreaRule(ctx, area, pointers, step=0.25)`, `ContrastRule(ctx, minimum, pointers, ring=6, probes=12)`, `GlyphRule(ctx, motion_texts, pointers)` | `LINT-SUBJECT` (chữ đè vùng `subjects`), `LINT-SAFE-AREA` (chữ vào dải nền tảng che), `LINT-CONTRAST` (một thời điểm mỗi lớp `glyph_only`: vẽ lớp trên nền đen và nền trắng lấy nét chữ, màu chữ, viền, nền là trung vị độ sáng trong vành `ring`; đạt khi tỉ số WCAG ≥ min hoặc có viền đạt; bỏ qua lúc có lớp chuyển động), `LINT-GLYPH` (ký tự thiếu ở mọi phông của `faces()`); `pointers` là `id(lớp) -> "<tệp>#<pointer>"`; mỗi `Finding` có `pointer`, `fix` (VK-108) | `ValueError` khi giới hạn sai |
 | `ink_rects(layer, local_t, ctx, size)`, `items(scene)` | hàm chung: hộp mực của lớp bản đồ (`TextOverlapRule` và `video-frame --info` dùng cùng hàm, VK-107); mọi lớp với giây của video (`qa.Item`) | — |
-| `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây **và tại lúc mỗi chữ xuất hiện** (nên chữ ngắn không bị sót), `bounds` của các lớp chữ, nhãn/thẻ bản đồ `MapPlate.label_rects` (`VK-88`, D-154), hộp `FootageLayer.text_rects` (`layout_boxes`, VK-91 — kiểm cả va chạm với phụ đề `FX-14` và `band`), và dòng nguồn đang hiện không được giao nhau; mỗi cặp báo một lần ở **giây lấy mẫu đầu tiên thấy chồng** | `ValueError` khi `step <= 0` |
+| `TextOverlapRule(ctx, step=0.25, band=None)` | `check` | mỗi `step` giây **và tại lúc mỗi chữ xuất hiện** (nên chữ ngắn không bị sót), `bounds` của các lớp chữ, nhãn/thẻ bản đồ `MapPlate.label_rects` (`VK-88`, D-154), hộp `FootageLayer.text_rects` (`layout_boxes`, VK-91 — kiểm cả va chạm với phụ đề `subtitles` và `band`), và dòng nguồn đang hiện không được giao nhau; mỗi cặp báo một lần ở **giây lấy mẫu đầu tiên thấy chồng** | `ValueError` khi `step <= 0` |
 | `TransitionFloorRule(floor)` | `check` | mỗi `Join` **có chồng khung (`frames` ≥ 1)** mà chuyển cảnh khai `min_luma` dưới `floor` là một phát hiện (kênh giữ trên 26 của 255; độ sáng tính theo trọng số 0,299/0,587/0,114; cắt cứng thì không có chuyển cảnh để kiểm; **chuỗi lồng trong chuỗi chưa được duyệt**, chỉ các `Join` của cảnh ngoài; khung tối nhất thực tế của một chuyển cảnh N khung sáng hơn sàn vì không có khung nào đúng `u = 0,5`, nên quy tắc thận trọng) | — |
 | `UnknownLayerRule` | `check` | mỗi lớp `known = False` là một cảnh báo | — |
-| `FootageFitRule(required_fit='contain')` | `check` | kiểm từng lớp `FX-17` dùng đúng chế độ `fit` của gói ngách; lệch chế độ trả `Finding` mức `warning` để tương thích gói cũ | — |
-| `MapContentRule(min_seconds=3.0)` | `check` | Báo lỗi tấm FX-08 trống theo ngưỡng hiện có. Bản đồ định vị có tiêu đề và nhãn vị trí hoặc dòng giải thích không cần chuyển động hay thẻ lặp. Quy tắc không kiểm độ rõ hay diễn giải. | — |
+| `FootageFitRule(required_fit='contain')` | `check` | kiểm từng lớp `footage-clip` dùng đúng chế độ `fit` của gói ngách; lệch chế độ trả `Finding` mức `warning` để tương thích gói cũ | — |
+| `MapContentRule(min_seconds=3.0)` | `check` | Báo lỗi tấm `map-journey` trống theo ngưỡng hiện có. Bản đồ định vị có tiêu đề và nhãn vị trí hoặc dòng giải thích không cần chuyển động hay thẻ lặp. Quy tắc không kiểm độ rõ hay diễn giải. | — |
 | `FactsChecker`, `ProbeFactsChecker` | `check(path, composition)` | khổ, fps, thời lượng sai quá một khung, số luồng | lỗi của `MediaProbe` |
 | `StoryboardSheet` (cổng), `PillowStoryboardSheet(per_page=24, thumb_width=360, columns=None)` (D-180, VK-101) | `make(frames, out, banner)` | vẽ tờ `storyboard_01.png`... (tối đa 24 khung/trang, 6 cột dọc hoặc 4 cột ngang, nhãn dưới khung, dải đỏ đầu trang khi có `banner`) | `ValueError` |
 
@@ -102,7 +102,7 @@ Kiểm đột biến: sau rà soát độc lập, 38 đột biến được th�
 | VK-16 | `SourceLineRule` | hai ca nguồn |
 | VK-28 | cả bộ quy tắc, `RuleLinter` | `test_the_linter_joins_the_findings_of_all_rules` và các ca trên |
 | VK-84 | `FootageFitRule` | `TestFootageFitRule` (`test_lint_rules.py`), `lint_rules` (`test_niche_pack.py`) |
-| VK-91 | `TextOverlapRule` vs `FX-14` & `layout_boxes`, `MapContentRule` | `test_text_overlap_rule_catches_fx14_subtitles_band_and_dateline_against_layout_boxes` (`test_footage_rgba_and_boxes.py`) |
+| VK-91 | `TextOverlapRule` vs `subtitles` & `layout_boxes`, `MapContentRule` | `test_text_overlap_rule_catches_fx14_subtitles_band_and_dateline_against_layout_boxes` (`test_footage_rgba_and_boxes.py`) |
 
 ## 9. Chuyển từ mã hiện nay
 | Mã hiện nay | Đích trong `qa` | Giữ, tránh |
@@ -161,7 +161,7 @@ classDiagram
 | 2026-11-15 | Rà soát độc lập EPIC-014B (D-070, D-116): bộ đo một lượt có bộ nhớ đệm và trích xuất khung hình song song | 0 chặn, 1 cần sửa: `FfmpegMeter` lưu đệm `(path, size, mtime_ns)` tránh đo lại tệp không đổi; `FrameGrabber.grab_many` chạy song song đa luồng giảm thời gian vẽ tờ ghép từ ~4 s xuống ~1,2 s | Đạt; bốn tầng test và test hợp đồng xanh hoàn toàn |
 
 ## 13. Nhãn bản đồ động (VK-97)
-`TextOverlapRule` cảnh báo (`warning`) khi hộp `stop_*` của một FX-17 chạm `title_cartouche`, `compass_scale` hoặc `legend_box` của cùng lớp.
+`TextOverlapRule` cảnh báo (`warning`) khi hộp `stop_*` của một `footage-clip` chạm `title_cartouche`, `compass_scale` hoặc `legend_box` của cùng lớp.
 
 ## 14. Hàng giao video (VK-105, [D-186](../../../../Docs/Decisions/D-186_vidkit-mkv-subtitle-delivery-design.md))
 

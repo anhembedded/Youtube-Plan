@@ -24,7 +24,7 @@
 
 | # | Vấn đề | Ví dụ | Hệ quả khi AI viết cảnh | Task |
 | :-: | :--- | :--- | :--- | :-: |
-| 1 | Hiệu ứng gọi bằng số | `"fx": "FX-07"`, `"FX-19"` | Phải tra bảng mới biết là chú thích hay dòng nguồn; dễ chọn nhầm | E |
+| 1 | Hiệu ứng gọi bằng số | `"fx": "info-card"`, `"source-tag"` | Phải tra bảng mới biết là chú thích hay dòng nguồn; dễ chọn nhầm | E |
 | 2 | Hai hệ đơn vị trong một tệp | `"x": 960, "w": 1920` (pixel) bên cạnh `"y": 0.76` (tỉ lệ) | Đổi sang khổ dọc 9:16 là hỏng; dễ trộn lẫn hai hệ | E |
 | 3 | Thời gian ghi cứng bằng giây | `"span": [6.8, "end"]`, `[-0.3, 14.3]` | Đổi giọng đọc là mọi mốc lệch; không gắn được với câu thoại hay beat | F |
 | 4 | Lặp lại mặc định ở từng lớp | `"size": 24, "edge": 0.0, "panel": false` | Tệp dài; sửa phong cách kênh phải sửa hàng trăm chỗ | E |
@@ -74,9 +74,9 @@
 | [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | `shots` mặc định và lệnh chuyển cảnh cũ (`Execution` · Reasoning: `High`) | E, F | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-039B](completed/EPIC-039B_review-design.md) | Rà độc lập D-205 (`Review` · Reasoning: `Medium`) | A | 🟡 | ✅ Done (2026-12-03) |
 | [EPIC-039C](completed/EPIC-039C_spike-infrastructure.md) | Đo lớp nền thay thế (`Research` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-12-03) |
-| [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Hiệu ứng có tên, một hệ đơn vị, `note`, mặc định ở gói (`Execution` · Reasoning: `Medium`) | A, B, D | 🟡 | 🔵 Planned (`Draft`) |
-| [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Mốc thời gian gắn vào lời đọc (`Execution` · Reasoning: `High`) | A, B, D | 🟡 | 🔵 Planned (`Draft`) |
-| [EPIC-039H](incomplete/EPIC-039H_adopt-infrastructure.md) | Đưa lớp nền đã chọn vào vidkit (`Execution` · Reasoning: `High`) | C, D, owner | 🟡 | 🔵 Planned (`Blocked`) |
+| [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Hiệu ứng có tên, một hệ đơn vị, `note`, mặc định ở gói (`Execution` · Reasoning: `Medium`) | A, B, D | 🟡 | 🟡 In progress (AC1, AC3, AC4 xong; AC2 chờ quyết đơn vị) |
+| [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Mốc thời gian gắn vào lời đọc (`Execution` · Reasoning: `High`) | A, B, D | 🟡 | 🟡 In progress (AC1, AC4 xong; AC2, AC3 một phần) |
+| [EPIC-039H](incomplete/EPIC-039H_adopt-infrastructure.md) | Đưa lớp nền đã chọn vào vidkit (`Execution` · Reasoning: `High`) | C, D, owner | 🟡 | 🟡 In progress (AC1, AC3 xong; chờ owner xem hình) |
 | [EPIC-039I](incomplete/EPIC-039I_review-and-remeasure.md) | Rà độc lập D đến H, đo lại mục tiêu (`Review` · Reasoning: `Medium`) | D đến G, và H nếu owner chọn | 🟡 | 🔵 Planned (`Draft`) |
 
 ## 4. Phase exit criteria

@@ -20,7 +20,7 @@
 
 | Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ thực tế | Tốc độ WPM ước tính | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structure, Loops & Evidence** | Khớp 100% `23` beats (`04_STORY_ARCHITECTURE.md`), thực thi `[OPEN-Q1]`, `[RE-HOOK-1..3]`, `[PAYOFF-Q1]` và gắn mã `[F/I/H/U]` | `1,406` | `140` | 2026-11-26 | Dựng đủ 5 phân đoạn (`SEQ-01..05`) với 2 khoảng lặng Blueprint + thẻ kết im lặng `FX-21`. |
+| **Pass A: Structure, Loops & Evidence** | Khớp 100% `23` beats (`04_STORY_ARCHITECTURE.md`), thực thi `[OPEN-Q1]`, `[RE-HOOK-1..3]`, `[PAYOFF-Q1]` và gắn mã `[F/I/H/U]` | `1,406` | `140` | 2026-11-26 | Dựng đủ 5 phân đoạn (`SEQ-01..05`) với 2 khoảng lặng Blueprint + thẻ kết im lặng `end-card`. |
 | **Pass B: Conversational Tension** | Chuyển sang văn nói giàu sức căng, cài `Spoken Alias <= 5 từ` cho mọi `[I-n]` / `[H-n]`, bảo vệ `[RED-01..03]` | `1,338` | `138` | 2026-11-26 | Loại bỏ mở đầu kiểu *"Look closely"*, sửa nhầm *kugo*, chuyển câu hỏi giữa bài thành tuyên bố mở vòng tò mò (`NR-7`). |
 | **Pass C (Rev 2 · `VD-05`)** | Giảm tải tri thức nền bước 1 (*gigaku*, *stem cup*, *Sasanian*, *kugo* lên `B18`) | `1,204` | `138` | 2026-11-27 | Đồng bộ `05`/`05b`; bị phản biện sâu `ISSUE-01..19` yêu cầu quay lui `VD-06`. |
 | **Pass C+ (Rev 3 · `VD-06` + `Critical/Editorial` + `Final Targeted Polish`)** | Từ nền `57` từ Opening (`1,023` từ, `90` câu sau sửa `Critical #1–7` & gỡ rò rỉ audit), tinh chỉnh mục tiêu cuối theo chỉ đạo hoàn thiện: sửa `B01`, `B03`, `B09`, `B10`, `B11`, `B15`, `B19` (cao trào), `B21` (bỏ suy đoán chữ ký, giữ đúng *"craftsmen... remain unknown"* theo hồ sơ), `B22`; gỡ tham chiếu `D-114` (áp dụng `D-163`), sửa `Taikōji` và đồng bộ `VA-20e/f`, `VA-22`, `VA-27b/c` (*Meiji restored replicas*, `1900 PD`) | **`1015`** | **`138`** | 2026-11-27 | Khớp 1:1 `05b` (`324 + 544 + 147 = 1015`); `check_narration.py` đo **`87` câu**, `1 REVIEW` (`NR-11` giữ nguyên câu nguyên văn theo yêu cầu); `SEQ-01` **`58` từ** (`<= 80`), `SEQ-05` `36 s <= 50 s`. |
@@ -59,7 +59,7 @@
   > The mask represents a character in Japanese Buddhist theatrical performances. [F-02]
   > How did Persian artistry reach ancient Japan? [H-03]
 #### Beat `B02` (0:18 - 0:29, 11 s · `20` từ ≈ `8.7 s`) — Two Local Objects, Uncertain Trails
-- **Tín hiệu hình ảnh (Visual Cue):** [Split `FX-06` mask `1949.158` beside silver cup `1951.396` (`CMA 1951.396`), then full-bleed map `VA-19a` (`Three Cultural Regions · Persia, Tang China, Nara Japan`)]
+- **Tín hiệu hình ảnh (Visual Cue):** [Split `split-compare` mask `1949.158` beside silver cup `1951.396` (`CMA 1951.396`), then full-bleed map `VA-19a` (`Three Cultural Regions · Persia, Tang China, Nara Japan`)]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-01 steady + SFX-06 subtle metallic chime at cup reveal]
 - **Lời dẫn (Narration):**
   > Set a Chinese silver cup beside it. [F-03]
@@ -77,7 +77,7 @@
   > Small slits let actors see and breathe. [F-01]
   > It belonged to gigaku, an ancient tradition of masked theatrical dance. [F-07]
 #### Beat `B04` (0:52 - 1:14, 22 s · `48` từ ≈ `20.9 s`) — Mimashi (612 CE) & Reconstructed Performances
-- **Tín hiệu hình ảnh (Visual Cue):** [Timeline `VA-21a` (`612 -> 720 CE` on blurred mask `FX-26`), Baekje–Japan relay map `VA-19b`, Met ensemble `VA-13b`, `VA-01alt0`]
+- **Tín hiệu hình ảnh (Visual Cue):** [Timeline `VA-21a` (`612 -> 720 CE` on blurred mask `night-grade`), Baekje–Japan relay map `VA-19b`, Met ensemble `VA-13b`, `VA-01alt0`]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-01 + SFX-02 soft chime at timeline mark]
 - **Lời dẫn (Narration):**
   > An eighth-century chronicle, the Nihon shoki, records how gigaku reached Japan. [F-07]
@@ -85,7 +85,7 @@
   > Later accounts suggest troupes paraded behind music before acting short mimes. [F-07]
   > Flutes, gongs, and waist-drums set stage tempo. [F-07]
 #### Beat `B05` (1:14 - 1:36, 22 s · `44` từ ≈ `19.1 s`) — Sculptural Features, Open Origins & Crossing to Tang China
-- **Tín hiệu hình ảnh (Visual Cue):** [Spotlight `FX-03` nose & eyes `VA-01alt1/alt2`, archive card `VA-21b` (`Unsigned pieces / Lost scripts`), map `VA-19a` crossing sea to `Chang'an`]
+- **Tín hiệu hình ảnh (Visual Cue):** [Spotlight `spotlight` nose & eyes `VA-01alt1/alt2`, archive card `VA-21b` (`Unsigned pieces / Lost scripts`), map `VA-19a` crossing sea to `Chang'an`]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-01 fades cleanly before SFX-02 transition cue]
 - **Lời dẫn (Narration):**
   > Scholars of Japanese art notice high-bridged noses and deep-set eyes across many surviving gigaku masks. [I-01]
@@ -93,7 +93,7 @@
   > Original scripts vanished long ago. [H-02]
   > To trace sharper physical parallels, our trail crosses the sea to Chang'an. [H-03]
 #### Beat `B06` (1:36 - 1:59, 23 s · `51` từ ≈ `22.2 s`) — The Tang Silver Stem Cup (1951.396)
-- **Tín hiệu hình ảnh (Visual Cue):** [Studio reveal `VA-02` (`Tang Silver Stem Cup · early 700s · 9.0 × 7.3 cm · CMA 1951.396`), gilt interior `VA-02b`, loupe `FX-05` flared foot]
+- **Tín hiệu hình ảnh (Visual Cue):** [Studio reveal `VA-02` (`Tang Silver Stem Cup · early 700s · 9.0 × 7.3 cm · CMA 1951.396`), gilt interior `VA-02b`, loupe `loupe-inset` flared foot]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM Cue Reset #1: BGM-02 gentle piano & cello entrance]
 - **Lời dẫn (Narration):**
   > In Tang China, scale narrows from giant wooden helmets to nine centimeters of silver. [F-03]
@@ -110,7 +110,7 @@
   > Art historian Toh Sugimura observes that Iranian artistic influence in China peaked under Tang rule. [I-03]
 
 #### Beat `B08` (2:22 - 2:43, 21 s · `43` từ ≈ `18.7 s` + 1.5 s lặng) — Chinese Workshop, Iranian Silhouette + Pause 1
-- **Tín hiệu hình ảnh (Visual Cue):** [Split `FX-06` `VA-08` ewer vs `VA-02` `1951.396`, macro chased rim `VA-02b`, **Pause 1 (1.5 s hold `VA-02` Room Tone -36 dB)**, then Sasanian horse vessel `VA-09`]
+- **Tín hiệu hình ảnh (Visual Cue):** [Split `split-compare` `VA-08` ewer vs `VA-02` `1951.396`, macro chased rim `VA-02b`, **Pause 1 (1.5 s hold `VA-02` Room Tone -36 dB)**, then Sasanian horse vessel `VA-09`]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-02 drops for 1.5 s Room Tone (-36 dB) Pause 1 -> BGM-03 teaser]
 - **Lời dẫn (Narration):**
   > Tang silversmiths, however, adapted Iranian models locally. [H-01]
@@ -124,7 +124,7 @@
 ### Phân đoạn 3 (`SEQ-03`): Tang Orchestra, Contextual Trade & Timeline (2:43 - 5:19)
 
 #### Beat `B09` (2:43 - 3:09, 26 s · `49` từ ≈ `21.3 s`) — The Tang Clay Harpist (1931.450)
-- **Tín hiệu hình ảnh (Visual Cue):** [Ceramic figure `VA-03` (`Tang Harpist · mid-700s · 32.1 cm · CMA 1931.450`), round base detail, split `FX-06` + `FX-03` open front edge, pull-back `VA-03`]
+- **Tín hiệu hình ảnh (Visual Cue):** [Ceramic figure `VA-03` (`Tang Harpist · mid-700s · 32.1 cm · CMA 1931.450`), round base detail, split `split-compare` + `spotlight` open front edge, pull-back `VA-03`]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM Cue Reset #2: BGM-03 rhythmic strings & cello + SFX-05 accent]
 - **Lời dẫn (Narration):**
   > This thirty-two-centimeter ceramic musician comes from northern China in the mid-eighth century. [F-04]
@@ -239,7 +239,7 @@
 ### Phân đoạn 5 (`SEQ-05`): Fast Landing, End-Screen Window & Silent Card (7:35 - 8:11)
 
 #### Beat `B22` (7:35 - 7:53, 18 s · `41` từ ≈ `17.8 s`) — Takeaway: Objects Outliving Empires
-- **Tín hiệu hình ảnh (Visual Cue):** [Split `FX-06` pairing `VA-02b` (`1951.396`) & `VA-01alt1` (`1949.158`), pull-back `VA-20f` five-object grid (`Five Objects · Craftsmen Unknown`)]
+- **Tín hiệu hình ảnh (Visual Cue):** [Split `split-compare` pairing `VA-02b` (`1951.396`) & `VA-01alt1` (`1949.158`), pull-back `VA-20f` five-object grid (`Five Objects · Craftsmen Unknown`)]
 - **Tín hiệu âm thanh (Audio Cue):** [BGM-05 steady gentle resolution]
 - **Lời dẫn (Narration):**
   > A museum label marks where an object was finished, not every tradition folded inside. [I-06]
@@ -247,16 +247,16 @@
   > Japanese wood preserves both a Persian theatrical character and traces of an Iranian musical tradition. [F-02, F-10]
   > Empires fell, yet shared designs endured. [I-06]
 #### Beat `B23` (7:53 - 8:11, 18 s · `30` từ ≈ `13.0 s` + 3.5 s lặng) — Artifact-Anchored Question & End-Screen Window
-- **Tín hiệu hình ảnh (Visual Cue):** [S75 (`VA-04 + VA-05b`), **final `15 s` End-Screen pocket clear**: `S76` left `VA-22a` question card (`Right x=1228..1920 CLEAR`) + `S77` **`3.5 s` SILENT `FX-21` `VA-22`** (`0` VO, `0` SFX `D-156`)]
-- **Tín hiệu âm thanh (Audio Cue):** [VO ends 3.5 s before fade-out; BGM-05 fades cleanly through SILENT FX-21 End Card (0 VO, 0 SFX per D-156)]
+- **Tín hiệu hình ảnh (Visual Cue):** [S75 (`VA-04 + VA-05b`), **final `15 s` End-Screen pocket clear**: `S76` left `VA-22a` question card (`Right x=1228..1920 CLEAR`) + `S77` **`3.5 s` SILENT `end-card` `VA-22`** (`0` VO, `0` SFX `D-156`)]
+- **Tín hiệu âm thanh (Audio Cue):** [VO ends 3.5 s before fade-out; BGM-05 fades cleanly through SILENT `end-card` End Card (0 VO, 0 SFX per D-156)]
 - **Lời dẫn (Narration):**
   > Across deserts, courts, and open sea, shared designs adapted quietly across countless distant workshops. [H-03]
   > Between the Nara mask, the silver cup, and the angular harp, which connection surprised you most? [F-03]
-- **Ghi chú dựng (`vidkit`):** `FX-21` Im lặng `3.5 s` cuối (`8:07.5–8:11.0`): `0` VO, `0` SFX theo `D-156`; vùng phải `1228..1920 px` trống sạch suốt `15 s` cuối (`7:56–8:11`) cho YouTube End-Screen `AA-24`
+- **Ghi chú dựng (`vidkit`):** `end-card` Im lặng `3.5 s` cuối (`8:07.5–8:11.0`): `0` VO, `0` SFX theo `D-156`; vùng phải `1228..1920 px` trống sạch suốt `15 s` cuối (`7:56–8:11`) cho YouTube End-Screen `AA-24`
 
 ---
 
-**Bàn giao phần kết và nguồn:** Kết thúc lời đọc trước giây `8:07.5` trên `S76` (`VA-22a`: câu hỏi mở `CH-12` neo vào 3 vật chứng *Nara mask, silver cup, angular harp*), tiếp bằng `3.5 s` thẻ hồ sơ bảo tàng hai lớp `FX-21` (`VA-22`, im lặng hoàn toàn không VO/SFX theo `[D-156]`), toàn bộ `15 s` cuối (`7:56–8:11`) chừa vùng phải sạch cho YouTube End-Screen (`AA-24`), kèm bình luận ghim tóm nguồn sạch ở `Publish-Pack.md`.
+**Bàn giao phần kết và nguồn:** Kết thúc lời đọc trước giây `8:07.5` trên `S76` (`VA-22a`: câu hỏi mở `CH-12` neo vào 3 vật chứng *Nara mask, silver cup, angular harp*), tiếp bằng `3.5 s` thẻ hồ sơ bảo tàng hai lớp `end-card` (`VA-22`, im lặng hoàn toàn không VO/SFX theo `[D-156]`), toàn bộ `15 s` cuối (`7:56–8:11`) chừa vùng phải sạch cho YouTube End-Screen (`AA-24`), kèm bình luận ghim tóm nguồn sạch ở `Publish-Pack.md`.
 
 ---
 
@@ -276,7 +276,7 @@
 | `AA-21` | `B12`, `B15`, `B19`, `B21`–`B22` | Gỡ sạch *audit-to-narration leakage* & câu meta AI cả ở lời đọc lẫn đồ họa `VA-20e/f`, `VA-21b`, `VA-22`. | `High` | **Đã kiểm soát (`P1`):** Giữ giọng quan sát bảo tàng điềm tĩnh của AMN-8, xóa sạch mã nội bộ khỏi màn hình & lời thoại. |
 | `AA-22` | §1 & `05b` | Đồng bộ Pass Log (sửa mốc `62` từ sai sang `57` trước polish rồi chốt `58`), đối chiếu `87` câu thống nhất, sửa `Taikōji` và đồng bộ `05b`. | `High` | **Đã đồng bộ:** **`1015` từ** (`324 + 544 + 147`), **`87` câu** (`check_narration.py`), `Taikōji` có mặt ở `05b` & `VA-22`. |
 | `AA-23` | §2c bên dưới | Tính lại thời lượng chỉ cho các Beat vừa chỉnh theo tốc độ khóa `138 WPM`, tách rõ thời lượng đọc tính toán, khoảng lặng dự kiến và biên độ nhịp thở chưa phân bổ. | `High` | **Đã đồng bộ:** Bảng `§2c` giữ nguyên khung `491.0 s` (`8:11`, thời lượng tự nhiên theo `D-163`), tách rạch ròi `441.3 s` lời + `7.0 s` lặng dự kiến + `+42.7 s` biên độ chưa phân bổ (`>= +0.2 s/beat`). |
-| `AA-24` | `S01..S77` | Hiển thị số hiệu kiểm kê bảo tàng ở lần xuất hiện đầu và mở vùng End-Screen `15 s` cuối (`7:56–8:11`, giữ `3.5 s` `FX-21` im lặng). | `High` | **Đã bàn giao Layer 6:** `VA-01..05` & `VA-25..26` giữ mã CMA/Met ở lần đầu xuất hiện; `S75–S77` (`15 s` cuối) chừa sạch vùng phải cho YouTube End-Screen. |
+| `AA-24` | `S01..S77` | Hiển thị số hiệu kiểm kê bảo tàng ở lần xuất hiện đầu và mở vùng End-Screen `15 s` cuối (`7:56–8:11`, giữ `3.5 s` `end-card` im lặng). | `High` | **Đã bàn giao Layer 6:** `VA-01..05` & `VA-25..26` giữ mã CMA/Met ở lần đầu xuất hiện; `S75–S77` (`15 s` cuối) chừa sạch vùng phải cho YouTube End-Screen. |
 
 ---
 

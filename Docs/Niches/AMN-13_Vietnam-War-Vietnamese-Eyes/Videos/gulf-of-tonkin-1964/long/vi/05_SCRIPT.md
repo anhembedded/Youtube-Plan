@@ -59,7 +59,7 @@
   > Mỗi tàu chỉ mang theo hai quả ngư lôi, một khẩu pháo nhỏ và vài khẩu tiểu liên. [F-02, F-36]
 
 #### Beat B02 (0:42 - 1:25) — Cuộc đối đầu "Trứng chọi đá"
-- **Tín hiệu hình ảnh (Visual Cue):** Ảnh chụp USS Maddox tháng 3/1964 (`VA-01`, `NHHC`); đồ họa so sánh quy mô kích thước (`FX-06`): tàu phóng lôi 19 tấn nhỏ bé bên cạnh chiến hạm 3.300 tấn; nhãn thẻ vàng đồng `Battlefield Bronze`.
+- **Tín hiệu hình ảnh (Visual Cue):** Ảnh chụp USS Maddox tháng 3/1964 (`VA-01`, `NHHC`); đồ họa so sánh quy mô kích thước (`split-compare`): tàu phóng lôi 19 tấn nhỏ bé bên cạnh chiến hạm 3.300 tấn; nhãn thẻ vàng đồng `Battlefield Bronze`.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng máy tàu khu trục rền trầm xa xa (`SFX-14`); dàn dây đẩy một nốt căng thẳng.
 - **Lời dẫn (Narration):**
   > Họ được lệnh tìm tới vùng biển Hòn Mê, nơi USS Maddox đang hoạt động. [F-01]
@@ -79,7 +79,7 @@
   > Trứng chọi đá. [I-01]
 
 #### Beat B03 (1:25 - 2:05) — Hai người lính ở hai đầu bờ biển
-- **Tín hiệu hình ảnh (Visual Cue):** Chia đôi màn hình (`FX-06`): Bên trái là ảnh Đại tá Nguyễn Xuân Bột chỉ vào bức ảnh tàu 333 (`VA-35`), bên phải là cảng Sông Gianh (`VA-54`); bản đồ chớp tọa độ Sông Gianh.
+- **Tín hiệu hình ảnh (Visual Cue):** Chia đôi màn hình (`split-compare`): Bên trái là ảnh Đại tá Nguyễn Xuân Bột chỉ vào bức ảnh tàu 333 (`VA-35`), bên phải là cảng Sông Gianh (`VA-54`); bản đồ chớp tọa độ Sông Gianh.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc nền lắng lại, tiếng nước chảy êm đềm ở cửa sông (`SFX-03`).
 - **Lời dẫn (Narration):**
   > Trên tàu ba ba ba, người chỉ huy là trung úy Nguyễn Xuân Bột. [F-36]
@@ -145,7 +145,7 @@
 ### SC-2: Ngày 2/8 — Một trận đánh, hai ký ức (2:45 - 5:45)
 
 #### Beat B05 (2:45 - 3:15) — Áp sát & Ba phát pháo cảnh cáo
-- **Tín hiệu hình ảnh (Visual Cue):** Hải đồ tác chiến ngày 2/8 (`VA-20b`, `NHHC`) kết hợp sa bàn đường chạy động `FX-18`; ba tàu phóng lôi xếp hàng dọc lao vào; Maddox quay mũi tăng tốc; hiện thẻ nguồn `Lời kể Đại tá Bột`.
+- **Tín hiệu hình ảnh (Visual Cue):** Hải đồ tác chiến ngày 2/8 (`VA-20b`, `NHHC`) kết hợp sa bàn đường chạy động `moving-tracks`; ba tàu phóng lôi xếp hàng dọc lao vào; Maddox quay mũi tăng tốc; hiện thẻ nguồn `Lời kể Đại tá Bột`.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng động cơ rẽ sóng tốc độ cao (`SFX-12`); tiếng ba phát pháo lớn nổ trầm xa ngoài biển (`SFX-21`).
 - **Lời dẫn (Narration):**
   > Chiều ngày 2 tháng 8. [F-01]
@@ -197,7 +197,7 @@
   > Người thuyền phó bị thương tiếp tục chỉ huy con tàu. [F-06, F-38]
 
 #### Beat B08 (4:15 - 4:45) — Tàu 333 của ông Bột ép sát mạn
-- **Tín hiệu hình ảnh (Visual Cue):** Ảnh cận cảnh tàu phóng lôi lướt sóng ở cự ly gần (`VA-12`, `NARA`); đồ họa sa bàn `FX-18` tái hiện đường rẽ sóng mạo hiểm của tàu 333 lao qua làn đạn vào mạn tàu Maddox.
+- **Tín hiệu hình ảnh (Visual Cue):** Ảnh cận cảnh tàu phóng lôi lướt sóng ở cự ly gần (`VA-12`, `NARA`); đồ họa sa bàn `moving-tracks` tái hiện đường rẽ sóng mạo hiểm của tàu 333 lao qua làn đạn vào mạn tàu Maddox.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng động cơ gầm thét tột đỉnh; tiếng đạn súng máy 14.5mm đáp trả dồn dập.
 - **Lời dẫn (Narration):**
   > Theo lời ông Bột, trên tàu ba ba ba, nơi ông đang chỉ huy, cột ăng-ten bị bắn gãy. [F-38]
@@ -253,7 +253,7 @@
   > Phía Mỹ ghi rằng Maddox kết thúc ngày hôm ấy chỉ với một lỗ đạn súng máy. [F-03]
 
 #### Beat B10 (5:15 - 5:45) — Hai tường trình & Con số thương vong
-- **Tín hiệu hình ảnh (Visual Cue):** Bảng đồ họa chữ đối chiếu hai cột: `Lời kể Việt Nam` vs `Hồ sơ Hải quân Mỹ / NSA` (`FX-06`); hiện các số liệu thương vong khác nhau theo từng nguồn.
+- **Tín hiệu hình ảnh (Visual Cue):** Bảng đồ họa chữ đối chiếu hai cột: `Lời kể Việt Nam` vs `Hồ sơ Hải quân Mỹ / NSA` (`split-compare`); hiện các số liệu thương vong khác nhau theo từng nguồn.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc nền lắng xuống âm u, tiếng gió biển thổi qua micro (`SFX-10`).
 - **Lời dẫn (Narration):**
   > Máy bay từ tàu sân bay Ticonderoga đánh vào các tàu đang rút lui. Theo báo cáo của Maddox, chính loạt pháo của tàu đã làm hỏng ra-đa dò máy bay của mình, nên phi công phải được dẫn đường bằng vô tuyến. [F-07]
@@ -347,7 +347,7 @@
   > Ít nhất, báo cáo của Turner Joy ghi nhận như vậy. [F-08]
 
 #### Beat B14 (7:35 - 8:10) — Sự hoài nghi của Đại tá Herrick & Khoảng lặng 3
-- **Tín hiệu hình ảnh (Visual Cue):** Thẻ giấy trích điện của Đại tá John Herrick (`VA-06`, bộ công cụ FX-07, nguồn SRC-373): *"Entire action leaves many doubts..."*; ảnh Herrick và Ogier (`VA-13`, `NHHC`).
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ giấy trích điện của Đại tá John Herrick (`VA-06`, bộ công cụ `info-card`, nguồn SRC-373): *"Entire action leaves many doubts..."*; ảnh Herrick và Ogier (`VA-13`, `NHHC`).
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc nền **ngắt hoàn toàn**, tiếng kim máy đánh chữ lách cách gõ từng ký tự điện báo khẩn (`SFX-18`) — **[Khoảng lặng 3: Negative Space 1.0s]**.
 - **Lời dẫn (Narration):**
   > Nhưng rồi, sự chắc chắn của đêm ấy bắt đầu tan đi. [I-02]
@@ -367,7 +367,7 @@
   > [pause 1.0s]
 
 #### Beat B15 (8:10 - 8:45) — Bắn vào bóng ma
-- **Tín hiệu hình ảnh (Visual Cue):** Ảnh Tổng thống Johnson phát biểu nửa đêm (`VA-16`, Thư viện LBJ); thẻ nguồn (FX-19) cho lời khai Turner Joy; mặt biển ngày nay làm nền chuyển cảnh (`VA-52`, ghi rõ ảnh hiện đại).
+- **Tín hiệu hình ảnh (Visual Cue):** Ảnh Tổng thống Johnson phát biểu nửa đêm (`VA-16`, Thư viện LBJ); thẻ nguồn (`source-tag`) cho lời khai Turner Joy; mặt biển ngày nay làm nền chuyển cảnh (`VA-52`, ghi rõ ảnh hiện đại).
 - **Tín hiệu âm thanh (Audio Cue):** Gió biển rì rào; dàn dây trở lại với giai điệu bí ẩn, trĩu nặng hoài nghi (`BGM-09`).
 - **Lời dẫn (Narration):**
   > Ba ngày sau, các thủy thủ Turner Joy viết lại lời khai của mình, và những lời khai ấy không khớp nhau. [F-25]
@@ -433,7 +433,7 @@
   > Những người ở các trạm nghe tin chỉ có trong tay những mẩu bằng chứng mong manh như thế. [I-02]
 
 #### Beat B17 (9:20 - 9:55) — Cắt xén dữ liệu & Sự im lặng của đêm 4/8
-- **Tín hiệu hình ảnh (Visual Cue):** Đồ họa niên biểu so sánh lượng điện tín chặn thu ngày 2/8 (dày đặc sóng tín hiệu) đối lập với đêm 4/8 (đường tín hiệu phẳng lặng, đứt quãng) (`FX-06`).
+- **Tín hiệu hình ảnh (Visual Cue):** Đồ họa niên biểu so sánh lượng điện tín chặn thu ngày 2/8 (dày đặc sóng tín hiệu) đối lập với đêm 4/8 (đường tín hiệu phẳng lặng, đứt quãng) (`split-compare`).
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng máy in teletype chạy ngắt quãng; nhạc nền trầm u ám.
 - **Lời dẫn (Narration):**
   > Ngày 2 tháng 8, liên lạc của phía Việt Nam dày đặc. [F-14]
@@ -491,7 +491,7 @@
   > Lệnh xuất kích được ban ra. [F-13]
 
 #### Beat B19 (10:30 - 11:10) — Kết luận của Robert Hanyok & Tranh biện Louis Giles
-- **Tín hiệu hình ảnh (Visual Cue):** Thẻ nguồn (FX-19) trích kết luận báo cáo của Robert Hanyok (NSA); sổ tư liệu chưa có ảnh bìa báo cáo hay ảnh chân dung Hanyok và Louis Giles.
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ nguồn (`source-tag`) trích kết luận báo cáo của Robert Hanyok (NSA); sổ tư liệu chưa có ảnh bìa báo cáo hay ảnh chân dung Hanyok và Louis Giles.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc giao hưởng thính phòng chậm rãi, sắc thái suy tưởng lịch sử sâu sắc (`BGM-10`).
 - **Lời dẫn (Narration):**
   > Cuộc tranh cãi về đêm hôm đó sẽ còn kéo dài nhiều thập kỷ. [F-14, F-25]
@@ -555,7 +555,7 @@
   > Bom nổ. [F-20]
 
 #### Beat B22 (12:45 - 13:45) — Người lính Đỗ Xuân Cát & Đính chính của Moïse
-- **Tín hiệu hình ảnh (Visual Cue):** Thẻ chữ về ông Đỗ Xuân Cát (sổ tư liệu chưa có ảnh chân dung, mục `VA-08` còn thiếu); cửa biển Sông Gianh (`VA-54`); thẻ nguồn (FX-19) cho nghiên cứu của Edwin Moïse.
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ chữ về ông Đỗ Xuân Cát (sổ tư liệu chưa có ảnh chân dung, mục `VA-08` còn thiếu); cửa biển Sông Gianh (`VA-54`); thẻ nguồn (`source-tag`) cho nghiên cứu của Edwin Moïse.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng rốc-két xé gió rít chói tai rồi nổ bùng mạn thuyền; sau đó là tiếng nước biển và hơi thở dồn dập của người bị thương.
 - **Lời dẫn (Narration):**
   > Ở cảng Sông Gianh, thuyền viên Đỗ Xuân Cát đang ở trên tàu ba hai sáu. [F-20]
@@ -593,7 +593,7 @@
   > Edwin Moïse, người viết một cuốn sách về Vịnh Bắc Bộ, đã đăng đính chính: trước đó ông nghi ngờ báo cáo của Mỹ về tàu phóng lôi ở Quảng Khê; sau khi đọc chính bài báo ghi lại câu chuyện của Đỗ Xuân Cát, ông nhận mình đã sai. [F-21]
 
 #### Beat B23 (13:45 - 14:45) — Phi công Everett Alvarez & Bức tranh tổn thất
-- **Tín hiệu hình ảnh (Visual Cue):** Thẻ chữ ghi tên Trung úy Everett Alvarez, ngày 5/8/1964 và nguồn (sổ tư liệu chưa có ảnh ông); thẻ nguồn (FX-19) cho bảng tổn thất hai phía.
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ chữ ghi tên Trung úy Everett Alvarez, ngày 5/8/1964 và nguồn (sổ tư liệu chưa có ảnh ông); thẻ nguồn (`source-tag`) cho bảng tổn thất hai phía.
 - **Tín hiệu âm thanh (Audio Cue):** Tiếng động cơ máy bay rơi rít dài; tiếng reo hò bắt sống phi công từ xa vọng lại.
 - **Lời dẫn (Narration):**
   > Trên bầu trời hôm đó, phía Mỹ cũng chịu tổn thất. [F-13]

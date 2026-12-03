@@ -41,7 +41,7 @@
   > Each carried two torpedoes, a single small gun, and a few submachine guns. [F-02, F-36]
 
 #### Beat B02 (0:25 - 0:50) — The Mismatch: "An Egg Against a Rock"
-- **Visual Cue:** Archival photograph of USS Maddox in March 1964 (`VA-01`, `NHHC`); scale comparison graphic (`FX-06`): a small wooden patrol craft beside a modern destroyer, labelled `Not to scale`, no tonnage figures; `Battlefield Bronze` palette.
+- **Visual Cue:** Archival photograph of USS Maddox in March 1964 (`VA-01`, `NHHC`); scale comparison graphic (`split-compare`): a small wooden patrol craft beside a modern destroyer, labelled `Not to scale`, no tonnage figures; `Battlefield Bronze` palette.
 - **Audio Cue:** Fast boat engine passing (`SFX-22`) over sea swells (`SFX-09`); low string chord sustains tension.
 - **Narration:**
   > Their orders took them toward the waters off Hòn Mê, where the USS Maddox, an American destroyer, was operating. [F-01]
@@ -49,7 +49,7 @@
   > An egg thrown at a rock. [I-01]
 
 #### Beat B03 (0:50 - 1:15) — Two Soldiers Across the Coastline
-- **Visual Cue:** Split-screen layout (`FX-06`): On the left, portrait of Colonel Nguyễn Xuân Bột (`VA-35`); on the right, contemporary shoreline of Sông Gianh (`VA-54`); map ping at Sông Gianh naval post.
+- **Visual Cue:** Split-screen layout (`split-compare`): On the left, portrait of Colonel Nguyễn Xuân Bột (`VA-35`); on the right, contemporary shoreline of Sông Gianh (`VA-54`); map ping at Sông Gianh naval post.
 - **Audio Cue:** Strings soften; river water against a pier (`SFX-10`).
 - **Narration:**
   > The man in command, riding aboard 333, was Lieutenant Nguyễn Xuân Bột, who a decade earlier had fought as an infantryman at Điện Biên Phủ. [F-36]
@@ -70,7 +70,7 @@
 ### Sequence 2: Infiltration & Clash — Afternoon of August 2 (1:45 - 4:30)
 
 #### Beat B05 (1:45 - 2:15) — Approach & Warning Shots
-- **Visual Cue:** US Navy track chart for August 2 (`VA-20b`, `NHHC`) animated with tactical route overlay `FX-18`; three torpedo boats approach in column formation; Maddox accelerates eastward; archive card: `Vietnamese Account / Colonel Bột`.
+- **Visual Cue:** US Navy track chart for August 2 (`VA-20b`, `NHHC`) animated with tactical route overlay `moving-tracks`; three torpedo boats approach in column formation; Maddox accelerates eastward; archive card: `Vietnamese Account / Colonel Bột`.
 - **Audio Cue:** Boat engines at high RPM (`SFX-22`); three distant heavy gun shots (`SFX-13`, per US Navy log).
 - **Narration:**
   > Hours later, in the Vietnamese telling, the Maddox appeared off Hòn Mê. [F-01]
@@ -93,7 +93,7 @@
   > As it turned away, Bột recalled, it took a hit; its captain was killed on the spot, and the wounded deputy kept command. [F-06, F-38]
 
 #### Beat B08 (3:15 - 3:45) — Boat 333 Closes the Distance
-- **Visual Cue:** Close-up archive photograph of torpedo boat charging at high speed (`VA-12`, `NARA`); `FX-18` tactical graphic showing Boat 333 closing on Maddox's starboard side.
+- **Visual Cue:** Close-up archive photograph of torpedo boat charging at high speed (`VA-12`, `NARA`); `moving-tracks` tactical graphic showing Boat 333 closing on Maddox's starboard side.
 - **Audio Cue:** Compressed-air ejection hiss (`SFX-23`); high-speed wake turbulence (`SFX-22`).
 - **Narration:**
   > In Bột's telling, the antenna on his own boat, 333, was shot away, cutting every line of communication. [F-38]
@@ -161,21 +161,21 @@
 ### Sequence 4: Climax — The Declassified Revelation (7:00 - 8:45)
 
 #### Beat B16 (7:00 - 7:30) — The Intelligence Puzzle
-- **Visual Cue:** Text card `NATIONAL SECURITY AGENCY` and a typeset dossier card (no photograph of the building, no secrecy stamp, D-144); magnifying glass over telegram text (`FX-05`).
+- **Visual Cue:** Text card `NATIONAL SECURITY AGENCY` and a typeset dossier card (no photograph of the building, no secrecy stamp, D-144); magnifying glass over telegram text (`loupe-inset`).
 - **Audio Cue:** Radio static (`SFX-17`) and teleprinter (`SFX-27`); suspenseful investigative strings enter (`BGM-10`).
 - **Narration:**
   > What led Washington to dismiss the field commander's warnings? [F-29]
   > According to NSA historian Robert Hanyok, part of the answer lay inside the cryptologic intercept rooms of the National Security Agency. [F-12, F-14, I-02]
 
 #### Beat B17 (7:30 - 8:05) — The Intercepted Transmission
-- **Visual Cue:** Schematic map of intercept stations at Phú Bài and San Miguel (`FX-08`); radio wave graphics; card `intercepted Aug 4, 1550Z`.
+- **Visual Cue:** Schematic map of intercept stations at Phú Bài and San Miguel (`map-journey`); radio wave graphics; card `intercepted Aug 4, 1550Z`.
 - **Audio Cue:** Shortwave radio static (`SFX-17`); slow intermittent teleprinter (`SFX-27`).
 - **Narration:**
   > That evening, a listening post at Phú Bài had flagged an ambiguous intercept as a possible threat to the American ships. [F-12]
   > Later that night, while the destroyers were firing at their radar contacts, San Miguel picked up a different message, one that spoke of aircraft shot at and losses taken. [F-39]
 
 #### Beat B18 (8:05 - 8:30) — Comrades vs. Boats (The Twist)
-- **Visual Cue:** Extreme close-up zoom (`FX-05`) into page 208 of Robert Hanyok's NSA study (`VA-05b`), then page 207 (`VA-67`): the words `COMRADES` and `SHIPS` each highlighted on its own page, with its own source label; no claim of error on screen.
+- **Visual Cue:** Extreme close-up zoom (`loupe-inset`) into page 208 of Robert Hanyok's NSA study (`VA-05b`), then page 207 (`VA-67`): the words `COMRADES` and `SHIPS` each highlighted on its own page, with its own source label; no claim of error on screen.
 - **Audio Cue:** Teleprinter (`SFX-27`) **freezes abruptly**; one dark metallic strike (new sound, see `06b_AUDIO_DESIGN.md` §3b) marks the moment of revelation.
 - **Narration:**
   > The station's English report reads 'two comrades.' [F-39]
@@ -196,7 +196,7 @@
 ### Sequence 5: Consequences & Motives — Retaliation & The Resolution (8:45 - 11:00)
 
 #### Beat B20 (8:45 - 9:15) — Operation Pierce Arrow
-- **Visual Cue:** Archival newsreel of Robert McNamara at the Pentagon briefing room (`VA-40` / `VA-41`, `FX-17`); cutting to A-1H Skyraider aircraft catapulting from carrier deck (`VA-19`, `NHHC`).
+- **Visual Cue:** Archival newsreel of Robert McNamara at the Pentagon briefing room (`VA-40` / `VA-41`, `footage-clip`); cutting to A-1H Skyraider aircraft catapulting from carrier deck (`VA-19`, `NHHC`).
 - **Audio Cue:** Distant carrier engines (`SFX-26`); low, menacing strings (`BGM-09`), no drums.
 - **Narration:**
   > By midday on August 5, Operation Pierce Arrow was unleashed. [F-17]

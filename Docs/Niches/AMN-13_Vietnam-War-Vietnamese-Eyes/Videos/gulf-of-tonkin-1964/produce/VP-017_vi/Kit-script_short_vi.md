@@ -8,9 +8,9 @@
 | Scene | Duration (s) | Voice-over | Visual | Audio |
 | :--- | :---: | :--- | :--- | :--- |
 | SC-1 | 7 | Một bức điện vô tuyến, bắt được trong bóng tối. “Chúng tôi hy sinh hai đồng chí, nhưng tất cả đều dũng cảm…” | `VA-111a`, `VA-111b` | `SFX-17`, `BGM-18` |
-| SC-2 | 12 | Đêm mùng 4 tháng 8. Các tàu khu trục Mỹ đang nã pháo vào những tín hiệu trên màn hình radar. Một trạm thu tin của Mỹ chặn bắt được bức điện vô tuyến từ phía Việt Nam. | `VA-103`, `VA-104` / `FX-08` | `SFX-27`, `SFX-09`, `SFX-24`, `SFX-16` |
+| SC-2 | 12 | Đêm mùng 4 tháng 8. Các tàu khu trục Mỹ đang nã pháo vào những tín hiệu trên màn hình radar. Một trạm thu tin của Mỹ chặn bắt được bức điện vô tuyến từ phía Việt Nam. | `VA-103`, `VA-104` / `map-journey` | `SFX-27`, `SFX-09`, `SFX-24`, `SFX-16` |
 | SC-3 | 16 | Báo cáo của trạm thu tin ghi là “hai đồng chí”. Nhưng bản của Cơ quan An ninh Quốc gia Mỹ gửi về Washington lại ghi là “hai chiếc tàu”. Sử gia Robert Hanyok về sau cho rằng bản dịch ấy có thể đã gộp các bức điện riêng rẽ làm một. | `VA-113a`, `VA-73`, `VA-113b`, `VA-113c` | `SFX-25`, `SFX-49` |
-| SC-4 | 13 | Tại Washington, các quan chức đang cân nhắc những nghi vấn quanh vụ tấn công. Hanyok viết rằng họ đã xem bản dịch của NSA như bằng chứng trực tiếp. Ngày hôm sau, máy bay Mỹ không kích bờ biển Việt Nam. | `VA-107`, `VA-108` / `FX-08` | `SFX-04`, `SFX-26` |
+| SC-4 | 13 | Tại Washington, các quan chức đang cân nhắc những nghi vấn quanh vụ tấn công. Hanyok viết rằng họ đã xem bản dịch của NSA như bằng chứng trực tiếp. Ngày hôm sau, máy bay Mỹ không kích bờ biển Việt Nam. | `VA-107`, `VA-108` / `map-journey` | `SFX-04`, `SFX-26` |
 | SC-5 | 19 | Vì sao chữ “đồng chí” bị đổi thì đến nay vẫn chưa rõ. Bản tiếng Việt gốc và một bản dịch khác có thể từng tồn tại ở trạm thu tin đều không có trong hồ sơ lưu trữ của NSA. Hanyok viết rằng khi không có hai tài liệu đó, tất cả chỉ dừng ở mức suy đoán. Ông tin rằng bức điện nhiều khả năng nói về thương vong từ trận đánh hai ngày trước đó. | `VA-115a`, `VA-115b` | `SFX-14` |
 | SC-6 | 6 | Cả hai cách đọc vẫn còn đó. Những hồ sơ còn sót lại không thể cho chúng ta biết chính xác chúng đã rẽ sang hai hướng từ lúc nào. | `VA-116`, `VA-73` | `SFX-17` fade out |
 

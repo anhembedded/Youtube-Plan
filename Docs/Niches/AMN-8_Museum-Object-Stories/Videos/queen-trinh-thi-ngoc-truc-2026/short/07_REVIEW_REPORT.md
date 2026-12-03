@@ -23,7 +23,7 @@
   5. Kỷ luật dữ kiện & diễn giải (`F-n`/`I-n`/`H-n`): **9/10**
   6. Ngôn ngữ nói & giọng kể (`CH-8`, `D-055`): **9/10** *(WPM/nhịp thực tế: `chờ giọng`)*
   7. Kể chuyện thị giác & âm thanh (`AX-6`, `AX-12`): **8.5/10** *(khớp nhãn/crop ở `S10`, `S12`, `S14`: `chờ dựng`)*
-  8. Đóng gói & khả năng khám phá (`CH-9`, `CH-12`): **8.5/10** *(tốt phần `FX-21` & CTA cuối phim; `Publish-Pack.md` lập ở Tầng 8)*
+  8. Đóng gói & khả năng khám phá (`CH-9`, `CH-12`): **8.5/10** *(tốt phần `end-card` & CTA cuối phim; `Publish-Pack.md` lập ở Tầng 8)*
   9. Khả thi sản xuất & đồng bộ hệ thống: **8.5/10**
   10. Sẵn sàng đo lường: **Chưa đánh giá (`❔` — thuộc Tầng 8)**
 
@@ -87,7 +87,7 @@
   - **`S11` (`F-1`..`F-4`):** Mắt vào tượng hậu Phật Quận chúa Yên (`VA-08`); nhãn góc trên *"Minh họa: Tượng hậu Phật Quận chúa Yên, TK 16 (CC0)"* và phụ đề rõ; **khớp** storyboard.
   - **`S12` (`F-1`..`F-4`):** Mắt vào toàn thân `VA-01`, **nhưng nhãn góc trên vẫn lưu nhầm *"Minh họa: Tượng hậu Phật Quận chúa Yên, TK 16 (CC0)"*** thay vì *"Chùa Mật Sơn, Thanh Hóa → Bảo tàng Mỹ thuật VN, 1992"* (`ERR-01`, `chờ dựng` sửa ở Tầng 8).
   - **`S13` (`F-1`..`F-4`):** Toàn thân `VA-01`, nhãn trên *"Ảnh bảo tàng thật · Bảo tàng Mỹ thuật Việt Nam (PD)"* rõ; không có lỗi che khuất (`chờ dựng` đồng bộ phụ đề câu kết `B09`).
-  - **`S14` (`F-1`..`F-4`):** Thẻ hồ sơ `FX-21` hiển thị đủ 2 lớp thông tin (tên, gỗ mít, `111 cm`, BTMV gốc chùa Mật Sơn, Public Domain, *Objects of Asia*, *Giọng đọc: AI voice*, *Theo dõi để xem tập tiếp theo*), chữ đọc rất rõ. Lưu ý thẻ `FX-21` đang dùng nền sáng `#EAE6DF` đặt trên `VA-01` thay vì nền tối `#111215` ghi trong `06` (`ERR-03`, Minor/`chờ dựng`).
+  - **`S14` (`F-1`..`F-4`):** Thẻ hồ sơ `end-card` hiển thị đủ 2 lớp thông tin (tên, gỗ mít, `111 cm`, BTMV gốc chùa Mật Sơn, Public Domain, *Objects of Asia*, *Giọng đọc: AI voice*, *Theo dõi để xem tập tiếp theo*), chữ đọc rất rõ. Lưu ý thẻ `end-card` đang dùng nền sáng `#EAE6DF` đặt trên `VA-01` thay vì nền tối `#111215` ghi trong `06` (`ERR-03`, Minor/`chờ dựng`).
 
 ### Vai 4: Kỹ sư Khả thi Sản xuất & Dựng (Production & Assembly Viability)
 <!-- REQUIRED: PRODUCTION_VIABILITY_REPORT -->
@@ -103,11 +103,11 @@
 <!-- REQUIRED: POLICY_COPYRIGHT_REPORT -->
 - **Đánh giá tổng quan:**
   - Không có rủi ro bản quyền, Reused Content hay Inauthentic Content (`SRC-228`): kịch bản tiếng Việt sáng tác mới 100%, minh bạch nguồn bảo tàng và có lời bình phân tích giá trị nghệ thuật – lịch sử.
-  - Khai báo AI voice (`D-033`, `CH-9`) đã có mặt ngay trên thẻ hồ sơ `FX-21` (`S14_preview.jpg`).
+  - Khai báo AI voice (`D-033`, `CH-9`) đã có mặt ngay trên thẻ hồ sơ `end-card` (`S14_preview.jpg`).
 - **Tình trạng phân loại tư liệu (T1–T6) `[RED-04]`:**
   - `VA-01` (`[T1-ARCHIVE]`): `Public Domain` (`SRC-457`).
   - `VA-02`, `VA-08`, `VA-09` (`[T2-ILLUSTRATIVE]`): `CC0 1.0 Universal` (`SRC-457`).
-  - `VA-05` / `FX-21` (`[T4-EXPLANATORY]`): đồ họa `vidkit` tự dựng.
+  - `VA-05` / `end-card` (`[T4-EXPLANATORY]`): đồ họa `vidkit` tự dựng.
   - `0` tài sản `Tier C`, `0` ảnh AI giả dạng tư liệu `T7`.
 
 ---
@@ -121,7 +121,7 @@
 | :---: | :---: | :--- | :---: | :--- | :--- | :--- | :--- | :---: |
 | `ERR-01` | `S12_preview.jpg` (`S12`, `short/vi`) | Vision Guardian / Policy | **Minor** (`chờ dựng`) | Khung nháp `S12` chiếu ảnh `VA-01` (Hoàng hậu Trịnh Thị Ngọc Trúc) nhưng nhãn góc trên vẫn giữ nhãn của `S11` (*Minh họa: Tượng hậu Phật Quận chúa Yên, TK 16*). Cơ chế: lưu nhãn cũ khi dựng khung nháp `VP-900`. | Nếu xuất nguyên bản nháp sẽ gắn sai tên hiện vật trên màn hình, vi phạm `CH-9`. | Sửa nhãn `S12` trong `scenes.json` thành *Chùa Mật Sơn, Thanh Hóa → Bảo tàng Mỹ thuật VN, 1992* khi dựng ở Tầng 8. | Không tốn thêm chi phí; sửa trong `scenes.json` mất ~1 phút. | 🟡 Chờ dựng (`QG-8`) |
 | `ERR-02` | `S10` / `S10_preview.jpg` (`short/vi`) | Production Viability | **Minor** (`chờ dựng`) | `S10` (`1:05–1:25`) gộp 2 ảnh (`VA-09` và `VA-02`) với 2 nhãn khác nhau trong 1 dòng storyboard; khung nháp chỉ hiển thị `VA-02` dưới nhãn của `VA-09`. | Hai hiện vật khác nhau dễ dùng chung 1 nhãn sai nếu không tách khi dựng. | Tách thành `S10a` (`VA-09`, nhãn chùa Bút Tháp) và `S10b` (`VA-02`, nhãn Công chúa Ngọc Duyên) trong `scenes.json`. | Thêm 1 mục trong `scenes.json`, không đổi thời lượng `20s`. | 🟡 Chờ dựng (`QG-8`) |
-| `ERR-03` | `B01` (`vi/05`), `S14` (`06`), `05` header | Fact Auditor / Viability | **Minor** | (a) `B01` gọi *"ấn từ bi"* thay vì tên cụ thể *ấn Vô Úy / Cam Lồ* (`F-03`); (b) `S14_preview.jpg` dùng nền thẻ sáng `#EAE6DF` trên `VA-01` thay vì nền tối `#111215` ghi ở `06`; (c) tiêu đề `05_SCRIPT.md` còn dòng trạng thái `🟡 Chờ Owner đọc to & duyệt (QG-5)`. | Không làm sai lệch sự thật lịch sử hay gây nhầm lẫn lớn. | Giữ nguyên `B01` hoặc cân nhắc khi đọc to ở `HG-2`; chọn nền thẻ `FX-21` thống nhất khi dựng `QG-8`; cập nhật dòng trạng thái `05` sau `HG-2`. | Không có rủi ro dây chuyền. | 🟡 Ghi nhận (Không chặn `HG-2`) |
+| `ERR-03` | `B01` (`vi/05`), `S14` (`06`), `05` header | Fact Auditor / Viability | **Minor** | (a) `B01` gọi *"ấn từ bi"* thay vì tên cụ thể *ấn Vô Úy / Cam Lồ* (`F-03`); (b) `S14_preview.jpg` dùng nền thẻ sáng `#EAE6DF` trên `VA-01` thay vì nền tối `#111215` ghi ở `06`; (c) tiêu đề `05_SCRIPT.md` còn dòng trạng thái `🟡 Chờ Owner đọc to & duyệt (QG-5)`. | Không làm sai lệch sự thật lịch sử hay gây nhầm lẫn lớn. | Giữ nguyên `B01` hoặc cân nhắc khi đọc to ở `HG-2`; chọn nền thẻ `end-card` thống nhất khi dựng `QG-8`; cập nhật dòng trạng thái `05` sau `HG-2`. | Không có rủi ro dây chuyền. | 🟡 Ghi nhận (Không chặn `HG-2`) |
 
 ---
 
@@ -149,6 +149,6 @@
 
 <!-- REQUIRED: OWNER_HG2_BLOCK -->
 - [x] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản `vi/05_SCRIPT.md`, Kế hoạch giọng đọc `vi/05b_VOICE_PRODUCTION.md`, Storyboard `06_VISUAL_STORYBOARD.md`, Thiết kế âm thanh `06b_AUDIO_DESIGN.md`) để chuyển sang Tầng 8 (Thu giọng, tạo/chọn `BGM-20` hoặc `BGM-02`, và dựng video bằng `vidkit`).
-- **Ý kiến chỉ đạo của Owner:** *"OK, duyệt"* (sau khi bỏ `FX-06` chia đôi khác tượng và đưa minimap `FX-23` lên góc trên trái).
+- **Ý kiến chỉ đạo của Owner:** *"OK, duyệt"* (sau khi bỏ `split-compare` chia đôi khác tượng và đưa minimap `mini-map` lên góc trên trái).
 - **Ngày duyệt:** 2026-11-22
 - **Chữ ký Owner:** Nathan Tran (duyệt trong chat 2026-11-22)
