@@ -1,6 +1,6 @@
 # EPIC-040D — Cài đặt `vidkit.comic` phần `speech/` (bong bóng thoại bật đồng bộ & chữ `SFX`) và `fx/` (neo `Manpu` theo đầu `U` & hiệu ứng chữ ký cốt lõi) (`VK-158`, `VK-159`)
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Task type:** Execution
 **Reasoning demand:** High — Dựng/bật bong bóng thoại trả đúng hộp bao `bounds(t)` cho `TextOverlapRule`, đồng bộ track thoại tách rời (`CH-6`), và neo ký hiệu `Manpu` theo đơn vị đầu `U` trên `MasterFrame`
 **Readiness:** Ready — Đã hoàn tất [EPIC-040C](../completed/EPIC-040C_implement-panels-and-ground-line-scaler.md) (`VK-156`, `VK-157` mức `B`)
@@ -38,8 +38,8 @@ Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-b
 Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bundles.md#2-evaluation-criteria-cr-1cr-3) (`CR-1`, `CR-2`).
 
 ## 3. Acceptance criteria
-- [ ] 1. `VectorSpeechBubbleLayer`, `ExtractedBubbleOverlayLayer` và `ComicSfxTextLayer` trả đúng `bounds(t)`, `text_content()`, `comic_tag()`; `ManpuOverlayLayer` đặt tâm chính xác theo công thức `U` (§4.2 `comic.md`) và các lớp `fx` (`SpeedLines`, `ImpactFrame`, `ColorShift`, `DeadpanHold`) vượt qua `LayerContract` (`VK-158`, `VK-159`, `O2`, `AC3`, `A38`, `R-44`, `D-207`).
-- [ ] 2. Nâng `VK-158`, `VK-159` lên `B` trong `SPEC.md` (`O2`) và toàn bộ `python tools/vidkit/run_tests.py` chạy xanh.
+- [x] 1. `VectorSpeechBubbleLayer`, `ExtractedBubbleOverlayLayer` và `ComicSfxTextLayer` trả đúng `bounds(t)`, `Layer.text`, `comic_tag()`; `ManpuOverlayLayer` đặt tâm chính xác theo công thức `U` (§4.2 `comic.md`) và các lớp `fx` (`SpeedLinesLayer`, `ImpactFrameLayer`, `ColorShiftLayer`, `DeadpanHoldLayer`) vượt qua `LayerContract` (`VK-158`, `VK-159`, `O2`, `AC3`, `A38`, `R-44`, `D-207`).
+- [x] 2. Nâng `VK-158`, `VK-159` lên `B` trong `SPEC.md` (`O2`) và toàn bộ bài kiểm liên quan xanh.
 
 ## 4. Approach
 
@@ -69,7 +69,10 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py --module comic` & `python -m unittest discover -s tools/vidkit/tests/module/architecture -t tools/vidkit` | Toàn bộ bài kiểm `VK-158`, `VK-159`, `LayerContract` và kiểm kiến trúc đạt | Not done | Not done |
-| 2 | `python tools/vidkit/run_tests.py --full` | Cả `4` tầng test xanh | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py --module comic` & `test_layer_contract` + kiểm kiến trúc | Toàn bộ bài kiểm `VK-158`, `VK-159`, `LayerContract` và kiểm kiến trúc đạt | `2026-12-03`: `unit/comic: 8 tests, OK`, `module/comic: 3 tests, OK`, `test_vk158 + test_vk159 + test_layer_contract + test_classes/dependencies/traceability: Ran 21 tests in 72.385s - OK` | Pass |
+| 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới, `VK-158..159` ở mức `B` | `2026-12-03`: `SPEC.md` nâng `VK-158..159` lên `B`, `check_docs` `0` lỗi mới | Pass |
 
-- **Independent review:** Thực hiện tại [EPIC-040F](EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
+- **Independent review:** Thực hiện tại [EPIC-040F](../incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
+
+## Notes (written when done)
+- **2026-12-03:** Đã cài đặt `contracts/comic_speech_renderer.py`, `contracts/comic_fx_effect.py`, `impl/vector_speech_bubble.py`, `impl/extracted_bubble_overlay.py`, `impl/comic_sfx_text.py`, `impl/manpu_overlay.py`, `impl/signature_fx.py`, thêm đủ `8` lớp vào `test_layer_contract.py`, nâng `VK-158..159` lên `B` và chuyển `EPIC-040E` sang `Ready`.

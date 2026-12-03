@@ -1,3 +1,4 @@
+from pathlib import Path
 import unittest
 
 from PIL import Image
@@ -9,13 +10,24 @@ from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSam
 from vidkit.fx import (DepthLayer, WarpLayer, BendField, ParticleField, ParticlePreset, EffectLayer, Glow, Vignette, AnchoredShapeLayer, AnimatedTextLayer, ArtilleryFlash, CellGrid, NightGrade, ParallaxLayer, SonarRings, Dateline, DocumentHighlight, EditorialTitle, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
 from vidkit.comic import (
+    ColorShiftLayer,
+    ComicSfxTextLayer,
+    DeadpanHoldLayer,
     DiagonalSplitLayer,
+    ExtractedBubbleOverlayLayer,
+    ImpactFrameLayer,
     InsetPanelLayer,
+    ManpuAnchorSpec,
+    ManpuOverlayLayer,
     MasterFrameMotionLayer,
     PanelBreakingLayer,
     PanelSpec,
     PolygonPanelLayout,
     PolygonPoint,
+    SfxTextSpec,
+    SpeechBubbleSpec,
+    SpeedLinesLayer,
+    VectorSpeechBubbleLayer,
 )
 from vidkit.core import PillowBlender, PillowFrameBlender, SmoothStep, Span, TextStyle
 from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch, TimedLayer
@@ -72,6 +84,14 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            InsetPanelLayer: lambda: InsetPanelLayer(PIC, _COMIC_SPEC, Span(*SPAN), source="MasterFrame"),
            PanelBreakingLayer: lambda: PanelBreakingLayer(PolygonPanelLayout(PIC, _COMIC_SPEC, Span(*SPAN), source="MasterFrame"), PIC, Span(*SPAN), source="MasterFrame"),
            MasterFrameMotionLayer: lambda: MasterFrameMotionLayer(PIC, Span(*SPAN), motion_kind="breath", source="MasterFrame"),
+           VectorSpeechBubbleLayer: lambda: VectorSpeechBubbleLayer(SpeechBubbleSpec("normal", "Hi!", (0.1, 0.1, 0.5, 0.3)), Span(*SPAN)),
+           ExtractedBubbleOverlayLayer: lambda: ExtractedBubbleOverlayLayer(PIC, SpeechBubbleSpec("extracted_overlay", "Hi!", (0.5, 0.1, 0.9, 0.4), overlay_image_path=Path("b.png")), Span(*SPAN)),
+           ComicSfxTextLayer: lambda: ComicSfxTextLayer(SfxTextSpec("SPLASH!", (0.5, 0.3)), Span(*SPAN)),
+           ManpuOverlayLayer: lambda: ManpuOverlayLayer(ManpuAnchorSpec("sweat"), Span(*SPAN)),
+           SpeedLinesLayer: lambda: SpeedLinesLayer(Span(*SPAN)),
+           ImpactFrameLayer: lambda: ImpactFrameLayer(Span(*SPAN)),
+           ColorShiftLayer: lambda: ColorShiftLayer(Span(*SPAN)),
+           DeadpanHoldLayer: lambda: DeadpanHoldLayer(Span(*SPAN)),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 
 

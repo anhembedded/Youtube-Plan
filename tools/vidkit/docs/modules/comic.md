@@ -1,6 +1,6 @@
 # vidkit — Thiết kế mô-đun `comic` (`VK-156..161`)
 
-**Trạng thái:** `v0.2` — đã qua rà soát `EPIC-040B` (`34a99e30`), đã cài đặt `VK-156`, `VK-157` (`EPIC-040C`: `models/`, `panels`, `layers` + CPU fallback Pillow `D-116`), đang tiếp `EPIC-040D..E`. **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** [vidkit-code-rules](../../../../.agents/rules/vidkit-code-rules.md). **Hợp đồng chung:** [CONTRACTS](../CONTRACTS.md). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
+**Trạng thái:** `v0.3` — đã qua rà soát `EPIC-040B` (`34a99e30`), đã cài đặt `VK-156..159` (`EPIC-040C..D`: `models/`, `panels`, `layers`, `speech`, `fx` + CPU fallback Pillow `D-116`), đang tiếp `EPIC-040E`. **Kiến trúc:** [SAD](../SAD.md) §4. **Quy tắc mã:** [vidkit-code-rules](../../../../.agents/rules/vidkit-code-rules.md). **Hợp đồng chung:** [CONTRACTS](../CONTRACTS.md). **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit).
 
 ## At a glance
 - **Việc của mô-đun:** Cung cấp các lớp thuần không I/O cho hoạt họa truyện tranh theo kiến trúc **Master-Frame-First & Layer Decomposition** ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md)): cắt ô đa giác & vượt viền khung trên `MasterFrame` (`panels`), tách lớp chuyển động `2.5D` + bù nền (`layers`), bong bóng thoại bật đồng bộ & chữ `SFX` (`speech`), ký hiệu *manpu* neo theo đơn vị đầu `U` & hiệu ứng chữ ký (`fx`), cùng hợp đồng đọc `Character Bundle` không chứa hằng số kênh (`D-076`).

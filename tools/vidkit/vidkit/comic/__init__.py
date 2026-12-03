@@ -1,13 +1,21 @@
 """comic: pure Master-Frame-First comic visual grammar for `vidkit` (D-207, VK-156..161)."""
-from .contracts import LayerDecomposer, MasterFrameMotion, PanelFrameLayout
+from .contracts import ComicFxEffect, ComicSpeechRenderer, LayerDecomposer, MasterFrameMotion, PanelFrameLayout
 from .impl import (
+    ColorShiftLayer,
+    ComicSfxTextLayer,
+    DeadpanHoldLayer,
     DiagonalSplitLayer,
+    ExtractedBubbleOverlayLayer,
+    ImpactFrameLayer,
     InsetPanelLayer,
+    ManpuOverlayLayer,
     MasterFrameMotionLayer,
     OpenCvLayerDecomposer,
     PanelBreakingLayer,
     PillowLayerDecomposer,
     PolygonPanelLayout,
+    SpeedLinesLayer,
+    VectorSpeechBubbleLayer,
 )
 from .models import (
     CharacterBundle,
@@ -27,13 +35,21 @@ from .models import (
 __all__ = [
     "CharacterBundle",
     "CharacterProfile",
+    "ColorShiftLayer",
     "ComicError",
+    "ComicFxEffect",
     "ComicMotionTag",
+    "ComicSfxTextLayer",
+    "ComicSpeechRenderer",
+    "DeadpanHoldLayer",
     "DiagonalSplitLayer",
+    "ExtractedBubbleOverlayLayer",
+    "ImpactFrameLayer",
     "InsetPanelLayer",
     "LayerDecomposer",
     "LayerRegion",
     "ManpuAnchorSpec",
+    "ManpuOverlayLayer",
     "MasterFrameMotion",
     "MasterFrameMotionLayer",
     "MasterFrameSpec",
@@ -47,4 +63,6 @@ __all__ = [
     "SfxTextSpec",
     "SignatureFxPreset",
     "SpeechBubbleSpec",
+    "SpeedLinesLayer",
+    "VectorSpeechBubbleLayer",
 ]

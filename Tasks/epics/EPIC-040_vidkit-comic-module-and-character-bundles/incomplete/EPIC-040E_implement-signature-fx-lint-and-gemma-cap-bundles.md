@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — Tích hợp xuyên suốt `vidkit.comic` vào `intent`, `assets`, `qa` và gốc ghép nối `project`, đồng thời khởi tạo `2` gói dữ liệu nhân vật đầu tiên khớp `AMN15_Character_Canon_v1.json`
-**Readiness:** Blocked — Đã điền đủ DoR từ `EPIC-040A`; chờ hoàn tất [EPIC-040D](EPIC-040D_implement-actor-manpu-and-speech-bubbles.md)
+**Readiness:** Ready — Đã hoàn tất [EPIC-040D](../completed/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md) (`VK-158`, `VK-159` mức `B`)
 **Source:** [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) ([SRC-550](../../../../Docs/README.md#7-source-register), [SRC-551](../../../../Docs/README.md#7-source-register))
 **Risk:** 🟡 — Quên đăng ký khóa mới vào danh mục khóa `VK-98`/`docs/fx/KEYS.md`/`docs/schema/*.json` hoặc quên cập nhật `USAGE.md` sẽ làm gãy kiểm tra tích hợp
 **Size:** M — Cài đặt `FileCharacterBundleSource`, luật `LINT-COMIC-SPLIT-ATTENTION`, nối `project`/`intent`, cập nhật `USAGE.md` và tạo `characters/gemma/`, `characters/cap/`
 **Epic:** [EPIC-040](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-040D](EPIC-040D_implement-actor-manpu-and-speech-bubbles.md)
+**Depends on:** [EPIC-040D](../completed/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md)
 
 ---
 
