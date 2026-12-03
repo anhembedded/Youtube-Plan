@@ -86,3 +86,6 @@ Soát 2026-12-03: 1734 chỗ `"fx": "FX-nn"`, 0 tệp video dùng `shots`; quy t
 ## Resume (optional; while unfinished)
 Làm xong (2026-12-03): lệnh `video-scenes-migrate` (báo cáo, `--write` giữ `.before-migrate`), bằng chứng là cảnh mở lại giống hệt; 5 test module. Đo trên VP-025_vi (video ngắn gần nhất, Q-052): **0 trên 5 cảnh chuyển được**, 269 → 269 khóa. Lý do đầu tiên của từng cảnh: SC-1, SC-2, SC-5 nhiều khóa camera hoặc dịch tâm (không phải đẩy thẳng); SC-3 bản đồ chưa có dạng ý định cho khóa `descend_from`, `tracks[].span`; SC-4 thiếu `country` trong dòng nguồn. Còn nữa sau khi bỏ lý do đó: `ease: smooth`, `edge`, `panel`, thời điểm số `t: 14` so với `"end"`, lề `span` của dòng nguồn.
 Chưa làm / cần quyết (Planner): mở rộng từ vựng `shots` (khóa `ease`, `keys` nhiều khóa, `country` tùy chọn, lề `span`, `edge`/`panel`) để một video thật chuyển được; không làm trong phiên này vì mỗi khóa đổi hình khung và cần đo `video-frame --compare`. TUTORIAL chưa viết bằng `shots`. Hành động kế tiếp: owner quyết có mở rộng từ vựng không (đề xuất: có, từng khóa một, mỗi khóa kèm so khung).
+
+
+**Owner duyệt (chat 2026-12-03):** mở rộng từ vựng `shots` từng phần, mỗi phần so khung trước/sau. Chưa triển khai các khóa mới; không ghi đè video trước khi chứng minh khung trong ngưỡng.

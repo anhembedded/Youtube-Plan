@@ -83,3 +83,5 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 - **Đo thật (VP-025_vi, hộp 4 nhân, `--quality final`, không đệm):** "render and encode" 144,7 s so với 157 s mốc, bớt 8%, không phải 26% của S1: lớp trong suốt qua `warp` chỉ là một phần của bước vẽ trong video này. PSNR giữa bản dựng trước và sau là 48,9 dB trung bình, thấp nhất 41,8 dB (gồm cả nhiễu của bộ mã hóa x264, vốn đã khác nhau giữa hai lần chạy giống hệt).
 - **Chưa làm:** đo riêng 4 cảnh chậm; owner xem hình trên điện thoại (CR-2) trước khi coi là xong; làm mờ OpenCV (không được duyệt); đo ảnh có alpha thật.
 
+
+- **So sánh chuẩn bị 2026-12-03:** dựng lại VP-025_vi tại 3, 15, 30, 45 và 60 giây bằng `video-frame --accel pillow` và `--accel fast` (OpenCV 5.1.0.95); tờ so sánh tạm tại `/workspace/epic39-review/`. Owner chưa duyệt hình; so sánh này là khung tĩnh, chưa thay cho kiểm tra chuyển động hoặc phép đo bốn cảnh.

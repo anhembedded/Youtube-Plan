@@ -90,3 +90,5 @@ PRB-2 của A: hiệu ứng gọi bằng số, pixel trộn tỉ lệ, mặc đ�
 - **Guard:** chưa bắt `FX-nn` mới viết vào tài liệu (sẽ làm các phiên đang chạy ở niche khác hỏng); nếu owner muốn, thêm `rename_fx_docs.py --check` vào `check_docs.py`.
 - **Độc lập rà:** chưa (EPIC-039I).
 
+
+- **Owner duyệt (chat 2026-12-03):** tọa độ camera dùng tỉ lệ ảnh gốc; chữ và thẻ dùng tỉ lệ khung. Cần công cụ chuyển pixel cũ có kiểm tra khung trước/sau, giữ video cũ dựng như trước. Chưa triển khai lint hoặc chuyển đổi.
