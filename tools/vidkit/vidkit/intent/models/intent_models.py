@@ -71,7 +71,7 @@ class ShotIntent:
     mood: str | None = None
     clip: tuple[tuple[str, object], ...] | None = None
     map_data: tuple[tuple[str, object], ...] | None = None
-    card: tuple[str, ...] | None = None
+    card: tuple[str, ...] | dict | None = None
     credit: str | dict | None = None
     transition: str | None = None
 

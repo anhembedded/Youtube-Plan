@@ -20,3 +20,5 @@
 Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.picture.move` với ratio được từ chối cho đến khi kiểm soát được độ vượt biên khi nội suy và chuyển đơn vị.
 
 `shots[].over` nhận danh sách ảnh phủ có `id` và camera (`keys`, `ease`, `through`, `units`), theo thứ tự ghép; dạng chuỗi cũ vẫn dùng được. `credit` nhận id hoặc đối tượng gồm `id` cùng `span`, `edge`, `panel` tùy chọn. Bộ chuyển chỉ giữ cảnh nếu mở ra đúng camera và lớp (VK-153).
+
+`shots[].card` nhận danh sách chữ như trước hoặc đối tượng có `lines` (`text`, `style`) và bố cục `span`, `y`, `size`, `column`, `opacity`, `panel`. Lệnh chuyển chỉ ghi khi lớp mở lại đúng lớp cũ (VK-153).

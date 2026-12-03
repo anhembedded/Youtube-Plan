@@ -145,7 +145,7 @@ class ReverseSceneMigrator(SceneMigrator):
         if code == _CARD:
             if "card" in shot or "card" not in pack:
                 return f"/layers/{i}: a card needs one card and pack.card"
-            shot["card"] = [ln.get("text", "") for ln in layer.get("lines", []) if isinstance(ln, dict)]
+            shot["card"] = {k: copy.deepcopy(layer[k]) for k in ("lines", "span", "y", "size", "column", "opacity", "panel") if k in layer}
             return ""
         if "credit" in shot or "credit" not in pack:
             return f"/layers/{i}: a credit needs one credit and pack.credit"

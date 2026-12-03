@@ -150,6 +150,27 @@ class TestReverseSceneMigrator(unittest.TestCase):
         self.assertIsNotNone(new, why)
         self.assertEqual(next(layer for layer in _expand(new)["layers"] if layer["fx"] == "FX-19"), credit)
 
+    def test_vk153_card_can_preserve_line_styles_and_layout(self):
+        old = _expand(SHOTS)
+        old.pop("shots", None)
+        card = next(layer for layer in old["layers"] if layer["fx"] == "FX-07")
+        card.update(span=[1.5, 16], y=0.19, column=[0.61, 0.95], opacity=1.0,
+                    lines=[{"text": "A", "style": "accent"}, {"text": "B", "style": "body"}])
+        new, why = ReverseSceneMigrator().migrate(old, PACK, REGISTRY)
+        self.assertIsNotNone(new, why)
+        self.assertEqual(next(layer for layer in _expand(new)["layers"] if layer["fx"] == "FX-07"), card)
+
+    def test_vk153_card_object_rejects_invalid_data(self):
+        for card in ({"lines": None}, {"lines": [{}]}, {"lines": [{"text": "A"}], "span": None},
+                     {"lines": [{"text": "A"}], "panel": "false"}, {"lines": [{"text": "A"}], "column": [1]},
+                     {"lines": [{"text": "A"}], "y": 1e308}, {"lines": [{"text": "A"}], "size": 0}):
+            scene = {"name": "SC-1", "shots": [{"until": "end", "card": card}]}
+            with self.assertRaises(VidkitError):
+                _expand(scene)
+        scene = {"name": "SC-1", "shots": [{"until": "end", "card": {"lines": [{"text": "A"}]}}]}
+        with self.assertRaises(VidkitError):
+            DefaultIntentExpander().expand(parse_intent_scene(scene), parse_intent_pack({**PACK, "card": {**PACK["card"], "y": 1e308}}), parse_video_registry(REGISTRY))
+
     def test_vk153_invalid_credit_overrides_are_reported(self):
         for override in ({"span": None}, {"span": [0, {"say": ""}]}, {"edge": "bad"}, {"panel": "false"}):
             scene = {"name": "SC-1", "shots": [{"until": "end", "credit": {"id": "Photo credit", **override}}]}

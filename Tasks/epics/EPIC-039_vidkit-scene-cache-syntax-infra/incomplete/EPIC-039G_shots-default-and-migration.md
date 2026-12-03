@@ -97,3 +97,7 @@ Chưa làm / cần quyết (Planner): mở rộng từ vựng `shots` (khóa `ea
 **Tiến độ 2026-12-03:** `picture.keys`, `ease`, `through` và `pack.credit.country` tùy chọn đã được hỗ trợ; test chứng minh khôi phục dữ liệu camera và từ chối khóa sai. Review độc lập đã so sáu khung thật trước/sau chuyển và khớp byte (cùng mô hình). VP-025 vẫn 0/5: còn camera ảnh phủ, nhiều ảnh phủ, bản đồ và thông số thẻ/dòng nguồn; lệnh báo cáo không ghi tệp. Pointer báo lỗi `shots` còn dùng tên cảnh và tệp chính cho cảnh include, cần sửa trước khi đóng.
 
 **Tiến độ tiếp 2026-12-03:** hỗ trợ nhiều ảnh phủ có camera riêng và dòng nguồn có `span`, `edge`, `panel`; báo cáo VP-025 đạt 2/5 cảnh, 269 → 235 khóa. Trên bản sao tạm, so từng giây 0–21 s ở độ phân giải gốc bằng Pillow: 22 khung sai khác trung bình 0, tỉ lệ pixel đổi 0. Chưa chuyển file sản xuất; SC-3 cần bản đồ, SC-4/5 cần tham số thẻ. Review độc lập cùng mô hình: không thấy lỗi chặn trong phạm vi ảnh phủ và dòng nguồn đã kiểm; dự án mẫu hai lớp phủ khớp ba khung ở 25%.
+
+**Thử thẻ 2026-12-03:** `shots.card` giữ kiểu từng dòng và bố cục riêng; trên bản sao VP-025 báo cáo 4/5 cảnh, 269 → 217 khóa. So từng giây 36–67 s ở độ phân giải gốc bằng Pillow: 32 khung SC-4/SC-5 sai khác trung bình 0, tỉ lệ pixel đổi 0; SC-3 bản đồ chưa chuyển. Chưa sửa file video sản xuất.
+
+Review độc lập cho thay đổi thẻ (cùng mô hình, ngữ cảnh riêng): không thấy lỗi chặn sau khi kiểm giá trị kế thừa từ `pack.card`; test dự án mẫu và so ba khung 25% qua. Giới hạn: pointer của lỗi shot còn chưa trỏ đúng file include.

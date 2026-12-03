@@ -24,7 +24,18 @@ def _say(val: object) -> object:
     return val if val == "end" or isinstance(val, (int, float, dict)) else {"say": str(val)}
 
 
-def _card_layer(lines: tuple[str, ...], pack_card: dict, span: list) -> dict:
+def _card_layer(lines: tuple[str, ...] | dict, pack_card: dict, span: list, ptr: str, scene: str, file: str) -> dict:
+    if isinstance(lines, dict):
+        allowed = {"lines", "span", "y", "size", "column", "opacity", "panel"}
+        effective = {"span": span, **{k: copy.deepcopy(pack_card[k]) for k in ("y", "size", "column", "opacity", "panel") if k in pack_card}, **copy.deepcopy(lines)}
+        items = effective.get("lines")
+        valid_lines = isinstance(items, list) and bool(items) and all(isinstance(x, dict) and set(x) <= {"text", "style"} and isinstance(x.get("text"), str) and ("style" not in x or isinstance(x["style"], str)) for x in items)
+        valid_span = isinstance(effective["span"], list) and len(effective["span"]) == 2 and all(_camera_moment(v) for v in effective["span"])
+        if set(lines) - allowed or not valid_lines or not valid_span or any(k in effective and not _number(effective[k]) for k in ("y", "size", "opacity")) or ("size" in effective and not isinstance(effective["size"], int)) or ("panel" in effective and not isinstance(effective["panel"], bool)) or ("column" in effective and (not isinstance(effective["column"], list) or len(effective["column"]) != 2 or not all(_number(v) for v in effective["column"]))):
+            raise VidkitError("invalid card", file=file or None, scene=scene, pointer=ptr, fix="use lines with text/style and valid card layout values")
+        if ("y" in effective and not 0 <= effective["y"] <= 1) or ("size" in effective and not 0 < effective["size"] <= 4096) or ("opacity" in effective and not 0 <= effective["opacity"] <= 1) or ("column" in effective and not 0 <= effective["column"][0] < effective["column"][1] <= 1):
+            raise VidkitError("card layout is out of range", file=file or None, scene=scene, pointer=ptr, fix="use y and opacity from 0 to 1, a positive size up to 4096 and an ordered column inside the frame")
+        return {"fx": "FX-07", **effective}
     styles = pack_card.get("line_styles", ["title", "body"])
     return {
         "fx": "FX-07", "span": span, "y": pack_card["y"], "size": pack_card["size"],
@@ -188,7 +199,7 @@ def _expand_shot(shot: ShotIntent, idx: int, span: list, scene_name: str,
         layers.append({"fx": "FX-26", "span": span, **moods[shot.mood]})
         entries.append(ExpandedEntry(len(layers) - 1, "FX-26", "shot+pack", f"mood {shot.mood}"))
     if shot.card is not None:
-        layers.append(_card_layer(shot.card, dict(pack.card), span))
+        layers.append(_card_layer(shot.card, dict(pack.card), span, f"{ptr}/card", scene_name, file))
         entries.append(ExpandedEntry(len(layers) - 1, "FX-07", "shot+pack", "card"))
     if shot.credit is not None:
         layers.append(_credit_layer(shot.credit, dict(pack.credit), credits_reg, span, f"{ptr}/credit", scene_name, file))
@@ -296,7 +307,7 @@ def parse_intent_scene(raw: dict) -> IntentScene:
             mood=s.get("mood"),
             clip=tuple(s["clip"].items()) if "clip" in s else None,
             map_data=tuple(s["map"].items()) if "map" in s else None,
-            card=tuple(s["card"]) if "card" in s else None,
+            card=(dict(s["card"]) if isinstance(s["card"], dict) else tuple(s["card"])) if "card" in s else None,
             credit=s.get("credit"),
             transition=s.get("transition"),
         )
