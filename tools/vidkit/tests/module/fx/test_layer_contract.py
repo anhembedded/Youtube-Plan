@@ -8,6 +8,15 @@ from vidkit.core import PillowCanvas
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PlannedCameraFactory
 from vidkit.fx import (DepthLayer, WarpLayer, BendField, ParticleField, ParticlePreset, EffectLayer, Glow, Vignette, AnchoredShapeLayer, AnimatedTextLayer, ArtilleryFlash, CellGrid, NightGrade, ParallaxLayer, SonarRings, Dateline, DocumentHighlight, EditorialTitle, EndCard, MiniMap, ObjectCaption, DetailGrid, FootageLayer, GridCell, HighlightMark, ImageLayer, InfoCard, Loupe, MapJourney, MapPlate, PanTiltReveal, QuestionCard, RulerTimeline, ScaleBracket, SourceLineLayer, SourceTag, SplitCompare, Spotlight, SubtitleLayer,
                        TextLayer, Timeline, TwoLayerCard, Track, TrackAnimation)
+from vidkit.comic import (
+    DiagonalSplitLayer,
+    InsetPanelLayer,
+    MasterFrameMotionLayer,
+    PanelBreakingLayer,
+    PanelSpec,
+    PolygonPanelLayout,
+    PolygonPoint,
+)
 from vidkit.core import PillowBlender, PillowFrameBlender, SmoothStep, Span, TextStyle
 from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch, TimedLayer
 from vidkit.scene import AnimatedLayer, Crossfade, DissolveLayer, FnLayer, GroupLayer, KeyframeLayerMotion, Layer, MaskedLayer, NullLayer, AdjustSpec, AdjustmentLayer, named_motion_keys
@@ -17,6 +26,9 @@ PIC = make_picture()
 CAMERA = PlannedCameraFactory(FocusCropPlanner(0.5, 480), SmoothStep()).build([CameraKey(0.0, CameraBox(200, 150, 300)), CameraKey(3.0, CameraBox(220, 140, 220))],
                                                                          PIC.image.size, (270, 480))
 BOX = (120, 120, 280, 180)
+_COMIC_POLY = (PolygonPoint(0.1, 0.1), PolygonPoint(0.9, 0.1), PolygonPoint(0.9, 0.9), PolygonPoint(0.1, 0.9))
+_COMIC_SPEC = PanelSpec(kind="inset", polygon=_COMIC_POLY)
+
 SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), TextLayer: lambda: TextLayer("Hello", SPAN),
            SourceLineLayer: lambda: SourceLineLayer("The Met", SPAN),
            DissolveLayer: lambda: DissolveLayer(TextLayer("A", SPAN), TextLayer("B", SPAN), 0.5, 1.0, Crossfade(PillowFrameBlender()), SmoothStep()),
@@ -55,6 +67,11 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            WarpLayer: lambda: WarpLayer(Span(*SPAN), BendField(0.05), 4),
            EffectLayer: lambda: EffectLayer(Span(*SPAN), [Vignette(0.4), Glow(8.0, 0.4, 170)]),
            AdjustmentLayer: lambda: AdjustmentLayer(Span(*SPAN), AdjustSpec(brightness=0.8, blur=1.0)),
+           PolygonPanelLayout: lambda: PolygonPanelLayout(PIC, _COMIC_SPEC, Span(*SPAN), source="MasterFrame"),
+           DiagonalSplitLayer: lambda: DiagonalSplitLayer(PIC, PIC, 0.6, 0.4, Span(*SPAN), source="MasterFrame"),
+           InsetPanelLayer: lambda: InsetPanelLayer(PIC, _COMIC_SPEC, Span(*SPAN), source="MasterFrame"),
+           PanelBreakingLayer: lambda: PanelBreakingLayer(PolygonPanelLayout(PIC, _COMIC_SPEC, Span(*SPAN), source="MasterFrame"), PIC, Span(*SPAN), source="MasterFrame"),
+           MasterFrameMotionLayer: lambda: MasterFrameMotionLayer(PIC, Span(*SPAN), motion_kind="breath", source="MasterFrame"),
            FnLayer: lambda: FnLayer(lambda t: Image.new("RGB", (270, 480), (30, 40, 50)), SPAN)}
 
 

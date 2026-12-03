@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — Dựng/bật bong bóng thoại trả đúng hộp bao `bounds(t)` cho `TextOverlapRule`, đồng bộ track thoại tách rời (`CH-6`), và neo ký hiệu `Manpu` theo đơn vị đầu `U` trên `MasterFrame`
-**Readiness:** Blocked — Đã điền đủ DoR từ `EPIC-040A`; chờ hoàn tất [EPIC-040C](EPIC-040C_implement-panels-and-ground-line-scaler.md)
+**Readiness:** Ready — Đã hoàn tất [EPIC-040C](../completed/EPIC-040C_implement-panels-and-ground-line-scaler.md) (`VK-156`, `VK-157` mức `B`)
 **Source:** [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) ([SRC-550](../../../../Docs/README.md#7-source-register), [SRC-551](../../../../Docs/README.md#7-source-register))
 **Risk:** 🔴 — Bong bóng thoại tính sai hộp bao hoặc gán nhãn sai `ComicMotionTag` sẽ làm hỏng kiểm tra chồng chữ/split-attention của `qa`
 **Size:** M — Cài đặt `impl/speech/` và `impl/fx/` cùng bài kiểm `unit`/`module` cho `VK-158`, `VK-159`
 **Epic:** [EPIC-040](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-040C](EPIC-040C_implement-panels-and-ground-line-scaler.md)
+**Depends on:** [EPIC-040C](../completed/EPIC-040C_implement-panels-and-ground-line-scaler.md)
 
 ---
 

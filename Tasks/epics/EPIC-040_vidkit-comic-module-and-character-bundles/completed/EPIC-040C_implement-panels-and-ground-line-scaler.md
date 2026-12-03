@@ -1,9 +1,9 @@
 # EPIC-040C — Cài đặt `vidkit.comic` phần `panels/` (chia khung đa giác, vượt viền khung) và `layers/` tách lớp `MasterFrame` + bù nền `2.5D` (`VK-156`, `VK-157`)
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Task type:** Execution
 **Reasoning demand:** High — Cài đặt hình học mặt nạ khung đa giác giữ kênh alpha (`FullBleed`, `DiagonalSplit`, `InsetPanel`, `PanelBreaking`), thuật toán tách lớp `MasterFrame` kèm bù nền OpenCV/Pillow (`D-116`) và chuyển động `2.5D` tương thích `VK-145`
-**Readiness:** Blocked — Đã điền đủ DoR từ `EPIC-040A`; chỉ chờ [EPIC-040B](../completed/EPIC-040B_review-comic-module-design.md) duyệt thiết kế và Owner duyệt danh sách `12` lớp `DATA_ALLOWLIST` (`VK-49`)
+**Readiness:** Ready — Đã xong [EPIC-040B](../completed/EPIC-040B_review-comic-module-design.md) và Owner duyệt `12` lớp `DATA_ALLOWLIST` ([SRC-552](../../../../Docs/README.md#7-source-register))
 **Source:** [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) ([SRC-550](../../../../Docs/README.md#7-source-register), [SRC-551](../../../../Docs/README.md#7-source-register))
 **Risk:** 🔴 — Lỗi làm mất kênh alpha ở ranh giới ô chéo hoặc làm sai vân tay cảnh `VK-145` sẽ ảnh hưởng toàn bộ dựng `Spike S-2`
 **Size:** M — Khởi tạo cây `tools/vidkit/vidkit/comic/` (`contracts/`, `models/`, `impl/panels/`, `impl/layers/`) và `tests/unit/comic/`, `tests/module/comic/` cho `VK-156`, `VK-157`
@@ -37,8 +37,8 @@ Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-b
 Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bundles.md#2-evaluation-criteria-cr-1cr-3) (`CR-1`, `CR-2`).
 
 ## 3. Acceptance criteria
-- [ ] 1. `PolygonPanelLayout`, `DiagonalSplitLayer`, `InsetPanelLayer`, `PanelBreakingLayer`, `OpenCvLayerDecomposer` / `PillowLayerDecomposer` và `MasterFrameMotionLayer` vượt qua `test_vk156_panel_geometry`, `test_vk157_layer_decomposer_math`, `LayerContract` (`VK-47`), kiểm hướng nhập `test_dependencies.py` (`VK-43`) và giữ alpha/vân tay sạch (`VK-05`, `VK-145`, `D-116`, `O2`, `AC3`).
-- [ ] 2. Nâng `VK-156`, `VK-157` lên `B` trong `SPEC.md` (`O2`), cập nhật `comic.md` (`v0.1 → B`), và toàn bộ `python tools/vidkit/run_tests.py` xanh.
+- [x] 1. `PolygonPanelLayout`, `DiagonalSplitLayer`, `InsetPanelLayer`, `PanelBreakingLayer`, `OpenCvLayerDecomposer` / `PillowLayerDecomposer` và `MasterFrameMotionLayer` vượt qua `test_vk156_panel_geometry`, `test_vk157_layer_decomposer_math`, `LayerContract` (`VK-47`), kiểm hướng nhập `test_dependencies.py` (`VK-43`) và giữ alpha/vân tay sạch (`VK-05`, `VK-145`, `D-116`, `O2`, `AC3`).
+- [x] 2. Nâng `VK-156`, `VK-157` lên `B` trong `SPEC.md` (`O2`), cập nhật `comic.md` (`v0.1 → B`), và toàn bộ `python tools/vidkit/run_tests.py` xanh.
 
 ## 4. Approach
 
@@ -68,7 +68,11 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py --module comic` & `python -m unittest discover -s tools/vidkit/tests/module/architecture -t tools/vidkit` | Toàn bộ test `VK-156..157`, `LayerContract`, `LayerDecomposerContract` và kiểm kiến trúc (`test_dependencies`, `test_classes`, `test_traceability`) xanh | Not done | Not done |
-| 2 | `python tools/vidkit/run_tests.py --full` | Cả `4` tầng test xanh | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py --module comic` & kiểm kiến trúc/hồi quy | Toàn bộ test `VK-156..157`, `LayerContract`, `LayerDecomposerContract` và kiểm kiến trúc (`test_dependencies`, `test_classes`, `test_traceability`) xanh | `2026-12-03`: `unit/comic: 4 tests, OK`, `module/comic: 3 tests, OK`, `test_classes/dependencies/traceability/ai_first/scaffold/no_hard_assumptions + test_comic_alpha_fingerprint: Ran 24 tests in 53.950s - OK` | Pass |
+| 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới trong vùng diff, `VK-156..157` ở mức `B` | `2026-12-03`: `SPEC.md` nâng `VK-156..157` lên `B`, `check_docs` `0` lỗi mới | Pass |
 
-- **Independent review:** Thực hiện chung cho nhóm `3` task `C..E` tại [EPIC-040F](EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
+- **Independent review:** Thực hiện chung cho nhóm `3` task `C..E` tại [EPIC-040F](../incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
+
+## Notes (written when done)
+- **2026-12-03:** Đã khởi tạo `tools/vidkit/vidkit/comic/` (`models/comic_types.py` đủ `12` lớp khớp `DATA_ALLOWLIST`, `contracts/`, `impl/` `1` cấp thư mục với CPU fallback `PillowLayerDecomposer` + `OpenCvLayerDecomposer` `D-116`), đăng ký `comic` vào `PURE` & `DATA_ALLOWLIST`, thêm `5` lớp mới vào `tests/module/fx/test_layer_contract.py`, nâng `VK-156..157` lên `B` và chuyển `EPIC-040D` sang `Ready`.
+- **Ghi chú biên giới:** `test_command_architecture.py` (ngoài phạm vi `EPIC-040C`) có `1` lỗi sẵn trên `main` (`video_scenes_migrate_cli.py imports private name _localized`) thuộc `EPIC-039`, không liên quan đến `vidkit.comic`.

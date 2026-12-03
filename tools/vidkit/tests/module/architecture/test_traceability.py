@@ -86,6 +86,7 @@ KNOWN_DEFECTS = {
     "a matting model error ended the batch with a traceback and no report (D-070 review, 2026-11-29)": ("test_regression_a_failing_model_or_save_is_reported_and_leaves_no_part_file", None),
     "the test suite and a build after the run-time estimate hung: frame workers were forked from a process that had used OpenCV threads (EPIC-034, 2026-12-01; TASK-024)": ("test_regression_render_workers_never_fork_a_process_that_has_used_threads", None),
     "DL-3 flagged every build: reading the track back shifted each cue by the 21 ms AAC priming offset (EPIC-034 review, 2026-12-01)": ("test_regression_the_track_read_back_keeps_its_times_when_the_audio_starts_before_zero", None),
+    "MasterFrame string paths and cutout alpha edges failed ReflectiveFingerprinter VK-145 and alpha preservation (EPIC-040B review B-1, 2026-12-03)": ("test_regression_comic_master_frame_preserves_alpha_and_fingerprint", None),
     "a mask of 250 to 254 inside the object let the edge clean-up recolour the artifact (video-cutout trial on AMN-8 photographs, 2026-11-29)": ("test_regression_a_nearly_opaque_interior_keeps_the_pixels_of_the_photograph", None),
     "video-make --draft-scale deleted the build manifest of the delivery build (EPIC-025, 2026-11-29)": ("test_regression_a_preview_or_draft_make_keeps_the_manifest_of_the_delivery_build", None),
     "the motion cache count cap could prune a sequence the running build needed (VP-022, 2026-11-29)": ("test_regression_a_build_never_loses_its_own_sequences_to_the_trim", None),

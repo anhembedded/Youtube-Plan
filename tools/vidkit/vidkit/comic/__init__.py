@@ -1,0 +1,50 @@
+"""comic: pure Master-Frame-First comic visual grammar for `vidkit` (D-207, VK-156..161)."""
+from .contracts import LayerDecomposer, MasterFrameMotion, PanelFrameLayout
+from .impl import (
+    DiagonalSplitLayer,
+    InsetPanelLayer,
+    MasterFrameMotionLayer,
+    OpenCvLayerDecomposer,
+    PanelBreakingLayer,
+    PillowLayerDecomposer,
+    PolygonPanelLayout,
+)
+from .models import (
+    CharacterBundle,
+    CharacterProfile,
+    ComicError,
+    ComicMotionTag,
+    LayerRegion,
+    ManpuAnchorSpec,
+    MasterFrameSpec,
+    PanelSpec,
+    PolygonPoint,
+    SfxTextSpec,
+    SignatureFxPreset,
+    SpeechBubbleSpec,
+)
+
+__all__ = [
+    "CharacterBundle",
+    "CharacterProfile",
+    "ComicError",
+    "ComicMotionTag",
+    "DiagonalSplitLayer",
+    "InsetPanelLayer",
+    "LayerDecomposer",
+    "LayerRegion",
+    "ManpuAnchorSpec",
+    "MasterFrameMotion",
+    "MasterFrameMotionLayer",
+    "MasterFrameSpec",
+    "OpenCvLayerDecomposer",
+    "PanelBreakingLayer",
+    "PanelFrameLayout",
+    "PanelSpec",
+    "PillowLayerDecomposer",
+    "PolygonPanelLayout",
+    "PolygonPoint",
+    "SfxTextSpec",
+    "SignatureFxPreset",
+    "SpeechBubbleSpec",
+]

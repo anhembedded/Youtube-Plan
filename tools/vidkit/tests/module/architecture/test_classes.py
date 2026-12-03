@@ -50,6 +50,18 @@ DATA_ALLOWLIST = {
     "project.Diagnostic": "immutable value (EPIC-016D, VK-42)", "project.CameraKeySpec": "immutable value (EPIC-016D, PRB-7)", "project.CameraSpec": "immutable value (EPIC-016D, PRB-7)", "project.TitleSpec": "immutable value (EPIC-016D, PRB-7)", "project.SubtitleOverrideSpec": "immutable value (EPIC-016D, PRB-7)", "project.BaseLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.PushLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.PanLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.SpotlightLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.BracketLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.LoupeLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.SplitLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.CardLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.MapDeclarationSpec": "immutable value (EPIC-016D, PRB-7)", "project.JourneyLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.TimelineLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.GridLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.FootageLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.TrackLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.SourceTagLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.DatelineLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.EndCardLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.ObjectCaptionLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.MiniMapLayerSpec": "immutable value (EPIC-016D, PRB-7)", "project.DocumentHighlightLayerSpec": "immutable value (EPIC-018C, FX-24)", "project.ArtilleryFlashLayerSpec": "immutable value (EPIC-018D, FX-25)", "project.SfxSpec": "immutable value (EPIC-016D, PRB-7)", "project.SceneMusicSpec": "immutable value (EPIC-016D, PRB-7)", "project.JoinSpec": "immutable value (EPIC-016D, PRB-7)", "project.LoudnessSpec": "immutable value (EPIC-016D, PRB-7)", "project.SoundLevelSpec": "immutable value (EPIC-016D, PRB-7)", "project.SceneSpec": "immutable value (EPIC-016D, PRB-7)", "project.SceneFileSpec": "immutable value (EPIC-016D, PRB-7)",
     "core.VidkitError": "exception", "assets.AssetError": "exception", "assets.FontNotFound": "exception",
     "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "media.ToolNotFound": "exception", "qa.LintFailed": "exception", "qa.CheckFailed": "exception", "qa.QaError": "exception", "scene.SceneError": "exception", "render.RenderError": "exception", "audio.AudioError": "exception", "scene.UnfingerprintableError": "exception (EPIC-039D, VK-145)",
+    "comic.PolygonPoint": "immutable value (EPIC-040C, VK-156; owner SRC-552)",
+    "comic.PanelSpec": "immutable value (EPIC-040C, VK-156; owner SRC-552)",
+    "comic.LayerRegion": "immutable value (EPIC-040C, VK-157; owner SRC-552)",
+    "comic.MasterFrameSpec": "immutable value (EPIC-040C, VK-157; owner SRC-552)",
+    "comic.SpeechBubbleSpec": "immutable value (EPIC-040C, VK-158; owner SRC-552)",
+    "comic.SfxTextSpec": "immutable value (EPIC-040C, VK-158; owner SRC-552)",
+    "comic.ManpuAnchorSpec": "immutable value (EPIC-040C, VK-159; owner SRC-552)",
+    "comic.CharacterProfile": "immutable value (EPIC-040C, VK-160; owner SRC-552)",
+    "comic.SignatureFxPreset": "immutable value (EPIC-040C, VK-160; owner SRC-552)",
+    "comic.CharacterBundle": "immutable value (EPIC-040C, VK-160; owner SRC-552)",
+    "comic.ComicMotionTag": "immutable value (EPIC-040C, VK-161; owner SRC-552)",
+    "comic.ComicError": "exception (EPIC-040C, VK-42; owner SRC-552)",
 }
 
 

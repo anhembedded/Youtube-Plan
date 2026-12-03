@@ -1,7 +1,7 @@
 # EPIC-040 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress (`2/7`) — `EPIC-040A..B` hoàn tất (`11/11` điểm rà soát đã sửa), `EPIC-040C` chờ Owner duyệt `DATA_ALLOWLIST`; Đợt 1 (`A..F`) phục vụ trực tiếp [Spike `S-2` (`EPIC-038E`)](../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md)
+- **Status:** 🟡 In progress (`3/7`) — `EPIC-040A..C` hoàn tất (`VK-156..157` mức `B`), `EPIC-040D` (`Ready`); Đợt 1 (`A..F`) phục vụ trực tiếp [Spike `S-2` (`EPIC-038E`)](../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md)
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** Bảng lịch trình Markdown bên dưới *(trình kiểm định Mermaid CLI `mmdc` không chạy được trên máy Windows hiện tại do chưa cài đặt `Node.js`/`npm`; hiển thị bằng bảng theo quy tắc kiểm định sơ đồ)*.
 
@@ -14,8 +14,8 @@
 | `D-207` Duyệt kiến trúc `PA-1` (`vidkit.comic` + `Character Bundles`) | `D-206` | `2026-12-03` | ✅ Done |
 | `EPIC-040A` Thiết kế `modules/comic.md`, `VK-156..161` & DoR `C..E` | `D-207` | `2026-12-03` | 🟢 Done |
 | `EPIC-040B` Rà soát độc lập thiết kế `vidkit.comic` (`D-070`) | `EPIC-040A` | `2026-12-03` | 🟢 Done |
-| `EPIC-040C` Cài đặt `panels/` & `layers/` tách lớp `MasterFrame` (`VK-156..157`) | `EPIC-040B`, `DATA_ALLOWLIST` | Sau `040B` | 🔵 Blocked |
-| `EPIC-040D` Cài đặt `speech/` & `fx/` (`Manpu` theo `U`) (`VK-158..159`) | `EPIC-040C` | Sau `040C` | 🔵 Blocked |
+| `EPIC-040C` Cài đặt `panels/` & `layers/` tách lớp `MasterFrame` (`VK-156..157`) | `EPIC-040B`, `DATA_ALLOWLIST` | `2026-12-03` | 🟢 Done |
+| `EPIC-040D` Cài đặt `speech/` & `fx/` (`Manpu` theo `U`) (`VK-158..159`) | `EPIC-040C` | `2026-12-03` | 🔵 Ready |
 | `EPIC-040E` Cài đặt `CharacterBundle`, `intent`/`qa` lint & gói `gemma/`, `cap/` (`VK-160..161`) | `EPIC-040D` | Sau `040D` | 🔵 Blocked |
 | `EPIC-040F` Rà soát độc lập mã Đợt 1 & bàn giao cho `EPIC-038E` | `EPIC-040C..E` | Sau `040E` | 🔵 Draft |
 | Cổng Owner nghiệm thu video `Spike S-2` (`15–20s`) & giờ `KPI-7` | `EPIC-040F` + `EPIC-038E` | Sau `038E` | ⏳ Milestone (Owner) |
@@ -29,8 +29,8 @@
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-040A](completed/EPIC-040A_design-comic-module-and-character-bundles.md) | Thiết kế chi tiết `vidkit.comic`, `VK-156..161`, giản đồ `Character Bundle` & DoR `C..E` | `main` | 🔴 | 🟢 Done | `2026-12-03` |
 | [EPIC-040B](completed/EPIC-040B_review-comic-module-design.md) | Rà soát độc lập thiết kế `modules/comic.md` (`D-070`) | `main` | 🟡 | 🟢 Done | `2026-12-03` |
-| [EPIC-040C](incomplete/EPIC-040C_implement-panels-and-ground-line-scaler.md) | Cài đặt `impl/panels/` & `impl/layers/` tách lớp `MasterFrame` (`VK-156`, `VK-157`) | `main` | 🔴 | 🔵 Planned (`Blocked`) | — |
-| [EPIC-040D](incomplete/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md) | Cài đặt `impl/speech/` & `impl/fx/` cơ bản + `Manpu` (`VK-158`, `VK-159`) | `main` | 🔴 | 🔵 Planned (`Blocked`) | — |
+| [EPIC-040C](completed/EPIC-040C_implement-panels-and-ground-line-scaler.md) | Cài đặt `impl/panels/` & `impl/layers/` tách lớp `MasterFrame` (`VK-156`, `VK-157`) | `main` | 🔴 | 🟢 Done | `2026-12-03` |
+| [EPIC-040D](incomplete/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md) | Cài đặt `impl/speech/` & `impl/fx/` cơ bản + `Manpu` (`VK-158`, `VK-159`) | `main` | 🔴 | 🔵 Planned (`Ready`) | — |
 | [EPIC-040E](incomplete/EPIC-040E_implement-signature-fx-lint-and-gemma-cap-bundles.md) | Nối `FileCharacterBundleSource`/`intent`/`qa`/`project` & tạo gói `gemma/`, `cap/` (`VK-160`, `VK-161`) | `main` | 🟡 | 🔵 Planned (`Blocked`) | — |
 | [EPIC-040F](incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) | Rà soát độc lập mã Đợt 1 (`C..E`), đo ms/khung & mở khóa `EPIC-038E` | `main` | 🟡 | 🔵 Planned (`Draft`) | — |
 | [EPIC-040G](incomplete/EPIC-040G_wave2-remaining-character-bundles-and-extended-cvls.md) | Đợt 2: tạo `4` gói nhân vật còn lại (`rio, leo, archer, libby`) & preset mở rộng | `main` | 🟡 | 🔵 Planned (`Draft` — chờ cổng `S-2`) | — |
