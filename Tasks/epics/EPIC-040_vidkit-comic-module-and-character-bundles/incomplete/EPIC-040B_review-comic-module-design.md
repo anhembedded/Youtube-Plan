@@ -1,0 +1,74 @@
+# EPIC-040B — Rà soát độc lập thiết kế mô-đun `vidkit.comic` và hợp đồng `EPIC-040C..E` (`D-070`)
+
+**Status:** 🔵 Backlog
+**Task type:** Review
+**Reasoning demand:** Medium — Kiểm toán độc lập thiết kế mô-đun `comic.md` đối chiếu `SAD`, `SPEC`, quy tắc mã `vidkit` và đặc tả `Spike S-2` trước khi viết mã
+**Readiness:** Draft — chờ hoàn tất [EPIC-040A](EPIC-040A_design-comic-module-and-character-bundles.md)
+**Source:** Quy định rà soát độc lập thiết kế mô-đun mới ([D-070](../../../../Docs/README.md#4-decision-log), [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
+**Risk:** 🟡 — Bỏ sót lỗi chiều phụ thuộc hoặc thiếu trường trong `Character Bundle` sẽ gây sửa lại nhiều tệp ở `C..E`
+**Size:** S — Rà soát trong ngữ cảnh độc lập, ghi nhật ký §10 của `modules/comic.md`, sửa hết lỗi chặn và nâng `EPIC-040C` lên `Ready`
+**Epic:** [EPIC-040](../README.md)
+**Gate:** De-risk
+**Depends on:** [EPIC-040A](EPIC-040A_design-comic-module-and-character-bundles.md)
+
+---
+
+## 1. Context and problem
+
+### 1.1 Context
+Theo `D-070`, mọi thiết kế mô-đun mới trong `tools/vidkit/` phải được rà soát bởi một ngữ cảnh độc lập ngay sau khi viết xong trước khi bắt đầu cài đặt mã nguồn.
+
+### 1.2 Core problems (PRB-1)
+Xem [EPIC-040A §1.2](EPIC-040A_design-comic-module-and-character-bundles.md#12-core-problems-prb-1prb-4) (`PRB-1..PRB-4`).
+
+### 1.3 Required inputs
+| Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
+| :--- | :--- | :--- | :--- |
+| `tools/vidkit/docs/modules/comic.md` | Toàn bộ tệp thiết kế do `EPIC-040A` tạo | Authoritative | Sau `EPIC-040A` |
+| [SAD.md](../../../../tools/vidkit/docs/SAD.md) & [SPEC.md](../../../../tools/vidkit/docs/SPEC.md) | §4 `SAD` và các dòng `VK-156..161` trong `SPEC` | Authoritative | Sau `EPIC-040A` |
+| [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md) | §3 (ranh giới `PA-1`) | Authoritative | Accepted |
+
+### 1.4 Scope
+- **In-scope:** Chạy lượt đọc độc lập kiểm tra hợp đồng tiền/hậu điều kiện, đơn vị `0..1`, chiều phụ thuộc, không trạng thái toàn cục, độ phủ test `4` tầng cho `VK-156..161`, và DoR của `EPIC-040C..E`; ghi biên bản vào mục Review của `modules/comic.md`; sửa mọi lỗi `blocking` / `needs fixing` và mở `Readiness: Ready` cho `EPIC-040C`.
+- **Out-of-scope:** Viết mã cài đặt mô-đun (`EPIC-040C..E`).
+- **Invariants to preserve:** Người viết `EPIC-040A` không tự chứng nhận bản thiết kế của mình; phải dùng ngữ cảnh rà soát độc lập và nêu rõ giới hạn trong biên bản.
+
+## 2. Evaluation criteria (CR-1)
+| ID | Criterion | Target & Measurement | Addresses |
+| :--- | :--- | :--- | :--- |
+| CR-1 | Không còn lỗi thiết kế chặn | `0` lỗi `blocking` và `0` lỗi `needs fixing` còn mở sau tối đa `2` vòng rà | `PRB-1..PRB-4` |
+
+## 3. Acceptance criteria
+- [ ] 1. Biên bản rà soát độc lập được ghi đầy đủ vào mục Review của `tools/vidkit/docs/modules/comic.md` (phân loại `blocking`, `needs fixing`, `minor`) và mọi điểm `blocking` / `needs fixing` đã được sửa sạch (`O2`, `AC3`, `R-42`, `R-44`, `D-070`, `D-207`).
+- [ ] 2. `EPIC-040C` đạt trọn `7` cổng DoR và được chuyển sang `Readiness: Ready` (`C3`, `A43`); `python tools/vidkit/run_tests.py --only unit,module` chạy xanh.
+
+## 4. Approach
+
+### 4.1 Selected solution
+- **Locked option / approach:** Khởi tạo một ngữ cảnh kiểm tra độc lập chỉ nhận `SPEC.md`, `SAD.md`, quy tắc mã `vidkit`, `D-207` và `modules/comic.md` + `EPIC-040C..E` để kiểm toán độc lập.
+- **Rationale:** Đảm bảo phát hiện sớm lỗ hổng hợp đồng trước khi viết mã Python.
+- **Decision / authority reference:** `D-070`, [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md)
+
+### 4.2 Execution plan
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | Ngữ cảnh rà soát độc lập | Kiểm `modules/comic.md`, `SPEC.md`, `SAD.md` và `EPIC-040C..E` | Danh sách phát hiện phân loại rõ |
+| 2 | `modules/comic.md` & `EPIC-040C..E` | Sửa các lỗi phát hiện, ghi nhật ký rà và nâng `EPIC-040C` lên `Ready` | `0` lỗi chặn, sẵn sàng cài đặt |
+
+### 4.3 Conditional handling and stop conditions
+- **Conditional handling:** Tối đa `2` vòng rà; nếu còn điểm phụ chưa xác nhận thì ghi rõ vào biên bản.
+- **Stop conditions:** Phát hiện mâu thuẫn đòi hỏi thay đổi quyết định `D-207` của owner → dừng, đánh dấu `Blocked` và báo cáo.
+
+## 5. Output
+| File or place | Change |
+| :--- | :--- |
+| `tools/vidkit/docs/modules/comic.md` | Bổ sung biên bản rà soát độc lập và các bản sửa thiết kế |
+| `Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/incomplete/EPIC-040C_implement-panels-and-ground-line-scaler.md` | Nâng `Readiness: Ready` |
+
+## 6. Verification
+| AC | Check method | Expected result | Evidence | Actual result |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Kiểm mục Review trong `tools/vidkit/docs/modules/comic.md` | Có biên bản độc lập, `0` mục `blocking` chưa đóng | Not done | Not done |
+| 2 | `python tools/vidkit/run_tests.py --only unit,module` | Toàn bộ test `unit` và `module` xanh; `EPIC-040C` ở `Readiness: Ready` | Not done | Not done |
+
+- **Independent review:** Chính nhiệm vụ này là bước rà soát độc lập thiết kế.
