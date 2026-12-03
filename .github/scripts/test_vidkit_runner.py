@@ -14,16 +14,38 @@ import run_tests
 class TestVidkitSelection(unittest.TestCase):
     def test_module_and_test_paths_select_only_their_modules(self):
         paths = ["tools/vidkit/vidkit/fx/impl/a.py", "tools/vidkit/tests/module/qa/test_rules.py"]
-        self.assertEqual(run_tests.select_modules(paths, {"fx", "qa", "core"}), {"fx", "qa"})
+        self.assertEqual(run_tests.select_tests(paths, {"fx", "qa", "core"}), ({"fx", "qa"}, {run_tests.ARCHITECTURE}))
 
     def test_shared_paths_select_full_suite(self):
         for path in ("run_tests.py", "vidkit/__init__.py", "tests/integration/test_fx.py",
                      "tests/fakes/fake.py", "docs/schema/scenes.schema.json"):
             with self.subTest(path=path):
-                self.assertIsNone(run_tests.select_modules(["tools/vidkit/" + path], {"fx"}))
+                self.assertIsNone(run_tests.select_tests(["tools/vidkit/" + path], {"fx"}))
 
     def test_docs_only_change_skips_vidkit_tests(self):
-        self.assertEqual(run_tests.select_modules(["tools/vidkit/docs/README.md", "AGENTS.md"], {"fx"}), set())
+        self.assertEqual(run_tests.select_tests(["tools/vidkit/docs/README.md", "AGENTS.md"], {"fx"}), (set(), set()))
+
+    def test_tests_only_change_checks_requirement_traceability(self):
+        path = "tools/vidkit/tests/module/qa/test_rules.py"
+        modules, checks = run_tests.select_tests([path], {"qa"})
+        self.assertEqual([label for label, _ in run_tests.test_groups("module", modules, checks)],
+                         ["module/qa", "module/architecture/test_traceability"])
+
+    def test_checkable_markdown_schedules_its_contract_tests(self):
+        paths = ["tools/vidkit/docs/" + name for name in ("SPEC.md", "fx/KEYS.md", "fx/README.md")]
+        modules, checks = run_tests.select_tests(paths, {"fx", "project"})
+        self.assertEqual(modules, set())
+        self.assertEqual(run_tests.test_groups("unit", modules, checks), [])
+        self.assertEqual([label for label, _ in run_tests.test_groups("module", modules, checks)], [
+            "module/architecture/test_traceability", "module/fx/test_effect_index",
+            "module/project/test_fx_names_table", "module/project/test_scene_schema",
+        ])
+
+    def test_source_change_schedules_architecture_once(self):
+        paths = ["tools/vidkit/vidkit/qa/__init__.py", "tools/vidkit/docs/SPEC.md"]
+        modules, checks = run_tests.select_tests(paths, {"qa"})
+        self.assertEqual([label for label, _ in run_tests.test_groups("module", modules, checks)],
+                         ["module/architecture", "module/qa"])
 
     def test_committed_range_and_local_changes(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -64,9 +86,9 @@ class TestVidkitSelection(unittest.TestCase):
             extra.write_text("# untracked")
             with patch.object(run_tests, "ROOT", repo / "tools" / "vidkit"):
                 modules = {"fx", "qa", "core", "media", "render"}
-                self.assertEqual(run_tests.select_modules(run_tests.changed_paths(base, "HEAD"), modules), {"fx", "qa"})
-                self.assertEqual(run_tests.select_modules(run_tests.changed_paths(upstream, None), modules),
-                                 {"fx", "qa", "core", "render"})
+                self.assertEqual(run_tests.select_tests(run_tests.changed_paths(base, "HEAD"), modules), ({"fx", "qa"}, {run_tests.ARCHITECTURE}))
+                self.assertEqual(run_tests.select_tests(run_tests.changed_paths(upstream, None), modules),
+                                 ({"fx", "qa", "core", "render"}, {run_tests.ARCHITECTURE}))
 
     def test_module_groups_omit_unrelated_and_cross_module_suites(self):
         self.assertTrue(run_tests.test_groups("module", {"qa"}))

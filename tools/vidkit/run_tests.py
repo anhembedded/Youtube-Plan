@@ -12,6 +12,16 @@ ROOT = Path(__file__).resolve().parent
 LEVELS = ("unit", "module", "integration", "regression")
 MODULE_LEVELS = LEVELS[:2]
 PREFIX = "tools/vidkit/"
+ARCHITECTURE = "tests.module.architecture"
+TRACEABILITY = f"{ARCHITECTURE}.test_traceability"
+DOC_CHECKS = {
+    "docs/SPEC.md": {TRACEABILITY},
+    "docs/fx/KEYS.md": {"tests.module.project.test_scene_schema"},
+    "docs/fx/README.md": {
+        "tests.module.fx.test_effect_index",
+        "tests.module.project.test_fx_names_table",
+    },
+}
 
 
 def available_modules():
@@ -33,25 +43,33 @@ def changed_paths(base, head):
             + git_paths("ls-files", "--others", "--exclude-standard", "-z"))
 
 
-def select_modules(paths, modules):
-    """Return None for shared code, or the set of directly modified modules."""
+def select_tests(paths, modules):
+    """Return changed modules and extra checks, or None for the full suite."""
     selected = set()
+    checks = set()
     for path in paths:
         if not path.startswith(PREFIX):
             continue
-        parts = path.removeprefix(PREFIX).split("/")
-        if parts[0] in {"docs", "README.md"} and path.endswith(".md"):
+        relative = path.removeprefix(PREFIX)
+        parts = relative.split("/")
+        if relative in DOC_CHECKS:
+            checks.update(DOC_CHECKS[relative])
+        elif parts[0] in {"docs", "README.md"} and relative.endswith(".md"):
             continue
-        if len(parts) >= 3 and parts[0] == "vidkit" and parts[1] in modules:
+        elif len(parts) >= 3 and parts[0] == "vidkit" and parts[1] in modules:
             selected.add(parts[1])
+            checks.add(ARCHITECTURE)
         elif len(parts) >= 4 and parts[0] == "tests" and parts[1] in MODULE_LEVELS and parts[2] in modules:
             selected.add(parts[2])
+            checks.add(TRACEABILITY)
         else:
             return None
-    return selected
+    if ARCHITECTURE in checks:
+        checks.discard(TRACEABILITY)
+    return selected, checks
 
 
-def test_groups(level, selected):
+def test_groups(level, selected, checks=()):
     directory = ROOT / "tests" / level
     if selected is None and level not in MODULE_LEVELS:
         return [(level, ["discover", "-s", f"tests/{level}", "-t", "."])]
@@ -61,9 +79,16 @@ def test_groups(level, selected):
         selected = {p.name for p in directory.iterdir() if p.is_dir() and (p / "__init__.py").is_file()}
         groups.extend((f"{level}/{p.stem}", [f"tests.{level}.{p.stem}"])
                       for p in sorted(directory.glob("test_*.py")))
+    if level == "module" and ARCHITECTURE in checks:
+        selected = selected | {"architecture"}
     groups.extend((f"{level}/{module}", ["discover", "-s", f"tests/{level}/{module}", "-t", "."])
                   for module in sorted(selected)
                   if (directory / module / "__init__.py").is_file())
+    if level == "module":
+        # Module discovery already runs its own named checks.
+        groups.extend((name.removeprefix("tests.").replace(".", "/"), [name])
+                      for name in sorted(checks)
+                      if name.split(".")[2] not in selected)
     return groups
 
 
@@ -77,7 +102,7 @@ def run_group(group):
     return label, count, passed, result.stdout + result.stderr
 
 
-def run_suite(selected, jobs):
+def run_suite(selected, jobs, checks=()):
     skip_levels = {
         "integration": "VIDKIT_SKIP_MEDIA" if os.environ.get("VIDKIT_SKIP_MEDIA") == "1" else None,
         "regression": "VIDKIT_SKIP_REGRESSION" if os.environ.get("VIDKIT_SKIP_REGRESSION") == "1" else None,
@@ -89,7 +114,7 @@ def run_suite(selected, jobs):
         if skip:
             print(f"{level}: NOT RUN ({skip}=1)", flush=True)
             continue
-        groups = test_groups(level, selected)
+        groups = test_groups(level, selected, checks)
         if not groups:
             continue
         print(f"{level}: {len(groups)} groups, up to {min(jobs, len(groups))} workers", flush=True)
@@ -117,17 +142,20 @@ def main():
         parser.error("use a positive --jobs and pass --base/--head only with --changed")
     modules = available_modules()
     selected = set(args.module) if args.module else None
+    checks = set()
     if args.changed:
         try:
-            selected = select_modules(changed_paths(args.base or "@{u}", args.head), modules)
+            selection = select_tests(changed_paths(args.base or "@{u}", args.head), modules)
         except subprocess.CalledProcessError:
             print("Git comparison unavailable. Running the full suite.", flush=True)
         else:
-            if selected is None:
+            if selection is None:
                 print("Shared Vidkit change. Running the full suite.", flush=True)
-            elif not selected:
-                print("No Vidkit modules changed.", flush=True)
-                return 0
+            else:
+                selected, checks = selection
+                if not selected and not checks:
+                    print("No Vidkit tests selected from Git changes.", flush=True)
+                    return 0
     if selected is not None:
         unknown = selected - modules
         if unknown:
@@ -137,8 +165,9 @@ def main():
         )}
         if missing:
             parser.error("no unit or module test packages for: " + ", ".join(sorted(missing)))
-        print("Vidkit modules: " + ", ".join(sorted(selected)), flush=True)
-    return run_suite(selected, args.jobs)
+        if selected:
+            print("Vidkit modules: " + ", ".join(sorted(selected)), flush=True)
+    return run_suite(selected, args.jobs, checks)
 
 
 if __name__ == "__main__":
