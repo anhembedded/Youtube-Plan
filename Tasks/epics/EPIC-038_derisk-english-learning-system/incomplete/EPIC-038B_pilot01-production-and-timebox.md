@@ -76,9 +76,9 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã chốt `QG-4 PASS` cho `long/04_STORY_ARCHITECTURE.md v1.1` (theo lệnh `"duyet"` của Owner), viết lại `long/en/05_SCRIPT.md (v2.0)`, `long/en/05b_VOICE_PRODUCTION.md`, `long/06_VISUAL_STORYBOARD.md (v2.0)`, `long/06b_AUDIO_DESIGN.md (v2.0)`, sửa đồng bộ `short/en/05b` & `short/06`, và chạy xong phản biện độc lập 5 vai (`QG-7`, *Idea Stage*) cho cả `long/` và `short/`. Mọi lỗi nội dung/storyboard (`ERR-L02`, `ERR-L03`, `ERR-S02`, `ERR-S03`) đã `🟢 Đã sửa`.
+- **Last verified result (`2026-12-03`):** Đã cập nhật `long/06_VISUAL_STORYBOARD.md` lên **`v2.1`** (*Comic-first / NEUTRAL vs COMIC_PAGE*, `11` ảnh nguồn `MF-01..MF-10` tách `MF-03A/B`, khóa continuity `§2`, bộ Prompt Pack tiếng Anh `§4`, và quy trình **Visual Spike trước** `MF-01`, `MF-03A`, `MF-04`), đồng bộ `short/06` (`MF-03A/B`) và `TRACKING.md`.
 - **Unchecked criteria:**
-  - `QG-7` hiện ở `🟡 REVISE` chỉ còn **1 blocker duy nhất (`ERR-L01` / `ERR-S01`):** khóa nguồn & tải tệp Foley SFX `CC0` + `BGM-01` (`VA-04`).
-  - Sau khi có `MF-01..MF-10` + audio ElevenLabs + `VA-04`, qua `HG-2`, dựng `.mkv` bằng `vidkit.comic`, chạy `QG-8` và ghi `Publish-Pack.md`, `Results.md` (`KPI-7`).
-- **Blocker:** Chờ: (1) Owner gen `10` Master Frames (`MF-01..MF-10` trong `long/06_VISUAL_STORYBOARD.md`), (2) Owner gen `3` block thoại ElevenLabs (`long/en/05b` + `short/en/05b`), và (3) khóa tải tệp Foley SFX `CC0` + `BGM-01` (`VA-04`).
-- **Next action:** Sau khi nhận asset ảnh/thoại từ Owner và khóa tệp `VA-04`, chốt `QG-7 PASS` → trình Owner duyệt `HG-2` → dựng `.mkv` bằng `vidkit.comic`.
+  - `Visual Spike` (`MF-01`, `MF-03A`, `MF-04`) chờ Owner gen thử để kiểm continuity/crop trước khi gen phần còn lại (`MF-02`, `MF-03B`, `MF-05..MF-10`).
+  - `VA-04` (`SFX-01..07` + `BGM-01` `CC0`) và `3` block thoại ElevenLabs (`long/en/05b`, `short/en/05b`) chờ hoàn tất trước `QG-7 PASS` & `HG-2`.
+- **Blocker:** Chờ Owner chạy **Visual Spike** (`MF-01`, `MF-03A`, `MF-04` trong `long/06 v2.1 §4`), gen thoại ElevenLabs (`05b`) và chốt file `VA-04` (`CC0`).
+- **Next action:** Sau khi Owner gửi kết quả Visual Spike (`MF-01`, `MF-03A`, `MF-04`), kiểm crop/continuity rồi mở gen nốt `MF-02..MF-10`, khóa `VA-04`, chốt `QG-7 PASS` → `HG-2` → dựng `.mkv`.
