@@ -16,6 +16,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
+Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-đề-đã-thấy-soát-mã-2026-12-03).
 PRB-2 của A: hiệu ứng gọi bằng số, pixel trộn tỉ lệ, mặc định lặp.
 
 ### 1.2 Core problems (PRB-1, PRB-2...)

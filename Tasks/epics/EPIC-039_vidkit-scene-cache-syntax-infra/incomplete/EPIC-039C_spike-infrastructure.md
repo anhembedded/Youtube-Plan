@@ -16,6 +16,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
+Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-đề-đã-thấy-soát-mã-2026-12-03).
 Đề xuất lớp nền (chat 2026-12-03): Pillow là phụ thuộc duy nhất của đường dựng; nhóm kèm `adjust` 53 ms, kèm `glow` 73 ms, kèm `adjust` có `blur` 119 ms, LUT khoảng 35 ms ở 1080p (D-200, D-199). Giữ ffmpeg, Remotion, `multiprocessing`; OpenCV Lucas-Kanade giữ (1,18 px, 3,7 ms/khung).
 
 ### 1.2 Core problems (PRB-1, PRB-2...)

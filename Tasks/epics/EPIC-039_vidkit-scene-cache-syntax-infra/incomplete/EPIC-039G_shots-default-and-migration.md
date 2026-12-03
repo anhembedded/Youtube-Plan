@@ -16,6 +16,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
+Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-đề-đã-thấy-soát-mã-2026-12-03).
 Soát 2026-12-03: 1734 chỗ `"fx": "FX-nn"`, 0 tệp video dùng `shots`; quy tắc vidkit §10.1 nói viết ý định trước.
 
 ### 1.2 Core problems (PRB-1, PRB-2...)

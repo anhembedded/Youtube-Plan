@@ -16,6 +16,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
+Bảng vấn đề và bảng lớp nền: [README §1a](../README.md#1a-vấn-đề-đã-thấy-soát-mã-2026-12-03).
 Owner chọn C (2026-12-03): làm cả dựng lại theo cảnh lẫn sửa cú pháp cảnh, và mở việc nâng lớp nền; cho phép thiết kế lại khi thêm tính năng. Soát mã 2026-12-03: `video-build` vẽ lại cả video mỗi lần; `build-manifest.json` chỉ băm đầu vào của cả dự án; Remotion có bộ đệm theo nội dung (`ContentAddressedMotionCache`); 1734 chỗ ghi `"fx": "FX-nn"` trong `Docs/Niches`, 0 tệp video dùng `shots`; SC-4 của VP-025_vi trộn pixel (`x: 960`) và tỉ lệ (`y: 0.76`); mốc thời gian là giây cứng.
 
 ### 1.2 Core problems (PRB-1, PRB-2...)

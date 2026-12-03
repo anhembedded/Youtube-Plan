@@ -18,6 +18,31 @@
 5. **Được thiết kế lại** khi thêm tính năng (owner), với hai điều kiện: dựng từng phần ra cùng khung như dựng toàn bộ; chuyển video cũ không đổi hình (so khung).
 6. **Thứ tự:** D trước (không đổi tệp cảnh nào), rồi E, F, G; H sau C và câu trả lời của owner.
 
+## 1a. Vấn đề đã thấy (soát mã 2026-12-03)
+
+**Cú pháp tệp cảnh** (ví dụ lấy từ `scenes/SC-4.json` của VP-025_vi; số đếm trên mọi tệp cảnh dưới `Docs/Niches/`). Task E, F, G sửa các vấn đề này; task A thiết kế cách sửa.
+
+| # | Vấn đề | Ví dụ | Hệ quả khi AI viết cảnh | Task |
+| :-: | :--- | :--- | :--- | :-: |
+| 1 | Hiệu ứng gọi bằng số | `"fx": "FX-07"`, `"FX-19"` | Phải tra bảng mới biết là chú thích hay dòng nguồn; dễ chọn nhầm | E |
+| 2 | Hai hệ đơn vị trong một tệp | `"x": 960, "w": 1920` (pixel) bên cạnh `"y": 0.76` (tỉ lệ) | Đổi sang khổ dọc 9:16 là hỏng; dễ trộn lẫn hai hệ | E |
+| 3 | Thời gian ghi cứng bằng giây | `"span": [6.8, "end"]`, `[-0.3, 14.3]` | Đổi giọng đọc là mọi mốc lệch; không gắn được với câu thoại hay beat | F |
+| 4 | Lặp lại mặc định ở từng lớp | `"size": 24, "edge": 0.0, "panel": false` | Tệp dài; sửa phong cách kênh phải sửa hàng trăm chỗ | E |
+| 5 | Có tầng ý định `shots` nhưng không video thật nào dùng | 1734 chỗ ghi `"fx": "FX-nn"`, 0 tệp video dùng `shots` | Trái quy tắc AI-first của vidkit (viết ý định trước, tọa độ sau cùng) | G |
+
+**Lớp nền vidkit đang dùng và hướng thay** (đọc từ mã; phần "được gì" là nhận định chưa đo, task C đo). Gói mới vào đường dựng chính chỉ sau khi owner chọn (task H).
+
+| Lớp | Đang dùng | Có thể thay bằng | Được gì | Hướng |
+| :--- | :--- | :--- | :--- | :--- |
+| Vẽ khung: chữ, hình, ghép lớp, blur, glow, màu | Pillow + raqm (CPU, một luồng) | Skia (skia-python), viết thành một cài đặt mới của cổng `Canvas` | Chữ, nét vector, gradient mịn hơn; blur, glow nhanh hơn; có chế độ hòa trộn | Thử trước (C) |
+| Bộ lọc nặng (blur, LUT, glow) | Pillow (nhóm kèm adjust 53 ms, glow 73 ms, adjust blur 119 ms, LUT khoảng 35 ms) | numpy hoặc OpenCV (đã có trong extra `motion`) | Nhanh hơn ở đúng chỗ chậm | Thử (C) |
+| Đồ họa động phức tạp | Remotion, nối qua chuỗi PNG RGBA (PRO-009) | Motion Canvas, Lottie | Ít | Giữ |
+| Mã hóa, đọc video, trộn tiếng, phụ đề | ffmpeg qua subprocess | PyAV | Bỏ được bước pipe, nhanh hơn chút | Giữ |
+| Bám chuyển động | OpenCV Lucas-Kanade (1,18 px, 3,7 ms/khung) | CoTracker, SAM 2 | Bám tốt hơn khi bị che | Giữ; nặng, cần GPU |
+| Tách nền ảnh hiện vật | rembg + pymatting | Mô hình khác trong rembg (ví dụ BiRefNet) | Viền tóc, mép vật đẹp hơn | Thử (C) |
+| Đọc độ to âm thanh (`react`) | Thư viện chuẩn `wave` (chỉ WAV 16 bit) | numpy hoặc soundfile | Đọc được mp3, nhanh hơn | Thử (C) |
+| Dựng song song | `multiprocessing` | — | — | Giữ |
+
 ## 2. Goals — measurable
 | Metric | Today (soát mã 2026-12-03) | When the epic is done |
 | :--- | :-: | :-: |
