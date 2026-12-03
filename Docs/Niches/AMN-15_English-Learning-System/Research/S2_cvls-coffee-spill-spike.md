@@ -73,14 +73,19 @@ Trước khi đầu tư làm cả một tập Pilot dài (`4–10` phút) hay x�
 
 ---
 
-## 4. Danh mục Tài sản Tối thiểu Cần Chuẩn bị ở `EPIC-038D` (`Master Scene First`)
+## 4. Danh mục Tài sản Tối thiểu Cần Chuẩn bị ở `EPIC-038D` (**Master-Frame-First & Layer Decomposition**)
 
-Không tạo dư thừa ngoài nhu cầu của `15` giây này:
-1. **`bg_cafe_table_1080p.png`:** Nền sạch quán cà phê *The Corner Café* (không dính nhân vật hay chiếc cốc trên bàn), mở rộng thêm `10%` biên để camera lắc/zoom không hở mép.
-2. **`chr_gemma_reach.png` & `chr_gemma_panic_closeup.png` (`RGBA`):** `2` tư thế/cận mặt của `Gemma` khớp tỷ lệ `164 cm / 7.25 heads` và màu tóc/trang phục của `BP-01`, có viền mực sạch không lem alpha.
-3. **`chr_cap_typing.png` & `chr_cap_deadpan_spare.png` (`RGBA`):** `2` trạng thái của `Cap` khớp `182 cm / 7.75 heads` và kính/áo khoác của `BP-02` (`1` dáng đang làm việc, `1` dáng tỉnh bơ đặt chiếc laptop thứ hai).
-4. **`prop_iced_coffee_upright.png`, `prop_iced_coffee_tilt.png`, `fx_coffee_splash.png`, `fx_manpu_sweat.png` (`RGBA`):** `4` tệp đạo cụ/hiệu ứng vẽ rời (`prop_iced_coffee_*` có nắp vòm nhựa trong suốt `alpha ~23%`).
-5. **Tệp âm thanh:** `2` file thoại xuất từ ElevenLabs (`Lượt 1` + `Lượt 2`), `2` SFX có sẵn/tự tạo sạch bản quyền (`tiếng chạm cốc/nước đổ`, `tiếng đặt laptop`) và `1` vòng lặp nhạc nền lo-fi ngắn không bản quyền.
+Theo định hướng mới của Owner (`2026-12-03`): **không ghép các sprite nhân vật + đạo cụ rời rạc lên nền trống** (dễ lệch phối cảnh, ánh sáng và độ dày nét), mà dùng **`Master Frame` đồng nhất cả cảnh `16:9`**, sau đó tách lớp (`layers/`) để tạo chuyển động nhẹ `2.5D` (`parallax`, `inset reveal`, `bubble pop-in`, `impact shake`):
+
+1. **`master_frames/` (`4` khung chủ `1920×1080` RGB):**
+   - `beat1_setup.png` (từ `e7fac6d5`: *The Corner Café*, `Gemma` với hộp khăn giấy bên trái, ly cà phê trên bàn, `Cap` gõ laptop).
+   - `beat2_impact.png` (từ `5670de1e`: bố cục chia chéo `Diagonal Split`, khuỷu tay `Gemma` quệt cốc + ô cận `SPLASH!` lên bàn phím).
+   - `beat3_panic.png` (từ `dd51f365`: cận mặt `Gemma` hoảng hốt, giọt mồ hôi + bong bóng gai `"I didn't mean to!"`).
+   - `beat4_payoff.png` (từ `91003310`: cốc đổ + vũng cà phê nhỏ giọt, `Cap` tỉnh bơ đặt laptop dự phòng trong khi gạt laptop ướt sang phải).
+   - Bảng đối chiếu nhanh: [master_frames_4beats_board.png](Spike-02_CVLS-Coffee-Spill/master_frames_4beats_board.png).
+2. **`layers/` (tách lớp phục vụ animation nhẹ ở `EPIC-038E`):**
+   - Tách ô `beat2_panel_a_setup.png` & `beat2_panel_b_splash_inset.png`, bong bóng `beat3_speech_bubble.png` + nền `beat3_base_clean.png`, kèm đạo cụ tách rời bổ trợ nếu cần (`assets/*.png` đã lưu làm backup/reference).
+3. **Tệp âm thanh (`assets/vo_*.mp3` + SFX/BGM):** `vo_gemma_sorry.mp3` (`4.36s`), `vo_cap_spare.mp3` (`1.99s`), `2` SFX sạch bản quyền (`TAP!`, `SPLASH!`, đặt laptop) và `1` vòng lặp nhạc nền lo-fi + café ambience nhẹ.
 
 ---
 
