@@ -146,13 +146,17 @@ def _registry_with_subjects(data: dict) -> dict:
     return reg_raw
 
 
-def _expand_one(expander, scene, pack, registry, file: str, origins: tuple, idx: int, name: str):
+def _expand_one(expander, scene, pack, registry, file: str, origins: tuple, idx: int, name: str, written: bool = False):
+    """Expand one scene; an error inside `shots` points at the exact key when the scene is written as it is (not from a template or a `$lang` choice), else at the scene."""
     try:
         return expander.expand(parse_intent_scene({**scene, "name": name}), pack, registry, file=file)
     except VidkitError as exc:
         if idx >= len(origins):
             raise
-        source, pointer, _ = origins[idx]
+        source, pointer, exact = origins[idx]
+        inside = f"/scenes/{name}/shots/"
+        if written and exact and (exc.pointer or "").startswith(inside):
+            pointer = pointer + (exc.pointer or "")[len(f"/scenes/{name}"):]
         raise VidkitError(exc.message, file=source, scene=exc.scene or name, second=exc.second, fix=exc.fix, pointer=pointer) from exc
 
 
@@ -238,7 +242,7 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic], origins
         if any(d.severity == "error" and d.scene == name for d in diags):
             out.append({k: v for k, v in sc.items() if k != "shots"})
             continue
-        res = _expand_one(expander, sc, pack, registry, file, origins, idx, name)
+        res = _expand_one(expander, sc, pack, registry, file, origins, idx, name, sc is raw_scenes[idx])
         expanded = expansion_to_dict(res)
         expanded.pop("shots", None)
         out.append(expanded)
