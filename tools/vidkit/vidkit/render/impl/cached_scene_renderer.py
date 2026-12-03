@@ -73,14 +73,19 @@ class CachedSceneRenderer(FrameSceneRenderer):
             if p["key"] is None:
                 ctx.reporter.info(f"scene cache: {p['scene']} is not cached: {p['reason']}")
         live = self._source.raw_ranges(scene, ctx, draw)
-        for k, slot in enumerate(scene.slots):
-            key = keys[k][0]
-            if hit[k] and not self._verify:
-                yield from self._read_or_drop(key, names[k], scene, slot.frames)
-            elif hit[k]:
-                yield from self._compare(key, names[k], scene, slot.frames, live)
-            else:
-                yield from self._store_live(key, scene, slot.frames, live)
+        try:
+            for k, slot in enumerate(scene.slots):
+                key = keys[k][0]
+                if hit[k] and not self._verify:
+                    yield from self._read_or_drop(key, names[k], scene, slot.frames)
+                elif hit[k]:
+                    yield from self._compare(key, names[k], scene, slot.frames, live)
+                else:
+                    yield from self._store_live(key, scene, slot.frames, live)
+        finally:                                  # an encoder that stops early or a failed scene must not leave the store over its limit
+            self._prune(ctx)
+
+    def _prune(self, ctx: Ctx) -> None:
         if self._max >= 0:
             freed = self._store.prune(self._max)
             if freed:

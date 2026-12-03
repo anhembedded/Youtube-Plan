@@ -12,6 +12,7 @@ from vidkit.core import VidkitError
 from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, FfmpegMeter, FfmpegSoundMixer, FfprobeProbe
 from vidkit.render import MonotonicStopwatch
 
+from .scene_cache_wiring import positive_gb
 from ..contracts.commands import BuildCommand, MakeCommand, SubtitlesCommand
 from ..contracts.delivery import DeliveryPolicy
 from ..contracts.niche_packs import NichePackLoader
@@ -62,7 +63,7 @@ def add_make_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux it, with the subtitle track, onto the existing MKV without re-rendering video frames")
     parser.add_argument("--estimate-only", action="store_true", help="check the inputs, print how long the build would take and stop: no subtitles are made and no file is written")
     parser.add_argument("--scene-cache", choices=("off", "on"), default="off", help="draw only the scenes that changed and read the others from build/cache/scenes (D-205)")
-    parser.add_argument("--scene-cache-gb", type=float, default=8.0, help="the most the scene cache may hold, in GiB")
+    parser.add_argument("--scene-cache-gb", type=positive_gb, default=8.0, help="the most the scene cache may hold, in GiB")
     parser.add_argument("--verify-scene-cache", action="store_true", help="draw every scene and compare each stored segment frame by frame")
     parser.add_argument("--clear-scene-cache", action="store_true", help="delete the scene cache before the build")
     add_json_argument(parser)

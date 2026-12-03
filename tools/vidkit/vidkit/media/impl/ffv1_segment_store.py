@@ -88,7 +88,7 @@ class Ffv1SegmentStore(SegmentStore):
 
     def writer(self, key: str, composition: Composition) -> SegmentWriter:
         self.folder.mkdir(parents=True, exist_ok=True)
-        part = self.folder / f"{key}.mkv.part"
+        part = self.folder / f"{key}.{os.getpid()}.mkv.part"
         command = [self._exe(), "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{composition.width}x{composition.height}", "-r", str(composition.fps),
                    "-i", "-", "-c:v", "ffv1", "-level", "3", "-g", "1", "-pix_fmt", "bgr0", "-f", "matroska", str(part)]
         return _Ffv1Writer(command, part, self._path(key))

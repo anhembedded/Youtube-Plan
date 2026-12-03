@@ -123,3 +123,24 @@ class TestRegressionUnreadableSegment(unittest.TestCase):
             healthy.segments = bad.segments
             self.assertEqual(run(cached(healthy), video()), plain, verify)     # the next build draws what is missing
 
+
+class _StoppingEncoder(RecordingEncoder):
+    def encode(self, frames, composition, audio, out):
+        for i, _ in enumerate(frames):
+            if i == 2:
+                break                      # an encoder that stops early
+        self.calls.append(out)
+
+
+class TestRegressionPruneAfterEarlyStop(unittest.TestCase):
+    def test_regression_the_store_is_pruned_even_when_the_encoder_stops_early(self):
+        """Independent review of EPIC-039 D (M4, 2026-12-03): `prune` ran only after the loop, so an encoder that stopped early left the store over its limit."""
+        store, renderer = MemorySegmentStore(), cached(MemorySegmentStore())
+        renderer = CachedSceneRenderer(FakeStopwatch(), FrameSceneRenderer(FakeStopwatch()), store, ReflectiveFingerprinter(), "s", 123, False)
+        with tempfile.TemporaryDirectory() as tmp:
+            renderer.render(video(), make_ctx(), _StoppingEncoder(), None, Path(tmp) / "o.bin")
+        self.assertEqual(store.pruned, [123])
+
+
+if __name__ == "__main__":
+    unittest.main()

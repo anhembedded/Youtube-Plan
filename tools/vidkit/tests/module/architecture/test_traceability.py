@@ -97,6 +97,8 @@ KNOWN_DEFECTS = {
     "an odd `picture_tones.crop` crashed video-scenes-units (independent review of EPIC-039 E, 2026-12-03)": ("test_regression_odd_crop_keeps_pixels", None),
     "an unreadable stored scene segment was never deleted and the next build failed again (independent review of EPIC-039 D, 2026-12-03)": ("test_regression_unreadable_segment_is_deleted_and_the_next_build_draws_it", None),
     "the scene-cache key ignored edits to the class code, so a changed layer served an old picture (independent review of EPIC-039 D, 2026-12-03)": ("test_regression_vk147_editing_a_layer_changes_the_digest", None),
+    "the scene cache was pruned only after the loop, so an encoder that stopped early left the store over its limit (independent review of EPIC-039 D, M4, 2026-12-03)": ("test_regression_the_store_is_pruned_even_when_the_encoder_stops_early", None),
+    "--scene-cache-gb 0 emptied the cache after every build and a negative value meant no limit (independent review of EPIC-039 D, M3, 2026-12-03)": ("test_regression_zero_negative_and_words_are_refused", None),
     "titled static orientation map with location labels was flagged as empty (D-169)": ("test_regression_static_orientation_map_has_context", None),
     "the land fill covered FX-08 coordinate lines": ("test_regression_vk_72_grid_crosses_land_and_sea", None),
     "split credits containing separators lost one source": ("test_regression_split_source_separator_vk16", None),

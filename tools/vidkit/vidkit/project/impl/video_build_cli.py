@@ -44,7 +44,7 @@ from .policy_map_checker import PolicyMapChecker
 from .layer_factories import standard_layer_registry
 from .project_video_builder import ProjectVideoBuilder
 from .repo_root import find_repo_root
-from .scene_cache_wiring import with_scene_cache
+from .scene_cache_wiring import positive_gb, with_scene_cache
 from .runtime import available_cores, workers_for
 from .standard_run_estimator import StandardRunEstimator, size_text
 from .transition_factories import standard_transition_registry
@@ -69,7 +69,7 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux it, with the subtitle track, onto the existing MKV without re-rendering video frames")
     parser.add_argument("--estimate-only", action="store_true", help="print how long the build would take and stop: no motion is rendered and no file is written")
     parser.add_argument("--scene-cache", choices=("off", "on"), default="off", help="draw only the scenes that changed and read the others from build/cache/scenes (D-205)")
-    parser.add_argument("--scene-cache-gb", type=float, default=8.0, help="the most the scene cache may hold, in GiB (the oldest segments go first)")
+    parser.add_argument("--scene-cache-gb", type=positive_gb, default=8.0, help="the most the scene cache may hold, in GiB (the oldest segments go first)")
     parser.add_argument("--verify-scene-cache", action="store_true", help="draw every scene and compare each stored segment frame by frame (implies --scene-cache on)")
     parser.add_argument("--clear-scene-cache", action="store_true", help="delete the scene cache before the build")
     add_json_argument(parser)

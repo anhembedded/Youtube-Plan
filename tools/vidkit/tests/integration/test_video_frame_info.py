@@ -167,6 +167,23 @@ class TestVideoFrameInfo(unittest.TestCase):
         error = json.loads(self._run("--at", "1", "--json").stdout)["error"]
         self.assertEqual((Path(error["file"]).name, error["pointer"]), (child.name, "/shots/0/picture/frame"))
 
+    def test_vk151_a_phrase_missing_from_the_voice_in_shots_has_a_pointer_and_a_fix(self):
+        """EPIC-039F AC2: a spoken moment a `shots` scene asks for and the voice lacks is an error with a JSON pointer and a fix (the scene's pointer when the layer is generated)."""
+        proj, original = self.proj, (self.proj / "scenes.json").read_text(encoding="utf-8")
+        self.addCleanup(lambda: (proj / "scenes.json").write_text(original, encoding="utf-8"))
+        main = json.loads(original)
+        first = main["scenes"][0]
+        first.pop("layers", None)
+        first.pop("cameras", None)
+        first["shots"] = [{"until": {"say": "nonexistent phrase xyz"}, "picture": {"id": "VA-01"}}]
+        main["registry"] = {"pictures": {"VA-01": {"size": [1600, 1200]}}}
+        (proj / "scenes.json").write_text(json.dumps(main), encoding="utf-8")
+        result = self._run("--at", "1", "--json")
+        self.assertNotEqual(result.returncode, 0)
+        error = json.loads(result.stdout)["error"]
+        self.assertTrue(error["pointer"].startswith("/scenes/0"), error)
+        self.assertTrue(error["fix"])
+
     def test_pointers_follow_an_included_object_and_an_included_list(self):
         """VK-107: with SC-1 in an included file holding one scene and SC-2, SC-3 in an included list the pointers are `<file>#` plus empty, `/0` and `/1`."""
         proj, original = self.proj, (self.proj / "scenes.json").read_text(encoding="utf-8")

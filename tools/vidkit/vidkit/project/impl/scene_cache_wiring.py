@@ -1,6 +1,7 @@
 """Wires the cache of rendered scenes into a build: the store, the fingerprinter and the salt that every key carries (VK-147, VK-148, D-205 section 3.1)."""
 from __future__ import annotations
 
+import argparse
 import importlib
 import platform
 import subprocess
@@ -13,9 +14,24 @@ from vidkit.scene import ReflectiveFingerprinter
 
 from .source_digest import source_digest
 
-__all__ = ["cached_renderer", "scene_cache_folder", "scene_cache_salt", "with_scene_cache"]
+__all__ = ["cached_renderer", "positive_gb", "scene_cache_folder", "scene_cache_salt", "with_scene_cache"]
 
 LIBRARIES = ("PIL", "numpy", "cv2")
+
+
+def positive_gb(text: str) -> float:
+    """`--scene-cache-gb` value: a number of GiB above 0 (0 would empty the cache after every build, a negative number meant no limit by accident).
+
+    >>> positive_gb("2.5")
+    2.5
+    """
+    try:
+        value = float(text)
+    except ValueError:
+        value = 0.0
+    if not value > 0:
+        raise argparse.ArgumentTypeError(f"{text!r} is not a size in GiB above 0; write for example 8")
+    return value
 
 
 def scene_cache_folder(project_folder: Path) -> Path:
@@ -98,4 +114,7 @@ def with_scene_cache(options, ctx: Ctx, renderer: SceneRenderer, reporter) -> Sc
     if not asked:
         return renderer
     salt = scene_cache_salt(ctx, options.quality, type(make_sampler(options.accel, quality=options.quality)).__name__, type(make_blender(options.accel)).__name__)
-    return cached_renderer(renderer, folder, salt, options.scene_cache_gb, options.verify_scene_cache, MonotonicStopwatch())
+    cached = cached_renderer(renderer, folder, salt, options.scene_cache_gb, options.verify_scene_cache, MonotonicStopwatch())
+    if cached is renderer:
+        reporter.info("scene cache: asked for, but this renderer cannot draw runs of frames, so the build runs without it")
+    return cached
