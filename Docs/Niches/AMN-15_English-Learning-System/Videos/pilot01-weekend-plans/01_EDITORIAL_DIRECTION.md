@@ -128,11 +128,13 @@
   - *Giáo dục (`A38`):* Không có lời dẫn tiếng Việt có thể khiến người học `A2` yếu trượt nghĩa cụm `take a rain check` (thành ngữ bóng chày Mỹ) nếu hình ảnh/ngữ cảnh không làm rõ ý *"hẹn dịp khác"* — bắt buộc kiểm tra điểm này ở Layer 2 & 3.
 - **Chống trùng lặp Series (`[RULE-01-SERIES-BOUNDARY]`):** Tập mở đầu `L1` của `MVP 20`; tách biệt hoàn toàn với `Spike S-2` (quán café đổ cà phê — `"I didn't mean to"`), không lặp lại cốt truyện đổ cà phê.
 
-### 5.1. Insight, Trải nghiệm người xem (`AX-1..AX-7`) & Truy vết mục tiêu (`O1..O5`, `AC1..AC5`)
+### 5.1. Insight, Trải nghiệm người xem & Truy vết mục tiêu
 
-- **Insight:** Khi phải hủy hoặc dời hẹn ngoài ý muốn, người bản xứ không dùng từ nặng nề như *"cancel"* mà nối chuỗi `Something came up` → `take a rain check` → `play it by ear` để giữ sự thoải mái cho cả hai bên.
+| Trường | Nội dung |
+| :--- | :--- |
+| **Insight** | Khi phải hủy hoặc dời hẹn ngoài ý muốn, người bản xứ không dùng từ nặng nề như *"cancel"* mà nối chuỗi `Something came up` → `take a rain check` → `play it by ear` để giữ sự thoải mái cho cả hai bên. |
 
-#### Trải nghiệm người xem (`AX-1..AX-7`)
+## Trải nghiệm người xem
 | Mã | Trải nghiệm mục tiêu trong Pilot 01 |
 | :--- | :--- |
 | `AX-1` | Ngay `0:00–0:20` bước vào tình huống tin nhắn hủy kèo lúc `17:55` (*Experience*), không mở bằng giải thích |
@@ -143,7 +145,7 @@
 | `AX-6` | Xem trọn tập độc lập `100%` (*Discovery Order*) và rời video với cảm giác tự hiểu trọn câu chuyện |
 | `AX-7` | Vận dụng được `take a rain check` / `play it by ear` vào tình huống mới ở pha *Transfer* cuối tập |
 
-#### Truy vết mục tiêu (`O1..O5`, `AC1..AC5`)
+## Truy vết mục tiêu
 | Mục tiêu / Tiêu chí Clarify | Đáp ứng ở Pilot 01 |
 | :--- | :--- |
 | `O1` / `AC1` (Khởi động từ con số 0, kiểm chứng ngách) | Đo dữ liệu thực tế `Pilot 01` (`16:9` + `1` Short) làm đầu vào cho `EPIC-038C` |
