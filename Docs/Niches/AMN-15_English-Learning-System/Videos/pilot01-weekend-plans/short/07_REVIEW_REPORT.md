@@ -40,7 +40,7 @@
 - **Cầu nối Packaging → Mở đầu:** [Dẫn beat/shot cho thấy lời hứa đã duyệt được thực hiện và đủ ngữ cảnh.]
 - **Tiến triển và payoff:** [Dẫn beat cho thấy người xem hiểu thêm gì và lý do đi tiếp.]
 - **Giọng kể và nhịp:** [Đối chiếu lời thoại thực tế với giọng ngách và trải nghiệm nghe đã duyệt.]
-- **Phúc kiểm Giả định Khán giả & Chứng cứ (`AA-01`..`AA-24`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) theo `Audience Contract` (`01` §1.1) & `AX`:** [Đánh giá độc lập tách bạch khỏi `AX` / Retention / Editorial, đối chiếu với `Channel/Subject Familiarity` & `Prior Knowledge Floor/Ceiling`; dẫn các dòng `Beat/Câu` (`AA-01..21`), kiểm khớp thời lượng từng Beat (`AA-23`), đối chiếu đúng bản lời trong `05` và `05b` cùng Pass Log (`AA-22`), kiểm `AA-07`/`AA-24` trên `preview/` và kiểm `Mandatory Counter-Evidence` (`01` §5) không bị bỏ sót]
+- **Phúc kiểm Giả định Khán giả & Chứng cứ (`AA-01`..`AA-24`, [D-160](../../../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md)) theo `Audience Contract` (`01` §1.1) & `AX`:** [Đánh giá độc lập tách bạch khỏi `AX` / Retention / Editorial, đối chiếu với `Channel/Subject Familiarity` & `Prior Knowledge Floor/Ceiling`; dẫn các dòng `Beat/Câu` (`AA-01..21`), kiểm khớp thời lượng từng Beat (`AA-23`), đối chiếu đúng bản lời trong `05` và `05b` cùng Pass Log (`AA-22`), kiểm `AA-07`/`AA-24` trên `preview/` và kiểm `Mandatory Counter-Evidence` (`01` §5) không bị bỏ sót]
 
 ### Vai 3: Người bảo vệ Tầm nhìn Đạo diễn & Bản đồ Khoảng lặng (Director Vision & Silence Guardian)
 <!-- REQUIRED: VISION_GUARDIAN_REPORT -->
