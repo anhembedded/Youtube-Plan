@@ -61,7 +61,7 @@ class TestCameraUnitsConvert(unittest.TestCase):
             self.assertEqual(run_video_scenes_units(args(write=True, check=True)), 0)
             data = json.loads(scenes.read_text(encoding="utf-8"))
             self.assertEqual((data["scenes"][0]["cameras"]["c"]["units"], data["scenes"][0]["cameras"]["c"]["keys"][0]["x"]), ("ratio", 0.5))
-            self.assertTrue((folder / "scenes.json.before-migrate").exists())
+            self.assertTrue((folder / "scenes.json.before-units").exists())
 
 
 if __name__ == "__main__":

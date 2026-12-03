@@ -7,7 +7,7 @@ from typing import Any
 from ..models.scene_keys import KeySpec
 from ..models.scene_model import Diagnostic
 
-__all__ = ["check_keys", "check_kinds"]
+__all__ = ["check_keys", "check_kinds", "is_moment"]
 
 def _kind_example(kind: str) -> str:
     examples = (
@@ -37,7 +37,7 @@ def _is_int(val: Any) -> bool:
     return isinstance(val, int) and not isinstance(val, bool)
 
 
-def _is_moment(val: Any) -> bool:
+def is_moment(val: Any) -> bool:
     if _is_num(val) or val == "end":
         return True
     if not isinstance(val, dict):
@@ -45,7 +45,7 @@ def _is_moment(val: Any) -> bool:
     if "say" in val:
         return isinstance(val["say"], str) and ("plus" not in val or _is_num(val["plus"])) and ("end" not in val or isinstance(val["end"], bool))
     if "scene" in val and "at" in val:
-        return isinstance(val["scene"], str) and _is_moment(val["at"])
+        return isinstance(val["scene"], str) and is_moment(val["at"])
     return False
 
 
@@ -67,9 +67,9 @@ def _matches_kind(val: Any, kind: str) -> bool:
     if kind == "point":
         return isinstance(val, list) and len(val) == 2 and all(_is_num(v) for v in val)
     if kind == "moment":
-        return _is_moment(val)
+        return is_moment(val)
     if kind == "span":
-        return isinstance(val, list) and len(val) == 2 and all(_is_moment(v) for v in val)
+        return isinstance(val, list) and len(val) == 2 and all(is_moment(v) for v in val)
     if kind == "list":
         return isinstance(val, list)
     if kind == "object":

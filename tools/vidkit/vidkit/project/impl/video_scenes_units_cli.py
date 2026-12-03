@@ -13,9 +13,35 @@ from .camera_units import convert_cameras, picture_size_after_crop
 from .console_reporter import ConsoleReporter
 from .output_mode import add_json_argument
 from .scene_includes import resolve_includes
-from .video_scenes_migrate_cli import save_scene_json, scene_files
 
-__all__ = ["add_units_arguments", "run_video_scenes_units"]
+__all__ = ["add_units_arguments", "run_video_scenes_units", "save_scene_json", "scene_files"]
+
+
+def scene_files(scene_file: Path, data: dict) -> list[tuple[Path | None, list]]:
+    """The scene lists of a project: the `scenes` list itself (path `None`), and the file behind each `include`.
+
+    >>> scene_files(Path("scenes.json"), {"scenes": [{"name": "A"}]})
+    [(None, [{'name': 'A'}])]
+    """
+    out: list[tuple[Path | None, list]] = [(None, [s for s in data.get("scenes", []) if isinstance(s, dict) and "include" not in s])]
+    for entry in data.get("scenes", []):
+        if isinstance(entry, dict) and isinstance(entry.get("include"), str):
+            path = scene_file.parent / entry["include"]
+            child = json.loads(path.read_text(encoding="utf-8"))
+            out.append((path, child if isinstance(child, list) else [child]))
+    return out
+
+
+def save_scene_json(target: Path, payload: object) -> None:
+    """Write JSON to `target`, keeping the old text as `<name>.before-units` (never over an older backup).
+
+    >>> save_scene_json.__name__
+    'save_scene_json'
+    """
+    backup = target.with_name(target.name + ".before-units")
+    if not backup.exists():
+        backup.write_text(target.read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
+    target.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def add_units_arguments(parser: argparse.ArgumentParser) -> None:
@@ -25,7 +51,7 @@ def add_units_arguments(parser: argparse.ArgumentParser) -> None:
     False
     """
     parser.add_argument("folder", type=Path, help="the project folder")
-    parser.add_argument("--write", action="store_true", help="write ratio cameras (a copy of each changed file is kept as <file>.before-migrate)")
+    parser.add_argument("--write", action="store_true", help="write ratio cameras (a copy of each changed file is kept as <file>.before-units)")
     parser.add_argument("--check", action="store_true", help="exit 1 while any pixel camera is left")
     add_json_argument(parser)
 

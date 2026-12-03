@@ -31,7 +31,7 @@ gantt
     EPIC-039D Dung lai theo canh             :done, d, 2026-12-03, 1d
     EPIC-039E Ten hieu ung don vi mac dinh   :active, e, after d, 2d
     EPIC-039F Moc theo loi doc               :active, f, after e, 2d
-    EPIC-039G Shots mac dinh va chuyen canh  :active, g, after f, 3d
+    EPIC-039G Shots mac dinh (bo chuyen canh cu, D-209)  :active, g, after f, 3d
     Owner chon lop nen                       :milestone, mc, after c, 0d
     EPIC-039H Dua lop nen vao vidkit         :active, h, after mc d, 3d
 
@@ -52,7 +52,7 @@ gantt
 | [EPIC-039D](completed/EPIC-039D_scene-cache.md) | Dung lai theo canh | `main` / không PR | 🔴 | ✅ Done | 2026-12-03 |
 | [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Ten hieu ung, don vi, mac dinh | `main` / không PR | 🟡 | 🟡 In progress | — |
 | [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Moc theo loi doc | `main` / không PR | 🟡 | 🟡 In progress | — |
-| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh va chuyen canh | `main` / không PR | 🔴 | 🟡 In progress | VP-025_vi 5/5 cảnh chuyển được, 67 khung giống |
+| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh (bo chuyen canh cu, D-209) | `main` / không PR | 🔴 | 🟡 In progress | bỏ chuyển cảnh cũ (D-209); còn TUTORIAL |
 | [EPIC-039H](incomplete/EPIC-039H_adopt-infrastructure.md) | Dua lop nen vao vidkit | `main` / không PR | 🟡 | 🟡 In progress | — |
 | [EPIC-039I](incomplete/EPIC-039I_review-and-remeasure.md) | Ra doc lap va do lai | `main` / không PR | 🟡 | 🔵 Planned | — |
 
@@ -65,6 +65,7 @@ gantt
 | 2026-12-03 | EPIC-039A | D-205 viết (Proposed): thiết kế đệm theo cảnh, cú pháp, lớp nền; Q-051 đến Q-054 cho owner; SPEC VK-145 đến VK-155 ở mức S. Chờ EPIC-039B rà. |
 | 2026-12-03 | EPIC-039C | S1: `Affine.warp` bằng OpenCV nhanh 6 đến 10 lần; Skia, mô hình tách nền khác, numpy âm thanh không đề xuất; Q-054 cho owner. |
 | 2026-12-03 | EPIC-039B | Ba lần rà độc lập D-205, không còn lỗi chặn; owner trả lời Q-051 đến Q-054 (SRC-548). D, E, F, G chờ Planner điền DoR. |
+| 2026-12-03 | EPIC-039G | Owner bỏ lệnh `video-scenes-migrate` ([D-209](../../../Docs/Decisions/D-209_drop-scenes-migrate.md)); giữ khóa `shots` mới và `video-scenes-units`. |
 | 2026-12-03 | Scaffold | Owner chọn C và các đề xuất lớp nền (SRC-547); 9 task: A thiết kế, B rà, C đo lớp nền, D đến H cài đặt, I rà và đo lại. |
 
 ---

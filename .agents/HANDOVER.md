@@ -22,3 +22,8 @@ Owner requested direct commit/push to `main` and handoff to another AI. Continue
 ## Environment
 
 Python has Pillow and ffmpeg. The optional OpenCV used in this session was installed under `/tmp/epic39-python`; set `PYTHONPATH=/tmp/epic39-python` when available. A sandbox-created `/tmp/.git` can make repository-discovery tests fail; `TMPDIR=/dev/shm` avoids it. Last pre-handoff module runs: 41 unit/project, 2 unit/intent, 399 module/project, 4 module/intent passed; latest targeted integration/module/architecture run is recorded in the handoff commit. `/tmp` media comparisons are temporary and not tracked.
+
+## Update 2026-12-03 (later session) — read this first
+- G: owner dropped `video-scenes-migrate` (D-209); command, reverse migrator and its tests are deleted. `shots` keys kept: `map.span/descend_from/trace`, `picture.backdrop/source`. `video-scenes-units` (camera px→ratio, `--check`) is done for scene `cameras` (VK-150); backup suffix `.before-units`. Remaining G: TUTORIAL in `shots`, exact `shots` pointers for `$lang`/include data. Earlier bullets about migration above are obsolete.
+- E: AC2 done (units command + mixed-unit lint, 22 identical frames on a VP-025_vi temp copy).
+- Known red tests before this work: `tests.module.project.test_motion_wiring` (2 errors) — not investigated.

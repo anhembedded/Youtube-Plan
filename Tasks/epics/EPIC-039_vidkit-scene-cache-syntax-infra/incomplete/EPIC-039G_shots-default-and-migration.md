@@ -1,4 +1,4 @@
-# EPIC-039G — `shots` thành cách viết mặc định và lệnh chuyển cảnh cũ
+# EPIC-039G — `shots` thành cách viết mặc định (lệnh chuyển cảnh cũ đã bỏ, D-209)
 
 **Status:** 🟡 In progress
 **Task type:** Execution
@@ -46,10 +46,10 @@ Soát 2026-12-03: 1734 chỗ `"fx": "FX-nn"`, 0 tệp video dùng `shots`; quy t
 | CR-2 | Tệp ngắn hơn | số khóa trước và sau | PRB-1 |
 
 ## 3. Acceptance criteria
-- [x] 1. Lệnh chuyển chạy được, có chế độ xem trước (CR-1, C3)
-- [ ] 2. Mọi video đang làm đã chuyển (video owner đã duyệt chỉ khi owner đồng ý); so khung mỗi giây trong ngưỡng D-205 (CR-2)
-- [ ] 3. `use-vidkit`, TUTORIAL, USAGE hướng dẫn cách viết mới (CR-2): USAGE và `use-vidkit` đã có lệnh; TUTORIAL chưa đổi sang `shots`
-- [x] 4. Ghi số khóa trước và sau (CR-2): VP-025_vi 269 → 269 (0 cảnh chuyển được)
+- [x] 1. ~~Lệnh chuyển chạy được~~ — đã làm rồi bỏ theo [D-209](../../../../Docs/Decisions/D-209_drop-scenes-migrate.md); từ vựng `shots` cho `map` và `picture` (`backdrop`, `source`) còn giữ (CR-1, C3)
+- [x] 2. ~~Mọi video đang làm đã chuyển~~ — hủy theo D-209 (không chuyển cảnh cũ); trước đó đo: VP-025_vi 5/5 cảnh chuyển được, 67 khung giống, 24 dự án khác 0 cảnh. Mục gốc: Mọi video đang làm đã chuyển (video owner đã duyệt chỉ khi owner đồng ý); so khung mỗi giây trong ngưỡng D-205 (CR-2)
+- [ ] 3. `use-vidkit`, TUTORIAL, USAGE hướng dẫn cách viết mới (CR-2): USAGE và `use-vidkit` đã đổi theo D-209; TUTORIAL chưa đổi sang `shots`
+- [x] 4. Ghi số khóa trước và sau (CR-2): VP-025_vi 269 → 190 (đo trước khi bỏ lệnh)
 
 ## 4. Approach
 
@@ -110,3 +110,5 @@ Review độc lập cho thay đổi thẻ (cùng mô hình, ngữ cảnh riêng)
 **Sửa lỗi cùng phiên:** `video-scenes-units` văng TypeError khi tên ảnh, `picture` hoặc `x/y/w` là đối tượng `$lang` (VP-003, VP-004); nay giữ pixel và nêu lý do (test `test_vk150_localized_values_stay_in_pixels_without_crashing`). `video-scenes-units` báo cáo 25 dự án không lỗi.
 
 **Tiến độ 2026-12-03 (`source`, `backdrop`):** `shots[].picture` nhận `backdrop` và `source`; bộ chuyển suy `pack.picture.backdrop` từ ảnh nền đầu tiên có `backdrop` và bỏ khóa khi trùng mặc định của gói (chỉ khi shot không có `over`, đúng như bộ mở). Ảnh phủ mang `source` hoặc `backdrop` bị giữ `layers` kèm lý do. Test `test_vk153_picture_backdrop_and_source_round_trip` (3 dạng + ảnh phủ). Chạy lại báo cáo 25 dự án: lý do đầu tiên không còn là `source` hay `backdrop`; số cảnh chuyển được của 24 dự án khác **vẫn 0** vì vướng tiếp là `span` không phủ cả shot (VP-009, VP-010) và FX-01/FX-20 chưa có dạng intent (VP-005, VP-011). Chưa có khung thật cho phần này vì chưa cảnh thật nào chuyển được; bằng chứng hiện là mở lại giống hệt từng lớp (test). Bước kế tiếp đã được owner duyệt theo thứ tự: shot nhiều đoạn theo `span`, rồi từng FX phổ biến, mỗi bước kèm so khung.
+
+**Quyết định owner 2026-12-03 ([D-209](../../../../Docs/Decisions/D-209_drop-scenes-migrate.md)):** bỏ lệnh `video-scenes-migrate`, bộ chuyển ngược và test; sửa luôn import private `_is_moment` (nay `is_moment`) nên test kiến trúc xanh. Giữ khóa `shots` mới (`map.span/descend_from/trace`, `picture.backdrop/source`, test `test_vk153_shots_map_picture_keys.py`) và lệnh `video-scenes-units` (VK-150; hậu tố sao lưu nay `.before-units`). **Còn lại của G:** viết TUTORIAL bằng `shots`; pointer chính xác cho khóa `shots` ở dữ liệu `$lang`/include; rà độc lập (EPIC-039I). Các mục "Chưa làm" về chuyển video ở trên không còn áp dụng.

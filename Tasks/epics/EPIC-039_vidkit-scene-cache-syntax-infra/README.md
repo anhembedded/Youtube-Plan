@@ -71,7 +71,7 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-039A](completed/EPIC-039A_design-cache-syntax-infra.md) | Bản thiết kế D-205 cho cả ba phần (`Design` · Reasoning: `High`) | None | 🔴 | ✅ Done (2026-12-03) |
 | [EPIC-039D](completed/EPIC-039D_scene-cache.md) | Dựng lại chỉ cảnh đã đổi (`Execution` · Reasoning: `High`) | A, B | 🔴 | ✅ Done (2026-12-03) |
-| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | `shots` mặc định và lệnh chuyển cảnh cũ (`Execution` · Reasoning: `High`) | E, F | 🔴 | 🟡 In progress (lệnh xong; 0/5 cảnh VP-025_vi chuyển được, chờ mở rộng từ vựng `shots`) |
+| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | `shots` mặc định (lệnh chuyển cảnh cũ đã bỏ, D-209) (`Execution` · Reasoning: `High`) | E, F | 🔴 | 🟡 In progress (bỏ chuyển cảnh cũ theo D-209; còn TUTORIAL bằng `shots`) |
 | [EPIC-039B](completed/EPIC-039B_review-design.md) | Rà độc lập D-205 (`Review` · Reasoning: `Medium`) | A | 🟡 | ✅ Done (2026-12-03) |
 | [EPIC-039C](completed/EPIC-039C_spike-infrastructure.md) | Đo lớp nền thay thế (`Research` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-12-03) |
 | [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Hiệu ứng có tên, một hệ đơn vị, `note`, mặc định ở gói (`Execution` · Reasoning: `Medium`) | A, B, D | 🟡 | 🟡 In progress (AC1, AC3, AC4 xong; AC2 chờ quyết đơn vị) |

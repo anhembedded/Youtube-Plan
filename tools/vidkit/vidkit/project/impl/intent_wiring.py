@@ -14,7 +14,7 @@ from vidkit.fx import DepthLayer
 from vidkit.scene import AnimatedLayer, ComposedMotion, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
 
 from .fx_names import canonical_fx
-from .scene_key_checker import _is_moment
+from .scene_key_checker import is_moment
 from .envelope_motion import react_motion
 from .track_motion import track_motion
 from ..models.scene_model import BaseLayerSpec, Diagnostic
@@ -181,7 +181,7 @@ def _validate_shot_shapes(scene: dict, file: str, origins: tuple, idx: int, name
             reason = "each shot must be an object with until"
             break
         until = shot["until"]
-        if not ((isinstance(until, str) and bool(until.strip())) or _is_moment(until)):
+        if not ((isinstance(until, str) and bool(until.strip())) or is_moment(until)):
             reason = "shot until must be a valid time or spoken phrase"
             break
         if any(key in shot and shot[key] is not None and not isinstance(shot[key], str) for key in ("mood", "transition")):
