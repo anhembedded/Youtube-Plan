@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — Cài đặt tập con `Minimum Viable CVLS` theo kiến trúc module `comic` được owner chốt, đồng bộ nhịp thoại/hiệu ứng theo *Quy tắc Tách nhịp Nghe – Nhìn* và đo trọn gói thời gian dựng (`A43`)
-**Readiness:** Draft — chờ hoàn tất asset & thoại từ [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md) và hoàn tất Đợt 1 của mô-đun `vidkit.comic` tại [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
+**Readiness:** Ready — Đã hoàn tất [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md) (4 Master Frames + `layers/` + 2 lượt thoại ElevenLabs `vo_gemma_sorry.mp3` & `vo_cap_spare.mp3`) và hoàn tất Đợt 1 của `vidkit.comic` tại [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/completed/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`45.57 ms/khung` ở `1080p`, [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
 **Source:** Owner, 2026-12-03: *"Lam B nhé"* ([D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md), [SRC-549](../../../../Docs/README.md#7-source-register)) & *"ok, tao epic đi ní"* ([D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md), [SRC-550](../../../../Docs/README.md#7-source-register))
 **Risk:** 🔴 — Nếu hiệu ứng làm người xem `A2→B1` nghe trượt câu thoại (`R-44`) hoặc tổng thời gian làm `15s` quá lớn (`R-42`), phải điều chỉnh thiết kế trước khi mở `EPIC-038B`
 **Size:** M — Lập trình `4` nhịp `15–20s`, ghép âm thanh `-14 LUFS`, chạy kiểm định và tổng hợp bảng đo `S2-Q1..Q4`
 **Epic:** [EPIC-038](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md), [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md)
+**Depends on:** [EPIC-038D](../completed/EPIC-038D_cvls-spike-assets-and-voice.md), [EPIC-040F](../../EPIC-040_vidkit-comic-module-and-character-bundles/completed/EPIC-040F_independent-review-wave1-and-handoff-s2.md)
 
 ---
 

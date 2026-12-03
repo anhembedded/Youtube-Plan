@@ -6,7 +6,7 @@ from vidkit.scene import LayerKind
 
 from ..contracts import PanelFrameLayout
 from ..models import PanelSpec
-from .polygon_panel import _draw_polygon_panel
+from .polygon_panel import _draw_polygon_panel, _polygon_bounds
 
 __all__ = ["InsetPanelLayer"]
 
@@ -60,11 +60,7 @@ class InsetPanelLayer(PanelFrameLayout):
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         if not self.active(t):
             return None
-        pts = self.panel_polygon(t, size)
-        xs = [p[0] for p in pts]
-        ys = [p[1] for p in pts]
-        w, h = size
-        return Rect(max(0.0, min(xs)), max(0.0, min(ys)), min(float(w), max(xs)), min(float(h), max(ys)))
+        return _polygon_bounds(self.panel_polygon(t, size), size)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         if not self.active(t):

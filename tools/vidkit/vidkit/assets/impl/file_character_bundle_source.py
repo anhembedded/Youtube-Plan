@@ -28,28 +28,35 @@ def _parse_bundle(char_dir: Path) -> CharacterBundle:
     fx_raw = _read_json(char_dir / "signature_fx.json")
     if not isinstance(prof_raw, dict) or not isinstance(voice_raw, dict) or not isinstance(fx_raw, list):
         raise ComicError("invalid CharacterBundle JSON structure", file=str(char_dir), fix="check profile.json, voice.json, signature_fx.json types")
-    palette = tuple((str(k), (int(v[0]), int(v[1]), int(v[2]))) for k, v in prof_raw.get("palette", {}).items())
-    plates = tuple(char_dir / p for p in prof_raw.get("ref_plates", []))
-    profile = CharacterProfile(
-        char_id=str(prof_raw["char_id"]),
-        display_name=str(prof_raw["display_name"]),
-        height_cm=float(prof_raw["height_cm"]),
-        heads_tall=float(prof_raw["heads_tall"]),
-        footwear_cm=float(prof_raw.get("footwear_cm", 0.0)),
-        palette=palette,
-        voice_preset=str(voice_raw["voice_preset"]),
-        ref_plate_paths=plates,
-    )
-    presets = tuple(
-        SignatureFxPreset(
-            name=str(item["name"]),
-            kind=item["kind"],
-            params=tuple((str(k), v) for k, v in item.get("params", {}).items()),
+    try:
+        palette = tuple((str(k), (int(v[0]), int(v[1]), int(v[2]))) for k, v in prof_raw.get("palette", {}).items())
+        plates = tuple(char_dir / p for p in prof_raw.get("ref_plates", []))
+        profile = CharacterProfile(
+            char_id=str(prof_raw["char_id"]),
+            display_name=str(prof_raw["display_name"]),
+            height_cm=float(prof_raw["height_cm"]),
+            heads_tall=float(prof_raw["heads_tall"]),
+            footwear_cm=float(prof_raw.get("footwear_cm", 0.0)),
+            palette=palette,
+            voice_preset=str(voice_raw["voice_preset"]),
+            ref_plate_paths=plates,
         )
-        for item in fx_raw
-    )
-    manpu = tuple((str(k), char_dir / str(v)) for k, v in prof_raw.get("manpu_assets", {}).items())
-    return CharacterBundle(schema_version=str(prof_raw.get("schema_version", "1.0")), profile=profile, signature_fx=presets, manpu_assets=manpu)
+        presets = tuple(
+            SignatureFxPreset(
+                name=str(item["name"]),
+                kind=item["kind"],
+                params=tuple((str(k), v) for k, v in item.get("params", {}).items()),
+            )
+            for item in fx_raw
+        )
+        manpu = tuple((str(k), char_dir / str(v)) for k, v in prof_raw.get("manpu_assets", {}).items())
+        return CharacterBundle(schema_version=str(prof_raw.get("schema_version", "1.0")), profile=profile, signature_fx=presets, manpu_assets=manpu)
+    except (KeyError, TypeError, IndexError, ValueError) as exc:
+        raise ComicError(
+            f"invalid CharacterBundle field ({exc})",
+            file=str(char_dir),
+            fix="verify required keys and types in profile.json, voice.json, and signature_fx.json",
+        ) from exc
 
 
 class FileCharacterBundleSource(CharacterBundleSource):

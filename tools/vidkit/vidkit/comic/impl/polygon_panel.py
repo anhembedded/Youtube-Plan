@@ -32,6 +32,13 @@ def _draw_polygon_panel(
     canvas.composite(clipped)
 
 
+def _polygon_bounds(pts: tuple[tuple[float, float], ...], size: tuple[int, int]) -> Rect:
+    xs = [p[0] for p in pts]
+    ys = [p[1] for p in pts]
+    w, h = size
+    return Rect(max(0.0, min(xs)), max(0.0, min(ys)), min(float(w), max(xs)), min(float(h), max(ys)))
+
+
 class PolygonPanelLayout(PanelFrameLayout):
     """Clips a pre-loaded `Picture` to a normalized polygon panel with clean alpha and border.
 
@@ -72,11 +79,7 @@ class PolygonPanelLayout(PanelFrameLayout):
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         if not self.active(t):
             return None
-        pts = self.panel_polygon(t, size)
-        xs = [p[0] for p in pts]
-        ys = [p[1] for p in pts]
-        w, h = size
-        return Rect(max(0.0, min(xs)), max(0.0, min(ys)), min(float(w), max(xs)), min(float(h), max(ys)))
+        return _polygon_bounds(self.panel_polygon(t, size), size)
 
     def draw(self, canvas: Canvas, t: float, ctx: Ctx) -> None:
         if not self.active(t):

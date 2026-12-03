@@ -26,6 +26,21 @@ def _draw_bubble_shape(draw: ImageDraw.ImageDraw, rect: tuple[int, int, int, int
         draw.polygon(pts, fill=fill, outline=outline, width=3)
     elif spec.style == "deadpan_minimal":
         draw.rectangle([x0, y0, x1, y1], fill=(248, 248, 250, 235), outline=outline, width=2)
+    elif spec.style == "dashed_whisper":
+        draw.rounded_rectangle([x0, y0, x1, y1], radius=max(8, (y1 - y0) // 5), fill=(252, 252, 255, 235))
+        for seg in range(0, max(1, (x1 - x0)), 14):
+            draw.line([(x0 + seg, y0), (min(x1, x0 + seg + 8), y0)], fill=outline, width=2)
+            draw.line([(x0 + seg, y1), (min(x1, x0 + seg + 8), y1)], fill=outline, width=2)
+    elif spec.style == "cloud_thought":
+        rx, ry = (x1 - x0) / 2, (y1 - y0) / 2
+        for i in range(10):
+            ang = 2 * math.pi * i / 10
+            bx, by = cx + rx * 0.72 * math.cos(ang), cy + ry * 0.72 * math.sin(ang)
+            draw.ellipse([bx - rx * 0.34, by - ry * 0.34, bx + rx * 0.34, by + ry * 0.34], fill=fill, outline=outline, width=2)
+        draw.ellipse([x0 + 6, y0 + 6, x1 - 6, y1 - 6], fill=fill)
+    elif spec.style == "hesitation":
+        pts = [(x0 + 4, y0), (x1, y0 + 4), (x1 - 4, y1), (x0, y1 - 4)]
+        draw.polygon(pts, fill=fill, outline=outline, width=2)
     else:
         draw.rounded_rectangle([x0, y0, x1, y1], radius=max(8, (y1 - y0) // 5), fill=fill, outline=outline, width=3)
 

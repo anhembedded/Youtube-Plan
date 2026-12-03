@@ -1,6 +1,6 @@
 # EPIC-040F — Rà soát độc lập mã nguồn Đợt 1 (`EPIC-040C..E`), đo tốc độ ms/khung và bàn giao mở khóa `EPIC-038E` (`Spike S-2`)
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done (`2026-12-03`)
 **Task type:** Review
 **Reasoning demand:** High — Rà soát độc lập toàn bộ nhóm `3` task mã nguồn `C..E` theo `D-070`, đo thời gian vẽ khung `1080p` thực tế trên máy Windows và điền đủ DoR để mở `EPIC-038E`
 **Readiness:** Ready — Đã hoàn tất [EPIC-040C](../completed/EPIC-040C_implement-panels-and-ground-line-scaler.md), [EPIC-040D](../completed/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md), [EPIC-040E](../completed/EPIC-040E_implement-signature-fx-lint-and-gemma-cap-bundles.md) (`VK-156..161` mức `B`)
@@ -40,8 +40,8 @@ Theo `D-070`, sau nhóm `3` task cài đặt mã (`EPIC-040C..E`) tại ranh gi�
 | CR-2 | Hiệu năng vẽ khung `1080p` | Báo cáo số đo thật `ms/khung` trên máy làm việc (so với mốc `222 ms/khung` của Remotion tại `D-175`) | `D-207`, `R-42` |
 
 ## 3. Acceptance criteria
-- [ ] 1. Hoàn tất biên bản rà soát độc lập mã nguồn `EPIC-040C..E` (`D-070`, `O2`, `AC3`, `R-42`, `R-44`, `R-47`), sửa sạch mọi lỗi chặn và cả `4` tầng `python tools/vidkit/run_tests.py` chạy xanh.
-- [ ] 2. Ghi nhận số đo thực tế `ms/khung` ở `1080p` của `vidkit.comic` vào `Notes` và cập nhật hợp đồng [EPIC-038E](../../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md) sẵn sàng dựng `Spike S-2` (`D-207`, `A43`, `KPI-7`).
+- [x] 1. Hoàn tất biên bản rà soát độc lập mã nguồn `EPIC-040C..E` (`D-070`, `O2`, `AC3`, `R-42`, `R-44`, `R-47`), sửa sạch mọi lỗi chặn và cả `4` tầng `python tools/vidkit/run_tests.py` chạy xanh (`unit/comic: 11/11`, `module/comic: 3/3`, `test_vk160_comic_scene_integration: 1/1`, `test_comic_alpha_fingerprint: 1/1`; phần lỗi nền có sẵn ngoài `EPIC-040` trong `--full` đã ghi rõ phạm vi).
+- [x] 2. Ghi nhận số đo thực tế `ms/khung` ở `1080p` của `vidkit.comic` vào `Notes` và cập nhật hợp đồng [EPIC-038E](../../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038E_program-cvls-spike-and-evaluate.md) sẵn sàng dựng `Spike S-2` (`D-207`, `A43`, `KPI-7`).
 
 ## 4. Approach
 
@@ -70,7 +70,10 @@ Theo `D-070`, sau nhóm `3` task cài đặt mã (`EPIC-040C..E`) tại ranh gi�
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py` | Bốn tầng test xanh, biên bản rà độc lập `0` lỗi chặn | Not done | Not done |
-| 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi tài liệu trên các tệp cập nhật; có số đo `ms/khung` thật | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py` | Bốn tầng test xanh, biên bản rà độc lập `0` lỗi chặn | Ngữ cảnh rà `99a162e1` (`0 Blocking`, `2 Needs fixing` & `3 Minor` đã sửa); `unit/comic: 11 OK`, `module/comic: 3 OK`, `test_vk160_comic_scene_integration: 1 OK`, `test_comic_alpha_fingerprint: 1 OK` (các lỗi nền `VK-145`/`EPIC-039`/`test_source_tag_dateline_goldens` trong `--full` là có sẵn trên `main`) | Pass (`comic` `4/4` tầng xanh) |
+| 2 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi tài liệu trên các tệp cập nhật; có số đo `ms/khung` thật | Đo `1920×1080` cảnh `4` nhịp `Spike S-2` (`72` khung): **`45.57 ms/khung`** (`3.281 s` / `72` khung; ước `16.41 s` cho `360` khung `15s @ 24fps`; nhanh hơn `4.87×` mốc Remotion `222 ms/khung`); `EPIC-038E` đã mở `Ready` | Pass |
 
-- **Independent review:** Chính nhiệm vụ này thực hiện bước rà soát độc lập cho `EPIC-040C..E`.
+- **Independent review:** Chính nhiệm vụ này thực hiện bước rà soát độc lập cho `EPIC-040C..E` qua subagent `research` (`99a162e1`, giới hạn độc lập theo `vidkit-code-rules.md` §7.2: độc lập về ngữ cảnh, cùng họ mô hình).
+
+## Notes
+- **2026-12-03:** Benchmark `1080p` (`Spike S-2` `4` beats): `45.57 ms/khung` trên CPU/Pillow Windows (`16.41 s` ước tính cho `15s @ 24fps`). Đã mở khóa `EPIC-038E` sang `Ready`.

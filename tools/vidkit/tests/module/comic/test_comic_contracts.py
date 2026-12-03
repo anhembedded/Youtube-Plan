@@ -6,18 +6,33 @@ from PIL import Image
 from vidkit.assets import FileCharacterBundleSource
 from vidkit.comic import (
     CharacterBundleSource,
+    ColorShiftLayer,
+    ComicFxEffect,
+    ComicSfxTextLayer,
+    ComicSpeechRenderer,
+    DeadpanHoldLayer,
     DiagonalSplitLayer,
+    ExtractedBubbleOverlayLayer,
+    ImpactFrameLayer,
     InsetPanelLayer,
     LayerDecomposer,
     LayerRegion,
+    ManpuAnchorSpec,
+    ManpuOverlayLayer,
+    MasterFrameMotion,
     MasterFrameMotionLayer,
     MasterFrameSpec,
     OpenCvLayerDecomposer,
     PanelBreakingLayer,
+    PanelFrameLayout,
     PanelSpec,
     PillowLayerDecomposer,
     PolygonPanelLayout,
     PolygonPoint,
+    SfxTextSpec,
+    SpeechBubbleSpec,
+    SpeedLinesLayer,
+    VectorSpeechBubbleLayer,
 )
 from vidkit.core import Picture, PillowCanvas, Span
 from vidkit.scene import Layer, LayerKind
@@ -87,21 +102,39 @@ class TestComicLayerContracts(unittest.TestCase):
             with self.subTest(bundle_source=cls.__name__):
                 self.assertIsInstance(bsrc, CharacterBundleSource)
 
-        samples = {
+        panel_samples = {
             PolygonPanelLayout: lambda: PolygonPanelLayout(_pic(), _SPEC, _SPAN, source="MasterFrame"),
             DiagonalSplitLayer: lambda: DiagonalSplitLayer(_pic(), _pic((200, 90, 40, 255)), 0.6, 0.4, _SPAN, source="MasterFrame"),
             InsetPanelLayer: lambda: InsetPanelLayoutProxy(),
-            PanelBreakingLayer: lambda: PanelBreakingLayer(PolygonPanelLayout(_pic(), _SPEC, _SPAN, source="MasterFrame"), _pic((255, 0, 128, 255)), _SPAN, source="MasterFrame"),
+        }
+        motion_samples = {
             MasterFrameMotionLayer: lambda: MasterFrameMotionLayer(_pic(), _SPAN, motion_kind="breath", source="MasterFrame"),
         }
+        speech_samples = {
+            VectorSpeechBubbleLayer: lambda: VectorSpeechBubbleLayer(SpeechBubbleSpec("normal", "Hi!", (0.1, 0.1, 0.5, 0.3)), _SPAN),
+            ExtractedBubbleOverlayLayer: lambda: ExtractedBubbleOverlayLayer(_pic(), SpeechBubbleSpec("extracted_overlay", "Hi!", (0.1, 0.1, 0.5, 0.3), overlay_image_path=Path("b.png")), _SPAN),
+            ComicSfxTextLayer: lambda: ComicSfxTextLayer(SfxTextSpec("SPLASH!", (0.5, 0.5)), _SPAN),
+        }
+        fx_samples = {
+            ManpuOverlayLayer: lambda: ManpuOverlayLayer(ManpuAnchorSpec("sweat"), _SPAN),
+            SpeedLinesLayer: lambda: SpeedLinesLayer(_SPAN),
+            ImpactFrameLayer: lambda: ImpactFrameLayer(_SPAN),
+            ColorShiftLayer: lambda: ColorShiftLayer(_SPAN),
+            DeadpanHoldLayer: lambda: DeadpanHoldLayer(_SPAN),
+        }
         ctx = make_ctx()
-        for cls, make_layer in samples.items():
-            layer = make_layer()
+        checked_layers: list[tuple[type, Layer]] = [
+            (PanelBreakingLayer, PanelBreakingLayer(PolygonPanelLayout(_pic(), _SPEC, _SPAN, source="MasterFrame"), _pic((255, 0, 128, 255)), _SPAN, source="MasterFrame")),
+        ]
+        for abc, grp in ((PanelFrameLayout, panel_samples), (MasterFrameMotion, motion_samples), (ComicSpeechRenderer, speech_samples), (ComicFxEffect, fx_samples)):
+            checked_layers.extend(check_samples(self, abc, grp))
+        for cls, layer in checked_layers:
             with self.subTest(cls.__name__):
                 self.assertIsInstance(layer, Layer)
                 self.assertIsInstance(layer.kind, LayerKind)
                 self.assertEqual(layer.span, _SPAN)
-                self.assertIsNotNone(layer.bounds(1.0, ctx, (270, 480)))
+                if cls is not DeadpanHoldLayer:
+                    self.assertIsNotNone(layer.bounds(1.0, ctx, (270, 480)))
                 self.assertIsNone(layer.bounds(5.0, ctx, (270, 480)))
                 c1, c2 = PillowCanvas((270, 480), (10, 20, 30)), PillowCanvas((270, 480), (10, 20, 30))
                 layer.draw(c1, 1.0, ctx)
