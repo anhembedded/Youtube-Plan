@@ -140,6 +140,9 @@ KNOWN_DEFECTS = {
     "--accel was dropped by video-make and video-scene, and video-frame lacked the option (incident 2026-11-17, PRB-2)": ("test_regression_accel_argument_forwarded_to_compose_video", None),
     "plate map of the US east coast printed `-80°E` on its longitude axis: every degree label was hard-coded east and north (video gulf-of-tonkin-1964 short/en S09, QG-7 ERR-06, 2026-11-19)": ("test_regression_a_western_longitude_is_labelled_west_on_a_paper_plate", None),
     "music bed default 28 dB was hardcoded in builder and broke older projects whose pack range changed to 18-26 dB (incident 2026-11-17, D-132, D-134, PRB-3)": ("test_regression_music_bed_default_level_comes_from_niche_pack", None),
+    "OpenCV alpha edges and non-divisible or extreme shrinking needed coverage (EPIC-039I, 2026-12-03)": ("test_regression_vk155_translucent_edge_keeps_white_rgb_when_shrunk", None),
+    "OpenCV non-divisible and extreme shrinking needed coverage (EPIC-039I, 2026-12-03)": ("test_regression_vk155_non_divisible_shrink_keeps_the_last_source_pixels", None),
+    "OpenCV padding on a thin source needed a bounded regression (EPIC-039I, 2026-12-03)": ("test_regression_vk155_extreme_shrink_padding_is_bounded_by_the_source", None),
 }
 
 

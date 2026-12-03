@@ -98,9 +98,16 @@ def resolve_pack_defaults(scenes: object, defaults: object) -> None:
     """Fill what a layer leaves out from `pack.defaults` (D-196 principle 2, VK-144, VK-154): `fx.<name or code>.<key>` for any effect, `effect.strength`, `effect_params.<name>` (for the named light effects), `react.amount` and `react.property`, `depth.blur_max` and `depth.focus_depth`. A key the layer writes always wins."""
     table = defaults if isinstance(defaults, dict) else {}
     params = table.get("effect_params") if isinstance(table.get("effect_params"), dict) else {}
-    per_fx = {canonical_fx(k): v for k, v in table["fx"].items() if isinstance(v, dict)} if isinstance(table.get("fx"), dict) else {}
+    per_fx: dict[object, dict] = {}
+    if isinstance(table.get("fx"), dict):
+        for name, values in table["fx"].items():
+            if isinstance(values, dict):
+                key = canonical_fx(name)
+                per_fx.setdefault(key, {}).update(values)
     for layer in _walk_layers(scenes):
-        for k, v in per_fx.get(canonical_fx(layer.get("fx")), {}).items():      # whatever any effect leaves out, by name or code (VK-154)
+        effect = layer.get("fx")
+        key = canonical_fx(effect) if isinstance(effect, str) else None
+        for k, v in per_fx.get(key, {}).items():      # whatever any effect leaves out, by name or code (VK-154)
             layer.setdefault(k, v)
         if layer.get("fx") == "effect":
             for k in ("strength",):

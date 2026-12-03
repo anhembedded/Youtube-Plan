@@ -2,10 +2,15 @@
 from __future__ import annotations
 
 import unittest
+from pathlib import Path
+import tempfile
 
 from tests.fakes.doubles import FakeMapSource, make_ctx
 from vidkit.core import PillowCanvas, Theme
 from vidkit.fx import MapJourney, MapPlate
+from vidkit.assets import CachedNaturalEarthSource
+from vidkit.media import LocalFileFingerprintReader
+from vidkit.scene import ReflectiveFingerprinter
 from vidkit.project.impl.layer_factories import JourneyFactory
 from vidkit.project.models.video_build import SceneScope
 
@@ -73,3 +78,33 @@ class TestMapPlateModule(unittest.TestCase):
         plate_spec = {"fx": "FX-08", "style": "plate", "window": [105.0, 125.0, 25.0, 40.0], "title": "Plate"}
         layer_plate = factory.make(plate_spec, scope)
         self.assertIsInstance(layer_plate, MapPlate)
+
+    def test_vk145_external_map_dataset_bytes_change_the_scene_fingerprint(self):
+        """VK-145, B1: explicit GeoJSON outside search directories participates by bytes in the map scene key."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            dataset = root / "outside.geojson"
+            dataset.write_bytes(b'{"features":[]}')
+            source = CachedNaturalEarthSource(cache_dir=root / "cache", search_dirs=(root / "project",))
+            plate = MapPlate((0, 4), (100, 110, 10, 20), map_source=source, land_dataset=str(dataset))
+            before_stat = dataset.stat()
+            before = ReflectiveFingerprinter(file_reader=LocalFileFingerprintReader()).fingerprint(plate)
+            dataset.write_bytes(b'{"features":{}}')
+            import os
+            os.utime(dataset, ns=(before_stat.st_atime_ns, before_stat.st_mtime_ns))
+            after = ReflectiveFingerprinter(file_reader=LocalFileFingerprintReader()).fingerprint(plate)
+            self.assertNotEqual(before, after)
+
+    def test_vk145_map_search_paths_do_not_include_scene_cache_outputs(self):
+        """VK-145, B1: adding a rendered segment under `build/cache/scenes` does not invalidate map inputs."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "land.geojson").write_bytes(b'{"features":[]}')
+            source = CachedNaturalEarthSource(cache_dir=root / "build" / "cache" / "scenes", search_dirs=(root,))
+            plate = MapPlate((0, 4), (100, 110, 10, 20), map_source=source, land_dataset="land.geojson")
+            before = ReflectiveFingerprinter(file_reader=LocalFileFingerprintReader()).fingerprint(plate)
+            output = source.cache_dir / "old-scene.mkv"
+            output.parent.mkdir(parents=True)
+            output.write_bytes(b"rendered segment")
+            after = ReflectiveFingerprinter(file_reader=LocalFileFingerprintReader()).fingerprint(plate)
+            self.assertEqual(before, after)

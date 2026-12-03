@@ -74,6 +74,20 @@ class TestSceneFileReader(unittest.TestCase):
         finally:
             p.unlink()
 
+    def test_non_string_effect_name_is_a_diagnostic_not_a_registry_type_error(self):
+        """VK-149, N7: an unhashable `fx` value is rejected with an actionable validation error."""
+        content = {"pictures": {}, "scenes": [{"name": "SC-1", "layers": [{"fx": ["invalid"]}]}]}
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as f:
+            json.dump(content, f)
+            path = Path(f.name)
+        try:
+            with self.assertRaises(VidkitError) as cm:
+                self.reader.read(path, "en")
+            self.assertIn("fx` must be a string", str(cm.exception))
+            self.assertIn("write an effect name", str(cm.exception))
+        finally:
+            path.unlink()
+
     def test_reports_typo_warnings_with_closest_match(self):
         reporter = DummyReporter()
         content = {

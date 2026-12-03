@@ -281,6 +281,12 @@ class FakeMapSource(MapSource):
     def features(self, dataset: str) -> list[dict]:
         return self._data.get(dataset, [])
 
+    def fingerprint_paths(self, dataset: str) -> tuple[Path, ...]:
+        return ()
+
+    def fingerprint_data(self, dataset: str):
+        return self._data.get(dataset, [])
+
 
 
 class FakeCamera(Camera):

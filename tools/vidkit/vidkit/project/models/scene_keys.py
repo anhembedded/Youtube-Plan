@@ -109,7 +109,7 @@ MUSIC_KEYS: tuple[KeySpec, ...] = (
 )
 
 COMMON_LAYER_KEYS: tuple[KeySpec, ...] = (
-    KeySpec("fx", "string", "Mã hiệu ứng (`FX-01` đến `FX-29`)."),
+    KeySpec("fx", "string", "Mã hiệu ứng (`FX-01` đến `FX-29`).", converted=True),
     KeySpec("source", "string", "Dòng nguồn riêng cho lớp ảnh."),
     KeySpec("span", "span", "Khoảng thời gian hiện `[bắt_đầu, kết_thúc]`."),
     KeySpec("source_y", "number", "Tọa độ dọc dòng nguồn cho lớp này.", converted=True),

@@ -68,7 +68,7 @@ class TestCachedRenderer(unittest.TestCase):
         self.assertEqual([p["cached"] for p in r.plan], [False, False])
 
     def test_verify_mode_draws_everything_and_fails_on_a_segment_that_differs(self):
-        """VK-148: a stored segment that no longer equals the drawn frame stops the build and names the scene and the fix."""
+        """VK-148, N1: a stored segment that no longer equals the drawn frame is deleted before the build stops."""
         store = MemorySegmentStore()
         run(cached(store), video())
         run(cached(store, verify=True), video())
@@ -76,7 +76,18 @@ class TestCachedRenderer(unittest.TestCase):
         store.segments[key][2] = b"\x00" * len(store.segments[key][2])
         with self.assertRaises(RenderError) as cm:
             run(cached(store, verify=True), video())
-        self.assertIn("--scene-cache off", str(cm.exception))
+        self.assertIn("--scene-cache on", str(cm.exception))
+        self.assertFalse(store.contains(key))
+
+    def test_verify_mode_evicts_a_segment_that_ends_before_the_expected_frame_count(self):
+        """VK-148, N1: a truncated segment is removed so the next ordinary build can render it again."""
+        store = MemorySegmentStore()
+        run(cached(store), video())
+        key = next(iter(store.segments))
+        store.segments[key] = store.segments[key][:1]
+        with self.assertRaises(RenderError):
+            run(cached(store, verify=True), video())
+        self.assertFalse(store.contains(key))
 
     def test_a_failure_while_drawing_leaves_no_segment(self):
         """VK-147: a segment is stored only after its last frame, so a crash in the middle never leaves half a scene."""

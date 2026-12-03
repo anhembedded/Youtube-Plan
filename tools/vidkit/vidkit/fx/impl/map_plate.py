@@ -7,10 +7,8 @@ import copy
 import math
 
 from PIL import Image, ImageDraw
-
 from vidkit.core import Canvas, Ctx, MapSource, Rect, Span, VidkitError
-from vidkit.scene import Layer, LayerKind
-
+from vidkit.scene import Layer, LayerKind, SceneError
 from ..contracts.map_style import MapStyle
 from .drawing import fade, measure_spaced
 from .map_axes import draw_graticules, draw_scale_bar, km_per_pixel_x
@@ -37,11 +35,8 @@ def _norm_place(p: dict | tuple) -> dict:
     return {"name": str(p.get("name", "")), "lon": float(p.get("lon", 0.0)), "lat": float(p.get("lat", 0.0)),
             "side": str(p.get("side", "l")), "tier": tier, "note": str(p.get("note", "")).strip()}
 
-
 def _norm_route(pts: Sequence[dict | tuple]) -> tuple[tuple[float, float], ...]:
     return tuple((float(p[0]), float(p[1])) if isinstance(p, (tuple, list)) else (float(p["lon"]), float(p["lat"])) for p in pts)
-
-
 class MapPlate(Layer):
     """Museum map plate with vector coastlines, graticule ticks, neatline and route annotations.
 
@@ -49,7 +44,6 @@ class MapPlate(Layer):
     'image'
     """
     kind = LayerKind.IMAGE
-
     def __init__(self, span: Span | tuple[float, float], window: tuple[float, float, float, float], map_source: MapSource | None = None,
                  places: Sequence[dict | tuple] = (), route: Sequence[dict | tuple] = (), rivers: Sequence[str] = (), border_policy: str = "none",
                  fig: str = "FIG. 1", title: str = "", subtitle: str = "", footer: str = "", source: str = "Natural Earth",
@@ -85,6 +79,24 @@ class MapPlate(Layer):
         if self._region_datasets and self._map_source is None:
             raise VidkitError("region_datasets requires map_source", fix="pass map_source=CachedNaturalEarthSource(...)")
         self._zone_time, self._cache, self._regions_loaded = 0.0, OrderedDict(), None
+
+    def __scene_cache_fingerprint__(self) -> dict:
+        """Exclude mutable draw caches and attach candidate map data paths for VK-145."""
+        fields = {key: value for key, value in vars(self).items() if key not in {"_map_source", "_cache", "_regions_loaded", "_zone_time"}}
+        if self._map_source is not None:
+            datasets = {self._land_dataset, *self._region_datasets}
+            if self._border_policy != "none":
+                datasets.add(self._border_dataset)
+            candidates = {dataset: self._map_source.fingerprint_paths(dataset) for dataset in sorted(datasets)}
+            if any(paths and not any(path.exists() for path in paths) for paths in candidates.values()):
+                raise SceneError("map dataset is missing locally and may be fetched during drawing", scene="map",
+                                 fix="render the map once to fetch its datasets, then rebuild with scene cache")
+            paths = tuple(path for dataset in sorted(datasets) for path in candidates[dataset] if path.exists())
+            fields["_map_data_files"] = paths
+            fields["_map_data"] = tuple((dataset, self._map_source.fingerprint_data(dataset)) for dataset in sorted(datasets))
+        elif isinstance(self._map_source, type(None)):
+            fields["_map_data"] = None
+        return fields
 
     @property
     def span(self) -> Span:

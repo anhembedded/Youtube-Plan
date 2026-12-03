@@ -51,6 +51,16 @@ class CachedNaturalEarthSource(MapSource):
                 return candidate
         return direct if ("/" in dataset or "\\" in dataset) and direct.is_file() else None
 
+    def fingerprint_paths(self, dataset: str) -> tuple[Path, ...]:
+        """Return the candidates `features` may read without scanning unrelated project output folders."""
+        name = str(dataset).strip()
+        direct = Path(name)
+        paths: list[Path | None] = [direct]
+        paths.extend(self._safe_under(folder, name) for folder in self._search_dirs)
+        if not direct.is_absolute() and "/" not in name and "\\" not in name:
+            paths.extend((self._cache_dir / name, self._safe_under(self._cache_dir, name)))
+        return tuple(dict.fromkeys(Path(path) for path in paths if path is not None))
+
     def _fetch_dataset(self, target: Path, dataset: str) -> None:
         self._cache_dir.mkdir(parents=True, exist_ok=True)
         url = self._base_url + dataset

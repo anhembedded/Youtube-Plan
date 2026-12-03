@@ -25,6 +25,9 @@ class MemorySegmentStore(SegmentStore):
     def contains(self, key):
         return key in self.segments
 
+    def delete(self, key):
+        self.segments.pop(key, None)
+
     def writer(self, key, composition):
         return _MemoryWriter(self, key)
 

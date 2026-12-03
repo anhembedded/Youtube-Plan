@@ -8,6 +8,7 @@ import types
 from pathlib import Path
 
 from ..contracts.scene_fingerprinter import SceneFingerprinter
+from ..contracts.file_fingerprint_reader import FileFingerprintReader
 from ..models.errors import UnfingerprintableError
 
 __all__ = ["ReflectiveFingerprinter"]
@@ -26,8 +27,8 @@ class ReflectiveFingerprinter(SceneFingerprinter):
     False
     """
 
-    def __init__(self, scene_name: str = "") -> None:
-        self._scene = scene_name
+    def __init__(self, scene_name: str = "", file_reader: FileFingerprintReader | None = None) -> None:
+        self._scene, self._file_reader = scene_name, file_reader
 
     def fingerprint(self, subject: object) -> str:
         digest = hashlib.sha256()
@@ -42,7 +43,7 @@ class ReflectiveFingerprinter(SceneFingerprinter):
     def _tag(digest, tag: bytes, payload: bytes) -> None:
         digest.update(tag + struct.pack("<I", len(payload)) + payload)
 
-    def _leaf(self, o: object, digest) -> bool:
+    def _leaf(self, o: object, digest, path: str) -> bool:
         """Hash `o` when it is a plain value; return whether it was."""
         if o is None:
             self._tag(digest, b"n", b"")
@@ -53,7 +54,13 @@ class ReflectiveFingerprinter(SceneFingerprinter):
         elif isinstance(o, enum.Enum):
             self._tag(digest, b"e", f"{type(o).__qualname__}.{o.name}".encode())
         elif isinstance(o, Path):
-            self._tag(digest, b"p", self._file_text(o).encode())
+            if self._file_reader is None:
+                raise self._refuse(path, f"a path ({o}) without an injected file fingerprint reader")
+            try:
+                snapshot = self._file_reader.fingerprint_path(o)
+            except OSError as exc:
+                raise self._refuse(path, f"a path ({o}) that cannot be fingerprinted: {exc}") from exc
+            self._tag(digest, b"p", f"{o.as_posix()}|{snapshot}".encode())
         elif hasattr(o, "tobytes") and hasattr(o, "size") and hasattr(o, "mode"):                 # a Pillow image
             self._tag(digest, b"i", f"{o.size}{o.mode}".encode() + hashlib.sha256(o.tobytes()).digest())
         elif hasattr(o, "tobytes") and hasattr(o, "dtype") and hasattr(o, "shape"):                # a numpy array
@@ -62,19 +69,8 @@ class ReflectiveFingerprinter(SceneFingerprinter):
             return False
         return True
 
-    @staticmethod
-    def _file_text(path: Path) -> str:
-        """The path and, for a file, its size and modification time (the same convention as the footage and motion caches); a folder counts by its name only."""
-        try:
-            if path.is_file():
-                stat = path.stat()
-                return f"{path.as_posix()}|{stat.st_size}|{stat.st_mtime_ns}"
-        except OSError:
-            pass
-        return path.as_posix()
-
     def _walk(self, o: object, digest, seen: dict[int, int], path: str) -> None:
-        if self._leaf(o, digest):
+        if self._leaf(o, digest, path):
             return
         if isinstance(o, (list, tuple)):
             self._tag(digest, b"l", str(len(o)).encode())
@@ -99,7 +95,8 @@ class ReflectiveFingerprinter(SceneFingerprinter):
             self._tag(digest, b"@", str(seen[id(o)]).encode())
             return
         seen[id(o)] = len(seen)
-        attrs = self._attributes(o)
+        fingerprint_data = getattr(o, "__scene_cache_fingerprint__", None)
+        attrs = {"scene_cache_fingerprint": fingerprint_data()} if callable(fingerprint_data) else self._attributes(o)
         if attrs is None:
             raise self._refuse(path, f"an object of type {type(o).__qualname__} with no readable attributes")
         self._tag(digest, b"o", f"{type(o).__module__}.{type(o).__qualname__}".encode())

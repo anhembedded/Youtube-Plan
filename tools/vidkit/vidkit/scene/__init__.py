@@ -4,6 +4,7 @@ from .contracts.layer_motion import LayerMotion
 from .contracts.parent_registry import ParentRegistry
 from .contracts.scene import Scene
 from .contracts.scene_fingerprinter import SceneFingerprinter
+from .contracts.file_fingerprint_reader import FileFingerprintReader
 from .contracts.scheduler import Scheduler
 from .contracts.transition import Transition
 from .impl.adjustment_layer import AdjustmentLayer
@@ -30,4 +31,4 @@ from .models.parent_link import ParentLink
 from .models.slots import Join, PlacedLayer, Slot
 
 __all__ = ["AdjustSpec", "AdjustmentLayer", "AnimatedLayer", "ComposedMotion", "grow_alpha", "join_alpha", "split_alpha", "Crossfade", "CumulativeBoundary", "DissolveLayer", "FnLayer", "GroupLayer", "Join", "KeyframeLayerMotion", "Layer", "LayerKind", "LayerMotion", "LayeredScene", "MaskedLayer", "NullLayer", "ParentLink", "ParentRegistry", "ParentedMotion", "PerSceneRounding", "PlacedLayer", "StandardParentRegistry",
-           "ReflectiveFingerprinter", "Scene", "SceneError", "SceneFingerprinter", "UnfingerprintableError", "SceneSlice", "Scheduler", "SequentialScene", "Slot", "Transition", "named_motion_keys"]
+           "ReflectiveFingerprinter", "Scene", "SceneError", "SceneFingerprinter", "FileFingerprintReader", "UnfingerprintableError", "SceneSlice", "Scheduler", "SequentialScene", "Slot", "Transition", "named_motion_keys"]

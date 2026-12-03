@@ -7,7 +7,7 @@ from tests.module.architecture.source_tree import MODULES, imports, module_of, t
 ALLOWED = {
     "core": set(), "scene": {"core"}, "fx": {"core", "scene"}, "niche": {"core", "scene", "fx"}, "qa": {"core", "scene"},
     "intent": {"core", "scene", "fx"},
-    "render": {"core", "scene"}, "assets": {"core", "niche"}, "media": {"core", "render", "qa", "audio"}, "audio": {"core"},
+    "render": {"core", "scene"}, "assets": {"core", "niche"}, "media": {"core", "render", "qa", "audio", "scene"}, "audio": {"core"},
     "project": set(MODULES) - {"project"},
 }
 ADAPTERS = {"media", "assets"}                        # concrete adapters: only `project` may import them (`audio` declares the ports `media` implements, so `media` imports it)

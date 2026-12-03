@@ -1,12 +1,11 @@
 import subprocess
 import sys
-import tempfile
 import unittest
 from pathlib import Path
 
 from PIL import Image
 
-from vidkit.scene import ReflectiveFingerprinter, SceneError, UnfingerprintableError
+from vidkit.scene import FileFingerprintReader, ReflectiveFingerprinter, SceneError, UnfingerprintableError
 
 REPO = Path(__file__).resolve().parents[3]
 
@@ -16,9 +15,18 @@ class Holder:
         self.__dict__.update(attrs)
 
 
+class FakeFileFingerprintReader(FileFingerprintReader):
+    def __init__(self):
+        self.values = {}
+
+    def fingerprint_path(self, path):
+        return self.values.get(path, "unchanged")
+
+
 class TestReflectiveFingerprinter(unittest.TestCase):
     def setUp(self):
-        self.fp = ReflectiveFingerprinter("SC-1")
+        self.reader = FakeFileFingerprintReader()
+        self.fp = ReflectiveFingerprinter("SC-1", self.reader)
 
     def test_equal_content_gives_equal_fingerprints_and_any_change_gives_another(self):
         """VK-145: the same parts hash alike; a number, a text, a class or a picture byte that differs changes it; dict order does not."""
@@ -39,17 +47,20 @@ class TestReflectiveFingerprinter(unittest.TestCase):
         self.assertIn("SC-1", text)
         self.assertIsInstance(cm.exception, SceneError)
 
-    def test_a_file_counts_by_its_size_and_time_a_folder_by_its_name(self):
-        """VK-145: editing a file a layer points at changes the fingerprint; the content of a folder is not read."""
-        with tempfile.TemporaryDirectory() as tmp:
-            f = Path(tmp) / "clip.bin"
-            f.write_bytes(b"a")
-            before = self.fp.fingerprint(Holder(path=f, folder=Path(tmp)))
-            f.write_bytes(b"abc")
-            self.assertNotEqual(before, self.fp.fingerprint(Holder(path=f, folder=Path(tmp))))
-            again = self.fp.fingerprint(Holder(folder=Path(tmp)))
-            (Path(tmp) / "other.txt").write_text("x")
-            self.assertEqual(again, self.fp.fingerprint(Holder(folder=Path(tmp))))
+    def test_file_and_directory_snapshots_are_supplied_by_the_injected_port(self):
+        """VK-145, code rules 2.4: scene hashes injected snapshots and does no filesystem access itself."""
+        file, folder = Path("clip.bin"), Path("clip-frames")
+        before = self.fp.fingerprint(Holder(path=file, folder=folder))
+        self.reader.values[file] = "changed-file"
+        self.assertNotEqual(before, self.fp.fingerprint(Holder(path=file, folder=folder)))
+        self.reader.values[folder] = "changed-directory"
+        self.assertNotEqual(before, self.fp.fingerprint(Holder(path=file, folder=folder)))
+
+    def test_a_path_without_an_injected_reader_is_refused_with_its_pointer(self):
+        """VK-145, N2: missing filesystem capability prevents caching and identifies the path field."""
+        with self.assertRaises(UnfingerprintableError) as cm:
+            ReflectiveFingerprinter().fingerprint(Holder(clip=Path("clip")))
+        self.assertIn("subject.clip", str(cm.exception))
 
     def test_shared_and_cyclic_parts_are_hashed_without_looping(self):
         """VK-145: an object that holds itself, or two parents that share a child, hash fine and differently from unshared copies."""

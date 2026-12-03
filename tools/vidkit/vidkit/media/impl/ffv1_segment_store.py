@@ -83,6 +83,9 @@ class Ffv1SegmentStore(SegmentStore):
     def contains(self, key: str) -> bool:
         return self._path(key).is_file()
 
+    def delete(self, key: str) -> None:
+        self._path(key).unlink(missing_ok=True)
+
     def writer(self, key: str, composition: Composition) -> SegmentWriter:
         self.folder.mkdir(parents=True, exist_ok=True)
         part = self.folder / f"{key}.mkv.part"

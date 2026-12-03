@@ -29,6 +29,8 @@ class DictRegistry(Registry[T]):
         self._items[name] = (factory, tuple(samples))
 
     def get(self, name: str) -> Callable[..., T]:
+        if not isinstance(name, str):
+            raise VidkitError(f"a registry name must be text, not {type(name).__name__}", fix="pass one of the registered text names")
         if name not in self._items:
             raise VidkitError(f"{name!r} is not registered", fix="use one of: " + ", ".join(self.names()))
         return self._items[name][0]

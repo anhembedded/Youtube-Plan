@@ -12,6 +12,7 @@ from vidkit.core import VidkitError
 from .console_reporter import ConsoleReporter
 from .output_mode import add_json_argument
 from .reverse_scene_migrator import ReverseSceneMigrator
+from .fx_names import canonical_fx
 
 __all__ = ["add_migrate_arguments", "infer_pack_and_registry", "run_video_scenes_migrate"]
 
@@ -54,11 +55,12 @@ def infer_pack_and_registry(scenes: list[dict], data: dict, picture_dir: Path) -
             if layer.get("picture") in table and layer["picture"] not in pics and (picture_dir / table[layer["picture"]]).exists():
                 with Image.open(picture_dir / table[layer["picture"]]) as im:
                     pics[layer["picture"]] = {"size": list(im.size)}
-            if layer.get("fx") in ("FX-19", "credit-line") and "credit" not in pack:
+            effect = canonical_fx(layer.get("fx")) if isinstance(layer.get("fx"), str) else None
+            if effect == "FX-19" and "credit" not in pack:
                 pack["credit"] = {k: layer[k] for k in ("y", "x", "size", "country") if k in layer}
-            if layer.get("fx") in ("FX-07", "card") and "card" not in pack:
+            if effect == "FX-07" and "card" not in pack:
                 pack["card"] = {k: layer[k] for k in ("y", "size", "column", "opacity", "panel") if k in layer}
-            if layer.get("fx") in ("FX-19", "credit-line"):
+            if effect == "FX-19":
                 credits.setdefault(str(layer.get("text", "")), {k: layer.get(k, "") for k in ("category", "badge", "text")})
     return pack, reg
 

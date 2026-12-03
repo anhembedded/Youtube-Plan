@@ -33,14 +33,19 @@ class CvImageWarper(ImageWarper):
     def warp(self, transform: Transform, image: Image.Image, size: tuple[int, int]) -> Image.Image:
         if cv2 is None or not isinstance(transform, Affine):
             return self._fallback.warp(transform, image, size)
-        arr = np.asarray(image.convert("RGBA"))
+        arr = cv2.cvtColor(np.asarray(image.convert("RGBA")), cv2.COLOR_RGBA2mRGBA)
         det = transform.a * transform.e - transform.b * transform.d
-        factor = int(1 / abs(det) ** 0.5) if det else 1
+        # Reduce independently on each axis; a narrow image can still need
+        # substantial reduction along its long axis.
+        fx = min(max(1, int(1 / max(abs(transform.a), abs(transform.d), 1e-12))), arr.shape[1])
+        fy = min(max(1, int(1 / max(abs(transform.b), abs(transform.e), 1e-12))), arr.shape[0])
         m = transform
-        if factor >= 2:
-            arr = cv2.resize(arr, (max(1, arr.shape[1] // factor), max(1, arr.shape[0] // factor)), interpolation=cv2.INTER_AREA)
-            m = Affine.scale(factor).then(transform)
+        if fx >= 2 or fy >= 2:
+            h, w = arr.shape[:2]
+            out_w, out_h = max(1, (w + fx - 1) // fx), max(1, (h + fy - 1) // fy)
+            arr = cv2.resize(arr, (out_w, out_h), interpolation=cv2.INTER_AREA)
+            m = Affine.scale(w / out_w, h / out_h).then(transform)
         inv = m.inverse()
         matrix = np.array([[inv.a, inv.b, inv.c + 0.5 * (inv.a + inv.b - 1)], [inv.d, inv.e, inv.f + 0.5 * (inv.d + inv.e - 1)]], dtype=np.float64)   # Pillow maps pixel centres, OpenCV pixel corners
-        out = cv2.warpAffine(cv2.cvtColor(arr, cv2.COLOR_RGBA2mRGBA), matrix, size, flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_CONSTANT, borderValue=0)
+        out = cv2.warpAffine(arr, matrix, size, flags=cv2.INTER_CUBIC | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_CONSTANT, borderValue=0)
         return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_mRGBA2RGBA), "RGBA")

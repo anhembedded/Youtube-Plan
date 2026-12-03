@@ -102,9 +102,24 @@ class CachedSceneRenderer(FrameSceneRenderer):
             raise
 
     def _compare(self, key: str, name: str, scene: SequentialScene, frames: int, live: Iterator[bytes]) -> Iterator[bytes]:
-        for i, stored in enumerate(self._store.read(key, scene.composition, frames)):
+        try:
+            stored_frames = iter(self._store.read(key, scene.composition, frames))
+        except (RenderError, StopIteration):
+            self._store.delete(key)
+            raise
+        for i in range(frames):
+            try:
+                stored = next(stored_frames)
+            except StopIteration as exc:
+                self._store.delete(key)
+                raise RenderError(f"the cached segment of {name} has fewer than {frames} frames", scene=name,
+                                  fix="the invalid segment was removed; rebuild this scene with --scene-cache on") from exc
+            except RenderError:
+                self._store.delete(key)
+                raise
             raw = next(live)
             if hashlib.sha256(raw).digest() != hashlib.sha256(stored).digest():
+                self._store.delete(key)
                 raise RenderError(f"the cached segment of {name} differs from the drawn frame {i} of that scene", scene=name,
-                                  fix="the fingerprint misses an input: report it, and build with --scene-cache off until it is fixed")
+                                  fix="the fingerprint misses an input: report it and rebuild this scene with --scene-cache on")
             yield raw

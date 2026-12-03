@@ -152,7 +152,11 @@ class SceneFileReader(SceneReader):
         return CameraSpec(name, picture, tuple(keys), ease, through)
 
     def _parse_layer(self, spec: dict, idx: int, scene: str, file: str, diags: list[Diagnostic]) -> BaseLayerSpec:
-        fx = canonical_fx(spec.get("fx", ""))
+        raw_fx = spec.get("fx", "")
+        if not isinstance(raw_fx, str):
+            diags.append(Diagnostic("error", file, scene, idx, "fx", "layer `fx` must be a string", "write an effect name such as `micro-push` or a code such as `FX-01`"))
+            return BaseLayerSpec("unknown")
+        fx = canonical_fx(raw_fx)
         if not fx:
             diags.append(Diagnostic("error", file, scene, idx, "fx", "layer entry missing 'fx'", "add 'fx': a name such as 'micro-push' or a code such as 'FX-01'"))
             return BaseLayerSpec("unknown")

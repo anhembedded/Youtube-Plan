@@ -47,6 +47,13 @@ class LazyMotionFootageClip(FootageClip):
     def layout_boxes(self) -> tuple[dict, ...]:
         return self._boxes
 
+    def __scene_cache_fingerprint__(self) -> dict:
+        # The cache's LRU metadata changes on every hit; only request inputs and
+        # the resolved frame paths/content belong in the scene key.
+        return {"request": self._request, "first": self._first, "count": self._count,
+                "size": self._size, "fps": self._fps, "rgba": self._rgba,
+                "boxes": self._boxes, "resolved": self._resolved, "still_only": self.still_only}
+
     def _load_png(self, path: Path) -> Image.Image:
         try:
             with Image.open(path) as im:

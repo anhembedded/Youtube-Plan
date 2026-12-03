@@ -11,6 +11,7 @@ from PIL import Image
 from vidkit.intent import DefaultIntentExpander, expansion_to_dict, parse_intent_pack, parse_intent_scene, parse_video_registry
 from vidkit.project import main
 from vidkit.project.impl.reverse_scene_migrator import ReverseSceneMigrator
+from vidkit.project.impl.video_scenes_migrate_cli import infer_pack_and_registry
 
 PACK = {"credit": {"y": 0.045, "x": 0.035, "size": 24, "country": "VN"}, "card": {"y": 0.76, "size": 34, "column": [0.14, 0.86], "opacity": 0.94, "panel": True}}
 REGISTRY = {"pictures": {"VA-01": {"size": [2048, 1152]}}, "credits": {"Photo credit": {"category": "photo", "badge": "", "text": "Photo credit"}}}
@@ -50,6 +51,15 @@ class TestReverseSceneMigrator(unittest.TestCase):
         before = json.dumps(old, sort_keys=True)
         ReverseSceneMigrator().migrate(old, PACK, REGISTRY)
         self.assertEqual(before, json.dumps(old, sort_keys=True))
+
+    def test_new_effect_names_still_infer_the_card_and_credit_pack_defaults(self):
+        """VK-149, VK-153, N6: canonical effect names retain the pack metadata required for reverse migration."""
+        scenes = [{"layers": [{"fx": "info-card", "y": 0.8, "size": 30},
+                               {"fx": "source-tag", "text": "Credit", "x": 0.1, "country": "VN"}]}]
+        pack, registry = infer_pack_and_registry(scenes, {"pack": {}, "registry": {}}, Path("images"))
+        self.assertEqual(pack["card"], {"y": 0.8, "size": 30})
+        self.assertEqual(pack["credit"], {"x": 0.1, "country": "VN"})
+        self.assertIn("Credit", registry["credits"])
 
     def test_command_reports_without_writing(self):
         with tempfile.TemporaryDirectory() as tmp:

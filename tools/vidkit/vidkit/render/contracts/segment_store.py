@@ -33,12 +33,16 @@ class SegmentStore(ABC):
     """Keeps frames of scenes without loss under a key, so an unchanged scene is read back instead of drawn again.
 
     >>> sorted(SegmentStore.__abstractmethods__)
-    ['clear', 'contains', 'prune', 'read', 'writer']
+    ['clear', 'contains', 'delete', 'prune', 'read', 'writer']
     """
 
     @abstractmethod
     def contains(self, key: str) -> bool:
         """Whether a finished segment is stored under `key`."""
+
+    @abstractmethod
+    def delete(self, key: str) -> None:
+        """Remove the segment under `key`, if present."""
 
     @abstractmethod
     def writer(self, key: str, composition: Composition) -> SegmentWriter:

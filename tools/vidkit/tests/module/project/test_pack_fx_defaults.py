@@ -21,3 +21,10 @@ class TestPackFxDefaults(unittest.TestCase):
             scenes = [{"layers": [{"fx": "FX-01"}]}]
             resolve_pack_defaults(scenes, table)
             self.assertEqual(scenes, [{"layers": [{"fx": "FX-01"}]}])
+
+    def test_vk154_alias_and_code_defaults_merge_and_invalid_layer_values_do_not_crash(self):
+        """VK-154, N7: an alias and its code contribute distinct defaults; an unhashable invalid `fx` reaches later validation."""
+        scenes = [{"layers": [{"fx": "FX-01"}, {"fx": ["invalid"]}]}]
+        resolve_pack_defaults(scenes, {"fx": {"micro-push": {"dz": 0.2}, "FX-01": {"max_zoom": 2}}})
+        self.assertEqual(scenes[0]["layers"][0], {"fx": "FX-01", "dz": 0.2, "max_zoom": 2})
+        self.assertEqual(scenes[0]["layers"][1], {"fx": ["invalid"]})

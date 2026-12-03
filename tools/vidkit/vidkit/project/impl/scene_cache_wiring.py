@@ -7,7 +7,7 @@ import subprocess
 from pathlib import Path
 
 from vidkit.core import FONT_ROLES, Ctx, VidkitError
-from vidkit.media import Ffv1SegmentStore
+from vidkit.media import Ffv1SegmentStore, LocalFileFingerprintReader
 from vidkit.render import CachedSceneRenderer, MonotonicStopwatch, RangeFrameSource, SceneRenderer
 from vidkit.scene import ReflectiveFingerprinter
 
@@ -62,7 +62,8 @@ def scene_cache_salt(ctx: Ctx, quality: str, sampler: str, blender: str) -> str:
     True
     """
     from vidkit import __version__
-    theme = ReflectiveFingerprinter().fingerprint((ctx.theme, [] if ctx.fonts is None else _font_files(ctx)))
+    reader = LocalFileFingerprintReader()
+    theme = ReflectiveFingerprinter(file_reader=reader).fingerprint((ctx.theme, [] if ctx.fonts is None else _font_files(ctx)))
     text = type(ctx.text).__name__ if ctx.text is not None else "-"
     warper = type(ctx.warper).__name__ if ctx.warper is not None else "-"
     return "|".join((__version__, platform.python_version(), _library_versions(), _ffmpeg_version(), quality, f"{sampler}/{blender}/{text}/{warper}", theme))
@@ -77,7 +78,7 @@ def cached_renderer(inner: SceneRenderer, folder: Path, salt: str, max_gb: float
     """
     if not isinstance(inner, RangeFrameSource):
         return inner
-    return CachedSceneRenderer(stopwatch, inner, Ffv1SegmentStore(folder), ReflectiveFingerprinter(), salt, int(max_gb * 2**30), verify)
+    return CachedSceneRenderer(stopwatch, inner, Ffv1SegmentStore(folder), ReflectiveFingerprinter(file_reader=LocalFileFingerprintReader()), salt, int(max_gb * 2**30), verify)
 
 
 def with_scene_cache(options, ctx: Ctx, renderer: SceneRenderer, reporter) -> SceneRenderer:
