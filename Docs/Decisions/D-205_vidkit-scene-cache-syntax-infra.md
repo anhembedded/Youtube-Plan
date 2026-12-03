@@ -2,8 +2,8 @@
 
 **Scope:** [EPIC-039](../../Tasks/epics/EPIC-039_vidkit-scene-cache-syntax-infra/README.md)
 **Date:** 2026-12-03
-**Status:** Proposed
-**Decided by:** Pending — [EPIC-039A](../../Tasks/epics/EPIC-039_vidkit-scene-cache-syntax-infra/completed/EPIC-039A_design-cache-syntax-infra.md) viết (2026-12-03), [EPIC-039B](../../Tasks/epics/EPIC-039_vidkit-scene-cache-syntax-infra/incomplete/EPIC-039B_review-design.md) rà; owner trả lời Q-051 đến Q-054
+**Status:** Proposed (owner đã trả lời Q-051 đến Q-054; chờ rà lại bản sửa ở EPIC-039B)
+**Decided by:** Pending — [EPIC-039A](../../Tasks/epics/EPIC-039_vidkit-scene-cache-syntax-infra/completed/EPIC-039A_design-cache-syntax-infra.md) viết (2026-12-03), [EPIC-039B](../../Tasks/epics/EPIC-039_vidkit-scene-cache-syntax-infra/incomplete/EPIC-039B_review-design.md) rà; owner đã trả lời Q-051 đến Q-054 (SRC-548)
 **Answers (optional):** SRC-547
 
 | Label | Meaning |
@@ -104,13 +104,14 @@ Cổng là lớp trừu tượng ở `contracts/`, tiêm qua hàm khởi tạo, 
 4. Chuyển video: chỉ video **đang làm**; video owner đã duyệt giữ nguyên tệp cho tới khi owner đồng ý chuyển (Q-052), và đã chuyển thì băm khung bằng nhau (CR-5).
 5. H (nếu owner duyệt Q-054) rồi I: đo lại cả lần dựng và so với bảng ước ở §2.4.
 
-## 4. Câu hỏi mở cho owner
-| ID | Câu hỏi | Khuyến nghị |
+## 4. Quyết định của owner (SRC-548, 2026-12-03)
+🟢 *"51 ok. 52 doi 1 video ngan  gan nhat de kiem tra di. 53 doi ten het luon nhe. 54  duyet."*
+| ID | Quyết định | Hệ quả cho thiết kế |
 | :--- | :--- | :--- |
-| [Q-051](../README.md#5-open-question-register) | Hệ đơn vị của tệp cảnh: tỉ lệ khung hay pixel tham chiếu | Tỉ lệ khung (đổi khổ dọc không hỏng) |
-| [Q-052](../README.md#5-open-question-register) | Chuyển các video owner đã duyệt sang cách viết mới | Không, trừ video đang làm; chuyển khi owner muốn |
-| [Q-053](../README.md#5-open-question-register) | Đổi `FX-nn` thành tên trong tài liệu kênh | Không đổi tài liệu cũ; chỉ tệp cảnh và tài liệu vidkit |
-| [Q-054](../README.md#5-open-question-register) | Cho `Affine.warp` dùng OpenCV (hình đổi trung bình 0,2 đến 0,5 trên 255; ghi lại ảnh vàng) | Duyệt; không thêm gói mới |
+| Q-051 | Tỉ lệ khung hình là hệ đơn vị của tệp cảnh | VK-150 như §3.2 |
+| Q-052 | Chuyển thử **một video ngắn gần nhất**, không chuyển hàng loạt | EPIC-039G chọn video đó và kiểm băm khung bằng nhau; các video đã duyệt khác giữ nguyên |
+| Q-053 | Đổi `FX-nn` thành tên **ở mọi nơi**, kể cả tài liệu kênh và niche | EPIC-039E thêm bước đổi tài liệu bằng lệnh chuyển (có `--check`); mã `FX-nn` vẫn đọc được trong tệp cảnh; guard giữ liên kết |
+| Q-054 | Duyệt OpenCV cho làm méo ảnh | EPIC-039H mở; ảnh vàng ghi lại có lý do |
 
 ## 5. Giới hạn
 - Nhãn: mọi số đo ở §1, §2.1 và §2.3 là **Fact của người đo, mức L2, 2 lần dựng trên một máy phiên** (không có SRC riêng; bằng chứng là S1); số "6 đến 10 lần" là cận trên (chưa tính chuyển Pillow sang numpy); "1734 chỗ `FX-nn`" là đếm trên `Docs/` ngày 2026-12-03; cỡ ffv1 chưa đo (1632 khung RGB thô khoảng 10,2 GB; trần "e.g. 8 GB" chỉ đúng nếu ffv1 nén tốt hơn 25%: đo ở EPIC-039D trước khi chọn).

@@ -80,3 +80,6 @@ PRB-2 của A: hiệu ứng gọi bằng số, pixel trộn tỉ lệ, mặc đ�
 | 4 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
 
 - **Independent review:** Pending — EPIC-039I
+
+## Resume (optional; while unfinished)
+Owner đã trả lời (SRC-548, 2026-12-03, D-205 §4): Q-053 đổi `FX-nn` thành tên ở mọi nơi, kể cả tài liệu kênh và niche (khoảng 256 tệp `.md` dưới `Docs/` nhắc `FX-nn`); đưa bước đổi tài liệu (lệnh chuyển có `--check`, guard giữ liên kết) vào phạm vi khi Planner điền DoR. Q-051: tỉ lệ khung hình. Chưa làm: DoR, chờ EPIC-039B rà lại.

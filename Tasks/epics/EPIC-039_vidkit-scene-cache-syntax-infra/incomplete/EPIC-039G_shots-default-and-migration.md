@@ -81,3 +81,6 @@ Soát 2026-12-03: 1734 chỗ `"fx": "FX-nn"`, 0 tệp video dùng `shots`; quy t
 | 4 | đếm khóa | có số | Not done | Not done |
 
 - **Independent review:** Pending — EPIC-039I
+
+## Resume (optional; while unfinished)
+Owner đã trả lời (SRC-548, 2026-12-03, D-205 §4): Q-052 chỉ chuyển thử **một video ngắn gần nhất** để kiểm tra (băm khung trước và sau bằng nhau), không chuyển hàng loạt. Planner chọn video đó khi điền DoR (cần xác định "ngắn gần nhất" từ `Videos/` của các niche). Chưa làm: DoR, chờ E, F.

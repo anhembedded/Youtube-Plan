@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — thêm bộ vẽ hoặc bộ lọc mới sau cổng có sẵn, giữ ảnh vàng
-**Readiness:** Blocked — chờ kết quả EPIC-039C và owner trả lời các câu hỏi gói mới
+**Readiness:** Blocked — owner đã duyệt OpenCV cho `Affine.warp` (Q-054, SRC-548); còn chờ EPIC-039B qua rà lại và EPIC-039D, rồi Planner điền DoR
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🟡 — bộ vẽ mới cho hình khác ảnh vàng
 **Size:** L
