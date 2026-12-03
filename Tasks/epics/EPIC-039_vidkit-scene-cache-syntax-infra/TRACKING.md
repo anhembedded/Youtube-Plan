@@ -1,7 +1,7 @@
 # EPIC-039 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🔵 Planned
+- **Status:** ✅ Done
 - **Target completion:** None — no deadline (Clarify C4).
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -50,9 +50,9 @@ gantt
 | [EPIC-039B](completed/EPIC-039B_review-design.md) | Ra doc lap thiet ke | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
 | [EPIC-039C](completed/EPIC-039C_spike-infrastructure.md) | Do lop nen thay the | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
 | [EPIC-039D](completed/EPIC-039D_scene-cache.md) | Dung lai theo canh | `main` / không PR | 🔴 | ✅ Done | 2026-12-03 |
-| [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Ten hieu ung, don vi, mac dinh | `main` / không PR | 🟡 | 🟡 In progress | — |
-| [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Moc theo loi doc | `main` / không PR | 🟡 | 🟡 In progress | — |
-| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh (bo chuyen canh cu, D-209) | `main` / không PR | 🔴 | 🟡 In progress | bỏ chuyển cảnh cũ (D-209); còn TUTORIAL |
+| [EPIC-039E](completed/EPIC-039E_names-units-defaults.md) | Ten hieu ung, don vi, mac dinh | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
+| [EPIC-039F](completed/EPIC-039F_narration-time-anchors.md) | Moc theo loi doc | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
+| [EPIC-039G](completed/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh (bo chuyen canh cu, D-209) | `main` / không PR | 🔴 | ✅ Done | 2026-12-03 |
 | [EPIC-039H](completed/EPIC-039H_adopt-infrastructure.md) | Dua lop nen vao vidkit | `main` / không PR | 🟡 | ✅ Done | 2026-12-03 |
 | [EPIC-039I](completed/EPIC-039I_review-and-remeasure.md) | Ra doc lap va do lai | `main` / không PR | 🟡 | ✅ Done | — |
 

@@ -1,9 +1,9 @@
 # EPIC-039E — Cú pháp cảnh: hiệu ứng có tên, một hệ đơn vị, trường `note`, mặc định ở gói
 
-**Status:** 🟡 In progress (AC1 đến AC4 xong; chờ rà độc lập ở EPIC-039I)
+**Status:** ✅ Done (2026-12-03)
 **Task type:** Execution
 **Reasoning demand:** Medium — đổi giản đồ nhưng giữ khóa cũ dùng được
-**Readiness:** Ready — AC1, AC3, AC4 đã thực hiện; AC2 (một hệ đơn vị) bị chặn ở thiết kế, xem Resume
+**Readiness:** Ready — đã thực hiện
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🟡 — đổi đơn vị làm lệch vị trí trong video cũ
 **Size:** M

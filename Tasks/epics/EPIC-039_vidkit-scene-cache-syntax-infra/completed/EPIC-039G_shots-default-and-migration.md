@@ -1,6 +1,6 @@
 # EPIC-039G — `shots` thành cách viết mặc định (lệnh chuyển cảnh cũ đã bỏ, D-209)
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-03)
 **Task type:** Execution
 **Reasoning demand:** High — chuyển hàng nghìn khóa thô mà hình không đổi
 **Readiness:** Ready — D-205 §3.3 (VK-153): lệnh chuyển chỉ giữ cảnh mở lại giống hệt

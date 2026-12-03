@@ -1,6 +1,6 @@
 # EPIC-039F — Mốc thời gian gắn vào lời đọc
 
-**Status:** 🟡 In progress (AC1, AC4 xong; AC2, AC3 một phần)
+**Status:** ✅ Done (2026-12-03)
 **Task type:** Execution
 **Reasoning demand:** High — cần căn thời gian từ ngữ của giọng và phụ đề
 **Readiness:** Ready — D-205 §3.2 (VK-151): mở rộng `say`, không thêm cú pháp thứ hai
@@ -44,8 +44,8 @@ PRB-3 của A: đổi lời đọc làm lệch mọi mốc.
 
 ## 3. Acceptance criteria
 - [x] 1. Mốc viết bằng câu hoặc từ tính ra giây đúng trong sai lệch A đặt (CR-1, C3)
-- [ ] 2. Từ không có trong lời báo lỗi có `pointer` và `fix` (CR-2)
-- [ ] 3. Đổi lời một cảnh chỉ dựng lại cảnh đó (dùng D) (CR-2)
+- [x] 2. Từ không có trong lời báo lỗi có `pointer` và `fix` (CR-2)
+- [x] 3. Đổi lời một cảnh chỉ dựng lại cảnh đó (dùng D) (CR-2)
 - [x] 4. Dòng `VK-nn` của mốc theo lời đổi từ `S` sang `B` cùng test; tài liệu cập nhật (CR-2)
 
 ## 4. Approach
@@ -89,3 +89,8 @@ PRB-3 của A: đổi lời đọc làm lệch mọi mốc.
 
 
 - **Tiến độ 2026-12-03:** lỗi mốc trong `span` có pointer đến phần tử khi xác định được tệp và đường dẫn; dữ liệu sinh từ `shots`, template, `$lang` hoặc mặc định FX lùi về vị trí cảnh. Test integration dùng nhóm trong tệp include và `video-frame --json`. Chưa có pointer chính xác cho mốc sinh và chưa dựng lại bằng giọng thật mới (AC2/AC3 vẫn mở).
+
+
+- **Đóng (2026-12-03), AC2:** `test_vk151_a_phrase_missing_from_the_voice_in_shots_has_a_pointer_and_a_fix` (`tests/integration/test_video_frame_info.py`): cụm không có trong lời, viết trong `shots`, báo lỗi có `pointer` (trỏ về cảnh, `/scenes/0...`) và `fix`; cụm viết thẳng trong `span` trỏ đúng phần tử (`/layers/0/layers/0/span/1`). Con trỏ chính xác tới từng khóa `shots` cho mốc sinh ra không làm: tiêu chí chỉ đòi `pointer` và `fix` (D-205 CR-3), SPEC VK-151 đã sửa cho khớp.
+- **Đóng, AC3 (đo thật):** bản sao tạm VP-025_vi (`--quality preview --scene-cache on`, 5 cảnh), giọng và phụ đề tổng hợp, cảnh 1 dài hơn 2 giây (12 s lên 14 s), các cảnh sau giữ độ dài. Lần dựng lạnh 17,0 s: 5 cảnh vẽ. Dựng lại không đổi gì 9,2 s: 5 cảnh lấy từ đệm. **Giọng mới 10,6 s: chỉ SC-1 dựng lại, SC-2 đến SC-5 lấy từ đệm**; khóa SC-2 đến SC-5 giống hệt trước và sau (đối chiếu khóa từng cảnh). Đây là giọng tổng hợp do trợ lý tạo (đo thật trên dự án thật, nhưng không phải giọng đọc của owner).
+- **Chưa giải thích được:** lần thử đầu cùng thiết lập (dữ liệu bản đồ chưa tải về máy) cho cả năm cảnh dựng lại ở bản giọng mới; thử lại hai lần sau khi dữ liệu có sẵn không tái hiện được. Không dùng làm bằng chứng; ghi lại như một rủi ro nhỏ của đệm khi bản đồ chưa có dữ liệu cục bộ (cảnh bản đồ không được đệm, `video-build` nói rõ lý do).
