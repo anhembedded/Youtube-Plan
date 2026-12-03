@@ -61,7 +61,7 @@ Không tạo dư thừa ngoài nhu cầu của `15` giây này:
 1. **`bg_cafe_table_1080p.png`:** Nền sạch quán cà phê *The Corner Café* (không dính nhân vật hay chiếc cốc trên bàn), mở rộng thêm `10%` biên để camera lắc/zoom không hở mép.
 2. **`chr_gemma_reach.png` & `chr_gemma_panic_closeup.png` (`RGBA`):** `2` tư thế/cận mặt của `Gemma` khớp tỷ lệ `164 cm / 7.25 heads` và màu tóc/trang phục của `BP-01`, có viền mực sạch không lem alpha.
 3. **`chr_cap_typing.png` & `chr_cap_deadpan_spare.png` (`RGBA`):** `2` trạng thái của `Cap` khớp `182 cm / 7.75 heads` và kính/áo khoác của `BP-02` (`1` dáng đang làm việc, `1` dáng tỉnh bơ đặt chiếc laptop thứ hai).
-4. **`prop_iced_coffee_tilt.png`, `fx_coffee_splash.png`, `fx_manpu_sweat.png` (`RGBA`):** `3` tệp đạo cụ/hiệu ứng vẽ rời.
+4. **`prop_iced_coffee_upright.png`, `prop_iced_coffee_tilt.png`, `fx_coffee_splash.png`, `fx_manpu_sweat.png` (`RGBA`):** `4` tệp đạo cụ/hiệu ứng vẽ rời (`prop_iced_coffee_*` có nắp vòm nhựa trong suốt `alpha ~23%`).
 5. **Tệp âm thanh:** `2` file thoại xuất từ ElevenLabs (`Lượt 1` + `Lượt 2`), `2` SFX có sẵn/tự tạo sạch bản quyền (`tiếng chạm cốc/nước đổ`, `tiếng đặt laptop`) và `1` vòng lặp nhạc nền lo-fi ngắn không bản quyền.
 
 ---
@@ -70,7 +70,7 @@ Không tạo dư thừa ngoài nhu cầu của `15` giây này:
 
 | Khâu thực hiện | Giờ của AI / Máy | Giờ của Owner | Ghi chú & Vấn đề phát sinh |
 | :--- | :-: | :-: | :--- |
-| Chuẩn bị & tách nền bộ asset + ghép tĩnh `4` khung (`EPIC-038D`) | `~0.4 giờ` | `~0.05 giờ` *(gen lại `chr_gemma_panic_closeup`)* | Hoàn tất `8/8` PNG sắc nét (`< 3 MB/tệp`) + `composite_4beats_preview.png`. |
+| Chuẩn bị & tách nền bộ asset + ghép tĩnh `4` khung (`EPIC-038D`) | `~0.6 giờ` | `~0.08 giờ` *(gen lại `chr_gemma_panic_closeup`, `chr_gemma_reach`, `prop_iced_coffee_upright`)* | Hoàn tất `9/9` PNG sắc nét (`< 3 MB/tệp`), nắp nhựa trong suốt & `composite_4beats_preview.png` đã xử lý toàn bộ lỗi QA hình ảnh. |
 | Tạo `2` lượt thoại ElevenLabs (`D-006`) | `~0.05 giờ` *(chuẩn bị text)* | `TODO` *(Owner bấm tạo 2 file)* | `2` khối Dialogue `Jessica + Mark` đã khóa sẵn ở §3. |
 | Lập trình `Minimum Viable CVLS` trên `vidkit.comic` & render `.mkv` (`EPIC-038E`) | `TODO → EPIC-038E` | `TODO → EPIC-038E` | — |
 | **Tổng cộng cho `15s` & ước tính ngoại suy sang `1` tập `4–6 phút`** | `TODO → EPIC-038E` | `TODO → EPIC-038E` | Đối chiếu trần phân bổ của `AMN-15` trong `C3 = 35 giờ/tuần` |

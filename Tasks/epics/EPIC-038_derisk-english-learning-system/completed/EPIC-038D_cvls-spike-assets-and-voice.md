@@ -76,9 +76,9 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python -c "from PIL import Image; import glob, os; fs=sorted(glob.glob('Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/assets/*.png')); assert len(fs)==8; [print(os.path.basename(f), Image.open(f).mode, Image.open(f).size, os.path.getsize(f)) for f in fs]"` | `8` tệp tồn tại, mọi tệp `< 50 MiB`, các tệp tách nền có mode `RGBA` | `2026-12-03`: `8` tệp `1.4 KB–2.97 MB`, `7` tệp `RGBA` + `bg_cafe_table_1080p.png` `RGB (1920, 1080)` | Pass |
-| 2 | `python -c "from PIL import Image; im=Image.open('Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/composite_4beats_preview.png'); print(im.size, im.mode)"` | Tệp xem trước `4` khung tồn tại, mở hợp lệ để owner duyệt | `2026-12-03`: `(1920, 1080) RGB`, kiểm tra bằng mắt đạt bố cục `4` nhịp | Pass |
-| 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi liên kết/ID; bảng §5 của `S2_cvls-coffee-spill-spike.md` có số giờ thực tế khâu asset | `2026-12-03`: `S2_cvls-coffee-spill-spike.md` §5 ghi `~0.4 giờ` AI + `2` lượt thoại `D-006` | Pass |
+| 1 | `python -c "from PIL import Image; import glob, os; fs=sorted(glob.glob('Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/assets/*.png')); assert len(fs)==9; [print(os.path.basename(f), Image.open(f).mode, Image.open(f).size, os.path.getsize(f)) for f in fs]"` | `9` tệp tồn tại, mọi tệp `< 50 MiB`, các tệp tách nền có mode `RGBA` | `2026-12-03`: `9` tệp `13.7 KB–2.97 MB`, `8` tệp `RGBA` + `bg_cafe_table_1080p.png` `RGB (1920, 1080)` | Pass |
+| 2 | `python -c "from PIL import Image; im=Image.open('Docs/Niches/AMN-15_English-Learning-System/Research/Spike-02_CVLS-Coffee-Spill/composite_4beats_preview.png'); print(im.size, im.mode)"` | Tệp xem trước `4` khung tồn tại, mở hợp lệ để owner duyệt | `2026-12-03`: `(1920, 1080) RGB`, đã xử lý toàn bộ lỗi QA hình ảnh `d7a2e794` | Pass |
+| 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi liên kết/ID; bảng §5 của `S2_cvls-coffee-spill-spike.md` có số giờ thực tế khâu asset | `2026-12-03`: `S2_cvls-coffee-spill-spike.md` §5 ghi `~0.6 giờ` AI + `2` lượt thoại `D-006` (`0` lỗi mới trong vùng diff) | Pass |
 
 - **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md); owner trực tiếp duyệt bảng ghép tĩnh `composite_4beats_preview.png` trước khi mở `EPIC-038E`.
 
