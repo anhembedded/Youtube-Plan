@@ -56,6 +56,25 @@ class TestVideoFrameInfo(unittest.TestCase):
             self.assertEqual(len(list(Path(out).glob("t*.png"))), 2)
             self.assertTrue(all(f["image"] and Path(f["image"]).is_file() for f in data["frames"]))
 
+    def test_vk151_missing_phrase_points_to_included_group_child_span(self):
+        proj = self.proj
+        path = proj / "scenes.json"
+        original = path.read_text(encoding="utf-8")
+        self.addCleanup(lambda: path.write_text(original, encoding="utf-8"))
+        child = proj / "vk151-child.json"
+        self.addCleanup(child.unlink, missing_ok=True)
+        main = json.loads(original)
+        first = main["scenes"][0]
+        first["layers"] = [{"fx": "group", "layers": [{"fx": "null", "span": [0, {"say": "nonexistent phrase xyz"}]}]}]
+        child.write_text(json.dumps(first), encoding="utf-8")
+        main["scenes"][0] = {"include": child.name}
+        path.write_text(json.dumps(main), encoding="utf-8")
+        result = self._run("--at", "1", "--json")
+        self.assertNotEqual(result.returncode, 0)
+        error = json.loads(result.stdout)["error"]
+        self.assertEqual(error["pointer"], "/layers/0/layers/0/span/1")
+        self.assertEqual(Path(error["file"]).name, child.name)
+
     def test_pointers_follow_an_included_object_and_an_included_list(self):
         """VK-107: with SC-1 in an included file holding one scene and SC-2, SC-3 in an included list the pointers are `<file>#` plus empty, `/0` and `/1`."""
         proj, original = self.proj, (self.proj / "scenes.json").read_text(encoding="utf-8")

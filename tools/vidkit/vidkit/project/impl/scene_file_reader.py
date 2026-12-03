@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import difflib
 import json
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from pathlib import Path
 from typing import Any
 
@@ -36,6 +36,11 @@ def parse_layer_spec(s: dict) -> BaseLayerSpec:
     source = s.get("source")
     span = tuple(s["span"]) if "span" in s else None
     return SceneFileReader()._build_layer_spec(fx, s, source, span)
+
+def _contains_lang(value: object) -> bool:
+    if isinstance(value, dict):
+        return "$lang" in value or any(_contains_lang(v) for v in value.values())
+    return isinstance(value, list) and any(_contains_lang(v) for v in value)
 
 def _picked_by_lang(scene: object) -> bool:
     """True when `$lang` chooses the whole scene or its `layers` (the translation is picked before the scene is read, so a layer cannot be pointed at).
@@ -78,6 +83,10 @@ class SceneFileReader(SceneReader):
         raw_scenes = raw.get("scenes", [])
         where = tuple((str((origins[i] if i < len(origins) else path).resolve()), scene_pointer(positions[i]) if i < len(positions) else "", not _picked_by_lang(sc))
                       for i, sc in enumerate(raw_scenes if isinstance(raw_scenes, list) else ()))
+        pack = raw.get("pack", {})
+        defaults = (pack.get("defaults", {}).get("fx") if isinstance(pack.get("defaults", {}), dict) else True) if isinstance(pack, dict) else bool(pack)
+        defaults = defaults or _contains_lang(pack)
+        error_where = tuple((where[i][0], where[i][1], where[i][2] and not defaults and isinstance(sc, dict) and "shots" not in sc and "template" not in sc and not _contains_lang(sc.get("layers"))) for i, sc in enumerate(raw_scenes if isinstance(raw_scenes, list) else ()))
         top_only = {k: v for k, v in raw.items() if k != "scenes"}
         data = localize(top_only, lang, str(path))
         if isinstance(raw_scenes, list):
@@ -89,11 +98,11 @@ class SceneFileReader(SceneReader):
         else:
             data["scenes"] = raw_scenes
         diagnostics: list[Diagnostic] = []
-        spec = self._parse_and_validate(data, str(path), diagnostics, origins, where)
+        spec = self._parse_and_validate(data, str(path), diagnostics, origins, where, error_where)
         self._report_diagnostics(diagnostics, reporter, str(path))
         return spec
 
-    def _parse_and_validate(self, data: dict, file: str, diags: list[Diagnostic], origins: tuple[Path, ...] = (), where: tuple = ()) -> SceneFileSpec:
+    def _parse_and_validate(self, data: dict, file: str, diags: list[Diagnostic], origins: tuple[Path, ...] = (), where: tuple = (), error_where: tuple = ()) -> SceneFileSpec:
         check_keys(data, scene_keys.TOP_KEYS, file, None, None, diags)
         top_ok = check_kinds(data, scene_keys.TOP_KEYS, file, None, None, diags)
         if "pictures" not in data:
@@ -107,7 +116,7 @@ class SceneFileReader(SceneReader):
         clips = dict(data.get("clips", {})) if isinstance(data.get("clips", {}), dict) else {}
 
         raw_scenes, intent_reports = expand_intent_scenes(data, file, diags) if top_ok else (data.get("scenes", []), {})
-        scenes = tuple(self._parse_scene(s, k, str(origins[k] if k < len(origins) else file), diags, where[k] if k < len(where) else None, intent_reports.get(k, ())) for k, s in enumerate(raw_scenes) if isinstance(s, dict)) if top_ok else ()
+        scenes = tuple(replace(self._parse_scene(s, k, str(origins[k] if k < len(origins) else file), diags, where[k] if k < len(where) else None, intent_reports.get(k, ())), error_origin=error_where[k] if k < len(error_where) else None) for k, s in enumerate(raw_scenes) if isinstance(s, dict)) if top_ok else ()
         join = self._parse_join(data.get("join"), file, diags)
         loudness = self._parse_loudness(data.get("loudness"), file, diags)
         levels = self._parse_sound_levels(data.get("sound_levels", {}), file, diags)

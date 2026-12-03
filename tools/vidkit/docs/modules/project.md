@@ -170,3 +170,7 @@ sequenceDiagram
 | `ReviewTargetResolver` | `ProjectReviewTargetResolver` | `video-review --project`: tìm kế hoạch và SRT giao theo hậu tố tên tệp |
 
 `ProjectSceneBuilder` tắt lớp phụ đề khi `plan.burned` là sai, nên `video-build`, `video-scene`, `video-frame`, `video-storyboard` và `bench` cho cùng khung hình; `subtitle_setup` đưa kiểu chữ từng cảnh vào dấu vân tay. Test: `tests/module/project/test_delivery_outputs.py`, `test_review_target.py`, `tests/integration/test_mkv_delivery.py`.
+
+### Mốc lời không tìm thấy (VK-151)
+
+Lỗi ở `span` nêu tệp gốc và JSON Pointer tới đầu mốc khi xác định được; cảnh sinh từ `shots`, template, selector ngôn ngữ hay mặc định FX dùng vị trí cảnh làm dự phòng. Các lệnh JSON truyền pointer này trong `error`.

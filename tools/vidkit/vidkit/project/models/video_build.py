@@ -65,6 +65,7 @@ class SceneScope:
     folder: Path | None = None                                      # the project folder: where files named in a layer (a track file) are read from
     sound_start: float = 0.0                                        # second of the sound at which this scene starts
     subjects: Mapping[str, tuple] = field(default_factory=dict)    # VA id -> boxes `(x0, y0, x1, y1)` of the main subject in picture pixels (VK-108)
+    origin: tuple[str, str, bool] | None = None
 
     def at(self, moment: object) -> float:
         """Scene seconds of a time written in the scene file."""

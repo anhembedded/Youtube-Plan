@@ -54,9 +54,18 @@ def span_of(spec, scope: SceneScope) -> Span:
     try:
         if raw is None:
             return Span(0.0, scope.seconds + 1.0)
-        return Span(scope.at(raw[0]), scope.at(raw[1]))
+        times = []
+        for i, value in enumerate(raw[:2]):
+            try:
+                times.append(scope.at(value))
+            except VidkitError as exc:
+                origin = scope.origin
+                pointer = (origin[1] + f"/span/{i}" if origin[2] else origin[1]) if origin else None
+                raise VidkitError(exc.message, file=exc.file or (origin[0] if origin else None), scene=exc.scene or scope.name,
+                                  second=exc.second, fix=exc.fix, pointer=exc.pointer or pointer) from exc
+        return Span(*times)
     except VidkitError as exc:
-        raise VidkitError(exc.message, file=exc.file, scene=exc.scene or scope.name, second=exc.second, fix=exc.fix) from exc
+        raise VidkitError(exc.message, file=exc.file, scene=exc.scene or scope.name, second=exc.second, fix=exc.fix, pointer=exc.pointer) from exc
 
 
 def two_of(spec, scope: SceneScope, key: str) -> tuple:

@@ -335,6 +335,7 @@ class SceneSpec:
     # (absolute file, JSON Pointer of the scene, whether its layers can be pointed at: false when `$lang` picks the whole scene or its `layers`); not part of equality, so a split and an unsplit scene file read as equal
     origin: tuple[str, str, bool] | None = field(default=None, compare=False)
     intent_report: tuple[tuple[int, str, str, str], ...] = field(default=(), compare=False)
+    error_origin: tuple[str, str, bool] | None = field(default=None, compare=False)
 
 
 @dataclass(frozen=True)

@@ -172,7 +172,7 @@ class StandardSceneCommand(SceneCommand):
             return 0
         except (VidkitError, OSError) as e:
             self._reporter.error(f"ERROR: {e}")
-            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None), getattr(e, "pointer", None))
             return 1
 
 

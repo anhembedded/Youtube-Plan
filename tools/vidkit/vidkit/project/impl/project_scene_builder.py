@@ -158,6 +158,9 @@ class ProjectSceneBuilder(SceneGraphBuilder):
         out: list[Layer] = []
         parents = StandardParentRegistry()
         for j, e in enumerate(spec.layers):
+            origin = spec.error_origin or spec.origin
+            if isinstance(scope, SceneScope) and origin:
+                scope = dataclasses.replace(scope, origin=(origin[0], origin[1] + f"/layers/{j}" if origin[2] else origin[1], origin[2]))
             own = entry_source(e, scope)
             layer = self._layers.get(e.fx)().make(e, dataclasses.replace(scope, source=own) if own else scope)
             if isinstance(layer, NightGrade):

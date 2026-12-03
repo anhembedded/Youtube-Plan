@@ -38,7 +38,10 @@ class GroupFactory(LayerFactory):
             at = f"{where}/layers/{i}"
             child = parse_layer_spec(entry)
             self._check_child(child, entry, scope, at, registry)
-            layer = registry.get(child.fx)().make(child, replace(scope, source=child.source) if child.source else scope)
+            origin = scope.origin
+            child_origin = (origin[0], origin[1] + f"/layers/{i}" if origin[2] else origin[1], origin[2]) if origin else None
+            child_scope = replace(scope, source=child.source or scope.source, origin=child_origin)
+            layer = registry.get(child.fx)().make(child, child_scope)
             children.append(wrap_layer_ai_first(layer, child, scope, parents, at, in_group=True))
         return GroupLayer(span_of(spec, scope), children)
 

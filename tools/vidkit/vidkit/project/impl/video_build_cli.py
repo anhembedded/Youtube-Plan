@@ -286,7 +286,7 @@ class StandardBuildCommand(BuildCommand):
             return self._deliver(options, project, built, ctx, profile.suffix, watch, t_start, phases, codec)
         except (VidkitError, OSError) as e:
             self._reporter.error(f"ERROR: {e}")
-            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None))
+            self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None), getattr(e, "pointer", None))
             return 1
 
     def _estimate(self, options: BuildOptions, project, built, ctx, codec: str | None, phases: dict[str, float]) -> None:

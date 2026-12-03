@@ -87,3 +87,5 @@ PRB-3 của A: đổi lời đọc làm lệch mọi mốc.
 - **AC3 một phần:** chứng minh ở mức giải mốc (đổi lời cảnh 1 không dịch mốc cảnh 2, test `test_vk151_a_moment_of_scene_two_does_not_move...`); chưa đo trên bản dựng thật với giọng đọc mới, vì cần một tệp giọng khác. Cảnh có `react` vẫn dựng lại khi lời đổi (băm cả nguồn âm, chủ ý thận trọng ở D).
 - **Chưa rà độc lập** (EPIC-039I).
 
+
+- **Tiến độ 2026-12-03:** lỗi mốc trong `span` có pointer đến phần tử khi xác định được tệp và đường dẫn; dữ liệu sinh từ `shots`, template, `$lang` hoặc mặc định FX lùi về vị trí cảnh. Test integration dùng nhóm trong tệp include và `video-frame --json`. Chưa có pointer chính xác cho mốc sinh và chưa dựng lại bằng giọng thật mới (AC2/AC3 vẫn mở).
