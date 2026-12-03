@@ -25,5 +25,6 @@ Python has Pillow and ffmpeg. The optional OpenCV used in this session was insta
 
 ## Update 2026-12-03 (later session) — read this first
 - G: owner dropped `video-scenes-migrate` (D-209); command, reverse migrator and its tests are deleted. `shots` keys kept: `map.span/descend_from/trace`, `picture.backdrop/source`. `video-scenes-units` (camera px→ratio, `--check`) is done for scene `cameras` (VK-150); backup suffix `.before-units`. Remaining G: TUTORIAL in `shots`, exact `shots` pointers for `$lang`/include data. Earlier bullets about migration above are obsolete.
+- H: closed by owner (D-210, accepted -13% whole final build; no PERSPECTIVE or blur change). Remaining: EPIC-039I review.
 - E: AC2 done (units command + mixed-unit lint, 22 identical frames on a VP-025_vi temp copy).
 - `tests.module.project.test_motion_wiring` (2 errors) fail only because OpenCV (cv2) is not installed here (`--quality final` needs it); not a code defect. G: exact `shots` pointers done; G waits only for the EPIC-039I review.

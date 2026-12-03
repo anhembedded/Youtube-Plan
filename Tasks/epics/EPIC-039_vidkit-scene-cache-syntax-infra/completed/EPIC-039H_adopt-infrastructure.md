@@ -1,6 +1,6 @@
 # EPIC-039H — Đưa lớp nền đã chọn vào vidkit (theo kết quả EPIC-039C và lựa chọn của owner)
 
-**Status:** 🟡 In progress (AC1, AC3 xong; AC2 một phần; chờ owner xem hình)
+**Status:** ✅ Done (2026-12-03), chờ rà độc lập ở EPIC-039I; owner chấp nhận −13% ([D-210](../../../../Docs/Decisions/D-210_accept-opencv-warp-13-percent.md))
 **Task type:** Execution
 **Reasoning demand:** High — thêm bộ vẽ hoặc bộ lọc mới sau cổng có sẵn, giữ ảnh vàng
 **Readiness:** Ready — chỉ `Affine.warp` sang OpenCV (Q-054); làm mờ OpenCV chưa được duyệt nên không đụng
@@ -42,7 +42,7 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 
 ## 3. Acceptance criteria
 - [x] 1. Cài đặt mới qua test hợp đồng của cổng (CR-1, C3)
-- [ ] 2. Đo lại 4 cảnh chậm đạt số ở C (CR-2)
+- [x] 2. Đo cả lần dựng `--quality final` và so với mốc (CR-2): đo 13,2% (134,6 s xuống 116,9 s); owner chấp nhận thay đích 26% ước ở C (D-210)
 - [x] 3. Ảnh vàng của Pillow không đổi; ảnh vàng của lớp nền mới có lý do ở `GOLDEN.md` và owner đã duyệt (CR-2)
 
 ## 4. Approach
@@ -73,7 +73,7 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `python3 tools/vidkit/run_tests.py` | OK | xem commit | Pass |
-| 2 | `python3 -m vidkit video-build <VP-025_vi> --quality final` | đạt số ở C | Resume: 157 s xuống 145 s (bớt 8%) | Partial: số ở C ước 26%, đo thật 8%; chưa đo riêng từng cảnh |
+| 2 | `python3 -m vidkit video-build <VP-025_vi> --quality final` | đạt số ở C | Resume: 157 s xuống 145 s (bớt 8%) | 13,2% (134,6 s xuống 116,9 s, hai lần mỗi bản); owner chấp nhận ở D-210 |
 | 3 | `python3 -m unittest discover -s tests/regression -t .` (chạy trong `tools/vidkit`) | không đổi | 60 test hồi quy qua, không ảnh vàng nào đổi | Pass |
 
 - **Independent review:** Pending — EPIC-039I
@@ -117,3 +117,5 @@ Thêm gói vào đường dựng chính cần owner duyệt (quy tắc vidkit §
 Bớt **13,2%** cả lần dựng và **13,6%** pha vẽ và mã hóa (trung bình hai lần; hai lần mỗi bản chênh nhau dưới 2%). **Chưa đạt đích 26%** của S1 (đích ước từ hồ sơ vẽ, chưa từng đo cả lần dựng). Bốn mốc đo khác nhau: `video-frame` cho −22% (chưa trừ hết nhiễu khởi động), cả lần dựng sớm là −8% (một lần), nay −13%. Hạn chế: một máy, một video, hai lần mỗi bản; chưa so điểm ảnh của hai video (lần trước PSNR 48,9 dB trung bình, 41,8 dB thấp nhất).
 
 Quyết định cần owner cho AC2: chấp nhận −13% (đích 26% là ước từ hồ sơ, chưa phải tiêu chí đo; chỉ owner được đổi), hoặc duyệt làm mờ ảnh thu nhỏ ở bản đồ để thêm vài phần trăm, hoặc giữ H mở.
+
+**Đóng (2026-12-03):** owner chọn *"1 đi, chấp nhận -13% và đóng H"* ([D-210](../../../../Docs/Decisions/D-210_accept-opencv-warp-13-percent.md)). Không làm `PERSPECTIVE` và làm mờ OpenCV. Còn lại: rà độc lập ở EPIC-039I.

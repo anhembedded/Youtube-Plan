@@ -440,6 +440,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-207 | `vidkit` & `AMN-15`: phê duyệt `PA-1` (nâng cấp sang **Phương án A — Master-Frame-First & Layer Decomposition**) mở [EPIC-040](../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md) xây dựng mô-đun `vidkit.comic` thuần Python (`panels, layers, speech, fx`, `LINT-COMIC-SPLIT-ATTENTION`) kết hợp `Character Bundles` làm hồ sơ chuẩn & preset, triển khai Đợt 1 (`A..F`) cho `Spike S-2` trước khi mở Đợt 2 (`G`) — [chi tiết](Decisions/D-207_vidkit-comic-module-and-character-bundles.md) | `EPIC-040`, `tools/vidkit`, `AMN-15`, `EPIC-038`, `D-076`, `C3` | Accepted | 2026-12-03 |
 | D-208 | Kiểm tài liệu song song và chọn test Vidkit theo mô-đun — [chi tiết](Decisions/D-208_parallel-doc-check-and-module-tests.md) | VK-41, VK-45 | Accepted | 2026-12-03 |
 | D-209 | Bỏ lệnh `video-scenes-migrate`; `shots` chỉ dùng cho kịch bản mới (thay thế một phần D-205) — [chi tiết](Decisions/D-209_drop-scenes-migrate.md) | VK-153 | Accepted | 2026-12-03 |
+| D-210 | EPIC-039H: chấp nhận warp OpenCV với mức giảm 13% cả lần dựng thay cho đích 26%, đóng H — [chi tiết](Decisions/D-210_accept-opencv-warp-13-percent.md) | VK-155 | Accepted | 2026-12-03 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
