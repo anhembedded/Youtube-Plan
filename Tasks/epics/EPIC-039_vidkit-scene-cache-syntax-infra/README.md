@@ -30,6 +30,16 @@
 | 4 | Lặp lại mặc định ở từng lớp | `"size": 24, "edge": 0.0, "panel": false` | Tệp dài; sửa phong cách kênh phải sửa hàng trăm chỗ | E |
 | 5 | Có tầng ý định `shots` nhưng không video thật nào dùng | 1734 chỗ ghi `"fx": "FX-nn"`, 0 tệp video dùng `shots` | Trái quy tắc AI-first của vidkit (viết ý định trước, tọa độ sau cùng) | G |
 
+**Dựng lại chỉ cảnh đã đổi** (task D; task A thiết kế, task F nối với mốc theo lời đọc).
+
+| Phần | Nội dung |
+| :--- | :--- |
+| Đã có | `build-manifest.json` băm đầu vào, nhưng chỉ để biết **cả dự án** có đổi; Remotion có bộ đệm theo nội dung (`ContentAddressedMotionCache`); clip footage có proxy; `video-frame --scene` và `video-storyboard --only SC-n` xem được từng cảnh, nhưng chỉ là ảnh xem trước |
+| Chưa có | Đệm từng cảnh khi dựng thật: sửa một chữ ở SC-4 thì SC-1 đến SC-5 đều vẽ lại |
+| Cách làm đề xuất | Mỗi cảnh có một dấu vân tay: nội dung JSON của cảnh (sau khi gộp `include` và mặc định của gói), băm các ảnh, clip, phông nó dùng, phiên bản vidkit, khổ hình và mức chất lượng. Cảnh trùng dấu vân tay lấy lại đoạn đã dựng trong `build/cache/scenes/`; cảnh đổi thì dựng lại; rồi ghép các đoạn, trộn âm thanh, mã hóa lần cuối |
+| Ba chỗ phải xử lý | (1) chuyển cảnh nằm vắt qua ranh giới hai cảnh; (2) phụ đề đốt vào hình ở bước cuối, không theo từng cảnh; (3) test bắt buộc: dựng từng phần ra **giống hệt** dựng toàn bộ |
+| Được gì | Sửa 1 trong 5 cảnh thì bỏ được khoảng 80% thời gian vẽ (ước tính, chưa đo; task A đo mốc trên VP-025_vi) |
+
 **Lớp nền vidkit đang dùng và hướng thay** (đọc từ mã; phần "được gì" là nhận định chưa đo, task C đo). Gói mới vào đường dựng chính chỉ sau khi owner chọn (task H).
 
 | Lớp | Đang dùng | Có thể thay bằng | Được gì | Hướng |

@@ -16,7 +16,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-PRB-1 của A: sửa một cảnh vẽ lại cả video.
+PRB-1 của A: sửa một cảnh vẽ lại cả video. Phần đã có, chưa có, cách làm đề xuất và ba chỗ phải xử lý (chuyển cảnh vắt qua ranh giới, phụ đề đốt ở bước cuối, test dựng từng phần giống dựng toàn bộ): [README §1a](../README.md#1a-vấn-đề-đã-thấy-soát-mã-2026-12-03).
 
 ### 1.2 Core problems (PRB-1, PRB-2...)
 | ID | Problem statement | Root cause / Failure mode | Affects |
@@ -42,7 +42,7 @@ PRB-1 của A: sửa một cảnh vẽ lại cả video.
 
 ## 3. Acceptance criteria
 - [ ] 1. `video-build` chỉ vẽ lại cảnh có dấu vân tay đổi và in danh sách cảnh dựng lại (CR-1, C3)
-- [ ] 2. Test integration: dựng từng phần sau khi sửa một cảnh ra cùng khung như dựng toàn bộ (CR-2)
+- [ ] 2. Chuyển cảnh vắt qua ranh giới hai cảnh và phụ đề đốt vào hình cho kết quả đúng khi chỉ một cảnh dựng lại; test integration: dựng từng phần sau khi sửa một cảnh ra cùng khung như dựng toàn bộ (CR-2)
 - [ ] 3. Đo thời gian khi sửa 1 trong 5 cảnh của VP-025_vi so với mốc của A (CR-2)
 - [ ] 4. USAGE, SPEC, SAD cập nhật (CR-2)
 
