@@ -78,7 +78,7 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Tạm dừng theo [D-041](../../../../Docs/Decisions/D-041_amn11-gate2-pass-to-derisk.md) cho tới khi owner chỉ định.
 
 ## Resume
-- **Last verified result:** Đã cập nhật [Zodiac-Universe_Character-Bible.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Research/Zodiac-Universe_Character-Bible.md) lên **`v0.2 — Proposed Canon` (*Zodiac Fashion Universe*)**: thay `CHR-06` thành **Libby** (*Libra · Acubi*), chuyển **Sage** sang khách mời định kỳ `CHR-07`, và lưu trọn `6` bảng tạo hình chất lượng cao `BP-01..BP-06` (`648–725 KB/tệp`) tại [visual-references/README.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/README.md).
-- **Unchecked criteria:** `AC 1` giữ mở phần test hiểu không bản dịch (`A38`) và phần chọn/test giọng ElevenLabs cho `4` nhân vật còn lại ngoài `Jessica` (ứng viên Gemma) & `Mark` (ứng viên Cap); `EPIC-038B` giữ khóa (chưa mở sản xuất).
-- **Blocker:** Chờ owner quyết định bước tiếp: (1) chuyển thử `M-01` sang cặp `Gemma` & `Cap` tại *The Corner Café* (hoặc kịch bản 3–4 người), (2) chọn thêm giọng ElevenLabs cho `Rio, Leo, Archer, Libby`, hay (3) chạy rà `DA-7` quốc tế.
-- **Next action:** Thực hiện theo lệnh tiếp của owner trên `wip/amn15` (giữ nguyên khóa sản xuất cho tới khi owner duyệt).
+- **Last verified result:** Ngày `2026-12-03`, owner phê duyệt [D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md) chính thức hóa `No Vietnamese Narration` (bỏ phần giọng dẫn tiếng Việt) và mở **Spike `S-2` (`15–20s` `Gemma × Cap`)** tại [EPIC-038D](EPIC-038D_cvls-spike-assets-and-voice.md) / [EPIC-038E](EPIC-038E_program-cvls-spike-and-evaluate.md) tận dụng cặp giọng EN `Jessica` (Gemma) + `Mark` (Cap) đã đạt ở `S-1`.
+- **Unchecked criteria:** `AC 1` giữ mở phần kiểm độ hiểu không cần bản dịch (`A38`, đo qua `S-2`) và phần chọn/test giọng ElevenLabs cho `4` nhân vật còn lại (`Rio, Leo, Archer, Libby`) khi mở rộng sang tập nhiều nhân vật.
+- **Blocker:** Chờ kết quả thực nghiệm của Spike `S-2` (`EPIC-038D/E`) trước khi chọn giọng cho `4` nhân vật còn lại.
+- **Next action:** Thực thi [EPIC-038D](EPIC-038D_cvls-spike-assets-and-voice.md) và chốt thiết kế kiến trúc module `comic` cùng owner trên nhánh `main`.

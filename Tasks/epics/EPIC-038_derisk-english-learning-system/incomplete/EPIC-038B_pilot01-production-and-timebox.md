@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — Sản xuất trọn gói Pilot 01 (`01_EDITORIAL_DIRECTION` → `08_FINAL_QC`), bấm giờ thật (`A43`) và kiểm đối chiếu *Inauthentic Content* (`A40`)
-**Readiness:** Draft — chờ kết quả `S-1` từ [EPIC-038A](EPIC-038A_voice-and-qa-spike.md) và owner chốt đề tài Pilot 01
-**Source:** Owner, 2026-12-02 ([D-204](../../../../Docs/Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md))
+**Readiness:** Draft — chờ kết quả và số đo giờ của Spike `S-2` từ [EPIC-038E](EPIC-038E_program-cvls-spike-and-evaluate.md) và owner chốt mở Pilot 01
+**Source:** Owner, 2026-12-02 ([D-204](../../../../Docs/Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md)); cập nhật thứ tự sau `S-2` tại [D-206](../../../../Docs/Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md)
 **Risk:** 🔴 — Nếu giờ dựng vượt tải `C3` (`R-42`) hoặc thiết kế không đạt tiêu chuẩn khác biệt `SRC-228` (`R-43`), phải chỉnh quy trình trước khi nhân rộng
 **Size:** L — Trọn vòng đời 1 video Pilot dài + `1` Short cắt thử
 **Epic:** [EPIC-038](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-038A](EPIC-038A_voice-and-qa-spike.md)
+**Depends on:** [EPIC-038E](EPIC-038E_program-cvls-spike-and-evaluate.md) & nghiệm thu `S-2` của owner
 
 ---
 
