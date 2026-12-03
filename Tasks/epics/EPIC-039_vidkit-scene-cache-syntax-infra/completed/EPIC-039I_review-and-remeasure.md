@@ -94,4 +94,4 @@ Các số đo dưới đây lấy từ lần đo của từng task (VP-025_vi, m
 
 Chi phí của sửa lỗi mới: băm mã nguồn gói vidkit cho muối đệm mất 13 ms mỗi lần dựng (đo ngày 2026-12-03). Hệ quả: sửa bất kỳ tệp `.py` nào của vidkit làm mất toàn bộ đệm cũ; đúng ý (an toàn trước nhanh).
 
-**Còn mở sau rà (không chặn đóng task I):** N1 đến N3, N8 đến N10, M1 đến M5, M7 đến M9 của [nhật ký](../review-D-H.md); F AC2 (con trỏ chính xác cho mốc sinh ra) và F AC3 (cần tệp giọng của owner); E, F, G còn In progress.
+**Còn mở sau rà (không chặn đóng task I):** N2, N8, N10, M1 đến M5, M7 đến M9 của [nhật ký](../review-D-H.md); F AC2 (con trỏ chính xác cho mốc sinh ra) và F AC3 (cần tệp giọng của owner); E, F, G còn In progress.
