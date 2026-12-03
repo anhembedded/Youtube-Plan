@@ -20,6 +20,12 @@
 | `SFX-07` | `B08` | Tiếng gõ cửa gỗ 2 nhịp (`0..1.35s`) + *ting* dịu (`1.45..2.85s`) sau `7.0s` | Owner gen ElevenLabs: `SFX-07_door-knock-chime_take2.mp3` (`2.88s`, `-29.2 LUFS`; `take1`: `-35.2 LUFS`) | `🟢 CLEARED` |
 | `SFX-25` | `B08` | Nền phòng văn phòng yên tĩnh dưới `7.0s` Free Response | Kho dùng chung dự án: `Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3` (`-38 dB`, ElevenLabs dự án) | `🟢 CLEARED` |
 | `BGM-01` | `B01–B08` | Nhạc nền lo-fi acoustic nhẹ *(tùy chọn bổ sung nếu Owner muốn lót thêm dưới Foley)* | Chờ Owner gen nếu cần thêm nhạc nền; Assembly Test `v1` dùng sạch lớp Foley môi trường | `🟡 Tùy chọn` |
+| `AUD-END` | `B09` (`MF-11` & `END-01`) | Nhạc hiệu kết tập **AMN-15 (`12–15s`)** — acoustic guitar + marimba / soft beat ấm áp vui tươi kết mở, dùng lại cho mọi tập dài | **Owner gen ElevenLabs Music/SFX (2026-12-03)** theo prompt bên dưới | `⚪ Cần gen` |
+
+### Prompt tạo `AUD-END` (ElevenLabs — chọn duration `15.0 s`)
+```text
+Warm cheerful indie acoustic guitar and gentle marimba outro jingle for a friendly cozy urban comedy series, bright uplifting chord progression with soft vinyl warmth and playful relaxed vibe, clean loop-friendly finish, zero vocals, zero heavy drums
+```
 
 ## 2. Bản đồ Khoảng lặng (*Silence Map*, `CH-6` — Đồng bộ Timeline Thực tế `94.0s`)
 1. **`4.05 - 4.65s` (`0.6s`):** Ngắt nền bước chân, nổ `ImpactFrame` + `PING!` (`SFX-02`) trước `"Huh? A text?"` (`B01–B02`).

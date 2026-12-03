@@ -76,11 +76,11 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã hoàn tất lưu & kiểm thử **Phần 1 (`long/en`) Assembly Test v1**:
-  - Âm thanh: Lưu đủ `VO-L01..L03` + `18` clip tách lượt (`65.46s`, `17` lượt thoại) và `14` tệp ElevenLabs SFX (`SFX-01..07`) + `SFX-25` (`VA-02..04` cho Long `🟢 CLEARED`).
-  - Dựng bản xem trước `vidkit.comic` (`pilot01_long_assembly_v1.mkv` tại `build/`, `SHA256[:16]: f0968baaa2dcbae8`, `94.02s`, `1920×1080 @ 24 fps`, `-14.7 LUFS`, `True Peak -1.1 dBFS`, `SplitAttentionRule = 0 findings`) + `assembly_contact_sheet_v1.jpg` (`20/20` khung sạch).
+- **Last verified result (`2026-12-03`):**
+  - Đã nâng cấp bản dài `16:9` lên **kiến trúc 4 Phase (`CH-7`, `~150s = 2m30s` theo audio thật):** cập nhật `Channel/README.md`, `long/04 v1.2`, `long/en/05 v2.1` + `05b`, `long/06 v2.2` (bổ sung `Phase 02 Comic Recall RV-01..03` tái sử dụng MF sẵn có & `Phase 04 MF-11` + `END-01`) và `long/06b` (`AUD-END`).
+  - Đã dựng & kiểm định **`pilot01_fx_test_20s.mkv`** (`19.80s`, `1920×1080 @ 24 fps`, `-14.5 LUFS`, `Peak -1.1 dBFS`) chứng minh **5 kỹ thuật Motion Comic trong `vidkit`**: *Diagonal Slide-In*, *ParticleField* (`rain`/`dust`), *TV Flicker*, *OpenCvLayerDecomposer* (`2.5D` FG parallax), *HermiteCropPath Snap Zoom* + *Spotlight* (`FX-03`) + *Manpu* động + bong bóng lò xo (`fx_test_20s_sheet.jpg`).
 - **Unchecked criteria:**
-  - Owner xem bản `.mkv` Phần 1 (`Long 16:9`) để duyệt nhịp & quyết định có cần thêm nhạc nền `BGM-01` hay tinh chỉnh gì không, rồi chạy `QG-7 PASS` & ký `HG-2` + `HG-3`.
-  - Phần 2 (`short/en` `9:16`): chờ Owner gen `3` lượt thoại ở `short/en/05b_VOICE_PRODUCTION.md`.
-- **Blocker:** Chờ Owner xem & góp ý `build/pilot01_long_assembly_v1.mkv` (và quyết định `BGM-01` / duyệt `HG-2`).
-- **Next action:** Sau khi Owner xem `pilot01_long_assembly_v1.mkv`, tinh chỉnh (nếu có) hoặc thêm `BGM-01`, chạy độc lập `QG-7 PASS` → xin Owner ký `HG-2`/`HG-3` → chuyển sang dựng Phần 2 (`short/en`).
+  - Chờ Owner duyệt kiến trúc `04 v1.2` + `fx_test_20s.mkv`, và gen thêm **`1` ảnh `MF-11`**, **`1` block thoại ngắn `VO-L04` (`05b §4`)**, **`1` đoạn nhạc kết `AUD-END` (`06b`)**.
+  - Phần 2 (`short/en` `9:16`): chờ Owner gen `3` lượt thoại ở `short/en/05b`.
+- **Blocker:** Chờ Owner xem `pilot01_fx_test_20s.mkv` & gen `MF-11`, `VO-L04`, `AUD-END` trước khi ráp bản hoàn chỉnh `4` Phase & chốt `QG-7 PASS` → `HG-2`/`HG-3`.
+- **Next action:** Sau khi nhận `MF-11` + `VO-L04` + `AUD-END`, ráp toàn tập `pilot01` 4-Phase (`~150s`) bằng bộ Motion Comic FX (`sửa 5px đáy bob_px & SplitAttentionRule = 0`), chạy độc lập `QG-7 PASS` → xin Owner ký `HG-2`/`HG-3` → làm Phần 2 (`short/en`).

@@ -25,7 +25,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟡 REVISE (`v2.0` 2026-12-03: đóng `ERR-S02..03`, còn `ERR-S01` `VA-04`) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
-| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 + Addendum 2026-12-03) | 🟢 PASS (`v1.1` 2026-12-03) | 🟢 PASS (`v2.0` 2026-12-03) | 🟢 `Assembly Test v1` (`94.0s`, `0` lỗi `SplitAttentionRule`, `2026-12-03`) | 🟡 Chờ chốt `QG-7` sau Owner xem `Assembly Test` | ⚪ Pending | 🟡 Preview `.mkv` (`-14.7 LUFS`, `-1.1 dBFS`) | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 + Addendum 2026-12-03) | 🟡 `v1.2` (`4` Phases, chờ Owner chốt) | 🟡 `v2.1` (khớp `VO-L01..03` + thêm `VO-L04`) | 🟡 `v2.2` (`fx_test_20s.mkv` đã dựng, chờ `MF-11` + `AUD-END`) | ⚪ Pending (`v2.2`) | ⚪ Pending | 🟡 `Assembly v1` (`94s`) + `FX Test 20s` | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
 
 ---

@@ -9,9 +9,9 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language — **No Vietnamese Narration** `CH-2`)
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum, 04 v1.1 (QG-4 PASS)` · `LAST_VALIDATED: 2026-12-03`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.1` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum, 04 v1.2` · `LAST_VALIDATED: 2026-12-03`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟢 Pass (QG-5 — khớp `04 v1.1`)
+- **Trạng thái:** 🟡 `REVISED v2.1` *(giữ nguyên `100%` nguyên văn `B01–B08` khớp file `VO-L01..L03` đã thu; bổ sung `B07b Comic Recall` & `B09 Episode Closure` -> `VO-L04`)*
 
 ---
 
@@ -90,22 +90,61 @@
 
 ---
 
-### `PHASE-05` — Participate & Transfer (`3:05 - 3:40`)
+### `PHASE 02` — Remember the Moments: Comic Recall (`1:15 - 1:57`)
 
-#### Beat `B08` (`3:05 - 3:40`, `35s` | `VO: ~16s`, `26w` + `7.0s` chờ)
-- **Visual:** Chuyển cảnh sang không gian văn phòng góc nhìn `POV`: bàn làm việc bận rộn với thông báo việc khẩn; `Gemma` đứng ở cửa rủ đi ăn trưa; hiện **`"What would you say?"`** trong **`7.0s`** im lặng (chấp nhận mọi câu từ chối lịch sự tự nhiên), sau đó hiện nhãn **`"One natural reply:"`** cùng câu đáp mẫu giọng `Cap (Mark)`.
-- **Audio:** Tiếng gõ cửa gỗ 2 nhịp + `7.0s` nền văn phòng siêu nhẹ + tiếng *ting* dịu khi hiện câu gợi ý.
-- **Hội thoại:**
+#### Beat `B07b` (`1:15 - 1:57`, `42s` | `5` khoảnh khắc — câu gợi ngắn của `Gemma` + `3.5s` chờ + phát lại audio gốc từ `VO-L01/02`)
+*(Quy tắc `CH-4` & `CH-7`: Không dùng giọng thứ 3; câu hỏi đầy đủ hiện sạch trên comic card, `Gemma` dẫn nhịp ngắn như đang lật lại ảnh cuối tuần, đáp án dùng chính câu thu gốc để khóa trí nhớ âm thanh.)*
+
+1. **Moment 1 (`CK-03` · `MF-02`):**
+   - **Gemma (`Jessica`):** `[playful, quizzical]` Quick rewind—remember Friday night? Why did Cap miss it?
+   - **Thẻ câu hỏi (Visual text):** *"What did Cap say when he couldn't make it?"* → **`3.5s`** chờ.
+   - **Đáp án (trích audio gốc `T02` + bubble):** **`"Something came up."`** (`[F-03]`)
+2. **Moment 2 (`CK-04` · `MF-03B`):**
+   - **Gemma (`Jessica`):** `[curious, bright]` And how did he ask to meet another day?
+   - **Thẻ câu hỏi (Visual text):** *"How did Cap suggest meeting another time?"* → **`3.5s`** chờ.
+   - **Đáp án (trích audio gốc `T02` + bubble):** **`"Can we take a rain check?"`** (`[F-01, I-01]`)
+3. **Moment 3 (`CK-01` · `MF-04B`):**
+   - **Gemma (`Jessica`):** `[warm chuckle]` So, what happened to my cozy night?
+   - **Thẻ câu hỏi (Visual text):** *"What did Gemma end up doing?"* → **`3.5s`** chờ.
+   - **Đáp án (trích audio gốc `T06` + bubble):** **`"I ended up watching a whole show in my pajamas."`** (`[F-04]`)
+4. **Moment 4 (`CK-02` · `MF-05`):**
+   - **Gemma (`Jessica`):** `[upbeat, teasing]` Saturday morning at the café—how was it?
+   - **Thẻ câu hỏi (Visual text):** *"How did Gemma describe her evening?"* → **`3.5s`** chờ.
+   - **Đáp án (trích audio gốc `T06` + bubble):** **`"It was pretty chill."`** (`[F-05]`)
+5. **Moment 5 (`CK-05` · `MF-09`):**
+   - **Gemma (`Jessica`):** `[relaxed smile]` No checklist! What do you say when plans stay flexible?
+   - **Thẻ câu hỏi (Visual text):** *"What can you say to keep your plans flexible?"* → **`3.5s`** chờ.
+   - **Đáp án (trích audio gốc `T14` + bubble):** **`"Let's play it by ear."`** (`[F-02]`)
+
+---
+
+### `PHASE 03` — Your Turn: Participate & Transfer (`1:57 - 2:16`)
+
+#### Beat `B08` (`1:57 - 2:16`, `19s` | `VO: 7.00s` + `7.0s` chờ)
+- **Visual:** Chuyển cảnh sang không gian văn phòng góc nhìn `POV` (`MF-10`): bàn làm việc bận rộn với thông báo việc khẩn; `Gemma` đứng ở cửa rủ đi ăn trưa; hiện **`"What would you say?"`** trong **`7.0s`** im lặng, sau đó hiện nhãn **`"One natural reply:"`** cùng câu đáp mẫu giọng `Cap (Mark)`.
+- **Audio:** Tiếng gõ cửa gỗ 2 nhịp (`SFX-07`) + `7.0s` nền văn phòng (`SFX-25`) + tiếng *ting* dịu khi hiện câu gợi ý.
+- **Hội thoại (giữ nguyên 100% file `VO-L03` đã thu):**
   Gemma (`Jessica`): `[cheerful, inviting]` Hey! A bunch of us are grabbing lunch—want to come?
   *(Chừa **`7.0s`** im lặng cho **Free Response / Transfer**)*
   Cap (`Mark` — giọng đáp mẫu tham khảo): `[polite, genuinely apologetic]` I'd love to, but something came up—can I take a rain check? `[F-01, F-03, U-01]`
 
 ---
 
-## 3. Kiểm tra Phù hợp `04 v1.1` & Bàn giao Layer 6 (`QG-5`)
+### `PHASE 04` — See You Next Time: Episode Closure (`2:16 - 2:30`)
+
+#### Beat `B09` (`2:16 - 2:30`, `14s` | `VO: ~5s`)
+- **Visual:** Cắt về *The Corner Café* (`MF-11`): `Gemma` & `Cap` nhìn thẳng về phía người xem ấm áp, thoải mái như hai người bạn. Sau câu chốt, `AUD-END` nhạc kết vang lên và trượt vào khung `END-01` (nút Subscribe / Next Episode).
+- **Audio:** Café ambience nhẹ → `AUD-END` nhạc hiệu kết tập tươi vui (`~12–15s`).
+- **Hội thoại:**
+  Gemma (`Jessica`): `[warm, playful]` So... same time next weekend?
+  Cap (`Mark`): `[relaxed, amused]` Let's play it by ear. `[F-02]`
+  *(Gemma bật cười nhẹ `[light laugh]`, nhạc `AUD-END` nổi lên + End Screen `END-01`)*
+
+---
+
+## 3. Kiểm tra Phù hợp `04 v1.2` & Bàn giao Layer 6 (`QG-5`)
 | Tiêu chí | Kết quả | Bằng chứng |
 | :--- | :---: | :--- |
-| Khớp `8` beats `04 v1.1` (`220s`) | ✅ | `B01..B08`, `205` từ nói (`≤ 293w` capacity) |
-| Giữ `5/5` cụm `CK-01..CK-05` đúng nghĩa `SRC-556` | ✅ | `F-01..F-05` neo vào hành động, không nhồi lặp ở `B06` |
-| `0` lời dẫn Việt, `0` câu *"Đừng nói X"*, không mưa ở `B02` | ✅ | Toàn bộ lời thoại do `Gemma (Jessica)` & `Cap (Mark)` thể hiện |
-| `B08 Transfer` `7.0s` + giọng đáp mẫu tách biệt | ✅ | `Gemma` mời → `7.0s` chờ → `Cap (Mark)` đọc mẫu `"One natural reply:"` |
+| Khớp `4` Phases `04 v1.2` (`~150s` thực tế) | ✅ | Giữ `100%` `B01–B08` (`205` từ `VO-L01..L03` đã thu) + bổ sung `B07b` (`34w`) & `B09` (`11w`) = **`250w`** |
+| Giữ `5/5` cụm `CK-01..CK-05` đúng nghĩa `SRC-556` & câu thu thật | ✅ | `CK-01` dùng đúng *"I ended up watching a whole show in my pajamas."* (`T06`) |
+| `0` lời dẫn Việt, `0` giọng thứ 3 | ✅ | Chỉ `Gemma (Jessica)` & `Cap (Mark)` xuyên suốt `4` Phase |

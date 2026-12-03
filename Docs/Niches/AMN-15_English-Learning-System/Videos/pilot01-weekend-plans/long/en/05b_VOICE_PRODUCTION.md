@@ -129,4 +129,50 @@
 | `VO-L01_block1_b01-b04.mp3` (`439,911 B`) | `B01–B04` (`7` lượt tách) | `26.44s` | `-22.9 LUFS` | `T01a` (`2.55s`), `T01b` (`1.64s`), `T02` (`6.78s`), `T03` (`3.60s`), `T04` (`2.60s`), `T05` (`4.24s`), `T06` (`5.03s`) |
 | `VO-L02_block2_b05-b07.mp3` (`529,354 B`) | `B05–B07` (`9` lượt tách) | `32.03s` | `-24.0 LUFS` | `T07` (`3.78s`), `T08` (`4.64s`), `T09` (`3.81s`), `T10` (`4.21s`), `T11` (`3.76s`), `T12` (`4.96s`), `T13` (`2.40s`), `T14` (`2.40s`), `T15` (`2.06s`) |
 | `VO-L03_block3_b08-transfer.mp3` (`128,950 B`) | `B08` (`2` lượt tách) | `7.00s` | `-24.0 LUFS` | `T16` (`3.07s`), `T17` (`3.93s`) |
-| **Tổng lời thoại đo thực tế** | **`18` clip (`17` lượt nói)** | **`65.46s`** | *(Chuẩn hóa `-14 LUFS` khi mix)* | Khớp `100%` (`205/205` từ `05_SCRIPT.md v2.0`), tốc độ nói tự nhiên `~188 WPM` |
+| **Tổng lời thoại `Phase 01 + 03` đã đo** | **`18` clip (`17` lượt nói)** | **`65.46s`** | *(Chuẩn hóa `-14 LUFS` khi mix)* | Khớp `100%` (`205/205` từ `05_SCRIPT.md`), tốc độ nói tự nhiên `~188 WPM` |
+
+---
+
+## 4. Block 4 Bổ sung Cần Gen cho `Phase 02 (Comic Recall)` & `Phase 04 (MF-11 Ending)` (`v2.1`)
+
+*(Chỉ cần gen thêm đúng `1` block ngắn này trên ElevenLabs `Jessica` + `Mark` — `5` câu đáp án ở `Comic Recall` sẽ cắt trực tiếp từ `T02`, `T06`, `T14` của `VO-L01/02` để giữ 100% ngữ điệu thật trong truyện!)*
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[playful, quizzical] Quick rewind—remember Friday night? Why did Cap miss it?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[curious, bright] And how did he ask to meet another day?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[warm chuckle] So, what happened to my cozy night?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[upbeat, teasing] Saturday morning at the café—how was it?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[relaxed smile] No checklist! What do you say when plans stay flexible?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[warm, playful] So... same time next weekend?
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[relaxed, amused] Let's play it by ear.
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[light laugh, warm]
+```

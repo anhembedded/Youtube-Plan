@@ -4,10 +4,10 @@
 - **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 24 fps` · `vidkit.comic` · Comic-first / Master-Frame-First (`D-207`)
 - **Ngách:** `AMN-15_English-Learning-System`
 - **Ngày sửa đổi:** `2026-12-03`
-- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.1 (PROPOSED)` · `UPSTREAM_VERSIONS: 04 v1.1, 05 v2.0` (theo bản 06 v2.0 được cung cấp)
+- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.2` · `UPSTREAM_VERSIONS: 04 v1.2, 05 v2.1, Channel CH-7 (Trial v0.1)`
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái đề xuất:** 🟡 `REVIEW REQUIRED / READY FOR VISUAL SPIKE` — chưa xác nhận PASS chính thức, chưa cam kết QG-7.
-- **Phạm vi:** Giữ nguyên 8 beat, 10 shot window, 5 learning targets và tổng thời lượng `3:40`. Không sửa lời thoại của 05, không thay đổi upstream đã duyệt, không mở production hàng loạt.
+- **Trạng thái đề xuất:** 🟡 `READY FOR MF-11 & AUD-END` *(đã kiểm thử `MF-01..MF-10` + Motion Comic FX Test `20s`; bổ sung `Phase 02 Comic Recall` (`RV-01..03` tái sử dụng MF) và `Phase 04 Episode Closure` (`MF-11` mới + `END-01` + `AUD-END`))*
+- **Phạm vi:** `4` Phases theo audio thu thật (`~150s = 2m30s` tổng thời lượng). Giữ nguyên `100%` `MF-01..MF-10` & `VO-L01..L03` đã dựng ở `Phase 01` & `Phase 03`; chỉ gen thêm **`1` ảnh `MF-11`**, `1` block thoại ngắn `VO-L04`, và nhạc kết `AUD-END`.
 
 > **Creative principle:** Make the comic feel alive, even when nothing is moving. Master-frame-first là cách ưu tiên hình kể chuyện hoàn chỉnh, không phải yêu cầu mọi shot phải có master trung tính, cutout hay animation.
 
@@ -263,11 +263,31 @@ A calm cinematic medium-wide shot on the street just after leaving the same art 
 A new fictional workplace situation shown from the viewer's first-person perspective, seated behind a busy office desk. In the foreground, a laptop with a simple abstract urgent notification icon, a few stacked folders and an unfinished work task clearly indicate that the viewer is occupied. No readable text is necessary. In the open doorway, Gemma, the recognizable adult Y2K character, leans in with a cheerful inviting gesture and looks directly toward the viewer, as if asking them to go to lunch. She is the only visible person; do not depict Cap or the viewer's face. Use natural perspective, approachable expression, warm everyday lighting and uncluttered negative space in the lower third and beside the speaker for editor-added prompts. Single full-bleed comic illustration. No speech bubbles, timers, countdown numbers, answer text, teaching UI or panel borders.
 ```
 
-**Voice/interaction note:** Gemma là người mời, người xem là người trả lời. Giọng model answer do 05 v2.0 quy định; nếu 05 dùng Mark/Cap làm giọng mẫu, đó là voice model ngoài khung POV, không có nghĩa Cap đang ngồi ở bàn. Không thêm nhân vật/giọng thứ ba nếu upstream chưa duyệt.
+**Voice/interaction note:** Gemma là người mời, người xem là người trả lời. Giọng model answer do 05 quy định; dùng Mark/Cap làm giọng mẫu ngoài khung POV.
+
+### 4.13. `MF-11` — Until Next Time (`Phase 04: Episode Closure`) *(CẦN GEN MỚI)*
+
+- **Output:** `NEUTRAL` · friendly direct-to-viewer café two-shot (`16:9`).
+- **Ref:** `chr-01_gemma-dossier.jpg`, `chr-02_cap-dossier.jpg`, và **`MF-05_cafe-reunion.jpg`** (khóa ngoại hình & không gian quán café sáng thứ Bảy).
+- **Lock:** `SAT-OUT` của Gemma & Cap, *The Corner Café*, cốc sứ/bánh ngọt, **nhìn thẳng ấm áp về phía ống kính** như đang kết thúc cuộc hẹn cùng người xem, **khung nền sạch hoàn toàn không chữ**.
+
+```text
+Saturday late afternoon or warm golden hour back at The Corner Café, friendly episode closing shot. Cinematic medium two-shot of Gemma and Cap seated comfortably at the café wooden table beside the window, wearing the exact approved Saturday outfits from MF-05 (Gemma in purple Y2K jacket over pink butterfly crop top with her pink-streaked hair and star clips; Cap in brown herringbone tweed jacket over black turtleneck and rectangular glasses). Instead of looking only at each other, BOTH Gemma and Cap now turn slightly toward the camera with warm, natural smiles and relaxed eye contact toward the viewer, as if wrapping up a great hangout with a close friend. Gemma leans lightly with a playful smile; Cap holds or sits beside a ceramic coffee cup with a calm amused expression. Warm sunlight streaming across the wooden table, coffee cups and leftover market rolled art print visible nearby, soft inviting atmosphere. Leave clean subtle breathing room on the right/upper corner for an editor End Screen transition. Single full-bleed comic illustration. Zero readable text, zero signs with letters, zero speech bubbles, zero impact lines, zero panel borders.
+```
+
+### 4.14. Tài sản Lập trình Bổ sung cho `Phase 02` & `Phase 04` (`vidkit` Code-Driven — `0` Gen Ảnh)
+
+| Mã Asset | Vai trò | Thành phần & Kỹ thuật dựng bằng `vidkit` |
+| :--- | :--- | :--- |
+| `RV-01` | `Comic Recall — 5 khoảnh khắc` (`B07b`) | Tái sử dụng & crop cận 5 Master Frame sẵn có: `MF-02` (`CK-03`), `MF-03B` (`CK-04`), `MF-04B` (`CK-01`), `MF-05` (`CK-02`), `MF-09` (`CK-05`). |
+| `RV-02` | Card câu hỏi + Bubble đáp án bật lò xo | `SpringComicBubbleLayer` / thẻ câu hỏi sạch góc trên + trích phát lại clip thoại gốc từ `VO-L01/02` (`T02`, `T06`, `T14`). |
+| `RV-03` | Thanh đếm gợi nhớ `3.5s` | Thanh tiến độ nhẹ `3.5s` (không chèn âm thanh ồn) giữa câu dẫn của Gemma và câu đáp án gốc. |
+| `END-01` | Template End Screen `AMN-15` | Card kết tái sử dụng giữa mọi tập dài (`MF-11` thu nhỏ/làm mờ nhẹ + khung Subscribe / Next Episode `YouTube 16:9 safe zones`). |
+| `AUD-END` | Nhạc kết tập (`~15s`) | Theo `long/06b_AUDIO_DESIGN.md` (`VA-04`). |
 
 ---
 
-## 5. Screen-State & Audio Direction Map
+## 5. Screen-State, Motion Comic Upgrades (`vidkit.comic + vidkit.fx`) & Audio Map
 
 Đây là kế hoạch dựng theo shot, không yêu cầu mỗi state phải tạo một ảnh riêng. Thứ tự state có thể điều chỉnh trong window để khớp audio đã duyệt.
 
