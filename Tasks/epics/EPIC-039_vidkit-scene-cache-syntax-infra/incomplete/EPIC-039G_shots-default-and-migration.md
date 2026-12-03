@@ -1,9 +1,9 @@
 # EPIC-039G — `shots` thành cách viết mặc định và lệnh chuyển cảnh cũ
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Execution
 **Reasoning demand:** High — chuyển hàng nghìn khóa thô mà hình không đổi
-**Readiness:** Draft — chờ thiết kế EPIC-039A và rà EPIC-039B chốt; khi chốt, Planner điền lại §1.3, §4.1, §4.2 theo D-205
+**Readiness:** Ready — D-205 §3.3 (VK-153): lệnh chuyển chỉ giữ cảnh mở lại giống hệt
 **Source:** Owner, chat 2026-12-03 ([SRC-547](../../../../Docs/README.md#7-source-register)): *"C. va cac de xuat ... tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*.
 **Risk:** 🔴 — chuyển làm đổi video owner đã duyệt
 **Size:** L
@@ -46,22 +46,23 @@ Soát 2026-12-03: 1734 chỗ `"fx": "FX-nn"`, 0 tệp video dùng `shots`; quy t
 | CR-2 | Tệp ngắn hơn | số khóa trước và sau | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Lệnh chuyển chạy được, có chế độ xem trước (CR-1, C3)
+- [x] 1. Lệnh chuyển chạy được, có chế độ xem trước (CR-1, C3)
 - [ ] 2. Mọi video đang làm đã chuyển (video owner đã duyệt chỉ khi owner đồng ý); so khung mỗi giây trong ngưỡng D-205 (CR-2)
-- [ ] 3. `use-vidkit`, TUTORIAL, USAGE hướng dẫn cách viết mới (CR-2)
-- [ ] 4. Ghi số khóa trước và sau (CR-2)
+- [ ] 3. `use-vidkit`, TUTORIAL, USAGE hướng dẫn cách viết mới (CR-2): USAGE và `use-vidkit` đã có lệnh; TUTORIAL chưa đổi sang `shots`
+- [x] 4. Ghi số khóa trước và sau (CR-2): VP-025_vi 269 → 269 (0 cảnh chuyển được)
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** Theo D-205
+- **Locked option / approach:** Theo D-205 §3.3: nhận ra ngược mẫu ảnh nền thẳng, ảnh phủ, thẻ, dòng nguồn; chứng minh bằng cách mở `shots` ra và so với cảnh cũ
 - **Rationale:** Chốt ở A, rà ở B
 - **Decision / authority reference:** D-205
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | theo D-205 | Planner điền sau B | — |
+| 1 | `tools/vidkit/vidkit/project/impl/reverse_scene_migrator.py` | nhận ngược mẫu, mở lại, so | cảnh giống hệt mới được giữ |
+| 2 | `tools/vidkit/vidkit/project/impl/video_scenes_migrate_cli.py` | lệnh báo cáo, `--write` giữ bản cũ | báo cáo số khóa |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** Video nào so khung khác thì giữ tệp cũ và ghi lý do
@@ -75,12 +76,13 @@ Soát 2026-12-03: 1734 chỗ `"fx": "FX-nn"`, 0 tệp video dùng `shots`; quy t
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python3 tools/vidkit/run_tests.py` | OK | Not done | Not done |
-| 2 | so khung mỗi video | giống | Not done | Not done |
-| 3 | đọc hướng dẫn `use-vidkit` và USAGE | dùng cách mới | Not done | Not done |
-| 4 | đếm khóa | có số | Not done | Not done |
+| 1 | `python3 tools/vidkit/run_tests.py` | OK | `test_reverse_scene_migrator.py` | Pass |
+| 2 | `python3 -c "from vidkit.project import main; main(['video-scenes-migrate','<VP-025_vi>'])"` | cảnh chuyển được giống | 0/5 chuyển được | Fail (không có gì để so) |
+| 3 | `grep -c video-scenes-migrate tools/vidkit/docs/USAGE.md` | 1 | 1 | Pass (TUTORIAL chưa) |
+| 4 | `python3 -c "from vidkit.project import main; main(['video-scenes-migrate','<VP-025_vi>'])"` | có số | 269 → 269 | Pass |
 
 - **Independent review:** Pending — EPIC-039I
 
 ## Resume (optional; while unfinished)
-Owner đã trả lời (SRC-548, 2026-12-03, D-205 §4): Q-052 chỉ chuyển thử **một video ngắn gần nhất** để kiểm tra (băm khung trước và sau bằng nhau), không chuyển hàng loạt. Planner chọn video đó khi điền DoR (cần xác định "ngắn gần nhất" từ `Videos/` của các niche). Chưa làm: DoR, chờ E, F.
+Làm xong (2026-12-03): lệnh `video-scenes-migrate` (báo cáo, `--write` giữ `.before-migrate`), bằng chứng là cảnh mở lại giống hệt; 5 test module. Đo trên VP-025_vi (video ngắn gần nhất, Q-052): **0 trên 5 cảnh chuyển được**, 269 → 269 khóa. Lý do đầu tiên của từng cảnh: SC-1, SC-2, SC-5 nhiều khóa camera hoặc dịch tâm (không phải đẩy thẳng); SC-3 bản đồ chưa có dạng ý định cho khóa `descend_from`, `tracks[].span`; SC-4 thiếu `country` trong dòng nguồn. Còn nữa sau khi bỏ lý do đó: `ease: smooth`, `edge`, `panel`, thời điểm số `t: 14` so với `"end"`, lề `span` của dòng nguồn.
+Chưa làm / cần quyết (Planner): mở rộng từ vựng `shots` (khóa `ease`, `keys` nhiều khóa, `country` tùy chọn, lề `span`, `edge`/`panel`) để một video thật chuyển được; không làm trong phiên này vì mỗi khóa đổi hình khung và cần đo `video-frame --compare`. TUTORIAL chưa viết bằng `shots`. Hành động kế tiếp: owner quyết có mở rộng từ vựng không (đề xuất: có, từng khóa một, mỗi khóa kèm so khung).

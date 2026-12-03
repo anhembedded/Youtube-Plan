@@ -31,7 +31,7 @@ gantt
     EPIC-039D Dung lai theo canh             :done, d, 2026-12-03, 1d
     EPIC-039E Ten hieu ung don vi mac dinh   :active, e, after d, 2d
     EPIC-039F Moc theo loi doc               :active, f, after e, 2d
-    EPIC-039G Shots mac dinh va chuyen canh  :g, after f, 3d
+    EPIC-039G Shots mac dinh va chuyen canh  :active, g, after f, 3d
     Owner chon lop nen                       :milestone, mc, after c, 0d
     EPIC-039H Dua lop nen vao vidkit         :active, h, after mc d, 3d
 
@@ -52,7 +52,7 @@ gantt
 | [EPIC-039D](completed/EPIC-039D_scene-cache.md) | Dung lai theo canh | `main` / không PR | 🔴 | ✅ Done | 2026-12-03 |
 | [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Ten hieu ung, don vi, mac dinh | `main` / không PR | 🟡 | 🟡 In progress | — |
 | [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Moc theo loi doc | `main` / không PR | 🟡 | 🟡 In progress | — |
-| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh va chuyen canh | `main` / không PR | 🔴 | 🔵 Planned | — |
+| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | Shots mac dinh va chuyen canh | `main` / không PR | 🔴 | 🟡 In progress | lệnh xong, 0/5 cảnh VP-025_vi chuyển được |
 | [EPIC-039H](incomplete/EPIC-039H_adopt-infrastructure.md) | Dua lop nen vao vidkit | `main` / không PR | 🟡 | 🟡 In progress | — |
 | [EPIC-039I](incomplete/EPIC-039I_review-and-remeasure.md) | Ra doc lap va do lai | `main` / không PR | 🟡 | 🔵 Planned | — |
 
