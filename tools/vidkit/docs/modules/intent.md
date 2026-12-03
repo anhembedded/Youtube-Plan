@@ -18,3 +18,5 @@
 `shots[].picture` nhận `keys` theo dạng khóa camera (`t`, `x`, `y`, `w`), cùng `ease` và `through`; `keys` không đi cùng `frame` hoặc `move`. Bộ chuyển chỉ giữ cảnh khi mở lại đúng camera và lớp (VK-153). `pack.credit.country` có thể bỏ.
 
 Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.picture.move` với ratio được từ chối cho đến khi kiểm soát được độ vượt biên khi nội suy và chuyển đơn vị.
+
+`shots[].over` nhận danh sách ảnh phủ có `id` và camera (`keys`, `ease`, `through`, `units`), theo thứ tự ghép; dạng chuỗi cũ vẫn dùng được. `credit` nhận id hoặc đối tượng gồm `id` cùng `span`, `edge`, `panel` tùy chọn. Bộ chuyển chỉ giữ cảnh nếu mở ra đúng camera và lớp (VK-153).

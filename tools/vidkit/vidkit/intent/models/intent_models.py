@@ -67,12 +67,12 @@ class ShotIntent:
 
     until: object
     picture: tuple[tuple[str, object], ...] | None = None
-    over: str | None = None
+    over: str | list[dict] | None = None
     mood: str | None = None
     clip: tuple[tuple[str, object], ...] | None = None
     map_data: tuple[tuple[str, object], ...] | None = None
     card: tuple[str, ...] | None = None
-    credit: str | None = None
+    credit: str | dict | None = None
     transition: str | None = None
 
 

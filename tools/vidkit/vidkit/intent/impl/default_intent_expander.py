@@ -8,6 +8,7 @@ from vidkit.core import VidkitError
 
 from ..contracts.framing_policy import FramingPolicy
 from ..contracts.intent_expander import IntentExpander
+from ..models.intent_keys import PICTURE_INTENT_KEYS
 from ..models.intent_models import (
     ExpandedEntry, ExpansionResult, IntentPack, IntentScene,
     PictureMeta, ShotIntent, VideoRegistry,
@@ -32,7 +33,16 @@ def _card_layer(lines: tuple[str, ...], pack_card: dict, span: list) -> dict:
     }
 
 
-def _credit_layer(cid: str, pack_credit: dict, credits: dict, span: list, ptr: str, scene: str, file: str) -> dict:
+def _credit_layer(cid: str | dict, pack_credit: dict, credits: dict, span: list, ptr: str, scene: str, file: str) -> dict:
+    overrides = cid if isinstance(cid, dict) else {"id": cid}
+    if set(overrides) - {"id", "span", "edge", "panel"} or not isinstance(overrides.get("id"), str):
+        raise VidkitError("invalid credit", file=file or None, scene=scene, pointer=ptr, fix="use a credit id or an object with id and optional span, edge, panel")
+    raw_span = overrides.get("span")
+    if "span" in overrides and (not isinstance(raw_span, (list, tuple)) or len(raw_span) != 2 or not all(_camera_moment(v) for v in raw_span)):
+        raise VidkitError("invalid credit span", file=file or None, scene=scene, pointer=f"{ptr}/span", fix="use two scene moments")
+    if ("edge" in overrides and (not _number(overrides["edge"]) or overrides["edge"] < 0)) or ("panel" in overrides and not isinstance(overrides["panel"], bool)):
+        raise VidkitError("invalid credit edge or panel", file=file or None, scene=scene, pointer=ptr, fix="use a nonnegative edge and a boolean panel")
+    cid = overrides["id"]
     if cid not in credits:
         raise VidkitError(
             f"unknown credit {cid!r}", file=file or None, scene=scene or None, pointer=ptr,
@@ -44,6 +54,7 @@ def _credit_layer(cid: str, pack_credit: dict, credits: dict, span: list, ptr: s
         "fx": "FX-19", "category": rec["category"], "badge": rec["badge"],
         **({"country": pack_credit["country"]} if "country" in pack_credit else {}), "text": rec["text"],
         "y": pos["y"], "x": pos["x"], "size": pos["size"], "span": span,
+        **{k: copy.deepcopy(overrides[k]) for k in ("span", "edge", "panel") if k in overrides},
     }
 
 
@@ -90,7 +101,13 @@ def _camera_moment(value: object) -> bool:
 
 
 def _picture_camera(p: dict, pid: str, meta: PictureMeta, pack: IntentPack, framing: FramingPolicy, ptr: str, scene: str, file: str) -> dict:
-    at = f"{ptr}/picture"
+    at = ptr
+    if set(p) - set(PICTURE_INTENT_KEYS):
+        raise VidkitError("unknown picture camera keys", file=file or None, scene=scene, pointer=at, fix="use only documented picture keys")
+    if "frame" in p and (not isinstance(p["frame"], (list, tuple)) or len(p["frame"]) != 4 or not all(_number(n) for n in p["frame"]) or min(p["frame"][2:]) <= 0 or "move" in p):
+        raise VidkitError("invalid picture frame", file=file or None, scene=scene, pointer=f"{at}/frame", fix="write four numbers [x, y, from_width, to_width] with positive widths")
+    if "keys" not in p and "frame" not in p and not isinstance(p.get("move"), str):
+        raise VidkitError("picture needs keys, frame or move", file=file or None, scene=scene, pointer=at, fix="add keys, frame or a named move")
     if p.get("units") == "ratio" and "move" in p:
         raise VidkitError("ratio camera cannot use a named move yet", file=file or None, scene=scene, pointer=f"{at}/move", fix="use frame or keys with ratio units, or keep pixel units")
     if "keys" in p:
@@ -122,18 +139,28 @@ def _picture_layers(shot: ShotIntent, idx: int, span: list, scene_name: str, pac
         if pid not in pics_reg:
             raise VidkitError(f"unknown picture {pid!r}", file=file or None, scene=scene_name, pointer=f"{ptr}/picture/id", fix=f"register {pid!r} in registry.pictures")
         cam = f"{scene_name}_s{idx + 1}"
-        cams[cam] = _picture_camera(p, pid, pics_reg[pid], pack, framing, ptr, scene_name, file)
+        cams[cam] = _picture_camera(p, pid, pics_reg[pid], pack, framing, f"{ptr}/picture", scene_name, file)
         layer = {"fx": "FX-02", "camera": cam, "picture": pid, "span": span}
         pack_pic = dict(pack.picture_defaults)
         if shot.over is None and "backdrop" in pack_pic:
             layer["backdrop"] = pack_pic["backdrop"]
         layers.append(layer)
         entries.append(ExpandedEntry(len(layers) - 1, "FX-02", "shot+pack+registry", f"picture {pid} -> {cam}"))
-    if shot.over is not None:
+    if isinstance(shot.over, str):
         cam = f"{scene_name}_s{idx + 1}_over"
         cams[cam] = {"picture": shot.over, "keys": [{"t": 0.0, "x": 960.0, "y": 540.0, "w": 1920.0}, {"t": "end", "x": 960.0, "y": 540.0, "w": 1920.0}]}
         layers.append({"fx": "FX-02", "camera": cam, "picture": shot.over, "span": span, "transparent": dict(pack.over_defaults).get("transparent", True)})
         entries.append(ExpandedEntry(len(layers) - 1, "FX-02", "shot+pack", f"over {shot.over}"))
+    elif shot.over is not None:
+        if not isinstance(shot.over, list) or not shot.over or not all(isinstance(p, dict) and isinstance(p.get("id"), str) for p in shot.over):
+            raise VidkitError("over must be a picture id or nonempty list of picture objects", file=file or None, scene=scene_name, pointer=f"{ptr}/over", fix="write an id or a list of objects with id and camera keys")
+        for n, p in enumerate(shot.over):
+            pid, cam = p["id"], f"{scene_name}_s{idx + 1}_over{n + 1}"
+            if pid not in pics_reg:
+                raise VidkitError(f"unknown picture {pid!r}", file=file or None, scene=scene_name, pointer=f"{ptr}/over/{n}/id", fix="add the picture to registry.pictures")
+            cams[cam] = _picture_camera(p, pid, pics_reg[pid], pack, framing, f"{ptr}/over/{n}", scene_name, file)
+            layers.append({"fx": "FX-02", "camera": cam, "picture": pid, "span": span, "transparent": True})
+            entries.append(ExpandedEntry(len(layers) - 1, "FX-02", "shot+registry", f"over {pid}"))
     return layers, cams, entries
 
 

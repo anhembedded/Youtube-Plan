@@ -53,6 +53,26 @@ class TestReverseSceneMigrator(unittest.TestCase):
         self.assertIsNotNone(new, why)
         self.assertEqual(_expand(new)["cameras"], old["cameras"])
 
+    def test_vk153_multiple_overlays_keep_their_camera_paths(self):
+        registry = {**REGISTRY, "pictures": {**REGISTRY["pictures"], "VA-02": {"size": [2048, 1152]}}}
+        old = _expand(SHOTS)
+        old.pop("shots", None)
+        old["cameras"]["front"] = {"picture": "VA-02", "ease": "smooth", "keys": [{"t": 0, "x": 1024, "y": 576, "w": 1800}, {"t": 3, "x": 900, "y": 576, "w": 1600}]}
+        old["layers"].insert(1, {"fx": "FX-02", "camera": "front", "picture": "VA-02", "span": [0, "end"], "transparent": True})
+        old["cameras"]["front2"] = {"picture": "VA-02", "keys": [{"t": 0, "x": 800, "y": 500, "w": 1000}]}
+        old["layers"].insert(2, {"fx": "FX-02", "camera": "front2", "picture": "VA-02", "span": [0, "end"], "transparent": True})
+        new, why = ReverseSceneMigrator().migrate(old, PACK, registry)
+        self.assertIsNotNone(new, why)
+        built = expansion_to_dict(DefaultIntentExpander().expand(parse_intent_scene(new), parse_intent_pack(PACK), parse_video_registry(registry)))
+        self.assertEqual(built["cameras"]["SC-1_s1_over1"], old["cameras"]["front"])
+        self.assertEqual(built["cameras"]["SC-1_s1_over2"], old["cameras"]["front2"])
+
+    def test_vk153_invalid_overlay_reports_error(self):
+        for over in ([{"id": "VA-01"}], [{"id": "VA-01", "frame": None}], [{"id": "VA-01", "keys": [], "unitts": "ratio"}]):
+            scene = {"name": "SC-1", "shots": [{"until": "end", "over": over}]}
+            with self.assertRaises(VidkitError):
+                _expand(scene)
+
     def test_vk150_ratio_camera_units_survive_migration(self):
         old = _expand(SHOTS)
         old.pop("shots", None)
@@ -120,6 +140,21 @@ class TestReverseSceneMigrator(unittest.TestCase):
         expanded.pop("shots", None)
         migrated, why = ReverseSceneMigrator().migrate(expanded, pack, REGISTRY)
         self.assertIsNotNone(migrated, why)
+
+    def test_vk153_credit_can_preserve_panel_edge_and_span(self):
+        old = _expand(SHOTS)
+        old.pop("shots", None)
+        credit = next(layer for layer in old["layers"] if layer["fx"] == "FX-19")
+        credit.update(edge=0.0, panel=False, span=[-0.3, 12.3])
+        new, why = ReverseSceneMigrator().migrate(old, PACK, REGISTRY)
+        self.assertIsNotNone(new, why)
+        self.assertEqual(next(layer for layer in _expand(new)["layers"] if layer["fx"] == "FX-19"), credit)
+
+    def test_vk153_invalid_credit_overrides_are_reported(self):
+        for override in ({"span": None}, {"span": [0, {"say": ""}]}, {"edge": "bad"}, {"panel": "false"}):
+            scene = {"name": "SC-1", "shots": [{"until": "end", "credit": {"id": "Photo credit", **override}}]}
+            with self.assertRaises(VidkitError):
+                _expand(scene)
 
     def test_new_effect_names_still_infer_the_card_and_credit_pack_defaults(self):
         """VK-149, VK-153, N6: canonical effect names retain the pack metadata required for reverse migration."""

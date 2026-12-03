@@ -127,9 +127,9 @@ class ReverseSceneMigrator(SceneMigrator):
             return f"/layers/{i}/picture: {pid!r} is not in registry.pictures (add its size)"
         keys = cam.get("keys", [])
         if layer.get("transparent"):
-            if "over" in shot:
-                return f"/layers/{i}: a second overlay picture"
-            shot["over"] = pid
+            if set(cam) - {"picture", "keys", "ease", "through", "units"} or not isinstance(keys, list) or not keys:
+                return f"/cameras/{layer.get('camera')}: unsupported overlay camera"
+            shot.setdefault("over", []).append({"id": pid, **{k: copy.deepcopy(cam[k]) for k in ("keys", "ease", "through", "units") if k in cam}})
             return ""
         if "picture" in shot:
             return f"/layers/{i}: a second base picture (parallax stack)"
@@ -152,5 +152,6 @@ class ReverseSceneMigrator(SceneMigrator):
         cid = str(layer.get("text", ""))
         if cid not in (registry.get("credits") or {}):
             return f"/layers/{i}/text: {cid!r} is not in registry.credits"
-        shot["credit"] = cid
+        opts = {k: copy.deepcopy(layer[k]) for k in ("span", "edge", "panel") if k in layer and (k != "span" or layer[k] != [0, "end"])}
+        shot["credit"] = {"id": cid, **opts} if opts else cid
         return ""
