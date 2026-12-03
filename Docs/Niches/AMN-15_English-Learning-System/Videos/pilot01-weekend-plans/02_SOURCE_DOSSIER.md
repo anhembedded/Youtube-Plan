@@ -5,13 +5,13 @@
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
-- **Hồ sơ Định mức Nghiên cứu (`ACTIVE_RESEARCH_PROFILE`):** [`SHORT-ONLY` (mặc định lập kế hoạch: `6–12` mệnh đề, `4–8` tư liệu hình hoặc kế hoạch `T4/T5` cho `9:16`) / `LONG-FIT` (bám `Research Budget` & `ESTIMATED_NATURAL_RUNTIME`) / `DUAL-SPLIT`]
+- **Hồ sơ Định mức Nghiên cứu (`ACTIVE_RESEARCH_PROFILE`):** `DUAL-SPLIT` (`LONG-FIT` `~4–5 phút` + `1` Short `~25–35s` trích thử; `Research Budget <= 0.5 giờ`)
 - **Quản lý phiên bản & Hợp đồng Bàn giao Tầng 1 (`Versioning & Upstream Sync`):**
   - `ARTIFACT_VERSION:` `1.0` · `UPSTREAM_VERSIONS:` `01_EDITORIAL_DIRECTION v1.0` · `LAST_VALIDATED:` `2026-12-03`
-  - `PACKAGING_STATUS:` [`PACKAGING-EVIDENCE-COMPATIBLE` / `REVISE_PACKAGING_IN_L1`] · `QG1_CONDITIONS_RESOLVED:` [`N/A (QG-1 PASS)` / `Yes — đóng toàn bộ` / `No — CHẶN Tầng 3 / HG-1`]
-  - `LEVEL_REVISION_LOG:` [`Không có` hoặc ghi rõ ID mệnh đề chỉnh hạng ngay tại Tầng 2 trước khi chốt `QG-2` kèm căn cứ nguồn mới]
+  - `PACKAGING_STATUS:` `PACKAGING-EVIDENCE-COMPATIBLE` · `QG1_CONDITIONS_RESOLVED:` `Partial — từ điển EN-EN CK-01..CK-05 đã xác minh (5/5); danh sách SFX CC0 đang ở trạng thái lead Freesound CC0 chờ tải file thật trước HG-2`
+  - `LEVEL_REVISION_LOG:` `Không có`
 - **Cổng chất lượng:** `QG-2`
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "PASS", "CONDITIONAL PASS", "REVISE", "HOLD", "PIVOT", "REJECT" -->
+- **Trạng thái:** 🟡 CONDITIONAL PASS <!-- ENUM: "🟡 Draft", "PASS", "CONDITIONAL PASS", "REVISE", "HOLD", "PIVOT", "REJECT" -->
 
 ---
 
@@ -20,74 +20,68 @@
 <!-- REQUIRED: SOURCE_BIBLIOGRAPHY_TABLE -->
 <!-- FIELD_SCHEMA: Source_ID (SRC-nn), Pre_SRC, Source_Type, Author_Title, Year_Era, Archive_Status, Local_Path, Independence_Reliability_Critique -->
 
-| Mã nguồn | Ánh xạ `PRE-SRC` | Loại nguồn (Sơ cấp / Thứ cấp / Lưu trữ / Bảo tàng) | Tác giả & Tên tài liệu / Hồ sơ / Hiện vật | Năm / Thời kỳ | Trạng thái lưu trữ (`Archive Status`: `DISCOVERED` / `RETRIEVED` / `LOCAL STORED` / `PERMALINK LOCKED` / `VERIFIED FOR CLAIM`) & Đường dẫn | Độc lập nguồn, Độ tin cậy & Phê bình nguồn sơ cấp (tác giả, bối cảnh, động cơ báo cáo) |
+| Mã nguồn | Ánh xạ `PRE-SRC` | Loại nguồn | Tác giả & Tên tài liệu / Hồ sơ | Năm / Thời kỳ | Trạng thái lưu trữ (`Archive Status`) & Đường dẫn | Độc lập nguồn, Độ tin cậy & Phê bình nguồn sơ cấp |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
-| `SRC-nn1` | `PRE-SRC-01` | Sơ cấp (Hồ sơ lưu trữ / Bảo tàng) | [Cơ quan lưu trữ / Bảo tàng], *[Tên hồ sơ / Bản ghi hiện vật]* | [Năm] | `VERIFIED FOR CLAIM` — `Evidence/SRC-nn1_<slug>.pdf` | Cao · Độc lập với `SRC-nn3`; [ghi rõ bối cảnh lập hồ sơ / giới hạn hành chính] |
-| `SRC-nn2` | — | Sơ cấp (Nhật ký / Lời chứng / Văn bản quy phạm) | [Tên nhân chứng / Cơ quan], *[Tên nhật ký / Biên bản]* | [Năm] | `LOCAL STORED` — `Evidence/SRC-nn2_<slug>.pdf` | [Ghi rõ lập trường người viết, khoảng cách thời gian, thiên kiến tiềm ẩn nếu có] |
-| `SRC-nn3` | — | Thứ cấp (Công trình học thuật / Kỹ thuật) | [Tác giả], *[Tên sách / Luận án / Chuyên khảo]* | [Năm] | `PERMALINK LOCKED` — `Evidence/SRC-nn3_<slug>.pdf` | Cao · Dẫn chéo nguồn sơ cấp `[...]` *(lưu ý không đếm trùng nếu cùng dựa trên `SRC-nn1`)* |
+| `SRC-001` | `PRE-SRC-01` | Thiết kế nội bộ | AMN-15, *[Learning-Coverage-Matrix-MVP20.md](../../Research/Learning-Coverage-Matrix-MVP20.md)* | `2026-12-02` | `VERIFIED FOR CLAIM` — tài liệu nội bộ kho | Cao về phạm vi chương trình `L1` (`CK-01..CK-05`); là bản quy hoạch nội bộ, không phải chứng cứ ngôn ngữ học |
+| `SRC-002` | `PRE-SRC-02` | Kiểm thử nội bộ | AMN-15, *[S1_voice-and-linguistic-qa.md](../../Research/S1_voice-and-linguistic-qa.md)* | `2026-12-02` | `VERIFIED FOR CLAIM` — tài liệu nội bộ kho | Xác nhận owner nghe đạt giọng `Jessica + Mark` Khối B; chưa kiểm `A38` trên người học thật |
+| `SRC-003` | `PRE-SRC-03` | Benchmark kỹ thuật | AMN-15, *[S2_cvls-coffee-spill-spike.md](../../Research/S2_cvls-coffee-spill-spike.md)* | `2026-12-03` | `VERIFIED FOR CLAIM` — tài liệu nội bộ kho | Đo thật `45.57 ms/khung` CPU (`1080p`), `~0.98 giờ / 15s` trên `vidkit.comic` |
+| `SRC-004` | — | Từ điển chuẩn (Thứ cấp tham chiếu) | Cambridge University Press, *Cambridge Dictionary* (`take a rain check`, `play it by ear`, `come up / something came up`, `end up`, `chill`) | `2026-12-03` | `PERMALINK LOCKED` — `dictionary.cambridge.org` (tra trực tiếp `2026-12-03`) | Rất cao & độc lập hoàn toàn với `SRC-001..003`; xác minh nghĩa chuẩn, collocation và sắc thái trang trọng/thân mật |
+| `SRC-005` | — | Kho âm thanh mở | Freesound.org, *Bộ lọc giấy phép CC0 (Creative Commons 0)* cho `coffee shop ambience`, `rain thunder`, `footsteps`, `phone notification` | `2026-12-03` | `DISCOVERED` — `freesound.org` (chờ tải file `.wav/.ogg` cụ thể trước `HG-2`) | Chỉ là đầu mối tìm kiếm (`DISCOVERED`); từng tệp SFX tải về phải ghi URL + tác giả + xác nhận nhãn `CC0` mới được tính `🟢 CLEARED` |
 
 ---
 
 ## 2. Sổ Bằng chứng, Khả năng Chứng minh & Đóng băng Phân loại (Evidence Ledger — `RULE-02-FREEZING`)
 
 <!-- REQUIRED: EVIDENCE_LEDGER_TABLE -->
-<!-- RULES: Source Entailment & Quantitative Scope enforced; downstream Level Freezing applies across Layers 3-8 (controlled revision inside Layer 2 must be logged above). Priority Storytelling Fuel reads active niche 02_EVIDENCE_RULES.md. Zero narration sentences here. -->
-- `F-n` (Fact): Dữ kiện xác thực, được nguồn trực tiếp chứng minh trong đúng phạm vi nêu ra (*không suy diễn quá biên độ nguồn; vắng mặt trong mẫu khảo sát ≠ phủ định toàn cầu*).
-- `I-n` (Interpretation): Nhận định, suy luận chuyên gia/nhân chứng (có **Spoken Alias** ngắn gọn ưu tiên `≤ 5 từ`, mở rộng tự nhiên khi cần giữ chính xác chủ thể/thời điểm).
-- `H-n` (Hypothesis): Giả thuyết còn tranh cãi (giữ song hành các góc nhìn đối lập, không tự chốt).
-- `U-n` (Unverified / Gap / Myth): Giai thoại chưa kiểm chứng hoặc khoảng trống dữ liệu (`GAP` — cấm trình bày như `F-n`).
-- *Quy chuẩn định lượng (`Quantitative Scope`):* Mọi dòng `F/I/H` chứa số liệu/tỷ lệ/ngân sách phải ghi rõ trong cột *Loại & Khả năng chứng minh*: `Tử số · Mẫu số/Đơn vị · Gross/Net · Mốc cắt · Ước tính/Khảo sát vs Kiểm đếm (+ sai số)`.
-
-| Mã ID | Phân loại | Tuyên bố / Dữ kiện cốt lõi (chỉ ghi sự thật, không mớm lời thoại) | Loại mệnh đề · Trạng thái chứng minh · Ranh giới phạm vi · Giới hạn nguồn *(và `Quantitative Scope` nếu có số liệu)* | Nguồn (`SRC-xx`) & Trang / ID | Nhãn gán nguồn văn nói (`Spoken Alias`, ưu tiên `≤ 5 từ`) | Xử lý Bất định, Phê bình & Mâu thuẫn `[RED-01]` |
+| Mã ID | Phân loại | Tuyên bố / Dữ kiện cốt lõi (chỉ ghi sự thật, không mớm lời thoại) | Loại mệnh đề · Trạng thái chứng minh · Ranh giới phạm vi · Giới hạn nguồn | Nguồn (`SRC-xx`) | Nhãn gán nguồn văn nói (`Spoken Alias`, `≤ 5 từ`) | Xử lý Bất định, Phê bình & Mâu thuẫn `[RED-01]` |
 | :---: | :---: | :--- | :--- | :---: | :--- | :--- |
-| `F-01` | Fact | [Dữ kiện vật lý / hồ sơ gốc / thông số kỹ thuật] | `Catalog/Physical Fact` · `DIRECTLY ENTAILED` · **Phạm vi:** [chỉ hiện vật/địa phương cụ thể] · **Giới hạn:** [nguồn không chứng minh...] | `SRC-nn1` ([Trang / ID]) | — *(hoặc alias nếu cần rõ chủ thể)* | ✅ Xác minh trực tiếp; không suy rộng ra nhóm/tuyến khác |
-| `F-02` | Fact (`Stat`) | [Dữ kiện số liệu, tỷ trọng hoặc mốc thống kê] | `Statistical Metric` · `DIRECTLY ENTAILED` · **Quant Scope:** Tử số `[...]` / Mẫu số `[...]` · `[Gross/Net]` · Mốc `[...]` · `[Báo cáo/Ước tính]` · **Giới hạn:** [không so sánh chéo khác định nghĩa] | `SRC-nn1` ([Trang / Mục]) | *"[nếu cần gắn nguồn số liệu]"* | ✅ Giữ nguyên định nghĩa gốc; tách rõ ước tính vs kiểm đếm |
-| `I-01` | Interpretation | [Nhận định của chuyên gia / giám tuyển / cơ quan] | `Expert Interpretation` · `DIRECTLY ENTAILED` · **Phạm vi:** [...] · **Giới hạn:** [nhận định, chưa phải đồng thuận tuyệt đối] | `SRC-nn3` ([Trang / Mục]) | *"[Ví dụ: giám tuyển Cleveland / báo cáo RAND]"* | 💬 Quy gán rõ chủ thể & bối cảnh nguồn |
-| `H-01` | Hypothesis | [Điểm còn tranh luận giữa các nguồn] | `Contested Hypothesis` · `PARTIALLY ENTAILED` · **Giới hạn:** [2 luồng lý giải song song] | `SRC-nn1`, `SRC-nn3` | *"[hai luồng sử liệu]"* | ⚖️ Giữ nguyên hai giả thuyết đối lập |
-| `U-01` | Gap / Myth | [Khoảng trống hồ sơ hoặc giai thoại chưa kiểm chứng] | `Gap / Unverified` · `GAP` / `Not Established` · **Giới hạn:** [vắng dữ liệu trong mẫu khảo sát ≠ không tồn tại] | `SRC-nn2` ([Ghi chú]) | *"[ghi chú giai thoại/khoảng trống]"* | 📖 Ghi rõ khoảng trống; cấm biến im lặng thành phủ định tuyệt đối |
+| `F-01` | Fact | `Take a rain check` là thành ngữ dùng để từ chối lời mời hiện tại một cách lịch sự kèm mong muốn nhận lời vào dịp khác (ví dụ: *"can I take a rain check on that cup of coffee?"*). | `Lexical Fact` · `DIRECTLY ENTAILED` · **Phạm vi:** Giao tiếp thân mật–bán trang trọng · **Giới hạn:** Không dùng cho hủy hợp đồng/văn bản chính thức | `SRC-004` | *Cambridge Dictionary* | ✅ Xác minh trực tiếp; cần kèm visual gợi ý hẹn lại để tránh hiểu nhầm từ chối thẳng |
+| `F-02` | Fact | `Play it by ear` nghĩa là quyết định cách xử lý tùy theo diễn biến thực tế thay vì chốt kế hoạch cứng từ trước. | `Lexical Fact` · `DIRECTLY ENTAILED` · **Phạm vi:** Lên kế hoạch linh hoạt · **Giới hạn:** Không mang nghĩa chơi nhạc | `SRC-004` | *Cambridge Dictionary* | ✅ Xác minh trực tiếp |
+| `F-03` | Fact | `Something came up` (từ *come up*) diễn tả một vấn đề, công việc hoặc sự kiện bất ngờ xuất hiện khiến người nói phải đổi hoặc hủy kế hoạch phút chót. | `Lexical Fact` · `DIRECTLY ENTAILED` · **Phạm vi:** Lý do khách quan bất ngờ · **Giới hạn:** *Come up* còn nghĩa B2 khác (nêu chủ đề/cơ hội), không trộn vào tập này | `SRC-004` | *Cambridge Dictionary* | ✅ Giữ đúng 1 nghĩa tình huống hủy hẹn trong `L1` |
+| `F-04` | Fact | `End up` diễn tả việc cuối cùng rơi vào một tình huống hoặc địa điểm sau chuỗi sự kiện, thường ngoài dự tính ban đầu (`end up + -ing / in / as`). | `Lexical Fact` · `DIRECTLY ENTAILED` · **Phạm vi:** Kết quả sau chuỗi việc · **Giới hạn:** Tập trung mẫu `end up + V-ing` | `SRC-004` | *Cambridge Dictionary* | ✅ Xác minh trực tiếp các mẫu collocation |
+| `F-05` | Fact | `Chill` (tính từ thân mật) mô tả trạng thái/bầu không khí thư giãn, thoải mái, không căng thẳng (*"a very chilled mood"*). | `Lexical Fact` · `DIRECTLY ENTAILED` · **Phạm vi:** Văn nói thân mật · **Giới hạn:** Tách biệt với nghĩa động từ *"làm lạnh"* | `SRC-004` | *Cambridge Dictionary* | ✅ Xác minh trực tiếp |
+| `F-06` | Fact (`Stat`) | Khung hình `1080p` của `vidkit.comic` đạt tốc độ render thuần CPU `45.57 ms/khung` (`72` khung mẫu trong `3.281s`) và tổng `~0.98 giờ` cho `15s` `Spike S-2`. | `Technical Metric` · `DIRECTLY ENTAILED` · **Quant Scope:** `72` khung `1920×1080` / `3.281s` · máy Windows CPU · **Giới hạn:** Chưa đo trên tập `4` phút đầy đủ | `SRC-003` | *Spike S-2 benchmark* | ✅ Dùng để lập ngân sách `Master Frame` hợp lý ở Layer 3 |
+| `I-01` | Interpretation | Chuỗi `Something came up` → `take a rain check` → `play it by ear` kết hợp ngữ điệu ấm áp giúp dời hẹn mà không tạo cảm giác né tránh hay căng thẳng. | `Pragmatic Interpretation` · `DIRECTLY ENTAILED` · **Phạm vi:** Quan hệ bạn bè/đồng nghiệp thân | `SRC-001`, `SRC-004` | *ngữ dụng giao tiếp* | 💬 Ràng buộc cảnh phải thể hiện thái độ chân thành + hẹn lại thật |
+| `U-01` | Gap | Hiệu quả hiểu trực tiếp `A38` của người học `A2→B1` trên tập `4–5 phút` `No Vietnamese Narration` chưa có số đo thực nghiệm từ người học thật. | `Gap` · `GAP` · **Giới hạn:** Mới qua đánh giá thiết kế nội bộ | `SRC-001`, `SRC-002` | *chưa test người học* | 📖 Giữ nguyên trạng thái chưa kiểm chứng cho tới `EPIC-038C` |
 
-### 2.1. Nguyên liệu Kể chuyện Thích ứng theo Ngách (Niche-Adaptive Storytelling Fuel — `RULE-02-STORYTELLING-FUEL`)
+### 2.1. Nguyên liệu Kể chuyện Thích ứng theo Ngách (`RULE-02-STORYTELLING-FUEL`)
 
 <!-- REQUIRED: STORYTELLING_FUEL_TABLE -->
-<!-- PURPOSE: Đọc nhóm ưu tiên từ `02_EVIDENCE_RULES.md` của ngách đang chạy (AMN-8 / AMN-13 / AMN-14). Trích dẫn lời nói là TÙY CHỌN (`N/A` hợp lệ); khi có trích dẫn phải giữ bối cảnh & lập trường. Không áp đặt phong cách/nhịp kể của Tầng 3–5. -->
-
-| Mã neo | Nhóm nguyên liệu ưu tiên (theo `02_EVIDENCE_RULES.md` ngách) | Nội dung nguyên bản / Cơ chế / Tương phản vật lý | Bối cảnh & Lập trường nguồn *(bắt buộc nếu là trích dẫn; ghi `N/A` nếu không có lời chứng)* | Mã mệnh đề & Nguồn (`F/I/H`, `SRC-xx`, trang) | Tiềm năng gợi mở cho Tầng 3–5 *(không áp đặt)* |
+| Mã neo | Nhóm nguyên liệu ưu tiên | Nội dung nguyên bản / Cơ chế / Tương phản | Bối cảnh & Lập trường nguồn | Mã mệnh đề & Nguồn | Tiềm năng gợi mở cho Tầng 3–5 |
 | :---: | :--- | :--- | :--- | :---: | :--- |
-| `SF-01` | [`Object/Wear/Provenance` · `Mechanism/Scale` · `Witness/Constraint`] | [Thông số vật lý, cơ chế vận hành, tỷ lệ đối chiếu hoặc chi tiết thực chứng] | `N/A — neo thực chứng vật lý/cơ chế` *(hoặc bối cảnh hồ sơ)* | `F-01` (`SRC-nn1`, tr. X) | Điểm neo trực quan / tương phản quy mô |
-| `SF-02` | [`Human Testimony` / `Boundary Condition` / `Misconception` / `Optional Quote`] | *"[Trích nguyên văn nếu thực sự có lời chứng giá trị; hoặc ghi `N/A — không có trích dẫn gốc xác thực`]"* | [Ai nói, với ai, trong hoàn cảnh/lập trường nào; tránh hiểu lầm thành giọng toàn dân] | `I-01` (`SRC-nn2`, tr. Y) | Dẫn chứng thái độ / điều kiện biên |
+| `SF-01` | `Pragmatic Contrast` | Đối lập giữa `Something came up` (sự cố bất ngờ lúc `17:55`) và `play it by ear` / `pretty chill` (sáng thứ Bảy thư giãn tại café) | `N/A — cấu trúc ngữ dụng` | `F-02`, `F-03`, `F-05` (`SRC-004`) | Tạo 2 nhịp cảm xúc đối lập giữa tối thứ Sáu gấp gáp và sáng thứ Bảy êm dịu |
+| `SF-02` | `Misconception / Counter-Cue` | Bẫy hiểu nhầm *"take a rain check"* = *"xem thời tiết"* hoặc *"từ chối luôn"* nếu thiếu hình ảnh hẹn lại cụ thể | `SRC-004` (nghĩa bóng hẹn dịp khác) | `F-01`, `I-01` (`SRC-004`) | Gợi ý trực quan lịch/tin nhắn dời sang sáng thứ Bảy để `A2` hiểu ngay |
 
 ---
 
 ## 3. Rà soát Bản quyền (5 Trạng thái), Vai trò Thị giác (`T1–T8`) & Độ phủ Định dạng (`RULE-02-VISUAL-CLASSES`)
 
 <!-- REQUIRED: VISUAL_RIGHTS_TABLE -->
-<!-- CLASSIFICATION: T1-ARCHIVE, T2-ILLUSTRATIVE, T3-RESTORED, T4-EXPLANATORY, T5-RECONSTRUCTION, T6-CONTEMPORARY, T7-AI-SYNTH-PROHIBITED, T8-ILLUSTRATIVE-RECONSTRUCTION -->
-
-| Mã `VA-nn` | Tên tư liệu / Hình ảnh / Bản đồ / Mô hình | Lớp (`T1–T6`, hoặc `T8` nếu track cho phép) | Vai trò bằng chứng · Biến đổi · Giới hạn hiển thị (`Role · Transform · Limitation`) | Nguồn & Giấy phép | Trạng thái Quyền (`CLEARED` / `WITH CONDITIONS` / `UNVERIFIED` / `PERMISSION REQ` / `BLOCKED`) | Độ sẵn sàng Kỹ thuật (`Effective Crop Res · 9:16/16:9 Fit · Clean In/Out`) |
+| Mã `VA-nn` | Tên tư liệu / Hình ảnh / Âm thanh | Lớp (`T1–T8`) | Vai trò bằng chứng · Biến đổi · Giới hạn hiển thị | Nguồn & Giấy phép | Trạng thái Quyền | Độ sẵn sàng Kỹ thuật |
 | :---: | :--- | :---: | :--- | :--- | :---: | :--- |
-| `VA-01` | [Ảnh / Hiện vật / Tài liệu gốc] | `[T1-ARCHIVE]` | `Direct Proof` · `Raw/Crop` · [hiển thị rõ X; không chứng minh Y] | [Nguồn · PD / CC0] | `🟢 CLEARED` | `[2400×3200px · crop 9:16 vẫn >= 1080px · & 16:9]` |
-| `VA-02` | [Ảnh mở cần ghi công / điều kiện] | `[T2-ILLUSTRATIVE]` | `Contextual/Comparative` · `Raw` · [cùng thời kỳ; chú thích bối cảnh] | [Nguồn · `CC BY 4.0`] | `🟢 CLEARED WITH CONDITIONS` *(ghi công tác giả/giấy phép)* | `[3000×2000px · khung 16:9 hoặc contain 9:16]` |
-| `VA-03` | [Bản đồ / Sơ đồ cơ chế / Mô phỏng] | `[T4-EXPLANATORY]` / `[T5-RECONSTRUCTION]` | `Explanatory Reconstruction` · `Synthesized` từ `F-01`, `F-02` | [Đồ họa kênh từ nguồn mở] | `🟢 CLEARED` | `[1920×1080px / 1080×1920px · Ngôn ngữ thị giác chính]` |
-| `VA-04` | [Tư liệu chưa rõ quyền / All Rights Reserved] | `[T1-ARCHIVE]` | `Direct Proof` · [cần thay hoặc xin Owner trước sản xuất] | [AP / Getty / `Undetermined`] | `🔴 UNVERIFIED` / `🔴 PERMISSION REQUIRED` *(hoặc `🔴 BLOCKED`)* | `[Chỉ tham chiếu nghiên cứu; CHẶN dùng làm cut chính thức nếu chưa gỡ]` |
+| `VA-01` | Bộ `Character Bundles` (`gemma/`, `cap/`, `ref_plates`) | `[T5-RECONSTRUCTION]` | `Contextual` · `Synthesized` (`Zodiac Urban Pop`, `BP-20`) · `0%` trẻ em (`R-47`) | Tự tạo `100%` (`C1`, `D-207`) | `🟢 CLEARED` | `Sẵn sàng (6/6 bundles)` |
+| `VA-02` | Bối cảnh & Master Frames gốc của Pilot 01 (sẽ sinh ở Layer 6) | `[T5-RECONSTRUCTION]` | `Explanatory` · `Synthesized` · `1920×1080` tách lớp `2.5D` | Tự tạo `100%` (`C1`, Owner gen) | `🟢 CLEARED` | `Chờ prompt ở Layer 6` |
+| `VA-03` | Giọng thoại `Jessica` (`Gemma`) & `Mark` (`Cap`) | `[T4-EXPLANATORY]` | `Direct Proof` (phát âm & sắc thái `CH-6`) · ElevenLabs | Tài khoản dự án (`D-006`, `"Narration: AI voice"`) | `🟢 CLEARED` | `Sẵn sàng gen ở Layer 5/6` |
+| `VA-04` | Bộ Foley SFX & BGM nền (`cafe ambience`, `rain`, `phone buzz`, `typing`, `cup clink`, `footsteps`) | `[T6-CONTEMPORARY]` | `Contextual` (tăng trải nghiệm `S-2` theo yêu cầu Owner) | Freesound `CC0` (`SRC-005`) hoặc tự tổng hợp | `🔴 UNVERIFIED` *(lead `DISCOVERED`, chưa tải file có URL `CC0` xác thực)* | `Chờ khóa file `CC0` trước `HG-2`` |
 
 - **Kết luận Độ phủ Thị giác (`Visual Storytelling Coverage`):**
-  - *Tổng quan tư liệu sạch (`🟢 CLEARED` / `🟢 CLEARED WITH CONDITIONS`, `T1–T6`):* `[n]` tư liệu/cảnh dự kiến (đối chiếu tham chiếu lập kế hoạch: Short `~4–8` / Long theo nhịp kể & mật độ `T4/T5`; ưu tiên độ phủ ý niệm & bằng chứng hơn đếm số lượng thuần túy).
-  - *Đánh giá độ phủ & Cảnh báo sớm:* [`SUFFICIENT` / `SUFFICIENT WITH T4-T5 VISUAL LANGUAGE` / `[VISUAL-GAP] — cần bổ sung đồ họa/tư liệu thay thế trước HG-1`]
+  - *Tổng quan tư liệu sạch (`🟢 CLEARED`):* `VA-01..03` phủ `100%` phần hình ảnh & giọng đọc chính (`T4/T5`); riêng `VA-04` (Foley SFX `CC0`) đang ở `🔴 UNVERIFIED` và bắt buộc chuyển sang `🟢 CLEARED` (tải file `CC0` kèm URL/tác giả hoặc tự tổng hợp) trước khi qua `HG-2`.
+  - *Đánh giá độ phủ:* `SUFFICIENT WITH T4-T5 VISUAL LANGUAGE` (kèm điều kiện khóa `VA-04` trước `HG-2`).
 
 ---
 
 ## 4. Rà soát Khớp nối & Phán quyết Cổng QG-2 (Evaluation Matrix — Multi-Status Gate)
 
 <!-- REQUIRED: QG2_EVALUATION_CHECKLIST -->
-- [ ] `[QG2-CRIT-1]` (`[RULE-02-EVIDENCE]`, `[RULE-02-FREEZING]`): 100% of claims graded (`F/I/H/U`) with **Claim Nature**, **Entailment Status**, **Scope Boundary**, **Evidence Limitation**, and **`Quantitative Scope`** (on all statistical claims); absence-of-evidence never inverted into false universal negation; `Level Freezing` intact (`0` unverified claims asserted as Fact; any Layer 2 revisions logged).
-- [ ] `[QG2-CRIT-2]` (`[RULE-02-UNCERTAINTY]`, `[RULE-02-MULTI-SOURCE-BALANCE]`): Primary-source bias/context critiqued, source conflicts calibrated (`[RED-01]`), and **Source Independence** verified per niche Layer 0 rules (shared lineages not double-counted; uncontested single-catalog facts distinguished from multi-source claims).
-- [ ] `[QG2-CRIT-3]` (`[RULE-02-LOCAL-STORE]`): Every key source tracks `Archive Status` (`LOCAL STORED` / `PERMALINK LOCKED` / `VERIFIED FOR CLAIM`) in `Evidence/`, with zero unverified/HTTP-blocked leads misrepresented as verified local records.
-- [ ] `[QG2-CRIT-4]` (`[RULE-02-STORYTELLING-FUEL]`): Spoken Attribution tags prioritize clarity & accuracy (`<= 5 words` preferred where clear) on `I-n`; Sub-table 2.1 extracts niche-priority Storytelling Fuel per niche `02_EVIDENCE_RULES.md` (quotes strictly optional / `N/A` allowed; `Speaker Stance & Context` preserved on every quote used).
-- [ ] `[QG2-CRIT-5]` (`[RULE-02-RIGHTS-GATE]`, `[RULE-02-VISUAL-CLASSES]`): Visual Table maps `T1`–`T6` (plus `T8-ILLUSTRATIVE-RECONSTRUCTION` only on authorized illustration tracks; `0` `T7`), assigns exact 5-state rights status (`CLEARED` .. `BLOCKED`) keeping research leads separate from cleared assets, records **Evidence Role & Transformation** + effective crop resolution, and verifies **Visual Storytelling Coverage** (supporting `T4/T5` primary visual language when appropriate).
-- [ ] `[QG2-CRIT-6]` (`[RULE-02-REVERSE-SYNC]`, `[RULE-02-SEPARATION]`): `PRE-SRC-xx` mapped to `SRC-nn`; `Disconfirmation Criteria` & `PACKAGING-EVIDENCE-COMPATIBLE` checked; `QG-1 CONDITIONAL PASS` status honestly resolved or flagged; bounded Layer 2 facts synced (major `PIVOT`/`REJECT` escalated); zero voice-over prose drafted and Director creative freedom preserved.
-- [ ] `[QG2-CRIT-7]` (`Niche-Specific Handoff Binding`): Additional per-video handoff rules in active niche `02_EVIDENCE_RULES.md` verified (or `N/A — Standard Niche Archive`).
+- [x] `[QG2-CRIT-1]` (`[RULE-02-EVIDENCE]`, `[RULE-02-FREEZING]`): `100%` mệnh đề (`F-01..F-06`, `I-01`, `U-01`) đã phân hạng `F/I/H/U` kèm giới hạn nguồn và `Quant Scope` cho `F-06`.
+- [x] `[QG2-CRIT-2]` (`[RULE-02-UNCERTAINTY]`, `[RULE-02-MULTI-SOURCE-BALANCE]`): Tách rõ nguồn độc lập `SRC-004` (*Cambridge Dictionary*) khỏi tài liệu nội bộ `SRC-001..003`; ghi rõ khoảng trống `U-01` (`A38`).
+- [x] `[QG2-CRIT-3]` (`[RULE-02-LOCAL-STORE]`): `SRC-001..004` đã xác minh trực tiếp; `SRC-005` (`Freesound CC0`) ghi đúng trạng thái `DISCOVERED`, không giả mạo `VERIFIED`.
+- [x] `[QG2-CRIT-4]` (`[RULE-02-STORYTELLING-FUEL]`): Đã gắn `Spoken Alias` (`≤ 5 từ`) cho `I-01` và điền Sub-table 2.1 (`SF-01`, `SF-02`).
+- [x] `[QG2-CRIT-5]` (`[RULE-02-RIGHTS-GATE]`, `[RULE-02-VISUAL-CLASSES]`): Phân tách rõ `VA-01..03` (`🟢 CLEARED`) và `VA-04` (`🔴 UNVERIFIED` chờ khóa file `CC0` trước `HG-2`).
+- [x] `[QG2-CRIT-6]` (`[RULE-02-REVERSE-SYNC]`, `[RULE-02-SEPARATION]`): Ánh xạ đủ `PRE-SRC-01..03 -> SRC-001..003`; `PACKAGING-EVIDENCE-COMPATIBLE`; không viết lời thoại/shot list ở Layer 2.
+- [x] `[QG2-CRIT-7]` (`Niche-Specific Handoff Binding`): Đã đáp ứng `QA-1` (`S-1` tra từ điển Anh–Anh `CK-01..CK-05`).
 
 ### Phán quyết Cổng `QG-2` (`QG-2` Gate Verdict & Condition Register)
-- **Trạng thái cổng `QG-2`:** [`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT`]
-- **Điều kiện còn mở *(nếu `CONDITIONAL PASS` / `HOLD`, ghi rõ; CẤM vượt quá `HG-1`/Tầng 3 khi mệnh đề lõi hoặc tài sản `🔴` đang dùng chưa giải quyết)*:**
-  - *Hạng mục chưa đóng:* [`N/A` hoặc mô tả rõ giới hạn phi-cốt lõi / tài sản thay thế `VA-xx`] · *Tầng chịu trách nhiệm:* [`Layer 2` / `Layer 3`] · *Bằng chứng/hành động cần có:* [...] · *Ngưỡng đạt:* [...] · *Hướng xử lý nếu không đạt:* [...]
+- **Trạng thái cổng `QG-2`:** `CONDITIONAL PASS`
+- **Điều kiện còn mở *(không chặn Layer 3 Blueprint `HG-1`, nhưng CẤM qua `HG-2` khi chưa đóng)*:**
+  - *Hạng mục chưa đóng:* Khóa danh sách tệp Foley SFX & BGM `CC0` cụ thể (`VA-04`, `SRC-005`) kèm URL, tên tác giả và giấy phép `CC0` đã kiểm trực tiếp (hoặc tự tổng hợp sạch `100%`). · *Tầng chịu trách nhiệm:* `Layer 6` (Audio Design) trước `HG-2`. · *Bằng chứng/hành động cần có:* Cập nhật `VA-04` thành `🟢 CLEARED` trong `02_SOURCE_DOSSIER.md` và `06b_AUDIO_DESIGN.md`. · *Ngưỡng đạt:* `0` file âm thanh không rõ giấy phép. · *Hướng xử lý nếu không đạt:* Hỏi Owner (`Tier C`) nếu cần mua gói âm thanh thương mại.
