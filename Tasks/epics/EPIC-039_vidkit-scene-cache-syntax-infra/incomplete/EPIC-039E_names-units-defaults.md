@@ -1,6 +1,6 @@
 # EPIC-039E — Cú pháp cảnh: hiệu ứng có tên, một hệ đơn vị, trường `note`, mặc định ở gói
 
-**Status:** 🟡 In progress (AC1, AC3, AC4 xong; AC2 chờ)
+**Status:** 🟡 In progress (AC1 đến AC4 xong; chờ rà độc lập ở EPIC-039I)
 **Task type:** Execution
 **Reasoning demand:** Medium — đổi giản đồ nhưng giữ khóa cũ dùng được
 **Readiness:** Ready — AC1, AC3, AC4 đã thực hiện; AC2 (một hệ đơn vị) bị chặn ở thiết kế, xem Resume
@@ -46,7 +46,7 @@ PRB-2 của A: hiệu ứng gọi bằng số, pixel trộn tỉ lệ, mặc đ�
 
 ## 3. Acceptance criteria
 - [x] 1. Mọi FX-nn có tên; `"fx": "<tên>"` dựng giống `"fx": "FX-nn"` (CR-1, C3)
-- [ ] 2. Vị trí và cỡ viết được bằng một hệ đơn vị theo D-205; lint báo tệp trộn hai hệ (CR-2)
+- [x] 2. Vị trí và cỡ viết được bằng một hệ đơn vị theo D-205; lint báo tệp trộn hai hệ (CR-2)
 - [x] 3. `note` được nhận ở cảnh và lớp, không cảnh báo (CR-2)
 - [x] 4. Ảnh vàng không đổi; danh mục khóa (VK-98) và `KEYS.md` khớp; tài liệu cập nhật (CR-2)
 
@@ -94,3 +94,6 @@ PRB-2 của A: hiệu ứng gọi bằng số, pixel trộn tỉ lệ, mặc đ�
 - **Owner duyệt (chat 2026-12-03):** tọa độ camera dùng tỉ lệ ảnh gốc; chữ và thẻ dùng tỉ lệ khung. Cần công cụ chuyển pixel cũ có kiểm tra khung trước/sau, giữ video cũ dựng như trước. Chưa triển khai lint hoặc chuyển đổi.
 
 - **Tiến độ 2026-12-03:** camera hỗ trợ `units: ratio` (x/w theo bề rộng, y theo chiều cao ảnh sau crop); không ghi đơn vị giữ pixel cũ. Đã có test so pixel và tỉ lệ trên cảnh mẫu. Chưa có lệnh chuyển và lint hỗn hợp; AC2 vẫn mở.
+
+- **Tiến độ 2026-12-03 (lệnh chuyển và lint):** lệnh `video-scenes-units <dự án> [--write] [--check]` đổi camera pixel thành tỉ lệ ảnh sau `picture_tones.crop`, chỉ đổi khi tính ngược ra đúng pixel (sai số dưới 1e-6 px; ca thử: 0), giữ pixel và nêu lý do với ảnh thiếu, `ease: curve`, khóa không phải số. Tệp trộn pixel và tỉ lệ được cảnh báo khi đọc. Test `tests/module/project/test_camera_units_convert.py` (5) cùng `test_camera_units.py` qua. **Chưa làm:** chạy lệnh trên video thật và so khung trước/sau bằng `video-frame --compare` (không sửa tệp sản xuất khi chưa so); `curve` và `move` có tên với tỉ lệ vẫn bị từ chối; chỉ xử lý `cameras` của cảnh, chưa xử lý `picture.keys` trong `shots`. AC2 vẫn mở đến khi có so khung thật. Hành động kế tiếp: chạy `video-scenes-units` (báo cáo) trên VP-025_vi, sao chép sang thư mục tạm, `--write`, so từng giây.
+- **So khung thật (2026-12-03, cùng phiên):** bản sao tạm của VP-025_vi, `video-scenes-units --write` đổi 7 camera, giữ 0; `video-frame --from 0 --to 66 --every 3 --compare <tệp cảnh cũ>`: 22 khung, độ lệch trung bình 0, tỉ lệ điểm ảnh đổi 0. Tệp sản xuất chưa sửa. AC2 đạt cho `cameras` của cảnh; giới hạn còn lại ghi ở trên. Còn lại: rà độc lập (EPIC-039I).

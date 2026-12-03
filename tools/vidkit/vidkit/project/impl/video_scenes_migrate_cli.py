@@ -15,7 +15,7 @@ from .reverse_scene_migrator import ReverseSceneMigrator, _localized
 from .fx_names import canonical_fx
 from .scene_includes import resolve_includes
 
-__all__ = ["add_migrate_arguments", "infer_pack_and_registry", "run_video_scenes_migrate"]
+__all__ = ["add_migrate_arguments", "infer_pack_and_registry", "run_video_scenes_migrate", "save_scene_json", "scene_files"]
 
 
 def add_migrate_arguments(parser: argparse.ArgumentParser) -> None:
@@ -29,7 +29,7 @@ def add_migrate_arguments(parser: argparse.ArgumentParser) -> None:
     add_json_argument(parser)
 
 
-def _scene_files(scene_file: Path, data: dict) -> list[tuple[Path | None, list]]:
+def scene_files(scene_file: Path, data: dict) -> list[tuple[Path | None, list]]:
     """The scene lists to migrate: the `scenes` list itself, and the file behind each `include`."""
     out: list[tuple[Path | None, list]] = [(None, [s for s in data.get("scenes", []) if isinstance(s, dict) and "include" not in s])]
     for entry in data.get("scenes", []):
@@ -82,7 +82,7 @@ def _migrate_group(migrator: ReverseSceneMigrator, lst: list, pack: dict, regist
     return done, kept, before, after
 
 
-def _save(target: Path, payload: object, keep_backup: bool = True) -> None:
+def save_scene_json(target: Path, payload: object, keep_backup: bool = True) -> None:
     """Write JSON to `target`, keeping the old text as `<name>.before-migrate` (never over an older backup)."""
     backup = target.with_name(target.name + ".before-migrate")
     if keep_backup and not backup.exists():
@@ -102,7 +102,7 @@ def run_video_scenes_migrate(args: argparse.Namespace, reporter=None) -> int:
         scene_file = args.folder / project.get("inputs", {}).get("scenes", "scenes.json")
         data = json.loads(scene_file.read_text(encoding="utf-8"))
         resolve_includes(data, scene_file)
-        groups = _scene_files(scene_file, data)
+        groups = scene_files(scene_file, data)
         if _localized(data) or any(_localized(scenes) for _, scenes in groups):
             raise VidkitError("cannot migrate localized scene data safely", fix="keep the original scenes until migration compares localized inputs")
         if any(isinstance(s, dict) and "template" in s for _, scenes in groups for s in scenes):
@@ -115,13 +115,13 @@ def run_video_scenes_migrate(args: argparse.Namespace, reporter=None) -> int:
             totals = [a + b for a, b in zip(totals, res)]
             if args.write and res[0] and path is not None:
                 shape = json.loads(path.read_text(encoding="utf-8"))
-                _save(path, lst if isinstance(shape, list) else lst[0])
+                save_scene_json(path, lst if isinstance(shape, list) else lst[0])
             elif args.write and res[0]:
                 items = iter(lst)
                 data["scenes"] = [e if not isinstance(e, dict) or "include" in e else next(items) for e in data["scenes"]]
         if args.write and totals[0]:
             data["pack"], data["registry"] = pack, registry      # children read them from the main file
-            _save(scene_file, data)
+            save_scene_json(scene_file, data)
         done, kept, before, after = totals
         reporter.info(f"scenes migrated {done}, kept as layers {kept}; keys {before} -> {after}" + ("" if args.write else " (report only; pass --write)"))
         return 0

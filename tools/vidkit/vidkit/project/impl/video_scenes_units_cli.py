@@ -1,0 +1,74 @@
+"""The `video-scenes-units` command: write pixel cameras as picture ratios and prove the pixels come back (D-205 3.2, VK-150)."""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+from PIL import Image
+
+from vidkit.core import VidkitError
+
+from .camera_units import convert_cameras, picture_size_after_crop
+from .console_reporter import ConsoleReporter
+from .output_mode import add_json_argument
+from .scene_includes import resolve_includes
+from .video_scenes_migrate_cli import save_scene_json, scene_files
+
+__all__ = ["add_units_arguments", "run_video_scenes_units"]
+
+
+def add_units_arguments(parser: argparse.ArgumentParser) -> None:
+    """Options of `video-scenes-units`.
+
+    >>> p = argparse.ArgumentParser(); add_units_arguments(p); p.parse_args(["f"]).check
+    False
+    """
+    parser.add_argument("folder", type=Path, help="the project folder")
+    parser.add_argument("--write", action="store_true", help="write ratio cameras (a copy of each changed file is kept as <file>.before-migrate)")
+    parser.add_argument("--check", action="store_true", help="exit 1 while any pixel camera is left")
+    add_json_argument(parser)
+
+
+def _size_lookup(data: dict, images: Path):
+    table, tones = data.get("pictures", {}), data.get("picture_tones", {})
+
+    def size_of(va: str):
+        if va not in table or not (images / table[va]).exists():
+            return None
+        with Image.open(images / table[va]) as im:
+            return picture_size_after_crop(im.size, tones.get(va))
+    return size_of
+
+
+def run_video_scenes_units(args: argparse.Namespace, reporter=None) -> int:
+    """Report (and with `--write` apply) the conversion of pixel cameras to ratios; ratios are taken after `picture_tones.crop`.
+
+    >>> run_video_scenes_units.__name__
+    'run_video_scenes_units'
+    """
+    reporter = reporter or ConsoleReporter()
+    try:
+        project = json.loads((args.folder / "project.json").read_text(encoding="utf-8"))
+        scene_file = args.folder / project.get("inputs", {}).get("scenes", "scenes.json")
+        data = json.loads(scene_file.read_text(encoding="utf-8"))
+        resolve_includes(data, scene_file)
+        size_of = _size_lookup(data, args.folder / project.get("inputs", {}).get("images", "images"))
+        total, left, worst, main_done = 0, [], 0.0, 0
+        for path, lst in scene_files(scene_file, data):
+            n, kept, err = convert_cameras(lst, size_of)
+            total, left, worst = total + n, left + kept, max(worst, err)
+            if args.write and n and path is not None:
+                shape = json.loads(path.read_text(encoding="utf-8"))
+                save_scene_json(path, lst if isinstance(shape, list) else lst[0])
+            elif n:
+                main_done += n                      # the scenes written in the main file itself were changed in place
+        if args.write and main_done:
+            save_scene_json(scene_file, data)
+        for line in left:
+            reporter.info(f"kept pixels: {line}")
+        reporter.info(f"cameras converted {total}, kept {len(left)}; largest round-trip error {worst:.2e} px" + ("" if args.write else " (report only; pass --write)"))
+        return 1 if args.check and (left or (total and not args.write)) else 0
+    except (VidkitError, OSError, json.JSONDecodeError) as e:
+        reporter.error(f"ERROR: {e}")
+        return 1

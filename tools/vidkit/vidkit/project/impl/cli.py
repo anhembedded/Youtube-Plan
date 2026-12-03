@@ -35,6 +35,7 @@ from .video_motion_cli import add_motion_arguments, run_video_motion
 from .video_review_cli import add_review_arguments, run_video_review
 from .video_storyboard_cli import add_storyboard_arguments, run_video_storyboard
 from .video_scenes_migrate_cli import add_migrate_arguments, run_video_scenes_migrate
+from .video_scenes_units_cli import add_units_arguments, run_video_scenes_units
 from .video_scenes_split_cli import add_split_arguments, run_video_scenes_split
 from .video_describe_cli import add_describe_arguments, run_video_describe
 from .video_track_cli import add_track_arguments, run_video_track
@@ -89,6 +90,7 @@ def _add_video_commands(sub) -> None:
     add_review_arguments(sub.add_parser("video-review", help="the numbered checks and contact sheets of a rendered video"))
     add_storyboard_arguments(sub.add_parser("video-storyboard", help="draw storyboard frames and contact sheets without needing voice or sounds"))
     add_migrate_arguments(sub.add_parser("video-scenes-migrate", help="write the scenes that can be said as shots as shots, only those that expand to the same scene"))
+    add_units_arguments(sub.add_parser("video-scenes-units", help="write pixel cameras as picture ratios (after picture_tones.crop) and prove the pixels come back"))
     add_split_arguments(sub.add_parser("video-scenes-split", help="split scenes.json into one file per scene with include entries"))
     add_describe_arguments(sub.add_parser("video-describe", help="print scenes.json key docs or regenerate schemas and KEYS.md"))
     add_subtitle_arguments(sub.add_parser("video-subtitles", help="make the SRT of a project from its voice and script when it is out of date"))
@@ -106,7 +108,7 @@ def _run_video_command(args: argparse.Namespace, reporter=None) -> int | None:
     """Run the command of a project or a rendered file and return its exit code; `None` when the command is another one."""
     active = reporter or ConsoleReporter()
     runs = {"fx-demos": lambda: _fx_demos(args), "video-cutout": lambda: run_video_cutout(args, reporter=active), "video-check": lambda: run_video_check(args, reporter=active), "video-doctor": lambda: run_video_doctor(args, reporter=active), "video-sound": lambda: run_video_sound(args, reporter=active), "video-motion": lambda: run_video_motion(args, reporter=active), "video-frame": lambda: run_video_frame(args, reporter=active), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers), reporter=active),
-            "video-review": lambda: run_video_review(args, reporter=active), "video-storyboard": lambda: run_video_storyboard(args, reporter=active), "video-scenes-migrate": lambda: run_video_scenes_migrate(args, reporter=active), "video-scenes-split": lambda: run_video_scenes_split(args, reporter=active), "video-describe": lambda: run_video_describe(args, reporter=active), "video-new": lambda: run_video_new(args, reporter=active), "video-next": lambda: run_video_next(args), "video-pacing": lambda: run_video_pacing(args, reporter=active), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers), reporter=active), "video-subtitles": lambda: run_video_subtitles(args, reporter=active), "video-retime": lambda: run_video_retime(args),
+            "video-review": lambda: run_video_review(args, reporter=active), "video-storyboard": lambda: run_video_storyboard(args, reporter=active), "video-scenes-migrate": lambda: run_video_scenes_migrate(args, reporter=active), "video-scenes-units": lambda: run_video_scenes_units(args, reporter=active), "video-scenes-split": lambda: run_video_scenes_split(args, reporter=active), "video-describe": lambda: run_video_describe(args, reporter=active), "video-new": lambda: run_video_new(args, reporter=active), "video-next": lambda: run_video_next(args), "video-pacing": lambda: run_video_pacing(args, reporter=active), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers), reporter=active), "video-subtitles": lambda: run_video_subtitles(args, reporter=active), "video-retime": lambda: run_video_retime(args),
             "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers), reporter=active),
             "video-track": lambda: run_video_track(args, reporter=active),
             "video-proxy": lambda: run_video_proxy(args, reporter=active),

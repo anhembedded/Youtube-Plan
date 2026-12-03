@@ -1,6 +1,5 @@
 """Single-pass reader and schema validator for scenes.json (EPIC-016D, CR-5, VK-42)."""
 from __future__ import annotations
-import difflib
 import json
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -22,6 +21,7 @@ from .scene_file_guard import localize
 from .intent_wiring import expand_intent_scenes
 from .scene_includes import resolve_includes, scene_pointer
 from .fx_names import canonical_fx
+from .camera_units import mixed_camera_units
 from .scene_key_checker import check_keys, check_kinds
 
 __all__ = ["SceneFileReader", "parse_layer_spec"]
@@ -114,8 +114,8 @@ class SceneFileReader(SceneReader):
 
         raw_scenes, intent_reports = expand_intent_scenes(data, file, diags, where) if top_ok else (data.get("scenes", []), {})
         scenes = tuple(replace(self._parse_scene(s, k, str(origins[k] if k < len(origins) else file), diags, where[k] if k < len(where) else None, intent_reports.get(k, ())), error_origin=error_where[k] if k < len(error_where) else None) for k, s in enumerate(raw_scenes) if isinstance(s, dict)) if top_ok else ()
-        join = self._parse_join(data.get("join"), file, diags)
-        loudness = self._parse_loudness(data.get("loudness"), file, diags)
+        join, loudness = self._parse_join(data.get("join"), file, diags), self._parse_loudness(data.get("loudness"), file, diags)
+        diags.extend(mixed_camera_units(raw_scenes, file) if top_ok else [])
         levels = self._parse_sound_levels(data.get("sound_levels", {}), file, diags)
         voice_db = float(data["voice_mean_db"]) if top_ok and "voice_mean_db" in data else None
         music_db = float(data["music_below_db"]) if top_ok and "music_below_db" in data else None
