@@ -91,3 +91,5 @@ Chưa làm / cần quyết (Planner): mở rộng từ vựng `shots` (khóa `ea
 **Owner duyệt (chat 2026-12-03):** mở rộng từ vựng `shots` từng phần, mỗi phần so khung trước/sau. Chưa triển khai các khóa mới; không ghi đè video trước khi chứng minh khung trong ngưỡng.
 
 **Thử nghiệm tiếp theo (2026-12-03):** nguyên mẫu `picture.keys/ease/through` qua 19 test chọn lọc nhưng review độc lập phát hiện so sánh mở lại bỏ qua `pack.defaults.fx`, có thể đổi hình; thêm nữa là mốc thời gian không chuẩn, tổ hợp `frame` với easing và dữ liệu `keys` sai kiểu chưa được xử lý đủ. Nguyên mẫu đã rút khỏi mã; hành động kế tiếp là thiết kế lại kiểm chứng qua toàn bộ preprocessing, xác thực đầu vào và so khung thật trước khi chuyển. Review độc lập về ngữ cảnh, cùng mô hình.
+
+**Chặn an toàn (2026-12-03):** `video-scenes-migrate` từ chối dữ liệu `$lang`, cảnh template và include sai; giữ cảnh có `pack.defaults` thay vì có nguy cơ làm mất dòng nguồn. Review độc lập cùng mô hình xác nhận các ca này không ghi đè và test mục tiêu qua. Cần so sánh toàn bộ preprocessing để bỏ giới hạn và tiếp tục chuyển video.

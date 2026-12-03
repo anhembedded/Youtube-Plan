@@ -57,6 +57,12 @@ def _count_keys(node: object) -> int:
     return 0
 
 
+def _localized(node: object) -> bool:
+    if isinstance(node, dict):
+        return "$lang" in node or any(_localized(v) for v in node.values())
+    return isinstance(node, list) and any(_localized(v) for v in node)
+
+
 class ReverseSceneMigrator(SceneMigrator):
     """Recognise one base picture, one `over` picture, one card and one credit over the whole scene; prove the result by expanding it.
 
@@ -68,6 +74,8 @@ class ReverseSceneMigrator(SceneMigrator):
         """See `SceneMigrator.migrate`; the proof is that `DefaultIntentExpander` gives back the same layers and cameras."""
         if "shots" in scene:
             return None, "already written with shots"
+        if pack.get("defaults") or _localized(pack):
+            return None, "pack.defaults requires comparison after localization and preprocessing; scene kept unchanged"
         shot, reason = self._shot(scene, pack, registry)
         if shot is None:
             return None, reason

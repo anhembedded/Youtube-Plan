@@ -11,8 +11,9 @@ from vidkit.core import VidkitError
 
 from .console_reporter import ConsoleReporter
 from .output_mode import add_json_argument
-from .reverse_scene_migrator import ReverseSceneMigrator
+from .reverse_scene_migrator import ReverseSceneMigrator, _localized
 from .fx_names import canonical_fx
+from .scene_includes import resolve_includes
 
 __all__ = ["add_migrate_arguments", "infer_pack_and_registry", "run_video_scenes_migrate"]
 
@@ -100,7 +101,12 @@ def run_video_scenes_migrate(args: argparse.Namespace, reporter=None) -> int:
         project = json.loads((args.folder / "project.json").read_text(encoding="utf-8"))
         scene_file = args.folder / project.get("inputs", {}).get("scenes", "scenes.json")
         data = json.loads(scene_file.read_text(encoding="utf-8"))
+        resolve_includes(data, scene_file)
         groups = _scene_files(scene_file, data)
+        if _localized(data) or any(_localized(scenes) for _, scenes in groups):
+            raise VidkitError("cannot migrate localized scene data safely", fix="keep the original scenes until migration compares localized inputs")
+        if any(isinstance(s, dict) and "template" in s for _, scenes in groups for s in scenes):
+            raise VidkitError("cannot migrate alongside template scenes safely", fix="keep the original scenes until migration compares all expanded scenes")
         images = args.folder / project.get("inputs", {}).get("images", "images")
         pack, registry = infer_pack_and_registry([s for _, lst in groups for s in lst], data, images)
         migrator, totals = ReverseSceneMigrator(), [0, 0, 0, 0]

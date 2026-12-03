@@ -52,6 +52,16 @@ class TestReverseSceneMigrator(unittest.TestCase):
         ReverseSceneMigrator().migrate(old, PACK, REGISTRY)
         self.assertEqual(before, json.dumps(old, sort_keys=True))
 
+    def test_vk153_localized_defaults_are_not_lost_in_migration(self):
+        old = _expand(SHOTS)
+        old.pop("shots", None)
+        for defaults in ({"fx": {"FX-02": {"source": "Required attribution"}}},
+                         {"$lang": {"en": {"fx": {"FX-02": {"source": "Required attribution"}}}}}):
+            new, reason = ReverseSceneMigrator().migrate(old, {**PACK, "defaults": defaults}, REGISTRY)
+            self.assertIsNone(new)
+            self.assertIn("pack.defaults", reason)
+        self.assertIsNone(ReverseSceneMigrator().migrate(old, {"$lang": {"en": PACK}}, REGISTRY)[0])
+
     def test_new_effect_names_still_infer_the_card_and_credit_pack_defaults(self):
         """VK-149, VK-153, N6: canonical effect names retain the pack metadata required for reverse migration."""
         scenes = [{"layers": [{"fx": "info-card", "y": 0.8, "size": 30},
@@ -77,6 +87,21 @@ class TestReverseSceneMigrator(unittest.TestCase):
             written = json.loads((root / "scenes.json").read_text(encoding="utf-8"))
             self.assertIn("shots", written["scenes"][0])
             self.assertTrue((root / "scenes.json.before-migrate").exists())
+
+    def test_vk153_command_refuses_localized_registry_and_template_siblings(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "project.json").write_text(json.dumps({"inputs": {"scenes": "scenes.json"}}))
+            old = _expand(SHOTS)
+            old.pop("shots", None)
+            for extra in ({"registry": {"$lang": {"en": REGISTRY}}},
+                          {"scenes": [old, {"name": "SC-2", "template": "t"}]},
+                          {"scenes": [old, {"include": "../outside.json"}]}):
+                data = {"scenes": [old], "pack": PACK, "registry": REGISTRY, **extra}
+                text = json.dumps(data)
+                (root / "scenes.json").write_text(text)
+                self.assertEqual(main(["video-scenes-migrate", str(root), "--write"]), 1)
+                self.assertEqual((root / "scenes.json").read_text(), text)
 
 
 if __name__ == "__main__":
