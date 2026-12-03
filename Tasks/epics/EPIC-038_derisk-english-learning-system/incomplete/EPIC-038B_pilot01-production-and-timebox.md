@@ -76,9 +76,9 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã chạy phản biện độc lập `QG-7` (*Idea Stage*) cho gói `v1.0` (`long/` và `short/` đều `🟡 REVISE`, lỗi `Major`: thiếu file Foley SFX `CC0` `VA-04`, `short/05b` lệch thoại so với `long/05`, `short/06` lệch `MF-02/MF-04`). Ngay sau đó, Owner gửi bản sửa **`long/04_STORY_ARCHITECTURE.md v1.1`** (Phương án B `~220s`, `8` beats `B01..B08`, triển lãm đóng cửa → chợ nghệ thuật → callback `CK-05`, `7s` Transfer) và đã được đưa vào repo cùng bản ghi quay lui trong `TRACKING.md`.
+- **Last verified result (`2026-12-03`):** Đã chốt `QG-4 PASS` cho `long/04_STORY_ARCHITECTURE.md v1.1` (theo lệnh `"duyet"` của Owner), viết lại `long/en/05_SCRIPT.md (v2.0)`, `long/en/05b_VOICE_PRODUCTION.md`, `long/06_VISUAL_STORYBOARD.md (v2.0)`, `long/06b_AUDIO_DESIGN.md (v2.0)`, sửa đồng bộ `short/en/05b` & `short/06`, và chạy xong phản biện độc lập 5 vai (`QG-7`, *Idea Stage*) cho cả `long/` và `short/`. Mọi lỗi nội dung/storyboard (`ERR-L02`, `ERR-L03`, `ERR-S02`, `ERR-S03`) đã `🟢 Đã sửa`.
 - **Unchecked criteria:**
-  - `long/en`: chờ tái kiểm upstream & Owner chốt `long/04 v1.1` (`QG-4` / rà `HG-1` cho bối cảnh mới), rồi viết lại `long/05`, `long/06` và chạy lại `QG-7`.
-  - `short/en`: sửa `ERR-S01..S03` trong `short/07_REVIEW_REPORT.md` và khóa tệp Foley SFX `CC0` (`VA-04`).
-- **Blocker:** Chờ Owner duyệt `long/04_STORY_ARCHITECTURE.md v1.1` (xác nhận mở rộng bối cảnh triển lãm/chợ nghệ thuật + `Selective Reinforcement` ở `B06` + `7s` Transfer), sau đó mới viết lại `long/05–06` và gen asset.
-- **Next action:** Chờ Owner chốt `long/04 v1.1` (hoặc giao viết lại `long/05` & `long/06` theo `v1.1` ngay nếu đồng ý các điểm bàn giao §4.2), đồng thời sửa `short/` và chốt nguồn `VA-04` (`CC0`).
+  - `QG-7` hiện ở `🟡 REVISE` chỉ còn **1 blocker duy nhất (`ERR-L01` / `ERR-S01`):** khóa nguồn & tải tệp Foley SFX `CC0` + `BGM-01` (`VA-04`).
+  - Sau khi có `MF-01..MF-10` + audio ElevenLabs + `VA-04`, qua `HG-2`, dựng `.mkv` bằng `vidkit.comic`, chạy `QG-8` và ghi `Publish-Pack.md`, `Results.md` (`KPI-7`).
+- **Blocker:** Chờ: (1) Owner gen `10` Master Frames (`MF-01..MF-10` trong `long/06_VISUAL_STORYBOARD.md`), (2) Owner gen `3` block thoại ElevenLabs (`long/en/05b` + `short/en/05b`), và (3) khóa tải tệp Foley SFX `CC0` + `BGM-01` (`VA-04`).
+- **Next action:** Sau khi nhận asset ảnh/thoại từ Owner và khóa tệp `VA-04`, chốt `QG-7 PASS` → trình Owner duyệt `HG-2` → dựng `.mkv` bằng `vidkit.comic`.

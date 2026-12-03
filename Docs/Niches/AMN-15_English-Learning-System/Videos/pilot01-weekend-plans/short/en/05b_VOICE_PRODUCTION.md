@@ -1,14 +1,14 @@
 # 05b — Hồ sơ Sản xuất Giọng đọc (Short 9:16)
 
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản ngắn 9:16
+- **Định dạng:** Bản ngắn 9:16 (`~28s`)
 - **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngày lập:** 2026-12-03
-- **Trạng thái:** 🟢 Pass (tái sử dụng trực tiếp audio cắt từ `long/en` `SEQ-01`)
+- **Trạng thái:** 🟢 Pass (gen riêng `3` lượt thoại cô đọng cho Short `9:16`, khớp `100%` `short/en/05_SCRIPT.md`)
 
 ---
 
-## Bản Text ElevenLabs (nếu gen riêng bản Short)
+## Bản Text ElevenLabs (`Short 9:16`)
 
 **Gemma (`Jessica - Playful, Bright, Warm`):**
 ```text

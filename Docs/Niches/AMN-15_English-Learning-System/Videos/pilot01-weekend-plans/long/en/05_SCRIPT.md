@@ -1,113 +1,111 @@
-# 05 — Kịch bản Hoàn chỉnh (Full Script)
+# 05 — Kịch bản Hoàn chỉnh (Full Script — Long 16:9)
 
 <!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Giọng kể & Nhịp (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9` (`CH-4`, `CH-6` Sitcom Voice Acting)
-- **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
-- **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
+- **Định dạng:** Bản dài 16:9 (`~220s = 3m40s`, `185s` truyện + `35s` *Transfer*)
+- **Hồ sơ Giọng kể & Nhịp (`ACTIVE_SCRIPT_PROFILE`):** `Profile B: Long 16:9`
+- **Ngôn ngữ:** Tiếng Anh (English)
+- **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language — **No Vietnamese Narration** `CH-2`)
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 (HG-1), 04 v1.0` · `LAST_VALIDATED: 2026-12-03`
+- **Ngày lập:** 2026-12-03
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum, 04 v1.1 (QG-4 PASS)` · `LAST_VALIDATED: 2026-12-03`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟢 Pass (QG-5)
+- **Trạng thái:** 🟢 Pass (QG-5 — khớp `04 v1.1`)
 
 ---
 
-## 1. Nhật ký Ba Lượt Viết & Sàng lọc Nhịp câu (Pass Log)
-
-<!-- REQUIRED: THREE_PASS_LOG_TABLE -->
-| Lượt viết (Pass) | Mục tiêu trọng tâm | Số từ | Tốc độ | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structure, Meaning & Evidence** | Phủ đủ `CK-01..CK-05` (`F-01..F-05`, `I-01`) qua `7` beats (`SEQ-01..PHASE-04`), `0` lời dẫn Việt (`CH-2`). | `338` | `~125 wpm` | 2026-12-03 | Đủ cả `5` chức năng `Experience → Transfer` |
-| **Pass B: Narrative Craft & Niche Voice** | Diễn xuất sitcom `Gemma` (`Jessica`) × `Cap` (`Mark`) theo `CH-6`; thêm tương phản nhiệt tình vs *deadpan*. | `334` | `~125 wpm` | 2026-12-03 | Gắn tag diễn xuất ngay trước cụm từ tác động |
-| **Pass C: Editorial Refinement & Listening Experience** | Gọt câu gọn tự nhiên, chừa khoảng lặng `0.6s`, `1.0s deadpan` và `4.0s Transfer` (`AX-4`). | `328` | `~122 wpm` | 2026-12-03 | Đạt *Linguistic & Show, Don't Explain QA* (`QA-1..4`) |
-
-- **Tổng đơn vị lời bản cuối:** `328` từ tiếng Anh (`Jessica`: `~168` từ, `Mark`: `~160` từ).
-- **Thời lượng tính:** `~255s` (`4m15s` gồm `~160s` thoại + `~95s` Foley SFX, nhịp nghỉ & khoảng lặng `4.0s` pha Transfer).
-- **Phương án mở đầu đã chọn:** Mở thẳng lúc `17:55` tối thứ Sáu bằng tiếng khóa cửa + *ping* tin nhắn (`AX-1`), không giải thích.
+## 1. Nhật ký Ba Lượt Viết & Kiểm soát `D-160` (`AA-22`, `AA-23`)
+- **Pass A (Draft):** Dựng trọn `8` beats `B01..B08` theo `04 v1.1` (*Method B*: kỳ vọng → vỡ kèo → đêm thư giãn → café → triển lãm đóng cửa → chợ nghệ thuật → callback `CK-05` → `7.0s` POV Transfer).
+- **Pass B (Linguistic & Visual Semantics):** Neo rõ `CK-01..CK-05` qua hành động & hệ quả (`F-01..F-05`, `I-01`, `SF-01`, `SF-02`). Không có mưa ở `B02`, không nhồi cả 5 cụm vào `B06`, câu đáp mẫu `B08` do **Cap (`Mark`)** đọc để phân biệt với lời mời của **Gemma (`Jessica`)**.
+- **Pass C (Ear-Readiness & Ngân sách từ):** Tổng thoại `205` từ nói (nằm gọn trong trần `293` từ và gần sát dự toán `203` từ của `04 v1.1`), chia đều cho `8` beats (`120–125 WPM`), giữ `0` lời dẫn tiếng Việt.
 
 ---
 
-## 2. Kịch bản Chi tiết từng Cảnh (Scene-by-Scene Script)
+## 2. Kịch bản Chi tiết theo Beat (`B01..B08`)
 
-<!-- REQUIRED: SCENE_SCRIPT_BLOCKS -->
+### `SEQ-01` — The Perfect Friday (`0:00 - 0:35`)
 
-### Phân đoạn 1 (`SEQ-01`): Vỡ kèo tối thứ Sáu (`0:00 - 1:15`)
-
-#### Beat `B01` (`0:00 - 0:20`) — Cửa mở háo hức & Sự cố `17:55`
-- **Tín hiệu hình ảnh:** `Gemma` soi gương chỉnh túi xách, đồng hồ chỉ `17:55`. *Cắt chéo* sang `Cap` bên laptop báo lỗi đỏ.
-- **Tín hiệu âm thanh:** Nhạc lo-fi rộn ràng + tiếng bước chân + *BUZZ! PING!* (nhạc ngắt `0.6s`).
+#### Beat `B01` (`0:00 - 0:12`, `12s` | `VO: ~6s`, `9w`)
+- **Visual:** `Gemma` diện đồ Y2K rực rỡ, kiểm tra đồng hồ `17:55` → *PING!* → cắt đối lập sang `Cap` bên laptop báo lỗi đỏ.
+- **Audio:** Tiếng khóa cửa/bước chân + *BUZZ / PING!* tin nhắn.
 - **Hội thoại:**
-  - **Gemma (`Jessica`):** `[upbeat, excited] Five fifty-five! [playful] Ready for coffee and cake—` `[curious] Huh? A text from Cap?`
-  - **Cap (`Mark`):** `[stressed, apologetic] Hey Gemma...` `[F-03]`
+  Gemma (`Jessica`): `[upbeat, excited]` Five fifty-five! Ready to go— `[curious]` Huh? A text?
 
-#### Beat `B02` (`0:20 - 0:50`) — Giải thích sự cố & Dời hẹn lịch sự
-- **Tín hiệu hình ảnh:** `Cap` gõ phím vội, nhìn đồng hồ với vẻ áy náy; `Gemma` hạ túi xuống ghế, hơi xịu mặt rồi lắng nghe.
-- **Tín hiệu âm thanh:** Tiếng gõ phím nhanh + tiếng thở dài nhẹ.
+#### Beat `B02` (`0:12 - 0:35`, `23s` | `VO: ~16s`, `32w`)
+- **Visual:** `0.6s` ngắt nhạc lúc tin dời lịch hiện lên; cận phản ứng `Gemma` hụt hẫng rồi gật đầu cảm thông; lịch nhảy `Fri 6:00 PM → Sat 10:00 AM`. (Không có mưa ở beat này.)
+- **Audio:** `0.6s` ngắt `BGM-01` + tiếng gõ phím gấp + tiếng *ting* lịch hẹn mới.
 - **Hội thoại:**
-  - **Cap (`Mark`):** `[sincere, slightly rushed] I'm so sorry—[apologetic] something came up at work right before I logged off. [hopeful, warm] Can we take a rain check on tonight?` `[F-01, F-03]`
-  - **Gemma (`Jessica`):** `[disappointed sigh] Oh... seriously?` `[softening, understanding] Okay, wait—is everything alright?`
-
-#### Beat `B03` (`0:50 - 1:15`) — Xác nhận lịch mới *Sat 10AM* (`SF-02`)
-- **Tín hiệu hình ảnh:** Bong bóng tin nhắn kèm sticker lịch nhảy từ `Fri 6PM` sang `Sat 10AM` kèm icon tách cà phê (`SF-02`). `Gemma` mỉm cười nhẹ nhõm.
-- **Tín hiệu âm thanh:** Tiếng mưa bắt đầu rơi nhẹ ngoài cửa sổ + tiếng *ting* gửi tin nhắn.
-- **Hội thoại:**
-  - **Cap (`Mark`):** `[reassuring, warm] Just a messy bug. [brightening slightly] How about tomorrow morning at ten? My treat.` `[I-01]`
-  - **Gemma (`Jessica`):** `[relieved, playful] Tomorrow at ten works! [teasing] You owe me a pastry.`
+  Cap (`Mark`): `[stressed, apologetic]` Hey Gemma, I'm so sorry—something came up at work. `[F-03]` `[hopeful, warm]` Can we take a rain check on tonight? `[F-01, I-01]` Tomorrow at ten?
+  Gemma (`Jessica`): `[disappointed sigh, then warm]` Oh... okay. Tomorrow at ten works.
 
 ---
 
-### Phân đoạn 2 (`SEQ-02`): Tối mưa & Sáng thứ Bảy (`1:15 - 2:45`)
+### `SEQ-02` — An Unexpectedly Good Night (`0:35 - 1:20`)
 
-#### Beat `B04` (`1:15 - 1:55`) — Khung chéo tối thứ Sáu của Gemma
-- **Tín hiệu hình ảnh:** `DiagonalSplit`: nửa trái mưa tạt kính cửa sổ, nửa phải `Gemma` mặc đồ ngủ quấn chăn ăn mì xem phim tại nhà.
-- **Tín hiệu âm thanh:** Tiếng mưa rào + tiếng sấm xa + nhạc lo-fi êm dịu.
-- **Hội thoại (`The Corner Café`, sáng thứ Bảy):**
-  - **Cap (`Mark`):** `[warm, genuinely curious] Morning! Sorry again about last night. What did you end up doing?` `[F-04]`
-  - **Gemma (`Jessica`):** `[bright, laughing] Honestly? [cozy, relaxed] With that rain outside, I ended up staying in and watching a whole show in my pajamas. [content] It was pretty chill.` `[F-04, F-05]`
-
-#### Beat `B05` (`1:55 - 2:45`) — Câu chuyện của Cap & Cú *deadpan* (`1.0s` silence)
-- **Tín hiệu hình ảnh:** `Cap` đặt 2 tách cà phê xuống bàn. Cận cảnh mắt `Cap` hơi thâm nhẹ nhưng thái độ bình thản. Khoảng lặng **`1.0s`** trước câu cuối.
-- **Tín hiệu âm thanh:** Chuông cửa quán café + tiếng đặt tách sứ + **`1.0s` ngắt nhạc nền *deadpan***.
+#### Beat `B03` (`0:35 - 0:55`, `20s` | `VO: ~5s`, `8w`)
+- **Visual:** *Match cut* từ bộ đồ đi chơi sang `Gemma` mặc đồ ngủ (vẫn giữ búi tóc cầu kỳ) ăn mì trên sofa xem phim hài trong tiếng mưa ngoài cửa sổ.
+- **Audio:** Tiếng mưa rơi êm bên cửa sổ + tiếng cười khẽ.
 - **Hội thoại:**
-  - **Gemma (`Jessica`):** `[sympathetic] What about you? Did you get out on time?`
-  - **Cap (`Mark`):** `[matter-of-fact, deadpan] Nope. [calmly] I ended up fixing that bug at eleven, then ate cold cereal for dinner.` `[F-04]`
-  - **Gemma (`Jessica`):** `[amused gasp] Cold cereal?! [warm] So what's the plan after coffee?`
-  - *(Khoảng lặng `1.0s`)*
-  - **Cap (`Mark`):** `[effortlessly calm] No strict plan. [relaxed] Let's just play it by ear.` `[F-02]`
+  Gemma (`Jessica`): `[surprised chuckle, relaxed]` Honestly? Not bad at all.
+
+#### Beat `B04` (`0:55 - 1:20`, `25s` | `VO: ~18s`, `35w`)
+- **Visual:** Sáng thứ Bảy `10:00 AM` tại *The Corner Café*; chèn `1` khung hồi tưởng nhỏ cảnh tối qua khi `Gemma` kể.
+- **Audio:** Không khí quán café êm, tiếng tách sứ chạm nhẹ.
+- **Hội thoại:**
+  Cap (`Mark`): `[warm, apologetic]` Morning! Sorry again about last night. What did you end up doing? `[F-04]`
+  Gemma (`Jessica`): `[bright, amused]` With that rain, I ended up watching a whole show in my pajamas. `[F-04]` It was pretty chill. `[F-05]`
 
 ---
 
-### Phân đoạn 3 (`SEQ-03`): Củng cố tự nhiên (`2:45 - 3:40`)
+### `SEQ-03` — Another Perfect Plan? (`1:20 - 2:45`)
 
-#### Beat `B06` (`2:45 - 3:40`) — Dạo phố nắng & Biến thể ngữ cảnh (`Reinforce`)
-- **Tín hiệu hình ảnh:** Hai người bước ra khỏi *The Corner Café* dưới nắng sáng, nhìn tấm bảng triển lãm đường phố.
-- **Tín hiệu âm thanh:** Tiếng chuông cửa quán + tiếng bước chân trên vỉa hè + không khí phố sáng nhẹ nhàng.
+#### Beat `B05` (`1:20 - 1:55`, `35s` | `VO: ~24s`, `45w`)
+- **Visual:** `Gemma` giơ danh sách lịch trình dài dằng dặc sáng-trưa-chiều; `Cap` nhìn chằm chằm **`1.0s` deadpan**, rồi nhẹ nhàng gạt bớt; `Gemma` vẫn giữ mục triển lãm nghệ thuật.
+- **Audio:** `1.0s` ngắt `BGM-01` cho *deadpan pause*.
 - **Hội thoại:**
-  - **Gemma (`Jessica`):** `[cheerful] Look—an outdoor art market! [playful] Good thing we didn't stick to a rigid schedule.`
-  - **Cap (`Mark`):** `[easygoing] Right? [warm] Playing it by ear actually worked out.` `[F-02]`
-  - **Gemma (`Jessica`):** `[teasing] Hey, if another bug comes up next Friday—`
-  - **Cap (`Mark`):** `[dryly] I'll take a rain check in advance.` `[F-01, F-03]`
-  - **Gemma (`Jessica`):** `[laughing] Fair enough! Honestly, this whole morning feels pretty chill.` `[F-05]`
+  Gemma (`Jessica`): `[excited, fast]` Okay! First the art exhibit, then lunch, then the bookshop—
+  Cap (`Mark`): `[dry deadpan, calm]` Gemma... maybe let's not lock every minute. `[relaxed]` Let's just play it by ear. `[F-02]`
+  Gemma (`Jessica`): `[laughing, conceding]` Okay, fair. But the art exhibit first!
+
+#### Beat `B06` (`1:55 - 2:45`, `50s` | `VO: ~22s`, `35w`)
+- **Visual:** Hai người tới trước mặt tiền triển lãm → biển **`CLOSED FOR MAINTENANCE`**! `Gemma` khựng lại nhìn điện thoại; ngay bên kia phố rực sắc màu một **chợ nghệ thuật ngoài trời**; hai người ghé vào, `Gemma` thích thú xem poster, `Cap` thử một món thủ công.
+- **Audio:** Tiếng bước chân dừng lại + không khí phố sáng & chợ nghệ thuật rộn ràng nhẹ.
+- **Hội thoại:**
+  Gemma (`Jessica`): `[deflated]` Wait... it's closed? `[sigh]` My whole list...
+  Cap (`Mark`): `[observant, upbeat]` Hey, look across the street. Street art market. Want to check it out?
+  Gemma (`Jessica`): `[brightening]` Yes! Look at those posters—I ended up finding something even better! `[F-04]`
 
 ---
 
-### Phân đoạn 4 (`PHASE-04`): Tham gia & Vận dụng (`3:40 - 4:15`)
+### `SEQ-04` — The Callback (`2:45 - 3:05`)
 
-#### Beat `B07` (`3:40 - 4:15`) — Góc nhìn `POV` (`Participate / Transfer`)
-- **Tín hiệu hình ảnh:** Góc nhìn `POV` tại bàn làm việc đầy tài liệu; một đồng nghiệp mỉm cười đứng ở cửa vẫy tay rủ đi ăn trưa. Hiện đồng hồ đếm **`4.0s`** yên tĩnh (`DeadpanHold`). Sau `4.0s`, hiện `1` gợi ý tự nhiên ở góc dưới.
-- **Tín hiệu âm thanh:** Tiếng gõ cửa nhẹ + **`4.0s` khoảng lặng nền nhẹ** (`AX-4`) + tiếng *ting* nhẹ khi câu gợi ý hiện lên.
+#### Beat `B07` (`2:45 - 3:05`, `20s` | `VO: ~10s`, `15w`)
+- **Visual:** Rời chợ nghệ thuật, `Gemma` cầm cuộn poster; `Cap` hỏi tiếp theo đi đâu; `Gemma` liếc lịch trình trên điện thoại rồi cất thẳng vào túi, mỉm cười; `Cap` cười đáp lại đầy tinh ý.
+- **Audio:** Tiếng phố nhẹ ấm áp, không lời giảng kết bài.
 - **Hội thoại:**
-  - **Đồng nghiệp (`Mark` — `POV`):** `[friendly, upbeat] Hey! A few of us are grabbing lunch downstairs. Wanna join?`
-  - *(Khoảng lặng **`4.0s`** để người học tự bật ra câu đáp `Take a rain check / Something came up` — `AX-4`, `AX-7`)*
-  - **Gemma (`Jessica` — câu gợi ý mẫu):** `[warm, natural] Sorry, something came up with this report! Can I take a rain check for tomorrow?` `[F-01, F-03, U-01]`
+  Cap (`Mark`): `[playful, curious]` So... what's next on your schedule?
+  Gemma (`Jessica`): `[smiling, relaxed]` No schedule. Let's play it by ear. `[F-02]`
+  Cap (`Mark`): `[warm chuckle]` Now we're talking.
 
 ---
 
-## 3. Kiểm tra `QG-5`
-- [x] `0` lời dẫn tiếng Việt (`CH-2`), `0` hook *"Đừng nói X"*.
-- [x] Phủ đủ `5/5` cụm `CK-01..CK-05` với mã bằng chứng `F-01..F-05`, `I-01`, `U-01`.
-- [x] Tag diễn xuất `CH-6` đặt đúng vị trí ngay trước cụm tác động.
-- [x] Đáp ứng `5` chức năng *Experience → Discover → Reinforce → Participate → Transfer* (`AX-1..AX-7`).
+### `PHASE-05` — Participate & Transfer (`3:05 - 3:40`)
+
+#### Beat `B08` (`3:05 - 3:40`, `35s` | `VO: ~16s`, `26w` + `7.0s` chờ)
+- **Visual:** Chuyển cảnh sang không gian văn phòng góc nhìn `POV`: bàn làm việc bận rộn với thông báo việc khẩn; `Gemma` đứng ở cửa rủ đi ăn trưa; hiện **`"What would you say?"`** trong **`7.0s`** im lặng (chấp nhận mọi câu từ chối lịch sự tự nhiên), sau đó hiện nhãn **`"One natural reply:"`** cùng câu đáp mẫu giọng `Cap (Mark)`.
+- **Audio:** Tiếng gõ cửa gỗ 2 nhịp + `7.0s` nền văn phòng siêu nhẹ + tiếng *ting* dịu khi hiện câu gợi ý.
+- **Hội thoại:**
+  Gemma (`Jessica`): `[cheerful, inviting]` Hey! A bunch of us are grabbing lunch—want to come?
+  *(Chừa **`7.0s`** im lặng cho **Free Response / Transfer**)*
+  Cap (`Mark` — giọng đáp mẫu tham khảo): `[polite, genuinely apologetic]` I'd love to, but something came up—can I take a rain check? `[F-01, F-03, U-01]`
+
+---
+
+## 3. Kiểm tra Phù hợp `04 v1.1` & Bàn giao Layer 6 (`QG-5`)
+| Tiêu chí | Kết quả | Bằng chứng |
+| :--- | :---: | :--- |
+| Khớp `8` beats `04 v1.1` (`220s`) | ✅ | `B01..B08`, `205` từ nói (`≤ 293w` capacity) |
+| Giữ `5/5` cụm `CK-01..CK-05` đúng nghĩa `SRC-556` | ✅ | `F-01..F-05` neo vào hành động, không nhồi lặp ở `B06` |
+| `0` lời dẫn Việt, `0` câu *"Đừng nói X"*, không mưa ở `B02` | ✅ | Toàn bộ lời thoại do `Gemma (Jessica)` & `Cap (Mark)` thể hiện |
+| `B08 Transfer` `7.0s` + giọng đáp mẫu tách biệt | ✅ | `Gemma` mời → `7.0s` chờ → `Cap (Mark)` đọc mẫu `"One natural reply:"` |

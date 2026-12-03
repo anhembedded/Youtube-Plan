@@ -1,122 +1,121 @@
-# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier)
+# 05b — Hồ sơ Sản xuất Giọng đọc (Voice Production Dossier — Long 16:9)
 
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài 16:9
+- **Định dạng:** Bản dài 16:9 (`~220s = 3m40s`)
 - **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03
-- **Trạng thái:** 🟢 Pass (sẵn sàng cho Owner gen ElevenLabs)
-- **Phiên bản kịch bản đối chiếu:** `05_SCRIPT.md v1.0`
+- **Trạng thái:** 🟢 Pass (khớp `05_SCRIPT.md v2.0` / `04 v1.1` — sẵn sàng cho Owner gen ElevenLabs)
 
 ---
 
-## 1. Phương án & Cấu hình Giọng đọc (ElevenLabs Text-to-Dialogue)
-
-- [x] Giọng đọc AI đã duyệt ở `S-1` (`SRC-554`):
-  - **Gemma:** `Jessica - Playful, Bright, Warm`
-  - **Cap / Đồng nghiệp POV:** `Mark - Natural Conversations`
-- **Ghi chú công khai (`C5 d`):** Khai báo `"Narration: AI voice"` trong phần mô tả video.
+## 1. Cấu hình Giọng đọc (ElevenLabs Text-to-Dialogue)
+- **Gemma:** `Jessica - Playful, Bright, Warm`
+- **Cap (và giọng đáp mẫu tham khảo ở `B08`):** `Mark - Natural Conversations`
+- **Công khai AI (`C5 d`):** `"Narration: AI voice"` trong mô tả video.
 
 ## 2. Bản Text Copy-Paste Chuẩn ElevenLabs (`CH-4`, `CH-6`)
-*(Tên giọng đặt NGOÀI khung; trong khung chỉ chứa `[tag cảm xúc]` và lời thoại.)*
+*(Tên giọng đặt **NGOÀI** khung; trong khung chỉ chứa `[tag cảm xúc]` và lời thoại tiếng Anh.)*
 
-### Block 1 — `SEQ-01` (`B01–B03`: Vỡ kèo thứ Sáu)
+### Block 1 — `SEQ-01` & `SEQ-02` (`B01–B04`: Tối thứ Sáu → Sáng thứ Bảy)
 
 **Gemma (`Jessica - Playful, Bright, Warm`):**
 ```text
-[upbeat, excited] Five fifty-five! [playful] Ready for coffee and cake— [curious] Huh? A text from Cap?
+[upbeat, excited] Five fifty-five! Ready to go— [curious] Huh? A text?
 ```
 
 **Cap (`Mark - Natural Conversations`):**
 ```text
-[stressed, apologetic] Hey Gemma... [sincere, slightly rushed] I'm so sorry—[apologetic] something came up at work right before I logged off. [hopeful, warm] Can we take a rain check on tonight?
+[stressed, apologetic] Hey Gemma, I'm so sorry—something came up at work. [hopeful, warm] Can we take a rain check on tonight? Tomorrow at ten?
 ```
 
 **Gemma (`Jessica - Playful, Bright, Warm`):**
 ```text
-[disappointed sigh] Oh... seriously? [softening, understanding] Okay, wait—is everything alright?
+[disappointed sigh, then warm] Oh... okay. Tomorrow at ten works.
+```
+
+*(Chèn `SFX-04` mưa rơi + match cut đồ ngủ ở `B03`)*
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[surprised chuckle, relaxed] Honestly? Not bad at all.
 ```
 
 **Cap (`Mark - Natural Conversations`):**
 ```text
-[reassuring, warm] Just a messy bug. [brightening slightly] How about tomorrow morning at ten? My treat.
+[warm, apologetic] Morning! Sorry again about last night. What did you end up doing?
 ```
 
 **Gemma (`Jessica - Playful, Bright, Warm`):**
 ```text
-[relieved, playful] Tomorrow at ten works! [teasing] You owe me a pastry.
-```
-
-### Block 2 — `SEQ-02` (`B04–B05`: Sáng thứ Bảy tại *The Corner Café*)
-
-**Cap (`Mark - Natural Conversations`):**
-```text
-[warm, genuinely curious] Morning! Sorry again about last night. What did you end up doing?
-```
-
-**Gemma (`Jessica - Playful, Bright, Warm`):**
-```text
-[bright, laughing] Honestly? [cozy, relaxed] With that rain outside, I ended up staying in and watching a whole show in my pajamas. [content] It was pretty chill.
-```
-
-**Gemma (`Jessica - Playful, Bright, Warm`):**
-```text
-[sympathetic] What about you? Did you get out on time?
-```
-
-**Cap (`Mark - Natural Conversations`):**
-```text
-[matter-of-fact, deadpan] Nope. [calmly] I ended up fixing that bug at eleven, then ate cold cereal for dinner.
-```
-
-**Gemma (`Jessica - Playful, Bright, Warm`):**
-```text
-[amused gasp] Cold cereal?! [warm] So what's the plan after coffee?
-```
-
-**Cap (`Mark - Natural Conversations`):**
-```text
-[effortlessly calm] No strict plan. [relaxed] Let's just play it by ear.
-```
-
-### Block 3 — `SEQ-03` & `PHASE-04` (`B06–B07`: Củng cố & *Transfer*)
-
-**Gemma (`Jessica - Playful, Bright, Warm`):**
-```text
-[cheerful] Look—an outdoor art market! [playful] Good thing we didn't stick to a rigid schedule.
-```
-
-**Cap (`Mark - Natural Conversations`):**
-```text
-[easygoing] Right? [warm] Playing it by ear actually worked out.
-```
-
-**Gemma (`Jessica - Playful, Bright, Warm`):**
-```text
-[teasing] Hey, if another bug comes up next Friday—
-```
-
-**Cap (`Mark - Natural Conversations`):**
-```text
-[dryly] I'll take a rain check in advance.
-```
-
-**Gemma (`Jessica - Playful, Bright, Warm`):**
-```text
-[laughing] Fair enough! Honestly, this whole morning feels pretty chill.
-```
-
-**Đồng nghiệp POV (`Mark - Natural Conversations`):**
-```text
-[friendly, upbeat] Hey! A few of us are grabbing lunch downstairs. Wanna join?
-```
-
-**Gemma (`Jessica - Playful, Bright, Warm` — sau khoảng lặng `4.0s`):**
-```text
-[warm, natural] Sorry, something came up with this report! Can I take a rain check for tomorrow?
+[bright, amused] With that rain, I ended up watching a whole show in my pajamas. It was pretty chill.
 ```
 
 ---
 
-## 3. Quy ước Khoảng lặng (`CH-6`)
-- Khoảng lặng `0.6s` (B01/B02), `1.0s deadpan` (B05), và `4.0s Transfer` (B07) **điều khiển bằng timeline `vidkit`**, không ép trong ElevenLabs. Đo độ dài thực tế từng file `.mp3` sau khi tạo giọng.
+### Block 2 — `SEQ-03` & `SEQ-04` (`B05–B07`: Triển lãm đóng cửa → Chợ nghệ thuật → Callback)
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[excited, fast] Okay! First the art exhibit, then lunch, then the bookshop—
+```
+
+*(Giữ `1.0s` deadpan silence trước lượt Cap)*
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[dry deadpan, calm] Gemma... maybe let's not lock every minute. [relaxed] Let's just play it by ear.
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[laughing, conceding] Okay, fair. But the art exhibit first!
+```
+
+*(Chèn bước chân dừng trước biển `CLOSED` ở `B06`)*
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[deflated] Wait... it's closed? [sigh] My whole list...
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[observant, upbeat] Hey, look across the street. Street art market. Want to check it out?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[brightening] Yes! Look at those posters—I ended up finding something even better!
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[playful, curious] So... what's next on your schedule?
+```
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[smiling, relaxed] No schedule. Let's play it by ear.
+```
+
+**Cap (`Mark - Natural Conversations`):**
+```text
+[warm chuckle] Now we're talking.
+```
+
+---
+
+### Block 3 — `PHASE-05` (`B08`: `POV Transfer` + Đáp mẫu)
+
+**Gemma (`Jessica - Playful, Bright, Warm`):**
+```text
+[cheerful, inviting] Hey! A bunch of us are grabbing lunch—want to come?
+```
+
+*(Trên timeline giữ **`7.0s` im lặng** cho Free Response trước khi phát câu đáp mẫu)*
+
+**Cap (`Mark - Natural Conversations` — giọng đáp mẫu tham khảo):**
+```text
+[polite, genuinely apologetic] I'd love to, but something came up—can I take a rain check?
+```

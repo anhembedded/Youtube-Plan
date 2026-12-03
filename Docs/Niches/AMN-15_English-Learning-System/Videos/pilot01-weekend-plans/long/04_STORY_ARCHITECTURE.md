@@ -5,9 +5,9 @@
 - **Hồ sơ Kiến trúc (`ACTIVE_ARCHITECTURE_PROFILE`):** `Profile B: Long 16:9`
 - **Ngách:** `AMN-15_English-Learning-System`
 - **Ngày lập / revise:** 2026-12-03
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.1 (Proposed Revision)` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 (HG-1 PASS theo hồ sơ v1.0)` · `LAST_VALIDATED: PENDING`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.1` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum 2026-12-03 (HG-1 PASS)` · `LAST_VALIDATED: 2026-12-03`
 - **Cổng chất lượng:** `QG-4`
-- **Trạng thái:** 🟡 `REVIEW REQUIRED` — chờ Owner duyệt phương án truyện và tái kiểm tra upstream trước khi chuyển Layer 5.
+- **Trạng thái:** 🟢 PASS (`QG-4` — Owner duyệt `2026-12-03`: *"duyet"* cho `3` điểm mở của `v1.1`)
 
 > **Phạm vi revise:** Giữ chủ đề, hai nhân vật, hai giọng đã duyệt, năm learning targets, định hướng A2→B1, năm chức năng học tập và yêu cầu Foley SFX CC0. Thay đổi triển khai câu chuyện, thời lượng dự kiến và phương án hình ảnh. Không tự xác nhận rằng các thay đổi này đã được HG-1 duyệt. Các mã bằng chứng, asset và tiêu chí nội bộ được kế thừa từ v1.0; chưa đối chiếu trực tiếp với hồ sơ nguồn 01–03, SL-04, SRC-554, BP, DS, CH hoặc bộ tiêu chí QG-4 đầy đủ.
 
@@ -154,6 +154,6 @@ Các khoảng lặng không nhất thiết tắt toàn bộ ambience. BGM và Fo
 
 ### 4.3. Kết luận
 
-**🟡 REVIEW REQUIRED / HOLD đề xuất (`QG-4`).** Bản v1.1 đủ để Owner xem xét phương án kể chuyện, nhưng chưa đủ căn cứ để ghi `PASS`. Chưa mở production, chưa gen asset và chưa chuyển sang Layer 5 cho đến khi phương án truyện và các ràng buộc upstream liên quan được xác nhận.
+**🟢 PASS (`QG-4`, `v1.1` — `2026-12-03`).** Owner đã duyệt `3` điểm mở của `v1.1` (*"duyet"*, `2026-12-03`): mở rộng bối cảnh triển lãm đóng cửa + chợ nghệ thuật với *Visual Generation Plan* tối ưu ở Layer 6, `Selective Reinforcement` ở `B06`, và `7.0s` baseline Transfer đọc mẫu bằng giọng `Cap/Mark`. Mở khóa chuyển tiếp sang Layer 5 (`write-script`) và Layer 6 (`write-storyboard`).
 
 **Creative decision đề xuất:** Kể một cuối tuần đáng nhớ cùng Gemma và Cap, thay vì kéo dài một bài học về kế hoạch cuối tuần. Giữ việc học trong trải nghiệm của nhân vật; lựa chọn hình tĩnh, comic panel hay animation dựa trên điều câu chuyện cần.
