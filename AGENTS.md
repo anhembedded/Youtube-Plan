@@ -5,6 +5,7 @@ This repository is the project-management record of a content channel: stories r
 The AI rules, skills and templates live in `.agents/` and are shared with other assistants (`GEMINI.md`). `.Codex` is a symlink to `.agents`, so Codex finds the same skills and rules.
 
 @.agents/rules/constitution.md
+@.agents/rules/image-generation.md
 
 ## How the work is organised (accepted in Tasks/proposal/PRO-001.md)
 - **Two levels.** The project lives in `Docs/` (Clarify, Approach, Discover, De-risk, Plan, project decisions; index `Docs/README.md`). The work lives in `Tasks/` (proposals, epics, tasks; board `Tasks/README.md`).
