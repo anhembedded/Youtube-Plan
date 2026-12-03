@@ -1,0 +1,16 @@
+[
+  {
+    "name": "gemma-panic-tint",
+    "kind": "color_shift",
+    "params": {
+      "opacity": 0.28
+    }
+  },
+  {
+    "name": "gemma-speed-lines",
+    "kind": "speed_lines",
+    "params": {
+      "count": 24
+    }
+  }
+]

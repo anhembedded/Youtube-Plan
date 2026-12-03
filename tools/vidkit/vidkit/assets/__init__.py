@@ -2,6 +2,7 @@
 from .contracts.matting import AlphaPredictor, ArtifactMatter, CutoutSheet, ForegroundEstimator
 from .contracts.register import AssetRegister
 from .impl.cached_natural_earth_source import CachedNaturalEarthSource
+from .impl.file_character_bundle_source import FileCharacterBundleSource
 from .impl.file_font_source import FileFontSource
 from .impl.image_store import ImageStore
 from .impl.markdown_asset_register import MarkdownAssetRegister
@@ -13,4 +14,4 @@ from .models.errors import AssetError, FontNotFound, ImageTooLarge, MattingUnava
 from .models.matting import Cutout, CutoutReport, CutoutSettings
 from .models.register import AssetIssue, AssetRecord
 
-__all__ = ["AssetError", "AssetIssue", "AssetRecord", "AssetRegister", "AlphaPredictor", "ArtifactMatter", "Cutout", "CutoutReport", "CutoutSettings", "CutoutSheet", "ForegroundEstimator", "MattingUnavailable", "PillowCutoutSheet", "PymattingForegroundEstimator", "RembgAlphaPredictor", "StandardArtifactMatter", "CachedNaturalEarthSource", "FileFontSource", "FontNotFound", "ImageStore", "ImageTooLarge", "MarkdownAssetRegister"]
+__all__ = ["AssetError", "AssetIssue", "AssetRecord", "AssetRegister", "AlphaPredictor", "ArtifactMatter", "Cutout", "CutoutReport", "CutoutSettings", "CutoutSheet", "FileCharacterBundleSource", "ForegroundEstimator", "MattingUnavailable", "PillowCutoutSheet", "PymattingForegroundEstimator", "RembgAlphaPredictor", "StandardArtifactMatter", "CachedNaturalEarthSource", "FileFontSource", "FontNotFound", "ImageStore", "ImageTooLarge", "MarkdownAssetRegister"]

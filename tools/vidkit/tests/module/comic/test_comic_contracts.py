@@ -3,7 +3,9 @@ import unittest
 
 from PIL import Image
 
+from vidkit.assets import FileCharacterBundleSource
 from vidkit.comic import (
+    CharacterBundleSource,
     DiagonalSplitLayer,
     InsetPanelLayer,
     LayerDecomposer,
@@ -77,6 +79,13 @@ class TestComicLayerContracts(unittest.TestCase):
         for cls, dec in check_samples(self, LayerDecomposer, decomposers):
             with self.subTest(decomposer=cls.__name__):
                 self.assertIsInstance(dec, LayerDecomposer)
+
+        bundle_sources = {
+            FileCharacterBundleSource: lambda: FileCharacterBundleSource(Path(".")),
+        }
+        for cls, bsrc in check_samples(self, CharacterBundleSource, bundle_sources):
+            with self.subTest(bundle_source=cls.__name__):
+                self.assertIsInstance(bsrc, CharacterBundleSource)
 
         samples = {
             PolygonPanelLayout: lambda: PolygonPanelLayout(_pic(), _SPEC, _SPAN, source="MasterFrame"),

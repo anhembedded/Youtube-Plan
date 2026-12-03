@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "char_id": "cap",
+  "display_name": "Cap",
+  "height_cm": 182.0,
+  "heads_tall": 7.75,
+  "footwear_cm": 2.5,
+  "palette": {
+    "tweed_brown": [132, 92, 58],
+    "turtleneck_black": [28, 28, 34],
+    "accent_slate": [76, 92, 112]
+  },
+  "ref_plates": [
+    "ref_plates/cap_deadpan_spare.png"
+  ]
+}

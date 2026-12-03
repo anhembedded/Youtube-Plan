@@ -2,13 +2,14 @@
 import unittest
 
 from vidkit.audio import AudioDucker
+from vidkit.comic import CharacterBundleSource, LayerDecomposer, PanelFrameLayout
 from vidkit.core import Blender
 from vidkit.fx import ParallaxPolicy, ShapeAnchor, TextAnimator
 from vidkit.intent import FormatReframer, FramingPolicy, IntentExpander, TemplateExpander
 from vidkit.project.contracts.remotion_prop_checker import RemotionPropChecker
 from vidkit.project.impl.layer_factories import standard_layer_registry
 from vidkit.project.models import scene_keys
-from vidkit.qa import LookDriftRule, MaskSubjectRule, MotionAnalyzer
+from vidkit.qa import LookDriftRule, MaskSubjectRule, MotionAnalyzer, SplitAttentionRule
 from vidkit.render import ColourGrader, FootageFilter, MotionBlurPolicy
 from vidkit.scene import LayerMotion
 
@@ -26,7 +27,9 @@ class TestAiFirstCapabilities(unittest.TestCase):
             MotionBlurPolicy, TextAnimator, ShapeAnchor, ParallaxPolicy,
             AudioDucker, FootageFilter, TemplateExpander, FormatReframer,
             MotionAnalyzer, RemotionPropChecker,
+            PanelFrameLayout, LayerDecomposer, CharacterBundleSource,
         ):
             self.assertTrue(hasattr(contract, "__abstractmethods__") and len(contract.__abstractmethods__) > 0)
         self.assertEqual(MaskSubjectRule().code, "LINT-MASK-EMPTY")
         self.assertEqual(LookDriftRule().code, "LINT-LOOK-DRIFT")
+        self.assertEqual(SplitAttentionRule().code, "LINT-COMIC-SPLIT-ATTENTION")

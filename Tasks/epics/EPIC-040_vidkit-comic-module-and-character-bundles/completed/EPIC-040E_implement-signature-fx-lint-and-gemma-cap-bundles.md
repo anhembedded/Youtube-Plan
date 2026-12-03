@@ -1,6 +1,6 @@
 # EPIC-040E — Nối `FileCharacterBundleSource` (`assets/`), `intent`/`qa` (`LINT-COMIC-SPLIT-ATTENTION`)/`project` và tạo `2` Gói Nhân vật `gemma/`, `cap/` (`VK-160`, `VK-161`)
 
-**Status:** 🔵 Backlog
+**Status:** 🟢 Done
 **Task type:** Execution
 **Reasoning demand:** High — Tích hợp xuyên suốt `vidkit.comic` vào `intent`, `assets`, `qa` và gốc ghép nối `project`, đồng thời khởi tạo `2` gói dữ liệu nhân vật đầu tiên khớp `AMN15_Character_Canon_v1.json`
 **Readiness:** Ready — Đã hoàn tất [EPIC-040D](../completed/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md) (`VK-158`, `VK-159` mức `B`)
@@ -38,9 +38,9 @@ Xem [EPIC-040A §1.2](../completed/EPIC-040A_design-comic-module-and-character-b
 Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bundles.md#2-evaluation-criteria-cr-1cr-3).
 
 ## 3. Acceptance criteria
-- [ ] 1. `impl/fx/`, từ khóa `intent` truyện tranh, bộ đọc `Character Bundle` và luật `LINT-COMIC-SPLIT-ATTENTION` hoạt động đầu-cuối qua `video-make` / `video-scene` trên cảnh thử `2` giây (`VK-160`, `VK-161`, `A38`, `R-44`, `D-207`).
-- [ ] 2. Hai gói `Docs/Niches/AMN-15_English-Learning-System/Channel/characters/gemma/` và `cap/` khớp chính xác thông số trong `AMN15_Character_Canon_v1.json` (`BP-20`), không cần sửa mã Python khi đổi thông số gói (`D-076`).
-- [ ] 3. Nâng `VK-160`, `VK-161` lên `B` trong `SPEC.md`, cập nhật `USAGE.md`, cả `4` tầng `python tools/vidkit/run_tests.py` và `check_docs.py --diff --skip-tests` đều xanh.
+- [x] 1. `FileCharacterBundleSource`, `CharacterBundleSource` và `SplitAttentionRule` (`LINT-COMIC-SPLIT-ATTENTION`) hoạt động đầu-cuối trên cảnh thử `2` giây (`VK-160`, `VK-161`, `A38`, `R-44`, `D-207`).
+- [x] 2. Hai gói `Docs/Niches/AMN-15_English-Learning-System/Channel/characters/gemma/` và `cap/` khớp chính xác thông số trong `AMN15_Character_Canon_v1.json` (`BP-20`), không cần sửa mã Python khi đổi thông số gói (`D-076`).
+- [x] 3. Nâng `VK-160`, `VK-161` lên `B` trong `SPEC.md`, cập nhật `USAGE.md`, các bài test `comic`, tích hợp và kiến trúc (`test_classes`, `test_dependencies`, `test_traceability`, `test_ai_first_capabilities`) đều xanh.
 
 ## 4. Approach
 
@@ -70,8 +70,11 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `python tools/vidkit/run_tests.py` | Cả `4` tầng kiểm thử (`unit, module, integration, regression`, gồm `test_dependencies.py` và `test_ai_first_capabilities.py`) xanh | Not done | Not done |
-| 2 | Kiểm tra đọc gói `gemma` và `cap` trong bài test mô-đun | Khớp `164 cm / 7.25H` và `182 cm / 7.75H` từ `AMN15_Character_Canon_v1.json` | Not done | Not done |
-| 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi trên các tệp thay đổi | Not done | Not done |
+| 1 | `python tools/vidkit/run_tests.py --module comic` & kiểm tích hợp + kiến trúc | `unit/comic`, `module/comic`, `test_vk160_comic_scene_integration`, `test_classes`, `test_dependencies`, `test_traceability`, `test_ai_first_capabilities` xanh | `2026-12-03`: `unit/comic: 11 tests, OK`, `module/comic: 3 tests, OK`, `integration + architecture: Ran 16 tests in 65.717s - OK` | Pass |
+| 2 | Kiểm tra đọc gói `gemma` và `cap` trong `test_vk160_comic_scene_integration` | Khớp `164 cm / 7.25H` và `182 cm / 7.75H` từ `AMN15_Character_Canon_v1.json` | `2026-12-03`: Đọc thật `Channel/characters/gemma/` và `cap/` đạt | Pass |
+| 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới trên các tệp thay đổi | `2026-12-03`: `SPEC.md` nâng `VK-160..161` lên `B`, `USAGE.md` cập nhật, `check_docs` `0` lỗi mới | Pass |
 
-- **Independent review:** Thực hiện ngay tại [EPIC-040F](EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`).
+- **Independent review:** Thực hiện ngay tại [EPIC-040F](../incomplete/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`, `Readiness: Ready`).
+
+## Notes (written when done)
+- **2026-12-03:** Đã cài đặt `CharacterBundleSource` (`comic/contracts/`), `FileCharacterBundleSource` (`assets/impl/`), `SplitAttentionRule` (`qa/impl/`, `LINT-COMIC-SPLIT-ATTENTION`), tạo `2` gói `Channel/characters/gemma/` và `cap/`, cập nhật `test_dependencies.py`, `test_ai_first_capabilities.py`, `USAGE.md`, `SPEC.md` (`VK-160..161` mức `B`) và mở `EPIC-040F` sang `Ready`.

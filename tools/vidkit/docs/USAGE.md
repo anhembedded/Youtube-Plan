@@ -232,3 +232,9 @@ Ví dụ đầy đủ: `produce/VP-001_en/scenes.json` của video 07. Khung:
 Camera có thể khai `"units": "ratio"` để `x` và `w` tính theo bề rộng ảnh, `y` theo chiều cao ảnh sau `picture_tones.crop`; `w` lớn hơn 0 và tối đa 4 lần bề rộng ảnh, kể cả sau `through`. Bỏ `units` hoặc dùng `"px"` giữ tọa độ pixel cũ. Chuyển file cũ cần kiểm tra khung trước và sau; công cụ chuyển tự động đang phát triển (VK-150).
 
 Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.picture.move` với ratio được từ chối cho đến khi kiểm soát được độ vượt biên khi nội suy và chuyển đơn vị.
+
+
+## Hoạt họa truyện tranh `vidkit.comic` (*Master-Frame-First*, `VK-156..161`)
+- **Mô-đun thuần `vidkit.comic`:** Cắt khung đa giác (`PolygonPanelLayout`, `DiagonalSplitLayer`, `InsetPanelLayer`, `PanelBreakingLayer`), tách lớp & bù nền từ `MasterFrame` (`OpenCvLayerDecomposer` / CPU fallback `PillowLayerDecomposer`, `MasterFrameMotionLayer`), bong bóng thoại & chữ `SFX` (`VectorSpeechBubbleLayer`, `ExtractedBubbleOverlayLayer`, `ComicSfxTextLayer`), neo `Manpu` theo đầu `U` (`ManpuOverlayLayer`), và hiệu ứng chữ ký (`SpeedLinesLayer`, `ImpactFrameLayer`, `ColorShiftLayer`, `DeadpanHoldLayer`).
+- **Gói Nhân vật (`FileCharacterBundleSource`):** Đặt dữ liệu nhân vật tại `Docs/Niches/<niche>/Channel/characters/<id>/` (`profile.json`, `voice.json`, `signature_fx.json`, `ref_plates/`).
+- **Kiểm tĩnh (`SplitAttentionRule` — `LINT-COMIC-SPLIT-ATTENTION`):** Tự động báo lỗi nếu `comic_fx` gây nhiễu (`disruptive=True`) chồng lên `target_phrase_span` của thoại, hoặc cảnh báo nếu `deadpan_hold` không giữ đủ khoảng lặng `CH-6`.

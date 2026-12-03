@@ -1,0 +1,6 @@
+{
+  "provider": "elevenlabs",
+  "voice_preset": "Jessica - Playful, Bright, Warm",
+  "acting_style": "High-energy sitcom, emotional arc transitions (e.g. Shock -> Panic -> Remorse)",
+  "notes": "CH-6: place performance descriptors immediately before target words."
+}

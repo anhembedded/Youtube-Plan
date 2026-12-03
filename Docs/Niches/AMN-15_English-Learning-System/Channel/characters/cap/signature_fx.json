@@ -1,0 +1,9 @@
+[
+  {
+    "name": "cap-deadpan-hold",
+    "kind": "deadpan_hold",
+    "params": {
+      "min_silence_seconds": 1.0
+    }
+  }
+]

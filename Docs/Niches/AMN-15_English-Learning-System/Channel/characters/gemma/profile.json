@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "char_id": "gemma",
+  "display_name": "Gemma",
+  "height_cm": 164.0,
+  "heads_tall": 7.25,
+  "footwear_cm": 3.0,
+  "palette": {
+    "hair_pink": [255, 41, 157],
+    "jacket_purple": [168, 114, 224],
+    "accent_yellow": [255, 214, 52]
+  },
+  "ref_plates": [
+    "ref_plates/gemma_panic_closeup.png"
+  ]
+}

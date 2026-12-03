@@ -1,0 +1,6 @@
+{
+  "provider": "elevenlabs",
+  "voice_preset": "Mark - Natural Conversations",
+  "acting_style": "Deadpan, matter-of-fact, effortlessly calm; zero forced humor",
+  "notes": "CH-6: precede Cap's deadpan line with timeline-controlled silence."
+}

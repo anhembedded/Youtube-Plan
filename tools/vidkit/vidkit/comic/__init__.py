@@ -1,5 +1,12 @@
 """comic: pure Master-Frame-First comic visual grammar for `vidkit` (D-207, VK-156..161)."""
-from .contracts import ComicFxEffect, ComicSpeechRenderer, LayerDecomposer, MasterFrameMotion, PanelFrameLayout
+from .contracts import (
+    CharacterBundleSource,
+    ComicFxEffect,
+    ComicSpeechRenderer,
+    LayerDecomposer,
+    MasterFrameMotion,
+    PanelFrameLayout,
+)
 from .impl import (
     ColorShiftLayer,
     ComicSfxTextLayer,
@@ -34,6 +41,7 @@ from .models import (
 
 __all__ = [
     "CharacterBundle",
+    "CharacterBundleSource",
     "CharacterProfile",
     "ColorShiftLayer",
     "ComicError",
