@@ -443,6 +443,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-209 | Bỏ lệnh `video-scenes-migrate`; `shots` chỉ dùng cho kịch bản mới (thay thế một phần D-205) — [chi tiết](Decisions/D-209_drop-scenes-migrate.md) | VK-153 | Accepted | 2026-12-03 |
 | D-210 | EPIC-039H: chấp nhận warp OpenCV với mức giảm 13% cả lần dựng thay cho đích 26%, đóng H — [chi tiết](Decisions/D-210_accept-opencv-warp-13-percent.md) | VK-155 | Accepted | 2026-12-03 |
 | D-211 | `vidkit`: timeline trong tệp JSON là nguồn sự thật về thời gian, một hệ duy nhất, video cũ không chuyển, chỉ áp dụng cho video đang làm — [chi tiết](Decisions/D-211_vidkit-timeline-source-of-truth.md) | PRO-013, EPIC-038, D-196, D-209, C3 | Accepted | 2026-12-04 |
+| D-212 | Mọi video mới, mọi ngách: lời dẫn và thoại tách một tệp mỗi câu, đặt trên track `voice` của timeline; khoảng nghỉ theo storyboard — [chi tiết](Decisions/D-212_voice-split-per-line-for-all-niches.md) | PRO-013, D-211, EPIC-038, C3 | Accepted | 2026-12-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.
