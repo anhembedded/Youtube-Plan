@@ -76,7 +76,7 @@ flowchart LR
 - **Quy ước bám lời (PRO-013 §2.2):** thứ gì phải khớp một câu thoại ghi `start`/`end` bằng tham chiếu tới clip thoại đó; chỉ thứ không bám lời mới ghi số. Thu lại giọng thì clip bám lời tự dời.
 - **Hình nền:** clip `video` ghi **đúng một** trong `picture` (ảnh + `frame`, `move`) và `layer` (một lớp bất kỳ viết như trong `scenes.json`, ví dụ `{"fx": "comic-motion", "picture": "MF-04", …}`). Khóa của lớp nằm trong `layer`, không trộn với khóa của clip, nên `id`, `text`, `source`, `span` của lớp không đụng khóa cùng tên của clip. `source` của clip là dòng nguồn (CH-9), như `source` của cảnh cũ.
 - **Overlay:** clip `overlay` có `layer`, `start` và một trong `end`, `duration`; chồng theo thứ tự track; nằm trọn trong một clip `video` (`TL-06`); overlay kết thúc ở điểm cắt thì tắt ngay ở điểm cắt, không chạy vào chuyển cảnh; `source` được ghi khi lớp hiện ảnh của bên thứ ba.
-- **Âm thanh:** `voice` (`audio`, `text`, `subtitle`, `gain_db` lệch so với mức đo của câu, mặc định 0); `sfx` (`sound`: `SFX-nn` hoặc tệp; `gain_db` lệch so với mức SFX của gói; `fade_in`, `fade_out`); `bgm` (`sound`, `below_voice_db` trong khoảng `bed_below_db` của gói, mặc định `bed_default_db`; `fade_in`, `fade_out`; `loop`; `duration` bắt buộc, thường `"end"`).
+- **Âm thanh:** `voice` (`audio`, `text`, `subtitle`, `gain_db` lệch so với mức đo của câu, mặc định 0); `sfx` (`sound`: `SFX-nn` hoặc tệp; `gain_db` lệch so với mức SFX của gói; `fade_in`, `fade_out`); `bgm` (`sound`, `below_voice_db` trong khoảng `bed_below_db` của gói, mặc định `bed_default_db`; `fade_in`, `fade_out`; `loop`; bắt buộc `end` hoặc `duration` vì có thể lặp, thường `"duration": "end"`). Track `bgm` dùng cho mọi nền dưới giọng: nhạc và tiếng không khí (mưa, quán café).
 - **Phụ đề:** mỗi clip `voice` có `text` và `subtitle` khác `false` cho chữ phụ đề trong `start..end` của clip, tách dòng bằng `CaptionSplitter` có sẵn như hôm nay; kiểu chữ, chỗ đặt lấy từ gói.
 - **Chuyển cảnh:** `transition` trên clip `video` là chuyển **vào** clip này (tên chuyển cảnh của gói, VK-126, hoặc `{"fx", "seconds"}`); không ghi thì dùng `join` của gói; clip đầu không có `transition` (`TL-13`).
 - **Chỉ một track `voice`**, để phụ đề không chồng nhau; thoại hai người vẫn nằm trên một track (mỗi câu một clip).
@@ -98,7 +98,7 @@ flowchart LR
 | `TL-09` | Giây âm, `duration ≤ 0`, `end ≤ start` | sửa số; thường do `plus` âm quá lớn |
 | `TL-10` | Clip đầu track `video` không bắt đầu ở 0 | bỏ `start` hoặc ghi `0` |
 | `TL-11` | Thiếu khóa bắt buộc theo track; clip `video` ghi cả `picture` lẫn `layer` (hoặc không ghi cái nào); hơn một track `video` hoặc `voice` | thêm khóa còn thiếu, giữ một trong hai, gộp track |
-| `TL-12` | `below_voice_db` ngoài khoảng `bed_below_db` của gói; `bgm` thiếu `duration` | đưa về trong khoảng; ghi `"duration": "end"` |
+| `TL-12` | `below_voice_db` ngoài khoảng `bed_below_db` của gói; `bgm` thiếu cả `end` lẫn `duration` | đưa về trong khoảng; ghi `end` hoặc `"duration": "end"` |
 | `TL-13` | `transition` trên clip đầu; chuyển cảnh vào cộng chuyển cảnh ra dài hơn clip (hôm nay `SequentialScene` báo lỗi không có `pointer`) | bỏ `transition`, rút `seconds`, hoặc kéo dài clip |
 | `TL-14` | Đường cong của camera tỷ lệ không phải `smooth` hoặc `linear` (`curve` với đơn vị tỷ lệ chưa có, VK-150) | dùng `smooth` hoặc `linear` |
 
@@ -202,7 +202,7 @@ Bộ vẽ không đổi nên ảnh golden hiện có không đổi; `join` từn
 | B-4 | Không kiểm sổ tài sản trên đường mới | `inputs.register` bắt buộc, kiểm mọi tệp (§4.7, VK-168) |
 | N-1 | Thiếu dòng nguồn (CH-9) | `source` trên clip `video`, `overlay` |
 | N-2 | Mức âm thanh tuyệt đối bỏ qua bộ lập mức và lint | Mức lệch so với giọng, dùng bộ lập mức và khoảng `bed_below_db` (`TL-12`) |
-| N-3 | Nhạc, SFX có thể kéo dài video | Độ dài video chỉ từ track `video`; `bgm` bắt buộc `duration` |
+| N-3 | Nhạc, SFX có thể kéo dài video | Độ dài video chỉ từ track `video`; `bgm` bắt buộc `end` hoặc `duration` |
 | N-4 | Thiếu luật giây âm, clip đầu không ở 0, khóa bắt buộc theo track, `picture` vs `fx` | `TL-09..TL-11`; giản đồ `if/then` theo track; tham chiếu đúng một khóa |
 | N-5 | Chưa có test có tên cho từng VK và từng luật | §4.3, §7 cột test |
 | N-6 | Bộ kiểm dự án, bản kê dựng, ghép giọng mỗi lần | §4.7 (băm đầu vào, bỏ qua tệp sinh ra) |
@@ -226,7 +226,7 @@ Bộ vẽ không đổi nên ảnh golden hiện có không đổi; `join` từn
 | N-1 | `curve` chưa dùng được với tỷ lệ | `TL-14`, chỉ `smooth`/`linear` |
 | N-2 | Khóa camera `through` | `through` = giây chuyển cảnh ra (§4.4 bước 3) |
 | N-3 | Không luật cho độ dài chuyển cảnh, chuyển cảnh ở clip đầu | `TL-13` |
-| N-4 | Kẽ hở giản đồ | overlay bắt buộc `end`/`duration`; `unevaluatedProperties: false`; một track `video`, một track `voice`; `transition` đóng khóa; `bgm` bỏ `end`; `source` chỉ ở `video`, `overlay`; bộ đọc tự kiểm phần giản đồ không diễn tả được |
+| N-4 | Kẽ hở giản đồ | overlay bắt buộc `end`/`duration`; `unevaluatedProperties: false`; một track `video`, một track `voice`; `transition` đóng khóa; `bgm` cần `end` hoặc `duration` (sửa lại sau khi soạn Pilot 01: nhạc nằm giữa hai tham chiếu cần `end`); `source` chỉ ở `video`, `overlay`; bộ đọc tự kiểm phần giản đồ không diễn tả được |
 | N-5 | `SAD.md` còn tên v0.1 | Sửa |
 | N-6 | Kiểu `defaults`, `levels` chưa định nghĩa | `EditDefaults` ở `timeline/models` |
 | N-7 | Hai track `voice` cho phụ đề chồng | Chỉ một track `voice` (`TL-11`) |

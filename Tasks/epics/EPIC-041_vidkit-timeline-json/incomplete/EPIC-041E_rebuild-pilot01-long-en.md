@@ -27,7 +27,8 @@ Một bước của [PRO-013](../../../proposal/PRO-013.md) §4. Hợp đồng c
 | Input path | Section / Scope | Role | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
 | [PRO-013](../../../proposal/PRO-013.md) | §2, §4 | Authoritative | Accepted 2026-12-04 |
-| TODO → De-risk phase (EPIC-041A) | thiết kế, `VK-nn` | Authoritative | — |
+| [timeline.md](../../../../tools/vidkit/docs/modules/timeline.md) | v0.3, §4, §9 ngưỡng so | Authoritative | 2026-12-04 |
+| [timeline.json nháp](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/timeline.json) | 20 clip hình, 31 câu thoại, 10 overlay, 4 SFX, 8 nền; hợp lệ với giản đồ; giải thử `162.9 s` | Authoritative (owner sửa tay được trước khi dựng) | nháp 2026-12-04 |
 
 ### 1.4 Scope
 - **In-scope:** TODO → De-risk phase (EPIC-041A).

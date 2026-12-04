@@ -407,8 +407,7 @@
       ],
       "required": [
         "sound",
-        "start",
-        "duration"
+        "start"
       ],
       "properties": {
         "sound": {
@@ -431,11 +430,19 @@
         }
       },
       "unevaluatedProperties": false,
-      "not": {
-        "required": [
-          "end"
-        ]
-      }
+      "anyOf": [
+        {
+          "required": [
+            "end"
+          ]
+        },
+        {
+          "required": [
+            "duration"
+          ]
+        }
+      ],
+      "description": "a bed under the voice (music or ambience); needs end or duration because it can loop"
     },
     "track": {
       "type": "object",
