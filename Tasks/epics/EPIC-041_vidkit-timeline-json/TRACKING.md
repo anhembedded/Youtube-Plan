@@ -21,7 +21,7 @@ gantt
 
     section Work
     EPIC-041A Design and review          :done,    a, 2026-12-04, 1d
-    EPIC-041B Read and compile           :         b, after a, 3d
+    EPIC-041B Read and compile           :done,    b, 2026-12-04, 1d
     EPIC-041D Rules and table            :         d, after b, 2d
     EPIC-041C Wire into project            :         c, after d, 3d
     EPIC-041E Rebuild Pilot 01 long EN   :         e, after c, 2d
@@ -37,7 +37,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-041A](completed/EPIC-041A_design-timeline-json.md) | Thiết kế và rà soát | `main` | 🔴 | ✅ Done | 2026-12-04 |
-| [EPIC-041B](incomplete/EPIC-041B_read-and-compile-timeline.md) | Đọc và biên dịch | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-041B](completed/EPIC-041B_read-and-compile-timeline.md) | Đọc và biên dịch | `main` | 🔴 | ✅ Done | 2026-12-04 |
 | [EPIC-041C](incomplete/EPIC-041C_place-audio-and-subtitles.md) | Nối vào `project`, âm thanh, phụ đề, lệnh | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-041D](incomplete/EPIC-041D_timeline-lint-and-report.md) | Luật `TL-nn` và bảng | `main` | 🟡 | 🔵 Planned | — |
 | [EPIC-041E](incomplete/EPIC-041E_rebuild-pilot01-long-en.md) | Dựng lại bản dài EN Pilot 01 | `main` | 🔴 | 🔵 Planned | — |
@@ -50,6 +50,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-04 | EPIC-041B | Xong: mô-đun `timeline` thuần, 38 test mới, kiểm kiến trúc xanh; 6 cổng, 4 lớp cài, 11 kiểu giá trị. |
 | 2026-12-04 | EPIC-041A | Xong: thiết kế v0.3, hai vòng rà (vòng 1: 4 chặn; vòng 2: 3 chặn; đã sửa), hợp đồng B, D, C `Ready`. |
 | 2026-12-04 | Scaffold | Epic tạo từ PRO-013 (D-213), bảy task; A bắt đầu. |
 

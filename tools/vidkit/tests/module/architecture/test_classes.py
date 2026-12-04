@@ -12,6 +12,17 @@ MAX_FUNCTION_LINES = 40     # set at M0 from the measured code (longest function
 # VK-49: the only classes that may be concrete-only, keyed `module.Class`. Adding to this list needs the owner (D-072).
 DATA_ALLOWLIST = {
     "core.Composition": "immutable value", "core.Span": "immutable value", "core.Rect": "immutable value", "core.CameraBox": "immutable value", "core.CameraKey": "immutable value", "core.Crop": "immutable value", "core.CropKey": "immutable value", "core.TextShadow": "immutable value", "core.TextStyle": "immutable value", "core.Picture": "immutable value", "core.ImagePatch": "immutable value (EPIC-016E, PRB-4)", "core.SoundCue": "immutable value", "core.Loudness": "immutable value", "qa.ReviewProfile": "immutable value", "qa.Levels": "immutable value", "qa.SubtitleLine": "immutable value", "qa.CheckRow": "immutable value", "qa.Sheets": "immutable value", "project.LintSettings": "immutable value", "project.SubtitleStyle": "immutable value", "project.ScriptTemplate": "immutable value", "project.VoiceSettings": "immutable value", "project.JoinSettings": "immutable value", "project.AssetSettings": "immutable value", "project.MapPolicy": "immutable value", "project.NichePack": "immutable value", "project.ScaffoldRequest": "immutable value", "project.NextStep": "immutable value", "fx.CardLine": "immutable value", "fx.GridCell": "immutable value (owner agreed, chat 2026-11-13, FX-16)", "fx.HighlightMark": "immutable value (EPIC-018C, FX-24)", "fx.Track": "immutable value (owner, chat 2026-11-15: put the animated chart into the kit, FX-18, VK-66)", "core.Theme": "immutable value",
+    "timeline.EditTime": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.EditFrame": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.EditClip": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.EditTrack": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.EditPicture": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.EditTimeline": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.EditDefaults": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.PlacedClip": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.EditIssue": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.CompiledEdit": "immutable value (EPIC-041B, VK-162..166; owner 2026-12-04)",
+    "timeline.TimelineError": "exception (EPIC-041B, VK-42; owner 2026-12-04)",
     "core.SubtitleTrack": "immutable value (TASK-021, VK-103; owner D-187)",
     "core.SubtitleStreamFacts": "immutable value (TASK-021, VK-103; owner D-187)",
     "core.DeliveryPlan": "immutable value (TASK-021, VK-104; owner D-187)",

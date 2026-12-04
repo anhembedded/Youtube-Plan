@@ -6,12 +6,12 @@ from tests.module.architecture.source_tree import MODULES, imports, module_of, t
 # SAD section 4 as amended by D-072: an adapter imports the module that declares the abstract class it implements.
 ALLOWED = {
     "core": set(), "scene": {"core"}, "fx": {"core", "scene"}, "comic": {"core", "scene"}, "niche": {"core", "scene", "fx"}, "qa": {"core", "scene", "comic"},
-    "intent": {"core", "scene", "fx"},
+    "intent": {"core", "scene", "fx"}, "timeline": {"core"},
     "render": {"core", "scene"}, "assets": {"core", "niche", "comic"}, "media": {"core", "render", "qa", "audio", "scene"}, "audio": {"core"},
     "project": set(MODULES) - {"project"},
 }
 ADAPTERS = {"media", "assets"}                        # concrete adapters: only `project` may import them (`audio` declares the ports `media` implements, so `media` imports it)
-PURE = {"core", "scene", "fx", "intent", "comic"}     # no file, process, network or environment access (code rules 2.4, D-196)
+PURE = {"core", "scene", "fx", "intent", "comic", "timeline"}     # no file, process, network or environment access (code rules 2.4, D-196)
 FORBIDDEN_IN_PURE = {"os", "sys", "subprocess", "socket", "shutil", "tempfile", "urllib", "http", "importlib"}
 
 
