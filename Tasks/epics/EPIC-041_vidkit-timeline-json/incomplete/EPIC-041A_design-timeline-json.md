@@ -101,4 +101,4 @@ Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 - **Last verified result (2026-12-04):** hai vòng rà soát độc lập xong: vòng 1 trên v0.1 (4 chặn, 9 cần sửa, 6 nhỏ), vòng 2 trên v0.2 (3 chặn, 7 cần sửa, 3 nhỏ); tất cả đã sửa ở thiết kế v0.3 ([timeline.md §10](../../../../tools/vidkit/docs/modules/timeline.md)). Đã đối chiếu mã: `PlacedLayer.offset`, `span_of`, đường cong với tỷ lệ, `through`. Giản đồ: ví dụ hợp lệ; từ chối 6 bản lỗi (khóa gõ sai, `picture` + `layer`, hai track `video`, overlay thiếu `end`, `source` trên thoại, `after` + `with`). `check_docs.py` OK.
 - **Unchecked criteria:** 5 (hợp đồng B, C, D `Ready`). AC6: hết hai vòng rà; điểm sửa v0.3 chưa được người khác rà, rà cùng mã ở EPIC-041F.
 - **Blocker:** không.
-- **Next action:** viết hợp đồng B, C, D; viết nháp `timeline.json` của Pilot 01 (owner hỏi 2026-12-04) để owner đọc và sửa tay.
+- **Next action:** viết hợp đồng B, C, D. Nháp `timeline.json` của Pilot 01 đã có (`long/en/timeline.json`, commit `1228441`); khi soạn nó, sửa luật `bgm` (cho phép `end` theo tham chiếu).
