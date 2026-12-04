@@ -46,5 +46,6 @@
 Giao diện kéo thả và trình xem HTML; chuyển video cũ (D-211); thay bộ vẽ, hiệu ứng, lint hiện có, mix (dùng lại); tải hay chọn công cụ mới.
 
 ## Notes (newest first)
+- **2026-12-04** — Owner: *"Neu epic da OK thi tui bao AI khac lam, ban chi viet task vs desing thui"* (nếu epic đã ổn thì owner giao AI khác làm; trợ lý này chỉ viết task và thiết kế). B, D, C giao cho người làm khác; B dừng ở bước 2 để xin owner duyệt 11 mục `DATA_ALLOWLIST` (D-072).
 - **2026-12-04** — A xong: thiết kế `timeline.md` v0.3 sau hai vòng rà độc lập (7 lỗi chặn đã sửa); hợp đồng B, D, C `Ready` (thứ tự B → D → C: B, D thuần, C nối `project`); nháp `timeline.json` Pilot 01 hợp lệ.
 - **2026-12-04** — Mở epic từ PRO-013 (D-213); task A bắt đầu.

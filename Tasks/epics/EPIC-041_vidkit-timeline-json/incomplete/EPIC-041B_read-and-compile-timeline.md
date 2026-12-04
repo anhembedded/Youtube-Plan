@@ -35,6 +35,7 @@ Thiết kế [timeline.md](../../../../tools/vidkit/docs/modules/timeline.md) v0
 | `tools/vidkit/vidkit/scene/impl/sequential_scene.py` | lớp `SequentialScene` (ô, `joins`, `_check_joins` dòng 56-63, 109-114) | Reference | `main` 2026-12-04 |
 | `tools/vidkit/vidkit/project/impl/factory_helpers.py` | `span_of` dòng 51-56 | Reference | `main` 2026-12-04 |
 | `tools/vidkit/tests/module/architecture/test_dependencies.py` | `PURE` dòng 14 | Authoritative | `main` 2026-12-04 |
+| `tools/vidkit/tests/module/architecture/test_classes.py` | `DATA_ALLOWLIST` (dòng 13-77): mọi lớp trong `models/` phải có tên ở đây; thêm cần owner (D-072) | Authoritative | `main` 2026-12-04 |
 | `tools/vidkit/docs/schema/examples/timeline.pilot01-excerpt.json`, `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/timeline.json` | toàn tệp (dữ liệu thật để test module) | Reference | 2026-12-04 |
 | `Docs/VOCABULARY/README.md` | §4 "Timeline dựng", "Clip và track" | Authoritative | hiện hành |
 
@@ -64,7 +65,7 @@ Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
 | 1 | `tests/unit/timeline/`, `tests/module/timeline/` | Viết test thất bại trước: bất biến `EditTime`, `EditFrame`; giải tham chiếu, vòng, giây âm; phủ khung; biên dịch ví dụ | Test đỏ, có tên VK |
-| 2 | `vidkit/timeline/models/` | Viết kiểu giá trị và `TimelineError` theo §2.1 | Test bất biến xanh |
+| 2 | `vidkit/timeline/models/`, `tests/module/architecture/test_classes.py` `DATA_ALLOWLIST` | Viết kiểu giá trị và `TimelineError` theo §2.1; thêm 11 mục vào danh sách sau khi owner duyệt (§4.3) | Test bất biến và `test_every_behaviour_class_is_abstract_with_implementation_and_exceptions_listed` xanh |
 | 3 | `vidkit/timeline/contracts/` | Khai 5 cổng theo §2.2 | Kiểm kiến trúc (cổng là `abc.ABC`) xanh |
 | 4 | `vidkit/timeline/impl/json_edit_parser.py` | Đọc `Mapping` theo giản đồ, `pointer` JSON, `difflib`, hỏi `KeyCatalogue` cho `layer` | tiêu chí 1 |
 | 5 | `vidkit/timeline/impl/graph_edit_resolver.py` | Đồ thị, sắp topo, `"end"` giải sau cùng | tiêu chí 2 |
@@ -75,14 +76,14 @@ Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** tệp nào sắp quá 400 dòng thì tách theo việc (ví dụ `scene_edit_compiler.py` tách phần âm thanh, phụ đề sang `edit_sound_compiler.py` sau cùng một cổng). Tên test khác §6 thì sửa §6 trong cùng commit.
-- **Stop conditions:** cần nhập `project`, `scene`, `fx`, `audio` từ `timeline`; cần gói mới; thấy ngữ nghĩa chuyển cảnh của `SequentialScene` khác §4.4 bước 2: dừng, đổi `Readiness` về `Blocked`, trả về thiết kế.
+- **Stop conditions:** **trước bước 2**, xin owner duyệt thêm 11 mục vào `DATA_ALLOWLIST` (`timeline.EditTime`, `EditFrame`, `EditClip`, `EditTrack`, `EditPicture`, `EditTimeline`, `EditDefaults`, `PlacedClip`, `EditIssue`, `CompiledEdit`: giá trị bất biến; `TimelineError`: lỗi), mỗi mục ghi lý do `immutable value (EPIC-041B, VK-162..166; owner <ngày>)`; owner chưa duyệt thì dừng. Cần nhập `project`, `scene`, `fx`, `audio` từ `timeline`; cần gói mới; thấy ngữ nghĩa chuyển cảnh của `SequentialScene` khác §4.4 bước 2: dừng, đổi `Readiness` về `Blocked`, trả về thiết kế.
 
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
 | `tools/vidkit/vidkit/timeline/**` | Mô-đun mới |
 | `tools/vidkit/tests/unit/timeline/`, `tests/module/timeline/`, `tests/fakes/` | Test và fake |
-| `tools/vidkit/tests/module/architecture/test_dependencies.py` | `PURE` |
+| `tools/vidkit/tests/module/architecture/test_dependencies.py`, `test_classes.py` | `PURE`, `DATA_ALLOWLIST` |
 | `tools/vidkit/docs/SPEC.md`, `docs/modules/timeline.md`, `docs/modules/README.md` | Mức `B`, tên test |
 
 ## 6. Verification
