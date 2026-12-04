@@ -17,7 +17,6 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 ### 1a. Waiting for the owner
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
-| `vidkit` dựng từ `timeline.json` ([PRO-013](../Tasks/proposal/PRO-013.md) §5): duyệt OPT-B và hình dạng tệp; khi nào gỡ `scenes.json`; video đầu tiên | OPT-A giữ nguyên, OPT-B timeline riêng của kênh, OPT-C OpenTimelineIO | OPT-B; gỡ `scenes.json` sau Pilot 01; dựng lại bản dài EN trước để so | 2026-12-04 |
 | `vidkit` EPIC-036: chọn cách sửa thiết kế ([D-200](Decisions/D-200_vidkit-epic-036-design-recheck.md) §5) và quyết các lệch còn lại (§6) | OPT-A vá triệu chứng, OPT-B một biến đổi mỗi lớp và lớp nhóm, OPT-C bộ ghép NumPy | OPT-B, sáu task R đến W | 2026-12-02 |
 | AMN-14 Pilot 01: duyệt HG-1 cho [Blueprint v0.6](Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) đã rà TASK-023 | Duyệt, yêu cầu sửa | Trình v0.6; D-192 chỉ duyệt triết lý | 2026-11-30 |
 | AMN-13: nghe thử kịch bản S1 (PB-19); tải các tài liệu Mỹ để chốt F-nn Chờ; xem trường "Use Restriction(s)" của ảnh NARA trên catalog; duyệt từng tư liệu bên thứ ba | Làm theo danh sách trong [sổ nguồn](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md) | Làm cả ba; không có thì kịch bản không phát hành | 2026-11-14 |
@@ -228,6 +227,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | 2026-12-03 | Owner trả lời Q-051 đến Q-054 của [D-205](Decisions/D-205_vidkit-scene-cache-syntax-infra.md): tỉ lệ khung hình; chuyển thử một video ngắn gần nhất; đổi tên hiệu ứng ở mọi nơi; duyệt OpenCV cho `Affine.warp` (SRC-548) | Owner | Chat |
 | 2026-12-03 | Phê duyệt Phương án B cho `AMN-15`: lưu [CVLS `v0.1`](Niches/AMN-15_English-Learning-System/Research/Comic-Visual-Language-System_CVLS.md) sạch bản quyền (`C1`), chính thức hóa `No Vietnamese Narration` và mở **Spike `S-2` (`15–20s` `Gemma × Cap`)** trong `EPIC-038` trước khi mở Pilot 01 dài ([D-206](Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md)) | The owner | *"Lam B nhé"* (chat, 2026-12-03, [SRC-549](#7-source-register)) |
 | 2026-12-03 | Phê duyệt `PA-1` và mở [EPIC-040](../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md), sau đó nâng cấp sang **Phương án A (`Master-Frame-First + Layer Decomposition`)**: `vidkit.comic` thuần Python (`panels, layers, speech, fx`) tách lớp từ `MasterFrame` đồng nhất thay vì ghép `poses/` rời, kết hợp `Character Bundles` làm hồ sơ thiết kế & preset ([D-207](Decisions/D-207_vidkit-comic-module-and-character-bundles.md)) | The owner | *"ok, tao epic đi ní"* ([SRC-550](#7-source-register)) → *"Phương án A"* ([SRC-551](#7-source-register)) |
+| 2026-12-04 | Chấp nhận [PRO-013](../Tasks/proposal/PRO-013.md) và mở [EPIC-041](../Tasks/epics/EPIC-041_vidkit-timeline-json/README.md): `vidkit` dựng video mới từ `timeline.json`, timeline là gốc thời gian ([D-211](Decisions/D-211_vidkit-timeline-source-of-truth.md)), mỗi câu một tệp ([D-212](Decisions/D-212_voice-split-per-line-for-all-niches.md)), gỡ `scenes.json` sau Pilot 01 ([D-213](Decisions/D-213_accept-pro013-timeline-epic.md)) | The owner | Lời owner trích trong D-211, D-212, D-213 |
 
 ## 4. Decision log
 | ID | Quyết định (Decision) | Phạm vi | Trạng thái | Ngày |
@@ -444,6 +444,7 @@ Từ Gate 1 trở đi, mọi phê duyệt đều thuộc thẩm quyền duy nh�
 | D-210 | EPIC-039H: chấp nhận warp OpenCV với mức giảm 13% cả lần dựng thay cho đích 26%, đóng H — [chi tiết](Decisions/D-210_accept-opencv-warp-13-percent.md) | VK-155 | Accepted | 2026-12-03 |
 | D-211 | `vidkit`: timeline trong tệp JSON là nguồn sự thật về thời gian, một hệ duy nhất, video cũ không chuyển, chỉ áp dụng cho video đang làm — [chi tiết](Decisions/D-211_vidkit-timeline-source-of-truth.md) | PRO-013, EPIC-038, D-196, D-209, C3 | Accepted | 2026-12-04 |
 | D-212 | Mọi video mới, mọi ngách: lời dẫn và thoại tách một tệp mỗi câu, đặt trên track `voice` của timeline; khoảng nghỉ theo storyboard — [chi tiết](Decisions/D-212_voice-split-per-line-for-all-niches.md) | PRO-013, D-211, EPIC-038, C3 | Accepted | 2026-12-04 |
+| D-213 | Chấp nhận PRO-013: OPT-B (`timeline.json` riêng của kênh), gỡ `scenes.json` sau Pilot 01, dựng lại bản dài EN trước; mở EPIC-041 — [chi tiết](Decisions/D-213_accept-pro013-timeline-epic.md) | PRO-013, EPIC-041, EPIC-038, D-196, D-209, C3 | Accepted | 2026-12-04 |
 
 ## 5. Open-question register
 Câu trả lời được lấy trực tiếp từ owner trong chat ngày 2026-10-29 và 2026-11-02.

@@ -1,0 +1,49 @@
+# EPIC-041 — `vidkit` dựng video từ một `timeline.json` đọc và sửa tay được
+
+- **Status:** 🟡 Phase 1 in progress (task A)
+- **Origin:** [PRO-013](../../proposal/PRO-013.md), chấp nhận ở [D-213](../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md)
+- **North star:** [PRO-013](../../proposal/PRO-013.md) §2 (kết quả, tiêu chí CR-1..CR-5, hình dạng tệp) và [SPEC của vidkit](../../../tools/vidkit/docs/SPEC.md) (các `VK-nn` mới do task A viết)
+- **Phases:** Charter: skipped — PRO-013 là charter · Discover: skipped — PRO-013 §1 và task A (đếm tệp phải đổi) đủ · De-risk: skipped — rủi ro chính (dựng lại bản dài khớp bản cũ) được đo ở task E · Decisions: [D-211](../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md), [D-212](../../../Docs/Decisions/D-212_voice-split-per-line-for-all-niches.md), [D-213](../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md)
+- **Tracking:** [TRACKING.md](TRACKING.md)
+- **Decisions:** D-211 (timeline là gốc thời gian, một hệ), D-212 (mỗi câu một tệp, mọi ngách), D-213 (OPT-B, gỡ `scenes.json` sau Pilot 01, bản dài EN trước)
+- **Dependencies:** Âm thanh và hình của Pilot 01 `AMN-15` ([EPIC-038B](../EPIC-038_derisk-english-learning-system/incomplete/EPIC-038B_pilot01-production-and-timebox.md)); không chặn việc owner xem bản dài đã dựng.
+
+---
+
+## 1. Decisions already made
+1. Thời gian của video mới chỉ đến từ timeline; video cũ không chuyển ([D-211](../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md)).
+2. Mỗi câu lời dẫn hoặc thoại là một tệp, một clip trên track `voice`; khoảng nghỉ theo storyboard ([D-212](../../../Docs/Decisions/D-212_voice-split-per-line-for-all-niches.md)).
+3. Tệp riêng của kênh biên dịch xuống bộ vẽ hiện có; gỡ `scenes.json` sau Pilot 01; dựng lại bản dài EN trước ([D-213](../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md)).
+
+## 2. Goals — measurable
+| Metric | Today (measured 2026-12-04) | When the epic is done |
+| :--- | :-: | :-: |
+| Tọa độ pixel trong tệp dựng của video mới | Có (camera cũ, ví dụ `VP-025_vi`) | `0` (PRO-013 CR-3) |
+| Tệp phải mở để biết giây N có hình, thoại, tiếng nào | `scenes.json` + `.srt` + tệp giọng | `1` (`timeline.json`, PRO-013 CR-1) |
+| Chỗ phải sửa để dời một clip hoặc đổi khung | Nhiều (mốc `say`, giây của cảnh) | `1` (PRO-013 CR-2) |
+| Bản dài EN Pilot 01 dựng từ timeline | Chưa (dựng ngoài `produce/`) | Dựng được, độ dài và `LUFS` khớp bản `pilot01_long_4phase_v1.mkv` (e.g. ±0,1 s, ±0,5 LU, chốt ở task A) |
+
+## 3. Child tasks, ordered by risk
+| Id | Task | Depends on | Risk | Status |
+| :--- | :--- | :--- | :-: | :--- |
+| [EPIC-041A](incomplete/EPIC-041A_design-timeline-json.md) | Thiết kế: `VK-nn`, thiết kế mô-đun, giản đồ `timeline.schema.json`, danh sách tệp phải đổi, rà soát độc lập (`Design` · Reasoning: `High`) | None | 🔴 | 🟡 In progress (`Ready`) |
+| [EPIC-041B](incomplete/EPIC-041B_read-and-compile-timeline.md) | Đọc `timeline.json` và biên dịch hình, overlay, khung `0..1` xuống cảnh của bộ vẽ (`Execution` · Reasoning: `High`) | EPIC-041A | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-041C](incomplete/EPIC-041C_place-audio-and-subtitles.md) | Đặt thoại, SFX, nhạc theo `start`; phụ đề từ chữ của clip thoại; giữ mix `-14 LUFS` (`Execution` · Reasoning: `High`) | EPIC-041A | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-041E](incomplete/EPIC-041E_rebuild-pilot01-long-en.md) | Dựng lại bản dài EN Pilot 01 từ timeline, so với bản cũ, đo CR-1..CR-3 (`Execution` · Reasoning: `Medium`) | EPIC-041B..D | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-041D](incomplete/EPIC-041D_timeline-lint-and-report.md) | Lint timeline và lệnh in timeline đã tính ra (`Execution` · Reasoning: `Medium`) | EPIC-041A | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-041F](incomplete/EPIC-041F_docs-and-code-review.md) | Tài liệu, kỹ năng (mỗi câu một tệp, khoảng nghỉ), rà soát độc lập mã (`Review` · Reasoning: `Medium`) | EPIC-041B..E | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-041G](incomplete/EPIC-041G_remove-scenes-json-path.md) | Gỡ đường `scenes.json`, gắn nhãn git phiên bản cuối có đường cũ (`Execution` · Reasoning: `Medium`) | EPIC-041E, EPIC-041F | 🟡 | 🔵 Planned (`Draft`) |
+
+## 4. Phase exit criteria
+| Phase | Required outcome | Evidence required to close |
+| :--- | :--- | :--- |
+| Thiết kế | SPEC, thiết kế, giản đồ, danh sách tệp phải đổi; rà soát độc lập không còn lỗi chặn | Task A Notes, nhật ký rà soát; Not done until verified |
+| Xây dựng | B, C, D xong; bốn mức test và kiểm kiến trúc xanh | Kết quả `run_tests.py --full` có ngày |
+| Kiểm trên video thật | Bản dài EN Pilot 01 dựng từ timeline, khớp bản cũ, CR-1..CR-3 đạt | Task E Notes, số đo; owner xem |
+| Dọn | Đường `scenes.json` gỡ khỏi `main`, nhãn git có | Task G Notes |
+
+## 5. Out of scope
+Giao diện kéo thả và trình xem HTML; chuyển video cũ (D-211); thay bộ vẽ, hiệu ứng, lint hiện có, mix (dùng lại); tải hay chọn công cụ mới.
+
+## Notes (newest first)
+- **2026-12-04** — Mở epic từ PRO-013 (D-213); task A bắt đầu.

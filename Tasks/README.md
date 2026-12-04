@@ -20,7 +20,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [PRO-010](proposal/PRO-010.md) | Quyết việc tách kênh tiếng Việt cho AMN-8 bằng số đo của bản Việt đã có | ✅ Accepted (Phương án C: [D-172](../Docs/Decisions/D-172_amn8-separate-vietnamese-channel-doc-co-vat.md)) | 2026-11-28 |
 | [PRO-011](proposal/PRO-011.md) | AMN-8 Visual Asset Pack (`BG-01..08`, `ORN-01..08`), 8 màu/phông `Cinzel` EN + Remotion Templates (`Hero`, `A1–A3`, `B1–B3`, `C1–C3`) & nâng cấp WebGL `WEBFX-01..03` | ✅ Accepted ([D-174](../Docs/Decisions/D-174_amn8-pro011-asset-pack-remotion-webgl-fx.md)) | 2026-11-28 |
 | [PRO-012](proposal/PRO-012.md) | Phương pháp sản xuất CED-01 nhiều layer, tích hợp workflow và kiểm định bằng scene/pilot | ✅ Accepted (OPT-B, D-182) | 2026-11-29 |
-| [PRO-013](proposal/PRO-013.md) | `vidkit` dựng từ một `timeline.json` đọc và sửa tay được (track, giây tường minh, khung `0..1`); hướng đã chốt ở D-211 | 🔵 Proposed (chờ owner duyệt §5) | 2026-12-04 |
+| [PRO-013](proposal/PRO-013.md) | `vidkit` dựng từ một `timeline.json` đọc và sửa tay được (track, giây tường minh, khung `0..1`); hướng đã chốt ở D-211 | ✅ Accepted (OPT-B, D-213) → [EPIC-041](epics/EPIC-041_vidkit-timeline-json/README.md) | 2026-12-04 |
 
 ## Epics
 
@@ -66,6 +66,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-038](epics/EPIC-038_derisk-english-learning-system/README.md) | De-risk hẹp `AMN-15` (`SL-04` *Meaning Through Experience*, `No Vietnamese Narration`): Spike giọng EN (`S-1`), Spike `CVLS` `15s` (`S-2`) & Pilot 01 | 🟡 In progress (`038D/E` Done; `038B` Pilot 01 đang làm) | Đã xong `Spike S-2` `.mkv/.mp4`; Pilot 01 (`pilot01-weekend-plans`) đã xong L1–L6 (`HG-1` đã duyệt); kế tiếp chạy `QG-7` & gen thoại/Master Frames |
 | [EPIC-039](epics/EPIC-039_vidkit-scene-cache-syntax-infra/README.md) | `vidkit` dựng lại chỉ cảnh đã đổi, cú pháp cảnh dễ cho AI viết, lớp nền tốt hơn ở chỗ chậm | ✅ Done (9/9, 2026-12-03) | Cả chín việc xong; hai đích đo chưa đạt (sửa 1 cảnh còn 76% so với đích 30%; OpenCV −13% so với 26%, owner chấp nhận D-210); mục còn mở của rà soát ghi ở `review-D-H.md` §6 |
 | [EPIC-040](epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md) | Mô-đun `vidkit.comic` thuần Python (`Master-Frame-First`: `panels, layers, speech, fx`, `LINT-COMIC-SPLIT-ATTENTION`) & `Character Bundles` ([D-207](../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md)) | ✅ Done (`7/7`, 2026-12-03) | Hoàn tất Đợt 1 (`A..F`, `45.57 ms/khung` `1080p`) & Đợt 2 (`G`: `6/6` `Character Bundles` `libby, gemma, rio, leo, cap, archer`) |
+| [EPIC-041](epics/EPIC-041_vidkit-timeline-json/README.md) | `vidkit` dựng từ một `timeline.json` đọc và sửa tay được: track, giây tường minh, khung `0..1`; mỗi câu một tệp (PRO-013, D-211..D-213) | 🟡 In progress (`0/7`) | Task A: thiết kế, giản đồ, danh sách tệp phải đổi |
 
 ## Standalone tasks
 
