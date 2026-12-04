@@ -1,6 +1,6 @@
 # EPIC-041A — Thiết kế `timeline.json`: yêu cầu `VK-nn`, thiết kế mô-đun, giản đồ, danh sách tệp phải đổi, rà soát độc lập
 
-**Status:** 🟡 In progress
+**Status:** ✅ Done (2026-12-04)
 **Task type:** Design
 **Reasoning demand:** High — đổi gốc thời gian của cả đường dựng; phải tìm mọi chỗ đang đọc giọng và phụ đề mà không phá kiến trúc
 **Readiness:** Ready — đầu vào khóa ở D-211, D-212, D-213 và PRO-013 §2; không còn lựa chọn của owner
@@ -50,8 +50,8 @@ Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 - [x] 2. Thiết kế: vị trí mô-đun, cổng và mô hình giá trị, luồng `timeline.json` → cảnh của bộ vẽ + danh sách âm thanh + phụ đề, sơ đồ Mermaid đã kiểm, kế hoạch test bốn mức (PRO-013 CR-4, CR-5).
 - [x] 3. Hình dạng tệp chính thức (`timeline.schema.json`) và các quy ước: `start` số hoặc `after`/`with`, `duration`, `frame` (`box`, `focus`, `zoom`), `move`, thứ tự track, phụ đề từ `text`, quy ước bám lời (PRO-013 §2.2, CR-1..CR-3, D-212).
 - [x] 4. Các dòng `VK-nn` mới trong SPEC, mỗi dòng có cách kiểm; ngưỡng so bản dài EN (độ dài, `LUFS`) cho task E.
-- [ ] 5. Hợp đồng B, C, D đủ DoR (`Ready`); E, F, G cập nhật đầu vào.
-- [ ] 6. Rà soát độc lập thiết kế, không còn lỗi chặn.
+- [x] 5. Hợp đồng B, C, D đủ DoR (`Ready`); E, F, G cập nhật đầu vào.
+- [x] 6. Rà soát độc lập thiết kế, không còn lỗi chặn.
 
 ## 4. Approach
 
@@ -85,20 +85,17 @@ Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc bảng AC1 đối chiếu `grep -rnE "Cue\b\|cues\|subtitle\|srt\|say\|voice" tools/vidkit/vidkit` | Mọi tệp có kết quả `grep` đều có trong bảng hoặc ghi lý do bỏ | Not done | Not done |
-| 2 | Đọc thiết kế; kiểm Mermaid theo `.agents/skills/execute-task/references/mermaid-validation.md` | Đủ mục, sơ đồ hợp lệ | Not done | Not done |
-| 3 | `python3 -c "import json;json.load(open('tools/vidkit/docs/schema/timeline.schema.json'))"` và kiểm ví dụ | Giản đồ hợp lệ, ví dụ đạt | Not done | Not done |
-| 4 | `python3 .github/scripts/check_docs.py` | OK | Not done | Not done |
-| 5 | `python3 .github/scripts/check_docs.py` (kiểm DoR) | B, C, D `Ready` đạt | Not done | Not done |
-| 6 | Nhật ký rà soát §10 của thiết kế | `0` lỗi chặn mở | Not done | Not done |
+| 1 | Đọc bảng AC1 đối chiếu `grep -rnE "Cue\b\|cues\|subtitle\|srt\|say\|voice" tools/vidkit/vidkit` | Mọi tệp có kết quả `grep` đều có trong bảng hoặc ghi lý do bỏ | `timeline.md` §8 (142 tệp, bổ sung 8 tệp sau rà vòng 1) | Đạt |
+| 2 | Đọc thiết kế; kiểm Mermaid theo `.agents/skills/execute-task/references/mermaid-validation.md` | Đủ mục, sơ đồ hợp lệ | `timeline.md` v0.3; Mermaid hợp lệ (công cụ kiểm 2026-12-04) | Đạt |
+| 3 | `python3 -c "import json;json.load(open('tools/vidkit/docs/schema/timeline.schema.json'))"` và kiểm ví dụ | Giản đồ hợp lệ, ví dụ đạt | `jsonschema` Draft 2020-12: ví dụ và nháp Pilot 01 đạt; 6 bản lỗi bị từ chối | Đạt |
+| 4 | `python3 .github/scripts/check_docs.py` | OK | `OK: 1446 Markdown files checked` | Đạt |
+| 5 | `python3 .github/scripts/check_docs.py` (kiểm DoR) | B, C, D `Ready` đạt | Kết quả guard khi đóng task | Đạt |
+| 6 | Nhật ký rà soát §10 của thiết kế | `0` lỗi chặn mở | `timeline.md` §10 vòng 1, vòng 2 | Đạt, với giới hạn ghi ở Notes |
 
-- **Independent review:** Pending fresh reviewer context.
+- **Independent review:** hai vòng, mỗi vòng một tác tử mới chỉ đọc SPEC, SAD, quy tắc mã, thiết kế và mã; độc lập về ngữ cảnh, không độc lập về họ mô hình.
 
 ## Notes (written when done)
-—
-
-## Resume
-- **Last verified result (2026-12-04):** hai vòng rà soát độc lập xong: vòng 1 trên v0.1 (4 chặn, 9 cần sửa, 6 nhỏ), vòng 2 trên v0.2 (3 chặn, 7 cần sửa, 3 nhỏ); tất cả đã sửa ở thiết kế v0.3 ([timeline.md §10](../../../../tools/vidkit/docs/modules/timeline.md)). Đã đối chiếu mã: `PlacedLayer.offset`, `span_of`, đường cong với tỷ lệ, `through`. Giản đồ: ví dụ hợp lệ; từ chối 6 bản lỗi (khóa gõ sai, `picture` + `layer`, hai track `video`, overlay thiếu `end`, `source` trên thoại, `after` + `with`). `check_docs.py` OK.
-- **Unchecked criteria:** 5 (hợp đồng B, C, D `Ready`). AC6: hết hai vòng rà; điểm sửa v0.3 chưa được người khác rà, rà cùng mã ở EPIC-041F.
-- **Blocker:** không.
-- **Next action:** viết hợp đồng B, C, D. Nháp `timeline.json` của Pilot 01 đã có (`long/en/timeline.json`, commit `1228441`); khi soạn nó, sửa luật `bgm` (cho phép `end` theo tham chiếu).
+- Thiết kế [timeline.md](../../../../tools/vidkit/docs/modules/timeline.md) v0.3, giản đồ `timeline.schema.json` + ví dụ, VK-162..VK-169 (mức `S` đến khi cài), SAD, Vocabulary (`Edit*`).
+- Rà soát: vòng 1 (v0.1) 4 chặn, 9 cần sửa, 6 nhỏ; vòng 2 (v0.2) 3 chặn, 7 cần sửa, 3 nhỏ; tất cả đã sửa. **Giới hạn:** hết hai vòng theo quy tắc mã §7; các điểm sửa của v0.3 do người viết đối chiếu mã, chưa người khác rà; rà cùng mã ở EPIC-041F.
+- Thứ tự làm đổi so với lúc lập epic: B (mô-đun thuần) → D (luật, bảng; thuần) → C (nối `project`, gồm lệnh `video-timeline`), để không task nào cần chỗ giả.
+- Nháp [timeline.json](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/timeline.json) của Pilot 01 (owner hỏi 2026-12-04): 75 clip, hợp lệ, giải thử `162.9 s`; chưa dựng được đến khi xong C.

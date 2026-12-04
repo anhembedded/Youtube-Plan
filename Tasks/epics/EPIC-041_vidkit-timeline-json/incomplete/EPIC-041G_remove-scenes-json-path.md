@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — chi tiết sau thiết kế ở EPIC-041A
-**Readiness:** Draft — chờ thiết kế và rà soát của [EPIC-041A](EPIC-041A_design-timeline-json.md)
+**Readiness:** Draft — hợp đồng chi tiết viết khi EPIC-041E xong (cần mã thật để chỉ đúng tệp và dòng)
 **Source:** Owner, chat 2026-12-04 ([D-213](../../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md))
 **Risk:** 🟡 — xác định ở EPIC-041A
 **Size:** M — ước lượng lại ở EPIC-041A
@@ -27,10 +27,10 @@ Một bước của [PRO-013](../../../proposal/PRO-013.md) §4. Hợp đồng c
 | Input path | Section / Scope | Role | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
 | [PRO-013](../../../proposal/PRO-013.md) | §2, §4 | Authoritative | Accepted 2026-12-04 |
-| TODO → De-risk phase (EPIC-041A) | thiết kế, `VK-nn` | Authoritative | — |
+| [timeline.md](../../../../tools/vidkit/docs/modules/timeline.md) | v0.3 §4, §8, §9 | Authoritative | 2026-12-04 |
 
 ### 1.4 Scope
-- **In-scope:** TODO → De-risk phase (EPIC-041A).
+- **In-scope:** TODO → De-risk phase (EPIC-041E).
 - **Out-of-scope:** việc của các task khác trong EPIC-041.
 - **Invariants to preserve:** như EPIC-041A §1.4.
 
@@ -38,19 +38,19 @@ Một bước của [PRO-013](../../../proposal/PRO-013.md) §4. Hợp đồng c
 Dùng D-211, D-213 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 
 ## 3. Acceptance criteria
-- [ ] 1. Gỡ đường `scenes.json` khỏi `main`, gắn nhãn git phiên bản cuối còn đường cũ (D-211, D-213, C3). Chi tiết: TODO → De-risk phase (EPIC-041A).
+- [ ] 1. Gỡ đường `scenes.json` khỏi `main`, gắn nhãn git phiên bản cuối còn đường cũ (D-211, D-213, C3). Chi tiết: TODO → De-risk phase (EPIC-041E).
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-- **Locked option / approach:** OPT-B của PRO-013; chi tiết TODO → De-risk phase (EPIC-041A).
+- **Locked option / approach:** OPT-B của PRO-013; chi tiết TODO → De-risk phase (EPIC-041E).
 - **Rationale:** PRO-013 §4.
 - **Decision / authority reference:** D-213.
 
 ### 4.2 Execution plan
 | Step | Target file or object | Action | Expected result |
 | :--- | :--- | :--- | :--- |
-| 1 | TODO → De-risk phase (EPIC-041A) | — | — |
+| 1 | TODO → De-risk phase (EPIC-041E) | — | — |
 
 ### 4.3 Conditional handling and stop conditions
 - **Conditional handling:** None — any deviation triggers a stop condition.
@@ -59,12 +59,12 @@ Dùng D-211, D-213 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| TODO → De-risk phase (EPIC-041A) | — |
+| TODO → De-risk phase (EPIC-041E) | — |
 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | TODO → De-risk phase (EPIC-041A) | — | Not done | Not done |
+| 1 | TODO → De-risk phase (EPIC-041E) | — | Not done | Not done |
 
 - **Independent review:** Pending fresh reviewer context.
 
