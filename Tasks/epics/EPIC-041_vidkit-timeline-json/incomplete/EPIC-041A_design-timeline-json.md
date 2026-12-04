@@ -46,10 +46,10 @@ Owner chọn timeline JSON làm gốc thời gian duy nhất cho video mới ([D
 Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 
 ## 3. Acceptance criteria
-- [ ] 1. Danh sách đầy đủ các tệp và hàm đang lấy thời gian từ giọng, phụ đề, cue, mốc `say`, mỗi mục ghi giữ, đổi hay bỏ ở đường mới (PRO-013 CR-4; đóng Unknown ở PRO-013 §1).
-- [ ] 2. Thiết kế: vị trí mô-đun, cổng và mô hình giá trị, luồng `timeline.json` → cảnh của bộ vẽ + danh sách âm thanh + phụ đề, sơ đồ Mermaid đã kiểm, kế hoạch test bốn mức (PRO-013 CR-4, CR-5).
-- [ ] 3. Hình dạng tệp chính thức (`timeline.schema.json`) và các quy ước: `start` số hoặc `after`/`with`, `duration`, `frame` (`box`, `focus`, `zoom`), `move`, thứ tự track, phụ đề từ `text`, quy ước bám lời (PRO-013 §2.2, CR-1..CR-3, D-212).
-- [ ] 4. Các dòng `VK-nn` mới trong SPEC, mỗi dòng có cách kiểm; ngưỡng so bản dài EN (độ dài, `LUFS`) cho task E.
+- [x] 1. Danh sách đầy đủ các tệp và hàm đang lấy thời gian từ giọng, phụ đề, cue, mốc `say`, mỗi mục ghi giữ, đổi hay bỏ ở đường mới (PRO-013 CR-4; đóng Unknown ở PRO-013 §1).
+- [x] 2. Thiết kế: vị trí mô-đun, cổng và mô hình giá trị, luồng `timeline.json` → cảnh của bộ vẽ + danh sách âm thanh + phụ đề, sơ đồ Mermaid đã kiểm, kế hoạch test bốn mức (PRO-013 CR-4, CR-5).
+- [x] 3. Hình dạng tệp chính thức (`timeline.schema.json`) và các quy ước: `start` số hoặc `after`/`with`, `duration`, `frame` (`box`, `focus`, `zoom`), `move`, thứ tự track, phụ đề từ `text`, quy ước bám lời (PRO-013 §2.2, CR-1..CR-3, D-212).
+- [x] 4. Các dòng `VK-nn` mới trong SPEC, mỗi dòng có cách kiểm; ngưỡng so bản dài EN (độ dài, `LUFS`) cho task E.
 - [ ] 5. Hợp đồng B, C, D đủ DoR (`Ready`); E, F, G cập nhật đầu vào.
 - [ ] 6. Rà soát độc lập thiết kế, không còn lỗi chặn.
 
@@ -98,7 +98,7 @@ Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 —
 
 ## Resume
-- **Last verified result (2026-12-04):** Epic vừa mở; chưa bắt đầu bước 1.
-- **Unchecked criteria:** 1–6.
+- **Last verified result (2026-12-04):** AC1–AC4 viết xong: kiểm kê `142` tệp ([timeline.md §8](../../../../tools/vidkit/docs/modules/timeline.md)), thiết kế v0.1, giản đồ `timeline.schema.json` + ví dụ Pilot 01 hợp lệ (`jsonschema`), `VK-162..VK-169` (mức `S` đến khi cài), SAD, Vocabulary; Mermaid hợp lệ; test kiến trúc `26` OK; `check_docs.py` OK.
+- **Unchecked criteria:** 5 (hợp đồng B, C, D `Ready`, chờ rà soát), 6 (rà soát độc lập đang chạy).
 - **Blocker:** không.
-- **Next action:** Bước 1, tìm mọi chỗ lấy thời gian từ giọng và phụ đề.
+- **Next action:** đọc kết quả rà soát, sửa thiết kế, ghi nhật ký §10, rồi viết hợp đồng B, C, D.

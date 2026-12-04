@@ -1,0 +1,25 @@
+{
+  "$schema": "../timeline.schema.json",
+  "schema": "timeline/1",
+  "comment": "Minh họa thiết kế (EPIC-041A): đoạn đầu Pilot 01 AMN-15; tên tệp là tệp thật, chữ thoại và hộp chủ thể là chỗ trống minh họa.",
+  "pictures": {
+    "MF-01": {"file": "../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-01_gemma-ready.jpg", "subjects": {"gemma": [0.30, 0.10, 0.70, 0.95]}},
+    "MF-02": {"file": "../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-02_cap-work-error.jpg"}
+  },
+  "tracks": [
+    {"name": "video", "kind": "video", "clips": [
+      {"id": "V1", "picture": "MF-01", "start": 0, "end": {"end_of": "T01a", "plus": 0.4}, "frame": {"focus": "gemma", "zoom": 1.2}},
+      {"id": "V2", "picture": "MF-02", "duration": 3.0, "frame": {"box": [0.1, 0.0, 0.9, 0.8]}, "move": {"zoom": 1.35, "anchor": "center"}, "transition": "dissolve"}
+    ]},
+    {"name": "bubbles", "kind": "overlay", "clips": [
+      {"id": "B1", "fx": "comic-bubble", "style": "normal", "text": "(chữ trong bong bóng)", "box_ratio": [0.05, 0.05, 0.4, 0.25], "start": {"with": "T01a"}, "end": {"end_of": "T01a"}}
+    ]},
+    {"name": "voice", "kind": "voice", "clips": [
+      {"id": "T01a", "audio": "../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T01a_gemma_b01_ready.mp3", "start": 0.3, "text": "(câu thoại của T01a)"},
+      {"id": "T02", "audio": "../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T02_cap_b02_raincheck.mp3", "start": {"after": "T01a", "plus": 0.6}, "text": "(câu thoại của T02)"}
+    ]},
+    {"name": "sfx", "kind": "sfx", "clips": [
+      {"id": "S1", "sound": "SFX-01", "start": {"with": "V2"}}
+    ]}
+  ]
+}
