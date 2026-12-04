@@ -1,6 +1,6 @@
 # vidkit — Thiết kế mô-đun `timeline`
 
-**Trạng thái:** v0.5 (cài đặt EPIC-041B và EPIC-041D, 2026-12-04: mô-đun thuần `timeline`, `VK-162`, `VK-163`, `VK-164`, `VK-165`, `VK-166` ở mức `B`, bảng của `VK-169` có test; nối `project` và lệnh ở EPIC-041C); v0.3, đã sửa theo rà soát độc lập vòng 1 và vòng 2 (§10); hết hai vòng rà, điểm sửa của v0.3 do người viết đối chiếu mã, rà lại cùng mã ở `EPIC-041F`. **Đặc tả:** [SPEC](../SPEC.md) `VK-162..VK-169`. **Kiến trúc:** [SAD](../SAD.md) §4. **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Quyết định:** [D-211](../../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md), [D-212](../../../../Docs/Decisions/D-212_voice-split-per-line-for-all-niches.md), [D-213](../../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md), [PRO-013](../../../../Tasks/proposal/PRO-013.md).
+**Trạng thái:** v0.6 (EPIC-041C, 2026-12-04: `project` nối đường timeline, `VK-166` đến `VK-169` ở mức `B`; chi tiết nối ở [project.md](project.md) §14); v0.5 (cài đặt EPIC-041B và EPIC-041D: mô-đun thuần `timeline`); v0.3, đã sửa theo rà soát độc lập vòng 1 và vòng 2 (§10); hết hai vòng rà, điểm sửa của v0.3 do người viết đối chiếu mã, rà lại cùng mã ở `EPIC-041F`. **Đặc tả:** [SPEC](../SPEC.md) `VK-162..VK-169`. **Kiến trúc:** [SAD](../SAD.md) §4. **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Quyết định:** [D-211](../../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md), [D-212](../../../../Docs/Decisions/D-212_voice-split-per-line-for-all-niches.md), [D-213](../../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md), [PRO-013](../../../../Tasks/proposal/PRO-013.md).
 
 ## At a glance
 - **Vấn đề:** thời gian của video nằm ngoài tệp cảnh (giọng dài, `.srt`, mốc `say`); khung hình viết bằng pixel; không thấy cái gì chạy song song (PRO-013 PRB-1..PRB-3).
@@ -133,6 +133,8 @@ Mỗi luật có một test unit tên `test_vk165_tl<nn>_…`. Giản đồ bắ
 - **Bản kê dựng (`json_build_manifest.py`):** băm `timeline.json`, mọi tệp thoại, ảnh, âm thanh nó trỏ tới; không băm tệp sinh ra trong `build/`.
 - **Bộ kiểm dự án (`file_project_checker.py`, `file_next_step_advisor.py`):** đường timeline không đòi `script`, `voice`, `subtitles`; kiểm tệp thoại từng câu tồn tại; bỏ qua tệp sinh ra trong `build/`.
 - Lệnh `video-timeline <dự án> [--json]`: in bảng §4.4 bước 8 và các `TL-nn`; không dựng hình (VK-169).
+
+- **Điều chỉnh khi cài (EPIC-041C):** (1) đo âm thanh bằng `FfprobeAudioProbe` (lớp mới của `media`, `MediaProbe` không đòi luồng hình) vì `FfprobeProbe` từ chối tệp chỉ có tiếng; (2) phần phân tích (đọc, kiểm sổ, đo, giải, kiểm) tách thành `TimelineAnalyst` để `video-timeline` liệt kê hết lỗi mà không dựng cảnh; (3) tên chuyển cảnh trong gói: gói chưa có bảng tên, nên `project` đưa duy nhất tên `default` (= `join` của gói) cho `EditDefaults.transitions`, còn clip có thể ghi `[fx, giây]`; (4) sổ tài sản: `BGM-nn` phải có hàng trong sổ (khác `SFX-nn` dùng chung), ảnh, video nguồn và tệp thoại phải có tệp trong sổ; (5) `video-make` bỏ bước phụ đề của đường cũ.
 
 ### 4.8 Mang sang và bỏ (từ `scenes.json`)
 | Khóa cũ | Ở `timeline.json` |

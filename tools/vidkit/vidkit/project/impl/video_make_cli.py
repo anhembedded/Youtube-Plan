@@ -218,6 +218,9 @@ class StandardMakeCommand(MakeCommand):
     def _run_step2(self, project, repo, options, manifest, watch) -> int:
         t2, delivers = watch.seconds(), render_profile(options.quality, options.draft_scale).delivers
         self._step(2, "subtitles")
+        if project.timeline:                  # the captions are made by the build from the text of the voice lines (VK-167)
+            self._reporter.info("a timeline project makes its captions in the build, from the text of its voice lines: nothing to do here")
+            return 0
         if not delivers and Path(project.subtitles).is_file():
             self._reporter.info("a preview or draft build writes no input: the subtitles are used as they are, even if the voice or the script changed since they were made")
             return 0

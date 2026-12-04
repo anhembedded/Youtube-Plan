@@ -14,6 +14,7 @@ __all__ = ["JsonProjectLoader"]
 
 REQUIRED = ("id", "name", "niche", "lang", "composition", "inputs", "output")
 INPUTS = ("script", "voice", "subtitles", "images", "sounds")
+TIMELINE_INPUTS = ("timeline", "register", "images", "sounds")     # a project built from `timeline.json` has no script, long voice file or subtitle file (D-211, VK-168)
 
 
 class JsonProjectLoader(ProjectLoader):
@@ -55,11 +56,17 @@ class JsonProjectLoader(ProjectLoader):
         if not self._id.match(str(data["id"])) or not (folder.name == data["id"] or folder.name.startswith(data["id"] + "_")):
             raise VidkitError(f"the project id {data['id']!r} must look like VP-001 and start the folder name {folder.name!r}", file=str(file),
                               fix="rename the folder to <id>_<name> or correct the id")
-        missing = [k for k in INPUTS if k not in data["inputs"]]
+        timeline = "timeline" in data["inputs"]
+        needed = TIMELINE_INPUTS if timeline else INPUTS
+        missing = [k for k in needed if k not in data["inputs"]]
         if missing or not all(k in data["composition"] for k in ("width", "height", "fps")):
-            raise VidkitError("project.json needs inputs " + ", ".join(INPUTS) + " and a composition with width, height and fps", file=str(file),
-                              fix="add " + ", ".join(missing or ["the missing composition field"]))
-        paths = {k: self._path(folder, data["inputs"][k]) for k in INPUTS}
+            raise VidkitError("project.json needs inputs " + ", ".join(needed) + " and a composition with width, height and fps", file=str(file),
+                              fix=("write the asset register in `inputs.register`: every picture, clip and sound of a timeline needs its source and licence there (VK-168)" if missing == ["register"]
+                                   else "add " + ", ".join(missing or ["the missing composition field"])))
+        paths = {k: self._path(folder, data["inputs"][k]) for k in needed if k != "register"}
+        if timeline:         # the build writes the joined voice and the subtitles next to the project; the timeline file stands where the script would
+            script = paths.pop("timeline")
+            paths = {**paths, "script": script, "voice": folder / "build" / "timeline_voice.wav", "subtitles": folder / "build" / "timeline_subtitles.srt"}
         legacy, register = data["inputs"].get("legacy_segments"), data["inputs"].get("register")
         c = data["composition"]
         return VideoProject(data["id"], data["name"], data["niche"], data["lang"], int(c["width"]), int(c["height"]), int(c["fps"]), folder, **paths,
@@ -68,7 +75,7 @@ class JsonProjectLoader(ProjectLoader):
                             scenes=self._path(folder, data["inputs"]["scenes"]) if data["inputs"].get("scenes") else None,
                             music=self._path(folder, data["inputs"]["music"]) if data["inputs"].get("music") else None,
                             music_dir=self._path(folder, data["inputs"]["music_dir"]) if data["inputs"].get("music_dir") else None,
-                            speech=self._speech(data, file))
+                            speech=self._speech(data, file), timeline=timeline)
 
     @staticmethod
     def _speech(data: dict, file: Path) -> bool:

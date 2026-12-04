@@ -180,3 +180,21 @@ Lỗi ở `span` nêu tệp gốc và JSON Pointer tới đầu mốc khi xác �
 `CameraSpec.units` mặc định `px` cho cảnh cũ; `ratio` đổi `x`, `y`, `w` từ tỉ lệ kích thước ảnh sau crop sang pixel trước khi lập crop camera. Tọa độ phải hữu hạn; bề rộng dương và tối đa bốn lần bề rộng ảnh, kể cả sau `through`. Test so khung trên dự án mẫu với pixel và tỉ lệ. Công cụ chuyển và lint vẫn chưa xong.
 
 Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.picture.move` với ratio được từ chối cho đến khi kiểm soát được độ vượt biên khi nội suy và chuyển đơn vị.
+
+## 14. Đường dựng từ `timeline.json` (VK-166 đến VK-169, [D-211](../../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md), EPIC-041C)
+Thiết kế đầy đủ ở [timeline.md](timeline.md) §4.7; phần này ghi cách `project` nối và các lớp thêm.
+
+| Lớp (`project/impl/`) | Cài | Việc |
+| :--- | :--- | :--- |
+| `TimelineVideoBuilder` | `VideoBuilder` | phân tích, biên dịch, ghép giọng, ghi phụ đề, đọc dữ liệu cảnh, dựng cảnh và âm thanh bằng `ProjectSceneBuilder`, `ProjectAudioPlanner` có sẵn |
+| `StandardTimelineAnalyst` | `TimelineAnalyst` | đọc `timeline.json`, kiểm sổ tài sản, đo tệp âm thanh (`FfprobeAudioProbe`) và ảnh (`ImagePictureSizer`), giải giờ, kiểm `TL-nn`; trả lỗi thành danh sách (cho `video-timeline`) |
+| `HashedVoiceJoiner` | `VoiceJoiner` | ghép các câu thoại thành `build/timeline_voice.wav`, lưu theo băm tệp, giây, mức |
+| `SplitterCaptionPlanner` | `CaptionPlanner` | tách `text` từng câu thành phụ đề bằng bộ tách của kịch bản |
+| `NumericMomentResolver`, `ClipMomentResolver` | `MomentResolver` | giờ là số hoặc `"end"`; giờ của lớp tính từ đầu clip (độ dời) |
+| `SceneKeyCatalogue` | `KeyCatalogue` | khóa lạ của một lớp theo bảng khóa của `scenes.json` |
+| `ImagePictureSizer` | `PictureSizer` | cỡ ảnh sau tông (`picture_tones`), logic tông ở `picture_tones.py` |
+
+- `compose_video` chọn `timeline_builder(...)` khi `VideoProject.timeline` là đúng; mọi lệnh khác không đổi. `SceneSpec.join` và `SceneSpec.times` không phải khóa tệp; `ProjectSceneBuilder` lập chuyển cảnh từng cặp (cảnh không ghi `join` dùng `join` của tệp, rồi của gói) và dựng lớp có `times` bằng `ClipMomentResolver`.
+- `video-make` bỏ bước phụ đề (bản dựng tự sinh); `json_build_manifest.py` băm `timeline.json` và các tệp nó trỏ tới, không băm tệp trong `build/`; `FileProjectChecker` và `FileNextStepAdvisor` không đòi `script`, `voice`, `subtitles`.
+- Mức SFX và nhạc: clip `sfx` và `bgm` được xếp vào cảnh chứa giây bắt đầu (`SfxSpec`, `SceneMusicSpec` với `until` `{"scene", "at"}`), rồi `ProjectAudioPlanner` đặt mức như hôm nay; cùng một hiệu ứng dùng hai mức là lỗi có `fix`.
+- Khảo sát nhà máy lớp đọc giờ không qua `scope.at` (EPIC-041C): không còn chỗ nào đọc giờ cảnh thô. Ba khóa giữ nguyên vì không phải giờ của cảnh: FX-17 `from` (giây của tệp nguồn), số trong `time_map` (giây từ đầu lớp) và các độ dài (`linger`, `tail`, `fade_out`, `write_on`, `grow`).

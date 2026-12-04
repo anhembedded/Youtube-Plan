@@ -1,6 +1,6 @@
 # EPIC-041 — `vidkit` dựng video từ một `timeline.json` đọc và sửa tay được
 
-- **Status:** 🟡 Phase 2 (xây dựng): A, B, D xong; C tiếp theo (thứ tự B → D → C)
+- **Status:** 🟡 Phase 2 (xây dựng): A, B, D, C xong; E tiếp theo (dựng lại Pilot 01 bản dài EN)
 - **Origin:** [PRO-013](../../proposal/PRO-013.md), chấp nhận ở [D-213](../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md)
 - **North star:** [PRO-013](../../proposal/PRO-013.md) §2 (kết quả, tiêu chí CR-1..CR-5, hình dạng tệp) và [SPEC của vidkit](../../../tools/vidkit/docs/SPEC.md) (các `VK-nn` mới do task A viết)
 - **Phases:** Charter: skipped — PRO-013 là charter · Discover: skipped — PRO-013 §1 và task A (đếm tệp phải đổi) đủ · De-risk: skipped — rủi ro chính (dựng lại bản dài khớp bản cũ) được đo ở task E · Decisions: [D-211](../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md), [D-212](../../../Docs/Decisions/D-212_voice-split-per-line-for-all-niches.md), [D-213](../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md)
@@ -28,7 +28,7 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-041A](completed/EPIC-041A_design-timeline-json.md) | Thiết kế: `VK-nn`, thiết kế mô-đun, giản đồ `timeline.schema.json`, danh sách tệp phải đổi, rà soát độc lập (`Design` · Reasoning: `High`) | None | 🔴 | ✅ Done (2026-12-04) |
 | [EPIC-041B](completed/EPIC-041B_read-and-compile-timeline.md) | Mô-đun thuần `timeline`: kiểu, đọc tệp, giải giây, khung tỷ lệ, biên dịch (`Execution` · Reasoning: `High`) | EPIC-041A | 🔴 | ✅ Done (2026-12-04) |
-| [EPIC-041C](incomplete/EPIC-041C_place-audio-and-subtitles.md) | Nối vào `project`: dựng từ timeline, giọng ghép, phụ đề sinh ra, SFX và nền, chuyển cảnh từng cặp, lệnh `video-timeline` (`Execution` · Reasoning: `High`) | EPIC-041B, EPIC-041D | 🔴 | 🔵 Planned (`Ready`) |
+| [EPIC-041C](completed/EPIC-041C_place-audio-and-subtitles.md) | Nối vào `project`: dựng từ timeline, giọng ghép, phụ đề sinh ra, SFX và nền, chuyển cảnh từng cặp, lệnh `video-timeline` (`Execution` · Reasoning: `High`) | EPIC-041B, EPIC-041D | 🔴 | ✅ Done (2026-12-04) |
 | [EPIC-041E](incomplete/EPIC-041E_rebuild-pilot01-long-en.md) | Dựng lại bản dài EN Pilot 01 từ timeline, so với bản cũ, đo CR-1..CR-3 (`Execution` · Reasoning: `Medium`) | EPIC-041B..D | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-041D](completed/EPIC-041D_timeline-lint-and-report.md) | Luật `TL-01..TL-14` và bảng timeline đã tính ra (`Execution` · Reasoning: `Medium`) | EPIC-041B | 🟡 | ✅ Done (2026-12-04) |
 | [EPIC-041F](incomplete/EPIC-041F_docs-and-code-review.md) | Tài liệu, kỹ năng (mỗi câu một tệp, khoảng nghỉ), rà soát độc lập mã (`Review` · Reasoning: `Medium`) | EPIC-041B..E | 🟡 | 🔵 Planned (`Draft`) |

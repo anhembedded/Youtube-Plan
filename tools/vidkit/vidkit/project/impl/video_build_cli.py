@@ -42,7 +42,11 @@ from .jsonl_run_history import JsonlRunHistory
 from .json_project_loader import JsonProjectLoader
 from .policy_map_checker import PolicyMapChecker
 from .layer_factories import standard_layer_registry
+from .project_audio_planner import ProjectAudioPlanner
+from .project_scene_builder import ProjectSceneBuilder
 from .project_video_builder import ProjectVideoBuilder
+from .scene_file_reader import SceneFileReader
+from .timeline_wiring import timeline_builder
 from .repo_root import find_repo_root
 from .scene_cache_wiring import positive_gb, with_scene_cache
 from .runtime import available_cores, workers_for
@@ -123,10 +127,12 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
     cache = _motion_cache(project, motion or MotionSettings(), quality, reporter=rep)
     ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), rep, PillowTextRenderer(), PillowCanvasFactory(), warper=make_warper(accel, quality))
     voices, _ = script_readers(pack)
-    builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), subtitles or SrtReader(), voices,
-                                  WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
-                                  PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
-                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache, audio_planner=audio_planner)
+    scenes = ProjectSceneBuilder(ImageStore(pack.assets.max_image_bytes), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality),
+                                 make_blender(accel), PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), pack,
+                                 PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache)
+    planner = ProjectAudioPlanner(FfmpegLevelMeter(), pack)
+    builder = timeline_builder(scenes, audio_planner or planner, pack) if project.timeline else ProjectVideoBuilder(
+        SceneFileReader(), subtitles or SrtReader(), voices, WordSceneAligner(), scenes, planner, audio_planner=audio_planner)
     built = builder.build(project)
     return replace(built, motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx, built.origins, built.motion_texts))
 

@@ -60,8 +60,9 @@ flowchart TD
 
 ## Container, subtitles and voice verification
 
-Follow [WORKFLOW08 delivery policy](../../../Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md#delivery-container-and-subtitle-policy) (D-185). Verify actual muxed output and format-specific subtitle display; do not infer spoken-word correctness from SRT or contact sheets. Record actual audio-to-script review separately. Legacy toolkit support is pending TASK-020; never rename an MP4 to claim compliance.
+Follow [WORKFLOW08 delivery policy](../../../Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md#delivery-container-and-subtitle-policy) (D-185). Verify the muxed output and subtitle display; never infer spoken-word correctness from SRT or sheets; record the audio-to-script review separately. Never rename an MP4 to claim compliance (legacy support: TASK-020).
 
 ## AI-first authoring & numerical inspection (`D-196`, `D-197`)
-- Prefer `shots` + `pack` + `registry` (`VK-113`) and per-layer keys (`enter`, `exit`, `emphasis`, `keys` with per-key `ease`, `mask`, `blend`, `look`, `id` + `parent`, `depth`) over raw coordinates. Compositing/motion (`fx` layers, `freeze`/`time_map`, `write_on`/`trim`, `track` + `video-track`, `react`, `precision`/`dither` + `LINT-BANDING`, `video-scene --alpha`, `video-proxy`) are in `tools/vidkit/docs/USAGE.md` (VK-128..140).
+- Prefer `shots` + `pack` + `registry` (`VK-113`) and per-layer keys (`enter`, `exit`, `emphasis`, `keys`, `mask`, `blend`, `look`, `parent`, `depth`) over raw coordinates. Compositing and motion options (VK-128..140) are in `tools/vidkit/docs/USAGE.md`.
+- From `timeline.json` (`inputs.timeline` + `inputs.register`, D-211): `video-timeline <project> [--json]` first (seconds, `TL-nn`, nothing drawn), then `video-make`; voice and captions come from the clips (`VK-167..169`, `docs/modules/timeline.md`).
 - Inspect motion numerically with `video-motion <project> --json` (`VK-125`) and expanded layers with `video-frame --info --no-image --json` (`intent_expansion`).

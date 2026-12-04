@@ -11,6 +11,7 @@ from vidkit.qa import Finding
 
 from ..contracts.delivery import DeliveryPolicy
 from .composition_delivery_policy import CompositionDeliveryPolicy
+from .timeline_assets import timeline_files
 from ..contracts.video_projects import ProjectChecker
 from ..models.video_project import VideoProject
 
@@ -32,6 +33,9 @@ class FileProjectChecker(ProjectChecker):
         found = []
         wanted = (("script", project.script, True), ("voice", project.voice, True), ("subtitles", project.subtitles, True), ("images", project.images, False),
                   ("sounds", project.sounds, False), ("legacy_segments", project.legacy_segments, True), ("music", project.music, True), ("scenes", project.scenes, True), ("register", project.register, True))
+        if project.timeline:     # the voice and the subtitles are made by the build; what the timeline points to must be there (VK-168)
+            wanted = (("timeline", project.script, True), ("images", project.images, False), ("sounds", project.sounds, False), ("music", project.music, True), ("register", project.register, True),
+                      *((name, path, True) for name, path in timeline_files(project).items()))
         for name, path, is_file in wanted:
             if path is not None and not (path.is_file() if is_file else path.is_dir()):
                 found.append(Finding("PROJECT-INPUT", f"input `{name}` does not exist: {path}", project.name, None, file=str(path)))

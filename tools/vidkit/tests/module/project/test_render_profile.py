@@ -96,6 +96,7 @@ class _Project:
     height: int = 1080
     fps: int = 30
     lang: str = "en"
+    timeline: bool = False
     speech: bool = True
 
     @property

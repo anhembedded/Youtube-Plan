@@ -32,6 +32,7 @@ from .video_next_cli import add_next_arguments, run_video_next
 from .video_pacing_cli import add_pacing_arguments, run_video_pacing
 from .video_make_cli import add_make_arguments, run_video_make
 from .video_motion_cli import add_motion_arguments, run_video_motion
+from .video_timeline_cli import add_timeline_arguments, run_video_timeline
 from .video_review_cli import add_review_arguments, run_video_review
 from .video_storyboard_cli import add_storyboard_arguments, run_video_storyboard
 from .video_scenes_units_cli import add_units_arguments, run_video_scenes_units
@@ -98,6 +99,7 @@ def _add_video_commands(sub) -> None:
     add_cutout_arguments(sub.add_parser("video-cutout", help="cut museum objects out of their photographs (needs the optional matting packages)"))
     add_track_arguments(sub.add_parser("video-track", help="follow a region through a clip and write its path to track.json (needs vidkit[motion])"))
     add_proxy_arguments(sub.add_parser("video-proxy", help="make small all-intra proxies of footage files to look at and seek quickly"))
+    add_timeline_arguments(sub.add_parser("video-timeline", help="the seconds of every clip of timeline.json and the broken rules TL-nn, without drawing a frame"))
     add_bench_arguments(sub.add_parser("video-bench", help="benchmark frame rendering and full build performance of a project"))
     add_bench_arguments(sub.add_parser("bench", help="benchmark frame rendering and full build performance of a project (alias)"))
 
@@ -110,6 +112,7 @@ def _run_video_command(args: argparse.Namespace, reporter=None) -> int | None:
             "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers), reporter=active),
             "video-track": lambda: run_video_track(args, reporter=active),
             "video-proxy": lambda: run_video_proxy(args, reporter=active),
+            "video-timeline": lambda: run_video_timeline(args, reporter=active),
             "video-bench": lambda: run_video_bench(args, workers_for(available_cores(), args.workers)),
             "bench": lambda: run_video_bench(args, workers_for(available_cores(), args.workers))}
     if args.command not in runs:

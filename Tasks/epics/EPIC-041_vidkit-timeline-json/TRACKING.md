@@ -23,7 +23,7 @@ gantt
     EPIC-041A Design and review          :done,    a, 2026-12-04, 1d
     EPIC-041B Read and compile           :done,    b, 2026-12-04, 1d
     EPIC-041D Rules and table            :done,    d, 2026-12-04, 1d
-    EPIC-041C Wire into project            :         c, after d, 3d
+    EPIC-041C Wire into project            :done,    c, after d, 1d
     EPIC-041E Rebuild Pilot 01 long EN   :         e, after c, 2d
     EPIC-041F Docs and code review       :         f, after e, 2d
     EPIC-041G Remove scenes.json path    :         g, after f, 2d
@@ -38,7 +38,7 @@ gantt
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-041A](completed/EPIC-041A_design-timeline-json.md) | Thiết kế và rà soát | `main` | 🔴 | ✅ Done | 2026-12-04 |
 | [EPIC-041B](completed/EPIC-041B_read-and-compile-timeline.md) | Đọc và biên dịch | `main` | 🔴 | ✅ Done | 2026-12-04 |
-| [EPIC-041C](incomplete/EPIC-041C_place-audio-and-subtitles.md) | Nối vào `project`, âm thanh, phụ đề, lệnh | `main` | 🔴 | 🔵 Planned | — |
+| [EPIC-041C](completed/EPIC-041C_place-audio-and-subtitles.md) | Nối vào `project`, âm thanh, phụ đề, lệnh | `main` | 🔴 | ✅ Done | 2026-12-04 |
 | [EPIC-041D](completed/EPIC-041D_timeline-lint-and-report.md) | Luật `TL-nn` và bảng | `main` | 🟡 | ✅ Done | 2026-12-04 |
 | [EPIC-041E](incomplete/EPIC-041E_rebuild-pilot01-long-en.md) | Dựng lại bản dài EN Pilot 01 | `main` | 🔴 | 🔵 Planned | — |
 | [EPIC-041F](incomplete/EPIC-041F_docs-and-code-review.md) | Tài liệu, kỹ năng, rà soát mã | `main` | 🟡 | 🔵 Planned | — |
@@ -50,6 +50,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-04 | EPIC-041C | Xong: `inputs.timeline` dựng được qua `compose_video`; chuyển cảnh từng cặp, giờ theo clip, giọng ghép theo băm, phụ đề sinh ra, `video-timeline`; 15 test mới, bốn mức xanh. |
 | 2026-12-04 | EPIC-041D | Xong: `GeometryEditChecker` TL-01..TL-14, `EditTable`; 30 + 3 test mới; nháp Pilot 01 `0` lỗi. |
 | 2026-12-04 | EPIC-041B | Xong: mô-đun `timeline` thuần, 38 test mới, kiểm kiến trúc xanh; 6 cổng, 4 lớp cài, 11 kiểu giá trị. |
 | 2026-12-04 | EPIC-041A | Xong: thiết kế v0.3, hai vòng rà (vòng 1: 4 chặn; vòng 2: 3 chặn; đã sửa), hợp đồng B, D, C `Ready`. |
