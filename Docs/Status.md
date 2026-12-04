@@ -7,6 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| `vidkit` dựng từ `timeline.json` ([PRO-013](../Tasks/proposal/PRO-013.md) §5): duyệt OPT-B và hình dạng tệp; khi nào gỡ `scenes.json`; video đầu tiên | OPT-A giữ nguyên, OPT-B timeline riêng của kênh, OPT-C OpenTimelineIO | OPT-B; gỡ `scenes.json` sau Pilot 01; dựng lại bản dài EN trước để so | 2026-12-04 |
 | `vidkit` EPIC-036: chọn cách sửa thiết kế ([D-200](Decisions/D-200_vidkit-epic-036-design-recheck.md) §5) và quyết các lệch còn lại (§6) | OPT-A vá triệu chứng, OPT-B một biến đổi mỗi lớp và lớp nhóm, OPT-C bộ ghép NumPy | OPT-B, sáu task R đến W | 2026-12-02 |
 | AMN-14 Pilot 01: duyệt HG-1 cho [Blueprint v0.6](Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) đã rà TASK-023 | Duyệt, yêu cầu sửa | Trình v0.6; D-192 chỉ duyệt triết lý | 2026-11-30 |
 | AMN-13: nghe thử kịch bản S1 (PB-19); tải các tài liệu Mỹ để chốt F-nn Chờ; xem trường "Use Restriction(s)" của ảnh NARA trên catalog; duyệt từng tư liệu bên thứ ba | Làm theo danh sách trong [sổ nguồn](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md) | Làm cả ba; không có thì kịch bản không phát hành | 2026-11-14 |
@@ -19,7 +20,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (EPIC-023B)); [EPIC-038](../Tasks/epics/EPIC-038_derisk-english-learning-system/README.md) (🟡 In progress (`038D/E` Done; `038B` Pilot 01 đang làm))
-- Việc chờ owner: 8 (§1).
+- Việc chờ owner: 9 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
