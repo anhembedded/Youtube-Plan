@@ -37,6 +37,8 @@ class JsonBuildManifest(BuildManifest):
     def _inputs(self, project: VideoProject) -> dict[str, Path]:
         if project.timeline:               # the voice and the subtitles are made by the build under `build/`, so they are not inputs (VK-168)
             found = {"script": project.script, "project": project.folder / "project.json", **timeline_files(project)}
+            if project.register is not None:
+                found["register"] = project.register       # a changed source or licence makes the build stale
             return {name: path for name, path in found.items() if Path(path).is_file()}
         found = {"script": project.script, "voice": project.voice, "subtitles": project.subtitles, "scenes": project.scenes or project.folder / "scenes.json", "project": project.folder / "project.json"}
         if project.music is not None:

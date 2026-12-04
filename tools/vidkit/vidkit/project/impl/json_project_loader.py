@@ -56,7 +56,7 @@ class JsonProjectLoader(ProjectLoader):
         if not self._id.match(str(data["id"])) or not (folder.name == data["id"] or folder.name.startswith(data["id"] + "_")):
             raise VidkitError(f"the project id {data['id']!r} must look like VP-001 and start the folder name {folder.name!r}", file=str(file),
                               fix="rename the folder to <id>_<name> or correct the id")
-        timeline = "timeline" in data["inputs"]
+        timeline = bool(data["inputs"].get("timeline"))
         needed = TIMELINE_INPUTS if timeline else INPUTS
         missing = [k for k in needed if k not in data["inputs"]]
         if missing or not all(k in data["composition"] for k in ("width", "height", "fps")):

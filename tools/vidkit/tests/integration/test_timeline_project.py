@@ -149,6 +149,33 @@ class TestTimelineProject(unittest.TestCase):
             self.assertEqual(run("video-check", str(folder), "--repo", str(root))[0], 0)
             self.assertIn("review", run("video-next", str(folder), "--repo", str(root))[1])
 
+    def test_regression_no_caption_removes_the_old_file(self):
+        """VK-167, independent review of EPIC-041 B..E (2026-12-04): when no line has a subtitle the build is refused with a fix and the caption file of an earlier build is removed; a timeline with no voice track is refused too."""
+        from vidkit.core import VidkitError
+        from vidkit.project import JsonNichePackLoader
+        from vidkit.project.impl.video_build_cli import compose_video
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "sample"
+            folder = make_project(root)
+            data = json.loads((folder / "timeline.json").read_text(encoding="utf-8"))
+            voice = next(t for t in data["tracks"] if t["kind"] == "voice")
+            for c in voice["clips"]:
+                c["subtitle"] = False
+            (folder / "timeline.json").write_text(json.dumps(data), encoding="utf-8")
+            project = JsonProjectLoader(root).load(folder)
+            project.subtitles.parent.mkdir(parents=True, exist_ok=True)
+            project.subtitles.write_text("old", encoding="utf-8")
+            pack = JsonNichePackLoader(root).load(project.niche)
+            with self.assertRaises(VidkitError) as cm:
+                compose_video(project, pack, quality="preview")
+            self.assertTrue(cm.exception.fix)
+            self.assertFalse(project.subtitles.exists())
+            data["tracks"] = [t for t in data["tracks"] if t["kind"] != "voice"]
+            (folder / "timeline.json").write_text(json.dumps(data), encoding="utf-8")
+            with self.assertRaises(VidkitError) as cm:
+                compose_video(project, pack, quality="preview")
+            self.assertIn("voice", str(cm.exception))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -8,6 +8,7 @@ from vidkit.assets import AssetRecord
 from vidkit.timeline import EditClip, EditTimeline, EditTrack
 
 from ..models.video_project import VideoProject
+from .sound_ids import is_sound_path
 
 __all__ = ["registered_files", "sound_file", "timeline_files", "unregistered"]
 
@@ -28,7 +29,7 @@ def sound_file(sound: str, project: VideoProject, base: Path | None = None) -> P
     >>> sound_file("SFX-01", VideoProject("VP-001", "v", "n", "en", 1, 1, 30, Path("/x"), Path("/x/t"), Path("/x/v"), Path("/x/s"), Path("/x/i"), Path("/nowhere"), None, Path("/x/o"))) is None
     True
     """
-    if sound.endswith(".mp3"):
+    if is_sound_path(sound):
         path = (base or Path(".")) / sound
         return path.resolve() if path.is_file() else None
     folder = project.sounds if sound.startswith("SFX-") else project.music_dir
@@ -48,7 +49,7 @@ def unregistered(spec: EditTimeline, timeline_dir: Path, known: set[Path], ids: 
 
 
 def timeline_files(project: VideoProject) -> dict[str, Path]:
-    """Every file `timeline.json` points to (pictures, source clips, voice lines), by a name made of its path from the timeline file, for the build manifest (VK-168); a file that is not named, or a timeline that cannot be read, gives none.
+    """Every file `timeline.json` points to (pictures, source clips, voice lines, effects and beds), by a name made of its path from the timeline file, for the build manifest (VK-168); a file that is not named, or a timeline that cannot be read, gives none.
 
     >>> timeline_files.__name__
     'timeline_files'
@@ -58,6 +59,12 @@ def timeline_files(project: VideoProject) -> dict[str, Path]:
         names = [p.get("file") for p in (data.get("pictures") or {}).values() if isinstance(p, dict)]
         names += [f for f in (data.get("clips") or {}).values() if isinstance(f, str)]
         names += [c.get("audio") for t in data.get("tracks", []) for c in t.get("clips", []) if isinstance(c, dict)]
+        sounds = [c.get("sound") for t in data.get("tracks", []) for c in t.get("clips", []) if isinstance(c, dict)]
     except (OSError, ValueError, AttributeError, TypeError):
         return {}
-    return {f"asset:{n}": (project.script.parent / n).resolve() for n in names if isinstance(n, str)}
+    files = {f"asset:{n}": (project.script.parent / n).resolve() for n in names if isinstance(n, str)}
+    for s in (x for x in sounds if isinstance(x, str)):
+        found = sound_file(s, project, project.script.parent)
+        if found is not None:
+            files[f"asset:{s}"] = found
+    return files

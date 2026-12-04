@@ -8,6 +8,8 @@ from pathlib import Path
 from vidkit.core import VidkitError
 from vidkit.timeline import CompiledEdit, EditTimeline
 
+from .sound_ids import is_sound_path
+
 __all__ = ["relative_to", "scene_data"]
 
 
@@ -33,7 +35,7 @@ def _sounds(scenes: list[dict], compiled: CompiledEdit, timeline_dir: Path) -> d
     """Put each effect and bed in the scene it starts in; the levels of the effects come back as the `sound_levels` table."""
     levels: dict[str, list] = {}
     for file, start, seconds, kind, level, fade_in, fade_out, loop in compiled.sounds:
-        file = str((timeline_dir / file).resolve()) if file.endswith(".mp3") else file     # a path is written from the timeline file
+        file = str((timeline_dir / file).resolve()) if is_sound_path(file) else file     # a path is written from the timeline file
         k = scene_index(compiled.spans, start)
         name, s0 = compiled.spans[k][0], compiled.spans[k][1]
         if kind == "sfx":

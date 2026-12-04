@@ -10,6 +10,7 @@ from vidkit.qa import MediaMeter
 from ..models.scene_model import SceneFileSpec
 from ..models.scene_sound import SceneSound
 from ..models.video_project import VideoProject
+from .sound_ids import names_cue
 
 __all__ = ["DEFAULT_UNDER_MARGIN_DB", "classify", "cue_row", "measure_scenes", "sound_findings", "table_lines"]
 
@@ -28,9 +29,9 @@ def classify(cue: SoundCue, project: VideoProject, spec: SceneFileSpec) -> str:
     if project.music is not None and cue.path == project.music:
         return "music"
     name = cue.path.name
-    if any(name.startswith(f"{m.id}_") for s in spec.scenes for m in s.music):
+    if any(names_cue(m.id, cue.path) for s in spec.scenes for m in s.music):
         return "music"
-    if any(name.startswith(f"{e.id}_") for s in spec.scenes for e in s.sfx):
+    if any(names_cue(e.id, cue.path) for s in spec.scenes for e in s.sfx):
         return "sfx"
     raise VidkitError(f"the sound {name} is not the voice, the music bed, a `music` entry or an `sfx` entry of the scene file", file=str(cue.path),
                       fix="check `music`, `sfx` and the inputs of project.json: every sound in the plan must come from one of them")

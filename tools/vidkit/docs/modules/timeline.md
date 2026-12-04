@@ -193,6 +193,7 @@ Bộ vẽ không đổi nên ảnh golden hiện có không đổi; `join` từn
 - Chưa kiểm được ở thiết kế, kiểm ở B/C: khóa bộ đệm cảnh có ổn khi giây bắt đầu của cảnh dời (`SceneScope.sound_start`); bộ hạ nhạc (`ffmpeg_ducker`) chạy đúng với một tệp giọng đã ghép; độ chính xác độ dài MP3 qua `ffprobe` khi cộng 31 câu (sai số tích lũy nhỏ hơn một khung?).
 - `VK-162..VK-169` để mức `S` đến khi cài; task nào cài một dòng thì đổi sang `B` trong cùng commit, để kiểm truy vết đòi test.
 - **Kiểm §4.6 (nhà máy lớp đọc giờ không qua `scope.at`) chuyển sang EPIC-041C**: B chỉ trả bảng `times`; việc liệt kê và sửa các nhà máy chỉ cần khi `ClipMomentResolver` được nối vào `ProjectSceneBuilder` (C), nên làm ở đó, trước khi nối.
+- **Biết và để lại (rà soát độc lập EPIC-041F, 2026-12-04):** (a) `loop` của clip `bgm` chưa có tác dụng: nền luôn lặp (`MusicBedPlanner`); (b) nền không kết thúc ở cảnh cuối chạy thêm `fade_out` giây quá `end` của clip (như `scenes.json`); (c) `TimelineVideoBuilder` nhận `ProjectSceneBuilder` cụ thể vì cần `subtitle_setup` mà cổng `SceneGraphBuilder` chưa khai; đưa vào cổng khi có người dùng thứ hai; (d) `sound` chỉ nhận đuôi `.mp3`; tệp khác lỗi `not found`.
 - Tiếp theo: EPIC-041C (nối `project`, lệnh `video-timeline`).
 
 ## 10. Nhật ký rà soát độc lập

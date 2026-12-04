@@ -13,6 +13,7 @@ from ..models.niche_pack import NichePack
 from ..models.scene_model import SceneFileSpec, SceneMusicSpec, SceneSpec, SfxSpec
 from ..models.video_project import VideoProject
 from .scene_file_guard import guarded
+from .sound_ids import is_sound_path, logical_id
 
 __all__ = ["ProjectAudioPlanner"]
 
@@ -33,7 +34,7 @@ class ProjectAudioPlanner(AudioPlanner):
         for s in spec.scenes:
             with guarded(file, s.name):
                 fx_list = [getattr(l, "fx", "") for l in s.layers]
-                sfx_ids = {sfx.id for sfx in s.sfx}
+                sfx_ids = {logical_id(sfx.id) for sfx in s.sfx}
                 if "FX-25" in fx_list and not any(sid in sfx_ids for sid in ("SFX-12", "SFX-13", "SFX-02", "SFX-19", "SFX-50")):
                     raise VidkitError("scene has FX-25 flash without synchronized audio SFX cue (LINT-SFX-SYNC)",
                                       file=file, scene=s.name, fix="add an SFX-12, SFX-13, SFX-19 or SFX-50 cue to `sfx`")
@@ -70,12 +71,12 @@ class ProjectAudioPlanner(AudioPlanner):
             raise VidkitError(f"sound effect {sfx.id} has no entry in sound_levels", file=file, scene=scene.name,
                               fix=f"add {sfx.id} to `sound_levels` in the scene file")
         lvl = levels[sfx.id]
-        files = [Path(sfx.id)] if sfx.id.endswith(".mp3") and Path(sfx.id).is_file() else sorted(Path(project.sounds).glob(f"{sfx.id}_*.mp3"))
+        files = [Path(sfx.id)] if is_sound_path(sfx.id) and Path(sfx.id).is_file() else sorted(Path(project.sounds).glob(f"{sfx.id}_*.mp3"))
         if not files:
             raise VidkitError(f"sound file {sfx.id} not found", scene=scene.name, file=str(project.sounds),
                               fix="point `sounds` at the folder of the SFX files")
         offset, mean = (lvl.offset_db, lvl.file_mean_db or self._mean(files[0], scene.name, file))
-        max_off = self._pack.lint.sound_max_offset_db.get(sfx.id)
+        max_off = self._pack.lint.sound_max_offset_db.get(logical_id(sfx.id))
         if max_off is not None and offset > max_off:
             raise VidkitError(
                 f"sound effect {sfx.id} offset {offset:g} dB exceeds ceiling {max_off:g} dB (LINT-SFX-CEILING)",
@@ -144,7 +145,7 @@ class ProjectAudioPlanner(AudioPlanner):
     def _one_music(self, project: VideoProject, spec: SceneFileSpec, scene: SceneSpec, m: SceneMusicSpec,
                    spans: dict[str, SceneSpan], resolver: MomentResolver, voice_db: float, file: str) -> SoundCue:
         folder = project.music_dir
-        files = [Path(m.id)] if m.id.endswith(".mp3") and Path(m.id).is_file() else sorted(Path(folder).glob(f"{m.id}_*.mp3")) if folder is not None else []
+        files = [Path(m.id)] if is_sound_path(m.id) and Path(m.id).is_file() else sorted(Path(folder).glob(f"{m.id}_*.mp3")) if folder is not None else []
         if not files:
             raise VidkitError(f"music file {m.id} not found", scene=scene.name, file=str(folder) if folder else file,
                               fix="set `music_dir` in the inputs of project.json to the folder of the BGM files")

@@ -49,10 +49,16 @@ class TimelineVideoBuilder(VideoBuilder):
                 compiled = self._compiler.compile(spec, placed, sizes, (project.width, project.height), self._defaults)
             except TimelineError as e:
                 raise VidkitError(f"{e.code or 'TL-00'}: {e.plain}", file=str(file), pointer=e.pointer, fix=e.fix) from e
-            voice = self._voice.join([(file.parent / f, s, n, g) for f, s, n, g in compiled.voice], compiled.seconds, project.voice) if compiled.voice else project.voice
+            if not compiled.voice:
+                raise VidkitError("the timeline has no spoken line: a timeline project needs a `voice` track with at least one clip", file=str(file),
+                                  fix="add a `voice` track with an `audio` file for each spoken line (D-212)")
+            voice = self._voice.join([(file.parent / f, s, n, g) for f, s, n, g in compiled.voice], compiled.seconds, project.voice)
             cues = self._captions.cues(compiled.lines)
-            if cues:
-                self._srt.write(cues, project.subtitles)
+            if not cues:
+                project.subtitles.unlink(missing_ok=True)      # an old caption file must never stay beside a build with none
+                raise VidkitError("no spoken line of the timeline has a subtitle: the build needs at least one caption cue", file=str(file),
+                                  fix="leave `subtitle` on (the default) for the lines that should be captioned")
+            self._srt.write(cues, project.subtitles)
             scene_spec = self._reader.read_data(scene_data(spec, compiled, sizes, file.parent, project.images), str(file))
             scene_spec = dataclasses.replace(scene_spec, scenes=tuple(dataclasses.replace(s, times=t) for s, t in zip(scene_spec.scenes, compiled.times)))
         spans = {n: SceneSpan(n, a, b) for n, a, b in compiled.spans}

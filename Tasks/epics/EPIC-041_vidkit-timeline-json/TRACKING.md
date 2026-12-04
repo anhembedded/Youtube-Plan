@@ -25,7 +25,7 @@ gantt
     EPIC-041D Rules and table            :done,    d, 2026-12-04, 1d
     EPIC-041C Wire into project            :done,    c, after d, 1d
     EPIC-041E Rebuild Pilot 01 long EN   :done,    e, after c, 1d
-    EPIC-041F Docs and code review       :         f, after e, 2d
+    EPIC-041F Docs and code review       :done,    f, after e, 1d
     EPIC-041G Remove scenes.json path    :         g, after f, 2d
     Exit check                           :milestone, m1, after g, 0d
 ```
@@ -41,7 +41,7 @@ gantt
 | [EPIC-041C](completed/EPIC-041C_place-audio-and-subtitles.md) | Nối vào `project`, âm thanh, phụ đề, lệnh | `main` | 🔴 | ✅ Done | 2026-12-04 |
 | [EPIC-041D](completed/EPIC-041D_timeline-lint-and-report.md) | Luật `TL-nn` và bảng | `main` | 🟡 | ✅ Done | 2026-12-04 |
 | [EPIC-041E](completed/EPIC-041E_rebuild-pilot01-long-en.md) | Dựng lại bản dài EN Pilot 01 | `main` | 🔴 | ✅ Done | 2026-12-04 |
-| [EPIC-041F](incomplete/EPIC-041F_docs-and-code-review.md) | Tài liệu, kỹ năng, rà soát mã | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-041F](completed/EPIC-041F_docs-and-code-review.md) | Tài liệu, kỹ năng, rà soát mã | `main` | 🟡 | ✅ Done | 2026-12-04 |
 | [EPIC-041G](incomplete/EPIC-041G_remove-scenes-json-path.md) | Gỡ đường `scenes.json` | `main` | 🟡 | 🔵 Planned | — |
 
 ---
@@ -50,6 +50,7 @@ gantt
 
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
+| 2026-12-04 | EPIC-041F | Xong: rà soát độc lập (2 chặn, 7 cần sửa, 4 nhỏ), đã sửa, 3 điểm để lại ghi ở `timeline.md` §9; tài liệu và kỹ năng theo D-212. |
 | 2026-12-04 | EPIC-041E | Xong: `VP-026_en` dựng từ timeline, `162,93 s`, `-14,2 LUFS` (đạt ±0,5 LU); đỉnh âm `-0,3 dBTP` FLAG ghi lại; `sound` nhận đường dẫn `.mp3`. |
 | 2026-12-04 | EPIC-041C | Xong: `inputs.timeline` dựng được qua `compose_video`; chuyển cảnh từng cặp, giờ theo clip, giọng ghép theo băm, phụ đề sinh ra, `video-timeline`; 15 test mới, bốn mức xanh. |
 | 2026-12-04 | EPIC-041D | Xong: `GeometryEditChecker` TL-01..TL-14, `EditTable`; 30 + 3 test mới; nháp Pilot 01 `0` lỗi. |

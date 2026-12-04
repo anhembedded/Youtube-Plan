@@ -135,3 +135,61 @@ class TestSoundLevelWithoutMean(unittest.TestCase):
         from vidkit.project.impl.scene_file_reader import SceneFileReader
         out = SceneFileReader()._parse_sound_levels({"SFX-01": [-12.0], "SFX-02": [-10.0, -30.0], "SFX-03": -8}, "t.json", [])
         self.assertEqual((out["SFX-01"].offset_db, out["SFX-01"].file_mean_db, out["SFX-02"].file_mean_db, out["SFX-03"].offset_db), (-12.0, None, -30.0, -8.0))
+
+
+class TestSoundPlacement(unittest.TestCase):
+    SPANS = (("SC-A", 0.0, 3.0), ("SC-B", 3.0, 6.0))
+
+    def data(self, sounds):
+        from vidkit.project.impl.timeline_scene_data import scene_data
+        from vidkit.timeline import CompiledEdit, EditClip, EditTimeline, EditTrack
+        spec = EditTimeline("timeline/1", (), (), (), None, (EditTrack("v", "video", (EditClip("A", "video", duration=1.0),)),))
+        compiled = CompiledEdit(({"name": "SC-A"}, {"name": "SC-B"}), ((), ()), self.SPANS, (), tuple(sounds), (), 6.0, ())
+        return scene_data(spec, compiled, {}, Path("."), Path("."))
+
+    def test_vk167_an_effect_on_a_scene_boundary_goes_to_the_later_scene(self):
+        """VK-167: an effect that starts exactly where a scene starts is written in that (later) scene, with `at` 0, and its gain goes to `sound_levels`."""
+        data = self.data([("SFX-01", 3.0, 1.0, "sfx", -12.0, 0.0, 0.0, False)])
+        self.assertNotIn("sfx", data["scenes"][0])
+        self.assertEqual((data["scenes"][1]["sfx"][0]["at"], data["sound_levels"]), (0.0, {"SFX-01": [-12.0]}))
+
+    def test_vk167_a_bed_over_two_scenes_ends_in_the_scene_where_it_stops(self):
+        """VK-167: a bed that starts in the first scene and stops in the second is a `music` entry of the first, with `until` naming the second scene and the second in it."""
+        music = self.data([("BGM-01", 1.0, 4.0, "bgm", -22.0, 0.5, 1.0, True)])["scenes"][0]["music"][0]
+        self.assertEqual((music["from"], music["until"], music["below_db"]), (1.0, {"scene": "SC-B", "at": 2.0}, -22.0))
+
+    def test_vk167_one_effect_with_two_gains_is_refused(self):
+        """VK-167, VK-42: the same effect at two levels is an error that names the scene and says how to fix it."""
+        with self.assertRaises(VidkitError) as cm:
+            self.data([("SFX-01", 1.0, 1.0, "sfx", -12.0, 0.0, 0.0, False), ("SFX-01", 4.0, 1.0, "sfx", -9.0, 0.0, 0.0, False)])
+        self.assertIn("SC-B", str(cm.exception))
+        self.assertTrue(cm.exception.fix)
+
+
+class TestFailedMixAndCaptions(unittest.TestCase):
+    def test_regression_a_failed_voice_mix_leaves_no_stamp(self):
+        """VK-167, independent review of EPIC-041 B..E (2026-12-04): a mix that raises must remove the old `.hash`, so the partial track is never taken for a good one."""
+        class Failing(RecordingMixer):
+            def mix(self, cues, seconds, out, loudness=None):
+                Path(out).write_bytes(b"partial")
+                raise RuntimeError("disk full")
+        with tempfile.TemporaryDirectory() as tmp:
+            out, found = Path(tmp) / "voice.wav", lines(Path(tmp))
+            HashedVoiceJoiner(RecordingMixer()).join(found, 6.0, out)
+            found[0][0].write_bytes(b"changed")
+            with self.assertRaises(RuntimeError):
+                HashedVoiceJoiner(Failing()).join(found, 6.0, out)
+            self.assertFalse(out.with_suffix(".hash").exists())
+            mixer = RecordingMixer()
+            HashedVoiceJoiner(mixer).join(found, 6.0, out)
+            self.assertEqual(len(mixer.calls), 1)
+
+
+class TestSoundIds(unittest.TestCase):
+    def test_regression_a_sound_by_path_keeps_its_lint_id(self):
+        """VK-167, independent review of EPIC-041 B..E (2026-12-04): a sound named by an `.mp3` path answers to its `SFX-nn` prefix in the lints, and `video-sound` matches its cue by file (any case of `.mp3`)."""
+        from vidkit.project.impl.sound_ids import logical_id, names_cue
+        self.assertEqual((logical_id("/a/SFX-12_door_take2.MP3"), logical_id("SFX-12")), ("SFX-12", "SFX-12"))
+        self.assertTrue(names_cue("/a/SFX-12_door.mp3", Path("/a/SFX-12_door.mp3")))
+        self.assertFalse(names_cue("/a/SFX-12_door.mp3", Path("/b/SFX-12_door.mp3")))
+        self.assertTrue(names_cue("SFX-12", Path("/b/SFX-12_door.mp3")))

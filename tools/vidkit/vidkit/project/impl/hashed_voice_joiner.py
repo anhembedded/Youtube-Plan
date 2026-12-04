@@ -30,6 +30,7 @@ class HashedVoiceJoiner(VoiceJoiner):
             return out
         cues = [SoundCue(path, start, gain, clip=(0.0, length)) for path, start, length, gain in lines]
         out.parent.mkdir(parents=True, exist_ok=True)
+        stamp.unlink(missing_ok=True)      # a mix that fails half way must not leave a stamp beside a partial track
         self._mixer.mix(cues, seconds, out)
         stamp.write_text(key, encoding="utf-8", newline="\n")
         return out

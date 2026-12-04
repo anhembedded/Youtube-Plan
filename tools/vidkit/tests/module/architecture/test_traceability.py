@@ -56,6 +56,10 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "a timeline wrote `sound_levels` as `[offset]` and the scene reader failed with an index error (EPIC-041E build of Pilot 01, 2026-12-04)": ("test_regression_sound_level_list_of_one_value", None),
+    "a failed voice mix left a `.hash` stamp beside a partial track, so a later build reused the corrupt track (independent review of EPIC-041 B..E, 2026-12-04)": ("test_regression_a_failed_voice_mix_leaves_no_stamp", None),
+    "a timeline whose lines had no subtitle left the caption file of an earlier build beside the new video (independent review of EPIC-041 B..E, 2026-12-04)": ("test_regression_no_caption_removes_the_old_file", None),
+    "a sound named by an `.mp3` path was not matched by `video-sound` and skipped the SFX lints (independent review of EPIC-041 B..E, 2026-12-04)": ("test_regression_a_sound_by_path_keeps_its_lint_id", None),
     "Lint rules never read the layers inside a GroupLayer because items() stopped at the group (D-200 review B1, 2026-12-02)": ("test_regression_lint_rules_see_layers_inside_a_group", None),
     "AnimatedLayer cut its tile at bounds and dropped ink drawn outside the box (D-200 review B2, 2026-12-02)": ("test_regression_an_animated_layer_keeps_ink_past_its_bounds", None),
     "AnimatedLayer scaled and turned a whole-frame sheet about the frame centre, so a corner label drifted and a scaled label cost 60 ms a frame (D-200 section 2, 2026-12-02)": ("test_regression_a_scaled_small_layer_grows_about_its_own_centre", None),
