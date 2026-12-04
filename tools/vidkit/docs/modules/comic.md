@@ -162,6 +162,8 @@ Mọi lỗi đầu vào ở `comic` hoặc `FileCharacterBundleSource` ném `Com
 - `VK-160`: Cổng `CharacterBundleSource` (`comic`), bộ nạp đĩa `FileCharacterBundleSource` (`assets`), mở rộng `intent`/`VK-98` & nối dây `project`.
 - `VK-161`: Luật kiểm tự động `SplitAttentionRule` (`LINT-COMIC-SPLIT-ATTENTION`) ở `qa` bảo vệ *Tách nhịp Nghe – Nhìn* (`A38`, `R-44`) và khoảng lặng *deadpan* (`CH-6`).
 
+- **Nối dây `scenes.json` (`EPIC-040E` AC4):** `project/impl/comic_factories.py` đăng ký sáu từ lớp trong `standard_layer_registry`; khóa nằm ở `fx_keys_comic.py` (`FX_KEYS`), `KEYS.md` và schema được sinh lại; `intent` nhận `shots[].comic` (`SHOT_KEYS`), chuyển nguyên các lớp, `span` mặc định theo shot; gói ngách có `lint.split_attention` (`Docs/Niches/AMN-15_English-Learning-System/pack.json`).
+
 ---
 
 ## 9. Điều còn mở & Nhật ký rà soát độc lập (`EPIC-040B`)

@@ -74,6 +74,7 @@ class ShotIntent:
     card: tuple[str, ...] | dict | None = None
     credit: str | dict | None = None
     transition: str | None = None
+    comic: tuple[dict, ...] | None = None
 
 
 @dataclass(frozen=True)

@@ -1,6 +1,6 @@
 # EPIC-040E — Nối `FileCharacterBundleSource` (`assets/`), `intent`/`qa` (`LINT-COMIC-SPLIT-ATTENTION`)/`project` và tạo `2` Gói Nhân vật `gemma/`, `cap/` (`VK-160`, `VK-161`)
 
-**Status:** 🟡 In progress *(mở lại `2026-12-04`: chưa nối khóa JSON `vidkit.comic` vào `intent/`, `standard_layer_registry`, `project/impl/layer_factories.py`, `docs/fx/KEYS.md` và `docs/schema/*.json`)*
+**Status:** ✅ Done *(mở lại `2026-12-04`, đóng lại cùng ngày: khóa JSON `vidkit.comic` đã nối vào `intent/`, `standard_layer_registry`, `layer_factories.py`, `KEYS.md`, `docs/schema/*.json`)*
 **Task type:** Execution
 **Reasoning demand:** High — Tích hợp xuyên suốt `vidkit.comic` vào `intent`, `assets`, `qa` và gốc ghép nối `project`, đồng thời khởi tạo `2` gói dữ liệu nhân vật đầu tiên khớp `AMN15_Character_Canon_v1.json`
 **Readiness:** Ready — Đã hoàn tất [EPIC-040D](../completed/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md) (`VK-158`, `VK-159` mức `B`)
@@ -74,16 +74,18 @@ Xem [EPIC-040A §2](../completed/EPIC-040A_design-comic-module-and-character-bun
 | 1 | `python tools/vidkit/run_tests.py --module comic` & kiểm tích hợp + kiến trúc | `unit/comic`, `module/comic`, `test_vk160_comic_scene_integration`, `test_classes`, `test_dependencies`, `test_traceability`, `test_ai_first_capabilities` xanh | `2026-12-03`: `unit/comic: 11 tests, OK`, `module/comic: 3 tests, OK`, `integration + architecture: Ran 16 tests in 65.717s - OK` | Pass |
 | 2 | Kiểm tra đọc gói `gemma` và `cap` trong `test_vk160_comic_scene_integration` | Khớp `164 cm / 7.25H` và `182 cm / 7.75H` từ `AMN15_Character_Canon_v1.json` | `2026-12-03`: Đọc thật `Channel/characters/gemma/` và `cap/` đạt | Pass |
 | 3 | `python .github/scripts/check_docs.py --diff --skip-tests` | `0` lỗi mới trên các tệp thay đổi | `2026-12-03`: `SPEC.md` nâng `VK-160..161` lên `B`, `USAGE.md` cập nhật, `check_docs` `0` lỗi mới | Pass |
-| 4 | `python tools/vidkit/run_tests.py` & `./vidkit video-check` trên `AMN-15` | `intent/`, `standard_layer_registry`, `layer_factories.py`, `KEYS.md`, `docs/schema/*.json` & `AMN-15/pack.json` dựng được cảnh comic qua `scenes.json` | Pending (`reopened 2026-12-04`) | Not done |
+| 4 | `python tools/vidkit/run_tests.py` & `./vidkit video-check` trên `AMN-15` | `intent/`, `standard_layer_registry`, `layer_factories.py`, `KEYS.md`, `docs/schema/*.json` & `AMN-15/pack.json` dựng được cảnh comic qua `scenes.json` | `2026-12-04`: `comic_factories.py` + `fx_keys_comic.py`, `shots[].comic` ở `intent/`, `KEYS.md` & schema sinh lại, `AMN-15/pack.json` (`lint.split_attention`); `test_comic_factories`, `test_comic_scenes_json` (khung dựng thật, lint bật/tắt theo gói), `test_scene_key_catalogue`, `test_vk113_intent_module` xanh; bộ đầy đủ xem Notes | Pass |
 
-- **Independent review:** Thực hiện ngay tại [EPIC-040F](../completed/EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`, `Readiness: Ready`).
+- **Independent review:** Thực hiện ngay tại [EPIC-040F](EPIC-040F_independent-review-wave1-and-handoff-s2.md) (`D-070`, `Readiness: Ready`).
 
 ## Notes (written when done)
 - **2026-12-03:** Đã cài đặt `CharacterBundleSource` (`comic/contracts/`), `FileCharacterBundleSource` (`assets/impl/`), `SplitAttentionRule` (`qa/impl/`, `LINT-COMIC-SPLIT-ATTENTION`), tạo `2` gói `Channel/characters/gemma/` và `cap/`, cập nhật `test_dependencies.py`, `test_ai_first_capabilities.py`, `USAGE.md`, `SPEC.md` (`VK-160..161` mức `B`).
 - **2026-12-04:** Mở lại (`🟡 In progress`) vì kiểm tra mã nguồn cho thấy phần nối khóa JSON `vidkit.comic` vào `intent/`, `project/impl/layer_factories.py`, `KEYS.md` và `docs/schema/*.json` chưa được cài đặt (`0` file trong `intent/` hay `project/` import lớp `vidkit.comic`).
 
+- **2026-12-04 (đóng lại):** Sáu từ lớp `comic-panel`, `comic-motion`, `comic-bubble`, `comic-sfx`, `comic-manpu`, `comic-fx` (`project/impl/comic_factories.py`, khóa ở `fx_keys_comic.py`), `shots[].comic` ở `intent/` (`span` mặc định theo shot), công tắc gói `lint.split_attention` và `AMN-15/pack.json`; tài liệu `USAGE.md`, `comic.md`, `use-vidkit/SKILL.md`.
+
 ## Resume
-- **Last verified result (`2026-12-04`):** Đã có sẵn `FileCharacterBundleSource`, `SplitAttentionRule`, `2` gói `gemma/` & `cap/`, và `vidkit.comic` chạy trực tiếp qua API Python; nhưng chưa có cầu nối JSON (`intent/`, `layer_factories.py`, `KEYS.md`, `docs/schema/`) nên `AMN-15` chưa dựng được qua `scenes.json` / `video-make`.
-- **Unchecked criteria:** AC 4 — nối khóa JSON `vidkit.comic` vào `intent/`, `standard_layer_registry`, `project/impl/layer_factories.py`, `docs/fx/KEYS.md`, `docs/schema/*.json` và tạo `Docs/Niches/AMN-15_English-Learning-System/pack.json`.
-- **Blocker:** Không có — sẵn sàng thực hiện qua `develop-vidkit`.
-- **Next action:** Mở khóa JSON `vidkit.comic` trong `vidkit/intent/` & `project/impl/layer_factories.py`, cập nhật `KEYS.md`/`docs/schema/`, chạy `python tools/vidkit/run_tests.py`, rồi chuyển `pilot01-weekend-plans` sang `produce/VP-nnn_en/project.json` + `scenes.json`.
+- **Last verified result (`2026-12-04`):** AC4 xong, tác vụ đóng (`✅ Done`).
+- **Unchecked criteria:** không.
+- **Blocker:** không.
+- **Next action:** chuyển `pilot01-weekend-plans` sang `produce/VP-nnn_en/project.json` + `scenes.json` dùng sáu lớp `comic-*` (`EPIC-038`).

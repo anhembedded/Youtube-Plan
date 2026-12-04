@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "name": "AMN-15",
+  "comment": "Niche pack of AMN-15 (English learning system, comic scenes) for vidkit (EPIC-040E, D-207). Only what the niche decides is written; every other value stays at the tool default (D-076). `lint.split_attention` switches on LINT-COMIC-SPLIT-ATTENTION, which keeps disruptive comic effects off the words a bubble marks and keeps a deadpan hold silent (CH-6, Voice-Acting-and-Sound-Direction.md). Theme, fonts and subtitle numbers are not set here: none was measured for this niche yet (Pilot 01 is the first build).",
+  "lint": {
+    "split_attention": true
+  }
+}

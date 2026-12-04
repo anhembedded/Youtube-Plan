@@ -233,7 +233,23 @@ def _expand_shot(shot: ShotIntent, idx: int, span: list, scene_name: str,
     if shot.credit is not None:
         layers.append(_credit_layer(shot.credit, dict(pack.credit), credits_reg, span, f"{ptr}/credit", scene_name, file))
         entries.append(ExpandedEntry(len(layers) - 1, "FX-19", "shot+pack+registry", f"credit {shot.credit}"))
+    _comic_layers(shot, span, ptr, scene_name, file, layers, entries)
     return layers, cams, entries
+
+
+def _comic_layers(shot: ShotIntent, span: list, ptr: str, scene_name: str, file: str,
+                  layers: list[dict], entries: list[ExpandedEntry]) -> None:
+    """Pass the shot's `comic` layer objects through, each defaulting to the shot span (VK-156..161)."""
+    if shot.comic is None:
+        return
+    items = shot.comic
+    if not isinstance(items, tuple) or not items:
+        raise VidkitError("comic must be a nonempty list of layer objects", file=file or None, scene=scene_name, pointer=f"{ptr}/comic", fix="write a list of objects such as {\"fx\": \"comic-panel\", \"picture\": \"VA-01\"}")
+    for n, item in enumerate(items):
+        if not isinstance(item, dict) or not isinstance(item.get("fx"), str):
+            raise VidkitError("comic entry must be an object with an fx word", file=file or None, scene=scene_name, pointer=f"{ptr}/comic/{n}", fix="add \"fx\" such as comic-panel, comic-bubble or comic-fx")
+        layers.append({"span": span, **item})
+        entries.append(ExpandedEntry(len(layers) - 1, item["fx"], "shot", "comic"))
 
 
 class DefaultIntentExpander(IntentExpander):
@@ -339,6 +355,7 @@ def parse_intent_scene(raw: dict) -> IntentScene:
             card=(dict(s["card"]) if isinstance(s["card"], dict) else tuple(s["card"])) if "card" in s else None,
             credit=s.get("credit"),
             transition=s.get("transition"),
+            comic=tuple(s["comic"]) if isinstance(s.get("comic"), list) else s.get("comic"),
         )
         for s in raw.get("shots", [])
     )

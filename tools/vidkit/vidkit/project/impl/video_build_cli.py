@@ -13,7 +13,7 @@ from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler
 from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfmpegSubtitleExtractor, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
     AiDisclosureRule, AspectRatioRule, BandingRule, ContrastRule, TrackLostRule, DeliveryChecker, DeliveryChecks, FootageFitRule, GlyphRule, LookDriftRule, MapContentRule, MaskSubjectRule, ProbeFactsChecker, RuleLinter,
-    SafeAreaRule, SourceLineRule, StillnessRule, SubjectRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+    SafeAreaRule, SourceLineRule, SplitAttentionRule, StillnessRule, SubjectRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 )
 from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
@@ -161,6 +161,8 @@ def lint_rules(pack, ctx, origins=None, motion_texts=()) -> tuple:
     rules.append(LookDriftRule(getattr(lint, "look_target", None), ctx=ctx))
     if getattr(lint, "safe_area", None):
         rules.append(SafeAreaRule(ctx, lint.safe_area, pointers))
+    if getattr(lint, "split_attention", False):
+        rules.append(SplitAttentionRule())
     if getattr(lint, "banding", None):
         rules.append(BandingRule(ctx, int(lint.banding)))
     if getattr(lint, "contrast", None):

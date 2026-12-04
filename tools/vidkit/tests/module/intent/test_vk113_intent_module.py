@@ -21,6 +21,20 @@ class TestVk113IntentModule(unittest.TestCase):
         self.assertEqual(_template(Expander(), {"template": "t"}, {}, "f", "scene_3"), "scene_3")
         _validate_shot_shapes({"shots": [{"until": "end", "mood": None}]}, "f", (), 0, "scene_3")
 
+    def test_vk156_a_shot_comic_list_passes_through_with_the_shot_span(self):
+        """VK-156, VK-113: `shots[].comic` layer objects keep their keys and default `span` to the shot span; a bad entry names its pointer."""
+        from vidkit.core import VidkitError
+        sc = parse_intent_scene({"name": "SC-1", "shots": [{"until": "end", "comic": [
+            {"fx": "comic-fx", "kind": "color_shift"}, {"fx": "comic-sfx", "text": "POP!", "anchor_ratio": [0.5, 0.5], "span": [1, 2]}]}]})
+        d = expansion_to_dict(DefaultIntentExpander().expand(sc, parse_intent_pack({}, "X"), parse_video_registry({})))
+        self.assertEqual([l["fx"] for l in d["layers"]], ["comic-fx", "comic-sfx"])
+        self.assertEqual(d["layers"][1]["span"], [1, 2])
+        self.assertIn("span", d["layers"][0])
+        bad = parse_intent_scene({"name": "SC-2", "shots": [{"until": "end", "comic": [{"kind": "x"}]}]})
+        with self.assertRaises(VidkitError) as ctx:
+            DefaultIntentExpander().expand(bad, parse_intent_pack({}, "X"), parse_video_registry({}))
+        self.assertIn("/shots/0/comic/0", str(ctx.exception))
+
     def test_vk113_intent_expander_matches_sc3_layers(self):
         """VK-113: expanding a multi-shot intent scene produces exact `FX-08`, `FX-17`, `FX-02`, `FX-26`, `FX-07`, `FX-19` layers and report."""
         pack = parse_intent_pack({

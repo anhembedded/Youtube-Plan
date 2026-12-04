@@ -6144,6 +6144,955 @@
                         "properties": {
                           "fx": {
                             "enum": [
+                              "comic-bubble"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "box_ratio": {
+                            "description": "Hộp bong bóng `[x0, y0, x1, y1]` theo phần khung."
+                          },
+                          "picture": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Mã ảnh RGBA của bong bóng đã tách (`extracted_overlay`)."
+                          },
+                          "pop_seconds": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Thời gian bong bóng bật ra (mặc định 0,14 giây)."
+                          },
+                          "style": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Kiểu bong bóng: `normal`, `spiky_shout`, `dashed_whisper`, `cloud_thought`, `hesitation`, `deadpan_minimal`, `extracted_overlay`."
+                          },
+                          "tail_tip_ratio": {
+                            "description": "Đầu đuôi bong bóng `[x, y]` theo phần khung."
+                          },
+                          "target_phrase": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Cụm lời được nói cùng lúc bong bóng hiện."
+                          },
+                          "target_span": {
+                            "anyOf": [
+                              {
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Khoảng nói cụm đó `[bắt đầu, kết thúc]`, mỗi đầu là giây hoặc mốc `{\"say\": ...}`."
+                          },
+                          "text": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Lời thoại trong bong bóng (bắt buộc trừ `extracted_overlay`)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "enum": [
+                              "comic-fx"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "center_ratio": {
+                            "description": "Tâm tia tốc độ `[x, y]` theo phần khung (`speed_lines`)."
+                          },
+                          "colour": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "items": {
+                                  "type": "number"
+                                },
+                                "maxItems": 4,
+                                "minItems": 3,
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Màu tia tốc độ (`speed_lines`)."
+                          },
+                          "count": {
+                            "anyOf": [
+                              {
+                                "type": "integer"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Số tia tốc độ (`speed_lines`, mặc định 24)."
+                          },
+                          "disruptive": {
+                            "anyOf": [
+                              {
+                                "type": "boolean"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "`color_shift` có tính là gây xao nhãng cho luật kiểm hay không (mặc định có)."
+                          },
+                          "flash_colour": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "items": {
+                                  "type": "number"
+                                },
+                                "maxItems": 4,
+                                "minItems": 3,
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Màu chớp (`impact_frame`)."
+                          },
+                          "kind": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Hiệu ứng chữ ký: `speed_lines`, `impact_frame`, `color_shift`, `deadpan_hold` (khoảng lặng mà luật `LINT-COMIC-SPLIT-ATTENTION` bảo vệ)."
+                          },
+                          "min_silence_seconds": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Khoảng lặng tối thiểu của `deadpan_hold` (giây, mặc định 1)."
+                          },
+                          "opacity": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Độ đục từ 0 đến 1 (`impact_frame`, `color_shift`)."
+                          },
+                          "tint_colour": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "items": {
+                                  "type": "number"
+                                },
+                                "maxItems": 4,
+                                "minItems": 3,
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Màu phủ cảm xúc (`color_shift`)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "enum": [
+                              "comic-manpu"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "head_center_ratio": {
+                            "description": "Tâm đầu nhân vật `[x, y]` theo phần khung."
+                          },
+                          "head_height_u_ratio": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Chiều cao đầu `U` theo phần chiều cao khung (trên 0)."
+                          },
+                          "kind": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Loại biểu tượng cảm xúc, ví dụ `sweat` (mặc định)."
+                          },
+                          "offset_u": {
+                            "description": "Độ lệch so với tâm đầu `[dx, dy]` tính bằng `U`."
+                          },
+                          "picture": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Mã ảnh biểu tượng; bỏ trống thì vẽ biểu tượng có sẵn."
+                          },
+                          "pulse_hz": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Nhịp phình thu mỗi giây (0 là đứng yên)."
+                          },
+                          "size_u": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Cỡ biểu tượng tính bằng `U` (trên 0)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "enum": [
+                              "comic-motion"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "amplitude_ratio": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Biên độ theo phần khung (mặc định 0,015)."
+                          },
+                          "motion_kind": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Chuyển động nhẹ: `static` (mặc định), `breath`, `bob`, `slide_in`, `parallax`."
+                          },
+                          "period_seconds": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Chu kỳ (giây, phải trên 0 khi có chuyển động)."
+                          },
+                          "picture": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Mã ảnh nền của khung (MasterFrame)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "enum": [
+                              "comic-panel"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "border_colour": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "items": {
+                                  "type": "number"
+                                },
+                                "maxItems": 4,
+                                "minItems": 3,
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Màu viền khung."
+                          },
+                          "border_width_ratio": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Bề dày viền theo phần bề rộng khung (mặc định 0,006)."
+                          },
+                          "cutout": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Mã ảnh RGBA của vật thể vượt khung (`panel_breaking`)."
+                          },
+                          "enter_offset": {
+                            "description": "Độ lệch lúc bắt đầu trượt vào `[dx, dy]` theo phần khung (`inset`)."
+                          },
+                          "enter_seconds": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Thời gian trượt vào (giây, `inset`)."
+                          },
+                          "gutter_colour": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "items": {
+                                  "type": "number"
+                                },
+                                "maxItems": 4,
+                                "minItems": 3,
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Màu khe giữa hai khung."
+                          },
+                          "gutter_width_ratio": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Bề dày khe chia theo phần bề rộng khung (`diagonal_split`)."
+                          },
+                          "kind": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Kiểu khung: `polygon` (mặc định), `inset` (trượt vào), `diagonal_split` (hai ảnh chia chéo), `panel_breaking` (vật thể vượt khỏi viền)."
+                          },
+                          "picture": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Mã ảnh đặt trong khung (`polygon`, `inset`, `panel_breaking`)."
+                          },
+                          "pictures": {
+                            "anyOf": [
+                              {
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Hai mã ảnh `[trái, phải]` của `diagonal_split`."
+                          },
+                          "polygon": {
+                            "anyOf": [
+                              {
+                                "type": "array"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Các đỉnh của khung truyện `[[x, y], ...]` theo phần khung (từ -0,25 đến 1,25), ít nhất ba đỉnh."
+                          },
+                          "split_bottom_x": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Vị trí ngang đường chia ở mép dưới, từ 0 đến 1 (`diagonal_split`, mặc định 0,5)."
+                          },
+                          "split_top_x": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Vị trí ngang đường chia ở mép trên, từ 0 đến 1 (`diagonal_split`, mặc định 0,5)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "enum": [
+                              "comic-sfx"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "fx"
+                        ]
+                      },
+                      "then": {
+                        "properties": {
+                          "anchor_ratio": {
+                            "description": "Vị trí `[x, y]` theo phần khung."
+                          },
+                          "burst_style": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Hình nổ sau chữ: `none`, `impact` (mặc định), `radial`."
+                          },
+                          "scale": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Hệ số cỡ chữ (trên 0, mặc định 1)."
+                          },
+                          "text": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Chữ tượng thanh, ví dụ `SPLASH!`."
+                          },
+                          "tilt_deg": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Độ nghiêng của chữ (mặc định -8)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "if": {
+                        "properties": {
+                          "fx": {
+                            "enum": [
                               "effect"
                             ]
                           }
@@ -6599,6 +7548,12 @@
                         "adjust",
                         "artillery-flash",
                         "cell-grid",
+                        "comic-bubble",
+                        "comic-fx",
+                        "comic-manpu",
+                        "comic-motion",
+                        "comic-panel",
+                        "comic-sfx",
                         "dateline",
                         "detail-grid",
                         "document-highlight",

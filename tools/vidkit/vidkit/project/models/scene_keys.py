@@ -1,6 +1,7 @@
 """Single source of truth for `scenes.json` keys, types and defaults (D-178, VK-98)."""
 from __future__ import annotations
 
+from .fx_keys_comic import FX_KEYS_COMIC
 from .fx_keys_core import FX_KEYS_CORE, KINDS, KeySpec
 from .fx_keys_rich import FX_KEYS_RICH
 
@@ -168,7 +169,7 @@ FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
     )),
 )
 
-FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH + FX_KEYS_MOTION
+FX_KEYS: tuple[tuple[str, tuple[KeySpec, ...]], ...] = FX_KEYS_CORE + FX_KEYS_RICH + FX_KEYS_MOTION + FX_KEYS_COMIC
 
 
 def fx_keys(fx: str) -> tuple[KeySpec, ...]:

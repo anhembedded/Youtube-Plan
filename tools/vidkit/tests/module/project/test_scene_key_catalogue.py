@@ -45,6 +45,15 @@ FACTORY_FX = {
     "EffectFactory": ("effect",),
     "ParticlesFactory": ("particles",),
     "WarpFactory": ("warp",),
+    "ComicPanelFactory": ("comic-panel",),
+    "_polygon": ("comic-panel",),
+    "_panel_spec": ("comic-panel",),
+    "ComicMotionFactory": ("comic-motion",),
+    "ComicBubbleFactory": ("comic-bubble",),
+    "_target_span": ("comic-bubble",),
+    "ComicSfxFactory": ("comic-sfx",),
+    "ComicManpuFactory": ("comic-manpu",),
+    "ComicFxFactory": ("comic-fx",),
 }
 
 EXEMPT = {"comment", "$schema", "schema", "map", "source", "span", "fx", "source_y", "source_column", "scale_bar", "graticule", "sources"}
@@ -93,7 +102,7 @@ def _keys_in_node(node: ast.AST) -> set[str]:
 
 def _collect_factory_reads() -> dict[str, set[str]]:
     by_fx: dict[str, set[str]] = {fx: set() for fx, _ in FX_KEYS}
-    for fname in ("layer_factories.py", "card_factory.py", "gap_factories.py", "plate_options.py", "caption_factories.py", "adjust_factory.py", "effect_factory.py", "particles_factory.py", "footage_factory.py", "footage_remap.py", "warp_factory.py", "group_factory.py"):
+    for fname in ("layer_factories.py", "card_factory.py", "gap_factories.py", "plate_options.py", "caption_factories.py", "adjust_factory.py", "effect_factory.py", "particles_factory.py", "footage_factory.py", "footage_remap.py", "warp_factory.py", "group_factory.py", "comic_factories.py"):
         tree = ast.parse((IMPL / fname).read_text(encoding="utf-8"))
         for node in tree.body:
             if isinstance(node, (ast.ClassDef, ast.FunctionDef)) and node.name in FACTORY_FX:
