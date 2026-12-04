@@ -106,6 +106,9 @@ Một video có thể có hai dự án (`VP-001_en`, `VP-002_vi`) dùng chung `s
 ## 5b. Khi cần hơn thế
 Sau khi dựng được video mẫu, các khả năng nâng cao đều nằm trong [USAGE](USAGE.md), nêu theo ý định: một chữ bám theo vật đang chuyển động (`track`, lệnh `video-track`), một hình đập theo giọng (`react`), lớp trước/sau (`depth`, `parent`), chỉnh màu hoặc lớp sáng (`fx`, `look`), bớt vệt bậc thang ở nền chuyển màu (`dither`, luật `LINT-BANDING`), xuất một cảnh có nền trong suốt (`video-scene --alpha`) và bản nhỏ của clip dài (`video-proxy`). Chưa cần dùng khi mới bắt đầu.
 
+## 5c. Dựng từ `timeline.json` (video mới, D-211, D-212)
+Video mới không viết `scenes.json`: `project.json` có `inputs.timeline` (tệp `timeline.json`) và `inputs.register` (sổ tài sản), mỗi câu thoại là một tệp trên track `voice`, khoảng nghỉ là `start` tính bằng giây. Chạy `video-timeline <dự án>` để xem bảng giây và lỗi `TL-nn`, rồi `video-make <dự án>`. Ví dụ thật: `VP-026_en` của Pilot 01 AMN-15. Chi tiết lệnh: [USAGE](USAGE.md); thiết kế: [timeline.md](modules/timeline.md).
+
 ## 6. Thêm tiếng động và nhạc
 Đặt tệp `SFX-nn_ten.mp3` vào thư mục `sounds`, rồi trong cảnh thêm `"sfx": [{"id": "SFX-04", "at": {"say": "Its pattern"}}]` và ghi mức vào `"sound_levels": {"SFX-04": -22}` (độ lệch dB so với giọng; kit tự đo mức tệp và mức giọng). Mẫu để trống phần này; AMN-8 dùng bộ tiếng động ở `Docs/Resources/Audio/SFX/`.
 

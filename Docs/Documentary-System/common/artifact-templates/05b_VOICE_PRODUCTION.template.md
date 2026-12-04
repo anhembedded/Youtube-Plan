@@ -51,6 +51,12 @@ Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc
 
 **Bản chép tạo giọng:** Ghi một khối `text` theo từng beat có lời. Khối chỉ chứa lời khớp bản đang duyệt trong `05` và chỉ dẫn diễn xuất được phép. Chuẩn hóa khi so sánh theo `AA-22`. Đặt ghi chú `video-retime` bên ngoài và bỏ khối chữ cho beat chỉ có hình.
 
+## 3b. Một tệp mỗi câu (D-212)
+
+- Mỗi câu thoại hoặc lời dẫn có một mã câu ổn định (`T01`, `R01`) và xuất thành **một tệp âm thanh** đặt tên theo mã đó (`T01_<người>_<ý>.mp3`).
+- Khoảng nghỉ giữa các câu **không** nhúng vào tệp: ghi bằng giây ở storyboard và đặt bằng `start` trên track `voice` của `timeline.json`.
+- Bảng mã câu: `| Mã | Người nói | Lời | Tệp |`. Video làm trước D-212 giữ một tệp giọng liền (D-211).
+
 ## 4. Thời lượng & Trạng thái Nghe
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
