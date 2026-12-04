@@ -75,7 +75,31 @@
       "minItems": 1,
       "items": {
         "$ref": "#/$defs/track"
-      }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "kind": {
+                "const": "video"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "kind": {
+                "const": "voice"
+              }
+            }
+          },
+          "minContains": 0,
+          "maxContains": 1
+        }
+      ]
     }
   },
   "$defs": {
@@ -191,9 +215,12 @@
             }
           ]
         },
-        "source": {
-          "type": "string",
-          "description": "source line shown with the picture (CH-9)"
+        "layer": {
+          "type": "object",
+          "required": [
+            "fx"
+          ],
+          "description": "one layer written as in scenes.json; times inside it are seconds from the start of the clip"
         }
       },
       "not": {
@@ -210,12 +237,6 @@
         }
       ],
       "properties": {
-        "id": true,
-        "comment": true,
-        "start": true,
-        "end": true,
-        "duration": true,
-        "source": true,
         "picture": {
           "type": "string"
         },
@@ -224,6 +245,10 @@
         },
         "move": {
           "$ref": "#/$defs/frame"
+        },
+        "source": {
+          "type": "string",
+          "description": "source line shown with the picture (CH-9)"
         },
         "transition": {
           "oneOf": [
@@ -235,12 +260,19 @@
               "required": [
                 "fx",
                 "seconds"
-              ]
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "fx": {
+                  "type": "string"
+                },
+                "seconds": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
             }
           ]
-        },
-        "fx": {
-          "type": "string"
         }
       },
       "oneOf": [
@@ -250,13 +282,13 @@
           ],
           "not": {
             "required": [
-              "fx"
+              "layer"
             ]
           }
         },
         {
           "required": [
-            "fx"
+            "layer"
           ],
           "not": {
             "required": [
@@ -277,7 +309,8 @@
           ]
         }
       ],
-      "description": "exactly one of picture and fx; layer keys of an fx clip are checked against the key catalogue (VK-98) by the parser"
+      "description": "exactly one of picture and layer",
+      "unevaluatedProperties": false
     },
     "overlayClip": {
       "allOf": [
@@ -286,14 +319,28 @@
         }
       ],
       "required": [
-        "fx",
+        "layer",
         "start"
       ],
       "properties": {
-        "fx": {
-          "type": "string"
+        "source": {
+          "type": "string",
+          "description": "source line shown with the picture (CH-9)"
         }
-      }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "end"
+          ]
+        },
+        {
+          "required": [
+            "duration"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
     },
     "voiceClip": {
       "allOf": [
@@ -305,14 +352,7 @@
         "audio",
         "start"
       ],
-      "additionalProperties": false,
       "properties": {
-        "id": true,
-        "comment": true,
-        "start": true,
-        "end": true,
-        "duration": true,
-        "source": true,
         "audio": {
           "type": "string"
         },
@@ -326,7 +366,8 @@
           "type": "number",
           "description": "offset from the measured level of this line"
         }
-      }
+      },
+      "unevaluatedProperties": false
     },
     "sfxClip": {
       "allOf": [
@@ -338,14 +379,7 @@
         "sound",
         "start"
       ],
-      "additionalProperties": false,
       "properties": {
-        "id": true,
-        "comment": true,
-        "start": true,
-        "end": true,
-        "duration": true,
-        "source": true,
         "sound": {
           "type": "string",
           "description": "SFX-nn or a file"
@@ -362,7 +396,8 @@
           "type": "number",
           "minimum": 0
         }
-      }
+      },
+      "unevaluatedProperties": false
     },
     "bgmClip": {
       "allOf": [
@@ -375,14 +410,7 @@
         "start",
         "duration"
       ],
-      "additionalProperties": false,
       "properties": {
-        "id": true,
-        "comment": true,
-        "start": true,
-        "end": true,
-        "duration": true,
-        "source": true,
         "sound": {
           "type": "string"
         },
@@ -401,6 +429,12 @@
         "loop": {
           "type": "boolean"
         }
+      },
+      "unevaluatedProperties": false,
+      "not": {
+        "required": [
+          "end"
+        ]
       }
     },
     "track": {

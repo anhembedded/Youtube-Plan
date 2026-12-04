@@ -96,7 +96,7 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 | `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây (khai báo cổng đo cho `media` cài) | `core`, `scene`, `comic` | `probe.py`, `report`, `test_orient_rules` |
 | `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font), hàm "dữ liệu thành cảnh" (vùng an toàn, thẻ cuối và kiểm bản đồ do gói ngách ở `project` giữ, VK-17, 36, 38): hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `core`, `scene`, `fx` | `sc1` đến `sc8` của `segments.py` |
 | `intent` | Dịch ý định thành lớp cấp thấp và báo cáo đã dịch gì (`ExpansionReport`) | `IntentExpander`, `FramingPolicy`, `IntentPack`, `VideoRegistry`, `IntentScene`, `intent_keys` | `core`, `scene`, `fx`, `comic` | Tách mới cho `EPIC-035` (không trộn vào `niche`) |
-| `timeline` | Đọc `timeline.json`, tính giây mọi clip, kiểm `TL-nn`, biên dịch xuống mô hình cảnh, âm thanh và phụ đề (VK-162..VK-169, D-211) | `TimelineParser`, `TimelineResolver`, `TimelineChecker`, `TimelineCompiler`, `TimelineTable` | `core` | Mới, `EPIC-041` (thiết kế v0.1, chưa cài đặt) |
+| `timeline` | Đọc `timeline.json`, tính giây mọi clip, kiểm `TL-nn`, biên dịch xuống mô hình cảnh, âm thanh và phụ đề (VK-162..VK-169, D-211) | `EditParser`, `EditResolver`, `EditChecker`, `EditCompiler`, `RatioFrameFitter`, `EditTable` | `core` | Mới, `EPIC-041` (thiết kế v0.3, chưa cài đặt) |
 | `project` | Ghép thành quy trình | CLI, quy trình D-056 (`video-make`), manifest, gói ngách; **nhập mọi mô-đun** (gốc ghép nối) | tất cả | `build.py` |
 
 ## 5. Giao diện của các khái niệm chính

@@ -98,7 +98,7 @@ Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 —
 
 ## Resume
-- **Last verified result (2026-12-04):** rà soát độc lập vòng 1 trên v0.1: 4 chặn, 9 cần sửa, 6 nhỏ; tất cả đã sửa ở thiết kế v0.2 ([timeline.md §10](../../../../tools/vidkit/docs/modules/timeline.md)), giản đồ viết lại theo từng loại track (ví dụ Pilot 01 hợp lệ, `jsonschema`; từ chối clip có cả `picture` lẫn `fx`, nhạc thiếu `duration`), `VK-162..VK-169` cập nhật, Vocabulary thêm tên kiểu `Edit*`; Mermaid hợp lệ; test kiến trúc `26` OK; `check_docs.py` OK.
-- **Unchecked criteria:** 5 (hợp đồng B, C, D `Ready`), 6 (rà soát vòng 2 trên v0.2).
+- **Last verified result (2026-12-04):** hai vòng rà soát độc lập xong: vòng 1 trên v0.1 (4 chặn, 9 cần sửa, 6 nhỏ), vòng 2 trên v0.2 (3 chặn, 7 cần sửa, 3 nhỏ); tất cả đã sửa ở thiết kế v0.3 ([timeline.md §10](../../../../tools/vidkit/docs/modules/timeline.md)). Đã đối chiếu mã: `PlacedLayer.offset`, `span_of`, đường cong với tỷ lệ, `through`. Giản đồ: ví dụ hợp lệ; từ chối 6 bản lỗi (khóa gõ sai, `picture` + `layer`, hai track `video`, overlay thiếu `end`, `source` trên thoại, `after` + `with`). `check_docs.py` OK.
+- **Unchecked criteria:** 5 (hợp đồng B, C, D `Ready`). AC6: hết hai vòng rà; điểm sửa v0.3 chưa được người khác rà, rà cùng mã ở EPIC-041F.
 - **Blocker:** không.
-- **Next action:** chạy rà soát vòng 2 trên v0.2; sửa nếu còn lỗi chặn; viết hợp đồng B, C, D; viết nháp `timeline.json` của Pilot 01 (owner hỏi 2026-12-04) để owner đọc và sửa tay.
+- **Next action:** viết hợp đồng B, C, D; viết nháp `timeline.json` của Pilot 01 (owner hỏi 2026-12-04) để owner đọc và sửa tay.
