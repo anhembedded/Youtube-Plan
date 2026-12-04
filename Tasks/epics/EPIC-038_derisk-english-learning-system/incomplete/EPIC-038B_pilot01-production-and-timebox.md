@@ -1,6 +1,6 @@
 # EPIC-038B — Dựng Pilot 01 AMN-15 & đo giờ thực tế KPI-7 (wip/amn15)
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress (`QG-1..QG-6` xong, `HG-1` đã duyệt)
 **Task type:** Execution
 **Reasoning demand:** High — Sản xuất trọn gói Pilot 01 (`01_EDITORIAL_DIRECTION` → `08_FINAL_QC`), bấm giờ thật (`A43`) và kiểm đối chiếu *Inauthentic Content* (`A40`)
 **Readiness:** Ready — Đã hoàn tất Spike `S-2` tại [EPIC-038E](../completed/EPIC-038E_program-cvls-spike-and-evaluate.md) & `6/6` `Character Bundles` tại [EPIC-040G](../../EPIC-040_vidkit-comic-module-and-character-bundles/completed/EPIC-040G_wave2-remaining-character-bundles-and-extended-cvls.md); owner đã nghiệm thu `S-2` (`2026-12-03`, lưu ý bổ sung kho SFX Foley phong phú hơn cho Pilot 01)
@@ -73,4 +73,14 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 | 2 | Chạy kiểm tra `vidkit` và `prepublish.py` trên bản dựng Pilot 01 | `0` FLAG chặn xuất bản | Not done | Not done |
 | 3 | Đọc `Results.md` đối chiếu `C3 = 35 giờ/tuần` | Có số giờ thật `KPI-7` | Not done | Not done |
 
-- **Independent review:** Chờ sau khi thực hiện (`D-041`).
+- **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
+
+## Resume
+- **Last verified result (`2026-12-04`):**
+  - Đã lưu đủ **`MF-11` (`MF-11_cafe-until-next-time.jpg`, `1024×576`, `516,143 B`)** và **`VO-L04` (`18.52s`, `-23.2 LUFS`)** kèm các clip cắt `T18..T25`, `R01..R05`, khóa **`VA-01..04` = 100% `🟢 CLEARED`** cho bản **Long `16:9` `4` Phases** (lưu ý minh bạch: ElevenLabs bỏ sót `1` câu dẫn Recall 3 *"So, what happened to my cozy night?"*, đã dùng sạch câu `T20` gốc của Cap *"What did you end up doing?"*).
+  - Đã dựng & kiểm định hoàn tất **`pilot01_long_4phase_v1.mkv`** tại `build/` (`SHA256[:16]: 50e1434b20120ea7`, `152.0s = 2m32s`, `3,648` khung `1920×1080 @ 24 fps`, **`I = -14.8 LUFS`**, **`Peak = -1.7 dBFS`**, `SplitAttentionRule = 0 findings`) + `long_4phase_contact_sheet_v1.jpg` (`20/20` khung sạch) + `.srt`.
+- **Unchecked criteria:**
+  - Chờ Owner kiểm xem bản `.mkv` `4` Phase (`long`) trên điện thoại/máy tính, quyết định có cần gen bù `1` câu Gemma ở Recall 3 không, rồi chạy độc lập `QG-7 PASS` + chốt `HG-2` / `HG-3` & `08_FINAL_QC` + `Publish-Pack`.
+  - Phần 2 (`short/en` `9:16`): chờ Owner gen `3` lượt thoại ở `short/en/05b`.
+- **Blocker:** Chờ Owner xem `build/pilot01_long_4phase_v1.mkv` và xác nhận sang `QG-7 PASS` / `HG-2` / `HG-3` (hoặc gửi bổ sung thoại `short/en`).
+- **Next action:** Sau khi Owner xem `pilot01_long_4phase_v1.mkv` (và quyết định câu Recall 3 nếu muốn), chạy phản biện độc lập `QG-7 PASS`, hoàn thiện `08_FINAL_QC` + `Publish-Pack`, xin Owner ký `HG-2`/`HG-3`, rồi dựng Phần 2 (`short/en`).
