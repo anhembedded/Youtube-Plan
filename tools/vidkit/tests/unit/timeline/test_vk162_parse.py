@@ -73,12 +73,16 @@ class TestVk162Parse(unittest.TestCase):
             timeline([{"id": "V1", "duration": 1}]),
             timeline([video("V1", picture="P", layer={"fx": "FX-22"}, duration=1)]),
             timeline([video("V1", duration=1)], voice=("voice", [{"id": "T1", "start": 0}])),
-            timeline([video("V1", duration=1)], music=("bgm", [{"id": "M1", "sound": "B", "start": 0}])),
             timeline([video("V1", duration=1)], over=("overlay", [{"id": "O1", "start": 0, "end": 1}])),
             timeline([video("V1", duration=1)], voice=("voice", [{"id": "T1", "audio": "a", "start": 0, "layer": {"fx": "FX-22"}}])),
         ]
         for data in cases:
             self.assertEqual(self.fail_pointer(data).code, "TL-11", data)
+
+    def test_vk162_a_bed_without_end_or_duration_is_tl12(self):
+        """VK-162, VK-165 TL-12: a bed can loop, so it must say how long it runs."""
+        data = timeline([video("V1", duration=1)], music=("bgm", [{"id": "M1", "sound": "B", "start": 0}]))
+        self.assertEqual(self.fail_pointer(data).code, "TL-12")
 
     def test_vk162_one_video_track_and_one_voice_track(self):
         """VK-162, VK-165 TL-11: more than one `video` or `voice` track is an error."""

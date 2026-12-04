@@ -1,6 +1,6 @@
 # vidkit — Thiết kế mô-đun `timeline`
 
-**Trạng thái:** v0.4 (cài đặt EPIC-041B, 2026-12-04: mô-đun thuần `timeline`, `VK-162`, `VK-163`, `VK-164`, `VK-166` ở mức `B`; luật `TL-nn` và bảng ở EPIC-041D, nối `project` ở EPIC-041C); v0.3, đã sửa theo rà soát độc lập vòng 1 và vòng 2 (§10); hết hai vòng rà, điểm sửa của v0.3 do người viết đối chiếu mã, rà lại cùng mã ở `EPIC-041F`. **Đặc tả:** [SPEC](../SPEC.md) `VK-162..VK-169`. **Kiến trúc:** [SAD](../SAD.md) §4. **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Quyết định:** [D-211](../../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md), [D-212](../../../../Docs/Decisions/D-212_voice-split-per-line-for-all-niches.md), [D-213](../../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md), [PRO-013](../../../../Tasks/proposal/PRO-013.md).
+**Trạng thái:** v0.5 (cài đặt EPIC-041B và EPIC-041D, 2026-12-04: mô-đun thuần `timeline`, `VK-162`, `VK-163`, `VK-164`, `VK-165`, `VK-166` ở mức `B`, bảng của `VK-169` có test; nối `project` và lệnh ở EPIC-041C); v0.3, đã sửa theo rà soát độc lập vòng 1 và vòng 2 (§10); hết hai vòng rà, điểm sửa của v0.3 do người viết đối chiếu mã, rà lại cùng mã ở `EPIC-041F`. **Đặc tả:** [SPEC](../SPEC.md) `VK-162..VK-169`. **Kiến trúc:** [SAD](../SAD.md) §4. **Thuật ngữ:** [Vocabulary §4](../../../../Docs/VOCABULARY/README.md#4-thuật-ngữ-bộ-công-cụ-dựng-video-vidkit). **Quyết định:** [D-211](../../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md), [D-212](../../../../Docs/Decisions/D-212_voice-split-per-line-for-all-niches.md), [D-213](../../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md), [PRO-013](../../../../Tasks/proposal/PRO-013.md).
 
 ## At a glance
 - **Vấn đề:** thời gian của video nằm ngoài tệp cảnh (giọng dài, `.srt`, mốc `say`); khung hình viết bằng pixel; không thấy cái gì chạy song song (PRO-013 PRB-1..PRB-3).
@@ -37,12 +37,12 @@ Tên kiểu mang tiền tố `Edit` để không trùng hiệu ứng `timeline` 
 - `KeyCatalogue.unknown(fx: str, layer: Mapping) -> tuple[str, ...]` — khóa lạ của một lớp theo danh mục `VK-98`; `project` cài bằng danh mục `scene_keys` có sẵn.
 - `EditParser.parse(data: Mapping, file: str, keys: KeyCatalogue) -> EditTimeline` — kiểm khóa cấp tệp, track, clip theo giản đồ; kiểm khóa trong `layer` của clip theo danh mục khóa `VK-98` của hiệu ứng đó (`keys` là cổng tra cứu do `project` tiêm, vì danh mục nằm ở `project/models`); báo `TimelineError` có `pointer`, `fix`, gợi ý khóa gần đúng.
 - `EditResolver.resolve(spec, lengths: Mapping[str, float]) -> tuple[PlacedClip, ...]` — `lengths` là độ dài tệp âm thanh theo id clip, do `project` đo.
-- `EditChecker.check(spec, placed, lengths, picture_sizes, defaults: EditDefaults) -> tuple[EditIssue, ...]` — luật §4.3; không luật nào bật tắt theo ngách (đúng sai của tệp, không phải gu kênh); `defaults` cho khoảng mức nhạc và độ dài chuyển cảnh.
+- `EditChecker.check(spec, placed, lengths, picture_sizes, defaults: EditDefaults) -> tuple[EditIssue, ...]` — luật §4.3 (cài đặt EPIC-041D: `GeometryEditChecker(fitter, frame_size)` nhận cỡ khung video ở hàm dựng để `TL-07` đo được hộp sau khi phủ, nên chữ ký `check` giữ nguyên; `TL-05` và `TL-09` do bộ giải ném, `EditIssue.of(lỗi)` đưa vào cùng danh sách; danh sách sắp theo `pointer`, `code`); không luật nào bật tắt theo ngách (đúng sai của tệp, không phải gu kênh); `defaults` cho khoảng mức nhạc và độ dài chuyển cảnh.
 - `FrameFitter.fit(frame: EditFrame, picture_size, frame_size, subjects) -> (x, y, w)` — cổng thứ sáu (cài đặt EPIC-041B): khung tỷ lệ thành tâm và bề rộng khung cắt, đều là tỷ lệ của ảnh; `RatioFrameFitter` cài; `SceneEditCompiler` nhận nó qua hàm dựng.
 - `EditCompiler.compile(spec, placed, picture_sizes: Mapping[str, (w, h)], frame_size: (w, h), defaults: EditDefaults) -> CompiledEdit` — `picture_sizes` là cỡ điểm ảnh từng ảnh sau `tone` (cắt), do `project` đo; `defaults` là mặc định của gói (chuyển cảnh, đường cong, mức âm thanh); không hằng số kênh trong mã (quy tắc mã §9).
 
 ### 2.3 Lớp mô-đun cung cấp (`timeline/impl/`)
-`JsonEditParser`, `GraphEditResolver`, `GeometryEditChecker` (EPIC-041D), `SceneEditCompiler`, `RatioFrameFitter` (khung tỷ lệ → hộp điểm ảnh, §4.5), `EditTable` (EPIC-041D; bảng đã tính ra, dạng chữ và JSON). Cài ở EPIC-041B: `json_edit_parser.py` (+ `edit_readers.py`), `graph_edit_resolver.py`, `ratio_frame_fitter.py`, `scene_edit_compiler.py` (+ `edit_sound_lines.py`); bảng khóa nằm ở `models/edit_keys.py` và giản đồ lặp lại đúng tập khóa đó (test hai chiều).
+`JsonEditParser`, `GraphEditResolver`, `GeometryEditChecker` (EPIC-041D), `SceneEditCompiler`, `RatioFrameFitter` (khung tỷ lệ → hộp điểm ảnh, §4.5), `EditTable` (cài ở EPIC-041D, cài cổng thứ bảy `EditTableWriter`: `rows`, `text`, `data`; bảng đã tính ra, dạng chữ và JSON). Cài ở EPIC-041B: `json_edit_parser.py` (+ `edit_readers.py`), `graph_edit_resolver.py`, `ratio_frame_fitter.py`, `scene_edit_compiler.py` (+ `edit_sound_lines.py`); bảng khóa nằm ở `models/edit_keys.py` và giản đồ lặp lại đúng tập khóa đó (test hai chiều).
 
 ## 3. Phụ thuộc
 - `timeline` nhập `core` (`VidkitError`). Thuần: thêm vào `PURE` của `test_dependencies.py`. Không nhập `scene`, `fx`, `intent`, `audio`, `project`.
@@ -166,11 +166,11 @@ Kiểm kiến trúc: `timeline` thuần; tệp ≤ 400 dòng, hàm ≤ 40 dòng;
 | VK-162 tệp, khóa, giản đồ, đường dẫn | `JsonEditParser`, `timeline.schema.json` | `tests/unit/timeline/test_vk162_parse.py`, `tests/module/timeline/test_vk166_compile.py` (`test_vk162_*`) (B, xong) |
 | VK-163 giải thời gian | `GraphEditResolver` | `tests/unit/timeline/test_vk163_resolve.py` (B, xong) |
 | VK-164 khung tỷ lệ, `focus`, `zoom`, `move` | `RatioFrameFitter` | `tests/unit/timeline/test_vk164_frame.py` (B, xong) |
-| VK-165 luật `TL-01..TL-14` | `GeometryEditChecker` | `test_vk165_tl01..tl12_*` (D) |
+| VK-165 luật `TL-01..TL-14` | `GeometryEditChecker` (`edit_rules_time.py`, `edit_rules_shape.py`) | `tests/unit/timeline/test_vk165_rules.py`: 30 test `test_vk165_tl<nn>_*`, mỗi luật một trường hợp đạt và một trường hợp lỗi (D, xong); nháp Pilot 01 (75 clip) và ví dụ cho `0` lỗi: `tests/module/timeline/test_pilot01_draft.py` |
 | VK-166 biên dịch xuống cảnh, chuyển cảnh từng cặp, giờ theo clip | `SceneEditCompiler` (`ClipMomentResolver` ở EPIC-041C) | `tests/module/timeline/test_vk166_compile.py` (B, xong; bảng `times` có, nối `ClipMomentResolver` vào bộ dựng ở C) |
 | VK-167 giọng ghép, phụ đề sinh ra, mức âm thanh | `TimelineVideoBuilder` | `test_vk167_voice_track_joins_lines_at_their_start`, `test_vk167_subtitles_come_from_line_text`, `test_vk167_timeline_project_builds_and_probes` (C) |
 | VK-168 chọn đường dựng, bắt buộc sổ tài sản | `JsonProjectLoader`, `compose_video` | `test_vk168_*` (B) |
-| VK-169 bảng timeline đã tính ra | `EditTable`, `video-timeline` | `test_vk169_table_lists_every_clip_with_seconds`, `test_vk169_json_output_matches_text` (D) |
+| VK-169 bảng timeline đã tính ra | `EditTable`, `video-timeline` | `tests/unit/timeline/test_vk169_table.py` (`test_vk169_table_lists_every_clip_with_seconds`, `test_vk169_json_output_matches_text`; D, xong); lệnh `video-timeline` ở C, nên VK-169 giữ `S` đến lúc đó |
 
 ## 8. Chuyển từ mã hiện nay (kiểm kê AC1 của EPIC-041A)
 `grep` ngày 2026-12-04 (`Cue|cues|subtitle|.srt|"say"|voice`) cho `142` tệp; bổ sung sau rà soát vòng 1. Phân loại theo vai trò thời gian:
@@ -191,7 +191,7 @@ Bộ vẽ không đổi nên ảnh golden hiện có không đổi; `join` từn
 - Chưa kiểm được ở thiết kế, kiểm ở B/C: khóa bộ đệm cảnh có ổn khi giây bắt đầu của cảnh dời (`SceneScope.sound_start`); bộ hạ nhạc (`ffmpeg_ducker`) chạy đúng với một tệp giọng đã ghép; độ chính xác độ dài MP3 qua `ffprobe` khi cộng 31 câu (sai số tích lũy nhỏ hơn một khung?).
 - `VK-162..VK-169` để mức `S` đến khi cài; task nào cài một dòng thì đổi sang `B` trong cùng commit, để kiểm truy vết đòi test.
 - **Kiểm §4.6 (nhà máy lớp đọc giờ không qua `scope.at`) chuyển sang EPIC-041C**: B chỉ trả bảng `times`; việc liệt kê và sửa các nhà máy chỉ cần khi `ClipMomentResolver` được nối vào `ProjectSceneBuilder` (C), nên làm ở đó, trước khi nối.
-- Tiếp theo: EPIC-041D (luật `TL-nn`, bảng), rồi EPIC-041C (nối `project`).
+- Tiếp theo: EPIC-041C (nối `project`, lệnh `video-timeline`).
 
 ## 10. Nhật ký rà soát độc lập
 **Vòng 1 (2026-12-04, v0.1).** Người rà: một tác tử mới, chỉ đọc SPEC, SAD, quy tắc mã, hợp đồng và thiết kế này; độc lập về ngữ cảnh, không độc lập về họ mô hình (quy tắc mã §7.2). Kết quả: 4 chặn, 9 cần sửa, 6 nhỏ. Cả 4 điểm chặn đã đối chiếu mã trước khi sửa.

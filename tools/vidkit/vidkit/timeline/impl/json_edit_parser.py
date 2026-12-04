@@ -116,7 +116,8 @@ class JsonEditParser(EditParser):
             if need not in d:
                 raise TimelineError(f"clip {cid} ({kind}) has no `{need}`", code="TL-11", pointer=pointer, fix=f"add `{need}`")
         if kind in NEEDS_LENGTH and "end" not in d and "duration" not in d:
-            raise TimelineError(f"clip {cid} ({kind}) has neither `end` nor `duration`", code="TL-11", pointer=pointer, fix='add `end` or `duration` (`"duration": "end"` runs to the end of the video)')
+            raise TimelineError(f"clip {cid} ({kind}) has neither `end` nor `duration`", code="TL-12" if kind == "bgm" else "TL-11", pointer=pointer,
+                                fix='add `end` or `duration` (`"duration": "end"` runs to the end of the video)')
         if kind == "video" and ("picture" in d) == ("layer" in d):
             raise TimelineError(f"clip {cid} must have exactly one of `picture` and `layer`", code="TL-11", pointer=pointer, fix="keep `picture` (with `frame`, `move`) or `layer`, not both")
         if kind in ("voice", "sfx", "bgm") and "layer" in d:

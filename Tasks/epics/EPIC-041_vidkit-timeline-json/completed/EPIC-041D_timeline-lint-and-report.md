@@ -1,6 +1,6 @@
 # EPIC-041D — Luật `TL-01..TL-14` và bảng timeline đã tính ra trong mô-đun `timeline`
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-04)
 **Task type:** Execution
 **Reasoning demand:** Medium — luật hình học rõ trong thiết kế, mỗi luật một test
 **Readiness:** Ready — thiết kế v0.3 §4.3 khóa mọi luật và gợi ý sửa; phụ thuộc kiểu và bộ giải của EPIC-041B
@@ -42,9 +42,9 @@ Owner sửa tay `timeline.json`; lỗi phải báo trước khi vẽ, kèm chỗ
 Dùng CR-1, CR-2, CR-4 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 
 ## 3. Acceptance criteria
-- [ ] 1. `GeometryEditChecker` báo đủ `TL-01..TL-14` đúng bảng §4.3, mỗi lỗi có `pointer` và `fix`; mỗi luật một test unit `test_vk165_tl<nn>_*` có trường hợp đạt và trường hợp lỗi (VK-165, CR-2).
-- [ ] 2. Nháp Pilot 01 (`long/en/timeline.json`) với độ dài tệp thật cho `0` lỗi; ví dụ trong `docs/schema/examples/` cho `0` lỗi (CR-4).
-- [ ] 3. `EditTable` in mỗi clip với track, `start`, `end`, độ dài tệp nguồn, dạng chữ và JSON cùng nội dung; test `test_vk169_table_lists_every_clip_with_seconds`, `test_vk169_json_output_matches_text` (VK-169, CR-1).
+- [x] 1. `GeometryEditChecker` báo đủ `TL-01..TL-14` đúng bảng §4.3, mỗi lỗi có `pointer` và `fix`; mỗi luật một test unit `test_vk165_tl<nn>_*` có trường hợp đạt và trường hợp lỗi (VK-165, CR-2).
+- [x] 2. Nháp Pilot 01 (`long/en/timeline.json`) với độ dài tệp thật cho `0` lỗi; ví dụ trong `docs/schema/examples/` cho `0` lỗi (CR-4).
+- [x] 3. `EditTable` in mỗi clip với track, `start`, `end`, độ dài tệp nguồn, dạng chữ và JSON cùng nội dung; test `test_vk169_table_lists_every_clip_with_seconds`, `test_vk169_json_output_matches_text` (VK-169, CR-1).
 
 ## 4. Approach
 
@@ -76,11 +76,14 @@ Dùng CR-1, CR-2, CR-4 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python3 -m unittest discover -s tests/unit/timeline -t . -k vk165` | 28 test OK | Not done | Not done |
-| 2 | `cd tools/vidkit && python3 -m unittest discover -s tests/module/timeline -t . -k pilot01` | OK, `0` lỗi | Not done | Not done |
-| 3 | `cd tools/vidkit && python3 -m unittest discover -s tests/unit/timeline -t . -k vk169` | OK | Not done | Not done |
+| 1 | `cd tools/vidkit && python3 -m unittest discover -s tests/unit/timeline -t . -k vk165` | 28 test OK | 30 test `test_vk165_tl<nn>_*` (`tests/unit/timeline/test_vk165_rules.py`): mỗi luật TL-01..TL-14 một trường hợp đạt và một trường hợp lỗi (TL-05, TL-09 qua `EditIssue.of`), có `pointer` và `fix`; OK, 2026-12-04 (kỳ vọng ghi 28, thực tế 30 vì TL-07 và TL-11 có thêm một trường hợp lỗi) | Đạt |
+| 2 | `cd tools/vidkit && python3 -m unittest discover -s tests/module/timeline -t . -k pilot01` | OK, `0` lỗi | `tests/module/timeline/test_pilot01_draft.py`: nháp Pilot 01 (75 clip, độ dài đo bằng ffprobe 2026-12-04) và ví dụ `docs/schema/examples/` cho `0` lỗi; OK, 2026-12-04 | Đạt |
+| 3 | `cd tools/vidkit && python3 -m unittest discover -s tests/unit/timeline -t . -k vk169` | OK | `tests/unit/timeline/test_vk169_table.py`: 3 test (`test_vk169_table_lists_every_clip_with_seconds`, `..._ends_with_the_issues_and_their_fix`, `test_vk169_json_output_matches_text`); OK, 2026-12-04 | Đạt |
 
 - **Independent review:** gộp vào rà mã EPIC-041F.
 
 ## Notes (written when done)
-—
+- `GeometryEditChecker` (`edit_rules_time.py`: TL-01, 02, 03, 04, 06, 08, 10; `edit_rules_shape.py`: TL-07, 11, 12, 13, 14) và `EditTable` cài theo hợp đồng; `TL-05`, `TL-09` do bộ giải ném và `EditIssue.of(lỗi)` đưa vào cùng danh sách. 62 test unit và 13 test module của `timeline` xanh; kiểm kiến trúc 26 test xanh. `VK-165` đổi `S` → `B`; `VK-169` giữ `S` đến khi lệnh `video-timeline` có ở EPIC-041C (đúng hợp đồng).
+- **Hai điểm lệch nhỏ so với hợp đồng, ghi rõ:** (1) chữ ký `EditChecker.check` không có cỡ khung video mà `TL-07` cần để đo hộp sau khi phủ; thay vì đổi cổng, `GeometryEditChecker(fitter, frame_size)` nhận `frame_size` ở hàm dựng (không đổi kiểu của B). (2) `EditTable` cần một cổng trừu tượng (quy tắc mã §1b), nên thêm cổng `EditTableWriter`; không thêm kiểu giá trị mới (hàng của bảng là bộ giá trị, nên không phải xin thêm mục `DATA_ALLOWLIST`). Bộ đọc của B được chỉnh một chỗ cho đúng bảng §4.3: một clip `bgm` thiếu cả `end` lẫn `duration` là `TL-12` (trước đó là `TL-11`).
+- Nháp Pilot 01 đạt `0` lỗi ngay, không cần sửa. Ví dụ `timeline.pilot01-excerpt.json` có `TL-03` thật (thoại và tiếng động dài hơn video, vì clip `V2` chỉ dài 3 s): đã sửa dữ liệu ví dụ cho `V2` kết thúc `{"after": "T02", "plus": 0.5}`; giản đồ vẫn hợp lệ (`jsonschema` Draft 2020-12).
+- Rà soát độc lập: gộp vào EPIC-041F; chưa có.

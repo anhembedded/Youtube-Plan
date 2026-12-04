@@ -1,6 +1,6 @@
 # EPIC-041 — `vidkit` dựng video từ một `timeline.json` đọc và sửa tay được
 
-- **Status:** 🟡 Phase 2 (xây dựng): A, B xong; D tiếp theo (thứ tự B → D → C)
+- **Status:** 🟡 Phase 2 (xây dựng): A, B, D xong; C tiếp theo (thứ tự B → D → C)
 - **Origin:** [PRO-013](../../proposal/PRO-013.md), chấp nhận ở [D-213](../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md)
 - **North star:** [PRO-013](../../proposal/PRO-013.md) §2 (kết quả, tiêu chí CR-1..CR-5, hình dạng tệp) và [SPEC của vidkit](../../../tools/vidkit/docs/SPEC.md) (các `VK-nn` mới do task A viết)
 - **Phases:** Charter: skipped — PRO-013 là charter · Discover: skipped — PRO-013 §1 và task A (đếm tệp phải đổi) đủ · De-risk: skipped — rủi ro chính (dựng lại bản dài khớp bản cũ) được đo ở task E · Decisions: [D-211](../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md), [D-212](../../../Docs/Decisions/D-212_voice-split-per-line-for-all-niches.md), [D-213](../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md)
@@ -30,7 +30,7 @@
 | [EPIC-041B](completed/EPIC-041B_read-and-compile-timeline.md) | Mô-đun thuần `timeline`: kiểu, đọc tệp, giải giây, khung tỷ lệ, biên dịch (`Execution` · Reasoning: `High`) | EPIC-041A | 🔴 | ✅ Done (2026-12-04) |
 | [EPIC-041C](incomplete/EPIC-041C_place-audio-and-subtitles.md) | Nối vào `project`: dựng từ timeline, giọng ghép, phụ đề sinh ra, SFX và nền, chuyển cảnh từng cặp, lệnh `video-timeline` (`Execution` · Reasoning: `High`) | EPIC-041B, EPIC-041D | 🔴 | 🔵 Planned (`Ready`) |
 | [EPIC-041E](incomplete/EPIC-041E_rebuild-pilot01-long-en.md) | Dựng lại bản dài EN Pilot 01 từ timeline, so với bản cũ, đo CR-1..CR-3 (`Execution` · Reasoning: `Medium`) | EPIC-041B..D | 🔴 | 🔵 Planned (`Draft`) |
-| [EPIC-041D](incomplete/EPIC-041D_timeline-lint-and-report.md) | Luật `TL-01..TL-14` và bảng timeline đã tính ra (`Execution` · Reasoning: `Medium`) | EPIC-041B | 🟡 | 🔵 Planned (`Ready`) |
+| [EPIC-041D](completed/EPIC-041D_timeline-lint-and-report.md) | Luật `TL-01..TL-14` và bảng timeline đã tính ra (`Execution` · Reasoning: `Medium`) | EPIC-041B | 🟡 | ✅ Done (2026-12-04) |
 | [EPIC-041F](incomplete/EPIC-041F_docs-and-code-review.md) | Tài liệu, kỹ năng (mỗi câu một tệp, khoảng nghỉ), rà soát độc lập mã (`Review` · Reasoning: `Medium`) | EPIC-041B..E | 🟡 | 🔵 Planned (`Draft`) |
 | [EPIC-041G](incomplete/EPIC-041G_remove-scenes-json-path.md) | Gỡ đường `scenes.json`, gắn nhãn git phiên bản cuối có đường cũ (`Execution` · Reasoning: `Medium`) | EPIC-041E, EPIC-041F | 🟡 | 🔵 Planned (`Draft`) |
 
@@ -46,6 +46,7 @@
 Giao diện kéo thả và trình xem HTML; chuyển video cũ (D-211); thay bộ vẽ, hiệu ứng, lint hiện có, mix (dùng lại); tải hay chọn công cụ mới.
 
 ## Notes (newest first)
+- **2026-12-04** — D xong: `GeometryEditChecker` (TL-01..TL-14) và `EditTable`; `VK-165` ở mức `B`; nháp Pilot 01 đạt `0` lỗi với độ dài đo thật; chi tiết ở Notes của task D.
 - **2026-12-04** — B xong: mô-đun thuần `timeline` (đọc, giải giây, khung tỷ lệ, biên dịch), `VK-162/163/164/166` ở mức `B`; chi tiết ở Notes của task B.
 - **2026-12-04** — Owner: *"Neu epic da OK thi tui bao AI khac lam, ban chi viet task vs desing thui"* (nếu epic đã ổn thì owner giao AI khác làm; trợ lý này chỉ viết task và thiết kế). B, D, C giao cho người làm khác; Owner duyệt 11 mục `DATA_ALLOWLIST` của B (D-072): *"Duyet. ban update luon cho nay"* (2026-12-04); ghi trong hợp đồng B §4.3.
 - **2026-12-04** — A xong: thiết kế `timeline.md` v0.3 sau hai vòng rà độc lập (7 lỗi chặn đã sửa); hợp đồng B, D, C `Ready` (thứ tự B → D → C: B, D thuần, C nối `project`); nháp `timeline.json` Pilot 01 hợp lệ.

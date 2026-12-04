@@ -37,6 +37,15 @@ class EditIssue:
     pointer: str
     fix: str
 
+    @classmethod
+    def of(cls, error: TimelineError) -> "EditIssue":
+        """The issue of an error the reader, resolver or compiler raised; `TL-00` stands for a fault of the shape of the file that has no rule number (an unknown key, a wrong type).
+
+        >>> EditIssue.of(TimelineError("bad", code="TL-05", pointer="/tracks/0", fix="fix it")).code
+        'TL-05'
+        """
+        return cls(error.code or "TL-00", error.plain, error.pointer or "", error.fix or "")
+
 
 @dataclass(frozen=True)
 class CompiledEdit:

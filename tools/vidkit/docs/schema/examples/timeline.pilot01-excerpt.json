@@ -40,7 +40,10 @@
         {
           "id": "V2",
           "picture": "MF-02",
-          "duration": 3.0,
+          "end": {
+            "after": "T02",
+            "plus": 0.5
+          },
           "frame": {
             "box": [
               0.1,
