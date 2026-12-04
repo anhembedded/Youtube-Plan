@@ -70,7 +70,7 @@ class ProjectAudioPlanner(AudioPlanner):
             raise VidkitError(f"sound effect {sfx.id} has no entry in sound_levels", file=file, scene=scene.name,
                               fix=f"add {sfx.id} to `sound_levels` in the scene file")
         lvl = levels[sfx.id]
-        files = sorted(Path(project.sounds).glob(f"{sfx.id}_*.mp3"))
+        files = [Path(sfx.id)] if sfx.id.endswith(".mp3") and Path(sfx.id).is_file() else sorted(Path(project.sounds).glob(f"{sfx.id}_*.mp3"))
         if not files:
             raise VidkitError(f"sound file {sfx.id} not found", scene=scene.name, file=str(project.sounds),
                               fix="point `sounds` at the folder of the SFX files")
@@ -144,7 +144,7 @@ class ProjectAudioPlanner(AudioPlanner):
     def _one_music(self, project: VideoProject, spec: SceneFileSpec, scene: SceneSpec, m: SceneMusicSpec,
                    spans: dict[str, SceneSpan], resolver: MomentResolver, voice_db: float, file: str) -> SoundCue:
         folder = project.music_dir
-        files = sorted(Path(folder).glob(f"{m.id}_*.mp3")) if folder is not None else []
+        files = [Path(m.id)] if m.id.endswith(".mp3") and Path(m.id).is_file() else sorted(Path(folder).glob(f"{m.id}_*.mp3")) if folder is not None else []
         if not files:
             raise VidkitError(f"music file {m.id} not found", scene=scene.name, file=str(folder) if folder else file,
                               fix="set `music_dir` in the inputs of project.json to the folder of the BGM files")

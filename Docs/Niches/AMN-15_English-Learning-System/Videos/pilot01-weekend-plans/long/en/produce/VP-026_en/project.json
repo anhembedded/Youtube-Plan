@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-026",
+  "name": "pilot01-weekend-plans",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "../../timeline.json",
+    "register": "asset-register.md",
+    "images": "../../../../assets/images",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

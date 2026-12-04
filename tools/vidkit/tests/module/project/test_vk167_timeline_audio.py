@@ -108,3 +108,30 @@ class TestTimelineLoader(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestSoundByPath(unittest.TestCase):
+    def test_vk167_a_sound_may_be_a_file_path_from_the_timeline(self):
+        """VK-167, EPIC-041E: a `sound` that ends in `.mp3` is a file written from the timeline file; a missing one is not found, and a shared `SFX-nn_` file needs no register row but a bed does."""
+        from vidkit.project.impl.timeline_assets import sound_file, unregistered
+        from vidkit.timeline import EditClip, EditTimeline, EditTrack
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp) / "a" / "b"
+            (base / "snd").mkdir(parents=True)
+            (base / "snd" / "SFX-01_x_take2.mp3").write_bytes(b"x")
+            (base / "snd" / "BGM-01_y.mp3").write_bytes(b"x")
+            project = JsonProjectLoader  # only the class is needed: sound_file reads no field for a path
+            self.assertEqual(sound_file("snd/SFX-01_x_take2.mp3", project, base), (base / "snd" / "SFX-01_x_take2.mp3").resolve())
+            self.assertIsNone(sound_file("snd/none.mp3", project, base))
+            clips = (EditClip("F", "sfx", sound="snd/SFX-01_x_take2.mp3", start=0.0), EditClip("M", "bgm", sound="snd/BGM-01_y.mp3", start=0.0))
+            spec = EditTimeline("timeline/1", (), (), (), None, (EditTrack("v", "video", (EditClip("A", "video", duration=1.0),)), EditTrack("s", "sfx", clips[:1]), EditTrack("m", "bgm", clips[1:])))
+            self.assertEqual(unregistered(spec, base, set(), set()), ["snd/BGM-01_y.mp3"])
+            self.assertEqual(unregistered(spec, base, {(base / "snd" / "BGM-01_y.mp3").resolve()}, set()), [])
+
+
+class TestSoundLevelWithoutMean(unittest.TestCase):
+    def test_regression_sound_level_list_of_one_value(self):
+        """VK-167, EPIC-041E (2026-12-04): a timeline writes `sound_levels` as `[offset]`; the reader takes it and leaves the file mean to the meter instead of failing with an index error."""
+        from vidkit.project.impl.scene_file_reader import SceneFileReader
+        out = SceneFileReader()._parse_sound_levels({"SFX-01": [-12.0], "SFX-02": [-10.0, -30.0], "SFX-03": -8}, "t.json", [])
+        self.assertEqual((out["SFX-01"].offset_db, out["SFX-01"].file_mean_db, out["SFX-02"].file_mean_db, out["SFX-03"].offset_db), (-12.0, None, -30.0, -8.0))

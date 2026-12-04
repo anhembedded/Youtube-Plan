@@ -1,7 +1,8 @@
 {
   "$schema": "../../../../../../../tools/vidkit/docs/schema/timeline.schema.json",
   "schema": "timeline/1",
-  "comment": "NHÁP (2026-12-04) cho owner đọc và sửa tay; chưa dựng được đến khi xong EPIC-041B, C, D. Giây khoảng nghỉ là đề xuất theo storyboard; sửa 'plus' để đổi nhịp.",
+  "comment": "Dựng được bằng vidkit (EPIC-041E, VP-026_en). Giây khoảng nghỉ là đề xuất theo storyboard; sửa 'plus' để đổi nhịp.",
+  "loudness": {"lufs": -12.8, "true_peak_db": -1.5},
   "pictures": {
     "MF-01": {"file": "../../assets/images/MF-01_gemma-ready.jpg"},
     "MF-01B": {"file": "../../assets/images/MF-01B_gemma-phone-text.jpg"},

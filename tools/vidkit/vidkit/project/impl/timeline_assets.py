@@ -22,26 +22,29 @@ def registered_files(records: list[AssetRecord], base: Path) -> tuple[set[Path],
     return {(base / f).resolve() for r in live for f in r.files}, {r.id for r in live}
 
 
-def sound_file(sound: str, project: VideoProject) -> Path | None:
-    """The file of a sound by id (`SFX-12` in the sound folder, `BGM-01` in the music folder), or `None`.
+def sound_file(sound: str, project: VideoProject, base: Path | None = None) -> Path | None:
+    """The file of a sound: a `.mp3` path written from `base` (the folder of the timeline), or an id (`SFX-12` in the sound folder, `BGM-01` in the music folder); `None` if absent.
 
     >>> sound_file("SFX-01", VideoProject("VP-001", "v", "n", "en", 1, 1, 30, Path("/x"), Path("/x/t"), Path("/x/v"), Path("/x/s"), Path("/x/i"), Path("/nowhere"), None, Path("/x/o"))) is None
     True
     """
+    if sound.endswith(".mp3"):
+        path = (base or Path(".")) / sound
+        return path.resolve() if path.is_file() else None
     folder = project.sounds if sound.startswith("SFX-") else project.music_dir
     files = sorted(Path(folder).glob(f"{sound}_*.mp3")) if folder is not None else []
     return files[0] if files else None
 
 
 def unregistered(spec: EditTimeline, timeline_dir: Path, known: set[Path], ids: set[str]) -> list[str]:
-    """The pictures, source clips, voice files and beds of the timeline that have no row in the register; a shared `SFX-nn` effect needs none.
+    """The pictures, source clips, voice files and beds of the timeline that have no row in the register; a shared `SFX-nn` effect (by id or by a file named `SFX-nn_...`) needs none.
 
     >>> unregistered(EditTimeline("timeline/1", (), (), (), None, (EditTrack("v", "video", (EditClip("A", "video", duration=1.0),)),)), Path("/r"), set(), set())
     []
     """
     files = [p.file for p in spec.pictures] + [f for _, f in spec.clips_table] + [c.audio for c in spec.clips() if c.audio]
-    beds = [c.sound for c in spec.clips() if c.sound and not c.sound.startswith("SFX-")]
-    return sorted({f for f in files if (timeline_dir / f).resolve() not in known} | {b for b in beds if b not in ids})
+    beds = [c.sound for c in spec.clips() if c.sound and not Path(c.sound).name.startswith("SFX-")]
+    return sorted({f for f in files if (timeline_dir / f).resolve() not in known} | {b for b in beds if b not in ids and (timeline_dir / b).resolve() not in known})
 
 
 def timeline_files(project: VideoProject) -> dict[str, Path]:

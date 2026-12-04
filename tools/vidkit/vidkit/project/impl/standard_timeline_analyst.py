@@ -62,7 +62,7 @@ class StandardTimelineAnalyst(TimelineAnalyst):
         for c in spec.clips():
             if not (c.audio or c.sound):
                 continue
-            path = file.parent / c.audio if c.audio else sound_file(c.sound, project)
+            path = file.parent / c.audio if c.audio else sound_file(c.sound, project, file.parent)
             if path is None or not path.is_file():
                 raise VidkitError(f"the file of clip {c.id} does not exist: {path or c.sound}", file=str(file), pointer=c.pointer or None,
                                   fix="record the file, or correct `audio` or `sound` of the clip (an effect or bed is found by its id in the sound or music folder)")

@@ -29,10 +29,11 @@ def scene_index(spans: tuple[tuple[str, float, float], ...], second: float) -> i
     return max((k for k, (_, start, _) in enumerate(spans) if start <= second + 1e-9), default=0)
 
 
-def _sounds(scenes: list[dict], compiled: CompiledEdit) -> dict[str, list]:
+def _sounds(scenes: list[dict], compiled: CompiledEdit, timeline_dir: Path) -> dict[str, list]:
     """Put each effect and bed in the scene it starts in; the levels of the effects come back as the `sound_levels` table."""
     levels: dict[str, list] = {}
     for file, start, seconds, kind, level, fade_in, fade_out, loop in compiled.sounds:
+        file = str((timeline_dir / file).resolve()) if file.endswith(".mp3") else file     # a path is written from the timeline file
         k = scene_index(compiled.spans, start)
         name, s0 = compiled.spans[k][0], compiled.spans[k][1]
         if kind == "sfx":
@@ -56,7 +57,7 @@ def scene_data(spec: EditTimeline, compiled: CompiledEdit, sizes: Mapping[str, t
     [{'name': 'SC-A'}]
     """
     scenes = [dict(s) for s in compiled.scenes]
-    levels = _sounds(scenes, compiled)
+    levels = _sounds(scenes, compiled, timeline_dir)
     data: dict = {"version": 1, "pictures": {p.id: relative_to(images, p.file, timeline_dir) for p in spec.pictures},
                   "clips": {cid: relative_to(images, f, timeline_dir) for cid, f in spec.clips_table}, "scenes": scenes}
     if any(p.tone is not None for p in spec.pictures):

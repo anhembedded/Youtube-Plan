@@ -364,7 +364,7 @@ class SceneFileReader(SceneReader):
         out = {}
         for k, v in levels.items():
             if isinstance(v, (list, tuple)):
-                out[k] = SoundLevelSpec(float(v[0]), float(v[1]))
+                out[k] = SoundLevelSpec(float(v[0]), float(v[1]) if len(v) > 1 else None)
             else:
                 out[k] = SoundLevelSpec(float(v))
         return out
