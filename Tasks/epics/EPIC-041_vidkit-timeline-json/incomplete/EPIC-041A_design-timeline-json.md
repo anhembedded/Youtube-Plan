@@ -98,7 +98,7 @@ Dùng CR-1..CR-5 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 —
 
 ## Resume
-- **Last verified result (2026-12-04):** AC1–AC4 viết xong: kiểm kê `142` tệp ([timeline.md §8](../../../../tools/vidkit/docs/modules/timeline.md)), thiết kế v0.1, giản đồ `timeline.schema.json` + ví dụ Pilot 01 hợp lệ (`jsonschema`), `VK-162..VK-169` (mức `S` đến khi cài), SAD, Vocabulary; Mermaid hợp lệ; test kiến trúc `26` OK; `check_docs.py` OK.
-- **Unchecked criteria:** 5 (hợp đồng B, C, D `Ready`, chờ rà soát), 6 (rà soát độc lập đang chạy).
+- **Last verified result (2026-12-04):** rà soát độc lập vòng 1 trên v0.1: 4 chặn, 9 cần sửa, 6 nhỏ; tất cả đã sửa ở thiết kế v0.2 ([timeline.md §10](../../../../tools/vidkit/docs/modules/timeline.md)), giản đồ viết lại theo từng loại track (ví dụ Pilot 01 hợp lệ, `jsonschema`; từ chối clip có cả `picture` lẫn `fx`, nhạc thiếu `duration`), `VK-162..VK-169` cập nhật, Vocabulary thêm tên kiểu `Edit*`; Mermaid hợp lệ; test kiến trúc `26` OK; `check_docs.py` OK.
+- **Unchecked criteria:** 5 (hợp đồng B, C, D `Ready`), 6 (rà soát vòng 2 trên v0.2).
 - **Blocker:** không.
-- **Next action:** đọc kết quả rà soát, sửa thiết kế, ghi nhật ký §10, rồi viết hợp đồng B, C, D.
+- **Next action:** chạy rà soát vòng 2 trên v0.2; sửa nếu còn lỗi chặn; viết hợp đồng B, C, D; viết nháp `timeline.json` của Pilot 01 (owner hỏi 2026-12-04) để owner đọc và sửa tay.
