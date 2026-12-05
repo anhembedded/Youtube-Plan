@@ -226,6 +226,8 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-167 | Track `voice` ghép thành một tệp giọng, phụ đề sinh từ `text` của clip thoại, phụ đề tách dòng như hiện nay; SFX và nhạc đặt theo `start`, mức lệch so với giọng theo gói; trộn và chuẩn `LUFS` như hiện nay | D-212, PRO-013 CR-4 | Test module `tests/module/project/test_vk167_timeline_audio.py` (ghép giọng, phụ đề); test tích hợp ffmpeg thật `tests/integration/test_timeline_project.py`: độ dài, `.srt` sinh ra, `LUFS` | M6 · B |
 | VK-168 | `project.json` có `inputs.timeline` thì mọi lệnh đi qua `compose_video` dựng từ timeline, không đọc `.srt` hay kịch bản để tính giờ; bắt buộc `inputs.register` và mọi tệp có trong sổ tài sản (VK-20) | D-211, PRO-013 CR-4 | Test module của bộ nạp (`test_vk167_timeline_audio.py`); test tích hợp `compose_video`, `video-make`, bản kê dựng, `video-check`, `video-next` (`tests/integration/test_timeline_project.py`) | M6 · B |
 | VK-169 | Lệnh `video-timeline <dự án> [--json]` in mỗi clip với track, giây bắt đầu, giây kết thúc, độ dài tệp nguồn và các lỗi `TL-nn`, không dựng hình | PRO-013 §2.2 | Test tích hợp đầu ra chữ và JSON, lỗi `TL-02` mã thoát 1 (`tests/integration/test_timeline_project.py`) | M6 · B |
+| VK-170 | Mở rộng `DiagonalSplitLayer` (`comic-panel` `kind: "diagonal_split"`) hỗ trợ `split_keys` (`SplitKeyframe`: `at`, `split_top_x`, `split_bottom_x`, `easing`) nội suy tất định theo `t - span.start` trong `[0.0, 1.0]` để dựng *Diagonal Panel Reveal* và *Panel Expansion* trên `timeline.json` | D-214, PRO-014 OPT-B | Test `tests/unit/comic/test_vk170_animated_diagonal_split.py`, tích hợp trên `MF-01 → MF-01B` (`EPIC-042D/F`) | M4 · S |
+| VK-171 | Nâng cấp `comic-fx` (`VK-159`) bổ sung `4` biến thể nét cảm xúc manga có fade/taper và điều chỉnh cường độ (`radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_burst`), giữ tương thích ngược `speed_lines` và bảo vệ thoại qua `SplitAttentionRule` (`disruptive` configurable) | D-214, PRO-014 OPT-B | Test `tests/unit/comic/test_vk171_manga_fx_variants.py`, `test_ai_first_capabilities.py` (`EPIC-042D`) | M4 · S |
 
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
@@ -237,7 +239,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | M4 | `niche`, tình huống mẫu | VK-17, 36 đến 38 | Hồ sơ AMN-8 và năm tình huống mẫu có test |
 | M5 | Video 06 và tài liệu | Toàn bộ yêu cầu B còn lại | Video 06 dựng lại bằng vidkit; `render_lib.py` có thể gỡ |
 
-Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng (riêng `VK-113..127` của `EPIC-035` và `VK-128..140` của `EPIC-036`, `VK-145..155` của `EPIC-039`, `VK-156..161` của `EPIC-040` giữ tạm mức `S` ở pha thiết kế để `test_traceability.py` không đỏ sớm, và từng task `EPIC-035D..R`, `EPIC-036C..O`, `EPIC-040C..E` nâng lên `B` cùng commit với test của nó).
+Mục N (nên có) làm khi mốc của nó còn chỗ; mục S (sau) không làm cho tới khi có trường hợp thật và được ghi quyết định riêng (riêng `VK-113..127` của `EPIC-035`, `VK-128..140` của `EPIC-036`, `VK-145..155` của `EPIC-039`, `VK-156..161` của `EPIC-040`, và `VK-170..171` của `EPIC-042B` giữ tạm mức `S` ở pha thiết kế để `test_traceability.py` không đỏ sớm, và từng task cài đặt nâng lên `B` cùng commit với test của nó).
 
 ## 5. Ngoài phạm vi
 - Giao diện đồ họa xem trước (Remotion Studio, SRC-333): đã có dựng một khung (VK-02) và tờ ghép từng giây (VK-27).

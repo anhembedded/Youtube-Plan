@@ -531,14 +531,23 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 
 | Khóa | Kiểu | Mặc định | Mô tả |
 |---|---|---|---|
-| `kind` | `string` | — | Hiệu ứng chữ ký: `speed_lines`, `impact_frame`, `color_shift`, `deadpan_hold` (khoảng lặng mà luật `LINT-COMIC-SPLIT-ATTENTION` bảo vệ). |
-| `center_ratio` | `any` | — | Tâm tia tốc độ `[x, y]` theo phần khung (`speed_lines`). |
-| `count` | `integer` | — | Số tia tốc độ (`speed_lines`, mặc định 24). |
-| `colour` | `rgb` | — | Màu tia tốc độ (`speed_lines`). |
+| `kind` | `string` | — | Hiệu ứng chữ ký: `speed_lines` (tương thích cũ), `radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_burst`, `impact_frame`, `color_shift`, `deadpan_hold` (khoảng lặng mà luật `LINT-COMIC-SPLIT-ATTENTION` bảo vệ). |
+| `center_ratio` | `any` | — | Tâm tia tốc độ `[x, y]` theo phần khung (`speed_lines`, `radial_focus_lines`, `impact_burst`). |
+| `count` | `integer` | — | Số tia/sọc (`speed_lines` mặc định 24; `radial_focus_lines` / `gloom_lines` / `directional_lines` / `impact_burst`). |
+| `colour` | `rgb` | — | Màu tia/sọc (`speed_lines`, `radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_burst`). |
+| `inner_radius_ratio` | `number` | — | Bán kính trong theo phần cạnh ngắn khung (`radial_focus_lines`, `impact_burst`). |
+| `outer_radius_ratio` | `number` | — | Bán kính ngoài theo phần cạnh dài khung (`radial_focus_lines`, `impact_burst`). |
+| `angle_deg` | `number` | — | Góc hướng tia tính bằng độ (`directional_lines`). |
+| `region_ratio` | `any` | — | Vùng rủ sọc `[x0, y0, x1, y1]` theo phần khung (`gloom_lines`). |
+| `drift_ratio` | `number` | — | Biên độ trôi dọc theo phần khung (`gloom_lines`). |
+| `scroll_speed_ratio` | `number` | — | Tốc độ trôi tia mỗi giây theo phần khung (`directional_lines`). |
+| `taper` | `bool` | — | Thuôn nhọn đầu nét manga (`radial_focus_lines`, `directional_lines`, `impact_burst`; mặc định có). |
+| `fade_in_seconds` | `number` | — | Thời gian mờ hiện vào từ đầu clip (giây). |
+| `fade_out_seconds` | `number` | — | Thời gian mờ dần ra trước cuối clip (giây). |
 | `flash_colour` | `rgb` | — | Màu chớp (`impact_frame`). |
 | `tint_colour` | `rgb` | — | Màu phủ cảm xúc (`color_shift`). |
-| `opacity` | `number` | — | Độ đục từ 0 đến 1 (`impact_frame`, `color_shift`). |
-| `disruptive` | `bool` | — | `color_shift` có tính là gây xao nhãng cho luật kiểm hay không (mặc định có). |
+| `opacity` | `number` | — | Độ đục từ 0 đến 1 (`impact_frame`, `color_shift`, và 4 biến thể nét manga `VK-171`). |
+| `disruptive` | `bool` | — | Hiệu ứng có tính là gây xao nhãng cho luật `LINT-COMIC-SPLIT-ATTENTION` hay không (mặc định có cho `speed_lines`/`impact_*`/`directional_lines`; có thể tắt cho nét nhẹ `<= 0.35`). |
 | `min_silence_seconds` | `number` | — | Khoảng lặng tối thiểu của `deadpan_hold` (giây, mặc định 1). |
 
 ## Hiệu ứng `comic-manpu`
@@ -578,6 +587,7 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `enter_seconds` | `number` | — | Thời gian trượt vào (giây, `inset`). |
 | `split_top_x` | `number` | — | Vị trí ngang đường chia ở mép trên, từ 0 đến 1 (`diagonal_split`, mặc định 0,5). |
 | `split_bottom_x` | `number` | — | Vị trí ngang đường chia ở mép dưới, từ 0 đến 1 (`diagonal_split`, mặc định 0,5). |
+| `split_keys` | `list` | — | Danh sách keyframe `[{"at", "split_top_x", "split_bottom_x", "easing?"}, ...]` để animate đường chia theo giây kể từ đầu clip (`diagonal_split`, `VK-170`). |
 | `gutter_width_ratio` | `number` | — | Bề dày khe chia theo phần bề rộng khung (`diagonal_split`). |
 
 ## Hiệu ứng `comic-sfx`

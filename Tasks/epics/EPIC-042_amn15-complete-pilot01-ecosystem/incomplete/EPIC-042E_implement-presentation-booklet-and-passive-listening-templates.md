@@ -9,7 +9,7 @@
 **Size:** L — Code `15` template tái sử dụng + script xuất `PNG/PDF/HTML` + `Mode B Starter Pack`
 **Epic:** [EPIC-042](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-042B](EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md), [EPIC-042C](EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md)
+**Depends on:** [EPIC-042B](../completed/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md), [EPIC-042C](EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md)
 
 ---
 

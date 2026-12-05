@@ -9,7 +9,7 @@
 **Size:** M — Mở rộng `diagonal_split.py`, `signature_fx.py`, `intent/` và `timeline/` + test `4` tầng
 **Epic:** [EPIC-042](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-042B](EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md)
+**Depends on:** [EPIC-042B](../completed/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md)
 
 ---
 

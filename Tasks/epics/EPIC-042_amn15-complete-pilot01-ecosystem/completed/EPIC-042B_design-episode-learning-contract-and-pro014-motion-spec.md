@@ -1,6 +1,6 @@
 # EPIC-042B — Thiết kế hợp đồng `episode-learning.json` & SPEC `PRO-014` Comic Motion (`VK-170+`)
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-05)
 **Task type:** Design
 **Reasoning demand:** High — Thiết kế cấu trúc dữ liệu dùng chung cho `3` sản phẩm và đặc tả kỹ thuật cho `vidkit.comic` + `timeline.json` tuân thủ `SAD §4` & `vidkit-code-rules.md`
 **Readiness:** Ready — Đã đủ đầu vào từ [D-214](../../../../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md), [PRO-014](../../../proposal/PRO-014.md), [PRO-016](../../../proposal/PRO-016.md), [PRO-017](../../../proposal/PRO-017.md)
@@ -44,9 +44,9 @@
 | CR-2 | SPEC `PRO-014` sạch `SAD` & không trùng class | Mở rộng `DiagonalSplitLayer` & `comic-fx` hiện có; có danh sách `DATA_ALLOWLIST` cập nhật (nếu thêm frozen class) | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. Tài liệu & schema `episode-learning.schema.json` hoàn chỉnh, hỗ trợ đủ `TPL-01..08`, `BK-01..06`, `PL-01` (`D-214`, `AX-1..AX-7`, `C1`).
-- [ ] 2. `tools/vidkit/docs/modules/comic.md`, `tools/vidkit/docs/SPEC.md` (`VK-170+`), và `tools/vidkit/docs/fx/KEYS.md` cập nhật đủ hợp đồng `PRO-014` (`DiagonalSplit` động + `4` biến thể nét manga; `VK-156..161`).
-- [ ] 3. Chạy `python .github/scripts/check_docs.py --diff` đạt `0` lỗi mới (`D-214`).
+- [x] 1. Tài liệu & schema `episode-learning.schema.json` hoàn chỉnh, hỗ trợ đủ `TPL-01..08`, `BK-01..06`, `PL-01` (`D-214`, `AX-1..AX-7`, `C1`).
+- [x] 2. `tools/vidkit/docs/modules/comic.md`, `tools/vidkit/docs/SPEC.md` (`VK-170+`), và `tools/vidkit/docs/fx/KEYS.md` cập nhật đủ hợp đồng `PRO-014` (`DiagonalSplit` động + `4` biến thể nét manga; `VK-156..161`).
+- [x] 3. Chạy `python .github/scripts/check_docs.py --diff` đạt `0` lỗi mới (`D-214`).
 
 ## 4. Approach
 ### 4.1 Selected solution
@@ -74,8 +74,11 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm tra schema JSON hợp lệ & phủ đủ `TPL-01..08`, `BK-01..06`, `PL-01` | Valid JSON Schema + đủ mapping | Not done | Not done |
-| 2 | Đọc đối chiếu `comic.md` & `KEYS.md` với `PRO-014` | Đủ `DiagonalSplit` động & `4` manga FX | Not done | Not done |
-| 3 | `python .github/scripts/check_docs.py --diff` | `0` lỗi mới | Not done | Not done |
+| 1 | Kiểm tra schema JSON hợp lệ & phủ đủ `TPL-01..08`, `BK-01..06`, `PL-01` | Valid JSON Schema + đủ mapping | `jsonschema.Draft202012Validator.check_schema` OK (`11` `$defs`, `2026-12-05`); [episode-learning.schema.json](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/episode-learning.schema.json) & [episode-learning-contract.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/episode-learning-contract.md) | Pass |
+| 2 | Đọc đối chiếu `comic.md` & `KEYS.md` với `PRO-014` | Đủ `DiagonalSplit` động & `4` manga FX | [SPEC.md](../../../../tools/vidkit/docs/SPEC.md) (`VK-170..171`), [comic.md](../../../../tools/vidkit/docs/modules/comic.md) (`v0.5`), [KEYS.md](../../../../tools/vidkit/docs/fx/KEYS.md) | Pass |
+| 3 | `python .github/scripts/check_docs.py --diff` | `0` lỗi mới | `check_docs.py` & `status_page.py` (`2026-12-05`) | Pass |
 
-- **Independent review:** Rà soát SPEC trước khi mở `EPIC-042D`.
+- **Independent review:** **PASS** (`0 Blocking`, `0 Needs fixing`, `3 Minor` — `2` Minor đã sửa ngay trong `episode-learning.schema.json` và `comic.md`, `1` Minor bàn giao `EPIC-042D` đồng bộ `fx_keys_comic.py`; rà soát bởi subagent `research` `c543c4d4`, `2026-12-05`).
+
+## Notes
+- **2026-12-05** — Owner duyệt (`Duyệt,,` trong chat) toàn bộ deliverables của `EPIC-042B`: [episode-learning.schema.json](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/episode-learning.schema.json), [episode-learning-contract.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/episode-learning-contract.md), SPEC `VK-170..171` (`PRO-014` OPT-B), và bổ sung `SplitKeyframe` vào `DATA_ALLOWLIST` (`13` lớp trong [comic.md](../../../../tools/vidkit/docs/modules/comic.md)). Mở khóa `EPIC-042D`.

@@ -21,7 +21,7 @@ gantt
 
     section Design and Visual Sign-off
     EPIC-042A Channel Arch & Design System :done,    tA, 2026-12-05, 1d
-    EPIC-042B Data Contract & PRO-014 Spec :active,  tB, after d214, 2d
+    EPIC-042B Data Contract & PRO-014 Spec :done,    tB, 2026-12-05, 1d
     EPIC-042C Static Prototypes & Sign-off :active,  tC, after tA, 2d
     Phase 1 Gate (Design & Visual Sign-off):milestone, g1, after tC, 0d
 
@@ -44,7 +44,7 @@ gantt
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
 | [EPIC-042A](completed/EPIC-042A_revise-channel-architecture-and-draft-design-system.md) | Channel Architecture (`Mode A/B/Hybrid`, `8` phần) & Shared Presentation Design System | `main` | 🟡 | ✅ Done | 2026-12-05 |
-| [EPIC-042B](incomplete/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md) | Contract `episode-learning.json` & SPEC `PRO-014` Comic Motion | `main` | 🟡 | 🔵 Planned (`Ready`) | — |
+| [EPIC-042B](completed/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md) | Contract `episode-learning.json` & SPEC `PRO-014` Comic Motion | `main` | 🟡 | ✅ Done | 2026-12-05 |
 | [EPIC-042C](incomplete/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & Owner Sign-off | `main` | 🔴 | 🟡 Active (`Wave 1`) | — |
 | [EPIC-042D](incomplete/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md) | Cài đặt `PRO-014` (`DiagonalSplit` động + `4` manga FX) trong `vidkit` | `main` | 🟡 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042E](incomplete/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Cài đặt `TPL-01..08`, `BK-01..06`, `PL-01` & `Mode B Starter Pack` | `main` / `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
@@ -59,6 +59,7 @@ gantt
 | Date | Item | Event and outcome |
 | :--- | :--- | :--- |
 | 2026-12-05 | Scaffold | Epic created from [D-214](../../../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md); `EPIC-042A` and `EPIC-042B` marked `Ready`. |
+| 2026-12-05 | `EPIC-042B` | Done — `episode-learning.schema.json`, `PRO-014` SPEC (`VK-170..171`), and `SplitKeyframe` (`DATA_ALLOWLIST`) approved by Owner (`PASS` in Independent Review); `EPIC-042D` unblocked. |
 
 ---
 
