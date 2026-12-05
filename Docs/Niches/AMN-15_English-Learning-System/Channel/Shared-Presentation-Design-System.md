@@ -1,13 +1,13 @@
-# Shared Presentation Design System (`v0.3`) — *The Corner Stories · The Corner Notebook · Your Turn*
+# Shared Presentation Design System (`v0.4`) — *The Corner Stories · The Corner Notebook · Your Turn*
 
-- **Trạng thái:** `v0.3` (Owner Wave 1 Visual Review `2026-12-05`: *Technical direction accepted; Visual acceptance pending* — nâng cấp sang **Organic Graphic-Novel Scrapbook UI**, tách rạch ròi `ImageGen` tạo asset hữu cơ vs `vidkit` ghép chữ/nhịp; bổ sung `ZUP-01 — Tactile Ink & Print` tại [ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md)).
-- **Mục tiêu tối thượng:** *"The objective is not to decorate an educational slide with comic artwork. The objective is to deliver education through a graphic novel experience."*
+- **Trạng thái:** `v0.4` (**Complete Artwork First — Selective Asset Separation**, `2026-12-05`; cập nhật theo *Owner Correction — Complete Artwork First* và *Wave 1 Visual Review*).
+- **Mục tiêu tối thượng:** *"The objective is not to decorate an educational slide with comic artwork. The objective is to deliver education through a graphic novel experience."* — **Quality first. Reuse where valuable. Separate only what needs control.**
 - **Tham chiếu nghệ thuật (`Art Direction`):** [BP-29..BP-54](visual-references/README.md); **Primary Material Reference:** [BP-14](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (*Rio & Libby rooftop*) + 2 sprite `Tactile Ink & Print` (`9/10`); **Primary UI Scrapbook Reference:** [BP-53](visual-references/samples/ui-ref-01_organic-scrapbook-summary.jpg) & [BP-54](visual-references/samples/ui-ref-02_4-template-organic-sheet.jpg).
-- **Nguyên tắc phân công `ImageGen` vs `vidkit`:** Không đánh đổi chất lượng mỹ thuật chỉ để ép `100%` procedural CSS/SVG.
-  * **`ImageGen` (ChatGPT — `ZUP-01 Tactile Ink & Print`):** Sinh các **asset mỹ thuật hữu cơ sạch chữ** (giấy xé `torn-paper strips`, khung `Polaroid`, thẻ lịch vẽ tay `illustrated calendar cards`, băng dán `washi tape`, giấy ghi chú `margin notes`, icon nét mực tay `hand-inked icons`, lớp bàn café tiền cảnh `foreground table occlusion`, và các trang `Booklet` giàu cá tính nhân vật).
-  * **`vidkit` / HTML-Chromium:** Đảm nhận **typography** (render chữ bằng code `100%` chính xác từ `episode-learning.json`), **compositing**, **animation**, **timing**, **validation** và **reusable layouts** — giảm tối đa khung chữ nhật cứng (`hard borders`), bóng đổ cứng (`hard drop-shadows`) và cảm giác slide doanh nghiệp.
-  * **Video (`TPL-01..08`, `PL-01`):** Ảnh nền / *Master Frame* / *Sprite Mode B* / *Scrapbook UI Assets* do Owner gen sạch chữ; toàn bộ chữ học tập, câu thoại và subtitle render bằng code từ `episode-learning.json`.
-  * **Notebook (`BK-01..06`):** Là ấn phẩm sưu tầm bước ra từ thế giới nhân vật (*collectible illustrated publication*), không phải sách giáo khoa gắn thumbnail. Cho phép full-page illustrated artwork hoặc hybrid artwork + code typography; `Gemma` và `Cap` phải có khác biệt thực sự về bố cục, motif và giọng biên tập; mọi chữ học tập qua cổng **`QG-BK-1`**.
+- **Nguyên tắc phân công `ImageGen` vs `vidkit` (`3` Phương thức Sản xuất):** Không phân rã toàn bộ artwork thành các sticker nhỏ để ghép lại bằng code khi không có nhu cầu điều khiển độc lập. Chỉ tách hoặc dùng asset rời khi có ít nhất `1` nhu cầu thực tế: *independent animation, expression/pose swap, foreground occlusion, dynamic text/dialogue, timed reveal/highlight, independent transitions, hoặc genuine cross-screen reuse*.
+  * **`Approach A — Complete Artwork`:** `ImageGen` tạo toàn bộ bố cục, minh họa, trang trí và art direction. Ưu tiên cho static screens, illustrated booklet pages, covers, summary screens và cinematic master frames.
+  * **`Approach B — Complete Artwork + Dynamic Overlay`:** `ImageGen` tạo bố cục nghệ thuật hoàn chỉnh có sẵn vùng giấy sạch; `vidkit` chỉ render phần cần kiểm soát (chữ động, subtitle, highlight sweep, answer reveal, chú thích theo nhịp).
+  * **`Approach C — Layered Asset Composition`:** Chỉ dùng khi cần Sprite Dialogue (`Mode B`), parallax, foreground occlusion hoặc animation độc lập giữa các lớp.
+  * **Notebook (`BK-01..06`):** Là ấn phẩm nghệ thuật sưu tầm mang cá tính nhân vật (*collectible illustrated publication*). **Ưu tiên full-page illustrated generation** (cho phép `ImageGen` vẽ cả chữ khi đẹp và sạch); qua cổng **`QG-BK-1`** (English, spelling, visual QA) — chỉ sửa cục bộ (*controlled edit*) hoặc đè chữ bằng code vào đúng ô sai/cần khóa chính xác. **Không bắt buộc xây procedural booklet rendering engine.**
 
 ---
 
@@ -146,3 +146,20 @@ Hệ thống dùng chung nền tảng cho cả `3` sản phẩm, đồng thời 
 ## 8. Cổng Nghiệm thu Token (`EPIC-042C`)
 1. Mọi thông số `default` trên được kiểm chứng qua **Static Screen Prototypes** (`TPL-01..08`, `BK-01..06`, `PL-01`) và **Render Tests** thực tế (test đọc **portrait-fit**, **landscape playback**, và **mobile booklet reading** trên điện thoại).
 2. Chỉ đóng băng token sau khi **Owner cấp Visual Acceptance** ở `EPIC-042C`.
+
+---
+
+## 9. Rà soát Phương thức Sản xuất (`Approach A/B/C`) cho Wave 1 & Wave 2
+
+| Màn hình / Trang | Đợt | Phương thức | Thành phần cần điều khiển độc lập (`vidkit` / code) | Thành phần giữ nguyên khối (`ImageGen Complete Artwork`) | Asset tái sử dụng |
+| :--- | :-: | :-: | :--- | :--- | :--- |
+| **`TPL-01`** Episode Opening | W2 | **B** | Title tập, `Ep. nn`, nhạc hiệu `Opening Jingle` | Bức tranh bìa mở tập + *The Corner Stories* masthead | `masthead_the_corner_stories.png`, 4 fonts |
+| **`TPL-02`** Learning Notebook | W1 | **B / C** | Cụm mục tiêu + highlight sweep, nghĩa `A2→B1`, `Before/After` flip, `Polaroid` trượt vào (`Learning Transition`) | Nền giấy scrapbook hoặc cảnh nền đã dựng sẵn | `paper_strip_wide`, `polaroid_frame`, `calendar_before/after`, `masthead_notebook`, `Kalam/Caveat/Nunito` |
+| **`TPL-03`** Listen Again | W2 | **B** | Audio gốc 2 lượt (`sạch → transcript highlight`), chuyển highlight theo thời gian | Khung cảnh/nhân vật nền giữ nguyên khối | `paper_strip_wide`, `Nunito Sans`, `Kalam Bold` |
+| **`TPL-04`** Comic Recall | W2 | **B** | `3` state (`Question → Hold [wait_sec] → Answer Reveal`), câu hỏi & đáp án hiện đúng nhịp | Khung truyện `MasterFrame` giữ nguyên khối | `paper_strip_medium`, `Kalam Bold` |
+| **`TPL-05`** Your Turn (POV) | W2 | **B** | `wait_sec` đếm thầm + `One natural reply` reveal | Bối cảnh POV nhân vật giữ nguyên khối | `paper_strip_medium`, `Kalam Bold`, `Nunito Sans` |
+| **`TPL-06`** Episode Summary | W1 | **B** | Danh sách động `items[]` + mời tải free notebook (`booklet_cta_text`) để không hardcode `5` | Bố cục scrapbook nền + Polaroid kỷ niệm vẽ hoàn chỉnh (`BP-53`) | `icon_*`, `masthead_notebook`, `Kalam Bold`, `Nunito Sans` |
+| **`TPL-07`** Episode Closure | W2 | **A / B** | Câu callback / CTA sổ tay nhẹ (nếu dùng overlay) | Cảnh kết nhân vật giàu cảm xúc (tĩnh hoặc camera chậm) | `masthead_notebook` (nếu hiện CTA) |
+| **`TPL-08`** End Screen | W2 | **A / B** | Nhãn phụ nhẹ bên trái nếu cần (`0` nút YouTube giả) | Nền hoàn chỉnh chừa sẵn vùng thẻ YouTube bên phải | `4` fonts |
+| **`PL-01`** Passive Listening | W1 | **C** | Swap sprite `Gemma/Cap`, nhấn sáng người nói (`brightness`), đổi chữ thoại theo câu | Nền *The Corner Café* + lớp bàn tiền cảnh (`cafe_table_foreground.png`) | `gemma/cap` tactile sprites, `cafe_table_fg`, `pl01_dialogue_strip`, `Nunito Sans` |
+| **`BK-01..06`** Booklet | W1–2 | **A / B** | Chỉ patch/render chữ ở ô có sai chính tả, sai cụm `CK-*`, hoặc cần tách `Answer Key` (`QG-BK-1`) | **Toàn bộ trang sổ tay minh họa giàu cá tính `Gemma`/`Cap` do ImageGen vẽ nguyên trang** | `4` fonts (chỉ dùng khi cần patch) |

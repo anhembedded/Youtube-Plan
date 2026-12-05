@@ -1,21 +1,24 @@
 # `ZUP-01` Presentation Asset Library (`AMN-15`)
 
-> **Mục tiêu:** Cung cấp các khối lắp ghép mỹ thuật hữu cơ (*Tactile Ink & Print*) để `vidkit` & HTML/Chromium ghép chữ, bố cục, hoạt họa và kiểm lỗi — thay thế hoàn toàn các hộp chữ nhật cứng kiểu slide doanh nghiệp.
+> **Mục tiêu (`Complete Artwork First — Selective Asset Separation`):** Kho **tài nguyên tùy chọn và có chọn lọc (*Optional & Selective Asset Inventory*)** giúp `vidkit` điều khiển những thành phần thực sự cần chuyển động, tách lớp che phủ hoặc đổi chữ động — **không** dùng để phân rã các trang tĩnh hay trang Booklet thành mảnh rời lắp ghép thủ công.
 > **Chuẩn chất liệu:** [BP-14](../visual-references/samples/ref-08_rooftop-want-some-company.jpg) (*Rio & Libby rooftop*), `2` sprite test `9/10` (`gemma_tactile_listening.png`, `cap_tactile_listening.png`), và [BP-53](../visual-references/samples/ui-ref-01_organic-scrapbook-summary.jpg) / [BP-54](../visual-references/samples/ui-ref-02_4-template-organic-sheet.jpg).
-> **Hợp đồng dữ liệu máy đọc:** [manifest.json](manifest.json).
+> **Bảng kiểm Pilot 01 đã tách (`27` assets):** [contact-sheet-pilot01.png](contact-sheet-pilot01.png) · **Hợp đồng máy đọc:** [manifest.json](manifest.json).
 
-## 1. Tám Nhóm Tài sản Bắt buộc (`8 Categories`)
+## 1. Phân tầng Tài nguyên (`Ưu tiên rõ mục đích` vs `Bổ trợ tùy chọn`)
 
-| Mã nhóm | Thư mục | Nội dung | Phạm vi `Pilot 01` |
+* **Nhóm ưu tiên có mục đích điều khiển rõ ràng:** Character sprites (`Mode B`), Environment backgrounds, Foreground occlusion layers (`cafe_table_foreground.png`), Dynamic speech/dialogue surfaces (`pl01_dialogue_strip.png`), Brand mastheads (`08_brand_identity/`), Comic motion effects (`vidkit.comic`), Dynamic highlights, và Typography system ([Resources/Fonts](../../../../../Resources/Fonts/README.md): `Kalam Bold`, `Caveat`, `Nunito Sans`, `Fraunces`).
+* **Nhóm bổ trợ tùy chọn (không bắt buộc ghép vào mọi màn hình):** Giấy xé (`01_paper_surfaces/`), khung Polaroid / thẻ lịch / washi tape (`02_scrapbook_components/`), icon (`04_illustrated_icons/`), họa tiết nhân vật (`05_character_kits/`). Chỉ dùng khi màn hình chọn `Approach B` hoặc `Approach C` trong [Shared-Presentation-Design-System.md §9](../Shared-Presentation-Design-System.md#9-rà-soát-phương-thức-sản-xuất-approach-abc-cho-wave-1--wave-2).
+
+| Mã nhóm | Thư mục | Nội dung | Trạng thái `Pilot 01` |
 | :--- | :--- | :--- | :--- |
-| `01` | `01_paper_surfaces/` | Giấy nền lì `#F3E9D9`, giấy kẻ ô vuông *Cap*, giấy xé ngang/dọc, dải giấy tiêu đề | Bắt buộc |
-| `02` | `02_scrapbook_components/` | Băng dính `washi tape`, ghim giấy, khung `Polaroid` rỗng, gáy sổ lò xo, thẻ lịch vẽ tay | Bắt buộc |
+| `01` | `01_paper_surfaces/` | Giấy xé ngang/trung bình (`paper_cream_strip_wide/medium.png`) | Đã tách (`2` file) |
+| `02` | `02_scrapbook_components/` | Khung `Polaroid` rỗng lòng (`polaroid_frame_blank.png`), thẻ lịch `Before/After` | Đã tách (`3` file) |
 | `03` | `03_typography_lettering/` | Bộ `4` font chính thức tại [Resources/Fonts](../../../../../Resources/Fonts/README.md) (`Kalam Bold`, `Caveat`, `Nunito Sans`, `Fraunces`) | Đã tải & kiểm chứng |
-| `04` | `04_illustrated_icons/` | Sticker/icon nét mực tay (*calendar, umbrella, popcorn, coffee, signpost, laptop, headphones, notebook*) | Bắt buộc |
-| `05` | `05_character_kits/` | Bộ họa tiết riêng theo nhân vật (**ưu tiên `gemma/` & `cap/`** cho `Pilot 01`; `4` nhân vật còn lại làm sau) | `Gemma + Cap` |
-| `06` | `06_comic_dialogue/` | Bong bóng thoại hữu cơ, thanh thoại giấy xé `PL-01`, vệt bút dạ & gạch chân nét mực | Bắt buộc |
-| `07` | `07_foreground_compositing/` | Lớp tiền cảnh che phủ (*Foreground Café Table Occlusion*: bàn gỗ, 2 tách cà phê, bình hoa) | Bắt buộc (`PL-01`) |
-| `08` | `08_brand_identity/` | Chữ vẽ tay cố định thương hiệu (*The Corner Notebook*, *The Corner Stories*) sạch nền alpha | Bắt buộc |
+| `04` | `04_illustrated_icons/` | `8` sticker/icon nét mực tay (*calendar, umbrella, popcorn, coffee, signpost, laptop, headphones, notebook*) | Đã tách (`8` file) |
+| `05` | `05_character_kits/` | Bộ họa tiết `gemma/` (`5` file) & `cap/` (`5` file) — chỉ mở rộng `4` nhân vật còn lại khi có tập dùng | Đã tách (`10` file) |
+| `06` | `06_comic_dialogue/` | Thanh thoại giấy xé `PL-01` (`pl01_dialogue_strip.png`) | Đã tách (`1` file) |
+| `07` | `07_foreground_compositing/` | Lớp bàn café tiền cảnh `PL-01` (`cafe_table_foreground.png`) | Đã tách (`1` file) |
+| `08` | `08_brand_identity/` | *The Corner Notebook* & *The Corner Stories* (`2` file) | Đã tách (`2` file) |
 
 ## 2. Quy tắc Kỹ thuật cho Mọi Asset
 1. **Không nướng chữ động vào ảnh:** Asset trang trí không chứa chữ học tập động (`phrase`, `meaning_en`, `Episode nn`). Chữ cố định chỉ cho phép ở `08_brand_identity`.
