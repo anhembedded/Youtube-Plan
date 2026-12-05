@@ -22,8 +22,8 @@
 ## 2. Sơ đồ
 ```mermaid
 flowchart TD
-  P["project.json + scenes.json"] --> C["1. video-check: đầu vào, sổ tài sản"]
-  C --> S["2. video-subtitles: làm lại khi cũ"]
+  P["project.json + timeline.json"] --> C["1. video-check: đầu vào, sổ tài sản"]
+  C --> S["2. phụ đề: bước dựng tự viết từ chữ của các câu thoại"]
   S --> B["3. video-build: dựng cảnh, lint, trộn tiếng, dựng khung, kiểm tệp"]
   B --> R["4. video-review: bảng kiểm, tờ ghép"]
   R --> M["5. build-manifest.json: mã băm đầu vào, số đo đầu ra"]
@@ -39,9 +39,9 @@ classDiagram
   BuildManifest <|-- JsonBuildManifest
   ProjectChecker <|-- FileProjectChecker
   ProjectLoader <|-- JsonProjectLoader
-  VideoBuilder <|-- ProjectVideoBuilder
+  VideoBuilder <|-- TimelineVideoBuilder
   JsonBuildManifest o-- Clock
-  ProjectVideoBuilder o-- LevelMeter
+  TimelineVideoBuilder o-- LevelMeter
 ```
 
 ## 3. Hợp đồng công khai (phần mới ở EPIC-009U)
@@ -49,10 +49,9 @@ classDiagram
 | :--- | :--- | :--- | :--- |
 | `BuildManifest` (cổng) | `write`, `check` | `write` ghi `build-manifest.json` cạnh `project.json`; `check` báo bản dựng cũ so với đầu vào, giản đồ lạ hay tệp hỏng; không có manifest thì không có phát hiện | `Finding` (`MANIFEST-STALE`, `MANIFEST-SCHEMA`, `MANIFEST-INVALID`) |
 | `JsonBuildManifest(repo_root, clock)` | | giản đồ 1: dự án, thời gian, đầu vào (`script`, `voice`, `subtitles`, `scenes`, `project`) mỗi cái một đường dẫn từ gốc repo viết bằng `/` và 12 ký tự băm SHA-256; đầu ra (tên tệp, `kept_in_repo` sai, cỡ, độ dài, LUFS, đỉnh, băm); `sampler` (tên lớp bộ lấy mẫu đã dùng, EPIC-016I); số `FLAG` và `REVIEW`. Tệp văn bản băm sau khi đổi `\\r\\n` thành `\\n` nên checkout Windows không làm manifest cũ giả. So mã băm, không so giờ: đúng trên mọi máy. Đường dẫn có `\\` đọc như `/` | |
-| `ProjectVideoBuilder(..., meter)` | `build(project)` | thêm: `voice_mean_db` bỏ trống thì đo tệp giọng; `sound_levels` chỉ ghi độ lệch thì đo tệp tiếng động; bảng đầy đủ không cần máy đo | `VidkitError` nêu tệp và cảnh khi cần đo mà không có máy đo |
+| `TimelineVideoBuilder(..., meter)` (từ EPIC-041G là bộ dựng duy nhất; bộ dựng `scenes.json` cũ chỉ còn trong `tests/fakes/scene_file_builder.py`) | `build(project)` | thêm: `voice_mean_db` bỏ trống thì đo tệp giọng; `sound_levels` chỉ ghi độ lệch thì đo tệp tiếng động; bảng đầy đủ không cần máy đo | `VidkitError` nêu tệp và cảnh khi cần đo mà không có máy đo |
 | Lệnh `video-make` | `run_video_make(args, workers)` | năm bước, dừng ở bước đầu tiên hỏng; thoát 1 khi bước hỏng hay có hàng kiểm `FLAG` | |
 | `NextStepAdvisor` (cổng), `FileNextStepAdvisor(checker, manifests, reader)`, `NextStep` | `advise(project)`: giai đoạn đầu tiên chưa xong và việc kế tiếp (lệnh `video-next`, VK-55); không sửa tệp | `VidkitError` khi kịch bản không đọc được được báo thành bước, không ném |
-| `ProjectScaffolder` (cổng), `FileProjectScaffolder(repo_root)` | `create(ScaffoldRequest)`: tạo `produce/VP-nnn_<ngôn ngữ>/` (số kế tiếp chưa dùng của kho, không tính số mẫu từ 900) với `project.json` (đầu vào theo quy ước, đường dẫn `/`), `scenes.json` rỗng hoặc `inputs.scenes` dùng chung (`--like`), `README.md`, và thêm hàng vào `Videos/README.md` của ngách; lệnh `video-new`. VK-53 | `VidkitError` khi thiếu thư mục video, không đọc được ngách, hay thiếu `scenes.json` của dự án dùng chung |
 | `add_encoder_argument(parser)`, `make_encoder(args, profile, chooser)` | | thêm tuỳ chọn `--encoder` (`auto`, `cpu`, `nvenc`, `amf`, `qsv`) cho các lệnh dựng (`video-build`, `video-make`, `video-scene`); `make_encoder` chuyển qua `EncoderChooser` để chọn bộ mã hóa phần cứng hoặc lùi về CPU (EPIC-014D, D-116) | |
 | `add_acceleration_argument(parser)`, `make_sampler(accel, quality)`, `make_blender(accel)` | | thêm tuỳ chọn `--accel` (`auto`, `fast`, `pillow`) cho các lệnh dựng (`video-build`, `video-make`, `video-scene`); `--quality final` luôn dùng bộ lấy mẫu chuẩn `CvCubicSampler` (`cv2.INTER_CUBIC`, D-146) và ném `VidkitError` nếu thiếu `cv2`; bản nháp (`sample`) chọn `CvCubicSampler` hoặc `PaddedLanczosSampler` (EPIC-014E, EPIC-016I, D-116, D-146) | |
 | `workers_for(cores, requested=None)` | | tính số worker mặc định hợp lý theo nhân vật lý và chừa luồng cho bộ mã hóa: `cores - 1` khi `cores <= 4`, `cores // 2` khi nhiều luồng SMT; `--workers` ghi đè (EPIC-014C, D-116) | |
@@ -73,7 +72,6 @@ classDiagram
 | `RunEstimator` (cổng), `StandardRunEstimator`; `RunHistory` (cổng), `JsonlRunHistory`; `RunEstimate` | `estimate(built, quality, encoder, workers, history)` trả `RunEstimate` `{seconds, method, parts}`: `history` nhân từng pha của lần dựng gần nhất cùng `quality`, `encoder`, cỡ khung với tỉ lệ số khung (`render and encode` thêm tỉ lệ số tiến trình); không có lần dựng khớp thì `method` là `none`, `seconds` là `None` (D-195; thời gian còn lại do `FrameSceneRenderer` in trong lúc vẽ). `JsonlRunHistory(<output>/run-times.jsonl)`: `latest`, `append`. `video-build` chọn bộ mã hóa thật (`choose_codec`) trước khi ước lượng, ghi khóa `estimate` qua `Reporter.record_data`, thêm một dòng sổ sau khi dựng; `--estimate-only` thoát trước pha trộn âm (VK-112) | Không vẽ khung nào để ước lượng (D-195: ba cách lấy mẫu đều lệch đến vài lần, TASK-024) |
 | `video_sound_cli.py`, `scene_sound_report.py`, `SceneSound`, `SoundOptions` | `video-sound`: dựng cảnh (không vẽ), `classify` cue theo tệp, trộn ba lần qua `SoundMixer` (đủ có `built.loudness`, giọng và nhạc `loudness=None`) vào `<output>/sound/`, `measure_scenes` đo từng cảnh qua `MediaMeter.levels_between`, `mean_between` và `silence`, `sound_findings` ra `SOUND-UNDER`, `SOUND-SILENCE`; ghi khóa `sound` qua `Reporter.record_data` (VK-110) | `VidkitError` khi một cue không phải giọng, nhạc hay tiếng động của tệp cảnh |
 | `EnvironmentProbe` (cổng), `SystemEnvironmentProbe`; `ToolRunner` (cổng), `SubprocessToolRunner`; `video_doctor_cli.py` | `rows(project=None)` trả `ENV-1`...`ENV-12` (`ENV-12`: phông của gói, chỉ với dự án) và `motion_ready()`; công cụ ngoài chạy qua `ToolRunner`, `PIL.features`, hàm đọc mô-đun và bộ chọn mã hóa đều tiêm được nên test thay bằng giả; `StandardCheckCommand` đọc `motions` từ tệp cảnh (JSON, không dựng) và gọi `motion_ready()` để báo `CHECK-MOTION-DEPS` (VK-111) | `VidkitError` khi không đọc được dự án; hàng `FLAG` không phải lỗi mà là kết quả |
-| `FrameDiff` (cổng), `PillowFrameDiff` | `measure(a, b) -> (mean, changed)`: độ lệch tuyệt đối trung bình ba kênh (0 đến 255) và tỉ lệ điểm ảnh khác nhau ở bất kỳ kênh nào (ngưỡng 0); `video-frame --compare` dựng hai bản (bản cũ thay `scenes` như `--scenes`), vẽ cùng giây, ghép tờ hai cột qua `GridSheetMaker.tile` (VK-109) | `ValueError` khi khác cỡ |
 | `frame_inspector.frame_info`, `LayerOrigin`, `LayerInfo`, `FrameInfo` (`models/frame_info.py`) | `video-frame --info`: `FrameInfo` mỗi giây từ `BuiltVideo.origins`, `qa.items` và `qa.ink_rects` (VK-107); `SceneSpec.origin` (tệp tuyệt đối, pointer, cờ `$lang`; không tính vào so sánh) do `SceneFileReader` điền từ `resolve_includes`; `ProjectVideoBuilder` đổi tệp sang dạng tính từ thư mục dự án (`relative_origins`) | `ValueError` không; lỗi cờ là `VidkitError` có `fix` |
 | Mô hình tệp cảnh (`SceneFileSpec`, `SceneSpec`...) | `models/scene_model.py` | Các kiểu giá trị bất biến đại diện cho toàn bộ tệp cảnh, thay thế 136 chỗ đọc `dict` thô; 17 họ hiệu ứng có lớp tùy chọn có kiểu (`PushLayerSpec`, `PanLayerSpec`...) và giá trị mặc định tập trung (EPIC-016D, CR-5) | |
 
@@ -82,7 +80,7 @@ Tất cả mô-đun qua gói gốc. Không mô-đun nào nhập `project` (kiể
 
 ## 5. Hành vi chính
 1. **Khóa theo đầu vào, không theo video.** Video không nằm trong Git (D-056) và hai máy dựng ra hai tệp khác byte (phiên bản ffmpeg khác nhau), nên manifest ghi mã băm của đầu vào và số đo của đầu ra; mã băm của video chỉ để nhận biết bản đã kiểm.
-2. **Một lệnh, nhiều bước tách được.** `video-make` gọi đúng các hàm của `video-check`, `video-subtitles`, `video-build` và `video-review`, nên mỗi bước chạy riêng được và có test riêng.
+2. **Một lệnh, nhiều bước tách được.** `video-make` gọi đúng các hàm của `video-check`, `video-build` và `video-review`, nên mỗi bước chạy riêng được và có test riêng.
 3. **Đo thay bảng tay.** Mức giọng và tiếng động có thể bỏ khỏi `scenes.json`: cổng `LevelMeter` đo.
 
 ## 6. Lỗi

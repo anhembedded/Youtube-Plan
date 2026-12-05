@@ -113,9 +113,8 @@ class CheckOptions:
 
 @dataclass(frozen=True)
 class SoundOptions:
-    """Options for `video-sound`: the project, an alternative scene file, and the margin (dB) `SOUND-UNDER` allows below the pack's bed limit (`None`: the tool's default)."""
+    """Options for `video-sound`: the project and the margin (dB) `SOUND-UNDER` allows below the pack's bed limit (`None`: the tool's default)."""
     folder: Path
-    scenes: Path | None = None
     repo: Path | None = None
     under_margin_db: float | None = None
 
@@ -136,7 +135,6 @@ class FrameOptions:
     repo: Path | None = None
     accel: str = "auto"
     motion: MotionSettings = field(default_factory=MotionSettings)
-    scenes: Path | None = None
     start: float | None = None
     end: float | None = None
     every: float | None = None
@@ -148,7 +146,6 @@ class FrameOptions:
     max_frames: int = 60
     info: bool = False
     no_image: bool = False
-    compare: Path | None = None
 
 
 @dataclass(frozen=True)

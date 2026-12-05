@@ -1,7 +1,7 @@
 # EPIC-041 — Tracking
 
 - **Epic:** [README](README.md)
-- **Status:** 🟡 In progress
+- **Status:** ✅ Done (2026-12-05)
 - **Target completion:** None — không có deadline ([Clarify §5.1](../../../Docs/Project-Management/Initiation-phase/Clarify/Clarify.md), C4)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -26,7 +26,7 @@ gantt
     EPIC-041C Wire into project            :done,    c, after d, 1d
     EPIC-041E Rebuild Pilot 01 long EN   :done,    e, after c, 1d
     EPIC-041F Docs and code review       :done,    f, after e, 1d
-    EPIC-041G Remove scenes.json path    :         g, after f, 2d
+    EPIC-041G Remove scenes.json path    :done,    g, after f, 1d
     Exit check                           :milestone, m1, after g, 0d
 ```
 
@@ -42,7 +42,7 @@ gantt
 | [EPIC-041D](completed/EPIC-041D_timeline-lint-and-report.md) | Luật `TL-nn` và bảng | `main` | 🟡 | ✅ Done | 2026-12-04 |
 | [EPIC-041E](completed/EPIC-041E_rebuild-pilot01-long-en.md) | Dựng lại bản dài EN Pilot 01 | `main` | 🔴 | ✅ Done | 2026-12-04 |
 | [EPIC-041F](completed/EPIC-041F_docs-and-code-review.md) | Tài liệu, kỹ năng, rà soát mã | `main` | 🟡 | ✅ Done | 2026-12-04 |
-| [EPIC-041G](incomplete/EPIC-041G_remove-scenes-json-path.md) | Gỡ đường `scenes.json` | `main` | 🟡 | 🔵 Planned | — |
+| [EPIC-041G](completed/EPIC-041G_remove-scenes-json-path.md) | Gỡ đường `scenes.json` | `main` | 🟡 | ✅ Done | 2026-12-05 |
 
 ---
 

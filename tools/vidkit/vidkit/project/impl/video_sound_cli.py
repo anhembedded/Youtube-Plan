@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import argparse
-from dataclasses import replace
 from pathlib import Path
 
 from vidkit.core import SoundCue, SoundMixer, VidkitError
@@ -18,7 +17,6 @@ from .json_project_loader import JsonProjectLoader
 from .output_mode import add_json_argument
 from .repo_root import find_repo_root, repo_or_report
 from .subprocess_tool_runner import SubprocessToolRunner
-from .scene_file_reader import SceneFileReader
 from .scene_sound_report import DEFAULT_UNDER_MARGIN_DB, classify, cue_row, measure_scenes, sound_findings, table_lines
 from .video_build_cli import compose_video
 
@@ -32,7 +30,6 @@ def add_sound_arguments(parser: argparse.ArgumentParser) -> None:
     4.0
     """
     parser.add_argument("folder", type=Path, help="the project folder")
-    parser.add_argument("--scenes", type=Path, default=None, help="read this scene file instead of the project's")
     parser.add_argument("--under-margin", dest="under_margin", type=float, default=None, help=f"dB of slack below the niche pack's lower bed limit before SOUND-UNDER (default {DEFAULT_UNDER_MARGIN_DB:g}: the mean level of a scene moves a few dB)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     add_json_argument(parser)
@@ -73,13 +70,9 @@ class StandardSoundCommand(SoundCommand):
         try:
             repo = options.repo or self._repo_finder(options.folder)
             project = self._project_loader.load(options.folder)
-            if options.scenes is not None:
-                if not options.scenes.is_file():
-                    raise VidkitError(f"scene file not found: {options.scenes}", file=str(options.scenes), fix="pass an existing scenes.json path to --scenes")
-                project = replace(project, scenes=options.scenes.resolve())
             pack = self._pack_loader.load(project.niche)
             built, _, _ = compose_video(project, pack, reporter=self._reporter)
-            spec = getattr(built, "scene_file", None) or SceneFileReader().read(Path(project.scenes or project.folder / "scenes.json"), project.lang)
+            spec = built.scene_file
             rows = [(cue, kind, cue_row(cue, kind, built.seconds, self._length(cue))) for cue in built.cues for kind in [classify(cue, project, spec)]]
             mixes = self._mix(built, rows, project.output / "sound", project.name)
             scenes = measure_scenes(self._meter, mixes, built.scene_spans, rows, built.seconds, pack.review.silence_seconds, pack.review.silence_noise_db)
@@ -104,7 +97,7 @@ def run_video_sound(args: argparse.Namespace, reporter=None) -> int:
     >>> run_video_sound.__name__
     'run_video_sound'
     """
-    options = SoundOptions(args.folder, getattr(args, "scenes", None), getattr(args, "repo", None), getattr(args, "under_margin", None))
+    options = SoundOptions(args.folder, getattr(args, "repo", None), getattr(args, "under_margin", None))
     reporter = reporter or ConsoleReporter()
     repo = repo_or_report(options.repo, options.folder, reporter)
     if repo is None:
