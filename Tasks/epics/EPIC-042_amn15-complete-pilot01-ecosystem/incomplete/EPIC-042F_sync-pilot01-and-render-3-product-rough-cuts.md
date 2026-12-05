@@ -9,7 +9,7 @@
 **Size:** L — Nâng cấp hồ sơ `Pilot 01` (`04 v1.3`, `05 v2.2`, `06 v2.3`), điền `episode-learning.json`, và dựng `3` rough cuts
 **Epic:** [EPIC-042](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-042D](EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md), [EPIC-042E](EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md)
+**Depends on:** [EPIC-042D](../completed/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md), [EPIC-042E](EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md)
 
 ---
 

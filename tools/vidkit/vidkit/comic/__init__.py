@@ -1,4 +1,4 @@
-"""comic: pure Master-Frame-First comic visual grammar for `vidkit` (D-207, VK-156..161)."""
+"""comic: pure Master-Frame-First comic visual grammar for `vidkit` (D-207, VK-156..161, VK-170..171)."""
 from .contracts import (
     CharacterBundleSource,
     ComicFxEffect,
@@ -12,7 +12,9 @@ from .impl import (
     ComicSfxTextLayer,
     DeadpanHoldLayer,
     DiagonalSplitLayer,
+    DirectionalSpeedLinesLayer,
     ExtractedBubbleOverlayLayer,
+    ImpactBurstLayer,
     ImpactFrameLayer,
     InsetPanelLayer,
     ManpuOverlayLayer,
@@ -21,8 +23,10 @@ from .impl import (
     PanelBreakingLayer,
     PillowLayerDecomposer,
     PolygonPanelLayout,
+    RadialFocusLinesLayer,
     SpeedLinesLayer,
     VectorSpeechBubbleLayer,
+    VerticalGloomLinesLayer,
 )
 from .models import (
     CharacterBundle,
@@ -37,6 +41,7 @@ from .models import (
     SfxTextSpec,
     SignatureFxPreset,
     SpeechBubbleSpec,
+    SplitKeyframe,
 )
 
 __all__ = [
@@ -51,7 +56,9 @@ __all__ = [
     "ComicSpeechRenderer",
     "DeadpanHoldLayer",
     "DiagonalSplitLayer",
+    "DirectionalSpeedLinesLayer",
     "ExtractedBubbleOverlayLayer",
+    "ImpactBurstLayer",
     "ImpactFrameLayer",
     "InsetPanelLayer",
     "LayerDecomposer",
@@ -68,9 +75,12 @@ __all__ = [
     "PillowLayerDecomposer",
     "PolygonPanelLayout",
     "PolygonPoint",
+    "RadialFocusLinesLayer",
     "SfxTextSpec",
     "SignatureFxPreset",
     "SpeechBubbleSpec",
     "SpeedLinesLayer",
+    "SplitKeyframe",
     "VectorSpeechBubbleLayer",
+    "VerticalGloomLinesLayer",
 ]

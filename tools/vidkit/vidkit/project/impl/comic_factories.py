@@ -6,7 +6,9 @@ from vidkit.comic import (
     ComicSfxTextLayer,
     DeadpanHoldLayer,
     DiagonalSplitLayer,
+    DirectionalSpeedLinesLayer,
     ExtractedBubbleOverlayLayer,
+    ImpactBurstLayer,
     ImpactFrameLayer,
     InsetPanelLayer,
     ManpuAnchorSpec,
@@ -16,10 +18,13 @@ from vidkit.comic import (
     PanelSpec,
     PolygonPanelLayout,
     PolygonPoint,
+    RadialFocusLinesLayer,
     SfxTextSpec,
     SpeedLinesLayer,
     SpeechBubbleSpec,
+    SplitKeyframe,
     VectorSpeechBubbleLayer,
+    VerticalGloomLinesLayer,
 )
 from vidkit.core import Span, VidkitError
 from vidkit.scene import Layer
@@ -83,6 +88,18 @@ class ComicPanelFactory(LayerFactory):
         return panel
 
     @staticmethod
+    def _split_keys(raw: dict, scope: SceneScope) -> tuple[SplitKeyframe, ...]:
+        items = raw.get("split_keys")
+        if items is None:
+            return ()
+        if not isinstance(items, (list, tuple)) or not items:
+            raise _fail("comic-panel", scope, f"has invalid `split_keys` {items!r}", "write `split_keys` as [{'at': s, 'split_top_x': x0, 'split_bottom_x': x1}, ...]")
+        try:
+            return tuple(SplitKeyframe.from_mapping(item) for item in items)
+        except VidkitError as exc:
+            raise VidkitError(exc.message, scene=scope.name, fix=exc.fix) from exc
+
+    @staticmethod
     def _split(raw: dict, scope: SceneScope, span: Span, source: str) -> Layer:
         names = raw.get("pictures")
         if not isinstance(names, (list, tuple)) or len(names) != 2:
@@ -91,7 +108,8 @@ class ComicPanelFactory(LayerFactory):
         opts.setdefault("split_top_x", 0.5)
         opts.setdefault("split_bottom_x", 0.5)
         try:
-            return DiagonalSplitLayer(lookup(scope.pictures, names[0], "picture", scope), lookup(scope.pictures, names[1], "picture", scope), span=span, source=source, **opts)
+            split_keys = ComicPanelFactory._split_keys(raw, scope)
+            return DiagonalSplitLayer(lookup(scope.pictures, names[0], "picture", scope), lookup(scope.pictures, names[1], "picture", scope), span=span, source=source, split_keys=split_keys, **opts)
         except VidkitError as exc:
             raise VidkitError(exc.message, scene=scope.name, fix=exc.fix) from exc
 
@@ -187,19 +205,41 @@ class ComicManpuFactory(LayerFactory):
             raise VidkitError(exc.message, scene=scope.name, fix=exc.fix) from exc
 
 
+def _parse_count(value: object, scope: SceneScope) -> int:
+    try:
+        return int(value)
+    except (TypeError, ValueError) as exc:
+        raise _fail("comic-fx", scope, f"has invalid `count` {value!r}", "write `count` as an integer") from exc
+
+
 class ComicFxFactory(LayerFactory):
-    """`comic-fx`: a signature effect: `speed_lines`, `impact_frame`, `color_shift` or `deadpan_hold` (a silent hold the QA rule protects)."""
+    """`comic-fx`: a signature effect: `speed_lines`, `radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_burst`, `impact_frame`, `color_shift` or `deadpan_hold`."""
 
     def make(self, spec: BaseLayerSpec | dict, scope: SceneScope) -> Layer:
         raw, kind = _spec(spec).extra, str(_spec(spec).extra.get("kind", ""))
         span = span_of(_spec(spec), scope)
+        common_opt = {"disruptive": bool(raw["disruptive"])} if "disruptive" in raw else {}
+        cnt = {"count": _parse_count(raw["count"], scope)} if "count" in raw else {}
         if kind == "speed_lines":
             opts = options_of(raw, scope, pairs=("center_ratio",), colours=("colour",))
-            return SpeedLinesLayer(span, **opts, **({"count": int(raw["count"])} if "count" in raw else {}))
+            return SpeedLinesLayer(span, **opts, **cnt)
+        if kind == "radial_focus_lines":
+            opts = options_of(raw, scope, numbers=("inner_radius_ratio", "outer_radius_ratio", "opacity", "fade_in_seconds", "fade_out_seconds"), pairs=("center_ratio",), colours=("colour",))
+            return RadialFocusLinesLayer(span, **opts, **common_opt, **cnt, **({"taper": bool(raw["taper"])} if "taper" in raw else {}))
+        if kind == "gloom_lines":
+            opts = options_of(raw, scope, numbers=("opacity", "drift_ratio", "fade_in_seconds", "fade_out_seconds"), colours=("colour",))
+            region = _ratios(raw.get("region_ratio"), "region_ratio", 4, scope, "comic-fx")
+            return VerticalGloomLinesLayer(span, **opts, **common_opt, **({"region_ratio": region} if region is not None else {}), **cnt)
+        if kind == "directional_lines":
+            opts = options_of(raw, scope, numbers=("angle_deg", "opacity", "scroll_speed_ratio", "fade_in_seconds", "fade_out_seconds"), colours=("colour",))
+            return DirectionalSpeedLinesLayer(span, **opts, **common_opt, **cnt, **({"taper": bool(raw["taper"])} if "taper" in raw else {}))
+        if kind == "impact_burst":
+            opts = options_of(raw, scope, numbers=("inner_radius_ratio", "outer_radius_ratio", "opacity", "fade_in_seconds", "fade_out_seconds"), pairs=("center_ratio",), colours=("colour",))
+            return ImpactBurstLayer(span, **opts, **common_opt, **cnt, **({"taper": bool(raw["taper"])} if "taper" in raw else {}))
         if kind == "impact_frame":
             return ImpactFrameLayer(span, **options_of(raw, scope, numbers=("opacity",), colours=("flash_colour",)))
         if kind == "color_shift":
-            return ColorShiftLayer(span, **options_of(raw, scope, numbers=("opacity",), colours=("tint_colour",)), **({"disruptive": bool(raw["disruptive"])} if "disruptive" in raw else {}))
+            return ColorShiftLayer(span, **options_of(raw, scope, numbers=("opacity",), colours=("tint_colour",)), **common_opt)
         if kind == "deadpan_hold":
             return DeadpanHoldLayer(span, **options_of(raw, scope, numbers=("min_silence_seconds",)))
-        raise _fail("comic-fx", scope, f"has `kind` {kind!r}", "use `kind` speed_lines, impact_frame, color_shift or deadpan_hold")
+        raise _fail("comic-fx", scope, f"has `kind` {kind!r}", "use `kind` speed_lines, radial_focus_lines, gloom_lines, directional_lines, impact_burst, impact_frame, color_shift or deadpan_hold")

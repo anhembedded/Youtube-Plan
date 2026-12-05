@@ -62,6 +62,7 @@ DATA_ALLOWLIST = {
     "core.VidkitError": "exception", "assets.AssetError": "exception", "assets.FontNotFound": "exception",
     "assets.ImageTooLarge": "exception", "media.MediaError": "exception", "media.ToolNotFound": "exception", "qa.LintFailed": "exception", "qa.CheckFailed": "exception", "qa.QaError": "exception", "scene.SceneError": "exception", "render.RenderError": "exception", "audio.AudioError": "exception", "scene.UnfingerprintableError": "exception (EPIC-039D, VK-145)",
     "comic.PolygonPoint": "immutable value (EPIC-040C, VK-156; owner SRC-552)",
+    "comic.SplitKeyframe": "immutable value (EPIC-042D, VK-170; owner 2026-12-05)",
     "comic.PanelSpec": "immutable value (EPIC-040C, VK-156; owner SRC-552)",
     "comic.LayerRegion": "immutable value (EPIC-040C, VK-157; owner SRC-552)",
     "comic.MasterFrameSpec": "immutable value (EPIC-040C, VK-157; owner SRC-552)",

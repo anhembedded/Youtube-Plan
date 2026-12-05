@@ -9,6 +9,12 @@ from .opencv_decomposer import OpenCvLayerDecomposer
 from .panel_breaking import PanelBreakingLayer
 from .pillow_decomposer import PillowLayerDecomposer
 from .polygon_panel import PolygonPanelLayout
+from .manga_fx import (
+    DirectionalSpeedLinesLayer,
+    ImpactBurstLayer,
+    RadialFocusLinesLayer,
+    VerticalGloomLinesLayer,
+)
 from .signature_fx import ColorShiftLayer, DeadpanHoldLayer, ImpactFrameLayer, SpeedLinesLayer
 from .vector_speech_bubble import VectorSpeechBubbleLayer
 
@@ -17,7 +23,9 @@ __all__ = [
     "ComicSfxTextLayer",
     "DeadpanHoldLayer",
     "DiagonalSplitLayer",
+    "DirectionalSpeedLinesLayer",
     "ExtractedBubbleOverlayLayer",
+    "ImpactBurstLayer",
     "ImpactFrameLayer",
     "InsetPanelLayer",
     "ManpuOverlayLayer",
@@ -26,6 +34,8 @@ __all__ = [
     "PanelBreakingLayer",
     "PillowLayerDecomposer",
     "PolygonPanelLayout",
+    "RadialFocusLinesLayer",
     "SpeedLinesLayer",
     "VectorSpeechBubbleLayer",
+    "VerticalGloomLinesLayer",
 ]

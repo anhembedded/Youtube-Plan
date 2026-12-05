@@ -12,7 +12,9 @@ from vidkit.comic import (
     ComicSpeechRenderer,
     DeadpanHoldLayer,
     DiagonalSplitLayer,
+    DirectionalSpeedLinesLayer,
     ExtractedBubbleOverlayLayer,
+    ImpactBurstLayer,
     ImpactFrameLayer,
     InsetPanelLayer,
     LayerDecomposer,
@@ -29,10 +31,12 @@ from vidkit.comic import (
     PillowLayerDecomposer,
     PolygonPanelLayout,
     PolygonPoint,
+    RadialFocusLinesLayer,
     SfxTextSpec,
     SpeechBubbleSpec,
     SpeedLinesLayer,
     VectorSpeechBubbleLayer,
+    VerticalGloomLinesLayer,
 )
 from vidkit.core import Picture, PillowCanvas, Span
 from vidkit.scene import Layer, LayerKind
@@ -118,6 +122,10 @@ class TestComicLayerContracts(unittest.TestCase):
         fx_samples = {
             ManpuOverlayLayer: lambda: ManpuOverlayLayer(ManpuAnchorSpec("sweat"), _SPAN),
             SpeedLinesLayer: lambda: SpeedLinesLayer(_SPAN),
+            RadialFocusLinesLayer: lambda: RadialFocusLinesLayer(_SPAN),
+            VerticalGloomLinesLayer: lambda: VerticalGloomLinesLayer(_SPAN),
+            DirectionalSpeedLinesLayer: lambda: DirectionalSpeedLinesLayer(_SPAN),
+            ImpactBurstLayer: lambda: ImpactBurstLayer(_SPAN),
             ImpactFrameLayer: lambda: ImpactFrameLayer(_SPAN),
             ColorShiftLayer: lambda: ColorShiftLayer(_SPAN),
             DeadpanHoldLayer: lambda: DeadpanHoldLayer(_SPAN),

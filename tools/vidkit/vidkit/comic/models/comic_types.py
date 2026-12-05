@@ -20,6 +20,7 @@ __all__ = [
     "SfxTextSpec",
     "SignatureFxPreset",
     "SpeechBubbleSpec",
+    "SplitKeyframe",
 ]
 
 
@@ -49,8 +50,44 @@ class PolygonPoint:
 
 
 @dataclass(frozen=True)
+class SplitKeyframe:
+    """One deterministic keyframe for animated `DiagonalSplitLayer` (VK-170).
+
+    >>> SplitKeyframe(0.35, 0.48, 0.40).easing
+    'ease_in_out'
+    """
+
+    at: float
+    split_top_x: float
+    split_bottom_x: float
+    easing: Literal["linear", "ease_in", "ease_out", "ease_in_out"] = "ease_in_out"
+
+    @classmethod
+    def from_mapping(cls, raw: object) -> "SplitKeyframe":
+        """Build a `SplitKeyframe` from a JSON mapping (`VK-170`).
+
+        >>> SplitKeyframe.from_mapping({"at": 0.2, "split_top_x": 0.5, "split_bottom_x": 0.4}).split_top_x
+        0.5
+        """
+        if not isinstance(raw, dict) or not {"at", "split_top_x", "split_bottom_x"} <= raw.keys():
+            raise ComicError(f"incomplete split_keys entry {raw!r}", fix="include `at`, `split_top_x` and `split_bottom_x`")
+        try:
+            return cls(float(raw["at"]), float(raw["split_top_x"]), float(raw["split_bottom_x"]), str(raw.get("easing", "ease_in_out")))
+        except (TypeError, ValueError) as exc:
+            raise ComicError(f"invalid split_keys numeric value in {raw!r}: {exc}", fix="use numeric `at`, `split_top_x` and `split_bottom_x`") from exc
+
+    def __post_init__(self) -> None:
+        if self.at < 0:
+            raise ComicError(f"SplitKeyframe.at must be >= 0, got {self.at}", fix="use non-negative seconds from clip start")
+        if not (0.0 <= self.split_top_x <= 1.0 and 0.0 <= self.split_bottom_x <= 1.0):
+            raise ComicError("split_top_x and split_bottom_x must be in [0.0, 1.0]", fix="use normalized x ratios")
+        if self.easing not in {"linear", "ease_in", "ease_out", "ease_in_out"}:
+            raise ComicError(f"unsupported SplitKeyframe.easing {self.easing!r}", fix="use linear, ease_in, ease_out or ease_in_out")
+
+
+@dataclass(frozen=True)
 class PanelSpec:
-    """Polygon panel layout configuration on a MasterFrame (VK-156).
+    """Polygon panel layout configuration on a MasterFrame (VK-156, VK-170).
 
     >>> pts = (PolygonPoint(0.0, 0.0), PolygonPoint(1.0, 0.0), PolygonPoint(1.0, 1.0))
     >>> PanelSpec(kind="inset", polygon=pts).kind
@@ -64,6 +101,7 @@ class PanelSpec:
     gutter_colour: Colour = (20, 20, 24)
     enter_offset: tuple[float, float] = (0.0, 0.0)
     enter_seconds: float = 0.0
+    split_keys: tuple[SplitKeyframe, ...] = ()
 
     def __post_init__(self) -> None:
         if len(self.polygon) < 3:

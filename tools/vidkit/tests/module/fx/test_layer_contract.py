@@ -27,6 +27,10 @@ from vidkit.comic import (
     SfxTextSpec,
     SpeechBubbleSpec,
     SpeedLinesLayer,
+    RadialFocusLinesLayer,
+    VerticalGloomLinesLayer,
+    DirectionalSpeedLinesLayer,
+    ImpactBurstLayer,
     VectorSpeechBubbleLayer,
 )
 from vidkit.core import PillowBlender, PillowFrameBlender, SmoothStep, Span, TextStyle
@@ -89,6 +93,10 @@ SAMPLES = {ImageLayer: lambda: ImageLayer(make_picture(), SPAN, "The Met"), Text
            ComicSfxTextLayer: lambda: ComicSfxTextLayer(SfxTextSpec("SPLASH!", (0.5, 0.3)), Span(*SPAN)),
            ManpuOverlayLayer: lambda: ManpuOverlayLayer(ManpuAnchorSpec("sweat"), Span(*SPAN)),
            SpeedLinesLayer: lambda: SpeedLinesLayer(Span(*SPAN)),
+           RadialFocusLinesLayer: lambda: RadialFocusLinesLayer(Span(*SPAN)),
+           VerticalGloomLinesLayer: lambda: VerticalGloomLinesLayer(Span(*SPAN)),
+           DirectionalSpeedLinesLayer: lambda: DirectionalSpeedLinesLayer(Span(*SPAN)),
+           ImpactBurstLayer: lambda: ImpactBurstLayer(Span(*SPAN)),
            ImpactFrameLayer: lambda: ImpactFrameLayer(Span(*SPAN)),
            ColorShiftLayer: lambda: ColorShiftLayer(Span(*SPAN)),
            DeadpanHoldLayer: lambda: DeadpanHoldLayer(Span(*SPAN)),

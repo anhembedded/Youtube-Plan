@@ -26,7 +26,7 @@ gantt
     Phase 1 Gate (Design & Visual Sign-off):milestone, g1, after tC, 0d
 
     section Engineering and Templates
-    EPIC-042D PRO-014 Comic Motion in vidkit :       tD, after tB, 2d
+    EPIC-042D PRO-014 Comic Motion in vidkit :done,    tD, 2026-12-05, 1d
     EPIC-042E Templates & Mode B Starter     :       tE, after tB tC, 3d
     Phase 2 Gate (Engineering & Templates)   :milestone, g2, after tD tE, 0d
 
@@ -46,7 +46,7 @@ gantt
 | [EPIC-042A](completed/EPIC-042A_revise-channel-architecture-and-draft-design-system.md) | Channel Architecture (`Mode A/B/Hybrid`, `8` phần) & Shared Presentation Design System | `main` | 🟡 | ✅ Done | 2026-12-05 |
 | [EPIC-042B](completed/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md) | Contract `episode-learning.json` & SPEC `PRO-014` Comic Motion | `main` | 🟡 | ✅ Done | 2026-12-05 |
 | [EPIC-042C](incomplete/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & Owner Sign-off | `main` | 🔴 | 🟡 Active (`Wave 1`) | — |
-| [EPIC-042D](incomplete/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md) | Cài đặt `PRO-014` (`DiagonalSplit` động + `4` manga FX) trong `vidkit` | `main` | 🟡 | 🔵 Planned (`Draft`) | — |
+| [EPIC-042D](completed/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md) | Cài đặt `PRO-014` (`DiagonalSplit` động + `4` manga FX) trong `vidkit` | `main` | 🟡 | ✅ Done | 2026-12-05 |
 | [EPIC-042E](incomplete/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Cài đặt `TPL-01..08`, `BK-01..06`, `PL-01` & `Mode B Starter Pack` | `main` / `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042F](incomplete/EPIC-042F_sync-pilot01-and-render-3-product-rough-cuts.md) | Đồng bộ `Pilot 01` (`04/05/06/timeline`) & dựng `3` rough cuts | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042G](incomplete/EPIC-042G_review-qc-and-human-gates-for-pilot01.md) | Review độc lập (`QG-7`, `QG-BK`, `QG-PL`), `08_FINAL_QC` & `HG-2`/`HG-3` | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
@@ -60,6 +60,7 @@ gantt
 | :--- | :--- | :--- |
 | 2026-12-05 | Scaffold | Epic created from [D-214](../../../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md); `EPIC-042A` and `EPIC-042B` marked `Ready`. |
 | 2026-12-05 | `EPIC-042B` | Done — `episode-learning.schema.json`, `PRO-014` SPEC (`VK-170..171`), and `SplitKeyframe` (`DATA_ALLOWLIST`) approved by Owner (`PASS` in Independent Review); `EPIC-042D` unblocked. |
+| 2026-12-05 | `EPIC-042D` | Done — `DiagonalSplitLayer.split_keys`, `4` manga FX (`manga_fx.py`), `comic_factories.py`, `KEYS.md`/schemas updated; `comic` + `architecture` + `layer_contract` + `scene_schema` tests green after Independent Review fixes. |
 
 ---
 
