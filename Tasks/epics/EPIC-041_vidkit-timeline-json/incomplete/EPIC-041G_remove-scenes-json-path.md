@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — chi tiết sau thiết kế ở EPIC-041A
-**Readiness:** Draft — hợp đồng chi tiết viết khi EPIC-041E xong (cần mã thật để chỉ đúng tệp và dòng)
+**Readiness:** Blocked — chưa có nhãn git an toàn (xem Resume)
 **Source:** Owner, chat 2026-12-04 ([D-213](../../../../Docs/Decisions/D-213_accept-pro013-timeline-epic.md))
 **Risk:** 🟡 — xác định ở EPIC-041A
 **Size:** M — ước lượng lại ở EPIC-041A
@@ -70,3 +70,10 @@ Dùng D-211, D-213 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 
 ## Notes (written when done)
 —
+
+## Resume
+- **Kết quả kiểm gần nhất (2026-12-05):** A..F xong và đã vào `main` (`f1d9635`). Nhãn `vidkit-scenes-json-final` tạo được cục bộ nhưng đẩy lên remote bị từ chối hai lần (`unexpected disconnect`); `git ls-remote --tags origin` trống.
+- **Vì sao dừng:** gỡ đường `scenes.json` (khoảng 40 tệp mã, 88 tệp test) làm 12 video AMN-13 (21 dự án `scenes.json`, gồm `VP-021` chờ Owner kiểm điện thoại) chỉ dựng lại được từ một nhãn; chưa có nhãn bền thì không gỡ.
+- **Quyết định (2026-12-05, Owner: *"làm cách nào tốt nhất, không bắt tôi làm kỹ thuật"*):** giữ đường cũ đóng băng, không xóa; hai đường cùng chạy.
+- **Việc tiếp theo:** khi một nhãn đẩy lên được (hoặc các video AMN-13 đã đăng), tạo `vidkit-scenes-json-final` ở commit `f1d9635`, rồi gỡ theo `timeline.md` §6 và đặt `Readiness: Ready`.
+
