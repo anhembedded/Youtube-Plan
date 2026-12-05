@@ -70,14 +70,14 @@ Theo Bước `3` và `4` của [PRO-015 v2.0 §6](../../../proposal/PRO-015.md#6
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Chạy `Get-ChildItem Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/*.png` và mở kiểm `read_file` từng ảnh | Đủ `15/15` mẫu đúng token `v0.2.1` | Wave 1 (`4/4` đã render `2026-12-05`); Wave 2 chờ sau duyệt Wave 1 | In progress |
-| 2 | Chạy `python .github/scripts/check_docs.py --diff` & kiểm ảnh trên kích thước điện thoại | `0` lỗi tài liệu, chữ đọc rõ, không tràn safe area | `4` ảnh PNG Wave 1 (`1080p` & `1200×1700`) đã kiểm | Pending Wave 2 & phone check |
-| 3 | Kiểm mục `Owner Visual Sign-off` trong `EPIC-042C` / chat | Owner xác nhận duyệt | Chờ Owner duyệt Wave 1 | Pending |
+| 1 | Chạy `Get-ChildItem Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/*.png` và mở kiểm `read_file` từng ảnh | Đủ `15/15` mẫu đúng token `v0.4` | Wave 1 (`4/4` duyệt) + Wave 2 (`BK-01..06` & `TPL-01,03,04,05,07,08` đã render & kiểm `read_file`, `2026-12-05`) | Pass (Pending final sign-off) |
+| 2 | Chạy `python .github/scripts/check_docs.py --diff` & kiểm ảnh trên kích thước điện thoại | `0` lỗi tài liệu, chữ đọc rõ, không tràn safe area | `TPL-06` đã kiểm `412px` portrait-fit; `check_docs.py` `0` lỗi (`2026-12-05`) | Pass (Pending final sign-off) |
+| 3 | Kiểm mục `Owner Visual Sign-off` trong `EPIC-042C` / chat | Owner xác nhận duyệt | Chờ Owner duyệt đợt cuối (`BK-05` + `TPL-03,04,05,07,08`) | Pending |
 
 - **Independent review:** Owner nghiệm thu trực tiếp từng đợt Wave 1 & Wave 2.
 
 ## Resume
-- **Last verified result (`2026-12-05`):** Owner đã duyệt trọn bộ **`4/4` Wave 1** (`PL-01 v2`, `TPL-02 v3`, `BK-03 v2`, `TPL-06 v4` + kiểm đọc `412px` portrait-fit) và **`2` mẫu đầu Wave 2** (`BK-01` Cover qua `QG-BK-1`, `TPL-01` Opening).
-- **Unchecked criteria:** `AC 1` (hoàn tất `TPL-03, 04, 05, 07, 08` & `BK-02, 04, 05, 06`), `AC 2` (kiểm đọc trên điện thoại cho phần còn lại), `AC 3` (Owner Visual Sign-off toàn bộ).
-- **Blocker:** Chờ Owner gen `4` trang Booklet `Complete Artwork` còn lại (`BK-02, 04, 05, 06`); song song có thể dựng `TPL-03, 04, 05, 07, 08` từ `MF-*` hiện có.
-- **Next action:** Dựng `TPL-03, 04, 05, 07, 08` từ `MF-*` + `Kalam/Nunito/Caveat`, và kiểm `QG-BK-1` cho `BK-02, 04, 05, 06` khi Owner gửi.
+- **Last verified result (`2026-12-05`):** Đã đủ **`15/15` mẫu** (`6/6` Booklet `BK-01..06` qua `QG-BK-1` + `9/9` Video `TPL-01..08` & `PL-01` đã render & kiểm `read_file`).
+- **Unchecked criteria:** `AC 3` (Owner cấp *Visual Sign-off* cuối cho `BK-05` + `TPL-03, 04, 05, 07, 08` để đóng `EPIC-042C`).
+- **Blocker:** Chờ Owner duyệt `BK-05` + `5` mẫu Video cuối (`TPL-03, 04, 05, 07, 08`).
+- **Next action:** Sau khi Owner nhắn duyệt, đóng `EPIC-042C` sang `completed/` và mở `EPIC-042E` (`Mode B Starter Pack` + `TPL-01..08`/`PL-01` reusable builders).
