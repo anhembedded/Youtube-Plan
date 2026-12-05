@@ -10,6 +10,16 @@ from vidkit.core import VidkitError
 
 
 class TestOwnerReview(unittest.TestCase):
+    def test_regression_reply_paper_sizes_to_content_with_safe_padding(self):
+        """VK-173 Owner review 2026-12-05: reply text must stay inside torn paper."""
+        episode = _episode_two_items()
+        with tempfile.TemporaryDirectory() as tmp:
+            frames = Amn15PresentationBuilder(Path(tmp)).build_frames(
+                episode, Path(tmp), 1920, 1080, strict_production=False)
+        html = next(f['html'] for f in frames if f['id'] == 'TPL-05_one_natural_reply')
+        self.assertIn('width:max-content', html)
+        self.assertIn('max-width:78%', html)
+        self.assertIn('padding:70px 120px', html)
     def test_regression_production_rejects_missing_photo_and_sprite(self):
         """VK-173: EPIC-042E Owner Review must not silently omit production art."""
         with tempfile.TemporaryDirectory() as tmp:

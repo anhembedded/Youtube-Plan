@@ -310,55 +310,64 @@
         "speaker": "cap",
         "line_text": "Hey Gemma, I'm so sorry—",
         "duration_sec": 2.38,
-        "highlight_span": ""
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_surprised.png"
       },
       {
         "speaker": "cap",
         "line_text": "something came up at work.",
         "duration_sec": 1.5100000000000002,
-        "highlight_span": "something came up"
+        "highlight_span": "something came up",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_worried.png"
       },
       {
         "speaker": "cap",
         "line_text": "Can we take a rain check on tonight?",
         "duration_sec": 1.73,
-        "highlight_span": "take a rain check"
+        "highlight_span": "take a rain check",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_thoughtful.png"
       },
       {
         "speaker": "cap",
         "line_text": "Tomorrow at ten?",
         "duration_sec": 1.1560208333333328,
-        "highlight_span": ""
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_thoughtful.png"
       },
       {
         "speaker": "gemma",
         "line_text": "Oh... okay. Tomorrow at ten works.",
         "duration_sec": 3.603,
-        "highlight_span": ""
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_happy.png"
       },
       {
         "speaker": "cap",
         "line_text": "something came up at work.",
         "duration_sec": 1.5100000000000002,
-        "highlight_span": "something came up"
+        "highlight_span": "something came up",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_worried.png"
       },
       {
         "speaker": "cap",
         "line_text": "Can we take a rain check on tonight?",
         "duration_sec": 1.73,
-        "highlight_span": "take a rain check"
+        "highlight_span": "take a rain check",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_thoughtful.png"
       },
       {
         "speaker": "cap",
         "line_text": "Tomorrow at ten?",
         "duration_sec": 1.1560208333333328,
-        "highlight_span": ""
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_thoughtful.png"
       },
       {
         "speaker": "gemma",
         "line_text": "Oh... okay. Tomorrow at ten works.",
         "duration_sec": 3.603,
-        "highlight_span": ""
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_happy.png"
       }
     ]
   },

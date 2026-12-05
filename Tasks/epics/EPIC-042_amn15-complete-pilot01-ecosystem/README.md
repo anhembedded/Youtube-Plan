@@ -1,6 +1,6 @@
 # EPIC-042 — `AMN-15`: Hệ sinh thái 3 Sản phẩm Hoàn chỉnh & Nâng cấp `Pilot 01` (`PRO-014..017`)
 
-- **Status:** 🟡 In progress (`4/8` tasks done; `EPIC-042A`, `EPIC-042B`, `EPIC-042C`, `EPIC-042D` ✅ Done; `EPIC-042E`: Owner accepted art direction; refinement và 3 audio preview đã có, chờ Human Gate/Studio placement)
+- **Status:** 🟡 In progress (`4/8` tasks done; `EPIC-042A`, `EPIC-042B`, `EPIC-042C`, `EPIC-042D` ✅ Done; `EPIC-042E`: Owner accepted art direction; Owner cho phép tiếp tục Pilot; còn hoàn thiện khung giấy, acting và tích hợp trước Human Gate)
 - **Origin:** Owner trong chat `2026-12-05` (*"Okay, I want to kick off 4 proposal."*), chấp nhận [PRO-014](../../proposal/PRO-014.md), [PRO-015 v2.0](../../proposal/PRO-015.md), [PRO-016](../../proposal/PRO-016.md) và [PRO-017](../../proposal/PRO-017.md) tại [D-214](../../../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md).
 - **North star:** [Channel/README.md](../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md) (`CH-1..CH-7`, `AX-1..AX-7`) và [pilot01-weekend-plans](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/TRACKING.md).
 - **Phases:** `Charter: skipped — PRO-014..017 & D-214 đã khóa phạm vi · Discover: skipped — AMN-15 Discover đã khóa ở D-204 · De-risk: dùng Pilot 01 đo KPI-7 vào Results.md · Decisions: D-214`
@@ -46,7 +46,7 @@
 - Giao diện edit kéo thả cho `vidkit`.
 
 ## Notes (newest first)
-- **2026-12-05 (Review mới):** Owner duyệt art direction; E giữ artwork, tăng typography, sửa timing/speaker/asset guard/PDF và giao [ba preview có tiếng](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/README.md). Rà độc lập đạt engineering handoff; chưa đóng E hoặc mở thực thi F trước nghiệm thu spike.
+- **2026-12-05 (Review mới):** Owner duyệt art direction; E giữ artwork, tăng typography, sửa timing/speaker/asset guard/PDF và giao [ba preview có tiếng](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/README.md). Rà độc lập đạt engineering handoff; E còn mở; Owner đã cho phép tiếp tục tích hợp Pilot với refinements.
 - **2026-12-05 (Reopen `EPIC-042E`):** *Owner Review — EPIC-042E Engineering & Templates* ghi nhận kết quả smoke-test kỹ thuật nhưng **chưa duyệt nghiệm thu template sản xuất** (`Visual Regression` ở `TPL-02/05/06/08`, lỗi compositing `PL-01`, `Booklet` cần dùng `Complete Artwork` & `PNG`-in-`PDF`, cần `Production Asset Guard` + `6`-item Production Integration Spike trước `EPIC-042F`).
 - **2026-12-05** — Hoàn tất `EPIC-042E` (`VK-172..174` trong `vidkit.niche` + `vidkit.project`, Chrome CLI + `PillowPdfBookletWriter`, `Mode B Starter Pack` verified, Independent Review `PASS`), hoàn tất Phase 2 (`D..E`) và mở khóa `EPIC-042F`.
 - **2026-12-05** — Owner duyệt toàn bộ `15/15` static prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) ở `EPIC-042C` (`fe32b66d`); hoàn tất Phase 1 (`A..C`) và mở khóa `EPIC-042E`.

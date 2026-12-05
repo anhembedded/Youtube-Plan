@@ -56,6 +56,7 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "reply text touched the torn paper edge and paper width was fixed (EPIC-042E Owner Review 2026-12-05)": ("test_regression_reply_paper_sizes_to_content_with_safe_padding", None),
     "PDF page tree references were one object too high and Poppler could not render the booklet (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_pdf_kids_resolve_to_pages_and_images", None),
     "production art disappeared silently when a photo or sprite was missing (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_production_rejects_missing_photo_and_sprite", None),
     "canonical media paths were rejected as public learning text (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_media_paths_are_not_public_learning_text", None),

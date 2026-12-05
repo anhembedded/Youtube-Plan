@@ -46,8 +46,8 @@ def _render_tpl05(your_turn: dict[str, Any], state: str, pov_uri: str, strip_uri
     if isinstance(main, dict):
         head, main = main.get("label", head), main.get("text", "")
     inner = (f"<div class='kalam' style='font-size:34px;color:#AC557E;margin-bottom:8px;'>{esc(head)}</div>"
-             f"<div class='kalam' style='font-size:48px;line-height:1.2;color:#29242D;white-space:pre-line;'>{esc(main)}</div>")
-    body = _torn_box(strip_uri, inner, "position:absolute;left:5%;bottom:5%;width:78%;padding:38px 58px;")
+             f"<div class='kalam' style='font-size:62px;line-height:1.15;color:#29242D;white-space:pre-line;overflow-wrap:anywhere;'>{esc(main)}</div>")
+    body = _torn_box(strip_uri, inner, "position:absolute;left:5%;bottom:5%;width:max-content;max-width:78%;padding:70px 120px;")
     return f"<div style='position:relative;width:100%;height:100%;'>{bg}{body}</div>"
 
 
