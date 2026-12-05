@@ -48,23 +48,6 @@ class TestRenderProfile(unittest.TestCase):
             with self.assertRaises(VidkitError):
                 motion_settings(parser.parse_args(["--motion-cache-gb", bad]))
 
-    def test_regression_a_preview_or_draft_make_never_rewrites_the_subtitles(self):
-        """VK-94: incident of the 2026-11-29 review: `video-make --quality preview` replaced a hand-corrected subtitle file."""
-        with tempfile.TemporaryDirectory() as tmp:
-            folder = Path(tmp)
-            subtitles = folder / "s.srt"
-            subtitles.write_text("corrected by hand", encoding="utf-8")
-            made = []
-            command = StandardMakeCommand(
-                project_loader=SimpleNamespace(load=lambda _f: _Project(folder, subtitles)),
-                pack_loader=SimpleNamespace(load=lambda _n: SimpleNamespace(script=SimpleNamespace(dropped=()))),
-                checker_factory=SimpleNamespace(check=lambda _p: []), manifest_factory=SimpleNamespace(NAME="build-manifest.json", check=lambda _p: ["stale"]),
-                subtitles_cmd=SimpleNamespace(run=lambda _o: made.append(1) or 0), build_cmd=SimpleNamespace(run=lambda o: 0),
-                reviewer=SimpleNamespace(review=lambda o: ReviewResult((), None, None, 0)), reporter=RecordingReporter(), repo_finder=lambda _f: folder)
-            for options in (MakeOptions(folder, quality="preview"), MakeOptions(folder, draft_scale=0.5)):
-                self.assertEqual(command.run(options), 0)
-            self.assertEqual(made, [])
-
     def test_regression_a_preview_or_draft_make_keeps_the_manifest_of_the_delivery_build(self):
         """VK-94, VK-31: found 2026-11-29 (EPIC-025): `video-make --draft-scale` deleted build-manifest.json of the delivery build in its subtitle step."""
         with tempfile.TemporaryDirectory() as tmp:
@@ -76,7 +59,7 @@ class TestRenderProfile(unittest.TestCase):
             command = StandardMakeCommand(
                 project_loader=SimpleNamespace(load=lambda _f: project),
                 pack_loader=SimpleNamespace(load=lambda _n: SimpleNamespace(script=SimpleNamespace(dropped=()))),
-                checker_factory=SimpleNamespace(check=lambda _p: []), manifest_factory=manifest, subtitles_cmd=SimpleNamespace(run=lambda _o: 0),
+                checker_factory=SimpleNamespace(check=lambda _p: []), manifest_factory=manifest,
                 build_cmd=SimpleNamespace(run=lambda o: 0),
                 reviewer=SimpleNamespace(review=lambda o: seen.append(o.video.name) or ReviewResult((), None, None, 0)),
                 reporter=RecordingReporter(), repo_finder=lambda _f: folder)

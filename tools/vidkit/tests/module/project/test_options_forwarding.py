@@ -5,7 +5,7 @@ import dataclasses
 from pathlib import Path
 import unittest
 
-from vidkit.project.models.options import BuildOptions, MakeOptions, ReviewOptions, SubtitlesOptions
+from vidkit.project.models.options import BuildOptions, MakeOptions, ReviewOptions
 
 
 class TestOptionsForwarding(unittest.TestCase):
@@ -42,22 +42,6 @@ class TestOptionsForwarding(unittest.TestCase):
         self.assertEqual(b_opts.workers, 6)
         self.assertEqual(b_opts.repo, Path("repo/root"))
         self.assertTrue(b_opts.lint_only)
-
-    def test_make_options_forwards_all_shared_fields_to_subtitles_options(self):
-        """CR-3: MakeOptions forwards subtitle options."""
-        sample_opts = MakeOptions(
-            folder=Path("my/folder"),
-            accept=True,
-            clips=Path("clips/dir"),
-            longest_pauses=("SC-1",),
-            repo=Path("repo/root"),
-        )
-        s_opts = sample_opts.to_subtitles_options()
-        self.assertEqual(s_opts.folder, sample_opts.folder)
-        self.assertTrue(s_opts.accept)
-        self.assertEqual(s_opts.clips, Path("clips/dir"))
-        self.assertEqual(s_opts.longest_pauses, ("SC-1",))
-        self.assertEqual(s_opts.repo, Path("repo/root"))
 
     def test_make_options_forwards_all_shared_fields_to_review_options(self):
         """CR-3: MakeOptions forwards review options."""

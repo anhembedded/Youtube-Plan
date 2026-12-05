@@ -96,7 +96,6 @@ class TestRegressionEpic016B(unittest.TestCase):
         with patch("vidkit.project.impl.video_make_cli.JsonProjectLoader") as mock_pl, \
              patch("vidkit.project.impl.video_make_cli.load_pack") as mock_lp, \
              patch("vidkit.project.impl.video_make_cli.FileProjectChecker") as mock_fpc, \
-             patch("vidkit.project.impl.video_make_cli._prep_subtitles", return_value=0), \
              patch("vidkit.project.impl.video_make_cli.run_video_build") as mock_rvb:
             mock_pl.return_value.load.return_value = MagicMock(folder=Path("folder"))
             mock_fpc.return_value.check.return_value = []

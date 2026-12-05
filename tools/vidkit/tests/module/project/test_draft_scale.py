@@ -111,7 +111,6 @@ class TestDraftScale(unittest.TestCase):
                 checker_factory=lambda _p: _NoopChecker(),
                 manifest_factory=lambda _r: manifest,
                 build_cmd=build_cmd,
-                subtitles_cmd=SimpleNamespace(run=lambda _o: 0),
                 reviewer=reviewer,
                 reporter=MagicMock(),
                 repo_finder=lambda _f: repo,

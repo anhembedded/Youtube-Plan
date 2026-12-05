@@ -9,15 +9,10 @@ from .commands import (
     CheckCommand,
     FrameCommand,
     FxDemoCommand,
-    JoinVoiceCommand,
     MakeCommand,
-    NewCommand,
     NextCommand,
-    PacingCommand,
-    RetimeCommand,
     ReviewCommand,
     SceneCommand,
-    SubtitlesCommand,
 )
 from .review import VideoReviewer
 
@@ -54,26 +49,6 @@ class CommandFactory(ABC):
     @abstractmethod
     def reviewer(self) -> VideoReviewer:
         """Create video reviewer service."""
-
-    @abstractmethod
-    def subtitles_command(self) -> SubtitlesCommand:
-        """Create video-subtitles command."""
-
-    @abstractmethod
-    def join_voice_command(self) -> JoinVoiceCommand:
-        """Create video-join-voice command."""
-
-    @abstractmethod
-    def pacing_command(self) -> PacingCommand:
-        """Create video-pacing command."""
-
-    @abstractmethod
-    def retime_command(self) -> RetimeCommand:
-        """Create video-retime command."""
-
-    @abstractmethod
-    def new_command(self) -> NewCommand:
-        """Create video-new command."""
 
     @abstractmethod
     def next_command(self) -> NextCommand:

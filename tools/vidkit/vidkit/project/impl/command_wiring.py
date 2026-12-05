@@ -17,22 +17,16 @@ from ..contracts.commands import (
     CheckCommand,
     FrameCommand,
     FxDemoCommand,
-    JoinVoiceCommand,
     MakeCommand,
-    NewCommand,
     NextCommand,
-    PacingCommand,
-    RetimeCommand,
     ReviewCommand,
     SceneCommand,
-    SubtitlesCommand,
 )
 from ..contracts.review import VideoReviewer
 from ..contracts.wiring import CommandFactory
 from .console_reporter import ConsoleReporter
 from .file_next_step_advisor import FileNextStepAdvisor
 from .file_project_checker import FileProjectChecker
-from .file_project_scaffolder import FileProjectScaffolder
 from .json_build_manifest import JsonBuildManifest
 from .json_niche_pack_loader import JsonNichePackLoader
 from .json_project_loader import JsonProjectLoader
@@ -126,42 +120,6 @@ class CommandWiring(CommandFactory):
         from .video_review_cli import StandardReviewCommand
         return StandardReviewCommand(reviewer=self.reviewer(), reporter=self._reporter, resolver=ProjectReviewTargetResolver())
 
-    def subtitles_command(self) -> SubtitlesCommand:
-        from .voice_cli import StandardSubtitlesCommand
-        return StandardSubtitlesCommand(
-            project_loader=self._loader_for(self._repo_root or Path(".")),
-            pack_loader=self._pack_loader_for(self._repo_root or Path(".")),
-            reporter=self._reporter,
-            repo_finder=self._repo_for,
-        )
-
-    def join_voice_command(self) -> JoinVoiceCommand:
-        from .voice_cli import StandardJoinVoiceCommand
-        return StandardJoinVoiceCommand(
-            project_loader=self._loader_for(self._repo_root or Path(".")),
-            pack_loader=self._pack_loader_for(self._repo_root or Path(".")),
-            reporter=self._reporter,
-            repo_finder=self._repo_for,
-        )
-
-    def pacing_command(self) -> PacingCommand:
-        from .video_pacing_cli import StandardPacingCommand
-        return StandardPacingCommand(
-            project_loader=self._loader_for(self._repo_root or Path(".")),
-            pack_loader=self._pack_loader_for(self._repo_root or Path(".")),
-            reporter=self._reporter,
-            repo_finder=self._repo_for,
-        )
-
-    def retime_command(self) -> RetimeCommand:
-        from .voice_cli import StandardRetimeCommand
-        return StandardRetimeCommand(
-            project_loader=self._loader_for(self._repo_root or Path(".")),
-            pack_loader=self._pack_loader_for(self._repo_root or Path(".")),
-            reporter=self._reporter,
-            repo_finder=self._repo_for,
-        )
-
     def check_command(self) -> CheckCommand:
         from .video_project_cli import StandardCheckCommand
         return StandardCheckCommand(
@@ -193,14 +151,6 @@ class CommandWiring(CommandFactory):
             repo_finder=self._repo_for,
             sound_mixer=self._sound_mixer,
             track_cutter=self._track_cutter,
-        )
-
-    def new_command(self) -> NewCommand:
-        from .video_new_cli import StandardNewCommand
-        return StandardNewCommand(
-            reporter=self._reporter,
-            repo_finder=self._repo_for,
-            scaffolder_factory=FileProjectScaffolder,
         )
 
     def next_command(self) -> NextCommand:
@@ -239,7 +189,6 @@ class CommandWiring(CommandFactory):
         self,
         workers: int | None = None,
         build_cmd: BuildCommand | None = None,
-        subtitles_cmd: SubtitlesCommand | None = None,
     ) -> MakeCommand:
         from .video_make_cli import StandardMakeCommand
         return StandardMakeCommand(
@@ -247,7 +196,6 @@ class CommandWiring(CommandFactory):
             pack_loader=self._pack_loader_for(self._repo_root or Path(".")),
             checker_factory=lambda dropped: FileProjectChecker(MarkdownAssetRegister(dropped=dropped)),
             manifest_factory=self._manifest_for,
-            subtitles_cmd=subtitles_cmd or self.subtitles_command(),
             build_cmd=build_cmd or self.build_command(workers),
             reviewer=self.reviewer(),
             reporter=self._reporter,

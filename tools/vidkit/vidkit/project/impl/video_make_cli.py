@@ -13,11 +13,11 @@ from vidkit.media import FallbackProbe, FfmpegFrameGrabber, FfmpegInfoProbe, Ffm
 from vidkit.render import MonotonicStopwatch
 
 from .scene_cache_wiring import positive_gb
-from ..contracts.commands import BuildCommand, MakeCommand, SubtitlesCommand
+from ..contracts.commands import BuildCommand, MakeCommand
 from ..contracts.delivery import DeliveryPolicy
 from ..contracts.niche_packs import NichePackLoader
 from ..contracts.review import VideoReviewer
-from ..models.options import BuildOptions, MakeOptions, SubtitlesOptions
+from ..models.options import BuildOptions, MakeOptions
 from .runtime import available_cores, renderer, workers_for
 from .composition_delivery_policy import CompositionDeliveryPolicy
 from .console_reporter import ConsoleReporter
@@ -34,10 +34,8 @@ from .repo_root import find_repo_root
 from .system_clock import SystemClock
 from .video_build_cli import StandardBuildCommand, load_pack, run_video_build
 from .video_review_cli import StandardVideoReviewer
-from .voice_cli import StandardSubtitlesCommand, run_video_subtitles, subtitle_args
 
 _ORIGINAL_RUN_VIDEO_BUILD = run_video_build
-_ORIGINAL_RUN_VIDEO_SUBTITLES = run_video_subtitles
 
 __all__ = ["StandardMakeCommand", "add_make_arguments", "run_video_make"]
 
@@ -98,23 +96,6 @@ class _BuildMockBridge(BuildCommand):
         return self._func(ns, workers=self._workers)
 
 
-class _SubtitlesMockBridge(SubtitlesCommand):
-    """Bridge legacy mock of run_video_subtitles."""
-
-    def __init__(self, func) -> None:
-        self._func = func
-
-    def run(self, options: SubtitlesOptions) -> int:
-        ns = subtitle_args(
-            folder=options.folder,
-            accept=options.accept,
-            repo=options.repo,
-            clips=options.clips,
-            longest_pauses=options.longest_pauses,
-        )
-        return self._func(ns)
-
-
 class _PackMockBridge(NichePackLoader):
     """Bridge legacy mock of load_pack."""
 
@@ -124,19 +105,6 @@ class _PackMockBridge(NichePackLoader):
 
     def load(self, niche: str):
         return self._func(type("_MockProj", (), {"niche": niche})(), self._repo)
-
-
-def _prep_subtitles(project, repo: Path, options: MakeOptions, manifest, cmd=None, reporter=None) -> int:
-    if (project.folder / manifest.NAME).is_file() and not manifest.check(project):
-        msg = "the manifest says the voice, the script and the subtitles are as they were at the last build: the subtitles are kept"
-        if reporter is not None:
-            reporter.info(msg)
-        else:
-            print(msg)
-        return 0
-    if cmd:
-        return cmd.run(options.to_subtitles_options())
-    return run_video_subtitles(subtitle_args(folder=options.folder, accept=options.accept, repo=repo, clips=options.clips, longest_pauses=options.longest_pauses))
 
 
 def _delivery_of(project, suffix: str, policy: DeliveryPolicy):
@@ -181,7 +149,6 @@ class StandardMakeCommand(MakeCommand):
         pack_loader,
         checker_factory,
         manifest_factory,
-        subtitles_cmd: SubtitlesCommand,
         build_cmd: BuildCommand,
         reviewer: VideoReviewer,
         reporter,
@@ -193,7 +160,6 @@ class StandardMakeCommand(MakeCommand):
         self._pack_loader = pack_loader
         self._checker_factory = checker_factory
         self._manifest_factory = manifest_factory
-        self._subtitles_cmd = subtitles_cmd
         self._build_cmd = build_cmd
         self._reviewer = reviewer
         self._reporter = reporter
@@ -215,21 +181,12 @@ class StandardMakeCommand(MakeCommand):
         self._reporter.info(f"step 1 completed in {watch.seconds() - t1:.2f} s")
         return True
 
-    def _run_step2(self, project, repo, options, manifest, watch) -> int:
-        t2, delivers = watch.seconds(), render_profile(options.quality, options.draft_scale).delivers
+    def _run_step2(self, project, manifest, options) -> int:
         self._step(2, "subtitles")
-        if project.timeline:                  # the captions are made by the build from the text of the voice lines (VK-167)
-            self._reporter.info("a timeline project makes its captions in the build, from the text of its voice lines: nothing to do here")
-            return 0
-        if not delivers and Path(project.subtitles).is_file():
-            self._reporter.info("a preview or draft build writes no input: the subtitles are used as they are, even if the voice or the script changed since they were made")
-            return 0
-        code = _prep_subtitles(project, repo, options, manifest, self._subtitles_cmd, reporter=self._reporter)
-        if not code:
-            self._reporter.info(f"step 2 completed in {watch.seconds() - t2:.2f} s")
-            if delivers and not options.audio_only:            # a refused new sound leaves the old build and its manifest as they were
-                (project.folder / manifest.NAME).unlink(missing_ok=True)
-        return code
+        self._reporter.info("the captions are made by the build, from the text of the voice lines of the timeline: nothing to do here")
+        if render_profile(options.quality, options.draft_scale).delivers and not options.audio_only:
+            (project.folder / manifest.NAME).unlink(missing_ok=True)
+        return 0
 
     def _run_step3(self, options, watch, project=None, manifest=None) -> int:
         t3 = watch.seconds()
@@ -278,10 +235,10 @@ class StandardMakeCommand(MakeCommand):
             if not self._run_step1(project, pack, watch):
                 return 1
             manifest = self._manifest_factory(repo) if callable(self._manifest_factory) else self._manifest_factory
-            if options.estimate_only:                       # writes nothing: no subtitles are made, and no review or manifest follows
-                self._reporter.info("estimate only: the subtitles step is skipped (it writes files); the review and the manifest do not run")
+            if options.estimate_only:                       # writes nothing: no review or manifest follows
+                self._reporter.info("estimate only: the review and the manifest do not run")
                 return self._run_step3(options, watch)
-            code = self._run_step2(project, repo, options, manifest, watch) or self._run_step3(options, watch, project, manifest)
+            code = self._run_step2(project, manifest, options) or self._run_step3(options, watch, project, manifest)
             if code:
                 return code
             return self._run_steps4_5(project, repo, options, pack, manifest, watch, t_start)
@@ -314,10 +271,9 @@ def _options_from_args(args: argparse.Namespace, workers: int | None = None) -> 
     )
 
 
-def _detect_overrides(workers: int | None = None) -> tuple[BuildCommand | None, SubtitlesCommand | None]:
+def _detect_overrides(workers: int | None = None) -> BuildCommand | None:
     build_ov = _BuildMockBridge(run_video_build, workers) if (run_video_build is not _ORIGINAL_RUN_VIDEO_BUILD or hasattr(run_video_build, "mock_calls")) else None
-    subs_ov = _SubtitlesMockBridge(run_video_subtitles) if (run_video_subtitles is not _ORIGINAL_RUN_VIDEO_SUBTITLES or hasattr(run_video_subtitles, "mock_calls")) else None
-    return build_ov, subs_ov
+    return build_ov
 
 
 def run_video_make(args: argparse.Namespace, workers: int | None = None, reporter=None) -> int:
@@ -328,7 +284,7 @@ def run_video_make(args: argparse.Namespace, workers: int | None = None, reporte
     """
     rep = reporter or ConsoleReporter()
     opts = _options_from_args(args, workers)
-    build_ov, subs_ov = _detect_overrides(workers)
+    build_ov = _detect_overrides(workers)
     repo = opts.repo or find_repo_root(opts.folder)
     project_loader = JsonProjectLoader(repo)
     pack_loader = _PackMockBridge(load_pack, repo) if hasattr(load_pack, "mock_calls") else JsonNichePackLoader(repo)
@@ -343,7 +299,6 @@ def run_video_make(args: argparse.Namespace, workers: int | None = None, reporte
         pack_loader=pack_loader,
         checker_factory=checker_factory,
         manifest_factory=manifest_factory,
-        subtitles_cmd=subs_ov or StandardSubtitlesCommand(project_loader, pack_loader, rep, find_repo_root),
         build_cmd=build_ov or StandardBuildCommand(project_loader, pack_loader, rep, renderer(actual_workers), probe, FfmpegSoundMixer(), SrtReader(), SrtWriter(), find_repo_root),
         reviewer=reviewer,
         reporter=rep,

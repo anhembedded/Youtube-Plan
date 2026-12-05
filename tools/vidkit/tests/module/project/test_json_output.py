@@ -23,7 +23,7 @@ SAMPLE_PROJECT = Path("Docs") / "Niches" / "DEMO_Sample" / "Videos" / "hello-obj
 
 
 class TestJsonOutput(unittest.TestCase):
-    """Verify the schema-1 JSON envelope and `--json` wiring for `video-check` and `video-new`."""
+    """Verify the schema-1 JSON envelope and `--json` wiring for `video-check`."""
 
     def test_envelope_has_every_field_and_status_rules(self):
         """VK-100: `JsonReporter.envelope` computes `ok`, `flag` (row/finding/exit_code) and `error`."""
@@ -90,30 +90,6 @@ class TestJsonOutput(unittest.TestCase):
             self.assertEqual(data["command"], "video-check")
             self.assertEqual(data["exit_code"], text_run.returncode)
             self.assertEqual((data["findings"], data["status"]), ([], "ok"))
-
-    def test_video_new_json_lists_outputs_and_errors(self):
-        """VK-100: `video-new --json` records `project` outputs on success and `error` with `fix` on failure."""
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            niche = root / "Docs" / "Niches" / "AMN-99_Test"
-            video = niche / "Videos" / "topic-2026"
-            video.mkdir(parents=True)
-            (niche / "Videos" / "README.md").write_text("# Videos\n\n| Id | Folder |\n| :--- | :--- |\n", encoding="utf-8")
-            env = dict(os.environ, PYTHONPATH=str(KIT))
-
-            ok_run = subprocess.run([sys.executable, "-m", "vidkit", "video-new", str(video), "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
-            self.assertEqual(ok_run.returncode, 0, ok_run.stderr)
-            ok_data = json.loads(ok_run.stdout)
-            self.assertEqual(ok_data["status"], "ok")
-            self.assertGreaterEqual(len(ok_data["outputs"]), 3)
-            self.assertTrue(all(o["kind"] == "project" for o in ok_data["outputs"]))
-
-            bad_run = subprocess.run([sys.executable, "-m", "vidkit", "video-new", str(video), "--size", "bad", "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
-            self.assertEqual(bad_run.returncode, 1)
-            bad_data = json.loads(bad_run.stdout)
-            self.assertEqual(bad_data["status"], "error")
-            self.assertTrue(bad_data["error"]["message"])
-            self.assertTrue(bad_data["error"]["fix"])
 
     def _prepare_sample(self, tmp: str) -> tuple[Path, str, dict[str, str]]:
         root = Path(tmp) / "sample"
