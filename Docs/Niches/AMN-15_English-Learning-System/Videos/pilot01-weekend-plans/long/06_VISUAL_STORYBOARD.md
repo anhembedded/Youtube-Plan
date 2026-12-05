@@ -3,10 +3,10 @@
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 24 fps` · `vidkit.comic` · Comic-first / Master-Frame-First (`D-207`)
 - **Ngách:** `AMN-15_English-Learning-System`
-- **Ngày sửa đổi:** `2026-12-03`
-- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.2` · `UPSTREAM_VERSIONS: 04 v1.2, 05 v2.1, Channel CH-7 (Trial v0.1)`
+- **Ngày sửa đổi:** `2026-12-05`
+- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.3` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214)`
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái đề xuất:** 🟡 `READY FOR MF-11 & AUD-END` *(đã kiểm thử `MF-01..MF-10` + Motion Comic FX Test `20s`; bổ sung `Phase 02 Comic Recall` (`RV-01..03` tái sử dụng MF) và `Phase 04 Episode Closure` (`MF-11` mới + `END-01` + `AUD-END`))*
+- **Trạng thái đề xuất:** 🟡 `SYNCED v2.3` *(tích hợp `TPL-01..08`, `PL-01`, `BK-01..06` từ `episode-learning.json` + `PRO-014` comic motion vào `VP-026_en/timeline.json`)*
 - **Phạm vi:** `4` Phases theo audio thu thật (`~150s = 2m30s` tổng thời lượng). Giữ nguyên `100%` `MF-01..MF-10` & `VO-L01..L03` đã dựng ở `Phase 01` & `Phase 03`; chỉ gen thêm **`1` ảnh `MF-11`**, `1` block thoại ngắn `VO-L04`, và nhạc kết `AUD-END`.
 
 > **Creative principle:** Make the comic feel alive, even when nothing is moving. Master-frame-first là cách ưu tiên hình kể chuyện hoàn chỉnh, không phải yêu cầu mọi shot phải có master trung tính, cutout hay animation.

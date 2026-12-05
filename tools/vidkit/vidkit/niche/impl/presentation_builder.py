@@ -45,10 +45,12 @@ def _render_tpl05(your_turn: dict[str, Any], state: str, pov_uri: str, strip_uri
         head, main = "One natural reply", your_turn.get("one_natural_reply", "")
     if isinstance(main, dict):
         head, main = main.get("label", head), main.get("text", "")
-    if len(str(main)) > 260 or str(main).count("\n") > 5 or len(str(head)) > 48:
-        raise VidkitError(f"TPL-05 {state}: text exceeds the available paper. Fix: split or shorten the dialogue before rendering.")
+    if len(str(main)) > 200 or str(main).count("\n") > 4 or len(str(head)) > 48:
+        raise VidkitError(f"TPL-05 {state}: text exceeds the available paper. Fix: shorten or split the dialogue before rendering.")
+    n_chars = len(str(main))
+    main_px = 62 if n_chars <= 80 else (48 if n_chars <= 140 else 36)
     inner = (f"<div class='kalam' style='font-size:34px;color:#AC557E;margin-bottom:8px;overflow-wrap:anywhere;'>{esc(head)}</div>"
-             f"<div class='kalam' style='font-size:62px;line-height:1.15;color:#29242D;white-space:pre-line;overflow-wrap:anywhere;'>{esc(main)}</div>")
+             f"<div class='kalam' style='font-size:{main_px}px;line-height:1.15;color:#29242D;white-space:pre-line;overflow-wrap:anywhere;'>{esc(main)}</div>")
     body = _torn_box(strip_uri, inner, "position:absolute;left:5%;bottom:5%;width:max-content;max-width:78%;padding:70px 120px;")
     return f"<div class='tpl05-fit' style='position:relative;width:100%;height:100%;'>{bg}{body}</div>"
 

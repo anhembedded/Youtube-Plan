@@ -48,7 +48,7 @@ gantt
 | [EPIC-042C](completed/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & Owner Sign-off | `main` | 🔴 | ✅ Done | 2026-12-05 |
 | [EPIC-042D](completed/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md) | Cài đặt `PRO-014` (`DiagonalSplit` động + `4` manga FX) trong `vidkit` | `main` | 🟡 | ✅ Done | 2026-12-05 |
 | [EPIC-042E](incomplete/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Cài đặt `TPL-01..08`, `BK-01..06`, `PL-01` & `Mode B Starter Pack` | `codex/amn15-pilot01` | 🔴 | 🟡 Active (`previews ready; Human Gate pending`) | — |
-| [EPIC-042F](incomplete/EPIC-042F_sync-pilot01-and-render-3-product-rough-cuts.md) | Đồng bộ `Pilot 01` (`04/05/06/timeline`) & dựng `3` rough cuts | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
+| [EPIC-042F](incomplete/EPIC-042F_sync-pilot01-and-render-3-product-rough-cuts.md) | Đồng bộ `Pilot 01` (`04/05/06/timeline`) & dựng `3` rough cuts | `codex/amn15-pilot01` | 🔴 | 🟡 Active (`3` sản phẩm đã dựng) | — |
 | [EPIC-042G](incomplete/EPIC-042G_review-qc-and-human-gates-for-pilot01.md) | Review độc lập (`QG-7`, `QG-BK`, `QG-PL`), `08_FINAL_QC` & `HG-2`/`HG-3` | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042H](incomplete/EPIC-042H_publish-booklet-library-and-log-kpi7.md) | Xuất bản GitHub Pages Booklet & ghi `KPI-7` (`Results.md`) | `wip/amn15` | 🟡 | 🔵 Planned (`Draft`) | — |
 
