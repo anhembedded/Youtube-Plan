@@ -1,6 +1,6 @@
 # EPIC-042E — Xây code `TPL-01..08`, `BK-01..06` (`PNG/PDF`), `PL-01` & `Mode B Starter Pack` (`Gemma + Cap`)
 
-**Status:** ✅ Done (2026-12-05)
+**Status:** 🟡 In progress (`Reopened 2026-12-05 per Owner Review — Smoke-test acknowledged, Production template acceptance NOT granted; executing Visual Regression fixes, PL-01 compositing fix, Production Asset Guard & 6-item Production Integration Spike`)
 **Task type:** Execution
 **Reasoning demand:** High — Triển khai đồng bộ component video (`16:9`), booklet (`Portrait PNG/PDF/HTML`), `PL-01` (`Mode B`) từ cùng `episode-learning.json` trong `vidkit`, và xác nhận `Mode B Starter Pack` (`Gemma + Cap`)
 **Readiness:** Ready — `EPIC-042B` và `EPIC-042C` đã xong (`2026-12-05`); đủ `7` cổng DoR
@@ -56,9 +56,10 @@
 | CR-3 | Tuân thủ `vidkit` architecture & tests | `run_tests.py --module niche` + architecture + traceability xanh `100%` | `D-069`, `D-072` |
 
 ## 3. Acceptance criteria
-- [x] 1. Bộ template Video (`TPL-01..08`) và Passive Listening (`PL-01`) nhận dữ liệu từ `episode-learning.json` và xuất được khung/clip trong `vidkit` (`D-214`, `AX-1..AX-7`, `CH-2`).
-- [x] 2. Bộ template Booklet (`BK-01..06`) nhận cùng `episode-learning.json` và xuất được bộ `PNG` dọc + `1` tệp `PDF` gộp + trang đọc web tĩnh (`index.html`, `D-214`, `C1`).
-- [x] 3. Hoàn tất **Mode B Starter Pack** cho `Pilot 01`: `1–2` nền sạch nhân vật (*The Corner Café* / nội thất) + bộ sprite RGBA biểu cảm/tư thế rời của `Gemma` và `Cap` (sạch alpha, đúng `ZUP-01`, `0` skeletal animation; `C1`, `D-214`).
+- [ ] 1. Bộ template Video (`TPL-01..08`) và Passive Listening (`PL-01`) nhận dữ liệu từ `episode-learning.json`, dùng đúng **Complete Artwork + extracted RGBA assets** (không fallback hộp chữ nhật ở production mode; `PL-01` sửa compositing/scale/occlusion chuẩn), và fail rõ khi thiếu asset (`D-214`, `AX-1..AX-7`).
+- [ ] 2. Bộ template Booklet (`BK-01..06`) đóng gói trực tiếp các trang tranh minh họa đã duyệt (*Complete Artwork First*, chỉ overlay chữ khi cần), xuất `6` PNG dọc + `1` `PDF` nhúng PNG không mất chi tiết đúng kích thước vật lý + `index.html` (`D-214`, `C1`).
+- [x] 3. Hoàn tất **Mode B Starter Pack** cho `Pilot 01`: `2` nền sạch nhân vật (*The Corner Café*) + bộ sprite RGBA rời của `Gemma` (`4`) và `Cap` (`3`) (`768×1024 RGBA`, alpha `(0, 255)`, `0` skeletal animation; `C1`, `D-214`).
+- [ ] 4. Hoàn tất **Production Integration Spike** (`6` hạng mục: `1` màn `TPL-02` thật, `1` clip `TPL-05` có TTS thật, `1` `TPL-06` đủ `5` cụm thật, `1` clip `PL-01` `15–20s` đã sửa compositing, `1` gói Booklet dùng tranh đã duyệt, và `1` báo cáo asset-resolution & render-validation) trình Owner duyệt.
 
 ## 4. Approach
 
@@ -94,8 +95,16 @@
 | 1 | `python tools/vidkit/run_tests.py --module niche` & render mẫu `TPL-01..08`, `PL-01` qua CLI kiểm `read_file` | `0` lỗi test; ảnh PNG `TPL-01..08`, `PL-01` render sạch từ `episode-learning.json` | `unit/niche: 4 tests, OK`, `module/niche: 6 tests, OK` + Chrome CLI render `20` khung (`2026-12-05`) | Pass |
 | 2 | Chạy CLI xuất `BK-01..06` PNG + `booklet.pdf` + `index.html` và kiểm tra tồn tại/số trang PDF | `6` PNG + `1` PDF `6` trang + `1` `index.html` không chứa mã nội bộ | Chrome CLI xuất `6` PNG `1200x1700` + `booklet.pdf` (`339631` bytes) + `index.html`, kiểm `read_file` sạch (`2026-12-05`) | Pass |
 | 3 | Chạy script kiểm tra kênh alpha & kích thước cho `characters/{gemma,cap}/sprites/*.png` và `environments/env-01*.jpg` | `7/7` sprite `768x1024 RGBA` alpha `(0, 255)` + `2` nền café sạch | `Mode B sprites OK: 7, envs OK: 2` (`768x1024 RGBA`, alpha `(0, 255)`, `2026-12-05`) | Pass |
+| 4 | Chạy `6`-item Production Integration Spike (`TPL-02`, `TPL-05` + TTS, `TPL-06` 5 cụm, `PL-01` 15–20s, Booklet tranh thật, báo cáo asset-resolution) & trình Owner duyệt | Đủ `6` sản phẩm spike đạt Visual Acceptance của Owner | Not done | Not done |
 
 - **Independent review:** Completed ([TRACKING.md §3](../TRACKING.md#3-log), `PASS` — `0` Blocking, `2/2` Needs Fixing đã xử lý: thêm `tests/unit/niche/__init__.py` và bổ sung `passive_listening` vào `_find_internal_ids`, `2026-12-05`).
 
 ## Notes
-- **2026-12-05:** Hoàn tất `VK-172..174` trong `vidkit.niche` + `vidkit.project` (`ChromeHtmlRenderer`, `PillowPdfBookletWriter`, CLI `video-presentation`), `unit/niche` (`4/4`) + `module/niche` (`6/6`) + `architecture` tests xanh, xác nhận `Mode B Starter Pack` (`7` RGBA sprites + `2` clean cafe backgrounds), đóng `EPIC-042E` và mở khóa `EPIC-042F`.
+- **2026-12-05 (Smoke-test milestone):** Hoàn tất `VK-172..174` trong `vidkit.niche` + `vidkit.project` (`ChromeHtmlRenderer`, `PillowPdfBookletWriter`, CLI `video-presentation`), `unit/niche` (`4/4`) + `module/niche` (`6/6`) + `architecture` tests xanh, xác nhận `Mode B Starter Pack`.
+- **2026-12-05 (Owner Review — Reopen):** Owner ghi nhận smoke-test kỹ thuật nhưng **từ chối nghiệm thu template sản xuất** do Visual Regression (`TPL-02/05/06/08` rơi về `.torn-card` chữ nhật), lỗi compositing `PL-01` (`cafe_table_foreground.png` phóng đại), Booklet cần đóng gói trực tiếp tranh đã duyệt + kiểm chứng nén/kích thước PDF, thiếu `Production Asset Guard`, và yêu cầu **Production Integration Spike (6 hạng mục)** trước `EPIC-042F`.
+
+## Resume
+- **Last verified result (`2026-12-05`):** Đã mở lại `EPIC-042E` về `incomplete/` sau *Owner Review*; bộ khung `VK-172..174` và `Mode B Starter Pack` (`7` RGBA sprites + `2` cafe envs) đã sẵn sàng làm nền.
+- **Unchecked criteria:** `AC 1` (khôi phục Complete Artwork + sửa `PL-01` + `Production Asset Guard`), `AC 2` (Booklet dùng tranh thật + PDF đúng chuẩn), `AC 4` (`6`-item Production Integration Spike + Owner Review).
+- **Blocker:** Cần hoàn tất Production Integration Spike & trình Owner duyệt trước khi mở `EPIC-042F`.
+- **Next action:** Làm rõ §1 cho Owner, sau đó sửa `presentation_templates.py` / `presentation_builder.py` / `booklet_builder.py` / `chrome_html_renderer.py` và chạy `6`-item Production Integration Spike.
