@@ -66,4 +66,4 @@ class TimelineVideoBuilder(VideoBuilder):
         video, seconds = self._scenes.build_scene(scene_spec, project, spans, NumericMomentResolver(spans), cues, origins)
         sounds = self._audio.plan_sounds(scene_spec, dataclasses.replace(project, voice=voice), spans, NumericMomentResolver(spans), str(file))
         return BuiltVideo(video, sounds, voice, seconds, self._audio.plan_loudness(scene_spec), scene_spans=tuple(spans.values()),
-                          subtitle_setup=self._scenes.subtitle_setup(scene_spec, project), origins=origins)
+                          subtitle_setup=self._scenes.subtitle_setup(scene_spec, project), origins=origins, scene_file=scene_spec)

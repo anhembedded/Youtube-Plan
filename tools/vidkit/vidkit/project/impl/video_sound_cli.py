@@ -79,7 +79,7 @@ class StandardSoundCommand(SoundCommand):
                 project = replace(project, scenes=options.scenes.resolve())
             pack = self._pack_loader.load(project.niche)
             built, _, _ = compose_video(project, pack, reporter=self._reporter)
-            spec = SceneFileReader().read(Path(project.scenes or project.folder / "scenes.json"), project.lang)
+            spec = getattr(built, "scene_file", None) or SceneFileReader().read(Path(project.scenes or project.folder / "scenes.json"), project.lang)
             rows = [(cue, kind, cue_row(cue, kind, built.seconds, self._length(cue))) for cue in built.cues for kind in [classify(cue, project, spec)]]
             mixes = self._mix(built, rows, project.output / "sound", project.name)
             scenes = measure_scenes(self._meter, mixes, built.scene_spans, rows, built.seconds, pack.review.silence_seconds, pack.review.silence_noise_db)

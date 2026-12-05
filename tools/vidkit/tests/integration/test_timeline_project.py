@@ -149,6 +149,15 @@ class TestTimelineProject(unittest.TestCase):
             self.assertEqual(run("video-check", str(folder), "--repo", str(root))[0], 0)
             self.assertIn("review", run("video-next", str(folder), "--repo", str(root))[1])
 
+    def test_vk167_video_sound_reads_the_scene_file_of_a_timeline_build(self):
+        """VK-167, EPIC-041G (2026-12-04): `video-sound` on a timeline project takes the scene file from the build (no `scenes.json` is needed) and measures the voice track."""
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "sample"
+            folder = make_project(root)
+            code, out = run("video-sound", str(folder), "--repo", str(root))
+            self.assertEqual(code, 0, out)
+            self.assertIn("whole video", out)
+
     def test_regression_no_caption_removes_the_old_file(self):
         """VK-167, independent review of EPIC-041 B..E (2026-12-04): when no line has a subtitle the build is refused with a fix and the caption file of an earlier build is removed; a timeline with no voice track is refused too."""
         from vidkit.core import VidkitError

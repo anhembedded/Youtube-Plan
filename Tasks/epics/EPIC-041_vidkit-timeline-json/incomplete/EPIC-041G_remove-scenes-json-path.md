@@ -72,8 +72,7 @@ Dùng D-211, D-213 của [PRO-013](../../../proposal/PRO-013.md) §2.1.
 —
 
 ## Resume
-- **Kết quả kiểm gần nhất (2026-12-05):** A..F xong và đã vào `main` (`f1d9635`). Nhãn `vidkit-scenes-json-final` tạo được cục bộ nhưng đẩy lên remote bị từ chối hai lần (`unexpected disconnect`); `git ls-remote --tags origin` trống.
-- **Vì sao dừng:** gỡ đường `scenes.json` (khoảng 40 tệp mã, 88 tệp test) làm 12 video AMN-13 (21 dự án `scenes.json`, gồm `VP-021` chờ Owner kiểm điện thoại) chỉ dựng lại được từ một nhãn; chưa có nhãn bền thì không gỡ.
-- **Quyết định (2026-12-05, Owner: *"làm cách nào tốt nhất, không bắt tôi làm kỹ thuật"*):** giữ đường cũ đóng băng, không xóa; hai đường cùng chạy.
-- **Việc tiếp theo:** khi một nhãn đẩy lên được (hoặc các video AMN-13 đã đăng), tạo `vidkit-scenes-json-final` ở commit `f1d9635`, rồi gỡ theo `timeline.md` §6 và đặt `Readiness: Ready`.
-
+- **Kết quả kiểm gần nhất (2026-12-05):** A..F xong, trên `main`. Đã chạy thử mọi lệnh `video-*` trên `VP-026_en`: `video-frame`, `-scene`, `-storyboard`, `-motion`, `-review`, `-track`, `-check`, `-next`, `-make`, `-build` chạy được trên timeline; `video-sound` không chạy (đọc `scenes.json`): đã sửa trong commit này (`BuiltVideo.scene_file`, test tích hợp). Còn lại chỉ dùng được với `scenes.json`: `video-retime`, `-pacing`, `-subtitles`, `-join-voice`, `-describe` (một phần), `-scenes-units`, `-scenes-split`, `-new`.
+- **Vì sao chưa gỡ:** nhãn git không đẩy lên được, nhưng commit `f1d9635` vẫn nằm vĩnh viễn trên `main`, nên không phải lý do chính. Lý do chính: `104` tệp test và `examples/sample-video` (nền của nhiều test tích hợp) còn dựa vào `scenes.json`; gỡ đường cũ nghĩa là chuyển mẫu và các test đó sang timeline, rồi gỡ các lệnh và mô-đun mồ côi, rồi đánh dấu `VK-nn` đã gỡ trong `SPEC.md`. Đó là một epic riêng, không phải việc xóa.
+- **Quyết định (2026-12-05, Owner: *"làm cách nào tốt nhất, không bắt tôi làm kỹ thuật"*):** giữ đường cũ đóng băng ở `main`; hai đường cùng chạy; 12 video AMN-13 vẫn dựng được.
+- **Việc tiếp theo:** (1) chuyển `examples/sample-video` sang timeline; (2) chuyển hoặc xóa các test dựa vào `scenes.json`; (3) gỡ lệnh và mô-đun mồ côi bằng quét import; (4) đánh dấu `VK-nn` đã gỡ; (5) chặn `project.json` không có `inputs.timeline` bằng lỗi trỏ về `f1d9635`. Nên tách thành `EPIC-041G1..G3` khi bắt đầu; đặt `Readiness: Ready` sau khi Owner xác nhận 12 video AMN-13 đã đăng hoặc chấp nhận dựng lại từ `f1d9635`.
