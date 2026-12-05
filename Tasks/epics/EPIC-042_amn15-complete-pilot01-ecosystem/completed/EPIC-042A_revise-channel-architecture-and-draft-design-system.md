@@ -1,6 +1,6 @@
 # EPIC-042A — Khóa kiến trúc `Mode A/B/Hybrid` + `8` phần trong `Channel/README.md` & soạn *Shared Presentation Design System*
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-05) — *Owner Review approved foundation for Visual Prototyping; token freeze remains pending `EPIC-042C`.*
 **Task type:** Design
 **Reasoning demand:** High — Chuẩn hóa đồng thời `2` Visual Production Modes, kiến trúc tập hoàn chỉnh `8` phần, hệ `3` sản phẩm và `12` hạng mục Design System dùng chung cho cả Video (`16:9`) và Booklet (`Portrait`)
 **Readiness:** Ready — Đã đủ đầu vào từ [D-214](../../../../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md), [PRO-015 v2.0](../../../proposal/PRO-015.md), [PRO-016](../../../proposal/PRO-016.md), [PRO-017](../../../proposal/PRO-017.md)
@@ -45,9 +45,9 @@
 | CR-2 | Đủ `12/12` hạng mục Design System | `Shared-Presentation-Design-System.md` định nghĩa tường minh đủ `12` mục (`Color tokens` -> `Mobile readability`) kèm thông số định lượng (`px`, `pt`, ratio, hex) | PRB-2 |
 
 ## 3. Acceptance criteria
-- [ ] 1. `Docs/Niches/AMN-15_English-Learning-System/Channel/README.md` cập nhật `CH-7` & `CH-8` khớp `PRO-015 v2.0` §1, `PRO-016` và `PRO-017`.
-- [ ] 2. `Docs/Niches/AMN-15_English-Learning-System/Channel/Shared-Presentation-Design-System.md` hoàn chỉnh `12/12` hạng mục với thông số đo được cho cả `1920×1080` và `Portrait`, dẫn chiếu `BP-29..BP-43`.
-- [ ] 3. Chạy `python .github/scripts/check_docs.py --diff` đạt `0` lỗi mới; trình Owner duyệt `Shared-Presentation-Design-System.md` để mở khóa `EPIC-042C`.
+- [x] 1. `Docs/Niches/AMN-15_English-Learning-System/Channel/README.md` cập nhật `CH-7` & `CH-8` khớp `PRO-015 v2.0` §1, `PRO-016` và `PRO-017`.
+- [x] 2. `Docs/Niches/AMN-15_English-Learning-System/Channel/Shared-Presentation-Design-System.md` hoàn chỉnh `12/12` hạng mục với thông số đo được cho cả `1920×1080` và `Portrait`, dẫn chiếu `BP-29..BP-43`.
+- [x] 3. Chạy `python .github/scripts/check_docs.py --diff` đạt `0` lỗi mới; trình Owner duyệt `Shared-Presentation-Design-System.md` để mở khóa `EPIC-042C`.
 
 ## 4. Approach
 ### 4.1 Selected solution
@@ -75,8 +75,11 @@
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Đọc đối chiếu `Channel/README.md` với `PRO-015 v2.0` §1 | Đủ Mode A, Mode B, Hybrid, Shared Presentation System, 3 sản phẩm | Not done | Not done |
-| 2 | Đếm đủ `12/12` mục trong `Shared-Presentation-Design-System.md` | Có thông số hex, font, safe-area, mobile size | Not done | Not done |
-| 3 | `python .github/scripts/check_docs.py --diff` | `0` lỗi mới | Not done | Not done |
+| 1 | Đọc đối chiếu `Channel/README.md` với `PRO-015 v2.0` §1 | Đủ Mode A, Mode B, Hybrid, Shared Presentation System, 3 sản phẩm | [Channel/README.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md) (`CH-7 v0.2`, `CH-8`) | Pass |
+| 2 | Đếm đủ `12/12` mục trong `Shared-Presentation-Design-System.md` | Có thông số hex, font, safe-area, mobile size | [Shared-Presentation-Design-System.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/Shared-Presentation-Design-System.md) | Pass |
+| 3 | `python .github/scripts/check_docs.py --diff` | `0` lỗi mới | `OK: 1469 Markdown files checked` (`2026-12-05`) + Owner *APPROVED FOR VISUAL PROTOTYPING* (`v0.2.1`) | Pass |
 
-- **Independent review:** Owner review trực tiếp tại cổng Bước 2 của `PRO-015 v2.0` §6.
+- **Independent review:** Owner review trực tiếp tại cổng Bước 2 của `PRO-015 v2.0` §6 (*APPROVED FOR VISUAL PROTOTYPING*, `2026-12-05`).
+
+## Notes
+- **2026-12-05:** Hoàn tất `Channel/README.md` (`CH-7 v0.2`, `CH-8`), lưu `BP-44..BP-52`, nâng cấp `Shared-Presentation-Design-System.md` lên `v0.2.1` theo đủ `8` điểm review + regression audit, đóng `EPIC-042A` và mở khóa `EPIC-042C` (`Wave 1` Visual Prototyping).

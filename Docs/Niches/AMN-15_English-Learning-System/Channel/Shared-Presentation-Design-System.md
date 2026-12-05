@@ -1,0 +1,135 @@
+# Shared Presentation Design System (`v0.2`) — *The Corner Stories · The Corner Notebook · Your Turn*
+
+- **Trạng thái:** `v0.2.3` (Approved for Visual Prototyping — `2026-12-05`; bổ sung chuẩn chất liệu `ZUP-01 — Tactile Ink & Print` tại [ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md); **Final token & material freeze pending** Owner Visual Acceptance ở `EPIC-042C`).
+- **Tham chiếu nghệ thuật (`Art Direction`):** [BP-29..BP-52](visual-references/README.md); **Primary Material Reference:** [BP-14](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (*Rio & Libby rooftop*).
+- **Nguyên tắc cốt lõi:** *"Consistency does not mean uniformity."* Các thông số opacity, spacing, timing chuyển cảnh và mật độ trang trí là **design defaults / presets** (chưa khóa cứng trước khi xem bản render thật trên điện thoại), trừ các giới hạn kỹ thuật bắt buộc: safe area, cấm nút giả, `0` dùng mã `AMN-15` làm tên công khai, và **tách rõ quy trình ảnh giữa Video vs. Notebook**:
+  * **Video (`TPL-01..08`, `PL-01`):** Ảnh nền / *Master Frame* / *Sprite Mode B* do Owner gen sạch chữ; toàn bộ chữ học tập, câu thoại và subtitle render bằng code từ `episode-learning.json`.
+  * **Notebook (`BK-01..06`):** Không bắt ChatGPT gen khung nền trống vô hồn — Owner có thể để ChatGPT gen **nguyên trang Notebook giàu minh họa và cá tính nhân vật** (hoặc trang chừa ô giấy sạch), sau đó bắt buộc qua cổng **`QG-BK-1`** soi `100%` chính tả & độ khớp `02_SOURCE_DOSSIER` / `05_SCRIPT`: đúng thì dùng thẳng, sai ô chữ nào thì **patch đè đúng ô đó bằng code**.
+
+---
+
+## 0. Shared Learning Content
+Main Video (`TPL-01..08`), Learning Notebook (`BK-01..06`) và Passive Listening (`PL-01`) **bắt buộc dùng chung một nguồn nội dung bài học đã kiểm định** (`episode-learning.json` đối chiếu `02_SOURCE_DOSSIER.md` & `05_SCRIPT.md`). Cho phép trình bày và ví dụ ngữ cảnh khác nhau theo từng sản phẩm, nhưng phải giữ nguyên độ chính xác và đồng nhất của các learning targets (`CK-*`).
+
+---
+
+## 1. Design System Hierarchy (`4` Tầng)
+
+```text
+Layer 1 — Shared Brand Design Tokens (Typography, Grid, Paper, Ink, Spacing, Audio Identity)
+   └──▶ Layer 2 — Character Design Profiles (Gemma, Cap, Rio, Leo, Archer, Libby — phối hợp được trong 1 tập/booklet)
+           └──▶ Layer 3 — Episode-specific Art Direction (Theme, Location, Mood, Character combination)
+                   └──▶ Layer 4 — Product Presentation Templates
+                          ├── Main Video (TPL-01..TPL-08)
+                          ├── Learning Notebook (BK-01..BK-06)
+                          └── Passive Listening (PL-01)
+```
+
+Hệ thống dùng chung nền tảng cho cả `3` sản phẩm, đồng thời cho phép mỗi sản phẩm giữ bố cục và cách trình bày riêng phù hợp ngữ cảnh sử dụng (xem động, đọc/in, nghe lặp).
+
+---
+
+## 2. Layer 1 — Shared Brand Design Tokens (Defaults & Presets)
+
+### 2.1 Color Tokens (Bảng màu UI chung)
+| Token | Default Hex | Vai trò | Ghi chú |
+| :--- | :---: | :--- | :--- |
+| `color.paper` | `#F3E9D9` | Nền giấy lì chủ đạo (*The Corner Notebook*, thẻ, trang Booklet) | Giảm chói màn hình |
+| `color.paper_alt` | `#EAE0CE` | Nền phụ, băng giấy dán, thẻ lồng | Phân tầng nhẹ |
+| `color.ink` | `#29242D` | Chữ chính, viền panel, icon nét mực, viền bong bóng | Tương phản `> 11:1` trên `#F3E9D9` |
+| `color.ink_muted` | `#5C5462` | Chú thích phụ, số thứ tự, nhãn phụ | Đạt `>= 4.5:1` |
+| `color.rose` | `#AC557E` | Nhấn thương hiệu *The Corner Notebook*, highlight mục tiêu | Chữ `#FFFFFF` khi làm badge |
+| `color.lavender` | `#9580A9` | Nhấn thứ cấp (*Replay*, câu hỏi, khung phụ) | — |
+| `color.slate` | `#70849E` | Nhấn cấu trúc (*Sentence pattern*, *Before/After*) | — |
+| `color.gold` | `#C7A057` | Nhấn ấm (*Answer Reveal*, *One natural reply*) | Thường dùng dạng highlight wash |
+
+### 2.2 Typography Hierarchy & Mobile Readability (`Portrait-Fit` vs `Landscape` vs `Booklet`)
+* **Font family defaults:** `font.display` (hand-lettered / comic display dày rõ cho tiêu đề & *The Corner Notebook* masthead), `font.phrase` (sans-serif đậm rõ cho cụm tiếng Anh mục tiêu), `font.body` (sans-serif sạch dễ đọc).
+* **Kiểm tra theo kích thước hiển thị thực tế trên điện thoại** *(các cỡ chữ dưới đây là **provisional baselines**, chưa khóa trước Owner Visual Acceptance; luôn ưu tiên **giảm mật độ nội dung hoặc chia trang** thay vì thu nhỏ chữ)*:
+  * **Portrait-fit (`16:9` xem dọc trên feed điện thoại, bề rộng hiển thị ~360–412 CSS px, tỉ lệ thu nhỏ ~`1/5` so với `1920px`):** chữ chính (`H1`/`H2` và câu thoại/target trong thẻ) thử nghiệm từ **`>= 44–48 px` trên nguồn `1080p`** để vẫn đọc rõ khi chưa xoay ngang; chú thích phụ không dưới `32 px`.
+  * **Landscape playback (`1920×1080` xoay ngang):** thân chữ `>= 32–38 px`, tối đa `2` dòng mỗi gloss.
+  * **Mobile Booklet Reading (`Portrait 1200×1700` @ `150 DPI` ≈ `203×288 mm` gần khổ `A4`):** `H1 52–64 px` (`25–31 pt`), `H2 36–44 px` (`17–21 pt`), `Body 24–28 px` (`11.5–13.5 pt`), `Caption 18–20 px` (`8.5–9.5 pt`). *(Quy đổi in ấn: `1 pt = 1/72 in`, `1 mm ≈ 2.835 pt`, `px@150DPI = pt × 150 / 72`).*
+  * **Cổng khóa token:** Static screen prototypes, actual render tests (`portrait-fit`, `landscape`, `mobile booklet`) và **Owner visual acceptance** (`EPIC-042C`) bắt buộc hoàn tất trước khi đóng băng bộ token cuối.
+
+### 2.3 Safe Areas, Spacing & Creative Freedom
+* **Hard Technical Safe Areas (Bắt buộc):**
+  * Video `16:9`: lề an toàn ngang `>= 5.5%` (`106 px`), dọc `>= 6%` (`65 px`); dải phụ đề `y = 0.80..0.92`; vùng `TPL-08` YouTube End Screen thật bên phải (`x = 0.56..0.95`, `y = 0.14..0.82`, **0** bake nút CTA giả).
+  * Booklet `Portrait`: lề in & đọc điện thoại `>= 6%` (`72 px` trên `1200px`), chừa gáy sổ lò xo bên trái (`x = 0.00..0.06`) khi dùng họa tiết gáy.
+* **Design Defaults (Tùy chỉnh theo nhân vật/tập):** lưới cơ sở `8 px`, padding thẻ mặc định `24–32 px`, vân *matte paper* `4–8%`, *halftone* góc/viền `6–12%` (tuyệt đối **không** glossy AI gradient hay phủ halftone lên mặt nhân vật/chữ nhỏ).
+
+---
+
+## 3. Layer 2 — Six Character-Driven Design Profiles (`ZUP-01`) & Character Authorship
+
+* **Nguyên tắc Character Authorship:** *The Corner Notebook* không chỉ mượn bảng màu hay dán hình nhân vật lên một mẫu sách giáo khoa, mà phải thể hiện **cách suy nghĩ, khiếu hài hước, lời ghi chú bên lề, sở thích và góc nhìn** lấy trực tiếp từ [Zodiac-Universe_Character-Bible.md](Zodiac-Universe_Character-Bible.md) (`CH-9`: Gemma *freelance designer/DJ*, Cap *strategist*, Rio *silent observer*, Leo *showman*, Archer *wanderer*, Libby *adaptive soul*). Người đọc phải cảm nhận cuốn sổ bước ra trực tiếp từ thế giới của họ. Cho phép **phối hợp nhiều profile** trong cùng một booklet/tập.
+
+| Nhân vật | Character Palette (từ `profile.json`) | Graphic Motifs & Decorative Assets | Editorial Personality | Layout Tendencies & Annotation Style | Tham chiếu |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **Gemma** (*Y2K Maximalist*) | Hồng tóc `[255,41,157]`, tím áo `[168,114,224]`, vàng nhấn `[255,214,52]` | Sticker bướm, ngôi sao, băng cassette, ảnh polaroid dán washi tape caro, giấy xé hồng phấn | Nhiệt huyết, giàu cảm xúc, bốc đồng dễ thương | Bố cục năng động, thẻ hơi nghiêng nhẹ, lời chú viết tay cảm thán, gạch chân đậm, bong bóng tâm trạng (`Sigh...`, `♡`) | [BP-45](visual-references/samples/char-profile-01_gemma-scrapbook.jpg) |
+| **Cap** (*Dark Academia*) | Nâu tweed `[132,92,58]`, đen cổ lọ `[28,28,34]`, xám slate `[76,92,112]` | Giấy kẻ ô vuông (*grid*), kẹp giấy đồng, vết tách cà phê nhẹ, ký họa kiến trúc/laptop, băng dán xám rêu | Điềm tĩnh, thực tế, tư duy cấu trúc | Bố cục gọn thẳng hàng, sơ đồ *Cause → Effect*, checklist vuông ngắn gọn, chú thích súc tích kiểu sổ tay nghiên cứu | [BP-46](visual-references/samples/char-profile-02_cap-planb-grid.jpg) |
+| **Rio** (*Romantic Goth*) | Nền ấm `[169,107,79]`, nhấn mận/rượu vang `[129,59,100]` | Trăng khuyết, sao mảnh, dải phim 35mm, hoa/lá ép khô, mực rượu vang đậm | Trầm lắng, quan sát tinh tế, giàu chất thơ | Khoảng thở rộng, khung dải phim (*filmstrip*), dòng chú nhẹ nhàng sâu lắng, gạch chân nét mực kép | [BP-47](visual-references/samples/char-profile-03_rio-after-hours.jpg) |
+| **Leo** (*90s Hip-hop*) | Nền ấm `[201,138,89]`, vàng nghệ `[210,161,42]` | Tường gạch, vệt cọ vàng, vé nhạc, băng cassette, vương miện nhỏ, họa tiết đường phố *(0 logo thật `C1`)* | Phóng khoáng, vui vẻ, giàu năng lượng nhóm | Khối thẻ đa cột kiểu zine/poster, tiêu đề nghiêng táo bạo, mũi tên chỉ lựa chọn *Try this instead* | [BP-48](visual-references/samples/char-profile-04_leo-weekend-remix.jpg) |
+| **Archer** (*Classic Western*) | Nền ấm `[185,130,95]`, nâu da `[150,99,58]` | Sổ tay hành trình, bản đồ tuyến nét đứt/nét liền, ký họa núi/thông, polaroid kẹp ghim | Tự do, chiêm nghiệm, thực địa | Bố cục *Planned path vs Actual path*, thẻ giấy cũ rách mép, ghi chú ngắn theo chặng đi | [BP-49](visual-references/samples/char-profile-05_archer-road-notes.jpg) |
+| **Libby** (*Acubi Minimalism*) | Nền sáng `[227,179,147]`, tím khói `[137,134,190]` | Tím khói/than chì tối giản, giấy xé mép sạch, hoa oải hương ép, ánh sao nhỏ | Nhẹ nhàng, chọn lọc, tinh gọn | Nhiều khoảng trắng sạch, đối chiếu lựa chọn tối giản (`A ... or B ...`), ít họa tiết trang trí | [BP-50](visual-references/samples/char-profile-06_libby-little-choices.jpg) |
+
+---
+
+## 4. Comic Visual Language & Reference Units
+
+### 4.1 Design Vocabulary (`9` Hình thức Panel) vs. Trạng thái Mã `vidkit`
+* **Được phép trong thiết kế (`Design Vocabulary` — dùng cho Storyboard, Booklet & Prototypes):** `Rectangular`, `Diagonal`, `Inset`, `Panel Breaking`, `Full Bleed`, `Organic / Torn Panels`, `Triptych`, `Asymmetric Grid`, `Polaroid Collage` (minh họa tại *Owner Review*).
+* **Đã triển khai trong `vidkit.comic` (kiểm chứng trên `main` ngày `2026-12-05`, chưa tự xác nhận tính năng mới):** `PolygonPanelLayout` (`polygon` / chữ nhật), `DiagonalSplitLayer` (hiện là chia chéo tĩnh — nâng cấp động ở `PRO-014`), `InsetPanelLayer`, `PanelBreakingLayer`. Các hình thức như `Organic / Torn`, `Triptych`, `Asymmetric Grid`, `Polaroid Collage` ưu tiên dựng bằng HTML/CSS/SVG trong *Booklet* / *Presentation Templates* (`TPL`), không ép code tất cả vào `vidkit.comic` cùng lúc.
+
+### 4.2 Đơn vị Tham chiếu Chuẩn (`Units`)
+| Thành phần | Video `1920×1080` (`vidkit` / `TPL` / `PL`) | Booklet `Portrait` (`1200×1700` / `A4`) |
+| :--- | :--- | :--- |
+| **Panel Border (`border_width`)** | `ratio` theo bề rộng khung (`0.004–0.006` of `W`, mặc định `~8–11 px`) | `pt` / `px` (`2–3 pt` / `4–6 px` khi xuất `1200px`) |
+| **Gutter (`gutter_width`)** | `ratio` theo bề rộng khung (`0.006–0.010` of `W`) | `mm` / `px` (`4–6 mm` / `16–24 px`) |
+| **Icon Stroke** | `px` theo `1080p` (`2.5–3.5 px`, `viewBox` SVG chuẩn `24×24`) | `pt` / `px` (`1.5–2 pt` trên SVG vector) |
+| **Padding & Spacing** | Grid `8 px` hoặc `ratio` (`0.015–0.03` of `W/H`) | Grid `8 px` (`24–40 px` @ `150 DPI` ≈ `4–7 mm`) |
+
+### 4.3 Regression Baseline (Iconography, Speech Bubbles, Transition Grammar & Split-Attention)
+* **Iconography:** Bộ SVG nét mực `#29242D` (`viewBox 24×24`, `stroke-width 2.5–3.5 px` @ `1080p` / `1.5–2 pt` print): `calendar`, `clock`, `notebook`, `pencil`, `lightbulb`, `check-circle`, `headphones`, `waveform-static` *(chỉ minh họa, không làm nút giả)*, `coffee-cup`, `chat-bubble`, `location-pin`.
+* **Speech Bubble Styles:** Giữ đủ `6` kiểu của [vidkit.comic](../../../../tools/vidkit/docs/fx/KEYS.md#hiệu-ứng-comic-bubble) (`normal`, `spiky_shout`, `dashed_whisper`, `cloud_thought`, `hesitation`, `deadpan_minimal`), nền `#FFFFFF` (Video) / `#F3E9D9` (Booklet), viền `#29242D`.
+* **Transition Grammar & Comic-to-Notebook:** `DiagonalSplit` (`PRO-014` `0.35–0.45s` preset), `Comic-to-Notebook` (`TPL-02`: thu khung truyện thành *Polaroid* trên nền `#F3E9D9` hoặc lật trang `0.4–0.6s`), `Page Slide / Hold / Fade` (`0.2–0.35s`). Không đặt hiệu ứng mạnh đè lên cửa sổ phát âm cụm mục tiêu `CK-*` (`LINT-COMIC-SPLIT-ATTENTION`).
+
+---
+
+## 5. Semantic Highlight & Dialogue Rules
+
+* **4 Semantic Highlight Roles (chỉ dùng có mục đích học tập, không trang trí vô nghĩa):**
+  1. `target_phrase`: Vệt bút dạ `color.gold` / `color.rose` (`25–30%` alpha) + gạch chân mực; dùng cho cụm mục tiêu `CK-*`.
+  2. `sentence_pattern`: Khung hoặc nhãn cấu trúc `color.slate` (ví dụ `I ended up + V-ing`).
+  3. `correction` / contrast: So sánh trực quan `✕` (`color.rose`) vs `✓` (`color.slate` / `color.gold`), ví dụ `Fri 6 PM ✕ → Sat 10 AM ✓`.
+  4. `active_spoken_text`: Nhấn cụm/dòng đang được đọc ở `TPL-03` (lượt 2) hoặc `PL-01`.
+* **Quy tắc Speech Bubble (`vidkit.comic` & Booklet):**
+  * **Vị trí & che khuất:** Đặt gần đầu người nói, **tuyệt đối không** che mắt, miệng, đạo cụ cốt lõi (đồng hồ, màn hình điện thoại) hay dải phụ đề `y = 0.80..0.92`.
+  * **Thứ tự đọc (`Reading Order`):** Trái → phải, trên → dưới; câu hỏi/mở trước nằm cao hơn câu đáp.
+  * **Speaker Attribution:** Đuôi bong bóng chỉ rõ về miệng/vai người nói (hoặc avatar nhỏ khi ở chế độ *Transcript* `TPL-03`).
+
+---
+
+## 6. Sprite Dialogue (`Mode B`) & Passive Listening (`PL-01`)
+
+* **Phương thức ưu tiên:** `Passive Listening` dùng **Mode B (`Sprite Dialogue Mode`)** — nền bối cảnh sạch (*Environment Pack*) + sprite nhân vật tái sử dụng (*Expression Pack*, *Pose Pack*).
+* **Registration Anchors & Continuity:** Mọi sprite cùng nhân vật dùng chung điểm neo chân/hông và chuẩn chiều cao đầu `U` (`ZUP-01` / `Character Consistency Bible`) để không bị nhảy kích thước hay trôi vị trí khi `Pose Swap` / `Expression Swap`.
+* **Cấm giảm Alpha sprite để nhấn người nói:** **Không** giảm `opacity` của người nghe xuống trong suốt (tránh nhìn xuyên nền). Thay bằng **tăng/giảm nhẹ độ sáng (`brightness 0.85–0.92`) hoặc color grading dịu nhẹ** trên người nghe, giữ người đang nói ở mức chuẩn `1.0`.
+* **Hai Configurable Listening Presets (`PL-01`):**
+  1. **`Sentence Repeat`:** Phát cụm mục tiêu hoặc câu ví dụ ngắn → khoảng nghỉ lặp lại (`pause_sec` configurable, mặc định `1.0–1.5s`) → phát lại hoặc biến thể ngắn.
+  2. **`Dialogue Repeat`:** Phát cặp thoại ngắn hoàn chỉnh (`Gemma ↔ Cap`, giữ giọng canonical) → khoảng nghỉ chuyển lượt (`pause_sec` configurable) → lặp lại cụm/cặp tiếp theo.
+* **Giới hạn trải nghiệm:** Đơn giản, ngắn (`~2–3` phút), không tạo storyline mới, không biến thành podcast, và không tạo pipeline sản xuất độc lập.
+
+---
+
+## 7. Audio Identity (Bao gồm Profile riêng cho Passive Listening)
+
+| Profile | Giọng & Nhịp | BGM & SFX | Loudness & True Peak (`AU-1..AU-5`) |
+| :--- | :--- | :--- | :--- |
+| **Main Video (`TPL-01..08`)** | Giọng nhân vật canonical tự nhiên; khoảng nghỉ `Recall Hold` tĩnh sạch | `Opening Jingle` (`2–3s`), `Notebook Cue` (lật giấy `CC0`), `AUD-END` café; `0` tiếng click nút giả | **Per-asset:** cân thoại `-18..-16 LUFS`, nhạc nền dưới thoại `-20..-24 dB` · **Final mix:** `-14.0 LUFS` integrated, True Peak `<= -1.5 dBTP` |
+| **Passive Listening (`PL-01`)** | Giọng canonical rõ ràng, nối âm tự nhiên, khoảng nghỉ `1.0–1.5s` giữa lượt | **Mặc định KHÔNG BGM và KHÔNG SFX gây phân tâm** (giữ mắt-tự-do, nghe sạch khi di chuyển) | **Per-asset:** thoại sạch đồng đều · **Final mix:** `-14.0 LUFS` integrated, True Peak `<= -1.5 dBTP` |
+
+---
+
+## 8. Cổng Nghiệm thu Token (`EPIC-042C`)
+1. Mọi thông số `default` trên được kiểm chứng qua **Static Screen Prototypes** (`TPL-01..08`, `BK-01..06`, `PL-01`) và **Render Tests** thực tế (test đọc **portrait-fit**, **landscape playback**, và **mobile booklet reading** trên điện thoại).
+2. Chỉ đóng băng token sau khi **Owner cấp Visual Acceptance** ở `EPIC-042C`.

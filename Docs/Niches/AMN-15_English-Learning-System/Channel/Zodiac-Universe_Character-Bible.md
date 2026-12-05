@@ -1,8 +1,8 @@
 # ZODIAC FASHION UNIVERSE
 ## Official Character Bible — AMN-15
 
-**Version:** 0.2 — Proposed Canon (thay `v0.1`: đổi tên thành *Zodiac Fashion Universe*, bổ sung format *Animated slice-of-life comedy*, thay `CHR-06` thành **Libby** — *Libra · Acubi*, chuyển **Sage** thành khách mời định kỳ `CHR-07`, gắn đủ `6` bảng tạo hình `BP-01..BP-06`; vẫn giữ trạng thái `Research/` — chưa mở sản xuất)
-**Visual Identity:** [ZUP-01 — Zodiac Urban Pop](Character-Universe_Zodiac-Urban-Pop_ZUP01.md) · [Bảng tạo hình nhân vật (`BP-01..BP-28`)](../Channel/visual-references/README.md) · [Character Consistency Bible (`v1.1` — Proposed design standard)](../Channel/visual-references/Character-Consistency-Bible.md) · [`AMN15_Character_Canon_v1.json`](../Channel/visual-references/AMN15_Character_Canon_v1.json)
+**Version:** 1.0 — **Official Canon** (được Owner nâng từ `Research/` lên thư mục chính thức `Channel/` ngày `2026-12-05`; phát triển từ bản `0.2` của *Zodiac Fashion Universe*, `6` nhân vật chính `CHR-01..CHR-06`, bảng tạo hình `BP-01..BP-06`)
+**Visual Identity:** [ZUP-01 — Zodiac Urban Pop](../Research/Character-Universe_Zodiac-Urban-Pop_ZUP01.md) · [Bảng tạo hình nhân vật (`BP-01..BP-28`)](visual-references/README.md) · [Character Consistency Bible (`v1.1` — Proposed design standard)](visual-references/Character-Consistency-Bible.md) · [`AMN15_Character_Canon_v1.json`](visual-references/AMN15_Character_Canon_v1.json)
 **Setting:** A contemporary multicultural city
 **Format:** Animated slice-of-life comedy
 **Core Cast:** Six adult characters (`CHR-01..CHR-06`, tuổi `22–32`, tuân thủ `R-47`)
@@ -25,12 +25,12 @@ Natural English is embedded within their stories rather than presented as a conv
 
 | ID & Name | Zodiac / Age | Fashion Identity | Archetype | Visual Sheet |
 | :--- | :--- | :--- | :--- | :--- |
-| `CHR-01` **Gemma** | Gemini ♊ · `23` | Y2K Maximalist | The Creative Chaos | [chr-01_gemma-dossier.jpg](../Channel/visual-references/samples/chr-01_gemma-dossier.jpg) (`BP-01`) |
-| `CHR-02` **Cap** | Capricorn ♑ · `26` | Dark Academia | The Strategist | [chr-02_cap-dossier.jpg](../Channel/visual-references/samples/chr-02_cap-dossier.jpg) (`BP-02`) |
-| `CHR-03` **Rio** | Scorpio ♏ · `25` | Romantic Goth | The Silent Observer | [chr-03_rio-dossier.jpg](../Channel/visual-references/samples/chr-03_rio-dossier.jpg) (`BP-03`) |
-| `CHR-04` **Leo** | Leo ♌ · `24` | 90s Hip-hop | The Showman | [chr-04_leo-dossier.jpg](../Channel/visual-references/samples/chr-04_leo-dossier.jpg) (`BP-04`) |
-| `CHR-05` **Archer** | Sagittarius ♐ · `32` | Classic Western | The Experienced Wanderer | [chr-05_archer-dossier.jpg](../Channel/visual-references/samples/chr-05_archer-dossier.jpg) (`BP-05`) |
-| `CHR-06` **Libby** | Libra ♎ · `22` | Acubi | The Adaptive Soul | [chr-06_libby-dossier.jpg](../Channel/visual-references/samples/chr-06_libby-dossier.jpg) (`BP-06`) |
+| `CHR-01` **Gemma** | Gemini ♊ · `23` | Y2K Maximalist | The Creative Chaos | [chr-01_gemma-dossier.jpg](visual-references/samples/chr-01_gemma-dossier.jpg) (`BP-01`) |
+| `CHR-02` **Cap** | Capricorn ♑ · `26` | Dark Academia | The Strategist | [chr-02_cap-dossier.jpg](visual-references/samples/chr-02_cap-dossier.jpg) (`BP-02`) |
+| `CHR-03` **Rio** | Scorpio ♏ · `25` | Romantic Goth | The Silent Observer | [chr-03_rio-dossier.jpg](visual-references/samples/chr-03_rio-dossier.jpg) (`BP-03`) |
+| `CHR-04` **Leo** | Leo ♌ · `24` | 90s Hip-hop | The Showman | [chr-04_leo-dossier.jpg](visual-references/samples/chr-04_leo-dossier.jpg) (`BP-04`) |
+| `CHR-05` **Archer** | Sagittarius ♐ · `32` | Classic Western | The Experienced Wanderer | [chr-05_archer-dossier.jpg](visual-references/samples/chr-05_archer-dossier.jpg) (`BP-05`) |
+| `CHR-06` **Libby** | Libra ♎ · `22` | Acubi | The Adaptive Soul | [chr-06_libby-dossier.jpg](visual-references/samples/chr-06_libby-dossier.jpg) (`BP-06`) |
 
 ---
 

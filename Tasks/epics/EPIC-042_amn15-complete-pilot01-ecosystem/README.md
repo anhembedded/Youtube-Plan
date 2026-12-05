@@ -1,6 +1,6 @@
 # EPIC-042 — `AMN-15`: Hệ sinh thái 3 Sản phẩm Hoàn chỉnh & Nâng cấp `Pilot 01` (`PRO-014..017`)
 
-- **Status:** 🔵 Planned (`0/8` tasks done; `EPIC-042A` và `EPIC-042B` đã sẵn sàng `Ready`)
+- **Status:** 🟡 In progress (`1/8` tasks done; `EPIC-042A` ✅ Done, `EPIC-042C` Wave 1 Visual Prototyping đang chạy)
 - **Origin:** Owner trong chat `2026-12-05` (*"Okay, I want to kick off 4 proposal."*), chấp nhận [PRO-014](../../proposal/PRO-014.md), [PRO-015 v2.0](../../proposal/PRO-015.md), [PRO-016](../../proposal/PRO-016.md) và [PRO-017](../../proposal/PRO-017.md) tại [D-214](../../../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md).
 - **North star:** [Channel/README.md](../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md) (`CH-1..CH-7`, `AX-1..AX-7`) và [pilot01-weekend-plans](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/TRACKING.md).
 - **Phases:** `Charter: skipped — PRO-014..017 & D-214 đã khóa phạm vi · Discover: skipped — AMN-15 Discover đã khóa ở D-204 · De-risk: dùng Pilot 01 đo KPI-7 vào Results.md · Decisions: D-214`
@@ -24,9 +24,9 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-042A](incomplete/EPIC-042A_revise-channel-architecture-and-draft-design-system.md) | Khóa kiến trúc `Mode A/B/Hybrid` + `8` phần trong `Channel/README.md` & soạn *Shared Presentation Design System* (`Design` · Reasoning: `High`) | `D-214` | 🟡 | 🔵 Planned (`Ready`) |
+| [EPIC-042A](completed/EPIC-042A_revise-channel-architecture-and-draft-design-system.md) | Khóa kiến trúc `Mode A/B/Hybrid` + `8` phần trong `Channel/README.md` & soạn *Shared Presentation Design System* (`Design` · Reasoning: `High`) | `D-214` | 🟡 | ✅ Done (`2026-12-05`) |
 | [EPIC-042B](incomplete/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md) | Thiết kế hợp đồng `episode-learning.json` & SPEC `PRO-014` (`DiagonalSplit` động + `4` manga FX) (`Design` · Reasoning: `High`) | `D-214` | 🟡 | 🔵 Planned (`Ready`) |
-| [EPIC-042C](incomplete/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Dựng Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & xin Owner Visual Sign-off (`Execution` · Reasoning: `Medium`) | `EPIC-042A` | 🔴 | 🔵 Planned (`Draft`) |
+| [EPIC-042C](incomplete/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Dựng Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & xin Owner Visual Sign-off (`Execution` · Reasoning: `Medium`) | [EPIC-042A](completed/EPIC-042A_revise-channel-architecture-and-draft-design-system.md) | 🔴 | 🟡 In progress (`Ready — Wave 1`) |
 | [EPIC-042D](incomplete/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md) | Cài đặt `PRO-014` (`DiagonalSplit` động, `PanelExpansion`, `4` manga FX) vào `vidkit.comic` & `timeline.json` (`Execution` · Reasoning: `High`) | `EPIC-042B` | 🟡 | 🔵 Planned (`Draft`) |
 | [EPIC-042E](incomplete/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Xây code `TPL-01..08`, `BK-01..06` (`PNG/PDF`), `PL-01` & `Mode B Starter Pack` (`Gemma + Cap`) (`Execution` · Reasoning: `High`) | `EPIC-042B`, `EPIC-042C` | 🔴 | 🔵 Planned (`Draft`) |
 | [EPIC-042F](incomplete/EPIC-042F_sync-pilot01-and-render-3-product-rough-cuts.md) | Đồng bộ `04/05/06/episode-learning.json/timeline.json` & dựng bản nháp `3` sản phẩm `Pilot 01` (`Execution` · Reasoning: `High`) | `EPIC-042D`, `EPIC-042E` | 🔴 | 🔵 Planned (`Draft`) |

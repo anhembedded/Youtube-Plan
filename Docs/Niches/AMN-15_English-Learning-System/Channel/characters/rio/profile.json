@@ -1,22 +1,57 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "char_id": "rio",
   "display_name": "Rio",
+  "age": 25,
+  "archetype": "The Silent Observer (Creative photographer / observant soul)",
   "height_cm": 170.0,
   "heads_tall": 7.5,
   "footwear_cm": 4.0,
   "palette": {
-    "skin_base": [
-      169,
-      107,
-      79
-    ],
-    "chart_accent": [
-      129,
-      59,
-      100
-    ]
+    "skin_base": [169, 107, 79],
+    "chart_accent": [129, 59, 100]
   },
+  "visual": {
+    "frame": "Balanced, poised adult frame (170 cm, 7.5 heads tall)",
+    "face_shape": "Sculpted poised adult face, dark expressive eyes, defined lips, calm observant gaze",
+    "skin_tone": "Matte #A96B4F (natural rich warm-olive/tan depth, non-glossy)",
+    "hair": "Long dark voluminous waves/curls rendered as inked masses with delicate stray strands",
+    "outfit": "Romantic Goth: deep burgundy/plum velvet jacket or cardigan (matte velvet tonal depth), black delicate inked lace camisole/collar",
+    "accessories": "Vintage 35mm camera, layered silver/dark jewelry"
+  },
+  "personality": {
+    "core_traits": ["observant", "poetic", "perceptive", "emotionally grounded", "subtle wit"],
+    "social_energy": "Calm, magnetic, unhurried",
+    "humor_style": "Quiet, perceptive, understated",
+    "emotional_style": "Deeply empathetic listener; notices what others miss"
+  },
+  "acting_direction": {
+    "posture": "Relaxed poised shoulders, unhurried movement",
+    "gesture_size": "Graceful, minimal",
+    "smile_type": "Subtle knowing smile rather than loud laughter",
+    "eye_contact": "Soft, reflective, attentive",
+    "default_expression": "Quietly observant",
+    "speaking_energy": "Calm, unhurried, deliberate weight"
+  },
+  "do_not": [
+    "Not bubbly or hyperactive",
+    "Not cartoonishly gloomy or edgy",
+    "Not a glossy glamour portrait"
+  ],
+  "signature_behavior": [
+    "Notices small atmospheric details quietly",
+    "Holds 35mm camera or coffee cup thoughtfully",
+    "Offers concise, grounding observations"
+  ],
+  "dialogue_voice": {
+    "tone": "Warm, unhurried, reflective, perceptively direct",
+    "speech_habits": ["Want some company?", "Look at that..."]
+  },
+  "prompt_references": [
+    "../../visual-references/samples/chr-03_rio-dossier.jpg",
+    "../../visual-references/samples/chr-00_barefoot-height-head-scale.png",
+    "../../visual-references/samples/ref-08_rooftop-want-some-company.jpg"
+  ],
   "ref_plates": [
     "ref_plates/rio_dossier.jpg"
   ]

@@ -1,7 +1,7 @@
 # EPIC-042 — Tracking
 
 - **Epic:** [README.md](README.md)
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress
 - **Target completion:** None — no deadline (Clarify §5.1)
 - **Renders:** GitHub Markdown, VS Code Mermaid preview, or mermaid.live.
 
@@ -20,9 +20,9 @@ gantt
     PRO-014..017 Owner Kickoff (D-214)  :done,    d214, 2026-12-05, 1d
 
     section Design and Visual Sign-off
-    EPIC-042A Channel Arch & Design System :active,  tA, after d214, 2d
+    EPIC-042A Channel Arch & Design System :done,    tA, 2026-12-05, 1d
     EPIC-042B Data Contract & PRO-014 Spec :active,  tB, after d214, 2d
-    EPIC-042C Static Prototypes & Sign-off :         tC, after tA, 2d
+    EPIC-042C Static Prototypes & Sign-off :active,  tC, after tA, 2d
     Phase 1 Gate (Design & Visual Sign-off):milestone, g1, after tC, 0d
 
     section Engineering and Templates
@@ -43,9 +43,9 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-042A](incomplete/EPIC-042A_revise-channel-architecture-and-draft-design-system.md) | Channel Architecture (`Mode A/B/Hybrid`, `8` phần) & Shared Presentation Design System | `main` / `wip/amn15` | 🟡 | 🔵 Planned (`Ready`) | — |
+| [EPIC-042A](completed/EPIC-042A_revise-channel-architecture-and-draft-design-system.md) | Channel Architecture (`Mode A/B/Hybrid`, `8` phần) & Shared Presentation Design System | `main` | 🟡 | ✅ Done | 2026-12-05 |
 | [EPIC-042B](incomplete/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md) | Contract `episode-learning.json` & SPEC `PRO-014` Comic Motion | `main` | 🟡 | 🔵 Planned (`Ready`) | — |
-| [EPIC-042C](incomplete/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & Owner Sign-off | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
+| [EPIC-042C](incomplete/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & Owner Sign-off | `main` | 🔴 | 🟡 Active (`Wave 1`) | — |
 | [EPIC-042D](incomplete/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md) | Cài đặt `PRO-014` (`DiagonalSplit` động + `4` manga FX) trong `vidkit` | `main` | 🟡 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042E](incomplete/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Cài đặt `TPL-01..08`, `BK-01..06`, `PL-01` & `Mode B Starter Pack` | `main` / `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042F](incomplete/EPIC-042F_sync-pilot01-and-render-3-product-rough-cuts.md) | Đồng bộ `Pilot 01` (`04/05/06/timeline`) & dựng `3` rough cuts | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
@@ -66,6 +66,6 @@ gantt
 
 | Blocker or dependency | Tasks affected | Resolution / owner | Status |
 | :--- | :--- | :--- | :--- |
-| Owner duyệt *Shared Presentation Design System* & tên kênh công khai (hoặc placeholder) | `EPIC-042C` | Owner duyệt sau `EPIC-042A` | 🟡 Open |
+| Owner duyệt *Shared Presentation Design System* & tên kênh công khai (hoặc placeholder) | `EPIC-042C` | Owner duyệt `v0.2` cho Visual Prototyping (`2026-12-05`); giữ placeholder tên kênh tới khi chốt Visual Sign-off | ✅ Resolved (`Wave 1`) |
 | Owner nghiệm thu *Static Screen Prototypes* (`TPL-01..08`, `BK-01..06`, `PL-01`) | `EPIC-042E` | Owner sign-off ở `EPIC-042C` | 🟡 Open |
 | Owner chốt tên & tạo public GitHub repo cho thư viện *The Corner Notebook* | `EPIC-042H` | Owner duyệt trước khi xuất bản | 🟡 Open |

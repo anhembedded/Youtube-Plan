@@ -1,22 +1,57 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "char_id": "archer",
   "display_name": "Archer",
+  "age": 32,
+  "archetype": "The Experienced Wanderer (Seasoned traveler)",
   "height_cm": 187.0,
   "heads_tall": 7.75,
   "footwear_cm": 3.5,
   "palette": {
-    "skin_base": [
-      185,
-      130,
-      95
-    ],
-    "chart_accent": [
-      150,
-      99,
-      58
-    ]
+    "skin_base": [185, 130, 95],
+    "chart_accent": [150, 99, 58]
   },
+  "visual": {
+    "frame": "Tallest of the cast (187 cm, 7.75 heads tall), broader mature adult frame",
+    "face_shape": "Mature angular jaw, light stubble, weathered calm eyes, relaxed brows",
+    "skin_tone": "Matte #B9825F (natural sun-weathered undertone, non-glossy)",
+    "hair": "Dark tousled medium hair under classic felt hat",
+    "outfit": "Classic Western: worn brown leather/suede field jacket (matte grain & natural creases), patterned bandana, denim shirt/jeans (heavy woven texture)",
+    "accessories": "Wide-brim hat, rugged belt buckle, leather satchel"
+  },
+  "personality": {
+    "core_traits": ["grounded", "philosophical", "unhurried", "reassuring", "quietly humorous"],
+    "social_energy": "Steady, warm mentor/older-brother energy",
+    "humor_style": "Calm perspective, gentle irony",
+    "emotional_style": "Unfazed by detours or delays"
+  },
+  "acting_direction": {
+    "posture": "Easy balanced weight, relaxed broad shoulders",
+    "gesture_size": "Unhurried, steady",
+    "smile_type": "Calm warm half-smile",
+    "eye_contact": "Warm, steady, reassuring",
+    "default_expression": "Relaxed and seasoned",
+    "speaking_energy": "Unhurried, warm, grounded"
+  },
+  "do_not": [
+    "Not young or boyish",
+    "Not stiff",
+    "Not a caricature cowboy"
+  ],
+  "signature_behavior": [
+    "Takes unexpected detours calmly",
+    "Checks scenic routes and paper maps",
+    "Reassures younger friends with calm perspective"
+  ],
+  "dialogue_voice": {
+    "tone": "Warm, unhurried, reassuring, seasoned",
+    "speech_habits": ["Worth the detour.", "No rush."]
+  },
+  "prompt_references": [
+    "../../visual-references/samples/chr-05_archer-dossier.jpg",
+    "../../visual-references/samples/chr-00_barefoot-height-head-scale.png",
+    "../../visual-references/samples/ref-08_rooftop-want-some-company.jpg"
+  ],
   "ref_plates": [
     "ref_plates/archer_dossier.jpg"
   ]

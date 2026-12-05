@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Ngày tiếp nhận** | `2026-12-03` |
 | **Trạng thái** | **Owner Creative Vision (lưu trữ tại `Research/`) — chưa biến thành hard rules, chưa mở sản xuất (`EPIC-038B` giữ khóa), chưa cam kết sản xuất hàng loạt** |
-| **Liên kết đối chiếu** | [Niche.md](../Niche.md) · [Discover v1.1](Discover.md) · [SL-04 v0.4](Series-28-Day-Evaluation.md) · [Channel (`CH-1..CH-5`, `AX-1..AX-7`)](../Channel/README.md) · [Character Bible (`v0.2`)](Zodiac-Universe_Character-Bible.md) · [Character Consistency Bible (`v1.1`)](../Channel/visual-references/Character-Consistency-Bible.md) · [Visual References (`BP-01..BP-28`)](../Channel/visual-references/README.md) · [D-204](../../../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) |
+| **Liên kết đối chiếu** | [Niche.md](../Niche.md) · [Discover v1.1](Discover.md) · [SL-04 v0.4](Series-28-Day-Evaluation.md) · [Channel (`CH-1..CH-5`, `AX-1..AX-7`)](../Channel/README.md) · [Character Bible (`v0.2`)](../Channel/Zodiac-Universe_Character-Bible.md) · [Character Consistency Bible (`v1.1`)](../Channel/visual-references/Character-Consistency-Bible.md) · [Visual References (`BP-01..BP-28`)](../Channel/visual-references/README.md) · [D-204](../../../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) |
 
 > **Nguyên tắc tiếp nhận (§15):** Đây là bản định vị tầm nhìn cấp Owner cho `AMN-15`. Các nội dung trong đây được phân tách rạch ròi thành `6` lớp (*Owner vision*, *Creative direction*, *Educational principles*, *Production constraints*, *Hypotheses requiring validation*, *Approved decisions*); không tự động ép mọi mục thành quy tắc cứng, không mở sản xuất mới và không xây pipeline mới khi chưa đi qua các gate hiện hành. Hướng từ vựng sách giáo khoa (`SL-01`) vẫn là một ứng viên series tách biệt, không làm thay đổi bản sắc cốt lõi của vũ trụ animation.
 
@@ -387,7 +387,7 @@ Không tự động biến toàn bộ tầm nhìn thành hard rules, không tự
 
 ### 1. Các điểm đã tương thích
 - **Triết lý sư phạm (`SL-04 v0.3/v0.4`, `Channel/README.md` `CH-1..CH-3`, `Discover v1.1` §1a):** Khớp toàn phần nguyên tắc `Meaning Through Experience`, `No Vietnamese Narration`, `Show, Don't Explain`, `Natural Speech`, `5` chức năng giáo dục và `AX-1..AX-7`.
-- **Dàn `6` nhân vật chính & tính cách (`Zodiac-Universe_Character-Bible.md` `v0.2`, `Character-Consistency-Bible.md` `v1.1`):** Khớp tên, tuổi, cung, thời trang (`Gemma`, `Cap`, `Rio`, `Leo`, `Archer`, `Libby`) và triết lý không biến nhân vật thành khuôn mẫu giáo huấn (`§8` & `§10` của Character Bible `v0.2`).
+- **Dàn `6` nhân vật chính & tính cách (`../Channel/Zodiac-Universe_Character-Bible.md` `v0.2`, `Character-Consistency-Bible.md` `v1.1`):** Khớp tên, tuổi, cung, thời trang (`Gemma`, `Cap`, `Rio`, `Leo`, `Archer`, `Libby`) và triết lý không biến nhân vật thành khuôn mẫu giáo huấn (`§8` & `§10` của Character Bible `v0.2`).
 - **Kỹ thuật dựng & nguyên tắc nhất quán (`ZUP-01`, `Character Bible v0.2` §7, `Character-Consistency-Bible.md`, `visual-references/README.md`):** Khớp 100% hướng *không skeletal animation*, dùng `pose/expression swapping`, cutout, parallax, camera và giữ model trung tính làm chuẩn thay vì lấy ảnh action gần nhất làm chuẩn mới.
 
 ### 2. Các điểm chưa tương thích / khoảng trống cần xử lý trước khi vào bước tiếp
