@@ -1,6 +1,6 @@
 # EPIC-042C — Dựng Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & xin Owner Visual Sign-off
 
-**Status:** 🟡 In progress (`Wave 1: TPL-02, BK-03, PL-01, TPL-06 đã render — chờ Owner Visual Acceptance`)
+**Status:** 🟡 In progress (`Wave 1 Owner Review: Technical direction accepted, Visual acceptance pending — cần Organic UI Asset Pack & Font Pack trước khi re-render Wave 1 v2 + Wave 2`)
 **Task type:** Execution
 **Reasoning demand:** Medium — Dựng bản mẫu tĩnh `1920×1080` và `Portrait` đúng chuẩn *Shared Presentation Design System* trước khi code hóa thành component
 **Readiness:** Ready — `EPIC-042A` đã xong (`Shared-Presentation-Design-System.md v0.2.1` được duyệt cho Visual Prototyping)
@@ -77,7 +77,7 @@ Theo Bước `3` và `4` của [PRO-015 v2.0 §6](../../../proposal/PRO-015.md#6
 - **Independent review:** Owner nghiệm thu trực tiếp từng đợt Wave 1 & Wave 2.
 
 ## Resume
-- **Last verified result (`2026-12-05`):** Đã render và mở kiểm trực quan `4` static prototypes **Wave 1** bằng HTML/CSS/SVG + headless Chrome tại `Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/`: `wave1_TPL-02_learning-notebook.png`, `wave1_BK-03_character-learning-notes.png`, `wave1_PL-01_passive-listening.png`, `wave1_TPL-06_episode-summary.png`.
-- **Unchecked criteria:** `AC 1` (Wave 2 sau khi Owner duyệt Wave 1), `AC 2` (Owner kiểm đọc trên điện thoại), `AC 3` (Owner Visual Sign-off).
-- **Blocker:** Chờ Owner xem `4` bản render Wave 1 và phản hồi chỉnh sửa (nếu có) trước khi render Wave 2.
-- **Next action:** Sau khi Owner duyệt/góp ý Wave 1, tinh chỉnh token nếu cần và render tiếp Wave 2 (`TPL-01, 03, 04, 05, 07, 08` & `BK-01, 02, 04, 05, 06`).
+- **Last verified result (`2026-12-05`):** Owner đã review Wave 1 (`Technical direction accepted. Visual acceptance pending`), gửi `2` ảnh chuẩn scrapbook hữu cơ (`BP-53`, `BP-54`) và duyệt hướng dùng ChatGPT tạo sẵn **Organic Scrapbook UI Asset Pack** (giấy xé, washi tape, thẻ lịch vẽ tay, icon mực tay, khung Polaroid, lớp bàn tiền cảnh `PL-01`) + nâng cấp [Shared-Presentation-Design-System.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/Shared-Presentation-Design-System.md) lên `v0.3`.
+- **Unchecked criteria:** `AC 1` (re-render Wave 1 v2 bằng organic assets + Wave 2 đủ `15/15`), `AC 2` (Owner kiểm đọc trên điện thoại), `AC 3` (Owner Visual Sign-off).
+- **Blocker:** Chờ Owner gen bộ **Organic Scrapbook UI Asset Pack** (sạch chữ, nền trắng `#FFFFFF`) + xác nhận Font Pack (`Caveat Brush` / `Shantell Sans` / `Comic Neue` / `Nunito`).
+- **Next action:** Sau khi Owner gửi ảnh asset UI hữu cơ + foreground table `PL-01`, tách nền RGBA bằng `vidkit video-cutout`, re-render Wave 1 v2 + render Wave 2 (`TPL-01, 03, 04, 05, 07, 08` & `BK-01, 02, 04, 05, 06`) trình Owner duyệt.

@@ -1,10 +1,13 @@
-# Shared Presentation Design System (`v0.2`) — *The Corner Stories · The Corner Notebook · Your Turn*
+# Shared Presentation Design System (`v0.3`) — *The Corner Stories · The Corner Notebook · Your Turn*
 
-- **Trạng thái:** `v0.2.3` (Approved for Visual Prototyping — `2026-12-05`; bổ sung chuẩn chất liệu `ZUP-01 — Tactile Ink & Print` tại [ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md); **Final token & material freeze pending** Owner Visual Acceptance ở `EPIC-042C`).
-- **Tham chiếu nghệ thuật (`Art Direction`):** [BP-29..BP-52](visual-references/README.md); **Primary Material Reference:** [BP-14](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (*Rio & Libby rooftop*).
-- **Nguyên tắc cốt lõi:** *"Consistency does not mean uniformity."* Các thông số opacity, spacing, timing chuyển cảnh và mật độ trang trí là **design defaults / presets** (chưa khóa cứng trước khi xem bản render thật trên điện thoại), trừ các giới hạn kỹ thuật bắt buộc: safe area, cấm nút giả, `0` dùng mã `AMN-15` làm tên công khai, và **tách rõ quy trình ảnh giữa Video vs. Notebook**:
-  * **Video (`TPL-01..08`, `PL-01`):** Ảnh nền / *Master Frame* / *Sprite Mode B* do Owner gen sạch chữ; toàn bộ chữ học tập, câu thoại và subtitle render bằng code từ `episode-learning.json`.
-  * **Notebook (`BK-01..06`):** Không bắt ChatGPT gen khung nền trống vô hồn — Owner có thể để ChatGPT gen **nguyên trang Notebook giàu minh họa và cá tính nhân vật** (hoặc trang chừa ô giấy sạch), sau đó bắt buộc qua cổng **`QG-BK-1`** soi `100%` chính tả & độ khớp `02_SOURCE_DOSSIER` / `05_SCRIPT`: đúng thì dùng thẳng, sai ô chữ nào thì **patch đè đúng ô đó bằng code**.
+- **Trạng thái:** `v0.3` (Owner Wave 1 Visual Review `2026-12-05`: *Technical direction accepted; Visual acceptance pending* — nâng cấp sang **Organic Graphic-Novel Scrapbook UI**, tách rạch ròi `ImageGen` tạo asset hữu cơ vs `vidkit` ghép chữ/nhịp; bổ sung `ZUP-01 — Tactile Ink & Print` tại [ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md](ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md)).
+- **Mục tiêu tối thượng:** *"The objective is not to decorate an educational slide with comic artwork. The objective is to deliver education through a graphic novel experience."*
+- **Tham chiếu nghệ thuật (`Art Direction`):** [BP-29..BP-54](visual-references/README.md); **Primary Material Reference:** [BP-14](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (*Rio & Libby rooftop*) + 2 sprite `Tactile Ink & Print` (`9/10`); **Primary UI Scrapbook Reference:** [BP-53](visual-references/samples/ui-ref-01_organic-scrapbook-summary.jpg) & [BP-54](visual-references/samples/ui-ref-02_4-template-organic-sheet.jpg).
+- **Nguyên tắc phân công `ImageGen` vs `vidkit`:** Không đánh đổi chất lượng mỹ thuật chỉ để ép `100%` procedural CSS/SVG.
+  * **`ImageGen` (ChatGPT — `ZUP-01 Tactile Ink & Print`):** Sinh các **asset mỹ thuật hữu cơ sạch chữ** (giấy xé `torn-paper strips`, khung `Polaroid`, thẻ lịch vẽ tay `illustrated calendar cards`, băng dán `washi tape`, giấy ghi chú `margin notes`, icon nét mực tay `hand-inked icons`, lớp bàn café tiền cảnh `foreground table occlusion`, và các trang `Booklet` giàu cá tính nhân vật).
+  * **`vidkit` / HTML-Chromium:** Đảm nhận **typography** (render chữ bằng code `100%` chính xác từ `episode-learning.json`), **compositing**, **animation**, **timing**, **validation** và **reusable layouts** — giảm tối đa khung chữ nhật cứng (`hard borders`), bóng đổ cứng (`hard drop-shadows`) và cảm giác slide doanh nghiệp.
+  * **Video (`TPL-01..08`, `PL-01`):** Ảnh nền / *Master Frame* / *Sprite Mode B* / *Scrapbook UI Assets* do Owner gen sạch chữ; toàn bộ chữ học tập, câu thoại và subtitle render bằng code từ `episode-learning.json`.
+  * **Notebook (`BK-01..06`):** Là ấn phẩm sưu tầm bước ra từ thế giới nhân vật (*collectible illustrated publication*), không phải sách giáo khoa gắn thumbnail. Cho phép full-page illustrated artwork hoặc hybrid artwork + code typography; `Gemma` và `Cap` phải có khác biệt thực sự về bố cục, motif và giọng biên tập; mọi chữ học tập qua cổng **`QG-BK-1`**.
 
 ---
 
@@ -43,8 +46,15 @@ Hệ thống dùng chung nền tảng cho cả `3` sản phẩm, đồng thời 
 | `color.slate` | `#70849E` | Nhấn cấu trúc (*Sentence pattern*, *Before/After*) | — |
 | `color.gold` | `#C7A057` | Nhấn ấm (*Answer Reveal*, *One natural reply*) | Thường dùng dạng highlight wash |
 
-### 2.2 Typography Hierarchy & Mobile Readability (`Portrait-Fit` vs `Landscape` vs `Booklet`)
-* **Font family defaults:** `font.display` (hand-lettered / comic display dày rõ cho tiêu đề & *The Corner Notebook* masthead), `font.phrase` (sans-serif đậm rõ cho cụm tiếng Anh mục tiêu), `font.body` (sans-serif sạch dễ đọc).
+### 2.2 Typography Hierarchy & Font Pack (`Portrait-Fit` vs `Landscape` vs `Booklet`)
+* **Yêu cầu phông chữ bắt buộc (`v0.3` — loại bỏ cảm giác font slide doanh nghiệp):** Toàn bộ chữ render bằng code phải dùng hệ font **Comic Hand-Lettered + Warm Humanist** (lưu cục bộ tại `Resources/Fonts/` hoặc tải qua Google Fonts / `@font-face` để Chromium/Pillow render đồng nhất):
+  * `font.display` (*The Corner Notebook* masthead, tiêu đề lớn, số thứ tự): **Caveat Brush** hoặc **Shantell Sans ExtraBold** / **Patrick Hand** (nét bút mực ấm, hơi hữu cơ, đọc rõ ở cỡ nhỏ).
+  * `font.phrase` (cụm tiếng Anh mục tiêu — *Can we take a rain check?*): **Shantell Sans Bold** / **Comic Neue Bold** / **Fredoka SemiBold** (nét tròn ấm, dày, phân biệt chữ rõ trên điện thoại).
+  * `font.body` (nghĩa `A2→B1`, ví dụ, câu hỏi): **Nunito SemiBold** / **Quicksand Bold** (thân thiện, hiện đại, không gắt kiểu Arial/Inter).
+  * `font.handwriting` (chú thích lề của Gemma/Cap, chú thích Polaroid): **Caveat** / **Kalam** / **Patrick Hand**.
+  * *Quy tắc ngắt dòng:* Không tách cụm thời gian hay cụm khóa thành từ lẻ (ví dụ dùng `10&nbsp;AM`, `EP.&nbsp;01`).
+* **Educational QA cho nội dung chữ:**
+  * Diễn giải `A2→B1` đơn giản, tự nhiên, chính xác ngữ nghĩa (ví dụ *"Something came up."* = *"Something unexpected happened."* — không bó hẹp thành *"problem"*; *"I ended up..."* = *"What I finally did."* — không bắt buộc kết quả phải *"unexpected"*).
 * **Kiểm tra theo kích thước hiển thị thực tế trên điện thoại** *(các cỡ chữ dưới đây là **provisional baselines**, chưa khóa trước Owner Visual Acceptance; luôn ưu tiên **giảm mật độ nội dung hoặc chia trang** thay vì thu nhỏ chữ)*:
   * **Portrait-fit (`16:9` xem dọc trên feed điện thoại, bề rộng hiển thị ~360–412 CSS px, tỉ lệ thu nhỏ ~`1/5` so với `1920px`):** chữ chính (`H1`/`H2` và câu thoại/target trong thẻ) thử nghiệm từ **`>= 44–48 px` trên nguồn `1080p`** để vẫn đọc rõ khi chưa xoay ngang; chú thích phụ không dưới `32 px`.
   * **Landscape playback (`1920×1080` xoay ngang):** thân chữ `>= 32–38 px`, tối đa `2` dòng mỗi gloss.
@@ -111,7 +121,8 @@ Hệ thống dùng chung nền tảng cho cả `3` sản phẩm, đồng thời 
 
 ## 6. Sprite Dialogue (`Mode B`) & Passive Listening (`PL-01`)
 
-* **Phương thức ưu tiên:** `Passive Listening` dùng **Mode B (`Sprite Dialogue Mode`)** — nền bối cảnh sạch (*Environment Pack*) + sprite nhân vật tái sử dụng (*Expression Pack*, *Pose Pack*).
+* **Phương thức ưu tiên:** `Passive Listening` dùng **Mode B (`Sprite Dialogue Mode`)** — nền bối cảnh sạch (*Environment Pack*) + sprite nhân vật `ZUP-01 Tactile Ink & Print` (*Expression Pack*, *Pose Pack*) + **lớp tiền cảnh che phủ (`Foreground Table Occlusion Layer`)** (mặt bàn café, tách cà phê, bình hoa tách nền RGBA) để nhân vật ngồi tự nhiên *sau* mặt bàn thay vì dán nổi lên ảnh.
+* **Kiểm soát alpha & ánh sáng:** Bắt buộc qua `vidkit video-cutout` + defringe không viền trắng/xám; đồng bộ tỷ lệ đầu `U` và ánh sáng ấm/mát giữa sprite và nền; làm mềm header và thanh thoại thành dải giấy xé (*torn-paper strip*).
 * **Registration Anchors & Continuity:** Mọi sprite cùng nhân vật dùng chung điểm neo chân/hông và chuẩn chiều cao đầu `U` (`ZUP-01` / `Character Consistency Bible`) để không bị nhảy kích thước hay trôi vị trí khi `Pose Swap` / `Expression Swap`.
 * **Cấm giảm Alpha sprite để nhấn người nói:** **Không** giảm `opacity` của người nghe xuống trong suốt (tránh nhìn xuyên nền). Thay bằng **tăng/giảm nhẹ độ sáng (`brightness 0.85–0.92`) hoặc color grading dịu nhẹ** trên người nghe, giữ người đang nói ở mức chuẩn `1.0`.
 * **Hai Configurable Listening Presets (`PL-01`):**
