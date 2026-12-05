@@ -4,11 +4,14 @@
   "name": "hello-object-2026",
   "niche": "DEMO",
   "lang": "en",
-  "composition": {"width": 540, "height": 960, "fps": 15},
+  "composition": {
+    "width": 540,
+    "height": 960,
+    "fps": 15
+  },
   "inputs": {
-    "script": "../../script.md",
-    "voice": "../../clips/voice.mp3",
-    "subtitles": "../../clips/subtitles.srt",
+    "timeline": "timeline.json",
+    "register": "../../script.md",
     "images": "../../images",
     "sounds": "../../sounds"
   },

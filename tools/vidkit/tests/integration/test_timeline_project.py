@@ -40,11 +40,11 @@ def make_project(root: Path) -> Path:
     shutil.copytree(SAMPLE, root, ignore=shutil.ignore_patterns("images", "clips", "build", "build-manifest.json", "__pycache__"))
     subprocess.run([sys.executable, str(root / "prepare.py")], check=True, env={"PYTHONPATH": str(KIT), "PATH": "/usr/bin:/bin:/usr/local/bin"}, capture_output=True)
     video = root / VIDEO
-    (video / "voice").mkdir()
+    (video / "voice").mkdir(exist_ok=True)
     rows = []
-    for k, (cid, text, start, seconds) in enumerate(LINES, 3):
-        tone(video / "voice" / f"VA-0{k}_{cid}.wav", seconds, 330 + 110 * k)
-        rows.append(f"| VA-0{k} | Spoken line: `voice/VA-0{k}_{cid}.wav` | synthetic tone made for this test | Public Domain (CC0) | 2026-12-04 |")
+    for k, (cid, text, start, seconds) in enumerate(LINES, 20):
+        tone(video / "voice" / f"VA-{k}_{cid}.wav", seconds, 330 + 110 * k)
+        rows.append(f"| VA-{k} | Spoken line: `voice/VA-{k}_{cid}.wav` | synthetic tone made for this test | Public Domain (CC0) | 2026-12-04 |")
     script = video / "script.md"
     script.write_text(script.read_text(encoding="utf-8").rstrip("\n") + "\n" + "\n".join(rows) + "\n", encoding="utf-8")
     folder = video / "produce" / "VP-902_tl"
@@ -54,7 +54,7 @@ def make_project(root: Path) -> Path:
     src = "Image: drawn for this sample · Public Domain"
     clips = [{"id": "V1", "picture": "VA-01", "start": 0, "duration": 3.0, "source": src, "frame": {"zoom": 1.0}, "move": {"zoom": 1.3}},
              {"id": "V2", "picture": "VA-02", "duration": 3.0, "source": src, "frame": {"zoom": 1.0}, "move": {"zoom": 1.3}}]
-    voice = [{"id": cid, "audio": f"../../voice/VA-0{k}_{cid}.wav", "text": text, "start": start} for k, (cid, text, start, _) in enumerate(LINES, 3)]
+    voice = [{"id": cid, "audio": f"../../voice/VA-{k}_{cid}.wav", "text": text, "start": start} for k, (cid, text, start, _) in enumerate(LINES, 20)]
     overlay = [{"id": "O1", "start": 3.2, "duration": 2.0, "layer": {"fx": "FX-10", "lines": ["HELLO OBJECT", "Bronze disc and clay vase", "Drawn for the vidkit guide"]}}]
     (folder / "timeline.json").write_text(json.dumps({"schema": "timeline/1", "pictures": {"VA-01": {"file": "../../images/VA-01_disc.png"}, "VA-02": {"file": "../../images/VA-02_vase.png"}},
                                                       "tracks": [{"name": "video", "kind": "video", "clips": clips}, {"name": "titles", "kind": "overlay", "clips": overlay},

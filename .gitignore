@@ -230,6 +230,7 @@ tools/vidkit/out/
 # vidkit sample video (tools/vidkit/examples/sample-video): inputs made by prepare.py and the build record
 tools/vidkit/examples/sample-video/**/images/
 tools/vidkit/examples/sample-video/**/clips/
+tools/vidkit/examples/sample-video/**/voice/
 tools/vidkit/examples/sample-video/**/build-manifest.json
 
 # Remotion supplementary motion graphics engine (PRO-009, D-171)

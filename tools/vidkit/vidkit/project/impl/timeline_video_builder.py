@@ -33,9 +33,10 @@ class TimelineVideoBuilder(VideoBuilder):
     """
 
     def __init__(self, analyst: TimelineAnalyst, compiler: EditCompiler, scenes: ProjectSceneBuilder, audio: AudioPlanner, reader: SceneReader,
-                 voice: VoiceJoiner, captions: CaptionPlanner, srt: SubtitleWriter, defaults: EditDefaults) -> None:
+                 voice: VoiceJoiner, captions: CaptionPlanner, srt: SubtitleWriter, defaults: EditDefaults, dry: bool = False) -> None:
         self._analyst, self._compiler, self._scenes, self._audio, self._reader = analyst, compiler, scenes, audio, reader
         self._voice, self._captions, self._srt, self._defaults = voice, captions, srt, defaults
+        self._dry = dry      # an estimate: the scenes are built but no voice track and no caption file is written (VK-112)
 
     def build(self, project: VideoProject) -> BuiltVideo:
         file = project.script
@@ -52,14 +53,17 @@ class TimelineVideoBuilder(VideoBuilder):
             if not compiled.voice:
                 raise VidkitError("the timeline has no spoken line: a timeline project needs a `voice` track with at least one clip", file=str(file),
                                   fix="add a `voice` track with an `audio` file for each spoken line (D-212)")
-            voice = self._voice.join([(file.parent / f, s, n, g) for f, s, n, g in compiled.voice], compiled.seconds, project.voice)
+            voice = project.voice if self._dry else self._voice.join([(file.parent / f, s, n, g) for f, s, n, g in compiled.voice], compiled.seconds, project.voice)
             cues = self._captions.cues(compiled.lines)
-            if not cues:
+            if not cues and not self._dry:
                 project.subtitles.unlink(missing_ok=True)      # an old caption file must never stay beside a build with none
                 raise VidkitError("no spoken line of the timeline has a subtitle: the build needs at least one caption cue", file=str(file),
                                   fix="leave `subtitle` on (the default) for the lines that should be captioned")
-            self._srt.write(cues, project.subtitles)
+            if cues and not self._dry:
+                self._srt.write(cues, project.subtitles)
             scene_spec = self._reader.read_data(scene_data(spec, compiled, sizes, file.parent, project.images), str(file))
+            if self._dry and scene_spec.voice_mean_db is None:
+                scene_spec = dataclasses.replace(scene_spec, voice_mean_db=-20.0)     # no voice file exists to measure; an estimate needs no level
             scene_spec = dataclasses.replace(scene_spec, scenes=tuple(dataclasses.replace(s, times=t) for s, t in zip(scene_spec.scenes, compiled.times)))
         spans = {n: SceneSpan(n, a, b) for n, a, b in compiled.spans}
         origins: dict[int, LayerOrigin] = {}

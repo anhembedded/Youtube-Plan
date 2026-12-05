@@ -116,7 +116,7 @@ def script_readers(pack) -> tuple[MarkdownScriptVoiceReader, MarkdownPauseMarkRe
     return MarkdownScriptVoiceReader(s.heading, s.name_pattern, s.column), MarkdownPauseMarkReader(s.heading, s.name_pattern, s.column)
 
 
-def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None, reporter=None, subtitles=None, audio_planner=None):
+def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None, reporter=None, subtitles=None, audio_planner=None, dry: bool = False):
     """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
     a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
 
@@ -131,7 +131,7 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
                                  make_blender(accel), PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), pack,
                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache)
     planner = ProjectAudioPlanner(FfmpegLevelMeter(), pack)
-    builder = timeline_builder(scenes, audio_planner or planner, pack) if project.timeline else ProjectVideoBuilder(
+    builder = timeline_builder(scenes, audio_planner or planner, pack, dry) if project.timeline else ProjectVideoBuilder(
         SceneFileReader(), subtitles or SrtReader(), voices, WordSceneAligner(), scenes, planner, audio_planner=audio_planner)
     built = builder.build(project)
     return replace(built, motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx, built.origins, built.motion_texts))
@@ -276,7 +276,7 @@ class StandardBuildCommand(BuildCommand):
             project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
-            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter)
+            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **({"dry": True} if options.estimate_only else {}))
             phases: dict[str, float] = {}
             self._phase(phases, "scene build", watch.seconds() - t0)
             t1 = watch.seconds()

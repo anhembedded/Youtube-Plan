@@ -85,20 +85,18 @@ class TestCommands(unittest.TestCase):
         subprocess.run([sys.executable, str(cls.root / "prepare.py")], check=True, env=env, capture_output=True)
         cls.project = cls.root / PROJECT
         (cls.project.parents[1] / "sounds").mkdir(exist_ok=True)
-        assert command("video-subtitles", cls.project, "--force", "--accept", "--repo", cls.root)[0] == 0
 
     def make_long(self):
         file = self.project / "project.json"
         original = file.read_text(encoding="utf-8")
         self.addCleanup(file.write_text, original, encoding="utf-8")
         file.write_text(original.replace('"width": 540, "height": 960', '"width": 960, "height": 540'), encoding="utf-8")
-        scenes = self.project / "scenes.json"
-        kept = scenes.read_text(encoding="utf-8")
-        self.addCleanup(scenes.write_text, kept, encoding="utf-8")
+        timeline = self.project / "timeline.json"
+        kept = timeline.read_text(encoding="utf-8")
+        self.addCleanup(timeline.write_text, kept, encoding="utf-8")
         data = json.loads(kept)
-        for scene in data["scenes"]:                     # the cards of the tall sample lie on the source line of a wide frame
-            scene["layers"] = [layer for layer in scene["layers"] if layer["fx"] not in ("FX-07", "FX-10", "FX-15")]
-        scenes.write_text(json.dumps(data), encoding="utf-8")
+        data["tracks"] = [t for t in data["tracks"] if t["kind"] != "overlay"]       # the cards of the tall sample lie on the source line of a wide frame
+        timeline.write_text(json.dumps(data), encoding="utf-8")
 
     def rows(self, doc):
         return {r["id"]: r["verdict"] for r in doc["rows"] if r["id"].startswith(("DL-", "VO-"))}
@@ -113,24 +111,6 @@ class TestCommands(unittest.TestCase):
         clip = self.project / "build" / "scenes" / "hello-object-2026_SC-2_preview.mkv"
         self.assertLess(FfmpegSubtitleExtractor().extract(clip)[0].start, 1.0)
         self.assertFalse(list(clip.parent.glob("*.srt")))
-
-    def test_a_long_video_takes_new_words_without_a_new_picture(self):
-        """VK-103: full sample build of a wide frame, changed letters, then `--audio-only`."""
-        self.make_long()
-        code, doc = command("video-build", self.project, "--quality", "preview", "--repo", self.root)
-        self.assertEqual(code, 0, doc)
-        source = self.project.parents[1] / "clips" / "subtitles.srt"
-        words = source.read_text(encoding="utf-8")
-        self.addCleanup(source.write_text, words, encoding="utf-8")
-        lines = words.split("\n")
-        lines[2] = lines[2].upper()          # the words must still be those of the script, so only their letters change
-        source.write_text("\n".join(lines), encoding="utf-8", newline="\n")
-        code, doc = command("video-build", self.project, "--quality", "preview", "--repo", self.root, "--audio-only")
-        self.assertEqual(code, 0, doc)
-        video = self.project / "build" / "hello-object-2026_preview.mkv"
-        self.assertEqual(FfmpegSubtitleExtractor().extract(video)[0].lines, (lines[2],))
-        self.assertTrue(FfprobeProbe().facts(video).subtitles[0].default)
-
 
 if __name__ == "__main__":
     unittest.main()

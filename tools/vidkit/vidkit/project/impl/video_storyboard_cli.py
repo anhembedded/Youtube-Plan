@@ -105,10 +105,10 @@ class StandardStoryboardCommand(StoryboardCommand):
             repo = options.repo or self._repo_finder(options.folder)
             project = _scene_override(self._project_loader.load(options.folder), options.scenes)
             pack = load_pack(project, repo) if hasattr(load_pack, "mock_calls") else self._pack_loader.load(project.niche)
-            estimated = options.estimate or not Path(project.subtitles).is_file()
+            estimated = not project.timeline and (options.estimate or not Path(project.subtitles).is_file())      # a timeline has its seconds: nothing to estimate (D-211)
             voices, marks = script_readers(pack)
             subs = EstimatedSubtitleReader(voices, marks, project.script, project.lang, pack.pacing, options.rate) if estimated else None
-            built, ctx, _ = compose_video(project, pack, motion=options.motion, reporter=self._reporter, subtitles=subs, audio_planner=SilentAudioPlanner())
+            built, ctx, _ = compose_video(project, pack, motion=options.motion, reporter=self._reporter, subtitles=subs, audio_planner=SilentAudioPlanner(), dry=project.timeline)
             targets = preview_targets(project) if options.previews else {}    # after the scene file passed the reader
             _still_only(built.scene)
             out = options.out or _default_out(project, estimated, options.scenes, bool(options.only))

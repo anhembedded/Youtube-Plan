@@ -23,7 +23,6 @@ class TestVideoBuildEstimate(unittest.TestCase):
         self.env = dict(os.environ, PYTHONPATH=str(KIT))
         subprocess.run([sys.executable, str(self.root / "prepare.py")], check=True, env=self.env, capture_output=True)
         self.proj = self.root / SAMPLE_PROJECT
-        subprocess.run([sys.executable, "-m", "vidkit", "video-subtitles", str(self.proj), "--repo", str(self.root)], check=True, env=self.env, capture_output=True)
 
     def tearDown(self):
         self._tmp.cleanup()

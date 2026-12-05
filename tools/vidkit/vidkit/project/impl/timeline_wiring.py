@@ -42,7 +42,7 @@ def timeline_analyst(pack: NichePack) -> TimelineAnalyst:
                                    GraphEditResolver(), SceneKeyCatalogue(), edit_defaults(pack), lambda size: GeometryEditChecker(fitter, size))
 
 
-def timeline_builder(scenes: ProjectSceneBuilder, audio: AudioPlanner, pack: NichePack) -> TimelineVideoBuilder:
+def timeline_builder(scenes: ProjectSceneBuilder, audio: AudioPlanner, pack: NichePack, dry: bool = False) -> TimelineVideoBuilder:
     """The builder of a project whose `inputs` name a timeline; the scene builder and the audio planner are the ones every other path uses.
 
     >>> timeline_builder.__name__
@@ -51,4 +51,4 @@ def timeline_builder(scenes: ProjectSceneBuilder, audio: AudioPlanner, pack: Nic
     style = pack.subtitles
     captions = SplitterCaptionPlanner(CharShareCaptionSplitter(style.max_chars, style.punctuation_min, style.min_seconds, style.merge_max))
     return TimelineVideoBuilder(timeline_analyst(pack), SceneEditCompiler(RatioFrameFitter()), scenes, audio, SceneFileReader(), HashedVoiceJoiner(FfmpegSoundMixer()),
-                                captions, SrtWriter(), edit_defaults(pack))
+                                captions, SrtWriter(), edit_defaults(pack), dry)

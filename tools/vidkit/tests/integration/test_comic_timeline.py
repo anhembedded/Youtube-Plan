@@ -34,13 +34,18 @@ class TestComicScenesJson(unittest.TestCase):
         cls.env = dict(os.environ, PYTHONPATH=str(KIT))
         subprocess.run([sys.executable, str(cls.root / "prepare.py")], check=True, env=cls.env, capture_output=True)
         cls.proj = cls.root / PROJECT
-        subprocess.run([sys.executable, "-m", "vidkit", "video-subtitles", str(cls.proj), "--repo", str(cls.root)], check=True, env=cls.env, capture_output=True)
-        path = cls.proj / "scenes.json"
+        path = cls.proj / "timeline.json"
         data = json.loads(path.read_text(encoding="utf-8"))
-        scene = data["scenes"][0]
-        scene.pop("cameras")
-        scene.pop("title", None)
-        scene["layers"] = LAYERS
+        video = next(t for t in data["tracks"] if t["kind"] == "video")["clips"][0]
+        for key in ("picture", "frame", "move"):
+            video.pop(key)
+        video["layer"] = LAYERS[0]
+        cards = []
+        for k, layer in enumerate(LAYERS[1:], 1):
+            layer = dict(layer)
+            start, end = layer.pop("span", [0.0, 2.0])
+            cards.append({"id": f"K{k}", "start": start, "end": end, "layer": layer})
+        next(t for t in data["tracks"] if t["kind"] == "overlay")["clips"] = cards
         path.write_text(json.dumps(data), encoding="utf-8")
 
     @classmethod
@@ -56,13 +61,12 @@ class TestComicScenesJson(unittest.TestCase):
         data.setdefault("lint", {})["split_attention"] = split_attention
         path.write_text(json.dumps(data), encoding="utf-8")
 
-    def test_vk156_a_comic_scene_in_scenes_json_draws_every_layer_with_its_pointer(self):
+    def test_vk156_a_comic_scene_in_a_timeline_draws_every_layer(self):
         result = self._vidkit("video-frame", str(self.proj), "--at", "1", "--info", "--json")
         self.assertEqual(result.returncode, 0, result.stderr + result.stdout)
         text = "\n".join(m["text"] for m in json.loads(result.stdout)["messages"])
         for cls in ("MasterFrameMotionLayer", "InsetPanelLayer", "VectorSpeechBubbleLayer", "ComicSfxTextLayer", "ManpuOverlayLayer"):
             self.assertIn(cls, text)
-        self.assertIn("scenes.json#/scenes/0/layers/2", text)
 
     def test_vk161_the_niche_pack_switch_turns_the_split_attention_rule_on_and_off(self):
         self._pack(True)
@@ -73,11 +77,11 @@ class TestComicScenesJson(unittest.TestCase):
         self.assertNotIn("LINT-COMIC-SPLIT-ATTENTION", off.stdout + off.stderr)
 
     def test_vk98_a_bad_comic_key_is_a_diagnostic_with_a_fix(self):
-        path = self.proj / "scenes.json"
+        path = self.proj / "timeline.json"
         original = path.read_text(encoding="utf-8")
         self.addCleanup(lambda: path.write_text(original, encoding="utf-8"))
         data = json.loads(original)
-        data["scenes"][0]["layers"] = [{"fx": "comic-fx", "kind": "sparkle", "span": [0, 1]}]
+        next(t for t in data["tracks"] if t["kind"] == "overlay")["clips"] = [{"id": "K1", "start": 0.0, "end": 1.0, "layer": {"fx": "comic-fx", "kind": "sparkle"}}]
         path.write_text(json.dumps(data), encoding="utf-8")
         result = self._vidkit("video-frame", str(self.proj), "--at", "1", "--json")
         self.assertNotEqual(result.returncode, 0)

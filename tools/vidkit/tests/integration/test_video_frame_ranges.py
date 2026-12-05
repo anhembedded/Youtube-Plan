@@ -26,7 +26,6 @@ class TestVideoFrameRanges(unittest.TestCase):
         cls.env = dict(os.environ, PYTHONPATH=str(KIT))
         subprocess.run([sys.executable, str(cls.root / "prepare.py")], check=True, env=cls.env, capture_output=True)
         cls.proj = cls.root / SAMPLE_PROJECT
-        subprocess.run([sys.executable, "-m", "vidkit", "video-subtitles", str(cls.proj), "--repo", str(cls.root)], check=True, env=cls.env, capture_output=True)
 
     @classmethod
     def tearDownClass(cls):
