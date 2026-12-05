@@ -27,8 +27,8 @@ gantt
 
     section Engineering and Templates
     EPIC-042D PRO-014 Comic Motion in vidkit :done,    tD, 2026-12-05, 1d
-    EPIC-042E Templates & Mode B Starter     :       tE, after tB tC, 3d
-    Phase 2 Gate (Engineering & Templates)   :milestone, g2, after tD tE, 0d
+    EPIC-042E Templates & Mode B Starter     :done,    tE, after tB tC, 1d
+    Phase 2 Gate (Engineering & Templates)   :milestone, done, g2, after tD tE, 0d
 
     section Pilot 01 Release
     EPIC-042F Sync Pilot 01 & 3 Rough Cuts   :       tF, after tD tE, 2d
@@ -47,7 +47,7 @@ gantt
 | [EPIC-042B](completed/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md) | Contract `episode-learning.json` & SPEC `PRO-014` Comic Motion | `main` | 🟡 | ✅ Done | 2026-12-05 |
 | [EPIC-042C](completed/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & Owner Sign-off | `main` | 🔴 | ✅ Done | 2026-12-05 |
 | [EPIC-042D](completed/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md) | Cài đặt `PRO-014` (`DiagonalSplit` động + `4` manga FX) trong `vidkit` | `main` | 🟡 | ✅ Done | 2026-12-05 |
-| [EPIC-042E](incomplete/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Cài đặt `TPL-01..08`, `BK-01..06`, `PL-01` & `Mode B Starter Pack` | `main` / `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
+| [EPIC-042E](completed/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Cài đặt `TPL-01..08`, `BK-01..06`, `PL-01` & `Mode B Starter Pack` | `main` | 🔴 | ✅ Done | 2026-12-05 |
 | [EPIC-042F](incomplete/EPIC-042F_sync-pilot01-and-render-3-product-rough-cuts.md) | Đồng bộ `Pilot 01` (`04/05/06/timeline`) & dựng `3` rough cuts | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042G](incomplete/EPIC-042G_review-qc-and-human-gates-for-pilot01.md) | Review độc lập (`QG-7`, `QG-BK`, `QG-PL`), `08_FINAL_QC` & `HG-2`/`HG-3` | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042H](incomplete/EPIC-042H_publish-booklet-library-and-log-kpi7.md) | Xuất bản GitHub Pages Booklet & ghi `KPI-7` (`Results.md`) | `wip/amn15` | 🟡 | 🔵 Planned (`Draft`) | — |
@@ -62,6 +62,7 @@ gantt
 | 2026-12-05 | `EPIC-042B` | Done — `episode-learning.schema.json`, `PRO-014` SPEC (`VK-170..171`), and `SplitKeyframe` (`DATA_ALLOWLIST`) approved by Owner (`PASS` in Independent Review); `EPIC-042D` unblocked. |
 | 2026-12-05 | `EPIC-042D` | Done — `DiagonalSplitLayer.split_keys`, `4` manga FX (`manga_fx.py`), `comic_factories.py`, `KEYS.md`/schemas updated; `comic` + `architecture` + `layer_contract` + `scene_schema` tests green after Independent Review fixes. |
 | 2026-12-05 | `EPIC-042C` | Done — Owner Visual Sign-off complete for all `15/15` static prototypes (`BK-01..06`, `PL-01 v2`, `TPL-01..08`, commit `fe32b66d`); Phase 1 Gate closed and `EPIC-042E` unblocked. |
+| 2026-12-05 | `EPIC-042E` | Done — `VK-172..174` builders (`TPL-01..08`, `PL-01`, `BK-01..06` PNG/PDF/`index.html`) + `ChromeHtmlRenderer` + `Mode B Starter Pack` (`7` RGBA sprites + `2` cafe envs) verified; Independent Review `PASS`; `EPIC-042F` unblocked. |
 
 ---
 
