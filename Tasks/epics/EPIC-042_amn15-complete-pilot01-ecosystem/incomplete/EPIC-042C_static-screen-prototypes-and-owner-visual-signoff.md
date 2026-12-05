@@ -77,7 +77,7 @@ Theo Bước `3` và `4` của [PRO-015 v2.0 §6](../../../proposal/PRO-015.md#6
 - **Independent review:** Owner nghiệm thu trực tiếp từng đợt Wave 1 & Wave 2.
 
 ## Resume
-- **Last verified result (`2026-12-05`):** Owner đã review Wave 1 (`Technical direction accepted. Visual acceptance pending`), gửi `2` ảnh chuẩn scrapbook hữu cơ (`BP-53`, `BP-54`) và duyệt hướng dùng ChatGPT tạo sẵn **Organic Scrapbook UI Asset Pack** (giấy xé, washi tape, thẻ lịch vẽ tay, icon mực tay, khung Polaroid, lớp bàn tiền cảnh `PL-01`) + nâng cấp [Shared-Presentation-Design-System.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/Shared-Presentation-Design-System.md) lên `v0.3`.
-- **Unchecked criteria:** `AC 1` (re-render Wave 1 v2 bằng organic assets + Wave 2 đủ `15/15`), `AC 2` (Owner kiểm đọc trên điện thoại), `AC 3` (Owner Visual Sign-off).
-- **Blocker:** Chờ Owner gen bộ **Organic Scrapbook UI Asset Pack** (sạch chữ, nền trắng `#FFFFFF`) + xác nhận Font Pack (`Caveat Brush` / `Shantell Sans` / `Comic Neue` / `Nunito`).
-- **Next action:** Sau khi Owner gửi ảnh asset UI hữu cơ + foreground table `PL-01`, tách nền RGBA bằng `vidkit video-cutout`, re-render Wave 1 v2 + render Wave 2 (`TPL-01, 03, 04, 05, 07, 08` & `BK-01, 02, 04, 05, 06`) trình Owner duyệt.
+- **Last verified result (`2026-12-05`):** Đã tải & kiểm chứng `4` bộ font chính thức (`Kalam Bold`, `Caveat`, `Nunito Sans`, `Fraunces` + `OFL.txt`) tại `Resources/Fonts/` và dựng khung **Presentation Asset Library** (`8` nhóm, `manifest.json` + `README.md`) tại `Channel/presentation-assets/`.
+- **Unchecked criteria:** `AC 1` (tách & kiểm contact sheet asset + re-render Wave 1 v2 + Wave 2 đủ `15/15`), `AC 2` (Owner kiểm đọc trên điện thoại), `AC 3` (Owner Visual Sign-off).
+- **Blocker:** Chờ Owner gen bộ **Pilot 01 Presentation Asset Library** (`Gemma + Cap kits`, `Paper/Scrapbook`, `Icons`, `Foreground Table`, `Brand Lettering`) bằng ChatGPT trên nền `#FFFFFF` sạch chữ động.
+- **Next action:** Sau khi Owner gửi ảnh asset, chạy `vidkit video-cutout` + xuất contact sheet trình Owner, rồi render lại Wave 1 v2 (`TPL-02`, `BK-03`, `PL-01`, `TPL-06`) bằng font & asset thật.

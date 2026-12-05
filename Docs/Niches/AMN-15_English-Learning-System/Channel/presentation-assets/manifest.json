@@ -1,0 +1,177 @@
+{
+  "schema": "amn15-presentation-assets/1",
+  "material_profile": "ZUP-01 Tactile Ink & Print",
+  "pilot_scope": {
+    "episode": "pilot01-weekend-plans",
+    "prioritized_characters": [
+      "gemma",
+      "cap"
+    ],
+    "target_templates": [
+      "TPL-02",
+      "BK-03",
+      "PL-01",
+      "TPL-06"
+    ]
+  },
+  "fonts": {
+    "display": {
+      "family": "Kalam",
+      "weight": 700,
+      "file": "Resources/Fonts/Kalam-Bold.ttf",
+      "license": "Resources/Fonts/Kalam-OFL.txt",
+      "usage": "Primary display headings and target learning phrases"
+    },
+    "annotation": {
+      "family": "Caveat",
+      "weight": 600,
+      "file": "Resources/Fonts/Caveat-Variable.ttf",
+      "license": "Resources/Fonts/Caveat-OFL.txt",
+      "usage": "Character margin notes and Polaroid captions"
+    },
+    "body": {
+      "family": "Nunito Sans",
+      "weight": 600,
+      "file": "Resources/Fonts/NunitoSans-Variable.ttf",
+      "license": "Resources/Fonts/NunitoSans-OFL.txt",
+      "usage": "Readable A2-B1 meanings, examples, and dialogue text"
+    },
+    "cap_editorial": {
+      "family": "Fraunces",
+      "weight": 600,
+      "file": "Resources/Fonts/Fraunces-Variable.ttf",
+      "license": "Resources/Fonts/Fraunces-OFL.txt",
+      "usage": "Cap-specific Dark Academia editorial headers and structured notes"
+    }
+  },
+  "categories": [
+    "01_paper_surfaces",
+    "02_scrapbook_components",
+    "03_typography_lettering",
+    "04_illustrated_icons",
+    "05_character_kits",
+    "06_comic_dialogue",
+    "07_foreground_compositing",
+    "08_brand_identity"
+  ],
+  "assets": [
+    {
+      "id": "paper-cream-strip-wide",
+      "category": "01_paper_surfaces",
+      "file": "01_paper_surfaces/paper_cream_strip_wide.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "nine_slice",
+      "anchor": "center",
+      "safe_text_area": [0.08, 0.14, 0.92, 0.86],
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "paper-rose-ribbon",
+      "category": "01_paper_surfaces",
+      "file": "01_paper_surfaces/paper_rose_ribbon.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "stretch",
+      "anchor": "center",
+      "safe_text_area": [0.10, 0.18, 0.90, 0.82],
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "scrapbook-polaroid-frame",
+      "category": "02_scrapbook_components",
+      "file": "02_scrapbook_components/polaroid_frame_blank.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "center",
+      "photo_cutout_area": [0.08, 0.08, 0.92, 0.78],
+      "safe_text_area": [0.10, 0.81, 0.90, 0.95],
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "scrapbook-calendar-card",
+      "category": "02_scrapbook_components",
+      "file": "02_scrapbook_components/calendar_card_blank.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "center",
+      "safe_text_area": [0.10, 0.24, 0.90, 0.90],
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "scrapbook-washi-tapes",
+      "category": "02_scrapbook_components",
+      "file": "02_scrapbook_components/washi_tape_set.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "center",
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "icons-pilot01-anchors",
+      "category": "04_illustrated_icons",
+      "file": "04_illustrated_icons/pilot01_story_icons_sheet.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "center",
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "kit-gemma-scrapbook",
+      "category": "05_character_kits",
+      "character_id": "gemma",
+      "file": "05_character_kits/gemma/gemma_kit_sheet.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "center",
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "kit-cap-dark-academia",
+      "category": "05_character_kits",
+      "character_id": "cap",
+      "file": "05_character_kits/cap/cap_kit_sheet.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "center",
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "dialogue-pl01-torn-strip",
+      "category": "06_comic_dialogue",
+      "file": "06_comic_dialogue/pl01_dialogue_strip.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "nine_slice",
+      "anchor": "bottom_center",
+      "safe_text_area": [0.06, 0.18, 0.94, 0.84],
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "fg-cafe-table-occlusion",
+      "category": "07_foreground_compositing",
+      "file": "07_foreground_compositing/cafe_table_foreground.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "stretch",
+      "anchor": "bottom_center",
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    },
+    {
+      "id": "brand-the-corner-notebook",
+      "category": "08_brand_identity",
+      "file": "08_brand_identity/masthead_the_corner_notebook.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "top_left",
+      "pilot01_required": true,
+      "status": "pending_imagegen"
+    }
+  ]
+}

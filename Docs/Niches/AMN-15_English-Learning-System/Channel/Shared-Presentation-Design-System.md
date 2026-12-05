@@ -47,11 +47,13 @@ Hệ thống dùng chung nền tảng cho cả `3` sản phẩm, đồng thời 
 | `color.gold` | `#C7A057` | Nhấn ấm (*Answer Reveal*, *One natural reply*) | Thường dùng dạng highlight wash |
 
 ### 2.2 Typography Hierarchy & Font Pack (`Portrait-Fit` vs `Landscape` vs `Booklet`)
-* **Yêu cầu phông chữ bắt buộc (`v0.3` — loại bỏ cảm giác font slide doanh nghiệp):** Toàn bộ chữ render bằng code phải dùng hệ font **Comic Hand-Lettered + Warm Humanist** (lưu cục bộ tại `Resources/Fonts/` hoặc tải qua Google Fonts / `@font-face` để Chromium/Pillow render đồng nhất):
-  * `font.display` (*The Corner Notebook* masthead, tiêu đề lớn, số thứ tự): **Caveat Brush** hoặc **Shantell Sans ExtraBold** / **Patrick Hand** (nét bút mực ấm, hơi hữu cơ, đọc rõ ở cỡ nhỏ).
-  * `font.phrase` (cụm tiếng Anh mục tiêu — *Can we take a rain check?*): **Shantell Sans Bold** / **Comic Neue Bold** / **Fredoka SemiBold** (nét tròn ấm, dày, phân biệt chữ rõ trên điện thoại).
-  * `font.body` (nghĩa `A2→B1`, ví dụ, câu hỏi): **Nunito SemiBold** / **Quicksand Bold** (thân thiện, hiện đại, không gắt kiểu Arial/Inter).
-  * `font.handwriting` (chú thích lề của Gemma/Cap, chú thích Polaroid): **Caveat** / **Kalam** / **Patrick Hand**.
+* **Yêu cầu phông chữ bắt buộc (`v0.3.1` — loại bỏ cảm giác font slide doanh nghiệp, không thay thế im lặng):** Toàn bộ chữ render bằng code phải nạp trực tiếp từ bộ font chính thức tại [Resources/Fonts](../../../../Resources/Fonts/README.md) (kèm giấy phép `OFL.txt`):
+  * `font.display` & `font.phrase` (tiêu đề chính và cụm tiếng Anh mục tiêu): **`Kalam Bold`** (`Kalam-Bold.ttf`).
+  * `font.annotation` (ghi chú lề nhân vật, chú thích Polaroid): **`Caveat`** (`Caveat-Variable.ttf`).
+  * `font.body` (nghĩa `A2→B1`, ví dụ, hội thoại `PL-01` & `TPL-03`): **`Nunito Sans`** (`NunitoSans-Variable.ttf`).
+  * `font.cap_editorial` (kiểu chữ biên tập riêng cho nhân vật **Cap**): **`Fraunces`** (`Fraunces-Variable.ttf`).
+  * *Brand Identity cố định:* Dùng custom illustrated lettering (`presentation-assets/08_brand_identity/`) cho *The Corner Notebook* / *The Corner Stories*.
+  * *Thư viện Asset Trình bày (`8` nhóm):* Quản lý tại [presentation-assets/README.md](presentation-assets/README.md) & [manifest.json](presentation-assets/manifest.json).
   * *Quy tắc ngắt dòng:* Không tách cụm thời gian hay cụm khóa thành từ lẻ (ví dụ dùng `10&nbsp;AM`, `EP.&nbsp;01`).
 * **Educational QA cho nội dung chữ:**
   * Diễn giải `A2→B1` đơn giản, tự nhiên, chính xác ngữ nghĩa (ví dụ *"Something came up."* = *"Something unexpected happened."* — không bó hẹp thành *"problem"*; *"I ended up..."* = *"What I finally did."* — không bắt buộc kết quả phải *"unexpected"*).
