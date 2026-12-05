@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** High — Triển khai đồng bộ component video (`16:9`), booklet (`Portrait PNG/PDF`), `PL-01` (`Mode B`) từ cùng `episode-learning.json` và chuẩn bị sprite RGBA khởi điểm cho `Gemma + Cap`
-**Readiness:** Draft — Chờ `EPIC-042B` (data contract) và Owner Visual Sign-off ở `EPIC-042C`
+**Readiness:** Draft — `EPIC-042B` và `EPIC-042C` đã xong (`2026-12-05`); sẵn sàng hoàn thiện DoR để chuyển `Ready`
 **Source:** Owner (`2026-12-05`, [PRO-015 v2.0](../../../proposal/PRO-015.md), [PRO-016](../../../proposal/PRO-016.md), [PRO-017](../../../proposal/PRO-017.md))
 **Risk:** 🔴 — Chưa có bộ sprite RGBA rời cho `Gemma`/`Cap` và nền sạch *The Corner Café*; cần đảm bảo đồng nhất giữa `PNG` và `PDF`
 **Size:** L — Code `15` template tái sử dụng + script xuất `PNG/PDF/HTML` + `Mode B Starter Pack`
 **Epic:** [EPIC-042](../README.md)
 **Gate:** De-risk
-**Depends on:** [EPIC-042B](../completed/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md), [EPIC-042C](EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md)
+**Depends on:** [EPIC-042B](../completed/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md), [EPIC-042C](../completed/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # EPIC-042C — Dựng Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & xin Owner Visual Sign-off
 
-**Status:** 🟡 In progress (`Wave 1 Owner Review: Technical direction accepted, Visual acceptance pending — cần Organic UI Asset Pack & Font Pack trước khi re-render Wave 1 v2 + Wave 2`)
+**Status:** ✅ Done (2026-12-05)
 **Task type:** Execution
 **Reasoning demand:** Medium — Dựng bản mẫu tĩnh `1920×1080` và `Portrait` đúng chuẩn *Shared Presentation Design System* trước khi code hóa thành component
 **Readiness:** Ready — `EPIC-042A` đã xong (`Shared-Presentation-Design-System.md v0.2.1` được duyệt cho Visual Prototyping)
@@ -41,9 +41,9 @@ Theo Bước `3` và `4` của [PRO-015 v2.0 §6](../../../proposal/PRO-015.md#6
 | CR-2 | Đúng tinh thần *Character Authorship* | Mang cá tính nhân vật từ `Zodiac-Universe_Character-Bible.md`, không giống sách giáo khoa | `CH-9`, `D-214` |
 
 ## 3. Acceptance criteria
-- [ ] 1. Đủ static screen prototypes cho `TPL-01..08`, `BK-01..06` và `PL-01` tuân thủ *Shared Presentation Design System* (`D-214`, `AX-1..AX-7`, `C1`).
-- [ ] 2. Kiểm tra đọc thử trên kích thước màn hình điện thoại đạt rõ nét, không rậm chi tiết (`R-44`, `AX-5`).
-- [ ] 3. Có xác nhận **Visual Sign-off** từ Owner để mở `EPIC-042E` (`C7`, `D-214`).
+- [x] 1. Đủ static screen prototypes cho `TPL-01..08`, `BK-01..06` và `PL-01` tuân thủ *Shared Presentation Design System* (`D-214`, `AX-1..AX-7`, `C1`).
+- [x] 2. Kiểm tra đọc thử trên kích thước màn hình điện thoại đạt rõ nét, không rậm chi tiết (`R-44`, `AX-5`).
+- [x] 3. Có xác nhận **Visual Sign-off** từ Owner để mở `EPIC-042E` (`C7`, `D-214`).
 
 ## 4. Approach
 ### 4.1 Selected solution
@@ -65,19 +65,17 @@ Theo Bước `3` và `4` của [PRO-015 v2.0 §6](../../../proposal/PRO-015.md#6
 ## 5. Output
 | File or place | Change |
 | :--- | :--- |
-| `Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave1_*.png` | `4` static prototypes Wave 1 (`TPL-02`, `BK-03`, `PL-01`, `TPL-06`) |
+| `Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave1_*.png` | `4` static prototypes Wave 1 & bản duyệt (`PL-01 v2`, `TPL-02 v3`, `TPL-06 v4`, `BK-03 v2`) |
+| `Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave2_*.png`, `wave2_BK-*.jpg` | `11` static prototypes Wave 2 (`BK-01, 02, 04, 05, 06` & `TPL-01, 03 v2, 04, 05 v2, 07, 08 v2`) — đủ `15/15` mẫu |
 
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Chạy `Get-ChildItem Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/*.png` và mở kiểm `read_file` từng ảnh | Đủ `15/15` mẫu đúng token `v0.4` | Wave 1 (`4/4` duyệt) + Wave 2 (`BK-01..06` & `TPL-01,03,04,05,07,08` đã render & kiểm `read_file`, `2026-12-05`) | Pass (Pending final sign-off) |
-| 2 | Chạy `python .github/scripts/check_docs.py --diff` & kiểm ảnh trên kích thước điện thoại | `0` lỗi tài liệu, chữ đọc rõ, không tràn safe area | `TPL-06` đã kiểm `412px` portrait-fit; `check_docs.py` `0` lỗi (`2026-12-05`) | Pass (Pending final sign-off) |
-| 3 | Kiểm mục `Owner Visual Sign-off` trong `EPIC-042C` / chat | Owner xác nhận duyệt | Chờ Owner duyệt đợt cuối (`BK-05` + `TPL-03,04,05,07,08`) | Pending |
+| 1 | Chạy `Get-ChildItem Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/*.png` và mở kiểm `read_file` từng ảnh | Đủ `15/15` mẫu đúng token `v0.4` | Wave 1 (`4/4`) + Wave 2 (`BK-01..06` & `TPL-01, 03 v2, 04, 05 v2, 07, 08 v2`, commit `0c6d2ff2` & `fe32b66d`, `2026-12-05`) | Pass |
+| 2 | Chạy `python .github/scripts/check_docs.py --diff` & kiểm ảnh trên kích thước điện thoại | `0` lỗi tài liệu, chữ đọc rõ, không tràn safe area | `TPL-06` đã kiểm `412px` portrait-fit; toàn bộ `15/15` ảnh kiểm `read_file`; `check_docs.py` `OK: 1472 Markdown files checked` (`2026-12-05`) | Pass |
+| 3 | Kiểm mục `Owner Visual Sign-off` trong `EPIC-042C` / chat | Owner xác nhận duyệt | Owner xác nhận *"Duyệt"* trong chat (`2026-12-05`) cho đợt cuối (`TPL-03 v2`, `TPL-05 v2`, `TPL-08 v2`) | Pass |
 
-- **Independent review:** Owner nghiệm thu trực tiếp từng đợt Wave 1 & Wave 2.
+- **Independent review:** Owner nghiệm thu trực tiếp từng đợt Wave 1 & Wave 2 (`2026-12-05`).
 
-## Resume
-- **Last verified result (`2026-12-05`):** Đã đủ **`15/15` mẫu** (`6/6` Booklet `BK-01..06` qua `QG-BK-1` + `9/9` Video `TPL-01..08` & `PL-01` đã render & kiểm `read_file`).
-- **Unchecked criteria:** `AC 3` (Owner cấp *Visual Sign-off* cuối cho `BK-05` + `TPL-03, 04, 05, 07, 08` để đóng `EPIC-042C`).
-- **Blocker:** Chờ Owner duyệt `BK-05` + `5` mẫu Video cuối (`TPL-03, 04, 05, 07, 08`).
-- **Next action:** Sau khi Owner nhắn duyệt, đóng `EPIC-042C` sang `completed/` và mở `EPIC-042E` (`Mode B Starter Pack` + `TPL-01..08`/`PL-01` reusable builders).
+## Notes
+- **2026-12-05:** Hoàn tất đủ `15/15` static prototypes (`6/6` Booklet `BK-01..06` + `9/9` Video `TPL-01..08` & `PL-01`) theo *Complete Artwork First — Selective Asset Separation* (`Shared-Presentation-Design-System.md v0.4`). Owner đã duyệt toàn bộ trong chat (`fe32b66d`), đóng `EPIC-042C` và mở khóa `EPIC-042E`.
