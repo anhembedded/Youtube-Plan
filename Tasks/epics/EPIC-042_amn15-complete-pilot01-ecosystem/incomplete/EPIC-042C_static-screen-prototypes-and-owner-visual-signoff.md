@@ -77,7 +77,7 @@ Theo Bước `3` và `4` của [PRO-015 v2.0 §6](../../../proposal/PRO-015.md#6
 - **Independent review:** Owner nghiệm thu trực tiếp từng đợt Wave 1 & Wave 2.
 
 ## Resume
-- **Last verified result (`2026-12-05`):** Owner đã duyệt **`3/4` Wave 1**: **`PL-01 v2`** (`wave1_v2_PL-01_passive-listening.png`), **`BK-03 v2`** (`wave1_v2_BK-03_character-learning-notes.jpg`, qua `QG-BK-1` `0` lỗi chữ), và **`TPL-02 v3`** (`wave1_v3_TPL-02_bg_clean.jpg` + `wave1_v3_TPL-02_learning-notebook.png`).
-- **Unchecked criteria:** `AC 1` (`TPL-06` + Wave 2 `TPL-01,03,04,05,07,08` & `BK-01,02,04,05,06` theo `Approach A/B`), `AC 2` (kiểm đọc trên điện thoại), `AC 3` (Owner Visual Sign-off toàn bộ).
-- **Blocker:** Chờ Owner gen tiếp nền `Complete Artwork` cho `TPL-06` & các trang Wave 2 (`BK-01`, `TPL-01`, ...).
-- **Next action:** Xuất prompt `Complete Artwork` cho `TPL-06`, `BK-01`, `TPL-01` và tiếp tục Wave 2.
+- **Last verified result (`2026-12-05`):** Owner đã duyệt trọn bộ **`4/4` Wave 1** (`PL-01 v2`, `TPL-02 v3`, `BK-03 v2`, `TPL-06 v4` + kiểm đọc `412px` portrait-fit) và **`2` mẫu đầu Wave 2** (`BK-01` Cover qua `QG-BK-1`, `TPL-01` Opening).
+- **Unchecked criteria:** `AC 1` (hoàn tất `TPL-03, 04, 05, 07, 08` & `BK-02, 04, 05, 06`), `AC 2` (kiểm đọc trên điện thoại cho phần còn lại), `AC 3` (Owner Visual Sign-off toàn bộ).
+- **Blocker:** Chờ Owner gen `4` trang Booklet `Complete Artwork` còn lại (`BK-02, 04, 05, 06`); song song có thể dựng `TPL-03, 04, 05, 07, 08` từ `MF-*` hiện có.
+- **Next action:** Dựng `TPL-03, 04, 05, 07, 08` từ `MF-*` + `Kalam/Nunito/Caveat`, và kiểm `QG-BK-1` cho `BK-02, 04, 05, 06` khi Owner gửi.
