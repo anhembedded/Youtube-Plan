@@ -26,7 +26,6 @@ __all__ = [
     "ReviewOptions",
     "ReviewResult",
     "SceneOptions",
-    "SplitOptions",
     "StoryboardOptions",
 ]
 
@@ -244,25 +243,12 @@ class CutoutOptions:
 class StoryboardOptions:
     """Options for `video-storyboard`."""
     folder: Path
-    estimate: bool = False
-    rate: float | None = None
     per_scene: int = 1
-    scenes: Path | None = None
     out: Path | None = None
     repo: Path | None = None
     motion: MotionSettings = field(default_factory=MotionSettings)
     only: tuple[str, ...] = ()
     previews: bool = False
-
-
-@dataclass(frozen=True)
-class SplitOptions:
-    """Options for `video-scenes-split`."""
-    folder: Path
-    dir: str = "scenes"
-    force: bool = False
-    repo: Path | None = None
-    layout: str = "flat"
 
 
 @dataclass(frozen=True)

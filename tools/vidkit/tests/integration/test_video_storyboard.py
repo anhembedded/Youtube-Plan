@@ -43,7 +43,7 @@ class TestVideoStoryboard(unittest.TestCase):
             root, proj, env = self._prepare(tmp)
             (proj / "build-manifest.json").write_text('{"schema": 1}\n', encoding="utf-8")
             before = _hashes_outside_build(root)
-            r = subprocess.run([sys.executable, "-m", "vidkit", "video-storyboard", str(proj), "--estimate", "--repo", str(root)], env=env, capture_output=True, text=True)
+            r = subprocess.run([sys.executable, "-m", "vidkit", "video-storyboard", str(proj), "--repo", str(root)], env=env, capture_output=True, text=True)
             self.assertEqual(r.returncode, 0, r.stderr)
             self.assertEqual(_hashes_outside_build(root), before)
 
@@ -55,7 +55,7 @@ class TestVideoStoryboard(unittest.TestCase):
             self.assertTrue((proj / "build" / "storyboard" / "storyboard_01.png").is_file())
 
     def _storyboard(self, root: Path, proj: Path, env: dict, *extra: str) -> subprocess.CompletedProcess:
-        return subprocess.run([sys.executable, "-m", "vidkit", "video-storyboard", str(proj), "--estimate", "--repo", str(root), *extra], env=env, capture_output=True, text=True)
+        return subprocess.run([sys.executable, "-m", "vidkit", "video-storyboard", str(proj), "--repo", str(root), *extra], env=env, capture_output=True, text=True)
 
     def test_only_draws_the_named_scenes_and_refuses_unknown_ones(self):
         """VK-102: `--only` draws the named beats and names the known ones when asked for another."""

@@ -1,76 +1,37 @@
-"""Orchestrates scene reading, visual scene graph construction, and audio cue planning (EPIC-016D)."""
+"""Test-only builder of a whole video from a `scenes.json`-shaped file (D-213).
+
+The `scenes.json` path was removed from the commands; the scene builder and the audio planner still take the same scene data, and many module tests prove their behaviour (cameras,
+music bed, sound levels, footage, motion) with a small scene file. This class keeps that orchestration where only tests can reach it.
+"""
 from __future__ import annotations
 
-import dataclasses
-from pathlib import Path
-
 from vidkit.audio import LevelMeter, SceneAligner, ScriptVoiceReader, SubtitleReader
-from vidkit.core import FootageSource, FrameBlender, ImageSampler, MotionCache, Registry, VidkitError
+from vidkit.core import FootageSource, FrameBlender, ImageSampler, MotionCache, Registry
 from vidkit.niche import ImageSource
+from vidkit.project.contracts.audio_planner import AudioPlanner
+from vidkit.project.contracts.map_checker import MapChecker
+from vidkit.project.contracts.scene_reader import SceneReader
+from vidkit.project.contracts.video_builder import VideoBuilder
+from vidkit.project.impl.project_audio_planner import ProjectAudioPlanner
+from vidkit.project.impl.project_scene_builder import ProjectSceneBuilder
+from vidkit.project.impl.scene_build_helpers import motion_texts, relative_origins
+from vidkit.project.impl.scene_file_guard import guarded
+from vidkit.project.impl.scene_file_reader import SceneFileReader
+from vidkit.project.impl.speech_moment_resolver import SpeechMomentResolver
+from vidkit.project.models.frame_info import LayerOrigin
+from vidkit.project.models.niche_pack import NichePack
+from vidkit.project.models.video_build import BuiltVideo
+from vidkit.project.models.video_project import VideoProject
 from vidkit.scene import Scheduler
 
-from ..contracts.map_checker import MapChecker
-from ..contracts.audio_planner import AudioPlanner
-from ..contracts.scene_reader import SceneReader
-from ..contracts.video_builder import VideoBuilder
-from ..models.frame_info import LayerOrigin
-from ..models.niche_pack import NichePack
-from ..models.scene_model import SceneFileSpec
-from ..models.video_build import BuiltVideo
-from ..models.video_project import VideoProject
-from .project_audio_planner import ProjectAudioPlanner
-from .project_scene_builder import ProjectSceneBuilder, fade_of
-from .scene_file_guard import guarded
-from .scene_file_reader import SceneFileReader
-from .speech_moment_resolver import SpeechMomentResolver
-
-__all__ = ["ProjectVideoBuilder", "fade_of", "motion_texts", "relative_origins"]
+__all__ = ["SceneFileVideoBuilder"]
 
 
-def motion_texts(motions: dict) -> tuple[tuple[str, str], ...]:
-    """`(VA id, text)` for every string in the `props` of the `motions`, each once; the missing-character lint reads them because a motion layer has no text of its own.
-
-    >>> motion_texts({"VA-9": {"component": "HistoricalMap", "props": {"stops": [{"name": "Hà Nội"}], "title": "Map"}}})
-    (('VA-9', 'Hà Nội'), ('VA-9', 'Map'))
-    """
-    out: list[tuple[str, str]] = []
-
-    def walk(va: str, node: object) -> None:
-        if isinstance(node, str):
-            out.append((va, node))
-        elif isinstance(node, dict):
-            for value in node.values():
-                walk(va, value)
-        elif isinstance(node, (list, tuple)):
-            for value in node:
-                walk(va, value)
-    for va, entry in motions.items():
-        if isinstance(entry, dict):
-            walk(va, entry.get("props", {}))
-    return tuple(dict.fromkeys(out))
-
-
-def relative_origins(spec: SceneFileSpec, folder: Path) -> SceneFileSpec:
-    """The scene file with each scene's file written from the project folder with `/`; a file outside the folder keeps its absolute path (written with `/`).
-
-    >>> relative_origins(SceneFileSpec(), Path(".")).scenes
-    ()
-    """
-    base = Path(folder).resolve()
-
-    def rel(origin):
-        if origin is None:
-            return None
-        file = Path(origin[0])
-        return (file.relative_to(base).as_posix() if file.is_relative_to(base) else file.as_posix(), origin[1], origin[2])
-    return dataclasses.replace(spec, scenes=tuple(dataclasses.replace(s, origin=rel(s.origin)) for s in spec.scenes))
-
-
-class ProjectVideoBuilder(VideoBuilder):
+class SceneFileVideoBuilder(VideoBuilder):
     """Builds a whole video from a project by orchestrating reader, visual builder, and audio planner.
 
-    >>> ProjectVideoBuilder.__name__
-    'ProjectVideoBuilder'
+    >>> SceneFileVideoBuilder.__name__
+    'SceneFileVideoBuilder'
     """
 
     def __init__(self, images_or_reader: ImageSource | SceneReader, subtitles: SubtitleReader,

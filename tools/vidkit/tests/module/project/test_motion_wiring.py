@@ -118,8 +118,8 @@ class TestCommandWiring(unittest.TestCase):
         """VK-95: `compose_video` hands the motion cache to the built video, or the motion phase would silently do nothing."""
         built = BuiltVideo(None, (), Path("v.wav"), 1.0)
         builder = lambda *a, **k: SimpleNamespace(build=lambda project: built)
-        project = SimpleNamespace(folder=REPO / "tools" / "vidkit", height=480, images=None, timeline=False)
-        with patch.object(video_build_cli, "ProjectVideoBuilder", builder):
+        project = SimpleNamespace(folder=REPO / "tools" / "vidkit", height=480, images=None, timeline=True)
+        with patch.object(video_build_cli, "timeline_builder", builder):
             composed = video_build_cli.compose_video(project, NichePack("N"), quality="final")[0]
         self.assertIsInstance(composed.motion_cache, ContentAddressedMotionCache)
 

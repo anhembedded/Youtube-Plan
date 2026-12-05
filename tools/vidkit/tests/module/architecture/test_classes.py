@@ -34,7 +34,7 @@ DATA_ALLOWLIST = {
     "assets.MattingUnavailable": "exception", "project.CutoutOptions": "immutable value (EPIC-024, VK-93)",
     "project.StoryboardOptions": "immutable value (EPIC-031, VK-101; owner Q-038)",
     "project.KeySpec": "immutable value (EPIC-029, VK-98; owner Q-038)",
-    "project.SplitOptions": "immutable value (EPIC-029, VK-99; owner Q-038)",
+   
     "project.DescribeOptions": "immutable value (EPIC-029, VK-98; owner Q-038)",
     "project.RenderProfile": "immutable value (EPIC-025, VK-94)", "project.MotionSettings": "immutable value (EPIC-025, VK-95)",
     "project.BuildOptions": "immutable value (EPIC-016C, VK-79)", "project.MakeOptions": "immutable value (EPIC-016C, VK-79)", "project.CheckOptions": "immutable value (EPIC-016C, VK-79)", "project.FrameOptions": "immutable value (EPIC-016C, VK-79)", "project.SceneOptions": "immutable value (EPIC-016C, VK-79)", "project.ReviewOptions": "immutable value (EPIC-016C, VK-79)", "project.ReviewResult": "immutable value (EPIC-016C, VK-79)", "project.NextOptions": "immutable value (EPIC-016C, VK-79)", "project.FxDemoOptions": "immutable value (EPIC-016C, VK-79)", "project.BenchOptions": "immutable value (EPIC-016C, VK-79)",

@@ -13,7 +13,7 @@ from tests.fakes.doubles import make_ctx
 from vidkit.core import Composition, PillowCanvas
 from vidkit.fx import SourceLineLayer, SubtitleLayer, TextLayer
 from vidkit.project.impl.frame_inspector import frame_info, frame_lines
-from vidkit.project.impl.project_video_builder import relative_origins
+from vidkit.project.impl.scene_build_helpers import relative_origins
 from vidkit.project.impl.scene_file_reader import SceneFileReader
 from vidkit.project.models.frame_info import FrameInfo, LayerInfo, LayerOrigin
 from vidkit.qa import ink_rects

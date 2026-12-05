@@ -30,7 +30,7 @@ def _probe(path: Path, entry: str) -> str:
 
 class TestVk140AlphaIntegration(unittest.TestCase):
     def _scene(self, tmp: str, *extra: str) -> tuple[int, str, Path]:
-        root = write_project(Path(tmp) / "VP-999_a", {"scenes": [{"name": "SC-1", "source": "Test", "layers": []}]})
+        root = write_project(Path(tmp) / "VP-999_a", {"scenes": [{"name": "SC-1", "source": "Test", "base": False, "layers": []}]})
         out = Path(tmp) / "out"
         code, text = _run(["video-scene", str(root), "SC-1", "--repo", str(REPO), "--draft-scale", "0.25", "--out", str(out), *extra])
         return code, text, out

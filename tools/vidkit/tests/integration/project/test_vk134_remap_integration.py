@@ -21,9 +21,9 @@ class TestVk134RemapIntegration(unittest.TestCase):
     def _run(self, extra: dict, at: float):
         with tempfile.TemporaryDirectory() as tmp:
             scenes = _scenes([{"fx": "FX-17", "clip": "VC-01", "span": [0, 3], **extra}])
-            scenes["clips"] = {"VC-01": "film.mp4"}
-            root = write_project(Path(tmp) / "VP-999_i", scenes, seconds=3)
-            _film(root / "film.mp4")
+            scenes["clips"] = {"VC-01": "VC-01_film.mp4"}
+            root = write_project(Path(tmp) / "VP-999_i", scenes, seconds=3, assets={"VC-01": "VC-01_film.mp4"})
+            _film(root / "VC-01_film.mp4")
             return _frame(root, at)
 
     def test_vk134_info_reports_the_clip_second_for_freeze_reverse_and_time_map(self):

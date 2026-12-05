@@ -17,7 +17,6 @@ from ..models.options import (
     ReviewOptions,
     SceneOptions,
     SoundOptions,
-    SplitOptions,
     StoryboardOptions,
 )
 
@@ -33,7 +32,6 @@ __all__ = [
     "NextCommand",
     "ReviewCommand",
     "SceneCommand",
-    "SplitCommand",
     "StoryboardCommand",
 ]
 
@@ -140,14 +138,6 @@ class StoryboardCommand(ABC):
     @abstractmethod
     def run(self, options: StoryboardOptions) -> int:
         """Draw storyboard frames and contact sheets and return exit code."""
-
-
-class SplitCommand(ABC):
-    """Split `scenes.json` into one file per scene with `include` entries."""
-
-    @abstractmethod
-    def run(self, options: SplitOptions) -> int:
-        """Split the project's scene file and return exit code."""
 
 
 class DescribeCommand(ABC):

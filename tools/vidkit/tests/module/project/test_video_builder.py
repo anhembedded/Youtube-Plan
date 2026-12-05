@@ -11,7 +11,7 @@ from vidkit.core import FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlend
 from vidkit.fx import SubtitleLayer
 from vidkit.project import VideoProject
 from vidkit.project.impl.layer_factories import standard_layer_registry
-from vidkit.project.impl.project_video_builder import ProjectVideoBuilder
+from tests.fakes.scene_file_builder import SceneFileVideoBuilder as ProjectVideoBuilder
 from vidkit.project.impl.transition_factories import standard_transition_registry
 from vidkit.scene import CumulativeBoundary
 
@@ -290,42 +290,6 @@ class TestReviewFindingsOfV(unittest.TestCase):
             if lang:
                 project = replace(project, lang=lang)
             return compose_video(project, pack)
-
-    def test_compose_video_hands_the_pack_to_the_image_store_the_camera_and_the_map_check(self):
-        """VK-36: `compose_video` wires the pack: a cap smaller than the picture file stops the build (ImageTooLarge), the focus of the camera planner is the pack's, and
-        a map the pack forbids stops the build; with a roomy cap and no map the same project builds."""
-        from unittest import mock
-        from vidkit.assets import ImageTooLarge
-        from vidkit.project import AssetSettings, MapPolicy, NichePack
-        with self.assertRaises(ImageTooLarge):
-            self.build_with(NichePack("p", assets=AssetSettings(10)))
-        built, ctx, linter = self.build_with(NichePack("p", assets=AssetSettings(10_000_000)))
-        self.assertEqual(len(built.scene.joins), 1)
-        with mock.patch("vidkit.project.impl.video_build_cli.FocusCropPlanner") as planner:
-            planner.side_effect = lambda focus, height: __import__("vidkit.core", fromlist=["FocusCropPlanner"]).FocusCropPlanner(focus, height)
-            self.build_with(NichePack("p", focus_height=0.7))
-        self.assertEqual(planner.call_args.args, (0.7, 160))
-        data = scenes_file()
-        data["scenes"][0]["layers"].append({"fx": "FX-01", "picture": "VA-01", "map": {"layers": ["country_borders"]}})
-        with self.assertRaises(VidkitError) as cm:
-            self.build_with(NichePack("p", map=MapPolicy(("country_borders",))), data)
-        self.assertEqual(cm.exception.scene, "SC-1")
-
-    def test_a_map_entry_without_its_declaration_is_refused_when_the_pack_requires_it(self):
-        """VK-17: with `declare_for` naming FX-08, an FX-08 entry that does not say what its map draws is a VidkitError naming the scene (MAP-UNDECLARED); declared, it
-        builds; a pack that requires nothing lets it pass."""
-        from vidkit.project import MapPolicy, NichePack
-        data = scenes_file()
-        data["scenes"][0]["layers"] = [{"fx": "FX-08", "camera": "main", "points": [[10, 10], [50, 50]]}]
-        data["scenes"][0]["cameras"] = {"main": {"picture": "VA-01", "keys": [{"t": 0, "x": 32, "y": 32, "w": 40}]}}
-        strict = NichePack("p", map=MapPolicy(("country_borders",), (), ("FX-08",)))
-        with self.assertRaises(VidkitError) as cm:
-            self.build_with(strict, data)
-        self.assertIn("MAP-UNDECLARED", str(cm.exception))
-        self.assertEqual(cm.exception.scene, "SC-1")
-        self.build_with(NichePack("p"), data)
-        data["scenes"][0]["layers"][0]["map"] = {"layers": ["coastline"], "names": ["Hanoi"]}
-        self.build_with(strict, data)
 
     def test_a_phrase_with_no_version_for_the_language_of_the_voice_says_which_table_is_missing_it(self):
         """VK-38: a scene file written in `en` and built for `vi` with a `say` phrase that has no entry in `phrases.vi` is a VidkitError naming the scene and the phrase

@@ -17,16 +17,6 @@ def _layer(ease: str) -> dict:
 
 
 class TestVk130EasingIntegration(unittest.TestCase):
-    def test_vk130_info_names_the_curve_and_a_pack_alias_is_resolved(self):
-        """VK-130: `--info` reports the easing class; `pack.easings` maps a house name to a catalogue curve."""
-        with tempfile.TemporaryDirectory() as tmp:
-            scenes = _scenes([_layer("settle")])
-            scenes["pack"] = {"easings": {"settle": "out_back"}}
-            root = write_project(Path(tmp) / "VP-999_e", scenes)
-            code, env = _frame(root, 0.5)
-            self.assertEqual(code, 0)
-            self.assertEqual(env["frames"][0]["layers"][0]["detail"], "ease BackEasing")
-
     def test_vk130_motion_reports_a_higher_peak_for_a_sharper_curve(self):
         """VK-130: `video-motion` speed peak of `in_quint` is above that of `linear` over the same move."""
         peaks = {}
