@@ -77,7 +77,7 @@ Theo Bước `3` và `4` của [PRO-015 v2.0 §6](../../../proposal/PRO-015.md#6
 - **Independent review:** Owner nghiệm thu trực tiếp từng đợt Wave 1 & Wave 2.
 
 ## Resume
-- **Last verified result (`2026-12-05`):** Owner đã duyệt **`PL-01 v2`** ([wave1_v2_PL-01_passive-listening.png](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave1_v2_PL-01_passive-listening.png) dùng `ZUP-01` sprites + `cafe_table_foreground.png` + dải giấy xé `Kalam Bold` + vệt cọ hồng) và chốt hướng **`Complete Artwork First` (`Approach A/B`)** cho `TPL-02` & `BK-01..06` (ChatGPT vẽ nguyên trang hoàn chỉnh, không ghép từ nền trơn).
-- **Unchecked criteria:** `AC 1` (`TPL-02..08` & `BK-01..06` theo `Approach A/B`), `AC 2` (kiểm đọc trên điện thoại), `AC 3` (Owner Visual Sign-off toàn bộ).
-- **Blocker:** Tạm chuyển sang `EPIC-042D` (cài `PRO-014` vào `vidkit.comic`); phần `TPL-02` & `BK-03` sẽ dùng prompt `Complete Artwork` khi quay lại `EPIC-042C`.
-- **Next action:** Chạy `EPIC-042D`, sau đó xuất prompt `Complete Artwork` cho `TPL-02` & `BK-01..06` hoàn tất `EPIC-042C`.
+- **Last verified result (`2026-12-05`):** Owner đã duyệt **`3/4` Wave 1**: **`PL-01 v2`** (`wave1_v2_PL-01_passive-listening.png`), **`BK-03 v2`** (`wave1_v2_BK-03_character-learning-notes.jpg`, qua `QG-BK-1` `0` lỗi chữ), và **`TPL-02 v3`** (`wave1_v3_TPL-02_bg_clean.jpg` + `wave1_v3_TPL-02_learning-notebook.png`).
+- **Unchecked criteria:** `AC 1` (`TPL-06` + Wave 2 `TPL-01,03,04,05,07,08` & `BK-01,02,04,05,06` theo `Approach A/B`), `AC 2` (kiểm đọc trên điện thoại), `AC 3` (Owner Visual Sign-off toàn bộ).
+- **Blocker:** Chờ Owner gen tiếp nền `Complete Artwork` cho `TPL-06` & các trang Wave 2 (`BK-01`, `TPL-01`, ...).
+- **Next action:** Xuất prompt `Complete Artwork` cho `TPL-06`, `BK-01`, `TPL-01` và tiếp tục Wave 2.
