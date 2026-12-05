@@ -47,7 +47,7 @@ gantt
 | [EPIC-042B](completed/EPIC-042B_design-episode-learning-contract-and-pro014-motion-spec.md) | Contract `episode-learning.json` & SPEC `PRO-014` Comic Motion | `main` | 🟡 | ✅ Done | 2026-12-05 |
 | [EPIC-042C](completed/EPIC-042C_static-screen-prototypes-and-owner-visual-signoff.md) | Static Screen Prototypes (`TPL-01..08`, `BK-01..06`, `PL-01`) & Owner Sign-off | `main` | 🔴 | ✅ Done | 2026-12-05 |
 | [EPIC-042D](completed/EPIC-042D_implement-pro014-comic-panel-grammar-in-vidkit.md) | Cài đặt `PRO-014` (`DiagonalSplit` động + `4` manga FX) trong `vidkit` | `main` | 🟡 | ✅ Done | 2026-12-05 |
-| [EPIC-042E](incomplete/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Cài đặt `TPL-01..08`, `BK-01..06`, `PL-01` & `Mode B Starter Pack` | `main` | 🔴 | 🟡 Active (`Integration Spike`) | — |
+| [EPIC-042E](incomplete/EPIC-042E_implement-presentation-booklet-and-passive-listening-templates.md) | Cài đặt `TPL-01..08`, `BK-01..06`, `PL-01` & `Mode B Starter Pack` | `codex/amn15-pilot01` | 🔴 | 🟡 Active (`previews ready; Human Gate pending`) | — |
 | [EPIC-042F](incomplete/EPIC-042F_sync-pilot01-and-render-3-product-rough-cuts.md) | Đồng bộ `Pilot 01` (`04/05/06/timeline`) & dựng `3` rough cuts | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042G](incomplete/EPIC-042G_review-qc-and-human-gates-for-pilot01.md) | Review độc lập (`QG-7`, `QG-BK`, `QG-PL`), `08_FINAL_QC` & `HG-2`/`HG-3` | `wip/amn15` | 🔴 | 🔵 Planned (`Draft`) | — |
 | [EPIC-042H](incomplete/EPIC-042H_publish-booklet-library-and-log-kpi7.md) | Xuất bản GitHub Pages Booklet & ghi `KPI-7` (`Results.md`) | `wip/amn15` | 🟡 | 🔵 Planned (`Draft`) | — |
@@ -63,6 +63,7 @@ gantt
 | 2026-12-05 | `EPIC-042D` | Done — `DiagonalSplitLayer.split_keys`, `4` manga FX (`manga_fx.py`), `comic_factories.py`, `KEYS.md`/schemas updated; `comic` + `architecture` + `layer_contract` + `scene_schema` tests green after Independent Review fixes. |
 | 2026-12-05 | `EPIC-042C` | Done — Owner Visual Sign-off complete for all `15/15` static prototypes (`BK-01..06`, `PL-01 v2`, `TPL-01..08`, commit `fe32b66d`); Phase 1 Gate closed and `EPIC-042E` unblocked. |
 | 2026-12-05 | `EPIC-042E` | Reopened per Owner Review — smoke-test acknowledged, production template acceptance NOT granted; executing visual regression fix, `PL-01` compositing fix, `Production Asset Guard`, and 6-item Production Integration Spike. |
+| 2026-12-05 | `EPIC-042E` | Owner accepted art direction. Typography/audio integration refinements and 6-item spike complete for review; 3 real audio previews, valid 6-page lossless PDF, source-resolution report. Independent engineering review PASS; phone/ear/Studio acceptance pending. Worktree `codex/amn15-pilot01`; F remains Draft. |
 
 ---
 

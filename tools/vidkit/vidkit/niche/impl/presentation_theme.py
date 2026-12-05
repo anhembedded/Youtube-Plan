@@ -37,7 +37,7 @@ def base_page_css(width: int, height: int, fonts_root: Path) -> str:
         "--rose:#AC557E;--lavender:#9580A9;--slate:#70849E;--gold:#C7A057;}\n"
         "*{box-sizing:border-box;margin:0;padding:0;}\n"
         f"html,body{{width:{width}px;height:{height}px;overflow:hidden;position:relative;"
-        "background:var(--paper);color:var(--ink);font-family:'Nunito Sans',sans-serif;}}\n"
+        "background:var(--paper);color:var(--ink);font-family:'Nunito Sans',sans-serif;}\n"
         ".paper-bg{background-color:var(--paper);"
         "background-image:radial-gradient(rgba(41,36,45,.045) 1px,transparent 1px);background-size:18px 18px;}\n"
         ".kalam{font-family:'Kalam',cursive;font-weight:700;}\n"

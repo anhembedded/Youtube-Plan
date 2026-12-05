@@ -31,7 +31,7 @@ _INTERNAL_ID_PATTERN = r"(AMN-15|CK-\d+|MF-\d+|PRO-\d+)"
 def _find_internal_ids(node: Any, prefix: str, errors: list[str]) -> None:
     if isinstance(node, dict):
         for key, val in node.items():
-            if not str(key).endswith(("_path", "_image", "_audio")):
+            if key not in ("image", "audio_ref", "default_sprite") and not str(key).endswith(("_path", "_image", "_audio")):
                 _find_internal_ids(val, f"{prefix}.{key}", errors)
     elif isinstance(node, list):
         for idx, val in enumerate(node):

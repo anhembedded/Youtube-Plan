@@ -56,3 +56,7 @@
 - **So sánh hiệu quả giữa các biến thể:** [Bản ngôn ngữ nào hoặc định dạng nào giữ chân người xem tốt hơn? Tại sao?]
 - **Điểm rơi giữ chân (Retention Drop-off Analysis):** [Đoạn nào trong timeline có tỉ lệ thoát cao nhất? Cơ chế do đâu: nhịp chậm, hình minh họa nhàm chán hay câu chữ trúc trắc?]
 - **Bài học cho tập tiếp theo:** [Kinh nghiệm cụ thể ghi nhận vào Sổ quyết định cấp ngách]
+
+## Production Integration Spike — EPIC-042E (`2026-12-05`)
+
+[Ba preview có tiếng](owner-review/epic042e/README.md): Your Turn `15.001 s` (`b59d30ee3d29`), PL `18.378 s` (`ed8dfab3255c`), Notebook/Summary/End `41.583 s` (`0a8f803c6d3e`); `24 fps`, `1920×1080`, âm lượng lần lượt `−14.6/−14.8/−15.0 LUFS`, true peak `−1.5/−1.5/−1.2 dBTP`. Đã xem key plates, mobile sheet và sheet `3 fps`; PDF sáu trang render bằng Poppler, ảnh nhúng khớp RGB `6/6`. Rà độc lập đạt engineering preview, chưa thay HG-2/HG-3 hay KPI-7. Owner art direction accepted; nghe/điện thoại/Studio placement và tập Pilot đầy đủ còn chờ.

@@ -105,3 +105,11 @@ classDiagram
 | Ngày | Người rà soát | Phát hiện | Kết luận |
 | :--- | :--- | :--- | :--- |
 | 2026-11-13 | Agent mới, cùng loại mô hình, ngữ cảnh riêng (D-082); nhóm V, W của mốc 5; 12 đột biến (6 bị bắt, 6 không) | Không chặn; 2 cần sửa: `SingleObjectUseCase` không kiểm dòng nguồn trống (VK-16), tình huống chưa có test lỗi; SAD và `niche.md` nói khác mã | Đã sửa: kiểm nguồn dùng chung (`requirements.py`), test `test_requirements.py`, SAD và docstring đồng bộ; xem EPIC-009W, Notes |
+
+## 12. Presentation integration (`VK-172..174`, EPIC-042E)
+
+`JsonEpisodeLearningLoader` phân biệt media paths (`image`, `audio_ref`, `default_sprite`, các hậu tố media) với chữ công khai. `Amn15PresentationBuilder` đọc các trường canonical `visual_example`, `character_note`, `before_after`, `your_turn.prompt/one_natural_reply`, `character_id/side/default_sprite`; giữ tương thích fixture cũ. Production mode bắt buộc paper surface, environment, hai sprite, ảnh note và bìa `booklet_pages.BK-01`; thiếu asset trả `VidkitError` nêu trường cần sửa.
+
+Typography giữ artwork nền, nhóm đáp án trên giấy không đuôi, hỗ trợ xuống dòng; PL nhận các sentence cue đã đo qua binding, tô `highlight_span` và ghi đúng speaker. End Screen resolve bìa đã kiểm tồn tại, giữ CTA bên trái. Booklet `contain` giữ đủ mép artwork; project adapter nhúng RGB lossless và page tree tham chiếu đúng object. Chrome adapter chờ tải font/ảnh ở device scale 1. Không thêm port, package hoặc dependency arrow; các contract và sơ đồ hiện có không đổi.
+
+Kiểm: hồi quy canonical text/media paths, production thiếu photo/sprite (`tests/unit/niche/`), PDF page/image/content references (`tests/module/project/test_vk174_pdf_references.py`), traceability, ảnh thật `3 fps`, PDF Poppler sáu trang. Rà độc lập ngữ cảnh riêng `2026-12-05`: PASS cho engineering preview handoff sau sửa loader, guard, cover và PDF; ear/phone/Studio không được tự chứng nhận.

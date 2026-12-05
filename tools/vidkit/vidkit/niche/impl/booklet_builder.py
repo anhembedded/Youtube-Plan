@@ -65,7 +65,7 @@ class Amn15BookletBuilder(BookletBuilder):
         for page_id, fname, title in _BOOKLET_SPECS:
             art_uri = require_asset_uri(assets_root, pages_map.get(page_id), f"booklet_pages.{page_id}", strict_production)
             if art_uri:
-                body = f"<img src='{art_uri}' style='width:100%;height:100%;object-fit:cover;display:block;'/>"
+                body = f"<img src='{art_uri}' style='width:100%;height:100%;object-fit:contain;display:block;'/>"
             else:
                 body = _fallback_items_html(episode, page_id, title)
             out.append({"id": page_id, "filename": fname, "title": title, "html": _wrap_doc(width, height, self._fonts_root, body)})

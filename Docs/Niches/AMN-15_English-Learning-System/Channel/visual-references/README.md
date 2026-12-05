@@ -59,3 +59,7 @@
 | `BP-52` | Trang đôi mở *The Corner Notebook* (*Remember the moment*) | `Reference (Art Direction)` | [ui-09_corner-notebook-open-spread.jpg](samples/ui-09_corner-notebook-open-spread.jpg) | Sổ lò xo mở đôi: ảnh polaroid bên trái, tiêu đề & ký họa quán café bên phải |
 | `BP-53` | Trang tổng kết *The Corner Notebook* phong cách scrapbook hữu cơ | `Primary UI Reference (Owner)` | [ui-ref-01_organic-scrapbook-summary.jpg](samples/ui-ref-01_organic-scrapbook-summary.jpg) | Chuẩn mỹ thuật UI scrapbook: giấy xé, washi tape, polaroid, icon nét mực tay, chữ truyện tranh tự nhiên (`Wave 1 Review`) |
 | `BP-54` | Bảng đối chiếu 4 mẫu hữu cơ (`TPL-02`, `BK-03`, `PL-01`, `TPL-06`) | `Primary UI Reference (Owner)` | [ui-ref-02_4-template-organic-sheet.jpg](samples/ui-ref-02_4-template-organic-sheet.jpg) | Chuẩn chuyển đổi từ slide cứng sang trang graphic novel scrapbook cho cả `4` mẫu Wave 1 (`Wave 1 Review`) |
+
+## Production Integration Spike — Review 2026-12-05
+
+Owner đã duyệt art direction theo *Complete Artwork First — Selective Asset Separation*. Bài học áp dụng cho `BP-30/33/34/44`: giữ complete artwork, tăng cỡ phrase/meaning và bố cục hai dòng; nhóm nhãn với lời đáp; dùng bìa booklet thật làm CTA; tránh đuôi thoại gán sai người nói. [Preview kế tiếp](../../Videos/pilot01-weekend-plans/owner-review/epic042e/README.md) có timing từ audio gốc và kiểm ở `640 px`; phiên bản tinh chỉnh/timeline/audio vẫn chờ Human Gate, chưa thêm benchmark đã duyệt mới.

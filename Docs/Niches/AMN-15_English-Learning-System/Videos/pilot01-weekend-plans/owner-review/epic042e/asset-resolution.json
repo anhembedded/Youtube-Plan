@@ -1,0 +1,229 @@
+{
+  "source_assets": [
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave2_TPL-01_bg_clean.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 555884,
+      "sha256": "49abffe887a863dcd6a469e2b6ca0c6b1edc3bd80ef04347f02180f05e9a957d"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave1_v3_TPL-02_bg_clean.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 440063,
+      "sha256": "8db4150ca9488feed644228159d54dd9a2c38c5ad02be5dcd4c45d61d5a2f3cb"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave1_v3_TPL-06_bg_clean.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 453884,
+      "sha256": "e04615a1238b5157600edf0e7d18e26a7e39254be4d073477244ee82d905f8af"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/environments/env-01_corner-cafe-morning_b.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 555815,
+      "sha256": "aba39cb1a61041d48eeee8de57de6ee57c029593d9370d1249eff449859eb692"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave2_BK-01_episode-cover.jpg",
+      "size": [
+        682,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 680910,
+      "sha256": "178b92e350a654528dea3c1c197f46bdd6d6ca14f7eff59fddb20d4f097189e5"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave2_BK-02_story-recap.jpg",
+      "size": [
+        682,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 668982,
+      "sha256": "157c74b622d8816b7e3521902d2c110d8f353ce062736d1ca0f01fadea02c34e"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave1_v2_BK-03_character-learning-notes.jpg",
+      "size": [
+        682,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 660028,
+      "sha256": "4351bcfdf037cbe56f322ff425eab946f73a67cc8c51b8719d89a631d4a178bd"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave2_BK-04_cap-field-notes.jpg",
+      "size": [
+        682,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 632430,
+      "sha256": "6ad8f7f21c3f925f8f1495cfb907b5b598757382783e4e37ce5096c9bd137b9c"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave2_BK-05_your-turn-exercises.jpg",
+      "size": [
+        682,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 597590,
+      "sha256": "8ec10e1080cde33908a36e95003ac99149d74f829b96ef2b171b4a33a978894f"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/prototypes/wave2_BK-06_answer-key-back-cover.jpg",
+      "size": [
+        682,
+        1024
+      ],
+      "mode": "RGB",
+      "bytes": 651040,
+      "sha256": "dc12a2a192b2e0dcdca687288826b0c251306f30564a6acfe1f5412d7cb81f5d"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-02_cap-work-error.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 488148,
+      "sha256": "2cce442b30c9733cbbd404c571754585a71bde162cd7032cc8fcca544d87593a"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-03B_cap-call.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 514511,
+      "sha256": "c582275c93990d006a61bff44d2f7f6354146df7eddea5123a3bc20d6036ba3e"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-04B_gemma-sofa-fullbleed.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 554869,
+      "sha256": "0f2fa76f2bf6598dddefea286584c750101496a3c8195cc1d6bf9e14aec47db4"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-05_cafe-reunion.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 548459,
+      "sha256": "d6d5b2ca95668be7ce512b3f8660280d211a70deb38e1d148e68fc08b1b139ca"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-09_street-callback.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 541381,
+      "sha256": "1b3548b2bfb3c08e1196e0a0588fca2e88403578f165508ba48352c492b675f8"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-10_office-pov-lunch.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 528226,
+      "sha256": "47b05c9f96ef9ed7f70236c171f82ac4971de8af1d9ddf66dcb25a624635c57b"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/environments/env-01_corner-cafe-morning_a.jpg",
+      "size": [
+        1024,
+        576
+      ],
+      "mode": "RGB",
+      "bytes": 544478,
+      "sha256": "5ea0ba8f84cf28b7ff324cba82316085c1e37a5e41e9864361a90faf497d4352"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/characters/gemma/sprites/gemma_tactile_listening.png",
+      "size": [
+        768,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 1492982,
+      "sha256": "2686b0133776255406c33f45587caf76cb525ddf4a6c4c10d1c4866e9b0c9588"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/characters/cap/sprites/cap_tactile_listening.png",
+      "size": [
+        768,
+        1024
+      ],
+      "mode": "RGBA",
+      "bytes": 1408884,
+      "sha256": "4d23381cfe3054056f260ed16cbd31e9c1d82c5f1b32384815db03a3ccb03a14"
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Channel/presentation-assets/01_paper_surfaces/paper_cream_strip_wide.png",
+      "size": [
+        988,
+        222
+      ],
+      "mode": "RGBA",
+      "bytes": 424991,
+      "sha256": "23073c7a1e1370bebe0429668c564e48064b601b87681e2da449a477813d35fb"
+    }
+  ],
+  "missing_assets": [],
+  "booklet": {
+    "pages": 6,
+    "lossless_rgb_matches": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "pixel_size": [
+      1200,
+      1700
+    ],
+    "dpi": 150,
+    "physical_page_points": [
+      576,
+      816
+    ],
+    "pdf_bytes": 30831001,
+    "filter": "FlateDecode RGB; no JPEG recompression"
+  },
+  "baseline": "Artwork files are unchanged; two local alpha-only sprite derivatives are recorded in sprite-edge-report.json.",
+  "scope": "Integration spike previews, not the complete Pilot episode. Native source dimensions retained in this report; output is upscaled where needed, no new image detail is claimed."
+}

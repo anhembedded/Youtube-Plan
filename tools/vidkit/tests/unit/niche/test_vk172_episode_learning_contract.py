@@ -48,6 +48,15 @@ def _sample_episode() -> dict:
 
 
 class TestVk172EpisodeLearningContract(unittest.TestCase):
+    def test_regression_media_paths_are_not_public_learning_text(self) -> None:
+        """VK-172: EPIC-042E Owner Review canonical image paths carry internal IDs."""
+        episode = _sample_episode()
+        episode['learning_items'][0]['visual_example'] = {'image': 'images/MF-03B_cap.jpg', 'caption': 'Friday night'}
+        loader = JsonEpisodeLearningLoader()
+        self.assertEqual(loader.validate(episode), [])
+        episode['learning_items'][0]['visual_example']['caption'] = 'MF-03B Friday night'
+        self.assertTrue(any('caption' in error for error in loader.validate(episode)))
+
     def test_vk172_accepts_valid_payload_and_rejects_internal_ids(self) -> None:
         """VK-172: validate episode-learning.json and reject internal IDs."""
         loader = JsonEpisodeLearningLoader()

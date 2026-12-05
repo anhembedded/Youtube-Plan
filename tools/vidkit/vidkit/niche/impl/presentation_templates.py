@@ -28,23 +28,25 @@ def render_tpl01(pub: dict[str, Any], bg_uri: str, strip_uri: str, masthead_uri:
 def _tpl02_variant_zones(item: dict[str, Any]) -> str:
     variant = item.get("note_variant", "visual_meaning")
     ba = item.get("before_after") if isinstance(item.get("before_after"), dict) else {}
-    before_txt = ba.get("before", "Before") if variant == "before_after" else ""
-    after_txt = ba.get("after", "After") if variant == "before_after" else ""
-    note_txt = item.get("margin_note") or item.get("usage_note") or item.get("visual_example", "")
+    before_txt = ba.get("before_text", ba.get("before", "Before")) if variant == "before_after" else ""
+    after_txt = ba.get("after_text", ba.get("after", "After")) if variant == "before_after" else ""
+    note_txt = item.get("character_note") or item.get("margin_note") or item.get("usage_note", "")
+    if isinstance(note_txt, dict):
+        note_txt = note_txt.get("when_to_use", "")
     cal_html = ""
     if before_txt or after_txt:
         cal_html = (
             "<div style='position:absolute;left:5.5%;bottom:13.5%;width:21%;text-align:center;transform:rotate(-2deg);'>"
-            "<div class='caveat' style='font-size:26px;color:#AC557E;'>BEFORE</div>"
-            f"<div class='kalam' style='font-size:32px;margin-top:10px;'>{esc(before_txt)}</div></div>"
+            "<div class='caveat' style='font-size:36px;color:#AC557E;'>BEFORE</div>"
+            f"<div class='kalam' style='font-size:46px;margin-top:10px;white-space:pre-line;'>{esc(before_txt)}</div></div>"
             "<div style='position:absolute;left:34%;bottom:13.5%;width:22%;text-align:center;transform:rotate(1.5deg);'>"
-            "<div class='caveat' style='font-size:26px;color:#70849E;'>AFTER</div>"
-            f"<div class='kalam' style='font-size:32px;margin-top:10px;'>{esc(after_txt)}</div></div>"
+            "<div class='caveat' style='font-size:36px;color:#70849E;'>AFTER</div>"
+            f"<div class='kalam' style='font-size:46px;margin-top:10px;white-space:pre-line;'>{esc(after_txt)}</div></div>"
         )
     return (
         f"{cal_html}<div style='position:absolute;right:6.5%;bottom:13.5%;width:28%;transform:rotate(-2.2deg);'>"
-        "<div class='caveat' style='font-size:22px;color:#AC557E;'>Gemma&#x27;s Margin Note</div>"
-        f"<div class='caveat' style='font-size:27px;line-height:1.15;margin-top:4px;'>{esc(note_txt)}</div></div>"
+        "<div class='caveat' style='font-size:32px;color:#AC557E;'>Gemma&#x27;s Margin Note</div>"
+        f"<div class='caveat' style='font-size:40px;line-height:1.15;margin-top:4px;'>{esc(note_txt)}</div></div>"
     )
 
 
@@ -56,14 +58,17 @@ def render_tpl02(pub: dict[str, Any], item: dict[str, Any], idx: int, bg_uri: st
         "object-fit:cover;transform:rotate(4.2deg);border-radius:3px;'/>"
         if polaroid_uri else ""
     )
-    caption = item.get("polaroid_caption") or item.get("visual_example", "")
+    example = item.get("visual_example", "")
+    caption = item.get("polaroid_caption") or (example.get("caption", "") if isinstance(example, dict) else example)
+    phrase = esc(item.get("phrase_display", item["phrase"]))
     return (
         f"<div style='position:relative;width:100%;height:100%;'>{bg}{photo}"
         f"<div class='kalam' style='position:absolute;left:11%;top:6.6%;font-size:26px;transform:rotate(-7deg);'>{esc(pub['series_title'])}</div>"
         f"<div class='kalam' style='position:absolute;left:35.5%;top:6.2%;font-size:24px;transform:rotate(-4deg);'>EP. {int(pub['episode_number']):02d} · NOTE {idx:02d}</div>"
-        "<div style='position:absolute;left:10%;top:24%;width:48%;'>"
-        f"<h2 class='kalam' style='font-size:58px;line-height:1.12;display:inline;border-bottom:5px solid #AC557E;'>{esc(item['phrase'])}</h2>"
-        f"<div style='font-size:29px;font-weight:600;color:#3C3542;margin-top:16px;'>{esc(item['meaning_en'])}</div></div>"
+        "<div style='position:absolute;left:10%;top:21%;width:48%;'>"
+        f"<h2 class='kalam' style='font-size:88px;line-height:1.12;white-space:pre-line;'>{phrase}</h2>"
+        "<svg width='85%' height='16' viewBox='0 0 600 16' preserveAspectRatio='none' aria-hidden='true'><path d='M4 10 Q140 1 290 9 T590 6' fill='none' stroke='#AC557E' stroke-width='6' stroke-linecap='round'/></svg>"
+        f"<div style='font-size:42px;font-weight:700;color:#3C3542;margin-top:10px;line-height:1.2;'>{esc(item['meaning_en'])}</div></div>"
         f"<div class='caveat' style='position:absolute;right:9%;top:49%;width:23%;text-align:center;font-size:30px;transform:rotate(4.2deg);'>{esc(caption)}</div>"
         f"{_tpl02_variant_zones(item)}</div>"
     )
@@ -78,7 +83,7 @@ def render_tpl03(item: dict[str, Any], state: str, bg_uri: str, strip_uri: str, 
         return f"<div style='position:relative;width:100%;height:100%;'>{bg}{badge}</div>"
     inner = (
         f"<div class='kalam' style='font-size:40px;color:#29242D;'>{esc(item['phrase'])}</div>"
-        f"<div style='font-size:25px;color:#5C5462;margin-top:4px;'>{esc(item.get('visual_example', item['meaning_en']))}</div>"
+        f"<div style='font-size:25px;color:#5C5462;margin-top:4px;'>{esc(item.get('replay', {}).get('line_text', item['meaning_en']))}</div>"
     )
     bar = _torn_box_html(strip_uri, inner, "position:absolute;left:7%;right:7%;bottom:6%;padding:30px 46px;")
     return f"<div style='position:relative;width:100%;height:100%;'>{bg}{badge}{bar}</div>"
@@ -87,7 +92,7 @@ def render_tpl03(item: dict[str, Any], state: str, bg_uri: str, strip_uri: str, 
 def render_tpl04(item: dict[str, Any], state: str, bg_uri: str, strip_uri: str) -> str:
     """Render TPL-04 Comic Recall (``question`` -> ``hold`` -> ``answer_reveal``)."""
     bg = f"<img src='{bg_uri}' style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;'/>" if bg_uri else ""
-    prompt = item.get("recall_prompt") or f"How do you say: {item['meaning_en']}?"
+    prompt = item.get("recall", {}).get("prompt") or item.get("recall_prompt") or f"How do you say: {item['meaning_en']}?"
     body = esc(prompt) if state != "answer_reveal" else esc(item["phrase"])
     label = "Comic Recall" if state == "question" else ("Think & Say It Out Loud..." if state == "hold" else "Natural Phrase")
     inner = f"<div class='kalam' style='font-size:24px;color:#AC557E;'>{esc(label)}</div><div class='kalam' style='font-size:42px;margin-top:4px;'>{body}</div>"

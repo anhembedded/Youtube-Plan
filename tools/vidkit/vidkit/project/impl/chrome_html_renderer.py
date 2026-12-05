@@ -37,7 +37,7 @@ def _assemble_pdf(page_specs: list[tuple[int, int, float, float, bytes]]) -> byt
     objs: list[bytes] = [b"", b"<< /Type /Catalog /Pages 2 0 R >>", b""]
     kids: list[str] = []
     for w_px, h_px, w_pt, h_pt, zdata in page_specs:
-        img_id = len(objs) + 1
+        img_id = len(objs)
         cnt_id = img_id + 1
         pag_id = img_id + 2
         kids.append(f"{pag_id} 0 R")
@@ -82,6 +82,9 @@ class ChromeHtmlRenderer(HtmlRenderer):
                 "--headless=new",
                 "--disable-gpu",
                 "--hide-scrollbars",
+                "--force-device-scale-factor=1",
+                "--allow-file-access-from-files",
+                "--virtual-time-budget=1500",
                 f"--window-size={width},{height}",
                 f"--screenshot={out_png.resolve()}",
                 html_path.resolve().as_uri(),

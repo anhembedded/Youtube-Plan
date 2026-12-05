@@ -1,0 +1,74 @@
+[
+  {
+    "frame": "PL-01_01",
+    "source": "T02_cap_b02_raincheck.mp3",
+    "speaker": "cap",
+    "text": "Hey Gemma, I'm so sorry\u2014",
+    "source_start_sec": 0,
+    "source_end_sec": 2.38
+  },
+  {
+    "frame": "PL-01_02",
+    "source": "T02_cap_b02_raincheck.mp3",
+    "speaker": "cap",
+    "text": "something came up at work.",
+    "source_start_sec": 2.38,
+    "source_end_sec": 3.89
+  },
+  {
+    "frame": "PL-01_03",
+    "source": "T02_cap_b02_raincheck.mp3",
+    "speaker": "cap",
+    "text": "Can we take a rain check on tonight?",
+    "source_start_sec": 3.89,
+    "source_end_sec": 5.62
+  },
+  {
+    "frame": "PL-01_04",
+    "source": "T02_cap_b02_raincheck.mp3",
+    "speaker": "cap",
+    "text": "Tomorrow at ten?",
+    "source_start_sec": 5.62,
+    "source_end_sec": 6.776020833333333
+  },
+  {
+    "frame": "PL-01_05",
+    "source": "T03_gemma_b02_works.mp3",
+    "speaker": "gemma",
+    "text": "Oh... okay. Tomorrow at ten works.",
+    "source_start_sec": 0,
+    "source_end_sec": 3.603
+  },
+  {
+    "frame": "PL-01_06",
+    "source": "T02_cap_b02_raincheck.mp3",
+    "speaker": "cap",
+    "text": "something came up at work.",
+    "source_start_sec": 2.38,
+    "source_end_sec": 3.89
+  },
+  {
+    "frame": "PL-01_07",
+    "source": "T02_cap_b02_raincheck.mp3",
+    "speaker": "cap",
+    "text": "Can we take a rain check on tonight?",
+    "source_start_sec": 3.89,
+    "source_end_sec": 5.62
+  },
+  {
+    "frame": "PL-01_08",
+    "source": "T02_cap_b02_raincheck.mp3",
+    "speaker": "cap",
+    "text": "Tomorrow at ten?",
+    "source_start_sec": 5.62,
+    "source_end_sec": 6.776020833333333
+  },
+  {
+    "frame": "PL-01_09",
+    "source": "T03_gemma_b02_works.mp3",
+    "speaker": "gemma",
+    "text": "Oh... okay. Tomorrow at ten works.",
+    "source_start_sec": 0,
+    "source_end_sec": 3.603
+  }
+]

@@ -56,6 +56,11 @@ class TestTraceability(unittest.TestCase):
 
 # VK-48: the known defects of video 07 (code rules section 4). A defect maps to its regression test, or to the epic that will add it (None as test).
 KNOWN_DEFECTS = {
+    "PDF page tree references were one object too high and Poppler could not render the booklet (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_pdf_kids_resolve_to_pages_and_images", None),
+    "production art disappeared silently when a photo or sprite was missing (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_production_rejects_missing_photo_and_sprite", None),
+    "canonical media paths were rejected as public learning text (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_media_paths_are_not_public_learning_text", None),
+    "canonical prompt/reply objects were printed as dictionaries (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_canonical_dialogue_is_not_a_dictionary", None),
+    "canonical notebook objects lost captions and calendar text (EPIC-042E Owner Review, 2026-12-05)": ("test_regression_canonical_notebook_fields_render_as_text", None),
     "a timeline wrote `sound_levels` as `[offset]` and the scene reader failed with an index error (EPIC-041E build of Pilot 01, 2026-12-04)": ("test_regression_sound_level_list_of_one_value", None),
     "a failed voice mix left a `.hash` stamp beside a partial track, so a later build reused the corrupt track (independent review of EPIC-041 B..E, 2026-12-04)": ("test_regression_a_failed_voice_mix_leaves_no_stamp", None),
     "a timeline whose lines had no subtitle left the caption file of an earlier build beside the new video (independent review of EPIC-041 B..E, 2026-12-04)": ("test_regression_no_caption_removes_the_old_file", None),
