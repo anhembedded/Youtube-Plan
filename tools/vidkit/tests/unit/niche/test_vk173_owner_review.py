@@ -10,6 +10,19 @@ from vidkit.core import VidkitError
 
 
 class TestOwnerReview(unittest.TestCase):
+    def test_vk173_rejects_oversized_question_and_reply_label(self):
+        """VK-173 rejects unbounded content instead of clipping a paper card."""
+        episode = _episode_two_items()
+        with tempfile.TemporaryDirectory() as tmp:
+            builder = Amn15PresentationBuilder(Path(tmp))
+            episode['your_turn']['prompt'] = 'W' * 261
+            with self.assertRaisesRegex(VidkitError, 'TPL-05 question'):
+                builder.build_frames(episode, Path(tmp), 1920, 1080, False)
+            episode['your_turn']['prompt'] = 'Want to come?'
+            episode['your_turn']['one_natural_reply'] = {'label': 'W' * 49, 'text': 'Yes.'}
+            with self.assertRaisesRegex(VidkitError, 'TPL-05 one_natural_reply'):
+                builder.build_frames(episode, Path(tmp), 1920, 1080, False)
+
     def test_regression_reply_paper_sizes_to_content_with_safe_padding(self):
         """VK-173 Owner review 2026-12-05: reply text must stay inside torn paper."""
         episode = _episode_two_items()

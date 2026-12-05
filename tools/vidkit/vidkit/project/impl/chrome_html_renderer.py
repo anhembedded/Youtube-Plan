@@ -77,6 +77,17 @@ class ChromeHtmlRenderer(HtmlRenderer):
             tmp.write(html)
             html_path = Path(tmp.name)
         try:
+            if "class='tpl05-fit'" in html:
+                check = """<script>document.fonts.ready.then(() => {let p=document.querySelector('.tpl05-fit > div');let t=p.lastElementChild.lastElementChild;function bad(){let b=p.getBoundingClientRect();return b.top<20||b.left<0||b.right>document.body.clientWidth||b.bottom>document.body.clientHeight||p.scrollWidth>p.clientWidth||p.scrollHeight>p.clientHeight}while(bad()&&parseFloat(getComputedStyle(t).fontSize)>36){t.style.fontSize=(parseFloat(getComputedStyle(t).fontSize)-1)+'px'}document.body.dataset.paperOverflow=String(bad())});</script>"""
+                html_path.write_text(html.replace('</body>', check + '</body>'), encoding='utf-8')
+                check_cmd = [str(browser), '--headless=new', '--disable-gpu', '--allow-file-access-from-files', '--virtual-time-budget=1500', f'--window-size={width},{height}', '--dump-dom', html_path.resolve().as_uri()]
+                checked = subprocess.run(check_cmd, capture_output=True, text=True, check=False)
+                if checked.returncode:
+                    raise VidkitError(f"TPL-05 browser layout check failed for {out_png}: {checked.stderr.strip()}")
+                if 'data-paper-overflow="true"' in checked.stdout:
+                    raise VidkitError(f"TPL-05 text does not fit {width}x{height} with readable type. Fix: shorten or split the dialogue.")
+                if 'data-paper-overflow="false"' not in checked.stdout:
+                    raise VidkitError(f"TPL-05 layout check did not complete for {out_png}. Fix: inspect the browser and font loading.")
             cmd = [
                 str(browser),
                 "--headless=new",

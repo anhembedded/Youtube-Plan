@@ -45,10 +45,12 @@ def _render_tpl05(your_turn: dict[str, Any], state: str, pov_uri: str, strip_uri
         head, main = "One natural reply", your_turn.get("one_natural_reply", "")
     if isinstance(main, dict):
         head, main = main.get("label", head), main.get("text", "")
-    inner = (f"<div class='kalam' style='font-size:34px;color:#AC557E;margin-bottom:8px;'>{esc(head)}</div>"
+    if len(str(main)) > 260 or str(main).count("\n") > 5 or len(str(head)) > 48:
+        raise VidkitError(f"TPL-05 {state}: text exceeds the available paper. Fix: split or shorten the dialogue before rendering.")
+    inner = (f"<div class='kalam' style='font-size:34px;color:#AC557E;margin-bottom:8px;overflow-wrap:anywhere;'>{esc(head)}</div>"
              f"<div class='kalam' style='font-size:62px;line-height:1.15;color:#29242D;white-space:pre-line;overflow-wrap:anywhere;'>{esc(main)}</div>")
     body = _torn_box(strip_uri, inner, "position:absolute;left:5%;bottom:5%;width:max-content;max-width:78%;padding:70px 120px;")
-    return f"<div style='position:relative;width:100%;height:100%;'>{bg}{body}</div>"
+    return f"<div class='tpl05-fit' style='position:relative;width:100%;height:100%;'>{bg}{body}</div>"
 
 
 def _render_tpl06(episode: dict[str, Any], bg_uri: str, uris: dict[str, str]) -> str:
@@ -62,8 +64,8 @@ def _render_tpl06(episode: dict[str, Any], bg_uri: str, uris: dict[str, str]) ->
         rows.append(
             "<div style='display:flex;align-items:center;gap:14px;min-height:126px;padding:8px 12px;'>"
             f"<div class='kalam' style='width:44px;height:44px;border-radius:50%;background:#AC557E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;'>{idx:02d}</div>"
-            f"{ico_tag}<div><div class='kalam' style='font-size:52px;line-height:1.08;color:#29242D;'>{esc(it['phrase'])}</div>"
-            f"<div style='font-size:32px;line-height:1.18;font-weight:700;color:#5C5462;margin-top:3px;'>{esc(it['meaning_en'])}</div></div></div>"
+            f"{ico_tag}<div><div class='kalam' style='font-size:60px;line-height:1.08;color:#29242D;'>{esc(it['phrase'])}</div>"
+            f"<div style='font-size:36px;line-height:1.18;font-weight:700;color:#5C5462;margin-top:3px;'>{esc(it['meaning_en'])}</div></div></div>"
         )
     cta = closure.get("booklet_cta_text", "Get your free illustrated notebook! Link in pinned comment & description.")
     return (
@@ -88,7 +90,7 @@ def _render_tpl07_and_08(episode: dict[str, Any], bg_uri: str, strip_uri: str, m
     inner = (
         f"{mast}<div class='kalam' style='font-size:50px;color:#AC557E;'>See you next time!</div>"
         "<div class='kalam' style='font-size:40px;line-height:1.15;margin-top:16px;'>Your free<br>Corner Notebook</div>"
-        "<div style='font-size:30px;font-weight:700;margin-top:16px;'>Link in the pinned comment<br>&amp; description</div>"
+        "<div style='font-size:36px;font-weight:700;margin-top:16px;'>Link in the pinned comment<br>&amp; description</div>"
     )
     box = _torn_box(strip_uri, inner, "position:absolute;left:4.5%;top:12%;width:44.5%;padding:42px 38px;min-height:420px;")
     return f"<div style='position:relative;width:100%;height:100%;'>{bg}{box}</div>"
@@ -103,8 +105,8 @@ def _render_pl01(episode: dict[str, Any], line: dict[str, Any], idx: int, total:
     active = line.get("speaker", "")
     l_uri = require_asset_uri(assets_root, line.get("left_sprite") or left_sp.get("default_sprite", left_sp.get("sprite_image")), "left_sprite", False)
     r_uri = require_asset_uri(assets_root, line.get("right_sprite") or right_sp.get("default_sprite", right_sp.get("sprite_image")), "right_sprite", False)
-    l_flt = "brightness(1.0)" if active == left_sp.get("character_id", left_sp.get("character")) else "brightness(0.84) saturate(0.92)"
-    r_flt = "brightness(1.0)" if active == right_sp.get("character_id", right_sp.get("character")) else "brightness(0.84) saturate(0.92)"
+    l_flt = "brightness(1.0)" if active == left_sp.get("character_id", left_sp.get("character")) else "brightness(0.96) saturate(0.98)"
+    r_flt = "brightness(1.0)" if active == right_sp.get("character_id", right_sp.get("character")) else "brightness(0.96) saturate(0.98)"
     strip = uris.get("paper-cream-strip-wide", "")
     hud = _torn_box(uris.get("paper-cream-strip-wide", ""), "<span class='kalam' style='font-size:30px;'>Listen &amp; Enjoy</span>", "position:absolute;top:5%;left:5.5%;padding:14px 32px;")
     text = esc(line.get("line_text", line.get("text", "")))
