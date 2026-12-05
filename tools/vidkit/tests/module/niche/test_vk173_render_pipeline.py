@@ -28,9 +28,11 @@ class TestVk173RenderPipeline(unittest.TestCase):
                 fake_renderer,
                 PillowPdfBookletWriter(),
             )
-            res = cmd.run(ep_path, root, out_dir, (640, 360), (600, 850))
+            res = cmd.run(ep_path, root, out_dir, (640, 360), (600, 850), strict_production=False)
             self.assertEqual(len(res["booklet_pages"]), 6)
-            self.assertTrue(Path(res["booklet_pdf"]).exists())
+            pdf_bytes = Path(res["booklet_pdf"]).read_bytes()
+            self.assertIn(b"/FlateDecode", pdf_bytes)
+            self.assertNotIn(b"/DCTDecode", pdf_bytes)
             self.assertTrue(Path(res["booklet_index"]).exists())
             self.assertGreaterEqual(len(res["video_frames"]), 10)
             self.assertEqual(len(fake_renderer.calls), len(res["video_frames"]) + 6)

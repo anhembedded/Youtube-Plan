@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
+from vidkit.core import VidkitError
 from vidkit.niche import Amn15PresentationBuilder
 
 
@@ -66,7 +67,9 @@ class TestVk173PresentationTemplates(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             builder = Amn15PresentationBuilder(root)
-            frames = builder.build_frames(_episode_two_items(), root, 640, 360)
+            with self.assertRaises(VidkitError):
+                builder.build_frames(_episode_two_items(), root, 640, 360, strict_production=True)
+            frames = builder.build_frames(_episode_two_items(), root, 640, 360, strict_production=False)
             templates = {f["template"] for f in frames}
             for expected in ("TPL-01", "TPL-02", "TPL-03", "TPL-04", "TPL-05", "TPL-06", "TPL-07", "TPL-08", "PL-01"):
                 self.assertIn(expected, templates)

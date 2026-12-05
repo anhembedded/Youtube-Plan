@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
+from vidkit.core import VidkitError
 from vidkit.niche import Amn15BookletBuilder
 
 
@@ -28,7 +29,9 @@ class TestVk174BookletBuilder(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             builder = Amn15BookletBuilder(root)
-            pages = builder.build_pages(episode, root, 600, 850)
+            with self.assertRaises(VidkitError):
+                builder.build_pages(episode, root, 600, 850, strict_production=True)
+            pages = builder.build_pages(episode, root, 600, 850, strict_production=False)
             self.assertEqual([p["id"] for p in pages], ["BK-01", "BK-02", "BK-03", "BK-04", "BK-05", "BK-06"])
             idx_html = builder.build_index_html(episode, [p["filename"] for p in pages], "booklet.pdf")
             self.assertIn("booklet.pdf", idx_html)

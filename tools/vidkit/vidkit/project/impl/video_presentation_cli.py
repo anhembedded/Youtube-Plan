@@ -56,17 +56,18 @@ class StandardPresentationCommand(PresentationCommand):
         out_dir: Path,
         video_size: tuple[int, int],
         booklet_size: tuple[int, int],
+        strict_production: bool = True,
     ) -> dict[str, object]:
         """Render all video plates, booklet PNGs, merged PDF, and static ``index.html``."""
         episode = self._loader.load(episode_json)
         video_dir = out_dir / "video"
         booklet_dir = out_dir / "booklet"
         video_pngs: list[str] = []
-        for frame in self._pres_builder.build_frames(episode, assets_root, video_size[0], video_size[1]):
+        for frame in self._pres_builder.build_frames(episode, assets_root, video_size[0], video_size[1], strict_production=strict_production):
             png_path = self._renderer.render_png(frame["html"], video_dir / f"{frame['id']}.png", video_size[0], video_size[1])
             video_pngs.append(png_path.as_posix())
         page_pngs: list[Path] = []
-        for page in self._booklet_builder.build_pages(episode, assets_root, booklet_size[0], booklet_size[1]):
+        for page in self._booklet_builder.build_pages(episode, assets_root, booklet_size[0], booklet_size[1], strict_production=strict_production):
             page_pngs.append(self._renderer.render_png(page["html"], booklet_dir / page["filename"], booklet_size[0], booklet_size[1]))
         pdf_path = self._pdf_writer.write_pdf(page_pngs, booklet_dir / "booklet.pdf")
         index_path = booklet_dir / "index.html"
@@ -87,6 +88,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--booklet-size", default="1200x1700", help="Booklet page WIDTHxHEIGHT")
     parser.add_argument("--chrome-path", type=Path, default=None, help="Optional Chrome/Edge executable")
     parser.add_argument("--fonts-root", type=Path, default=None, help="Optional Resources/Fonts directory")
+    parser.add_argument("--debug-fallback", action="store_true", help="Allow debug fallback templates when production assets are missing")
     args = parser.parse_args(argv)
     fonts_root = args.fonts_root or (find_repo_root(args.assets_root.resolve()) / "Resources" / "Fonts")
     cmd = StandardPresentationCommand(
@@ -96,7 +98,14 @@ def main(argv: list[str] | None = None) -> int:
         ChromeHtmlRenderer(args.chrome_path),
         PillowPdfBookletWriter(),
     )
-    result = cmd.run(args.episode_json, args.assets_root, args.out_dir, _parse_size(args.video_size), _parse_size(args.booklet_size))
+    result = cmd.run(
+        args.episode_json,
+        args.assets_root,
+        args.out_dir,
+        _parse_size(args.video_size),
+        _parse_size(args.booklet_size),
+        strict_production=not args.debug_fallback,
+    )
     print(json.dumps(result, indent=2))
     return 0
 

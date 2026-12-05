@@ -1,10 +1,11 @@
-"""Chrome headless HTML-to-PNG and Pillow PNG-to-PDF adapters (VK-173, VK-174)."""
+"""Chrome headless HTML-to-PNG and lossless FlateDecode PNG-to-PDF adapters (VK-173, VK-174)."""
 from __future__ import annotations
 
 from pathlib import Path
 import shutil
 import subprocess
 import tempfile
+import zlib
 
 from PIL import Image
 
@@ -29,6 +30,33 @@ def _find_browser(explicit: Path | None) -> Path:
         if found:
             return Path(found)
     raise VidkitError("No headless Chrome/Edge binary found. Fix: pass --chrome-path <path>.")
+
+
+def _assemble_pdf(page_specs: list[tuple[int, int, float, float, bytes]]) -> bytes:
+    """Assemble a valid multi-page PDF with lossless FlateDecode RGB image streams."""
+    objs: list[bytes] = [b"", b"<< /Type /Catalog /Pages 2 0 R >>", b""]
+    kids: list[str] = []
+    for w_px, h_px, w_pt, h_pt, zdata in page_specs:
+        img_id = len(objs) + 1
+        cnt_id = img_id + 1
+        pag_id = img_id + 2
+        kids.append(f"{pag_id} 0 R")
+        objs.append(f"<< /Type /XObject /Subtype /Image /Width {w_px} /Height {h_px} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /FlateDecode /Length {len(zdata)} >>\nstream\n".encode("ascii") + zdata + b"\nendstream")
+        stream_cmd = f"q\n{w_pt:.2f} 0 0 {h_pt:.2f} 0 0 cm\n/Im0 Do\nQ\n".encode("ascii")
+        objs.append(f"<< /Length {len(stream_cmd)} >>\nstream\n".encode("ascii") + stream_cmd + b"endstream")
+        objs.append(f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {w_pt:.2f} {h_pt:.2f}] /Resources << /XObject << /Im0 {img_id} 0 R >> >> /Contents {cnt_id} 0 R >>".encode("ascii"))
+    objs[2] = f"<< /Type /Pages /Count {len(kids)} /Kids [{' '.join(kids)}] >>".encode("ascii")
+    out = bytearray(b"%PDF-1.4\n%\xe2\xe3\xcf\xd3\n")
+    offsets: list[int] = [0]
+    for idx in range(1, len(objs)):
+        offsets.append(len(out))
+        out.extend(f"{idx} 0 obj\n".encode("ascii") + objs[idx] + b"\nendobj\n")
+    xref_pos = len(out)
+    out.extend(f"xref\n0 {len(objs)}\n0000000000 65535 f \n".encode("ascii"))
+    for off in offsets[1:]:
+        out.extend(f"{off:010d} 00000 n \n".encode("ascii"))
+    out.extend(f"trailer\n<< /Size {len(objs)} /Root 1 0 R >>\nstartxref\n{xref_pos}\n%%EOF\n".encode("ascii"))
+    return bytes(out)
 
 
 class ChromeHtmlRenderer(HtmlRenderer):
@@ -67,23 +95,29 @@ class ChromeHtmlRenderer(HtmlRenderer):
 
 
 class PillowPdfBookletWriter(PdfBookletWriter):
-    """Merge rendered portrait PNG pages into one multi-page PDF booklet.
+    """Merge rendered portrait PNG pages into one lossless FlateDecode PDF booklet.
 
     >>> PillowPdfBookletWriter.__name__
     'PillowPdfBookletWriter'
     """
 
+    def __init__(self, dpi: float = 150.0) -> None:
+        self._dpi = dpi
+
     def write_pdf(self, png_paths: list[Path], out_pdf: Path) -> Path:
-        """Save ``png_paths`` into ``out_pdf`` preserving exact page dimensions."""
+        """Write ``png_paths`` into ``out_pdf`` with lossless FlateDecode streams."""
         if not png_paths:
             raise VidkitError("Cannot write empty PDF booklet: png_paths is empty.")
         out_pdf.parent.mkdir(parents=True, exist_ok=True)
-        pages = [Image.open(p).convert("RGB") for p in png_paths]
-        try:
-            pages[0].save(out_pdf, format="PDF", save_all=True, append_images=pages[1:])
-        finally:
-            for im in pages:
-                im.close()
+        specs: list[tuple[int, int, float, float, bytes]] = []
+        for p in png_paths:
+            with Image.open(p) as im:
+                rgb = im.convert("RGB")
+                w_px, h_px = rgb.size
+                w_pt = w_px * 72.0 / self._dpi
+                h_pt = h_px * 72.0 / self._dpi
+                specs.append((w_px, h_px, w_pt, h_pt, zlib.compress(rgb.tobytes(), level=6)))
+        out_pdf.write_bytes(_assemble_pdf(specs))
         return out_pdf
 
 

@@ -5,7 +5,7 @@ from pathlib import Path
 from typing import Any
 
 from ..contracts.presentation import BookletBuilder
-from .presentation_theme import base_page_css, esc, resolve_uri
+from .presentation_theme import base_page_css, esc, require_asset_uri
 
 _BOOKLET_SPECS = (
     ("BK-01", "bk-01_episode-cover.png", "Episode Cover"),
@@ -19,65 +19,30 @@ _BOOKLET_SPECS = (
 
 def _wrap_doc(width: int, height: int, fonts_root: Path, body: str) -> str:
     css = base_page_css(width, height, fonts_root)
-    return (
-        "<!doctype html><html lang='en'><head><meta charset='utf-8'>"
-        f"<style>{css}</style></head><body class='paper-bg'>{body}</body></html>"
+    return f"<!doctype html><html lang='en'><head><meta charset='utf-8'><style>{css}</style></head><body class='paper-bg'>{body}</body></html>"
+
+
+def _fallback_items_html(episode: dict[str, Any], page_id: str, title: str) -> str:
+    pub, items = episode["publication"], episode["learning_items"]
+    rows = "".join(
+        f"<div style='margin-bottom:14px;padding:12px 16px;border-bottom:2px dashed #C7A057;'>"
+        f"<div class='kalam' style='font-size:30px;'>{esc(it['phrase'])}</div>"
+        f"<div style='font-size:21px;color:#5C5462;'>{esc(it['meaning_en'])}</div></div>"
+        for it in items
     )
-
-
-def _artwork_page(bg_uri: str, header_badge: str, footer_note: str, overlay_html: str) -> str:
-    bg_tag = f"<img src='{bg_uri}' style='width:100%;height:100%;object-fit:cover;display:block;'/>" if bg_uri else ""
     return (
-        f"<div style='position:relative;width:100%;height:100%;'>"
-        f"{bg_tag}"
-        f"{overlay_html}"
-        f"<div style='position:absolute;top:18px;left:24px;padding:6px 14px;background:rgba(243,233,217,.92);"
-        f"border-radius:10px;font-size:18px;color:#29242D;' class='kalam'>{esc(header_badge)}</div>"
-        f"<div style='position:absolute;bottom:14px;right:24px;padding:4px 12px;background:rgba(243,233,217,.88);"
-        f"border-radius:8px;font-size:15px;color:#5C5462;'>{esc(footer_note)}</div></div>"
+        "<div style='padding:48px 42px;'>"
+        f"<div class='kalam' style='font-size:24px;color:#AC557E;'>{esc(pub['series_title'])} · {esc(title)}</div>"
+        f"<h1 class='fraunces' style='font-size:44px;margin:8px 0 22px;'>{esc(pub['episode_title'])}</h1>"
+        f"{rows if page_id in ('BK-03', 'BK-04') else ''}</div>"
     )
-
-
-def _fallback_items_html(episode: dict[str, Any], page_id: str) -> str:
-    pub = episode["publication"]
-    items = episode["learning_items"]
-    if page_id == "BK-01":
-        return (
-            "<div style='position:absolute;inset:8% 7%;display:flex;flex-direction:column;justify-content:space-between;'>"
-            f"<div class='torn-card' style='padding:24px 28px;'><div style='color:#AC557E;font-size:24px;' class='kalam'>"
-            f"{esc(pub['series_title'])} · Ep. {int(pub['episode_number']):02d}</div>"
-            f"<h1 class='fraunces' style='font-size:56px;margin-top:8px;'>{esc(pub['episode_title'])}</h1></div></div>"
-        )
-    if page_id in ("BK-03", "BK-04"):
-        rows = "".join(
-            f"<div class='torn-card' style='padding:16px 20px;margin-bottom:14px;'>"
-            f"<div class='kalam' style='font-size:30px;color:#29242D;'>{esc(it['phrase'])}</div>"
-            f"<div style='font-size:21px;color:#5C5462;margin-top:4px;'>{esc(it['meaning_en'])}</div></div>"
-            for it in items
-        )
-        return f"<div style='position:absolute;inset:9% 7%;'>{rows}</div>"
-    if page_id == "BK-05":
-        prompt = episode["your_turn"].get("prompt_en", "")
-        return (
-            "<div style='position:absolute;inset:12% 7%;'><div class='torn-card' style='padding:28px;'>"
-            "<div class='kalam' style='font-size:38px;color:#AC557E;'>Your Turn</div>"
-            f"<div style='font-size:26px;margin-top:14px;'>{esc(prompt)}</div></div></div>"
-        )
-    if page_id == "BK-06":
-        reply = episode["your_turn"].get("one_natural_reply", "")
-        return (
-            "<div style='position:absolute;inset:12% 7%;'><div class='torn-card' style='padding:28px;'>"
-            "<div class='kalam' style='font-size:36px;color:#AC557E;'>Answer Key · One Natural Reply</div>"
-            f"<div style='font-size:26px;margin-top:14px;'>{esc(reply)}</div></div></div>"
-        )
-    return ""
 
 
 class Amn15BookletBuilder(BookletBuilder):
     """Build ``BK-01..06`` HTML pages and responsive ``index.html`` from ``episode-learning.json``.
 
     >>> b = Amn15BookletBuilder(Path('.'))
-    >>> 'index.html' != ''
+    >>> isinstance(b, BookletBuilder)
     True
     """
 
@@ -90,20 +55,19 @@ class Amn15BookletBuilder(BookletBuilder):
         assets_root: Path,
         width: int,
         height: int,
+        strict_production: bool = True,
     ) -> list[dict[str, Any]]:
-        """Build ordered HTML documents for ``BK-01..06``."""
-        pub = episode["publication"]
-        badge = f"{pub['series_title']} · Ep. {int(pub['episode_number']):02d}"
-        footer = f"{pub['channel_name']} · {pub['level_range']}"
+        """Build ordered HTML documents for ``BK-01..06`` using Complete Artwork First."""
         pages_map = episode.get("booklet_pages", {})
+        if not isinstance(pages_map, dict):
+            pages_map = {}
         out: list[dict[str, Any]] = []
-        for idx, (page_id, fname, title) in enumerate(_BOOKLET_SPECS, start=1):
-            art = pages_map.get(page_id) if isinstance(pages_map, dict) else None
-            if art:
-                bg_uri = resolve_uri(assets_root, str(art))
-                body = _artwork_page(bg_uri, f"{badge} · {title}", f"{footer} · Page {idx}/6", "")
+        for page_id, fname, title in _BOOKLET_SPECS:
+            art_uri = require_asset_uri(assets_root, pages_map.get(page_id), f"booklet_pages.{page_id}", strict_production)
+            if art_uri:
+                body = f"<img src='{art_uri}' style='width:100%;height:100%;object-fit:cover;display:block;'/>"
             else:
-                body = _artwork_page("", f"{badge} · {title}", f"{footer} · Page {idx}/6", _fallback_items_html(episode, page_id))
+                body = _fallback_items_html(episode, page_id, title)
             out.append({"id": page_id, "filename": fname, "title": title, "html": _wrap_doc(width, height, self._fonts_root, body)})
         return out
 

@@ -20,6 +20,7 @@ class PresentationCommand(ABC):
         out_dir: Path,
         video_size: tuple[int, int],
         booklet_size: tuple[int, int],
+        strict_production: bool = True,
     ) -> dict[str, object]:
         """Execute rendering and return output summary paths."""
 

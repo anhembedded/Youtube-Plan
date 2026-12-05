@@ -6,7 +6,7 @@ from typing import Any
 
 from ..contracts.presentation import PresentationBuilder
 from .presentation_templates import render_tpl01, render_tpl02, render_tpl03, render_tpl04
-from .presentation_theme import base_page_css, esc, load_manifest_uris, resolve_uri
+from .presentation_theme import base_page_css, esc, load_manifest_uris, require_asset_uri
 
 
 def _wrap_html(width: int, height: int, fonts_root: Path, body: str) -> str:
@@ -14,79 +14,87 @@ def _wrap_html(width: int, height: int, fonts_root: Path, body: str) -> str:
     return f"<!doctype html><html lang='en'><head><meta charset='utf-8'><style>{css}</style></head><body class='paper-bg'>{body}</body></html>"
 
 
-def _render_tpl05(your_turn: dict[str, Any], state: str, bg_uri: str) -> str:
-    bg = f"<img src='{bg_uri}' style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;'/>" if bg_uri else ""
+def _torn_box(strip_uri: str, inner_html: str, style: str) -> str:
+    bg_img = f"<img src='{strip_uri}' style='position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:0;'/>" if strip_uri else ""
+    fb = "" if strip_uri else "background:rgba(243,233,217,.94);border:2px solid #C7A057;"
+    return f"<div style='{style}{fb}'>{bg_img}<div style='position:relative;z-index:1;'>{inner_html}</div></div>"
+
+
+def _render_tpl05(your_turn: dict[str, Any], state: str, pov_uri: str, strip_uri: str, med_uri: str) -> str:
+    bg = f"<img src='{pov_uri}' style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;'/>" if pov_uri else ""
     if state == "question":
         head, main = "Your Turn", your_turn.get("prompt_en", "")
     elif state == "hold":
-        head, main = "Think & Speak", your_turn.get("prompt_en", "")
+        head, main = "Think & Speak...", your_turn.get("prompt_en", "")
     else:
         head, main = "One natural reply", your_turn.get("one_natural_reply", "")
-    return (
-        f"<div style='position:relative;width:100%;height:100%;'>{bg}"
-        "<div class='torn-card' style='position:absolute;left:7%;bottom:9%;max-width:58%;padding:26px 34px;'>"
-        f"<div class='kalam' style='font-size:26px;color:#AC557E;'>{esc(head)}</div>"
-        f"<div class='kalam' style='font-size:38px;margin-top:8px;line-height:1.22;'>{esc(main)}</div></div></div>"
-    )
+    badge = _torn_box(med_uri, f"<span class='kalam' style='font-size:28px;color:#AC557E;'>{esc(head)}</span>", "position:absolute;left:6%;bottom:24.5%;padding:16px 36px;")
+    body = _torn_box(strip_uri, f"<div class='kalam' style='font-size:38px;line-height:1.2;color:#29242D;'>{esc(main)}</div>", "position:absolute;left:6%;bottom:6%;width:62%;padding:34px 52px;")
+    return f"<div style='position:relative;width:100%;height:100%;'>{bg}{badge}{body}</div>"
 
 
-def _render_tpl06(episode: dict[str, Any], masthead_uri: str) -> str:
-    items = episode["learning_items"]
-    closure = episode["closure"]
-    rows = "".join(
-        f"<div class='torn-card' style='padding:12px 20px;margin-bottom:10px;'>"
-        f"<div class='kalam' style='font-size:30px;color:#29242D;'>{idx}. {esc(it['phrase'])}</div>"
-        f"<div style='font-size:21px;color:#5C5462;'>{esc(it['meaning_en'])}</div></div>"
-        for idx, it in enumerate(items, start=1)
-    )
-    mast = f"<img src='{masthead_uri}' style='height:64px;object-fit:contain;margin-bottom:10px;'/>" if masthead_uri else ""
+def _render_tpl06(episode: dict[str, Any], bg_uri: str, uris: dict[str, str]) -> str:
+    pub, items, closure = episode["publication"], episode["learning_items"], episode["closure"]
+    bg = f"<img src='{bg_uri}' style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;'/>" if bg_uri else ""
+    icon_keys = ("icon-laptop", "icon-calendar", "icon-popcorn", "icon-coffee", "icon-signpost")
+    rows = []
+    for idx, it in enumerate(items, start=1):
+        ico = uris.get(it.get("icon_id") or icon_keys[(idx - 1) % len(icon_keys)], "")
+        ico_tag = f"<img src='{ico}' style='width:54px;height:54px;object-fit:contain;flex-shrink:0;'/>" if ico else ""
+        rows.append(
+            "<div style='display:flex;align-items:center;gap:14px;height:142px;padding:8px 18px;'>"
+            f"<div class='kalam' style='width:44px;height:44px;border-radius:50%;background:#AC557E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;'>{idx:02d}</div>"
+            f"{ico_tag}<div><div class='kalam' style='font-size:40px;line-height:1.08;color:#29242D;'>{esc(it['phrase'])}</div>"
+            f"<div style='font-size:22px;font-weight:600;color:#5C5462;margin-top:2px;'>{esc(it['meaning_en'])}</div></div></div>"
+        )
     cta = closure.get("booklet_cta_text", "Get your free illustrated notebook! Link in pinned comment & description.")
     return (
-        "<div style='position:relative;width:100%;height:100%;padding:5% 6%;display:flex;gap:34px;'>"
-        "<div style='flex:0 0 34%;display:flex;flex-direction:column;justify-content:space-between;'>"
-        f"<div class='torn-card' style='padding:22px;'>{mast}"
-        f"<div class='kalam' style='font-size:34px;color:#AC557E;'>{esc(closure.get('summary_title','Things to Remember'))}</div>"
-        f"<div style='font-size:22px;margin-top:10px;color:#29242D;'>{esc(cta)}</div></div></div>"
-        f"<div style='flex:1;'>{rows}</div></div>"
+        f"<div style='position:relative;width:100%;height:100%;'>{bg}"
+        f"<div class='kalam' style='position:absolute;left:13%;top:7.2%;font-size:25px;transform:rotate(-6.5deg);'>{esc(pub['series_title'])} · EP. {int(pub['episode_number']):02d}</div>"
+        f"<div style='position:absolute;left:15.2%;bottom:5.2%;width:27.5%;text-align:center;'>"
+        f"<div class='kalam' style='font-size:25px;line-height:1.15;'>{esc(cta)}</div></div>"
+        "<div style='position:absolute;left:45%;top:3%;'>"
+        f"<div class='kalam' style='font-size:58px;line-height:1.05;'>{esc(closure.get('summary_title','Things to Remember'))}</div>"
+        f"<div style='font-size:24px;font-weight:700;color:#AC557E;'>Episode {int(pub['episode_number']):02d} · {esc(pub['episode_title'])}</div></div>"
+        f"<div style='position:absolute;left:44.5%;top:15.8%;right:6%;bottom:4%;display:flex;flex-direction:column;justify-content:space-between;'>{''.join(rows)}</div></div>"
     )
 
 
-def _render_tpl07_and_08(episode: dict[str, Any], bg_uri: str, tpl_id: str) -> str:
+def _render_tpl07_and_08(episode: dict[str, Any], bg_uri: str, strip_uri: str, mast_uri: str, tpl_id: str) -> str:
     pub, closure = episode["publication"], episode["closure"]
     bg = f"<img src='{bg_uri}' style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;'/>" if bg_uri else ""
     if tpl_id == "TPL-07":
-        return (
-            f"<div style='position:relative;width:100%;height:100%;'>{bg}"
-            "<div class='torn-card' style='position:absolute;left:7%;bottom:10%;max-width:60%;padding:24px 32px;'>"
-            f"<div class='kalam' style='font-size:36px;color:#AC557E;'>{esc(closure.get('callback_line','See you at the corner table!'))}</div></div></div>"
-        )
-    return (
-        f"<div style='position:relative;width:100%;height:100%;'>{bg}"
-        "<div class='torn-card' style='position:absolute;left:6%;top:16%;width:38%;padding:28px 30px;'>"
-        f"<div class='kalam' style='font-size:34px;color:#AC557E;'>{esc(pub['series_title'])}</div>"
-        f"<div style='font-size:23px;margin-top:12px;'>Free Illustrated Corner Notebook in the pinned comment & description.</div></div></div>"
+        box = _torn_box(strip_uri, f"<div class='kalam' style='font-size:36px;color:#AC557E;'>{esc(closure.get('callback_line','See you at the corner table!'))}</div>", "position:absolute;left:6%;bottom:7%;width:58%;padding:34px 52px;")
+        return f"<div style='position:relative;width:100%;height:100%;'>{bg}{box}</div>"
+    mast = f"<img src='{mast_uri}' style='height:76px;object-fit:contain;margin-bottom:8px;'/>" if mast_uri else ""
+    inner = (
+        f"{mast}<div class='kalam' style='font-size:34px;color:#AC557E;'>{esc(pub['channel_name'])}</div>"
+        "<div style='font-size:23px;font-weight:600;margin-top:6px;'>Free Illustrated Corner Notebook in the pinned comment &amp; description.</div>"
     )
+    box = _torn_box(strip_uri, inner, "position:absolute;left:4.5%;top:14%;width:44%;padding:40px 56px 58px;")
+    return f"<div style='position:relative;width:100%;height:100%;'>{bg}{box}</div>"
 
 
-def _render_pl01(episode: dict[str, Any], line: dict[str, Any], assets_root: Path, uris: dict[str, str]) -> str:
+def _render_pl01(episode: dict[str, Any], line: dict[str, Any], idx: int, total: int, assets_root: Path, uris: dict[str, str]) -> str:
     cfg = episode["passive_listening"]
-    env_uri = resolve_uri(assets_root, str(cfg.get("environment_image", ""))) if cfg.get("environment_image") else ""
+    env_uri = require_asset_uri(assets_root, cfg.get("environment_image"), "passive_listening.environment_image", False)
     left_sp, right_sp = (cfg.get("speakers") or [{}, {}])[:2]
     active = line.get("speaker", "")
-    left_uri = resolve_uri(assets_root, str(left_sp.get("sprite_image", ""))) if left_sp.get("sprite_image") else ""
-    right_uri = resolve_uri(assets_root, str(right_sp.get("sprite_image", ""))) if right_sp.get("sprite_image") else ""
-    l_flt = "brightness(1)" if active == left_sp.get("character") else "brightness(.78)"
-    r_flt = "brightness(1)" if active == right_sp.get("character") else "brightness(.78)"
-    fg_uri = uris.get("fg-cafe-table-occlusion", "")
-    fg_tag = f"<img src='{fg_uri}' style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;'/>" if fg_uri else ""
+    l_uri = require_asset_uri(assets_root, line.get("left_sprite") or left_sp.get("sprite_image"), "left_sprite", False)
+    r_uri = require_asset_uri(assets_root, line.get("right_sprite") or right_sp.get("sprite_image"), "right_sprite", False)
+    l_flt = "brightness(1.0)" if active == left_sp.get("character") else "brightness(0.84) saturate(0.92)"
+    r_flt = "brightness(1.0)" if active == right_sp.get("character") else "brightness(0.84) saturate(0.92)"
+    strip = uris.get("dialogue-pl01-torn-strip") or uris.get("paper-cream-strip-wide", "")
+    hud = _torn_box(uris.get("paper-cream-strip-wide", ""), "<span class='kalam' style='font-size:24px;'>Passive Listening · Dialogue Repeat</span>", "position:absolute;top:5%;left:5.5%;padding:14px 32px;")
+    dlg_inner = f"<div class='kalam' style='font-size:26px;color:#AC557E;'>{esc(active.title())}</div><div class='kalam' style='font-size:44px;line-height:1.18;color:#29242D;'>{esc(line.get('text',''))}</div>"
+    dlg = _torn_box(strip, dlg_inner, "position:absolute;left:6%;right:6%;bottom:4.5%;padding:34px 58px;text-align:center;")
     return (
         f"<div style='position:relative;width:100%;height:100%;'>"
         f"<img src='{env_uri}' style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;'/>"
-        f"<img src='{left_uri}' style='position:absolute;left:6%;bottom:10%;height:74%;filter:{l_flt};'/>"
-        f"<img src='{right_uri}' style='position:absolute;right:6%;bottom:10%;height:74%;filter:{r_flt};'/>"
-        f"{fg_tag}<div class='torn-card' style='position:absolute;left:8%;right:8%;bottom:6%;padding:20px 30px;'>"
-        f"<div class='kalam' style='font-size:24px;color:#AC557E;'>{esc(active.title())}</div>"
-        f"<div style='font-size:32px;font-weight:700;'>{esc(line.get('text',''))}</div></div></div>"
+        f"<img src='{l_uri}' style='position:absolute;left:5%;bottom:11%;height:77%;width:auto;filter:{l_flt};'/>"
+        f"<img src='{r_uri}' style='position:absolute;right:5%;bottom:11%;height:82%;width:auto;filter:{r_flt};'/>"
+        f"{hud}<div class='kalam' style='position:absolute;top:5%;right:5.5%;padding:10px 22px;background:#AC557E;color:#fff;border-radius:10px;font-size:24px;'>{idx:02d} / {total:02d}</div>"
+        f"{dlg}</div>"
     )
 
 
@@ -101,32 +109,37 @@ class Amn15PresentationBuilder(PresentationBuilder):
     def __init__(self, fonts_root: Path) -> None:
         self._fonts_root = fonts_root
 
-    def build_frames(self, episode: dict[str, Any], assets_root: Path, width: int, height: int) -> list[dict[str, Any]]:
+    def build_frames(self, episode: dict[str, Any], assets_root: Path, width: int, height: int, strict_production: bool = True) -> list[dict[str, Any]]:
         """Return ordered frame specs for ``TPL-01..08`` and ``PL-01``."""
-        pub = episode["publication"]
-        items = episode["learning_items"]
+        pub, items, closure = episode["publication"], episode["learning_items"], episode["closure"]
         uris = load_manifest_uris(assets_root / "presentation-assets")
-        bg_uri = resolve_uri(assets_root, str(episode["passive_listening"].get("environment_image", ""))) if episode["passive_listening"].get("environment_image") else ""
-        mast_stories = uris.get("brand-the-corner-stories", "")
-        mast_book = uris.get("brand-the-corner-notebook", "")
+        strip = uris.get("paper-cream-strip-wide", "")
+        ribbon = uris.get("paper-cream-strip-medium") or uris.get("dialogue-pl01-torn-strip") or strip
+        tpl01_bg = require_asset_uri(assets_root, pub.get("opening_bg_image") or episode["passive_listening"].get("environment_image"), "publication.opening_bg_image", strict_production)
+        tpl02_bg = require_asset_uri(assets_root, closure.get("notebook_bg_image") or pub.get("notebook_bg_image"), "closure.notebook_bg_image", strict_production)
+        pov_uri = require_asset_uri(assets_root, episode["your_turn"].get("pov_image"), "your_turn.pov_image", strict_production)
+        sum_uri = require_asset_uri(assets_root, closure.get("summary_bg_image"), "closure.summary_bg_image", strict_production)
+        end_uri = require_asset_uri(assets_root, closure.get("end_screen_bg_image") or episode["passive_listening"].get("environment_image"), "closure.end_screen_bg_image", strict_production)
         frames: list[dict[str, Any]] = [
-            {"id": "TPL-01", "template": "TPL-01", "state": "open", "duration_sec": 4.0, "html": _wrap_html(width, height, self._fonts_root, render_tpl01(pub, bg_uri, mast_stories))},
+            {"id": "TPL-01", "template": "TPL-01", "state": "open", "duration_sec": 4.0, "html": _wrap_html(width, height, self._fonts_root, render_tpl01(pub, tpl01_bg, strip, uris.get("brand-the-corner-stories", "")))},
         ]
         for idx, item in enumerate(items, start=1):
-            frames.append({"id": f"TPL-02_{idx:02d}", "template": "TPL-02", "state": item.get("note_variant", "visual_meaning"), "duration_sec": 6.0, "html": _wrap_html(width, height, self._fonts_root, render_tpl02(item, idx, bg_uri))})
+            pol_uri = require_asset_uri(assets_root, item.get("polaroid_image"), f"learning_items[{idx-1}].polaroid_image", False)
+            frames.append({"id": f"TPL-02_{idx:02d}", "template": "TPL-02", "state": item.get("note_variant", "visual_meaning"), "duration_sec": 6.0, "html": _wrap_html(width, height, self._fonts_root, render_tpl02(pub, item, idx, tpl02_bg, pol_uri))})
             for pass_state in ("pass_1_clean", "pass_2_transcript"):
-                frames.append({"id": f"TPL-03_{idx:02d}_{pass_state}", "template": "TPL-03", "state": pass_state, "duration_sec": 3.5, "html": _wrap_html(width, height, self._fonts_root, render_tpl03(item, pass_state, bg_uri))})
+                frames.append({"id": f"TPL-03_{idx:02d}_{pass_state}", "template": "TPL-03", "state": pass_state, "duration_sec": 3.5, "html": _wrap_html(width, height, self._fonts_root, render_tpl03(item, pass_state, pol_uri or tpl01_bg, strip, ribbon))})
             wait_sec = float(item.get("wait_sec", 4.0))
             for st, dur in (("question", 2.0), ("hold", wait_sec), ("answer_reveal", 2.5)):
-                frames.append({"id": f"TPL-04_{idx:02d}_{st}", "template": "TPL-04", "state": st, "duration_sec": dur, "html": _wrap_html(width, height, self._fonts_root, render_tpl04(item, st, bg_uri))})
+                frames.append({"id": f"TPL-04_{idx:02d}_{st}", "template": "TPL-04", "state": st, "duration_sec": dur, "html": _wrap_html(width, height, self._fonts_root, render_tpl04(item, st, pol_uri or tpl01_bg, strip))})
         yt_wait = float(episode["your_turn"].get("wait_sec", 5.0))
         for st, dur in (("question", 2.5), ("hold", yt_wait), ("one_natural_reply", 3.5)):
-            frames.append({"id": f"TPL-05_{st}", "template": "TPL-05", "state": st, "duration_sec": dur, "html": _wrap_html(width, height, self._fonts_root, _render_tpl05(episode["your_turn"], st, bg_uri))})
-        frames.append({"id": "TPL-06", "template": "TPL-06", "state": "summary", "duration_sec": 6.0, "html": _wrap_html(width, height, self._fonts_root, _render_tpl06(episode, mast_book))})
-        frames.append({"id": "TPL-07", "template": "TPL-07", "state": "closure", "duration_sec": 4.0, "html": _wrap_html(width, height, self._fonts_root, _render_tpl07_and_08(episode, bg_uri, "TPL-07"))})
-        frames.append({"id": "TPL-08", "template": "TPL-08", "state": "end_screen", "duration_sec": 10.0, "html": _wrap_html(width, height, self._fonts_root, _render_tpl07_and_08(episode, bg_uri, "TPL-08"))})
-        for idx, line in enumerate(episode["passive_listening"].get("lines", [{"speaker": "gemma", "text": items[0]["phrase"]}]), start=1):
-            frames.append({"id": f"PL-01_{idx:02d}", "template": "PL-01", "state": line.get("speaker", "gemma"), "duration_sec": 3.0, "html": _wrap_html(width, height, self._fonts_root, _render_pl01(episode, line, assets_root, uris))})
+            frames.append({"id": f"TPL-05_{st}", "template": "TPL-05", "state": st, "duration_sec": dur, "html": _wrap_html(width, height, self._fonts_root, _render_tpl05(episode["your_turn"], st, pov_uri, strip, ribbon))})
+        frames.append({"id": "TPL-06", "template": "TPL-06", "state": "summary", "duration_sec": 6.0, "html": _wrap_html(width, height, self._fonts_root, _render_tpl06(episode, sum_uri, uris))})
+        frames.append({"id": "TPL-07", "template": "TPL-07", "state": "closure", "duration_sec": 4.0, "html": _wrap_html(width, height, self._fonts_root, _render_tpl07_and_08(episode, end_uri, strip, uris.get("brand-the-corner-notebook", ""), "TPL-07"))})
+        frames.append({"id": "TPL-08", "template": "TPL-08", "state": "end_screen", "duration_sec": 10.0, "html": _wrap_html(width, height, self._fonts_root, _render_tpl07_and_08(episode, end_uri, strip, uris.get("brand-the-corner-notebook", ""), "TPL-08"))})
+        pl_lines = episode["passive_listening"].get("lines", [{"speaker": "gemma", "text": items[0]["phrase"]}])
+        for idx, line in enumerate(pl_lines, start=1):
+            frames.append({"id": f"PL-01_{idx:02d}", "template": "PL-01", "state": line.get("speaker", "gemma"), "duration_sec": float(line.get("duration_sec", 3.0)), "html": _wrap_html(width, height, self._fonts_root, _render_pl01(episode, line, idx, len(pl_lines), assets_root, uris))})
         return frames
 
 

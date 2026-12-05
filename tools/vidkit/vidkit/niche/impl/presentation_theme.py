@@ -1,10 +1,12 @@
-"""Shared ZUP-01 CSS tokens, fonts, and asset URI helpers for AMN-15 templates."""
+"""Shared ZUP-01 CSS tokens, fonts, and strict asset URI helpers for AMN-15 templates."""
 from __future__ import annotations
 
 import html
 import json
 from pathlib import Path
 from typing import Any
+
+from vidkit.core import VidkitError
 
 
 def esc(text: Any) -> str:
@@ -38,8 +40,6 @@ def base_page_css(width: int, height: int, fonts_root: Path) -> str:
         "background:var(--paper);color:var(--ink);font-family:'Nunito Sans',sans-serif;}}\n"
         ".paper-bg{background-color:var(--paper);"
         "background-image:radial-gradient(rgba(41,36,45,.045) 1px,transparent 1px);background-size:18px 18px;}\n"
-        ".torn-card{background:var(--paper);border:2.5px solid rgba(41,36,45,.16);"
-        "border-radius:14px 20px 16px 18px;box-shadow:0 10px 26px rgba(41,36,45,.16);}\n"
         ".kalam{font-family:'Kalam',cursive;font-weight:700;}\n"
         ".caveat{font-family:'Caveat',cursive;font-weight:700;}\n"
         ".fraunces{font-family:'Fraunces',serif;font-weight:700;}"
@@ -49,9 +49,21 @@ def base_page_css(width: int, height: int, fonts_root: Path) -> str:
 def resolve_uri(assets_root: Path, rel_or_abs: str) -> str:
     """Resolve an asset path relative to ``assets_root`` into a ``file://`` URI."""
     candidate = Path(rel_or_abs)
-    if candidate.is_absolute():
-        return candidate.resolve().as_uri()
-    return (assets_root / rel_or_abs).resolve().as_uri()
+    target = candidate if candidate.is_absolute() else (assets_root / rel_or_abs)
+    return target.resolve().as_uri()
+
+
+def require_asset_uri(assets_root: Path, rel_or_abs: str | None, label: str, strict: bool) -> str:
+    """Resolve ``rel_or_abs`` and fail with ``VidkitError`` in strict mode if missing."""
+    if not rel_or_abs:
+        if strict:
+            raise VidkitError(f"Missing required production asset '{label}'. Fix: provide '{label}' or pass --debug-fallback.")
+        return ""
+    candidate = Path(rel_or_abs)
+    target = candidate if candidate.is_absolute() else (assets_root / rel_or_abs)
+    if strict and not target.exists():
+        raise VidkitError(f"Required asset '{label}' not found at {target}. Fix: check path in episode-learning.json.")
+    return target.resolve().as_uri() if target.exists() else ""
 
 
 def load_manifest_uris(presentation_assets_dir: Path) -> dict[str, str]:
@@ -65,8 +77,10 @@ def load_manifest_uris(presentation_assets_dir: Path) -> dict[str, str]:
         asset_id = entry.get("id")
         rel_path = entry.get("file") or entry.get("path")
         if asset_id and rel_path:
-            uris[str(asset_id)] = (presentation_assets_dir / str(rel_path)).resolve().as_uri()
+            asset_file = presentation_assets_dir / str(rel_path)
+            if asset_file.exists():
+                uris[str(asset_id)] = asset_file.resolve().as_uri()
     return uris
 
 
-__all__ = ["base_page_css", "esc", "font_face_css", "load_manifest_uris", "resolve_uri"]
+__all__ = ["base_page_css", "esc", "font_face_css", "load_manifest_uris", "require_asset_uri", "resolve_uri"]

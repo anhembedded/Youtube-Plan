@@ -37,6 +37,7 @@ class PresentationBuilder(ABC):
         assets_root: Path,
         width: int,
         height: int,
+        strict_production: bool = True,
     ) -> list[dict[str, Any]]:
         """Return ordered frame specs ``{id, template, state, duration_sec, html}``."""
 
@@ -55,6 +56,7 @@ class BookletBuilder(ABC):
         assets_root: Path,
         width: int,
         height: int,
+        strict_production: bool = True,
     ) -> list[dict[str, Any]]:
         """Return ordered page specs ``{id, filename, html}`` for ``BK-01..06``."""
 
