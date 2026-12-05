@@ -73,13 +73,18 @@ def _draw_radial_rays(
     d = ImageDraw.Draw(overlay)
     fill = (*colour, alpha)
     for i in range(max(1, count)):
-        ang = 2.0 * math.pi * i / max(1, count)
-        p0 = (cx + r_in * math.cos(ang), cy + r_in * math.sin(ang))
+        base_ang = 2.0 * math.pi * i / max(1, count)
+        # Deterministic organic jitter: avoid sterile 0/90/180/270 CAD-grid alignment
+        jitter = (((i * 37) % 11) - 5) * 0.012
+        ang = base_ang + jitter
+        r_var = r_in * (0.86 + 0.42 * ((i * 17) % 7) / 6.0)
+        w_var = w_outer * (0.65 + 0.70 * ((i * 23) % 5) / 4.0)
+        p0 = (cx + r_var * math.cos(ang), cy + r_var * math.sin(ang))
         p1 = (cx + r_out * math.cos(ang), cy + r_out * math.sin(ang))
         if taper:
-            _draw_tapered_stroke(d, p0, p1, max(0.8, w_outer * 0.18), w_outer, fill)
+            _draw_tapered_stroke(d, p0, p1, max(0.4, w_var * 0.12), w_var, fill)
         else:
-            d.line([p0, p1], fill=fill, width=max(1, round(w_outer)))
+            d.line([p0, p1], fill=fill, width=max(1, round(w_var)))
     canvas.composite(overlay)
 
 
