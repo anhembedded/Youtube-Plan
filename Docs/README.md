@@ -144,6 +144,7 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 | [Creative Vision & Animation Direction AMN-15](Niches/AMN-15_English-Learning-System/Research/Creative-Vision-and-Animation-Direction.md) | 3 De-risk (`AMN-15`) | 1.0 Tầm nhìn của owner (`2026-12-03`), phân tách `6` lớp & đối chiếu tương thích |
 | [Comic Visual Language System (`CVLS`) AMN-15](Niches/AMN-15_English-Learning-System/Research/Comic-Visual-Language-System_CVLS.md) | 3 De-risk (`AMN-15`, `D-206`) | 0.1 Ngữ pháp thị giác truyện tranh động `6` nhóm + chữ ký `6` nhân vật + `3` rào chắn bắt buộc |
 | [Spike S-2: CVLS Coffee Spill (`15–20s`) AMN-15](Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) | 3 De-risk (`EPIC-038D/E`, `D-206`) | 0.1 Đặc tả `4` nhịp `Gemma × Cap` kiểm chứng `CVLS`, `A38` & `KPI-7` trước khi mở Pilot 01 |
+| [EPIC-042 — Hệ sinh thái 3 sản phẩm AMN-15 trên Pilot 01](../Tasks/epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | 3 De-risk (`AMN-15`, `D-214`) | Planned (`0/8` tasks; `EPIC-042A` và `EPIC-042B` Ready) — `PRO-014..017` |
 
 ## 3. Approvals
 | Ngày | Nội dung phê duyệt | Người duyệt | Bằng chứng (Evidence) |

@@ -27,7 +27,7 @@
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| [Channel/README.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md) | `CH-1..CH-7`, `AX-1..AX-7` | Authoritative | v1.0 |
+| [Channel/README.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md) | `CH-1..CH-7`, `AX-1..AX-7` | Authoritative | `v1.0` (`Docs/README.md` §2) |
 | [PRO-015 v2.0](../../../proposal/PRO-015.md) | §1–§4 (Visual Modes, `12` Design System items, `TPL-01..08`) | Authoritative | `Accepted` (`D-214`) |
 | [PRO-016](../../../proposal/PRO-016.md) | §1 & §3 (`BK-01..06` portrait rules) | Authoritative | `Accepted` (`D-214`) |
 | [PRO-017](../../../proposal/PRO-017.md) | §3 (`PL-01` Sprite Dialogue rules) | Authoritative | `Accepted` (`D-214`) |

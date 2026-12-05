@@ -17,6 +17,9 @@
 ### 1.1 Context
 Thực thi `Workstream A` ([PRO-014](../../../proposal/PRO-014.md)): nâng cấp `DiagonalSplitLayer` hỗ trợ keyframe trượt/mở rộng toàn màn hình (`PanelExpansion`), nâng cấp `SpeedLinesLayer` thành `radial_focus_lines` có fade/taper tập trung vật thể, và bổ sung `vertical_gloom_lines`, `directional_speed_lines`, `impact_burst` vào `comic-fx` + trình biên dịch `timeline.json`.
 
+## 2. Evaluation criteria
+*Draft — sẽ hoàn thiện đầy đủ DoR (`1.3–1.4`, `2`, `4–6`) khi `EPIC-042B` khóa SPEC `VK-170+` và chuyển task sang `Ready`.*
+
 ## 3. Acceptance criteria
 - [ ] 1. `DiagonalSplitLayer` hỗ trợ chuyển động `(split_top_x, split_bottom_x)` theo `t` từ `timeline.json` (dựng được chuỗi *Diagonal Panel Reveal → Panel Expansion*; `VK-156`, `D-211`, `D-214`).
 - [ ] 2. `comic-fx` hỗ trợ đủ `4` biến thể nét cảm xúc manga (`radial_focus_lines`, `vertical_gloom_lines`, `directional_speed_lines`, `impact_burst`) với `opacity`/fade và tuân thủ `LINT-COMIC-SPLIT-ATTENTION` (`VK-159`, `VK-161`, `R-44`).

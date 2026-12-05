@@ -20,6 +20,9 @@ Hoàn tất khâu đóng gói xuất bản của `Pilot 01`: đưa *Companion Le
 ### 1.2 Scope
 Xuất bản GitHub Pages và cập nhật `Publish-Pack.md` + `Results.md`.
 
+## 2. Evaluation criteria
+*Draft — sẽ hoàn thiện đầy đủ DoR (`1.3–1.4`, `2`, `4–6`) khi `EPIC-042G` và chốt tên public GitHub repo hoàn tất.*
+
 ## 3. Acceptance criteria
 - [ ] 1. Thư viện GitHub Pages công khai hoạt động (`HTTP 200`), tải được `PDF` và đọc được trên điện thoại, `0` mã nội bộ bị rò rỉ, không yêu cầu đăng nhập/trả phí (`D-214`, `C1`, `C7`).
 - [ ] 2. `long/en/publish/Publish-Pack.md` có đủ `Booklet URL` trong Description & Pinned Comment (cùng metadata cho bản Passive Listening; `C5 d`).

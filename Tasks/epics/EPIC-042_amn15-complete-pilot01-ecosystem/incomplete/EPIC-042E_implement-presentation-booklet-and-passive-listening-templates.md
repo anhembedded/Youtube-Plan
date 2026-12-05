@@ -20,6 +20,9 @@ Thực thi Bước `5` của [PRO-015 v2.0](../../../proposal/PRO-015.md) cùng 
 ### 1.2 Scope
 Bộ template và asset nền cho `3` sản phẩm.
 
+## 2. Evaluation criteria
+*Draft — sẽ hoàn thiện đầy đủ DoR (`1.3–1.4`, `2`, `4–6`) khi `EPIC-042B` và `EPIC-042C` hoàn tất.*
+
 ## 3. Acceptance criteria
 - [ ] 1. Bộ template Video (`TPL-01..08`) và Passive Listening (`PL-01`) nhận dữ liệu từ `episode-learning.json` và xuất được khung/clip trong `vidkit`/Remotion (`D-214`, `AX-1..AX-7`, `CH-2`).
 - [ ] 2. Bộ template Booklet (`BK-01..06`) nhận cùng `episode-learning.json` và xuất được bộ `PNG` dọc + `1` tệp `PDF` gộp + trang đọc web tĩnh (`index.html`, `D-214`, `C1`).

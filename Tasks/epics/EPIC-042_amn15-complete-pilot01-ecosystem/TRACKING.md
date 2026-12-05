@@ -23,16 +23,18 @@ gantt
     EPIC-042A Channel Arch & Design System :active,  tA, after d214, 2d
     EPIC-042B Data Contract & PRO-014 Spec :active,  tB, after d214, 2d
     EPIC-042C Static Prototypes & Sign-off :         tC, after tA, 2d
+    Phase 1 Gate (Design & Visual Sign-off):milestone, g1, after tC, 0d
 
     section Engineering and Templates
     EPIC-042D PRO-014 Comic Motion in vidkit :       tD, after tB, 2d
-    EPIC-042E Templates & Mode B Starter     :       tE, after tC, 3d
+    EPIC-042E Templates & Mode B Starter     :       tE, after tB tC, 3d
+    Phase 2 Gate (Engineering & Templates)   :milestone, g2, after tD tE, 0d
 
     section Pilot 01 Release
-    EPIC-042F Sync Pilot 01 & 3 Rough Cuts   :       tF, after tE, 2d
+    EPIC-042F Sync Pilot 01 & 3 Rough Cuts   :       tF, after tD tE, 2d
     EPIC-042G Review, QC & Human Gates       :       tG, after tF, 2d
     EPIC-042H GitHub Pages Library & KPI-7   :       tH, after tG, 1d
-    Exit Gate                                :milestone, m1, after tH, 0d
+    Phase 3 Gate (Exit Check)                :milestone, m1, after tH, 0d
 ```
 
 ---

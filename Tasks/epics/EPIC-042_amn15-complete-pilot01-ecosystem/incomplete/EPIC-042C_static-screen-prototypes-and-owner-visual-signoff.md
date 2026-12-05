@@ -22,6 +22,9 @@ Theo Bước `3` và `4` của [PRO-015 v2.0 §6](../../../proposal/PRO-015.md#6
 - Không dùng nút tương tác giả ở `TPL-03`/`TPL-08`; không hardcode `AMN-15` làm tên công khai hay `5` mục ở `TPL-06`; nhãn `One natural reply` ở `TPL-05`.
 - Trình Owner nghiệm thu (**Human Visual Sign-off**) trước khi mở `EPIC-042E`.
 
+## 2. Evaluation criteria
+*Draft — sẽ hoàn thiện đầy đủ DoR (`1.3–1.4`, `2`, `4–6`) khi `EPIC-042A` khóa Design System và chuyển task sang `Ready`.*
+
 ## 3. Acceptance criteria
 - [ ] 1. Đủ static screen prototypes cho `TPL-01..08`, `BK-01..06` và `PL-01` tuân thủ *Shared Presentation Design System* (`D-214`, `AX-1..AX-7`, `C1`).
 - [ ] 2. Kiểm tra đọc thử trên kích thước màn hình điện thoại đạt rõ nét, không rậm chi tiết (`R-44`, `AX-5`).

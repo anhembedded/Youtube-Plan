@@ -20,6 +20,9 @@
 ### 1.2 Scope
 Đồng bộ hồ sơ và dựng `3` rough cuts cho `Pilot 01`.
 
+## 2. Evaluation criteria
+*Draft — sẽ hoàn thiện đầy đủ DoR (`1.3–1.4`, `2`, `4–6`) khi `EPIC-042D` và `EPIC-042E` hoàn tất.*
+
 ## 3. Acceptance criteria
 - [ ] 1. `04_STORY_ARCHITECTURE.md` (`v1.3`), `05_SCRIPT.md` (`v2.2`), `06_VISUAL_STORYBOARD.md` (`v2.3`), `episode-learning.json` và `timeline.json` đồng bộ `100%` với audio thực tế (`D-211`, `D-214`, `C1`).
 - [ ] 2. Render được **Main Animated Video** (`Pilot 01` đủ `8` phần tích hợp `PRO-014` + `TPL-01..08`), đạt `0` lỗi `SplitAttentionRule` và đạt `AU-1..AU-5` (`A40`, `R-43`, `R-44`).
