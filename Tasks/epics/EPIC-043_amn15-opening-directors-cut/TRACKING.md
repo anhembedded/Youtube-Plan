@@ -25,7 +25,7 @@ gantt
 | --- | --- | --- | --- |
 | [043A · Animatic](completed/EPIC-043A_opening-animatic.md) | `codex/amn15-pilot01` | 🟡 | Done |
 | [043B · Render](incomplete/EPIC-043B_render-opening.md) | `codex/amn15-pilot01` | 🟡 | Draft, sau 043A |
-| [043C · Review](incomplete/EPIC-043C_review-opening.md) | `codex/amn15-pilot01` | 🟡 | Draft, sau 043B |
+| [043C · Review](incomplete/EPIC-043C_review-opening.md) | `codex/amn15-pilot01` | 🟡 | Ready để review bản xuất |
 
 ## 3. Log
 

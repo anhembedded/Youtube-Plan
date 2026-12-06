@@ -23,7 +23,7 @@
 | --- | --- | --- | --- |
 | [043A](completed/EPIC-043A_opening-animatic.md) | Animatic có thoại/nhạc/SFX và danh sách asset thật sự thiếu · Execution · Medium | Brief | ✅ Done |
 | [043B](incomplete/EPIC-043B_render-opening.md) | Ráp hình và sound design thật, xuất video opening · Execution · Medium | 043A | 🔵 Backlog · Draft |
-| [043C](incomplete/EPIC-043C_review-opening.md) | Rà video có tiếng trên màn hình nhỏ, trình Owner duyệt · Review · Medium | 043B | 🔵 Backlog · Draft |
+| [043C](incomplete/EPIC-043C_review-opening.md) | Rà video có tiếng trên màn hình nhỏ, trình Owner duyệt · Review · Medium | 043B | 🔵 Backlog · Ready |
 
 ## 4. Cổng hoàn thành
 

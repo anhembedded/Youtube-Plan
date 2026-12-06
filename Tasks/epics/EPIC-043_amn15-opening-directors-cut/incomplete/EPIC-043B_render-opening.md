@@ -47,7 +47,7 @@
 
 ## Resume
 
-- **Last verified result:** Đã render bản cinematic 45.502 s và A/B có tiếng. Vidkit báo timeline 0 lỗi, giữ 7 cue thoại. [Chỉ đạo, kết quả và file](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md).
-- **Unchecked criteria:** Owner xem và nghe bản triển khai sau B trên video, nhất là gag nước hoa và nhịp ping.
-- **Gate:** Owner đã duyệt hướng motion của B trước triển khai. Bản cinematic mới là phiên bản kế tiếp để duyệt.
-- **Next action:** Ghi phản hồi trên đúng hash bản cinematic, đối chiếu với 043C.
+- **Last verified result:** Đã xuất opening 45.502 s, sửa sparkle má và kiểm viền qua 1.362 frame. [File, hash và kết quả QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/QC.md).
+- **Unchecked criteria:** Lượt xem/nghe trên điện thoại và phản hồi về đúng bản xuất có viền.
+- **Gate:** Owner đã duyệt hướng motion của B. 043C rà bản xuất `32e8bd363310`.
+- **Next action:** Đọc QC theo file hiện tại và ghi phản hồi Owner vào 043C.
