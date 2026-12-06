@@ -79,7 +79,7 @@ All values below are rounded design targets in centimeters. Use a fitted, fully 
 
 ## 3. Height and body landmarks
 
-![Barefoot Height and Anatomical Head Scale](samples/chr-00_barefoot-height-head-scale.png)
+![Barefoot Height and Anatomical Head Scale](cast/cast_00_barefoot-height-head-scale.png)
 
 *Exact height comparison (`BP-20`). Bar widths are equal for clarity and do not describe body width.*
 

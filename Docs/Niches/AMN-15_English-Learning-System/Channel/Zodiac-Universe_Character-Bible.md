@@ -25,12 +25,12 @@ Natural English is embedded within their stories rather than presented as a conv
 
 | ID & Name | Zodiac / Age | Fashion Identity | Archetype | Visual Sheet |
 | :--- | :--- | :--- | :--- | :--- |
-| `CHR-01` **Gemma** | Gemini ♊ · `23` | Y2K Maximalist | The Creative Chaos | [chr-01_gemma-dossier.jpg](visual-references/samples/chr-01_gemma-dossier.jpg) (`BP-01`) |
-| `CHR-02` **Cap** | Capricorn ♑ · `26` | Dark Academia | The Strategist | [chr-02_cap-dossier.jpg](visual-references/samples/chr-02_cap-dossier.jpg) (`BP-02`) |
-| `CHR-03` **Rio** | Scorpio ♏ · `25` | Romantic Goth | The Silent Observer | [chr-03_rio-dossier.jpg](visual-references/samples/chr-03_rio-dossier.jpg) (`BP-03`) |
-| `CHR-04` **Leo** | Leo ♌ · `24` | 90s Hip-hop | The Showman | [chr-04_leo-dossier.jpg](visual-references/samples/chr-04_leo-dossier.jpg) (`BP-04`) |
-| `CHR-05` **Archer** | Sagittarius ♐ · `32` | Classic Western | The Experienced Wanderer | [chr-05_archer-dossier.jpg](visual-references/samples/chr-05_archer-dossier.jpg) (`BP-05`) |
-| `CHR-06` **Libby** | Libra ♎ · `22` | Acubi | The Adaptive Soul | [chr-06_libby-dossier.jpg](visual-references/samples/chr-06_libby-dossier.jpg) (`BP-06`) |
+| `CHR-01` **Gemma** | Gemini ♊ · `23` | Y2K Maximalist | The Creative Chaos | [gemma_dossier_main.jpg](characters/gemma/dossier/gemma_dossier_main.jpg) (`BP-01`) |
+| `CHR-02` **Cap** | Capricorn ♑ · `26` | Dark Academia | The Strategist | [cap_dossier_main.jpg](characters/cap/dossier/cap_dossier_main.jpg) (`BP-02`) |
+| `CHR-03` **Rio** | Scorpio ♏ · `25` | Romantic Goth | The Silent Observer | [rio_dossier_main.jpg](characters/rio/dossier/rio_dossier_main.jpg) (`BP-03`) |
+| `CHR-04` **Leo** | Leo ♌ · `24` | 90s Hip-hop | The Showman | [leo_dossier_main.jpg](characters/leo/dossier/leo_dossier_main.jpg) (`BP-04`) |
+| `CHR-05` **Archer** | Sagittarius ♐ · `32` | Classic Western | The Experienced Wanderer | [archer_dossier_main.jpg](characters/archer/dossier/archer_dossier_main.jpg) (`BP-05`) |
+| `CHR-06` **Libby** | Libra ♎ · `22` | Acubi | The Adaptive Soul | [libby_dossier_main.jpg](characters/libby/dossier/libby_dossier_main.jpg) (`BP-06`) |
 
 ---
 
