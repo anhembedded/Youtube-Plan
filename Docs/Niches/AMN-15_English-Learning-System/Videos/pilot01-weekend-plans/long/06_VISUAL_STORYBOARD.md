@@ -313,24 +313,139 @@ Saturday late afternoon or warm golden hour back at The Corner Café, friendly e
 
 Dựng từ lúc Gemma chuẩn bị đi cho đến khi cô xác nhận giờ hẹn mới và nét mặt đã kịp dịu lại. Nhịp thoại và phản ứng quyết định độ dài. Các khoảng dưới đây là mốc thử khi dựng. Dùng waveform và nghe take thật trước khi chốt từng điểm cắt. Âm thanh chi tiết nằm trong [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md) §3.
 
-| Beat & cue | Ý đồ / visual purpose | Diễn xuất | Hình nguồn & mode | Bố cục / điểm nhìn | Dựng / hiệu ứng | Thoại & điểm đồng bộ | SFX, ambience, BGM | Hold / khoảng lặng | Động cơ chuyển cảnh |
-|---|---|---|---|---|---|---|---|---|---|
-| `S01a` · `B01` · Gemma sẵn sàng | Thiết lập điều cô mong chờ | Tay nâng cổ tay, vai và nụ cười mở. Giữ năng lượng nhanh nhẹn của Gemma. | `MF-01` · A | Khung rộng đủ tay, mặt và túi. Cổ tay dẫn mắt lên mặt. | Vào thẳng khung đã bố cục, giữ tĩnh lúc đọc giờ. | `T01a` “Five fifty-five! Ready to go—” | Bước chân `SFX-01` ngắn ở đầu, nhạc ấm `BGM-01` ra trước ping. | Để chữ “go” dứt hoặc ngắt tự nhiên theo take. | Âm điện thoại cắt ngang đà của Gemma. |
-| `S01b` · ping → Gemma nhìn máy | Chuyển sự chú ý từ kế hoạch sang tin nhắn | `MF-01B` còn cười, dùng cho tò mò lúc vừa nhận tin. | `MF-01` → `MF-01B` · B | Reveal inset ở vùng phải, giữ tay cầm máy **và** mắt Gemma. Khung cũ đứng yên làm nền. | `comic-panel: inset`; vào trên transient ping. Chốt vị trí trước thoại. Nếu inset làm nhỏ mặt hoặc che cử chỉ, cắt thẳng sang medium `MF-01B`. | `T01b` “Huh? A text?” sau xung ping chính. | `SFX-02` chỉ một lần, hạ đuôi trước giọng. Nhạc đã rút. | Thử chừa khoảng nghe **0.2–0.4 s** nếu take cho phép. | Chuyển từ thứ Gemma nhìn thấy sang nguyên nhân khán giả sắp biết. |
-| `S02` · Cap và lỗi laptop | Cho thấy lỗi công việc trước khi Cap giải thích | Vai co, tay lên trán, mắt ở laptop. Cap đang mắc việc, không lạnh nhạt. | `MF-02` · B | Crop vừa giữ laptop đỏ và tay đang dở việc. Mở sang khung rộng thấy cả tư thế Cap nếu insert đủ nét. | Hai panel/cỡ cảnh kế tiếp, không push-in xuyên thoại. Màu đỏ đã có trong hình là điểm nhấn. | Để thấy lỗi trước khi vào “Hey Gemma…” (`T02`, Cap). Giữ laptop trong câu “something came up at work”. | Gõ phím `SFX-03` dẫn vào shot; rút khi lộ lỗi, trước CK-03. | Thử **0.3–0.6 s** nhìn lỗi sau nhịp gõ cuối. | Từ rắc rối công việc sang việc Cap chủ động xin dời hẹn. |
-| `S03a` · Cap đề nghị đổi lịch | Hiểu rằng Cap vẫn muốn gặp Gemma | Cap mệt và áy náy; nét dịu đến từ giọng khi đưa ra giờ mới. | `MF-03B` · A | Medium vừa đủ mắt, kính và điện thoại. | Cắt từ laptop sang điện thoại ở khoảng ngắt sau “at work”. Sau đó giữ khung. | Nửa sau `T02` “Can we take a rain check on tonight? Tomorrow at ten?” | Thoại nổi trên nền phòng rất mỏng. Không thêm chime vào lời đề nghị. | Để câu hỏi lên giọng rồi rơi trọn trước phản ứng. | Chuyển quyền chú ý từ người đề nghị sang người vừa nhận tin. |
-| `S03b` · Gemma “Oh…” → “works.” | Cảm được hụt hẫng rồi chấp nhận | Mắt Gemma hạ xuống máy; không gán nụ cười ở `MF-01B` cho câu trả lời này. Khung `MF-03A` không có động tác gật, chuyển sắc thái bằng take. | `MF-03A` / `MF-03B` · B/A | Thử split chéo tĩnh ngắn ở khoảng nghỉ sau “ten?”. Gemma vào ô trái, Cap giữ nhỏ ở phải; giữ mặt và máy ở cả hai. Đưa Gemma lên khung riêng trước “Oh”. Nếu split mất biểu cảm, dùng một cú cắt sang Gemma sớm hơn thoại. | `comic-panel: diagonal_split` rồi cut; giữ hình qua khoảng ngập ngừng sẵn trong `T03`. Lịch chỉ hiện sau “works” nếu người xem thử vẫn bỏ lỡ mốc hẹn mới. | `T03` Gemma “Oh... okay. Tomorrow at ten works.” Cap nghe, không cắt lại như thể anh đang nói. | Room tone rất thấp, hoặc giữ trống. Không BGM ở khoảng phản ứng. | Thử **0.4–0.8 s** trước “Oh” và giữ thêm sau “works” đến khi câu trả lời lắng xuống. Nghe cả khoảng nghỉ trong take để tránh kéo dài hai lần. | Kết bản thử trong khung Gemma. Khi dựng phần sau, cùng mái tóc dẫn sang cú reveal bộ đồ ngủ. |
+#### `S01a` · `B01` · Gemma sẵn sàng
+
+- **Ý đồ** — Thiết lập điều cô mong chờ
+- **Diễn xuất** — Tay nâng cổ tay, vai và nụ cười mở. Giữ năng lượng nhanh nhẹn của Gemma.
+- **Hình nguồn và mode** — `MF-01` · A
+- **Bố cục và điểm nhìn** — Khung rộng đủ tay, mặt và túi. Cổ tay dẫn mắt lên mặt.
+- **Dựng và hiệu ứng** — Vào thẳng khung đã bố cục, giữ tĩnh lúc đọc giờ.
+- **Thoại và điểm đồng bộ** — `T01a` “Five fifty-five! Ready to go—”
+- **Âm thanh** — Bước chân `SFX-01` ngắn ở đầu, nhạc ấm `BGM-01` ra trước ping.
+- **Khoảng giữ hình hoặc khoảng lặng** — Để chữ “go” dứt hoặc ngắt tự nhiên theo take.
+- **Lý do chuyển cảnh** — Âm điện thoại cắt ngang đà của Gemma.
+
+#### `S01b` · ping → Gemma nhìn máy
+
+- **Ý đồ** — Chuyển sự chú ý từ kế hoạch sang tin nhắn
+- **Diễn xuất** — `MF-01B` còn cười, dùng cho tò mò lúc vừa nhận tin.
+- **Hình nguồn và mode** — `MF-01` → `MF-01B` · B
+- **Bố cục và điểm nhìn** — Reveal inset ở vùng phải, giữ tay cầm máy **và** mắt Gemma. Khung cũ đứng yên làm nền.
+- **Dựng và hiệu ứng** — `comic-panel: inset`; vào trên transient ping. Chốt vị trí trước thoại. Nếu inset làm nhỏ mặt hoặc che cử chỉ, cắt thẳng sang medium `MF-01B`.
+- **Thoại và điểm đồng bộ** — `T01b` “Huh? A text?” sau xung ping chính.
+- **Âm thanh** — `SFX-02` chỉ một lần, hạ đuôi trước giọng. Nhạc đã rút.
+- **Khoảng giữ hình hoặc khoảng lặng** — Thử chừa khoảng nghe **0.2–0.4 s** nếu take cho phép.
+- **Lý do chuyển cảnh** — Chuyển từ thứ Gemma nhìn thấy sang nguyên nhân khán giả sắp biết.
+
+#### `S02` · Cap và lỗi laptop
+
+- **Ý đồ** — Cho thấy lỗi công việc trước khi Cap giải thích
+- **Diễn xuất** — Vai co, tay lên trán, mắt ở laptop. Cap đang mắc việc, không lạnh nhạt.
+- **Hình nguồn và mode** — `MF-02` · B
+- **Bố cục và điểm nhìn** — Crop vừa giữ laptop đỏ và tay đang dở việc. Mở sang khung rộng thấy cả tư thế Cap nếu insert đủ nét.
+- **Dựng và hiệu ứng** — Hai panel/cỡ cảnh kế tiếp, không push-in xuyên thoại. Màu đỏ đã có trong hình là điểm nhấn.
+- **Thoại và điểm đồng bộ** — Để thấy lỗi trước khi vào “Hey Gemma…” (`T02`, Cap). Giữ laptop trong câu “something came up at work”.
+- **Âm thanh** — Gõ phím `SFX-03` dẫn vào shot; rút khi lộ lỗi, trước CK-03.
+- **Khoảng giữ hình hoặc khoảng lặng** — Thử **0.3–0.6 s** nhìn lỗi sau nhịp gõ cuối.
+- **Lý do chuyển cảnh** — Từ rắc rối công việc sang việc Cap chủ động xin dời hẹn.
+
+#### `S03a` · Cap đề nghị đổi lịch
+
+- **Ý đồ** — Hiểu rằng Cap vẫn muốn gặp Gemma
+- **Diễn xuất** — Cap mệt và áy náy; nét dịu đến từ giọng khi đưa ra giờ mới.
+- **Hình nguồn và mode** — `MF-03B` · A
+- **Bố cục và điểm nhìn** — Medium vừa đủ mắt, kính và điện thoại.
+- **Dựng và hiệu ứng** — Cắt từ laptop sang điện thoại ở khoảng ngắt sau “at work”. Sau đó giữ khung.
+- **Thoại và điểm đồng bộ** — Nửa sau `T02` “Can we take a rain check on tonight? Tomorrow at ten?”
+- **Âm thanh** — Thoại nổi trên nền phòng rất mỏng. Không thêm chime vào lời đề nghị.
+- **Khoảng giữ hình hoặc khoảng lặng** — Để câu hỏi lên giọng rồi rơi trọn trước phản ứng.
+- **Lý do chuyển cảnh** — Chuyển quyền chú ý từ người đề nghị sang người vừa nhận tin.
+
+#### `S03b` · Gemma “Oh…” → “works.”
+
+- **Ý đồ** — Cảm được hụt hẫng rồi chấp nhận
+- **Diễn xuất** — Mắt Gemma hạ xuống máy; không gán nụ cười ở `MF-01B` cho câu trả lời này. Khung `MF-03A` không có động tác gật, chuyển sắc thái bằng take.
+- **Hình nguồn và mode** — `MF-03A` / `MF-03B` · B/A
+- **Bố cục và điểm nhìn** — Thử split chéo tĩnh ngắn ở khoảng nghỉ sau “ten?”. Gemma vào ô trái, Cap giữ nhỏ ở phải; giữ mặt và máy ở cả hai. Đưa Gemma lên khung riêng trước “Oh”. Nếu split mất biểu cảm, dùng một cú cắt sang Gemma sớm hơn thoại.
+- **Dựng và hiệu ứng** — `comic-panel: diagonal_split` rồi cut; giữ hình qua khoảng ngập ngừng sẵn trong `T03`. Lịch chỉ hiện sau “works” nếu người xem thử vẫn bỏ lỡ mốc hẹn mới.
+- **Thoại và điểm đồng bộ** — `T03` Gemma “Oh... okay. Tomorrow at ten works.” Cap nghe, không cắt lại như thể anh đang nói.
+- **Âm thanh** — Room tone rất thấp, hoặc giữ trống. Không BGM ở khoảng phản ứng.
+- **Khoảng giữ hình hoặc khoảng lặng** — Thử **0.4–0.8 s** trước “Oh” và giữ thêm sau “works” đến khi câu trả lời lắng xuống. Nghe cả khoảng nghỉ trong take để tránh kéo dài hai lần.
+- **Lý do chuyển cảnh** — Kết bản thử trong khung Gemma. Khi dựng phần sau, cùng mái tóc dẫn sang cú reveal bộ đồ ngủ.
 
 ### 5.2. Phần còn lại — hướng dựng để kiểm sau khi Owner duyệt opening
 
-| Beat & cue | Ý đồ / visual purpose | Diễn xuất | Hình nguồn & mode | Bố cục / điểm nhìn | Dựng / hiệu ứng | Thoại & điểm đồng bộ | SFX, ambience, BGM | Hold / khoảng lặng | Động cơ chuyển cảnh |
-|---|---|---|---|---|---|---|---|---|---|
-| `S04` · `B03` · tối thứ Sáu | Đảo kỳ vọng thành một tối vui ngoài dự tính | Gemma thoải mái, tự bật cười. Kiểu tóc đi chơi còn nguyên làm điểm hài. | `MF-04`, `MF-04B` · B | Dùng đường chéo có sẵn của `MF-04`. Nhìn thấy mưa rồi đọc được đồ ngủ, mì và nét cười. | Reveal hai ô theo thứ tự cửa sổ → sofa. Nếu crop không đủ rõ thì nối hai khung bằng cut. | Cho trang truyện kể xong cú đổi đồ trước `T04`. | Mưa `SFX-04` sang trước hình một nhịp ngắn; giữ nền mỏng. Không thêm giọng TV. | Giữ một nhịp cho khán giả nhận ra trang phục trước “Honestly?”. | Nối vẻ thư thái với lần gặp thật tại café. |
-| `S05` · `B04` · sáng ở café | Xác nhận cuộc hẹn vẫn diễn ra, hai người hết ngượng | Cap chủ động hỏi han, Gemma vui vì tự tìm được một tối thoải mái. | `MF-05A`, `MF-05`, `MF-04B` · A/B | Mặt tiền ngắn, rồi two-shot giữ trục mắt qua bàn. Inset sofa nhỏ ở cạnh trống, tránh mặt hai người. | Đưa inset vào sau “pajamas”, giữ yên qua “pretty chill” nếu còn cần. Nếu cản tầm nhìn, giữ two-shot. | `T05` Cap hỏi, `T06` Gemma trả lời. Mốc CK-01/02 lấy từ file thoại. | `SFX-05` đặt nền quán, đưa phần rõ tiếng tách ra ngoài thoại. | Giữ một nhịp nghe Gemma nói xong, để ý nét mặt Cap. | Thấy họ thoải mái trở lại rồi mới mở ra kế hoạch mới. |
-| `S06` · `B05` · lịch trình kín | Hài từ khác biệt tính cách | Gemma hào hứng giơ lịch; Cap liếc lịch, chờ, rồi góp ý điềm tĩnh. Gemma nhượng một phần nhưng vẫn muốn tới triển lãm. | `MF-06` · B | Gemma + bảng lịch trước, crop Cap giữ cả kính và nét chán nhẹ. Hai khung cùng trục, không phóng bảng chữ nhỏ. | Cut sang Cap khi Gemma dứt lời, rồi trở về bố cục chia sẻ sau câu đề nghị. | `T07` Gemma → `T08` Cap → `T09` Gemma. Giữ tĩnh quanh “play it by ear”. | Nền café, nhạc rút trước deadpan; bỏ hiệu ứng trang trí lịch. | Thử dùng khoảng nghỉ ~1 s giữa `T07` và `T08` đã có trong v2. | “Art exhibit first!” dẫn thẳng tới cánh cửa đóng. |
-| `S07` · `B06` · gallery đóng | Để khán giả phát hiện kế hoạch lại vỡ cùng Gemma | Gemma khựng, Cap đang quan sát. Giữ nguyên hướng mắt trong hình, chưa ám chỉ anh đã thấy chợ. | `MF-07` · B | Crop biển **CLOSED** sẵn có bên phải, rồi mở khung thấy cả hai. | Reveal biển trước câu hỏi, không phủ chữ thứ hai lên biển. | `T10` Gemma sau reveal; `T11` Cap dẫn sang `S08`. | Đuôi bước chân `SFX-01` dừng ở biển nếu take nghe hợp mặt đường; nền phố `SFX-06` thấp. | Im một nhịp đọc biển rồi mới “Wait…”. | “Look across the street” dẫn mắt sang chợ. |
-| `S08` · `B06` · khám phá chợ | Thay cảm giác hụt hẫng bằng tò mò và vui | Cap để ý cơ hội, Gemma chủ động chỉ poster, cả hai chia sẻ niềm vui. | `MF-08A/B` · B | Khung rộng cho thấy sạp và ngón tay chỉ, khung sau giữ poster và mặt. | Cắt sang chợ sau lời hướng mắt, sang print sau khi Gemma gọi chú ý. | `T11` Cap, `T12` Gemma; hình dừng đổi khi nghe “ended up”. | Tăng chi tiết nền chợ trong khoảng giữa hai câu; nhạc chỉ thử sau thoại nếu nền phố chưa đủ chuyển sắc. | Cho nụ cười và print một nhịp đọc trước khi rời chợ. | Từ phát hiện tình cờ tới câu hỏi họ sẽ làm gì tiếp. |
-| `S09` · `B07` · callback | Chốt rằng Gemma đã tự chọn linh hoạt | Cap hỏi tinh nghịch; Gemma buông chuyện lịch trình, Cap cười hưởng ứng. | `MF-09` · A | Two-shot giữ mặt và túi trong cùng khung. Quần áo và print nối với `MF-08B` theo phần nhìn thấy. | Chuyển chú ý qua thoại, giữ frame qua “No schedule”. `MF-09` không chứng minh điện thoại được cất, nên không dựng insert giả cử chỉ. | `T13` Cap → `T14` Gemma → `T15` Cap. | Nền phố thấp, cho nghe nụ cười trong take. | Giữ một nhịp sau “Now we’re talking.” | Kết truyện rồi mới sang bề mặt sổ tay. |
+#### `S04` · `B03` · tối thứ Sáu
+
+- **Ý đồ** — Đảo kỳ vọng thành một tối vui ngoài dự tính
+- **Diễn xuất** — Gemma thoải mái, tự bật cười. Kiểu tóc đi chơi còn nguyên làm điểm hài.
+- **Hình nguồn và mode** — `MF-04`, `MF-04B` · B
+- **Bố cục và điểm nhìn** — Dùng đường chéo có sẵn của `MF-04`. Nhìn thấy mưa rồi đọc được đồ ngủ, mì và nét cười.
+- **Dựng và hiệu ứng** — Reveal hai ô theo thứ tự cửa sổ → sofa. Nếu crop không đủ rõ thì nối hai khung bằng cut.
+- **Thoại và điểm đồng bộ** — Cho trang truyện kể xong cú đổi đồ trước `T04`.
+- **Âm thanh** — Mưa `SFX-04` sang trước hình một nhịp ngắn; giữ nền mỏng. Không thêm giọng TV.
+- **Khoảng giữ hình hoặc khoảng lặng** — Giữ một nhịp cho khán giả nhận ra trang phục trước “Honestly?”.
+- **Lý do chuyển cảnh** — Nối vẻ thư thái với lần gặp thật tại café.
+
+#### `S05` · `B04` · sáng ở café
+
+- **Ý đồ** — Xác nhận cuộc hẹn vẫn diễn ra, hai người hết ngượng
+- **Diễn xuất** — Cap chủ động hỏi han, Gemma vui vì tự tìm được một tối thoải mái.
+- **Hình nguồn và mode** — `MF-05A`, `MF-05`, `MF-04B` · A/B
+- **Bố cục và điểm nhìn** — Mặt tiền ngắn, rồi two-shot giữ trục mắt qua bàn. Inset sofa nhỏ ở cạnh trống, tránh mặt hai người.
+- **Dựng và hiệu ứng** — Đưa inset vào sau “pajamas”, giữ yên qua “pretty chill” nếu còn cần. Nếu cản tầm nhìn, giữ two-shot.
+- **Thoại và điểm đồng bộ** — `T05` Cap hỏi, `T06` Gemma trả lời. Mốc CK-01/02 lấy từ file thoại.
+- **Âm thanh** — `SFX-05` đặt nền quán, đưa phần rõ tiếng tách ra ngoài thoại.
+- **Khoảng giữ hình hoặc khoảng lặng** — Giữ một nhịp nghe Gemma nói xong, để ý nét mặt Cap.
+- **Lý do chuyển cảnh** — Thấy họ thoải mái trở lại rồi mới mở ra kế hoạch mới.
+
+#### `S06` · `B05` · lịch trình kín
+
+- **Ý đồ** — Hài từ khác biệt tính cách
+- **Diễn xuất** — Gemma hào hứng giơ lịch; Cap liếc lịch, chờ, rồi góp ý điềm tĩnh. Gemma nhượng một phần nhưng vẫn muốn tới triển lãm.
+- **Hình nguồn và mode** — `MF-06` · B
+- **Bố cục và điểm nhìn** — Gemma + bảng lịch trước, crop Cap giữ cả kính và nét chán nhẹ. Hai khung cùng trục, không phóng bảng chữ nhỏ.
+- **Dựng và hiệu ứng** — Cut sang Cap khi Gemma dứt lời, rồi trở về bố cục chia sẻ sau câu đề nghị.
+- **Thoại và điểm đồng bộ** — `T07` Gemma → `T08` Cap → `T09` Gemma. Giữ tĩnh quanh “play it by ear”.
+- **Âm thanh** — Nền café, nhạc rút trước deadpan; bỏ hiệu ứng trang trí lịch.
+- **Khoảng giữ hình hoặc khoảng lặng** — Thử dùng khoảng nghỉ ~1 s giữa `T07` và `T08` đã có trong v2.
+- **Lý do chuyển cảnh** — “Art exhibit first!” dẫn thẳng tới cánh cửa đóng.
+
+#### `S07` · `B06` · gallery đóng
+
+- **Ý đồ** — Để khán giả phát hiện kế hoạch lại vỡ cùng Gemma
+- **Diễn xuất** — Gemma khựng, Cap đang quan sát. Giữ nguyên hướng mắt trong hình, chưa ám chỉ anh đã thấy chợ.
+- **Hình nguồn và mode** — `MF-07` · B
+- **Bố cục và điểm nhìn** — Crop biển **CLOSED** sẵn có bên phải, rồi mở khung thấy cả hai.
+- **Dựng và hiệu ứng** — Reveal biển trước câu hỏi, không phủ chữ thứ hai lên biển.
+- **Thoại và điểm đồng bộ** — `T10` Gemma sau reveal; `T11` Cap dẫn sang `S08`.
+- **Âm thanh** — Đuôi bước chân `SFX-01` dừng ở biển nếu take nghe hợp mặt đường; nền phố `SFX-06` thấp.
+- **Khoảng giữ hình hoặc khoảng lặng** — Im một nhịp đọc biển rồi mới “Wait…”.
+- **Lý do chuyển cảnh** — “Look across the street” dẫn mắt sang chợ.
+
+#### `S08` · `B06` · khám phá chợ
+
+- **Ý đồ** — Thay cảm giác hụt hẫng bằng tò mò và vui
+- **Diễn xuất** — Cap để ý cơ hội, Gemma chủ động chỉ poster, cả hai chia sẻ niềm vui.
+- **Hình nguồn và mode** — `MF-08A/B` · B
+- **Bố cục và điểm nhìn** — Khung rộng cho thấy sạp và ngón tay chỉ, khung sau giữ poster và mặt.
+- **Dựng và hiệu ứng** — Cắt sang chợ sau lời hướng mắt, sang print sau khi Gemma gọi chú ý.
+- **Thoại và điểm đồng bộ** — `T11` Cap, `T12` Gemma; hình dừng đổi khi nghe “ended up”.
+- **Âm thanh** — Tăng chi tiết nền chợ trong khoảng giữa hai câu; nhạc chỉ thử sau thoại nếu nền phố chưa đủ chuyển sắc.
+- **Khoảng giữ hình hoặc khoảng lặng** — Cho nụ cười và print một nhịp đọc trước khi rời chợ.
+- **Lý do chuyển cảnh** — Từ phát hiện tình cờ tới câu hỏi họ sẽ làm gì tiếp.
+
+#### `S09` · `B07` · callback
+
+- **Ý đồ** — Chốt rằng Gemma đã tự chọn linh hoạt
+- **Diễn xuất** — Cap hỏi tinh nghịch; Gemma buông chuyện lịch trình, Cap cười hưởng ứng.
+- **Hình nguồn và mode** — `MF-09` · A
+- **Bố cục và điểm nhìn** — Two-shot giữ mặt và túi trong cùng khung. Quần áo và print nối với `MF-08B` theo phần nhìn thấy.
+- **Dựng và hiệu ứng** — Chuyển chú ý qua thoại, giữ frame qua “No schedule”. `MF-09` không chứng minh điện thoại được cất, nên không dựng insert giả cử chỉ.
+- **Thoại và điểm đồng bộ** — `T13` Cap → `T14` Gemma → `T15` Cap.
+- **Âm thanh** — Nền phố thấp, cho nghe nụ cười trong take.
+- **Khoảng giữ hình hoặc khoảng lặng** — Giữ một nhịp sau “Now we’re talking.”
+- **Lý do chuyển cảnh** — Kết truyện rồi mới sang bề mặt sổ tay.
 
 ### 5.3. Nhịp riêng của từng phần
 
