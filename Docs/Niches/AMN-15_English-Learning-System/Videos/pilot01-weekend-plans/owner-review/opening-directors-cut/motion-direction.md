@@ -92,3 +92,13 @@ Mô-đun thực dùng gồm particles / ParticleField, effect / LightSweep + Glo
 ### Chỉnh cảnh chạm sao
 
 Owner chỉ ra dấu lấp lánh bị tách khỏi cử chỉ. Bỏ cả lớp sparkle manpu và tia tỏa ở cảnh này. Giữ nhịp cắt, tiếng tap và ngôi sao gốc.
+
+### Viền giấy của opening
+
+Owner chọn viền giấy liên tục. Bản xuất `opening-cinematic-paper-border.mp4` đặt cùng một lớp alpha viền kem 22 px theo bốn cạnh canvas 1920×1080, có đường mực 3 px ở ngoài. Lớp viền ghép sau khi Vidkit dựng xong chuyển cảnh. Kiểm decode cả 1362 khung cho thấy bốn cạnh đều có viền, kể cả khi crossfade. Bố cục các ô và phụ đề của nguồn được giữ trong file xuất.
+
+Từ thư mục project, đặt tên bản opening đã dựng và vị trí file đích theo bản cần xuất rồi dùng lệnh này:
+
+```powershell
+ffmpeg -i build/motion-review/opening-cinematic-clean-cheek.mp4 -i montage/fx-opening-paper-border.png -filter_complex "[0:v][1:v]overlay=0:0[v]" -map "[v]" -map 0:a -map 0:s -c:v libx264 -preset fast -crf 18 -c:a copy -c:s copy -movflags +faststart build/motion-review/opening-cinematic-paper-border.mp4
+```
