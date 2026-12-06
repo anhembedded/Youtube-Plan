@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — Giữ đúng nhịp đã thử khi thay hình và mix thật.
-**Readiness:** Draft — 043A đã giao animatic và prompt. Chờ hình Owner gen và chốt Foley bắt buộc.
+**Readiness:** Draft — Đã nhận đủ artwork và có bản ráp xem thử; còn chốt mix bản chính.
 **Risk:** 🟡 — Crop nhỏ mất nét hoặc cue âm chen vào thoại.
 **Size:** M
 **Source:** [Brief và mục tiêu epic](../README.md)
@@ -44,3 +44,10 @@
 | 2 | `ffprobe` trên file render; so ghi chú với đầu vào và kết quả `video-sound` | Có metadata và file truy nguyên được, các cảnh có thoại nghe rõ | Chưa đo | Not done |
 
 - **Independent review:** 043C.
+
+## Resume
+
+- **Last verified result:** Sáu ảnh nguồn đã vào opening; Vidkit render 1080p và bản MP4 xem thử đạt mức âm đo. [Ghi chú, mốc và hash](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
+- **Unchecked criteria:** Nghe đối chiếu thoại và mix, chốt ambience/Foley còn thiếu, sửa mức âm trên đường xuất MKV chính.
+- **Blocker:** Không còn chờ ảnh. Hai chỉ số loudness/peak trên MKV cần xử lý trước khi đóng 043B.
+- **Next action:** Kiểm nghe mở đầu, hai nhịp xịt, ping và đoạn Cap, rồi chốt mix từ timeline.

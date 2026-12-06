@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "project": "VP-026",
+  "name": "pilot01-opening-directors-cut",
+  "lang": "en",
+  "built_at": "2026-12-06T15:50:57Z",
+  "inputs": {
+    "script": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/timeline.json",
+      "sha256_12": "ae6fab520a7d"
+    },
+    "project": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/project.json",
+      "sha256_12": "379271da60e7"
+    },
+    "asset:../../../../assets/images/MF-01_gemma-ready.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-01_gemma-ready.jpg",
+      "sha256_12": "6892c32b6c7b"
+    },
+    "asset:../../../../assets/images/MF-01B_gemma-phone-text.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-01B_gemma-phone-text.jpg",
+      "sha256_12": "2138a3ece076"
+    },
+    "asset:../../../../assets/images/MF-02_cap-work-error.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-02_cap-work-error.jpg",
+      "sha256_12": "2cce442b30c9"
+    },
+    "asset:../../../../assets/images/MF-03A_gemma-call.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-03A_gemma-call.jpg",
+      "sha256_12": "3ae68129c3d0"
+    },
+    "asset:../../../../assets/images/MF-03B_cap-call.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-03B_cap-call.jpg",
+      "sha256_12": "c582275c9399"
+    },
+    "asset:../../../../assets/images/opening/S00A01_bathroom-exit.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/opening/S00A01_bathroom-exit.png",
+      "sha256_12": "7e9026f5c1c6"
+    },
+    "asset:../../../../assets/images/opening/S00A01_outfit-triptych.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/opening/S00A01_outfit-triptych.png",
+      "sha256_12": "7775e1d0f217"
+    },
+    "asset:../../../../assets/images/opening/S00A02_accessories-page.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/opening/S00A02_accessories-page.png",
+      "sha256_12": "4928d0aa2f60"
+    },
+    "asset:../../../../assets/images/opening/S00A03_perfume-triptych.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/opening/S00A03_perfume-triptych.png",
+      "sha256_12": "805064c90a50"
+    },
+    "asset:../../../../assets/images/opening/S00A04_hero.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/opening/S00A04_hero.png",
+      "sha256_12": "3d1294124e2e"
+    },
+    "asset:../../../../assets/images/opening/S00_friday-street.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/opening/S00_friday-street.png",
+      "sha256_12": "7528852d8335"
+    },
+    "asset:montage/outfit-1.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/montage/outfit-1.jpg",
+      "sha256_12": "a24d88c26ddf"
+    },
+    "asset:montage/outfit-2.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/montage/outfit-2.jpg",
+      "sha256_12": "6b9aa1b6b16d"
+    },
+    "asset:montage/glasses.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/montage/glasses.jpg",
+      "sha256_12": "9bdd0ff384e7"
+    },
+    "asset:montage/star.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/montage/star.jpg",
+      "sha256_12": "1f496bf0b10a"
+    },
+    "asset:montage/lipstick.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/montage/lipstick.jpg",
+      "sha256_12": "525288dcf846"
+    },
+    "asset:montage/strap.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/montage/strap.jpg",
+      "sha256_12": "10162cd986c8"
+    },
+    "asset:montage/perfume-1.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/montage/perfume-1.jpg",
+      "sha256_12": "914b9a2bd7e0"
+    },
+    "asset:montage/perfume-2.jpg": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/montage/perfume-2.jpg",
+      "sha256_12": "e94ff6a12c71"
+    },
+    "asset:../../../../assets/audio/lines/T01a_gemma_b01_ready.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T01a_gemma_b01_ready.mp3",
+      "sha256_12": "145a2ffe4b7f"
+    },
+    "asset:../../../../assets/audio/lines/T01b_gemma_b01_text.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T01b_gemma_b01_text.mp3",
+      "sha256_12": "5b5c901fdbe7"
+    },
+    "asset:../../../../assets/audio/lines/T02_cap_b02_raincheck.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T02_cap_b02_raincheck.mp3",
+      "sha256_12": "0eebef5a1080"
+    },
+    "asset:../../../../assets/audio/lines/T03_gemma_b02_works.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T03_gemma_b02_works.mp3",
+      "sha256_12": "3a8453decbf8"
+    },
+    "asset:../../../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3",
+      "sha256_12": "86e8e0a5b463"
+    },
+    "asset:../../../../assets/audio/sfx/opening-perfume-spritz.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/opening-perfume-spritz.mp3",
+      "sha256_12": "1f3236067e6a"
+    },
+    "asset:../../../../assets/audio/sfx/SFX-02_phone-ping.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-02_phone-ping.mp3",
+      "sha256_12": "b0265fa88941"
+    },
+    "asset:../../../../assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3",
+      "sha256_12": "0e230c883c60"
+    },
+    "asset:../../../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+      "sha256_12": "2ce0a5dafacc"
+    },
+    "register": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_opening-directors-cut/asset-register.md",
+      "sha256_12": "63e47806a32c"
+    }
+  },
+  "output": {
+    "file_name": "pilot01-opening-directors-cut.mkv",
+    "kept_in_repo": false,
+    "size_bytes": 7154557,
+    "duration_s": 35.466,
+    "integrated_lufs": -16.3,
+    "true_peak_db": -0.6,
+    "sha256_12": "14e89b71c809",
+    "container": "matroska,webm",
+    "subtitle": {
+      "speech": true,
+      "burned": false,
+      "default": true,
+      "language": "eng",
+      "srt_file": "pilot01-opening-directors-cut.srt",
+      "srt_sha256_12": "b989856e6650"
+    }
+  },
+  "checks": {
+    "flag": [
+      "AU-1",
+      "AU-2"
+    ],
+    "review": [
+      "AU-4",
+      "DL-4",
+      "DL-5",
+      "VO-1"
+    ]
+  },
+  "sampler": "CvCubicSampler"
+}

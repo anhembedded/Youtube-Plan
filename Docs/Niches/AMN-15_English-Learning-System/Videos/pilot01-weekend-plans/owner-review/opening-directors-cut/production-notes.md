@@ -17,3 +17,12 @@ Bản animatic 34.565 s trên timeline, file render 34.621 s. Vidkit đọc 23 c
 - Cần Foley cho cửa, móc áo, vải, phụ kiện và nước hoa, tiếng cười phù hợp giọng Gemma, ambience, và nhạc có nhịp phù hợp opening. Bản nháp dùng nhạc acoustic có sẵn.
 - Chuỗi ba trạng thái tích lũy đã thực hiện được bằng bố cục tĩnh và cut. Chưa có thiếu hụt Vidkit được xác nhận cần spec phát triển. Khi có tranh, kiểm điểm đặt watch inset và hiệu ứng ping trên khung thật.
 - Preview cục bộ nằm tại `long/en/produce/VP-026_opening-directors-cut/build/pilot01-opening-directors-cut_preview.mkv` trong thư mục video.
+
+
+## Bản ráp với artwork Owner · 2026-12-06
+
+- Owner giao sáu ảnh nguồn 1672×941. Lưu nguyên bản trong `assets/images/opening/`. Bản dựng dùng cả sáu ảnh, mở lần lượt ba ô thử đồ, cắt bốn cận cảnh phụ kiện và giữ phản ứng nước hoa trước khi mở ô Gemma cười.
+- Timeline dài 35.465 s, 33 clip, 0 lỗi. Mốc đổi nhịp là phố 0.000, cửa phòng tắm 2.000, montage thử đồ 2.900, phụ kiện 6.800, hai nhịp xịt 11.070 và khoảng 11.540, ngắt nhạc 12.300–13.300, hero 14.500, xem giờ 17.500, ping 20.348, Cap 22.986, Gemma đáp 31.062 s. Tiếng xịt là Foley tổng hợp từ hai nhịp nhiễu lọc.
+- Kiểm contact sheet toàn đoạn cho thấy tranh đã lên đủ. Ngôi sao đã xuất hiện từ cảnh khăn quấn tóc và kính đã xuất hiện trong trang thử đồ. Xử lý hai insert phụ kiện trong bản ráp như cử chỉ chỉnh lại. Insert 5:55 PM đang là chữ trên master. Trang phụ kiện cung cấp một khung dây túi, nên bản ráp giữ một cận cảnh tháo dây.
+- Vidkit xuất MKV 1080p/30 với thoại và phụ đề EN. Kiểm MKV báo −16.3 LUFS và −0.6 dBTP, ngoài ngưỡng mục tiêu. MP4 xem thử dùng cùng hình, cân lại âm và đo trên chính file xuất được −14.3 LUFS, true peak −2.5 dBTP, 35.500 s. SHA-256 `b861b96bb8502a2870af0d65cbfa6d325c832ad6e43df6eb384f73515acf1b8f`.
+- MP4 cục bộ nằm tại `long/en/produce/VP-026_opening-directors-cut/build/pilot01-opening-owner-cut.mp4` trong thư mục video. Còn kiểm nghe bằng tai, hoàn thiện ambience và Foley phụ kiện/cười nếu có nguồn phù hợp, và đưa cân âm của MP4 về đường xuất chính.
