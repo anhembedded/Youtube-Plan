@@ -4,10 +4,10 @@
 - **Định dạng:** Bản dài 16:9
 - **Hồ sơ Kiến trúc (`ACTIVE_ARCHITECTURE_PROFILE`):** `Profile B: Long 16:9`
 - **Ngách:** `AMN-15_English-Learning-System`
-- **Ngày lập / revise:** 2026-12-03
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum 2026-12-03, Channel CH-7 (Trial v0.1)` · `LAST_VALIDATED: 2026-12-03`
+- **Ngày lập / revise:** 2026-12-05
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.3` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum, Channel CH-7/CH-8 (D-214)` · `LAST_VALIDATED: 2026-12-05`
 - **Cổng chất lượng:** `QG-4`
-- **Trạng thái:** 🟡 `REVISED v1.2` *(bổ sung `PHASE-02 Comic Recall` & `PHASE-04 Episode Closure MF-11`, canh lại tổng thời lượng theo giọng thu thật `~150s = 2m30s` — giữ nguyên 100% `B01–B08`)*
+- **Trạng thái:** 🟡 `SYNCED v1.3` *(đồng bộ cấu trúc `8` phần `TPL-01..08` + `PRO-014` comic motion + `episode-learning.json` cho `EPIC-042F`, giữ nguyên thoại & audio thật)*
 
 > **Phạm vi revise:** Giữ chủ đề, hai nhân vật, hai giọng đã duyệt, năm learning targets, định hướng A2→B1, năm chức năng học tập và yêu cầu Foley SFX CC0. Thay đổi triển khai câu chuyện, thời lượng dự kiến và phương án hình ảnh. Không tự xác nhận rằng các thay đổi này đã được HG-1 duyệt. Các mã bằng chứng, asset và tiêu chí nội bộ được kế thừa từ v1.0; chưa đối chiếu trực tiếp với hồ sơ nguồn 01–03, SL-04, SRC-554, BP, DS, CH hoặc bộ tiêu chí QG-4 đầy đủ.
 

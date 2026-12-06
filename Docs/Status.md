@@ -7,6 +7,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 
 | Việc | Phương án | Khuyến nghị | Hỏi ngày |
 | :--- | :--- | :--- | :--- |
+| AMN-15 `EPIC-042E`: [3 video preview, booklet/PDF và báo cáo spike](Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/README.md); art direction đã duyệt | Nghe, kiểm đủ 5 cụm trên điện thoại, kiểm End Screen trong Studio trên đúng bản Pilot | Owner đã cho phép tiếp tục Pilot; kiểm clip hoàn chỉnh tại Human Gate trước publication | 2026-12-05 |
 | `vidkit` EPIC-036: chọn cách sửa thiết kế ([D-200](Decisions/D-200_vidkit-epic-036-design-recheck.md) §5) và quyết các lệch còn lại (§6) | OPT-A vá triệu chứng, OPT-B một biến đổi mỗi lớp và lớp nhóm, OPT-C bộ ghép NumPy | OPT-B, sáu task R đến W | 2026-12-02 |
 | AMN-14 Pilot 01: duyệt HG-1 cho [Blueprint v0.6](Niches/AMN-14_Everything-Explained/Videos/chay-ro-dai-xe-moi-2026/long/03_DIRECTOR_BLUEPRINT.md) đã rà TASK-023 | Duyệt, yêu cầu sửa | Trình v0.6; D-192 chỉ duyệt triết lý | 2026-11-30 |
 | AMN-13: nghe thử kịch bản S1 (PB-19); tải các tài liệu Mỹ để chốt F-nn Chờ; xem trường "Use Restriction(s)" của ảnh NARA trên catalog; duyệt từng tư liệu bên thứ ba | Làm theo danh sách trong [sổ nguồn](Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/gulf-of-tonkin-1964/02_SOURCE_DOSSIER.md) | Làm cả ba; không có thì kịch bản không phát hành | 2026-11-14 |
@@ -19,7 +20,7 @@ Nguồn: [Docs/README.md §1a](README.md#1a-waiting-for-the-owner).
 ## 2. Khoảng cách tới video thử đầu tiên
 1 video thử đã đăng.
 - Epic De-risk trên bảng: [EPIC-006](../Tasks/epics/EPIC-006_derisk-museum-object-stories/README.md) (🟡 In progress (video 01 đã đăng YouTube, TikTok)); [EPIC-008](../Tasks/epics/EPIC-008_derisk-software-engineering-thinking/README.md) (⏸ Tạm dừng (D-085, 2026-11-13)); [EPIC-012](../Tasks/epics/EPIC-012_derisk-vietnam-war-vietnamese-eyes/README.md) (🟡 In progress); [EPIC-023](../Tasks/epics/EPIC-023_derisk-everything-explained/README.md) (🟡 In progress (EPIC-023B)); [EPIC-038](../Tasks/epics/EPIC-038_derisk-english-learning-system/README.md) (🟡 In progress (`038D/E` Done; `038B` Pilot 01 đang làm))
-- Việc chờ owner: 8 (§1).
+- Việc chờ owner: 9 (§1).
 
 ## 3. Ngách
 Nguồn: [Sổ ngách](Niches/README.md).
@@ -143,4 +144,4 @@ Nguồn: [Bảng công việc](../Tasks/README.md).
 | [EPIC-039](../Tasks/epics/EPIC-039_vidkit-scene-cache-syntax-infra/README.md) | `vidkit` dựng lại chỉ cảnh đã đổi, cú pháp cảnh dễ cho AI viết, lớp nền tốt hơn ở chỗ chậm | ✅ Done (9/9, 2026-12-03) | Cả chín việc xong; hai đích đo chưa đạt (sửa 1 cảnh còn 76% so với đích 30%; OpenCV −13% so với 26%, owner chấp nhận D-210); mục còn mở của rà soát ghi ở `review-D-H.md` §6 |
 | [EPIC-040](../Tasks/epics/EPIC-040_vidkit-comic-module-and-character-bundles/README.md) | Mô-đun `vidkit.comic` thuần Python (`Master-Frame-First`: `panels, layers, speech, fx`, `LINT-COMIC-SPLIT-ATTENTION`) & `Character Bundles` ([D-207](Decisions/D-207_vidkit-comic-module-and-character-bundles.md)) | ✅ Done (`7/7`, 2026-12-03) | Hoàn tất Đợt 1 (`A..F`, `45.57 ms/khung` `1080p`) & Đợt 2 (`G`: `6/6` `Character Bundles` `libby, gemma, rio, leo, cap, archer`) |
 | [EPIC-041](../Tasks/epics/EPIC-041_vidkit-timeline-json/README.md) | `vidkit` dựng từ một `timeline.json` đọc và sửa tay được: track, giây tường minh, khung `0..1`; mỗi câu một tệp (PRO-013, D-211..D-213) | ✅ Done (2026-12-05) | Xong toàn bộ (`7/7`); dọn mã mồ côi còn lại ở TASK-026 |
-| [EPIC-042](../Tasks/epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | `AMN-15`: Hệ sinh thái `3` sản phẩm hoàn chỉnh (*Main Video 8 phần + Companion Booklet + Passive Listening*), Shared Design System & `PRO-014` Comic Motion trên `Pilot 01` ([D-214](Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) | 🟡 In progress (`4/8`) | `EPIC-042A..D` Done (`2026-12-05`); `EPIC-042E` mở lại theo *Owner Review* để sửa Visual Regression, `PL-01` compositing & chạy `6`-item Production Integration Spike |
+| [EPIC-042](../Tasks/epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | `AMN-15`: Hệ sinh thái `3` sản phẩm hoàn chỉnh (*Main Video 8 phần + Companion Booklet + Passive Listening*), Shared Design System & `PRO-014` Comic Motion trên `Pilot 01` ([D-214](Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) | 🟡 In progress (`4/8`) | `EPIC-042A..D` Done; `EPIC-042E..G` trên `codex/amn15-pilot01`: đã dựng `3` sản phẩm Pilot 01 v2 và `Round 2 Independent Per-Second Review PASS`; chờ Owner kiểm điện thoại/nghe tai/End Screen (`HG-2`/`HG-3`) |

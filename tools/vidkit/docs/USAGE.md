@@ -233,3 +233,9 @@ Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.
 - **Dùng trong `scenes.json`:** sáu từ `comic-panel`, `comic-motion`, `comic-bubble`, `comic-sfx`, `comic-manpu`, `comic-fx` là lớp thường (khóa trong `docs/fx/KEYS.md`); trong cảnh viết bằng `shots`, `shots[].comic` là danh sách các lớp đó, `span` mặc định là khoảng của shot. Công tắc gói ngách `lint.split_attention` bật `LINT-COMIC-SPLIT-ATTENTION` (`AMN-15` đã bật).
 - **Gói Nhân vật (`FileCharacterBundleSource`):** Đặt dữ liệu nhân vật tại `Docs/Niches/<niche>/Channel/characters/<id>/` (`profile.json`, `voice.json`, `signature_fx.json`, `ref_plates/`).
 - **Kiểm tĩnh (`SplitAttentionRule` — `LINT-COMIC-SPLIT-ATTENTION`):** Tự động báo lỗi nếu `comic_fx` gây nhiễu (`disruptive=True`) chồng lên `target_phrase_span` của thoại, hoặc cảnh báo nếu `deadpan_hold` không giữ đủ khoảng lặng `CH-6`.
+
+## Presentation plates và booklet (`VK-172..174`)
+
+Chạy từ `tools/vidkit`: `python -m vidkit.project.impl.video_presentation_cli <presentation-input.json> --assets-root <Channel> --out-dir <output>`. Đây là entry point riêng, chưa đăng ký trong dispatcher `vidkit`. Kết quả là JSON gồm video PNG, sáu booklet PNG, PDF và reader HTML. `--video-size`, `--booklet-size`, `--fonts-root`, `--chrome-path` chọn viewport/font/browser; `--debug-fallback` chỉ dành fixture, không dùng để nghiệm thu production.
+
+`presentation-input.json` là render view ghép từ episode canonical và art bindings có sẵn (xem ví dụ Pilot dưới `owner-review/epic042e/`); chữ lấy từ canonical fields, đường dẫn tương đối theo `--assets-root`. Production kiểm ảnh note, environment, hai sprite, paper surface và bìa booklet; thiếu file dừng bằng lỗi nêu khóa. Thời lượng mặc định của plate chưa thay phép đo audio/timeline; preview có tiếng phải dùng cue và thời lượng nguồn đo thật. Booklet giữ toàn bộ tranh bằng `contain`, PDF nhúng RGB lossless ở `150 dpi`.

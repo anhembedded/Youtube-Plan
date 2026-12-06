@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-05",
+  "baseline_ref": "1ec159c0",
+  "full_suite": {
+    "command": "python tools/vidkit/run_tests.py --changed --base main --jobs 4",
+    "exit_code": 1,
+    "unit": {
+      "tests": 517,
+      "failures": 0
+    },
+    "module": {
+      "tests": 940,
+      "failures": 2
+    },
+    "integration": {
+      "tests": 124,
+      "failures": 0
+    },
+    "regression": {
+      "tests": 60,
+      "failures": 15
+    }
+  },
+  "scope": {
+    "niche_unit": 8,
+    "niche_module": 6,
+    "project_unit": 38,
+    "project_module": 371,
+    "architecture": 26,
+    "all_pass": true
+  },
+  "baseline_verification": {
+    "media_fingerprint": "Same two failures on untouched main; 3 tests, 2 failures",
+    "regression_cases_equal": true,
+    "regression_failures": [
+      "test_dateline_horizontal_matches_golden_exactly (tests.regression.test_source_tag_dateline_goldens.TestSourceTagDatelineGoldenFrames.test_dateline_horizontal_matches_golden_exactly)",
+      "test_dateline_vertical_matches_golden_exactly (tests.regression.test_source_tag_dateline_goldens.TestSourceTagDatelineGoldenFrames.test_dateline_vertical_matches_golden_exactly)",
+      "test_horizontal_end_card_matches_golden_exactly (tests.regression.test_end_card_goldens.TestEndCardGoldenFrames.test_horizontal_end_card_matches_golden_exactly)",
+      "test_horizontal_end_card_matches_golden_exactly (tests.regression.test_label_card_goldens.TestLabelCardGoldenFrames.test_horizontal_end_card_matches_golden_exactly)",
+      "test_horizontal_info_card_matches_golden_exactly (tests.regression.test_label_card_goldens.TestLabelCardGoldenFrames.test_horizontal_info_card_matches_golden_exactly)",
+      "test_source_tag_photo_matches_golden_exactly (tests.regression.test_source_tag_dateline_goldens.TestSourceTagDatelineGoldenFrames.test_source_tag_photo_matches_golden_exactly)",
+      "test_source_tag_record_matches_golden_exactly (tests.regression.test_source_tag_dateline_goldens.TestSourceTagDatelineGoldenFrames.test_source_tag_record_matches_golden_exactly)",
+      "test_source_tag_testimony_matches_golden_exactly (tests.regression.test_source_tag_dateline_goldens.TestSourceTagDatelineGoldenFrames.test_source_tag_testimony_matches_golden_exactly)",
+      "test_source_tag_today_matches_golden_exactly (tests.regression.test_source_tag_dateline_goldens.TestSourceTagDatelineGoldenFrames.test_source_tag_today_matches_golden_exactly)",
+      "test_vertical_card_matches_golden_exactly (tests.regression.test_label_card_goldens.TestLabelCardGoldenFrames.test_vertical_card_matches_golden_exactly)",
+      "test_vertical_end_card_matches_golden_exactly (tests.regression.test_end_card_goldens.TestEndCardGoldenFrames.test_vertical_end_card_matches_golden_exactly)",
+      "test_vk_71_ruler_timeline_silence_matches_golden_exactly (tests.regression.test_ruler_timeline_goldens.TestRulerTimelineGoldenFrames.test_vk_71_ruler_timeline_silence_matches_golden_exactly)",
+      "test_vk_71_ruler_timeline_two_sets_matches_golden_exactly (tests.regression.test_ruler_timeline_goldens.TestRulerTimelineGoldenFrames.test_vk_71_ruler_timeline_two_sets_matches_golden_exactly)",
+      "test_vk_72_map_plate_amn13_matches_golden_exactly (tests.regression.test_map_plate_goldens.TestMapPlateGoldenFrames.test_vk_72_map_plate_amn13_matches_golden_exactly)",
+      "test_vk_72_map_plate_amn8_matches_golden_exactly (tests.regression.test_map_plate_goldens.TestMapPlateGoldenFrames.test_vk_72_map_plate_amn8_matches_golden_exactly)"
+    ]
+  },
+  "documentation": {
+    "command": "python .github/scripts/status_page.py; python .github/scripts/check_docs.py",
+    "last_result": "1472 Markdown files, 0 findings; final run follows"
+  },
+  "cli": {
+    "command": "python -m vidkit.project.impl.video_presentation_cli presentation-input.json --assets-root Channel --out-dir output",
+    "exit_code": 0,
+    "video_frames": 46,
+    "booklet_pages": 6
+  },
+  "independent_review": "PASS for engineering preview handoff, separate context/same model family; final audio measurements and PDF6/6 independently checked",
+  "limitations": [
+    "Owner ear/phone Human Gate pending",
+    "Actual Pilot YouTube Studio End Screen placement pending",
+    "EPIC-042F complete products/master sync not executed",
+    "Windows video-doctor ENV-3 raqm unavailable; Chrome text used in this spike"
+  ]
+}

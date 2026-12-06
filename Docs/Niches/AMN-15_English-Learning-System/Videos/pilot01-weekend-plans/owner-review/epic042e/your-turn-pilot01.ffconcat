@@ -1,0 +1,8 @@
+ffconcat version 1.0
+file 'plates/TPL-05_question.png'
+duration 3.070000000
+file 'plates/TPL-05_hold.png'
+duration 7.000000000
+file 'plates/TPL-05_one_natural_reply.png'
+duration 4.930833333
+file 'plates/TPL-05_one_natural_reply.png'

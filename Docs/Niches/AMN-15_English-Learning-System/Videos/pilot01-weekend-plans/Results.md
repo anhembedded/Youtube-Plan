@@ -56,3 +56,14 @@
 - **So sánh hiệu quả giữa các biến thể:** [Bản ngôn ngữ nào hoặc định dạng nào giữ chân người xem tốt hơn? Tại sao?]
 - **Điểm rơi giữ chân (Retention Drop-off Analysis):** [Đoạn nào trong timeline có tỉ lệ thoát cao nhất? Cơ chế do đâu: nhịp chậm, hình minh họa nhàm chán hay câu chữ trúc trắc?]
 - **Bài học cho tập tiếp theo:** [Kinh nghiệm cụ thể ghi nhận vào Sổ quyết định cấp ngách]
+
+## Production Integration Spike — EPIC-042E (`2026-12-05`)
+
+[Ba preview có tiếng](owner-review/epic042e/README.md): Your Turn `15.001 s` (`b59d30ee3d29`), PL `18.378 s` (`ed8dfab3255c`), Notebook/Summary/End `41.583 s` (`0a8f803c6d3e`); `24 fps`, `1920×1080`, âm lượng lần lượt `−14.6/−14.8/−15.0 LUFS`, true peak `−1.5/−1.5/−1.2 dBTP`. Đã xem key plates, mobile sheet và sheet `3 fps`; PDF sáu trang render bằng Poppler, ảnh nhúng khớp RGB `6/6`. Rà độc lập đạt engineering preview, chưa thay HG-2/HG-3 hay KPI-7. Owner art direction accepted; nghe/điện thoại/Studio placement và tập Pilot đầy đủ còn chờ.
+
+## Kiểm bản dựng Pilot 01 v2 & Rà độc lập từng giây — EPIC-042F/G (`2026-12-06`)
+
+- **Main Animated Video v2 (`8` phần):** `long/en/produce/VP-026_en/build/pilot01-weekend-plans.mkv` (`sha256_12: fca566125e24`, `218.80 s` video / `218.92 s` audio, `6564` frames, `30 fps`, `1920×1080`, `BT.709`, `48 kHz`, `48.5 MiB`, `AU-1: -14.3 LUFS PASS`, `AU-2: -1.3 dBTP PASS`, `AU-4: none PASS`, `AU-5: 0.00 s PASS`, `video-sound` `50/50` cảnh `0` khoảng lặng).
+- **Passive Listening Companion v2 (`PL-01`):** `long/en/produce/VP-026_en/build/pilot01_passive_listening.mkv` (`sha256_12: 3c6c096396bf`, `124.02 s`, `3718` frames, `30 fps`, `1920×1080`, `BT.709`, `48 kHz`, `15.4 MiB`, `AU-1: -14.6 LUFS PASS`, `AU-2: -2.5 dBTP PASS`, `Intro + Pass 1 (10 lượt) + Pass 2 (10 lượt) + Outro`).
+- **Companion Booklet v2 (`BK-01..06`):** `booklet/dist/` (`6` PNG `1200×1700` full-bleed + `booklet.pdf` lossless + `index.html` responsive).
+- **Rà độc lập từng giây (`Round 1 -> Fix -> Round 2`):** Round 1 (`166750be`) phát hiện `11` lỗi chặn / `9` lỗi vừa / `3` lỗi nhẹ; đã sửa toàn bộ (thêm giọng `TPL-02/03`, `Pass 1/Pass 2`, `TPL-04` dải dưới, cân bằng `norm_gemma_*` + mép alpha + `cap_speaking/listening` quay vào, `BT.709` + `AU-2`, `fill_blank` đồng bộ `BK-06`). Round 2 (`5fee2380`) soi `100%` (`19` sheet + `3` storyboard Main, `11` sheet PL-01, `6` trang + `index.html` Booklet) -> **`PASS` (`0` lỗi chặn/vừa/nhẹ)**; ghi chú artwork của Owner: `BK-02` Panel 3 đuôi thoại vẫn trỏ sang Gemma (tranh AI gốc), `BK-05` Rio đã được Owner duyệt giữ nguyên (`2026-12-05`). Chờ Owner kiểm điện thoại, nghe tai và YouTube Studio End Screen (`HG-2`/`HG-3`).

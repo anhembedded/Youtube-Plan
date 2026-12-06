@@ -3,11 +3,11 @@
   "project": "VP-026",
   "name": "pilot01-weekend-plans",
   "lang": "en",
-  "built_at": "2026-12-04T08:26:52Z",
+  "built_at": "2026-12-06T04:19:58Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/timeline.json",
-      "sha256_12": "0f83f56f17ac"
+      "sha256_12": "50c1d564d8a9"
     },
     "project": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/project.json",
@@ -77,6 +77,150 @@
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/MF-11_cafe-until-next-time.jpg",
       "sha256_12": "2b496ef7d8d8"
     },
+    "asset:produce/VP-026_en/plates_render/video/TPL-01.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-01.png",
+      "sha256_12": "faaac3d0cff1"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-06.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-06.png",
+      "sha256_12": "b6a3fccbb2df"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-08.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-08.png",
+      "sha256_12": "c8858cc93d57"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-05_question.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-05_question.png",
+      "sha256_12": "3296a37d5baf"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-05_hold.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-05_hold.png",
+      "sha256_12": "9c4162ae88af"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-05_one_natural_reply.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-05_one_natural_reply.png",
+      "sha256_12": "a893e07781cf"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-02_01.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-02_01.png",
+      "sha256_12": "4e8d9b25ded6"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_01_pass_2_transcript.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_01_pass_2_transcript.png",
+      "sha256_12": "bc8f997a1415"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-02_02.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-02_02.png",
+      "sha256_12": "bf78b608ca44"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_02_pass_2_transcript.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_02_pass_2_transcript.png",
+      "sha256_12": "aaed752a8686"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-02_03.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-02_03.png",
+      "sha256_12": "6bf942bf1f7c"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_03_pass_2_transcript.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_03_pass_2_transcript.png",
+      "sha256_12": "5cfb175108d5"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-02_04.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-02_04.png",
+      "sha256_12": "505b283c2c61"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_04_pass_2_transcript.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_04_pass_2_transcript.png",
+      "sha256_12": "236b4486da84"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-02_05.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-02_05.png",
+      "sha256_12": "c79601c739ed"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_05_pass_2_transcript.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_05_pass_2_transcript.png",
+      "sha256_12": "a613fda7d5f8"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_01_pass_1_clean.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_01_pass_1_clean.png",
+      "sha256_12": "81fde3a2ebb8"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_01_question.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_01_question.png",
+      "sha256_12": "a3b8b946524c"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_01_hold.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_01_hold.png",
+      "sha256_12": "2c56b739de17"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_01_answer_reveal.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_01_answer_reveal.png",
+      "sha256_12": "02fac27ea8be"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_02_pass_1_clean.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_02_pass_1_clean.png",
+      "sha256_12": "f0061eba6463"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_02_question.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_02_question.png",
+      "sha256_12": "7379505cfd9b"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_02_hold.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_02_hold.png",
+      "sha256_12": "3daacc078d11"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_02_answer_reveal.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_02_answer_reveal.png",
+      "sha256_12": "60192a55f884"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_03_pass_1_clean.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_03_pass_1_clean.png",
+      "sha256_12": "3eb09a92df48"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_03_question.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_03_question.png",
+      "sha256_12": "46e240030fd6"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_03_hold.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_03_hold.png",
+      "sha256_12": "672a544006ce"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_03_answer_reveal.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_03_answer_reveal.png",
+      "sha256_12": "c47541701d54"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_04_pass_1_clean.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_04_pass_1_clean.png",
+      "sha256_12": "e772eb94bb85"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_04_question.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_04_question.png",
+      "sha256_12": "f15160e69e98"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_04_hold.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_04_hold.png",
+      "sha256_12": "9f404ee23fb1"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_04_answer_reveal.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_04_answer_reveal.png",
+      "sha256_12": "147c0bce568c"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-03_05_pass_1_clean.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-03_05_pass_1_clean.png",
+      "sha256_12": "15e36507b939"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_05_question.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_05_question.png",
+      "sha256_12": "bae391e17b34"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_05_hold.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_05_hold.png",
+      "sha256_12": "8f80f7795ae3"
+    },
+    "asset:produce/VP-026_en/plates_render/video/TPL-04_05_answer_reveal.png": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/plates_render/video/TPL-04_05_answer_reveal.png",
+      "sha256_12": "806e6c6875fa"
+    },
     "asset:../../assets/audio/lines/T01a_gemma_b01_ready.mp3": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T01a_gemma_b01_ready.mp3",
       "sha256_12": "145a2ffe4b7f"
@@ -141,45 +285,45 @@
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T15_cap_b07_talking.mp3",
       "sha256_12": "f209f45ae41b"
     },
-    "asset:../../assets/audio/lines/T18_gemma_rec1_friday.mp3": {
-      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T18_gemma_rec1_friday.mp3",
-      "sha256_12": "791f5fd1223e"
-    },
     "asset:../../assets/audio/lines/R01_ans_something_came_up.mp3": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/R01_ans_something_came_up.mp3",
       "sha256_12": "f9504e4a6b4b"
-    },
-    "asset:../../assets/audio/lines/T19_gemma_rec2_anotherday.mp3": {
-      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T19_gemma_rec2_anotherday.mp3",
-      "sha256_12": "1117a1233b7d"
     },
     "asset:../../assets/audio/lines/R02_ans_rain_check.mp3": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/R02_ans_rain_check.mp3",
       "sha256_12": "81561b533ff4"
     },
-    "asset:../../assets/audio/lines/T20_cap_rec3_whatdoyouendup.mp3": {
-      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T20_cap_rec3_whatdoyouendup.mp3",
-      "sha256_12": "460741790044"
-    },
     "asset:../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/R03_ans_ended_up_pajamas.mp3",
       "sha256_12": "ce9358bf50e3"
-    },
-    "asset:../../assets/audio/lines/T21_gemma_rec4_satcafe.mp3": {
-      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T21_gemma_rec4_satcafe.mp3",
-      "sha256_12": "7217da527fd9"
     },
     "asset:../../assets/audio/lines/R04_ans_pretty_chill.mp3": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/R04_ans_pretty_chill.mp3",
       "sha256_12": "70feb9905b72"
     },
-    "asset:../../assets/audio/lines/T22_gemma_rec5_flexible.mp3": {
-      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T22_gemma_rec5_flexible.mp3",
-      "sha256_12": "82ff28a164f9"
-    },
     "asset:../../assets/audio/lines/R05_ans_play_it_by_ear.mp3": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/R05_ans_play_it_by_ear.mp3",
       "sha256_12": "4e32b3f99342"
+    },
+    "asset:../../assets/audio/lines/T18_gemma_rec1_friday.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T18_gemma_rec1_friday.mp3",
+      "sha256_12": "791f5fd1223e"
+    },
+    "asset:../../assets/audio/lines/T19_gemma_rec2_anotherday.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T19_gemma_rec2_anotherday.mp3",
+      "sha256_12": "1117a1233b7d"
+    },
+    "asset:../../assets/audio/lines/T20_cap_rec3_whatdoyouendup.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T20_cap_rec3_whatdoyouendup.mp3",
+      "sha256_12": "460741790044"
+    },
+    "asset:../../assets/audio/lines/T21_gemma_rec4_satcafe.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T21_gemma_rec4_satcafe.mp3",
+      "sha256_12": "7217da527fd9"
+    },
+    "asset:../../assets/audio/lines/T22_gemma_rec5_flexible.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T22_gemma_rec5_flexible.mp3",
+      "sha256_12": "82ff28a164f9"
     },
     "asset:../../assets/audio/lines/T16_gemma_b08_lunch.mp3": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T16_gemma_b08_lunch.mp3",
@@ -200,16 +344,60 @@
     "asset:../../assets/audio/lines/T25_gemma_end_laugh.mp3": {
       "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/lines/T25_gemma_end_laugh.mp3",
       "sha256_12": "7e6abd8c1bf5"
+    },
+    "asset:../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3",
+      "sha256_12": "86e8e0a5b463"
+    },
+    "asset:../../assets/audio/sfx/SFX-02_phone-ping.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-02_phone-ping.mp3",
+      "sha256_12": "b0265fa88941"
+    },
+    "asset:../../assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3",
+      "sha256_12": "0e230c883c60"
+    },
+    "asset:../../assets/audio/sfx/SFX-07_door-knock-chime_take2.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-07_door-knock-chime_take2.mp3",
+      "sha256_12": "a6d729d6b583"
+    },
+    "asset:../../assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3",
+      "sha256_12": "54411862c50d"
+    },
+    "asset:../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+      "sha256_12": "2ce0a5dafacc"
+    },
+    "asset:../../assets/audio/sfx/SFX-04_rain-window_take2.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-04_rain-window_take2.mp3",
+      "sha256_12": "81be67d36fd0"
+    },
+    "asset:../../assets/audio/sfx/SFX-05_cafe-ambience_take2.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-05_cafe-ambience_take2.mp3",
+      "sha256_12": "9a30cc412428"
+    },
+    "asset:../../assets/audio/sfx/SFX-06_street-market_take2.mp3": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/audio/sfx/SFX-06_street-market_take2.mp3",
+      "sha256_12": "1b78f51639e2"
+    },
+    "asset:../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3": {
+      "file": "Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+      "sha256_12": "144fcd425185"
+    },
+    "register": {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/asset-register.md",
+      "sha256_12": "765dcc1fc96b"
     }
   },
   "output": {
     "file_name": "pilot01-weekend-plans.mkv",
     "kept_in_repo": false,
-    "size_bytes": 68229358,
-    "duration_s": 162.933,
-    "integrated_lufs": -14.2,
-    "true_peak_db": -0.3,
-    "sha256_12": "53dc2a8e19fd",
+    "size_bytes": 49064293,
+    "duration_s": 218.8,
+    "integrated_lufs": -14.9,
+    "true_peak_db": -0.5,
+    "sha256_12": "5b793b7cb713",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,
@@ -217,7 +405,7 @@
       "default": true,
       "language": "eng",
       "srt_file": "pilot01-weekend-plans.srt",
-      "srt_sha256_12": "506e85692fb9"
+      "srt_sha256_12": "12059eee264d"
     }
   },
   "checks": {
@@ -225,8 +413,6 @@
       "AU-2"
     ],
     "review": [
-      "AU-4",
-      "TX-1",
       "TX-2",
       "DL-4",
       "DL-5",

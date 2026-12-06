@@ -87,8 +87,11 @@ class Amn15BookletBuilder(BookletBuilder):
         return (
             "<!doctype html><html lang='en'><head><meta charset='utf-8'>"
             "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+            "<link rel='preconnect' href='https://fonts.googleapis.com'>"
+            "<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Nunito+Sans:wght@600;700&display=swap'>"
             f"<title>{esc(title)}</title>"
-            "<style>body{margin:0;background:#F3E9D9;color:#29242D;font-family:system-ui,sans-serif;}"
+            "<style>body{margin:0;background:#F3E9D9;color:#29242D;font-family:'Nunito Sans',system-ui,sans-serif;}"
+            "h1{font-family:'Kalam',cursive;margin:4px 0 0;}"
             ".wrap{max-width:760px;margin:0 auto;padding:20px 14px 48px;}"
             ".top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;}"
             ".btn{background:#AC557E;color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:700;}"

@@ -62,7 +62,12 @@
       "alpha_mode": "rgba_cutout",
       "resize_policy": "nine_slice",
       "anchor": "center",
-      "safe_text_area": [0.08, 0.14, 0.92, 0.86],
+      "safe_text_area": [
+        0.08,
+        0.14,
+        0.92,
+        0.86
+      ],
       "pilot01_required": true,
       "status": "pending_imagegen"
     },
@@ -73,7 +78,12 @@
       "alpha_mode": "rgba_cutout",
       "resize_policy": "stretch",
       "anchor": "center",
-      "safe_text_area": [0.10, 0.18, 0.90, 0.82],
+      "safe_text_area": [
+        0.1,
+        0.18,
+        0.9,
+        0.82
+      ],
       "pilot01_required": true,
       "status": "pending_imagegen"
     },
@@ -84,8 +94,18 @@
       "alpha_mode": "rgba_cutout",
       "resize_policy": "contain",
       "anchor": "center",
-      "photo_cutout_area": [0.08, 0.08, 0.92, 0.78],
-      "safe_text_area": [0.10, 0.81, 0.90, 0.95],
+      "photo_cutout_area": [
+        0.08,
+        0.08,
+        0.92,
+        0.78
+      ],
+      "safe_text_area": [
+        0.1,
+        0.81,
+        0.9,
+        0.95
+      ],
       "pilot01_required": true,
       "status": "pending_imagegen"
     },
@@ -96,7 +116,12 @@
       "alpha_mode": "rgba_cutout",
       "resize_policy": "contain",
       "anchor": "center",
-      "safe_text_area": [0.10, 0.24, 0.90, 0.90],
+      "safe_text_area": [
+        0.1,
+        0.24,
+        0.9,
+        0.9
+      ],
       "pilot01_required": true,
       "status": "pending_imagegen"
     },
@@ -124,7 +149,7 @@
       "id": "kit-gemma-scrapbook",
       "category": "05_character_kits",
       "character_id": "gemma",
-      "file": "05_character_kits/gemma/gemma_kit_sheet.png",
+      "file": "../characters/gemma/kits/gemma_kit_sheet.png",
       "alpha_mode": "rgba_cutout",
       "resize_policy": "contain",
       "anchor": "center",
@@ -135,7 +160,7 @@
       "id": "kit-cap-dark-academia",
       "category": "05_character_kits",
       "character_id": "cap",
-      "file": "05_character_kits/cap/cap_kit_sheet.png",
+      "file": "../characters/cap/kits/cap_kit_sheet.png",
       "alpha_mode": "rgba_cutout",
       "resize_policy": "contain",
       "anchor": "center",
@@ -149,7 +174,12 @@
       "alpha_mode": "rgba_cutout",
       "resize_policy": "nine_slice",
       "anchor": "bottom_center",
-      "safe_text_area": [0.06, 0.18, 0.94, 0.84],
+      "safe_text_area": [
+        0.06,
+        0.18,
+        0.94,
+        0.84
+      ],
       "pilot01_required": true,
       "status": "pending_imagegen"
     },
@@ -162,6 +192,32 @@
       "anchor": "bottom_center",
       "pilot01_required": true,
       "status": "pending_imagegen"
+    },
+    {
+      "id": "paper-cream-strip-medium",
+      "category": "01_paper_surfaces",
+      "file": "01_paper_surfaces/paper_cream_strip_medium.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "nine_slice",
+      "anchor": "center",
+      "safe_text_area": [
+        0.08,
+        0.14,
+        0.92,
+        0.86
+      ],
+      "pilot01_required": true,
+      "status": "ready"
+    },
+    {
+      "id": "brand-the-corner-stories",
+      "category": "08_brand_identity",
+      "file": "08_brand_identity/masthead_the_corner_stories.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "top_left",
+      "pilot01_required": true,
+      "status": "ready"
     },
     {
       "id": "brand-the-corner-notebook",

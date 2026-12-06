@@ -8,10 +8,10 @@
 - **Ngôn ngữ:** Tiếng Anh (English)
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language — **No Vietnamese Narration** `CH-2`)
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-03
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.1` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum, 04 v1.2` · `LAST_VALIDATED: 2026-12-03`
+- **Ngày lập:** 2026-12-05
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.2` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum, 04 v1.3` · `LAST_VALIDATED: 2026-12-05`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 `REVISED v2.1` *(giữ nguyên `100%` nguyên văn `B01–B08` khớp file `VO-L01..L03` đã thu; bổ sung `B07b Comic Recall` & `B09 Episode Closure` -> `VO-L04`)*
+- **Trạng thái:** 🟡 `SYNCED v2.2` *(đồng bộ `episode-learning.json` (`3` sản phẩm: Main Video `8` phần, Booklet `BK-01..06`, Passive Listening `PL-01` `2` lượt), giữ nguyên `100%` file giọng ElevenLabs đã thu)*
 
 ---
 

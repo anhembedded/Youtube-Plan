@@ -1,0 +1,231 @@
+{
+  "previews": [
+    {
+      "file": "your-turn-pilot01.mp4",
+      "bytes": 1444859,
+      "sha256": "b59d30ee3d29c67a5d5a8be344af0dbe937f56dc7d2ff772e05ac7034992f8bc",
+      "duration_sec": 15.000833,
+      "video": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "24/1",
+          "nb_read_frames": "360"
+        }
+      ],
+      "rows": [
+        {
+          "frame": "TPL-05_question",
+          "duration_sec": 3.07
+        },
+        {
+          "frame": "TPL-05_hold",
+          "duration_sec": 7.0
+        },
+        {
+          "frame": "TPL-05_one_natural_reply",
+          "duration_sec": 4.930833333333333
+        }
+      ],
+      "colour": {
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709",
+        "color_range": "tv"
+      },
+      "lufs": -14.6,
+      "true_peak_dbtp": -1.5,
+      "stream_duration_sec": {
+        "video": 15.0,
+        "audio": 15.000833
+      }
+    },
+    {
+      "file": "passive-listening-pilot01.mp4",
+      "bytes": 2277694,
+      "sha256": "ed8dfab3255c4b9d75f8c18e5cbd40ff9a2c7d9397faa8198bb61440435ec4fa",
+      "duration_sec": 18.378042,
+      "video": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "24/1",
+          "nb_read_frames": "441"
+        }
+      ],
+      "rows": [
+        {
+          "frame": "PL-01_01",
+          "duration_sec": 2.38
+        },
+        {
+          "frame": "PL-01_02",
+          "duration_sec": 1.5100000000000002
+        },
+        {
+          "frame": "PL-01_03",
+          "duration_sec": 1.73
+        },
+        {
+          "frame": "PL-01_04",
+          "duration_sec": 1.1560208333333328
+        },
+        {
+          "frame": "PL-01_05",
+          "duration_sec": 3.603
+        },
+        {
+          "frame": "PL-01_06",
+          "duration_sec": 1.5100000000000002
+        },
+        {
+          "frame": "PL-01_07",
+          "duration_sec": 1.73
+        },
+        {
+          "frame": "PL-01_08",
+          "duration_sec": 1.1560208333333328
+        },
+        {
+          "frame": "PL-01_09",
+          "duration_sec": 3.603
+        }
+      ],
+      "colour": {
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709",
+        "color_range": "tv"
+      },
+      "lufs": -14.8,
+      "true_peak_dbtp": -1.5,
+      "stream_duration_sec": {
+        "video": 18.375,
+        "audio": 18.378042
+      }
+    },
+    {
+      "file": "notebook-summary-endscreen-pilot01.mp4",
+      "bytes": 4118927,
+      "sha256": "0a8f803c6d3e9da89ef3213612c365c14d9098568b93141c8545425a38ac8756",
+      "duration_sec": 41.583333,
+      "video": [
+        {
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "24/1",
+          "nb_read_frames": "998"
+        }
+      ],
+      "rows": [
+        {
+          "frame": "TPL-02_01",
+          "duration_sec": 3.5070208333333333
+        },
+        {
+          "frame": "TPL-02_02",
+          "duration_sec": 3.724
+        },
+        {
+          "frame": "TPL-02_03",
+          "duration_sec": 5.87
+        },
+        {
+          "frame": "TPL-02_04",
+          "duration_sec": 3.1529791666666664
+        },
+        {
+          "frame": "TPL-02_05",
+          "duration_sec": 3.31
+        },
+        {
+          "frame": "TPL-06",
+          "duration_sec": 10
+        },
+        {
+          "frame": "TPL-08",
+          "duration_sec": 12
+        }
+      ],
+      "colour": {
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709",
+        "color_range": "tv"
+      },
+      "lufs": -15.0,
+      "true_peak_dbtp": -1.2,
+      "stream_duration_sec": {
+        "video": 41.583333,
+        "audio": 41.568979
+      }
+    }
+  ],
+  "sentence_cuts": {
+    "source": "T02_cap_b02_raincheck.mp3",
+    "method": "silencedetect -33dB / 0.10s; switch at silence midpoint",
+    "cuts_sec": [
+      2.38,
+      3.89,
+      5.62
+    ],
+    "ear_review": "Pending Human Gate"
+  },
+  "assets": [
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/plates/TPL-02_01.png",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/plates/TPL-02_02.png",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/plates/TPL-02_03.png",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/plates/TPL-02_04.png",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/plates/TPL-02_05.png",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/plates/TPL-06.png",
+      "pixels": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "file": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/plates/TPL-08.png",
+      "pixels": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "booklet": {
+    "pages": 6,
+    "pdf_bytes": 30831001
+  },
+  "end_screen_studio": "Pending validation on actual Studio timeline; no upload performed",
+  "normalization": "Measured two-pass EBU R128 normalization; Notebook excerpt final correction +0.4 dB with sample limiter; final AAC measured against -14 +/-1 LUFS and <=-1 dBTP."
+}
