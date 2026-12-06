@@ -47,7 +47,7 @@
 
 ## Resume
 
-- **Last verified result:** Bản motion B dài 45.502 s, audio khớp A, đã dựng năm clip A/B thực. [Chỉ đạo theo shot và kiểm tra](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md).
-- **Unchecked criteria:** Ghi nhận kiểm nghe trực tiếp và phụ đề trên thiết bị thật ở phần QC chung.
-- **Gate:** Owner duyệt B ngày 2026-12-06. [Bằng chứng duyệt hướng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md#owner-duyệt-hướng-chuyển-động).
-- **Next action:** Dùng B làm mốc cho phần truyện còn lại khi tiếp tục EPIC-042. Chuyển kết quả duyệt cho 043C.
+- **Last verified result:** Đã render bản cinematic 45.502 s và A/B có tiếng. Vidkit báo timeline 0 lỗi, giữ 7 cue thoại. [Chỉ đạo, kết quả và file](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md).
+- **Unchecked criteria:** Owner xem và nghe bản triển khai sau B trên video, nhất là gag nước hoa và nhịp ping.
+- **Gate:** Owner đã duyệt hướng motion của B trước triển khai. Bản cinematic mới là phiên bản kế tiếp để duyệt.
+- **Next action:** Ghi phản hồi trên đúng hash bản cinematic, đối chiếu với 043C.

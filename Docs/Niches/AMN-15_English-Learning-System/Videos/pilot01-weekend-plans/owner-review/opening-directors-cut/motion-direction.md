@@ -52,3 +52,38 @@ B cuối có SHA-256 rút gọn `928154bdde18`, A là `87588aa35d02`. Kiểm byt
 ## Owner duyệt hướng chuyển động
 
 **2026-12-06 — B được duyệt.** Owner xác nhận trong chat “B ok nhé” sau khi nhận clip A/B năm cảnh và bản B toàn opening. File được tham chiếu là `opening-motion-B.mp4`, SHA-256 rút gọn `928154bdde18`, 45.502 s. Cổng duyệt hướng chuyển động của opening đã đạt theo mục 6 của spec. Dùng B làm mốc cho hướng chuyển động ở các cảnh truyện còn lại. Việc dùng preset dust ở vùng xịt là cấu hình đã thử; gap preset tùy chỉnh vẫn được lưu với bằng chứng mã.
+
+
+## Nâng cấp bản sản xuất sau B
+
+Mốc dựng và thoại giữ như B. Các lớp dưới đây nằm trong timeline opening. Nguồn hình người và bối cảnh dùng master đã duyệt.
+
+| Cảnh | Triển khai trên timeline |
+| --- | --- |
+| Friday Street | Push-in 1.055, 22 hạt bụi trong vùng nắng và light sweep nhẹ. Ambience phố và nhạc vào riêng từ đầu. |
+| Bathroom Exit | Camera dịch theo hướng Gemma đi, zoom 1.04 → 1.065. Hơi phòng tắm dùng 12 hạt mờ ở phần cửa bên trái và alpha sáng trong 1.34 s. Cửa và bước chân vào ở 3.00 s. |
+| Outfit Chaos | Giữ 1 → 2 → 3 ô đầy khung. Dấu hỏi ở ô đầu, SWISH đi với tay quăng và tiếng vải ở ô hai, radial ngắn ở ô ba khi tìm được đồ. |
+| Glasses | Ánh phản xạ alpha ở gọng trong 0.5 s. Sparkle 0.45 s cạnh cue click. |
+| Cheek Star | Sparkle co nhẹ trong 0.38 s đi với tiếng tap. Giữ ảnh cận ổn định để thấy tay và sao. |
+| Lipstick | Punch-in 1.052 và tiếng son chạm túi. |
+| Bag Strap | Cận nhấc dây bên tủ đi với tiếng kéo vật liệu. Tranh có một trạng thái tay/dây. |
+| Perfume | Hai take xịt, 13 và 24 hạt preset opening-spritz, 5 rồi 8 nét phun alpha đặt ngay đầu vòi. Dừng hiệu ứng trong reaction hold 1.3 s. Tiếng cười Jessica dẫn sang payoff. |
+| Hero Mirror | Punch-in 1.075 ở đầu rồi settle về 1.025. Radial, sparkle và vùng sáng trên đồ phản chiếu lên theo accent rồi rút. |
+| Watch | Điều hướng camera về cổ tay và giữ bảng 5:55 theo cue. Nhịp chuyển động nhỏ nhường chỗ cho Gemma. |
+| Phone Ping | Ping 29.318 s, nhạc ngắt. Ánh điện thoại 0.46 s và nét focus 0.44 s tắt trước “Huh? A text?”. |
+| Cap Work Issue | Hai vùng sáng alpha ở laptop và đèn bàn. Giữ vignette nền, bụi vùng đèn và bàn phím dẫn trước cut. Nền phòng 4.73 s ở mức thấp. |
+| Phone Split | Wipe 0.16 s vào hai khung. Ánh nhẹ ở phía Cap trong lượt xin dời lịch, sau đó rút. |
+| Gemma Replies | Bỏ camera move. Giữ 1.15 s từ cuối take Cap đến đầu take Gemma và 1.05 s sau cue Gemma. |
+
+Mô-đun thực dùng gồm particles / ParticleField, effect / LightSweep + Glow + Vignette, comic-fx / radial + gloom, comic-manpu, comic-sfx, FX-01 alpha và key opacity, chuyển cảnh FX-11/FX-13, camera frame/move và các track thoại/BGM/SFX. Bố cục dùng crop giữ tỷ lệ và split đã duyệt.
+
+**VK-133** truyền preset từ NichePack qua JsonNichePackLoader, timeline_wiring và SceneFileReader.read_data đến intent_wiring.resolve_particle_presets. Test hồi quy fail ở trình nạp khóa trên bản cũ và pass với preset tùy chỉnh cùng dust mặc định trên bản sửa. Chỉ AMN-15 khai báo hai preset mới. Gap còn lại là emitter tự bám vòi đang di chuyển. Opening dùng field khu trú và nét alpha có thời điểm độc lập.
+
+
+### Bằng chứng render và kiểm thử
+
+- Opening 1080p/30 có BGM, 7 cue thoại gốc, SFX và 9 cue phụ đề. Timeline 45.385 s, 73 clip, 0 lỗi. MP4 phát lại 45.502 s, SHA-256 rút gọn 874793ae7aea, đo −13.8 LUFS và −1.8 dBTP.
+- Bản so sánh toàn đoạn có B đã duyệt bên trái và bản triển khai mới bên phải, dùng mix mới. Bản 480p giữ phụ đề rời để kiểm ở màn hình nhỏ. Các khoảng nghỉ ở SC-V05 trong báo cáo video-sound là khoảng trước câu đáp và đoạn giữ hình kết.
+- Kiểm lớp ở các mốc kính, hai lần xịt, ping, laptop và split bằng video-frame --info. Xem ảnh trích từ render, gồm chuỗi 3 fps của các nhịp xịt và khoảng giữ phản ứng. Review độc lập VK-133 chạy 9 test FX và integration, không thấy lỗi chặn. Review ghi nhận nét xịt cần chuyển gần vòi, đã chỉnh và render lại. Suite project chạy 38 unit và 371 module test, đều qua.
+- File dưới thư mục build/motion-review của project opening gồm opening-cinematic-production.mp4, opening-production-A-vs-B.mp4 và opening-cinematic-phone.mp4. File tham chiếu trước nâng cấp là production-before-B.mp4, SHA-256 rút gọn 928154bdde18.
+- Phần cần Owner đánh giá trên clip là độ rõ của hai lần xịt, nhịp khoảng lặng và khả năng nghe thoại với Foley trên loa điện thoại. Đoạn dây túi diễn như nhấc dây vì artwork chỉ có một trạng thái. Cảnh ping giữ biểu cảm của master đã được giao.

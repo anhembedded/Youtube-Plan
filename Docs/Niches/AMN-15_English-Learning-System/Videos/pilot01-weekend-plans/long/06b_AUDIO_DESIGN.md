@@ -68,3 +68,20 @@ Warm cheerful indie acoustic guitar and gentle marimba outro jingle for a friend
 | `T01b` (1.638 s) | 0.000–0.205 s đầu file | Tính phần đệm có sẵn khi canh đuôi ping trước “Huh?”. |
 | `T02` (6.776 s) | 3.720–4.119 s và 5.416–5.831 s | Nghe để xác nhận khoảng sau “at work” trước khi cắt từ laptop sang Cap với điện thoại. |
 | `T03` (3.603 s) | 0.000–0.230 s đầu file; 0.927–1.235 s và 1.860–2.239 s trong take | Giữ khoảng ngập ngừng trong take khi thử hold trên mặt Gemma. Canh khoảng trước “Oh” từ lúc tiếng Cap dứt tới âm thoại thật của Gemma. |
+
+
+## Opening · Audio triển khai cho bản Cinematic Motion Comic
+
+Giữ ba take Gemma đầu và bốn take thoại qua điện thoại từ bản đã duyệt. Các mốc lấy theo timeline opening.
+
+| Beat | Cue và thời điểm |
+| --- | --- |
+| Phố và cửa phòng tắm | Ambience và BGM từ 0.00 s. Cửa cùng bước chân vào 3.00 s. |
+| Thử đồ | Móc áo 4.52 s, tiếng vải 6.19 s, SWISH vào theo tay quăng. Câu Gemma tìm được đồ vào 7.99 s. |
+| Phụ kiện | Kính 10.61 s, chạm sao 11.79 s, son 13.30 s, kéo dây 14.49 s. |
+| Nước hoa | Hai tiếng xịt có điểm lên tiếng khoảng 16.34 và 17.17 s. Ngắt BGM 17.97–19.27 s. Take cười Jessica bắt đầu 19.39 s. |
+| Hero, đồng hồ, ping | Accent 23.09 s, bước chân 26.47 s và ping 29.318 s. Nhạc rút ở ping. Khoảng trước “Huh?” là 0.50 s. |
+| Cap và split | Bàn phím vào 31.756 s trước cut. Room tone bắt đầu 31.956 s và rút trước split. Nhấn laptop dứt trước thoại Cap ở 32.806 s. |
+| Gemma đáp | Giữ khoảng nghỉ điện thoại và phần đuôi câu. File thoại của hai nhân vật dùng nguyên take đã giao. |
+
+[Chỉ đạo và lớp hình theo shot](../owner-review/opening-directors-cut/motion-direction.md)

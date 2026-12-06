@@ -42,3 +42,12 @@
 | VA-133 | Opening layout `montage/outfit-dynamic-escalation.jpg` | Aspect-preserving crop from Owner outfit triptych | In-house | 2026-12-06 |
 | VA-134 | Opening layout `montage/perfume-dynamic-setup.jpg` | Aspect-preserving crop from Owner perfume triptych | In-house | 2026-12-06 |
 | VA-135 | Opening layout `montage/perfume-dynamic-reaction.jpg` | Aspect-preserving crop from Owner perfume triptych | In-house | 2026-12-06 |
+| VA-136 | Local FX plate `montage/fx-bath-halo.png` | Procedural alpha overlay for BATH-HALO | In-house | 2026-12-06 |
+| VA-137 | Local FX plate `montage/fx-glasses-glint.png` | Procedural alpha overlay for GLASSES-GLINT | In-house | 2026-12-06 |
+| VA-138 | Local FX plate `montage/fx-hero-costume.png` | Procedural alpha overlay for HERO-COSTUME | In-house | 2026-12-06 |
+| VA-139 | Local FX plate `montage/fx-phone-glow.png` | Procedural alpha overlay for PHONE-GLOW | In-house | 2026-12-06 |
+| VA-140 | Local FX plate `montage/fx-cap-lamp-error.png` | Procedural alpha overlay for CAP-LAMP-ERROR | In-house | 2026-12-06 |
+| VA-141 | Local FX plate `montage/fx-cap-split-focus.png` | Procedural alpha overlay for CAP-SPLIT-FOCUS | In-house | 2026-12-06 |
+| VA-142 | Local FX plate `montage/fx-spritz-strokes-1.png` | Procedural alpha overlay for SPRITZ-STROKES-1 | In-house | 2026-12-06 |
+| VA-143 | Local FX plate `montage/fx-spritz-strokes-2.png` | Procedural alpha overlay for SPRITZ-STROKES-2 | In-house | 2026-12-06 |
+| VA-144 | Room tone `../../../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3` | Shared project SFX library | See shared audio README | 2026-12-06 |

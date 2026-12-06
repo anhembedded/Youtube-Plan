@@ -320,7 +320,7 @@ Saturday late afternoon or warm golden hour back at The Corner Café, friendly e
 
 Bản mở rộng phần Gemma do Owner đề xuất có shot, ảnh tham chiếu và kế hoạch riêng trong [Opening Director’s Cut — Gemma’s Friday Evening](06a_OPENING_DIRECTORS_CUT_BRIEF.md).
 
-[Chỉ đạo chuyển động và audit Vidkit theo shot](../owner-review/opening-directors-cut/motion-direction.md) áp dụng cho bản thử 45.385 s. Các mốc kể dưới đây vẫn là tài liệu dựng gốc. Bản A/B giữ thời lượng theo quyết định Owner.
+[Chỉ đạo chuyển động và audit Vidkit theo shot](../owner-review/opening-directors-cut/motion-direction.md) áp dụng cho bản thử 45.385 s. Mục “Nâng cấp bản sản xuất sau B” ghi các lớp hạt, ánh sáng cục bộ, comic FX, camera và SFX đã đưa vào timeline. Các mốc kể dưới đây giữ làm tài liệu dựng gốc.
 
 ### 5.1. Opening Director’s Cut — `S01–S03`
 
