@@ -136,6 +136,8 @@ Mỗi luật có một test unit tên `test_vk165_tl<nn>_…`. Giản đồ bắ
 
 - **Điều chỉnh khi cài (EPIC-041C):** (1) đo âm thanh bằng `FfprobeAudioProbe` (lớp mới của `media`, `MediaProbe` không đòi luồng hình) vì `FfprobeProbe` từ chối tệp chỉ có tiếng; (2) phần phân tích (đọc, kiểm sổ, đo, giải, kiểm) tách thành `TimelineAnalyst` để `video-timeline` liệt kê hết lỗi mà không dựng cảnh; (3) tên chuyển cảnh trong gói: gói chưa có bảng tên, nên `project` đưa duy nhất tên `default` (= `join` của gói) cho `EditDefaults.transitions`, còn clip có thể ghi `[fx, giây]`; (4) sổ tài sản: `BGM-nn` phải có hàng trong sổ (khác `SFX-nn` dùng chung), ảnh, video nguồn và tệp thoại phải có tệp trong sổ; (5) `video-make` bỏ bước phụ đề của đường cũ.
 
+Với dự án timeline, `particle_presets` trong `Docs/Niches/<niche>/pack.json` đi qua trình đọc gói vào bước resolve lớp hạt (VK-133). Preset dựng sẵn như `dust` giữ cấu hình mặc định khi không được ghi đè. Regression test `test_vk133_timeline_reads_niche_preset_without_changing_builtin` dựng một lớp cho mỗi nguồn trong cùng timeline.
+
 ### 4.8 Mang sang và bỏ (từ `scenes.json`)
 | Khóa cũ | Ở `timeline.json` |
 | :--- | :--- |
