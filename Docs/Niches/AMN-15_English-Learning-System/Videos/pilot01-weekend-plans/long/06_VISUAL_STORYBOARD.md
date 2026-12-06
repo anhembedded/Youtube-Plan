@@ -1,13 +1,13 @@
 # 06 — Storyboard Thị giác & Kế hoạch Tạo ảnh (`Visual Storyboard` — Long 16:9)
 
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 24 fps` · `vidkit.comic` · Comic-first / Master-Frame-First (`D-207`)
+- **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 30 fps` · `vidkit.timeline` + `vidkit.comic` + `Presentation CLI` (`TPL-01..08`, `PL-01`, `BK-01..06`)
 - **Ngách:** `AMN-15_English-Learning-System`
-- **Ngày sửa đổi:** `2026-12-05`
-- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.3` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214)`
+- **Ngày sửa đổi:** `2026-12-06`
+- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.4` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái đề xuất:** 🟡 `SYNCED v2.3` *(tích hợp `TPL-01..08`, `PL-01`, `BK-01..06` từ `episode-learning.json` + `PRO-014` comic motion vào `VP-026_en/timeline.json`)*
-- **Phạm vi:** `4` Phases theo audio thu thật (`~150s = 2m30s` tổng thời lượng). Giữ nguyên `100%` `MF-01..MF-10` & `VO-L01..L03` đã dựng ở `Phase 01` & `Phase 03`; chỉ gen thêm **`1` ảnh `MF-11`**, `1` block thoại ngắn `VO-L04`, và nhạc kết `AUD-END`.
+- **Trạng thái đề xuất:** 🟢 `SYNCED v2.4 (Built v2 & Round-2 Per-Second Review PASS)` *(đã dựng đủ `3` sản phẩm: Main Video `218.80 s` `fca566125e24`, Passive Listening `124.02 s` `3c6c096396bf`, Companion Booklet `6` trang; chờ Owner `HG-2`/`HG-3`)*
+- **Phạm vi:** Kiến trúc **`8` phần hoàn chỉnh (`218.80 s = 3m39s`, `50` clips trên `timeline.json`)** từ `11` Master Frames `MF-01..MF-11` đã lưu trong `assets/images/` + hệ plate `TPL-01..08` dựng từ `episode-learning.json` + `Mode B` sprite diễn xuất cho `PL-01` (`124.02 s`).
 
 > **Creative principle:** Make the comic feel alive, even when nothing is moving. Master-frame-first là cách ưu tiên hình kể chuyện hoàn chỉnh, không phải yêu cầu mọi shot phải có master trung tính, cutout hay animation.
 
@@ -103,24 +103,29 @@ Mỗi ảnh approved ghi lại ref IDs, tên output, revision, outfit ID, điể
 
 ---
 
-## 3. Shot List & Visual Generation Plan (`S01..S10`)
+## 3. Shot List & Hiệu ứng Thực tế trên Bản dựng v2 (`218.80 s`, `8` phần)
 
-| Shot | Beat / Window | Output / Mode (`VA-02`, `T5`) | Nhiệm vụ kể chuyện | Screen states & cơ chế dựng đề xuất | Tiêu chí chọn ảnh / phương án đơn giản hóa |
-|---|---|---|---|---|---|
-| `S01` | `B01` · `0:00–0:06` (6s) | `MF-01` · `NEUTRAL/A` | Gemma đã chuẩn bị sẵn, rất mong chờ buổi đi chơi. | Full bleed → crop túi/đồng hồ khi có giá trị; overlay `17:55`; `MasterFrameMotionLayer(breath)` rất nhẹ hoặc hold. | Dáng đứng, outfit và túi nhận diện rõ; không gen thêm insert đồng hồ nếu overlay đủ. |
-| `S02` | `B01` · `0:06–0:12` (6s) | `MF-02` · `NEUTRAL/A+C` | Cap gặp sự cố công việc bất ngờ. | Cut sang Cap; có thể reveal split với MF-01; error cue dựng ngoài ảnh, impact ngắn nếu cần và trước thoại CK. | Sự cố phải nhìn ra được từ tư thế/ánh mắt, không chỉ dựa vào chữ lỗi; không biến sự cố đời thường thành cảnh thảm họa. |
-| `S03` | `B02` · `0:12–0:35` (23s) | `MF-03A/B` · `NEUTRAL/A+C` | Cap thực sự muốn dời hẹn, không phải từ chối gặp Gemma. | Lần lượt Cap → Gemma → split nếu hữu ích; giữ nét mặt trong lúc CK-03/04; overlay lịch `Fri 6PM → Sat 10AM` theo nhịp hiểu nghĩa; ngắt nhạc theo 04/05. | Hai ảnh riêng cho phép kiểm soát người nói và crop. Nếu MF-02 dùng được cho Cap lúc xin lỗi, có thể bỏ MF-03B sau khi test; nếu Gemma cần phản ứng đầu khác rõ, bổ sung một frame. Không mưa trong cảnh dời lịch. |
-| `S04` | `B03` · `0:35–0:55` (20s) | `MF-04` · `COMIC_PAGE/B` | Expectation vs. reality: ăn mặc đẹp để đi chơi nhưng cuối cùng ở nhà, bất ngờ thấy dễ chịu. | Reveal panel mưa/sofa; ưu tiên visual gag kiểu tóc dự tiệc + đồ ngủ; giữ panel cuối đủ lâu. Có thể hard cut từ MF-01 sang page, không gọi là match cut nếu bố cục không khớp. | Hai panel có chức năng riêng; sofa đủ lớn để crop. Không thêm `DiagonalSplitLayer` vào đường chia đã bake. |
-| `S05` | `B04` · `0:55–1:20` (25s) | `MF-05` · `NEUTRAL/A` | Gặp lại sáng thứ Bảy, kể trải nghiệm tối qua; bầu không khí hòa thuận. | Full bleed → crop người nói/người nghe; inset tái dùng MF-04 khi thoại phù hợp CK-01/02; nhịp cuối giữ yên. | Nếu thoại mô tả nhiều chi tiết hơn MF-04, không dựng hình mâu thuẫn; chỉ thêm insert nếu thực sự thiếu nghĩa. |
-| `S06` | `B05` · `1:20–1:55` (35s) | `MF-06` · `NEUTRAL/A+C` | Gemma quá hào hứng với lịch trình; Cap bất ngờ đề xuất để mở kế hoạch. | Reveal checklist (vector) sau đó cắt/crop Cap; `DeadpanHoldLayer(1.0s)` theo câu thoại; giữ hình ổn định lúc CK-05; trở về two-shot. | Gen frame riêng nếu động tác đưa điện thoại và biểu cảm Cap khác MF-05. Không giả định crop có thể tạo pose mới. Nếu nhịp 35s thiếu diễn xuất, thêm reaction frame hoặc rút hold theo 05 được duyệt. |
-| `S07` | `B06` · `1:55–2:15` (20s) | `MF-07` · `NEUTRAL/A` | Kế hoạch thứ hai lại vỡ: gallery đóng cửa, nhưng một khả năng mới xuất hiện. | Cắt sang cửa đóng → reveal biển vector `CLOSED FOR MAINTENANCE` → phản ứng Gemma → crop hướng nhìn Cap/flags nếu đủ hình. | Đừng cho khán giả thấy rõ chợ quá sớm nếu phá reveal. Cửa đóng và biển phải rõ; nếu hướng nhìn không đủ, bổ sung insert tùy kết quả. |
-| `S08` | `B06` · `2:15–2:45` (30s) | `MF-08` · `COMIC_PAGE/B` (ưu tiên) | Hai người khám phá một trải nghiệm đáng giá ngoài kế hoạch. | Panel 1 reveal chợ; panel 2 khám phá quầy/print; panel cuối khoảnh khắc thích thú; dùng montage/cut theo thoại và SFX nền. | Phải cho thấy quá trình khám phá, không chỉ một ảnh hai người cười. Nếu page không đủ chi tiết sau crop, gen riêng panel cần thiết; nếu 05 không đòi nhiều hành động, giảm số panel. |
-| `S09` | `B07` · `2:45–3:05` (20s) | `MF-09` · `NEUTRAL/A` | Callback bằng lựa chọn của Gemma: cất điện thoại, chấp nhận để mọi thứ diễn ra tự nhiên. | Crop tay/điện thoại nếu có hình đủ rõ → full bleed hai người; giữ tĩnh cho callback CK-05 (nếu 05 có). | Art print dạng cuộn phải liên tục với MF-08. Không thêm moral caption; nếu thoại cần thấy hai trạng thái điện thoại, dùng insert tùy chọn thay vì animate tay. |
-| `S10` | `B08` · `3:05–3:40` (35s) | `MF-10` · `NEUTRAL/A+C` | Người xem vận dụng cách dời lời mời lịch sự trong ngữ cảnh mới. | POV Gemma mời ăn trưa → cue `What would you say?` → 7s free response → `One natural reply:` và một đáp mẫu từ 05. Timer/bubble dựng ngoài ảnh, không hiện đáp án trước khoảng chờ. | Camera là mắt người xem, không phải Cap xuất hiện trong cảnh. Mặt bàn đầy việc nhưng không dựa vào chữ nhỏ. Không bắt buộc người xem lặp chính xác một câu. |
+Dưới đây là toàn bộ chuỗi hình và hiệu ứng thực tế đang chạy trong `long/en/timeline.json` (`VP-026_en`, `6564` frames @ `30 fps`, `BT.709`). Toàn bộ chuyển động camera dùng `MasterFrameMotion` nội suy mượt (`frame.zoom = 1.0 → move.zoom`), cắt cảnh sạch (`hard cut`), không lạm dụng hiệu ứng chớp hoặc lắc gây rối mắt khi đọc phụ đề/plate.
 
-**Tổng thời lượng:** `6 + 6 + 23 + 20 + 25 + 35 + 20 + 30 + 20 + 35 = 220s = 3:40`.
+| Phần (`Part`) | Clip ID (`timeline.json`) | Cửa sổ thực tế (`s`) | Tài sản hiển thị (`picture`) | Hiệu ứng hình ảnh, chuyển cảnh & diễn xuất thực tế |
+| :--- | :--- | :---: | :--- | :--- |
+| **Part 1 — Episode Opening** | `V00` | `0.0–3.6` (`3.6s`) | `TPL-01` | Nền *The Corner Café* full-bleed, masthead *The Corner Stories* trên vùng mây sáng, dải giấy xé góc dưới trái (*Weekend Plans · A2–B1*), **slow push-in `1.00 → 1.03`** trên nền nhạc hiệu `OPEN_JINGLE` (`fade_out 0.8s`), không chèn bước chân. |
+| **Part 2 — Full Story (`S01..S09`)** | `V01`–`V02` (`S01`) | `3.6–9.1` (`5.5s`) | `MF-01` → `MF-01B` | `V01` (`3.6–6.6s`): Gemma háo hức lúc 5:55 PM, **zoom `1.00 → 1.08`** kèm bước chân `FX1`. `V02` (`6.6–9.1s`): cắt vào `MF-01B` khi tin nhắn tới kèm ping `FX2`, **zoom `1.00 → 1.08`**, ngắt nhạc `M1` `0.6s` trước thoại `"Huh? A text?"`. |
+| **Part 2 — Full Story** | `V03`–`V05` (`S02–S03`) | `9.1–21.6` (`12.5s`) | `MF-02` → `MF-03B` → `MF-03A` | `V03` (`9.1–12.2s`): Cap gặp lỗi đỏ trên laptop, **zoom `1.00 → 1.08`** kèm tiếng gõ phím `FX3`, giữ tới hết `"something came up at work"`. `V04` (`12.2–16.7s`): cắt sang `MF-03B` Cap gọi xin dời hẹn, **zoom `1.00 → 1.08`**. `V05` (`16.7–21.6s`): cắt sang `MF-03A` Gemma đồng ý, **zoom `1.00 → 1.08`** (không mưa). |
+| **Part 2 — Full Story** | `V06` (`S04`) | `21.6–26.2` (`4.6s`) | `MF-04` | Trang truyện 2 panel chéo (mưa đêm ngoài cửa sổ → Gemma mặc đồ ngủ ăn mì trên sofa), **push-in sâu `1.00 → 1.12`** nhấn visual gag đối lập, nền mưa `AMB1` nhẹ. |
+| **Part 2 — Full Story** | `V07`–`V08` (`S05`) | `26.2–38.0` (`11.8s`) | `MF-05A` → `MF-05` | `V07` (`26.2–27.2s`): establish mặt tiền *The Corner Café* sáng thứ Bảy, **zoom `1.00 → 1.04`**, mở nền quán `AMB2`. `V08` (`27.2–38.0s`): two-shot bàn café, **zoom `1.00 → 1.08`**, ngắt `M2` đúng trước điểm *deadpan*. |
+| **Part 2 — Full Story** | `V09` (`S06`) | `38.0–53.5` (`15.5s`) | `MF-06` | Gemma khoe lịch trình dài trên điện thoại, **zoom `1.00 → 1.08`**, giữ nhịp tĩnh cho câu *"Let's just play it by ear."* của Cap. |
+| **Part 2 — Full Story** | `V10`–`V13` (`S07–S09`) | `53.5–79.7` (`26.2s`) | `MF-07` → `MF-08A` → `MF-08B` → `MF-09` | `V10` (`53.5–59.1s`): cửa gallery đóng, **micro-drift `1.00 → 1.02`** giữ rõ biển & ánh nhìn sang chợ, mở nền phố `AMB3`. `V11`–`V12` (`59.1–69.6s`): khám phá chợ & tranh poster, **zoom `1.00 → 1.08`**. `V13` (`69.6–79.7s`): callback cất điện thoại vào túi, **zoom `1.00 → 1.08`**. |
+| **Part 3 — Learning Notebook (`5` cụm)** | `V_NB1`..`V_NB5` | `79.7–130.4` *(xen kẽ Part 4)* | `TPL-02_01..05` | `5` thẻ sổ tay giấy scrapbook: tiêu đề + gạch tay uốn lượn, Polaroid minh họa nghiêng `4.2°`, `2` ô sổ lò xo đối chiếu ngữ cảnh (`PLANNED/WHAT HAPPENED`, `BEFORE/AFTER`, `FIRST PLAN/IN THE END`, `INSTEAD OF/THE VIBE`, `RIGID PLAN/FLEXIBLE`) đặt dưới hàng vòng lò xo, Margin Note của Gemma/Cap, **zoom nhẹ `1.00 → 1.02`** kèm audio mẫu `NB_VO1..5`. |
+| **Part 4 — Video Replay (`2` lượt × `5` cụm)** | `V_LA1..5_P1`, `V_LA1..5_P2` | *(xen kẽ `79.7–130.4`)* | `TPL-03_01..05_P1/P2` | **Lượt 1 (`Pass 1 · Listen Without Text`):** ảnh cảnh gốc full-bleed + badge xé góc trên trái + **zoom `1.00 → 1.02`** + `LA1_VO1..5` (nghe thuần không chữ). **Lượt 2 (`Pass 2 · Listen With Transcript`):** hiện thêm dải giấy dưới (đệm ngang `140px`), tô sáng vàng `#f5d987` đúng cụm mục tiêu + nghĩa tiếng Anh + `LA2_VO1..5`. |
+| **Part 5 — Comic Recall (`5` cụm)** | `V_RC1..5_Q/H/A` | `130.4–179.7` (`49.3s`) | `TPL-04_01..05_{Q,H,A}` | Chu kỳ `3` trạng thái mỗi cụm trên dải giấy dưới (không che mặt nhân vật): **`Q` (`Quick Recall`, zoom `1.02`)** phát câu hỏi `T18..T22` → **`H` (`Think & Say It Out Loud...`, zoom `1.03`)** giữ `3.5s` im lặng gợi nhớ → **`A` (`Natural Phrase`, zoom `1.02`)** phát đáp án `R01..R05`. |
+| **Part 6 — Your Turn (`POV`)** | `V19_Q` → `V19_H` → `V19_R` | `179.7–195.9` (`16.2s`) | `TPL-05_{question,hold,one_natural_reply}` | Nền `MF-10` góc nhìn thứ nhất + gõ cửa `FX4` + nền phòng `AMB4`: **`Q` (`179.7–183.8s`, zoom `1.02`)** Gemma mời `T16` → **`H` (`183.8–190.6s`, zoom `1.04`)** giữ **`7.0s`** im lặng kèm nhãn *"Your Turn — What would you say?"* → **`R` (`190.6–195.9s`, zoom `1.02`)** đáp mẫu Cap `T17` (*"Sample Reply (You) · One natural reply"*). |
+| **Part 7 — Episode Summary** | `V_SUM` | `195.9–201.9` (`6.0s`) | `TPL-06` | Bảng tổng kết *5 Things to Remember*: Polaroid Gemma & Cap bên trái, `5` cụm kèm icon minh họa & nghĩa bên phải, CTA dẫn link Booklet góc dưới trái, **zoom `1.00 → 1.02`** trên nền `M3` liên tục. |
+| **Part 8 — Closure & End Screen** | `V20` → `V21_END` | `201.9–218.8` (`16.9s`) | `MF-11` → `TPL-08` | `V20` (`201.9–209.8s`): cảnh *Until Next Time* tại quán café + thoại `T23..T25`, **push-in `1.00 → 1.04`**, mở nhạc kết `END` (`fade_in 0.5s`). `V21_END` (`209.8–218.8s`): dải giấy bên trái chứa bìa `BK-01` + lời mời tải Booklet (`zoom 1.00 → 1.02`), giữ trống hoàn toàn nửa phải cho End Screen YouTube, `END` `fade_out 2.0s`. |
 
-Các khoảng shot là **window kể chuyện**, không phải thời lượng giữ nguyên một ảnh. S03, S05, S06, S07, S08 và S10 cần được xem như chuỗi screen states có nhịp tiết lộ thông tin, cắt người nói/người nghe, hold có chủ đích. Không bù thiếu hình bằng pan/zoom vô nghĩa.
+> **Hai sản phẩm đồng hành dùng chung `episode-learning.json`:**
+> - **Passive Listening Companion (`PL-01`, `124.02 s`, `30 fps`, `BT.709`, `3c6c096396bf`):** Nền `env-01_corner-cafe-morning_a.jpg` + `2` nhân vật ngồi `Mode B` (`Gemma` trái `norm_gemma_*` defringed khớp tỷ lệ đầu, `Cap` phải `cap_speaking/listening` quay mặt vào nhau), listener dim nhẹ `brightness(0.88) saturate(0.92)`, dải thoại rộng che kín mép cắt thân dưới, nền café `-32 dB` + `Intro (3.0s) + Pass 1 (10 lượt + 2.0s nghỉ) + Pass 2 tô sáng vàng (10 lượt + 2.0s nghỉ) + Outro (3.5s)`.
+> - **Companion Booklet (`BK-01..06`):** `6` trang PNG `1200×1700` full-bleed (`object-fit: cover`, 0 lề trắng) + `booklet.pdf` lossless (`/FlateDecode`) + `index.html` responsive.
 
 ---
 
@@ -275,15 +280,18 @@ A new fictional workplace situation shown from the viewer's first-person perspec
 Saturday late afternoon or warm golden hour back at The Corner Café, friendly episode closing shot. Cinematic medium two-shot of Gemma and Cap seated comfortably at the café wooden table beside the window, wearing the exact approved Saturday outfits from MF-05 (Gemma in purple Y2K jacket over pink butterfly crop top with her pink-streaked hair and star clips; Cap in brown herringbone tweed jacket over black turtleneck and rectangular glasses). Instead of looking only at each other, BOTH Gemma and Cap now turn slightly toward the camera with warm, natural smiles and relaxed eye contact toward the viewer, as if wrapping up a great hangout with a close friend. Gemma leans lightly with a playful smile; Cap holds or sits beside a ceramic coffee cup with a calm amused expression. Warm sunlight streaming across the wooden table, coffee cups and leftover market rolled art print visible nearby, soft inviting atmosphere. Leave clean subtle breathing room on the right/upper corner for an editor End Screen transition. Single full-bleed comic illustration. Zero readable text, zero signs with letters, zero speech bubbles, zero impact lines, zero panel borders.
 ```
 
-### 4.14. Tài sản Lập trình Bổ sung cho `Phase 02` & `Phase 04` (`vidkit` Code-Driven — `0` Gen Ảnh)
+### 4.14. Tài sản Lập trình cho `8` Phần (`TPL-01..08`, `PL-01`, `BK-01..06` — Code-Driven)
 
-| Mã Asset | Vai trò | Thành phần & Kỹ thuật dựng bằng `vidkit` |
+| Mã Template / Asset | Vai trò trong v2 | Cơ chế dựng thực tế (`vidkit.niche` + `Presentation CLI`) |
 | :--- | :--- | :--- |
-| `RV-01` | `Comic Recall — 5 khoảnh khắc` (`B07b`) | Tái sử dụng & crop cận 5 Master Frame sẵn có: `MF-02` (`CK-03`), `MF-03B` (`CK-04`), `MF-04B` (`CK-01`), `MF-05` (`CK-02`), `MF-09` (`CK-05`). |
-| `RV-02` | Card câu hỏi + Bubble đáp án bật lò xo | `SpringComicBubbleLayer` / thẻ câu hỏi sạch góc trên + trích phát lại clip thoại gốc từ `VO-L01/02` (`T02`, `T06`, `T14`). |
-| `RV-03` | Thanh đếm gợi nhớ `3.5s` | Thanh tiến độ nhẹ `3.5s` (không chèn âm thanh ồn) giữa câu dẫn của Gemma và câu đáp án gốc. |
-| `END-01` | Template End Screen `AMN-15` | Card kết tái sử dụng giữa mọi tập dài (`MF-11` thu nhỏ/làm mờ nhẹ + khung Subscribe / Next Episode `YouTube 16:9 safe zones`). |
-| `AUD-END` | Nhạc kết tập (`~15s`) | Theo `long/06b_AUDIO_DESIGN.md` (`VA-04`). |
+| `TPL-01` | `Episode Opening` (`V00`, `3.6s`) | Nền `MF-05` + masthead *The Corner Stories* + dải giấy xé góc dưới trái (`Episode 01 · Weekend Plans`), push-in `1.00 → 1.03`. |
+| `TPL-02` (`01..05`) | `Learning Notebook` (`V_NB1..5`) | Sổ scrapbook + Polaroid nghiêng `4.2°` + `2` ô sổ lò xo đối chiếu + Margin Note của Gemma/Cap, push-in `1.00 → 1.02` kèm `NB_VO1..5`. |
+| `TPL-03` (`01..05`) | `Video Replay` (`V_LA1..5_P1/P2`) | `Pass 1` (nghe sạch trên ảnh gốc) → `Pass 2` (dải giấy transcript tô sáng vàng `#f5d987` + `meaning_en`), kèm `LA1_VO1..5` & `LA2_VO1..5`. |
+| `TPL-04` (`01..05`) | `Comic Recall` (`V_RC1..5_{Q,H,A}`) | Thay thế bubble cũ: dải giấy dưới `3` trạng thái (`Quick Recall` → `3.5s` `Think & Say It Out Loud...` → `Natural Phrase`) trên `MF-02/03B/04B/05/09`, `0` đè mặt. |
+| `TPL-05` | `Your Turn POV` (`V19_{Q,H,R}`) | Nền `MF-10` + dải giấy co giãn (`62/48/36 px` auto-fit), giữ `7.0s` Free Response trước `Sample Reply (You) · One natural reply`. |
+| `TPL-06` | `Episode Summary` (`V_SUM`, `6.0s`) | Polaroid Gemma & Cap + `5` cụm mục tiêu kèm icon minh họa + CTA tải Booklet, push-in `1.00 → 1.02`. |
+| `TPL-07` & `TPL-08` | `Closure & End Screen` (`V20..21`) | `MF-11` push-in `1.00 → 1.04` → `TPL-08` đặt card Booklet bên trái, chừa trống nửa phải cho YouTube End Screen. |
+| `AUD-END` | Nhạc kết & mở tập (`30.04s`) | Theo `long/06b_AUDIO_DESIGN.md` (`VA-04`, dùng cho `OPEN_JINGLE` ở `V00` và `END` ở `V20–V21_END`). |
 
 ---
 
@@ -371,13 +379,12 @@ Có thể gen song song những ảnh không phụ thuộc continuity đã khóa
 | `VQ-11` | Production feasibility: ưu tiên frame/page, asset rời có lý do, không skeletal. | Asset manifest và chi phí/thời gian gen thực tế so với C3 theo upstream. |
 | `VQ-12` | Kỹ thuật & license: component/preset tồn tại hoặc có fallback đã duyệt; VA-04 CC0 được xác minh. | Repo/API check, source/license record theo quy trình hiện hành. |
 
-**Trạng thái tại thời điểm viết:** kế hoạch và prompt pack đã được revise; chưa có ảnh mới được tạo/duyệt cho bộ MF này, chưa kiểm tra file ref thực tế, chưa render rough cut, chưa xác minh API/lint hoặc nguồn SFX. Checklist trên là tiêu chí đề xuất bổ sung, không thay thế tiêu chí QG-6 chính thức của repo.
+**Trạng thái cập nhật (`2026-12-06`):** Toàn bộ `11` Master Frames (`MF-01..MF-11`), `Mode B` sprites (`Gemma` + `Cap`), `59` plates `TPL-01..08`/`PL-01` và `6` trang `Booklet` đã lưu và tích hợp đầy đủ. Bản dựng v2 (`pilot01-weekend-plans.mkv`, `fca566125e24`, `218.80 s`) và `PL-01` (`3c6c096396bf`, `124.02 s`) đã hoàn tất và vượt qua **Round 2 Independent Per-Second Review (`PASS`)**; hiện chỉ chờ Owner kiểm điện thoại, nghe tai và YouTube Studio End Screen (`HG-2`/`HG-3`).
 
 **Handoff:**
 
-- Owner: duyệt hướng visual spike, gen bộ thử theo thứ tự mục 6; chỉ khóa ảnh sau khi kiểm continuity/crop.
-- Layer 6 (`write-storyboard`): đối chiếu 04/05, cập nhật ref/asset IDs và timing thực tế; không sửa thoại nếu chưa được phép.
-- Layer 7 / QG-7: chỉ bàn giao theo quy định gate hiện hành sau khi các điều kiện cần thiết được xác nhận; không tự động PASS vì tài liệu đã đủ bảng.
+- Owner: kiểm `3` sản phẩm v2 trên điện thoại thật, loa ngoài và YouTube Studio End Screen để ký `HG-2` / `HG-3` (xem chi tiết tại [08_FINAL_QC.md](en/08_FINAL_QC.md)).
+- Layer 8 (`EPIC-042G` / `EPIC-042H`): sau khi Owner ký `HG-2`/`HG-3`, chốt `08_FINAL_QC.md` và xuất bản Booklet lên GitHub Pages.
 
 ---
 

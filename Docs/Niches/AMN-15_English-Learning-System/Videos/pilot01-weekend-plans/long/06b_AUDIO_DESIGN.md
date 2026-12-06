@@ -1,8 +1,8 @@
 # 06b — Thiết kế Âm thanh & Kho Foley SFX (`CC0`) — Long 16:9
 
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài 16:9 (khung tham chiếu `05 v2.0`, canh timeline Assembly thật theo lời thoại `65.46s`, `-14 LUFS`, `True Peak <= -1.2 dBFS`)
-- **Ngày lập:** 2026-12-03 (`v2.1` đã khóa tệp ElevenLabs SFX thực tế `VA-04`)
+- **Định dạng:** Bản dài 16:9 (khớp `05 v2.2` & `timeline.json` v2: `218.80 s` video / `218.92 s` audio, `-14.3 LUFS`, `-1.3 dBTP`, `48 kHz AAC-LC`)
+- **Ngày lập:** 2026-12-03 (`v2.2` đồng bộ `2026-12-06` theo bản dựng v2 `fca566125e24`)
 - **Mục tiêu:** Đảm bảo Foley SFX đa lớp sạch bản quyền `100%` (`D-039`, `D-100`) và đóng điều kiện `VA-04` trước `HG-2`.
 
 ---
@@ -27,7 +27,12 @@
 Warm cheerful indie acoustic guitar and gentle marimba outro jingle for a friendly cozy urban comedy series, bright uplifting chord progression with soft vinyl warmth and playful relaxed vibe, clean loop-friendly finish, zero vocals, zero heavy drums
 ```
 
-## 2. Bản đồ Khoảng lặng (*Silence Map*, `CH-6` — Đồng bộ Timeline Thực tế `94.0s`)
-1. **`4.05 - 4.65s` (`0.6s`):** Ngắt nền bước chân, nổ `ImpactFrame` + `PING!` (`SFX-02`) trước `"Huh? A text?"` (`B01–B02`).
-2. **`41.38 - 42.45s` (`1.07s`):** Ngắt toàn bộ thoại và kéo giảm nền café siêu nhẹ cho *deadpan pause* khi `Cap` nhìn danh sách của `Gemma` (`B05`).
-3. **`79.67 - 86.67s` (`7.00s`):** Khoảng im lặng nền văn phòng siêu nhẹ (`SFX-25`) cho *Free Response / Transfer* (`B08`) trước tiếng *ting* `SFX-07` và câu đáp mẫu của `Cap (Mark)`.
+## 2. Bản đồ Khoảng lặng & Nhạc nền Thực tế (*Silence & Bed Map* — `timeline.json` v2 `218.80 s`)
+1. **`0.0 - 3.6 s` (`V00`, Opening):** Chỉ dùng `OPEN_JINGLE` (`AUD-END`, `fade_out 0.8s`), không chèn tiếng bước chân `SFX-01`.
+2. **`3.6 - 9.1 s` (`V01–V02`, `B01`):** `M1` (`BGM-01`, `fade_in 0.4s`) đi cùng `FX1` (`SFX-01` tại `3.6s`), ngắt `M1` `0.6s` trước `"Huh? A text?"` khi `FX2` (`SFX-02` ping) nổ.
+3. **`38.0 - 53.5 s` (`V09`, `B05`):** Giữ nhịp ngắt câu *deadpan* trước lời đề nghị `"Let's just play it by ear."` của Cap trên nền `AMB2` siêu nhẹ.
+4. **`135.3 - 177.4 s` (`V_RC1_H..V_RC5_H`, Part 5):** `5` khoảng im lặng gợi nhớ (`3.5 s` mỗi cụm, tổng `5` lượt) giữa câu hỏi `T18..T22` và đáp án `R01..R05` trên nền `M3` cực nhỏ (`-58 dB`).
+5. **`183.8 - 190.6 s` (`V19_H`, Part 6 `POV`):** `7.0 s` khoảng lặng *Free Response* trên nền văn phòng yên tĩnh `SFX-25` (`AMB4`) trước đáp án mẫu của Cap (`T17`, `190.6–195.9s`).
+6. **`195.9 - 218.8 s` (`V_SUM..V21_END`, Part 7–8):** `M3` nối liền qua `TPL-06`, chuyển mượt sang `END` (`AUD-END`, `fade_in 0.5s`, `fade_out 2.0s`) từ `V20` (`201.9s`) tới hết `V21_END`.
+
+> `vidkit video-sound` xác nhận **`50/50` cảnh (`SC-V00..SC-V21_END`) có `0` khoảng lặng ngoài ý muốn (`silence: none`)**.
