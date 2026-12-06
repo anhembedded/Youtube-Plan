@@ -3,17 +3,17 @@
 **Status:** 🔵 Backlog
 **Task type:** Execution
 **Reasoning demand:** Medium — Giữ đúng nhịp đã thử khi thay hình và mix thật.
-**Readiness:** Draft — Chờ 043A chốt timecode và kiểm đủ asset bắt buộc.
+**Readiness:** Draft — 043A đã giao animatic và prompt. Chờ hình Owner gen và chốt Foley bắt buộc.
 **Risk:** 🟡 — Crop nhỏ mất nét hoặc cue âm chen vào thoại.
 **Size:** M
 **Source:** [Brief và mục tiêu epic](../README.md)
 **Epic:** [EPIC-043](../README.md)
 **Gate:** De-risk
-**Depends on:** [043A](EPIC-043A_opening-animatic.md).
+**Depends on:** [043A](../completed/EPIC-043A_opening-animatic.md).
 
 ## 1. Context and scope
 
-- Dùng [brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) §Yêu cầu theo shot và §Kế hoạch 2–5, project và `production-notes.md` từ 043A. Artifact 043A sẽ bổ sung mốc và danh sách tệp thật trước khi 043B chuyển Ready.
+- Dùng [brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) §Yêu cầu theo shot và §Kế hoạch 2–5, project và `production-notes.md` từ 043A. [Ghi chú 043A và danh sách hình/âm còn thiếu](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
 - Dựng đúng `S00–S03`. Giữ asset hoàn chỉnh; dùng crop/inset hoặc ba layout tĩnh tích lũy như 043A đã thử. Dùng artwork và hiệu ứng đồ họa gen theo brief khi cần. Giữ giọng gốc, không skeletal, giữ v2 làm mốc. Dùng khả năng Vidkit đã kiểm, bao gồm phần được phát triển theo spec nếu đã nghiệm thu.
 
 ## 2. Evaluation criteria

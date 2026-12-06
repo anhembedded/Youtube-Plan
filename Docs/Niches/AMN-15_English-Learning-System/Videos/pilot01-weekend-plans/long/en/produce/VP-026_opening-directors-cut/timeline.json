@@ -1,0 +1,278 @@
+{
+  "schema": "timeline/1",
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -1.6
+  },
+  "pictures": {
+    "P0": {
+      "file": "placeholder/p0.png"
+    },
+    "P1": {
+      "file": "placeholder/p1.png"
+    },
+    "P2": {
+      "file": "placeholder/p2.png"
+    },
+    "P3": {
+      "file": "placeholder/p3.png"
+    },
+    "P4": {
+      "file": "placeholder/p4.png"
+    },
+    "P5": {
+      "file": "placeholder/p5.png"
+    },
+    "P6": {
+      "file": "placeholder/p6.png"
+    },
+    "P7": {
+      "file": "placeholder/p7.png"
+    },
+    "P8": {
+      "file": "placeholder/p8.png"
+    },
+    "MF-01": {
+      "file": "../../../../assets/images/MF-01_gemma-ready.jpg"
+    },
+    "MF-01B": {
+      "file": "../../../../assets/images/MF-01B_gemma-phone-text.jpg"
+    },
+    "MF-02": {
+      "file": "../../../../assets/images/MF-02_cap-work-error.jpg"
+    },
+    "MF-03A": {
+      "file": "../../../../assets/images/MF-03A_gemma-call.jpg"
+    },
+    "MF-03B": {
+      "file": "../../../../assets/images/MF-03B_cap-call.jpg"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "P0",
+          "picture": "P0",
+          "duration": 2
+        },
+        {
+          "id": "P1",
+          "picture": "P1",
+          "duration": 1.2
+        },
+        {
+          "id": "P2",
+          "picture": "P2",
+          "duration": 1.2
+        },
+        {
+          "id": "P3",
+          "picture": "P3",
+          "duration": 1.5
+        },
+        {
+          "id": "P4",
+          "picture": "P4",
+          "duration": 4.2
+        },
+        {
+          "id": "P5",
+          "picture": "P5",
+          "duration": 1.3
+        },
+        {
+          "id": "P6",
+          "picture": "P6",
+          "duration": 1.0
+        },
+        {
+          "id": "P7",
+          "picture": "P7",
+          "duration": 1.2
+        },
+        {
+          "id": "P8",
+          "picture": "P8",
+          "duration": 3
+        },
+        {
+          "id": "V01",
+          "picture": "MF-01",
+          "end": {
+            "with": "FX2"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.08
+          },
+          "comment": "S01 Gemma sẵn sàng"
+        },
+        {
+          "id": "V02",
+          "picture": "MF-01B",
+          "end": {
+            "after": "T01b",
+            "plus": 0.5
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.08
+          },
+          "comment": "S01 tin nhắn"
+        },
+        {
+          "id": "V03",
+          "picture": "MF-02",
+          "end": {
+            "with": "T02",
+            "plus": 3.92
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.08
+          },
+          "comment": "S02 Cap gặp lỗi công việc, đến hết 'something came up at work'"
+        },
+        {
+          "id": "V04",
+          "picture": "MF-03B",
+          "end": {
+            "after": "T02",
+            "plus": 0.3
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.08
+          },
+          "comment": "S03 Cap xin dời hẹn"
+        },
+        {
+          "id": "V05",
+          "picture": "MF-03A",
+          "end": {
+            "after": "T03",
+            "plus": 0.8
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.08
+          },
+          "comment": "S03 Gemma đồng ý"
+        }
+      ]
+    },
+    {
+      "name": "dialogue",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01a",
+          "audio": "../../../../assets/audio/lines/T01a_gemma_b01_ready.mp3",
+          "start": {
+            "after": "P8",
+            "plus": 0.2
+          },
+          "text": "Five fifty-five! Ready to go—"
+        },
+        {
+          "id": "T01b",
+          "audio": "../../../../assets/audio/lines/T01b_gemma_b01_text.mp3",
+          "start": {
+            "after": "T01a",
+            "plus": 0.6
+          },
+          "text": "Huh? A text?"
+        },
+        {
+          "id": "T02",
+          "audio": "../../../../assets/audio/lines/T02_cap_b02_raincheck.mp3",
+          "start": {
+            "after": "T01b",
+            "plus": 1.0
+          },
+          "text": "Hey Gemma, I'm so sorry—\nsomething came up at work.\nCan we take a rain check on tonight?\nTomorrow at ten?"
+        },
+        {
+          "id": "T03",
+          "audio": "../../../../assets/audio/lines/T03_gemma_b02_works.mp3",
+          "start": {
+            "after": "T02",
+            "plus": 0.8
+          },
+          "text": "Oh... okay. Tomorrow at ten works."
+        }
+      ]
+    },
+    {
+      "name": "sfx",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "FX1",
+          "sound": "../../../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3",
+          "start": {
+            "with": "V01"
+          }
+        },
+        {
+          "id": "FX2",
+          "sound": "../../../../assets/audio/sfx/SFX-02_phone-ping.mp3",
+          "start": {
+            "with": "T01b",
+            "plus": -0.5
+          },
+          "duration": 0.48,
+          "fade_out": 0.08
+        },
+        {
+          "id": "FX3",
+          "sound": "../../../../assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3",
+          "start": {
+            "with": "V03",
+            "plus": -0.2
+          }
+        }
+      ]
+    },
+    {
+      "name": "beds",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "M1",
+          "sound": "../../../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": 0,
+          "end": {
+            "with": "P6"
+          },
+          "fade_out": 0.2
+        },
+        {
+          "id": "M2",
+          "sound": "../../../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "with": "P7"
+          },
+          "end": {
+            "with": "T01b",
+            "plus": -0.5
+          },
+          "fade_in": 0.2
+        }
+      ]
+    }
+  ]
+}

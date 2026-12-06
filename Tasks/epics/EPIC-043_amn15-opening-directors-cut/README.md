@@ -1,6 +1,6 @@
 # EPIC-043 — Pilot 01 Opening Director’s Cut
 
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress
 - **Origin:** Owner, 2026-12-06 — “bây giờ tui muốn đựng đúng cảnh này thui, bạn lên epic đơn giản cho tui đi”.
 - **North star:** [Brief đã chốt, có 10 ảnh tham chiếu](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md)
 - **Phases:** Charter và Discover bỏ qua vì brief đã khóa phạm vi và cách dựng. Kiểm khả năng dựng và asset còn thiếu trong 043A. Cổng De-risk là Owner duyệt video có tiếng.
@@ -21,7 +21,7 @@
 
 | Task | Kết quả | Depends on | Trạng thái |
 | --- | --- | --- | --- |
-| [043A](incomplete/EPIC-043A_opening-animatic.md) | Animatic có thoại/nhạc/SFX và danh sách asset thật sự thiếu · Execution · Medium | Brief | 🔵 Backlog · Ready |
+| [043A](completed/EPIC-043A_opening-animatic.md) | Animatic có thoại/nhạc/SFX và danh sách asset thật sự thiếu · Execution · Medium | Brief | ✅ Done |
 | [043B](incomplete/EPIC-043B_render-opening.md) | Ráp hình và sound design thật, xuất video opening · Execution · Medium | 043A | 🔵 Backlog · Draft |
 | [043C](incomplete/EPIC-043C_review-opening.md) | Rà video có tiếng trên màn hình nhỏ, trình Owner duyệt · Review · Medium | 043B | 🔵 Backlog · Draft |
 
