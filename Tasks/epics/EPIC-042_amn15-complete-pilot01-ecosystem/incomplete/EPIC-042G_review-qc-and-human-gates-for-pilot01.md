@@ -20,9 +20,9 @@ Thực hiện Bước `9` và `10` của [PRO-015 v2.0](../../../proposal/PRO-01
 ### 1.3 Required inputs
 | Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
-| [pilot01-weekend-plans.mkv](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/build/pilot01-weekend-plans.mkv) | Main Animated Video v2 (`fca566125e24`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
-| [pilot01_passive_listening.mkv](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/build/pilot01_passive_listening.mkv) | Passive Listening Companion v2 (`3c6c096396bf`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
-| [booklet/dist/index.html](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/booklet/dist/index.html) | Companion Booklet v2 (`6` PNG + `PDF` + `HTML`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
+| `produce/VP-026_en/build/pilot01-weekend-plans.mkv` | Main Animated Video v2 (`fca566125e24`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
+| `produce/VP-026_en/build/pilot01_passive_listening.mkv` | Passive Listening Companion v2 (`3c6c096396bf`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
+| `booklet/dist/index.html` | Companion Booklet v2 (`6` PNG + `PDF` + `HTML`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
 | [08_FINAL_QC.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/08_FINAL_QC.md) | Bảng kiểm cuối `QG-8` / `HG-3` | Authoritative | `v2.0` (`2026-12-06`) |
 
 ### 1.4 Scope
