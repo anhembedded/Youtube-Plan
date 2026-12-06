@@ -4,10 +4,10 @@
 - **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 30 fps` · `vidkit.timeline` + `vidkit.comic` + `Presentation CLI` (`TPL-01..08`, `PL-01`, `BK-01..06`)
 - **Ngách:** `AMN-15_English-Learning-System`
 - **Ngày sửa đổi:** `2026-12-06`
-- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.4` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
+- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.5` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái đề xuất:** 🟢 `SYNCED v2.4 (Built v2 & Round-2 Per-Second Review PASS)` *(đã dựng đủ `3` sản phẩm: Main Video `218.80 s` `fca566125e24`, Passive Listening `124.02 s` `3c6c096396bf`, Companion Booklet `6` trang; chờ Owner `HG-2`/`HG-3`)*
-- **Phạm vi:** Kiến trúc **`8` phần hoàn chỉnh (`218.80 s = 3m39s`, `50` clips trên `timeline.json`)** từ `11` Master Frames `MF-01..MF-11` đã lưu trong `assets/images/` + hệ plate `TPL-01..08` dựng từ `episode-learning.json` + `Mode B` sprite diễn xuất cho `PL-01` (`124.02 s`).
+- **Trạng thái:** 🟡 Storyboard sửa theo Owner Correction. Pilot 01 v2 giữ làm bản đối chiếu kỹ thuật. Chờ duyệt bản thử đạo diễn có audio trước khi áp dụng cho phần truyện còn lại.
+- **Phạm vi:** Director’s Beat Sheet `S01–S09`, Sound Design Pass và bản thử `S01–S03`. Dùng ảnh, thoại và SFX hiện có. Thời lượng bản thử do nhịp diễn quyết định.
 
 > **Creative principle:** Make the comic feel alive, even when nothing is moving. Master-frame-first là cách ưu tiên hình kể chuyện hoàn chỉnh, không phải yêu cầu mọi shot phải có master trung tính, cutout hay animation.
 
@@ -59,7 +59,7 @@ Giữ `LINT-COMIC-SPLIT-ATTENTION`: mọi `ImpactFrameLayer`, `SpeedLinesLayer`,
 
 Hình và âm vẫn có thể bổ trợ nhau: một biểu cảm tĩnh, trạng thái đạo cụ hoặc lịch hẹn đơn giản được giữ trong lúc nghe nếu có tác dụng làm rõ nghĩa. Tránh đồng thời thay bố cục, phát SFX mạnh, hiện nhiều dòng chữ và phát âm cụm mục tiêu. Không cấm mọi chuyển động nhẹ hoặc hình ảnh có ý nghĩa trong lúc thoại.
 
-**Timing authority:** câu thoại và vị trí target phrase lấy từ 05 v2.0 và timestamp audio thực tế sau TTS. Những mốc nội bộ shot trong file này là đề xuất đạo diễn, không phải alignment đã đo. Trước render, lập danh sách khoảng phát âm từng CK và kiểm tra các effect có timing xung đột.
+**Timing authority:** câu thoại và vị trí target phrase lấy từ 05 v2.2 và timestamp audio thực tế sau TTS. Những mốc nội bộ shot trong file này là đề xuất đạo diễn, không phải alignment đã đo. Trước render, lập danh sách khoảng phát âm từng CK và kiểm tra các effect có timing xung đột.
 
 ---
 
@@ -103,33 +103,45 @@ Mỗi ảnh approved ghi lại ref IDs, tên output, revision, outfit ID, điể
 
 ---
 
-## 3. Shot List & Hiệu ứng Thực tế trên Bản dựng v2 (`218.80 s`, `8` phần)
+## 3. Đánh giá bản dựng v2 và đối chiếu timeline
 
-Dưới đây là toàn bộ chuỗi hình và hiệu ứng thực tế đang chạy trong `long/en/timeline.json` (`VP-026_en`, `6564` frames @ `30 fps`, `BT.709`). Toàn bộ chuyển động camera dùng `MasterFrameMotion` nội suy mượt (`frame.zoom = 1.0 → move.zoom`), cắt cảnh sạch (`hard cut`), không lạm dụng hiệu ứng chớp hoặc lắc gây rối mắt khi đọc phụ đề/plate.
+Đối chiếu qua `vidkit video-timeline` trên [VP-026_en](en/produce/VP-026_en/project.json), [thoại tiếng Anh](en/05_SCRIPT.md) và ảnh gốc trong `../assets/images/`. Cửa sổ dưới đây là timeline v2, dùng để tìm điểm cần dựng lại.
 
-| Phần (`Part`) | Clip ID (`timeline.json`) | Cửa sổ thực tế (`s`) | Tài sản hiển thị (`picture`) | Hiệu ứng hình ảnh, chuyển cảnh & diễn xuất thực tế |
-| :--- | :--- | :---: | :--- | :--- |
-| **Part 1 — Episode Opening** | `V00` | `0.0–3.6` (`3.6s`) | `TPL-01` | Nền *The Corner Café* full-bleed, masthead *The Corner Stories* trên vùng mây sáng, dải giấy xé góc dưới trái (*Weekend Plans · A2–B1*), **slow push-in `1.00 → 1.03`** trên nền nhạc hiệu `OPEN_JINGLE` (`fade_out 0.8s`), không chèn bước chân. |
-| **Part 2 — Full Story (`S01..S09`)** | `V01`–`V02` (`S01`) | `3.6–9.1` (`5.5s`) | `MF-01` → `MF-01B` | `V01` (`3.6–6.6s`): Gemma háo hức lúc 5:55 PM, **zoom `1.00 → 1.08`** kèm bước chân `FX1`. `V02` (`6.6–9.1s`): cắt vào `MF-01B` khi tin nhắn tới kèm ping `FX2`, **zoom `1.00 → 1.08`**, ngắt nhạc `M1` `0.6s` trước thoại `"Huh? A text?"`. |
-| **Part 2 — Full Story** | `V03`–`V05` (`S02–S03`) | `9.1–21.6` (`12.5s`) | `MF-02` → `MF-03B` → `MF-03A` | `V03` (`9.1–12.2s`): Cap gặp lỗi đỏ trên laptop, **zoom `1.00 → 1.08`** kèm tiếng gõ phím `FX3`, giữ tới hết `"something came up at work"`. `V04` (`12.2–16.7s`): cắt sang `MF-03B` Cap gọi xin dời hẹn, **zoom `1.00 → 1.08`**. `V05` (`16.7–21.6s`): cắt sang `MF-03A` Gemma đồng ý, **zoom `1.00 → 1.08`** (không mưa). |
-| **Part 2 — Full Story** | `V06` (`S04`) | `21.6–26.2` (`4.6s`) | `MF-04B` | Gemma mặc đồ ngủ tím ăn mì trên sofa bên cửa sổ mưa (full-bleed), **push-in sâu `1.00 → 1.12`** nhấn visual gag đối lập, nền mưa `AMB1` nhẹ. |
-| **Part 2 — Full Story** | `V07`–`V08` (`S05`) | `26.2–38.0` (`11.8s`) | `MF-05A` → `MF-05` | `V07` (`26.2–27.2s`): establish mặt tiền *The Corner Café* sáng thứ Bảy, **zoom `1.00 → 1.04`**, mở nền quán `AMB2`. `V08` (`27.2–38.0s`): two-shot bàn café, **zoom `1.00 → 1.08`**, ngắt `M2` đúng trước điểm *deadpan*. |
-| **Part 2 — Full Story** | `V09` (`S06`) | `38.0–53.5` (`15.5s`) | `MF-06` | Gemma khoe lịch trình dài trên điện thoại, **zoom `1.00 → 1.08`**, giữ nhịp tĩnh cho câu *"Let's just play it by ear."* của Cap. |
-| **Part 2 — Full Story** | `V10`–`V13` (`S07–S09`) | `53.5–79.7` (`26.2s`) | `MF-07` → `MF-08A` → `MF-08B` → `MF-09` | `V10` (`53.5–59.1s`): cửa gallery đóng, **micro-drift `1.00 → 1.02`** giữ rõ biển & ánh nhìn sang chợ, mở nền phố `AMB3`. `V11`–`V12` (`59.1–69.6s`): khám phá chợ & tranh poster, **zoom `1.00 → 1.08`**. `V13` (`69.6–79.7s`): callback cất điện thoại vào túi, **zoom `1.00 → 1.08`**. |
-| **Part 3 — Learning Notebook (`5` cụm)** | `V_NB1`..`V_NB5` | `79.7–130.4` *(xen kẽ Part 4)* | `TPL-02_01..05` | `5` thẻ sổ tay giấy scrapbook: tiêu đề + gạch tay uốn lượn, Polaroid minh họa nghiêng `4.2°`, `2` ô sổ lò xo đối chiếu ngữ cảnh (`PLANNED/WHAT HAPPENED`, `BEFORE/AFTER`, `FIRST PLAN/IN THE END`, `INSTEAD OF/THE VIBE`, `RIGID PLAN/FLEXIBLE`) đặt dưới hàng vòng lò xo, Margin Note của Gemma/Cap, **zoom nhẹ `1.00 → 1.02`** kèm audio mẫu `NB_VO1..5`. |
-| **Part 4 — Video Replay (`2` lượt × `5` cụm)** | `V_LA1..5_P1`, `V_LA1..5_P2` | *(xen kẽ `79.7–130.4`)* | `TPL-03_01..05_P1/P2` | **Lượt 1 (`Pass 1 · Listen Without Text`):** ảnh cảnh gốc full-bleed + badge xé góc trên trái + **zoom `1.00 → 1.02`** + `LA1_VO1..5` (nghe thuần không chữ). **Lượt 2 (`Pass 2 · Listen With Transcript`):** hiện thêm dải giấy dưới (đệm ngang `140px`), tô sáng vàng `#f5d987` đúng cụm mục tiêu + nghĩa tiếng Anh + `LA2_VO1..5`. |
-| **Part 5 — Comic Recall (`5` cụm)** | `V_RC1..5_Q/H/A` | `130.4–179.7` (`49.3s`) | `TPL-04_01..05_{Q,H,A}` | Chu kỳ `3` trạng thái mỗi cụm trên dải giấy dưới (không che mặt nhân vật): **`Q` (`Quick Recall`, zoom `1.02`)** phát câu hỏi `T18..T22` → **`H` (`Think & Say It Out Loud...`, zoom `1.03`)** giữ `3.5s` im lặng gợi nhớ → **`A` (`Natural Phrase`, zoom `1.02`)** phát đáp án `R01..R05`. |
-| **Part 6 — Your Turn (`POV`)** | `V19_Q` → `V19_H` → `V19_R` | `179.7–195.9` (`16.2s`) | `TPL-05_{question,hold,one_natural_reply}` | Nền `MF-10` góc nhìn thứ nhất + gõ cửa `FX4` + nền phòng `AMB4`: **`Q` (`179.7–183.8s`, zoom `1.02`)** Gemma mời `T16` → **`H` (`183.8–190.6s`, zoom `1.04`)** giữ **`7.0s`** im lặng kèm nhãn *"Your Turn — What would you say?"* → **`R` (`190.6–195.9s`, zoom `1.02`)** đáp mẫu Cap `T17` (*"Sample Reply (You) · One natural reply"*). |
-| **Part 7 — Episode Summary** | `V_SUM` | `195.9–201.9` (`6.0s`) | `TPL-06` | Bảng tổng kết *5 Things to Remember*: Polaroid Gemma & Cap bên trái, `5` cụm kèm icon minh họa & nghĩa bên phải, CTA dẫn link Booklet góc dưới trái, **zoom `1.00 → 1.02`** trên nền `M3` liên tục. |
-| **Part 8 — Closure & End Screen** | `V20` → `V21_END` | `201.9–218.8` (`16.9s`) | `MF-11` → `TPL-08` | `V20` (`201.9–209.8s`): cảnh *Until Next Time* tại quán café + thoại `T23..T25`, **push-in `1.00 → 1.04`**, mở nhạc kết `END` (`fade_in 0.5s`). `V21_END` (`209.8–218.8s`): dải giấy bên trái chứa bìa `BK-01` + lời mời tải Booklet (`zoom 1.00 → 1.02`), giữ trống hoàn toàn nửa phải cho End Screen YouTube, `END` `fade_out 2.0s`. |
+| Cảnh | Hình v2 | Cửa sổ v2 | Thoại v2 |
+|---|---|---|---|
+| S01 | `V01–V02` · `MF-01` → `MF-01B` | 3.600–9.086 s | `T01a` 3.800–6.348 s · `T01b` 6.948–8.586 s |
+| S02 | `V03` · `MF-02` | 9.086–12.186 s | `T02` Cap bắt đầu 9.586 s |
+| S03 | `V04–V05` · `MF-03B` → `MF-03A` | 12.186–21.565 s | `T02` kết thúc 16.362 s · `T03` 17.162–20.765 s |
+| S04 | `V06` · `MF-04B` | 21.565–26.168 s | `T04` |
+| S05 | `V07–V08` · `MF-05A` → `MF-05` | 26.168–38.036 s | `T05–T06` |
+| S06 | `V09` · `MF-06` | 38.036–53.468 s | `T07–T09` |
+| S07 | `V10` · `MF-07` | 53.468–59.078 s | `T10` |
+| S08 | `V11–V12` · `MF-08A` → `MF-08B` | 59.078–69.592 s | `T11–T12` |
+| S09 | `V13` · `MF-09` | 69.592–79.662 s | `T13–T15` |
 
-> **Hai sản phẩm đồng hành dùng chung `episode-learning.json`:**
-> - **Passive Listening Companion (`PL-01`, `124.02 s`, `30 fps`, `BT.709`, `3c6c096396bf`):** Nền `env-01_corner-cafe-morning_a.jpg` + `2` nhân vật ngồi `Mode B` (`Gemma` trái `norm_gemma_*` defringed khớp tỷ lệ đầu, `Cap` phải `cap_speaking/listening` quay mặt vào nhau), listener dim nhẹ `brightness(0.88) saturate(0.92)`, dải thoại rộng che kín mép cắt thân dưới, nền café `-32 dB` + `Intro (3.0s) + Pass 1 (10 lượt + 2.0s nghỉ) + Pass 2 tô sáng vàng (10 lượt + 2.0s nghỉ) + Outro (3.5s)`.
-> - **Companion Booklet (`BK-01..06`):** `6` trang PNG `1200×1700` full-bleed (`object-fit: cover`, 0 lề trắng) + `booklet.pdf` lossless (`/FlateDecode`) + `index.html` responsive.
+- **Điểm nhìn ít thay đổi trong các lượt thoại.** V2 giữ một khung zoom qua cả ba lượt ở `S06` (15.432 s) và `S09` (10.070 s). Trong `S06`, nét mặt Cap đã có sẵn trong ảnh nhưng chưa được chọn làm điểm nhìn riêng ở khoảng nghỉ giữa hai lượt. Trong `S09`, một two-shot tĩnh vẫn phù hợp nếu bố cục đọc rõ hai phản ứng và giữ đến hết câu chốt.
+- **Cú ngắt điện thoại chưa kéo theo chuyển trạng thái âm thanh.** Clip ping bắt đầu trước cut hình danh nghĩa 0.200 s và còn chạy 1.260 s sau khi clip `T01b` bắt đầu. Đây là chồng clip theo timeline, cần nghe để định vị transient và đuôi nghe được. Nhạc `M2` vào cùng lúc `T01b` và chạy xuyên lời Cap và phản ứng Gemma. Bản thử sẽ dọn khoảng nghe ping rồi giữ nền mỏng đến hết phản ứng.
+- **Có chất liệu comic chưa được dùng cho nhịp kể.** `MF-04` có sẵn đường chia chéo cửa sổ mưa → sofa, còn v2 dùng `MF-04B` full-bleed. `MF-07` đã có biển **CLOSED**, cho phép tách thời điểm khán giả đọc biển khỏi thời điểm Gemma nói. Khoảng ngừng của `T03` và nét mắt hạ xuống máy trong `MF-03A` có thể cho thấy Gemma hụt hẫng mà vẫn đồng ý dời hẹn.
+
+### Các phần v2 dùng để đối chiếu khi ráp lại
+
+| Phần | Clip v2 | Cửa sổ v2 | Thành phần |
+|---|---|---|---|
+| Episode Opening | `V00` | 0.000–3.600 s | `TPL-01`, nhạc hiệu |
+| Full Story | `V01–V13` | 3.600–79.662 s | `S01–S09`, xem bảng trên |
+| Learning Notebook / Video Replay | `V_NB1..5` / `V_LA1..5_P1/P2` | 79.662–130.354 s | `TPL-02/03`; từng cụm có thẻ sổ, lượt nghe và lượt transcript |
+| Comic Recall | `V_RC1..5_Q/H/A` | 130.354–179.697 s | `TPL-04`; visual hold mỗi cụm 3.3 s, từ dứt câu hỏi đến đáp 3.5 s |
+| Your Turn | `V19_Q/H/R` | 179.697–195.898 s | `TPL-05`, `MF-10`, `T16–T17` |
+| Episode Summary | `V_SUM` | 195.898–201.898 s | `TPL-06`, 5 cụm mục tiêu |
+| Closure / End Screen | `V20` / `V21_END` | 201.898–218.804 s | `MF-11`, `TPL-08`, bìa `BK-01`; kiểm vùng phải trong YouTube Studio ở bước Owner QC |
+
+`PL-01` (124.02 s) và Booklet (6 trang) là hai sản phẩm v2 riêng, dùng chung `episode-learning.json`. Giữ chúng làm bản đối chiếu; bản thử đạo diễn dùng phần truyện mở đầu.
 
 ---
 
-## 4. Prompt Pack — Image Generation (English)
+## 4. Prompt Pack gốc — lưu để đối chiếu
+
+Mục này lưu brief đã dùng để phát triển ảnh. Bản thử hiện tại dùng ảnh đã có, theo §5–6.
 
 ### 4.1. Shared Prompt Prefix
 
@@ -295,36 +307,37 @@ Saturday late afternoon or warm golden hour back at The Corner Café, friendly e
 
 ---
 
-## 5. Screen-State, Motion Comic Upgrades (`vidkit.comic + vidkit.fx`) & Audio Map
+## 5. Director’s Beat Sheet — Motion Comic
 
-Đây là kế hoạch dựng theo shot, không yêu cầu mỗi state phải tạo một ảnh riêng. Thứ tự state có thể điều chỉnh trong window để khớp audio đã duyệt.
+### 5.1. Opening Director’s Cut — `S01–S03`
 
-| Shot | Screen states đề xuất | Âm thanh / timing | Cần asset rời? |
-|---|---|---|---|
-| S01 | `SS-01A` full bleed; `SS-01B` đồng hồ/chi tiết nếu cần. | Ambience nhà, nhạc nhẹ, tín hiệu tin nhắn đúng 05. | Clock vector nếu cần. |
-| S02 | `SS-02A` Cap; `SS-02B` split/cue lỗi tùy nhịp. | Tiếng báo lỗi/keyboard vừa đủ; FX mạnh kết thúc trước CK. | Error cue vector tùy chọn. |
-| S03 | `SS-03A` Cap; `SS-03B` Gemma; `SS-03C` lịch dời hẹn/split. | Ngắt nhạc theo 04/05; CK-03/04 nghe rõ; lịch xuất hiện theo nghĩa, giữ tĩnh khi nghe nếu hữu ích. | Lịch vector; bubble nếu 05 yêu cầu. |
-| S04 | `SS-04A` mưa; `SS-04B` sofa; `SS-04C` page/crop khoảnh khắc vui. | Mưa và TV ambience không che thoại; dùng hard cut/panel reveal để tạo visual gag. | Không mặc định. |
-| S05 | `SS-05A` two-shot; `SS-05B` người nói; `SS-05C` inset hồi tưởng MF-04; `SS-05D` phản ứng. | Ambience café thấp; giữ rõ CK-01/02 nếu xuất hiện theo 05. | Inset tạo từ ảnh có sẵn. |
-| S06 | `SS-06A` Gemma đưa lịch; `SS-06B` checklist; `SS-06C` Cap deadpan; `SS-06D` đối thoại. | 1s khoảng lặng hài theo 04/05; không chồng checklist động lên CK-05. | Checklist vector. |
-| S07 | `SS-07A` cửa; `SS-07B` biển; `SS-07C` reaction/hướng nhìn Cap. | Ambience phố; ưu tiên khoảng ngừng ngắn để khán giả tự nhận ra kế hoạch vỡ. | Biển vector; insert có điều kiện. |
-| S08 | `SS-08A` market reveal; `SS-08B` khám phá print; `SS-08C` shared moment. | Montage theo Foley, nhạc và thoại đã duyệt; không lặp đủ năm CK bằng mọi giá. | Không mặc định. |
-| S09 | `SS-09A` chi tiết điện thoại; `SS-09B` full bleed; `SS-09C` hold kết. | Cho callback có khoảng thở; kết thúc truyện trước POV. | Insert tùy chọn nếu gesture không rõ. |
-| S10 | `SS-10A` tình huống và câu mời; `SS-10B` cue; `SS-10C` free response; `SS-10D` model answer; `SS-10E` kết. | 7s chờ tính từ khi cue/câu hỏi đã kết thúc; không voice, không đáp án gợi lộ trong khoảng chờ; ambience rất nhẹ hoặc tĩnh. Đáp mẫu chỉ phát sau đó. | Prompt/timer/bubble vector. |
+Dựng từ lúc Gemma chuẩn bị đi cho đến khi cô xác nhận giờ hẹn mới và nét mặt đã kịp dịu lại. Nhịp thoại và phản ứng quyết định độ dài. Các khoảng dưới đây là mốc thử khi dựng. Dùng waveform và nghe take thật trước khi chốt từng điểm cắt. Âm thanh chi tiết nằm trong [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md) §3.
 
-`VA-04` — SFX/Foley: giữ điều kiện CC0 từ upstream như v2.0. Chưa có bằng chứng nguồn cụ thể trong bản viết lại; cần ghi nguồn, license và kiểm tra file thật trước cổng yêu cầu. Không tự xác nhận audio asset đã đạt.
+| Beat & cue | Ý đồ / visual purpose | Diễn xuất | Hình nguồn & mode | Bố cục / điểm nhìn | Dựng / hiệu ứng | Thoại & điểm đồng bộ | SFX, ambience, BGM | Hold / khoảng lặng | Động cơ chuyển cảnh |
+|---|---|---|---|---|---|---|---|---|---|
+| `S01a` · `B01` · Gemma sẵn sàng | Thiết lập điều cô mong chờ | Tay nâng cổ tay, vai và nụ cười mở. Giữ năng lượng nhanh nhẹn của Gemma. | `MF-01` · A | Khung rộng đủ tay, mặt và túi. Cổ tay dẫn mắt lên mặt. | Vào thẳng khung đã bố cục, giữ tĩnh lúc đọc giờ. | `T01a` “Five fifty-five! Ready to go—” | Bước chân `SFX-01` ngắn ở đầu, nhạc ấm `BGM-01` ra trước ping. | Để chữ “go” dứt hoặc ngắt tự nhiên theo take. | Âm điện thoại cắt ngang đà của Gemma. |
+| `S01b` · ping → Gemma nhìn máy | Chuyển sự chú ý từ kế hoạch sang tin nhắn | `MF-01B` còn cười, dùng cho tò mò lúc vừa nhận tin. | `MF-01` → `MF-01B` · B | Reveal inset ở vùng phải, giữ tay cầm máy **và** mắt Gemma. Khung cũ đứng yên làm nền. | `comic-panel: inset`; vào trên transient ping. Chốt vị trí trước thoại. Nếu inset làm nhỏ mặt hoặc che cử chỉ, cắt thẳng sang medium `MF-01B`. | `T01b` “Huh? A text?” sau xung ping chính. | `SFX-02` chỉ một lần, hạ đuôi trước giọng. Nhạc đã rút. | Thử chừa khoảng nghe **0.2–0.4 s** nếu take cho phép. | Chuyển từ thứ Gemma nhìn thấy sang nguyên nhân khán giả sắp biết. |
+| `S02` · Cap và lỗi laptop | Cho thấy lỗi công việc trước khi Cap giải thích | Vai co, tay lên trán, mắt ở laptop. Cap đang mắc việc, không lạnh nhạt. | `MF-02` · B | Crop vừa giữ laptop đỏ và tay đang dở việc. Mở sang khung rộng thấy cả tư thế Cap nếu insert đủ nét. | Hai panel/cỡ cảnh kế tiếp, không push-in xuyên thoại. Màu đỏ đã có trong hình là điểm nhấn. | Để thấy lỗi trước khi vào “Hey Gemma…” (`T02`, Cap). Giữ laptop trong câu “something came up at work”. | Gõ phím `SFX-03` dẫn vào shot; rút khi lộ lỗi, trước CK-03. | Thử **0.3–0.6 s** nhìn lỗi sau nhịp gõ cuối. | Từ rắc rối công việc sang việc Cap chủ động xin dời hẹn. |
+| `S03a` · Cap đề nghị đổi lịch | Hiểu rằng Cap vẫn muốn gặp Gemma | Cap mệt và áy náy; nét dịu đến từ giọng khi đưa ra giờ mới. | `MF-03B` · A | Medium vừa đủ mắt, kính và điện thoại. | Cắt từ laptop sang điện thoại ở khoảng ngắt sau “at work”. Sau đó giữ khung. | Nửa sau `T02` “Can we take a rain check on tonight? Tomorrow at ten?” | Thoại nổi trên nền phòng rất mỏng. Không thêm chime vào lời đề nghị. | Để câu hỏi lên giọng rồi rơi trọn trước phản ứng. | Chuyển quyền chú ý từ người đề nghị sang người vừa nhận tin. |
+| `S03b` · Gemma “Oh…” → “works.” | Cảm được hụt hẫng rồi chấp nhận | Mắt Gemma hạ xuống máy; không gán nụ cười ở `MF-01B` cho câu trả lời này. Khung `MF-03A` không có động tác gật, chuyển sắc thái bằng take. | `MF-03A` / `MF-03B` · B/A | Thử split chéo tĩnh ngắn ở khoảng nghỉ sau “ten?”. Gemma vào ô trái, Cap giữ nhỏ ở phải; giữ mặt và máy ở cả hai. Đưa Gemma lên khung riêng trước “Oh”. Nếu split mất biểu cảm, dùng một cú cắt sang Gemma sớm hơn thoại. | `comic-panel: diagonal_split` rồi cut; giữ hình qua khoảng ngập ngừng sẵn trong `T03`. Lịch chỉ hiện sau “works” nếu người xem thử vẫn bỏ lỡ mốc hẹn mới. | `T03` Gemma “Oh... okay. Tomorrow at ten works.” Cap nghe, không cắt lại như thể anh đang nói. | Room tone rất thấp, hoặc giữ trống. Không BGM ở khoảng phản ứng. | Thử **0.4–0.8 s** trước “Oh” và giữ thêm sau “works” đến khi câu trả lời lắng xuống. Nghe cả khoảng nghỉ trong take để tránh kéo dài hai lần. | Kết bản thử trong khung Gemma. Khi dựng phần sau, cùng mái tóc dẫn sang cú reveal bộ đồ ngủ. |
 
-### Transfer timing đề xuất trong `S10`
+### 5.2. Phần còn lại — hướng dựng để kiểm sau khi Owner duyệt opening
 
-| Thời lượng tương đối | Chức năng |
-|---|---|
-| 0–8s | Thiết lập bàn đầy việc, Gemma mời ăn trưa (theo thoại 05). |
-| 8–12s | Cue phản hồi rõ, kết thúc câu hỏi. |
-| 12–19s | 7.0s free response, không hiện đáp án. |
-| 19–30s | Một đáp mẫu tự nhiên + đủ thời gian nghe/đọc theo 05. |
-| 30–35s | Kết nhịp ngắn, không biến thành bài giảng. |
+| Beat & cue | Ý đồ / visual purpose | Diễn xuất | Hình nguồn & mode | Bố cục / điểm nhìn | Dựng / hiệu ứng | Thoại & điểm đồng bộ | SFX, ambience, BGM | Hold / khoảng lặng | Động cơ chuyển cảnh |
+|---|---|---|---|---|---|---|---|---|---|
+| `S04` · `B03` · tối thứ Sáu | Đảo kỳ vọng thành một tối vui ngoài dự tính | Gemma thoải mái, tự bật cười. Kiểu tóc đi chơi còn nguyên làm điểm hài. | `MF-04`, `MF-04B` · B | Dùng đường chéo có sẵn của `MF-04`. Nhìn thấy mưa rồi đọc được đồ ngủ, mì và nét cười. | Reveal hai ô theo thứ tự cửa sổ → sofa. Nếu crop không đủ rõ thì nối hai khung bằng cut. | Cho trang truyện kể xong cú đổi đồ trước `T04`. | Mưa `SFX-04` sang trước hình một nhịp ngắn; giữ nền mỏng. Không thêm giọng TV. | Giữ một nhịp cho khán giả nhận ra trang phục trước “Honestly?”. | Nối vẻ thư thái với lần gặp thật tại café. |
+| `S05` · `B04` · sáng ở café | Xác nhận cuộc hẹn vẫn diễn ra, hai người hết ngượng | Cap chủ động hỏi han, Gemma vui vì tự tìm được một tối thoải mái. | `MF-05A`, `MF-05`, `MF-04B` · A/B | Mặt tiền ngắn, rồi two-shot giữ trục mắt qua bàn. Inset sofa nhỏ ở cạnh trống, tránh mặt hai người. | Đưa inset vào sau “pajamas”, giữ yên qua “pretty chill” nếu còn cần. Nếu cản tầm nhìn, giữ two-shot. | `T05` Cap hỏi, `T06` Gemma trả lời. Mốc CK-01/02 lấy từ file thoại. | `SFX-05` đặt nền quán, đưa phần rõ tiếng tách ra ngoài thoại. | Giữ một nhịp nghe Gemma nói xong, để ý nét mặt Cap. | Thấy họ thoải mái trở lại rồi mới mở ra kế hoạch mới. |
+| `S06` · `B05` · lịch trình kín | Hài từ khác biệt tính cách | Gemma hào hứng giơ lịch; Cap liếc lịch, chờ, rồi góp ý điềm tĩnh. Gemma nhượng một phần nhưng vẫn muốn tới triển lãm. | `MF-06` · B | Gemma + bảng lịch trước, crop Cap giữ cả kính và nét chán nhẹ. Hai khung cùng trục, không phóng bảng chữ nhỏ. | Cut sang Cap khi Gemma dứt lời, rồi trở về bố cục chia sẻ sau câu đề nghị. | `T07` Gemma → `T08` Cap → `T09` Gemma. Giữ tĩnh quanh “play it by ear”. | Nền café, nhạc rút trước deadpan; bỏ hiệu ứng trang trí lịch. | Thử dùng khoảng nghỉ ~1 s giữa `T07` và `T08` đã có trong v2. | “Art exhibit first!” dẫn thẳng tới cánh cửa đóng. |
+| `S07` · `B06` · gallery đóng | Để khán giả phát hiện kế hoạch lại vỡ cùng Gemma | Gemma khựng, Cap đang quan sát. Giữ nguyên hướng mắt trong hình, chưa ám chỉ anh đã thấy chợ. | `MF-07` · B | Crop biển **CLOSED** sẵn có bên phải, rồi mở khung thấy cả hai. | Reveal biển trước câu hỏi, không phủ chữ thứ hai lên biển. | `T10` Gemma sau reveal; `T11` Cap dẫn sang `S08`. | Đuôi bước chân `SFX-01` dừng ở biển nếu take nghe hợp mặt đường; nền phố `SFX-06` thấp. | Im một nhịp đọc biển rồi mới “Wait…”. | “Look across the street” dẫn mắt sang chợ. |
+| `S08` · `B06` · khám phá chợ | Thay cảm giác hụt hẫng bằng tò mò và vui | Cap để ý cơ hội, Gemma chủ động chỉ poster, cả hai chia sẻ niềm vui. | `MF-08A/B` · B | Khung rộng cho thấy sạp và ngón tay chỉ, khung sau giữ poster và mặt. | Cắt sang chợ sau lời hướng mắt, sang print sau khi Gemma gọi chú ý. | `T11` Cap, `T12` Gemma; hình dừng đổi khi nghe “ended up”. | Tăng chi tiết nền chợ trong khoảng giữa hai câu; nhạc chỉ thử sau thoại nếu nền phố chưa đủ chuyển sắc. | Cho nụ cười và print một nhịp đọc trước khi rời chợ. | Từ phát hiện tình cờ tới câu hỏi họ sẽ làm gì tiếp. |
+| `S09` · `B07` · callback | Chốt rằng Gemma đã tự chọn linh hoạt | Cap hỏi tinh nghịch; Gemma buông chuyện lịch trình, Cap cười hưởng ứng. | `MF-09` · A | Two-shot giữ mặt và túi trong cùng khung. Quần áo và print nối với `MF-08B` theo phần nhìn thấy. | Chuyển chú ý qua thoại, giữ frame qua “No schedule”. `MF-09` không chứng minh điện thoại được cất, nên không dựng insert giả cử chỉ. | `T13` Cap → `T14` Gemma → `T15` Cap. | Nền phố thấp, cho nghe nụ cười trong take. | Giữ một nhịp sau “Now we’re talking.” | Kết truyện rồi mới sang bề mặt sổ tay. |
 
-Đây là ngân sách 35s, phải canh lại theo độ dài lời thoại thực tế. Phần này chỉ kiểm tra một hành vi dời hẹn lịch sự; không tuyên bố đã kiểm tra transfer của cả 5 CK.
+### 5.3. Nhịp riêng của từng phần
+
+- **Story Experience (`S01–S09`)** đổi bố cục khi đổi điểm nhìn, phát hiện hay tâm trạng. Mỗi lần nhìn sang ô mới có tác nhân trong hình, thoại hoặc tiếng động.
+- **Learning Notebook (`TPL-02`)** giữ trang scrapbook ổn định. Cho người xem đọc cụm và nghĩa trước khi bổ sung ngữ cảnh hoặc ghi chú. Khi kiểm timeline, dành thời gian đọc theo độ dài thẻ và câu mẫu thực tế.
+- **Passive Listening (`PL-01`)** giữ bố cục café ổn định. Sprite theo người nói, người nghe và eye-line. Chia câu theo audio, làm nổi cụm khi giúp hiểu nghĩa. Giữ mặt người nghe đủ sáng để đọc phản ứng.
+- **Your Turn (`S10 / TPL-05`)** lấy mốc câu hỏi dứt → 7.0 s để tự đáp → hiện đáp mẫu hai dòng đồng thời với voice. Trong v2, plate hold là **6.8 s**, còn khoảng từ hết voice câu hỏi (`183.567`) đến voice đáp (`190.567`) là **7.0 s**. Kiểm lại bằng hai mốc riêng ở bản ráp tiếp theo.
 
 ---
 
@@ -342,15 +355,11 @@ Saturday late afternoon or warm golden hour back at The Corner Café, friendly e
 
 Các mã trên là ID dự phòng đề xuất, chưa cấp thành asset sản xuất. Nếu vượt ngân sách mục tiêu, báo Owner lý do kể chuyện và chi phí thay vì bỏ một frame cần thiết hoặc tăng asset hàng loạt.
 
-### 6.2. Thứ tự generation
+### 6.2. Dựng thử từ ảnh có sẵn
 
-1. **Visual spike:** gen `MF-01`, `MF-03A` (dùng MF-01 làm ref), `MF-04`. Kiểm tra cùng nhân vật/outfit/không gian, đổi trạng thái và khả năng crop panel. Nếu cần kiểm riêng café, thêm thử `MF-05 → MF-06` sau khi spike đầu đạt.
-2. **Friday continuity:** gen `MF-02`, rồi quyết định có cần `MF-03B` hay không. Khóa source ảnh được duyệt, không tự thay dossier bằng kết quả gen mới.
-3. **Saturday continuity:** gen `MF-05`, duyệt outfit và bàn; gen `MF-06`, `MF-07`, `MF-08`, `MF-09` với ref phù hợp.
-4. **POV:** gen `MF-10`, kiểm tra eye-line trực tiếp và vùng dành cho prompt.
-5. **Assembly test:** dựng thô bằng cut/hold/crop/panel reveal + audio thực tế; chỉ sau đó quyết định insert, effect hoặc selective layer bổ sung.
-
-Có thể gen song song những ảnh không phụ thuộc continuity đã khóa. Không gen song song các trạng thái phụ thuộc vào một frame chưa duyệt rồi kỳ vọng chúng tự đồng nhất. Reference-based editing là lựa chọn, không phải bảo đảm pixel-level consistency.
+1. Ráp `MF-01 → MF-01B → MF-02 → MF-03B → MF-03A` với take `T01a/T01b/T02/T03` trước. Kiểm đọc tay, mắt và máy ở kích thước điện thoại rồi chọn crop, inset hoặc split.
+2. Vidkit đã có `comic-panel` (`inset`, `diagonal_split`), `comic-motion`, `comic-sfx` và lớp âm thanh timeline. Thử cut/hold trước khi thêm motion. Cắt sạch là fallback nếu panel che ánh mắt hoặc mất nét.
+3. Nguồn kiểm trực quan là các ảnh `MF-*` hiện có, kích thước 1024×576. Chỉ xem xét xin bổ sung một hình nếu bản thử bằng cut/crop và thoại thật vẫn thiếu một thông tin hoặc phản ứng cần để hiểu truyện. Ghi shot, thiếu hụt và lý do trước khi đề xuất Owner.
 
 ### 6.3. Crop & output QA
 
@@ -366,7 +375,7 @@ Có thể gen song song những ảnh không phụ thuộc continuity đã khóa
 
 | ID | Tiêu chí kiểm tra | Bằng chứng cần có |
 |---|---|---|
-| `VQ-01` | Khớp 04/05: 8 beat, 10 window, 220s; giữ scope đã duyệt. | So khớp trực tiếp upstream và lời thoại thực tế. |
+| `VQ-01` | Khớp chuỗi beat và thoại trong 04/05. Nhịp bản thử lấy theo diễn xuất và âm thanh thực tế. | So khớp trực tiếp upstream và lời thoại thực tế. |
 | `VQ-02` | Narrative readability: có kỳ vọng, cú vỡ kèo, trải nghiệm tối thứ Sáu, kế hoạch thứ hai thất bại, khám phá và callback. | Storyboard/cut thử xem được kể cả khi chưa có FX. |
 | `VQ-03` | Character canon: khuôn mặt, tóc, màu da, tỷ lệ, tuổi biểu kiến, kính và fashion DNA. | Ref canonical + ảnh gen được duyệt; so trực quan cùng điều kiện phối cảnh. |
 | `VQ-04` | Continuity: đúng outfit từng ngày, bố cục bàn café, laptop, cốc, điện thoại, túi và art print. | Bảng continuity và các ảnh theo chuỗi. |
@@ -379,12 +388,9 @@ Có thể gen song song những ảnh không phụ thuộc continuity đã khóa
 | `VQ-11` | Production feasibility: ưu tiên frame/page, asset rời có lý do, không skeletal. | Asset manifest và chi phí/thời gian gen thực tế so với C3 theo upstream. |
 | `VQ-12` | Kỹ thuật & license: component/preset tồn tại hoặc có fallback đã duyệt; VA-04 CC0 được xác minh. | Repo/API check, source/license record theo quy trình hiện hành. |
 
-**Trạng thái cập nhật (`2026-12-06`):** Toàn bộ `11` Master Frames (`MF-01..MF-11`), `Mode B` sprites (`Gemma` + `Cap`), `59` plates `TPL-01..08`/`PL-01` và `6` trang `Booklet` đã lưu và tích hợp đầy đủ. Bản dựng v2 (`pilot01-weekend-plans.mkv`, `fca566125e24`, `218.80 s`) và `PL-01` (`3c6c096396bf`, `124.02 s`) đã hoàn tất và vượt qua **Round 2 Independent Per-Second Review (`PASS`)**; hiện chỉ chờ Owner kiểm điện thoại, nghe tai và YouTube Studio End Screen (`HG-2`/`HG-3`).
+**Trạng thái cập nhật (2026-12-06):** Đã đối chiếu shot, ảnh nguồn, thoại và cửa sổ clip v2. Bản dựng v2 `fca566125e24` và đợt Round 2 PASS là hồ sơ kiểm kỹ thuật lịch sử. Owner yêu cầu sửa hướng đạo diễn trước khi nghiệm thu trải nghiệm xem.
 
-**Handoff:**
-
-- Owner: kiểm `3` sản phẩm v2 trên điện thoại thật, loa ngoài và YouTube Studio End Screen để ký `HG-2` / `HG-3` (xem chi tiết tại [08_FINAL_QC.md](en/08_FINAL_QC.md)).
-- Layer 8 (`EPIC-042G` / `EPIC-042H`): sau khi Owner ký `HG-2`/`HG-3`, chốt `08_FINAL_QC.md` và xuất bản Booklet lên GitHub Pages.
+**Bằng chứng cần trình Owner:** video opening có tiếng, từ đà chuẩn bị của Gemma qua ping và lỗi laptop đến lúc cô chấp nhận hẹn lại. Khi xem thử, kiểm được nguyên nhân lỡ hẹn, Cap đang đề nghị dời hẹn và khoảng im của Gemma có dụng ý. Kiểm inset/split trên màn hình nhỏ và độ rõ của thoại so với cue. Các shot trong §5.2 là phương án đề xuất cho lượt sau. QG-6 và Human Gate của bản dựng mới còn mở.
 
 ---
 
@@ -404,4 +410,4 @@ Có thể gen song song những ảnh không phụ thuộc continuity đã khóa
 | QA | Thêm ref lock, crop test, assembly test và điều kiện tạo asset bổ sung. |
 | Gate | Đề xuất REVIEW REQUIRED / READY FOR VISUAL SPIKE; trạng thái chính thức do quy trình repo xác nhận. |
 
-**North Star:** Gen những hình cần thiết để kể chuyện hay; chỉ animate những thứ làm câu chuyện hay hơn.
+**v2.5:** §3 giữ timeline v2 làm mốc kiểm, §5 thay bảng screen-state bằng beat sheet và §6 chuyển sang dựng thử từ artwork có sẵn.
