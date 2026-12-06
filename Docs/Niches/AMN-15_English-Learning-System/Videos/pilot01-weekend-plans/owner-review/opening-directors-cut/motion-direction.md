@@ -1,0 +1,50 @@
+# Opening · Cinematic Atmosphere & Motion Comic
+
+Giữ nguyên mốc cắt, thoại, các cue SFX và tổng thời lượng timeline của bản A. B dùng cùng tranh Owner đã giao. Hai nhịp đầu của thử đồ và nước hoa dùng crop có bảo toàn tỷ lệ từ triptych gốc. Bản A/B dùng chung bản phối của A để so được hình và điểm đồng bộ với âm.
+
+## Audit Vidkit
+
+| Nhóm | Khả năng và quyết định |
+| --- | --- |
+| Environmental FX | **Có sẵn.** `ParticlesFactory.make` dựng `ParticleField` với preset, seed, count và region. Dùng bụi vùng xa ở phố và hạt thấp vùng vòi xịt. Particle là lớp độc lập theo thời gian, dừng ở khoảng lặng. |
+| Cinematic Lighting FX | **Có sẵn, cần cấu hình.** `EffectFactory.make` xếp hiệu ứng lên lớp dưới. `LightSweep.apply` tạo dải sáng quét theo thời gian; glow và vignette hoạt động trên ảnh nền theo strength. `effect` không có nguồn sáng vị trí độc lập. Dùng cường độ thấp và ánh sáng vốn có trong tranh. |
+| Comic FX | **Có sẵn.** `ComicPanelFactory` hỗ trợ polygon, inset, split. `comic-fx` có radial, gloom và directional lines; `comic-manpu` và `comic-sfx` hỗ trợ dấu và chữ. Dùng crop bố cục trực tiếp cho một → hai → ba ô để chọn đúng nét mặt. Thêm radial có fade ở nhịp tìm được áo và hero. |
+| Camera & Depth FX | **Có sẵn, cần cấu hình.** Mốc `frame` / `move` của track video hỗ trợ push-in. Parallax thật và che lớp cần các lớp ảnh tách; với opening này push-in đã đủ và giữ nguyên master. Focus shift, mưa và hơi nước môi trường là **không cần** trong năm test. |
+| Hạt nước hoa riêng | **Gap được tái hiện.** `preset_from` và `ParticlesFactory` có đường nhận cấu hình; nhưng ngách AMN-15 từ chối khóa `particle_presets` trước khi compile timeline, với thông báo “the pack has a key nobody reads”. Dấu vết mã ở `json_niche_pack_loader.py` phần kiểm khóa và `intent_wiring.resolve_particle_presets`. Hạt dust giới hạn vùng trên hai shot dùng để thử nhịp. Renderer hạt hiện làm field theo vùng, không có emitter bám vòi. Nếu mở spec, kiểm tối thiểu một timeline load được preset riêng, `video-frame --info` báo preset và vẫn render được preset mặc định. Chỉ mở spec cho hỗ trợ config hoặc emitter nếu Owner thấy lớp hiện tại chưa kể được gag. |
+
+[USAGE](../../../../../../../tools/vidkit/docs/USAGE.md) · [FX keys](../../../../../../../tools/vidkit/docs/fx/KEYS.md) · [FX catalogue](../../../../../../../tools/vidkit/docs/fx/README.md)
+
+## Chỉ đạo theo shot
+
+| Shot và thời gian | Ý đồ và bố cục | Chuyển động, vùng và cường độ | Cue đồng bộ |
+| --- | --- | --- | --- |
+| CITY 0–3.00 | Mời khán giả vào chiều thứ Sáu | Push-in 1.055 toàn cảnh. 22 hạt bụi 0.10–2.85 s, làn sáng strength 0.34 với sweep nội bộ 0.09 ở 0.15–2.80 s. Không đặt accent comic để giữ sự yên bình trước montage. | Ambience phố từ đầu. |
+| BATH 3.00–4.50 | Đưa sự háo hức vào căn phòng | Giữ nguyên góc cửa và ánh sáng. Chuyển vào 0.16 s, để khăn và nét mặt dẫn nhìn. | Cửa và bước chân ở 3.00 s. |
+| FIT1 4.50–6.15 | Thấy rõ Gemma đang phân vân | Crop cận mặt và móc áo phủ khung, giữ ổn định để đọc ánh mắt. | Móc áo vào sát đầu khung. |
+| FIT2 6.15–7.80 | Thấy cô quăng bỏ áo | Ô đầu thu trái, ô thứ hai lớn hơn và chiếm phải. Đổi bố cục trong 0.12 s. Nét hành động gốc đã đủ dẫn mắt về tay. | Vải vào 6.19 s. |
+| FIT3 7.80–10.47 | Trả nhịp tìm được đồ ưng ý | Mở trang ba ô với radial ở ô phải, opacity 0.28 trong 0.57 s. Giữ khuôn mặt và áo đọc rõ sau fade. | Câu “Oh, that’s so me” vào 7.99 s. |
+| GLASSES, STAR, LIP, STRAP 10.47–16.27 | Đọc cử chỉ và cá tính qua cận cảnh | Giữ khung tĩnh. Chỉ STAR có 6 nét nhấn, opacity 0.24 trong 0.4 s. Dây túi dùng đúng một trạng thái hiện có, nên đọc là cử chỉ nhấc dây. | Click, tap, son chạm và tiếng dây theo từng cut. |
+| SPRAY, SURPRISE 16.27–17.97 | Xịt thử rồi lỡ tay | Lần đầu cận đầy khung. Lần hai ô phản ứng lớn bên phải và ô trước bên trái. Hai lớp vùng vòi 9 và 17 hạt, 0.47 và 0.69 s. Dùng lượng hạt và thời gian để phân biệt hai lần xịt. Không dồn hạt lên mặt. | Hai take xịt độc lập theo panel. |
+| HOLD, LAUGH 17.97–22.97 | Giữ một nhịp nhận ra rồi để Gemma tự cười | HOLD giữ hình 1.3 s và tắt hạt. LAUGH mở ô cười, giữ đủ hết câu. Không thêm camera để người xem đọc biểu cảm. | Nhạc ngắt 17.97–19.27 s. Gemma vào 19.39 s. |
+| HERO 22.97–26.47 | Một khoảnh khắc tự cổ vũ | Push-in 1.055. Radial opacity 0.24 quanh vùng gương 1.08 s và glow blend 0.27 trong 1.65 s. Rút hiệu ứng để giữ chất mực và hình phản chiếu. | Chime vào 23.09 s. |
+| V01 26.47–29.32 | Tập trung vào đồng hồ và đà ra cửa | Giữ bố cục bản A, đồng hồ hiện theo cue hiện có. Ánh sáng ổn định trước cú ping. | Bước chân, nhạc và câu “Ready to go”. |
+| V02 29.32–31.96 | Điện thoại chen ngang | Giữ chữ PING ở 29.32–29.77 s, không thêm hạt. Hình gốc còn nụ cười rộng, nên mức gián đoạn ở B đến từ điểm cắt và tiếng động. | Ping 29.318 s, nhạc dừng, câu Gemma bắt đầu 29.818 s. |
+| V03 31.96–36.73 | Bước sang căn phòng căng thẳng của Cap | Push-in 1.045, vignette blend 0.46 với amount 0.32. Nét gloom opacity 0.18 trong 0.51 s quanh laptop trước lời Cap, giữ mặt và dòng thoại rõ. | Bàn phím vào 31.756 s, dẫn qua điểm cắt. |
+| V04 36.73–39.88 | Đọc đồng thời người xin dời và người nhận | Giữ split hai không gian. Nền và gáy khung đứng yên để xem được phản ứng. | Cap đề nghị giờ mới. |
+| V05 39.88–45.39 | Dành khoảng cho Gemma đáp | Giữ toàn khung Gemma sau split. Không phủ hiệu ứng lên mắt và khoảng ngập ngừng. | Gemma vào 40.732 s, rồi giữ hậu nhịp. |
+
+
+## Bản xem duyệt
+
+Các clip chuyển động dưới `build/motion-review/` của project opening. A ở trái và B ở phải. Cả hai dùng đúng cùng audio của bản A, để các cue cửa, vải, hai lần xịt, chime và bàn phím có cùng mốc khi so. Hai bản opening giữ 45.502 s ở container phát lại.
+
+- `01-friday-street.mp4`
+- `02-outfit-chaos.mp4`
+- `03-perfume-comedy.mp4`
+- `04-hero-mirror.mp4`
+- `05-cap-work-issue.mp4`
+- `opening-motion-B.mp4` và `opening-motion-B-phone.mp4` cho toàn opening.
+
+`video-frame --info` xác nhận lớp particle và ánh sáng ở phố, radial và glow ở hero, vignette ở Cap. `video-motion` báo 0 ở camera cho các lớp này, nên dùng các khung decode liên tiếp của bản render để xác nhận hình thực sự đổi. `video-frame --compare` nhận tệp scenes cũ, còn A và B của opening đều đến từ timeline; phép so trực tiếp ở đây là video hai cột đồng thời và kiểm khung decode. Bản 854×480 dùng để xem bố cục nhỏ. Độ dễ nghe và dễ đọc trên thiết bị thật chờ Owner xác nhận ở gate của opening.
+
+B cuối có SHA-256 rút gọn `928154bdde18`, A là `87588aa35d02`. Kiểm byte luồng AAC trùng khớp. Vidkit render 1362 frame, 56 clip trên timeline và 0 lỗi. Đã kiểm bố cục một → hai → ba ô ở thử đồ và nước hoa, kiểm khung thoại 37.8 s với subtitle hiển thị ở bản 854×480. Phụ đề nằm dưới mặt và tay. Hạt nước hoa vẫn là nhấn nhẹ và bố cục đảm nhiệm phần lớn độ rõ của gag.

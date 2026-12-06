@@ -38,3 +38,7 @@
 | VA-129 | Gemma opening line `../../../../assets/audio/lines/OPEN_GEMMA_01_weekend.mp3` | Owner-delivered ElevenLabs take at 15_59_44; Owner confirmed Gemma despite original filename label | Project production | 2026-12-06 |
 | VA-130 | Gemma opening line `../../../../assets/audio/lines/OPEN_GEMMA_02_thats_me.mp3` | Owner-delivered ElevenLabs take at 16_00_01; Owner confirmed Gemma despite original filename label | Project production | 2026-12-06 |
 | VA-131 | Gemma opening line `../../../../assets/audio/lines/OPEN_GEMMA_03_perfume_laugh.mp3` | Owner-delivered ElevenLabs take at 16_00_40; Owner confirmed Gemma despite original filename label | Project production | 2026-12-06 |
+| VA-132 | Opening layout `montage/outfit-dynamic-setup.jpg` | Aspect-preserving crop from Owner outfit triptych | In-house | 2026-12-06 |
+| VA-133 | Opening layout `montage/outfit-dynamic-escalation.jpg` | Aspect-preserving crop from Owner outfit triptych | In-house | 2026-12-06 |
+| VA-134 | Opening layout `montage/perfume-dynamic-setup.jpg` | Aspect-preserving crop from Owner perfume triptych | In-house | 2026-12-06 |
+| VA-135 | Opening layout `montage/perfume-dynamic-reaction.jpg` | Aspect-preserving crop from Owner perfume triptych | In-house | 2026-12-06 |

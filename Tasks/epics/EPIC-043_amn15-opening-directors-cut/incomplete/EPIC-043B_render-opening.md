@@ -47,7 +47,7 @@
 
 ## Resume
 
-- **Last verified result:** Đã nhận xác nhận giọng từ Owner và lồng ba take Gemma vào bản có đủ 10 Foley. Timeline 45.385 s, 46 clip, 0 lỗi. [Mốc dựng âm](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
-- **Unchecked criteria:** Rà từng câu bằng tai đối chiếu phụ đề, xem lại nhịp mở đầu và kiểm mix trên loa điện thoại.
-- **Blocker:** Đã có ba take Gemma. Bản sản xuất còn chờ vòng nghe và review.
-- **Next action:** Xem MP4 có giọng mới, chốt mix và chuyển 043C khi đạt tiêu chí.
+- **Last verified result:** Bản motion B dài 45.502 s, audio khớp A, đã dựng năm clip A/B thực. [Chỉ đạo theo shot và kiểm tra](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md).
+- **Unchecked criteria:** Owner xem các đoạn A/B, nghe trực tiếp ở bản nhỏ và chọn hướng cho opening.
+- **Blocker:** Chưa có Owner approval để áp dụng hướng sang các cảnh ngoài opening.
+- **Next action:** Tiếp nhận review chuyển động và ghi quyết định trước khi mở rộng.

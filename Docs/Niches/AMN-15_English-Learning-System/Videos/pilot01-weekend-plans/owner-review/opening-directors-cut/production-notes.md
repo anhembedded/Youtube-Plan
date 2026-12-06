@@ -47,3 +47,7 @@ Bản animatic 34.565 s trên timeline, file render 34.621 s. Vidkit đọc 23 c
 - Owner xác nhận ba file là giọng Gemma, nhãn Mark ở tên tải xuống bị sai. Lưu các bản sao y nguyên theo tên `OPEN_GEMMA_01_weekend.mp3`, `OPEN_GEMMA_02_thats_me.mp3` và `OPEN_GEMMA_03_perfume_laugh.mp3`. Ánh xạ theo thứ tự giờ tạo 15:59:44, 16:00:01 và 16:00:40.
 - Đặt take vào 3.250–6.097 s, 7.990–10.341 s và 19.390–22.786 s. Lời đầu nối qua ô thử đồ đầu tiên. Giữ ô chọn được bộ đồ và ô bật cười lâu hơn để cuối câu vẫn nằm trên đúng hành động. Timeline 45.385 s, 46 clip, 0 lỗi.
 - MP4 xem thử nằm tại `long/en/produce/VP-026_opening-directors-cut/build/pilot01-opening-gemma-foley.mp4` trong thư mục video. Cần rà bằng tai nội dung, âm sắc và phụ đề với take, cùng cách nghe Foley qua loa điện thoại.
+
+## A/B chuyển động
+
+Đã dựng năm clip A/B có audio, bản B toàn đoạn và bản 854×480. [Audit, chỉ đạo shot và file duyệt](motion-direction.md). Chờ Owner duyệt hướng trước khi dùng cho phần còn lại.
