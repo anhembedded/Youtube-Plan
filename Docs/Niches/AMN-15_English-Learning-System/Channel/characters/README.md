@@ -13,10 +13,10 @@ Mỗi nhân vật chính (`CHR-01..CHR-06`) có một thư mục riêng theo `id
 | `outfits/` | Trang phục đã duyệt theo bối cảnh qua các tập (`FRI-OUT`, `SAT-OUT`…) | `<id>_outfit_<slug>.(jpg\|png)` *(ví dụ `gemma_outfit_sat-out.jpg`)* |
 | `sprites/` | Sprite tách nền `RGBA` (`768×1024`) dùng cho `PL-01` & overlay | `(norm_)?<id>_<pose-or-sheet>.(png\|jpg)` *(giữ tên đang bind trong `episode-learning.json`)* |
 | `ref_plates/` | Khung hình đơn / biểu cảm cận đẹp trích ra để tham chiếu hoặc tái dùng | `<id>_plate_<slug>.(jpg\|png)` *(ví dụ `cap_plate_deadpan-spare.png`)* |
+| `kits/` *(tùy chọn)* | Sticker / đạo cụ scrapbook riêng của nhân vật (bind qua `presentation-assets/manifest.json`) | `<id>_<slug>.png` *(ví dụ `gemma_butterfly.png`, `cap_coffee_ring.png`)* |
 
 - **Quy tắc chung cho `<slug>`:** chỉ dùng chữ thường `a-z`, số `0-9` và dấu gạch nối `-` (kebab-case); **không** khoảng trắng, **không** chữ hoa, **không** ký tự đặc biệt; mỗi tệp `<= 50 MiB` (`D-028`).
 - **Tài sản chung nhiều nhân vật:** đặt tại `Channel/visual-references/cast/` theo mẫu `cast_<nn>_<slug>.(png|jpg)` (bảng chiều cao, lineup, turnaround chung).
-- **Sticker / đạo cụ scrapbook riêng của nhân vật** (cho `TPL-02/06` qua `manifest.json`): giữ tại `Channel/presentation-assets/05_character_kits/<id>/`.
 
 ---
 

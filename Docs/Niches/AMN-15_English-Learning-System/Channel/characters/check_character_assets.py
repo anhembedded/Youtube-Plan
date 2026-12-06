@@ -34,8 +34,10 @@ def _check_character(cid: str, errors: list[str]) -> int:
         "ref_plates": re.compile(rf"^{cid}_plate_[a-z0-9][a-z0-9-]*\.(jpg|png)$"),
         "sprites": re.compile(rf"^(?:norm_)?{cid}_[a-z0-9_]+\.(png|jpg)$"),
     }
+    if (cdir / "kits").is_dir():
+        patterns["kits"] = re.compile(rf"^{cid}_[a-z0-9_]+\.png$")
     count = 0
-    for sub in REQUIRED_SUBDIRS:
+    for sub in list(REQUIRED_SUBDIRS) + (["kits"] if (cdir / "kits").is_dir() else []):
         sdir = cdir / sub
         if not sdir.is_dir():
             errors.append(f"Missing subdir: characters/{cid}/{sub}")
