@@ -63,3 +63,16 @@
 ## Production Integration Spike — Review 2026-12-05
 
 Owner đã duyệt art direction theo *Complete Artwork First — Selective Asset Separation*. Bài học áp dụng cho `BP-30/33/34/44`: giữ complete artwork, tăng cỡ phrase/meaning và bố cục hai dòng; nhóm nhãn với lời đáp; dùng bìa booklet thật làm CTA; tránh đuôi thoại gán sai người nói. [Preview kế tiếp](../../Videos/pilot01-weekend-plans/owner-review/epic042e/README.md) có timing từ audio gốc và kiểm ở `640 px`; phiên bản tinh chỉnh/timeline/audio vẫn chờ Human Gate, chưa thêm benchmark đã duyệt mới.
+
+## Mốc đã duyệt cho cảnh truyện motion comic · Pilot 01
+
+- **Đầu ra đã duyệt:** Opening có viền, 45.502 s, SHA-256 rút gọn `32e8bd363310`. [QC và xác nhận Owner](../../Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/QC.md)
+- **Chia panel theo diễn xuất:** Ưu tiên một khung đọc rõ biểu cảm, rồi chia hai khi hành động mới xuất hiện, mở đủ ba ô khi tới payoff. Cảnh thử đồ là mốc. Crop theo tỷ lệ tranh. Xem các ô ở cỡ điện thoại trước khi khóa.
+- **Hiệu ứng gắn với nguyên nhân:** Tiếng ping đi cùng điểm nhìn sang điện thoại. Nước hoa có hai cú xịt riêng, ngắt nhạc để đọc phản ứng, rồi mới vào tiếng cười. Ở cận má Gemma, hình ngón tay chạm sao và tiếng tap đã dẫn mắt nên bản duyệt bỏ dấu lấp lánh nổi giữa mặt.
+- **Viền giấy liên tục:** Nếu dùng viền cho đoạn truyện, đặt sau bước ghép cảnh để viền giữ đúng vị trí qua fade, wipe và split. Giữ đường chia ô ở bên trong. [Chỉ đạo theo shot và cách xuất](../../Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md)
+
+### Áp dụng cho tập sau
+
+- **Storyboard và audio design.** Mỗi beat ghi thành đầu mục gồm trạng thái cảm xúc trước và sau, hành động đổi nhịp, điều khán giả cần nhìn, bố cục và phản ứng, rồi đến cue thoại, SFX, nhạc hoặc khoảng lặng. Ghi rõ vì sao phải cắt hay giữ khung.
+- **Animatic có tiếng.** Dựng thử một đoạn có đủ hành động, gián đoạn và phản ứng bằng tranh hiện có hoặc khung tạm. Xem với thoại, ambience và SFX theo cue để chốt điểm cắt, khoảng giữ và vùng crop trước khi đặt thêm tranh. Cảnh chọn đồ và cú ping của Pilot 01 là mốc đối chiếu cho hai loại nhịp khác nhau.
+- **Bản xuất để duyệt.** Xem liền mạch để kiểm cảm xúc và thứ tự chú ý trong khung, sau đó xem trên điện thoại để kiểm thoại và chữ. Kiểm viền ở điểm chuyển cảnh. Ghi đúng phiên bản MP4 đã xem và các điểm cần sửa theo timecode.

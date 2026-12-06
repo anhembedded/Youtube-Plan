@@ -32,7 +32,7 @@
 ## 3. Acceptance criteria
 
 - [ ] 1. (`C7`) Có bản QC ghi file, hash, mốc lỗi và kết quả xem. Các lỗi chặn được sửa hoặc đưa lại 043B kèm mốc và hành động.
-- [ ] 2. (`C7`) Owner nhận và chấp nhận đúng file opening có tiếng. Ghi ngày, phiên bản và bằng chứng duyệt. Giữ epic mở nếu Owner yêu cầu sửa.
+- [x] 2. (`C7`) Owner nhận và chấp nhận đúng file opening có tiếng. Ghi ngày, phiên bản và bằng chứng duyệt. Giữ epic mở nếu Owner yêu cầu sửa.
 
 ## 4. Approach and verification
 
@@ -51,6 +51,6 @@ Bản cần xem là `opening-cinematic-paper-border.mp4`, hash `32e8bd363310`. [
 | AC | Check method | Expected result | Evidence | Actual result |
 | --- | --- | --- | --- | --- |
 | 1 | Đối chiếu SHA-256 và metadata file rồi ghi nhận từng lỗi có timecode sau khi xem nghe | QC gắn đúng bản xuất và ghi điểm cần sửa | Có hash, thời lượng, đo âm và kiểm viền trong QC | Pending device review |
-| 2 | Ghi phản hồi của Owner kèm ngày và hash của phiên bản được xem | Có quyết định trên đúng bản có viền | Đã duyệt hướng của B trước bản có viền | Pending latest cut acceptance |
+| 2 | Ghi phản hồi của Owner kèm ngày và hash của phiên bản được xem | Có quyết định trên đúng bản có viền | Owner xác nhận “Bạn này chốt rùi” ngày 2026-12-06 trên bản `32e8bd363310` | Pass |
 
 - **Independent review:** Pending. Ghi thiết bị và kết quả xem/nghe trên đúng file có viền.
