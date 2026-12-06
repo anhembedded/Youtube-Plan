@@ -164,6 +164,27 @@
       "status": "pending_imagegen"
     },
     {
+      "id": "paper-cream-strip-medium",
+      "category": "01_paper_surfaces",
+      "file": "01_paper_surfaces/paper_cream_strip_medium.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "nine_slice",
+      "anchor": "center",
+      "safe_text_area": [0.08, 0.14, 0.92, 0.86],
+      "pilot01_required": true,
+      "status": "ready"
+    },
+    {
+      "id": "brand-the-corner-stories",
+      "category": "08_brand_identity",
+      "file": "08_brand_identity/masthead_the_corner_stories.png",
+      "alpha_mode": "rgba_cutout",
+      "resize_policy": "contain",
+      "anchor": "top_left",
+      "pilot01_required": true,
+      "status": "ready"
+    },
+    {
       "id": "brand-the-corner-notebook",
       "category": "08_brand_identity",
       "file": "08_brand_identity/masthead_the_corner_notebook.png",

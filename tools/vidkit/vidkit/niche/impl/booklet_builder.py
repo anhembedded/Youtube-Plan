@@ -65,7 +65,7 @@ class Amn15BookletBuilder(BookletBuilder):
         for page_id, fname, title in _BOOKLET_SPECS:
             art_uri = require_asset_uri(assets_root, pages_map.get(page_id), f"booklet_pages.{page_id}", strict_production)
             if art_uri:
-                body = f"<img src='{art_uri}' style='width:100%;height:100%;object-fit:contain;display:block;'/>"
+                body = f"<img src='{art_uri}' style='width:100%;height:100%;object-fit:cover;display:block;'/>"
             else:
                 body = _fallback_items_html(episode, page_id, title)
             out.append({"id": page_id, "filename": fname, "title": title, "html": _wrap_doc(width, height, self._fonts_root, body)})
@@ -87,8 +87,11 @@ class Amn15BookletBuilder(BookletBuilder):
         return (
             "<!doctype html><html lang='en'><head><meta charset='utf-8'>"
             "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+            "<link rel='preconnect' href='https://fonts.googleapis.com'>"
+            "<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Nunito+Sans:wght@600;700&display=swap'>"
             f"<title>{esc(title)}</title>"
-            "<style>body{margin:0;background:#F3E9D9;color:#29242D;font-family:system-ui,sans-serif;}"
+            "<style>body{margin:0;background:#F3E9D9;color:#29242D;font-family:'Nunito Sans',system-ui,sans-serif;}"
+            "h1{font-family:'Kalam',cursive;margin:4px 0 0;}"
             ".wrap{max-width:760px;margin:0 auto;padding:20px 14px 48px;}"
             ".top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px;}"
             ".btn{background:#AC557E;color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:700;}"

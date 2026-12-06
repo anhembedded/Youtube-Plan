@@ -3,8 +3,8 @@
   "schema": "timeline/1",
   "comment": "Dựng được bằng vidkit (EPIC-041E, VP-026_en). Giây khoảng nghỉ là đề xuất theo storyboard; sửa 'plus' để đổi nhịp.",
   "loudness": {
-    "lufs": -12.8,
-    "true_peak_db": -1.5
+    "lufs": -14.0,
+    "true_peak_db": -1.6
   },
   "pictures": {
     "MF-01": {
@@ -102,6 +102,81 @@
     },
     "TPL-03_05": {
       "file": "produce/VP-026_en/plates_render/video/TPL-03_05_pass_2_transcript.png"
+    },
+    "TPL-03_01_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_1_clean.png"
+    },
+    "TPL-03_01_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_2_transcript.png"
+    },
+    "TPL-04_01_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_01_question.png"
+    },
+    "TPL-04_01_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_01_hold.png"
+    },
+    "TPL-04_01_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_01_answer_reveal.png"
+    },
+    "TPL-03_02_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_02_pass_1_clean.png"
+    },
+    "TPL-03_02_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_02_pass_2_transcript.png"
+    },
+    "TPL-04_02_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_02_question.png"
+    },
+    "TPL-04_02_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_02_hold.png"
+    },
+    "TPL-04_02_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_02_answer_reveal.png"
+    },
+    "TPL-03_03_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_03_pass_1_clean.png"
+    },
+    "TPL-03_03_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_03_pass_2_transcript.png"
+    },
+    "TPL-04_03_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_03_question.png"
+    },
+    "TPL-04_03_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_03_hold.png"
+    },
+    "TPL-04_03_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_03_answer_reveal.png"
+    },
+    "TPL-03_04_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_04_pass_1_clean.png"
+    },
+    "TPL-03_04_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_04_pass_2_transcript.png"
+    },
+    "TPL-04_04_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_04_question.png"
+    },
+    "TPL-04_04_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_04_hold.png"
+    },
+    "TPL-04_04_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_04_answer_reveal.png"
+    },
+    "TPL-03_05_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_05_pass_1_clean.png"
+    },
+    "TPL-03_05_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_05_pass_2_transcript.png"
+    },
+    "TPL-04_05_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_05_question.png"
+    },
+    "TPL-04_05_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_05_hold.png"
+    },
+    "TPL-04_05_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_05_answer_reveal.png"
     }
   },
   "tracks": [
@@ -112,9 +187,12 @@
         {
           "id": "V00",
           "picture": "TPL-01",
-          "duration": 4.0,
+          "duration": 3.6,
           "frame": {
             "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.03
           },
           "comment": "Part 1: TPL-01 Episode Opening"
         },
@@ -264,7 +342,7 @@
             "zoom": 1.0
           },
           "move": {
-            "zoom": 1.08
+            "zoom": 1.02
           },
           "comment": "S07 triển lãm đóng cửa"
         },
@@ -316,96 +394,260 @@
         {
           "id": "V_NB1",
           "picture": "TPL-02_01",
-          "duration": 3.5,
+          "end": {
+            "after": "NB_VO1",
+            "plus": 1.6
+          },
           "frame": {
             "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
           },
           "comment": "Part 3: TPL-02 Note 01"
         },
         {
-          "id": "V_LA1",
-          "picture": "TPL-03_01",
-          "duration": 2.5,
+          "id": "V_LA1_P1",
+          "picture": "TPL-03_01_P1",
+          "end": {
+            "after": "LA1_VO1",
+            "plus": 0.6
+          },
           "frame": {
             "zoom": 1.0
           },
-          "comment": "Part 4: TPL-03 Listen Again 01"
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 01"
+        },
+        {
+          "id": "V_LA1_P2",
+          "picture": "TPL-03_01_P2",
+          "end": {
+            "after": "LA2_VO1",
+            "plus": 0.9
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 01"
         },
         {
           "id": "V_NB2",
           "picture": "TPL-02_02",
-          "duration": 3.5,
+          "end": {
+            "after": "NB_VO2",
+            "plus": 1.6
+          },
           "frame": {
             "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
           },
           "comment": "Part 3: TPL-02 Note 02"
         },
         {
-          "id": "V_LA2",
-          "picture": "TPL-03_02",
-          "duration": 2.5,
+          "id": "V_LA2_P1",
+          "picture": "TPL-03_02_P1",
+          "end": {
+            "after": "LA1_VO2",
+            "plus": 0.6
+          },
           "frame": {
             "zoom": 1.0
           },
-          "comment": "Part 4: TPL-03 Listen Again 02"
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 02"
+        },
+        {
+          "id": "V_LA2_P2",
+          "picture": "TPL-03_02_P2",
+          "end": {
+            "after": "LA2_VO2",
+            "plus": 0.9
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 02"
         },
         {
           "id": "V_NB3",
           "picture": "TPL-02_03",
-          "duration": 3.5,
+          "end": {
+            "after": "NB_VO3",
+            "plus": 1.6
+          },
           "frame": {
             "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
           },
           "comment": "Part 3: TPL-02 Note 03"
         },
         {
-          "id": "V_LA3",
-          "picture": "TPL-03_03",
-          "duration": 2.5,
+          "id": "V_LA3_P1",
+          "picture": "TPL-03_03_P1",
+          "end": {
+            "after": "LA1_VO3",
+            "plus": 0.6
+          },
           "frame": {
             "zoom": 1.0
           },
-          "comment": "Part 4: TPL-03 Listen Again 03"
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 03"
+        },
+        {
+          "id": "V_LA3_P2",
+          "picture": "TPL-03_03_P2",
+          "end": {
+            "after": "LA2_VO3",
+            "plus": 0.9
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 03"
         },
         {
           "id": "V_NB4",
           "picture": "TPL-02_04",
-          "duration": 3.5,
+          "end": {
+            "after": "NB_VO4",
+            "plus": 1.6
+          },
           "frame": {
             "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
           },
           "comment": "Part 3: TPL-02 Note 04"
         },
         {
-          "id": "V_LA4",
-          "picture": "TPL-03_04",
-          "duration": 2.5,
+          "id": "V_LA4_P1",
+          "picture": "TPL-03_04_P1",
+          "end": {
+            "after": "LA1_VO4",
+            "plus": 0.6
+          },
           "frame": {
             "zoom": 1.0
           },
-          "comment": "Part 4: TPL-03 Listen Again 04"
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 04"
+        },
+        {
+          "id": "V_LA4_P2",
+          "picture": "TPL-03_04_P2",
+          "end": {
+            "after": "LA2_VO4",
+            "plus": 0.9
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 04"
         },
         {
           "id": "V_NB5",
           "picture": "TPL-02_05",
-          "duration": 3.5,
+          "end": {
+            "after": "NB_VO5",
+            "plus": 1.6
+          },
           "frame": {
             "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
           },
           "comment": "Part 3: TPL-02 Note 05"
         },
         {
-          "id": "V_LA5",
-          "picture": "TPL-03_05",
-          "duration": 2.5,
+          "id": "V_LA5_P1",
+          "picture": "TPL-03_05_P1",
+          "end": {
+            "after": "LA1_VO5",
+            "plus": 0.6
+          },
           "frame": {
             "zoom": 1.0
           },
-          "comment": "Part 4: TPL-03 Listen Again 05"
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 05"
         },
         {
-          "id": "V14",
-          "picture": "MF-02",
+          "id": "V_LA5_P2",
+          "picture": "TPL-03_05_P2",
+          "end": {
+            "after": "LA2_VO5",
+            "plus": 0.9
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 05"
+        },
+        {
+          "id": "V_RC1_Q",
+          "picture": "TPL-04_01_Q",
+          "end": {
+            "after": "T18",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 5: TPL-04 Recall 1 Question"
+        },
+        {
+          "id": "V_RC1_H",
+          "picture": "TPL-04_01_H",
+          "end": {
+            "with": "R01"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.03
+          },
+          "comment": "Part 5: TPL-04 Recall 1 Hold"
+        },
+        {
+          "id": "V_RC1_A",
+          "picture": "TPL-04_01_A",
           "end": {
             "after": "R01",
             "plus": 1.0
@@ -414,13 +656,42 @@
             "zoom": 1.0
           },
           "move": {
-            "zoom": 1.1
+            "zoom": 1.02
           },
-          "comment": "Recall 1"
+          "comment": "Part 5: TPL-04 Recall 1 Answer"
         },
         {
-          "id": "V15",
-          "picture": "MF-03B",
+          "id": "V_RC2_Q",
+          "picture": "TPL-04_02_Q",
+          "end": {
+            "after": "T19",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 5: TPL-04 Recall 2 Question"
+        },
+        {
+          "id": "V_RC2_H",
+          "picture": "TPL-04_02_H",
+          "end": {
+            "with": "R02"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.03
+          },
+          "comment": "Part 5: TPL-04 Recall 2 Hold"
+        },
+        {
+          "id": "V_RC2_A",
+          "picture": "TPL-04_02_A",
           "end": {
             "after": "R02",
             "plus": 1.0
@@ -429,13 +700,42 @@
             "zoom": 1.0
           },
           "move": {
-            "zoom": 1.1
+            "zoom": 1.02
           },
-          "comment": "Recall 2"
+          "comment": "Part 5: TPL-04 Recall 2 Answer"
         },
         {
-          "id": "V16",
-          "picture": "MF-04B",
+          "id": "V_RC3_Q",
+          "picture": "TPL-04_03_Q",
+          "end": {
+            "after": "T20",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 5: TPL-04 Recall 3 Question"
+        },
+        {
+          "id": "V_RC3_H",
+          "picture": "TPL-04_03_H",
+          "end": {
+            "with": "R03"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.03
+          },
+          "comment": "Part 5: TPL-04 Recall 3 Hold"
+        },
+        {
+          "id": "V_RC3_A",
+          "picture": "TPL-04_03_A",
           "end": {
             "after": "R03",
             "plus": 1.0
@@ -444,13 +744,42 @@
             "zoom": 1.0
           },
           "move": {
-            "zoom": 1.1
+            "zoom": 1.02
           },
-          "comment": "Recall 3"
+          "comment": "Part 5: TPL-04 Recall 3 Answer"
         },
         {
-          "id": "V17",
-          "picture": "MF-05",
+          "id": "V_RC4_Q",
+          "picture": "TPL-04_04_Q",
+          "end": {
+            "after": "T21",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 5: TPL-04 Recall 4 Question"
+        },
+        {
+          "id": "V_RC4_H",
+          "picture": "TPL-04_04_H",
+          "end": {
+            "with": "R04"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.03
+          },
+          "comment": "Part 5: TPL-04 Recall 4 Hold"
+        },
+        {
+          "id": "V_RC4_A",
+          "picture": "TPL-04_04_A",
           "end": {
             "after": "R04",
             "plus": 1.0
@@ -459,13 +788,42 @@
             "zoom": 1.0
           },
           "move": {
-            "zoom": 1.1
+            "zoom": 1.02
           },
-          "comment": "Recall 4"
+          "comment": "Part 5: TPL-04 Recall 4 Answer"
         },
         {
-          "id": "V18",
-          "picture": "MF-09",
+          "id": "V_RC5_Q",
+          "picture": "TPL-04_05_Q",
+          "end": {
+            "after": "T22",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 5: TPL-04 Recall 5 Question"
+        },
+        {
+          "id": "V_RC5_H",
+          "picture": "TPL-04_05_H",
+          "end": {
+            "with": "R05"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.03
+          },
+          "comment": "Part 5: TPL-04 Recall 5 Hold"
+        },
+        {
+          "id": "V_RC5_A",
+          "picture": "TPL-04_05_A",
           "end": {
             "after": "R05",
             "plus": 1.0
@@ -474,9 +832,9 @@
             "zoom": 1.0
           },
           "move": {
-            "zoom": 1.1
+            "zoom": 1.02
           },
-          "comment": "Recall 5"
+          "comment": "Part 5: TPL-04 Recall 5 Answer"
         },
         {
           "id": "V19_Q",
@@ -487,6 +845,9 @@
           },
           "frame": {
             "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
           },
           "comment": "Part 6: TPL-05 Question"
         },
@@ -499,19 +860,25 @@
           "frame": {
             "zoom": 1.0
           },
-          "comment": "Part 6: TPL-05 Think & Speak Hold"
+          "move": {
+            "zoom": 1.04
+          },
+          "comment": "Part 6: TPL-05 Hold"
         },
         {
           "id": "V19_R",
           "picture": "TPL-05_R",
           "end": {
             "after": "T17",
-            "plus": 1.5
+            "plus": 1.4
           },
           "frame": {
             "zoom": 1.0
           },
-          "comment": "Part 6: TPL-05 One Natural Reply"
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 6: TPL-05 Sample Reply"
         },
         {
           "id": "V_SUM",
@@ -520,14 +887,17 @@
           "frame": {
             "zoom": 1.0
           },
-          "comment": "Part 7: TPL-06 Episode Summary (5 items)"
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 7: TPL-06 Summary"
         },
         {
           "id": "V20",
           "picture": "MF-11",
           "end": {
             "after": "T25",
-            "plus": 2.0
+            "plus": 1.6
           },
           "frame": {
             "zoom": 1.0
@@ -540,232 +910,14 @@
         {
           "id": "V21_END",
           "picture": "TPL-08",
-          "duration": 10.0,
+          "duration": 9.0,
           "frame": {
             "zoom": 1.0
           },
+          "move": {
+            "zoom": 1.02
+          },
           "comment": "Part 8b: TPL-08 End Screen"
-        }
-      ]
-    },
-    {
-      "name": "bubbles",
-      "kind": "overlay",
-      "clips": [
-        {
-          "id": "Q1",
-          "start": {
-            "with": "T18"
-          },
-          "end": {
-            "after": "R01"
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "What did Cap say when he couldn't make it?",
-            "box_ratio": [
-              0.06,
-              0.06,
-              0.62,
-              0.22
-            ]
-          },
-          "comment": "thẻ câu hỏi (RV-02)"
-        },
-        {
-          "id": "A1",
-          "start": {
-            "with": "R01"
-          },
-          "end": {
-            "after": "R01",
-            "plus": 0.8
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "Something came up.",
-            "box_ratio": [
-              0.38,
-              0.66,
-              0.94,
-              0.86
-            ]
-          },
-          "comment": "bong bóng đáp án"
-        },
-        {
-          "id": "Q2",
-          "start": {
-            "with": "T19"
-          },
-          "end": {
-            "after": "R02"
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "How did Cap suggest meeting another time?",
-            "box_ratio": [
-              0.06,
-              0.06,
-              0.62,
-              0.22
-            ]
-          },
-          "comment": "thẻ câu hỏi (RV-02)"
-        },
-        {
-          "id": "A2",
-          "start": {
-            "with": "R02"
-          },
-          "end": {
-            "after": "R02",
-            "plus": 0.8
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "Can we take a rain check?",
-            "box_ratio": [
-              0.38,
-              0.66,
-              0.94,
-              0.86
-            ]
-          },
-          "comment": "bong bóng đáp án"
-        },
-        {
-          "id": "Q3",
-          "start": {
-            "with": "T20"
-          },
-          "end": {
-            "after": "R03"
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "What did Gemma end up doing?",
-            "box_ratio": [
-              0.06,
-              0.06,
-              0.62,
-              0.22
-            ]
-          },
-          "comment": "thẻ câu hỏi (RV-02)"
-        },
-        {
-          "id": "A3",
-          "start": {
-            "with": "R03"
-          },
-          "end": {
-            "after": "R03",
-            "plus": 0.8
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "I ended up watching a whole show in my pajamas.",
-            "box_ratio": [
-              0.38,
-              0.66,
-              0.94,
-              0.86
-            ]
-          },
-          "comment": "bong bóng đáp án"
-        },
-        {
-          "id": "Q4",
-          "start": {
-            "with": "T21"
-          },
-          "end": {
-            "after": "R04"
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "How did Gemma describe her evening?",
-            "box_ratio": [
-              0.06,
-              0.06,
-              0.62,
-              0.22
-            ]
-          },
-          "comment": "thẻ câu hỏi (RV-02)"
-        },
-        {
-          "id": "A4",
-          "start": {
-            "with": "R04"
-          },
-          "end": {
-            "after": "R04",
-            "plus": 0.8
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "It was pretty chill.",
-            "box_ratio": [
-              0.38,
-              0.66,
-              0.94,
-              0.86
-            ]
-          },
-          "comment": "bong bóng đáp án"
-        },
-        {
-          "id": "Q5",
-          "start": {
-            "with": "T22"
-          },
-          "end": {
-            "after": "R05"
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "What can you say to keep your plans flexible?",
-            "box_ratio": [
-              0.06,
-              0.06,
-              0.62,
-              0.22
-            ]
-          },
-          "comment": "thẻ câu hỏi (RV-02)"
-        },
-        {
-          "id": "A5",
-          "start": {
-            "with": "R05"
-          },
-          "end": {
-            "after": "R05",
-            "plus": 0.8
-          },
-          "layer": {
-            "fx": "comic-bubble",
-            "style": "normal",
-            "text": "Let's play it by ear.",
-            "box_ratio": [
-              0.38,
-              0.66,
-              0.94,
-              0.86
-            ]
-          },
-          "comment": "bong bóng đáp án"
         }
       ]
     },
@@ -798,7 +950,7 @@
             "after": "T01b",
             "plus": 1.0
           },
-          "text": "Hey Gemma, I'm so sorry—something came up at work. Can we take a rain check on tonight? Tomorrow at ten?"
+          "text": "Hey Gemma, I'm so sorry—\nsomething came up at work.\nCan we take a rain check on tonight?\nTomorrow at ten?"
         },
         {
           "id": "T03",
@@ -834,7 +986,7 @@
             "after": "T05",
             "plus": 0.6
           },
-          "text": "With that rain, I ended up watching a whole show in my pajamas. It was pretty chill."
+          "text": "With that rain, I ended up\nwatching a whole show in my pajamas.\nIt was pretty chill."
         },
         {
           "id": "T07",
@@ -852,7 +1004,7 @@
             "after": "T07",
             "plus": 1.0
           },
-          "text": "Gemma... maybe let's not lock every minute. Let's just play it by ear.",
+          "text": "Gemma... maybe let's not\nlock every minute.\nLet's just play it by ear.",
           "comment": "1.0 s deadpan trước câu này (04, 05 B05)"
         },
         {
@@ -919,13 +1071,164 @@
           "text": "Now we're talking."
         },
         {
+          "id": "NB_VO1",
+          "audio": "../../assets/audio/lines/R01_ans_something_came_up.mp3",
+          "start": {
+            "after": "V13",
+            "plus": 0.5
+          },
+          "text": "Something came up.",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO1",
+          "audio": "../../assets/audio/lines/R01_ans_something_came_up.mp3",
+          "start": {
+            "after": "V_NB1",
+            "plus": 0.4
+          },
+          "text": "Something came up.",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO1",
+          "audio": "../../assets/audio/lines/R01_ans_something_came_up.mp3",
+          "start": {
+            "after": "V_LA1_P1",
+            "plus": 0.4
+          },
+          "text": "Something came up.",
+          "subtitle": false
+        },
+        {
+          "id": "NB_VO2",
+          "audio": "../../assets/audio/lines/R02_ans_rain_check.mp3",
+          "start": {
+            "after": "V_LA1_P2",
+            "plus": 0.5
+          },
+          "text": "Can we take a rain check?",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO2",
+          "audio": "../../assets/audio/lines/R02_ans_rain_check.mp3",
+          "start": {
+            "after": "V_NB2",
+            "plus": 0.4
+          },
+          "text": "Can we take a rain check?",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO2",
+          "audio": "../../assets/audio/lines/R02_ans_rain_check.mp3",
+          "start": {
+            "after": "V_LA2_P1",
+            "plus": 0.4
+          },
+          "text": "Can we take a rain check?",
+          "subtitle": false
+        },
+        {
+          "id": "NB_VO3",
+          "audio": "../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3",
+          "start": {
+            "after": "V_LA2_P2",
+            "plus": 0.5
+          },
+          "text": "I ended up watching a whole show\nin my pajamas.",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO3",
+          "audio": "../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3",
+          "start": {
+            "after": "V_NB3",
+            "plus": 0.4
+          },
+          "text": "I ended up watching a whole show\nin my pajamas.",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO3",
+          "audio": "../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3",
+          "start": {
+            "after": "V_LA3_P1",
+            "plus": 0.4
+          },
+          "text": "I ended up watching a whole show\nin my pajamas.",
+          "subtitle": false
+        },
+        {
+          "id": "NB_VO4",
+          "audio": "../../assets/audio/lines/R04_ans_pretty_chill.mp3",
+          "start": {
+            "after": "V_LA3_P2",
+            "plus": 0.5
+          },
+          "text": "It was pretty chill.",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO4",
+          "audio": "../../assets/audio/lines/R04_ans_pretty_chill.mp3",
+          "start": {
+            "after": "V_NB4",
+            "plus": 0.4
+          },
+          "text": "It was pretty chill.",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO4",
+          "audio": "../../assets/audio/lines/R04_ans_pretty_chill.mp3",
+          "start": {
+            "after": "V_LA4_P1",
+            "plus": 0.4
+          },
+          "text": "It was pretty chill.",
+          "subtitle": false
+        },
+        {
+          "id": "NB_VO5",
+          "audio": "../../assets/audio/lines/R05_ans_play_it_by_ear.mp3",
+          "start": {
+            "after": "V_LA4_P2",
+            "plus": 0.5
+          },
+          "text": "Let's play it by ear.",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO5",
+          "audio": "../../assets/audio/lines/R05_ans_play_it_by_ear.mp3",
+          "start": {
+            "after": "V_NB5",
+            "plus": 0.4
+          },
+          "text": "Let's play it by ear.",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO5",
+          "audio": "../../assets/audio/lines/R05_ans_play_it_by_ear.mp3",
+          "start": {
+            "after": "V_LA5_P1",
+            "plus": 0.4
+          },
+          "text": "Let's play it by ear.",
+          "subtitle": false
+        },
+        {
           "id": "T18",
           "audio": "../../assets/audio/lines/T18_gemma_rec1_friday.mp3",
           "start": {
-            "after": "V_LA5",
-            "plus": 0.6
+            "after": "V_LA5_P2",
+            "plus": 0.5
           },
-          "text": "Quick rewind—remember Friday night? Why did Cap miss it?"
+          "text": "Quick rewind—remember Friday night? Why did Cap miss it?",
+          "subtitle": false
         },
         {
           "id": "R01",
@@ -935,16 +1238,18 @@
             "plus": 3.5
           },
           "text": "Something came up.",
-          "comment": "3.5 s chờ người xem tự nhớ (RV-03)"
+          "comment": "3.5 s chờ người xem tự nhớ (RV-03)",
+          "subtitle": false
         },
         {
           "id": "T19",
           "audio": "../../assets/audio/lines/T19_gemma_rec2_anotherday.mp3",
           "start": {
-            "after": "V14",
-            "plus": 0.6
+            "after": "V_RC1_A",
+            "plus": 0.5
           },
-          "text": "And how did he ask to meet another day?"
+          "text": "And how did he ask to meet another day?",
+          "subtitle": false
         },
         {
           "id": "R02",
@@ -954,16 +1259,18 @@
             "plus": 3.5
           },
           "text": "Can we take a rain check?",
-          "comment": "3.5 s chờ người xem tự nhớ (RV-03)"
+          "comment": "3.5 s chờ người xem tự nhớ (RV-03)",
+          "subtitle": false
         },
         {
           "id": "T20",
           "audio": "../../assets/audio/lines/T20_cap_rec3_whatdoyouendup.mp3",
           "start": {
-            "after": "V15",
-            "plus": 0.6
+            "after": "V_RC2_A",
+            "plus": 0.5
           },
-          "text": "What did you end up doing?"
+          "text": "What did you end up doing?",
+          "subtitle": false
         },
         {
           "id": "R03",
@@ -973,16 +1280,18 @@
             "plus": 3.5
           },
           "text": "I ended up watching a whole show in my pajamas.",
-          "comment": "3.5 s chờ người xem tự nhớ (RV-03)"
+          "comment": "3.5 s chờ người xem tự nhớ (RV-03)",
+          "subtitle": false
         },
         {
           "id": "T21",
           "audio": "../../assets/audio/lines/T21_gemma_rec4_satcafe.mp3",
           "start": {
-            "after": "V16",
-            "plus": 0.6
+            "after": "V_RC3_A",
+            "plus": 0.5
           },
-          "text": "Saturday morning at the café—how was it?"
+          "text": "Saturday morning at the café—how was it?",
+          "subtitle": false
         },
         {
           "id": "R04",
@@ -992,16 +1301,18 @@
             "plus": 3.5
           },
           "text": "It was pretty chill.",
-          "comment": "3.5 s chờ người xem tự nhớ (RV-03)"
+          "comment": "3.5 s chờ người xem tự nhớ (RV-03)",
+          "subtitle": false
         },
         {
           "id": "T22",
           "audio": "../../assets/audio/lines/T22_gemma_rec5_flexible.mp3",
           "start": {
-            "after": "V17",
-            "plus": 0.6
+            "after": "V_RC4_A",
+            "plus": 0.5
           },
-          "text": "No checklist! What do you say when plans stay flexible?"
+          "text": "No checklist! What do you say when plans stay flexible?",
+          "subtitle": false
         },
         {
           "id": "R05",
@@ -1011,16 +1322,18 @@
             "plus": 3.5
           },
           "text": "Let's play it by ear.",
-          "comment": "3.5 s chờ người xem tự nhớ (RV-03)"
+          "comment": "3.5 s chờ người xem tự nhớ (RV-03)",
+          "subtitle": false
         },
         {
           "id": "T16",
           "audio": "../../assets/audio/lines/T16_gemma_b08_lunch.mp3",
           "start": {
-            "after": "V18",
-            "plus": 1.2
+            "after": "V_RC5_A",
+            "plus": 0.8
           },
-          "text": "Hey! A bunch of us are grabbing lunch—want to come?"
+          "text": "Hey! A bunch of us are grabbing lunch—want to come?",
+          "subtitle": false
         },
         {
           "id": "T17",
@@ -1030,14 +1343,15 @@
             "plus": 7.0
           },
           "text": "I'd love to, but something came up—can I take a rain check?",
-          "comment": "7.0 s im lặng để người xem tự trả lời (B08)"
+          "comment": "7.0 s im lặng để người xem tự trả lời (B08)",
+          "subtitle": false
         },
         {
           "id": "T23",
           "audio": "../../assets/audio/lines/T23_gemma_end_nextweekend.mp3",
           "start": {
             "after": "V_SUM",
-            "plus": 0.6
+            "plus": 0.5
           },
           "text": "So... same time next weekend?"
         },
@@ -1069,7 +1383,9 @@
         {
           "id": "FX1",
           "sound": "../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3",
-          "start": 0.0
+          "start": {
+            "with": "V01"
+          }
         },
         {
           "id": "FX2",
@@ -1101,14 +1417,25 @@
       "kind": "bgm",
       "clips": [
         {
+          "id": "OPEN_JINGLE",
+          "sound": "../../assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3",
+          "start": 0.0,
+          "end": {
+            "after": "V00"
+          },
+          "fade_out": 0.8
+        },
+        {
           "id": "M1",
           "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
-          "start": 0,
+          "start": {
+            "with": "V01"
+          },
           "end": {
             "with": "T01b",
             "plus": -0.6
           },
-          "fade_in": 0.5,
+          "fade_in": 0.4,
           "loop": true
         },
         {
@@ -1120,8 +1447,7 @@
           "end": {
             "after": "T07"
           },
-          "loop": true,
-          "comment": "tắt 1.0 s deadpan trước T08"
+          "loop": true
         },
         {
           "id": "M3",
@@ -1130,9 +1456,9 @@
             "with": "T08"
           },
           "end": {
-            "with": "V19_R"
+            "with": "V20"
           },
-          "fade_out": 1.0,
+          "fade_out": 0.8,
           "loop": true
         },
         {
@@ -1177,17 +1503,16 @@
           "end": {
             "after": "V19_R"
           },
-          "loop": true,
-          "comment": "nền văn phòng trong 7 s chờ"
+          "loop": true
         },
         {
           "id": "END",
           "sound": "../../assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3",
           "start": {
-            "after": "T25",
-            "plus": 0.2
+            "with": "V20"
           },
           "duration": "end",
+          "fade_in": 0.5,
           "fade_out": 2.0
         }
       ]

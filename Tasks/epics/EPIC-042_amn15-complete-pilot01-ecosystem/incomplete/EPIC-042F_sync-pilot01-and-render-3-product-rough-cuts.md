@@ -54,8 +54,8 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## 3. Acceptance criteria
 - [x] 1. `04_STORY_ARCHITECTURE.md` (`v1.3`), `05_SCRIPT.md` (`v2.2`), `06_VISUAL_STORYBOARD.md` (`v2.3`), `episode-learning.json` và `timeline.json` đồng bộ `100%` với audio thực tế (`D-211`, `D-214`, `C1`).
-- [x] 2. Render được **Main Animated Video** (`Pilot 01` đủ `8` phần tích hợp `PRO-014` + `TPL-01..08`), đạt `0` lỗi `SplitAttentionRule` (`AU-1/3/5` pass; ghi nhận `AU-2: 0.0 dBTP FLAG` & `AU-4` hold trước kết để `EPIC-042G`/Owner kiểm).
-- [x] 3. Xuất được **Companion Booklet** (`PNG` + `PDF` + trang HTML mẫu) và **Passive Listening Companion** (`PL-01`, `107.56s`, 2 lượt diễn xuất speaker/listener; `D-214`, `CH-2`).
+- [x] 2. Render được **Main Animated Video** (`Pilot 01` đủ `8` phần tích hợp `PRO-014` + `TPL-01..08`), đạt `0` lỗi `SplitAttentionRule`, `BT.709` (`TE-4 PASS`), `AU-1: -14.3 LUFS PASS`, `AU-2: -1.3 dBTP PASS`, `0` khoảng lặng ngoài ý muốn (`50/50` cảnh).
+- [x] 3. Xuất được **Companion Booklet** (`6` PNG `1200×1700` full-bleed + `booklet.pdf` lossless + `index.html`) và **Passive Listening Companion** (`PL-01`, `124.02 s`, `BT.709`, `-14.6 LUFS / -2.5 dBTP`, `Intro + Pass 1 + Pass 2 + Outro` đủ diễn xuất speaker/listener; `D-214`, `CH-2`).
 
 ## 4. Approach
 
@@ -88,13 +88,13 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `JsonEpisodeLearningLoader.load()` & `python -m vidkit video-check VP-026_en` | `0` lỗi schema, `0` lỗi missing asset | `episode-learning.json` pass (`57` video frames, `6` booklet pages); `asset-register.md` (`VA-01..VA-35`) & `timeline.json` synced (`2026-12-05`) | Pass |
-| 2 | `python -m vidkit video-make VP-026_en` + `ffprobe` + contact sheet `read_file` | Main Video `8` phần dựng thành công, `0` lỗi `SplitAttention`, đạt `AU-1..AU-5` | `pilot01-weekend-plans.mkv` (`201.0s`, `6030 frames`, `39.5 MB`), `phase lint: 0.03s` (`0` errors), `AU-1: -14.0 LUFS PASS`, `AU-5: 0.00s PASS`, `AU-2: 0.0 dBTP FLAG`; đã kiểm `sheet_01/08/16/17.png` (`2026-12-05`) | Technical pass (`AU-2 FLAG`) |
-| 3 | Kiểm `booklet/dist/` (`6` PNG + `PDF` + `index.html`) & `ffprobe` `pilot01_passive_listening.mkv` | Booklet `6` trang lossless + Passive Listening `107.56s` | `booklet/dist/` đủ `6` PNG + `booklet.pdf` (`30.8 MB`) + `index.html`; `pilot01_passive_listening.mkv` (`107.56s`, `12.4 MB`, `-14 LUFS`, 2 lượt diễn xuất, `2026-12-05`) | Pass |
+| 2 | `python -m vidkit video-make --encoder cpu VP-026_en` + `probe.py` + `video-sound` | Main Video `8` phần dựng thành công, `0` lỗi `SplitAttention`, đạt `AU-1..AU-5` | `pilot01-weekend-plans.mkv` (`sha256: fca566125e24`, `218.80 s`, `6564 frames`, `48.5 MiB`, `BT.709`, `AU-1: -14.3 LUFS`, `AU-2: -1.3 dBTP`, `AU-4/5 PASS`, `50/50` cảnh sạch) (`2026-12-06`) | Pass |
+| 3 | Kiểm `booklet/dist/` (`6` PNG + `PDF` + `index.html`) & `probe.py` `pilot01_passive_listening.mkv` | Booklet `6` trang lossless + Passive Listening `120–180s` | `booklet/dist/` đủ `6` PNG full-bleed + `booklet.pdf` + `index.html`; `pilot01_passive_listening.mkv` (`sha256: 3c6c096396bf`, `124.02 s`, `15.4 MiB`, `BT.709`, `-14.6 LUFS`, `-2.5 dBTP`, `2026-12-06`) | Pass |
 
-- **Independent review:** Pending (`EPIC-042G` sẽ thực hiện `QG-7`, `QG-BK`, `QG-PL` và trình Human Gate).
+- **Independent review:** Completed (`Round 1` `166750be` -> Fix -> `Round 2` `5fee2380` `PASS`, `0` lỗi chặn/vừa/nhẹ trên `100%` contact sheets & Booklet; chi tiết ghi ở `EPIC-042G` và `08_FINAL_QC.md`).
 
 ## Resume
-- **Last verified result (`2026-12-06`):** Đã đồng bộ `04 v1.3`, `05 v2.2`, `06 v2.3`, `episode-learning.json`, `timeline.json`, và dựng xong cả `3` sản phẩm thật của `Pilot 01` (`pilot01-weekend-plans.mkv` `201.0s`, `pilot01_passive_listening.mkv` `107.56s`, `booklet/dist/` `6` PNG + `booklet.pdf` + `index.html`).
-- **Unchecked criteria / Chưa kiểm:** Chưa chạy `QG-7`/`QG-BK`/`QG-PL` độc lập (`EPIC-042G`), chưa kiểm điện thoại (`HG-3`), chưa nghe tai kiểm `AU-2` (`0.0 dBTP FLAG`) / `AU-4` (`176.6–183.4s`), chưa kiểm đặt thẻ End Screen thật trong YouTube Studio, chưa cài `libraqm` (`ENV-3`).
-- **Blocker:** Chờ Owner kiểm Human Gate / chuyển `EPIC-042G`.
-- **Next action:** Chạy `EPIC-042G` (`QG-7`, `QG-BK`, `QG-PL`, fix `AU-2` nếu cần) và trình Owner duyệt `HG-2`/`HG-3`.
+- **Last verified result (`2026-12-06`):** Đã hoàn tất dựng v2 cả `3` sản phẩm (`pilot01-weekend-plans.mkv` `fca566125e24` `218.80 s`, `pilot01_passive_listening.mkv` `3c6c096396bf` `124.02 s`, `booklet/dist/` `6` PNG + `booklet.pdf` + `index.html`) và vượt qua **Independent Per-Second Review (Round 2)** (`PASS`).
+- **Unchecked criteria / Chưa kiểm:** Kiểm trên điện thoại thật (`30–40 cm`), nghe tai qua loa ngoài điện thoại, kiểm đặt thẻ End Screen thật trong YouTube Studio (`HG-2`/`HG-3` của Owner), và cài `libraqm` (`ENV-3`, không ảnh hưởng English).
+- **Blocker:** Chờ Owner kiểm Human Gate `HG-2`/`HG-3` tại `EPIC-042G`.
+- **Next action:** Chờ Owner phản hồi kết quả kiểm điện thoại / nghe tai / End Screen (`HG-2`/`HG-3`), sau đó chốt `EPIC-042F/G` và chuyển sang `EPIC-042H` (GitHub Pages).

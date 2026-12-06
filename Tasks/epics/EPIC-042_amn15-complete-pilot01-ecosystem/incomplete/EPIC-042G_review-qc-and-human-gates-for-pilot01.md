@@ -1,12 +1,12 @@
 # EPIC-042G — Review độc lập (`QG-7`, `QG-BK`, `QG-PL`), `08_FINAL_QC` & trình Owner `HG-2`/`HG-3`
 
-**Status:** 🔵 Backlog
+**Status:** 🟡 In progress
 **Task type:** Review
 **Reasoning demand:** High — Kiểm định độc lập cả kỹ thuật lẫn `9` tiêu chí trải nghiệm toàn tập trên cả `3` sản phẩm trước khi trình Owner ký duyệt
-**Readiness:** Draft — Chờ `EPIC-042F`
-**Source:** Owner (`2026-12-05`, [PRO-015 v2.0](../../../proposal/PRO-015.md) §6 Bước 9–10 & §7)
+**Readiness:** Ready — `EPIC-042F` đã dựng đủ `3` sản phẩm v2; hoàn tất Round 1 -> Fix -> Round 2 Independent Per-Second Review (`PASS`)
+**Source:** Owner (`2026-12-05`, [PRO-015 v2.0](../../../proposal/PRO-015.md) §6 Bước 9–10 & §7; *"cho review đọc lập từng giây đi rùi mới đưa tui"*)
 **Risk:** 🔴 — Không được tự xác nhận `PASS` hoặc bỏ qua bất kỳ Human Gate nào (`HG-2`, `HG-3`)
-**Size:** M — Chạy 5-role review độc lập, test đọc trên điện thoại/in PDF/nghe tắt màn hình, và hoàn tất `08_FINAL_QC.md`
+**Size:** M — Chạy review độc lập từng giây (`Round 1` + `Round 2`), hoàn tất `08_FINAL_QC.md` và trình Owner thực hiện `HG-2`/`HG-3`
 **Epic:** [EPIC-042](../README.md)
 **Gate:** De-risk
 **Depends on:** [EPIC-042F](EPIC-042F_sync-pilot01-and-render-3-product-rough-cuts.md)
@@ -15,15 +15,50 @@
 
 ## 1. Context and problem
 ### 1.1 Context
-Thực hiện Bước `9` và `10` của [PRO-015 v2.0](../../../proposal/PRO-015.md): chạy phản biện độc lập `QG-7`, kiểm định `QG-BK-1..3` và `QG-PL`, rà soát đủ `9` tiêu chí nghiệm thu toàn tập (`Story Quality`, `Learning Clarity`, `Active Recall`, `Transfer Quality`, `Mobile Readability`, `Character Consistency`, `Audio Quality`, `Visual Identity`, `Episode Flow`), hoàn thiện `08_FINAL_QC.md` và trình Owner thực hiện `HG-2` / `HG-3`.
+Thực hiện Bước `9` và `10` của [PRO-015 v2.0](../../../proposal/PRO-015.md): chạy phản biện độc lập từng giây (`Round 1 -> Fix -> Round 2`) trên cả `3` sản phẩm v2 (`Main Animated Video`, `Passive Listening Companion`, `Companion Booklet`), hoàn thiện `long/en/08_FINAL_QC.md` + `Results.md` và trình Owner thực hiện `HG-2` / `HG-3`.
 
-### 1.2 Scope
-Kiểm định và trình Owner duyệt `HG-2`/`HG-3`.
+### 1.3 Required inputs
+| Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
+| :--- | :--- | :--- | :--- |
+| [pilot01-weekend-plans.mkv](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/build/pilot01-weekend-plans.mkv) | Main Animated Video v2 (`fca566125e24`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
+| [pilot01_passive_listening.mkv](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/build/pilot01_passive_listening.mkv) | Passive Listening Companion v2 (`3c6c096396bf`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
+| [booklet/dist/index.html](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/booklet/dist/index.html) | Companion Booklet v2 (`6` PNG + `PDF` + `HTML`) | Authoritative | `EPIC-042F` (`2026-12-06`) |
+| [08_FINAL_QC.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/08_FINAL_QC.md) | Bảng kiểm cuối `QG-8` / `HG-3` | Authoritative | `v2.0` (`2026-12-06`) |
+
+### 1.4 Scope
+- **In-scope:** Chạy `probe.py`, `vidkit video-sound`, `2` vòng Independent Per-Second Review (`166750be`, `5fee2380`), khắc phục các lỗi kỹ thuật/hiển thị tìm thấy trong phạm vi (không gen AI artwork/voice mới), cập nhật `08_FINAL_QC.md` (giữ trống mục điện thoại cho Owner) và `Results.md`.
+- **Out-of-scope:** Tự duyệt thay Owner (`HG-2`, `HG-3`), gen artwork mới (`BK-02` Panel 3 giữ nguyên bản Complete Artwork và ghi chú cho Owner), đăng video công khai.
+- **Invariants to preserve:**
+  - Không tự ký hoặc đánh dấu thay Owner ở mục kiểm điện thoại (`RULE-08-MOBILE-SCREEN`) hay `HG-2`/`HG-3`.
+  - Không gen AI artwork hoặc TTS audio mới; giữ mọi file dưới `50 MiB` (`D-028`) trên worktree `codex/amn15-pilot01` (`D-173`).
 
 ## 2. Evaluation criteria
-*Draft — sẽ hoàn thiện đầy đủ DoR (`1.3–1.4`, `2`, `4–6`) khi `EPIC-042F` hoàn tất.*
+- `CR-1`: `100%` contact sheet (`19` sheet + `3` storyboard Main, `11` sheet PL-01) & `6` trang + `index.html` Booklet được subagent độc lập soi sạch (`0` lỗi chặn/vừa/nhẹ).
+- `CR-2`: `AU-1` (`-14.0 ± 1.0 LUFS`), `AU-2` (`<= -1.0 dBTP`), `TE-4` (`BT.709`), `TE-5` (`48 kHz`), `TE-8` (`<= 50 MiB`), `0` khoảng lặng ngoài ý muốn.
 
 ## 3. Acceptance criteria
-- [ ] 1. `long/07_REVIEW_REPORT.md` đạt `QG-7 PASS` cho gói tiền kỳ `Pilot 01` cập nhật (`AX-1..AX-7`, `R-43`, `R-44`, `C1`).
-- [ ] 2. `Pilot 01` Booklet vượt `QG-BK-1..3` (dữ liệu khớp `100%`, đọc rõ trên điện thoại & in PDF đẹp, sạch mã nội bộ) và Passive Listening vượt `QG-PL` (kiểm nghe tắt màn hình rõ ràng; `A38`, `A41`, `D-214`).
-- [ ] 3. `long/en/08_FINAL_QC.md` điền đủ số đo thực tế và Owner ký duyệt `HG-2` / `HG-3` trên sản phẩm thật (`C5`, `C7`, `A40`).
+- [x] 1. Hoàn tất Review độc lập từng giây (`Round 1` `166750be` -> Fix -> `Round 2` `5fee2380`: **`PASS`**) cho cả `3` sản phẩm (`Main Video v2`, `PL-01 v2`, `Booklet v2`).
+- [x] 2. `long/en/08_FINAL_QC.md` và `Results.md` ghi đủ số đo thực tế (`fca566125e24`, `3c6c096396bf`), để trống mục kiểm điện thoại (`RULE-08-MOBILE-SCREEN`).
+- [ ] 3. Owner kiểm điện thoại thật, nghe tai và YouTube Studio End Screen, ký duyệt `HG-2` / `HG-3` trên sản phẩm thật (`C5`, `C7`, `A40`).
+
+## 4. Approach
+Chạy `probe.py` và `vidkit video-sound` trên cả `2` video, giao toàn bộ contact sheet từng giây + `Booklet` cho subagent `research` độc lập soi `100%` ở Round 1 (`166750be`), khắc phục toàn bộ lỗi kỹ thuật/hiển thị trong `vidkit` + `timeline.json` + `episode-learning.json`, rồi chạy lại Round 2 (`5fee2380`) xác nhận sạch lỗi trước khi trình Owner `HG-2`/`HG-3`.
+
+## 5. Output
+- `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/08_FINAL_QC.md` (`v2.0`)
+- `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/Results.md` (mục kiểm bản dựng v2)
+
+## 6. Verification
+| AC | Check method | Expected result | Evidence | Actual result |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | `probe.py` + `video-sound` + subagent độc lập soi `100%` `39` tấm & `index.html` | `0` lỗi chặn/vừa/nhẹ ở Round 2 | **Round 1 (`166750be`):** `BLOCKED` (`11/9/3`). **Round 2 (`5fee2380`):** **`PASS`** (`0` lỗi trên `19` sheet + `3` storyboard Main, `11` sheet PL-01, `6` PNG + `index.html`) | Pass |
+| 2 | Đọc `08_FINAL_QC.md` & `Results.md` + `check_docs.py` | Đủ số đo v2; mục điện thoại để trống `[ ]` | `fca566125e24`, `3c6c096396bf`, `AU-1/2/4/5 PASS`, `TE-4/5/8 PASS`; `RULE-08-MOBILE-SCREEN` giữ `[ ]` | Pass |
+| 3 | Owner kiểm điện thoại, nghe loa ngoài & YouTube Studio End Screen | Owner ký `HG-2` / `HG-3` | Chờ Owner nghiệm thu | Pending Owner |
+
+- **Independent review:** Completed (`Round 1` `166750be` `BLOCKED` -> Fix -> `Round 2` `5fee2380` **`PASS`**, `0` lỗi chặn/vừa/nhẹ; chi tiết tại [08_FINAL_QC.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/08_FINAL_QC.md) và [Results.md](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/Results.md)). Ghi chú artwork: `BK-02` Panel 3 đuôi thoại trỏ sang Gemma (Complete Artwork gốc, báo Owner biết); `BK-05` Rio đã được Owner duyệt giữ nguyên (`2026-12-05`).
+
+## Resume
+- **Last verified result (`2026-12-06`):** `Round 2 Independent Per-Second Review` (`5fee2380`) đạt **`PASS`**; `08_FINAL_QC.md` & `Results.md` đã cập nhật đầy đủ số đo v2.
+- **Unchecked criteria / Chưa kiểm:** Owner xem bản dựng trên điện thoại thật (`30–40 cm`), nghe tai kiểm giọng/SFX/BGM qua loa điện thoại, và thử đặt thẻ End Screen trong YouTube Studio (`HG-2`/`HG-3`).
+- **Blocker:** Chờ Owner nghiệm thu `HG-2`/`HG-3`.
+- **Next action:** Trình Owner `3` sản phẩm v2 để kiểm `HG-2`/`HG-3`; khi Owner ký duyệt, đóng `EPIC-042F/G` và chuyển sang `EPIC-042H`.
