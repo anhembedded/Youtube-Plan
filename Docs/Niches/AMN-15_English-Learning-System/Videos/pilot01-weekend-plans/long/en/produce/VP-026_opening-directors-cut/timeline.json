@@ -757,34 +757,6 @@
           }
         },
         {
-          "id": "STAR-SPARK",
-          "start": {
-            "with": "STAR",
-            "plus": 0.19
-          },
-          "duration": 0.4,
-          "layer": {
-            "fx": "comic-fx",
-            "kind": "radial_focus_lines",
-            "center_ratio": [
-              0.51,
-              0.47
-            ],
-            "opacity": 0.24,
-            "count": 6,
-            "inner_radius_ratio": 0.025,
-            "outer_radius_ratio": 0.53,
-            "colour": [
-              240,
-              208,
-              156
-            ],
-            "fade_in_seconds": 0.08,
-            "fade_out_seconds": 0.23,
-            "disruptive": false
-          }
-        },
-        {
           "id": "SPRAY-MIST-1",
           "start": {
             "with": "SPRAY",
@@ -1026,29 +998,6 @@
               0
             ],
             "size_u": 0.25,
-            "pulse_hz": 1.2
-          }
-        },
-        {
-          "id": "CHEEK-STAR-POP",
-          "start": {
-            "with": "STAR",
-            "plus": 0.24
-          },
-          "duration": 0.38,
-          "layer": {
-            "fx": "comic-manpu",
-            "kind": "sparkle",
-            "head_center_ratio": [
-              0.61,
-              0.46
-            ],
-            "head_height_u_ratio": 0.2,
-            "offset_u": [
-              0,
-              0
-            ],
-            "size_u": 0.21,
             "pulse_hz": 1.2
           }
         },

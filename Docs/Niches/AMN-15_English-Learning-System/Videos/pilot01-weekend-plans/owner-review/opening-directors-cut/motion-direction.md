@@ -64,7 +64,7 @@ Mốc dựng và thoại giữ như B. Các lớp dưới đây nằm trong time
 | Bathroom Exit | Camera dịch theo hướng Gemma đi, zoom 1.04 → 1.065. Hơi phòng tắm dùng 12 hạt mờ ở phần cửa bên trái và alpha sáng trong 1.34 s. Cửa và bước chân vào ở 3.00 s. |
 | Outfit Chaos | Giữ 1 → 2 → 3 ô đầy khung. Dấu hỏi ở ô đầu, SWISH đi với tay quăng và tiếng vải ở ô hai, radial ngắn ở ô ba khi tìm được đồ. |
 | Glasses | Ánh phản xạ alpha ở gọng trong 0.5 s. Sparkle 0.45 s cạnh cue click. |
-| Cheek Star | Sparkle co nhẹ trong 0.38 s đi với tiếng tap. Giữ ảnh cận ổn định để thấy tay và sao. |
+| Cheek Star | Giữ ảnh cận ngón tay chạm ngôi sao màu hồng trong tranh, với tiếng tap hiện có. Bỏ icon nổi trên má và tia phụ để mắt dừng đúng chỗ chạm. |
 | Lipstick | Punch-in 1.052 và tiếng son chạm túi. |
 | Bag Strap | Cận nhấc dây bên tủ đi với tiếng kéo vật liệu. Tranh có một trạng thái tay/dây. |
 | Perfume | Hai take xịt, 13 và 24 hạt preset opening-spritz, 5 rồi 8 nét phun alpha đặt ngay đầu vòi. Dừng hiệu ứng trong reaction hold 1.3 s. Tiếng cười Jessica dẫn sang payoff. |
@@ -87,3 +87,8 @@ Mô-đun thực dùng gồm particles / ParticleField, effect / LightSweep + Glo
 - Kiểm lớp ở các mốc kính, hai lần xịt, ping, laptop và split bằng video-frame --info. Xem ảnh trích từ render, gồm chuỗi 3 fps của các nhịp xịt và khoảng giữ phản ứng. Review độc lập VK-133 chạy 9 test FX và integration, không thấy lỗi chặn. Review ghi nhận nét xịt cần chuyển gần vòi, đã chỉnh và render lại. Suite project chạy 38 unit và 371 module test, đều qua.
 - File dưới thư mục build/motion-review của project opening gồm opening-cinematic-production.mp4, opening-production-A-vs-B.mp4 và opening-cinematic-phone.mp4. File tham chiếu trước nâng cấp là production-before-B.mp4, SHA-256 rút gọn 928154bdde18.
 - Phần cần Owner đánh giá trên clip là độ rõ của hai lần xịt, nhịp khoảng lặng và khả năng nghe thoại với Foley trên loa điện thoại. Đoạn dây túi diễn như nhấc dây vì artwork chỉ có một trạng thái. Cảnh ping giữ biểu cảm của master đã được giao.
+
+
+### Chỉnh cảnh chạm sao
+
+Owner chỉ ra dấu lấp lánh bị tách khỏi cử chỉ. Bỏ cả lớp sparkle manpu và tia tỏa ở cảnh này. Giữ nhịp cắt, tiếng tap và ngôi sao gốc.
