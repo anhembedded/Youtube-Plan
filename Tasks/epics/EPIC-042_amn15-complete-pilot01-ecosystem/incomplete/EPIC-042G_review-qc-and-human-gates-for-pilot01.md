@@ -59,6 +59,6 @@ Chạy `probe.py` và `vidkit video-sound` trên cả `2` video, giao toàn bộ
 
 ## Resume
 - **Last verified result (2026-12-06):** Round 2 PASS (`5fee2380`) và số đo trong `08_FINAL_QC.md` / `Results.md` là bằng chứng kiểm kỹ thuật của v2. Owner chưa chấp nhận trải nghiệm xem v2. Đã sửa [storyboard](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md) và thiết kế âm thanh theo Owner Correction.
-- **Unchecked criteria:** Owner chưa xem video thử `S00–S03`; sau khi duyệt hướng và ráp lại phần truyện mới kiểm điện thoại, nghe mix và thử End Screen tại các Human Gate.
-- **Blocker:** Chờ bản thử có tiếng từ [EPIC-043](../../EPIC-043_amn15-opening-directors-cut/README.md) để trình Owner. Không chuyển sang xuất bản.
-- **Next action:** Theo dõi bản opening riêng ở [EPIC-043](../../EPIC-043_amn15-opening-directors-cut/README.md). Tiếp tục phần việc của EPIC-042 sau khi Owner duyệt clip.
+- **Unchecked criteria:** Khi ráp tiếp phần truyện, kiểm lại timing, độ rõ thoại và phụ đề trên thiết bị thật cho bản mới.
+- **Gate:** Owner đã duyệt hướng motion trên bản B của opening. [Bằng chứng và phạm vi duyệt](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md#owner-duyệt-hướng-chuyển-động).
+- **Next action:** Khi tiếp tục dựng phần truyện còn lại, dùng hướng motion của opening B. Kiểm và trình các phần mới theo cổng của EPIC-042.

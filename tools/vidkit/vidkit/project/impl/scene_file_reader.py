@@ -67,6 +67,9 @@ def fx_fields() -> tuple[tuple[str, tuple[str, ...]], ...]:
 class SceneFileReader(SceneReader):
     """Parses and validates scenes.json in a single pass with typo detection."""
 
+    def __init__(self, particle_presets: dict[str, dict] | None = None) -> None:
+        self._particle_presets = particle_presets or {}
+
     def read(self, path: Path, lang: str, reporter: Reporter | None = None) -> SceneFileSpec:
         if not path.is_file():
             raise VidkitError("the project has no scene file", file=str(path),
@@ -106,6 +109,8 @@ class SceneFileReader(SceneReader):
         joins = [self._parse_join(sc.get("join"), file, []) if isinstance(sc, dict) else None for sc in scenes]
         plain = {**data, "scenes": [{k: v for k, v in sc.items() if k != "join"} if isinstance(sc, dict) else sc for sc in scenes]}
         diagnostics: list[Diagnostic] = []
+        if self._particle_presets:
+            plain["pack"] = {**plain.get("pack", {}), "particle_presets": self._particle_presets}
         spec = self._parse_and_validate(plain, file, diagnostics)
         self._report_diagnostics(diagnostics, reporter, file)
         return replace(spec, scenes=tuple(replace(sc, join=joins[k]) for k, sc in enumerate(spec.scenes)))

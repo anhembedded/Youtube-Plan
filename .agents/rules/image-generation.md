@@ -16,6 +16,8 @@ Instead of generating an image, prepare a ready-to-run **Image Generation Brief*
    - Background requirement (`SOLID PURE WHITE #FFFFFF` for character/prop cutouts; `16:9` widescreen with no characters/text for backgrounds)
    - Negative constraints (no chibi, no text/watermarks/borders, no third-party logos `C1`).
 
+Với **AMN-15 / ZUP-01**, đưa nguyên khối **Primary Art Direction — Cinematic Tactile Ink & Print** vào mỗi prompt và liệt kê master frame điện ảnh đã duyệt trong ảnh đính kèm. Xem [ZUP-01 Prompt Kit §2.0](../../Docs/Niches/AMN-15_English-Learning-System/Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md).
+
 ## 3. Allowed Local Image Processing
 Once the Owner provides the generated image (or when working from existing repository reference assets), the assistant **may** use Python (`Pillow`, `OpenCV`) locally for deterministic post-processing:
 - Format conversion, resizing, cropping

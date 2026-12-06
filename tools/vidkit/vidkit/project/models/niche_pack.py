@@ -141,3 +141,4 @@ class NichePack:
     sfx_gain_db: float = 0.0
     focus_height: float = 0.5
     pacing: PacingRules = field(default_factory=PacingRules)
+    particle_presets: dict[str, dict] = field(default_factory=dict)

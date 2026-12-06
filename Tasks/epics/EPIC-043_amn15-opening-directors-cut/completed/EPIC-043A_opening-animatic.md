@@ -1,6 +1,6 @@
 # EPIC-043A — Opening animatic có tiếng
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done (2026-12-06)
 **Task type:** Execution
 **Reasoning demand:** Medium — Khớp nhịp hình với thoại và cue âm thanh.
 **Readiness:** Ready — Brief, các take thoại và mốc tích hợp đã có.
@@ -38,8 +38,8 @@
 
 ## 3. Acceptance criteria
 
-- [ ] 1. (`CR-1`) Bản nháp có tiếng đi từ `S00` đến hết `S03`, theo shot và biểu cảm trong brief.
-- [ ] 2. (`CR-1`, `C1`) Ghi các timecode đã nghe/đo, gồm ping và khoảng lặng của gag, cùng gap hình/âm còn lại. Với hình hoặc hiệu ứng đồ họa thiếu, chuẩn bị brief gen có ảnh canon, kích thước, nền/alpha và đường dẫn đích. Với tính năng Vidkit thiếu đã tái hiện, ghi spec có cảnh và đầu vào tối thiểu, kết quả mong đợi, phạm vi tương thích và cách kiểm nghiệm thu.
+- [x] 1. (`CR-1`) Bản nháp có tiếng đi từ `S00` đến hết `S03`, theo shot và biểu cảm trong brief.
+- [x] 2. (`CR-1`, `C1`) Ghi các timecode đã nghe/đo, gồm ping và khoảng lặng của gag, cùng gap hình/âm còn lại. Với hình hoặc hiệu ứng đồ họa thiếu, chuẩn bị brief gen có ảnh canon, kích thước, nền/alpha và đường dẫn đích. Với tính năng Vidkit thiếu đã tái hiện, ghi spec có cảnh và đầu vào tối thiểu, kết quả mong đợi, phạm vi tương thích và cách kiểm nghiệm thu.
 
 ## 4. Approach
 
@@ -53,7 +53,7 @@
 
 | Step | Target | Action | Result |
 | --- | --- | --- | --- |
-| 1 | `long/en/produce/opening-directors-cut/` trong video Pilot | Tạo project riêng, timeline và asset register. Lấy cấu hình 1920×1080 @ 30 fps từ VP-026. | Nguồn opening độc lập |
+| 1 | `long/en/produce/VP-026_opening-directors-cut/` trong video Pilot | Tạo project riêng, timeline và asset register. Lấy cấu hình 1920×1080 @ 30 fps từ VP-026. | Nguồn opening độc lập |
 | 2 | `timeline.json` của opening | Ráp montage, thử các ô tích lũy và gag; đặt ping rồi nối Cap và phản ứng Gemma bằng take gốc. | Timing từ `S00` đến `S03` |
 | 3 | `build/` của opening và `owner-review/opening-directors-cut/production-notes.md` | Xuất preview có tiếng. Lưu mốc, brief gen và link spec theo từng thiếu hụt đã xác minh. | File nghe nhìn và các đầu vào cần chốt cho 043B |
 
@@ -70,7 +70,7 @@
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | --- | --- | --- | --- | --- |
-| 1 | `vidkit video-timeline <project>`; chạy clip từ đầu đến cuối | Đúng `S00–S03`, bốn take một lần mỗi take; có audio | Chưa đo | Not done |
-| 2 | Đối chiếu `production-notes.md` với brief và asset thực tế | Các cue chính có mốc; mọi gap có nguồn hoặc hành động cụ thể | Chưa kiểm | Not done |
+| 1 | `vidkit video-timeline <project>`; chạy clip từ đầu đến cuối | Đúng `S00–S03`, bốn take một lần mỗi take; có audio | [Preview và mốc đo](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md) | Pass |
+| 2 | Đối chiếu `production-notes.md` với brief và asset thực tế | Các cue chính có mốc; mọi gap có nguồn hoặc hành động cụ thể | [Ghi chú và prompt](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md#đầu-vào-cho-043b) | Pass |
 
 - **Independent review:** 043C rà độc lập trên video 043B.

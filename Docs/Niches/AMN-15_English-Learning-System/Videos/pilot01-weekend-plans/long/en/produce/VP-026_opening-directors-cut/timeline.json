@@ -1,0 +1,1200 @@
+{
+  "schema": "timeline/1",
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -2.4
+  },
+  "pictures": {
+    "MF-01": {
+      "file": "../../../../assets/images/MF-01_gemma-ready.jpg"
+    },
+    "MF-01B": {
+      "file": "../../../../assets/images/MF-01B_gemma-phone-text.jpg"
+    },
+    "MF-02": {
+      "file": "../../../../assets/images/MF-02_cap-work-error.jpg"
+    },
+    "MF-03A": {
+      "file": "../../../../assets/images/MF-03A_gemma-call.jpg"
+    },
+    "MF-03B": {
+      "file": "../../../../assets/images/MF-03B_cap-call.jpg"
+    },
+    "O0": {
+      "file": "../../../../assets/images/opening/S00A01_bathroom-exit.png"
+    },
+    "O1": {
+      "file": "../../../../assets/images/opening/S00A01_outfit-triptych.png"
+    },
+    "O2": {
+      "file": "../../../../assets/images/opening/S00A02_accessories-page.png"
+    },
+    "O3": {
+      "file": "../../../../assets/images/opening/S00A03_perfume-triptych.png"
+    },
+    "O4": {
+      "file": "../../../../assets/images/opening/S00A04_hero.png"
+    },
+    "O5": {
+      "file": "../../../../assets/images/opening/S00_friday-street.png"
+    },
+    "outfit-1": {
+      "file": "montage/outfit-1.jpg"
+    },
+    "outfit-2": {
+      "file": "montage/outfit-2.jpg"
+    },
+    "glasses": {
+      "file": "montage/glasses.jpg"
+    },
+    "star": {
+      "file": "montage/star.jpg"
+    },
+    "lipstick": {
+      "file": "montage/lipstick.jpg"
+    },
+    "strap": {
+      "file": "montage/strap.jpg"
+    },
+    "perfume-1": {
+      "file": "montage/perfume-1.jpg"
+    },
+    "perfume-2": {
+      "file": "montage/perfume-2.jpg"
+    },
+    "PHONE-SPLIT": {
+      "file": "montage/phone-split.jpg"
+    },
+    "FIT-SETUP": {
+      "file": "montage/outfit-dynamic-setup.jpg"
+    },
+    "FIT-ESCALATION": {
+      "file": "montage/outfit-dynamic-escalation.jpg"
+    },
+    "PERFUME-SETUP": {
+      "file": "montage/perfume-dynamic-setup.jpg"
+    },
+    "PERFUME-REACTION": {
+      "file": "montage/perfume-dynamic-reaction.jpg"
+    },
+    "BATH-HALO": {
+      "file": "montage/fx-bath-halo.png"
+    },
+    "GLASSES-GLINT": {
+      "file": "montage/fx-glasses-glint.png"
+    },
+    "HERO-COSTUME": {
+      "file": "montage/fx-hero-costume.png"
+    },
+    "PHONE-GLOW": {
+      "file": "montage/fx-phone-glow.png"
+    },
+    "CAP-LAMP-ERROR": {
+      "file": "montage/fx-cap-lamp-error.png"
+    },
+    "CAP-SPLIT-FOCUS": {
+      "file": "montage/fx-cap-split-focus.png"
+    },
+    "SPRITZ-STROKES-1": {
+      "file": "montage/fx-spritz-strokes-1.png"
+    },
+    "SPRITZ-STROKES-2": {
+      "file": "montage/fx-spritz-strokes-2.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "CITY",
+          "picture": "O5",
+          "duration": 3.0,
+          "frame": {
+            "zoom": 1
+          },
+          "move": {
+            "zoom": 1.055
+          }
+        },
+        {
+          "id": "BATH",
+          "picture": "O0",
+          "duration": 1.5,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.16
+          },
+          "frame": {
+            "zoom": 1.04,
+            "anchor": "left"
+          },
+          "move": {
+            "zoom": 1.065,
+            "anchor": "right"
+          }
+        },
+        {
+          "id": "FIT1",
+          "picture": "FIT-SETUP",
+          "duration": 1.65,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "FIT2",
+          "picture": "FIT-ESCALATION",
+          "duration": 1.65,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.12
+          }
+        },
+        {
+          "id": "FIT3",
+          "picture": "O1",
+          "duration": 2.67,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "GLASSES",
+          "picture": "glasses",
+          "duration": 1.3,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "STAR",
+          "picture": "star",
+          "duration": 1.4,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "LIP",
+          "picture": "lipstick",
+          "duration": 1.2,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "frame": {
+            "zoom": 1
+          },
+          "move": {
+            "zoom": 1.052
+          }
+        },
+        {
+          "id": "STRAP",
+          "picture": "strap",
+          "duration": 1.9,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "SPRAY",
+          "picture": "PERFUME-SETUP",
+          "duration": 0.85,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "SURPRISE",
+          "picture": "PERFUME-REACTION",
+          "duration": 0.85,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "HOLD",
+          "picture": "PERFUME-REACTION",
+          "duration": 1.3,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "LAUGH",
+          "picture": "O3",
+          "duration": 3.7,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "HERO",
+          "picture": "O4",
+          "duration": 3.5,
+          "frame": {
+            "zoom": 1.075
+          },
+          "move": {
+            "zoom": 1.025
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.16
+          }
+        },
+        {
+          "id": "V01",
+          "picture": "MF-01",
+          "end": {
+            "with": "FX2"
+          },
+          "frame": {
+            "zoom": 1
+          },
+          "move": {
+            "box": [
+              0.18,
+              0.19,
+              0.86,
+              0.87
+            ],
+            "zoom": 1.06
+          },
+          "comment": "S01 Gemma sẵn sàng",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.16
+          }
+        },
+        {
+          "id": "V02",
+          "picture": "MF-01B",
+          "end": {
+            "after": "T01b",
+            "plus": 0.5
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.08
+          },
+          "comment": "S01 tin nhắn",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V03",
+          "picture": "MF-02",
+          "end": {
+            "with": "T02",
+            "plus": 3.92
+          },
+          "frame": {
+            "zoom": 1
+          },
+          "move": {
+            "zoom": 1.045
+          },
+          "comment": "S02 Cap gặp lỗi công việc, đến hết 'something came up at work'",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.16
+          }
+        },
+        {
+          "id": "V04",
+          "picture": "PHONE-SPLIT",
+          "end": {
+            "after": "T02",
+            "plus": 0.3
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.08
+          },
+          "comment": "S03 Cap xin dời hẹn",
+          "transition": {
+            "fx": "FX-13",
+            "seconds": 0.16
+          }
+        },
+        {
+          "id": "V05",
+          "picture": "MF-03A",
+          "end": {
+            "after": "T03",
+            "plus": 1.05
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "S03 Gemma đồng ý",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "name": "dialogue",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01a",
+          "audio": "../../../../assets/audio/lines/T01a_gemma_b01_ready.mp3",
+          "start": {
+            "after": "HERO",
+            "plus": 0.2
+          },
+          "text": "Five fifty-five! Ready to go—"
+        },
+        {
+          "id": "T01b",
+          "audio": "../../../../assets/audio/lines/T01b_gemma_b01_text.mp3",
+          "start": {
+            "after": "T01a",
+            "plus": 0.6
+          },
+          "text": "Huh? A text?"
+        },
+        {
+          "id": "T02",
+          "audio": "../../../../assets/audio/lines/T02_cap_b02_raincheck.mp3",
+          "start": {
+            "after": "T01b",
+            "plus": 1.35
+          },
+          "text": "Hey Gemma, I'm so sorry—\nsomething came up at work.\nCan we take a rain check on tonight?\nTomorrow at ten?"
+        },
+        {
+          "id": "T03",
+          "audio": "../../../../assets/audio/lines/T03_gemma_b02_works.mp3",
+          "start": {
+            "after": "T02",
+            "plus": 1.15
+          },
+          "text": "Oh... okay. Tomorrow at ten works."
+        },
+        {
+          "id": "OPEN-GEMMA-01",
+          "audio": "../../../../assets/audio/lines/OPEN_GEMMA_01_weekend.mp3",
+          "text": "Okay, weekend. Let's do this.",
+          "start": {
+            "with": "BATH",
+            "plus": 0.25
+          }
+        },
+        {
+          "id": "OPEN-GEMMA-02",
+          "audio": "../../../../assets/audio/lines/OPEN_GEMMA_02_thats_me.mp3",
+          "text": "Oh, that's so me.",
+          "start": {
+            "with": "FIT3",
+            "plus": 0.19
+          }
+        },
+        {
+          "id": "OPEN-GEMMA-03",
+          "audio": "../../../../assets/audio/lines/OPEN_GEMMA_03_perfume_laugh.mp3",
+          "text": "Okay, that's enough.",
+          "start": {
+            "with": "LAUGH",
+            "plus": 0.12
+          }
+        }
+      ]
+    },
+    {
+      "name": "sfx",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "BATHSTEP",
+          "sound": "../../../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3",
+          "start": {
+            "with": "BATH"
+          },
+          "duration": 0.62,
+          "fade_out": 0.12
+        },
+        {
+          "id": "FX1",
+          "sound": "../../../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3",
+          "start": {
+            "with": "V01"
+          }
+        },
+        {
+          "id": "FX2",
+          "sound": "../../../../assets/audio/sfx/SFX-02_phone-ping.mp3",
+          "start": {
+            "with": "T01b",
+            "plus": -0.5
+          },
+          "duration": 0.48,
+          "fade_out": 0.08
+        },
+        {
+          "id": "FX3",
+          "sound": "../../../../assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3",
+          "start": {
+            "with": "V03",
+            "plus": -0.2
+          }
+        },
+        {
+          "id": "HERO-CHIME",
+          "sound": "../../../../../../../../Resources/Audio/SFX/SFX-02_chime-spotlight.mp3",
+          "start": {
+            "with": "HERO",
+            "plus": 0.12
+          },
+          "duration": 0.42,
+          "gain_db": -18,
+          "fade_out": 0.07
+        },
+        {
+          "id": "CITY-AMBIENCE",
+          "sound": "../../../../assets/audio/sfx/opening-city-atmosphere.mp3",
+          "start": {
+            "with": "CITY",
+            "plus": 0
+          },
+          "duration": 3.0,
+          "gain_db": -12,
+          "fade_out": 0.3
+        },
+        {
+          "id": "BATH-DOOR",
+          "sound": "../../../../assets/audio/sfx/opening-bathroom-door.mp3",
+          "start": {
+            "with": "BATH",
+            "plus": 0
+          },
+          "duration": 0.78,
+          "gain_db": -12,
+          "fade_out": 0.12
+        },
+        {
+          "id": "HANGER",
+          "sound": "../../../../assets/audio/sfx/opening-hanger-lift.mp3",
+          "start": {
+            "with": "FIT1",
+            "plus": 0.02
+          },
+          "duration": 0.75,
+          "gain_db": -12,
+          "fade_out": 0.16
+        },
+        {
+          "id": "FABRIC",
+          "sound": "../../../../assets/audio/sfx/opening-outfit-toss.mp3",
+          "start": {
+            "with": "FIT2",
+            "plus": 0.04
+          },
+          "duration": 0.57,
+          "gain_db": -12,
+          "fade_out": 0.08
+        },
+        {
+          "id": "GLASSES-CLICK",
+          "sound": "../../../../assets/audio/sfx/opening-glasses-click.mp3",
+          "start": {
+            "with": "GLASSES",
+            "plus": 0.14
+          },
+          "duration": 0.51,
+          "gain_db": -14,
+          "fade_out": 0.09
+        },
+        {
+          "id": "STAR-TAP",
+          "sound": "../../../../assets/audio/sfx/opening-star-tap.mp3",
+          "start": {
+            "with": "STAR",
+            "plus": 0.02
+          },
+          "duration": 0.5,
+          "gain_db": -17,
+          "fade_out": 0.07
+        },
+        {
+          "id": "LIP-TAP",
+          "sound": "../../../../assets/audio/sfx/opening-lipstick-bag.mp3",
+          "start": {
+            "with": "LIP",
+            "plus": 0.13
+          },
+          "duration": 0.52,
+          "gain_db": -15,
+          "fade_out": 0.07
+        },
+        {
+          "id": "STRAP-FABRIC",
+          "sound": "../../../../assets/audio/sfx/opening-bag-strap.mp3",
+          "start": {
+            "with": "STRAP",
+            "plus": 0.12
+          },
+          "duration": 0.57,
+          "gain_db": -12,
+          "fade_out": 0.09
+        },
+        {
+          "id": "SPRITZ-FIRST",
+          "sound": "../../../../assets/audio/sfx/opening-perfume-first.mp3",
+          "start": {
+            "with": "SPRAY",
+            "plus": -0.03
+          },
+          "duration": 0.53,
+          "gain_db": -5,
+          "fade_out": 0.07
+        },
+        {
+          "id": "SPRITZ-SECOND",
+          "sound": "../../../../assets/audio/sfx/opening-perfume-second.mp3",
+          "start": {
+            "with": "SURPRISE",
+            "plus": -0.29
+          },
+          "duration": 0.6,
+          "gain_db": -5,
+          "fade_out": 0.05
+        },
+        {
+          "id": "CAP-ROOM",
+          "sound": "../../../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": {
+            "with": "V03"
+          },
+          "duration": 4.73,
+          "gain_db": -22,
+          "fade_in": 0.24,
+          "fade_out": 0.35
+        }
+      ]
+    },
+    {
+      "name": "beds",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "M1",
+          "sound": "../../../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": 0,
+          "end": {
+            "with": "HOLD"
+          },
+          "fade_out": 0.2
+        },
+        {
+          "id": "M2",
+          "sound": "../../../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "with": "LAUGH"
+          },
+          "end": {
+            "with": "T01b",
+            "plus": -0.5
+          },
+          "fade_in": 0.55
+        }
+      ]
+    },
+    {
+      "name": "opening-graphics",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "FRIDAY",
+          "start": {
+            "with": "CITY",
+            "plus": 0.18
+          },
+          "duration": 2.15,
+          "layer": {
+            "fx": "comic-sfx",
+            "text": "FRIDAY AFTERNOON",
+            "anchor_ratio": [
+              0.23,
+              0.16
+            ],
+            "scale": 0.48,
+            "tilt_deg": 0,
+            "burst_style": "none"
+          }
+        },
+        {
+          "id": "WATCH",
+          "start": {
+            "with": "V01",
+            "plus": 0.85
+          },
+          "duration": 0.9,
+          "layer": {
+            "fx": "comic-sfx",
+            "text": "5:55 PM",
+            "anchor_ratio": [
+              0.78,
+              0.2
+            ],
+            "scale": 0.52,
+            "tilt_deg": 0,
+            "burst_style": "none"
+          }
+        },
+        {
+          "id": "PING-TEXT",
+          "start": {
+            "with": "V02",
+            "plus": 0
+          },
+          "duration": 0.45,
+          "layer": {
+            "fx": "comic-sfx",
+            "text": "PING!",
+            "anchor_ratio": [
+              0.78,
+              0.23
+            ],
+            "scale": 0.68,
+            "tilt_deg": 0,
+            "burst_style": "radial"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cinematic-motion",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "STREET-DUST",
+          "start": {
+            "with": "CITY",
+            "plus": 0.1
+          },
+          "duration": 2.75,
+          "layer": {
+            "fx": "particles",
+            "preset": "dust",
+            "count": 22,
+            "seed": 43,
+            "region": [
+              0.32,
+              0.35,
+              0.72,
+              0.76
+            ]
+          }
+        },
+        {
+          "id": "STREET-LIGHT",
+          "start": {
+            "with": "CITY",
+            "plus": 0.15
+          },
+          "duration": 2.65,
+          "layer": {
+            "fx": "effect",
+            "strength": 0.34,
+            "effects": [
+              {
+                "name": "light-sweep",
+                "width": 0.42,
+                "strength": 0.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "OUTFIT-REVEAL",
+          "start": {
+            "with": "FIT3",
+            "plus": 0.06
+          },
+          "duration": 0.57,
+          "layer": {
+            "fx": "comic-fx",
+            "kind": "radial_focus_lines",
+            "center_ratio": [
+              0.84,
+              0.36
+            ],
+            "opacity": 0.28,
+            "count": 9,
+            "inner_radius_ratio": 0.16,
+            "outer_radius_ratio": 0.53,
+            "colour": [
+              240,
+              208,
+              156
+            ],
+            "fade_in_seconds": 0.08,
+            "fade_out_seconds": 0.23,
+            "disruptive": false
+          }
+        },
+        {
+          "id": "SPRAY-MIST-1",
+          "start": {
+            "with": "SPRAY",
+            "plus": 0.09
+          },
+          "duration": 0.47,
+          "layer": {
+            "fx": "particles",
+            "preset": "opening-spritz",
+            "count": 13,
+            "seed": 76,
+            "region": [
+              0.41,
+              0.6,
+              0.49,
+              0.7
+            ]
+          }
+        },
+        {
+          "id": "SPRAY-MIST-2",
+          "start": {
+            "with": "SURPRISE",
+            "plus": 0.05
+          },
+          "duration": 0.69,
+          "layer": {
+            "fx": "particles",
+            "preset": "opening-spritz",
+            "count": 24,
+            "seed": 77,
+            "region": [
+              0.605,
+              0.46,
+              0.69,
+              0.55
+            ]
+          }
+        },
+        {
+          "id": "HERO-HALO",
+          "start": {
+            "with": "HERO",
+            "plus": 0.15
+          },
+          "duration": 1.08,
+          "layer": {
+            "fx": "comic-fx",
+            "kind": "radial_focus_lines",
+            "center_ratio": [
+              0.24,
+              0.35
+            ],
+            "opacity": 0.24,
+            "count": 11,
+            "inner_radius_ratio": 0.19,
+            "outer_radius_ratio": 0.53,
+            "colour": [
+              240,
+              208,
+              156
+            ],
+            "fade_in_seconds": 0.08,
+            "fade_out_seconds": 0.23,
+            "disruptive": false
+          }
+        },
+        {
+          "id": "HERO-LIGHT",
+          "start": {
+            "with": "HERO",
+            "plus": 0.13
+          },
+          "duration": 1.65,
+          "layer": {
+            "fx": "effect",
+            "strength": 0.27,
+            "effects": [
+              {
+                "name": "glow",
+                "radius": 12,
+                "threshold": 0.76,
+                "strength": 0.26
+              }
+            ]
+          }
+        },
+        {
+          "id": "CAP-VIGNETTE",
+          "start": {
+            "with": "V03",
+            "plus": 0
+          },
+          "duration": 4.7,
+          "layer": {
+            "fx": "effect",
+            "strength": 0.46,
+            "effects": [
+              {
+                "name": "vignette",
+                "amount": 0.32
+              }
+            ]
+          }
+        },
+        {
+          "id": "CAP-ERROR",
+          "start": {
+            "with": "V03",
+            "plus": 0.16
+          },
+          "duration": 0.51,
+          "layer": {
+            "fx": "comic-fx",
+            "kind": "gloom_lines",
+            "region_ratio": [
+              0.23,
+              0.43,
+              0.42,
+              0.65
+            ],
+            "count": 7,
+            "opacity": 0.18,
+            "colour": [
+              100,
+              46,
+              53
+            ],
+            "drift_ratio": 0.02,
+            "fade_out_seconds": 0.23,
+            "disruptive": false
+          }
+        },
+        {
+          "id": "BATH-HALO",
+          "start": {
+            "with": "BATH",
+            "plus": 0.05
+          },
+          "duration": 1.34,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "BATH-HALO",
+            "transparent": true,
+            "dz": 0,
+            "enter": "fade",
+            "exit": "fade"
+          }
+        },
+        {
+          "id": "BATH-MIST",
+          "start": {
+            "with": "BATH",
+            "plus": 0.1
+          },
+          "duration": 1.24,
+          "layer": {
+            "fx": "particles",
+            "preset": "opening-bath-haze",
+            "count": 12,
+            "seed": 98,
+            "region": [
+              0.07,
+              0.29,
+              0.24,
+              0.74
+            ]
+          }
+        },
+        {
+          "id": "OUTFIT-QUESTION",
+          "start": {
+            "with": "FIT1",
+            "plus": 1.05
+          },
+          "duration": 0.43,
+          "layer": {
+            "fx": "comic-sfx",
+            "text": "?",
+            "anchor_ratio": [
+              0.7,
+              0.22
+            ],
+            "scale": 0.34,
+            "burst_style": "none"
+          }
+        },
+        {
+          "id": "OUTFIT-SWISH",
+          "start": {
+            "with": "FIT2",
+            "plus": 0.14
+          },
+          "duration": 0.43,
+          "layer": {
+            "fx": "comic-sfx",
+            "text": "SWISH",
+            "anchor_ratio": [
+              0.62,
+              0.7
+            ],
+            "scale": 0.4,
+            "burst_style": "none"
+          }
+        },
+        {
+          "id": "GLASSES-GLINT",
+          "start": {
+            "with": "GLASSES",
+            "plus": 0.18
+          },
+          "duration": 0.5,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "GLASSES-GLINT",
+            "transparent": true,
+            "dz": 0,
+            "enter": "fade",
+            "exit": "fade"
+          }
+        },
+        {
+          "id": "GLASSES-STAR",
+          "start": {
+            "with": "GLASSES",
+            "plus": 0.22
+          },
+          "duration": 0.45,
+          "layer": {
+            "fx": "comic-manpu",
+            "kind": "sparkle",
+            "head_center_ratio": [
+              0.57,
+              0.29
+            ],
+            "head_height_u_ratio": 0.2,
+            "offset_u": [
+              0,
+              0
+            ],
+            "size_u": 0.25,
+            "pulse_hz": 1.2
+          }
+        },
+        {
+          "id": "SPRITZ-STROKES-1",
+          "start": {
+            "with": "SPRAY",
+            "plus": 0.08
+          },
+          "duration": 0.28,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "SPRITZ-STROKES-1",
+            "transparent": true,
+            "dz": 0,
+            "exit": "fade",
+            "keys": [
+              {
+                "t": 0,
+                "opacity": 0.7
+              },
+              {
+                "t": 0.10640000000000001,
+                "opacity": 1
+              },
+              {
+                "t": 0.28,
+                "opacity": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "SPRITZ-STROKES-2",
+          "start": {
+            "with": "SURPRISE",
+            "plus": 0.05
+          },
+          "duration": 0.52,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "SPRITZ-STROKES-2",
+            "transparent": true,
+            "dz": 0,
+            "exit": "fade",
+            "keys": [
+              {
+                "t": 0,
+                "opacity": 0.7
+              },
+              {
+                "t": 0.1976,
+                "opacity": 1
+              },
+              {
+                "t": 0.52,
+                "opacity": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "HERO-COSTUME",
+          "start": {
+            "with": "HERO",
+            "plus": 0.14
+          },
+          "duration": 0.95,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "HERO-COSTUME",
+            "transparent": true,
+            "dz": 0,
+            "enter": "fade",
+            "exit": "fade"
+          }
+        },
+        {
+          "id": "HERO-SPARK",
+          "start": {
+            "with": "HERO",
+            "plus": 0.18
+          },
+          "duration": 0.6,
+          "layer": {
+            "fx": "comic-manpu",
+            "kind": "sparkle",
+            "head_center_ratio": [
+              0.43,
+              0.35
+            ],
+            "head_height_u_ratio": 0.2,
+            "offset_u": [
+              0,
+              0
+            ],
+            "size_u": 0.29,
+            "pulse_hz": 1.2
+          }
+        },
+        {
+          "id": "PHONE-GLOW",
+          "start": {
+            "with": "V02",
+            "plus": 0
+          },
+          "duration": 0.46,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PHONE-GLOW",
+            "transparent": true,
+            "dz": 0,
+            "enter": "fade",
+            "exit": "fade"
+          }
+        },
+        {
+          "id": "PHONE-FOCUS",
+          "start": {
+            "with": "V02",
+            "plus": 0.03
+          },
+          "duration": 0.44,
+          "layer": {
+            "fx": "comic-fx",
+            "kind": "radial_focus_lines",
+            "center_ratio": [
+              0.59,
+              0.43
+            ],
+            "inner_radius_ratio": 0.1,
+            "outer_radius_ratio": 0.37,
+            "opacity": 0.24,
+            "count": 8,
+            "colour": [
+              251,
+              211,
+              177
+            ],
+            "fade_in_seconds": 0.05,
+            "fade_out_seconds": 0.18,
+            "disruptive": false
+          }
+        },
+        {
+          "id": "CAP-LAMP-ERROR",
+          "start": {
+            "with": "V03",
+            "plus": 0.12
+          },
+          "duration": 0.78,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "CAP-LAMP-ERROR",
+            "transparent": true,
+            "dz": 0,
+            "enter": "fade",
+            "exit": "fade"
+          }
+        },
+        {
+          "id": "CAP-DUST",
+          "start": {
+            "with": "V03",
+            "plus": 0.08
+          },
+          "duration": 4.6,
+          "layer": {
+            "fx": "particles",
+            "preset": "dust",
+            "count": 18,
+            "seed": 289,
+            "region": [
+              0.12,
+              0.18,
+              0.39,
+              0.53
+            ]
+          }
+        },
+        {
+          "id": "CAP-SPLIT-FOCUS",
+          "start": {
+            "with": "V04",
+            "plus": 0.08
+          },
+          "duration": 2.4,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "CAP-SPLIT-FOCUS",
+            "transparent": true,
+            "dz": 0,
+            "enter": "fade",
+            "exit": "fade"
+          }
+        }
+      ]
+    }
+  ]
+}
