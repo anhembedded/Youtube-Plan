@@ -1,7 +1,8 @@
 # `ZUP-01` — *Tactile Ink & Print* Material Profile & `6`-Layer ImageGen Prompt Kit (`AMN-15`)
 
 - **Trạng thái:** `v1.0 Approved Material Profile` (`2026-12-05`) — Owner chấm **`9/10`** trên `2` sprite thử nghiệm `Gemma` & `Cap` đối chiếu với `BP-14` (*Rio & Libby rooftop*).
-- **Primary Material & Rendering Reference:** [ref-08_rooftop-want-some-company.jpg](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (`BP-14` — *Rio & Libby* trên sân thượng đêm mưa). Không dùng các sprite digital bóng bẩy đời đầu làm chuẩn chất liệu.
+- **Chuẩn Cinematic · 2026-12-06:** Owner yêu cầu dùng master frame điện ảnh đã duyệt của cảnh hoặc sequence làm chuẩn chính khi viết prompt. Xem §2.0.
+- **Material benchmark bổ trợ:** [ref-08_rooftop-want-some-company.jpg](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (`BP-14` — *Rio & Libby* trên sân thượng đêm mưa). Không dùng các sprite digital bóng bẩy đời đầu làm chuẩn chất liệu.
 - **Nguồn nhân vật & số đo:** [Zodiac-Universe_Character-Bible.md](Zodiac-Universe_Character-Bible.md) (`CH-9`) và [AMN15_Character_Canon_v1.json](visual-references/AMN15_Character_Canon_v1.json).
 
 ---
@@ -20,10 +21,41 @@
 
 ## 2. Layer 1–2 — Master Material Prompt, Negative Prompt & Sprite Lock
 
+### 2.0 Primary Art Direction — Cinematic master frame
+
+Dán block này vào từng prompt cảnh ZUP-01 và đính kèm master đã duyệt. Master chi phối nét mực, ánh sáng, chất liệu, độ trưởng thành của gương mặt và không khí. BP-14 là benchmark chất liệu bổ trợ. Khi cảnh chưa có master riêng, dùng master đã duyệt gần nhất về bối cảnh và ánh sáng, rồi ghi rõ ảnh đó trong brief.
+
+```text
+PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
+
+Use the supplied approved cinematic master frame as the primary authority for artistic rendering, lighting, material treatment, facial maturity and visual atmosphere. Create a premium contemporary urban graphic novel illustration that feels like a cinematic film still translated into traditional ink and professionally printed comic-book artwork. Match the master frame's artistic treatment across the whole image. Use character references for identity and costume and layout references for composition.
+
+INK AND LINEWORK
+Organic, expressive contours with natural line-weight variation. Use deep charcoal ink masses, delicate secondary lines, selective cross-hatching and fine stippling. Avoid uniformly heavy cartoon outlines and digitally perfect contours.
+
+CINEMATIC LIGHTING
+Motivate directional light with actual sources in the environment. Structure shadows with warm and cool relationships and reserve highlights for important facial features, hair and fabric folds. Separate foreground, middle ground and background through atmospheric depth. Avoid flat ambient light and uniformly illuminated surfaces.
+
+COLOR
+Use a rich, controlled editorial palette of deep burgundy, dusty purple, warm amber, muted blue and charcoal shadows. Preserve canonical skin tones with natural warm and cool variation. Avoid candy-colored palettes and excessive orange saturation.
+
+MATERIALS
+Give skin, hair, cotton, fleece, denim, leather, wood and metal distinct ink treatments. Show fine woven fabric, natural seams, believable folds and material weight. Keep skin matte and free of freckles, plastic shine and beauty-filter smoothing. Render hair as substantial dark ink masses with selective pink strands where canonical and restrained highlights. Integrate printed-paper grain with the illustration rather than laying uniform digital noise over it.
+
+CHARACTERS
+Use natural adult facial anatomy and emotionally nuanced acting. Preserve each person's individualized facial structure across expressions. Convey youthful energy through posture, gaze and gesture with adult proportions. Capture characters living through the specific moment.
+
+VISUAL HIERARCHY
+Give focal subjects the most detail and let peripheral areas breathe. Use the environment to tell the story. Carry the same rendering richness into every comic panel, including close details and reaction panels.
+
+STRICTLY AVOID
+Modern flat digital cartoon rendering, generic anime aesthetics, vector-like outlines, simplified cartoon faces, uniform cel shading, glossy CGI, plastic skin, excessive bloom, oversaturated candy colors and sterile digital illustration.
+```
+
 ### 2.1 Master Material & Rendering Style (`ZUP-01 — Tactile Ink & Print`)
 ```text
 Zodiac Urban Pop (ZUP-01) — Tactile Ink & Print Material Profile.
-Premium hand-inked contemporary urban graphic novel illustration with the tactile richness of professionally printed comic books (match the material rendering quality of the attached Rio & Libby rooftop reference).
+Premium hand-inked contemporary urban graphic novel illustration with the tactile richness of professionally printed comic books (use the approved cinematic master frame as primary rendering authority, with BP-14 as a supporting material benchmark).
 Authentic organic ink contours with controlled line-weight variation, delicate secondary linework, selective cross-hatching, fine stippling and subtle printed halftone shading.
 Natural adult facial anatomy, individualized facial structures, emotionally nuanced expressions and believable human imperfections. Faces should feel hand-drawn, alive and character-specific rather than digitally perfected.
 Matte skin rendering with natural complexion variations, restrained highlights, subtle warm and cool undertones, and softly structured shadows. Preserve the character's canonical skin tone without excessive orange or pink saturation.
@@ -54,7 +86,7 @@ Do not sacrifice character identity or material authenticity for visual polish.
 ### 2.3 Sprite Material Consistency Block (Bắt buộc khi gen Character Sprite)
 ```text
 SPRITE MATERIAL CONSISTENCY:
-Treat this character sprite as an extracted character from the supplied hand-inked graphic novel reference (Rio & Libby rooftop material benchmark), not as a newly redesigned digital character portrait.
+Treat this sprite as a character extracted from the approved cinematic master frame. Use the Rio & Libby rooftop material benchmark as support.
 Preserve exactly the same visual rendering language, facial anatomy, ink density, textile details, matte skin treatment, hair rendering and printed-comic material quality found in the reference scene.
 The isolated character must visually belong inside the original graphic novel environment when composited onto the background. Removing the environment must not change the character's artistic material, lighting philosophy or rendering style.
 Use a pure solid white background (#FFFFFF) or genuine transparent alpha background. Keep all paper grain, halftone and ink textures confined to the character artwork; the empty background must remain completely clean.
@@ -81,7 +113,7 @@ Toàn bộ dữ liệu `Layer 3–4` (**`visual`**, **`personality`**, **`acting
 
 ## 4. Visual QA Checklist (`9` Tiêu chí Nghiệm thu Ảnh sau khi Gen)
 
-Trước khi đưa bất kỳ ảnh mới nào vào sản xuất chính thức (`Mode A`, `Mode B` hoặc `Notebook`), đối chiếu trực tiếp với **`BP-14` (`ref-08_rooftop-want-some-company.jpg`)**:
+Trước khi đưa bất kỳ ảnh mới nào vào sản xuất chính thức (`Mode A`, `Mode B` hoặc `Notebook`), đối chiếu trước với **master frame điện ảnh đã duyệt**, sau đó dùng **BP-14** làm benchmark chất liệu bổ trợ:
 1. Nhân vật có đúng khuôn mặt canonical (`ZUP-01` & `AMN15_Character_Canon_v1.json`) không?
 2. Biểu cảm và tư thế có phản ánh đúng tính cách + acting direction của nhân vật không?
 3. Da có tự nhiên, matte và **không** bóng nhựa / cam gắt không?
