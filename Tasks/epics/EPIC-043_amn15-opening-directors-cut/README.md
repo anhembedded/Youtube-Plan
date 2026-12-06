@@ -10,7 +10,7 @@
 ## 1. Phạm vi
 
 - Dựng **một clip `S00–S03`** từ phố chiều thứ Sáu, qua Gemma chuẩn bị và cú ping, đến lúc cô đồng ý hẹn lại sau khi nghe Cap. Mốc 24 giây chỉ để tham chiếu nhịp đoạn Gemma trước khi chuyển sang Cap. Độ dài clip theo diễn xuất, SFX và khoảng lặng.
-- Dùng Vidkit hiện có, ưu tiên artwork hoàn chỉnh, tái sử dụng master và giọng. Ảnh đính kèm phục vụ review. Nếu cảnh cần hình mới, 043A chuẩn bị brief để Owner tạo.
+- Dùng Vidkit hiện có, ưu tiên artwork hoàn chỉnh, tái sử dụng master và giọng. Ảnh đính kèm phục vụ review. Khi thiếu hình hoặc hiệu ứng có thể tạo dưới dạng asset, 043A chuẩn bị brief để gen theo quy trình hình ảnh. Khi Vidkit thiếu khả năng dựng cần thiết, 043A viết spec bàn giao cho AI khác phát triển. Bản nháp vẫn tiếp tục bằng phương án tạm khi có thể.
 - Phần `S04–S09`, bài học, Passive Listening, booklet, End Screen, ráp lại tập chính và xuất bản thuộc EPIC-042.
 
 ## 2. Mục tiêu

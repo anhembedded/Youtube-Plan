@@ -14,7 +14,7 @@
 ## 1. Context and scope
 
 - Dùng [brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) §Yêu cầu theo shot và §Kế hoạch 2–5, project và `production-notes.md` từ 043A. Artifact 043A sẽ bổ sung mốc và danh sách tệp thật trước khi 043B chuyển Ready.
-- Dựng đúng `S00–S03`. Giữ asset hoàn chỉnh; dùng crop/inset hoặc ba layout tĩnh tích lũy như 043A đã thử. Hình cần tạo do Owner cung cấp. Giữ giọng gốc, không skeletal, dùng Vidkit hiện có, giữ v2 làm mốc.
+- Dựng đúng `S00–S03`. Giữ asset hoàn chỉnh; dùng crop/inset hoặc ba layout tĩnh tích lũy như 043A đã thử. Dùng artwork và hiệu ứng đồ họa gen theo brief khi cần. Giữ giọng gốc, không skeletal, giữ v2 làm mốc. Dùng khả năng Vidkit đã kiểm, bao gồm phần được phát triển theo spec nếu đã nghiệm thu.
 
 ## 2. Evaluation criteria
 
@@ -30,7 +30,7 @@
 1. Thay nguồn tạm trong project của 043A bằng art/âm đã đối chiếu, kiểm continuity tóc, sao má phải, outfit và chủ thể ở cỡ điện thoại.
 2. Trộn lại nhạc, Foley và thoại trên cue thực tế. Giữ khoảng lặng ở gag và điểm ngắt nhạc ở ping. Xếp hiệu ứng có mục đích quanh cue và kiểm không che câu.
 3. Chạy `vidkit video-check <project>`, `vidkit video-sound <project>` và `vidkit video-make <project>`. Giữ file render ở `build/` và ghi manifest/đường dẫn bản mở được.
-4. Nếu cue trang trí nghe lấn thoại, bỏ cue đó hoặc giảm gain. Nếu hình/âm bắt buộc còn thiếu hoặc credit chưa rõ, trả gap về danh sách 043A và tiếp tục các phần sẵn sàng.
+4. Nếu cue trang trí nghe lấn thoại, bỏ cue đó hoặc giảm gain. Nếu tính năng bắt buộc còn chờ phát triển hoặc asset bắt buộc chưa sẵn sàng, giữ đoạn liên quan ở bản nháp và tiếp tục các phần đã đủ. Chỉ dùng phương án thay thế trong bản trình duyệt nếu đạt cùng mục đích kể chuyện của brief.
 
 ## 5. Output
 
