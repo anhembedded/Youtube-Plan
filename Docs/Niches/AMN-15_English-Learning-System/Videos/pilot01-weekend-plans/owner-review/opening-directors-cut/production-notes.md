@@ -34,3 +34,10 @@ Bản animatic 34.565 s trên timeline, file render 34.621 s. Vidkit đọc 23 c
 - Thêm Foley tạm từ kho dùng chung. Vải ở cú bỏ đồ và dây túi, tap nhẹ ở kính, sao và son, chime nhỏ ở hero. Giữ tiếng chân, ping, bàn phím và hai nhịp xịt đã có. Cần thay tiếng xịt tổng hợp bằng hai take độc lập để đặt chính xác theo từng panel.
 - [Prompt ElevenLabs](elevenlabs-opening-prompts.md) có ba take Jessica và mười cue Foley/ambience thật. Không có ba take giọng Jessica mới trong file xem thử hiện tại. Sau khi có âm, chốt nhịp từng câu trước khi khóa mix.
 - MP4 xem thử nằm tại `long/en/produce/VP-026_opening-directors-cut/build/pilot01-opening-slower-split.mp4` trong thư mục video.
+
+## Foley ElevenLabs Owner giao · 2026-12-06
+
+- Đã gắn đủ mười take Owner giao gồm phố, cửa, móc áo, vải đáp, kính, sao má, son, dây túi và hai nhịp xịt. Tên file và nguồn gốc được ghi ở asset register. Hai lần xịt có clip độc lập, căn bằng điểm lên tiếng đo gần 0.10 và 0.34 s trong hai nguồn. Điểm lên tiếng theo timeline xấp xỉ 15.82 và 16.65 s.
+- Giữ đoạn ngắt nhạc 17.45–18.75 s. Giữ bố cục điện thoại hai khung và giọng Gemma/Cap đã dùng trước trong tập.
+- Ba take thoại mới có nhãn ElevenLabs **Mark – Casual, Relaxed and Light**. Chưa đặt các take này vào lời tự nói của Gemma vì hồ sơ giọng tập dùng **Jessica – Playful, Bright, Warm**. [Ba take cần gen lại](elevenlabs-opening-prompts.md#giọng-gemma--text-to-dialogue)
+- MP4 theo nhịp chậm có Foley mới nằm tại `long/en/produce/VP-026_opening-directors-cut/build/pilot01-opening-elevenlabs-foley.mp4` trong thư mục video.

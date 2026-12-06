@@ -47,7 +47,7 @@
 
 ## Resume
 
-- **Last verified result:** Có bản ráp 42.815 s với nhịp chậm hơn, Foley tạm và khung thoại hai bên. [Ghi chú bản dựng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
-- **Unchecked criteria:** Lồng ba take Jessica mới và thay ambience/Foley theo take ElevenLabs. Sau đó kiểm nghe thoại, khoảng lặng và cân âm đầu ra.
-- **Blocker:** Cần file giọng Jessica và Foley Owner gen theo [prompt ElevenLabs](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/elevenlabs-opening-prompts.md).
+- **Last verified result:** Có bản ráp 42.815 s với nhịp chậm hơn, đủ 10 take Foley ElevenLabs Owner giao và khung thoại hai bên. [Ghi chú bản dựng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
+- **Unchecked criteria:** Lồng ba take Jessica mới. Sau đó kiểm nghe thoại, khoảng lặng và cân âm đầu ra.
+- **Blocker:** Ba file thoại được giao mang tên Mark. Cần file giọng Jessica theo [prompt ElevenLabs](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/elevenlabs-opening-prompts.md).
 - **Next action:** Khi có take, đặt thoại vào các beat đầu, đặt riêng hai lần xịt, dựng lại mix và trình 043C.

@@ -357,15 +357,6 @@
           "fade_out": 0.12
         },
         {
-          "id": "SPRITZ",
-          "sound": "../../../../assets/audio/sfx/opening-perfume-spritz.mp3",
-          "start": {
-            "with": "SPRAY",
-            "plus": 0.07
-          },
-          "gain_db": -9
-        },
-        {
           "id": "FX1",
           "sound": "../../../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3",
           "start": {
@@ -391,61 +382,6 @@
           }
         },
         {
-          "id": "FABRIC",
-          "sound": "../../../../../../../../Resources/Audio/SFX/SFX-37_silk-flutter_take2.mp3",
-          "start": {
-            "with": "FIT2",
-            "plus": 0.1
-          },
-          "duration": 0.52,
-          "gain_db": -12,
-          "fade_out": 0.07
-        },
-        {
-          "id": "GLASSES-CLICK",
-          "sound": "../../../../../../../../Resources/Audio/SFX/SFX-04_tick-card.mp3",
-          "start": {
-            "with": "GLASSES",
-            "plus": 0.2
-          },
-          "duration": 0.19,
-          "gain_db": -12,
-          "fade_out": 0.07
-        },
-        {
-          "id": "STAR-TAP",
-          "sound": "../../../../../../../../Resources/Audio/SFX/SFX-04_tick-card.mp3",
-          "start": {
-            "with": "STAR",
-            "plus": 0.18
-          },
-          "duration": 0.17,
-          "gain_db": -12,
-          "fade_out": 0.07
-        },
-        {
-          "id": "LIP-TAP",
-          "sound": "../../../../../../../../Resources/Audio/SFX/SFX-04_tick-card.mp3",
-          "start": {
-            "with": "LIP",
-            "plus": 0.21
-          },
-          "duration": 0.19,
-          "gain_db": -12,
-          "fade_out": 0.07
-        },
-        {
-          "id": "STRAP-FABRIC",
-          "sound": "../../../../../../../../Resources/Audio/SFX/SFX-37_silk-flutter_take2.mp3",
-          "start": {
-            "with": "STRAP",
-            "plus": 0.24
-          },
-          "duration": 0.47,
-          "gain_db": -12,
-          "fade_out": 0.07
-        },
-        {
           "id": "HERO-CHIME",
           "sound": "../../../../../../../../Resources/Audio/SFX/SFX-02_chime-spotlight.mp3",
           "start": {
@@ -455,6 +391,116 @@
           "duration": 0.42,
           "gain_db": -15,
           "fade_out": 0.07
+        },
+        {
+          "id": "CITY-AMBIENCE",
+          "sound": "../../../../assets/audio/sfx/opening-city-atmosphere.mp3",
+          "start": {
+            "with": "CITY",
+            "plus": 0
+          },
+          "duration": 3.0,
+          "gain_db": -12,
+          "fade_out": 0.3
+        },
+        {
+          "id": "BATH-DOOR",
+          "sound": "../../../../assets/audio/sfx/opening-bathroom-door.mp3",
+          "start": {
+            "with": "BATH",
+            "plus": 0
+          },
+          "duration": 0.78,
+          "gain_db": -12,
+          "fade_out": 0.12
+        },
+        {
+          "id": "HANGER",
+          "sound": "../../../../assets/audio/sfx/opening-hanger-lift.mp3",
+          "start": {
+            "with": "FIT1",
+            "plus": 0.02
+          },
+          "duration": 0.75,
+          "gain_db": -12,
+          "fade_out": 0.16
+        },
+        {
+          "id": "FABRIC",
+          "sound": "../../../../assets/audio/sfx/opening-outfit-toss.mp3",
+          "start": {
+            "with": "FIT2",
+            "plus": 0.04
+          },
+          "duration": 0.57,
+          "gain_db": -12,
+          "fade_out": 0.08
+        },
+        {
+          "id": "GLASSES-CLICK",
+          "sound": "../../../../assets/audio/sfx/opening-glasses-click.mp3",
+          "start": {
+            "with": "GLASSES",
+            "plus": 0.14
+          },
+          "duration": 0.51,
+          "gain_db": -14,
+          "fade_out": 0.09
+        },
+        {
+          "id": "STAR-TAP",
+          "sound": "../../../../assets/audio/sfx/opening-star-tap.mp3",
+          "start": {
+            "with": "STAR",
+            "plus": 0.02
+          },
+          "duration": 0.5,
+          "gain_db": -17,
+          "fade_out": 0.07
+        },
+        {
+          "id": "LIP-TAP",
+          "sound": "../../../../assets/audio/sfx/opening-lipstick-bag.mp3",
+          "start": {
+            "with": "LIP",
+            "plus": 0.13
+          },
+          "duration": 0.52,
+          "gain_db": -15,
+          "fade_out": 0.07
+        },
+        {
+          "id": "STRAP-FABRIC",
+          "sound": "../../../../assets/audio/sfx/opening-bag-strap.mp3",
+          "start": {
+            "with": "STRAP",
+            "plus": 0.12
+          },
+          "duration": 0.57,
+          "gain_db": -12,
+          "fade_out": 0.09
+        },
+        {
+          "id": "SPRITZ-FIRST",
+          "sound": "../../../../assets/audio/sfx/opening-perfume-first.mp3",
+          "start": {
+            "with": "SPRAY",
+            "plus": -0.03
+          },
+          "duration": 0.53,
+          "gain_db": -5,
+          "fade_out": 0.07
+        },
+        {
+          "id": "SPRITZ-SECOND",
+          "sound": "../../../../assets/audio/sfx/opening-perfume-second.mp3",
+          "start": {
+            "with": "SURPRISE",
+            "plus": -0.29
+          },
+          "duration": 0.6,
+          "gain_db": -5,
+          "fade_out": 0.05
         }
       ]
     },
