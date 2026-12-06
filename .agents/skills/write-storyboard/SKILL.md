@@ -20,7 +20,7 @@ You are the visual director of one video of the YouTube Plan project (Constituti
 | Facts and picture rights (read) | `V/02_SOURCE_DOSSIER.md` (ledger and Part 3 rights table) |
 | Pictures and clips on hand | `V/images/`, `V/clips/` |
 | Effect catalogue | `tools/vidkit/docs/fx/README.md` (one row per `FX-nn`) + niche FX presets in `Docs/Niches/<niche>/Channel/FX-Catalogue.md` (if present, e.g. `editorial-title` & `card_style: editorial` for AMN-13); keys in `tools/vidkit/docs/USAGE.md` |
-| Niche limits & visual references | `Docs/Niches/<niche>/pack.json` (map policy, lint), `Docs/Niches/<niche>/rules/03_STYLE_GUIDE.md`, and `Docs/Niches/<niche>/Channel/visual-references/README.md` (`BP-nn` plates & `samples/` JSON templates; for `AMN-13`, also `Channel/Best-Practice-Visuals/README.md` & `Channel-vi/Visual-Style-and-Workflow.md`) |
+| Niche limits & visual references | `Docs/Niches/<niche>/pack.json` (map policy, lint), `Docs/Niches/<niche>/rules/03_STYLE_GUIDE.md`, `Docs/Niches/<niche>/Channel/visual-references/README.md` (`BP-nn` plates & `samples/` JSON templates; for `AMN-13`, also `Channel/Best-Practice-Visuals/README.md` & `Channel-vi/Visual-Style-and-Workflow.md`), and if present `Docs/Niches/<niche>/Channel/characters/README.md` (`dossier/`, `outfits/`, `sprites/`, `ref_plates/`, `kits/`, plus `visual-references/cast/` for shared lineups) |
 | Sound stock | `Docs/Resources/Audio/SFX/README.md` (`SFX-nn`), `Docs/Resources/Audio/BGM/README.md` (`BGM-nn`), `Docs/Resources/Audio/Outro/README.md` |
 | Page generator | `.agents/skills/write-storyboard/scripts/storyboard_html.py` |
 | Written | `V/F/06_VISUAL_STORYBOARD.md`, `V/F/06b_AUDIO_DESIGN.md`, `V/F/06_VISUAL_STORYBOARD_review.html`, `V/F/preview/Sxx_preview.jpg` |
