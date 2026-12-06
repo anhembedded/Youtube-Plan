@@ -24,3 +24,7 @@
 | VA-112 | Opening artwork `montage/perfume-1.jpg` | Opening edit crop or panel reveal from Owner artwork | In-house | 2026-12-06 |
 | VA-113 | Opening artwork `montage/perfume-2.jpg` | Opening edit crop or panel reveal from Owner artwork | In-house | 2026-12-06 |
 | VA-114 | Foley `../../../../assets/audio/sfx/opening-perfume-spritz.mp3` | Two filtered-noise bursts synthesized for the perfume gag | In-house | 2026-12-06 |
+| VA-115 | Split phone conversation `montage/phone-split.jpg` | Two crops from the existing Gemma and Cap masters | In-house | 2026-12-06 |
+| VA-116 | Foley `../../../../../../../../Resources/Audio/SFX/SFX-02_chime-spotlight.mp3` | Shared project sound library | See shared audio README | 2026-12-06 |
+| VA-117 | Foley `../../../../../../../../Resources/Audio/SFX/SFX-04_tick-card.mp3` | Shared project sound library | See shared audio README | 2026-12-06 |
+| VA-118 | Foley `../../../../../../../../Resources/Audio/SFX/SFX-37_silk-flutter_take2.mp3` | Shared project sound library | See shared audio README | 2026-12-06 |

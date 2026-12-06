@@ -47,7 +47,7 @@
 
 ## Resume
 
-- **Last verified result:** Sáu ảnh nguồn đã vào opening; Vidkit render 1080p và bản MP4 xem thử đạt mức âm đo. [Ghi chú, mốc và hash](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
-- **Unchecked criteria:** Nghe đối chiếu thoại và mix, chốt ambience/Foley còn thiếu, sửa mức âm trên đường xuất MKV chính.
-- **Blocker:** Không còn chờ ảnh. Hai chỉ số loudness/peak trên MKV cần xử lý trước khi đóng 043B.
-- **Next action:** Kiểm nghe mở đầu, hai nhịp xịt, ping và đoạn Cap, rồi chốt mix từ timeline.
+- **Last verified result:** Có bản ráp 42.815 s với nhịp chậm hơn, Foley tạm và khung thoại hai bên. [Ghi chú bản dựng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
+- **Unchecked criteria:** Lồng ba take Jessica mới và thay ambience/Foley theo take ElevenLabs. Sau đó kiểm nghe thoại, khoảng lặng và cân âm đầu ra.
+- **Blocker:** Cần file giọng Jessica và Foley Owner gen theo [prompt ElevenLabs](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/elevenlabs-opening-prompts.md).
+- **Next action:** Khi có take, đặt thoại vào các beat đầu, đặt riêng hai lần xịt, dựng lại mix và trình 043C.

@@ -26,3 +26,11 @@ Bản animatic 34.565 s trên timeline, file render 34.621 s. Vidkit đọc 23 c
 - Kiểm contact sheet toàn đoạn cho thấy tranh đã lên đủ. Ngôi sao đã xuất hiện từ cảnh khăn quấn tóc và kính đã xuất hiện trong trang thử đồ. Xử lý hai insert phụ kiện trong bản ráp như cử chỉ chỉnh lại. Insert 5:55 PM đang là chữ trên master. Trang phụ kiện cung cấp một khung dây túi, nên bản ráp giữ một cận cảnh tháo dây.
 - Vidkit xuất MKV 1080p/30 với thoại và phụ đề EN. Kiểm MKV báo −16.3 LUFS và −0.6 dBTP, ngoài ngưỡng mục tiêu. MP4 xem thử dùng cùng hình, cân lại âm và đo trên chính file xuất được −14.3 LUFS, true peak −2.5 dBTP, 35.500 s. SHA-256 `b861b96bb8502a2870af0d65cbfa6d325c832ad6e43df6eb384f73515acf1b8f`.
 - MP4 cục bộ nằm tại `long/en/produce/VP-026_opening-directors-cut/build/pilot01-opening-owner-cut.mp4` trong thư mục video. Còn kiểm nghe bằng tai, hoàn thiện ambience và Foley phụ kiện/cười nếu có nguồn phù hợp, và đưa cân âm của MP4 về đường xuất chính.
+
+## Nhịp chậm hơn, thêm Foley và hai khung thoại
+
+- Timeline sửa dài 42.815 s với 39 clip và 0 lỗi. Cho khán giả thêm thời gian ở phố, ba ô thử đồ, bốn cận cảnh phụ kiện và hero. Giữ phản ứng gag trong 1.3 s, giữ khoảng trước câu đáp Gemma 1.15 s tính từ đuôi take Cap.
+- Giữ Cap riêng khi thấy laptop. Khi Cap chuyển sang đề nghị dời lịch, dùng hai khung Gemma trái và Cap phải từ 34.156 đến 37.312 s. Sau đó trở về Gemma toàn khung để đọc phản ứng trước lời đáp.
+- Thêm Foley tạm từ kho dùng chung. Vải ở cú bỏ đồ và dây túi, tap nhẹ ở kính, sao và son, chime nhỏ ở hero. Giữ tiếng chân, ping, bàn phím và hai nhịp xịt đã có. Cần thay tiếng xịt tổng hợp bằng hai take độc lập để đặt chính xác theo từng panel.
+- [Prompt ElevenLabs](elevenlabs-opening-prompts.md) có ba take Jessica và mười cue Foley/ambience thật. Không có ba take giọng Jessica mới trong file xem thử hiện tại. Sau khi có âm, chốt nhịp từng câu trước khi khóa mix.
+- MP4 xem thử nằm tại `long/en/produce/VP-026_opening-directors-cut/build/pilot01-opening-slower-split.mp4` trong thư mục video.
