@@ -97,4 +97,4 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 - **Last verified result (2026-12-06):** Ba sản phẩm v2 và Round 2 PASS kỹ thuật vẫn làm mốc. Owner bổ sung chuỗi Gemma chuẩn bị trước ping. Đã lưu [brief mở rộng, 10 hình tham chiếu và kế hoạch](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) theo từng shot. Đã đối chiếu master frame, take thoại và key Vidkit trong repo.
 - **Unchecked criteria:** Chưa ráp opening có tiếng, chưa xác nhận crop đồng hồ/điện thoại, tích lũy panel, âm phù hợp hoặc asset cần bổ sung sau bản nháp.
 - **Blocker:** Đã có thể ráp thử bằng master và placeholder nội bộ. Artwork thiếu sẽ chốt sau lượt ráp nháp. `S04–S09` chờ Owner duyệt hướng trên video opening có tiếng.
-- **Next action:** Ráp thử `S00–S03` theo brief. Ghép `S00B/S01` với `S01a/S01b` cũ để dùng `T01a/T01b` một lần, rồi tiếp tục `T02/T03`. Chốt nhịp theo file thoại thật trước khi lập yêu cầu hình/âm còn thiếu.
+- **Next action:** Theo dõi bản opening riêng ở [EPIC-043](../../EPIC-043_amn15-opening-directors-cut/README.md). Tiếp tục phần việc của EPIC-042 sau khi Owner duyệt clip.
