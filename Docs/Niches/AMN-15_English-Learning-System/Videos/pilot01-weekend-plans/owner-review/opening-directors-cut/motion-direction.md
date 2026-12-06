@@ -45,6 +45,10 @@ Các clip chuyển động dưới `build/motion-review/` của project opening.
 - `05-cap-work-issue.mp4`
 - `opening-motion-B.mp4` và `opening-motion-B-phone.mp4` cho toàn opening.
 
-`video-frame --info` xác nhận lớp particle và ánh sáng ở phố, radial và glow ở hero, vignette ở Cap. `video-motion` báo 0 ở camera cho các lớp này, nên dùng các khung decode liên tiếp của bản render để xác nhận hình thực sự đổi. `video-frame --compare` nhận tệp scenes cũ, còn A và B của opening đều đến từ timeline; phép so trực tiếp ở đây là video hai cột đồng thời và kiểm khung decode. Bản 854×480 dùng để xem bố cục nhỏ. Độ dễ nghe và dễ đọc trên thiết bị thật chờ Owner xác nhận ở gate của opening.
+`video-frame --info` xác nhận lớp particle và ánh sáng ở phố, radial và glow ở hero, vignette ở Cap. `video-motion` báo 0 ở camera cho các lớp này, nên dùng các khung decode liên tiếp của bản render để xác nhận hình thực sự đổi. `video-frame --compare` nhận tệp scenes cũ, còn A và B của opening đều đến từ timeline; phép so trực tiếp ở đây là video hai cột đồng thời và kiểm khung decode. Bản 854×480 dùng để xem bố cục nhỏ. Đã xem ở khổ 854×480. Chưa có ghi nhận Owner test loa hoặc phụ đề trên thiết bị thật.
 
 B cuối có SHA-256 rút gọn `928154bdde18`, A là `87588aa35d02`. Kiểm byte luồng AAC trùng khớp. Vidkit render 1362 frame, 56 clip trên timeline và 0 lỗi. Đã kiểm bố cục một → hai → ba ô ở thử đồ và nước hoa, kiểm khung thoại 37.8 s với subtitle hiển thị ở bản 854×480. Phụ đề nằm dưới mặt và tay. Hạt nước hoa vẫn là nhấn nhẹ và bố cục đảm nhiệm phần lớn độ rõ của gag.
+
+## Owner duyệt hướng chuyển động
+
+**2026-12-06 — B được duyệt.** Owner xác nhận trong chat “B ok nhé” sau khi nhận clip A/B năm cảnh và bản B toàn opening. File được tham chiếu là `opening-motion-B.mp4`, SHA-256 rút gọn `928154bdde18`, 45.502 s. Cổng duyệt hướng chuyển động của opening đã đạt theo mục 6 của spec. Dùng B làm mốc cho hướng chuyển động ở các cảnh truyện còn lại. Việc dùng preset dust ở vùng xịt là cấu hình đã thử; gap preset tùy chỉnh vẫn được lưu với bằng chứng mã.

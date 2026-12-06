@@ -95,6 +95,6 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 - **Last verified result (2026-12-06):** Ba sản phẩm v2 và Round 2 PASS kỹ thuật vẫn làm mốc. Owner bổ sung chuỗi Gemma chuẩn bị trước ping. Đã lưu [brief mở rộng, 10 hình tham chiếu và kế hoạch](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) theo từng shot. Đã đối chiếu master frame, take thoại và key Vidkit trong repo.
-- **Unchecked criteria:** Chưa ráp opening có tiếng, chưa xác nhận crop đồng hồ/điện thoại, tích lũy panel, âm phù hợp hoặc asset cần bổ sung sau bản nháp.
-- **Blocker:** Đã có thể ráp thử bằng master và placeholder nội bộ. Artwork thiếu sẽ chốt sau lượt ráp nháp. `S04–S09` chờ Owner duyệt hướng trên video opening có tiếng.
-- **Next action:** Theo dõi bản opening riêng ở [EPIC-043](../../EPIC-043_amn15-opening-directors-cut/README.md). Tiếp tục phần việc của EPIC-042 sau khi Owner duyệt clip.
+- **Unchecked criteria:** Khi ráp tiếp phần truyện, kiểm lại timing, độ rõ thoại và phụ đề trên thiết bị thật cho bản mới.
+- **Gate:** Owner đã duyệt hướng motion trên bản B của opening. [Bằng chứng và phạm vi duyệt](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md#owner-duyệt-hướng-chuyển-động).
+- **Next action:** Khi tiếp tục dựng phần truyện còn lại, dùng hướng motion của opening B. Kiểm và trình các phần mới theo cổng của EPIC-042.

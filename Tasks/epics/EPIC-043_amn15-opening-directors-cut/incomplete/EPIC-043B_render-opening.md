@@ -48,6 +48,6 @@
 ## Resume
 
 - **Last verified result:** Bản motion B dài 45.502 s, audio khớp A, đã dựng năm clip A/B thực. [Chỉ đạo theo shot và kiểm tra](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md).
-- **Unchecked criteria:** Owner xem các đoạn A/B, nghe trực tiếp ở bản nhỏ và chọn hướng cho opening.
-- **Blocker:** Chưa có Owner approval để áp dụng hướng sang các cảnh ngoài opening.
-- **Next action:** Tiếp nhận review chuyển động và ghi quyết định trước khi mở rộng.
+- **Unchecked criteria:** Ghi nhận kiểm nghe trực tiếp và phụ đề trên thiết bị thật ở phần QC chung.
+- **Gate:** Owner duyệt B ngày 2026-12-06. [Bằng chứng duyệt hướng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md#owner-duyệt-hướng-chuyển-động).
+- **Next action:** Dùng B làm mốc cho phần truyện còn lại khi tiếp tục EPIC-042. Chuyển kết quả duyệt cho 043C.

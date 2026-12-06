@@ -3,7 +3,7 @@
 **Status:** 🔵 Backlog
 **Task type:** Review
 **Reasoning demand:** Medium — Rà mạch diễn, tiếng và điểm chuyển cảnh trên video thật.
-**Readiness:** Draft — Chờ video 043B, link và hash.
+**Readiness:** Draft — Đã có video, hash và bằng chứng Owner duyệt hướng chuyển động. Còn tổng hợp QC chung.
 **Risk:** 🟡 — Hình tĩnh đẹp nhưng trải nghiệm có tiếng chưa đạt.
 **Size:** S
 **Source:** [Tiêu chí Owner trong brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md)
@@ -29,4 +29,4 @@
 
 ## 5. Output
 
-- `QC.md`, link video có audio, bản ghi quyết định của Owner. Chưa có bằng chứng kiểm hoặc duyệt.
+- `QC.md`, link video có audio, bản ghi quyết định của Owner. Đã có [bằng chứng Owner duyệt B](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md#owner-duyệt-hướng-chuyển-động) cho cổng chuyển động opening.

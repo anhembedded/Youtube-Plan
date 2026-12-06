@@ -32,3 +32,5 @@ gantt
 - **2026-12-06** — Tách bản dựng opening khỏi việc ráp toàn Pilot. Brief đã có. Bắt đầu từ 043A.
 
 - **2026-12-06** — 043A hoàn tất animatic 34.565 s và bộ prompt. 043B chờ artwork và Foley chính.
+
+- **2026-12-06** — Owner duyệt bản B trên cổng chuyển động opening. [Bằng chứng và hash](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md#owner-duyệt-hướng-chuyển-động).
