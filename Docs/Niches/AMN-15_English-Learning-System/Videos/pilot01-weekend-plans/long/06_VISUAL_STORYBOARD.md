@@ -318,6 +318,8 @@ Saturday late afternoon or warm golden hour back at The Corner Café, friendly e
 - **Mức độ trình bày theo phần** — Trong Story Experience, hình và tiếng phối hợp để dẫn điểm nhìn. Learning Notebook cho người xem đủ thời gian đọc cụm và nghĩa. Passive Listening giữ bố cục ổn định và dùng diễn xuất để phân biệt người nói với người nghe. Xem §5.3 khi ráp ba phần.
 - **Ảnh nguồn và cổng duyệt** — Ưu tiên master frame có sẵn. Kiểm crop và panel trên màn hình điện thoại, nơi nét mắt và chi tiết như máy hoặc biển dễ mất nhất. Dựng video có tiếng cho `S01–S03` trước để Owner duyệt hướng. `S04–S09` là hướng dự kiến để áp dụng sau lần duyệt đó.
 
+Bản mở rộng phần Gemma do Owner đề xuất có shot, ảnh tham chiếu và kế hoạch riêng trong [Opening Director’s Cut — Gemma’s Friday Evening](06a_OPENING_DIRECTORS_CUT_BRIEF.md).
+
 ### 5.1. Opening Director’s Cut — `S01–S03`
 
 Dựng từ lúc Gemma chuẩn bị đi cho đến khi cô xác nhận giờ hẹn mới và nét mặt đã kịp dịu lại. Nhịp thoại và phản ứng quyết định độ dài. Các khoảng dưới đây là mốc thử khi dựng. Dùng waveform và nghe take thật trước khi chốt từng điểm cắt. Âm thanh chi tiết nằm trong [06b_AUDIO_DESIGN.md](06b_AUDIO_DESIGN.md) §3.

@@ -94,7 +94,7 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 - **Independent review:** Completed (`Round 1` `166750be` -> Fix -> `Round 2` `5fee2380` `PASS`, `0` lỗi chặn/vừa/nhẹ trên `100%` contact sheets & Booklet; chi tiết ghi ở `EPIC-042G` và `08_FINAL_QC.md`).
 
 ## Resume
-- **Last verified result (2026-12-06):** V2 đã dựng đủ Main Video (`fca566125e24`, 218.80 s), PL-01 (`3c6c096396bf`, 124.02 s) và Booklet. Kết quả Round 2 PASS lưu làm hồ sơ kỹ thuật. Đã đối chiếu timeline, ảnh nguồn và cập nhật [Director’s Beat Sheet](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#5-directors-beat-sheet--motion-comic) cho `S01–S09`.
-- **Unchecked criteria:** Chưa ráp video thử `S01–S03`; chưa đo transient, kiểm chất lượng crop trên điện thoại, hoặc kiểm mix trên bản ráp mới.
-- **Blocker:** Bản thử opening có thể dựng từ assets hiện có. Phần còn lại của truyện chờ Owner duyệt bản thử có tiếng.
-- **Next action:** Dựng riêng `S01–S03` từ `MF-01..03`, các take gốc và cue đã có. Chốt điểm cắt theo nhịp cảm xúc, gửi video cho Owner trước khi dựng lại phần còn lại.
+- **Last verified result (2026-12-06):** Ba sản phẩm v2 và Round 2 PASS kỹ thuật vẫn làm mốc. Owner bổ sung chuỗi Gemma chuẩn bị trước ping. Đã lưu [brief mở rộng, 10 hình tham chiếu và kế hoạch](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) theo từng shot. Đã đối chiếu master frame, take thoại và key Vidkit trong repo.
+- **Unchecked criteria:** Chưa ráp opening có tiếng, chưa xác nhận crop đồng hồ/điện thoại, tích lũy panel, âm phù hợp hoặc asset cần bổ sung sau bản nháp.
+- **Blocker:** Đã có thể ráp thử bằng master và placeholder nội bộ. Artwork thiếu sẽ chốt sau lượt ráp nháp. `S04–S09` chờ Owner duyệt hướng trên video opening có tiếng.
+- **Next action:** Ráp thử `S00–S03` theo brief. Ghép `S00B/S01` với `S01a/S01b` cũ để dùng `T01a/T01b` một lần, rồi tiếp tục `T02/T03`. Chốt nhịp theo file thoại thật trước khi lập yêu cầu hình/âm còn thiếu.
