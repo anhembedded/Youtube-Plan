@@ -35,3 +35,6 @@
 | VA-126 | Foley `../../../../assets/audio/sfx/opening-bag-strap.mp3` | Owner-delivered ElevenLabs Sound Effects, source `A_short_gentle_pull__#1-1796573045678.mp3` | Project production | 2026-12-06 |
 | VA-127 | Foley `../../../../assets/audio/sfx/opening-perfume-first.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_short_fine-mist__#1-1796573064235.mp3` | Project production | 2026-12-06 |
 | VA-128 | Foley `../../../../assets/audio/sfx/opening-perfume-second.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_stronger_fine-mi_#4-1796573078180.mp3` | Project production | 2026-12-06 |
+| VA-129 | Gemma opening line `../../../../assets/audio/lines/OPEN_GEMMA_01_weekend.mp3` | Owner-delivered ElevenLabs take at 15_59_44; Owner confirmed Gemma despite original filename label | Project production | 2026-12-06 |
+| VA-130 | Gemma opening line `../../../../assets/audio/lines/OPEN_GEMMA_02_thats_me.mp3` | Owner-delivered ElevenLabs take at 16_00_01; Owner confirmed Gemma despite original filename label | Project production | 2026-12-06 |
+| VA-131 | Gemma opening line `../../../../assets/audio/lines/OPEN_GEMMA_03_perfume_laugh.mp3` | Owner-delivered ElevenLabs take at 16_00_40; Owner confirmed Gemma despite original filename label | Project production | 2026-12-06 |

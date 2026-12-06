@@ -112,7 +112,7 @@
         {
           "id": "FIT3",
           "picture": "O1",
-          "duration": 2.15,
+          "duration": 2.67,
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -184,7 +184,7 @@
         {
           "id": "LAUGH",
           "picture": "O3",
-          "duration": 1.65,
+          "duration": 3.7,
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -340,6 +340,33 @@
             "plus": 1.15
           },
           "text": "Oh... okay. Tomorrow at ten works."
+        },
+        {
+          "id": "OPEN-GEMMA-01",
+          "audio": "../../../../assets/audio/lines/OPEN_GEMMA_01_weekend.mp3",
+          "text": "Okay, weekend. Let's do this.",
+          "start": {
+            "with": "BATH",
+            "plus": 0.25
+          }
+        },
+        {
+          "id": "OPEN-GEMMA-02",
+          "audio": "../../../../assets/audio/lines/OPEN_GEMMA_02_thats_me.mp3",
+          "text": "Oh, that's so me.",
+          "start": {
+            "with": "FIT3",
+            "plus": 0.19
+          }
+        },
+        {
+          "id": "OPEN-GEMMA-03",
+          "audio": "../../../../assets/audio/lines/OPEN_GEMMA_03_perfume_laugh.mp3",
+          "text": "Okay, that's enough.",
+          "start": {
+            "with": "LAUGH",
+            "plus": 0.12
+          }
         }
       ]
     },
@@ -389,7 +416,7 @@
             "plus": 0.12
           },
           "duration": 0.42,
-          "gain_db": -15,
+          "gain_db": -18,
           "fade_out": 0.07
         },
         {
@@ -527,7 +554,7 @@
             "with": "T01b",
             "plus": -0.5
           },
-          "fade_in": 0.2
+          "fade_in": 0.55
         }
       ]
     },
