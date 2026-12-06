@@ -94,7 +94,7 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 - **Independent review:** Completed (`Round 1` `166750be` -> Fix -> `Round 2` `5fee2380` `PASS`, `0` lỗi chặn/vừa/nhẹ trên `100%` contact sheets & Booklet; chi tiết ghi ở `EPIC-042G` và `08_FINAL_QC.md`).
 
 ## Resume
-- **Last verified result (`2026-12-06`):** Đã hoàn tất dựng v2 cả `3` sản phẩm (`pilot01-weekend-plans.mkv` `fca566125e24` `218.80 s`, `pilot01_passive_listening.mkv` `3c6c096396bf` `124.02 s`, `booklet/dist/` `6` PNG + `booklet.pdf` + `index.html`) và vượt qua **Independent Per-Second Review (Round 2)** (`PASS`).
-- **Unchecked criteria / Chưa kiểm:** Kiểm trên điện thoại thật (`30–40 cm`), nghe tai qua loa ngoài điện thoại, kiểm đặt thẻ End Screen thật trong YouTube Studio (`HG-2`/`HG-3` của Owner), và cài `libraqm` (`ENV-3`, không ảnh hưởng English).
-- **Blocker:** Chờ Owner kiểm Human Gate `HG-2`/`HG-3` tại `EPIC-042G`.
-- **Next action:** Chờ Owner phản hồi kết quả kiểm điện thoại / nghe tai / End Screen (`HG-2`/`HG-3`), sau đó chốt `EPIC-042F/G` và chuyển sang `EPIC-042H` (GitHub Pages).
+- **Last verified result (2026-12-06):** Ba sản phẩm v2 và Round 2 PASS kỹ thuật vẫn làm mốc. Owner bổ sung chuỗi Gemma chuẩn bị trước ping. Đã lưu [brief mở rộng, 10 hình tham chiếu và kế hoạch](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) theo từng shot. Đã đối chiếu master frame, take thoại và key Vidkit trong repo.
+- **Unchecked criteria:** Chưa ráp opening có tiếng, chưa xác nhận crop đồng hồ/điện thoại, tích lũy panel, âm phù hợp hoặc asset cần bổ sung sau bản nháp.
+- **Blocker:** Đã có thể ráp thử bằng master và placeholder nội bộ. Artwork thiếu sẽ chốt sau lượt ráp nháp. `S04–S09` chờ Owner duyệt hướng trên video opening có tiếng.
+- **Next action:** Theo dõi bản opening riêng ở [EPIC-043](../../EPIC-043_amn15-opening-directors-cut/README.md). Tiếp tục phần việc của EPIC-042 sau khi Owner duyệt clip.

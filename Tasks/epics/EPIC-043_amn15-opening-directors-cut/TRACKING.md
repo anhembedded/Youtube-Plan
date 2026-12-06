@@ -1,0 +1,32 @@
+# EPIC-043 — Tracking
+
+- **Epic:** [Opening Director’s Cut](README.md)
+- **Status:** 🔵 Planned
+- **Target completion:** Chưa có hạn. Các độ dài trong Gantt dùng để minh họa thứ tự, không tính thời gian chờ artwork hoặc Owner.
+
+## 1. Schedule
+
+```mermaid
+gantt
+    title EPIC-043 - Pilot 01 Opening Director's Cut
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+
+    section Opening
+    EPIC-043A Animatic         : a, 2026-12-06, 1d
+    EPIC-043B Render           : b, after a, 1d
+    EPIC-043C Review           : c, after b, 1d
+    Owner acceptance           : milestone, gate, after c, 0d
+```
+
+## 2. Task matrix
+
+| Task | Nhánh | Rủi ro | Trạng thái |
+| --- | --- | --- | --- |
+| [043A · Animatic](incomplete/EPIC-043A_opening-animatic.md) | `codex/amn15-pilot01` | 🟡 | Ready |
+| [043B · Render](incomplete/EPIC-043B_render-opening.md) | `codex/amn15-pilot01` | 🟡 | Draft, sau 043A |
+| [043C · Review](incomplete/EPIC-043C_review-opening.md) | `codex/amn15-pilot01` | 🟡 | Draft, sau 043B |
+
+## 3. Log
+
+- **2026-12-06** — Tách bản dựng opening khỏi việc ráp toàn Pilot. Brief đã có. Bắt đầu từ 043A.

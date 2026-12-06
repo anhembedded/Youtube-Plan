@@ -2,7 +2,7 @@
 
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Định dạng:** Bản dài 16:9 (khớp `05 v2.2` & `timeline.json` v2: `218.80 s` video / `218.92 s` audio, `-14.3 LUFS`, `-1.3 dBTP`, `48 kHz AAC-LC`)
-- **Ngày lập:** 2026-12-03 (`v2.2` đồng bộ `2026-12-06` theo bản dựng v2 `fca566125e24`)
+- **Ngày lập:** 2026-12-03 (`v2.3` bổ sung Sound Design Pass; v2 đồng bộ `2026-12-06` theo bản dựng v2 `fca566125e24`)
 - **Mục tiêu:** Đảm bảo Foley SFX đa lớp sạch bản quyền `100%` (`D-039`, `D-100`) và đóng điều kiện `VA-04` trước `HG-2`.
 
 ---
@@ -29,10 +29,42 @@ Warm cheerful indie acoustic guitar and gentle marimba outro jingle for a friend
 
 ## 2. Bản đồ Khoảng lặng & Nhạc nền Thực tế (*Silence & Bed Map* — `timeline.json` v2 `218.80 s`)
 1. **`0.0 - 3.6 s` (`V00`, Opening):** Chỉ dùng `OPEN_JINGLE` (`AUD-END`, `fade_out 0.8s`), không chèn tiếng bước chân `SFX-01`.
-2. **`3.6 - 9.1 s` (`V01–V02`, `B01`):** `M1` (`BGM-01`, `fade_in 0.4s`) đi cùng `FX1` (`SFX-01` tại `3.6s`), ngắt `M1` `0.6s` trước `"Huh? A text?"` khi `FX2` (`SFX-02` ping) nổ.
-3. **`38.0 - 53.5 s` (`V09`, `B05`):** Giữ nhịp ngắt câu *deadpan* trước lời đề nghị `"Let's just play it by ear."` của Cap trên nền `AMB2` siêu nhẹ.
+2. **`3.6 - 9.1 s` (`V01–V02`, `B01`):** `M1` (`BGM-01`, `fade_in 0.4s`) đi cùng `FX1` (`SFX-01` tại `3.6s`), ngắt `M1` tại `6.348s`. Clip ping `FX2` bắt đầu `6.448s`; `M2` và `T01b` cùng bắt đầu `6.948s`.
+3. **`38.0 - 53.5 s` (`V09`, `B05`):** Giữ nhịp ngắt câu *deadpan* trước lời đề nghị `"Let's just play it by ear."` của Cap trên nền `AMB2` trong khe giữa `M2` (hết `42.614s`) và `M3` (vào `43.614s`).
 4. **`135.3 - 177.4 s` (`V_RC1_H..V_RC5_H`, Part 5):** `5` khoảng im lặng gợi nhớ (`3.5 s` mỗi cụm, tổng `5` lượt) giữa câu hỏi `T18..T22` và đáp án `R01..R05` trên nền `M3` cực nhỏ (`-58 dB`).
-5. **`183.8 - 190.6 s` (`V19_H`, Part 6 `POV`):** `7.0 s` khoảng lặng *Free Response* trên nền văn phòng yên tĩnh `SFX-25` (`AMB4`) trước đáp án mẫu của Cap (`T17`, `190.6–195.9s`).
+5. **`183.8 - 190.6 s` (`V19_H`, Part 6 `POV`):** hold plate 6.8 s, khoảng *Free Response* 7.0 s tính từ hết voice câu hỏi trên nền văn phòng yên tĩnh `SFX-25` (`AMB4`) trước đáp án mẫu của Cap (`T17`, `190.6–195.9s`).
 6. **`195.9 - 218.8 s` (`V_SUM..V21_END`, Part 7–8):** `M3` nối liền qua `TPL-06`, chuyển mượt sang `END` (`AUD-END`, `fade_in 0.5s`, `fade_out 2.0s`) từ `V20` (`201.9s`) tới hết `V21_END`.
 
 > `vidkit video-sound` xác nhận **`50/50` cảnh (`SC-V00..SC-V21_END`) có `0` khoảng lặng ngoài ý muốn (`silence: none`)**.
+
+## 3. Sound Design Pass — Director’s Cut và phần truyện
+
+Điểm cắt lấy từ [Director’s Beat Sheet](06_VISUAL_STORYBOARD.md) §5. Bảng dưới là cue đề xuất. Các khoảng v2 trong §2 chỉ để đối chiếu. Dùng file ở §1 và giữ nguyên take/giọng của Cap và Gemma. Vùng phát âm CK-01..05 phải đo trên voice trước khi đặt FX hoặc khóa cue mix.
+
+| Cảnh | Không gian & vật thể | Nhạc / im lặng | Điểm đặt âm và cách kiểm |
+|---|---|---|---|
+| S01a | `SFX-01` bước chân đầu cảnh, lấy phần gọn của take. Có thể dùng nền phòng từ `SFX-25` nếu nghe hợp nội thất. | `BGM-01` vào nhẹ, rồi kết nhạc trên đà “Ready to go—”. | Tránh tiếng chân trùng âm đầu câu; chừa chỗ cho ping. |
+| S01b | `SFX-02` ping điện thoại. Đặt transient chính vào frame bắt đầu reveal, hạ đuôi vừa đủ. | Nhạc ra trước transient. Thử một nhịp chỉ nghe nền phòng. | Nghe riêng `SFX-02` để chọn xung chính. Nghe chung với `T01b` để chữ “Huh?” vẫn rõ. |
+| S02 | `SFX-03` gõ phím dẫn sang bàn Cap, nhịp cuối đặt trước lúc nhận ra lỗi. Không cần lấy tiếng ping điện thoại làm tiếng máy tính. | Không đưa BGM trở lại. Cho nhịp gõ dừng tạo khoảng trống. | Khóa điểm cắt theo xung gõ cuối, nghe rõ toàn bộ “something came up at work”. |
+| S03 | Nền phòng rất mỏng hoặc để trống; trọng tâm là cách Cap đổi giọng và Gemma trả lời. | Không nhạc từ lời xin lỗi đến sau “works”. | Giữ khoảng lặng sau câu hỏi Cap và giữ nhịp tự nhiên sau “Oh” trong `T03`. Dò điểm cắt theo waveform, xác nhận bằng tai. |
+| S04 | `SFX-04` mưa lướt vào trước hình cửa sổ. Dùng sắc thái cười có trong take Gemma nếu nghe rõ. | Để mưa gánh chuyển cảnh. | Thử reveal sofa trên một thay đổi nhẹ của âm mưa, giữ `T04` rõ hơn nền. |
+| S05 | `SFX-05` nền café, chọn chỗ có tách sứ để đặt vào lúc vào bàn hoặc đoạn nghỉ. | Giữ nền quán qua câu hỏi và câu trả lời. | Canh để chi tiết tách không che CK-01/02 hoặc hút mắt khỏi hồi tưởng. |
+| S06 | Giữ nền `SFX-05` liền không gian với cảnh trước. | Rút BGM nếu còn, để khoảng deadpan chỉ có nền quán mỏng. | So nhịp giữa “bookshop—” và “Gemma…”, nghe khoảng trống trước CK-05. |
+| S07 | Thử đuôi bước chân `SFX-01` nếu nghe hợp bề mặt đường, nền `SFX-06` ở mức thấp. | Ưu tiên tiếng phố. | Dừng bước ở lúc biển lộ. Nếu tiếng chân nghe như trong nhà, bỏ cue này. |
+| S08 | Dùng đoạn giàu chi tiết hơn của `SFX-06` khi khung chợ mở. | Có thể nhấc nhạc sau câu poster nếu cần đổi sắc thái. | Giảm nền dưới `T11/T12`, mở chi tiết ở khoảng nghỉ, dùng fade để khỏi lộ điểm nối. |
+| S09 | Hạ nền chợ còn phố nhẹ, giữ tiếng cười trong take Cap nếu có. | Chừa nhịp kết truyện trước khi chuyển sang Notebook. | Nghe liên tục `T13–T15` để kiểm chuyển người nói và đuôi câu cuối. |
+
+**Tiêu chí nghe bản thử:** tiếng bước chân, ping và ngừng gõ có quan hệ rõ với hình. Nghe được cả lời xin lỗi, đề nghị dời hẹn và câu trả lời trên loa điện thoại. Khoảng nghỉ giữa hai người có cảm giác họ đang nghe nhau. Cue không đạt thử lại bằng trim, fade, sắp lại điểm cắt hoặc bỏ cue. Kho âm hiện tại đủ để thử phương án, chưa có cue mới cần tạo.
+
+**Cue v2 đã xác minh từ timeline:** `FX1` 3.600–6.680 s, `FX2` 6.448–8.208 s, `FX3` 9.086–12.286 s, `M1` 3.600–6.348 s, `M2` 6.948–42.614 s. Đây là cửa sổ clip, chưa đo vị trí âm nghe được trong take. Kết quả `video-sound` v2 là kiểm kỹ thuật; nhịp và cân bằng nghe cần xác nhận trên video mới.
+
+
+### 3.1. Mốc tham chiếu trên file thoại opening
+
+Đo bằng `ffmpeg silencedetect` ở ngưỡng −38 dB, tối thiểu 0.15 s. Các mốc tính từ đầu mỗi file MP3 gốc. Chúng xác định vùng âm nhỏ để thử đặt cut, chưa đánh dấu chính xác từ nào đang được nói.
+
+| Take | Vùng âm dưới ngưỡng | Dùng khi ráp |
+|---|---|---|
+| `T01b` (1.638 s) | 0.000–0.205 s đầu file | Tính phần đệm có sẵn khi canh đuôi ping trước “Huh?”. |
+| `T02` (6.776 s) | 3.720–4.119 s và 5.416–5.831 s | Nghe để xác nhận khoảng sau “at work” trước khi cắt từ laptop sang Cap với điện thoại. |
+| `T03` (3.603 s) | 0.000–0.230 s đầu file; 0.927–1.235 s và 1.860–2.239 s trong take | Giữ khoảng ngập ngừng trong take khi thử hold trên mặt Gemma. Canh khoảng trước “Oh” từ lúc tiếng Cap dứt tới âm thoại thật của Gemma. |
