@@ -21,7 +21,7 @@
 
 | Input | Phần | Vai trò | Baseline |
 | --- | --- | --- | --- |
-| [Opening brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) | General, Yêu cầu theo shot, Kế hoạch §1–3 | Authoritative | Owner chốt 2026-12-06 |
+| [Opening brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#51-opening-directors-cut--s00s03) | General, Yêu cầu theo shot, Kế hoạch §1–3 | Authoritative | Owner chốt 2026-12-06 |
 | [Storyboard](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md) và [Sound Design](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06b_AUDIO_DESIGN.md) | §5.1, cue `T01a–T03` và mốc đo take | Authoritative | Storyboard v2.5 và audio design v2.3 |
 | [Project v2](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/project.json) và [asset register](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/produce/VP-026_en/asset-register.md) | Inputs, `VA-01..05`, `VA-17` | Reference | VP-026 v2 |
 | [Vidkit Timeline](../../../../tools/vidkit/docs/modules/timeline.md) và [FX keys](../../../../tools/vidkit/docs/fx/KEYS.md) | Track voice, overlay, audio và comic-panel | Authoritative | Cấu hình trên nhánh AMN-15 |
@@ -47,7 +47,7 @@
 
 - **Locked option / approach:** Ráp độc lập trên Vidkit với master hiện có, thoại thật và placeholder có nhãn cho cảnh đang thiếu.
 - **Rationale:** Chốt nhịp từ bản có thể xem và nghe trước khi yêu cầu thêm artwork.
-- **Decision / authority reference:** [Opening brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) §Kế hoạch 1–3.
+- **Decision / authority reference:** [Opening brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#51-opening-directors-cut--s00s03) §Kế hoạch 1–3.
 
 ### 4.2 Execution plan
 

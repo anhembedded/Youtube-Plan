@@ -2,7 +2,7 @@
 
 - **Status:** 🟡 In progress
 - **Origin:** Owner, 2026-12-06 — “bây giờ tui muốn đựng đúng cảnh này thui, bạn lên epic đơn giản cho tui đi”.
-- **North star:** [Brief đã chốt, có 10 ảnh tham chiếu](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md)
+- **North star:** [Brief đã chốt, có 10 ảnh tham chiếu](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#51-opening-directors-cut--s00s03)
 - **Phases:** Charter và Discover bỏ qua vì brief đã khóa phạm vi và cách dựng. Kiểm khả năng dựng và asset còn thiếu trong 043A. Cổng De-risk là Owner duyệt video có tiếng.
 - **Tracking:** [TRACKING.md](TRACKING.md)
 - **Dependencies:** Bản v2 và asset hiện có từ [EPIC-042](../EPIC-042_amn15-complete-pilot01-ecosystem/README.md).
