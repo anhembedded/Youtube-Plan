@@ -48,6 +48,6 @@
 ## Resume
 
 - **Last verified result:** Đã xuất opening 45.502 s, sửa sparkle má và kiểm viền qua 1.362 frame. [File, hash và kết quả QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/QC.md).
-- **Unchecked criteria:** Lượt xem/nghe trên điện thoại và phản hồi về đúng bản xuất có viền.
-- **Gate:** Owner đã duyệt hướng motion của B. 043C rà bản xuất `32e8bd363310`.
-- **Next action:** Đọc QC theo file hiện tại và ghi phản hồi Owner vào 043C.
+- **Unchecked criteria:** Owner đã chốt bản có viền. Hồ sơ kiểm riêng trên điện thoại chưa có ghi nhận.
+- **Gate:** Owner đã duyệt hướng motion của B. Owner đã chốt bản xuất `32e8bd363310`.
+- **Next action:** Dùng bản chốt làm mốc cho cảnh truyện tiếp theo trong EPIC-042.
