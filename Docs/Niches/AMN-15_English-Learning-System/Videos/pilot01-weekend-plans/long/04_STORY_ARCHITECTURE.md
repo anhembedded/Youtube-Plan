@@ -130,7 +130,7 @@ Các khoảng lặng không nhất thiết tắt toàn bộ ambience. BGM và Fo
 - Giữ chuẩn nhân vật (`BP-20` theo v1.0): Gemma 23 tuổi, 164 cm, 7.25 đầu, Y2K Maximalist; Cap 26 tuổi, 182 cm, 7.75 đầu, Dark Academia. Không làm Gemma thấp hơn một cách phi vật lý khi đang đứng cạnh Cap ngồi; đánh giá tỷ lệ theo tư thế/phối cảnh. Trang phục có thể đổi từ tối thứ Sáu sang đồ ngủ và sáng thứ Bảy, nhưng phải nhất quán trong từng không gian/thời điểm.
 - Bối cảnh dự kiến cần kiểm kê: căn hộ Gemma (hai trạng thái thời gian), góc làm việc Cap, The Corner Café, mặt tiền triển lãm đóng cửa, khu chợ/phố nghệ thuật và POV nơi làm việc. Đây là các thiết lập kể chuyện, không đồng nghĩa sáu background phải gen độc lập; Layer 6 cần xác nhận khả năng reuse, số góc máy, số ảnh nguồn và chi phí thử lại.
 - Thư viện hiệu ứng CVLS là lựa chọn đạo diễn, không phải quota. Có thể dùng match cut, split, color drop, inset, visual exaggeration, full bleed; có thể bake hiệu ứng mỹ thuật cố định nếu không cần timing riêng. Các cụm học, text tin nhắn, lịch và cue tương tác ưu tiên điều khiển độc lập trong dựng.
-- Không dùng mã `VA-02`/`VA-04` như bằng chứng rằng asset đã tồn tại hoặc đã đạt QA. Kiểm tra C3 theo số lần gen dự kiến (kể cả retry), chỉnh sửa, crop, dựng, thoại và QA; nếu vượt ngân sách, đề xuất giảm mức phức tạp hình ảnh trước khi bỏ bước ngoặt cần thiết của câu chuyện.
+- Không dùng mã `VA-02`/`VA-04` như bằng chứng rằng asset đã tồn tại hoặc đã đạt QA. Đạo diễn trước theo [CH-7](../../../Channel/README.md#ch-7--quy-tắc-đạo-diễn-hình-ảnh-cho-cảnh-truyện), rồi dự toán công sức tạo tranh, chỉnh, dựng, thoại và QA để bố trí nguồn lực. Giữ hành động và phản ứng mang nghĩa của từng beat.
 
 ## 4. Kiểm tra tiến triển & cổng QG-4
 
