@@ -3,11 +3,11 @@
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 30 fps` · `vidkit.timeline` + `vidkit.comic` + `Presentation CLI` (`TPL-01..08`, `PL-01`, `BK-01..06`)
 - **Ngách:** `AMN-15_English-Learning-System`
-- **Ngày sửa đổi:** `2026-12-06`
-- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.5` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
+- **Ngày sửa đổi:** `2026-12-07`
+- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.6` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái:** 🟡 Storyboard sửa theo Owner Correction. Pilot 01 v2 giữ làm bản đối chiếu kỹ thuật. Chờ duyệt bản thử đạo diễn có audio trước khi áp dụng cho phần truyện còn lại.
-- **Phạm vi:** Director’s Beat Sheet `S01–S09`, Sound Design Pass và bản thử `S01–S03`. Dùng ảnh, thoại và SFX hiện có. Thời lượng bản thử do nhịp diễn quyết định.
+- **Trạng thái:** 🟡 Đã thiết kế lại S04–S09 theo Owner Correction. Opening đã có bản duyệt. Bản truyện sửa chờ animatic có tiếng và kiểm hình.
+- **Phạm vi:** Review toàn tập, Director’s Beat Sheet `S00–S09`, kế hoạch artwork và âm thanh cho `S04–S09`. Thời lượng do nhịp diễn quyết định.
 
 > **Creative principle:** Make the comic feel alive, even when nothing is moving. Master-frame-first là cách ưu tiên hình kể chuyện hoàn chỉnh, không phải yêu cầu mọi shot phải có master trung tính, cutout hay animation.
 
@@ -24,7 +24,7 @@
 | `Screen State` | Trạng thái thực tế trên timeline: ảnh, crop, split, hold, overlay hoặc tổ hợp các thành phần. | `SS-03C` hiển thị lịch dời hẹn trên split-screen. |
 | `Selective Asset` | Thành phần cần điều khiển độc lập, chỉ tạo khi có mục đích cụ thể. | Biển thông báo đóng cửa, lịch, bong bóng thoại. |
 
-**Ngân sách mục tiêu:** 11 ảnh nguồn chính (`MF-01`, `MF-02`, `MF-03A/B`, `MF-04..MF-10`), trong đó có thể có trang truyện nhiều panel. Khoảng 10–12 ảnh nguồn là mục tiêu chi phí thử nghiệm, không phải giới hạn cứng. Chỉ thêm ảnh khi thiếu một thông tin, hành động, phản ứng hoặc thay đổi trạng thái cần thiết; không thêm chỉ để màn hình luôn chuyển động.
+**Thứ tự thiết kế:** Đạo diễn cut và ghi đủ artwork, pose và năng lực kỹ thuật theo CH-7 trước khi đối chiếu kho. Dự toán sản xuất sau khi chốt ý đồ.
 
 Timeline 1920×1080 là chuẩn **đầu ra video**, không phải cam kết rằng công cụ tạo ảnh có thể xuất đúng độ phân giải này. Gen ở độ phân giải thực tế cao nhất phù hợp, kiểm tra crop và resample trước khi nhập timeline.
 
@@ -45,7 +45,7 @@ Trong pilot này, mặc định chọn `A/B/C`; không yêu cầu `D`, không sk
 - `COMIC_PAGE`: cho phép viền panel, bố cục chéo, halftone và màu cảm xúc cố định nếu là một phần của dụng ý nghệ thuật. Không áp lại cùng loại chia ô lên trang đã chia ô. Không bake thoại, UI thời gian, learning target hay timer.
 - Chữ thuộc đạo cụ có ảnh hưởng trực tiếp đến việc hiểu chuyện (ví dụ biển gallery đóng cửa) ưu tiên dựng vector đúng phối cảnh. Không phụ thuộc vào chữ AI tự sinh để truyền tải thông tin quan trọng.
 - `MasterFrameMotionLayer` chỉ dùng motion/crop của toàn ảnh khi phù hợp; không coi đó là chuyển động giải phẫu, lip-sync hoặc diễn xuất cơ thể thực sự.
-- Tên component dưới đây kế thừa bản 06 v2.0; cần xác nhận API/preset thực tế của `vidkit.comic` trước khi triển khai. Nếu chưa hỗ trợ, dùng cut, hold, crop hoặc overlay tương đương hiện có; không tự mở thêm framework.
+- Tên component dưới đây kế thừa bản 06 v2.0; cần xác nhận API/preset thực tế của `vidkit.comic` trước khi triển khai. Nếu thiếu kỹ thuật cần thiết, ghi bằng chứng và phương án thực hiện. Chỉ dùng phương án có sẵn khi giữ được hành động, phản ứng và hiệu quả kể chuyện.
 
 ### 1.4. Chống Split-Attention
 
@@ -318,7 +318,7 @@ Phần này triển khai [CH-7 · Quy tắc đạo diễn cảnh truyện](../..
 - **Ngôn ngữ comic** — Dùng khung rộng khi cần thiết lập quan hệ hoặc không gian. Cắt gần vào tay, mắt hay vật thể khi chi tiết đó đổi cách người xem hiểu cảnh. Inset dùng khi sự chú ý bị kéo sang một chi tiết mới. Split dùng khi cần đọc hai phản ứng cùng lúc. Giữ khung sau khi bố cục đã làm rõ điều người xem cần thấy.
 - **Nhịp và âm thanh** — Lấy thoại thật làm mốc, rồi chừa chỗ để nghe tiếng động, đọc phản ứng và hiểu chuyển cảnh. Bước chân, ping và tiếng gõ dừng giúp kể chuyện ngay cả trước khi nhân vật lên tiếng. Để thoại nổi ở lời xin lỗi, câu dời hẹn và câu đáp. Thử khoảng lặng trên bản ráp có tiếng. Độ dài opening theo nhịp diễn.
 - **Mức độ trình bày theo phần** — Trong Story Experience, hình và tiếng phối hợp để dẫn điểm nhìn. Learning Notebook cho người xem đủ thời gian đọc cụm và nghĩa. Passive Listening giữ bố cục ổn định và dùng diễn xuất để phân biệt người nói với người nghe. Xem §5.3 khi ráp ba phần.
-- **Ảnh nguồn và cổng duyệt** — Ưu tiên master frame có sẵn. Kiểm crop và panel trên màn hình điện thoại, nơi nét mắt và chi tiết như máy hoặc biển dễ mất nhất. Opening đã được Owner chốt. Phần `S04–S09` theo CH-7 ở §5.2 là bản thiết kế để đưa vào animatic có tiếng.
+- **Ảnh nguồn và cổng duyệt** — Chốt góc máy, diễn xuất và artwork cần thiết trước khi so kho. Kiểm crop và panel trên màn hình điện thoại, nơi nét mắt và chi tiết như máy hoặc biển dễ mất nhất. Opening đã được Owner chốt. Phần `S04–S09` theo CH-7 ở §5.2 là bản thiết kế để đưa vào animatic có tiếng.
 
 [Chỉ đạo chuyển động và audit Vidkit theo shot](../owner-review/opening-directors-cut/motion-direction.md) áp dụng cho bản thử 45.385 s. Mục “Nâng cấp bản sản xuất sau B” ghi các lớp hạt, ánh sáng cục bộ, comic FX, camera và SFX đã đưa vào timeline. Các mốc kể dưới đây giữ làm tài liệu dựng gốc.
 
@@ -524,91 +524,112 @@ Các bước dưới đây lưu kế hoạch ban đầu và tiêu chí duyệt. 
 
 ### 5.2. Storyboard đạo diễn — phần truyện `S04–S09`
 
-**General.** Sau cú lỡ hẹn, để người xem thấy Gemma tự tìm được niềm vui trong tối thứ Sáu. Sáng hôm sau, Cap nhẹ nhõm khi nghe cô kể, rồi hai người đổi vai ở cảnh lịch trình. Cửa gallery đóng lại tạo một lần hụt hẫng nữa. Lần này họ nhìn sang một lựa chọn khác, và ở câu kết Gemma tự bỏ lịch. Dùng viền giấy liên tục như opening đã chốt. Giữ nguyên thoại theo [05_SCRIPT.md](en/05_SCRIPT.md). Các khoảng giữ là mốc thử ngoài thoại, tính từ âm thực tế trong take. [Cue âm thanh theo mã cut](06b_AUDIO_DESIGN.md#32-cue-theo-cut--s04s09)
+**General.** Lỡ hẹn lần đầu khiến Gemma phải tìm niềm vui một mình. Lỡ kế hoạch lần hai tạo cơ hội để hai người chọn cùng nhau. Cảnh cuối cần thấy Gemma tự buông kế hoạch bằng hành động trước khi nghe cô dùng lại câu của Cap. Giữ trục không gian, viền giấy của Story Experience và thoại theo [05_SCRIPT.md](en/05_SCRIPT.md). Các nhịp giữ là mốc thử bằng animatic và take thực tế. [Cue âm thanh theo mã cut](06b_AUDIO_DESIGN.md#32-cue-theo-cut--s04s09)
 
-#### `S04a` · `B03` · Từ cuộc gọi sang tối mưa
+#### `S04a` · `B03` · Căn hộ sau cuộc gọi
+- **Diễn xuất và góc máy.** Wide tĩnh từ trong phòng, cửa sổ bên trái, Gemma vẫn diện đồ đi chơi đứng bên phải. Tay cô hạ điện thoại, vai xẹp nhẹ. Ánh cửa sổ phản lại trên áo còn nguyên.
+- **Nhịp hình–âm.** Cho câu “works” lắng qua vài nhịp mưa. Cắt khi Gemma nhìn về phía sofa. Mưa chỉ xuất hiện sau khi cuộc dời hẹn đã rõ.
+- **Artwork.** Một khung toàn cảnh Gemma đứng với điện thoại đã hạ và ánh đèn phòng tối dần. Cần đọc được tư thế hụt hẫng.
 
-- **Ý đồ và điểm nhìn** — Giữ Gemma qua đuôi “works” của opening. Sang đêm mưa bằng khung cửa sổ, để khán giả biết đã qua một quãng thời gian trước khi thấy cô mặc đồ ngủ.
-- **Bố cục và nhịp** — Lấy ô cửa sổ bên trái `MF-04` theo tỷ lệ gốc. Cho mưa vào trước cut khoảng 0,2–0,4 s sau thoại. Thử giữ cửa sổ 0,5–0,8 s trước khi mở ô sofa. VO=N/A.
-- **Hình nguồn** — `MF-04` · C. Hai ô lấy từ cùng tranh, điều khiển thời điểm hiện ô sofa; tranh nguồn giữ nguyên.
+#### `S04b` · `B03` · Đổi tối thứ Sáu bằng một cut
+- **Diễn xuất và góc máy.** Match cut từ Gemma đứng khép vai sang Gemma cuộn chân trên sofa trong đồ ngủ, vẫn giữ búi tóc. Giữ đầu và búi tóc gần cùng điểm trên màn hình để mắt nhận ra thay đổi trang phục và trạng thái.
+- **Nhịp hình–âm.** Mưa nối xuyên cut. Giữ hình đủ để đọc đồ ngủ và bát mì, rồi chuyển điểm nhìn lên mặt khi ánh TV đổi.
+- **Artwork.** Hai cỡ hình tương ứng với cặp pose trước/sau. Khung sofa cần có bát mì, túi đồ đi chơi đã đặt xuống và ánh TV có nguồn rõ.
 
-#### `S04b` · `B03` · Đọc cú đổi đồ rồi mới nghe Gemma
+#### `S04c` · `B03` · Gemma thật sự thấy vui
+- **Diễn xuất và góc máy.** Cận vừa từ phía TV. Mắt Gemma còn dõi màn hình, cô bật cười nhẹ, rồi thả vai dựa sâu vào ghế.
+- **Nhịp hình–âm.** Thử hai trạng thái ở nhịp cười. Mưa và room tone thấp dưới `T04` “Honestly? Not bad at all.” Giữ nét thư thái sau câu trước khi sang sáng.
+- **Artwork.** Pose bật cười và pose đã thả lỏng theo cùng trục, giữ ánh phản chiếu TV trên mặt.
 
-- **Ý đồ và điểm nhìn** — Mở ô sofa để đọc tóc vẫn chải đi chơi, rồi bộ đồ ngủ, bát mì và nét cười. Gemma đã tìm được một buổi tối dễ chịu.
-- **Bố cục và nhịp** — Thử giữ 0,5–0,8 s cho cú đổi đồ trước `T04` “Honestly? Not bad at all.” Giữ yên qua câu. Nếu ô sofa quá nhỏ, cắt sang `MF-04B` khi người xem đã thấy cửa sổ. Để đuôi câu và mưa lắng rồi chuyển sang sáng hôm sau.
-- **Hình nguồn** — `MF-04` · C; `MF-04B` · A dự phòng. Cùng lớp mưa, không thêm tiếng TV.
+#### `S05a` · `B04` · Hẹn lại là hẹn thật
+- **Diễn xuất và góc máy.** Mặt tiền café buổi sáng, đặt Gemma tiến về cửa. Vào trong bằng cùng hướng chuyển động. Establishing đọc được địa điểm và sự tương phản với đêm mưa.
+- **Nhịp hình–âm.** Ambience quán dẫn vào trước cut trong nhà, nhường câu “Morning!”.
+- **Artwork.** Wide mặt tiền và bố cục trong nhà nối được hướng vào bàn.
 
-#### `S05a` · `B04` · Cuộc hẹn vẫn diễn ra
+#### `S05b` · `B04` · Cap nhận trách nhiệm
+- **Diễn xuất và góc máy.** Two-shot qua bàn. Cap hơi nghiêng tới, bàn tay còn chạm đĩa tách khi nói “Sorry again about last night.” Gemma đón mắt anh một nhịp, chưa cười thành tiếng.
+- **Nhịp hình–âm.** Vào trên “Morning!” của `T05`. Tiếng tách nhẹ chỉ đặt trước lời xin lỗi. Chuyển sau câu hỏi khi Gemma sắp đáp.
+- **Artwork.** Two-shot diễn xuất riêng cho lời xin lỗi, trục mắt và vị trí tách xác định để nối các cut sau.
 
-- **Ý đồ và điểm nhìn** — Từ ánh sáng trong nhà tối qua sang mặt tiền café buổi sáng. Cho khán giả nhận ra địa điểm và cuộc hẹn trước khi nghe Cap hỏi.
-- **Bố cục và nhịp** — Establishing `MF-05A` khoảng 0,7–1,0 s để đọc bảng quán. Nối ambience café vào cuối khung, cắt vào bàn trước “Morning!”. VO=N/A.
-- **Hình nguồn** — `MF-05A` · A. Giữ cửa quán, bảng tên và dáng người trong khung.
+#### `S05c` · `B04` · Câu trả lời làm Cap bất ngờ
+- **Diễn xuất và góc máy.** Cận vừa Gemma từ phía vai Cap. Nét cười nảy lên trên “pajamas”, rồi dịu ấm khi nói “It was pretty chill.” Có thể thoáng thấy panel hồi tưởng sofa ở khoảng ngắt nếu hình không giành điểm nhìn với mặt cô.
+- **Nhịp hình–âm.** Giữ hình ổn định ở “ended up” và “pretty chill” của `T06`. Ambience quán xuyên cảnh, hồi tưởng không đưa tiếng mưa lên cạnh thoại.
+- **Artwork.** Reverse Gemma có hai trạng thái phù hợp cùng eyeline. Panel sofa nếu dùng phải đọc được ngay.
 
-#### `S05b` · `B04` · Cap thăm dò, Gemma đón lời
+#### `S05d` · `B04` · Cap nhẹ nhõm
+- **Diễn xuất và góc máy.** Reverse Cap nhìn cùng trục. Trán giãn, bờ vai hạ, khóe miệng nhích nhẹ. Rồi mép lịch của Gemma trượt vào mép khung để đổi nhịp.
+- **Nhịp hình–âm.** Giữ sau `T06` trong một khoảng im ngắn, tiếng giấy dẫn sang `S06a`.
+- **Artwork.** Cận Cap nhẹ nhõm và mép tờ lịch đủ lớp để xuất hiện đúng nhịp.
 
-- **Ý đồ và điểm nhìn** — Cap quan tâm vì đã dời hẹn. Dáng Gemma nghiêng về anh tạo cảm giác cô đang đón câu hỏi.
-- **Bố cục và nhịp** — Two-shot `MF-05`, giữ hai mặt và đường nhìn qua bàn. `T05` từ “Morning!” đến “What did you end up doing?”. Giữ hình qua hết câu hỏi. Thử 0,2–0,4 s trước câu đáp nếu take chưa có khoảng nghỉ.
-- **Hình nguồn** — `MF-05` · A. Tách sứ chỉ đặt vào khoảng trống trước câu thoại nếu lấy được từ ambience.
+#### `S06a` · `B05` · Gemma trình bày như đã sắp xếp xong
+- **Diễn xuất và góc máy.** Two-shot lệch về Gemma. Cô nghiêng tới, mở lịch ra giữa bàn và chỉ vào triển lãm. Cap tạm đặt tách xuống để theo dõi.
+- **Nhịp hình–âm.** `T07` khởi động khi lịch chạm bàn. Tiếng giấy ở xung đặt xuống, rút nền để nghe giọng Gemma.
+- **Artwork.** Pose mở lịch với tay và trang nhìn rõ, matching trục quán.
 
-#### `S05c` · `B04` · Gemma kể lại tối qua
+#### `S06b` · `B05` · Lịch dày đến mức thành miếng hài
+- **Diễn xuất và góc máy.** Insert từ phía Cap. Ngón Gemma lần quá nhanh từ triển lãm qua ăn trưa đến hiệu sách. Lịch là đạo cụ, ưu tiên phân vùng và nét đánh dấu dễ đọc hơn chữ nhỏ.
+- **Nhịp hình–âm.** Hai hoặc ba trạng thái tay khớp các mục trong `T07`. Cắt dứt ở “bookshop—” để sang phản ứng.
+- **Artwork.** Trang lịch theo phối cảnh bàn, tay chỉ ở ba điểm, tay/cổ tay nối được khi cắt.
 
-- **Ý đồ và điểm nhìn** — Giọng kể vui lên, Cap hiểu rằng cô đã có một tối dễ chịu. Giữ hai cụm “ended up” và “pretty chill” rõ.
-- **Bố cục và nhịp** — Giữ two-shot suốt `T06`. Trong bản thử, chỉ thêm một inset từ `MF-04B` nếu người xem bỏ lỡ liên hệ với tối qua. Đặt ở khoảng ngắt sau “pajamas” nếu đủ thời gian đọc, thu trước “It was pretty chill”. Khi không đủ khoảng trống, giữ two-shot. Nán 0,3–0,6 s sau lời đáp, rồi chuyển tới điều Gemma đang háo hức khoe.
-- **Hình nguồn** — `MF-05` · A chính; phương án inset · C, chỉ điều khiển ô hồi tưởng.
+#### `S06c` · `B05` · Deadpan
+- **Diễn xuất và góc máy.** Cận Cap ở ngang mắt. Anh nhìn từ cuối tờ lịch lên Gemma, nét mặt gần như không đổi. Giữ hai trạng thái mắt để miếng hài đến từ thời điểm ngước lên.
+- **Nhịp hình–âm.** Thử khoảng 1,0 s giữa hai take sau khi trừ khoảng trống sẵn. Giữ room tone; cho `T08` “Gemma…” tự phá im. Giữ ổn định qua “Let's just play it by ear.”
+- **Artwork.** Cặp cận cùng nền và vị trí đầu, một nhìn lịch, một nhìn Gemma. Hai pose dựng bằng cut.
 
-#### `S06a` · `B05` · Gemma kéo Cap vào lịch dày đặc
+#### `S06d` · `B05` · Gemma vẫn muốn đi xem triển lãm
+- **Diễn xuất và góc máy.** Reverse Gemma cười chịu thua, thu tờ lịch về nhưng chạm lại vào ô triển lãm. Điểm chạm nối sang bảng gallery.
+- **Nhịp hình–âm.** `T09` từ “Okay, fair” đến “the art exhibit first!”; chờ chữ “first” rơi rồi hard cut.
+- **Artwork.** Biểu cảm cười nhượng bộ, tay kéo lịch và ngón chạm đúng ô đã thiết lập.
 
-- **Ý đồ và điểm nhìn** — Gemma nói nhanh vì thật sự hào hứng. Hướng ngón tay và trang lịch kể mức độ dày đặc mà không cần đọc từng mục.
-- **Bố cục và nhịp** — Hard cut sang `MF-06` trên “Okay!” của `T07`. Giữ Gemma và lịch trong khung, Cap vẫn lọt vào mép để đặt trước phản ứng. Đừng đổi hình theo từng mục. Chuyển sang Cap sau “bookshop—”.
-- **Hình nguồn** — `MF-06` · A, crop tĩnh theo điểm nhìn. Giữ nét đã vẽ trong tranh.
+#### `S07a` · `B06` · Đà đi dừng trước cửa
+- **Diễn xuất và góc máy.** Wide ba phần tư từ vỉa hè. Gemma đi trước rồi dừng gấp nửa bước, Cap chậm lại phía sau. Khung cho thấy cửa khóa và hướng phố đối diện để chuẩn bị cho reveal chợ.
+- **Nhịp hình–âm.** Hai pose đến sát cửa và dừng. Bước chân ngừng ở điểm cô đọc biển; giữ âm phố.
+- **Artwork.** Wide chung nhất quán, pose đến/dừng, sơ đồ vị trí cửa và chợ dùng xuyên `S07–S08`.
 
-#### `S06b` · `B05` · Cap deadpan rồi đề nghị nới lịch
+#### `S07b` · `B06` · Người xem hiểu trước lời thoại
+- **Diễn xuất và góc máy.** Insert theo điểm nhìn Gemma thấy biển đóng trên cửa. Cắt nhanh về cận Gemma rơi ánh mắt từ biển xuống điện thoại mở lịch; trán nhíu, vai xệ.
+- **Nhịp hình–âm.** Để người xem đọc biển rồi nghe `T10` “Wait... it's closed?”. Giữ ánh nhìn xuống qua “My whole list…”. Nhạc đứng ngoài nhịp hụt hẫng.
+- **Artwork.** Insert biển rõ, cận Gemma hụt hẫng với điện thoại và trục mắt đi xuống. Chữ biển là lớp phối cảnh có kiểm soát.
 
-- **Ý đồ và điểm nhìn** — Để thấy Cap cần một nhịp trước khi đáp, rồi nghe anh dịu giọng để Gemma không có cảm giác bị bác bỏ.
-- **Bố cục và nhịp** — Cắt sang crop Cap, lấy cả mắt và tay tựa má. Mốc gốc 1,0 s từ âm cuối “bookshop” đến âm đầu “Gemma”, đã tính khoảng trống sẵn của take. Giữ tĩnh qua `T08` và “play it by ear”. Nếu crop làm mất nét mắt, giữ two-shot và dùng khoảng lặng.
-- **Hình nguồn** — `MF-06` · A. Hạ nhạc nếu còn, giữ room tone quán.
+#### `S07c` · `B06` · Cap nhìn sang một khả năng khác
+- **Diễn xuất và góc máy.** Medium Cap từ cạnh Gemma. Anh nhìn cô trước, nghe cô dứt, rồi mắt dịch qua bên kia đường. Vẻ tò mò tăng lên trước khi giọng tươi lại.
+- **Nhịp hình–âm.** Giữ khoảng trống sau `T10`. Cho chi tiết âm chợ rất nhẹ lọt vào khi Cap nhìn sang. `T11` bắt đầu trên Cap.
+- **Artwork.** Hai pose nghe và phát hiện của Cap, cùng mốc đầu và hướng nhìn ăn với khung rộng phố.
 
-#### `S06c` · `B05` · Gemma nhượng bộ nhưng giữ điểm hẹn triển lãm
+#### `S08a` · `B06` · Reveal chợ theo eyeline
+- **Diễn xuất và góc máy.** Reverse wide qua vai từ phía gallery. Mép vai/cửa ở tiền cảnh, vỉa hè và đường ở giữa, chợ sáng hơn ở phía đối diện, mảng poster đọc được từ xa.
+- **Nhịp hình–âm.** Cắt theo “look across the street”. Mở ambience chợ trên reveal, nhường phần còn lại của `T11`. Cho khán giả nhìn đủ trục đường trước khi nhảy sang bên kia.
+- **Artwork.** Góc nhìn qua đường riêng, các lớp tiền/trung/hậu cảnh chỉ tách nếu thử chuyển điểm nhìn cần parallax.
 
-- **Ý đồ và điểm nhìn** — Gemma vui vẻ chấp nhận lời Cap, vẫn muốn đi triển lãm trước. Câu chốt dẫn thẳng tới cửa gallery.
-- **Bố cục và nhịp** — Về crop rộng thấy Gemma và lịch khi bắt đầu `T09` “Okay, fair.” Cho “But the art exhibit first!” dứt rồi cắt sang mặt tiền gallery. Thử 0,2–0,4 s trước cut để câu vừa kịp rơi.
-- **Hình nguồn** — `MF-06` · A. Bớt chuyển động trong câu cuối.
+#### `S08b` · `B06` · Bước vào chợ và đổi vai
+- **Diễn xuất và góc máy.** Vào medium ở giữa sạp. Cap chạm thử một món thủ công rồi phản ứng bằng nét vui kín đáo; Gemma bắt gặp poster, nghiêng người gọi anh nhìn. Họ đã cùng tò mò thay vì chỉ đi theo lịch của cô.
+- **Nhịp hình–âm.** Giữ nhịp hành động nhỏ và để âm chạm vật nếu khớp hình. Dùng panel chi tiết tĩnh ngắn ở khoảng nghỉ, trả điểm nhìn về Gemma khi `T12` bắt đầu.
+- **Artwork.** Frame Cap đang thử món thủ công, insert tay/chất liệu và frame Gemma chỉ poster, giữ nối vị trí trong sạp.
 
-#### `S07a` · `B06` · Cửa đóng, niềm háo hức khựng lại
+#### `S08c` · `B06` · Từ tình cờ thấy đến muốn mang về
+- **Diễn xuất và góc máy.** Insert poster cô chỉ, rồi two-shot Gemma đã cầm bản in, quay mặt về Cap để chia niềm vui. Tranh/bao bọc phải nhận ra là cùng một món.
+- **Nhịp hình–âm.** Insert đi sau “Look at those posters”. Về two-shot trước “ended up finding something even better”, giữ ổn định qua cụm và nán lại trên phản ứng Cap.
+- **Artwork.** Insert poster và two-shot khớp print, vị trí tay và mắt. Chốt hình dạng cuộn mang ra khỏi chợ cho cảnh kế.
 
-- **Ý đồ và điểm nhìn** — Cho khán giả thấy chữ “CLOSED” trước khi nghe Gemma hỏi. Cú lật kế hoạch đến từ tấm biển.
-- **Bố cục và nhịp** — Cắt theo “art exhibit first!” sang insert biển có sẵn trên `MF-07`, thử 0,5–0,8 s để đọc. Cắt ra khung hai nhân vật trước “Wait...” của `T10`. Nếu chữ mềm khi crop, mở full frame và cho khán giả thêm thời gian đọc.
-- **Hình nguồn** — `MF-07` · A. Thử ngừng bước chân trên reveal nếu có take nghe hợp ngoài phố.
+#### `S09a` · `B07` · Câu hỏi gọi lại tờ lịch
+- **Diễn xuất và góc máy.** Two-shot dọc vỉa hè rời sạp. Gemma giữ cuộn poster ở một tay, tay kia còn điện thoại. Cap liếc sang với nét nửa đùa.
+- **Nhịp hình–âm.** `T13` trên two-shot. Phố thoáng dần khi ra khỏi chợ. Cắt vào tay Gemma sau chữ “schedule”.
+- **Artwork.** Khung đi phố có cuộn poster, điện thoại, mắt Cap hướng Gemma và khoảng bước tự nhiên.
 
-#### `S07b` · `B06` · Gemma hụt hẫng, Cap tìm hướng khác
+#### `S09b` · `B07` · Gemma tự cất lịch
+- **Diễn xuất và góc máy.** Insert từ khuỷu tới túi. Gemma liếc lịch, khóa màn hình và cất điện thoại. Poster vẫn nằm ở tay kia. Hai trạng thái phải thấy rõ điện thoại đi từ tay vào túi.
+- **Nhịp hình–âm.** Đặt giữa `T13` và `T14`. Foley vải/túi chỉ một điểm gọn ở tiếp xúc. Giữ đủ lâu để người xem hiểu lựa chọn trước câu giải thích.
+- **Artwork.** Pose điện thoại còn trong tay và pose qua miệng túi, lớp che tay/túi nếu chuyển tiếp cần thấy vật đi vào.
 
-- **Ý đồ và điểm nhìn** — Gemma hụt hẫng vì mất cả kế hoạch. Giữ vẻ bình tĩnh của Cap khi nghe cô, rồi để giọng anh dẫn mắt ra ngoài tranh.
-- **Bố cục và nhịp** — Medium two-shot `MF-07` qua `T10` “My whole list…”. Chừa khoảng 0,4–0,7 s theo đuôi take. Bắt đầu `T11` trên cùng khung và cắt sang chợ sau “look across the street”. Khung nguồn có Gemma giơ tay, không dựng thêm động tác xem điện thoại.
-- **Hình nguồn** — `MF-07` · A. Để tiếng phố mỏng khi Gemma dứt; đưa âm chợ vào theo hướng lời Cap.
+#### `S09c` · `B07` · Gemma nói lại câu của Cap
+- **Diễn xuất và góc máy.** Medium two-shot ngang mắt. Gemma nhấc mắt khỏi túi, nhìn Cap rồi nói một cách tự nhiên. Giữ Cap nghe; cuối câu khóe miệng anh mới nhích.
+- **Nhịp hình–âm.** `T14` “No schedule. Let's play it by ear.” trên hình ổn định; sau đó `T15` “Now we're talking.” để tiếng cười trong take dẫn cảm xúc.
+- **Artwork.** Two-shot sau hành động với tay trống và cuộn poster còn nguyên. Trạng thái phản ứng của Cap tách thành khung nếu đó là điểm rơi của take.
 
-#### `S08a` · `B06` · Mở không gian chợ
-
-- **Ý đồ và điểm nhìn** — Chợ là lựa chọn vừa được Cap phát hiện. Dùng khoảng rộng và âm người để người xem hiểu đã đổi không gian.
-- **Bố cục và nhịp** — Vào `MF-08A` sau “look across the street”, trước “Street art market” nếu take có khoảng ngắt đọc được. Giữ sạp, người bán và hai nhân vật; hướng tay Gemma dẫn sang tranh. Nếu lời chạy liền, vào ở ngay sau “street” và giữ qua câu hỏi.
-- **Hình nguồn** — `MF-08A` · A. Không chèn hiệu ứng vào điểm nhìn từ Cap sang sạp.
-
-#### `S08b` · `B06` · Gemma nhận ra mình thích khám phá này
-
-- **Ý đồ và điểm nhìn** — Gemma chỉ tranh, rồi niềm vui chuyển sang cả hai khi thấy cô đã chọn được món ưng ý.
-- **Bố cục và nhịp** — Giữ `MF-08A` ở đầu `T12` “Yes! Look at those posters—”. Sang `MF-08B` ở khoảng ngắt sau “posters”. Giữ mặt và print qua “ended up finding something even better”, nán 0,4–0,7 s sau câu. Lấy hai khung như hai khoảnh khắc liên tiếp, không dựng động tác mua hàng hoặc Cap thử đồ thủ công khi tranh không thể hiện.
-- **Hình nguồn** — `MF-08A/B` · A. Mở chi tiết ambience ở khoảng nghỉ, hạ dưới thoại.
-
-#### `S09a` · `B07` · Cap hỏi về kế hoạch tiếp theo
-
-- **Ý đồ và điểm nhìn** — Câu hỏi gợi lại tờ lịch dày đặc nhưng giọng Cap đã vui hơn. Lùi khỏi cụm sạp để khán giả hiểu họ đang đi tiếp.
-- **Bố cục và nhịp** — `MF-09` two-shot giữ hai mặt và đường phố. Dùng cùng khung từ “So…” đến hết `T13`. Thử 0,3–0,5 s để Gemma có thời gian đáp lại lời trêu.
-- **Hình nguồn** — `MF-09` · A. Lấy phần nhẹ của nền chợ làm cầu âm.
-
-#### `S09b` · `B07` · Gemma chọn linh hoạt, rồi Cap hưởng ứng
-
-- **Ý đồ và điểm nhìn** — Gemma tự nói câu Cap từng đề nghị. Đọc nét vui của cô và cảm giác cả hai cùng đồng ý.
-- **Bố cục và nhịp** — Giữ two-shot qua `T14` “No schedule. Let's play it by ear.” và `T15` “Now we're talking.” Để tự thoại chuyển trọng tâm. `MF-09` không cho thấy động tác cất máy hay cuộn poster, nên dựng bản thử bằng lời và diễn xuất có sẵn. Thử giữ 0,7–1,0 s sau đuôi `T15`, rồi mới chuyển sang Notebook theo nhịp riêng của §5.3.
-- **Hình nguồn** — `MF-09` · A. Giữ nền phố thấp; để tiếng cười trong take nếu có.
+#### `S09d` · `B07` · Kết câu chuyện rồi mới mở sổ
+- **Diễn xuất và góc máy.** Wide từ sau lưng hai người đi tiếp, khoảng phố phía trước rộng. Họ cùng hướng đi, Gemma vẫn ôm cuộn poster.
+- **Nhịp hình–âm.** Chờ `T15` và tiếng cười lắng mới cắt. Giữ khoảng 0,7–1,0 s để cảm giác nhẹ nhõm đọng lại. Âm phố lùi theo khi sang Notebook.
+- **Artwork.** Wide kết có silhouette, continuity trang phục và cuộn poster, giữ chiều đi.
 
 ### 5.3. Nhịp riêng của từng phần
 
@@ -619,33 +640,35 @@ Các bước dưới đây lưu kế hoạch ban đầu và tiêu chí duyệt. 
 
 ---
 
-## 6. Asset Decision & Generation Workflow
+## 6. Đối chiếu artwork và năng lực dựng
 
-### 6.1. Chỉ tạo thêm ảnh nếu cần
+### 6.1. Review toàn tập theo trải nghiệm người xem
 
-| Candidate | Điều kiện kích hoạt | Không gen nếu... |
-|---|---|---|
-| `INS-03R` — Gemma hụt hẫng | MF-03A chỉ có nụ cười, không thể hiện phản ứng ban đầu cần thiết theo thoại. | Cắt từ MF-01 sang MF-03A và audio đã đủ rõ sự thay đổi. |
-| `INS-06R` — Cap deadpan close-up | Crop MF-06 không giữ được nét mặt hoặc thiếu độ phân giải. | Crop frame đủ rõ và 1s hold đã hiệu quả. |
-| `INS-07D` — cửa/biển/hướng nhìn | Không nhìn ra gallery đóng hoặc Cap thấy lựa chọn khác. | Frame chính + vector/crop đã kể đủ. |
-| `MF-08A/B/C` — panel xuất riêng | Page không đạt crop, sai continuity hoặc thiếu một hành động cốt lõi. | Page đạt cả ba nhiệm vụ kể chuyện. |
-| `INS-09P` — điện thoại vào túi | Hành động cất điện thoại không đọc được trong MF-09. | Hình + lời thoại/ngữ cảnh đã cho thấy lựa chọn của Gemma. |
+- **Cold Open và Episode Opening.** Opening đã duyệt có đường dây chuẩn bị → gián đoạn → phản ứng. Bảo vệ khoảng im sau nước hoa, nụ cười ở gương và cú đổi nhịp ở ping. Khi tích hợp tập, kiểm title không chen giữa ping và phản ứng hoặc lặp lại hook. Giữ nhịp cảm xúc ở cuối cuộc gọi để nối `S04a`. [Bản opening đã chốt](../owner-review/opening-directors-cut/QC.md)
+- **Story Experience và Contextual Discovery.** Chỗ yếu của bản trước là thoại phải gánh thay cho hành động, rõ nhất ở gallery và lúc cất lịch. §5.2 dựng lại một chuỗi có nguyên nhân, phản ứng và thay đổi lựa chọn bằng hình. Cụm mục tiêu nằm ở lúc mắt đã ổn định trên diễn xuất.
+- **Learning Notes.** Chờ dư âm hai người đi tiếp rồi mới mở sổ. Dùng đúng pose hoặc đạo cụ làm người xem nhớ khoảnh khắc, rồi mới hiện phrase và nghĩa; nếu khung cũ thiếu đúng thông tin, chuẩn bị minh họa riêng cho thẻ.
+- **Listen Again.** Lượt đầu giữ vùng nhìn ổn định để nghe. Lượt có transcript đổi theo câu và người nói; đối chiếu đoạn mới theo take thực tế, giữ khác biệt rõ với nhịp Story Experience.
+- **Comic Recall.** Chọn crop/frame gợi lại nguyên nhân hay lựa chọn, kiểm ảnh câu hỏi chưa vô tình tiết lộ đáp. Khi đã có artwork mới, kiểm lại các mốc sofa, phản ứng tại café và động tác cất máy.
+- **Your Turn.** Giữ POV và eyeline hướng người học, tách rõ câu hỏi, khoảng tự đáp và reveal. Dùng nhịp đã định ở §5.3 làm mốc kiểm. Lời đáp của người học nằm trên giấy, với nhãn và hai dòng giữ thành một cụm.
+- **Episode Summary.** Kiểm năm learning target trên điện thoại và liên hệ hình minh họa với trải nghiệm tương ứng. Tránh chuyển panel kiểu montage khi người học đang đọc cụm và nghĩa.
+- **Closure và End Screen.** Cho cảnh truyện khép lại trước khi sang CTA. Giữ lời chào ấm, bìa booklet đọc được, kiểm vùng dành cho end screen trên đúng bản xuất.
 
-Các mã trên là ID dự phòng đề xuất, chưa cấp thành asset sản xuất. Nếu vượt ngân sách mục tiêu, báo Owner lý do kể chuyện và chi phí thay vì bỏ một frame cần thiết hoặc tăng asset hàng loạt.
+### 6.2. Quyết định artwork sau khi đạo diễn
 
-### 6.2. Dựng thử từ ảnh có sẵn
+`A` dùng artwork hoàn chỉnh; `B` dùng artwork hoàn chỉnh với overlay theo cue; `C` tách các thành phần phải điều khiển độc lập. Các mã cut ở §5.2 định nghĩa bộ hình và pose phải có. Kết luận dưới đây đối chiếu hình hiện có theo từng nhiệm vụ kể chuyện. Đây là yêu cầu artwork, chưa phải file được sản xuất hoặc xác nhận.
 
-1. Dùng opening đã chốt làm mốc. Ráp §5.2 với `T04–T15` và cue [âm thanh theo cut](06b_AUDIO_DESIGN.md#32-cue-theo-cut--s04s09). Ưu tiên xem liền từ lịch trình sang cửa đóng và mở chợ để kiểm phản ứng của Cap, thời gian đọc biển và điểm dẫn mắt qua phố.
-2. Vidkit đã có `comic-panel` (`inset`, `diagonal_split`), `comic-motion`, `comic-sfx` và lớp âm thanh timeline. Thử cut/hold trước khi thêm motion. Cắt sạch là fallback nếu panel che ánh mắt hoặc mất nét.
-3. Nguồn kiểm trực quan là các ảnh `MF-*` hiện có, kích thước 1024×576. Chỉ xem xét xin bổ sung một hình nếu bản thử bằng cut/crop và thoại thật vẫn thiếu một thông tin hoặc phản ứng cần để hiểu truyện. Ghi shot, thiếu hụt và lý do trước khi đề xuất Owner.
+- **S04 · A/B.** `MF-04/04B` cho thấy mưa, sofa và Gemma đã cười, dùng làm tham chiếu không gian và đồ ngủ. Đặt mới khung sau cuộc gọi, cặp bố cục match cut và cặp trạng thái cận cười/thả lỏng. Nếu tách ánh TV, nó là overlay B trên tranh hoàn chỉnh.
+- **S05 · A, C ở mép giấy hoặc inset.** `MF-05A` đáp ứng nhiệm vụ mặt tiền; kiểm hướng bước khi ráp. `MF-05` giữ trục bàn và vật dụng dùng làm ref. Đặt mới two-shot Cap xin lỗi, reverse Gemma chuyển từ vui sang thư thái và reverse Cap nhẹ nhõm. Cần mép lịch rời nếu dùng cue giấy qua nền.
+- **S06 · A.** `MF-06` là ref look và continuity, biểu cảm có sẵn chỉ gợi một trạng thái. Đặt mới pose mở lịch, chuỗi insert ngón tay, cặp mắt Cap, pose Gemma thu lịch và chạm ô triển lãm. Trang lịch có thể là B nếu cần thay chữ theo phối cảnh.
+- **S07 · A/B.** `MF-07` cho vị trí và vật liệu mặt tiền. Với thiết kế mới, cần wide tới/dừng, insert biển, Gemma chuyển mắt xuống điện thoại và Cap chuyển từ nghe sang nhìn chợ. Chữ biển dựng B để đúng chính tả và đọc được.
+- **S08 · A, C nếu parallax qua đường được chọn.** `MF-08A/B` có tư thế chỉ poster và kép chia sẻ niềm vui, giữ nếu khớp eyeline/print với shot liền kề. Đặt mới reverse qua đường, Cap thử món thủ công và insert tương ứng, insert poster nếu kích thước nguồn hiện tại không đọc được. Khi thay khung print, giữ cùng thiết kế và bao bì từ quầy sang phố.
+- **S09 · A, C nếu dùng che khuất động.** `MF-09` dùng làm ref đường phố và trang phục. Đặt mới two-shot với điện thoại và cuộn poster, hai trạng thái tay/túi, two-shot sau khi cất máy và wide kết từ sau. Tách lớp tay, điện thoại và miệng túi khi cảnh thử cần chuyển động xuyên lớp che.
 
-### 6.3. Crop & output QA
+### 6.3. Khả năng dựng và cách kiểm
 
-- Kiểm kích thước pixel thật của ảnh nguồn và từng panel sau crop. Nếu panel chỉ chiếm khoảng một nửa chiều rộng/chiều cao của ảnh, phóng toàn màn hình có thể làm giảm độ nét đáng kể.
-- Không giả định ảnh 16:9 chứa nhiều panel thì từng panel cũng là 16:9. Cho phép panel giữ tỷ lệ gốc trong layout có nền/viền; chỉ crop toàn màn hình khi không mất tay, mặt, đạo cụ hoặc ý nghĩa.
-- Xem thử ở 1920×1080 và kích thước màn hình nhỏ. Nếu ảnh phóng lớn bị nhòe hoặc crop mất thông tin quan trọng, gen riêng panel cần thiết thay vì upscale mù quáng.
-- Với MF-03A/B, test split/crop thật trước khi duyệt. Với MF-04/08, test đọc đúng thứ tự và reveal từng panel mà không vô tình lộ punchline.
-- Không bắt buộc tách nền hoặc nhân vật của frame đạt yêu cầu dưới dạng hình tĩnh. Chỉ bổ sung cutout khi thử dựng cho thấy giá trị cụ thể.
+- **Có sẵn.** Hard cut, hold và cặp pose dựng trực tiếp cho match cut `S04b`, deadpan `S06c`, mắt Cap `S07c`. Inset/polygon và chuyển split được triển khai trong [comic_factories.py](../../../../../../tools/vidkit/vidkit/project/impl/comic_factories.py). Dùng cho panel hồi tưởng hoặc chi tiết khi test cho thấy điểm nhìn rõ. Cue thoại, ambience và SFX bám mã cut trong [audio design](06b_AUDIO_DESIGN.md).
+- **Gap có điều kiện · S09b.** Nếu animatic cần thấy điện thoại đi mượt dưới tay và qua miệng túi trong một cut, [MaskedLayer](../../../../../../tools/vidkit/vidkit/scene/impl/masked_layer.py) dùng ảnh mask hoặc hộp tĩnh; [intent_wiring](../../../../../../tools/vidkit/vidkit/project/impl/intent_wiring.py) dựng mask từ cấu hình hộp/subject. Chưa thấy hook mask theo pose tay trong đường này. Thử hai hoặc ba pose vẽ rõ tay/điện thoại/miệng túi trước. Nếu cú cất vẫn khó đọc hoặc mất nhịp, dùng compositing clip alpha với lớp miệng túi ở trên hoặc đặc tả mask theo từng trạng thái: pose, matte, cue, trật tự lớp; kiểm đầu–giữa–cuối ở 16:9 và điện thoại. Tiêu chí là người xem thấy điện thoại thực sự vào túi trước `T14`.
+- **Animatic.** Ráp §5.2 bằng hình phác và thoại thật, ghi điểm người xem nhận ra chuyện gì vừa đổi. Xem nối `S06c–S08b` để kiểm nhịp deadpan, biển và trục đường; xem `S09a–d` để bảo đảm lựa chọn của Gemma đọc được bằng hình. Chốt timing theo kết quả xem, sau đó kiểm crop, eyeline, continuity và split-attention trên bản xuất có tiếng.
 
 ---
 
@@ -663,12 +686,12 @@ Các mã trên là ID dự phòng đề xuất, chưa cấp thành asset sản x
 | `VQ-08` | Split-attention: không chồng FX mạnh lên CK-01..05. | Timestamp audio thật + timeline FX/lint hoặc kiểm thủ công nếu lint chưa triển khai. |
 | `VQ-09` | Performance & comedy: vai trò khác nhau của Gemma/Cap, deadpan có khoảng thở, discovery có tiến triển. | Rough cut có voice/SFX, không chỉ ảnh đẹp. |
 | `VQ-10` | Transfer: POV rõ, 7s phản hồi sau câu hỏi, đáp án xuất hiện sau; không thêm giọng thứ ba trái scope. | Audio/timeline thử, review 05. |
-| `VQ-11` | Production feasibility: ưu tiên frame/page, asset rời có lý do, không skeletal. | Asset manifest và chi phí/thời gian gen thực tế so với C3 theo upstream. |
+| `VQ-11` | Production feasibility: artwork và cách dựng thực hiện đủ diễn xuất theo CH-7, không skeletal. | Đối chiếu từng cut với artwork và animatic có tiếng; dự toán để bố trí nguồn lực. |
 | `VQ-12` | Kỹ thuật & license: component/preset tồn tại hoặc có fallback đã duyệt; VA-04 CC0 được xác minh. | Repo/API check, source/license record theo quy trình hiện hành. |
 
 **Trạng thái cập nhật (2026-12-06):** Đã đối chiếu shot, ảnh nguồn, thoại và cửa sổ clip v2. Bản dựng v2 `fca566125e24` và đợt Round 2 PASS là hồ sơ kiểm kỹ thuật lịch sử. Owner yêu cầu sửa hướng đạo diễn trước khi nghiệm thu trải nghiệm xem.
 
-**Bằng chứng cần trình Owner:** video opening có tiếng, từ đà chuẩn bị của Gemma qua ping và lỗi laptop đến lúc cô chấp nhận hẹn lại. Khi xem thử, kiểm được nguyên nhân lỡ hẹn, Cap đang đề nghị dời hẹn và khoảng im của Gemma có dụng ý. Kiểm inset/split trên màn hình nhỏ và độ rõ của thoại so với cue. Các shot trong §5.2 là phương án đề xuất cho lượt sau. QG-6 và Human Gate của bản dựng mới còn mở.
+**Bằng chứng cần trình Owner:** Opening có hồ sơ duyệt riêng. Với bản sửa S04–S09, cần animatic có thoại/SFX thật và bảng đối chiếu artwork theo cut, sau đó kiểm MP4 trên điện thoại. QG-6 và Human Gate của bản ráp lại còn mở.
 
 ---
 
@@ -689,3 +712,5 @@ Các mã trên là ID dự phòng đề xuất, chưa cấp thành asset sản x
 | Gate | Đề xuất REVIEW REQUIRED / READY FOR VISUAL SPIKE; trạng thái chính thức do quy trình repo xác nhận. |
 
 **v2.5:** §3 giữ timeline v2 làm mốc kiểm, §5 thay bảng screen-state bằng beat sheet và §6 chuyển sang dựng thử từ artwork có sẵn.
+
+**v2.6:** Thiết kế lại S04–S09 theo thứ tự CH-7. Yêu cầu diễn xuất đi trước quyết định artwork và cách dựng.

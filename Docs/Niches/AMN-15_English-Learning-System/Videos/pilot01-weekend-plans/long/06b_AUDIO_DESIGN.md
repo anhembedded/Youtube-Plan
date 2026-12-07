@@ -70,12 +70,13 @@ Cue sau opening đã cập nhật ở §3.2.
 
 Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
 
-- **S04a–b · Mưa sang tối ở nhà.** Dẫn `SFX-04` từ sau “works” rồi cho thấy cửa sổ. Giữ nền mưa liên tục qua reveal sofa và hạ dưới `T04` (2,603 s). Dùng nét cười sẵn trong take nếu nghe rõ. Fade mưa khi chuyển sang sáng.
-- **S05a–c · Mặt tiền và bàn café.** `SFX-05` nối từ establishing sang bàn. Nếu take ambience có tiếng tách gọn, đặt trước “Morning!” hoặc ở khoảng trống sau câu hỏi. `T05` (4,238 s) rồi `T06` (5,030 s), giữ nền ổn định qua cả hai. Không thêm âm chuyển cảnh cho inset hồi tưởng khi làm mờ thoại.
-- **S06a–c · Lịch trình và deadpan.** Room tone `SFX-05` chạy xuyên cảnh. `T07` (3,778 s) dứt “bookshop—” thì rút nhạc nếu có, thử khoảng deadpan 1,0 s tính tới âm đầu của `T08` (4,644 s). Giữ Cap rõ qua cụm mục tiêu, nối `T09` (3,810 s) và để câu “art exhibit first!” kết cảnh.
-- **S07a–b · Biển đóng cửa.** Thử đuôi `SFX-01` trên khung cửa nếu take hợp ngoài phố, dừng đúng lúc lộ biển. Fallback dùng nền từ phần ít đông của `SFX-06`. `T10` (4,210 s) vào sau nhịp đọc, giữ khoảng hụt hẫng trước khi `T11` bắt đầu trên hình gallery.
-- **S08a–b · Reveal chợ và poster.** Mở chi tiết `SFX-06` theo câu hướng mắt trong `T11` (3,756 s). Hạ nền lúc Cap hỏi và khi `T12` (4,958 s) kể về poster. Cho nền lên nhẹ sau câu cuối để chuyển ra phố.
-- **S09a–b · Callback.** Dùng đuôi nền phố từ `SFX-06` ở mức thấp qua `T13` (2,404 s), `T14` (2,404 s) và `T15` (2,062 s). Giữ đuôi câu và tiếng cười nếu take có rồi mới đổi nền khi sang Notebook.
+- **S04a–c · Từ hụt hẫng đến thư thái.** Sau đuôi “works”, đưa mưa `SFX-04` vào và nối qua match cut khi thấy bộ đồ ngủ. Giữ mưa rất nhẹ dưới `T04` (2,603 s). Dùng tiếng cười trong take nếu có; tránh BGM báo trước nét cười. Để mưa lắng khi sang sáng.
+- **S05a–d · Hai người gặp lại.** `SFX-05` dẫn từ mặt tiền vào bàn. Tiếng tách nhẹ ở khoảng trống trước lời xin lỗi nếu take nền phù hợp. `T05` (4,238 s) rồi `T06` (5,030 s); giữ nền ổn định qua cả hai. Khoảng im sau “pretty chill” dành cho Cap nhẹ nhõm. Tiếng giấy dẫn sang `S06a`.
+- **S06a–d · Lịch trình và deadpan.** Thử một tiếng giấy chạm bàn lúc mở lịch. `T07` (3,778 s) dứt “bookshop—”, để khoảng 1,0 s trước âm đầu của `T08` (4,644 s) với room tone quán. Chốt theo mắt Cap ngước lên, giữ thoại nổi ở cụm mục tiêu. `T09` (3,810 s) kết cảnh trên “first”; thử để bước chân phố nối sang gallery sau câu.
+- **S07a–c · Đến, dừng, nhận ra.** Tiếng bước ngoài phố dừng khi Gemma thấy biển. Cho đọc biển trước `T10` (4,210 s). Giữ khoảng im ở “My whole list…” và sau câu; nền chợ lọt vào khi mắt Cap chuyển hướng trước hoặc ngay đầu `T11`.
+- **S08a–c · Reveal chợ và poster.** Mở chi tiết `SFX-06` trên reverse qua đường ở `T11` (3,756 s). Foley chạm đồ thủ công theo tay Cap; đặt trong khoảng trống trước `T12` (4,958 s). Hạ nền ở “ended up”. Dùng đuôi ambience chuyển ra phố.
+- **S09a–d · Tự cất lịch và đi tiếp.** `T13` (2,404 s) dẫn vào insert. Foley vải/túi khớp điện thoại qua miệng túi, để xong động tác rồi đến `T14` (2,404 s) và `T15` (2,062 s). Giữ đuôi câu và tiếng cười nếu có, rồi giảm nền khi sang Notebook.
+- **Foley cần hoàn thiện.** Xác nhận tiếng giấy, bước ngoài phố, chạm đồ thủ công và túi theo các pose thực tế. Thử tiếng dây túi trong opening cho `S09b` nếu nghe giống chất liệu. Khi stock không khớp, lập cue riêng cho Owner tạo hoặc thu Foley; chưa coi tên cue là file đã có.
 
 ## Opening · Audio triển khai cho bản Cinematic Motion Comic
 
