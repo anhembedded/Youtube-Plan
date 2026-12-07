@@ -1,0 +1,80 @@
+# Asset register · Preparation through The Ping
+
+| ID | Asset | Source | Licence |
+|---|---|---|---|
+| VA-01 | `../../../../../../../Resources/Audio/SFX/SFX-02_chime-spotlight.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-02 | `../../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-03 | `../../../assets/audio/lines/OPEN_GEMMA_01_weekend.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-04 | `../../../assets/audio/lines/OPEN_GEMMA_02_thats_me.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-05 | `../../../assets/audio/lines/OPEN_GEMMA_03_perfume_laugh.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-06 | `../../../assets/audio/lines/T01a_gemma_b01_ready.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-07 | `../../../assets/audio/lines/T01b_gemma_b01_text.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-08 | `../../../assets/audio/lines/T02_cap_b02_raincheck.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-09 | `../../../assets/audio/lines/T03_gemma_b02_works.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-10 | `../../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-11 | `../../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-12 | `../../../assets/audio/sfx/SFX-02_phone-ping.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-13 | `../../../assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-14 | `../../../assets/audio/sfx/opening-bag-strap.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-15 | `../../../assets/audio/sfx/opening-bathroom-door.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-16 | `../../../assets/audio/sfx/opening-city-atmosphere.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-17 | `../../../assets/audio/sfx/opening-glasses-click.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-18 | `../../../assets/audio/sfx/opening-hanger-lift.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-19 | `../../../assets/audio/sfx/opening-lipstick-bag.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-20 | `../../../assets/audio/sfx/opening-outfit-toss.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-21 | `../../../assets/audio/sfx/opening-perfume-first.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-22 | `../../../assets/audio/sfx/opening-perfume-second.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-23 | `../../../assets/audio/sfx/opening-star-tap.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-24 | `../../../assets/images/MF-01B_gemma-phone-text.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-25 | `../../../assets/images/MF-01_gemma-ready.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-26 | `../../../assets/images/MF-02_cap-work-error.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-27 | `../../../assets/images/MF-03A_gemma-call.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-28 | `../../../assets/images/MF-03B_cap-call.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-29 | `../../../assets/images/opening/S00A01_bathroom-exit.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-30 | `../../../assets/images/opening/S00A01_outfit-triptych.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-31 | `../../../assets/images/opening/S00A02_accessories-page.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-32 | `../../../assets/images/opening/S00A03_perfume-triptych.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-33 | `../../../assets/images/opening/S00A04_hero.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-34 | `../../../assets/images/opening/S00_friday-street.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-35 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-bath-halo.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-36 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-cap-lamp-error.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-37 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-cap-split-focus.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-38 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-glasses-glint.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-39 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-hero-costume.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-40 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-phone-glow.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-41 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-spritz-strokes-1.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-42 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-spritz-strokes-2.png` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-43 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/glasses.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-44 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/lipstick.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-45 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/outfit-1.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-46 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/outfit-2.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-47 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/outfit-dynamic-escalation.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-48 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/outfit-dynamic-setup.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-49 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/perfume-1.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-50 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/perfume-2.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-51 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/perfume-dynamic-reaction.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-52 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/perfume-dynamic-setup.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-53 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/phone-split.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-54 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/star.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-55 | `../../../long/en/produce/VP-026_opening-directors-cut/montage/strap.jpg` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-56 | `../layout/paper.png` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-57 | `../layout/phone-detail.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-58 | `../layout/reaction-close.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-59 | `../layout/ready-left.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-60 | `layout/DetailGlasses.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-61 | `layout/DetailLip.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-62 | `layout/DetailStar.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-63 | `layout/DetailStrap.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-64 | `layout/FitQuestion.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-65 | `layout/FitQuestionSmall.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-66 | `layout/FitThrow.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-67 | `layout/FitThrowSmall.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-68 | `layout/FitWinner.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-69 | `layout/PerfumeEyes.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-70 | `layout/PerfumeFirst.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-71 | `layout/PerfumePayoff.jpg` | Layout from Owner-approved Pilot 01 master | Pilot 01 in-house or existing library licence |
+| VA-90 | `layout/StarInterrupt.jpg` | Reframed cheek detail from Pilot 01 approved accessory art | In-house |
+| VA-91 | `layout/PingFaceSafe.jpg` | Reframed from Pilot 01 artwork | In-house |
+| VA-92 | `layout/GlassesDetailSafe.jpg` | Reframed from Pilot 01 artwork | In-house |
+| VA-93 | `layout/CheekTallSafe.jpg` | Reframed from Pilot 01 artwork | In-house |
+| VA-94 | `layout/GlassesWideSafe.jpg` | Reframed from Pilot 01 artwork | In-house |

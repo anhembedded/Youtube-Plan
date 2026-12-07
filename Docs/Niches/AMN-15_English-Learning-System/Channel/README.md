@@ -41,6 +41,10 @@ Tối ưu sản xuất giữ nguyên hiệu quả kể chuyện với ít công 
 - **Nhịp hình và âm.** Mốc vào, điểm đồng bộ với lời thoại hoặc SFX, khoảng giữ và lý do chuyển sang góc tiếp theo. Ghi rõ khi nào cần để ambience, khi nào nhạc dừng hoặc khi nào giữ im để đọc phản ứng.
 - **Yêu cầu hiện thực hóa.** Ghi đầy đủ hình, pose, vùng crop, layer và kỹ thuật để thực hiện cut, rồi mới đối chiếu kho. Dùng hiệu ứng tại điểm nó làm rõ hành động hoặc cảm xúc. Có thể giữ khung tĩnh nếu khán giả cần thời gian quan sát.
 
+### Mười phương diện chỉ đạo
+
+Khi thiết kế cut hoặc chuyển phần, cân nhắc artwork/diễn xuất, camera/bố cục, chuyển động môi trường, ánh sáng điện ảnh, comic FX, sound design, nhạc và khoảng im, chuyển cảnh/dựng, nhịp bố cục panel và typography biên tập. Chọn theo nhu cầu kể chuyện. Mỗi hiệu ứng được chọn ghi mục đích, nguồn, vùng tác động, lúc vào và lúc ra. Khi giữ hình tĩnh, ghi điều khán giả cần có thời gian để đọc. [Owner review storyboard v2.6](../Videos/pilot01-weekend-plans/owner-review/storyboard-v2.6/README.md)
+
 ### Từ vựng để chọn khi đạo diễn
 
 - **Góc máy và bố cục.** Khung thiết lập không gian, two-shot, close-up, POV, insert, over-the-shoulder.

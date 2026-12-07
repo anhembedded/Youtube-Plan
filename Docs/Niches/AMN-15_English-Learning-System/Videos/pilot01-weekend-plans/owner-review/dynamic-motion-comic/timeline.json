@@ -1,0 +1,271 @@
+{
+  "schema": "timeline/1",
+  "comment": "Pilot 01 The Ping dynamic page comparison B",
+  "loudness": {
+    "lufs": -14,
+    "true_peak_db": -1.6
+  },
+  "pictures": {
+    "READY": {
+      "file": "../../assets/images/MF-01_gemma-ready.jpg"
+    },
+    "PAPER": {
+      "file": "layout/paper.png"
+    },
+    "LEFT": {
+      "file": "layout/ready-left.jpg"
+    },
+    "PHONE": {
+      "file": "layout/phone-detail.jpg"
+    },
+    "REACTION": {
+      "file": "layout/reaction-close.jpg"
+    },
+    "CAP": {
+      "file": "../../assets/images/MF-02_cap-work-error.jpg"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "Ready",
+          "picture": "READY",
+          "end": 2.85
+        },
+        {
+          "id": "ThePage",
+          "picture": "PAPER",
+          "end": 5.49,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "ResetCap",
+          "picture": "CAP",
+          "end": {
+            "after": "T02",
+            "plus": 0.15
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "name": "voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01a",
+          "start": 0.43,
+          "audio": "../../assets/audio/lines/T01a_gemma_b01_ready.mp3",
+          "text": "Five fifty-five! Ready to go—"
+        },
+        {
+          "id": "T01b",
+          "start": 3.35,
+          "audio": "../../assets/audio/lines/T01b_gemma_b01_text.mp3",
+          "text": "Huh? A text?"
+        },
+        {
+          "id": "T02",
+          "start": 6.34,
+          "audio": "../../assets/audio/lines/T02_cap_b02_raincheck.mp3",
+          "text": "Hey Gemma, I'm so sorry—\nsomething came up at work.\nCan we take a rain check on tonight?\nTomorrow at ten?"
+        }
+      ]
+    },
+    {
+      "name": "foley",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "Ping",
+          "start": 2.85,
+          "duration": 0.72,
+          "sound": "../../assets/audio/sfx/SFX-02_phone-ping.mp3",
+          "gain_db": -3,
+          "fade_out": 0.1
+        },
+        {
+          "id": "Keyboard",
+          "start": 5.29,
+          "duration": 0.92,
+          "sound": "../../assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3",
+          "gain_db": -12,
+          "fade_out": 0.1
+        }
+      ]
+    },
+    {
+      "name": "music",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "Anticipation",
+          "start": 0,
+          "end": 2.85,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "fade_in": 0.12,
+          "fade_out": 0.14
+        }
+      ]
+    },
+    {
+      "name": "page-direction",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "KeepReady",
+          "start": 2.85,
+          "end": 5.49,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "polygon",
+            "picture": "LEFT",
+            "polygon": [
+              [
+                0.029,
+                0.044
+              ],
+              [
+                0.561,
+                0.044
+              ],
+              [
+                0.561,
+                0.956
+              ],
+              [
+                0.029,
+                0.956
+              ]
+            ],
+            "border_width_ratio": 0.009,
+            "border_colour": [
+              44,
+              28,
+              29
+            ]
+          }
+        },
+        {
+          "id": "PhoneBreaksIn",
+          "start": 2.85,
+          "end": 5.49,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PHONE",
+            "polygon": [
+              [
+                0.51,
+                0.123
+              ],
+              [
+                0.954,
+                0.058
+              ],
+              [
+                0.976,
+                0.426
+              ],
+              [
+                0.532,
+                0.478
+              ]
+            ],
+            "border_width_ratio": 0.009,
+            "border_colour": [
+              44,
+              28,
+              29
+            ],
+            "enter_seconds": 0.15,
+            "enter_offset": [
+              0.055,
+              0
+            ]
+          }
+        },
+        {
+          "id": "ReactionArrives",
+          "start": 3.21,
+          "end": 5.49,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "REACTION",
+            "polygon": [
+              [
+                0.581,
+                0.529
+              ],
+              [
+                0.975,
+                0.529
+              ],
+              [
+                0.975,
+                0.952
+              ],
+              [
+                0.581,
+                0.952
+              ]
+            ],
+            "border_width_ratio": 0.009,
+            "border_colour": [
+              44,
+              28,
+              29
+            ],
+            "enter_seconds": 0.12,
+            "enter_offset": [
+              0,
+              0.032
+            ]
+          }
+        },
+        {
+          "id": "WatchCaption",
+          "start": 0.74,
+          "duration": 1.02,
+          "layer": {
+            "fx": "comic-sfx",
+            "text": "5:55 PM",
+            "anchor_ratio": [
+              0.76,
+              0.19
+            ],
+            "scale": 0.55,
+            "burst_style": "none"
+          }
+        },
+        {
+          "id": "VisualPing",
+          "start": 2.85,
+          "duration": 0.38,
+          "layer": {
+            "fx": "comic-sfx",
+            "text": "PING!",
+            "anchor_ratio": [
+              0.88,
+              0.35
+            ],
+            "scale": 0.66,
+            "tilt_deg": 0,
+            "burst_style": "none"
+          }
+        }
+      ]
+    }
+  ]
+}

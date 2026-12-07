@@ -95,6 +95,12 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
+- **Owner review v2.10:** Đã chốt hướng sáng tạo và dựng [S04–S09 và animatic toàn tập bằng take hiện có](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#bản-dựng-thử-v210). Chờ lấy pose và giọng mới theo manifest, bàn đọc bằng giọng, rồi cập nhật episode-learning và kiểm lại timing trên bản ráp có diễn xuất mới. QG-6 vẫn mở.
+
+- **Storyboard v2.10:** Đã ghi panel, cue và source còn thiếu cho S04–S09. [Owner review và render thử S06](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#bản-thử-s06). Tiếp tục từ bàn đọc revision, take và artwork thiếu; full animatic v2.10 và QG-6 còn mở.
+
+- **Review storyboard v2.6:** Đã dựng [MP4 animatic toàn tập và hồ sơ kiểm](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/storyboard-v2.6/ANIMATIC-QC.md). Còn kiểm nghe/xem trên điện thoại, artwork diễn xuất và Foley theo cut; QG-6 chưa đóng. Bước tiếp theo là duyệt nhịp animatic và bổ sung pose theo storyboard.
+
 - **2026-12-07 — Owner Correction:** Đã sửa CH-7/CH-8 và đạo diễn lại 21 cut S04–S09. Bước kế tiếp ở phạm vi dựng hoặc review là kiểm [storyboard mới](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09) trên animatic có tiếng và đánh giá artwork theo từng cut. Chưa xác nhận bản ráp mới.
 - **Last verified result (2026-12-06):** Ba sản phẩm v2 và Round 2 PASS kỹ thuật vẫn làm mốc. Owner bổ sung chuỗi Gemma chuẩn bị trước ping. Đã lưu [brief mở rộng, 10 hình tham chiếu và kế hoạch](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#51-opening-directors-cut--s00s03) theo từng shot. Đã đối chiếu master frame, take thoại và key Vidkit trong repo.
 - **Unchecked criteria:** Khi ráp tiếp phần truyện, kiểm lại timing, độ rõ thoại và phụ đề trên thiết bị thật cho bản mới.

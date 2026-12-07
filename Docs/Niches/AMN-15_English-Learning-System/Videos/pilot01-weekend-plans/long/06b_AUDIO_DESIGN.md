@@ -68,7 +68,7 @@ Cue sau opening đã cập nhật ở §3.2.
 
 ### 3.2. Cue theo cut — S04–S09
 
-Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
+Các cue ở mục này mô tả timeline đã dùng take cũ. Định hướng v2.10 nằm trong [storyboard §5.5](06_VISUAL_STORYBOARD.md#55-đường-cong-âm-thanh-v210). Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
 
 - **S04a–c · Từ hụt hẫng đến thư thái.** Sau đuôi “works”, đưa mưa `SFX-04` vào và nối qua match cut khi thấy bộ đồ ngủ. Giữ mưa rất nhẹ dưới `T04` (2,603 s). Dùng tiếng cười trong take nếu có; tránh BGM báo trước nét cười. Để mưa lắng khi sang sáng.
 - **S05a–d · Hai người gặp lại.** `SFX-05` dẫn từ mặt tiền vào bàn. Tiếng tách nhẹ ở khoảng trống trước lời xin lỗi nếu take nền phù hợp. `T05` (4,238 s) rồi `T06` (5,030 s); giữ nền ổn định qua cả hai. Khoảng im sau “pretty chill” dành cho Cap nhẹ nhõm. Tiếng giấy dẫn sang `S06a`.
@@ -77,6 +77,15 @@ Cue sau opening đã cập nhật ở §3.2.
 - **S08a–c · Reveal chợ và poster.** Mở chi tiết `SFX-06` trên reverse qua đường ở `T11` (3,756 s). Foley chạm đồ thủ công theo tay Cap; đặt trong khoảng trống trước `T12` (4,958 s). Hạ nền ở “ended up”. Dùng đuôi ambience chuyển ra phố.
 - **S09a–d · Tự cất lịch và đi tiếp.** `T13` (2,404 s) dẫn vào insert. Foley vải/túi khớp điện thoại qua miệng túi, để xong động tác rồi đến `T14` (2,404 s) và `T15` (2,062 s). Giữ đuôi câu và tiếng cười nếu có, rồi giảm nền khi sang Notebook.
 - **Foley cần hoàn thiện.** Xác nhận tiếng giấy, bước ngoài phố, chạm đồ thủ công và túi theo các pose thực tế. Thử tiếng dây túi trong opening cho `S09b` nếu nghe giống chất liệu. Khi stock không khớp, lập cue riêng cho Owner tạo hoặc thu Foley; chưa coi tên cue là file đã có.
+
+### 3.3. Cầu âm giữa các phần của animatic v2.7
+
+Các mốc trong [timeline animatic](en/timeline.animatic.json) tính từ đầu S04, cộng 45,50 s để đối chiếu MP4 ghép. [Cue hình tương ứng](06_VISUAL_STORYBOARD.md#54-cue-chuyển-phần-toàn-tập)
+
+- **Story → Notebook.** Room tone phố lùi sau wide kết; Foley vải dùng tạm cho nhịp mở sổ. Motif acoustic vào sau Foley và trước câu đầu dưới trang giấy.
+- **Notebook → Listen Again.** Tắt motif sau thẻ năm. Chime ngắn từ take riêng, đuôi chime dứt trước cụm đầu. Cả lượt sạch đi hết trước lượt có transcript. Voice giữ nguyên bản gốc và không tô thêm bằng thoại dẫn.
+- **Listen Again → Comic Recall → Your Turn.** Click ngắn sau lượt transcript cuối. Giữ khoảng tự nhớ khác nhau trước từng đáp án, dùng im lặng để ra nhịp. Sau đáp án cuối sang POV và room tone. Câu đáp mẫu bắt đầu sau câu hỏi 7 s theo timeline.
+- **Your Turn → Summary → Closure → End Screen.** Motif ấm dẫn vào trang tổng kết và fade trước lời chào. Jingle trở lại ở Closure rồi giữ đuôi cho end screen. Các mức và việc đọc trên loa điện thoại cần kiểm ở Human Gate.
 
 ## Opening · Audio triển khai cho bản Cinematic Motion Comic
 
