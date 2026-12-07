@@ -47,12 +47,8 @@ Warm cheerful indie acoustic guitar and gentle marimba outro jingle for a friend
 | S01b | `SFX-02` ping điện thoại. Đặt transient chính vào frame bắt đầu reveal, hạ đuôi vừa đủ. | Nhạc ra trước transient. Thử một nhịp chỉ nghe nền phòng. | Nghe riêng `SFX-02` để chọn xung chính. Nghe chung với `T01b` để chữ “Huh?” vẫn rõ. |
 | S02 | `SFX-03` gõ phím dẫn sang bàn Cap, nhịp cuối đặt trước lúc nhận ra lỗi. Không cần lấy tiếng ping điện thoại làm tiếng máy tính. | Không đưa BGM trở lại. Cho nhịp gõ dừng tạo khoảng trống. | Khóa điểm cắt theo xung gõ cuối, nghe rõ toàn bộ “something came up at work”. |
 | S03 | Nền phòng rất mỏng hoặc để trống; trọng tâm là cách Cap đổi giọng và Gemma trả lời. | Không nhạc từ lời xin lỗi đến sau “works”. | Giữ khoảng lặng sau câu hỏi Cap và giữ nhịp tự nhiên sau “Oh” trong `T03`. Dò điểm cắt theo waveform, xác nhận bằng tai. |
-| S04 | `SFX-04` mưa lướt vào trước hình cửa sổ. Dùng sắc thái cười có trong take Gemma nếu nghe rõ. | Để mưa gánh chuyển cảnh. | Thử reveal sofa trên một thay đổi nhẹ của âm mưa, giữ `T04` rõ hơn nền. |
-| S05 | `SFX-05` nền café, chọn chỗ có tách sứ để đặt vào lúc vào bàn hoặc đoạn nghỉ. | Giữ nền quán qua câu hỏi và câu trả lời. | Canh để chi tiết tách không che CK-01/02 hoặc hút mắt khỏi hồi tưởng. |
-| S06 | Giữ nền `SFX-05` liền không gian với cảnh trước. | Rút BGM nếu còn, để khoảng deadpan chỉ có nền quán mỏng. | So nhịp giữa “bookshop—” và “Gemma…”, nghe khoảng trống trước CK-05. |
-| S07 | Thử đuôi bước chân `SFX-01` nếu nghe hợp bề mặt đường, nền `SFX-06` ở mức thấp. | Ưu tiên tiếng phố. | Dừng bước ở lúc biển lộ. Nếu tiếng chân nghe như trong nhà, bỏ cue này. |
-| S08 | Dùng đoạn giàu chi tiết hơn của `SFX-06` khi khung chợ mở. | Có thể nhấc nhạc sau câu poster nếu cần đổi sắc thái. | Giảm nền dưới `T11/T12`, mở chi tiết ở khoảng nghỉ, dùng fade để khỏi lộ điểm nối. |
-| S09 | Hạ nền chợ còn phố nhẹ, giữ tiếng cười trong take Cap nếu có. | Chừa nhịp kết truyện trước khi chuyển sang Notebook. | Nghe liên tục `T13–T15` để kiểm chuyển người nói và đuôi câu cuối. |
+
+Cue sau opening đã cập nhật ở §3.2.
 
 **Tiêu chí nghe bản thử:** tiếng bước chân, ping và ngừng gõ có quan hệ rõ với hình. Nghe được cả lời xin lỗi, đề nghị dời hẹn và câu trả lời trên loa điện thoại. Khoảng nghỉ giữa hai người có cảm giác họ đang nghe nhau. Cue không đạt thử lại bằng trim, fade, sắp lại điểm cắt hoặc bỏ cue. Kho âm hiện tại đủ để thử phương án, chưa có cue mới cần tạo.
 
@@ -69,6 +65,17 @@ Warm cheerful indie acoustic guitar and gentle marimba outro jingle for a friend
 | `T02` (6.776 s) | 3.720–4.119 s và 5.416–5.831 s | Nghe để xác nhận khoảng sau “at work” trước khi cắt từ laptop sang Cap với điện thoại. |
 | `T03` (3.603 s) | 0.000–0.230 s đầu file; 0.927–1.235 s và 1.860–2.239 s trong take | Giữ khoảng ngập ngừng trong take khi thử hold trên mặt Gemma. Canh khoảng trước “Oh” từ lúc tiếng Cap dứt tới âm thoại thật của Gemma. |
 
+
+### 3.2. Cue theo cut — S04–S09
+
+Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
+
+- **S04a–b · Mưa sang tối ở nhà.** Dẫn `SFX-04` từ sau “works” rồi cho thấy cửa sổ. Giữ nền mưa liên tục qua reveal sofa và hạ dưới `T04` (2,603 s). Dùng nét cười sẵn trong take nếu nghe rõ. Fade mưa khi chuyển sang sáng.
+- **S05a–c · Mặt tiền và bàn café.** `SFX-05` nối từ establishing sang bàn. Nếu take ambience có tiếng tách gọn, đặt trước “Morning!” hoặc ở khoảng trống sau câu hỏi. `T05` (4,238 s) rồi `T06` (5,030 s), giữ nền ổn định qua cả hai. Không thêm âm chuyển cảnh cho inset hồi tưởng khi làm mờ thoại.
+- **S06a–c · Lịch trình và deadpan.** Room tone `SFX-05` chạy xuyên cảnh. `T07` (3,778 s) dứt “bookshop—” thì rút nhạc nếu có, thử khoảng deadpan 1,0 s tính tới âm đầu của `T08` (4,644 s). Giữ Cap rõ qua cụm mục tiêu, nối `T09` (3,810 s) và để câu “art exhibit first!” kết cảnh.
+- **S07a–b · Biển đóng cửa.** Thử đuôi `SFX-01` trên khung cửa nếu take hợp ngoài phố, dừng đúng lúc lộ biển. Fallback dùng nền từ phần ít đông của `SFX-06`. `T10` (4,210 s) vào sau nhịp đọc, giữ khoảng hụt hẫng trước khi `T11` bắt đầu trên hình gallery.
+- **S08a–b · Reveal chợ và poster.** Mở chi tiết `SFX-06` theo câu hướng mắt trong `T11` (3,756 s). Hạ nền lúc Cap hỏi và khi `T12` (4,958 s) kể về poster. Cho nền lên nhẹ sau câu cuối để chuyển ra phố.
+- **S09a–b · Callback.** Dùng đuôi nền phố từ `SFX-06` ở mức thấp qua `T13` (2,404 s), `T14` (2,404 s) và `T15` (2,062 s). Giữ đuôi câu và tiếng cười nếu take có rồi mới đổi nền khi sang Notebook.
 
 ## Opening · Audio triển khai cho bản Cinematic Motion Comic
 

@@ -71,8 +71,4 @@ Owner đã duyệt art direction theo *Complete Artwork First — Selective Asse
 - **Hiệu ứng gắn với nguyên nhân:** Tiếng ping đi cùng điểm nhìn sang điện thoại. Nước hoa có hai cú xịt riêng, ngắt nhạc để đọc phản ứng, rồi mới vào tiếng cười. Ở cận má Gemma, hình ngón tay chạm sao và tiếng tap đã dẫn mắt nên bản duyệt bỏ dấu lấp lánh nổi giữa mặt.
 - **Viền giấy liên tục:** Nếu dùng viền cho đoạn truyện, đặt sau bước ghép cảnh để viền giữ đúng vị trí qua fade, wipe và split. Giữ đường chia ô ở bên trong. [Chỉ đạo theo shot và cách xuất](../../Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md)
 
-### Áp dụng cho tập sau
-
-- **Storyboard và audio design.** Mỗi beat ghi thành đầu mục gồm trạng thái cảm xúc trước và sau, hành động đổi nhịp, điều khán giả cần nhìn, bố cục và phản ứng, rồi đến cue thoại, SFX, nhạc hoặc khoảng lặng. Ghi rõ vì sao phải cắt hay giữ khung.
-- **Animatic có tiếng.** Dựng thử một đoạn có đủ hành động, gián đoạn và phản ứng bằng tranh hiện có hoặc khung tạm. Xem với thoại, ambience và SFX theo cue để chốt điểm cắt, khoảng giữ và vùng crop trước khi đặt thêm tranh. Cảnh chọn đồ và cú ping của Pilot 01 là mốc đối chiếu cho hai loại nhịp khác nhau.
-- **Bản xuất để duyệt.** Xem liền mạch để kiểm cảm xúc và thứ tự chú ý trong khung, sau đó xem trên điện thoại để kiểm thoại và chữ. Kiểm viền ở điểm chuyển cảnh. Ghi đúng phiên bản MP4 đã xem và các điểm cần sửa theo timecode.
+Áp dụng [CH-7 · Quy tắc đạo diễn cảnh truyện](../README.md#ch-7--quy-tắc-đạo-diễn-hình-ảnh-cho-cảnh-truyện) khi chuyển bài học từ opening sang tập sau.
