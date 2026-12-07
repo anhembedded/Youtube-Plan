@@ -1,6 +1,6 @@
 # Opening Director’s Cut — Prompt hình cho Owner
 
-Gen từng ảnh theo đầu mục. Lưu đúng tên file ở mỗi mục dưới `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/opening/`. Có thể gửi ảnh lại trong chat với tên tương ứng. Sử dụng ảnh canon của dự án cho nhận diện và continuity, còn ảnh đính kèm trong brief để đọc bố cục. [Brief có ảnh](../../long/06a_OPENING_DIRECTORS_CUT_BRIEF.md)
+Gen từng ảnh theo đầu mục. Lưu đúng tên file ở mỗi mục dưới `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/assets/images/opening/`. Có thể gửi ảnh lại trong chat với tên tương ứng. Sử dụng ảnh canon của dự án cho nhận diện và continuity, còn ảnh đính kèm trong brief để đọc bố cục. [Brief có ảnh](../../long/06_VISUAL_STORYBOARD.md#gemmas-friday-evening)
 
 Mỗi mục ghi đúng ảnh cần đính kèm và mục đích của từng reference. Dùng hồ sơ nhân vật làm chuẩn cho nhận diện và diễn xuất. Dùng master frame đã duyệt làm chuẩn mỹ thuật chính. Ảnh bố cục chỉ dùng để hiểu góc máy hoặc cách chia ô. [Art direction ZUP-01](../../../../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md#20-primary-art-direction--cinematic-master-frame) · [Profile Gemma](../../../../Channel/characters/gemma/profile.json) · [Character Consistency Bible](../../../../Channel/visual-references/Character-Consistency-Bible.md)
 

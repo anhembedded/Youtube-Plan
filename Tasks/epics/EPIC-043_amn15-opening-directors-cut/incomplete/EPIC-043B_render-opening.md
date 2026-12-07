@@ -13,7 +13,7 @@
 
 ## 1. Context and scope
 
-- Dùng [brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06a_OPENING_DIRECTORS_CUT_BRIEF.md) §Yêu cầu theo shot và §Kế hoạch 2–5, project và `production-notes.md` từ 043A. [Ghi chú 043A và danh sách hình/âm còn thiếu](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
+- Dùng [brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#51-opening-directors-cut--s00s03) §Yêu cầu theo shot và §Kế hoạch 2–5, project và `production-notes.md` từ 043A. [Ghi chú 043A và danh sách hình/âm còn thiếu](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/production-notes.md).
 - Dựng đúng `S00–S03`. Giữ asset hoàn chỉnh; dùng crop/inset hoặc ba layout tĩnh tích lũy như 043A đã thử. Dùng artwork và hiệu ứng đồ họa gen theo brief khi cần. Giữ giọng gốc, không skeletal, giữ v2 làm mốc. Dùng khả năng Vidkit đã kiểm, bao gồm phần được phát triển theo spec nếu đã nghiệm thu.
 
 ## 2. Evaluation criteria
