@@ -1,6 +1,6 @@
 # EPIC-044C — Cửa hoặc cột che hình để chuyển cảnh đúng trục
 
-**Status:** 🔵 Backlog\
+**Status:** ✅ Done (2026-12-09)\
 **Task type:** Execution\
 **Reasoning demand:** High\
 **Readiness:** Ready\
@@ -32,7 +32,7 @@ Cue TR-09 và TR-23 cho phép che hình bằng cửa hoặc cột nếu có matt
 
 ### 1.4 Scope
 - **In-scope:** Fixture tổng hợp (Pillow): hai ảnh và một tiền cảnh alpha giả cột; dựng A (hard cut) và B (tiền cảnh qua điểm cắt) bằng cấu hình có sẵn; ghi quyết định tích hợp; API opt-in chỉ khi có giới hạn tái hiện được.
-- **Out-of-scope:** Thay renderer, thêm gói thư viện, tạo hoặc sinh lại artwork (chỉ ảnh tổng hợp bằng Pillow cho fixture), sửa timeline production (thuộc [044F](EPIC-044F_migrate-pilot-timeline.md)).
+- **Out-of-scope:** Thay renderer, thêm gói thư viện, tạo hoặc sinh lại artwork (chỉ ảnh tổng hợp bằng Pillow cho fixture), sửa timeline production (thuộc [044F](../incomplete/EPIC-044F_migrate-pilot-timeline.md)).
 - **Invariants to preserve:** Timeline cũ dựng ra từng điểm ảnh như trước; mỗi tệp tối đa 400 dòng, mỗi hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; mọi `VK-nn` loại B có test nêu tên; khóa mới vào danh mục khóa (`VK-98`); lỗi có `fix`.
 
 ## 2. Evaluation criteria (CR-1, CR-2...)
@@ -42,8 +42,8 @@ Cue TR-09 và TR-23 cho phép che hình bằng cửa hoặc cột nếu có matt
 | CR-2 | Điểm cắt đúng cue âm | Lệch tối đa 1 khung | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. (CR-1) Có clip hoặc khung chứng minh occlusion trên foreground và đối chiếu với cut cùng thoại và cue âm.
-- [ ] 2. (CR-2) Ghi cấu hình dùng được, giới hạn, quyết định tích hợp; nếu có API mới thì có test qua JSON.
+- [x] 1. (CR-1) Có clip hoặc khung chứng minh occlusion trên foreground và đối chiếu với cut cùng thoại và cue âm.
+- [x] 2. (CR-2) Ghi cấu hình dùng được, giới hạn, quyết định tích hợp; nếu có API mới thì có test qua JSON.
 
 ## 4. Approach
 
@@ -73,7 +73,13 @@ Cue TR-09 và TR-23 cho phép che hình bằng cửa hoặc cột nếu có matt
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `video-frame --join` trên fixture | tiền cảnh che kín ở khung cắt | Chờ thực thi | Not done |
-| 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` | test qua | Chờ thực thi | Not done |
+| 1 | `video-frame --join` trên fixture | tiền cảnh che kín ở khung cắt | [Khung 0,6 đến 1,4 s](../../../../Docs/Evidence/EPIC-044/044C_slab-occlusion-0.6-1.4s.png), `test_epic044c_slab_hides_the_cut_and_the_pictures_show_either_side`, 2026-12-09 | Pass |
+| 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` | test qua | `test_epic044c_occlusion_json.py` (2 test), toàn bộ `run_tests.py --full` xanh, 2026-12-09 | Pass |
 
-- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](EPIC-044E_verify-and-handoff.md).
+- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](../incomplete/EPIC-044E_verify-and-handoff.md).
+
+## Notes (written when done)
+
+- Quyết định tích hợp: **không thêm API**. Cấu hình có sẵn đủ: tấm `comic-motion` có alpha cỡ canvas với `keys`, tách đôi tại chỗ cắt vì `TL-06`; điểm cắt giữ nguyên là biên clip nên không lệch cue âm (0 khung).
+- Giới hạn: `t` của khóa tính từ đầu cảnh; matte thật (cột hoặc cửa đúng trục) chưa có, fixture dùng tấm tổng hợp bằng Pillow. Pilot: chỉ dùng nếu 044F có matte; không thì giữ cut (TR-09, TR-23).
+- Chưa có người rà độc lập (044E).

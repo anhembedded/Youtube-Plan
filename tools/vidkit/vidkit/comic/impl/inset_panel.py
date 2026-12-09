@@ -47,15 +47,23 @@ class InsetPanelLayer(PanelFrameLayout):
 
     @property
     def moving(self) -> bool:
-        return self._spec.enter_seconds > 0 and self._spec.enter_offset != (0.0, 0.0)
+        sp = self._spec
+        entering = sp.enter_seconds > 0 and (sp.enter_offset != (0.0, 0.0) or sp.enter_scale != 1.0)
+        leaving = sp.exit_seconds > 0 and (sp.exit_offset != (0.0, 0.0) or sp.exit_scale != 1.0)
+        return entering or leaving
 
     def panel_polygon(self, t: float, size: tuple[int, int]) -> tuple[tuple[float, float], ...]:
         w, h = size
-        u = 1.0 if self._spec.enter_seconds <= 0 else min(1.0, max(0.0, (t - self._span.start) / self._spec.enter_seconds))
+        sp = self._spec
+        u = 1.0 if sp.enter_seconds <= 0 else min(1.0, max(0.0, (t - self._span.start) / sp.enter_seconds))
         rem = 1.0 - self._easing.value(u)
-        dx = self._spec.enter_offset[0] * rem * w
-        dy = self._spec.enter_offset[1] * rem * h
-        return tuple((p.x * w + dx, p.y * h + dy) for p in self._spec.polygon)
+        dx, dy, scale = sp.enter_offset[0] * rem * w, sp.enter_offset[1] * rem * h, 1.0 + (sp.enter_scale - 1.0) * rem
+        if sp.exit_seconds > 0:
+            e = self._easing.value(min(1.0, max(0.0, (t - (self._span.end - sp.exit_seconds)) / sp.exit_seconds)))
+            dx, dy, scale = dx + sp.exit_offset[0] * e * w, dy + sp.exit_offset[1] * e * h, scale * (1.0 + (sp.exit_scale - 1.0) * e)
+        pts = [(p.x * w, p.y * h) for p in sp.polygon]
+        cx, cy = sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts)
+        return tuple((cx + (x - cx) * scale + dx, cy + (y - cy) * scale + dy) for x, y in pts)
 
     def bounds(self, t: float, ctx: Ctx, size: tuple[int, int]) -> Rect | None:
         if not self.active(t):

@@ -1,6 +1,6 @@
 # EPIC-044B — Inset giữ đúng bố cục nội dung khi di chuyển
 
-**Status:** 🔵 Backlog\
+**Status:** ✅ Done (2026-12-09)\
 **Task type:** Execution\
 **Reasoning demand:** High\
 **Readiness:** Ready\
@@ -34,7 +34,7 @@ Ca tái hiện của 044A cho thấy inset chỉ là lỗ nhìn vào ảnh đăn
 
 ### 1.4 Scope
 - **In-scope:** Khóa `placement`, `focal`, `zoom` (`VK-175`) và `enter_scale`, `exit_seconds`, `exit_offset`, `exit_scale` (`VK-176`) cho `comic-panel` `kind: "inset"`: `PanelSpec`, `InsetPanelLayer`, `ComicPanelFactory`, danh mục khóa, `SPEC.md`, `comic.md`, test.
-- **Out-of-scope:** Thay renderer, thêm gói thư viện, tạo hoặc sinh lại artwork (chỉ ảnh tổng hợp bằng Pillow cho fixture), sửa timeline production (thuộc [044F](EPIC-044F_migrate-pilot-timeline.md)).
+- **Out-of-scope:** Thay renderer, thêm gói thư viện, tạo hoặc sinh lại artwork (chỉ ảnh tổng hợp bằng Pillow cho fixture), sửa timeline production (thuộc [044F](../incomplete/EPIC-044F_migrate-pilot-timeline.md)).
 - **Invariants to preserve:** Timeline cũ dựng ra từng điểm ảnh như trước; mỗi tệp tối đa 400 dòng, mỗi hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; mọi `VK-nn` loại B có test nêu tên; khóa mới vào danh mục khóa (`VK-98`); lỗi có `fix`.
 
 ## 2. Evaluation criteria (CR-1, CR-2...)
@@ -44,8 +44,8 @@ Ca tái hiện của 044A cho thấy inset chỉ là lỗ nhìn vào ảnh đăn
 | CR-2 | Mặc định không đổi | Khung của fixture legacy giống từng điểm ảnh trước và sau | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. (CR-1) Fixture ảnh thường: panel mở, di chuyển, thu; chủ thể giữ ở tâm panel ở ít nhất 3 trạng thái; ảnh không méo.
-- [ ] 2. (CR-2) Fixture legacy cho kết quả giống từng điểm ảnh, có regression test qua đường JSON.
+- [x] 1. (CR-1) Fixture ảnh thường: panel mở, di chuyển, thu; chủ thể giữ ở tâm panel ở ít nhất 3 trạng thái; ảnh không méo.
+- [x] 2. (CR-2) Fixture legacy cho kết quả giống từng điểm ảnh, có regression test qua đường JSON.
 
 ## 4. Approach
 
@@ -78,7 +78,13 @@ Ca tái hiện của 044A cho thấy inset chỉ là lỗ nhìn vào ảnh đăn
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `cd tools/vidkit && python3 run_tests.py --module comic project` và `video-frame --at` trên fixture | 3 trạng thái, chấm đỏ ở tâm panel | Chờ thực thi | Not done |
-| 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` (test regression legacy) | điểm ảnh giống bản trước | Chờ thực thi | Not done |
+| 1 | `cd tools/vidkit && python3 run_tests.py --module comic project` và `video-frame --at` trên fixture | 3 trạng thái, chấm đỏ ở tâm panel | [Khung sau](../../../../Docs/Evidence/EPIC-044/044B_inset-panel-placement-after.png), test `test_vk175_panel_placement_keeps_subject_at_panel_centre_while_moving`, 2026-12-09 | Pass |
+| 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` (test regression legacy) | điểm ảnh giống bản trước | `test_regression_vk175_explicit_canvas_equals_omitted_key`, `test_vk176_defaults_do_not_change_the_legacy_polygon`, 2026-12-09 | Pass |
 
-- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](EPIC-044E_verify-and-handoff.md).
+- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](../incomplete/EPIC-044E_verify-and-handoff.md).
+
+## Notes (written when done)
+
+- Cài đúng contract 044A: `placement`, `focal`, `zoom` (`VK-175`), `enter_scale`, `exit_*` (`VK-176`). Mặc định không đổi: polygon cũ bằng nhau từng số, khung JSON `placement: canvas` bằng khung bỏ khóa.
+- Đã xem khung: chấm đỏ ở tâm panel ở 0,05 / 0,25 / 0,9 s, ô lưới vuông (không méo). Chưa có người rà độc lập (làm ở 044E).
+- Giới hạn: ảnh artwork đăng ký theo canvas cũ phải dùng `placement: canvas` (mặc định) hoặc đổi `focal`/`zoom`; cue Pilot chọn khi migrate ở 044F.

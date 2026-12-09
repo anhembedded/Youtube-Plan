@@ -66,8 +66,14 @@ def _picture(name: object, key: str, scope: SceneScope, word: str):
 
 
 def _panel_spec(raw: dict, scope: SceneScope, kind: str, word: str) -> PanelSpec:
-    opts = options_of(raw, scope, numbers=("border_width_ratio", "enter_seconds"), pairs=("enter_offset",), colours=("border_colour", "gutter_colour"))
-    return PanelSpec(kind=kind, polygon=_polygon(raw, scope, word), **{k: (tuple(v) if isinstance(v, tuple) else v) for k, v in opts.items()})
+    opts = options_of(raw, scope, numbers=("border_width_ratio", "enter_seconds", "zoom", "enter_scale", "exit_seconds", "exit_scale"),
+                      pairs=("enter_offset", "focal", "exit_offset"), colours=("border_colour", "gutter_colour"))
+    if "placement" in raw:
+        opts["placement"] = raw["placement"]
+    try:
+        return PanelSpec(kind=kind, polygon=_polygon(raw, scope, word), **{k: (tuple(v) if isinstance(v, tuple) else v) for k, v in opts.items()})
+    except VidkitError as exc:
+        raise VidkitError(exc.message, scene=scope.name, fix=exc.fix) from exc
 
 
 class ComicPanelFactory(LayerFactory):

@@ -1,6 +1,6 @@
 # EPIC-044D — Recall mở đáp án đúng lúc và giữ đủ thời gian đọc
 
-**Status:** 🔵 Backlog\
+**Status:** ✅ Done (2026-12-09)\
 **Task type:** Execution\
 **Reasoning demand:** High\
 **Readiness:** Ready\
@@ -31,7 +31,7 @@ TR-32: câu hỏi, hold ổn định, rồi paper peel hoặc ink reveal đáp �
 
 ### 1.4 Scope
 - **In-scope:** Fixture hai ảnh (câu hỏi, đáp án) với `diagonal_split` `split_keys` làm peel 6–10 khung rồi hold; kiểm đáp án chỉ hiện sau cue; ghi quyết định tích hợp; API opt-in chỉ khi có giới hạn.
-- **Out-of-scope:** Thay renderer, thêm gói thư viện, tạo hoặc sinh lại artwork (chỉ ảnh tổng hợp bằng Pillow cho fixture), sửa timeline production (thuộc [044F](EPIC-044F_migrate-pilot-timeline.md)).
+- **Out-of-scope:** Thay renderer, thêm gói thư viện, tạo hoặc sinh lại artwork (chỉ ảnh tổng hợp bằng Pillow cho fixture), sửa timeline production (thuộc [044F](../incomplete/EPIC-044F_migrate-pilot-timeline.md)).
 - **Invariants to preserve:** Timeline cũ dựng ra từng điểm ảnh như trước; mỗi tệp tối đa 400 dòng, mỗi hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; mọi `VK-nn` loại B có test nêu tên; khóa mới vào danh mục khóa (`VK-98`); lỗi có `fix`.
 
 ## 2. Evaluation criteria (CR-1, CR-2...)
@@ -41,8 +41,8 @@ TR-32: câu hỏi, hold ổn định, rồi paper peel hoặc ink reveal đáp �
 | CR-2 | Chữ không dịch | vùng chữ đáp án giống từng điểm ảnh sau peel | PRB-1 |
 
 ## 3. Acceptance criteria
-- [ ] 1. (CR-1) Có fixture peel đúng cue và hold đủ thời gian đọc.
-- [ ] 2. (CR-2) Ghi cấu hình dùng được hoặc API opt-in kèm lý do; test qua JSON nếu có API.
+- [x] 1. (CR-1) Có fixture peel đúng cue và hold đủ thời gian đọc.
+- [x] 2. (CR-2) Ghi cấu hình dùng được hoặc API opt-in kèm lý do; test qua JSON nếu có API.
 
 ## 4. Approach
 
@@ -72,7 +72,13 @@ TR-32: câu hỏi, hold ổn định, rồi paper peel hoặc ink reveal đáp �
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | `video-frame --at` trên fixture | đáp án chỉ hiện sau cue | Chờ thực thi | Not done |
-| 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` | test qua | Chờ thực thi | Not done |
+| 1 | `video-frame --at` trên fixture | đáp án chỉ hiện sau cue | [Tờ khung peel](../../../../Docs/Evidence/EPIC-044/044D_recall-peel.png), `test_epic044d_answer_appears_only_after_the_cue_and_text_does_not_move_after_the_peel`, 2026-12-09 | Pass |
+| 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` | test qua | cùng test: khung sau peel giống từng điểm ảnh, đáp án đứng yên dưới mặt nạ, 2026-12-09 | Pass |
 
-- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](EPIC-044E_verify-and-handoff.md).
+- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](../incomplete/EPIC-044E_verify-and-handoff.md).
+
+## Notes (written when done)
+
+- Quyết định tích hợp: **không thêm API**; `diagonal_split` với `split_keys` (`VK-170`) làm peel, hold sau peel bằng độ dài clip.
+- Peel 0,25 đến 0,4 s (6 đến 10 khung ở 24 khung/giây). Fixture dùng ảnh phẳng; chữ đáp án thật và TPL-04 chưa thử (044F).
+- Chưa có người rà độc lập (044E).

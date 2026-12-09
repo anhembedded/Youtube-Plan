@@ -102,12 +102,31 @@ class PanelSpec:
     enter_offset: tuple[float, float] = (0.0, 0.0)
     enter_seconds: float = 0.0
     split_keys: tuple[SplitKeyframe, ...] = ()
+    placement: Literal["canvas", "panel"] = "canvas"
+    focal: tuple[float, float] = (0.5, 0.5)
+    zoom: float = 1.0
+    enter_scale: float = 1.0
+    exit_seconds: float = 0.0
+    exit_offset: tuple[float, float] = (0.0, 0.0)
+    exit_scale: float = 1.0
 
     def __post_init__(self) -> None:
         if len(self.polygon) < 3:
             raise ComicError(f"panel polygon needs >= 3 points, got {len(self.polygon)}", fix="provide at least 3 PolygonPoint vertices")
         if self.border_width_ratio < 0 or self.enter_seconds < 0:
             raise ComicError("border_width_ratio and enter_seconds must be >= 0", fix="set non-negative ratio and seconds")
+        self._check_placement()
+
+    def _check_placement(self) -> None:
+        """Validate the panel-local placement and open/collapse keys (VK-175, VK-176)."""
+        if self.placement not in ("canvas", "panel"):
+            raise ComicError(f"unknown placement {self.placement!r}", fix="use `placement` canvas (default) or panel")
+        if not all(0.0 <= v <= 1.0 for v in self.focal):
+            raise ComicError(f"focal {self.focal} is outside 0..1", fix="write `focal` as [x, y] with each value from 0 to 1")
+        if self.zoom < 1.0:
+            raise ComicError(f"zoom {self.zoom} is below 1", fix="use `zoom` >= 1 (1 fills the panel)")
+        if self.enter_scale <= 0 or self.exit_scale <= 0 or self.exit_seconds < 0:
+            raise ComicError("enter_scale and exit_scale must be > 0 and exit_seconds >= 0", fix="use positive scales and non-negative `exit_seconds`")
 
 
 @dataclass(frozen=True)
