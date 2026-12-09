@@ -49,7 +49,7 @@
         "difficulty": "easy",
         "prompt": "Quick rewind—remember Friday night? Why did Cap miss it?",
         "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-02_cap-work-error.jpg",
-        "wait_sec": 3.5,
+        "wait_sec": 4.6,
         "answer_text": "Something came up.",
         "answer_audio_ref": "../../assets/audio/lines/R01_ans_something_came_up.mp3"
       },
@@ -59,7 +59,7 @@
       },
       "passive_listening": {
         "mode": "sentence_repeat",
-        "pause_sec": 1.5,
+        "pause_sec": 1.8,
         "repeat_count": 1,
         "lines": [
           {
@@ -106,7 +106,7 @@
         "difficulty": "easy",
         "prompt": "And how did he ask to meet another day?",
         "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-03B_cap-call.jpg",
-        "wait_sec": 3.5,
+        "wait_sec": 5.4,
         "answer_text": "Can we take a rain check?",
         "answer_audio_ref": "../../assets/audio/lines/R02_ans_rain_check.mp3"
       },
@@ -116,7 +116,7 @@
       },
       "passive_listening": {
         "mode": "sentence_repeat",
-        "pause_sec": 1.5,
+        "pause_sec": 2.0,
         "repeat_count": 1,
         "lines": [
           {
@@ -138,22 +138,22 @@
       "character_note": "Best accidental cozy night in!",
       "visual_example": {
         "image": "../Videos/pilot01-weekend-plans/assets/images/MF-04B_gemma-sofa-fullbleed.jpg",
-        "caption": "Pajamas, rain & a whole show",
+        "caption": "Pajamas, noodles & movies",
         "context_line": "ended up + -ing"
       },
       "replay": {
         "speaker": "gemma",
-        "line_text": "I ended up watching a whole show in my pajamas.",
-        "audio_ref": "../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3",
-        "highlight_span": "ended up + -ing"
+        "line_text": "I ended up eating noodles and watching movies in my pajamas.",
+        "audio_ref": "../../assets/audio/lines/final-pacing/FP09.mp3",
+        "highlight_span": "ended up"
       },
       "recall": {
         "difficulty": "easy",
         "prompt": "What did you end up doing?",
         "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-04B_gemma-sofa-fullbleed.jpg",
-        "wait_sec": 3.5,
+        "wait_sec": 6.0,
         "answer_text": "ended up + -ing",
-        "answer_audio_ref": "../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3"
+        "answer_audio_ref": "../../assets/audio/lines/final-pacing/FP09.mp3"
       },
       "fill_blank": {
         "sentence_with_blank": "I ____ up staying home and reading.",
@@ -161,7 +161,7 @@
       },
       "passive_listening": {
         "mode": "sentence_repeat",
-        "pause_sec": 1.5,
+        "pause_sec": 2.2,
         "repeat_count": 1,
         "lines": [
           {
@@ -175,7 +175,7 @@
         "left_label": "FIRST PLAN",
         "left_text": "Dress Up &\nGo Out",
         "right_label": "IN THE END",
-        "right_text": "Pajamas &\nWhole Show!"
+        "right_text": "Pajamas &\nMovies"
       }
     },
     {
@@ -194,16 +194,16 @@
       "replay": {
         "speaker": "gemma",
         "line_text": "It was pretty chill.",
-        "audio_ref": "../../assets/audio/lines/R04_ans_pretty_chill.mp3",
+        "audio_ref": "../../assets/audio/lines/final-pacing/R04.mp3",
         "highlight_span": "It was pretty chill."
       },
       "recall": {
         "difficulty": "easy",
-        "prompt": "Saturday morning at the café—how was it?",
+        "prompt": "Think back to Friday night. How did it turn out for me?",
         "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-05_cafe-reunion.jpg",
-        "wait_sec": 3.5,
+        "wait_sec": 4.5,
         "answer_text": "It was pretty chill.",
-        "answer_audio_ref": "../../assets/audio/lines/R04_ans_pretty_chill.mp3"
+        "answer_audio_ref": "../../assets/audio/lines/final-pacing/R04.mp3"
       },
       "fill_blank": {
         "sentence_with_blank": "Nothing fancy, it was pretty ____.",
@@ -211,7 +211,7 @@
       },
       "passive_listening": {
         "mode": "sentence_repeat",
-        "pause_sec": 1.5,
+        "pause_sec": 1.8,
         "repeat_count": 1,
         "lines": [
           {
@@ -244,16 +244,16 @@
       "replay": {
         "speaker": "gemma",
         "line_text": "Let's play it by ear.",
-        "audio_ref": "../../assets/audio/lines/R05_ans_play_it_by_ear.mp3",
+        "audio_ref": "../../assets/audio/lines/final-pacing/R05.mp3",
         "highlight_span": "Let's play it by ear."
       },
       "recall": {
         "difficulty": "easy",
         "prompt": "No checklist! What do you say when plans stay flexible?",
         "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-09_street-callback.jpg",
-        "wait_sec": 3.5,
+        "wait_sec": 6.0,
         "answer_text": "Let's play it by ear.",
-        "answer_audio_ref": "../../assets/audio/lines/R05_ans_play_it_by_ear.mp3"
+        "answer_audio_ref": "../../assets/audio/lines/final-pacing/R05.mp3"
       },
       "fill_blank": {
         "sentence_with_blank": "No strict schedule — let's play it by ____.",
@@ -261,7 +261,7 @@
       },
       "passive_listening": {
         "mode": "sentence_repeat",
-        "pause_sec": 1.5,
+        "pause_sec": 2.2,
         "repeat_count": 1,
         "lines": [
           {
@@ -328,7 +328,7 @@
       "duration_sec": 2
     },
     "default_mode": "dialogue_repeat",
-    "default_pause_sec": 1.5,
+    "default_pause_sec": 2.0,
     "lines": [
       {
         "speaker": "both",

@@ -177,3 +177,18 @@
 ```text
 [light laugh, warm]
 ```
+
+## 4. Final Pacing · take mới S04–S09 và phần học
+
+- **Preset ElevenLabs.** Gemma dùng Jessica – Playful, Bright, Warm. Cap dùng Mark – Natural Conversations. Cả hai dùng Eleven v4, stability 27 và similarity 75 theo preset trên phiên sản xuất. File export MP3 mono 44,1 kHz. Bản cắt timeline là MP3 mono 48 kHz ở tốc độ nguồn.
+- **S04–S09.** `FP01…FP60` theo thứ tự thoại trong storyboard §5.2. Batch Gemma S04, Gemma S05–S09 và Mark S05–S09. `FP31` và `FP55` lấy từ batch thu lại để có trọn câu chuyển hướng và callback. Tách khoảng nghỉ giữa lượt trên timeline. Giữ dấu ngắt trong take, chẳng hạn giữa hai câu của Cap ở S06c.
+- **Lời dẫn học.** `T16–T22` dùng các take mới tương ứng. Recall 4 hỏi về tối thứ Sáu. Listen Again và Recall dùng `FP09` cho *ended up*, câu trích từ `FP12` cho *pretty chill*, và câu trích từ `FP55` cho *play it by ear*. Hai câu dời hẹn lấy từ opening baseline. Lời chào và tiếng cười cuối giữ từ take hiện có.
+- **Nguồn.** [Export gốc từ ElevenLabs](../../assets/audio/final-pacing-source/) · [Take đã tách](../../assets/audio/lines/final-pacing/) · [Timeline ráp thử](timeline.final-pacing.json) · [Chỉ đạo và kiểm pacing](../06_VISUAL_STORYBOARD.md#8-bản-dựng-final-pacing-và-qc)
+
+### S05a · Pickup Leo ở cửa quán
+
+- **`FP-LEO01` · Chờ thu.** Dùng voice Leo, chất giọng trẻ, ấm và tự tin. Anh vừa xoay biển OPEN vừa thấy Gemma, chào như khách quen. Một hơi nói, nhấn nhẹ tên Gemma, cuối câu tự nhiên như chỉ đường. Giữ nét vui ở đầu câu và tránh gọi lớn. Export riêng take khô, không nhạc hoặc ambience vào file `FP-LEO01.mp3`. Dựng thử chừa 0,70–2,65 s tính từ đầu mặt tiền, căn lại theo take thật.
+
+```text
+Morning, Gemma! Cap’s already inside.
+```

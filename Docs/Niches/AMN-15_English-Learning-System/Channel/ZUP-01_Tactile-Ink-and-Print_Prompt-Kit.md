@@ -1,8 +1,8 @@
 # `ZUP-01` — *Tactile Ink & Print* Material Profile & `6`-Layer ImageGen Prompt Kit (`AMN-15`)
 
 - **Trạng thái:** `v1.0 Approved Material Profile` (`2026-12-05`) — Owner chấm **`9/10`** trên `2` sprite thử nghiệm `Gemma` & `Cap` đối chiếu với `BP-14` (*Rio & Libby rooftop*).
-- **Chuẩn Cinematic · 2026-12-06:** Owner yêu cầu dùng master frame điện ảnh đã duyệt của cảnh hoặc sequence làm chuẩn chính khi viết prompt. Xem §2.0.
-- **Material benchmark bổ trợ:** [ref-08_rooftop-want-some-company.jpg](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (`BP-14` — *Rio & Libby* trên sân thượng đêm mưa). Không dùng các sprite digital bóng bẩy đời đầu làm chuẩn chất liệu.
+- **Chuẩn theo cảnh.** Master frame điện ảnh đã duyệt của cảnh hoặc sequence cung cấp bối cảnh, bố cục, nguồn sáng và continuity. Xem §2.0.
+- **Reference mỹ thuật bắt buộc cho mọi lượt tạo hoặc sửa ảnh AMN-15:** [ref-08_rooftop-want-some-company.jpg](visual-references/samples/ref-08_rooftop-want-some-company.jpg) (`BP-14` — *Rio & Libby* trên sân thượng đêm mưa). Không dùng các sprite digital bóng bẩy đời đầu làm chuẩn chất liệu.
 - **Nguồn nhân vật & số đo:** [Zodiac-Universe_Character-Bible.md](Zodiac-Universe_Character-Bible.md) (`CH-9`) và [AMN15_Character_Canon_v1.json](visual-references/AMN15_Character_Canon_v1.json).
 
 ---
@@ -15,7 +15,16 @@
 | **02** | **Material Profile:** `Tactile Ink & Print` (+ `Negative Prompt` + `Sprite Material Consistency` nếu là sprite) | Cố định toàn kênh |
 | **03–04** | **Character Visual DNA & Personality/Acting:** Visual · Personality · Acting Direction · `DO NOT` · Signature Behavior · Dialogue Voice | **Nguồn gốc duy nhất:** đọc trực tiếp từ `Channel/characters/<char_id>/profile.json` + đính kèm `prompt_references` (`chr-*`, `BP-14`) |
 | **05** | **Scene Direction:** Pose · Action · Emotion · Lighting | Thay đổi theo từng asset |
-| **06** | **Output Contract:** Aspect ratio · Background · Composition · Text/No-text constraints | Thay đổi theo từng asset |
+| **06** | **Output Contract:** Comic page / individual shot / controlled edit · Aspect ratio · Crop/overlay zones | Chọn theo ý đồ ở CH-7 |
+
+### 1.1. Output Contract theo cách tạo artwork
+
+- **Comic Page Generation.** Ghi kích thước trang và số panel, sơ đồ ô, danh sách hành động và ref chung. Cho phép viền và gutter sạch trên trang nguồn. Giữ mặt và đạo cụ đủ xa mép trong để crop. Giữ các bề mặt cần đặt nội dung động sạch chữ, số và UI. Kiểm độ phân giải mỗi ô theo kích thước hiển thị lớn nhất.
+- **Individual Shot Generation.** Ghi tỷ lệ theo khung đích, nội dung cần thấy và khoảng an toàn. Chốt có giữ viền trong ảnh hay để Vidkit thêm viền cho đồng nhất ở từng shot.
+- **Master Frame + Controlled Edit.** Ghi rõ ảnh neo, kích thước pixel và các chi tiết được phép thay đổi. Giao trạng thái tách file và khớp tọa độ với ảnh neo khi dựng nối.
+- **Matched Acting Sheet.** Có thể giao nhiều biểu cảm hoặc pose trong một sheet nếu dùng cùng góc máy. Khóa camera, tỷ lệ đầu, hình học nền, trang phục, ánh sáng và đạo cụ. Ghi vùng cần đổi của từng pose và vùng crop đích. Khi ô cần lên toàn màn hình, kiểm độ phân giải sau tách rồi đặt riêng ô nếu cần.
+
+Mỗi phương thức dùng cùng Primary Art Direction §2.0 và reference nhân vật, outfit, bối cảnh. [Quy tắc đạo diễn CH-7](README.md#ch-7--quy-tắc-đạo-diễn-hình-ảnh-cho-cảnh-truyện)
 
 ---
 
@@ -23,12 +32,12 @@
 
 ### 2.0 Primary Art Direction — Cinematic master frame
 
-Dán block này vào từng prompt cảnh ZUP-01 và đính kèm master đã duyệt. Master chi phối nét mực, ánh sáng, chất liệu, độ trưởng thành của gương mặt và không khí. BP-14 là benchmark chất liệu bổ trợ. Khi cảnh chưa có master riêng, dùng master đã duyệt gần nhất về bối cảnh và ánh sáng, rồi ghi rõ ảnh đó trong brief.
+Dán block này vào từng prompt ZUP-01. Đính kèm [BP-14](visual-references/samples/ref-08_rooftop-want-some-company.jpg) trong mọi lượt tạo hoặc sửa ảnh, kể cả controlled edit, prop hoặc cảnh không có nhân vật. Dùng BP-14 cho nét mực, hạt giấy in, chất liệu và cách vẽ gương mặt. Dùng master theo cảnh cho bối cảnh, bố cục, nguồn sáng và continuity. Khi chưa có master riêng, dùng master đã duyệt gần nhất về bối cảnh và ánh sáng.
 
 ```text
 PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
 
-Use the supplied approved cinematic master frame as the primary authority for artistic rendering, lighting, material treatment, facial maturity and visual atmosphere. Create a premium contemporary urban graphic novel illustration that feels like a cinematic film still translated into traditional ink and professionally printed comic-book artwork. Match the master frame's artistic treatment across the whole image. Use character references for identity and costume and layout references for composition.
+Use the attached BP-14 image (ref-08_rooftop-want-some-company.jpg) as the mandatory visual authority for ZUP-01 ink, printed grain, material rendering and natural adult facial treatment. Create a premium contemporary urban graphic novel illustration that feels like a cinematic film still translated into traditional ink and professionally printed comic-book artwork. Match BP-14's artistic treatment across the whole image. Use the approved scene master for that scene's setting, composition, motivated lighting and continuity. Use the character references for identity and costume. Take no characters, dialogue, rooftop scenery or time of day from BP-14 unless the scene calls for them.
 
 INK AND LINEWORK
 Organic, expressive contours with natural line-weight variation. Use deep charcoal ink masses, delicate secondary lines, selective cross-hatching and fine stippling. Avoid uniformly heavy cartoon outlines and digitally perfect contours.
@@ -55,7 +64,7 @@ Modern flat digital cartoon rendering, generic anime aesthetics, vector-like out
 ### 2.1 Master Material & Rendering Style (`ZUP-01 — Tactile Ink & Print`)
 ```text
 Zodiac Urban Pop (ZUP-01) — Tactile Ink & Print Material Profile.
-Premium hand-inked contemporary urban graphic novel illustration with the tactile richness of professionally printed comic books (use the approved cinematic master frame as primary rendering authority, with BP-14 as a supporting material benchmark).
+Premium hand-inked contemporary urban graphic novel illustration with the tactile richness of professionally printed comic books (use the attached BP-14 as the required rendering reference and the approved scene master for scene continuity).
 Authentic organic ink contours with controlled line-weight variation, delicate secondary linework, selective cross-hatching, fine stippling and subtle printed halftone shading.
 Natural adult facial anatomy, individualized facial structures, emotionally nuanced expressions and believable human imperfections. Faces should feel hand-drawn, alive and character-specific rather than digitally perfected.
 Matte skin rendering with natural complexion variations, restrained highlights, subtle warm and cool undertones, and softly structured shadows. Preserve the character's canonical skin tone without excessive orange or pink saturation.
@@ -113,7 +122,7 @@ Toàn bộ dữ liệu `Layer 3–4` (**`visual`**, **`personality`**, **`acting
 
 ## 4. Visual QA Checklist (`9` Tiêu chí Nghiệm thu Ảnh sau khi Gen)
 
-Trước khi đưa bất kỳ ảnh mới nào vào sản xuất chính thức (`Mode A`, `Mode B` hoặc `Notebook`), đối chiếu trước với **master frame điện ảnh đã duyệt**, sau đó dùng **BP-14** làm benchmark chất liệu bổ trợ:
+Trước khi đưa bất kỳ ảnh mới nào vào sản xuất chính thức (`Mode A`, `Mode B` hoặc `Notebook`), đối chiếu nét mực, chất liệu, hạt giấy và cách vẽ gương mặt với **BP-14**, rồi kiểm bố cục, ánh sáng và continuity với **master frame của cảnh**:
 1. Nhân vật có đúng khuôn mặt canonical (`ZUP-01` & `AMN15_Character_Canon_v1.json`) không?
 2. Biểu cảm và tư thế có phản ánh đúng tính cách + acting direction của nhân vật không?
 3. Da có tự nhiên, matte và **không** bóng nhựa / cam gắt không?

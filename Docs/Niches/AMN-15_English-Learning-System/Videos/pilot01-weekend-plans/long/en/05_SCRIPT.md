@@ -148,3 +148,13 @@
 | Khớp `4` Phases `04 v1.2` (`~150s` thực tế) | ✅ | Giữ `100%` `B01–B08` (`205` từ `VO-L01..L03` đã thu) + bổ sung `B07b` (`34w`) & `B09` (`11w`) = **`250w`** |
 | Giữ `5/5` cụm `CK-01..CK-05` đúng nghĩa `SRC-556` & câu thu thật | ✅ | `CK-01` dùng đúng *"I ended up watching a whole show in my pajamas."* (`T06`) |
 | `0` lời dẫn Việt, `0` giọng thứ 3 | ✅ | Chỉ `Gemma (Jessica)` & `Cap (Mark)` xuyên suốt `4` Phase |
+
+## Chỉ đạo nhịp cho bản ráp thử Pilot 01
+
+Take hiện hành giữ nguyên câu chữ và giọng. Bàn đọc revision S04–S09 theo cue trong [storyboard §5.2](../06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Chừa khoảng đáp sau khi Cap đẩy tách, khi anh ngước mắt khỏi checklist, khi mở chợ và sau câu đùa ở cuối. Ngắt giữa ý trong câu theo giọng nhân vật. Lúc dựng, nghe đuôi take trước khi thêm khoảng giữ. Phiên bản thoại mở rộng cần bàn đọc bằng giọng và take tương ứng trước khi đo thời lượng.
+
+Voice Notebook phát cụm từ, rồi chừa thời gian nhìn nghĩa và ví dụ. Listen Again để khoảng xử lý sau mỗi câu và giữa hai lượt. Recall có thời gian đối chiếu khi đáp án đã hiện. Your Turn giữ khoảng tự nói và một nhịp sau đáp mẫu. [Pacing và cue chuyển phần](../06_VISUAL_STORYBOARD.md#56-nhịp-và-khoảng-thở-toàn-tập)
+
+### Final Pacing rehearsal · thoại mở rộng
+
+Bản dựng thử theo thoại từng cut của [storyboard §5.2](../06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09) và cue `FP01…FP60` của [timeline Final Pacing](timeline.final-pacing.json). Các mã thoại trong bảng kịch bản phía trên là baseline để so revision. Phần học theo ngữ cảnh mới: Gemma ăn mì và xem phim trong đồ ngủ, nên Recall cho *pretty chill* hỏi về tối thứ Sáu. Giữ đủ năm mục học và dẫn nguồn thoại mới cho replay và Recall trong bản thử.

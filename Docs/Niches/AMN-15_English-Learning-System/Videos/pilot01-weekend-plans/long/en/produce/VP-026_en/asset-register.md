@@ -75,3 +75,130 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-153 | `../../../../owner-review/storyboard-v2.9/layout-test/PhoneSix.jpg` | Pilot 01 S06 layout proof plate | In-house rehearsal only | 2026-12-08 |
 | VA-154 | `../../../../owner-review/storyboard-v2.9/layout-test/GemmaPayoff.jpg` | Pilot 01 S06 layout proof plate | In-house rehearsal only | 2026-12-08 |
 | VA-155 | `../../../../owner-review/storyboard-v2.9/layout-test/CapPayoff.jpg` | Pilot 01 S06 layout proof plate | In-house rehearsal only | 2026-12-08 |
+| VA-180 | `plates_render/pacing/TPL-02_01-context.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-181 | `plates_render/pacing/TPL-02_01-phrase.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-182 | `plates_render/pacing/TPL-02_01-meaning.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-183 | `plates_render/pacing/TPL-02_01-example.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-184 | `plates_render/pacing/TPL-02_02-context.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-185 | `plates_render/pacing/TPL-02_02-phrase.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-186 | `plates_render/pacing/TPL-02_02-meaning.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-187 | `plates_render/pacing/TPL-02_02-example.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-188 | `plates_render/pacing/TPL-02_03-context.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-189 | `plates_render/pacing/TPL-02_03-phrase.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-190 | `plates_render/pacing/TPL-02_03-meaning.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-191 | `plates_render/pacing/TPL-02_03-example.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-192 | `plates_render/pacing/TPL-02_04-context.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-193 | `plates_render/pacing/TPL-02_04-phrase.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-194 | `plates_render/pacing/TPL-02_04-meaning.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-195 | `plates_render/pacing/TPL-02_04-example.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-196 | `plates_render/pacing/TPL-02_05-context.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-197 | `plates_render/pacing/TPL-02_05-phrase.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-198 | `plates_render/pacing/TPL-02_05-meaning.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-199 | `plates_render/pacing/TPL-02_05-example.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+| VA-200 | `plates_render/pacing/TPL-06-reading.png` | Pilot 01 Notebook or Summary plate rendered with existing ZUP-01 presentation artwork for pacing | In-house | 2026-12-08 |
+
+## Final Pacing rehearsal
+
+| ID | Asset and file | Source | Licence | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| VA-201 | `../../../../assets/audio/lines/final-pacing/FP01.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-202 | `../../../../assets/audio/lines/final-pacing/FP02.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-203 | `../../../../assets/audio/lines/final-pacing/FP03.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-204 | `../../../../assets/audio/lines/final-pacing/FP04.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-205 | `../../../../assets/audio/lines/final-pacing/FP05.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-206 | `../../../../assets/audio/lines/final-pacing/FP06.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-207 | `../../../../assets/audio/lines/final-pacing/FP07.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-208 | `../../../../assets/audio/lines/final-pacing/FP08.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-209 | `../../../../assets/audio/lines/final-pacing/FP09.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-210 | `../../../../assets/audio/lines/final-pacing/FP10.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-211 | `../../../../assets/audio/lines/final-pacing/FP11.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-212 | `../../../../assets/audio/lines/final-pacing/FP12.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-213 | `../../../../assets/audio/lines/final-pacing/FP13.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-214 | `../../../../assets/audio/lines/final-pacing/FP14.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-215 | `../../../../assets/audio/lines/final-pacing/FP15.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-216 | `../../../../assets/audio/lines/final-pacing/FP16.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-217 | `../../../../assets/audio/lines/final-pacing/FP17.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-218 | `../../../../assets/audio/lines/final-pacing/FP18.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-219 | `../../../../assets/audio/lines/final-pacing/FP19.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-220 | `../../../../assets/audio/lines/final-pacing/FP20.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-221 | `../../../../assets/audio/lines/final-pacing/FP21.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-222 | `../../../../assets/audio/lines/final-pacing/FP22.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-223 | `../../../../assets/audio/lines/final-pacing/FP23.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-224 | `../../../../assets/audio/lines/final-pacing/FP24.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-225 | `../../../../assets/audio/lines/final-pacing/FP25.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-226 | `../../../../assets/audio/lines/final-pacing/FP26.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-227 | `../../../../assets/audio/lines/final-pacing/FP27.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-228 | `../../../../assets/audio/lines/final-pacing/FP28.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-229 | `../../../../assets/audio/lines/final-pacing/FP29.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-230 | `../../../../assets/audio/lines/final-pacing/FP30.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-231 | `../../../../assets/audio/lines/final-pacing/FP31.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-232 | `../../../../assets/audio/lines/final-pacing/FP32.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-233 | `../../../../assets/audio/lines/final-pacing/FP33.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-234 | `../../../../assets/audio/lines/final-pacing/FP34.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-235 | `../../../../assets/audio/lines/final-pacing/FP35.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-236 | `../../../../assets/audio/lines/final-pacing/FP36.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-237 | `../../../../assets/audio/lines/final-pacing/FP37.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-238 | `../../../../assets/audio/lines/final-pacing/FP38.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-239 | `../../../../assets/audio/lines/final-pacing/FP39.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-240 | `../../../../assets/audio/lines/final-pacing/FP40.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-241 | `../../../../assets/audio/lines/final-pacing/FP41.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-242 | `../../../../assets/audio/lines/final-pacing/FP42.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-243 | `../../../../assets/audio/lines/final-pacing/FP43.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-244 | `../../../../assets/audio/lines/final-pacing/FP44.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-245 | `../../../../assets/audio/lines/final-pacing/FP45.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-246 | `../../../../assets/audio/lines/final-pacing/FP46.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-247 | `../../../../assets/audio/lines/final-pacing/FP47.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-248 | `../../../../assets/audio/lines/final-pacing/FP48.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-249 | `../../../../assets/audio/lines/final-pacing/FP49.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-250 | `../../../../assets/audio/lines/final-pacing/FP50.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-251 | `../../../../assets/audio/lines/final-pacing/FP51.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-252 | `../../../../assets/audio/lines/final-pacing/FP52.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-253 | `../../../../assets/audio/lines/final-pacing/FP53.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-254 | `../../../../assets/audio/lines/final-pacing/FP54.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-255 | `../../../../assets/audio/lines/final-pacing/FP55.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-256 | `../../../../assets/audio/lines/final-pacing/FP56.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-257 | `../../../../assets/audio/lines/final-pacing/FP57.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-258 | `../../../../assets/audio/lines/final-pacing/FP58.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-259 | `../../../../assets/audio/lines/final-pacing/FP59.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-260 | `../../../../assets/audio/lines/final-pacing/FP60.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-261 | `../../../../assets/audio/lines/final-pacing/R04.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-262 | `../../../../assets/audio/lines/final-pacing/R05.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-263 | `../../../../assets/audio/lines/final-pacing/T16.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-264 | `../../../../assets/audio/lines/final-pacing/T17.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-265 | `../../../../assets/audio/lines/final-pacing/T18.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-266 | `../../../../assets/audio/lines/final-pacing/T19.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-267 | `../../../../assets/audio/lines/final-pacing/T20.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-268 | `../../../../assets/audio/lines/final-pacing/T21.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-269 | `../../../../assets/audio/lines/final-pacing/T22.mp3` | Pilot 01, ElevenLabs Jessica or Mark per VO manifest | In-house | 2026-12-08 |
+| VA-270 | `plates_render/final-pacing/TPL-02_03-context.png` | Pilot 01, Vidkit presentation render | In-house | 2026-12-08 |
+| VA-271 | `plates_render/final-pacing/TPL-02_03-example.png` | Pilot 01, Vidkit presentation render | In-house | 2026-12-08 |
+| VA-272 | `plates_render/final-pacing/TPL-02_03-meaning.png` | Pilot 01, Vidkit presentation render | In-house | 2026-12-08 |
+| VA-273 | `plates_render/final-pacing/TPL-02_03-phrase.png` | Pilot 01, Vidkit presentation render | In-house | 2026-12-08 |
+| VA-274 | `plates_render/final-pacing/TPL-03_03_pass_2_transcript.png` | Pilot 01, Vidkit presentation render | In-house | 2026-12-08 |
+| VA-275 | `plates_render/final-pacing/TPL-04_04_hold.png` | Pilot 01, Vidkit presentation render | In-house | 2026-12-08 |
+| VA-276 | `plates_render/final-pacing/TPL-04_04_question.png` | Pilot 01, Vidkit presentation render | In-house | 2026-12-08 |
+
+## S06 comic-page rehearsal
+
+| ID | Asset and file | Source | Licence | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| VA-277 | `plates_render/s06-comic-page/setup.jpg` | Layout and crops from Owner-supplied S06 artwork | In-house | 2026-12-08 |
+| VA-278 | `plates_render/s06-comic-page/inset-base.jpg` | Layout and crops from Owner-supplied S06 artwork | In-house | 2026-12-08 |
+| VA-279 | `plates_render/s06-comic-page/cap-down.jpg` | Layout and crops from Owner-supplied S06 artwork | In-house | 2026-12-08 |
+| VA-280 | `plates_render/s06-comic-page/cap-up.jpg` | Layout and crops from Owner-supplied S06 artwork | In-house | 2026-12-08 |
+| VA-281 | `plates_render/s06-comic-page/payoff.jpg` | Layout and crops from Owner-supplied S06 artwork | In-house | 2026-12-08 |
+| VA-282 | `plates_render/s06-comic-page/phone-inset.jpg` | Layout and crops from Owner-supplied S06 artwork | In-house | 2026-12-08 |
+| VA-283 | `plates_render/s06-comic-page/phone-scroll.jpg` | Layout and crops from Owner-supplied S06 artwork | In-house | 2026-12-08 |
+
+## Acting and timing proofs
+
+| ID | Asset and file | Source | Licence | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| VA-284 | `../../../../owner-review/pacing-pass/art-04-01-door-phone-down.png` | ImageGen for Pilot 01 using BP-14 and opening masters | In-house, preview | 2026-12-09 |
+| VA-285 | `../../../../owner-review/pacing-pass/art-04-01-sofa-bun-match.png` | ImageGen for Pilot 01 using BP-14, the doorway candidate and MF-04B | In-house, preview | 2026-12-09 |
+| VA-286 | `../../../../owner-review/pacing-pass/art-06-01-phone-turn.png` | ImageGen for Pilot 01 using BP-14 and approved café art | In-house, preview | 2026-12-09 |
+| VA-287 | `../../../../owner-review/pacing-pass/art-06-02-cap-looks-up.png` | ImageGen for Pilot 01 using BP-14 and the matched Cap sheet | In-house, preview | 2026-12-09 |
+| VA-288 | `../../../../assets/images/final-pacing/art-06-02-exhibit-two-shot.png` | ImageGen for Pilot 01 using BP-14 and approved café art | In-house | 2026-12-09 |
+| VA-289 | `../../../../assets/images/final-pacing/art-06-02-deal-two-shot.png` | ImageGen controlled edit of the exhibit two-shot, reviewed by Owner | In-house | 2026-12-09 |
+| VA-290 | `../../../../assets/images/final-pacing/art-07-01-gallery-arrival.png` | ImageGen for Pilot 01 using BP-14 and gallery continuity artwork | In-house | 2026-12-09 |
+| VA-291 | `../../../../assets/audio/sfx/opening-city-atmosphere.mp3` | Owner-delivered ElevenLabs Sound Effects from the opening ambience library | In-house | 2026-12-09 |

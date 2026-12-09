@@ -95,9 +95,13 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
-- **Owner review v2.10:** Đã chốt hướng sáng tạo và dựng [S04–S09 và animatic toàn tập bằng take hiện có](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#bản-dựng-thử-v210). Chờ lấy pose và giọng mới theo manifest, bàn đọc bằng giọng, rồi cập nhật episode-learning và kiểm lại timing trên bản ráp có diễn xuất mới. QG-6 vẫn mở.
+- **Bản nối S04–S05 (2026-12-09).** Đã render [bản đêm sang sáng và gọn thoại café](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/pilot01-s04-s05-night-to-morning.mp4). Timeline Final Pacing qua lint, đã ráp S04, S06 và khung tới gallery. Còn take Leo `FP-LEO01`, tích hợp S07b–S09, kiểm cả tập trên điện thoại và Human Gate. Tiếp theo nhận take Leo, khóa nhịp tại mặt tiền rồi nối phần truyện còn lại.
 
-- **Storyboard v2.10:** Đã ghi panel, cue và source còn thiếu cho S04–S09. [Owner review và render thử S06](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#bản-thử-s06). Tiếp tục từ bàn đọc revision, take và artwork thiếu; full animatic v2.10 và QG-6 còn mở.
+- **Pacing & Breathing Room:** Đã dựng [animatic toàn tập và mốc QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/pilot01-pacing-animatic.mp4) bằng take hiện có. Chờ Owner xem/nghe trên điện thoại, bàn đọc và take thoại revision. QG-6 còn mở.
+
+- **Owner review v2.10:** Đã chốt hướng sáng tạo và dựng [S04–S09 và animatic toàn tập bằng take hiện có](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/storyboard-v2.10/pilot01-directorial-rehearsal.mp4). Chờ lấy pose và giọng mới theo manifest, bàn đọc bằng giọng, rồi cập nhật episode-learning và kiểm lại timing trên bản ráp có diễn xuất mới. QG-6 vẫn mở.
+
+- **Storyboard v2.10:** Đã ghi panel, cue và source còn thiếu cho S04–S09. [Owner review và render thử S06](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/storyboard-v2.9/s06-layout-test.mp4). Tiếp tục từ bàn đọc revision, take và artwork thiếu; full animatic v2.10 và QG-6 còn mở.
 
 - **Review storyboard v2.6:** Đã dựng [MP4 animatic toàn tập và hồ sơ kiểm](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/storyboard-v2.6/ANIMATIC-QC.md). Còn kiểm nghe/xem trên điện thoại, artwork diễn xuất và Foley theo cut; QG-6 chưa đóng. Bước tiếp theo là duyệt nhịp animatic và bổ sung pose theo storyboard.
 
@@ -106,3 +110,5 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 - **Unchecked criteria:** Khi ráp tiếp phần truyện, kiểm lại timing, độ rõ thoại và phụ đề trên thiết bị thật cho bản mới.
 - **Gate:** Owner đã duyệt hướng motion trên bản B của opening. [Bằng chứng và phạm vi duyệt](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md#owner-duyệt-hướng-chuyển-động).
 - **Next action:** Dùng opening có viền đã chốt làm mốc. Áp dụng [CH-7 · Quy tắc đạo diễn cảnh truyện](../../../../Docs/Niches/AMN-15_English-Learning-System/Channel/README.md#ch-7--quy-tắc-đạo-diễn-hình-ảnh-cho-cảnh-truyện) khi dựng và review phần truyện còn lại theo cổng hiện hành của EPIC-042.
+
+- **Final Pacing (2026-12-08).** Bản Long 07:31.57 dùng 60 lượt thoại mới S04–S09 và take mới cho Recall/Your Turn. Tiếp theo nghe xem liền trên điện thoại theo VQ-13…16 và bổ sung artwork ở §6.2b. Cổng QG-6 còn mở. [MP4 và mốc kiểm](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#83-bản-ráp-và-bằng-chứng)

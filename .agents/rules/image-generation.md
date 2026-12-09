@@ -16,7 +16,7 @@ Instead of generating an image, prepare a ready-to-run **Image Generation Brief*
    - Background requirement (`SOLID PURE WHITE #FFFFFF` for character/prop cutouts; `16:9` widescreen with no characters/text for backgrounds)
    - Negative constraints (no chibi, no text/watermarks/borders, no third-party logos `C1`).
 
-Với **AMN-15 / ZUP-01**, đưa nguyên khối **Primary Art Direction — Cinematic Tactile Ink & Print** vào mỗi prompt và liệt kê master frame điện ảnh đã duyệt trong ảnh đính kèm. Xem [ZUP-01 Prompt Kit §2.0](../../Docs/Niches/AMN-15_English-Learning-System/Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md).
+Với **AMN-15 / ZUP-01**, đưa nguyên khối **Primary Art Direction — Cinematic Tactile Ink & Print** vào mỗi prompt và luôn đính kèm [BP-14 rooftop](../../Docs/Niches/AMN-15_English-Learning-System/Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) làm chuẩn mỹ thuật, kể cả khi sửa ảnh. Đính master cảnh để giữ bố cục, ánh sáng có nguồn và continuity. Theo CH-7, chọn **Comic Page Generation**, **Individual Shot Generation** hoặc **Master Frame + Controlled Edit** theo cut. Output Comic Page được phép có nhiều ô, viền và gutter để tách; output shot lẻ hoặc edit khóa tỷ lệ, crop và viền theo bố cục dùng thật. [ZUP-01 Prompt Kit](../../Docs/Niches/AMN-15_English-Learning-System/Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md#11-output-contract-theo-cách-tạo-artwork)
 
 ## 3. Allowed Local Image Processing
 Once the Owner provides the generated image (or when working from existing repository reference assets), the assistant **may** use Python (`Pillow`, `OpenCV`) locally for deterministic post-processing:

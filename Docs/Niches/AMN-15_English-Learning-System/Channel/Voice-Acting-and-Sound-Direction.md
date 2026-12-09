@@ -48,3 +48,7 @@ Mọi AI viết kịch bản hoặc xuất khối thoại cho `AMN-15` phải tu
 1. **Điều khiển khoảng lặng bằng timeline dựng video:** Không phụ thuộc hoàn toàn vào audio tag của TTS để tạo khoảng lặng dài. Hãy tách riêng từng lượt thoại (`vo_<nhân_vật>.mp3`) và đặt khoảng lặng chính xác trên timeline của `vidkit` / `CVLS`.
 2. **Đo thời lượng thực tế sau khi tạo voice:** Thời lượng beat trong kịch bản ban đầu chỉ là ước lượng; ngay khi có file voice thật, phải đo `duration` thực tế (`ffprobe`) và cập nhật lại bảng nhịp trước khi dựng cảnh.
 3. **Phối hợp đa lớp âm thanh:** Mỗi cảnh phải lập bảng `Sound Direction` rõ `3` cột (*Thời điểm · Âm thanh · Ý đồ*), khớp chặt với biểu cảm, `SFX`, ngắt `BGM` và khoảng giữ hình cho khán giả bật cười.
+
+## Khoảng nghỉ khi chỉ đạo và ráp thoại
+
+Giữ giọng đã duyệt của từng nhân vật. Gemma có thể nói nhanh ở đỉnh hào hứng rồi nhẹ lại khi lắng nghe. Cap giữ nhịp gọn, bình tĩnh và để deadpan có phản ứng kế tiếp. Lời dẫn học tập ngắt giữa các đơn vị kiến thức. Trong một take, ngắt ý theo cú pháp và diễn xuất. Giữa hai take, để nhân vật nghe, tiếp nhận và đáp, rồi trừ khoảng im có sẵn ở hai đầu khỏi mốc khoảng nghỉ cần dựng. Giữ ambience hoặc để im theo chủ ý từng beat. [Quy tắc nhịp AMN-15](README.md#nhịp-và-khoảng-thở-trong-toàn-tập)

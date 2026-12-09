@@ -68,7 +68,7 @@ Cue sau opening đã cập nhật ở §3.2.
 
 ### 3.2. Cue theo cut — S04–S09
 
-Các cue ở mục này mô tả timeline đã dùng take cũ. Định hướng v2.10 nằm trong [storyboard §5.5](06_VISUAL_STORYBOARD.md#55-đường-cong-âm-thanh-v210). Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
+Các cue ở mục này mô tả timeline đã dùng take cũ. Định hướng dựng hiện hành nằm trong [storyboard §5.5](06_VISUAL_STORYBOARD.md#55-đường-cong-âm-thanh). Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
 
 - **S04a–c · Từ hụt hẫng đến thư thái.** Sau đuôi “works”, đưa mưa `SFX-04` vào và nối qua match cut khi thấy bộ đồ ngủ. Giữ mưa rất nhẹ dưới `T04` (2,603 s). Dùng tiếng cười trong take nếu có; tránh BGM báo trước nét cười. Để mưa lắng khi sang sáng.
 - **S05a–d · Hai người gặp lại.** `SFX-05` dẫn từ mặt tiền vào bàn. Tiếng tách nhẹ ở khoảng trống trước lời xin lỗi nếu take nền phù hợp. `T05` (4,238 s) rồi `T06` (5,030 s); giữ nền ổn định qua cả hai. Khoảng im sau “pretty chill” dành cho Cap nhẹ nhõm. Tiếng giấy dẫn sang `S06a`.
@@ -102,3 +102,15 @@ Giữ ba take Gemma đầu và bốn take thoại qua điện thoại từ bản
 | Gemma đáp | Giữ khoảng nghỉ điện thoại và phần đuôi câu. File thoại của hai nhân vật dùng nguyên take đã giao. |
 
 [Chỉ đạo và lớp hình theo shot](../owner-review/opening-directors-cut/motion-direction.md)
+
+## Pacing pass trên bản ráp Pilot 01
+
+Các khoảng nền, thoại và Foley ở bản ráp mới lấy từ [timeline pacing](en/timeline.pacing.json). Kiểm khoảng im đầu và cuối take trước khi đặt mốc nghe. Dàn khoảng nghỉ theo ba vị trí cần bảo vệ: room tone và phản ứng trong truyện, nhịp nghe không có thông tin mới trong chương học, và lúc ổn định sau chuyển chương. Notebook chỉ đọc cụm trên take sẵn, nghĩa và ví dụ có khoảng tĩnh để đọc. Summary giữ nhạc nhẹ, CTA chờ tới End Screen. [Mốc thử theo chương](06_VISUAL_STORYBOARD.md#56-nhịp-và-khoảng-thở-toàn-tập)
+
+## Final Pacing · micro pacing và chuyển chương
+
+- **Thoại thật quyết định điểm cắt.** Mỗi lượt S04–S09 có một cue `FP`. Dùng khoảng nghỉ trước câu deadpan, nhịp bắt ý giữa hai câu Cap, phản ứng đọc biển và nhịp chờ trước câu hỏi về kem. Giữ tiếng môi trường thấp dưới lời. Dữ liệu nghe–nhìn sẽ quyết định chỉnh tiếp.
+- **Chuyển Story → Notebook.** Giữ wide sau câu cuối của Cap. Tiếng trang báo đổi hoạt động. Trang đầu có khoảng nhận diện riêng trước khi cụm đầu xuất hiện với voice.
+- **Lời học.** Câu Recall mới có ngắt nhóm ý và gắn đúng bối cảnh. Kiểm từ âm cuối câu hỏi tới reveal. Với POV, tách cửa sổ tự nói khỏi lúc nhân vật hỏi và lúc lời mẫu vào. Giữ đoạn đọc lại sau câu mẫu.
+- **Bằng chứng.** [Timeline Final Pacing](en/timeline.final-pacing.json) · [Take và nguồn](en/05b_VOICE_PRODUCTION.md#4-final-pacing--take-mới-s04s09-và-phần-học) · [QC theo timecode trong storyboard](06_VISUAL_STORYBOARD.md#83-bản-ráp-và-bằng-chứng).
+- **S04 → S05 · Đêm sang sáng.** Giữ hình sofa sau FP01, mưa rút và chừa khoảng lặng. Cắt sang mặt tiền với phố buổi sáng, chừa lời chào `FP-LEO01`, rồi dùng chuông cửa để đổi sang room tone quán. Thoại cà phê FP02–03 bắt đầu trong quán. Từ đó nối thẳng FP08, FP09, FP12 rồi FP14 để sang đoạn checklist. Lời Leo chờ take riêng.

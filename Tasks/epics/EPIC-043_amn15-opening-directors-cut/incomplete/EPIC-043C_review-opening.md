@@ -6,7 +6,7 @@
 **Readiness:** Ready — Đã có MP4, hash, checklist QC và dấu mốc Owner duyệt hướng motion B.
 **Risk:** 🟡 — Hình tĩnh đẹp nhưng trải nghiệm có tiếng chưa đạt.
 **Size:** S
-**Source:** [Tiêu chí Owner trong brief](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#5-trình-bản-nghe-nhìn-để-duyệt-hướng)
+**Source:** [QC opening đã chốt](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/QC.md)
 **Epic:** [EPIC-043](../README.md)
 **Gate:** De-risk
 **Depends on:** [043B](EPIC-043B_render-opening.md).
