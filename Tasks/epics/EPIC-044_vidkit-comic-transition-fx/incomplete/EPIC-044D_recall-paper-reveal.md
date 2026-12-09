@@ -3,67 +3,76 @@
 **Status:** 🔵 Backlog\
 **Task type:** Execution\
 **Reasoning demand:** High\
-**Readiness:** Blocked — Hoàn thành task phụ thuộc và cập nhật DoR trước khi chạy.\
-**Risk:** 🟡\
+**Readiness:** Ready\
+**Risk:** 🟡 — peel có thể làm dịch chữ hoặc lộ đáp án sớm\
 **Size:** M\
 **Source:** [EPIC-044](../README.md)\
 **Epic:** [EPIC-044](../README.md)\
 **Gate:** Implement\
-**Depends on:** A
+**Depends on:** [044A](../completed/EPIC-044A_design-fx-contract.md) (done)
 
 ## 1. Context and problem
 
 ### 1.1 Context
+TR-32: câu hỏi, hold ổn định, rồi paper peel hoặc ink reveal đáp án, giữ đọc, lật card kế; không đếm ngược.
 
-Dùng mục tiêu và ràng buộc trong [Epic](../README.md). Xử lý đúng một phần bàn giao để kết quả có thể tái hiện độc lập.
-
-### 1.2 Core problem
-
-Chuyển cảnh Recall phải giấu đáp án và bảo toàn nhịp tự nhớ.
+### 1.2 Core problems (PRB-1, PRB-2...)
+| ID | Problem statement | Root cause / Failure mode | Affects |
+| :--- | :--- | :--- | :--- |
+| PRB-1 | Chưa biết cấu hình có sẵn có đủ để reveal đáp án đúng cue mà không dịch chữ. | Chưa có A/B trên khung Recall. | [EPIC-044 README](../README.md) §2 |
 
 ### 1.3 Required inputs
-
-- **Authoritative** Contract 044A và [TR-32 trong storyboard](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md).
-- **Reference** [FX README](../../../../tools/vidkit/docs/fx/README.md).
+| Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
+| :--- | :--- | :--- | :--- |
+| [comic.md](../../../../tools/vidkit/docs/modules/comic.md) | §4.6 | Authoritative | 2026-12-09, contract 044A |
+| [VK-170](../../../../tools/vidkit/docs/modules/comic.md) | §4.5 `split_keys` | Reference | HEAD đầu task |
+| [Storyboard Pilot 01](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md) | §5.7 TR-32 | Reference | cue sheet v2.14 |
+| [Vidkit code rules](../../../../.agents/rules/vidkit-code-rules.md) | §1 to §6 | Authoritative | 2026-12-09 |
 
 ### 1.4 Scope
+- **In-scope:** Fixture hai ảnh (câu hỏi, đáp án) với `diagonal_split` `split_keys` làm peel 6–10 khung rồi hold; kiểm đáp án chỉ hiện sau cue; ghi quyết định tích hợp; API opt-in chỉ khi có giới hạn.
+- **Out-of-scope:** Thay renderer, thêm gói thư viện, tạo hoặc sinh lại artwork (chỉ ảnh tổng hợp bằng Pillow cho fixture), sửa timeline production (thuộc [044F](EPIC-044F_migrate-pilot-timeline.md)).
+- **Invariants to preserve:** Timeline cũ dựng ra từng điểm ảnh như trước; mỗi tệp tối đa 400 dòng, mỗi hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; mọi `VK-nn` loại B có test nêu tên; khóa mới vào danh mục khóa (`VK-98`); lỗi có `fix`.
 
-- **In-scope** Recall mở đáp án đúng lúc và giữ đủ thời gian đọc.
-- **Out-of-scope** Thay renderer hoặc mở rộng phạm vi ngoài các cue trong epic.
-- **Invariants to preserve** Tương thích mặc định của timeline cũ, artwork canon, giọng và khoảng học. Dùng project mẫu để kiểm; giao timeline production cho 044F.
-
-## 2. Evaluation criteria
-
-- **CR-1** Mỗi tiêu chí dưới đây có bằng chứng truy nguyên được theo revision và fixture hoặc baseline.
+## 2. Evaluation criteria (CR-1, CR-2...)
+| ID | Criterion | Target & Measurement | Addresses |
+| :--- | :--- | :--- | :--- |
+| CR-1 | Đáp án chỉ hiện sau cue | khung trước cue không chứa điểm ảnh của ảnh đáp án | PRB-1 |
+| CR-2 | Chữ không dịch | vùng chữ đáp án giống từng điểm ảnh sau peel | PRB-1 |
 
 ## 3. Acceptance criteria
-
-- [ ] (CR-1) Đáp án được che hoàn toàn trước cue; không có giọng đọc đáp án hay tín hiệu âm tiết lộ trước.
-- [ ] (CR-1) Có clip A/B và hướng dẫn áp dụng; nếu có API mới, kèm test alpha, đầu/cuối và lỗi tham số.
+- [ ] 1. (CR-1) Có fixture peel đúng cue và hold đủ thời gian đọc.
+- [ ] 2. (CR-2) Ghi cấu hình dùng được hoặc API opt-in kèm lý do; test qua JSON nếu có API.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-
-Dùng contract 044A, chạy qua đường JSON thông thường và kiểm từ bản render.
+- **Locked option / approach:** Dùng `diagonal_split` với `split_keys` (`VK-170`) làm peel; chỉ thêm API nếu fixture chỉ ra giới hạn.
+- **Rationale:** Tái dùng đường có sẵn trước (tiêu chí rẽ nhánh D).
+- **Decision / authority reference:** [EPIC-044 README](../README.md) §2 (phạm vi do Owner chốt) và contract [comic.md §4.6](../../../../tools/vidkit/docs/modules/comic.md).
 
 ### 4.2 Execution plan
-
-1. Dựng một mục Recall. A dùng reveal hiện có, B thử peel ngắn bằng cover/mask với typography còn chỉnh được. Giữ nguyên response hold, cue đáp án và khoảng đọc.
-2. Kiểm hình và âm ngay trước cue, trong reveal và sau settle. Nếu compositing hiện có đáp ứng, bàn giao cấu hình. Nếu thiếu capability đã tái hiện và peel cải thiện cue, triển khai FX opt-in theo contract. Nếu B làm rối hoặc giảm khả năng đọc, giữ reveal đã kiểm.
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | `tools/vidkit/tests/integration/project/` (fixture mới) | dựng project Recall: hold, peel, hold | project chạy được |
+| 2 | `video-frame --at` | khung trước, giữa, sau cue | bằng chứng CR-1, CR-2 |
+| 3 | `docs/USAGE.md`, `comic.md` §4.6 | JSON mẫu và quyết định | tài liệu |
+| 4 | (chỉ nếu giới hạn) `vidkit/comic/` | API opt-in và test | test qua |
 
 ### 4.3 Conditional handling and stop conditions
-
-Ghi rõ phần còn thiếu khi fixture/baseline không tái hiện được. Giữ phương án đang chạy cho cue bị ảnh hưởng và tiếp tục phần độc lập. Nếu thay đổi phải sửa contract, trả về 044A trước khi triển khai phần phụ thuộc.
+- **Conditional handling:** Nếu cấu hình sẵn có làm dịch chữ, ghi giới hạn và thêm API opt-in; vẫn giữ `TPL-04`.
+- **Stop conditions:** Dừng và ghi vào Resume khi: contract 044A mâu thuẫn với code (trả về 044A, không tự sửa); phải thêm gói thư viện; một thay đổi làm đổi pixel của fixture legacy ngoài ý muốn.
 
 ## 5. Output
-
-Fixture Recall, clip A/B và tài liệu. Code/test chỉ phát sinh nếu cần theo contract.
+| File or place | Change |
+| :--- | :--- |
+| `tools/vidkit/tests/`, `docs/` | fixture, ví dụ JSON, quyết định |
+| (nếu cần) `vidkit/comic/` | API opt-in |
 
 ## 6. Verification
-
 | AC | Check method | Expected result | Evidence | Actual result |
-| --- | --- | --- | --- | --- |
-| CR-1 | Kiểm từng frame quanh cue và nghe cả khoảng tự trả lời; `video-build --lint-only --json`; chạy module FX/project nếu đổi code | Đạt các mục §3 và có đầu vào chạy lại được | Chờ thực thi | Chưa chạy |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | `video-frame --at` trên fixture | đáp án chỉ hiện sau cue | Chờ thực thi | Not done |
+| 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` | test qua | Chờ thực thi | Not done |
 
-- **Independent review** Đối chiếu lại trong 044E.
+- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](EPIC-044E_verify-and-handoff.md).

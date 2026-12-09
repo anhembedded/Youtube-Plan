@@ -73,7 +73,7 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [EPIC-041](epics/EPIC-041_vidkit-timeline-json/README.md) | `vidkit` dựng từ một `timeline.json` đọc và sửa tay được: track, giây tường minh, khung `0..1`; mỗi câu một tệp (PRO-013, D-211..D-213) | ✅ Done (2026-12-05) | Xong toàn bộ (`7/7`); dọn mã mồ côi còn lại ở TASK-026 |
 | [EPIC-042](epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | `AMN-15`: Hệ sinh thái `3` sản phẩm hoàn chỉnh (*Main Video 8 phần + Companion Booklet + Passive Listening*), Shared Design System & `PRO-014` Comic Motion trên `Pilot 01` ([D-214](../Docs/Decisions/D-214_accept-pro014-to-pro017-amn15-complete-pilot01-ecosystem.md)) | 🟡 In progress (`4/8`) | `EPIC-042A..D` Done; `EPIC-042E..G` trên `codex/amn15-pilot01`: đã dựng `3` sản phẩm Pilot 01 v2 và `Round 2 Independent Per-Second Review PASS`; opening tách sang [EPIC-043](epics/EPIC-043_amn15-opening-directors-cut/README.md) trước khi tiếp tục `F/G` |
 | [EPIC-043](epics/EPIC-043_amn15-opening-directors-cut/README.md) | AMN-15: một video Opening Director’s Cut `S00–S03` có tiếng để Owner duyệt hướng | 🟡 In progress (`1/3`) | 043A Done: animatic và prompt; 043B chờ hình/âm |
-| [EPIC-044](epics/EPIC-044_vidkit-comic-transition-fx/README.md) | Vidkit dynamic comic và chuyển cảnh theo hành động cho Pilot 01 | 🔵 Planned (0/6, 044A Ready) | Chốt contract Vidkit, sau đó mới tích hợp timeline |
+| [EPIC-044](epics/EPIC-044_vidkit-comic-transition-fx/README.md) | Vidkit dynamic comic và chuyển cảnh theo hành động cho Pilot 01 | 🟡 In progress (1/6, 044B–D Ready) | Chốt contract Vidkit, sau đó mới tích hợp timeline |
 
 ## Standalone tasks
 

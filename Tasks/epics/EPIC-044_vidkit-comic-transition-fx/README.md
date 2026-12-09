@@ -1,6 +1,6 @@
 # EPIC-044 — Vidkit hỗ trợ dynamic comic và chuyển cảnh theo hành động
 
-- **Status:** 🔵 Planned (0/6, 044A Ready)
+- **Status:** 🟡 In progress (1/6, 044B–D Ready)
 - **Origin:** Owner yêu cầu viết epic để chat khác triển khai FX Vidkit, sau đó cập nhật timeline Pilot theo API đã bàn giao.
 - **North star:** [Storyboard Pilot 01, §5.7 Cue sheet](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md).
 - **Phases:** Bỏ Charter riêng vì Owner đã chốt phạm vi. Bỏ Discover riêng vì bản dựng hiện tại và code cho phép tái hiện trực tiếp. Kiểm rủi ro trong 044A, 044C và 044D. 044A chốt contract trước khi các task implementation chuyển Ready.
@@ -25,10 +25,10 @@
 
 | ID | Nội dung và loại task | Phụ thuộc | Risk | Trạng thái |
 | --- | --- | --- | --- | --- |
-| [044A](incomplete/EPIC-044A_design-fx-contract.md) | Chốt contract FX và ca tái hiện (Design · High) | — | 🟡 | 🔵 Planned (Ready) |
-| [044B](incomplete/EPIC-044B_panel-local-placement.md) | Inset giữ đúng bố cục nội dung khi di chuyển (Execution · High) | A | 🟡 | 🔵 Planned (Blocked) |
-| [044C](incomplete/EPIC-044C_motivated-occlusion.md) | Cửa hoặc cột che hình để chuyển cảnh đúng trục (Execution · High) | A | 🟡 | 🔵 Planned (Blocked) |
-| [044D](incomplete/EPIC-044D_recall-paper-reveal.md) | Recall mở đáp án đúng lúc và giữ đủ thời gian đọc (Execution · High) | A | 🟡 | 🔵 Planned (Blocked) |
+| [044A](completed/EPIC-044A_design-fx-contract.md) | Chốt contract FX và ca tái hiện (Design · High) | — | 🟡 | ✅ Done (2026-12-09) |
+| [044B](incomplete/EPIC-044B_panel-local-placement.md) | Inset giữ đúng bố cục nội dung khi di chuyển (Execution · High) | A | 🟡 | 🔵 Planned (Ready) |
+| [044C](incomplete/EPIC-044C_motivated-occlusion.md) | Cửa hoặc cột che hình để chuyển cảnh đúng trục (Execution · High) | A | 🟡 | 🔵 Planned (Ready) |
+| [044D](incomplete/EPIC-044D_recall-paper-reveal.md) | Recall mở đáp án đúng lúc và giữ đủ thời gian đọc (Execution · High) | A | 🟡 | 🔵 Planned (Ready) |
 | [044E](incomplete/EPIC-044E_verify-and-handoff.md) | API, ví dụ JSON và clip mẫu đã kiểm trên main (Review · Medium) | B, C, D | 🟡 | 🔵 Planned (Blocked) |
 | [044F](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Timeline Pilot 01 chạy bằng API đã bàn giao (Execution · High) | E | 🟡 | 🔵 Planned (Blocked) |
 
@@ -52,3 +52,4 @@ Phát triển renderer mới, hệ audio bus mới, regenerate artwork, skeletal
 ## Notes
 
 - **2026-12-10** — Tạo epic và đặt 044A Ready.
+- **2026-12-09** — 044A xong: contract `VK-175..176` và tiêu chí rẽ nhánh C/D ở `comic.md` §4.6; 044B–D Ready.

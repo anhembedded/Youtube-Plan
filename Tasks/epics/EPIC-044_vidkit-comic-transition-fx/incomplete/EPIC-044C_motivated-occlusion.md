@@ -3,68 +3,77 @@
 **Status:** 🔵 Backlog\
 **Task type:** Execution\
 **Reasoning demand:** High\
-**Readiness:** Blocked — Hoàn thành task phụ thuộc và cập nhật DoR trước khi chạy.\
-**Risk:** 🟡\
+**Readiness:** Ready\
+**Risk:** 🟡 — matte đúng trục có thể chưa có; có thể giữ cut\
 **Size:** M\
 **Source:** [EPIC-044](../README.md)\
 **Epic:** [EPIC-044](../README.md)\
 **Gate:** Implement\
-**Depends on:** A
+**Depends on:** [044A](../completed/EPIC-044A_design-fx-contract.md) (done)
 
 ## 1. Context and problem
 
 ### 1.1 Context
+Cue TR-09 và TR-23 cho phép che hình bằng cửa hoặc cột nếu có matte và đúng trục, nếu không thì giữ cut theo âm.
 
-Dùng mục tiêu và ràng buộc trong [Epic](../README.md). Xử lý đúng một phần bàn giao để kết quả có thể tái hiện độc lập.
-
-### 1.2 Core problem
-
-Wipe có sẵn chạy theo mép màn hình. Cảnh cần vật thể thực che điểm cắt đúng lúc.
+### 1.2 Core problems (PRB-1, PRB-2...)
+| ID | Problem statement | Root cause / Failure mode | Affects |
+| :--- | :--- | :--- | :--- |
+| PRB-1 | Chưa biết cấu hình có sẵn có đủ để một tiền cảnh có alpha che hình qua điểm cắt. | Chưa có A/B trên cùng thoại và cue âm. | [EPIC-044 README](../README.md) §2 |
 
 ### 1.3 Required inputs
-
-- **Authoritative** Contract 044A và [TR-09/TR-23 trong storyboard](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md).
-- **Reference** [Danh mục FX](../../../../tools/vidkit/docs/fx/KEYS.md).
+| Input path | Section / Scope | Role (Authoritative / Reference) | Baseline / Effective version |
+| :--- | :--- | :--- | :--- |
+| [comic.md](../../../../tools/vidkit/docs/modules/comic.md) | §4.6 | Authoritative | 2026-12-09, contract 044A |
+| [timeline v2.14](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/timeline.dynamic-editing.v2.14-slow-holds.json) | cue TR-09, TR-23 | Reference | v2.14 |
+| [transitions.py](../../../../tools/vidkit/vidkit/fx/impl/transitions.py) | `Wipe` | Reference | HEAD đầu task |
+| [Storyboard Pilot 01](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md) | §5.7 TR-09, TR-23 | Reference | cue sheet v2.14 |
+| [Vidkit code rules](../../../../.agents/rules/vidkit-code-rules.md) | §1 to §6 | Authoritative | 2026-12-09 |
 
 ### 1.4 Scope
+- **In-scope:** Fixture tổng hợp (Pillow): hai ảnh và một tiền cảnh alpha giả cột; dựng A (hard cut) và B (tiền cảnh qua điểm cắt) bằng cấu hình có sẵn; ghi quyết định tích hợp; API opt-in chỉ khi có giới hạn tái hiện được.
+- **Out-of-scope:** Thay renderer, thêm gói thư viện, tạo hoặc sinh lại artwork (chỉ ảnh tổng hợp bằng Pillow cho fixture), sửa timeline production (thuộc [044F](EPIC-044F_migrate-pilot-timeline.md)).
+- **Invariants to preserve:** Timeline cũ dựng ra từng điểm ảnh như trước; mỗi tệp tối đa 400 dòng, mỗi hàm tối đa 40 dòng; lớp trừu tượng ở `contracts/`, cài đặt ở `impl/`; mọi `VK-nn` loại B có test nêu tên; khóa mới vào danh mục khóa (`VK-98`); lỗi có `fix`.
 
-- **In-scope** Cửa hoặc cột che hình để chuyển cảnh đúng trục.
-- **Out-of-scope** Thay renderer hoặc mở rộng phạm vi ngoài các cue trong epic.
-- **Invariants to preserve** Tương thích mặc định của timeline cũ, artwork canon, giọng và khoảng học. Dùng project mẫu để kiểm; giao timeline production cho 044F.
-
-## 2. Evaluation criteria
-
-- **CR-1** Mỗi tiêu chí dưới đây có bằng chứng truy nguyên được theo revision và fixture hoặc baseline.
+## 2. Evaluation criteria (CR-1, CR-2...)
+| ID | Criterion | Target & Measurement | Addresses |
+| :--- | :--- | :--- | :--- |
+| CR-1 | Tiền cảnh phủ kín vùng đổi hình ở khung cắt | Kiểm bằng `video-frame --join`: không còn điểm ảnh của cảnh cũ lộ ở khung cắt | PRB-1 |
+| CR-2 | Điểm cắt đúng cue âm | Lệch tối đa 1 khung | PRB-1 |
 
 ## 3. Acceptance criteria
-
-- [ ] (CR-1) Có clip hoặc fixture chứng minh occlusion trên foreground, đối chiếu cut với cùng thoại và cue âm.
-- [ ] (CR-1) Ghi rõ cấu hình dùng được, giới hạn tái hiện và quyết định tích hợp; nếu có API mới, kèm test qua JSON.
+- [ ] 1. (CR-1) Có clip hoặc khung chứng minh occlusion trên foreground và đối chiếu với cut cùng thoại và cue âm.
+- [ ] 2. (CR-2) Ghi cấu hình dùng được, giới hạn, quyết định tích hợp; nếu có API mới thì có test qua JSON.
 
 ## 4. Approach
 
 ### 4.1 Selected solution
-
-Dùng contract 044A, chạy qua đường JSON thông thường và kiểm từ bản render.
+- **Locked option / approach:** Thử cấu hình sẵn có trước: tiền cảnh alpha bằng `comic-motion` `slide_in` hoặc `keys` của lớp, nền cut cứng theo âm; chỉ thêm API nếu fixture chỉ ra giới hạn.
+- **Rationale:** Tiêu chí rẽ nhánh C trong contract; tránh thêm API khi cấu hình đủ.
+- **Decision / authority reference:** [EPIC-044 README](../README.md) §2 (phạm vi do Owner chốt) và contract [comic.md §4.6](../../../../tools/vidkit/docs/modules/comic.md).
 
 ### 4.2 Execution plan
-
-1. Dựng A/B cho một cue. A là hard cut theo âm, B dùng foreground và matte theo hướng chuyển động thật, thử group/mask/keyframes hiện có.
-2. Nếu clip đạt bằng cấu hình hiện có, bàn giao JSON và hướng dẫn đăng ký matte. Nếu code hiện tại có giới hạn tái hiện được và B có giá trị kể chuyện, hoàn thiện API opt-in theo contract. Kiểm alpha, timing chồng lớp và hành vi khi thiếu matte.
-3. Nếu source không phù hợp hoặc B kém hơn cut, giữ cut cho Pilot và ghi nguồn/matte cần bổ sung nếu có. Dùng fixture dành riêng cho bằng chứng kỹ thuật.
+| Step | Target file or object | Action | Expected result |
+| :--- | :--- | :--- | :--- |
+| 1 | `tools/vidkit/tests/integration/project/` (fixture mới) | dựng project A (cut) và B (tiền cảnh) | hai project chạy được |
+| 2 | `video-frame --join` | so khung quanh điểm cắt | bằng chứng CR-1, CR-2 |
+| 3 | `tools/vidkit/docs/USAGE.md`, `comic.md` §4.6 | ghi JSON mẫu, cách đăng ký matte, quyết định | tài liệu |
+| 4 | (chỉ nếu giới hạn) `vidkit/comic/` | API opt-in và test | test qua |
 
 ### 4.3 Conditional handling and stop conditions
-
-Ghi rõ phần còn thiếu khi fixture/baseline không tái hiện được. Giữ phương án đang chạy cho cue bị ảnh hưởng và tiếp tục phần độc lập. Nếu thay đổi phải sửa contract, trả về 044A trước khi triển khai phần phụ thuộc.
+- **Conditional handling:** Nếu B kém hơn cut hoặc không có matte đúng trục thì giữ cut cho Pilot và ghi matte cần bổ sung.
+- **Stop conditions:** Dừng và ghi vào Resume khi: contract 044A mâu thuẫn với code (trả về 044A, không tự sửa); phải thêm gói thư viện; một thay đổi làm đổi pixel của fixture legacy ngoài ý muốn.
 
 ## 5. Output
-
-Clip A/B, cấu hình và tài liệu. Code/test chỉ phát sinh nếu giới hạn đã được xác nhận theo contract.
+| File or place | Change |
+| :--- | :--- |
+| `tools/vidkit/tests/`, `docs/` | fixture, ví dụ JSON, quyết định |
+| (nếu cần) `vidkit/comic/` | API opt-in |
 
 ## 6. Verification
-
 | AC | Check method | Expected result | Evidence | Actual result |
-| --- | --- | --- | --- | --- |
-| CR-1 | Xem clip theo frame tại điểm che/mở; `video-build --lint-only --json` với project mẫu; chạy module FX/project nếu đổi code | Đạt các mục §3 và có đầu vào chạy lại được | Chờ thực thi | Chưa chạy |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | `video-frame --join` trên fixture | tiền cảnh che kín ở khung cắt | Chờ thực thi | Not done |
+| 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` | test qua | Chờ thực thi | Not done |
 
-- **Independent review** Đối chiếu lại trong 044E.
+- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](EPIC-044E_verify-and-handoff.md).

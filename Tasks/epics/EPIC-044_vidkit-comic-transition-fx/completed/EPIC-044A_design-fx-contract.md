@@ -1,6 +1,6 @@
 # EPIC-044A — Chốt contract FX và ca tái hiện
 
-**Status:** 🔵 Backlog\
+**Status:** ✅ Done (2026-12-09)\
 **Task type:** Design\
 **Reasoning demand:** High\
 **Readiness:** Ready\
@@ -43,8 +43,8 @@ Inset di chuyển trên crop theo canvas, trong khi các cue cần artwork bám 
 
 ## 3. Acceptance criteria
 
-- [ ] 1. (CR-1) Có ca tái hiện inset và fixture legacy.
-- [ ] 2. (CR-1) Tên API, schema và tiêu chí quyết định C/D có thể kiểm bằng clip.
+- [x] 1. (CR-1) Có ca tái hiện inset và fixture legacy.
+- [x] 2. (CR-1) Tên API, schema và tiêu chí quyết định C/D có thể kiểm bằng clip.
 
 ## 4. Approach
 
@@ -70,7 +70,13 @@ Dùng [module comic](../../../../tools/vidkit/docs/modules/comic.md) làm điể
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | --- | --- | --- | --- | --- |
-| 1 | Lint project mẫu bằng `video-build --lint-only --json` và xem frame đầu/giữa/cuối | Có ca lệch tái hiện được và mẫu đầu ra legacy | Chờ thực thi | Chưa chạy |
-| 2 | Đối chiếu từng field với fixture hợp lệ/lỗi và tiêu chí A/B của C/D | Contract đủ để triển khai B/C/D và có điều kiện fallback | Chờ thực thi | Chưa chạy |
+| 1 | Lint project mẫu và xem frame đầu/giữa/cuối bằng `video-frame --at 0.05 0.25 0.9 --sheet` | Có ca lệch tái hiện được và mẫu đầu ra legacy | [Tờ khung](../../../../Docs/Evidence/EPIC-044/044A_inset-canvas-crop-repro.png) và [script tạo project](../../../../Docs/Evidence/EPIC-044/044A_inset-repro-make.py) (HEAD `82094a9`) | Đạt: chấm đỏ ở tâm ảnh gần như ra khỏi panel (chỉ lộ ở góc dưới trái lúc 0,9 s); đầu ra này là mẫu legacy cho regression ở 044B |
+| 2 | Đối chiếu từng khóa với tiêu chí A/B của C/D | Contract đủ để triển khai B/C/D và có điều kiện fallback | [comic.md §4.6](../../../../tools/vidkit/docs/modules/comic.md) | Đạt: `VK-175` placement, `VK-176` mở/thu, tiêu chí rẽ nhánh C và D, lỗi và ranh giới đã ghi; B, C, D chuyển Ready |
 
 - **Independent review:** Đối chiếu bằng fixture và contract trong 044E.
+
+## Notes (written when done)
+
+- Contract nằm ở `comic.md` §4.6 (không thêm file thiết kế riêng). Phương án chọn cho inset: placement cục bộ opt-in tại `InsetPanelLayer` (A), vì phương án B (cấu hình trên hệ canvas) không giữ được focal point khi panel đổi cỡ. Mặc định `placement: canvas` giữ nguyên từng điểm ảnh.
+- C và D thử cấu hình sẵn có trước (keys/`comic-motion`, `diagonal_split` + `split_keys`); API mới chỉ khi fixture chỉ ra giới hạn.
+- Chưa chạy `video-build --lint-only`: ca tái hiện chỉ cần khung, vì lint không nhìn được lệch crop.

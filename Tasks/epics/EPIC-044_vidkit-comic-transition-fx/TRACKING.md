@@ -1,7 +1,7 @@
 # EPIC-044 — Tracking
 
 - **Epic:** [EPIC-044](README.md)
-- **Status:** 🔵 Planned
+- **Status:** 🟡 In progress
 - **Target completion:** Chưa có hạn chốt. Gantt thể hiện thứ tự và thời lượng dự kiến.
 
 ## 1. Schedule
@@ -29,10 +29,10 @@ gantt
 
 | ID | Task | Delivery | Risk | Status |
 | --- | --- | --- | --- | --- |
-| 044A | [Chốt contract FX và ca tái hiện](incomplete/EPIC-044A_design-fx-contract.md) | Vidkit handoff | 🟡 | 🔵 Planned (Ready) |
-| 044B | [Inset giữ đúng bố cục nội dung khi di chuyển](incomplete/EPIC-044B_panel-local-placement.md) | Vidkit handoff | 🟡 | 🔵 Planned (Blocked) |
-| 044C | [Cửa hoặc cột che hình để chuyển cảnh đúng trục](incomplete/EPIC-044C_motivated-occlusion.md) | Vidkit handoff | 🟡 | 🔵 Planned (Blocked) |
-| 044D | [Recall mở đáp án đúng lúc và giữ đủ thời gian đọc](incomplete/EPIC-044D_recall-paper-reveal.md) | Vidkit handoff | 🟡 | 🔵 Planned (Blocked) |
+| 044A | [Chốt contract FX và ca tái hiện](completed/EPIC-044A_design-fx-contract.md) | Vidkit handoff | 🟡 | ✅ Done (2026-12-09) |
+| 044B | [Inset giữ đúng bố cục nội dung khi di chuyển](incomplete/EPIC-044B_panel-local-placement.md) | Vidkit handoff | 🟡 | 🔵 Planned (Ready) |
+| 044C | [Cửa hoặc cột che hình để chuyển cảnh đúng trục](incomplete/EPIC-044C_motivated-occlusion.md) | Vidkit handoff | 🟡 | 🔵 Planned (Ready) |
+| 044D | [Recall mở đáp án đúng lúc và giữ đủ thời gian đọc](incomplete/EPIC-044D_recall-paper-reveal.md) | Vidkit handoff | 🟡 | 🔵 Planned (Ready) |
 | 044E | [API, ví dụ JSON và clip mẫu đã kiểm trên main](incomplete/EPIC-044E_verify-and-handoff.md) | Vidkit handoff | 🟡 | 🔵 Planned (Blocked) |
 | 044F | [Timeline Pilot 01 chạy bằng API đã bàn giao](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Pilot candidate | 🟡 | 🔵 Planned (Blocked) |
 

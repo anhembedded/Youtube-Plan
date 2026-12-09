@@ -143,6 +143,37 @@ flowchart TB
 
 ---
 
+### 4.6 Hợp đồng inset theo hệ tọa độ panel và chuyển cảnh có động cơ (`EPIC-044`, `VK-175..176`)
+
+**Ca tái hiện (044A, HEAD `82094a9`).** Ảnh thường 640x360 (lưới + chấm đỏ ở tâm), lớp `comic-panel` `kind: "inset"` polygon `[0.55,0.1]–[0.95,0.5]`, `enter_offset [0.2,0]`, `enter_seconds 0.5`. Kết quả ([khung 0,05 / 0,25 / 0,9 s](../../../Docs/Evidence/EPIC-044/044A_inset-canvas-crop-repro.png), tạo bằng [`044A_inset-repro-make.py`](../../../Docs/Evidence/EPIC-044/044A_inset-repro-make.py)): `_draw_polygon_panel` kéo cả ảnh ra cỡ canvas rồi mới cắt bằng mặt nạ, nên panel chỉ là lỗ nhìn vào ảnh đăng ký theo canvas: chủ thể ở tâm ảnh nằm ngoài panel (chấm đỏ chỉ hiện ở góc dưới trái lúc 0,9 s) và lưới trượt theo mặt nạ thay vì đi cùng panel. Đúng cơ chế mà các cue TR-20/TR-24 phải né bằng ảnh đã đăng ký sẵn theo canvas.
+
+**Hợp đồng placement (`VK-175`, opt-in, mặc định không đổi).** Thêm khóa vào `comic-panel` `kind: "inset"`:
+
+| Khóa | Kiểu, mặc định | Nghĩa |
+| :--- | :--- | :--- |
+| `placement` | `"canvas"` (mặc định) \| `"panel"` | `canvas`: hành vi cũ, từng điểm ảnh y như trước. `panel`: ảnh cắt theo khung bao của polygon tại thời điểm `t` |
+| `focal` | `[fx, fy]` trong `[0,1]`, mặc định `[0.5,0.5]` | điểm của ảnh được giữ ở tâm khung bao panel (rồi kẹp để ảnh luôn phủ kín khung bao) |
+| `zoom` | số `>= 1`, mặc định `1` | phóng to thêm trên cỡ phủ kín (cover) |
+
+Với `placement: "panel"`: tỉ lệ ảnh không đổi (một hệ số cho cả hai chiều), ảnh luôn phủ kín khung bao, mặt nạ polygon và viền vẽ sau cùng nên vẫn trên cùng và không méo. Panel di chuyển hoặc đổi cỡ thì ảnh đi cùng nó, `focal` giữ nguyên vị trí tương đối trong panel. Lỗi (`ComicError` kèm `fix`): `placement` lạ, `focal` ngoài `[0,1]`, `zoom < 1`.
+
+**Hợp đồng hình học mở/thu (`VK-176`, cộng thêm, mặc định không đổi).** Cùng `kind: "inset"`:
+
+| Khóa | Kiểu, mặc định | Nghĩa |
+| :--- | :--- | :--- |
+| `enter_scale` | số `> 0`, mặc định `1` | hệ số cỡ polygon quanh trọng tâm lúc bắt đầu `enter_seconds` (mở từ nhỏ); về `1` theo `SmoothStep` |
+| `exit_seconds` | số `>= 0`, mặc định `0` | đoạn cuối của `span` panel thu lại |
+| `exit_offset` | `[dx, dy]`, mặc định `[0,0]` | độ lệch cuối theo phần khung (như `enter_offset`) |
+| `exit_scale` | số `> 0`, mặc định `1` | hệ số cỡ cuối quanh trọng tâm |
+
+Nội suy `SmoothStep` như lúc vào; `enter` và `exit` chồng nhau thì `exit` thắng sau `span.end - exit_seconds`. Kiểm bằng khung `video-frame --at` đầu/giữa/cuối và `video-frame --info` (hộp `bounds`).
+
+**Tiêu chí rẽ nhánh cho C và D (cấu hình có sẵn trước, API mới sau).**
+- *C, che hình có động cơ (cửa hoặc cột, TR-09, TR-23):* thử trước bằng cấu hình sẵn có: lớp ảnh tiền cảnh có alpha chạy qua điểm cắt bằng `keys` (VK-130) hoặc `comic-motion` `slide_in`, nền là cut cứng theo âm. Đạt khi (1) ở khung cắt tiền cảnh phủ kín vùng đổi hình (kiểm bằng `video-frame --join`), (2) điểm cắt lệch không quá 1 khung so với cue âm, (3) tiền cảnh không che mặt đang nói. Nếu đạt: bàn giao JSON mẫu và cách đăng ký matte, không thêm API. Nếu một giới hạn tái hiện được (không chồng lớp qua cảnh, mất alpha) và clip chứng minh B hơn cut: thêm API opt-in qua `comic-panel`. Nếu không có matte đúng trục hoặc B kém hơn cut: giữ cut, ghi matte cần bổ sung.
+- *D, Recall mở đáp án (TR-32):* thử trước `comic-panel` `kind: "diagonal_split"` với `split_keys` (VK-170) làm paper peel 6–10 khung, hold đủ thời gian đọc. Đạt khi đáp án chỉ hiện sau cue, giữ nguyên chỗ đọc sau cuộc peel và không dịch chữ. Không đạt thì ghi giới hạn và thêm API opt-in; vẫn giữ nguyên `TPL-04`.
+
+**Ranh giới.** Mọi thứ trên thuộc `comic` (lớp) và `project` (nối JSON); `core`, `scene`, `fx` không đổi. Không đổi renderer, không thêm gói thư viện. Khóa mới đi vào danh mục khóa `fx_keys_comic.py` (`VK-98`).
+
 ## 5. Giản đồ `Character Bundle` (`Docs/Niches/<niche>/Channel/characters/<id>/`)
 Mỗi thư mục nhân vật gồm đúng `3` tệp JSON tường minh + `1` thư mục ảnh tham chiếu:
 1. `profile.json`: `schema_version`, `char_id`, `display_name`, `height_cm`, `heads_tall`, `footwear_cm`, `palette` (đối tượng `{tên_màu: [R, G, B]}`), `ref_plates` (mảng đường dẫn tương đối tới `ref_plates/*.png|jpg`).
