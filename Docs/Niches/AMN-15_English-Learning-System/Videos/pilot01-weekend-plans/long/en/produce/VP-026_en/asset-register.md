@@ -202,3 +202,44 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-289 | `../../../../assets/images/final-pacing/art-06-02-deal-two-shot.png` | ImageGen controlled edit of the exhibit two-shot, reviewed by Owner | In-house | 2026-12-09 |
 | VA-290 | `../../../../assets/images/final-pacing/art-07-01-gallery-arrival.png` | ImageGen for Pilot 01 using BP-14 and gallery continuity artwork | In-house | 2026-12-09 |
 | VA-291 | `../../../../assets/audio/sfx/opening-city-atmosphere.mp3` | Owner-delivered ElevenLabs Sound Effects from the opening ambience library | In-house | 2026-12-09 |
+
+## Dynamic editing candidates
+
+| ID | Asset and file | Source | Licence | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| VA-292 | `../../../../assets/images/final-pacing/art-07-01-gallery-halt.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-293 | `../../../../assets/images/final-pacing/art-07-01-gemma-checks-phone.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-294 | `../../../../assets/images/final-pacing/art-07-01-gemma-reads-sign.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-295 | `../../../../assets/images/final-pacing/art-07-01-cap-across-street.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-296 | `../../../../assets/images/final-pacing/art-08-01-market-across-street.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-297 | `../../../../assets/images/final-pacing/art-08-01-page.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-298 | `../../../../assets/images/final-pacing/art-08-01-cap-notices-pottery.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-299 | `../../../../assets/images/final-pacing/art-08-02-mug-handle-insert.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-300 | `../../../../assets/images/final-pacing/art-08-02-mug-set-down.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-301 | `../../../../assets/images/final-pacing/art-08-02-cap-mug-reaction.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-302 | `../../../../assets/images/final-pacing/art-08-02-print-page.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-303 | `../../../../assets/images/final-pacing/art-08-02-print-acquired.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-304 | `../../../../owner-review/pacing-pass/art-09-01-walking-checklist.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-305 | `../../../../owner-review/pacing-pass/art-09-02-callback-anchor.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-306 | `../../../../owner-review/pacing-pass/art-09-02-rear-wide.png` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-307 | `../../../../assets/images/final-pacing/dynamic-editing/night-glass.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-308 | `../../../../assets/images/final-pacing/dynamic-editing/morning-glass.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-309 | `../../../../assets/images/final-pacing/dynamic-editing/gemma-pottery.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-310 | `../../../../assets/images/final-pacing/dynamic-editing/phone-lit.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-311 | `../../../../assets/images/final-pacing/dynamic-editing/phone-pocket.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-312 | `../../../../assets/images/final-pacing/dynamic-editing/phone-release.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-313 | `../../../../assets/images/final-pacing/dynamic-editing/gemma-ice.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-314 | `../../../../assets/images/final-pacing/dynamic-editing/cap-ice.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-315 | `../../../../assets/images/final-pacing/dynamic-editing/gemma-idea.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-316 | `../../../../assets/images/final-pacing/dynamic-editing/cap-fair.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
+| VA-317 | `../../../../assets/audio/sfx/dynamic-editing/amb1-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
+| VA-318 | `../../../../assets/audio/sfx/dynamic-editing/amb2-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
+| VA-319 | `../../../../assets/audio/sfx/dynamic-editing/amb3-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
+| VA-320 | `../../../../assets/audio/sfx/dynamic-editing/market-reveal-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
+| VA-321 | `../../../../assets/audio/sfx/dynamic-editing/s05-street-bed-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
+| VA-322 | `../../../../assets/images/final-pacing/dynamic-editing/tr20-market-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |
+| VA-323 | `../../../../assets/images/final-pacing/dynamic-editing/tr21-grip-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |
+| VA-324 | `../../../../assets/images/final-pacing/dynamic-editing/tr22-mug-down-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |
+| VA-325 | `../../../../assets/images/final-pacing/dynamic-editing/tr24-phone-lit-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |
+| VA-326 | `../../../../assets/images/final-pacing/dynamic-editing/tr24-phone-pocket-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |
+| VA-327 | `../../../../assets/images/final-pacing/dynamic-editing/tr24-phone-release-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |

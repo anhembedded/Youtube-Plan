@@ -2,7 +2,7 @@
 
 - **Bản xem:** [MP4 có thoại, nhạc, SFX và phụ đề English](pilot01-animatic.mp4). Thời lượng 4:19.933, 960×540, 30 fps, 39.4 MB, SHA-256 rút gọn `809789ca8b24`.
 - **Đầu vào:** Opening Owner đã duyệt `32e8bd363310` làm đoạn đầu đến 0:45.50. Dùng cùng nội dung hình/tiếng, đổi cỡ và mã hóa lại để ghép. Phần sau dựng bằng Vidkit từ [timeline animatic](../../long/en/timeline.animatic.json) và take thoại hiện có. Timeline tính từ S04. Khi đọc timecode, cộng 45.50 s để đối chiếu MP4.
-- **Đối chiếu:** [Storyboard v2.7](../../long/06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09) · [Cue chuyển phần](../../long/06_VISUAL_STORYBOARD.md#54-cue-chuyển-phần-toàn-tập) · [Audio Design](../../long/06b_AUDIO_DESIGN.md#33-cầu-âm-giữa-các-phần-của-animatic-v27).
+- **Đối chiếu:** [Storyboard v2.7](../../long/06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09) · [Cue chuyển phần](../../long/06_VISUAL_STORYBOARD.md#54-cue-chuyển-phần-toàn-tập--chapter-choreography) · [Audio Design](../../long/06b_AUDIO_DESIGN.md#33-cầu-âm-giữa-các-phần-của-animatic-v27).
 
 ## Các điểm chuyển trong MP4
 

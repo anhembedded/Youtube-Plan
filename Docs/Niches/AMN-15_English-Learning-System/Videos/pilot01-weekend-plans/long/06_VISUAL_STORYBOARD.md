@@ -3,15 +3,15 @@
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 30 fps` · `vidkit.timeline` + `vidkit.comic` + `Presentation CLI` (`TPL-01..08`, `PL-01`, `BK-01..06`)
 - **Ngách:** `AMN-15_English-Learning-System`
-- **Ngày sửa đổi:** `2026-12-08`
-- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.13` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
+- **Ngày sửa đổi:** `2026-12-09`
+- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.14` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái:** 🟡 Revision thiết kế production v2.13: phân nhóm gen ảnh, diễn xuất theo trạng thái và mapping dựng. Final Pacing v2.12 (07:31.57) là baseline đã được báo cáo, chưa render revision này. Opening D giữ nguyên. QG-6 mở. [Final Pacing Pass](#8-bản-dựng-final-pacing-và-qc)
-- **Phạm vi:** Director’s Beat Sheet `S00–S09` và Dialogue & Character Performance Pass cho `S04–S09`. Thời lượng do table read và nhịp diễn quyết định.
+- **Trạng thái:** 🟡 v2.14 — Đã dựng candidate toàn tập và reel A/B. Opening D là baseline đã duyệt. QG-6 mở, chờ xem nghe cả tập và duyệt trên điện thoại.
+- **Phạm vi:** Toàn Long, S00–S10 và TPL-01..08; chuyển cảnh, panel choreography, sound design, BGM, chapter presentation. Không áp nhịp Long một cách máy móc lên PL-01 hoặc Booklet.
 
-> **Revision v2.13 (đề xuất để Owner duyệt).** Giữ nguyên thoại Final Pacing, năm CK, mỹ thuật ZUP-01, cấu hình ElevenLabs và Opening D. Thay chỉ đạo tạo ảnh và dựng S04–S09; không đánh dấu asset mới, capability hay QC là hoàn thành. Các link repo, hash và số đo §8 là bằng chứng lịch sử do bản v2.12 cung cấp.
+> **Revision v2.14 (Owner feedback: chuyển cảnh và âm thanh nhàm chán).** Nâng cấp dựng phim và đạo diễn âm nhạc, không chỉ thay ảnh. Giữ thoại hiện hành trong file Owner gửi, pickup Leo đang chờ take, năm CK, BP-14/ZUP-01, character canon và cấu hình ElevenLabs. Opening D giữ nguyên bản approved; mọi thử nghiệm opening xuất A/B riêng. §5.7 là cue sheet điều khiển chuyển cảnh mới; §5.5 là score & sound design; §6.2d mapping theo phiên bản này. Số liệu, hash và link §3/§8 là bằng chứng lịch sử, không xác nhận v2.14 đã chạy. Các mã TR/MUS/FX mới là mã thiết kế nội bộ, chưa phải preset, source file hoặc asset đã có.
 
-> **Creative principle:** Make the comic feel alive, even when nothing is moving. Chọn trang comic, shot lẻ hoặc master + controlled edit theo mục đích của cut. BP-14 khóa mỹ thuật ZUP-01. Master đã duyệt giữ bố cục, ánh sáng và continuity từng cảnh.
+> **Creative principle:** Make the comic feel alive, even when nothing is moving. Animate the storytelling, not just the pictures. Dynamic means contrast, discovery and rhythmic variation, not constant motion. Chọn trang comic, shot lẻ hoặc master + controlled edit theo mục đích của cut. BP-14 khóa mỹ thuật ZUP-01. Master đã duyệt giữ bố cục, ánh sáng và continuity từng cảnh.
 
 ---
 
@@ -67,6 +67,14 @@ Hình và âm vẫn có thể bổ trợ nhau: một biểu cảm tĩnh, trạng
 
 ---
 
+### 1.5. Editing grammar — Cinematic Animated Graphic Novel
+
+- Dựng từ sự thay đổi ý định, thông tin, cảm xúc và nhịp nhạc. Không mặc định mỗi câu thoại = một ảnh, hoặc mỗi cảnh = một hard cut/crossfade. Hard cut và khoảng tĩnh vẫn là công cụ chủ đạo khi cần hài, hụt hẫng, đọc mặt hoặc học.
+- Chọn một chuyển động chính ở mỗi beat: panel intrusion/expansion/collapse, match on action, graphic match, eyeline reveal, foreground occlusion, rhythmic montage, parallax, ink matte, paper fold/page turn hoặc audio-led cut (J/L-cut). Không xếp nhiều FX chỉ để khoe kỹ thuật. Không generic whoosh trên mọi panel.
+- Nhịp chuyển có attack → travel → settle; khung giữ đủ để đọc. Tốc độ khởi điểm: pop/reaction 4–8 frame; panel reveal 8–16 frame; chapter/occlusion 15–30 frame tại 30 fps, thử theo hành động thật. Các mốc không phải giới hạn hoặc quota. Không ép transition lên âm tiết CK.
+- Kiểm đầu/giữa/cuối, không kéo méo mặt, crop mất tay, nhân bản nhân vật ngoài ý đồ hoặc lật trục. Giữ chữ trên mặt giấy/đạo cụ đúng phối cảnh. Không skeletal animation, không morph mặt, không mouth-flapping; không zoom lặp thay diễn xuất.
+- Thiết kế trước khi xét kho. Tạo lại artwork, mask, matte hoặc source audio nếu chất lượng yêu cầu. Không lấy asset reuse/chi phí làm lý do đơn giản hóa. Mọi capability chưa kiểm chứng ghi rõ GAP, triển khai và test hoặc chọn giải pháp đạt cùng dụng ý.
+
 ## 2. Reference Pack & Continuity Lock (`BP-20`)
 
 ### 2.1. Reference đầu vào
@@ -121,7 +129,7 @@ Mỗi ảnh approved ghi lại ref IDs, tên output, revision, outfit ID, điể
 - **Đồng bộ mỹ thuật với BP-14.** [Gemma hạ điện thoại ở cửa](../owner-review/pacing-pass/art-04-01-door-phone-down.png), [khung sofa tiếp nối](../owner-review/pacing-pass/art-04-01-sofa-bun-match.png) và [Gemma xoay điện thoại ở quán](../owner-review/pacing-pass/art-06-01-phone-turn.png) đã được đưa vào [timeline Final Pacing](en/timeline.final-pacing.json) sau lượt duyệt video thử. S04 chuyển từ hụt hẫng sang tận hưởng. S06 nối khung xoay điện thoại với trang comic và checklist đã có.
 - **Bản thử có tiếng.** [S04 — match cut, 5,47 giây](../owner-review/pacing-pass/pilot01-s04-match-cut-test.mp4) đặt FP01 sau cú cắt và dẫn mưa vào cùng cảnh sofa. [S06 — checklist và deadpan, 22,43 giây](../owner-review/pacing-pass/pilot01-s06-checklist-timing-test.mp4) dùng FP15–21, ambience quán, khung mở và cận Cap mới cùng inset checklist của bản thử trước.
 - **Bản ráp nối cảnh.** [S04 đến đầu S07, bản đối chiếu](../owner-review/pacing-pass/pilot01-s04-s07-integration.mp4) đặt hai đoạn thử trong ngữ cảnh và nối qua khung bước tới gallery. [Bản sửa S04–S05, 34,13 giây](../owner-review/pacing-pass/pilot01-s04-s05-night-to-morning.mp4) dùng timeline Final Pacing đã gọn thoại, có khoảng lặng khi mưa tắt rồi mới mở mặt tiền sáng thứ Bảy. Kiểm hình và tiếng ở 720p30. Leo giữ vị trí ở cửa, [câu chào chờ thu](en/05b_VOICE_PRODUCTION.md#s05a--pickup-leo-ở-cửa-quán).
-- **Phần truyện còn lại.** Tạo artwork và Foley theo [prompt sản xuất](#62c-prompt-sản-xuất--artwork-và-foley-final-pacing), sau đó ráp lại truyện và đối chiếu thoại với Notebook, Listen Again và Recall.
+- **Việc tiếp theo v2.14.** Triển khai TR-01..36 (§5.7), musical score/SFX (§5.5), kiểm nguồn mới nhất rồi dựng A/B các điểm trọng yếu. Tạo artwork/Foley/transition pickup theo §6.2c nếu cần; đồng bộ Audio Design, asset register và timeline theo §6.4. Giữ thoại/learning content; không dùng file này như bằng chứng đã render.
 - **Nguồn dùng khi dựng.** [Asset register](en/produce/VP-026_en/asset-register.md) · [Audio Design](06b_AUDIO_DESIGN.md) · [Voice Production](en/05b_VOICE_PRODUCTION.md) · [Dữ liệu học dùng chung](../episode-learning.json).
 
 ## 4. Các phần học và kết tập
@@ -266,10 +274,11 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Gemma.** Tò mò, biểu cảm, hào hứng, biết ứng biến và quan tâm. Nói theo dòng suy nghĩ, tự trêu mình, phản ứng nhanh với Cap. Chừa nhịp khi sự háo hức rơi xuống hoặc nảy trở lại.
 - **Cap.** Quan sát trước khi đáp, nói gọn, quan tâm qua hành động và giữ vẻ nghiêm túc khi đùa. Cho anh tự chọn dừng ở quầy gốm. Hai người là bạn trưởng thành, cùng có sáng kiến và biết hưởng ứng nhau. [Gemma và Cap trong Character Bible](../../../Channel/Zodiac-Universe_Character-Bible.md)
 - **Continuity.** Gemma dùng cùng checklist trên điện thoại từ bàn café đến gallery và lúc rời chợ. Nhận diện qua vỏ máy, màu giao diện và ô triển lãm đứng đầu; không dùng bảng lịch giấy ở các cut mới. Vị trí cuộn poster và tay cầm máy phải ăn khớp trước và sau cú cất.
-- **Quy ước bố cục.** Tỷ lệ vùng ghi theo canvas 16:9, từ trái hoặc trên. Giữ viền ngoài theo opening D. Cạnh ô và đường trượt chỉ đi qua nền, áo hoặc đạo cụ. Kiểm mắt, miệng và cằm ở đầu, giữa và cuối reveal. Mốc theo cue là điểm thử, khóa theo take sau khi bàn đọc. [Đường cong âm thanh và cue](#55-đường-cong-âm-thanh)
+- **Quy ước bố cục.** Tỷ lệ vùng ghi theo canvas 16:9, từ trái hoặc trên. Giữ viền ngoài theo opening D. Cạnh ô và đường trượt chỉ đi qua nền, áo hoặc đạo cụ. Kiểm mắt, miệng và cằm ở đầu, giữa và cuối reveal. Mốc theo cue là điểm thử, khóa theo take sau khi bàn đọc. [Đường cong âm thanh và cue](#55-musical-score--sound-design--the-corner-stories)
 - **Năm cụm học.** Opening tiếp tục mang `CK-03` “something came up” và `CK-04` “take a rain check”. `CK-01` “ended up” và `CK-02` “pretty chill” xuất hiện khi kể tối thứ Sáu. `CK-05` “play it by ear” là lời đề nghị của Cap rồi trở thành callback của Gemma. Giữ tiếng Anh tự nhiên A2–B1.
 
 #### `S04a` · `B03` · Căn hộ sau cuộc gọi
+- **Editing & sound cue · `TR-06` (v2.14).** Sau dư âm cuộc gọi, panel Cap rút khỏi bố cục nếu đang split; Gemma chiếm khung. Kính tối xuất hiện như insert thời gian, mưa chỉ vào khi kính đêm lộ. Không bắt buộc transition mới nếu bản match cut đã đạt. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Giữ toàn khung cạnh cửa từ sau “works” đến khi Gemma nhìn lên vì nghĩ tới mì. Sau lượt tự nói, cửa sổ tối hơn mở thành inset ở trái trên, rộng khoảng một phần tư trang; tiếng mưa chỉ vào cùng khung kính đêm. Giữ mặt Gemma ở phải, rồi reset vào match cut.
 - **Diễn xuất và góc máy.** Wide tĩnh, cửa sổ trái. Gemma hạ điện thoại, nhìn bộ đồ đi chơi, vai chùng xuống. Khi mắt bắt gặp sofa, cô ngẩng nhẹ như vừa nghĩ ra cách cứu buổi tối.
 - **Nhịp hình–âm.** Để “works” lắng. Gemma hạ máy, liếc bộ đồ rồi nhìn sofa. Để hình tự kể, giữ room tone. Đêm xuống và đèn phố lên ở inset cửa kính trước khi nghe mưa.
@@ -277,6 +286,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Wide tĩnh, giữ khoảng trống ở cửa. Khi cửa sổ tối hơn và đèn phố đã lên, inset kính mới có mưa và phản chiếu lạnh. Đây là dấu hiệu thời gian sau khi cuộc gọi đã kết thúc.
 
 #### `S04b` · `B03` · Đổi tối thứ Sáu bằng một cut
+- **Editing & sound cue · `TR-07` (v2.14).** Match cứng ở búi tóc (không dissolve mặt), tương phản outfit/ánh sáng; inset bát chỉ khi cần đọc hành động. Một pluck ấm thử sau reveal, không lấp khoảng nhận ra gag. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Match búi tóc từ khung đứng sang trang sofa rộng khoảng hai phần ba bên phải. Ô mưa ở trái giữ một nhịp; ô bát mì thấp bên trái chen vào khi đặt bát. Hai ô chỉ chồng nền/trang giấy. Khi Gemma yên vị, bỏ hai ô nhỏ và mở sofa ra toàn khung và cho hình kể gag trước lời duy nhất ở S04c.
 - **Diễn xuất và góc máy.** Match cut từ Gemma đứng khép vai sang Gemma cuộn chân trên sofa trong đồ ngủ, vẫn giữ búi tóc. Giữ đầu và búi tóc gần cùng điểm trên màn hình để mắt nhận ra thay đổi trang phục và trạng thái.
 - **Nhịp hình–âm.** Giữ búi tóc, góc đầu và vị trí mắt qua match cut. Đổi đồ đi chơi sang đồ ngủ và bát mì sát ngực. Chừa một nhịp cho người xem tự bắt được miếng hài; tiếng đặt bát và mưa đủ dẫn mắt.
@@ -284,7 +294,8 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Tiếp mưa ở kính sau sofa. Hơi bốc từ miệng bát, ánh TV dịu hướng từ màn hình. Dùng match cut ở tóc; giữ hình khi người xem nhận ra bộ đồ ngủ.
 
 #### `S04c` · `B03` · Gemma thật sự thấy vui
-- **Trạng thái panel.** Từ sofa mở sang cận vừa bên TV lúc Gemma cười. Giữ một tranh hoàn chỉnh qua lúc thả vai và câu tự nhận xét. Reset sang mặt tiền sáng hôm sau sau một nhịp nghe mưa lùi.
+- **Editing & sound cue · `TR-08` (v2.14).** Sau câu tự nói và dư âm, thử graphic match kính đêm → kính mặt tiền café sáng, dùng shot đêm/sáng ăn khớp hoặc tạo insert riêng. Mưa lùi rồi khoảng ngắt phân ngày; motif sáng vào trên cảnh mới. Không bắt buộc match nếu phá continuity, dùng cut tương phản có chủ đích. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Trạng thái panel.** Từ sofa mở sang cận vừa bên TV lúc Gemma cười. Giữ một tranh hoàn chỉnh qua lúc thả vai và câu tự nhận xét. Nối sang mặt tiền sáng hôm sau theo TR-08 sau khi mưa lùi.
 - **Diễn xuất và góc máy.** Cận vừa từ phía TV. Mắt Gemma còn dõi màn hình, cô bật cười nhẹ, rồi thả vai dựa sâu vào ghế.
 - **Thoại Final Pacing.**
 
@@ -295,13 +306,15 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Ánh TV lạnh nhẹ trên mặt phía màn hình qua nhịp cười; hơi nóng chỉ trong vùng trên bát nếu còn lọt khung. Reaction hold tĩnh sau câu Gemma, không cần dấu truyện.
 
 #### `S05a` · `B04` · Hẹn lại là hẹn thật
-- **Trạng thái panel.** Giữ sofa sau câu cuối. Mưa lùi rồi để một khoảng lặng trước khi cắt thẳng sang mặt tiền sáng thứ Bảy. Giữ wide để thấy nắng, Gemma vẫy tay và Leo xoay biển OPEN. Chuông cửa dẫn vào khung trong quán.
+- **Editing & sound cue · `TR-09` (v2.14).** Giữ wide Leo/Gemma và take chào khi có; chuông cửa dẫn vào, cửa/cột làm foreground wipe nếu có matte và trục hợp. Không che mặt Leo khi nói; không tạo cảm giác Cap đứng ngoài. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Trạng thái panel.** Giữ sofa sau câu cuối. Mưa lùi rồi để khoảng phân ngày; chuyển qua TR-08 sang mặt tiền sáng thứ Bảy. Giữ wide để thấy nắng, Gemma vẫy tay và Leo xoay biển OPEN. Chuông cửa dẫn vào khung trong quán theo TR-09.
 - **Diễn xuất và góc máy.** Leo nhận ra Gemma rồi chào qua cửa. Gemma đáp bằng cái vẫy tay. Cap ở trong quán, hiện qua kính, nên lời về cà phê đợi đến khi cắt vào trong.
 - **Thoại Leo · `FP-LEO01`.** “Morning, Gemma! Cap’s already inside.” Chờ take Leo. Bản thử để khoảng 0,70–2,65 s kể từ lúc vào wide cho lời chào.
 - **Artwork.** Wide mặt tiền và two-shot ở bàn cho động tác đưa tách cùng ánh mắt Gemma sáng lên.
 - **Chỉ đạo chuyển động và ánh sáng.** Ánh sáng buổi sáng và bụi thưa ở rìa mảng sáng, kéo đến cut vào quán. Nối ambience trước cut; giữ mặt tiền đủ thời gian đọc.
 
 #### `S05b` · `B04` · Cap nhận trách nhiệm
+- **Editing & sound cue · `TR-10` (v2.14).** Cup handoff dẫn eye-line; inset tách mở ở vùng bàn rồi rút trước xin lỗi. L-cut đuôi gốm rất ngắn chỉ nếu không che voice. Nhạc giảm nhịp, giữ sự chân thành. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Giữ two-shot sau khi ô tách rút, giảm mật độ để nghe xin lỗi. Chuyển điểm nhìn qua tay Cap thả đĩa và mắt Gemma đón câu hỏi. Cắt sang khung kể của Gemma khi cô bắt đầu kể, không dùng wipe.
 - **Diễn xuất và góc máy.** Two-shot qua bàn. Gemma nhận ra Cap đã gọi cà phê cho cô. Cap đáp gọn rồi hạ giọng xin lỗi, giữ tay cạnh đĩa. Gemma đón mắt anh rồi mỉm cười như sắp kể chuyện.
 - **Thoại Final Pacing.**
@@ -315,6 +328,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Ánh cửa sổ cố định; hơi cà phê chỉ phía trên tách trong nhịp đầu nếu miệng tách rõ. Giữ trục và khung ổn qua câu hỏi.
 
 #### `S05c` · `B04` · Câu trả lời làm Cap bất ngờ
+- **Editing & sound cue · `TR-11` (v2.14).** Giữ reverse đủ ổn ở CK-01/02. Chuyển pose vui → thư thái theo ý, không bắt buộc flashback đã lặp; motif ấm trả lời sau cụm học. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Giữ cận Gemma xuyên suốt hai câu mục tiêu. Bữa tối đã xuất hiện ở S04, nên lượt đáp chỉ cần một nét cười khi cô nhớ lại.
 - **Diễn xuất và góc máy.** Cận vừa Gemma từ vai Cap. Nét cười nảy lên ở “pajamas”, rồi dịu xuống ở “pretty chill”.
 - **Thoại Final Pacing.**
@@ -327,6 +341,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ ánh sáng và khung ở cụm mục tiêu. Nếu cần hồi tưởng, mở/thu inset trong khoảng ngắt ở vùng rời mặt, không nhấn nhạc.
 
 #### `S05d` · `B04` · Gemma mở kế hoạch
+- **Editing & sound cue · `TR-12` (v2.14).** Từ reverse Gemma mở trở lại two-shot theo tay lấy máy; motif checklist bắt đầu bằng pickup nhỏ sau câu chuyển đề tài, không thêm chime thông báo. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Trở lại two-shot khi Gemma đổi đề tài. Điện thoại vào vùng giữa bàn và góc máy tiếp tục qua đầu S06.
 - **Diễn xuất và góc máy.** Gemma lấy đà để trình bày kế hoạch. Cap nghe và chuyển mắt sang điện thoại.
 - **Thoại Final Pacing.**
@@ -338,6 +353,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ khung ổn định khi Gemma đổi đề tài. Để âm quán nối qua ranh giới beat.
 
 #### `S06a` · `B05` · Gemma trình bày như đã sắp xếp xong
+- **Editing & sound cue · `TR-13` (v2.14).** Tách chạm đĩa neo chuyển mắt; chọn insert khi hành động đọc rõ. Ở giờ lẻ, nhạc có nhịp pluck lặp tăng dần, không che đối đáp. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Setup với panel 01. Two-shot toàn trang, Gemma ở trái, Cap ở phải, điện thoại ở vùng giữa thấp hơn hai mặt. Tiếng tách xuống là neo cho Cap dời mắt từ Gemma sang máy. Duy trì khung khi nghe giờ lẻ.
 - **Diễn xuất và góc máy.** Two-shot lệch về Gemma. Cô mở checklist trên điện thoại, xoay màn hình về Cap. Cap đặt tách xuống, nhìn lịch rồi hỏi lại khi nghe mốc giờ lẻ.
 - **Thoại Final Pacing.**
@@ -352,6 +368,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ ánh quán ổn định, để mắt đi từ tách đặt xuống đến điện thoại xoay về Cap.
 
 #### `S06b` · `B05` · Lịch dày đến mức thành miếng hài
+- **Editing & sound cue · `TR-14` (v2.14).** Two-shot thu trái, phone inset mở phải, UI cuộn có acceleration và settle theo ngón; thêm hàng đúng lời, tick tiết chế theo nhóm chứ không mỗi dòng. Dừng đồng thời UI/nhịp nhạc để chuẩn bị deadpan. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Inset rồi Scroll. Thu panel 01 vào khung trái khoảng 58–60%, giữ cả Gemma và Cap; panel 02 xiên nhẹ ở phải, tránh cả hai mặt. Hiện thêm dòng khi ngón tay cuộn tới tiệm bánh. Đặt tap theo ngón, đẩy nhịp nhẹ. Dừng các dòng rồi reset ngay qua Cap.
 - **Diễn xuất và góc máy.** Insert từ phía Cap. Gemma cuộn checklist từ triển lãm, ăn trưa, hiệu sách tới tiệm bánh. Cho thấy còn nhiều mục dưới mép màn hình.
 - **Thoại Final Pacing.**
@@ -363,6 +380,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Insert theo điểm nhìn Cap. Hai hoặc ba trạng thái cuộn theo mục; directional lines chỉ thử trên nhịp tay nhanh ngoài thoại mục tiêu, rút trước deadpan.
 
 #### `S06c` · `B05` · Deadpan
+- **Editing & sound cue · `TR-15` (v2.14).** Hard reset là punchline hình: dừng checklist → đọc → ngước → hỏi. Không whoosh khi reset. Gemma chen panel sau câu hỏi, nụ cười muộn; giữ cả hai và room tone, không lấp bằng nhạc/stinger ở câu đùa. Nhạc chỉ trở lại sau khi trấn an và CK-05 đã qua. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Deadpan rồi Payoff. Reset trang sang panel 03 Cap nhìn xuống, chuyển sang panel 04 khi anh ngước lên, thử chừa một nhịp im trước câu hỏi. Sau câu, giữ panel 04 ở trái và reveal Gemma ở phải: nhìn xuống máy → giả vờ tìm ô → nói → nụ cười tinh nghịch đến muộn. Cap vẫn đọc được ở ô trái; giữ phản ứng của cả hai trước khi anh nói tiếp. Đây là state sequence, không phải bắt buộc đổi hình ở mọi lượt thoại.
 - **Diễn xuất và góc máy.** Cận ngang mắt Cap. Anh đọc checklist rồi ngước lên, mặt vẫn nghiêm túc. Cắt sang Gemma giả vờ tìm chỗ thêm mục, rồi trả về mặt Cap để anh bắt được trò đùa.
 - **Thoại Final Pacing.**
@@ -378,18 +396,20 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Hard stop từ insert sang cận. Giữ máy và ánh sáng đứng yên, room tone thấp; cú chuyển mắt là chuyển động duy nhất trước tiếng Cap.
 
 #### `S06d` · `B05` · Gemma vẫn muốn đi xem triển lãm
-- **Trạng thái panel.** Trả sang two-shot mở, giữ ngón Gemma chạm mục đầu và gật nhẹ của Cap ở cùng khung. Không để overlay rơi lên “Deal”. Hard cut theo điểm chạm và câu chốt sang cửa gallery.
+- **Editing & sound cue · `TR-16` (v2.14).** Trở về two-shot, giữ Deal và phản ứng. Match mục Art Exhibit với biển tên gallery trung tính (không lộ CLOSED); bước chân phố dẫn trước hình. Không có hình match đủ tốt thì gen insert phù hợp; cut theo hành động/âm thanh là fallback có chủ đích. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Trạng thái panel.** Trả sang two-shot mở, giữ ngón Gemma chạm mục đầu và gật nhẹ của Cap ở cùng khung. Không để overlay rơi lên “Deal”. Nối theo TR-16 sau câu chốt, dùng match hình mục triển lãm/biển tên nếu đạt.
 - **Diễn xuất và góc máy.** Gemma cười nhượng bộ và chạm lại ô triển lãm ở đầu checklist. Cap gật nhẹ và đồng ý một điểm đến; Gemma hài lòng.
 - **Thoại Final Pacing.**
 
   - **Gemma** — Okay, okay. But the art exhibit first?
   - **Cap** — Deal.
 
-- **Nhịp hình–âm.** Giữ phản ứng theo lượt, để “Deal” rơi rồi hard cut sang cảnh cô dẫn đường tới gallery.
+- **Nhịp hình–âm.** Giữ phản ứng theo lượt, để “Deal” rơi rồi dùng TR-16 sang cảnh cô dẫn đường tới gallery.
 - **Artwork.** Two-shot cùng trục bàn, Gemma chạm mục đầu và Cap gật nhẹ. Một anchor chung và một trạng thái kết thúc nếu động tác cần thay pose; không thay toàn cảnh bằng hai singles chỉ vì có hai lượt thoại.
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ ổn định đọc vẻ nhượng bộ. Match điểm chạm lịch sang biển/gallery ở cuối câu, không thêm âm báo để giành điểm rơi.
 
 #### `S07a` · `B06` · Đà đi dừng trước cửa
+- **Editing & sound cue · `TR-17` (v2.14).** Wide bước tới, nhạc mang đà ngắn, dừng theo chân khựng; hard cut/inset biển chỉ sau khi Gemma thấy, không reveal sớm. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Wide gọn hai người đi về cửa, chợ ngoài vùng nhìn. Bước chân dừng khi Gemma khựng; để khoảng trống phía cửa làm chỗ cho ô biển ở state sau, không pre-reveal.
 - **Diễn xuất và góc máy.** Wide ba phần tư từ vỉa hè. Gemma đi nhanh trước Cap, vừa đắc ý vì đến đúng giờ thì dừng nửa bước. Giữ bên kia đường ngoài khung kể chuyện cho đến reveal.
 - **Thoại Final Pacing.**
@@ -401,6 +421,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Hard stop theo bước Gemma. Lá thưa chỉ thử ở mép đường, nguồn sáng phố cố định. Cắt vào biển khi bước dừng.
 
 #### `S07b` · `B06` · Người xem hiểu trước lời thoại
+- **Editing & sound cue · `TR-18` (v2.14).** Panel biển đóng mở sắc gọn, phản ứng Gemma thu nhỏ không gian; âm nhạc treo hợp âm rồi rút, không dramatic boom hay fail buzzer. Giữ chữ đủ đọc và phone continuity. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Giữ bố cục cửa làm nền. Inset biển ở trên trái ngay khi bước chân dừng; thêm ô Gemma dưới phải khi cô cúi vào máy. Hai ô không giao vùng mắt và chữ. Giữ cạnh nhau qua “my whole list”, để màu trang dịu xuống tự nhiên.
 - **Diễn xuất và góc máy.** Insert theo điểm nhìn Gemma thấy biển “CLOSED FOR MAINTENANCE” trên cửa. Cắt nhanh về cận Gemma rơi ánh mắt từ biển xuống điện thoại mở lịch; trán nhíu, vai xệ.
 - **Thoại Final Pacing.**
@@ -414,6 +435,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ biển sáng rõ và để mặt Gemma lộ hụt hẫng. Nếu thử gloom lines, dùng ở lề trong khoảng im sau khi thấy biển, rút trước khi chuyển eyeline.
 
 #### `S07c` · `B06` · Cap nhìn sang một khả năng khác
+- **Editing & sound cue · `TR-19` (v2.14).** Tiếng chợ xa vào trước hình, Cap đổi hướng mắt. Ô mới mở ở hướng nhìn, không để chợ hiện trước điểm phát hiện đã chọn. Giữ Gemma nghe ở rìa nếu cần. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Thu ô biển, mở Cap ở phía phải bằng cú cắt theo mắt. Giữ phần Gemma vừa đủ trong rìa trái để thấy anh quan tâm. Ambience chợ vào nhẹ lúc Cap liếc qua đường. Reset khi điểm nhìn rời hai người.
 - **Diễn xuất và góc máy.** Medium Cap từ cạnh Gemma. Anh nhìn cô trước, nghe cô dứt, rồi mắt dịch qua bên kia đường. Vẻ tò mò tăng lên trước khi giọng tươi lại.
 - **Thoại Final Pacing.**
@@ -426,6 +448,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Khung Cap giữ ổn để đọc mắt từ Gemma sang phố. Chi tiết tiếng chợ bắt đầu khi mắt đổi hướng và mở cùng cut sau.
 
 #### `S08a` · `B06` · Reveal chợ theo eyeline
+- **Editing & sound cue · `TR-20` (v2.14).** Sau “What?”, giữ ô chợ dưới vùng mặt Cap đủ 3 giây, tính từ lúc ô bắt đầu mở. Sau đó mới cắt rộng, để câu nhận ra chợ đến trên wide. Ambience mở từ xa → gần. Sau đồng ý mới chuyển vào chợ.
 - **Trạng thái panel.** Reset từ bố cục gallery chật, trầm sang wide qua vai nhìn qua đường. Sau câu đồng ý ở bên kia, mở khung chợ toàn trang. Giữ một nhịp không thoại để đọc màu và khoảng rộng trước khi vào montage.
 - **Diễn xuất và góc máy.** Reverse wide qua vai từ phía gallery. Mép vai/cửa ở tiền cảnh, vỉa hè và đường ở giữa, chợ sáng hơn ở phía đối diện, mảng poster đọc được từ xa.
 - **Thoại Final Pacing.**
@@ -441,6 +464,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Reveal theo eyeline qua đường. Ánh xuyên lá ở vùng sạp xa; chuyển động cờ hoặc lá giới hạn ở hậu cảnh nếu nguồn hình cho phép. Mở nền chợ trong cú cắt.
 
 #### `S08b` · `B06` · Bước vào chợ và đổi vai
+- **Editing & sound cue · `TR-21` (v2.14).** Montage không thoại: cờ/đồ thủ công → mắt Gemma → Cap nhìn quai. Cut theo nhịp nhạc 2–4 điểm có chủ ý; insert quai vào khi tay chạm, âm gốm sync. Giảm score cho “Six”/“Life-changing”, giữ nét Cap; tránh tick trên mọi ô. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Mở bằng montage không thoại: wide dưới cờ vải, insert sản phẩm, mắt Gemma sáng lên, rồi Cap bị quầy gốm kéo mắt. Đặt Cap ở nửa trái, quai cốc ở ô dưới phải đúng tiếng chạm gốm; giữ mắt hai người khỏi mép inset. Sau đối đáp về quai, hướng mắt Gemma dẫn sang poster.
 - **Diễn xuất và góc máy.** Medium giữa sạp. Cap tự dừng ở quầy gốm, cầm cốc và thử vòng tay qua quai như đang đánh giá rất nghiêm túc. Gemma trêu anh rồi chuyển mắt sang quầy poster.
 - **Thoại Final Pacing.**
@@ -457,6 +481,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Panel cận tay Cap và panel Gemma chỉ tranh vào theo động tác; cờ/rìa sạp chuyển động nhẹ giữa các nhịp. Dừng đổi panel khi tới câu Gemma.
 
 #### `S08c` · `B06` · Từ tình cờ thấy đến muốn mang về
+- **Editing & sound cue · `TR-22` (v2.14).** Theo mắt Gemma, thay inset quai bằng poster, có thể dùng tờ giấy cạnh khung làm reveal. Sau lựa chọn mua, match giấy/print → cuộn đã mua; nhạc mở ấm, giữ hình tại CK-01. Không tạo cảm giác mua trước khi quyết định. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Thay inset quai bằng ô poster bên phải sau lời gọi. Sau nhịp cô quyết định mua, reset sang two-shot rời sạp với cùng bản in. Giữ khung yên qua “ended up” và để nụ cười Cap kết lượt.
 - **Diễn xuất và góc máy.** Theo eyeline Gemma tới poster. Cap nhận ra màu poster hợp phòng cô; cô quyết định mua. Sau một cut lược thời gian, two-shot cho thấy cô đã cầm bản in đi ra.
 - **Thoại Final Pacing.**
@@ -474,6 +499,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Insert poster trả về two-shot trước cụm mục tiêu. Ánh nắng có hướng cố định, chuyển động lùi về nền; nán ở nét mặt Cap.
 
 #### `S09a` · `B07` · Câu hỏi gọi lại checklist
+- **Editing & sound cue · `TR-23` (v2.14).** Ra khỏi chợ bằng lớp tiền cảnh quầy/cột hoặc giấy gói nếu đúng hướng; ambience chợ L-cut rồi lùi thành phố. Điện thoại mở inset khi Cap hỏi schedule, không pre-reveal. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Two-shot rộng vừa lúc đi, giữ cuộn poster và cùng hướng bước. Sau câu hỏi về schedule, mở inset điện thoại phía dưới ở vùng tay; giữ cả hai mặt trong khung trên.
 - **Diễn xuất và góc máy.** Two-shot dọc vỉa hè rời sạp. Gemma giữ cuộn poster ở một tay, tay kia còn điện thoại. Cap liếc sang với nét nửa đùa.
 - **Thoại Final Pacing.**
@@ -486,6 +512,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ hai người trong một hướng bước và dùng ambience loãng dần. Ánh chiều ấm, chỉ cần chuyển điểm nhìn vào tay sau câu hỏi.
 
 #### `S09b` · `B07` · Gemma tự cất lịch
+- **Editing & sound cue · `TR-24` (v2.14).** Giữ cận thao tác đủ 3 giây. Điện thoại ở miệng túi 0,86 s, đi qua miệng túi 1,20 s, tay buông 0,94 s. Trả lại two-shot rồi mới nghe “forget the schedule”.
 - **Trạng thái panel.** Nới inset tới bàn tay và miệng túi để đọc máy đi từ tay vào túi. Giữ cuộn poster ở tay kia làm mốc. Khép inset theo tiếng vải rồi mới nghe Gemma bỏ lịch, để hai mặt lấy lại trọng tâm.
 - **Diễn xuất và góc máy.** Insert từ khuỷu tới túi. Gemma liếc lịch, khóa màn hình và cất điện thoại. Poster vẫn nằm ở tay kia. Hai trạng thái phải thấy rõ điện thoại đi từ tay vào túi.
 - **Thoại Final Pacing.**
@@ -497,6 +524,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Khung giữ tĩnh để nhận ra máy vào túi; tiếng vải tại điểm chạm. Chỉ lớp prop/che túi chuyển nếu compositing đọc rõ.
 
 #### `S09c` · `B07` · Gemma nói lại câu của Cap
+- **Editing & sound cue · `TR-25` (v2.14).** Giữ two-shot ở CK-05; nhịp hài cuối có thể dùng panel reaction nhỏ rồi trả về shared frame, không biến thành ping-pong từng câu. Motif chính quay lại sau điểm rơi và khoảng cười. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Giữ một khung ngang mắt và cùng trục. Đổi pose theo bốn nhịp: Gemma đề nghị ăn kem → Cap nhướng mày → Gemma cười tinh nghịch → Cap cười nhẹ. Dùng cut theo pose, giữ ổn góc máy, hình bóng và nền.
 - **Diễn xuất và góc máy.** Two-shot ngang mắt. Gemma nhìn Cap với tay đã rời túi. Cap hơi nhướng mày, rồi cười khi nghe cô nhắc lại câu của anh. Hai người đi tiếp vài bước trước khi Gemma nảy ý tưởng ăn kem.
 - **Thoại Final Pacing.**
@@ -514,6 +542,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ hai-shot ổn định qua callback. Để mặt Cap và đuôi tiếng cười thực hiện nhịp phản ứng, tránh text/FX chồng lên cụm.
 
 #### `S09d` · `B07` · Kết câu chuyện rồi mới mở sổ
+- **Editing & sound cue · `TR-26` (v2.14).** Reset sang wide sau lưng, giữ dư âm 2,5–3,5 s thử theo take. Sau khi truyện thực sự kết, ảnh wide thu thành Polaroid đặt vào Notebook, paper Foley và motif variation nối chương. Không lấy thời gian transition từ cửa sổ học. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Xóa bố cục gần, mở wide từ sau lưng, để đường phía trước thoáng. Sau tiếng cười mới đưa motif trở lại. Giữ wide đến tiếng mở sổ để Story và Notebook có ranh giới rõ.
 - **Diễn xuất và góc máy.** Wide từ sau lưng hai người đi tiếp, khoảng phố phía trước rộng. Họ cùng hướng đi, Gemma vẫn ôm cuộn poster.
 - **Nhịp hình–âm.** Cắt sau “Fair enough” và sau khi tiếng cười dịu. Giữ một nhịp phố và motif trở lại rồi mới mở Notebook. Giữ wide khoảng 2,5–3,5 s sau thoại làm điểm thử; đo riêng dư âm tiếng cười, tiếng mở sổ và thời gian trang ổn định. Không lấy mốc 0,7–1,0 s cũ làm giới hạn.
@@ -541,27 +570,93 @@ Bản ráp bằng giọng mới nằm ở [Final Pacing Pass](#8-bản-dựng-fi
 
 ---
 
-### 5.4. Cue chuyển phần toàn tập
+### 5.4. Cue chuyển phần toàn tập — chapter choreography
 
-- **Story → Notebook.** Sau hold của `S09d`, ambience phố rút. Tiếng mở sổ nối tới plate giấy/Polaroid rồi motif vào dưới lời. Chừa 2,80 s từ khi trang ổn định tới lời đầu.
-- **Notebook → Listen Again.** Kết đủ năm thẻ rồi sang bố cục nghe quen thuộc, chime nhẹ và ngắt motif tại ranh giới. Lượt sạch đi hết trước lượt transcript. Cue vào lượt hai bằng thay đổi bố cục, giữ nền mỏng.
-- **Listen Again → Recall.** Khoảng trống sau transcript cuối, click báo thử thách, rồi câu hỏi rõ và khoảng im. Dùng cửa sổ trả lời đo theo take ở §8.3.
-- **Recall → Your Turn.** Từ hồi tưởng sang eyeline trực tiếp, thay bố cục thành POV và để room tone đỡ khung. Giữ 7 s sau âm câu hỏi trước lời đáp mẫu.
-- **Your Turn → Summary.** Trở về motif chính. Giữ trang Summary 22 s trong bản Final Pacing để kiểm đọc đủ năm cụm và nghĩa.
-- **Summary → Closure → End Screen.** Đi từ trang chữ về café và lời chào, sau đó sang booklet và vùng trống cho native end screen. Dùng đuôi motif/giọng chào, giữ 12 s cho end screen trong animatic. Kiểm vùng native trong Studio ở bản chuẩn bị phát hành.
+**Nguyên tắc:** Các chương thuộc cùng thế giới The Corner Stories, không phải một chuỗi slide. Mỗi chương có signature hình/âm khác nhau; chuyển ở ranh giới hoạt động, rồi ổn định trước voice. Mọi thời lượng học và khoảng tự đáp ở §5.6/§8 giữ nguyên mức khả dụng; thời gian transition được tính riêng, không lấy vào cửa sổ xử lý.
 
-### 5.5. Đường cong âm thanh
+| Cue | Chương | Choreography và sound | Khóa học tập |
+|---|---|---|---|
+| TR-27 | Story → Notebook | Wide kết thu vào khung Polaroid; viền giấy xuất hiện, ảnh đặt vào trang có tape; mở sổ vật lý, motif acoustic chuyển thành bản keys thưa. | Kết hẳn câu chuyện, trang ổn định rồi mới vào lời, giữ mốc thử 2,80 s. |
+| TR-28 | Giữa 5 thẻ Notebook | Trang/cụm thẻ trượt theo giấy, giữ một neo bố cục, chỉ 1 chuyển động ở ranh giới mục; phrase/meaning/example reveal bằng từng vùng, không xoay cả trang mỗi câu. | Đọc xong mục cũ trước chuyển; không giảm cửa sổ đọc lại; âm chữ rất nhẹ hoặc không có. |
+| TR-29 | Notebook → Listen Again | Trang đóng/ảnh gập về khu vực listening; icon headphone vật lý đặt xuống, musical tag ngắn kết sạch. | Lượt nghe sạch không transcript và ưu tiên không BGM; chừa settling trước câu đầu. |
+| TR-30 | Listen Again sạch → transcript | Cùng khung, giấy transcript mở từ dưới sau toàn bộ lượt sạch; một cue giấy hoặc note mềm. | Giữ khoảng đổi lượt hơn 3 s theo baseline; không hiện chữ trước khi lượt sạch kết thúc. |
+| TR-31 | Listen Again → Recall | Khung truyện trở lại như memory card; phần đáp án bị che hoàn toàn bằng giấy/mask. Cue challenge ngắn, rút nhạc trước câu hỏi. | Không gợi đáp án bằng chữ/giọng/FX. |
+| TR-32 | Giữa câu Recall | Câu hỏi → hold ổn định → paper peel/ink reveal đáp án → giữ đọc → lật card kế. | Không âm gấp gáp trong khoảng tự nhớ; đáp án chỉ reveal đúng cue. |
+| TR-33 | Recall → Your Turn | Panel Gemma mở thành POV ngang mắt, thế giới café trở lại; room tone nối. Không morph mặt hay chuyển gaze giả nếu không có pose chuẩn. | Giữ khoảng ổn định ~2,4 s; 7 s tự đáp tính từ âm cuối câu hỏi; mẫu đáp sau cue. |
+| TR-34 | Your Turn → Summary | Sau mẫu đáp và thời gian đối chiếu, trở lại Notebook hoàn chỉnh, năm cụm đã sẵn sàng. Motif nhẹ. | Giữ Summary 22 s sau khi chữ ổn định; không reveal lẻ làm mất thời gian đọc. |
+| TR-35 | Summary → Closure | Đóng sổ sau thời gian đọc, match bìa/giấy sang cảnh café, trở lại nhân vật chào. | Không CTA chen vào đọc hoặc thoại chào. |
+| TR-36 | Closure → End Screen | Bìa booklet thật vào vùng trái, vùng phải dành native end screen; musical cadence kết tập. | Sau lời chào, giữ 12 s hoặc theo nghiệm thu Studio; vùng native không bị FX/CTA che. |
 
-Năng lượng đề xuất đi từ háo hức → ping ngắt → hụt hẫng → sofa ấm → dồn nhịp checklist → khoảng im deadpan → hụt ở cửa đóng → mở không gian chợ → kết thư thái → trang sổ. Cue đồng bộ theo thoại Final Pacing và động tác thực tế của từng cut. Giữ ưu tiên thoại. Ambience/Foley làm rõ không gian và vật liệu. Comic accent chỉ nhấn sự kiện khi âm thực chưa đủ dẫn mắt.
+### 5.5. Musical score & sound design — The Corner Stories
 
-- **Opening → S04a.** Giữ montage Foley và BGM gốc của opening D, nhạc gãy ở ping. Qua hết cuộc gọi và nhịp đứng cạnh cửa chỉ giữ room tone. Chuyển thời gian bằng cửa sổ tối, mưa `SFX-04` bắt đầu đúng inset kính đêm. Cue có sẵn, mô tả thời điểm mới.
-- **S04b–c.** Mưa nối match cut. Tiếng đặt bát đồng bộ ô mì; TV xa không có lời phân biệt được. Chừa khoảng xem miếng hài trước câu tự nói duy nhất. Thử nền ấm rất nhẹ sau tiếng cười nếu cần. Note nguồn thiếu: Foley bát/mì và TV xa cần audition hoặc gen.
-- **S05a–d.** Chime cửa dẫn vào ambience `SFX-05`. Tiếng tách trượt hoặc chạm đĩa vào inset dưới giữa, để dứt trước xin lỗi. Giữ nền quán mỏng và khoảng im cho nét cười nhẹ của Cap. Note nguồn thiếu: take tách riêng nếu ambience hiện có không đủ.
-- **S06a–d.** Tách xuống mở setup, cue tap theo lúc phone inset vào. Khi checklist dài hơn, nhấn theo tay bằng tiếng tap ngắn hoặc nhạc tăng rất nhẹ. Reset Cap cắt nhạc/FX, thử im 0,8–1,2 s trước “When do we breathe?” tính từ âm cuối thực. Để thêm một nhịp sau “I can fit that in.” Note nguồn thiếu: scroll/tap điện thoại và motif nếu nhạc stock không khớp.
-- **S07a–c.** Bước chân dừng chính lúc inset biển hiện. Không dùng âm báo hài vào chữ CLOSED. Hạ nhạc cho lời Gemma; ambience chợ lọt vào khi Cap đổi hướng mắt. Note nguồn thiếu: bước ngoài phố đúng bề mặt nếu stock chưa đạt.
-- **S08a–c.** Mở `SFX-06` ngay wide qua đường. Để cờ, gốm, ánh mắt và âm người tạo montage không thoại trước đối đáp. Nhạc đường phố chỉ dùng nếu có nguồn đã kiểm, rồi hạ nền dưới lời. Foley quai/cốc chỉ nghe ở lúc tay nhấc hoặc đặt, để nhịp trống trước “Life-changing.” Giữ thoại rõ ở “ended up” và ổn định nền qua phản ứng Cap. Note nguồn thiếu: tiếng gốm chạm đúng thao tác.
-- **S09a–d → Notebook.** Âm chợ lùi thành phố nhẹ. Foley vải/túi tại lúc máy đi qua miệng túi. Nhạc opening chỉ gợi lại ở wide kết sau lượt đùa về kem; chừa dư âm rồi dùng âm mở sổ và chuyển motif. Note nguồn thiếu: xác nhận tiếng túi và mở sổ; gen/thu sau nếu take có sẵn sai chất liệu.
-- **Các phần học.** Mở đủ 5 thẻ Notebook → Listen Again lượt sạch → lượt transcript → Recall → Your Turn → Summary → Closure/End Screen. Rà độ dài từng câu nhớ và thời gian đọc Summary; dùng các mốc đo hiện hành ở §8 rồi kiểm lại trên điện thoại.
+**Đích âm thanh:** animated urban sitcom ấm, tinh nghịch, có nhịp hài và cá tính. Âm nhạc kể chuyện, không chỉ chạy nền và duck. Thiết kế đối lập có đà → hụt hẫng → ấm → checklist dồn → deadpan trống → gallery hụt → chợ mở → thư thái → học tập. Các source chưa được audition/đối chiếu license trong bản sửa này; mã MUS/FX là cue logic, không khẳng định file tồn tại. Đối chiếu và đồng bộ `06b_AUDIO_DESIGN.md` trước khi build; không sửa voice block.
+
+#### 5.5a. Musical identity và score palette
+
+| Motif | Nhạc cụ / tính cách | Biến thể |
+|---|---|---|
+| MAIN — The Corner | Guitar/keys ấm, brushed drums, bass nhẹ, melodic cell ngắn dễ nhớ | Arrival, discovery, ending reprise, Notebook sparse. |
+| GEM — Gemma | Plucked synth hoặc guitar, light percussion, offbeat playful | Preparation, planning, discovery, không biến thành nhạc trẻ con. |
+| CAP — Cap | Muted piano, pizzicato bass, brushed tick tiết chế | Sự quan tâm và dry humor; không bật motif ở mỗi câu Cap. |
+| NB — Notebook | Cùng melodic cell MAIN, sparse keys/pluck, ít bass và nhịp | Chapter tag, đọc, tổng kết, farewell. |
+
+Ưu tiên 3–5 source theme/variation tương thích về key/tempo/chất liệu, hoặc stems nếu nguồn hỗ trợ; số lượng không phải quota. Audition track thực, nghe điểm kết phrase, loop, pickup, cadence; không cắt nhạc giữa câu nhạc trừ chủ ý music dropout. Không lấy nhạc có vocal cạnh tranh thoại. Không bắt buộc mua/gen riêng từng cue, nhưng phải thay source khi không đạt thẩm mỹ.
+
+#### 5.5b. BGM score sheet — full episode
+
+BPM chỉ là điểm bắt đầu khi chọn nhạc, không retime voice để khớp beat. `OFF` nghĩa music off, ambience giữ nếu đúng không gian. Mỗi dòng cần map source thực tế, license, in/out và bar/beat sau audition trong audio design; chưa map thì OPEN.
+
+| Cue | Phạm vi | Style / năng lượng | Entry → development → exit | Source status |
+|---|---|---|---|---|
+| MUS-01 | S00–S01 chuẩn bị | GEM, indie-pop 108–120 BPM | City pickup → montage theo nhịp → perfume gag break → hero mirror → ping cắt nhạc. | Opening D giữ source đã duyệt; A/B mới nếu được duyệt. |
+| MUS-02 | S02–S04a | OFF hoặc sparse keys 65–80 BPM | Ping ngắt → room tone/laptop → call sạch, không nhạc bi lụy; nếu cần, 1 chord nhỏ sau call rồi tắt trước match. | D baseline; variation thử riêng. |
+| MUS-03 | S04b–c | Cozy jazz/soft keys 72–88 | Mưa/bát trước; motif ấm trả lời sau gag, thưa dưới câu tự nói; kết phrase trước phân ngày. | OPEN audition. |
+| MUS-04 | S05a–c | MAIN café acoustic 90–105 | Motif mới trên sáng thứ Bảy; chuông/Leo rõ, hạ nhịp ở xin lỗi, nhẹ dưới hồi tưởng CK; nếu vocal khó nghe thì mute. | OPEN audition. |
+| MUS-05 | S05d–S06b | GEM playful plucks 105–120 | Pickup sau “plan for today”; tăng mật độ theo giờ lẻ/bakery, rhythmic ticks là accent chọn lọc, stop cùng scroll. | OPEN source/stem hoặc edit. |
+| MUS-06 | S06c | OFF | Dropout rõ ở D01/D02; room tone duy trì qua câu hỏi, đáp và aftermath. Không nhạc nhắc cười; bảo vệ CK-05. | Silence/room tone, không cần track. |
+| MUS-07 | S06d–S07b | MAIN pickup → suspension | Sau trấn an/CK-05 và Deal, bước chân dẫn qua match; nhạc đà ngắn, dừng khi chân khựng; hòa âm treo nhẹ hoặc OFF ở CLOSED. | OPEN audition. |
+| MUS-08 | S07c–S08a | Discovery, warm acoustic 100–118 | Âm chợ xa trước, sau đó motif mở từ thưa tới rộng tại reveal; giảm dưới lời mời, giữ nhịp cho “I noticed”. | OPEN audition. |
+| MUS-09 | S08b–c | Discovery/GEM-CAP playful | Montage cắt vào beat có ý nghĩa, giảm percussion ở gag quai; phrase mở ấm tại poster/đã mua, không đè CK-01. | OPEN audition/stems. |
+| MUS-10 | S09a–d | MAIN reprise 85–100 | Chợ lùi, phố mở; nhạc để khoảng hở ở cất máy/CK-05, trở lại sau ice-cream payoff; cadence wide kết. | OPEN, thử motif opening phù hợp. |
+| MUS-11 | Story→Notebook, TPL-02 | NB sparse 65–80 | Tag khi Polaroid đặt xuống, giảm lớp rhythm khi đọc; không loop chord gây mệt, dùng phrase end giữa thẻ. | OPEN audition. |
+| MUS-12 | TPL-03 clean + transcript | OFF | Tag headphone dứt trước nghe; không bed dưới mẫu, ưu tiên sạch cả hai lượt; tag đổi lượt chỉ ở khoảng nghỉ. | Không nhạc trong nghe. |
+| MUS-13 | TPL-04 Recall | NB short challenge tag | Tag trước câu hỏi, OFF khi tự nhớ, release mềm sau reveal nếu không che đáp mẫu; không countdown căng thẳng. | OPEN tag; không nhạc trong response. |
+| MUS-14 | TPL-05 Your Turn | OFF / room tone | POV room tone, giữ im 7 s tự đáp, chỉ cue mềm sau khi mẫu đọc xong nếu cần. | Không cần score trong task. |
+| MUS-15 | TPL-06 Summary | NB warm resolution | Motif thưa sau khi trang ổn định, để chữ đọc đủ, cadence khi đóng sổ. | OPEN audition. |
+| MUS-16 | TPL-07/08 | MAIN farewell 80–95 | Reprise ấm sau lời chào hoặc bed rất nhẹ; end screen kết phrase tự nhiên, không loop gãy. | OPEN audition. |
+
+#### 5.5c. Five-layer sound design
+
+| Bus logic | Nhiệm vụ | Quy tắc |
+|---|---|---|
+| AMB | Room tone, mưa, quán, phố, chợ | Có perspective xa/gần và L/J-cut theo không gian. Không bật/tắt mọi cut; tránh đột ngột mất nền khi chỉ đổi panel. |
+| FOL | Gốm, kính, vải, giấy, bước chân, chuông | Sync đúng contact/frame; prompt Foley sạch §6.2c vẫn giữ nguyên, không bake nhạc/accents. |
+| COM | Expressive comic accent | Swish vải/ink, bright tick, small pluck, pop có chất liệu; chỉ dùng khi thông tin/miếng hài cần. |
+| TRN | Transition texture | Paper sweep, soft reverse texture, occlusion sweep; ưu tiên J/L-cut và âm nguồn thật, không whoosh mặc định. |
+| MUS | Score/stinger | Musical phrase, dropout, anticipation, reprise. Stinger là âm nhạc riêng hoặc accent đã có, không lặp ding. |
+
+**Voice là bus ưu tiên riêng.** CK và sample listening nghe rõ trên loa điện thoại. Dùng automation gain theo phrase và duck mượt khi cần, không chỉnh giọng/voice block, không brickwall từng câu. Các thông số dưới đây là starting points để audition, không chuẩn cứng: BGM dưới voice khoảng 12–20 dB theo RMS tương đương đoạn nói; bed ambience thấp hơn nữa nếu có masking; thử duck attack 80–150 ms/release 250–500 ms; kiểm cả mono. Đo loudness toàn video và true peak (tham khảo -14 đến -16 LUFS-I, <= -1 dBTP), không ép normalize gây mất tương phản. Peak không thay thế nghe. Không thêm SFX mạnh khi đang phát CK, câu hỏi, đáp mẫu hoặc thời gian tự nói. Không silent kỹ thuật nếu cần room tone tự nhiên.
+
+#### 5.5d. SFX pickup manifest — nguồn cần audition/thu/gen
+
+| Cue logic | Source dự kiến (chưa xác nhận có) | Điểm sync / xử lý |
+|---|---|---|
+| FX-14-WARDROBE | `comic-wardrobe-swish` / light fabric | S00 áo quăng/đổi lựa chọn; Opening D A/B riêng, không thay baseline. |
+| FX-14-SPARK | `comic-soft-sparkle` | Reveal kính/áo hoặc poster, chọn một vài điểm có ý nghĩa; không dùng trên CK. |
+| FX-14-COZY | `music-cozy-pluck` | Sau match búi tóc, thử thay bằng score note nếu phù hợp, không laugh track. |
+| FX-14-DOOR | door chime + room perspective | Leo nói xong, cửa mở → ambience trong quán; đối chiếu nguồn cũ trước khi thu mới. |
+| FX-14-PLAN | `comic-checklist-tick` | Nhấn 1:15/bakery theo row settle; không giả tiếng UI thật nếu UI không phát âm. |
+| FX-14-STOP | score cut + actual room tone | S06 scroll stop; không thêm thud nếu làm mất dry joke. |
+| FX-14-STREET | existing street / `foley-s07a-sidewalk-stop.mp3` | J-cut sau Deal; heel stop đúng pose. Tách bước đi và dừng nếu timing không khớp. |
+| FX-14-MARKET | distant/near market ambience | Xa khi Cap liếc, mở stereo/clarity khi reveal; không recognizable speech. |
+| FX-14-PAPER | `foley-poster-wrap` | Chuyển print → cuộn đã mua, tiếng giấy thực; có thể dẫn sang phố. |
+| FX-14-POCKET | `foley-s09b-phone-pocket.mp3` | Vải và seam đúng lúc máy vào túi; kết trước callback. |
+| FX-14-POLAROID | `transition-photo-paper-settle` | Ảnh vào trang sau story hold, chạm nhẹ/tape. |
+| FX-14-PAGE | `transition-paper-turn` | Chapter turn và Recall reveal; variation khác nhau, không mỗi thẻ cùng âm. |
+| FX-14-HEADPHONE | `transition-headphone-settle` | Notebook→Listen Again, dứt trước clean listening. |
+| FX-14-TAG | MAIN/NB short musical tag | Chapter identity; không thắng/thua giả, không phát trong response. |
+
+Giữ toàn bộ Foley vật lý ở §6.2c (bát, TV tùy nhu cầu, tách, điện thoại, bước chân, gốm, túi, mở sổ); thêm các source độc lập khi thử nghe chứng minh cần. Mỗi cue record filename, source URI/license, in/out, sync frame, gain, fade, bus và take/version. Không đánh dấu source đã có chỉ vì tên logic đã ghi.
 
 ### 5.6. Nhịp và khoảng thở toàn tập
 
@@ -574,6 +669,51 @@ Mốc đo dùng bản Final Pacing ở §8. Kiểm lại khoảng thở khi thay
 - **Your Turn.** Giữ POV và tình huống khoảng 2,4 s trước câu hỏi. Chừa 7 s để tự nói tính theo âm lời, sau đó hiện đáp mẫu và giữ 3,45 s sau take để đọc hoặc tự nói lại.
 - **Summary → Closure → End Screen.** Tổng kết giữ 22 s, năm cụm và nghĩa trên cùng trang. CTA xuất hiện ở End Screen, sau khi đã có lời chào và nhịp kết của câu chuyện. Kiểm đọc Summary và CTA trên điện thoại trước khi khóa.
 - **Khoảng giữa các chương.** Hoàn tất hoạt động cũ → âm/chuyển trang → nhận ra bố cục mới → để mắt ổn định → mới nghe giọng. Không lấp khoảng đó bằng lời dẫn.
+
+### 5.7. Full-Episode Transition Cue Sheet — execution contract v2.14
+
+Mỗi dòng là direction thực thi, không phải timecode đã đo hoặc preset đã có. `E-out` = ease-out để settle; `E-io` = ease-in-out; `CUT` = 0 frame transition, có thể có hold trước/sau. Durations ở 30 fps, tính từ action/sound/voice anchor thực tế. `A/B` = chỉ candidate opening, không chạm bản D. §5.4 quyết định chapter states; §5.5 quyết định score. Với tất cả ranh giới, giữ hình/âm cũ đủ để hoàn tất ý, rồi chuyển và settle trước hoạt động kế. Không lấy thời lượng từ khoảng học. Một hiệu ứng chưa có phải test capability hoặc compositing clip frame-deterministic; không biến thành cut tĩnh vô điều kiện chỉ vì thiếu preset.
+
+| ID / ranh giới | Screen states → transition | Motion, thời lượng thử | Sync sound / settle | Source / phương án thực thi |
+|---|---|---|---|---|
+| TR-01 S00 street → apartment (A/B) | Wide phố → cửa sổ/cửa căn hộ → interior | Foreground matte 12–22f E-io, hoặc graphic match cửa | City L-cut vào room tone; settle trước montage | Opening source, cần matte cửa và shot vào tương thích nếu thử. |
+| TR-02 S00 thử đồ → phụ kiện (A/B) | Áo reject → panel lựa chọn → kính/tay | Intrusion 6–12f E-out, rhythmic cuts | Vải + nhịp MUS-01; không chime mọi ô | Opening D giữ; A/B chỉ nếu thêm variation rõ. |
+| TR-03 S00 perfume → mirror (A/B) | Spritz → reaction hold → mirror pose | CUT hoặc panel expansion 8–14f | Gag break, nhạc quay lại sau tiếng cười | Giữ dư âm gag D, không thêm mouth animation. |
+| TR-04 S01 ready → ping → S02 (A/B) | Watch → phone inset → Cap laptop | 6–10f intrusion, hard reset | Ping cắt score; keyboard J-cut; CK-03 sạch | D đã có, chỉ refine candidate nếu cần. |
+| TR-05 S02 → S03 (A/B) | Laptop detail → call split → Gemma | Eyeline/action cut, collapse 8–12f nếu split | Keyboard rút, voice L-cut, room tone | Bảo toàn D; không tự thay thoại/UI call. |
+| TR-06 S03 → S04a | Gemma nhận hẹn → door phone down → window night | Collapse 8–14f E-out nếu split; insert kính 10–14f | Đuôi lời dứt, room tone, mưa chỉ khi đêm lộ | Door/idea/window; không bật mưa như nghĩa rain check. |
+| TR-07 S04a → b | Búi tóc doorway → sofa cùng điểm hình | CUT chính xác, bowl insert 8–12f tùy cue | Bát/vải contact, cozy pluck thử; hold nhận ra gag | art-04-01 pair + art-04-02; ưu tiên match đã báo cáo. |
+| TR-08 S04c → S05a | Sofa settled → night glass → morning café glass → exterior | Graphic match CUT, 2–3 shot; nếu yếu dùng cut tương phản | Mưa lùi, khoảng phân ngày, motif sáng trên hình mới | Hai insert kính cùng hình dạng; gen mới nếu cần, không giả bình minh trong cùng căn hộ. |
+| TR-09 S05a → b | Leo/cửa → interior two-shot | Door/cột matte 12–20f E-io, chỉ sau greeting | Chuông tại cửa, AMB mở gần; không che voice Leo | MF-05A + café; matte/plate nối cần kiểm; cut theo chuông nếu wipe sai trục. |
+| TR-10 S05b cup → apology | Two-shot → inset tách → Cap/2shot | 8–12f mở/thu, hold reaction | Gốm/wood dứt trước xin lỗi; MUS-04 giảm | Cup handoff/insert, không duplicate cốc. |
+| TR-11 S05b → c | Cap hỏi → Gemma reverse | Eyeline CUT, pose vui→dịu | Lời đáp tự nhiên, CK-01/02 stable | Reverse art-05-01; không bắt buộc flashback. |
+| TR-12 S05c → d | Gemma reverse → mở two-shot tay lấy máy | 10–16f expansion hoặc CUT theo tay | Sau “pretty chill”, pickup MUS-05 sau câu chuyển | Phone-turn anchor, giữ hai tách. |
+| TR-13 S05d → S06a | Two-shot → phone presentation | Match on action CUT, insert tách nếu cần 8–10f | Tách contact, note nhịp giờ lẻ | ART-06-01; không cắt lặp vì đổi mã beat. |
+| TR-14 S06a → b | Setup thu trái → phone inset phải → rows scroll | 10–16f E-out; UI travel 8–18f theo ngón | Tick nhóm hàng, score tăng mật độ rồi stop | Page + phone-action-sheet; screen quadrilateral và matte tay. |
+| TR-15 S06b → c | Scroll stop → Cap reads → looks up → Gemma split | CUT reset; reveal 8–12f E-out sau câu hỏi | MUS-06 OFF; hold 0,8–1,2s thử trước câu; 1–2s aftermath theo take | Cap hero/acting sheet, Gemma sheet, không morph. |
+| TR-16 S06d → S07a | Deal two-shot → Art Exhibit row → gallery sign/name → arrival | Graphic match CUT, insert ngắn 8–18f nếu cần | Chờ Deal dứt; street steps J-cut, MUS-07 pickup | Phone UI editable; gallery exterior sign neutral, không CLOSED trước reveal. |
+| TR-17 S07a → b | Arrival → halt → sign | CUT theo chân dừng; sign inset 6–12f | Heel check, score stop/suspension | ART-07-01, chữ biển layer riêng; đủ đọc. |
+| TR-18 S07b reaction | Sign + Gemma → cô kiểm lịch | Inset shift/collapse 8–12f, settle | Room tone/phố; OFF hoặc sparse note, không fail buzzer | Gemma phone plate; giữ vỏ máy/pose. |
+| TR-19 S07b → c | Gemma hụt → Cap nghe → nhìn qua đường | Eyeline CUT, giữ phát hiện trước reveal | Market xa J-cut, không lộ lời người | Cap considers/across-street; perspective audio. |
+| TR-20 S07c → S08a | Cap eyeline → OTS street → wide chợ | Inset mở trong 0,86 s và giữ tổng 3,00 s sau “What?” | Ambience mở xa→gần, MUS-08 phrase; chuyển wide trước lời nhận ra chợ | Approved market across-street; inset dưới vùng mặt Cap. |
+| TR-21 S08a → b | Wide → cờ → đồ → mắt Gemma → quai Cap | Rhythmic montage 2–4 điểm cắt theo phrase; panel 8–12f | Cờ/chợ, score nhịp, ceramic sync; giảm trước thoại | art-08-01-page và inserts; không bắt buộc hết ô. |
+| TR-22 S08b → c | Quai → Gemma eyeline → poster → print acquired | Inset replacement 8–14f, graphic match giấy CUT | Gốm tail, giấy, discovery accent; CK-01 stable | art-08-02 print page/hero; match cùng bản in. |
+| TR-23 S08c → S09a | Rời quầy → foreground cột/giấy → phố | Occlusion wipe 12–20f hoặc motivated CUT | AMB chợ L-cut rồi phố, score chuyển MAIN | Matte quầy/cột nếu cần; cuộn poster đúng tay. |
+| TR-24 S09a → b → c | Walking → phone inset → pocket action → shared | 3,00 s chia 0,86 / 1,20 / 0,94 s; giữ khung qua lúc buông tay | Cloth sync nếu có take; two-shot ổn định trước lời bỏ lịch | ART-09-01 sheet, ba pose giữ cùng một miệng túi. |
+| TR-25 S09c gag | Shared CK-05 → reaction → shared payoff | Pose CUT hoặc 8–12f reaction panel sau CK | Khoảng trống ở punchline; motif quay lại sau laugh | ART-09-02, giữ cuộn giấy và hướng đi. |
+| TR-26 S09c → d | Two-shot → rear wide | Hard reset CUT hoặc pullback nhẹ có layer thật | Phố và MAIN cadence; 2,5–3,5s thử sau thoại | Rear wide, giữ dư âm độc lập chapter transition. |
+| TR-27 Story → Notebook | Wide → Polaroid → đặt trang | Scale/reframe + paper settle 18–30f E-io | Photo/paper + NB motif; 2,80s ổn định thử | Tách ảnh, khung Polaroid, tape, page; không zoom mặt. |
+| TR-28 Notebook item boundary | Current card → next card | Paper slide/turn 10–18f E-out | Paper rất nhẹ/không âm; sau cửa sổ đọc | TPL-02, chữ vector; không làm nhỏ font. |
+| TR-29 Notebook → Listen Again | Close page → headphone/listening layout | Page matte 15–26f E-io | Tag dứt trước mẫu đầu | TPL-03 + paper/headphone asset. |
+| TR-30 Listen pass switch | Clean layout → transcript sheet | Sheet reveal 10–16f E-out | One tag ngoài mẫu; giữ gap >3s | TPL-03 text editable, không transcript sớm. |
+| TR-31 Listen → Recall | Memory frame → covered phrase | Panel/page reveal 12–20f | Challenge tag rồi OFF; settle 2,48s thử | TPL-04; mask kín đáp án. |
+| TR-32 Recall item reveal/next | Question hold → answer → next card | 6–10f peel tại cue, 10–16f turn giữa mục | Không tick countdown; giữ đáp án sau voice | TPL-04, không lấy transition từ response. |
+| TR-33 Recall → Your Turn | Recall panel → Gemma POV | Expansion 15–24f E-io | Room tone café; settle 2,4s trước câu hỏi | MF-10/TPL-05; không morph/flip mặt. |
+| TR-34 Your Turn → Summary | POV → completed Notebook | Paper reframe 15–24f | Motif NB sau mẫu + hold | TPL-06, toàn bộ chữ ổn định trước 22s. |
+| TR-35 Summary → Closure | Complete page → close book → café | Paper/graphic match 15–24f | Paper cue/MAIN reprise; voice sau settle | TPL-07; không chuyển sớm khỏi Summary. |
+| TR-36 Closure → End Screen | Farewell → booklet + native zone | Booklet entry 10–16f, kết tĩnh | Musical cadence tự nhiên; giữ 12s thử | TPL-08, kiểm native zone Studio. |
+
+**Cue implementation fields:** mỗi TR ghi actual `start_frame`, `end_frame`, outgoing/incoming source + crop, z-order/matte, curve, sound cue ID, voice/CK guard, settle start/end, output preview và trạng thái. Mốc trong §8 là baseline; không copy timestamp cũ vào revision khi voice/cut thay. Kiểm transition đầu/giữa/cuối và không có flash đen/gutter hở, lớp sai hoặc méo ảnh. Với J/L-cut ghi riêng audio in/out, không trộn hai thoại đối kháng. Với chuyển ngày phải đọc được thời gian/không gian mới. Với chuyển chương, đếm cửa sổ học sau settle.
 
 ## 6. Đối chiếu artwork và năng lực dựng
 
@@ -601,7 +741,7 @@ Mốc đo dùng bản Final Pacing ở §8. Kiểm lại khoảng thở khi thay
 - **S08a–c · Artwork.** Reveal qua đường, Cap ở quầy gốm, cận tay và quai, reverse Gemma trêu, insert poster và hai trạng thái trước/sau khi mua. `MF-08A/B` là ref bố cục và bản in.
 - **S09a–d · Artwork.** Cặp pose tay + điện thoại trước/sau khi cất, miệng túi và lớp che nếu cần; two-shot có cuộn bản in, wide lưng hai người. `MF-09` là nguồn tham chiếu quần áo và phố.
 - **Opening nếu Owner mở revision.** Mặt màn hình/khoảnh khắc chuyển từ tin nhắn sang cuộc gọi, pose Gemma hơi bất ngờ. Giữ opening D làm mốc; chờ duyệt revision trước khi thay.
-- **Voice và Foley.** Đã tạo take cho các lượt mới S04–S09 bằng Jessica và Mark. [Danh mục take](en/05b_VOICE_PRODUCTION.md#4-final-pacing--take-mới-s04s09-và-phần-học). Cần audition stock cho tiếng đặt tách, tap/scroll, tiếp xúc quai gốm, bát mì, bước ngoài phố và mở sổ; cue nào không có take đúng thì gen/thu sau. [Danh mục theo cue](#55-đường-cong-âm-thanh)
+- **Voice và Foley.** Đã tạo take cho các lượt mới S04–S09 bằng Jessica và Mark. [Danh mục take](en/05b_VOICE_PRODUCTION.md#4-final-pacing--take-mới-s04s09-và-phần-học). Cần audition stock cho tiếng đặt tách, tap/scroll, tiếp xúc quai gốm, bát mì, bước ngoài phố và mở sổ; cue nào không có take đúng thì gen/thu sau. [Danh mục theo cue](#55-musical-score--sound-design--the-corner-stories)
 
 Khi đặt tranh, lấy nguyên art profile ZUP-01, approved master, canon/diễn xuất của đúng cut và continuity từ các khung liền kề. Wireframe Owner đính kèm là mẫu bố cục. [Prompt Kit và nguồn chuẩn](../../../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md)
 
@@ -1446,19 +1586,52 @@ Quiet isolated Foley of a small phone in a matte case sliding once into a soft-l
 Close tactile opening of one small thick softcover scrapbook on a table. A matte cardstock cover folds open, several textured pages rise together, then settle with one light flutter. Warm and clear enough to cue a change of chapter. No office paper shuffle, book slam, pen, library ambience, music or voices.
 ```
 
-### 6.2d. Screen-state & performance mapping — production revision v2.13
+#### Prompt bổ sung — expressive SFX và transition texture (v2.14)
 
-**Đây là cue thiết kế, chưa phải timeline đã chạy.** Dùng onset/offset từ take Final Pacing thật; không thay lời thoại, không retime toàn bộ audio. `HOLD` là giữ trạng thái hình; room tone/ambience vẫn có thể tiếp tục. Khoảng nghỉ tính từ âm cuối thực, không cộng trùng khoảng im trong take. `PAGE`/`SHEET` là cách tạo nguồn, không ép video hiện nguyên trang. Mọi plate mới ở đây chưa được gen/duyệt; kiểm source thực trước khi gán vào timeline.
+Gen/thu riêng từng âm, không bake thành sequence hoặc trộn với voice/BGM. Source length chỉ gợi ý; cắt theo cue thực tế. Các prompt dưới đây là pickup nếu audition kho chưa đạt; giữ Foley sạch phía trên. Musical accents lấy từ score/stem hoặc source có license và hợp key, không bắt buộc SFX generator tạo nhạc.
+
+| File dự kiến | Duration | Prompt (English) |
+|---|---|---|
+| `comic-wardrobe-swish.mp3` | 0.45–0.8 s | A quick playful sweep of soft cotton and denim through air, tactile brushed attack and short dry tail, no metallic slash, no voice or music. |
+| `comic-soft-sparkle.mp3` | 0.35–0.7 s | One restrained bright glassy glint with a warm soft attack and short airy decay, sophisticated editorial comic accent, no cartoon bells or long shimmer, no voice. |
+| `comic-checklist-tick.mp3` | 0.12–0.3 s | A tiny dry tactile wooden-paper tick, crisp but gentle, no notification melody, no repeated pattern, no voice or bed. |
+| `transition-paper-turn.mp3` | 0.6–1.1 s | One thick textured scrapbook page lifting and sweeping over, soft paper friction, brief landing, no office shuffle, no exaggerated whoosh, no music. |
+| `transition-photo-paper-settle.mp3` | 0.6–1.0 s | One matte instant photograph sliding onto textured paper and settling with a gentle tap, tiny tape press at the end, dry and intimate, no music. |
+| `transition-headphone-settle.mp3` | 0.6–1.0 s | Soft padded over-ear headphones placed on a wooden desk, muffled cushion contact and tiny fabric movement, no electronic chime or voice. |
+| `foley-poster-wrap.mp3` | 0.8–1.6 s | A single thick art print rolling into kraft paper, gentle dry paper flex and soft settling, no tearing, no plastic crackle, no crowd. |
+| `transition-soft-ink-sweep.mp3` | 0.35–0.7 s | A brief soft dry brush and textured paper sweep, restrained graphic transition sound with natural short tail, no huge cinematic riser, no voice. |
+| `amb-market-distant.mp3` | 8–12 s | Outdoor weekend craft market heard across a street, diffuse indistinct human murmur and distant cloth flutter, no intelligible speech, music or sharp foreground sounds, seamless edges. |
+| `amb-market-near.mp3` | 8–12 s | Warm outdoor craft market at stall distance, diffuse indistinct visitors and soft fabric movement, no intelligible speech, music or isolated foreground impacts, seamless edges. |
+
+**Score audition brief (không phải track đã chọn):** original or licensed instrumental; contemporary urban indie/jazz-pop, warm keys and acoustic plucks, brushed percussion, short recognizable main melodic cell, playful planning variation with removable percussion, sparse learning variation, warm closing cadence. No sung words, no distracting lead solo under dialogue, no sentimental corporate ukulele loop. Request stems or alternate versions if possible; record actual music source/license and verify compatibility before editing. Do not alter ElevenLabs voice settings.
+
+#### Transition artwork / compositing pickups — v2.14
+
+Chỉ tạo sau khi staging đã chốt, không dựa vào số lượng ảnh hay cost. Nếu source hiện có không đạt ý đồ, gen lại. Dùng BP-14/master/canon đầy đủ theo prompt kit, giữ nguồn chữ riêng.
+
+| Job logic | Output đề xuất | Brief / validation |
+|---|---|---|
+| TX-08 | `tr-08-night-window.png`, `tr-08-morning-cafe-window.png` | Hai hero/insert cùng graphic axis và mullion shape ở screen coordinates; địa điểm khác nhau, một đêm mưa, một sáng café; không giả cùng căn phòng. |
+| TX-09 | `tr-09-door-foreground.png` + clean interior/exterior nếu cần | Cửa/cột tiền cảnh đúng perspective và hướng, alpha/matte riêng, không che Leo trong lời. |
+| TX-16 | `tr-16-gallery-name-insert.png` | Biển tên gallery trung tính không CLOSED; editable graphic match cùng vị trí, màu/shape row Art Exhibit. Closure sign là source riêng ở S07b. |
+| TX-20 | `tr-20-market-foreground-matte.png` | OTS/gallery edge tách lớp nếu cần reveal/parallax, không làm biến dạng approved wide market. |
+| TX-23 | `tr-23-market-exit-foreground.png` | Cột/quầy/giấy gần máy đúng trục, silhouette đủ che khung nếu wipe; clean background nếu cần. |
+| TX-27 | Polaroid frame, tape, paper cover/page, clean rear wide | Dùng brand stationery đúng canon hoặc tạo mới; ảnh cuối story là lớp ảnh riêng, mask không cắt silhouette; không bake text. |
+| TX-29–36 | Book cover/page matte, headphone, Recall paper cover, POV frame | Tách layer để thực hiện chapter motion, giữ UI/text editable và đáp án kín. Không yêu cầu gen lại nhân vật khi không có diễn xuất mới. |
+
+### 6.2d. Screen-state & performance mapping — production revision v2.14
+
+**Đây là cue thiết kế, chưa phải timeline đã chạy.** Dùng onset/offset từ take Final Pacing thật; không thay lời thoại, không retime toàn bộ audio. `HOLD` là giữ trạng thái hình; room tone/ambience vẫn có thể tiếp tục. Khoảng nghỉ tính từ âm cuối thực, không cộng trùng khoảng im trong take. `PAGE`/`SHEET` là cách tạo nguồn, không ép video hiện nguyên trang. Các plate đã nhận/duyệt được ghi ở §3 và §6.2a; mọi pickup còn lại chưa xác nhận. Dùng source thật, không đánh đồng yêu cầu với tồn kho. Cue TR ở §5.7 điều khiển các ranh giới, MUS/FX ở §5.5 điều khiển âm thanh.
 
 | Cut | Screen states theo thứ tự (nguồn trong §6.2c) | Motion / audio / khoảng thở |
 |---|---|---|
 | S04a | door-phone-down → door-idea → inset window-rain | Giữ hụt hẫng sau cuộc gọi; chỉ mưa khi kính đêm hiện. Vai/mắt đổi trước match cut. |
 | S04b–c | sofa-bun-match + bowl-settle inset → gemma-laugh → gemma-relaxes | Match búi tóc; Foley bát đúng contact; hơi mì và TV bounce cục bộ; cười rồi thả vai, khoảng nhìn 1–2 s thử trước/hoặc sau câu tự nhận xét theo take. |
-| S05a | MF-05A → cup-two-shot → cup-slide-insert → cup-arrived → gemma-brightens | Chuông dẫn vào, tách tiếp đất trước lời; giữ người nghe ở punchline, không đổi góc mỗi câu. |
-| S05b–d | cap-apology → gemma-story-amused + inset tóc tối qua → cap-amused → gemma-cozy-story → cap-relief-phone-bridge | Xin lỗi chân thành; giữ ổn cụm CK-01/02; nụ cười Cap và tay lấy máy nối S06. Bụi vùng sáng/hơi tách không cạnh tranh mặt. |
+| S05a | MF-05A / Leo ở cửa → Gemma vẫy → door/chuông → interior | TR-08/09, giữ slot FP-LEO01 chờ take; không đặt thoại coffee ngoài quán. |
+| S05b–d | cup-two-shot → cup insert/arrived → cap-apology → gemma-story-amused → gemma-cozy-story → phone-turn two-shot | TR-10–12; thoại rút gọn hiện hành, không khôi phục gag/câu đã bỏ. CK-01/02 ổn định; hồi tưởng chỉ khi thực sự giúp hiểu. |
 | S06a–b | phone-turn → cup-before-contact/contact (nếu cần) → phone inset: checklist-top → checklist-scroll → checklist-stop | Two-shot thu về trái ~58–60%; inset phải không che mặt; UI cuộn theo ngón, Foley kính nhỏ; nhạc rút khi ngón dừng. |
 | S06c | cap-reads → cap-eyes-detail (nếu có giá trị) → cap-looks-up full → HOLD → Gemma search/fit-it-in split → cap-hold + gemma-delayed-smile → cap-reassures | Reset từ checklist. Miếng hài có anticipation và aftermath riêng; xem beat sheet ngay dưới. Không mouth-flapping. |
-| S06d | exhibit-two-shot → deal-two-shot → HOLD → gallery-arrival | Gemma chạm mục đầu, Cap gật nhẹ; để “Deal” rơi trước cut, không overlay chen vào. |
+| S06d | exhibit-two-shot → deal-two-shot → HOLD → gallery-arrival | Gemma chạm mục đầu, Cap gật nhẹ; để “Deal” rơi trước TR-16, không overlay chen vào câu. |
 | S07a–b | gallery-arrival → gallery-halt → sign inset → gemma-reads-sign → gemma-checks-phone | Bước chân dừng, cho đọc biển trước phản ứng; giữ nhịp sau “my whole list”. Không reveal chợ sớm. |
 | S07c–S08a | cap-considers → cap-across-street → market-across-street → market-interior-wide | Âm chợ dẫn mắt, mở không gian và ánh sáng; giữ khung reveal đủ đọc, thử 2–3 s không thoại khi phù hợp, không đè lời thoại. |
 | S08b | flags-and-crafts → gemma-eyes-light-up → cap-notices-pottery → cap-tests-mug + mug-handle-insert → mug-set-down → gemma-life-changing → cap-mug-reaction | Montage khám phá không thoại, chuyển động cờ nếu thấy rõ; Foley nhấc/đặt đúng thao tác; giữ quai cốc và phản ứng trước/sau “Life-changing”. |
@@ -1480,14 +1653,14 @@ Thời lượng dưới đây là cửa sổ thử cho miếng hài, không ph�
 | D06 | Gemma fit-it-in, Cap vẫn hiện | “Wait. I can fit that in.”; giữ panel ổn, không thêm chữ gag. |
 | D07 | Cap hold + Gemma delayed smile | Hold khoảng 1–2 s để khán giả hiểu cô cố tình đùa; không bắt buộc cắt sang cả hai pose nếu biểu cảm đã đọc được. |
 | D08 | Cap gọi “Gemma.” → Gemma “What?” → Cap reassures | Cho đối đáp có phản ứng; khi tới CK-05 giữ bố cục yên, thử 0,5–0,8 s giữa hai câu Cap và 0,8–1,2 s để Gemma tiếp nhận, căn theo audio thật. |
-| D09 | Two-shot mở, Gemma chạm mục đầu, Cap gật | Câu chốt S06d, giữ một nhịp rồi mới hard cut gallery. |
+| D09 | Two-shot mở, Gemma chạm mục đầu, Cap gật | Câu chốt S06d, giữ một nhịp rồi mới TR-16 sang gallery. |
 
 #### Kiểm hình động trước khi gen tiếp
 
 - **Registration:** so overlay các matched states ở cùng crop; mắt/kính, đường nền, vai và prop không nhảy ngoài chủ ý. Không dùng morph tự động giữa hai hình lệch giải phẫu. Nếu sheet lệch, chỉnh từ anchor hoặc gen plate riêng.
 - **Panel choreography:** kiểm đầu/giữa/cuối reveal, viền không đi qua vùng mắt–miệng, không stretch; kiểm crop thực của cả source page 1182 × 1330 và output mới. Full-frame 1080p không được nghiệm thu chỉ từ preview 540p.
 - **Environmental:** rain chỉ ở mặt kính; steam từ miệng bát/tách; TV bounce theo hướng màn hình; flags trong gió với che khuất đúng; bụi chỉ trong vùng ánh sáng. Chọn mask/overlay theo yêu cầu từng cảnh. Không coi effect mô tả trong prompt là đã render.
-- **Sound & pacing:** Foleys theo contact thật, không dùng click/chime thay thế chuyển động tay. Kiểm audio-only trước, sau đó cả hình/tiếng. Đo cửa sổ xử lý học tập và ranh giới chương theo §8.2, không đổi 07:31.57 thành target cứng. Giữ opening D và learning targets. Không thu lại hoặc đổi ElevenLabs voice block nếu không có quyết định của Owner.
+- **Sound & pacing:** Foleys theo contact thật, không dùng click/chime thay thế chuyển động tay. Kiểm audio-only trước, sau đó cả hình/tiếng. Đo cửa sổ xử lý học tập và ranh giới chương theo §8.2, không đổi 07:31.57 thành target cứng. Giữ opening D làm baseline và learning targets; thực thi revision transition/audio theo §5.5/§5.7. Không thu lại hoặc đổi ElevenLabs voice block nếu không có quyết định của Owner.
 - **Execution:** xuất các nhóm source đã chỉ định, tách file, QC crop và đăng ký nguồn, cập nhật timeline theo cue thật, render S06 hoàn chỉnh rồi S04–S09 và toàn tập. Kiểm capability Vidkit hiện hành trước khi dùng; nếu gap thì triển khai/test theo quy trình repo, không chỉ ghi audit. Không giảm chất lượng vì asset count/reuse. QG-6 tiếp tục mở.
 
 ### 6.3. Khả năng dựng và cách kiểm
@@ -1495,6 +1668,16 @@ Thời lượng dưới đây là cửa sổ thử cho miếng hài, không ph�
 - **Có sẵn.** Hard cut, hold và cặp pose dựng trực tiếp cho match cut `S04b`, deadpan `S06c`, mắt Cap `S07c`. Inset/polygon và chuyển split được triển khai trong [comic_factories.py](../../../../../../tools/vidkit/vidkit/project/impl/comic_factories.py). Dùng cho panel hồi tưởng hoặc chi tiết khi test cho thấy điểm nhìn rõ. Cue thoại, ambience và SFX bám mã cut trong [audio design](06b_AUDIO_DESIGN.md).
 - **Gap có điều kiện · S09b.** Nếu animatic cần thấy điện thoại đi mượt dưới tay và qua miệng túi trong một cut, [MaskedLayer](../../../../../../tools/vidkit/vidkit/scene/impl/masked_layer.py) dùng ảnh mask hoặc hộp tĩnh; [intent_wiring](../../../../../../tools/vidkit/vidkit/project/impl/intent_wiring.py) dựng mask từ cấu hình hộp/subject. Chưa thấy hook mask theo pose tay trong đường này. Thử hai hoặc ba pose vẽ rõ tay/điện thoại/miệng túi trước. Nếu cú cất vẫn khó đọc hoặc mất nhịp, dùng compositing clip alpha với lớp miệng túi ở trên hoặc đặc tả mask theo từng trạng thái: pose, matte, cue, trật tự lớp; kiểm đầu–giữa–cuối ở 16:9 và điện thoại. Tiêu chí là người xem thấy điện thoại thực sự vào túi trước callback “Let's play it by ear”.
 - **Animatic.** Dùng take Final Pacing đã được báo cáo tại §8.3, ráp §5.2 và §6.2d bằng artwork và thoại tương ứng, ghi điểm người xem nhận ra chuyện gì vừa đổi. Xem nối `S06c–S08b` để kiểm nhịp deadpan, biển và trục đường; xem `S09a–d` để bảo đảm lựa chọn của Gemma đọc được bằng hình. Chốt timing theo kết quả xem, sau đó kiểm crop, eyeline, continuity và split-attention trên bản xuất có tiếng.
+
+---
+
+### 6.4. Dynamic Editing & Sound Implementation Pass
+
+1. Freeze bản v2.13 mới nhất, Opening D và voice takes; lưu baseline render/manifest. Kiểm latest source thật, pickup Leo chưa có take không coi là đã thu. Đối chiếu timeline và `06b_AUDIO_DESIGN.md`; giải quyết cue cũ/mới trùng bằng mapping ID, không sửa upstream thoại hoặc voice block.
+2. Tạo transition manifest theo TR-01..36 và score manifest MUS-01..16 + FX/Foley. Với mỗi cue ghi source URI/path/license, trạng thái, actual frame/timecode, geometry/easing, bus, gain/fades, sync anchor và guard CK. Các mã logic chưa phải Vidkit API. Audit API hiện hành, thử mask/polygon/inset/keyframes, audio overlap/automation; nếu gap, implement/test theo quy trình repo hoặc compositing clip có alpha/định thời đúng. Không đánh dấu capability PASS từ mô tả này.
+3. Dựng candidate riêng các điểm TR-08, TR-09, TR-15, TR-16, TR-20, TR-23 và TR-27–36. A/B so baseline ở cùng mức nghe, cùng thoại và story/learning content. Opening TR-01–05 chỉ A/B nếu mở revision. Chọn bản có động cơ kể chuyện, không chấm theo số hiệu ứng.
+4. Audition BGM và SFX trên đoạn có voice thật. Lập music in/out, bar/beat, key/stem và transitions; render mix dialogue-only, music-only, SFX/AMB/FOL/COM/TRN stems hoặc nhóm tương đương khi công cụ hỗ trợ, và full mix. QC mono/phone, clipping, sync, CK guards, fatigue. Nếu thiếu source có license, tìm/thu/gen mới thay vì lấp bằng stock bất kỳ.
+5. Ghép toàn Long (S00–TPL-08); kiểm continuity, thời gian học, marker actual, QG-6. Cập nhật storyboard/Audio Design/asset register/timeline theo quyết định thật, không chỉ proposal. Xuất MP4 full episode, A/B clips có timecode, mix/stems và QC report. Chỉ chốt Owner acceptance sau nghe xem toàn tập. Không ép 07:31.57 làm target; không giảm chất lượng để reuse hoặc tiết kiệm. Không skeletal animation.
 
 ---
 
@@ -1519,11 +1702,16 @@ Thời lượng dưới đây là cửa sổ thử cho miếng hài, không ph�
 | `VQ-15` | Chapter Transition & Reorientation. Hoạt động cũ hoàn tất, phần mới nhận diện và ổn định trước lời dẫn. | Kiểm đủ sáu mốc của từng điểm chuyển theo §8.2 trên MP4. |
 | `VQ-16` | Full Episode Viewing Experience. Story, phần học và kết tập có nhịp riêng, dễ theo dõi khi xem liền. | Ba lượt QC theo §8.2 và xác nhận nghe xem của Owner. |
 
-**Trạng thái QG-6.** Mở. Đối chiếu Final Pacing với tiêu chí nghe, xem và thực hành ở §8. Kiểm tiếp artwork theo cut và đọc chữ trên điện thoại.
+| `VQ-17` | Dynamic editing: chuyển cảnh có động cơ, variation và settle; không slideshow/hiệu ứng lặp máy móc, không phá trục. | Transition manifest TR-01..36, A/B clips trọng điểm, đầu/giữa/cuối transition ở 1080p; Owner xem liên tục. |
+| `VQ-18` | Musical storytelling: nhận diện theme, biến thể, điểm vào/ra theo phrase, dropout có chủ đích, không stock bed đơn điệu. | Score manifest MUS-01..16 với source/license và audio-only/full mix, audit cue theo timecode. |
+| `VQ-19` | SFX/ambience: contact chính xác, perspective, accents chọn lọc, sound bridge; không lặp whoosh/ding hoặc che thoại. | SFX manifest, stems hoặc grouped buses, sync test, mono/phone audition. |
+| `VQ-20` | Entertainment & learning balance: truyện đủ hấp dẫn không cần mục tiêu học; chương có identity, khoảng học không bị transition chiếm. | Xem full MP4, kiểm cửa sổ CK/Recall/Your Turn/Summary, phản hồi Owner có timecode; technical PASS không thay creative PASS. |
+
+**Trạng thái QG-6.** Mở. VQ-17…20 chưa nghiệm thu; VQ-13…16 và các mục còn mở tiếp tục theo baseline. Không coi file revision là render hoặc mix đã đạt.
 
 ## 8. Bản dựng Final Pacing và QC
 
-Opening D là chuẩn cho phần mở. Thời lượng S04–S09 theo diễn xuất, khoảng phản ứng và hành động trong khung.
+Opening D là chuẩn cho phần mở. Thời lượng S04–S09 theo diễn xuất, khoảng phản ứng và hành động trong khung. Bản v2.14 thêm thời gian chuyển/settle nếu cần, không trừ vào hoạt động học. Mọi thử nghiệm opening chỉ xuất candidate A/B.
 
 ### 8.1. Bàn đọc và thu thoại
 
@@ -1542,7 +1730,7 @@ Opening D là chuẩn cho phần mở. Thời lượng S04–S09 theo diễn xu�
 
 ### 8.3. Bản ráp và bằng chứng
 
-**Baseline v2.12, giữ nguyên để đối chiếu.** Revision v2.13 chưa chạy render, chưa có source mới, chưa kiểm độc lập take/MP4/implementation. Các số dưới đây là số báo cáo của tài liệu gốc, không phải kết quả của revision mới.
+**Baseline v2.12, giữ nguyên để đối chiếu.** Kết quả candidate v2.14 nằm ở §8.5, tách khỏi các số baseline dưới đây. Các số dưới đây là số báo cáo của tài liệu gốc, không phải kết quả của revision mới.
 
 - [MP4 · Final Pacing Animatic](../owner-review/pacing-pass/pilot01-final-pacing-animatic.mp4) · [Timeline](en/timeline.final-pacing.json) · [Take và nguồn](en/05b_VOICE_PRODUCTION.md#4-final-pacing--take-mới-s04s09-và-phần-học). MP4 dài 07:31.57, 960×540, 30 fps, SHA-256 bắt đầu bằng `0b5dab40788a`. Opening D kết ở 00:45.40. Phần truyện kết ở 03:23.43 trước khi mở sổ.
 - **Đối chiếu thoại S04–S09.** Đã kiểm nội dung từng take bằng nhận dạng lời và waveform. 01:46.10 vào “When do we breathe?”. Khoảng ngắt giữa hai câu của Cap ở 01:52.28 là khoảng 0,58 s theo ngưỡng −42 dB. Gemma bắt đầu đáp khoảng 01:56.56. Ở gallery, take “Right on time” đã cắt lại để giữ đủ đuôi trước khi Gemma thấy biển. Lượt nghe đánh giá ngữ điệu và độ tự nhiên vẫn mở.
@@ -1550,7 +1738,7 @@ Opening D là chuẩn cho phần mở. Thời lượng S04–S09 theo diễn xu�
 - **Notebook.** Thẻ đầu hiện cụm lúc 03:26.23 cùng cue đọc, hiện nghĩa lúc 03:28.74, ví dụ lúc 03:31.74 và trở lại cụm cùng nghĩa lúc 03:36.04. Cửa sổ dành cho nghĩa, ví dụ và đọc lại lần lượt 3,00 s, 4,30 s và 2,80 s. Thẻ *ended up* có 4,35 s cho state cụm và thoại trước khi chuyển nghĩa.
 - **Listen Again và Recall.** Lượt nghe sạch bắt đầu 04:39.34, lượt có chữ lúc 05:00.97. Recall bắt đầu 05:21.84. Khoảng từ âm cuối câu hỏi đến reveal ước lượng từ mốc nhận dạng lời là 4,70 / 5,30 / 6,04 / 4,97 / 6,10 s theo thứ tự. Câu hỏi tối thứ Sáu đi vào khoảng 06:02.56.
 - **Your Turn và phần kết.** POV hiện lúc 06:29.32. Có khoảng 7,15 s tính từ âm cuối câu hỏi đến đầu mẫu đáp. Reveal lúc 06:41.45, giữ thêm 3,45 s sau file mẫu. Summary hiện 22 s từ 06:49.02, trước lời chào 07:11.02 và End Screen 07:19.57.
-- **Trạng thái QC.** Đã rà chữ và bố cục ở các khung phát hành mẫu, đối chiếu cue và kiểm giải mã hình/tiếng. Cần nghe trọn tập, xem liền và thử hoạt động học trên điện thoại với Owner. Artwork còn thiếu theo §6.2a. QG-6 giữ mở ở VQ-13…16.
+- **Trạng thái QC.** Đã rà chữ và bố cục ở các khung phát hành mẫu, đối chiếu cue và kiểm giải mã hình/tiếng. Cần nghe trọn tập, xem liền và thử hoạt động học trên điện thoại với Owner. Artwork còn thiếu theo §6.2a. QG-6 baseline còn mở VQ-13…16; revision bổ sung VQ-17…20 chưa nghiệm thu.
 
 ### 8.4. Cửa sổ học theo từng mục
 
@@ -1561,3 +1749,21 @@ Mốc tính theo giây. Với Notebook, đọc tuần tự thời gian cả th�
 - **Ended up.** Notebook 16,80 s, thoại 3,35 s, đọc 3,20 / 4,30 / 3,10 s. Listen Again ngoài thoại 2,26 / 2,26 s.
 - **It was pretty chill.** Notebook 13,64 s, thoại 1,19 s, đọc 2,80 / 4,00 / 2,80 s. Listen Again ngoài thoại 1,96 / 1,96 s.
 - **Let’s play it by ear.** Notebook 14,99 s, thoại 1,44 s, đọc 3,00 / 4,60 / 3,10 s. Listen Again ngoài thoại 2,22 / 2,22 s.
+
+
+### 8.5. Candidate v2.14 · Dynamic editing và sound QC
+
+- **Bản xem.** [MP4 toàn tập 7:21,24](../owner-review/pacing-pass/dynamic-editing-v2.14/pilot01-v214-full-review.mp4) · [Reel A/B 16 điểm, 2:03](../owner-review/pacing-pass/dynamic-editing-v2.14/pilot01-v214-ab-reel.mp4) · [Timeline candidate](en/timeline.dynamic-editing.v2.14.json) · [Cue manifest](../owner-review/pacing-pass/dynamic-editing-v2.14/cue-manifest.json). A dùng timeline Final Pacing trước revision, B dùng candidate mới. Opening D được lấy từ MP4 đã duyệt để ghép bản xem.
+- **Điểm dựng đã thử.** Match kính đêm và sáng, chuông cửa dẫn vào quán, dừng nhạc trước câu deadpan, mở ô chợ bên dưới mặt Cap rồi cắt rộng, dùng pose cut cho tay cất máy, giữ khung lưng trước khi chuyển Notebook. Các chuyển chương dùng inset toàn trang vào khung, với thời gian ổn định đo từ lúc trang đã vào đủ.
+- **Kiểm kỹ thuật (2026-12-10).** Vidkit dựng candidate 720p30 và xuất frame 1080p ở điểm nối đã chọn. Kiểm giải mã hình/tiếng của MP4 và phụ đề Anh. Mix MP4 đo −16,0 LUFS-I và −1,9 dBTP. Notebook còn 2,80 s sau settle, Recall 2,48 s, Your Turn 2,40 s trước câu hỏi, Summary 22 s sau settle và End Screen 12 s ổn định. Cửa sổ tự đáp và take mẫu Your Turn giữ theo Final Pacing.
+- **Còn mở.** Take Leo, các biến thể motif riêng, Foley tay/vải/giấy/gốm khớp contact, một số matte và động tác Polaroid/đóng sổ. Manifest ghi từng cue đã dựng, biến thể tạm và các điểm chưa đủ nguồn. Cần xem nghe liền một lượt, thử loa điện thoại và kiểm native End Screen trong Studio trước Human Gate.
+
+#### Review nhịp chuyển · 2 khung mỗi giây
+
+- **Bản so.** [Flipbook phần truyện](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-2fps-story.jpg) · [Flipbook chuyển chương](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-2fps-chapters.jpg) · [Clip A/B có tiếng](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-slow-ab.mp4). Mỗi dòng lấy mẫu cách 0,5 s quanh mốc bắt đầu chuyển. A là candidate v2.14 trước góp ý, B là bản làm chậm.
+- **Bản B.** [Toàn tập 30 fps](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-slow-full-review.mp4) · [Timeline](en/timeline.dynamic-editing.v2.14-slow.json) · [Kiểm thời lượng](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/review-timing.json). Tăng thời gian vào ô checklist từ 0,18 lên 0,59 s, ô chợ từ 0,48 lên 0,71 s và chuyển chương lên 0,80–1,10 s. Giữ các cú cắt theo hành động và nhịp im trước deadpan. Các khoảng học được đo lại từ lúc khung đã ổn định và giữ bằng bản A.
+- **Hai ô giữ 3 giây sau review.** [Hé lộ chợ](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-market-hold.mp4) · [Gemma cất điện thoại](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-pocket-hold.mp4) · [Lấy mẫu 2 khung/giây](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-holds-2fps.jpg) · [Bản toàn tập cập nhật](../owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-holds-full-review.mp4) · [Timeline](en/timeline.dynamic-editing.v2.14-slow-holds.json). Lời nhận ra chợ và lời bỏ lịch đi sau ô chèn. Giữ các khoảng học đã đo ở bản B.
+
+Ghi theo từng cue `TR-ID | baseline time | candidate time | source/crop/matte | actual duration/settle | audio cue/source | CK overlap | issue | decision | render/hash`. Với score `MUS-ID | source/license | phrase/bar | in/out | gain/duck | mute/return | audition decision`. Với SFX `FX/Foley ID | source/license | sync frame | bus/gain/fade | issue`. Test full mix, audio-only, phone/mono; kiểm xem không lời học có vẫn thú vị, đoạn nào đều đều, chỗ nào quá tải, rồi thử lại cùng đoạn. Không đánh dấu PASS nếu chỉ kiểm decode hoặc không nghe bản mix.
+
+**Changelog v2.14:** sửa trực tiếp từ snapshot Owner gửi `Pasted text(20261209-152332).txt`; cập nhật §1.5, §3, §5.2–5.7, §6.2c–d, §6.4, §7–8. Giữ nguyên các khối prompt mỹ thuật/character gốc, toàn bộ dòng thoại hiện hành, source/crop/approval do bản trước báo cáo và các số baseline. Bổ sung 36 cue transition, 16 cue BGM, five-layer SFX và pickup manifest; sửa mapping S05 theo thoại rút gọn và Leo. Chưa truy cập repo, Audio Design file riêng, MP4/timeline hoặc audio source thực tế để audition/verify; các mã mới và timing là yêu cầu thiết kế, không phải kết quả build.

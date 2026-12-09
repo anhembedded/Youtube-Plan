@@ -68,7 +68,7 @@ Cue sau opening đã cập nhật ở §3.2.
 
 ### 3.2. Cue theo cut — S04–S09
 
-Các cue ở mục này mô tả timeline đã dùng take cũ. Định hướng dựng hiện hành nằm trong [storyboard §5.5](06_VISUAL_STORYBOARD.md#55-đường-cong-âm-thanh). Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
+Các cue ở mục này mô tả timeline đã dùng take cũ. Định hướng dựng hiện hành nằm trong [storyboard §5.5](06_VISUAL_STORYBOARD.md#55-musical-score--sound-design--the-corner-stories). Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
 
 - **S04a–c · Từ hụt hẫng đến thư thái.** Sau đuôi “works”, đưa mưa `SFX-04` vào và nối qua match cut khi thấy bộ đồ ngủ. Giữ mưa rất nhẹ dưới `T04` (2,603 s). Dùng tiếng cười trong take nếu có; tránh BGM báo trước nét cười. Để mưa lắng khi sang sáng.
 - **S05a–d · Hai người gặp lại.** `SFX-05` dẫn từ mặt tiền vào bàn. Tiếng tách nhẹ ở khoảng trống trước lời xin lỗi nếu take nền phù hợp. `T05` (4,238 s) rồi `T06` (5,030 s); giữ nền ổn định qua cả hai. Khoảng im sau “pretty chill” dành cho Cap nhẹ nhõm. Tiếng giấy dẫn sang `S06a`.
@@ -80,7 +80,7 @@ Các cue ở mục này mô tả timeline đã dùng take cũ. Định hướng 
 
 ### 3.3. Cầu âm giữa các phần của animatic v2.7
 
-Các mốc trong [timeline animatic](en/timeline.animatic.json) tính từ đầu S04, cộng 45,50 s để đối chiếu MP4 ghép. [Cue hình tương ứng](06_VISUAL_STORYBOARD.md#54-cue-chuyển-phần-toàn-tập)
+Các mốc trong [timeline animatic](en/timeline.animatic.json) tính từ đầu S04, cộng 45,50 s để đối chiếu MP4 ghép. [Cue hình tương ứng](06_VISUAL_STORYBOARD.md#54-cue-chuyển-phần-toàn-tập--chapter-choreography)
 
 - **Story → Notebook.** Room tone phố lùi sau wide kết; Foley vải dùng tạm cho nhịp mở sổ. Motif acoustic vào sau Foley và trước câu đầu dưới trang giấy.
 - **Notebook → Listen Again.** Tắt motif sau thẻ năm. Chime ngắn từ take riêng, đuôi chime dứt trước cụm đầu. Cả lượt sạch đi hết trước lượt có transcript. Voice giữ nguyên bản gốc và không tô thêm bằng thoại dẫn.
@@ -114,3 +114,9 @@ Các khoảng nền, thoại và Foley ở bản ráp mới lấy từ [timeline
 - **Lời học.** Câu Recall mới có ngắt nhóm ý và gắn đúng bối cảnh. Kiểm từ âm cuối câu hỏi tới reveal. Với POV, tách cửa sổ tự nói khỏi lúc nhân vật hỏi và lúc lời mẫu vào. Giữ đoạn đọc lại sau câu mẫu.
 - **Bằng chứng.** [Timeline Final Pacing](en/timeline.final-pacing.json) · [Take và nguồn](en/05b_VOICE_PRODUCTION.md#4-final-pacing--take-mới-s04s09-và-phần-học) · [QC theo timecode trong storyboard](06_VISUAL_STORYBOARD.md#83-bản-ráp-và-bằng-chứng).
 - **S04 → S05 · Đêm sang sáng.** Giữ hình sofa sau FP01, mưa rút và chừa khoảng lặng. Cắt sang mặt tiền với phố buổi sáng, chừa lời chào `FP-LEO01`, rồi dùng chuông cửa để đổi sang room tone quán. Thoại cà phê FP02–03 bắt đầu trong quán. Từ đó nối thẳng FP08, FP09, FP12 rồi FP14 để sang đoạn checklist. Lời Leo chờ take riêng.
+
+## v2.14 · Audio candidate
+
+- **Score thử.** `BGM-01_urban-acoustic-warm_30s.mp3` dùng temp phrase ở sofa, sáng thứ Bảy, checklist, mở chợ, poster và wide kết. Tắt score trước câu deadpan và trong các lượt Listen Again. `AUD-END_amn15-outro-jingle_30s.mp3` vào khi end layout ổn định. Chưa đánh dấu tempo/key hoặc phrase/bar là đã audition; chưa có biến thể riêng của Gemma, Cap và Notebook.
+- **Tiếng môi trường và điểm chạm.** Giữ mưa ở sofa, đổi sang phố và chuông, rồi mới đổi sang nền quán. Dùng lớp chợ xa để dẫn góc nhìn Cap, rộng hơn khi sang chợ. Giữ quiet tại động tác cất máy khi chờ Foley vải đúng contact. [Cue manifest và timecode](../owner-review/pacing-pass/dynamic-editing-v2.14/cue-manifest.json).
+- **File nghe riêng từ S04.** [Dialogue](../owner-review/pacing-pass/dynamic-editing-v2.14/pilot01-v214-dialogue.m4a) · [Score](../owner-review/pacing-pass/dynamic-editing-v2.14/pilot01-v214-score.m4a) · [Ambience và effects](../owner-review/pacing-pass/dynamic-editing-v2.14/pilot01-v214-ambience-effects.m4a) · [Full mix S04 đến End Screen](../owner-review/pacing-pass/dynamic-editing-v2.14/pilot01-v214-story-and-learning-mix.m4a). Các stem dùng cue và gain từ bản ráp trước khi chuẩn hóa mức nghe của MP4 ghép Opening D.

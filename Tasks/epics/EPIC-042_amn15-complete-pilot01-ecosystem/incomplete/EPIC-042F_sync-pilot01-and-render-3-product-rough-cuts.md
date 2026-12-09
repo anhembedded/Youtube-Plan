@@ -95,6 +95,8 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
+- **Candidate v2.14.** Đã dựng [bản toàn tập và reel A/B](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#85-candidate-v214--dynamic-editing-và-sound-qc) với timeline riêng. Opening D và take thoại giữ làm mốc. Còn Leo, nguồn motif/Foley và kiểm xem nghe liền trên điện thoại trước Human Gate. Tiếp theo duyệt các điểm A/B, lấy take còn thiếu và cập nhật mix trước khi khóa master.
+
 - **Bản nối S04–S05 (2026-12-09).** Đã render [bản đêm sang sáng và gọn thoại café](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/pilot01-s04-s05-night-to-morning.mp4). Timeline Final Pacing qua lint, đã ráp S04, S06 và khung tới gallery. Còn take Leo `FP-LEO01`, tích hợp S07b–S09, kiểm cả tập trên điện thoại và Human Gate. Tiếp theo nhận take Leo, khóa nhịp tại mặt tiền rồi nối phần truyện còn lại.
 
 - **Pacing & Breathing Room:** Đã dựng [animatic toàn tập và mốc QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/pilot01-pacing-animatic.mp4) bằng take hiện có. Chờ Owner xem/nghe trên điện thoại, bàn đọc và take thoại revision. QG-6 còn mở.

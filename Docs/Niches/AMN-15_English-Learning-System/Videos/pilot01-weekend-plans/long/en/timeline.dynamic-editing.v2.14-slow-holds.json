@@ -1,0 +1,3560 @@
+{
+  "$schema": "../../../../../../../tools/vidkit/docs/schema/timeline.schema.json",
+  "schema": "timeline/1",
+  "comment": "Pilot 01 v2.14 slow edit with Owner-directed three-second holds on the market reveal and Gemma pocketing her phone.",
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -1.6
+  },
+  "pictures": {
+    "MF-01": {
+      "file": "../../assets/images/MF-01_gemma-ready.jpg"
+    },
+    "MF-01B": {
+      "file": "../../assets/images/MF-01B_gemma-phone-text.jpg"
+    },
+    "MF-02": {
+      "file": "../../assets/images/MF-02_cap-work-error.jpg"
+    },
+    "MF-03A": {
+      "file": "../../assets/images/MF-03A_gemma-call.jpg"
+    },
+    "MF-03B": {
+      "file": "../../assets/images/MF-03B_cap-call.jpg"
+    },
+    "MF-04": {
+      "file": "../../assets/images/MF-04_gemma-pajamas-rain.jpg"
+    },
+    "MF-04B": {
+      "file": "../../assets/images/MF-04B_gemma-sofa-fullbleed.jpg"
+    },
+    "MF-05": {
+      "file": "../../assets/images/MF-05_cafe-reunion.jpg"
+    },
+    "MF-05A": {
+      "file": "../../assets/images/MF-05A_cafe-exterior-open.jpg"
+    },
+    "MF-06": {
+      "file": "../../assets/images/MF-06_cafe-overplanned.jpg"
+    },
+    "MF-07": {
+      "file": "../../assets/images/MF-07_closed-gallery.jpg"
+    },
+    "MF-08A": {
+      "file": "../../assets/images/MF-08A_market-discovery.jpg"
+    },
+    "MF-08B": {
+      "file": "../../assets/images/MF-08B_market-print-smile.jpg"
+    },
+    "MF-09": {
+      "file": "../../assets/images/MF-09_street-callback.jpg"
+    },
+    "MF-10": {
+      "file": "../../assets/images/MF-10_office-pov-lunch.jpg"
+    },
+    "MF-11": {
+      "file": "../../assets/images/MF-11_cafe-until-next-time.jpg"
+    },
+    "TPL-01": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-01.png"
+    },
+    "TPL-06": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-06.png"
+    },
+    "TPL-08": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-08.png"
+    },
+    "TPL-05_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-05_question.png"
+    },
+    "TPL-05_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-05_hold.png"
+    },
+    "TPL-05_R": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-05_one_natural_reply.png"
+    },
+    "TPL-02_01": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-02_01.png"
+    },
+    "TPL-03_01": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_2_transcript.png"
+    },
+    "TPL-02_02": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-02_02.png"
+    },
+    "TPL-03_02": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_02_pass_2_transcript.png"
+    },
+    "TPL-02_03": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-02_03.png"
+    },
+    "TPL-03_03": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_03_pass_2_transcript.png"
+    },
+    "TPL-02_04": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-02_04.png"
+    },
+    "TPL-03_04": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_04_pass_2_transcript.png"
+    },
+    "TPL-02_05": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-02_05.png"
+    },
+    "TPL-03_05": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_05_pass_2_transcript.png"
+    },
+    "TPL-03_01_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_1_clean.png"
+    },
+    "TPL-03_01_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_2_transcript.png"
+    },
+    "TPL-04_01_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_01_question.png"
+    },
+    "TPL-04_01_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_01_hold.png"
+    },
+    "TPL-04_01_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_01_answer_reveal.png"
+    },
+    "TPL-03_02_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_02_pass_1_clean.png"
+    },
+    "TPL-03_02_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_02_pass_2_transcript.png"
+    },
+    "TPL-04_02_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_02_question.png"
+    },
+    "TPL-04_02_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_02_hold.png"
+    },
+    "TPL-04_02_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_02_answer_reveal.png"
+    },
+    "TPL-03_03_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_03_pass_1_clean.png"
+    },
+    "TPL-03_03_P2": {
+      "file": "produce/VP-026_en/plates_render/final-pacing/TPL-03_03_pass_2_transcript.png"
+    },
+    "TPL-04_03_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_03_question.png"
+    },
+    "TPL-04_03_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_03_hold.png"
+    },
+    "TPL-04_03_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_03_answer_reveal.png"
+    },
+    "TPL-03_04_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_04_pass_1_clean.png"
+    },
+    "TPL-03_04_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_04_pass_2_transcript.png"
+    },
+    "TPL-04_04_Q": {
+      "file": "produce/VP-026_en/plates_render/final-pacing/TPL-04_04_question.png"
+    },
+    "TPL-04_04_H": {
+      "file": "produce/VP-026_en/plates_render/final-pacing/TPL-04_04_hold.png"
+    },
+    "TPL-04_04_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_04_answer_reveal.png"
+    },
+    "TPL-03_05_P1": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_05_pass_1_clean.png"
+    },
+    "TPL-03_05_P2": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-03_05_pass_2_transcript.png"
+    },
+    "TPL-04_05_Q": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_05_question.png"
+    },
+    "TPL-04_05_H": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_05_hold.png"
+    },
+    "TPL-04_05_A": {
+      "file": "produce/VP-026_en/plates_render/video/TPL-04_05_answer_reveal.png"
+    },
+    "PROOF-SOFA-RAIN": {
+      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-SOFA-RAIN.jpg"
+    },
+    "PROOF-COFFEE": {
+      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-COFFEE.jpg"
+    },
+    "PROOF-CLOSED": {
+      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-CLOSED.jpg"
+    },
+    "PROOF-MARKET-TEXTURE": {
+      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-MARKET-TEXTURE.jpg"
+    },
+    "Page": {
+      "file": "../../owner-review/storyboard-v2.9/layout-test/paper.png"
+    },
+    "GemmaLeft": {
+      "file": "../../owner-review/storyboard-v2.9/layout-test/GemmaLeft.jpg"
+    },
+    "PhoneThree": {
+      "file": "../../owner-review/storyboard-v2.9/layout-test/PhoneThree.jpg"
+    },
+    "PhoneSix": {
+      "file": "../../owner-review/storyboard-v2.9/layout-test/PhoneSix.jpg"
+    },
+    "GemmaPayoff": {
+      "file": "../../owner-review/storyboard-v2.9/layout-test/GemmaPayoff.jpg"
+    },
+    "CapPayoff": {
+      "file": "../../owner-review/storyboard-v2.9/layout-test/CapPayoff.jpg"
+    },
+    "TPL-02_01-context": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_01-context.png"
+    },
+    "TPL-02_01-phrase": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_01-phrase.png"
+    },
+    "TPL-02_01-meaning": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_01-meaning.png"
+    },
+    "TPL-02_01-example": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_01-example.png"
+    },
+    "TPL-02_02-context": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_02-context.png"
+    },
+    "TPL-02_02-phrase": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_02-phrase.png"
+    },
+    "TPL-02_02-meaning": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_02-meaning.png"
+    },
+    "TPL-02_02-example": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_02-example.png"
+    },
+    "TPL-02_03-context": {
+      "file": "produce/VP-026_en/plates_render/final-pacing/TPL-02_03-context.png"
+    },
+    "TPL-02_03-phrase": {
+      "file": "produce/VP-026_en/plates_render/final-pacing/TPL-02_03-phrase.png"
+    },
+    "TPL-02_03-meaning": {
+      "file": "produce/VP-026_en/plates_render/final-pacing/TPL-02_03-meaning.png"
+    },
+    "TPL-02_03-example": {
+      "file": "produce/VP-026_en/plates_render/final-pacing/TPL-02_03-example.png"
+    },
+    "TPL-02_04-context": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_04-context.png"
+    },
+    "TPL-02_04-phrase": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_04-phrase.png"
+    },
+    "TPL-02_04-meaning": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_04-meaning.png"
+    },
+    "TPL-02_04-example": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_04-example.png"
+    },
+    "TPL-02_05-context": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_05-context.png"
+    },
+    "TPL-02_05-phrase": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_05-phrase.png"
+    },
+    "TPL-02_05-meaning": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_05-meaning.png"
+    },
+    "TPL-02_05-example": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-02_05-example.png"
+    },
+    "TPL-06-reading": {
+      "file": "produce/VP-026_en/plates_render/pacing/TPL-06-reading.png"
+    },
+    "S04-door": {
+      "file": "../../owner-review/pacing-pass/art-04-01-door-phone-down.png"
+    },
+    "S04-sofa": {
+      "file": "../../owner-review/pacing-pass/art-04-01-sofa-bun-match.png"
+    },
+    "S06-turn": {
+      "file": "../../owner-review/pacing-pass/art-06-01-phone-turn.png"
+    },
+    "S06-deadpan": {
+      "file": "../../owner-review/pacing-pass/art-06-02-cap-looks-up.png"
+    },
+    "S06-inset-base": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/inset-base.jpg"
+    },
+    "S06-cap-down": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/cap-down.jpg"
+    },
+    "S06-payoff": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/payoff.jpg"
+    },
+    "S06-phone-inset": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/phone-inset.jpg"
+    },
+    "S06-phone-scroll": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/phone-scroll.jpg"
+    },
+    "S06-exhibit": {
+      "file": "../../assets/images/final-pacing/art-06-02-exhibit-two-shot.png"
+    },
+    "S06-deal": {
+      "file": "../../assets/images/final-pacing/art-06-02-deal-two-shot.png"
+    },
+    "S07-arrival": {
+      "file": "../../assets/images/final-pacing/art-07-01-gallery-arrival.png"
+    },
+    "gallery-halt": {
+      "file": "../../assets/images/final-pacing/art-07-01-gallery-halt.png"
+    },
+    "gallery-phone": {
+      "file": "../../assets/images/final-pacing/art-07-01-gemma-checks-phone.png"
+    },
+    "gallery-reads": {
+      "file": "../../assets/images/final-pacing/art-07-01-gemma-reads-sign.png"
+    },
+    "cap-eyeline": {
+      "file": "../../assets/images/final-pacing/art-07-01-cap-across-street.png"
+    },
+    "market-wide": {
+      "file": "../../assets/images/final-pacing/art-08-01-market-across-street.png"
+    },
+    "market-montage": {
+      "file": "../../assets/images/final-pacing/art-08-01-page.png"
+    },
+    "cap-pottery": {
+      "file": "../../assets/images/final-pacing/art-08-01-cap-notices-pottery.png"
+    },
+    "mug-grip": {
+      "file": "../../assets/images/final-pacing/art-08-02-mug-handle-insert.png"
+    },
+    "mug-down": {
+      "file": "../../assets/images/final-pacing/art-08-02-mug-set-down.png"
+    },
+    "cap-payoff": {
+      "file": "../../assets/images/final-pacing/art-08-02-cap-mug-reaction.png"
+    },
+    "poster-page": {
+      "file": "../../assets/images/final-pacing/art-08-02-print-page.png"
+    },
+    "poster-acquired": {
+      "file": "../../assets/images/final-pacing/art-08-02-print-acquired.png"
+    },
+    "walk": {
+      "file": "../../owner-review/pacing-pass/art-09-01-walking-checklist.png"
+    },
+    "callback": {
+      "file": "../../owner-review/pacing-pass/art-09-02-callback-anchor.png"
+    },
+    "rear-wide": {
+      "file": "../../owner-review/pacing-pass/art-09-02-rear-wide.png"
+    },
+    "night-glass": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/night-glass.jpg"
+    },
+    "morning-glass": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/morning-glass.jpg"
+    },
+    "gemma-pottery": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/gemma-pottery.jpg"
+    },
+    "phone-lit": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/phone-lit.jpg"
+    },
+    "phone-pocket": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/phone-pocket.jpg"
+    },
+    "phone-release": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/phone-release.jpg"
+    },
+    "gemma-ice": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/gemma-ice.jpg"
+    },
+    "cap-ice": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/cap-ice.jpg"
+    },
+    "gemma-idea": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/gemma-idea.jpg"
+    },
+    "cap-fair": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/cap-fair.jpg"
+    },
+    "TR20-market-registered": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/tr20-market-registered.png"
+    },
+    "TR21-grip-registered": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/tr21-grip-registered.png"
+    },
+    "TR22-mug-down-registered": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/tr22-mug-down-registered.png"
+    },
+    "TR24-phone-lit-registered": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-lit-registered.png"
+    },
+    "TR24-phone-pocket-registered": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-pocket-registered.png"
+    },
+    "TR24-phone-release-registered": {
+      "file": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-release-registered.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S04a",
+          "picture": "S04-door",
+          "end": 1.44,
+          "comment": "Hold after Gemma ends the call."
+        },
+        {
+          "id": "S04b",
+          "picture": "S04-sofa",
+          "end": {
+            "with": "FP01"
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Cut on the bun from the doorway to the sofa."
+        },
+        {
+          "id": "S04c",
+          "picture": "S04-sofa",
+          "end": {
+            "after": "FP01",
+            "plus": 0.39
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Hold after Gemma speaks. Fade the rain before cutting to Saturday morning."
+        },
+        {
+          "id": "TR08-night",
+          "picture": "night-glass",
+          "end": {
+            "after": "FP01",
+            "plus": 0.95
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "TR08-morning",
+          "picture": "morning-glass",
+          "end": {
+            "after": "FP01",
+            "plus": 1.49
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S05a",
+          "picture": "MF-05A",
+          "comment": "Saturday exterior. Let the street establish, reserve 0.70–2.65 s from this cut for Leo’s greeting, then chime into the cafe. Leo take pending.",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 2.81
+        },
+        {
+          "id": "S05b",
+          "picture": "MF-05",
+          "end": {
+            "after": "FP08",
+            "plus": 0.18
+          },
+          "comment": "v2.6 animatic reference plate; acting poses pending where identified in storyboard §6.2",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S05c",
+          "picture": "MF-05",
+          "end": {
+            "after": "FP12",
+            "plus": 0.36
+          },
+          "frame": {
+            "box": [
+              0.04,
+              0.12,
+              0.49,
+              0.58
+            ]
+          },
+          "comment": "v2.6 animatic reference plate; acting poses pending where identified in storyboard §6.2",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S05d",
+          "picture": "S06-turn",
+          "end": {
+            "after": "FP14",
+            "plus": 0.18
+          },
+          "comment": "Gemma changes the subject and presents her phone, leading into the checklist.",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S06a",
+          "picture": "S06-turn",
+          "end": {
+            "with": "FP16"
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Gemma turns the phone toward Cap."
+        },
+        {
+          "id": "S06b",
+          "picture": "S06-inset-base",
+          "end": {
+            "after": "FP19",
+            "plus": 0.18
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Hold the comic page as the checklist expands."
+        },
+        {
+          "id": "S06-cap-reads",
+          "picture": "S06-cap-down",
+          "end": {
+            "with": "FP20",
+            "plus": -0.396
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Cap reads the full checklist before looking up."
+        },
+        {
+          "id": "S06c",
+          "picture": "S06-deadpan",
+          "end": {
+            "with": "FP21",
+            "plus": -0.126
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Reset the page to Cap. Hold before the deadpan."
+        },
+        {
+          "id": "S06-gemma-payoff",
+          "picture": "S06-payoff",
+          "end": {
+            "with": "FP22",
+            "plus": -0.14
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Gemma plays along."
+        },
+        {
+          "id": "S06-cap-hold",
+          "picture": "S06-deadpan",
+          "end": {
+            "with": "FP23",
+            "plus": -0.1
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Still on Cap for the first response."
+        },
+        {
+          "id": "S06-gemma-listens",
+          "picture": "S06-payoff",
+          "end": {
+            "with": "FP24",
+            "plus": -0.1
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Cut back for Gemma’s short response."
+        },
+        {
+          "id": "S06-reassures",
+          "picture": "S06-deadpan",
+          "end": {
+            "after": "FP24",
+            "plus": 0.18
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Keep the picture still through the learning phrase."
+        },
+        {
+          "id": "S06-exhibit-first",
+          "picture": "S06-exhibit",
+          "end": {
+            "with": "FP26",
+            "plus": -0.1
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Return to the shared frame for Gemma’s request."
+        },
+        {
+          "id": "S06d",
+          "picture": "S06-deal",
+          "end": {
+            "after": "FP26",
+            "plus": 0.18
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "comment": "Cap agrees before the gallery cut."
+        },
+        {
+          "id": "S07a",
+          "picture": "S07-arrival",
+          "end": {
+            "after": "FP27",
+            "plus": 0.13
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S07-halt",
+          "picture": "gallery-halt",
+          "end": {
+            "with": "FP28",
+            "plus": -0.53
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S07b",
+          "picture": "gallery-reads",
+          "end": {
+            "with": "FP30",
+            "plus": -0.14
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S07-phone",
+          "picture": "gallery-phone",
+          "end": {
+            "after": "FP30",
+            "plus": 0.18
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S07c",
+          "picture": "cap-eyeline",
+          "end": {
+            "after": "FP32",
+            "plus": 0.12
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "TR20-reveal",
+          "picture": "cap-eyeline",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 3.0
+        },
+        {
+          "id": "S08a",
+          "picture": "market-wide",
+          "end": {
+            "after": "FP37",
+            "plus": 0.18
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S08-montage",
+          "picture": "market-montage",
+          "end": {
+            "with": "FP38",
+            "plus": -0.18
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S08b",
+          "picture": "cap-pottery",
+          "end": {
+            "with": "FP41",
+            "plus": -0.11
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S08-handle",
+          "picture": "cap-pottery",
+          "end": {
+            "after": "FP41",
+            "plus": 0.14
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S08-set-down",
+          "picture": "cap-pottery",
+          "end": {
+            "with": "FP42",
+            "plus": -0.06
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S08-tease",
+          "picture": "gemma-pottery",
+          "end": {
+            "with": "FP43",
+            "plus": -0.1
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S08-cap-payoff",
+          "picture": "cap-payoff",
+          "end": {
+            "after": "FP43",
+            "plus": 0.31
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S08c",
+          "picture": "poster-page",
+          "end": {
+            "with": "FP49",
+            "plus": -0.22
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S08-print",
+          "picture": "poster-acquired",
+          "end": {
+            "after": "FP50",
+            "plus": 0.22
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S09a",
+          "picture": "walk",
+          "end": {
+            "after": "FP52",
+            "plus": 0.03
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S09b",
+          "picture": "walk",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 3.0,
+          "comment": "Hold the inset for three seconds: poised phone, crossing the opening, and released hand."
+        },
+        {
+          "id": "S09c",
+          "picture": "callback",
+          "end": {
+            "with": "FP57",
+            "plus": -0.08
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S09-ice",
+          "picture": "gemma-ice",
+          "end": {
+            "with": "FP58",
+            "plus": -0.09
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S09-brow",
+          "picture": "cap-ice",
+          "end": {
+            "with": "FP59",
+            "plus": -0.09
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S09-idea",
+          "picture": "gemma-idea",
+          "end": {
+            "with": "FP60",
+            "plus": -0.09
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S09-fair",
+          "picture": "cap-fair",
+          "end": {
+            "after": "FP60",
+            "plus": 0.19
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S09d",
+          "picture": "rear-wide",
+          "end": {
+            "after": "FP60",
+            "plus": 3.35
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "TR27-entry",
+          "picture": "rear-wide",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 1.1
+        },
+        {
+          "id": "NB1-CONTEXT",
+          "picture": "TPL-02_01-context",
+          "end": {
+            "with": "NB_VO1",
+            "plus": 0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB1-PHRASE",
+          "picture": "TPL-02_01-phrase",
+          "end": {
+            "after": "NB_VO1",
+            "plus": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB1-MEANING",
+          "picture": "TPL-02_01-meaning",
+          "duration": 3.0,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB1-EXAMPLE",
+          "picture": "TPL-02_01-example",
+          "duration": 4.3,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_NB1",
+          "picture": "TPL-02_01-meaning",
+          "duration": 2.8,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB2-CONTEXT",
+          "picture": "TPL-02_02-context",
+          "end": {
+            "with": "NB_VO2",
+            "plus": 0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.5
+          }
+        },
+        {
+          "id": "NB2-PHRASE",
+          "picture": "TPL-02_02-phrase",
+          "end": {
+            "after": "NB_VO2",
+            "plus": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB2-MEANING",
+          "picture": "TPL-02_02-meaning",
+          "duration": 3.1,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB2-EXAMPLE",
+          "picture": "TPL-02_02-example",
+          "duration": 4.4,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_NB2",
+          "picture": "TPL-02_02-meaning",
+          "duration": 3.0,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB3-CONTEXT",
+          "picture": "TPL-02_03-context",
+          "end": {
+            "with": "NB_VO3",
+            "plus": 0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.5
+          }
+        },
+        {
+          "id": "NB3-PHRASE",
+          "picture": "TPL-02_03-phrase",
+          "end": {
+            "after": "NB_VO3",
+            "plus": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB3-MEANING",
+          "picture": "TPL-02_03-meaning",
+          "duration": 3.2,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB3-EXAMPLE",
+          "picture": "TPL-02_03-example",
+          "duration": 4.3,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_NB3",
+          "picture": "TPL-02_03-meaning",
+          "duration": 3.1,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB4-CONTEXT",
+          "picture": "TPL-02_04-context",
+          "end": {
+            "with": "NB_VO4",
+            "plus": 0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.5
+          }
+        },
+        {
+          "id": "NB4-PHRASE",
+          "picture": "TPL-02_04-phrase",
+          "end": {
+            "after": "NB_VO4",
+            "plus": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB4-MEANING",
+          "picture": "TPL-02_04-meaning",
+          "duration": 2.8,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB4-EXAMPLE",
+          "picture": "TPL-02_04-example",
+          "duration": 4.0,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_NB4",
+          "picture": "TPL-02_04-meaning",
+          "duration": 2.8,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB5-CONTEXT",
+          "picture": "TPL-02_05-context",
+          "end": {
+            "with": "NB_VO5",
+            "plus": 0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.5
+          }
+        },
+        {
+          "id": "NB5-PHRASE",
+          "picture": "TPL-02_05-phrase",
+          "end": {
+            "after": "NB_VO5",
+            "plus": 1.0
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB5-MEANING",
+          "picture": "TPL-02_05-meaning",
+          "duration": 3.0,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "NB5-EXAMPLE",
+          "picture": "TPL-02_05-example",
+          "duration": 4.6,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_NB5",
+          "picture": "TPL-02_05-meaning",
+          "duration": 3.1,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "TR29-entry",
+          "picture": "TPL-02_05-meaning",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 0.95
+        },
+        {
+          "id": "V_LA1_P1",
+          "picture": "TPL-03_01_P1",
+          "end": {
+            "after": "LA1_VO1",
+            "plus": 1.45
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 01",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_LA2_P1",
+          "picture": "TPL-03_02_P1",
+          "end": {
+            "after": "LA1_VO2",
+            "plus": 1.62
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 02"
+        },
+        {
+          "id": "V_LA3_P1",
+          "picture": "TPL-03_03_P1",
+          "end": {
+            "after": "LA1_VO3",
+            "plus": 1.76
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 03"
+        },
+        {
+          "id": "V_LA4_P1",
+          "picture": "TPL-03_04_P1",
+          "end": {
+            "after": "LA1_VO4",
+            "plus": 1.46
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 04"
+        },
+        {
+          "id": "V_LA5_P1",
+          "picture": "TPL-03_05_P1",
+          "end": {
+            "after": "LA1_VO5",
+            "plus": 1.72
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4a: TPL-03 Pass 1 Clean 05"
+        },
+        {
+          "id": "TR30-entry",
+          "picture": "TPL-03_05_P1",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 0.8
+        },
+        {
+          "id": "V_LA1_P2",
+          "picture": "TPL-03_01_P2",
+          "end": {
+            "after": "LA2_VO1",
+            "plus": 1.45
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 01",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_LA2_P2",
+          "picture": "TPL-03_02_P2",
+          "end": {
+            "after": "LA2_VO2",
+            "plus": 1.62
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 02"
+        },
+        {
+          "id": "V_LA3_P2",
+          "picture": "TPL-03_03_P2",
+          "end": {
+            "after": "LA2_VO3",
+            "plus": 1.76
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 03"
+        },
+        {
+          "id": "V_LA4_P2",
+          "picture": "TPL-03_04_P2",
+          "end": {
+            "after": "LA2_VO4",
+            "plus": 1.46
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 04"
+        },
+        {
+          "id": "V_LA5_P2",
+          "picture": "TPL-03_05_P2",
+          "end": {
+            "after": "LA2_VO5",
+            "plus": 1.72
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 4b: TPL-03 Pass 2 Transcript 05"
+        },
+        {
+          "id": "TR31-entry",
+          "picture": "TPL-03_05_P2",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 0.92
+        },
+        {
+          "id": "V_RC1_Q",
+          "picture": "TPL-04_01_Q",
+          "end": {
+            "after": "T18",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 1 Question",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_RC1_H",
+          "picture": "TPL-04_01_H",
+          "end": {
+            "with": "R01"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 1 Hold"
+        },
+        {
+          "id": "V_RC1_A",
+          "picture": "TPL-04_01_A",
+          "end": {
+            "after": "R01",
+            "plus": 2.1
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 1 Answer",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_RC2_Q",
+          "picture": "TPL-04_02_Q",
+          "end": {
+            "after": "T19",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 2 Question"
+        },
+        {
+          "id": "V_RC2_H",
+          "picture": "TPL-04_02_H",
+          "end": {
+            "with": "R02"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 2 Hold"
+        },
+        {
+          "id": "V_RC2_A",
+          "picture": "TPL-04_02_A",
+          "end": {
+            "after": "R02",
+            "plus": 2.4
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 2 Answer",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_RC3_Q",
+          "picture": "TPL-04_03_Q",
+          "end": {
+            "after": "T20",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 3 Question"
+        },
+        {
+          "id": "V_RC3_H",
+          "picture": "TPL-04_03_H",
+          "end": {
+            "with": "R03"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 3 Hold"
+        },
+        {
+          "id": "V_RC3_A",
+          "picture": "TPL-04_03_A",
+          "end": {
+            "after": "R03",
+            "plus": 2.8
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 3 Answer",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_RC4_Q",
+          "picture": "TPL-04_04_Q",
+          "end": {
+            "after": "T21",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 4 Question"
+        },
+        {
+          "id": "V_RC4_H",
+          "picture": "TPL-04_04_H",
+          "end": {
+            "with": "R04"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 4 Hold"
+        },
+        {
+          "id": "V_RC4_A",
+          "picture": "TPL-04_04_A",
+          "end": {
+            "after": "R04",
+            "plus": 2.1
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 4 Answer",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V_RC5_Q",
+          "picture": "TPL-04_05_Q",
+          "end": {
+            "after": "T22",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 5 Question"
+        },
+        {
+          "id": "V_RC5_H",
+          "picture": "TPL-04_05_H",
+          "end": {
+            "with": "R05"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 5 Hold"
+        },
+        {
+          "id": "V_RC5_A",
+          "picture": "TPL-04_05_A",
+          "end": {
+            "after": "R05",
+            "plus": 2.6
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 5: TPL-04 Recall 5 Answer",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "TR33-entry",
+          "picture": "TPL-04_05_A",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 0.98
+        },
+        {
+          "id": "V19_Q",
+          "picture": "TPL-05_Q",
+          "end": {
+            "after": "T16",
+            "plus": 0.2
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 6: TPL-05 Question",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "V19_H",
+          "picture": "TPL-05_H",
+          "end": {
+            "with": "T17"
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 6: TPL-05 Hold"
+        },
+        {
+          "id": "V19_R",
+          "picture": "TPL-05_R",
+          "end": {
+            "after": "T17",
+            "plus": 3.45
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 6: TPL-05 Sample Reply"
+        },
+        {
+          "id": "TR34-entry",
+          "picture": "TPL-05_R",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 0.92
+        },
+        {
+          "id": "V_SUM",
+          "picture": "TPL-06-reading",
+          "duration": 22.0,
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "Part 7: TPL-06 Summary",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "TR35-entry",
+          "picture": "TPL-06-reading",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 0.9
+        },
+        {
+          "id": "V20",
+          "picture": "MF-11",
+          "end": {
+            "after": "T25",
+            "plus": 1.6
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.04
+          },
+          "comment": "Part 8a: TPL-07 Closure",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "TR36-entry",
+          "picture": "MF-11",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          },
+          "duration": 0.85
+        },
+        {
+          "id": "V21_END",
+          "picture": "TPL-08",
+          "duration": 12.0,
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.02
+          },
+          "comment": "Part 8b: TPL-08 End Screen",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "name": "dialogue",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "FP01",
+          "audio": "../../assets/audio/lines/final-pacing/FP01.mp3",
+          "start": 2.64,
+          "text": "You know what? This isn't so bad."
+        },
+        {
+          "id": "FP02",
+          "audio": "../../assets/audio/lines/final-pacing/FP02.mp3",
+          "start": {
+            "with": "S05b",
+            "plus": 0.18
+          },
+          "text": "Morning! Wait—you got me coffee?"
+        },
+        {
+          "id": "FP03",
+          "audio": "../../assets/audio/lines/final-pacing/FP03.mp3",
+          "start": {
+            "after": "FP02",
+            "plus": 0.42
+          },
+          "text": "Your usual."
+        },
+        {
+          "id": "FP08",
+          "audio": "../../assets/audio/lines/final-pacing/FP08.mp3",
+          "start": {
+            "after": "FP03",
+            "plus": 0.55
+          },
+          "text": "Sorry again about last night. So, what did you end up doing?"
+        },
+        {
+          "id": "FP09",
+          "audio": "../../assets/audio/lines/final-pacing/FP09.mp3",
+          "start": {
+            "after": "FP08",
+            "plus": 0.65
+          },
+          "text": "I ended up eating noodles and watching movies in my pajamas."
+        },
+        {
+          "id": "FP12",
+          "audio": "../../assets/audio/lines/final-pacing/FP12.mp3",
+          "start": {
+            "after": "FP09",
+            "plus": 0.32
+          },
+          "text": "Honestly, it was pretty chill."
+        },
+        {
+          "id": "FP14",
+          "audio": "../../assets/audio/lines/final-pacing/FP14.mp3",
+          "start": {
+            "after": "FP12",
+            "plus": 0.72
+          },
+          "text": "And now... I've got a plan for today!"
+        },
+        {
+          "id": "FP15",
+          "audio": "../../assets/audio/lines/final-pacing/FP15.mp3",
+          "start": {
+            "after": "FP14",
+            "plus": 0.42
+          },
+          "text": "First, the art exhibit. Then lunch at twelve thirty, the bookshop at one fifteen, and—"
+        },
+        {
+          "id": "FP16",
+          "audio": "../../assets/audio/lines/final-pacing/FP16.mp3",
+          "start": {
+            "after": "FP15",
+            "plus": 0.42
+          },
+          "text": "Wait. One fifteen?"
+        },
+        {
+          "id": "FP17",
+          "audio": "../../assets/audio/lines/final-pacing/FP17.mp3",
+          "start": {
+            "after": "FP16",
+            "plus": 0.42
+          },
+          "text": "Yep! I checked how long it takes to get there."
+        },
+        {
+          "id": "FP18",
+          "audio": "../../assets/audio/lines/final-pacing/FP18.mp3",
+          "start": {
+            "after": "FP17",
+            "plus": 0.55
+          },
+          "text": "Of course you did."
+        },
+        {
+          "id": "FP19",
+          "audio": "../../assets/audio/lines/final-pacing/FP19.mp3",
+          "start": {
+            "after": "FP18",
+            "plus": 0.7
+          },
+          "text": "Oh! And there's a little bakery nearby. We can go there at two!"
+        },
+        {
+          "id": "FP20",
+          "audio": "../../assets/audio/lines/final-pacing/FP20.mp3",
+          "start": {
+            "after": "FP19",
+            "plus": 1.03
+          },
+          "text": "When do we breathe?"
+        },
+        {
+          "id": "FP21",
+          "audio": "../../assets/audio/lines/final-pacing/FP21.mp3",
+          "start": {
+            "after": "FP20",
+            "plus": 0.64
+          },
+          "text": "Wait. I can fit that in."
+        },
+        {
+          "id": "FP22",
+          "audio": "../../assets/audio/lines/final-pacing/FP22.mp3",
+          "start": {
+            "after": "FP21",
+            "plus": 0.8
+          },
+          "text": "Gemma."
+        },
+        {
+          "id": "FP23",
+          "audio": "../../assets/audio/lines/final-pacing/FP23.mp3",
+          "start": {
+            "after": "FP22",
+            "plus": 0.42
+          },
+          "text": "What?"
+        },
+        {
+          "id": "FP24",
+          "audio": "../../assets/audio/lines/final-pacing/FP24.mp3",
+          "start": {
+            "after": "FP23",
+            "plus": 0.45
+          },
+          "text": "We don't have to plan every minute. Let's play it by ear."
+        },
+        {
+          "id": "FP25",
+          "audio": "../../assets/audio/lines/final-pacing/FP25.mp3",
+          "start": {
+            "after": "FP24",
+            "plus": 0.91
+          },
+          "text": "Okay, okay. But the art exhibit first?"
+        },
+        {
+          "id": "FP26",
+          "audio": "../../assets/audio/lines/final-pacing/FP26.mp3",
+          "start": {
+            "after": "FP25",
+            "plus": 0.42
+          },
+          "text": "Deal."
+        },
+        {
+          "id": "FP27",
+          "audio": "../../assets/audio/lines/final-pacing/FP27.mp3",
+          "start": {
+            "after": "FP26",
+            "plus": 1.35
+          },
+          "text": "Here we are! See? Right on time."
+        },
+        {
+          "id": "FP28",
+          "audio": "../../assets/audio/lines/final-pacing/FP28.mp3",
+          "start": {
+            "after": "FP27",
+            "plus": 1.18
+          },
+          "text": "Wait... it's closed? Seriously?"
+        },
+        {
+          "id": "FP29",
+          "audio": "../../assets/audio/lines/final-pacing/FP29.mp3",
+          "start": {
+            "after": "FP28",
+            "plus": 0.42
+          },
+          "text": "Looks like it."
+        },
+        {
+          "id": "FP30",
+          "audio": "../../assets/audio/lines/final-pacing/FP30.mp3",
+          "start": {
+            "after": "FP29",
+            "plus": 0.6
+          },
+          "text": "But I checked yesterday! Ugh... my whole list."
+        },
+        {
+          "id": "FP31",
+          "audio": "../../assets/audio/lines/final-pacing/FP31.mp3",
+          "start": {
+            "after": "FP30",
+            "plus": 0.93
+          },
+          "text": "Hey. Look across the street."
+        },
+        {
+          "id": "FP32",
+          "audio": "../../assets/audio/lines/final-pacing/FP32.mp3",
+          "start": {
+            "after": "FP31",
+            "plus": 0.42
+          },
+          "text": "What?"
+        },
+        {
+          "id": "FP33",
+          "audio": "../../assets/audio/lines/final-pacing/FP33.mp3",
+          "start": {
+            "after": "TR20-reveal",
+            "plus": 0.12
+          },
+          "text": "Oh! Is that an art market?"
+        },
+        {
+          "id": "FP34",
+          "audio": "../../assets/audio/lines/final-pacing/FP34.mp3",
+          "start": {
+            "after": "FP33",
+            "plus": 0.65
+          },
+          "text": "Want to take a look?"
+        },
+        {
+          "id": "FP35",
+          "audio": "../../assets/audio/lines/final-pacing/FP35.mp3",
+          "start": {
+            "after": "FP34",
+            "plus": 0.42
+          },
+          "text": "...It's not on the list."
+        },
+        {
+          "id": "FP36",
+          "audio": "../../assets/audio/lines/final-pacing/FP36.mp3",
+          "start": {
+            "after": "FP35",
+            "plus": 0.63
+          },
+          "text": "I noticed."
+        },
+        {
+          "id": "FP37",
+          "audio": "../../assets/audio/lines/final-pacing/FP37.mp3",
+          "start": {
+            "after": "FP36",
+            "plus": 0.8
+          },
+          "text": "Okay, let's go!"
+        },
+        {
+          "id": "FP38",
+          "audio": "../../assets/audio/lines/final-pacing/FP38.mp3",
+          "start": {
+            "after": "FP37",
+            "plus": 2.16
+          },
+          "text": "Another coffee mug? How many do you have now?"
+        },
+        {
+          "id": "FP39",
+          "audio": "../../assets/audio/lines/final-pacing/FP39.mp3",
+          "start": {
+            "after": "FP38",
+            "plus": 0.42
+          },
+          "text": "Six."
+        },
+        {
+          "id": "FP40",
+          "audio": "../../assets/audio/lines/final-pacing/FP40.mp3",
+          "start": {
+            "after": "FP39",
+            "plus": 0.42
+          },
+          "text": "Exactly."
+        },
+        {
+          "id": "FP41",
+          "audio": "../../assets/audio/lines/final-pacing/FP41.mp3",
+          "start": {
+            "after": "FP40",
+            "plus": 0.42
+          },
+          "text": "This one has a better handle."
+        },
+        {
+          "id": "FP42",
+          "audio": "../../assets/audio/lines/final-pacing/FP42.mp3",
+          "start": {
+            "after": "FP41",
+            "plus": 0.42
+          },
+          "text": "Incredible. Life-changing."
+        },
+        {
+          "id": "FP43",
+          "audio": "../../assets/audio/lines/final-pacing/FP43.mp3",
+          "start": {
+            "after": "FP42",
+            "plus": 0.42
+          },
+          "text": "I thought so."
+        },
+        {
+          "id": "FP44",
+          "audio": "../../assets/audio/lines/final-pacing/FP44.mp3",
+          "start": {
+            "after": "FP43",
+            "plus": 0.76
+          },
+          "text": "Oh! Cap, look at those posters!"
+        },
+        {
+          "id": "FP45",
+          "audio": "../../assets/audio/lines/final-pacing/FP45.mp3",
+          "start": {
+            "after": "FP44",
+            "plus": 0.42
+          },
+          "text": "That colorful one?"
+        },
+        {
+          "id": "FP46",
+          "audio": "../../assets/audio/lines/final-pacing/FP46.mp3",
+          "start": {
+            "after": "FP45",
+            "plus": 0.42
+          },
+          "text": "Yes! It would look amazing in my room."
+        },
+        {
+          "id": "FP47",
+          "audio": "../../assets/audio/lines/final-pacing/FP47.mp3",
+          "start": {
+            "after": "FP46",
+            "plus": 0.42
+          },
+          "text": "It definitely matches your room."
+        },
+        {
+          "id": "FP48",
+          "audio": "../../assets/audio/lines/final-pacing/FP48.mp3",
+          "start": {
+            "after": "FP47",
+            "plus": 0.42
+          },
+          "text": "Right?! I'm getting it."
+        },
+        {
+          "id": "FP49",
+          "audio": "../../assets/audio/lines/final-pacing/FP49.mp3",
+          "start": {
+            "after": "FP48",
+            "plus": 0.63
+          },
+          "text": "We ended up finding something even better."
+        },
+        {
+          "id": "FP50",
+          "audio": "../../assets/audio/lines/final-pacing/FP50.mp3",
+          "start": {
+            "after": "FP49",
+            "plus": 0.42
+          },
+          "text": "Not a bad morning."
+        },
+        {
+          "id": "FP51",
+          "audio": "../../assets/audio/lines/final-pacing/FP51.mp3",
+          "start": {
+            "after": "FP50",
+            "plus": 1.03
+          },
+          "text": "So... what's next on the schedule?"
+        },
+        {
+          "id": "FP52",
+          "audio": "../../assets/audio/lines/final-pacing/FP52.mp3",
+          "start": {
+            "after": "FP51",
+            "plus": 0.42
+          },
+          "text": "Let's see..."
+        },
+        {
+          "id": "FP53",
+          "audio": "../../assets/audio/lines/final-pacing/FP53.mp3",
+          "start": {
+            "after": "S09b",
+            "plus": 0.08
+          },
+          "text": "Actually... forget the schedule."
+        },
+        {
+          "id": "FP54",
+          "audio": "../../assets/audio/lines/final-pacing/FP54.mp3",
+          "start": {
+            "after": "FP53",
+            "plus": 0.42
+          },
+          "text": "Really?"
+        },
+        {
+          "id": "FP55",
+          "audio": "../../assets/audio/lines/final-pacing/FP55.mp3",
+          "start": {
+            "after": "FP54",
+            "plus": 0.53
+          },
+          "text": "Yeah! Let's play it by ear."
+        },
+        {
+          "id": "FP56",
+          "audio": "../../assets/audio/lines/final-pacing/FP56.mp3",
+          "start": {
+            "after": "FP55",
+            "plus": 0.42
+          },
+          "text": "Now we're talking."
+        },
+        {
+          "id": "FP57",
+          "audio": "../../assets/audio/lines/final-pacing/FP57.mp3",
+          "start": {
+            "after": "FP56",
+            "plus": 0.42
+          },
+          "text": "But can we get ice cream?"
+        },
+        {
+          "id": "FP58",
+          "audio": "../../assets/audio/lines/final-pacing/FP58.mp3",
+          "start": {
+            "after": "FP57",
+            "plus": 0.61
+          },
+          "text": "That's not a plan?"
+        },
+        {
+          "id": "FP59",
+          "audio": "../../assets/audio/lines/final-pacing/FP59.mp3",
+          "start": {
+            "after": "FP58",
+            "plus": 0.42
+          },
+          "text": "It's an idea!"
+        },
+        {
+          "id": "FP60",
+          "audio": "../../assets/audio/lines/final-pacing/FP60.mp3",
+          "start": {
+            "after": "FP59",
+            "plus": 0.63
+          },
+          "text": "Fair enough."
+        },
+        {
+          "id": "NB_VO1",
+          "audio": "../../assets/audio/lines/R01_ans_something_came_up.mp3",
+          "start": {
+            "after": "TR27-entry",
+            "plus": 2.8
+          },
+          "text": "Something came up.",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO1",
+          "audio": "../../assets/audio/lines/R01_ans_something_came_up.mp3",
+          "start": {
+            "after": "TR29-entry",
+            "plus": 2.4
+          },
+          "text": "Something came up.",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO1",
+          "audio": "../../assets/audio/lines/R01_ans_something_came_up.mp3",
+          "start": {
+            "after": "TR30-entry",
+            "plus": 1.65
+          },
+          "text": "Something came up.",
+          "subtitle": false
+        },
+        {
+          "id": "NB_VO2",
+          "audio": "../../assets/audio/lines/R02_ans_rain_check.mp3",
+          "start": {
+            "after": "V_NB1",
+            "plus": 1.85
+          },
+          "text": "Can we take a rain check?",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO2",
+          "audio": "../../assets/audio/lines/R02_ans_rain_check.mp3",
+          "start": {
+            "after": "V_LA1_P1",
+            "plus": 0.5
+          },
+          "text": "Can we take a rain check?",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO2",
+          "audio": "../../assets/audio/lines/R02_ans_rain_check.mp3",
+          "start": {
+            "after": "V_LA1_P2",
+            "plus": 0.5
+          },
+          "text": "Can we take a rain check?",
+          "subtitle": false
+        },
+        {
+          "id": "NB_VO3",
+          "audio": "../../assets/audio/lines/final-pacing/FP09.mp3",
+          "start": {
+            "after": "V_NB2",
+            "plus": 1.85
+          },
+          "text": "I ended up eating noodles and watching movies in my pajamas.",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO3",
+          "audio": "../../assets/audio/lines/final-pacing/FP09.mp3",
+          "start": {
+            "after": "V_LA2_P1",
+            "plus": 0.5
+          },
+          "text": "I ended up eating noodles and watching movies in my pajamas.",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO3",
+          "audio": "../../assets/audio/lines/final-pacing/FP09.mp3",
+          "start": {
+            "after": "V_LA2_P2",
+            "plus": 0.5
+          },
+          "text": "I ended up eating noodles and watching movies in my pajamas.",
+          "subtitle": false
+        },
+        {
+          "id": "NB_VO4",
+          "audio": "../../assets/audio/lines/final-pacing/R04.mp3",
+          "start": {
+            "after": "V_NB3",
+            "plus": 1.85
+          },
+          "text": "It was pretty chill.",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO4",
+          "audio": "../../assets/audio/lines/final-pacing/R04.mp3",
+          "start": {
+            "after": "V_LA3_P1",
+            "plus": 0.5
+          },
+          "text": "It was pretty chill.",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO4",
+          "audio": "../../assets/audio/lines/final-pacing/R04.mp3",
+          "start": {
+            "after": "V_LA3_P2",
+            "plus": 0.5
+          },
+          "text": "It was pretty chill.",
+          "subtitle": false
+        },
+        {
+          "id": "NB_VO5",
+          "audio": "../../assets/audio/lines/final-pacing/R05.mp3",
+          "start": {
+            "after": "V_NB4",
+            "plus": 1.85
+          },
+          "text": "Let's play it by ear.",
+          "subtitle": false
+        },
+        {
+          "id": "LA1_VO5",
+          "audio": "../../assets/audio/lines/final-pacing/R05.mp3",
+          "start": {
+            "after": "V_LA4_P1",
+            "plus": 0.5
+          },
+          "text": "Let's play it by ear.",
+          "subtitle": false
+        },
+        {
+          "id": "LA2_VO5",
+          "audio": "../../assets/audio/lines/final-pacing/R05.mp3",
+          "start": {
+            "after": "V_LA4_P2",
+            "plus": 0.5
+          },
+          "text": "Let's play it by ear.",
+          "subtitle": false
+        },
+        {
+          "id": "T18",
+          "audio": "../../assets/audio/lines/final-pacing/T18.mp3",
+          "start": {
+            "after": "TR31-entry",
+            "plus": 2.48
+          },
+          "text": "Quick rewind. Remember Friday night? Why did Cap miss it?",
+          "subtitle": false
+        },
+        {
+          "id": "R01",
+          "audio": "../../assets/audio/lines/R01_ans_something_came_up.mp3",
+          "start": {
+            "after": "T18",
+            "plus": 4.421
+          },
+          "text": "Something came up.",
+          "comment": "Pacing test · response window after prompt take",
+          "subtitle": false
+        },
+        {
+          "id": "T19",
+          "audio": "../../assets/audio/lines/final-pacing/T19.mp3",
+          "start": {
+            "after": "V_RC1_A",
+            "plus": 0.65
+          },
+          "text": "And how did he ask to meet another day?",
+          "subtitle": false
+        },
+        {
+          "id": "R02",
+          "audio": "../../assets/audio/lines/R02_ans_rain_check.mp3",
+          "start": {
+            "after": "T19",
+            "plus": 4.966
+          },
+          "text": "Can we take a rain check?",
+          "comment": "Pacing test · response window after prompt take",
+          "subtitle": false
+        },
+        {
+          "id": "T20",
+          "audio": "../../assets/audio/lines/final-pacing/T20.mp3",
+          "start": {
+            "after": "V_RC2_A",
+            "plus": 0.65
+          },
+          "text": "What did you end up doing?",
+          "subtitle": false
+        },
+        {
+          "id": "R03",
+          "audio": "../../assets/audio/lines/final-pacing/FP09.mp3",
+          "start": {
+            "after": "T20",
+            "plus": 5.736
+          },
+          "text": "I ended up eating noodles and watching movies in my pajamas.",
+          "comment": "Pacing test · response window after prompt take",
+          "subtitle": false
+        },
+        {
+          "id": "T21",
+          "audio": "../../assets/audio/lines/final-pacing/T21.mp3",
+          "start": {
+            "after": "V_RC3_A",
+            "plus": 0.65
+          },
+          "text": "Think back to Friday night. How did it turn out for me?",
+          "subtitle": false
+        },
+        {
+          "id": "R04",
+          "audio": "../../assets/audio/lines/final-pacing/R04.mp3",
+          "start": {
+            "after": "T21",
+            "plus": 4.5
+          },
+          "text": "It was pretty chill.",
+          "comment": "Pacing test · response window after prompt take",
+          "subtitle": false
+        },
+        {
+          "id": "T22",
+          "audio": "../../assets/audio/lines/final-pacing/T22.mp3",
+          "start": {
+            "after": "V_RC4_A",
+            "plus": 0.65
+          },
+          "text": "No checklist! What do you say when plans stay flexible?",
+          "subtitle": false
+        },
+        {
+          "id": "R05",
+          "audio": "../../assets/audio/lines/final-pacing/R05.mp3",
+          "start": {
+            "after": "T22",
+            "plus": 5.642
+          },
+          "text": "Let's play it by ear.",
+          "comment": "Pacing test · response window after prompt take",
+          "subtitle": false
+        },
+        {
+          "id": "T16",
+          "audio": "../../assets/audio/lines/final-pacing/T16.mp3",
+          "start": {
+            "after": "TR33-entry",
+            "plus": 2.4
+          },
+          "text": "Hey! A bunch of us are grabbing lunch. Want to come?",
+          "subtitle": false
+        },
+        {
+          "id": "T17",
+          "audio": "../../assets/audio/lines/final-pacing/T17.mp3",
+          "start": {
+            "after": "T16",
+            "plus": 6.83
+          },
+          "text": "I'd love to, but something came up.\nCan I take a rain check?",
+          "comment": "7.0 s im lặng để người xem tự trả lời (B08)",
+          "subtitle": false
+        },
+        {
+          "id": "T23",
+          "audio": "../../assets/audio/lines/T23_gemma_end_nextweekend.mp3",
+          "start": {
+            "after": "TR35-entry",
+            "plus": 1.55
+          },
+          "text": "So... same time next weekend?"
+        },
+        {
+          "id": "T24",
+          "audio": "../../assets/audio/lines/T24_cap_end_playbyear.mp3",
+          "start": {
+            "after": "T23",
+            "plus": 0.216
+          },
+          "text": "Let's play it by ear."
+        },
+        {
+          "id": "T25",
+          "audio": "../../assets/audio/lines/T25_gemma_end_laugh.mp3",
+          "start": {
+            "after": "T24",
+            "plus": 0.183
+          },
+          "text": "(Gemma cười nhẹ)",
+          "subtitle": false
+        }
+      ]
+    },
+    {
+      "name": "sfx",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "FX4",
+          "sound": "../../assets/audio/sfx/SFX-07_door-knock-chime_take2.mp3",
+          "start": {
+            "with": "V19_Q",
+            "plus": 0.2
+          }
+        },
+        {
+          "id": "NOTE-PAGE",
+          "sound": "../../assets/audio/sfx/opening-outfit-toss.mp3",
+          "start": {
+            "after": "S09d",
+            "plus": 0.15
+          },
+          "duration": 0.42,
+          "gain_db": -18,
+          "fade_out": 0.21
+        },
+        {
+          "id": "LISTEN-CUE",
+          "sound": "../../assets/audio/sfx/SFX-07_door-knock-chime_take1.mp3",
+          "start": {
+            "after": "V_NB5",
+            "plus": 0.12
+          },
+          "duration": 0.55,
+          "gain_db": -20,
+          "fade_out": 0.25
+        },
+        {
+          "id": "RECALL-CUE",
+          "sound": "../../assets/audio/sfx/opening-glasses-click.mp3",
+          "start": {
+            "after": "V_LA5_P2",
+            "plus": 0.35
+          },
+          "duration": 0.3,
+          "gain_db": -18,
+          "fade_out": 0.15
+        },
+        {
+          "id": "S05-door-chime",
+          "sound": "../../assets/audio/sfx/SFX-07_door-knock-chime_take1.mp3",
+          "start": {
+            "after": "S05a",
+            "plus": -0.18
+          },
+          "duration": 0.52,
+          "gain_db": -20,
+          "fade_out": 0.23
+        },
+        {
+          "id": "AMB1",
+          "sound": "../../assets/audio/sfx/dynamic-editing/amb1-bed.mp3",
+          "start": {
+            "with": "S04b"
+          },
+          "end": {
+            "after": "FP01",
+            "plus": 0.52
+          },
+          "fade_in": 0.28,
+          "fade_out": 0.45,
+          "gain_db": -26
+        },
+        {
+          "id": "S05-street-bed",
+          "sound": "../../assets/audio/sfx/dynamic-editing/s05-street-bed-bed.mp3",
+          "start": {
+            "with": "S05a",
+            "plus": 0.1
+          },
+          "end": {
+            "after": "S05a",
+            "plus": -0.12
+          },
+          "fade_in": 0.32,
+          "fade_out": 0.37,
+          "gain_db": -26
+        },
+        {
+          "id": "AMB2",
+          "sound": "../../assets/audio/sfx/dynamic-editing/amb2-bed.mp3",
+          "start": {
+            "with": "S05b",
+            "plus": 0.06
+          },
+          "end": {
+            "after": "S06d",
+            "plus": 0.12
+          },
+          "fade_in": 0.18,
+          "fade_out": 0.3,
+          "gain_db": -26
+        },
+        {
+          "id": "AMB3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/amb3-bed.mp3",
+          "start": {
+            "after": "S06d",
+            "plus": -0.1
+          },
+          "end": {
+            "after": "S09d"
+          },
+          "fade_in": 0.18,
+          "fade_out": 0.3,
+          "gain_db": -26
+        },
+        {
+          "id": "MARKET-REVEAL",
+          "sound": "../../assets/audio/sfx/dynamic-editing/market-reveal-bed.mp3",
+          "start": {
+            "with": "S07c",
+            "plus": 0.12
+          },
+          "end": {
+            "after": "S08-print"
+          },
+          "fade_in": 0.55,
+          "fade_out": 0.4,
+          "gain_db": -30
+        }
+      ]
+    },
+    {
+      "name": "beds",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "AMB4",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": {
+            "with": "V19_Q"
+          },
+          "end": {
+            "after": "V19_R"
+          },
+          "loop": true
+        },
+        {
+          "id": "END",
+          "sound": "../../assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3",
+          "start": {
+            "with": "V21_END"
+          },
+          "duration": "end",
+          "fade_in": 0.5,
+          "fade_out": 2.0
+        },
+        {
+          "id": "NOTEBOOK-MOTIF",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "with": "NB1-CONTEXT",
+            "plus": 0.06
+          },
+          "end": {
+            "with": "NB_VO1",
+            "plus": -0.2
+          },
+          "loop": true,
+          "fade_in": 0.22,
+          "fade_out": 0.35,
+          "below_voice_db": 29
+        },
+        {
+          "id": "SUMMARY-MOTIF",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "with": "V_SUM",
+            "plus": 0.1
+          },
+          "end": {
+            "with": "V_SUM",
+            "plus": 8.0
+          },
+          "fade_in": 0.65,
+          "fade_out": 1.1,
+          "below_voice_db": 29
+        },
+        {
+          "id": "MUS03-cozy",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "with": "S04b",
+            "plus": 0.38
+          },
+          "end": {
+            "after": "FP01",
+            "plus": 0.21
+          },
+          "below_voice_db": 30,
+          "fade_in": 0.42,
+          "fade_out": 0.32
+        },
+        {
+          "id": "MUS04-arrival",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "with": "S05a",
+            "plus": 0.08
+          },
+          "end": {
+            "after": "S05a",
+            "plus": -0.16
+          },
+          "below_voice_db": 28,
+          "fade_in": 0.18,
+          "fade_out": 0.44
+        },
+        {
+          "id": "MUS05-planning",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "after": "FP14",
+            "plus": 0.1
+          },
+          "end": {
+            "after": "FP19",
+            "plus": 0.18
+          },
+          "below_voice_db": 27,
+          "fade_in": 0.18,
+          "fade_out": 0.15
+        },
+        {
+          "id": "MUS08-discovery",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "with": "S08a",
+            "plus": 0.16
+          },
+          "end": {
+            "with": "FP35",
+            "plus": -0.02
+          },
+          "below_voice_db": 28,
+          "fade_in": 0.32,
+          "fade_out": 0.5
+        },
+        {
+          "id": "MUS09-print",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "after": "FP48",
+            "plus": 0.11
+          },
+          "end": {
+            "after": "FP50",
+            "plus": 0.15
+          },
+          "below_voice_db": 29,
+          "fade_in": 0.36,
+          "fade_out": 0.52
+        },
+        {
+          "id": "MUS10-reprise",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": {
+            "after": "FP60",
+            "plus": 0.25
+          },
+          "end": {
+            "after": "S09d",
+            "plus": -0.06
+          },
+          "below_voice_db": 27,
+          "fade_in": 0.22,
+          "fade_out": 0.65
+        }
+      ]
+    },
+    {
+      "name": "cinematic-direction",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "CAFE-WINDOW-DUST",
+          "start": {
+            "with": "S05a"
+          },
+          "end": {
+            "after": "S05a"
+          },
+          "layer": {
+            "fx": "particles",
+            "preset": "dust",
+            "count": 12,
+            "seed": 88,
+            "region": [
+              0.52,
+              0.18,
+              0.88,
+              0.55
+            ]
+          }
+        },
+        {
+          "id": "STREET-AIR",
+          "start": {
+            "with": "S09d"
+          },
+          "end": {
+            "after": "S09d"
+          },
+          "layer": {
+            "fx": "particles",
+            "preset": "dust",
+            "count": 9,
+            "seed": 92,
+            "region": [
+              0.66,
+              0.22,
+              0.98,
+              0.58
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "v210-directorial-layout-proof",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "PROOF-COFFEE",
+          "start": {
+            "with": "FP02",
+            "plus": 0.65
+          },
+          "end": {
+            "after": "FP03",
+            "plus": 0.12
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PROOF-COFFEE",
+            "polygon": [
+              [
+                0.38,
+                0.677
+              ],
+              [
+                0.657,
+                0.677
+              ],
+              [
+                0.657,
+                0.913
+              ],
+              [
+                0.38,
+                0.913
+              ]
+            ],
+            "enter_seconds": 0.47,
+            "enter_offset": [
+              0.025,
+              0
+            ],
+            "border_width_ratio": 0.007,
+            "border_colour": [
+              47,
+              31,
+              30
+            ]
+          }
+        },
+        {
+          "id": "S06-phone-inset",
+          "start": {
+            "with": "FP16"
+          },
+          "end": {
+            "with": "FP19",
+            "plus": 2.294
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "S06-phone-inset",
+            "polygon": [
+              [
+                0.59,
+                0.153
+              ],
+              [
+                0.984,
+                0.126
+              ],
+              [
+                0.984,
+                0.859
+              ],
+              [
+                0.583,
+                0.829
+              ]
+            ],
+            "border_width_ratio": 0.003,
+            "border_colour": [
+              51,
+              39,
+              41
+            ],
+            "enter_seconds": 0.59,
+            "enter_offset": [
+              0.05,
+              0
+            ]
+          }
+        },
+        {
+          "id": "S06-phone-scroll",
+          "start": {
+            "with": "FP19",
+            "plus": 2.294
+          },
+          "end": {
+            "after": "S06b"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "polygon",
+            "picture": "S06-phone-scroll",
+            "polygon": [
+              [
+                0.59,
+                0.153
+              ],
+              [
+                0.984,
+                0.126
+              ],
+              [
+                0.984,
+                0.859
+              ],
+              [
+                0.583,
+                0.829
+              ]
+            ],
+            "border_width_ratio": 0.003,
+            "border_colour": [
+              51,
+              39,
+              41
+            ]
+          }
+        },
+        {
+          "id": "TR17-closed",
+          "start": {
+            "with": "S07b"
+          },
+          "end": {
+            "after": "FP28",
+            "plus": 0.12
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PROOF-CLOSED",
+            "polygon": [
+              [
+                0.65,
+                0.07
+              ],
+              [
+                0.965,
+                0.07
+              ],
+              [
+                0.965,
+                0.4
+              ],
+              [
+                0.65,
+                0.4
+              ]
+            ],
+            "enter_seconds": 0.6,
+            "enter_offset": [
+              0.14,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR20-market",
+          "start": {
+            "with": "TR20-reveal"
+          },
+          "end": {
+            "after": "TR20-reveal"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR20-market-registered",
+            "polygon": [
+              [
+                0.54,
+                0.65
+              ],
+              [
+                0.975,
+                0.65
+              ],
+              [
+                0.975,
+                0.967
+              ],
+              [
+                0.54,
+                0.967
+              ]
+            ],
+            "enter_seconds": 0.86,
+            "enter_offset": [
+              0.16,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          },
+          "comment": "Keep market inset on screen for three seconds before resetting to the wide."
+        },
+        {
+          "id": "TR21-grip",
+          "start": {
+            "with": "S08-handle"
+          },
+          "end": {
+            "after": "S08-handle"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR21-grip-registered",
+            "polygon": [
+              [
+                0.55,
+                0.54
+              ],
+              [
+                0.97,
+                0.54
+              ],
+              [
+                0.97,
+                0.94
+              ],
+              [
+                0.55,
+                0.94
+              ]
+            ],
+            "enter_seconds": 0.56,
+            "enter_offset": [
+              0.14,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR22-mug-down",
+          "start": {
+            "with": "S08-set-down"
+          },
+          "end": {
+            "after": "S08-set-down"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR22-mug-down-registered",
+            "polygon": [
+              [
+                0.55,
+                0.54
+              ],
+              [
+                0.97,
+                0.54
+              ],
+              [
+                0.97,
+                0.94
+              ],
+              [
+                0.55,
+                0.94
+              ]
+            ],
+            "enter_seconds": 0.06,
+            "enter_offset": [
+              0,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR24-phone-lit",
+          "start": {
+            "with": "S09b"
+          },
+          "end": {
+            "with": "S09b",
+            "plus": 0.86
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR24-phone-lit-registered",
+            "polygon": [
+              [
+                0.055,
+                0.48
+              ],
+              [
+                0.33,
+                0.48
+              ],
+              [
+                0.33,
+                0.95
+              ],
+              [
+                0.055,
+                0.95
+              ]
+            ],
+            "enter_seconds": 0.42,
+            "enter_offset": [
+              -0.12,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR24-phone-pocket",
+          "start": {
+            "with": "S09b",
+            "plus": 0.86
+          },
+          "end": {
+            "with": "S09b",
+            "plus": 2.06
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR24-phone-pocket-registered",
+            "polygon": [
+              [
+                0.055,
+                0.48
+              ],
+              [
+                0.33,
+                0.48
+              ],
+              [
+                0.33,
+                0.95
+              ],
+              [
+                0.055,
+                0.95
+              ]
+            ],
+            "enter_seconds": 0.03,
+            "enter_offset": [
+              0,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR24-phone-release",
+          "start": {
+            "with": "S09b",
+            "plus": 2.06
+          },
+          "end": {
+            "after": "S09b"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR24-phone-release-registered",
+            "polygon": [
+              [
+                0.055,
+                0.48
+              ],
+              [
+                0.33,
+                0.48
+              ],
+              [
+                0.33,
+                0.95
+              ],
+              [
+                0.055,
+                0.95
+              ]
+            ],
+            "enter_seconds": 0.03,
+            "enter_offset": [
+              0,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR27-page",
+          "start": {
+            "with": "TR27-entry"
+          },
+          "end": {
+            "after": "TR27-entry"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-02_01-context",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 1.1,
+            "enter_offset": [
+              0.0,
+              0.18
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR29-page",
+          "start": {
+            "with": "TR29-entry"
+          },
+          "end": {
+            "after": "TR29-entry"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-03_01_P1",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.95,
+            "enter_offset": [
+              0.0,
+              0.18
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR30-page",
+          "start": {
+            "with": "TR30-entry"
+          },
+          "end": {
+            "after": "TR30-entry"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-03_01_P2",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.8,
+            "enter_offset": [
+              0.0,
+              0.16
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR31-page",
+          "start": {
+            "with": "TR31-entry"
+          },
+          "end": {
+            "after": "TR31-entry"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-04_01_Q",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.92,
+            "enter_offset": [
+              0.19,
+              0.0
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR33-page",
+          "start": {
+            "with": "TR33-entry"
+          },
+          "end": {
+            "after": "TR33-entry"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-05_Q",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.98,
+            "enter_offset": [
+              0.16,
+              0
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR34-page",
+          "start": {
+            "with": "TR34-entry"
+          },
+          "end": {
+            "after": "TR34-entry"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-06-reading",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.92,
+            "enter_offset": [
+              0.0,
+              0.18
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR35-page",
+          "start": {
+            "with": "TR35-entry"
+          },
+          "end": {
+            "after": "TR35-entry"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "MF-11",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.9,
+            "enter_offset": [
+              0.0,
+              0.14
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "id": "TR36-page",
+          "start": {
+            "with": "TR36-entry"
+          },
+          "end": {
+            "after": "TR36-entry"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-08",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.85,
+            "enter_offset": [
+              0.17,
+              0
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
