@@ -3,13 +3,13 @@
 **Status:** 🔵 Backlog\
 **Task type:** Execution\
 **Reasoning demand:** High\
-**Readiness:** Blocked — Hoàn thành task phụ thuộc và cập nhật DoR trước khi chạy.\
+**Readiness:** Blocked — chờ chat dựng Pilot (2026-12-09): register `VP-026_en` đang đỏ sẵn trước epic và Owner chưa có matte; xem Resume\
 **Risk:** 🟡\
 **Size:** M\
 **Source:** [EPIC-044](../README.md)\
 **Epic:** [EPIC-044](../README.md)\
 **Gate:** Implement\
-**Depends on:** E
+**Depends on:** [E](../completed/EPIC-044E_verify-and-handoff.md) (done)
 
 ## 1. Context and problem
 
@@ -70,3 +70,10 @@ Timeline candidate, video có tiếng, A/B, frame review 2 fps và kết quả Q
 | CR-1 | `video-build --lint-only --json`, kiểm timeline trước/sau, `video-frame --info` với bước 0,5 s và xem/nghe cùng cue | Đạt các mục §3 và có đầu vào chạy lại được | Chờ thực thi | Chưa chạy |
 
 - **Independent review** Owner xem và nghe candidate Pilot.
+
+## Resume
+
+- **Đã xong:** 044A–E trên main; bàn giao ở [Handoff.md](../../../../Docs/Evidence/EPIC-044/Handoff.md) (inset `placement: panel`, che chỗ cắt và Recall peel bằng lớp có sẵn, JSON ở `tools/vidkit/docs/USAGE.md`).
+- **Kiểm tra 2026-12-09 (không đổi gì ở Pilot):** `video-check` trên `produce/VP-026_en` báo 56 vấn đề (`PROJECT-ASSET`: file phải bắt đầu bằng mã VA; `MANIFEST-STALE`; `MANIFEST-FLAG` AU-2). Đây là việc của chat dựng Pilot, có trước epic này. Đã thử dựng candidate từ `timeline.dynamic-editing.v2.14-slow-holds.json` và bỏ, vì register không khớp.
+- **Quyết định đề xuất cho Owner (chưa làm):** TR-20/TR-24 giữ artwork đăng ký canvas hiện có (`placement: canvas`), vì artwork panel-sized chưa có và migrate không tốt hơn; TR-09/TR-23 giữ cut tới khi có matte; TR-32: áp `diagonal_split` + `split_keys` lên năm cặp `V_RCn_H` → `V_RCn_A` (overlay đặt trong clip A, không vắt qua chỗ cắt, peel 0,25 đến 0,4 s).
+- **Việc kế:** sửa register để `video-check` xanh, dựng candidate với peel Recall, xuất A/B có tiếng và khung 2 fps, rồi để Owner chọn.

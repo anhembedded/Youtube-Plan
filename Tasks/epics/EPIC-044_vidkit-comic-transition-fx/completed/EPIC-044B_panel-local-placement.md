@@ -81,7 +81,7 @@ Ca tái hiện của 044A cho thấy inset chỉ là lỗ nhìn vào ảnh đăn
 | 1 | `cd tools/vidkit && python3 run_tests.py --module comic project` và `video-frame --at` trên fixture | 3 trạng thái, chấm đỏ ở tâm panel | [Khung sau](../../../../Docs/Evidence/EPIC-044/044B_inset-panel-placement-after.png), test `test_vk175_panel_placement_keeps_subject_at_panel_centre_while_moving`, 2026-12-09 | Pass |
 | 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` (test regression legacy) | điểm ảnh giống bản trước | `test_regression_vk175_explicit_canvas_equals_omitted_key`, `test_vk176_defaults_do_not_change_the_legacy_polygon`, 2026-12-09 | Pass |
 
-- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](../incomplete/EPIC-044E_verify-and-handoff.md).
+- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](EPIC-044E_verify-and-handoff.md).
 
 ## Notes (written when done)
 

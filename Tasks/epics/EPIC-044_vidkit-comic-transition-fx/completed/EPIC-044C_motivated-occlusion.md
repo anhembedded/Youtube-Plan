@@ -76,7 +76,7 @@ Cue TR-09 và TR-23 cho phép che hình bằng cửa hoặc cột nếu có matt
 | 1 | `video-frame --join` trên fixture | tiền cảnh che kín ở khung cắt | [Khung 0,6 đến 1,4 s](../../../../Docs/Evidence/EPIC-044/044C_slab-occlusion-0.6-1.4s.png), `test_epic044c_slab_hides_the_cut_and_the_pictures_show_either_side`, 2026-12-09 | Pass |
 | 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` | test qua | `test_epic044c_occlusion_json.py` (2 test), toàn bộ `run_tests.py --full` xanh, 2026-12-09 | Pass |
 
-- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](../incomplete/EPIC-044E_verify-and-handoff.md).
+- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](EPIC-044E_verify-and-handoff.md).
 
 ## Notes (written when done)
 

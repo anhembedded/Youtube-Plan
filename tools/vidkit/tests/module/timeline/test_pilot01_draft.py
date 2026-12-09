@@ -8,7 +8,8 @@ from vidkit.timeline import EditTable, GeometryEditChecker, GraphEditResolver, J
 
 ROOT = Path(__file__).resolve().parents[3]
 EXAMPLE = ROOT / "docs/schema/examples/timeline.pilot01-excerpt.json"
-PILOT = ROOT.parents[1] / "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/timeline.json"
+# A frozen copy of the draft of 2026-12-04 (commit 1228441): the live `timeline.json` of Pilot 01 has moved on (more clips, new pictures) and is not this test's subject.
+PILOT = ROOT / "tests/fixtures/timeline.pilot01-draft-2026-12-04.json"
 FRAME = (1920, 1080)
 
 # Seconds of the audio files the draft points at, measured with ffprobe on 2026-12-04 (the test does not call ffprobe), by clip id.

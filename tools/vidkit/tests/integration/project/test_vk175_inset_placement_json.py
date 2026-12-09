@@ -42,7 +42,7 @@ class TestVk175InsetPlacementJson(unittest.TestCase):
             self.assertLess(reds["canvas"], reds["panel"] // 4)
 
 
-    def test_regression_vk175_explicit_canvas_equals_omitted_key(self):
+    def test_vk175_explicit_canvas_equals_omitted_key(self):
         """VK-175, EPIC-044B CR-2: `placement: canvas` and no `placement` draw the same pixels at start, middle and end of the slide."""
         with tempfile.TemporaryDirectory() as tmp:
             old, new = _project(Path(tmp) / "VP-999_a"), _project(Path(tmp) / "VP-999_b", placement="canvas")

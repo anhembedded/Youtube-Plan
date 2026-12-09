@@ -81,6 +81,18 @@ class TestVk175PanelLocalPlacement(unittest.TestCase):
             self.assertTrue(ctx.exception.fix)
 
 
+    def test_regression_vk175_cover_crop_never_has_a_negative_box_offset(self):
+        """VK-175, incident of the EPIC-044E clean-checkout build (2026-12-09): float rounding of the cover scale gave a box offset of -1e-13 on a 1920x1080 plate (e.g. a 176x97 panel mid-slide) and the render failed with `box offset can't be negative`."""
+        from vidkit.comic.impl.panel_content import view_box
+        for w in range(100, 700):
+            for h in (97, 101, 150, 173):
+                left, top, right, bottom = view_box(1920, 1080, w, h, (0.5, 0.5), 1.0)
+                self.assertGreaterEqual(left, 0.0)
+                self.assertGreaterEqual(top, 0.0)
+                self.assertLessEqual(right, 1920.0 + 1e-9)
+                self.assertLessEqual(bottom, 1080.0 + 1e-9)
+
+
 class TestVk176PanelOpenCollapse(unittest.TestCase):
     def test_vk176_enter_scale_opens_from_small_and_exit_collapses(self):
         """VK-176: the panel opens from `enter_scale`, holds at full size, then collapses over `exit_seconds` towards `exit_scale` and `exit_offset`."""

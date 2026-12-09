@@ -33,7 +33,7 @@ gantt
 | 044B | [Inset giữ đúng bố cục nội dung khi di chuyển](completed/EPIC-044B_panel-local-placement.md) | Vidkit handoff | 🟡 | ✅ Done (2026-12-09) |
 | 044C | [Cửa hoặc cột che hình để chuyển cảnh đúng trục](completed/EPIC-044C_motivated-occlusion.md) | Vidkit handoff | 🟡 | ✅ Done (2026-12-09) |
 | 044D | [Recall mở đáp án đúng lúc và giữ đủ thời gian đọc](completed/EPIC-044D_recall-paper-reveal.md) | Vidkit handoff | 🟡 | ✅ Done (2026-12-09) |
-| 044E | [API, ví dụ JSON và clip mẫu đã kiểm trên main](incomplete/EPIC-044E_verify-and-handoff.md) | Vidkit handoff | 🟡 | 🔵 Planned (Ready) |
+| 044E | [API, ví dụ JSON và clip mẫu đã kiểm trên main](completed/EPIC-044E_verify-and-handoff.md) | Vidkit handoff | 🟡 | ✅ Done (2026-12-09) |
 | 044F | [Timeline Pilot 01 chạy bằng API đã bàn giao](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Pilot candidate | 🟡 | 🔵 Planned (Blocked) |
 
 ## 3. Log

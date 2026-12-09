@@ -1,6 +1,6 @@
 # EPIC-044 — Vidkit hỗ trợ dynamic comic và chuyển cảnh theo hành động
 
-- **Status:** 🟡 In progress (4/6, 044E Ready)
+- **Status:** 🟡 In progress (5/6, 044F cho chat dựng Pilot)
 - **Origin:** Owner yêu cầu viết epic để chat khác triển khai FX Vidkit, sau đó cập nhật timeline Pilot theo API đã bàn giao.
 - **North star:** [Storyboard Pilot 01, §5.7 Cue sheet](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md).
 - **Phases:** Bỏ Charter riêng vì Owner đã chốt phạm vi. Bỏ Discover riêng vì bản dựng hiện tại và code cho phép tái hiện trực tiếp. Kiểm rủi ro trong 044A, 044C và 044D. 044A chốt contract trước khi các task implementation chuyển Ready.
@@ -29,8 +29,8 @@
 | [044B](completed/EPIC-044B_panel-local-placement.md) | Inset giữ đúng bố cục nội dung khi di chuyển (Execution · High) | A | 🟡 | ✅ Done (2026-12-09) |
 | [044C](completed/EPIC-044C_motivated-occlusion.md) | Cửa hoặc cột che hình để chuyển cảnh đúng trục (Execution · High) | A | 🟡 | ✅ Done (2026-12-09) |
 | [044D](completed/EPIC-044D_recall-paper-reveal.md) | Recall mở đáp án đúng lúc và giữ đủ thời gian đọc (Execution · High) | A | 🟡 | ✅ Done (2026-12-09) |
-| [044E](incomplete/EPIC-044E_verify-and-handoff.md) | API, ví dụ JSON và clip mẫu đã kiểm trên main (Review · Medium) | B, C, D | 🟡 | 🔵 Planned (Ready) |
-| [044F](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Timeline Pilot 01 chạy bằng API đã bàn giao (Execution · High) | E | 🟡 | 🔵 Planned (Blocked) |
+| [044E](completed/EPIC-044E_verify-and-handoff.md) | API, ví dụ JSON và clip mẫu đã kiểm trên main (Review · Medium) | B, C, D | 🟡 | ✅ Done (2026-12-09) |
+| [044F](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Timeline Pilot 01 chạy bằng API đã bàn giao (Execution · High) | E | 🟡 | 🔵 Planned (Blocked: chat dựng Pilot) |
 
 ## 4. Điều kiện bàn giao
 
@@ -55,3 +55,4 @@ Phát triển renderer mới, hệ audio bus mới, regenerate artwork, skeletal
 - **2026-12-09** — 044A xong: contract `VK-175..176` và tiêu chí rẽ nhánh C/D ở `comic.md` §4.6; 044B–D Ready.
 - **2026-12-09** — 044B xong: `placement: panel` và hình học mở/thu (`VK-175..176`) trên main.
 - **2026-12-09** — 044C, 044D xong: cả hai bằng cấu hình có sẵn, không thêm API; công thức ở `USAGE.md`.
+- **2026-12-09** — 044E xong: bàn giao `Docs/Evidence/EPIC-044/Handoff.md`, ba clip, một lỗi tìm thấy và đã sửa. 044F thuộc chat dựng Pilot: register VP-026_en đang lỗi (56 vấn đề `video-check`, đỏ sẵn trước epic) và chưa có matte cho TR-09/TR-23.

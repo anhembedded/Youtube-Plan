@@ -75,7 +75,7 @@ TR-32: câu hỏi, hold ổn định, rồi paper peel hoặc ink reveal đáp �
 | 1 | `video-frame --at` trên fixture | đáp án chỉ hiện sau cue | [Tờ khung peel](../../../../Docs/Evidence/EPIC-044/044D_recall-peel.png), `test_epic044d_answer_appears_only_after_the_cue_and_text_does_not_move_after_the_peel`, 2026-12-09 | Pass |
 | 2 | `cd tools/vidkit && python3 run_tests.py --module comic project` | test qua | cùng test: khung sau peel giống từng điểm ảnh, đáp án đứng yên dưới mặt nạ, 2026-12-09 | Pass |
 
-- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](../incomplete/EPIC-044E_verify-and-handoff.md).
+- **Independent review:** Pending fresh reviewer context, thực hiện trong [044E](EPIC-044E_verify-and-handoff.md).
 
 ## Notes (written when done)
 
