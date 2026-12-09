@@ -5,7 +5,7 @@ from vidkit.core import Canvas, Ctx, Picture, Rect, SmoothStep, Span
 from vidkit.scene import LayerKind
 
 from ..contracts import PanelFrameLayout
-from ..models import PanelSpec
+from ..models import ComicError, PanelSpec
 from .polygon_panel import _draw_polygon_panel, _polygon_bounds
 
 __all__ = ["InsetPanelLayer"]
@@ -28,6 +28,10 @@ class InsetPanelLayer(PanelFrameLayout):
         self._span = span
         self._source = source
         self._easing = SmoothStep()
+        length = span.end - span.start
+        if spec.exit_seconds > length or (spec.exit_seconds > 0 and spec.enter_seconds + spec.exit_seconds > length):
+            raise ComicError(f"`enter_seconds` {spec.enter_seconds} and `exit_seconds` {spec.exit_seconds} do not fit the {length:.3f} s the panel is shown",
+                             fix="shorten them so that `enter_seconds + exit_seconds` is at most the length of the layer, or lengthen the layer")
 
     @property
     def kind(self) -> LayerKind:

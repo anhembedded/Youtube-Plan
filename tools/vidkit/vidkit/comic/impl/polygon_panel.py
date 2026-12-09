@@ -21,10 +21,11 @@ def _draw_polygon_panel(
 ) -> None:
     w, h = canvas.size
     src = picture.image.convert("RGBA")
-    placed = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     if spec.placement == "panel":
-        crop, corner = fit_panel_content(src, poly, spec.focal, spec.zoom)
-        placed.paste(crop, corner)
+        placed = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        fitted = fit_panel_content(src, poly, spec.focal, spec.zoom, (w, h))
+        if fitted is not None:
+            placed.paste(fitted[0], fitted[1])
     else:
         placed = src if src.size == (w, h) else src.resize((w, h), Image.Resampling.LANCZOS)
     mask = Image.new("L", (w, h), 0)

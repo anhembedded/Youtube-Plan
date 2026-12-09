@@ -13,7 +13,7 @@
 
 ## 2. Kết quả cũ và mới
 
-- Inset: trước (canvas) chấm đỏ chủ thể ra khỏi panel, [khung cũ](044A_inset-canvas-crop-repro.png); sau (`panel`) chủ thể ở tâm panel ở mọi trạng thái, [khung mới](044B_inset-panel-placement-after.png). Mặc định không đổi: khung `placement: canvas` bằng khung bỏ khóa từng điểm ảnh.
+- Inset: trước (canvas) chấm đỏ chủ thể ra khỏi panel, [khung cũ](044A_inset-canvas-crop-repro.png); sau (`panel`) chủ thể ở tâm của cả panel ở mọi trạng thái (khi panel còn trượt ra ngoài mép khung thì phần ngoài mép bị cắt, chấm trông lệch), [khung mới](044B_inset-panel-placement-after.png). Mặc định không đổi: khung `placement: canvas` bằng khung bỏ khóa từng điểm ảnh.
 - Che chỗ cắt: [khung 0,6 đến 1,4 s](044C_slab-occlusion-0.6-1.4s.png), khung cắt phủ kín bằng tấm, điểm cắt đúng biên clip (không lệch cue âm).
 - Recall: [khung peel](044D_recall-peel.png), đáp án không dịch chữ sau peel.
 
@@ -24,4 +24,4 @@
 3. Clip mẫu chạy 10 khung/giây, tông phẳng, giọng là âm thử: kiểm cơ chế, không phải chất lượng hình. Chất lượng nghệ thuật thuộc 044F và Owner.
 4. Inset `placement: panel` cắt ảnh theo tỉ lệ panel (cover): artwork đăng ký theo canvas cũ nên giữ `placement: canvas` hoặc chọn `focal` và `zoom`.
 5. Lỗi tìm thấy khi dựng từ checkout sạch: làm tròn số thực làm `box offset` âm giữa lúc trượt; đã sửa, có test `test_regression_vk175_cover_crop_never_has_a_negative_box_offset`.
-6. Chưa có người rà độc lập ngoài ngữ cảnh của người viết (xem Notes của 044E).
+6. Đã rà độc lập (agent mới, ngữ cảnh riêng, cùng mô hình): không có lỗi chặn; hai mục cần sửa đã sửa (panel quá lớn hết bộ nhớ; enter/exit chồng nhau). Peel 6 đến 10 khung ở 24 khung/giây chưa thấy trong clip mẫu (10 khung/giây).

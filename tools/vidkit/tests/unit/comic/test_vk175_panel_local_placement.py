@@ -93,6 +93,25 @@ class TestVk175PanelLocalPlacement(unittest.TestCase):
                 self.assertLessEqual(bottom, 1080.0 + 1e-9)
 
 
+    def test_vk175_huge_or_off_canvas_panel_costs_no_more_than_the_canvas(self):
+        """VK-175 (review of EPIC-044): a 110000 px wide panel, or one far off the canvas, is cropped to the visible part and draws without exhausting memory."""
+        from vidkit.comic.impl.panel_content import fit_panel_content
+        img = Image.new("RGBA", (640, 360), (10, 20, 30, 255))
+        big = ((-50000.0, -50000.0), (60000.0, -50000.0), (60000.0, 60000.0), (-50000.0, 60000.0))
+        crop, corner = fit_panel_content(img, big, (0.5, 0.5), 1.0, SIZE)
+        self.assertEqual((crop.size, corner), (SIZE, (0, 0)))
+        self.assertIsNone(fit_panel_content(img, ((900.0, 900.0), (1000.0, 900.0), (1000.0, 1000.0), (900.0, 1000.0)), (0.5, 0.5), 1.0, SIZE))
+
+    def test_vk175_partly_visible_crop_matches_the_same_part_of_the_full_crop(self):
+        """VK-175: a panel hanging off the left edge is cropped from the canvas edge, at the top row of the box."""
+        from vidkit.comic.impl.panel_content import fit_panel_content
+        img = _art().image
+        poly = ((-40.0, 20.0), (200.0, 20.0), (200.0, 140.0), (-40.0, 140.0))
+        part, corner = fit_panel_content(img, poly, (0.5, 0.5), 1.0, SIZE)
+        self.assertEqual(corner, (0, 20))
+        self.assertEqual(part.size, (200, 120))
+
+
 class TestVk176PanelOpenCollapse(unittest.TestCase):
     def test_vk176_enter_scale_opens_from_small_and_exit_collapses(self):
         """VK-176: the panel opens from `enter_scale`, holds at full size, then collapses over `exit_seconds` towards `exit_scale` and `exit_offset`."""
@@ -112,6 +131,16 @@ class TestVk176PanelOpenCollapse(unittest.TestCase):
         layer = InsetPanelLayer(_art(), _spec(enter_seconds=1.0, enter_offset=(0.2, 0.0)), Span(0.0, 2.0))
         self.assertEqual(layer.panel_polygon(0.0, SIZE)[0], (0.55 * 320 + 0.2 * 320, 0.1 * 180))
         self.assertEqual(layer.panel_polygon(1.5, SIZE)[0], (0.55 * 320, 0.1 * 180))
+
+    def test_vk176_enter_and_exit_must_fit_the_layer_span(self):
+        """VK-176 (review of EPIC-044): `exit_seconds` longer than the span, or `enter_seconds + exit_seconds` longer than it, is a ComicError with a fix, so enter and exit never overlap."""
+        with self.assertRaises(ComicError) as ctx:
+            InsetPanelLayer(_art(), _spec(exit_seconds=2.0), Span(0.0, 1.0))
+        self.assertTrue(ctx.exception.fix)
+        with self.assertRaises(ComicError):
+            InsetPanelLayer(_art(), _spec(enter_seconds=0.7, exit_seconds=0.5), Span(0.0, 1.0))
+        InsetPanelLayer(_art(), _spec(enter_seconds=0.5, exit_seconds=0.5), Span(0.0, 1.0))
+        InsetPanelLayer(_art(), _spec(enter_seconds=3.0), Span(0.0, 1.0))
 
     def test_vk176_bad_scale_raises_comic_error(self):
         """VK-176: a scale at or below zero and a negative `exit_seconds` are errors."""
