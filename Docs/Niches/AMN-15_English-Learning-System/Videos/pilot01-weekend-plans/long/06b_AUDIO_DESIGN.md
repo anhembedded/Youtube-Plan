@@ -1,9 +1,9 @@
 # 06b — Thiết kế Âm thanh & Kho Foley SFX (`CC0`) — Long 16:9
 
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài 16:9 (khớp `05 v2.2` & `timeline.json` v2: `218.80 s` video / `218.92 s` audio, `-14.3 LUFS`, `-1.3 dBTP`, `48 kHz AAC-LC`)
-- **Ngày lập:** 2026-12-03 (`v2.3` bổ sung Sound Design Pass; v2 đồng bộ `2026-12-06` theo bản dựng v2 `fca566125e24`)
-- **Mục tiêu:** Đảm bảo Foley SFX đa lớp sạch bản quyền `100%` (`D-039`, `D-100`) và đóng điều kiện `VA-04` trước `HG-2`.
+- **Định dạng:** Bản dài 16:9 (`05 v2.3` & `06 v2.21`, `-14.3 LUFS`, `-1.3 dBTP`, `48 kHz AAC-LC`; baseline `timeline.json` v2: `218.80 s` video / `218.92 s` audio)
+- **Ngày lập:** 2026-12-03 (`v2.3` Sound Design Pass; `v2.4` đồng bộ `2026-12-10` theo `v2.21 Narrative Clarity & Guided Learning Pass`)
+- **Mục tiêu:** Đảm bảo Foley SFX đa lớp sạch bản quyền `100%` (`D-039`, `D-100`), khóa audio `S04` micro-story & `ORI-01..06` bằng giọng `Jessica` hiện hành, và đóng điều kiện `VA-04` trước `HG-2`.
 
 ---
 
@@ -133,3 +133,28 @@ Các khoảng nền, thoại và Foley ở bản ráp mới lấy từ [timeline
 - **ENV-TR-07/08 · Chợ.** B giữ thoại phía gallery và phối cảnh chợ xa từ mốc. Sau khi đồng ý, dùng `VA-320_market-reveal-bed.mp3` lùi khi `VA-319_amb3-bed.mp3` mở dần theo bước vào chợ. Khi ra phố, nền chợ hạ qua cột và lớp `VA-321_s05-street-bed-bed.mp3` tiếp quản. Thoại lịch và callback giữ take. [Đi vào chợ](../owner-review/pacing-pass/environment-v2.15/ENV07-B-v215-crossing-and-entry.mp4) · [Ra vỉa hè](../owner-review/pacing-pass/environment-v2.15/ENV08-C-v215-market-exit-sidewalk.mp4)
 - **ENV-TR-09/10 · Giấy và bìa.** Dùng âm giấy tạm đã có của Pilot, lọc ngắn cho điểm chạm tape và bìa, nối nền nhạc thưa khi vào Notebook và room tone khi trở lại café. Giữ nguyên đoạn âm nền/thoại sau điểm ổn định của mốc. Chưa có take Foley giấy đúng chất liệu hoặc biến thể motif mới. [Vào Notebook](../owner-review/pacing-pass/environment-v2.15/ENV09-B-v215-story-polaroid-notebook.mp4) · [Về café](../owner-review/pacing-pass/environment-v2.15/ENV10-B-v215-close-book-return-cafe.mp4)
 - **Cue tiếp theo.** S05 còn `FP-LEO01`. Khi có take, đặt chuông tại điểm qua ngưỡng trong ENV-TR-05 và mở room tone theo lúc vào quán. Giữ chợ nghe xa trong lời mời, chỉ mở lớp gần ở approach của ENV-TR-07B sau khi Gemma đồng ý, rồi chuyển dần về tiếng phố ở ENV-TR-08. [Chỉ đạo acoustic và score v2.15](06_VISUAL_STORYBOARD.md)
+
+## v2.21 · S04 Micro-story & Guided Chapter Orientation (`ORI-01..06`)
+
+### 1. Bảng SFX, BGM & Lighting cho `S04` (*A Different Kind of Friday Night*, `15–22s` thử)
+
+| Beat `S04` | SFX & Ambience (`AMB` / `FOL` / `COM`) | BGM (`MUS-02/03`) | Phối hợp Lighting |
+|---|---|---|---|
+| **01 · Thất vọng** (`2–3s`) | Điện thoại hạ xuống bàn/tay, tiếng thở dài tự nhiên + `room tone` (`FP-S04-01`: *"Well... there goes my Friday night."*) | **Nhạc rút (`OFF`)** — không nhạc bi lụy | Ánh chiều dịu |
+| **02 · Nảy ý tưởng** (`2–3s`) | Tiếng vải áo/chuyển bước (`FP-S04-02`: *"Actually..."*) | **Playful pluck** mở ý tưởng mới | Điểm sáng trên mặt |
+| **03 · Làm mì / chuẩn bị** (`3–5s`) | Foley xé bao mì, rót nước nóng, chạm bát sứ, vải đồ ngủ, bấm remote *(không thoại)* | **Cozy jazz vào nhịp** — nhạc trở thành phần chủ đạo dẫn montage | Đèn bếp ấm |
+| **04 · Reveal đồ ngủ** (`2–3s`) | Tiếng ngồi sofa, vải sột soạt *(giữ hình bắt miếng hài búi tóc)* | Musical accent nhỏ | *Practical lamp* |
+| **05 · Ăn mì, xem phim** (`3–4s`) | Tiếng mì/đũa nhẹ, mưa ngoài cửa sổ (`SFX-04`), tiếng TV mỏng | **Lo-fi jazz thư giãn** *(có không gian nổi rõ trước thoại)* | *TV bounce*, hơi mì |
+| **06 · Tận hưởng** (`3–4s`) | Mưa (`SFX-04`), `room tone` (`FP01`: *"You know what? This isn't so bad."*) | Kết phrase ấm trước khi camera trôi về kính mưa | Warm/cool contrast |
+| **→ Sang sáng (`ENV-TR-04`)** | Mưa lùi (`SFX-04` fade), tiếng phố sáng (`VA-321`) | *Morning motif* (`MUS-04`) | *Night-to-dawn* |
+
+### 2. Spoken Chapter Orientations (`ORI-01..06`) & Quy tắc bảo vệ khoảng học
+
+- **Giọng & nguồn:** Dùng **chính giọng dẫn học `Jessica - Playful, Bright, Warm` hiện hành** (`Eleven v4`, không đổi cấu hình ElevenLabs); file pickup đặt tại `assets/audio/lines/v221/ORI-01..06` theo [05b §5](en/05b_VOICE_PRODUCTION.md#5-pickup-bổ-sung-cho-v221).
+- **Vị trí trong quy trình `8` bước:** Thoại `ORI-01..06` **chỉ bắt đầu ở Step 5** (sau *Afterglow*, *Cinematic Transition* và *Chapter Identity* đã ổn định). Tuyệt đối không nói đè lên khoảng dừng cảm xúc hay khoảng nhận diện thẻ chương.
+- **Tách nền nhạc & khoảng im bảo hộ:**
+  - `ORI-01` (`Story → Notebook`): Nền *NB sparse* lót nhẹ `-18 dB` dưới giọng hoặc rút êm trước khi vào `CK-01`.
+  - `ORI-02` & `ORI-03` (`Listen Again` lượt 1 & 2): Sau *headphone tag*, **BGM = OFF `100%`** suốt cả `ORI-02`, audio lượt sạch, `ORI-03` và audio lượt transcript.
+  - `ORI-04` (`Comic Recall`): Challenge tag kết trước `ORI-04`; **BGM = OFF** suốt lúc đặt câu hỏi và cửa sổ tự nhớ `4.6–6.0s` (không countdown tick).
+  - `ORI-05` (`Your Turn`): Giữ *café room tone* siêu mỏng dưới `ORI-05`; kết thúc hẳn `ORI-05` **trước** câu hỏi `CK-n` của Gemma; **im lặng sạch + room tone tự nhiên cho trọn `7.0s`** tự đáp.
+  - `ORI-06` (`Summary`): Kết thúc `ORI-06` trước khi tính **đủ `22s`** đọc lại trang *Your Takeaways*; chỉ giữ *NB warm resolution* siêu mỏng.

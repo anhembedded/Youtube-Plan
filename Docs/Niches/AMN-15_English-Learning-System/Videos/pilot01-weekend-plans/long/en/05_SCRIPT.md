@@ -8,10 +8,10 @@
 - **Ngôn ngữ:** Tiếng Anh (English)
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language — **No Vietnamese Narration** `CH-2`)
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-05
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.2` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum, 04 v1.3` · `LAST_VALIDATED: 2026-12-05`
+- **Ngày lập:** 2026-12-05 (cập nhật `2026-12-10`)
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.3` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, 03 v1.0 + Addendum, 04 v1.4` · `LAST_VALIDATED: 2026-12-10`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 `SYNCED v2.2` *(đồng bộ `episode-learning.json` (`3` sản phẩm: Main Video `8` phần, Booklet `BK-01..06`, Passive Listening `PL-01` `2` lượt), giữ nguyên `100%` file giọng ElevenLabs đã thu)*
+- **Trạng thái:** 🟡 `SYNCED v2.3` *(đồng bộ `v2.21 Narrative Clarity & Guided Learning Pass`: dựng lại `B03/S04` `6` beat + hồi tiếp `B04/S05` + `6` lời dẫn chuyển chương `ORI-01..06` bằng giọng `Jessica` hiện hành; giữ nguyên `100%` `5` mục học `episode-learning.json` (`Main Video`, `Booklet BK-01..06`, `PL-01`))*
 
 ---
 
@@ -43,16 +43,24 @@
 
 ### `SEQ-02` — An Unexpectedly Good Night (`0:35 - 1:20`)
 
-#### Beat `B03` (`0:35 - 0:55`, `20s` | `VO: ~5s`, `8w`)
-- **Visual:** *Match cut* từ bộ đồ đi chơi sang `Gemma` mặc đồ ngủ (vẫn giữ búi tóc cầu kỳ) ăn mì trên sofa xem phim hài trong tiếng mưa ngoài cửa sổ.
-- **Audio:** Tiếng mưa rơi êm bên cửa sổ + tiếng cười khẽ.
+#### Beat `B03` (`S04` — *A Different Kind of Friday Night*, thử `15–22s` chưa tính chuyển đêm sang sáng)
+- **Visual (`6` beat):**
+  1. *Disappointment (`2–3s`):* `Gemma` hạ điện thoại, nhìn bộ đồ vừa mất công chuẩn bị, thở dài.
+  2. *A new idea (`2–3s`):* Nhìn sofa rồi liếc về phía bếp, ánh mắt sáng lên một chút.
+  3. *Operation: Save Friday (`3–5s`, không thoại):* Montage mở gói mì, rót nước nóng, thay đồ ngủ, cầm remote theo nhịp cozy jazz và Foley.
+  4. *The visual joke (`2–3s`, không thoại):* *Reveal* `Gemma` mặc đồ ngủ tím họa tiết sao nhưng vẫn giữ nguyên búi tóc cầu kỳ và ngôi sao trên má (*match cut* búi tóc đặt ở cuối montage để tạo payoff thực sự).
+  5. *Enjoyment (`3–4s`):* Cận tô mì bốc hơi; `Gemma` ăn một miếng, dựa lưng sofa và bật cười vì bộ phim dưới ánh TV.
+  6. *Unexpected happiness (`3–4s`):* `Gemma` nhận ra mình đang thực sự tận hưởng buổi tối; nhạc ấm, camera dần hướng về cửa kính mưa trước khi chuyển đêm sang sáng.
+- **Audio:** Room tone + tiếng thở dài → nốt nhạc tinh nghịch → cozy jazz hòa cùng Foley bao mì, nước nóng, vải, remote, tiếng mì, mưa và tiếng TV mỏng.
 - **Hội thoại:**
-  Gemma (`Jessica`): `[surprised chuckle, relaxed]` Honestly? Not bad at all.
+  Gemma (`Jessica` — pickup `FP-S04-01`, Beat 01): `[quiet sigh, deflated]` Well... there goes my Friday night.
+  Gemma (`Jessica` — pickup `FP-S04-02`, Beat 02): `[small spark, playful shift]` Actually...
+  Gemma (`Jessica` — Beat 05–06, giữ câu kết hiện có `FP01`): `[warm, genuinely enjoying]` You know what? This isn't so bad.
 
-#### Beat `B04` (`0:55 - 1:20`, `25s` | `VO: ~18s`, `35w`)
-- **Visual:** Sáng thứ Bảy `10:00 AM` tại *The Corner Café*; chèn `1` khung hồi tưởng nhỏ cảnh tối qua khi `Gemma` kể.
+#### Beat `B04` (`S05`, sáng thứ Bảy `10:00 AM` tại *The Corner Café* — hồi tiếp tự nhiên từ `S04`)
+- **Visual:** Sáng thứ Bảy tại *The Corner Café*; cuộc trò chuyện phản chiếu tự nhiên trải nghiệm tối thứ Sáu mà khán giả vừa chứng kiến cùng `Gemma`. Khi `Gemma` kể lại, giữ sắc thái cảm xúc phân biệt rõ (vui/nhẹ nhõm khác với sự hụt hẫng lúc đầu); có thể chèn `1` hồi ảnh ngắn có chủ đích nếu tăng độ rõ mà không lặp lại toàn bộ montage `S04`.
 - **Audio:** Không khí quán café êm, tiếng tách sứ chạm nhẹ.
-- **Hội thoại:**
+- **Hội thoại *(giữ `CK-01`, `CK-02`)*:**
   Cap (`Mark`): `[warm, apologetic]` Morning! Sorry again about last night. What did you end up doing? `[F-04]`
   Gemma (`Jessica`): `[bright, amused]` With that rain, I ended up watching a whole show in my pajamas. `[F-04]` It was pretty chill. `[F-05]`
 
@@ -155,6 +163,17 @@ Take hiện hành giữ nguyên câu chữ và giọng. Bàn đọc revision S04
 
 Voice Notebook phát cụm từ, rồi chừa thời gian nhìn nghĩa và ví dụ. Listen Again để khoảng xử lý sau mỗi câu và giữa hai lượt. Recall có thời gian đối chiếu khi đáp án đã hiện. Your Turn giữ khoảng tự nói và một nhịp sau đáp mẫu. [Pacing và cue chuyển phần](../06_VISUAL_STORYBOARD.md#56-nhịp-và-khoảng-thở-toàn-tập)
 
-### Final Pacing rehearsal · thoại mở rộng
+### Final Pacing rehearsal & `v2.21` Spoken Chapter Orientations
 
-Bản dựng thử theo thoại từng cut của [storyboard §5.2](../06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09) và cue `FP01…FP60` của [timeline Final Pacing](timeline.final-pacing.json). Các mã thoại trong bảng kịch bản phía trên là baseline để so revision. Phần học theo ngữ cảnh mới: Gemma ăn mì và xem phim trong đồ ngủ, nên Recall cho *pretty chill* hỏi về tối thứ Sáu. Giữ đủ năm mục học và dẫn nguồn thoại mới cho replay và Recall trong bản thử.
+Bản dựng thử theo thoại từng cut của [storyboard §5.2](../06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09), quy trình chuyển chương `8` bước của [storyboard §5.4](../06_VISUAL_STORYBOARD.md#54-cue-chuyển-phần-toàn-tập--chapter-choreography) và cue `FP01…FP60` của [timeline Final Pacing](timeline.final-pacing.json). Các mã thoại trong bảng kịch bản phía trên là baseline để so revision; `v2.21` bổ sung `2` pickup thoại `S04` (`FP-S04-01`, `FP-S04-02`) và `6` lời dẫn định hướng người học (`ORI-01..06`) dùng **chính giọng dẫn học `Jessica - Playful, Bright, Warm` hiện hành** (không đổi cấu hình ElevenLabs, chi tiết take trong [05b_VOICE_PRODUCTION.md §5](05b_VOICE_PRODUCTION.md#5-pickup-bổ-sung-cho-v221)).
+
+| Mã | Ranh giới chương | Lời dẫn Spoken Orientation (`Jessica` — A2–B1, giữ nguyên mọi cửa sổ đọc/nhớ/nói) |
+|----|-------------------|-------------------------------------------------------------------------------------|
+| `ORI-01` | `Story → The Corner Notebook` (`~9–12s`) | *“That was quite a weekend! Did you notice the expressions Gemma and Cap used? Let's take a closer look at five useful phrases from their story.”* |
+| `ORI-02` | `The Corner Notebook → Listen Again` (Lượt 1 sạch, không BGM) | *“Now, let's hear those phrases again. First, just listen. Then we'll listen one more time with the words on screen.”* |
+| `ORI-03` | `Listen Again` Lượt 1 → Lượt 2 (có transcript) | *“Great! This time, follow the words as you listen.”* |
+| `ORI-04` | `Listen Again → Comic Recall` *(không đếm ngược trước khi câu hỏi xong)* | *“Ready for a little challenge? Look at each scene and try to remember the missing phrase. Take your time. The answer will appear in a few seconds.”* |
+| `ORI-05` | `Comic Recall → Your Turn` *(kết thúc trước khi Gemma hỏi `CK-n`)* | *“Now it's your turn! Imagine you're sitting across from Gemma. Listen to her question, then answer out loud. Don't worry about being perfect.”* |
+| `ORI-06` | `Your Turn → Summary` *(chừa đủ `22s` đọc lại sau khi dứt lời dẫn)* | *“Nice work! Here are the five expressions from today's story. Which one do you think you'll use this week?”* |
+
+> **Ràng buộc nhịp (`v2.21`):** Không trừ thời lượng `ORI-01..06` vào cửa sổ `7.0s` tự nói (`Your Turn`), cửa sổ tự nhớ (`Comic Recall`) hay `22s` đọc `Summary`. Phần học giữ đủ `5` mục `CK-01..CK-05` của `episode-learning.json` (`0` mục học mới).

@@ -8,10 +8,10 @@
 
 - **Phân loại Series:** Series Tập 1 (`L1` trong `MVP 20` cụm `SL-04 v0.4` — tự hiểu độc lập 100%)
 - **Quản lý phiên bản & Phụ thuộc (`Versioning`):**
-  - `ARTIFACT_VERSION:` `1.0`
-  - `UPSTREAM_DEPENDENCIES:` `Channel/README.md (CH-1..CH-6, AX-1..AX-7), D-204, D-206, D-207, EPIC-038B`
+  - `ARTIFACT_VERSION:` `1.1`
+  - `UPSTREAM_DEPENDENCIES:` `Channel/README.md (CH-1..CH-10, AX-1..AX-7), D-204, D-206, D-207, D-214`
   - `UPSTREAM_VERSIONS:` `CH v1.0 (2026-12-03), SL-04 v0.4 (2026-12-02)`
-  - `LAST_VALIDATED:` `2026-12-03`
+  - `LAST_VALIDATED:` `2026-12-10`
   - `GATE_STATUS:` 🟡 CONDITIONAL PASS (QG-1) <!-- ENUM: "🟡 Draft", "🟢 PASS (QG-1)", "🟡 CONDITIONAL PASS (QG-1)", "🟠 REVISE (QG-1)", "⏸️ HOLD (QG-1)", "🔄 PIVOT (QG-1)", "🔴 REJECT (QG-1)" -->
   - `PACKAGING_STATUS:` `PACKAGING-LOCKED`
   - `INVALIDATED_BY:` `None`
@@ -58,7 +58,7 @@
    - *`ESTIMATED_NATURAL_RUNTIME`:* `~4.0–5.0 phút` cho tập dài (`5` cụm qua `3` hồi tình huống + `1` pha *Participate/Transfer*); `~25–35s` cho Short trích thử · *`Padding Risk`:* `LOW`.
    - *Scope Layer 0 & Ràng buộc `EPIC-038B`:*
      - Rủi ro theo dõi: `R-42` (tải giờ `KPI-7` so với trần `C3 = 35 giờ/tuần`), `R-43` (khác biệt nội dung `SRC-228`), `R-44` (*Split-Attention* & hiểu không cần dịch `A38`/`A41`), `R-45`/`R-46`/`R-47` (`0%` trẻ em, `100%` nguyên bản `C1`).
-     - Ranh giới `AMN-15 DS-1..DS-5`: `DS-1` Không lời dẫn Việt (`CH-2`), `DS-2` `Show, Don't Explain` (`CH-3`), `DS-3` *Sitcom Voice Acting & Sound Direction* (`CH-6`), `DS-4` *Master-Frame-First* `vidkit.comic` (`D-207`, không skeletal), `DS-5` *LINT-COMIC-SPLIT-ATTENTION* (`0` hiệu ứng nổ đè cụm mục tiêu).
+     - Ranh giới `AMN-15 DS-1..DS-5`: `DS-1` Không lời dẫn Việt (`CH-2`), `DS-2` `Show, Don't Explain` trong phần *Story Experience* & bổ sung **Spoken Chapter Orientation** bằng tiếng Anh A2–B1 tự nhiên (giọng `Jessica` hiện hành) tại ranh giới các chương học (`v2.21` Revision, không biến thành bài giảng ngữ pháp), `DS-3` *Sitcom Voice Acting & Sound Direction* (`CH-6`), `DS-4` *Master-Frame-First* `vidkit.comic` (`D-207`, không skeletal), `DS-5` *LINT-COMIC-SPLIT-ATTENTION* (`0` hiệu ứng nổ đè cụm mục tiêu).
      - Quy chuẩn `C5` (`SRC-228` nguyên bản, `"Narration: AI voice"` trong mô tả, `Not made for kids`) & `AX-1..AX-7`.
 
 ---

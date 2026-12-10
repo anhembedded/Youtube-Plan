@@ -4,8 +4,8 @@
 - **Định dạng:** Bản dài 16:9 (`~220s = 3m40s`)
 - **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-03
-- **Trạng thái:** 🟢 Pass (khớp `05_SCRIPT.md v2.0` / `04 v1.1` — sẵn sàng cho Owner gen ElevenLabs)
+- **Ngày lập:** 2026-12-03 (`v2.3` cập nhật `2026-12-10` theo `v2.21 Narrative Clarity & Guided Learning Pass`)
+- **Trạng thái:** 🟡 `SYNCED v2.3` *(giữ `100%` cấu hình ElevenLabs `Jessica` & `Mark`; bổ sung danh mục `8` pickup mới `FP-S04-01..02` & `ORI-01..06` chờ thu)*
 
 ---
 
@@ -191,4 +191,65 @@
 
 ```text
 Morning, Gemma! Cap’s already inside.
+```
+
+---
+
+## 5. Pickup Bổ sung cho v2.21
+
+*Phạm vi:* **Narrative Clarity & Guided Learning Pass (`v2.21`)** — `8` file thoại bổ sung *(Chờ Owner thu)*.
+
+> **Giữ nguyên cấu hình ElevenLabs đã duyệt (`CH-4`):** Giọng **`Jessica - Playful, Bright, Warm`** (`Eleven v4`, `stability: 27`, `similarity: 75`, export `MP3 mono 44.1 kHz`, chuyển sang `48 kHz mono` trong timeline; **không** đổi preset hay thêm giọng thứ ba). Xuất thành `8` clip tách rời dưới `assets/audio/lines/v221/`.
+
+| Mã Pickup | Tệp đích (`assets/audio/lines/v221/`) | Vị trí & Mốc timing trên Timeline | Ghi chú diễn xuất |
+| :--- | :--- | :--- | :--- |
+| `FP-S04-01` | `FP-S04-01_gemma_disappointment.mp3` | `S04 Beat 01` (`2–3s` Disappointment, sau dư âm cuộc gọi) | Hạ điện thoại, thở dài nhẹ đầu câu, hơi hụt hẫng nhưng tự nhiên |
+| `FP-S04-02` | `FP-S04-02_gemma_actually.mp3` | `S04 Beat 02` (`2–3s` A new idea, mắt nhìn sofa/bếp) | Ngừng ngắn rồi ánh mắt sáng lên; mở ý tưởng tinh nghịch |
+| `ORI-01` | `ORI-01_story_to_notebook.mp3` | `CHAPTER 01 → 02` (`TR-27`, sau khi trang Notebook ổn định) | Ấm, tò mò, thân thiện (~`9–12s` tổng block chuyển + dẫn) |
+| `ORI-02` | `ORI-02_notebook_to_listen.mp3` | `CHAPTER 03` (`TR-29`, trước câu nghe sạch đầu tiên) | Rõ ràng, nhẹ nhàng, không vội; chừa settling trước câu mẫu |
+| `ORI-03` | `ORI-03_listen_pass1_to_pass2.mp3` | `LISTEN AGAIN` (`TR-30`, giữa Pass 1 và Pass 2 transcript) | Tươi tắn khích lệ; kết hoàn toàn trước khi hiện/phát Pass 2 |
+| `ORI-04` | `ORI-04_listen_to_recall.mp3` | `CHAPTER 04` (`TR-31`, sau khi frame Recall đầu ổn định) | Vui vẻ, thân mật, không áp lực thi cử; trước câu hỏi `T18` |
+| `ORI-05` | `ORI-05_recall_to_your_turn.mp3` | `CHAPTER 05` (`TR-33`, trước khi Gemma bước vào mời trong POV) | Ấm áp, khích lệ tự tin; kết thúc trước `T16` (`MF-10`) |
+| `ORI-06` | `ORI-06_your_turn_to_summary.mp3` | `CHAPTER 06` (`TR-34`, ngay khi Summary 5 cụm đã ổn định) | Khen nhẹ & gợi mở; giữ nguyên `22s` Summary sau khi lời dẫn hết |
+
+### Khối Text Copy-Paste ElevenLabs (`Jessica - Playful, Bright, Warm`)
+
+**`FP-S04-01` (`S04 Beat 01`):**
+```text
+[quiet sigh, slightly deflated] Well... there goes my Friday night.
+```
+
+**`FP-S04-02` (`S04 Beat 02`):**
+```text
+[pauses softly, eyes brightening with a small idea] Actually...
+```
+
+**`ORI-01` (`Story → The Corner Notebook`):**
+```text
+[warm, curious, friendly companion] That was quite a weekend! Did you notice the expressions Gemma and Cap used? Let's take a closer look at five useful phrases from their story.
+```
+
+**`ORI-02` (`Notebook → Listen Again`):**
+```text
+[clear, calm, encouraging] Now, let's hear those phrases again. First, just listen. Then we'll listen one more time with the words on screen.
+```
+
+**`ORI-03` (`Listen Again Clean → Transcript`):**
+```text
+[bright, reassuring] Great! This time, follow the words as you listen.
+```
+
+**`ORI-04` (`Listen Again → Comic Recall`):**
+```text
+[playful, light warmth] Ready for a little challenge? Look at each scene and try to remember the missing phrase. Take your time. The answer will appear in a few seconds.
+```
+
+**`ORI-05` (`Comic Recall → Your Turn`):**
+```text
+[warm, inviting, gentle confidence] Now it's your turn! Imagine you're sitting across from Gemma. Listen to her question, then answer out loud. Don't worry about being perfect.
+```
+
+**`ORI-06` (`Your Turn → Summary`):**
+```text
+[proud, friendly closing] Nice work! Here are the five expressions from today's story. Which one do you think you'll use this week?
 ```
