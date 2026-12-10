@@ -72,3 +72,9 @@
 ## Opening Director’s Cut · Review cảm xúc (2026-12-06)
 
 - `pilot01-opening-gemma-foley.mp4` (`sha256_12: 87588aa35d02`, 45.502 s). Review biên tập trên 20 frame có timecode, chuỗi khung 2 fps quanh đoạn nước hoa đến hết, và mốc cue thực. **Verdict: chỉnh nhịp cảm xúc trước lượt duyệt.** Nhịp thử đồ và gag nước hoa thể hiện tính cách Gemma. Đoạn 19.27–29.32 s kéo dài một trạng thái vui qua cười, soi gương và xem giờ. 29.32–31.96 s vẫn giữ nụ cười lớn ở cú ping. 36.73–45.39 s dùng cùng nét mặt Gemma trong split và khung riêng, nên bước hụt hẫng trước “Oh…” chưa đọc rõ bằng hình. Ưu tiên chỉnh ba điểm này. Đã đối chiếu mốc thoại và hiệu ứng, phần diễn giọng và mix cần nghe trực tiếp.
+
+## Kiểm độ rõ mạch truyện Pilot 01 · 2026-12-10
+
+| Phiên bản | SHA-256 rút gọn | Phạm vi và kết luận |
+|---|---|---|
+| Opening v2.20 và full v2.17 | 4a460787d8f0 / 3e0f525e6e9a | Khung render mỗi giây, cận các điểm đọc vật chứng, caption/timecode. 5 nhóm P1 và 2 nhóm P2 về kể chuyện; sửa rồi xem lại. [Ghi chú trong storyboard](long/06_VISUAL_STORYBOARD.md#rà-độ-rõ-mạch-truyện--v220--v217--2026-12-10) |

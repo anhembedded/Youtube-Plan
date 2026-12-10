@@ -27,7 +27,7 @@
 
 1. Xác định điều tốt nhất người xem cần trải nghiệm, nhận ra và cảm thấy.
 2. Đạo diễn câu chuyện, biến chuyển cảm xúc, ý định, hành động và phản ứng của nhân vật.
-3. Thiết kế góc máy, bố cục, nhịp cắt, comic và âm thanh. Viết mỗi cut thành đầu mục trong `06_VISUAL_STORYBOARD.md`, nối cue theo mã cut sang `06b_AUDIO_DESIGN.md` và thử nhịp bằng animatic có tiếng.
+3. Chọn clip cũ có cùng mục đích kể chuyện hoặc học tập làm mốc. Thiết kế góc máy, bố cục, nhịp cắt, comic và âm thanh. Viết mỗi cut thành đầu mục trong `06_VISUAL_STORYBOARD.md`, nối cue theo mã cut sang `06b_AUDIO_DESIGN.md` và thử nhịp bằng animatic có tiếng. [Cách chọn và ghi clip tham chiếu](#chuyển-cảnh-đối-thoại-và-kiểm-bản-dựng)
 4. Ghi đủ pose, biểu cảm, đạo cụ, background, layer và năng lực kỹ thuật theo ý đồ vừa thiết kế. Số lượng artwork do các cut quyết định. Ghi capability gap cùng bằng chứng và cách triển khai nếu kỹ thuật cần thiết chưa có.
 5. Sau đó mới đối chiếu từng asset sẵn với diễn xuất, staging, điểm nhìn, continuity và chất lượng ở cỡ xem thật. Artwork từng được duyệt vẫn phải qua phép đối chiếu theo cut.
 6. Dùng lại, chỉnh, bổ sung hoặc thay thế theo mức đáp ứng. Crop, zoom, overlay và thoại chỉ triển khai ý đồ đã thiết kế. Khi thiếu diễn xuất hoặc hành động, đề xuất artwork thể hiện trực tiếp. Prompt ghi đủ refs, canon, tính cách, diễn xuất cụ thể, đạo cụ và ZUP-01 theo CH-9/CH-10.
@@ -37,6 +37,8 @@ Tối ưu sản xuất giữ nguyên hiệu quả kể chuyện với ít công 
 ### Ba phương thức tạo artwork cho Cinematic Comic
 
 Chọn theo cut và có thể phối hợp trong cùng một cảnh. Luôn đính [BP-14](visual-references/samples/ref-08_rooftop-want-some-company.jpg) để giữ nét mực, vật liệu và độ trưởng thành của gương mặt. Master điện ảnh đã duyệt giữ ánh sáng, bố cục và continuity của cảnh.
+
+**Nhất quán nét vẽ từ source.** Với một chuỗi gen mới, khóa BP-14 làm tham chiếu render cho từng job, kể cả insert và matched sheet. Character sheet cung cấp nhận diện, tỷ lệ và phục trang; frame cũ chỉ giữ bố cục nếu nét vẽ đã lệch. Dùng một master cùng bối cảnh đã đối chiếu với BP-14 để nối chất liệu, ánh sáng và mức chi tiết giữa wide và insert. So raw artwork cùng cỡ và ở điện thoại trước khi grade hoặc ghép panel. Regenerate source nếu đổi cách đi mực, độ lì của da, chất liệu hoặc hướng bóng làm lộ chỗ nối. [Chuẩn mỹ thuật BP-14](visual-references/samples/ref-08_rooftop-want-some-company.jpg)
 
 - **Comic Page Generation.** Một trang nhiều panel là nguồn chính thức cho montage, chuỗi hành động, comedy và phản ứng cần continuity. Định trước số panel, nhiệm vụ từng ô, tỷ lệ và vùng an toàn ở kích thước hiển thị lớn nhất. Trang nguồn có thể có viền và gutter sạch, đủ rõ để crop từng panel. Giữ file trang gốc, ghi thứ tự và hộp crop, rồi đưa các panel vào Vidkit để reveal, chèn, đổi bố cục hoặc reset theo cue. Chữ thoại, checklist và nội dung học cần đổi theo thời gian được ghép khi dựng.
 - **Individual Shot Generation.** Tạo riêng hero shot, cảnh toàn rộng và khoảnh khắc diễn xuất cần nhiều pixel. Chọn tỷ lệ theo cách khung xuất hiện. Dùng 16:9 nếu shot phải lấp khung video 16:9, hoặc tỷ lệ của panel nếu khung đó chỉ hiện ở một vùng nhỏ.
@@ -51,7 +53,7 @@ Chọn theo cut và có thể phối hợp trong cùng một cảnh. Luôn đín
 - **Ý đồ và diễn xuất.** Nhân vật muốn gì, hành động nào đổi tình huống, ai biết điều gì trước và cảm xúc chuyển thế nào. Ghi phản ứng của người nghe và hướng nhìn nếu chúng mang nghĩa.
 - **Diễn xuất bằng chuyển động giới hạn.** Chỉ đạo liền mạch từ ý định, chuẩn bị, hành động, phản ứng, điểm rơi đến dư âm. Tận dụng mắt, vai, tay và đạo cụ khi chúng cho thấy nhân vật đang nghĩ hay đổi ý. Cap có thể gây cười bằng ánh mắt và một nhịp im. Gemma có thể hưởng ứng trò đùa bằng cách đổi ánh nhìn hoặc giả vờ thao tác. Giữ khoảng im có mục đích. Tránh khẩu hình lặp máy móc và zoom lặp thay cho chuyển biến diễn xuất.
 - **Bố cục và điểm nhìn.** Cỡ cảnh, vị trí nhân vật và đạo cụ, vùng cần nhìn trước, bố cục panel và chuyển động máy nếu cần. Một động tác nhỏ phải đọc được ở cỡ xem thực tế.
-- **Nhịp hình và âm.** Mốc vào, điểm đồng bộ với lời thoại hoặc SFX, khoảng giữ và lý do chuyển sang góc tiếp theo. Ghi rõ khi nào cần để ambience, khi nào nhạc dừng hoặc khi nào giữ im để đọc phản ứng.
+- **Nhịp hình và âm.** Ghi cue theo mốc hành động hoặc thoại, phần khung đang mở, phần giữ ổn định, phản ứng và lý do cắt. Tách thời gian chạy chuyển cảnh khỏi thời gian khán giả thực sự nhìn rõ thông tin. Với insert có hành động nhỏ, ghi các trạng thái nhìn thấy được từ chuẩn bị qua điểm tiếp xúc đến lúc động tác hoàn tất.
 - **Yêu cầu hiện thực hóa.** Ghi đầy đủ hình, pose, vùng crop, layer và kỹ thuật để thực hiện cut, rồi mới đối chiếu kho. Dùng hiệu ứng tại điểm nó làm rõ hành động hoặc cảm xúc. Có thể giữ khung tĩnh nếu khán giả cần thời gian quan sát.
 
 ### Mười phương diện chỉ đạo
@@ -67,7 +69,24 @@ Mỗi chương đi từ điểm hoàn tất của phần trước, qua tín hi�
 Đánh giá AMN-15 theo sáu phương diện gồm art direction, character performance, motion comic direction, sound direction, learning experience và pacing. Trình bản có tiếng để Owner đánh giá nhịp toàn tập. [Nhịp và khoảng thở Pilot 01](../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#56-nhịp-và-khoảng-thở-toàn-tập)
 
 
-Tại QG-6, kiểm riêng nhịp diễn giọng, thời gian xử lý thông tin, cách hoàn tất và định hướng lại giữa chương, và trải nghiệm xem liền. Thực hiện lượt nghe riêng, lượt xem có tiếng và lượt thực hành như người học. Các mốc clip hỗ trợ ghi bằng chứng. Owner duyệt trên bản nghe xem được. [Tiêu chí và bằng chứng Pilot 01](../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#7-qg-6--review--acceptance-checklist)
+Tại QG-6, kiểm riêng nhịp diễn giọng, thời gian xử lý thông tin, cách hoàn tất và định hướng lại giữa chương, và trải nghiệm xem liền. Thực hiện lượt nghe riêng, lượt xem có tiếng và lượt thực hành như người học. Owner duyệt trên bản nghe xem được. [Tiêu chí và bằng chứng Pilot 01](../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#7-qg-6--review--acceptance-checklist)
+
+### Hook, điểm nhìn và thời gian đọc hình
+
+- **Cho thấy tình huống trước montage.** Trong beat mở, khán giả cần hiểu nhân vật muốn gì, ai liên quan và điều gì có thể đổi kế hoạch. Nếu hình chưa chuyển tải động cơ, thêm một lượt thoại tự nhiên và dành khoảng nghỉ để đọc phản ứng.
+- **Giữ một điểm chú ý dẫn đường trong mỗi nhịp.** Cho khung ổn định để nhận người, vật hoặc hành động trước khi reveal thêm. Chỉ chèn inset khi nó cho thấy nguyên nhân, thông tin hoặc phản ứng mới. Gom thao tác cùng mục đích vào một bố cục. Đo thời gian hình từ lúc điểm chú ý rõ, và thời gian nghe từ cuối take thực tế.
+- **Chuyển động có vùng tác động và khoảng thở.** Khóa nguồn và vùng nhận sáng. Mưa có thể trượt trên kính, quầng nắng mở ở chân trời, ánh lướt trên đường. Giữ khuôn mặt và cue thoại là ưu tiên khi nhân vật đang diễn. Đổi ngày cần nhịp rời cảnh, chuyển thời gian và đến nơi. Dùng đoạn 4,25 giây của Pilot làm mốc để đối chiếu theo nhịp từng tập.
+- **Kiểm hook 1× trên điện thoại.** Xem liền qua biến cố và phản ứng. Người xem lần đầu cần nói lại được mục tiêu, biến cố và phản ứng. Nếu còn phải ghép các hình để đoán, chỉnh thoại, thứ tự, số lần đổi trọng tâm và khoảng giữ trước khi khóa source. [Mốc Pilot 01](visual-references/README.md#bài-học-pilot-01-v217--hook-và-chuyển-ngày)
+
+
+
+### Chuyển cảnh, đối thoại và kiểm bản dựng
+
+- **Clip mới có clip cũ làm mốc.** Khi sửa một đoạn, dùng bản trước của chính đoạn đó. Khi làm cảnh hoặc tập mới, mở kho visual references và chọn clip đã duyệt gần nhất về mục đích, chẳng hạn phản ứng hài, chuyển ngày hoặc mở đáp án. Nếu chưa có ví dụ tương đương, lấy clip gần nhất và ghi điểm cần thử cho cảnh mới. Ngay trong đầu mục của đoạn ở storyboard, ghi link, phiên bản, đoạn thời gian và một dòng về điều cần học hoặc cải thiện. Một tham chiếu có thể dùng chung cho các cut phục vụ cùng một nhịp. [Kho clip AMN-15](visual-references/README.md#tham-chiếu-clip-cho-tập-sau)
+- **Đổi thời gian, nơi chốn hoặc chế độ học.** Viết ba nhịp ngay trong storyboard gồm dư âm cảnh trước, tín hiệu đổi cảnh và khung ổn định để người xem bắt kịp. Với đêm sang sáng, chỉ rõ dấu hiệu của ngày mới trong hình và âm trước khi vào thoại. Chọn tín hiệu theo câu chuyện, chẳng hạn ánh sáng đổi cùng ambience hoặc tiếng cửa dẫn vào không gian mới. [Cue sheet Pilot 01](../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md)
+- **Bàn đọc trước khi khóa take.** Mỗi lượt thoại cần tác động đến câu chuyện, quan hệ nhân vật hoặc tình huống học. Nếu hình đã diễn đạt điều đó, thử bỏ câu tự thuật trong animatic. Nếu một nhân vật hiện diện với vai trò rõ ràng, chỉ đạo lượt thoại hoặc phản ứng có chủ đích cho họ. Ghi pickup thiếu bằng mã cue, nhân vật và ý diễn để người dựng biết đâu là nguồn còn chờ. [Storyboard và cảnh Leo đón Gemma](../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md) · [Audio design Pilot 01](../Videos/pilot01-weekend-plans/long/06b_AUDIO_DESIGN.md)
+- **Bố cục trong suốt chuyển động.** Xác định vùng an toàn cho mắt, miệng, đạo cụ và transcript. Kiểm inset, viền giấy, gutter, chữ và FX lúc vào, giữa đường đi và lúc đứng yên. Với Cinematic Comic, giữ viền ngoài liên tục qua các kiểu bố cục trong cùng đoạn truyện. [Mốc opening đã duyệt](visual-references/README.md#mốc-đã-duyệt-cho-cảnh-truyện-motion-comic--pilot-01)
+- **So với đúng clip tham chiếu lúc review.** Xem A/B có tiếng với ngữ cảnh trước và sau cue. Xem ở tốc độ phát thật trên điện thoại, nghe thoại và điểm đồng bộ. Với lỗi khung hoặc chuyển động nhanh, trích hai frame mỗi giây để khoanh lỗi, rồi soi đúng frame tại điểm che khuất hoặc đổi trạng thái nếu cần. Ghi phiên bản, cue, timecode, frame và quyết định giữ/sửa vào hồ sơ QC. Khi Owner chốt một cách dựng có thể dùng lại, thêm clip và timecode vào kho tham chiếu để tập sau tìm được. [Ví dụ kiểm nhịp từ Pilot 01](visual-references/README.md#bài-học-kiểm-nhịp-từ-pilot-01-v214)
 
 ### Từ vựng để chọn khi đạo diễn
 
@@ -87,6 +106,11 @@ Các mốc dưới đây dùng để thử animatic. Đối chiếu bản openin
 - **Cut 05 · Khoảng lặng · 1 giây.** Giữ cận tĩnh Cap nhìn xuống. Để ánh mắt và khoảng im tạo nhịp.
 - **Cut 06 · Hé lộ · 2 giây.** Insert Cap bình thản rút laptop dự phòng. Để hành động xuất hiện trước lời giải thích.
 - **Cut 07 · Payoff · 3 giây.** Two-shot khi Cap nói “That's why I brought a spare.” Nán lại để đọc vẻ ngơ ngác của Gemma.
+
+## CH-8 · Kiểm nhịp theo cách dùng từng sản phẩm
+
+- **Main Animated Video.** Để cảnh truyện kết thúc trước khi chuyển sang hoạt động học. Ghi riêng thời điểm trang ổn định, lúc bắt đầu nghe/đọc, khoảng tự trả lời và lúc mở đáp án. Thử trọn một lượt như người học trên điện thoại. Giữ cửa sổ phát âm `CK-*` thông thoáng theo quy tắc split attention và giữ phần hình cũng như âm đáp án đến đúng cue. [Shared Presentation §4.3 và §7](Shared-Presentation-Design-System.md)
+- **Companion Learning Booklet và Passive Listening.** Dùng cùng nội dung học đã kiểm của tập. Với booklet, kiểm thứ tự đọc và độ rõ trên màn hình điện thoại. Với Passive Listening, nghe liên tục khi không nhìn màn hình để kiểm phân biệt người nói, khoảng lặp và lời đáp. Ghi kết quả riêng theo sản phẩm trong hồ sơ của tập. [Shared Presentation §6–8](Shared-Presentation-Design-System.md)
 
 ## AX
 Trải nghiệm người xem kế thừa từ [Discover §4.2a](../Research/Discover.md#42a-trải-nghiệm-người-xem-ax-1ax-7). Dùng lại `AX-1..AX-7` cho mọi thiết kế thử nghiệm `AMN-15`.

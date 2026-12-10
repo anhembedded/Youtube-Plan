@@ -1,0 +1,1319 @@
+{
+  "schema": "timeline/1",
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -2.4
+  },
+  "pictures": {
+    "MF-01": {
+      "file": "../../../assets/images/MF-01_gemma-ready.jpg"
+    },
+    "MF-01B": {
+      "file": "../../../assets/images/MF-01B_gemma-phone-text.jpg"
+    },
+    "MF-02": {
+      "file": "../../../assets/images/MF-02_cap-work-error.jpg"
+    },
+    "MF-03A": {
+      "file": "../../../assets/images/MF-03A_gemma-call.jpg"
+    },
+    "MF-03B": {
+      "file": "../../../assets/images/MF-03B_cap-call.jpg"
+    },
+    "O0": {
+      "file": "../../../assets/images/opening/S00A01_bathroom-exit.png"
+    },
+    "O1": {
+      "file": "../../../assets/images/opening/S00A01_outfit-triptych.png"
+    },
+    "O2": {
+      "file": "../../../assets/images/opening/S00A02_accessories-page.png"
+    },
+    "O3": {
+      "file": "../../../assets/images/opening/S00A03_perfume-triptych.png"
+    },
+    "O4": {
+      "file": "../../../assets/images/opening/S00A04_hero.png"
+    },
+    "O5": {
+      "file": "../../../assets/images/opening/S00_friday-street.png"
+    },
+    "outfit-1": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/outfit-1.jpg"
+    },
+    "outfit-2": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/outfit-2.jpg"
+    },
+    "glasses": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/glasses.jpg"
+    },
+    "star": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/star.jpg"
+    },
+    "lipstick": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/lipstick.jpg"
+    },
+    "strap": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/strap.jpg"
+    },
+    "perfume-1": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/perfume-1.jpg"
+    },
+    "perfume-2": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/perfume-2.jpg"
+    },
+    "PHONE-SPLIT": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/phone-split.jpg"
+    },
+    "FIT-SETUP": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/outfit-dynamic-setup.jpg"
+    },
+    "FIT-ESCALATION": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/outfit-dynamic-escalation.jpg"
+    },
+    "PERFUME-SETUP": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/perfume-dynamic-setup.jpg"
+    },
+    "PERFUME-REACTION": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/perfume-dynamic-reaction.jpg"
+    },
+    "BATH-HALO": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-bath-halo.png"
+    },
+    "GLASSES-GLINT": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-glasses-glint.png"
+    },
+    "HERO-COSTUME": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-hero-costume.png"
+    },
+    "PHONE-GLOW": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-phone-glow.png"
+    },
+    "CAP-LAMP-ERROR": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-cap-lamp-error.png"
+    },
+    "CAP-SPLIT-FOCUS": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-cap-split-focus.png"
+    },
+    "SPRITZ-STROKES-1": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-spritz-strokes-1.png"
+    },
+    "SPRITZ-STROKES-2": {
+      "file": "../../../long/en/produce/VP-026_opening-directors-cut/montage/fx-spritz-strokes-2.png"
+    },
+    "Page": {
+      "file": "../layout/paper.png"
+    },
+    "PingReady": {
+      "file": "../layout/ready-left.jpg"
+    },
+    "PingPhone": {
+      "file": "../layout/phone-detail.jpg"
+    },
+    "PingFace": {
+      "file": "../layout/reaction-close.jpg"
+    },
+    "FitQuestion": {
+      "file": "layout/FitQuestion.jpg"
+    },
+    "FitThrow": {
+      "file": "layout/FitThrow.jpg"
+    },
+    "FitQuestionSmall": {
+      "file": "layout/FitQuestionSmall.jpg"
+    },
+    "FitThrowSmall": {
+      "file": "layout/FitThrowSmall.jpg"
+    },
+    "FitWinner": {
+      "file": "layout/FitWinner.jpg"
+    },
+    "DetailGlasses": {
+      "file": "layout/DetailGlasses.jpg"
+    },
+    "DetailStar": {
+      "file": "layout/DetailStar.jpg"
+    },
+    "DetailLip": {
+      "file": "layout/DetailLip.jpg"
+    },
+    "DetailStrap": {
+      "file": "layout/DetailStrap.jpg"
+    },
+    "PerfumeFirst": {
+      "file": "layout/PerfumeFirst.jpg"
+    },
+    "PerfumeEyes": {
+      "file": "layout/PerfumeEyes.jpg"
+    },
+    "PerfumePayoff": {
+      "file": "layout/PerfumePayoff.jpg"
+    },
+    "StarInterrupt": {
+      "file": "layout/StarInterrupt.jpg"
+    },
+    "PingFaceSafe": {
+      "file": "layout/PingFaceSafe.jpg"
+    },
+    "GlassesDetailSafe": {
+      "file": "layout/GlassesDetailSafe.jpg"
+    },
+    "CheekTallSafe": {
+      "file": "layout/CheekTallSafe.jpg"
+    },
+    "GlassesWideSafe": {
+      "file": "layout/GlassesWideSafe.jpg"
+    },
+    "LT-desk-lamp": {
+      "file": "../../../assets/images/lighting/VA-706_lgt-desk-lamp.png"
+    },
+    "LT-laptop-spill": {
+      "file": "../../../assets/images/lighting/VA-709_lgt-laptop-spill.png"
+    },
+    "LT-mirror-rim": {
+      "file": "../../../assets/images/lighting/VA-712_lgt-mirror-rim.png"
+    },
+    "LT-night-window-side": {
+      "file": "../../../assets/images/lighting/VA-714_lgt-night-window-side.png"
+    },
+    "LT-street-edge": {
+      "file": "../../../assets/images/lighting/VA-716_lgt-street-edge.png"
+    },
+    "H01": {
+      "file": "../../../assets/images/opening-hook/HOOK-01_apartment-intent.png"
+    },
+    "H02-A": {
+      "file": "../../../assets/images/opening-hook/panels/H02-A.png"
+    },
+    "H02-B": {
+      "file": "../../../assets/images/opening-hook/panels/H02-B.png"
+    },
+    "H03-A": {
+      "file": "../../../assets/images/opening-hook/panels/H03-A.png"
+    },
+    "H03-B": {
+      "file": "../../../assets/images/opening-hook/panels/H03-B.png"
+    },
+    "H03-C": {
+      "file": "../../../assets/images/opening-hook/panels/H03-C.png"
+    },
+    "H04-M": {
+      "file": "../../../assets/images/opening-hook/HOOK-04_ready-mirror.png"
+    },
+    "H04-W": {
+      "file": "../../../assets/images/opening-hook/HOOK-04_ready-watch.png"
+    },
+    "H05-A": {
+      "file": "../../../assets/images/opening-hook/panels/H05-A.png"
+    },
+    "H05-B": {
+      "file": "../../../assets/images/opening-hook/panels/H05-B.png"
+    },
+    "H05-INSERT": {
+      "file": "../../../assets/images/opening-hook/HOOK-05_phone-insert.png"
+    },
+    "H-PAPER": {
+      "file": "../../../assets/images/opening-hook/panels/hook-paper-frame.png"
+    },
+    "H-HOME": {
+      "file": "../../../assets/images/opening-hook/HOOK-00_apartment-exterior.png"
+    },
+    "H-STEP": {
+      "file": "../../../assets/images/opening-hook/HOOK-00_bathroom-footstep.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "CITY",
+          "picture": "O5",
+          "duration": 3.0,
+          "frame": {
+            "zoom": 1
+          },
+          "move": {
+            "zoom": 1.055
+          }
+        },
+        {
+          "id": "H00-HOME",
+          "picture": "H-HOME",
+          "duration": 3.0,
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.027,
+            "anchor": "right"
+          },
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          },
+          "comment": "Establish the warm mullioned apartment window for 1.65 s before inserting the threshold footstep."
+        },
+        {
+          "id": "BATH",
+          "picture": "O0",
+          "duration": 1.3,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.16
+          },
+          "frame": {
+            "zoom": 1.04,
+            "anchor": "left"
+          },
+          "move": {
+            "zoom": 1.065,
+            "anchor": "right"
+          }
+        },
+        {
+          "id": "H01",
+          "picture": "H01",
+          "end": 12.1,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H02-A",
+          "picture": "H02-A",
+          "end": 14.2,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H02-B",
+          "picture": "H02-B",
+          "end": 16.9,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H03-A",
+          "picture": "H03-A",
+          "end": 18.3,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H03-B",
+          "picture": "H03-B",
+          "end": 19.8,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H03-C",
+          "picture": "H03-C",
+          "end": 23.2,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H04-M",
+          "picture": "H04-M",
+          "end": 26.1,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H04-W",
+          "picture": "H04-W",
+          "end": 28.9,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H05-A",
+          "picture": "H05-A",
+          "end": 30.5,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "H05-B",
+          "picture": "H05-B",
+          "end": 35.256,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "V03",
+          "picture": "MF-02",
+          "end": {
+            "with": "T02",
+            "plus": 3.92
+          },
+          "frame": {
+            "zoom": 1
+          },
+          "move": {
+            "zoom": 1.045
+          },
+          "comment": "S02 Cap gặp lỗi công việc, đến hết 'something came up at work'",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.001
+          }
+        },
+        {
+          "id": "V04",
+          "picture": "PHONE-SPLIT",
+          "end": {
+            "after": "T02",
+            "plus": 0.3
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.08
+          },
+          "comment": "S03 Cap xin dời hẹn",
+          "transition": {
+            "fx": "FX-13",
+            "seconds": 0.16
+          }
+        },
+        {
+          "id": "V05",
+          "picture": "MF-03A",
+          "end": {
+            "after": "T03",
+            "plus": 1.05
+          },
+          "frame": {
+            "zoom": 1.0
+          },
+          "comment": "S03 Gemma đồng ý",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "name": "dialogue",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01a",
+          "audio": "../../../assets/audio/lines/T01a_gemma_b01_ready.mp3",
+          "start": 26.3,
+          "text": "Five fifty-five! Ready to go—"
+        },
+        {
+          "id": "T01b",
+          "audio": "../../../assets/audio/lines/T01b_gemma_b01_text.mp3",
+          "start": 30.68,
+          "text": "Huh? A text?"
+        },
+        {
+          "id": "T02",
+          "audio": "../../../assets/audio/lines/T02_cap_b02_raincheck.mp3",
+          "start": 36.106,
+          "text": "Hey Gemma, I'm so sorry—\nsomething came up at work.\nCan we take a rain check on tonight?\nTomorrow at ten?"
+        },
+        {
+          "id": "T03",
+          "audio": "../../../assets/audio/lines/T03_gemma_b02_works.mp3",
+          "start": 44.032,
+          "text": "Oh... okay. Tomorrow at ten works."
+        },
+        {
+          "id": "OPEN-GEMMA-02",
+          "audio": "../../../assets/audio/lines/OPEN_GEMMA_02_thats_me.mp3",
+          "text": "Oh, that's so me.",
+          "start": 14.42
+        },
+        {
+          "id": "OPEN-GEMMA-03",
+          "audio": "../../../assets/audio/lines/OPEN_GEMMA_03_perfume_laugh.mp3",
+          "text": "Okay, that's enough.",
+          "start": 19.8
+        }
+      ]
+    },
+    {
+      "name": "sfx",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "BATHSTEP",
+          "sound": "../../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3",
+          "start": {
+            "with": "H00-HOME",
+            "plus": 1.9
+          },
+          "duration": 0.62,
+          "fade_out": 0.12
+        },
+        {
+          "id": "FX2",
+          "sound": "../../../assets/audio/sfx/SFX-02_phone-ping.mp3",
+          "start": 28.9,
+          "duration": 0.48,
+          "fade_out": 0.08
+        },
+        {
+          "id": "FX3",
+          "sound": "../../../assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3",
+          "start": {
+            "with": "V03",
+            "plus": -0.2
+          }
+        },
+        {
+          "id": "CITY-AMBIENCE",
+          "sound": "../../../assets/audio/sfx/opening-city-atmosphere.mp3",
+          "start": {
+            "with": "CITY",
+            "plus": 0
+          },
+          "duration": 3.0,
+          "gain_db": -12,
+          "fade_out": 0.3
+        },
+        {
+          "id": "BATH-DOOR",
+          "sound": "../../../assets/audio/sfx/opening-bathroom-door.mp3",
+          "start": {
+            "with": "BATH",
+            "plus": 0
+          },
+          "duration": 0.78,
+          "gain_db": -12,
+          "fade_out": 0.12
+        },
+        {
+          "id": "HANGER",
+          "sound": "../../../assets/audio/sfx/opening-hanger-lift.mp3",
+          "start": 12.12,
+          "duration": 0.75,
+          "gain_db": -12,
+          "fade_out": 0.16
+        },
+        {
+          "id": "FABRIC",
+          "sound": "../../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
+          "start": 14.14,
+          "duration": 0.57,
+          "gain_db": -12,
+          "fade_out": 0.08
+        },
+        {
+          "id": "SPRITZ-FIRST",
+          "sound": "../../../assets/audio/sfx/opening-perfume-first.mp3",
+          "start": 17.48,
+          "duration": 0.53,
+          "gain_db": -10,
+          "fade_out": 0.07
+        },
+        {
+          "id": "SPRITZ-SECOND",
+          "sound": "../../../assets/audio/sfx/opening-perfume-second.mp3",
+          "start": 18.293,
+          "duration": 0.6,
+          "gain_db": -5,
+          "fade_out": 0.05
+        },
+        {
+          "id": "CAP-ROOM",
+          "sound": "../../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "start": {
+            "with": "V03"
+          },
+          "duration": 4.73,
+          "gain_db": -22,
+          "fade_in": 0.24,
+          "fade_out": 0.35
+        }
+      ]
+    },
+    {
+      "name": "beds",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "M1",
+          "sound": "../../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": 0,
+          "end": 18.18,
+          "fade_out": 0.23
+        },
+        {
+          "id": "M2",
+          "sound": "../../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": 23.04,
+          "end": 28.9,
+          "fade_in": 0.45,
+          "fade_out": 0.1
+        }
+      ]
+    },
+    {
+      "name": "opening-graphics",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "FRIDAY",
+          "start": {
+            "with": "CITY",
+            "plus": 0.18
+          },
+          "duration": 2.15,
+          "layer": {
+            "fx": "comic-sfx",
+            "text": "FRIDAY AFTERNOON",
+            "anchor_ratio": [
+              0.23,
+              0.16
+            ],
+            "scale": 0.48,
+            "tilt_deg": 0,
+            "burst_style": "none"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cinematic-motion",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "STREET-DUST",
+          "start": {
+            "with": "CITY",
+            "plus": 0.1
+          },
+          "duration": 2.75,
+          "layer": {
+            "fx": "particles",
+            "preset": "dust",
+            "count": 22,
+            "seed": 43,
+            "region": [
+              0.32,
+              0.35,
+              0.72,
+              0.76
+            ]
+          }
+        },
+        {
+          "id": "STREET-LIGHT",
+          "start": {
+            "with": "CITY",
+            "plus": 0.15
+          },
+          "duration": 2.65,
+          "layer": {
+            "fx": "effect",
+            "strength": 0.34,
+            "effects": [
+              {
+                "name": "light-sweep",
+                "width": 0.42,
+                "strength": 0.09
+              }
+            ]
+          }
+        },
+        {
+          "id": "CAP-VIGNETTE",
+          "start": {
+            "with": "V03",
+            "plus": 0
+          },
+          "duration": 4.7,
+          "layer": {
+            "fx": "effect",
+            "strength": 0.46,
+            "effects": [
+              {
+                "name": "vignette",
+                "amount": 0.32
+              }
+            ]
+          }
+        },
+        {
+          "id": "CAP-ERROR",
+          "start": {
+            "with": "V03",
+            "plus": 0.16
+          },
+          "duration": 0.51,
+          "layer": {
+            "fx": "comic-fx",
+            "kind": "gloom_lines",
+            "region_ratio": [
+              0.23,
+              0.43,
+              0.42,
+              0.65
+            ],
+            "count": 7,
+            "opacity": 0.18,
+            "colour": [
+              100,
+              46,
+              53
+            ],
+            "drift_ratio": 0.02,
+            "fade_out_seconds": 0.23,
+            "disruptive": false
+          }
+        },
+        {
+          "id": "CAP-LAMP-ERROR",
+          "start": {
+            "with": "V03",
+            "plus": 0.12
+          },
+          "duration": 0.78,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "CAP-LAMP-ERROR",
+            "transparent": true,
+            "dz": 0,
+            "enter": "fade",
+            "exit": "fade"
+          }
+        },
+        {
+          "id": "CAP-DUST",
+          "start": {
+            "with": "V03",
+            "plus": 0.08
+          },
+          "duration": 4.6,
+          "layer": {
+            "fx": "particles",
+            "preset": "dust",
+            "count": 18,
+            "seed": 289,
+            "region": [
+              0.12,
+              0.18,
+              0.39,
+              0.53
+            ]
+          }
+        },
+        {
+          "id": "CAP-SPLIT-FOCUS",
+          "start": {
+            "with": "V04",
+            "plus": 0.08
+          },
+          "duration": 2.4,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "CAP-SPLIT-FOCUS",
+            "transparent": true,
+            "dz": 0,
+            "enter": "fade",
+            "exit": "fade"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cinematic-lighting-pass",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "LIGHT-CITY-1",
+          "start": {
+            "with": "CITY"
+          },
+          "end": {
+            "after": "CITY"
+          },
+          "layer": {
+            "fx": "adjust",
+            "brightness": 0.998,
+            "contrast": 1.04,
+            "saturation": 0.97,
+            "strength": 0.66
+          }
+        },
+        {
+          "id": "LIGHT-CITY-2",
+          "start": {
+            "with": "CITY"
+          },
+          "end": {
+            "after": "CITY"
+          },
+          "layer": {
+            "fx": "group",
+            "blend": "screen",
+            "layers": [
+              {
+                "fx": "micro-push",
+                "picture": "LT-street-edge",
+                "dz": 0,
+                "keys": [
+                  {
+                    "t": 0,
+                    "opacity": 0.47,
+                    "ease": "smooth"
+                  },
+                  {
+                    "t": 2.8,
+                    "opacity": 0.71,
+                    "ease": "smooth"
+                  }
+                ],
+                "transparent": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "LIGHT-V03-1",
+          "start": {
+            "with": "V03"
+          },
+          "end": {
+            "after": "V03"
+          },
+          "layer": {
+            "fx": "group",
+            "blend": "screen",
+            "layers": [
+              {
+                "fx": "micro-push",
+                "picture": "LT-desk-lamp",
+                "dz": 0,
+                "keys": [
+                  {
+                    "t": 0,
+                    "opacity": 0.53,
+                    "ease": "smooth"
+                  }
+                ],
+                "transparent": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "LIGHT-V03-2",
+          "start": {
+            "with": "V03"
+          },
+          "end": {
+            "after": "V03"
+          },
+          "layer": {
+            "fx": "group",
+            "blend": "screen",
+            "layers": [
+              {
+                "fx": "micro-push",
+                "picture": "LT-laptop-spill",
+                "dz": 0,
+                "keys": [
+                  {
+                    "t": 0,
+                    "opacity": 0.61,
+                    "ease": "smooth"
+                  },
+                  {
+                    "t": 0.3,
+                    "opacity": 0.61,
+                    "ease": "smooth"
+                  },
+                  {
+                    "t": 0.84,
+                    "opacity": 0.96,
+                    "ease": "smooth"
+                  },
+                  {
+                    "t": 1.6,
+                    "opacity": 0.75,
+                    "ease": "smooth"
+                  }
+                ],
+                "transparent": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "LIGHT-V04-1",
+          "start": {
+            "with": "V04"
+          },
+          "end": {
+            "after": "V04"
+          },
+          "layer": {
+            "fx": "adjust",
+            "brightness": 1,
+            "contrast": 1.018,
+            "saturation": 0.985,
+            "strength": 0.66
+          }
+        },
+        {
+          "id": "LIGHT-V05-1",
+          "start": {
+            "with": "V05"
+          },
+          "end": {
+            "after": "V05"
+          },
+          "layer": {
+            "fx": "group",
+            "blend": "screen",
+            "layers": [
+              {
+                "fx": "micro-push",
+                "picture": "LT-night-window-side",
+                "dz": 0,
+                "keys": [
+                  {
+                    "t": 0,
+                    "opacity": 0.4,
+                    "ease": "smooth"
+                  }
+                ],
+                "transparent": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "hook-staging-v218",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "MIST-H03-A",
+          "start": {
+            "with": "H03-A",
+            "plus": 0.58
+          },
+          "layer": {
+            "fx": "particles",
+            "preset": "opening-spritz",
+            "count": 8,
+            "seed": 217,
+            "region": [
+              0.358,
+              0.332,
+              0.403,
+              0.368
+            ]
+          },
+          "duration": 0.32
+        },
+        {
+          "id": "MIST-H03-B",
+          "start": {
+            "with": "H03-B",
+            "plus": 0.0
+          },
+          "layer": {
+            "fx": "particles",
+            "preset": "opening-spritz",
+            "count": 13,
+            "seed": 217,
+            "region": [
+              0.358,
+              0.332,
+              0.403,
+              0.368
+            ]
+          },
+          "duration": 0.36
+        },
+        {
+          "id": "HOOK-PHONE-INSET",
+          "start": {
+            "with": "H05-A",
+            "plus": 0.12
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "H05-INSERT",
+            "polygon": [
+              [
+                0.63,
+                0.23
+              ],
+              [
+                0.965,
+                0.18
+              ],
+              [
+                0.97,
+                0.563
+              ],
+              [
+                0.636,
+                0.597
+              ]
+            ],
+            "border_width_ratio": 0.006,
+            "border_colour": [
+              48,
+              34,
+              40
+            ],
+            "enter_seconds": 0.18,
+            "enter_offset": [
+              0.035,
+              0
+            ],
+            "placement": "panel",
+            "focal": [
+              0.65,
+              0.44
+            ]
+          },
+          "end": {
+            "after": "H05-A"
+          }
+        },
+        {
+          "id": "FRAME-CITY",
+          "start": {
+            "with": "CITY",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "CITY"
+          }
+        },
+        {
+          "id": "FRAME-BATH",
+          "start": {
+            "with": "BATH",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "BATH"
+          }
+        },
+        {
+          "id": "FRAME-H01",
+          "start": {
+            "with": "H01",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H01"
+          }
+        },
+        {
+          "id": "FRAME-H02-A",
+          "start": {
+            "with": "H02-A",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H02-A"
+          }
+        },
+        {
+          "id": "FRAME-H02-B",
+          "start": {
+            "with": "H02-B",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H02-B"
+          }
+        },
+        {
+          "id": "FRAME-H03-A",
+          "start": {
+            "with": "H03-A",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H03-A"
+          }
+        },
+        {
+          "id": "FRAME-H03-B",
+          "start": {
+            "with": "H03-B",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H03-B"
+          }
+        },
+        {
+          "id": "FRAME-H03-C",
+          "start": {
+            "with": "H03-C",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H03-C"
+          }
+        },
+        {
+          "id": "FRAME-H04-M",
+          "start": {
+            "with": "H04-M",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H04-M"
+          }
+        },
+        {
+          "id": "FRAME-H04-W",
+          "start": {
+            "with": "H04-W",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H04-W"
+          }
+        },
+        {
+          "id": "FRAME-H05-A",
+          "start": {
+            "with": "H05-A",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H05-A"
+          }
+        },
+        {
+          "id": "FRAME-H05-B",
+          "start": {
+            "with": "H05-B",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "H05-B"
+          }
+        },
+        {
+          "id": "FRAME-V03",
+          "start": {
+            "with": "V03",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "V03"
+          }
+        },
+        {
+          "id": "FRAME-V04",
+          "start": {
+            "with": "V04",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "V04"
+          }
+        },
+        {
+          "id": "FRAME-V05",
+          "start": {
+            "with": "V05",
+            "plus": 0
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          },
+          "end": {
+            "after": "V05"
+          }
+        },
+        {
+          "id": "H00-FOOTSTEP",
+          "start": {
+            "with": "H00-HOME",
+            "plus": 1.65
+          },
+          "end": {
+            "after": "H00-HOME"
+          },
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "H-STEP",
+            "placement": "panel",
+            "focal": [
+              0.52,
+              0.55
+            ],
+            "polygon": [
+              [
+                0.589,
+                0.628
+              ],
+              [
+                0.957,
+                0.611
+              ],
+              [
+                0.968,
+                0.94
+              ],
+              [
+                0.606,
+                0.954
+              ]
+            ],
+            "border_width_ratio": 0.006,
+            "border_colour": [
+              50,
+              36,
+              42
+            ],
+            "enter_seconds": 0.25,
+            "enter_offset": [
+              0.025,
+              0
+            ]
+          }
+        },
+        {
+          "id": "FRAME-H00-HOME",
+          "start": {
+            "with": "H00-HOME"
+          },
+          "end": {
+            "after": "H00-HOME"
+          },
+          "layer": {
+            "fx": "micro-push",
+            "picture": "H-PAPER",
+            "dz": 0,
+            "transparent": true
+          }
+        }
+      ]
+    }
+  ],
+  "comment": "Pilot hook v2.19. Add apartment establishing plate and footstep comic inset before bathroom exit; all existing dialogue offsets after 4 s shift by 3.30 s."
+}

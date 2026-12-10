@@ -64,6 +64,10 @@
 
 Owner đã duyệt art direction theo *Complete Artwork First — Selective Asset Separation*. Bài học áp dụng cho `BP-30/33/34/44`: giữ complete artwork, tăng cỡ phrase/meaning và bố cục hai dòng; nhóm nhãn với lời đáp; dùng bìa booklet thật làm CTA; tránh đuôi thoại gán sai người nói. [Preview kế tiếp](../../Videos/pilot01-weekend-plans/owner-review/epic042e/README.md) có timing từ audio gốc và kiểm ở `640 px`; phiên bản tinh chỉnh/timeline/audio vẫn chờ Human Gate, chưa thêm benchmark đã duyệt mới.
 
+## Tham chiếu clip cho tập sau
+
+Chọn theo việc clip cần làm. Dùng [opening đã duyệt](#mốc-đã-duyệt-cho-cảnh-truyện-motion-comic--pilot-01) cho nhịp mở panel, ping và phản ứng. Dùng [các đoạn review v2.14](#bài-học-kiểm-nhịp-từ-pilot-01-v214) để thử cách giữ hành động và soi điểm cắt. Khi có mốc mới được Owner chốt, ghi tập, phiên bản, link clip, đoạn thời gian, lý do dùng và trạng thái duyệt tại đây. [Quy tắc CH-7](../README.md#chuyển-cảnh-đối-thoại-và-kiểm-bản-dựng)
+
 ## Mốc đã duyệt cho cảnh truyện motion comic · Pilot 01
 
 - **Đầu ra đã duyệt:** Opening có viền, 45.502 s, SHA-256 rút gọn `32e8bd363310`. [QC và xác nhận Owner](../../Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/QC.md)
@@ -72,3 +76,16 @@ Owner đã duyệt art direction theo *Complete Artwork First — Selective Asse
 - **Viền giấy liên tục:** Nếu dùng viền cho đoạn truyện, đặt sau bước ghép cảnh để viền giữ đúng vị trí qua fade, wipe và split. Giữ đường chia ô ở bên trong. [Chỉ đạo theo shot và cách xuất](../../Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/motion-direction.md)
 
 Áp dụng [CH-7 · Quy tắc đạo diễn cảnh truyện](../README.md#ch-7--quy-tắc-đạo-diễn-hình-ảnh-cho-cảnh-truyện) khi chuyển bài học từ opening sang tập sau.
+
+## Bài học kiểm nhịp từ Pilot 01 v2.14
+
+Các clip dưới đây là candidate dùng để review cue. Trạng thái nghiệm thu cả tập nằm trong storyboard và hồ sơ QC của Pilot. [Storyboard Pilot 01](../../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md)
+
+- **TR-20 · Cap nhìn thấy chợ.** Kiểm mắt Cap còn rõ khi inset mở, người xem kịp thấy chợ rồi mới sang wide để nhận địa điểm. [Clip market hold](../../Videos/pilot01-weekend-plans/owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-market-hold.mp4)
+- **TR-24 · Gemma cất điện thoại.** Kiểm đủ chuỗi điện thoại ở miệng túi, đi vào túi, rồi tay buông. Pilot dùng khoảng ba giây cho cả chuỗi. Tập sau chọn độ dài theo diễn xuất và mức độ dễ nhìn của từng hành động. [Clip pocket hold](../../Videos/pilot01-weekend-plans/owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/pilot01-v214-pocket-hold.mp4)
+- **Nhịp chuyển và cắt khung.** Dùng chuỗi frame lấy cách nhau 0,5 giây để tìm đoạn chuyển vội hoặc che mặt, rồi nghe xem lại clip có ngữ cảnh để quyết định. Một inset chiếm vài frame có thể cần soi dày hơn quanh điểm chạm. [Mốc lấy frame và đối chiếu nhịp](../../Videos/pilot01-weekend-plans/owner-review/pacing-pass/dynamic-editing-v2.14/slow-review/review-timing.json)
+
+## Bài học Pilot 01 v2.17 · Hook và chuyển ngày
+
+- **00:04–00:31 · Mốc cần sửa.** Bản v2.17 lệch nét mực và chất liệu giữa các cận phụ kiện, nước hoa và khung gương; nhịp panel nhanh làm chỗ nối dễ thấy hơn. Dùng BP-14 làm style reference, giữ Opening D làm mốc địa lý và nhịp. So với phương án v2.18 từ mục tiêu, sang lựa chọn, đến biến cố và phản ứng. [Storyboard và brief regenerate](../../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#hook-mở-đầu-v218)
+- **00:51,12–00:55,37 · Mốc Owner phản hồi tốt.** 4,25 s từ kính mưa qua bình minh đến phố ướt. Ánh động tách theo nguồn và vùng nhận, ambience đổi lúc tới wide rồi mới vào câu ở café. [Clip VP-030](../../Videos/pilot01-weekend-plans/owner-review/cinematic-lighting/pilot01-dawn-transition-1080p.mp4)

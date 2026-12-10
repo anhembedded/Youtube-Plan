@@ -6,7 +6,7 @@
 - **Ngày sửa đổi:** `2026-12-10`
 - **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.15` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái:** 🟡 v2.15 — Cinematic Environment Transition Pass · thiết kế bắt buộc, chưa render. Candidate v2.14 / slow / holds đã được bản Owner gửi báo cáo ở §8.5, chưa được nghiệm thu. Opening D là baseline approved. QG-6 mở; VQ-21 chưa đạt nghiệm thu.
+- **Trạng thái:** 🟡 v2.20 — Hook mở đầu dựng trang truyện phố–căn hộ, chờ hai take pickup. Bản dựng đang xem VP-030 là v2.17. V2.15 ENV vẫn mở. Candidate v2.14 / slow / holds đã được bản Owner gửi báo cáo ở §8.5, chưa được nghiệm thu. Opening D là baseline approved. QG-6 mở; VQ-21 chưa đạt nghiệm thu.
 - **Phạm vi:** Toàn Long, S00–S10 và TPL-01..08; ưu tiên chuyển môi trường/thời gian, virtual camera, acoustic perspective và musical bridge. Giữ các cải tiến panel, pacing và học tập v2.14. PL-01/Booklet không áp motion Long máy móc.
 
 > **Revision v2.15 (Owner feedback: đổi môi trường vẫn nhảy hình như trình chiếu).** Không sửa bằng cách chỉ tăng duration panel. §5.8 là direction bắt buộc cho ENV-TR-01..10, §6.2e là generation jobs và compositing pickups, §5.5e là acoustic/score bridge, §6.4 là execution contract. Các cue ENV triển khai bên trong TR cũ, không cộng hai transition ở cùng ranh giới. Giữ thoại hiện hành, pickup Leo chờ take, năm CK, BP-14/ZUP-01, character canon, ElevenLabs và Opening D approved. Mọi thử nghiệm opening là A/B riêng. §8.3–8.5 giữ bằng chứng lịch sử do Owner gửi; v2.15 chưa kiểm MP4/timeline/source trực tiếp, chưa render và chưa nghiệm thu. Tên job/asset mới là yêu cầu sản xuất, không phải file đã có.
@@ -209,6 +209,64 @@ Các mốc tính từ đầu MP4. Bản D dài 45,42 s, 960×540, 30 fps, mã b�
 - **31,96 s.** Tiếng bàn phím dẫn sang khung Cap và laptop. Cắt sạch trang Gemma, nền giấy chỉ còn ở viền ngoài.
 
 **Cách kiểm khi dựng lại.** Xem panel ở frame bắt đầu, giữa và sau khi vào. Viền và ô chen đi qua nền, vùng áo hoặc đạo cụ. Khung cần đọc diễn xuất giữ trọn vùng mắt đến cằm. Insert dành cho kính hoặc bàn tay crop dứt khoát vào vật thể.
+
+#### Trang truyện phố đến căn hộ v2.20
+
+00:00 mở toàn khung phố, đủ thời gian nhận ra khu phố. 00:01,52 mặt tiền chen vào từ phải và lớn lên trong 0,30 s. Góc phố cũ còn thấy ở trái để hai khung đọc như cùng một địa điểm. 00:03,00 mặt tiền thành khung chính. 00:03,18 cận cửa sổ đèn ấm chèn trên phải và dừng ở đó. 00:04,65 mở ô cận bước chân bên dưới, giữ cửa sổ ở trên. Tiếng bước chân và chữ “tap” nhỏ cùng vào khoảng 00:04,91 khi ô đã mở. 00:06,00 reset sang toàn khung Gemma bước ra. Viền giấy nhất quán qua các trạng thái.
+
+Dùng chuyển động khung để đi từ **địa điểm → căn phòng → hành động → nhân vật**. Giữ thông tin ở ô cũ trong lúc ô mới xuất hiện. Dùng cận cửa sổ trích từ plate mặt tiền để khớp địa lý, hướng sáng và nét vẽ. Nhịp, SFX còn lại và take thoại giữ theo v2.19. [Animatic v2.20](../owner-review/dynamic-motion-comic/preparation/hook-v220-animatic.mp4) · [Timeline](../owner-review/dynamic-motion-comic/preparation/timeline.hook-v220.json).
+
+#### Căn hộ và bước chân v2.19
+
+**Trang mở 00:00–00:07,30.** Phố chiều 00:00–00:03,00 để định vị khu phố. Từ 00:03,00, giữ nguyên mặt tiền và dẫn mắt lên cửa sổ ấm của Gemma. Sau 1,65 s, mở ô cận bước chân ở góc dưới phải, trên phần tường trống dưới cửa sổ. Mép ô đi vào trong 0,25 s; tiếng bước chân khớp lúc ô ổn định khoảng 00:04,90. Giữ ô đến 00:06,00 rồi reset sang Gemma bước ra khỏi phòng tắm, cùng quần tím sao kem và sàn gỗ. Viền giấy giữ vị trí qua các trang. Hình tĩnh đặt đúng lúc gót chạm sàn, với Foley dẫn vào không gian bên trong.
+
+[Plate mặt ngoài căn hộ](../assets/images/opening-hook/HOOK-00_apartment-exterior.png) · [Plate bước chân](../assets/images/opening-hook/HOOK-00_bathroom-footstep.png) · [Animatic v2.19](../owner-review/dynamic-motion-comic/preparation/hook-v219-animatic.mp4) · [Timeline v2.19](../owner-review/dynamic-motion-comic/preparation/timeline.hook-v219.json).
+
+Các mốc v2.18 phía dưới dùng làm bảng so sánh. V2.19 dời phần sau phòng tắm 3,30 s và giữ khoảng cách giữa các cue. H01 có chỗ từ 00:07,85; H02 từ 00:12,45. Mốc ping 00:28,90. Hai pickup vẫn đang chờ giọng Jessica; các take đã có giữ nguyên.
+
+#### Hook mở đầu v2.18
+
+**Đối chiếu bản full VP-030 và Opening D.** Từ 06,15 đến 16,27 s, các ô áo, kính, má sao, son và dây túi lần lượt vào hoặc đổi kích thước. Mắt phải tìm điểm nhìn mới nhiều lần trong khi “Okay, weekend. Let’s do this.” và “Oh, that’s so me.” chỉ truyền năng lượng. Đến ping khoảng 29,32 s mới có biến cố. Regenerate hình từ lúc vào căn hộ ở 04,0 s đến lúc bàn giao sang Cap. Dùng Opening D để so nét mực, viền và nhịp trước/sau.
+
+**Lệch mỹ thuật ở source 00:04–00:31.** Khi so với BP-14, các cận phụ kiện và nước hoa có mảng sáng phẳng và viền tối đều hơn, nhất là ở da, tóc và tay. Khung gương và xem giờ có bóng và chất liệu khác nhóm cận, nên khi ghép lại nhìn như hai cách render. Đây là lỗi của các plate nguồn và là lý do regenerate cả đoạn. Opening D chỉ cung cấp sơ đồ phòng, trục nhìn và mốc diễn xuất. BP-14 quyết định nét mực, hạt giấy và ánh sáng.
+
+**Câu hỏi của hook:** Gemma đang háo hức đi gặp Cap. Buổi tối có diễn ra như cô tưởng? Nêu cuộc hẹn trong lượt thoại đầu. Cho tính cách hiện ra qua một lựa chọn áo và một miếng hài. Đưa ping lên khoảng 25,6 s để khán giả có thời gian đọc phản ứng. Bảng dưới là mốc thử, khóa lại sau animatic có tiếng.
+
+| Nhịp thử | Điểm nhìn và hành động | Thoại thử và khoảng giữ |
+|---|---|---|
+| 04,0–08,8 · HOOK-01 | Một khung căn hộ. Gemma bước đến giá đồ, giữ tay trên móc. Gương, cửa sổ và điện thoại được thiết lập cùng một trục. | Pickup H01 “I’m meeting Cap tonight. For once, I’m going to be early.” thay câu “Okay, weekend. Let’s do this.” Giữ mặt sau chữ “early”, nhạc nằm dưới giọng. |
+| 08,8–13,6 · HOOK-02 | Cùng góc medium. Gemma cân nhắc áo nhạt, hạ xuống rồi mắt bắt được áo tím. Giữ nét vui sau khi thấy áo. | Pickup H02 “Too much?” rồi để cô cân nhắc. Thử take “Oh, that’s so me.” trên nét mặt mới. Dùng một tiếng vải. |
+| 13,6–18,5 · HOOK-03 | Hai lần xịt từ một trục máy. Giữ vị trí mặt và chai, phản ứng lần hai bằng mắt và vai. Kính, sao, son và dây túi đi vào như chi tiết trang phục/bối cảnh. | Hai SFX xịt có cường độ khác nhau. Hạ nhạc sau cú hai, giữ phản ứng khoảng 0,8–1,2 s trước “Okay, that’s enough.” nếu take cũ hợp. |
+| 18,5–25,6 · HOOK-04 | Khung gương thấy người và túi. Đổi sang medium có cổ tay và mặt khi cô sắp xem giờ. Giữ rõ cùng một vị trí trong phòng. | Giữ “Five fifty-five! Ready to go—”. Khóa ping theo điểm ngắt thật của take và nhịp người xem đã thấy giờ. |
+| 25,6–31,96 · HOOK-05 | Giữ Gemma làm khung chính. Chèn một ô điện thoại vào vùng áo/nền trống. Mắt nhìn sang điện thoại rồi giữ nét tò mò. Reset sạch khi sang Cap. | Một ping ngắt nhạc. Dành khoảng 0,7–1,0 s cho Gemma nhận tin trước “Huh? A text?”. Giữ phản ứng đọc được ít nhất khoảng 1,5 s. Tiếng bàn phím dẫn sang Cap. |
+
+H01 và H02 là hai pickup đề xuất dùng Jessica hiện hành. H01 diễn háo hức, tự trêu nhẹ ở “for once”. H02 ngắn như tự hỏi trong gương. Giao hai file riêng OPEN_GEMMA_H01_meeting-cap.mp3 và OPEN_GEMMA_H02_too-much.mp3 khi thu. Giữ giọng, take cuộc gọi và lời Cap. Thử các take cũ trên nhịp mới trước khi quyết định thu lại. Canh khoảng im từ âm tiết cuối thực tế. Giữ nguyên bản full v2.17 làm mốc xem.
+
+**Brief regenerate.** Giao nguồn vào thư mục Pilot assets/images/opening-hook. Mỗi job đính [BP-14 rooftop](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) trước tiên và chỉ định đây là chuẩn render. Đính [Gemma Friday outfit](../../../Channel/characters/gemma/outfits/gemma_outfit_fri-out.jpg) và [profile](../../../Channel/characters/gemma/profile.json) cho tỷ lệ, nhận diện, sao ở má phải giải phẫu và phục trang. Nếu cần giữ bố cục phòng, dùng [frame căn hộ](../owner-review/opening-directors-cut/image-prompts.md) để đọc vị trí gương, giá áo, cửa sổ và đạo cụ. Không nạp frame Opening D làm style reference. Bắt đầu bằng HOOK-01 làm master nội thất mới. Khi nó khớp BP-14, đính cả BP-14 và master đó ở HOOK-02–05 để các shot wide, cận và insert có cùng cách vẽ và ánh sáng.
+
+**Khối tiếng Anh cho cả batch.** Chép [Primary Art Direction](../../../Channel/ZUP-01_Tactile-Ink-and-Print_Prompt-Kit.md#20-primary-art-direction--cinematic-master-frame), rồi thêm đoạn sau trước chỉ dẫn từng shot.
+
+> BP-14 is the primary rendering reference. Match its organic variation in ink weight, deep charcoal hair and shadow masses, selective cross-hatching and integrated paper grain. Render skin matte with believable warm and cool planes. Give fleece, denim, glass and metal distinct ink and highlight treatment. In Gemma’s apartment, use motivated amber practical light and a cooler window fill with clear shadow direction. Apply the same treatment to establishing shots, hands, accessories and close-ups. Use older opening frames only for object placement and staging. Preserve Gemma’s canonical mature face and proportions. Avoid flat cel shading, uniform dark contours, candy saturation and glossy skin. Keep lettering and interface elements editable.
+
+So plate thô cạnh BP-14 và HOOK-01 ở cùng cỡ xuất và cỡ điện thoại. Kiểm riêng nét mắt và tay, khối tóc, sợi vải, hạt giấy và hướng bóng. So cả mạch wide → cận → về wide; nếu lệch cách render ở một plate, regenerate plate đó trước khi crop, grade hoặc thêm FX.
+
+| File đích | Đoạn tiếng Anh nối sau khối mỹ thuật |
+|---|---|
+| HOOK-01_apartment-intent.png · plate 16:9 | “Use the approved Friday apartment geography. Eye-level medium-wide. Gemma has just reached the clothing rail and rests one hand on a hanger, visibly looking forward to seeing a friend. The mirror, warm lamp, cool window and phone sit in readable positions. Keep her eyes and mouth unobstructed.” |
+| HOOK-02_outfit-choice.png · matched sheet hai trạng thái | “Keep the same lens, head scale, clothes rail, room and lighting in two medium frames. First Gemma considers a pale outfit. Then she lowers it and notices the purple varsity jacket. Let eyes, shoulders and hands carry the change. Leave clean gutters for crop.” |
+| HOOK-03_perfume-acting.png · matched sheet ba trạng thái | “Deliver matched medium frames of Gemma preparing to press the atomizer, briefly startled after the second spray, then quietly amused. Match bottle grip, character scale and background. Leave a clear area in front of the nozzle for a separate mist layer. Keep the hands and face legible.” |
+| HOOK-04_ready-mirror.png và HOOK-04_ready-watch.png | “Deliver a full-length mirror plate and a medium shot with both wrist and eyes visible. Lock Friday costume, bag, phone geography and light direction. Show quiet confidence followed by a deliberate glance at the watch. Mirror reflection matches her stance and proportions.” |
+| HOOK-05_phone-reaction.png và HOOK-05_phone-insert.png | “Match the approved ready-watch lens. Two acting states from anticipatory smile to curious attention, with the same phone and hand grip. Reserve negative space beside her shoulder for an insert. For the separate hand-and-phone close-up, supply a blank editable screen without lettering or baked reaction marks.” |
+
+**HOOK-01 · Candidate chờ xem.** [Gemma tới giá áo](../assets/images/opening-hook/HOOK-01_apartment-intent.png), 1672 × 941. Built-in ImageGen với BP-14 và Gemma Friday, theo brief trên. Controlled edit giữ bố cục và ánh sáng, đặt sao ở má phải giải phẫu và chuyển tay sang móc áo sáng màu để dành khoảnh khắc chọn áo tím cho HOOK-02. Cần đối chiếu độ ấm trên da với BP-14 trước khi dùng làm master của các plate kế tiếp.
+
+**Bản ráp v2.18 · VP-031.** 45,40 s, 720p30, từ phố đến hết lượt dời hẹn. [Xem animatic có tiếng](../owner-review/dynamic-motion-comic/preparation/hook-v218-animatic.mp4) · [Timeline](../owner-review/dynamic-motion-comic/preparation/timeline.hook-v218.json) · [Project](en/produce/VP-031_hook-v218/project.json). 04,00 s thiết lập Gemma, 08,80–13,60 s cân nhắc/chọn áo, 13,60–19,90 s nước hoa gồm hai cú xịt và khoảng hold 1,50 s, 19,90–25,60 s gương và đồng hồ. Ping ở 25,60 s, có một inset cạnh Gemma. Cô đọc tin từ 27,20 s; Cap vẫn vào khung ở 31,96 s. Mốc gương dời theo độ dài thật của take cười. Art đã ghép để xem nhịp và độ rõ. Hai crop phản ứng điện thoại khoảng 830 × 467, cần so lại ở cỡ đích trước khi khóa bản full.
+
+**Hai pickup dự thảo · Jessica.** H01 04,55–08,05 s, vui và tự trêu nhẹ ở “for once”. H02 09,15–10,50 s, ngắn và nhỏ như tự hỏi mình. Hai cue chỉ xuất hiện dưới dạng phụ đề đánh dấu pending trong bản xem. Toàn bộ lời có tiếng dùng take đã có; giữ nguyên các câu và take cuộc gọi.
+
+**Kiểm hook.** Xem từ 00:00 qua câu đầu Cap ở 1× trên điện thoại. Sau lượt đầu, người xem kể lại được Gemma định gặp ai, điều gì ngắt kế hoạch và cô phản ứng thế nào. Nghe riêng để kiểm động cơ và ping, xem hình riêng để kiểm tay, hướng mắt và panel. Có đủ source candidate HOOK-01–05. Hai take thử đang chờ thu. Đoạn ánh sáng đêm sang sáng v2.17 giữ làm mốc đối chiếu độc lập.
+
+
 
 #### Cap dời hẹn và Gemma phản ứng
 
@@ -805,6 +863,15 @@ Mỗi dòng là direction thực thi, không phải timecode đã đo hoặc pre
 **Điều kiện:** matched window pair khóa vị trí mullion và highlight, nhưng người xem không hiểu nhầm hai cửa sổ cùng nhà. Gen wide/cận đồng bộ, không scale quá mức từ một crop. Nếu match không đạt, dùng sequence cận kính đêm → exterior morning wide với tương phản ánh sáng và sound ellipsis; vẫn phải có departure/arrival và A/B đạt, không chỉ bỏ shot trung gian. Leo thoại sau settle và khi có take.
 
 **Shot chain cập nhật theo Owner sau C.** Dùng phiên bản có đủ hai nhịp ngoại cảnh. Kết câu trên sofa, hướng nhìn về kính và để tiếng mưa rút. Sau đó cắt sang **mặt trời vừa lên qua mái nhà**, giữ khoảng thử 1,60 s để sáng thứ Bảy tự đọc được. Tiếp theo mở **toàn khu phố**, giữ khoảng thử 2,30 s để nhận diện dãy nhà, mặt đường còn ẩm và quán nằm ở trung cảnh. Sau khi phố đã đọc được mới cắt về mặt tiền và nhân vật. Cầu từ mưa sang không khí sáng dẫn qua ba cỡ cảnh. So với A/B/C trước khi đưa vào timeline. [Clip D](../owner-review/pacing-pass/environment-v2.15/ENV04-D-v215-sunrise-neighborhood-cafe.mp4)
+
+**Triển khai ENV-TR-04 · 4,25 s.** Sau khi Gemma dứt câu và giữ sofa, timeline đi qua **kính mưa 1,45 s → mặt trời trên mái phố 1,30 s → wide phố ướt 1,50 s**. Mặt tiền café giữ 2,81 s riêng để khán giả biết đã đến đâu. Lúc cắt khỏi kính, mưa đã rút; ambience buổi sáng mở từ wide phố, “Morning!” giữ đúng khoảng sau khi cắt vào bàn. Thời lượng phía sau Opening D tăng 3,15 s, thoại từ café về sau dời theo hình. Các tệp, lời và thứ tự take giữ nguyên.
+
+Ánh sáng chuyển động ở ba bề mặt. Trên kính, giọt kéo xuống và phản chiếu đèn trôi nhẹ phía sau. Trên mái phố, vùng sáng tăng theo hướng mặt trời rồi ổn định. Trên đường ướt, đốm phản chiếu chạy dọc mặt đường trong lúc camera mở. Bốn lớp RGBA do production tạo từ hình học có alpha, dùng Vidkit group/screen với khóa position/opacity. Nguồn kính VA-307 và artwork ngày VA-328/329 đủ cho bố cục này; sợi mưa, quầng mặt trời và các vùng phản chiếu là những lớp mới VA-719–722. [Timeline full](en/timeline.dawn-cut.json) · [Project VP-030](en/produce/VP-030_dawn-cut/project.json)
+
+
+
+**Bản xem v2.17.** Full MP4 1080p30 dài 7:31,75, giữ Opening D và 90 voice cue. Đoạn chuyển nằm từ 0:51,12 đến 0:55,37. Clip review đi từ câu cuối trên sofa qua mặt tiền tới lời chào đầu café. 72 caption cue tiếng Anh ở track riêng. [Clip chuyển đêm/sáng](../owner-review/cinematic-lighting/pilot01-dawn-transition-1080p.mp4)
+
 
 #### ENV-TR-05 · Café exterior → interior (PRIORITY)
 
@@ -2021,6 +2088,50 @@ MUS bridges use actual auditioned instrumental sources/stems under §5.5e; SFX g
 
 ---
 
+### 6.2f. Cinematic Lighting & Compositing — VQ-22
+
+Mỗi không gian khóa hướng nguồn, vùng nhận sáng và điểm giữ nét trước khi lên prompt. Dùng [BP-14](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) để đối chiếu da lì, khối mực đậm, hạt giấy và chất liệu. Ánh động phải giải thích được từ nguồn. Bảo vệ vùng mặt, panel, thoại, checklist và bài tập. Dành những nhịp tĩnh cho phản ứng, đối thoại và đọc chữ.
+
+[Opening D](../owner-review/dynamic-motion-comic/preparation/README.md) đã có bụi ở phố, ánh gương, đèn phòng tắm, vignette/đỏ laptop và hai không gian gọi điện. Timeline 044F sau opening chỉ có hai overlay bụi. [Timeline Opening D ON](../owner-review/dynamic-motion-comic/preparation/timeline.lighting-pass.json) và [timeline 044F ON](en/timeline.lighting-pass.json) bổ sung track cinematic-lighting-pass bên dưới các panel. Giữ nguyên artwork, camera, dàn trang, voice và cue âm thanh baseline. Giữ vị trí của các clip v2.15 chưa tích hợp theo §6.2e.
+
+| Cảnh | Nguồn, hướng, màu và khối | Diễn biến, vùng nhận và điểm nét | Lớp Vidkit |
+|---|---|---|---|
+| S00 · phố chiều | Nắng qua tán lá từ phải; trời hồng lạnh hơn và nền phố hổ phách. Bóng nhà tách chiều sâu dãy phố. | Lộ dư sáng ở nền đường theo cú tiến, điểm nét trên trục phố. Bụi nguồn D. | CITY adjustment và street-edge screen. |
+| S01 · chuẩn bị | Practical hành lang ấm làm key, fill tím-xanh từ phía cửa kính. Viền ấm trên tóc và tay bên thuận đèn. | Hơi giữ ở phía cửa phòng tắm. Giữ mắt và đạo cụ rõ ở những panel reaction. | BATH dùng desk-lamp và night-window-side; FIT1/GLASSES/SPRAY/LAUGH chỉnh grade nhẹ. |
+| S02 · gương, đồng hồ, ping | Đèn phòng ấm giữ key, cửa đêm làm fill; mép gương và tóc nhận sáng. Màn hình điện thoại là practical. | Tập trung ánh hắt theo từng đối tượng. Điện thoại ở panel riêng, giữ vùng mặt và điểm đọc đồng hồ. | HERO/V01 dùng mirror-rim screen; V02 dùng nguồn sáng sẵn trong panel D. |
+| S03 · Cap và cuộc gọi | Đèn bàn trái ấm làm key, cửa kính lạnh làm fill/rim, laptop thấp hắt đỏ lên bàn và tay. Gemma giữ practical phòng riêng. | Nhấc đỏ một lần theo lỗi máy rồi dịu. Cap và vùng chính của màn hình còn nét. Split giữ độ tương phản hai nơi. | V03 desk-lamp và laptop-spill độc lập; V04 grade nhẹ dưới bố cục cuộc gọi; V05 night-window-side. |
+| S04 · tối thứ Sáu | Đèn sau sofa làm practical ấm và rim, cửa mưa trái làm fill xanh, TV thấp bên trái chiếu lên phía hướng TV. | Một thay đổi độ sáng TV, hạ về khoảng thư giãn, không đổi theo thoại. Mắt, tô mì và vải còn nét. | S04a grade và night-window-side; S04b/c thêm tv-receiver screen có khóa độ đục. |
+| S05 · café | Nắng từ cửa kính trên phải xuống trái, fill từ tường, practical đèn chụp và đèn bàn; viền tóc ấm, gầm bàn giữ bóng. | Nắng mặt tiền giảm dần khi tới cửa. Hồi sáng trong quán và bụi chỉ giữa luồng; cận bàn lấy nét ở tách. | S05a morning-glass; S05b cafe-window-beam mềm theo depth, cafe-table-bounce và group bụi có mask. Cận/các two-shot dùng matte tĩnh. |
+| S06 · checklist | Duy trì hướng cửa của S05. Cap nhận viền cửa và fill mềm từ tường, bóng mặt đối diện giữ như master. | Deadpan giữ nét mắt, trang checklist đứng yên, màu giấy và nội dung đọc ổn định. | cap-window-edge trên cận Cap, two-shot dùng matte S05. Các trang checklist và payoff giữ lighting trong artwork. |
+| S07 · gallery | Nắng xiên, tường đá nhận ấm, hốc cửa mát. Biển CLOSED vẫn rõ. | Giữ bóng trong nhịp hụt hẫng và hướng nhìn của Cap. Inset chợ giữ đúng ranh panel. | gallery-wall-shade multiply và gallery-sun-edge screen; lớp TR20 ở trên ánh nền. |
+| S08 · chợ | Nắng xuyên lá và mép sạp. Bóng lá mát hơn nắng, mép gốm nhận ánh hắt bàn. | Sáng hé lên khi tới chợ và lắng. Bóng chuyển nhẹ dưới đất, cận gốm giữ nét quai. | market-gate screen và market-ground-dapple multiply có khóa vị trí; ceramic-bounce ở cận. |
+| S09 · đi bên nhau | Cùng hướng nắng chợ. Rim trên vùng tóc và sáng cuối trục phố, màu ấm dịu dần. | Giữ đủ 3 s cho động tác cất máy, ánh nằm dưới inset. Wide cuối có bóng lá tách lớp gần/xa. | street-farewell screen và market-ground-dapple trên wide. |
+| S10 · chào tại café | Nguồn cửa và đèn quán như S05. Practical cuối ngoài vùng chữ. | Ánh tĩnh dưới lời chào và end screen, giữ da và lettering. | V20 dùng matte cửa/bàn. V21_END dùng closing-practicals. |
+
+**Bổ sung vào Environment Transition Kit §6.2e.** ENV-TR-04 đi từ đèn ấm sofa sang phản chiếu kính mưa, match vị trí sáng trên kính buổi sáng rồi ra mặt tiền. Hai plate kính trong baseline 044F dài 0,56 s và 0,54 s. VP-030 dùng kính mưa, mặt trời và wide phố trong 4,25 s. ENV-TR-05 hạ độ chói mặt tiền rồi hồi sáng vùng bàn Cap, với khóa opacity ở S05a/b. ENV-TR-06 giữ hướng sáng khi đi ra phố rồi hạ vào bóng cửa gallery. ENV-TR-07 giữ tương phản từ gallery tới chợ qua inset 3 s và ánh nắng mở ở wide. ENV-TR-08 giữ hướng nắng trong wide đi bộ và để vật cản tiền cảnh che nguồn ở staging v2.15. TR27 hạ ánh wide khi vào Notebook. TR29/30/31/33 giữ giấy/caption ổn định; phạm vi lên ánh chỉ ở story plate có vùng sạch. TR34 khóa độ sáng vùng câu hỏi và đáp án. TR35 dẫn từ giấy về đèn quán. TR36 giữ đèn tĩnh ngoài end copy. Trong Notebook, Listen Again, Recall, Your Turn và Summary, tương phản học liệu được ưu tiên bằng giữ sáng tĩnh.
+
+**Bổ sung vào prompt §6.2c.** Mỗi pickup đính BP-14 cùng master đúng shot và dùng nguyên khối Primary Art Direction. Giao clean base, matte vùng nhận sáng và lớp che cùng canvas và overscan. Danh sách source còn thiếu cho các thao tác cần đúng hình bề mặt khi tích hợp v2.15.
+
+| Pickup | Đoạn thêm vào prompt tiếng Anh |
+|---|---|
+| LGT-ENV04-window-night / window-day | “Align both locked window viewpoints on the same mullion silhouette. Deliver separate transparent glass reflection and rain-streak plates at native size. Keep the frame, curtains and sofa outside the glass matte. Match BP-14 ink blacks and paper grain.” |
+| LGT-S04-TV-receivers | “From the locked sofa plate, deliver separate receiver mattes for the screen-facing cheek/hair, fleece and sofa upholstery. Keep the approved expression and warm lamp rim. Supply an independent foreground and clean room base for a focus pull.” |
+| LGT-ENV05-doorway / receivers | “Match the approved café facade and Cap’s table. Separate the foreground jamb and sun receivers on floor and table. Preserve the cast direction across the threshold, protect faces and keep text editable.” |
+| LGT-ENV07/08-foliage | “Match the locked crossing, arrival and departure plates. Deliver canopy shadows on a transparent receiving-plane matte, matte pottery highlights with visible glaze texture, and the stall edge or pillar on clean alpha with background bleed.” |
+
+**Audit Vidkit theo đường thực thi.** VK-115 ở [intent_wiring.py](../../../../../../tools/vidkit/vidkit/project/impl/intent_wiring.py) bọc box/subject feather và screen/multiply qua MaskedLayer. VK-129 ở [AdjustmentLayer](../../../../../../tools/vidkit/vidkit/scene/impl/adjustment_layer.py) xử lý brightness/contrast/saturation/blur/tint trên composite phía dưới. VK-132 ở [light_effects.py](../../../../../../tools/vidkit/vidkit/fx/impl/light_effects.py) áp glow/vignette/sweep lên raster phía dưới; D giữ cách dùng cũ, pass mới dùng nguồn hắt cục bộ. VK-133 ở [particle_field.py](../../../../../../tools/vidkit/vidkit/fx/impl/particle_field.py) sinh bụi có seed và giới hạn region; group S05b có mask cắt phần ngoài beam. VK-138 ở [depth_layer.py](../../../../../../tools/vidkit/vidkit/fx/impl/depth_layer.py) blur alpha có trọng số trên lớp riêng; dùng để đặt kính và beam ngoài mặt phẳng nét. VK-142 ở [group_layer.py](../../../../../../tools/vidkit/vidkit/scene/impl/group_layer.py) tách RGBA trước khi hòa trộn. Khóa opacity/chuyển động nằm trong group, blend ở group ngoài. Điều chỉnh cục bộ dùng matte vì adjust trực tiếp không nhận mask/keyframes. Compositing hiện có đủ cho các cue này. Bóng lá theo silhouette, phản chiếu biến dạng theo mưa và rack-focus thực giữa các vật thể còn phụ thuộc vào các pickup tách lớp ở trên.
+
+
+
+**Review VQ-22 · 2026-12-10.** 16 cặp scene render từ Vidkit ở 1920×1080, 30 fps. Mỗi đoạn chạy OFF rồi ON theo thứ tự trong nhóm. OFF giữ các hiệu ứng baseline, ON bật thêm track lighting. Kiểm các frame gốc của laptop, sofa, café, chợ và end screen cùng những mốc trong đoạn chuyển động. Sửa lỗi matte bị đổ nền bởi micro-push bằng transparent: true. Kiểm tra cấu trúc JSON xác nhận mọi track cũ giống baseline, và hash PCM của 16 cặp trùng nhau. Reel giữ track phụ đề tiếng Anh có thể bật, codec AVC/AAC. Linters đã pass; video-check VP-028 đạt. VP-029 kế thừa cảnh báo tên file trên register Opening D cũ; các matte mới có hàng nguồn riêng. Các lỗi đó dành cho khâu chuẩn hóa nguồn trước bản delivery. Đây là QC của vòng A/B v2.16. Vòng v2.17 được dựng riêng tại VP-030; Owner duyệt chuyển động và chất lượng nghệ thuật ở 1× trước khi đóng QG-6.
+
+- [Opening D · phố, gương, laptop](../owner-review/cinematic-lighting/opening-d-off-on.mp4)
+- [Tối thứ Sáu, kính mưa sang sáng, café và deadpan](../owner-review/cinematic-lighting/night-to-cafe-off-on.mp4)
+- [Gallery, chợ, cất máy và mở Notebook](../owner-review/cinematic-lighting/gallery-market-chapters-off-on-1.mp4)
+- [Café chào và end screen](../owner-review/cinematic-lighting/gallery-market-chapters-off-on-2.mp4)
+
+
+
 ## 7. QG-6 — Review & Acceptance Checklist
 
 | ID | Tiêu chí kiểm tra | Bằng chứng cần có |
@@ -2047,8 +2158,10 @@ MUS bridges use actual auditioned instrumental sources/stems under §5.5e; SFX g
 | `VQ-20` | Entertainment & learning balance: truyện đủ hấp dẫn không cần mục tiêu học; chương có identity, khoảng học không bị transition chiếm. | Xem full MP4, kiểm cửa sổ CK/Recall/Your Turn/Summary, phản hồi Owner có timecode; technical PASS không thay creative PASS. |
 
 | `VQ-21` | Cinematic Spatial & Temporal Continuity: departure/passage/arrival có động cơ; world geography, camera depth, transition continuity, âm thanh xa/gần và musical bridge; không slideshow, không giảm learning windows. | Continuous A/B MP4 cho ENV-TR-04/05/06/07A+B/08 và review các ENV còn lại; normal playback 1x có âm, silent visual pass, audio-only; frame checks cho matte/occlusion; actual timeline/manifest/hash; Owner chấp nhận từng cue. |
+| VQ-22 | Cinematic Lighting & Compositing. Nguồn có động cơ, key/fill/rim theo không gian, spill và bóng đúng vùng nhận, chiều sâu thuyết phục, chuyển môi trường rõ và chữ còn đọc được. | OFF/ON 1080p30 cùng artwork, camera và âm thanh. Xem 1×, kiểm tra mặt và các lớp che khuất tại kích thước đầu ra. Owner duyệt chất lượng hình thực tế cho S00–S10 và chuyển chương. |
+| VQ-23 | Hook dễ hiểu và có câu hỏi truyện. Người xem nhận ra mục tiêu, biến cố và phản ứng ngay lần đầu; phản ứng, tay và đạo cụ có thời gian đọc. | Xem 1× từ 0:00 qua câu đầu của Cap trên điện thoại. Kiểm thoại, hình riêng và xem có tiếng. Đối chiếu source theo BP-14 trước compositing và take theo cut. |
 
-**Trạng thái QG-6.** OPEN. VQ-17…20 chưa nghiệm thu; VQ-21 mới và chưa thực thi. VQ-13…16 và các mục còn mở giữ theo baseline. Candidate v2.14 được báo cáo tại §8.5, không phải bằng chứng PASS v2.15.
+**Trạng thái QG-6.** OPEN. VQ-17…21 chưa nghiệm thu; VQ-22 có timeline candidate. VQ-23 mở, có animatic hook với hai câu pickup đang chờ thu. VQ-13…16 và các mục còn mở giữ theo baseline. Candidate v2.14 được báo cáo tại §8.5, không phải bằng chứng PASS v2.15.
 
 ## 8. Bản dựng Final Pacing và QC
 
@@ -2164,3 +2277,20 @@ Ghi theo từng cue `TR-ID | baseline time | candidate time | source/crop/matte 
 **Kiểm đúng phiên bản TR-10.** [Clip riêng từ “Morning!”, 5,17 s](../owner-review/pacing-pass/environment-v2.15/TR10-coffee-eyeline-cut.mp4) · [So frame C, E và reel R3](../owner-review/pacing-pass/environment-v2.15/TR10-check-old-vs-new.jpg). Đoạn thay trong E bắt đầu từ 0:07,30; trong R3 từ khoảng 0:22,50. Reel tên cũ và timeline v2.14 vẫn chứa ô proof cũ.
 
 **Changelog v2.15:** nguồn trực tiếp `Pasted text(20261209-181623).txt` (snapshot v2.14 có candidate/slow/holds). Bổ sung §1.6, §5.5e, §5.8, §6.2e, VQ-21 và §8.6; sửa trực tiếp các beat môi trường, TR mapping, execution contract và trạng thái. Giữ nguyên dialogue lines, toàn bộ fenced prompt gốc, năm CK, learning windows, Opening D, 3 s holds chợ/cất máy và report §8.5. Các lựa chọn camera và timing mới là đề xuất đạo diễn theo feedback Owner; không đổi canon, không thêm thoại hoặc plot mới.
+
+### Rà độ rõ mạch truyện · v2.20 / v2.17 · 2026-12-10
+
+Phạm vi gồm opening v2.20 (48,70 s) và thân truyện v2.17 từ 00:45,40 đến mở Notebook khoảng 03:17, cộng lời chào cuối. Các mốc thân truyện dưới đây theo MP4 v2.17 chưa ghép opening mới. Rà khung render mỗi giây, cận các điểm đọc vật chứng và đối chiếu timecode thoại. Đánh giá này tập trung vào hiểu truyện, hướng nhìn, chuyển địa điểm và diễn xuất. Tiếng thoại thực tế và điện thoại là lượt duyệt riêng.
+
+| Mức | Mốc và bằng chứng | Sửa ở đâu |
+|---|---|---|
+| P1 | **S07 · 01:54–01:59.** Vừa hỏi “it’s closed?” thì wide có biển đỏ trống và inset TR17 chỉ còn dây xích cùng mép bảng. Plate VA-142 cắt mất mặt biển ở chính nguồn. | Lấy phần trọn biển đỏ từ wide hoặc dựng một plate từ cùng cửa và thêm chữ CLOSED chỉnh được. Reveal mặt biển trước thoại một nhịp; giữ biển tên gallery và chưa spoil CLOSED ở montage. |
+| P1 | **S04→S05 · 00:55–01:00.** Mặt tiền có Leo và Cap sau cửa kính, rồi cắt vào bàn trong khoảng dưới 1 s trước POV tách. Khán giả phải tự nối việc Gemma đã bước vào và ngồi xuống. | Dùng VA-330/331 cho chặng qua cửa và định vị bàn, giữ POV tách + reaction đúng ánh mắt. Leo chưa có take; nếu giữ cảnh chào, đồng bộ đúng lượt. |
+| P1 | **S06→S07 · 01:49–01:54.** “Deal” còn ở bàn, kế tiếp đã đi tới cửa gallery. | Dùng VA-332/333/334 theo thứ tự bước chân → phố → arrival; giữ đoạn CLOSED riêng. |
+| P1 | **S07→S08 · 02:07–02:22.** Inset reveal và wide bị lặp cùng hướng qua đường, gần 10 s OTS khi hai người quyết định, sau đó đã ở quầy. | Giữ 3 s reveal. Chèn nhịp phản ứng trong OTS hoặc cắt về mặt trước “Okay, let’s go!”. Sau câu đó dùng VA-335/336 cho crossing/arrival; nối tiếng chợ xa sang gần. |
+| P1 | **S03 · opening v2.20 00:40–00:48,70.** Cùng nét cười nhìn máy ở split và full Gemma trong lúc Cap đổi hẹn, trong khi S04a mới cho thấy cô hụt hẫng. | Controlled edit một source nhận tin: nét cười dịu, mắt rời màn hình ngắn, vai hạ trước “Oh…”, sau đó đưa lại nét ấm khi chấp nhận. Giữ ngữ cảnh hai không gian của split. |
+| P2 | **S05 · 01:07–01:13.** Cùng nét cười lớn giữ qua cả đoạn kể mì và “pretty chill”. **S06 · 01:16–01:33.** Danh sách đã được đọc vài giây trước khi inset xuất hiện và giữ nhiều dòng cũ qua phản ứng Cap. | S05 có thể dùng hai trạng thái matched edit của medium, Gemma kể bình thường rồi cười nhỏ, nếu thử cắt qua phản ứng Cap chưa đủ. Ảnh Mood Quartet có sẵn đặt điện thoại trong tay, hợp S06 hơn hồi tưởng S05. S06 chỉnh timing/reveal theo từng dòng, dùng pose đã có và giữ deadpan. |
+| P2 | **S08 · 02:34–02:50.** Trang poster chỉ tay giữ trên 12 s tới “I’m getting it”, rồi cắt sang Gemma đã mang poster đi. **S09 · 02:50–03:13.** Hai lớp ở động tác cất máy nhắc cùng cuộn tranh và cùng vùng thân; cuối cuộc thoại hầu như vẫn cùng góc trong chợ. | Ưu tiên một close insert tay nhận đúng poster để kết nhịp mua nếu muốn làm rõ hành động. Dùng VA-337–339 cho lối ra → vỉa hè và continuity một cuộn tranh, giữ đủ 3 s cất máy. Kết ở wide. |
+| Giữ | **S04 · 00:45–00:55.** Cú đổi đồ đi chơi sang đồ ở nhà, TV, tô mì và kính mưa xác lập rõ từ hụt hẫng sang thư thái, rồi sáng hôm sau. **S08 gốm** và **lời chào cuối** hiểu được qua vật thể và đối đáp. | Giữ chuyển ngày VP-030; bàn tay/quai cốc đã rõ. |
+
+**Thứ tự:** sửa biển CLOSED và ghép các cầu nối có sẵn trước. Sau đó kiểm nhu cầu gen thật sự của Gemma lúc nhận tin, nhịp kể ở café và tay nhận poster. So cut ở tốc độ 1× trước khi khóa artwork bổ sung. Không có render mới trong lượt rà này.

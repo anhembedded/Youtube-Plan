@@ -257,3 +257,34 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-339 | `assets/images/final-pacing/transitions/VA-339_env08-sidewalk-phone-away.png` | Built-in ImageGen controlled edit of VA-338, preserve poster and empty right hand after pocketing | In-house candidate, Owner review pending | 2026-12-10 |
 | VA-340 | `assets/images/final-pacing/transitions/VA-340_env05-coffee-pov.png` | Built-in ImageGen with BP-14 and Pilot café scene references, 1672 × 941 | In-house candidate, Owner review pending | 2026-12-10 |
 | VA-341 | `assets/images/final-pacing/transitions/VA-341_env05-gemma-coffee-reaction.png` | Built-in ImageGen with BP-14 and Pilot café scene references, 1672 × 941 | In-house candidate, Owner review pending | 2026-12-10 |
+| VA-701 | Lighting matte cafe-table-bounce `assets/images/lighting/VA-701_lgt-cafe-table-bounce.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-702 | Lighting matte cafe-window-beam `assets/images/lighting/VA-702_lgt-cafe-window-beam.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-703 | Lighting matte cap-window-edge `assets/images/lighting/VA-703_lgt-cap-window-edge.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-704 | Lighting matte ceramic-bounce `assets/images/lighting/VA-704_lgt-ceramic-bounce.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-705 | Lighting matte closing-practicals `assets/images/lighting/VA-705_lgt-closing-practicals.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-706 | Lighting matte desk-lamp `assets/images/lighting/VA-706_lgt-desk-lamp.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-707 | Lighting matte gallery-sun-edge `assets/images/lighting/VA-707_lgt-gallery-sun-edge.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-708 | Lighting matte gallery-wall-shade `assets/images/lighting/VA-708_lgt-gallery-wall-shade.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-709 | Lighting matte laptop-spill `assets/images/lighting/VA-709_lgt-laptop-spill.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-710 | Lighting matte market-gate `assets/images/lighting/VA-710_lgt-market-gate.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-711 | Lighting matte market-ground-dapple `assets/images/lighting/VA-711_lgt-market-ground-dapple.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-712 | Lighting matte mirror-rim `assets/images/lighting/VA-712_lgt-mirror-rim.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-713 | Lighting matte morning-glass `assets/images/lighting/VA-713_lgt-morning-glass.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-714 | Lighting matte night-window-side `assets/images/lighting/VA-714_lgt-night-window-side.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-715 | Lighting matte rain-reflectors `assets/images/lighting/VA-715_lgt-rain-reflectors.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-716 | Lighting matte street-edge `assets/images/lighting/VA-716_lgt-street-edge.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-717 | Lighting matte street-farewell `assets/images/lighting/VA-717_lgt-street-farewell.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-718 | Lighting matte tv-receiver `assets/images/lighting/VA-718_lgt-tv-receiver.png` | In-house geometric RGBA plate, VQ-22 | In-house | 2026-12-10 |
+| VA-719 | Moving bead/trail highlight on glass `assets/images/lighting/VA-719_lgt-dawn-window-runoff.png` | In-house geometric RGBA, ENV-TR-04 | In-house | 2026-12-10 |
+| VA-720 | Localized solar spill across sky at the roofline `assets/images/lighting/VA-720_lgt-dawn-sun-spill.png` | In-house geometric RGBA, ENV-TR-04 | In-house | 2026-12-10 |
+| VA-721 | Dawn reflection on wet pavement only `assets/images/lighting/VA-721_lgt-dawn-road-reflection.png` | In-house geometric RGBA, ENV-TR-04 | In-house | 2026-12-10 |
+| VA-722 | Low-frequency amber reflections on rain glass `assets/images/lighting/VA-722_lgt-dawn-night-glints.png` | In-house geometric RGBA, ENV-TR-04 | In-house | 2026-12-10 |
+| VA-724 | `assets/images/opening-hook/HOOK-02_outfit-choice.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-725 | `assets/images/opening-hook/HOOK-03_perfume-acting.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-726 | `assets/images/opening-hook/HOOK-04_ready-mirror.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-727 | `assets/images/opening-hook/HOOK-04_ready-watch.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-728 | `assets/images/opening-hook/HOOK-05_phone-reaction.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-729 | `assets/images/opening-hook/HOOK-05_phone-insert.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-723 | `assets/images/opening-hook/HOOK-01_apartment-intent.png` | Built-in ImageGen, BP-14 and Gemma Friday, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-753 | `assets/images/opening-hook/HOOK-00_apartment-exterior.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate | 2026-12-10 |
+| VA-754 | `assets/images/opening-hook/HOOK-00_bathroom-footstep.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate | 2026-12-10 |

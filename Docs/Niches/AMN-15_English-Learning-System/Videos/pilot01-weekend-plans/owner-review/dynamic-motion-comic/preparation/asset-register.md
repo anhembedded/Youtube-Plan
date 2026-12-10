@@ -78,3 +78,23 @@
 | VA-92 | `layout/GlassesDetailSafe.jpg` | Reframed from Pilot 01 artwork | In-house |
 | VA-93 | `layout/CheekTallSafe.jpg` | Reframed from Pilot 01 artwork | In-house |
 | VA-94 | `layout/GlassesWideSafe.jpg` | Reframed from Pilot 01 artwork | In-house |
+| VA-706 | Lighting matte desk-lamp `../../../assets/images/lighting/VA-706_lgt-desk-lamp.png` | In-house geometric RGBA plate, VQ-22 | In-house
+| VA-709 | Lighting matte laptop-spill `../../../assets/images/lighting/VA-709_lgt-laptop-spill.png` | In-house geometric RGBA plate, VQ-22 | In-house
+| VA-712 | Lighting matte mirror-rim `../../../assets/images/lighting/VA-712_lgt-mirror-rim.png` | In-house geometric RGBA plate, VQ-22 | In-house
+| VA-714 | Lighting matte night-window-side `../../../assets/images/lighting/VA-714_lgt-night-window-side.png` | In-house geometric RGBA plate, VQ-22 | In-house
+| VA-716 | Lighting matte street-edge `../../../assets/images/lighting/VA-716_lgt-street-edge.png` | In-house geometric RGBA plate, VQ-22 | In-house
+| VA-740 | `../../../assets/images/opening-hook/HOOK-01_apartment-intent.png` | Opening hook source, ImageGen with BP-14, HOOK-01 and Friday outfit | In-house |
+| VA-741 | `../../../assets/images/opening-hook/panels/H02-A.png` | Opening hook panel or frame, in-house extraction/compositing | In-house |
+| VA-742 | `../../../assets/images/opening-hook/panels/H02-B.png` | Opening hook panel or frame, in-house extraction/compositing | In-house |
+| VA-743 | `../../../assets/images/opening-hook/panels/H03-A.png` | Opening hook panel or frame, in-house extraction/compositing | In-house |
+| VA-744 | `../../../assets/images/opening-hook/panels/H03-B.png` | Opening hook panel or frame, in-house extraction/compositing | In-house |
+| VA-745 | `../../../assets/images/opening-hook/panels/H03-C.png` | Opening hook panel or frame, in-house extraction/compositing | In-house |
+| VA-746 | `../../../assets/images/opening-hook/HOOK-04_ready-mirror.png` | Opening hook source, ImageGen with BP-14, HOOK-01 and Friday outfit | In-house |
+| VA-747 | `../../../assets/images/opening-hook/HOOK-04_ready-watch.png` | Opening hook source, ImageGen with BP-14, HOOK-01 and Friday outfit | In-house |
+| VA-748 | `../../../assets/images/opening-hook/panels/H05-A.png` | Opening hook panel or frame, in-house extraction/compositing | In-house |
+| VA-749 | `../../../assets/images/opening-hook/panels/H05-B.png` | Opening hook panel or frame, in-house extraction/compositing | In-house |
+| VA-750 | `../../../assets/images/opening-hook/HOOK-05_phone-insert.png` | Opening hook source, ImageGen with BP-14, HOOK-01 and Friday outfit | In-house |
+| VA-751 | `../../../assets/images/opening-hook/panels/hook-paper-frame.png` | Opening hook panel or frame, in-house extraction/compositing | In-house |
+| VA-753 | `../../../assets/images/opening-hook/HOOK-00_apartment-exterior.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate |
+| VA-754 | `../../../assets/images/opening-hook/HOOK-00_bathroom-footstep.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate |
+| VA-755 | `../../../assets/images/opening-hook/panels/H00-window-detail.png` | Framing extraction from HOOK-00 apartment exterior | In-house |
