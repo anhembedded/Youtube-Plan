@@ -3,13 +3,13 @@
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
 - **Định dạng:** Bản dài 16:9 · Timeline `1920×1080 @ 30 fps` · `vidkit.timeline` + `vidkit.comic` + `Presentation CLI` (`TPL-01..08`, `PL-01`, `BK-01..06`)
 - **Ngách:** `AMN-15_English-Learning-System`
-- **Ngày sửa đổi:** `2026-12-09`
-- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.14` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
+- **Ngày sửa đổi:** `2026-12-10`
+- **Quản lý phiên bản:** `ARTIFACT_VERSION: 2.15` · `UPSTREAM_VERSIONS: 04 v1.3, 05 v2.2, Channel CH-7/CH-8 (D-214), episode-learning.json`
 - **Cổng chất lượng:** `QG-6`
-- **Trạng thái:** 🟡 v2.14 — Đã dựng candidate toàn tập và reel A/B. Opening D là baseline đã duyệt. QG-6 mở, chờ xem nghe cả tập và duyệt trên điện thoại.
-- **Phạm vi:** Toàn Long, S00–S10 và TPL-01..08; chuyển cảnh, panel choreography, sound design, BGM, chapter presentation. Không áp nhịp Long một cách máy móc lên PL-01 hoặc Booklet.
+- **Trạng thái:** 🟡 v2.15 — Cinematic Environment Transition Pass · thiết kế bắt buộc, chưa render. Candidate v2.14 / slow / holds đã được bản Owner gửi báo cáo ở §8.5, chưa được nghiệm thu. Opening D là baseline approved. QG-6 mở; VQ-21 chưa đạt nghiệm thu.
+- **Phạm vi:** Toàn Long, S00–S10 và TPL-01..08; ưu tiên chuyển môi trường/thời gian, virtual camera, acoustic perspective và musical bridge. Giữ các cải tiến panel, pacing và học tập v2.14. PL-01/Booklet không áp motion Long máy móc.
 
-> **Revision v2.14 (Owner feedback: chuyển cảnh và âm thanh nhàm chán).** Nâng cấp dựng phim và đạo diễn âm nhạc, không chỉ thay ảnh. Giữ thoại hiện hành trong file Owner gửi, pickup Leo đang chờ take, năm CK, BP-14/ZUP-01, character canon và cấu hình ElevenLabs. Opening D giữ nguyên bản approved; mọi thử nghiệm opening xuất A/B riêng. §5.7 là cue sheet điều khiển chuyển cảnh mới; §5.5 là score & sound design; §6.2d mapping theo phiên bản này. Số liệu, hash và link §3/§8 là bằng chứng lịch sử, không xác nhận v2.14 đã chạy. Các mã TR/MUS/FX mới là mã thiết kế nội bộ, chưa phải preset, source file hoặc asset đã có.
+> **Revision v2.15 (Owner feedback: đổi môi trường vẫn nhảy hình như trình chiếu).** Không sửa bằng cách chỉ tăng duration panel. §5.8 là direction bắt buộc cho ENV-TR-01..10, §6.2e là generation jobs và compositing pickups, §5.5e là acoustic/score bridge, §6.4 là execution contract. Các cue ENV triển khai bên trong TR cũ, không cộng hai transition ở cùng ranh giới. Giữ thoại hiện hành, pickup Leo chờ take, năm CK, BP-14/ZUP-01, character canon, ElevenLabs và Opening D approved. Mọi thử nghiệm opening là A/B riêng. §8.3–8.5 giữ bằng chứng lịch sử do Owner gửi; v2.15 chưa kiểm MP4/timeline/source trực tiếp, chưa render và chưa nghiệm thu. Tên job/asset mới là yêu cầu sản xuất, không phải file đã có.
 
 > **Creative principle:** Make the comic feel alive, even when nothing is moving. Animate the storytelling, not just the pictures. Dynamic means contrast, discovery and rhythmic variation, not constant motion. Chọn trang comic, shot lẻ hoặc master + controlled edit theo mục đích của cut. BP-14 khóa mỹ thuật ZUP-01. Master đã duyệt giữ bố cục, ánh sáng và continuity từng cảnh.
 
@@ -75,6 +75,17 @@ Hình và âm vẫn có thể bổ trợ nhau: một biểu cảm tĩnh, trạng
 - Kiểm đầu/giữa/cuối, không kéo méo mặt, crop mất tay, nhân bản nhân vật ngoài ý đồ hoặc lật trục. Giữ chữ trên mặt giấy/đạo cụ đúng phối cảnh. Không skeletal animation, không morph mặt, không mouth-flapping; không zoom lặp thay diễn xuất.
 - Thiết kế trước khi xét kho. Tạo lại artwork, mask, matte hoặc source audio nếu chất lượng yêu cầu. Không lấy asset reuse/chi phí làm lý do đơn giản hóa. Mọi capability chưa kiểm chứng ghi rõ GAP, triển khai và test hoặc chọn giải pháp đạt cùng dụng ý.
 
+### 1.6. Cinematic environment grammar — không dựng như slideshow
+
+Phân loại rõ: `PANEL` (đổi bố cục truyện), `SHOT` (đổi điểm nhìn trong một không gian), `ENV` (đổi nơi chốn, thời gian hoặc từ thế giới truyện sang không gian học). Không lấy panel slide làm phương án mặc định cho ENV. ENV có đầu ra là **một chuỗi audiovisual có departure → passage/ellipsis → arrival/settle**, không chỉ là effect giữa hai ảnh. Một graphic match/hard cut có thể điện ảnh nếu staging và điểm nối đã được thiết kế; không bắt buộc thêm đoạn đi lại vào các cảnh đồng thời, gag hay ellipsis.
+
+- Khóa world geography trước khi gen: vị trí cửa, trục nhìn, lối đi, hướng sáng, screen direction, điểm xuất phát/đích và vật che. Vẽ sơ đồ top-down đơn giản cho café và gallery–market. Nếu ref không đủ thì dựng/duyệt layout mới, không tự coi các ảnh gen rời là cùng một mặt bằng.
+- Camera có mục tiêu và quỹ đạo: push/pull, lateral track hoặc đổi cỡ cảnh bằng shot chain có chung điểm neo. Digital crop chỉ dùng như reframe, không gọi là camera đi xuyên không gian. Với multiplane, near/mid/far di chuyển theo độ sâu, mask đúng occlusion, clean plate đủ vùng lộ; với cửa/vật che, chỉ đổi plate lúc vùng che đủ kín và giữ cùng hướng vận tốc trước/sau. Không morph kiến trúc, mặt hay tay, không trượt nguyên tấm hình giả walking.
+- Khởi điểm thử cho shot 2.5D: trục x near 8–15% W, mid 3–7% W, far 1–3% W cho lateral track; push scale tương đối near 1.10–1.18, mid 1.04–1.08, far 1.01–1.04. Đây là thông số blocking, không phải preset. Cùng sign dịch chuyển theo camera, kiểm đường chân trời và overscan theo thực tế. Không đẩy layer tới mức lộ mép hoặc vỡ phối cảnh; cần shot mới khi đổi góc quá lớn.
+- Timing camera có lead-in, travel, settle; ưu tiên nhịp phim và hành động, không speed ramp tùy tiện. Tách hold cuối thoại, phần chuyển động và khoảng nhận diện cảnh mới. Chuyển môi trường có thể dùng một shot dài hoặc montage ngắn, không đặt quota ảnh/giây.
+- Sound perspective và nhạc là một phần của staging: J/L-cut, khoảng cách, lọc âm, vật liệu, room tone, musical phrase. Không thay bằng generic whoosh. Giữ speech/CK và learning windows, không skeletal animation.
+- §5.8 ưu tiên cao hơn mọi fallback ENV cũ trong §5.2/5.7/6.2d. Fallback chỉ được giữ nếu một phương án cinematic khác đạt cùng dụng ý và được xem A/B; thiếu asset/capability không tự động cho phép trở về static jump.
+
 ## 2. Reference Pack & Continuity Lock (`BP-20`)
 
 ### 2.1. Reference đầu vào
@@ -119,18 +130,18 @@ Mỗi ảnh approved ghi lại ref IDs, tên output, revision, outfit ID, điể
 
 - **Cả tập.** [Final Pacing Animatic 07:31.57](../owner-review/pacing-pass/pilot01-final-pacing-animatic.mp4) · [Timeline](en/timeline.final-pacing.json) · [Mốc QC](#83-bản-ráp-và-bằng-chứng). Opening D đã chốt, thoại S04–S09 và phần học đã ráp. QG-6 còn mở để kiểm trọn tập trên điện thoại.
 - **Cảnh S06.** [MP4 thử trang 5 panel](../owner-review/pacing-pass/pilot01-s06-comic-page.mp4) · [Ảnh nguồn và chỉ đạo ráp](#kết-quả-tách-trang-owner-gửi). Đã có sheet Gemma và hai khung S06d, gồm [khung neo](../assets/images/final-pacing/art-06-02-exhibit-two-shot.png) và [Cap đáp “Deal.” đã duyệt hình](../assets/images/final-pacing/art-06-02-deal-two-shot.png). Kiểm nối hai khung trên timeline của cảnh. Cap ngước mắt lấy từ trang comic cho bản thử.
-- **Cảnh S07.** [Trang comic 4 ô](../assets/images/final-pacing/art-07-01-page.png), 1148 × 1370. Đã có [ô bước tới](../assets/images/final-pacing/art-07-01-gallery-arrival.png), [pose khựng bước](../assets/images/final-pacing/art-07-01-gallery-halt.png), [Gemma nhìn lại lịch](../assets/images/final-pacing/art-07-01-gemma-checks-phone.png) và [Cap đổi hướng nhìn sang phải](../assets/images/final-pacing/art-07-01-cap-across-street.png). Ghép chữ biển khi dựng để khán giả đọc trước khi Gemma nhìn lại điện thoại.
-- **Cảnh S08a.** [Khung mở chợ từ bên kia đường đã duyệt](../assets/images/final-pacing/art-08-01-market-across-street.png). Lấy khung này làm ref cho hướng qua đường, vị trí dãy quầy và ánh sáng.
-- **Montage S08.** [Trang 3 ô đã ghép](../assets/images/final-pacing/art-08-01-page.png) theo thứ tự cờ và đồ thủ công → [Gemma sáng mắt, mặt dây sao vàng](../assets/images/final-pacing/art-08-01-gemma-eyes-light-up.png) → [Cap tập trung vào quai cốc men xanh, pose đã duyệt](../assets/images/final-pacing/art-08-01-cap-notices-pottery.png). Dùng chiếc cốc có quai tròn và họa tiết lá ở đây làm ref cho cảnh thử quai.
-- **S08b — Thử quai cốc.** Owner đã duyệt [ô cận tay Cap giữ quai cốc](../assets/images/final-pacing/art-08-02-mug-handle-insert.png), [khung đặt cốc](../assets/images/final-pacing/art-08-02-mug-set-down.png) và [phản ứng Cap](../assets/images/final-pacing/art-08-02-cap-mug-reaction.png). Giữ tỉ lệ ngang cho inset tay và kiểm tra độ nét của nguồn 385 × 191 px ở kích thước dựng. Canh Foley lúc cốc chạm gỗ, giữ câu trêu của Gemma rồi mới chuyển sang phản ứng Cap.
-- **S08c — Quầy poster.** Owner đã duyệt [trang hai ô](../assets/images/final-pacing/art-08-02-print-page.png) từ Gemma chỉ tấm in đến cận tranh thành phố bên kênh, cùng [khung sau khi mua](../assets/images/final-pacing/art-08-02-print-acquired.png) dùng làm mốc nối cuộn giấy nâu sang S09.
-- **S09 — Cất điện thoại và trở lại cuộc trò chuyện.** Ba ảnh chờ duyệt gồm [two-shot đi bộ](../owner-review/pacing-pass/art-09-01-walking-checklist.png), [sheet cất máy ba ô](../owner-review/pacing-pass/art-09-01-pocket-action-sheet.png) và [two-shot sau khi cất máy](../owner-review/pacing-pass/art-09-02-callback-anchor.png). Cuộn poster giữ bên tay trái, điện thoại cất vào túi quần phải. Ô đầu của sheet bắt đầu ngay ở miệng túi, dùng two-shot trước đó để thiết lập động tác. Canh tiếng vải qua ô giữa, giữ ô tay đã buông rồi mới trở về ánh mắt hai người.
-- **S09 — Miếng hài cuối và khung kết.** Ba ảnh chờ duyệt gồm [cặp ô Gemma nảy ý đi ăn kem và Cap bắt bẻ](../owner-review/pacing-pass/art-09-02-ice-cream-and-brow.png), [cặp ô Gemma đáp và Cap nhượng bộ](../owner-review/pacing-pass/art-09-02-idea-and-payoff.png) và [khung rộng nhìn từ sau](../owner-review/pacing-pass/art-09-02-rear-wide.png). Hai sheet cung cấp bốn trạng thái góc máy chung. Giữ bố cục đúng tỉ lệ khi tách ô, kiểm tra độ rõ của nét mặt ở kích thước sử dụng. Mở ra khung rộng sau câu cuối và giữ đủ lâu cho dư âm trước khi chuyển sang Notebook.
-- **Đồng bộ mỹ thuật với BP-14.** [Gemma hạ điện thoại ở cửa](../owner-review/pacing-pass/art-04-01-door-phone-down.png), [khung sofa tiếp nối](../owner-review/pacing-pass/art-04-01-sofa-bun-match.png) và [Gemma xoay điện thoại ở quán](../owner-review/pacing-pass/art-06-01-phone-turn.png) đã được đưa vào [timeline Final Pacing](en/timeline.final-pacing.json) sau lượt duyệt video thử. S04 chuyển từ hụt hẫng sang tận hưởng. S06 nối khung xoay điện thoại với trang comic và checklist đã có.
+- **Cảnh S07.** [Trang comic 4 ô](../assets/images/final-pacing/art-07-01-page.png), 1148 × 1370. Đã có [ô bước tới](../assets/images/final-pacing/art-07-01-gallery-arrival.png), [pose khựng bước](../assets/images/final-pacing/VA-292_art-07-01-gallery-halt.png), [Gemma nhìn lại lịch](../assets/images/final-pacing/VA-293_art-07-01-gemma-checks-phone.png) và [Cap đổi hướng nhìn sang phải](../assets/images/final-pacing/VA-295_art-07-01-cap-across-street.png). Ghép chữ biển khi dựng để khán giả đọc trước khi Gemma nhìn lại điện thoại.
+- **Cảnh S08a.** [Khung mở chợ từ bên kia đường đã duyệt](../assets/images/final-pacing/VA-296_art-08-01-market-across-street.png). Lấy khung này làm ref cho hướng qua đường, vị trí dãy quầy và ánh sáng.
+- **Montage S08.** [Trang 3 ô đã ghép](../assets/images/final-pacing/VA-297_art-08-01-page.png) theo thứ tự cờ và đồ thủ công → [Gemma sáng mắt, mặt dây sao vàng](../assets/images/final-pacing/art-08-01-gemma-eyes-light-up.png) → [Cap tập trung vào quai cốc men xanh, pose đã duyệt](../assets/images/final-pacing/VA-298_art-08-01-cap-notices-pottery.png). Dùng chiếc cốc có quai tròn và họa tiết lá ở đây làm ref cho cảnh thử quai.
+- **S08b — Thử quai cốc.** Owner đã duyệt [ô cận tay Cap giữ quai cốc](../assets/images/final-pacing/VA-299_art-08-02-mug-handle-insert.png), [khung đặt cốc](../assets/images/final-pacing/VA-300_art-08-02-mug-set-down.png) và [phản ứng Cap](../assets/images/final-pacing/VA-301_art-08-02-cap-mug-reaction.png). Giữ tỉ lệ ngang cho inset tay và kiểm tra độ nét của nguồn 385 × 191 px ở kích thước dựng. Canh Foley lúc cốc chạm gỗ, giữ câu trêu của Gemma rồi mới chuyển sang phản ứng Cap.
+- **S08c — Quầy poster.** Owner đã duyệt [trang hai ô](../assets/images/final-pacing/VA-302_art-08-02-print-page.png) từ Gemma chỉ tấm in đến cận tranh thành phố bên kênh, cùng [khung sau khi mua](../assets/images/final-pacing/VA-303_art-08-02-print-acquired.png) dùng làm mốc nối cuộn giấy nâu sang S09.
+- **S09 — Cất điện thoại và trở lại cuộc trò chuyện.** Ba ảnh chờ duyệt gồm [two-shot đi bộ](../owner-review/pacing-pass/VA-304_art-09-01-walking-checklist.png), [sheet cất máy ba ô](../owner-review/pacing-pass/art-09-01-pocket-action-sheet.png) và [two-shot sau khi cất máy](../owner-review/pacing-pass/VA-305_art-09-02-callback-anchor.png). Cuộn poster giữ bên tay trái, điện thoại cất vào túi quần phải. Ô đầu của sheet bắt đầu ngay ở miệng túi, dùng two-shot trước đó để thiết lập động tác. Canh tiếng vải qua ô giữa, giữ ô tay đã buông rồi mới trở về ánh mắt hai người.
+- **S09 — Miếng hài cuối và khung kết.** Ba ảnh chờ duyệt gồm [cặp ô Gemma nảy ý đi ăn kem và Cap bắt bẻ](../owner-review/pacing-pass/art-09-02-ice-cream-and-brow.png), [cặp ô Gemma đáp và Cap nhượng bộ](../owner-review/pacing-pass/art-09-02-idea-and-payoff.png) và [khung rộng nhìn từ sau](../owner-review/pacing-pass/VA-306_art-09-02-rear-wide.png). Hai sheet cung cấp bốn trạng thái góc máy chung. Giữ bố cục đúng tỉ lệ khi tách ô, kiểm tra độ rõ của nét mặt ở kích thước sử dụng. Mở ra khung rộng sau câu cuối và giữ đủ lâu cho dư âm trước khi chuyển sang Notebook.
+- **Đồng bộ mỹ thuật với BP-14.** [Gemma hạ điện thoại ở cửa](../owner-review/pacing-pass/VA-284_art-04-01-door-phone-down.png), [khung sofa tiếp nối](../owner-review/pacing-pass/VA-285_art-04-01-sofa-bun-match.png) và [Gemma xoay điện thoại ở quán](../owner-review/pacing-pass/VA-286_art-06-01-phone-turn.png) đã được đưa vào [timeline Final Pacing](en/timeline.final-pacing.json) sau lượt duyệt video thử. S04 chuyển từ hụt hẫng sang tận hưởng. S06 nối khung xoay điện thoại với trang comic và checklist đã có.
 - **Bản thử có tiếng.** [S04 — match cut, 5,47 giây](../owner-review/pacing-pass/pilot01-s04-match-cut-test.mp4) đặt FP01 sau cú cắt và dẫn mưa vào cùng cảnh sofa. [S06 — checklist và deadpan, 22,43 giây](../owner-review/pacing-pass/pilot01-s06-checklist-timing-test.mp4) dùng FP15–21, ambience quán, khung mở và cận Cap mới cùng inset checklist của bản thử trước.
 - **Bản ráp nối cảnh.** [S04 đến đầu S07, bản đối chiếu](../owner-review/pacing-pass/pilot01-s04-s07-integration.mp4) đặt hai đoạn thử trong ngữ cảnh và nối qua khung bước tới gallery. [Bản sửa S04–S05, 34,13 giây](../owner-review/pacing-pass/pilot01-s04-s05-night-to-morning.mp4) dùng timeline Final Pacing đã gọn thoại, có khoảng lặng khi mưa tắt rồi mới mở mặt tiền sáng thứ Bảy. Kiểm hình và tiếng ở 720p30. Leo giữ vị trí ở cửa, [câu chào chờ thu](en/05b_VOICE_PRODUCTION.md#s05a--pickup-leo-ở-cửa-quán).
-- **Việc tiếp theo v2.14.** Triển khai TR-01..36 (§5.7), musical score/SFX (§5.5), kiểm nguồn mới nhất rồi dựng A/B các điểm trọng yếu. Tạo artwork/Foley/transition pickup theo §6.2c nếu cần; đồng bộ Audio Design, asset register và timeline theo §6.4. Giữ thoại/learning content; không dùng file này như bằng chứng đã render.
-- **Nguồn dùng khi dựng.** [Asset register](en/produce/VP-026_en/asset-register.md) · [Audio Design](06b_AUDIO_DESIGN.md) · [Voice Production](en/05b_VOICE_PRODUCTION.md) · [Dữ liệu học dùng chung](../episode-learning.json).
+- **Việc tiếp theo v2.15.** Lấy candidate slow-holds ở §8.5 làm baseline đối chiếu; xác minh file/take/manifest thực tế. Ưu tiên ENV-TR-04/05/06/07/08 theo §5.8, dựng cả chuỗi và âm thanh; giữ các TR/MUS cũ không bị thay thế. Cập nhật Audio Design, asset register, timeline; không coi mô tả v2.15 là render. Opening A/B riêng; QG-6 giữ mở.
+- **Nguồn dùng khi dựng.** [Asset register](../asset-register-long-en.md) · [Audio Design](06b_AUDIO_DESIGN.md) · [Voice Production](en/05b_VOICE_PRODUCTION.md) · [Dữ liệu học dùng chung](../episode-learning.json).
 
 ## 4. Các phần học và kết tập
 
@@ -278,6 +289,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Năm cụm học.** Opening tiếp tục mang `CK-03` “something came up” và `CK-04` “take a rain check”. `CK-01` “ended up” và `CK-02` “pretty chill” xuất hiện khi kể tối thứ Sáu. `CK-05` “play it by ear” là lời đề nghị của Cap rồi trở thành callback của Gemma. Giữ tiếng Anh tự nhiên A2–B1.
 
 #### `S04a` · `B03` · Căn hộ sau cuộc gọi
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-03: kết cuộc gọi, hạ máy và chọn điểm nhìn sofa; chỉ giữ rain insert nếu có vai trò thời gian. Không thêm chuyển động chỉ để lấp khoảng hụt hẫng. Chi tiết shot/camera/audio/asset tại §5.8.
 - **Editing & sound cue · `TR-06` (v2.14).** Sau dư âm cuộc gọi, panel Cap rút khỏi bố cục nếu đang split; Gemma chiếm khung. Kính tối xuất hiện như insert thời gian, mưa chỉ vào khi kính đêm lộ. Không bắt buộc transition mới nếu bản match cut đã đạt. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Giữ toàn khung cạnh cửa từ sau “works” đến khi Gemma nhìn lên vì nghĩ tới mì. Sau lượt tự nói, cửa sổ tối hơn mở thành inset ở trái trên, rộng khoảng một phần tư trang; tiếng mưa chỉ vào cùng khung kính đêm. Giữ mặt Gemma ở phải, rồi reset vào match cut.
 - **Diễn xuất và góc máy.** Wide tĩnh, cửa sổ trái. Gemma hạ điện thoại, nhìn bộ đồ đi chơi, vai chùng xuống. Khi mắt bắt gặp sofa, cô ngẩng nhẹ như vừa nghĩ ra cách cứu buổi tối.
@@ -286,6 +298,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Wide tĩnh, giữ khoảng trống ở cửa. Khi cửa sổ tối hơn và đèn phố đã lên, inset kính mới có mưa và phản chiếu lạnh. Đây là dấu hiệu thời gian sau khi cuộc gọi đã kết thúc.
 
 #### `S04b` · `B03` · Đổi tối thứ Sáu bằng một cut
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-03: giữ comedic match búi tóc đã duyệt; đây là ellipsis có chủ đích, không cần montage đi qua căn hộ. Căn cùng đầu/búi tóc; mưa, vải/bát và khoảng nhận ra gag. Chi tiết shot/camera/audio/asset tại §5.8.
 - **Editing & sound cue · `TR-07` (v2.14).** Match cứng ở búi tóc (không dissolve mặt), tương phản outfit/ánh sáng; inset bát chỉ khi cần đọc hành động. Một pluck ấm thử sau reveal, không lấp khoảng nhận ra gag. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Match búi tóc từ khung đứng sang trang sofa rộng khoảng hai phần ba bên phải. Ô mưa ở trái giữ một nhịp; ô bát mì thấp bên trái chen vào khi đặt bát. Hai ô chỉ chồng nền/trang giấy. Khi Gemma yên vị, bỏ hai ô nhỏ và mở sofa ra toàn khung và cho hình kể gag trước lời duy nhất ở S04c.
 - **Diễn xuất và góc máy.** Match cut từ Gemma đứng khép vai sang Gemma cuộn chân trên sofa trong đồ ngủ, vẫn giữ búi tóc. Giữ đầu và búi tóc gần cùng điểm trên màn hình để mắt nhận ra thay đổi trang phục và trạng thái.
@@ -294,7 +307,8 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Tiếp mưa ở kính sau sofa. Hơi bốc từ miệng bát, ánh TV dịu hướng từ màn hình. Dùng match cut ở tóc; giữ hình khi người xem nhận ra bộ đồ ngủ.
 
 #### `S04c` · `B03` · Gemma thật sự thấy vui
-- **Editing & sound cue · `TR-08` (v2.14).** Sau câu tự nói và dư âm, thử graphic match kính đêm → kính mặt tiền café sáng, dùng shot đêm/sáng ăn khớp hoặc tạo insert riêng. Mưa lùi rồi khoảng ngắt phân ngày; motif sáng vào trên cảnh mới. Không bắt buộc match nếu phá continuity, dùng cut tương phản có chủ đích. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-04: kết câu trên sofa, rời điểm nhìn về cửa kính, cận kính đêm → match kính café sáng → mở mặt tiền. Chuỗi đêm/sáng bắt buộc thiết kế và xem thành clip, không thay bằng hai ảnh đứng nối nhau. Chi tiết shot/camera/audio/asset tại §5.8.
+- **Editing & sound cue · `TR-08` / ENV-TR-04 (v2.15).** Thực thi chuỗi sofa → kính đêm → kính sáng → arrival café theo §5.8; không chỉ hai ảnh match đứng. Mưa lùi, phân ngày, motif sáng.
 - **Trạng thái panel.** Từ sofa mở sang cận vừa bên TV lúc Gemma cười. Giữ một tranh hoàn chỉnh qua lúc thả vai và câu tự nhận xét. Nối sang mặt tiền sáng hôm sau theo TR-08 sau khi mưa lùi.
 - **Diễn xuất và góc máy.** Cận vừa từ phía TV. Mắt Gemma còn dõi màn hình, cô bật cười nhẹ, rồi thả vai dựa sâu vào ghế.
 - **Thoại Final Pacing.**
@@ -306,7 +320,8 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Ánh TV lạnh nhẹ trên mặt phía màn hình qua nhịp cười; hơi nóng chỉ trong vùng trên bát nếu còn lọt khung. Reaction hold tĩnh sau câu Gemma, không cần dấu truyện.
 
 #### `S05a` · `B04` · Hẹn lại là hẹn thật
-- **Editing & sound cue · `TR-09` (v2.14).** Giữ wide Leo/Gemma và take chào khi có; chuông cửa dẫn vào, cửa/cột làm foreground wipe nếu có matte và trục hợp. Không che mặt Leo khi nói; không tạo cảm giác Cap đứng ngoài. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-04/05: đón sáng thứ Bảy bằng mặt tiền có chiều sâu; sau lời Leo (khi có take), đi qua ngưỡng cửa, che bằng doorframe vật lý rồi reveal nội thất trước bàn Cap. Không nhảy từ wide mặt tiền thẳng vào two-shot chỉ bằng chuông. Chi tiết shot/camera/audio/asset tại §5.8.
+- **Editing & sound cue · `TR-09` / ENV-TR-05 (v2.15).** Sau greeting, threshold bridge có doorframe/occlusion hoặc action bridge qua cửa, interior establish rồi bàn Cap. Chuông đồng bộ ngưỡng cửa; không cut thẳng vì thiếu matte.
 - **Trạng thái panel.** Giữ sofa sau câu cuối. Mưa lùi rồi để khoảng phân ngày; chuyển qua TR-08 sang mặt tiền sáng thứ Bảy. Giữ wide để thấy nắng, Gemma vẫy tay và Leo xoay biển OPEN. Chuông cửa dẫn vào khung trong quán theo TR-09.
 - **Diễn xuất và góc máy.** Leo nhận ra Gemma rồi chào qua cửa. Gemma đáp bằng cái vẫy tay. Cap ở trong quán, hiện qua kính, nên lời về cà phê đợi đến khi cắt vào trong.
 - **Thoại Leo · `FP-LEO01`.** “Morning, Gemma! Cap’s already inside.” Chờ take Leo. Bản thử để khoảng 0,70–2,65 s kể từ lúc vào wide cho lời chào.
@@ -314,7 +329,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Ánh sáng buổi sáng và bụi thưa ở rìa mảng sáng, kéo đến cut vào quán. Nối ambience trước cut; giữ mặt tiền đủ thời gian đọc.
 
 #### `S05b` · `B04` · Cap nhận trách nhiệm
-- **Editing & sound cue · `TR-10` (v2.14).** Cup handoff dẫn eye-line; inset tách mở ở vùng bàn rồi rút trước xin lỗi. L-cut đuôi gốm rất ngắn chỉ nếu không che voice. Nhạc giảm nhịp, giữ sự chân thành. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Editing & sound cue · `TR-10`.** Cảnh kể khoảnh khắc Gemma nhận ra Cap nhớ thức uống quen. Giữ khung chung ở “Morning!”, cắt theo ánh nhìn xuống hai ly tại ngắt trước “Wait”, rồi cắt cận Gemma lúc ánh mắt trở lại Cap. Cap đáp “Your usual” ngoài khung; cho Gemma một nhịp giữ nụ cười. Ly đã ở trên bàn, dùng room tone nhẹ trong đoạn thoại.
 - **Trạng thái panel.** Giữ two-shot sau khi ô tách rút, giảm mật độ để nghe xin lỗi. Chuyển điểm nhìn qua tay Cap thả đĩa và mắt Gemma đón câu hỏi. Cắt sang khung kể của Gemma khi cô bắt đầu kể, không dùng wipe.
 - **Diễn xuất và góc máy.** Two-shot qua bàn. Gemma nhận ra Cap đã gọi cà phê cho cô. Cap đáp gọn rồi hạ giọng xin lỗi, giữ tay cạnh đĩa. Gemma đón mắt anh rồi mỉm cười như sắp kể chuyện.
 - **Thoại Final Pacing.**
@@ -396,7 +411,8 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Hard stop từ insert sang cận. Giữ máy và ánh sáng đứng yên, room tone thấp; cú chuyển mắt là chuyển động duy nhất trước tiếng Cap.
 
 #### `S06d` · `B05` · Gemma vẫn muốn đi xem triển lãm
-- **Editing & sound cue · `TR-16` (v2.14).** Trở về two-shot, giữ Deal và phản ứng. Match mục Art Exhibit với biển tên gallery trung tính (không lộ CLOSED); bước chân phố dẫn trước hình. Không có hình match đủ tốt thì gen insert phù hợp; cut theo hành động/âm thanh là fallback có chủ đích. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-06: sau Deal và reaction, mục Art Exhibit → bước chân/kiến trúc phố → biển tên trung tính → arrival. Chừa travel montage có nhịp nhạc; không lộ CLOSED; không chỉ match checklist rồi nhảy tới cửa. Chi tiết shot/camera/audio/asset tại §5.8.
+- **Editing & sound cue · `TR-16` / ENV-TR-06 (v2.15).** Sau Deal, montage Art Exhibit → bước chân → phố → biển tên trung tính → arrival; score travel phrase và street J-cut; không CLOSED sớm.
 - **Trạng thái panel.** Trả sang two-shot mở, giữ ngón Gemma chạm mục đầu và gật nhẹ của Cap ở cùng khung. Không để overlay rơi lên “Deal”. Nối theo TR-16 sau câu chốt, dùng match hình mục triển lãm/biển tên nếu đạt.
 - **Diễn xuất và góc máy.** Gemma cười nhượng bộ và chạm lại ô triển lãm ở đầu checklist. Cap gật nhẹ và đồng ý một điểm đến; Gemma hài lòng.
 - **Thoại Final Pacing.**
@@ -406,7 +422,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 
 - **Nhịp hình–âm.** Giữ phản ứng theo lượt, để “Deal” rơi rồi dùng TR-16 sang cảnh cô dẫn đường tới gallery.
 - **Artwork.** Two-shot cùng trục bàn, Gemma chạm mục đầu và Cap gật nhẹ. Một anchor chung và một trạng thái kết thúc nếu động tác cần thay pose; không thay toàn cảnh bằng hai singles chỉ vì có hai lượt thoại.
-- **Chỉ đạo chuyển động và ánh sáng.** Giữ ổn định đọc vẻ nhượng bộ. Match điểm chạm lịch sang biển/gallery ở cuối câu, không thêm âm báo để giành điểm rơi.
+- **Chỉ đạo chuyển động và ánh sáng.** Giữ ổn định đọc vẻ nhượng bộ. Giữ điểm neo lịch và biển tên qua travel montage ENV-TR-06; không thêm âm báo giành điểm rơi.
 
 #### `S07a` · `B06` · Đà đi dừng trước cửa
 - **Editing & sound cue · `TR-17` (v2.14).** Wide bước tới, nhạc mang đà ngắn, dừng theo chân khựng; hard cut/inset biển chỉ sau khi Gemma thấy, không reveal sớm. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
@@ -435,6 +451,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ biển sáng rõ và để mặt Gemma lộ hụt hẫng. Nếu thử gloom lines, dùng ở lề trong khoảng im sau khi thấy biển, rút trước khi chuyển eyeline.
 
 #### `S07c` · `B06` · Cap nhìn sang một khả năng khác
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-07A: Cap nghe tiếng chợ xa, đổi mắt; thiết lập trục across street trước reveal, không cho thấy chợ trước điểm phát hiện. Chi tiết shot/camera/audio/asset tại §5.8.
 - **Editing & sound cue · `TR-19` (v2.14).** Tiếng chợ xa vào trước hình, Cap đổi hướng mắt. Ô mới mở ở hướng nhìn, không để chợ hiện trước điểm phát hiện đã chọn. Giữ Gemma nghe ở rìa nếu cần. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Thu ô biển, mở Cap ở phía phải bằng cú cắt theo mắt. Giữ phần Gemma vừa đủ trong rìa trái để thấy anh quan tâm. Ambience chợ vào nhẹ lúc Cap liếc qua đường. Reset khi điểm nhìn rời hai người.
 - **Diễn xuất và góc máy.** Medium Cap từ cạnh Gemma. Anh nhìn cô trước, nghe cô dứt, rồi mắt dịch qua bên kia đường. Vẻ tò mò tăng lên trước khi giọng tươi lại.
@@ -448,8 +465,9 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Khung Cap giữ ổn để đọc mắt từ Gemma sang phố. Chi tiết tiếng chợ bắt đầu khi mắt đổi hướng và mở cùng cut sau.
 
 #### `S08a` · `B06` · Reveal chợ theo eyeline
-- **Editing & sound cue · `TR-20` (v2.14).** Sau “What?”, giữ ô chợ dưới vùng mặt Cap đủ 3 giây, tính từ lúc ô bắt đầu mở. Sau đó mới cắt rộng, để câu nhận ra chợ đến trên wide. Ambience mở từ xa → gần. Sau đồng ý mới chuyển vào chợ.
-- **Trạng thái panel.** Reset từ bố cục gallery chật, trầm sang wide qua vai nhìn qua đường. Sau câu đồng ý ở bên kia, mở khung chợ toàn trang. Giữ một nhịp không thoại để đọc màu và khoảng rộng trước khi vào montage.
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-07A/B: giữ ô reveal 3 s theo bản holds (từ lúc mở), wide qua đường cho đối đáp. Chỉ sau “Okay, let’s go!” mới dựng approach/crossing ellipsis và entry qua mép sạp, tới wide bên trong. Không đồng nhất nhìn thấy chợ với đã đến chợ. Chi tiết shot/camera/audio/asset tại §5.8.
+- **Editing & sound cue · `TR-20` / ENV-TR-07A (v2.15).** Giữ ô chợ 3 s từ lúc mở sau “What?”, mở wide qua đường trước thoại nhận ra chợ; distant ambience. Sau đồng ý, ENV-TR-07B mới đưa họ qua đường vào chợ.
+- **Trạng thái panel.** Từ gallery chật, trầm mở inset chợ 3 s rồi wide qua vai nhìn qua đường theo ENV-TR-07A. Giữ đối đáp ở phía gallery; sau “Okay, let’s go!” thực hiện ENV-TR-07B approach/entry/arrival, giữ interior wide trước montage.
 - **Diễn xuất và góc máy.** Reverse wide qua vai từ phía gallery. Mép vai/cửa ở tiền cảnh, vỉa hè và đường ở giữa, chợ sáng hơn ở phía đối diện, mảng poster đọc được từ xa.
 - **Thoại Final Pacing.**
 
@@ -464,7 +482,8 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Reveal theo eyeline qua đường. Ánh xuyên lá ở vùng sạp xa; chuyển động cờ hoặc lá giới hạn ở hậu cảnh nếu nguồn hình cho phép. Mở nền chợ trong cú cắt.
 
 #### `S08b` · `B06` · Bước vào chợ và đổi vai
-- **Editing & sound cue · `TR-21` (v2.14).** Montage không thoại: cờ/đồ thủ công → mắt Gemma → Cap nhìn quai. Cut theo nhịp nhạc 2–4 điểm có chủ ý; insert quai vào khi tay chạm, âm gốm sync. Giảm score cho “Six”/“Life-changing”, giữ nét Cap; tránh tick trên mọi ô. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-07B: montage cờ/đồ/mắt/quai chỉ bắt đầu sau arrival; dùng cờ, ánh sáng và near ambience để xác nhận đã vào chợ. Không cắt thẳng từ across-street sang cận cốc. Chi tiết shot/camera/audio/asset tại §5.8.
+- **Editing & sound cue · `TR-21` / ENV-TR-07B (v2.15).** Sau quyết định, approach/entry/interior wide theo §5.8 trước montage cờ/đồ/mắt/quai. Near ambience và discovery phrase mở tại arrival; gốm sync.
 - **Trạng thái panel.** Mở bằng montage không thoại: wide dưới cờ vải, insert sản phẩm, mắt Gemma sáng lên, rồi Cap bị quầy gốm kéo mắt. Đặt Cap ở nửa trái, quai cốc ở ô dưới phải đúng tiếng chạm gốm; giữ mắt hai người khỏi mép inset. Sau đối đáp về quai, hướng mắt Gemma dẫn sang poster.
 - **Diễn xuất và góc máy.** Medium giữa sạp. Cap tự dừng ở quầy gốm, cầm cốc và thử vòng tay qua quai như đang đánh giá rất nghiêm túc. Gemma trêu anh rồi chuyển mắt sang quầy poster.
 - **Thoại Final Pacing.**
@@ -481,6 +500,7 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Panel cận tay Cap và panel Gemma chỉ tranh vào theo động tác; cờ/rìa sạp chuyển động nhẹ giữa các nhịp. Dừng đổi panel khi tới câu Gemma.
 
 #### `S08c` · `B06` · Từ tình cờ thấy đến muốn mang về
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-08: giữ đoạn mua và CK-01; sau “Not a bad morning”, tạo điểm xuất phát ở lối ra, xác định cuộn poster và hướng bước trước khi track qua vật tiền cảnh. Chi tiết shot/camera/audio/asset tại §5.8.
 - **Editing & sound cue · `TR-22` (v2.14).** Theo mắt Gemma, thay inset quai bằng poster, có thể dùng tờ giấy cạnh khung làm reveal. Sau lựa chọn mua, match giấy/print → cuộn đã mua; nhạc mở ấm, giữ hình tại CK-01. Không tạo cảm giác mua trước khi quyết định. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
 - **Trạng thái panel.** Thay inset quai bằng ô poster bên phải sau lời gọi. Sau nhịp cô quyết định mua, reset sang two-shot rời sạp với cùng bản in. Giữ khung yên qua “ended up” và để nụ cười Cap kết lượt.
 - **Diễn xuất và góc máy.** Theo eyeline Gemma tới poster. Cap nhận ra màu poster hợp phòng cô; cô quyết định mua. Sau một cut lược thời gian, two-shot cho thấy cô đã cầm bản in đi ra.
@@ -499,7 +519,8 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Insert poster trả về two-shot trước cụm mục tiêu. Ánh nắng có hướng cố định, chuyển động lùi về nền; nán ở nét mặt Cap.
 
 #### `S09a` · `B07` · Câu hỏi gọi lại checklist
-- **Editing & sound cue · `TR-23` (v2.14).** Ra khỏi chợ bằng lớp tiền cảnh quầy/cột hoặc giấy gói nếu đúng hướng; ambience chợ L-cut rồi lùi thành phố. Điện thoại mở inset khi Cap hỏi schedule, không pre-reveal. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-08: camera track qua cột/vải tại lối ra, đổi plate khi vật che kín; mở vỉa hè cùng hướng chuyển động, chợ lùi âm trước khi Cap hỏi. Không dùng giấy phủ tùy tiện như preset wipe. Chi tiết shot/camera/audio/asset tại §5.8.
+- **Editing & sound cue · `TR-23` / ENV-TR-08 (v2.15).** Track qua lối ra, foreground occlusion hoặc action bridge có threshold, arrival sidewalk cùng hướng. Market L-cut xa dần, MAIN bridge; không static jump.
 - **Trạng thái panel.** Two-shot rộng vừa lúc đi, giữ cuộn poster và cùng hướng bước. Sau câu hỏi về schedule, mở inset điện thoại phía dưới ở vùng tay; giữ cả hai mặt trong khung trên.
 - **Diễn xuất và góc máy.** Two-shot dọc vỉa hè rời sạp. Gemma giữ cuộn poster ở một tay, tay kia còn điện thoại. Cap liếc sang với nét nửa đùa.
 - **Thoại Final Pacing.**
@@ -542,7 +563,8 @@ Bản opening đã duyệt là baseline. Lời tự nói ở `S00` là lựa ch�
 - **Chỉ đạo chuyển động và ánh sáng.** Giữ hai-shot ổn định qua callback. Để mặt Cap và đuôi tiếng cười thực hiện nhịp phản ứng, tránh text/FX chồng lên cụm.
 
 #### `S09d` · `B07` · Kết câu chuyện rồi mới mở sổ
-- **Editing & sound cue · `TR-26` (v2.14).** Reset sang wide sau lưng, giữ dư âm 2,5–3,5 s thử theo take. Sau khi truyện thực sự kết, ảnh wide thu thành Polaroid đặt vào Notebook, paper Foley và motif variation nối chương. Không lấy thời gian transition từ cửa sổ học. Chi tiết cue, thời lượng thử và kỹ thuật xem §5.7.
+- **Environment direction · v2.15 (ưu tiên).** ENV-TR-09: rear-wide kết truyện đủ dư âm (TR-26), rồi chỉ một lần chuyển từ ảnh wide thành Polaroid vật lý trong Notebook (TR-27), settle trước lời học. Không lặp lại transition ở cả hai cue. Chi tiết shot/camera/audio/asset tại §5.8.
+- **Editing & sound cue · `TR-26` (v2.15).** Reset rear-wide, giữ dư âm 2,5–3,5 s thử. Chỉ sau kết truyện mới ENV-TR-09/TR-27 chuyển Polaroid; không làm hai lần.
 - **Trạng thái panel.** Xóa bố cục gần, mở wide từ sau lưng, để đường phía trước thoáng. Sau tiếng cười mới đưa motif trở lại. Giữ wide đến tiếng mở sổ để Story và Notebook có ranh giới rõ.
 - **Diễn xuất và góc máy.** Wide từ sau lưng hai người đi tiếp, khoảng phố phía trước rộng. Họ cùng hướng đi, Gemma vẫn ôm cuộn poster.
 - **Nhịp hình–âm.** Cắt sau “Fair enough” và sau khi tiếng cười dịu. Giữ một nhịp phố và motif trở lại rồi mới mở Notebook. Giữ wide khoảng 2,5–3,5 s sau thoại làm điểm thử; đo riêng dư âm tiếng cười, tiếng mở sổ và thời gian trang ổn định. Không lấy mốc 0,7–1,0 s cũ làm giới hạn.
@@ -658,6 +680,26 @@ BPM chỉ là điểm bắt đầu khi chọn nhạc, không retime voice để 
 
 Giữ toàn bộ Foley vật lý ở §6.2c (bát, TV tùy nhu cầu, tách, điện thoại, bước chân, gốm, túi, mở sổ); thêm các source độc lập khi thử nghe chứng minh cần. Mỗi cue record filename, source URI/license, in/out, sync frame, gain, fade, bus và take/version. Không đánh dấu source đã có chỉ vì tên logic đã ghi.
 
+#### 5.5e. Acoustic perspective & musical bridges — ENV v2.15
+
+§5.5a–d giữ score palette và cue logic; bảng này điều khiển âm qua ranh giới môi trường. Tách riêng AMB outgoing/incoming, Foley contact và MUS bridge. Thử automation gain/EQ/pan hoặc pre-mix WAV nếu Vidkit không hỗ trợ; xác minh tool trước khi gán. Không coi thông số là kết quả audition. Không sửa voice block hoặc đưa lời người lạ nhận diện được vào nền.
+
+| ENV / MUS | Acoustic perspective | Musical bridge / cue |
+|---|---|---|
+| 01 / MUS-01 (A/B) | Street xa: giảm high band và level khi qua mặt tiền, crossfade room 0,5–0,8 s. | GEM phrase pickup, không restart loop khi vào phòng. |
+| 02 / MUS-02 (A/B) | Ping cắt nhạc; keyboard J-cut 0,2–0,4 s; room Gemma lùi khi panel Cap mở. | OFF/call sạch; không accent trên CK. |
+| 03 / MUS-03 | Mưa có nguồn kính, TV xa, bát/vải gần. | Cozy pluck sau reveal nếu tăng gag; motif vào sau nhịp nhận ra. |
+| 04 / MUS-03→04 | Rain gần rồi rút trước time match, morning street riêng. | Kết câu nhạc đêm, khoảng phân ngày, MAIN pickup trên kính sáng/mặt tiền. |
+| 05 / MUS-04 | Street giảm clarity, chuông tại threshold, café từ xa→gần; thử fade 0,6–1,0 s. | Cùng phrase đi qua cửa; tránh nhạc fade-out/in vô cớ. |
+| 06 / MUS-07 | Café tail 0,2–0,4 s, street J-cut, bước chân contact. | 1–2 musical bars hoặc phrase edit phù hợp tempo; nhấn bước/arrival, dừng khi chân khựng ở TR-17. |
+| 07A / MUS-08 | Market distant: thử low-pass 2–4 kHz, level thấp hơn near 6–12 dB theo source; vẫn nghe phố trước. | Anticipation sparse, nhường thoại. |
+| 07B / MUS-08→09 | Distant→near fade 0,8–1,5 s theo approach; tăng clarity, độ rộng vừa phải; cờ/gốm đúng vị trí. | Discovery mở phrase/stem tại entry wide, không đạt peak trước “Okay, let's go!”. |
+| 08 / MUS-10 | Near market L-cut 0,5–1,0 s, giảm clarity thành distant; phố/bước chân tiếp quản. | MAIN reprise dẫn ra ngoài, giữ room cho schedule gag. |
+| 09 / MUS-11 | Phố lùi sau story hold, photo/paper settle đúng contact. | MAIN cadence → NB variation cùng melodic cell, không bắt buộc crossfade hai track khác key. |
+| 10 / MUS-15→16 | Paper close dứt, café room tone trước lời chào. | NB kết phrase → MAIN farewell, giữ CTA sau voice. |
+
+Thử low-pass và gain trên ambience chứ không lọc voice. Kiểm mono/phone; stereo width chỉ là hỗ trợ, không dùng hiệu ứng phase gây triệt tiêu. Các cue mới phải map source thật, onset/offset, bar/beat, license, gain/fade/EQ automation và sync frame. Audition bản có voice, bản mute score và full mix; không lấy số LUFS baseline làm bằng chứng creative PASS. Nhạc ở travel/arrival có thể nổi rõ khi không thoại, hạ lại trước speech; không lấp intentional silence.
+
 ### 5.6. Nhịp và khoảng thở toàn tập
 
 Mốc đo dùng bản Final Pacing ở §8. Kiểm lại khoảng thở khi thay pose hoặc cue. [Quy tắc nhịp AMN-15](../../../Channel/README.md#nhịp-và-khoảng-thở-trong-toàn-tập) · [Timeline Final Pacing](en/timeline.final-pacing.json)
@@ -670,39 +712,39 @@ Mốc đo dùng bản Final Pacing ở §8. Kiểm lại khoảng thở khi thay
 - **Summary → Closure → End Screen.** Tổng kết giữ 22 s, năm cụm và nghĩa trên cùng trang. CTA xuất hiện ở End Screen, sau khi đã có lời chào và nhịp kết của câu chuyện. Kiểm đọc Summary và CTA trên điện thoại trước khi khóa.
 - **Khoảng giữa các chương.** Hoàn tất hoạt động cũ → âm/chuyển trang → nhận ra bố cục mới → để mắt ổn định → mới nghe giọng. Không lấp khoảng đó bằng lời dẫn.
 
-### 5.7. Full-Episode Transition Cue Sheet — execution contract v2.14
+### 5.7. Full-Episode Transition Cue Sheet — execution contract v2.15
 
 Mỗi dòng là direction thực thi, không phải timecode đã đo hoặc preset đã có. `E-out` = ease-out để settle; `E-io` = ease-in-out; `CUT` = 0 frame transition, có thể có hold trước/sau. Durations ở 30 fps, tính từ action/sound/voice anchor thực tế. `A/B` = chỉ candidate opening, không chạm bản D. §5.4 quyết định chapter states; §5.5 quyết định score. Với tất cả ranh giới, giữ hình/âm cũ đủ để hoàn tất ý, rồi chuyển và settle trước hoạt động kế. Không lấy thời lượng từ khoảng học. Một hiệu ứng chưa có phải test capability hoặc compositing clip frame-deterministic; không biến thành cut tĩnh vô điều kiện chỉ vì thiếu preset.
 
 | ID / ranh giới | Screen states → transition | Motion, thời lượng thử | Sync sound / settle | Source / phương án thực thi |
 |---|---|---|---|---|
-| TR-01 S00 street → apartment (A/B) | Wide phố → cửa sổ/cửa căn hộ → interior | Foreground matte 12–22f E-io, hoặc graphic match cửa | City L-cut vào room tone; settle trước montage | Opening source, cần matte cửa và shot vào tương thích nếu thử. |
+| TR-01 S00 street → apartment (A/B) | ENV-TR-01: street → facade/window → interior | Multiplane + threshold bridge, 3–4 s thử | City → room, GEM pickup | §5.8/6.2e; A/B only. |
 | TR-02 S00 thử đồ → phụ kiện (A/B) | Áo reject → panel lựa chọn → kính/tay | Intrusion 6–12f E-out, rhythmic cuts | Vải + nhịp MUS-01; không chime mọi ô | Opening D giữ; A/B chỉ nếu thêm variation rõ. |
 | TR-03 S00 perfume → mirror (A/B) | Spritz → reaction hold → mirror pose | CUT hoặc panel expansion 8–14f | Gag break, nhạc quay lại sau tiếng cười | Giữ dư âm gag D, không thêm mouth animation. |
-| TR-04 S01 ready → ping → S02 (A/B) | Watch → phone inset → Cap laptop | 6–10f intrusion, hard reset | Ping cắt score; keyboard J-cut; CK-03 sạch | D đã có, chỉ refine candidate nếu cần. |
+| TR-04 S01 ready → ping → S02 (A/B) | ENV-TR-02: watch → phone inset → cross-space Cap panel | Ping intrusion 6–10f; không gian Cap reveal/expand, 1–2 s thử | Ping cắt score, keyboard J-cut | §5.8; D baseline giữ nguyên. |
 | TR-05 S02 → S03 (A/B) | Laptop detail → call split → Gemma | Eyeline/action cut, collapse 8–12f nếu split | Keyboard rút, voice L-cut, room tone | Bảo toàn D; không tự thay thoại/UI call. |
 | TR-06 S03 → S04a | Gemma nhận hẹn → door phone down → window night | Collapse 8–14f E-out nếu split; insert kính 10–14f | Đuôi lời dứt, room tone, mưa chỉ khi đêm lộ | Door/idea/window; không bật mưa như nghĩa rain check. |
-| TR-07 S04a → b | Búi tóc doorway → sofa cùng điểm hình | CUT chính xác, bowl insert 8–12f tùy cue | Bát/vải contact, cozy pluck thử; hold nhận ra gag | art-04-01 pair + art-04-02; ưu tiên match đã báo cáo. |
-| TR-08 S04c → S05a | Sofa settled → night glass → morning café glass → exterior | Graphic match CUT, 2–3 shot; nếu yếu dùng cut tương phản | Mưa lùi, khoảng phân ngày, motif sáng trên hình mới | Hai insert kính cùng hình dạng; gen mới nếu cần, không giả bình minh trong cùng căn hộ. |
-| TR-09 S05a → b | Leo/cửa → interior two-shot | Door/cột matte 12–20f E-io, chỉ sau greeting | Chuông tại cửa, AMB mở gần; không che voice Leo | MF-05A + café; matte/plate nối cần kiểm; cut theo chuông nếu wipe sai trục. |
-| TR-10 S05b cup → apology | Two-shot → inset tách → Cap/2shot | 8–12f mở/thu, hold reaction | Gốm/wood dứt trước xin lỗi; MUS-04 giảm | Cup handoff/insert, không duplicate cốc. |
+| TR-07 S04a → b | ENV-TR-03: búi tóc doorway → sofa cùng điểm hình | Graphic match CUT, reveal/settle 1–2 s thử | Mưa, bát/vải; hold nhận ra gag | Cặp ART-04-01; không morph. |
+| TR-08 S04c → S05a | ENV-TR-04: sofa → kính đêm → kính café sáng → exterior | 3–5 s shot chain có camera lead/arrival | Mưa lùi, phân ngày, morning sound + motif | §5.8/6.2e; gen matched inserts nếu thiếu. |
+| TR-09 S05a → b | ENV-TR-05: Leo/cửa → threshold → interior establish → bàn | 2–3 s spatial threshold crossing | Chuông đúng ngưỡng cửa, street→café perspective | §5.8/6.2e; không chuông + static jump. |
+| TR-10 S05b coffee → apology | Two-shot → góc theo mắt Gemma xuống tách → reverse gần Gemma | Cut trong khoảng ngắt trước “Wait”, giữ Gemma qua câu đáp của Cap | Thoại gốc và room tone nhẹ. Cap offscreen ở “Your usual” | Hai plate POV / reaction; cắt khỏi layout proof PROOF-COFFEE trong candidate. |
 | TR-11 S05b → c | Cap hỏi → Gemma reverse | Eyeline CUT, pose vui→dịu | Lời đáp tự nhiên, CK-01/02 stable | Reverse art-05-01; không bắt buộc flashback. |
 | TR-12 S05c → d | Gemma reverse → mở two-shot tay lấy máy | 10–16f expansion hoặc CUT theo tay | Sau “pretty chill”, pickup MUS-05 sau câu chuyển | Phone-turn anchor, giữ hai tách. |
 | TR-13 S05d → S06a | Two-shot → phone presentation | Match on action CUT, insert tách nếu cần 8–10f | Tách contact, note nhịp giờ lẻ | ART-06-01; không cắt lặp vì đổi mã beat. |
 | TR-14 S06a → b | Setup thu trái → phone inset phải → rows scroll | 10–16f E-out; UI travel 8–18f theo ngón | Tick nhóm hàng, score tăng mật độ rồi stop | Page + phone-action-sheet; screen quadrilateral và matte tay. |
 | TR-15 S06b → c | Scroll stop → Cap reads → looks up → Gemma split | CUT reset; reveal 8–12f E-out sau câu hỏi | MUS-06 OFF; hold 0,8–1,2s thử trước câu; 1–2s aftermath theo take | Cap hero/acting sheet, Gemma sheet, không morph. |
-| TR-16 S06d → S07a | Deal two-shot → Art Exhibit row → gallery sign/name → arrival | Graphic match CUT, insert ngắn 8–18f nếu cần | Chờ Deal dứt; street steps J-cut, MUS-07 pickup | Phone UI editable; gallery exterior sign neutral, không CLOSED trước reveal. |
+| TR-16 S06d → S07a | ENV-TR-06: Deal → row → travel montage → tên gallery → arrival | 2,5–4 s; cuts theo action/phrase | Street J-cut, footsteps, musical bridge | §5.8/6.2e; tên trung tính, không CLOSED. |
 | TR-17 S07a → b | Arrival → halt → sign | CUT theo chân dừng; sign inset 6–12f | Heel check, score stop/suspension | ART-07-01, chữ biển layer riêng; đủ đọc. |
 | TR-18 S07b reaction | Sign + Gemma → cô kiểm lịch | Inset shift/collapse 8–12f, settle | Room tone/phố; OFF hoặc sparse note, không fail buzzer | Gemma phone plate; giữ vỏ máy/pose. |
-| TR-19 S07b → c | Gemma hụt → Cap nghe → nhìn qua đường | Eyeline CUT, giữ phát hiện trước reveal | Market xa J-cut, không lộ lời người | Cap considers/across-street; perspective audio. |
-| TR-20 S07c → S08a | Cap eyeline → OTS street → wide chợ | Inset mở trong 0,86 s và giữ tổng 3,00 s sau “What?” | Ambience mở xa→gần, MUS-08 phrase; chuyển wide trước lời nhận ra chợ | Approved market across-street; inset dưới vùng mặt Cap. |
-| TR-21 S08a → b | Wide → cờ → đồ → mắt Gemma → quai Cap | Rhythmic montage 2–4 điểm cắt theo phrase; panel 8–12f | Cờ/chợ, score nhịp, ceramic sync; giảm trước thoại | art-08-01-page và inserts; không bắt buộc hết ô. |
+| TR-19 S07b → c | ENV-TR-07A: Gemma hụt → Cap nghe → eye-line | Eyeline CUT, giữ phát hiện trước reveal | Market xa J-cut | Cap considers/across-street; §5.8. |
+| TR-20 S07c → S08a | ENV-TR-07A: Cap → inset chợ → wide across-street | Giữ inset tổng 3 s sau What? như candidate holds, mở wide trước thoại | Âm chợ xa, MUS-08 anticipation | §5.8; đây là phát hiện, chưa đi qua đường. |
+| TR-21 S08a → b | ENV-TR-07B: sau đồng ý → approach/crossing → market entry → interior wide → montage | 3–5 s approach/arrival thử, montage tiếp theo | Âm chợ từ xa đến gần, discovery phrase mở đầy đủ | §5.8/6.2e; không across-street → mug trực tiếp. |
 | TR-22 S08b → c | Quai → Gemma eyeline → poster → print acquired | Inset replacement 8–14f, graphic match giấy CUT | Gốm tail, giấy, discovery accent; CK-01 stable | art-08-02 print page/hero; match cùng bản in. |
-| TR-23 S08c → S09a | Rời quầy → foreground cột/giấy → phố | Occlusion wipe 12–20f hoặc motivated CUT | AMB chợ L-cut rồi phố, score chuyển MAIN | Matte quầy/cột nếu cần; cuộn poster đúng tay. |
+| TR-23 S08c → S09a | ENV-TR-08: rời quầy → exit threshold → occluder → phố | 1,5–3 s tracking/occlusion | Market L-cut, street steps, MAIN bridge | §5.8/6.2e; không static jump. |
 | TR-24 S09a → b → c | Walking → phone inset → pocket action → shared | 3,00 s chia 0,86 / 1,20 / 0,94 s; giữ khung qua lúc buông tay | Cloth sync nếu có take; two-shot ổn định trước lời bỏ lịch | ART-09-01 sheet, ba pose giữ cùng một miệng túi. |
 | TR-25 S09c gag | Shared CK-05 → reaction → shared payoff | Pose CUT hoặc 8–12f reaction panel sau CK | Khoảng trống ở punchline; motif quay lại sau laugh | ART-09-02, giữ cuộn giấy và hướng đi. |
 | TR-26 S09c → d | Two-shot → rear wide | Hard reset CUT hoặc pullback nhẹ có layer thật | Phố và MAIN cadence; 2,5–3,5s thử sau thoại | Rear wide, giữ dư âm độc lập chapter transition. |
-| TR-27 Story → Notebook | Wide → Polaroid → đặt trang | Scale/reframe + paper settle 18–30f E-io | Photo/paper + NB motif; 2,80s ổn định thử | Tách ảnh, khung Polaroid, tape, page; không zoom mặt. |
+| TR-27 Story → Notebook | ENV-TR-09: wide → Polaroid → đặt trang | 2–3 s whole sequence, layer animation | Photo/paper + NB motif; 2,80 s settle sau chuyển | §5.8/6.2e; không lặp ở TR-26. |
 | TR-28 Notebook item boundary | Current card → next card | Paper slide/turn 10–18f E-out | Paper rất nhẹ/không âm; sau cửa sổ đọc | TPL-02, chữ vector; không làm nhỏ font. |
 | TR-29 Notebook → Listen Again | Close page → headphone/listening layout | Page matte 15–26f E-io | Tag dứt trước mẫu đầu | TPL-03 + paper/headphone asset. |
 | TR-30 Listen pass switch | Clean layout → transcript sheet | Sheet reveal 10–16f E-out | One tag ngoài mẫu; giữ gap >3s | TPL-03 text editable, không transcript sớm. |
@@ -710,10 +752,122 @@ Mỗi dòng là direction thực thi, không phải timecode đã đo hoặc pre
 | TR-32 Recall item reveal/next | Question hold → answer → next card | 6–10f peel tại cue, 10–16f turn giữa mục | Không tick countdown; giữ đáp án sau voice | TPL-04, không lấy transition từ response. |
 | TR-33 Recall → Your Turn | Recall panel → Gemma POV | Expansion 15–24f E-io | Room tone café; settle 2,4s trước câu hỏi | MF-10/TPL-05; không morph/flip mặt. |
 | TR-34 Your Turn → Summary | POV → completed Notebook | Paper reframe 15–24f | Motif NB sau mẫu + hold | TPL-06, toàn bộ chữ ổn định trước 22s. |
-| TR-35 Summary → Closure | Complete page → close book → café | Paper/graphic match 15–24f | Paper cue/MAIN reprise; voice sau settle | TPL-07; không chuyển sớm khỏi Summary. |
+| TR-35 Summary → Closure | ENV-TR-10: page → book cover → café wide/closure | 1,5–2,5 s physical paper-to-world | Paper + MAIN reprise; voice sau settle | §5.8/6.2e; không trừ thời gian đọc Summary. |
 | TR-36 Closure → End Screen | Farewell → booklet + native zone | Booklet entry 10–16f, kết tĩnh | Musical cadence tự nhiên; giữ 12s thử | TPL-08, kiểm native zone Studio. |
 
 **Cue implementation fields:** mỗi TR ghi actual `start_frame`, `end_frame`, outgoing/incoming source + crop, z-order/matte, curve, sound cue ID, voice/CK guard, settle start/end, output preview và trạng thái. Mốc trong §8 là baseline; không copy timestamp cũ vào revision khi voice/cut thay. Kiểm transition đầu/giữa/cuối và không có flash đen/gutter hở, lớp sai hoặc méo ảnh. Với J/L-cut ghi riêng audio in/out, không trộn hai thoại đối kháng. Với chuyển ngày phải đọc được thời gian/không gian mới. Với chuyển chương, đếm cửa sổ học sau settle.
+
+### 5.8. Cinematic Environment Transition Director's Beat Sheet — v2.15 (normative)
+
+**Đây là sequence direction, không phải danh sách effect.** Các mốc sau tính tương đối từ lúc beat cũ đã hoàn tất, tại 30 fps. Hold diễn xuất, thời gian đọc và tự nói đứng ngoài các cửa sổ chuyển cảnh này. Dùng timeline thực tế để khóa frame; không ép tổng runtime. Mỗi sequence có shot chain, điểm nối và sound bridge độc lập. Chỉ ENV-TR-01/02 là opening candidate A/B; ENV-TR-03 bảo vệ gag match cut; ưu tiên 04/05/06/07/08. Các cửa sổ là điểm bắt đầu để dựng, không phải quota hoặc kết quả đo.
+
+| ENV ID | TR liên kết | Mục tiêu điện ảnh | Cửa sổ thử | Job |
+|---|---|---|---|---|
+| ENV-TR-01 | TR-01 | Đi từ khu phố đến đúng căn hộ | 3–4 s | ENV01 |
+| ENV-TR-02 | TR-04/05 | Hai địa điểm cùng thời gian; liên kết bằng tin nhắn | 1–2 s sau ping/thoại tò mò | ENV02 |
+| ENV-TR-03 | TR-06/07 | Ellipsis hài từ đồ đi chơi sang đồ ngủ | 1–2 s nhận ra gag | ENV03 |
+| ENV-TR-04 | TR-08 | Cảm nhận hết đêm và bắt đầu sáng thứ Bảy | 3–5 s | ENV04 |
+| ENV-TR-05 | TR-09 | Cảm giác đi qua cửa vào quán | 2–3 s | ENV05 |
+| ENV-TR-06 | TR-16 | Rời bàn, đi phố, đến gallery | 2,5–4 s | ENV06 |
+| ENV-TR-07A/B | TR-19–21 | Phát hiện từ xa → quyết định → thực sự đến chợ | A: giữ 3 s inset như bản holds; B: 3–5 s sau đồng ý | ENV07 |
+| ENV-TR-08 | TR-23 | Rời không gian chợ ra vỉa hè | 1,5–3 s | ENV08 |
+| ENV-TR-09 | TR-26/27 | Truyện thành ký ức trong sổ | 2–3 s sau wide hold | ENV09 |
+| ENV-TR-10 | TR-35 | Sổ đóng, quay lại thế giới café | 1,5–2,5 s sau Summary | ENV10 |
+
+#### ENV-TR-01 · Street → apartment (Opening A/B)
+
+- **Departure (0–1,1 s):** street wide, chiều thứ Sáu; camera track/push tới mặt tiền tòa nhà. Gần: cột/cành cây; giữa: mặt tiền; xa: skyline. Giữ hướng dịch chuyển và đường chân trời. Không zoom một ảnh phố tùy ý để giả bay xuyên nhà.
+- **Passage (1,1–2,5 s):** match vào một ô cửa sổ có hình học và ánh sáng khớp nội thất; cận khung cửa chiếm khung, dùng che khuất ở cột/khung cửa để đổi shot nếu địa hình không cho camera liên tục. Không giả camera xuyên kính nếu phản xạ/hình học không hỗ trợ.
+- **Arrival (2,5–3,5 s):** mở không gian phòng và reveal Gemma chuẩn bị theo shot D. City L-cut giảm sáng âm và độ gần; room tone vào trước khi montage bắt đầu. Nhạc GEM pickup nối đúng downbeat. Giữ approved D riêng, không thay baseline trước khi Owner duyệt.
+
+#### ENV-TR-02 · Gemma → Cap (Opening A/B)
+
+- Kết “Huh? A text?” theo take. Giữ Gemma và phone inset, ping đã cắt BGM; keyboard J-cut khoảng 0,2–0,4 s trước hình Cap. Panel Cap mở ở vùng phải, ánh sáng lạnh hơn có nguồn từ màn hình; Gemma thu về trái, rồi panel Cap mở rộng chiếm canvas trong 0,5–0,8 s. Giữ mặt khỏi đường viền.
+- Laptop error là điểm nhìn đến, settle rồi vào lời Cap. Hai không gian khác nhau cùng tồn tại; không tạo montage đi đường giả. TR-05 vẫn giữ call/split continuity và CK-03/04. Không thay thoại hoặc UI call đã duyệt; giữ A/B.
+
+#### ENV-TR-03 · Doorway → sofa — bảo vệ comedic ellipsis
+
+- Gemma hạ máy, nhìn sofa, giữ nhận ra ý tưởng. Match chính xác vị trí mắt/búi tóc giữa pose đi chơi và pose đồ ngủ. Cắt cứng tại hình neo, đổi ánh sáng và trang phục tức thì để gag có lực; không dissolve/morph mặt. Hơi mì, mưa, ánh TV có nguồn.
+- Giữ hình sau cut 1–2 s thử cho khán giả đọc sự thay đổi. Mưa bắt đầu ở kính đêm, bát/vải đúng contact, pluck ấm chỉ sau khi gag đọc được. Đây là hard cut có ý đồ, không bắt buộc thêm travel shot. Giữ kết quả approved nếu bản A/B mới không vượt chất lượng.
+
+#### ENV-TR-04 · Friday night → Saturday morning (PRIORITY)
+
+**Hero transition: time ellipsis bằng graphic/light match, không fade ảnh sofa sang café.**
+
+| Relative time thử | Shot / camera | Sound / score |
+|---|---|---|
+| 0–0,9 s | Sau câu và hold đã đủ, chuyển điểm nhìn Gemma → cửa kính trong cùng phòng; pan nhẹ có lớp hoặc cắt gần theo hướng ánh sáng. | TV lùi, mưa nổi rõ; motif cozy kết phrase. |
+| 0,9–1,8 s | Cận kính đêm, mullion ở khoảng 55–65% W; giọt mưa trượt có mask kính, ánh phố phía sau chuyển rất nhẹ. | Mưa gần, room tone lùi. |
+| 1,8 s | Graphic match cứng vào mullion và highlight kính café sáng; khác rõ màu, kiến trúc và thời gian. Không morph hai địa điểm. | Mưa kết/fade trước cut, ngắt ngắn có chủ ý; âm sáng vào trên hình mới. |
+| 1,8–2,6 s | Kính sáng, phản xạ phố/nắng có nguồn; mở cỡ cảnh theo cùng trục. | Morning street J/lead rất ngắn hoặc vào cùng hình, không kéo mưa qua sáng. |
+| 2,6–4,0 s | Pull-back/multiplane reveal mặt tiền café; giữ arrival wide và nhận diện Leo/Gemma. | MAIN morning phrase vào, ambience phố sáng. |
+
+**Điều kiện:** matched window pair khóa vị trí mullion và highlight, nhưng người xem không hiểu nhầm hai cửa sổ cùng nhà. Gen wide/cận đồng bộ, không scale quá mức từ một crop. Nếu match không đạt, dùng sequence cận kính đêm → exterior morning wide với tương phản ánh sáng và sound ellipsis; vẫn phải có departure/arrival và A/B đạt, không chỉ bỏ shot trung gian. Leo thoại sau settle và khi có take.
+
+**Shot chain cập nhật theo Owner sau C.** Dùng phiên bản có đủ hai nhịp ngoại cảnh. Kết câu trên sofa, hướng nhìn về kính và để tiếng mưa rút. Sau đó cắt sang **mặt trời vừa lên qua mái nhà**, giữ khoảng thử 1,60 s để sáng thứ Bảy tự đọc được. Tiếp theo mở **toàn khu phố**, giữ khoảng thử 2,30 s để nhận diện dãy nhà, mặt đường còn ẩm và quán nằm ở trung cảnh. Sau khi phố đã đọc được mới cắt về mặt tiền và nhân vật. Cầu từ mưa sang không khí sáng dẫn qua ba cỡ cảnh. So với A/B/C trước khi đưa vào timeline. [Clip D](../owner-review/pacing-pass/environment-v2.15/ENV04-D-v215-sunrise-neighborhood-cafe.mp4)
+
+#### ENV-TR-05 · Café exterior → interior (PRIORITY)
+
+**Hero transition: threshold crossing.** Chốt sơ đồ sidewalk → cửa Leo → lối trong → bàn Cap; cửa mở hướng nào, window light từ đâu; giữ mặt Leo khi chào. Không dịch ảnh two-shot nguyên khối để giả camera.
+
+| Relative time thử | Shot / camera | Sound / score |
+|---|---|---|
+| 0–0,6 s | Sau greeting, wide/medium ngoài cửa: Gemma vào hướng đã khóa, camera track/push tới khung cửa. | Bước chân, cửa có tiếng tay/cửa nếu thấy hành động. |
+| 0,6–1,3 s | Threshold plate: cạnh cửa/cột ở near plane lướt qua; interior thấy qua aperture. Che kín khung ở điểm đổi plate, giữ sign vận tốc camera. | Chuông đúng khi cửa mở/qua ngưỡng; street giảm clarity. |
+| 1,3–2,2 s | Khung cửa rời canvas, interior establishing nhìn từ lối vào, hướng ánh sáng khớp exterior. Reveal bàn Cap trong depth. | Café room bed mở từ xa đến gần, decay chuông tự nhiên. |
+| 2,2–2,8 s | Match eyeline/động tác hoặc cut có continuity vào café two-shot; settle trước “Morning!”. | MAIN acoustic nối phrase; tách chỉ khi chạm thật. |
+
+**Compositing:** foreground door jamb/matte + clean threshold + interior plate overscan; near chuyển nhiều nhất, far ít nhất; che plate swap đủ kín, không flash đen/gutter, không lặp Gemma/Leo. Nếu không thể giữ phối cảnh liên tục, dựng 3-shot action bridge (tay mở cửa → interior nhìn từ cửa → bàn) thay vì giả wipe. Bắt buộc có passage và arrival; không chấp nhận chuông + static jump.
+
+#### ENV-TR-06 · Café → gallery (PRIORITY)
+
+**Hero transition: travel ellipsis bằng nhịp nhạc.** Sau “Deal” và hold phản ứng, dùng đoạn ngắn không thoại để đưa khán giả từ kế hoạch đến địa điểm thật.
+
+| Relative time thử | Shot / camera | Sound / score |
+|---|---|---|
+| 0–0,5 s | Phone insert, Art Exhibit row ở điểm neo; ngón đã settle. | Cup/café tail, MAIN travel pickup. |
+| 0,5–1,3 s | Low-angle hai đôi giày bước trên sidewalk (SAT-OUT), 2–3 pose đúng hướng; cut on step, không trượt bàn chân. | Street J-cut, bước đúng contact; nhạc nhịp nhẹ. |
+| 1,3–2,2 s | Lateral track qua kiến trúc/vật tiền cảnh, silhouette hoặc reflected pedestrians nếu có staging hợp. | Cùng phrase, ambience phố liên tục. |
+| 2,2–2,8 s | Biển tên gallery trung tính, graphic match màu/shape hoặc vị trí với row. Không lộ CLOSED. | Musical phrase dẫn vào arrival. |
+| 2,8–3,5 s | Arrival wide đúng trục cửa và hướng Gemma dẫn; settle trước “Here we are!”. | Nhạc giữ đà cho TR-17, dừng theo chân khựng; không dừng sớm spoil gag. |
+
+Không cần mô tả cả hành trình; 2–3 insert có động cơ + arrival là đủ nếu đọc rõ. Nếu graphic match gượng, giữ phone → bước → phố → arrival; không bỏ luôn travel bridge. Cùng outfit, giày, hướng bước, ánh sáng tiến hợp lý. CLOSED chỉ hiện ở TR-17/18.
+
+#### ENV-TR-07A/B · Gallery → art market (PRIORITY, signature reveal)
+
+**Tách hai sự kiện:** A = nhìn thấy bên kia đường; B = quyết định và di chuyển đến đó. Không rút 3 s hold Owner vừa yêu cầu thành tốc độ effect; không cho nhân vật đã ở chợ trong lời mời.
+
+**A · Discovery.** Cap nghe âm chợ xa, eyes shift, “Hey. Look across the street.” → “What?” → mở inset market dưới vùng mặt Cap (~0,7–0,86 s tùy bản thử), tổng 3 s kể từ onset. Giữ source đúng trục từ cửa gallery: foreground vai/cửa, roadway ở giữa, chợ phía đối diện. Mở rộng ra OTS wide, không stretch inset; giữ dialogue “Oh! Is that an art market?” / “Want to take a look?” / “...It's not on the list.” / “I noticed.” / “Okay, let's go!” trong trạng thái **chưa đi qua đường**, có reaction theo take. Âm chợ vẫn là distant perspective; nhạc anticipation không đạt đỉnh trước quyết định.
+
+**B · Approach & arrival (sau “Okay, let's go!” và phản ứng).**
+
+| Relative time thử | Shot / camera | Sound / score |
+|---|---|---|
+| 0–0,7 s | Hai người chuyển hướng khỏi cửa; cut trên bước đầu hoặc shoulder turn nếu pose hợp. | Bước chân, MUS-08 pickup. |
+| 0,7–1,7 s | Crossing ellipsis bằng low-angle sidewalk/đường, hoặc wide qua vai có điểm sang đường an toàn và screen direction rõ; không cần mô phỏng walk cycle. | Street ambience giữa hai điểm, chợ rõ dần. |
+| 1,7–2,8 s | Approach từ lối vào chợ: canopy/cờ và cạnh sạp gần máy, near/mid/far track/push, giữ trục và layout nhất quán với wide xa. | Distant→near market crossfade theo distance, mở nhạc discovery. |
+| 2,8–3,8 s | Entry qua mép sạp/cột che một phần khung, reveal interior wide đầy màu, nhận ra đã đến; giữ một nhịp nhìn trước montage. | Âm chợ gần, cloth flutter cục bộ, MAIN/discovery đạt phrase peak. |
+
+Sau arrival mới dựng TR-21 montage flags/crafts → Gemma → Cap pottery. Không zoom wide bên kia đường tới mức biến thành interior giả; cần plate entry/interior riêng. Nếu continuity camera không đạt, 3-shot approach ellipsis rõ hướng và entry wide vẫn được, không dùng inset lâu rồi nhảy sang cốc. Đừng làm âm market near ngay khi Cap còn đứng bên gallery; không đưa phương tiện qua nhân vật hoặc tạo hướng đi nguy hiểm chỉ để làm wipe.
+
+#### ENV-TR-08 · Market → street (PRIORITY)
+
+- **Departure 0–0,6 s:** sau poster-acquired và câu chốt S08c, wide/medium rời quầy, cuộn giấy bên tay trái Gemma, phone bên phải nếu đã thiết lập; xác định lối ra và hướng bước theo layout. Không đảo screen direction tùy tiện.
+- **Passage 0,6–1,5 s:** camera lateral track theo hướng hai người, cột hoặc vải treo sát máy qua foreground; mask che đủ vùng đổi cảnh, đổi plate phía sau khi full occlusion, giữ cùng sign vận tốc. Không dùng poster roll nhỏ để che toàn màn hình nếu phối cảnh vô lý. Nếu không có vật che đủ, dựng exit threshold → sidewalk bằng action match và sound bridge, không cắt từ quầy gốm thẳng ra phố.
+- **Arrival 1,5–2,5 s:** reveal sidewalk, market ở phía sau/rìa đúng geography, đi cùng hướng với poster roll. Near crowd lùi thành distant, bước chân và phố tiếp quản; MAIN reprise bắt đầu phrase, giữ trước câu hỏi của Cap. TR-24 cất máy vẫn giữ 3,00 s như bản holds, không rút để bù transition.
+
+#### ENV-TR-09 · Story → Notebook (TR-27, không nhân đôi TR-26)
+
+- Giữ wide kết và tiếng cười đã lắng theo TR-26 (2,5–3,5 s thử riêng). Sau khi truyện kết, 0–0,7 s: crop/reframe toàn wide thành ảnh in có viền Polaroid, không làm mất silhouette; nền phố chuyển thành giấy ở vùng ngoài ảnh, không dissolve nhân vật.
+- 0,7–1,7 s: ảnh đi vào trang scrapbook theo quỹ đạo ngắn, có shadow tiếp xúc đúng layer; tape/page settle 1,7–2,5 s. Paper Foley đúng contact, MAIN cadence chuyển NB variation. Ảnh là lớp rời; chữ vector hiện theo logic TPL-02, không bake.
+- Giữ 2,80 s từ lúc trang ổn định trước lời học. Không biến thành inset template mới trượt toàn trang; phải thấy liên kết cùng bức ảnh story. Không làm ảnh kết trở thành CTA sớm.
+
+#### ENV-TR-10 · Summary → café closure (TR-35)
+
+- Sau đủ 22 s Summary **đã ổn định**, 0–0,8 s: nhìn trang hoàn chỉnh rồi cover/page fold theo trục gáy, dùng vật liệu giấy đúng brand. Không xoay chữ hoặc warp text đang đọc.
+- 0,8–1,6 s: cover/cream paper matte che điểm đổi plate; nối vào bàn café hoặc motif vật lý của café đã duyệt, match màu/ánh sáng và chiều chuyển. 1,6–2,2 s: reveal closure shot, settle trước giọng chào. Paper tail → café room tone, MAIN reprise; không thêm CTA vào lúc học. TPL-08 vẫn giữ 12 s và native zone riêng.
+
+**Director's review:** mỗi ENV phải xem với ít nhất 2 s hình/âm trước và sau (hoặc đủ toàn lượt thoại liền kề); không đánh giá chỉ effect lẻ. Nếu ENV-TR-04/05/06/07/08 vẫn giống slideshow ở playback 1x, reject và sửa staging/source/camera thay vì kéo duration. Các hard cut purposeful như match tóc, deadpan, eye-line không bị cấm.
 
 ## 6. Đối chiếu artwork và năng lực dựng
 
@@ -736,7 +890,7 @@ Mỗi dòng là direction thực thi, không phải timecode đã đo hoặc pre
 
 - **S04a–c · Artwork.** Khung hạ máy với vai chùng, kính đêm cùng phối cảnh, cặp pose match búi tóc, bát mì đặt thấp, Gemma cười rồi thả lỏng. `MF-04/04B` dùng làm ref. Hơi bát và ánh TV cần mask đúng vùng nếu chuyển động độc lập.
 - **S05a–d · Artwork.** Two-shot Cap đẩy tách; insert tách qua mặt bàn; reverse Gemma kể với biểu cảm thay đổi; Cap cười nhẹ và pose với tay lấy máy. Dùng khung tóc tối thứ Sáu đã có để thử inset, kiểm phần tóc còn đọc được.
-- **S06a–d · Artwork.** Trang 5 panel đã nhận và dựng thử. Ba nguồn chờ duyệt gồm [cận Cap ngước mắt](../owner-review/pacing-pass/art-06-02-cap-looks-up.png) (nguồn 1672 × 941 px, kiểm độ nét khi dựng 1080p), [sheet bốn trạng thái của Cap](../owner-review/pacing-pass/art-06-02-cap-acting-sheet.png) và [sheet ba trạng thái cuộn checklist](../owner-review/pacing-pass/art-06-01-phone-action-sheet.png). Giữ checklist trên lớp riêng để khớp nhịp tay. Trước khi dựng, đối footage thử và các ảnh hiện có với beat ở §6.2c–d, kiểm registration giữa cận và sheet, rồi chốt những insert còn cần.
+- **S06a–d · Artwork.** Trang 5 panel đã nhận và dựng thử. Ba nguồn chờ duyệt gồm [cận Cap ngước mắt](../owner-review/pacing-pass/VA-287_art-06-02-cap-looks-up.png) (nguồn 1672 × 941 px, kiểm độ nét khi dựng 1080p), [sheet bốn trạng thái của Cap](../owner-review/pacing-pass/art-06-02-cap-acting-sheet.png) và [sheet ba trạng thái cuộn checklist](../owner-review/pacing-pass/art-06-01-phone-action-sheet.png). Giữ checklist trên lớp riêng để khớp nhịp tay. Trước khi dựng, đối footage thử và các ảnh hiện có với beat ở §6.2c–d, kiểm registration giữa cận và sheet, rồi chốt những insert còn cần.
 - **S07a–c · Artwork.** Hai trạng thái bước/dừng, insert biển đóng cùng góc cửa, Gemma hụt hẫng nhìn điện thoại, Cap nghe rồi nhìn sang phố. Biển cần để lớp chữ riêng nếu bảng gốc không rõ.
 - **S08a–c · Artwork.** Reveal qua đường, Cap ở quầy gốm, cận tay và quai, reverse Gemma trêu, insert poster và hai trạng thái trước/sau khi mua. `MF-08A/B` là ref bố cục và bản in.
 - **S09a–d · Artwork.** Cặp pose tay + điện thoại trước/sau khi cất, miệng túi và lớp che nếu cần; two-shot có cuộn bản in, wide lưng hai người. `MF-09` là nguồn tham chiếu quần áo và phố.
@@ -830,7 +984,7 @@ panel 05 — PAYOFF. Matching café reverse on Gemma. She looks down at the same
 #### Prompt ART-06-02 · S06c–d · Deadpan và câu đáp của Gemma
 
 - **Ảnh đính kèm.** [BP-14 · chuẩn mỹ thuật bắt buộc](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) · [MF-06](../assets/images/MF-06_cafe-overplanned.jpg) (master cảnh) · [MF-05](../assets/images/MF-05_cafe-reunion.jpg) · [Gemma dossier](../../../Channel/characters/gemma/dossier/gemma_dossier_main.jpg) · [Gemma SAT-OUT](../../../Channel/characters/gemma/outfits/gemma_outfit_sat-out.jpg) · [Cap dossier](../../../Channel/characters/cap/dossier/cap_dossier_main.jpg) · [Cap SAT-OUT](../../../Channel/characters/cap/outfits/cap_outfit_sat-out.jpg).
-- **Reference nối cảnh.** Đính kèm [trang ART-06-PAGE](../assets/images/final-pacing/art-06-page-overplanned-saturday.png) và [panel Cap ngước mắt](../assets/images/final-pacing/art-06-page-p04-cap-up.png). Khóa trục bàn và vỏ máy bằng `art-06-01-phone-turn.png` khi đã chốt.
+- **Reference nối cảnh.** Đính kèm [trang ART-06-PAGE](../assets/images/final-pacing/art-06-page-overplanned-saturday.png) và [panel Cap ngước mắt](../assets/images/final-pacing/art-06-page-p04-cap-up.png). Khóa trục bàn và vỏ máy bằng `VA-286_art-06-01-phone-turn.png` khi đã chốt.
 
 ```text
 PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
@@ -880,7 +1034,7 @@ DERIVED PLATES / ACTING STATES — retain these filenames after extraction or ed
 art-06-02-cap-reads.png
 Cap medium close-up near eye level. Chin neutral, eyes lowered behind his rectangular glasses toward Gemma's phone. Mouth relaxed closed. Keep the unobtrusive café window and seat as stable spatial anchors.
 
-art-06-02-cap-looks-up.png
+VA-287_art-06-02-cap-looks-up.png
 Match cap-reads exactly for camera and shoulders. Cap has lifted just his eye-line toward Gemma and slightly raised his chin. A still, open-eyed, straight-faced read for the silent beat before the question. Mouth closed. No eye roll.
 
 art-06-02-cap-breathe.png
@@ -924,7 +1078,7 @@ Match exhibit-two-shot exactly for camera, lighting and table. Cap gives a tiny 
 #### Prompt ART-06-01 · S06a–b · Điện thoại và checklist
 
 - **Ảnh đính kèm.** [BP-14 · chuẩn mỹ thuật bắt buộc](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) · [MF-06](../assets/images/MF-06_cafe-overplanned.jpg) (master cảnh) · [MF-05](../assets/images/MF-05_cafe-reunion.jpg) · [Gemma dossier](../../../Channel/characters/gemma/dossier/gemma_dossier_main.jpg) · [Gemma SAT-OUT](../../../Channel/characters/gemma/outfits/gemma_outfit_sat-out.jpg) · [Cap dossier](../../../Channel/characters/cap/dossier/cap_dossier_main.jpg) · [Cap SAT-OUT](../../../Channel/characters/cap/outfits/cap_outfit_sat-out.jpg).
-- **Reference nối cảnh.** Đính kèm [trang ART-06-PAGE](../assets/images/final-pacing/art-06-page-overplanned-saturday.png) và [panel điện thoại](../assets/images/final-pacing/art-06-page-p02-phone.png). Dùng `art-06-01-phone-turn.png` làm ref vỏ máy cho các insert và S07/S09.
+- **Reference nối cảnh.** Đính kèm [trang ART-06-PAGE](../assets/images/final-pacing/art-06-page-overplanned-saturday.png) và [panel điện thoại](../assets/images/final-pacing/art-06-page-p02-phone.png). Dùng `VA-286_art-06-01-phone-turn.png` làm ref vỏ máy cho các insert và S07/S09.
 
 ```text
 PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
@@ -961,14 +1115,14 @@ SCENE DIRECTION — SETUP AND ESCALATION
 Gemma proudly presents her plan; Cap sets his coffee down and tracks the expanding checklist. Gemma screen-left, Cap screen-right. The plan is on the same muted plum smartphone used in S07 and S09. Keep all four screen corners trackable, no baked UI or glare across the usable plane. Capture distinct ready/action/settled poses, not repeated talking portraits. The edit will reveal the phone insert, scroll rows and stop movement before the deadpan.
 
 OUTPUT JOBS — SETUP AND ACTION
-A — HERO_PLATE: art-06-01-phone-turn.png, matched to panel 01, full-width two-shot. Retain a safe left-side crop with both faces and the phone; generate fresh if the received setup crop lacks resolution or clear action.
+A — HERO_PLATE: VA-286_art-06-01-phone-turn.png, matched to panel 01, full-width two-shot. Retain a safe left-side crop with both faces and the phone; generate fresh if the received setup crop lacks resolution or clear action.
 B — ACTING_SHEET: art-06-01-phone-action-sheet.png, 3 equal cells in one row, same table-level phone angle: checklist-top (thumb ready), checklist-scroll (thumb travelling), checklist-stop (thumb settled). Use panel 02 as framing anchor. If the crop fails screen geometry or detail, generate checklist-top alone then controlled-edit the two later states with the exact phone corners. The phone UI scrolls independently in editing.
 C — COMIC_PAGE: art-06-01-cup-action-page.png, 2 cells: cup-before-contact and cup-contact. Only omit a pickup if the approved setup or existing insert visibly communicates the same action. Preserve Cap's cup and hand orientation.
 
 For each selected job, produce only its named source image. Do not render filenames, cell labels, dialogue, numbers, UI, watermarks or time-dependent effects. Comic pages use clean non-overlapping rectangular cells and even pale gutters; acting sheets use equal cells with identical camera, head scale, background and lighting, no printed borders or labels. Isolated plates are borderless. Preserve approximately 8% safety padding at the intended crop, reciprocal eye-lines and physically plausible hand-object contact. Work at the highest useful native resolution supported by the image tool; check actual crop pixel dimensions at final 1920 x 1080 display size. If an important crop is soft, cramped or misaligned, generate a dedicated high-resolution plate or controlled edit. Never claim upscaling restores lost detail. No skeletal animation, artificial mouth-flapping or forced repeated zooms. All timed layout, motion, dialogue, phone UI and Foley are added in editing.
 
 DERIVED PLATES / ACTING STATES — retain these filenames after extraction or editing
-art-06-01-phone-turn.png
+VA-286_art-06-01-phone-turn.png
 Eye-level medium two-shot. Gemma proudly rotates the phone toward Cap to show her careful schedule, screen low over the shared tabletop. Cap quietly sets his own cup down, then looks toward the screen. Keep her other hand clear and the two cups in their established positions.
 
 art-06-01-checklist-top.png
@@ -1025,15 +1179,15 @@ SCENE DIRECTION
 Treat the elaborate black-and-raspberry bun as the match point, with the hair silhouette, eye line and head center at the same coordinates and scale in the two 16:9 plates. The change in place, costume and mood reads on the cut. Keep the apartment's established décor, motivated lamps and window direction consistent. Preserve the right cheek star if that side of the face is visible on either side of the cut.
 
 OUTPUT JOBS — MATCH CUT
-A — HERO_PLATE: art-04-01-door-phone-down.png, full-frame 16:9. B — HERO_PLATE: art-04-01-sofa-bun-match.png, full-frame 16:9, generated with approved A attached. Match screen-space head and bun placement, not physical camera location. The locations and time change. C — CONTROLLED_EDIT: art-04-01-door-idea.png, same doorway frame as A, slight eye/shoulder lift before the cut. Use if the change of intention cannot be communicated by A and the next image.
+A — HERO_PLATE: VA-284_art-04-01-door-phone-down.png, full-frame 16:9. B — HERO_PLATE: VA-285_art-04-01-sofa-bun-match.png, full-frame 16:9, generated with approved A attached. Match screen-space head and bun placement, not physical camera location. The locations and time change. C — CONTROLLED_EDIT: art-04-01-door-idea.png, same doorway frame as A, slight eye/shoulder lift before the cut. Use if the change of intention cannot be communicated by A and the next image.
 
 For each selected job, produce only its named source image. Do not render filenames, cell labels, dialogue, numbers, UI, watermarks or time-dependent effects. Comic pages use clean non-overlapping rectangular cells and even pale gutters; acting sheets use equal cells with identical camera, head scale, background and lighting, no printed borders or labels. Isolated plates are borderless. Preserve approximately 8% safety padding at the intended crop, reciprocal eye-lines and physically plausible hand-object contact. Work at the highest useful native resolution supported by the image tool; check actual crop pixel dimensions at final 1920 x 1080 display size. If an important crop is soft, cramped or misaligned, generate a dedicated high-resolution plate or controlled edit. Never claim upscaling restores lost detail. No skeletal animation, artificial mouth-flapping or forced repeated zooms. All timed layout, motion, dialogue, phone UI and Foley are added in editing.
 
 DERIVED PLATES / ACTING STATES — retain these filenames after extraction or editing
-art-04-01-door-phone-down.png
+VA-284_art-04-01-door-phone-down.png
 Medium-wide oblique interior near the doorway. Gemma still wears her Friday going-out outfit. The call is over and the hand holding the phone has dropped, shoulders softly sag. She glances toward the sofa as a new idea begins, mouth relaxed. Keep the wet-window motif out of the focal area until the next beat.
 
-art-04-01-sofa-bun-match.png
+VA-285_art-04-01-sofa-bun-match.png
 Medium-wide from the TV side. Place Gemma's head, tilt and bun precisely on the match point from door-phone-down. She now wears her Friday home clothes and holds warm instant noodles on the sofa. Eyes pick up the screen with a small, surprised smile. Keep her elaborate hair from the going-out scene and leave the lower-left region free for inserts.
 
 ADDITIONAL DERIVED PLATE
@@ -1044,7 +1198,7 @@ Match door-phone-down; Gemma's gaze shifts toward the sofa, shoulders lift sligh
 #### Prompt ART-04-02 · S04b–c · Mưa, mì và thư thái
 
 - **Ảnh đính kèm.** [BP-14 · chuẩn mỹ thuật bắt buộc](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) · [MF-04B](../assets/images/MF-04B_gemma-sofa-fullbleed.jpg) (master cảnh) · [MF-04](../assets/images/MF-04_gemma-pajamas-rain.jpg) · [Gemma dossier](../../../Channel/characters/gemma/dossier/gemma_dossier_main.jpg) · [Gemma FRI-HOME](../../../Channel/characters/gemma/outfits/gemma_outfit_fri-home.jpg).
-- **Reference nối cảnh.** Đính `art-04-01-sofa-bun-match.png` để nối vị trí đầu, bát và sofa.
+- **Reference nối cảnh.** Đính `VA-285_art-04-01-sofa-bun-match.png` để nối vị trí đầu, bát và sofa.
 
 ```text
 PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
@@ -1177,7 +1331,7 @@ Same Cap reverse, a subtle smile prompted by the contrast of fancy hair and inst
 #### Prompt ART-07-01 · S07a–c · Gallery đóng cửa, Cap nhìn sang chợ
 
 - **Ảnh đính kèm.** [BP-14 · chuẩn mỹ thuật bắt buộc](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) · [MF-07](../assets/images/MF-07_closed-gallery.jpg) (master cảnh) · [MF-08A](../assets/images/MF-08A_market-discovery.jpg) · [MF-06](../assets/images/MF-06_cafe-overplanned.jpg) · [Gemma dossier](../../../Channel/characters/gemma/dossier/gemma_dossier_main.jpg) · [Gemma SAT-OUT](../../../Channel/characters/gemma/outfits/gemma_outfit_sat-out.jpg) · [Cap dossier](../../../Channel/characters/cap/dossier/cap_dossier_main.jpg) · [Cap SAT-OUT](../../../Channel/characters/cap/outfits/cap_outfit_sat-out.jpg).
-- **Reference nối cảnh.** Đính `art-06-01-phone-turn.png` để giữ vỏ máy.
+- **Reference nối cảnh.** Đính `VA-286_art-06-01-phone-turn.png` để giữ vỏ máy.
 
 ```text
 PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
@@ -1214,7 +1368,7 @@ SCENE DIRECTION
 Establish the shaded gallery wall, glass double door, doorway threshold and curb consistently. Gemma walks slightly ahead and Cap is half a step behind. They arrive from the same direction and stop facing the same door. Choose one visible crossing direction toward the sunlit opposite sidewalk and preserve it in the S08 reverse. Reserve the market until that reveal. Keep Gemma's plum phone from S06.
 
 OUTPUT JOBS — ARRIVAL AND CHANGE OF ATTENTION
-A — COMIC_PAGE: art-07-01-page.png, 4 cells: gallery-arrival (large wide), blank-sign-insert, gemma-reads-sign, cap-considers. Keep the market hidden. B — CONTROLLED_EDIT: gallery-halt from approved arrival crop or dedicated wide anchor; keep the feet and stopped weight shift. C — CONTROLLED_EDIT: cap-across-street from cap-considers. D — CONTROLLED_EDIT: art-07-01-gemma-checks-phone.png from gemma-reads-sign, now eyes down, phone raised. Allow the sign, reaction and phone check to accumulate before clearing the page.
+A — COMIC_PAGE: art-07-01-page.png, 4 cells: gallery-arrival (large wide), blank-sign-insert, gemma-reads-sign, cap-considers. Keep the market hidden. B — CONTROLLED_EDIT: gallery-halt from approved arrival crop or dedicated wide anchor; keep the feet and stopped weight shift. C — CONTROLLED_EDIT: cap-across-street from cap-considers. D — CONTROLLED_EDIT: VA-293_art-07-01-gemma-checks-phone.png from gemma-reads-sign, now eyes down, phone raised. Allow the sign, reaction and phone check to accumulate before clearing the page.
 
 For each selected job, produce only its named source image. Do not render filenames, cell labels, dialogue, numbers, UI, watermarks or time-dependent effects. Comic pages use clean non-overlapping rectangular cells and even pale gutters; acting sheets use equal cells with identical camera, head scale, background and lighting, no printed borders or labels. Isolated plates are borderless. Preserve approximately 8% safety padding at the intended crop, reciprocal eye-lines and physically plausible hand-object contact. Work at the highest useful native resolution supported by the image tool; check actual crop pixel dimensions at final 1920 x 1080 display size. If an important crop is soft, cramped or misaligned, generate a dedicated high-resolution plate or controlled edit. Never claim upscaling restores lost detail. No skeletal animation, artificial mouth-flapping or forced repeated zooms. All timed layout, motion, dialogue, phone UI and Foley are added in editing.
 
@@ -1222,30 +1376,30 @@ DERIVED PLATES / ACTING STATES — retain these filenames after extraction or ed
 art-07-01-gallery-arrival.png
 Street-level wide tracking-side composition, Gemma stepping ahead with light purpose and Cap following calmly. Door and sidewalk geometry are clearly introduced. Neither character has registered the closure.
 
-art-07-01-gallery-halt.png
+VA-292_art-07-01-gallery-halt.png
 Matched wide, same view. Gemma abruptly checks her step at the sign, weight still slightly forward. Cap stops naturally behind her. Keep the sign body in the same location and the eye-lines unambiguous.
 
 art-07-01-blank-sign-insert.png
 Gemma's close point of view of the door plaque, with blank matte dark-red sign face, visible mounting and readable perspective. Leave the face clean for the editor to add CLOSED FOR MAINTENANCE. Match door mullions and reflections from gallery-halt.
 
-art-07-01-gemma-reads-sign.png
+VA-294_art-07-01-gemma-reads-sign.png
 Eye-level close-up, focus on Gemma's eyes still on the sign, with her plum phone low in frame. Brows knit, shoulders fall and her breath gathers before “my whole list.” Keep the expression disappointed rather than furious. The same screen can be tracked.
 
 art-07-01-cap-considers.png
 Cap reverse with the door behind him. Holds Gemma's eye-line with mild sympathy, mouth closed, before he catches movement across the road.
 
-art-07-01-cap-across-street.png
+VA-295_art-07-01-cap-across-street.png
 Same reverse as cap-considers. Only head and eyes turn toward the crossing direction fixed in gallery-arrival. Small curious lift at “Hey.”, hand low if he gestures. Keep both his eyes and the future direction of the cut clear.
 
 ADDITIONAL DERIVED PLATE
-art-07-01-gemma-checks-phone.png
+VA-293_art-07-01-gemma-checks-phone.png
 Match Gemma's reverse. Now the eyes have moved down to the same plum phone, shoulders softened in disappointment. Keep enough screen surface for the editable checklist.
 ```
 
 #### Prompt ART-08-01 · S08a–b · Chợ mở ra và montage khám phá
 
 - **Ảnh đính kèm.** [BP-14 · chuẩn mỹ thuật bắt buộc](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) · [MF-08A](../assets/images/MF-08A_market-discovery.jpg) (master cảnh) · [MF-07](../assets/images/MF-07_closed-gallery.jpg) · [MF-08B](../assets/images/MF-08B_market-print-smile.jpg) · [Gemma dossier](../../../Channel/characters/gemma/dossier/gemma_dossier_main.jpg) · [Gemma SAT-OUT](../../../Channel/characters/gemma/outfits/gemma_outfit_sat-out.jpg) · [Cap dossier](../../../Channel/characters/cap/dossier/cap_dossier_main.jpg) · [Cap SAT-OUT](../../../Channel/characters/cap/outfits/cap_outfit_sat-out.jpg).
-- **Reference nối cảnh.** Đính `art-07-01-gallery-halt.png` và `art-07-01-cap-across-street.png` để giữ hướng nhìn và vị trí qua đường.
+- **Reference nối cảnh.** Đính `VA-292_art-07-01-gallery-halt.png` và `VA-295_art-07-01-cap-across-street.png` để giữ hướng nhìn và vị trí qua đường.
 
 ```text
 PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
@@ -1282,14 +1436,14 @@ SCENE DIRECTION
 This reveal is the visual climax after the compressed shaded gallery. Open from shade into depth, wider air and controlled warm light. Keep street alignment, time of day and costume from S07. Position stalls and foreground occluders consistently. Use background adults at low contrast with no readable signage or commercial marks. Treat wind in flags as scene detail rather than making the figures move.
 
 OUTPUT JOBS — VISUAL CLIMAX AND DISCOVERY
-A — HERO_PLATE: art-08-01-market-across-street.png, wide 16:9. B — HERO_PLATE: art-08-01-market-interior-wide.png, matching street orientation. Preserve uncluttered foreground and readable spatial depth.
-C — COMIC_PAGE: art-08-01-page.png, 3 cells: flags-and-crafts, gemma-eyes-light-up, cap-notices-pottery. Let the wide reveal breathe before the montage; the editor reveals details in the order of discovery.
+A — HERO_PLATE: VA-296_art-08-01-market-across-street.png, wide 16:9. B — HERO_PLATE: art-08-01-market-interior-wide.png, matching street orientation. Preserve uncluttered foreground and readable spatial depth.
+C — COMIC_PAGE: VA-297_art-08-01-page.png, 3 cells: flags-and-crafts, gemma-eyes-light-up, cap-notices-pottery. Let the wide reveal breathe before the montage; the editor reveals details in the order of discovery.
 D — CONDITIONAL SELECTIVE ASSET: art-08-01-flag-clean.png and art-08-01-flag-layer.png (RGBA for the layer) from approved flags-and-crafts; same coordinates, wind direction and light. Use only if independent flag movement is required and visible; if so, provide clean occluded background and inspect motion boundaries. Do not generate a random moving crowd.
 
 For each selected job, produce only its named source image. Do not render filenames, cell labels, dialogue, numbers, UI, watermarks or time-dependent effects. Comic pages use clean non-overlapping rectangular cells and even pale gutters; acting sheets use equal cells with identical camera, head scale, background and lighting, no printed borders or labels. Isolated plates are borderless. Preserve approximately 8% safety padding at the intended crop, reciprocal eye-lines and physically plausible hand-object contact. Work at the highest useful native resolution supported by the image tool; check actual crop pixel dimensions at final 1920 x 1080 display size. If an important crop is soft, cramped or misaligned, generate a dedicated high-resolution plate or controlled edit. Never claim upscaling restores lost detail. No skeletal animation, artificial mouth-flapping or forced repeated zooms. All timed layout, motion, dialogue, phone UI and Foley are added in editing.
 
 DERIVED PLATES / ACTING STATES — retain these filenames after extraction or editing
-art-08-01-market-across-street.png
+VA-296_art-08-01-market-across-street.png
 Over-the-shoulder wide from the gallery-side curb across the street. Lead the eye along a clear crossing toward the sunny art market, flags and layered stalls. Gemma and Cap's near shoulders frame the view quietly. Full-width reveal plate with the market as the single focus.
 
 art-08-01-market-interior-wide.png
@@ -1301,7 +1455,7 @@ Close environmental cutaway with one cloth pennant lifted by a light breeze over
 art-08-01-gemma-eyes-light-up.png
 Short medium close-up. Gemma's eyes open and brighten at a discovery across the aisle, lips part warmly before she remembers the checklist. Keep her eye-line connected to the market, not the camera.
 
-art-08-01-cap-notices-pottery.png
+VA-298_art-08-01-cap-notices-pottery.png
 Medium reverse as Cap's eyes turn toward the nearby pottery stall. Slight shift of shoulders, attention on a small glazed mug with a distinctive handle. The amused Gemma can be a quiet foreground edge. Motivate the next cut with his eye-line.
 ```
 
@@ -1345,7 +1499,7 @@ SCENE DIRECTION
 Carry the market map, directional light and clothes from the reveal. Cap cares about how the ceramic handle feels. Gemma's teasing is affectionate and understated. Use the original approved print from MF-08B as the prop authority. If only part is visible, continue its design with original abstract art and preserve the exact design on all later plates. The wrapped poster becomes the same roll carried through S09.
 
 OUTPUT JOBS — TWO SMALL DISCOVERIES
-A — COMIC_PAGE: art-08-02-pottery-page.png, 3 cells: cap-tests-mug, mug-handle-insert, gemma-life-changing. Keep the handle large enough to read. B — CONTROLLED_EDIT: art-08-02-mug-set-down.png from handle insert, contact on wood and grip released. C — COMIC_PAGE: art-08-02-print-page.png, 2 cells: gemma-points-print, print-insert. D — HERO_PLATE: art-08-02-print-acquired.png, stable two-shot for the retrospective line. E — CONTROLLED_EDIT: art-08-02-cap-mug-reaction.png from cap-tests-mug, small satisfied look for “I thought so.” Preserve the mug and print identities. Do not squeeze all six narrative shots into a tiny single page.
+A — COMIC_PAGE: art-08-02-pottery-page.png, 3 cells: cap-tests-mug, mug-handle-insert, gemma-life-changing. Keep the handle large enough to read. B — CONTROLLED_EDIT: VA-300_art-08-02-mug-set-down.png from handle insert, contact on wood and grip released. C — COMIC_PAGE: VA-302_art-08-02-print-page.png, 2 cells: gemma-points-print, print-insert. D — HERO_PLATE: VA-303_art-08-02-print-acquired.png, stable two-shot for the retrospective line. E — CONTROLLED_EDIT: VA-301_art-08-02-cap-mug-reaction.png from cap-tests-mug, small satisfied look for “I thought so.” Preserve the mug and print identities. Do not squeeze all six narrative shots into a tiny single page.
 
 For each selected job, produce only its named source image. Do not render filenames, cell labels, dialogue, numbers, UI, watermarks or time-dependent effects. Comic pages use clean non-overlapping rectangular cells and even pale gutters; acting sheets use equal cells with identical camera, head scale, background and lighting, no printed borders or labels. Isolated plates are borderless. Preserve approximately 8% safety padding at the intended crop, reciprocal eye-lines and physically plausible hand-object contact. Work at the highest useful native resolution supported by the image tool; check actual crop pixel dimensions at final 1920 x 1080 display size. If an important crop is soft, cramped or misaligned, generate a dedicated high-resolution plate or controlled edit. Never claim upscaling restores lost detail. No skeletal animation, artificial mouth-flapping or forced repeated zooms. All timed layout, motion, dialogue, phone UI and Foley are added in editing.
 
@@ -1353,7 +1507,7 @@ DERIVED PLATES / ACTING STATES — retain these filenames after extraction or ed
 art-08-02-cap-tests-mug.png
 Medium at the pottery stall. Cap examines a plain handmade glazed mug, testing the handle with genuinely focused, economical fingers. Keep his glasses and the object in a clear diagonal of attention.
 
-art-08-02-mug-handle-insert.png
+VA-299_art-08-02-mug-handle-insert.png
 Owner-approved hand-and-handle detail. Use this production asset for the insert. Preserve the approved grip and hovering mug, keep the source aspect ratio, and check inset readability in the render.
 
 art-08-02-gemma-life-changing.png
@@ -1365,21 +1519,21 @@ Medium of Gemma turning from Cap toward the poster stall, pointing low enough to
 art-08-02-print-insert.png
 Straight enough detail of the exact original selected artwork, clipped to the market rack without signage or logos. Leave the same colors and visual motif intact for the packaged copy.
 
-art-08-02-print-acquired.png
+VA-303_art-08-02-print-acquired.png
 Matched two-shot after purchase. Gemma holds the same print in a simple protective roll or sleeve consistent with MF-08B and the next scene. She looks genuinely pleased; Cap shares the satisfaction with a contained smile. Preserve a stable picture through her retrospective line.
 
 ADDITIONAL DERIVED PLATES
-art-08-02-mug-set-down.png
+VA-300_art-08-02-mug-set-down.png
 Same mug and table angle, base in contact with wood, fingers releasing the handle; no duplicated mug or intersection.
 
-art-08-02-cap-mug-reaction.png
+VA-301_art-08-02-cap-mug-reaction.png
 Same medium on Cap, quietly pleased with his practical assessment, mouth at rest and mug still in established position.
 ```
 
 #### Prompt ART-09-01 · S09a–b · Cất điện thoại
 
 - **Ảnh đính kèm.** [BP-14 · chuẩn mỹ thuật bắt buộc](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) · [MF-09](../assets/images/MF-09_street-callback.jpg) (master cảnh) · [MF-08B](../assets/images/MF-08B_market-print-smile.jpg) · [MF-06](../assets/images/MF-06_cafe-overplanned.jpg) · [Gemma dossier](../../../Channel/characters/gemma/dossier/gemma_dossier_main.jpg) · [Gemma SAT-OUT](../../../Channel/characters/gemma/outfits/gemma_outfit_sat-out.jpg) · [Cap dossier](../../../Channel/characters/cap/dossier/cap_dossier_main.jpg) · [Cap SAT-OUT](../../../Channel/characters/cap/outfits/cap_outfit_sat-out.jpg).
-- **Reference nối cảnh.** Đính `art-06-01-checklist-top.png` và `art-08-02-print-acquired.png` để khóa điện thoại và cuộn poster.
+- **Reference nối cảnh.** Đính `art-06-01-checklist-top.png` và `VA-303_art-08-02-print-acquired.png` để khóa điện thoại và cuộn poster.
 
 ```text
 PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
@@ -1416,12 +1570,12 @@ SCENE DIRECTION
 Carry the same print from ART-08-02 and phone from ART-06-01. For new plates lock the roll in Gemma's left hand and the phone in her right throughout this beat, unless the first approved production plate already establishes the opposite. The phone goes into the same-side legitimate pocket. Preserve the same sleeve, same coat folds and same phone orientation between inserts. No phone or hand passes through fabric.
 
 OUTPUT JOBS — PHONE POCKET ACTION
-A — HERO_PLATE: art-09-01-walking-checklist.png, full-frame two-shot. B — ACTING_SHEET: art-09-01-pocket-action-sheet.png, 3 equal cells, identical camera and body geometry: phone-lit, phone-crosses-pocket, hand-releases. Do not generate three unrelated pocket locations. If alignment or crop quality fails, generate phone-lit as a single anchor then use two controlled edits. C — CONDITIONAL SELECTIVE ASSET: aligned lossless pocket-front matte only if continuous occlusion needs it. Use pose cuts when they communicate the contact clearly; do not simulate a phone passing through fabric.
+A — HERO_PLATE: VA-304_art-09-01-walking-checklist.png, full-frame two-shot. B — ACTING_SHEET: art-09-01-pocket-action-sheet.png, 3 equal cells, identical camera and body geometry: phone-lit, phone-crosses-pocket, hand-releases. Do not generate three unrelated pocket locations. If alignment or crop quality fails, generate phone-lit as a single anchor then use two controlled edits. C — CONDITIONAL SELECTIVE ASSET: aligned lossless pocket-front matte only if continuous occlusion needs it. Use pose cuts when they communicate the contact clearly; do not simulate a phone passing through fabric.
 
 For each selected job, produce only its named source image. Do not render filenames, cell labels, dialogue, numbers, UI, watermarks or time-dependent effects. Comic pages use clean non-overlapping rectangular cells and even pale gutters; acting sheets use equal cells with identical camera, head scale, background and lighting, no printed borders or labels. Isolated plates are borderless. Preserve approximately 8% safety padding at the intended crop, reciprocal eye-lines and physically plausible hand-object contact. Work at the highest useful native resolution supported by the image tool; check actual crop pixel dimensions at final 1920 x 1080 display size. If an important crop is soft, cramped or misaligned, generate a dedicated high-resolution plate or controlled edit. Never claim upscaling restores lost detail. No skeletal animation, artificial mouth-flapping or forced repeated zooms. All timed layout, motion, dialogue, phone UI and Foley are added in editing.
 
 DERIVED PLATES / ACTING STATES — retain these filenames after extraction or editing
-art-09-01-walking-checklist.png
+VA-304_art-09-01-walking-checklist.png
 Eye-level moving two-shot on the quieter edge of the market. Gemma holds her poster roll at the hip and still has the phone in her other hand, listening to Cap's small teasing question. Cap looks toward her, with an easy shared walking rhythm.
 
 art-09-01-phone-lit.png
@@ -1437,7 +1591,7 @@ Lock the insert camera again. Phone is now inside the pocket, hand releases and 
 #### Prompt ART-09-02 · S09c–d · Callback, kem và wide kết
 
 - **Ảnh đính kèm.** [BP-14 · chuẩn mỹ thuật bắt buộc](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) · [MF-09](../assets/images/MF-09_street-callback.jpg) (master cảnh) · [MF-08B](../assets/images/MF-08B_market-print-smile.jpg) · [Gemma dossier](../../../Channel/characters/gemma/dossier/gemma_dossier_main.jpg) · [Gemma SAT-OUT](../../../Channel/characters/gemma/outfits/gemma_outfit_sat-out.jpg) · [Cap dossier](../../../Channel/characters/cap/dossier/cap_dossier_main.jpg) · [Cap SAT-OUT](../../../Channel/characters/cap/outfits/cap_outfit_sat-out.jpg).
-- **Reference nối cảnh.** Đính `art-09-01-walking-checklist.png`, `art-09-01-hand-releases.png` và `art-08-02-print-acquired.png`.
+- **Reference nối cảnh.** Đính `VA-304_art-09-01-walking-checklist.png`, `art-09-01-hand-releases.png` và `VA-303_art-08-02-print-acquired.png`.
 
 ```text
 PRIMARY ART DIRECTION — ZUP-01 CINEMATIC TACTILE INK & PRINT
@@ -1474,9 +1628,9 @@ SCENE DIRECTION
 After ART-09-01 the phone stays in the pocket. Gemma still carries the same poster roll. Follow the market-to-street orientation, depth and warm directional daylight. Hold one fixed walking two-shot composition for the facial performance states. Cap's humor comes from the smallest meaningful difference. Keep both people visually connected and never frame either as flirting.
 
 OUTPUT JOBS — ENDING PERFORMANCE
-A — HERO_PLATE: art-09-02-callback-anchor.png, shared two-shot after phone is pocketed, both friends relaxed. Hold the CK-05 callback without disruptive animation.
+A — HERO_PLATE: VA-305_art-09-02-callback-anchor.png, shared two-shot after phone is pocketed, both friends relaxed. Hold the CK-05 callback without disruptive animation.
 B — ACTING_SHEET: art-09-02-ending-acting-sheet.png, 2 x 2 equal cells in reading order: gemma-ice-cream, cap-raises-brow, gemma-an-idea, cap-fair-enough. Attach A as locked anchor. Keep a consistent phase of the walking pose and use selective changes in gaze, free hand and shoulders, not an unintended walk-cycle jump. If displayed full-screen and resolution/registration fails, use matched single controlled edits from A.
-C — HERO_PLATE: art-09-02-rear-wide.png, full-frame 16:9, quiet space ahead; protect the final afterglow.
+C — HERO_PLATE: VA-306_art-09-02-rear-wide.png, full-frame 16:9, quiet space ahead; protect the final afterglow.
 
 For each selected job, produce only its named source image. Do not render filenames, cell labels, dialogue, numbers, UI, watermarks or time-dependent effects. Comic pages use clean non-overlapping rectangular cells and even pale gutters; acting sheets use equal cells with identical camera, head scale, background and lighting, no printed borders or labels. Isolated plates are borderless. Preserve approximately 8% safety padding at the intended crop, reciprocal eye-lines and physically plausible hand-object contact. Work at the highest useful native resolution supported by the image tool; check actual crop pixel dimensions at final 1920 x 1080 display size. If an important crop is soft, cramped or misaligned, generate a dedicated high-resolution plate or controlled edit. Never claim upscaling restores lost detail. No skeletal animation, artificial mouth-flapping or forced repeated zooms. All timed layout, motion, dialogue, phone UI and Foley are added in editing.
 
@@ -1493,11 +1647,11 @@ Same two-shot, Gemma counters with a quick mischievous smile and a small open ge
 art-09-02-cap-fair-enough.png
 Same two-shot. Cap lets a small knowing smile escape on the last line. Gemma is already satisfied with the distinction. Faces remain visible long enough for the joke to land.
 
-art-09-02-rear-wide.png
+VA-306_art-09-02-rear-wide.png
 Wider, rear three-quarter view from the shaded edge of the street, both friends walking away together at an unforced pace. Keep poster roll and matching clothes readable at distance, free air ahead of them and warm streetscape in depth. Leave it visually quiet for the story afterglow and transition to the notebook.
 
 ADDITIONAL DERIVED PLATE
-art-09-02-callback-anchor.png
+VA-305_art-09-02-callback-anchor.png
 Eye-level two-shot, phone already pocketed, Gemma holds the poster roll and looks at Cap with an easy relieved smile. Cap's attention is warm and steady. No ice-cream gesture yet.
 ```
 
@@ -1605,7 +1759,7 @@ Gen/thu riêng từng âm, không bake thành sequence hoặc trộn với voice
 
 **Score audition brief (không phải track đã chọn):** original or licensed instrumental; contemporary urban indie/jazz-pop, warm keys and acoustic plucks, brushed percussion, short recognizable main melodic cell, playful planning variation with removable percussion, sparse learning variation, warm closing cadence. No sung words, no distracting lead solo under dialogue, no sentimental corporate ukulele loop. Request stems or alternate versions if possible; record actual music source/license and verify compatibility before editing. Do not alter ElevenLabs voice settings.
 
-#### Transition artwork / compositing pickups — v2.14
+#### Transition artwork / compositing pickups — legacy v2.14 (xem §6.2e cho staging ENV hiện hành)
 
 Chỉ tạo sau khi staging đã chốt, không dựa vào số lượng ảnh hay cost. Nếu source hiện có không đạt ý đồ, gen lại. Dùng BP-14/master/canon đầy đủ theo prompt kit, giữ nguồn chữ riêng.
 
@@ -1619,25 +1773,25 @@ Chỉ tạo sau khi staging đã chốt, không dựa vào số lượng ảnh h
 | TX-27 | Polaroid frame, tape, paper cover/page, clean rear wide | Dùng brand stationery đúng canon hoặc tạo mới; ảnh cuối story là lớp ảnh riêng, mask không cắt silhouette; không bake text. |
 | TX-29–36 | Book cover/page matte, headphone, Recall paper cover, POV frame | Tách layer để thực hiện chapter motion, giữ UI/text editable và đáp án kín. Không yêu cầu gen lại nhân vật khi không có diễn xuất mới. |
 
-### 6.2d. Screen-state & performance mapping — production revision v2.14
+### 6.2d. Screen-state & performance mapping — production revision v2.15
 
-**Đây là cue thiết kế, chưa phải timeline đã chạy.** Dùng onset/offset từ take Final Pacing thật; không thay lời thoại, không retime toàn bộ audio. `HOLD` là giữ trạng thái hình; room tone/ambience vẫn có thể tiếp tục. Khoảng nghỉ tính từ âm cuối thực, không cộng trùng khoảng im trong take. `PAGE`/`SHEET` là cách tạo nguồn, không ép video hiện nguyên trang. Các plate đã nhận/duyệt được ghi ở §3 và §6.2a; mọi pickup còn lại chưa xác nhận. Dùng source thật, không đánh đồng yêu cầu với tồn kho. Cue TR ở §5.7 điều khiển các ranh giới, MUS/FX ở §5.5 điều khiển âm thanh.
+**Đây là cue thiết kế, chưa phải timeline đã chạy.** Dùng onset/offset từ take Final Pacing thật; không thay lời thoại, không retime toàn bộ audio. `HOLD` là giữ trạng thái hình; room tone/ambience vẫn có thể tiếp tục. Khoảng nghỉ tính từ âm cuối thực, không cộng trùng khoảng im trong take. `PAGE`/`SHEET` là cách tạo nguồn, không ép video hiện nguyên trang. Các plate đã nhận/duyệt được ghi ở §3 và §6.2a; mọi pickup còn lại chưa xác nhận. Dùng source thật, không đánh đồng yêu cầu với tồn kho. Cue TR ở §5.7 điều khiển các ranh giới; ENV-TR ở §5.8/6.2e là direction ưu tiên cho đổi môi trường; MUS/FX ở §5.5/5.5e điều khiển âm thanh.
 
 | Cut | Screen states theo thứ tự (nguồn trong §6.2c) | Motion / audio / khoảng thở |
 |---|---|---|
-| S04a | door-phone-down → door-idea → inset window-rain | Giữ hụt hẫng sau cuộc gọi; chỉ mưa khi kính đêm hiện. Vai/mắt đổi trước match cut. |
-| S04b–c | sofa-bun-match + bowl-settle inset → gemma-laugh → gemma-relaxes | Match búi tóc; Foley bát đúng contact; hơi mì và TV bounce cục bộ; cười rồi thả vai, khoảng nhìn 1–2 s thử trước/hoặc sau câu tự nhận xét theo take. |
-| S05a | MF-05A / Leo ở cửa → Gemma vẫy → door/chuông → interior | TR-08/09, giữ slot FP-LEO01 chờ take; không đặt thoại coffee ngoài quán. |
-| S05b–d | cup-two-shot → cup insert/arrived → cap-apology → gemma-story-amused → gemma-cozy-story → phone-turn two-shot | TR-10–12; thoại rút gọn hiện hành, không khôi phục gag/câu đã bỏ. CK-01/02 ổn định; hồi tưởng chỉ khi thực sự giúp hiểu. |
+| S04a | door-phone-down → door-idea → ENV-TR-03 lead | Giữ hụt hẫng, điểm nhìn sofa; kính đêm có nguồn. |
+| S04b–c | sofa-bun-match → bowl/TV → gemma-laugh → gemma-relaxes → ENV-TR-04 night glass | Match búi tóc, Foley đúng contact; kết thoại/hold, rồi cận kính đêm và time ellipsis. |
+| S05a | ENV-TR-04 morning glass → cafe exterior/Leo → ENV-TR-05 threshold → interior establishing → table | Voice Leo chờ take; door/room acoustic bridge, không chuông + static jump. |
+| S05b–d | cup-two-shot → Gemma coffee POV → Gemma reaction → cap-apology → gemma-story-amused → gemma-cozy-story → phone-turn two-shot | TR-10–12; giữ nhịp nghe “Your usual” trên mặt Gemma. CK-01/02 ổn định; hồi tưởng chỉ khi thực sự giúp hiểu. |
 | S06a–b | phone-turn → cup-before-contact/contact (nếu cần) → phone inset: checklist-top → checklist-scroll → checklist-stop | Two-shot thu về trái ~58–60%; inset phải không che mặt; UI cuộn theo ngón, Foley kính nhỏ; nhạc rút khi ngón dừng. |
 | S06c | cap-reads → cap-eyes-detail (nếu có giá trị) → cap-looks-up full → HOLD → Gemma search/fit-it-in split → cap-hold + gemma-delayed-smile → cap-reassures | Reset từ checklist. Miếng hài có anticipation và aftermath riêng; xem beat sheet ngay dưới. Không mouth-flapping. |
-| S06d | exhibit-two-shot → deal-two-shot → HOLD → gallery-arrival | Gemma chạm mục đầu, Cap gật nhẹ; để “Deal” rơi trước TR-16, không overlay chen vào câu. |
+| S06d | exhibit-two-shot → deal-two-shot → HOLD → ENV-TR-06 phone/steps/street/name → gallery-arrival | Deal dứt, travel bridge theo score; không CLOSED sớm. |
 | S07a–b | gallery-arrival → gallery-halt → sign inset → gemma-reads-sign → gemma-checks-phone | Bước chân dừng, cho đọc biển trước phản ứng; giữ nhịp sau “my whole list”. Không reveal chợ sớm. |
-| S07c–S08a | cap-considers → cap-across-street → market-across-street → market-interior-wide | Âm chợ dẫn mắt, mở không gian và ánh sáng; giữ khung reveal đủ đọc, thử 2–3 s không thoại khi phù hợp, không đè lời thoại. |
-| S08b | flags-and-crafts → gemma-eyes-light-up → cap-notices-pottery → cap-tests-mug + mug-handle-insert → mug-set-down → gemma-life-changing → cap-mug-reaction | Montage khám phá không thoại, chuyển động cờ nếu thấy rõ; Foley nhấc/đặt đúng thao tác; giữ quai cốc và phản ứng trước/sau “Life-changing”. |
-| S08c | gemma-points-print → print-insert → print-acquired | Theo mắt Gemma, giữ poster nhất quán; âm chợ mỏng, không đổi panel tại CK-01. |
-| S09a–b | walking-checklist → phone-lit → phone-crosses-pocket → hand-releases | Máy tắt rồi qua miệng túi đúng che khuất; Foley vải đúng contact; hành động hoàn thành trước “forget the schedule”. |
-| S09c–d | callback-anchor → gemma-ice-cream → cap-raises-brow → gemma-an-idea → cap-fair-enough → rear-wide | Ổn định hình khi CK-05, pose đổi theo phản ứng, không theo từng âm tiết; kết wide có dư âm và cue mở sổ. |
+| S07c–S08a | cap-considers → cap-across-street → ENV-TR-07A inset 3 s / across-street wide → dialogue quyết định | Market distant, không đưa nhân vật vào chợ trước khi đồng ý. |
+| S08b | ENV-TR-07B turn/step → crossing → market entry → interior wide → flags-and-crafts → gemma-eyes-light-up → cap-notices-pottery → mug states | Approach 3–5 s thử, near ambience/score mở tại entry; montage sau arrival; gốm sync. |
+| S08c | gemma-points-print → print-insert → print-acquired → ENV-TR-08 departure | Giữ CK-01, poster continuity; chờ câu chốt rồi rời quầy. |
+| S09a–b | ENV-TR-08 exit occlusion → sidewalk arrival → walking-checklist → phone-lit → phone-crosses-pocket → hand-releases | Market→street acoustic bridge; giữ pocket insert 3 s, đúng contact và lời bỏ lịch. |
+| S09c–d | callback-anchor → ending acting states → rear-wide / HOLD → ENV-TR-09 Polaroid/page | CK-05 ổn, dư âm trước chapter; TR-27 duy nhất, học sau settle. |
 
 #### S06c · Beat sheet ưu tiên để dựng thử
 
@@ -1663,6 +1817,188 @@ Thời lượng dưới đây là cửa sổ thử cho miếng hài, không ph�
 - **Sound & pacing:** Foleys theo contact thật, không dùng click/chime thay thế chuyển động tay. Kiểm audio-only trước, sau đó cả hình/tiếng. Đo cửa sổ xử lý học tập và ranh giới chương theo §8.2, không đổi 07:31.57 thành target cứng. Giữ opening D làm baseline và learning targets; thực thi revision transition/audio theo §5.5/§5.7. Không thu lại hoặc đổi ElevenLabs voice block nếu không có quyết định của Owner.
 - **Execution:** xuất các nhóm source đã chỉ định, tách file, QC crop và đăng ký nguồn, cập nhật timeline theo cue thật, render S06 hoàn chỉnh rồi S04–S09 và toàn tập. Kiểm capability Vidkit hiện hành trước khi dùng; nếu gap thì triển khai/test theo quy trình repo, không chỉ ghi audit. Không giảm chất lượng vì asset count/reuse. QG-6 tiếp tục mở.
 
+### 6.2e. Cinematic Environment Transition Kit — generation jobs v2.15
+
+#### ENV04-SUN và ENV04-WIDE · Plate bổ sung sau review
+
+Hai nguồn candidate 16:9 được tạo bằng ImageGen. Ref theo thứ tự là [BP-14](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg), [phố mở tập](../assets/images/opening/S00_friday-street.png) và [mặt tiền café](../assets/images/MF-05A_cafe-exterior-open.jpg). Ghép phần chung với đúng phần shot bên dưới để chạy lại.
+
+```text
+Single original high-resolution landscape 16:9 motion-comic production plate for Pilot 01. Attached images in order: BP-14 is the binding authority for ZUP-01 tactile ink-and-print rendering, not subject, scene or time; Friday Street is the neighborhood geography and recurring architecture reference, not its sunset lighting; Corner Café exterior is the café's recognizable architecture and direction of Saturday morning light. Premium contemporary urban graphic novel film still. Organic variable ink contours, deep charcoal shapes, delicate cross-hatching and stipple, integrated printed paper grain, ink rendering faithful to each material. Muted slate blue and cool lavender shadows with restrained pale honey sunlight, natural contrast, no orange sunset cast. No lettering, dialogue balloons, border, effects lettering, generic anime, glossy CGI, excessive bloom or flare. One composition, no collaged panels.
+```
+
+- **ENV04-SUN** · [VA-328_env04-sunrise.png](../assets/images/final-pacing/transitions/VA-328_env04-sunrise.png).
+
+```text
+ENV04-SUN, sunrise insert. View from just above the brick roofline in the same neighborhood, aiming in the same direction down the street. A clearly visible small sun disk rising just above the gap between familiar rooftop silhouettes with quiet blue morning sky and thin pearl-peach clouds. Frame wide enough for rooftop geography, cool shaded roofs and sunlit edges. Frame the sun around the left third, with room for a restrained vertical tilt. No people, no dramatic landmarks. Keep the sun separate from bright café signage or street lamps.
+```
+
+- **ENV04-WIDE** · [VA-329_env04-neighborhood-wide.png](../assets/images/final-pacing/transitions/VA-329_env04-neighborhood-wide.png).
+
+```text
+ENV04-WIDE, dawn neighborhood establishing shot after the sunrise insert. Very wide elevated sidewalk or low rooftop viewpoint showing a whole block, sidewalks on both sides, brick rowhouses, receding skyline, trees and intersection. The Corner Café identifiable from its dark green timber, broad windows, flowers and tree/stoop adjacency on a middle-distance right-side facade, occupy at most a quarter of the screen. Pale sunlight from upper left consistent with previous sunrise, long low shadows, damp sidewalk from the previous night's rain. Near tree leaves subtly frame an edge, midground entire block, distant skyline. Tiny background pedestrians only if natural. No Gemma, Leo or Cap in this wide. Leave 10% framing room for subtle camera travel, preserve neighborhood look. Do not crop in until only storefront fills the frame.
+```
+
+#### ENV05-B và ENV05-C · Qua cửa và định vị bàn Cap
+
+Hai plate candidate 16:9 tạo bằng ImageGen. Thứ tự ref là [BP-14](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg), [mặt tiền](../assets/images/MF-05A_cafe-exterior-open.jpg), [góc bàn café](../assets/images/MF-05_cafe-reunion.jpg) và [Cap SAT-OUT](../../../Channel/characters/cap/outfits/cap_outfit_sat-out.jpg). Khi chạy lại, ghép phần chung với đúng phần shot.
+
+```text
+Generate one original landscape 16:9 high-resolution graphic-novel production plate. Reference 1 BP-14 is mandatory ZUP-01 Cinematic Tactile Ink & Print art authority only. Reference 2 MF-05A is the exact exterior doorway, dark teal painted millwork, warm wood glass-panel door and brass hardware. Reference 3 MF-05 is canon for café interior and table. Reference 4 is Cap's Saturday appearance. Organic variable ink, matte material-specific print grain and selective cross-hatch, natural warm/cool light from the same Saturday morning windows, deeply structured shadows; sophisticated urban adult graphic novel, no flat cartoon, CGI, anime stylization or bloom. Geography: entrance is at the right-hand end of the street frontage; as camera turns LEFT toward the window-side tables, front street windows run along SCREEN LEFT and café depth and service counter recede toward SCREEN RIGHT. Round dark wooden two-person table nearest the front window with Cap on far seat and empty Gemma chair nearer camera. Cap adult, lean, dark chestnut tousled waves, black rectangular glasses, brown herringbone coat and dark ribbed turtleneck, restrained and self-possessed, absorbed in his book while waiting. No Gemma or Leo within the frame, no extra Cap or foreground faces, no captions, border or overlaid lettering. Shoot as one clean plate with overscan.
+```
+
+- **ENV05-B** · [VA-330_env05-threshold.png](../assets/images/final-pacing/transitions/VA-330_env05-threshold.png).
+
+```text
+ENV05-B. Camera just outside and crossing through the open door at eye level, already beginning its turn left, not looking back outside. Warm dark-wood vertical near jamb or clearly open wooden door occupies the right quarter of the frame, straight continuous from top to bottom, clearly separable along its left silhouette for occlusion, with realistic brass hardware proportion and perspective. Beyond the aperture: partly reveal left front windows, walking aisle, counter to right and Cap small at his table in left midground. Open passage lets light hit the floor. Quiet foreground, no hand and no figure blocking the threshold. Show the continuous floor across sill.
+```
+
+- **ENV05-C** · [VA-331_env05-interior-establish.png](../assets/images/final-pacing/transitions/VA-331_env05-interior-establish.png).
+
+```text
+ENV05-C. Wide eye-level establishing view from just beyond the same threshold after the left turn. Foreground is café floor and sliver of edge at far right, no heavy frame in front. Show the actual route from entry to the window table across the shot. Cap is midground left of center with plain dark book, two ceramic drinks on saucers, small flower vase, empty near chair. Preserve recognizable dark teal window wood and brick, warm lights and counter at rear right. Cap must be small enough that this reads as a room and table reveal, but posture and glasses still recognizable. No other seated person at Cap's table and no cutaway portrait.
+```
+
+#### ENV06-A, B và D · Đường tới gallery
+
+Ba nguồn candidate tạo bằng ImageGen. Thứ tự ref là [BP-14](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg), [khu phố sáng](../assets/images/final-pacing/transitions/VA-329_env04-neighborhood-wide.png), [gallery arrival gốc](../assets/images/final-pacing/art-07-01-gallery-arrival.png) và [mặt tiền café](../assets/images/MF-05A_cafe-exterior-open.jpg). Ghép prompt chung với phần shot.
+
+```text
+One original high-resolution 16:9 production image for Pilot 01, same established Saturday morning. Attached first image BP-14 is binding art direction only. Second is neighborhood geography and light, third is exact Saturday wardrobe, silhouettes, gallery layout and screen direction, fourth is departure café adjacency. ZUP-01 cinematic tactile ink and print, organic varied ink contours, matte printed paper grain, selective hatching and restrained editorial color, realistic adult anatomy, believable weight, warm directional sunlight and cool shade. No overlaid lettering, comic bubbles or borders, no artificial motion blur, no new character identity.
+```
+
+- **ENV06-A** · [Bước chân](../assets/images/final-pacing/transitions/VA-332_env06-walking-shoes.png).
+
+```text
+ENV06-A. Film insert at shin height looking side-on, two friends walking left to right along the damp stone sidewalk from the café toward the gallery. Crop at shin or knee, no faces or upper torsos. Gemma leads toward screen right in her approved pink canvas platforms with off-white thick sole and dark blue wide-legged jeans with stitched pink and gold flame/star motifs. Cap one pace behind on the left, clean dark leather boots and brown trouser hems, with restrained natural stride. Clearly readable grounded contact: one leading shoe heel touches pavement and weight-bearing feet are fully plausible, no tangles, no extra feet. Let the sidewalk joints and low light draw to the right. Keep enough room in the center of the frame for a 4:3 panel crop.
+```
+
+- **ENV06-B** · [Đoạn phố](../assets/images/final-pacing/transitions/VA-333_env06-street-passage.png).
+
+```text
+ENV06-B. A distinct corridor of the SAME neighborhood between café and gallery, broad street-side profile tracking composition. Wet brick sidewalk and low trees, dappled shadows, understated shopfronts and soft city depth. Put a near tree trunk at far left as a foreground depth cue. You can see light and walking direction toward screen right but neither destination sign nor gallery doors yet. Environment-focused, any background people tiny, no identifiable lead characters; this plate will share a comic page with the footwear insert. Keep layered near trees, midground sidewalk and distant facades. No legible signage.
+```
+
+- **ENV06-D** · [Gallery arrival sạch biển](../assets/images/final-pacing/transitions/VA-334_env06-gallery-arrival.png).
+
+```text
+ENV06-D controlled continuity edit. Treat the third image (existing Gallery arrival) as the image to edit. Preserve the exact gallery facade, position and dimensions of doors, camera tilt and framing, stone pavement, two adult characters, their proportions, footsteps and eye lines, same clothes, same shadows, every other part unchanged. Surgical edit solely on the glass doors: remove the visible chain/padlock and the dangling red sign, reconstruct matching glass reflection, blue wood and unobstructed brass handles. Preserve any existing neutral transom ornamentation without adding legible signage. This is the moment just BEFORE they look at the doors; no sign or lock may give away that the gallery is closed. The next shot uses the canonical closed-door detail, so do not redesign the entrance or add a new door.
+```
+
+#### ENV07–08 · Qua đường, vào chợ và ra phố
+
+Các nguồn mới dùng [BP-14](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) làm chuẩn mỹ thuật. Các mốc đi qua [gallery](../assets/images/final-pacing/transitions/VA-334_env06-gallery-arrival.png), [nhìn từ bên kia đường](../assets/images/final-pacing/VA-296_art-08-01-market-across-street.png), [trong chợ](../assets/images/MF-08A_market-discovery.jpg), [đã mua tranh](../assets/images/final-pacing/VA-303_art-08-02-print-acquired.png) và [two-shot đi bộ](../owner-review/pacing-pass/VA-304_art-09-01-walking-checklist.png) giữ địa lý, canon và đạo cụ.
+
+```text
+Single 16:9 high-resolution production plate, AMN-15 Pilot 01. First reference BP-14 is the binding visual authority for ZUP-01 Cinematic Tactile Ink & Print. Organic contours of varied weight, selective cross-hatch, charcoal ink masses, tactile paper grain, believable fabric/anatomy, subtle skin and no airbrush, light that respects time, no harsh bloom, glossy CGI, fake text, speech bubbles or borders. Preserve Saturday warm sun and slate/dirty mauve shadows. Gemma adult slim build and natural long-legged stature, dark voluminous magenta-streaked high half-up hair, pink glasses on head, purple varsity with star patches, pink butterfly shirt, marked blue wide jeans, pink chunky sneakers and iridescent bag. Cap adult taller lean, dark swept chestnut hair and rectangular black glasses, brown herringbone coat over black ribbed turtleneck, brown trousers and dark boots. Calm dry manner; Gemma alert playful confidence. Keep established relative height, outfits, cross-body straps, hands and sightlines.
+```
+
+- **ENV07-C** · [Băng qua đường](../assets/images/final-pacing/transitions/VA-335_env07-crossing-ellipsis.png). Ref theo thứ tự BP-14, chợ nhìn từ xa, trong chợ, gallery.
+
+```text
+ENV07-C crossing. Second image is exact gallery-side sightline and target market geography; third exact market wardrobe and fourth starting gallery architecture. After agreement, show both adults in unhurried natural stride from gallery-side lower left toward the opposite curb and mustard canopy at mid-right, viewed from behind at wide 3/4 height. Road spans foreground/middle and stalls stay distinctly beyond the curb. Preserve tree left, mustard first stall and wine-purple canopy to right, colored bunting from ref. No held hands; no rolled poster and no purchased goods yet. Keep safe walk path, no moving vehicles. One still action with readable grounded step and clean spatial depth.
+```
+
+- **ENV07-E** · [Toàn cảnh từ ngay trong lối vào](../assets/images/final-pacing/transitions/VA-336_env07-market-interior-wide.png). Ref theo thứ tự BP-14, chợ nhìn từ xa, trong chợ. Cạnh sạp tiền cảnh và wide chung một shot.
+
+```text
+ENV07-E arrival. Second image is exact distant entry and canopy map, third is approved close-up from later inside this market. Camera just INSIDE the same entry, wide, frame edges have edge of mustard canopy and near wooden stall post, open aisle and triangular flags ahead, pottery at left and illustrated prints right in their established placement. Show both adults from behind or rear 3/4, medium-small within the wide, with Gemma leading and taking in the place, Cap scanning calmly. Their bodies go forward into the alley away from camera, no pointing yet and no poster roll. The road is behind the camera. Center the open market aisle over artwork montage for later. Enough left and right overscan for a subtle pan.
+```
+
+- **ENV08-A** · [Rời sạp](../assets/images/final-pacing/transitions/VA-337_env08-market-departure.png). Ref theo thứ tự BP-14, đã mua tranh, two-shot đi bộ, chợ nhìn từ xa.
+
+```text
+ENV08-A departure. Second reference is the last framed print purchase, third is their sidewalk-arrival still, fourth is market layout. Track laterally LEFT to RIGHT as the pair walks out between the same stalls toward the lit sidewalk visible ahead to the right. Wide-medium so exact geography and threshold clear. Gemma carries the single kraft-wrapped art print firmly in her LEFT hand and plum phone in her right hand held low, both match sidewalk anchor. Cap puts hands near coat pockets, no new shopping bag. Thick nearby dark timber stall post or hanging plain market awning edge at RIGHT along forward path, with coherent material spanning top to bottom to work as separate near-plane mask, but leave both faces unobscured. Neutral looks as walk; no posing or dialogue.
+```
+
+- **ENV08-C** · [Ra vỉa hè](../assets/images/final-pacing/transitions/VA-338_env08-sidewalk-arrival.png). Ref theo thứ tự BP-14, two-shot đi bộ, đã mua tranh, [khu phố buổi sáng](../assets/images/final-pacing/transitions/VA-329_env04-neighborhood-wide.png).
+
+```text
+ENV08-C exterior arrival, a single 16:9 original production still for AMN-15 Pilot 01. BP-14 is mandatory style reference for cinematic tactile ink and print, preserve varied strokes, grain, matte subtly textured skin, directional warm sunlight and slate shadow. References of the walking couple and their print purchase establish exact costumes, prop and physical appearance, not camera position. Both now unmistakably OUTSIDE on a broad neighborhood sidewalk, walking toward screen-right in a light three-quarter side view. Market awnings and flags visible only behind and over their left shoulder near far-left entry, beyond a dark timber stall post at far left; foreground and right half clearly feature ordinary city sidewalk, curb, bricks and autumn storefronts. Gemma tall adult natural slender proportions, dark magenta-streaked hair, purple varsity, pink butterfly shirt, blue star jeans and iridescent bag, has the single kraft-wrapped poster roll in LEFT hand and her plum phone in RIGHT held low. Cap taller lean adult dark chestnut hair, black rectangular glasses, brown herringbone coat and black turtleneck, walks beside her, restrained faint amusement. Natural gait. Clear faces, no lettering, no new merchandise or accessories, no narration text. Use fourth ref of the street for city architecture and light. Intentional foreground/mid/background separation.
+```
+
+#### TR-10 · Góc nhìn xuống tách và phản ứng Gemma
+
+Hai plate ImageGen, ref theo thứ tự [BP-14](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg), [two-shot café](../assets/images/MF-05_cafe-reunion.jpg) và [wide nội thất](../assets/images/final-pacing/transitions/VA-331_env05-interior-establish.png). Dùng câu mở chung và phần mô tả shot tương ứng.
+
+```text
+Create ONE cinematic motion-comic production plate in landscape 16:9 for AMN-15 Pilot 01. First reference BP-14 is the mandatory ZUP-01 Cinematic Tactile Ink & Print authority only, never reuse its people or rooftop. Second reference MF-05 is the exact café table, adult actors, pastries, décor, seat positions, and wardrobe continuity. Third is approved interior spatial/light continuity. Saturday late-morning warm directional window light with cool structured shadows. Matte inked skin and materials, organic charcoal contours and ink-weight variation, selective cross-hatching/stipple, tactile printed texture, restrained amber/burgundy/muted blue. No generic anime, glossy plastic skin or bloom. No lettering, border, speech balloons, overlay or exaggerated motion.
+```
+
+- **Góc nhìn xuống tách** · [ENV05 coffee POV](../assets/images/final-pacing/transitions/VA-340_env05-coffee-pov.png).
+
+```text
+SHOT S05-COFFEE-POV. The first time the viewer sees the principle clue, framed as Gemma's eye-line down to the round café table from her LEFT seat, angled slightly diagonally above the table, close but not overhead. Her near-side warm speckled ceramic latte with restrained steam and small foam pattern is the focus, distinct from Cap's farther cup across the same table. Retain exact MF-05 flower vase/croissant and tart as peripheral pieces in their existing locations, gently softer but inked, no duplicates. At upper right, very partial brown herringbone cuff by Cap's far cup only if naturally visible; no hand touching or setting anything down. Show credible oval rims, contact shadows and a clear axis from Gemma's side. Make the cup a sign of thoughtfulness, not a product-style hero or a plate of food. Nostalgic, realistic asymmetric staging.
+```
+
+- **Gemma nhận ra cử chỉ của Cap** · [ENV05 coffee reaction](../assets/images/final-pacing/transitions/VA-341_env05-gemma-coffee-reaction.png).
+
+```text
+SHOT S05-COFFEE-REACTION. Eye-level medium close-up reverse seen from Cap's side of the same table, Gemma chest-up on left/center, look slightly right toward off-screen Cap with one brief downward glance implied by a softened gaze that has only just returned. Head slightly tilted, quiet crooked pleased smile, eyes open, a beat of recognition that she is cared for; self-aware Gemma, no broad laugh, no surprised O-mouth or overacting. She is an adult with warm canonical skin, no freckles, natural mature individualized face, dark wavy magenta strands and high half-up hair, pink sunglasses above forehead, signature pink cheek star as seated in MF-05, purple star varsity and pink butterfly shirt, gold earrings and beaded star necklace. Near edge of her single ceramic cup or Cap's out-of-focus herringbone shoulder may anchor either bottom/right margin, but never obscure Gemma's face. Background faithful to MF-05, quiet café and warm window light. Leave enough open frame for a held reaction to off-screen 'Your usual', no lip flap.
+```
+
+**Bộ asset mới, bắt buộc theo staging §5.8, không phải một lượt gen tất cả.** Dùng BP-14 và phần PRIMARY ART DIRECTION nguyên văn từ §6.2c cho mọi job, thêm đúng canonical location/character/outfit refs. Chốt sơ đồ địa lý và camera blocking trước. Mỗi dòng dưới là source output logic; chạy từng filename riêng nếu công cụ trả một ảnh. Các source đã approved dùng làm anchor, không phải lý do ép reuse. Các jobs chưa xác nhận đã có; ghi actual source, native dimensions, crop, alpha/matte, layer registration, approval trong asset register. Khi cần matte/clean plate, tách bằng công cụ ảnh và kiểm pixel, không giả định ImageGen cung cấp alpha chính xác. Không bắt buộc gen mọi layer nếu một shot chain được duyệt đạt cùng chất lượng.
+
+- **ENV08-C2** · [Tay buông sau khi cất máy](../assets/images/final-pacing/transitions/VA-339_env08-sidewalk-phone-away.png). Controlled edit dùng [shot ngay trước đó](../assets/images/final-pacing/transitions/VA-338_env08-sidewalk-arrival.png) và [BP-14](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg).
+
+```text
+Precise image edit on first reference, ENV08-C2. The first image is the exact finished plate to edit. Keep original camera, composition, people, profile silhouettes, stance, faces, light, shadows, print grain, sidewalk and all placement unchanged. Last reference BP-14 is the mandatory ZUP-01 visual treatment authority. Edit ONLY Gemma's right hand at her hip (left on screen, beside her iridescent bag) to remove the small plum smartphone and render anatomically natural relaxed empty fingers with a lightly swinging empty hand. Phone is now in her jeans pocket, not held. Keep wrapped art print exactly in her left arm and all other props as they were. No changed costume, no new object and no new signage. Match the first image as closely as possible on everything outside that right hand. 16:9 single still.
+```
+
+**Common prompt suffix (English, append to each selected job):**
+
+```text
+Create one production source only, for the selected output filename. Use the attached BP-14 as the mandatory ZUP-01 Cinematic Tactile Ink & Print visual authority, the approved adjacent scene plates as spatial and lighting authorities, and the canonical character and costume references for identity. Natural adult anatomy, organic ink lines, matte printed grain, motivated lighting, no generic anime, no glossy CGI. Design a cinematic environment bridge, not a slideshow illustration. Match the established geography, horizon, architectural proportions, screen direction and light sources; do not invent a new location or reverse the layout without approval. Preserve depth and identifiable foreground, middle ground and background. Deliver a borderless high-resolution image with overscan sufficient for the specified camera crop, targeting 16:9 final framing; keep focal objects and faces clear. No lettering, UI, SFX, fake motion blur, arrows, captions or watermarks. Leave editable signs blank when specified. For clean plates remove only the specified foreground objects or characters and reconstruct the hidden background consistently. For isolated foreground elements, preserve exactly the anchor perspective, shape, ink and illumination; provide usable separation on transparent or clean keyable background as requested by compositor. Do not bake a moving object into the clean plate. No skeletal animation, no facial morph. Deliver only the selected job.
+```
+
+| Job / source name (under `assets/images/final-pacing/transitions/`) | Reference and exact generation brief (English) | Use / separation |
+|---|---|---|
+| ENV01-A `env01-building-facade.png` | Use approved S00 street. A closer view of the same building with one warm window leading to Gemma's established apartment. Maintain street perspective and golden Friday light. | A/B only; near street object, mid facade, far skyline. |
+| ENV01-B `env01-window-threshold.png` | Match the selected facade window at closer scale, then plan a physically plausible view toward the approved room. Keep jambs near camera and do not invent visible impossible geometry. | A/B; separate window jamb/matte and clean room where needed. |
+| ENV02 `env02-cap-workspace-anchor.png` | Match approved Cap workspace, laptop and evening light; allow a right-side comic crop with clear face and error screen, then full-screen expansion. | Conditional A/B pickup if D anchor cannot support crop; no change to voice/UI. |
+| ENV03 `env03-sofa-match-pickup.png` | Use approved doorway and sofa pairs; match bun, eye location and scale while changing outfit and setting. Preserve Friday night environment. | Only if match quality fails; existing approved gag protected. |
+| ENV04-A `tr-08-night-window.png` | Same apartment window from approved sofa master. Close on mullion near 60% canvas width, rainy night, warm street reflections, droplets confined to glass. Design no ambiguous room change. | Matched anchor; separate rain/reflection mask, clean glass as needed. |
+| ENV04-B `tr-08-morning-cafe-window.png` | Attach A and approved café exterior. Match screen-space mullion and highlight position/scale but show unmistakably Saturday morning café glass and exterior materials. No night or rain. | Match cut anchor, not same apartment. |
+| ENV04-C `env04-cafe-morning-reveal.png` | Match B and MF-05A in one coherent exterior wide, with recognisable café door and Leo/Gemma staging from approved scene. Morning light and camera path consistent. | Arrival with near foliage/jamb/mid facade/far street if reveal needs depth. |
+| ENV05-A `env05-door-approach.png` | Attach approved café exterior and interior master plus doorway blocking. After greeting, view from sidewalk moving toward open door, Gemma's direction established, Leo remains near doorway. Interior visible only where plausible. | Departure plate; preserve approved greeting take. |
+| ENV05-B `VA-330_env05-threshold.png` | Same door viewed from near the jamb at the moment of entering, substantial near foreground frame, interior visible through aperture, perspective continuous with A and C. No duplicated character. | Threshold bridge; enough overscan. |
+| ENV05-C `VA-331_env05-interior-establish.png` | From just inside the same door, look towards the approved table; same window side and materials. Cap already inside, seated at established table. Show entrance-to-table geography. | Arrival before existing two-shot; no new dialogue. |
+| ENV05-D `tr-09-door-foreground.png` | Isolate the near door jamb/frame from approved B with exact perspective, material and lighting; broad enough for natural occlusion when close to camera. | Alpha/matte + `env05-threshold-clean.png` if required. |
+| ENV06-A `VA-332_env06-walking-shoes.png` | Attach Saturday outfit references. Low-angle sidewalk detail of Gemma and Cap walking in the locked direction, two pairs of shoes with grounded contact; no faces needed. | Travel insert. Optional 2–3 matched foot-contact states; no fake foot sliding. |
+| ENV06-B `VA-333_env06-street-passage.png` | A short lateral travel composition along the same neighborhood, architecture and light progression plausible between café and gallery, foreground pole/tree near camera, street depth. If characters included, preserve screen direction and silhouette. | Near/mid/far layers or shot cuts; clean background when needed. |
+| ENV06-C `tr-16-gallery-name-insert.png` | Match Art Exhibit row screen-space placement/shape to a blank neutral gallery name panel in MF-07 exterior. Keep CLOSED sign entirely out of view. | Separate editable name overlay; no early reveal. |
+| ENV06-D `VA-334_env06-gallery-arrival.png` | Match approved gallery and walking direction, Gemma leads Cap toward the door, neutral name legible as editor layer. Do not reveal CLOSED or market yet. | Arrival anchor; replace only if existing gallery-arrival insufficient. |
+| ENV07-A `env07-across-street-ots.png` | Attach approved across-street and MF-07. At gallery side, foreground shoulder/jamb, road midground and market far side. Same layout and eyeline as Cap. | Discovery wide; `tr-20-market-foreground-matte.png` only if needed. |
+| ENV07-B `env07-turn-and-step.png` | After agreeing to visit, both turn toward the established crossing direction away from gallery, natural first-step pose, same clothes. | Departure after dialogue. |
+| ENV07-C `VA-335_env07-crossing-ellipsis.png` | A safe, plausible crossing/sidewalk travel composition along the locked geography; use low-angle steps or over-shoulder movement toward market, no dramatic traffic or new plot. | Passage insert; maintain screen direction. |
+| ENV07-D `env07-market-entry.png` | From near the market entrance looking into the same stalls as the approved far wide. Canopy edge and close stall post at foreground, midground crafts, far stalls. Warm daylight and accurate arrival direction. | Approach parallax/threshold; separate canopy/post with clean plate if needed. |
+| ENV07-E `VA-336_env07-market-interior-wide.png` | Inside that entry, open a coherent colorful wide beneath cloth flags, with the pottery and poster stalls oriented consistently. Gemma and Cap have just arrived, if present. Do not jump to mug close-up. | Arrival before existing montage. |
+| ENV08-A `VA-337_env08-market-departure.png` | Match print-acquired pose and market layout. Two friends moving toward the established exit; Gemma keeps wrapped poster in left hand, phone continuity per S09. Foreground stall edge in camera track direction. | Departure / near occluder setup. |
+| ENV08-B `tr-23-market-exit-foreground.png` | Isolate a broad nearby stall post or hanging cloth from A; exact scale/perspective; enough natural coverage at closest point for plate swap. | Alpha/matte, `env08-exit-clean.png` if required. |
+| ENV08-C `VA-338_env08-sidewalk-arrival.png` | Reveal the same pair on sidewalk in same direction and outfit, roll unchanged, market receding behind or at edge. Natural light and horizon consistent. | Arrival; match walking-checklist anchor. |
+| ENV09 `env09-notebook-transition-assets.png` | Brand scrapbook: blank matte Polaroid frame, tape, page and cover, separated, no text. The story rear-wide itself stays a separate image. Use approved ZUP stationery. | Extract layers, actual alpha where needed; do not flatten story image into sheet. |
+| ENV10 `env10-book-close-anchor.png` | Match Notebook physical cover and café closure master. Plain page/cover at hinge with ample crop room; warm paper material and geometry for closure transition, no learning text baked. | Cover matte + approved café shot as distinct source. |
+
+**Asset acceptance:** test highest-use 1080p crop; check near/mid/far motion at 0/25/50/75/100%, hidden background reconstruction, edge halos, safe margins, consistent scale and focal target. Separate sources into `master`, `clean`, `foreground`, `matte`, `depth`, `insert` roles. Store registration reference and exact crop boxes; render intermediate frames before approving gen packages. Never upscale a weak crop and call it new detail. Existing TX-08/09/16/20/23/27/29–36 in §6.2c are legacy job names; the ENV jobs here extend/replace their staging, not parallel duplicates. Use same filenames where identity is preserved, version modified sources explicitly.
+
+#### Environment audio pickups — English SFX briefs
+
+Create only missing or insufficient sources, not combined effects. All dry sources without voice/music unless ambient bed; actual duration/loop and license recorded. Reuse approved physical Foley if it fits the newly staged action, not to save cost.
+
+| Proposed source | Duration trial | Prompt / use |
+|---|---|---|
+| `env04-rain-window-close.wav` | 6–10 s | Soft close rain pattering and individual droplets sliding on apartment window glass at night, diffuse distant city beyond glass, no thunder or speech; fade-friendly. |
+| `env04-morning-street.wav` | 8–12 s | Quiet sunlit neighborhood street on a Saturday morning, soft distant tires and occasional unobtrusive bird, no intelligible speech, no music; distinct from night rain. |
+| `env05-door-open.wav` | 0,8–1,6 s | One natural wooden café door opening, hinge and subtle latch contact, isolated, no crowd, no chime baked; add actual door chime separately at threshold. |
+| `env05-cafe-near.wav` | 8–12 s | Cozy café interior, diffuse nonverbal murmur, subtle cup activity far from microphone, warm enclosed acoustic, no distinguishable speech or music. |
+| `env06-street-walk.wav` | 2–4 s | Two distinct adult shoe types walking in staggered natural rhythm on dry sidewalk, isolated steps, no crowd or music; trim individual contacts to pose cuts. |
+| `env07-market-distant.wav` | 8–12 s | Craft market heard from opposite sidewalk, diffuse indistinct visitors, subtle cloth, no clear speech or music; spatially distant. |
+| `env07-market-near.wav` | 8–12 s | Same outdoor market from entry/stall distance, clearer texture and cloth movement, still no intelligible speech or music. |
+| `env07-canopy-flutter.wav` | 1–3 s | Short cloth canopy or fabric bunting rustle in light breeze, isolated and soft, no wind roar. |
+| `env08-cloth-pass.wav` | 0,5–1,2 s | Close cloth brushing softly in a market breeze as camera passes a stall edge, natural material sound, no stylized whoosh or speech; use only when visible material supports it. |
+
+MUS bridges use actual auditioned instrumental sources/stems under §5.5e; SFX generator is not the assumed music source. No invented tracks/licenses.
+
 ### 6.3. Khả năng dựng và cách kiểm
 
 - **Có sẵn.** Hard cut, hold và cặp pose dựng trực tiếp cho match cut `S04b`, deadpan `S06c`, mắt Cap `S07c`. Inset/polygon và chuyển split được triển khai trong [comic_factories.py](../../../../../../tools/vidkit/vidkit/project/impl/comic_factories.py). Dùng cho panel hồi tưởng hoặc chi tiết khi test cho thấy điểm nhìn rõ. Cue thoại, ambience và SFX bám mã cut trong [audio design](06b_AUDIO_DESIGN.md).
@@ -1671,13 +2007,17 @@ Thời lượng dưới đây là cửa sổ thử cho miếng hài, không ph�
 
 ---
 
-### 6.4. Dynamic Editing & Sound Implementation Pass
+### 6.4. Cinematic Environment, Dynamic Editing & Sound Implementation Pass — v2.15
 
-1. Freeze bản v2.13 mới nhất, Opening D và voice takes; lưu baseline render/manifest. Kiểm latest source thật, pickup Leo chưa có take không coi là đã thu. Đối chiếu timeline và `06b_AUDIO_DESIGN.md`; giải quyết cue cũ/mới trùng bằng mapping ID, không sửa upstream thoại hoặc voice block.
-2. Tạo transition manifest theo TR-01..36 và score manifest MUS-01..16 + FX/Foley. Với mỗi cue ghi source URI/path/license, trạng thái, actual frame/timecode, geometry/easing, bus, gain/fades, sync anchor và guard CK. Các mã logic chưa phải Vidkit API. Audit API hiện hành, thử mask/polygon/inset/keyframes, audio overlap/automation; nếu gap, implement/test theo quy trình repo hoặc compositing clip có alpha/định thời đúng. Không đánh dấu capability PASS từ mô tả này.
-3. Dựng candidate riêng các điểm TR-08, TR-09, TR-15, TR-16, TR-20, TR-23 và TR-27–36. A/B so baseline ở cùng mức nghe, cùng thoại và story/learning content. Opening TR-01–05 chỉ A/B nếu mở revision. Chọn bản có động cơ kể chuyện, không chấm theo số hiệu ứng.
-4. Audition BGM và SFX trên đoạn có voice thật. Lập music in/out, bar/beat, key/stem và transitions; render mix dialogue-only, music-only, SFX/AMB/FOL/COM/TRN stems hoặc nhóm tương đương khi công cụ hỗ trợ, và full mix. QC mono/phone, clipping, sync, CK guards, fatigue. Nếu thiếu source có license, tìm/thu/gen mới thay vì lấp bằng stock bất kỳ.
-5. Ghép toàn Long (S00–TPL-08); kiểm continuity, thời gian học, marker actual, QG-6. Cập nhật storyboard/Audio Design/asset register/timeline theo quyết định thật, không chỉ proposal. Xuất MP4 full episode, A/B clips có timecode, mix/stems và QC report. Chỉ chốt Owner acceptance sau nghe xem toàn tập. Không ép 07:31.57 làm target; không giảm chất lượng để reuse hoặc tiết kiệm. Không skeletal animation.
+1. Freeze source snapshot v2.14 mới nhất, Opening D, Final Pacing và candidate slow-holds (§8.5); xác minh actual filenames/hash/take/manifest trước khi dùng. Pickup Leo chưa có take không coi đã thu. Giữ toàn bộ thoại và voice block. Tách rõ `APPROVED_BASELINE`, `REPORTED_CANDIDATE`, `PLANNED_V215`, `BUILT`, `REVIEWED`, `OWNER_ACCEPTED`; không ghi PASS từ kế hoạch.
+2. Block geometry trước khi gen: vẽ floor plan café (cửa/Leo/bàn/window), street gallery–market (cửa/road/crossing/entry), market exit. Chốt screen direction, camera axis, near/mid/far, cut/occlusion anchor và ánh sáng. Dựng wireframe động theo §5.8 bằng actual aspect/crop, không chỉ contact sheet. Chọn shot chain phù hợp; không bắt buộc mọi ENV dùng parallax.
+3. Lập generation manifest §6.2e, lấy approved source làm ref, tạo clean plates/mattes/intermediate shots khi cần. Cấp đủ nguồn lực cho ý đồ, không tiết kiệm bằng việc hạ chất lượng. Kiểm native resolution, registration, hidden area, crop và edge. Tách layer thực tế; ghi filename, source/approval, z/depth order và transform. Không yêu cầu gen mọi source vô điều kiện nếu source đã đạt.
+4. Audit Vidkit hiện hành theo repo: xác minh API timeline/compositing, alpha/masks, animated transform, clip overlap, audio gain/fade/EQ. Các ID ENV/TR/MUS/FX là logic, không phải API. Nếu thiếu camera/matte/audio capability, implement/test theo quy trình repo hoặc precomposited deterministic 1920×1080@30 clip và WAV bridge nhập timeline qua interface hỗ trợ. Kiểm alpha/order, fps, duration, sync và render reproducibility. Không thay thiếu capability bằng static cut, không sửa skeletal/voice block.
+5. **Priority build:** ENV-TR-04/05/06/07A+B/08 trước, sau đó ENV-TR-09/10 và các chapter/SHOT/PANEL cue còn thiếu. Opening 01/02 chỉ A/B riêng; ENV03 giữ gag. Mỗi clip gồm cả outgoing, passage, arrival + ít nhất 2 s context hai phía (hoặc đủ lượt thoại). Render A baseline/B candidate cùng thoại/mức nghe. A/B ở playback 1x có tiếng, thêm silent visual pass để kiểm geometry và audio-only để kiểm perspective. Frame inspection chỉ hỗ trợ, không thay review motion. Reject slideshow ngay cả nếu duration, decode và lint đạt.
+6. Audition score MUS-01..16, đặc biệt musical bridges §5.5e; tạo source thật, license, phrase/bar, gain/fade/EQ, contact sync, silence, CK guard. Điều khiển distant/near riêng, không giả sound bridge bằng một whoosh; render grouped dialogue/music/SFX/AMB stems nếu capability cho phép. Đo LUFS/true peak/mono, nghe trên loa điện thoại; số đo không thay creative review.
+7. Ghép toàn Long và đồng bộ storyboard, `06b_AUDIO_DESIGN.md`, asset register, actual timeline, cue manifest. Giữ inset chợ 3 s, pocket 3 s, learning windows sau settle, Opening D approved; không ép runtime 07:31.57 hoặc 07:21.24. Xuất MP4 review full 1080p30, A/B priority reel, riêng continuous ENV clips, audio-only/stems, QC report timecode và hash. Chỉ chốt sau Owner xem nghe thực tế; nếu chưa đạt VQ-21, QG-6 OPEN.
+
+**Environment cue record (mỗi ENV):** `env_id | linked_tr | story_anchor | outgoing source/crop | passage shots | incoming source/crop | world layout/axis | frame range | camera path/keyframes/easing | near/mid/far transforms | occlusion/plate swap frame | AMB distance/EQ/fade | Foley | MUS source/bar/in/out | dialogue/CK guard | settle | actual render/hash | A/B verdict | owner acceptance`. Không đánh dấu complete nếu chỉ có shot list hoặc clip slideshow. Với ENV-TR-07 tách A discovery và B approach, record riêng timing và dialogue boundaries.
 
 ---
 
@@ -1701,17 +2041,18 @@ Thời lượng dưới đây là cửa sổ thử cho miếng hài, không ph�
 | `VQ-14` | Cognitive Processing & Breathing Room. Có thời gian đọc, nhớ hoặc tự đáp theo từng hoạt động. | Đo riêng cửa sổ hiển thị, thoại, ngắt trong take, khoảng sau lời và thời gian thực hiện. Xem thử trên điện thoại. |
 | `VQ-15` | Chapter Transition & Reorientation. Hoạt động cũ hoàn tất, phần mới nhận diện và ổn định trước lời dẫn. | Kiểm đủ sáu mốc của từng điểm chuyển theo §8.2 trên MP4. |
 | `VQ-16` | Full Episode Viewing Experience. Story, phần học và kết tập có nhịp riêng, dễ theo dõi khi xem liền. | Ba lượt QC theo §8.2 và xác nhận nghe xem của Owner. |
-
 | `VQ-17` | Dynamic editing: chuyển cảnh có động cơ, variation và settle; không slideshow/hiệu ứng lặp máy móc, không phá trục. | Transition manifest TR-01..36, A/B clips trọng điểm, đầu/giữa/cuối transition ở 1080p; Owner xem liên tục. |
 | `VQ-18` | Musical storytelling: nhận diện theme, biến thể, điểm vào/ra theo phrase, dropout có chủ đích, không stock bed đơn điệu. | Score manifest MUS-01..16 với source/license và audio-only/full mix, audit cue theo timecode. |
 | `VQ-19` | SFX/ambience: contact chính xác, perspective, accents chọn lọc, sound bridge; không lặp whoosh/ding hoặc che thoại. | SFX manifest, stems hoặc grouped buses, sync test, mono/phone audition. |
 | `VQ-20` | Entertainment & learning balance: truyện đủ hấp dẫn không cần mục tiêu học; chương có identity, khoảng học không bị transition chiếm. | Xem full MP4, kiểm cửa sổ CK/Recall/Your Turn/Summary, phản hồi Owner có timecode; technical PASS không thay creative PASS. |
 
-**Trạng thái QG-6.** Mở. VQ-17…20 chưa nghiệm thu; VQ-13…16 và các mục còn mở tiếp tục theo baseline. Không coi file revision là render hoặc mix đã đạt.
+| `VQ-21` | Cinematic Spatial & Temporal Continuity: departure/passage/arrival có động cơ; world geography, camera depth, transition continuity, âm thanh xa/gần và musical bridge; không slideshow, không giảm learning windows. | Continuous A/B MP4 cho ENV-TR-04/05/06/07A+B/08 và review các ENV còn lại; normal playback 1x có âm, silent visual pass, audio-only; frame checks cho matte/occlusion; actual timeline/manifest/hash; Owner chấp nhận từng cue. |
+
+**Trạng thái QG-6.** OPEN. VQ-17…20 chưa nghiệm thu; VQ-21 mới và chưa thực thi. VQ-13…16 và các mục còn mở giữ theo baseline. Candidate v2.14 được báo cáo tại §8.5, không phải bằng chứng PASS v2.15.
 
 ## 8. Bản dựng Final Pacing và QC
 
-Opening D là chuẩn cho phần mở. Thời lượng S04–S09 theo diễn xuất, khoảng phản ứng và hành động trong khung. Bản v2.14 thêm thời gian chuyển/settle nếu cần, không trừ vào hoạt động học. Mọi thử nghiệm opening chỉ xuất candidate A/B.
+Opening D là chuẩn cho phần mở. Thời lượng S04–S09 theo diễn xuất, khoảng phản ứng và hành động trong khung. Bản v2.15 thêm thời gian passage/arrival/settle theo §5.8 nếu cần, không trừ vào hoạt động học hoặc 3 s holds đã yêu cầu. Mọi thử nghiệm opening chỉ xuất candidate A/B.
 
 ### 8.1. Bàn đọc và thu thoại
 
@@ -1726,6 +2067,9 @@ Opening D là chuẩn cho phần mở. Thời lượng S04–S09 theo diễn xu�
 - **Mỗi mục học.** Ghi lúc chữ ổn định và biến mất, onset và offset lời, các khoảng ngắt trong take và thời gian sau lời. Đếm riêng cửa sổ đọc, nhớ hoặc tự trả lời. Nếu một phần thời gian hiển thị trùng giọng hoặc chuyển động gây chú ý, ghi rõ đoạn trùng.
 - **Mỗi điểm chuyển chương.** Ghi sáu mốc hoàn tất → dư âm → chuyển → nhận diện → ổn định → hoạt động mới. Ở Story → Notebook, thử nụ cười rồi wide đi tiếp, tiếng mở sổ và trang ổn định rồi mới vào giọng dẫn.
 - **Ba lượt QC.** Nghe audio-only để kiểm nhóm ý, trọng âm, ngập ngừng và khoảng đáp. Xem cả hình và tiếng để kiểm điểm cắt, diễn xuất và lắng xuống. Xem trên điện thoại và thực sự đọc, nghe, nhớ, tự trả lời. Ghi timecode, vấn đề và kết quả kiểm lại trên cùng bản MP4.
+
+
+- **Environment-specific QC (v2.15).** Xem continuous outgoing→passage→arrival 1x, chấm riêng: (1) rời cảnh cũ, (2) nhận diện thời gian/địa lý mới, (3) chuyển động camera hoặc ellipsis có động cơ, (4) reveal/arrival, (5) acoustic perspective và score, (6) không cảm giác slideshow, (7) không phá thoại/học. Ghi cue/timecode/issue/severity/repair/re-render. Không lấy 2 fps flipbook thay playback. Với priority ENV, bất kỳ lỗi static jump, axis đảo, lộ matte, thoại bị che, reveal sớm hoặc giảm learning window đều phải sửa trước Owner acceptance. Hard cut purposeful (gag, eyeline, ellipsis) vẫn PASS nếu cả sequence đạt.
 
 
 ### 8.3. Bản ráp và bằng chứng
@@ -1767,3 +2111,56 @@ Mốc tính theo giây. Với Notebook, đọc tuần tự thời gian cả th�
 Ghi theo từng cue `TR-ID | baseline time | candidate time | source/crop/matte | actual duration/settle | audio cue/source | CK overlap | issue | decision | render/hash`. Với score `MUS-ID | source/license | phrase/bar | in/out | gain/duck | mute/return | audition decision`. Với SFX `FX/Foley ID | source/license | sync frame | bus/gain/fade | issue`. Test full mix, audio-only, phone/mono; kiểm xem không lời học có vẫn thú vị, đoạn nào đều đều, chỗ nào quá tải, rồi thử lại cùng đoạn. Không đánh dấu PASS nếu chỉ kiểm decode hoặc không nghe bản mix.
 
 **Changelog v2.14:** sửa trực tiếp từ snapshot Owner gửi `Pasted text(20261209-152332).txt`; cập nhật §1.5, §3, §5.2–5.7, §6.2c–d, §6.4, §7–8. Giữ nguyên các khối prompt mỹ thuật/character gốc, toàn bộ dòng thoại hiện hành, source/crop/approval do bản trước báo cáo và các số baseline. Bổ sung 36 cue transition, 16 cue BGM, five-layer SFX và pickup manifest; sửa mapping S05 theo thoại rút gọn và Leo. Chưa truy cập repo, Audio Design file riêng, MP4/timeline hoặc audio source thực tế để audition/verify; các mã mới và timing là yêu cầu thiết kế, không phải kết quả build.
+
+
+### 8.6. v2.15 — Environment transition implementation status
+
+| Cue | Status hiện tại | Evidence cần trước duyệt |
+|---|---|---|
+| ENV-TR-01/02 | PLANNED A/B, D approved baseline | Candidate riêng, không ghi đè D. |
+| ENV-TR-03 | Baseline match cut được tài liệu trước báo cáo, giữ gag | Kiểm nối trên bản full; chỉ pickup nếu cần. |
+| ENV-TR-04 | D có hai plate mới và clip có tiếng | So D với C trên điện thoại. Kiểm mặt trời, thời gian đọc cả khu phố và chuyển sang mặt tiền. C là mốc thử trụ kính. |
+| ENV-TR-05 | C thử grid hai ô và dời lời Gemma | So B/C có tiếng ở 1×. Kiểm đủ thời gian định vị bàn Cap trước câu “Morning!”. Leo chờ take. |
+| ENV-TR-06 | Có A/B và ba plate mới | Kiểm grid đi phố, khoảng nhìn trước lời Gemma và điểm xuất hiện đầu tiên của biển/khóa. So A/B rồi cân nhắc thêm match checklist → tên gallery. |
+| ENV-TR-07A/B | Có A/B, dùng mốc inset 3,00 s và có đoạn đi qua đường | Kiểm lời đồng ý trước khi bước, giữ hướng qua đường và âm mở gần sau khi sang. |
+| ENV-TR-08 | Có A/B/C với lối ra, cột tiền cảnh và vỉa hè | C giữ vỉa hè xuyên qua callback. Kiểm lúc cột che điểm đổi hình, tay giữ cuộn poster và inset 3,00 s. |
+| ENV-TR-09/10 | Có A/B cho Polaroid và đóng sổ | So khi xem liền đoạn, giữ cửa sổ đọc và khoảng nghỉ trước thoại. |
+
+**Clip A/B ENV-TR-04.** [A v2.14, 11,10 s](../owner-review/pacing-pass/environment-v2.15/ENV04-A-v214-context.mp4) · [B thử nhịp v2.15, 14,05 s](../owner-review/pacing-pass/environment-v2.15/ENV04-B-v215-timing-review.mp4). A trích bản slow-holds từ 00:47,50 đến 00:58,60. B giữ thoại trước/sau và thay chỗ nối kính tại 00:51,14–00:52,24 bằng 4,00 s gồm sofa hướng kính 0,90 s → kính mưa 0,90 s → kính sáng 0,80 s → mở mặt tiền 1,40 s. Mưa lùi trước match cut, ambience sáng chỉ vào ở kính sáng. Clip dùng dịch điểm nhìn và đổi cỡ cảnh trên plate hiện có, ghép bằng FFmpeg để thử nhịp. Đã kiểm decode, 720p30, track tiếng và frame theo từng nhịp. Chưa có plate tách chiều sâu, chưa thay timeline production, chưa có duyệt Owner. Hai điểm cần sửa khi sản xuất là kích thước/điểm neo mullion ở cut và Gemma xuất hiện sớm ở mép crop sáng.
+
+**Clip C sau feedback chuyển cảnh còn nhảy.** [C · nối đêm–sáng qua trụ kính, 13,92 s](../owner-review/pacing-pass/environment-v2.15/ENV04-C-v215-window-occlusion.mp4). Từ giây 3,63 của clip, hướng camera từ sofa về kính trong cùng plate. Trong khoảng 0,74 s, trụ kính cận máy quét theo hướng camera và che đường đổi hình. Phía sau trụ là mặt tiền café, mở dần từ chi tiết kính đến wide bằng cùng một plate. C giữ thoại đầu/cuối từ bản mốc và làm lại cầu mưa–phố. Đã kiểm frame liên tiếp quanh mép che và decode 720p30 có tiếng. C là thử compositing từ tranh hiện có, chiều sâu hiện giới hạn ở lớp trụ tiền cảnh. Quyết định có cần gen lại kính hay không sau khi xem C ở tốc độ thật.
+
+**Clip D · Thêm bình minh và toàn khu phố.** [Clip có tiếng, 15,19 s](../owner-review/pacing-pass/environment-v2.15/ENV04-D-v215-sunrise-neighborhood-cafe.mp4). Từ khoảng 0:04,9 là mặt trời trên mái nhà, tiếp đó là toàn khu phố từ 0:06,5 và mặt tiền café từ 0:08,8. Hai plate mới được kiểm trực quan theo BP-14, có mặt trời hiện rõ và quán còn nằm ở trung cảnh trong toàn phố. Đã kiểm frame theo nhịp, decode 720p30 và stream tiếng. Clip đang ở trạng thái candidate để xem ở tốc độ thật. Timeline full chưa tích hợp.
+
+**Thứ tự chuẩn bị nguồn hình.** Dùng mốc v2.14 và [BP-14](../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg) cho từng lượt. Gắn master trước và sau chuyển để giữ đúng bối cảnh, thời điểm, hướng đi và canon.
+
+1. **ENV04-SUN/WIDE** · Đã gen và ráp D. Cận kính sáng ENV04-B là một lựa chọn dựng nếu cần kiểm thêm phương án match kính sau khi so D.
+2. **ENV05-B/C** · Đã gen và ráp candidate. Dời chuông và chỉnh ranh giới cảnh theo take Leo khi nhận được.
+3. **ENV07-B/C/D/E** · Khóa trục từ gallery tới chợ; dựng quay bước sau lời đồng ý, qua đường, qua mép sạp và wide tới nơi. Chọn nguồn wide hiện có nếu nối được layout với entry và trước khi nhân vật bắt đầu khám phá đồ.
+4. **ENV06-A/B/D** · Đã gen và ráp grid cùng arrival sạch. Biển tên trung tính ENV06-C là phương án thử tiếp nếu cần graphic match. **ENV08-A/B** · Quầy đến lối ra và cột/vải che theo camera; đối chiếu pose cuộn poster và hướng với hai người đã ở vỉa hè.
+
+**Tích hợp.** Vidkit 044E đã bàn giao. VP-027 dựng candidate từ v2.14 slow-holds với TR-20/TR-24 dùng panel-local, năm lần mở Recall và TR-10 dùng góc theo mắt Gemma. Những đoạn chuyển môi trường v2.15 còn lại có reel riêng để duyệt theo §5.8 và §6.4. [QC và video 044F](../owner-review/epic044f/QC.md).
+
+**ENV-TR-05 · A/B từ ngoài vào quán.** [A v2.14, 7,37 s](../owner-review/pacing-pass/environment-v2.15/ENV05-A-v214-door-cut.mp4) · [B v2.15, 9,82 s](../owner-review/pacing-pass/environment-v2.15/ENV05-B-v215-threshold-to-cap.mp4). B dùng mặt tiền làm điểm xuất phát, tách dải vân cửa từ plate ngưỡng để che chỗ đổi hình, mở góc rộng thấy bàn Cap rồi sang two-shot. Cầu mới dài 2,90 s. Góc cửa bắt đầu lướt ở khoảng 0:03,0, nội thất rộng có từ khoảng 0:04,1, two-shot trở lại khoảng 0:05,3. Giữ thoại Gemma/Cap từ mốc, chưa có take Leo. Kiểm frame trước/trong/sau mép che và giải mã 720p30 có tiếng. Bản review vẫn dùng nhịp lược khi chuyển từ Cap đọc sách sang lúc Gemma đã ngồi. Timeline full chưa tích hợp.
+
+**ENV-TR-05 · C giữ trang và dời “Morning!”.** [Clip C, 11,82 s](../owner-review/pacing-pass/environment-v2.15/ENV05-C-v215-grid-morning-hold.mp4). Sau khoảng 2,40 s, giữ mặt tiền bên trái và mở ô cửa bên phải trong 0,50 s. Hai ô đứng yên đến 4,70 s. Chuông tại khoảng 3,60 s khi grid đã ổn định. Sau đó mở một góc rộng trong quán, chỉ có room tone trong 2,60 s để thấy Cap và bàn. Cắt vào two-shot ở khoảng 7,30 s, “Morning!” bắt đầu khoảng 7,45 s. Kiểm frame quanh mở grid, góc rộng và điểm cắt vào thoại. Giữ take Gemma hiện có, chưa có take Leo.
+
+**ENV-TR-06 · Café → gallery.** [A v2.14](../owner-review/pacing-pass/environment-v2.15/ENV06-A-v214-cafe-gallery.mp4) · [B v2.15, 13,52 s](../owner-review/pacing-pass/environment-v2.15/ENV06-B-v215-travel-grid-gallery.mp4). Giữ “Deal.” từ bản mốc. Sau khoảng 1,93 s, giữ trang hai ô 2,70 s với phố ở trên và khung chân ở dưới. Từ khoảng 4,63 s, giữ arrival sạch trong lúc người xem định vị, rồi nghe “Here we are!” khoảng 6,90 s. Cap và Gemma có cùng hướng bước như nguồn. Chỉ về ảnh có biển/khóa khi họ thực sự khựng lại, khoảng 9,6 s. B không dùng insert checklist/biển tên, dùng nền phố và nhạc nối hiện có, chưa có Foley giày khớp vỉa hè. Đã đọc các trạng thái frame và giải mã clip có tiếng. Timeline full chưa tích hợp.
+
+**ENV-TR-07 · Nhìn thấy chợ và đi vào chợ.** [A v2.14](../owner-review/pacing-pass/environment-v2.15/ENV07-A-v214.mp4) · [B v2.15](../owner-review/pacing-pass/environment-v2.15/ENV07-B-v215-crossing-and-entry.mp4). Cả đoạn phát hiện, inset 3,00 s và lời đồng ý đến từ nguồn v2.14. Sau “Okay, let’s go!”, thêm 4,30 s cho hai người bước qua đường rồi giữ wide dưới tán bạt, trước montage. Nền chợ mở từ xa sang gần trong phần di chuyển.
+
+**ENV-TR-08 · Rời chợ ra vỉa hè.** [A v2.14](../owner-review/pacing-pass/environment-v2.15/ENV08-A-v214.mp4) · [B v2.15](../owner-review/pacing-pass/environment-v2.15/ENV08-B-v215-market-exit-sidewalk.mp4). Sau câu chốt ở sạp, thêm 2,60 s cho hướng đi, cột che điểm nối và wide phố. Câu hỏi lịch đi trên vỉa hè. Giữ các trạng thái cất điện thoại 0,86 / 1,20 / 0,94 s và bố trí inset bên phải để thấy cả hai mặt.
+
+**ENV-TR-08 · C giữ continuity.** [Clip C](../owner-review/pacing-pass/environment-v2.15/ENV08-C-v215-market-exit-sidewalk.mp4). Dùng plate vỉa hè đến hết câu “Actually... forget the schedule” và phản ứng “Really?”. Đổi sang tay không ở pha tay buông, giữ poster tay trái. Tránh lộ mâu thuẫn điện thoại còn trên wide sau khi ra khỏi inset. Giữ đường tiếng gốc ở đoạn đối đáp.
+
+**ENV-TR-09 · Từ truyện sang Notebook.** [A v2.14](../owner-review/pacing-pass/environment-v2.15/ENV09-A-v214.mp4) · [B v2.15](../owner-review/pacing-pass/environment-v2.15/ENV09-B-v215-story-polaroid-notebook.mp4). Khung lưng cuối truyện thành ảnh Polaroid trên trang, có bóng và tape, rồi mới mở trang Note 01 hiện hành. Cầu dài 2,70 s, giữ thời gian đã đứng yên của trang học và take theo bản mốc.
+
+**ENV-TR-10 · Từ Summary về café.** [A v2.14](../owner-review/pacing-pass/environment-v2.15/ENV10-A-v214.mp4) · [B v2.15](../owner-review/pacing-pass/environment-v2.15/ENV10-B-v215-close-book-return-cafe.mp4). Sau cửa sổ Summary của bản mốc, gập bìa quanh gáy và trở về café trong 2,20 s. Dùng bìa booklet thật và khung café hiện hành. Thoại vào sau khi khung ổn định.
+
+**ENV-TR-05 · E đi theo mắt Gemma khi vào bàn.** [Clip E](../owner-review/pacing-pass/environment-v2.15/ENV05-E-v215-coffee-eyeline-and-reaction.mp4). Giữ nhịp qua cửa của C đến 0:07,30. Sau “Morning!”, cắt xuống hai tách khoảng 0:08,20. Trở lại cận Gemma khoảng 0:09,73, giữ qua “Your usual” ngoài khung và khoảng 0,6 s sau đáp. Dùng hai take gốc và room tone nhẹ trong đoạn ở bàn. Các tách nằm yên và Cap đáp trên hình Gemma. C còn ô lặp mặt bàn để đối chiếu.
+
+**Reel review ENV-TR-04–10.** [Xem các candidate theo chương, đã thay ENV-TR-05 bằng E](../owner-review/pacing-pass/environment-v2.15/pilot01-v215-environment-review-reel-r3.mp4). Đây là các trích đoạn nối để duyệt, gồm cả ngữ cảnh quanh cue. Kiểm frame và giải mã video/âm thanh đã chạy. Còn xem nghe liền ở tốc độ thật trên điện thoại, take Leo và tích hợp vào timeline sản xuất. Opening D vẫn là mốc.
+
+**Kiểm đúng phiên bản TR-10.** [Clip riêng từ “Morning!”, 5,17 s](../owner-review/pacing-pass/environment-v2.15/TR10-coffee-eyeline-cut.mp4) · [So frame C, E và reel R3](../owner-review/pacing-pass/environment-v2.15/TR10-check-old-vs-new.jpg). Đoạn thay trong E bắt đầu từ 0:07,30; trong R3 từ khoảng 0:22,50. Reel tên cũ và timeline v2.14 vẫn chứa ô proof cũ.
+
+**Changelog v2.15:** nguồn trực tiếp `Pasted text(20261209-181623).txt` (snapshot v2.14 có candidate/slow/holds). Bổ sung §1.6, §5.5e, §5.8, §6.2e, VQ-21 và §8.6; sửa trực tiếp các beat môi trường, TR mapping, execution contract và trạng thái. Giữ nguyên dialogue lines, toàn bộ fenced prompt gốc, năm CK, learning windows, Opening D, 3 s holds chợ/cất máy và report §8.5. Các lựa chọn camera và timing mới là đề xuất đạo diễn theo feedback Owner; không đổi canon, không thêm thoại hoặc plot mới.

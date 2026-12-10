@@ -1,7 +1,7 @@
 {
   "version": "2.14-candidate",
   "clock": "Seconds from S04, excluding Opening D. Frame values are nearest 30 fps frame.",
-  "source_licences": "Sources listed in VP-026_en asset-register.md. Music and existing media are in-house candidates, subject to publication checks.",
+  "source_licences": "Sources listed in Pilot 01 asset-register-long-en.md. Music and existing media are in-house candidates, subject to publication checks.",
   "opening": {
     "file": "opening-preparation-d.mp4",
     "bytes": 10067569,
@@ -47,7 +47,7 @@
           "out": 1.44,
           "start_frame_30": 0,
           "end_frame_exclusive_30": 43,
-          "picture": "../../owner-review/pacing-pass/art-04-01-door-phone-down.png"
+          "picture": "../../owner-review/pacing-pass/VA-284_art-04-01-door-phone-down.png"
         }
       ]
     },
@@ -64,7 +64,7 @@
           "out": 2.64,
           "start_frame_30": 43,
           "end_frame_exclusive_30": 79,
-          "picture": "../../owner-review/pacing-pass/art-04-01-sofa-bun-match.png",
+          "picture": "../../owner-review/pacing-pass/VA-285_art-04-01-sofa-bun-match.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -111,7 +111,7 @@
           "out": 6.281,
           "start_frame_30": 172,
           "end_frame_exclusive_30": 188,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/night-glass.jpg",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-307_night-glass.jpg",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -123,7 +123,7 @@
           "out": 6.821,
           "start_frame_30": 188,
           "end_frame_exclusive_30": 205,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/morning-glass.jpg",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-308_morning-glass.jpg",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -135,7 +135,7 @@
           "out": 5.851,
           "start_frame_30": 43,
           "end_frame_exclusive_30": 176,
-          "sound": "../../assets/audio/sfx/dynamic-editing/amb1-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-317_amb1-bed.mp3",
           "level_db": -26,
           "below_voice_db": null,
           "fade_in": 0.28,
@@ -198,7 +198,7 @@
           "out": 61.157,
           "start_frame_30": 291,
           "end_frame_exclusive_30": 1835,
-          "sound": "../../assets/audio/sfx/dynamic-editing/amb2-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
           "level_db": -26,
           "below_voice_db": null,
           "fade_in": 0.18,
@@ -233,7 +233,7 @@
           "out": 14.18,
           "start_frame_30": 314,
           "end_frame_exclusive_30": 425,
-          "picture": "../../owner-review/storyboard-v2.10/layout/PROOF-COFFEE.jpg",
+          "picture": "../../owner-review/storyboard-v2.10/layout/VA-141_PROOF-COFFEE.jpg",
           "geometry": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -305,7 +305,7 @@
           "out": 28.007,
           "start_frame_30": 753,
           "end_frame_exclusive_30": 840,
-          "picture": "../../owner-review/pacing-pass/art-06-01-phone-turn.png",
+          "picture": "../../owner-review/pacing-pass/VA-286_art-06-01-phone-turn.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -340,7 +340,7 @@
           "out": 34.247,
           "start_frame_30": 840,
           "end_frame_exclusive_30": 1027,
-          "picture": "../../owner-review/pacing-pass/art-06-01-phone-turn.png",
+          "picture": "../../owner-review/pacing-pass/VA-286_art-06-01-phone-turn.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -475,7 +475,7 @@
           "out": 47.747,
           "start_frame_30": 1370,
           "end_frame_exclusive_30": 1432,
-          "picture": "../../owner-review/pacing-pass/art-06-02-cap-looks-up.png",
+          "picture": "../../owner-review/pacing-pass/VA-287_art-06-02-cap-looks-up.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -544,7 +544,7 @@
           "out": 143.395,
           "start_frame_30": 1828,
           "end_frame_exclusive_30": 4302,
-          "sound": "../../assets/audio/sfx/dynamic-editing/amb3-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3",
           "level_db": -26,
           "below_voice_db": null,
           "fade_in": 0.18,
@@ -567,7 +567,7 @@
           "out": 70.614,
           "start_frame_30": 1960,
           "end_frame_exclusive_30": 2118,
-          "picture": "../../assets/images/final-pacing/art-07-01-gemma-reads-sign.png",
+          "picture": "../../assets/images/final-pacing/VA-294_art-07-01-gemma-reads-sign.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -579,7 +579,7 @@
           "out": 65.33,
           "start_frame_30": 1944,
           "end_frame_exclusive_30": 1960,
-          "picture": "../../assets/images/final-pacing/art-07-01-gallery-halt.png",
+          "picture": "../../assets/images/final-pacing/VA-292_art-07-01-gallery-halt.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -591,7 +591,7 @@
           "out": 69.065,
           "start_frame_30": 1960,
           "end_frame_exclusive_30": 2072,
-          "picture": "../../owner-review/storyboard-v2.10/layout/PROOF-CLOSED.jpg",
+          "picture": "../../owner-review/storyboard-v2.10/layout/VA-142_PROOF-CLOSED.jpg",
           "geometry": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -642,7 +642,7 @@
           "out": 70.614,
           "start_frame_30": 1960,
           "end_frame_exclusive_30": 2118,
-          "picture": "../../assets/images/final-pacing/art-07-01-gemma-reads-sign.png",
+          "picture": "../../assets/images/final-pacing/VA-294_art-07-01-gemma-reads-sign.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -654,7 +654,7 @@
           "out": 74.883,
           "start_frame_30": 2118,
           "end_frame_exclusive_30": 2246,
-          "picture": "../../assets/images/final-pacing/art-07-01-gemma-checks-phone.png",
+          "picture": "../../assets/images/final-pacing/VA-293_art-07-01-gemma-checks-phone.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -675,7 +675,7 @@
           "out": 78.567,
           "start_frame_30": 2246,
           "end_frame_exclusive_30": 2357,
-          "picture": "../../assets/images/final-pacing/art-07-01-cap-across-street.png",
+          "picture": "../../assets/images/final-pacing/VA-295_art-07-01-cap-across-street.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -687,7 +687,7 @@
           "out": 119.844,
           "start_frame_30": 2250,
           "end_frame_exclusive_30": 3595,
-          "sound": "../../assets/audio/sfx/dynamic-editing/market-reveal-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-320_market-reveal-bed.mp3",
           "level_db": -30,
           "below_voice_db": null,
           "fade_in": 0.55,
@@ -710,7 +710,7 @@
           "out": 89.234,
           "start_frame_30": 2380,
           "end_frame_exclusive_30": 2677,
-          "picture": "../../assets/images/final-pacing/art-08-01-market-across-street.png",
+          "picture": "../../assets/images/final-pacing/VA-296_art-08-01-market-across-street.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -722,7 +722,7 @@
           "out": 79.347,
           "start_frame_30": 2357,
           "end_frame_exclusive_30": 2380,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/tr20-market-registered.png",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-322_tr20-market-registered.png",
           "geometry": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -787,7 +787,7 @@
           "out": 97.184,
           "start_frame_30": 2731,
           "end_frame_exclusive_30": 2916,
-          "picture": "../../assets/images/final-pacing/art-08-01-cap-notices-pottery.png",
+          "picture": "../../assets/images/final-pacing/VA-298_art-08-01-cap-notices-pottery.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -799,7 +799,7 @@
           "out": 91.034,
           "start_frame_30": 2677,
           "end_frame_exclusive_30": 2731,
-          "picture": "../../assets/images/final-pacing/art-08-01-page.png",
+          "picture": "../../assets/images/final-pacing/VA-297_art-08-01-page.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -811,7 +811,7 @@
           "out": 98.829,
           "start_frame_30": 2916,
           "end_frame_exclusive_30": 2965,
-          "picture": "../../assets/images/final-pacing/art-08-01-cap-notices-pottery.png",
+          "picture": "../../assets/images/final-pacing/VA-298_art-08-01-cap-notices-pottery.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -823,7 +823,7 @@
           "out": 98.829,
           "start_frame_30": 2916,
           "end_frame_exclusive_30": 2965,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/tr21-grip-registered.png",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-323_tr21-grip-registered.png",
           "geometry": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -874,7 +874,7 @@
           "out": 115.228,
           "start_frame_30": 3092,
           "end_frame_exclusive_30": 3457,
-          "picture": "../../assets/images/final-pacing/art-08-02-print-page.png",
+          "picture": "../../assets/images/final-pacing/VA-302_art-08-02-print-page.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -886,7 +886,7 @@
           "out": 99.049,
           "start_frame_30": 2965,
           "end_frame_exclusive_30": 2971,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/tr22-mug-down-registered.png",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-324_tr22-mug-down-registered.png",
           "geometry": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -928,7 +928,7 @@
           "out": 119.844,
           "start_frame_30": 3457,
           "end_frame_exclusive_30": 3595,
-          "picture": "../../assets/images/final-pacing/art-08-02-print-acquired.png",
+          "picture": "../../assets/images/final-pacing/VA-303_art-08-02-print-acquired.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -949,7 +949,7 @@
           "out": 124.827,
           "start_frame_30": 3595,
           "end_frame_exclusive_30": 3745,
-          "picture": "../../owner-review/pacing-pass/art-09-01-walking-checklist.png",
+          "picture": "../../owner-review/pacing-pass/VA-304_art-09-01-walking-checklist.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -961,7 +961,7 @@
           "out": 119.844,
           "start_frame_30": 3457,
           "end_frame_exclusive_30": 3595,
-          "picture": "../../assets/images/final-pacing/art-08-02-print-acquired.png",
+          "picture": "../../assets/images/final-pacing/VA-303_art-08-02-print-acquired.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -973,7 +973,7 @@
           "out": 143.395,
           "start_frame_30": 1828,
           "end_frame_exclusive_30": 4302,
-          "sound": "../../assets/audio/sfx/dynamic-editing/amb3-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3",
           "level_db": -26,
           "below_voice_db": null,
           "fade_in": 0.18,
@@ -996,7 +996,7 @@
           "out": 125.577,
           "start_frame_30": 3745,
           "end_frame_exclusive_30": 3767,
-          "picture": "../../owner-review/pacing-pass/art-09-01-walking-checklist.png",
+          "picture": "../../owner-review/pacing-pass/VA-304_art-09-01-walking-checklist.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -1008,7 +1008,7 @@
           "out": 125.027,
           "start_frame_30": 3745,
           "end_frame_exclusive_30": 3751,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-lit-registered.png",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-325_tr24-phone-lit-registered.png",
           "geometry": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1050,7 +1050,7 @@
           "out": 125.227,
           "start_frame_30": 3751,
           "end_frame_exclusive_30": 3757,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-pocket-registered.png",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-326_tr24-phone-pocket-registered.png",
           "geometry": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1092,7 +1092,7 @@
           "out": 125.577,
           "start_frame_30": 3757,
           "end_frame_exclusive_30": 3767,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-release-registered.png",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-327_tr24-phone-release-registered.png",
           "geometry": {
             "fx": "comic-panel",
             "kind": "inset",
@@ -1143,7 +1143,7 @@
           "out": 133.359,
           "start_frame_30": 3767,
           "end_frame_exclusive_30": 4001,
-          "picture": "../../owner-review/pacing-pass/art-09-02-callback-anchor.png",
+          "picture": "../../owner-review/pacing-pass/VA-305_art-09-02-callback-anchor.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -1155,7 +1155,7 @@
           "out": 135.421,
           "start_frame_30": 4001,
           "end_frame_exclusive_30": 4063,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/gemma-ice.jpg",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-313_gemma-ice.jpg",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -1167,7 +1167,7 @@
           "out": 137.117,
           "start_frame_30": 4063,
           "end_frame_exclusive_30": 4114,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/cap-ice.jpg",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-314_cap-ice.jpg",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -1179,7 +1179,7 @@
           "out": 139.176,
           "start_frame_30": 4114,
           "end_frame_exclusive_30": 4175,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/gemma-idea.jpg",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-315_gemma-idea.jpg",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -1191,7 +1191,7 @@
           "out": 140.235,
           "start_frame_30": 4175,
           "end_frame_exclusive_30": 4207,
-          "picture": "../../assets/images/final-pacing/dynamic-editing/cap-fair.jpg",
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-316_cap-fair.jpg",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -1212,7 +1212,7 @@
           "out": 143.395,
           "start_frame_30": 4207,
           "end_frame_exclusive_30": 4302,
-          "picture": "../../owner-review/pacing-pass/art-09-02-rear-wide.png",
+          "picture": "../../owner-review/pacing-pass/VA-306_art-09-02-rear-wide.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -1259,7 +1259,7 @@
           "out": 144.095,
           "start_frame_30": 4302,
           "end_frame_exclusive_30": 4323,
-          "picture": "../../owner-review/pacing-pass/art-09-02-rear-wide.png",
+          "picture": "../../owner-review/pacing-pass/VA-306_art-09-02-rear-wide.png",
           "transition": {
             "fx": "FX-11",
             "seconds": 0.034
@@ -1590,7 +1590,7 @@
           "out": 264.157,
           "start_frame_30": 7916,
           "end_frame_exclusive_30": 7925,
-          "sound": "../../assets/audio/sfx/opening-glasses-click.mp3",
+          "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
           "level_db": -18,
           "below_voice_db": null,
           "fade_in": 0,
@@ -2142,7 +2142,7 @@
           "out": 264.157,
           "start_frame_30": 7916,
           "end_frame_exclusive_30": 7925,
-          "sound": "../../assets/audio/sfx/opening-glasses-click.mp3",
+          "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
           "level_db": -18,
           "below_voice_db": null,
           "fade_in": 0,
@@ -2234,7 +2234,7 @@
       "out": 143.965,
       "start_frame_30": 4306,
       "end_frame_exclusive_30": 4319,
-      "sound": "../../assets/audio/sfx/opening-outfit-toss.mp3",
+      "sound": "../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
       "level_db": -18,
       "below_voice_db": null,
       "fade_in": 0,
@@ -2262,7 +2262,7 @@
       "out": 264.157,
       "start_frame_30": 7916,
       "end_frame_exclusive_30": 7925,
-      "sound": "../../assets/audio/sfx/opening-glasses-click.mp3",
+      "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
       "level_db": -18,
       "below_voice_db": null,
       "fade_in": 0,
@@ -2290,7 +2290,7 @@
       "out": 5.851,
       "start_frame_30": 43,
       "end_frame_exclusive_30": 176,
-      "sound": "../../assets/audio/sfx/dynamic-editing/amb1-bed.mp3",
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-317_amb1-bed.mp3",
       "level_db": -26,
       "below_voice_db": null,
       "fade_in": 0.28,
@@ -2304,7 +2304,7 @@
       "out": 9.511,
       "start_frame_30": 208,
       "end_frame_exclusive_30": 285,
-      "sound": "../../assets/audio/sfx/dynamic-editing/s05-street-bed-bed.mp3",
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-321_s05-street-bed-bed.mp3",
       "level_db": -26,
       "below_voice_db": null,
       "fade_in": 0.32,
@@ -2318,7 +2318,7 @@
       "out": 61.157,
       "start_frame_30": 291,
       "end_frame_exclusive_30": 1835,
-      "sound": "../../assets/audio/sfx/dynamic-editing/amb2-bed.mp3",
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
       "level_db": -26,
       "below_voice_db": null,
       "fade_in": 0.18,
@@ -2332,7 +2332,7 @@
       "out": 143.395,
       "start_frame_30": 1828,
       "end_frame_exclusive_30": 4302,
-      "sound": "../../assets/audio/sfx/dynamic-editing/amb3-bed.mp3",
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3",
       "level_db": -26,
       "below_voice_db": null,
       "fade_in": 0.18,
@@ -2346,7 +2346,7 @@
       "out": 119.844,
       "start_frame_30": 2250,
       "end_frame_exclusive_30": 3595,
-      "sound": "../../assets/audio/sfx/dynamic-editing/market-reveal-bed.mp3",
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-320_market-reveal-bed.mp3",
       "level_db": -30,
       "below_voice_db": null,
       "fade_in": 0.55,

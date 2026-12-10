@@ -15,13 +15,13 @@
 | VA-11 | `../../../assets/audio/sfx/SFX-01_footsteps-bedroom_take1.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-12 | `../../../assets/audio/sfx/SFX-02_phone-ping.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-13 | `../../../assets/audio/sfx/SFX-03_keyboard-typing_take2.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
-| VA-14 | `../../../assets/audio/sfx/opening-bag-strap.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-14 | `../../../assets/audio/sfx/VA-126_opening-bag-strap.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-15 | `../../../assets/audio/sfx/opening-bathroom-door.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-16 | `../../../assets/audio/sfx/opening-city-atmosphere.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
-| VA-17 | `../../../assets/audio/sfx/opening-glasses-click.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-17 | `../../../assets/audio/sfx/VA-123_opening-glasses-click.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-18 | `../../../assets/audio/sfx/opening-hanger-lift.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-19 | `../../../assets/audio/sfx/opening-lipstick-bag.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
-| VA-20 | `../../../assets/audio/sfx/opening-outfit-toss.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
+| VA-20 | `../../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-21 | `../../../assets/audio/sfx/opening-perfume-first.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-22 | `../../../assets/audio/sfx/opening-perfume-second.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |
 | VA-23 | `../../../assets/audio/sfx/opening-star-tap.mp3` | Pilot 01 opening asset register and stock | Pilot 01 in-house or existing library licence |

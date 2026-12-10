@@ -146,7 +146,7 @@ AMN-13 đã hoàn tất cả 3 tập bản dài tiếng Anh cho series [The Stra
 | [Spike S-2: CVLS Coffee Spill (`15–20s`) AMN-15](Niches/AMN-15_English-Learning-System/Research/S2_cvls-coffee-spill-spike.md) | 3 De-risk (`EPIC-038D/E`, `D-206`) | 0.1 Đặc tả `4` nhịp `Gemma × Cap` kiểm chứng `CVLS`, `A38` & `KPI-7` trước khi mở Pilot 01 |
 | [EPIC-042 — Hệ sinh thái 3 sản phẩm AMN-15 trên Pilot 01](../Tasks/epics/EPIC-042_amn15-complete-pilot01-ecosystem/README.md) | 3 De-risk (`AMN-15`, `D-214`) | In progress (`4/8`); `E` có ba audio preview và art direction đã duyệt; `F/G` đã có v2 để đối chiếu, chuẩn bị Director’s Cut opening; `H` Planned |
 | [EPIC-043 — Pilot 01 Opening Director’s Cut](../Tasks/epics/EPIC-043_amn15-opening-directors-cut/README.md) | 3 De-risk (`AMN-15`) | In progress (`1/3`). Dựng clip riêng `S00–S03` có tiếng; 043A Done |
-| [EPIC-044 — Vidkit dynamic comic và chuyển cảnh theo hành động](../Tasks/epics/EPIC-044_vidkit-comic-transition-fx/README.md) | Toolkit / AMN-15 | Planned (044A Ready). Handoff API trước, timeline Pilot sau |
+| [EPIC-044 — Vidkit dynamic comic và chuyển cảnh theo hành động](../Tasks/epics/EPIC-044_vidkit-comic-transition-fx/README.md) | Toolkit / AMN-15 | In progress (5/6). 044F có candidate và A/B chờ Owner xem |
 
 ## 3. Approvals
 | Ngày | Nội dung phê duyệt | Người duyệt | Bằng chứng (Evidence) |

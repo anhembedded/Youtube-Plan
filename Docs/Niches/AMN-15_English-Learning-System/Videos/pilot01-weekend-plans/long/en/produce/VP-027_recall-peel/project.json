@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-027",
+  "name": "pilot01-044f-candidate",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "../../timeline.candidate-044f.json",
+    "register": "../../../../asset-register-long-en.md",
+    "images": "../../../../assets/images",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

@@ -28,11 +28,11 @@
 | VA-119 | Foley `../../../../assets/audio/sfx/opening-city-atmosphere.mp3` | Owner-delivered ElevenLabs Sound Effects, source `Quiet_neighborhood_s_#2-1796572876773.mp3` | Project production | 2026-12-06 |
 | VA-120 | Foley `../../../../assets/audio/sfx/opening-bathroom-door.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_close,_light_int_#2-1796572904775.mp3` | Project production | 2026-12-06 |
 | VA-121 | Foley `../../../../assets/audio/sfx/opening-hanger-lift.mp3` | Owner-delivered ElevenLabs Sound Effects, source `A_single_clothes_han_#4-1796572933223.mp3` | Project production | 2026-12-06 |
-| VA-122 | Foley `../../../../assets/audio/sfx/opening-outfit-toss.mp3` | Owner-delivered ElevenLabs Sound Effects, source `Light_cotton_clothes_#4-1796572960198.mp3` | Project production | 2026-12-06 |
-| VA-123 | Foley `../../../../assets/audio/sfx/opening-glasses-click.mp3` | Owner-delivered ElevenLabs Sound Effects, source `A_tiny_crisp_plastic_#2-1796572987592.mp3` | Project production | 2026-12-06 |
+| VA-122 | Foley `../../../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3` | Owner-delivered ElevenLabs Sound Effects, source `Light_cotton_clothes_#4-1796572960198.mp3` | Project production | 2026-12-06 |
+| VA-123 | Foley `../../../../assets/audio/sfx/VA-123_opening-glasses-click.mp3` | Owner-delivered ElevenLabs Sound Effects, source `A_tiny_crisp_plastic_#2-1796572987592.mp3` | Project production | 2026-12-06 |
 | VA-124 | Foley `../../../../assets/audio/sfx/opening-star-tap.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_barely_audible_s_#3-1796573008744.mp3` | Project production | 2026-12-06 |
 | VA-125 | Foley `../../../../assets/audio/sfx/opening-lipstick-bag.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_lipstick_tube_li_#2-1796573031316.mp3` | Project production | 2026-12-06 |
-| VA-126 | Foley `../../../../assets/audio/sfx/opening-bag-strap.mp3` | Owner-delivered ElevenLabs Sound Effects, source `A_short_gentle_pull__#1-1796573045678.mp3` | Project production | 2026-12-06 |
+| VA-126 | Foley `../../../../assets/audio/sfx/VA-126_opening-bag-strap.mp3` | Owner-delivered ElevenLabs Sound Effects, source `A_short_gentle_pull__#1-1796573045678.mp3` | Project production | 2026-12-06 |
 | VA-127 | Foley `../../../../assets/audio/sfx/opening-perfume-first.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_short_fine-mist__#1-1796573064235.mp3` | Project production | 2026-12-06 |
 | VA-128 | Foley `../../../../assets/audio/sfx/opening-perfume-second.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_stronger_fine-mi_#4-1796573078180.mp3` | Project production | 2026-12-06 |
 | VA-129 | Gemma opening line `../../../../assets/audio/lines/OPEN_GEMMA_01_weekend.mp3` | Owner-delivered ElevenLabs take at 15_59_44; Owner confirmed Gemma despite original filename label | Project production | 2026-12-06 |

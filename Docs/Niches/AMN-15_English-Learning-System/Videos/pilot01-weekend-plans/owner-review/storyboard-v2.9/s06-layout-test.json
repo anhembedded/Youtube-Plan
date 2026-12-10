@@ -3,28 +3,28 @@
   "comment": "S06 choreography proof. Existing T07–T09; no proxy for approved new dialogue.",
   "pictures": {
     "Page": {
-      "file": "layout-test/paper.png"
+      "file": "layout-test/VA-150_paper.png"
     },
     "Table": {
       "file": "../../assets/images/MF-06_cafe-overplanned.jpg"
     },
     "CapPayoff": {
-      "file": "layout-test/CapPayoff.jpg"
+      "file": "layout-test/VA-155_CapPayoff.jpg"
     },
     "CapReset": {
       "file": "layout-test/CapReset.jpg"
     },
     "GemmaLeft": {
-      "file": "layout-test/GemmaLeft.jpg"
+      "file": "layout-test/VA-151_GemmaLeft.jpg"
     },
     "GemmaPayoff": {
-      "file": "layout-test/GemmaPayoff.jpg"
+      "file": "layout-test/VA-154_GemmaPayoff.jpg"
     },
     "PhoneSix": {
-      "file": "layout-test/PhoneSix.jpg"
+      "file": "layout-test/VA-153_PhoneSix.jpg"
     },
     "PhoneThree": {
-      "file": "layout-test/PhoneThree.jpg"
+      "file": "layout-test/VA-152_PhoneThree.jpg"
     }
   },
   "tracks": [
@@ -110,7 +110,7 @@
           "id": "Phone-arrives",
           "start": 2.02,
           "duration": 0.36,
-          "sound": "../../assets/audio/sfx/opening-glasses-click.mp3",
+          "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
           "gain_db": -20,
           "fade_out": 0.1
         },

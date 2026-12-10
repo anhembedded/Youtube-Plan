@@ -1,6 +1,6 @@
 # EPIC-044 — Vidkit hỗ trợ dynamic comic và chuyển cảnh theo hành động
 
-- **Status:** 🟡 In progress (5/6, 044F cho chat dựng Pilot)
+- **Status:** 🟡 In progress (5/6, 044F đã có candidate chờ Owner xem)
 - **Origin:** Owner yêu cầu viết epic để chat khác triển khai FX Vidkit, sau đó cập nhật timeline Pilot theo API đã bàn giao.
 - **North star:** [Storyboard Pilot 01, §5.7 Cue sheet](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md).
 - **Phases:** Bỏ Charter riêng vì Owner đã chốt phạm vi. Bỏ Discover riêng vì bản dựng hiện tại và code cho phép tái hiện trực tiếp. Kiểm rủi ro trong 044A, 044C và 044D. 044A chốt contract trước khi các task implementation chuyển Ready.
@@ -30,7 +30,7 @@
 | [044C](completed/EPIC-044C_motivated-occlusion.md) | Cửa hoặc cột che hình để chuyển cảnh đúng trục (Execution · High) | A | 🟡 | ✅ Done (2026-12-09) |
 | [044D](completed/EPIC-044D_recall-paper-reveal.md) | Recall mở đáp án đúng lúc và giữ đủ thời gian đọc (Execution · High) | A | 🟡 | ✅ Done (2026-12-09) |
 | [044E](completed/EPIC-044E_verify-and-handoff.md) | API, ví dụ JSON và clip mẫu đã kiểm trên main (Review · Medium) | B, C, D | 🟡 | ✅ Done (2026-12-09) |
-| [044F](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Timeline Pilot 01 chạy bằng API đã bàn giao (Execution · High) | E | 🟡 | 🔵 Planned (Blocked: chat dựng Pilot) |
+| [044F](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Timeline Pilot 01 chạy bằng API đã bàn giao (Execution · High) | E | 🟡 | 🟡 In progress. Đã có candidate có tiếng và A/B, chờ Owner xem. |
 
 ## 4. Điều kiện bàn giao
 
@@ -50,6 +50,8 @@ Phát triển renderer mới, hệ audio bus mới, regenerate artwork, skeletal
 - **Chat dựng Pilot** nhận 044F sau khi có giao phẩm 044E. Đổi timeline theo revision thực tế và xuất candidate cùng clip A/B.
 
 ## Notes
+
+- **2026-12-10** — 044F gỡ lỗi tên và phạm vi asset register, đã dựng VP-027 và MP4 toàn tập. [QC, bản xem và A/B](../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic044f/QC.md)
 
 - **2026-12-10** — Tạo epic và đặt 044A Ready.
 - **2026-12-09** — 044A xong: contract `VK-175..176` và tiêu chí rẽ nhánh C/D ở `comic.md` §4.6; 044B–D Ready.

@@ -1,9 +1,9 @@
 # EPIC-044F — Timeline Pilot 01 chạy bằng API đã bàn giao
 
-**Status:** 🔵 Backlog\
+**Status:** 🟡 In progress\
 **Task type:** Execution\
 **Reasoning demand:** High\
-**Readiness:** Blocked — chờ chat dựng Pilot (2026-12-09): register `VP-026_en` đang đỏ sẵn trước epic và Owner chưa có matte; xem Resume\
+**Readiness:** Blocked — candidate đã dựng, chờ Owner xem/nghe và chốt cue trước khi thay bản mốc\
 **Risk:** 🟡\
 **Size:** M\
 **Source:** [EPIC-044](../README.md)\
@@ -38,7 +38,7 @@ Cần đưa API đã được kiểm vào bản dựng mà bản mốc và nhị
 
 ## 3. Acceptance criteria
 
-- [ ] (CR-1) Candidate hoàn chỉnh, lint và render thành công; storyboard/âm thanh phản ánh những cue thực sự đổi.
+- [x] (CR-1) Candidate hoàn chỉnh, lint và render thành công; storyboard/âm thanh phản ánh những cue thực sự đổi.
 - [ ] (CR-1) TR-20/TR-24 giữ đủ 3,00 s; nét mặt thông thoáng và thao tác nhìn rõ trên điện thoại.
 - [ ] (CR-1) Cue được chọn sau A/B, giữ timing học và voice block. Có video và bằng chứng QC; chờ Owner chọn candidate trước khi thay bản mốc.
 
@@ -67,11 +67,13 @@ Timeline candidate, video có tiếng, A/B, frame review 2 fps và kết quả Q
 
 | AC | Check method | Expected result | Evidence | Actual result |
 | --- | --- | --- | --- | --- |
-| CR-1 | `video-build --lint-only --json`, kiểm timeline trước/sau, `video-frame --info` với bước 0,5 s và xem/nghe cùng cue | Đạt các mục §3 và có đầu vào chạy lại được | Chờ thực thi | Chưa chạy |
+| CR-1 | `video-check`, `video-build --lint-only --json`, `video-make`, `video-timeline` và kiểm frame | Đầu vào hợp lệ, video có tiếng, khung kiểm và mốc giữ nguyên | [QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic044f/QC.md) | Đã build và kiểm kỹ thuật; chờ Owner xem |
 
 - **Independent review** Owner xem và nghe candidate Pilot.
 
 ## Resume
+
+- **2026-12-10 · Candidate 044F đã có video.** Đổi tên 67 asset theo mã VA, giữ byte media, nguồn và giấy phép. Chuyển register về gốc video, `video-check` VP-027 exit 0. [Timeline xuất](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/timeline.candidate-044f.json) dùng v2.14 slow-holds, inset `placement: panel` ở TR-20/TR-24, 5 peel Reveal ở TR-32 và TR-10 theo ánh mắt Gemma. Giữ Opening D trong bản ghép, 83 take và nhịp học. Có MP4 toàn tập, A/B và frame 2 fps. TR-09/TR-23 dùng mốc trong bản này, các candidate v2.15 vẫn xem riêng. Việc còn mở là Owner xem trên điện thoại, take Leo, quyết định đưa các cue đã duyệt vào bản chính. [QC và link clip](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic044f/QC.md)
 
 - **Đã xong (2026-12-09):** 044A–E trên main ([Handoff.md](../../../../Docs/Evidence/EPIC-044/Handoff.md)). Candidate timeline [timeline.candidate-recall-peel.json](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/timeline.candidate-recall-peel.json): `timeline.json` hiện hành cộng năm overlay peel 0,3 s (TR-32) đặt trong clip `V_RCn_A` (không vắt qua chỗ cắt), bỏ `move` zoom 1,02 của năm clip đáp án để chữ đứng yên. `video-timeline` báo 114 clip, 0 lỗi. Khung kiểm: [044F_recall-peel-candidate-frames.png](../../../../Docs/Evidence/EPIC-044/044F_recall-peel-candidate-frames.png) (139,7 đến 140,5 s: câu hỏi chuyển sang đáp án "Something came up.", chữ không dịch sau peel).
 - **Chưa làm, đang chặn:** dựng candidate có tiếng và A/B. `video-check` trên `produce/VP-026_en` báo 53 lỗi `PROJECT-ASSET` (cộng `MANIFEST-STALE`): 53 hàng register (Foley `opening-*`, `VA-14x/15x`, `VA-284..327` ảnh `final-pacing`) có tên file không bắt đầu bằng mã VA và giấy phép khác đúng chữ `In-house`. Tôi đã định đổi giấy phép các hàng này thành `In-house` để qua kiểm tra; việc đó bị chặn và tôi không làm: đổi chữ giấy phép chỉ để qua kiểm tra là sửa hồ sơ nguồn gốc, thuộc quyết định của Owner (hoặc chat dựng Pilot).

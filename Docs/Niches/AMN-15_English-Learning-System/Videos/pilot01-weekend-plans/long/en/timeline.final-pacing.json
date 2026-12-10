@@ -179,34 +179,34 @@
       "file": "produce/VP-026_en/plates_render/video/TPL-04_05_answer_reveal.png"
     },
     "PROOF-SOFA-RAIN": {
-      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-SOFA-RAIN.jpg"
+      "file": "../../owner-review/storyboard-v2.10/layout/VA-140_PROOF-SOFA-RAIN.jpg"
     },
     "PROOF-COFFEE": {
-      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-COFFEE.jpg"
+      "file": "../../owner-review/storyboard-v2.10/layout/VA-141_PROOF-COFFEE.jpg"
     },
     "PROOF-CLOSED": {
-      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-CLOSED.jpg"
+      "file": "../../owner-review/storyboard-v2.10/layout/VA-142_PROOF-CLOSED.jpg"
     },
     "PROOF-MARKET-TEXTURE": {
-      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-MARKET-TEXTURE.jpg"
+      "file": "../../owner-review/storyboard-v2.10/layout/VA-143_PROOF-MARKET-TEXTURE.jpg"
     },
     "Page": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/paper.png"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-150_paper.png"
     },
     "GemmaLeft": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/GemmaLeft.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-151_GemmaLeft.jpg"
     },
     "PhoneThree": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/PhoneThree.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-152_PhoneThree.jpg"
     },
     "PhoneSix": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/PhoneSix.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-153_PhoneSix.jpg"
     },
     "GemmaPayoff": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/GemmaPayoff.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-154_GemmaPayoff.jpg"
     },
     "CapPayoff": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/CapPayoff.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-155_CapPayoff.jpg"
     },
     "TPL-02_01-context": {
       "file": "produce/VP-026_en/plates_render/pacing/TPL-02_01-context.png"
@@ -272,16 +272,16 @@
       "file": "produce/VP-026_en/plates_render/pacing/TPL-06-reading.png"
     },
     "S04-door": {
-      "file": "../../owner-review/pacing-pass/art-04-01-door-phone-down.png"
+      "file": "../../owner-review/pacing-pass/VA-284_art-04-01-door-phone-down.png"
     },
     "S04-sofa": {
-      "file": "../../owner-review/pacing-pass/art-04-01-sofa-bun-match.png"
+      "file": "../../owner-review/pacing-pass/VA-285_art-04-01-sofa-bun-match.png"
     },
     "S06-turn": {
-      "file": "../../owner-review/pacing-pass/art-06-01-phone-turn.png"
+      "file": "../../owner-review/pacing-pass/VA-286_art-06-01-phone-turn.png"
     },
     "S06-deadpan": {
-      "file": "../../owner-review/pacing-pass/art-06-02-cap-looks-up.png"
+      "file": "../../owner-review/pacing-pass/VA-287_art-06-02-cap-looks-up.png"
     },
     "S06-inset-base": {
       "file": "produce/VP-026_en/plates_render/s06-comic-page/inset-base.jpg"
@@ -2161,7 +2161,7 @@
         },
         {
           "id": "NOTE-PAGE",
-          "sound": "../../assets/audio/sfx/opening-outfit-toss.mp3",
+          "sound": "../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
           "start": {
             "after": "S09d",
             "plus": 0.15
@@ -2183,7 +2183,7 @@
         },
         {
           "id": "RECALL-CUE",
-          "sound": "../../assets/audio/sfx/opening-glasses-click.mp3",
+          "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
           "start": {
             "after": "V_LA5_P2",
             "plus": 0.35
@@ -2194,7 +2194,7 @@
         },
         {
           "id": "PHONE-BAG",
-          "sound": "../../assets/audio/sfx/opening-bag-strap.mp3",
+          "sound": "../../assets/audio/sfx/VA-126_opening-bag-strap.mp3",
           "start": {
             "with": "S09b",
             "plus": 0.42

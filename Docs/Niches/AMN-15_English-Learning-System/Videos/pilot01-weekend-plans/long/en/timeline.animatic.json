@@ -1537,7 +1537,7 @@
         },
         {
           "id": "NOTE-PAGE",
-          "sound": "../../assets/audio/sfx/opening-outfit-toss.mp3",
+          "sound": "../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
           "start": {
             "after": "S09d",
             "plus": 0.1
@@ -1559,7 +1559,7 @@
         },
         {
           "id": "RECALL-CUE",
-          "sound": "../../assets/audio/sfx/opening-glasses-click.mp3",
+          "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
           "start": {
             "after": "V_LA5_P2",
             "plus": 0.22
@@ -1570,7 +1570,7 @@
         },
         {
           "id": "PHONE-BAG",
-          "sound": "../../assets/audio/sfx/opening-bag-strap.mp3",
+          "sound": "../../assets/audio/sfx/VA-126_opening-bag-strap.mp3",
           "start": {
             "with": "S09b",
             "plus": 0.42

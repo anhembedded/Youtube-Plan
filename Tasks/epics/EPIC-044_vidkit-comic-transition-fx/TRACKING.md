@@ -12,17 +12,17 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %d/%m
     section Contract
-    044A Contract and fixtures       :a, 2026-12-10, 1d
-    Contract ready                   :milestone, g1, after a, 0d
+    044A Contract and fixtures       :done, a, 2026-12-09, 1d
+    Contract ready                   :milestone, done, g1, 2026-12-09, 0d
     section Vidkit
-    044B Inset placement             :b, after g1, 2d
-    044C Motivated occlusion          :c, after g1, 1d
-    044D Recall reveal               :d, after g1, 1d
-    044E Verify and hand off         :e, after b c d, 1d
-    API available on main            :milestone, g2, after e, 0d
+    044B Inset placement             :done, b, 2026-12-09, 1d
+    044C Motivated occlusion          :done, c, 2026-12-09, 1d
+    044D Recall reveal               :done, d, 2026-12-09, 1d
+    044E Verify and hand off         :done, e, 2026-12-09, 1d
+    API available on main            :milestone, done, g2, 2026-12-09, 0d
     section Pilot
-    044F Timeline and candidate      :f, after g2, 2d
-    Candidate for Owner review       :milestone, g3, after f, 0d
+    044F Timeline and candidate      :active, f, 2026-12-10, 1d
+    Candidate available for review   :milestone, done, g3, 2026-12-10, 0d
 ```
 
 ## 2. Task matrix
@@ -34,14 +34,15 @@ gantt
 | 044C | [Cửa hoặc cột che hình để chuyển cảnh đúng trục](completed/EPIC-044C_motivated-occlusion.md) | Vidkit handoff | 🟡 | ✅ Done (2026-12-09) |
 | 044D | [Recall mở đáp án đúng lúc và giữ đủ thời gian đọc](completed/EPIC-044D_recall-paper-reveal.md) | Vidkit handoff | 🟡 | ✅ Done (2026-12-09) |
 | 044E | [API, ví dụ JSON và clip mẫu đã kiểm trên main](completed/EPIC-044E_verify-and-handoff.md) | Vidkit handoff | 🟡 | ✅ Done (2026-12-09) |
-| 044F | [Timeline Pilot 01 chạy bằng API đã bàn giao](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Pilot candidate | 🟡 | 🔵 Planned (Blocked) |
+| 044F | [Timeline Pilot 01 chạy bằng API đã bàn giao](incomplete/EPIC-044F_migrate-pilot-timeline.md) | Pilot candidate | 🟡 | 🟡 Candidate có tiếng, chờ Owner xem |
 
 ## 3. Log
+
+- **2026-12-10** — 044F đã render và xuất clip A/B, chuyển tới Owner review.
 
 - **2026-12-10** — Tạo epic, 044A Ready; 044B–F chờ đầu vào ở các task trước.
 
 ## 4. Dependencies
 
-- B/C/D chờ contract và fixture từ A.
-- E chờ B/C/D, gồm cả bằng chứng cấu hình hoặc fallback khi dùng tính năng hiện có.
-- F chờ revision trên main và gói bàn giao từ E.
+- A–E đã bàn giao trên main.
+- F còn xem/nghe candidate cùng Owner, xác nhận các cue trước khi thay timeline mốc.

@@ -179,34 +179,34 @@
       "file": "produce/VP-026_en/plates_render/video/TPL-04_05_answer_reveal.png"
     },
     "PROOF-SOFA-RAIN": {
-      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-SOFA-RAIN.jpg"
+      "file": "../../owner-review/storyboard-v2.10/layout/VA-140_PROOF-SOFA-RAIN.jpg"
     },
     "PROOF-COFFEE": {
-      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-COFFEE.jpg"
+      "file": "../../owner-review/storyboard-v2.10/layout/VA-141_PROOF-COFFEE.jpg"
     },
     "PROOF-CLOSED": {
-      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-CLOSED.jpg"
+      "file": "../../owner-review/storyboard-v2.10/layout/VA-142_PROOF-CLOSED.jpg"
     },
     "PROOF-MARKET-TEXTURE": {
-      "file": "../../owner-review/storyboard-v2.10/layout/PROOF-MARKET-TEXTURE.jpg"
+      "file": "../../owner-review/storyboard-v2.10/layout/VA-143_PROOF-MARKET-TEXTURE.jpg"
     },
     "Page": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/paper.png"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-150_paper.png"
     },
     "GemmaLeft": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/GemmaLeft.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-151_GemmaLeft.jpg"
     },
     "PhoneThree": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/PhoneThree.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-152_PhoneThree.jpg"
     },
     "PhoneSix": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/PhoneSix.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-153_PhoneSix.jpg"
     },
     "GemmaPayoff": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/GemmaPayoff.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-154_GemmaPayoff.jpg"
     },
     "CapPayoff": {
-      "file": "../../owner-review/storyboard-v2.9/layout-test/CapPayoff.jpg"
+      "file": "../../owner-review/storyboard-v2.9/layout-test/VA-155_CapPayoff.jpg"
     },
     "TPL-02_01-context": {
       "file": "produce/VP-026_en/plates_render/pacing/TPL-02_01-context.png"
@@ -272,16 +272,16 @@
       "file": "produce/VP-026_en/plates_render/pacing/TPL-06-reading.png"
     },
     "S04-door": {
-      "file": "../../owner-review/pacing-pass/art-04-01-door-phone-down.png"
+      "file": "../../owner-review/pacing-pass/VA-284_art-04-01-door-phone-down.png"
     },
     "S04-sofa": {
-      "file": "../../owner-review/pacing-pass/art-04-01-sofa-bun-match.png"
+      "file": "../../owner-review/pacing-pass/VA-285_art-04-01-sofa-bun-match.png"
     },
     "S06-turn": {
-      "file": "../../owner-review/pacing-pass/art-06-01-phone-turn.png"
+      "file": "../../owner-review/pacing-pass/VA-286_art-06-01-phone-turn.png"
     },
     "S06-deadpan": {
-      "file": "../../owner-review/pacing-pass/art-06-02-cap-looks-up.png"
+      "file": "../../owner-review/pacing-pass/VA-287_art-06-02-cap-looks-up.png"
     },
     "S06-inset-base": {
       "file": "produce/VP-026_en/plates_render/s06-comic-page/inset-base.jpg"
@@ -308,97 +308,97 @@
       "file": "../../assets/images/final-pacing/art-07-01-gallery-arrival.png"
     },
     "gallery-halt": {
-      "file": "../../assets/images/final-pacing/art-07-01-gallery-halt.png"
+      "file": "../../assets/images/final-pacing/VA-292_art-07-01-gallery-halt.png"
     },
     "gallery-phone": {
-      "file": "../../assets/images/final-pacing/art-07-01-gemma-checks-phone.png"
+      "file": "../../assets/images/final-pacing/VA-293_art-07-01-gemma-checks-phone.png"
     },
     "gallery-reads": {
-      "file": "../../assets/images/final-pacing/art-07-01-gemma-reads-sign.png"
+      "file": "../../assets/images/final-pacing/VA-294_art-07-01-gemma-reads-sign.png"
     },
     "cap-eyeline": {
-      "file": "../../assets/images/final-pacing/art-07-01-cap-across-street.png"
+      "file": "../../assets/images/final-pacing/VA-295_art-07-01-cap-across-street.png"
     },
     "market-wide": {
-      "file": "../../assets/images/final-pacing/art-08-01-market-across-street.png"
+      "file": "../../assets/images/final-pacing/VA-296_art-08-01-market-across-street.png"
     },
     "market-montage": {
-      "file": "../../assets/images/final-pacing/art-08-01-page.png"
+      "file": "../../assets/images/final-pacing/VA-297_art-08-01-page.png"
     },
     "cap-pottery": {
-      "file": "../../assets/images/final-pacing/art-08-01-cap-notices-pottery.png"
+      "file": "../../assets/images/final-pacing/VA-298_art-08-01-cap-notices-pottery.png"
     },
     "mug-grip": {
-      "file": "../../assets/images/final-pacing/art-08-02-mug-handle-insert.png"
+      "file": "../../assets/images/final-pacing/VA-299_art-08-02-mug-handle-insert.png"
     },
     "mug-down": {
-      "file": "../../assets/images/final-pacing/art-08-02-mug-set-down.png"
+      "file": "../../assets/images/final-pacing/VA-300_art-08-02-mug-set-down.png"
     },
     "cap-payoff": {
-      "file": "../../assets/images/final-pacing/art-08-02-cap-mug-reaction.png"
+      "file": "../../assets/images/final-pacing/VA-301_art-08-02-cap-mug-reaction.png"
     },
     "poster-page": {
-      "file": "../../assets/images/final-pacing/art-08-02-print-page.png"
+      "file": "../../assets/images/final-pacing/VA-302_art-08-02-print-page.png"
     },
     "poster-acquired": {
-      "file": "../../assets/images/final-pacing/art-08-02-print-acquired.png"
+      "file": "../../assets/images/final-pacing/VA-303_art-08-02-print-acquired.png"
     },
     "walk": {
-      "file": "../../owner-review/pacing-pass/art-09-01-walking-checklist.png"
+      "file": "../../owner-review/pacing-pass/VA-304_art-09-01-walking-checklist.png"
     },
     "callback": {
-      "file": "../../owner-review/pacing-pass/art-09-02-callback-anchor.png"
+      "file": "../../owner-review/pacing-pass/VA-305_art-09-02-callback-anchor.png"
     },
     "rear-wide": {
-      "file": "../../owner-review/pacing-pass/art-09-02-rear-wide.png"
+      "file": "../../owner-review/pacing-pass/VA-306_art-09-02-rear-wide.png"
     },
     "night-glass": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/night-glass.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-307_night-glass.jpg"
     },
     "morning-glass": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/morning-glass.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-308_morning-glass.jpg"
     },
     "gemma-pottery": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/gemma-pottery.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-309_gemma-pottery.jpg"
     },
     "phone-lit": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/phone-lit.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-310_phone-lit.jpg"
     },
     "phone-pocket": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/phone-pocket.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-311_phone-pocket.jpg"
     },
     "phone-release": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/phone-release.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-312_phone-release.jpg"
     },
     "gemma-ice": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/gemma-ice.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-313_gemma-ice.jpg"
     },
     "cap-ice": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/cap-ice.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-314_cap-ice.jpg"
     },
     "gemma-idea": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/gemma-idea.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-315_gemma-idea.jpg"
     },
     "cap-fair": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/cap-fair.jpg"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-316_cap-fair.jpg"
     },
     "TR20-market-registered": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/tr20-market-registered.png"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-322_tr20-market-registered.png"
     },
     "TR21-grip-registered": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/tr21-grip-registered.png"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-323_tr21-grip-registered.png"
     },
     "TR22-mug-down-registered": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/tr22-mug-down-registered.png"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-324_tr22-mug-down-registered.png"
     },
     "TR24-phone-lit-registered": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-lit-registered.png"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-325_tr24-phone-lit-registered.png"
     },
     "TR24-phone-pocket-registered": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-pocket-registered.png"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-326_tr24-phone-pocket-registered.png"
     },
     "TR24-phone-release-registered": {
-      "file": "../../assets/images/final-pacing/dynamic-editing/tr24-phone-release-registered.png"
+      "file": "../../assets/images/final-pacing/dynamic-editing/VA-327_tr24-phone-release-registered.png"
     }
   },
   "tracks": [
@@ -2459,7 +2459,7 @@
         },
         {
           "id": "NOTE-PAGE",
-          "sound": "../../assets/audio/sfx/opening-outfit-toss.mp3",
+          "sound": "../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
           "start": {
             "after": "S09d",
             "plus": 0.15
@@ -2481,7 +2481,7 @@
         },
         {
           "id": "RECALL-CUE",
-          "sound": "../../assets/audio/sfx/opening-glasses-click.mp3",
+          "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
           "start": {
             "after": "V_LA5_P2",
             "plus": 0.35
@@ -2503,7 +2503,7 @@
         },
         {
           "id": "AMB1",
-          "sound": "../../assets/audio/sfx/dynamic-editing/amb1-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-317_amb1-bed.mp3",
           "start": {
             "with": "S04b"
           },
@@ -2517,7 +2517,7 @@
         },
         {
           "id": "S05-street-bed",
-          "sound": "../../assets/audio/sfx/dynamic-editing/s05-street-bed-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-321_s05-street-bed-bed.mp3",
           "start": {
             "with": "S05a",
             "plus": 0.1
@@ -2532,7 +2532,7 @@
         },
         {
           "id": "AMB2",
-          "sound": "../../assets/audio/sfx/dynamic-editing/amb2-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
           "start": {
             "with": "S05b",
             "plus": 0.06
@@ -2547,7 +2547,7 @@
         },
         {
           "id": "AMB3",
-          "sound": "../../assets/audio/sfx/dynamic-editing/amb3-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3",
           "start": {
             "after": "S06d",
             "plus": -0.1
@@ -2561,7 +2561,7 @@
         },
         {
           "id": "MARKET-REVEAL",
-          "sound": "../../assets/audio/sfx/dynamic-editing/market-reveal-bed.mp3",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-320_market-reveal-bed.mp3",
           "start": {
             "with": "S07c",
             "plus": 0.12

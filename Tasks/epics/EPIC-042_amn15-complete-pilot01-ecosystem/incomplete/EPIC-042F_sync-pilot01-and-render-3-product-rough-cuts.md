@@ -39,7 +39,7 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
   - Cập nhật `04_STORY_ARCHITECTURE.md` (`v1.3`), `05_SCRIPT.md` (`v2.2`), `06_VISUAL_STORYBOARD.md` (`v2.3`).
   - Tạo `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/episode-learning.json` chính thức (đủ `8` phần + `PL-01` `2–3` phút).
   - Xuất plates `TPL-01..08`, `PL-01` & gói Booklet (`PNG + PDF + index.html`) qua `video_presentation_cli`.
-  - Cập nhật `long/en/timeline.json` + `VP-026_en/asset-register.md` và dựng **Main Animated Video (`8` phần)** + **Passive Listening Companion (`~2–3` phút)** + **Companion Booklet**.
+  - Cập nhật `long/en/timeline.json` + `asset-register-long-en.md` và dựng **Main Animated Video (`8` phần)** + **Passive Listening Companion (`~2–3` phút)** + **Companion Booklet**.
 - **Out-of-scope:** Không gen ảnh/giọng mới; không thêm framework mới; kiểm điện thoại và YouTube Studio là Human Gate ở `EPIC-042G` (không tự duyệt thay Owner).
 - **Invariants to preserve:**
   - Không chứa mã nội bộ (`AMN-15`, `CK-nn`, `MF-nn`, `PRO-nnn`) trong chuỗi công khai của `episode-learning.json` hoặc màn hình video/booklet.
@@ -94,6 +94,16 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 - **Independent review:** Completed (`Round 1` `166750be` -> Fix -> `Round 2` `5fee2380` `PASS`, `0` lỗi chặn/vừa/nhẹ trên `100%` contact sheets & Booklet; chi tiết ghi ở `EPIC-042G` và `08_FINAL_QC.md`).
 
 ## Resume
+
+- **Candidate 044F sau handoff.** Asset register và timeline kỹ thuật đã kiểm. Có bản VP-027 toàn tập với Opening D, TR-10 theo ánh mắt Gemma, TR-20/TR-24 và Recall có API mới. Giữ timeline mốc. Còn Owner xem/nghe, take Leo và duyệt cách tích hợp các đoạn v2.15 còn lại. [Video, A/B và QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic044f/QC.md)
+
+- **TR-10 trong quán.** Đã gen POV tách và reverse Gemma, dựng E theo ánh mắt và giữ phản ứng khi Cap đáp ngoài khung. Reel R3 đã thay đoạn này, giải mã hình/tiếng đã kiểm. Còn Owner xem nhịp và tích hợp candidate sau handoff. [Clip E](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/environment-v2.15/ENV05-E-v215-coffee-eyeline-and-reaction.mp4) · [Reel R3](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/environment-v2.15/pilot01-v215-environment-review-reel-r3.mp4)
+
+- **v2.15 ENV-TR-07–10.** Đã dựng các clip đi qua đường/vào chợ, ra vỉa hè/cất máy, Polaroid vào Notebook và gập sổ về café. Đã ghép reel theo chương cùng ENV-TR-04–06. Còn xem nghe reel ở tốc độ thật, take Leo và tích hợp vào timeline sau handoff 044E. Không ghi đè Opening D hay v2.14. [Reel v2.15](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/environment-v2.15/pilot01-v215-environment-review-reel.mp4)
+
+- **v2.15 ENV-TR-06.** Đã dựng A/B có tiếng cho café → gallery, gen nguồn phố, bước chân và arrival sạch biển/khóa. Nhịp B giữ grid 2,70 s, cho thời gian định vị trước “Here we are!” và giữ biển/khóa tới lúc họ khựng lại. ENV-TR-04 D và ENV-TR-05 C đã có clip review riêng. Tiếp theo làm ENV-TR-07B, giữ reveal xa 3 s của 07A và mở hành trình sang chợ sau khi Gemma đồng ý. Take Leo, nghe/xem liền trên điện thoại và tích hợp timeline full còn mở. [Nguồn và clip](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#86-v215--environment-transition-implementation-status)
+
+- **v2.15 Environment Transition.** Dùng clip slow-holds v2.14 làm mốc. Đã xuất và kiểm decode A/B có tiếng cho ENV-TR-04, 720p30. B thử cầu 4,00 s và tách âm mưa khỏi phố sáng. Còn plate kính sáng sạch, take Leo, nguồn trung gian qua cửa/đi phố/vào chợ/ra chợ và kiểm liên tục trên điện thoại. Tiếp theo chuẩn bị nguồn theo thứ tự trong storyboard rồi dựng các chuyển còn lại với API đã bàn giao ở 044E. [Clip A/B và kết quả rà nguồn](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#86-v215--environment-transition-implementation-status)
 
 - **Candidate v2.14.** Đã dựng [bản toàn tập và reel A/B](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#85-candidate-v214--dynamic-editing-và-sound-qc) với timeline riêng. Opening D và take thoại giữ làm mốc. Còn Leo, nguồn motif/Foley và kiểm xem nghe liền trên điện thoại trước Human Gate. Tiếp theo duyệt các điểm A/B, lấy take còn thiếu và cập nhật mix trước khi khóa master.
 

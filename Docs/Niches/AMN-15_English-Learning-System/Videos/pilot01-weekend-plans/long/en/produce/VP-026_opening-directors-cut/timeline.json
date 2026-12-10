@@ -507,7 +507,7 @@
         },
         {
           "id": "FABRIC",
-          "sound": "../../../../assets/audio/sfx/opening-outfit-toss.mp3",
+          "sound": "../../../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
           "start": {
             "with": "FIT2",
             "plus": 0.04
@@ -518,7 +518,7 @@
         },
         {
           "id": "GLASSES-CLICK",
-          "sound": "../../../../assets/audio/sfx/opening-glasses-click.mp3",
+          "sound": "../../../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
           "start": {
             "with": "GLASSES",
             "plus": 0.14
@@ -551,7 +551,7 @@
         },
         {
           "id": "STRAP-FABRIC",
-          "sound": "../../../../assets/audio/sfx/opening-bag-strap.mp3",
+          "sound": "../../../../assets/audio/sfx/VA-126_opening-bag-strap.mp3",
           "start": {
             "with": "STRAP",
             "plus": 0.12
