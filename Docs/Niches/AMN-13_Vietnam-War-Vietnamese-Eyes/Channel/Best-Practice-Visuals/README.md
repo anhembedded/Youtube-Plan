@@ -22,5 +22,9 @@
 | :--- | :--- |
 | Ảnh gốc trang sách đóng khung nhỏ trên nền `#0F1216` đen kịt đứng im | Cắt bỏ lề trắng trang sách; cho ảnh full-bleed `16:9` + `pan-and-tilt-reveal` zoom/pan chậm và nền đủ sáng nhìn rõ chi tiết. |
 | Bố cục chia đôi bất hợp lý (ảnh ép trái, nửa phải đen trống chỉ có 2 dòng chữ) | Dùng `BP-02`: ảnh tràn khung `16:9` + overlay thẻ số liệu đè gọn góc ảnh. |
-| Đóng khung hộp `#12161C` giống PowerPoint slide lặp qua nhiều cảnh | Dùng `BP-03` / `BP-04`: đồ họa RGBA trong suốt (`"transparent": true`) + scrim gradient mượt đặt trên lớp ảnh tư liệu `pan-and-tilt-reveal` chuyển động bên dưới. |
+| Đóng khung hộp `#12161C` giống PowerPoint slide lặp qua nhiều cảnh | Dùng `BP-03` / `BP-04`: đồ họa RGBA trong suốt (`"transparent": true`) + scrim gradient mượt đặt trên lớp ảnh tư liệu `pan-and-tilt-reveal` chuyển động bên dưới (hoặc biến thể nền giấy *Field Guide* ở Trụ cột 01). |
 | Sót chữ tiếng Việt hoặc viết tắt nội bộ (`PHÁ LỎNG`, `TTLTQG II`) trên bản `en` | Rà soát `100%` đồ họa PNG và `scenes.json`: chỉ giữ tên riêng/tác giả lịch sử bắt buộc kèm giải thích tiếng Anh đầy đủ. |
+| Dùng *skeletal animation* (rigging người/chi/uốn súng) hoặc tạo *2.5D depth-warp* gãy phối cảnh trên ảnh tĩnh (`SRC-586`) | Cấm *skeletal animation*; giữ chuyển động máy quay sạch (`pan-and-tilt-reveal`), chuyển cảnh dứt khoát và đồ họa phân tích rõ nét. |
+| Ép đồng nhất ánh sáng/màu gỗ-kim loại hoặc biến mọi khung thành slide `#0F1216` tối | Tôn trọng ánh sáng thật và chất liệu của từng ảnh hiện vật; dùng nền giấy triển lãm ấm (`Field Guide`) khi phù hợp nhịp chương. |
+| Xếp vũ khí chênh lệch tỷ lệ (súng lục cạnh xe tăng/máy bay) như thể cùng nằm trên một mặt bàn thật | Trình bày tường minh dưới dạng **editorial montage / comparison grid** hoặc ghi rõ thước đo quy mô tương đối. |
+| Phóng to ảnh tháo rã linh kiện hoặc tem/sơ đồ hướng dẫn vận hành (`VA-06`, `VA-31`, `VA-42/43`) | Chỉ dùng góc toàn cảnh/ngoại hình lịch sử phi thao tác (`[BAN-06]`); loại khỏi bộ hình các ảnh tháo rã hay bảng chỉ dẫn chi tiết kỹ thuật tác chiến. |

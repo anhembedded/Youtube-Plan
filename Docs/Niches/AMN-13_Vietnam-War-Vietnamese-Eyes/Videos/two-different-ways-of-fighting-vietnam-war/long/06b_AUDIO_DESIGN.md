@@ -1,0 +1,68 @@
+# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape)
+
+<!-- SCHEMA: AUDIO_DESIGN_V3 -->
+<!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
+- **Video:** Two Different Ways of Fighting the Vietnam War (`two-different-ways-of-fighting-vietnam-war`)
+- **Định dạng:** Bản dài tài liệu (16:9) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`]. Thực hiện đúng ý đồ nghe đã duyệt.
+- **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
+- **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
+- **Cổng chất lượng:** `QG-6` (đồng hành cùng `06_VISUAL_STORYBOARD.md`)
+- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+
+---
+
+## 1. Ý đồ Nghe và Diễn tiến Âm thanh
+
+- **Bản sắc và mạch:** [Ghi giọng, nhạc, môi trường, motif âm, nhịp lặng và cách chúng nối các chặng. Chọn theo Blueprint và yêu cầu ngách.]
+- **Cách dùng:** [Ghi mục đích cue, âm duy trì, thiết kế tối giản, khoảng lặng và lớp không dùng. Ghi nhạc và âm theo chức năng, không đổi cue chỉ vì đến mốc thời gian.]
+- **Nguồn:** [Phân biệt bản ghi lịch sử đã xác minh với âm thiết kế, tái tạo hoặc minh họa. Ghi nguồn, quyền và nhãn cần dùng. Âm minh họa không xác nhận điều kiện lịch sử.]
+- **Khoảng lặng:** [Beat/shot, giây, âm được giữ hoặc bỏ và cách thực hiện. Phân biệt khoảng lặng có chủ đích với mất tín hiệu.]
+
+---
+
+## 2. Kế hoạch Âm thanh 4 Lớp Chi tiết (Four-Layer Audio Plan)
+
+### Lớp 1: Giọng đọc (Voiceover — VO)
+<!-- REQUIRED: VO_PARAMS -->
+- **Giọng và cách nghe:** [Mức lời, dải động, nguy cơ che lời, méo/clipping, cao độ và mức dễ nghe. Ghi cơ sở và đơn vị đo, cùng bước kiểm bằng tai khi có giọng.]
+- **Ducking:** [Khi dùng: nguồn kích, mức giảm tương đối theo `below_db` hoặc cách chỉnh khác. Ghi mục đích và chỗ nghe kiểm.]
+
+### Lớp 2: Nhạc nền, độ liền mạch và điểm chuyển (BGM Track & Reset Plan)
+<!-- REQUIRED: BGM_TRACKS_TABLE -->
+| Khung thời gian / Chặng | Phân đoạn hoặc Beat | Mã & Tên bản nhạc (`BGM-nn` trong kho) | Vai trò kể chuyện | Mức âm khi không VO | Mức giảm khi có VO (dB tương đối) | Chuyển nhạc (`Transition / Reset`) |
+| :---: | :---: | :--- | :--- | :---: | :---: | :--- |
+| [0:00 - ...] | `SEQ-01` (`B01..`) | `BGM-..` | [Mở không gian & giữ sức căng ban đầu] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Giữ qua chặng hoặc chuyển có chủ đích] |
+| [... - ...] | `SEQ-02` (`B0..`) | `BGM-..` | [Đổi nhịp/màu nhạc nếu phục vụ chặng] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Hạ sâu trước khoảng lặng / cao trào] |
+| [Cảnh cuối] | `Outro / End Card` | [Cue kết nếu có] | [Dư âm kết thúc & bàn giao CTA] | [Mức, đơn vị/cơ sở] | [Mức giảm, dB] | [Fade out mượt về cuối] |
+
+### Lớp 3: Âm thanh Môi trường & Room Tone (Ambience / Room Tone Bed)
+<!-- REQUIRED: AMBIENCE_TABLE -->
+| Khung thời gian | Không gian âm thanh | Mã / Tệp âm thanh nguồn | Mức âm lượng | Vai trò kỹ thuật |
+| :---: | :--- | :--- | :---: | :--- |
+| Toàn bộ video | Room tone nền tĩnh | `[Tệp room tone / ambience có sẵn]` | [Nếu dùng, mức và cơ sở] | [Kết nối không gian hay giữ lặng chủ ý] |
+
+### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues — Kiểm bằng `check_stock.py`)
+<!-- REQUIRED: SFX_TABLE -->
+| Thời điểm / Cụm từ neo | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Chức năng và nguồn gốc |
+| :---: | :---: | :--- | :--- | :--- |
+| [Khung theo Blueprint] | [Cảnh] | [Mã nếu dùng] | [Tệp, xuất xứ, hoặc spec] | [Chức năng trong trải nghiệm nghe] |
+| [Beat/hold theo Blueprint] | `S..` | `Khoảng lặng chiến lược` | [Nguồn room tone nếu dùng] | Ngắt VO & BGM tạo độ rơi nhận thức theo Silence Map |
+
+### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create` — nếu chưa có trong kho)
+| Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết để tạo mới | Trạng thái |
+| :---: | :---: | :---: | :--- | :---: |
+| `[Không có — 100% dùng kho có sẵn]` | — | — | — | 🟢 Đủ trong kho |
+
+---
+
+## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications — `RULE-06-AUDIO-STANDARD`)
+
+<!-- REQUIRED: MASTERING_SPECS_TABLE -->
+| Kênh | Kế hoạch và đơn vị | Kiểm tra cần làm | Kết quả đo/nghe nếu có |
+| :--- | :--- | :--- | :--- |
+| Giọng | [LUFS khi phù hợp, dBTP để kiểm đỉnh] | Lời rõ và dễ nghe, dải động, clipping và che lời | [Tạm tính / tệp đã đo và kết quả] |
+| Nhạc, môi trường và SFX | [dB tương đối và mốc tham chiếu, dBFS nếu có đo và ghi peak/RMS] | Cân bằng, nhịp ducking và khoảng lặng | [Tạm tính / tệp đã đo hoặc nghe] |
+| Tổng thể xuất bản | `−14 LUFS integrated (±1.0 LUFS)`, `≤ −1 dBTP`, theo yêu cầu nền tảng/ngách đã duyệt | Tầng 8 đo file xuất, nghe bản phối và ghi vào `08_FINAL_QC.md` | [Chờ bản xuất / đường dẫn và số đo] |
+
+`dB` cho mức thay đổi hay chênh lệch có tham chiếu. `dBFS` cho mức tín hiệu số với cách đo ghi rõ. `dBTP` dành cho đỉnh thực. `LUFS` dùng cùng khoảng đo (integrated, short-term hoặc momentary). Kiểm đỉnh, mức lời, dải động và độ rõ khi nghe như các kết quả riêng.

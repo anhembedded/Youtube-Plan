@@ -2,7 +2,7 @@
 
 - **Mã ngách:** `AMN-13`
 - **Tên ngách:** Where They Stood: Vietnam War (`vietnam-war-vietnamese-eyes`)
-- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
+- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ `Q-044` & `SRC-586`/`SRC-587` ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
 - **Hồ sơ gốc:** [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md)
 
 ---
@@ -58,7 +58,10 @@ Tùy đề tài và giai đoạn lịch sử, khai thác và đối chiếu ché
 ### 3.1. Bàn giao file, Kiểm tra Sẵn sàng Nền tảng & Phủ hình (Platform Readiness & Visual Coverage)
 
 - Hồ sơ dùng đối chiếu của tập dài nằm trong `Videos/<video>/sources/`, đặt tên `SRC-xx`, kèm `sources/README.md` nối về từng file và ghi rõ mã nguồn, trang/đoạn, mục đích và tình trạng quyền.
-- Ảnh và trang quét đã chọn nằm trong `assets/images/`; phim/đoạn trích nằm trong `assets/clips/`. Ghi đủ mã `VA-nn`, phân loại chuẩn **`T1-ARCHIVE`..`T6-CONTEMPORARY`** (`0` `T7-AI-SYNTH-PROHIBITED`) và tình trạng quyền.
+- Ảnh và trang quét đã chọn nằm trong `assets/images/`; phim/đoạn trích nằm trong `assets/clips/`. Bắt buộc lập bảng kê từng tệp (`assets/MANIFEST.md` hoặc bảng kiểm Tầng 2/3) đủ `9` trường: `VA-nn` & đường dẫn, URL/mã nguồn gốc, tác giả/cơ quan lưu trữ, năm/ngữ cảnh, giấy phép chính xác (`PD-USGov`/`CC0`/`CC BY`/`CC BY-SA`), chuỗi ghi công bắt buộc, xử lý hậu kỳ (`crop`, `noBG`), giới hạn sử dụng và kết luận (`READY` / `CONDITIONAL` / `EXCLUDED`), kèm phân loại **`T1`–`T6`** (hoặc `T8` đúng ngoại lệ, `0` `T7`). **Cấm** suy diễn độ phủ từ số lượng ID hoặc tuyên bố `"100% Public Domain"` khi tập tin còn kèm điều kiện `CC BY`/`ShareAlike`.
+- **Ranh giới Xử lý Hình & Phi Thao tác (`SRC-586`):**
+  - *`noBG` / Crop là xử lý trình bày, không đổi chứng cứ:* Xóa phông (`noBG`) hay cắt khung từ ảnh bảo tàng/lưu trữ giữ nguyên lớp chất liệu gốc (`T1`/`T6`) và mọi nghĩa vụ ghi công/ShareAlike; không dùng thủ thuật tách nền để biến ảnh hiện vật thành sơ đồ chứng minh hay xóa ngữ cảnh bản quyền.
+  - *Lọc sạch phi thao tác cho đề tài khí tài:* Loại (`EXCLUDED`) ảnh tháo rã linh kiện/bảo dưỡng, ảnh chứa tem/hướng dẫn vận hành gây hiểu nhầm chức năng thực chiến, hoặc chữ nền mờ nhiễu; bảng kỹ thuật quân sự (`DIA`) chỉ dùng nhận diện tổng thể bên ngoài và lịch sử thiết kế, không phóng to chi tiết tháo lắp.
 - **Kiểm tra Platform Readiness, Vai trò bằng chứng & In/Out ngay tại Tầng 2 (`WORKFLOW_02`):**
   1. **Độ phân giải hiệu dụng:** Ghi kích thước pixel thực tế theo vùng cắt khung đích (vùng cắt `9:16` hoặc khung `16:9` giữ **`>= 1080 px`** trên trục hiển thị; gắn cờ **`LOW-RES`** nếu thấp hơn để xử lý `T3-RESTORED` hoặc đặt trong thẻ `contain`).
   2. **Vai trò & Khớp khung hình:** Ghi rõ `Role` (`Direct Proof` / `Comparative` / `Contextual` / `Explanatory`), giới hạn hiển thị và khớp khung (`9:16 crop-safe` vs `16:9 landscape`).
@@ -70,7 +73,7 @@ Tùy đề tài và giai đoạn lịch sử, khai thác và đối chiếu ché
 ## 4. Quy chuẩn Hình ảnh, Âm thanh & Bản quyền Tư liệu
 
 ### 4.1. Phân loại Chất liệu Hình ảnh & Âm thanh Hợp lệ (`T1`–`T8`, chuẩn V3 + `D-189`)
-Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặc bằng chứng gốc (`T7-AI-SYNTH-PROHIBITED`, [D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)); nhánh tiếng Việt 2D Comic (`Channel-vi/`) tuân thủ quy tắc *Hybrid 3 lớp* tại [`../Channel-vi/Visual-Style-and-Workflow.md`](../Channel-vi/Visual-Style-and-Workflow.md). Các tập trên `Track EN` được phê duyệt ngoại lệ theo [D-189](../../../Decisions/D-189_amn13-memory-scope-and-evidentiary-vs-illustrative-t8.md) tách rạch ròi **`Evidentiary Assets` (`T1/T3/T4` thật, không AI)** khỏi **`Illustrative Assets` (`T8` `CED-01`, phi-chứng-cứ)**.
+Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặc bằng chứng gốc (`T7-AI-SYNTH-PROHIBITED`, [D-097](../../../Decisions/D-097_amn13-vietnamese-images-risk-accepted.md)); nhánh tiếng Việt 2D Comic (`Channel-vi/`) tuân thủ quy tắc *Hybrid 3 lớp* tại [`../Channel-vi/Visual-Style-and-Workflow.md`](../Channel-vi/Visual-Style-and-Workflow.md). Các tập trên `Track EN` được phê duyệt ngoại lệ theo [D-189](../../../Decisions/D-189_amn13-memory-scope-and-evidentiary-vs-illustrative-t8.md) hoặc Trụ cột 01 `D-215` ([`Q-044` đóng `2026-12-12`](../../../README.md#5-open-question-register), [`SRC-585`](../Sources.md)) tách rạch ròi **`Evidentiary Assets` (`T1/T3/T4/T6` thật, không AI)** khỏi **`Illustrative Assets` (`T8`, phi-chứng-cứ)**.
 
 | Mã chuẩn V3 & Chất liệu | Ví dụ cụ thể | Quy tắc minh bạch nguồn gốc |
 | :--- | :--- | :--- |
@@ -80,7 +83,7 @@ Tuyệt đối cấm AI tạo sinh giả làm ảnh tư liệu lịch sử hoặ
 | **`T4-EXPLANATORY`** | Bản đồ `map-journey`, trục thời gian (*timeline*), sơ đồ cơ chế/số liệu `info-card`, hoặc trích dẫn nguyên văn SGK/văn kiện bằng typography. | Dựng dựa trên tọa độ và dữ kiện đã kiểm trong `02_SOURCE_DOSSIER.md`; trích dẫn nguyên văn có nguồn. |
 | **`T5-RECONSTRUCTION`** | Hoạt họa kỹ thuật 2D/3D (lộ trình, cấu trúc công sự) hoặc tranh 2D Comic của `Channel-vi/`. | Thể hiện rõ là tái hiện/minh họa kỹ thuật, không ngụy trang thành ảnh chụp gốc. |
 | **`T6-CONTEMPORARY`** | Cảnh quay/chụp hiện tại tại di tích lịch sử, bảo tàng. | Ghi rõ `"Contemporary footage"` (EN) / `"Hiện trường ngày nay"` (VI). |
-| **`T8-ILLUSTRATIVE-RECONSTRUCTION`** | Minh họa *Ligne-Claire* / `CED-01` cho lớp học, ký ức liên thế hệ, câu chuyện con người, trường đoạn ẩn dụ (`Channel-vi/` & tập `Track EN` thuộc `D-189`). | **Không dùng làm bằng chứng lịch sử**; gắn nhãn gọn cố định `"Minh họa tái hiện"` (VI) / `"Illustrative reconstruction"` (EN) suốt cảnh (`D-184`). |
+| **`T8-ILLUSTRATIVE-RECONSTRUCTION`** | Minh họa *Ligne-Claire* / `CED-01` (`Channel-vi/` & `D-189`) hoặc phục dựng màu kỹ thuật *Field Guide* dựng từ `VA-nn`/`DIA` (Trụ cột 01 `D-215`, `Q-044` / `SRC-585`). | **Không dùng làm bằng chứng lịch sử**; gắn nhãn gọn cố định `"Minh họa tái hiện"` (VI), `"Illustrative reconstruction"` (EN `D-189`), hoặc `"Technical reconstruction"` (EN Trụ cột 01) suốt cảnh (`0.0s -> end`, không fade, không khung nền lớn che ảnh theo `D-184`); không mô tả thao tác/sử dụng chiến thuật; cấm sao chép `C1`; không hạ chất lượng để tái sử dụng. |
 | **Âm thanh thiết kế *(Designed sound)*** | Tiếng môi trường, điện tín, bước chân, không gian phòng. | Hỗ trợ cảm xúc điện ảnh; **không bao giờ làm người xem nhầm là băng ghi âm lịch sử gốc**. |
 
 ### 4.2. Phân quyền Bản quyền Tư liệu 5 Trạng thái (`[RULE-02-RIGHTS-GATE]`)

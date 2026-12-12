@@ -1,0 +1,58 @@
+# Bảng Theo dõi Tiến độ Video (Video Production Tracking)
+
+- **Video:** The Weapons of the Vietnam War Explained (`weapons-of-the-vietnam-war-explained`)
+- **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
+- **Series:** `EP-01` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `10–15 phút` *(không phải quota cứng theo `D-163`)*
+- **Ngày khởi tạo:** 2026-12-12
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 42 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS (long/03 v1.3 & short/03 v1.2, SRC-586)`, `QG-4`: `🟢 PASS` — sẵn sàng mở **Tầng 5 `write-script`**)
+
+---
+
+## 1. Tiến độ Cấp Đề tài Dùng chung (Cổng QG-0 đến QG-2)
+
+| Cổng | Tên cổng | Hồ sơ đầu ra | Phụ trách | Trạng thái (`PASS` / `CONDITIONAL PASS` / `REVISE` / `HOLD` / `PIVOT` / `REJECT` / `BLOCKED`) | Ngày hoàn thành | Ghi chú & Biên bản |
+| :---: | :--- | :--- | :---: | :---: | :---: | :--- |
+| **QG-0** | Đề tài & Bản sắc Ngách | [`Topic-Pool.md`](../../topic-pool/Topic-Pool.md) | Owner / Biên tập | 🟢 PASS | 2026-12-12 | Ưu tiên số 01 trong series 10 video (D-215); mở Tầng 1 ngay ([D-215](../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md)) |
+| **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Owner + Biên tập (`set-editorial-direction`) | 🟢 Conditions Satisfied (`01 v1.2`) | 2026-12-12 | Đã đóng đủ mọi điều kiện `QG-1` (`QG1-CRIT-01, 03, 04, 06, 07, 09`) qua `02 v2.0 PASS`, `Q-044`/`SRC-585`, `assets/MANIFEST.md` và `PACKAGING-LOCKED` (`HG-1` `SRC-586`) |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu (`build-evidence-ledger`) | 🟢 PASS | 2026-12-12 | Bản `v2.0` đồng bộ `01 v1.2`: `DIA DST-1110H-163-76`/`394-76` (`SRC-582/583`), `42` ảnh sạch bản quyền (`19` màu bảo tàng/`noBG` + `3` bảng kỹ thuật DIA + `20` `NARA`/`USAF`). Owner đã chốt Phương án C & đóng `Q-044` ([`SRC-585`](../../Sources.md)) ngày `2026-12-12` cho phép `T8` `"Technical reconstruction"` có nhãn kèm dự phòng sẵn `VA-41/26/23` |
+
+---
+
+## 2. Ma trận Tiến độ theo Từng Biến thể (Cổng QG-3 đến QG-8)
+
+*Quy ước luồng cổng: `QG-3` (Đạo diễn / 🔴 **HG-1**) $ightarrow$ `QG-4` (Cấu trúc) $ightarrow$ `QG-5` (Kịch bản 3 lượt) $ightarrow$ `QG-6` (Storyboard & Audio Plan) $ightarrow$ `QG-7` (Phản biện độc lập 5 vai) $ightarrow$ 🔴 **HG-2 (Owner duyệt Storyboard + Audio Dry-run)** $ightarrow$ Sản xuất kỹ thuật $ightarrow$ 🔴 **HG-3 (QG-8: Owner duyệt bản dựng .mp4/.mkv)**.*
+
+| Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04`: `12:15`, `23` beat) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+
+*(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
+
+---
+
+## 3. Quy tắc Vận hành Cổng & Cơ chế Reset khi Quay lui (Backtrack)
+
+1. **Nguyên tắc Reset bắt buộc (khi có thay đổi nội dung trọng yếu):** Mọi thay đổi trọng yếu (*Central Question*, `Narrative Engine`, mệnh đề cốt lõi, `Format Fit`, phạm vi hoặc lời hứa `Packaging`) phải quay lui về cổng tương ứng theo `REVALIDATION_SCOPE`.
+2. **Kỷ luật bảo vệ thời gian Owner (`D-053`):** Owner chỉ duyệt `HG-2` sau khi `QG-7` phản biện độc lập 5 vai chấm `PASS`.
+
+---
+
+## 4. Lịch sử Quay lui (Backtrack History)
+
+| Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
+| :---: | :---: | :---: | :---: | :--- | :--- | :---: |
+| — | — | — | — | Không có | — | — |
+
+---
+
+## 5. Nhật ký Thời gian Thực tế (Time Tracking)
+
+| Ngày | Biến thể | Khâu công việc | Số giờ | Người thực hiện | Sản phẩm đạt được |
+| :---: | :---: | :--- | :---: | :--- | :--- |
+| 2026-12-12 | Chung | Khởi tạo thư mục tập `EP-01` qua `init_video.py` & hoàn thành Tầng 1 (`01_EDITORIAL_DIRECTION.md` `v1.0`, `QG-1 CONDITIONAL PASS`) | 0 | Trợ lý | `01_EDITORIAL_DIRECTION.md` (`v1.0`), `PRE-SRC-01..05` |
+| 2026-12-12 | Chung | Owner cập nhật `01` lên `v1.1` (*Entertainment-first*) & Trợ lý chạy Tầng 2 (`build-evidence-ledger`): tải nguồn `SRC-559..580`, `24` ảnh `VA-01..24`, viết `02_SOURCE_DOSSIER.md` (`QG-2 CONDITIONAL PASS`) | 0 | Owner + Trợ lý | `02_SOURCE_DOSSIER.md` (`SOURCE_DOSSIER_V3`), `sources/README.md`, `assets/images/VA-01..24`, `SRC-559..581` |
+| 2026-12-12 | Chung | Owner cập nhật `01` lên `v1.2` (*Observation-led Discovery*) & yêu cầu ảnh màu phục dựng/kỹ thuật: tải `DIA DST-1110H-163-76`/`394-76`, `19` ảnh màu bảo tàng `noBG` + `3` bảng kỹ thuật DIA, nâng `02_SOURCE_DOSSIER.md` lên `v2.0` | 0 | Owner + Trợ lý | `SRC-582..584`, `assets/images/VA-25..43`, `02_SOURCE_DOSSIER.md` `v2.0` |
+| 2026-12-12 | `long/en` & `short/en` | Owner duyệt Phương án C & đóng `Q-044` ([`SRC-585`](../../Sources.md)); nâng `QG-2 -> 🟢 PASS` và soạn [`long/03_DIRECTOR_BLUEPRINT.md`](long/03_DIRECTOR_BLUEPRINT.md) + [`short/03_DIRECTOR_BLUEPRINT.md`](short/03_DIRECTOR_BLUEPRINT.md) trình `🔴 HG-1` | 0 | Owner + Trợ lý | `Q-044 Closed`, `02` `🟢 PASS`, `long/03` & `short/03` chờ `HG-1` |
+| 2026-12-12 | `long/en` & `short/en` | Owner sửa [`long/03`](long/03_DIRECTOR_BLUEPRINT.md) (`v1.1` *Observation-led Refinement*, `REVISE` chờ kiểm kho & manifest); Trợ lý kiểm đủ `42` tệp lập [`assets/MANIFEST.md`](assets/MANIFEST.md) (`31 READY`, `6 CONDITIONAL`, `5 EXCLUDED/AVOID`: loại `VA-06`, `VA-22`, `VA-34` & tránh callouts `VA-42/43`), tích hợp `long/03 v1.2` & đồng bộ `short/03 v1.1` về `🟡 Chờ Owner duyệt (HG-1)` | 0 | Owner + Trợ lý | `assets/MANIFEST.md`, `long/03 v1.2`, `short/03 v1.1`, `02_SOURCE_DOSSIER.md` đồng bộ |
+| 2026-12-12 | `long/en` & `short/en` | Owner (`OWNER REVIEW — Director Blueprint v1.2`, `SRC-586`) phê duyệt mở `HG-1` sau `4` hiệu chỉnh trước khóa; hoàn tất đồng bộ `long/03 v1.3` + `short/03 v1.2` (`HG-1 LOCKED`, `Concept A` chính) và chạy xong Tầng 4 (`long/04` `12:15` / `23` beat; `short/04` `1:08` / `6` beat, `QG-4 🟢 PASS`) | 0 | Owner + Trợ lý | `long/03 v1.3`, `short/03 v1.2`, `long/04_STORY_ARCHITECTURE.md`, `short/04_STORY_ARCHITECTURE.md` |
