@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-01` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `10–15 phút` *(không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 46 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.3 reverse-sync 8:46)`, `QG-5`: `🟢 PASS (long/en v1.2 TTS 94/94 đo kiểm 433.28s; nghe kiểm 1x chuyển sang Tầng 6/HG-2)`, **`QG-6`: `🟢 PASS (v2.0 · 54 shot · 8:46 · 73s preview · Subtitle A/B test · check_stock/HTML 0 lỗi)`** → Owner đã chọn hướng kết hợp. [Bản thử chuyển động và mục nghiệm thu theo mẫu](long/en/art-direction-review/acceptance.html) được trình riêng trước khi cập nhật Tầng 6 và chạy **`QG-7`** · `short/en` `🟢 PASS` `153` từ đọc / `1:08`)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, **`QG-2`: `🟡 Reopened for Archival Footage Discovery (v2.1 · D-216: 13 clips VF-02..13 cleared + 5 CC0 leads + 3 Tier C repos awaiting Owner)`**, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.3 reverse-sync 8:46)`, `QG-5`: `🟢 PASS (long/en v1.2 TTS 94/94 đo kiểm 433.28s; nghe kiểm 1x chuyển sang Tầng 6/HG-2)`, `QG-6`: `⏸️ PAUSED FOR FOOTAGE INTEGRATION (v2.0 54 shot + VP-037 pilot FX)` → Chủ sở hữu tạm dừng đánh bóng FX ở `VP-037` để quay lại Tầng 2 bổ sung footage (`SRC-591`), chọn hướng dùng footage sạch hay mở cấp phép kho Việt Nam/`LoC`/`TTU` trước khi tích hợp lại `06_VISUAL_STORYBOARD.md` và tiến tới `QG-7` · `short/en` `⚪ QG-6 Pending`)
 
 ---
 
@@ -14,7 +14,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [`Topic-Pool.md`](../../topic-pool/Topic-Pool.md) | Owner / Biên tập | 🟢 PASS | 2026-12-12 | Ưu tiên số 01 trong series 10 video (D-215); mở Tầng 1 ngay ([D-215](../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md)) |
 | **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Owner + Biên tập (`set-editorial-direction`) | 🟢 Conditions Satisfied (`01 v1.2`) | 2026-12-12 | Đã đóng đủ mọi điều kiện `QG-1` (`QG1-CRIT-01, 03, 04, 06, 07, 09`) qua `02 v2.0 PASS`, `Q-044`/`SRC-585`, `assets/MANIFEST.md` và `PACKAGING-LOCKED` (`HG-1` `SRC-586`) |
-| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu (`build-evidence-ledger`) | 🟢 PASS | 2026-12-12 | Bản `v2.0` đồng bộ `01 v1.2` & tái xác minh `v1.1` (`2026-12-12`): `DIA DST-1110H-163-76`/`394-76` (`SRC-582/583`), **`46` ảnh sạch** (`19` màu bảo tàng/`noBG` + `3` bảng kỹ thuật DIA + `24` `NARA`/`USAHEC`/`USAF` gồm `VA-47` `105mm M102`, `VA-48` `H-21`, `VA-49` `Cobra`, `VA-50` lô `1968`), khóa ranh giới ảnh `Lê Văn Ninh`/`VA-14`, và đóng `Q-044` ([`SRC-585`](../../Sources.md)). |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu (`build-evidence-ledger`) | 🟡 Visual Footage Reopened (`v2.1`, D-216) | 2026-12-12 | Bản `v2.0` (`46` ảnh) đã hoàn thành; ngày `2026-12-12` mở lại phần hình ảnh theo [`D-216`](../../../../Decisions/D-216_amn13-mandatory-archival-footage-discovery.md)/[`SRC-591`](../../Sources.md): đã trích kiểm **`13` đoạn phim lưu trữ `PD-USGov` / `CC BY 3.0`** tại [`assets/clips/`](assets/clips/) + `5` cuộn `Archive.org CC0` + thẩm định quyền `3` kho cần xin phép `Tier C` (`LoC`, `TTU`, `Viện Phim VN/DSF`), đang trình danh sách chờ Owner duyệt. |
 
 ---
 
@@ -24,7 +24,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.2`: `94/94` TTS đo thật `433.28s`; `1x` chuyển `HG-2`) | 🟢 PASS (`long/en/06 v2.0`: `54` shot, `8:46`, `73s` preview) | ⚪ Chờ nghiệm thu mỹ thuật chuyển động và cập nhật Tầng 6 | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.2`: `94/94` TTS đo thật `433.28s`; `1x` chuyển `HG-2`) | ⏸️ Tạm dừng polish FX để tích hợp footage (`D-216`) | ⚪ Chờ duyệt shortlist footage Tầng 2 và cập nhật lại `06` | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | 🟢 PASS (`05` `153` từ đọc / `05b` `T01..T12`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
@@ -43,6 +43,7 @@
 | Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
 | 2026-12-12 | `long/en` | `QG-5 (v1.1 DRAFT)` | `QG-4 / QG-5 (v1.2 DRAFT)` | Owner gửi `05_SCRIPT v1.2` & `VO_HANDOFF v1.2` (`SRC-589`: `1,140` từ / `94` câu / `9:53`, khôi phục chi tiết kể chuyện, `B21` thành cầu nhạc ngắn `16s`) | Đã kiểm chứng cứ chi tiết khôi phục với `02`, nhập `VO_HANDOFF` vào `05b` (`T01..T94`), `reverse-sync 04 v1.2` (`🟢 PASS` `9:53`), chạy `check_narration.py` & parity `0` mismatch; chờ bàn đọc `1x` & Owner TTS. | 🟡 Awaiting 1x & TTS |
+| 2026-12-12 | `long/en` (`EP-01` & quy tắc `AMN-13`) | `QG-6` (`VP-037`) | `QG-2` (Nghiên cứu hình ảnh động) | Owner chỉ thị (`SRC-591`, `D-216`): 54 khung EP-01 đang phụ thuộc ảnh tĩnh/bảo tàng, thiếu footage lịch sử ở Tầng 2 (*Opening*, *Armor*, *Heavy Arsenal*, *War in the Sky*); tạm ngừng polish FX `VP-037` để bổ sung footage trước. | Cập nhật riêng `AMN-13/rules/02_EVIDENCE_RULES.md` & `Channel/Editorial-and-Trust.md`, mở lại `02_SOURCE_DOSSIER.md` (`v2.1`) & `MANIFEST.md` §2: trích kiểm `13` clip `PD-USGov`/`CC BY 3.0` tại `assets/clips/` + `5` cuộn `CC0` + `3` nhánh `Tier C`, lập `TASK-029` trình danh sách để Owner chọn trước khi tích hợp lại Tầng 6. | 🟡 Shortlist Ready for Owner |
 
 ---
 
@@ -72,3 +73,7 @@
 [TASK-028](../../../../../Tasks/backlog/TASK-028_amn13-ep01-hybrid-motion-pilot.md) trình bốn trích đoạn dựng từ timeline Vidkit, kèm [mục so sánh với bảy mẫu Owner](long/en/art-direction-review/acceptance.html#owner-references). Chờ Owner xem ở 1× và duyệt mỹ thuật trước khi đưa vào gói Tầng 6 của toàn tập.
 
 Bổ sung ba [asset UI ImageGen](long/en/art-direction-review/VP-037_motion-study/AI-UI.md) theo phản hồi Owner ([mục UI AI](long/en/art-direction-review/acceptance.html#ai-ui)), sau đó thực hiện vòng sửa FX trên cùng pilot `VP-037`: tách nền riêng cây M16 hàng ba `VA-26` cho `S06` bằng `vidkit video-cutout` (`birefnet-general`), đồng bộ `S05`, `S07`, `S23`, `S24`, `S45` theo hệ Historical Editorial Cinema (tích hợp nhãn/credit vào khung bản in, gỡ lưới và guide dọc `S23`, đặt `K-50M` vào spotlight `S24`, phân vai `UH-1D`/`AH-1G` kèm credit trong khung `S45`) bằng lớp/keyframe/easing/`FX-24` sẵn có (không thêm/sửa FX trong `tools/vidkit/`), xuất lại bốn MP4 mới và đối chiếu tại [mục Nghiệm thu sửa FX](long/en/art-direction-review/acceptance.html#fx-redesign). Bản thử mới đang chờ Owner duyệt; `QG-7` và `HG-2` giữ nguyên trạng thái chờ.
+
+### Quay lui Tầng 2 bổ sung Archival Footage Discovery (2026-12-12, `D-216` / `TASK-029`)
+
+Theo chỉ thị Owner [`SRC-591`](../../Sources.md) ([`D-216`](../../../../Decisions/D-216_amn13-mandatory-archival-footage-discovery.md)), tạm ngừng polish thêm FX cho `EP-01` để quay lại Tầng 2 thực hiện đợt tìm kiếm phim lịch sử độc lập (`assets/clips/`, [`MANIFEST.md` §2](assets/MANIFEST.md#2-kiểm-kê-tư-liệu-hình-ảnh-động-vf-02vf-13--kho-ứng-viên--rule-02-footage-discovery-d-216), [`02_SOURCE_DOSSIER.md` §7.4](02_SOURCE_DOSSIER.md#74-bổ-sung-kết-quả-tìm-kiếm-footage-lịch-sử-d-216-2026-12-12--tác-động-lên-storyboard--kịch-bản)): đã cắt trích & kiểm khung `13` đoạn clip `🟢 CLEARED` (`VF-02..VF-13`), ghi nhận `5` cuộn `Archive.org CC0` và `3` nhánh lưu trữ `🔴 PERMISSION REQUIRED` (`LoC`, `TTU`, `Viện Phim VN/DSF`). Đang theo dõi tại [TASK-029](../../../../../Tasks/backlog/TASK-029_amn13-ep01-archival-footage-discovery.md) để chờ Owner duyệt shortlist trước khi tích hợp vào `06_VISUAL_STORYBOARD.md`.

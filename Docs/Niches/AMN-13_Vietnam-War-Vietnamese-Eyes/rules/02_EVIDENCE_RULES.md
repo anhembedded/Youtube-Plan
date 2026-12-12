@@ -2,7 +2,7 @@
 
 - **Mã ngách:** `AMN-13`
 - **Tên ngách:** Where They Stood: Vietnam War (`vietnam-war-vietnamese-eyes`)
-- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ `Q-044` & `SRC-586`/`SRC-587`/`SRC-588` ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
+- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ `Q-044` & `SRC-586`/`SRC-587`/`SRC-588` và [D-216](../../../Decisions/D-216_amn13-mandatory-archival-footage-discovery.md) / [`SRC-591`](../Sources.md) ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
 - **Hồ sơ gốc:** [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md)
 
 ---
@@ -66,7 +66,27 @@ Tùy đề tài và giai đoạn lịch sử, khai thác và đối chiếu ché
   1. **Độ phân giải hiệu dụng:** Ghi kích thước pixel thực tế theo vùng cắt khung đích (vùng cắt `9:16` hoặc khung `16:9` giữ **`>= 1080 px`** trên trục hiển thị; gắn cờ **`LOW-RES`** nếu thấp hơn để xử lý `T3-RESTORED` hoặc đặt trong thẻ `contain`).
   2. **Vai trò & Khớp khung hình:** Ghi rõ `Role` (`Direct Proof` / `Comparative` / `Contextual` / `Explanatory`), giới hạn hiển thị và khớp khung (`9:16 crop-safe` vs `16:9 landscape`).
   3. **Khóa `In/Out` sạch:** Bắt buộc xem kiểm từng clip và khóa khoảng `In/Out` sạch (loại bỏ clapper, khung trắng đầu/cuối, đoạn sai địa danh) ngay tại Tầng 2.
-  4. **Visual Storytelling Coverage Verdict:** Đánh giá độ phủ ý niệm & mạch chuyện bằng tư liệu sạch + kế hoạch `T4/T5` mà không lặp slide; gắn cờ **`[VISUAL-GAP]`** nếu thiếu vùng hình cho nhịp chính.
+  4. **Visual Storytelling Coverage Verdict:** Đánh giá độ phủ ý niệm & mạch chuyện bằng sự kết hợp giữa **phim lịch sử (`assets/clips/`)**, tư liệu ảnh tĩnh và kế hoạch `T4/T5` mà không lặp slide; gắn cờ **`[VISUAL-GAP]`** nếu thiếu vùng hình hoặc thiếu hình ảnh động khả dụng cho nhịp chính.
+
+### 3.2. Nhiệm vụ Tìm kiếm Hình ảnh Động Độc lập tại Tầng 2 (`[RULE-02-FOOTAGE-DISCOVERY]`, D-216)
+
+Quy định riêng của ngách **`AMN-13`** (không áp đặt lên ngách khác): mọi hồ sơ `02_SOURCE_DOSSIER.md` phải thực hiện một nhánh tìm kiếm **Archival Footage Discovery** độc lập với ảnh tĩnh và văn bản để Đạo diễn (Tầng 3) và Kịch bản (Tầng 4–5) biết trước các đoạn phim hiếm trước khi khóa lời dẫn.
+
+1. **Hệ thống kho ưu tiên (đa góc nhìn lịch sử):**
+   - **Hoa Kỳ / Quốc tế:** `NARA Motion Pictures` (`archives.gov/research/motion-pictures`, `catalog.archives.gov`, `gov.archives.*`, `gov.dod.dimoc.*`, `William Foulke Collection`), `Library of Congress` (`guides.loc.gov/vietnam-war/films` gồm bộ sưu tập ~450+ phim VNCH), `Texas Tech Virtual Vietnam Archive` (`vietnam.ttu.edu/resources/collections/movingimages.php` — kiểm điều kiện thương mại trước khi chọn), `Wikimedia Commons` (`PD-USGov` / `CC0` / `CC BY`).
+   - **Nhánh Việt Nam (bắt buộc mở nhánh riêng):** Viện Phim Việt Nam, Hãng phim Tài liệu và Khoa học Trung ương, kho bảo tàng và truyền hình — **tách rạch ròi** nguồn nghiên cứu/thương mại cần cấp phép (`🔴 PERMISSION REQUIRED`, trình Owner quyết định riêng) khỏi nguồn công cộng có chứng thực (`🟢 CLEARED`). Tuyệt đối **không mặc định video trên YouTube hoặc tệp tải được là có quyền tái sử dụng**.
+2. **Bảy trường bắt buộc cho mỗi clip ứng viên trong `02_SOURCE_DOSSIER.md` & `assets/MANIFEST.md`:**
+   - *(1)* Cơ quan lưu trữ & URL catalogue gốc (mã `ARC/NAID`, `PIN`, `LoC`/`TTU` hoặc `Commons`/`Archive.org` permalink);
+   - *(2)* Ngày quay gốc, địa điểm & bối cảnh lịch sử;
+   - *(3)* Nội dung hình ảnh đã xem kiểm trực tiếp & giá trị kể chuyện;
+   - *(4)* `In/Out` timecode dự kiến/đã khóa (bỏ slate đầu, clapper, đoạn không liên quan);
+   - *(5)* Vai trò bằng chứng & giới hạn (phân biệt `T1-ARCHIVE` gốc lịch sử, `T2-ILLUSTRATIVE` bối cảnh cùng thời kỳ, `T6-CONTEMPORARY` quay bảo tàng/di tích ngày nay, và `T5/T8` tái hiện);
+   - *(6)* Trạng thái bản quyền & quyền sử dụng thương mại (`🟢 CLEARED` / `🟢 CLEARED WITH CONDITIONS` vs `🔴 PERMISSION REQUIRED` / `🔴 UNVERIFIED`);
+   - *(7)* Chất lượng nguồn (pixel, tỷ lệ khung, tiếng/câm, mức sẵn sàng dựng Vidkit `fit: "contain"`).
+3. **Bốn lớp ngôn ngữ hình ảnh & `[QG2-CRIT-7]`:**
+   - `AMN-13` điều phối `4` lớp: **`01 Historical Footage`** (lịch sử đang diễn ra) $\rightarrow$ **`02 Archival Photography`** (dừng quan sát người & hiện vật) $\rightarrow$ **`03 Historical Editorial UI`** (phân loại, đối chiếu, giải thích) $\rightarrow$ **`04 CED-01 / Technical Reconstruction`** (`T8` trong phạm vi được duyệt).
+   - **Không ép quota thời lượng footage cứng** và **cấm** dùng hiệu ứng làm chuyển động ảnh tĩnh/UI để thay thế footage lịch sử hợp pháp sẵn có chỉ vì tái sử dụng tiện hơn.
+   - **`[QG2-CRIT-7]` (`AMN-13 Override`):** Không đóng `QG-2` khi chưa có bảng **Archival Footage Discovery Shortlist** (từ 1+ clip sạch hoặc ghi nhận truy xuất có chứng cứ lý do vắng/chờ cấp phép ở từng kho).
 
 ---
 

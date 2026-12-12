@@ -1,11 +1,11 @@
 ---
 artifact: 02_SOURCE_DOSSIER
 schema_version: SOURCE_DOSSIER_V3
-version: 2.0
+version: 2.1
 topic: weapons-of-the-vietnam-war-explained
 niche: AMN-13 (Where They Stood - Vietnam War)
 series_ep: EP-01 / 10 (D-215)
-status: 🟢 PASS (QG-2)
+status: 🟡 VISUAL FOOTAGE REOPENED (QG-2 · D-216)
 owner: Nathan Tran
 last_updated: 2026-12-12
 upstream: 01_EDITORIAL_DIRECTION.md (v1.2 — Observation-led Discovery & Illustrated Curiosity)
@@ -15,8 +15,8 @@ upstream: 01_EDITORIAL_DIRECTION.md (v1.2 — Observation-led Discovery & Illust
 
 - **Hồ sơ thượng nguồn:** [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) (`v1.2` · *Observation-led Discovery & Illustrated Curiosity* · `Illustrated Military Field Guide`, `DUAL-SPLIT`: Long `16:9` tham khảo `10–15 phút` + Short `9:16` phễu `D-088`).
 - **Tài liệu cố vấn & quyết định mở series:** [`Advisory.md`](../../Idea/Military-Encyclopedia-and-Content-Pillars/Advisory.md) ([`SRC-558`](../../Sources.md)) · [`D-215`](../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md) · [`SRC-585`](../../Sources.md).
-- **Kho lưu trữ văn bản & hình ảnh nội bộ:** [`sources/README.md`](sources/README.md) $\rightarrow$ toàn văn tại [`../../Evidence/`](../../Evidence/) (`SRC-559`..`SRC-583`, `SRC-588`); danh mục kiểm kê chi tiết **`46` tệp ảnh** (`VA-01..43` trừ `VA-35`, cộng **`VA-47..50`** tải bổ sung `PD-USGov` ngày `2026-12-12`: `35 READY`, `7 CONDITIONAL` gồm `VA-13` giới hạn crop, `5 EXCLUDED/HOLD/AVOID`) lưu tại [`assets/MANIFEST.md`](assets/MANIFEST.md) & [`assets/images/`](assets/images/). *(Lưu ý: `noBG` chỉ là thao tác trình bày, không đổi phân loại `T1/T6` gốc và không xóa bỏ nghĩa vụ ghi công `CC BY`/`CC BY-SA`.)*
-- **Kết luận cổng `QG-2` (`v2.0`, tái xác minh `2026-12-12`):** **`🟢 PASS`** *(Owner đã phê duyệt Phương án C — `Hybrid Illustrated Field Guide` `6` cụm standalone và đóng [`Q-044`](../../../../README.md#5-open-question-register) qua [`SRC-585`](../../Sources.md) ngày `2026-12-12`; đã bổ sung `VA-47..50` `PD-USGov` lấp khe `105mm M102`, `H-21`, `AH-1G Cobra` và lô thu giữ `1968`, đồng thời khóa điều khoản ảnh nhân danh `Lê Văn Ninh` chưa có ảnh `PD/CC`.)*
+- **Kho lưu trữ văn bản & hình ảnh nội bộ:** [`sources/README.md`](sources/README.md) $\rightarrow$ toàn văn tại [`../../Evidence/`](../../Evidence/) (`SRC-559`..`SRC-583`, `SRC-588`, `SRC-591`); danh mục kiểm kê chi tiết **`46` tệp ảnh** (`assets/images/`, `35 READY`, `7 CONDITIONAL`, `5 EXCLUDED/HOLD/AVOID`) và **`13` đoạn phim lưu trữ đã cắt trích sạch** (`VF-02..VF-13` tại [`assets/clips/`](assets/clips/), cộng `5` cuộn Archive.org `CC0` đã kiểm ảnh mẫu và `3` nhánh lưu trữ `Tier C` cần cấp phép) lưu tại [`assets/MANIFEST.md`](assets/MANIFEST.md). *(Lưu ý: `noBG` chỉ là thao tác trình bày, không đổi phân loại `T1/T6` gốc và không xóa bỏ nghĩa vụ ghi công `CC BY`/`CC BY-SA`.)*
+- **Kết luận cổng `QG-2` (`v2.1` — Mở lại Bổ sung Footage theo `D-216` / `SRC-591`, `2026-12-12`):** **`🟡 VISUAL FOOTAGE SHORTLIST READY FOR REVIEW`** *(Mở lại phần nghiên cứu hình ảnh tại Tầng 2 theo chỉ thị Owner `2026-12-12` [`SRC-591`](../../Sources.md) & [`D-216`](../../../../Decisions/D-216_amn13-mandatory-archival-footage-discovery.md) để bổ sung tư liệu hình ảnh động trước khi khóa lại Tầng 6/kịch bản. Đã trích kiểm `13` clip `🟢 CLEARED / CC BY 3.0` phủ `Opening`, `Armor`, `Heavy Arsenal`, `War in the Sky`, `Infantry`; nhánh phía Việt Nam & `LoC/TTU` được gắn rõ **`🔴 PERMISSION REQUIRED (Tier C)`** chờ quyết định của Owner.)*
 
 ---
 
@@ -43,6 +43,7 @@ upstream: 01_EDITORIAL_DIRECTION.md (v1.2 — Observation-led Discovery & Illust
 | **`SRC-582`** | DIA / U.S. Army FSTC, *Small Arms Identification and Operations Guide — Free World* (`DST-1110H-163-76`, 1984) | [Bulletpicker](https://www.bulletpicker.com/pdf/DST-1110H-163-76-1984.pdf) · [`SRC-582_DIA_DST-1110H-163-76_FreeWorld.pdf`](../../Evidence/SRC-582_DIA_DST-1110H-163-76_FreeWorld.pdf) (`36.52 MiB`) | Sơ cấp — Sổ tay nhận diện kỹ thuật DIA (`L0`) | `[LOCAL-ARCHIVE]` | Lời tựa tr. `iii` nêu rõ chỉ ghi vũ khí các nước đồng minh ngoài Mỹ (`MAT-49` tr. `69–70`, `MAS-49`, `L1A1`), **không** chứa `M14`/`M16`/`M60`. Kiểm trực tiếp mục lục & trang `MAT-49` `2026-12-12`. |
 | **`SRC-583`** | DIA / U.S. Army FSTC, *Small Arms Identification and Operations Guide — Eurasian Communist Countries* (`DST-1110H-394-76` / `ST-HB-07-03-74`, Chg 2 `1983`) | [Commons](https://commons.wikimedia.org/wiki/File:DST-1110H-394-76_Small_Arms_identification_and_Operation_Guide_-_Eurasian_Communist_Countries.pdf) · [`SRC-583_DIA_DST-1110H-394-76_excerpts.txt`](../../Evidence/SRC-583_DIA_DST-1110H-394-76_excerpts.txt) | Sơ cấp — Sổ tay nhận diện kỹ thuật DIA (`L0`, `PD-USGov`) | `[LOCAL-ARCHIVE]` | Bản PDF gốc `56,19 MiB` vượt ngưỡng `50 MiB` (`D-028`) nên trích nguyên văn & bảng kỹ thuật vào kho nhẹ: xác nhận `K-50M` (`tr. 81–82`), `PPSh-41`/`Type 50` (`tr. 65–66`), bảng `AK-47`/`Type 56` (`tr. 105–111, 152`), `SKS`/`Type 56` (`tr. 153`), `RPD` (`tr. 250–254`). Kiểm `2026-12-12`. |
 | **`SRC-581` & `SRC-584`** | Bộ `46` ảnh tư liệu `VA-01..43` (trừ `VA-35` bỏ dư) + `VA-47..50` (`2026-12-12`): `24` ảnh lịch sử `NARA`/`USAHEC`/`USAF`, **`19` ảnh màu trưng bày bảo tàng / tách nền `noBG`**, và **`3` bảng kỹ thuật DIA** | [`assets/images/`](assets/images/) | Tư liệu hình ảnh đã kiểm tra (`L0/L1`) | `[LOCAL-ARCHIVE]` | `100%` đo pixel bằng Pillow & kiểm tra mắt thường các ảnh màu trưng bày & ảnh chiến trường (`VA-25..34`, `36..43`, `VA-13..15`, `VA-47..50`), loại `VA-06`/`VA-22`/`VA-34`, tách `VA-14` khỏi ảnh nhân danh `Lê Văn Ninh` và bổ sung `VA-47` (`105mm M102`), `VA-48` (`H-21`), `VA-49` (`Cobra`), `VA-50` (`Coburg 1968`). Kiểm `2026-12-12`. |
+| **`SRC-591` & `VF-02..13`** | Đợt mở lại tìm kiếm phim lưu trữ (`D-216`): `13` đoạn trích `MP4` đã tải & kiểm khung từ `NARA` (`ARC 31818`, `127-R-4819`), `U.S. Army DASPO` (*William Foulke Collection* `1040VI0779/0781/0787/1524`), `USAF 1968` (*The B52 Vietnam*), `U.S. Army` (*CH-47 1967*) + `5` cuộn `Archive.org CC0` đã duyệt thumbnail (`PIN 30249`, `PIN 27007`, `PIN 52240`, `PIN 20051`, `ARC 31793`) & thẩm định bản quyền `LoC` / `TTU` / `Viện Phim VN` | [`assets/clips/`](assets/clips/) · [`assets/MANIFEST.md` §2](assets/MANIFEST.md#2-kiểm-kê-tư-liệu-hình-ảnh-động-vf-02vf-13--kho-ứng-viên--rule-02-footage-discovery-d-216) | Phim lưu trữ chính phủ Hoa Kỳ (`L0`) & điều tra kho đa phương | `[LOCAL-ARCHIVE]` | Tất cả `13` tệp trích đều đã kiểm `ffprobe`, `ffmpeg decode=0` và xem khung đầu–giữa–cuối (cắt bỏ slate đầu `351s` ở `VF-12`, bỏ đoạn cài mìn/slate ở `VF-10`), giữ `fit: "contain"` do `10` clip độ phân giải SD (`468×360`–`720×480`) và `2` clip `HD 1080p` (`CC BY 3.0`). Phim `LoC RVN`, `TTU`, `Viện Phim VN`/`DSF` giữ cờ `🔴 Tier C`. Kiểm `2026-12-12`. |
 
 ---
 
@@ -227,6 +228,20 @@ upstream: 01_EDITORIAL_DIRECTION.md (v1.2 — Observation-led Discovery & Illust
   1. **Concept A (`Arsenal Diversity` — ĐÃ CHỐT CHÍNH tại `HG-1`, chạy ngay với `T6`/`noBG`):** Bố cục bộ sưu tập đa nhóm (`1` focal point lớn + `3–4` hiện vật thuộc nhiều nhóm: `VA-25 M14`, `VA-27 AK-47`, `VA-29 M79`, `VA-32 B40/B41` hoặc `VA-39 UH-1`, `VA-31 M72` cỡ tổng quan) trên nền bảng *Field Guide* `#0F1216` dễ nhận diện trên điện thoại.
   2. **Concept B (`Two-Sided Comparison`):** `VA-28` (`SKS`) hoặc `VA-27` (`AK-47`) đặt đối xứng cùng `VA-26`/`M16A1` (hoặc `VA-40 B-52D` vs `VA-21 SAM-2`), tránh đóng khung giả cân bằng cứng nhắc.
   3. **Concept C (`Evolution / Cutaway Hook` — mở rộng khi có `T8`):** So sánh cặp `PPSh-41` (`VA-08`) $\rightarrow$ `K-50M` phục dựng màu (`T8`) cùng `M14` $\rightarrow$ `M16A1` với nhãn niên đại `1955–1975`.
+
+### 7.4. Bổ sung Kết quả Tìm kiếm Footage Lịch sử (`D-216`, `2026-12-12`) & Tác động lên Storyboard / Kịch bản
+
+1. **Tổng hợp Độ phủ Footage theo 8 Chương (`EP-01`):**
+   - **Opening (`Rất cao`):** `VF-05b` (`1080p` rotor `UH-1` trên nền mây xám `1967`) + `VF-02` (`UH-1` Lai Khê cất cánh trong bụi) + `VF-07` (`M113`) + `VF-04` (`B-52D`) + `AO-03` (`PIN 27007` `M48` + bộ binh) → đủ dựng montage chuyển động thật thay cho chỉ zoom ảnh bảo tàng.
+   - **Infantry & Beyond the Rifle (`Cao`):** `VF-10` (`1040vi0779`, bộ binh mang dây đạn `M60` & súng trường băng đồng `1967`), kết hợp giữ cặp ảnh màu đối chiếu chất liệu `M14`/`M16` (`S06`) và `M79 reveal` (`S15`).
+   - **Weapons of Necessity (`Trung bình`):** Hiện **chưa có** footage chiến trường `K-50M` phía Việt Nam ở trạng thái `PD/CC0` sạch (`VN-VFI-DSF` & `LOC-RVN-450` đều thuộc **`🔴 Tier C — Permission Required`**). Giữ **Bàn Hồ sơ `K-50M` (`S23–S29`)** làm trụ cột *03 Historical Editorial UI* + *02 Archival Photography*, trừ khi Owner duyệt mở nhánh xin phép tư liệu phía Việt Nam.
+   - **Armor (`Rất cao`):** `VF-07` + `VF-07b` (`1040VI0787`, `M113` trèo bờ & lầy bùn Đồng Tháp Mười `1967`), bổ sung thêm ứng viên `AO-01` (`PIN 30249` `M113 ACAV` lăn bánh đường rừng & `M48`) và `AO-02` (`ARC 31793` `M113` VNCH Sài Gòn `1968`) — nâng cấp hẳn cụm `B13` vốn chỉ có ảnh tĩnh `VA-16/17`.
+   - **Heavy Arsenal (`Cao`):** `VF-11` (`1040VI0781` pháo `155mm` VNCH sau bao cát `1967`), `VF-12` (`ARC 31818` khẩu đội pháo Sư đoàn 1 tại Lộc Ninh `1968`), `VF-08` (`CH-47 Chinook` cẩu khí tài qua rừng — trực quan hóa ý hậu cần & cẩu pháo `M102` trong `F-13`), cộng ứng viên `AO-05` (`C-130` Khe Sanh). Giữ nguyên ảnh tĩnh `Biên Hòa 1969` (`VA-23`) tại `B17` cho khoảnh khắc lặng con người (*02 Archival Photography*).
+   - **War in the Sky (`Rất cao`):** **Nâng cấp mạnh nhất toàn tập** với `VF-05` (`1080p` cửa hông `UH-1` + giá `M60`), `VF-05b` (`1080p` rotor mây), `VF-02` (`UH-1` Lai Khê), `VF-08b` (`UH-1` hạ cánh LZ), `VF-13` (`CH-47` đáp bụi & bay sông), `VF-04` / `VF-04b` (`B-52D` Ubon & buồng lái), cộng `AO-04` (`3` `B-52` trên mây `PIN 52240`).
+   - **Finale (`Cao`):** Kết hợp tái xuất các thước phim `Opening` (`VF-05b`, `VF-07`, `VF-04`) về thẳng ảnh tĩnh `VA-50` (*Operation Coburg 1968*).
+2. **Đánh giá lại Kịch bản (`05 v1.2`) & Lộ trình Tầng 6:**
+   - Đối chiếu với `05_SCRIPT.md v1.2` (`94/94` MP3 đã thu `433.28 s`): các câu thoại hiện hữu (`M113`, `UH-1` cửa mở, `CH-47` cẩu pháo `M102`, `B-52` Ubon/*Arc Light*, pháo binh & hậu cần) **khớp tự nhiên** với `13` đoạn clip vừa tìm — chưa bắt buộc sửa kịch bản hay thu lại TTS, trừ khi Owner muốn mở rộng nội dung riêng cho một thước phim mới (hoặc muốn xin phép kho Việt Nam/`LoC`/`TTU`).
+   - Chi tiết quyền, URL catalogue, timecode `In/Out` và kích thước từng đoạn nằm trọn tại [`assets/MANIFEST.md` §2](assets/MANIFEST.md#2-kiểm-kê-tư-liệu-hình-ảnh-động-vf-02vf-13--kho-ứng-viên--rule-02-footage-discovery-d-216).
 
 ---
 
