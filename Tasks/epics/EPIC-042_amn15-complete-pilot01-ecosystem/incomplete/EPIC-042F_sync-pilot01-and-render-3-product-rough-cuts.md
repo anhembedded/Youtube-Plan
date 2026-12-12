@@ -95,6 +95,8 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
+- **2026-12-13 · Kiểm đầu vào trước build cuối.** Đã đối chiếu 20/20 take và 0/10 artwork NB-01A đến NB-05B. Bản full v2.31 và Notebook v2.32 giải mã hình tiếng thành công. Bản ráp cuối chờ [10 ảnh](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v232/ARTWORK.md).
+
 - **2026-12-12 · Notebook v2.32.** Đã render [bản có animation cả năm Note](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v232/README.md) và chuẩn bị pickup. 20 take đã gen qua MCP, kiểm lời và đồng bộ highlight. Còn 10 artwork và ghép chapter full sau khi chốt hình. QG-6 mở.
 
 - **2026-12-12 · v2.31 nhịp gương → cổ tay.** [Đối chiếu và bản full](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/mirror-v231/README.md) đã dựng cho cả hai lượt. Tiếp theo xem 1× và chốt QG-6 sau khi kiểm chất lượng cuối.

@@ -114,3 +114,7 @@
 **Bổ sung motion v2.32.** [Preview 24 fps](owner-review/notebook-v232/notebook-v232-motion.mp4) `a17ea811adb4`. Cả năm Note đã kiểm vùng mở trước, mở sau và giữ chữ. PCM trùng blocking. Còn 20 pickup và 10 artwork.
 
 **Notebook v2.32 có giọng.** [Bản dựng có 20 pickup](owner-review/notebook-v232/notebook-v232-voiced.mp4) `68d7a6ef0bf7`, 155.0 s, 24 fps. Kiểm ASR khớp 20 câu sau chuẩn hóa, đã canh mốc highlight theo take. Còn artwork cho 10 ô minh họa và QG-6.
+
+## Kiểm đầu vào trước build cuối · 2026-12-13
+
+Đã đối chiếu manifest Notebook v2.32 với kho thực tế. Có 20/20 pickup, thiếu 10/10 ảnh ví dụ NB-01A đến NB-05B. Đã giải mã hết bản full v2.31 (`b75fb283c50d`, 854×480, 10 fps) và bản Notebook có giọng, animation và cue (`a1a99228b61f`, 960×540, 24 fps) mà không lỗi. Hai file là bản duyệt. Release build và QC cuối chờ artwork và bản ráp đúng chất lượng đích. [Brief ảnh](owner-review/notebook-v232/ARTWORK.md). QG-6 đang mở.
