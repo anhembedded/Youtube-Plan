@@ -221,3 +221,7 @@ Khi Summary đã đọc đủ 22 s, tiếp đuôi giấy sang room tone café. G
 | Source cần thử | VP-033 dùng room tone café VA-318, vải VA-122/126, giấy SFX-28 và một chime rất nhẹ tại bìa. Giữ tiếng cười Jessica T25 cũ ở phần chào; sáu câu thoại OUT hiện ở dạng caption dựa trên kịch bản, chờ Voice Production. |
 
 Ở S00, S04 và S08 để nhạc có câu hoàn chỉnh trên các đoạn không lời. S07 nghe bước dừng rồi nghe chợ từ xa. Ở S09, thử âm denim đúng lúc máy đi qua miệng túi, giữ tổng beat 3 s. Trước render full, kiểm cả bản mix 1× và stem nhạc/SFX, cùng cửa sổ học từ âm cuối lời thoại.
+
+## v2.29 · Phản ứng Gemma cười vì TV
+
+Dùng một tiếng cười không lời từ take Jessica T25 để khán giả nhận ra Gemma đang hưởng ứng TV. Cue chạy lúc miệng cô mở cười (01:04,43 ở lượt Comic, 08:07,53 ở Replay). Giữ nền cảnh qua nhịp vai thả lỏng rồi cho câu tự nhủ FP01 đã thu. [Bản trước/sau và phối tiếng](../owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma).

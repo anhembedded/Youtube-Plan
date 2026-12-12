@@ -95,6 +95,8 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
+- **2026-12-12 · v2.29 cue cười S04.** Đã đưa tiếng cười T25 của Jessica vào đúng pose cười và giữ FP01 ở phần mãn nguyện. [Bản full và A/B](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma) để Owner kiểm tiếng cười và QG-6.
+
 - **2026-12-12 · v2.28 thử S04.** [Trước/sau và hai lượt](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/s04-v228/README.md) đã render, thêm VA-842 và VA-843 từ đúng khung sofa. Dữ liệu PCM trùng giữa ba bản so sánh. Đã ghép hai lượt vào [bản full 11:49](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/pilot01-v228-two-viewings.mp4). Còn QG-6 ở bản xuất cuối và kiểm điện thoại.
 
 - **2026-12-12 · v2.27 rà lại.** Đã dựng [bản hai lượt 11:49](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/pilot01-v227-two-viewings.mp4) và [bằng chứng từng sửa](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/review-v227/REVIEW.md). Master chung thêm đoạn vào café và chợ. Comic có 75 cue native, Replay dùng master sạch. Giọng giữ nguyên take. Còn Owner xem 1×, kiểm điện thoại ở chất lượng cuối và duyệt QG-6.

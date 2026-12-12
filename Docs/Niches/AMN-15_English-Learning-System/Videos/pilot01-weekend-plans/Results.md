@@ -94,3 +94,7 @@
 ## Tích hợp S04 vào Pilot 01 v2.28 · 2026-12-12
 
 [Bản ráp toàn tập](owner-review/comic-story-replay/pilot01-v228-two-viewings.mp4) `1b0dbab0266d`, 11:49, 854×480, 10 fps, 7 chapter. Soi 72 frame trong hai lượt và 8 frame sát biên. Toàn bộ PCM trùng bản v2.27. [Bằng chứng](owner-review/s04-v228/README.md#bản-toàn-tập). QG-6 chờ Owner duyệt.
+
+## Rà tiếng cười S04 v2.29 · 2026-12-12
+
+[Bản duyệt toàn tập](owner-review/comic-story-replay/pilot01-v229-two-viewings.mp4) `e9b577aa46be`. Hình và mốc chapter trùng v2.28. Đã đối chiếu hai mốc tiếng cười, mức mix -15.3 LUFS, -2.1 dBTP. [Clip trước/sau](owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma). QG-6 còn mở.
