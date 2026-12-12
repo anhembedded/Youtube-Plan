@@ -233,3 +233,5 @@ Tiếng chạm sao vào 00:27,2 cùng dấu mực. Tiếng dây túi vào 00:29,
 ## v2.32 · Giọng và nhịp cho Notebook
 
 Giữ ORI-01 và năm trích đoạn. Ví dụ mới dùng Jessica hoặc Mark theo vai, có khoảng nhìn tình huống trước khi câu đầu vào. Jessica chốt trong một nhịp riêng. [Cue, file và mốc tạm](../owner-review/notebook-v232/README.md). Chờ take thật để khóa BGM và mức duck, giữ đủ nhịp đọc.
+
+**Cue chuyển Note.** Dùng một đoạn tiếng giấy SFX-28 khoảng 0,45 s để báo sang cụm mới ở Note 02–05. Canh từ mốc mở Note lấy theo timeline có thoại, để đuôi giấy dứt trước câu trích. Giữ hai ví dụ cùng Note liền mạch. [Bản nghe và số đo](../owner-review/notebook-v232/README.md#cue-báo-sang-cụm-mới).

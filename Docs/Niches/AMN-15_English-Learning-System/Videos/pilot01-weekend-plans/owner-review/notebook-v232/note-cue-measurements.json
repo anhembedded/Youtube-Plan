@@ -1,0 +1,33 @@
+{
+  "sha256": "a1a99228b61f61cff62ca9cd1a677d14f631fd41c9b739c1c5e82356ac671259",
+  "video_identical_to_voiced": true,
+  "source": "Docs/Resources/Audio/SFX/SFX-28_paper-rustle.mp3",
+  "transitions": [
+    {
+      "incoming_note": "rain-check",
+      "cue_start": 37.47,
+      "before_peak_dbfs": -91.0,
+      "after_peak_dbfs": -17.4
+    },
+    {
+      "incoming_note": "ended-up",
+      "cue_start": 66.87,
+      "before_peak_dbfs": -91.0,
+      "after_peak_dbfs": -17.4
+    },
+    {
+      "incoming_note": "pretty-chill",
+      "cue_start": 96.27,
+      "before_peak_dbfs": -91.0,
+      "after_peak_dbfs": -17.4
+    },
+    {
+      "incoming_note": "play-it-by-ear",
+      "cue_start": 125.67,
+      "before_peak_dbfs": -91.0,
+      "after_peak_dbfs": -17.3
+    }
+  ],
+  "loudness_lufs": -15.9,
+  "true_peak_dbtp": -2.7
+}

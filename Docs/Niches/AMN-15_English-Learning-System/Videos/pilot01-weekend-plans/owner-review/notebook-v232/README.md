@@ -1,6 +1,6 @@
 # The Corner Notebook v2.32 · Học cụm từ từ tình huống
 
-[Bản có giọng và animation](notebook-v232-voiced.mp4) · [Bản có animation, 2:35](notebook-v232-motion.mp4) · [Khung kiểm animation](notebook-v232-motion-check.jpg) · [Bản blocking trước](notebook-v232-blocking.mp4) · [20 pickup ElevenLabs](ELEVENLABS.md) · [Brief 10 ô truyện](ARTWORK.md).
+[Bản mới có giọng, animation và cue chuyển Note](notebook-v232-voiced-cues.mp4) · [Bản có animation, 2:35](notebook-v232-motion.mp4) · [Khung kiểm animation](notebook-v232-motion-check.jpg) · [Bản blocking trước](notebook-v232-blocking.mp4) · [20 pickup ElevenLabs](ELEVENLABS.md) · [Brief 10 ô truyện](ARTWORK.md).
 
 | Giây từ đầu chương | Cụm từ | Hai tình huống |
 |---|---|---|
@@ -27,3 +27,7 @@ Bản MP4 đã giải mã hình và tiếng, thời lượng 155.1 s. Có lời 
 20/20 take gen qua [ElevenLabs MCP](https://elevenlabs.io/app/flows/1aWvIXx1TTAFw6neAiIH) bằng Jessica và Mark bản professional, model `eleven_v4`. Tên và câu thoại lấy nguyên từ manifest đã chốt. Kiểm ASR cục bộ đủ 20 câu sau khi chuẩn hóa dấu câu và dấu sắc trong “café”. Giữ MP3 đã nhận và mốc nhận dạng từ ở bảng nguồn. Đo thời lượng thật của từng file và gắn mốc đổi màu cụm học tại từ đầu tiên của cụm trong ví dụ.
 
 [Bản có giọng](notebook-v232-voiced.mp4), 155.0 s, 24 fps, SHA-256 `68d7a6ef0bf7`. [Danh sách nguồn](elevenlabs-generations.json) · [Đối chiếu câu đọc](elevenlabs-audio-check.json) · [Mốc dựng sau khi có thoại](voiced-measurements.json). Các ô minh họa mới còn dùng sơ đồ tình huống. Bản này để xem riêng chương Notebook trước khi khóa hình và ghép tập.
+
+## Cue báo sang cụm mới
+
+Tiếng giấy SFX-28 lướt một lần khi vào Note 02, 03, 04 và 05. Mốc cue là 00:37,47, 01:06,87, 01:36,27 và 02:05,67. Đuôi giấy kết thúc trước câu đầu của Note. Đã kiểm track hình trùng bản có giọng và mức bản có cue −15,9 LUFS, −2,7 dBTP. [Bản mới](notebook-v232-voiced-cues.mp4) · [Số đo](note-cue-measurements.json) · [Recipe](add_note_transition_sound.py).
