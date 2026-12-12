@@ -2424,3 +2424,5 @@ Mở rộng để nhận trục gương, cắt vào hình phản chiếu khi cô
 ### v2.32 — Hai ví dụ thật cho mỗi Note
 
 Giữ giấy và chữ hiện tại, đi từ câu trong truyện sang hai tình huống, cho xem nguyên nhân hoặc lựa chọn trước câu thoại rồi chốt cách dùng. [Blocking có nhịp và brief ảnh](../owner-review/notebook-v232/README.md). Mỗi ví dụ là một cảnh minh họa riêng, có vùng dành cho chữ và đạo cụ không bị che. Thay đúng chapter sau khi nhận đủ take và artwork.
+
+**Animation Notebook.** Cho ảnh truyện mở trong khung giấy, tình huống đi từ kế hoạch qua mũi tên đến phần thay đổi, câu thoại xuất hiện theo nhịp của người nói. Giữ vị trí chữ trong khoảng đọc. Phần chốt nhắc lại hai ngữ cảnh theo nhịp nét gạch và thẻ. [Bản thử có chuyển động](../owner-review/notebook-v232/notebook-v232-motion.mp4).

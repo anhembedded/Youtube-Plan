@@ -1,6 +1,6 @@
 # The Corner Notebook v2.32 · Học cụm từ từ tình huống
 
-[Bản thử năm Note, 2:35](notebook-v232-blocking.mp4) · [Khung kiểm](notebook-v232-check.jpg) · [20 pickup ElevenLabs](ELEVENLABS.md) · [Brief 10 ô truyện](ARTWORK.md).
+[Bản có animation, 2:35](notebook-v232-motion.mp4) · [Khung kiểm animation](notebook-v232-motion-check.jpg) · [Bản blocking trước](notebook-v232-blocking.mp4) · [20 pickup ElevenLabs](ELEVENLABS.md) · [Brief 10 ô truyện](ARTWORK.md).
 
 | Giây từ đầu chương | Cụm từ | Hai tình huống |
 |---|---|---|
@@ -15,3 +15,9 @@ Mỗi Note đi từ câu trong truyện tới hai ví dụ và một câu chốt
 Bản MP4 đã giải mã hình và tiếng, thời lượng 155.1 s. Có lời dẫn và năm trích đoạn dùng take sẵn. Ví dụ và câu chốt mới có chữ và khoảng giữ, chưa có voice thu. SHA-256 `db67978df1b2`.
 
 [Dữ liệu thoại và artwork](notebook-cues.json) · [Mốc từng pickup](blocking-measurements.json) · [Recipe](render_notebook_v232.py). Khi bind đủ media, thay chương Notebook 03:46,5–05:10,0 trong v2.31, cập nhật chapter sau và giữ nguyên các khoảng Recall, Your Turn và Takeaways. Với nhịp preview, bản full ước tính 13:01. QG-6 còn mở.
+
+## Animation theo nội dung
+
+Ảnh Polaroid mở rồi trôi nhẹ trong lòng ảnh. Mỗi ví dụ hiện kế hoạch, mũi tên, rồi mới hiện tình huống phát sinh. Câu thoại vào sau nhịp nhìn 1,15 giây. Dòng chữ lên nguyên khối và giữ vị trí trong cửa sổ đọc. Trang chốt vẽ nét gạch và trả lại hai thẻ tình huống lần lượt. Khi ô artwork thật có mặt, camera chỉ dịch phía trong vùng ảnh.
+
+Đã kiểm thứ tự hai ô và độ ổn định của vùng thoại ở cả năm Note trên render 24 fps. Âm thanh giải mã trùng bản blocking. SHA-256 `a17ea811adb4`. [Mốc và số đo](motion-measurements.json).

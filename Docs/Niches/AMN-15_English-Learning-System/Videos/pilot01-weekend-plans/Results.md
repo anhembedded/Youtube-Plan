@@ -110,3 +110,5 @@
 ## Notebook v2.32 · 2026-12-12
 
 [Bản blocking](owner-review/notebook-v232/README.md) 155.1 s, `db67978df1b2`, có năm câu từ truyện, mười tình huống và năm câu chốt. Đã kiểm xuất và khung chữ. Còn 20 pickup và 10 ô artwork để ráp chương final.
+
+**Bổ sung motion v2.32.** [Preview 24 fps](owner-review/notebook-v232/notebook-v232-motion.mp4) `a17ea811adb4`. Cả năm Note đã kiểm vùng mở trước, mở sau và giữ chữ. PCM trùng blocking. Còn 20 pickup và 10 artwork.
