@@ -3,8 +3,8 @@
 **Status:** Active (Owner instruction, `2026-12-03`: *"Bạn rule, đưa promt vs image refer cho Owner gen ảnh, gemini ko dc gen"*)
 
 ## 1. Hard Rule
-- **AI assistants (including Gemini and `image-generator` subagents) MUST NOT generate images directly.** Never invoke `image-generator` or `generate_image` to create artwork, backgrounds, character poses, expressions, or props.
-- **All AI image generation is executed by the Owner.**
+- **The Owner generates images by default.** Assistants prepare the brief and reference files.
+- **Explicit delegation applies to the named batch only.** When the Owner asks an assistant to generate that batch, the assistant follows the same character packet, visual-reference and acceptance rules. Future batches use the default unless the Owner delegates them.
 
 ## 2. Assistant Deliverable When an Image Is Needed
 Instead of generating an image, prepare a ready-to-run **Image Generation Brief** for the Owner containing:

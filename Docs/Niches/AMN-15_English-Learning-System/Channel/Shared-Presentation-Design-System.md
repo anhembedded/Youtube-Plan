@@ -79,12 +79,18 @@ Giữ BP-14 cho chất liệu tranh, BP-53/54 cho nhịp đọc trên giấy. V�
 | Chương | Vật thể dẫn hướng | Khi lời dẫn hết |
 |---|---|---|
 | Explore · Notebook | Polaroid và tab màu trống | Đặt cụm và nghĩa lên trước trong phân cấp chữ; Polaroid giữ bối cảnh, lịch và ví dụ vào theo nhịp. |
-| Listen Again | Headphone trên giấy xé và artwork truyện | Pass sạch; cùng nhận diện khi vào transcript Pass 2. |
+| Listen Again / Story Replay | Headphone trên giấy xé và artwork truyện | Tùy nhánh của tập. Listen Again dùng nghe sạch rồi transcript. Story Replay mở bằng lời dẫn ngắn và chạy trọn truyện bằng master sạch. |
 | Comic Recall | Thẻ chương và strip câu hỏi trên artwork full-frame | Mở câu hỏi sau định hướng; giữ frame qua lúc nhớ và peel đáp án. |
 | Your Turn | Khung hội thoại từ thế giới truyện và giấy rose | Chuyển qua POV; giữ prompt, im và mẫu đáp thành ba trạng thái. |
-| Summary / End | Cột đọc năm cụm / bìa booklet thật | CTA chỉ ở End Screen; chừa vùng native, không overlay vào điểm đọc của Summary. |
+| Summary / End | Cột đọc năm cụm / bìa booklet thật | Summary dành cho nội dung học. Outro giới thiệu Notebook bằng lời, End Screen giữ CTA hình và chừa vùng native. |
 
 Fraunces cho title biên tập, Kalam cho cụm và thoại/trích dẫn, Nunito Sans cho nghĩa, chỉ dẫn và nhãn trạng thái. Giữ cỡ đó khi xuống hai dòng; lời nghe Pass 2 dùng một nhấn màu trên cụm, không lặp dòng nghĩa. Câu hỏi, giữ im và đáp án có cấp chữ và cue khác nhau. Luôn giữ mặt và vùng thao tác trong khung. Chuyển trang một lần với âm giấy nhẹ nếu phù hợp. Lời hướng dẫn đứng trong khung mở trước bài đầu; không rút khoảng học để bù lời dẫn. Dùng các cỡ portrait-fit trong §2.2 và kiểm toàn bộ ở 360/412 px, cả hai dòng dài nhất, cân nặng Nunito và chỗ trú subtitle. Slate phiên bản, khung đen và dấu đo thuộc sản xuất. [Pilot 01 v2.23 và màn hình so trên điện thoại](../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#v223--ui-refinement--brand-preservation--tpl-0108)
+
+#### Đạo diễn trang học và đoạn kết
+
+- **Notebook.** Ưu tiên hiểu qua tình huống, rồi chốt cách dùng bằng tiếng Anh đơn giản. Mỗi cụm mở bằng câu thật trong truyện, mặc định có hai bối cảnh đời thường khác nhau, rồi một câu ngắn giải thích khi dùng. Mỗi ví dụ cần hình thể hiện khác biệt có nghĩa, lời thoại tự nhiên và khoảng nhìn trước câu đầu. Reveal bối cảnh rồi hệ quả, nhấn chính cụm khi nói đến. Giữ chữ ổn định, cho máy trôi nhẹ trong vùng ảnh, đưa một tiếng giấy ngắn khi sang cụm mới. [Năm Note và mười ví dụ của Pilot](../Videos/pilot01-weekend-plans/owner-review/notebook-v233/README.md)
+- **Recall và Your Turn.** Recall giữ ba trạng thái câu hỏi, khoảng nhớ có gợi ý khi cần, rồi đáp án. Your Turn cho nhân vật hỏi, chuyển sang pose lắng nghe suốt cửa sổ tự nói, rồi hiện thẻ **Example reply** rõ vai người xem. Tiến trình và thời gian giữ nằm trong timeline, bảo vệ khoảng đáp trước khi mở đáp án. [Mẫu chỉnh phân cấp UI Current](../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#v223--ui-refinement--brand-preservation--tpl-0108)
+- **Takeaways và Signature Outro.** Dành phần chính của Summary cho vùng đọc. Với outro Gemma–Cap, dùng nền riêng và sprite đăng ký neo trái/phải, diễn xuất theo người đang nói và người đang nghe. Gemma lấy đà, bật lên, đưa Notebook, rồi chào. Cap phản ứng tiết chế để tạo điểm rơi hài. Đoạn giới thiệu link phải khớp nơi thực sự đặt link của tập. End Screen có một CTA rõ cỡ điện thoại và vùng trống cho thành phần YouTube. [Mẫu outro hai nhân vật có thoại](../Videos/pilot01-weekend-plans/owner-review/signature-outro/pilot01-gemma-cap-outro-with-voice.mp4)
 
 ## 3. Layer 2 — Six Character-Driven Design Profiles (`ZUP-01`) & Character Authorship
 
@@ -135,6 +141,12 @@ Fraunces cho title biên tập, Kalam cho cụm và thoại/trích dẫn, Nunito
   * **Speaker Attribution:** Đuôi bong bóng chỉ rõ về miệng/vai người nói (hoặc avatar nhỏ khi ở chế độ *Transcript* `TPL-03`).
 
 ---
+
+### 5.1 Comic Experience và Story Replay
+
+- Render bubble bằng FX `comic-bubble` hoặc biến thể ảnh giấy của Vidkit, trên track overlay có thể bật, tắt. Artwork và master truyện giữ sạch. Dùng **Kalam Bold** của pack cho thoại truyện. Dùng giấy organic cho Gemma và dáng tiết chế cho Cap. Lời tự nói ra tiếng dùng whisper nét đứt, nội tâm dùng thought dạng mây. Với lời ngoài khung hay qua điện thoại, thêm chỉ dấu người nói hoặc dấu hiệu thiết bị. Burst chỉ dùng ở cú nhấn thật. Giữ thoại tiếng Anh nguyên ý và đúng người. [Mẫu phân vai và mốc cue](../Videos/pilot01-weekend-plans/owner-review/comic-story-replay/review-v227/REVIEW.md)
+- FX đo dòng chữ theo font thật và lòng giấy an toàn của từng hình. Tự ngắt dòng, tự fit theo giới hạn thiết kế và kiểm cả vùng viền cong. Khi vượt ngưỡng đọc trên điện thoại, mở rộng vùng an toàn hoặc tách cú thoại theo cụm ý. So khung lúc xuất hiện và lúc giữ ở cỡ đích để kiểm chữ, đuôi bubble, mắt, tay và đạo cụ. Câu nối giữ vị trí và nhịp xuất hiện liền mạch.
+- Canh vào lúc cụm lời được nói, giữ đủ thời gian đọc và để punchline xuất hiện theo audio. Nhấn cụm mục tiêu theo âm đầu đã đối chiếu với take thật, giữ màu đến khi bubble ra. Replay giữ nguyên hình, camera, giọng, Foley, nhạc và thời lượng truyện. So một cặp khung cùng thời điểm và đo mốc âm thanh ở bản ráp. [Cặp hình Comic và Replay của Pilot](../Videos/pilot01-weekend-plans/owner-review/notebook-v233/comic-replay-pairs.jpg)
 
 ## 6. Sprite Dialogue (`Mode B`) & Passive Listening (`PL-01`)
 

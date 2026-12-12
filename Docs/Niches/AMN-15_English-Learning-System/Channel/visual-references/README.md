@@ -68,6 +68,15 @@ Owner đã duyệt art direction theo *Complete Artwork First — Selective Asse
 
 Chọn theo việc clip cần làm. Dùng [opening đã duyệt](#mốc-đã-duyệt-cho-cảnh-truyện-motion-comic--pilot-01) cho nhịp mở panel, ping và phản ứng. Dùng [các đoạn review v2.14](#bài-học-kiểm-nhịp-từ-pilot-01-v214) để thử cách giữ hành động và soi điểm cắt. Khi có mốc mới được Owner chốt, ghi tập, phiên bản, link clip, đoạn thời gian, lý do dùng và trạng thái duyệt tại đây. [Quy tắc CH-7](../README.md#chuyển-cảnh-đối-thoại-và-kiểm-bản-dựng)
 
+### Case study Pilot 01 v2.33 cho tập sau
+
+| Dùng khi | Mốc bản duyệt | Điều cần kiểm |
+|---|---|---|
+| Tạo ví dụ Notebook có Gemma và Cap | [10 ô gốc](../../Videos/pilot01-weekend-plans/owner-review/notebook-v233/artwork-contact-sheet.jpg) | So nhận diện, tỷ lệ trưởng thành, outfit và cách diễn riêng từng người. Kiểm thêm hành động có đọc được khi ảnh nằm trong Polaroid. |
+| Ráp thẻ cụm và cue chuyển Note | [Chương Notebook](../../Videos/pilot01-weekend-plans/owner-review/notebook-v233/notebook-v233-voiced-cues.mp4) | Câu trong truyện, hai bối cảnh, câu chốt. Kiểm reveal, vị trí chữ, âm đầu highlight và tiếng giấy giữa các Note. |
+| Chuyển từ thoại qua điện thoại sang cảnh đến nơi | [Khung hai lượt](../../Videos/pilot01-weekend-plans/owner-review/notebook-v233/comic-replay-pairs.jpg) | Kiểm bubble đúng vai, bước tiếp cận đọc được và cùng bố cục giữa Comic với Replay. |
+| Chuẩn bị xuất bản đích | [Bằng chứng bản duyệt](../../Videos/pilot01-weekend-plans/owner-review/notebook-v233/README.md) | Dùng như bằng chứng cho mốc dựng 960×540. So chất lượng đích và đọc, nghe 1× ở vòng nghiệm thu. |
+
 ## Mốc đã duyệt cho cảnh truyện motion comic · Pilot 01
 
 - **Đầu ra đã duyệt:** Opening có viền, 45.502 s, SHA-256 rút gọn `32e8bd363310`. [QC và xác nhận Owner](../../Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/QC.md)
