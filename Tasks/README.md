@@ -105,3 +105,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-024](backlog/TASK-024_vidkit-robustness-and-sample-estimate.md) | `vidkit` không treo (`spawn`), lỗi ngoài repo có thông báo, cờ thừa là lỗi; ước lượng chỉ từ lịch sử, lúc dựng in thời gian còn lại (D-195) | P2 | ✅ Done (2026-12-02) |
 | [TASK-025](backlog/TASK-025_parallel-docs-and-vidkit-module-tests.md) | Kiểm tài liệu đa tiến trình và chạy test Vidkit theo mô-đun. | P1 | ✅ Done (2026-12-03) |
 | [TASK-026](backlog/TASK-026_vidkit-orphan-sweep-after-scenes-json.md) | Dọn nhánh `scenes.json` còn trong bộ kiểm tra và các mô-đun mồ côi của vidkit. | P3 | 🔵 Backlog |
+| [TASK-027](backlog/TASK-027_amn13-ep01-art-direction.md) | Đã dựng 18 khung và trang so sánh cho EP-01 long/en; chờ Owner chọn hướng mỹ thuật. | P1 | ✅ Done (2026-12-12) |
