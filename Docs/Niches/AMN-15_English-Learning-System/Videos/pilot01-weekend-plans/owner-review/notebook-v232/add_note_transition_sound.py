@@ -3,14 +3,18 @@ import hashlib
 import json
 import re
 import subprocess
-import sys
+from argparse import ArgumentParser
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = next(parent for parent in HERE.parents if (parent/"tools/vidkit").is_dir())
-ILLUSTRATED = "--illustrated" in sys.argv
+parser = ArgumentParser(description=__doc__)
+parser.add_argument("--illustrated", action="store_true")
+parser.add_argument("--master-dir", type=Path, help="Use an already rendered 1080p30 Notebook")
+args = parser.parse_args()
+ILLUSTRATED = args.illustrated or args.master_dir is not None
 VERSION = "v233" if ILLUSTRATED else "v232"
-DELIVERY = HERE.parent / "notebook-v233" if ILLUSTRATED else HERE
+DELIVERY = args.master_dir or (HERE.parent / "notebook-v233" if ILLUSTRATED else HERE)
 SOURCE = DELIVERY/f"notebook-{VERSION}-voiced.mp4"
 OUTPUT = DELIVERY/f"notebook-{VERSION}-voiced-cues.mp4"
 PAPER = ROOT/"Docs/Resources/Audio/SFX/SFX-28_paper-rustle.mp3"

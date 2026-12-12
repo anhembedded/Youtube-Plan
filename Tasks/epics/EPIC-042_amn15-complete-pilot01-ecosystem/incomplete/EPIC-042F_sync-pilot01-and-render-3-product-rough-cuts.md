@@ -95,6 +95,9 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
+- **2026-12-13 · Pilot 01 v2.34.** Đã xuất và tự kiểm bản duyệt 1080p30, 13:00,5. Ghép lại từ VP-032, Opening D, hook v2.20, Notebook và outro; ba insert ENV lấy nguồn 720p30. [Luồng dựng và bằng chứng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/native-v234/README.md). Bước tiếp theo là Owner xem hình và nghe trên điện thoại 1× để chốt QG-6. Ghi nhận mọi yêu cầu chỉnh theo timecode trên v2.34.
+
+
 - **2026-12-13.** Tiền kiểm bản dựng 1080p30. VP-032 đọc được timeline gốc với các lớp hình và lint final trả 0 lỗi. VP-039 dùng một clip story đã ghép ở 854×480/10 fps. Tiếp theo là đưa các chỉnh sửa từ v2.25 đến v2.31 vào timeline nguồn, xuất master chung 1080p30, rồi ghép Notebook v2.33 và soi lại hai lượt truyện. Video-doctor còn báo thiếu RAQM trên Windows; làm rõ phụ thuộc font khi render đích. QG-6 còn mở.
 
 - **2026-12-13 · Notebook v2.33.** Đã tạo, rà và ghép 10 artwork theo hồ sơ nhân vật. [Bản duyệt 13:00,5 và QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v233/README.md) có đủ giọng và cue, đã giải mã, soi chapter và kiểm khớp hình tiếng. Còn bản nguồn chất lượng đích và Owner kiểm điện thoại ở 1× để đóng QG-6. Tiếp theo là dựng lại story master ở chất lượng đích trước khi nghiệm thu.

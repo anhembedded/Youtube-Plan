@@ -1,4 +1,5 @@
 """Render the expanded five-Note storyboard with real source quotes and optional pickups."""
+from argparse import ArgumentParser
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import hashlib
@@ -7,7 +8,6 @@ import random
 import re
 from dataclasses import dataclass
 import subprocess
-import sys
 
 import cv2
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -17,14 +17,21 @@ PILOT = HERE.parents[1]
 ROOT = next(parent for parent in PILOT.parents if (parent / "tools/vidkit").is_dir())
 DATA = json.loads((HERE / "notebook-cues.json").read_text(encoding="utf-8-sig"))
 IMAGES = PILOT / "assets/images"
-ILLUSTRATED = "--illustrated" in sys.argv
+parser = ArgumentParser(description=__doc__)
+parser.add_argument("--illustrated", action="store_true")
+parser.add_argument("--master-dir", type=Path, help="Render 1080p30 to an external delivery directory")
+args = parser.parse_args()
+MASTER = args.master_dir is not None
+ILLUSTRATED = args.illustrated or MASTER
 VERSION = "v233" if ILLUSTRATED else "v232"
-DELIVERY = HERE.parent / "notebook-v233" if ILLUSTRATED else HERE
+DELIVERY = args.master_dir if MASTER else (HERE.parent / "notebook-v233" if ILLUSTRATED else HERE)
 EXAMPLE_ART = IMAGES / f"notebook-{VERSION}"
 AUDIO = PILOT / "assets/audio/lines"
 FONTS = ROOT / "Resources/Fonts"
 BASE = PILOT / "owner-review/comic-story-replay/pilot01-v231-two-viewings.mp4"
-W, H, FPS = 960, 540, 24
+SCALE = 2 if MASTER else 1
+W, H = 960 * SCALE, 540 * SCALE
+FPS = 30 if MASTER else 24
 INK, PINK, MUTED = "#372731", "#803957", "#684650"
 SKINS = ["#efdebb", "#d6a0b1", "#d9b785", "#bdc3a4", "#ccb5c5"]
 TARGETS = ["something came up", "take a rain check", "ended up", "pretty chill", "play it by ear"]
@@ -35,9 +42,39 @@ def ff(*args, **options):
                            *map(str, args)], check=True, **options)
 
 
+def scaled(coords):
+    return tuple(n * SCALE for n in coords)
+
+
+class LayoutDraw:
+    """Apply the same design coordinates to review and delivery frames."""
+
+    def __init__(self, image):
+        self.ink = ImageDraw.Draw(image)
+
+    def rectangle(self, box, *, width=1, **kwargs):
+        self.ink.rectangle(scaled(box), width=width*SCALE, **kwargs)
+
+    def rounded_rectangle(self, box, radius, *, width=1, **kwargs):
+        self.ink.rounded_rectangle(scaled(box), radius*SCALE, width=width*SCALE, **kwargs)
+
+    def polygon(self, points, **kwargs):
+        self.ink.polygon([scaled(point) for point in points], **kwargs)
+
+    def line(self, points, *, width=1, **kwargs):
+        position = scaled(points) if isinstance(points[0], (float, int)) else [scaled(point) for point in points]
+        self.ink.line(position, width=width*SCALE, **kwargs)
+
+    def text(self, position, text, **kwargs):
+        self.ink.text(scaled(position), text, **kwargs)
+
+    def textlength(self, text, **kwargs):
+        return self.ink.textlength(text, **kwargs) / SCALE
+
+
 def font(size, display=False):
     name = "Kalam-Bold.ttf" if display else "NunitoSans-Variable.ttf"
-    return ImageFont.truetype(str(FONTS/name),size)
+    return ImageFont.truetype(str(FONTS/name),size*SCALE)
 
 
 def wrapped(draw, text, face, limit):
@@ -62,7 +99,7 @@ def letter(draw, xy, text, face, width, target=""):
             b=min(len(row),highlight.end()-offset)
             if a<b:
                 draw.text((left+draw.textlength(row[:a],font=face),y),row[a:b],font=face,fill=PINK)
-        y+=face.size+5
+        y+=face.size/SCALE+5
         offset+=len(row)+1
     return y
 
@@ -76,18 +113,18 @@ def torn(image, box, color, seed=7):
     top=[(n,y+rng.randrange(-4,4)) for n in range(x,x1+1,19)]
     bottom=[(n,y1+rng.randrange(-4,4)) for n in range(x1,x-1,-18)]
     pts=top+[(x1+1,y+3),(x1,y1-3)]+bottom+[(x,y1-4),(x,y+4)]
-    d=ImageDraw.Draw(image)
+    d=LayoutDraw(image)
     d.polygon([(a+3,b+5) for a,b in pts],fill="#8f7069")
     texture=ImageOps.colorize(PAPER.convert("L"),black="#9f5c64",white=color)
     mask=Image.new("L",(W,H))
-    ImageDraw.Draw(mask).polygon(pts,fill=255)
+    LayoutDraw(mask).polygon(pts,fill=255)
     image.paste(ImageOps.fit(texture,(W,H)),(0,0),mask)
     d.line(pts+[pts[0]],fill="#886566",width=1)
 
 
 def page(note_idx, title):
     canvas=ImageOps.fit(PAPER,(W,H)).convert("RGB")
-    draw=ImageDraw.Draw(canvas)
+    draw=LayoutDraw(canvas)
     draw.rectangle((10,10,949,529),outline="#9b736a",width=2)
     torn(canvas,(30,23,358,77),"#f5dce0",19)
     draw.text((52,32),"The Corner Notebook",font=font(30,True),fill=INK)
@@ -97,10 +134,10 @@ def page(note_idx, title):
 
 def photo(canvas, path, box):
     x,y,w,h=box
-    d=ImageDraw.Draw(canvas)
+    d=LayoutDraw(canvas)
     d.rectangle((x-8,y-8,x+w+8,y+h+20),fill="#faf0d9",outline="#7c5c58",width=2)
     with Image.open(path) as source:
-        canvas.paste(ImageOps.fit(source.convert("RGB"),(w,h)),(x,y))
+        canvas.paste(ImageOps.fit(source.convert("RGB"),scaled((w,h))),scaled((x,y)))
     d.polygon([(x+w*.4,y-15),(x+w*.67,y-11),(x+w*.66,y+4),(x+w*.39,y+1)],fill="#d9b887")
 
 
@@ -135,7 +172,7 @@ def example(note,i,number,line=None,highlight=True):
     draw.text((55,105),ex["title"],font=font(48,True),fill=INK)
     art=EXAMPLE_ART/ex["art"]
     if art.is_file():
-        photo(canvas,art,(493,171,392,227))
+        photo(canvas,art,(493,153 if MASTER else 171,392,227))
         token(draw,ex["before"],(54,192,449,265),SKINS[i])
         if ILLUSTRATED:
             draw.line((251,272,251,293),fill=PINK,width=4)
@@ -194,17 +231,18 @@ def clean_region(image, box):
     frame = image.copy()
     x0, y0, x1, y1 = box
     paper = ImageOps.fit(PAPER, (W, H))
-    frame.paste(paper.crop(box), (x0, y0))
+    frame.paste(paper.crop(scaled(box)), scaled((x0, y0)))
     return frame
 
 
 def art_drift(frame, box, t):
     x0,y0,x1,y1 = box
     width,height = x1-x0,y1-y0
-    crop = frame.crop(box)
-    inset = 1 + 6 * ease(t)
+    width,height = scaled((width,height))
+    crop = frame.crop(scaled(box))
+    inset = (1 + 6 * ease(t)) * SCALE
     cut = (inset*.47,inset*.26,width-inset*.62,height-inset*.8)
-    frame.paste(crop.resize((width,height), Image.Resampling.LANCZOS, box=cut), (x0,y0))
+    frame.paste(crop.resize((width,height), Image.Resampling.LANCZOS, box=cut), scaled((x0,y0)))
 
 
 def animated_stages(staged):
@@ -233,14 +271,14 @@ def animated_stages(staged):
         for bbox, when, duration, *options in stage.reveals:
             mode = options[0] if options else "wipe"
             background = clean_region(background,bbox)
-            reveals.append((bbox,when,duration,mode,stage.image.crop(bbox),background.crop(bbox)))
+            reveals.append((bbox,when,duration,mode,stage.image.crop(scaled(bbox)),background.crop(scaled(bbox))))
         final = stage.image.tobytes()
         accented = None
         if stage.accent:
             target, accent_at = stage.accent
             accented = target.tobytes()
             accent_box = (40,397,926,517)
-            accent_card = target.crop(accent_box)
+            accent_card = target.crop(scaled(accent_box))
         for i in range(length):
             t=i/FPS
             if not stage.photo_bounds and all(t>=when+dur for _,when,dur,_,_,_ in reveals):
@@ -254,11 +292,11 @@ def animated_stages(staged):
                 if accented is not None and (x0,y0)==(40,397) and t >= accent_at:
                     card = accent_card
                 if mode == "fade":
-                    frame.paste(Image.blend(backing,card,phase),(x0,y0))
+                    frame.paste(Image.blend(backing,card,phase),scaled((x0,y0)))
                 else:
                     until=round(card.width*phase)
                     if until:
-                        frame.paste(card.crop((0,0,until,card.height)),(x0,y0))
+                        frame.paste(card.crop((0,0,until,card.height)),scaled((x0,y0)))
             yield frame.tobytes()
 
 
@@ -266,7 +304,9 @@ def encode_picture(folder, staged):
     picture = folder/"motion.mp4"
     cmd=["ffmpeg","-nostdin","-y","-hide_banner","-loglevel","error","-f","rawvideo",
          "-pixel_format","rgb24","-video_size",f"{W}x{H}","-framerate",str(FPS),"-i","pipe:0",
-         "-an","-c:v","h264_nvenc","-preset","p5","-b:v","800k","-pix_fmt","yuv420p",str(picture)]
+         "-an","-c:v","h264_nvenc","-preset","p5"]
+    cmd += ["-cq","18","-b:v","0"] if MASTER else ["-b:v","800k"]
+    cmd += ["-pix_fmt","yuv420p",str(picture)]
     with subprocess.Popen(cmd,stdin=subprocess.PIPE) as out:
         for frame in animated_stages(staged):
             out.stdin.write(frame)
@@ -319,9 +359,14 @@ def render(folder):
             hold=max(1.15+sum(lengths)+.6,minimum)
             with_art=(EXAMPLE_ART/ex["art"]).is_file()
             if with_art:
-                panels=(((47,183,463,278),.03,.28),((48,278,464,383),.31,.36),
-                        ((481,146,899,404),.54,.50))
-                picture_box=(494,172,884,397)
+                if MASTER:
+                    panels=(((47,183,463,269),.03,.28,"fade"),((48,269,464,383),.31,.36,"fade"),
+                            ((481,134,899,402),.54,.50,"fade"))
+                    picture_box=(494,154,884,379)
+                else:
+                    panels=(((47,183,463,278),.03,.28),((48,278,464,383),.31,.36),
+                            ((481,146,899,404),.54,.50))
+                    picture_box=(494,172,884,397)
             else:
                 panels=(((43,175,441,359),.03,.26,"fade"),((446,234,509,285),.30,.23),
                         ((524,175,926,359),.57,.45,"fade"))
@@ -378,7 +423,8 @@ def render(folder):
     ff(*args,"-filter_complex",";".join(graph),"-map","0:v:0","-map","[sound]",
        "-t",f"{elapsed:.3f}","-c:v","copy","-c:a","aac","-b:a","112k","-movflags","+faststart",preview)
     ff("-i",preview,"-map","0:v:0","-map","0:a:0","-f","null","-")
-    assert preview.stat().st_size<50*1024**2
+    if not MASTER:
+        assert preview.stat().st_size<50*1024**2
     probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-of","json",str(preview)]))
     assert all(abs(float(s["duration"])-elapsed)<.12 for s in probe["streams"]),probe
     with preview.open("rb") as out:

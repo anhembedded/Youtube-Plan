@@ -126,3 +126,7 @@
 ## QC bản ráp Notebook v2.33 · 2026-12-13
 
 [Bản duyệt toàn tập 13:00,5](owner-review/comic-story-replay/pilot01-v233-notebook-full-review.mp4) `195671421516`. Đủ 10 ô ảnh đã rà tạo hình, 20 pickup và bốn tiếng giấy. Đã giải mã toàn bộ 18.732 frame, kiểm 41 mẫu hình, 8 mẫu tiếng và quét 1.561 mẫu ở 2 fps. −16,3 LUFS, −2,0 dBTP. [Mẫu Comic/Replay và hồ sơ QC](owner-review/notebook-v233/README.md). Còn render nguồn chất lượng đích, xem và nghe trên điện thoại. QG-6 mở.
+
+## QC bản duyệt 1080p v2.34 · 2026-12-13
+
+Bản 1920×1080/30 fps dài 13:00,5, `f4462622c0ca`, đủ bảy chapter và 23.415 frame giải mã. Đã so khung Comic/Replay, 2.265 mẫu Replay và 1.561 mẫu quét gần đen. AAC trùng v2.33. Ba insert ENV dùng nguồn 720p30. [Nguồn, số đo và khung kiểm](owner-review/native-v234/README.md). QG-6 chờ Owner xem 1× trên điện thoại.
