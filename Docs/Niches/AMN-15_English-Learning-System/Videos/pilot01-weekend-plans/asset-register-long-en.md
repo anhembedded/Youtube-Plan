@@ -397,3 +397,5 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-844 | `owner-review/s04-v228/s04-v228-cinematic.mp4` | S04 v2.28 clean review excerpt, tracks for both passes. | In-house review | 2026-12-12 |
 
 | VA-845 | `owner-review/camera-v230/pilot01-v230-story-camera.mp4` | Shared v2.30 picture master from the v2.29 Cinematic pass, with authored camera and preserved edit. | In-house review | 2026-12-12 |
+
+| VA-846 | `assets/audio/lines/v232-notebook/` (20 MP3, individual generation records in `owner-review/notebook-v232/elevenlabs-generations.json`) | ElevenLabs MCP, Jessica and Mark professional on eleven_v4, Owner authorized. | In-house review | 2026-12-12 |

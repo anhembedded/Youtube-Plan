@@ -308,4 +308,4 @@ d
 
 ## 9. Pickup v2.32 · The Corner Notebook
 
-[20 file và prompt copy-paste](../../owner-review/notebook-v232/ELEVENLABS.md). 15 lượt nói trong ví dụ và năm câu dẫn chốt của Jessica. Dùng cấu hình Jessica và Mark đã có. ORI-01 và năm cue Notebook cũ giữ như nguồn truyện. Owner thu và giao file riêng theo tên, rồi mới canh lời thật vào hình.
+[20 file và prompt copy-paste](../../owner-review/notebook-v232/ELEVENLABS.md). 15 lượt nói trong ví dụ và năm câu dẫn chốt của Jessica. Dùng cấu hình Jessica và Mark đã có. ORI-01 và năm cue Notebook cũ giữ như nguồn truyện. Owner đã giao việc gen qua ElevenLabs MCP. Đã nhận 20/20 take Jessica và Mark professional trên `eleven_v4`, lưu theo tên đã chốt và canh lời vào [bản thử có giọng](../../owner-review/notebook-v232/notebook-v232-voiced.mp4). [Kiểm lời đọc](../../owner-review/notebook-v232/elevenlabs-audio-check.json).

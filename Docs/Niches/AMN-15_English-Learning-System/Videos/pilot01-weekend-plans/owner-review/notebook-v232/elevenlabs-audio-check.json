@@ -1,0 +1,1102 @@
+[
+  {
+    "file": "NB-01A-1_jessica.mp3",
+    "text": "Sorry, I can't make dinner tonight. Something came up at home.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Sorry,",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "text": "I",
+        "start": 0.9,
+        "end": 1.06
+      },
+      {
+        "text": "can't",
+        "start": 1.06,
+        "end": 1.36
+      },
+      {
+        "text": "make",
+        "start": 1.36,
+        "end": 1.48
+      },
+      {
+        "text": "dinner",
+        "start": 1.48,
+        "end": 1.66
+      },
+      {
+        "text": "tonight.",
+        "start": 1.66,
+        "end": 2.06
+      },
+      {
+        "text": "Something",
+        "start": 2.5,
+        "end": 2.78
+      },
+      {
+        "text": "came",
+        "start": 2.78,
+        "end": 3.06
+      },
+      {
+        "text": "up",
+        "start": 3.06,
+        "end": 3.22
+      },
+      {
+        "text": "at",
+        "start": 3.22,
+        "end": 3.34
+      },
+      {
+        "text": "home.",
+        "start": 3.34,
+        "end": 3.58
+      }
+    ]
+  },
+  {
+    "file": "NB-01B-1_mark.mp3",
+    "text": "Sorry I'm late. Something came up.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Sorry",
+        "start": 0.0,
+        "end": 0.38
+      },
+      {
+        "text": "I'm",
+        "start": 0.38,
+        "end": 0.58
+      },
+      {
+        "text": "late.",
+        "start": 0.58,
+        "end": 0.8
+      },
+      {
+        "text": "Something",
+        "start": 1.48,
+        "end": 1.54
+      },
+      {
+        "text": "came",
+        "start": 1.54,
+        "end": 1.8
+      },
+      {
+        "text": "up.",
+        "start": 1.8,
+        "end": 2.02
+      }
+    ]
+  },
+  {
+    "file": "NB-01G_jessica.mp3",
+    "text": "Say, something came up when something unexpected changes your plans. You can leave out the details.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Say,",
+        "start": 0.0,
+        "end": 0.4
+      },
+      {
+        "text": "something",
+        "start": 0.7,
+        "end": 1.04
+      },
+      {
+        "text": "came",
+        "start": 1.04,
+        "end": 1.38
+      },
+      {
+        "text": "up",
+        "start": 1.38,
+        "end": 1.64
+      },
+      {
+        "text": "when",
+        "start": 1.64,
+        "end": 2.12
+      },
+      {
+        "text": "something",
+        "start": 2.12,
+        "end": 2.44
+      },
+      {
+        "text": "unexpected",
+        "start": 2.44,
+        "end": 2.82
+      },
+      {
+        "text": "changes",
+        "start": 2.82,
+        "end": 3.54
+      },
+      {
+        "text": "your",
+        "start": 3.54,
+        "end": 3.78
+      },
+      {
+        "text": "plans.",
+        "start": 3.78,
+        "end": 3.98
+      },
+      {
+        "text": "You",
+        "start": 4.72,
+        "end": 4.84
+      },
+      {
+        "text": "can",
+        "start": 4.84,
+        "end": 4.96
+      },
+      {
+        "text": "leave",
+        "start": 4.96,
+        "end": 5.12
+      },
+      {
+        "text": "out",
+        "start": 5.12,
+        "end": 5.26
+      },
+      {
+        "text": "the",
+        "start": 5.26,
+        "end": 5.42
+      },
+      {
+        "text": "details.",
+        "start": 5.42,
+        "end": 5.66
+      }
+    ]
+  },
+  {
+    "file": "NB-02A-1_mark.mp3",
+    "text": "Coffee after work?",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Coffee",
+        "start": 0.0,
+        "end": 0.46
+      },
+      {
+        "text": "after",
+        "start": 0.46,
+        "end": 0.62
+      },
+      {
+        "text": "work?",
+        "start": 0.62,
+        "end": 0.88
+      }
+    ]
+  },
+  {
+    "file": "NB-02A-2_jessica.mp3",
+    "text": "I'd love to, but I'm busy today. Can we take a rain check?",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "I'd",
+        "start": 0.0,
+        "end": 0.24
+      },
+      {
+        "text": "love",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "to,",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "but",
+        "start": 1.16,
+        "end": 1.48
+      },
+      {
+        "text": "I'm",
+        "start": 1.48,
+        "end": 1.92
+      },
+      {
+        "text": "busy",
+        "start": 1.92,
+        "end": 2.14
+      },
+      {
+        "text": "today.",
+        "start": 2.14,
+        "end": 2.54
+      },
+      {
+        "text": "Can",
+        "start": 3.22,
+        "end": 3.24
+      },
+      {
+        "text": "we",
+        "start": 3.24,
+        "end": 3.34
+      },
+      {
+        "text": "take",
+        "start": 3.34,
+        "end": 3.5
+      },
+      {
+        "text": "a",
+        "start": 3.5,
+        "end": 3.62
+      },
+      {
+        "text": "rain",
+        "start": 3.62,
+        "end": 3.74
+      },
+      {
+        "text": "check?",
+        "start": 3.74,
+        "end": 4.0
+      }
+    ]
+  },
+  {
+    "file": "NB-02B-1_jessica.mp3",
+    "text": "Can we take a rain check on the movie? How about Saturday?",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Can",
+        "start": 0.0,
+        "end": 0.22
+      },
+      {
+        "text": "we",
+        "start": 0.22,
+        "end": 0.36
+      },
+      {
+        "text": "take",
+        "start": 0.36,
+        "end": 0.56
+      },
+      {
+        "text": "a",
+        "start": 0.56,
+        "end": 0.7
+      },
+      {
+        "text": "rain",
+        "start": 0.7,
+        "end": 0.86
+      },
+      {
+        "text": "check",
+        "start": 0.86,
+        "end": 1.1
+      },
+      {
+        "text": "on",
+        "start": 1.1,
+        "end": 1.28
+      },
+      {
+        "text": "the",
+        "start": 1.28,
+        "end": 1.38
+      },
+      {
+        "text": "movie?",
+        "start": 1.38,
+        "end": 1.66
+      },
+      {
+        "text": "How",
+        "start": 2.2,
+        "end": 2.36
+      },
+      {
+        "text": "about",
+        "start": 2.36,
+        "end": 2.5
+      },
+      {
+        "text": "Saturday?",
+        "start": 2.5,
+        "end": 2.78
+      }
+    ]
+  },
+  {
+    "file": "NB-02G_jessica.mp3",
+    "text": "A rain check means you'd still like to do it just another time.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "A",
+        "start": 0.0,
+        "end": 0.12
+      },
+      {
+        "text": "rain",
+        "start": 0.12,
+        "end": 0.34
+      },
+      {
+        "text": "check",
+        "start": 0.34,
+        "end": 0.56
+      },
+      {
+        "text": "means",
+        "start": 0.56,
+        "end": 0.88
+      },
+      {
+        "text": "you'd",
+        "start": 0.88,
+        "end": 1.32
+      },
+      {
+        "text": "still",
+        "start": 1.32,
+        "end": 1.56
+      },
+      {
+        "text": "like",
+        "start": 1.56,
+        "end": 1.74
+      },
+      {
+        "text": "to",
+        "start": 1.74,
+        "end": 1.88
+      },
+      {
+        "text": "do",
+        "start": 1.88,
+        "end": 2.02
+      },
+      {
+        "text": "it",
+        "start": 2.02,
+        "end": 2.24
+      },
+      {
+        "text": "just",
+        "start": 2.24,
+        "end": 2.66
+      },
+      {
+        "text": "another",
+        "start": 2.66,
+        "end": 2.92
+      },
+      {
+        "text": "time.",
+        "start": 2.92,
+        "end": 3.34
+      }
+    ]
+  },
+  {
+    "file": "NB-03A-1_jessica.mp3",
+    "text": "We planned to cook, but we ended up ordering pizza.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.0,
+        "end": 0.26
+      },
+      {
+        "text": "planned",
+        "start": 0.26,
+        "end": 0.56
+      },
+      {
+        "text": "to",
+        "start": 0.56,
+        "end": 0.8
+      },
+      {
+        "text": "cook,",
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "text": "but",
+        "start": 1.52,
+        "end": 1.62
+      },
+      {
+        "text": "we",
+        "start": 1.62,
+        "end": 1.9
+      },
+      {
+        "text": "ended",
+        "start": 1.9,
+        "end": 2.12
+      },
+      {
+        "text": "up",
+        "start": 2.12,
+        "end": 2.32
+      },
+      {
+        "text": "ordering",
+        "start": 2.32,
+        "end": 2.6
+      },
+      {
+        "text": "pizza.",
+        "start": 2.6,
+        "end": 2.92
+      }
+    ]
+  },
+  {
+    "file": "NB-03B-1_mark.mp3",
+    "text": "We took the wrong train and ended up spending the afternoon at the beach.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "We",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "text": "took",
+        "start": 0.28,
+        "end": 0.5
+      },
+      {
+        "text": "the",
+        "start": 0.5,
+        "end": 0.66
+      },
+      {
+        "text": "wrong",
+        "start": 0.66,
+        "end": 0.86
+      },
+      {
+        "text": "train",
+        "start": 0.86,
+        "end": 1.28
+      },
+      {
+        "text": "and",
+        "start": 1.28,
+        "end": 1.6
+      },
+      {
+        "text": "ended",
+        "start": 1.6,
+        "end": 1.9
+      },
+      {
+        "text": "up",
+        "start": 1.9,
+        "end": 2.1
+      },
+      {
+        "text": "spending",
+        "start": 2.1,
+        "end": 2.34
+      },
+      {
+        "text": "the",
+        "start": 2.34,
+        "end": 2.56
+      },
+      {
+        "text": "afternoon",
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "text": "at",
+        "start": 2.8,
+        "end": 3.1
+      },
+      {
+        "text": "the",
+        "start": 3.1,
+        "end": 3.2
+      },
+      {
+        "text": "beach.",
+        "start": 3.2,
+        "end": 3.5
+      }
+    ]
+  },
+  {
+    "file": "NB-03G_jessica.mp3",
+    "text": "Ended up, tells us what finally happened, often after a change of plan.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Ended",
+        "start": 0.0,
+        "end": 0.32
+      },
+      {
+        "text": "up,",
+        "start": 0.32,
+        "end": 0.64
+      },
+      {
+        "text": "tells",
+        "start": 0.9,
+        "end": 1.14
+      },
+      {
+        "text": "us",
+        "start": 1.14,
+        "end": 1.36
+      },
+      {
+        "text": "what",
+        "start": 1.36,
+        "end": 1.56
+      },
+      {
+        "text": "finally",
+        "start": 1.56,
+        "end": 1.98
+      },
+      {
+        "text": "happened,",
+        "start": 1.98,
+        "end": 2.58
+      },
+      {
+        "text": "often",
+        "start": 2.94,
+        "end": 3.26
+      },
+      {
+        "text": "after",
+        "start": 3.26,
+        "end": 3.74
+      },
+      {
+        "text": "a",
+        "start": 3.74,
+        "end": 3.88
+      },
+      {
+        "text": "change",
+        "start": 3.88,
+        "end": 4.08
+      },
+      {
+        "text": "of",
+        "start": 4.08,
+        "end": 4.22
+      },
+      {
+        "text": "plan.",
+        "start": 4.22,
+        "end": 4.44
+      }
+    ]
+  },
+  {
+    "file": "NB-04A-1_mark.mp3",
+    "text": "How was your Sunday?",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "How",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "text": "was",
+        "start": 0.42,
+        "end": 0.56
+      },
+      {
+        "text": "your",
+        "start": 0.56,
+        "end": 0.68
+      },
+      {
+        "text": "Sunday?",
+        "start": 0.68,
+        "end": 0.94
+      }
+    ]
+  },
+  {
+    "file": "NB-04A-2_jessica.mp3",
+    "text": "It was pretty chill. I stayed home and read.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "It",
+        "start": 0.0,
+        "end": 0.3
+      },
+      {
+        "text": "was",
+        "start": 0.3,
+        "end": 0.44
+      },
+      {
+        "text": "pretty",
+        "start": 0.44,
+        "end": 0.66
+      },
+      {
+        "text": "chill.",
+        "start": 0.66,
+        "end": 1.04
+      },
+      {
+        "text": "I",
+        "start": 1.54,
+        "end": 1.68
+      },
+      {
+        "text": "stayed",
+        "start": 1.68,
+        "end": 1.9
+      },
+      {
+        "text": "home",
+        "start": 1.9,
+        "end": 2.12
+      },
+      {
+        "text": "and",
+        "start": 2.12,
+        "end": 2.3
+      },
+      {
+        "text": "read.",
+        "start": 2.3,
+        "end": 2.46
+      }
+    ]
+  },
+  {
+    "file": "NB-04B-1_jessica.mp3",
+    "text": "How was the get together?",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "How",
+        "start": 0.0,
+        "end": 0.32
+      },
+      {
+        "text": "was",
+        "start": 0.32,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "start": 0.48,
+        "end": 0.6
+      },
+      {
+        "text": "get",
+        "start": 0.6,
+        "end": 0.74
+      },
+      {
+        "text": "together?",
+        "start": 0.74,
+        "end": 1.0
+      }
+    ]
+  },
+  {
+    "file": "NB-04B-2_mark.mp3",
+    "text": "Pretty chill. We just sat around and talked.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Pretty",
+        "start": 0.0,
+        "end": 0.28
+      },
+      {
+        "text": "chill.",
+        "start": 0.28,
+        "end": 0.58
+      },
+      {
+        "text": "We",
+        "start": 1.28,
+        "end": 1.3
+      },
+      {
+        "text": "just",
+        "start": 1.3,
+        "end": 1.5
+      },
+      {
+        "text": "sat",
+        "start": 1.5,
+        "end": 1.82
+      },
+      {
+        "text": "around",
+        "start": 1.82,
+        "end": 2.08
+      },
+      {
+        "text": "and",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "talked.",
+        "start": 2.24,
+        "end": 2.5
+      }
+    ]
+  },
+  {
+    "file": "NB-04G_jessica.mp3",
+    "text": "In casual conversation, pretty chill means relaxed and easy.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "In",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "text": "casual",
+        "start": 0.16,
+        "end": 0.46
+      },
+      {
+        "text": "conversation,",
+        "start": 0.46,
+        "end": 1.12
+      },
+      {
+        "text": "pretty",
+        "start": 1.78,
+        "end": 2.0
+      },
+      {
+        "text": "chill",
+        "start": 2.0,
+        "end": 2.4
+      },
+      {
+        "text": "means",
+        "start": 2.4,
+        "end": 2.86
+      },
+      {
+        "text": "relaxed",
+        "start": 2.86,
+        "end": 3.34
+      },
+      {
+        "text": "and",
+        "start": 3.34,
+        "end": 3.94
+      },
+      {
+        "text": "easy.",
+        "start": 3.94,
+        "end": 4.24
+      }
+    ]
+  },
+  {
+    "file": "NB-05A-1_mark.mp3",
+    "text": "Park or Cafe?",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Park",
+        "start": 0.0,
+        "end": 0.58
+      },
+      {
+        "text": "or",
+        "start": 0.58,
+        "end": 1.06
+      },
+      {
+        "text": "Cafe?",
+        "start": 1.06,
+        "end": 1.58
+      }
+    ]
+  },
+  {
+    "file": "NB-05A-2_jessica.mp3",
+    "text": "Let's play it by ear. We can see what the weather's like.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Let's",
+        "start": 0.0,
+        "end": 0.38
+      },
+      {
+        "text": "play",
+        "start": 0.38,
+        "end": 0.58
+      },
+      {
+        "text": "it",
+        "start": 0.58,
+        "end": 0.74
+      },
+      {
+        "text": "by",
+        "start": 0.74,
+        "end": 0.84
+      },
+      {
+        "text": "ear.",
+        "start": 0.84,
+        "end": 1.08
+      },
+      {
+        "text": "We",
+        "start": 1.66,
+        "end": 1.74
+      },
+      {
+        "text": "can",
+        "start": 1.74,
+        "end": 1.88
+      },
+      {
+        "text": "see",
+        "start": 1.88,
+        "end": 2.06
+      },
+      {
+        "text": "what",
+        "start": 2.06,
+        "end": 2.2
+      },
+      {
+        "text": "the",
+        "start": 2.2,
+        "end": 2.28
+      },
+      {
+        "text": "weather's",
+        "start": 2.28,
+        "end": 2.64
+      },
+      {
+        "text": "like.",
+        "start": 2.64,
+        "end": 2.8
+      }
+    ]
+  },
+  {
+    "file": "NB-05B-1_jessica.mp3",
+    "text": "Should we book dinner now?",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Should",
+        "start": 0.0,
+        "end": 0.34
+      },
+      {
+        "text": "we",
+        "start": 0.34,
+        "end": 0.48
+      },
+      {
+        "text": "book",
+        "start": 0.48,
+        "end": 0.8
+      },
+      {
+        "text": "dinner",
+        "start": 0.8,
+        "end": 1.04
+      },
+      {
+        "text": "now?",
+        "start": 1.04,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "file": "NB-05B-2_mark.mp3",
+    "text": "Let's play it by ear. We can decide when we get there.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Let's",
+        "start": 0.0,
+        "end": 0.42
+      },
+      {
+        "text": "play",
+        "start": 0.42,
+        "end": 0.58
+      },
+      {
+        "text": "it",
+        "start": 0.58,
+        "end": 0.72
+      },
+      {
+        "text": "by",
+        "start": 0.72,
+        "end": 0.84
+      },
+      {
+        "text": "ear.",
+        "start": 0.84,
+        "end": 1.08
+      },
+      {
+        "text": "We",
+        "start": 1.62,
+        "end": 1.72
+      },
+      {
+        "text": "can",
+        "start": 1.72,
+        "end": 1.86
+      },
+      {
+        "text": "decide",
+        "start": 1.86,
+        "end": 2.06
+      },
+      {
+        "text": "when",
+        "start": 2.06,
+        "end": 2.32
+      },
+      {
+        "text": "we",
+        "start": 2.32,
+        "end": 2.42
+      },
+      {
+        "text": "get",
+        "start": 2.42,
+        "end": 2.56
+      },
+      {
+        "text": "there.",
+        "start": 2.56,
+        "end": 2.78
+      }
+    ]
+  },
+  {
+    "file": "NB-05G_jessica.mp3",
+    "text": "Let's play it by ear means we can decide later when we know more.",
+    "similarity": 1.0,
+    "words": [
+      {
+        "text": "Let's",
+        "start": 0.0,
+        "end": 0.5
+      },
+      {
+        "text": "play",
+        "start": 0.5,
+        "end": 0.68
+      },
+      {
+        "text": "it",
+        "start": 0.68,
+        "end": 0.82
+      },
+      {
+        "text": "by",
+        "start": 0.82,
+        "end": 0.96
+      },
+      {
+        "text": "ear",
+        "start": 0.96,
+        "end": 1.36
+      },
+      {
+        "text": "means",
+        "start": 1.36,
+        "end": 1.92
+      },
+      {
+        "text": "we",
+        "start": 1.92,
+        "end": 2.36
+      },
+      {
+        "text": "can",
+        "start": 2.36,
+        "end": 2.5
+      },
+      {
+        "text": "decide",
+        "start": 2.5,
+        "end": 2.74
+      },
+      {
+        "text": "later",
+        "start": 2.74,
+        "end": 3.2
+      },
+      {
+        "text": "when",
+        "start": 3.2,
+        "end": 3.64
+      },
+      {
+        "text": "we",
+        "start": 3.64,
+        "end": 3.78
+      },
+      {
+        "text": "know",
+        "start": 3.78,
+        "end": 3.94
+      },
+      {
+        "text": "more.",
+        "start": 3.94,
+        "end": 4.18
+      }
+    ]
+  }
+]

@@ -124,7 +124,7 @@ def story(note,i,show_quote):
     return canvas
 
 
-def example(note,i,number,line=None):
+def example(note,i,number,line=None,highlight=True):
     ex=note["examples"][number]
     canvas,draw=page(i,f"EXAMPLE {number+1}")
     draw.text((55,105),ex["title"],font=font(48,True),fill=INK)
@@ -142,7 +142,7 @@ def example(note,i,number,line=None):
         token(draw,ex["after"],(551,224,895,305),"#fbefd5")
     if line:
         torn(canvas,(46,404,914,508),"#fff2da",23)
-        letter(draw,(69,415),line["text"],font(35,True),820,TARGETS[i])
+        letter(draw,(69,415),line["text"],font(35,True),820,TARGETS[i] if highlight else "")
     return canvas
 
 
@@ -173,6 +173,7 @@ class Stage:
     duration: float
     reveals: tuple = ()
     photo_bounds: tuple | None = None
+    accent: tuple | None = None
 
 
 def ease(x):
@@ -225,16 +226,24 @@ def animated_stages(staged):
             background = clean_region(background,bbox)
             reveals.append((bbox,when,duration,mode,stage.image.crop(bbox),background.crop(bbox)))
         final = stage.image.tobytes()
+        accented = None
+        if stage.accent:
+            target, accent_at = stage.accent
+            accented = target.tobytes()
+            accent_box = (40,397,926,517)
+            accent_card = target.crop(accent_box)
         for i in range(length):
             t=i/FPS
             if not stage.photo_bounds and all(t>=when+dur for _,when,dur,_,_,_ in reveals):
-                yield final
+                yield accented if accented is not None and t >= accent_at else final
                 continue
             frame = background.copy()
             if stage.photo_bounds:
                 art_drift(frame,stage.photo_bounds,i/max(1,length-1))
             for (x0,y0,_,_), when, duration, mode, card, backing in reveals:
                 phase=ease((t-when)/duration)
+                if accented is not None and (x0,y0)==(40,397) and t >= accent_at:
+                    card = accent_card
                 if mode == "fade":
                     frame.paste(Image.blend(backing,card,phase),(x0,y0))
                 else:
@@ -258,6 +267,15 @@ def encode_picture(folder, staged):
     return picture
 
 
+def phrase_onset(words,target):
+    spoken=[re.sub(r"[^a-z']","",w["text"].casefold().replace("’","'")) for w in words]
+    target_words=target.casefold().split()
+    for i in range(len(spoken)-len(target_words)+1):
+        if spoken[i:i+len(target_words)] == target_words:
+            return words[i]["start"]
+    return None
+
+
 def render(folder):
     staged=[]
     audio=[]
@@ -268,9 +286,12 @@ def render(folder):
     elapsed=DATA["intro_seconds"]
     missing=set()
 
-    def add(image,duration,reveals=(),art=None):
+    proof_path=HERE/"elevenlabs-audio-check.json"
+    checked={r["file"]:r["words"] for r in json.loads(proof_path.read_text(encoding="utf-8"))} if proof_path.is_file() else {}
+
+    def add(image,duration,reveals=(),art=None,accent=None):
         assert duration>0,duration
-        staged.append(Stage(image,duration,reveals,art))
+        staged.append(Stage(image,duration,reveals,art,accent))
 
     for i,note in enumerate(DATA["notes"]):
         note_at=elapsed
@@ -300,12 +321,18 @@ def render(folder):
             cursor=elapsed+1.15
             for k,((path,line),length) in enumerate(zip(proposed,lengths)):
                 duration=length if k+1<len(lengths) else elapsed+hold-cursor
-                add(example(note,i,j,line),duration,(((40,397,926,517),0,.22,"fade"),),picture_box)
+                accent_at=phrase_onset(checked.get(path.name,[]),TARGETS[i])
+                expected_phrase=TARGETS[i] in line["text"].casefold()
+                if path.is_file() and expected_phrase:
+                    assert accent_at is not None, f"Missing phrase alignment in {path.name}"
+                accent=(example(note,i,j,line),accent_at) if accent_at is not None else None
+                plain=example(note,i,j,line,highlight=accent is None)
+                add(plain,duration,(((40,397,926,517),0,.22,"fade"),),picture_box,accent)
                 if path.is_file():
                     audio.append((path,cursor))
                 else:
                     missing.add(path.name)
-                slots.append({"file":path.name,"start":round(cursor,3),"display_seconds":round(duration,3)})
+                slots.append({"file":path.name,"start":round(cursor,3),"display_seconds":round(duration,3),"highlight_seconds":round(cursor+accent_at,3) if accent_at is not None else None})
                 cursor+=duration
             elapsed=slot+hold
         rep=pickup_dir/note["guideFile"]
@@ -328,9 +355,11 @@ def render(folder):
         args.extend(["-i",a])
     graph=[f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={round(start*1000)}:all=1[a{i}]"
            for i,(_,start) in enumerate(audio,1)]
+    voiced=not missing
+    delivery_gain = ",volume=8dB,aresample=192000,alimiter=limit=0.72:level=0:latency=1,aresample=48000" if voiced else ""
     graph.append("".join(f"[a{i}]" for i in range(1,len(audio)+1))
-                 +f"amix=inputs={len(audio)}:normalize=0,apad=whole_dur={elapsed}[sound]")
-    preview=HERE/"notebook-v232-motion.mp4"
+                 +f"amix=inputs={len(audio)}:normalize=0,apad=whole_dur={elapsed}{delivery_gain}[sound]")
+    preview=HERE/("notebook-v232-voiced.mp4" if voiced else "notebook-v232-motion.mp4")
     ff(*args,"-filter_complex",";".join(graph),"-map","0:v:0","-map","[sound]",
        "-t",f"{elapsed:.3f}","-c:v","copy","-c:a","aac","-b:a","112k","-movflags","+faststart",preview)
     ff("-i",preview,"-map","0:v:0","-map","0:a:0","-f","null","-")
@@ -343,7 +372,7 @@ def render(folder):
         sha=hashlib.file_digest(out,"sha256").hexdigest()
     evidence={"duration":round(elapsed,3),"draft_note_intervals":plan,"missing_voice":sorted(missing),
               "missing_illustrations":assets,"sha256":sha,"fps":FPS,"animated_stages":len(staged)}
-    (HERE/"motion-measurements.json").write_text(json.dumps(evidence,indent=2)+"\n",encoding="utf-8")
+    (HERE/("voiced-measurements.json" if voiced else "motion-measurements.json")).write_text(json.dumps(evidence,indent=2)+"\n",encoding="utf-8")
     print(f"{elapsed:.1f} s · {len(missing)} pickup slots · {len(assets)} example art placeholders")
 
 
