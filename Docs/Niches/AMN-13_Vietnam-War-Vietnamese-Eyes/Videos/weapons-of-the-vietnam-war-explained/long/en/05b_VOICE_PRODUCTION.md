@@ -5,275 +5,331 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12
-- **Trạng thái:** 🟡 Draft — đã nhập `VO_HANDOFF` `v1.2`, tái tạo `94` tệp `D-212`, đối chiếu dossier & `reverse-sync 04 v1.2`; chờ bàn đọc `1x` với nhạc tạm và Owner TTS. `1,140` đơn vị lời, `94` câu, cửa sổ `9:53` (`~462.2s` VO @ `148 WPM`).
+- **Trạng thái:** 🟡 Draft — đã nhập `VO_HANDOFF` `v1.2`, bổ sung cấu hình ElevenLabs, từ điển `/IPA/`, chỉ dẫn diễn xuất + âm thanh nền (`§3b` chữ sạch `T01..T94`; `§4` hỗ trợ `Eleven v3` Audio Tags đã sàng sạch thẻ cấm); chờ bàn đọc `1x` với nhạc tạm và Owner TTS. `1,140` đơn vị lời, `94` câu, cửa sổ `9:53` (`~462.2s` VO @ `148 WPM`).
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, tái xác minh `2026-12-12`)
 
 ---
 
-## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & Delivery)
+## 1. Phương án & Cấu hình Giọng đọc (Voice Settings & ElevenLabs AI Parameters)
 
 ### Phương án Giọng đọc (Quyết định chọn nhà cung cấp/thu âm thuộc về Owner):
 - [x] Giọng đọc AI (cấu hình đề xuất nối tiếp chuẩn `AMN-13 Track EN`: **ElevenLabs `Chuck Miller`** — hoặc giọng người thật do Owner chọn trước Tầng 8).
 - [ ] Giọng đọc người thật / Owner tự thu (theo quyết định D-127).
 
-### Thông số Kỹ thuật Đề xuất:
-| Thông số | Giá trị cấu hình đề xuất | Tác dụng cảm xúc & Phong cách |
+### Thông số Kỹ thuật Đề xuất cho ElevenLabs (`Chuck Miller` · *Observation-led Discovery*):
+| Thông số | Giá trị cấu hình đề xuất | Tác dụng cảm xúc & Phong cách (`EP-01` vs tài liệu điều tra) |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | `Chuck Miller` *(mẫu tốc độ hiệu dụng đo ở tập trước của `AMN-13`: `~144–148 WPM`)* | Trầm, điềm tĩnh, thông minh nhưng không khô; hợp persona *Observation-led Discovery & Illustrated Curiosity* của Trụ cột `01`. |
-| **Engine / Model & Ngôn ngữ** | `ElevenLabs` · English (`en`) *(chưa dùng audio tags `[ ]` cho tới khi kiểm thử model thực tế ở Tầng 8)* | Giữ text sạch hoàn toàn và dùng dấu câu (`,`, `.`, `—`) + chia file theo từng câu (`D-212`) để điều khiển nhịp thở chuẩn xác. |
-| **Tốc độ đọc tham chiếu (Speed / WPM)** | `0.95 – 1.0` (`148 WPM` `basis=effective`, vùng chuẩn `130–155 WPM`) | Giữ độ rõ thuật ngữ kỹ thuật lịch sử cho khán giả quốc tế (`ESL-friendly`), tự nhiên hơn ở đoạn đối sánh và lắng sâu ở `B09`, `B17`. |
-| **Sắc thái biểu cảm** | Tò mò sáng rõ, trò chuyện có tiết chế (`B01–08, B10–20, B22`); trầm nghiêm túc tại `B09` (hậu quả) & `B17` (con người/lao động); `B21` là câu nối ngắn dẫn sang callback `B22`. | Giữ đúng tinh thần *Illustrated Field Guide*: tuyệt đối không lên gân trailer, không đọc danh mục, không hóm hỉnh trên thương vong. |
-| **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm `< 80 Hz`, chuẩn đích `-14.0 LUFS (±1.0)` / `True Peak <= -1.0 dBFS` | Khớp [`03_STYLE_GUIDE.md` §3.2](../../../../rules/03_STYLE_GUIDE.md#32-chuẩn-kỹ-thuật-âm-thanh--nhịp-nhạckhoảng-lặng-workflow-0608-v3). |
+| **Định danh giọng (Voice Name / ID)** | `Chuck Miller` *(tốc độ thực tế ở tập trước của `AMN-13`: `~144–148 WPM`)* | Trầm, điềm tĩnh, thông minh nhưng không khô; hợp persona *Observation-led Discovery & Illustrated Curiosity* của Trụ cột `01`. |
+| **Engine / Model** | **`Eleven Multilingual v2`** *(khuyến nghị mặc định dùng văn bản sạch `§3b` `T01..T94`, `0` tag `[ ]`)* — hoặc **`Eleven v3`** *(dùng các khối `§4` đã gắn sẵn Audio Tags thuộc allowlist, đã loại sạch thẻ cấm `[serious]`)* | Tách rạch ròi `2` đường chạy: `§3b` sạch 100% cho `v2` / `D-212`, `§4` gắn tag hợp lệ cho `v3` (`0` nguy cơ `v2` đọc nhầm ngoặc). |
+| **Speed (`WPM`)** | **`0.95 – 1.0`** (`148 WPM` `basis=effective`, dải chuẩn `130–155 WPM`) | Rõ từng mã vũ khí lịch sử cho khán giả quốc tế (`ESL-friendly`), thoải mái đổi nhịp ở câu ngắn và lắng sâu ở `B09`, `B17`. |
+| **Stability** | **`0.55 – 0.65`** *(mở hơn mức `0.65–0.75` của dòng chính trị căng thẳng)* | Cho phép giọng `Chuck Miller` có độ trò chuyện, lên xuống tự nhiên và nét hóm nhẹ ở `B06`/`B11`, không bị đều cứng kiểu đọc báo cáo. |
+| **Similarity Boost** | **`0.75 – 0.80`** | Giữ màu giọng thống nhất xuyên suốt `94` file câu rời (`D-212`) khi ghép lên timeline. |
+| **Style / Exaggeration & Speaker Boost** | Style **`0.10 – 0.20`** · Speaker Boost **`On`** | Đủ ấm và có điểm nhấn quan sát ở mức thấp, không bao giờ chuyển sang kịch tính movie trailer. |
+| **Xử lý âm thanh thô & Mastering** | High-pass filter `< 80 Hz`, De-ess, giữ sạch đầu/đuôi câu không cắt cụt hơi; mix cuối `-14.0 LUFS (±1.0)` / `True Peak <= -1.0 dBFS` | Khớp [`03_STYLE_GUIDE.md` §3.2](../../../../rules/03_STYLE_GUIDE.md#32-chuẩn-kỹ-thuật-âm-thanh--nhịp-nhạckhoảng-lặng-workflow-0608-v3). |
+
+### 1b. Bản Mô tả Đạo diễn Giọng & Bối cảnh Âm thanh (`AI Voice & Audio Direction Brief`)
+*(Dùng làm tài liệu tham chiếu khi tạo/nghe giọng AI hoặc chỉ đạo thu âm cho toàn tập `EP-01` — không đưa vào đầu vào đọc TTS):*
+> **Voice & Sonic Identity (`EP-01 — Illustrated Military Field Guide`):**
+> Speak like a calm, observant, well-read museum companion walking a friend through an exhibit of Vietnam War artifacts. The delivery is conversational, curious, and unhurried (`~148 WPM`), with crisp articulation on designations (`M-fourteen`, `P-P-Sh-forty-one`, `H-twenty-one`) and natural pauses letting the visual contrasts land. Use dry, understated curiosity for surprising shapes and lineages (`M79`, `K-50M` family tree, the untidy `1968` cache), shift immediately to quiet, respectful gravity on human harm (`B09`) and human labor (`B17`), and close (`B21–B22`) in spacious reflection. **Strictly avoid:** Wikipedia monotony, breathless YouTube hype, theatrical battle drama, fake archival radio/combat audio, or lightness anywhere near casualties.
 
 ---
 
 ## 2. Từ điển Phiên âm & Xử lý Phát âm (`[RULE-05-PRONUNCIATION]`)
 
-Giữ nguyên chữ lịch sử trong phụ đề/đồ họa; phần TTS dùng dạng đã viết trong bảng. Giữ nguyên cấu hình `Chuck Miller`, `ElevenLabs`, `148 WPM` và audio targets hiện hành; đã bổ sung `MAT-49`, `PT-76` và `H-21` được đưa lại trong `v1.2`.
+*Giữ nguyên tên gốc lịch sử trên phụ đề `.srt` và đồ họa hình; văn bản trong `§3b`/`§4` đã chuyển sang chữ đọc TTS. Bổ sung cột **`/IPA/` + cách đọc tham chiếu** để nghe kiểm ở bàn đọc `1x` và Tầng 8.*
 
-| Tên gốc | Dạng đọc TTS | Kiểm nghe |
-| :--- | :--- | :--- |
-| M14 / M16 / AR-15 | M-fourteen / M-sixteen / A-R-fifteen | Tên đọc tự nhiên, không dồn nhanh. |
-| SKS / AK-47 / RPD | S-K-S / A-K-forty-seven / R-P-D | Tách chữ cái. |
-| M79 / M60 | M-seventy-nine / M-sixty | Nhấn vừa đủ khi reveal tên. |
-| PPSh-41 / K-50M / Z1 / MAT-49 | P-P-Sh-forty-one / K-fifty-M / Z-One / M-A-T-forty-nine | pee-pee-esh; kay fifty em; zee one; em ay tee forty-nine. |
-| M48 / M113 / PT-76 / T-54 | M-forty-eight / M-one-thirteen / P-T-seventy-six / T-fifty-four | Nhấn rõ từng mã xe bọc thép/xe tăng, giữ mạch câu tự nhiên. |
-| B40 / B41 / M72 | B-forty / B-forty-one / M-seventy-two | Tên riêng rõ, không đọc kiểu danh mục. |
-| Quang Tri / Bien Hoa / Hanoi / Saigon | Quang Tri / Bien Hoa / Hanoi / Saigon | Giữ text sạch cho tên địa danh Việt theo phát âm chuẩn kênh (`Le Van Ninh` đã bỏ trước TTS do thiếu ảnh `PD/CC`). |
-| M102 / M107 / M-46 | M-one-oh-two / M-one-oh-seven / M-forty-six | Đọc oh tự nhiên. |
-| H-21 / Huey / Cobra | H-twenty-one / Huey / Cobra | Tách `H-twenty-one` rõ ràng, không lướt nhanh sang `nineteen sixty-one`. |
-| B-52 / S-75 / SAM-2 | B-fifty-two / S-seventy-five / SAM-two | SAM đọc `/sæm/`, dứt câu rõ ở `B21`. |
+| Tên gốc | Dạng đọc TTS | Gợi ý đọc & `/IPA/` | Lưu ý kiểm nghe |
+| :--- | :--- | :--- | :--- |
+| M14 / M16 / AR-15 | `M-fourteen` / `M-sixteen` / `A-R-fifteen` | `em FOR-teen` / `/ˌɛm fɔːrˈtiːn/`, `ay ar FIF-teen` | Đọc tự nhiên, không nuốt âm `M` hay lướt nhanh sang `nineteen`. |
+| SKS / AK-47 / RPD | `S-K-S` / `A-K-forty-seven` / `R-P-D` | `es kay ES`, `ay kay FOR-ty SEV-en`, `ar pee DEE` | Tách chữ cái rõ ràng từng mã. |
+| Kalashnikov | `Kalashnikov` | `kuh-LASH-nih-kof` (`/kəˈlæʃnɪkɒf/`) | Trọng âm âm tiết thứ 2 (`LASH`). |
+| M79 / M60 | `M-seventy-nine` / `M-sixty` | `em SEV-en-tee NYN`, `em SIKS-tee` | Nhấn nhẹ khi reveal tên `M-seventy-nine` ở `B06`. |
+| PPSh-41 / K-50M / Z1 / MAT-49 | `P-P-Sh-forty-one` / `K-fifty-M` / `Z-One` / `M-A-T-forty-nine` | `pee pee ESH`, `kay FIF-ty EM`, `zee WUN`, `em ay TEE` | Giữ `M-A-T-forty-nine` tách gọn không thành một từ `"mat"`. |
+| M48 / M113 / PT-76 / T-54 | `M-forty-eight` / `M-one-thirteen` / `P-T-seventy-six` / `T-fifty-four` | `em FOR-ty AYT`, `pee tee SEV-en-ty SIKS`, `tee FIF-ty FOR` | Nhấn rõ từng mã bọc thép/xe tăng trong nhịp liệt kê `B13`. |
+| B40 / B41 / M72 | `B-forty` / `B-forty-one` / `M-seventy-two` | `bee FOR-ty`, `bee FOR-ty WUN`, `em SEV-en-ty TOO` | Đọc như hai món trưng bày đối chiếu cạnh nhau (`B14`). |
+| Quang Tri / Bien Hoa / Hanoi / Saigon | `Quang Tri` / `Bien Hoa` / `Hanoi` / `Saigon` | `kwang TREE` (`/kwɑːŋ triː/`), `byen HWAH` (`/bjɛn hwɑː/`), `hah-NOY`, `sigh-GON` | Nghe kiểm phát âm tự nhiên không bị gãy; giữ dấu tiếng Việt trên đồ họa (`Quảng Trị`, `Biên Hòa`). *(Đã bỏ `Le Van Ninh` trước TTS do thiếu ảnh `PD/CC`.)* |
+| M102 / M107 / M-46 | `M-one-oh-two` / `M-one-oh-seven` / `M-forty-six` | `em WUN oh TOO`, `em WUN oh SEV-en`, `em FOR-ty SIKS` | Đọc `oh` tự nhiên, không vấp ở `1966` kế bên. |
+| H-21 / Huey / Cobra | `H-twenty-one` / `Huey` / `Cobra` | `aych TWEN-ty WUN`, `HYOO-ee`, `KOH-bruh` | Tách `H-twenty-one` rõ ràng trước cụm `nineteen sixty-one`. |
+| B-52 / S-75 / SAM-2 | `B-fifty-two` / `S-seventy-five` / `SAM-two` | `bee FIF-ty TOO`, `es SEV-en-ty FYV`, `SAM TOO` (`/sæm tuː/`) | Đọc `SAM` như một từ `/sæm/`, không đánh vần `S-A-M`. |
 
 ---
 
 ## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp (`D-212`)
 
-Không audio tags chưa kiểm; mỗi câu một file, không retime để ép khung. Bàn đọc theo cụm ý và musical phrase, giữ liên tục cảm xúc giữa các câu. Các khoảng dự kiến nằm ngoài text.
+- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py`):** `§3b` giữ nguyên `94` câu sạch `D-212` làm baseline (`0` tag cho `Multilingual v2` và đối chiếu `AA-22`); `22` khối `§4` gắn Audio Tags trực tiếp cho `Eleven v3` chỉ sử dụng whitelist hợp lệ (`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS.
+- **Tách khoảng lặng ngoài file thu (`D-212` / `timeline.json`):** Khoảng lặng mở beat nằm ngoài file `.mp3` câu đọc, đặt trực tiếp qua `start` trên track `voice`:
 
-| Beat | Hold trước lời | Cơ hội diễn xuất / dựng |
-| :--- | :--- | :--- |
-| B01 | 0.5s | Mở bằng pickup nhạc khám phá và hai điểm nhấn hình, không tiếng nổ. VO vào gần như ngay; nhạc đưa liền sang B02. |
-| B04 | 0.5s | Match cut từ hình cũ sang ảnh VA-04, nhạc đổi màu nhẹ, không reset cả bài. |
-| B08 | 0.8s | Bỏ nhịp lật trang. Cho khoảng nhạc thưa và texture phòng triển lãm trên VA-50, hình ảnh đứng độc lập một nhịp. |
-| B10 | 1s | Motif mới thưa, có khoảng quan sát ngắn; không dùng stinger giật gân. |
-| B14 | 0.5s | Nhạc hạ nhẹ trên ảnh tư liệu chiến trường, không dùng hit để nhấn khí tài. Dùng nhịp thở ngắn trước B15. |
-| B17 | 1.5s | Khoảng 1.5s quan sát trước lời (thử theo hình VA-23). Nhạc thưa, ambience trung tính; không hiệu ứng cầu nâng hoặc giả âm hiện trường. |
-| B23 | 25s phi thoại | 10s thẻ nguồn sạch, 15s End Screen native tách biệt, nhạc resolve. |
+| Beat | Hold trước lời | Cơ hội diễn xuất / Âm thanh nền dự kiến |
+| :--- | :---: | :--- |
+| `B01` | `0.5 s` | Mở bằng pickup nhạc khám phá + 2 điểm nhấn hình (`0` tiếng nổ). VO vào gần như ngay; nhạc nối sang `B02`. |
+| `B04` | `0.5 s` | Match cut từ tủ kính sang ảnh tư liệu `VA-04`; nhạc đổi màu nhẹ, không reset cả bài. |
+| `B08` | `0.8 s` | Dừng nhịp lật trang; giữ nhạc thưa + texture phòng triển lãm nhẹ (`-36 dB`) trên lô `VA-50`, để ảnh tự đứng. |
+| `B10` | `1.0 s` | Motif mới thưa, có khoảng nhìn so sánh `VA-08` vs `VA-07/41`; không stinger giật gân. |
+| `B14` | `0.5 s` | Nhạc hạ nhẹ trên `VA-32` -> `VA-14`, không dùng hit để nhấn khí tài; nhịp thở ngắn trước `B15`. |
+| `B17` | `1.5 s` | Khoảng lặng quan sát bức ảnh Biên Hòa `1969` (`VA-23`); nhạc thưa + ambience trung tính (`0` giả âm hiện trường). |
+| `B23` | `25.0 s` (`VO=N/A`) | `10 s` thẻ `Selected Sources` sạch $\rightarrow$ `15 s` `End Screen` native tách biệt, nhạc kết resolve tự nhiên. |
 
-## 3b. Danh mục Một tệp mỗi câu (`D-212`)
+## 3b. Danh mục Một tệp mỗi câu (`D-212` — `T01..T94`)
 
-| Mã | Beat | Người nói | Lời | Tệp |
-| :---: | :---: | :---: | :--- | :--- |
-| `T01` | `B01` | Narrator | A submachine gun with roots in the Second World War. | `T01_narrator_b01_01.mp3` |
-| `T02` | `B01` | Narrator | A bomber designed for the nuclear age. | `T02_narrator_b01_02.mp3` |
-| `T03` | `B01` | Narrator | Both belong to the history of the Vietnam War. | `T03_narrator_b01_03.mp3` |
-| `T04` | `B01` | Narrator | And between them are some unexpected chapters of military history. | `T04_narrator_b01_04.mp3` |
-| `T05` | `B01` | Narrator | Let's start with the rifles. | `T05_narrator_b01_05.mp3` |
-| `T06` | `B02` | Narrator | Two American rifles in the same museum case, and what a contrast. | `T06_narrator_b02_01.mp3` |
-| `T07` | `B02` | Narrator | The wooden-stock M-fourteen looks like a familiar military rifle. | `T07_narrator_b02_02.mp3` |
-| `T08` | `B02` | Narrator | Beside it is the black rifle from a newer generation. | `T08_narrator_b02_03.mp3` |
-| `T09` | `B02` | Narrator | In nineteen sixty-two, American researchers tested an early A-R-fifteen in Vietnam, partly with South Vietnamese soldiers in mind. | `T09_narrator_b02_04.mp3` |
-| `T10` | `B02` | Narrator | Their experience belongs in the story of this famous American rifle. | `T10_narrator_b02_05.mp3` |
-| `T11` | `B03` | Narrator | The newer rifle looked modern. | `T11_narrator_b03_01.mp3` |
-| `T12` | `B03` | Narrator | Its introduction was anything but smooth. | `T12_narrator_b03_02.mp3` |
-| `T13` | `B03` | Narrator | By nineteen sixty-seven, complaints had reached a congressional inquiry. | `T13_narrator_b03_03.mp3` |
-| `T14` | `B03` | Narrator | Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. | `T14_narrator_b03_04.mp3` |
-| `T15` | `B03` | Narrator | That was one group, not the whole army. | `T15_narrator_b03_05.mp3` |
-| `T16` | `B03` | Narrator | The rifle was subsequently revised, but the older M-fourteen did not disappear. | `T16_narrator_b03_06.mp3` |
-| `T17` | `B03` | Narrator | It remained in service in another role, including as a sniper rifle. | `T17_narrator_b03_07.mp3` |
-| `T18` | `B04` | Narrator | Here is a wartime photograph of a rifle from the other side. | `T18_narrator_b04_01.mp3` |
-| `T19` | `B04` | Narrator | It is not a Kalashnikov. | `T19_narrator_b04_02.mp3` |
-| `T20` | `B04` | Narrator | It is an S-K-S, a Soviet-designed carbine that was also produced in China. | `T20_narrator_b04_03.mp3` |
-| `T21` | `B04` | Narrator | If all you know of the war is its most famous photographs, this one is worth remembering. | `T21_narrator_b04_04.mp3` |
-| `T22` | `B05` | Narrator | The A-K-forty-seven and its Chinese relatives became familiar images of the war. | `T22_narrator_b05_01.mp3` |
-| `T23` | `B05` | Narrator | Yet the S-K-S appears in the historical record alongside them. | `T23_narrator_b05_02.mp3` |
-| `T24` | `B05` | Narrator | We can establish that both were present, although the records do not establish their exact proportions year by year. | `T24_narrator_b05_03.mp3` |
-| `T25` | `B05` | Narrator | The famous silhouette is only part of the story. | `T25_narrator_b05_04.mp3` |
-| `T26` | `B06` | Narrator | At first glance, you might mistake this for something in a hunting display. | `T26_narrator_b06_01.mp3` |
-| `T27` | `B06` | Narrator | But it is an American grenade launcher, the M-seventy-nine. | `T27_narrator_b06_02.mp3` |
-| `T28` | `B06` | Narrator | It was introduced in the early nineteen sixties and became a familiar piece of equipment in Vietnam. | `T28_narrator_b06_03.mp3` |
-| `T29` | `B06` | Narrator | The wartime photograph is rather more informative than its appearance on a museum wall. | `T29_narrator_b06_04.mp3` |
-| `T30` | `B07` | Narrator | The M-sixty turns up in photographs of American soldiers, aircraft and armored vehicles. | `T30_narrator_b07_01.mp3` |
-| `T31` | `B07` | Narrator | On the other side, another name appears in the records: the Soviet-designed R-P-D light machine gun. | `T31_narrator_b07_02.mp3` |
-| `T32` | `B07` | Narrator | Both belong to the history of infantry support, but their origins reflect different industrial worlds. | `T32_narrator_b07_03.mp3` |
-| `T33` | `B08` | Narrator | And then there is this photograph from nineteen sixty-eight. | `T33_narrator_b08_01.mp3` |
-| `T34` | `B08` | Narrator | Captured equipment of different origins and generations lies together in one place. | `T34_narrator_b08_02.mp3` |
-| `T35` | `B08` | Narrator | It is a strikingly untidy picture. | `T35_narrator_b08_03.mp3` |
-| `T36` | `B08` | Narrator | It cannot tell us exactly who carried each object, but it makes a neat division by nationality look much less convincing. | `T36_narrator_b08_04.mp3` |
-| `T37` | `B09` | Narrator | There is a more sobering part of this history. | `T37_narrator_b09_01.mp3` |
-| `T38` | `B09` | Narrator | Mines and other explosive hazards also appear in the wartime records. | `T38_narrator_b09_02.mp3` |
-| `T39` | `B09` | Narrator | Military studies document damage to vehicles and harm to people. | `T39_narrator_b09_03.mp3` |
-| `T40` | `B09` | Narrator | These are not simply unusual objects to admire. | `T40_narrator_b09_04.mp3` |
-| `T41` | `B09` | Narrator | Their consequences are part of the history too. | `T41_narrator_b09_05.mp3` |
-| `T42` | `B10` | Narrator | These two objects have a family resemblance. | `T42_narrator_b10_01.mp3` |
-| `T43` | `B10` | Narrator | The first belongs to a Soviet design from the Second World War. | `T43_narrator_b10_02.mp3` |
-| `T44` | `B10` | Narrator | The second, the K-fifty-M, has a Vietnamese history. | `T44_narrator_b10_03.mp3` |
-| `T45` | `B10` | Narrator | To trace the connection between them, we have to travel well beyond Vietnam. | `T45_narrator_b10_04.mp3` |
-| `T46` | `B11` | Narrator | It begins with the Soviet P-P-Sh-forty-one. | `T46_narrator_b11_01.mp3` |
-| `T47` | `B11` | Narrator | China later produced a related model, the Type Fifty. | `T47_narrator_b11_02.mp3` |
-| `T48` | `B11` | Narrator | That design reached Vietnam, and in nineteen sixty-two the Z-One workshop enters the story. | `T48_narrator_b11_03.mp3` |
-| `T49` | `B11` | Narrator | The records also describe an influence from France's M-A-T-forty-nine. | `T49_narrator_b11_04.mp3` |
-| `T50` | `B11` | Narrator | Soviet, Chinese, French and Vietnamese history. | `T50_narrator_b11_05.mp3` |
-| `T51` | `B11` | Narrator | Quite a family tree for one object. | `T51_narrator_b11_06.mp3` |
-| `T52` | `B12` | Narrator | A postwar American intelligence guide documents the K-fifty-M as well. | `T52_narrator_b12_01.mp3` |
-| `T53` | `B12` | Narrator | Its historical connections are clearer than its total production: the available records leave that number uncertain. | `T53_narrator_b12_02.mp3` |
-| `T54` | `B12` | Narrator | A small museum object can carry a surprisingly international history. | `T54_narrator_b12_03.mp3` |
-| `T55` | `B13` | Narrator | Now the scale changes. | `T55_narrator_b13_01.mp3` |
-| `T56` | `B13` | Narrator | American Marines brought M-forty-eight tanks to Vietnam in nineteen sixty-five. | `T56_narrator_b13_02.mp3` |
-| `T57` | `B13` | Narrator | Armored carriers became familiar in photographs of American and South Vietnamese forces. | `T57_narrator_b13_03.mp3` |
-| `T58` | `B13` | Narrator | There is a detail worth remembering: American developments of the M-one-thirteen drew on South Vietnamese experience. | `T58_narrator_b13_04.mp3` |
-| `T59` | `B13` | Narrator | North Vietnamese tanks, including the P-T-seventy-six and T-fifty-four, also became part of the later war. | `T59_narrator_b13_05.mp3` |
-| `T60` | `B14` | Narrator | On a museum wall in Hanoi, two names from that history sit next to each other. | `T60_narrator_b14_01.mp3` |
-| `T61` | `B14` | Narrator | The B-forty and the B-forty-one are displayed together. | `T61_narrator_b14_02.mp3` |
-| `T62` | `B14` | Narrator | Vietnamese military records place the latter in the fighting at Quang Tri in nineteen seventy-two. | `T62_narrator_b14_03.mp3` |
-| `T63` | `B14` | Narrator | Photographs of captured launchers provide another link to the wartime record. | `T63_narrator_b14_04.mp3` |
-| `T64` | `B15` | Narrator | American and South Vietnamese forces had their own anti-tank weapons, including the M-seventy-two. | `T64_narrator_b15_01.mp3` |
-| `T65` | `B15` | Narrator | The records place this equipment in the history of the Central Highlands in nineteen seventy-two. | `T65_narrator_b15_02.mp3` |
-| `T66` | `B15` | Narrator | The armored war, too, involved several different forces and histories. | `T66_narrator_b15_03.mp3` |
-| `T67` | `B16` | Narrator | Artillery brings a very different history into view. | `T67_narrator_b16_01.mp3` |
-| `T68` | `B16` | Narrator | American forces used howitzers with roots in the Second World War, and a newer model, the M-one-oh-two, entered the picture in nineteen sixty-six. | `T68_narrator_b16_02.mp3` |
-| `T69` | `B16` | Narrator | Behind these machines was an enormous amount of transport, manufacturing and human work. | `T69_narrator_b16_03.mp3` |
-| `T70` | `B16` | Narrator | One photograph makes that especially clear. | `T70_narrator_b16_04.mp3` |
-| `T71` | `B17` | Narrator | Bien Hoa, nineteen sixty-nine. | `T71_narrator_b17_01.mp3` |
-| `T72` | `B17` | Narrator | Notice how small the men look beside that enormous piece of equipment. | `T72_narrator_b17_02.mp3` |
-| `T73` | `B17` | Narrator | It belongs to the history of the M-one-oh-seven self-propelled gun. | `T73_narrator_b17_03.mp3` |
-| `T74` | `B17` | Narrator | But the most interesting thing in the picture might be the people. | `T74_narrator_b17_04.mp3` |
-| `T75` | `B17` | Narrator | The machine is only part of the story. | `T75_narrator_b17_05.mp3` |
-| `T76` | `B17` | Narrator | So is the work needed to keep it in service. | `T76_narrator_b17_06.mp3` |
-| `T77` | `B18` | Narrator | Back in Hanoi, another museum exhibit tells a different part of the artillery story: the Soviet-designed M-forty-six. | `T77_narrator_b18_01.mp3` |
-| `T78` | `B18` | Narrator | Vietnamese records place it in the fighting of the late sixties and again in the final phase of the war in nineteen seventy-five. | `T78_narrator_b18_02.mp3` |
-| `T79` | `B18` | Narrator | Equipment from several industrial traditions had become part of the same history. | `T79_narrator_b18_03.mp3` |
-| `T80` | `B19` | Narrator | The Huey is one of the familiar images of Vietnam. | `T80_narrator_b19_01.mp3` |
-| `T81` | `B19` | Narrator | But the helicopter story began earlier. | `T81_narrator_b19_02.mp3` |
-| `T82` | `B19` | Narrator | American transports, including the H-twenty-one, arrived in Saigon in nineteen sixty-one. | `T82_narrator_b19_03.mp3` |
-| `T83` | `B19` | Narrator | Then came the familiar Huey and, in nineteen sixty-seven, the Cobra. | `T83_narrator_b19_04.mp3` |
-| `T84` | `B19` | Narrator | Put those photographs together and even the helicopter story has several distinct chapters. | `T84_narrator_b19_05.mp3` |
-| `T85` | `B20` | Narrator | And here is a machine from an entirely different world. | `T85_narrator_b20_01.mp3` |
-| `T86` | `B20` | Narrator | The B-fifty-two was originally built for nuclear deterrence. | `T86_narrator_b20_02.mp3` |
-| `T87` | `B20` | Narrator | In nineteen sixty-five, its history took a new direction in conventional bombing over Southeast Asia. | `T87_narrator_b20_03.mp3` |
-| `T88` | `B20` | Narrator | North Vietnam also introduced the Soviet-designed S-seventy-five air-defense system, known in the West as SAM-two. | `T88_narrator_b20_04.mp3` |
-| `T89` | `B20` | Narrator | The wider Cold War had left its mark on Vietnam's military history. | `T89_narrator_b20_05.mp3` |
-| `T90` | `B21` | Narrator | By December nineteen seventy-two, bombers and air defenses were central to the fighting over North Vietnam. | `T90_narrator_b21_01.mp3` |
-| `T91` | `B22` | Narrator | A design from the forties, a Vietnamese workshop in the sixties, and aircraft conceived for the nuclear age. | `T91_narrator_b22_01.mp3` |
-| `T92` | `B22` | Narrator | They all belong in the same history. | `T92_narrator_b22_02.mp3` |
-| `T93` | `B22` | Narrator | The Vietnam War never had just one generation of military equipment. | `T93_narrator_b22_03.mp3` |
-| `T94` | `B22` | Narrator | And once you notice that, those familiar old photographs start to look a little different. | `T94_narrator_b22_04.mp3` |
+| Mã | Beat | Người nói | Lời | Tệp | Chỉ dẫn sắc thái (`Delivery Cue`) |
+| :---: | :---: | :---: | :--- | :--- | :--- |
+| `T01` | `B01` | Narrator | A submachine gun with roots in the Second World War. | `T01_narrator_b01_01.mp3` | Lên nhẹ, mở đầu gãy gọn |
+| `T02` | `B01` | Narrator | A bomber designed for the nuclear age. | `T02_narrator_b01_02.mp3` | Đối lập rõ với câu T01 |
+| `T03` | `B01` | Narrator | Both belong to the history of the Vietnam War. | `T03_narrator_b01_03.mp3` | Khẳng định điềm tĩnh |
+| `T04` | `B01` | Narrator | And between them are some unexpected chapters of military history. | `T04_narrator_b01_04.mp3` | Gợi tò mò nhẹ |
+| `T05` | `B01` | Narrator | Let's start with the rifles. | `T05_narrator_b01_05.mp3` | Tươi, chuyển cảnh nhanh |
+| `T06` | `B02` | Narrator | Two American rifles in the same museum case, and what a contrast. | `T06_narrator_b02_01.mp3` | Thích thú nhẹ ở "what a contrast" |
+| `T07` | `B02` | Narrator | The wooden-stock M-fourteen looks like a familiar military rifle. | `T07_narrator_b02_02.mp3` | Giữ tông chung của `B02` |
+| `T08` | `B02` | Narrator | Beside it is the black rifle from a newer generation. | `T08_narrator_b02_03.mp3` | Giữ tông chung của `B02` |
+| `T09` | `B02` | Narrator | In nineteen sixty-two, American researchers tested an early A-R-fifteen in Vietnam, partly with South Vietnamese soldiers in mind. | `T09_narrator_b02_04.mp3` | Giữ tông chung của `B02` |
+| `T10` | `B02` | Narrator | Their experience belongs in the story of this famous American rifle. | `T10_narrator_b02_05.mp3` | Giữ tông chung của `B02` |
+| `T11` | `B03` | Narrator | The newer rifle looked modern. | `T11_narrator_b03_01.mp3` | Ngắn gọn, đặt kỳ vọng |
+| `T12` | `B03` | Narrator | Its introduction was anything but smooth. | `T12_narrator_b03_02.mp3` | Đảo nghĩa khô hóm nhẹ |
+| `T13` | `B03` | Narrator | By nineteen sixty-seven, complaints had reached a congressional inquiry. | `T13_narrator_b03_03.mp3` | Giữ tông chung của `B03` |
+| `T14` | `B03` | Narrator | Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. | `T14_narrator_b03_04.mp3` | Giữ tông chung của `B03` |
+| `T15` | `B03` | Narrator | That was one group, not the whole army. | `T15_narrator_b03_05.mp3` | Dứt khoát, khóa phạm vi mẫu |
+| `T16` | `B03` | Narrator | The rifle was subsequently revised, but the older M-fourteen did not disappear. | `T16_narrator_b03_06.mp3` | Giữ tông chung của `B03` |
+| `T17` | `B03` | Narrator | It remained in service in another role, including as a sniper rifle. | `T17_narrator_b03_07.mp3` | Giữ tông chung của `B03` |
+| `T18` | `B04` | Narrator | Here is a wartime photograph of a rifle from the other side. | `T18_narrator_b04_01.mp3` | Giữ tông chung của `B04` |
+| `T19` | `B04` | Narrator | It is not a Kalashnikov. | `T19_narrator_b04_02.mp3` | Chặn ngắn, phá định kiến |
+| `T20` | `B04` | Narrator | It is an S-K-S, a Soviet-designed carbine that was also produced in China. | `T20_narrator_b04_03.mp3` | Nhấn rõ tên S-K-S |
+| `T21` | `B04` | Narrator | If all you know of the war is its most famous photographs, this one is worth remembering. | `T21_narrator_b04_04.mp3` | Giữ tông chung của `B04` |
+| `T22` | `B05` | Narrator | The A-K-forty-seven and its Chinese relatives became familiar images of the war. | `T22_narrator_b05_01.mp3` | Giữ tông chung của `B05` |
+| `T23` | `B05` | Narrator | Yet the S-K-S appears in the historical record alongside them. | `T23_narrator_b05_02.mp3` | Giữ tông chung của `B05` |
+| `T24` | `B05` | Narrator | We can establish that both were present, although the records do not establish their exact proportions year by year. | `T24_narrator_b05_03.mp3` | Giữ tông chung của `B05` |
+| `T25` | `B05` | Narrator | The famous silhouette is only part of the story. | `T25_narrator_b05_04.mp3` | Khép ý gọn |
+| `T26` | `B06` | Narrator | At first glance, you might mistake this for something in a hunting display. | `T26_narrator_b06_01.mp3` | Hóm nhẹ tự nhiên ("hunting display") |
+| `T27` | `B06` | Narrator | But it is an American grenade launcher, the M-seventy-nine. | `T27_narrator_b06_02.mp3` | Reveal tên M-seventy-nine ấm rõ |
+| `T28` | `B06` | Narrator | It was introduced in the early nineteen sixties and became a familiar piece of equipment in Vietnam. | `T28_narrator_b06_03.mp3` | Giữ tông chung của `B06` |
+| `T29` | `B06` | Narrator | The wartime photograph is rather more informative than its appearance on a museum wall. | `T29_narrator_b06_04.mp3` | Nhấn nhẹ sự khác biệt ảnh chiến trường |
+| `T30` | `B07` | Narrator | The M-sixty turns up in photographs of American soldiers, aircraft and armored vehicles. | `T30_narrator_b07_01.mp3` | Giữ tông chung của `B07` |
+| `T31` | `B07` | Narrator | On the other side, another name appears in the records: the Soviet-designed R-P-D light machine gun. | `T31_narrator_b07_02.mp3` | Giữ tông chung của `B07` |
+| `T32` | `B07` | Narrator | Both belong to the history of infantry support, but their origins reflect different industrial worlds. | `T32_narrator_b07_03.mp3` | Giữ tông chung của `B07` |
+| `T33` | `B08` | Narrator | And then there is this photograph from nineteen sixty-eight. | `T33_narrator_b08_01.mp3` | Vào chậm sau 0.8s quan sát |
+| `T34` | `B08` | Narrator | Captured equipment of different origins and generations lies together in one place. | `T34_narrator_b08_02.mp3` | Giữ tông chung của `B08` |
+| `T35` | `B08` | Narrator | It is a strikingly untidy picture. | `T35_narrator_b08_03.mp3` | Mỉm nhẹ khô hóm ("strikingly untidy") |
+| `T36` | `B08` | Narrator | It cannot tell us exactly who carried each object, but it makes a neat division by nationality look much less convincing. | `T36_narrator_b08_04.mp3` | Giữ tông chung của `B08` |
+| `T37` | `B09` | Narrator | There is a more sobering part of this history. | `T37_narrator_b09_01.mp3` | HẠ TÔNG: nghiêm túc, bỏ dí dỏm |
+| `T38` | `B09` | Narrator | Mines and other explosive hazards also appear in the wartime records. | `T38_narrator_b09_02.mp3` | Giữ tông chung của `B09` |
+| `T39` | `B09` | Narrator | Military studies document damage to vehicles and harm to people. | `T39_narrator_b09_03.mp3` | Chậm, tôn trọng nhân mạng |
+| `T40` | `B09` | Narrator | These are not simply unusual objects to admire. | `T40_narrator_b09_04.mp3` | Giữ tông chung của `B09` |
+| `T41` | `B09` | Narrator | Their consequences are part of the history too. | `T41_narrator_b09_05.mp3` | Trầm lắng, đóng nhịp B09 |
+| `T42` | `B10` | Narrator | These two objects have a family resemblance. | `T42_narrator_b10_01.mp3` | Mở lại nhịp tò mò nhẹ nhàng |
+| `T43` | `B10` | Narrator | The first belongs to a Soviet design from the Second World War. | `T43_narrator_b10_02.mp3` | Giữ tông chung của `B10` |
+| `T44` | `B10` | Narrator | The second, the K-fifty-M, has a Vietnamese history. | `T44_narrator_b10_03.mp3` | Giữ tông chung của `B10` |
+| `T45` | `B10` | Narrator | To trace the connection between them, we have to travel well beyond Vietnam. | `T45_narrator_b10_04.mp3` | Mời dẫn câu chuyện xuất xứ |
+| `T46` | `B11` | Narrator | It begins with the Soviet P-P-Sh-forty-one. | `T46_narrator_b11_01.mp3` | Giữ tông chung của `B11` |
+| `T47` | `B11` | Narrator | China later produced a related model, the Type Fifty. | `T47_narrator_b11_02.mp3` | Giữ tông chung của `B11` |
+| `T48` | `B11` | Narrator | That design reached Vietnam, and in nineteen sixty-two the Z-One workshop enters the story. | `T48_narrator_b11_03.mp3` | Giữ tông chung của `B11` |
+| `T49` | `B11` | Narrator | The records also describe an influence from France's M-A-T-forty-nine. | `T49_narrator_b11_04.mp3` | Giữ tông chung của `B11` |
+| `T50` | `B11` | Narrator | Soviet, Chinese, French and Vietnamese history. | `T50_narrator_b11_05.mp3` | Giữ tông chung của `B11` |
+| `T51` | `B11` | Narrator | Quite a family tree for one object. | `T51_narrator_b11_06.mp3` | Dí dỏm nhẹ nhàng ("family tree") |
+| `T52` | `B12` | Narrator | A postwar American intelligence guide documents the K-fifty-M as well. | `T52_narrator_b12_01.mp3` | Giữ tông chung của `B12` |
+| `T53` | `B12` | Narrator | Its historical connections are clearer than its total production: the available records leave that number uncertain. | `T53_narrator_b12_02.mp3` | Rõ ở phần sản lượng chưa chắc |
+| `T54` | `B12` | Narrator | A small museum object can carry a surprisingly international history. | `T54_narrator_b12_03.mp3` | Giữ tông chung của `B12` |
+| `T55` | `B13` | Narrator | Now the scale changes. | `T55_narrator_b13_01.mp3` | Mở không gian rộng, dứt khoát |
+| `T56` | `B13` | Narrator | American Marines brought M-forty-eight tanks to Vietnam in nineteen sixty-five. | `T56_narrator_b13_02.mp3` | Giữ tông chung của `B13` |
+| `T57` | `B13` | Narrator | Armored carriers became familiar in photographs of American and South Vietnamese forces. | `T57_narrator_b13_03.mp3` | Giữ tông chung của `B13` |
+| `T58` | `B13` | Narrator | There is a detail worth remembering: American developments of the M-one-thirteen drew on South Vietnamese experience. | `T58_narrator_b13_04.mp3` | Nhấn nhẹ chi tiết học từ VNCH |
+| `T59` | `B13` | Narrator | North Vietnamese tanks, including the P-T-seventy-six and T-fifty-four, also became part of the later war. | `T59_narrator_b13_05.mp3` | Giữ tông chung của `B13` |
+| `T60` | `B14` | Narrator | On a museum wall in Hanoi, two names from that history sit next to each other. | `T60_narrator_b14_01.mp3` | Vào dịu sau 0.5s ngắm vách Hà Nội |
+| `T61` | `B14` | Narrator | The B-forty and the B-forty-one are displayed together. | `T61_narrator_b14_02.mp3` | Giữ tông chung của `B14` |
+| `T62` | `B14` | Narrator | Vietnamese military records place the latter in the fighting at Quang Tri in nineteen seventy-two. | `T62_narrator_b14_03.mp3` | Giữ tông chung của `B14` |
+| `T63` | `B14` | Narrator | Photographs of captured launchers provide another link to the wartime record. | `T63_narrator_b14_04.mp3` | Giữ tông chung của `B14` |
+| `T64` | `B15` | Narrator | American and South Vietnamese forces had their own anti-tank weapons, including the M-seventy-two. | `T64_narrator_b15_01.mp3` | Giữ tông chung của `B15` |
+| `T65` | `B15` | Narrator | The records place this equipment in the history of the Central Highlands in nineteen seventy-two. | `T65_narrator_b15_02.mp3` | Giữ tông chung của `B15` |
+| `T66` | `B15` | Narrator | The armored war, too, involved several different forces and histories. | `T66_narrator_b15_03.mp3` | Giữ tông chung của `B15` |
+| `T67` | `B16` | Narrator | Artillery brings a very different history into view. | `T67_narrator_b16_01.mp3` | Giữ tông chung của `B16` |
+| `T68` | `B16` | Narrator | American forces used howitzers with roots in the Second World War, and a newer model, the M-one-oh-two, entered the picture in nineteen sixty-six. | `T68_narrator_b16_02.mp3` | Giữ tông chung của `B16` |
+| `T69` | `B16` | Narrator | Behind these machines was an enormous amount of transport, manufacturing and human work. | `T69_narrator_b16_03.mp3` | Giữ tông chung của `B16` |
+| `T70` | `B16` | Narrator | One photograph makes that especially clear. | `T70_narrator_b16_04.mp3` | Khơi tò mò dẫn thẳng vào VA-23 |
+| `T71` | `B17` | Narrator | Bien Hoa, nineteen sixty-nine. | `T71_narrator_b17_01.mp3` | Đọc dateline gọn sau 1.5s nhìn ảnh |
+| `T72` | `B17` | Narrator | Notice how small the men look beside that enormous piece of equipment. | `T72_narrator_b17_02.mp3` | Giữ tông chung của `B17` |
+| `T73` | `B17` | Narrator | It belongs to the history of the M-one-oh-seven self-propelled gun. | `T73_narrator_b17_03.mp3` | Giữ tông chung của `B17` |
+| `T74` | `B17` | Narrator | But the most interesting thing in the picture might be the people. | `T74_narrator_b17_04.mp3` | Ấm áp, tập trung vào con người |
+| `T75` | `B17` | Narrator | The machine is only part of the story. | `T75_narrator_b17_05.mp3` | Giữ tông chung của `B17` |
+| `T76` | `B17` | Narrator | So is the work needed to keep it in service. | `T76_narrator_b17_06.mp3` | Nhấn nhẹ giá trị lao động |
+| `T77` | `B18` | Narrator | Back in Hanoi, another museum exhibit tells a different part of the artillery story: the Soviet-designed M-forty-six. | `T77_narrator_b18_01.mp3` | Giữ tông chung của `B18` |
+| `T78` | `B18` | Narrator | Vietnamese records place it in the fighting of the late sixties and again in the final phase of the war in nineteen seventy-five. | `T78_narrator_b18_02.mp3` | Giữ tông chung của `B18` |
+| `T79` | `B18` | Narrator | Equipment from several industrial traditions had become part of the same history. | `T79_narrator_b18_03.mp3` | Giữ tông chung của `B18` |
+| `T80` | `B19` | Narrator | The Huey is one of the familiar images of Vietnam. | `T80_narrator_b19_01.mp3` | Giữ tông chung của `B19` |
+| `T81` | `B19` | Narrator | But the helicopter story began earlier. | `T81_narrator_b19_02.mp3` | Giữ tông chung của `B19` |
+| `T82` | `B19` | Narrator | American transports, including the H-twenty-one, arrived in Saigon in nineteen sixty-one. | `T82_narrator_b19_03.mp3` | Tách rõ H-twenty-one và 1961 |
+| `T83` | `B19` | Narrator | Then came the familiar Huey and, in nineteen sixty-seven, the Cobra. | `T83_narrator_b19_04.mp3` | Giữ tông chung của `B19` |
+| `T84` | `B19` | Narrator | Put those photographs together and even the helicopter story has several distinct chapters. | `T84_narrator_b19_05.mp3` | Giữ tông chung của `B19` |
+| `T85` | `B20` | Narrator | And here is a machine from an entirely different world. | `T85_narrator_b20_01.mp3` | Mở tầng không gian Chiến tranh Lạnh |
+| `T86` | `B20` | Narrator | The B-fifty-two was originally built for nuclear deterrence. | `T86_narrator_b20_02.mp3` | Giữ tông chung của `B20` |
+| `T87` | `B20` | Narrator | In nineteen sixty-five, its history took a new direction in conventional bombing over Southeast Asia. | `T87_narrator_b20_03.mp3` | Giữ tông chung của `B20` |
+| `T88` | `B20` | Narrator | North Vietnam also introduced the Soviet-designed S-seventy-five air-defense system, known in the West as SAM-two. | `T88_narrator_b20_04.mp3` | Giữ tông chung của `B20` |
+| `T89` | `B20` | Narrator | The wider Cold War had left its mark on Vietnam's military history. | `T89_narrator_b20_05.mp3` | Giữ tông chung của `B20` |
+| `T90` | `B21` | Narrator | By December nineteen seventy-two, bombers and air defenses were central to the fighting over North Vietnam. | `T90_narrator_b21_01.mp3` | Cầu nối 1 câu: trang nghiêm, chừa khoảng thở |
+| `T91` | `B22` | Narrator | A design from the forties, a Vietnamese workshop in the sixties, and aircraft conceived for the nuclear age. | `T91_narrator_b22_01.mp3` | Callback nhịp 3 vế đều đẹp |
+| `T92` | `B22` | Narrator | They all belong in the same history. | `T92_narrator_b22_02.mp3` | Giữ tông chung của `B22` |
+| `T93` | `B22` | Narrator | The Vietnam War never had just one generation of military equipment. | `T93_narrator_b22_03.mp3` | Giữ tông chung của `B22` |
+| `T94` | `B22` | Narrator | And once you notice that, those familiar old photographs start to look a little different. | `T94_narrator_b22_04.mp3` | Chậm lại nhẹ, kết trọn tự nhiên |
 
 ---
 
-## 4. Khối Chữ Sạch Gửi TTS theo Beat (`Copy-Ready TTS Blocks` — AA-22)
+## 4. Khối TTS theo Beat — Audio Tags trực tiếp (Eleven v3) (`AA-22`)
+
+*(Copy trực tiếp toàn bộ nội dung trong từng khung text vào Eleven v3, bao gồm Audio Tags `[ ]`. Không copy tiêu đề hay chỉ dẫn bên ngoài. Lời dẫn giữ nguyên; bỏ tag sẽ khớp danh mục `T01..T94` ở §3b. Nếu dùng Multilingual v2, sử dụng lời sạch ở §3b. Tag là chỉ dẫn thử nghiệm, cần nghe kiểm trên giọng hiện tại.)*
 
 ### `B01` (`0:00–0:20` · `41` đơn vị lời ≈ `16.6s` · `VO avail=19.5s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Mở lạnh gãy gọn, đối lập sắc giữa hai thế hệ; nhấn nhẹ trước "And between them", chuyển tươi sang câu chốt "Let's start with the rifles."
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Discovery motif pickup nhẹ + 2 điểm nhấn cắt hình (`0` tiếng nổ). Nhạc nối thẳng sang `B02`.
 ```text
-A submachine gun with roots in the Second World War. A bomber designed for the nuclear age. Both belong to the history of the Vietnam War. And between them are some unexpected chapters of military history. Let's start with the rifles.
+[curious] A submachine gun with roots in the Second World War. [measured] A bomber designed for the nuclear age. [thoughtfully] Both belong to the history of the Vietnam War. And between them are some unexpected chapters of military history. [engaging] Let's start with the rifles.
 ```
 
 ### `B02` (`0:20–0:50` · `65` đơn vị lời ≈ `26.4s` · `VO avail=30s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Trò chuyện tự nhiên như đang chỉ vào tủ kính; hơi ngạc nhiên nhẹ ở "and what a contrast", ấm hơn khi nhắc vai trò binh sĩ VNCH (`1962`).
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhịp nhạc sáng vừa của phần mở; hạ nhạc nhẹ khi bước vào hồ sơ thử nghiệm (`0` tiếng kim loại mặc định).
 ```text
-Two American rifles in the same museum case, and what a contrast. The wooden-stock M-fourteen looks like a familiar military rifle. Beside it is the black rifle from a newer generation. In nineteen sixty-two, American researchers tested an early A-R-fifteen in Vietnam, partly with South Vietnamese soldiers in mind. Their experience belongs in the story of this famous American rifle.
+[curious] Two American rifles in the same museum case, and what a contrast. The wooden-stock M-fourteen looks like a familiar military rifle. Beside it is the black rifle from a newer generation. In nineteen sixty-two, American researchers tested an early A-R-fifteen in Vietnam, partly with South Vietnamese soldiers in mind. [warmly] Their experience belongs in the story of this famous American rifle.
 ```
 
 ### `B03` (`0:50–1:21` · `65` đơn vị lời ≈ `26.4s` · `VO avail=31s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Chuyển từ chắc gọn sang điều tra có trách nhiệm; đọc rõ nhóm mẫu `21/30`, tách nhịp dứt khoát câu "That was one group, not the whole army."
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Rút percussion, chừa khoảng yên trên trang hồ sơ Quốc hội rồi đưa motif quay lại nhẹ nhàng.
 ```text
-The newer rifle looked modern. Its introduction was anything but smooth. By nineteen sixty-seven, complaints had reached a congressional inquiry. Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. That was one group, not the whole army. The rifle was subsequently revised, but the older M-fourteen did not disappear. It remained in service in another role, including as a sniper rifle.
+[matter-of-fact] The newer rifle looked modern. [sober] Its introduction was anything but smooth. [measured] By nineteen sixty-seven, complaints had reached a congressional inquiry. Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. [firmly] That was one group, not the whole army. The rifle was subsequently revised, but the older M-fourteen did not disappear. It remained in service in another role, including as a sniper rifle.
 ```
 
 ### `B04` (`1:21–1:45` · `50` đơn vị lời ≈ `20.3s` · `VO avail=23.5s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Lật góc nhìn rõ ràng (`0.5s` hold trước lời); ngắt gọn ở "It is not a Kalashnikov." rồi mới thả tên `S-K-S`.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Match-cut từ tủ kính sang ảnh tư liệu `VA-04`; nhạc đổi màu nhẹ, không reset cả bài.
 ```text
-Here is a wartime photograph of a rifle from the other side. It is not a Kalashnikov. It is an S-K-S, a Soviet-designed carbine that was also produced in China. If all you know of the war is its most famous photographs, this one is worth remembering.
+[curious] Here is a wartime photograph of a rifle from the other side. It is not a Kalashnikov. [engaging] It is an S-K-S, a Soviet-designed carbine that was also produced in China. If all you know of the war is its most famous photographs, this one is worth remembering.
 ```
 
 ### `B05` (`1:45–2:10` · `55` đơn vị lời ≈ `22.3s` · `VO avail=25s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Cân bằng, điềm tĩnh; giữ trọng âm rõ khi thừa nhận khoảng trống sử liệu (`proportions year by year`), tránh đọc kiểu so kè.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif khép gọn một câu nhạc khi gallery mở rộng, chuyển thẳng sang `B06`.
 ```text
-The A-K-forty-seven and its Chinese relatives became familiar images of the war. Yet the S-K-S appears in the historical record alongside them. We can establish that both were present, although the records do not establish their exact proportions year by year. The famous silhouette is only part of the story.
+[conversational] The A-K-forty-seven and its Chinese relatives became familiar images of the war. Yet the S-K-S appears in the historical record alongside them. [measured] We can establish that both were present, although the records do not establish their exact proportions year by year. The famous silhouette is only part of the story.
 ```
 
 ### `B06` (`2:10–2:36` · `55` đơn vị lời ≈ `22.3s` · `VO avail=26s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Mở bằng nụ cười nhẹ tự nhiên ("something in a hunting display"), nhấn tên `M-seventy-nine` như một phát hiện thú vị, hạ xuống sắc hơn ở câu ảnh chiến trường.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Điểm nhấn nhạc dí dỏm rất khẽ lúc reveal `M79`; ambience ảnh thật chỉ dùng `designed sound` (`0` băng giả).
 ```text
-At first glance, you might mistake this for something in a hunting display. But it is an American grenade launcher, the M-seventy-nine. It was introduced in the early nineteen sixties and became a familiar piece of equipment in Vietnam. The wartime photograph is rather more informative than its appearance on a museum wall.
+[lightly amused] At first glance, you might mistake this for something in a hunting display. [curious] But it is an American grenade launcher, the M-seventy-nine. It was introduced in the early nineteen sixties and became a familiar piece of equipment in Vietnam. The wartime photograph is rather more informative than its appearance on a museum wall.
 ```
 
 ### `B07` (`2:36–2:59` · `48` đơn vị lời ≈ `19.5s` · `VO avail=23s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Nhịp đều, sáng rõ sự đối chiếu công nghiệp hai phía (`M60` đa nền tảng vs `RPD`), nhấn "different industrial worlds" không phán xét.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhạc tiến vừa phải theo phrase nhạc, không chèn stinger riêng cho từng tên súng.
 ```text
-The M-sixty turns up in photographs of American soldiers, aircraft and armored vehicles. On the other side, another name appears in the records: the Soviet-designed R-P-D light machine gun. Both belong to the history of infantry support, but their origins reflect different industrial worlds.
+[engaging] The M-sixty turns up in photographs of American soldiers, aircraft and armored vehicles. [conversational] On the other side, another name appears in the records: the Soviet-designed R-P-D light machine gun. Both belong to the history of infantry support, but their origins reflect different industrial worlds.
 ```
 
 ### `B08` (`2:59–3:25` · `49` đơn vị lời ≈ `19.9s` · `VO avail=25.2s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Sau `0.8s` nhìn ảnh Coburg `VA-50`, vào câu đầu chậm lại một nhịp; hơi mỉm nhẹ ở "strikingly untidy picture", kết chắc.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Ngắt hẳn nhịp lật trang; giữ nhạc thưa + texture phòng triển lãm nhẹ (`-36 dB`), để bức ảnh tự đứng.
 ```text
-And then there is this photograph from nineteen sixty-eight. Captured equipment of different origins and generations lies together in one place. It is a strikingly untidy picture. It cannot tell us exactly who carried each object, but it makes a neat division by nationality look much less convincing.
+[curious] And then there is this photograph from nineteen sixty-eight. Captured equipment of different origins and generations lies together in one place. [dryly] It is a strikingly untidy picture. It cannot tell us exactly who carried each object, but it makes a neat division by nationality look much less convincing.
 ```
 
 ### `B09` (`3:25–3:47` · `46` đơn vị lời ≈ `18.6s` · `VO avail=22s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** CẮT HOÀN TOÀN sự hóm hỉnh; hạ âm lượng nội tâm một bậc, chậm và tôn trọng tuyệt đối ở "harm to people" và "consequences".
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Rút hết beat vui; giữ room tone / nhạc thưa tĩnh lặng (`0` tiếng nổ, `0` đùa cợt ở nhịp nối sang `B10`).
 ```text
-There is a more sobering part of this history. Mines and other explosive hazards also appear in the wartime records. Military studies document damage to vehicles and harm to people. These are not simply unusual objects to admire. Their consequences are part of the history too.
+[quietly] There is a more sobering part of this history. Mines and other explosive hazards also appear in the wartime records. [somber] Military studies document damage to vehicles and harm to people. These are not simply unusual objects to admire. Their consequences are part of the history too.
 ```
 
 ### `B10` (`3:47–4:09` · `42` đơn vị lời ≈ `17.0s` · `VO avail=21s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Đợi đủ `1.0s` quan sát hai hiện vật, mở lại bằng sự tò mò nhẹ nhàng (`storyteller`), mời khán giả đi xa khỏi biên giới VN.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif mới thưa và thân mật (`0` stinger giật gân) tách biệt hẳn sau đoạn trầm `B09`.
 ```text
-These two objects have a family resemblance. The first belongs to a Soviet design from the Second World War. The second, the K-fifty-M, has a Vietnamese history. To trace the connection between them, we have to travel well beyond Vietnam.
+[curious] These two objects have a family resemblance. The first belongs to a Soviet design from the Second World War. The second, the K-fifty-M, has a Vietnamese history. [intrigued] To trace the connection between them, we have to travel well beyond Vietnam.
 ```
 
 ### `B11` (`4:09–4:40` · `61` đơn vị lời ≈ `24.7s` · `VO avail=31s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Nhịp kể micro-story sinh động dần theo `4` chặng (`Soviet -> China -> Z-One -> France`), tự thả nét dí dỏm nhẹ ở câu cuối "Quite a family tree for one object."
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Một câu nhạc micro-story dẫn xuyên qua các mốc; `0` âm thanh máy móc hay xưởng gia công.
 ```text
-It begins with the Soviet P-P-Sh-forty-one. China later produced a related model, the Type Fifty. That design reached Vietnam, and in nineteen sixty-two the Z-One workshop enters the story. The records also describe an influence from France's M-A-T-forty-nine. Soviet, Chinese, French and Vietnamese history. Quite a family tree for one object.
+[storytelling] It begins with the Soviet P-P-Sh-forty-one. China later produced a related model, the Type Fifty. That design reached Vietnam, and in nineteen sixty-two the Z-One workshop enters the story. The records also describe an influence from France's M-A-T-forty-nine. [thoughtfully] Soviet, Chinese, French and Vietnamese history. [lightly amused] Quite a family tree for one object.
 ```
 
 ### `B12` (`4:40–4:59` · `38` đơn vị lời ≈ `15.4s` · `VO avail=19s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Quay về tông xác chứng gọn ghẽ của hồ sơ DIA; rành mạch ở phần số liệu sản lượng chưa chắc chắn, mở rộng nhịp ở câu kết.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Khép câu nhạc micro-story bằng khoảng lặng ngắn; bắc `J-cut` âm không gian rộng chuẩn bị sang `B13`.
 ```text
-A postwar American intelligence guide documents the K-fifty-M as well. Its historical connections are clearer than its total production: the available records leave that number uncertain. A small museum object can carry a surprisingly international history.
+[measured] A postwar American intelligence guide documents the K-fifty-M as well. [matter-of-fact] Its historical connections are clearer than its total production: the available records leave that number uncertain. A small museum object can carry a surprisingly international history.
 ```
 
 ### `B13` (`4:59–5:31` · `67` đơn vị lời ≈ `27.2s` · `VO avail=32s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Mở rộng âm vực và độ vang nhẹ ở "Now the scale changes." (rời tủ kính ra ngoài trời); giữ mạch lịch sử rõ ràng cho cả Mỹ, VNCH và miền Bắc.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Mở `low strings` nhẹ với phrase dài hơn để tạo độ lớn không gian (`0` nhạc chiến thắng).
 ```text
-Now the scale changes. American Marines brought M-forty-eight tanks to Vietnam in nineteen sixty-five. Armored carriers became familiar in photographs of American and South Vietnamese forces. There is a detail worth remembering: American developments of the M-one-thirteen drew on South Vietnamese experience. North Vietnamese tanks, including the P-T-seventy-six and T-fifty-four, also became part of the later war.
+[engaging] Now the scale changes. American Marines brought M-forty-eight tanks to Vietnam in nineteen sixty-five. Armored carriers became familiar in photographs of American and South Vietnamese forces. [curious] There is a detail worth remembering: American developments of the M-one-thirteen drew on South Vietnamese experience. North Vietnamese tanks, including the P-T-seventy-six and T-fifty-four, also became part of the later war.
 ```
 
 ### `B14` (`5:31–5:58` · `54` đơn vị lời ≈ `21.9s` · `VO avail=26.5s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Sau `0.5s` nhìn vách bảo tàng Hà Nội `VA-32`, kể điềm tĩnh nối từ hai cái tên trên tường về hồ sơ Quảng Trị `1972` và ảnh súng thu giữ.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Hạ nhẹ nhạc trên ảnh tư liệu chiến trường (`0` hit giật nhấn khí tài), chừa nhịp thở ngắn trước `B15`.
 ```text
-On a museum wall in Hanoi, two names from that history sit next to each other. The B-forty and the B-forty-one are displayed together. Vietnamese military records place the latter in the fighting at Quang Tri in nineteen seventy-two. Photographs of captured launchers provide another link to the wartime record.
+[observant] On a museum wall in Hanoi, two names from that history sit next to each other. The B-forty and the B-forty-one are displayed together. [sober] Vietnamese military records place the latter in the fighting at Quang Tri in nineteen seventy-two. Photographs of captured launchers provide another link to the wartime record.
 ```
 
 ### `B15` (`5:58–6:18` · `42` đơn vị lời ≈ `17.0s` · `VO avail=20s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Gọn, cân bằng cho `M72` và Tây Nguyên `1972`, đóng gọn chương thiết giáp bằng câu nối tự nhiên.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Một bridge nhạc ngắn chuyển không gian (`0` chapter bumper cứng), mở sang pháo binh.
 ```text
-American and South Vietnamese forces had their own anti-tank weapons, including the M-seventy-two. The records place this equipment in the history of the Central Highlands in nineteen seventy-two. The armored war, too, involved several different forces and histories.
+[matter-of-fact] American and South Vietnamese forces had their own anti-tank weapons, including the M-seventy-two. The records place this equipment in the history of the Central Highlands in nineteen seventy-two. The armored war, too, involved several different forces and histories.
 ```
 
 ### `B16` (`6:18–6:44` · `54` đơn vị lời ≈ `21.9s` · `VO avail=26s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Giọng mở rộng hơn về quy mô hậu cần ("transport, manufacturing and human work"); tạo lực dẫn tò mò cho "One photograph makes that especially clear."
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Texture nhạc rộng, bớt nhịp gõ (`0` âm cơ khí mô phỏng pháo); chuyển thẳng sang `VA-23`.
 ```text
-Artillery brings a very different history into view. American forces used howitzers with roots in the Second World War, and a newer model, the M-one-oh-two, entered the picture in nineteen sixty-six. Behind these machines was an enormous amount of transport, manufacturing and human work. One photograph makes that especially clear.
+[engaging] Artillery brings a very different history into view. American forces used howitzers with roots in the Second World War, and a newer model, the M-one-oh-two, entered the picture in nineteen sixty-six. Behind these machines was an enormous amount of transport, manufacturing and human work. [curious] One photograph makes that especially clear.
 ```
 
 ### `B17` (`6:44–7:17` · `61` đơn vị lời ≈ `24.7s` · `VO avail=31.5s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Đợi đủ `1.5s` lặng nhìn ảnh Biên Hòa `VA-23`, đọc dateline gọn như chú thích ảnh, rồi ấm áp hẳn lên khi nói về những con người đứng bên nòng pháo.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhạc cực thưa + room tone trung tính (`0` tiếng cầu nâng hay âm hiện trường giả).
 ```text
-Bien Hoa, nineteen sixty-nine. Notice how small the men look beside that enormous piece of equipment. It belongs to the history of the M-one-oh-seven self-propelled gun. But the most interesting thing in the picture might be the people. The machine is only part of the story. So is the work needed to keep it in service.
+[thoughtfully] Bien Hoa, nineteen sixty-nine. Notice how small the men look beside that enormous piece of equipment. It belongs to the history of the M-one-oh-seven self-propelled gun. [warmly] But the most interesting thing in the picture might be the people. The machine is only part of the story. [warmly] So is the work needed to keep it in service.
 ```
 
 ### `B18` (`7:17–7:44` · `56` đơn vị lời ≈ `22.7s` · `VO avail=27s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Đưa lại góc nhìn bảo tàng Hà Nội cho `M-forty-six` với tông khách quan, kết câu "Equipment from several industrial traditions..." có lực tổng hợp.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif nâng dần vừa phải (`0` cao trào bạo lực), bắc `L-cut` nhạc lên bầu trời `B19`.
 ```text
-Back in Hanoi, another museum exhibit tells a different part of the artillery story: the Soviet-designed M-forty-six. Vietnamese records place it in the fighting of the late sixties and again in the final phase of the war in nineteen seventy-five. Equipment from several industrial traditions had become part of the same history.
+[conversational] Back in Hanoi, another museum exhibit tells a different part of the artillery story: the Soviet-designed M-forty-six. Vietnamese records place it in the fighting of the late sixties and again in the final phase of the war in nineteen seventy-five. Equipment from several industrial traditions had become part of the same history.
 ```
 
 ### `B19` (`7:44–8:11` · `55` đơn vị lời ≈ `22.3s` · `VO avail=27s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Sáng và thoáng hơn khi lên tầng không; tách rõ `H-twenty-one` (`1961`), `Huey` và `Cobra` (`1967`) để người nghe cảm thấy từng chương riêng.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Mở dải âm thoáng và sáng rộng (`0` tiếng cánh quạt hay mô phỏng bay), nhịp cắt thoáng.
 ```text
-The Huey is one of the familiar images of Vietnam. But the helicopter story began earlier. American transports, including the H-twenty-one, arrived in Saigon in nineteen sixty-one. Then came the familiar Huey and, in nineteen sixty-seven, the Cobra. Put those photographs together and even the helicopter story has several distinct chapters.
+[engaging] The Huey is one of the familiar images of Vietnam. But the helicopter story began earlier. [conversational] American transports, including the H-twenty-one, arrived in Saigon in nineteen sixty-one. Then came the familiar Huey and, in nineteen sixty-seven, the Cobra. Put those photographs together and even the helicopter story has several distinct chapters.
 ```
 
 ### `B20` (`8:11–8:45` · `68` đơn vị lời ≈ `27.6s` · `VO avail=34s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Độ nặng Chiến tranh Lạnh ở mức chừng mực; tương phản rõ `nuclear deterrence` của `B-52` với `SAM-two`, kết trầm chắc câu "left its mark".
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Mở rộng phối khí không gian lớn nhưng vẫn giữ giọng nổi tự nhiên (`0` âm bom/tên lửa, tránh nhạc hùng tráng).
 ```text
-And here is a machine from an entirely different world. The B-fifty-two was originally built for nuclear deterrence. In nineteen sixty-five, its history took a new direction in conventional bombing over Southeast Asia. North Vietnam also introduced the Soviet-designed S-seventy-five air-defense system, known in the West as SAM-two. The wider Cold War had left its mark on Vietnam's military history.
+[curious] And here is a machine from an entirely different world. [measured] The B-fifty-two was originally built for nuclear deterrence. In nineteen sixty-five, its history took a new direction in conventional bombing over Southeast Asia. North Vietnam also introduced the Soviet-designed S-seventy-five air-defense system, known in the West as SAM-two. [reflective] The wider Cold War had left its mark on Vietnam's military history.
 ```
 
 ### `B21` (`8:45–9:01` · `17` đơn vị lời ≈ `6.9s` · `VO avail=16s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** CHỈ `1` CÂU NGẮN: đọc tròn, trang nghiêm, không nhấn bi kịch hóa, để phần còn lại của `16s` cho hình & nhạc tự dẫn sang hồi kết.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Cầu nối âm nhạc thuần túy: motif mở rộng rồi dịu về màu nhạc opening (`0` tranh luận số liệu).
 ```text
-By December nineteen seventy-two, bombers and air defenses were central to the fighting over North Vietnam.
+[solemnly] By December nineteen seventy-two, bombers and air defenses were central to the fighting over North Vietnam.
 ```
 
 ### `B22` (`9:01–9:28` · `51` đơn vị lời ≈ `20.7s` · `VO avail=27s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Callback trọn vòng tròn: nhịp mở bình thản ở `forties -> sixties -> nuclear age`, dừng rất khẽ trước câu kết "start to look a little different." như một cái gật đầu.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif opening quay lại với phối khí đầy đặn ấm áp; giữ khoảng nhìn sau câu cuối và chảy tiếp sang `B23` không cắt nhạc.
 ```text
-A design from the forties, a Vietnamese workshop in the sixties, and aircraft conceived for the nuclear age. They all belong in the same history. The Vietnam War never had just one generation of military equipment. And once you notice that, those familiar old photographs start to look a little different.
+[reflective] A design from the forties, a Vietnamese workshop in the sixties, and aircraft conceived for the nuclear age. They all belong in the same history. The Vietnam War never had just one generation of military equipment. [warmly] And once you notice that, those familiar old photographs start to look a little different.
 ```
 
-B23 (`9:28 – 9:53`): VO=N/A.
+### `B23` (`9:28 – 9:53` · `25s` · `VO=N/A`)
+- **Âm thanh nền (`Mix`):** Motif mở đầu giải quyết tự nhiên qua `~10 s` thẻ `Selected Sources` và `~15 s` `End Screen` native; không cắt nhạc hay fade đột ngột.
 
 ---
 
@@ -281,9 +337,9 @@ B23 (`9:28 – 9:53`): VO=N/A.
 
 | Hạng mục | Kết quả |
 | :--- | :--- |
-| Calculated | 1,140 đơn vị lời / 94 câu, khoảng 462.2s @ 148 WPM; 4.8s hold trước lời, 25s cuối phi thoại, 101.0s còn lại cho nhịp hình/nhạc. Tổng cửa sổ ứng viên 9:53 (`593 s`). |
-| Proxy voice | Unmeasured — chỉ dùng WPM tham chiếu cũ (`Chuck Miller` `148 WPM`). |
-| Configured voice | Pending Owner TTS (`94` tệp `T01..T94`). |
+| Calculated | `1,140` đơn vị lời / `94` câu, khoảng `462.2 s` @ `148 WPM`; `4.8 s` hold trước lời, `25.0 s` cuối phi thoại, `101.0 s` còn lại cho nhịp hình/nhạc. Tổng cửa sổ ứng viên `9:53` (`593 s`). |
+| Proxy voice | Unmeasured — dùng WPM tham chiếu từ tập trước (`Chuck Miller` `148 WPM`). |
+| Configured voice | Pending Owner TTS (`94` tệp `T01..T94` vào `assets/audio/`). |
 | Listening review | Pending; chạy bàn đọc `1x` có nhạc tạm và nghe mạch nối từng chặng trước khi chốt `QG-5 PASS`. |
 
 **Bàn giao:** Đã đối khớp `long/04 v1.2` (`9:53`) & kiểm chứng cứ với `02_SOURCE_DOSSIER.md` (`46` tệp `MANIFEST.md`). Giữ nguyên quy tắc không `retime` giọng vừa timecode — sau khi Owner chạy bàn đọc `1x` có nhạc tạm & sinh audio take thật, đồng bộ `06_STORYBOARD` và `timeline.json` theo thời lượng đo thực tế rồi mới chốt `🟢 Pass (QG-5)`. Không tự ghi `QG-5 PASS`.
