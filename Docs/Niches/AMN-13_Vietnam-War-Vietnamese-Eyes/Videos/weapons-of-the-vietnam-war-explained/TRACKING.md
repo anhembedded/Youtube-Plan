@@ -24,7 +24,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.2`: `94/94` TTS đo thật `433.28s`; `1x` chuyển `HG-2`) | 🟢 PASS (`06 v3.0`: tích hợp `D-216` + `VP-037` + dựng thử `VP-038`) | ⚪ Chờ Owner xem [`acceptance.html#footage-integration`](long/en/art-direction-review/acceptance.html#footage-integration) để mở `QG-7` | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.3`: `95/95` TTS đo thật `442.96 s` gồm `T95` outro) | 🟢 PASS (`06 v3.0` + `06b v2.1`: `BGM-23..26` & `SFX-51..52` + `T95` outro; `VP-038` đã duyệt) | ⚪ Sẵn sàng mở `QG-7` | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | 🟢 PASS (`05` `153` từ đọc / `05b` `T01..T12`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*

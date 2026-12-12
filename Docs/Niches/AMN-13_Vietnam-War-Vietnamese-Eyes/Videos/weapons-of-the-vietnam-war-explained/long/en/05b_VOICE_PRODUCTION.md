@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12
-- **Trạng thái:** 🟢 Measured (`94/94` tệp `T01..T94` **`Eleven v4` (`Chuck Miller`)** đã nhập về `assets/audio/` và kiểm giải mã sạch) — `1,140` đơn vị lời, `94` câu, tổng thoại thô **`433.28 s` (`7.22 m`)**, tổng dung lượng `8.24 MiB` (`D-028`), raw loudness `-30.7` đến `-18.1 LUFS` (trung bình `-24.7 LUFS`), peak tối đa `-1.2 dBFS`; còn chờ nghe kiểm `1x` trên bản ghép Tầng 6 / `HG-2`.
+- **Trạng thái:** 🟢 Measured (`95/95` tệp `T01..T95` **`Eleven v4` (`Chuck Miller`)** đã nhập về `assets/audio/` và kiểm giải mã sạch) — `1,164` đơn vị lời, `95` câu (`T01..T94` của Owner + `T95` outro `9.68 s` gen qua ElevenLabs MCP Flow `Zx5ATbivRmjaTL8FQLhV` theo Phương án 2 Owner duyệt `2026-12-13`), tổng thoại thô **`442.96 s` (`7.38 m`)**, tổng dung lượng `8.41 MiB` (`D-028`), raw loudness `-30.7` đến `-18.1 LUFS` (trung bình **`-24.7 LUFS`**), peak tối đa `-1.2 dBFS`; còn chờ nghe kiểm `1x` trên bản dựng Tầng 8 / `HG-2`.
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, tái xác minh `2026-12-12`)
 
 ---
@@ -67,7 +67,7 @@
 | `B10` | `1.0 s` | Motif mới thưa, có khoảng nhìn so sánh `VA-08` vs `VA-07/41`; không stinger giật gân. |
 | `B14` | `0.5 s` | Nhạc hạ nhẹ trên `VA-32` -> `VA-14`, không dùng hit để nhấn khí tài; nhịp thở ngắn trước `B15`. |
 | `B17` | `1.5 s` | Khoảng lặng quan sát bức ảnh Biên Hòa `1969` (`VA-23`); nhạc thưa + ambience trung tính (`0` giả âm hiện trường). |
-| `B23` | `25.0 s` (`VO=N/A`) | `10 s` thẻ `Selected Sources` sạch $\rightarrow$ `15 s` `End Screen` native tách biệt, nhạc kết resolve tự nhiên. |
+| `B23` | `25.0 s` (`VO=9.68 s` ở `S54`) | `10 s` thẻ `Selected Sources` sạch $\rightarrow$ `15 s` `End Screen` native kèm `T95` outro `8:32–8:41.7` trên nhạc kết `BGM-11`. |
 
 ## 3b. Danh mục Một tệp mỗi câu (`D-212` — `T01..T94`)
 
@@ -167,6 +167,7 @@
 | `T92` | `B22` | Narrator | They all belong in the same history. | `T92_narrator_b22_02.mp3` | Giữ tông chung của `B22` |
 | `T93` | `B22` | Narrator | The Vietnam War never had just one generation of military equipment. | `T93_narrator_b22_03.mp3` | Giữ tông chung của `B22` |
 | `T94` | `B22` | Narrator | And once you notice that, those familiar old photographs start to look a little different. | `T94_narrator_b22_04.mp3` | Chậm lại nhẹ, kết trọn tự nhiên |
+| `T95` | `B23` | Narrator | From the weapons to the campaigns they shaped. Next in the series, we explore the Vietnam War through its major battles, its helicopters, and its armor. | `T95_narrator_b23_01.mp3` | Outro ấm áp dẫn sang hướng các tập kế tiếp trên End Screen |
 
 ---
 
@@ -638,8 +639,13 @@
 [warmly] And once you notice that, those familiar old photographs start to look a little different.
 ```
 
-### `B23` (`9:28 – 9:53` · `25s` · `VO=N/A`)
-- **Âm thanh nền (`Mix`):** Motif mở đầu giải quyết tự nhiên qua `~10 s` thẻ `Selected Sources` và `~15 s` `End Screen` native; không cắt nhạc hay fade đột ngột.
+### `B23` (`8:21 – 8:46` · `24` đơn vị lời ≈ `9.68 s` đo thật · `VO avail=15s` tại `S54`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Nhịp ấm, mời mở, khép gọn gàng sang thẻ video gợi ý trên màn hình End Screen (`S54`, `8:32.0–8:41.68`).
+- **Âm thanh nền (`Mix`):** `BGM-11` chạy êm qua `10 s` `Selected Sources`, lùi nhẹ `-15 dB` dưới `T95` rồi nở nhẹ và fade tắt hẳn trong `4.3 s` cuối.
+**`T95`** -> `T95_narrator_b23_01.mp3` *(Outro ấm áp giới thiệu hướng series trên End Screen)*
+```text
+[warmly] From the weapons to the campaigns they shaped. Next in the series, we explore the Vietnam War through its major battles, its helicopters, and its armor.
+```
 
 ---
 
@@ -649,7 +655,7 @@
 | :--- | :--- |
 | Calculated | `1,140` đơn vị lời / `94` câu, khoảng `462.2 s` @ `148 WPM`; `4.8 s` hold trước lời, `25.0 s` cuối phi thoại, `101.0 s` còn lại cho nhịp hình/nhạc. Tổng cửa sổ ứng viên `9:53` (`593 s`). |
 | Proxy voice | Unmeasured — dùng WPM tham chiếu từ tập trước (`Chuck Miller` `148 WPM`) ở bước chuẩn bị trước TTS. |
-| Configured voice | 🟢 **Measured (`94/94` tệp `T01_narrator_b01_01.mp3`..`T94_narrator_b22_04.mp3` trong [`assets/audio/`](../../assets/audio/)):** Tổng thời lượng thoại thô **`433.28 s` (`7.22 m`)** (`Effective_WPM = 157.9` thô; dự kiến `~465 s` / `~147 WPM` sau khi chèn khoảng nghỉ giữa câu theo `D-212`), tổng dung lượng **`8.24 MiB`** (tất cả `< 50 MiB`), kiểm giải mã `ffmpeg -xerror`: **`0` lỗi (`94/94`)**, loudness thô `-30.7` đến `-18.1 LUFS` (trung bình **`-24.7 LUFS`**), True Peak tối đa **`-1.2 dBFS`**. Toàn bộ `22/22` beat thoại (`B01` `15.84s`, `B02` `25.28s`, `B03` `26.96s`, `B04` `17.12s`, `B05` `19.76s`, `B06` `18.96s`, `B07` `18.72s`, `B08` `19.12s`, `B09` `18.16s`, `B10` `15.52s`, `B11` `25.36s`, `B12` `15.60s`, `B13` `27.44s`, `B14` `18.48s`, `B15` `16.08s`, `B16` `21.20s`, `B17` `19.68s`, `B18` `19.68s`, `B19` `22.40s`, `B20` `25.28s`, `B21` `6.80s`, `B22` `19.84s`) đều lọt gọn dưới ngân sách `VO avail` mà không phải retime giọng. |
+| Configured voice | 🟢 **Measured (`95/95` tệp `T01_narrator_b01_01.mp3`..`T95_narrator_b23_01.mp3` trong [`assets/audio/`](../../assets/audio/)):** Tổng thời lượng thoại thô **`442.96 s` (`7.38 m`)** (`T01..T94` = `433.28 s` + `T95` = `9.68 s`, `-24.1 LUFS`, Peak `-6.7 dBFS`), tổng dung lượng **`8.41 MiB`** (tất cả `< 50 MiB`), kiểm giải mã `ffmpeg -xerror`: **`0` lỗi (`95/95`)**, loudness thô `-30.7` đến `-18.1 LUFS` (trung bình **`-24.7 LUFS`**), True Peak tối đa **`-1.2 dBFS`**. Toàn bộ `23/23` beat (`B01..B22` + `B23` `9.68 s` trong `15 s` `S54`) đều lọt gọn dưới ngân sách `VO avail` mà không phải retime giọng. |
 | Listening review | 🟡 Carried to Layer 6 moving preview & 🔴 `HG-2` / `QG-7`: kỹ thuật viên đã kiểm file sạch & thời lượng từng câu qua `ffprobe`/`ffmpeg`; phần nghe kiểm `1x` diễn xuất và mạch nối trên timeline ghép nhạc thật giao kèm bản xem thử chuyển động `60–90 s` ở Tầng 6 cho `QG-7` & Owner duyệt tại `HG-2`. |
 
 **Bàn giao:** Đã hoàn tất kiểm đếm `94/94` tệp TTS thật (`433.28 s` thô) và đối khớp `long/04 v1.2` (`9:53`) + `02_SOURCE_DOSSIER.md` (`46` tệp `MANIFEST.md`). Giữ nguyên nguyên tắc không `retime` hay tăng/giảm tốc độ file giọng; sử dụng đúng độ dài đo thực tế của từng tệp `T01..T94` và khoảng nghỉ tính bằng giây (`D-212`) để khóa `06_VISUAL_STORYBOARD.md` và `06b_AUDIO_DESIGN.md`.

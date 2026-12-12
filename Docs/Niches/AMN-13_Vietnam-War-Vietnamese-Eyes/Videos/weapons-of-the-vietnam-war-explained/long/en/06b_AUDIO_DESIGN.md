@@ -4,7 +4,7 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** The Weapons of the Vietnam War Explained (`weapons-of-the-vietnam-war-explained`)
 - **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:46 / 526 s)` · Ngôn ngữ nguồn: Tiếng Anh (`Track EN`, `Chuck Miller`, `Eleven v4`, `94/94` tệp `D-212` = `433.28 s` thoại thô). Cập nhật theo **`DIRECTOR REVIEW — Layer 6 Creative Revision` + `D-216 Archival Footage Integration`** (`2026-12-12`): chuyển trọng tâm âm nhạc từ tài liệu quân sự trầm buồn sang **Historical Adventure & Discovery**, rút bỏ `67 s` khoảng trống độn thừa, thiết kế bộ nhạc mới **`BGM-23..26`** kèm **`SFX-51..52`**, và quy định **tắt hoàn toàn âm thanh gốc / không lồng tiếng súng-trực thăng giả trên `13` clip `VF-02..VF-13`** (`[BAN-06]`).
+- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:46 / 526 s)` · Ngôn ngữ nguồn: Tiếng Anh (`Track EN`, `Chuck Miller`, `Eleven v4`, `95/95` tệp `D-212` = `442.96 s` thoại thô gồm `T95` outro `9.68 s`). Cập nhật theo **`DIRECTOR REVIEW — Layer 6 Creative Revision` + `D-216 Archival Footage Integration`** (`2026-12-12/13`): chuyển trọng tâm âm nhạc từ tài liệu quân sự trầm buồn sang **Historical Adventure & Discovery**, rút bỏ `67 s` khoảng trống độn thừa, thiết kế & tạo đủ **`BGM-23..26`** kèm **`SFX-51..52`**, và quy định **tắt hoàn toàn âm thanh gốc / không lồng tiếng súng-trực thăng giả trên `13` clip `VF-02..VF-13`** (`[BAN-06]`).
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) `v3.0`)
@@ -29,7 +29,7 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Giọng và cơ sở đo thật:** Sử dụng nguyên vẹn **`94/94` tệp MP3 `Chuck Miller` (`Eleven v4`)** tại `assets/audio/T01_narrator_b01_01.mp3`..`T94_narrator_b22_04.mp3` (`433.28 s` thoại thô, `8.24 MiB`, `0` lỗi giải mã `ffmpeg`, loudness thô avg `-24.7 LUFS`, peak max `-1.2 dBFS`). Không sửa chữ hay retime giọng; sắp xếp lại khoảng nghỉ giây `D-212` từ `9:53` xuống nhịp tự nhiên **`8:46` (`526 s`)** (`433.28 s` thoại + `34.2 s` nghỉ tự nhiên giữa câu + `33.52 s` khoảng thở hình có chủ đích + `25 s` `B23`).
+- **Giọng và cơ sở đo thật:** Sử dụng nguyên vẹn **`95/95` tệp MP3 `Chuck Miller` (`Eleven v4`)** tại `assets/audio/T01_narrator_b01_01.mp3`..`T95_narrator_b23_01.mp3` (`442.96 s` thoại thô, `8.41 MiB`, `0` lỗi giải mã `ffmpeg`, loudness thô avg `-24.7 LUFS`, peak max `-1.2 dBFS`). Không sửa chữ hay retime giọng; tổng thời lượng giữ nguyên **`8:46` (`526 s`)** với `T95` (`9.68 s`) đặt gọn tại `8:32.0–8:41.68` trên End Screen `S54`.
 - **Ducking (`pack.json` `bed_below_db` / `D-135`, `D-138`):** Lời bình chuẩn hóa **`-14.2 LUFS`**; sau phản hồi nghe kiểm của Owner (`2026-12-13`: tăng nhạc thêm `+6 dB`), nhạc nền lùi **`-13 dB` đến `-20 dB`** dưới VO khi đang đọc (`D-138`) và mở dần lên **`-9 dBFS` đến `-14 dBFS`** ở các khoảng thở hình/nhạc (`B17`, `B21`, `B22` cuối, `B23`) trong ngưỡng true peak `<= -2.0 dBTP`.
 
 ### Lớp 2: Nhạc nền, Độ liền mạch & Bảng Phân bổ (`BGM Track & Reset Plan`)
@@ -43,7 +43,7 @@
 | `4:28 - 6:47` | `SEQ-04` (`B13..B15`) + `SEQ-05` (`B16..B18`) | **`BGM-25`** *(đã tạo — Industrial Tonnage & Gravity)* | Fallback kho: `BGM-19` (`take2`) | Trọng lượng sắt thép thiết giáp & pháo binh; **cắt toàn bộ tầng bass tại `B17` (`1.5 s` im)** chừa piano/room tone cho con người Biên Hòa | `-10 dBFS` | **`-13 dB`** | Tilt lên trời `S42` nối **`SFX-52` + `L-cut` sang `BGM-26`** ở `6:45` |
 | `6:47 - 7:56` | `SEQ-06` (`B19..B21` — *War in the Sky*) | **`BGM-26`** *(đã tạo — Airborne Wonder & Horizon Swell)* | Fallback kho: `BGM-05` | Không gian rộng mở cho 3 thế hệ trực thăng & `B-52`; **nở cao trào cảm xúc ở `8.9 s` không lời của `B21`** | `-9 dBFS` (`B21`) | **`-13 dB`** | Giải quyết thẳng về motif mở `BGM-23` tại `7:56` |
 | `7:56 - 8:21` | `SEQ-07` (`B22` — Collection Callback) | **`BGM-23`** *(đã tạo — Warm Theme Reprise)* | Fallback kho: `BGM-21a` | Đóng vòng tròn hình–nhạc từ thế hệ 40s–60s–Hạt nhân sang hồi ức `VA-50` (`3.2 s` ngắm cuối) | `-12 dBFS` | **`-14 dB`** | Nối không đứt sang `BGM-11` lúc `8:21` |
-| `8:21 - 8:46` | `SEQ-07` (`B23` — Selected Sources & End Screen) | **`BGM-11`** (`BGM-11_reflective-end.mp3`, **đã có trong kho**) | — (`có sẵn`) | Hợp âm mở điềm tĩnh dưới `10 s` nguồn + `15 s` màn kết YouTube (`0` giọng đọc) | `-12 dBFS` -> fade | `N/A` | Fade out mượt `3.5 s` cuối về `-inf` lúc `8:46` |
+| `8:21 - 8:46` | `SEQ-07` (`B23` — Selected Sources & End Screen + Outro `T95`) | **`BGM-11`** (`BGM-11_reflective-end.mp3`, **đã có trong kho**) | — (`có sẵn`) | Hợp âm mở điềm tĩnh dưới `10 s` nguồn + lùi `-15 dB` dưới câu outro `T95` (`8:32–8:41.7`) + `4.3 s` kết màn YouTube | `-12 dBFS` -> fade | **`-15 dB`** (lúc đọc `T95`) | Fade out mượt `4.3 s` cuối về `-inf` lúc `8:46` |
 
 ### Lớp 3: Âm thanh Môi trường & Room Tone (Ambience / Room Tone Bed)
 <!-- REQUIRED: AMBIENCE_TABLE -->
@@ -84,6 +84,6 @@
 <!-- REQUIRED: MASTERING_SPECS_TABLE -->
 | Kênh | Kế hoạch và đơn vị | Kiểm tra cần làm | Kết quả đo / nghe hiện có |
 | :--- | :--- | :--- | :--- |
-| Giọng đọc (`VO`) | Đích **`-14.2 LUFS`** (`±1.0 LU`), `Peak <= -1.5 dBTP`, giữ nguyên `94/94` tệp `D-212` tốc độ thật | Nghe kiểm `1x` toàn tập với nhạc mới ở 🔴 `HG-2` trước Tầng 8 | Đã kiểm sạch `94/94` (`433.28 s`, avg `-24.7 LUFS`, `0` lỗi giải mã) |
+| Giọng đọc (`VO`) | Đích **`-14.2 LUFS`** (`±1.0 LU`), `Peak <= -1.5 dBTP`, giữ nguyên `95/95` tệp `D-212` tốc độ thật | Nghe kiểm `1x` toàn tập với nhạc mới ở 🔴 `HG-2` trước Tầng 8 | Đã kiểm sạch `95/95` (`442.96 s`, avg `-24.7 LUFS`, `0` lỗi giải mã) |
 | Nhạc & Hiệu ứng (`BGM/SFX`) | `BGM-23..26` & `SFX-51..52` *(đã tạo trong kho)* + `BGM-10/11` tăng **`+6 dB`** lùi `-13` đến `-20 dB` dưới VO (`D-138`); cầu `B21` `-9 dBFS` (hoặc giữ peak `<= -2.0 dBTP`); `SFX-25 -36 dBFS` | So sánh tương phản giữa **tò mò (`B01/B06/B10`) -> nghiêm (`B09`) -> con người (`B17`) -> bầu trời (`B21`)** | `6/6` tệp mới (`48 kHz`) + kho fallback đạt chuẩn `check_stock` |
 | Tổng thể xuất bản | **`-14.0 LUFS (±1.0 LUFS)`** (`pack.json`: `-14.2 LUFS`), **`True Peak <= -1.0 dBTP`** (`-2.0 dBTP`) | Tầng 8 đo qua `video-sound` + `ffmpeg ebur128` + Owner nghe loa điện thoại 🔴 `HG-3` | Preview thử nghiệm `B10–B13` đạt stereo **`-14.6 LUFS / -1.6 dBFS TP`** |

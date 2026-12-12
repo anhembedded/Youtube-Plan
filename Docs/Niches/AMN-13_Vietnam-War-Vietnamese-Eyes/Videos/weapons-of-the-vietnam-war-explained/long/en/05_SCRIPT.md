@@ -9,7 +9,7 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (`Source Language`, `Baseline EN`) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.0 (46 tệp MANIFEST), 03 v1.3 (HG-1 LOCKED), 04 v1.2 (QG-4 PASS reverse-synced 9:53)` · `LAST_VALIDATED: 2026-12-12 (v1.2 TTS 94/94 đo kiểm thực tế 433.28s thô; Owner chỉ định đi tiếp sang Tầng 6)`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.3` (`2026-12-13`: bổ sung `1` câu outro + gợi ý hướng series `T95` tại `B23` theo chọn lựa Phương án 2 của Owner) · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.1 (46 ảnh + 13 clip VF-02..13), 03 v1.3 (HG-1 LOCKED), 04 v1.3 (8:46)` · `LAST_VALIDATED: 2026-12-13 (TTS 95/95 đo kiểm thực tế 442.96 s thô)`
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** 🟢 Pass (QG-5) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
@@ -209,14 +209,15 @@ Cho phép cắt trực tiếp khi hình mới đã đủ rõ; không cần nói 
 - **Lời dẫn (Narration):**
   > A design from the forties, a Vietnamese workshop in the sixties, and aircraft conceived for the nuclear age. `[F-05, F-15]` They all belong in the same history. `[I-01]` The Vietnam War never had just one generation of military equipment. `[I-01]` And once you notice that, those familiar old photographs start to look a little different.
 
-#### Beat `B23` (`9:28 - 9:53` · `25s`: `VO=N/A`) — Selected Sources & End Screen
-- **Tín hiệu hình ảnh (Visual Cue):** 10s thẻ nguồn công khai gọn, chia cấp hoặc 2 trạng thái nếu cần đọc; chỉ nguồn thực sự dùng, có định danh và Episode Research Notes. Sau đó 15s End Screen native, giữ vùng sạch cho Subscribe/video đã công khai; không nhồi nguồn và CTA cùng khung.
-- **Tín hiệu âm thanh (Audio Cue):** motif kết tiếp tục từ B22, resolve tự nhiên; không fade đột ngột.
-- **Lời dẫn (Narration):** Không có lời.
+#### Beat `B23` (`8:21 - 8:46` · `25s`: `non_vo=15.32s`, `VO=9.68s`) — Selected Sources & End Screen (Outro)
+- **Tín hiệu hình ảnh (Visual Cue):** 10s thẻ nguồn công khai gọn (`S53`), chỉ nguồn thực sự dùng gồm `13` clip `PD/CC BY` và Episode Research Notes. Sau đó 15s End Screen native (`S54`), giữ vùng phải sạch cho Subscribe/thẻ video và dời dòng credit ảnh nền khỏi vùng phụ đề đáy `y=0.89`.
+- **Tín hiệu âm thanh (Audio Cue):** `BGM-11` êm qua `S53`, lùi nhẹ dưới câu outro `T95` (`8:32–8:41.7`) rồi mở nhẹ và fade out `4.3 s` cuối về `-inf`.
+- **Lời dẫn (Narration):**
+  > From the weapons to the campaigns they shaped. Next in the series, we explore the Vietnam War through its major battles, its helicopters, and its armor. `[D-215]`
 
 ---
 
-**Bàn giao phần kết và nguồn (`QG-5 -> QG-6`):** giữ CTA chữ theo CH-9/03_STYLE_GUIDE, ghi công đầy đủ trong mô tả/Research Notes; không hứa tập chưa công khai.
+**Bàn giao phần kết và nguồn (`QG-5 -> QG-6`):** giữ CTA chữ theo CH-9/03_STYLE_GUIDE, ghi công đầy đủ trong mô tả/Research Notes; câu `T95` giới thiệu hướng các chủ đề tiếp theo trong series `D-215` theo đúng phê duyệt Phương án 2 của Owner (`2026-12-13`, vẫn giữ `0` ngày hẹn hay chữ *"coming soon"* trên màn hình).
 
 ## 2b. Kiểm toán Giả định Khán giả & Độ chuẩn Chứng cứ (`AA-01..24`)
 
@@ -227,7 +228,7 @@ Cho phép cắt trực tiếp khi hình mới đã đủ rõ; không cần nói 
 | AA-08/18 | B03/09/17/18 | Giữ mẫu `21/30` có giới hạn; bỏ thống kê không phục vụ câu chuyện. Toàn bộ claim khôi phục đã khớp `F-03/05/08/10/12/15`. |
 | AA-11 | B04/05/21 | Không giả định toàn bộ người xem biết một biểu tượng; giữ `G-1`; `H-01` chuyển vào `Research Notes`. |
 | AA-22/23 | B01..22 | Đã nhập `VO_HANDOFF v1.2` vào `05b` (`T01..T94`), `reverse-sync 04 v1.2` (`9:53`) và đạt parity `0` mismatch (`1,140` đơn vị lời / `462.2s` @ `148 WPM`); chờ audio thật. |
-| AA-24 | B23 | Tách `10s` nguồn và `15s` End Screen, kiểm đọc trên mobile; không hứa tập chưa công khai. |
+| AA-24 | B23 | Tách `10s` nguồn và `15s` End Screen, kiểm đọc trên mobile; bổ sung `1` câu outro `T95` gợi ý hướng series (`D-215`) theo chốt Phương án 2 của Owner (`2026-12-13`), không ghi *"coming soon"*. |
 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
