@@ -663,7 +663,7 @@
           "sound": "../../../../../../../../Resources/Audio/BGM/BGM-25_industrial-weight-calm-tension.mp3",
           "start": 19.0,
           "end": 67.0,
-          "below_voice_db": 16,
+          "below_voice_db": 12,
           "fade_in": 0.4,
           "fade_out": 0.6,
           "loop": true
