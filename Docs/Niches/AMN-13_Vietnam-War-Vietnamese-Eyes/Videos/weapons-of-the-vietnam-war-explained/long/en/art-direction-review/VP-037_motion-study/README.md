@@ -15,7 +15,7 @@
 
 Các nhóm chuyển động dùng layer compositing, group, parent/child, keyframe và Document Highlight của Vidkit. PNG hồ sơ chứa đồ họa và chữ biên tập, với khung tách riêng để reveal.
 
-Vidkit dựng hình, xếp 34 tệp thoại sẵn có, gắn cue và trộn fallback. FFmpeg đóng gói các đoạn MP4 với phụ đề A, không highlight từng từ. Vòng này các nhóm giấy dùng đồ họa tự dựng. Quyền dùng AI gen UI cho đồ họa đã được Owner cấp, còn hiện vật vẫn lấy từ manifest.
+Vidkit dựng hình, xếp 34 tệp thoại sẵn có, gắn cue và trộn fallback. FFmpeg đóng gói các đoạn MP4 với phụ đề A, không highlight từng từ. Vòng sửa UI dùng ba [asset ImageGen gốc](AI-UI.md) cho nền giấy, vải và ánh sáng. Hiện vật vẫn lấy từ manifest. Bộ khung và ảnh trước khi sửa UI có thể đối chiếu tại [mục trước và sau](../acceptance.html#ai-ui).
 
 So với bản mốc, bản thử 73 giây giữ điểm đầu và cuối. Ranh giới bên trong S25–S29 theo câu. Trích đoạn S45–S47 dời cú cắt S45/S46 một giây để giữ trọn hai câu T83–84. Không đổi tốc độ hay nội dung MP3.
 

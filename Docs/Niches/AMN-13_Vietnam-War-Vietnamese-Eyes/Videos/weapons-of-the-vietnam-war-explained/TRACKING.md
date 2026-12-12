@@ -70,3 +70,5 @@
 [TASK-027](../../../../../Tasks/backlog/TASK-027_amn13-ep01-art-direction.md) đã dựng 18 khung tĩnh trên S03, S06, S27, S29, S46 và S51. [Trang đối chiếu](long/en/art-direction-review/index.html) mở cùng sáu khung mốc v2.0. Owner đã chọn C cho S03/S06, A cho S27/S51, B cho S29/S46 và ảnh tràn khung cho tư liệu tự kể chuyện. Gói QG-6 v2.0 vẫn là mốc lịch sử. QG-7 và HG-2 còn chờ.
 
 [TASK-028](../../../../../Tasks/backlog/TASK-028_amn13-ep01-hybrid-motion-pilot.md) trình bốn trích đoạn dựng từ timeline Vidkit, kèm [mục so sánh với bảy mẫu Owner](long/en/art-direction-review/acceptance.html#owner-references). Chờ Owner xem ở 1× và duyệt mỹ thuật trước khi đưa vào gói Tầng 6 của toàn tập.
+
+Bổ sung ba [asset UI ImageGen](long/en/art-direction-review/VP-037_motion-study/AI-UI.md) theo phản hồi Owner. [Mục trước và sau](long/en/art-direction-review/acceptance.html#ai-ui) đối chiếu S03, S27 và S29. Bản dùng UI ImageGen đang chờ nghiệm thu mỹ thuật chuyển động.

@@ -93,3 +93,5 @@ Owner chọn C cho S03/S06, A cho S27/S51, B cho S29/S46 và Full-frame Document
 ## Notes
 
 [Trang nghiệm thu](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/art-direction-review/acceptance.html) có bốn trích đoạn và mục so riêng theo từng mẫu. Hai ảnh thử matte có hụt chi tiết nên dùng ảnh gốc trong đoạn trình. Owner duyệt mỹ thuật sau khi xem. Storyboard toàn tập v2.0 còn nguyên làm mốc trước khi cập nhật Tầng 6.
+
+Theo phản hồi Owner, đã bổ sung ba asset UI ImageGen và mục so trước/sau vào [trang nghiệm thu](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/art-direction-review/acceptance.html#ai-ui).

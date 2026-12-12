@@ -2,7 +2,7 @@
   "schema": "timeline/1",
   "pictures": {
     "VA-300": {
-      "file": "plates/opening-paper.jpg"
+      "file": "ai-ui/editorial-opening-v2.jpg"
     },
     "VA-301": {
       "file": "plates/opening-museum-print.png"
@@ -14,7 +14,7 @@
       "file": "plates/opening-source-label.png"
     },
     "VA-304": {
-      "file": "plates/material-paper.jpg"
+      "file": "ai-ui/editorial-materials-v2.jpg"
     },
     "VA-305": {
       "file": "plates/material-m14.png"
@@ -23,19 +23,19 @@
       "file": "plates/material-m16.png"
     },
     "VA-307": {
-      "file": "plates/lineage-paper.jpg"
+      "file": "ai-ui/archival-lineage-v2.jpg"
     },
     "VA-308": {
-      "file": "plates/lineage-ppsh41.png"
+      "file": "ai-ui/lineage-ppsh41-ai-paper-v2.png"
     },
     "VA-309": {
-      "file": "plates/lineage-type50.png"
+      "file": "ai-ui/lineage-type50-ai-paper-v2.png"
     },
     "VA-310": {
-      "file": "plates/lineage-z1.png"
+      "file": "ai-ui/lineage-z1-ai-paper-v2.png"
     },
     "VA-311": {
-      "file": "plates/lineage-french.png"
+      "file": "ai-ui/lineage-french-ai-paper-v2.png"
     },
     "VA-312": {
       "file": "plates/lineage-arrow-origin.png"
@@ -56,7 +56,7 @@
       "file": "plates/dia-67a-excerpt.png"
     },
     "VA-318": {
-      "file": "plates/exhibition-stage.jpg"
+      "file": "ai-ui/gallery-exhibition-v2.jpg"
     },
     "VA-319": {
       "file": "plates/exhibition-original.png"
@@ -83,7 +83,7 @@
       "file": "plates/recap-coburg.jpg"
     },
     "VA-327": {
-      "file": "plates/recap-paper.jpg"
+      "file": "ai-ui/archival-recap-v2.jpg"
     },
     "VA-328": {
       "file": "plates/recap-ppsh41.png"
@@ -761,6 +761,118 @@
                 ]
               }
             ]
+          }
+        },
+        {
+          "id": "ui-disclosure-S03",
+          "start": 7,
+          "end": 13,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "ui-disclosure-S06",
+          "start": 26,
+          "end": 35,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "ui-disclosure-S25",
+          "start": 65,
+          "end": 72.75,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "ui-disclosure-S26",
+          "start": 72.75,
+          "end": 84.95,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "ui-disclosure-S27",
+          "start": 84.95,
+          "end": 93,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "ui-disclosure-S29",
+          "start": 98.25,
+          "end": 111,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "ui-disclosure-S51",
+          "start": 149,
+          "end": 160,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
           }
         }
       ]

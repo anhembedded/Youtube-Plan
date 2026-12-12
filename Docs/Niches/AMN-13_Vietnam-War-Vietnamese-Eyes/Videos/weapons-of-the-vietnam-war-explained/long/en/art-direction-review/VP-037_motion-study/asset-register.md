@@ -4,25 +4,25 @@
 
 | ID | Tệp | Source | Licence | Date |
 | --- | --- | --- | --- | --- |
-| VA-300 | `plates/opening-paper.jpg` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
+| VA-300 | `ai-ui/editorial-opening-v2.jpg` | Built-in ImageGen UI and EP-01 editorial typography | Project original | 2026-12-12 |
 | VA-301 | `plates/opening-museum-print.png` | VA-39, Balon Greyjoy, original museum photo on mount | CC0 | 2026-12-12 |
 | VA-302 | `plates/opening-title.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-303 | `plates/opening-source-label.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
-| VA-304 | `plates/material-paper.jpg` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
+| VA-304 | `ai-ui/editorial-materials-v2.jpg` | Built-in ImageGen UI and EP-01 editorial typography | Project original | 2026-12-12 |
 | VA-305 | `plates/material-m14.png` | VA-25, Armémuseum, locked lower crop | CC BY-SA 4.0 | 2026-12-12 |
 | VA-306 | `plates/material-m16.png` | VA-26, Joe Loong, locked horizontal row | CC BY-SA 2.0 | 2026-12-12 |
-| VA-307 | `plates/lineage-paper.jpg` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
-| VA-308 | `plates/lineage-ppsh41.png` | VA-08 and SOURCE_DOSSIER F-05 | CC0, project captions | 2026-12-12 |
-| VA-309 | `plates/lineage-type50.png` | SOURCE_DOSSIER F-05 | Project original | 2026-12-12 |
-| VA-310 | `plates/lineage-z1.png` | VA-07, contained; SOURCE_DOSSIER F-05 | Public domain, project captions | 2026-12-12 |
-| VA-311 | `plates/lineage-french.png` | SOURCE_DOSSIER F-05 | Project original | 2026-12-12 |
+| VA-307 | `ai-ui/archival-lineage-v2.jpg` | Built-in ImageGen UI and EP-01 editorial typography | Project original | 2026-12-12 |
+| VA-308 | `ai-ui/lineage-ppsh41-ai-paper-v2.png` | VA-08 and SOURCE_DOSSIER F-05, ImageGen UI paper | CC0, project captions | 2026-12-12 |
+| VA-309 | `ai-ui/lineage-type50-ai-paper-v2.png` | SOURCE_DOSSIER F-05, ImageGen UI paper | Project original | 2026-12-12 |
+| VA-310 | `ai-ui/lineage-z1-ai-paper-v2.png` | VA-07, contained; SOURCE_DOSSIER F-05, ImageGen UI paper | Public domain, project captions | 2026-12-12 |
+| VA-311 | `ai-ui/lineage-french-ai-paper-v2.png` | SOURCE_DOSSIER F-05, ImageGen UI paper | Project original | 2026-12-12 |
 | VA-312 | `plates/lineage-arrow-origin.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-313 | `plates/lineage-arrow-z1.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-314 | `plates/lineage-arrow-influence.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-315 | `plates/lineage-legend.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-316 | `plates/source-stage.jpg` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-317 | `plates/dia-67a-excerpt.png` | VA-41, DIA, 1 Aug 1983, 67.a only | Public domain | 2026-12-12 |
-| VA-318 | `plates/exhibition-stage.jpg` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
+| VA-318 | `ai-ui/gallery-exhibition-v2.jpg` | Built-in ImageGen UI and EP-01 editorial typography | Project original | 2026-12-12 |
 | VA-319 | `plates/exhibition-original.png` | VA-07, contained original | Public domain | 2026-12-12 |
 | VA-320 | `plates/exhibition-caption.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-321 | `plates/scale-m48.jpg` | VA-16, Derryl Arizo, US Army, An Lao 1967 | Public domain | 2026-12-12 |
@@ -31,7 +31,7 @@
 | VA-324 | `plates/scale-b52-caption.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-325 | `plates/scale-usaf-archive.jpg` | VA-20, USAF 30 Jan 1967 | Public domain | 2026-12-12 |
 | VA-326 | `plates/recap-coburg.jpg` | VA-50, SP4 Sam Gilbert, NARA, 19 Feb 1968 | Public domain | 2026-12-12 |
-| VA-327 | `plates/recap-paper.jpg` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
+| VA-327 | `ai-ui/archival-recap-v2.jpg` | Built-in ImageGen UI and EP-01 editorial typography | Project original | 2026-12-12 |
 | VA-328 | `plates/recap-ppsh41.png` | VA-08, National Museum of Scotland | CC0 | 2026-12-12 |
 | VA-329 | `plates/recap-k50m.png` | VA-07, contained original | Public domain | 2026-12-12 |
 | VA-330 | `plates/recap-b52.png` | VA-40, M J Richardson, Duxford | CC BY-SA 2.0 | 2026-12-12 |
