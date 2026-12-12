@@ -118,3 +118,7 @@
 ## Kiểm đầu vào trước build cuối · 2026-12-13
 
 Đã đối chiếu manifest Notebook v2.32 với kho thực tế. Có 20/20 pickup, thiếu 10/10 ảnh ví dụ NB-01A đến NB-05B. Đã giải mã hết bản full v2.31 (`b75fb283c50d`, 854×480, 10 fps) và bản Notebook có giọng, animation và cue (`a1a99228b61f`, 960×540, 24 fps) mà không lỗi. Hai file là bản duyệt. Release build và QC cuối chờ artwork và bản ráp đúng chất lượng đích. [Brief ảnh](owner-review/notebook-v232/ARTWORK.md). QG-6 đang mở.
+
+## QC kỹ thuật bản full có Notebook v2.32 · 2026-12-13
+
+[Bản duyệt 13:00,5](owner-review/comic-story-replay/pilot01-v232-notebook-full-review.mp4) `af14b2e07601`, 7 chapter, 960×540/24 fps, giải mã đủ 18.732 frame. 41 mẫu hình và 8 mẫu tiếng khớp nguồn. -16.3 LUFS, -2.0 dBTP. [Khung và chi tiết](owner-review/notebook-v232/README.md#bản-duyệt-toàn-tập-và-qc-kỹ-thuật--2026-12-13). Còn 10 ô ảnh và QC cuối ở chất lượng đích.

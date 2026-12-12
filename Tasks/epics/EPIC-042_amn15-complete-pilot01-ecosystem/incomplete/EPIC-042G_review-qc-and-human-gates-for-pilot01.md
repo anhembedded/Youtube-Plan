@@ -59,6 +59,8 @@ Chạy `probe.py` và `vidkit video-sound` trên cả `2` video, giao toàn bộ
 
 ## Resume
 
+- **2026-12-13 · Bản duyệt full v2.32.** Đã ráp Notebook có voice và cue với 7 chapter. [QC kỹ thuật bản ráp](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v232/README.md) đã ghi. Còn 10 artwork, render ở chất lượng đích và kiểm thiết bị thật; QG-6 mở.
+
 - **2026-12-13 · QC cuối.** Còn chờ bản ráp sau khi bổ sung 10 artwork Notebook. Bản full v2.31 480p10 và chương Notebook v2.32 có giọng giải mã thành công. [Kiểm đầu vào](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/Results.md#kiểm-đầu-vào-trước-build-cuối--2026-12-13). QG-6 và duyệt thiết bị thật còn mở.
 
 - **Pacing & Breathing Room:** Đã dựng [animatic toàn tập và mốc QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/pilot01-pacing-animatic.mp4) bằng take hiện có. Chờ Owner xem/nghe trên điện thoại, bàn đọc và take thoại revision. QG-6 còn mở.

@@ -31,3 +31,23 @@ Bản MP4 đã giải mã hình và tiếng, thời lượng 155.1 s. Có lời 
 ## Cue báo sang cụm mới
 
 Tiếng giấy SFX-28 lướt một lần khi vào Note 02, 03, 04 và 05. Mốc cue là 00:37,47, 01:06,87, 01:36,27 và 02:05,67. Đuôi giấy kết thúc trước câu đầu của Note. Đã kiểm track hình trùng bản có giọng và mức bản có cue −15,9 LUFS, −2,7 dBTP. [Bản mới](notebook-v232-voiced-cues.mp4) · [Số đo](note-cue-measurements.json) · [Recipe](add_note_transition_sound.py).
+
+## Bản duyệt toàn tập và QC kỹ thuật · 2026-12-13
+
+[Bản full v2.32 — 13:00,5](../comic-story-replay/pilot01-v232-notebook-full-review.mp4), SHA-256 `af14b2e07601`, 7 chapter, 18.732 frame ở 960×540/24 fps. Phần truyện và các chương kế tiếp lấy hình từ bản duyệt v2.31. Thay khoảng 03:46,5–05:10,0 cũ bằng 155 giây Notebook có cả 20 pickup và bốn cue giấy.
+
+| Chương | Mốc mới |
+|---|---|
+| Comic Experience | 00:00,0 |
+| The Corner Notebook | 03:46,5 |
+| Comic Recall | 06:21,5 |
+| Your Turn | 07:35,8 |
+| Story Replay | 08:05,1 |
+| Your Takeaways | 12:01,1 |
+| Gemma’s Signature Outro | 12:31,3 |
+
+Đã giải mã hết bản xuất, kiểm 41 khung dựa trên nguồn, 8 mẫu audio, các ranh giới chapter và đầu truyện Replay ở 08:14,6. Mức xuất -16.3 LUFS, true peak -2.0 dBTP. [Khung quanh chapter](full-review-chapter-boundaries.jpg) · [Năm Note trên bản full](full-review-notebook-five-notes.jpg) · [Số đo](full-review-measurements.json).
+
+Còn 10 ảnh ví dụ và bản xuất chất lượng đích. Chính sách tạo ảnh của repo giao phần gen ảnh cho Owner trừ khi Owner giao riêng; [brief đã sẵn](ARTWORK.md). Bản 960×540 chỉ dùng để duyệt phối hợp hình–tiếng và nhịp. QG-6, QC cuối ở độ phân giải đích và kiểm điện thoại còn mở.
+
+Cách chạy lại sau khi có ảnh. Chạy lần lượt `render_notebook_v232.py`, `add_note_transition_sound.py`, `assemble_notebook_full_review.py`, rồi `check_notebook_full_review.py <pilot-folder>`.
