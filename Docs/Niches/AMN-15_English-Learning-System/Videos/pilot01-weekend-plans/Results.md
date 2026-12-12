@@ -98,3 +98,7 @@
 ## Rà tiếng cười S04 v2.29 · 2026-12-12
 
 [Bản duyệt toàn tập](owner-review/comic-story-replay/pilot01-v229-two-viewings.mp4) `e9b577aa46be`. Hình và mốc chapter trùng v2.28. Đã đối chiếu hai mốc tiếng cười, mức mix -15.3 LUFS, -2.1 dBTP. [Clip trước/sau](owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma). QG-6 còn mở.
+
+## Rà camera v2.30 · 2026-12-12
+
+[Toàn tập](owner-review/comic-story-replay/pilot01-v230-two-viewings.mp4) `e45c7adaffef`, 11:49, 7 chapter. Đủ 7,090 frame nguồn, audio PCM trùng v2.29, các cue bubble vẫn ở lượt đầu. [Bản so sánh và vùng chữ](owner-review/camera-v230/README.md). QG-6 còn mở.

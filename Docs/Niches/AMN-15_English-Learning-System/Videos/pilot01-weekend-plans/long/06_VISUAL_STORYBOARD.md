@@ -2412,3 +2412,7 @@ Candidate giữ những chỗ còn nguồn: hướng kết nối cuộc gọi n�
 Cận búi tóc chỉ đọc rõ ba frame trong v2.27 trước khi sang wide giữ gần bảy giây. Bản thử dùng 0,8 s nhận diện tóc, 1,4 s để nhận ra đồ ngủ và tô mì, sau đó tách ba trạng thái cười, thả lỏng và mãn nguyện. VA-842 và VA-843 được chỉnh từ cùng trục TV trái, đèn ấm phải. Giữ take Jessica và dùng cùng nhịp hình cho hai lượt. [Bản trước/sau 18 giây và nguồn](../owner-review/s04-v228/README.md).
 
 Đã tích hợp S04 vào [bản toàn tập v2.28](../owner-review/comic-story-replay/pilot01-v228-two-viewings.mp4). Các mốc thay hình lần lượt là 00:58–01:16 và 08:01,1–08:19,1. Cả hai cùng dùng mix tiếng v2.27.
+
+### v2.30 — Quy tắc chuyển động cho khung giữ
+
+Mỗi khung giữ có chuyển động máy nhẹ khi chưa có nhịp thị giác sẵn. Nếu shot có ý đồ, chọn hướng, điểm đến và mức di chuyển theo nhịp diễn, vật chứng, hướng nhìn hoặc cấu trúc panel. Thí dụ S04 mở khung khi lộ đồ ngủ, tiến vào lúc cười, lùi khi nhân vật tựa xuống rồi ổn định trước khi sang cửa kính. Với màn học, chuyển động nằm trong hình minh họa hoặc phía sau vùng đọc. Không rút learning window. Tắt lớp camera bổ sung trong các phần đã có camera, chuyển cảnh hoặc reveal rõ để giữ đúng nhịp. Cả hai lượt dùng chung camera và mix. [Bản full và reel đối chiếu](../owner-review/camera-v230/README.md).

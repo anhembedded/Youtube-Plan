@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-039",
+  "name": "pilot01-story-comic-v230",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 854,
+    "height": 480,
+    "fps": 10
+  },
+  "inputs": {
+    "timeline": "../../timeline.story-comic-v230.json",
+    "register": "../../../../asset-register-long-en.md",
+    "images": "../../../../assets/images",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

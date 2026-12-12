@@ -395,3 +395,5 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-842 | `assets/images/s04-v228/VA-842_s04-gemma-tv-laugh.png` | Native ImageGen edit. Sofa TV laugh, matching VA-285 and BP-14. | In-house review | 2026-12-12 |
 | VA-843 | `assets/images/s04-v228/VA-843_s04-gemma-settles.png` | Native ImageGen edit. Quiet exhale with chopsticks on bowl. | In-house review | 2026-12-12 |
 | VA-844 | `owner-review/s04-v228/s04-v228-cinematic.mp4` | S04 v2.28 clean review excerpt, tracks for both passes. | In-house review | 2026-12-12 |
+
+| VA-845 | `owner-review/camera-v230/pilot01-v230-story-camera.mp4` | Shared v2.30 picture master from the v2.29 Cinematic pass, with authored camera and preserved edit. | In-house review | 2026-12-12 |
