@@ -379,3 +379,15 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-834 | `assets/images/comic-bubbles/VA-834_paper-thought.png` | Owner-supplied paper balloon 6, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
 | VA-835 | `assets/images/comic-bubbles/VA-835_paper-whisper.png` | Owner-supplied paper balloon 7, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
 | VA-836 | `assets/images/comic-bubbles/VA-836_paper-burst.png` | Owner-supplied paper balloon 8, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+
+### Two-view cut · Story master
+
+| ID | File | Source | Rights / status | Date |
+| --- | --- | --- | --- | --- |
+| VA-837 | `owner-review/directors-cut-v224/pilot01-v224-continuous-outro-voice.mp4` | Existing v2.24 continuous review, story picture and mix master. | In-house review | 2026-12-12 |
+| VA-838 | `assets/audio/lines/OPEN_GEMMA_01_weekend.mp3` | Owner-supplied Jessica take, Opening D. | In-house review | 2026-12-12 |
+| VA-839 | `assets/audio/lines/v225/REPLAY-01_jessica_ready-to-watch-again.mp3` | Owner-supplied ElevenLabs Jessica export, 05:17:23, words verified locally. | Owner-supplied production voice | 2026-12-12 |
+
+| VA-840 | `owner-review/comic-story-replay/pilot01-v226-story-master.mp4` | v2.26 story review master from VA-837, Hook v2.20 and ENV06-B; includes both restored transitions. | In-house review | 2026-12-12 |
+
+| VA-841 | `owner-review/comic-story-replay/pilot01-v227-story-master.mp4` | v2.27 story master for both viewings, derived from VA-840 with café and market entrance footage. | In-house review | 2026-12-12 |

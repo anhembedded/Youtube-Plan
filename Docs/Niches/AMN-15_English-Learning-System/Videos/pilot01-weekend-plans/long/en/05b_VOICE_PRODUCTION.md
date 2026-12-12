@@ -296,3 +296,12 @@ Khi ghép, giữ đủ 7 giây tự đáp sau T16 và 22 giây đọc sau ORI-06
 | `OUT-05-C_cap_see-you.mp3` | Mark | [warm, quiet, faintly amused] See you. |
 
 [Thứ tự và nhịp cut](../06_VISUAL_STORYBOARD.md#gemmas-goodbye--s10--tpl-07--tpl-08)
+
+
+## 8. Pickup v2.25 · Lời dẫn Story Replay
+
+Đã nhận và ráp [take Jessica VA-839](../../assets/audio/lines/v225/REPLAY-01_jessica_ready-to-watch-again.mp3), dài 8,20 s. Thẻ mở Story Replay dài 9,50 s. Take vào sau 0,24 s và nhạc mở dẫn sang lượt xem thứ hai. [Bản duyệt v2.25](../../owner-review/comic-story-replay/pilot01-v225-two-viewings.mp4).
+
+```text
+d
+```

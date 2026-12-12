@@ -78,3 +78,15 @@
 | Phiên bản | SHA-256 rút gọn | Phạm vi và kết luận |
 |---|---|---|
 | Opening v2.20 và full v2.17 | 4a460787d8f0 / 3e0f525e6e9a | Khung render mỗi giây, cận các điểm đọc vật chứng, caption/timecode. 5 nhóm P1 và 2 nhóm P2 về kể chuyện; sửa rồi xem lại. [Ghi chú trong storyboard](long/06_VISUAL_STORYBOARD.md#rà-độ-rõ-mạch-truyện--v220--v217--2026-12-10) |
+
+## Kiểm bản dựng v2.26 · 2026-12-12
+
+| Bản | SHA-256 (12 ký tự) | Mẫu | Kết luận |
+|---|---|---|---|
+| Pilot 01 long/en v2.26 | `316ef241cd66` | 1.398 khung ở 2 fps, soi riêng điểm cắt ở 10 fps nguồn | Sửa rồi duyệt lại, 2 chặn / 11 cao / 3 nhẹ. [Báo cáo và 14 bảng ảnh](owner-review/comic-story-replay/review-v226-2fps/REVIEW.md) |
+
+## Kiểm lại bản dựng v2.27 · 2026-12-12
+
+| Bản | SHA-256 (12 ký tự) | Kiểm | Kết luận |
+|---|---|---|---|
+| [Pilot 01 long/en v2.27](owner-review/comic-story-replay/pilot01-v227-two-viewings.mp4) | `569888c8a61a` | 7.090 frame nguồn, 453 frame Replay đối chiếu master, 75 cue đo auto-fit, −15,2 LUFS và −2,0 dBTP trên AAC cuối | Đã sửa và soi lại 16 điểm v2.26 ở bản review 480p10. [Bằng chứng và mốc](owner-review/comic-story-replay/review-v227/REVIEW.md). QG-6 chờ Owner xem ở tốc độ 1× và kiểm trên điện thoại. |
