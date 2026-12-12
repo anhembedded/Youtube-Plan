@@ -2,7 +2,7 @@
 
 - **Mã ngách:** `AMN-13`
 - **Tên ngách:** Where They Stood: Vietnam War (`vietnam-war-vietnamese-eyes`)
-- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ `Q-044` & `SRC-586`/`SRC-587` ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
+- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ `Q-044` & `SRC-586`/`SRC-587`/`SRC-588` ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md))
 - **Hồ sơ gốc:** [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md)
 
 ---
@@ -23,7 +23,7 @@ Kênh vận hành **một hệ thống bằng chứng chung** cho cả phim tác
 ### 1.2. Nguyên tắc Đánh giá Nguồn, Độc lập Nguồn & Toàn vẹn Thống kê (`Provenance & Statistical Integrity`)
 1. **Lời chứng & Hồi ức cá nhân:** Là nguồn sơ cấp về trải nghiệm cá nhân, không tự động là `F` khách quan cho mọi chi tiết sự kiện; bắt buộc đối chiếu hoàn cảnh chứng kiến, độ trễ thời gian và các nguồn độc lập khác.
 2. **Văn bản công vụ & Báo cáo tình báo (`FRUS`, báo cáo tỉnh VNCH, biên bản họp):** Không mặc định là khách quan tuyệt đối — ghi rõ động cơ hành chính/chính trị của người báo cáo (*ví dụ: tỉnh báo cáo để nhận ngân sách vs. cố vấn USOM ước tính thực địa*). Chứng minh chắc chắn (`F`) rằng *cơ quan đó đã báo cáo như vậy vào ngày đó*, còn đánh giá bên trong vẫn giữ là `I` hoặc `H`.
-3. **Độc lập nguồn & Toàn vẹn số liệu:** Không đếm trùng hai tài liệu cùng trích một công văn gốc thành `2` nguồn xác nhận. Mọi số liệu chiến tranh/ngân sách/ấp chiến lược bắt buộc ghi rõ **tử số, mẫu số, Gross vs. Net (nếu là tài chính), mốc thời gian cắt số liệu, và bản chất ước tính vs. kiểm đếm** — cấm so sánh số báo cáo tự khai với ước tính thực địa như cùng một thang đo nếu không hiệu chuẩn tường minh.
+3. **Độc lập nguồn, Toàn vẹn số liệu & Giới hạn Khớp Hình–Vật (`SRC-588`):** Không đếm trùng hai tài liệu cùng trích một công văn gốc thành `2` nguồn xác nhận. Mọi số liệu chiến tranh/ngân sách/ấp chiến lược bắt buộc ghi rõ **tử số, mẫu số, Gross vs. Net (nếu là tài chính), mốc thời gian cắt số liệu, và phạm vi nhóm mẫu** — **cấm** biến tỷ lệ mẫu con (VD: `21/30` lính một đơn vị hoặc mẫu khảo sát thu hẹp) thành bảng biểu toàn cuộc chiến hay dựng bảng so sánh `3` cột đối với các con số có định nghĩa đếm khác nhau (đưa phần đối chiếu định nghĩa vào `Research Notes`). **Khớp chính xác mẫu–ảnh & Xác minh trước TTS:** không lấy ảnh bảo tàng `M16A1` minh họa thử nghiệm `AR-15` `1962`, không lấy ảnh `UH-1` minh họa `H-21`/`Cobra`, không suy từ màu sơn ra biến thể cải tiến, không coi ảnh hậu chiến (`DIA 1983` / tủ bảo tàng) là chứng cứ chiến trường đương thời; mọi câu nhắc tên nhân danh hoặc hình ảnh đang chờ thay thế (`Le Van Ninh`, ảnh mới `105mm`) phải xác minh xong **trước khi xuất TTS** (chưa đủ chứng cứ thì bỏ câu liên quan hoặc gộp beat).
 
 ### 1.3. Bảng phụ 2.1 — Nguyên liệu Kể chuyện Ngách `AMN-13` (`Niche-Adaptive Storytelling Fuel`) & Định mức Tham chiếu
 Mỗi hồ sơ `02_SOURCE_DOSSIER.md` khóa `ACTIVE_RESEARCH_PROFILE` và trích **những nhóm nguyên liệu thật sự phù hợp với tập phim** từ **Priority Storytelling Fuel của `AMN-13`** (trích dẫn nguyên văn là **tùy chọn** — ghi `N/A` nếu không có, và khi trích phải giữ nguyên *hoàn cảnh, lập trường người nói*, tránh biến phát biểu riêng thành giọng chung):

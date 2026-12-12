@@ -5,8 +5,8 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12
-- **Trạng thái:** 🟢 Sẵn sàng tiền kỳ (`QG-5 PASS` sau đối chiếu `AA-22`/`AA-23` · **`1,371` từ đọc mở gạch nối (`1,207` từ ghép) @ `148 WPM` = `555.8 s` VO + `29.0 s` khoảng lặng = `12:15` cửa sổ** · *Chờ Owner cấp phép/chạy TTS tại Tầng 8*)
-- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.0`, `Pass C`)
+- **Trạng thái:** 🟡 Draft — đồng bộ lời v1.1; chờ QG-5 revalidation và Owner TTS. 1309 đơn vị lời ước tính, 95 câu, cửa sổ 10:54 (candidate).
+- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.1`)
 
 ---
 
@@ -21,271 +21,268 @@
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / ID)** | `Chuck Miller` *(mẫu tốc độ hiệu dụng đo ở tập trước của `AMN-13`: `~144–148 WPM`)* | Trầm, điềm tĩnh, thông minh nhưng không khô; hợp persona *Observation-led Discovery & Illustrated Curiosity* của Trụ cột `01`. |
 | **Engine / Model & Ngôn ngữ** | `ElevenLabs` · English (`en`) *(chưa dùng audio tags `[ ]` cho tới khi kiểm thử model thực tế ở Tầng 8)* | Giữ text sạch hoàn toàn và dùng dấu câu (`,`, `.`, `—`) + chia file theo từng câu (`D-212`) để điều khiển nhịp thở chuẩn xác. |
-| **Tốc độ đọc tham chiếu (Speed / WPM)** | `0.95 – 1.0` (`148 WPM` `basis=effective`, vùng chuẩn `130–155 WPM`) | Giữ độ rõ thuật ngữ kỹ thuật lịch sử cho khán giả quốc tế (`ESL-friendly`), tự nhiên hơn ở đoạn đối sánh và lắng sâu ở `B09`, `B21`. |
-| **Sắc thái biểu cảm** | Tò mò sáng rõ, trò chuyện có tiết chế (`B01–08, B10–20, B22`); trầm nghiêm túc tại `B09` (mìn) & `B21` (thống kê `12/1972`). | Giữ đúng tinh thần *Illustrated Field Guide*: tuyệt đối không lên gân trailer, không đọc danh mục, không hóm hỉnh trên thương vong. |
+| **Tốc độ đọc tham chiếu (Speed / WPM)** | `0.95 – 1.0` (`148 WPM` `basis=effective`, vùng chuẩn `130–155 WPM`) | Giữ độ rõ thuật ngữ kỹ thuật lịch sử cho khán giả quốc tế (`ESL-friendly`), tự nhiên hơn ở đoạn đối sánh và lắng sâu ở `B09`, `B17`. |
+| **Sắc thái biểu cảm** | Tò mò sáng rõ, trò chuyện có tiết chế (`B01–08, B10–20, B22`); trầm nghiêm túc tại `B09` (hậu quả) & `B17` (con người/lao động); `B21` chuyển nhẹ sang tổng kết. | Giữ đúng tinh thần *Illustrated Field Guide*: tuyệt đối không lên gân trailer, không đọc danh mục, không hóm hỉnh trên thương vong. |
 | **Xử lý âm thanh thô** | Lọc ồn, De-ess, EQ cắt trầm `< 80 Hz`, chuẩn đích `-14.0 LUFS (±1.0)` / `True Peak <= -1.0 dBFS` | Khớp [`03_STYLE_GUIDE.md` §3.2](../../../../rules/03_STYLE_GUIDE.md#32-chuẩn-kỹ-thuật-âm-thanh--nhịp-nhạckhoảng-lặng-workflow-0608-v3). |
 
 ---
 
 ## 2. Từ điển Phiên âm & Xử lý Phát âm (`[RULE-05-PRONUNCIATION]`)
 
-*Phụ đề `.srt` và đồ họa trên khung hình giữ tên chuẩn lịch sử (kèm dấu tiếng Việt ở nhãn nhân danh nếu có). Văn bản `TTS` dưới đây đã chuẩn hóa số/năm/ký hiệu thành chữ đọc trực tiếp để tránh model đọc sai số thập phân hay năm; không nhúng tag điều khiển chưa xác minh.*
+Giữ nguyên chữ lịch sử trong phụ đề/đồ họa; phần TTS dùng dạng đã viết trong bảng. Những từ đã bỏ khỏi narration không cần pickup. Cấu hình voice, engine, speed và audio targets giữ nguyên từ v1.0.
 
-| Thuật ngữ / Tên gốc trong `05` | Chữ viết trong `TTS` (`05b`) | Hướng dẫn đọc / `/IPA/` tham khảo | Cơ sở & Mục cần nghe kiểm tại Tầng 8 |
-| :--- | :--- | :--- | :--- |
-| `M14` / `M16A1` / `AR-15` | `M-fourteen`, `M-sixteen-A-one`, `A-R-fifteen` | `/ɛm fɔːrˈtiːn/`, `/ɛm sɪksˈtiːn eɪ wʌn/`, `/eɪ ɑːr fɪfˈtiːn/` | Đọc từng chữ cái `A-R` rõ ràng, không dính chữ; nghe lại ở `B02–B03`. |
-| `7.62mm` / `5.56mm` / `7.62x39mm` | `seven-point-six-two millimeter`, `five-point-five-six millimeter`, `seven-point-six-two by thirty-nine millimeter` | Nói liền mạch chữ số thập phân | Tránh đọc tắt `mm`; nghe lại ở `B02–B07`. |
-| `AK-47` / `SKS` / `RPD` | `A-K-forty-seven`, `S-K-S`, `R-P-D` | `/eɪ keɪ/`, `/ɛs keɪ ɛs/`, `/ɑːr piː diː/` | Đọc tách từng chữ cái, không đọc thành từ ghép. |
-| `PPSh-41` / `K-50M` / `Z1` / `MAT-49` | `P-P-Sh-forty-one`, `K-Fifty-M`, `Z-One`, `M-A-T-forty-nine` | `pee-pee-esh FORTY-one`, `kay FIFTY em`, `zee WUN`, `em ay tee FORTY-nine` | Trọng âm rơi vào chữ số cuối; tránh để `PPSh` bị đọc nuốt âm `Sh` ở `B11`. |
-| `M18A1 Claymore` / `M79` / `M72 LAW` | `M-eighteen-A-one`, `Claymore`, `M-seventy-nine`, `M-seventy-two Law` | `/ˈkleɪmɔːr/`, `/lɔː/` | `LAW` đọc như từ `"Law"` thường trong tiếng Anh Mỹ (`B15`). |
-| `M48A3` / `M113` / `PT-76` / `T-54` | `M-forty-eight-A-three`, `M-one-thirteen`, `P-T-seventy-six`, `T-fifty-four` | Đọc tách mã chữ cái + số hàng chục | `M113` đọc *"M one-thirteen"* gọn tai (`B13`). |
-| `B40` / `B41` / `RPG-7` | `B-forty`, `B-forty-one`, `R-P-G-seven` | `/biː ˈfɔːrti/`, `/ɑːr piː dʒiː ˈsɛvən/` | Giữ rõ khoảng ngắt giữa chữ và số (`B14`). |
-| `Le Van Ninh` | `Le Van Ninh` | `lay vahn ning` (`/leɪ væn nɪŋ/`) | Chiến sĩ `B41` Quảng Trị `1972`; kiểm lại phát âm tiếng Việt ở `B14`. |
-| `Saigon` / `Hanoi` | `Saigon`, `Hanoi` | `sigh-GON` (`/saɪˈɡɒn/`), `ha-NOY` (`/hæˈnɔɪ/`) | Địa danh quen thuộc với giọng EN chuẩn (`B14, B17–21`). |
-| `M102` / `M107` / `M-46` | `M-one-oh-two`, `M-one-oh-seven`, `M-forty-six` | `em wun oh TOO`, `em wun oh SEV-en` | Đọc `"oh"` thay `"zero"` theo thói quen đọc mã quân sự tự nhiên (`B16–18`). |
-| `Duxford` / `S-75` / `SAM-2` / `Linebacker II` | `Duxford`, `S-seventy-five`, `SAM-two`, `Linebacker Two` | `/ˈdʌksfərd/`, `/sæm tuː/` | `SAM` đọc thành tiếng `"sam"` (`/sæm/`, không đánh vần `S-A-M`) vì có cặp `"S-seventy-five... or SAM-two"` (`B20`). |
+| Tên gốc | Dạng đọc TTS | Kiểm nghe |
+| :--- | :--- | :--- |
+| M14 / M16 / AR-15 | M-fourteen / M-sixteen / A-R-fifteen | Tên đọc tự nhiên, không dồn nhanh. |
+| SKS / AK-47 / RPD | S-K-S / A-K-forty-seven / R-P-D | Tách chữ cái. |
+| M79 / M60 | M-seventy-nine / M-sixty | Nhấn vừa đủ khi reveal tên. |
+| PPSh-41 / K-50M / Z1 | P-P-Sh-forty-one / K-fifty-M / Z-One | pee-pee-esh; kay fifty em; zee one. |
+| M48 / M113 / B40 / B41 / M72 | M-forty-eight / M-one-thirteen / B-forty / B-forty-one / M-seventy-two | Tên riêng rõ, không đọc kiểu danh mục. |
+| Le Van Ninh / Bien Hoa / Hanoi / Saigon | Giữ text sạch, xác nhận với Owner | Kiểm tên Việt theo phát âm đã duyệt, nhãn có dấu. |
+| M102 / M107 / M-46 | M-one-oh-two / M-one-oh-seven / M-forty-six | Đọc oh tự nhiên. |
+| B-52 / S-75 / SAM-2 / Duxford | B-fifty-two / S-seventy-five / SAM-two / Duxford | SAM đọc /sæm/, Duxford /ˈdʌksfərd/. |
 
 ---
 
-## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp `video-retime` (`D-212`)
+## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp (`D-212`)
 
-- **Kiểm soát văn bản TTS sạch (`[RULE-05-AI-DELIVERY]`):**
-  - Không chèn `[pause]`, `<break>`, hay audio tags `[ ]` vào các khối chữ; điều chỉnh nhịp bằng dấu câu tự nhiên và tách thành **89 tệp âm thanh rời theo từng câu (`T01..T89`, D-212)** để khâu dựng đặt chính xác `start` trên track `voice` của `timeline.json`.
-- **Bảng ghi chú `video-retime` (đặt ngoài phần chữ TTS):**
+Không audio tags chưa kiểm; mỗi câu một file, không retime để ép khung. Bàn đọc theo cụm ý và musical phrase, giữ liên tục cảm xúc giữa các câu. Các khoảng dự kiến nằm ngoài text.
 
-| Khoảng lặng / Hold | Vị trí (`Beat` & Thời điểm) | Thời lượng | Mục đích & Nền âm thanh đi kèm |
-| :--- | :--- | :---: | :--- |
-| **Hold 1** | Đầu **`B01`** (`0:00.0 – 0:03.0`) | **`3.0 s`** | Mắt người xem tự bắt tương phản `4` hiện vật đa thời kỳ trong editorial montage (`VO` bắt đầu ở `0:03.0`). |
-| **Hold 2** | Đầu **`B10`** (`4:35.0 – 4:37.0`) | **`2.0 s`** | Im lặng đối sánh hình dáng `PPSh-41` vs `K-50M` trước khi mở micro-story xưởng `Z1`. |
-| **Hold 3** | Đầu **`B17`** (`8:30.0 – 8:32.0`) | **`2.0 s`** | Dừng nhìn ảnh tư liệu `175mm M107` tại Biên Hòa (`1969`) trên nền ambience nhẹ. |
-| **Hold 4** | Đầu **`B21`** (`10:55.0 – 10:57.0`) | **`2.0 s`** | Cho mắt người xem đọc bảng đối chiếu `3` nguồn số liệu `12/1972` trước khi narrator giải thích. |
-| **End-Card Window** | **`B23`** (`11:55.0 – 12:15.0`) | **`20.0 s`** | `VO=N/A`: `10 s` `Selected Sources` + `10 s` kênh End Screen bên trái, chừa vùng phải sạch cho nút Subscribe. |
+| Beat | Hold trước lời | Cơ hội diễn xuất / dựng |
+| :--- | :--- | :--- |
+| B01 | 0.5s | Mở bằng một pickup nhạc khám phá và hai điểm nhấn hình, không tiếng nổ. VO vào gần như ngay; nhạc đưa liền sang B02. |
+| B04 | 0.5s | Match cut từ hình cũ sang ảnh VA-04, nhạc đổi màu nhẹ, không reset cả bài. |
+| B08 | 0.8s | Bỏ nhịp lật trang. Cho khoảng nhạc thưa và texture phòng triển lãm, hình ảnh đứng độc lập một nhịp. |
+| B10 | 1s | Motif mới thưa, có khoảng quan sát ngắn; không dùng stinger giật gân. |
+| B14 | 0.5s | Nhạc hạ nhẹ trên ảnh con người, không dùng hit để nhấn khí tài. Dùng nhịp thở ngắn trước B15. |
+| B17 | 1.5s | 1.5s quan sát trước lời. Nhạc thưa, ambience trung tính; không hiệu ứng cầu nâng hoặc giả âm hiện trường. |
+| B23 | 25s phi thoại | 10s nguồn, 15s End Screen, nhạc resolve. |
 
----
-
-## 3b. Danh mục Một tệp mỗi câu (`D-212` — `T01..T89`)
+## 3b. Danh mục Một tệp mỗi câu (`D-212`)
 
 | Mã | Beat | Người nói | Lời | Tệp |
 | :---: | :---: | :---: | :--- | :--- |
-| `T01` | `B01` | Narrator | Side by side, these objects barely look like they belong to the same war. | `T01_narrator_opening_contrast.mp3` |
-| `T02` | `B01` | Narrator | Some started in the nineteen forties. | `T02_narrator_nineteen_forties.mp3` |
-| `T03` | `B01` | Narrator | Others were built for nuclear deterrence. | `T03_narrator_nuclear_deterrence.mp3` |
-| `T04` | `B01` | Narrator | Together, they tell the story of how the Vietnam War changed. | `T04_narrator_how_war_changed.mp3` |
-| `T05` | `B02` | Narrator | Start in the early nineteen sixties, with two American rifles sharing one display case. | `T05_narrator_two_rifles_case.mp3` |
-| `T06` | `B02` | Narrator | The M-fourteen—heavy walnut stock, seven-point-six-two millimeter rounds—still looked rooted in World War Two. | `T06_narrator_m14_walnut.mp3` |
-| `T07` | `B02` | Narrator | Right beside it sits a shorter black-and-alloy rifle. | `T07_narrator_shorter_alloy_rifle.mp3` |
-| `T08` | `B02` | Narrator | In nineteen sixty-two, Pentagon researchers tested the early A-R-fifteen in Vietnam. | `T08_narrator_arpa_ar15_1962.mp3` |
-| `T09` | `B02` | Narrator | Congressional records note they partly wanted a lighter rifle for South Vietnamese soldiers. | `T09_narrator_lighter_arvn_need.mp3` |
-| `T10` | `B02` | Narrator | In that report, their average build stood at five feet and ninety pounds. | `T10_narrator_five_feet_ninety.mp3` |
-| `T11` | `B03` | Narrator | On paper, its smaller five-point-five-six millimeter round weighed roughly half as much, letting patrols carry more ammunition. | `T11_narrator_556_half_weight.mp3` |
-| `T12` | `B03` | Narrator | Yet training manuals don't decide what happens in mud. | `T12_narrator_manuals_vs_mud.mp3` |
-| `T13` | `B03` | Narrator | In October nineteen sixty-seven, a Congressional inquiry investigated widespread rifle jams. | `T13_narrator_house_inquiry_1967.mp3` |
-| `T14` | `B03` | Narrator | Inspectors blamed a nineteen sixty-three ball-powder switch and missing cleaning kits. | `T14_narrator_ball_powder_kits.mp3` |
-| `T15` | `B03` | Narrator | Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. | `T15_narrator_21_of_30_jams.mp3` |
-| `T16` | `B03` | Narrator | Chrome-lined chambers fixed most failures on the M-sixteen-A-one, while tuned M-fourteens stayed on as sniper rifles. | `T16_narrator_m16a1_chrome_m14.mp3` |
-| `T17` | `B04` | Narrator | Across the lines, popular memory pictures every Vietnamese fighter carrying an A-K-forty-seven. | `T17_narrator_ak47_popular_memory.mp3` |
-| `T18` | `B04` | Narrator | Archival photos from the sixties tell a wider story. | `T18_narrator_archival_wider_story.mp3` |
-| `T19` | `B04` | Narrator | Right beside the Kalashnikov came a semi-automatic carbine holding ten rounds internally, with a folding bayonet beneath its barrel. | `T19_narrator_carbine_ten_rounds.mp3` |
-| `T20` | `B04` | Narrator | Known as the S-K-S, or Type Fifty-six carbine, it armed local guerrillas and regular battalions alike. | `T20_narrator_sks_type56_carbine.mp3` |
-| `T21` | `B05` | Narrator | Set it beside the curved-magazine A-K-forty-seven—Soviet models and Chinese copies—and one supply rule stands out. | `T21_narrator_ak47_supply_rule.mp3` |
-| `T22` | `B05` | Narrator | Intelligence guides list the standard A-K at four-point-three kilograms with thirty rounds. | `T22_narrator_ak_weight_30rnds.mp3` |
-| `T23` | `B05` | Narrator | Open files don't record year-by-year ratios between those two rifles. | `T23_narrator_no_yearly_ratios.mp3` |
-| `T24` | `B05` | Narrator | What they prove is logistics: both fired the exact same seven-point-six-two by thirty-nine millimeter round. | `T24_narrator_shared_762x39.mp3` |
-| `T25` | `B06` | Narrator | Between a hand grenade and a mortar sat an awkward distance. | `T25_narrator_grenade_mortar_gap.mp3` |
-| `T26` | `B06` | Narrator | America's answer looked, honestly, like an oversized single-barrel hunting shotgun. | `T26_narrator_shotgun_comparison.mp3` |
-| `T27` | `B06` | Narrator | Designed from nineteen fifty-two, the forty-millimeter M-seventy-nine hinged open to launch one explosive round far beyond throwing range. | `T27_narrator_m79_1952_hinge.mp3` |
-| `T28` | `B06` | Narrator | Issued widely from nineteen sixty-one, it looks quaint on a museum wall—yet Vietnam made it standard squad gear for the first time. | `T28_narrator_m79_1961_standard.mp3` |
-| `T29` | `B07` | Narrator | Sustained squad fire pulled both sides toward belt-fed machine guns. | `T29_narrator_belt_fed_pull.mp3` |
-| `T30` | `B07` | Narrator | Allied troops relied on one multi-role seven-point-six-two millimeter gun—the M-sixty—mounted on bipods, helicopter doors, and armored carriers. | `T30_narrator_m60_platforms.mp3` |
-| `T31` | `B07` | Narrator | Facing them, squads carried the Soviet-designed R-P-D light machine gun with a hundred-round belt drum. | `T31_narrator_rpd_100rnd_drum.mp3` |
-| `T32` | `B07` | Narrator | Crucially, that drum carried the same cartridge as the S-K-S and A-K. | `T32_narrator_rpd_shared_round.mp3` |
-| `T33` | `B08` | Narrator | Examine a nineteen sixty-six photograph of captured field gear, and neat national charts dissolve fast. | `T33_narrator_1966_captured_mix.mp3` |
-| `T34` | `B08` | Narrator | Fighters carried Soviet patterns built in Chinese factories, World War Two holdovers, and captured American rifles together. | `T34_narrator_mixed_inventory.mp3` |
-| `T35` | `B08` | Narrator | Clean uniformity rarely survived the jungle—helping spark one of the war's oddest hybrids. | `T35_narrator_spark_oddest_hybrid.mp3` |
-| `T36` | `B09` | Narrator | One weapon class never fit a rifle rack. | `T36_narrator_no_rifle_rack.mp3` |
-| `T37` | `B09` | Narrator | Curved olive Claymore mines, stamped 'Front Toward Enemy,' guarded night perimeters. | `T37_narrator_claymore_perimeter.mp3` |
-| `T38` | `B09` | Narrator | Meanwhile, an Army study estimated Viet Cong mines and traps caused around seventy percent of surveyed vehicle losses and twenty percent of casualties. | `T38_narrator_cmh_mine_stats.mp3` |
-| `T39` | `B10` | Narrator | Pause on these two outlines. | `T39_narrator_pause_two_outlines.mp3` |
-| `T40` | `B10` | Narrator | Above hangs a full-length Soviet submachine gun from World War Two, wooden stock intact. | `T40_narrator_ppsh41_above.mp3` |
-| `T41` | `B10` | Narrator | Below sits a lighter nineteen sixty-two Vietnamese firearm clearly sharing the same barrel shroud. | `T41_narrator_k50m_below.mp3` |
-| `T42` | `B10` | Narrator | How did one jungle submachine gun gather design DNA from three different countries? | `T42_narrator_three_countries_q.mp3` |
-| `T43` | `B11` | Narrator | The trail crosses three nations and one small workshop. | `T43_narrator_trail_workshop.mp3` |
-| `T44` | `B11` | Narrator | Soviet factories first built the P-P-Sh-forty-one around a heavy seventy-one-round drum. | `T44_narrator_ppsh_71_drum.mp3` |
-| `T45` | `B11` | Narrator | China later built its own copy, the Type Fifty, which reached Vietnam. | `T45_narrator_type50_china.mp3` |
-| `T46` | `B11` | Narrator | In nineteen sixty-two, North Vietnam's Z-One workshop trimmed about seventy-six millimeters off the barrel shroud. | `T46_narrator_z1_1962_trim.mp3` |
-| `T47` | `B11` | Narrator | Engineers chose a thirty-five-round curved magazine and borrowed a sliding wire stock from France's M-A-T-forty-nine. | `T47_narrator_35rnd_mat49_stock.mp3` |
-| `T48` | `B12` | Narrator | That hybrid origin isn't postwar folklore. | `T48_narrator_not_folklore.mp3` |
-| `T49` | `B12` | Narrator | Page eighty-one of the American Defense Intelligence Agency's recognition guide records the K-Fifty-M alongside its foreign ancestors. | `T49_narrator_dia_p81_record.mp3` |
-| `T50` | `B12` | Narrator | Open records still leave workshop production totals unconfirmed. | `T50_narrator_z1_totals_gap.mp3` |
-| `T51` | `B12` | Narrator | Yet as one surviving object, it captures an army adapting imported hardware just before armored columns arrived. | `T51_narrator_adapting_before_armor.mp3` |
-| `T52` | `B13` | Narrator | By the mid-nineteen sixties, foot soldiers shared roads with steel. | `T52_narrator_roads_with_steel.mp3` |
-| `T53` | `B13` | Narrator | American Marines landed M-forty-eight-A-three medium tanks along the central coast in March nineteen sixty-five. | `T53_narrator_m48a3_mar_1965.mp3` |
-| `T54` | `B13` | Narrator | A year later, Army units bolted gun shields onto open M-one-thirteen carriers—copied directly from South Vietnamese crews in nineteen sixty-three. | `T54_narrator_m113_acav_arvn.mp3` |
-| `T55` | `B13` | Narrator | From nineteen sixty-eight onward, North Vietnamese columns committed amphibious P-T-seventy-six and T-fifty-four tanks. | `T55_narrator_pt76_t54_1968.mp3` |
-| `T56` | `B14` | Narrator | Heavy armor pushed shoulder-fired anti-tank rocket launchers onto every front. | `T56_narrator_anti_tank_front.mp3` |
-| `T57` | `B14` | Narrator | On one Hanoi museum wall, that shift sits inches apart. | `T57_narrator_hanoi_wall_shift.mp3` |
-| `T58` | `B14` | Narrator | Above hangs the straight-tubed B-forty—the Soviet R-P-G-two issued from nineteen sixty-five. | `T58_narrator_b40_above_1965.mp3` |
-| `T59` | `B14` | Narrator | Below sits its flared-tail successor, the B-forty-one or R-P-G-seven—photographed with soldier Le Van Ninh near the northern border in nineteen seventy-two. | `T59_narrator_b41_le_van_ninh.mp3` |
-| `T60` | `B15` | Narrator | Facing those tanks, American and South Vietnamese squads carried a disposable sixty-six-millimeter telescoping tube called the M-seventy-two Law. | `T60_narrator_m72_law_tube.mp3` |
-| `T61` | `B15` | Narrator | In May nineteen seventy-two across the Central Highlands, South Vietnam's Twenty-Third Division trained crews to meet advancing armor. | `T61_narrator_23rd_div_highlands.mp3` |
-| `T62` | `B15` | Narrator | Yet shoulder launchers reached only hundreds of meters—while heavier duels raged miles behind them. | `T62_narrator_bridge_heavy_duels.mp3` |
-| `T63` | `B16` | Narrator | Until now, almost every weapon here rode on a soldier's shoulder. | `T63_narrator_on_soldiers_shoulder.mp3` |
-| `T64` | `B16` | Narrator | Artillery turned the war into industrial logistics. | `T64_narrator_industrial_logistics.mp3` |
-| `T65` | `B16` | Narrator | Early batteries towed World War Two howitzers before shifting in March nineteen sixty-six to the lighter M-one-oh-two. | `T65_narrator_m102_mar_1966.mp3` |
-| `T66` | `B16` | Narrator | Shedding weight let helicopters sling-load it onto hilltops, where its carriage spun three hundred sixty degrees. | `T66_narrator_m102_360_spin.mp3` |
-| `T67` | `B17` | Narrator | At heavier calibers, industrial limits looked like pure physical labor. | `T67_narrator_limits_physical_labor.mp3` |
-| `T68` | `B17` | Narrator | Outside Saigon in nineteen sixty-nine, crews stood beside the massive detached tube of an M-one-oh-seven one-seventy-five-millimeter self-propelled gun. | `T68_narrator_m107_1969_saigon.mp3` |
-| `T69` | `B17` | Narrator | Its one-hundred-seventy-four-pound shells flew past thirty kilometers. | `T69_narrator_174lb_past_30km.mp3` |
-| `T70` | `B17` | Narrator | Intense pressure wore tubes out after roughly three hundred maximum-charge shots, forcing engineers to cut barrel swaps from six hours down to two. | `T70_narrator_300_rounds_2hr.mp3` |
-| `T71` | `B18` | Narrator | Answering across the artillery zone was North Vietnam's long-barreled one-thirty-millimeter M-forty-six towed gun. | `T71_narrator_m46_130mm_gun.mp3` |
-| `T72` | `B18` | Narrator | Reaching well beyond twenty kilometers, it shelled positions near the northern demilitarized zone from nineteen sixty-eight onward. | `T72_narrator_130mm_dmz_1968.mp3` |
-| `T73` | `B18` | Narrator | In April nineteen seventy-five, Vietnamese records report eighty-nine shells struck an airbase north of Saigon. | `T73_narrator_89_shells_apr75.mp3` |
-| `T74` | `B18` | Narrator | Runways closed and over twenty aircraft burned—where artillery touched the sky. | `T74_narrator_artillery_met_sky.mp3` |
-| `T75` | `B19` | Narrator | No machine defined daily Vietnam photography quite like the helicopter. | `T75_narrator_helicopter_imagery.mp3` |
-| `T76` | `B19` | Narrator | Thirty-two American H-twenty-one transports reached Saigon in December nineteen sixty-one, before the open-door Huey became the main troop carrier. | `T76_narrator_h21_1961_huey.mp3` |
-| `T77` | `B19` | Narrator | Dedicated Cobra gunships followed in September nineteen sixty-seven. | `T77_narrator_cobra_sept_1967.mp3` |
-| `T78` | `B19` | Narrator | Yet rotorcraft worked just above the treetops, far below Cold War aircraft flying miles overhead. | `T78_narrator_below_cold_war_jets.mp3` |
-| `T79` | `B20` | Narrator | That dark underside at the Duxford museum marks a dramatic conversion. | `T79_narrator_duxford_underside.mp3` |
-| `T80` | `B20` | Narrator | Built for nuclear deterrence, B-fifty-two bombers were reconfigured for conventional bombs in nineteen sixty-five. | `T80_narrator_b52_1965_reconfig.mp3` |
-| `T81` | `B20` | Narrator | Modified Big Belly planes carried up to one hundred eight bombs, logging over one hundred twenty-six thousand sorties. | `T81_narrator_big_belly_108.mp3` |
-| `T82` | `B20` | Narrator | Rising to meet them was North Vietnam's S-seventy-five missile—or SAM-two—which scored its first downing in July nineteen sixty-five. | `T82_narrator_sam2_july_1965.mp3` |
-| `T83` | `B21` | Narrator | In December nineteen seventy-two, both systems clashed over northern skies—leaving sharply different counts. | `T83_narrator_dec1972_counts.mp3` |
-| `T84` | `B21` | Narrator | Air Force records list fifteen B-fifty-twos lost across eleven days of Linebacker Two. | `T84_narrator_usaf_15_b52.mp3` |
-| `T85` | `B21` | Narrator | Vietnamese press reports cite twenty-seven, while Hanoi's National Museum of History cites twenty-nine of thirty-four aircraft total. | `T85_narrator_vn_27_29_records.mp3` |
-| `T86` | `B21` | Narrator | Historians point to different counting windows and damage rules. | `T86_narrator_counting_rules.mp3` |
-| `T87` | `B22` | Narrator | Put this entire gallery side by side, and one truth stays clear. | `T87_narrator_gallery_truth.mp3` |
-| `T88` | `B22` | Narrator | These weapons didn't arrive from a single decade, and they didn't move in only one direction. | `T88_narrator_not_one_direction.mp3` |
-| `T89` | `B22` | Narrator | From adapted nineteen forties submachine guns to high-altitude missiles, every object records how armies pushed old designs and new hardware to fit one war. | `T89_narrator_fit_one_war.mp3` |
+| `T01` | `B01` | Narrator | A rifle from the Second World War era. | `T01_narrator_b01_01.mp3` |
+| `T02` | `B01` | Narrator | A bomber built for the nuclear age. | `T02_narrator_b01_02.mp3` |
+| `T03` | `B01` | Narrator | Both belong in the story of Vietnam. | `T03_narrator_b01_03.mp3` |
+| `T04` | `B01` | Narrator | And between them is an arsenal that is far more varied than its most famous images suggest. | `T04_narrator_b01_04.mp3` |
+| `T05` | `B01` | Narrator | Here is how that collection came together. | `T05_narrator_b01_05.mp3` |
+| `T06` | `B02` | Narrator | These two rifles share a museum display, but they look as if they come from different decades. | `T06_narrator_b02_01.mp3` |
+| `T07` | `B02` | Narrator | The M-fourteen has the familiar look of a wooden-stock military rifle. | `T07_narrator_b02_02.mp3` |
+| `T08` | `B02` | Narrator | The black rifle beside it belongs to a newer generation. | `T08_narrator_b02_03.mp3` |
+| `T09` | `B02` | Narrator | In nineteen sixty-two, American researchers tested the early A-R-fifteen in Vietnam. | `T09_narrator_b02_04.mp3` |
+| `T10` | `B02` | Narrator | South Vietnamese soldiers were part of that early story, not simply recipients of equipment chosen elsewhere. | `T10_narrator_b02_05.mp3` |
+| `T11` | `B03` | Narrator | A modern appearance, however, is no guarantee of a smooth introduction. | `T11_narrator_b03_01.mp3` |
+| `T12` | `B03` | Narrator | By nineteen sixty-seven, problems with the M-sixteen had reached a congressional inquiry. | `T12_narrator_b03_02.mp3` |
+| `T13` | `B03` | Narrator | Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. | `T13_narrator_b03_03.mp3` |
+| `T14` | `B03` | Narrator | That is one group of soldiers, not a statistic for the entire war. | `T14_narrator_b03_04.mp3` |
+| `T15` | `B03` | Narrator | The rifle was subsequently revised, while the older M-fourteen remained in service in a different role. | `T15_narrator_b03_05.mp3` |
+| `T16` | `B03` | Narrator | New equipment did not simply erase the old. | `T16_narrator_b03_06.mp3` |
+| `T17` | `B04` | Narrator | Now turn to this archival photograph from the other side of the war. | `T17_narrator_b04_01.mp3` |
+| `T18` | `B04` | Narrator | The rifle is not the Kalashnikov you might expect. | `T18_narrator_b04_02.mp3` |
+| `T19` | `B04` | Narrator | It is an S-K-S, a Soviet-designed carbine also produced in China. | `T19_narrator_b04_03.mp3` |
+| `T20` | `B04` | Narrator | Its appearance in wartime photographs is a reminder that the Vietnamese arsenal had more than one familiar silhouette. | `T20_narrator_b04_04.mp3` |
+| `T21` | `B05` | Narrator | The A-K-forty-seven and its Chinese relatives are among the better-known images of the war. | `T21_narrator_b05_01.mp3` |
+| `T22` | `B05` | Narrator | But the S-K-S belongs in the collection too. | `T22_narrator_b05_02.mp3` |
+| `T23` | `B05` | Narrator | The records we have do not establish exactly how common each was in every year. | `T23_narrator_b05_03.mp3` |
+| `T24` | `B05` | Narrator | So the useful picture is not a neat before-and-after chart, but several families of equipment existing alongside one another. | `T24_narrator_b05_04.mp3` |
+| `T25` | `B06` | Narrator | At first glance, this one looks remarkably like something from a hunting display. | `T25_narrator_b06_01.mp3` |
+| `T26` | `B06` | Narrator | It is actually the M-seventy-nine, an American grenade launcher. | `T26_narrator_b06_02.mp3` |
+| `T27` | `B06` | Narrator | It was introduced around the beginning of the nineteen sixties and became a familiar piece of Vietnam-era equipment. | `T27_narrator_b06_03.mp3` |
+| `T28` | `B06` | Narrator | A good reminder that the shape of an object does not always tell you its history. | `T28_narrator_b06_04.mp3` |
+| `T29` | `B07` | Narrator | The collection gets broader when we move beyond individual rifles. | `T29_narrator_b07_01.mp3` |
+| `T30` | `B07` | Narrator | American photographs repeatedly show the M-sixty machine gun in different military settings. | `T30_narrator_b07_02.mp3` |
+| `T31` | `B07` | Narrator | The Soviet-designed R-P-D appears in records of the opposing forces. | `T31_narrator_b07_03.mp3` |
+| `T32` | `B07` | Narrator | They belong to the same broad category, but each has its own history of production and adoption. | `T32_narrator_b07_04.mp3` |
+| `T33` | `B08` | Narrator | This photograph from nineteen sixty-six makes the collection much less tidy. | `T33_narrator_b08_01.mp3` |
+| `T34` | `B08` | Narrator | It shows captured equipment from different origins and generations gathered in one place. | `T34_narrator_b08_02.mp3` |
+| `T35` | `B08` | Narrator | An arsenal on paper can be sorted into clean columns. | `T35_narrator_b08_03.mp3` |
+| `T36` | `B08` | Narrator | A photograph like this is a useful reminder of how complicated the historical record can be. | `T36_narrator_b08_04.mp3` |
+| `T37` | `B09` | Narrator | Not everything in this arsenal belongs in a rifle display. | `T37_narrator_b09_01.mp3` |
+| `T38` | `B09` | Narrator | Mines and other explosive hazards formed another part of the war. | `T38_narrator_b09_02.mp3` |
+| `T39` | `B09` | Narrator | Military records describe the damage they caused to vehicles and the people caught around them. | `T39_narrator_b09_03.mp3` |
+| `T40` | `B09` | Narrator | Here, the human consequences matter more than the appearance of the objects. | `T40_narrator_b09_04.mp3` |
+| `T41` | `B10` | Narrator | There is one smaller object in the collection that deserves a closer look. | `T41_narrator_b10_01.mp3` |
+| `T42` | `B10` | Narrator | The first silhouette belongs to a Soviet design from the Second World War. | `T42_narrator_b10_02.mp3` |
+| `T43` | `B10` | Narrator | The second is a Vietnamese weapon known as the K-fifty-M. | `T43_narrator_b10_03.mp3` |
+| `T44` | `B10` | Narrator | Its story begins well outside Vietnam. | `T44_narrator_b10_04.mp3` |
+| `T45` | `B11` | Narrator | The story starts with the Soviet P-P-Sh-forty-one. | `T45_narrator_b11_01.mp3` |
+| `T46` | `B11` | Narrator | China later produced a related model known as the Type Fifty. | `T46_narrator_b11_02.mp3` |
+| `T47` | `B11` | Narrator | That design reached Vietnam, where the Z-One workshop became part of the story in nineteen sixty-two. | `T47_narrator_b11_03.mp3` |
+| `T48` | `B11` | Narrator | The historical records also describe an influence from a French design. | `T48_narrator_b11_04.mp3` |
+| `T49` | `B11` | Narrator | Soviet, Chinese, French and Vietnamese history, all connected through one object. | `T49_narrator_b11_05.mp3` |
+| `T50` | `B11` | Narrator | Quite a family tree for something that fits inside a museum case. | `T50_narrator_b11_06.mp3` |
+| `T51` | `B12` | Narrator | A postwar American intelligence guide also documents the K-fifty-M. | `T51_narrator_b12_01.mp3` |
+| `T52` | `B12` | Narrator | We can trace its historical connections, even if the available records leave workshop production totals uncertain. | `T52_narrator_b12_02.mp3` |
+| `T53` | `B12` | Narrator | That is what makes the surviving example interesting: a small piece of a much larger international history. | `T53_narrator_b12_03.mp3` |
+| `T54` | `B13` | Narrator | Step away from the display cases and the scale of the collection changes completely. | `T54_narrator_b13_01.mp3` |
+| `T55` | `B13` | Narrator | American Marines brought M-forty-eight tanks to Vietnam in nineteen sixty-five. | `T55_narrator_b13_02.mp3` |
+| `T56` | `B13` | Narrator | Armored carriers also became familiar in photographs of American and South Vietnamese forces. | `T56_narrator_b13_03.mp3` |
+| `T57` | `B13` | Narrator | The history of the M-one-thirteen includes South Vietnamese experience as well as American developments. | `T57_narrator_b13_04.mp3` |
+| `T58` | `B13` | Narrator | North Vietnamese tanks became part of the picture as the war expanded. | `T58_narrator_b13_05.mp3` |
+| `T59` | `B14` | Narrator | There is a small piece of this larger history on a museum wall in Hanoi. | `T59_narrator_b14_01.mp3` |
+| `T60` | `B14` | Narrator | Two anti-tank weapons are displayed together: the B-forty and the B-forty-one. | `T60_narrator_b14_02.mp3` |
+| `T61` | `B14` | Narrator | A wartime photograph connects the latter with soldier Le Van Ninh in nineteen seventy-two. | `T61_narrator_b14_03.mp3` |
+| `T62` | `B14` | Narrator | That connection takes us from an anonymous museum object back to a person in the historical record. | `T62_narrator_b14_04.mp3` |
+| `T63` | `B15` | Narrator | American and South Vietnamese records also feature the M-seventy-two, another anti-tank weapon. | `T63_narrator_b15_01.mp3` |
+| `T64` | `B15` | Narrator | The examples belong to different forces, yet all are part of the history of armored warfare in Vietnam. | `T64_narrator_b15_02.mp3` |
+| `T65` | `B15` | Narrator | The next part of the collection takes us from vehicles to the much larger infrastructure behind an army. | `T65_narrator_b15_03.mp3` |
+| `T66` | `B16` | Narrator | Artillery has a history that stretches far beyond the gun itself. | `T66_narrator_b16_01.mp3` |
+| `T67` | `B16` | Narrator | American forces brought older howitzer designs into Vietnam, including equipment with roots in the Second World War. | `T67_narrator_b16_02.mp3` |
+| `T68` | `B16` | Narrator | A newer model, the M-one-oh-two, entered the picture in nineteen sixty-six. | `T68_narrator_b16_03.mp3` |
+| `T69` | `B16` | Narrator | The photographs and records tell a story of transport, manufacturing and the work required to sustain a modern army. | `T69_narrator_b16_04.mp3` |
+| `T70` | `B17` | Narrator | This photograph from Bien Hoa in nineteen sixty-nine is worth a moment. | `T70_narrator_b17_01.mp3` |
+| `T71` | `B17` | Narrator | The men beside the enormous artillery equipment give us a sense of its physical scale. | `T71_narrator_b17_02.mp3` |
+| `T72` | `B17` | Narrator | The object belongs to the history of the M-one-oh-seven self-propelled gun. | `T72_narrator_b17_03.mp3` |
+| `T73` | `B17` | Narrator | But the image is also a record of work: the people and facilities needed to keep that equipment in service. | `T73_narrator_b17_04.mp3` |
+| `T74` | `B17` | Narrator | A museum label can give us a name. | `T74_narrator_b17_05.mp3` |
+| `T75` | `B17` | Narrator | This photograph gives us a human perspective. | `T75_narrator_b17_06.mp3` |
+| `T76` | `B18` | Narrator | North Vietnam had its own heavy artillery, including the Soviet-designed M-forty-six. | `T76_narrator_b18_01.mp3` |
+| `T77` | `B18` | Narrator | The museum example in Hanoi is another reminder of the international origins of the collection. | `T77_narrator_b18_02.mp3` |
+| `T78` | `B18` | Narrator | Vietnamese records place this type of artillery in the fighting of the late sixties and in the final phase of the war. | `T78_narrator_b18_03.mp3` |
+| `T79` | `B18` | Narrator | By then, the gallery has taken us from individual equipment to machines on an industrial scale. | `T79_narrator_b18_04.mp3` |
+| `T80` | `B19` | Narrator | And then there is the helicopter, one of the most familiar images of the Vietnam War. | `T80_narrator_b19_01.mp3` |
+| `T81` | `B19` | Narrator | American helicopter transports were already arriving in Saigon in nineteen sixty-one. | `T81_narrator_b19_02.mp3` |
+| `T82` | `B19` | Narrator | The Huey later became a familiar sight, and the Cobra joined the aircraft collection in nineteen sixty-seven. | `T82_narrator_b19_03.mp3` |
+| `T83` | `B19` | Narrator | Even this one category contains several generations and quite different types of aircraft. | `T83_narrator_b19_04.mp3` |
+| `T84` | `B20` | Narrator | The enormous aircraft at Duxford belongs to a very different kind of military history. | `T84_narrator_b20_01.mp3` |
+| `T85` | `B20` | Narrator | The B-fifty-two was originally built for nuclear deterrence. | `T85_narrator_b20_02.mp3` |
+| `T86` | `B20` | Narrator | In nineteen sixty-five, it began a new chapter in conventional bombing over Southeast Asia. | `T86_narrator_b20_03.mp3` |
+| `T87` | `B20` | Narrator | North Vietnam, meanwhile, introduced the Soviet-designed S-seventy-five air-defense system, known in the West as SAM-two. | `T87_narrator_b20_04.mp3` |
+| `T88` | `B20` | Narrator | The museum collection now includes machines that reflect the wider Cold War as well as Vietnam itself. | `T88_narrator_b20_05.mp3` |
+| `T89` | `B21` | Narrator | By December nineteen seventy-two, bombers and air defenses were central to the fighting over North Vietnam. | `T89_narrator_b21_01.mp3` |
+| `T90` | `B21` | Narrator | The records of that period differ, and the details deserve a closer look than a single comparison can give them. | `T90_narrator_b21_02.mp3` |
+| `T91` | `B21` | Narrator | For this collection, the important thing is the historical context in which these very different machines appeared. | `T91_narrator_b21_03.mp3` |
+| `T92` | `B22` | Narrator | A design from the forties, a Vietnamese workshop in the sixties, and aircraft conceived for the nuclear age. | `T92_narrator_b22_01.mp3` |
+| `T93` | `B22` | Narrator | They all belong in the same history. | `T93_narrator_b22_02.mp3` |
+| `T94` | `B22` | Narrator | The Vietnam War never had just one generation of military equipment. | `T94_narrator_b22_03.mp3` |
+| `T95` | `B22` | Narrator | And once you notice that, those familiar old photographs start to look a little different. | `T95_narrator_b22_04.mp3` |
 
 ---
 
-## 4. Khối Chữ Sạch Gửi TTS theo Beat (`Copy-Ready TTS Blocks` — Kiểm khớp `AA-22`)
+## 4. Khối Chữ Sạch Gửi TTS theo Beat (`Copy-Ready TTS Blocks` — AA-22)
 
-*(Ghi chú: Tầng 8 tạo `T01..T89` từ bảng `§3b`; các khối dưới giữ sạch 100% mã nguồn/thẻ diễn xuất để kiểm tự động qua `strip_voice_tags.py`.)*
-
-### `B01` (`0:00.0 – 0:20.0` · `non_vo=3.0s` + `37` từ = `15.0s` trong `17s` khả dụng)
+### `B01` (`0:00 – 0:22` · `46` đơn vị lời ≈ `18.6s` · `VO avail=21.5s`)
 ```text
-Side by side, these objects barely look like they belong to the same war. Some started in the nineteen forties. Others were built for nuclear deterrence. Together, they tell the story of how the Vietnam War changed.
+A rifle from the Second World War era. A bomber built for the nuclear age. Both belong in the story of Vietnam. And between them is an arsenal that is far more varied than its most famous images suggest. Here is how that collection came together.
 ```
 
-### `B02` (`0:20.0 – 0:55.0` · `83` từ = `33.6s` trong `35s` khả dụng)
+### `B02` (`0:22 – 0:55` · `70` đơn vị lời ≈ `28.4s` · `VO avail=33s`)
 ```text
-Start in the early nineteen sixties, with two American rifles sharing one display case. The M-fourteen—heavy walnut stock, seven-point-six-two millimeter rounds—still looked rooted in World War Two. Right beside it sits a shorter black-and-alloy rifle. In nineteen sixty-two, Pentagon researchers tested the early A-R-fifteen in Vietnam. Congressional records note they partly wanted a lighter rifle for South Vietnamese soldiers. In that report, their average build stood at five feet and ninety pounds.
+These two rifles share a museum display, but they look as if they come from different decades. The M-fourteen has the familiar look of a wooden-stock military rifle. The black rifle beside it belongs to a newer generation. In nineteen sixty-two, American researchers tested the early A-R-fifteen in Vietnam. South Vietnamese soldiers were part of that early story, not simply recipients of equipment chosen elsewhere.
 ```
 
-### `B03` (`0:55.0 – 1:35.0` · `86` từ = `34.9s` trong `40s` khả dụng)
+### `B03` (`0:55 – 1:30` · `74` đơn vị lời ≈ `30.0s` · `VO avail=35s`)
 ```text
-On paper, its smaller five-point-five-six millimeter round weighed roughly half as much, letting patrols carry more ammunition. Yet training manuals don't decide what happens in mud. In October nineteen sixty-seven, a Congressional inquiry investigated widespread rifle jams. Inspectors blamed a nineteen sixty-three ball-powder switch and missing cleaning kits. Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. Chrome-lined chambers fixed most failures on the M-sixteen-A-one, while tuned M-fourteens stayed on as sniper rifles.
+A modern appearance, however, is no guarantee of a smooth introduction. By nineteen sixty-seven, problems with the M-sixteen had reached a congressional inquiry. Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. That is one group of soldiers, not a statistic for the entire war. The rifle was subsequently revised, while the older M-fourteen remained in service in a different role. New equipment did not simply erase the old.
 ```
 
-### `B04` (`1:35.0 – 2:05.0` · `63` từ = `25.5s` trong `30s` khả dụng)
+### `B04` (`1:30 – 1:56` · `54` đơn vị lời ≈ `21.9s` · `VO avail=25.5s`)
 ```text
-Across the lines, popular memory pictures every Vietnamese fighter carrying an A-K-forty-seven. Archival photos from the sixties tell a wider story. Right beside the Kalashnikov came a semi-automatic carbine holding ten rounds internally, with a folding bayonet beneath its barrel. Known as the S-K-S, or Type Fifty-six carbine, it armed local guerrillas and regular battalions alike.
+Now turn to this archival photograph from the other side of the war. The rifle is not the Kalashnikov you might expect. It is an S-K-S, a Soviet-designed carbine also produced in China. Its appearance in wartime photographs is a reminder that the Vietnamese arsenal had more than one familiar silhouette.
 ```
 
-### `B05` (`2:05.0 – 2:35.0` · `67` từ = `27.2s` trong `30s` khả dụng)
+### `B05` (`1:56 – 2:25` · `64` đơn vị lời ≈ `25.9s` · `VO avail=29s`)
 ```text
-Set it beside the curved-magazine A-K-forty-seven—Soviet models and Chinese copies—and one supply rule stands out. Intelligence guides list the standard A-K at four-point-three kilograms with thirty rounds. Open files don't record year-by-year ratios between those two rifles. What they prove is logistics: both fired the exact same seven-point-six-two by thirty-nine millimeter round.
+The A-K-forty-seven and its Chinese relatives are among the better-known images of the war. But the S-K-S belongs in the collection too. The records we have do not establish exactly how common each was in every year. So the useful picture is not a neat before-and-after chart, but several families of equipment existing alongside one another.
 ```
 
-### `B06` (`2:35.0 – 3:10.0` · `68` từ = `27.6s` trong `35s` khả dụng)
+### `B06` (`2:25 – 2:52` · `59` đơn vị lời ≈ `23.9s` · `VO avail=27s`)
 ```text
-Between a hand grenade and a mortar sat an awkward distance. America's answer looked, honestly, like an oversized single-barrel hunting shotgun. Designed from nineteen fifty-two, the forty-millimeter M-seventy-nine hinged open to launch one explosive round far beyond throwing range. Issued widely from nineteen sixty-one, it looks quaint on a museum wall—yet Vietnam made it standard squad gear for the first time.
+At first glance, this one looks remarkably like something from a hunting display. It is actually the M-seventy-nine, an American grenade launcher. It was introduced around the beginning of the nineteen sixties and became a familiar piece of Vietnam-era equipment. A good reminder that the shape of an object does not always tell you its history.
 ```
 
-### `B07` (`3:10.0 – 3:45.0` · `69` từ = `28.0s` trong `35s` khả dụng)
+### `B07` (`2:52 – 3:18` · `53` đơn vị lời ≈ `21.5s` · `VO avail=26s`)
 ```text
-Sustained squad fire pulled both sides toward belt-fed machine guns. Allied troops relied on one multi-role seven-point-six-two millimeter gun—the M-sixty—mounted on bipods, helicopter doors, and armored carriers. Facing them, squads carried the Soviet-designed R-P-D light machine gun with a hundred-round belt drum. Crucially, that drum carried the same cartridge as the S-K-S and A-K.
+The collection gets broader when we move beyond individual rifles. American photographs repeatedly show the M-sixty machine gun in different military settings. The Soviet-designed R-P-D appears in records of the opposing forces. They belong to the same broad category, but each has its own history of production and adoption.
 ```
 
-### `B08` (`3:45.0 – 4:15.0` · `47` từ = `19.1s` trong `30s` khả dụng)
+### `B08` (`3:18 – 3:44` · `51` đơn vị lời ≈ `20.7s` · `VO avail=25.2s`)
 ```text
-Examine a nineteen sixty-six photograph of captured field gear, and neat national charts dissolve fast. Fighters carried Soviet patterns built in Chinese factories, World War Two holdovers, and captured American rifles together. Clean uniformity rarely survived the jungle—helping spark one of the war's oddest hybrids.
+This photograph from nineteen sixty-six makes the collection much less tidy. It shows captured equipment from different origins and generations gathered in one place. An arsenal on paper can be sorted into clean columns. A photograph like this is a useful reminder of how complicated the historical record can be.
 ```
 
-### `B09` (`4:15.0 – 4:35.0` · `43` từ = `17.4s` trong `20s` khả dụng)
+### `B09` (`3:44 – 4:08` · `48` đơn vị lời ≈ `19.5s` · `VO avail=24s`)
 ```text
-One weapon class never fit a rifle rack. Curved olive Claymore mines, stamped 'Front Toward Enemy,' guarded night perimeters. Meanwhile, an Army study estimated Viet Cong mines and traps caused around seventy percent of surveyed vehicle losses and twenty percent of casualties.
+Not everything in this arsenal belongs in a rifle display. Mines and other explosive hazards formed another part of the war. Military records describe the damage they caused to vehicles and the people caught around them. Here, the human consequences matter more than the appearance of the objects.
 ```
 
-### `B10` (`4:35.0 – 5:05.0` · `non_vo=2.0s` + `48` từ = `19.5s` trong `28s` khả dụng)
+### `B10` (`4:08 – 4:30` · `44` đơn vị lời ≈ `17.8s` · `VO avail=21s`)
 ```text
-Pause on these two outlines. Above hangs a full-length Soviet submachine gun from World War Two, wooden stock intact. Below sits a lighter nineteen sixty-two Vietnamese firearm clearly sharing the same barrel shroud. How did one jungle submachine gun gather design DNA from three different countries?
+There is one smaller object in the collection that deserves a closer look. The first silhouette belongs to a Soviet design from the Second World War. The second is a Vietnamese weapon known as the K-fifty-M. Its story begins well outside Vietnam.
 ```
 
-### `B11` (`5:05.0 – 5:45.0` · `77` từ = `31.2s` trong `40s` khả dụng)
+### `B11` (`4:30 – 5:05` · `74` đơn vị lời ≈ `30.0s` · `VO avail=35s`)
 ```text
-The trail crosses three nations and one small workshop. Soviet factories first built the P-P-Sh-forty-one around a heavy seventy-one-round drum. China later built its own copy, the Type Fifty, which reached Vietnam. In nineteen sixty-two, North Vietnam's Z-One workshop trimmed about seventy-six millimeters off the barrel shroud. Engineers chose a thirty-five-round curved magazine and borrowed a sliding wire stock from France's M-A-T-forty-nine.
+The story starts with the Soviet P-P-Sh-forty-one. China later produced a related model known as the Type Fifty. That design reached Vietnam, where the Z-One workshop became part of the story in nineteen sixty-two. The historical records also describe an influence from a French design. Soviet, Chinese, French and Vietnamese history, all connected through one object. Quite a family tree for something that fits inside a museum case.
 ```
 
-### `B12` (`5:45.0 – 6:15.0` · `51` từ = `20.7s` trong `30s` khả dụng)
+### `B12` (`5:05 – 5:27` · `44` đơn vị lời ≈ `17.8s` · `VO avail=22s`)
 ```text
-That hybrid origin isn't postwar folklore. Page eighty-one of the American Defense Intelligence Agency's recognition guide records the K-Fifty-M alongside its foreign ancestors. Open records still leave workshop production totals unconfirmed. Yet as one surviving object, it captures an army adapting imported hardware just before armored columns arrived.
+A postwar American intelligence guide also documents the K-fifty-M. We can trace its historical connections, even if the available records leave workshop production totals uncertain. That is what makes the surviving example interesting: a small piece of a much larger international history.
 ```
 
-### `B13` (`6:15.0 – 6:50.0` · `73` từ = `29.6s` trong `35s` khả dụng)
+### `B13` (`5:27 – 6:00` · `68` đơn vị lời ≈ `27.6s` · `VO avail=33s`)
 ```text
-By the mid-nineteen sixties, foot soldiers shared roads with steel. American Marines landed M-forty-eight-A-three medium tanks along the central coast in March nineteen sixty-five. A year later, Army units bolted gun shields onto open M-one-thirteen carriers—copied directly from South Vietnamese crews in nineteen sixty-three. From nineteen sixty-eight onward, North Vietnamese columns committed amphibious P-T-seventy-six and T-fifty-four tanks.
+Step away from the display cases and the scale of the collection changes completely. American Marines brought M-forty-eight tanks to Vietnam in nineteen sixty-five. Armored carriers also became familiar in photographs of American and South Vietnamese forces. The history of the M-one-thirteen includes South Vietnamese experience as well as American developments. North Vietnamese tanks became part of the picture as the war expanded.
 ```
 
-### `B14` (`6:50.0 – 7:25.0` · `69` từ = `28.0s` trong `35s` khả dụng)
+### `B14` (`6:00 – 6:30` · `62` đơn vị lời ≈ `25.1s` · `VO avail=29.5s`)
 ```text
-Heavy armor pushed shoulder-fired anti-tank rocket launchers onto every front. On one Hanoi museum wall, that shift sits inches apart. Above hangs the straight-tubed B-forty—the Soviet R-P-G-two issued from nineteen sixty-five. Below sits its flared-tail successor, the B-forty-one or R-P-G-seven—photographed with soldier Le Van Ninh near the northern border in nineteen seventy-two.
+There is a small piece of this larger history on a museum wall in Hanoi. Two anti-tank weapons are displayed together: the B-forty and the B-forty-one. A wartime photograph connects the latter with soldier Le Van Ninh in nineteen seventy-two. That connection takes us from an anonymous museum object back to a person in the historical record.
 ```
 
-### `B15` (`7:25.0 – 7:55.0` · `57` từ = `23.1s` trong `30s` khả dụng)
+### `B15` (`6:30 – 6:53` · `51` đơn vị lời ≈ `20.7s` · `VO avail=23s`)
 ```text
-Facing those tanks, American and South Vietnamese squads carried a disposable sixty-six-millimeter telescoping tube called the M-seventy-two Law. In May nineteen seventy-two across the Central Highlands, South Vietnam's Twenty-Third Division trained crews to meet advancing armor. Yet shoulder launchers reached only hundreds of meters—while heavier duels raged miles behind them.
+American and South Vietnamese records also feature the M-seventy-two, another anti-tank weapon. The examples belong to different forces, yet all are part of the history of armored warfare in Vietnam. The next part of the collection takes us from vehicles to the much larger infrastructure behind an army.
 ```
 
-### `B16` (`7:55.0 – 8:30.0` · `56` từ = `22.7s` trong `35s` khả dụng)
+### `B16` (`6:53 – 7:23` · `62` đơn vị lời ≈ `25.1s` · `VO avail=30s`)
 ```text
-Until now, almost every weapon here rode on a soldier's shoulder. Artillery turned the war into industrial logistics. Early batteries towed World War Two howitzers before shifting in March nineteen sixty-six to the lighter M-one-oh-two. Shedding weight let helicopters sling-load it onto hilltops, where its carriage spun three hundred sixty degrees.
+Artillery has a history that stretches far beyond the gun itself. American forces brought older howitzer designs into Vietnam, including equipment with roots in the Second World War. A newer model, the M-one-oh-two, entered the picture in nineteen sixty-six. The photographs and records tell a story of transport, manufacturing and the work required to sustain a modern army.
 ```
 
-### `B17` (`8:30.0 – 9:10.0` · `non_vo=2.0s` + `71` từ = `28.8s` trong `38s` khả dụng)
+### `B17` (`7:23 – 8:02` · `78` đơn vị lời ≈ `31.6s` · `VO avail=37.5s`)
 ```text
-At heavier calibers, industrial limits looked like pure physical labor. Outside Saigon in nineteen sixty-nine, crews stood beside the massive detached tube of an M-one-oh-seven one-seventy-five-millimeter self-propelled gun. Its one-hundred-seventy-four-pound shells flew past thirty kilometers. Intense pressure wore tubes out after roughly three hundred maximum-charge shots, forcing engineers to cut barrel swaps from six hours down to two.
+This photograph from Bien Hoa in nineteen sixty-nine is worth a moment. The men beside the enormous artillery equipment give us a sense of its physical scale. The object belongs to the history of the M-one-oh-seven self-propelled gun. But the image is also a record of work: the people and facilities needed to keep that equipment in service. A museum label can give us a name. This photograph gives us a human perspective.
 ```
 
-### `B18` (`9:10.0 – 9:45.0` · `65` từ = `26.4s` trong `35s` khả dụng)
+### `B18` (`8:02 – 8:33` · `67` đơn vị lời ≈ `27.2s` · `VO avail=31s`)
 ```text
-Answering across the artillery zone was North Vietnam's long-barreled one-thirty-millimeter M-forty-six towed gun. Reaching well beyond twenty kilometers, it shelled positions near the northern demilitarized zone from nineteen sixty-eight onward. In April nineteen seventy-five, Vietnamese records report eighty-nine shells struck an airbase north of Saigon. Runways closed and over twenty aircraft burned—where artillery touched the sky.
+North Vietnam had its own heavy artillery, including the Soviet-designed M-forty-six. The museum example in Hanoi is another reminder of the international origins of the collection. Vietnamese records place this type of artillery in the fighting of the late sixties and in the final phase of the war. By then, the gallery has taken us from individual equipment to machines on an industrial scale.
 ```
 
-### `B19` (`9:45.0 – 10:15.0` · `58` từ = `23.5s` trong `30s` khả dụng)
+### `B19` (`8:33 – 9:01` · `59` đơn vị lời ≈ `23.9s` · `VO avail=28s`)
 ```text
-No machine defined daily Vietnam photography quite like the helicopter. Thirty-two American H-twenty-one transports reached Saigon in December nineteen sixty-one, before the open-door Huey became the main troop carrier. Dedicated Cobra gunships followed in September nineteen sixty-seven. Yet rotorcraft worked just above the treetops, far below Cold War aircraft flying miles overhead.
+And then there is the helicopter, one of the most familiar images of the Vietnam War. American helicopter transports were already arriving in Saigon in nineteen sixty-one. The Huey later became a familiar sight, and the Cobra joined the aircraft collection in nineteen sixty-seven. Even this one category contains several generations and quite different types of aircraft.
 ```
 
-### `B20` (`10:15.0 – 10:55.0` · `71` từ = `28.8s` trong `40s` khả dụng)
+### `B20` (`9:01 – 9:37` · `76` đơn vị lời ≈ `30.8s` · `VO avail=36s`)
 ```text
-That dark underside at the Duxford museum marks a dramatic conversion. Built for nuclear deterrence, B-fifty-two bombers were reconfigured for conventional bombs in nineteen sixty-five. Modified Big Belly planes carried up to one hundred eight bombs, logging over one hundred twenty-six thousand sorties. Rising to meet them was North Vietnam's S-seventy-five missile—or SAM-two—which scored its first downing in July nineteen sixty-five.
+The enormous aircraft at Duxford belongs to a very different kind of military history. The B-fifty-two was originally built for nuclear deterrence. In nineteen sixty-five, it began a new chapter in conventional bombing over Southeast Asia. North Vietnam, meanwhile, introduced the Soviet-designed S-seventy-five air-defense system, known in the West as SAM-two. The museum collection now includes machines that reflect the wider Cold War as well as Vietnam itself.
 ```
 
-### `B21` (`10:55.0 – 11:30.0` · `non_vo=2.0s` + `59` từ = `23.9s` trong `33s` khả dụng)
+### `B21` (`9:37 – 10:02` · `54` đơn vị lời ≈ `21.9s` · `VO avail=25s`)
 ```text
-In December nineteen seventy-two, both systems clashed over northern skies—leaving sharply different counts. Air Force records list fifteen B-fifty-twos lost across eleven days of Linebacker Two. Vietnamese press reports cite twenty-seven, while Hanoi's National Museum of History cites twenty-nine of thirty-four aircraft total. Historians point to different counting windows and damage rules.
+By December nineteen seventy-two, bombers and air defenses were central to the fighting over North Vietnam. The records of that period differ, and the details deserve a closer look than a single comparison can give them. For this collection, the important thing is the historical context in which these very different machines appeared.
 ```
 
-### `B22` (`11:30.0 – 11:55.0` · `53` từ = `21.5s` trong `25s` khả dụng)
+### `B22` (`10:02 – 10:29` · `51` đơn vị lời ≈ `20.7s` · `VO avail=27s`)
 ```text
-Put this entire gallery side by side, and one truth stays clear. These weapons didn't arrive from a single decade, and they didn't move in only one direction. From adapted nineteen forties submachine guns to high-altitude missiles, every object records how armies pushed old designs and new hardware to fit one war.
+A design from the forties, a Vietnamese workshop in the sixties, and aircraft conceived for the nuclear age. They all belong in the same history. The Vietnam War never had just one generation of military equipment. And once you notice that, those familiar old photographs start to look a little different.
 ```
 
-*(Beat `B23` `11:55.0 – 12:15.0` `20.0s`: Không có lời đọc — `VO=N/A` dành cho `Selected Sources` và `End Screen`.)*
+B23 (`10:29 – 10:54`): VO=N/A.
 
 ---
 
 ## 5. Thời lượng & Trạng thái Nghe (`AA-23`)
 
-| Hạng mục | Kết quả / trạng thái | Minh chứng |
-| :--- | :--- | :--- |
-| **Thời lượng tính (`Calculated`)** | **`555.8 s` lời + `29.0 s` khoảng lặng tách riêng = `584.8 s` hoạt động trong cửa sổ `735 s` (`12:15`)** | `05_SCRIPT.md` (`1,371` từ đọc mở gạch nối / `1,207` từ ghép @ `148 WPM` `basis=effective`); toàn bộ `22/22` beat có lời đều thấp hơn `VO avail`. |
-| **Giọng thử (`Proxy voice`)** | *Chưa đo (Unmeasured)* | Không sinh audio thử tự động; dùng thông số `148 WPM` đo từ giọng cấu hình cùng kênh làm cơ sở lập kế hoạch. |
-| **Giọng đúng cấu hình (`Configured voice`)** | *Chưa đo (Pending Owner TTS)* | Chờ Owner duyệt gói tiền kỳ `HG-2` rồi xuất `T01..T89` tại Tầng 8 (`validate-production`). |
-| **Nghe kiểm tra (`Listening review`)** | *Pending audio generation* | Bàn giao kiểm thực tế phát âm tiếng Việt/mã quân sự (`Le Van Ninh`, `P-P-Sh`, `M-one-oh-seven`, `SAM-two`) ở Tầng 8 trước `HG-3`. |
+| Hạng mục | Kết quả |
+| :--- | :--- |
+| Calculated | 1309 đơn vị lời / 95 câu, khoảng 530.7s @148 WPM; 4.8s hold trước lời, 25s cuối phi thoại, 93.5s còn lại cho nhịp hình/nhạc. Tổng cửa sổ ứng viên 10:54. |
+| Proxy voice | Unmeasured — chỉ dùng WPM tham chiếu cũ. |
+| Configured voice | Pending Owner TTS. |
+| Listening review | Pending; nghe cả câu riêng và mạch nối chương ở 1x. |
 
-**Bàn giao phụ thuộc được phép:**
-- **Tầng 6 (`write-storyboard`):** Chuyển `non_vo` (`3s`, `2s`, `2s`, `2s`, `20s`) và khoảng đệm tự nhiên trong từng beat thành thời lượng shot thực tế, giữ `B23` sạch phụ đề/đồ họa phía phải cho nút Subscribe (`AA-24`).
-- **Tầng 8 (`validate-production`):** Owner chọn/thu giọng cho `T01..T89` (`D-212`), đo độ dài từng tệp `.mp3`, kiểm phát âm `§2` khi nghe audio thật và xác nhận `-14.0 LUFS (±1.0)` trước `HG-3`.
+**Bàn giao:** Đồng bộ 04, 06 và timeline theo cửa sổ mới sau bàn đọc. Không áp đặt số giây bằng cách retime voice. Kiểm câu, nhạc, ambience và điểm rơi hình trên preview; cân nhắc bỏ tiếp những câu không tạo giá trị. Chạy check_narration.py, strip_voice_tags.py, check_docs.py trong repo trước khi tái duyệt. Không tự ghi QG-5 PASS.

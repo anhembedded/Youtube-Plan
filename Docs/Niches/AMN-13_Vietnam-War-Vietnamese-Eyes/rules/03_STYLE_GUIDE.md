@@ -2,7 +2,7 @@
 
 - **Mã ngách:** `AMN-13`
 - **Tên ngách:** Where They Stood: Vietnam War (`vietnam-war-vietnamese-eyes`)
-- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ *Field Guide*, chống đồng nhất ánh sáng cứng nhắc & cấm *skeletal animation* theo [`SRC-586`](../Sources.md)/[`SRC-587`](../Sources.md) ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md), [D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md))
+- **Ngày ban hành:** 2026-11-19 (Ghi đè đồng bộ chuẩn hệ thống `V3` ngày 2026-11-25, đồng bộ *Field Guide*, chống đồng nhất ánh sáng cứng nhắc, cấm *skeletal animation* & cập nhật quy tắc bàn đọc/kết `SRC-588` ngày 2026-12-12, căn cứ [D-141](../../../Decisions/D-141_three-process-8-layer-documentary-system.md), [D-142](../../../Decisions/D-142_amn13-two-content-axes-military-and-human-stories.md), [D-151](../../../Decisions/D-151_amn13-editorial-philosophy-option-a-and-dramatic-voice.md))
 - **Hồ sơ gốc:** [`../Channel/Identity-and-Profile.md`](../Channel/Identity-and-Profile.md), [`../Channel/Editorial-and-Trust.md`](../Channel/Editorial-and-Trust.md), [`../Channel/FX-Catalogue.md`](../Channel/FX-Catalogue.md), [`../Channel/Art/`](../Channel/Art/)
 
 ---
@@ -35,7 +35,8 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
 Để phim khép lại câu hỏi chính rồi mới hiện CTA đăng ký bằng chữ; phim nhiều tập có thể dùng một câu chuyển ngắn trong lời dẫn mà giữ nguyên nhịp lắng của đoạn kết.
 
 - **Chữ trên hình (EN):** **WHERE THEY STOOD** · The Vietnam War, told from where they stood. · **Subscribe for more stories.** (Bản VI chuyển ngữ khẩu hiệu và CTA, giữ tên kênh).
-- **Bố cục:** Chữ kênh bên trái, chừa vùng phải sạch cho nút Subscribe và ô xem tiếp; giữ chuyển động nhẹ và nhạc kết tách biệt.
+- **Bố cục (`SRC-588`):** **Tách bạch 2 trạng thái** cuối phim dài (`~25 s` tổng: `~10 s` thẻ **`Selected Sources`** sạch gọn $\rightarrow$ **`~15 s` End Screen native** riêng biệt, **tuyệt đối không** nhồi nguồn và CTA/nút End Screen trên cùng một khung hình); giữ chữ kênh bên trái, chừa vùng phải sạch cho nút Subscribe và ô xem tiếp; giữ chuyển động nhẹ và nhạc kết giải quyết tự nhiên (không cắt nhạc hay fade đột ngột).
+- **Nhãn danh tính trên khung (`SRC-588`):** Chỉ hiển thị tên mã/hiệu hiện vật khi lời dẫn thực sự gọi tên hoặc giải thích vai trò của nó (không bật nhãn spoil sớm trước `0–3 s` hay khi chưa vào câu).
 - **Điểm đến:** Ưu tiên tập kế tiếp đã công khai $\rightarrow$ playlist công khai phù hợp $\rightarrow$ chỉ đặt nút Subscribe (không đặt chữ giữ chỗ *"coming soon"* chiếm vùng nút).
 
 | Bước | Việc cần bàn giao |
@@ -100,7 +101,7 @@ Hai trục nội dung (*Military History* và *Human Stories*) **dùng chung m�
   > *"Curious, knowledgeable, observant, conversational, lightly witty, respectful, and historically independent."*
   *(Hóm hỉnh nhẹ nhàng trước sự kỳ lạ trong thiết kế/quy trình; **tuyệt đối không** đùa cợt trên thương vong, đau khổ hay bi kịch con người; là lối kể chuyện dẫn dắt có lời bình tự nhiên — **không phải** phim tài liệu quan sát câm không VO.)*
 
-- **Quy tắc Tổng hợp với `WORKFLOW_05`:** Theo bản sắc [CH-7](../Channel/Editorial-and-Trust.md#12-ch-7--lưỡi-dao-biên-tập--hai-hệ-thống-kể-chuyện) và kiểm nhịp bằng cách nghe hiểu (ưu tiên `140–155 WPM` tự nhiên ở bản dài EN tùy trụ cột). Dùng các mốc câu ở Tầng 0B làm tín hiệu rà soát. Người kể giữ khoảng cách với tư liệu và không nhập vai nhân chứng.
+- **Quy tắc Tổng hợp với `WORKFLOW_05` (`SRC-588`):** Theo bản sắc [CH-7](../Channel/Editorial-and-Trust.md#12-ch-7--lưỡi-dao-biên-tập--hai-hệ-thống-kể-chuyện) và kiểm nhịp bằng bàn đọc `1x` với nhạc tạm. Biến thiên độ dài câu tự nhiên theo suy nghĩ; **không ép tốc độ đọc hay `retime` giọng vừa timecode** (đo take thật trước rồi mới chỉnh thời lượng hình/timeline). Người kể giữ khoảng cách với tư liệu, không nhập vai nhân chứng, không đùa ngay sau nhịp kể hậu quả con người, và chỉ tạo tiếng động môi trường mang tính `designed sound` (không giả âm băng ghi âm lịch sử).
 - **Quy chuẩn TTS Tag & `video-retime` (`SRC-153`):** Chỉ dùng dấu câu tự nhiên (`—`, `…`, xuống dòng) và Audio Tags hợp lệ của Eleven v4/v3 (`[thoughtfully]`, `[quietly]`, `[short pause]`, `[pause]`); **cấm** nhúng `<break>` SSML hay `[pause x.xs]` trong text TTS (`strip_voice_tags.py` sạch); mọi khoảng lặng `>= 0.8 s` tách ra dòng ghi chú `video-retime` riêng trong `05b_VOICE_PRODUCTION.md`.
 
 ### 4.2. Thông số Nhịp đọc theo Định dạng (`FORMAT VOICE & PACING PROFILES`)
