@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-01` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `10–15 phút` *(không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 42 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS (long/03 v1.3 & short/03 v1.2, SRC-586)`, `QG-4`: `🟢 PASS` — sẵn sàng mở **Tầng 5 `write-script`**)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 42 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS`, **`QG-5`: `🟢 PASS` (`long/en` `1,371` từ đọc / `12:15` & `short/en` `153` từ đọc / `1:08`)** — sẵn sàng mở **Tầng 6 `write-storyboard`**)
 
 ---
 
@@ -24,8 +24,8 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04`: `12:15`, `23` beat) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04`: `12:15`, `23` beat) | 🟢 PASS (`05` `1,371` từ đọc / `05b` `T01..T89`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | 🟢 PASS (`05` `153` từ đọc / `05b` `T01..T12`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
 
@@ -56,3 +56,4 @@
 | 2026-12-12 | `long/en` & `short/en` | Owner duyệt Phương án C & đóng `Q-044` ([`SRC-585`](../../Sources.md)); nâng `QG-2 -> 🟢 PASS` và soạn [`long/03_DIRECTOR_BLUEPRINT.md`](long/03_DIRECTOR_BLUEPRINT.md) + [`short/03_DIRECTOR_BLUEPRINT.md`](short/03_DIRECTOR_BLUEPRINT.md) trình `🔴 HG-1` | 0 | Owner + Trợ lý | `Q-044 Closed`, `02` `🟢 PASS`, `long/03` & `short/03` chờ `HG-1` |
 | 2026-12-12 | `long/en` & `short/en` | Owner sửa [`long/03`](long/03_DIRECTOR_BLUEPRINT.md) (`v1.1` *Observation-led Refinement*, `REVISE` chờ kiểm kho & manifest); Trợ lý kiểm đủ `42` tệp lập [`assets/MANIFEST.md`](assets/MANIFEST.md) (`31 READY`, `6 CONDITIONAL`, `5 EXCLUDED/AVOID`: loại `VA-06`, `VA-22`, `VA-34` & tránh callouts `VA-42/43`), tích hợp `long/03 v1.2` & đồng bộ `short/03 v1.1` về `🟡 Chờ Owner duyệt (HG-1)` | 0 | Owner + Trợ lý | `assets/MANIFEST.md`, `long/03 v1.2`, `short/03 v1.1`, `02_SOURCE_DOSSIER.md` đồng bộ |
 | 2026-12-12 | `long/en` & `short/en` | Owner (`OWNER REVIEW — Director Blueprint v1.2`, `SRC-586`) phê duyệt mở `HG-1` sau `4` hiệu chỉnh trước khóa; hoàn tất đồng bộ `long/03 v1.3` + `short/03 v1.2` (`HG-1 LOCKED`, `Concept A` chính) và chạy xong Tầng 4 (`long/04` `12:15` / `23` beat; `short/04` `1:08` / `6` beat, `QG-4 🟢 PASS`) | 0 | Owner + Trợ lý | `long/03 v1.3`, `short/03 v1.2`, `long/04_STORY_ARCHITECTURE.md`, `short/04_STORY_ARCHITECTURE.md` |
+| 2026-12-12 | `long/en` & `short/en` | Owner chỉ thị đồng bộ luật ngách (`SRC-587`); cập nhật Tầng 0 (`rules/00..03`) + `Channel/` và hoàn tất **Tầng 5 (`write-script`, `QG-5 🟢 PASS`)**: 3 lượt viết + `check_narration.py` + `strip_voice_tags.py` + đối chiếu 1:1 `AA-22/23` (`long/en` `1,371` từ đọc / `T01..T89` / `555.8s` VO; `short/en` `153` từ đọc / `T01..T12` / `55.6s` VO) | 0 | Trợ lý | `long/en/05_SCRIPT.md`, `long/en/05b_VOICE_PRODUCTION.md`, `short/en/05_SCRIPT.md`, `short/en/05b_VOICE_PRODUCTION.md` |
