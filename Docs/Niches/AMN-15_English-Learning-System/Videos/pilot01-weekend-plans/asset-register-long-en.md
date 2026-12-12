@@ -391,3 +391,7 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-840 | `owner-review/comic-story-replay/pilot01-v226-story-master.mp4` | v2.26 story review master from VA-837, Hook v2.20 and ENV06-B; includes both restored transitions. | In-house review | 2026-12-12 |
 
 | VA-841 | `owner-review/comic-story-replay/pilot01-v227-story-master.mp4` | v2.27 story master for both viewings, derived from VA-840 with café and market entrance footage. | In-house review | 2026-12-12 |
+
+| VA-842 | `assets/images/s04-v228/VA-842_s04-gemma-tv-laugh.png` | Native ImageGen edit. Sofa TV laugh, matching VA-285 and BP-14. | In-house review | 2026-12-12 |
+| VA-843 | `assets/images/s04-v228/VA-843_s04-gemma-settles.png` | Native ImageGen edit. Quiet exhale with chopsticks on bowl. | In-house review | 2026-12-12 |
+| VA-844 | `owner-review/s04-v228/s04-v228-cinematic.mp4` | S04 v2.28 clean review excerpt, tracks for both passes. | In-house review | 2026-12-12 |
