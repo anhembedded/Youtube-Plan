@@ -86,7 +86,8 @@ Owner chọn C cho S03/S06, A cho S27/S51, B cho S29/S46 và Full-frame Document
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | `Đối chiếu khung trích và cue thoại của sáu shot` | Sáu shot đủ mặt | 20 shot trong bốn trích đoạn, 34 MP3 gốc, đã xem khung trích | Pass |
 | 2 | `Đếm bảy hàng đối chiếu và xác nhận mọi liên kết dẫn tới tệp có thật` | Bảy đối chiếu | Chrome 1280 và 390 px tải 20 ảnh, 7 hàng đối chiếu và metadata của cả 4 MP4 | Pass |
-| 3 | `ffmpeg -v error -i <preview.mp4> -f null -` và `python .github/scripts/check_docs.py` | Không lỗi | 4 MP4 1280 × 720 ở 24 fps, 4.176 khung hình, dưới 50 MiB/tệp. Timeline và lint sạch | Pass |
+| 3 | `ffmpeg -v error -i <preview.mp4> -f null -` và `python .github/scripts/check_docs.py` | Không lỗi | 4 MP4 1280 × 720 ở 24 fps (`opening.mp4` 6.64 MiB, `lineage.mp4` 5.81 MiB, `scale.mp4` 3.91 MiB, `callback.mp4` 3.34 MiB), 4.176 khung hình, 0 lỗi `DL-1..3`, 0 lỗi giải mã | Pass |
+| 4 (FX Redesign) | `vidkit video-cutout` (S06 M16 VA-26 hàng 3) + tái kết xuất `VP-037` + kiểm trực quan `S05/S06/S07/S23/S24/S45` từ MP4 | Hết phông xanh S06; hết nhãn nổi & lưới tối | Đã duyệt trực quan 6 khung trích sau sửa trong `#fx-redesign` cùng mẫu Owner & bản trước; `timeline.json` pass `video-timeline` & `video-build --lint-only`; không đổi mã `tools/vidkit/` | Pass |
 
 - **Independent review:** QG-7 chạy trên gói tiền kỳ được cập nhật sau lần duyệt mỹ thuật.
 
@@ -95,3 +96,5 @@ Owner chọn C cho S03/S06, A cho S27/S51, B cho S29/S46 và Full-frame Document
 [Trang nghiệm thu](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/art-direction-review/acceptance.html) có bốn trích đoạn và mục so riêng theo từng mẫu. Hai ảnh thử matte có hụt chi tiết nên dùng ảnh gốc trong đoạn trình. Owner duyệt mỹ thuật sau khi xem. Storyboard toàn tập v2.0 còn nguyên làm mốc trước khi cập nhật Tầng 6.
 
 Theo phản hồi Owner, đã bổ sung ba asset UI ImageGen và mục so trước/sau vào [trang nghiệm thu](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/art-direction-review/acceptance.html#ai-ui).
+
+Vòng sửa FX trên pilot VP-037 (2026-12-12): dùng `vidkit video-cutout` (`birefnet-general`) tách sạch nền cây M16 hàng ba VA-26 cho `S06`, đồng bộ `S05`, `S07`, `S23`, `S24`, `S45` theo hệ Historical Editorial Cinema bằng `group`/keyframe/easing/FX-24 sẵn có trên nền 3 asset ImageGen đã khóa (không thêm/sửa FX trong `tools/vidkit/`), xuất 4 MP4 mới và bổ sung mục đối chiếu 3 cột (Mẫu Owner · Bản trước · Bản mới từ MP4) tại [mục Nghiệm thu sửa FX](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/art-direction-review/acceptance.html#fx-redesign). `QG-7` và `HG-2` giữ nguyên trạng thái chờ.

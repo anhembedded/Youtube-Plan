@@ -114,6 +114,45 @@
     },
     "VA-337": {
       "file": "plates/rifles-archive.jpg"
+    },
+    "VA-338": {
+      "file": "plates/s05-editorial-base.jpg"
+    },
+    "VA-339": {
+      "file": "plates/s05-case-print.png"
+    },
+    "VA-340": {
+      "file": "plates/s07-editorial-base.jpg"
+    },
+    "VA-341": {
+      "file": "plates/s07-infantry-print.png"
+    },
+    "VA-342": {
+      "file": "plates/s23-archival-desk.jpg"
+    },
+    "VA-343": {
+      "file": "plates/s23-print-ppsh41.png"
+    },
+    "VA-344": {
+      "file": "plates/s23-print-k50m.png"
+    },
+    "VA-345": {
+      "file": "plates/s24-spotlight-stage.jpg"
+    },
+    "VA-346": {
+      "file": "plates/s24-k50m-mounted.png"
+    },
+    "VA-347": {
+      "file": "plates/s24-placard.png"
+    },
+    "VA-348": {
+      "file": "plates/s45-editorial-spread.jpg"
+    },
+    "VA-349": {
+      "file": "plates/s45-huey-card.png"
+    },
+    "VA-350": {
+      "file": "plates/s45-cobra-card.png"
     }
   },
   "tracks": [
@@ -165,8 +204,7 @@
           "id": "S05",
           "start": 19,
           "end": 26,
-          "picture": "VA-405",
-          "source": "Photo: Joe Loong · CC BY-SA 2.0"
+          "picture": "VA-338"
         },
         {
           "id": "S06",
@@ -179,40 +217,19 @@
           "id": "S07",
           "start": 35,
           "end": 47,
-          "picture": "VA-337",
-          "source": "Archival photo: U.S. infantry · field context",
-          "frame": {
-            "zoom": 1.0
-          },
-          "move": {
-            "zoom": 1.047
-          }
+          "picture": "VA-340"
         },
         {
           "id": "S23",
           "start": 47,
           "end": 55,
-          "picture": "VA-423",
-          "source": "Photos: National Museum of Scotland and captured collection",
-          "frame": {
-            "zoom": 1.0
-          },
-          "move": {
-            "zoom": 1.047
-          }
+          "picture": "VA-342"
         },
         {
           "id": "S24",
           "start": 55,
           "end": 65,
-          "picture": "VA-424",
-          "source": "Photo: captured collection · public domain",
-          "frame": {
-            "zoom": 1.0
-          },
-          "move": {
-            "zoom": 1.047
-          }
+          "picture": "VA-345"
         },
         {
           "id": "S25",
@@ -266,14 +283,7 @@
           "id": "S45",
           "start": 120,
           "end": 131,
-          "picture": "VA-322",
-          "source": "Images: U.S. DoD / NARA · public domain",
-          "frame": {
-            "zoom": 1.0
-          },
-          "move": {
-            "zoom": 1.047
-          }
+          "picture": "VA-348"
         },
         {
           "id": "S46",
@@ -873,6 +883,355 @@
             "size": 24,
             "edge": 0,
             "panel": false
+          }
+        },
+        {
+          "id": "ui-disclosure-S05",
+          "start": 19,
+          "end": 26,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "case-print-S05",
+          "start": 19.08,
+          "end": 26,
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "FX-01",
+                "picture": "VA-339",
+                "dz": 0,
+                "transparent": true
+              }
+            ],
+            "keys": [
+              {
+                "t": 0,
+                "x": 22,
+                "y": 14,
+                "opacity": 0
+              },
+              {
+                "t": 0.65,
+                "x": 0,
+                "y": 0,
+                "opacity": 1,
+                "ease": "out_cubic"
+              },
+              {
+                "t": 6.9,
+                "x": 0,
+                "y": 0,
+                "scale": 1.022,
+                "opacity": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "ui-disclosure-S07",
+          "start": 35,
+          "end": 47,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "infantry-print-S07",
+          "start": 35.08,
+          "end": 47,
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "FX-01",
+                "picture": "VA-341",
+                "dz": 0,
+                "transparent": true
+              }
+            ],
+            "keys": [
+              {
+                "t": 0,
+                "x": 18,
+                "y": 12,
+                "opacity": 0
+              },
+              {
+                "t": 0.65,
+                "x": 0,
+                "y": 0,
+                "opacity": 1,
+                "ease": "out_cubic"
+              },
+              {
+                "t": 11.8,
+                "x": -4,
+                "y": 0,
+                "scale": 1.022,
+                "opacity": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "ui-disclosure-S23",
+          "start": 47,
+          "end": 55,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "print-ppsh41-S23",
+          "start": 47.08,
+          "end": 55,
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "FX-01",
+                "picture": "VA-343",
+                "dz": 0,
+                "transparent": true
+              }
+            ],
+            "keys": [
+              {
+                "t": 0,
+                "y": 16,
+                "opacity": 0
+              },
+              {
+                "t": 0.55,
+                "y": 0,
+                "opacity": 1,
+                "ease": "out_cubic"
+              }
+            ]
+          }
+        },
+        {
+          "id": "print-k50m-S23",
+          "start": 47.78,
+          "end": 55,
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "FX-01",
+                "picture": "VA-344",
+                "dz": 0,
+                "transparent": true
+              }
+            ],
+            "keys": [
+              {
+                "t": 0,
+                "y": 20,
+                "opacity": 0
+              },
+              {
+                "t": 0.6,
+                "y": 0,
+                "opacity": 1,
+                "ease": "out_cubic"
+              }
+            ]
+          }
+        },
+        {
+          "id": "soviet-accent-S23",
+          "start": 51.22,
+          "end": 55,
+          "layer": {
+            "fx": "FX-24",
+            "edge": 0.12,
+            "marks": [
+              {
+                "box": [
+                  0.142,
+                  0.296,
+                  0.34,
+                  0.301
+                ],
+                "kind": "underline",
+                "write_on": 0.55,
+                "trim": [
+                  0,
+                  1
+                ],
+                "colour": [
+                  191,
+                  143,
+                  79
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "ui-disclosure-S24",
+          "start": 55,
+          "end": 65,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "plate-k50m-S24",
+          "start": 55.06,
+          "end": 65,
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "FX-01",
+                "picture": "VA-346",
+                "dz": 0,
+                "transparent": true
+              }
+            ],
+            "keys": [
+              {
+                "t": 0,
+                "y": 14,
+                "opacity": 0
+              },
+              {
+                "t": 0.6,
+                "y": 0,
+                "opacity": 1,
+                "ease": "out_cubic"
+              },
+              {
+                "t": 9.8,
+                "y": -4,
+                "scale": 1.028,
+                "opacity": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "placard-k50m-S24",
+          "start": 55.65,
+          "end": 65,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-347",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "ui-disclosure-S45",
+          "start": 120,
+          "end": 131,
+          "layer": {
+            "fx": "FX-19",
+            "category": "today",
+            "badge": "",
+            "text": "Illustrative AI texture",
+            "x": 0.8,
+            "y": 0.055,
+            "size": 24,
+            "edge": 0,
+            "panel": false
+          }
+        },
+        {
+          "id": "huey-card-S45",
+          "start": 120.15,
+          "end": 131,
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "FX-01",
+                "picture": "VA-349",
+                "dz": 0,
+                "transparent": true
+              }
+            ],
+            "keys": [
+              {
+                "t": 0,
+                "y": 18,
+                "opacity": 0
+              },
+              {
+                "t": 0.55,
+                "y": 0,
+                "opacity": 1,
+                "ease": "out_cubic"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cobra-card-S45",
+          "start": 122.4,
+          "end": 131,
+          "layer": {
+            "fx": "group",
+            "layers": [
+              {
+                "fx": "FX-01",
+                "picture": "VA-350",
+                "dz": 0,
+                "transparent": true
+              }
+            ],
+            "keys": [
+              {
+                "t": 0,
+                "y": 18,
+                "opacity": 0
+              },
+              {
+                "t": 0.55,
+                "y": 0,
+                "opacity": 1,
+                "ease": "out_cubic"
+              }
+            ]
           }
         }
       ]

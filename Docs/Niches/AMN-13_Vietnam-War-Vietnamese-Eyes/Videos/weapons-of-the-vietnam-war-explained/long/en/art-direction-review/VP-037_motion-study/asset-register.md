@@ -10,7 +10,7 @@
 | VA-303 | `plates/opening-source-label.png` | EP-01 motion study original editorial artwork | Project original | 2026-12-12 |
 | VA-304 | `ai-ui/editorial-materials-v2.jpg` | Built-in ImageGen UI and EP-01 editorial typography | Project original | 2026-12-12 |
 | VA-305 | `plates/material-m14.png` | VA-25, Armémuseum, locked lower crop | CC BY-SA 4.0 | 2026-12-12 |
-| VA-306 | `plates/material-m16.png` | VA-26, Joe Loong, locked horizontal row | CC BY-SA 2.0 | 2026-12-12 |
+| VA-306 | `plates/material-m16.png` | VA-26 (row 3 cutout via vidkit video-cutout birefnet-general), Joe Loong | CC BY-SA 2.0 | 2026-12-12 |
 | VA-307 | `ai-ui/archival-lineage-v2.jpg` | Built-in ImageGen UI and EP-01 editorial typography | Project original | 2026-12-12 |
 | VA-308 | `ai-ui/lineage-ppsh41-ai-paper-v2.png` | VA-08 and SOURCE_DOSSIER F-05, ImageGen UI paper | CC0, project captions | 2026-12-12 |
 | VA-309 | `ai-ui/lineage-type50-ai-paper-v2.png` | SOURCE_DOSSIER F-05, ImageGen UI paper | Project original | 2026-12-12 |
@@ -42,6 +42,19 @@
 | VA-423 | `../../preview/S23_preview.jpg` | EP-01 QG-6 v2.0 S23, VA-08 and VA-07 | See EP-01 MANIFEST | 2026-12-12 |
 | VA-424 | `../../preview/S24_preview.jpg` | EP-01 QG-6 v2.0 S24, VA-07 | See EP-01 MANIFEST | 2026-12-12 |
 | VA-337 | `plates/rifles-archive.jpg` | VA-02, archive photograph of U.S. infantry, later field context | Public domain | 2026-12-12 |
+| VA-338 | `plates/s05-editorial-base.jpg` | Built-in ImageGen UI (editorial) and EP-01 integrated exhibition placard | Project original + Joe Loong credit | 2026-12-12 |
+| VA-339 | `plates/s05-case-print.png` | VA-26, Joe Loong, full museum display case framed on parchment | CC BY-SA 2.0 | 2026-12-12 |
+| VA-340 | `plates/s07-editorial-base.jpg` | Built-in ImageGen UI (editorial) and EP-01 integrated field placard | Project original + USAHEC credit | 2026-12-12 |
+| VA-341 | `plates/s07-infantry-print.png` | VA-02, U.S. Army (USAHEC), full infantry field photograph on parchment | Public domain | 2026-12-12 |
+| VA-342 | `plates/s23-archival-desk.jpg` | Built-in ImageGen UI (archival desk) and comparative file heading | Project original | 2026-12-12 |
+| VA-343 | `plates/s23-print-ppsh41.png` | VA-08, National Museum of Scotland, archival dossier print | CC0 | 2026-12-12 |
+| VA-344 | `plates/s23-print-k50m.png` | VA-07, captured collection, contained full print on parchment card | Public domain | 2026-12-12 |
+| VA-345 | `plates/s24-spotlight-stage.jpg` | Built-in ImageGen UI (exhibition spotlight stage) | Project original | 2026-12-12 |
+| VA-346 | `plates/s24-k50m-mounted.png` | VA-07, captured collection, contained full museum frame | Public domain | 2026-12-12 |
+| VA-347 | `plates/s24-placard.png` | EP-01 exhibition wall placard typography | Project original | 2026-12-12 |
+| VA-348 | `plates/s45-editorial-spread.jpg` | Built-in ImageGen UI dark olive texture spread | Project original | 2026-12-12 |
+| VA-349 | `plates/s45-huey-card.png` | VA-19, U.S. DoD / VNAF Sóc Trăng 1970, role editorial card | Public domain | 2026-12-12 |
+| VA-350 | `plates/s45-cobra-card.png` | VA-49, NARA Pleiku 1969 (AH-1G Cobra 1967), role editorial card | Public domain | 2026-12-12 |
 | VA-501 | `../../../../assets/audio/T01_narrator_b01_01.mp3` | Owner-approved EP-01 v2.0 Eleven v4 narration | Project voice | 2026-12-12 |
 | VA-502 | `../../../../assets/audio/T02_narrator_b01_02.mp3` | Owner-approved EP-01 v2.0 Eleven v4 narration | Project voice | 2026-12-12 |
 | VA-503 | `../../../../assets/audio/T03_narrator_b01_03.mp3` | Owner-approved EP-01 v2.0 Eleven v4 narration | Project voice | 2026-12-12 |
