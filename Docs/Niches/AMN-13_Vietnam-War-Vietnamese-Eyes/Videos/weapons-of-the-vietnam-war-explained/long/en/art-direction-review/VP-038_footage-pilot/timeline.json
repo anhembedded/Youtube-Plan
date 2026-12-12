@@ -1,0 +1,696 @@
+{
+  "schema": "timeline/1",
+  "pictures": {
+    "VA-08": {
+      "file": "../../../../assets/images/VA-08_ppsh41-museum.jpg"
+    },
+    "VA-16": {
+      "file": "../../../../assets/images/VA-16_m48-patton-an-lao.jpg"
+    },
+    "VA-20": {
+      "file": "plates/scale-usaf-archive.jpg"
+    },
+    "VA-21": {
+      "file": "../../../../assets/images/VA-21_sam2-dvina-vietnam.jpg"
+    },
+    "VA-25": {
+      "file": "../../../../assets/images/VA-25_m14-museum-nobg.png"
+    },
+    "VA-26": {
+      "file": "../../../../assets/images/VA-26_m16a1-vietnam-era-museum.jpg"
+    },
+    "VA-27": {
+      "file": "../../../../assets/images/VA-27_ak47-type2-nobg.png"
+    },
+    "VA-40": {
+      "file": "plates/scale-b52.jpg"
+    },
+    "VA-47": {
+      "file": "../../../../assets/images/VA-47_m102-105mm-firebase-exodus.jpg"
+    },
+    "VA-48": {
+      "file": "../../../../assets/images/VA-48_h21-flightline-1963.jpg"
+    },
+    "VA-302": {
+      "file": "plates/opening-title.png"
+    },
+    "VA-348": {
+      "file": "plates/s45-editorial-spread.jpg"
+    },
+    "VA-349": {
+      "file": "plates/s45-huey-footage-frame.png"
+    },
+    "VA-350": {
+      "file": "plates/s45-cobra-card.png"
+    },
+    "VA-490": {
+      "file": "plates/s49-sky-split.jpg"
+    },
+    "VA-301": {
+      "file": "plates/s03-m14.png"
+    },
+    "VA-303": {
+      "file": "plates/s03-ak47.png"
+    }
+  },
+  "clips": {
+    "VF-02": "../../../../assets/clips/VF-02_foulke1524_uh1-laikhe-takeoff.mp4",
+    "VF-04": "../../../../assets/clips/VF-04_usaf1968_b52d-tarmac-ubon.mp4",
+    "VF-04b": "../../../../assets/clips/VF-04b_usaf1968_b52d-cockpit.mp4",
+    "VF-05": "../../../../assets/clips/VF-05_usmc_medina-uh1-hd-1967.mp4",
+    "VF-05b": "../../../../assets/clips/VF-05b_usmc_medina-rotor-hd-1967.mp4",
+    "VF-07": "../../../../assets/clips/VF-07_foulke0787_m113-reeds-1967.mp4",
+    "VF-07b": "../../../../assets/clips/VF-07b_foulke0787_m113-logs-1967.mp4",
+    "VF-08": "../../../../assets/clips/VF-08_arc31818_ch47-sling-1968.mp4",
+    "VF-08b": "../../../../assets/clips/VF-08b_arc31818_uh1-lz-1968.mp4",
+    "VF-11": "../../../../assets/clips/VF-11_foulke0781_arvn-155mm-1967.mp4",
+    "VF-12": "../../../../assets/clips/VF-12_arc31818_arty-crew-1968.mp4",
+    "VF-13": "../../../../assets/clips/VF-13_usarmy_chinook-1967.mp4"
+  },
+  "tracks": [
+    {
+      "name": "Picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01",
+          "start": 0.0,
+          "end": 4.0,
+          "picture": "VA-08",
+          "source": "Photo: National Museum of Scotland · CC0",
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.07
+          }
+        },
+        {
+          "id": "S02",
+          "start": 4.0,
+          "end": 7.15,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-04",
+            "from": 2.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "source": "Footage: U.S. Air Force (Ubon RTAFB, 1968 · Public domain)"
+        },
+        {
+          "id": "S03",
+          "start": 7.15,
+          "end": 13.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-05b",
+            "from": 0.5,
+            "fit": "contain",
+            "fade": [
+              0.2,
+              0.2
+            ]
+          },
+          "source": "Footage: US National Archives 127-R-4819 (CC BY 3.0) + Armemuseum"
+        },
+        {
+          "id": "S04",
+          "start": 13.0,
+          "end": 19.0,
+          "picture": "VA-26",
+          "source": "Photo: Joe Loong · CC BY-SA 2.0",
+          "frame": {
+            "zoom": 1.02
+          },
+          "move": {
+            "zoom": 1.08
+          }
+        },
+        {
+          "id": "S30",
+          "start": 19.0,
+          "end": 27.3,
+          "picture": "VA-16",
+          "source": "Photo: Darryl Arizo / NARA (An Lao, 1967 · Public domain)",
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.07
+          }
+        },
+        {
+          "id": "S31a",
+          "start": 27.3,
+          "end": 34.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-07",
+            "from": 1.0,
+            "fit": "contain",
+            "fade": [
+              0.2,
+              0.15
+            ]
+          },
+          "source": "Footage: U.S. Army DASPO 1040VI0787 (Plain of Reeds, Feb 1967 · PD)"
+        },
+        {
+          "id": "S31b",
+          "start": 34.5,
+          "end": 43.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-07b",
+            "from": 1.5,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.2
+            ]
+          },
+          "source": "Footage: U.S. Army DASPO 1040VI0787 (M113 Log Tow · PD)"
+        },
+        {
+          "id": "S37a",
+          "start": 43.0,
+          "end": 51.0,
+          "picture": "VA-47",
+          "source": "Photo: NARA 111-CCV-226-CC70294 (Firebase Exodus, 1970 · PD)",
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.05
+          }
+        },
+        {
+          "id": "S37b",
+          "start": 51.0,
+          "end": 56.2,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-08",
+            "from": 1.5,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "source": "Footage: NARA ARC 31818 (CH-47 Sling-Load, Loc Ninh Mar 1968 · PD)"
+        },
+        {
+          "id": "S38a",
+          "start": 56.2,
+          "end": 61.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-11",
+            "from": 2.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "source": "Footage: U.S. Army DASPO 1040VI0781 (ARVN 155mm, Feb 1967 · PD)"
+        },
+        {
+          "id": "S38b",
+          "start": 61.5,
+          "end": 67.0,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-12",
+            "from": 1.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.2
+            ]
+          },
+          "source": "Footage: NARA ARC 31818 (Loc Ninh Artillery, Mar 1968 · PD)"
+        },
+        {
+          "id": "S43a",
+          "start": 67.0,
+          "end": 70.4,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-05",
+            "from": 4.0,
+            "fit": "contain",
+            "fade": [
+              0.2,
+              0.15
+            ]
+          },
+          "source": "Footage: US National Archives 127-R-4819 (Oct 1967 · CC BY 3.0)"
+        },
+        {
+          "id": "S43b",
+          "start": 70.4,
+          "end": 73.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-02",
+            "from": 3.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "source": "Footage: U.S. Army DASPO 1040VI1524 (Lai Khe · PD)"
+        },
+        {
+          "id": "S44",
+          "start": 73.8,
+          "end": 80.35,
+          "picture": "VA-48",
+          "source": "Photo: SP5 Charles E. Sparrow / NARA (Feb 1963 · PD)",
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.06
+          }
+        },
+        {
+          "id": "S45",
+          "start": 80.35,
+          "end": 91.75,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-348",
+            "dz": 0,
+            "source": "Footage: NARA ARC 31818 · Photo: NARA (PD)",
+            "source_column": "right",
+            "source_y": 0.048
+          }
+        },
+        {
+          "id": "S46a",
+          "start": 91.75,
+          "end": 96.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-04",
+            "from": 2.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "source": "Footage: U.S. Air Force (Ubon RTAFB, 1968 · Public domain)"
+        },
+        {
+          "id": "S46b",
+          "start": 96.5,
+          "end": 100.0,
+          "picture": "VA-40",
+          "source": "Photo: M J Richardson (Duxford · CC BY-SA 2.0)",
+          "frame": {
+            "zoom": 1.08
+          },
+          "move": {
+            "zoom": 1.0
+          }
+        },
+        {
+          "id": "S47a",
+          "start": 100.0,
+          "end": 104.2,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-04b",
+            "from": 2.0,
+            "fit": "contain",
+            "fade": [
+              0.15,
+              0.15
+            ]
+          },
+          "source": "Footage: U.S. Air Force (B-52D Cockpit, 1968 · PD)"
+        },
+        {
+          "id": "S47b",
+          "start": 104.2,
+          "end": 106.9,
+          "picture": "VA-20",
+          "source": "Photo: U.S. Air Force (Arc Light · Public domain)",
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.05
+          }
+        },
+        {
+          "id": "S48",
+          "start": 106.9,
+          "end": 119.25,
+          "picture": "VA-21",
+          "source": "Photo: kitmasterbloke (Hanoi PKKQ Museum · CC BY 2.0)",
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.06
+          }
+        },
+        {
+          "id": "S49",
+          "start": 119.25,
+          "end": 126.3,
+          "picture": "VA-490",
+          "source": "Archival & Museum Sources · December 1972",
+          "frame": {
+            "zoom": 1.04
+          },
+          "move": {
+            "zoom": 1.0
+          }
+        },
+        {
+          "id": "S50a",
+          "start": 126.3,
+          "end": 130.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-05b",
+            "from": 2.0,
+            "fit": "contain",
+            "fade": [
+              0.35,
+              0.3
+            ]
+          },
+          "source": "Footage: US National Archives 127-R-4819 (CC BY 3.0)"
+        },
+        {
+          "id": "S50b",
+          "start": 130.5,
+          "end": 135.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-13",
+            "from": 8.5,
+            "fit": "contain",
+            "fade": [
+              0.3,
+              0.6
+            ]
+          },
+          "source": "Footage: U.S. Army (1967 · Public domain)"
+        }
+      ]
+    },
+    {
+      "name": "Compositing",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "ov-s03-m14",
+          "start": 7.25,
+          "end": 13.0,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-301",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "ov-s03-ak47",
+          "start": 7.25,
+          "end": 13.0,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-303",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "ov-s03-title",
+          "start": 7.35,
+          "end": 12.9,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-302",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade"
+          }
+        },
+        {
+          "id": "ov-s45-vf08b",
+          "start": 80.5,
+          "end": 91.75,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-08b",
+            "from": 0.25,
+            "fit": "contain",
+            "rect": [
+              0.086,
+              0.155,
+              0.42,
+              0.601
+            ],
+            "border": false,
+            "fade": [
+              0.3,
+              0.2
+            ]
+          }
+        },
+        {
+          "id": "ov-s45-huey-frame",
+          "start": 80.5,
+          "end": 91.75,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-349",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "Footage: NARA ARC 31818 · Photo: NARA (PD)",
+            "source_column": "right",
+            "source_y": 0.048
+          }
+        },
+        {
+          "id": "ov-s45-cobra",
+          "start": 83.2,
+          "end": 91.75,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-350",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "Footage: NARA ARC 31818 · Photo: NARA (PD)",
+            "source_column": "right",
+            "source_y": 0.048
+          }
+        }
+      ]
+    },
+    {
+      "name": "Narration",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01",
+          "audio": "../../../../assets/audio/T01_narrator_b01_01.mp3",
+          "text": "A submachine gun with roots in the Second World War.",
+          "start": 0.4
+        },
+        {
+          "id": "T02",
+          "audio": "../../../../assets/audio/T02_narrator_b01_02.mp3",
+          "text": "A bomber designed for the nuclear age.",
+          "start": 4.1
+        },
+        {
+          "id": "T03",
+          "audio": "../../../../assets/audio/T03_narrator_b01_03.mp3",
+          "text": "Both belong to the history of the Vietnam War.",
+          "start": 7.3
+        },
+        {
+          "id": "T04",
+          "audio": "../../../../assets/audio/T04_narrator_b01_04.mp3",
+          "text": "And between them are some unexpected chapters of military history.",
+          "start": 11.0
+        },
+        {
+          "id": "T05",
+          "audio": "../../../../assets/audio/T05_narrator_b01_05.mp3",
+          "text": "Let's start with the rifles.",
+          "start": 16.0
+        },
+        {
+          "id": "T55",
+          "audio": "../../../../assets/audio/T55_narrator_b13_01.mp3",
+          "text": "Now the scale changes.",
+          "start": 19.3
+        },
+        {
+          "id": "T56",
+          "audio": "../../../../assets/audio/T56_narrator_b13_02.mp3",
+          "text": "American Marines brought M-forty-eight tanks to Vietnam in nineteen sixty-five.",
+          "start": 21.9
+        },
+        {
+          "id": "T57",
+          "audio": "../../../../assets/audio/T57_narrator_b13_03.mp3",
+          "text": "Armored carriers became familiar in photographs of American and South Vietnamese forces.",
+          "start": 27.5
+        },
+        {
+          "id": "T58",
+          "audio": "../../../../assets/audio/T58_narrator_b13_04.mp3",
+          "text": "There is a detail worth remembering: American developments of the M-one-thirteen drew on South Vietnamese experience.",
+          "start": 33.2
+        },
+        {
+          "id": "T67",
+          "audio": "../../../../assets/audio/T67_narrator_b16_01.mp3",
+          "text": "Artillery brings a very different history into view.",
+          "start": 43.3
+        },
+        {
+          "id": "T68",
+          "audio": "../../../../assets/audio/T68_narrator_b16_02.mp3",
+          "text": "American forces used howitzers with roots in the Second World War, and a newer model, the M-one-oh-two, entered the picture in nineteen sixty-six.",
+          "start": 47.15
+        },
+        {
+          "id": "T69",
+          "audio": "../../../../assets/audio/T69_narrator_b16_03.mp3",
+          "text": "Behind these machines was an enormous amount of transport, manufacturing and human work.",
+          "start": 56.3
+        },
+        {
+          "id": "T70",
+          "audio": "../../../../assets/audio/T70_narrator_b16_04.mp3",
+          "text": "One photograph makes that especially clear.",
+          "start": 62.8
+        },
+        {
+          "id": "T80",
+          "audio": "../../../../assets/audio/T80_narrator_b19_01.mp3",
+          "text": "The Huey is one of the familiar images of Vietnam.",
+          "start": 67.4
+        },
+        {
+          "id": "T81",
+          "audio": "../../../../assets/audio/T81_narrator_b19_02.mp3",
+          "text": "But the helicopter story began earlier.",
+          "start": 71.4
+        },
+        {
+          "id": "T82",
+          "audio": "../../../../assets/audio/T82_narrator_b19_03.mp3",
+          "text": "American transports, including the H-twenty-one, arrived in Saigon in nineteen sixty-one.",
+          "start": 74.45
+        },
+        {
+          "id": "T83",
+          "audio": "../../../../assets/audio/T83_narrator_b19_04.mp3",
+          "text": "Then came the familiar Huey and, in nineteen sixty-seven, the Cobra.",
+          "start": 80.6
+        },
+        {
+          "id": "T84",
+          "audio": "../../../../assets/audio/T84_narrator_b19_05.mp3",
+          "text": "Put those photographs together and even the helicopter story has several distinct chapters.",
+          "start": 86.1
+        },
+        {
+          "id": "T85",
+          "audio": "../../../../assets/audio/T85_narrator_b20_01.mp3",
+          "text": "And here is a machine from an entirely different world.",
+          "start": 92.0
+        },
+        {
+          "id": "T86",
+          "audio": "../../../../assets/audio/T86_narrator_b20_02.mp3",
+          "text": "The B-fifty-two was originally built for nuclear deterrence.",
+          "start": 95.75
+        },
+        {
+          "id": "T87",
+          "audio": "../../../../assets/audio/T87_narrator_b20_03.mp3",
+          "text": "In nineteen sixty-five, its history took a new direction in conventional bombing over Southeast Asia.",
+          "start": 100.15
+        },
+        {
+          "id": "T88",
+          "audio": "../../../../assets/audio/T88_narrator_b20_04.mp3",
+          "text": "North Vietnam also introduced the Soviet-designed S-seventy-five air-defense system, known in the West as SAM-two.",
+          "start": 107.1
+        },
+        {
+          "id": "T89",
+          "audio": "../../../../assets/audio/T89_narrator_b20_05.mp3",
+          "text": "The wider Cold War had left its mark on Vietnam's military history.",
+          "start": 114.7
+        },
+        {
+          "id": "T90",
+          "audio": "../../../../assets/audio/T90_narrator_b21_01.mp3",
+          "text": "By December nineteen seventy-two, bombers and air defenses were central to the fighting over North Vietnam.",
+          "start": 119.5
+        }
+      ]
+    },
+    {
+      "name": "Fallback score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "bgm-open",
+          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-21a_investigative-rural-pulse.mp3",
+          "start": 0.0,
+          "end": 19.0,
+          "below_voice_db": 19,
+          "fade_in": 0.4,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-heavy",
+          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-19_solemn-rural-tension_take1.mp3",
+          "start": 19.0,
+          "end": 67.0,
+          "below_voice_db": 22,
+          "fade_in": 0.4,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-sky",
+          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-05_piano-cello-history-take4_75s.mp3",
+          "start": 67.0,
+          "end": 135.5,
+          "below_voice_db": 19,
+          "fade_in": 0.4,
+          "fade_out": 1.2,
+          "loop": true
+        }
+      ]
+    }
+  ]
+}

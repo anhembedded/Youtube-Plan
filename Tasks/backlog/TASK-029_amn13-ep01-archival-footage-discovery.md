@@ -5,7 +5,7 @@
 **Reasoning demand:** High — tìm, kiểm chứng hình ảnh & bản quyền đa kho lưu trữ trước khi tái cấu trúc Tầng 6.
 **Readiness:** Ready — Owner ban hành quyết định `D-216` (`SRC-591`), tạm ngừng polish FX `EP-01`.
 **Priority:** P1
-**Board:** Đã cập nhật luật riêng `AMN-13`, mở lại Tầng 2 và trích kiểm `13` clip `PD-USGov` / `CC BY 3.0` + `5` cuộn `CC0` + `3` kho cần cấp phép; chờ Owner duyệt shortlist để tích hợp vào `06` & timeline toàn tập.
+**Board:** Đã khóa luật riêng `AMN-13` (`D-216`), cắt trích `13` clip `PD-USGov` / `CC BY 3.0` (`footage.html`); Owner chốt chỉ dùng nguồn phim đã sạch bản quyền; đã nâng cấp `06 v3.0`, làm mới `54/54` khung & dựng thử Vidkit `VP-038` (`Opening · Armor/Heavy · Sky`), chờ Owner duyệt để chạy `QG-7` & dựng trọn `54` shot.
 **Source:** Owner (`OWNER DECISION — AMN-13 Archival Footage Discovery`, `2026-12-12`, `SRC-591`).
 **Risk:** 🟡 — clip độ phân giải SD (`468×360`–`720×480`) phải giữ `"fit": "contain"`; tư liệu `LoC RVN`, `TTU` và phía Việt Nam thuộc diện cần xin phép bản quyền (`Tier C`).
 **Size:** M — cập nhật Tầng 0C/Channel `AMN-13`, mở lại `02`/`MANIFEST`, trích kiểm `13` clip và đánh giá lại `06` (`54` shot).
@@ -49,8 +49,8 @@ Review 54 khung `EP-01` phát hiện `assets/clips/` có `0` clip (toàn bộ `4
 
 - [x] 1. Ban hành [D-216](../../Docs/Decisions/D-216_amn13-mandatory-archival-footage-discovery.md), [`SRC-591`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Sources.md) và cập nhật riêng [`02_EVIDENCE_RULES.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/02_EVIDENCE_RULES.md) + [`Editorial-and-Trust.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Editorial-and-Trust.md) (`0` thay đổi `Documentary-System/common/`).
 - [x] 2. Tìm kiếm, cắt trích, kiểm giải mã `0` lỗi và xem khung từng clip vào [`assets/clips/`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/clips/) (`13` tệp `VF-02..VF-13` + `5` cuộn `AO-01..AO-05` + `3` kho `Tier C`), ghi đủ `7` trường trong [`MANIFEST.md` §2](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/MANIFEST.md#2-kiểm-kê-tư-liệu-hình-ảnh-động-vf-02vf-13--kho-ứng-viên--rule-02-footage-discovery-d-216) và [`02_SOURCE_DOSSIER.md` §7.4](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/02_SOURCE_DOSSIER.md#74-bổ-sung-kết-quả-tìm-kiếm-footage-lịch-sử-d-216-2026-12-12--tác-động-lên-storyboard--kịch-bản).
-- [ ] 3. Owner duyệt danh sách footage đề xuất (gồm quyết định có kéo thêm `AO-01..AO-05` / mở cấp phép `Tier C` hay không, và lựa chọn nhạc/phụ đề A-B).
-- [ ] 4. Tích hợp footage được duyệt vào `06_VISUAL_STORYBOARD.md` (chỉ sửa kịch bản nếu có phát hiện hình thực sự cần sửa), dựng bản `54` shot Vidkit (`fit: "contain"`), chạy `QG-7` và trình `HG-2`.
+- [x] 3. Owner duyệt danh sách footage đề xuất (*"ok vậy dùng phim có phép thui"* — chốt chỉ dùng `13` clip `PD-USGov` / `CC BY 3.0` đã sạch bản quyền tại `footage.html`, không lấy/không chờ xin phép kho `Tier C`).
+- [ ] 4. Tích hợp footage được duyệt vào `06_VISUAL_STORYBOARD.md` (đã xong `06 v3.0`, `54/54` khung & dựng thử Vidkit `VP-038_footage-pilot` `135.5 s`), chờ Owner xem bản thử mới + chốt phụ đề/nhạc để dựng trọn bộ `54` shot (`8:46`), chạy `QG-7` và trình `HG-2`.
 
 ## 4. Approach
 
@@ -69,14 +69,14 @@ Tìm qua API công khai của Wikimedia Commons (`William Foulke`, `NARA 127-R-4
 | :---: | :--- | :--- | :--- | :--- |
 | 1 | `python .github/scripts/check_docs.py` | 0 lỗi | `check_docs.py` sạch trên toàn bộ `D-216`, `rules/`, `Channel/`, `02`, `MANIFEST`, `TRACKING`, `TASK-029` | Pass |
 | 2 | `ffprobe` & `ffmpeg -v error -i <clip> -f null -` + đọc contact sheet | 13 clip `< 50 MiB`, `dec=0`, hết slate | `13` tệp `1.05–10.90 MiB`, `dec=0`, kiểm mắt `vf_local/vf_extra/vf12_clean_start/vf05b_mid` | Pass |
-| 3 | Xác nhận của Owner trong chat | Có quyết định duyệt shortlist | — | Pending |
-| 4 | `vidkit video-build` 54 shot + `QG-7` | Pass `QG-7` | — | Pending |
+| 3 | Xác nhận của Owner trong chat | Có quyết định duyệt shortlist | Owner duyệt trang `footage.html` & chốt *"ok vậy dùng phim có phép thu"* (Phương án A) | Pass |
+| 4 | `check_stock`, `craft_signals`, `storyboard_html --check-previews`, `vidkit video-build` (`VP-038`) | Pass `06 v3.0`, dựng thử `VP-038` sạch & chạy `QG-7` | `check_stock` `0` missing, `storyboard_html` `54/54`, `VP-038` `135.5s` `DL-1..3 PASS`, chờ dựng trọn `54` shot + `QG-7` | In progress |
 
 - **Independent review:** Tầng 2 (`02_SOURCE_DOSSIER.md` + `MANIFEST.md` §2) được trình Owner kiểm trực tiếp; sau khi tích hợp lại Tầng 6, toàn bộ gói tiền kỳ đi qua phản biện độc lập 5 vai `QG-7` (`review-preproduction`) trước `HG-2`.
 
 ## Resume
 
-- **Last verified result:** Đã trích & kiểm giải mã `dec=0` và xem ảnh đầu–giữa–cuối cho toàn bộ `13` clip trong `assets/clips/` (`VF-02..VF-13`, `1.05–10.90 MiB/tệp`, không slate đầu, không `[BAN-06]`), kiểm lưới thumbnail `5` cuộn `Archive.org CC0` (`AO-01..AO-05`) và xác nhận tình trạng quyền `LoC` / `TTU` / `Viện Phim VN-DSF`.
-- **Unchecked criteria:** AC 3 (chờ Owner duyệt shortlist footage, quyết định nhánh cần cấp phép `Tier C`, phụ đề A/B và nhạc `BGM-23..26`) và AC 4 (cập nhật `06_VISUAL_STORYBOARD.md` + dựng `54` shot + `QG-7` / `HG-2`).
-- **Blocker:** Chờ quyết định của Owner về danh sách footage đề xuất & hướng xử lý các kho `Tier C` (`LOC-RVN-450`, `TTU-VVA-MI`, `VN-VFI-DSF`).
-- **Next action:** Sau khi Owner chọn clip giữ/bổ sung, nếu có yêu cầu kéo thêm trong `AO-01..AO-05` (`PIN 30249`, `ARC 31793`, `PIN 52240`, `PIN 20051`, `PIN 27007`), tải và kiểm từng đoạn; sau đó cập nhật `06_VISUAL_STORYBOARD.md` kết hợp `4` lớp hình ảnh (`D-216`) và mở dựng toàn tập `54` shot (`8:46`) trước khi chạy `QG-7`.
+- **Last verified result:** Owner đã chốt chỉ dùng phim đã sạch quyền (`VF-02..VF-13`); đã cập nhật `06_VISUAL_STORYBOARD.md` lên `v3.0` (`06b v2.1`), làm mới `54/54` khung xem trước (`storyboard_html.py` `0` lỗi thiếu file, `check_stock.py` `0` missing, `craft_signals.py` `11/12` `none`), và dựng xong pilot Vidkit `VP-038_footage-pilot` (`135.5 s`, `DL-1..3 PASS`, `3` clip `footage-opening.mp4` `4.00 MiB`, `footage-armor-heavy.mp4` `11.30 MiB`, `footage-sky.mp4` `16.86 MiB`, `-14.5`..`-14.7 LUFS`) gắn lên `acceptance.html#footage-integration`.
+- **Unchecked criteria:** AC 4 phần dựng bản `54` shot đầy đủ (`8:46`) + chạy phản biện 5 vai `QG-7` (`review-preproduction`) + trình `HG-2` (và chờ Owner chốt phụ đề A/B + có tạo `BGM-23..26` hay dùng fallback).
+- **Blocker:** Chờ Owner xem xong 3 clip `VP-038` tại `acceptance.html#footage-integration` + `06_VISUAL_STORYBOARD_review.html` và chốt phụ đề/nhạc trước khi chạy `QG-7` & dựng `54` shot.
+- **Next action:** Sau khi Owner duyệt bản xem thử tích hợp footage và chốt lựa chọn phụ đề/nhạc, mở phản biện độc lập 5 vai `QG-7` (`review-preproduction`) trên gói `06 v3.0` + `06b v2.1`, sau đó dựng trọn bộ `54` shot (`8:46`) trình `HG-2`.

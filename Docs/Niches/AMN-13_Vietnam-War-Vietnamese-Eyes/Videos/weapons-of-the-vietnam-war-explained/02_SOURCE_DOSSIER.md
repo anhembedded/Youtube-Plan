@@ -5,7 +5,7 @@ version: 2.1
 topic: weapons-of-the-vietnam-war-explained
 niche: AMN-13 (Where They Stood - Vietnam War)
 series_ep: EP-01 / 10 (D-215)
-status: 🟡 VISUAL FOOTAGE REOPENED (QG-2 · D-216)
+status: 🟢 PASS (v2.1 · QG-2 + D-216 Archival Footage Cleared)
 owner: Nathan Tran
 last_updated: 2026-12-12
 upstream: 01_EDITORIAL_DIRECTION.md (v1.2 — Observation-led Discovery & Illustrated Curiosity)
@@ -16,7 +16,7 @@ upstream: 01_EDITORIAL_DIRECTION.md (v1.2 — Observation-led Discovery & Illust
 - **Hồ sơ thượng nguồn:** [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) (`v1.2` · *Observation-led Discovery & Illustrated Curiosity* · `Illustrated Military Field Guide`, `DUAL-SPLIT`: Long `16:9` tham khảo `10–15 phút` + Short `9:16` phễu `D-088`).
 - **Tài liệu cố vấn & quyết định mở series:** [`Advisory.md`](../../Idea/Military-Encyclopedia-and-Content-Pillars/Advisory.md) ([`SRC-558`](../../Sources.md)) · [`D-215`](../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md) · [`SRC-585`](../../Sources.md).
 - **Kho lưu trữ văn bản & hình ảnh nội bộ:** [`sources/README.md`](sources/README.md) $\rightarrow$ toàn văn tại [`../../Evidence/`](../../Evidence/) (`SRC-559`..`SRC-583`, `SRC-588`, `SRC-591`); danh mục kiểm kê chi tiết **`46` tệp ảnh** (`assets/images/`, `35 READY`, `7 CONDITIONAL`, `5 EXCLUDED/HOLD/AVOID`) và **`13` đoạn phim lưu trữ đã cắt trích sạch** (`VF-02..VF-13` tại [`assets/clips/`](assets/clips/), cộng `5` cuộn Archive.org `CC0` đã kiểm ảnh mẫu và `3` nhánh lưu trữ `Tier C` cần cấp phép) lưu tại [`assets/MANIFEST.md`](assets/MANIFEST.md). *(Lưu ý: `noBG` chỉ là thao tác trình bày, không đổi phân loại `T1/T6` gốc và không xóa bỏ nghĩa vụ ghi công `CC BY`/`CC BY-SA`.)*
-- **Kết luận cổng `QG-2` (`v2.1` — Mở lại Bổ sung Footage theo `D-216` / `SRC-591`, `2026-12-12`):** **`🟡 VISUAL FOOTAGE SHORTLIST READY FOR REVIEW`** *(Mở lại phần nghiên cứu hình ảnh tại Tầng 2 theo chỉ thị Owner `2026-12-12` [`SRC-591`](../../Sources.md) & [`D-216`](../../../../Decisions/D-216_amn13-mandatory-archival-footage-discovery.md) để bổ sung tư liệu hình ảnh động trước khi khóa lại Tầng 6/kịch bản. Đã trích kiểm `13` clip `🟢 CLEARED / CC BY 3.0` phủ `Opening`, `Armor`, `Heavy Arsenal`, `War in the Sky`, `Infantry`; nhánh phía Việt Nam & `LoC/TTU` được gắn rõ **`🔴 PERMISSION REQUIRED (Tier C)`** chờ quyết định của Owner.)*
+- **Kết luận cổng `QG-2` (`v2.1` — Bổ sung Footage theo `D-216` / `SRC-591`, Owner đã chốt Phương án A dùng nguồn đã sạch bản quyền `2026-12-12`):** **`🟢 PASS (13 CLIP VF-02..VF-13 ĐÃ TÍCH HỢP VÀO 06 v3.0)`** *(Mở lại phần nghiên cứu hình ảnh tại Tầng 2 theo chỉ thị Owner [`SRC-591`](../../Sources.md) & [`D-216`](../../../../Decisions/D-216_amn13-mandatory-archival-footage-discovery.md): đã trích kiểm `13` clip `PD-USGov / CC BY 3.0` phủ `Opening`, `Armor`, `Heavy Arsenal`, `War in the Sky`, `Infantry`. Chủ sở hữu đã chọn **chỉ dùng nguồn phim đã sạch bản quyền** (`VF-02..VF-13` + ảnh `VA-*` sạch), không lấy/không chờ xin phép kho `VN-VFI-DSF` / `LOC-RVN-450` / `TTU-VVA-MI`.)*
 
 ---
 

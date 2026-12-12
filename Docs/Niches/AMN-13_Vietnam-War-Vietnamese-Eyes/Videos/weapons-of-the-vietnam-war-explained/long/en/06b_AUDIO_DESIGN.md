@@ -1,14 +1,14 @@
-# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape — Bản dài 16:9 `v2.0`)
+# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape — Bản dài 16:9 `v2.1`)
 
 <!-- SCHEMA: AUDIO_DESIGN_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** The Weapons of the Vietnam War Explained (`weapons-of-the-vietnam-war-explained`)
 - **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:46 / 526 s)` · Ngôn ngữ nguồn: Tiếng Anh (`Track EN`, `Chuck Miller`, `Eleven v4`, `94/94` tệp `D-212` = `433.28 s` thoại thô). Cập nhật theo **`DIRECTOR REVIEW — Layer 6 Creative Revision`** (`2026-12-12`): chuyển trọng tâm âm nhạc từ tài liệu quân sự trầm buồn sang **Historical Adventure & Discovery**, rút bỏ `67 s` khoảng trống độn thừa và thiết kế bộ nhạc mới **`BGM-23..26`** kèm âm thiết kế **`SFX-51..52`** phục vụ riêng 6 sắc thái chương.
+- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:46 / 526 s)` · Ngôn ngữ nguồn: Tiếng Anh (`Track EN`, `Chuck Miller`, `Eleven v4`, `94/94` tệp `D-212` = `433.28 s` thoại thô). Cập nhật theo **`DIRECTOR REVIEW — Layer 6 Creative Revision` + `D-216 Archival Footage Integration`** (`2026-12-12`): chuyển trọng tâm âm nhạc từ tài liệu quân sự trầm buồn sang **Historical Adventure & Discovery**, rút bỏ `67 s` khoảng trống độn thừa, thiết kế bộ nhạc mới **`BGM-23..26`** kèm **`SFX-51..52`**, và quy định **tắt hoàn toàn âm thanh gốc / không lồng tiếng súng-trực thăng giả trên `13` clip `VF-02..VF-13`** (`[BAN-06]`).
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-6` (đồng hành cùng [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) `v2.0`)
-- **Trạng thái:** 🟢 Pass (QG-6 · v2.0 kèm Spec tạo mới + Fallback kho cho `BGM-23..26` & `SFX-51..52`) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Cổng chất lượng:** `QG-6` (đồng hành cùng [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) `v3.0`)
+- **Trạng thái:** 🟢 Pass (QG-6 · v2.1 kèm Spec tạo mới + Fallback kho cho `BGM-23..26` & `SFX-51..52`) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
 ---
 
@@ -20,7 +20,7 @@
   2. **Light Wit & Provenance Intrigue (`SEQ-02` `B06–B08` & `SEQ-03` `K-50M`, `1:59–4:28`):** Bassoon/pizzicato tinh nghịch khi bông đùa dáng `"hunting display"` của `M79` và theo dõi phả hệ *"family tree"* `K-50M` (`BGM-24`, cần tạo mới) — đối lập rõ rệt khi **rút sạch nhạc** sang `BGM-10` tối giản tại `B09` (`3:02–3:24`, hậu quả mìn).
   3. **Industrial Scale vs. Human Reflection (`SEQ-04..05`, `4:28–6:47`):** Cello trầm kết hợp nhịp xưởng công nghiệp kiềm chế cho thiết giáp/pháo (`BGM-25`, cần tạo mới), nhưng **tước hoàn toàn tầng trầm tại `B17` (`VA-23` `Biên Hòa 1969`)** nhường `1.5 s` im lặng vào piano mộc một bè ngắm con người bên khẩu pháo khổng lồ.
   4. **Cinematic Horizon Expansion (`SEQ-06` *War in the Sky*, `6:47–7:56`):** Dàn dây & kèn đồng xa ngân rộng mở dần theo độ cao (`BGM-26`, cần tạo mới), nở trọn vẹn trong **`8.9 s` khoảng trời không lời của `B21` (`7:47–7:56`)** rồi nối mượt vào vòng kết `BGM-23` *(tạo mới)* → `BGM-11`.
-- **Nguyên tắc Nguồn & Phi Thao tác (`D-100`, `D-142`, `[BAN-06]`):** `100%` `BGM` & `SFX` là âm thanh thiết kế sẵn (tự tạo theo `D-100`), tuyệt đối **không** dùng tiếng súng đạn, bom nổ, cánh quạt trực thăng hay tiếng kéo khóa nòng giả trên ảnh/hiện vật. Mọi khoảng lặng đều giữ `SFX-25` `-36 dBFS` liền sàn.
+- **Nguyên tắc Nguồn & Phi Thao tác (`D-100`, `D-142`, `[BAN-06]`, `D-216`):** `100%` `BGM` & `SFX` là âm thanh thiết kế sẵn (tự tạo theo `D-100`), tuyệt đối **không** dùng tiếng súng đạn, bom nổ, cánh quạt trực thăng hay tiếng kéo khóa nòng giả. Trên toàn bộ **`13` đoạn phim lưu trữ `VF-02..VF-13`** (đã tách/tắt âm gốc ở Tầng 2 — đa số là phim câm `16mm` NARA/DASPO, riêng `VF-04/04b/13` đã stripped audio), **chỉ chạy giọng `VO` + nhạc `BGM` + sàn `SFX-25` `-36 dBFS` (`SFX-52` *(cần tạo mới)* gió nền nhẹ ở *Sky*)**, tuyệt đối không ghép tiếng động chiến đấu nhân tạo lên phim lịch sử.
 - **Chỉ giữ Khoảng lặng Có Lý do (cắt `~67 s` đệm thừa, tổng chạy `8:46` / `526 s`):** Nhịp thoại thường chỉ chừa `~0.38 s` giữa câu; khoảng lặng & thở hình dài chỉ đặt tại `B04` (`0.8 s` nhìn hầm `VA-04`), `B08` (`0.8 s + 1.2 s` đống `VA-50`), `B10` (`0.8 s` so khớp silhouette `PPSh/K-50M`), `B17` (`1.5 s + 2.5 s` Biên Hòa `VA-23`), `B21` (`8.9 s` cầu nhạc bầu trời), và `B22` (`3.2 s` đọng cuối trên `VA-50`).
 
 ---
