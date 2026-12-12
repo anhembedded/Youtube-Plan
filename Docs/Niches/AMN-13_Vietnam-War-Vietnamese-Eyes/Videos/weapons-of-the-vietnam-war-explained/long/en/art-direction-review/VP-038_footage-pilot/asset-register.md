@@ -15,6 +15,7 @@
 | VA-47 | `../../../../assets/images/VA-47_m102-105mm-firebase-exodus.jpg` | NARA 111-CCV-226-CC70294 · 105mm M102 1970 | Public domain | 2026-12-12 |
 | VA-48 | `../../../../assets/images/VA-48_h21-flightline-1963.jpg` | SP5 Charles E. Sparrow / NARA · H-21 1963 | Public domain | 2026-12-12 |
 | VA-301 | `plates/s03-m14.png` | VA-25 Armemuseum · M14 transparent overlay | CC BY 4.0 | 2026-12-12 |
+| VA-890 | `plates/s03-uh1-rotor-16x9.mp4` | US National Archives 127-R-4819 (cropped black pillarboxes to 16:9) | CC BY 3.0 | 2026-12-12 |
 | VA-302 | `plates/opening-title.png` | EP-01 motion study title plate | Project original | 2026-12-12 |
 | VA-303 | `plates/s03-ak47.png` | VA-27 Armemuseum · AK-47 transparent overlay | CC BY 4.0 | 2026-12-12 |
 | VA-348 | `plates/s45-editorial-spread.jpg` | EP-01 dark olive editorial paper spread | Project original | 2026-12-12 |

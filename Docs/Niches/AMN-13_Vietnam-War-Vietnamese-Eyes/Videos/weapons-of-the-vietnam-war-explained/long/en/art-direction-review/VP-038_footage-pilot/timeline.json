@@ -13,14 +13,8 @@
     "VA-21": {
       "file": "../../../../assets/images/VA-21_sam2-dvina-vietnam.jpg"
     },
-    "VA-25": {
-      "file": "../../../../assets/images/VA-25_m14-museum-nobg.png"
-    },
     "VA-26": {
       "file": "../../../../assets/images/VA-26_m16a1-vietnam-era-museum.jpg"
-    },
-    "VA-27": {
-      "file": "../../../../assets/images/VA-27_ak47-type2-nobg.png"
     },
     "VA-40": {
       "file": "plates/scale-b52.jpg"
@@ -45,12 +39,6 @@
     },
     "VA-490": {
       "file": "plates/s49-sky-split.jpg"
-    },
-    "VA-301": {
-      "file": "plates/s03-m14.png"
-    },
-    "VA-303": {
-      "file": "plates/s03-ak47.png"
     }
   },
   "clips": {
@@ -65,7 +53,8 @@
     "VF-08b": "../../../../assets/clips/VF-08b_arc31818_uh1-lz-1968.mp4",
     "VF-11": "../../../../assets/clips/VF-11_foulke0781_arvn-155mm-1967.mp4",
     "VF-12": "../../../../assets/clips/VF-12_arc31818_arty-crew-1968.mp4",
-    "VF-13": "../../../../assets/clips/VF-13_usarmy_chinook-1967.mp4"
+    "VF-13": "../../../../assets/clips/VF-13_usarmy_chinook-1967.mp4",
+    "VF-05b16": "plates/s03-uh1-rotor-16x9.mp4"
   },
   "tracks": [
     {
@@ -107,15 +96,19 @@
           "end": 13.0,
           "layer": {
             "fx": "footage-clip",
-            "clip": "VF-05b",
+            "clip": "VF-05b16",
             "from": 0.5,
             "fit": "contain",
+            "grain": 0.07,
+            "vignette": 0.3,
             "fade": [
               0.2,
               0.2
-            ]
-          },
-          "source": "Footage: US National Archives 127-R-4819 (CC BY 3.0) + Armemuseum"
+            ],
+            "source": "US National Archives 127-R-4819 (CC BY 3.0)",
+            "source_y": 0.036,
+            "source_column": "left"
+          }
         },
         {
           "id": "S04",
@@ -417,27 +410,19 @@
       "kind": "overlay",
       "clips": [
         {
-          "id": "ov-s03-m14",
-          "start": 7.25,
+          "id": "ov-s03-grade",
+          "start": 7.15,
           "end": 13.0,
           "layer": {
-            "fx": "FX-01",
-            "picture": "VA-301",
-            "dz": 0,
-            "transparent": true,
-            "enter": "fade"
-          }
-        },
-        {
-          "id": "ov-s03-ak47",
-          "start": 7.25,
-          "end": 13.0,
-          "layer": {
-            "fx": "FX-01",
-            "picture": "VA-303",
-            "dz": 0,
-            "transparent": true,
-            "enter": "fade"
+            "fx": "adjust",
+            "saturation": 0.68,
+            "contrast": 1.06,
+            "tint": [
+              214,
+              178,
+              122
+            ],
+            "tint_amount": 0.16
           }
         },
         {
@@ -449,7 +434,10 @@
             "picture": "VA-302",
             "dz": 0,
             "transparent": true,
-            "enter": "fade"
+            "enter": "fade",
+            "source": "US National Archives 127-R-4819 (CC BY 3.0)",
+            "source_y": 0.036,
+            "source_column": "left"
           }
         },
         {
