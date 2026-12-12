@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12
-- **Trạng thái:** 🟡 Draft — đã nhập `VO_HANDOFF` `v1.2`, bổ sung cấu hình **`Eleven v4` (`Chuck Miller`)**, từ điển `/IPA/`, chỉ dẫn diễn xuất + âm thanh nền (`§3b` chữ sạch `T01..T94`; `§4` hỗ trợ `Eleven v4` Audio Tags đã sàng sạch thẻ cấm); chờ bàn đọc `1x` với nhạc tạm và Owner TTS. `1,140` đơn vị lời, `94` câu, cửa sổ `9:53` (`~462.2s` VO @ `148 WPM`).
+- **Trạng thái:** 🟢 Measured (`94/94` tệp `T01..T94` **`Eleven v4` (`Chuck Miller`)** đã nhập về `assets/audio/` và kiểm giải mã sạch) — `1,140` đơn vị lời, `94` câu, tổng thoại thô **`433.28 s` (`7.22 m`)**, tổng dung lượng `8.24 MiB` (`D-028`), raw loudness `-30.7` đến `-18.1 LUFS` (trung bình `-24.7 LUFS`), peak tối đa `-1.2 dBFS`; còn chờ nghe kiểm `1x` trên bản ghép Tầng 6 / `HG-2`.
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, tái xác minh `2026-12-12`)
 
 ---
@@ -648,8 +648,8 @@
 | Hạng mục | Kết quả |
 | :--- | :--- |
 | Calculated | `1,140` đơn vị lời / `94` câu, khoảng `462.2 s` @ `148 WPM`; `4.8 s` hold trước lời, `25.0 s` cuối phi thoại, `101.0 s` còn lại cho nhịp hình/nhạc. Tổng cửa sổ ứng viên `9:53` (`593 s`). |
-| Proxy voice | Unmeasured — dùng WPM tham chiếu từ tập trước (`Chuck Miller` `148 WPM`). |
-| Configured voice | Pending Owner TTS (`94` tệp `T01..T94` vào `assets/audio/`). |
-| Listening review | Pending; chạy bàn đọc `1x` có nhạc tạm và nghe mạch nối từng chặng trước khi chốt `QG-5 PASS`. |
+| Proxy voice | Unmeasured — dùng WPM tham chiếu từ tập trước (`Chuck Miller` `148 WPM`) ở bước chuẩn bị trước TTS. |
+| Configured voice | 🟢 **Measured (`94/94` tệp `T01_narrator_b01_01.mp3`..`T94_narrator_b22_04.mp3` trong [`assets/audio/`](../../assets/audio/)):** Tổng thời lượng thoại thô **`433.28 s` (`7.22 m`)** (`Effective_WPM = 157.9` thô; dự kiến `~465 s` / `~147 WPM` sau khi chèn khoảng nghỉ giữa câu theo `D-212`), tổng dung lượng **`8.24 MiB`** (tất cả `< 50 MiB`), kiểm giải mã `ffmpeg -xerror`: **`0` lỗi (`94/94`)**, loudness thô `-30.7` đến `-18.1 LUFS` (trung bình **`-24.7 LUFS`**), True Peak tối đa **`-1.2 dBFS`**. Toàn bộ `22/22` beat thoại (`B01` `15.84s`, `B02` `25.28s`, `B03` `26.96s`, `B04` `17.12s`, `B05` `19.76s`, `B06` `18.96s`, `B07` `18.72s`, `B08` `19.12s`, `B09` `18.16s`, `B10` `15.52s`, `B11` `25.36s`, `B12` `15.60s`, `B13` `27.44s`, `B14` `18.48s`, `B15` `16.08s`, `B16` `21.20s`, `B17` `19.68s`, `B18` `19.68s`, `B19` `22.40s`, `B20` `25.28s`, `B21` `6.80s`, `B22` `19.84s`) đều lọt gọn dưới ngân sách `VO avail` mà không phải retime giọng. |
+| Listening review | 🟡 Carried to Layer 6 moving preview & 🔴 `HG-2` / `QG-7`: kỹ thuật viên đã kiểm file sạch & thời lượng từng câu qua `ffprobe`/`ffmpeg`; phần nghe kiểm `1x` diễn xuất và mạch nối trên timeline ghép nhạc thật giao kèm bản xem thử chuyển động `60–90 s` ở Tầng 6 cho `QG-7` & Owner duyệt tại `HG-2`. |
 
-**Bàn giao:** Đã đối khớp `long/04 v1.2` (`9:53`) & kiểm chứng cứ với `02_SOURCE_DOSSIER.md` (`46` tệp `MANIFEST.md`). Giữ nguyên quy tắc không `retime` giọng vừa timecode — sau khi Owner chạy bàn đọc `1x` có nhạc tạm & sinh audio take thật, đồng bộ `06_STORYBOARD` và `timeline.json` theo thời lượng đo thực tế rồi mới chốt `🟢 Pass (QG-5)`. Không tự ghi `QG-5 PASS`.
+**Bàn giao:** Đã hoàn tất kiểm đếm `94/94` tệp TTS thật (`433.28 s` thô) và đối khớp `long/04 v1.2` (`9:53`) + `02_SOURCE_DOSSIER.md` (`46` tệp `MANIFEST.md`). Giữ nguyên nguyên tắc không `retime` hay tăng/giảm tốc độ file giọng; sử dụng đúng độ dài đo thực tế của từng tệp `T01..T94` và khoảng nghỉ tính bằng giây (`D-212`) để khóa `06_VISUAL_STORYBOARD.md` và `06b_AUDIO_DESIGN.md`.

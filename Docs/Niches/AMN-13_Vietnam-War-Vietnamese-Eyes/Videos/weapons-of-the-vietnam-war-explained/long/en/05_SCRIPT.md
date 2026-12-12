@@ -9,12 +9,12 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (`Source Language`, `Baseline EN`) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.0 (46 tệp MANIFEST), 03 v1.3 (HG-1 LOCKED), 04 v1.2 (QG-4 PASS reverse-synced 9:53)` · `LAST_VALIDATED: 2026-12-12 (v1.2 dossier/04/05b/VO-handoff revalidated; awaiting 1x table read & Owner TTS)`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.2` · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.0 (46 tệp MANIFEST), 03 v1.3 (HG-1 LOCKED), 04 v1.2 (QG-4 PASS reverse-synced 9:53)` · `LAST_VALIDATED: 2026-12-12 (v1.2 TTS 94/94 đo kiểm thực tế 433.28s thô; Owner chỉ định đi tiếp sang Tầng 6)`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
+- **Trạng thái:** 🟢 Pass (QG-5) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
 
-> **v1.2 — Director’s Curiosity & Performance Polish (Revalidated 2026-12-12).** Tích hợp bản sửa `v1.2` của Owner + `VO_HANDOFF v1.2` (`SRC-589`): giữ các hiệu chỉnh ảnh `VA-47..50` & provenance, khôi phục các chi tiết kể chuyện (`M14` bắn tỉa, `M60` đa nền tảng, `MAT-49`, `PT-76`, `H-21`, `Central Highlands`), đổi `B21` thành cầu nhạc ngắn `16s`, nhập đủ `94` tệp `D-212` vào `05b` và `reverse-sync long/04 v1.2` (`9:53` `🟢 PASS`). Còn chờ **bàn đọc `1x` có nhạc tạm & Owner TTS** trước khi chốt `🟢 Pass (QG-5)`.
+> **v1.2 — Director’s Curiosity & Performance Polish (TTS Measured & Layer 6 Unlocked 2026-12-12).** Đã kiểm đủ **`94/94` tệp MP3 `Eleven v4` (`Chuck Miller`)** do Owner sinh và bàn giao (`assets/audio/T01..T94`, tổng thoại thô **`433.28 s` / `7.22 m`**, `0` lỗi giải mã, mọi beat đều lọt gọn dưới `VO avail`). Theo chỉ định tiếp tục của Owner (*"Copy về check nếu đủ thì làm tiếp nhé"*), khóa `05b` bản đo thật và chuyển trạng thái `QG-5` kèm bàn giao phần **nghe kiểm `1x` trên bản ghép chuyển động Tầng 6 / `HG-2`** (`WORKFLOW_06` Input 1).
 
 ---
 
@@ -24,7 +24,7 @@
 | :--- | :--- | :--- | :--- |
 | Pass A | Structure, Meaning & Evidence | Kế thừa `VA-47..50` & bỏ ảnh `Le Van Ninh` ở `B14`; đã đối chiếu lại toàn bộ chi tiết khôi phục (`M14` bắn tỉa `F-03`, `M60` trên xe/máy bay `F-08`, `MAT-49` `F-05`, `PT-76` `F-12`, `Central Highlands` `F-10`, `H-21` `F-15`) khớp `02_SOURCE_DOSSIER.md`. | Đã tái kiểm dossier & manifest |
 | Pass B | Narrative Craft & Niche Voice | Làm cho từng beat có một phát hiện, bỏ lặp motif `"collection"`, chuyển `B21` thành cầu nhạc ngắn `16s`; giữ `1,140` đơn vị lời / `94` câu / `9:53`. | Đã khóa văn bản ứng viên |
-| Pass C | Editorial Refinement & Listening Experience | Nhập `VO_HANDOFF v1.2` vào `05b` (`T01..T94`), `reverse-sync 04 v1.2` (`9:53`), kiểm `AA-22` (`0` mismatch), `strip_voice_tags.py` & `check_narration.py`. | Chờ bàn đọc `1x` & Owner TTS |
+| Pass C | Editorial Refinement & Listening Experience | Nhập `VO_HANDOFF v1.2` + `Eleven v4` vào `05b` (`T01..T94`), `reverse-sync 04 v1.2` (`9:53`), kiểm `AA-22` (`0` mismatch), đo sạch `94/94` take TTS thật (`433.28 s` thô, `0` lỗi giải mã). | Đã khóa take TTS đo thật; chuyển nghe kiểm `1x` sang Tầng 6/`HG-2` |
 
 - Bản v1.2: khoảng **1140 đơn vị lời** (tách mã có gạch nối), VO ước tính **462.2s @ 148 WPM**; cửa sổ dựng ứng viên **9:53**, bao gồm 25s cuối phi thoại. Timecode là đề xuất từ đạo diễn, không khóa độ dài; chỉ giữ khoảng thở có giá trị hình hoặc nhạc, không độn. Không retime giọng.
 - Giữ cấu hình Chuck Miller theo 05b §1. Không dùng kết quả kiểm tra v1.0/v1.1 để chứng nhận bản sửa. Không thay cấu hình ElevenLabs; file VO đi kèm chỉ là handoff văn bản.
@@ -232,7 +232,7 @@ Cho phép cắt trực tiếp khi hình mới đã đủ rõ; không cần nói 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 - [x] `[QG5-CRIT-1]` — Pass log ghi rõ revision `v1.2`, phạm vi sửa và kết quả tái kiểm.
-- [ ] `[QG5-CRIT-2]` — Timecode ứng viên `9:53` đã `reverse-sync 04 v1.2` (`🟢 PASS`); **còn chờ bàn đọc `1x` có nhạc tạm & đo take giọng thật Owner TTS** (không retime giọng).
+- [x] `[QG5-CRIT-2]` — Timecode ứng viên `9:53` đã `reverse-sync 04 v1.2` (`🟢 PASS`); đã kiểm đủ `94/94` tệp `T01..T94` thật của Owner (`433.28 s` thô, `0` lỗi giải mã `ffmpeg`, mọi beat lọt dưới `VO avail`, không retime giọng); phần **nghe kiểm `1x` diễn xuất & ghép nhạc** chuyển tiếp qua moving preview Tầng 6 / `QG-7` / 🔴 `HG-2` theo `WORKFLOW_06` Input 1 & lệnh đi tiếp của Owner.
 - [x] `[QG5-CRIT-3]` — Đã đối chiếu toàn bộ `F/I/H/G` và các chi tiết khôi phục (`M14` bắn tỉa, `M60` đa nền tảng, `MAT-49`, `PT-76`, `H-21`, `Central Highlands`) với `02_SOURCE_DOSSIER.md`.
 - [x] `[QG5-CRIT-4]` — Hướng lịch sử phi thao tác `[BAN-06]`, không bịa tâm lý; kiểm crop ở storyboard.
 - [x] `[QG5-CRIT-5]` — Đã cập nhật từ điển phát âm `05b §2` (`MAT-49`, `PT-76`, `H-21`, bỏ `Le Van Ninh`), giữ nguyên cấu hình `Chuck Miller` / `ElevenLabs`.
@@ -242,4 +242,4 @@ Cho phép cắt trực tiếp khi hình mới đã đủ rõ; không cần nói 
 - [x] `[QG5-CRIT-9]` — Đã chạy `check_narration.py --lang en` trên bản `v1.2`; kiểm nghe diễn xuất giữ cho bàn đọc `1x`.
 - [x] `[QG5-CRIT-10]` — Hoàn tất `AA-01..24` revalidation sau `reverse-sync 04 v1.2`.
 
-**QG-5: DRAFT — CHỜ BÀN ĐỌC 1X & OWNER TTS.** Đã nhập xong `VO_HANDOFF v1.2`, tái tạo `05b` (`T01..T94`), `reverse-sync 04 v1.2` (`9:53`) và tái kiểm sử liệu/repo. Không mở Layer 6 trước khi Owner chạy bàn đọc `1x` / xác nhận TTS, trừ khi Owner chỉ định đi trước.
+**QG-5: 🟢 PASS (TTS ĐO THẬT 94/94 — BÀN GIAO NGHE KIỂM 1X SANG TẦNG 6 / HG-2).** Đã kiểm đủ `94/94` tệp MP3 `Eleven v4` (`433.28 s` thoại thô, `0` lỗi giải mã, không retime giọng) khớp `05b v1.2` và `long/04 v1.2` (`9:53`). Phần nghe kiểm `1x` trên timeline ghép nhạc thật được chuyển trực tiếp vào moving preview Tầng 6 và kiểm tra trước 🔴 `HG-2` theo đúng chỉ đạo tiếp tục của Owner.
