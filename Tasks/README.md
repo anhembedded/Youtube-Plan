@@ -106,3 +106,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-025](backlog/TASK-025_parallel-docs-and-vidkit-module-tests.md) | Kiểm tài liệu đa tiến trình và chạy test Vidkit theo mô-đun. | P1 | ✅ Done (2026-12-03) |
 | [TASK-026](backlog/TASK-026_vidkit-orphan-sweep-after-scenes-json.md) | Dọn nhánh `scenes.json` còn trong bộ kiểm tra và các mô-đun mồ côi của vidkit. | P3 | 🔵 Backlog |
 | [TASK-027](backlog/TASK-027_amn13-ep01-art-direction.md) | Đã dựng 18 khung và trang so sánh cho EP-01 long/en; chờ Owner chọn hướng mỹ thuật. | P1 | ✅ Done (2026-12-12) |
+| [TASK-028](backlog/TASK-028_amn13-ep01-hybrid-motion-pilot.md) | Đã dựng bốn trích đoạn Vidkit và đối chiếu bảy mẫu Owner gửi. | P1 | ✅ Done (2026-12-12) |

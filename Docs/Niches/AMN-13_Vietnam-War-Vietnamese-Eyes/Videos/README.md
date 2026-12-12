@@ -30,7 +30,7 @@ Triết lý: *Military History as Entertainment, Discovery and Understanding* ([
 
 | Thứ tự | Video | Trụ cột & Thời lượng thử | Trạng thái |
 | :---: | :--- | :--- | :--- |
-| **01** | [The Weapons of the Vietnam War Explained](weapons-of-the-vietnam-war-explained/long/04_STORY_ARCHITECTURE.md) | 01 · Military Encyclopedia (`10–15 phút`) | `🟢 HG-1 & QG-4 PASS` ([`SRC-586`](../Sources.md)) — `long/03 v1.3` + `short/03 v1.2` (`Concept A` chính), đã xong [`long/04`](weapons-of-the-vietnam-war-explained/long/04_STORY_ARCHITECTURE.md) (`12:15`) & [`short/04`](weapons-of-the-vietnam-war-explained/short/04_STORY_ARCHITECTURE.md) (`1:08`); sẵn sàng **Tầng 5 (`write-script`)** |
+| **01** | [The Weapons of the Vietnam War Explained](weapons-of-the-vietnam-war-explained/TRACKING.md) | 01 · Military Encyclopedia | QG-6 v2.0 là mốc 8:46. [Bản thử mỹ thuật chuyển động](weapons-of-the-vietnam-war-explained/long/en/art-direction-review/acceptance.html) chờ Owner nghiệm thu trước khi cập nhật Tầng 6 và chạy QG-7. |
 | **02** | [The Vietnam War Explained Through Its Major Battles](vietnam-war-explained-through-major-battles/TRACKING.md) | 02 · Battle Timeline (`15–25 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #2 |
 | **03** | [Every Type of Vietnam War Helicopter Explained](every-type-of-vietnam-war-helicopter-explained/TRACKING.md) | 01 · Military Encyclopedia (`8–12 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #3 |
 | **04** | [The Armies of the Vietnam War Explained](armies-of-the-vietnam-war-explained/TRACKING.md) | 01 · Military Encyclopedia (`8–12 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #4 |
@@ -55,3 +55,4 @@ Cách kết và CTA dùng chung cho ba tập nằm ở [định hướng series 
 | VP-017 | `gulf-of-tonkin-1964` | tiếng Việt (2D Comic Spike) | [`gulf-of-tonkin-1964/produce/VP-017_vi/`](gulf-of-tonkin-1964/produce/VP-017_vi/README.md) | `EPIC-020` · đang dựng gói spike tiếng Việt |
 | VP-021 | `who-controlled-the-village` | en | [`who-controlled-the-village/produce/VP-021_en/`](who-controlled-the-village/produce/VP-021_en/README.md) | Bản dựng `1080p` hoàn chỉnh (`Pass F+` · `533.63 s` / `8:53.63`, `-14.5 LUFS`, `-1.4 dBTP`, `0` FLAG, `sha256_12: 043c62bb16fd`, `0` `c2pa`), chờ Owner kiểm điện thoại `HG-3` |
 | VP-025 | `who-controlled-the-village` | vi | [`who-controlled-the-village/produce/VP-025_vi/`](who-controlled-the-village/produce/VP-025_vi/README.md) | just made by `video-new`, not built |
+| VP-037 | `weapons-of-the-vietnam-war-explained` | en | [Bản thử mỹ thuật chuyển động](weapons-of-the-vietnam-war-explained/long/en/art-direction-review/VP-037_motion-study/README.md) | 174 giây, bốn trích đoạn chờ Owner nghiệm thu mỹ thuật. |

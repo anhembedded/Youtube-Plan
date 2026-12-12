@@ -1,6 +1,6 @@
 # EP-01 — Ba phương án mỹ thuật
 
-**Trạng thái:** Khung tĩnh đã dựng. Chờ Owner chọn hướng trước khi áp dụng vào storyboard long/en.
+**Trạng thái:** Owner đã chọn hướng kết hợp. [Bản thử chuyển động và mục nghiệm thu theo mẫu](acceptance.html) được xem riêng trước khi cập nhật storyboard long/en.
 
 [Mở trang đối chiếu 24 khung](index.html). Mỗi hàng có mốc v2.0 và ba phương án của cùng một shot. Cơ sở so sánh là [Blueprint đã khóa](../../03_DIRECTOR_BLUEPRINT.md), [Storyboard v2.0](../06_VISUAL_STORYBOARD.md) và [Manifest](../../../assets/MANIFEST.md).
 

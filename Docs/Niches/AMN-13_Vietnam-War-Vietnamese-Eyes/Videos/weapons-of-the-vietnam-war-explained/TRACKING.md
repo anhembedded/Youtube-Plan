@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-01` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `10–15 phút` *(không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 46 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.3 reverse-sync 8:46)`, `QG-5`: `🟢 PASS (long/en v1.2 TTS 94/94 đo kiểm 433.28s; nghe kiểm 1x chuyển sang Tầng 6/HG-2)`, **`QG-6`: `🟢 PASS (v2.0 · 54 shot · 8:46 · 73s preview · Subtitle A/B test · check_stock/HTML 0 lỗi)`** → Đã dựng [ba phương án mỹ thuật trên sáu shot](long/en/art-direction-review/README.md) để Owner chọn trước khi cập nhật Tầng 6 và chạy **`QG-7`** · `short/en` `🟢 PASS` `153` từ đọc / `1:08`)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 46 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.3 reverse-sync 8:46)`, `QG-5`: `🟢 PASS (long/en v1.2 TTS 94/94 đo kiểm 433.28s; nghe kiểm 1x chuyển sang Tầng 6/HG-2)`, **`QG-6`: `🟢 PASS (v2.0 · 54 shot · 8:46 · 73s preview · Subtitle A/B test · check_stock/HTML 0 lỗi)`** → Owner đã chọn hướng kết hợp. [Bản thử chuyển động và mục nghiệm thu theo mẫu](long/en/art-direction-review/acceptance.html) được trình riêng trước khi cập nhật Tầng 6 và chạy **`QG-7`** · `short/en` `🟢 PASS` `153` từ đọc / `1:08`)
 
 ---
 
@@ -24,7 +24,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.2`: `94/94` TTS đo thật `433.28s`; `1x` chuyển `HG-2`) | 🟢 PASS (`long/en/06 v2.0`: `54` shot, `8:46`, `73s` preview) | ⚪ Chờ cập nhật Tầng 6 sau khi Owner chọn hướng mỹ thuật | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.3`: `8:46`, `23` beat) | 🟢 PASS (`05 v1.2`: `94/94` TTS đo thật `433.28s`; `1x` chuyển `HG-2`) | 🟢 PASS (`long/en/06 v2.0`: `54` shot, `8:46`, `73s` preview) | ⚪ Chờ nghiệm thu mỹ thuật chuyển động và cập nhật Tầng 6 | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | 🟢 PASS (`05` `153` từ đọc / `05b` `T01..T12`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
@@ -67,4 +67,6 @@
 
 ### Vòng thử mỹ thuật long/en (2026-12-12)
 
-[TASK-027](../../../../../Tasks/backlog/TASK-027_amn13-ep01-art-direction.md) đã dựng 18 khung tĩnh trên S03, S06, S27, S29, S46 và S51. [Trang đối chiếu](long/en/art-direction-review/index.html) mở cùng sáu khung mốc v2.0. Owner chọn hướng cho tập trước khi tích hợp vào storyboard. Gói QG-6 v2.0 vẫn là mốc lịch sử. QG-7 và HG-2 còn chờ.
+[TASK-027](../../../../../Tasks/backlog/TASK-027_amn13-ep01-art-direction.md) đã dựng 18 khung tĩnh trên S03, S06, S27, S29, S46 và S51. [Trang đối chiếu](long/en/art-direction-review/index.html) mở cùng sáu khung mốc v2.0. Owner đã chọn C cho S03/S06, A cho S27/S51, B cho S29/S46 và ảnh tràn khung cho tư liệu tự kể chuyện. Gói QG-6 v2.0 vẫn là mốc lịch sử. QG-7 và HG-2 còn chờ.
+
+[TASK-028](../../../../../Tasks/backlog/TASK-028_amn13-ep01-hybrid-motion-pilot.md) trình bốn trích đoạn dựng từ timeline Vidkit, kèm [mục so sánh với bảy mẫu Owner](long/en/art-direction-review/acceptance.html#owner-references). Chờ Owner xem ở 1× và duyệt mỹ thuật trước khi đưa vào gói Tầng 6 của toàn tập.
