@@ -109,8 +109,8 @@ Các khoảng lặng không nhất thiết tắt toàn bộ ambience. BGM và Fo
 
 ### 2.3. Quy trình Chuyển chương `8` bước & Định hướng Người học (*Guided Learning Architecture — v2.21*)
 
-Mọi ranh giới chương học tập phải tuân thủ đủ `8` bước (không dùng thẻ tiêu đề hoặc tiếng chime thay thế cho hướng dẫn bằng lời nói A2–B1 của giọng dẫn `Jessica` hiện hành, và **tuyệt đối không** trừ thời gian hướng dẫn vào `7.0s` tự đáp POV, cửa sổ tự nhớ Recall hay `22s` đọc Summary):
-1. **Completion** (hoàn tất hoạt động cũ) → 2. **Afterglow** (khoảng thở dư âm) → 3. **Cinematic Transition** → 4. **Chapter Identity** (nhận diện chương mới) → 5. **Spoken Orientation** (`ORI-01..06`, giải thích ngắn sắp làm gì) → 6. **Task Readiness** (nhịp chuẩn bị) → 7. **Learning Activity** → 8. **Feedback & Completion**.
+Tám bước mô tả chức năng trải nghiệm và có thể gộp trong cùng bố cục (không dùng thẻ tiêu đề hoặc tiếng chime thay thế cho hướng dẫn bằng lời nói A2–B1 của giọng dẫn `Jessica` hiện hành, và **tuyệt đối không** trừ thời gian hướng dẫn vào `7.0s` tự đáp POV, cửa sổ tự nhớ Recall hay `22s` đọc Summary):
+1. **Completion** (hoàn tất hoạt động cũ) → 2. **Afterglow** (khoảng thở dư âm) → 3. **Cinematic Transition** → 4. **Chapter Identity** (nhận diện chương mới) → 5. **Spoken Orientation** (`ORI-01..06`, giải thích ngắn sắp làm gì) → 6. **Task Readiness** (nhịp chuẩn bị) → 7. **Learning Activity** → 8. **Feedback & Completion**. Chương lớn có trang mở riêng trước bài đầu. Hai lượt Listen Again nối bằng lời nhắc ngắn trong cùng bố cục.
 
 ---
 
@@ -167,3 +167,8 @@ Mọi ranh giới chương học tập phải tuân thủ đủ `8` bước (kh�
 **🟢 PASS (`QG-4`, `v1.1` — `2026-12-03`).** Owner đã duyệt `3` điểm mở của `v1.1` (*"duyet"*, `2026-12-03`): mở rộng bối cảnh triển lãm đóng cửa + chợ nghệ thuật với *Visual Generation Plan* tối ưu ở Layer 6, `Selective Reinforcement` ở `B06`, và `7.0s` baseline Transfer đọc mẫu bằng giọng `Cap/Mark`. Mở khóa chuyển tiếp sang Layer 5 (`write-script`) và Layer 6 (`write-storyboard`).
 
 **Creative decision đề xuất:** Kể một cuối tuần đáng nhớ cùng Gemma và Cap, thay vì kéo dài một bài học về kế hoạch cuối tuần. Giữ việc học trong trải nghiệm của nhân vật; lựa chọn hình tĩnh, comic panel hay animation dựa trên điều câu chuyện cần.
+
+
+### v2.24 · B09 Gemma’s Goodbye
+
+Sau đúng 22 s đọc Summary, gập trang và trở về quán như một lời chào nhìn thẳng khán giả, ngoài thời gian S09. Hai sprite đứng hai bên trên nền café tách riêng. Gemma nhớ tới Notebook, lấy đà, bật lên và đưa sổ. Cap đáp khô khi Gemma liếc sang; cả hai đổi nét mặt và người chủ động theo lượt thoại. Vẫy tay, “See you in the next story!”, nhạc đi vào End Screen. Thử 12–16 s riêng B09 trước TPL-08. Cue này rời phần học và không thay payoff “It’s an idea!” ở S09. [Cut và pose](06_VISUAL_STORYBOARD.md#gemmas-goodbye--s10--tpl-07--tpl-08)

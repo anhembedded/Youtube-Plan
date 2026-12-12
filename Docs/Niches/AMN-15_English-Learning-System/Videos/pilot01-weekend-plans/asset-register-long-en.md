@@ -279,12 +279,103 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-720 | Localized solar spill across sky at the roofline `assets/images/lighting/VA-720_lgt-dawn-sun-spill.png` | In-house geometric RGBA, ENV-TR-04 | In-house | 2026-12-10 |
 | VA-721 | Dawn reflection on wet pavement only `assets/images/lighting/VA-721_lgt-dawn-road-reflection.png` | In-house geometric RGBA, ENV-TR-04 | In-house | 2026-12-10 |
 | VA-722 | Low-frequency amber reflections on rain glass `assets/images/lighting/VA-722_lgt-dawn-night-glints.png` | In-house geometric RGBA, ENV-TR-04 | In-house | 2026-12-10 |
-| VA-724 | `assets/images/opening-hook/HOOK-02_outfit-choice.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
-| VA-725 | `assets/images/opening-hook/HOOK-03_perfume-acting.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
-| VA-726 | `assets/images/opening-hook/HOOK-04_ready-mirror.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
-| VA-727 | `assets/images/opening-hook/HOOK-04_ready-watch.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
-| VA-728 | `assets/images/opening-hook/HOOK-05_phone-reaction.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
-| VA-729 | `assets/images/opening-hook/HOOK-05_phone-insert.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
-| VA-723 | `assets/images/opening-hook/HOOK-01_apartment-intent.png` | Built-in ImageGen, BP-14 and Gemma Friday, draft hook v2.18 | In-house candidate | 2026-12-10 |
-| VA-753 | `assets/images/opening-hook/HOOK-00_apartment-exterior.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate | 2026-12-10 |
-| VA-754 | `assets/images/opening-hook/HOOK-00_bathroom-footstep.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate | 2026-12-10 |
+| VA-724 | `assets/images/opening-hook/VA-724_HOOK-02_outfit-choice.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-725 | `assets/images/opening-hook/VA-725_HOOK-03_perfume-acting.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-726 | `assets/images/opening-hook/VA-726_HOOK-04_ready-mirror.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-727 | `assets/images/opening-hook/VA-727_HOOK-04_ready-watch.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-728 | `assets/images/opening-hook/VA-728_HOOK-05_phone-reaction.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-729 | `assets/images/opening-hook/VA-729_HOOK-05_phone-insert.png` | Built-in ImageGen, BP-14 and HOOK-01, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-723 | `assets/images/opening-hook/VA-723_HOOK-01_apartment-intent.png` | Built-in ImageGen, BP-14 and Gemma Friday, draft hook v2.18 | In-house candidate | 2026-12-10 |
+| VA-753 | `assets/images/opening-hook/VA-753_HOOK-00_apartment-exterior.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate | 2026-12-10 |
+| VA-754 | `assets/images/opening-hook/VA-754_HOOK-00_bathroom-footstep.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate | 2026-12-10 |
+| VA-755 | `assets/images/s04-v223/VA-755_art-04-01-door-idea.png` | Built-in ImageGen, BP-14 · Matched doorway expression from VA-284 | In-house candidate | 2026-12-10 |
+| VA-756 | `assets/images/s04-v223/VA-756_art-04-01-idea-kitchen.png` | Built-in ImageGen, BP-14 · POV of kitchen with noodle packet and ceramic cat bowl | In-house candidate | 2026-12-10 |
+| VA-757 | `assets/images/s04-v223/VA-757_art-04-01-idea-tv.png` | Built-in ImageGen, BP-14 · POV of sofa and remote with television off | In-house candidate | 2026-12-10 |
+| VA-758 | `assets/images/s04-v223/VA-758_art-04-01b-save-friday-page.png` | Built-in ImageGen, BP-14 · Montage page: packet, hot water, remote; adjusted between kitchen and sofa | In-house candidate | 2026-12-10 |
+| VA-759 | `assets/images/s04-v223/VA-759_art-04-01-bun-anchor.png` | Built-in ImageGen, BP-14 · Bun, cheek star and eyeline bridge into VA-285 | In-house candidate | 2026-12-10 |
+| VA-760 | `assets/audio/sfx/v223/VA-760_foley-s04-ramen-packet-tear.mp3` | Owner ElevenLabs Sound Effects export; S04 ramen packet seam | In-house candidate | 2026-12-10 |
+| VA-761 | `assets/audio/sfx/v223/VA-761_foley-s04-kettle-pour.mp3` | Owner ElevenLabs Sound Effects export; S04 kettle into ceramic bowl | In-house candidate | 2026-12-10 |
+| VA-762 | `assets/audio/sfx/v223/VA-762_foley-s04-remote-click.mp3` | Owner ElevenLabs Sound Effects export; S04 remote button | In-house candidate | 2026-12-10 |
+| VA-763 | `assets/audio/music/VA-763_Kitchen_To_Sofa.mp3` | Owner music export; S04 MUS-03 audition | In-house candidate | 2026-12-10 |
+| VA-764 | `assets/images/s04-v223/VA-764_s04-page-packet.png` | First S04 panel revealed, VA-758 | In-house candidate | 2026-12-10 |
+| VA-765 | `assets/images/s04-v223/VA-765_s04-page-water.png` | First two S04 panels revealed, VA-758 | In-house candidate | 2026-12-10 |
+| VA-766 | `assets/audio/sfx/v223/VA-766_s04-remote-click-trim.mp3` | Isolated transient from VA-762 | In-house candidate | 2026-12-10 |
+| VA-768 | `assets/audio/lines/v221/FP-LEO01.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-769 | `assets/audio/lines/v221/FP-S04-01_gemma_disappointment.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-770 | `assets/audio/lines/v221/FP-S04-02_gemma_actually.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-771 | `assets/audio/lines/v221/ORI-01_story_to_notebook.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-772 | `assets/audio/lines/v221/ORI-02_notebook_to_listen.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-773 | `assets/audio/lines/v221/ORI-03_listen_pass1_to_pass2.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-774 | `assets/audio/lines/v221/ORI-04_listen_to_recall.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-775 | `assets/audio/lines/v221/ORI-05_recall_to_your_turn.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-776 | `assets/audio/lines/v221/T18-v223.mp3` | Owner ElevenLabs export, dialogue verified in 05b §6 | In-house | 2026-12-10 |
+| VA-767 | `assets/images/s04-v223/VA-767_gallery-closed-sign-inset.png` | VP-030-approved story plate MF-07, crop isolates real CLOSED sign | In-house | 2026-12-10 |
+| VA-777 | `owner-review/ui-refinement-v223/plates/TPL-02-meaning.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-778 | `owner-review/ui-refinement-v223/plates/TPL-02-note-01.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-779 | `owner-review/ui-refinement-v223/plates/TPL-02-opening.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-780 | `owner-review/ui-refinement-v223/plates/TPL-02-phrase.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-781 | `owner-review/ui-refinement-v223/plates/TPL-03-clean.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-782 | `owner-review/ui-refinement-v223/plates/TPL-03-opening.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-783 | `owner-review/ui-refinement-v223/plates/TPL-03-transcript.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-784 | `owner-review/ui-refinement-v223/plates/TPL-04-answer.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-785 | `owner-review/ui-refinement-v223/plates/TPL-04-hold.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-786 | `owner-review/ui-refinement-v223/plates/TPL-04-opening.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-787 | `owner-review/ui-refinement-v223/plates/TPL-04-question.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-788 | `owner-review/ui-refinement-v223/plates/TPL-05-hold.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-789 | `owner-review/ui-refinement-v223/plates/TPL-05-opening.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-790 | `owner-review/ui-refinement-v223/plates/TPL-05-question.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-791 | `owner-review/ui-refinement-v223/plates/TPL-05-reply.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-792 | `owner-review/ui-refinement-v223/plates/TPL-06-summary.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-793 | `owner-review/ui-refinement-v223/plates/TPL-08-end.jpg` | Pilot 01 v2.23, owner-review Current art refinement from existing templates | In-house | 2026-12-10 |
+| VA-800 | `assets/images/signature-outro/VA-800_outro-cafe-clean.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-801 | `assets/images/signature-outro/VA-801_gemma-outro-atlas.png` | ImageGen BP-14, MF-11 và hai [sheet Gemma do Owner cung cấp](../../Channel/characters/gemma/profile.json). PNG alpha gốc gồm bốn pose nhớ ra, phấn khích, tự hào, vẫy tay. | In-house candidate | 2026-12-10 |
+| VA-802 | `assets/images/signature-outro/VA-802_cap-outro-atlas.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-803 | `assets/images/signature-outro/VA-803_gemma-notebook-speaking-atlas.png` | ImageGen BP-14, MF-11 và hai [sheet Gemma do Owner cung cấp](../../Channel/characters/gemma/profile.json). PNG alpha gốc gồm hai pose nói và lắng nghe khi cầm Notebook. | In-house candidate | 2026-12-10 |
+| VA-804 | `assets/images/signature-outro/VA-804_gemma-outro-realizes.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-805 | `assets/images/signature-outro/VA-805_gemma-outro-excited.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-806 | `assets/images/signature-outro/VA-806_gemma-outro-proud.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-807 | `assets/images/signature-outro/VA-807_gemma-outro-waves.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-808 | `assets/images/signature-outro/VA-808_gemma-outro-book-speaking.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-809 | `assets/images/signature-outro/VA-809_gemma-outro-amused-listening.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-810 | `assets/images/signature-outro/VA-810_cap-outro-listening.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-811 | `assets/images/signature-outro/VA-811_cap-outro-deadpan.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-812 | `assets/images/signature-outro/VA-812_cap-outro-restrained-smile.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-813 | `assets/images/signature-outro/VA-813_cap-outro-toast.png` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-814 | `assets/images/signature-outro/VA-814_outro-end-pinned-comment.jpg` | Built-in ImageGen BP-14 and MF-11, registered crops / transparent candidate composition; end card uses Current and BK-01 | In-house candidate | 2026-12-10 |
+| VA-815 | `assets/images/signature-outro/VA-815_outro-booklet-reveal.png` | Actual approved BK-01, typography/layout compositing for outro reveal | In-house candidate | 2026-12-10 |
+
+### Signature Outro · Gemma lineup review
+
+| ID | File | Source | Rights / status | Date |
+| --- | --- | --- | --- | --- |
+| VA-816 | `assets/images/signature-outro/VA-816_gemma-outro-lineup-atlas.png` | ImageGen with Owner lineup for drawing style and adult proportions, Owner portrait sheet for expressions, BP-14 for print texture. | In-house review candidate | 2026-12-10 |
+| VA-817 | `assets/images/signature-outro/VA-817_gemma-lineup-realizes.png` | Registered alpha stage plate derived from VA-816. | In-house review candidate | 2026-12-10 |
+| VA-818 | `assets/images/signature-outro/VA-818_gemma-lineup-excited.png` | Registered alpha stage plate derived from VA-816. | In-house review candidate | 2026-12-10 |
+| VA-819 | `assets/images/signature-outro/VA-819_gemma-lineup-book-speaking.png` | Registered alpha stage plate derived from VA-816. | In-house review candidate | 2026-12-10 |
+| VA-820 | `assets/images/signature-outro/VA-820_gemma-lineup-amused-listening.png` | Registered alpha stage plate derived from VA-816. | In-house review candidate | 2026-12-10 |
+| VA-821 | `assets/images/signature-outro/VA-821_gemma-lineup-proud.png` | Registered alpha stage plate derived from VA-816. | In-house review candidate | 2026-12-10 |
+| VA-822 | `assets/images/signature-outro/VA-822_gemma-lineup-waves.png` | Registered alpha stage plate derived from VA-816. | In-house review candidate | 2026-12-10 |
+
+### Signature Outro · Owner voice pickups
+
+| ID | File | Source | Rights / status | Date |
+| --- | --- | --- | --- | --- |
+| VA-823 | `assets/audio/lines/v224-outro/OUT-01_gemma_before-you-go.mp3` | Owner supplied ElevenLabs Jessica export at 03:05:02 (filename timestamp). | Owner-supplied production voice | 2026-12-12 |
+| VA-824 | `assets/audio/lines/v224-outro/OUT-02_gemma_notebook.mp3` | Owner supplied ElevenLabs Jessica export at 03:05:12 (filename timestamp). | Owner-supplied production voice | 2026-12-12 |
+| VA-825 | `assets/audio/lines/v224-outro/OUT-03_cap_she-made-it.mp3` | Owner supplied ElevenLabs Mark export at 03:07:15 (filename timestamp). | Owner-supplied production voice | 2026-12-12 |
+| VA-826 | `assets/audio/lines/v224-outro/OUT-04_gemma_cute.mp3` | Owner supplied ElevenLabs Jessica export at 03:05:26 (filename timestamp). | Owner-supplied production voice | 2026-12-12 |
+| VA-828 | `assets/audio/lines/v224-outro/OUT-05-C_cap_see-you.mp3` | Owner supplied ElevenLabs Mark export at 03:07:38 (filename timestamp). | Owner-supplied production voice | 2026-12-12 |
+| VA-827 | `assets/audio/lines/v224-outro/OUT-05-G_gemma_next-story.mp3` | Owner supplied ElevenLabs Jessica export at 03:05:35 (filename timestamp). | Owner-supplied production voice | 2026-12-12 |
+
+### Comic viewing · Paper FX plates
+
+| ID | File | Source | Rights / status | Date |
+| --- | --- | --- | --- | --- |
+| VA-829 | `assets/images/comic-bubbles/VA-829_paper-oval-left.png` | Owner-supplied paper balloon 1, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+| VA-830 | `assets/images/comic-bubbles/VA-830_paper-oval-right.png` | Owner-supplied paper balloon 2, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+| VA-831 | `assets/images/comic-bubbles/VA-831_paper-organic.png` | Owner-supplied paper balloon 3, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+| VA-832 | `assets/images/comic-bubbles/VA-832_paper-restrained.png` | Owner-supplied paper balloon 4, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+| VA-833 | `assets/images/comic-bubbles/VA-833_paper-narration.png` | Owner-supplied paper balloon 5, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+| VA-834 | `assets/images/comic-bubbles/VA-834_paper-thought.png` | Owner-supplied paper balloon 6, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+| VA-835 | `assets/images/comic-bubbles/VA-835_paper-whisper.png` | Owner-supplied paper balloon 7, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+| VA-836 | `assets/images/comic-bubbles/VA-836_paper-burst.png` | Owner-supplied paper balloon 8, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |

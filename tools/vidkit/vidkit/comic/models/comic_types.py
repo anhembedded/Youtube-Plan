@@ -190,6 +190,10 @@ class SpeechBubbleSpec:
     target_phrase: str | None = None
     overlay_image_path: Path | None = None
     pop_seconds: float = 0.14
+    text_box_ratio: tuple[float, float, float, float] | None = None
+    font_role: str = "serif_semibold"
+    hold_highlight: bool = False
+    max_font_ratio: float | None = None
 
     def __post_init__(self) -> None:
         if self.style == "extracted_overlay" and self.overlay_image_path is None:
@@ -199,6 +203,12 @@ class SpeechBubbleSpec:
         x0, y0, x1, y1 = self.box_ratio
         if x1 <= x0 or y1 <= y0:
             raise ComicError(f"invalid box_ratio {self.box_ratio}", fix="ensure x1 > x0 and y1 > y0")
+        if self.text_box_ratio is not None:
+            a, b, c, d = self.text_box_ratio
+            if self.style != "extracted_overlay" or not self.text.strip() or not (0 <= a < c <= 1 and 0 <= b < d <= 1):
+                raise ComicError("invalid paper bubble text box", fix="use extracted_overlay with text and a text_box_ratio inside the bubble")
+        if self.max_font_ratio is not None and not (0.0 < self.max_font_ratio <= 1.0):
+            raise ComicError(f"invalid max_font_ratio {self.max_font_ratio}", fix="set max_font_ratio within (0, 1]")
 
 
 @dataclass(frozen=True)

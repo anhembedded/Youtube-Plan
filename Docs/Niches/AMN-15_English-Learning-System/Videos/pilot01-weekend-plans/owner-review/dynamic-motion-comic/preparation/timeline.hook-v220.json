@@ -180,7 +180,7 @@
       "file": "../../../assets/images/lighting/VA-716_lgt-street-edge.png"
     },
     "H01": {
-      "file": "../../../assets/images/opening-hook/HOOK-01_apartment-intent.png"
+      "file": "../../../assets/images/opening-hook/VA-723_HOOK-01_apartment-intent.png"
     },
     "H02-A": {
       "file": "../../../assets/images/opening-hook/panels/H02-A.png"
@@ -198,10 +198,10 @@
       "file": "../../../assets/images/opening-hook/panels/H03-C.png"
     },
     "H04-M": {
-      "file": "../../../assets/images/opening-hook/HOOK-04_ready-mirror.png"
+      "file": "../../../assets/images/opening-hook/VA-726_HOOK-04_ready-mirror.png"
     },
     "H04-W": {
-      "file": "../../../assets/images/opening-hook/HOOK-04_ready-watch.png"
+      "file": "../../../assets/images/opening-hook/VA-727_HOOK-04_ready-watch.png"
     },
     "H05-A": {
       "file": "../../../assets/images/opening-hook/panels/H05-A.png"
@@ -210,16 +210,16 @@
       "file": "../../../assets/images/opening-hook/panels/H05-B.png"
     },
     "H05-INSERT": {
-      "file": "../../../assets/images/opening-hook/HOOK-05_phone-insert.png"
+      "file": "../../../assets/images/opening-hook/VA-729_HOOK-05_phone-insert.png"
     },
     "H-PAPER": {
       "file": "../../../assets/images/opening-hook/panels/hook-paper-frame.png"
     },
     "H-HOME": {
-      "file": "../../../assets/images/opening-hook/HOOK-00_apartment-exterior.png"
+      "file": "../../../assets/images/opening-hook/VA-753_HOOK-00_apartment-exterior.png"
     },
     "H-STEP": {
-      "file": "../../../assets/images/opening-hook/HOOK-00_bathroom-footstep.png"
+      "file": "../../../assets/images/opening-hook/VA-754_HOOK-00_bathroom-footstep.png"
     },
     "H-WINDOW": {
       "file": "../../../assets/images/opening-hook/panels/H00-window-detail.png"

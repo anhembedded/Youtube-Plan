@@ -526,6 +526,10 @@ Tệp được sinh tự động từ `vidkit.project.models.scene_keys` (`pytho
 | `target_span` | `list` | — | Khoảng nói cụm đó `[bắt đầu, kết thúc]`, mỗi đầu là giây hoặc mốc `{"say": ...}`. |
 | `picture` | `string` | — | Mã ảnh RGBA của bong bóng đã tách (`extracted_overlay`). |
 | `pop_seconds` | `number` | — | Thời gian bong bóng bật ra (mặc định 0,14 giây). |
+| `text_box_ratio` | `any` | — | Vùng chữ bên trong PNG giấy `[x0,y0,x1,y1]` theo tỷ lệ ảnh. Bật chữ thời gian dựng cho `extracted_overlay`; tô `target_phrase` đúng `target_span`. |
+| `font_role` | `string` | — | Vai trò phông chữ cho bong bóng giấy có `text_box_ratio` (mặc định `serif_semibold`). |
+| `hold_highlight` | `bool` | — | Giữ màu tô sáng `target_phrase` từ `target_span` bắt đầu cho đến hết thời lượng bong bóng (tránh tắt về đen trước khi thoát). |
+| `max_font_ratio` | `number` | — | Trần cỡ chữ tối đa theo tỉ lệ chiều cao khung hình cho `extracted_overlay` để cân bằng kích thước chữ giữa các câu liên tiếp. |
 
 ## Hiệu ứng `comic-fx`
 

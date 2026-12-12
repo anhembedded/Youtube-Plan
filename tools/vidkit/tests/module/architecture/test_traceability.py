@@ -156,6 +156,10 @@ KNOWN_DEFECTS = {
     "OpenCV alpha edges and non-divisible or extreme shrinking needed coverage (EPIC-039I, 2026-12-03)": ("test_regression_vk155_translucent_edge_keeps_white_rgb_when_shrunk", None),
     "OpenCV non-divisible and extreme shrinking needed coverage (EPIC-039I, 2026-12-03)": ("test_regression_vk155_non_divisible_shrink_keeps_the_last_source_pixels", None),
     "OpenCV padding on a thin source needed a bounded regression (EPIC-039I, 2026-12-03)": ("test_regression_vk155_extreme_shrink_padding_is_bounded_by_the_source", None),
+    "extracted paper bubble re-fitted integer font sizes on scaled pop-in frames (AMN-15 cafe replay, 2026-12-12)": ("test_regression_extracted_bubble_pop_scales_rendered_text_without_refit", None),
+    "extracted paper bubble highlight snapped back to black before bubble exit when hold_highlight was needed (AMN-15 cafe replay, 2026-12-12)": ("test_regression_extracted_bubble_hold_highlight_keeps_colour_to_end", None),
+    "extracted paper bubble double-penalized margins and had no max_font_ratio cap across split turns (AMN-15 cafe replay, 2026-12-12)": ("test_regression_extracted_bubble_clean_margin_and_max_font_ratio", None),
+    "extracted paper bubble stored unpicklable re.Match blocking parallel workers on Windows (VP-034 video-build, 2026-12-12)": ("test_regression_extracted_bubble_pickles_for_parallel_workers", None),
 }
 
 

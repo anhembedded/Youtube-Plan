@@ -164,7 +164,17 @@ class ComicBubbleFactory(LayerFactory):
         if box is None:
             raise _fail(word, scope, "has no `box_ratio`", "add `box_ratio` as [x0, y0, x1, y1] in frame ratios")
         style = str(raw.get("style", "normal"))
-        fields = {"tail_tip_ratio": _ratios(raw.get("tail_tip_ratio"), "tail_tip_ratio", 2, scope, word), "target_phrase": raw.get("target_phrase"), **options_of(raw, scope, numbers=("pop_seconds",))}
+        fields = {"tail_tip_ratio": _ratios(raw.get("tail_tip_ratio"), "tail_tip_ratio", 2, scope, word), "target_phrase": raw.get("target_phrase"), **options_of(raw, scope, numbers=("pop_seconds", "max_font_ratio"))}
+        if "text_box_ratio" in raw:
+            fields["text_box_ratio"] = _ratios(raw["text_box_ratio"], "text_box_ratio", 4, scope, word)
+        if "font_role" in raw:
+            if not isinstance(raw["font_role"], str) or not raw["font_role"]:
+                raise _fail(word, scope, f"has `font_role` {raw['font_role']!r}", "write `font_role` as a non-empty role name")
+            fields["font_role"] = raw["font_role"]
+        if "hold_highlight" in raw:
+            if not isinstance(raw["hold_highlight"], bool):
+                raise _fail(word, scope, f"has `hold_highlight` {raw['hold_highlight']!r}", "write `hold_highlight` as true or false")
+            fields["hold_highlight"] = raw["hold_highlight"]
         try:
             bubble = SpeechBubbleSpec(style=style, text=str(raw.get("text", "")), box_ratio=box, **{k: v for k, v in fields.items() if v is not None},
                                       overlay_image_path=None if style != "extracted_overlay" else _overlay_marker(raw))

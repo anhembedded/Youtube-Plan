@@ -111,7 +111,7 @@ Toàn bộ dữ liệu `Layer 3–4` (**`visual`**, **`personality`**, **`acting
 
 | ID | Nhân vật | Tệp hồ sơ gốc (`One Source of Truth`) |
 | :-: | :--- | :--- |
-| `CHR-01` | **Gemma** (*The Creative Chaos*) | [characters/gemma/profile.json](characters/gemma/profile.json) |
+| `CHR-01` | **Gemma** (*The Creative Chaos*, cô gái châu Á) | [Profile](characters/gemma/profile.json) · [Sheet khuôn mặt](characters/gemma/ref_plates/gemma_owner_face_anchor.png) · [Sheet biểu cảm và cử chỉ](characters/gemma/ref_plates/gemma_owner_gesture_anchor.png) |
 | `CHR-02` | **Cap** (*The Strategist*) | [characters/cap/profile.json](characters/cap/profile.json) |
 | `CHR-03` | **Rio** (*The Silent Observer*) | [characters/rio/profile.json](characters/rio/profile.json) |
 | `CHR-04` | **Leo** (*The Showman*) | [characters/leo/profile.json](characters/leo/profile.json) |

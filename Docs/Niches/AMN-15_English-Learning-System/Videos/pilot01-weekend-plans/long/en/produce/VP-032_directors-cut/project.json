@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-032",
+  "name": "pilot01-v224-directors-cut-candidate",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "../../timeline.candidate-v224.json",
+    "register": "../../../../asset-register-long-en.md",
+    "images": "../../../../assets/images",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

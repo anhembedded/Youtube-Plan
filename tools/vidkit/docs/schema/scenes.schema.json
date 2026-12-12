@@ -6157,6 +6157,66 @@
                           "box_ratio": {
                             "description": "Hộp bong bóng `[x0, y0, x1, y1]` theo phần khung."
                           },
+                          "font_role": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Vai trò phông chữ cho bong bóng giấy có `text_box_ratio` (mặc định `serif_semibold`)."
+                          },
+                          "hold_highlight": {
+                            "anyOf": [
+                              {
+                                "type": "boolean"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Giữ màu tô sáng `target_phrase` từ `target_span` bắt đầu cho đến hết thời lượng bong bóng (tránh tắt về đen trước khi thoát)."
+                          },
+                          "max_font_ratio": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "additionalProperties": false,
+                                "properties": {
+                                  "$lang": {
+                                    "type": "object"
+                                  }
+                                },
+                                "required": [
+                                  "$lang"
+                                ],
+                                "type": "object"
+                              }
+                            ],
+                            "description": "Trần cỡ chữ tối đa theo tỉ lệ chiều cao khung hình cho `extracted_overlay` để cân bằng kích thước chữ giữa các câu liên tiếp."
+                          },
                           "picture": {
                             "anyOf": [
                               {
@@ -6279,6 +6339,9 @@
                               }
                             ],
                             "description": "Lời thoại trong bong bóng (bắt buộc trừ `extracted_overlay`)."
+                          },
+                          "text_box_ratio": {
+                            "description": "Vùng chữ bên trong PNG giấy `[x0,y0,x1,y1]` theo tỷ lệ ảnh. Bật chữ thời gian dựng cho `extracted_overlay`; tô `target_phrase` đúng `target_span`."
                           }
                         }
                       }

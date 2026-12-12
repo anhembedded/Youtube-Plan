@@ -1,0 +1,351 @@
+{
+  "scope": "Owner comparison. Candidate UI, no final assembly. Voice and durations same in each A/B pair. ORI narration pending. Some chapter opening masks are review-only; exact take durations bind final timing.",
+  "resolution": [
+    1920,
+    1080,
+    30
+  ],
+  "baseline": "long/en/timeline.dawn-cut.json",
+  "plates": [
+    {
+      "file": "plates/TPL-01-opening.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "e685e93ab07e3a8a8486bdf4823a04f9904eda5b16e25c13ecb3a32037bf1487"
+    },
+    {
+      "file": "plates/TPL-02-note-01.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "c3773342af213b2ad0f1902228195cf2f0a747cf75535e99bb0b845b5178b67b"
+    },
+    {
+      "file": "plates/TPL-02-opening.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "9a38918d2cce4b6595b90d9d3aa745c3148dca016b3e43f1234c1919c6324e76"
+    },
+    {
+      "file": "plates/TPL-03-clean.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "48d74176aa80947a72972cdecac1dd9c210bb6f52074bbe29b0bf7dc465f92a1"
+    },
+    {
+      "file": "plates/TPL-03-opening.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "7b845975f1a78053ddd92ad2442622d38149243bd2dcb0f6146f257a952c0269"
+    },
+    {
+      "file": "plates/TPL-03-transcript.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "69015bbdbf0b8aa574748936b71736c918c82ec3e7bffb02835740a1c0c3b34f"
+    },
+    {
+      "file": "plates/TPL-04-answer.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "40eca71440297ae11c4ea167fd7224e83634f1d4b88b3fc44b95c64652d659b2"
+    },
+    {
+      "file": "plates/TPL-04-hold.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "3d30857343433509186b38afd16f712c881d4769a161b02667d89f8ef64ca08e"
+    },
+    {
+      "file": "plates/TPL-04-opening.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "cf3d8ae7aa266aceeef8a59a6ebc4b2c43a6a4614c69a79df51916a2a1f6d427"
+    },
+    {
+      "file": "plates/TPL-04-question.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "3d30857343433509186b38afd16f712c881d4769a161b02667d89f8ef64ca08e"
+    },
+    {
+      "file": "plates/TPL-05-hold.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "9f87a4fa04ce78877b5e8186d7934eca0c757831ba00dd95df79acf40c550cb1"
+    },
+    {
+      "file": "plates/TPL-05-opening.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "ba5e8df8d487d55b26345312605196142451bc8a0134b4ca74b02c81e821787e"
+    },
+    {
+      "file": "plates/TPL-05-question.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "d0f60fbfe5d0f76db53df7ee07256917330df2af8948a9271f0e34d325fb6911"
+    },
+    {
+      "file": "plates/TPL-05-reply.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "6663a4d7c5110db2e90d0c2084e9f587fe7c1436bfe198629716e13ef9ab0b54"
+    },
+    {
+      "file": "plates/TPL-06-summary.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "505a83a2accec0340c17181b81848fd80958e270f9ef5d647fcb007ade1490ad"
+    },
+    {
+      "file": "plates/TPL-07-closure.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "cfc59b4ec8ce7315213dab3a6d987c742dcf4260f62dc815afb640d94e391c88"
+    },
+    {
+      "file": "plates/TPL-08-end.jpg",
+      "status": "rejected prototype",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "c149ed6deeaa400c8f8c64a0f5cb9521de1b39e947042dc1c29c8d1aa0846772"
+    }
+  ],
+  "comparison_clips": [
+    {
+      "file": "01-02-opening-notebook-ab.mp4",
+      "duration": 20.933333,
+      "sha256": "d695432c2cd48f82b9e108dfc1fbd5c33686d2427f2caaf279f5686e4f42d467",
+      "states": [
+        {
+          "template": "TPL-01",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-01.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-01-opening.jpg"
+          ],
+          "durations": [
+            3.0
+          ],
+          "motion": [
+            "cut"
+          ]
+        },
+        {
+          "template": "TPL-02",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-02_01.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-02_01.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-02-opening.jpg",
+            "plates/TPL-02-note-01.jpg"
+          ],
+          "durations": [
+            2.25,
+            3.6
+          ],
+          "motion": [
+            "cut",
+            "turn"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "03-04-listen-recall-ab.mp4",
+      "duration": 53.2,
+      "sha256": "b0374569d09a3dc7d9826a3adceaccef29070b395ca6d8496985a172b7dfd1c0",
+      "states": [
+        {
+          "template": "TPL-03",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-03_03_pass_1_clean.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-03_03_pass_1_clean.png",
+            "../../long/en/produce/VP-026_en/plates_render/final-pacing/TPL-03_03_pass_2_transcript.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-03-opening.jpg",
+            "plates/TPL-03-clean.jpg",
+            "plates/TPL-03-transcript.jpg"
+          ],
+          "durations": [
+            2.3,
+            4.1,
+            4.1
+          ],
+          "motion": [
+            "cut",
+            "turn",
+            "turn"
+          ]
+        },
+        {
+          "template": "TPL-04",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-04_01_question.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-04_01_question.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-04_01_hold.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-04_01_answer_reveal.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-04-opening.jpg",
+            "plates/TPL-04-question.jpg",
+            "plates/TPL-04-hold.jpg",
+            "plates/TPL-04-answer.jpg"
+          ],
+          "durations": [
+            2.15,
+            4.667,
+            4.6,
+            3.1
+          ],
+          "motion": [
+            "cut",
+            "turn",
+            "cut",
+            "peel"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "05-your-turn-ab.mp4",
+      "duration": 35.6,
+      "sha256": "e36ff5202e91e28f2627e67198355f4fae022c2339a7d36dc8796a5173731991",
+      "states": [
+        {
+          "template": "TPL-05",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-05_question.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-05_question.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-05_hold.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-05_one_natural_reply.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-05-opening.jpg",
+            "plates/TPL-05-question.jpg",
+            "plates/TPL-05-hold.jpg",
+            "plates/TPL-05-reply.jpg"
+          ],
+          "durations": [
+            2.15,
+            3.233,
+            7.0,
+            4.633
+          ],
+          "motion": [
+            "cut",
+            "turn",
+            "cut",
+            "peel"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "06-08-summary-closure-end-ab.mp4",
+      "duration": 73.8,
+      "sha256": "cef6c96230581aa8724cfd9f911dced748eef8cfbf35b26416038f7ec7148522",
+      "states": [
+        {
+          "template": "TPL-06",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/pacing/TPL-06-reading.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-06-summary.jpg"
+          ],
+          "durations": [
+            22.0
+          ],
+          "motion": [
+            "cut"
+          ]
+        },
+        {
+          "template": "TPL-07",
+          "baseline_states": [
+            "../../assets/images/MF-11_cafe-until-next-time.jpg"
+          ],
+          "proposal_states": [
+            "plates/TPL-07-closure.jpg"
+          ],
+          "durations": [
+            8.5
+          ],
+          "motion": [
+            "cut"
+          ]
+        },
+        {
+          "template": "TPL-08",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-08.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-08-end.jpg"
+          ],
+          "durations": [
+            4.0
+          ],
+          "motion": [
+            "cut"
+          ]
+        }
+      ]
+    }
+  ],
+  "status": "B rejected by Owner. Retained as comparison evidence only."
+}

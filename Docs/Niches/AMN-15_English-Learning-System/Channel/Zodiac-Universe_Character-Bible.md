@@ -43,6 +43,7 @@ Natural English is embedded within their stories rather than presented as a conv
 ### Identity
 - **Age:** 23
 - **Gender:** Female
+- **Character identity:** Asian woman. Keep Gemma’s face consistent across pose, angle and expression. Use the [Owner face sheet](characters/gemma/ref_plates/gemma_owner_face_anchor.png) and [gesture sheet](characters/gemma/ref_plates/gemma_owner_gesture_anchor.png) for identity. Owner clarification, 2026-12-10.
 - **Zodiac:** Gemini
 - **Element:** Air
 - **Occupation:** Freelance graphic designer and occasional DJ

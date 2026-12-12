@@ -72,6 +72,20 @@ Hệ thống dùng chung nền tảng cho cả `3` sản phẩm, đồng thời 
 
 ---
 
+### 2.4 Art direction cho UI video và chương học
+
+Giữ BP-14 cho chất liệu tranh, BP-53/54 cho nhịp đọc trên giấy. Với video mới, xem lại clip AMN-15 đã duyệt ở chương tương ứng và đối chiếu BP-14, BP-53/54. Current của Pilot 01 giữ môi trường điện ảnh, scrapbook, Polaroid, sticker, hoa văn và chất liệu giấy. Tổ chức một điểm đọc chính mỗi nhịp bằng cấp chữ, vị trí và thời điểm reveal, đồng thời giữ bản sắc họa tiết. Gemma dùng chất Y2K qua bố cục Polaroid lệch nhẹ, rose, băng dán và một điểm caro; Cap dùng đường kẻ mảnh, slate, Fraunces và trật tự tĩnh. Điều tiết theo loại hoạt động để cùng họ AMN-15 qua từ truyện sang học.
+
+| Chương | Vật thể dẫn hướng | Khi lời dẫn hết |
+|---|---|---|
+| Explore · Notebook | Polaroid và tab màu trống | Đặt cụm và nghĩa lên trước trong phân cấp chữ; Polaroid giữ bối cảnh, lịch và ví dụ vào theo nhịp. |
+| Listen Again | Headphone trên giấy xé và artwork truyện | Pass sạch; cùng nhận diện khi vào transcript Pass 2. |
+| Comic Recall | Thẻ chương và strip câu hỏi trên artwork full-frame | Mở câu hỏi sau định hướng; giữ frame qua lúc nhớ và peel đáp án. |
+| Your Turn | Khung hội thoại từ thế giới truyện và giấy rose | Chuyển qua POV; giữ prompt, im và mẫu đáp thành ba trạng thái. |
+| Summary / End | Cột đọc năm cụm / bìa booklet thật | CTA chỉ ở End Screen; chừa vùng native, không overlay vào điểm đọc của Summary. |
+
+Fraunces cho title biên tập, Kalam cho cụm và thoại/trích dẫn, Nunito Sans cho nghĩa, chỉ dẫn và nhãn trạng thái. Giữ cỡ đó khi xuống hai dòng; lời nghe Pass 2 dùng một nhấn màu trên cụm, không lặp dòng nghĩa. Câu hỏi, giữ im và đáp án có cấp chữ và cue khác nhau. Luôn giữ mặt và vùng thao tác trong khung. Chuyển trang một lần với âm giấy nhẹ nếu phù hợp. Lời hướng dẫn đứng trong khung mở trước bài đầu; không rút khoảng học để bù lời dẫn. Dùng các cỡ portrait-fit trong §2.2 và kiểm toàn bộ ở 360/412 px, cả hai dòng dài nhất, cân nặng Nunito và chỗ trú subtitle. Slate phiên bản, khung đen và dấu đo thuộc sản xuất. [Pilot 01 v2.23 và màn hình so trên điện thoại](../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#v223--ui-refinement--brand-preservation--tpl-0108)
+
 ## 3. Layer 2 — Six Character-Driven Design Profiles (`ZUP-01`) & Character Authorship
 
 * **Nguyên tắc Character Authorship:** *The Corner Notebook* không chỉ mượn bảng màu hay dán hình nhân vật lên một mẫu sách giáo khoa, mà phải thể hiện **cách suy nghĩ, khiếu hài hước, lời ghi chú bên lề, sở thích và góc nhìn** lấy trực tiếp từ [Zodiac-Universe_Character-Bible.md](Zodiac-Universe_Character-Bible.md) (`CH-9`: Gemma *freelance designer/DJ*, Cap *strategist*, Rio *silent observer*, Leo *showman*, Archer *wanderer*, Libby *adaptive soul*). Người đọc phải cảm nhận cuốn sổ bước ra trực tiếp từ thế giới của họ. Cho phép **phối hợp nhiều profile** trong cùng một booklet/tập.
@@ -158,9 +172,9 @@ Hệ thống dùng chung nền tảng cho cả `3` sản phẩm, đồng thời 
 | **`TPL-02`** Learning Notebook | W1 | **B / C** | Cụm mục tiêu + highlight sweep, nghĩa `A2→B1`, `Before/After` flip, `Polaroid` trượt vào (`Learning Transition`) | Nền giấy scrapbook hoặc cảnh nền đã dựng sẵn | `paper_strip_wide`, `polaroid_frame`, `calendar_before/after`, `masthead_notebook`, `Kalam/Caveat/Nunito` |
 | **`TPL-03`** Listen Again | W2 | **B** | Audio gốc 2 lượt (`sạch → transcript highlight`), chuyển highlight theo thời gian | Khung cảnh/nhân vật nền giữ nguyên khối | `paper_strip_wide`, `Nunito Sans`, `Kalam Bold` |
 | **`TPL-04`** Comic Recall | W2 | **B** | `3` state (`Question → Hold [wait_sec] → Answer Reveal`), câu hỏi & đáp án hiện đúng nhịp | Khung truyện `MasterFrame` giữ nguyên khối | `paper_strip_medium`, `Kalam Bold` |
-| **`TPL-05`** Your Turn (POV) | W2 | **B** | `wait_sec` đếm thầm + `One natural reply` reveal | Bối cảnh POV nhân vật giữ nguyên khối | `paper_strip_medium`, `Kalam Bold`, `Nunito Sans` |
-| **`TPL-06`** Episode Summary | W1 | **B** | Danh sách động `items[]` + mời tải free notebook (`booklet_cta_text`) để không hardcode `5` | Bố cục scrapbook nền + Polaroid kỷ niệm vẽ hoàn chỉnh (`BP-53`) | `icon_*`, `masthead_notebook`, `Kalam Bold`, `Nunito Sans` |
-| **`TPL-07`** Episode Closure | W2 | **A / B** | Câu callback / CTA sổ tay nhẹ (nếu dùng overlay) | Cảnh kết nhân vật giàu cảm xúc (tĩnh hoặc camera chậm) | `masthead_notebook` (nếu hiện CTA) |
+| **`TPL-05`** Your Turn (POV) | W2 | **B** | `wait_sec` đếm thầm, nét mặt lắng nghe rồi `Example reply` | Bối cảnh POV nhân vật giữ nguyên khối | `paper_strip_medium`, `Kalam Bold`, `Nunito Sans` |
+| **`TPL-06`** Episode Summary | W1 | **B** | Danh sách động `items[]`; CTA dùng ở TPL-08 | Bố cục scrapbook nền + Polaroid kỷ niệm vẽ hoàn chỉnh (`BP-53`) | `icon_*`, `masthead_notebook`, `Kalam Bold`, `Nunito Sans` |
+| **`TPL-07`** Episode Closure | W2 | **A / B** | Câu callback, giữ điểm nhìn ở nhân vật | Cảnh kết nhân vật giàu cảm xúc (tĩnh hoặc camera chậm) | Phụ đề riêng khi cần |
 | **`TPL-08`** End Screen | W2 | **A / B** | Nhãn phụ nhẹ bên trái nếu cần (`0` nút YouTube giả) | Nền hoàn chỉnh chừa sẵn vùng thẻ YouTube bên phải | `4` fonts |
 | **`PL-01`** Passive Listening | W1 | **C** | Swap sprite `Gemma/Cap`, nhấn sáng người nói (`brightness`), đổi chữ thoại theo câu | Nền *The Corner Café* + lớp bàn tiền cảnh (`cafe_table_foreground.png`) | `gemma/cap` tactile sprites, `cafe_table_fg`, `pl01_dialogue_strip`, `Nunito Sans` |
 | **`BK-01..06`** Booklet | W1–2 | **A / B** | Chỉ patch/render chữ ở ô có sai chính tả, sai cụm `CK-*`, hoặc cần tách `Answer Key` (`QG-BK-1`) | **Toàn bộ trang sổ tay minh họa giàu cá tính `Gemma`/`Cap` do ImageGen vẽ nguyên trang** | `4` fonts (chỉ dùng khi cần patch) |

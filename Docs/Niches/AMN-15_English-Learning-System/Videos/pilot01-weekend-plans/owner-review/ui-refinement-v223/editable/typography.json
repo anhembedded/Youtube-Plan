@@ -1,0 +1,956 @@
+{
+  "TPL-01-opening": [
+    {
+      "type": "text",
+      "copy": "E P I S O D E  0 1",
+      "xy": [
+        940,
+        240
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 40,
+      "fill": "#8c315e",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Weekend",
+      "xy": [
+        940,
+        304
+      ],
+      "font": "Fraunces-Variable.ttf",
+      "pixel_size": 132,
+      "fill": "#302331",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Plans",
+      "xy": [
+        940,
+        436
+      ],
+      "font": "Fraunces-Variable.ttf",
+      "pixel_size": 132,
+      "fill": "#302331",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Everyday Spoken English · A2–B1",
+      "xy": [
+        604,
+        884
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 40,
+      "fill": "#302331",
+      "anchor": "mt"
+    }
+  ],
+  "TPL-02-phrase": [
+    {
+      "type": "text",
+      "copy": "Something came up.",
+      "xy": [
+        180,
+        260
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 96,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-02-meaning": [
+    {
+      "type": "text",
+      "copy": "Something came up.",
+      "xy": [
+        180,
+        260
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 96,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Something unexpected happened.",
+      "xy": [
+        188,
+        444
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-02-context": [
+    {
+      "type": "text",
+      "copy": "Something came up.",
+      "xy": [
+        180,
+        260
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 96,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Something unexpected happened.",
+      "xy": [
+        188,
+        444
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Original plan",
+      "xy": [
+        308,
+        820
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 44,
+      "fill": "#8c315e",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Go out",
+      "xy": [
+        308,
+        900
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 56,
+      "fill": "#302331",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "What happened",
+      "xy": [
+        888,
+        820
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 44,
+      "fill": "#8c315e",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "A work problem",
+      "xy": [
+        888,
+        900
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 56,
+      "fill": "#302331",
+      "anchor": "mt"
+    }
+  ],
+  "TPL-02-note-01": [
+    {
+      "type": "text",
+      "copy": "Something came up.",
+      "xy": [
+        180,
+        260
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 96,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Something unexpected happened.",
+      "xy": [
+        188,
+        444
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Original plan",
+      "xy": [
+        308,
+        820
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 44,
+      "fill": "#8c315e",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Go out",
+      "xy": [
+        308,
+        900
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 56,
+      "fill": "#302331",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "What happened",
+      "xy": [
+        888,
+        820
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 44,
+      "fill": "#8c315e",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "A work problem",
+      "xy": [
+        888,
+        900
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 56,
+      "fill": "#302331",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Example",
+      "xy": [
+        1248,
+        784
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 40,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Something came",
+      "xy": [
+        1248,
+        848
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "up at work.",
+      "xy": [
+        1248,
+        912
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-02-visual-context": [],
+  "TPL-02-opening": [
+    {
+      "type": "text",
+      "copy": "Explore",
+      "xy": [
+        184,
+        248
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 52,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "The Corner Notebook",
+      "xy": [
+        184,
+        340
+      ],
+      "font": "Fraunces-Variable.ttf",
+      "pixel_size": 84,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Five phrases from today’s story.",
+      "xy": [
+        184,
+        480
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-03-opening": [
+    {
+      "type": "text",
+      "copy": "Listen Again",
+      "xy": [
+        332,
+        816
+      ],
+      "font": "Fraunces-Variable.ttf",
+      "pixel_size": 104,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "First listen. Then read along.",
+      "xy": [
+        332,
+        944
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 52,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-04-opening": [
+    {
+      "type": "text",
+      "copy": "Comic Recall",
+      "xy": [
+        332,
+        816
+      ],
+      "font": "Fraunces-Variable.ttf",
+      "pixel_size": 104,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Can you remember the phrases?",
+      "xy": [
+        332,
+        944
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 52,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-05-opening": [
+    {
+      "type": "text",
+      "copy": "Your Turn",
+      "xy": [
+        176,
+        816
+      ],
+      "font": "Fraunces-Variable.ttf",
+      "pixel_size": 104,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Join the conversation.",
+      "xy": [
+        176,
+        944
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 52,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-03-clean": [
+    {
+      "type": "text",
+      "copy": "Pass 1 · Listen without text",
+      "xy": [
+        136,
+        76
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 44,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-03-transcript": [
+    {
+      "type": "text",
+      "copy": "Pass 2 · Listen with transcript",
+      "xy": [
+        136,
+        76
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 44,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "I ",
+      "xy": [
+        192,
+        852
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 64,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "ended up",
+      "xy": [
+        237,
+        852
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 64,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": " eating noodles",
+      "xy": [
+        494,
+        852
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 64,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "and watching movies in my pajamas.",
+      "xy": [
+        192,
+        948
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 64,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-04-question": [
+    {
+      "type": "text",
+      "copy": "Comic Recall",
+      "xy": [
+        240,
+        880
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 40,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Why did Cap cancel his plans?",
+      "xy": [
+        240,
+        936
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 60,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-04-hold": [
+    {
+      "type": "text",
+      "copy": "Recall",
+      "xy": [
+        240,
+        880
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 40,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Why did Cap cancel his plans?",
+      "xy": [
+        240,
+        936
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 60,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-04-hint": [
+    {
+      "type": "text",
+      "copy": "Recall · Hint",
+      "xy": [
+        240,
+        880
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 40,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Something ___ ___ at work.",
+      "xy": [
+        240,
+        936
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 60,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-04-answer": [
+    {
+      "type": "text",
+      "copy": "Answer reveal",
+      "xy": [
+        240,
+        880
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 40,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Something ",
+      "xy": [
+        240,
+        936
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 60,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "came up",
+      "xy": [
+        540,
+        936
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 60,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": ".",
+      "xy": [
+        762,
+        936
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 60,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-05-question": [
+    {
+      "type": "text",
+      "copy": "Gemma asks",
+      "xy": [
+        224,
+        760
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Hey! A bunch of us are grabbing lunch.",
+      "xy": [
+        224,
+        824
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 64,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Want to come?",
+      "xy": [
+        224,
+        912
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 64,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-05-hold": [
+    {
+      "type": "text",
+      "copy": "Your turn",
+      "xy": [
+        224,
+        760
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 56,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Say your answer out loud.",
+      "xy": [
+        224,
+        848
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 68,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-05-reply": [
+    {
+      "type": "text",
+      "copy": "Example reply",
+      "xy": [
+        224,
+        760
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 56,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "I’d love to, but something came up.",
+      "xy": [
+        224,
+        828
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 64,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Can I take a rain check?",
+      "xy": [
+        224,
+        912
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 64,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-06-summary": [
+    {
+      "type": "text",
+      "copy": "5 Things to Remember",
+      "xy": [
+        760,
+        84
+      ],
+      "font": "Fraunces-Variable.ttf",
+      "pixel_size": 84,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Episode 01 · Weekend Plans",
+      "xy": [
+        760,
+        196
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 40,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "1",
+      "xy": [
+        784,
+        280
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 36,
+      "fill": "#f9eace",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Something came up.",
+      "xy": [
+        844,
+        260
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 72,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Something unexpected happened.",
+      "xy": [
+        844,
+        336
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "2",
+      "xy": [
+        784,
+        424
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 36,
+      "fill": "#f9eace",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Can we take a rain check?",
+      "xy": [
+        844,
+        404
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 72,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Can we do this another time?",
+      "xy": [
+        844,
+        480
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "3",
+      "xy": [
+        784,
+        568
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 36,
+      "fill": "#f9eace",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "ended up + -ing",
+      "xy": [
+        844,
+        548
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 72,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "What I finally did, even if it was unplanned.",
+      "xy": [
+        844,
+        624
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "4",
+      "xy": [
+        784,
+        712
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 36,
+      "fill": "#f9eace",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "It was pretty chill.",
+      "xy": [
+        844,
+        692
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 72,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "It was relaxed and easy.",
+      "xy": [
+        844,
+        768
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "5",
+      "xy": [
+        784,
+        856
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 36,
+      "fill": "#f9eace",
+      "anchor": "mt"
+    },
+    {
+      "type": "text",
+      "copy": "Let’s play it by ear.",
+      "xy": [
+        844,
+        836
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 72,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Let’s decide as we go.",
+      "xy": [
+        844,
+        912
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 48,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ],
+  "TPL-07-closure": [],
+  "TPL-08-end": [
+    {
+      "type": "text",
+      "copy": "See you next time!",
+      "xy": [
+        476,
+        272
+      ],
+      "font": "Kalam-Bold.ttf",
+      "pixel_size": 60,
+      "fill": "#8c315e",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Your free",
+      "xy": [
+        476,
+        364
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 52,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Corner Notebook",
+      "xy": [
+        476,
+        432
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 52,
+      "fill": "#302331",
+      "anchor": "lt"
+    },
+    {
+      "type": "text",
+      "copy": "Link in description.",
+      "xy": [
+        476,
+        484
+      ],
+      "font": "NunitoSans-Variable.ttf",
+      "pixel_size": 42,
+      "fill": "#302331",
+      "anchor": "lt"
+    }
+  ]
+}

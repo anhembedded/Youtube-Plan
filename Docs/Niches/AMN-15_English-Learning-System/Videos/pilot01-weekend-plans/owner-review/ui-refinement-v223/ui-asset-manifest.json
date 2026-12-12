@@ -1,0 +1,476 @@
+{
+  "scope": "Owner comparison. A Current vs refinement of A; review only. Take T18 retains the old spoken question; R01 caption follows the actual take. Voice and durations same in each A/B pair. ORI narration pending. Some chapter opening masks are review-only; exact take durations bind final timing.",
+  "resolution": [
+    1920,
+    1080,
+    30
+  ],
+  "baseline": "long/en/timeline.dawn-cut.json",
+  "plates": [
+    {
+      "file": "plates/TPL-01-opening.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "d33e06f4765ecaeec8ea94c258375e458e07e7f4fb4e6c1574231d4a32b1597d",
+      "editable_base": "editable/TPL-01-opening-base.jpg",
+      "typography_overlay": "editable/TPL-01-opening-type.png"
+    },
+    {
+      "file": "plates/TPL-02-context.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "a5ca2313b47e35dba490ee15f13f518cc5c0362b83b438eb3207e69a7d950714",
+      "editable_base": "editable/TPL-02-context-base.jpg",
+      "typography_overlay": "editable/TPL-02-context-type.png"
+    },
+    {
+      "file": "plates/TPL-02-meaning.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "a47f93dd30d3f7d4246268aee4253f05bcb0bc25fcbb01057f870af0fb1350ce",
+      "editable_base": "editable/TPL-02-meaning-base.jpg",
+      "typography_overlay": "editable/TPL-02-meaning-type.png"
+    },
+    {
+      "file": "plates/TPL-02-note-01.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "06bd24055539566301afc25e378ef692390f0344c5344c54c2007adb399895b7",
+      "editable_base": "editable/TPL-02-note-01-base.jpg",
+      "typography_overlay": "editable/TPL-02-note-01-type.png"
+    },
+    {
+      "file": "plates/TPL-02-opening.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "a4dbcc631aec0acd9d2a95eb8ed90a148ab4bed206beafcb75ce32f3f8c1f2d0",
+      "editable_base": "editable/TPL-02-opening-base.jpg",
+      "typography_overlay": "editable/TPL-02-opening-type.png"
+    },
+    {
+      "file": "plates/TPL-02-phrase.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "107d6856fbd01519aef901598d8f4b631bd4c7fa2b2e29022226300d6e5b0148",
+      "editable_base": "editable/TPL-02-phrase-base.jpg",
+      "typography_overlay": "editable/TPL-02-phrase-type.png"
+    },
+    {
+      "file": "plates/TPL-02-visual-context.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "1704d0a4c61373b96457b80de18ae8de1d652661958fbee5861e5788c968ba13"
+    },
+    {
+      "file": "plates/TPL-03-clean.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "26b3ae2358d75b10692a5e8a555ca44619da18168503c3f49e214a5418c3482c",
+      "editable_base": "editable/TPL-03-clean-base.jpg",
+      "typography_overlay": "editable/TPL-03-clean-type.png"
+    },
+    {
+      "file": "plates/TPL-03-opening.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "af10f4da777f8447789a247913229bdb1db25ca16e968f83d49a44362d722e8c",
+      "editable_base": "editable/TPL-03-opening-base.jpg",
+      "typography_overlay": "editable/TPL-03-opening-type.png"
+    },
+    {
+      "file": "plates/TPL-03-transcript.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "0c0c3c69ada1d3d49876334f99195c83a9e7e274444c998e1b53934ea8a9f2bc",
+      "editable_base": "editable/TPL-03-transcript-base.jpg",
+      "typography_overlay": "editable/TPL-03-transcript-type.png"
+    },
+    {
+      "file": "plates/TPL-04-answer.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "334c5b84667d624738223019db9f2a77961d9453848218496e959629fa790319",
+      "editable_base": "editable/TPL-04-answer-base.jpg",
+      "typography_overlay": "editable/TPL-04-answer-type.png"
+    },
+    {
+      "file": "plates/TPL-04-hint.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "6c0feab1e11674aee966db729dfad2085685e7d3cc3543e52943e620ec52e4e1",
+      "editable_base": "editable/TPL-04-hint-base.jpg",
+      "typography_overlay": "editable/TPL-04-hint-type.png"
+    },
+    {
+      "file": "plates/TPL-04-hold.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "dab7d49811f75ab3ac6861a04ef358a9113d9e8e48e51bb7d7adb6ebdd0db210",
+      "editable_base": "editable/TPL-04-hold-base.jpg",
+      "typography_overlay": "editable/TPL-04-hold-type.png"
+    },
+    {
+      "file": "plates/TPL-04-opening.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "6b938ee49a2d46f535f33a972aef10869c0440d91d49df04018c74043cbca729",
+      "editable_base": "editable/TPL-04-opening-base.jpg",
+      "typography_overlay": "editable/TPL-04-opening-type.png"
+    },
+    {
+      "file": "plates/TPL-04-question.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "34b287ae56b3b23cf7b394fa577ebda5825f98adf1adaf51c55dfd16f501952d",
+      "editable_base": "editable/TPL-04-question-base.jpg",
+      "typography_overlay": "editable/TPL-04-question-type.png"
+    },
+    {
+      "file": "plates/TPL-05-hold.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "78139fa2a66206c1935fdc7e67b61852af3cfde66df82199f635b57b56da9ac5",
+      "editable_base": "editable/TPL-05-hold-base.jpg",
+      "typography_overlay": "editable/TPL-05-hold-type.png"
+    },
+    {
+      "file": "plates/TPL-05-opening.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "6c2d064a409c11d4b5ff8cc2dd55fd0014dc3d6feff9f9eeacfe7fa6099c4804",
+      "editable_base": "editable/TPL-05-opening-base.jpg",
+      "typography_overlay": "editable/TPL-05-opening-type.png"
+    },
+    {
+      "file": "plates/TPL-05-question.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "b09063c7b4b7decd7a3d4547ed7ef1823ef5047f4e5738a1c9697a7b9b2e099b",
+      "editable_base": "editable/TPL-05-question-base.jpg",
+      "typography_overlay": "editable/TPL-05-question-type.png"
+    },
+    {
+      "file": "plates/TPL-05-reply.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8093b5df3bb9212273169dc33d607ced0de43a423a4f5134b392855f2eb34dc5",
+      "editable_base": "editable/TPL-05-reply-base.jpg",
+      "typography_overlay": "editable/TPL-05-reply-type.png"
+    },
+    {
+      "file": "plates/TPL-06-summary.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "b9b3e4e662cd96ce5703746ffd97c766fb38ee468a50e3d95ff32e1ac31eafa4",
+      "editable_base": "editable/TPL-06-summary-base.jpg",
+      "typography_overlay": "editable/TPL-06-summary-type.png"
+    },
+    {
+      "file": "plates/TPL-07-closure.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "33d2098ed45b41abdb9087badcaf9426953bc2da0f0a2fce19fb23740dd4c06b"
+    },
+    {
+      "file": "plates/TPL-08-end.jpg",
+      "status": "proposal",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "3a68fbe5da707aa3517e327db1d0e4459f8f209d6fd3bb6a29838c8002ec5a7e",
+      "editable_base": "editable/TPL-08-end-base.jpg",
+      "typography_overlay": "editable/TPL-08-end-type.png"
+    }
+  ],
+  "comparison_clips": [
+    {
+      "file": "01-02-opening-notebook-ab.mp4",
+      "duration": 33.133333,
+      "sha256": "36ae7a489440a12e90a126c904f202716c449d49ffd2379caaa5718545207e88",
+      "states": [
+        {
+          "template": "TPL-01",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-01.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-01-opening.jpg"
+          ],
+          "durations": [
+            3.0
+          ],
+          "motion": [
+            "cut"
+          ]
+        },
+        {
+          "template": "TPL-02",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/pacing/TPL-02_01-context.png",
+            "../../long/en/produce/VP-026_en/plates_render/pacing/TPL-02_01-phrase.png",
+            "../../long/en/produce/VP-026_en/plates_render/pacing/TPL-02_01-meaning.png",
+            "../../long/en/produce/VP-026_en/plates_render/pacing/TPL-02_01-meaning.png",
+            "../../long/en/produce/VP-026_en/plates_render/pacing/TPL-02_01-example.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-02-opening.jpg",
+            "plates/TPL-02-phrase.jpg",
+            "plates/TPL-02-meaning.jpg",
+            "plates/TPL-02-context.jpg",
+            "plates/TPL-02-note-01.jpg"
+          ],
+          "durations": [
+            2.25,
+            1.6,
+            2.2,
+            2.3,
+            3.6
+          ],
+          "motion": [
+            "cut",
+            "turn",
+            "cut",
+            "cut",
+            "cut"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "03-04-listen-recall-ab.mp4",
+      "duration": 53.2,
+      "sha256": "0f7cb68a56bc3eda710619044ee506cb97c82cdba58400a4718b8df34276730b",
+      "states": [
+        {
+          "template": "TPL-03",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-03_03_pass_1_clean.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-03_03_pass_1_clean.png",
+            "../../long/en/produce/VP-026_en/plates_render/final-pacing/TPL-03_03_pass_2_transcript.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-03-opening.jpg",
+            "plates/TPL-03-clean.jpg",
+            "plates/TPL-03-transcript.jpg"
+          ],
+          "durations": [
+            2.3,
+            4.1,
+            4.1
+          ],
+          "motion": [
+            "cut",
+            "turn",
+            "turn"
+          ]
+        },
+        {
+          "template": "TPL-04",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-04_01_question.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-04_01_question.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-04_01_hold.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-04_01_answer_reveal.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-04-opening.jpg",
+            "plates/TPL-04-question.jpg",
+            "plates/TPL-04-hold.jpg",
+            "plates/TPL-04-answer.jpg"
+          ],
+          "durations": [
+            2.15,
+            4.667,
+            4.6,
+            3.1
+          ],
+          "motion": [
+            "cut",
+            "turn",
+            "cut",
+            "peel"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "05-your-turn-ab.mp4",
+      "duration": 35.6,
+      "sha256": "5a08bf0002120afe416b5766848bf5c41f92306ea0a59d2ecd96b2f74205dca0",
+      "states": [
+        {
+          "template": "TPL-05",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-05_question.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-05_question.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-05_hold.png",
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-05_one_natural_reply.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-05-opening.jpg",
+            "plates/TPL-05-question.jpg",
+            "plates/TPL-05-hold.jpg",
+            "plates/TPL-05-reply.jpg"
+          ],
+          "durations": [
+            2.15,
+            3.233,
+            7.0,
+            4.633
+          ],
+          "motion": [
+            "cut",
+            "turn",
+            "cut",
+            "peel"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "06-08-summary-closure-end-ab.mp4",
+      "duration": 81.8,
+      "sha256": "a526272cb4372b84ef0cdbef1a49626ec4e5139f01e21b42bebc71c239129a19",
+      "states": [
+        {
+          "template": "TPL-06",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/pacing/TPL-06-reading.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-06-summary.jpg"
+          ],
+          "durations": [
+            22.0
+          ],
+          "motion": [
+            "cut"
+          ]
+        },
+        {
+          "template": "TPL-07",
+          "baseline_states": [
+            "../../assets/images/MF-11_cafe-until-next-time.jpg"
+          ],
+          "proposal_states": [
+            "plates/TPL-07-closure.jpg"
+          ],
+          "durations": [
+            8.5
+          ],
+          "motion": [
+            "cut"
+          ]
+        },
+        {
+          "template": "TPL-08",
+          "baseline_states": [
+            "../../long/en/produce/VP-026_en/plates_render/video/TPL-08.png"
+          ],
+          "proposal_states": [
+            "plates/TPL-08-end.jpg"
+          ],
+          "durations": [
+            8.0
+          ],
+          "motion": [
+            "cut"
+          ]
+        }
+      ]
+    }
+  ],
+  "version": "2.23",
+  "canonical": "A Current, refinement pending Owner playback approval. Existing VP-030 bindings remain active.",
+  "typography": "editable/typography.json",
+  "mobile_reviews": [
+    "mobile-360.jpg",
+    "mobile-412.jpg"
+  ],
+  "listening_pose": {
+    "asset": "editable/TPL-05-listening-pose.jpg",
+    "source": "../../assets/images/MF-10_office-pov-lunch.jpg",
+    "style": "../../../../Channel/visual-references/samples/ref-08_rooftop-want-some-company.jpg",
+    "scope": "Feathered mouth patch; original camera, background, eyes, hands and costume."
+  },
+  "excluded_from_this_render": [
+    "ORI-01..06 recordings",
+    "Native YouTube Studio end-screen elements",
+    "Full-episode assembly",
+    "Other Notebook, Listen Again and Recall exercise examples use existing VP-030 bindings pending rollout"
+  ],
+  "face_and_copy_QC": {
+    "your_turn_speaking_hold_s": 7.0,
+    "summary_read_s": 22.0,
+    "recall_hold_s": 4.6,
+    "end_screen_left_cta": true,
+    "R01_optional_hint_included_in_clip": false,
+    "R01_answer_spoken": "Something came up.",
+    "recall_T18_spoken_question": "Why did Cap miss it?",
+    "recall_T18_proposed_visual_question": "Why did Cap cancel his plans?"
+  }
+}

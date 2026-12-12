@@ -70,7 +70,7 @@ Cue sau opening đã cập nhật ở §3.2.
 
 Các cue ở mục này mô tả timeline đã dùng take cũ. Định hướng dựng hiện hành nằm trong [storyboard §5.5](06_VISUAL_STORYBOARD.md#55-musical-score--sound-design--the-corner-stories). Đối chiếu [storyboard §5.2](06_VISUAL_STORYBOARD.md#52-storyboard-đạo-diễn--phần-truyện-s04s09). Mốc dưới đây bám lời và hành động, chốt transient và trim trên animatic. Độ dài nguồn `T04–T15` đã đo bằng ffprobe, gồm cả khoảng đầu và đuôi file (khoảng 2,06–5,03 s/take). Khoảng giữ hình tính theo âm nghe được nên cần trừ khoảng nghỉ đã có trong take.
 
-- **S04a–c · Từ hụt hẫng đến thư thái.** Sau đuôi “works”, đưa mưa `SFX-04` vào và nối qua match cut khi thấy bộ đồ ngủ. Giữ mưa rất nhẹ dưới `T04` (2,603 s). Dùng tiếng cười trong take nếu có; tránh BGM báo trước nét cười. Để mưa lắng khi sang sáng.
+- **S04 Beats 01–06 · Từ hụt hẫng đến mãn nguyện.** Sau đuôi “works”, đưa mưa `SFX-04` vào và nối qua match cut khi thấy bộ đồ ngủ. Giữ mưa rất nhẹ dưới `T04` (2,603 s). Dùng tiếng cười trong take nếu có; tránh BGM báo trước nét cười. Để mưa lắng khi sang sáng.
 - **S05a–d · Hai người gặp lại.** `SFX-05` dẫn từ mặt tiền vào bàn. Tiếng tách nhẹ ở khoảng trống trước lời xin lỗi nếu take nền phù hợp. `T05` (4,238 s) rồi `T06` (5,030 s); giữ nền ổn định qua cả hai. Khoảng im sau “pretty chill” dành cho Cap nhẹ nhõm. Tiếng giấy dẫn sang `S06a`.
 - **S06a–d · Lịch trình và deadpan.** Thử một tiếng giấy chạm bàn lúc mở lịch. `T07` (3,778 s) dứt “bookshop—”, để khoảng 1,0 s trước âm đầu của `T08` (4,644 s) với room tone quán. Chốt theo mắt Cap ngước lên, giữ thoại nổi ở cụm mục tiêu. `T09` (3,810 s) kết cảnh trên “first”; thử để bước chân phố nối sang gallery sau câu.
 - **S07a–c · Đến, dừng, nhận ra.** Tiếng bước ngoài phố dừng khi Gemma thấy biển. Cho đọc biển trước `T10` (4,210 s). Giữ khoảng im ở “My whole list…” và sau câu; nền chợ lọt vào khi mắt Cap chuyển hướng trước hoặc ngay đầu `T11`.
@@ -151,10 +151,73 @@ Các khoảng nền, thoại và Foley ở bản ráp mới lấy từ [timeline
 ### 2. Spoken Chapter Orientations (`ORI-01..06`) & Quy tắc bảo vệ khoảng học
 
 - **Giọng & nguồn:** Dùng **chính giọng dẫn học `Jessica - Playful, Bright, Warm` hiện hành** (`Eleven v4`, không đổi cấu hình ElevenLabs); file pickup đặt tại `assets/audio/lines/v221/ORI-01..06` theo [05b §5](en/05b_VOICE_PRODUCTION.md#5-pickup-bổ-sung-cho-v221).
-- **Vị trí trong quy trình `8` bước:** Thoại `ORI-01..06` **chỉ bắt đầu ở Step 5** (sau *Afterglow*, *Cinematic Transition* và *Chapter Identity* đã ổn định). Tuyệt đối không nói đè lên khoảng dừng cảm xúc hay khoảng nhận diện thẻ chương.
+- **Vị trí ORI.** Giọng Learning Guide vào trên trang mở riêng, kết trước bài đầu. ORI-03 dùng cùng bố cục Listen Again rồi chuyển tab. Giữ đủ toàn bộ khoảng học.
 - **Tách nền nhạc & khoảng im bảo hộ:**
   - `ORI-01` (`Story → Notebook`): Nền *NB sparse* lót nhẹ `-18 dB` dưới giọng hoặc rút êm trước khi vào `CK-01`.
   - `ORI-02` & `ORI-03` (`Listen Again` lượt 1 & 2): Sau *headphone tag*, **BGM = OFF `100%`** suốt cả `ORI-02`, audio lượt sạch, `ORI-03` và audio lượt transcript.
   - `ORI-04` (`Comic Recall`): Challenge tag kết trước `ORI-04`; **BGM = OFF** suốt lúc đặt câu hỏi và cửa sổ tự nhớ `4.6–6.0s` (không countdown tick).
   - `ORI-05` (`Your Turn`): Giữ *café room tone* siêu mỏng dưới `ORI-05`; kết thúc hẳn `ORI-05` **trước** câu hỏi `CK-n` của Gemma; **im lặng sạch + room tone tự nhiên cho trọn `7.0s`** tự đáp.
   - `ORI-06` (`Summary`): Kết thúc `ORI-06` trước khi tính **đủ `22s`** đọc lại trang *Your Takeaways*; chỉ giữ *NB warm resolution* siêu mỏng.
+
+
+**Sync v2.22.** Beat 02 cho ánh mắt đi bếp rồi TV/sofa; “Actually…” rơi khi nối được hai ý. Beat 03 Foley xé gói → rót nước vào tô sứ → bấm remote, giữ cận tóc ngay trước reveal đồ ngủ. Giữ jazz và nguồn đèn/TV khi Gemma bật cười, thả vai, rồi dùng FP01 ở pose mãn nguyện. Chuỗi đêm–sáng dùng VP-030, tổng 4,25 s. Đo mix lại khi có take thật, cozy jazz và Foley, giữ Jessica hiện hành cho cả hai vai.
+
+
+## v2.23 · Kho audio thực tế và pickup còn thiếu
+
+Đối chiếu [Opening D project](en/produce/VP-026_opening-directors-cut/timeline.json), [VP-030](en/timeline.dawn-cut.json), thư mục audio của Pilot và kho SFX chung. VP-030 có 83 lượt thoại từ 67 file có sẵn. Phần nhạc có tám cue lấy cùng `BGM-01_urban-acoustic-warm_30s.mp3` và cue End lấy jingle riêng. Tám cue có source phát được; các bản nhạc đúng tính cách, nhịp và chức năng trong storyboard vẫn chờ audition. Các cue OFF và các khoảng tự đáp giữ nguyên chủ đích im. [Thiết kế MUS-01–16](06_VISUAL_STORYBOARD.md#55-musical-score--sound-design--the-corner-stories)
+
+### Foley cần nguồn hoặc cần nghe thử
+
+| Ưu tiên | Cue | Hiện trạng và việc cần làm |
+|---|---|---|
+| P1 | S04 xé gói mì → rót nước → bấm remote | Đủ ba nguồn Foley riêng (VA-760–762) và draft nhạc MUS-03 VA-763 để dựng thử. Chạm bát hoặc tiếng vải/sofa chỉ thêm khi bản dựng có điểm chạm rõ. |
+| P1 | TPL-02 mở sổ; TPL-03 mở lượt nghe; TPL-04 mở Recall | `NOTE-PAGE` gắn tiếng áo, `LISTEN-CUE` gắn chuông cửa, `RECALL-CUE` gắn click kính. Audition giấy `SFX-28` có sẵn rồi quyết định cần Foley bìa/Polaroid riêng. Nghe thử tag nhận diện chương từ stem Notebook, tránh dùng lại những cue sai vật thể. |
+| P2 | S05–S09 | VP-030 có nền phố, quán và chợ nhưng chưa có cue đồng bộ riêng cho tách đặt xuống, ngón tay cuộn checklist, bước dừng trước gallery, cốc gốm đặt lên gỗ và điện thoại trượt vào túi. Dùng [prompt Foley theo hành động](06_VISUAL_STORYBOARD.md#s05a--tách-trượt-tới-gemma). Audition trước `SFX-47` cho bước, `VA-126` cho vải và `SFX-28` cho giấy. |
+| Có nguồn | Ambience và opening | Mưa kính, room tone, phố sáng, café, chợ và cửa quán có file; Opening D có ping, keyboard, hai lần xịt và Foley phụ kiện. Bảo vệ cao độ, nhịp, âm lượng và vị trí đã duyệt khi ráp. TV murmur chỉ thêm nếu có chỗ thở sau Foley và dưới tiếng mưa. |
+
+**Ba prompt S04 để tạo trước.** Xuất từng file riêng, dry, mono nếu có tùy chọn. Cắt vào theo contact trong VA-758.
+
+| File | Prompt ElevenLabs Sound Effects |
+|---|---|
+| `foley-s04-ramen-packet-tear.mp3` | Close dry Foley, two hands pull open the top seam of a thin instant ramen packet. Brief crinkly tension, one clean tear, a small plastic settle. No voices, music, or room bed. About 1.2 seconds. |
+| `foley-s04-kettle-pour.mp3` | A small kettle pours one steady thin stream of hot water into an unglazed ceramic bowl with dry instant noodles, close microphone. Natural start, two seconds of water and a gentle taper. No kettle whistle, boiling soundtrack, voice, or music. |
+| `foley-s04-remote-click.mp3` | A single soft dry thumb click on a rubber TV remote button, close mic. Tiny mechanical movement, short tail. No electronic beep, music, television programme, or room sound. |
+
+### BGM cần audition
+
+| Ưu tiên | Nguồn đề xuất | Prompt tạo bản nghe thử |
+|---|---|---|
+| Đã có draft | `VA-763_Kitchen_To_Sofa.mp3` · MUS-03 | Original instrumental, 78 BPM, warm felt keys, upright bass and brushed kit. A small clear pickup for cooking, soft accent for the sofa reveal, then spacious sparse bars and a resolved ending before dawn. Thin enough for dialogue; no vocals, recognizable melody, or recording of rain. |
+| P1 | `bgm-main-saturday.mp3` · MUS-04/07/08/10 | Original tactile urban slice-of-life theme, around 100 BPM, muted acoustic guitar, warm piano and soft brushed percussion. One memorable four-note motif. Supply a sparse café entry, a wider craft-market arrival and a quiet warm reprise, ideally as stems or separate cues. No vocals or dominant solo. |
+| P1 | `bgm-gemma-planning.mp3` · MUS-05/09 | Original light indie-jazz plucks, 110 BPM, nimble syncopation, modular percussion. Build in short phrases for the growing checklist, with a clean stop before Cap’s deadpan. Include a thin version for dialogue and ceramic Foley. No cartoon stingers or vocals. |
+| P2 | `bgm-notebook-motif.mp3` · MUS-11/13/15 | Original spare acoustic motif, 72 BPM, soft felt piano and a muted pluck. Provide a short opening tag and a warm simple ending; leave wide gaps so learners can read. No vocals, drum loop, countdown ticking, or busy melody. |
+
+Giữ jingle End đã có. Chỉ đặt nhạc sau khi nghe được phiên bản full và bản dưới thoại; lưu source và quyền sử dụng trước khi chuyển trạng thái cue sang đạt. [Danh mục thoại thực tế](en/05b_VOICE_PRODUCTION.md#6-kiểm-kho-thoại-v223)
+
+
+### Nguồn montage S04 đã nhận
+
+| Cue | File | Độ dài file | Ghi chú ghép thử |
+|---|---|---:|---|
+| Xé gói mì | [VA-760](../assets/audio/sfx/v223/VA-760_foley-s04-ramen-packet-tear.mp3) | 1,200 s | Phần hoạt động kết thúc gần 0,96 s ở ngưỡng đo −45 dB. Đặt ngay khi mép gói tách. |
+| Rót nước | [VA-761](../assets/audio/sfx/v223/VA-761_foley-s04-kettle-pour.mp3) | 5,280 s | Cắt phần cần thiết theo khung nước, giữ attack và fade ngắn ở đuôi. |
+| Remote | [VA-762](../assets/audio/sfx/v223/VA-762_foley-s04-remote-click.mp3) | 2,000 s | Vùng có tiếng khoảng 1,18–1,45 s; trim đầu trước khi đồng bộ ngón tay và TV. |
+| MUS-03 · Kitchen To Sofa | [VA-763](../assets/audio/music/VA-763_Kitchen_To_Sofa.mp3) | 30,041 s | Stereo 44,1 kHz; peak file đo −0,9 dBFS. Chọn điểm vào/ra theo phrase và chừa headroom cho Foley/voice. |
+
+Đã qua kiểm tra giải mã và xác minh bản sao khớp file Owner gửi. Đủ đầu vào cho bản dựng thử montage S04. Chưa bind vào VP-030, chưa kiểm đồng bộ ở tốc độ phát thật.
+
+
+## v2.24 · Gemma’s Goodbye và điểm rơi âm thanh
+
+Khi Summary đã đọc đủ 22 s, tiếp đuôi giấy sang room tone café. Giữ không gian âm quanh hai người trước khi vào cú bật của Gemma; dùng một pickup ấm với các cue OUT-01–05, rồi để motif đi xuyên sang End. [Storyboard outro](06_VISUAL_STORYBOARD.md#gemmas-goodbye--s10--tpl-07--tpl-08)
+
+| Cue | Âm và ràng buộc |
+|---|---|
+| OUT-01 | Sprite đứng lấy đà và bật. Dùng VA-122 tiếng vải khi bật, VA-126 nhỏ khi tiếp đất. Không Foley ghế vì nhân vật đang đứng. Pitch nhạc tinh nghịch ngay lúc Gemma nhớ ra. |
+| OUT-02 | Bìa bật nhẹ, có thể audition `SFX-28` giấy; tránh doorknock/glasses click cho tờ giấy. Một accent sáng trong cùng motif nếu hợp nhịp. |
+| OUT-03 | Giữ room tone và một khoảng rất ngắn trước câu Cap; nhạc lùi đủ đọc “She made it herself.”. |
+| OUT-04–05 | Chừa đuôi cho câu tự hào, main theme reprise khi vẫy tay, dùng đà phrase qua TPL-08 và kết tự nhiên. |
+| Source cần thử | VP-033 dùng room tone café VA-318, vải VA-122/126, giấy SFX-28 và một chime rất nhẹ tại bìa. Giữ tiếng cười Jessica T25 cũ ở phần chào; sáu câu thoại OUT hiện ở dạng caption dựa trên kịch bản, chờ Voice Production. |
+
+Ở S00, S04 và S08 để nhạc có câu hoàn chỉnh trên các đoạn không lời. S07 nghe bước dừng rồi nghe chợ từ xa. Ở S09, thử âm denim đúng lúc máy đi qua miệng túi, giữ tổng beat 3 s. Trước render full, kiểm cả bản mix 1× và stem nhạc/SFX, cùng cửa sổ học từ âm cuối lời thoại.

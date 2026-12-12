@@ -1,0 +1,69 @@
+{
+  "schema": "timeline/1",
+  "pictures": {
+    "cafe": {
+      "file": "../../assets/images/MF-05_cafe-reunion.jpg"
+    }
+  },
+  "tracks": [
+    {
+      "name": "story-master",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "cafe",
+          "picture": "cafe",
+          "duration": 12.0,
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.013
+          }
+        }
+      ]
+    },
+    {
+      "name": "dialogue",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "FP08",
+          "audio": "../../assets/audio/lines/final-pacing/FP08.mp3",
+          "text": "Sorry again about last night. So, what did you end up doing?",
+          "start": 0.42,
+          "subtitle": true
+        },
+        {
+          "id": "FP09",
+          "audio": "../../assets/audio/lines/final-pacing/FP09.mp3",
+          "text": "I ended up eating noodles and watching movies in my pajamas.",
+          "start": 4.953,
+          "subtitle": true
+        },
+        {
+          "id": "FP12",
+          "audio": "../../assets/audio/lines/final-pacing/FP12.mp3",
+          "text": "Honestly, it was pretty chill.",
+          "start": 8.626,
+          "subtitle": true
+        }
+      ]
+    },
+    {
+      "name": "room-tone",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "cafe-air",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
+          "start": 0,
+          "duration": 12,
+          "gain_db": -24,
+          "fade_in": 0.16,
+          "fade_out": 0.3
+        }
+      ]
+    }
+  ]
+}

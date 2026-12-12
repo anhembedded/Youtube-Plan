@@ -169,11 +169,32 @@ Bản dựng thử theo thoại từng cut của [storyboard §5.2](../06_VISUAL
 
 | Mã | Ranh giới chương | Lời dẫn Spoken Orientation (`Jessica` — A2–B1, giữ nguyên mọi cửa sổ đọc/nhớ/nói) |
 |----|-------------------|-------------------------------------------------------------------------------------|
-| `ORI-01` | `Story → The Corner Notebook` (`~9–12s`) | *“That was quite a weekend! Did you notice the expressions Gemma and Cap used? Let's take a closer look at five useful phrases from their story.”* |
-| `ORI-02` | `The Corner Notebook → Listen Again` (Lượt 1 sạch, không BGM) | *“Now, let's hear those phrases again. First, just listen. Then we'll listen one more time with the words on screen.”* |
-| `ORI-03` | `Listen Again` Lượt 1 → Lượt 2 (có transcript) | *“Great! This time, follow the words as you listen.”* |
-| `ORI-04` | `Listen Again → Comic Recall` *(không đếm ngược trước khi câu hỏi xong)* | *“Ready for a little challenge? Look at each scene and try to remember the missing phrase. Take your time. The answer will appear in a few seconds.”* |
-| `ORI-05` | `Comic Recall → Your Turn` *(kết thúc trước khi Gemma hỏi `CK-n`)* | *“Now it's your turn! Imagine you're sitting across from Gemma. Listen to her question, then answer out loud. Don't worry about being perfect.”* |
-| `ORI-06` | `Your Turn → Summary` *(chừa đủ `22s` đọc lại sau khi dứt lời dẫn)* | *“Nice work! Here are the five expressions from today's story. Which one do you think you'll use this week?”* |
+| `ORI-01` | `Story → The Corner Notebook` (theo take thật) | *“Plans changed, but they still had a good time! Let's open our notebook and look at five useful phrases from the story.”* |
+| `ORI-02` | `The Corner Notebook → Listen Again` (Lượt 1 sạch, không BGM) | *“Let's listen again. First, just listen. Then we'll listen with the words on screen.”* |
+| `ORI-03` | `Listen Again` Lượt 1 → Lượt 2 (có transcript) | *“This time, follow the words as you listen.”* |
+| `ORI-04` | `Listen Again → Comic Recall` *(không đếm ngược trước khi câu hỏi xong)* | *“Ready for a little challenge? Look at each scene and try to remember the phrase. You'll have a few seconds before the answer appears.”* |
+| `ORI-05` | `Comic Recall → Your Turn` *(kết thúc trước khi Gemma hỏi `CK-n`)* | *“Now it's your turn! Imagine you're sitting across from Gemma. Listen to her question, then answer out loud. It's okay to make mistakes.”* |
+| `ORI-06` | `Your Turn → Summary` *(chừa đủ `22s` đọc lại sau khi dứt lời dẫn)* | *“Nice work! Here are today's five phrases. Take a moment to read them again. Which one will you use this week?”* |
 
 > **Ràng buộc nhịp (`v2.21`):** Không trừ thời lượng `ORI-01..06` vào cửa sổ `7.0s` tự nói (`Your Turn`), cửa sổ tự nhớ (`Comic Recall`) hay `22s` đọc `Summary`. Phần học giữ đủ `5` mục `CK-01..CK-05` của `episode-learning.json` (`0` mục học mới).
+
+
+**Transcript dựng v2.22.** VP-030 dùng LA1/LA2 cho cùng năm file. CK-01 dùng FP09 “I ended up eating noodles and watching movies in my pajamas.” Câu “watching a whole show” trong script gốc thuộc take T06 của baseline. Giữ nhãn ngữ pháp và câu ví dụ ngoài dòng transcript.
+
+
+### v2.24 · Spoken changes for the Director’s Cut
+
+Giữ các take cũ ở câu thoại và đáp án đã khớp. Hook H01/H02 là candidate riêng. S05 ưu tiên hành động đón tách thay cho lời mới; phương án S06 B rút hai lượt “Gemma.” / “What?” bằng take hiện tại. S08 có thể rút câu lặp ý khi bàn đọc. Trong Notebook, thử “You can say this when you want to meet another time.” cho rain check và “Use this when you want to decide as you go.” cho play it by ear nếu chưa có take guide phù hợp. T18-v223 đã có “Why did Cap cancel his plans?”; giữ audio đáp án R01. [Đối chiếu trực tiếp storyboard](../06_VISUAL_STORYBOARD.md#v224--directors-cut-toàn-tập)
+
+#### B09 · Gemma’s Goodbye (candidate, 12–16 s trước End Screen)
+
+| Cue | Người nói | Lời |
+|---|---|---|
+| OUT-01 | Gemma (Jessica) | Oh! Before you go! |
+| OUT-02 | Gemma (Jessica) | Don’t forget your free Corner Notebook! The link’s in the pinned comment! |
+| OUT-03 | Cap (Mark) | She made it herself. |
+| OUT-04 | Gemma (Jessica) | And it’s really cute. Just saying! |
+| OUT-05-G | Gemma (Jessica) | See you in the next story! |
+| OUT-05-C | Cap (Mark) | See you. |
+
+Thử bản trên thay đoạn thoại CTA/chào trong B09 candidate. Dùng đúng đích pinned comment khi phát hành, giữ end screen native sau lời chào. [Prompt take riêng](05b_VOICE_PRODUCTION.md#7-pickup-v224--gemmas-goodbye)

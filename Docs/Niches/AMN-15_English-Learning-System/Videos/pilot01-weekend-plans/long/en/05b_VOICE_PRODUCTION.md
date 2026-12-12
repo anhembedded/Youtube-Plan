@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (English)
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-03 (`v2.3` cập nhật `2026-12-10` theo `v2.21 Narrative Clarity & Guided Learning Pass`)
-- **Trạng thái:** 🟡 `SYNCED v2.3` *(giữ `100%` cấu hình ElevenLabs `Jessica` & `Mark`; bổ sung danh mục `8` pickup mới `FP-S04-01..02` & `ORI-01..06` chờ thu)*
+- **Trạng thái:** 🟡 v2.23 · Đã nhận 9 take pickup. Archel là giọng Leo. Đã nhận thêm ORI-06 by Archel để nghe thử; hai take hook thử còn thiếu. Xem §6.
 
 ---
 
@@ -187,7 +187,7 @@
 
 ### S05a · Pickup Leo ở cửa quán
 
-- **`FP-LEO01` · Chờ thu.** Dùng voice Leo, chất giọng trẻ, ấm và tự tin. Anh vừa xoay biển OPEN vừa thấy Gemma, chào như khách quen. Một hơi nói, nhấn nhẹ tên Gemma, cuối câu tự nhiên như chỉ đường. Giữ nét vui ở đầu câu và tránh gọi lớn. Export riêng take khô, không nhạc hoặc ambience vào file `FP-LEO01.mp3`. Dựng thử chừa 0,70–2,65 s tính từ đầu mặt tiền, căn lại theo take thật.
+- **`FP-LEO01` · Đã nhận.** Owner chốt **Archel – Calm, Clear Narrator** là voice của Leo. Lời chào ấm, tự tin, như nói với khách quen. Anh vừa xoay biển OPEN vừa thấy Gemma, chào như khách quen. Một hơi nói, nhấn nhẹ tên Gemma, cuối câu tự nhiên như chỉ đường. Giữ nét vui ở đầu câu và tránh gọi lớn. Export riêng take khô, không nhạc hoặc ambience vào file `FP-LEO01.mp3`. Take xuất dài 3,004 s. Căn điểm ra vào theo âm đầu/cuối; ưu tiên giữ mặt tiền và ngưỡng cửa đủ đọc lời chào trước khi room tone café lên.
 
 ```text
 Morning, Gemma! Cap’s already inside.
@@ -197,7 +197,7 @@ Morning, Gemma! Cap’s already inside.
 
 ## 5. Pickup Bổ sung cho v2.21
 
-*Phạm vi:* **Narrative Clarity & Guided Learning Pass (`v2.21`)** — `8` file thoại bổ sung *(Chờ Owner thu)*.
+*Phạm vi:* **Narrative Clarity & Guided Learning Pass (`v2.21`)** — `8` file thoại bổ sung *(Đã nhận 7 take Jessica và 1 take ORI-06 bằng Archel để nghe thử)*.
 
 > **Giữ nguyên cấu hình ElevenLabs đã duyệt (`CH-4`):** Giọng **`Jessica - Playful, Bright, Warm`** (`Eleven v4`, `stability: 27`, `similarity: 75`, export `MP3 mono 44.1 kHz`, chuyển sang `48 kHz mono` trong timeline; **không** đổi preset hay thêm giọng thứ ba). Xuất thành `8` clip tách rời dưới `assets/audio/lines/v221/`.
 
@@ -205,12 +205,14 @@ Morning, Gemma! Cap’s already inside.
 | :--- | :--- | :--- | :--- |
 | `FP-S04-01` | `FP-S04-01_gemma_disappointment.mp3` | `S04 Beat 01` (`2–3s` Disappointment, sau dư âm cuộc gọi) | Hạ điện thoại, thở dài nhẹ đầu câu, hơi hụt hẫng nhưng tự nhiên |
 | `FP-S04-02` | `FP-S04-02_gemma_actually.mp3` | `S04 Beat 02` (`2–3s` A new idea, mắt nhìn sofa/bếp) | Ngừng ngắn rồi ánh mắt sáng lên; mở ý tưởng tinh nghịch |
-| `ORI-01` | `ORI-01_story_to_notebook.mp3` | `CHAPTER 01 → 02` (`TR-27`, sau khi trang Notebook ổn định) | Ấm, tò mò, thân thiện (~`9–12s` tổng block chuyển + dẫn) |
+| `ORI-01` | `ORI-01_story_to_notebook.mp3` | `CHAPTER 01 → 02` (`TR-27`, trên trang mở Notebook, trước CK đầu) | Ấm, tò mò, thân thiện theo take thật |
 | `ORI-02` | `ORI-02_notebook_to_listen.mp3` | `CHAPTER 03` (`TR-29`, trước câu nghe sạch đầu tiên) | Rõ ràng, nhẹ nhàng, không vội; chừa settling trước câu mẫu |
 | `ORI-03` | `ORI-03_listen_pass1_to_pass2.mp3` | `LISTEN AGAIN` (`TR-30`, giữa Pass 1 và Pass 2 transcript) | Tươi tắn khích lệ; kết hoàn toàn trước khi hiện/phát Pass 2 |
-| `ORI-04` | `ORI-04_listen_to_recall.mp3` | `CHAPTER 04` (`TR-31`, sau khi frame Recall đầu ổn định) | Vui vẻ, thân mật, không áp lực thi cử; trước câu hỏi `T18` |
+| `ORI-04` | `ORI-04_listen_to_recall.mp3` | `CHAPTER 04` (`TR-31`, trên trang mở Recall, trước câu hỏi đầu) | Vui vẻ, thân mật, không áp lực thi cử; trước câu hỏi `T18` |
 | `ORI-05` | `ORI-05_recall_to_your_turn.mp3` | `CHAPTER 05` (`TR-33`, trước khi Gemma bước vào mời trong POV) | Ấm áp, khích lệ tự tin; kết thúc trước `T16` (`MF-10`) |
 | `ORI-06` | `ORI-06_your_turn_to_summary.mp3` | `CHAPTER 06` (`TR-34`, ngay khi Summary 5 cụm đã ổn định) | Khen nhẹ & gợi mở; giữ nguyên `22s` Summary sau khi lời dẫn hết |
+
+**Wording thu v2.22.** Gemma tự nói, nhịp đổi theo cảm xúc, tự trêu nhẹ ở FP-S04-01. Learning Guide dùng cùng Jessica, ấm, đều và ngắt theo cụm ý. Cả hai giữ nguyên cấu hình và tên file bên trên.
 
 ### Khối Text Copy-Paste ElevenLabs (`Jessica - Playful, Bright, Warm`)
 
@@ -226,30 +228,71 @@ Morning, Gemma! Cap’s already inside.
 
 **`ORI-01` (`Story → The Corner Notebook`):**
 ```text
-[warm, curious, friendly companion] That was quite a weekend! Did you notice the expressions Gemma and Cap used? Let's take a closer look at five useful phrases from their story.
+[warm, curious, friendly companion] Plans changed, but they still had a good time! Let's open our notebook and look at five useful phrases from the story.
 ```
 
 **`ORI-02` (`Notebook → Listen Again`):**
 ```text
-[clear, calm, encouraging] Now, let's hear those phrases again. First, just listen. Then we'll listen one more time with the words on screen.
+[clear, calm, encouraging] Let's listen again. First, just listen. Then we'll listen with the words on screen.
 ```
 
 **`ORI-03` (`Listen Again Clean → Transcript`):**
 ```text
-[bright, reassuring] Great! This time, follow the words as you listen.
+[bright, reassuring] This time, follow the words as you listen.
 ```
 
 **`ORI-04` (`Listen Again → Comic Recall`):**
 ```text
-[playful, light warmth] Ready for a little challenge? Look at each scene and try to remember the missing phrase. Take your time. The answer will appear in a few seconds.
+[playful, light warmth] Ready for a little challenge? Look at each scene and try to remember the phrase. You'll have a few seconds before the answer appears.
 ```
 
 **`ORI-05` (`Comic Recall → Your Turn`):**
 ```text
-[warm, inviting, gentle confidence] Now it's your turn! Imagine you're sitting across from Gemma. Listen to her question, then answer out loud. Don't worry about being perfect.
+[warm, inviting, gentle confidence] Now it's your turn! Imagine you're sitting across from Gemma. Listen to her question, then answer out loud. It's okay to make mistakes.
 ```
 
 **`ORI-06` (`Your Turn → Summary`):**
 ```text
-[proud, friendly closing] Nice work! Here are the five expressions from today's story. Which one do you think you'll use this week?
+[proud, friendly closing] Nice work! Here are today's five phrases. Take a moment to read them again. Which one will you use this week?
 ```
+
+
+## 6. Kiểm kho thoại v2.23
+
+Đợt nhận 2026-12-10, Owner xác nhận Leo = **Archel – Calm, Clear Narrator**. Chín export đính kèm dùng metadata tên file `v4 / stability 38 / similarity 75`. Các take Jessica/Mark cũ vẫn giữ cấu hình theo hồ sơ nguồn. Giữ nguyên byte của chín MP3 mới và nhận diện lời tại máy cục bộ. Thời lượng dưới đây lấy từ ffprobe của file xuất, gồm khoảng đầu/cuối, chưa dùng làm mốc cắt.
+
+| Cue | Voice | File đã lưu | Giây | Ghi chú |
+|---|---|---|---:|---|
+| FP-S04-01 | Jessica | [FP-S04-01_gemma_disappointment.mp3](../../assets/audio/lines/v221/FP-S04-01_gemma_disappointment.mp3) | 4.441 | Kiểm thêm đầu câu; ASR nhận hai lần “well”. |
+| FP-S04-02 | Jessica | [FP-S04-02_gemma_actually.mp3](../../assets/audio/lines/v221/FP-S04-02_gemma_actually.mp3) | 1.567 | Nội dung đối chiếu khớp cue. |
+| ORI-01 | Jessica | [ORI-01_story_to_notebook.mp3](../../assets/audio/lines/v221/ORI-01_story_to_notebook.mp3) | 7.079 | Nội dung đối chiếu khớp cue. |
+| ORI-02 | Jessica | [ORI-02_notebook_to_listen.mp3](../../assets/audio/lines/v221/ORI-02_notebook_to_listen.mp3) | 5.799 | Nội dung đối chiếu khớp cue. |
+| ORI-03 | Jessica | [ORI-03_listen_pass1_to_pass2.mp3](../../assets/audio/lines/v221/ORI-03_listen_pass1_to_pass2.mp3) | 2.926 | Nội dung đối chiếu khớp cue. |
+| ORI-04 | Jessica | [ORI-04_listen_to_recall.mp3](../../assets/audio/lines/v221/ORI-04_listen_to_recall.mp3) | 7.628 | Nội dung đối chiếu khớp cue. |
+| ORI-05 | Jessica | [ORI-05_recall_to_your_turn.mp3](../../assets/audio/lines/v221/ORI-05_recall_to_your_turn.mp3) | 8.673 | Nội dung đối chiếu khớp cue. |
+| T18-v223 | Jessica | [T18-v223.mp3](../../assets/audio/lines/v221/T18-v223.mp3) | 2.429 | Đọc đúng câu hỏi v2.23. |
+| FP-LEO01 | Archel | [FP-LEO01.mp3](../../assets/audio/lines/v221/FP-LEO01.mp3) | 3.004 | Câu chào cửa quán. |
+
+
+**ORI-06.** Đã có [take Archel](../../assets/audio/lines/v221/ORI-06_your_turn_to_summary_Archel-candidate.mp3), 7,628 s, đúng lời Summary. Đây là take ứng viên; ORI-01–05 đang dùng Jessica. Nếu tiếp tục dùng cùng giọng dẫn xuyên suốt, ORI-06 cần take Jessica. **Opening D** dùng voice hiện có; nếu triển khai hook mới, tạo hai take Jessica riêng:
+
+- `OPEN_GEMMA_H01_meeting-cap.mp3` — `[excited, lightly teasing herself] I’m meeting Cap tonight. For once, I’m going to be early.`
+- `OPEN_GEMMA_H02_too-much.mp3` — `[quiet, playful, thinking aloud] Too much?`
+
+Khi ghép, giữ đủ 7 giây tự đáp sau T16 và 22 giây đọc sau ORI-06. Mười take mới đã nhập kho, các binding timeline chưa thay. [Foley và score còn mở](../06b_AUDIO_DESIGN.md#v223--kho-audio-thực-tế-và-pickup-còn-thiếu)
+
+
+## 7. Pickup v2.24 · Gemma’s Goodbye
+
+Đã nhận và ráp sáu take Owner cung cấp ngày 2026-12-12, gồm bốn take Jessica cho Gemma và hai take Mark cho Cap. Mỗi cue giữ một MP3 gốc trong [kho OUT](../../assets/audio/lines/v224-outro), với nguồn VA-823–828. [Timeline có giọng](timeline.outro-lineup-voice-v224.json) canh pose và phụ đề theo take. Giữ pickup `T18-v223` và Archel/Leo đã nhận. Với OUT-02, xác nhận đích pinned comment khi lên gói publish.
+
+| File đích | Voice | Copy-paste |
+|---|---|---|
+| `OUT-01_gemma_before-you-go.mp3` | Jessica | [sudden bright realization, playful] Oh! Before you go! |
+| `OUT-02_gemma_notebook.mp3` | Jessica | [excited but clear, warm invitation] Don’t forget your free Corner Notebook! The link’s in the pinned comment! |
+| `OUT-03_cap_she-made-it.mp3` | Mark | [dry, affectionate, understated] She made it herself. |
+| `OUT-04_gemma_cute.mp3` | Jessica | [proud, mischievous smile] And it’s really cute. Just saying! |
+| `OUT-05-G_gemma_next-story.mp3` | Jessica | [bright, warm farewell] See you in the next story! |
+| `OUT-05-C_cap_see-you.mp3` | Mark | [warm, quiet, faintly amused] See you. |
+
+[Thứ tự và nhịp cut](../06_VISUAL_STORYBOARD.md#gemmas-goodbye--s10--tpl-07--tpl-08)

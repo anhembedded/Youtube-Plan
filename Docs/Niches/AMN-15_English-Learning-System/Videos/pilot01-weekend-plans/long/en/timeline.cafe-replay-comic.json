@@ -1,0 +1,232 @@
+{
+  "schema": "timeline/1",
+  "pictures": {
+    "cafe": {
+      "file": "../../assets/images/MF-05_cafe-reunion.jpg"
+    },
+    "oval-left": {
+      "file": "../../assets/images/comic-bubbles/VA-829_paper-oval-left.png"
+    },
+    "oval-right": {
+      "file": "../../assets/images/comic-bubbles/VA-830_paper-oval-right.png"
+    },
+    "organic": {
+      "file": "../../assets/images/comic-bubbles/VA-831_paper-organic.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "story-master",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "cafe",
+          "picture": "cafe",
+          "duration": 12.0,
+          "frame": {
+            "zoom": 1.0
+          },
+          "move": {
+            "zoom": 1.013
+          }
+        }
+      ]
+    },
+    {
+      "name": "dialogue",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "FP08",
+          "audio": "../../assets/audio/lines/final-pacing/FP08.mp3",
+          "text": "Sorry again about last night. So, what did you end up doing?",
+          "start": 0.42,
+          "subtitle": true
+        },
+        {
+          "id": "FP09",
+          "audio": "../../assets/audio/lines/final-pacing/FP09.mp3",
+          "text": "I ended up eating noodles and watching movies in my pajamas.",
+          "start": 4.953,
+          "subtitle": true
+        },
+        {
+          "id": "FP12",
+          "audio": "../../assets/audio/lines/final-pacing/FP12.mp3",
+          "text": "Honestly, it was pretty chill.",
+          "start": 8.626,
+          "subtitle": true
+        }
+      ]
+    },
+    {
+      "name": "room-tone",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "cafe-air",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
+          "start": 0,
+          "duration": 12,
+          "gain_db": -24,
+          "fade_in": 0.16,
+          "fade_out": 0.3
+        }
+      ]
+    },
+    {
+      "name": "comic-speech",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "cap-apology",
+          "start": 0.42,
+          "end": 2.15,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.385,
+              0.048,
+              0.628,
+              0.271
+            ],
+            "text_box_ratio": [
+              0.105,
+              0.15,
+              0.9,
+              0.76
+            ],
+            "text": "Sorry again about\nlast night.",
+            "font_role": "display",
+            "max_font_ratio": 0.038,
+            "pop_seconds": 0.08
+          }
+        },
+        {
+          "id": "cap-question",
+          "start": 2.54,
+          "end": 4.34,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.385,
+              0.048,
+              0.628,
+              0.271
+            ],
+            "text_box_ratio": [
+              0.105,
+              0.15,
+              0.9,
+              0.76
+            ],
+            "text": "So, what did you\nend up doing?",
+            "font_role": "display",
+            "max_font_ratio": 0.038,
+            "pop_seconds": 0.08,
+            "target_phrase": "end up",
+            "target_span": [
+              1.08,
+              1.6
+            ],
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "gemma-noodles",
+          "start": 4.95,
+          "end": 6.26,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.385,
+              0.048,
+              0.628,
+              0.271
+            ],
+            "text_box_ratio": [
+              0.105,
+              0.15,
+              0.9,
+              0.76
+            ],
+            "text": "I ended up\neating noodles",
+            "font_role": "display",
+            "max_font_ratio": 0.038,
+            "pop_seconds": 0.16,
+            "target_phrase": "ended up",
+            "target_span": [
+              0.14,
+              0.97
+            ],
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "gemma-movies",
+          "start": 6.26,
+          "end": 8.34,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.385,
+              0.048,
+              0.628,
+              0.271
+            ],
+            "text_box_ratio": [
+              0.105,
+              0.15,
+              0.9,
+              0.76
+            ],
+            "text": "and watching movies\nin my pajamas.",
+            "font_role": "display",
+            "max_font_ratio": 0.038,
+            "pop_seconds": 0.0
+          }
+        },
+        {
+          "id": "gemma-chill",
+          "start": 8.63,
+          "end": 11.18,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "organic",
+            "box_ratio": [
+              0.385,
+              0.048,
+              0.628,
+              0.271
+            ],
+            "text_box_ratio": [
+              0.08,
+              0.17,
+              0.92,
+              0.75
+            ],
+            "text": "Honestly, it was\npretty chill.",
+            "font_role": "display",
+            "max_font_ratio": 0.038,
+            "pop_seconds": 0.16,
+            "target_phrase": "pretty chill",
+            "target_span": [
+              1.2,
+              2.03
+            ],
+            "hold_highlight": true
+          }
+        }
+      ]
+    }
+  ]
+}
