@@ -90,3 +90,7 @@
 | Bản | SHA-256 (12 ký tự) | Kiểm | Kết luận |
 |---|---|---|---|
 | [Pilot 01 long/en v2.27](owner-review/comic-story-replay/pilot01-v227-two-viewings.mp4) | `569888c8a61a` | 7.090 frame nguồn, 453 frame Replay đối chiếu master, 75 cue đo auto-fit, −15,2 LUFS và −2,0 dBTP trên AAC cuối | Đã sửa và soi lại 16 điểm v2.26 ở bản review 480p10. [Bằng chứng và mốc](owner-review/comic-story-replay/review-v227/REVIEW.md). QG-6 chờ Owner xem ở tốc độ 1× và kiểm trên điện thoại. |
+
+## Tích hợp S04 vào Pilot 01 v2.28 · 2026-12-12
+
+[Bản ráp toàn tập](owner-review/comic-story-replay/pilot01-v228-two-viewings.mp4) `1b0dbab0266d`, 11:49, 854×480, 10 fps, 7 chapter. Soi 72 frame trong hai lượt và 8 frame sát biên. Toàn bộ PCM trùng bản v2.27. [Bằng chứng](owner-review/s04-v228/README.md#bản-toàn-tập). QG-6 chờ Owner duyệt.

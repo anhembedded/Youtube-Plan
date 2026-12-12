@@ -41,12 +41,12 @@ def master(audio):
         return name
 
     part(0, 58, 4.1)
-    part(0, 62.3, .8, True)
+    part(0, 62.5, .8, True)
     part(0, 62.6, 1.4)
     part(1, 0, 2.1, True, ",crop=1376:774:258:22")
     part(2, 0, 3.4, True)
     # Dissolve to the actual rain shot after the spoken thought has landed.
-    close = part(0, 62.3, 3.5, True)
+    close = part(0, 62.5, 3.5, True)
     rain_hold = part(0, 73.3, .3, True)
     rain = part(0, 73.3, 2.7)
     filters.append(f"[{rain_hold}][{rain}]concat=n=2:v=1:a=0,settb=1/10[rain]")

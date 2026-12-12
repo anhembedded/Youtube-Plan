@@ -2410,3 +2410,5 @@ Candidate giữ những chỗ còn nguồn: hướng kết nối cuộc gọi n�
 ### v2.28 — S04 thử diễn xuất ở sofa
 
 Cận búi tóc chỉ đọc rõ ba frame trong v2.27 trước khi sang wide giữ gần bảy giây. Bản thử dùng 0,8 s nhận diện tóc, 1,4 s để nhận ra đồ ngủ và tô mì, sau đó tách ba trạng thái cười, thả lỏng và mãn nguyện. VA-842 và VA-843 được chỉnh từ cùng trục TV trái, đèn ấm phải. Giữ take Jessica và dùng cùng nhịp hình cho hai lượt. [Bản trước/sau 18 giây và nguồn](../owner-review/s04-v228/README.md).
+
+Đã tích hợp S04 vào [bản toàn tập v2.28](../owner-review/comic-story-replay/pilot01-v228-two-viewings.mp4). Các mốc thay hình lần lượt là 00:58–01:16 và 08:01,1–08:19,1. Cả hai cùng dùng mix tiếng v2.27.
