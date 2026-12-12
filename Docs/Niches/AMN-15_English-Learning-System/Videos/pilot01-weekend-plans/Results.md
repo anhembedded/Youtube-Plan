@@ -106,3 +106,7 @@
 ## Rà nhịp gương v2.31 · 2026-12-12
 
 [Bản full](owner-review/comic-story-replay/pilot01-v231-two-viewings.mp4) `b75fb283c50d`, 7.090 frame, bảy chapter. Hình và Foley mới vào cùng mốc ở hai lượt. Đo -15.3 LUFS, -1.3 dBTP. [Khung kiểm và so sánh](owner-review/mirror-v231/README.md). QG-6 còn mở.
+
+## Notebook v2.32 · 2026-12-12
+
+[Bản blocking](owner-review/notebook-v232/README.md) 155.1 s, `db67978df1b2`, có năm câu từ truyện, mười tình huống và năm câu chốt. Đã kiểm xuất và khung chữ. Còn 20 pickup và 10 ô artwork để ráp chương final.

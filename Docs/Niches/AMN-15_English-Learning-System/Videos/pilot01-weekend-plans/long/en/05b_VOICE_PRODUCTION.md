@@ -305,3 +305,7 @@ Khi ghép, giữ đủ 7 giây tự đáp sau T16 và 22 giây đọc sau ORI-06
 ```text
 d
 ```
+
+## 9. Pickup v2.32 · The Corner Notebook
+
+[20 file và prompt copy-paste](../../owner-review/notebook-v232/ELEVENLABS.md). 15 lượt nói trong ví dụ và năm câu dẫn chốt của Jessica. Dùng cấu hình Jessica và Mark đã có. ORI-01 và năm cue Notebook cũ giữ như nguồn truyện. Owner thu và giao file riêng theo tên, rồi mới canh lời thật vào hình.

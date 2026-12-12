@@ -198,3 +198,7 @@ Giữ các take cũ ở câu thoại và đáp án đã khớp. Hook H01/H02 là
 | OUT-05-C | Cap (Mark) | See you. |
 
 Thử bản trên thay đoạn thoại CTA/chào trong B09 candidate. Dùng đúng đích pinned comment khi phát hành, giữ end screen native sau lời chào. [Prompt take riêng](05b_VOICE_PRODUCTION.md#7-pickup-v224--gemmas-goodbye)
+
+## v2.32 · Notebook mở rộng
+
+Mỗi Note dùng câu truyện, hai ngữ cảnh mới và một câu chốt. [Lời chính xác và diễn xuất theo vai](../../owner-review/notebook-v232/ELEVENLABS.md). Scope là Notebook, giữ câu thoại truyện và nội dung của Recall, Your Turn, Replay, Takeaways.

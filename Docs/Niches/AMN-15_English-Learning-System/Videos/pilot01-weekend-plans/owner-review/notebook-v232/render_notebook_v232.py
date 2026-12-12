@@ -1,0 +1,257 @@
+"""Render the expanded five-Note storyboard with real source quotes and optional pickups."""
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import hashlib
+import json
+import random
+import re
+import subprocess
+
+from PIL import Image, ImageDraw, ImageFont, ImageOps
+
+HERE = Path(__file__).resolve().parent
+PILOT = HERE.parents[1]
+ROOT = next(parent for parent in PILOT.parents if (parent / "tools/vidkit").is_dir())
+DATA = json.loads((HERE / "notebook-cues.json").read_text(encoding="utf-8-sig"))
+IMAGES = PILOT / "assets/images"
+AUDIO = PILOT / "assets/audio/lines"
+FONTS = ROOT / "Resources/Fonts"
+BASE = PILOT / "owner-review/comic-story-replay/pilot01-v231-two-viewings.mp4"
+W, H = 960, 540
+INK, PINK, MUTED = "#372731", "#803957", "#684650"
+SKINS = ["#efdebb", "#d6a0b1", "#d9b785", "#bdc3a4", "#ccb5c5"]
+TARGETS = ["something came up", "take a rain check", "ended up", "pretty chill", "play it by ear"]
+
+
+def ff(*args, **options):
+    return subprocess.run(["ffmpeg", "-nostdin", "-y", "-hide_banner", "-loglevel", "error",
+                           *map(str, args)], check=True, **options)
+
+
+def font(size, display=False):
+    name = "Kalam-Bold.ttf" if display else "NunitoSans-Variable.ttf"
+    return ImageFont.truetype(str(FONTS/name),size)
+
+
+def wrapped(draw, text, face, limit):
+    rows = [""]
+    for word in text.split():
+        trial = f"{rows[-1]} {word}".strip()
+        if rows[-1] and draw.textlength(trial,font=face) > limit:
+            rows.append(word)
+        else:
+            rows[-1] = trial
+    return rows
+
+
+def letter(draw, xy, text, face, width, target=""):
+    left, y = xy
+    highlight = re.search(re.escape(target),text,re.I) if target else None
+    offset = 0
+    for row in wrapped(draw,text,face,width):
+        draw.text((left,y),row,font=face,fill=INK)
+        if highlight:
+            a=max(0,highlight.start()-offset)
+            b=min(len(row),highlight.end()-offset)
+            if a<b:
+                draw.text((left+draw.textlength(row[:a],font=face),y),row[a:b],font=face,fill=PINK)
+        y+=face.size+5
+        offset+=len(row)+1
+    return y
+
+
+PAPER=Image.open(IMAGES/"comic-bubbles/VA-833_paper-narration.png").convert("RGB").crop((190,55,968,368))
+NOTEBOOK=Image.open(PILOT/"owner-review/ui-refinement-v223/editable/TPL-02-note-01-base.jpg").convert("RGB")
+
+
+def torn(image, box, color, seed=7):
+    x,y,x1,y1=box
+    rng=random.Random(seed)
+    top=[(n,y+rng.randrange(-4,4)) for n in range(x,x1+1,19)]
+    bottom=[(n,y1+rng.randrange(-4,4)) for n in range(x1,x-1,-18)]
+    pts=top+[(x1+1,y+3),(x1,y1-3)]+bottom+[(x,y1-4),(x,y+4)]
+    d=ImageDraw.Draw(image)
+    d.polygon([(a+3,b+5) for a,b in pts],fill="#8f7069")
+    texture=ImageOps.colorize(PAPER.convert("L"),black="#9f5c64",white=color)
+    mask=Image.new("L",(W,H))
+    ImageDraw.Draw(mask).polygon(pts,fill=255)
+    image.paste(ImageOps.fit(texture,(W,H)),(0,0),mask)
+    d.line(pts+[pts[0]],fill="#886566",width=1)
+
+
+def page(note_idx, title):
+    canvas=ImageOps.fit(PAPER,(W,H)).convert("RGB")
+    draw=ImageDraw.Draw(canvas)
+    draw.rectangle((10,10,949,529),outline="#9b736a",width=2)
+    torn(canvas,(30,23,358,77),"#f5dce0",19)
+    draw.text((52,32),"The Corner Notebook",font=font(30,True),fill=INK)
+    draw.text((908,42),f"NOTE {note_idx+1:02}  ·  {title}",font=font(16),fill=MUTED,anchor="ra")
+    return canvas,draw
+
+
+def photo(canvas, path, box):
+    x,y,w,h=box
+    d=ImageDraw.Draw(canvas)
+    d.rectangle((x-8,y-8,x+w+8,y+h+20),fill="#faf0d9",outline="#7c5c58",width=2)
+    with Image.open(path) as source:
+        canvas.paste(ImageOps.fit(source.convert("RGB"),(w,h)),(x,y))
+    d.polygon([(x+w*.4,y-15),(x+w*.67,y-11),(x+w*.66,y+4),(x+w*.39,y+1)],fill="#d9b887")
+
+
+def token(draw, label, box, color):
+    x,y,x1,y1=box
+    draw.rounded_rectangle(box,12,fill=color,outline="#9d7b71",width=2)
+    wrapped_lines=wrapped(draw,label,font(24,True),x1-x-26)
+    for i,row in enumerate(wrapped_lines):
+        draw.text(((x+x1)//2,(y+y1)//2-14*(len(wrapped_lines)-1)+i*28),row,
+                  font=font(24,True),fill=INK,anchor="mm")
+
+
+def arrow(draw,x,y):
+    draw.line((x,y,x+51,y),fill=PINK,width=5)
+    draw.line([(x+33,y-11),(x+51,y),(x+33,y+11)],fill=PINK,width=5,joint="curve")
+
+
+def story(note,i,show_quote):
+    canvas,draw=page(i,"FROM THE STORY")
+    photo(canvas,IMAGES/note["story"]["art"],(514,116,386,262))
+    letter(draw,(55,137),note["phrase"],font(49,True),400)
+    letter(draw,(55,282),note["story"]["caption"],font(25),389)
+    if show_quote:
+        torn(canvas,(45,407,917,502),"#fdf0d5")
+        letter(draw,(67,421),note["story"]["quote"],font(33,True),826,TARGETS[i])
+    return canvas
+
+
+def example(note,i,number,line=None):
+    ex=note["examples"][number]
+    canvas,draw=page(i,f"EXAMPLE {number+1}")
+    draw.text((55,105),ex["title"],font=font(48,True),fill=INK)
+    art=IMAGES/"notebook-v232"/ex["art"]
+    if art.is_file():
+        photo(canvas,art,(493,171,392,227))
+        token(draw,ex["before"],(54,192,449,265),SKINS[i])
+        arrow(draw,221,282)
+        token(draw,ex["after"],(54,301,449,374),"#fbefd1")
+    else:
+        torn(canvas,(49,185,426,344),"#f9ead2",13)
+        torn(canvas,(534,185,912,344),SKINS[i],12)
+        token(draw,ex["before"],(71,224,407,305),"#fbefd5")
+        arrow(draw,451,264)
+        token(draw,ex["after"],(551,224,895,305),"#fbefd5")
+    if line:
+        torn(canvas,(46,404,914,508),"#fff2da",23)
+        letter(draw,(69,415),line["text"],font(35,True),820,TARGETS[i])
+    return canvas
+
+
+def guide(note,i):
+    canvas,draw=page(i,"WHEN TO USE IT")
+    torn(canvas,(39,113,913,375),"#fef0d0",22)
+    letter(draw,(69,153),note["phrase"],font(52,True),803,TARGETS[i])
+    draw.line((71,247,865,247),fill="#b07583",width=3)
+    letter(draw,(72,274),note["gloss"],font(38),796)
+    for j,ex in enumerate(note["examples"]):
+        token(draw,ex["title"],(56+j*440,414,461+j*440,479),SKINS[i])
+    return canvas
+
+
+def seconds(path):
+    return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration",
+                                         "-of","csv=p=0",str(path)]))
+
+
+def say_time(text):
+    return max(1.30,len(text.split())/2.55+.28)
+
+
+def render(folder):
+    title=folder/"intro.jpg"
+    intro_frame=folder/"intro.png"
+    ff("-ss",228.4,"-i",BASE,"-frames:v",1,"-vf","scale=960:540",intro_frame)
+    with Image.open(intro_frame) as thumbnail:
+        thumbnail.convert("RGB").save(title,quality=94,subsampling=0)
+    staged=[]
+    audio=[]
+    plan=[]
+    pickup_dir=AUDIO/"v232-notebook"
+    intro=AUDIO/"v221/ORI-01_story_to_notebook.mp3"
+    audio.append((intro,.22))
+    staged.append((title,DATA["intro_seconds"]))
+    elapsed=DATA["intro_seconds"]
+    missing=set()
+
+    def add(image,duration):
+        assert duration>0,duration
+        file=folder/f"plate-{len(staged):02}.jpg"
+        image.save(file,quality=94,subsampling=0)
+        staged.append((file,duration))
+
+    for i,note in enumerate(DATA["notes"]):
+        note_at=elapsed
+        quote=AUDIO/note["story"]["audio"]
+        quote_len=max(4.5,seconds(quote)+.95)
+        add(story(note,i,False),.70)
+        audio.append((quote,elapsed+.70))
+        add(story(note,i,True),quote_len-.70)
+        elapsed+=quote_len
+        slots=[]
+        for j,ex in enumerate(note["examples"]):
+            slot=elapsed
+            proposed=[(pickup_dir/l["file"],l) for l in ex["lines"]]
+            lengths=[seconds(path)+.32 if path.is_file() else say_time(l["text"]) for path,l in proposed]
+            minimum=DATA["stages"][f"example_{'ab'[j]}"][1]-DATA["stages"][f"example_{'ab'[j]}"][0]
+            hold=max(1.15+sum(lengths)+.6,minimum)
+            add(example(note,i,j),1.15)
+            cursor=elapsed+1.15
+            for k,((path,line),length) in enumerate(zip(proposed,lengths)):
+                duration=length if k+1<len(lengths) else elapsed+hold-cursor
+                add(example(note,i,j,line),duration)
+                if path.is_file():
+                    audio.append((path,cursor))
+                else:
+                    missing.add(path.name)
+                slots.append({"file":path.name,"start":round(cursor,3),"display_seconds":round(duration,3)})
+                cursor+=duration
+            elapsed=slot+hold
+        rep=pickup_dir/note["guideFile"]
+        guide_time=max(7.3,(seconds(rep) if rep.is_file() else say_time(note["guide"]))+.6)
+        if rep.is_file():
+            audio.append((rep,elapsed+.2))
+        else:
+            missing.add(rep.name)
+        slots.append({"file":rep.name,"start":round(elapsed+.2,3),"display_seconds":round(guide_time,3)})
+        add(guide(note,i),guide_time)
+        elapsed+=guide_time
+        plan.append({"note":note["id"],"start":round(note_at,3),"end":round(elapsed,3),"pickup_cues":slots})
+
+    source=folder/"picture.ffconcat"
+    source.write_text("ffconcat version 1.0\n"+"".join(f"file '{f.as_posix()}'\nduration {d:.6f}\n" for f,d in staged)
+                      +f"file '{staged[-1][0].as_posix()}'\n",encoding="utf-8")
+    args=["-f","concat","-safe",0,"-i",source]
+    for a,_ in audio:
+        args.extend(["-i",a])
+    graph=[f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={round(start*1000)}:all=1[a{i}]"
+           for i,(_,start) in enumerate(audio,1)]
+    graph.append("".join(f"[a{i}]" for i in range(1,len(audio)+1))
+                 +f"amix=inputs={len(audio)}:normalize=0,apad=whole_dur={elapsed}[sound]")
+    preview=HERE/"notebook-v232-blocking.mp4"
+    ff(*args,"-filter_complex",";".join(graph),"-map","0:v:0","-map","[sound]","-vf","fps=12,format=yuv420p",
+       "-t",f"{elapsed:.3f}","-c:v","h264_nvenc","-b:v","650k","-c:a","aac","-b:a","112k","-movflags","+faststart",preview)
+    ff("-i",preview,"-map","0:v:0","-map","0:a:0","-f","null","-")
+    assert preview.stat().st_size<50*1024**2
+    probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-of","json",str(preview)]))
+    assert all(abs(float(s["duration"])-elapsed)<.12 for s in probe["streams"]),probe
+    assets=[e["art"] for n in DATA["notes"] for e in n["examples"]
+            if not (IMAGES/"notebook-v232"/e["art"]).is_file()]
+    with preview.open("rb") as out:
+        sha=hashlib.file_digest(out,"sha256").hexdigest()
+    evidence={"duration":round(elapsed,3),"draft_note_intervals":plan,"missing_voice":sorted(missing),
+              "missing_illustrations":assets,"sha256":sha}
+    (HERE/"blocking-measurements.json").write_text(json.dumps(evidence,indent=2)+"\n",encoding="utf-8")
+    print(f"{elapsed:.1f} s · {len(missing)} pickup slots · {len(assets)} example art placeholders")
+
+
+if __name__=="__main__":
+    with TemporaryDirectory() as path:
+        render(Path(path))

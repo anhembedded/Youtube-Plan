@@ -2420,3 +2420,7 @@ Mỗi khung giữ có chuyển động máy nhẹ khi chưa có nhịp thị gi�
 ### v2.31 — Nhịp Gemma tự duyệt đồ trước gương
 
 Mở rộng để nhận trục gương, cắt vào hình phản chiếu khi cô chỉ tay, nhấn ngôi sao nhỏ rồi cắt thẳng tới cổ tay. Cú cắt chuyển từ tự tán thưởng sang xác nhận mình đã sẵn sàng. [Hai lượt và so sánh](../owner-review/mirror-v231/README.md).
+
+### v2.32 — Hai ví dụ thật cho mỗi Note
+
+Giữ giấy và chữ hiện tại, đi từ câu trong truyện sang hai tình huống, cho xem nguyên nhân hoặc lựa chọn trước câu thoại rồi chốt cách dùng. [Blocking có nhịp và brief ảnh](../owner-review/notebook-v232/README.md). Mỗi ví dụ là một cảnh minh họa riêng, có vùng dành cho chữ và đạo cụ không bị che. Thay đúng chapter sau khi nhận đủ take và artwork.

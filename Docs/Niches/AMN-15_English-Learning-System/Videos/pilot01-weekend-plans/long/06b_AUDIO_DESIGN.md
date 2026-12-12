@@ -229,3 +229,7 @@ Dùng một tiếng cười không lời từ take Jessica T25 để khán giả
 ## v2.31 · Nhịp gương và dây túi
 
 Tiếng chạm sao vào 00:27,2 cùng dấu mực. Tiếng dây túi vào 00:29,03, dẫn tới cổ tay và take “Five fifty-five! Ready to go—”. Các cue lặp cùng offset ở Replay. [Bản trước/sau](../owner-review/mirror-v231/README.md).
+
+## v2.32 · Giọng và nhịp cho Notebook
+
+Giữ ORI-01 và năm trích đoạn. Ví dụ mới dùng Jessica hoặc Mark theo vai, có khoảng nhìn tình huống trước khi câu đầu vào. Jessica chốt trong một nhịp riêng. [Cue, file và mốc tạm](../owner-review/notebook-v232/README.md). Chờ take thật để khóa BGM và mức duck, giữ đủ nhịp đọc.

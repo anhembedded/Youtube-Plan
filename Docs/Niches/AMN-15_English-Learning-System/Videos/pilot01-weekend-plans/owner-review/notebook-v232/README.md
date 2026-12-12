@@ -1,0 +1,17 @@
+# The Corner Notebook v2.32 · Học cụm từ từ tình huống
+
+[Bản thử năm Note, 2:35](notebook-v232-blocking.mp4) · [Khung kiểm](notebook-v232-check.jpg) · [20 pickup ElevenLabs](ELEVENLABS.md) · [Brief 10 ô truyện](ARTWORK.md).
+
+| Giây từ đầu chương | Cụm từ | Hai tình huống |
+|---|---|---|
+| 8.0–37.4 | Something came up. | Dinner plans · Arriving late |
+| 37.4–66.8 | Can we take a rain check? | Coffee after work · Moving the movie |
+| 66.8–96.2 | ended up + -ing | Dinner at home · The wrong train |
+| 96.2–125.6 | It was pretty chill. | A quiet Sunday · A casual get-together |
+| 125.6–155.1 | Let’s play it by ear. | Park or café? · Booking dinner |
+
+Mỗi Note đi từ câu trong truyện tới hai ví dụ và một câu chốt. Trong ví dụ, giữ hình và tình huống khoảng 1,15 giây trước câu đầu. Hai vai lên từng lượt, cụm học được nhấn bằng mực tím. Nhịp chốt giữ trang đọc trong khoảng 7,3 giây. Khi có take thật, timeline lấy lại thời lượng file và canh highlight theo âm đầu. Khung ảnh giữ Tactile Ink & Print và Kalam. Các case đang là sơ đồ giấy để xem nhịp. 10 artwork 16:9 và 20 file thoại mới là đầu vào còn chờ.
+
+Bản MP4 đã giải mã hình và tiếng, thời lượng 155.1 s. Có lời dẫn và năm trích đoạn dùng take sẵn. Ví dụ và câu chốt mới có chữ và khoảng giữ, chưa có voice thu. SHA-256 `db67978df1b2`.
+
+[Dữ liệu thoại và artwork](notebook-cues.json) · [Mốc từng pickup](blocking-measurements.json) · [Recipe](render_notebook_v232.py). Khi bind đủ media, thay chương Notebook 03:46,5–05:10,0 trong v2.31, cập nhật chapter sau và giữ nguyên các khoảng Recall, Your Turn và Takeaways. Với nhịp preview, bản full ước tính 13:01. QG-6 còn mở.

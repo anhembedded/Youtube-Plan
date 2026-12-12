@@ -1,0 +1,289 @@
+{
+  "intro_seconds": 8,
+  "seconds_per_note": 29.4,
+  "stages": {
+    "story": [
+      0,
+      4.5
+    ],
+    "example_a": [
+      4.5,
+      13.2
+    ],
+    "example_b": [
+      13.2,
+      22.1
+    ],
+    "guide": [
+      22.1,
+      29.4
+    ]
+  },
+  "notes": [
+    {
+      "id": "something-came-up",
+      "phrase": "Something came up.",
+      "gloss": "When an unexpected situation changes your plans.",
+      "guide": "Say ‘something came up’ when something unexpected changes your plans. You can leave out the details.",
+      "story": {
+        "art": "MF-02_cap-work-error.jpg",
+        "caption": "Cap · a work problem",
+        "quote": "Something came up.",
+        "audio": "R01_ans_something_came_up.mp3"
+      },
+      "examples": [
+        {
+          "title": "Dinner plans",
+          "before": "DINNER AT SEVEN",
+          "after": "A CALL FROM HOME",
+          "motif": "cancel",
+          "artPrompt": "A woman in a plum outfit near her apartment door has her bag ready. Her phone vibrates and she reads a message from home, turning her attention back into the flat. Warm evening entry light, natural worry without an emergency or legible phone text.",
+          "art": "NB-01A.jpg",
+          "lines": [
+            {
+              "voice": "Jessica",
+              "direction": "apologetic, texting naturally",
+              "text": "Sorry, I can’t make dinner tonight. Something came up at home.",
+              "file": "NB-01A-1_jessica.mp3"
+            }
+          ]
+        },
+        {
+          "title": "Arriving late",
+          "before": "THE OTHERS ARE WAITING",
+          "after": "HE ARRIVES LATE",
+          "motif": "late",
+          "artPrompt": "A café table has two waiting friends and a cooling cup in focus, while an adult man arrives late at the door with his bag and an apologetic expression. The faces and waiting cup should tell the story without captions.",
+          "art": "NB-01B.jpg",
+          "lines": [
+            {
+              "voice": "Mark",
+              "direction": "short, apologetic",
+              "text": "Sorry I’m late. Something came up.",
+              "file": "NB-01B-1_mark.mp3"
+            }
+          ]
+        }
+      ],
+      "guideFile": "NB-01G_jessica.mp3"
+    },
+    {
+      "id": "rain-check",
+      "phrase": "Can we take a rain check?",
+      "gloss": "Do the same thing another time.",
+      "guide": "A rain check means you’d still like to do it, just another time.",
+      "story": {
+        "art": "MF-03B_cap-call.jpg",
+        "caption": "Cap · changing the date",
+        "quote": "Can we take a rain check?",
+        "audio": "R02_ans_rain_check.mp3"
+      },
+      "examples": [
+        {
+          "title": "Coffee after work",
+          "before": "COFFEE TODAY",
+          "after": "COFFEE ANOTHER DAY",
+          "motif": "coffee",
+          "artPrompt": "Two adult colleagues leave work near a warm café. One points at coffee cups on the café window display, the other smiles apologetically while holding a full work folder, wanting to come another day.",
+          "art": "NB-02A.jpg",
+          "lines": [
+            {
+              "voice": "Mark",
+              "direction": "casual invitation",
+              "text": "Coffee after work?",
+              "file": "NB-02A-1_mark.mp3"
+            },
+            {
+              "voice": "Jessica",
+              "direction": "friendly, genuinely interested",
+              "text": "I’d love to, but I’m busy today. Can we take a rain check?",
+              "file": "NB-02A-2_jessica.mp3"
+            }
+          ]
+        },
+        {
+          "title": "Moving the movie",
+          "before": "MOVIE TONIGHT",
+          "after": "MOVIE ON SATURDAY",
+          "motif": "calendar",
+          "artPrompt": "A hand slides a pair of cinema tickets from today's square toward a later square on a paper calendar under a pool of light. Leave calendar squares blank for editorial labels. Keep weekend shift unambiguous through the motion implied by the hand.",
+          "art": "NB-02B.jpg",
+          "lines": [
+            {
+              "voice": "Jessica",
+              "direction": "warm, suggesting another day",
+              "text": "Can we take a rain check on the movie? How about Saturday?",
+              "file": "NB-02B-1_jessica.mp3"
+            }
+          ]
+        }
+      ],
+      "guideFile": "NB-02G_jessica.mp3"
+    },
+    {
+      "id": "ended-up",
+      "phrase": "ended up + -ing",
+      "gloss": "What finally happened after the plan changed.",
+      "guide": "‘Ended up’ tells us what finally happened, often after a change of plan.",
+      "story": {
+        "art": "MF-04B_gemma-sofa-fullbleed.jpg",
+        "caption": "Gemma · noodles and a movie",
+        "quote": "I ended up eating noodles and watching movies in my pajamas.",
+        "audio": "final-pacing/FP09.mp3"
+      },
+      "examples": [
+        {
+          "title": "Dinner at home",
+          "before": "COOK DINNER",
+          "after": "ORDER PIZZA",
+          "motif": "pizza",
+          "artPrompt": "Prepared vegetables and a neglected pan on the left of a kitchen table; a newly arrived open pizza box in the foreground right, with adult friends laughing across the back. Emphasize the contrast between dinner plan and actual result.",
+          "art": "NB-03A.jpg",
+          "lines": [
+            {
+              "voice": "Jessica",
+              "direction": "amused in hindsight",
+              "text": "We planned to cook, but we ended up ordering pizza.",
+              "file": "NB-03A-1_jessica.mp3"
+            }
+          ]
+        },
+        {
+          "title": "The wrong train",
+          "before": "TAKE THE TRAIN",
+          "after": "SPEND THE DAY AT THE BEACH",
+          "motif": "beach",
+          "artPrompt": "Two adult friends with folded train tickets sit on a bench at a breezy beach after taking the wrong train. Rails or a coastal station approach are visible behind them. Include sea, sun and sand as the unexpected result. No destination text.",
+          "art": "NB-03B.jpg",
+          "lines": [
+            {
+              "voice": "Mark",
+              "direction": "dry amusement",
+              "text": "We took the wrong train and ended up spending the afternoon at the beach.",
+              "file": "NB-03B-1_mark.mp3"
+            }
+          ]
+        }
+      ],
+      "guideFile": "NB-03G_jessica.mp3"
+    },
+    {
+      "id": "pretty-chill",
+      "phrase": "It was pretty chill.",
+      "gloss": "A casual way to say it was relaxed and easy.",
+      "guide": "In casual conversation, ‘pretty chill’ means relaxed and easy.",
+      "story": {
+        "art": "MF-05_cafe-reunion.jpg",
+        "caption": "Gemma · a quiet Friday night",
+        "quote": "It was pretty chill.",
+        "audio": "final-pacing/R04.mp3"
+      },
+      "examples": [
+        {
+          "title": "A quiet Sunday",
+          "before": "SUNDAY AT HOME",
+          "after": "READING ON THE SOFA",
+          "motif": "book",
+          "artPrompt": "An adult woman relaxing in an apartment armchair on a Sunday afternoon, lost in a book with a mug on the side table and feet loosely tucked under her. The room feels lived-in, sunlight soft and the posture unhurried.",
+          "art": "NB-04A.jpg",
+          "lines": [
+            {
+              "voice": "Mark",
+              "direction": "curious, casual",
+              "text": "How was your Sunday?",
+              "file": "NB-04A-1_mark.mp3"
+            },
+            {
+              "voice": "Jessica",
+              "direction": "easy and relaxed",
+              "text": "It was pretty chill. I stayed home and read.",
+              "file": "NB-04A-2_jessica.mp3"
+            }
+          ]
+        },
+        {
+          "title": "A casual get-together",
+          "before": "FRIENDS GET TOGETHER",
+          "after": "TALK OVER A DRINK",
+          "motif": "friends",
+          "artPrompt": "Three adults at a low-key café gathering, sitting casually with coffee, relaxed shoulders and no event spectacle. A warm practical light and easy eye contact carry the low-pressure feeling.",
+          "art": "NB-04B.jpg",
+          "lines": [
+            {
+              "voice": "Jessica",
+              "direction": "interested, conversational",
+              "text": "How was the get-together?",
+              "file": "NB-04B-1_jessica.mp3"
+            },
+            {
+              "voice": "Mark",
+              "direction": "low-key, warm",
+              "text": "Pretty chill. We just sat around and talked.",
+              "file": "NB-04B-2_mark.mp3"
+            }
+          ]
+        }
+      ],
+      "guideFile": "NB-04G_jessica.mp3"
+    },
+    {
+      "id": "play-it-by-ear",
+      "phrase": "Let’s play it by ear.",
+      "gloss": "Wait and decide when you know more.",
+      "guide": "‘Let’s play it by ear’ means we can decide later, when we know more.",
+      "story": {
+        "art": "MF-09_street-callback.jpg",
+        "caption": "Gemma and Cap · leaving the plan open",
+        "quote": "Let’s play it by ear.",
+        "audio": "final-pacing/R05.mp3"
+      },
+      "examples": [
+        {
+          "title": "Park or café?",
+          "before": "PARK OR CAFÉ?",
+          "after": "WAIT FOR THE WEATHER",
+          "motif": "weather",
+          "artPrompt": "Two adult friends at a crossroads between a public park and a warm café, looking at shifting clouds. Show both options and an uncertain sky. They are open to either place and have not yet committed.",
+          "art": "NB-05A.jpg",
+          "lines": [
+            {
+              "voice": "Mark",
+              "direction": "offering two options",
+              "text": "Park or café?",
+              "file": "NB-05A-1_mark.mp3"
+            },
+            {
+              "voice": "Jessica",
+              "direction": "flexible, matter-of-fact",
+              "text": "Let’s play it by ear. We can see what the weather’s like.",
+              "file": "NB-05A-2_jessica.mp3"
+            }
+          ]
+        },
+        {
+          "title": "Booking dinner",
+          "before": "BOOK DINNER NOW?",
+          "after": "DECIDE WHEN WE GET THERE",
+          "motif": "timetable",
+          "artPrompt": "Two adult friends on a train with an open restaurant booking page on a phone and a station platform approaching in the window. They exchange an easy shrug; make the upcoming arrival visible, without legible UI or station text.",
+          "art": "NB-05B.jpg",
+          "lines": [
+            {
+              "voice": "Jessica",
+              "direction": "practical, curious",
+              "text": "Should we book dinner now?",
+              "file": "NB-05B-1_jessica.mp3"
+            },
+            {
+              "voice": "Mark",
+              "direction": "easy and reassuring",
+              "text": "Let’s play it by ear. We can decide when we get there.",
+              "file": "NB-05B-2_mark.mp3"
+            }
+          ]
+        }
+      ],
+      "guideFile": "NB-05G_jessica.mp3"
+    }
+  ]
+}
