@@ -8,7 +8,7 @@
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) `v3.0`)
-- **Trạng thái:** 🟢 Pass (QG-6 · v2.1 kèm Spec tạo mới + Fallback kho cho `BGM-23..26` & `SFX-51..52`) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Trạng thái:** 🟢 Pass (QG-6 · v2.1 — Đã tạo đủ `6/6` tệp `BGM-23..26` & `SFX-51..52` qua ElevenLabs MCP, chờ Owner kiểm nghe ở `HG-2`) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
 ---
 
@@ -65,17 +65,17 @@
 | `5:59` | `S39` | **`SFX-48`** (`focus_breath`) + `Khoảng lặng` | `SFX-48_focus-breath.mp3` (`-30 dB`) + `SFX-25` | Khoảnh khắc tĩnh `1.5 s` mở ảnh `Biên Hòa 1969` (`VA-23`) |
 | `8:21` | `S53` | **`SFX-05`** (`card`) | `SFX-05_card-close.mp3` (`-22 dB`) | Chạm hợp âm kết mở bảng `Selected Sources` |
 
-### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create` — Theo D-100 / D-039)
-*(Giữ trọn đường dẫn dự phòng từ kho cũ để không chặn Tầng 6–7; Owner tạo `6` tệp dưới đây bằng AI trước khi ghép Tầng 8 để đạt trọn chất **Historical Adventure & Discovery** theo `Director Review`)*:
+### 2b. Danh mục Âm thanh Tạo Mới (`Created Sounds — D-100 / D-039`)
+*(Đã tạo trọn `6/6` tệp qua ElevenLabs MCP Flow `Zx5ATbivRmjaTL8FQLhV` ngày `2026-12-13`, chi phí `2,839` credits, quy chuẩn `48 kHz` và lưu trong `Docs/Resources/Audio/` — giữ đường dẫn fallback kho cũ để đối chiếu khi Owner kiểm nghe tại `HG-2`)*:
 
-| Mã dự kiến | Shot (`Sxx`) | Độ dài | Thông số & Prompt đầy đủ để tạo mới (Copy & Paste theo `D-100`) | Fallback tạm trong kho | Trạng thái |
+| Mã dự kiến | Shot (`Sxx`) | Độ dài | Thông số đo thật & Prompt ElevenLabs | Fallback tạm trong kho | Trạng thái |
 | :--- | :---: | :---: | :--- | :--- | :---: |
-| **`BGM-23`** | `S01–S14`, `S51–S52` | `90–120 s` (loopable) | **96 BPM · Curious Historical Adventure:** `Warm cinematic historical discovery score, rhythmic acoustic pizzicato strings and light marimba pulse, gentle nylon guitar arpeggio, curious upbeat intellectual momentum, subtle warm cello counter-melody, museum exploration energy, no heavy battle drums, no brass fanfare, no vocals, loopable` | `BGM-21a` | 🟡 Cần tạo mới *(có fallback)* |
-| **`BGM-24`** | `S15–S20`, `S23–S29` | `90 s` (loopable) | **102 BPM · Light Wit & Archival Detective Groove:** `Clever playful historical documentary underscore, light wooden pizzicato cello, witty understated bassoon and acoustic pluck groove, curious detective investigation rhythm for archival mystery, restrained dry organic acoustics, zero drums, no cartoon stingers, no vocals, loopable` | `BGM-04` / `BGM-03` | 🟡 Cần tạo mới *(có fallback)* |
-| **`BGM-25`** | `S30–S42` | `120 s` (loopable) | **72 BPM · Industrial Weight & Calm Tension:** `Architectural documentary score evoking heavy industrial steel and scale without aggression, low bowed contrabass pulse, muted warm low brass swells, subtle sparse piano notes, measured dignified restraint, fades cleanly to solo soft piano reflection, no battle percussion, no heroic triumph, no vocals, loopable` | `BGM-19` (`take2`) | 🟡 Cần tạo mới *(có fallback)* |
-| **`BGM-26`** | `S43–S50` | `75 s` (builds tail) | **84 BPM · Airborne Wonder & Horizon Expansion:** `Expansive atmospheric documentary soundtrack lifting upward into open sky, luminous high string harmonics, warm distant French horn sustain, soft shimmering acoustic textures expanding gracefully in the final 10 seconds with wonder and breadth, non-triumphal, no jet sounds, no explosions, no vocals` | `BGM-05` | 🟡 Cần tạo mới *(có fallback)* |
-| **`SFX-51`** | `S01–S03`, `S25–S26` | `1.0 s` | **Tactile Archival Shutter / File Snap:** `Clean crisp vintage medium-format museum camera shutter and soft cardboard archival mount snap in a quiet room, subtle tactile documentary transition cut sound, dry acoustic, not metallic weapon click` | `SFX-04` | 🟡 Cần tạo mới *(có fallback)* |
-| **`SFX-52`** | `S42–S50` | `15 s` (loopable) | **High Open Horizon Air Swell:** `Soft clean high-altitude open wind air breath and subtle museum gallery horizon atmosphere, peaceful wide sky feeling, smooth and understated, zero helicopter rotor sound, zero voices` | `SFX-48` | 🟡 Cần tạo mới *(có fallback)* |
+| **`BGM-23`** | `S01–S14`, `S51–S52` | `90.0 s` | `BGM-23_curious-historical-adventure.mp3` (`48 kHz stereo`, `-16.2 LUFS`, Peak `-0.2 dBFS`, `eleven_music_v2_5` instrumental): *"Warm acoustic documentary underscore at 96 BPM with rhythmic pizzicato strings, light marimba pulse, gentle nylon guitar arpeggios, and a warm melodic cello counter-line..."* | `BGM-21a` | 🟢 Đã tạo *(chờ kiểm nghe)* |
+| **`BGM-24`** | `S15–S20`, `S23–S29` | `90.0 s` | `BGM-24_light-wit-archival-detective.mp3` (`48 kHz stereo`, `-18.0 LUFS`, Peak `-1.2 dBFS`, `eleven_music_v2_5` instrumental): *"Clever, playful acoustic underscore at 102 BPM led by light wooden pizzicato cello, understated dry bassoon motifs, and crisp plucked acoustic strings..."* | `BGM-04` / `BGM-03` | 🟢 Đã tạo *(chờ kiểm nghe)* |
+| **`BGM-25`** | `S30–S42` | `120.0 s` | `BGM-25_industrial-weight-calm-tension.mp3` (`48 kHz stereo`, `-20.7 LUFS`, Peak `-5.0 dBFS`, `eleven_music_v2_5` instrumental): *"Measured architectural score at 72 BPM built on a low bowed contrabass pulse, muted warm low brass swells, and sparse contemplative piano notes... tapers gently into soft solo piano over the final 20 seconds..."* | `BGM-19` (`take2`) | 🟢 Đã tạo *(chờ kiểm nghe)* |
+| **`BGM-26`** | `S43–S50` | `75.0 s` | `BGM-26_airborne-wonder-horizon.mp3` (`48 kHz stereo`, `-16.3 LUFS`, Peak `-1.9 dBFS`, `eleven_music_v2_5` instrumental): *"Expansive atmospheric orchestral score at 84 BPM featuring luminous high string harmonics, warm sustained distant French horn chords, and soft shimmering acoustic textures... expanding gracefully in harmonic warmth across the final 10 seconds..."* | `BGM-05` | 🟢 Đã tạo *(chờ kiểm nghe)* |
+| **`SFX-51`** | `S01–S03`, `S25–S26` | `1.0 s` | `SFX-51_archival-shutter-snap.mp3` (`48 kHz mono`, `-29.1 LUFS`, Peak `-8.9 dBFS`, `eleven_text_to_sound_v3`): *"Crisp mechanical medium-format film camera shutter click paired with a soft dry cardboard snap, close-mic in a quiet dry room, warm organic non-metallic transient"* | `SFX-04` | 🟢 Đã tạo *(chờ kiểm nghe)* |
+| **`SFX-52`** | `S42–S50` | `15.0 s` (loop) | `SFX-52_open-horizon-air-swell.mp3` (`48 kHz mono`, `-44.5 LUFS`, Peak `-29.2 dBFS`, `eleven_text_to_sound_v3` `loop=true`): *"Soft gentle open-air breeze texture, smooth airy breath resonance, quiet peaceful room-tone ambiance with steady level, no harsh wind gusts, and no mechanical hum"* | `SFX-48` | 🟢 Đã tạo *(chờ kiểm nghe)* |
 
 ---
 
@@ -85,5 +85,5 @@
 | Kênh | Kế hoạch và đơn vị | Kiểm tra cần làm | Kết quả đo / nghe hiện có |
 | :--- | :--- | :--- | :--- |
 | Giọng đọc (`VO`) | Đích **`-14.2 LUFS`** (`±1.0 LU`), `Peak <= -1.5 dBTP`, giữ nguyên `94/94` tệp `D-212` tốc độ thật | Nghe kiểm `1x` toàn tập với nhạc mới ở 🔴 `HG-2` trước Tầng 8 | Đã kiểm sạch `94/94` (`433.28 s`, avg `-24.7 LUFS`, `0` lỗi giải mã) |
-| Nhạc & Hiệu ứng (`BGM/SFX`) | `BGM-23..26` *(cần tạo mới)* & `BGM-10/11` lùi `-19` đến `-26 dB` dưới VO; cầu `B21` `-15 dBFS`; `SFX-25 -36 dBFS` | So sánh tương phản giữa **tò mò (`B01/B06/B10`) -> nghiêm (`B09`) -> con người (`B17`) -> bầu trời (`B21`)** | Kho fallback đạt chuẩn `check_stock`; danh mục tạo mới ghi đủ ở §2b |
+| Nhạc & Hiệu ứng (`BGM/SFX`) | `BGM-23..26` & `SFX-51..52` *(đã tạo trong kho)* + `BGM-10/11` lùi `-19` đến `-26 dB` dưới VO; cầu `B21` `-15 dBFS`; `SFX-25 -36 dBFS` | So sánh tương phản giữa **tò mò (`B01/B06/B10`) -> nghiêm (`B09`) -> con người (`B17`) -> bầu trời (`B21`)** | `6/6` tệp mới (`48 kHz`) + kho fallback đạt chuẩn `check_stock` |
 | Tổng thể xuất bản | **`-14.0 LUFS (±1.0 LUFS)`** (`pack.json`: `-14.2 LUFS`), **`True Peak <= -1.0 dBTP`** (`-2.0 dBTP`) | Tầng 8 đo qua `video-sound` + `ffmpeg ebur128` + Owner nghe loa điện thoại 🔴 `HG-3` | Preview thử nghiệm `B10–B13` đạt stereo **`-14.6 LUFS / -1.6 dBFS TP`** |

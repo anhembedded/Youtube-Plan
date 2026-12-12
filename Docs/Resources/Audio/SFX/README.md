@@ -1,8 +1,8 @@
-# Thư viện Tiếng động Dùng chung Cấp Dự án (`SFX-01` đến `SFX-48`)
+# Thư viện Tiếng động Dùng chung Cấp Dự án (`SFX-01` đến `SFX-52`)
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.8 (2026-11-16): `SFX-48` (hơi thở tiêu điểm) thay `SFX-02` cho hiệu ứng làm tối nền ở AMN-8; hai take owner tạo bằng ElevenLabs · 1.7 (2026-11-15): `SFX-34` đến `SFX-46` đã có file (owner thêm, 37 file gồm các take; đổi tên theo chuẩn; `SFX-47` thêm sau cùng ngày, 3 take) · 1.6 (2026-11-15): đăng ký `SFX-47` (bước chân trên đường đất) cho video cuộn Nam tuần · 1.5 (2026-11-15): đăng ký `SFX-34` đến `SFX-46` cho video cuộn Nam tuần của AMN-8 (chưa tạo; D-107) · 1.4 (2026-11-15): thêm `SFX-09` đến `SFX-33` cho AMN-13 (chiến tranh trên biển, radar, phòng họp, văn phòng; do owner tạo bằng ElevenLabs theo prompt ở Storyboard-0.3 mục 5.3, D-100) · 1.3 (2026-11-11): Bổ sung `SFX-08` (`'bowl'`, chuông xoay Mật tông / chuông đồng thiền trầm ngân sâu cho hiện vật Phật giáo) · 1.2 (2026-11-11): `SFX-07` · 1.1 (2026-11-11): `SFX-06` · 1.0 (2026-11-07) |
+| Phiên bản | 1.9 (2026-12-13): thêm `SFX-51` (`archival_shutter`, `1,0 s`) & `SFX-52` (`horizon_air`, `15,0 s` loop) — `48 kHz mono MP3`, tạo qua ElevenLabs MCP (`eleven_text_to_sound_v3`, Flow `Zx5ATbivRmjaTL8FQLhV`) cho `AMN-13 EP-01` · 1.8 (2026-11-16): `SFX-48` (hơi thở tiêu điểm) thay `SFX-02` cho hiệu ứng làm tối nền ở AMN-8; hai take owner tạo bằng ElevenLabs · 1.7 (2026-11-15): `SFX-34` đến `SFX-46` đã có file (owner thêm, 37 file gồm các take; đổi tên theo chuẩn; `SFX-47` thêm sau cùng ngày, 3 take) · 1.6 (2026-11-15): đăng ký `SFX-47` (bước chân trên đường đất) cho video cuộn Nam tuần · 1.5 (2026-11-15): đăng ký `SFX-34` đến `SFX-46` cho video cuộn Nam tuần của AMN-8 (chưa tạo; D-107) · 1.4 (2026-11-15): thêm `SFX-09` đến `SFX-33` cho AMN-13 (chiến tranh trên biển, radar, phòng họp, văn phòng; do owner tạo bằng ElevenLabs theo prompt ở Storyboard-0.3 mục 5.3, D-100) · 1.3 (2026-11-11): Bổ sung `SFX-08` (`'bowl'`, chuông xoay Mật tông / chuông đồng thiền trầm ngân sâu cho hiện vật Phật giáo) · 1.2 (2026-11-11): `SFX-07` · 1.1 (2026-11-11): `SFX-06` · 1.0 (2026-11-07) |
 | Trạng thái | **Chính thức (Official)** — Dùng chung cho mọi ngách (AMN-8, AMN-4, AMN-5, AMN-6, AMN-9,...) |
 | Thư mục lưu file | `Docs/Resources/Audio/SFX/` |
 | Công cụ sử dụng | `vidkit` (khóa `sounds` của `project.json`; cue theo mã `SFX-nn` trong `scenes.json`) |
@@ -17,7 +17,7 @@
 
 ---
 
-## 1. Sổ Đăng ký Chỉ mục Tiếng động (`SFX-01` đến `SFX-48`)
+## 1. Sổ Đăng ký Chỉ mục Tiếng động (`SFX-01` đến `SFX-52`)
 
 Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh đều sử dụng chung mã ID và khóa gọi (`kind`) tại bảng này:
 
@@ -71,6 +71,8 @@ Mọi video trong bất kỳ ngách nào khi cần gọi hiệu ứng âm thanh 
 | **`SFX-46`** | `'route_draw'` | `SFX-46_route-draw.mp3` | **`-28 dB`** | **AMN-8 video cuộn Nam tuần (đã có, owner tạo bằng ElevenLabs; bản chính `SFX-46_route-draw.mp3`; bản khác: take 2, 3; chưa nghe chọn):** nét bút vẽ đường trên giấy (SND-10, 12, 13). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
 | **`SFX-47`** | `'footsteps_path'` | `SFX-47_footsteps-path.mp3` | **`-30 dB`** | **AMN-8 video cuộn Nam tuần (đã có, owner tạo bằng ElevenLabs; bản chính `SFX-47_footsteps-path.mp3`; bản khác: take 2, 3; chưa nghe chọn):** bước chân một người trên đường đất (SND-19, 20). Prompt và thời lượng: [Sound-Design §2](../../../Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Sound-Design.md) |
 | **`SFX-48`** | `'focus_breath'` | `SFX-48_focus-breath.mp3` | **`-30 dB`** | **AMN-8 (đã có, owner tạo bằng ElevenLabs 2026-11-16, prompt "Subtle cinematic focus"; bản chính `SFX-48_focus-breath.mp3` (đỉnh −27 dB), bản khác `SFX-48_focus-breath_take2.mp3` (đỉnh −32 dB, khẽ hơn); 2,0 s; chưa nghe chọn):** hơi thở khí và âm trầm ấm khi nền tối đi để nổi một chi tiết (hiệu ứng `spotlight`); thay tiếng chuông `SFX-02` ở các cảnh AMN-8 làm tối nền theo ý owner. Đặt khoảng 0,3 s trước khi nền bắt đầu tối; ở mức −26 dB đỉnh thật của Short vượt −1 dBTP (−0,9), ở −30 dB đạt (−1,2) |
+| **`SFX-51`** | `'archival_shutter'` | `SFX-51_archival-shutter-snap.mp3` | **`-24 dB`** | **AMN-13 `EP-01` (đã tạo qua ElevenLabs MCP `eleven_text_to_sound_v3`, chờ nghe chọn; `1,0 s`, `48 kHz mono`, `-29,1 LUFS`, Peak `-8,9 dBFS`):** tiếng màn chập máy ảnh phim & chạm bìa hồ sơ khô gọn cho `S01–S03`, `S25–S26` |
+| **`SFX-52`** | `'horizon_air'` | `SFX-52_open-horizon-air-swell.mp3` | **`-32 dB`** | **AMN-13 `EP-01` (đã tạo qua ElevenLabs MCP `eleven_text_to_sound_v3` `loop=true`, chờ nghe chọn; `15,0 s`, `48 kHz mono`, `-44,5 LUFS`, Peak `-29,2 dBFS`):** hơi gió trời cao êm sạch không tiếng cánh quạt/máy bay cho nền *War in the Sky* (`S42–S50`) |
 
 ---
 
