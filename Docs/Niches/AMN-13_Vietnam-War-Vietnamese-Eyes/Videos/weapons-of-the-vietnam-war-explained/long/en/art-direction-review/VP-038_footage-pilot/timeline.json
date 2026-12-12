@@ -645,38 +645,68 @@
       ]
     },
     {
-      "name": "Fallback score",
+      "name": "Historical Adventure score (+6 dB)",
       "kind": "bgm",
       "clips": [
         {
           "id": "bgm-open",
-          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-21a_investigative-rural-pulse.mp3",
+          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-23_curious-historical-adventure.mp3",
           "start": 0.0,
           "end": 19.0,
-          "below_voice_db": 19,
-          "fade_in": 0.4,
+          "below_voice_db": 13,
+          "fade_in": 0.3,
           "fade_out": 0.6,
           "loop": true
         },
         {
           "id": "bgm-heavy",
-          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-19_solemn-rural-tension_take1.mp3",
+          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-25_industrial-weight-calm-tension.mp3",
           "start": 19.0,
           "end": 67.0,
-          "below_voice_db": 22,
+          "below_voice_db": 16,
           "fade_in": 0.4,
           "fade_out": 0.6,
           "loop": true
         },
         {
           "id": "bgm-sky",
-          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-05_piano-cello-history-take4_75s.mp3",
+          "sound": "../../../../../../../../Resources/Audio/BGM/BGM-26_airborne-wonder-horizon.mp3",
           "start": 67.0,
           "end": 135.5,
-          "below_voice_db": 19,
+          "below_voice_db": 14,
           "fade_in": 0.4,
           "fade_out": 1.2,
           "loop": true
+        }
+      ]
+    },
+    {
+      "name": "Spot effects",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "sfx-open-0",
+          "sound": "SFX-51",
+          "start": 0.05,
+          "gain_db": -12
+        },
+        {
+          "id": "sfx-open-1",
+          "sound": "SFX-12",
+          "start": 7.15,
+          "gain_db": -10
+        },
+        {
+          "id": "sfx-sky-air-in",
+          "sound": "SFX-52",
+          "start": 67.0,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-sky-air-bridge",
+          "sound": "SFX-52",
+          "start": 120.5,
+          "gain_db": -18
         }
       ]
     }

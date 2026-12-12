@@ -58,6 +58,6 @@
 | VA-588 | `../../../../assets/audio/T88_narrator_b20_04.mp3` | Owner-approved EP-01 v1.2 Eleven v4 narration | Project voice | 2026-12-12 |
 | VA-589 | `../../../../assets/audio/T89_narrator_b20_05.mp3` | Owner-approved EP-01 v1.2 Eleven v4 narration | Project voice | 2026-12-12 |
 | VA-590 | `../../../../assets/audio/T90_narrator_b21_01.mp3` | Owner-approved EP-01 v1.2 Eleven v4 narration | Project voice | 2026-12-12 |
-| VA-621 | `../../../../../../../../Resources/Audio/BGM/BGM-21a_investigative-rural-pulse.mp3` | Project audio library, approved fallback | Project stock | 2026-12-12 |
-| BGM-19 | `../../../../../../../../Resources/Audio/BGM/BGM-19_solemn-rural-tension_take1.mp3` | Project audio library, approved fallback | Project stock | 2026-12-12 |
-| BGM-05 | `../../../../../../../../Resources/Audio/BGM/BGM-05_piano-cello-history-take4_75s.mp3` | Project audio library, approved fallback | Project stock | 2026-12-12 |
+| BGM-23 | `../../../../../../../../Resources/Audio/BGM/BGM-23_curious-historical-adventure.mp3` | ElevenLabs MCP (eleven_music_v2_5, Flow Zx5ATbivRmjaTL8FQLhV) | Project original | 2026-12-13 |
+| BGM-25 | `../../../../../../../../Resources/Audio/BGM/BGM-25_industrial-weight-calm-tension.mp3` | ElevenLabs MCP (eleven_music_v2_5, Flow Zx5ATbivRmjaTL8FQLhV) | Project original | 2026-12-13 |
+| BGM-26 | `../../../../../../../../Resources/Audio/BGM/BGM-26_airborne-wonder-horizon.mp3` | ElevenLabs MCP (eleven_music_v2_5, Flow Zx5ATbivRmjaTL8FQLhV) | Project original | 2026-12-13 |
