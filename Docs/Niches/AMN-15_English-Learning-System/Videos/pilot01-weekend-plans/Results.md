@@ -102,3 +102,7 @@
 ## Rà camera v2.30 · 2026-12-12
 
 [Toàn tập](owner-review/comic-story-replay/pilot01-v230-two-viewings.mp4) `e45c7adaffef`, 11:49, 7 chapter. Đủ 7,090 frame nguồn, audio PCM trùng v2.29, các cue bubble vẫn ở lượt đầu. [Bản so sánh và vùng chữ](owner-review/camera-v230/README.md). QG-6 còn mở.
+
+## Rà nhịp gương v2.31 · 2026-12-12
+
+[Bản full](owner-review/comic-story-replay/pilot01-v231-two-viewings.mp4) `b75fb283c50d`, 7.090 frame, bảy chapter. Hình và Foley mới vào cùng mốc ở hai lượt. Đo -15.3 LUFS, -1.3 dBTP. [Khung kiểm và so sánh](owner-review/mirror-v231/README.md). QG-6 còn mở.

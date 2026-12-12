@@ -225,3 +225,7 @@ Khi Summary đã đọc đủ 22 s, tiếp đuôi giấy sang room tone café. G
 ## v2.29 · Phản ứng Gemma cười vì TV
 
 Dùng một tiếng cười không lời từ take Jessica T25 để khán giả nhận ra Gemma đang hưởng ứng TV. Cue chạy lúc miệng cô mở cười (01:04,43 ở lượt Comic, 08:07,53 ở Replay). Giữ nền cảnh qua nhịp vai thả lỏng rồi cho câu tự nhủ FP01 đã thu. [Bản trước/sau và phối tiếng](../owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma).
+
+## v2.31 · Nhịp gương và dây túi
+
+Tiếng chạm sao vào 00:27,2 cùng dấu mực. Tiếng dây túi vào 00:29,03, dẫn tới cổ tay và take “Five fifty-five! Ready to go—”. Các cue lặp cùng offset ở Replay. [Bản trước/sau](../owner-review/mirror-v231/README.md).

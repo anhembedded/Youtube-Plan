@@ -2416,3 +2416,7 @@ Cận búi tóc chỉ đọc rõ ba frame trong v2.27 trước khi sang wide gi�
 ### v2.30 — Quy tắc chuyển động cho khung giữ
 
 Mỗi khung giữ có chuyển động máy nhẹ khi chưa có nhịp thị giác sẵn. Nếu shot có ý đồ, chọn hướng, điểm đến và mức di chuyển theo nhịp diễn, vật chứng, hướng nhìn hoặc cấu trúc panel. Thí dụ S04 mở khung khi lộ đồ ngủ, tiến vào lúc cười, lùi khi nhân vật tựa xuống rồi ổn định trước khi sang cửa kính. Với màn học, chuyển động nằm trong hình minh họa hoặc phía sau vùng đọc. Không rút learning window. Tắt lớp camera bổ sung trong các phần đã có camera, chuyển cảnh hoặc reveal rõ để giữ đúng nhịp. Cả hai lượt dùng chung camera và mix. [Bản full và reel đối chiếu](../owner-review/camera-v230/README.md).
+
+### v2.31 — Nhịp Gemma tự duyệt đồ trước gương
+
+Mở rộng để nhận trục gương, cắt vào hình phản chiếu khi cô chỉ tay, nhấn ngôi sao nhỏ rồi cắt thẳng tới cổ tay. Cú cắt chuyển từ tự tán thưởng sang xác nhận mình đã sẵn sàng. [Hai lượt và so sánh](../owner-review/mirror-v231/README.md).

@@ -95,6 +95,8 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
+- **2026-12-12 · v2.31 nhịp gương → cổ tay.** [Đối chiếu và bản full](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/mirror-v231/README.md) đã dựng cho cả hai lượt. Tiếp theo xem 1× và chốt QG-6 sau khi kiểm chất lượng cuối.
+
 - **2026-12-12 · v2.30 camera toàn tập.** [Bản full và so sánh](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/camera-v230/README.md) đã dựng. Tiếp theo xem ở 1× trên điện thoại, khóa mức camera ở độ phân giải cuối và trình QG-6.
 
 - **2026-12-12 · v2.29 cue cười S04.** Đã đưa tiếng cười T25 của Jessica vào đúng pose cười và giữ FP01 ở phần mãn nguyện. [Bản full và A/B](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma) để Owner kiểm tiếng cười và QG-6.
