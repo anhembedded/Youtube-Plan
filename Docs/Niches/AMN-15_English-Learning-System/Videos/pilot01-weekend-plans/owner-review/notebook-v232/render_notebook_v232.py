@@ -7,6 +7,7 @@ import random
 import re
 from dataclasses import dataclass
 import subprocess
+import sys
 
 import cv2
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -16,6 +17,10 @@ PILOT = HERE.parents[1]
 ROOT = next(parent for parent in PILOT.parents if (parent / "tools/vidkit").is_dir())
 DATA = json.loads((HERE / "notebook-cues.json").read_text(encoding="utf-8-sig"))
 IMAGES = PILOT / "assets/images"
+ILLUSTRATED = "--illustrated" in sys.argv
+VERSION = "v233" if ILLUSTRATED else "v232"
+DELIVERY = HERE.parent / "notebook-v233" if ILLUSTRATED else HERE
+EXAMPLE_ART = IMAGES / f"notebook-{VERSION}"
 AUDIO = PILOT / "assets/audio/lines"
 FONTS = ROOT / "Resources/Fonts"
 BASE = PILOT / "owner-review/comic-story-replay/pilot01-v231-two-viewings.mp4"
@@ -128,11 +133,15 @@ def example(note,i,number,line=None,highlight=True):
     ex=note["examples"][number]
     canvas,draw=page(i,f"EXAMPLE {number+1}")
     draw.text((55,105),ex["title"],font=font(48,True),fill=INK)
-    art=IMAGES/"notebook-v232"/ex["art"]
+    art=EXAMPLE_ART/ex["art"]
     if art.is_file():
         photo(canvas,art,(493,171,392,227))
         token(draw,ex["before"],(54,192,449,265),SKINS[i])
-        arrow(draw,221,282)
+        if ILLUSTRATED:
+            draw.line((251,272,251,293),fill=PINK,width=4)
+            draw.line([(243,285),(251,293),(259,285)],fill=PINK,width=4,joint="curve")
+        else:
+            arrow(draw,221,282)
         token(draw,ex["after"],(54,301,449,374),"#fbefd1")
     else:
         torn(canvas,(49,185,426,344),"#f9ead2",13)
@@ -308,7 +317,7 @@ def render(folder):
             lengths=[seconds(path)+.32 if path.is_file() else say_time(l["text"]) for path,l in proposed]
             minimum=DATA["stages"][f"example_{'ab'[j]}"][1]-DATA["stages"][f"example_{'ab'[j]}"][0]
             hold=max(1.15+sum(lengths)+.6,minimum)
-            with_art=(IMAGES/"notebook-v232"/ex["art"]).is_file()
+            with_art=(EXAMPLE_ART/ex["art"]).is_file()
             if with_art:
                 panels=(((47,183,463,278),.03,.28),((48,278,464,383),.31,.36),
                         ((481,146,899,404),.54,.50))
@@ -349,6 +358,11 @@ def render(folder):
         elapsed+=guide_time
         plan.append({"note":note["id"],"start":round(note_at,3),"end":round(elapsed,3),"pickup_cues":slots})
 
+    assets=[e["art"] for n in DATA["notes"] for e in n["examples"]
+            if not (EXAMPLE_ART/e["art"]).is_file()]
+    if ILLUSTRATED and (missing or assets):
+        raise FileNotFoundError(f"Missing example art {assets} or voice {sorted(missing)}")
+    DELIVERY.mkdir(parents=True, exist_ok=True)
     picture=encode_picture(folder,staged)
     args=["-i",picture]
     for a,_ in audio:
@@ -359,20 +373,19 @@ def render(folder):
     delivery_gain = ",volume=8dB,aresample=192000,alimiter=limit=0.72:level=0:latency=1,aresample=48000" if voiced else ""
     graph.append("".join(f"[a{i}]" for i in range(1,len(audio)+1))
                  +f"amix=inputs={len(audio)}:normalize=0,apad=whole_dur={elapsed}{delivery_gain}[sound]")
-    preview=HERE/("notebook-v232-voiced.mp4" if voiced else "notebook-v232-motion.mp4")
+    mode="voiced" if voiced else "motion"
+    preview=DELIVERY/f"notebook-{VERSION}-{mode}.mp4"
     ff(*args,"-filter_complex",";".join(graph),"-map","0:v:0","-map","[sound]",
        "-t",f"{elapsed:.3f}","-c:v","copy","-c:a","aac","-b:a","112k","-movflags","+faststart",preview)
     ff("-i",preview,"-map","0:v:0","-map","0:a:0","-f","null","-")
     assert preview.stat().st_size<50*1024**2
     probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams","-of","json",str(preview)]))
     assert all(abs(float(s["duration"])-elapsed)<.12 for s in probe["streams"]),probe
-    assets=[e["art"] for n in DATA["notes"] for e in n["examples"]
-            if not (IMAGES/"notebook-v232"/e["art"]).is_file()]
     with preview.open("rb") as out:
         sha=hashlib.file_digest(out,"sha256").hexdigest()
     evidence={"duration":round(elapsed,3),"draft_note_intervals":plan,"missing_voice":sorted(missing),
               "missing_illustrations":assets,"sha256":sha,"fps":FPS,"animated_stages":len(staged)}
-    (HERE/("voiced-measurements.json" if voiced else "motion-measurements.json")).write_text(json.dumps(evidence,indent=2)+"\n",encoding="utf-8")
+    (DELIVERY/f"{mode}-measurements.json").write_text(json.dumps(evidence,indent=2)+"\n",encoding="utf-8")
     print(f"{elapsed:.1f} s · {len(missing)} pickup slots · {len(assets)} example art placeholders")
 
 

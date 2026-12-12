@@ -4,14 +4,18 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
 from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 PILOT = HERE.parents[1]
 REVIEW = HERE.parent / "comic-story-replay"
 BASE = REVIEW / "pilot01-v231-two-viewings.mp4"
-NOTEBOOK = HERE / "notebook-v232-voiced-cues.mp4"
-OUT = REVIEW / "pilot01-v232-notebook-full-review.mp4"
+ILLUSTRATED = "--illustrated" in sys.argv
+VERSION = "v233" if ILLUSTRATED else "v232"
+DELIVERY = HERE.parent / "notebook-v233" if ILLUSTRATED else HERE
+NOTEBOOK = DELIVERY / f"notebook-{VERSION}-voiced-cues.mp4"
+OUT = REVIEW / f"pilot01-{VERSION}-notebook-full-review.mp4"
 
 
 def cmd(*args):
@@ -34,7 +38,7 @@ def existing_metadata():
 
 
 def write_chapters(path,chapters,shift):
-    text=[";FFMETADATA1","title=Weekend Plans - v2.32 Notebook full review"]
+    text=[";FFMETADATA1",f"title=Weekend Plans - {VERSION} Notebook full review"]
     times=[]
     for i,chapter in enumerate(chapters):
         start=round(float(chapter["start_time"])*1000)+(shift if i>=2 else 0)
@@ -47,6 +51,13 @@ def write_chapters(path,chapters,shift):
 
 
 def build():
+    source_spec=json.loads((HERE/"notebook-cues.json").read_text(encoding="utf-8-sig"))
+    artworks=[ex["art"] for note in source_spec["notes"] for ex in note["examples"]]
+    missing=[f for f in artworks if not (PILOT/"assets/images"/f"notebook-{VERSION}"/f).is_file()]
+    if ILLUSTRATED:
+        proof=json.loads((DELIVERY/"voiced-measurements.json").read_text(encoding="utf-8"))
+        if missing or proof["missing_illustrations"] or proof["missing_voice"]:
+            raise ValueError("Full assembly requires all illustrated examples and voiced pickups")
     chapters,start,end,total,duration=existing_metadata()
     shift=duration-(end-start)
     ranges=[(0,0,start),(1,0,duration),(0,end,total)]
@@ -85,15 +96,12 @@ def build():
     peak=float(re.search(r"Peak:\s+([-\d.]+) dBFS",stats)[1])
     assert peak<=-1.0 and -17<=loudness<=-13,(loudness,peak)
     pending.replace(OUT)
-    source_spec=json.loads((HERE/"notebook-cues.json").read_text(encoding="utf-8-sig"))
-    artworks=[ex["art"] for note in source_spec["notes"] for ex in note["examples"]]
-    missing=[f for f in artworks if not (PILOT/"assets/images/notebook-v232"/f).is_file()]
     result={"missing_artwork":missing,"chapters":times,"picture_duration_seconds":float(video["duration"]),
             "frames":int(video["nb_frames"]),"audio_loudness_lufs":loudness,"audio_true_peak_dbtp":peak,
             "size":OUT.stat().st_size,"replay_story_at":418.1+5+shift/1000}
     with OUT.open("rb") as file:
         result["sha256"]=hashlib.file_digest(file,"sha256").hexdigest()
-    (HERE/"full-review-measurements.json").write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
+    (DELIVERY/"full-review-measurements.json").write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
     print(result,flush=True)
 
 

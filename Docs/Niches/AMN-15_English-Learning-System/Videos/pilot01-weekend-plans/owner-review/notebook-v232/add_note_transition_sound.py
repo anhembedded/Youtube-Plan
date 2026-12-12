@@ -3,12 +3,16 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = next(parent for parent in HERE.parents if (parent/"tools/vidkit").is_dir())
-SOURCE = HERE/"notebook-v232-voiced.mp4"
-OUTPUT = HERE/"notebook-v232-voiced-cues.mp4"
+ILLUSTRATED = "--illustrated" in sys.argv
+VERSION = "v233" if ILLUSTRATED else "v232"
+DELIVERY = HERE.parent / "notebook-v233" if ILLUSTRATED else HERE
+SOURCE = DELIVERY/f"notebook-{VERSION}-voiced.mp4"
+OUTPUT = DELIVERY/f"notebook-{VERSION}-voiced-cues.mp4"
 PAPER = ROOT/"Docs/Resources/Audio/SFX/SFX-28_paper-rustle.mp3"
 
 
@@ -38,7 +42,7 @@ def local_peak(path, start):
 
 
 def main():
-    metadata=json.loads((HERE/"voiced-measurements.json").read_text(encoding="utf-8"))
+    metadata=json.loads((DELIVERY/"voiced-measurements.json").read_text(encoding="utf-8"))
     notes=metadata["draft_note_intervals"]
     marks=[(note["note"], round((note["start"]+.07)*1000)) for note in notes[1:]]
     assert len(marks)==4 and not metadata["missing_voice"]
@@ -68,7 +72,7 @@ def main():
         sha=hashlib.file_digest(handle,"sha256").hexdigest()
     info={"sha256":sha,"video_identical_to_voiced":True,"source":PAPER.relative_to(ROOT).as_posix(),
           "transitions":events,"loudness_lufs":lufs,"true_peak_dbtp":peak}
-    (HERE/"note-cue-measurements.json").write_text(json.dumps(info,indent=2)+"\n",encoding="utf-8")
+    (DELIVERY/"note-cue-measurements.json").write_text(json.dumps(info,indent=2)+"\n",encoding="utf-8")
     print(info)
 
 

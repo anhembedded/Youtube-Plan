@@ -399,3 +399,18 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-845 | `owner-review/camera-v230/pilot01-v230-story-camera.mp4` | Shared v2.30 picture master from the v2.29 Cinematic pass, with authored camera and preserved edit. | In-house review | 2026-12-12 |
 
 | VA-846 | `assets/audio/lines/v232-notebook/` (20 MP3, individual generation records in `owner-review/notebook-v232/elevenlabs-generations.json`) | ElevenLabs MCP, Jessica and Mark professional on eleven_v4, Owner authorized. | In-house review | 2026-12-12 |
+
+### Notebook v2.33 · Context illustrations
+
+| ID | File | Source | Rights / status | Date |
+| --- | --- | --- | --- | --- |
+| VA-847 | `assets/images/notebook-v233/NB-01A.jpg` | ImageGen, BP-14, Dinner plans. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-848 | `assets/images/notebook-v233/NB-01B.jpg` | ImageGen, BP-14, Arriving late. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-849 | `assets/images/notebook-v233/NB-02A.jpg` | ImageGen, BP-14, Coffee after work. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-850 | `assets/images/notebook-v233/NB-02B.jpg` | ImageGen, BP-14, Moving the movie. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-851 | `assets/images/notebook-v233/NB-03A.jpg` | ImageGen, BP-14, Dinner at home. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-852 | `assets/images/notebook-v233/NB-03B.jpg` | ImageGen, BP-14, The wrong train. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-853 | `assets/images/notebook-v233/NB-04A.jpg` | ImageGen, BP-14, A quiet Sunday. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-854 | `assets/images/notebook-v233/NB-04B.jpg` | ImageGen, BP-14, A casual get-together. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-855 | `assets/images/notebook-v233/NB-05A.jpg` | ImageGen, BP-14, Park or café?. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-856 | `assets/images/notebook-v233/NB-05B.jpg` | ImageGen, BP-14, Booking dinner. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |

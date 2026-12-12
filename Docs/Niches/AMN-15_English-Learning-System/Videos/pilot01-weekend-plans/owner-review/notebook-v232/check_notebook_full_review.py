@@ -5,11 +5,12 @@ import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 
 p=Path(sys.argv[1])
-d=p/'owner-review/notebook-v232'
+version="v233" if "--illustrated" in sys.argv else "v232"
+d=p/f'owner-review/notebook-{version}'
 replay=p/'owner-review/comic-story-replay'
-target=replay/'pilot01-v232-notebook-full-review.mp4'
+target=replay/f'pilot01-{version}-notebook-full-review.mp4'
 base=replay/'pilot01-v231-two-viewings.mp4'
-note=d/'notebook-v232-voiced-cues.mp4'
+note=d/f'notebook-{version}-voiced-cues.mp4'
 measure=d/'full-review-measurements.json'
 proof=json.loads(measure.read_text(encoding='utf-8'))
 caps={path:cv2.VideoCapture(str(path)) for path in (target,base,note)}

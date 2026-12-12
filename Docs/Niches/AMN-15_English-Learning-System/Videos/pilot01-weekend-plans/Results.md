@@ -122,3 +122,7 @@
 ## QC kỹ thuật bản full có Notebook v2.32 · 2026-12-13
 
 [Bản duyệt 13:00,5](owner-review/comic-story-replay/pilot01-v232-notebook-full-review.mp4) `af14b2e07601`, 7 chapter, 960×540/24 fps, giải mã đủ 18.732 frame. 41 mẫu hình và 8 mẫu tiếng khớp nguồn. -16.3 LUFS, -2.0 dBTP. [Khung và chi tiết](owner-review/notebook-v232/README.md#bản-duyệt-toàn-tập-và-qc-kỹ-thuật--2026-12-13). Còn 10 ô ảnh và QC cuối ở chất lượng đích.
+
+## QC bản ráp Notebook v2.33 · 2026-12-13
+
+[Bản duyệt toàn tập 13:00,5](owner-review/comic-story-replay/pilot01-v233-notebook-full-review.mp4) `195671421516`. Đủ 10 ô ảnh đã rà tạo hình, 20 pickup và bốn tiếng giấy. Đã giải mã toàn bộ 18.732 frame, kiểm 41 mẫu hình, 8 mẫu tiếng và quét 1.561 mẫu ở 2 fps. −16,3 LUFS, −2,0 dBTP. [Mẫu Comic/Replay và hồ sơ QC](owner-review/notebook-v233/README.md). Còn render nguồn chất lượng đích, xem và nghe trên điện thoại. QG-6 mở.
