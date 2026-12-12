@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-01` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `10–15 phút` *(không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 42 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS` — **cần reverse-sync `long/04`**, `QG-5`: **`🟡 Revalidating (long/en v1.1)`** `1,309` từ đọc / `10:54` ứng viên · `short/en` `🟢 PASS` `153` từ đọc / `1:08`)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 46 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.1 reverse-sync 10:54)`, `QG-5`: **`🟡 Awaiting 1x Table Read & Owner TTS (long/en v1.1 revalidated)`** `1,309` từ đọc / `95` câu / `10:54` · `short/en` `🟢 PASS` `153` từ đọc / `1:08`)
 
 ---
 
@@ -14,7 +14,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [`Topic-Pool.md`](../../topic-pool/Topic-Pool.md) | Owner / Biên tập | 🟢 PASS | 2026-12-12 | Ưu tiên số 01 trong series 10 video (D-215); mở Tầng 1 ngay ([D-215](../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md)) |
 | **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Owner + Biên tập (`set-editorial-direction`) | 🟢 Conditions Satisfied (`01 v1.2`) | 2026-12-12 | Đã đóng đủ mọi điều kiện `QG-1` (`QG1-CRIT-01, 03, 04, 06, 07, 09`) qua `02 v2.0 PASS`, `Q-044`/`SRC-585`, `assets/MANIFEST.md` và `PACKAGING-LOCKED` (`HG-1` `SRC-586`) |
-| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu (`build-evidence-ledger`) | 🟢 PASS | 2026-12-12 | Bản `v2.0` đồng bộ `01 v1.2`: `DIA DST-1110H-163-76`/`394-76` (`SRC-582/583`), `42` ảnh sạch bản quyền (`19` màu bảo tàng/`noBG` + `3` bảng kỹ thuật DIA + `20` `NARA`/`USAF`). Owner đã chốt Phương án C & đóng `Q-044` ([`SRC-585`](../../Sources.md)) ngày `2026-12-12` cho phép `T8` `"Technical reconstruction"` có nhãn kèm dự phòng sẵn `VA-41/26/23` |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu (`build-evidence-ledger`) | 🟢 PASS | 2026-12-12 | Bản `v2.0` đồng bộ `01 v1.2` & tái xác minh `v1.1` (`2026-12-12`): `DIA DST-1110H-163-76`/`394-76` (`SRC-582/583`), **`46` ảnh sạch** (`19` màu bảo tàng/`noBG` + `3` bảng kỹ thuật DIA + `24` `NARA`/`USAHEC`/`USAF` gồm `VA-47` `105mm M102`, `VA-48` `H-21`, `VA-49` `Cobra`, `VA-50` lô `1968`), khóa ranh giới ảnh `Lê Văn Ninh`/`VA-14`, và đóng `Q-044` ([`SRC-585`](../../Sources.md)). |
 
 ---
 
@@ -24,7 +24,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟡 Reverse-sync (`10:54` theo `05 v1.1`) | 🟡 Draft / Revalidating (`05 v1.1`: `1,309` từ / `T01..T95`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.1`: `10:54`, `23` beat) | 🟡 Awaiting 1x & TTS (`05 v1.1`: `1,309` từ / `T01..T95`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | 🟢 PASS (`05` `153` từ đọc / `05b` `T01..T12`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
@@ -42,7 +42,7 @@
 
 | Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
-| 2026-12-12 | `long/en` | `QG-5 (v1.0 PASS)` | `QG-4 / QG-5 (v1.1 DRAFT)` | Owner hiệu đính `05_SCRIPT v1.1` & `05b v1.1` (`SRC-588`: bỏ thông số/tỷ lệ thừa, đổi cửa sổ ứng viên `12:15 -> 10:54`, không retime giọng) | Đã chép bản `v1.1` và cập nhật luật; chờ đối chiếu dossier (`105mm`/`Le Van Ninh`), reverse-sync `long/04` và bàn đọc `1x` trước khi khóa lại `QG-5`. | 🟡 Revalidating |
+| 2026-12-12 | `long/en` | `QG-5 (v1.0 PASS)` | `QG-4 / QG-5 (v1.1 DRAFT)` | Owner hiệu đính `05_SCRIPT v1.1` & `05b v1.1` (`SRC-588`: bỏ thông số/tỷ lệ thừa, đổi cửa sổ ứng viên `12:15 -> 10:54`, không retime giọng) | Đã đối chiếu `02_SOURCE_DOSSIER`, tải sạch `VA-47..50` (`46` tệp `MANIFEST.md`), bỏ ảnh nhân danh `Le Van Ninh` ở `B14`, đổi `B08` -> `VA-50 (1968)`, `reverse-sync long/04 v1.1` (`🟢 PASS` `10:54`) & đạt parity `0` mismatch; chờ **bàn đọc `1x` + Owner TTS** để chốt `QG-5`. | 🟡 Awaiting 1x & TTS |
 
 ---
 
@@ -58,3 +58,4 @@
 | 2026-12-12 | `long/en` & `short/en` | Owner (`OWNER REVIEW — Director Blueprint v1.2`, `SRC-586`) phê duyệt mở `HG-1` sau `4` hiệu chỉnh trước khóa; hoàn tất đồng bộ `long/03 v1.3` + `short/03 v1.2` (`HG-1 LOCKED`, `Concept A` chính) và chạy xong Tầng 4 (`long/04` `12:15` / `23` beat; `short/04` `1:08` / `6` beat, `QG-4 🟢 PASS`) | 0 | Owner + Trợ lý | `long/03 v1.3`, `short/03 v1.2`, `long/04_STORY_ARCHITECTURE.md`, `short/04_STORY_ARCHITECTURE.md` |
 | 2026-12-12 | `long/en` & `short/en` | Hoàn tất **Tầng 5 v1.0** (`long/en` `1,371` từ đọc / `12:15` & `short/en` `153` từ đọc / `1:08`) và đồng bộ Tầng 0 lần 1 (`SRC-587`) | 0 | Trợ lý | `short/en/05_SCRIPT.md` & `short/en/05b_VOICE_PRODUCTION.md` (`🟢 PASS`), `long/en` v1.0 (`caa244b6`) |
 | 2026-12-12 | `long/en` & `AMN-13/rules` | Owner gửi bản sửa `05_SCRIPT v1.1` & `05b v1.1` (`1,309` từ / `95` câu / `10:54`, `SRC-588`); chép nội dung vào `long/en` (`🟡 Draft / Revalidating`) và cập nhật luật Tầng 0 chống tái diễn lỗi review | 0 | Owner + Trợ lý | `long/en/05_SCRIPT.md` (`v1.1`), `long/en/05b_VOICE_PRODUCTION.md` (`v1.1`), `rules/00..03`, `SRC-588` |
+| 2026-12-12 | `long/en` & `assets` | Hoàn tất tái kiểm (`REVALIDATE`) `EP-01 v1.1`: tải sạch `VA-47..50` (`105mm M102`, `H-21`, `Cobra`, `Coburg 1968`), tách `VA-14` & bỏ câu hứa ảnh `Le Van Ninh` ở `B14`, `reverse-sync long/04 v1.1` (`🟢 PASS` `10:54`), kiểm `AA-22`/`check_narration.py`/`strip_voice_tags.py` (`0` mismatch); chờ bàn đọc `1x` & Owner TTS | 0 | Trợ lý | `assets/images/VA-47..50`, `assets/MANIFEST.md`, `02_SOURCE_DOSSIER.md`, `long/04 v1.1`, `long/en/05` & `05b` |

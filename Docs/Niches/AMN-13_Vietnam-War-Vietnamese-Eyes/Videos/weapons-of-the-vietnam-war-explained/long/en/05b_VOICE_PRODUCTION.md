@@ -5,8 +5,8 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12
-- **Trạng thái:** 🟡 Draft — đồng bộ lời v1.1; chờ QG-5 revalidation và Owner TTS. 1309 đơn vị lời ước tính, 95 câu, cửa sổ 10:54 (candidate).
-- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.1`)
+- **Trạng thái:** 🟡 Draft — đã tái kiểm dossier (`VA-47..50`, bỏ ảnh nhân danh `Le Van Ninh`), `reverse-sync 04 v1.1` (`10:54`) & parity `1:1`; chờ bàn đọc `1x` có nhạc tạm và Owner TTS. `1,309` đơn vị lời, `95` câu, cửa sổ `10:54` (candidate).
+- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.1` tái xác minh `2026-12-12`)
 
 ---
 
@@ -38,7 +38,7 @@ Giữ nguyên chữ lịch sử trong phụ đề/đồ họa; phần TTS dùng 
 | M79 / M60 | M-seventy-nine / M-sixty | Nhấn vừa đủ khi reveal tên. |
 | PPSh-41 / K-50M / Z1 | P-P-Sh-forty-one / K-fifty-M / Z-One | pee-pee-esh; kay fifty em; zee one. |
 | M48 / M113 / B40 / B41 / M72 | M-forty-eight / M-one-thirteen / B-forty / B-forty-one / M-seventy-two | Tên riêng rõ, không đọc kiểu danh mục. |
-| Le Van Ninh / Bien Hoa / Hanoi / Saigon | Giữ text sạch, xác nhận với Owner | Kiểm tên Việt theo phát âm đã duyệt, nhãn có dấu. |
+| Quang Tri / Bien Hoa / Hanoi / Saigon | Quang Tri / Bien Hoa / Hanoi / Saigon | Giữ text sạch cho tên địa danh Việt theo phát âm chuẩn kênh (`Le Van Ninh` đã bỏ khỏi `B14` trong đợt tái kiểm `v1.1` trước TTS do thiếu ảnh `PD/CC`). |
 | M102 / M107 / M-46 | M-one-oh-two / M-one-oh-seven / M-forty-six | Đọc oh tự nhiên. |
 | B-52 / S-75 / SAM-2 / Duxford | B-fifty-two / S-seventy-five / SAM-two / Duxford | SAM đọc /sæm/, Duxford /ˈdʌksfərd/. |
 
@@ -94,7 +94,7 @@ Không audio tags chưa kiểm; mỗi câu một file, không retime để ép k
 | `T30` | `B07` | Narrator | American photographs repeatedly show the M-sixty machine gun in different military settings. | `T30_narrator_b07_02.mp3` |
 | `T31` | `B07` | Narrator | The Soviet-designed R-P-D appears in records of the opposing forces. | `T31_narrator_b07_03.mp3` |
 | `T32` | `B07` | Narrator | They belong to the same broad category, but each has its own history of production and adoption. | `T32_narrator_b07_04.mp3` |
-| `T33` | `B08` | Narrator | This photograph from nineteen sixty-six makes the collection much less tidy. | `T33_narrator_b08_01.mp3` |
+| `T33` | `B08` | Narrator | This photograph from nineteen sixty-eight makes the collection much less tidy. | `T33_narrator_b08_01.mp3` |
 | `T34` | `B08` | Narrator | It shows captured equipment from different origins and generations gathered in one place. | `T34_narrator_b08_02.mp3` |
 | `T35` | `B08` | Narrator | An arsenal on paper can be sorted into clean columns. | `T35_narrator_b08_03.mp3` |
 | `T36` | `B08` | Narrator | A photograph like this is a useful reminder of how complicated the historical record can be. | `T36_narrator_b08_04.mp3` |
@@ -122,8 +122,8 @@ Không audio tags chưa kiểm; mỗi câu một file, không retime để ép k
 | `T58` | `B13` | Narrator | North Vietnamese tanks became part of the picture as the war expanded. | `T58_narrator_b13_05.mp3` |
 | `T59` | `B14` | Narrator | There is a small piece of this larger history on a museum wall in Hanoi. | `T59_narrator_b14_01.mp3` |
 | `T60` | `B14` | Narrator | Two anti-tank weapons are displayed together: the B-forty and the B-forty-one. | `T60_narrator_b14_02.mp3` |
-| `T61` | `B14` | Narrator | A wartime photograph connects the latter with soldier Le Van Ninh in nineteen seventy-two. | `T61_narrator_b14_03.mp3` |
-| `T62` | `B14` | Narrator | That connection takes us from an anonymous museum object back to a person in the historical record. | `T62_narrator_b14_04.mp3` |
+| `T61` | `B14` | Narrator | Vietnamese military records place the B-forty-one in fierce fighting at Quang Tri in nineteen seventy-two. | `T61_narrator_b14_03.mp3` |
+| `T62` | `B14` | Narrator | Archival photographs of captured launchers also anchor these museum pieces in the wartime record. | `T62_narrator_b14_04.mp3` |
 | `T63` | `B15` | Narrator | American and South Vietnamese records also feature the M-seventy-two, another anti-tank weapon. | `T63_narrator_b15_01.mp3` |
 | `T64` | `B15` | Narrator | The examples belong to different forces, yet all are part of the history of armored warfare in Vietnam. | `T64_narrator_b15_02.mp3` |
 | `T65` | `B15` | Narrator | The next part of the collection takes us from vehicles to the much larger infrastructure behind an army. | `T65_narrator_b15_03.mp3` |
@@ -199,7 +199,7 @@ The collection gets broader when we move beyond individual rifles. American phot
 
 ### `B08` (`3:18 – 3:44` · `51` đơn vị lời ≈ `20.7s` · `VO avail=25.2s`)
 ```text
-This photograph from nineteen sixty-six makes the collection much less tidy. It shows captured equipment from different origins and generations gathered in one place. An arsenal on paper can be sorted into clean columns. A photograph like this is a useful reminder of how complicated the historical record can be.
+This photograph from nineteen sixty-eight makes the collection much less tidy. It shows captured equipment from different origins and generations gathered in one place. An arsenal on paper can be sorted into clean columns. A photograph like this is a useful reminder of how complicated the historical record can be.
 ```
 
 ### `B09` (`3:44 – 4:08` · `48` đơn vị lời ≈ `19.5s` · `VO avail=24s`)
@@ -229,7 +229,7 @@ Step away from the display cases and the scale of the collection changes complet
 
 ### `B14` (`6:00 – 6:30` · `62` đơn vị lời ≈ `25.1s` · `VO avail=29.5s`)
 ```text
-There is a small piece of this larger history on a museum wall in Hanoi. Two anti-tank weapons are displayed together: the B-forty and the B-forty-one. A wartime photograph connects the latter with soldier Le Van Ninh in nineteen seventy-two. That connection takes us from an anonymous museum object back to a person in the historical record.
+There is a small piece of this larger history on a museum wall in Hanoi. Two anti-tank weapons are displayed together: the B-forty and the B-forty-one. Vietnamese military records place the B-forty-one in fierce fighting at Quang Tri in nineteen seventy-two. Archival photographs of captured launchers also anchor these museum pieces in the wartime record.
 ```
 
 ### `B15` (`6:30 – 6:53` · `51` đơn vị lời ≈ `20.7s` · `VO avail=23s`)
@@ -285,4 +285,4 @@ B23 (`10:29 – 10:54`): VO=N/A.
 | Configured voice | Pending Owner TTS. |
 | Listening review | Pending; nghe cả câu riêng và mạch nối chương ở 1x. |
 
-**Bàn giao:** Đồng bộ 04, 06 và timeline theo cửa sổ mới sau bàn đọc. Không áp đặt số giây bằng cách retime voice. Kiểm câu, nhạc, ambience và điểm rơi hình trên preview; cân nhắc bỏ tiếp những câu không tạo giá trị. Chạy check_narration.py, strip_voice_tags.py, check_docs.py trong repo trước khi tái duyệt. Không tự ghi QG-5 PASS.
+**Bàn giao:** Đã đối khớp `long/04 v1.1` (`10:54`) & tái kiểm dossier/manifest (`46` tệp). Giữ nguyên quy tắc không `retime` giọng vừa timecode — sau khi Owner chạy bàn đọc `1x` có nhạc tạm & sinh audio take thật, đồng bộ `06_STORYBOARD` và `timeline.json` theo thời lượng đo thực tế rồi mới chốt `🟢 Pass (QG-5)`. Không tự ghi `QG-5 PASS`.

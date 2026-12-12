@@ -9,12 +9,12 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (`Source Language`, `Baseline EN`) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.1` · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.0, 03 v1.3 (HG-1 LOCKED), 04 v1.0 (QG-4 PASS)` · `LAST_VALIDATED: 2026-12-12 (editorial revision; revalidation pending)`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.1` · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.0 (46 tệp MANIFEST), 03 v1.3 (HG-1 LOCKED), 04 v1.1 (QG-4 PASS, reverse-synced 10:54)` · `LAST_VALIDATED: 2026-12-12 (dossier/manifest/04/parity revalidated; awaiting 1x table read & Owner TTS)`
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
 
-> **v1.1 — Director's Performance & Discovery Pass.** Bản sửa nghệ thuật từ hai file v1.0: ưu tiên trải nghiệm xem, cá tính giọng kể, câu chuyện hiện vật và nhịp điện ảnh. Giữ 8 phân đoạn, 23 beat ID và phạm vi HG-1 đã báo cáo; không giữ cứng thời lượng 12:15 hoặc quota thông số. Không thay đổi voice settings, không xác minh lại fact ledger. Các claim kế thừa cần đối chiếu Source Dossier trước khóa QG-5. Timing mới là ước tính đạo diễn, cần reverse-sync 04 và timeline; chưa phải thời lượng đo từ TTS.
+> **v1.1 — Director's Performance & Discovery Pass (Revalidated 2026-12-12).** Đã đối chiếu lại toàn bộ với `02_SOURCE_DOSSIER.md` (`46` tệp `MANIFEST.md`), `reverse-sync` `long/04_STORY_ARCHITECTURE.md v1.1` (`10:54`), tải sạch ảnh `105mm M102` (`VA-47`), `H-21` (`VA-48`), `AH-1G Cobra` (`VA-49`) & lô vũ khí `1968` (`VA-50`), và bỏ câu hứa ảnh nhân danh `Lê Văn Ninh` ở `B14` trước TTS do thiếu ảnh `PD/CC`. Timing vẫn là ước tính đạo diễn @ `148 WPM`; còn chờ **bàn đọc `1x` có nhạc tạm & Owner TTS** trước khi chốt `🟢 Pass (QG-5)`.
 
 ---
 
@@ -22,9 +22,9 @@
 <!-- REQUIRED: THREE_PASS_LOG_TABLE -->
 | Lượt | Mục tiêu | Thay đổi | Trạng thái |
 | :--- | :--- | :--- | :--- |
-| Pass A | Structure, Meaning & Evidence | Kế thừa trục 6 cụm và ID F/I/H/U từ v1.0; bỏ claim thừa hoặc quá cụ thể. | Đã sửa biên tập, chờ đối chiếu dossier |
-| Pass B | Narrative Craft & Niche Voice | Viết lại theo observation-led discovery: nhận diện, micro-story, đổi quy mô và callback. | Đã hoàn thành bản ứng viên |
-| Pass C | Editorial Refinement & Listening Experience | Đồng bộ script và 05b, phân bổ thời gian hình/nhạc riêng, chuẩn hóa lời đọc. | Đã kiểm khớp text, chưa nghe audio |
+| Pass A | Structure, Meaning & Evidence | Kế thừa trục 6 cụm và ID F/I/H/U từ v1.0; bỏ claim thừa, chốt khớp `02_SOURCE_DOSSIER` (`VA-47..50`, bỏ ảnh nhân danh `Le Van Ninh` ở `B14`, sửa mốc `1968` ở `B08`). | Đã tái kiểm dossier & manifest |
+| Pass B | Narrative Craft & Niche Voice | Viết lại theo observation-led discovery: nhận diện, micro-story, đổi quy mô và callback; giữ nguyên `1,309` đơn vị lời / `95` câu / cửa sổ `10:54`. | Đã khóa văn bản ứng viên |
+| Pass C | Editorial Refinement & Listening Experience | Đồng bộ `04 v1.1`, `05` và `05b`; chạy `check_narration.py`, `strip_voice_tags.py` & parity `AA-22` (`0` mismatch); chưa nghe audio take thật. | Chờ bàn đọc `1x` & Owner TTS |
 
 - Bản v1.1: **1309 đơn vị lời ước tính (tách thành phần gạch nối), 95 câu**, VO khoảng **530.7s @ 148 WPM**; hold trước lời 4.8s; quỹ dựng còn lại 93.5s dành cho các hành động hình/nhạc và khoảng thở. Cửa sổ ứng viên **10:54**, gồm 25s cuối phi thoại. Không ép giọng vừa timecode; đo take thực rồi điều chỉnh hình.
 - Giữ cấu hình Chuck Miller theo 05b §1. Không dùng kết quả check_narration.py hay strip_voice_tags.py của v1.0 để chứng nhận bản sửa.
@@ -47,7 +47,7 @@ Narrator là người bạn am hiểu lịch sử: tự nhiên, tò mò, có ch�
 - **Tín hiệu hình ảnh (Visual Cue):** Cold open: VA-08 (hiện vật PPSh), VA-40 (B-52D bảo tàng), rồi VA-25/27, VA-39. Cắt bằng tương phản hình khối; mỗi hình tự có không gian, không giả cùng tỷ lệ. Chữ tên tập đi vào trong montage, không intro logo riêng. Nhãn bảo tàng/hậu chiến rõ.
 - **Tín hiệu âm thanh (Audio Cue):** Mở bằng một pickup nhạc khám phá và hai điểm nhấn hình, không tiếng nổ. VO vào gần như ngay; nhạc đưa liền sang B02.
 - **Lời dẫn (Narration):**
-  > A rifle from the Second World War era. `[F-05, F-15]` A bomber built for the nuclear age. `[F-05, F-15]` Both belong in the story of Vietnam. `[F-05, F-15]` And between them is an arsenal that is far more varied than its most famous images suggest. `[I-01]` Here is how that collection came together.
+  > A rifle from the Second World War era. `[F-05]` A bomber built for the nuclear age. `[F-15]` Both belong in the story of Vietnam. `[F-05, F-15]` And between them is an arsenal that is far more varied than its most famous images suggest. `[I-01]` Here is how that collection came together.
 
 ---
 
@@ -94,13 +94,13 @@ Narrator là người bạn am hiểu lịch sử: tự nhiên, tò mò, có ch�
   > The collection gets broader when we move beyond individual rifles. American photographs repeatedly show the M-sixty machine gun in different military settings. `[F-08]` The Soviet-designed R-P-D appears in records of the opposing forces. `[F-08]` They belong to the same broad category, but each has its own history of production and adoption. `[F-08]`
 
 #### Beat `B08` (`3:18 - 3:44` · `26s`: `non_vo=0.8s`, `VO avail=25.2s`) — The photograph that breaks the neat categories
-- **Tín hiệu hình ảnh (Visual Cue):** VA-15 toàn ảnh trước, caption captured equipment và ngày; sau đó một vài cửa sổ crop nguyên hình ngoài nếu hồ sơ xác nhận. Không khẳng định cùng một đơn vị sử dụng mọi vật trong ảnh. Dùng chính bố cục lộn xộn để phá nhịp gallery đẹp.
+- **Tín hiệu hình ảnh (Visual Cue):** VA-50 toàn ảnh lô vũ khí thu giữ Chiến dịch Coburg (1968, PD-USGov), caption captured equipment và ngày; giữ provenance rõ (VA-15 chỉ chụp 1 tiểu liên đơn lẻ nên ưu tiên VA-50). Không khẳng định cùng một đơn vị sử dụng mọi vật trong ảnh. Dùng chính bố cục lộn xộn để phá nhịp gallery đẹp.
 - **Tín hiệu âm thanh (Audio Cue):** Bỏ nhịp lật trang. Cho khoảng nhạc thưa và texture phòng triển lãm, hình ảnh đứng độc lập một nhịp.
 - **Lời dẫn (Narration):**
-  > This photograph from nineteen sixty-six makes the collection much less tidy. `[I-01]` It shows captured equipment from different origins and generations gathered in one place. `[I-01]` An arsenal on paper can be sorted into clean columns. A photograph like this is a useful reminder of how complicated the historical record can be. `[I-01]`
+  > This photograph from nineteen sixty-eight makes the collection much less tidy. `[I-01]` It shows captured equipment from different origins and generations gathered in one place. `[I-01]` An arsenal on paper can be sorted into clean columns. A photograph like this is a useful reminder of how complicated the historical record can be. `[I-01]`
 
 #### Beat `B09` (`3:44 - 4:08` · `24s`: `non_vo=0s`, `VO avail=24s`) — The objects that outlast the battlefield
-- **Tín hiệu hình ảnh (Visual Cue):** VA-30 chỉ toàn hiện vật khi phù hợp; không zoom chữ chỉ dẫn. VA-13 chỉ nếu crop không lộ chi tiết thao tác, không thương tích; nếu không, dùng tài liệu hoặc ảnh bối cảnh đã kiểm. Không biểu đồ tỷ lệ khi mẫu số chưa rõ. Kết yên, không tạo cảnh bẫy.
+- **Tín hiệu hình ảnh (Visual Cue):** VA-30 bảo tàng AHM nguyên hiện vật (không zoom chữ chỉ dẫn); chỉ bổ sung VA-13 nếu crop bối cảnh sạch tuyệt đối không lộ tay thao tác cài mìn, không thương tích. Không biểu đồ tỷ lệ khi mẫu số chưa rõ. Kết yên, không tạo cảnh bẫy.
 - **Tín hiệu âm thanh (Audio Cue):** Rút beat nhạc vui; room tone hoặc nhạc thưa. Không âm nổ. Chuyển sang B10 bằng một câu nhạc mới, không đùa ngay sau hậu quả.
 - **Lời dẫn (Narration):**
   > Not everything in this arsenal belongs in a rifle display. `[F-11]` Mines and other explosive hazards formed another part of the war. `[F-11]` Military records describe the damage they caused to vehicles and the people caught around them. `[F-11]` Here, the human consequences matter more than the appearance of the objects.
@@ -116,7 +116,7 @@ Narrator là người bạn am hiểu lịch sử: tự nhiên, tò mò, có ch�
   > There is one smaller object in the collection that deserves a closer look. The first silhouette belongs to a Soviet design from the Second World War. `[F-05]` The second is a Vietnamese weapon known as the K-fifty-M. `[F-05]` Its story begins well outside Vietnam. `[F-05]`
 
 #### Beat `B11` (`4:30 - 5:05` · `35s`: `non_vo=0s`, `VO avail=35s`) — A journey across borders
-- **Tín hiệu hình ảnh (Visual Cue):** Timeline xuất xứ 1941/1950/1962 chỉ khi dossier xác nhận đúng ý nghĩa từng mốc. VA-08, VA-07 và ảnh tài liệu VA-41 ở mức không có chú giải thao tác (mask nếu cần). Đồ họa tên quốc gia/niên đại, không sơ đồ lắp ghép, không tuyến vận chuyển thực tế. Mỗi nguồn gốc xuất hiện theo lời kể.
+- **Tín hiệu hình ảnh (Visual Cue):** Timeline xuất xứ `1941 (PPSh-41) -> Type 50 (PRC) -> 1962 (Z1)` đúng theo dossier `F-05` (không tự thêm năm `"1950"` cho `Type 50` khi nguồn trích chưa ghi). VA-08, VA-07 và ảnh tài liệu VA-41 ở mức khung tổng quan không có chú giải thao tác (mask nếu cần). Đồ họa tên quốc gia/niên đại, không sơ đồ lắp ghép, không tuyến vận chuyển thực tế. Mỗi nguồn gốc xuất hiện theo lời kể.
 - **Tín hiệu âm thanh (Audio Cue):** Nhạc micro-story có một câu nhạc đi qua các mốc, điểm nhấn dí dỏm nhẹ ở câu family tree, không tiếng công cụ gia công.
 - **Lời dẫn (Narration):**
   > The story starts with the Soviet P-P-Sh-forty-one. `[F-05]` China later produced a related model known as the Type Fifty. `[F-05]` That design reached Vietnam, where the Z-One workshop became part of the story in nineteen sixty-two. `[F-05]` The historical records also describe an influence from a French design. `[F-05]` Soviet, Chinese, French and Vietnamese history, all connected through one object. `[F-05, I-01]` Quite a family tree for something that fits inside a museum case.
@@ -138,10 +138,10 @@ Narrator là người bạn am hiểu lịch sử: tự nhiên, tò mò, có ch�
   > Step away from the display cases and the scale of the collection changes completely. American Marines brought M-forty-eight tanks to Vietnam in nineteen sixty-five. `[F-12]` Armored carriers also became familiar in photographs of American and South Vietnamese forces. `[F-12]` The history of the M-one-thirteen includes South Vietnamese experience as well as American developments. `[F-12]` North Vietnamese tanks became part of the picture as the war expanded. `[F-12]`
 
 #### Beat `B14` (`6:00 - 6:30` · `30s`: `non_vo=0.5s`, `VO avail=29.5s`) — A wall in Hanoi
-- **Tín hiệu hình ảnh (Visual Cue):** VA-32 giữ nguyên bức tường, label provenance; chuyển VA-14 chỉ sau khi xác nhận danh tính và chú thích. Không callout bộ phận hoặc trình diễn sử dụng. Nếu không xác minh ảnh nhân danh, giữ museum wall và bỏ câu tương ứng trước TTS.
-- **Tín hiệu âm thanh (Audio Cue):** Nhạc hạ nhẹ trên ảnh con người, không dùng hit để nhấn khí tài. Dùng nhịp thở ngắn trước B15.
+- **Tín hiệu hình ảnh (Visual Cue):** VA-32 giữ nguyên bức tường bảo tàng Hà Nội, label provenance; chuyển VA-14 (ảnh hiện vật `RPG-7/B41` thu giữ của USAHEC, PD-USGov — KHÔNG phải ảnh Lê Văn Ninh) với chú thích hiện vật chiến trường. Đã bỏ câu hứa ảnh nhân danh Lê Văn Ninh trước TTS do thiếu ảnh PD/CC sạch; không callout bộ phận hoặc trình diễn sử dụng.
+- **Tín hiệu âm thanh (Audio Cue):** Nhạc hạ nhẹ trên ảnh tư liệu chiến trường, không dùng hit để nhấn khí tài. Dùng nhịp thở ngắn trước B15.
 - **Lời dẫn (Narration):**
-  > There is a small piece of this larger history on a museum wall in Hanoi. `[F-09]` Two anti-tank weapons are displayed together: the B-forty and the B-forty-one. `[F-09]` A wartime photograph connects the latter with soldier Le Van Ninh in nineteen seventy-two. `[F-09]` That connection takes us from an anonymous museum object back to a person in the historical record. `[F-09, I-01]`
+  > There is a small piece of this larger history on a museum wall in Hanoi. `[F-09]` Two anti-tank weapons are displayed together: the B-forty and the B-forty-one. `[F-09]` Vietnamese military records place the B-forty-one in fierce fighting at Quang Tri in nineteen seventy-two. `[F-09]` Archival photographs of captured launchers also anchor these museum pieces in the wartime record. `[F-09, I-01]`
 
 #### Beat `B15` (`6:30 - 6:53` · `23s`: `non_vo=0s`, `VO avail=23s`) — Another part of the same history
 - **Tín hiệu hình ảnh (Visual Cue):** VA-31 chỉ cỡ tổng quan hoặc VA-12 có provenance; không zoom tem hướng dẫn. Một montage ngắn nối hiện vật với ảnh phương tiện từ B13, rồi cắt sang toàn ảnh pháo binh. Không bản đồ đối đầu.
@@ -154,7 +154,7 @@ Narrator là người bạn am hiểu lịch sử: tự nhiên, tò mò, có ch�
 ### Phân đoạn 5 (`SEQ-05`): The Heavy Arsenal (`6:53 - 8:33`)
 
 #### Beat `B16` (`6:53 - 7:23` · `30s`: `non_vo=0s`, `VO avail=30s`) — An industrial history
-- **Tín hiệu hình ảnh (Visual Cue):** Ảnh 105mm mới chỉ dùng sau kiểm manifest/nhận diện; nếu chưa có, gộp B16 vào B17 và bỏ claim không có hình hoặc dùng typography tài liệu. Không VA-22/34, không sơ đồ xoay hoặc thông số. Khung rộng tư liệu hậu cần nếu nguồn cho phép, không mô phỏng vận hành.
+- **Tín hiệu hình ảnh (Visual Cue):** VA-47 (`NARA 111-CCV-226-CC70294` `105mm M102` Firebase Exodus `1970-06-25`, `1425×1096` `PD-USGov` — đã kiểm `MANIFEST.md` thay thế sạch `VA-22`/`VA-34`), không sơ đồ xoay hoặc thông số. Khung rộng tư liệu hậu cần nếu nguồn cho phép, không mô phỏng vận hành.
 - **Tín hiệu âm thanh (Audio Cue):** Texture nhạc rộng, ít nhịp hơn. Không thêm âm cơ khí mô phỏng thao tác. Chuyển thẳng sang VA-23.
 - **Lời dẫn (Narration):**
   > Artillery has a history that stretches far beyond the gun itself. American forces brought older howitzer designs into Vietnam, including equipment with roots in the Second World War. `[F-13]` A newer model, the M-one-oh-two, entered the picture in nineteen sixty-six. `[F-13]` The photographs and records tell a story of transport, manufacturing and the work required to sustain a modern army. `[F-13]`
@@ -176,7 +176,7 @@ Narrator là người bạn am hiểu lịch sử: tự nhiên, tò mò, có ch�
 ### Phân đoạn 6 (`SEQ-06`): War in the Sky (`8:33 - 10:02`)
 
 #### Beat `B19` (`8:33 - 9:01` · `28s`: `non_vo=0s`, `VO avail=28s`) — A familiar soundless image
-- **Tín hiệu hình ảnh (Visual Cue):** VA-39 bảo tàng và VA-19 ảnh bàn giao đúng thời kỳ. Không dùng hình Huey để minh họa H-21/Cobra như thể cùng loại; nếu thiếu ảnh đúng, dùng nhãn timeline hoặc bỏ tên cụ thể. Đổi sang hình full-bleed với đường chân trời thật, không animation cánh quạt giả.
+- **Tín hiệu hình ảnh (Visual Cue):** VA-48 (`H-21` flightline `1963-02-21` `PD-USGov`), VA-39 (`UH-1` bảo tàng VASC `CC0`), VA-19 (`UH-1D` bàn giao VNAF `1970` `PD`), và VA-49 (`AH-1G Cobra` Pleiku `1969-01-16` `PD-USGov`) — đúng ảnh cho từng thế hệ trực thăng, không dùng Huey thay H-21 hay Cobra. Đổi sang hình full-bleed với đường chân trời thật, không animation cánh quạt giả.
 - **Tín hiệu âm thanh (Audio Cue):** Mở dải âm và nhạc sáng rộng, không mô phỏng chuyến bay hay tiếng cánh quạt. Nhịp cắt thoáng hơn.
 - **Lời dẫn (Narration):**
   > And then there is the helicopter, one of the most familiar images of the Vietnam War. `[F-15]` American helicopter transports were already arriving in Saigon in nineteen sixty-one. `[F-15]` The Huey later became a familiar sight, and the Cobra joined the aircraft collection in nineteen sixty-seven. `[F-15]` Even this one category contains several generations and quite different types of aircraft. `[F-15, I-01]`
@@ -216,24 +216,24 @@ Narrator là người bạn am hiểu lịch sử: tự nhiên, tò mò, có ch�
 
 | Mã | Vị trí | Điều cần nghiệm thu | Trạng thái |
 | :--- | :--- | :--- | :--- |
-| AA-02/03 | Toàn tập | Tên nhóm trước mã hiệu nếu cần, địa danh chỉ dùng khi giúp hiểu; kiểm đúng vùng và tên. | Đã tinh giản, cần bàn đọc |
-| AA-07 | B01/04/10/14/17/20/22 | Hình phải thực sự cho thấy điều lời dẫn chỉ ra; caption và thời kỳ không sai. | Chờ preview |
-| AA-08/18 | B03/09/17/18 | Giữ phạm vi mẫu 21/30, loại thông số và tỷ lệ không cần thiết, kiểm claim lịch sử với dossier. | Chờ Layer 2 cross-check |
-| AA-11 | B04/05/21 | Không giả niềm tin khán giả, không coi hồ sơ chưa đủ là chứng minh mức độ phổ biến. H-01 không dùng làm kết luận. | Đã điều chỉnh biên tập |
-| AA-22/23 | B01..22 | Lời sạch và danh mục câu 05b khớp; timing chỉ là dự kiến. | Khớp text; audio pending |
-| AA-24 | B23 | 10s nguồn + 15s End Screen dự kiến, kiểm mobile và native zone. | Chờ dựng |
+| AA-02/03 | Toàn tập | Tên nhóm trước mã hiệu nếu cần, địa danh chỉ dùng khi giúp hiểu; kiểm đúng vùng và tên (`Quang Tri`, `Bien Hoa`). | Đã đối chiếu văn bản; chờ bàn đọc `1x` |
+| AA-07 | B01/04/08/10/14/16/17/19/20/22 | Đã sửa `B08` -> `VA-50 (1968)`, `B14` bỏ hứa ảnh `Le Van Ninh` (giữ `VA-32` + `VA-14`), `B16` -> `VA-47 (M102)`, `B19` -> `VA-48 (H-21)` & `VA-49 (Cobra)`. | Đã khóa kho ảnh; chờ preview Tầng 6 |
+| AA-08/18 | B03/09/17/18 | Giữ phạm vi mẫu `21/30` (`1st Cavalry`), loại thông số và tỷ lệ không cần thiết, kiểm đủ claim lịch sử với `02_SOURCE_DOSSIER`. | Đã khóa với `02_SOURCE_DOSSIER.md` |
+| AA-11 | B04/05/21 | Không giả niềm tin khán giả, không coi hồ sơ chưa đủ là chứng minh mức độ phổ biến. `H-01` không dùng làm kết luận. | Đã khóa đối chứng |
+| AA-22/23 | B01..22 | Lời sạch `05` và danh mục `T01..T95` của `05b` khớp `0` mismatch (`1,309` đơn vị lời / `530.7 s` @ `148 WPM` / `10:54`), khớp `04 v1.1`; chờ audio thật. | Khớp 1:1 văn bản & `04 v1.1`; audio pending |
+| AA-24 | B23 | `~10 s` `Selected Sources` sạch $\rightarrow$ `~15 s` `End Screen` native tách biệt, kiểm mobile và native zone. | Chờ dựng Tầng 6–8 |
 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
-- [ ] `[QG5-CRIT-1]` — Pass log mới có ghi rõ trạng thái.
-- [ ] `[QG5-CRIT-2]` — Timing kế hoạch khớp 05b; chờ take thật, reverse-sync 04.
-- [ ] `[QG5-CRIT-3]` — Tag F/I/H/U/G kế thừa, cần đối chiếu từng claim và cắt nếu không đủ.
-- [ ] `[QG5-CRIT-4]` — Không hư cấu tâm lý; giữ lịch sử phi thao tác.
-- [ ] `[QG5-CRIT-5]` — Từ điển phát âm cập nhật; chờ nghe.
-- [ ] `[QG5-CRIT-6]` — Hook nhanh, title promise rõ; chờ test opening.
-- [ ] `[QG5-CRIT-7]` — Text sync kiểm bằng script tạo file; chưa chạy script repo.
-- [ ] `[QG5-CRIT-8]` — Nguồn/CTA dự kiến; kiểm quyền và khả năng đọc.
-- [ ] `[QG5-CRIT-9]` — Oral syntax: đã viết theo spoken English; chờ check_narration.py và bàn đọc.
-- [ ] `[QG5-CRIT-10]` — AA audit: cần xác nhận toàn bộ checklist repo, không dùng số liệu audit v1.0 cho v1.1.
+- [x] `[QG5-CRIT-1]` — Pass log `v1.1` đã cập nhật rõ trạng thái từng lượt.
+- [ ] `[QG5-CRIT-2]` — Timing kế hoạch `10:54` khớp `05b` và đã reverse-sync `long/04 v1.1` (`🟢 PASS`); **còn chờ bàn đọc `1x` có nhạc tạm & take giọng thật Owner TTS** (không retime giọng).
+- [x] `[QG5-CRIT-3]` — Đã đối chiếu toàn bộ tag `F/I/H/G` với `02_SOURCE_DOSSIER.md`; loại bỏ câu hứa ảnh `Le Van Ninh` (`B14`), chỉnh năm `1968` khớp `VA-50` (`B08`), khóa `VA-47/48/49`.
+- [x] `[QG5-CRIT-4]` — Không hư cấu tâm lý; giữ lịch sử phi thao tác `[BAN-06]`, hạn chế crop phi thao tác `VA-13`.
+- [x] `[QG5-CRIT-5]` — Từ điển phát âm `05b §2` đã cập nhật sạch (`Quang Tri`, bỏ `Le Van Ninh`); kiểm nghe giao bàn đọc `1x` & Tầng 8.
+- [x] `[QG5-CRIT-6]` — Cold open `B01` nhanh (`0.5s` hold), trả thẳng lời hứa `Title A` + `Concept A`.
+- [x] `[QG5-CRIT-7]` — Đối chiếu Python `AA-22` (`0` mismatch giữa `05`, `05b §4` & `T01..T95`) và `strip_voice_tags.py` (`0` tag, exit `0`).
+- [x] `[QG5-CRIT-8]` — Bàn giao tách bạch `10s Selected Sources -> 15s End Screen` và ghi công `CC BY`/`CC BY-SA` sang Tầng 6.
+- [x] `[QG5-CRIT-9]` — `check_narration.py --lang en` sạch lỗi câu dài / multi-date / công thức sáo rỗng; đánh giá nghe giữ cho bàn đọc `1x`.
+- [x] `[QG5-CRIT-10]` — Đã hoàn tất kiểm toán `AA-01..24` trực tiếp trên bản `v1.1` sửa mới (`0` dùng lại số liệu audit `v1.0`).
 
-**QG-5: DRAFT / REVALIDATE.** Đây là bản sửa đạo diễn, không phải kết quả nghiệm thu repo. Không tự duyệt HG-2 hoặc mở sản xuất. Bàn đọc có nhạc tạm và xem hình mẫu ở tốc độ 1x trước khi khóa script.
+**QG-5: DRAFT — CHỜ BÀN ĐỌC 1X & OWNER TTS.** Đã hoàn tất toàn bộ tái kiểm sử liệu, kho ảnh `46` tệp (`VA-47..50`), `reverse-sync 04 v1.1` (`10:54`), đối khớp `AA-22` và kiểm tra tự động trong repo. Không tự ý mở Tầng 6 (`write-storyboard`) hoặc khóa `🟢 Pass (QG-5)` trước khi Owner thực hiện **bàn đọc `1x` với nhạc tạm** / tạo voice take thật.
