@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-01` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `10–15 phút` *(không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 46 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.1 reverse-sync 10:54)`, `QG-5`: **`🟡 Awaiting 1x Table Read & Owner TTS (long/en v1.1 revalidated)`** `1,309` từ đọc / `95` câu / `10:54` · `short/en` `🟢 PASS` `153` từ đọc / `1:08`)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-1`: `🟢 Conditions Satisfied (v1.2)`, `QG-2`: `🟢 PASS (v2.0 + MANIFEST 46 tệp)`, `🔴 HG-1 / QG-3`: `🟢 PASS`, `QG-4`: `🟢 PASS (long/04 v1.2 reverse-sync 9:53)`, `QG-5`: **`🟡 Awaiting 1x Table Read & Owner TTS (long/en v1.2 synced)`** `1,140` từ đọc / `94` câu / `9:53` · `short/en` `🟢 PASS` `153` từ đọc / `1:08`)
 
 ---
 
@@ -24,7 +24,7 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.1`: `10:54`, `23` beat) | 🟡 Awaiting 1x & TTS (`05 v1.1`: `1,309` từ / `T01..T95`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟢 PASS (`03 v1.3`, `SRC-586`) | 🟢 PASS (`04 v1.2`: `9:53`, `23` beat) | 🟡 Awaiting 1x & TTS (`05 v1.2`: `1,140` từ / `T01..T94`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟢 PASS (`03 v1.2`, `SRC-586`) | 🟢 PASS (`04`: `1:08`, `6` beat) | 🟢 PASS (`05` `153` từ đọc / `05b` `T01..T12`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
@@ -42,7 +42,7 @@
 
 | Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
-| 2026-12-12 | `long/en` | `QG-5 (v1.0 PASS)` | `QG-4 / QG-5 (v1.1 DRAFT)` | Owner hiệu đính `05_SCRIPT v1.1` & `05b v1.1` (`SRC-588`: bỏ thông số/tỷ lệ thừa, đổi cửa sổ ứng viên `12:15 -> 10:54`, không retime giọng) | Đã đối chiếu `02_SOURCE_DOSSIER`, tải sạch `VA-47..50` (`46` tệp `MANIFEST.md`), bỏ ảnh nhân danh `Le Van Ninh` ở `B14`, đổi `B08` -> `VA-50 (1968)`, `reverse-sync long/04 v1.1` (`🟢 PASS` `10:54`) & đạt parity `0` mismatch; chờ **bàn đọc `1x` + Owner TTS** để chốt `QG-5`. | 🟡 Awaiting 1x & TTS |
+| 2026-12-12 | `long/en` | `QG-5 (v1.1 DRAFT)` | `QG-4 / QG-5 (v1.2 DRAFT)` | Owner gửi `05_SCRIPT v1.2` & `VO_HANDOFF v1.2` (`SRC-589`: `1,140` từ / `94` câu / `9:53`, khôi phục chi tiết kể chuyện, `B21` thành cầu nhạc ngắn `16s`) | Đã kiểm chứng cứ chi tiết khôi phục với `02`, nhập `VO_HANDOFF` vào `05b` (`T01..T94`), `reverse-sync 04 v1.2` (`🟢 PASS` `9:53`), chạy `check_narration.py` & parity `0` mismatch; chờ bàn đọc `1x` & Owner TTS. | 🟡 Awaiting 1x & TTS |
 
 ---
 
@@ -59,3 +59,4 @@
 | 2026-12-12 | `long/en` & `short/en` | Hoàn tất **Tầng 5 v1.0** (`long/en` `1,371` từ đọc / `12:15` & `short/en` `153` từ đọc / `1:08`) và đồng bộ Tầng 0 lần 1 (`SRC-587`) | 0 | Trợ lý | `short/en/05_SCRIPT.md` & `short/en/05b_VOICE_PRODUCTION.md` (`🟢 PASS`), `long/en` v1.0 (`caa244b6`) |
 | 2026-12-12 | `long/en` & `AMN-13/rules` | Owner gửi bản sửa `05_SCRIPT v1.1` & `05b v1.1` (`1,309` từ / `95` câu / `10:54`, `SRC-588`); chép nội dung vào `long/en` (`🟡 Draft / Revalidating`) và cập nhật luật Tầng 0 chống tái diễn lỗi review | 0 | Owner + Trợ lý | `long/en/05_SCRIPT.md` (`v1.1`), `long/en/05b_VOICE_PRODUCTION.md` (`v1.1`), `rules/00..03`, `SRC-588` |
 | 2026-12-12 | `long/en` & `assets` | Hoàn tất tái kiểm (`REVALIDATE`) `EP-01 v1.1`: tải sạch `VA-47..50` (`105mm M102`, `H-21`, `Cobra`, `Coburg 1968`), tách `VA-14` & bỏ câu hứa ảnh `Le Van Ninh` ở `B14`, `reverse-sync long/04 v1.1` (`🟢 PASS` `10:54`), kiểm `AA-22`/`check_narration.py`/`strip_voice_tags.py` (`0` mismatch); chờ bàn đọc `1x` & Owner TTS | 0 | Trợ lý | `assets/images/VA-47..50`, `assets/MANIFEST.md`, `02_SOURCE_DOSSIER.md`, `long/04 v1.1`, `long/en/05` & `05b` |
+| 2026-12-12 | `long/en` | Tích hợp `05_SCRIPT v1.2` & `VO_HANDOFF v1.2` (`SRC-589`: `1,140` từ / `94` câu / `9:53`), kiểm chứng cứ các chi tiết khôi phục với `02`, nhập `T01..T94` vào `05b`, `reverse-sync long/04 v1.2` (`🟢 PASS` `9:53`), chạy `AA-22` parity & `check_narration.py` (`0` mismatch) | 0 | Owner + Trợ lý | `long/en/05_SCRIPT.md` (`v1.2`), `long/en/05b_VOICE_PRODUCTION.md` (`T01..T94`), `long/04_STORY_ARCHITECTURE.md` (`v1.2`), `SRC-589` |
