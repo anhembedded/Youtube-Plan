@@ -63,18 +63,25 @@ Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc
 
 ---
 
-## 4. Khối Chữ Gửi TTS theo Beat + Chỉ dẫn Giọng & Âm thanh nền (`AA-22`)
+## 4. Khối TTS Từng Câu theo Beat — `Eleven v4` Audio Tags (`D-212` · `T01..Tnn` · `AA-22`)
 
-*(Đặt `Chỉ dẫn giọng AI / Diễn xuất` và `Âm thanh nền đi kèm` ngay trên mỗi khối `` ```text `` để đạo diễn & AI tham khảo; không dán các dòng ghi chú này vào đầu vào TTS. Nếu chỉ dùng văn bản sạch thì bỏ `[ ]` trong khung và kiểm `--allow=""`; nếu dùng `Eleven v4` thì chỉ dùng tag thuộc allowlist đã khai báo ở `§3`.)*
+*(Theo `D-212`, mỗi câu `T01..Tnn` phải có **1 khung `` ```text `` riêng** xếp dưới tiêu đề Beat để copy gen đúng `1` tệp `.mp3` mỗi câu và chèn khoảng nghỉ dễ dàng trên timeline — **không** gộp nhiều câu vào chung 1 khung text trừ video trước `D-212`. Đặt `Chỉ dẫn giọng AI / Diễn xuất` và `Âm thanh nền đi kèm` ngay dưới tiêu đề Beat, ngoài khung text.)*
 
 ### `B01` (`[0:00–0:20]` · `[X]` đơn vị lời ≈ `[Y]s` · `VO avail=[Z]s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** `[Mô tả sắc thái, nhịp nhấn và chỗ nghỉ đặc thù cho beat này]`
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** `[Mô tả nhạc nền, texture/designed sound và điều cấm — VD: 0 tiếng nổ/giả băng]`
+
+**`T01`** -> `T01_<speaker>_<slug>.mp3` *(`[Chú thích sắc thái ngắn]`)*
 ```text
-[Lời thoại khớp 05_SCRIPT.md (chữ sạch hoặc Audio Tags hợp lệ của model đã khai báo)]
+[tag] [Câu 1 khớp 1:1 với T01 trong §3b và 05_SCRIPT.md]
 ```
 
-*(Đặt beat chỉ có hình ở ngoài khối text hoặc ghi `VO=N/A`.)*
+**`T02`** -> `T02_<speaker>_<slug>.mp3` *(`[Chú thích sắc thái ngắn]`)*
+```text
+[tag] [Câu 2 khớp 1:1 với T02 trong §3b và 05_SCRIPT.md]
+```
+
+*(Đặt beat chỉ có hình ở ngoài khung text hoặc ghi `VO=N/A`.)*
 
 ## 5. Thời lượng & Trạng thái Nghe (`AA-23`)
 
