@@ -1,27 +1,27 @@
-# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape — Bản dài 16:9)
+# 06b — Bản Thiết kế Âm thanh & Nhạc nền (Audio Design & Soundscape — Bản dài 16:9 `v2.0`)
 
 <!-- SCHEMA: AUDIO_DESIGN_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** The Weapons of the Vietnam War Explained (`weapons-of-the-vietnam-war-explained`)
 - **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (9:53 / 593 s)` · Ngôn ngữ nguồn: Tiếng Anh (`Track EN`, `Chuck Miller`, `Eleven v4`, `94/94` tệp `D-212` đã đo kiểm `433.28 s` thoại thô). Thực hiện đúng ý đồ nghe tại [`long/03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md) Module 5 (`HG-1 LOCKED`, `SRC-586`) & [`03_STYLE_GUIDE.md` §3](../../../../rules/03_STYLE_GUIDE.md#3-hướng-triển-khai-âm-thanh-theo-định-dạng-audio-direction-v3).
+- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:46 / 526 s)` · Ngôn ngữ nguồn: Tiếng Anh (`Track EN`, `Chuck Miller`, `Eleven v4`, `94/94` tệp `D-212` = `433.28 s` thoại thô). Cập nhật theo **`DIRECTOR REVIEW — Layer 6 Creative Revision`** (`2026-12-12`): chuyển trọng tâm âm nhạc từ tài liệu quân sự trầm buồn sang **Historical Adventure & Discovery**, rút bỏ `67 s` khoảng trống độn thừa và thiết kế bộ nhạc mới **`BGM-23..26`** kèm âm thiết kế **`SFX-51..52`** phục vụ riêng 6 sắc thái chương.
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Cổng chất lượng:** `QG-6` (đồng hành cùng [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md))
-- **Trạng thái:** 🟢 Pass (QG-6) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
+- **Cổng chất lượng:** `QG-6` (đồng hành cùng [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) `v2.0`)
+- **Trạng thái:** 🟢 Pass (QG-6 · v2.0 kèm Spec tạo mới + Fallback kho cho `BGM-23..26` & `SFX-51..52`) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
 ---
 
-## 1. Ý đồ Nghe và Diễn tiến Âm thanh
+## 1. Ý đồ Nghe và Đánh giá lại Kho Nhạc Hiện có (`Director Review` Response)
 
-- **Bản sắc và mạch (`Blueprint Module 5`):** Trải nghiệm nghe mang sắc thái **một buổi tham quan bảo tàng & kho lưu trữ có người bạn am hiểu sử học dẫn chuyện** (*Illustrated Curiosity*, không gồng giọng trailer và không dùng nhạc bi tráng ca ngợi hỏa lực). Thay vì chạy 1 loop duy nhất cả 10 phút hay 6 bài rời rạc, tập dùng **một gia đình motif piano–cello chủ đạo gồm 4 biến thể (`BGM-02` → `BGM-03` → `BGM-04` → `BGM-05`)** làm sợi chỉ khám phá từ `Opening` qua `Infantry`, `Beyond`, `K-50M`, `War in the Sky`, rồi quay lại **`BGM-02` + `BGM-11`** ở phần kết; riêng hai chặng cần hạ nhiệt/trọng lượng vật chất (`B09` hậu quả mìn dùng `BGM-10` pad tĩnh trầm, `SEQ-04–05` Armor & Heavy Arsenal dùng `BGM-19` dây trầm tĩnh lặng) thay đổi sắc thái theo chức năng câu chuyện.
-- **Cách dùng:** Nhạc và SFX chỉ đổi khi **câu chuyện đổi không gian hoặc điểm nhìn** (`Museum Curiosity` → `Sober Reality` → `International Provenance Micro-story` → `Industrial Armor/Artillery Scale` → `Airspace Horizon` → `Collection Callback`). Tuyệt đối tránh lặp `stinger` mỗi khi hiện tên vũ khí và không chèn tiếng kim loại lên từng hiện vật.
-- **Nguồn (`D-100`, `D-142`):** **100% lớp `BGM` và `SFX/Ambience` là âm thanh thiết kế sẵn từ kho nội bộ đã đăng ký tại `Docs/Resources/Audio/`**, hoàn toàn **không** sử dụng hay giả mạo băng thu âm chiến trường lịch sử (mọi ảnh thời chiến và ảnh bảo tàng đều im tiếng gốc). Tuyệt đối **không** dùng tiếng súng nổ, đạn réo, cánh quạt trực thăng hay tiếng máy công xưởng mô phỏng thao tác chế tạo (`[BAN-06]`).
-- **Khoảng lặng & Nhịp thở (`Silence / Observation Holds`, phi quota):** Áp dụng đúng 4 nhịp quan sát có chủ đích của Blueprint (tất cả đều dùng `SFX-25` room tone `-36 dBFS` để liền mạch sàn tiếng, phân biệt hoàn toàn với mất tín hiệu):
-  1. `S01` (`0:00.0–0:00.5`, `0.5 s` cold-open pickup) và `S11` (`1:21.0–1:21.5`, `0.5 s` nhìn ảnh hầm `VA-04` trước lời).
-  2. `S21–S22` (`B09`, `3:25–3:47`, `~3.8 s` rải nhẹ cuối cảnh mìn `Claymore`): tắt biến thể nhịp tò mò `BGM-03`, giữ `BGM-10` tối giản `-28 dB` dưới nền room tone `-36 dBFS`.
-  3. `S23` (`B10`, `3:47.0–3:48.0`, `1.0 s` khoảng lặng chuyển giọng sang `K-50M`) & `S29` cuối (`~1.5 s` nhịp hít sâu trước khi sang thiết giáp `B13`).
-  4. `S39` (`B17`, `6:44.0–6:45.5`, `1.5 s` lặng quan sát đầu ảnh `Biên Hòa 1969` `VA-23`, cộng `~8.6 s` khoảng thở rải cuối cảnh nhìn con người bên khẩu pháo `M107`) và `S50` (`B21`, `8:53–9:01`, `~9.2 s` cầu nhạc không lời mở không gian sang hồi kết).
+- **Thẩm định lại kho nhạc cũ (`BGM-01..22`):** Kho hiện có của `AMN-13` được viết chủ yếu cho series *Strategic Hamlet* & *Vịnh Bắc Bộ* (`BGM-02..05` chậm sâu hoài niệm, `BGM-10` văn phòng đêm, `BGM-19` bi thương trầm u). Nếu giữ nguyên `BGM-19` và `BGM-02..05` làm xương sống cho tập mở đầu Trụ cột `01` (*Military Encyclopedia* — `D-215`), tổng thể sẽ bị cảm giác nặng nề đồng dạng như phim điều tra chính trị thay vì **khám phá lịch sử giàu sức sống (*Historical Adventure & Discovery*)**.
+- **Chiến lược Âm thanh 6 Sắc thái Mới:**
+  1. **Curiosity & Kinetic Discovery (`SEQ-00..01`, `0:00–1:59` + reprise `B22`):** Nhịp *pizzicato* & marimba nhẹ lôi cuốn như mở trang nhật ký khám phá (`BGM-23`, cần tạo mới), dẫn dắt nhịp cắt hình khối mở màn mà không biến thành nhạc giao tranh.
+  2. **Light Wit & Provenance Intrigue (`SEQ-02` `B06–B08` & `SEQ-03` `K-50M`, `1:59–4:28`):** Bassoon/pizzicato tinh nghịch khi bông đùa dáng `"hunting display"` của `M79` và theo dõi phả hệ *"family tree"* `K-50M` (`BGM-24`, cần tạo mới) — đối lập rõ rệt khi **rút sạch nhạc** sang `BGM-10` tối giản tại `B09` (`3:02–3:24`, hậu quả mìn).
+  3. **Industrial Scale vs. Human Reflection (`SEQ-04..05`, `4:28–6:47`):** Cello trầm kết hợp nhịp xưởng công nghiệp kiềm chế cho thiết giáp/pháo (`BGM-25`, cần tạo mới), nhưng **tước hoàn toàn tầng trầm tại `B17` (`VA-23` `Biên Hòa 1969`)** nhường `1.5 s` im lặng vào piano mộc một bè ngắm con người bên khẩu pháo khổng lồ.
+  4. **Cinematic Horizon Expansion (`SEQ-06` *War in the Sky*, `6:47–7:56`):** Dàn dây & kèn đồng xa ngân rộng mở dần theo độ cao (`BGM-26`, cần tạo mới), nở trọn vẹn trong **`8.9 s` khoảng trời không lời của `B21` (`7:47–7:56`)** rồi nối mượt vào vòng kết `BGM-23` *(tạo mới)* → `BGM-11`.
+- **Nguyên tắc Nguồn & Phi Thao tác (`D-100`, `D-142`, `[BAN-06]`):** `100%` `BGM` & `SFX` là âm thanh thiết kế sẵn (tự tạo theo `D-100`), tuyệt đối **không** dùng tiếng súng đạn, bom nổ, cánh quạt trực thăng hay tiếng kéo khóa nòng giả trên ảnh/hiện vật. Mọi khoảng lặng đều giữ `SFX-25` `-36 dBFS` liền sàn.
+- **Chỉ giữ Khoảng lặng Có Lý do (cắt `~67 s` đệm thừa, tổng chạy `8:46` / `526 s`):** Nhịp thoại thường chỉ chừa `~0.38 s` giữa câu; khoảng lặng & thở hình dài chỉ đặt tại `B04` (`0.8 s` nhìn hầm `VA-04`), `B08` (`0.8 s + 1.2 s` đống `VA-50`), `B10` (`0.8 s` so khớp silhouette `PPSh/K-50M`), `B17` (`1.5 s + 2.5 s` Biên Hòa `VA-23`), `B21` (`8.9 s` cầu nhạc bầu trời), và `B22` (`3.2 s` đọng cuối trên `VA-50`).
 
 ---
 
@@ -29,46 +29,53 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Giọng và cơ sở đo thật:** Sử dụng trọn bộ **`94/94` tệp MP3 `Chuck Miller` (`Eleven v4`)** do Owner tạo từ `05b_VOICE_PRODUCTION.md`, lưu tại `assets/audio/T01_narrator_b01_01.mp3`..`T94_narrator_b22_04.mp3` (tổng dung lượng `8.24 MiB`, kiểm giải mã `ffmpeg -xerror`: **`0` lỗi**). Tổng thời lượng thoại thô đo bằng `ffprobe`: **`433.28 s` (`7.22 m`)**, loudness thô trung bình **`-24.7 LUFS`** (`-30.7` đến `-18.1 LUFS`), True Peak tối đa **`-1.2 dBFS`**. Không cắt tốc độ hay *retime* bất kỳ file câu nào; dùng khoảng nghỉ giữa câu bằng giây (`D-212`, `0.35–0.85 s` giữa các câu trong beat và `1.0–1.5 s` tại ranh giới cảnh) để khớp chính xác tổng khung `593.00 s` (`9:53`). Nghe kiểm `1x` diễn xuất trọn tập gắn cùng `60–90 s` moving preview tại bước cuối Tầng 6 trước `QG-7` & 🔴 `HG-2`.
-- **Ducking (`pack.json` `bed_below_db` / `D-135`, `D-138`):** Giọng đọc sau normalize đạt **`-14.0 LUFS` (`pack.json` `-14.2 LUFS`)**. Giữ nhạc nền dưới giọng trong biên độ chuẩn **`12–24 dB` tương đối dưới lời** (`VO` đang nói đặt nhạc từ **`-20 dB` đến `-26 dB` dưới VO**, tức ~`-34` đến `-40 LUFS`), mở lên `-16 dB` đến `-18 dB` trong các cầu nối không lời (`B21` `S50`, `B23` `S53–S54`) để giữ đường dây liên tục mà không lấn át.
+- **Giọng và cơ sở đo thật:** Sử dụng nguyên vẹn **`94/94` tệp MP3 `Chuck Miller` (`Eleven v4`)** tại `assets/audio/T01_narrator_b01_01.mp3`..`T94_narrator_b22_04.mp3` (`433.28 s` thoại thô, `8.24 MiB`, `0` lỗi giải mã `ffmpeg`, loudness thô avg `-24.7 LUFS`, peak max `-1.2 dBFS`). Không sửa chữ hay retime giọng; sắp xếp lại khoảng nghỉ giây `D-212` từ `9:53` xuống nhịp tự nhiên **`8:46` (`526 s`)** (`433.28 s` thoại + `34.2 s` nghỉ tự nhiên giữa câu + `33.52 s` khoảng thở hình có chủ đích + `25 s` `B23`).
+- **Ducking (`pack.json` `bed_below_db` / `D-135`, `D-138`):** Lời bình chuẩn hóa **`-14.2 LUFS`**; nhạc nền tự động lùi `-19 dB` đến `-26 dB` dưới VO khi đang đọc và mở dần lên `-15 dB` đến `-18 dBFS` ở các khoảng thở hình/nhạc (`B17`, `B21`, `B22` cuối, `B23`).
 
-### Lớp 2: Nhạc nền, độ liền mạch và điểm chuyển (BGM Track & Reset Plan)
+### Lớp 2: Nhạc nền, Độ liền mạch & Bảng Phân bổ (`BGM Track & Reset Plan`)
 <!-- REQUIRED: BGM_TRACKS_TABLE -->
-| Khung thời gian / Chặng | Phân đoạn hoặc Beat | Mã & Tên bản nhạc (`BGM-nn` trong kho) | Vai trò kể chuyện | Mức âm khi không VO | Mức giảm khi có VO (dB tương đối) | Chuyển nhạc (`Transition / Reset`) |
-| :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| `0:00 - 2:10` | `SEQ-00` (`B01`) + `SEQ-01` (`B02..B05`) | **`BGM-02`** (`BGM-02_piano-cello-history-take1_75s.mp3`, loop nối mượt `48 kHz`) | Motif tò mò khám phá: piano nhẹ + cello ấm, mở nhịp nhanh gọn vào hiện vật đầu | `-20 dBFS` (RMS mục tiêu ở cầu) | `-20 dB` dưới VO | Crossfade mượt sang `BGM-03` tại đầu `B06` (`2:10`, cắt hình + đổi chương) |
-| `2:10 - 3:25` | `SEQ-02` (`B06..B08`) | **`BGM-03`** (`BGM-03_piano-cello-history-take2_75s.mp3`) | Biến thể 2 cùng motif: giữ mạch nhẹ, châm nhẹ nét hóm M79 rồi thư giãn sang ảnh hỗn độn `VA-50` | `-22 dBFS` | `-22 dB` dưới VO | Fade out êm `2.0 s` cuối `B08` (`3:23–3:25`) nhường tông nghiêm túc `B09` |
-| `3:25 - 3:47` | `SEQ-02` (`B09` — Mines & Hazards) | **`BGM-10`** (`BGM-10_office-night.mp3`, chỉ low pad nền thưa) | Hạ nhịp vui: chuyển không gian hồ sơ tĩnh trọng, tôn trọng hậu quả chiến tranh `[F-11]` | `-28 dBFS` | `-26 dB` dưới VO | Dứt mượt vào khoảng lặng `1.0 s` mở `B10` (`3:47`) |
-| `3:47 - 4:59` | `SEQ-03` (`B10..B12` — `K-50M` Micro-story) | **`BGM-04`** (`BGM-04_piano-cello-history-take3_75s.mp3`) | Biến thể 3 nhấn câu chuyện xuất xứ quốc tế; nối nhịp kể hóm *"family tree"* | `-21 dBFS` | `-22 dB` dưới VO | Rút êm cuối `S29` (`4:57–4:59`) qua L-cut trầm sang `SEQ-04` |
-| `4:59 - 7:44` | `SEQ-04` (`B13..B15`) + `SEQ-05` (`B16..B18`) | **`BGM-19`** (`BGM-19_solemn-rural-tension_take2.mp3`, bản thoáng ít đè lời) | Nền double bass/cello sâu mang sức nặng vật lý cho thiết giáp, pháo & con người Biên Hòa (`B17`) | `-22 dBFS` | `-24 dB` dưới VO | Hạ mỏng tại khoảng lặng `1.5 s` mở `S39` (`B17`); L-cut nhẹ sang `BGM-05` cuối `S42` (`7:42`) |
-| `7:44 - 9:01` | `SEQ-06` (`B19..B21` — War in the Sky & `16s` Bridge) | **`BGM-05`** (`BGM-05_piano-cello-history-take4_75s.mp3`) | Biến thể 4 rộng mở cho trực thăng & không lực; nở trọn cụm trong `9.2 s` cầu nhạc `B21` (`S50`) | `-18 dBFS` (`S50` bridge) | `-20 dB` dưới VO | Trở lại mượt motif `BGM-02` ở đầu `B22` (`9:01`) |
-| `9:01 - 9:28` | `SEQ-07` (`B22` — Collection Callback) | **`BGM-02`** (`BGM-02_piano-cello-history-take1_75s.mp3`) | Đóng vòng tròn: motif mở đầu quay lại đầy đặn, gắn kết 3 thế hệ hình ảnh | `-19 dBFS` | `-20 dB` dưới VO | Crossfade thẳng không đứt sang `BGM-11` tại `9:28` |
-| `9:28 - 9:53` | `SEQ-07` (`B23` — Selected Sources & End Screen) | **`BGM-11`** (`BGM-11_reflective-end.mp3`, `30.00 s` không trống, kết mở) | Dư âm học thuật điềm tĩnh dưới `10 s` `Selected Sources` + `15 s` `End Screen` native | `-18 dBFS` (`S53`) giảm dần | `N/A` (không VO) | Fade out mượt `3.5 s` cuối về `-inf` tại `9:53.0` |
+| Khung thời gian | Chặng / Beat | Mã bản nhạc chính (`BGM-nn`) | Dự phòng có sẵn nếu Owner chưa tạo | Vai trò kể chuyện (`Adventure & Discovery`) | Mức không VO | Mức dưới VO | Chuyển nhạc |
+| :---: | :---: | :--- | :--- | :--- | :---: | :---: | :--- |
+| `0:00 - 1:59` | `SEQ-00` (`B01`) + `SEQ-01` (`B02..B05`) | **`BGM-23`** *(cần tạo mới — Curious Kinetic Discovery)* | Fallback kho: `BGM-21a` (`68 BPM` pizzicato) | Pickup hứng khởi khớp 5 cú cắt mở đầu; giữ nhịp kể tò mò gọn xuyên suốt chương Súng Bộ binh | `-18 dBFS` | `-20 dB` | Crossfade gọn sang `BGM-24` tại `1:59` |
+| `1:59 - 3:02` | `SEQ-02` (`B06..B08` — M79, M60/RPD, Coburg) | **`BGM-24`** *(cần tạo mới — Light Wit & Detective Groove)* | Fallback kho: `BGM-03` | Nét duyên nhẹ ở cú đánh lừa thị giác `M79` & độ động đa nền tảng; fade gọn 1.5s cuối `B08` | `-20 dBFS` | `-21 dB` | Rút sạch hết cuối `B08` (`3:01`) trước `B09` |
+| `3:02 - 3:24` | `SEQ-02` (`B09` — Mìn & Hậu quả) | **`BGM-10`** (`BGM-10_office-night.mp3`, **đã có trong kho**) | — (`có sẵn`) | Low pad cực mỏng để hạ hẳn nhịp đùa, trả đúng sự trang nghiêm cho `[F-11]` | `-28 dBFS` | `-26 dB` | Dứt vào `0.8 s` lặng đầu `B10` (`3:24`) |
+| `3:24 - 4:28` | `SEQ-03` (`B10..B12` — `K-50M` Provenance Investigation) | **`BGM-24`** *(cần tạo mới — Detective Curiosity reprise)* | Fallback kho: `BGM-04` | Dẫn mạch khám phá phả hệ 4 quốc gia (`1941 -> Type 50 -> 1962 Z1 + MAT-49`) mượt mà như phim phá án | `-19 dBFS` | `-21 dB` | Rút êm `1.2 s` cuối `B12` (`4:27`) chuẩn bị cú nổ quy mô |
+| `4:28 - 6:47` | `SEQ-04` (`B13..B15`) + `SEQ-05` (`B16..B18`) | **`BGM-25`** *(cần tạo mới — Industrial Tonnage & Gravity)* | Fallback kho: `BGM-19` (`take2`) | Trọng lượng sắt thép thiết giáp & pháo binh; **cắt toàn bộ tầng bass tại `B17` (`1.5 s` im)** chừa piano/room tone cho con người Biên Hòa | `-20 dBFS` | `-23 dB` | Tilt lên trời `S42` nối **`SFX-52` + `L-cut` sang `BGM-26`** ở `6:45` |
+| `6:47 - 7:56` | `SEQ-06` (`B19..B21` — *War in the Sky*) | **`BGM-26`** *(cần tạo mới — Airborne Wonder & Horizon Swell)* | Fallback kho: `BGM-05` | Không gian rộng mở cho 3 thế hệ trực thăng & `B-52`; **nở cao trào cảm xúc ở `8.9 s` không lời của `B21`** | `-15 dBFS` (`B21`) | `-19 dB` | Giải quyết thẳng về motif mở `BGM-23` tại `7:56` |
+| `7:56 - 8:21` | `SEQ-07` (`B22` — Collection Callback) | **`BGM-23`** *(cần tạo mới — Warm Theme Reprise)* | Fallback kho: `BGM-21a` | Đóng vòng tròn hình–nhạc từ thế hệ 40s–60s–Hạt nhân sang hồi ức `VA-50` (`3.2 s` ngắm cuối) | `-18 dBFS` | `-20 dB` | Nối không đứt sang `BGM-11` lúc `8:21` |
+| `8:21 - 8:46` | `SEQ-07` (`B23` — Selected Sources & End Screen) | **`BGM-11`** (`BGM-11_reflective-end.mp3`, **đã có trong kho**) | — (`có sẵn`) | Hợp âm mở điềm tĩnh dưới `10 s` nguồn + `15 s` màn kết YouTube (`0` giọng đọc) | `-18 dBFS` -> fade | `N/A` | Fade out mượt `3.5 s` cuối về `-inf` lúc `8:46` |
 
 ### Lớp 3: Âm thanh Môi trường & Room Tone (Ambience / Room Tone Bed)
 <!-- REQUIRED: AMBIENCE_TABLE -->
 | Khung thời gian | Không gian âm thanh | Mã / Tệp âm thanh nguồn | Mức âm lượng | Vai trò kỹ thuật |
 | :---: | :--- | :--- | :---: | :--- |
-| `0:00 - 9:53` (Toàn tập, nhất là mọi nhịp lặng) | Room tone nền tĩnh phòng lưu trữ | **`SFX-25`** (`Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3`, loop liền mạch `15.48 s`) | **`-36 dBFS`** (RMS nền; tuân thủ `pack.json` giới hạn `<= -27.0 dB` offset) | Tránh rớt sàn về câm số tuyệt đối tại các khoảng nghỉ `S01`, `S11`, `S23`, `S39`, `S50` |
+| `0:00 - 8:46` | Room tone nền tĩnh phòng lưu trữ | **`SFX-25`** (`SFX-25_room-tone-quiet.mp3`, `15.48 s` loop) | **`-36 dBFS`** | Nối sàn âm liên tục qua mọi cú cắt & `1.5 s` lặng `B17` (`0` khoảng câm số) |
+| `6:45 - 7:56` | Không gian gió trời cao phi tác chiến | **`SFX-52`** *(cần tạo mới; Fallback tạm: `SFX-48`)* | **`-32 dBFS`** | L-cut từ đầu nòng pháo `S42` vươn lên trời mở rộng chiều sâu *War in the Sky* (`0` tiếng động cơ/cánh quạt giả) |
 
 ### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues — Kiểm bằng `check_stock.py`)
 <!-- REQUIRED: SFX_TABLE -->
-| Thời điểm / Cụm từ neo | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Chức năng và nguồn gốc |
+| Thời điểm | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn / Spec trong kho | Chức năng và nguồn gốc |
 | :---: | :---: | :--- | :--- | :--- |
-| `0:04` (Cú cắt mở ra B-52D) | `S02` | **`SFX-01`** (`whoosh`) | `SFX-01_whoosh-soft.mp3` (`2.00 s`, `-19 dB` + `sfx_gain_db`) | Luồng chuyển êm giữa hai kích cỡ đối lập `PPSh` → `B-52D` (âm thiết kế kho dự án, không phải tiếng động cơ bay) |
-| `0:09` (Hiện tựa `editorial-title`) | `S03` | **`SFX-12`** (`hit_low`) | `SFX-12_hit-low.mp3` (`2.00 s`, `-22 dB`) | Cú trầm đơn đánh dấu nhãn tựa tập theo chuẩn [`FX-Catalogue.md`](../../../../Channel/FX-Catalogue.md) `AMN-13` |
-| `0:58` (Mở hồ sơ điều trần 1967) | `S09` | **`SFX-28`** (`paper_rustle`) | `SFX-28_paper-rustle.mp3` (`2.08 s`, `-26 dB`) | Tiếng giấy hồ sơ khẽ khi vào chứng cứ điều trần Quốc hội Mỹ `1967` (chỉ chấm 1 lần, không lặp mọi ảnh) |
-| `2:15` (Hiện tên `M79` sau câu đùa nhẹ) | `S15` | **`SFX-04`** (`tick`) | `SFX-04_tick-card.mp3` (`0.69 s`, `-22 dB`) | Tiếng lật thẻ bảo tàng rất khẽ đúng điểm reveal tên `M79 Grenade Launcher` |
-| `2:59` (Cắt vào đống khí tài `VA-50`) | `S19` | **`SFX-48`** (`focus_breath`) | `SFX-48_focus-breath.mp3` (`2.00 s`, `-30 dB`) | Hơi không gian trầm khi phá nhịp gallery sạch để nhìn bức ảnh chiến trường hỗn độn `1968` |
-| `4:09` / `4:19` (Mở mốc `1941 -> 1962`) | `S25`, `S26` | **`SFX-04`** (`tick`) | `SFX-04_tick-card.mp3` (`-24 dB` hạ thêm trong mix) | Hai điểm chạm nhẹ đánh dấu hai cột mốc chính trên timeline xuất xứ `K-50M` (âm thiết kế, không có âm gia công) |
-| `4:40` (Lật vào trang báo cáo `DIA 394`) | `S28` | **`SFX-28`** (`paper_rustle`) | `SFX-28_paper-rustle.mp3` (`-26 dB`) | Điểm chạm văn kiện giải mật `1983` `DIA DST-1110H-394-76` |
-| `6:44` (`1.5 s` quan sát Biên Hòa `VA-23`) | `S39` | **`SFX-48`** (`focus_breath`) + `Khoảng lặng` | `SFX-48_focus-breath.mp3` (`-30 dB`) + `SFX-25` (`-36 dBFS`) | Mở không gian tĩnh trước lời `"Bien Hoa, nineteen sixty-nine"`, nhường mắt nhìn con người bên khẩu pháo `M107` |
-| `9:28` (Chuyển sang thẻ `Selected Sources`) | `S53` | **`SFX-05`** (`card`) | `SFX-05_card-close.mp3` (`3.20 s`, giảm về `-22 dB` trong mix) | Hợp âm piano/cello trầm khép phần nội dung, bàn giao êm sang `BGM-11` (`10 s Sources` → `15 s End Screen`) |
+| `0:00–0:15` | `S01, S02, S03` | **`SFX-51`** *(cần tạo mới; Fallback: `SFX-04`)* + **`SFX-12`** | Spec mới (tạo mới: tiếng gạt ống kính máy ảnh/chiếu slide lưu trữ) + `SFX-12_hit-low.mp3` | Cắt nhịp kinetic `S01->S02->S03` theo hình khối & chốt tựa `editorial-title` bằng cú trầm `SFX-12` (`-22 dB`) |
+| `0:55` | `S09` | **`SFX-28`** (`paper_rustle`) | `SFX-28_paper-rustle.mp3` (`-26 dB`) | Một nhịp chạm giấy hồ sơ khi hiện bằng chứng `21 / 30` (điều trần 1967) |
+| `2:03` | `S15` | **`SFX-04`** (`tick`) | `SFX-04_tick-card.mp3` (`-24 dB`) | Điểm bật tên dí dỏm `M79` sau cú nhá báng gỗ *"hunting display"* |
+| `2:40` | `S19` | **`SFX-48`** (`focus_breath`) | `SFX-48_focus-breath.mp3` (`-30 dB`) | Hơi không gian khi bức ảnh chiến trường hỗn độn `VA-50` phá nhịp *Field Guide* |
+| `3:42–4:05` | `S25, S26` | **`SFX-51`** *(cần tạo mới; Fallback: `SFX-04`)* + **`SFX-28`** | Spec mới + `SFX-28_paper-rustle.mp3` | Tiếng đặt từng lớp hồ sơ vật lý `1941 -> Type 50 -> 1962 / MAT-49` lên bàn lưu trữ |
+| `4:10` | `S28` | **`SFX-28`** (`paper_rustle`) + **`SFX-48`** | Có sẵn trong kho | Đưa trang báo cáo `DIA DST-1110H-394-76` vào vùng rọi `Spotlight` |
+| `5:59` | `S39` | **`SFX-48`** (`focus_breath`) + `Khoảng lặng` | `SFX-48_focus-breath.mp3` (`-30 dB`) + `SFX-25` | Khoảnh khắc tĩnh `1.5 s` mở ảnh `Biên Hòa 1969` (`VA-23`) |
+| `8:21` | `S53` | **`SFX-05`** (`card`) | `SFX-05_card-close.mp3` (`-22 dB`) | Chạm hợp âm kết mở bảng `Selected Sources` |
 
-### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create`)
-| Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết để tạo mới | Trạng thái |
-| :---: | :---: | :---: | :--- | :---: |
-| `[Không có — 100% dùng kho có sẵn]` | — | — | Toàn bộ `BGM-02, 03, 04, 05, 10, 11, 19` và `SFX-01, 04, 05, 12, 25, 28, 48` đã có sẵn tại `Docs/Resources/Audio/`. | 🟢 Đủ `100%` trong kho |
+### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create` — Theo D-100 / D-039)
+*(Giữ trọn đường dẫn dự phòng từ kho cũ để không chặn Tầng 6–7; Owner tạo `6` tệp dưới đây bằng AI trước khi ghép Tầng 8 để đạt trọn chất **Historical Adventure & Discovery** theo `Director Review`)*:
+
+| Mã dự kiến | Shot (`Sxx`) | Độ dài | Thông số & Prompt đầy đủ để tạo mới (Copy & Paste theo `D-100`) | Fallback tạm trong kho | Trạng thái |
+| :--- | :---: | :---: | :--- | :--- | :---: |
+| **`BGM-23`** | `S01–S14`, `S51–S52` | `90–120 s` (loopable) | **96 BPM · Curious Historical Adventure:** `Warm cinematic historical discovery score, rhythmic acoustic pizzicato strings and light marimba pulse, gentle nylon guitar arpeggio, curious upbeat intellectual momentum, subtle warm cello counter-melody, museum exploration energy, no heavy battle drums, no brass fanfare, no vocals, loopable` | `BGM-21a` | 🟡 Cần tạo mới *(có fallback)* |
+| **`BGM-24`** | `S15–S20`, `S23–S29` | `90 s` (loopable) | **102 BPM · Light Wit & Archival Detective Groove:** `Clever playful historical documentary underscore, light wooden pizzicato cello, witty understated bassoon and acoustic pluck groove, curious detective investigation rhythm for archival mystery, restrained dry organic acoustics, zero drums, no cartoon stingers, no vocals, loopable` | `BGM-04` / `BGM-03` | 🟡 Cần tạo mới *(có fallback)* |
+| **`BGM-25`** | `S30–S42` | `120 s` (loopable) | **72 BPM · Industrial Weight & Calm Tension:** `Architectural documentary score evoking heavy industrial steel and scale without aggression, low bowed contrabass pulse, muted warm low brass swells, subtle sparse piano notes, measured dignified restraint, fades cleanly to solo soft piano reflection, no battle percussion, no heroic triumph, no vocals, loopable` | `BGM-19` (`take2`) | 🟡 Cần tạo mới *(có fallback)* |
+| **`BGM-26`** | `S43–S50` | `75 s` (builds tail) | **84 BPM · Airborne Wonder & Horizon Expansion:** `Expansive atmospheric documentary soundtrack lifting upward into open sky, luminous high string harmonics, warm distant French horn sustain, soft shimmering acoustic textures expanding gracefully in the final 10 seconds with wonder and breadth, non-triumphal, no jet sounds, no explosions, no vocals` | `BGM-05` | 🟡 Cần tạo mới *(có fallback)* |
+| **`SFX-51`** | `S01–S03`, `S25–S26` | `1.0 s` | **Tactile Archival Shutter / File Snap:** `Clean crisp vintage medium-format museum camera shutter and soft cardboard archival mount snap in a quiet room, subtle tactile documentary transition cut sound, dry acoustic, not metallic weapon click` | `SFX-04` | 🟡 Cần tạo mới *(có fallback)* |
+| **`SFX-52`** | `S42–S50` | `15 s` (loopable) | **High Open Horizon Air Swell:** `Soft clean high-altitude open wind air breath and subtle museum gallery horizon atmosphere, peaceful wide sky feeling, smooth and understated, zero helicopter rotor sound, zero voices` | `SFX-48` | 🟡 Cần tạo mới *(có fallback)* |
 
 ---
 
@@ -77,8 +84,6 @@
 <!-- REQUIRED: MASTERING_SPECS_TABLE -->
 | Kênh | Kế hoạch và đơn vị | Kiểm tra cần làm | Kết quả đo / nghe hiện có |
 | :--- | :--- | :--- | :--- |
-| Giọng đọc (`VO`) | Đích **`-14.0 LUFS (±1.0 LUFS)`** (integrated), True Peak **`<= -1.5 dBTP`** (`High-pass 80 Hz`, gentle de-ess, giữ sạch đầu/đuôi câu) | Rà kiểm che lời ở các cụm có từ kỹ thuật (`M14/M16`, `PPSh-41/MAT-49`, `S-75/SAM-2`), nghe thử `1x` trên bản ghép chuyển động trước `HG-2` | **Đã đo file thô `94/94`:** `433.28 s` thoại, `-30.7` đến `-18.1 LUFS` (avg `-24.7 LUFS`), peak tối đa `-1.2 dBFS`, `0` lỗi giải mã `ffmpeg`. |
-| Nhạc nền, Room tone & SFX | `BGM`: **`-20` đến `-26 dB` tương đối dưới VO** (cầu không lời `-18 dBFS`); `SFX-25`: **`-36 dBFS`**; `SFX` điểm xuyết: `-19` đến `-30 dB` (áp `EQ` lùi `1–2 kHz` 1.5 dB nếu chạm dải giọng) | Chạy `video-sound` kiểm cảnh báo `SOUND-UNDER` & `SOUND-SILENCE`, đối chiếu không tạo cảm giác băng ghi lịch sử giả | Kho `7/7` bản `BGM` (`44.1/48 kHz`) & `7/7` mã `SFX` (`48 kHz`) đã kiểm tồn tại vật lý (`ffprobe` + `check_stock.py`). |
-| Tổng thể xuất bản | **`-14.0 LUFS (±1.0 LUFS)`** integrated (`pack.json`: `-14.2 LUFS`), **True Peak `<= -1.0 dBTP`** (`pack.json`: `-2.0 dBTP`) | Tầng 8 đo chính thức file xuất cuối `.mp4/.mkv` qua `ffmpeg ebur128` + `video-review` + Owner nghe loa điện thoại tại 🔴 `HG-3` | Chờ dựng bản hoàn chỉnh ở Tầng 8 (`08_FINAL_QC.md`); phần xem trước Tầng 6 kiểm riêng trên đoạn **`60–90 s` (`3:47–5:10`, `83 s`)**. |
-
-`dB` chỉ chênh lệch hoặc độ tăng/giảm tương đối; `dBFS` chỉ mức tín hiệu số (sample/peak hoặc RMS); `dBTP` chỉ đỉnh thực liên mẫu; `LUFS` đo độ to tích phân theo khung thời gian chuẩn (`ebur128`).
+| Giọng đọc (`VO`) | Đích **`-14.2 LUFS`** (`±1.0 LU`), `Peak <= -1.5 dBTP`, giữ nguyên `94/94` tệp `D-212` tốc độ thật | Nghe kiểm `1x` toàn tập với nhạc mới ở 🔴 `HG-2` trước Tầng 8 | Đã kiểm sạch `94/94` (`433.28 s`, avg `-24.7 LUFS`, `0` lỗi giải mã) |
+| Nhạc & Hiệu ứng (`BGM/SFX`) | `BGM-23..26` *(cần tạo mới)* & `BGM-10/11` lùi `-19` đến `-26 dB` dưới VO; cầu `B21` `-15 dBFS`; `SFX-25 -36 dBFS` | So sánh tương phản giữa **tò mò (`B01/B06/B10`) -> nghiêm (`B09`) -> con người (`B17`) -> bầu trời (`B21`)** | Kho fallback đạt chuẩn `check_stock`; danh mục tạo mới ghi đủ ở §2b |
+| Tổng thể xuất bản | **`-14.0 LUFS (±1.0 LUFS)`** (`pack.json`: `-14.2 LUFS`), **`True Peak <= -1.0 dBTP`** (`-2.0 dBTP`) | Tầng 8 đo qua `video-sound` + `ffmpeg ebur128` + Owner nghe loa điện thoại 🔴 `HG-3` | Preview thử nghiệm `B10–B13` đạt stereo **`-14.6 LUFS / -1.6 dBFS TP`** |
