@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12
-- **Trạng thái:** 🟡 Draft — đã nhập `VO_HANDOFF` `v1.2`, bổ sung cấu hình ElevenLabs, từ điển `/IPA/`, chỉ dẫn diễn xuất + âm thanh nền (`§3b` chữ sạch `T01..T94`; `§4` hỗ trợ `Eleven v3` Audio Tags đã sàng sạch thẻ cấm); chờ bàn đọc `1x` với nhạc tạm và Owner TTS. `1,140` đơn vị lời, `94` câu, cửa sổ `9:53` (`~462.2s` VO @ `148 WPM`).
+- **Trạng thái:** 🟡 Draft — đã nhập `VO_HANDOFF` `v1.2`, bổ sung cấu hình **`Eleven v4` (`Chuck Miller`)**, từ điển `/IPA/`, chỉ dẫn diễn xuất + âm thanh nền (`§3b` chữ sạch `T01..T94`; `§4` hỗ trợ `Eleven v4` Audio Tags đã sàng sạch thẻ cấm); chờ bàn đọc `1x` với nhạc tạm và Owner TTS. `1,140` đơn vị lời, `94` câu, cửa sổ `9:53` (`~462.2s` VO @ `148 WPM`).
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, tái xác minh `2026-12-12`)
 
 ---
@@ -20,7 +20,7 @@
 | Thông số | Giá trị cấu hình đề xuất | Tác dụng cảm xúc & Phong cách (`EP-01` vs tài liệu điều tra) |
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / ID)** | `Chuck Miller` *(tốc độ thực tế ở tập trước của `AMN-13`: `~144–148 WPM`)* | Trầm, điềm tĩnh, thông minh nhưng không khô; hợp persona *Observation-led Discovery & Illustrated Curiosity* của Trụ cột `01`. |
-| **Engine / Model** | **`Eleven Multilingual v2`** *(khuyến nghị mặc định dùng văn bản sạch `§3b` `T01..T94`, `0` tag `[ ]`)* — hoặc **`Eleven v3`** *(dùng các khối `§4` đã gắn sẵn Audio Tags thuộc allowlist, đã loại sạch thẻ cấm `[serious]`)* | Tách rạch ròi `2` đường chạy: `§3b` sạch 100% cho `v2` / `D-212`, `§4` gắn tag hợp lệ cho `v3` (`0` nguy cơ `v2` đọc nhầm ngoặc). |
+| **Engine / Model** | **`Eleven v4`** *(model đang chọn trên UI — dùng trực tiếp `§4` có Audio Tags hợp lệ; `1 ký tự kể cả tag = 1 credit`, tối đa `10.000` ký tự/lượt theo `D-006`)* — hoặc gen từng câu sạch ở **`§3b` (`D-212` `T01..T94`, `0` tag)** để tiết kiệm credit và chỉnh/tạo lại riêng câu lỗi (`TR-11`). | Tận dụng diễn xuất tự nhiên của **`Eleven v4`** ở `§4` và giữ baseline sạch ở `§3b` (`0` nguy cơ sót/đọc nhầm thẻ cấm). |
 | **Speed (`WPM`)** | **`0.95 – 1.0`** (`148 WPM` `basis=effective`, dải chuẩn `130–155 WPM`) | Rõ từng mã vũ khí lịch sử cho khán giả quốc tế (`ESL-friendly`), thoải mái đổi nhịp ở câu ngắn và lắng sâu ở `B09`, `B17`. |
 | **Stability** | **`0.55 – 0.65`** *(mở hơn mức `0.65–0.75` của dòng chính trị căng thẳng)* | Cho phép giọng `Chuck Miller` có độ trò chuyện, lên xuống tự nhiên và nét hóm nhẹ ở `B06`/`B11`, không bị đều cứng kiểu đọc báo cáo. |
 | **Similarity Boost** | **`0.75 – 0.80`** | Giữ màu giọng thống nhất xuyên suốt `94` file câu rời (`D-212`) khi ghép lên timeline. |
@@ -56,7 +56,7 @@
 
 ## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp (`D-212`)
 
-- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py`):** `§3b` giữ nguyên `94` câu sạch `D-212` làm baseline (`0` tag cho `Multilingual v2` và đối chiếu `AA-22`); `22` khối `§4` gắn Audio Tags trực tiếp cho `Eleven v3` chỉ sử dụng whitelist hợp lệ (`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS.
+- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py` · `Eleven v4`):** `§3b` giữ nguyên `94` câu sạch `D-212` làm baseline (`0` tag cho gen từng câu sạch / đối chiếu `AA-22`); `22` khối `§4` gắn Audio Tags trực tiếp cho **`Eleven v4`** chỉ sử dụng whitelist hợp lệ (`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS. Nếu câu nào `Eleven v4` đọc chưa đạt, chỉ gen lại đúng câu đó (`TR-11`, `1` ký tự tag = `1` credit theo `D-006`).
 - **Tách khoảng lặng ngoài file thu (`D-212` / `timeline.json`):** Khoảng lặng mở beat nằm ngoài file `.mp3` câu đọc, đặt trực tiếp qua `start` trên track `voice`:
 
 | Beat | Hold trước lời | Cơ hội diễn xuất / Âm thanh nền dự kiến |
@@ -170,9 +170,9 @@
 
 ---
 
-## 4. Khối TTS theo Beat — Audio Tags trực tiếp (Eleven v3) (`AA-22`)
+## 4. Khối TTS theo Beat — Audio Tags trực tiếp (`Eleven v4`) (`AA-22`)
 
-*(Copy trực tiếp toàn bộ nội dung trong từng khung text vào Eleven v3, bao gồm Audio Tags `[ ]`. Không copy tiêu đề hay chỉ dẫn bên ngoài. Lời dẫn giữ nguyên; bỏ tag sẽ khớp danh mục `T01..T94` ở §3b. Nếu dùng Multilingual v2, sử dụng lời sạch ở §3b. Tag là chỉ dẫn thử nghiệm, cần nghe kiểm trên giọng hiện tại.)*
+*(Copy trực tiếp toàn bộ nội dung trong từng khung text vào **`Eleven v4`**, bao gồm Audio Tags `[ ]`. Không copy tiêu đề hay chỉ dẫn bên ngoài. Lời dẫn giữ nguyên; bỏ tag sẽ khớp danh mục `T01..T94` ở `§3b`. Nếu gen từng câu sạch theo `D-212`, lấy cột lời ở `§3b`. Tag tính `1` ký tự = `1` credit theo `D-006`, cần nghe kiểm trên giọng hiện tại.)*
 
 ### `B01` (`0:00–0:20` · `41` đơn vị lời ≈ `16.6s` · `VO avail=19.5s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Mở lạnh gãy gọn, đối lập sắc giữa hai thế hệ; nhấn nhẹ trước "And between them", chuyển tươi sang câu chốt "Let's start with the rifles."

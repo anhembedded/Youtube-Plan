@@ -20,7 +20,7 @@
 | Thông số | Giá trị cấu hình | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / ID)** | [Tên giọng đọc] | [Giọng kể đã duyệt] |
-| **Engine / Model & Ngôn ngữ** | [`Eleven Multilingual v2` (chữ sạch `§3b`, `0` tag) hoặc `Eleven v3` (Audio Tags `§4` thuộc allowlist)] | [Phân tách đường chạy sạch vs có tag; tránh model đọc nhầm ngoặc vuông] |
+| **Engine / Model & Ngôn ngữ** | [`Eleven v4` (chính thức theo `D-006`/`D-025`: dùng Audio Tags `§4` thuộc allowlist hoặc chữ sạch `§3b`); không dùng `<break>` SSML] | [Phân tách `§3b` sạch `D-212` vs `§4` có tag cho `Eleven v4`] |
 | **Tốc độ đọc (Speed / WPM)** | [Ví dụ: `0.95 - 1.0` (`~148 WPM`)] | Theo nhịp nghe và giọng kể đã duyệt |
 | **Stability / Similarity / Style** | [Stability `0.xx–0.xx` · Similarity `0.xx–0.xx` · Style `0.xx–0.xx` · Speaker Boost `On/Off`] | [Điều chỉnh độ mở diễn xuất vs độ ổn định giữa các file `D-212`] |
 | **Sắc thái biểu cảm** | [Theo Blueprint & tính chất tập] | [Tác dụng mong muốn, ranh giới tránh kịch tính quá đà] |
@@ -45,8 +45,8 @@ Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc
 ## 3. Quy ước Điểm dừng, Nhịp thở & Chia lớp Timeline (`SRC-153`, [`GUIDE_VOICEOVER_WRITING.md` §4.3](../guides/GUIDE_VOICEOVER_WRITING.md))
 
 - **Chuẩn gửi model đã cấu hình & Quy tắc Allowlist Tag:**
-  - Nếu dùng model đọc chữ sạch (`Eleven Multilingual v2`, TTS câu rời `D-212`), giữ `100%` khối văn bản sạch `0` tag `[ ]`; chạy `.github/scripts/strip_voice_tags.py <file> --markdown --check --allow=""`.
-  - Nếu bật Audio Tags (`Eleven v3`) cho các khối theo Beat ở mục `§4`: giữ **`§3b` (`T01..Tnn`) 100% chữ sạch làm baseline**, khai báo rõ danh sách `--allow="..."` ngay tại đây, **tuyệt đối không dùng** `<break>` SSML, `[pause x.xs]` hay `BANNED_TAGS` trong `strip_voice_tags.py` (`inhales deeply`, `sighs`, `annoyed`, `serious` — thay `[serious]` bằng `[sober]`, `[solemnly]` hoặc `[quietly]`), và kiểm đối khớp `AA-22` sau khi bóc tag `[...]` so với `§3b` và `05_SCRIPT.md`.
+  - Nếu gen từng câu sạch (`D-212` `§3b`), giữ `100%` khối văn bản sạch `0` tag `[ ]`; chạy `.github/scripts/strip_voice_tags.py <file> --markdown --check --allow=""`.
+  - Nếu bật Audio Tags (`Eleven v4`) cho các khối theo Beat ở mục `§4`: giữ **`§3b` (`T01..Tnn`) 100% chữ sạch làm baseline**, khai báo rõ danh sách `--allow="..."` ngay tại đây, **tuyệt đối không dùng** `<break>` SSML, `[pause x.xs]` hay `BANNED_TAGS` trong `strip_voice_tags.py` (`inhales deeply`, `sighs`, `annoyed`, `serious` — thay `[serious]` bằng `[sober]`, `[solemnly]` hoặc `[quietly]`), và kiểm đối khớp `AA-22` sau khi bóc tag `[...]` so với `§3b` và `05_SCRIPT.md`. Lưu ý `1` ký tự tag = `1` credit trên `Eleven v4` (`D-006`), lỗi câu nào chỉ gen lại câu đó (`TR-11`).
   - Dấu phẩy `,` / gạch ngang `—`: Ngắt nhịp ngắn giữa các vế câu (`—` sắc hơn `,`; độ dài theo ngữ cảnh giọng, không phải đồng hồ giây cứng).
   - Dấu chấm `.`: Ngắt trọn câu trần thuật.
   - Dấu ba chấm `…` / xuống dòng đôi: Tăng độ ngân, tạo khoảng thở chuyển ý.
@@ -65,7 +65,7 @@ Rà tên, địa danh, số, mã và thuật ngữ dễ nhầm. Ghi cách đọc
 
 ## 4. Khối Chữ Gửi TTS theo Beat + Chỉ dẫn Giọng & Âm thanh nền (`AA-22`)
 
-*(Đặt `Chỉ dẫn giọng AI / Diễn xuất` và `Âm thanh nền đi kèm` ngay trên mỗi khối `` ```text `` để đạo diễn & AI tham khảo; không dán các dòng ghi chú này vào đầu vào TTS. Nếu chỉ dùng văn bản sạch thì bỏ `[ ]` trong khung và kiểm `--allow=""`; nếu dùng `Eleven v3` thì chỉ dùng tag thuộc allowlist đã khai báo ở `§3`.)*
+*(Đặt `Chỉ dẫn giọng AI / Diễn xuất` và `Âm thanh nền đi kèm` ngay trên mỗi khối `` ```text `` để đạo diễn & AI tham khảo; không dán các dòng ghi chú này vào đầu vào TTS. Nếu chỉ dùng văn bản sạch thì bỏ `[ ]` trong khung và kiểm `--allow=""`; nếu dùng `Eleven v4` thì chỉ dùng tag thuộc allowlist đã khai báo ở `§3`.)*
 
 ### `B01` (`[0:00–0:20]` · `[X]` đơn vị lời ≈ `[Y]s` · `VO avail=[Z]s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** `[Mô tả sắc thái, nhịp nhấn và chỗ nghỉ đặc thù cho beat này]`
