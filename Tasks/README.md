@@ -107,4 +107,4 @@ Quy định tổ chức công việc (cấu trúc thư mục, quy tắc đặt I
 | [TASK-026](backlog/TASK-026_vidkit-orphan-sweep-after-scenes-json.md) | Dọn nhánh `scenes.json` còn trong bộ kiểm tra và các mô-đun mồ côi của vidkit. | P3 | 🔵 Backlog |
 | [TASK-027](backlog/TASK-027_amn13-ep01-art-direction.md) | Đã dựng 18 khung và trang so sánh cho EP-01 long/en; chờ Owner chọn hướng mỹ thuật. | P1 | ✅ Done (2026-12-12) |
 | [TASK-028](backlog/TASK-028_amn13-ep01-hybrid-motion-pilot.md) | Đã dựng bốn trích đoạn Vidkit và đối chiếu bảy mẫu Owner gửi. | P1 | ✅ Done (2026-12-12) |
-| [TASK-029](backlog/TASK-029_amn13-ep01-archival-footage-discovery.md) | Đã khóa `D-216`; Owner chốt dùng `13` clip sạch bản quyền (`VF-02..13`); đã nâng cấp `06 v3.0`, làm mới `54/54` khung & dựng thử `VP-038` (`Opening · Armor/Heavy · Sky`), chờ Owner duyệt để chạy `QG-7`. | P1 | 🟡 In progress |
+| [TASK-029](backlog/TASK-029_amn13-ep01-archival-footage-discovery.md) | Hoàn tất `D-216`, `BGM-23..26`/`SFX-51..52` + `T95`, sửa sạch `ERR-01..07` & **`QG-7 🟢 PASS`** (`07_REVIEW_REPORT.md`); trình Owner **`🔴 HG-2`** để dựng trọn tập Tầng 8. | P1 | ✅ Done (2026-12-13) |

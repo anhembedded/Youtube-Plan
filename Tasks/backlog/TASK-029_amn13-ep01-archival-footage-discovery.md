@@ -1,11 +1,11 @@
 # TASK-029 — AMN-13 / EP-01: Tìm kiếm & Tích hợp Footage Lịch sử tại Tầng 2 (`D-216`)
 
-**Status:** 🟡 In progress (2026-12-12)
+**Status:** ✅ Done (2026-12-13 — `D-216` tích hợp hoàn tất, `QG-7 🟢 PASS`, chuyển sang chờ Owner duyệt `🔴 HG-2` để dựng trọn bộ Tầng 8)
 **Task type:** Research + Pre-production Revalidation
 **Reasoning demand:** High — tìm, kiểm chứng hình ảnh & bản quyền đa kho lưu trữ trước khi tái cấu trúc Tầng 6.
-**Readiness:** Ready — Owner ban hành quyết định `D-216` (`SRC-591`), tạm ngừng polish FX `EP-01`.
+**Readiness:** Ready
 **Priority:** P1
-**Board:** Đã khóa luật riêng `AMN-13` (`D-216`), cắt trích `13` clip `PD-USGov` / `CC BY 3.0` (`footage.html`); Owner chốt chỉ dùng nguồn phim đã sạch bản quyền; đã nâng cấp `06 v3.0`, làm mới `54/54` khung & dựng thử Vidkit `VP-038` (`Opening · Armor/Heavy · Sky`), chờ Owner duyệt để chạy `QG-7` & dựng trọn `54` shot.
+**Board:** Đã khóa `D-216`, tích hợp `13` clip sạch quyền (`VF-02..13`), tạo `6/6` audio `48 kHz` (`BGM-23..26`, `SFX-51..52`) + `T95` outro, đồng bộ `04..06b` (`8:46 / 95/95`), dựng sạch `54/54` khung & `VP-038` và đạt **`QG-7 🟢 PASS`** ([`07_REVIEW_REPORT.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/07_REVIEW_REPORT.md)), sẵn sàng trình Owner **`🔴 HG-2`**.
 **Source:** Owner (`OWNER DECISION — AMN-13 Archival Footage Discovery`, `2026-12-12`, `SRC-591`).
 **Risk:** 🟡 — clip độ phân giải SD (`468×360`–`720×480`) phải giữ `"fit": "contain"`; tư liệu `LoC RVN`, `TTU` và phía Việt Nam thuộc diện cần xin phép bản quyền (`Tier C`).
 **Size:** M — cập nhật Tầng 0C/Channel `AMN-13`, mở lại `02`/`MANIFEST`, trích kiểm `13` clip và đánh giá lại `06` (`54` shot).
@@ -50,7 +50,7 @@ Review 54 khung `EP-01` phát hiện `assets/clips/` có `0` clip (toàn bộ `4
 - [x] 1. Ban hành [D-216](../../Docs/Decisions/D-216_amn13-mandatory-archival-footage-discovery.md), [`SRC-591`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Sources.md) và cập nhật riêng [`02_EVIDENCE_RULES.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/02_EVIDENCE_RULES.md) + [`Editorial-and-Trust.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Editorial-and-Trust.md) (`0` thay đổi `Documentary-System/common/`).
 - [x] 2. Tìm kiếm, cắt trích, kiểm giải mã `0` lỗi và xem khung từng clip vào [`assets/clips/`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/clips/) (`13` tệp `VF-02..VF-13` + `5` cuộn `AO-01..AO-05` + `3` kho `Tier C`), ghi đủ `7` trường trong [`MANIFEST.md` §2](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/MANIFEST.md#2-kiểm-kê-tư-liệu-hình-ảnh-động-vf-02vf-13--kho-ứng-viên--rule-02-footage-discovery-d-216) và [`02_SOURCE_DOSSIER.md` §7.4](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/02_SOURCE_DOSSIER.md#74-bổ-sung-kết-quả-tìm-kiếm-footage-lịch-sử-d-216-2026-12-12--tác-động-lên-storyboard--kịch-bản).
 - [x] 3. Owner duyệt danh sách footage đề xuất (*"ok vậy dùng phim có phép thui"* — chốt chỉ dùng `13` clip `PD-USGov` / `CC BY 3.0` đã sạch bản quyền tại `footage.html`, không lấy/không chờ xin phép kho `Tier C`).
-- [ ] 4. Tích hợp footage được duyệt vào `06_VISUAL_STORYBOARD.md` (đã xong `06 v3.0`, `54/54` khung & dựng thử Vidkit `VP-038_footage-pilot` `135.5 s`), chờ Owner xem bản thử mới + chốt phụ đề/nhạc để dựng trọn bộ `54` shot (`8:46`), chạy `QG-7` và trình `HG-2`.
+- [x] 4. Tích hợp footage được duyệt vào `06_VISUAL_STORYBOARD.md` (`v3.1`), `54/54` khung & dựng thử Vidkit `VP-038_footage-pilot` (`135.5 s`, đã sửa `S01/S03/S31b/S44/S47b/S49` và mix `BGM-23..26`/`SFX-51..52` + outro `T95`), hoàn tất phản biện độc lập 5 vai **`QG-7` (`🟢 PASS`)** tại [`07_REVIEW_REPORT.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/07_REVIEW_REPORT.md), sẵn sàng trình Owner **`🔴 HG-2`** để mở khóa Tầng 8 (`validate-production`).
 
 ## 4. Approach
 
@@ -70,13 +70,13 @@ Tìm qua API công khai của Wikimedia Commons (`William Foulke`, `NARA 127-R-4
 | 1 | `python .github/scripts/check_docs.py` | 0 lỗi | `check_docs.py` sạch trên toàn bộ `D-216`, `rules/`, `Channel/`, `02`, `MANIFEST`, `TRACKING`, `TASK-029` | Pass |
 | 2 | `ffprobe` & `ffmpeg -v error -i <clip> -f null -` + đọc contact sheet | 13 clip `< 50 MiB`, `dec=0`, hết slate | `13` tệp `1.05–10.90 MiB`, `dec=0`, kiểm mắt `vf_local/vf_extra/vf12_clean_start/vf05b_mid` | Pass |
 | 3 | Xác nhận của Owner trong chat | Có quyết định duyệt shortlist | Owner duyệt trang `footage.html` & chốt *"ok vậy dùng phim có phép thu"* (Phương án A) | Pass |
-| 4 | `check_stock`, `craft_signals`, `storyboard_html --check-previews`, `vidkit video-build` (`VP-038`) | Pass `06 v3.0`, dựng thử `VP-038` sạch & chạy `QG-7` | `check_stock` `0` missing, `storyboard_html` `54/54`, `VP-038` `135.5s` `DL-1..3 PASS`, chờ dựng trọn `54` shot + `QG-7` | In progress |
+| 4 | `check_stock`, `craft_signals`, `storyboard_html --check-previews`, `vidkit video-build` (`VP-038`) & `QG-7` | Pass `06 v3.1`, `VP-038` sạch & `QG-7 PASS` | `check_stock` `34` mã `0` missing, `storyboard_html` `54/54`, `VP-038` `DL-1..3 PASS`, `07_REVIEW_REPORT.md` `🟢 PASS (QG-7)` | Pass |
 
-- **Independent review:** Tầng 2 (`02_SOURCE_DOSSIER.md` + `MANIFEST.md` §2) được trình Owner kiểm trực tiếp; sau khi tích hợp lại Tầng 6, toàn bộ gói tiền kỳ đi qua phản biện độc lập 5 vai `QG-7` (`review-preproduction`) trước `HG-2`.
+- **Independent review:** Tầng 2 (`02_SOURCE_DOSSIER.md` + `MANIFEST.md` §2) được trình Owner kiểm trực tiếp; gói tiền kỳ `01–06b` + `Episode-Research-Notes.md` + `54/54` preview + `VP-038` đã qua phản biện độc lập 5 vai `QG-7` (`review-preproduction`, `🟢 PASS`) và trình Owner tại `🔴 HG-2`.
 
 ## Resume
 
-- **Last verified result:** Owner đã chốt chỉ dùng phim đã sạch quyền (`VF-02..VF-13`); đã cập nhật `06_VISUAL_STORYBOARD.md` lên `v3.0` (`06b v2.1`), làm mới `54/54` khung xem trước (`storyboard_html.py` `0` lỗi thiếu file, `check_stock.py` `0` missing, `craft_signals.py` `11/12` `none`), và dựng xong pilot Vidkit `VP-038_footage-pilot` (`135.5 s`, `DL-1..3 PASS`, `3` clip `footage-opening.mp4` `4.00 MiB`, `footage-armor-heavy.mp4` `11.30 MiB`, `footage-sky.mp4` `16.86 MiB`, `-14.5`..`-14.7 LUFS`) gắn lên `acceptance.html#footage-integration`.
-- **Unchecked criteria:** AC 4 phần dựng bản `54` shot đầy đủ (`8:46`) + chạy phản biện 5 vai `QG-7` (`review-preproduction`) + trình `HG-2` (và chờ Owner chốt phụ đề A/B + có tạo `BGM-23..26` hay dùng fallback).
-- **Blocker:** Chờ Owner xem xong 3 clip `VP-038` tại `acceptance.html#footage-integration` + `06_VISUAL_STORYBOARD_review.html` và chốt phụ đề/nhạc trước khi chạy `QG-7` & dựng `54` shot.
-- **Next action:** Sau khi Owner duyệt bản xem thử tích hợp footage và chốt lựa chọn phụ đề/nhạc, mở phản biện độc lập 5 vai `QG-7` (`review-preproduction`) trên gói `06 v3.0` + `06b v2.1`, sau đó dựng trọn bộ `54` shot (`8:46`) trình `HG-2`.
+- **Last verified result:** Hoàn tất trọn vẹn `TASK-029` & `QG-7` (`🟢 PASS` tại [`long/07_REVIEW_REPORT.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/07_REVIEW_REPORT.md)): đã sửa dứt điểm toàn bộ `ERR-01..ERR-07` (`VA-01` `[BAN-06]`, `VA-28` `CC BY-SA 3.0 fr`, `[RED-04]`, `Episode-Research-Notes.md`, đồng bộ `04..06b` `8:46 / 95/95`, `S40/S49/S53/S54`, làm sạch `VF-05b` trên `opening-title.png`/`footage-opening.mp4`), tái kiểm độc lập qua subagent `83a3d1a8` xác nhận `0` lỗi mở.
+- **Unchecked criteria:** Không còn (AC 1–4 đạt 100%; `🔴 HG-2` thuộc quyền Owner ở §5 của [`07_REVIEW_REPORT.md`](../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/07_REVIEW_REPORT.md)).
+- **Blocker:** Chờ Owner phê duyệt **`🔴 HG-2`** (chọn xác nhận gói tiền kỳ & phụ đề Phương án A) trước khi dựng chính thức toàn tập `54` shot (`1080p` `8:46`) tại Tầng 8 (`validate-production`).
+- **Next action:** Sau khi Owner ký duyệt **`🔴 HG-2`**, chạy `validate-production` (dựng toàn tập `EP-01 long/en` `54` shot qua Vidkit, `review-video`, và trình kiểm phone **`🔴 HG-3`**).

@@ -37,6 +37,12 @@
     "VA-350": {
       "file": "plates/s45-cobra-card.png"
     },
+    "VA-17": {
+      "file": "../../../../assets/images/VA-17_m113-apc-vietnam.jpg"
+    },
+    "VA-317": {
+      "file": "plates/s31b-va17-inset.png"
+    },
     "VA-490": {
       "file": "plates/s49-sky-split.jpg"
     }
@@ -68,10 +74,10 @@
           "picture": "VA-08",
           "source": "Photo: National Museum of Scotland · CC0",
           "frame": {
-            "zoom": 1.0
+            "zoom": 1.22
           },
           "move": {
-            "zoom": 1.07
+            "zoom": 1.32
           }
         },
         {
@@ -128,7 +134,7 @@
           "start": 19.0,
           "end": 27.3,
           "picture": "VA-16",
-          "source": "Photo: Darryl Arizo / NARA (An Lao, 1967 · Public domain)",
+          "source": "Illustrative Photo: PFC Derryl Arizo / NARA (An Lao, Apr 1967 · PD)",
           "frame": {
             "zoom": 1.0
           },
@@ -166,7 +172,7 @@
               0.2
             ]
           },
-          "source": "Footage: U.S. Army DASPO 1040VI0787 (M113 Log Tow · PD)"
+          "source": "Footage: U.S. Army 9th Div / DASPO 1040VI0787 (Plain of Reeds, Feb 1967 · PD)"
         },
         {
           "id": "S37a",
@@ -266,7 +272,7 @@
           "start": 73.8,
           "end": 80.35,
           "picture": "VA-48",
-          "source": "Photo: SP5 Charles E. Sparrow / NARA (Feb 1963 · PD)",
+          "source": "1961 Saigon Context · U.S. Army Signal Corps (NARA, Feb 1963 · PD)",
           "frame": {
             "zoom": 1.0
           },
@@ -337,7 +343,7 @@
           "start": 104.2,
           "end": 106.9,
           "picture": "VA-20",
-          "source": "Photo: U.S. Air Force (Arc Light · Public domain)",
+          "source": "Illustrative Photo: U.S. Air Force Arc Light (Jan 1967 · Public domain)",
           "frame": {
             "zoom": 1.0
           },
@@ -362,13 +368,13 @@
           "id": "S49",
           "start": 119.25,
           "end": 126.3,
-          "picture": "VA-490",
-          "source": "Archival & Museum Sources · December 1972",
-          "frame": {
-            "zoom": 1.04
-          },
-          "move": {
-            "zoom": 1.0
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-490",
+            "dz": -0.04,
+            "source": "USAF Arc Light (Jan 1967) · SAM-2 Museum (kitmasterbloke · CC BY 2.0)",
+            "source_column": "left",
+            "source_y": 0.048
           }
         },
         {
@@ -438,6 +444,19 @@
             "source": "US National Archives 127-R-4819 (CC BY 3.0)",
             "source_y": 0.036,
             "source_column": "left"
+          }
+        },
+        {
+          "id": "ov-s31b-va17",
+          "start": 38.2,
+          "end": 42.9,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "VA-317",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "Footage: U.S. Army 9th Div / DASPO 1040VI0787 (Plain of Reeds, Feb 1967 · PD)"
           }
         },
         {

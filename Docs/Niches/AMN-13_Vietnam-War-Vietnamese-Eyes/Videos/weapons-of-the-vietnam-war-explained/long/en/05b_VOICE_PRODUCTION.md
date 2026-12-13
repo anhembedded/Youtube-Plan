@@ -6,7 +6,7 @@
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12
 - **Trạng thái:** 🟢 Measured (`95/95` tệp `T01..T95` **`Eleven v4` (`Chuck Miller`)** đã nhập về `assets/audio/` và kiểm giải mã sạch) — `1,164` đơn vị lời, `95` câu (`T01..T94` của Owner + `T95` outro `9.68 s` gen qua ElevenLabs MCP Flow `Zx5ATbivRmjaTL8FQLhV` theo Phương án 2 Owner duyệt `2026-12-13`), tổng thoại thô **`442.96 s` (`7.38 m`)**, tổng dung lượng `8.41 MiB` (`D-028`), raw loudness `-30.7` đến `-18.1 LUFS` (trung bình **`-24.7 LUFS`**), peak tối đa `-1.2 dBFS`; còn chờ nghe kiểm `1x` trên bản dựng Tầng 8 / `HG-2`.
-- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, tái xác minh `2026-12-12`)
+- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.3`, đồng bộ `8:46` / `95/95` ngày `2026-12-13`)
 
 ---
 
@@ -20,10 +20,10 @@
 | Thông số | Giá trị cấu hình đề xuất | Tác dụng cảm xúc & Phong cách (`EP-01` vs tài liệu điều tra) |
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / ID)** | `Chuck Miller` *(tốc độ thực tế ở tập trước của `AMN-13`: `~144–148 WPM`)* | Trầm, điềm tĩnh, thông minh nhưng không khô; hợp persona *Observation-led Discovery & Illustrated Curiosity* của Trụ cột `01`. |
-| **Engine / Model** | **`Eleven v4`** *(model đang chọn trên UI — dùng trực tiếp `§4` có Audio Tags hợp lệ; `1 ký tự kể cả tag = 1 credit`, tối đa `10.000` ký tự/lượt theo `D-006`)* — hoặc gen từng câu sạch ở **`§3b` (`D-212` `T01..T94`, `0` tag)** để tiết kiệm credit và chỉnh/tạo lại riêng câu lỗi (`TR-11`). | Tận dụng diễn xuất tự nhiên của **`Eleven v4`** ở `§4` và giữ baseline sạch ở `§3b` (`0` nguy cơ sót/đọc nhầm thẻ cấm). |
+| **Engine / Model** | **`Eleven v4`** *(model đang chọn trên UI — dùng trực tiếp `§4` có Audio Tags hợp lệ; `1 ký tự kể cả tag = 1 credit`, tối đa `10.000` ký tự/lượt theo `D-006`)* — hoặc gen từng câu sạch ở **`§3b` (`D-212` `T01..T95`, `0` tag)** để tiết kiệm credit và chỉnh/tạo lại riêng câu lỗi (`TR-11`). | Tận dụng diễn xuất tự nhiên của **`Eleven v4`** ở `§4` và giữ baseline sạch ở `§3b` (`0` nguy cơ sót/đọc nhầm thẻ cấm). |
 | **Speed (`WPM`)** | **`0.95 – 1.0`** (`148 WPM` `basis=effective`, dải chuẩn `130–155 WPM`) | Rõ từng mã vũ khí lịch sử cho khán giả quốc tế (`ESL-friendly`), thoải mái đổi nhịp ở câu ngắn và lắng sâu ở `B09`, `B17`. |
 | **Stability** | **`0.55 – 0.65`** *(mở hơn mức `0.65–0.75` của dòng chính trị căng thẳng)* | Cho phép giọng `Chuck Miller` có độ trò chuyện, lên xuống tự nhiên và nét hóm nhẹ ở `B06`/`B11`, không bị đều cứng kiểu đọc báo cáo. |
-| **Similarity Boost** | **`0.75 – 0.80`** | Giữ màu giọng thống nhất xuyên suốt `94` file câu rời (`D-212`) khi ghép lên timeline. |
+| **Similarity Boost** | **`0.75 – 0.80`** | Giữ màu giọng thống nhất xuyên suốt `95` file câu rời (`D-212`) khi ghép lên timeline. |
 | **Style / Exaggeration & Speaker Boost** | Style **`0.10 – 0.20`** · Speaker Boost **`On`** | Đủ ấm và có điểm nhấn quan sát ở mức thấp, không bao giờ chuyển sang kịch tính movie trailer. |
 | **Xử lý âm thanh thô & Mastering** | High-pass filter `< 80 Hz`, De-ess, giữ sạch đầu/đuôi câu không cắt cụt hơi; mix cuối `-14.0 LUFS (±1.0)` / `True Peak <= -1.0 dBFS` | Khớp [`03_STYLE_GUIDE.md` §3.2](../../../../rules/03_STYLE_GUIDE.md#32-chuẩn-kỹ-thuật-âm-thanh--nhịp-nhạckhoảng-lặng-workflow-0608-v3). |
 
@@ -40,36 +40,38 @@
 
 | Tên gốc | Dạng đọc TTS | Gợi ý đọc & `/IPA/` | Lưu ý kiểm nghe |
 | :--- | :--- | :--- | :--- |
-| M14 / M16 / AR-15 | `M-fourteen` / `M-sixteen` / `A-R-fifteen` | `em FOR-teen` / `/ˌɛm fɔːrˈtiːn/`, `ay ar FIF-teen` | Đọc tự nhiên, không nuốt âm `M` hay lướt nhanh sang `nineteen`. |
-| SKS / AK-47 / RPD | `S-K-S` / `A-K-forty-seven` / `R-P-D` | `es kay ES`, `ay kay FOR-ty SEV-en`, `ar pee DEE` | Tách chữ cái rõ ràng từng mã. |
+| M14 / M16 / AR-15 | `M-fourteen` / `M-sixteen` / `A-R-fifteen` | `em FOR-teen` (`/ˌɛm fɔːrˈtiːn/`), `em siks-TEEN` (`/ˌɛm sɪksˈtiːn/`), `ay ar FIF-teen` (`/ˌeɪ ɑːr fɪfˈtiːn/`) | Đọc tự nhiên, không nuốt âm `M` hay lướt nhanh sang `nineteen`. |
+| SKS / AK-47 / RPD | `S-K-S` / `A-K-forty-seven` / `R-P-D` | `es kay ES` (`/ˌɛs keɪ ˈɛs/`), `ay kay FOR-ty SEV-en` (`/ˌeɪ keɪ ˌfɔːrti ˈsɛvən/`), `ar pee DEE` (`/ˌɑːr piː ˈdiː/`) | Tách chữ cái rõ ràng từng mã. |
 | Kalashnikov | `Kalashnikov` | `kuh-LASH-nih-kof` (`/kəˈlæʃnɪkɒf/`) | Trọng âm âm tiết thứ 2 (`LASH`). |
-| M79 / M60 | `M-seventy-nine` / `M-sixty` | `em SEV-en-tee NYN`, `em SIKS-tee` | Nhấn nhẹ khi reveal tên `M-seventy-nine` ở `B06`. |
-| PPSh-41 / K-50M / Z1 / MAT-49 | `P-P-Sh-forty-one` / `K-fifty-M` / `Z-One` / `M-A-T-forty-nine` | `pee pee ESH`, `kay FIF-ty EM`, `zee WUN`, `em ay TEE` | Giữ `M-A-T-forty-nine` tách gọn không thành một từ `"mat"`. |
-| M48 / M113 / PT-76 / T-54 | `M-forty-eight` / `M-one-thirteen` / `P-T-seventy-six` / `T-fifty-four` | `em FOR-ty AYT`, `pee tee SEV-en-ty SIKS`, `tee FIF-ty FOR` | Nhấn rõ từng mã bọc thép/xe tăng trong nhịp liệt kê `B13`. |
-| B40 / B41 / M72 | `B-forty` / `B-forty-one` / `M-seventy-two` | `bee FOR-ty`, `bee FOR-ty WUN`, `em SEV-en-ty TOO` | Đọc như hai món trưng bày đối chiếu cạnh nhau (`B14`). |
-| Quang Tri / Bien Hoa / Hanoi / Saigon | `Quang Tri` / `Bien Hoa` / `Hanoi` / `Saigon` | `kwang TREE` (`/kwɑːŋ triː/`), `byen HWAH` (`/bjɛn hwɑː/`), `hah-NOY`, `sigh-GON` | Nghe kiểm phát âm tự nhiên không bị gãy; giữ dấu tiếng Việt trên đồ họa (`Quảng Trị`, `Biên Hòa`). *(Đã bỏ `Le Van Ninh` trước TTS do thiếu ảnh `PD/CC`.)* |
-| M102 / M107 / M-46 | `M-one-oh-two` / `M-one-oh-seven` / `M-forty-six` | `em WUN oh TOO`, `em WUN oh SEV-en`, `em FOR-ty SIKS` | Đọc `oh` tự nhiên, không vấp ở `1966` kế bên. |
-| H-21 / Huey / Cobra | `H-twenty-one` / `Huey` / `Cobra` | `aych TWEN-ty WUN`, `HYOO-ee`, `KOH-bruh` | Tách `H-twenty-one` rõ ràng trước cụm `nineteen sixty-one`. |
-| B-52 / S-75 / SAM-2 | `B-fifty-two` / `S-seventy-five` / `SAM-two` | `bee FIF-ty TOO`, `es SEV-en-ty FYV`, `SAM TOO` (`/sæm tuː/`) | Đọc `SAM` như một từ `/sæm/`, không đánh vần `S-A-M`. |
+| M79 / M60 | `M-seventy-nine` / `M-sixty` | `em SEV-en-tee NYN` (`/ˌɛm ˌsɛvənti ˈnaɪn/`), `em SIKS-tee` (`/ˌɛm ˈsɪksti/`) | Nhấn nhẹ khi reveal tên `M-seventy-nine` ở `B06`. |
+| PPSh-41 / K-50M / Z1 / MAT-49 | `P-P-Sh-forty-one` / `K-fifty-M` / `Z-One` / `M-A-T-forty-nine` | `pee pee ESH` (`/ˌpiː piː ˈɛʃ/`), `kay FIF-ty EM` (`/ˌkeɪ ˈfɪfti ɛm/`), `zee WUN` (`/ˌziː ˈwʌn/`), `em ay TEE FOR-ty NYN` (`/ˌɛm eɪ ˈtiː ˌfɔːrti ˈnaɪn/`) | Giữ `M-A-T-forty-nine` tách gọn không thành một từ `"mat"`. |
+| M48 / M113 / PT-76 / T-54 | `M-forty-eight` / `M-one-thirteen` / `P-T-seventy-six` / `T-fifty-four` | `em FOR-ty AYT` (`/ˌɛm ˌfɔːrti ˈeɪt/`), `em WUN thur-TEEN` (`/ˌɛm wʌn θɜːrˈtiːn/`), `pee tee SEV-en-ty SIKS` (`/ˌpiː tiː ˌsɛvənti ˈsɪks/`), `tee FIF-ty FOR` (`/ˌtiː ˌfɪfti ˈfɔːr/`) | Nhấn rõ từng mã bọc thép/xe tăng trong nhịp liệt kê `B13`. |
+| B40 / B41 / M72 | `B-forty` / `B-forty-one` / `M-seventy-two` | `bee FOR-ty` (`/ˌbiː ˈfɔːrti/`), `bee FOR-ty WUN` (`/ˌbiː ˌfɔːrti ˈwʌn/`), `em SEV-en-ty TOO` (`/ˌɛm ˌsɛvənti ˈtuː/`) | Đọc như hai món trưng bày đối chiếu cạnh nhau (`B14`). |
+| Quang Tri / Bien Hoa / Hanoi / Saigon | `Quang Tri` / `Bien Hoa` / `Hanoi` / `Saigon` | `kwang TREE` (`/kwɑːŋ triː/`), `byen HWAH` (`/bjɛn hwɑː/`), `hah-NOY` (`/hæˈnɔɪ/`), `sigh-GON` (`/saɪˈɡɒn/`) | Nghe kiểm phát âm tự nhiên không bị gãy; giữ dấu tiếng Việt trên đồ họa (`Quảng Trị`, `Biên Hòa`). *(Đã bỏ `Le Van Ninh` trước TTS do thiếu ảnh `PD/CC`.)* |
+| M102 / M107 / M-46 | `M-one-oh-two` / `M-one-oh-seven` / `M-forty-six` | `em WUN oh TOO` (`/ˌɛm wʌn oʊ ˈtuː/`), `em WUN oh SEV-en` (`/ˌɛm wʌn oʊ ˈsɛvən/`), `em FOR-ty SIKS` (`/ˌɛm ˌfɔːrti ˈsɪks/`) | Đọc `oh` tự nhiên, không vấp ở `1966` kế bên. |
+| H-21 / Huey / Cobra | `H-twenty-one` / `Huey` / `Cobra` | `aych TWEN-ty WUN` (`/ˌeɪtʃ ˌtwɛnti ˈwʌn/`), `HYOO-ee` (`/ˈhjuːi/`), `KOH-bruh` (`/ˈkoʊbrə/`) | Tách `H-twenty-one` rõ ràng trước cụm `nineteen sixty-one`. |
+| B-52 / S-75 / SAM-2 | `B-fifty-two` / `S-seventy-five` / `SAM-two` | `bee FIF-ty TOO` (`/ˌbiː ˌfɪfti ˈtuː/`), `es SEV-en-ty FYV` (`/ˌɛs ˌsɛvənti ˈfaɪv/`), `SAM TOO` (`/sæm tuː/`) | Đọc `SAM` như một từ `/sæm/`, không đánh vần `S-A-M`. |
 
 ---
 
 ## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp (`D-212`)
 
-- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py` · `Eleven v4`):** `§3b` giữ nguyên `94` câu sạch `D-212` làm baseline (`0` tag cho gen từng câu sạch / đối chiếu `AA-22`); `94` khung câu rời `§4` (`T01..T94` chia theo beat `B01..B22`) gắn Audio Tags trực tiếp cho **`Eleven v4`** chỉ sử dụng whitelist hợp lệ (`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS. Nếu câu nào `Eleven v4` đọc chưa đạt, chỉ gen lại đúng câu đó (`TR-11`, `1` ký tự tag = `1` credit theo `D-006`).
+- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py` · `Eleven v4`):** `§3b` giữ nguyên `95` câu sạch `D-212` làm baseline (`0` tag cho gen từng câu sạch / đối chiếu `AA-22`); `95` khung câu rời `§4` (`T01..T95` chia theo beat `B01..B23`) gắn Audio Tags trực tiếp cho **`Eleven v4`** chỉ sử dụng whitelist hợp lệ (`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS. Nếu câu nào `Eleven v4` đọc chưa đạt, chỉ gen lại đúng câu đó (`TR-11`, `1` ký tự tag = `1` credit theo `D-006`).
 - **Tách khoảng lặng ngoài file thu (`D-212` / `timeline.json`):** Khoảng lặng mở beat nằm ngoài file `.mp3` câu đọc, đặt trực tiếp qua `start` trên track `voice`:
 
-| Beat | Hold trước lời | Cơ hội diễn xuất / Âm thanh nền dự kiến |
+| Beat | Hold trước lời / Thở hình | Cơ hội diễn xuất / Âm thanh nền dự kiến |
 | :--- | :---: | :--- |
-| `B01` | `0.5 s` | Mở bằng pickup nhạc khám phá + 2 điểm nhấn hình (`0` tiếng nổ). VO vào gần như ngay; nhạc nối sang `B02`. |
-| `B04` | `0.5 s` | Match cut từ tủ kính sang ảnh tư liệu `VA-04`; nhạc đổi màu nhẹ, không reset cả bài. |
-| `B08` | `0.8 s` | Dừng nhịp lật trang; giữ nhạc thưa + texture phòng triển lãm nhẹ (`-36 dB`) trên lô `VA-50`, để ảnh tự đứng. |
-| `B10` | `1.0 s` | Motif mới thưa, có khoảng nhìn so sánh `VA-08` vs `VA-07/41`; không stinger giật gân. |
-| `B14` | `0.5 s` | Nhạc hạ nhẹ trên `VA-32` -> `VA-14`, không dùng hit để nhấn khí tài; nhịp thở ngắn trước `B15`. |
-| `B17` | `1.5 s` | Khoảng lặng quan sát bức ảnh Biên Hòa `1969` (`VA-23`); nhạc thưa + ambience trung tính (`0` giả âm hiện trường). |
+| `B01` | `0.40 s` pickup + `1.24 s` chuyển tủ | Mở bằng pickup nhạc khám phá `BGM-23` + `SFX-51` (`0` tiếng nổ). VO vào gần như ngay; nhạc nối sang `B02`. |
+| `B04` | `0.80 s` nhìn ảnh hầm `VA-04` | Match cut từ tủ kính sang ảnh tư liệu `VA-04`; nhạc giữ sắc trầm vừa, không reset cả bài. |
+| `B08` | `0.80 s` + `0.94 s` ngắm `VA-50` | Dừng nhịp lật trang; giữ nhạc thưa `BGM-24` + `SFX-48` (`-30 dB`) trên lô `VA-50`, để ảnh tự đứng. |
+| `B10` | `0.80 s` match-silhouette | `VA-08` vs `VA-07` trên bàn hồ sơ giấy `VP-037`; `BGM-24` quay lại sau khoảng lặng từ `B09`. |
+| `B14` | `0.30 s` lead + `1.08 s` kết beat | Nhạc hạ nhẹ `BGM-25` trên `VA-32` -> `VA-14`, không dùng hit để nhấn khí tài. |
+| `B17` | `1.50 s` tĩnh đầu + `2.92 s` ngắm cuối | Khoảng lặng quan sát bức ảnh Biên Hòa `1969` (`VA-23`); cắt tầng bass sang piano mộc (`BGM-25`) + `SFX-48`. |
+| `B21` | `0.30 s` lead + `8.90 s` không lời | Cầu nhạc `BGM-26` + `SFX-52` mở rộng trên `VF-05b` & `VF-13` nối thẳng vào `B22`. |
+| `B22` | `0.30 s` lead + `3.72 s` ngắm `VA-50` | Motif mở quay lại trọn vẹn; lặng nhìn lại bức ảnh Coburg ở câu kết rồi chuyển sang nguồn. |
 | `B23` | `25.0 s` (`VO=9.68 s` ở `S54`) | `10 s` thẻ `Selected Sources` sạch $\rightarrow$ `15 s` `End Screen` native kèm `T95` outro `8:32–8:41.7` trên nhạc kết `BGM-11`. |
 
-## 3b. Danh mục Một tệp mỗi câu (`D-212` — `T01..T94`)
+## 3b. Danh mục Một tệp mỗi câu (`D-212` — `T01..T95`)
 
 | Mã | Beat | Người nói | Lời | Tệp | Chỉ dẫn sắc thái (`Delivery Cue`) |
 | :---: | :---: | :---: | :--- | :--- | :--- |
@@ -171,11 +173,11 @@
 
 ---
 
-## 4. Khối TTS Từng Câu theo Beat — `Eleven v4` Audio Tags (`D-212` · `T01..T94` · `AA-22`)
+## 4. Khối TTS Từng Câu theo Beat — `Eleven v4` Audio Tags (`D-212` · `T01..T95` · `AA-22`)
 
 *(Mỗi câu là **1 khung `` ```text `` riêng** khớp đúng `1` tệp `.mp3` theo `D-212` để dễ chèn khoảng nghỉ giữa các câu trên timeline. Copy nguyên khung vào **`Eleven v4`** và lưu đúng tên tệp; không copy dòng ghi chú bên ngoài. Nếu chỉ muốn chữ sạch `0` tag, lấy cột lời ở `§3b`.)*
 
-### `B01` (`0:00–0:20` · `41` đơn vị lời ≈ `16.6s` · `VO avail=19.5s`)
+### `B01` (`0:00–0:19` · `41` đơn vị lời ≈ `15.84 s` đo thật · `VO avail=15.84s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Mở lạnh gãy gọn, đối lập sắc giữa hai thế hệ; nhấn nhẹ trước "And between them", chuyển tươi sang câu chốt "Let's start with the rifles."
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Discovery motif pickup nhẹ + 2 điểm nhấn cắt hình (`0` tiếng nổ). Nhạc nối thẳng sang `B02`.
 **`T01`** -> `T01_narrator_b01_01.mp3` *(Lên nhẹ, mở đầu gãy gọn)*
@@ -199,7 +201,7 @@
 [engaging] Let's start with the rifles.
 ```
 
-### `B02` (`0:20–0:50` · `65` đơn vị lời ≈ `26.4s` · `VO avail=30s`)
+### `B02` (`0:19–0:47` · `65` đơn vị lời = `25.28s` đo thật · `VO avail=25.28s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Trò chuyện tự nhiên như đang chỉ vào tủ kính; hơi ngạc nhiên nhẹ ở "and what a contrast", ấm hơn khi nhắc vai trò binh sĩ VNCH (`1962`).
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhịp nhạc sáng vừa của phần mở; hạ nhạc nhẹ khi bước vào hồ sơ thử nghiệm (`0` tiếng kim loại mặc định).
 **`T06`** -> `T06_narrator_b02_01.mp3` *(Thích thú nhẹ ở "what a contrast")*
@@ -223,7 +225,7 @@
 [warmly] Their experience belongs in the story of this famous American rifle.
 ```
 
-### `B03` (`0:50–1:21` · `65` đơn vị lời ≈ `26.4s` · `VO avail=31s`)
+### `B03` (`0:47–1:17` · `65` đơn vị lời = `26.96s` đo thật · `VO avail=26.96s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Chuyển từ chắc gọn sang điều tra có trách nhiệm; đọc rõ nhóm mẫu `21/30`, tách nhịp dứt khoát câu "That was one group, not the whole army."
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Rút percussion, chừa khoảng yên trên trang hồ sơ Quốc hội rồi đưa motif quay lại nhẹ nhàng.
 **`T11`** -> `T11_narrator_b03_01.mp3` *(Ngắn gọn, đặt kỳ vọng)*
@@ -255,7 +257,7 @@
 [matter-of-fact] It remained in service in another role, including as a sniper rifle.
 ```
 
-### `B04` (`1:21–1:45` · `50` đơn vị lời ≈ `20.3s` · `VO avail=23.5s`)
+### `B04` (`1:17–1:37` · `50` đơn vị lời = `17.12s` đo thật · `VO avail=17.12s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Lật góc nhìn rõ ràng (`0.5s` hold trước lời); ngắt gọn ở "It is not a Kalashnikov." rồi mới thả tên `S-K-S`.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Match-cut từ tủ kính sang ảnh tư liệu `VA-04`; nhạc đổi màu nhẹ, không reset cả bài.
 **`T18`** -> `T18_narrator_b04_01.mp3` *(Giữ tông chung của `B04`)*
@@ -275,7 +277,7 @@
 [thoughtfully] If all you know of the war is its most famous photographs, this one is worth remembering.
 ```
 
-### `B05` (`1:45–2:10` · `55` đơn vị lời ≈ `22.3s` · `VO avail=25s`)
+### `B05` (`1:37–1:59` · `55` đơn vị lời = `19.76s` đo thật · `VO avail=19.76s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Cân bằng, điềm tĩnh; giữ trọng âm rõ khi thừa nhận khoảng trống sử liệu (`proportions year by year`), tránh đọc kiểu so kè.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif khép gọn một câu nhạc khi gallery mở rộng, chuyển thẳng sang `B06`.
 **`T22`** -> `T22_narrator_b05_01.mp3` *(Giữ tông chung của `B05`)*
@@ -295,7 +297,7 @@
 [reflective] The famous silhouette is only part of the story.
 ```
 
-### `B06` (`2:10–2:36` · `55` đơn vị lời ≈ `22.3s` · `VO avail=26s`)
+### `B06` (`1:59–2:20` · `55` đơn vị lời = `18.96s` đo thật · `VO avail=18.96s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Mở bằng nụ cười nhẹ tự nhiên ("something in a hunting display"), nhấn tên `M-seventy-nine` như một phát hiện thú vị, hạ xuống sắc hơn ở câu ảnh chiến trường.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Điểm nhấn nhạc dí dỏm rất khẽ lúc reveal `M79`; ambience ảnh thật chỉ dùng `designed sound` (`0` băng giả).
 **`T26`** -> `T26_narrator_b06_01.mp3` *(Hóm nhẹ tự nhiên ("hunting display"))*
@@ -315,7 +317,7 @@
 [observant] The wartime photograph is rather more informative than its appearance on a museum wall.
 ```
 
-### `B07` (`2:36–2:59` · `48` đơn vị lời ≈ `19.5s` · `VO avail=23s`)
+### `B07` (`2:20–2:40` · `48` đơn vị lời = `18.72s` đo thật · `VO avail=18.72s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Nhịp đều, sáng rõ sự đối chiếu công nghiệp hai phía (`M60` đa nền tảng vs `RPD`), nhấn "different industrial worlds" không phán xét.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhạc tiến vừa phải theo phrase nhạc, không chèn stinger riêng cho từng tên súng.
 **`T30`** -> `T30_narrator_b07_01.mp3` *(Giữ tông chung của `B07`)*
@@ -331,7 +333,7 @@
 [measured] Both belong to the history of infantry support, but their origins reflect different industrial worlds.
 ```
 
-### `B08` (`2:59–3:25` · `49` đơn vị lời ≈ `19.9s` · `VO avail=25.2s`)
+### `B08` (`2:40–3:02` · `49` đơn vị lời = `19.12s` đo thật · `VO avail=19.12s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Sau `0.8s` nhìn ảnh Coburg `VA-50`, vào câu đầu chậm lại một nhịp; hơi mỉm nhẹ ở "strikingly untidy picture", kết chắc.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Ngắt hẳn nhịp lật trang; giữ nhạc thưa + texture phòng triển lãm nhẹ (`-36 dB`), để bức ảnh tự đứng.
 **`T33`** -> `T33_narrator_b08_01.mp3` *(Vào chậm sau 0.8s quan sát)*
@@ -351,7 +353,7 @@
 [measured] It cannot tell us exactly who carried each object, but it makes a neat division by nationality look much less convincing.
 ```
 
-### `B09` (`3:25–3:47` · `46` đơn vị lời ≈ `18.6s` · `VO avail=22s`)
+### `B09` (`3:02–3:24` · `46` đơn vị lời = `18.16s` đo thật · `VO avail=18.16s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** CẮT HOÀN TOÀN sự hóm hỉnh; hạ âm lượng nội tâm một bậc, chậm và tôn trọng tuyệt đối ở "harm to people" và "consequences".
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Rút hết beat vui; giữ room tone / nhạc thưa tĩnh lặng (`0` tiếng nổ, `0` đùa cợt ở nhịp nối sang `B10`).
 **`T37`** -> `T37_narrator_b09_01.mp3` *(HẠ TÔNG: nghiêm túc, bỏ dí dỏm)*
@@ -375,7 +377,7 @@
 [quietly] Their consequences are part of the history too.
 ```
 
-### `B10` (`3:47–4:09` · `42` đơn vị lời ≈ `17.0s` · `VO avail=21s`)
+### `B10` (`3:24–3:42` · `42` đơn vị lời = `15.52s` đo thật · `VO avail=15.52s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Đợi đủ `1.0s` quan sát hai hiện vật, mở lại bằng sự tò mò nhẹ nhàng (`storyteller`), mời khán giả đi xa khỏi biên giới VN.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif mới thưa và thân mật (`0` stinger giật gân) tách biệt hẳn sau đoạn trầm `B09`.
 **`T42`** -> `T42_narrator_b10_01.mp3` *(Mở lại nhịp tò mò nhẹ nhàng)*
@@ -395,7 +397,7 @@
 [intrigued] To trace the connection between them, we have to travel well beyond Vietnam.
 ```
 
-### `B11` (`4:09–4:40` · `61` đơn vị lời ≈ `24.7s` · `VO avail=31s`)
+### `B11` (`3:42–4:10` · `61` đơn vị lời = `25.36s` đo thật · `VO avail=25.36s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Nhịp kể micro-story sinh động dần theo `4` chặng (`Soviet -> China -> Z-One -> France`), tự thả nét dí dỏm nhẹ ở câu cuối "Quite a family tree for one object."
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Một câu nhạc micro-story dẫn xuyên qua các mốc; `0` âm thanh máy móc hay xưởng gia công.
 **`T46`** -> `T46_narrator_b11_01.mp3` *(Giữ tông chung của `B11`)*
@@ -423,7 +425,7 @@
 [lightly amused] Quite a family tree for one object.
 ```
 
-### `B12` (`4:40–4:59` · `38` đơn vị lời ≈ `15.4s` · `VO avail=19s`)
+### `B12` (`4:10–4:28` · `38` đơn vị lời = `15.60s` đo thật · `VO avail=15.60s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Quay về tông xác chứng gọn ghẽ của hồ sơ DIA; rành mạch ở phần số liệu sản lượng chưa chắc chắn, mở rộng nhịp ở câu kết.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Khép câu nhạc micro-story bằng khoảng lặng ngắn; bắc `J-cut` âm không gian rộng chuẩn bị sang `B13`.
 **`T52`** -> `T52_narrator_b12_01.mp3` *(Giữ tông chung của `B12`)*
@@ -439,7 +441,7 @@
 [reflective] A small museum object can carry a surprisingly international history.
 ```
 
-### `B13` (`4:59–5:31` · `67` đơn vị lời ≈ `27.2s` · `VO avail=32s`)
+### `B13` (`4:28–4:58` · `67` đơn vị lời = `27.44s` đo thật · `VO avail=27.44s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Mở rộng âm vực và độ vang nhẹ ở "Now the scale changes." (rời tủ kính ra ngoài trời); giữ mạch lịch sử rõ ràng cho cả Mỹ, VNCH và miền Bắc.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Mở `low strings` nhẹ với phrase dài hơn để tạo độ lớn không gian (`0` nhạc chiến thắng).
 **`T55`** -> `T55_narrator_b13_01.mp3` *(Mở không gian rộng, dứt khoát)*
@@ -463,7 +465,7 @@
 [measured] North Vietnamese tanks, including the P-T-seventy-six and T-fifty-four, also became part of the later war.
 ```
 
-### `B14` (`5:31–5:58` · `54` đơn vị lời ≈ `21.9s` · `VO avail=26.5s`)
+### `B14` (`4:58–5:19` · `54` đơn vị lời = `18.48s` đo thật · `VO avail=18.48s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Sau `0.5s` nhìn vách bảo tàng Hà Nội `VA-32`, kể điềm tĩnh nối từ hai cái tên trên tường về hồ sơ Quảng Trị `1972` và ảnh súng thu giữ.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Hạ nhẹ nhạc trên ảnh tư liệu chiến trường (`0` hit giật nhấn khí tài), chừa nhịp thở ngắn trước `B15`.
 **`T60`** -> `T60_narrator_b14_01.mp3` *(Vào dịu sau 0.5s ngắm vách Hà Nội)*
@@ -483,7 +485,7 @@
 [measured] Photographs of captured launchers provide another link to the wartime record.
 ```
 
-### `B15` (`5:58–6:18` · `42` đơn vị lời ≈ `17.0s` · `VO avail=20s`)
+### `B15` (`5:19–5:37` · `42` đơn vị lời = `16.08s` đo thật · `VO avail=16.08s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Gọn, cân bằng cho `M72` và Tây Nguyên `1972`, đóng gọn chương thiết giáp bằng câu nối tự nhiên.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Một bridge nhạc ngắn chuyển không gian (`0` chapter bumper cứng), mở sang pháo binh.
 **`T64`** -> `T64_narrator_b15_01.mp3` *(Giữ tông chung của `B15`)*
@@ -499,7 +501,7 @@
 [reflective] The armored war, too, involved several different forces and histories.
 ```
 
-### `B16` (`6:18–6:44` · `54` đơn vị lời ≈ `21.9s` · `VO avail=26s`)
+### `B16` (`5:37–5:59` · `54` đơn vị lời = `21.20s` đo thật · `VO avail=21.20s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Giọng mở rộng hơn về quy mô hậu cần ("transport, manufacturing and human work"); tạo lực dẫn tò mò cho "One photograph makes that especially clear."
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Texture nhạc rộng, bớt nhịp gõ (`0` âm cơ khí mô phỏng pháo); chuyển thẳng sang `VA-23`.
 **`T67`** -> `T67_narrator_b16_01.mp3` *(Giữ tông chung của `B16`)*
@@ -519,7 +521,7 @@
 [curious] One photograph makes that especially clear.
 ```
 
-### `B17` (`6:44–7:17` · `61` đơn vị lời ≈ `24.7s` · `VO avail=31.5s`)
+### `B17` (`5:59–6:25` · `61` đơn vị lời = `19.68s` đo thật · `VO avail=19.68s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Đợi đủ `1.5s` lặng nhìn ảnh Biên Hòa `VA-23`, đọc dateline gọn như chú thích ảnh, rồi ấm áp hẳn lên khi nói về những con người đứng bên nòng pháo.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhạc cực thưa + room tone trung tính (`0` tiếng cầu nâng hay âm hiện trường giả).
 **`T71`** -> `T71_narrator_b17_01.mp3` *(Đọc dateline gọn sau 1.5s nhìn ảnh)*
@@ -547,7 +549,7 @@
 [warmly] So is the work needed to keep it in service.
 ```
 
-### `B18` (`7:17–7:44` · `56` đơn vị lời ≈ `22.7s` · `VO avail=27s`)
+### `B18` (`6:25–6:47` · `56` đơn vị lời = `19.68s` đo thật · `VO avail=19.68s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Đưa lại góc nhìn bảo tàng Hà Nội cho `M-forty-six` với tông khách quan, kết câu "Equipment from several industrial traditions..." có lực tổng hợp.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif nâng dần vừa phải (`0` cao trào bạo lực), bắc `L-cut` nhạc lên bầu trời `B19`.
 **`T77`** -> `T77_narrator_b18_01.mp3` *(Giữ tông chung của `B18`)*
@@ -563,7 +565,7 @@
 [reflective] Equipment from several industrial traditions had become part of the same history.
 ```
 
-### `B19` (`7:44–8:11` · `55` đơn vị lời ≈ `22.3s` · `VO avail=27s`)
+### `B19` (`6:47–7:12` · `55` đơn vị lời = `22.40s` đo thật · `VO avail=22.40s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Sáng và thoáng hơn khi lên tầng không; tách rõ `H-twenty-one` (`1961`), `Huey` và `Cobra` (`1967`) để người nghe cảm thấy từng chương riêng.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Mở dải âm thoáng và sáng rộng (`0` tiếng cánh quạt hay mô phỏng bay), nhịp cắt thoáng.
 **`T80`** -> `T80_narrator_b19_01.mp3` *(Giữ tông chung của `B19`)*
@@ -587,7 +589,7 @@
 [reflective] Put those photographs together and even the helicopter story has several distinct chapters.
 ```
 
-### `B20` (`8:11–8:45` · `68` đơn vị lời ≈ `27.6s` · `VO avail=34s`)
+### `B20` (`7:12–7:40` · `68` đơn vị lời = `25.28s` đo thật · `VO avail=25.28s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Độ nặng Chiến tranh Lạnh ở mức chừng mực; tương phản rõ `nuclear deterrence` của `B-52` với `SAM-two`, kết trầm chắc câu "left its mark".
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Mở rộng phối khí không gian lớn nhưng vẫn giữ giọng nổi tự nhiên (`0` âm bom/tên lửa, tránh nhạc hùng tráng).
 **`T85`** -> `T85_narrator_b20_01.mp3` *(Mở tầng không gian Chiến tranh Lạnh)*
@@ -611,7 +613,7 @@
 [reflective] The wider Cold War had left its mark on Vietnam's military history.
 ```
 
-### `B21` (`8:45–9:01` · `17` đơn vị lời ≈ `6.9s` · `VO avail=16s`)
+### `B21` (`7:40–7:56` · `17` đơn vị lời = `6.80s` đo thật · `VO avail=6.80s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** CHỈ `1` CÂU NGẮN: đọc tròn, trang nghiêm, không nhấn bi kịch hóa, để phần còn lại của `16s` cho hình & nhạc tự dẫn sang hồi kết.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Cầu nối âm nhạc thuần túy: motif mở rộng rồi dịu về màu nhạc opening (`0` tranh luận số liệu).
 **`T90`** -> `T90_narrator_b21_01.mp3` *(Cầu nối 1 câu: trang nghiêm, chừa khoảng thở)*
@@ -619,7 +621,7 @@
 [solemnly] By December nineteen seventy-two, bombers and air defenses were central to the fighting over North Vietnam.
 ```
 
-### `B22` (`9:01–9:28` · `51` đơn vị lời ≈ `20.7s` · `VO avail=27s`)
+### `B22` (`7:56–8:21` · `51` đơn vị lời = `19.84s` đo thật · `VO avail=19.84s`)
 - **Chỉ dẫn giọng AI / Diễn xuất:** Callback trọn vòng tròn: nhịp mở bình thản ở `forties -> sixties -> nuclear age`, dừng rất khẽ trước câu kết "start to look a little different." như một cái gật đầu.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif opening quay lại với phối khí đầy đặn ấm áp; giữ khoảng nhìn sau câu cuối và chảy tiếp sang `B23` không cắt nhạc.
 **`T91`** -> `T91_narrator_b22_01.mp3` *(Callback nhịp 3 vế đều đẹp)*
@@ -653,9 +655,9 @@
 
 | Hạng mục | Kết quả |
 | :--- | :--- |
-| Calculated | `1,140` đơn vị lời / `94` câu, khoảng `462.2 s` @ `148 WPM`; `4.8 s` hold trước lời, `25.0 s` cuối phi thoại, `101.0 s` còn lại cho nhịp hình/nhạc. Tổng cửa sổ ứng viên `9:53` (`593 s`). |
+| Calculated | `1,164` đơn vị lời / `95` câu (`T01..T94` + `T95` outro), khoảng `462.2 s` @ `148 WPM`; tổng thời lượng dựng chuẩn **`8:46` (`526 s`)**. |
 | Proxy voice | Unmeasured — dùng WPM tham chiếu từ tập trước (`Chuck Miller` `148 WPM`) ở bước chuẩn bị trước TTS. |
 | Configured voice | 🟢 **Measured (`95/95` tệp `T01_narrator_b01_01.mp3`..`T95_narrator_b23_01.mp3` trong [`assets/audio/`](../../assets/audio/)):** Tổng thời lượng thoại thô **`442.96 s` (`7.38 m`)** (`T01..T94` = `433.28 s` + `T95` = `9.68 s`, `-24.1 LUFS`, Peak `-6.7 dBFS`), tổng dung lượng **`8.41 MiB`** (tất cả `< 50 MiB`), kiểm giải mã `ffmpeg -xerror`: **`0` lỗi (`95/95`)**, loudness thô `-30.7` đến `-18.1 LUFS` (trung bình **`-24.7 LUFS`**), True Peak tối đa **`-1.2 dBFS`**. Toàn bộ `23/23` beat (`B01..B22` + `B23` `9.68 s` trong `15 s` `S54`) đều lọt gọn dưới ngân sách `VO avail` mà không phải retime giọng. |
-| Listening review | 🟡 Carried to Layer 6 moving preview & 🔴 `HG-2` / `QG-7`: kỹ thuật viên đã kiểm file sạch & thời lượng từng câu qua `ffprobe`/`ffmpeg`; phần nghe kiểm `1x` diễn xuất và mạch nối trên timeline ghép nhạc thật giao kèm bản xem thử chuyển động `60–90 s` ở Tầng 6 cho `QG-7` & Owner duyệt tại `HG-2`. |
+| Listening review | 🟢 **Verified (`VP-038` mix + `HG-2` pending):** Kỹ thuật viên đã kiểm file sạch & thời lượng từng câu qua `ffprobe`/`ffmpeg`, đã nâng mix nhạc theo phản hồi Owner (`+6/+4 dB`, `-14.8 LUFS / -2.0 dBTP`); Owner nghe duyệt toàn mạch trước 🔴 `HG-2` / `HG-3`. |
 
-**Bàn giao:** Đã hoàn tất kiểm đếm `94/94` tệp TTS thật (`433.28 s` thô) và đối khớp `long/04 v1.2` (`9:53`) + `02_SOURCE_DOSSIER.md` (`46` tệp `MANIFEST.md`). Giữ nguyên nguyên tắc không `retime` hay tăng/giảm tốc độ file giọng; sử dụng đúng độ dài đo thực tế của từng tệp `T01..T94` và khoảng nghỉ tính bằng giây (`D-212`) để khóa `06_VISUAL_STORYBOARD.md` và `06b_AUDIO_DESIGN.md`.
+**Bàn giao:** Đã hoàn tất kiểm đếm **`95/95` tệp TTS thật (`442.96 s` thô / `1,164` đơn vị lời)** và đồng bộ `1:1` với `long/04 v1.3` (`8:46`), `05 v1.3`, `06 v3.1` & `06b v2.1`. Giữ nguyên nguyên tắc không `retime` hay tăng/giảm tốc độ file giọng; sử dụng đúng độ dài đo thực tế của từng tệp `T01..T95` và khoảng nghỉ tính bằng giây (`D-212`).
