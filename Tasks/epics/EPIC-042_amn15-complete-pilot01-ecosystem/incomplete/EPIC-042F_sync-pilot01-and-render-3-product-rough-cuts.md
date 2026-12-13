@@ -95,6 +95,9 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
+- **2026-12-13 · Pilot 01 v2.35.** Đã thay bộ hình mở đầu theo feedback ở 00:07–00:23, thay Gemma outro bằng bộ pose cùng tỷ lệ, rút End Screen xuống 7 s và dựng lại MP4 1080p30. [Nguồn và QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/art-style-v235/README.md). Tiếp theo Owner xem mở đầu cùng outro trên điện thoại ở 1× trước khi chốt QG-6.
+
+
 - **2026-12-13 · Pilot 01 v2.34.** Đã xuất và tự kiểm bản duyệt 1080p30, 13:00,5. Ghép lại từ VP-032, Opening D, hook v2.20, Notebook và outro; ba insert ENV lấy nguồn 720p30. [Luồng dựng và bằng chứng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/native-v234/README.md). Bước tiếp theo là Owner xem hình và nghe trên điện thoại 1× để chốt QG-6. Ghi nhận mọi yêu cầu chỉnh theo timecode trên v2.34.
 
 

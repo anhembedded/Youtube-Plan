@@ -130,3 +130,7 @@
 ## QC bản duyệt 1080p v2.34 · 2026-12-13
 
 Bản 1920×1080/30 fps dài 13:00,5, `f4462622c0ca`, đủ bảy chapter và 23.415 frame giải mã. Đã so khung Comic/Replay, 2.265 mẫu Replay và 1.561 mẫu quét gần đen. AAC trùng v2.33. Ba insert ENV dùng nguồn 720p30. [Nguồn, số đo và khung kiểm](owner-review/native-v234/README.md). QG-6 chờ Owner xem 1× trên điện thoại.
+
+## QC chỉnh art và outro v2.35 · 2026-12-13
+
+Bản dựng 1080p30 tích hợp 13 ảnh mở đầu và 8 pose Gemma, cùng thay đổi ở Comic và Replay. End Screen 7 s, toàn tập 12:55,5. [Khung kiểm, số đo và nguồn](owner-review/art-style-v235/README.md). QG-6 chờ duyệt ở tốc độ thật trên điện thoại.

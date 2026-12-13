@@ -414,3 +414,24 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-854 | `assets/images/notebook-v233/NB-04B.jpg` | ImageGen, BP-14, A casual get-together. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
 | VA-855 | `assets/images/notebook-v233/NB-05A.jpg` | ImageGen, BP-14, Park or café?. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
 | VA-856 | `assets/images/notebook-v233/NB-05B.jpg` | ImageGen, BP-14, Booking dinner. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-857 | `assets/images/art-style-v235/bath.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-858 | `assets/images/art-style-v235/question.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-859 | `assets/images/art-style-v235/fit-throw.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-860 | `assets/images/art-style-v235/fit-winner.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-861 | `assets/images/art-style-v235/glasses.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-862 | `assets/images/art-style-v235/detail-glasses.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-863 | `assets/images/art-style-v235/detail-star.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-864 | `assets/images/art-style-v235/detail-lip.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-865 | `assets/images/art-style-v235/detail-strap.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-866 | `assets/images/art-style-v235/spray.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-867 | `assets/images/art-style-v235/perfume-eyes.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-868 | `assets/images/art-style-v235/perfume-settle.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-869 | `assets/images/art-style-v235/laugh.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-870 | `assets/images/art-style-v235/gemma-0.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-871 | `assets/images/art-style-v235/gemma-1.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-872 | `assets/images/art-style-v235/gemma-4.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-873 | `assets/images/art-style-v235/gemma-5.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-874 | `assets/images/art-style-v235/gemma-2.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-875 | `assets/images/art-style-v235/gemma-6.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-876 | `assets/images/art-style-v235/gemma-3.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-877 | `assets/images/art-style-v235/gemma-7.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |

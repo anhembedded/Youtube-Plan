@@ -26,3 +26,5 @@
 | VP-039 | pilot01-weekend-plans | Camera toàn tập · V2.30 | [Project Comic](pilot01-weekend-plans/long/en/produce/VP-039_story-camera-pass/project.json) | [Bản full và so sánh](pilot01-weekend-plans/owner-review/camera-v230/README.md) |
 | VP-040 | pilot01-weekend-plans | Opening D 1080p30 | [Project](pilot01-weekend-plans/long/en/produce/VP-040_opening-d-delivery/project.json) | Nguồn đã dựng cho v2.34 |
 | VP-041 | pilot01-weekend-plans | Hook v2.20 1080p30 | [Project](pilot01-weekend-plans/long/en/produce/VP-041_hook-v220-delivery/project.json) | Nguồn đã dựng cho v2.34 |
+| VP-042 | pilot01-weekend-plans | Opening v2.35 · tạo lại hình 00:07–00:23 | [Project](pilot01-weekend-plans/long/en/produce/VP-042_opening-style-revision/project.json) | [Khung kiểm](pilot01-weekend-plans/owner-review/art-style-v235/opening-frames.jpg) |
+| VP-043 | pilot01-weekend-plans | Outro v2.35 · pose Gemma và End Screen 7 s | [Project](pilot01-weekend-plans/long/en/produce/VP-043_signature-outro-expression-revision/project.json) | [Khung kiểm](pilot01-weekend-plans/owner-review/art-style-v235/outro-frames.jpg) |
