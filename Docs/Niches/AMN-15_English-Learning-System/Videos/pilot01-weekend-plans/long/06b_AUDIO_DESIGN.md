@@ -221,3 +221,17 @@ Khi Summary đã đọc đủ 22 s, tiếp đuôi giấy sang room tone café. G
 | Source cần thử | VP-033 dùng room tone café VA-318, vải VA-122/126, giấy SFX-28 và một chime rất nhẹ tại bìa. Giữ tiếng cười Jessica T25 cũ ở phần chào; sáu câu thoại OUT hiện ở dạng caption dựa trên kịch bản, chờ Voice Production. |
 
 Ở S00, S04 và S08 để nhạc có câu hoàn chỉnh trên các đoạn không lời. S07 nghe bước dừng rồi nghe chợ từ xa. Ở S09, thử âm denim đúng lúc máy đi qua miệng túi, giữ tổng beat 3 s. Trước render full, kiểm cả bản mix 1× và stem nhạc/SFX, cùng cửa sổ học từ âm cuối lời thoại.
+
+## v2.29 · Phản ứng Gemma cười vì TV
+
+Dùng một tiếng cười không lời từ take Jessica T25 để khán giả nhận ra Gemma đang hưởng ứng TV. Cue chạy lúc miệng cô mở cười (01:04,43 ở lượt Comic, 08:07,53 ở Replay). Giữ nền cảnh qua nhịp vai thả lỏng rồi cho câu tự nhủ FP01 đã thu. [Bản trước/sau và phối tiếng](../owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma).
+
+## v2.31 · Nhịp gương và dây túi
+
+Tiếng chạm sao vào 00:27,2 cùng dấu mực. Tiếng dây túi vào 00:29,03, dẫn tới cổ tay và take “Five fifty-five! Ready to go—”. Các cue lặp cùng offset ở Replay. [Bản trước/sau](../owner-review/mirror-v231/README.md).
+
+## v2.32 · Giọng và nhịp cho Notebook
+
+Giữ ORI-01 và năm trích đoạn. Ví dụ mới dùng Jessica hoặc Mark theo vai, có khoảng nhìn tình huống trước khi câu đầu vào. Jessica chốt trong một nhịp riêng. [Cue, file và mốc tạm](../owner-review/notebook-v232/README.md). Chờ take thật để khóa BGM và mức duck, giữ đủ nhịp đọc.
+
+**Cue chuyển Note.** Dùng một đoạn tiếng giấy SFX-28 khoảng 0,45 s để báo sang cụm mới ở Note 02–05. Canh từ mốc mở Note lấy theo timeline có thoại, để đuôi giấy dứt trước câu trích. Giữ hai ví dụ cùng Note liền mạch. [Bản nghe và số đo](../owner-review/notebook-v232/README.md#cue-báo-sang-cụm-mới).

@@ -1,0 +1,98 @@
+{
+  "missing_artwork": [],
+  "chapters": [
+    {
+      "name": "Comic Experience",
+      "start": 0.0,
+      "end": 226.5
+    },
+    {
+      "name": "The Corner Notebook",
+      "start": 226.5,
+      "end": 381.5
+    },
+    {
+      "name": "Comic Recall",
+      "start": 381.5,
+      "end": 455.8
+    },
+    {
+      "name": "Your Turn",
+      "start": 455.8,
+      "end": 485.1
+    },
+    {
+      "name": "Story Replay",
+      "start": 485.1,
+      "end": 721.1
+    },
+    {
+      "name": "Your Takeaways",
+      "start": 721.1,
+      "end": 751.3
+    },
+    {
+      "name": "Gemma's Signature Outro",
+      "start": 751.3,
+      "end": 780.5
+    }
+  ],
+  "picture_duration_seconds": 780.5,
+  "frames": 18732,
+  "audio_loudness_lufs": -16.3,
+  "audio_true_peak_dbtp": -2.0,
+  "size": 46169639,
+  "replay_story_at": 494.6,
+  "sha256": "1956714215161c42466102655c2f2a60e9a4adcc13e066f5105c6c6e7b4b1cf4",
+  "timing_photo_matches": {
+    "sample_count": 41,
+    "max_mean_pixel_difference": 2.18
+  },
+  "timing_audio_matches": [
+    {
+      "start": 6.55,
+      "correlation": 0.9967,
+      "offset_ms": 5.0
+    },
+    {
+      "start": 64.5,
+      "correlation": 0.9981,
+      "offset_ms": 5.0
+    },
+    {
+      "start": 381.8,
+      "correlation": 0.999,
+      "offset_ms": 5.0
+    },
+    {
+      "start": 265.1,
+      "correlation": 0.9985,
+      "offset_ms": 5.0
+    },
+    {
+      "start": 294.5,
+      "correlation": 0.9994,
+      "offset_ms": 5.0
+    },
+    {
+      "start": 374.6,
+      "correlation": 0.998,
+      "offset_ms": 5.0
+    },
+    {
+      "start": 482.0,
+      "correlation": 0.9994,
+      "offset_ms": 5.0
+    },
+    {
+      "start": 521.8,
+      "correlation": 0.9995,
+      "offset_ms": 5.0
+    }
+  ],
+  "whole_cut_2fps_black_screen_scan": {
+    "samples": 1561,
+    "near_black_timestamps": [],
+    "luma_p99_threshold": 16
+  }
+}

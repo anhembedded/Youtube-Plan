@@ -1,0 +1,16 @@
+{
+  "sha256": "b75fb283c50ded972b516114910978ffa6ec55361832f2726fd29aad6b542299",
+  "loudness_lufs": -15.3,
+  "true_peak_dbtp": -1.3,
+  "size": 47447982,
+  "comic_range": [
+    26.1,
+    29.6
+  ],
+  "replay_range": [
+    449.2,
+    452.7
+  ],
+  "frames": 7090,
+  "chapters": 7
+}

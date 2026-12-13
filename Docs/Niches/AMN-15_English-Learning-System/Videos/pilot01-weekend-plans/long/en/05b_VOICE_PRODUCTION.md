@@ -296,3 +296,16 @@ Khi ghép, giữ đủ 7 giây tự đáp sau T16 và 22 giây đọc sau ORI-06
 | `OUT-05-C_cap_see-you.mp3` | Mark | [warm, quiet, faintly amused] See you. |
 
 [Thứ tự và nhịp cut](../06_VISUAL_STORYBOARD.md#gemmas-goodbye--s10--tpl-07--tpl-08)
+
+
+## 8. Pickup v2.25 · Lời dẫn Story Replay
+
+Đã nhận và ráp [take Jessica VA-839](../../assets/audio/lines/v225/REPLAY-01_jessica_ready-to-watch-again.mp3), dài 8,20 s. Thẻ mở Story Replay dài 9,50 s. Take vào sau 0,24 s và nhạc mở dẫn sang lượt xem thứ hai. [Bản duyệt v2.25](../../owner-review/comic-story-replay/pilot01-v225-two-viewings.mp4).
+
+```text
+d
+```
+
+## 9. Pickup v2.32 · The Corner Notebook
+
+[20 file và prompt copy-paste](../../owner-review/notebook-v232/ELEVENLABS.md). 15 lượt nói trong ví dụ và năm câu dẫn chốt của Jessica. Dùng cấu hình Jessica và Mark đã có. ORI-01 và năm cue Notebook cũ giữ như nguồn truyện. Owner đã giao việc gen qua ElevenLabs MCP. Đã nhận 20/20 take Jessica và Mark professional trên `eleven_v4`, lưu theo tên đã chốt và canh lời vào [bản thử có giọng](../../owner-review/notebook-v232/notebook-v232-voiced.mp4). [Kiểm lời đọc](../../owner-review/notebook-v232/elevenlabs-audio-check.json).

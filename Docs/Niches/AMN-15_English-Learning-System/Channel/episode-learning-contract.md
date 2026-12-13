@@ -14,6 +14,8 @@
 | `passive_listening` | — | — | Cấu hình `Mode B` (`environment_image`, `speakers[]` trái/phải, `intro`, `outro`) |
 | `closure` | `TPL-06` (`summary_title`/`takeaway`), `TPL-07` (Closure & CTA), `TPL-08` (`end_screen` chừa vùng thật) | `BK-06` (Back Cover & `series_preview_slot[]`) | — |
 
+Khi Main Video dùng Story Replay, đặt một lượt truyện sạch sau Your Turn theo [CH-7](README.md#từ-pilot-01-sang-tập-tiếp-theo). Các trường replay cấp tư liệu cho các chế độ hiện tại. Danh sách bubble, mốc thoại ví dụ và cue chuyển Note thuộc timeline dựng từng tập.
+
 ## 2. Sáu biến thể trình bày `note_variant` (`TPL-02` & `BK-04`)
 
 | `note_variant` | Trường bắt buộc đi kèm | Cách dùng |

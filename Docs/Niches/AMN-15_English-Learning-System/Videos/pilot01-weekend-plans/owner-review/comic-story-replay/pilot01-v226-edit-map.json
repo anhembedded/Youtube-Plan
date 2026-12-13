@@ -1,0 +1,146 @@
+{
+  "title": "Weekend Plans — restored two-view review v2.26",
+  "format": {
+    "width": 854,
+    "height": 480,
+    "fps": 10
+  },
+  "roles": {
+    "master": "pilot01-v226-story-master.mp4",
+    "comic_picture": "../../long/en/produce/VP-036_story-comic-restored/build/pilot01-story-comic-v226.mkv",
+    "replay_title": "story-replay-title-v225.jpg",
+    "replay_voice": "../../assets/audio/lines/v225/REPLAY-01_jessica_ready-to-watch-again.mp3",
+    "replay_theme": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+    "lesson_master": "../directors-cut-v224/pilot01-v224-continuous-outro-voice.mp4",
+    "hook": "../dynamic-motion-comic/preparation/hook-v220-animatic.mp4",
+    "gallery": "../pacing-pass/environment-v2.15/ENV06-B-v215-travel-grid-gallery.mp4"
+  },
+  "clips": [
+    {
+      "label": "Comic Experience",
+      "start": 0.0,
+      "end": 221.5,
+      "picture": "comic_picture",
+      "master_mix": [
+        0,
+        221.5
+      ]
+    },
+    {
+      "label": "The Corner Notebook",
+      "start": 221.5,
+      "end": 305.0,
+      "lesson_master": [
+        215.8,
+        299.3
+      ]
+    },
+    {
+      "label": "Comic Recall",
+      "start": 305.0,
+      "end": 379.3,
+      "lesson_master": [
+        351.6,
+        425.9
+      ]
+    },
+    {
+      "label": "Your Turn",
+      "start": 379.3,
+      "end": 408.6,
+      "lesson_master": [
+        425.9,
+        455.2
+      ]
+    },
+    {
+      "label": "Story Replay",
+      "start": 408.6,
+      "end": 418.1,
+      "picture": "replay_title",
+      "replay_voice": {
+        "start_relative": 0.24,
+        "gain_db": 6
+      },
+      "replay_theme": {
+        "start_relative": 7.6,
+        "duration": 1.9,
+        "gain_db": -9
+      }
+    },
+    {
+      "label": "Story replay master",
+      "start": 418.1,
+      "end": 639.6,
+      "master": [
+        0,
+        221.5
+      ]
+    },
+    {
+      "label": "Your Takeaways",
+      "start": 639.6,
+      "end": 669.8,
+      "lesson_master": [
+        455.2,
+        485.4
+      ]
+    },
+    {
+      "label": "Gemma’s Signature Outro",
+      "start": 669.8,
+      "end": 699.0,
+      "lesson_master": [
+        485.4,
+        514.6
+      ]
+    }
+  ],
+  "master_listen_again_omitted": [
+    299.3,
+    351.6
+  ],
+  "captions": "The first story pass shows only the authored bubble layer. Retain the existing end-screen lettering and no global subtitle track for this viewing preview.",
+  "story_master_segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "picture": "hook",
+      "picture_in": 0.0,
+      "sound": "hook",
+      "sound_in": 0.0
+    },
+    {
+      "start": 6.1,
+      "end": 132.1,
+      "picture": "lesson_master",
+      "picture_in": 3.1,
+      "sound": "lesson_master",
+      "sound_in": 3.1
+    },
+    {
+      "start": 132.1,
+      "end": 134.8,
+      "picture": "gallery",
+      "picture_in": 1.93,
+      "sound": "gallery",
+      "sound_in": 1.93
+    },
+    {
+      "start": 134.8,
+      "end": 138.8,
+      "picture": "gallery",
+      "picture_in": 4.63,
+      "sound": "lesson_master",
+      "sound_in": 129.1
+    },
+    {
+      "start": 138.8,
+      "end": 221.5,
+      "picture": "lesson_master",
+      "picture_in": 133.1,
+      "sound": "lesson_master",
+      "sound_in": 133.1
+    }
+  ]
+}

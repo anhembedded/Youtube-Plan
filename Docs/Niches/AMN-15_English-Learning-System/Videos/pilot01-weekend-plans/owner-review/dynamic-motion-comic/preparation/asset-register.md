@@ -98,3 +98,16 @@
 | VA-753 | `../../../assets/images/opening-hook/VA-753_HOOK-00_apartment-exterior.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate |
 | VA-754 | `../../../assets/images/opening-hook/VA-754_HOOK-00_bathroom-footstep.png` | Built-in ImageGen, BP-14 / matched Friday geography | In-house candidate |
 | VA-755 | `../../../assets/images/opening-hook/panels/H00-window-detail.png` | Framing extraction from HOOK-00 apartment exterior | In-house |
+| VA-857 | `../../../assets/images/art-style-v235/bath.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-858 | `../../../assets/images/art-style-v235/question.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-859 | `../../../assets/images/art-style-v235/fit-throw.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-860 | `../../../assets/images/art-style-v235/fit-winner.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-861 | `../../../assets/images/art-style-v235/glasses.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-862 | `../../../assets/images/art-style-v235/detail-glasses.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-863 | `../../../assets/images/art-style-v235/detail-star.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-864 | `../../../assets/images/art-style-v235/detail-lip.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-865 | `../../../assets/images/art-style-v235/detail-strap.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-866 | `../../../assets/images/art-style-v235/spray.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-867 | `../../../assets/images/art-style-v235/perfume-eyes.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-868 | `../../../assets/images/art-style-v235/perfume-settle.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |
+| VA-869 | `../../../assets/images/art-style-v235/laugh.jpg` | ImageGen v2.35, BP-14 and Gemma canon | Pilot 01 in-house |

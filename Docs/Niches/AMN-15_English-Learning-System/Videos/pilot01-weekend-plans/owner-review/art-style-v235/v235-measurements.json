@@ -1,0 +1,76 @@
+{
+  "paper_flash_frames_bridged": [
+    10.8,
+    17.367,
+    19.267
+  ],
+  "file": "pilot01-v235-1080p-review.mp4",
+  "sha256": "b4fc241df52f4443f873c98b58ad7f95df28a83ef0343a2c22a52592311c7179",
+  "duration": 775.5,
+  "frames": 23265,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "end_screen": 7.0,
+  "chapters": [
+    [
+      0.0,
+      226.5,
+      "Comic Experience"
+    ],
+    [
+      226.5,
+      381.5,
+      "The Corner Notebook"
+    ],
+    [
+      381.5,
+      455.8,
+      "Comic Recall"
+    ],
+    [
+      455.8,
+      485.1,
+      "Your Turn"
+    ],
+    [
+      485.1,
+      721.1,
+      "Story Replay"
+    ],
+    [
+      721.1,
+      751.3,
+      "Your Takeaways"
+    ],
+    [
+      751.3,
+      775.5,
+      "Gemma's Signature Outro"
+    ]
+  ],
+  "opening_regenerated_range": [
+    6.1,
+    25.966666666666665
+  ],
+  "replay_regenerated_range": [
+    500.70000000000005,
+    520.5666666666667
+  ],
+  "audio_matches": {
+    "7.0": 0.99937,
+    "23.1": 0.9999,
+    "40.1": 0.99991,
+    "235.5": 0.99996,
+    "502.0": 0.99946,
+    "752.7": 0.99984,
+    "761.3": 0.99981,
+    "766.6": 0.99999
+  },
+  "whole_cut_2fps": {
+    "samples": 1551,
+    "near_black": []
+  }
+}

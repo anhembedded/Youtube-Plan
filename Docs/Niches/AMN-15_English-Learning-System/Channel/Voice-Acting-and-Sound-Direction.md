@@ -49,6 +49,11 @@ Mọi AI viết kịch bản hoặc xuất khối thoại cho `AMN-15` phải tu
 2. **Đo thời lượng thực tế sau khi tạo voice:** Thời lượng beat trong kịch bản ban đầu chỉ là ước lượng; ngay khi có file voice thật, phải đo `duration` thực tế (`ffprobe`) và cập nhật lại bảng nhịp trước khi dựng cảnh.
 3. **Phối hợp đa lớp âm thanh:** Mỗi cảnh phải lập bảng `Sound Direction` rõ `3` cột (*Thời điểm · Âm thanh · Ý đồ*), khớp chặt với biểu cảm, `SFX`, ngắt `BGM` và khoảng giữ hình cho khán giả bật cười.
 
+## Cue theo nhịp truyện và nhịp học
+
+- Tách cue thoại, cười, Foley, ambience và nhạc trên timeline. Khi cắt sang không gian mới, chọn một dấu hiệu nghe được có nguồn, như bước chân, tiếng cửa hoặc ambience bắt đầu trước hình. Cảnh phản ứng có thể dùng một tiếng cười thật, lấy hơi hoặc lời tự nói ngắn theo đúng pose và giọng nhân vật. Để cue làm rõ biến chuyển rồi nhường chỗ cho khoảng thở. [Mốc cười của Gemma ở S04](../Videos/pilot01-weekend-plans/owner-review/s04-v228/README.md)
+- Với Notebook, dùng một cue giấy nhẹ, nhất quán tại ranh giới giữa hai cụm. Đặt sau nội dung cũ và trước từ đầu của Note mới. Nghe lại để chắc người xem nhận ra sự thay đổi và nghe trọn âm đầu. Trong outro, để nhạc nhường lời ở mảng deadpan rồi trở lại ở câu chào. [Bốn cue giấy và mức đo của Pilot](../Videos/pilot01-weekend-plans/owner-review/notebook-v233/note-cue-measurements.json)
+
 ## Khoảng nghỉ khi chỉ đạo và ráp thoại
 
 Giữ giọng đã duyệt của từng nhân vật. Gemma có thể nói nhanh ở đỉnh hào hứng rồi nhẹ lại khi lắng nghe. Cap giữ nhịp gọn, bình tĩnh và để deadpan có phản ứng kế tiếp. Lời dẫn học tập ngắt giữa các đơn vị kiến thức. Trong một take, ngắt ý theo cú pháp và diễn xuất. Giữa hai take, để nhân vật nghe, tiếp nhận và đáp, rồi trừ khoảng im có sẵn ở hai đầu khỏi mốc khoảng nghỉ cần dựng. Giữ ambience hoặc để im theo chủ ý từng beat. [Quy tắc nhịp AMN-15](README.md#nhịp-và-khoảng-thở-trong-toàn-tập)

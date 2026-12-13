@@ -1,0 +1,175 @@
+{
+  "duration": 155.077,
+  "draft_note_intervals": [
+    {
+      "note": "something-came-up",
+      "start": 8,
+      "end": 37.4,
+      "pickup_cues": [
+        {
+          "file": "NB-01A-1_jessica.mp3",
+          "start": 13.65,
+          "display_seconds": 7.55
+        },
+        {
+          "file": "NB-01B-1_mark.mp3",
+          "start": 22.35,
+          "display_seconds": 7.75
+        },
+        {
+          "file": "NB-01G_jessica.mp3",
+          "start": 30.3,
+          "display_seconds": 7.3
+        }
+      ]
+    },
+    {
+      "note": "rain-check",
+      "start": 37.4,
+      "end": 66.8,
+      "pickup_cues": [
+        {
+          "file": "NB-02A-1_mark.mp3",
+          "start": 43.05,
+          "display_seconds": 1.456
+        },
+        {
+          "file": "NB-02A-2_jessica.mp3",
+          "start": 44.506,
+          "display_seconds": 6.094
+        },
+        {
+          "file": "NB-02B-1_jessica.mp3",
+          "start": 51.75,
+          "display_seconds": 7.75
+        },
+        {
+          "file": "NB-02G_jessica.mp3",
+          "start": 59.7,
+          "display_seconds": 7.3
+        }
+      ]
+    },
+    {
+      "note": "ended-up",
+      "start": 66.8,
+      "end": 96.2,
+      "pickup_cues": [
+        {
+          "file": "NB-03A-1_jessica.mp3",
+          "start": 72.45,
+          "display_seconds": 7.55
+        },
+        {
+          "file": "NB-03B-1_mark.mp3",
+          "start": 81.15,
+          "display_seconds": 7.75
+        },
+        {
+          "file": "NB-03G_jessica.mp3",
+          "start": 89.1,
+          "display_seconds": 7.3
+        }
+      ]
+    },
+    {
+      "note": "pretty-chill",
+      "start": 96.2,
+      "end": 125.6,
+      "pickup_cues": [
+        {
+          "file": "NB-04A-1_mark.mp3",
+          "start": 101.85,
+          "display_seconds": 1.849
+        },
+        {
+          "file": "NB-04A-2_jessica.mp3",
+          "start": 103.699,
+          "display_seconds": 5.701
+        },
+        {
+          "file": "NB-04B-1_jessica.mp3",
+          "start": 110.55,
+          "display_seconds": 1.849
+        },
+        {
+          "file": "NB-04B-2_mark.mp3",
+          "start": 112.399,
+          "display_seconds": 5.901
+        },
+        {
+          "file": "NB-04G_jessica.mp3",
+          "start": 118.5,
+          "display_seconds": 7.3
+        }
+      ]
+    },
+    {
+      "note": "play-it-by-ear",
+      "start": 125.6,
+      "end": 155.077,
+      "pickup_cues": [
+        {
+          "file": "NB-05A-1_mark.mp3",
+          "start": 131.25,
+          "display_seconds": 1.456
+        },
+        {
+          "file": "NB-05A-2_jessica.mp3",
+          "start": 132.706,
+          "display_seconds": 6.094
+        },
+        {
+          "file": "NB-05B-1_jessica.mp3",
+          "start": 139.95,
+          "display_seconds": 2.241
+        },
+        {
+          "file": "NB-05B-2_mark.mp3",
+          "start": 142.191,
+          "display_seconds": 5.586
+        },
+        {
+          "file": "NB-05G_jessica.mp3",
+          "start": 147.977,
+          "display_seconds": 7.3
+        }
+      ]
+    }
+  ],
+  "missing_voice": [
+    "NB-01A-1_jessica.mp3",
+    "NB-01B-1_mark.mp3",
+    "NB-01G_jessica.mp3",
+    "NB-02A-1_mark.mp3",
+    "NB-02A-2_jessica.mp3",
+    "NB-02B-1_jessica.mp3",
+    "NB-02G_jessica.mp3",
+    "NB-03A-1_jessica.mp3",
+    "NB-03B-1_mark.mp3",
+    "NB-03G_jessica.mp3",
+    "NB-04A-1_mark.mp3",
+    "NB-04A-2_jessica.mp3",
+    "NB-04B-1_jessica.mp3",
+    "NB-04B-2_mark.mp3",
+    "NB-04G_jessica.mp3",
+    "NB-05A-1_mark.mp3",
+    "NB-05A-2_jessica.mp3",
+    "NB-05B-1_jessica.mp3",
+    "NB-05B-2_mark.mp3",
+    "NB-05G_jessica.mp3"
+  ],
+  "missing_illustrations": [
+    "NB-01A.jpg",
+    "NB-01B.jpg",
+    "NB-02A.jpg",
+    "NB-02B.jpg",
+    "NB-03A.jpg",
+    "NB-03B.jpg",
+    "NB-04A.jpg",
+    "NB-04B.jpg",
+    "NB-05A.jpg",
+    "NB-05B.jpg"
+  ],
+  "sha256": "db67978df1b2a76f20c5c175f15e6ed2f1eb70b5ae01f9a995311aa794eecbbb"
+}

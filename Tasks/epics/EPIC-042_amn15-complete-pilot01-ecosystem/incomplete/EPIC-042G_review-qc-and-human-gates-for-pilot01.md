@@ -59,6 +59,21 @@ Chạy `probe.py` và `vidkit video-sound` trên cả `2` video, giao toàn bộ
 
 ## Resume
 
+- **2026-12-13 · Pilot 01 v2.35.** Đã thay bộ hình mở đầu theo feedback ở 00:07–00:23, thay Gemma outro bằng bộ pose cùng tỷ lệ, rút End Screen xuống 7 s và dựng lại MP4 1080p30. [Nguồn và QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/art-style-v235/README.md). Tiếp theo Owner xem mở đầu cùng outro trên điện thoại ở 1× trước khi chốt QG-6.
+
+
+- **2026-12-13 · Pilot 01 v2.34.** Đã xuất và tự kiểm bản duyệt 1080p30, 13:00,5. Ghép lại từ VP-032, Opening D, hook v2.20, Notebook và outro; ba insert ENV lấy nguồn 720p30. [Luồng dựng và bằng chứng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/native-v234/README.md). Bước tiếp theo là Owner xem hình và nghe trên điện thoại 1× để chốt QG-6. Ghi nhận mọi yêu cầu chỉnh theo timecode trên v2.34.
+
+
+- **2026-12-13.** Tiền kiểm bản dựng 1080p30. VP-032 đọc được timeline gốc với các lớp hình và lint final trả 0 lỗi. VP-039 dùng một clip story đã ghép ở 854×480/10 fps. Tiếp theo là đưa các chỉnh sửa từ v2.25 đến v2.31 vào timeline nguồn, xuất master chung 1080p30, rồi ghép Notebook v2.33 và soi lại hai lượt truyện. Video-doctor còn báo thiếu RAQM trên Windows; làm rõ phụ thuộc font khi render đích. QG-6 còn mở.
+
+- **2026-12-13 · Notebook v2.33.** Đã tạo, rà và ghép 10 artwork theo hồ sơ nhân vật. [Bản duyệt 13:00,5 và QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v233/README.md) có đủ giọng và cue, đã giải mã, soi chapter và kiểm khớp hình tiếng. Còn bản nguồn chất lượng đích và Owner kiểm điện thoại ở 1× để đóng QG-6. Tiếp theo là dựng lại story master ở chất lượng đích trước khi nghiệm thu.
+
+
+- **2026-12-13 · Bản duyệt full v2.32.** Đã ráp Notebook có voice và cue với 7 chapter. [QC kỹ thuật bản ráp](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v232/README.md) đã ghi. Còn 10 artwork, render ở chất lượng đích và kiểm thiết bị thật; QG-6 mở.
+
+- **2026-12-13 · QC cuối.** Còn chờ bản ráp sau khi bổ sung 10 artwork Notebook. Bản full v2.31 480p10 và chương Notebook v2.32 có giọng giải mã thành công. [Kiểm đầu vào](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/Results.md#kiểm-đầu-vào-trước-build-cuối--2026-12-13). QG-6 và duyệt thiết bị thật còn mở.
+
 - **Pacing & Breathing Room:** Đã dựng [animatic toàn tập và mốc QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/pacing-pass/pilot01-pacing-animatic.mp4) bằng take hiện có. Chờ Owner xem/nghe trên điện thoại, bàn đọc và take thoại revision. QG-6 còn mở.
 
 - **Owner review v2.10:** Đã chốt hướng sáng tạo và dựng [S04–S09 và animatic toàn tập bằng take hiện có](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/storyboard-v2.10/pilot01-directorial-rehearsal.mp4). Chờ lấy pose và giọng mới theo manifest, bàn đọc bằng giọng, rồi cập nhật episode-learning và kiểm lại timing trên bản ráp có diễn xuất mới. QG-6 vẫn mở.

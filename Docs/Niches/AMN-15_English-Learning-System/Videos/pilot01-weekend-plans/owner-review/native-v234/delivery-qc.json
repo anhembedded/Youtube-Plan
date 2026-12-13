@@ -1,0 +1,70 @@
+{
+  "file": "pilot01-v234-1080p-candidate.mp4",
+  "sha256": "f4462622c0cabc2d4a51c52e40fd39f182ffe8fcdc9f129969701e81ea8ceb96",
+  "bytes": 937993665,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "frames": 23415,
+  "duration": 780.5,
+  "chapters": [
+    [
+      "0.000000",
+      "226.500000",
+      "Comic Experience"
+    ],
+    [
+      "226.500000",
+      "381.500000",
+      "The Corner Notebook"
+    ],
+    [
+      "381.500000",
+      "455.800000",
+      "Comic Recall"
+    ],
+    [
+      "455.800000",
+      "485.100000",
+      "Your Turn"
+    ],
+    [
+      "485.100000",
+      "721.100000",
+      "Story Replay"
+    ],
+    [
+      "721.100000",
+      "751.300000",
+      "Your Takeaways"
+    ],
+    [
+      "751.300000",
+      "780.500000",
+      "Gemma's Signature Outro"
+    ]
+  ],
+  "audio_hash": "SHA256=8e9a6b54f23c5ac80fb98cd888d2d2583daa382474d5fa67a0f16122aa7e391d",
+  "audio_same_as_v233": true,
+  "whole_cut_2fps": {
+    "samples": 1561,
+    "near_black_timestamps": []
+  },
+  "replay_source_check": {
+    "samples": 2265,
+    "median_delta": 2.41,
+    "p90_delta": 6.1
+  },
+  "bubble_cues": 75,
+  "bubble_font_range": [
+    41,
+    60
+  ],
+  "environment_inserts_upscaled": [
+    "cafe",
+    "gallery",
+    "market"
+  ]
+}

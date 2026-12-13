@@ -1,0 +1,101 @@
+{
+  "title": "Weekend Plans — two viewings (v2.25 review)",
+  "format": {
+    "width": 854,
+    "height": 480,
+    "fps": 10
+  },
+  "roles": {
+    "master": "../directors-cut-v224/pilot01-v224-continuous-outro-voice.mp4",
+    "comic_picture": "../../long/en/produce/VP-035_story-comic/build/pilot01-story-comic-v225.mkv",
+    "replay_title": "story-replay-title-v225.jpg",
+    "replay_voice": "../../assets/audio/lines/v225/REPLAY-01_jessica_ready-to-watch-again.mp3",
+    "replay_theme": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3"
+  },
+  "clips": [
+    {
+      "label": "Comic Experience",
+      "start": 0.0,
+      "end": 215.8,
+      "picture": "comic_picture",
+      "master_mix": [
+        0.0,
+        215.8
+      ]
+    },
+    {
+      "label": "The Corner Notebook",
+      "start": 215.8,
+      "end": 299.3,
+      "master": [
+        215.8,
+        299.3
+      ]
+    },
+    {
+      "label": "Comic Recall",
+      "start": 299.3,
+      "end": 373.6,
+      "master": [
+        351.6,
+        425.9
+      ]
+    },
+    {
+      "label": "Your Turn",
+      "start": 373.6,
+      "end": 402.9,
+      "master": [
+        425.9,
+        455.2
+      ]
+    },
+    {
+      "label": "Story Replay",
+      "start": 402.9,
+      "end": 412.4,
+      "picture": "replay_title",
+      "replay_voice": {
+        "start_relative": 0.24,
+        "gain_db": 6
+      },
+      "replay_theme": {
+        "start_relative": 7.6,
+        "duration": 1.9,
+        "gain_db": -9
+      }
+    },
+    {
+      "label": "Story replay master",
+      "start": 412.4,
+      "end": 628.2,
+      "master": [
+        0.0,
+        215.8
+      ]
+    },
+    {
+      "label": "Your Takeaways",
+      "start": 628.2,
+      "end": 658.4,
+      "master": [
+        455.2,
+        485.4
+      ]
+    },
+    {
+      "label": "Gemma’s Signature Outro",
+      "start": 658.4,
+      "end": 687.6,
+      "master": [
+        485.4,
+        514.6
+      ]
+    }
+  ],
+  "master_listen_again_omitted": [
+    299.3,
+    351.6
+  ],
+  "captions": "The first story pass shows only the authored bubble layer. Retain the existing end-screen lettering and no global subtitle track for this viewing preview."
+}

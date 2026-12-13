@@ -95,6 +95,37 @@ Owner đã duyệt art direction của `EPIC-042E` với các tinh chỉnh đã 
 
 ## Resume
 
+- **2026-12-13 · Pilot 01 v2.35.** Đã thay bộ hình mở đầu theo feedback ở 00:07–00:23, thay Gemma outro bằng bộ pose cùng tỷ lệ, rút End Screen xuống 7 s và dựng lại MP4 1080p30. [Nguồn và QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/art-style-v235/README.md). Tiếp theo Owner xem mở đầu cùng outro trên điện thoại ở 1× trước khi chốt QG-6.
+
+
+- **2026-12-13 · Pilot 01 v2.34.** Đã xuất và tự kiểm bản duyệt 1080p30, 13:00,5. Ghép lại từ VP-032, Opening D, hook v2.20, Notebook và outro; ba insert ENV lấy nguồn 720p30. [Luồng dựng và bằng chứng](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/native-v234/README.md). Bước tiếp theo là Owner xem hình và nghe trên điện thoại 1× để chốt QG-6. Ghi nhận mọi yêu cầu chỉnh theo timecode trên v2.34.
+
+
+- **2026-12-13.** Tiền kiểm bản dựng 1080p30. VP-032 đọc được timeline gốc với các lớp hình và lint final trả 0 lỗi. VP-039 dùng một clip story đã ghép ở 854×480/10 fps. Tiếp theo là đưa các chỉnh sửa từ v2.25 đến v2.31 vào timeline nguồn, xuất master chung 1080p30, rồi ghép Notebook v2.33 và soi lại hai lượt truyện. Video-doctor còn báo thiếu RAQM trên Windows; làm rõ phụ thuộc font khi render đích. QG-6 còn mở.
+
+- **2026-12-13 · Notebook v2.33.** Đã tạo, rà và ghép 10 artwork theo hồ sơ nhân vật. [Bản duyệt 13:00,5 và QC](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v233/README.md) có đủ giọng và cue, đã giải mã, soi chapter và kiểm khớp hình tiếng. Còn bản nguồn chất lượng đích và Owner kiểm điện thoại ở 1× để đóng QG-6. Tiếp theo là dựng lại story master ở chất lượng đích trước khi nghiệm thu.
+
+
+- **2026-12-13 · Bản duyệt full v2.32.** Đã ráp Notebook có voice và cue với 7 chapter. [QC kỹ thuật bản ráp](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v232/README.md) đã ghi. Còn 10 artwork, render ở chất lượng đích và kiểm thiết bị thật; QG-6 mở.
+
+- **2026-12-13 · Kiểm đầu vào trước build cuối.** Đã đối chiếu 20/20 take và 0/10 artwork NB-01A đến NB-05B. Bản full v2.31 và Notebook v2.32 giải mã hình tiếng thành công. Bản ráp cuối chờ [10 ảnh](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v232/ARTWORK.md).
+
+- **2026-12-12 · Notebook v2.32.** Đã render [bản có animation cả năm Note](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/notebook-v232/README.md) và chuẩn bị pickup. 20 take đã gen qua MCP, kiểm lời và đồng bộ highlight. Còn 10 artwork và ghép chapter full sau khi chốt hình. QG-6 mở.
+
+- **2026-12-12 · v2.31 nhịp gương → cổ tay.** [Đối chiếu và bản full](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/mirror-v231/README.md) đã dựng cho cả hai lượt. Tiếp theo xem 1× và chốt QG-6 sau khi kiểm chất lượng cuối.
+
+- **2026-12-12 · v2.30 camera toàn tập.** [Bản full và so sánh](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/camera-v230/README.md) đã dựng. Tiếp theo xem ở 1× trên điện thoại, khóa mức camera ở độ phân giải cuối và trình QG-6.
+
+- **2026-12-12 · v2.29 cue cười S04.** Đã đưa tiếng cười T25 của Jessica vào đúng pose cười và giữ FP01 ở phần mãn nguyện. [Bản full và A/B](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma) để Owner kiểm tiếng cười và QG-6.
+
+- **2026-12-12 · v2.28 thử S04.** [Trước/sau và hai lượt](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/s04-v228/README.md) đã render, thêm VA-842 và VA-843 từ đúng khung sofa. Dữ liệu PCM trùng giữa ba bản so sánh. Đã ghép hai lượt vào [bản full 11:49](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/pilot01-v228-two-viewings.mp4). Còn QG-6 ở bản xuất cuối và kiểm điện thoại.
+
+- **2026-12-12 · v2.27 rà lại.** Đã dựng [bản hai lượt 11:49](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/pilot01-v227-two-viewings.mp4) và [bằng chứng từng sửa](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/review-v227/REVIEW.md). Master chung thêm đoạn vào café và chợ. Comic có 75 cue native, Replay dùng master sạch. Giọng giữ nguyên take. Còn Owner xem 1×, kiểm điện thoại ở chất lượng cuối và duyệt QG-6.
+
+- **2026-12-12 · v2.26 rà nguồn.** [Bản duyệt toàn tập](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/pilot01-v226-two-viewings.mp4) dùng master đã khôi phục hai đoạn bước chân. Hook v2.20 và ENV06-B hiện ở cả hai lượt; 74 cue Kalam Bold chỉ ở lượt đầu. Story Replay bắt đầu bằng take Jessica VA-839. Còn Owner duyệt ở 1× và dựng bản độ phân giải cuối. QG-6 còn mở.
+
+- **2026-12-12 · Story Replay v2.25.** [Bản ráp toàn tập](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/pilot01-v225-two-viewings.mp4) có 74 cue bubble ở lượt đầu và replay sạch ở 06:43. Giữ outro Owner đã thu; đã ráp thêm Jessica VA-839 vào thẻ mở 9,5 s và cập nhật chapter. Còn duyệt nhịp và khả năng đọc bubble ở chất lượng cuối, kiểm retention sau khi có dữ liệu. QG-6 còn mở.
+
 - **2026-12-12 · Hai lượt xem truyện (`Kalam Bold`).** Đã đồng bộ speech bubble `VA-829..831` sang font chuẩn ngách `Kalam-Bold.ttf` (`pack.json` role `display`, `Shared-Presentation-Design-System.md §2.4`), sửa `ExtractedBubbleOverlayLayer` (`1.0x` text fit + pop-in giữ tỉ lệ chữ, `max_font_ratio: 0.038`, `hold_highlight: true`, `pop_seconds: 0.0` cho câu nối) và dựng lại mẫu café 12 s ở 1080p30 ([pilot01-cafe-comic.mp4](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/pilot01-cafe-comic.mp4), [So bubble bật/tắt](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/bubble-on-off.jpg), [Soi cận auto-fit](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/comic-story-replay/bubble-auto-fit-review.jpg)). Chưa làm: Owner duyệt MP4 mới, thu lời dẫn Jessica cho replay, và triển khai timeline hai lượt toàn tập kèm chapter timestamps; `QG-6` còn mở.
 
 - **2026-12-12 · Outro có đủ thoại.** Đã nhập sáu take Owner, canh pose và phụ đề theo audio và ráp [outro 1080p30](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/signature-outro/pilot01-gemma-cap-outro-with-voice.mp4) vào [bản xem liền mạch](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/directors-cut-v224/pilot01-v224-continuous-outro-voice.mp4) tại 08:05,4. Vidkit timeline 30 clip, 0 issue; End Screen 12 s. Còn Owner duyệt hình và nhịp thoại ở 1×. QG-6 còn mở.

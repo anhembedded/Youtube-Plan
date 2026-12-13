@@ -78,3 +78,59 @@
 | Phiên bản | SHA-256 rút gọn | Phạm vi và kết luận |
 |---|---|---|
 | Opening v2.20 và full v2.17 | 4a460787d8f0 / 3e0f525e6e9a | Khung render mỗi giây, cận các điểm đọc vật chứng, caption/timecode. 5 nhóm P1 và 2 nhóm P2 về kể chuyện; sửa rồi xem lại. [Ghi chú trong storyboard](long/06_VISUAL_STORYBOARD.md#rà-độ-rõ-mạch-truyện--v220--v217--2026-12-10) |
+
+## Kiểm bản dựng v2.26 · 2026-12-12
+
+| Bản | SHA-256 (12 ký tự) | Mẫu | Kết luận |
+|---|---|---|---|
+| Pilot 01 long/en v2.26 | `316ef241cd66` | 1.398 khung ở 2 fps, soi riêng điểm cắt ở 10 fps nguồn | Sửa rồi duyệt lại, 2 chặn / 11 cao / 3 nhẹ. [Báo cáo và 14 bảng ảnh](owner-review/comic-story-replay/review-v226-2fps/REVIEW.md) |
+
+## Kiểm lại bản dựng v2.27 · 2026-12-12
+
+| Bản | SHA-256 (12 ký tự) | Kiểm | Kết luận |
+|---|---|---|---|
+| [Pilot 01 long/en v2.27](owner-review/comic-story-replay/pilot01-v227-two-viewings.mp4) | `569888c8a61a` | 7.090 frame nguồn, 453 frame Replay đối chiếu master, 75 cue đo auto-fit, −15,2 LUFS và −2,0 dBTP trên AAC cuối | Đã sửa và soi lại 16 điểm v2.26 ở bản review 480p10. [Bằng chứng và mốc](owner-review/comic-story-replay/review-v227/REVIEW.md). QG-6 chờ Owner xem ở tốc độ 1× và kiểm trên điện thoại. |
+
+## Tích hợp S04 vào Pilot 01 v2.28 · 2026-12-12
+
+[Bản ráp toàn tập](owner-review/comic-story-replay/pilot01-v228-two-viewings.mp4) `1b0dbab0266d`, 11:49, 854×480, 10 fps, 7 chapter. Soi 72 frame trong hai lượt và 8 frame sát biên. Toàn bộ PCM trùng bản v2.27. [Bằng chứng](owner-review/s04-v228/README.md#bản-toàn-tập). QG-6 chờ Owner duyệt.
+
+## Rà tiếng cười S04 v2.29 · 2026-12-12
+
+[Bản duyệt toàn tập](owner-review/comic-story-replay/pilot01-v229-two-viewings.mp4) `e9b577aa46be`. Hình và mốc chapter trùng v2.28. Đã đối chiếu hai mốc tiếng cười, mức mix -15.3 LUFS, -2.1 dBTP. [Clip trước/sau](owner-review/s04-v228/README.md#v229--tiếng-cười-của-gemma). QG-6 còn mở.
+
+## Rà camera v2.30 · 2026-12-12
+
+[Toàn tập](owner-review/comic-story-replay/pilot01-v230-two-viewings.mp4) `e45c7adaffef`, 11:49, 7 chapter. Đủ 7,090 frame nguồn, audio PCM trùng v2.29, các cue bubble vẫn ở lượt đầu. [Bản so sánh và vùng chữ](owner-review/camera-v230/README.md). QG-6 còn mở.
+
+## Rà nhịp gương v2.31 · 2026-12-12
+
+[Bản full](owner-review/comic-story-replay/pilot01-v231-two-viewings.mp4) `b75fb283c50d`, 7.090 frame, bảy chapter. Hình và Foley mới vào cùng mốc ở hai lượt. Đo -15.3 LUFS, -1.3 dBTP. [Khung kiểm và so sánh](owner-review/mirror-v231/README.md). QG-6 còn mở.
+
+## Notebook v2.32 · 2026-12-12
+
+[Bản blocking](owner-review/notebook-v232/README.md) 155.1 s, `db67978df1b2`, có năm câu từ truyện, mười tình huống và năm câu chốt. Đã kiểm xuất và khung chữ. Còn 20 pickup và 10 ô artwork để ráp chương final.
+
+**Bổ sung motion v2.32.** [Preview 24 fps](owner-review/notebook-v232/notebook-v232-motion.mp4) `a17ea811adb4`. Cả năm Note đã kiểm vùng mở trước, mở sau và giữ chữ. PCM trùng blocking. Còn 20 pickup và 10 artwork.
+
+**Notebook v2.32 có giọng.** [Bản dựng có 20 pickup](owner-review/notebook-v232/notebook-v232-voiced.mp4) `68d7a6ef0bf7`, 155.0 s, 24 fps. Kiểm ASR khớp 20 câu sau chuẩn hóa, đã canh mốc highlight theo take. Còn artwork cho 10 ô minh họa và QG-6.
+
+## Kiểm đầu vào trước build cuối · 2026-12-13
+
+Đã đối chiếu manifest Notebook v2.32 với kho thực tế. Có 20/20 pickup, thiếu 10/10 ảnh ví dụ NB-01A đến NB-05B. Đã giải mã hết bản full v2.31 (`b75fb283c50d`, 854×480, 10 fps) và bản Notebook có giọng, animation và cue (`a1a99228b61f`, 960×540, 24 fps) mà không lỗi. Hai file là bản duyệt. Release build và QC cuối chờ artwork và bản ráp đúng chất lượng đích. [Brief ảnh](owner-review/notebook-v232/ARTWORK.md). QG-6 đang mở.
+
+## QC kỹ thuật bản full có Notebook v2.32 · 2026-12-13
+
+[Bản duyệt 13:00,5](owner-review/comic-story-replay/pilot01-v232-notebook-full-review.mp4) `af14b2e07601`, 7 chapter, 960×540/24 fps, giải mã đủ 18.732 frame. 41 mẫu hình và 8 mẫu tiếng khớp nguồn. -16.3 LUFS, -2.0 dBTP. [Khung và chi tiết](owner-review/notebook-v232/README.md#bản-duyệt-toàn-tập-và-qc-kỹ-thuật--2026-12-13). Còn 10 ô ảnh và QC cuối ở chất lượng đích.
+
+## QC bản ráp Notebook v2.33 · 2026-12-13
+
+[Bản duyệt toàn tập 13:00,5](owner-review/comic-story-replay/pilot01-v233-notebook-full-review.mp4) `195671421516`. Đủ 10 ô ảnh đã rà tạo hình, 20 pickup và bốn tiếng giấy. Đã giải mã toàn bộ 18.732 frame, kiểm 41 mẫu hình, 8 mẫu tiếng và quét 1.561 mẫu ở 2 fps. −16,3 LUFS, −2,0 dBTP. [Mẫu Comic/Replay và hồ sơ QC](owner-review/notebook-v233/README.md). Còn render nguồn chất lượng đích, xem và nghe trên điện thoại. QG-6 mở.
+
+## QC bản duyệt 1080p v2.34 · 2026-12-13
+
+Bản 1920×1080/30 fps dài 13:00,5, `f4462622c0ca`, đủ bảy chapter và 23.415 frame giải mã. Đã so khung Comic/Replay, 2.265 mẫu Replay và 1.561 mẫu quét gần đen. AAC trùng v2.33. Ba insert ENV dùng nguồn 720p30. [Nguồn, số đo và khung kiểm](owner-review/native-v234/README.md). QG-6 chờ Owner xem 1× trên điện thoại.
+
+## QC chỉnh art và outro v2.35 · 2026-12-13
+
+Bản dựng 1080p30 tích hợp 13 ảnh mở đầu và 8 pose Gemma, cùng thay đổi ở Comic và Replay. End Screen 7 s, toàn tập 12:55,5. [Khung kiểm, số đo và nguồn](owner-review/art-style-v235/README.md). QG-6 chờ duyệt ở tốc độ thật trên điện thoại.

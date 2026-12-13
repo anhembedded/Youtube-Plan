@@ -1,0 +1,677 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.5,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 2.056,
+    "intent": "Opening location and entrance already choreographed"
+  },
+  {
+    "start": 1.5,
+    "end": 3.0,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 1.661,
+    "intent": "Opening location and entrance already choreographed"
+  },
+  {
+    "start": 3.0,
+    "end": 4.7,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 1.859,
+    "intent": "Opening location and entrance already choreographed"
+  },
+  {
+    "start": 4.7,
+    "end": 6.2,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 1.512,
+    "intent": "Opening location and entrance already choreographed"
+  },
+  {
+    "start": 6.2,
+    "end": 7.5,
+    "mode": "keep",
+    "planned_mode": "push",
+    "crop_percent": 0,
+    "align_delta": 12.429,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 7.5,
+    "end": 9.2,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.65,
+    "align_delta": 0.025,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 9.2,
+    "end": 10.8,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.59,
+    "align_delta": 0.066,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 10.8,
+    "end": 13.5,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.7,
+    "align_delta": 0.096,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 13.5,
+    "end": 14.8,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.43,
+    "align_delta": 0.009,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 14.8,
+    "end": 16.2,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.48,
+    "align_delta": 0.011,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 16.2,
+    "end": 17.4,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.37,
+    "align_delta": 0.059,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 17.4,
+    "end": 19.3,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.7,
+    "align_delta": 0.089,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 19.3,
+    "end": 20.2,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.21,
+    "align_delta": 0.016,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 20.2,
+    "end": 22.3,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.7,
+    "align_delta": 0.04,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 22.3,
+    "end": 26.1,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.7,
+    "align_delta": 0.075,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 26.1,
+    "end": 29.6,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.7,
+    "align_delta": 1.671,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 29.6,
+    "end": 32.3,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.7,
+    "align_delta": 0.122,
+    "intent": "Try-on montage, match action and protect paper gutters"
+  },
+  {
+    "start": 32.3,
+    "end": 34.5,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.5,
+    "align_delta": 0.075,
+    "intent": "Phone connection and Cap's laptop"
+  },
+  {
+    "start": 34.5,
+    "end": 35.8,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.26,
+    "align_delta": 0.035,
+    "intent": "Phone connection and Cap's laptop"
+  },
+  {
+    "start": 35.8,
+    "end": 39.9,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.5,
+    "align_delta": 1.035,
+    "intent": "Phone connection and Cap's laptop"
+  },
+  {
+    "start": 39.9,
+    "end": 43.0,
+    "mode": "keep",
+    "planned_mode": "drift",
+    "crop_percent": 0,
+    "align_delta": 2.61,
+    "intent": "Keep both sides of the call readable"
+  },
+  {
+    "start": 43.0,
+    "end": 48.4,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.9,
+    "align_delta": 0.074,
+    "intent": "Close in gently on Gemma's disappointment and new idea"
+  },
+  {
+    "start": 48.4,
+    "end": 56.9,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.9,
+    "align_delta": 0.084,
+    "intent": "Close in gently on Gemma's disappointment and new idea"
+  },
+  {
+    "start": 56.9,
+    "end": 58.2,
+    "mode": "panels",
+    "planned_mode": "panels",
+    "crop_percent": 0.84,
+    "align_delta": 0.347,
+    "intent": "Three-step cooking page, preserve timed reveals"
+  },
+  {
+    "start": 58.2,
+    "end": 58.5,
+    "mode": "keep",
+    "planned_mode": "panels",
+    "crop_percent": 0,
+    "align_delta": 12.318,
+    "intent": "Three-step cooking page, preserve timed reveals"
+  },
+  {
+    "start": 58.5,
+    "end": 60.7,
+    "mode": "panels",
+    "planned_mode": "panels",
+    "crop_percent": 1.0,
+    "align_delta": 0.103,
+    "intent": "Three-step cooking page, preserve timed reveals"
+  },
+  {
+    "start": 60.7,
+    "end": 61.0,
+    "mode": "keep",
+    "planned_mode": "panels",
+    "crop_percent": 0,
+    "align_delta": 14.074,
+    "intent": "Three-step cooking page, preserve timed reveals"
+  },
+  {
+    "start": 61.0,
+    "end": 62.1,
+    "mode": "panels",
+    "planned_mode": "panels",
+    "crop_percent": 0.77,
+    "align_delta": 0.024,
+    "intent": "Three-step cooking page, preserve timed reveals"
+  },
+  {
+    "start": 62.1,
+    "end": 62.9,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.42,
+    "align_delta": 0.002,
+    "intent": "Recognize the same elaborate updo"
+  },
+  {
+    "start": 62.9,
+    "end": 64.3,
+    "mode": "pull",
+    "planned_mode": "pull",
+    "crop_percent": 3.14,
+    "align_delta": 0.084,
+    "intent": "Open out to reveal pajamas and the ramen bowl"
+  },
+  {
+    "start": 64.3,
+    "end": 66.4,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 4.3,
+    "align_delta": 0.027,
+    "intent": "Follow Gemma's TV laugh"
+  },
+  {
+    "start": 66.4,
+    "end": 69.8,
+    "mode": "pull",
+    "planned_mode": "pull",
+    "crop_percent": 2.3,
+    "align_delta": 0.008,
+    "intent": "Settle back as her shoulders drop and the chopsticks rest"
+  },
+  {
+    "start": 69.8,
+    "end": 73.0,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.6,
+    "align_delta": 0.016,
+    "intent": "Small move toward the self-talk, before the window"
+  },
+  {
+    "start": 73.0,
+    "end": 74.6,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 1.18,
+    "intent": "Preserve the rainy window and dawn transition"
+  },
+  {
+    "start": 74.6,
+    "end": 74.9,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 20.706,
+    "intent": "Preserve the rainy window and dawn transition"
+  },
+  {
+    "start": 74.9,
+    "end": 75.9,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 2.68,
+    "intent": "Preserve the rainy window and dawn transition"
+  },
+  {
+    "start": 75.9,
+    "end": 76.2,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 14.918,
+    "intent": "Preserve the rainy window and dawn transition"
+  },
+  {
+    "start": 76.2,
+    "end": 77.2,
+    "mode": "keep",
+    "planned_mode": "keep",
+    "crop_percent": 0,
+    "align_delta": 2.623,
+    "intent": "Preserve the rainy window and dawn transition"
+  },
+  {
+    "start": 77.2,
+    "end": 80.8,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.0,
+    "align_delta": 0.139,
+    "intent": "Leo at the door into the café"
+  },
+  {
+    "start": 80.8,
+    "end": 81.9,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 1.55,
+    "align_delta": 0.053,
+    "intent": "Leo at the door into the café"
+  },
+  {
+    "start": 81.9,
+    "end": 82.8,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 1.42,
+    "align_delta": 0.011,
+    "intent": "Leo at the door into the café"
+  },
+  {
+    "start": 82.8,
+    "end": 83.8,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.56,
+    "align_delta": 0.056,
+    "intent": "Gemma's attention travels to the cup"
+  },
+  {
+    "start": 83.8,
+    "end": 85.3,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.9,
+    "align_delta": 0.036,
+    "intent": "Gemma's attention travels to the cup"
+  },
+  {
+    "start": 85.3,
+    "end": 87.9,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.1,
+    "align_delta": 0.11,
+    "intent": "Gemma's attention travels to the cup"
+  },
+  {
+    "start": 87.9,
+    "end": 91.9,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.7,
+    "align_delta": 0.114,
+    "intent": "Café conversation; preserve both eye lines"
+  },
+  {
+    "start": 91.9,
+    "end": 98.3,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.7,
+    "align_delta": 0.108,
+    "intent": "Café conversation; preserve both eye lines"
+  },
+  {
+    "start": 98.3,
+    "end": 107.5,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.7,
+    "align_delta": 0.072,
+    "intent": "Café conversation; preserve both eye lines"
+  },
+  {
+    "start": 107.5,
+    "end": 118.4,
+    "mode": "panels",
+    "planned_mode": "panels",
+    "crop_percent": 1.1,
+    "align_delta": 0.025,
+    "intent": "Checklist and faces share the page"
+  },
+  {
+    "start": 118.4,
+    "end": 121.0,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.8,
+    "align_delta": 0.195,
+    "intent": "Cap's deadpan; leave his response room"
+  },
+  {
+    "start": 121.0,
+    "end": 125.4,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.8,
+    "align_delta": 0.022,
+    "intent": "Cap's deadpan; leave his response room"
+  },
+  {
+    "start": 125.4,
+    "end": 129.0,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.1,
+    "align_delta": 0.127,
+    "intent": "Conversation starts to relax"
+  },
+  {
+    "start": 129.0,
+    "end": 134.1,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.1,
+    "align_delta": 0.07,
+    "intent": "Conversation starts to relax"
+  },
+  {
+    "start": 134.1,
+    "end": 136.8,
+    "mode": "panels",
+    "planned_mode": "panels",
+    "crop_percent": 1.2,
+    "align_delta": 0.044,
+    "intent": "Street, footsteps, gallery arrival"
+  },
+  {
+    "start": 136.8,
+    "end": 140.8,
+    "mode": "panels",
+    "planned_mode": "panels",
+    "crop_percent": 1.2,
+    "align_delta": 0.053,
+    "intent": "Street, footsteps, gallery arrival"
+  },
+  {
+    "start": 140.8,
+    "end": 141.7,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 0.99,
+    "align_delta": 0.05,
+    "intent": "Give CLOSED and the reaction time to register"
+  },
+  {
+    "start": 141.7,
+    "end": 146.5,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.4,
+    "align_delta": 0.068,
+    "intent": "Give CLOSED and the reaction time to register"
+  },
+  {
+    "start": 146.5,
+    "end": 150.8,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.3,
+    "align_delta": 0.057,
+    "intent": "Follow the look to the market"
+  },
+  {
+    "start": 150.8,
+    "end": 157.4,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.3,
+    "align_delta": 0.082,
+    "intent": "Follow the look to the market"
+  },
+  {
+    "start": 157.4,
+    "end": 161.5,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.3,
+    "align_delta": 0.235,
+    "intent": "Follow the look to the market"
+  },
+  {
+    "start": 161.5,
+    "end": 164.0,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.3,
+    "align_delta": 0.025,
+    "intent": "Follow the look to the market"
+  },
+  {
+    "start": 164.0,
+    "end": 165.7,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.23,
+    "align_delta": 0.031,
+    "intent": "Follow the look to the market"
+  },
+  {
+    "start": 165.7,
+    "end": 167.2,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.08,
+    "align_delta": 0.03,
+    "intent": "Follow the look to the market"
+  },
+  {
+    "start": 167.2,
+    "end": 169.1,
+    "mode": "keep",
+    "planned_mode": "push",
+    "crop_percent": 0,
+    "align_delta": 5.271,
+    "intent": "Lead through the street into the stalls"
+  },
+  {
+    "start": 169.1,
+    "end": 170.6,
+    "mode": "keep",
+    "planned_mode": "push",
+    "crop_percent": 0,
+    "align_delta": 2.991,
+    "intent": "Lead through the street into the stalls"
+  },
+  {
+    "start": 170.6,
+    "end": 172.1,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 1.99,
+    "align_delta": 0.039,
+    "intent": "Lead through the street into the stalls"
+  },
+  {
+    "start": 172.1,
+    "end": 180.1,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.8,
+    "align_delta": 0.057,
+    "intent": "Cups and dry joke at the ceramics stall"
+  },
+  {
+    "start": 180.1,
+    "end": 182.8,
+    "mode": "push",
+    "planned_mode": "push",
+    "crop_percent": 2.8,
+    "align_delta": 0.042,
+    "intent": "Cups and dry joke at the ceramics stall"
+  },
+  {
+    "start": 182.8,
+    "end": 184.1,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 1.93,
+    "align_delta": 0.074,
+    "intent": "Discover the poster and then the people"
+  },
+  {
+    "start": 184.1,
+    "end": 196.3,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.3,
+    "align_delta": 0.012,
+    "intent": "Discover the poster and then the people"
+  },
+  {
+    "start": 196.3,
+    "end": 200.9,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.8,
+    "align_delta": 0.103,
+    "intent": "Walk with Gemma and Cap into the close"
+  },
+  {
+    "start": 200.9,
+    "end": 208.7,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.8,
+    "align_delta": 0.14,
+    "intent": "Walk with Gemma and Cap into the close"
+  },
+  {
+    "start": 208.7,
+    "end": 216.5,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.8,
+    "align_delta": 0.034,
+    "intent": "Walk with Gemma and Cap into the close"
+  },
+  {
+    "start": 216.5,
+    "end": 220.2,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.8,
+    "align_delta": 0.013,
+    "intent": "Walk with Gemma and Cap into the close"
+  },
+  {
+    "start": 220.2,
+    "end": 223.4,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.8,
+    "align_delta": 0.045,
+    "intent": "Walk with Gemma and Cap into the close"
+  },
+  {
+    "start": 223.4,
+    "end": 226.5,
+    "mode": "drift",
+    "planned_mode": "drift",
+    "crop_percent": 2.8,
+    "align_delta": 0.204,
+    "intent": "Walk with Gemma and Cap into the close"
+  }
+]

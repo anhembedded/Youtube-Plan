@@ -1,0 +1,1776 @@
+[
+  {
+    "file": "NB-01A-1_jessica.mp3",
+    "voice": "Jessica",
+    "text": "Sorry, I can’t make dinner tonight. Something came up at home.",
+    "id": "qgICNm2j5SeCUHQhG5ev",
+    "session": "BzNA99kD1g37TAKFosA2",
+    "duration": 4,
+    "words": [
+      {
+        "text": "[apologetic,",
+        "type": "word",
+        "start": 0,
+        "end": 0.137
+      },
+      {
+        "text": "texting",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.28
+      },
+      {
+        "text": "naturally]",
+        "type": "word",
+        "start": 0.34,
+        "end": 0.52
+      },
+      {
+        "text": "Sorry,",
+        "type": "word",
+        "start": 0.58,
+        "end": 0.88
+      },
+      {
+        "text": "I",
+        "type": "word",
+        "start": 1.04,
+        "end": 1.12
+      },
+      {
+        "text": "can’t",
+        "type": "word",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "make",
+        "type": "word",
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "text": "dinner",
+        "type": "word",
+        "start": 1.6,
+        "end": 1.84
+      },
+      {
+        "text": "tonight.",
+        "type": "word",
+        "start": 1.92,
+        "end": 2.44
+      },
+      {
+        "text": "Something",
+        "type": "word",
+        "start": 2.64,
+        "end": 2.88
+      },
+      {
+        "text": "came",
+        "type": "word",
+        "start": 2.96,
+        "end": 3.12
+      },
+      {
+        "text": "up",
+        "type": "word",
+        "start": 3.16,
+        "end": 3.2
+      },
+      {
+        "text": "at",
+        "type": "word",
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "text": "home.",
+        "type": "word",
+        "start": 3.44,
+        "end": 4.08
+      }
+    ],
+    "file_seconds": 4.0
+  },
+  {
+    "file": "NB-01B-1_mark.mp3",
+    "voice": "Mark",
+    "text": "Sorry I’m late. Something came up.",
+    "id": "Rn0VDfKix7UaPu2cVrXs",
+    "session": "EswAevIhqIdtbWiquAJM",
+    "duration": 2.32,
+    "words": [
+      {
+        "text": "[short,",
+        "type": "word",
+        "start": 0,
+        "end": 0.096
+      },
+      {
+        "text": "apologetic]",
+        "type": "word",
+        "start": 0.12,
+        "end": 0.216
+      },
+      {
+        "text": "Sorry",
+        "type": "word",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "I’m",
+        "type": "word",
+        "start": 0.533,
+        "end": 0.64
+      },
+      {
+        "text": "late.",
+        "type": "word",
+        "start": 0.8,
+        "end": 1.16
+      },
+      {
+        "text": "Something",
+        "type": "word",
+        "start": 1.36,
+        "end": 1.68
+      },
+      {
+        "text": "came",
+        "type": "word",
+        "start": 1.8,
+        "end": 1.92
+      },
+      {
+        "text": "up.",
+        "type": "word",
+        "start": 2,
+        "end": 2.4
+      }
+    ],
+    "file_seconds": 2.32
+  },
+  {
+    "file": "NB-01G_jessica.mp3",
+    "voice": "Jessica",
+    "text": "Say ‘something came up’ when something unexpected changes your plans. You can leave out the details.",
+    "id": "U8ln2c9DXNMkaZavpWyt",
+    "session": "vHZd1qJ6REozFho3xBi6",
+    "duration": 6.32,
+    "words": [
+      {
+        "text": "[warm,",
+        "type": "word",
+        "start": 0,
+        "end": 0.1
+      },
+      {
+        "text": "clear,",
+        "type": "word",
+        "start": 0.11,
+        "end": 0.13
+      },
+      {
+        "text": "like",
+        "type": "word",
+        "start": 0.14,
+        "end": 0.15
+      },
+      {
+        "text": "a",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.17
+      },
+      {
+        "text": "helpful",
+        "type": "word",
+        "start": 0.18,
+        "end": 0.2
+      },
+      {
+        "text": "friend]",
+        "type": "word",
+        "start": 0.21,
+        "end": 0.23
+      },
+      {
+        "text": "Say",
+        "type": "word",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "‘something",
+        "type": "word",
+        "start": 0.88,
+        "end": 1.28
+      },
+      {
+        "text": "came",
+        "type": "word",
+        "start": 1.4,
+        "end": 1.52
+      },
+      {
+        "text": "up’",
+        "type": "word",
+        "start": 1.6,
+        "end": 2
+      },
+      {
+        "text": "when",
+        "type": "word",
+        "start": 2.08,
+        "end": 2.24
+      },
+      {
+        "text": "something",
+        "type": "word",
+        "start": 2.4,
+        "end": 2.56
+      },
+      {
+        "text": "unexpected",
+        "type": "word",
+        "start": 2.64,
+        "end": 3.36
+      },
+      {
+        "text": "changes",
+        "type": "word",
+        "start": 3.52,
+        "end": 3.68
+      },
+      {
+        "text": "your",
+        "type": "word",
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "text": "plans.",
+        "type": "word",
+        "start": 4.28,
+        "end": 4.76
+      },
+      {
+        "text": "You",
+        "type": "word",
+        "start": 4.8,
+        "end": 4.88
+      },
+      {
+        "text": "can",
+        "type": "word",
+        "start": 4.96,
+        "end": 5.04
+      },
+      {
+        "text": "leave",
+        "type": "word",
+        "start": 5.12,
+        "end": 5.2
+      },
+      {
+        "text": "out",
+        "type": "word",
+        "start": 5.28,
+        "end": 5.36
+      },
+      {
+        "text": "the",
+        "type": "word",
+        "start": 5.4,
+        "end": 5.44
+      },
+      {
+        "text": "details.",
+        "type": "word",
+        "start": 5.72,
+        "end": 6.32
+      }
+    ],
+    "file_seconds": 6.32
+  },
+  {
+    "file": "NB-02A-1_mark.mp3",
+    "voice": "Mark",
+    "text": "Coffee after work?",
+    "id": "Ub7W8ag2vN2Cuttk75cF",
+    "session": "qq9rRnnrL2Z02pLVGfd7",
+    "duration": 1.36,
+    "words": [
+      {
+        "text": "[casual",
+        "type": "word",
+        "start": 0,
+        "end": 0.133
+      },
+      {
+        "text": "invitation]",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.213
+      },
+      {
+        "text": "Coffee",
+        "type": "word",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "after",
+        "type": "word",
+        "start": 0.56,
+        "end": 0.72
+      },
+      {
+        "text": "work?",
+        "type": "word",
+        "start": 0.8,
+        "end": 1.36
+      }
+    ],
+    "file_seconds": 1.36
+  },
+  {
+    "file": "NB-02A-2_jessica.mp3",
+    "voice": "Jessica",
+    "text": "I’d love to, but I’m busy today. Can we take a rain check?",
+    "id": "mgpFcS2IYh1RZOJknMIy",
+    "session": "7WqaCqQcewHkNPpbG5qL",
+    "duration": 4.32,
+    "words": [
+      {
+        "text": "[friendly,",
+        "type": "word",
+        "start": 0,
+        "end": 0.028
+      },
+      {
+        "text": "genuinely",
+        "type": "word",
+        "start": 0.034,
+        "end": 0.054
+      },
+      {
+        "text": "interested]",
+        "type": "word",
+        "start": 0.061,
+        "end": 0.077
+      },
+      {
+        "text": "I’d",
+        "type": "word",
+        "start": 0.084,
+        "end": 0.324
+      },
+      {
+        "text": "love",
+        "type": "word",
+        "start": 0.404,
+        "end": 0.644
+      },
+      {
+        "text": "to,",
+        "type": "word",
+        "start": 0.724,
+        "end": 1.164
+      },
+      {
+        "text": "but",
+        "type": "word",
+        "start": 1.364,
+        "end": 1.684
+      },
+      {
+        "text": "I’m",
+        "type": "word",
+        "start": 1.844,
+        "end": 2.004
+      },
+      {
+        "text": "busy",
+        "type": "word",
+        "start": 2.164,
+        "end": 2.324
+      },
+      {
+        "text": "today.",
+        "type": "word",
+        "start": 2.524,
+        "end": 2.924
+      },
+      {
+        "text": "Can",
+        "type": "word",
+        "start": 3.124,
+        "end": 3.284
+      },
+      {
+        "text": "we",
+        "type": "word",
+        "start": 3.324,
+        "end": 3.364
+      },
+      {
+        "text": "take",
+        "type": "word",
+        "start": 3.444,
+        "end": 3.524
+      },
+      {
+        "text": "a",
+        "type": "word",
+        "start": 3.604,
+        "end": 3.644
+      },
+      {
+        "text": "rain",
+        "type": "word",
+        "start": 3.684,
+        "end": 3.844
+      },
+      {
+        "text": "check?",
+        "type": "word",
+        "start": 4.004,
+        "end": 4.404
+      }
+    ],
+    "file_seconds": 4.32
+  },
+  {
+    "file": "NB-02B-1_jessica.mp3",
+    "voice": "Jessica",
+    "text": "Can we take a rain check on the movie? How about Saturday?",
+    "id": "rQcsoJvlV2cvlbgKeDrA",
+    "session": "49BKhbxJVEFuhqHEevVz",
+    "duration": 3.44,
+    "words": [
+      {
+        "text": "[warm,",
+        "type": "word",
+        "start": 0,
+        "end": 0.025
+      },
+      {
+        "text": "suggesting",
+        "type": "word",
+        "start": 0.031,
+        "end": 0.044
+      },
+      {
+        "text": "another",
+        "type": "word",
+        "start": 0.05,
+        "end": 0.057
+      },
+      {
+        "text": "day]",
+        "type": "word",
+        "start": 0.063,
+        "end": 0.075
+      },
+      {
+        "text": "Can",
+        "type": "word",
+        "start": 0.081,
+        "end": 0.241
+      },
+      {
+        "text": "we",
+        "type": "word",
+        "start": 0.321,
+        "end": 0.401
+      },
+      {
+        "text": "take",
+        "type": "word",
+        "start": 0.481,
+        "end": 0.561
+      },
+      {
+        "text": "a",
+        "type": "word",
+        "start": 0.641,
+        "end": 0.721
+      },
+      {
+        "text": "rain",
+        "type": "word",
+        "start": 0.841,
+        "end": 0.961
+      },
+      {
+        "text": "check",
+        "type": "word",
+        "start": 1.081,
+        "end": 1.201
+      },
+      {
+        "text": "on",
+        "type": "word",
+        "start": 1.241,
+        "end": 1.281
+      },
+      {
+        "text": "the",
+        "type": "word",
+        "start": 1.321,
+        "end": 1.361
+      },
+      {
+        "text": "movie?",
+        "type": "word",
+        "start": 1.441,
+        "end": 2.041
+      },
+      {
+        "text": "How",
+        "type": "word",
+        "start": 2.241,
+        "end": 2.321
+      },
+      {
+        "text": "about",
+        "type": "word",
+        "start": 2.401,
+        "end": 2.561
+      },
+      {
+        "text": "Saturday?",
+        "type": "word",
+        "start": 2.641,
+        "end": 3.281
+      }
+    ],
+    "file_seconds": 3.44
+  },
+  {
+    "file": "NB-02G_jessica.mp3",
+    "voice": "Jessica",
+    "text": "A rain check means you’d still like to do it, just another time.",
+    "id": "VTlb114XjllSmg5DWluR",
+    "session": "ecSxmpXiLBaoRbpxTWmx",
+    "duration": 3.84,
+    "words": [
+      {
+        "text": "[warm,",
+        "type": "word",
+        "start": 0,
+        "end": 0.018
+      },
+      {
+        "text": "clear,",
+        "type": "word",
+        "start": 0.022,
+        "end": 0.031
+      },
+      {
+        "text": "like",
+        "type": "word",
+        "start": 0.036,
+        "end": 0.04
+      },
+      {
+        "text": "a",
+        "type": "word",
+        "start": 0.044,
+        "end": 0.049
+      },
+      {
+        "text": "helpful",
+        "type": "word",
+        "start": 0.053,
+        "end": 0.062
+      },
+      {
+        "text": "friend]",
+        "type": "word",
+        "start": 0.066,
+        "end": 0.077
+      },
+      {
+        "text": "A",
+        "type": "word",
+        "start": 0.081,
+        "end": 0.161
+      },
+      {
+        "text": "rain",
+        "type": "word",
+        "start": 0.281,
+        "end": 0.401
+      },
+      {
+        "text": "check",
+        "type": "word",
+        "start": 0.481,
+        "end": 0.721
+      },
+      {
+        "text": "means",
+        "type": "word",
+        "start": 0.801,
+        "end": 1.041
+      },
+      {
+        "text": "you’d",
+        "type": "word",
+        "start": 1.121,
+        "end": 1.361
+      },
+      {
+        "text": "still",
+        "type": "word",
+        "start": 1.441,
+        "end": 1.601
+      },
+      {
+        "text": "like",
+        "type": "word",
+        "start": 1.681,
+        "end": 1.761
+      },
+      {
+        "text": "to",
+        "type": "word",
+        "start": 1.841,
+        "end": 1.921
+      },
+      {
+        "text": "do",
+        "type": "word",
+        "start": 2.001,
+        "end": 2.081
+      },
+      {
+        "text": "it,",
+        "type": "word",
+        "start": 2.161,
+        "end": 2.481
+      },
+      {
+        "text": "just",
+        "type": "word",
+        "start": 2.641,
+        "end": 2.801
+      },
+      {
+        "text": "another",
+        "type": "word",
+        "start": 2.961,
+        "end": 3.121
+      },
+      {
+        "text": "time.",
+        "type": "word",
+        "start": 3.321,
+        "end": 3.841
+      }
+    ],
+    "file_seconds": 3.84
+  },
+  {
+    "file": "NB-03A-1_jessica.mp3",
+    "voice": "Jessica",
+    "text": "We planned to cook, but we ended up ordering pizza.",
+    "id": "ys63iri3vwiUj6Zn9dU9",
+    "session": "jgRmxyyxMZOtfEfkERx8",
+    "duration": 3.52,
+    "words": [
+      {
+        "text": "[amused",
+        "type": "word",
+        "start": 0,
+        "end": 0.058
+      },
+      {
+        "text": "in",
+        "type": "word",
+        "start": 0.073,
+        "end": 0.087
+      },
+      {
+        "text": "hindsight]",
+        "type": "word",
+        "start": 0.102,
+        "end": 0.145
+      },
+      {
+        "text": "We",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "planned",
+        "type": "word",
+        "start": 0.4,
+        "end": 0.72
+      },
+      {
+        "text": "to",
+        "type": "word",
+        "start": 0.8,
+        "end": 0.88
+      },
+      {
+        "text": "cook,",
+        "type": "word",
+        "start": 1.08,
+        "end": 1.4
+      },
+      {
+        "text": "but",
+        "type": "word",
+        "start": 1.52,
+        "end": 1.76
+      },
+      {
+        "text": "we",
+        "type": "word",
+        "start": 1.84,
+        "end": 1.92
+      },
+      {
+        "text": "ended",
+        "type": "word",
+        "start": 2,
+        "end": 2.24
+      },
+      {
+        "text": "up",
+        "type": "word",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "ordering",
+        "type": "word",
+        "start": 2.6,
+        "end": 2.8
+      },
+      {
+        "text": "pizza.",
+        "type": "word",
+        "start": 3.04,
+        "end": 3.52
+      }
+    ],
+    "file_seconds": 3.52
+  },
+  {
+    "file": "NB-03B-1_mark.mp3",
+    "voice": "Mark",
+    "text": "We took the wrong train and ended up spending the afternoon at the beach.",
+    "id": "hXWQo3Xxukm55eAWQCX0",
+    "session": "QWGPegYC7SDIYNZ6x2tD",
+    "duration": 4.08,
+    "words": [
+      {
+        "text": "[dry",
+        "type": "word",
+        "start": 0,
+        "end": 0.06
+      },
+      {
+        "text": "amusement]",
+        "type": "word",
+        "start": 0.08,
+        "end": 0.14
+      },
+      {
+        "text": "We",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "took",
+        "type": "word",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "the",
+        "type": "word",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "wrong",
+        "type": "word",
+        "start": 0.88,
+        "end": 1.04
+      },
+      {
+        "text": "train",
+        "type": "word",
+        "start": 1.12,
+        "end": 1.52
+      },
+      {
+        "text": "and",
+        "type": "word",
+        "start": 1.64,
+        "end": 1.76
+      },
+      {
+        "text": "ended",
+        "type": "word",
+        "start": 1.88,
+        "end": 2
+      },
+      {
+        "text": "up",
+        "type": "word",
+        "start": 2.08,
+        "end": 2.16
+      },
+      {
+        "text": "spending",
+        "type": "word",
+        "start": 2.2,
+        "end": 2.48
+      },
+      {
+        "text": "the",
+        "type": "word",
+        "start": 2.52,
+        "end": 2.56
+      },
+      {
+        "text": "afternoon",
+        "type": "word",
+        "start": 2.64,
+        "end": 3.04
+      },
+      {
+        "text": "at",
+        "type": "word",
+        "start": 3.08,
+        "end": 3.12
+      },
+      {
+        "text": "the",
+        "type": "word",
+        "start": 3.2,
+        "end": 3.28
+      },
+      {
+        "text": "beach.",
+        "type": "word",
+        "start": 3.36,
+        "end": 4.08
+      }
+    ],
+    "file_seconds": 4.08
+  },
+  {
+    "file": "NB-03G_jessica.mp3",
+    "voice": "Jessica",
+    "text": "‘Ended up’ tells us what finally happened, often after a change of plan.",
+    "id": "urRaD0L8uAzomqO1m225",
+    "session": "bNuPTmI7ErFaSlZa3013",
+    "duration": 5.04,
+    "words": [
+      {
+        "text": "[warm,",
+        "type": "word",
+        "start": 0,
+        "end": 0.09
+      },
+      {
+        "text": "clear,",
+        "type": "word",
+        "start": 0.095,
+        "end": 0.105
+      },
+      {
+        "text": "like",
+        "type": "word",
+        "start": 0.11,
+        "end": 0.115
+      },
+      {
+        "text": "a",
+        "type": "word",
+        "start": 0.12,
+        "end": 0.125
+      },
+      {
+        "text": "helpful",
+        "type": "word",
+        "start": 0.13,
+        "end": 0.14
+      },
+      {
+        "text": "friend]",
+        "type": "word",
+        "start": 0.145,
+        "end": 0.156
+      },
+      {
+        "text": "‘Ended",
+        "type": "word",
+        "start": 0.161,
+        "end": 0.481
+      },
+      {
+        "text": "up’",
+        "type": "word",
+        "start": 0.561,
+        "end": 0.961
+      },
+      {
+        "text": "tells",
+        "type": "word",
+        "start": 1.041,
+        "end": 1.201
+      },
+      {
+        "text": "us",
+        "type": "word",
+        "start": 1.281,
+        "end": 1.441
+      },
+      {
+        "text": "what",
+        "type": "word",
+        "start": 1.561,
+        "end": 1.681
+      },
+      {
+        "text": "finally",
+        "type": "word",
+        "start": 1.841,
+        "end": 2.241
+      },
+      {
+        "text": "happened,",
+        "type": "word",
+        "start": 2.401,
+        "end": 2.961
+      },
+      {
+        "text": "often",
+        "type": "word",
+        "start": 3.121,
+        "end": 3.521
+      },
+      {
+        "text": "after",
+        "type": "word",
+        "start": 3.601,
+        "end": 3.761
+      },
+      {
+        "text": "a",
+        "type": "word",
+        "start": 3.921,
+        "end": 4.001
+      },
+      {
+        "text": "change",
+        "type": "word",
+        "start": 4.081,
+        "end": 4.161
+      },
+      {
+        "text": "of",
+        "type": "word",
+        "start": 4.241,
+        "end": 4.321
+      },
+      {
+        "text": "plan.",
+        "type": "word",
+        "start": 4.521,
+        "end": 5.041
+      }
+    ],
+    "file_seconds": 5.04
+  },
+  {
+    "file": "NB-04A-1_mark.mp3",
+    "voice": "Mark",
+    "text": "How was your Sunday?",
+    "id": "TcL1YtHy4AywF2TeOxXl",
+    "session": "VHHQWhnIX38rngACGNfV",
+    "duration": 1.44,
+    "words": [
+      {
+        "text": "[curious,",
+        "type": "word",
+        "start": 0,
+        "end": 0.206
+      },
+      {
+        "text": "casual]",
+        "type": "word",
+        "start": 0.229,
+        "end": 0.297
+      },
+      {
+        "text": "How",
+        "type": "word",
+        "start": 0.32,
+        "end": 0.4
+      },
+      {
+        "text": "was",
+        "type": "word",
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "text": "your",
+        "type": "word",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "Sunday?",
+        "type": "word",
+        "start": 0.8,
+        "end": 1.44
+      }
+    ],
+    "file_seconds": 1.44
+  },
+  {
+    "file": "NB-04A-2_jessica.mp3",
+    "voice": "Jessica",
+    "text": "It was pretty chill. I stayed home and read.",
+    "id": "fDHIP3jwodJGTZkBSFpO",
+    "session": "kOnzgpZOEVoThIyecWEg",
+    "duration": 2.88,
+    "words": [
+      {
+        "text": "[easy",
+        "type": "word",
+        "start": 0,
+        "end": 0.09
+      },
+      {
+        "text": "and",
+        "type": "word",
+        "start": 0.1,
+        "end": 0.11
+      },
+      {
+        "text": "relaxed]",
+        "type": "word",
+        "start": 0.12,
+        "end": 0.15
+      },
+      {
+        "text": "It",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "was",
+        "type": "word",
+        "start": 0.44,
+        "end": 0.56
+      },
+      {
+        "text": "pretty",
+        "type": "word",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "chill.",
+        "type": "word",
+        "start": 0.92,
+        "end": 1.6
+      },
+      {
+        "text": "I",
+        "type": "word",
+        "start": 1.68,
+        "end": 1.76
+      },
+      {
+        "text": "stayed",
+        "type": "word",
+        "start": 1.8,
+        "end": 2
+      },
+      {
+        "text": "home",
+        "type": "word",
+        "start": 2.12,
+        "end": 2.24
+      },
+      {
+        "text": "and",
+        "type": "word",
+        "start": 2.28,
+        "end": 2.32
+      },
+      {
+        "text": "read.",
+        "type": "word",
+        "start": 2.48,
+        "end": 2.96
+      }
+    ],
+    "file_seconds": 2.88
+  },
+  {
+    "file": "NB-04B-1_jessica.mp3",
+    "voice": "Jessica",
+    "text": "How was the get-together?",
+    "id": "stIoEOexEb3mQp9pGdpi",
+    "session": "MMW9fzXcDLlwa15MwGCo",
+    "duration": 1.68,
+    "words": [
+      {
+        "text": "[interested,",
+        "type": "word",
+        "start": 0,
+        "end": 0.064
+      },
+      {
+        "text": "conversational]",
+        "type": "word",
+        "start": 0.08,
+        "end": 0.144
+      },
+      {
+        "text": "How",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "was",
+        "type": "word",
+        "start": 0.4,
+        "end": 0.48
+      },
+      {
+        "text": "the",
+        "type": "word",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "get-together?",
+        "type": "word",
+        "start": 0.72,
+        "end": 1.68
+      }
+    ],
+    "file_seconds": 1.68
+  },
+  {
+    "file": "NB-04B-2_mark.mp3",
+    "voice": "Mark",
+    "text": "Pretty chill. We just sat around and talked.",
+    "id": "jrtFtDMZLodOf9uz3dDE",
+    "session": "67IDyAkLxnwRxakgQTsA",
+    "duration": 2.88,
+    "words": [
+      {
+        "text": "[low-key,",
+        "type": "word",
+        "start": 0,
+        "end": 0.089
+      },
+      {
+        "text": "warm]",
+        "type": "word",
+        "start": 0.107,
+        "end": 0.142
+      },
+      {
+        "text": "Pretty",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "chill.",
+        "type": "word",
+        "start": 0.48,
+        "end": 1
+      },
+      {
+        "text": "We",
+        "type": "word",
+        "start": 1.2,
+        "end": 1.36
+      },
+      {
+        "text": "just",
+        "type": "word",
+        "start": 1.48,
+        "end": 1.6
+      },
+      {
+        "text": "sat",
+        "type": "word",
+        "start": 1.76,
+        "end": 1.92
+      },
+      {
+        "text": "around",
+        "type": "word",
+        "start": 2.04,
+        "end": 2.16
+      },
+      {
+        "text": "and",
+        "type": "word",
+        "start": 2.24,
+        "end": 2.32
+      },
+      {
+        "text": "talked.",
+        "type": "word",
+        "start": 2.44,
+        "end": 2.96
+      }
+    ],
+    "file_seconds": 2.88
+  },
+  {
+    "file": "NB-04G_jessica.mp3",
+    "voice": "Jessica",
+    "text": "In casual conversation, ‘pretty chill’ means relaxed and easy.",
+    "id": "ruilz1F2X8r7N1YSVAa0",
+    "session": "qfZuae6K6qUgLUdAT2Fd",
+    "duration": 4.72,
+    "words": [
+      {
+        "text": "[warm,",
+        "type": "word",
+        "start": 0,
+        "end": 0.018
+      },
+      {
+        "text": "clear,",
+        "type": "word",
+        "start": 0.022,
+        "end": 0.031
+      },
+      {
+        "text": "like",
+        "type": "word",
+        "start": 0.036,
+        "end": 0.04
+      },
+      {
+        "text": "a",
+        "type": "word",
+        "start": 0.044,
+        "end": 0.049
+      },
+      {
+        "text": "helpful",
+        "type": "word",
+        "start": 0.053,
+        "end": 0.062
+      },
+      {
+        "text": "friend]",
+        "type": "word",
+        "start": 0.066,
+        "end": 0.077
+      },
+      {
+        "text": "In",
+        "type": "word",
+        "start": 0.081,
+        "end": 0.241
+      },
+      {
+        "text": "casual",
+        "type": "word",
+        "start": 0.361,
+        "end": 0.641
+      },
+      {
+        "text": "conversation,",
+        "type": "word",
+        "start": 1.041,
+        "end": 1.641
+      },
+      {
+        "text": "‘pretty",
+        "type": "word",
+        "start": 1.841,
+        "end": 2.161
+      },
+      {
+        "text": "chill’",
+        "type": "word",
+        "start": 2.241,
+        "end": 2.721
+      },
+      {
+        "text": "means",
+        "type": "word",
+        "start": 2.801,
+        "end": 3.121
+      },
+      {
+        "text": "relaxed",
+        "type": "word",
+        "start": 3.201,
+        "end": 3.841
+      },
+      {
+        "text": "and",
+        "type": "word",
+        "start": 3.921,
+        "end": 4.001
+      },
+      {
+        "text": "easy.",
+        "type": "word",
+        "start": 4.081,
+        "end": 4.721
+      }
+    ],
+    "file_seconds": 4.72
+  },
+  {
+    "file": "NB-05A-1_mark.mp3",
+    "voice": "Mark",
+    "text": "Park or café?",
+    "id": "4yS5YHVdkH1Cix4xuR5X",
+    "session": "P0XOiPmadgPhdUEgXoVc",
+    "duration": 2.08,
+    "words": [
+      {
+        "text": "[offering",
+        "type": "word",
+        "start": 0,
+        "end": 0.32
+      },
+      {
+        "text": "two",
+        "type": "word",
+        "start": 0.333,
+        "end": 0.347
+      },
+      {
+        "text": "options]",
+        "type": "word",
+        "start": 0.36,
+        "end": 0.387
+      },
+      {
+        "text": "Park",
+        "type": "word",
+        "start": 0.4,
+        "end": 0.8
+      },
+      {
+        "text": "or",
+        "type": "word",
+        "start": 1.04,
+        "end": 1.28
+      },
+      {
+        "text": "café?",
+        "type": "word",
+        "start": 1.44,
+        "end": 2.08
+      }
+    ],
+    "file_seconds": 2.08
+  },
+  {
+    "file": "NB-05A-2_jessica.mp3",
+    "voice": "Jessica",
+    "text": "Let’s play it by ear. We can see what the weather’s like.",
+    "id": "2LMmvAqLrEKKFAWVmjfM",
+    "session": "R5gPscDilBVFU8WgAkpC",
+    "duration": 3.28,
+    "words": [
+      {
+        "text": "[flexible,",
+        "type": "word",
+        "start": 0,
+        "end": 0.033
+      },
+      {
+        "text": "matter-of-fact]",
+        "type": "word",
+        "start": 0.04,
+        "end": 0.073
+      },
+      {
+        "text": "Let’s",
+        "type": "word",
+        "start": 0.08,
+        "end": 0.4
+      },
+      {
+        "text": "play",
+        "type": "word",
+        "start": 0.48,
+        "end": 0.64
+      },
+      {
+        "text": "it",
+        "type": "word",
+        "start": 0.68,
+        "end": 0.72
+      },
+      {
+        "text": "by",
+        "type": "word",
+        "start": 0.8,
+        "end": 0.88
+      },
+      {
+        "text": "ear.",
+        "type": "word",
+        "start": 0.96,
+        "end": 1.48
+      },
+      {
+        "text": "We",
+        "type": "word",
+        "start": 1.68,
+        "end": 1.76
+      },
+      {
+        "text": "can",
+        "type": "word",
+        "start": 1.84,
+        "end": 1.92
+      },
+      {
+        "text": "see",
+        "type": "word",
+        "start": 2,
+        "end": 2.08
+      },
+      {
+        "text": "what",
+        "type": "word",
+        "start": 2.16,
+        "end": 2.24
+      },
+      {
+        "text": "the",
+        "type": "word",
+        "start": 2.28,
+        "end": 2.32
+      },
+      {
+        "text": "weather’s",
+        "type": "word",
+        "start": 2.44,
+        "end": 2.64
+      },
+      {
+        "text": "like.",
+        "type": "word",
+        "start": 2.72,
+        "end": 3.28
+      }
+    ],
+    "file_seconds": 3.28
+  },
+  {
+    "file": "NB-05B-1_jessica.mp3",
+    "voice": "Jessica",
+    "text": "Should we book dinner now?",
+    "id": "xW15iVn7Lb9XAeo4NdHd",
+    "session": "0CVUfHFENdKFPncwYk98",
+    "duration": 1.76,
+    "words": [
+      {
+        "text": "[practical,",
+        "type": "word",
+        "start": 0,
+        "end": 0.08
+      },
+      {
+        "text": "curious]",
+        "type": "word",
+        "start": 0.096,
+        "end": 0.144
+      },
+      {
+        "text": "Should",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "text": "we",
+        "type": "word",
+        "start": 0.4,
+        "end": 0.56
+      },
+      {
+        "text": "book",
+        "type": "word",
+        "start": 0.72,
+        "end": 0.88
+      },
+      {
+        "text": "dinner",
+        "type": "word",
+        "start": 0.96,
+        "end": 1.2
+      },
+      {
+        "text": "now?",
+        "type": "word",
+        "start": 1.36,
+        "end": 1.76
+      }
+    ],
+    "file_seconds": 1.76
+  },
+  {
+    "file": "NB-05B-2_mark.mp3",
+    "voice": "Mark",
+    "text": "Let’s play it by ear. We can decide when we get there.",
+    "id": "5pVAKgZu795NMX1cNQCh",
+    "session": "3MyHUTiWTMcgLtaSixtY",
+    "duration": 3.04,
+    "words": [
+      {
+        "text": "[easy",
+        "type": "word",
+        "start": 0,
+        "end": 0.098
+      },
+      {
+        "text": "and",
+        "type": "word",
+        "start": 0.116,
+        "end": 0.133
+      },
+      {
+        "text": "reassuring]",
+        "type": "word",
+        "start": 0.151,
+        "end": 0.222
+      },
+      {
+        "text": "Let’s",
+        "type": "word",
+        "start": 0.24,
+        "end": 0.48
+      },
+      {
+        "text": "play",
+        "type": "word",
+        "start": 0.56,
+        "end": 0.64
+      },
+      {
+        "text": "it",
+        "type": "word",
+        "start": 0.68,
+        "end": 0.72
+      },
+      {
+        "text": "by",
+        "type": "word",
+        "start": 0.8,
+        "end": 0.88
+      },
+      {
+        "text": "ear.",
+        "type": "word",
+        "start": 1.04,
+        "end": 1.48
+      },
+      {
+        "text": "We",
+        "type": "word",
+        "start": 1.68,
+        "end": 1.76
+      },
+      {
+        "text": "can",
+        "type": "word",
+        "start": 1.8,
+        "end": 1.84
+      },
+      {
+        "text": "decide",
+        "type": "word",
+        "start": 1.92,
+        "end": 2.24
+      },
+      {
+        "text": "when",
+        "type": "word",
+        "start": 2.28,
+        "end": 2.32
+      },
+      {
+        "text": "we",
+        "type": "word",
+        "start": 2.4,
+        "end": 2.48
+      },
+      {
+        "text": "get",
+        "type": "word",
+        "start": 2.56,
+        "end": 2.64
+      },
+      {
+        "text": "there.",
+        "type": "word",
+        "start": 2.76,
+        "end": 3.12
+      }
+    ],
+    "file_seconds": 3.04
+  },
+  {
+    "file": "NB-05G_jessica.mp3",
+    "voice": "Jessica",
+    "text": "‘Let’s play it by ear’ means we can decide later, when we know more.",
+    "id": "VoyZcWMyS1CRkOYmUvci",
+    "session": "aLeWoIHzT4KyrhgXY056",
+    "duration": 4.64,
+    "words": [
+      {
+        "text": "[warm,",
+        "type": "word",
+        "start": 0,
+        "end": 0.1
+      },
+      {
+        "text": "clear,",
+        "type": "word",
+        "start": 0.11,
+        "end": 0.13
+      },
+      {
+        "text": "like",
+        "type": "word",
+        "start": 0.14,
+        "end": 0.15
+      },
+      {
+        "text": "a",
+        "type": "word",
+        "start": 0.16,
+        "end": 0.17
+      },
+      {
+        "text": "helpful",
+        "type": "word",
+        "start": 0.18,
+        "end": 0.2
+      },
+      {
+        "text": "friend]",
+        "type": "word",
+        "start": 0.21,
+        "end": 0.23
+      },
+      {
+        "text": "‘Let’s",
+        "type": "word",
+        "start": 0.24,
+        "end": 0.56
+      },
+      {
+        "text": "play",
+        "type": "word",
+        "start": 0.64,
+        "end": 0.72
+      },
+      {
+        "text": "it",
+        "type": "word",
+        "start": 0.8,
+        "end": 0.88
+      },
+      {
+        "text": "by",
+        "type": "word",
+        "start": 0.96,
+        "end": 1.04
+      },
+      {
+        "text": "ear’",
+        "type": "word",
+        "start": 1.2,
+        "end": 1.76
+      },
+      {
+        "text": "means",
+        "type": "word",
+        "start": 1.84,
+        "end": 2.16
+      },
+      {
+        "text": "we",
+        "type": "word",
+        "start": 2.32,
+        "end": 2.4
+      },
+      {
+        "text": "can",
+        "type": "word",
+        "start": 2.48,
+        "end": 2.56
+      },
+      {
+        "text": "decide",
+        "type": "word",
+        "start": 2.64,
+        "end": 2.96
+      },
+      {
+        "text": "later,",
+        "type": "word",
+        "start": 3.24,
+        "end": 3.56
+      },
+      {
+        "text": "when",
+        "type": "word",
+        "start": 3.6,
+        "end": 3.68
+      },
+      {
+        "text": "we",
+        "type": "word",
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "text": "know",
+        "type": "word",
+        "start": 3.92,
+        "end": 4
+      },
+      {
+        "text": "more.",
+        "type": "word",
+        "start": 4.08,
+        "end": 4.64
+      }
+    ],
+    "file_seconds": 4.64
+  }
+]

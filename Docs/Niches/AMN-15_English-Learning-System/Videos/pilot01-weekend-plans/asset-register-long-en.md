@@ -379,3 +379,59 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-834 | `assets/images/comic-bubbles/VA-834_paper-thought.png` | Owner-supplied paper balloon 6, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
 | VA-835 | `assets/images/comic-bubbles/VA-835_paper-whisper.png` | Owner-supplied paper balloon 7, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
 | VA-836 | `assets/images/comic-bubbles/VA-836_paper-burst.png` | Owner-supplied paper balloon 8, transparent outer margins cropped. | Owner supplied, review candidate | 2026-12-12 |
+
+### Two-view cut · Story master
+
+| ID | File | Source | Rights / status | Date |
+| --- | --- | --- | --- | --- |
+| VA-837 | `owner-review/directors-cut-v224/pilot01-v224-continuous-outro-voice.mp4` | Existing v2.24 continuous review, story picture and mix master. | In-house review | 2026-12-12 |
+| VA-838 | `assets/audio/lines/OPEN_GEMMA_01_weekend.mp3` | Owner-supplied Jessica take, Opening D. | In-house review | 2026-12-12 |
+| VA-839 | `assets/audio/lines/v225/REPLAY-01_jessica_ready-to-watch-again.mp3` | Owner-supplied ElevenLabs Jessica export, 05:17:23, words verified locally. | Owner-supplied production voice | 2026-12-12 |
+
+| VA-840 | `owner-review/comic-story-replay/pilot01-v226-story-master.mp4` | v2.26 story review master from VA-837, Hook v2.20 and ENV06-B; includes both restored transitions. | In-house review | 2026-12-12 |
+
+| VA-841 | `owner-review/comic-story-replay/pilot01-v227-story-master.mp4` | v2.27 story master for both viewings, derived from VA-840 with café and market entrance footage. | In-house review | 2026-12-12 |
+
+| VA-842 | `assets/images/s04-v228/VA-842_s04-gemma-tv-laugh.png` | Native ImageGen edit. Sofa TV laugh, matching VA-285 and BP-14. | In-house review | 2026-12-12 |
+| VA-843 | `assets/images/s04-v228/VA-843_s04-gemma-settles.png` | Native ImageGen edit. Quiet exhale with chopsticks on bowl. | In-house review | 2026-12-12 |
+| VA-844 | `owner-review/s04-v228/s04-v228-cinematic.mp4` | S04 v2.28 clean review excerpt, tracks for both passes. | In-house review | 2026-12-12 |
+
+| VA-845 | `owner-review/camera-v230/pilot01-v230-story-camera.mp4` | Shared v2.30 picture master from the v2.29 Cinematic pass, with authored camera and preserved edit. | In-house review | 2026-12-12 |
+
+| VA-846 | `assets/audio/lines/v232-notebook/` (20 MP3, individual generation records in `owner-review/notebook-v232/elevenlabs-generations.json`) | ElevenLabs MCP, Jessica and Mark professional on eleven_v4, Owner authorized. | In-house review | 2026-12-12 |
+
+### Notebook v2.33 · Context illustrations
+
+| ID | File | Source | Rights / status | Date |
+| --- | --- | --- | --- | --- |
+| VA-847 | `assets/images/notebook-v233/NB-01A.jpg` | ImageGen, BP-14, Dinner plans. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-848 | `assets/images/notebook-v233/NB-01B.jpg` | ImageGen, BP-14, Arriving late. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-849 | `assets/images/notebook-v233/NB-02A.jpg` | ImageGen, BP-14, Coffee after work. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-850 | `assets/images/notebook-v233/NB-02B.jpg` | ImageGen, BP-14, Moving the movie. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-851 | `assets/images/notebook-v233/NB-03A.jpg` | ImageGen, BP-14, Dinner at home. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-852 | `assets/images/notebook-v233/NB-03B.jpg` | ImageGen, BP-14, The wrong train. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-853 | `assets/images/notebook-v233/NB-04A.jpg` | ImageGen, BP-14, A quiet Sunday. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-854 | `assets/images/notebook-v233/NB-04B.jpg` | ImageGen, BP-14, A casual get-together. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-855 | `assets/images/notebook-v233/NB-05A.jpg` | ImageGen, BP-14, Park or café?. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-856 | `assets/images/notebook-v233/NB-05B.jpg` | ImageGen, BP-14, Booking dinner. [Manifest](owner-review/notebook-v233/artwork-manifest.json). | In-house review | 2026-12-13 |
+| VA-857 | `assets/images/art-style-v235/bath.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-858 | `assets/images/art-style-v235/question.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-859 | `assets/images/art-style-v235/fit-throw.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-860 | `assets/images/art-style-v235/fit-winner.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-861 | `assets/images/art-style-v235/glasses.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-862 | `assets/images/art-style-v235/detail-glasses.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-863 | `assets/images/art-style-v235/detail-star.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-864 | `assets/images/art-style-v235/detail-lip.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-865 | `assets/images/art-style-v235/detail-strap.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-866 | `assets/images/art-style-v235/spray.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-867 | `assets/images/art-style-v235/perfume-eyes.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-868 | `assets/images/art-style-v235/perfume-settle.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-869 | `assets/images/art-style-v235/laugh.jpg` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-870 | `assets/images/art-style-v235/gemma-0.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-871 | `assets/images/art-style-v235/gemma-1.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-872 | `assets/images/art-style-v235/gemma-4.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-873 | `assets/images/art-style-v235/gemma-5.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-874 | `assets/images/art-style-v235/gemma-2.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-875 | `assets/images/art-style-v235/gemma-6.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-876 | `assets/images/art-style-v235/gemma-3.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+| VA-877 | `assets/images/art-style-v235/gemma-7.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |

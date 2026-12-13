@@ -68,6 +68,15 @@ Owner đã duyệt art direction theo *Complete Artwork First — Selective Asse
 
 Chọn theo việc clip cần làm. Dùng [opening đã duyệt](#mốc-đã-duyệt-cho-cảnh-truyện-motion-comic--pilot-01) cho nhịp mở panel, ping và phản ứng. Dùng [các đoạn review v2.14](#bài-học-kiểm-nhịp-từ-pilot-01-v214) để thử cách giữ hành động và soi điểm cắt. Khi có mốc mới được Owner chốt, ghi tập, phiên bản, link clip, đoạn thời gian, lý do dùng và trạng thái duyệt tại đây. [Quy tắc CH-7](../README.md#chuyển-cảnh-đối-thoại-và-kiểm-bản-dựng)
 
+### Case study Pilot 01 v2.33 cho tập sau
+
+| Dùng khi | Mốc bản duyệt | Điều cần kiểm |
+|---|---|---|
+| Tạo ví dụ Notebook có Gemma và Cap | [10 ô gốc](../../Videos/pilot01-weekend-plans/owner-review/notebook-v233/artwork-contact-sheet.jpg) | So nhận diện, tỷ lệ trưởng thành, outfit và cách diễn riêng từng người. Kiểm thêm hành động có đọc được khi ảnh nằm trong Polaroid. |
+| Ráp thẻ cụm và cue chuyển Note | [Chương Notebook](../../Videos/pilot01-weekend-plans/owner-review/notebook-v233/notebook-v233-voiced-cues.mp4) | Câu trong truyện, hai bối cảnh, câu chốt. Kiểm reveal, vị trí chữ, âm đầu highlight và tiếng giấy giữa các Note. |
+| Chuyển từ thoại qua điện thoại sang cảnh đến nơi | [Khung hai lượt](../../Videos/pilot01-weekend-plans/owner-review/notebook-v233/comic-replay-pairs.jpg) | Kiểm bubble đúng vai, bước tiếp cận đọc được và cùng bố cục giữa Comic với Replay. |
+| Chuẩn bị xuất bản đích | [Bằng chứng bản duyệt](../../Videos/pilot01-weekend-plans/owner-review/notebook-v233/README.md) | Dùng như bằng chứng cho mốc dựng 960×540. So chất lượng đích và đọc, nghe 1× ở vòng nghiệm thu. |
+
 ## Mốc đã duyệt cho cảnh truyện motion comic · Pilot 01
 
 - **Đầu ra đã duyệt:** Opening có viền, 45.502 s, SHA-256 rút gọn `32e8bd363310`. [QC và xác nhận Owner](../../Videos/pilot01-weekend-plans/owner-review/opening-directors-cut/QC.md)
@@ -89,3 +98,7 @@ Các clip dưới đây là candidate dùng để review cue. Trạng thái nghi
 
 - **00:04–00:31 · Mốc cần sửa.** Bản v2.17 lệch nét mực và chất liệu giữa các cận phụ kiện, nước hoa và khung gương; nhịp panel nhanh làm chỗ nối dễ thấy hơn. Dùng BP-14 làm style reference, giữ Opening D làm mốc địa lý và nhịp. So với phương án v2.18 từ mục tiêu, sang lựa chọn, đến biến cố và phản ứng. [Storyboard và brief regenerate](../../Videos/pilot01-weekend-plans/long/06_VISUAL_STORYBOARD.md#hook-mở-đầu-v218)
 - **00:51,12–00:55,37 · Mốc Owner phản hồi tốt.** 4,25 s từ kính mưa qua bình minh đến phố ướt. Ánh động tách theo nguồn và vùng nhận, ambience đổi lúc tới wide rồi mới vào câu ở café. [Clip VP-030](../../Videos/pilot01-weekend-plans/owner-review/cinematic-lighting/pilot01-dawn-transition-1080p.mp4)
+
+### Pilot 01 v2.35 · Rà thay artwork trong panel
+
+Khi thay ảnh đã đăng ký theo canvas bằng một ảnh độc lập, kiểm lại vị trí đặt theo panel và focal của mặt hay đạo cụ. Kiểm frame đầu tại chỗ nối để phát hiện giấy trống lóe trước lớp inset. Ngoài phần kể chuyện, so sprite ở mốc đổi người nói để phát hiện nhảy cỡ đầu và pose giữ quá lâu. [Hồ sơ review v2.35](../../Videos/pilot01-weekend-plans/owner-review/art-style-v235/README.md).

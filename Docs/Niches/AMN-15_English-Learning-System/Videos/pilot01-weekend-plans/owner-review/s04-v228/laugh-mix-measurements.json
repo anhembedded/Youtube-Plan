@@ -1,0 +1,10 @@
+{
+  "sha256": "e9b577aa46be1f3a235806c0510e144a3f7a72e5ba5afad63d9228b6aacd8069",
+  "loudness_lufs": -15.3,
+  "true_peak_dbtp": -2.1,
+  "cue_seconds": [
+    64.43,
+    487.53
+  ],
+  "identical_video_packets_to_v228": true
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-040",
+  "name": "pilot01-opening-d-delivery",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "../../../../owner-review/dynamic-motion-comic/preparation/timeline.json",
+    "register": "../../../../owner-review/dynamic-motion-comic/preparation/asset-register.md",
+    "images": "../../../../assets/images",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

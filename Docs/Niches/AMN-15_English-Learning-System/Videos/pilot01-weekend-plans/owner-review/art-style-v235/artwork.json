@@ -1,0 +1,223 @@
+[
+  {
+    "asset": "bath.jpg",
+    "imagegen": "exec-953a6af0-b585-42c2-b6c8-1737109b31f3.png",
+    "quadrant": null,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "question.jpg",
+    "imagegen": "exec-86871736-c56a-418d-91d0-498fba29eddf.png",
+    "quadrant": null,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "fit-throw.jpg",
+    "imagegen": "exec-c1460361-a4c4-4f2f-8be2-300c2a2c17e2.png",
+    "quadrant": 1,
+    "size": [
+      832,
+      466
+    ]
+  },
+  {
+    "asset": "fit-winner.jpg",
+    "imagegen": "exec-c1460361-a4c4-4f2f-8be2-300c2a2c17e2.png",
+    "quadrant": 2,
+    "size": [
+      832,
+      466
+    ]
+  },
+  {
+    "asset": "glasses.jpg",
+    "imagegen": "exec-6c34abb4-ca9e-401e-b3fb-f8a86011ce23.png",
+    "quadrant": null,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "detail-glasses.jpg",
+    "imagegen": "exec-6d0f7300-f3cd-4b71-8a27-2fbc400698e1.png",
+    "quadrant": 0,
+    "size": [
+      832,
+      466
+    ]
+  },
+  {
+    "asset": "detail-star.jpg",
+    "imagegen": "exec-6d0f7300-f3cd-4b71-8a27-2fbc400698e1.png",
+    "quadrant": 1,
+    "size": [
+      832,
+      466
+    ]
+  },
+  {
+    "asset": "detail-lip.jpg",
+    "imagegen": "exec-6d0f7300-f3cd-4b71-8a27-2fbc400698e1.png",
+    "quadrant": 2,
+    "size": [
+      832,
+      466
+    ]
+  },
+  {
+    "asset": "detail-strap.jpg",
+    "imagegen": "exec-6d0f7300-f3cd-4b71-8a27-2fbc400698e1.png",
+    "quadrant": 3,
+    "size": [
+      832,
+      466
+    ]
+  },
+  {
+    "asset": "spray.jpg",
+    "imagegen": "exec-39816840-ff12-4fc4-b822-626352ecaecd.png",
+    "quadrant": null,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "perfume-eyes.jpg",
+    "imagegen": "exec-0f31a46b-bab5-4ebe-b653-bc53e51f8593.png",
+    "quadrant": 1,
+    "size": [
+      832,
+      466
+    ]
+  },
+  {
+    "asset": "perfume-settle.jpg",
+    "imagegen": "exec-0f31a46b-bab5-4ebe-b653-bc53e51f8593.png",
+    "quadrant": 2,
+    "size": [
+      832,
+      466
+    ]
+  },
+  {
+    "asset": "laugh.jpg",
+    "imagegen": "exec-89f2a7a3-762a-4c57-9df9-ac42fa33859f.png",
+    "quadrant": null,
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "asset": "gemma-0.png",
+    "imagegen": "exec-9365f96f-bbb0-402a-a3e3-02216a09ddeb.png",
+    "quadrant": 0,
+    "registered_eye": [
+      455,
+      400
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "asset": "gemma-1.png",
+    "imagegen": "exec-9365f96f-bbb0-402a-a3e3-02216a09ddeb.png",
+    "quadrant": 1,
+    "registered_eye": [
+      455,
+      400
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "asset": "gemma-4.png",
+    "imagegen": "exec-9365f96f-bbb0-402a-a3e3-02216a09ddeb.png",
+    "quadrant": 2,
+    "registered_eye": [
+      455,
+      400
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "asset": "gemma-5.png",
+    "imagegen": "exec-9365f96f-bbb0-402a-a3e3-02216a09ddeb.png",
+    "quadrant": 3,
+    "registered_eye": [
+      455,
+      400
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "asset": "gemma-2.png",
+    "imagegen": "exec-e91df2c4-4429-4554-9857-5bfccfd5965d.png",
+    "quadrant": 0,
+    "registered_eye": [
+      455,
+      400
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "asset": "gemma-6.png",
+    "imagegen": "exec-e91df2c4-4429-4554-9857-5bfccfd5965d.png",
+    "quadrant": 1,
+    "registered_eye": [
+      455,
+      400
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "asset": "gemma-3.png",
+    "imagegen": "exec-e91df2c4-4429-4554-9857-5bfccfd5965d.png",
+    "quadrant": 2,
+    "registered_eye": [
+      455,
+      400
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  },
+  {
+    "asset": "gemma-7.png",
+    "imagegen": "exec-e91df2c4-4429-4554-9857-5bfccfd5965d.png",
+    "quadrant": 3,
+    "registered_eye": [
+      455,
+      400
+    ],
+    "size": [
+      1920,
+      1080
+    ]
+  }
+]
