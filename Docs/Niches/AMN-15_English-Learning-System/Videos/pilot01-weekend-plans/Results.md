@@ -134,3 +134,9 @@ Bản 1920×1080/30 fps dài 13:00,5, `f4462622c0ca`, đủ bảy chapter và 23
 ## QC chỉnh art và outro v2.35 · 2026-12-13
 
 Bản dựng 1080p30 tích hợp 13 ảnh mở đầu và 8 pose Gemma, cùng thay đổi ở Comic và Replay. End Screen 7 s, toàn tập 12:55,5. [Khung kiểm, số đo và nguồn](owner-review/art-style-v235/README.md). QG-6 chờ duyệt ở tốc độ thật trên điện thoại.
+
+## Build trên Codex Cloud (2026-12-13)
+
+- Dựng bản dài từ commit `215c0e95`, timeline `2f6d1d156c67`, bằng `video-make --quality final --encoder cpu --workers 3`. Máy dùng Python 3.12, Pillow 13, FFmpeg 7.1.5, OpenCV 5.1 và đủ sáu vai trò font AMN-15. Timeline không cần Remotion.
+- Bản build có 6.614 khung ở 1920×1080, 30 fps, và 27 cue phụ đề tiếng Anh. QC báo AU-2 ở +0,5 dBTP. Đã tạo MKV riêng từ mix WAV bằng FFmpeg với bộ lọc `loudnorm=I=-14:TP=-1.7:LRA=11,aresample=48000,alimiter=limit=0.72:level=0:latency=1,atrim=end=220.466`, mã hóa AAC 192 kb/s ở 48 kHz và dùng `-copyts -avoid_negative_ts disabled` để giữ thời điểm của hình và phụ đề.
+- Bản đã cân tiếng (`SHA-256: 18dc91fd1e2d`, 12 ký tự đầu) đo lại bằng EBU R128 ở −14,3 LUFS và −1,7 dBTP. Đã đối chiếu hash luồng hình và SRT trích xuất với bản build. Vidkit đánh dấu cue 10 và 14 vì dòng dài. File MKV và log nằm trong cloud workspace tại `/workspace/pilot01-build/`.
