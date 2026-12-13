@@ -8,27 +8,33 @@ from ..contracts.easing import Easing
 __all__ = ["BackEasing", "BounceEasing", "CubicBezierEasing", "ElasticEasing", "ExpoEasing", "HoldEasing", "PowerEasing"]
 
 
-def _mode(f, mode: str):
-    """Build the in, out or in-out version of an ease-in function `f`."""
+def _apply_mode(ease_in, u: float, mode: str) -> float:
+    """The in, out or in-out version of the ease-in function `ease_in`, evaluated at `u`."""
     if mode == "in":
-        return f
+        return ease_in(u)
     if mode == "out":
-        return lambda u: 1.0 - f(1.0 - u)
-    return lambda u: f(2 * u) / 2.0 if u < 0.5 else 1.0 - f(2 * (1.0 - u)) / 2.0
+        return 1.0 - ease_in(1.0 - u)
+    return ease_in(2 * u) / 2.0 if u < 0.5 else 1.0 - ease_in(2 * (1.0 - u)) / 2.0
 
 
 class PowerEasing(Easing):
     """`u ** power` in the chosen mode (`in`, `out`, `in_out`): power 2 is quad, 3 cubic, 4 quart, 5 quint.
+
+    Holds only plain numbers and text, so it pickles and fingerprints (scene cache, worker processes).
 
     >>> PowerEasing(3, "in").value(0.5)
     0.125
     """
 
     def __init__(self, power: int, mode: str) -> None:
-        self._f = _mode(lambda u: u ** power, mode)
+        self._power = power
+        self._mode = mode
+
+    def _ease_in(self, u: float) -> float:
+        return u ** self._power
 
     def _shape(self, u: float) -> float:
-        return self._f(u)
+        return _apply_mode(self._ease_in, u, self._mode)
 
 
 class ExpoEasing(Easing):
@@ -39,10 +45,14 @@ class ExpoEasing(Easing):
     """
 
     def __init__(self, mode: str) -> None:
-        self._f = _mode(lambda u: 0.0 if u <= 0.0 else 2.0 ** (10.0 * (u - 1.0)), mode)
+        self._mode = mode
+
+    @staticmethod
+    def _ease_in(u: float) -> float:
+        return 0.0 if u <= 0.0 else 2.0 ** (10.0 * (u - 1.0))
 
     def _shape(self, u: float) -> float:
-        return self._f(u)
+        return _apply_mode(self._ease_in, u, self._mode)
 
 
 class BackEasing(Easing):
@@ -53,10 +63,14 @@ class BackEasing(Easing):
     """
 
     def __init__(self, mode: str, overshoot: float = 1.70158) -> None:
-        self._f = _mode(lambda u: u * u * ((overshoot + 1.0) * u - overshoot), mode)
+        self._mode = mode
+        self._overshoot = overshoot
+
+    def _ease_in(self, u: float) -> float:
+        return u * u * ((self._overshoot + 1.0) * u - self._overshoot)
 
     def _shape(self, u: float) -> float:
-        return self._f(u)
+        return _apply_mode(self._ease_in, u, self._mode)
 
 
 class ElasticEasing(Easing):
@@ -67,12 +81,14 @@ class ElasticEasing(Easing):
     """
 
     def __init__(self, mode: str) -> None:
-        def ease_in(u: float) -> float:
-            return 0.0 if u <= 0.0 else 1.0 if u >= 1.0 else -(2.0 ** (10.0 * u - 10.0)) * math.sin((u * 10.0 - 10.75) * (2.0 * math.pi / 3.0))
-        self._f = _mode(ease_in, mode)
+        self._mode = mode
+
+    @staticmethod
+    def _ease_in(u: float) -> float:
+        return 0.0 if u <= 0.0 else 1.0 if u >= 1.0 else -(2.0 ** (10.0 * u - 10.0)) * math.sin((u * 10.0 - 10.75) * (2.0 * math.pi / 3.0))
 
     def _shape(self, u: float) -> float:
-        return self._f(u)
+        return _apply_mode(self._ease_in, u, self._mode)
 
 
 class BounceEasing(Easing):
@@ -83,7 +99,11 @@ class BounceEasing(Easing):
     """
 
     def __init__(self, mode: str) -> None:
-        self._f = _mode(lambda u: 1.0 - self._out(1.0 - u), mode)
+        self._mode = mode
+
+    @classmethod
+    def _ease_in(cls, u: float) -> float:
+        return 1.0 - cls._out(1.0 - u)
 
     @staticmethod
     def _out(u: float) -> float:
@@ -100,7 +120,7 @@ class BounceEasing(Easing):
         return n * u * u + 0.984375
 
     def _shape(self, u: float) -> float:
-        return self._f(u)
+        return _apply_mode(self._ease_in, u, self._mode)
 
 
 class HoldEasing(Easing):

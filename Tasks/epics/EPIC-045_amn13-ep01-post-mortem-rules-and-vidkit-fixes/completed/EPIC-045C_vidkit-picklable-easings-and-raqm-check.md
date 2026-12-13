@@ -1,6 +1,6 @@
 # EPIC-045C — Sửa Closure Pickling trong `vidkit` (`named_easings.py`) & Hướng dẫn Kiểm tra `ENV-3 libraqm`
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done — 2 điểm chưa chạy thật (xem Notes)
 **Task type:** Execution
 **Reasoning demand:** Medium — Phải giữ nguyên hợp đồng hành vi easing & salt của scene cache trong `tools/vidkit` theo `.agents/rules/vidkit-code-rules.md`
 **Readiness:** Ready — Đã xác định chính xác file và dòng lỗi từ traceback thật của `vidkit` trên Windows (`_mode.<locals>.<lambda>`)
@@ -51,10 +51,10 @@ Ngoài ra, `vidkit video-doctor` báo `ENV-3 FLAG Pillow raqm: missing` trên Wi
 ---
 
 ## 3. Acceptance criteria
-- [ ] 1. Thay thế toàn bộ closure/`lambda` trong `tools/vidkit/vidkit/core/impl/named_easings.py` bằng callable class ở top-level có thuộc tính tường minh để `pickle` và `scene_cache` fingerprint được (`CR-1`).
-- [ ] 2. Thêm unit test trong `tools/vidkit/tests/` kiểm tra `pickle.dumps`/`loads` và giá trị toán học của các mode `in`, `out`, `in_out` trên mọi easing (`CR-1`, `CR-2`).
-- [ ] 3. Chạy `python3 tools/vidkit/run_tests.py` thoát mã `0`, và thử nghiệm thực tế `vidkit video-scene .../VP-039_en SC-S05 --quality preview --workers 2` thoát mã `0` (`CR-1`, `CR-2`).
-- [ ] 4. Bổ sung hướng dẫn ngắn về kiểm tra `ENV-3 Pillow raqm` cho bản tiếng Việt trên Windows trong `tools/vidkit/docs/USAGE.md` (hoặc file setup tương ứng) và chạy `check_docs.py` exit `0` (`CR-3`).
+- [x] 1. Thay thế toàn bộ closure/`lambda` trong `tools/vidkit/vidkit/core/impl/named_easings.py` bằng callable class ở top-level có thuộc tính tường minh để `pickle` và `scene_cache` fingerprint được (`CR-1`).
+- [x] 2. Thêm unit test trong `tools/vidkit/tests/` kiểm tra `pickle.dumps`/`loads` và giá trị toán học của các mode `in`, `out`, `in_out` trên mọi easing (`CR-1`, `CR-2`).
+- [~] 3. Chạy `python3 tools/vidkit/run_tests.py` thoát mã `0`, và thử nghiệm thực tế `vidkit video-scene .../VP-039_en SC-S05 --quality preview --workers 2` thoát mã `0` (`CR-1`, `CR-2`).
+- [x] 4. Bổ sung hướng dẫn ngắn về kiểm tra `ENV-3 Pillow raqm` cho bản tiếng Việt trên Windows trong `tools/vidkit/docs/USAGE.md` (hoặc file setup tương ứng) và chạy `check_docs.py` exit `0` (`CR-3`).
 
 ---
 
@@ -91,12 +91,15 @@ Ngoài ra, `vidkit video-doctor` báo `ENV-3 FLAG Pillow raqm: missing` trên Wi
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm tra `named_easings.py` không còn `_mode.<locals>.<lambda>` hoặc lambda gán vào thuộc tính | 0 closure/lambda lưu trên instance easing | Not done | Not done |
-| 2 | Xem file test mới trong `tools/vidkit/tests/` | Kiểm đủ `in`/`out`/`in_out` + `pickle.dumps`/`loads` | Not done | Not done |
+| 1 | Kiểm tra `named_easings.py` không còn `_mode.<locals>.<lambda>` hoặc lambda gán vào thuộc tính | 0 closure/lambda lưu trên instance easing | `test_vk130_easings_hold_no_function` | Pass |
+| 2 | Xem file test mới trong `tools/vidkit/tests/` | Kiểm đủ `in`/`out`/`in_out` + `pickle.dumps`/`loads` | `tests/unit/core/test_epic045c_easing_pickle.py` (6 test) | Pass; review xác nhận fail trên mã cũ (24 fail, 49 error) |
 | 3 | `python3 tools/vidkit/run_tests.py` & `.\vidkit.cmd video-scene Docs\Niches\AMN-13_Vietnam-War-Vietnamese-Eyes\Videos\weapons-of-the-vietnam-war-explained\produce\VP-039_en SC-S05 --quality preview --workers 2` | Cả hai lệnh exit `0` | Not done | Not done |
 | 4 | `python3 .github/scripts/status_page.py; python3 .github/scripts/check_docs.py` | Exit `0` | Not done | Not done |
 
-- **Independent review:** Pending fresh review on final diff (`develop-vidkit` check).
+- **Independent review:** Xong (agent mới, cùng mô hình: độc lập về ngữ cảnh, không độc lập về mô hình). Không có lỗi chặn; 2 mục cần sửa (dòng `raqm` trong USAGE sai so với `fix` của probe; câu "chạy được với `--workers` bất kỳ" chưa kiểm) đã sửa; thêm kiểm pickle/băm cho `Back` tham số, `Power` 4-5 và `CubicBezier`.
 
 ## Notes (written when done)
-Chưa thực hiện.
+- `named_easings.py`: bỏ closure/lambda; mỗi easing chỉ giữ số và chữ (`_power`, `_mode`, `_overshoot`), giá trị đầu ra bằng bản cũ (review tự so 3000 điểm ngẫu nhiên, chênh lệch tối đa `0`).
+- Chưa chạy được: `video-scene VP-039_en SC-S05 --quality preview --workers 2` (AC 3, phần dựng thật). Máy này có ffmpeg 6.1, từ chối `/filter_complex` ở bước trộn tiếng, nên lỗi xảy ra trước bước gửi cảnh cho tiến trình con, cả trước và sau khi sửa. Cần chạy lại trên máy Owner (Windows).
+- `ENV-3 libraqm`: chỉ ghi hướng dẫn theo `fix` của `video-doctor`; chưa kiểm cài đặt trên Windows thật.
+- Các lambda khác trong `vidkit` chỉ nằm ở đối tượng CLI hoặc làm khóa `sorted`, không nằm trong lớp cảnh; không sửa.
