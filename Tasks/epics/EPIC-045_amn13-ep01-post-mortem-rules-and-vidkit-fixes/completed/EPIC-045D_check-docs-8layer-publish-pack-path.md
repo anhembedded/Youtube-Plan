@@ -1,6 +1,6 @@
 # EPIC-045D — Cập nhật `check_docs.py` Nhận diện `long/<lang>/publish/Publish-Pack.md`
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done
 **Task type:** Execution
 **Reasoning demand:** Low — Đọc chính xác rule §7d trong `check_docs.py`, giữ tương thích ngược cho các tập cũ và thêm đường dẫn `long/<lang>/publish/Publish-Pack.md`
 **Readiness:** Ready — Đã kiểm chứng trực tiếp dòng 258–326 của `check_docs.py` khi kiểm `EP-01`
@@ -45,9 +45,9 @@ Theo hệ thống sản xuất 3×8 (`D-141`), mỗi biến thể ngôn ngữ/đ
 ---
 
 ## 3. Acceptance criteria
-- [ ] 1. Cập nhật `.github/scripts/check_docs.py` §7d để tìm `Publish-Pack.md` ở cả `<video>/Publish-Pack.md` lẫn `<video>/{long,short}/*/publish/Publish-Pack.md` (`CR-1`, `CR-2`).
-- [ ] 2. Với `Publish-Pack.md` thuộc `long/*/publish/`, kiểm tra đủ khối tiêu đề, mô tả YouTube sạch mã nội bộ và bình luận ghim thay vì bắt buộc mục `Facebook Reels` / `TikTok` vốn chỉ áp dụng cho `short` (`CR-1`).
-- [ ] 3. Kiểm chứng cả trường hợp thiếu file vẫn fail và toàn repo `python3 .github/scripts/check_docs.py` thoát mã `0` (`CR-1`, `CR-2`).
+- [x] 1. Cập nhật `.github/scripts/check_docs.py` §7d để tìm `Publish-Pack.md` ở cả `<video>/Publish-Pack.md` lẫn `<video>/{long,short}/*/publish/Publish-Pack.md` (`CR-1`, `CR-2`).
+- [~] 2. Một phần: gói ở `long|short/*/publish/` không bị ép mục `Facebook Reels` / `TikTok` / `### 2.1.`; chỉ kiểm khối ```text``` không chứa mã nội bộ. Khối tiêu đề và bình luận ghim không bị kiểm vì 53 gói hiện có không chung khuôn (`CR-1`).
+- [x] 3. Kiểm chứng cả trường hợp thiếu file vẫn fail và toàn repo `python3 .github/scripts/check_docs.py` thoát mã `0` (`CR-1`, `CR-2`).
 
 ---
 
@@ -81,11 +81,15 @@ Theo hệ thống sản xuất 3×8 (`D-141`), mỗi biến thể ngôn ngữ/đ
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Xem diff `.github/scripts/check_docs.py` §7d | Hỗ trợ cả hai đường dẫn gốc và `*/publish/Publish-Pack.md` | Not done | Not done |
-| 2 | Kiểm tra điều kiện với `long/*/publish/Publish-Pack.md` | Không đòi mục `### 2.1.` Short khi đang kiểm gói Long-only | Not done | Not done |
-| 3 | `python3 .github/scripts/status_page.py; python3 .github/scripts/check_docs.py` | `OK:` và exit `0` | Not done | Not done |
+| 1 | Xem diff `.github/scripts/check_docs.py` §7d | Hỗ trợ cả hai đường dẫn gốc và `*/publish/Publish-Pack.md` | diff `check_docs.py` §7d (`variant_packs`) | Pass |
+| 2 | Kiểm tra điều kiện với `long/*/publish/Publish-Pack.md` | Không đòi mục `### 2.1.` Short khi đang kiểm gói Long-only | Gói ở `long/*/publish/` và `short/*/publish/` chỉ bị kiểm mã nội bộ trong khối ```text``` | Pass trên 53 gói hiện có |
+| 3 | `python3 .github/scripts/status_page.py; python3 .github/scripts/check_docs.py` | `OK:` và exit `0` | `check_docs.py` toàn repo; thử tay: bỏ cả gói gốc lẫn gói biến thể thì báo `lacks Publish-Pack.md`; bỏ riêng gói gốc thì `OK`; chèn `SRC-204` vào khối text thì báo mã nội bộ | Pass |
 
-- **Independent review:** Not required (`check_docs.py` CI gate check verifies toàn repo).
+- **Independent review:** Có (agent mới, cùng mô hình: độc lập về ngữ cảnh), kết quả ở Notes.
 
 ## Notes (written when done)
-Chưa thực hiện.
+- Gói ở `<video>/{long,short}/<lang>/publish/` đủ để qua kiểm "có Publish-Pack"; gói ở gốc vẫn được kiểm đầy đủ như cũ (mục `1.5/2.1/2.3`, ID `AX-n`, `SRC-204`).
+- Gói biến thể chỉ bị kiểm một điều: khối ```text``` (dán vào form đăng) không chứa mã nội bộ (`VA-`, `SC-`, `PB-`, `AX-`, `SRC-`, `VP-`, `TL-`, `BP-`, `CH-`, `DS-`, `D-nnn`). Không bắt `AX-n`, mục Facebook/TikTok hay câu hỏi ghim vì 53 gói hiện có không theo một khuôn chung (đã đo) và bắt sẽ làm hỏng cả repo.
+- Giới hạn của kiểm tra thiếu gói (review): chỉ chạy cho ngách mà `Docs/Niches/README.md` ghi "De-risk", và chỉ khi tập có bản dựng cuối hoặc `build-manifest`; một gói biến thể không có hai thứ đó thì không bị kiểm. Hai gói AMN-14 `chay-ro-dai-xe-moi-2026` chưa có khối ```text``` nên qua kiểm mã nội bộ một cách trống rỗng.
+- Bằng chứng CR-1/CR-2 là trên video thật, không phải thư mục giả lập: bỏ riêng gói gốc thì vẫn `OK` khi có gói biến thể (`queen-trinh-thi-ngoc-truc-2026`), bỏ cả hai thì báo thiếu; `crowned-buddha-altarpiece-2026` không có gói biến thể, bỏ gói gốc thì báo thiếu. Chạy trên 138 khối ```text``` của 53 gói: 0 mã nội bộ, 0 dương tính giả.
+- Chưa có test tự động cho nhánh này: `check_docs.py` là một script chạy trên cả repo, không có chỗ để dựng cây giả. Ba trường hợp đã thử tay như bảng trên.
