@@ -56,3 +56,11 @@
 - **So sánh hiệu quả giữa các biến thể:** [Bản ngôn ngữ nào hoặc định dạng nào giữ chân người xem tốt hơn? Tại sao?]
 - **Điểm rơi giữ chân (Retention Drop-off Analysis):** [Đoạn nào trong timeline có tỉ lệ thoát cao nhất? Cơ chế do đâu: nhịp chậm, hình minh họa nhàm chán hay câu chữ trúc trắc?]
 - **Bài học cho tập tiếp theo:** [Kinh nghiệm cụ thể ghi nhận vào Sổ quyết định cấp ngách]
+
+---
+
+## 4. Nhật ký Nghiệm thu Bản dựng (`validate-production` / Cut Review)
+
+| Ngày | Biến thể | Mã dự án / Tệp xuất | Thông số đo (`sha256_12`) | Kết quả kiểm | Trạng thái cổng |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| 2026-12-13 | `long/en` (`16:9`) | [`VP-039_en`](produce/VP-039_en/project.json) $\rightarrow$ `weapons-of-the-vietnam-war-explained.mkv` + `.srt` | `526.0 s` (`8:46`), `1920×1080 @ 30 fps`, `171.26 MiB`, `-14.8 LUFS`, `-1.7 dBTP`, `0` C2PA, `137` cue SRT (`16a906011650` / `afb97d7c38f3`) | `0` FLAG; đã soi `44/44` contact sheets `1 s` & sửa sạch `S09/S11/S23..29/S49/S51` + chính tả `.srt`; xem [`08_FINAL_QC.md`](long/en/08_FINAL_QC.md) | 🟡 Chờ Owner duyệt (HG-3) |

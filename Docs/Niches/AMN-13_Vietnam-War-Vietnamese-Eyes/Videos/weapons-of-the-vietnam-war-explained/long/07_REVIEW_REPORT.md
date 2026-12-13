@@ -113,7 +113,7 @@
 - [x] `[QG7-CRIT-5]`: Kiểm khả năng hiểu khi tắt tiếng trên `54/54` khung xem trước, không có thẻ slideshow lặp thoại, giữ vùng an toàn `End Screen` `S54` (`credit` nâng lên `y<=0.72` tránh `y=0.89`) và khai báo rõ AI ở `S53`, `S54` & `Episode-Research-Notes.md`.
 - [x] `[QG7-CRIT-6]` (`Niche Public Research Notes`): [`long/en/publish/Episode-Research-Notes.md`](en/publish/Episode-Research-Notes.md) đã hoàn chỉnh bằng tiếng Anh với nguồn sơ/thứ cấp, claim-to-source timecode `00:20–08:30`, giới hạn `H-01` & `Gap 1..4`, danh sách bản quyền đầy đủ và khai báo AI.
 - [x] `[QG7-CRIT-7]` (`Long Moving Preview`): Đã kiểm cả `EP01_moving_preview_3m24_4m37.mp4` (`73.00 s`) lẫn `3` clip pilot `VP-038` (`footage-opening.mp4` `19.0 s`, `footage-armor-heavy.mp4` `48.0 s`, `footage-sky.mp4` `68.5 s`; `-14.6..-15.1 LUFS`, Peak `<= -1.8 dBFS`) sau khi sửa xong `S01`, `S03`, `S31b VA-17`, `S44`, `S47b` và `S49`.
-- [ ] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Chờ phê duyệt chính thức của Owner (**Nathan Tran** — `🔴 HG-2`) trước khi chạy dựng bản chính thức `1080p` tại Tầng 8.
+- [x] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Đã được Owner (**Nathan Tran** — `🔴 HG-2`) phê duyệt chính thức ngày `2026-12-13` (*"OK duyệt, tiếp đi nào"*), mở khóa Tầng 8 (`validate-production`) dựng bản chính thức `1080p` (`VP-039_en`).
 
 ### Quyết định của Hội đồng Phản biện (`QG-7 Verdict`)
 - **Kết luận của Hội đồng:** `🟢 PASS (QG-7)`
@@ -124,7 +124,7 @@
 ## 5. Phê duyệt Cổng Cứng của Người phụ trách (Owner Sign-off — 🔴 HG-2)
 
 <!-- REQUIRED: OWNER_HG2_BLOCK -->
-- [ ] Phê duyệt Gói Tiền kỳ hoàn chỉnh (`04 v1.3`, `05 v1.3`, `05b 95/95`, `06 v3.1`, `06b v2.1`, `Episode-Research-Notes.md`, `54/54` khung HTML & `VP-038` clip thử nghiệm) để mở khóa Tầng 8 (`validate-production`: dựng trọn bộ `54` shot `1080p` `8:46` và trình kiểm tra phone 🔴 `HG-3`).
-- **Ý kiến chỉ đạo của Owner:** [Chờ Owner duyệt 🔴 `HG-2`]
-- **Ngày duyệt:** [YYYY-MM-DD]
+- [x] Phê duyệt Gói Tiền kỳ hoàn chỉnh (`04 v1.3`, `05 v1.3`, `05b 95/95`, `06 v3.1`, `06b v2.1`, `Episode-Research-Notes.md`, `54/54` khung HTML & `VP-038` clip thử nghiệm) để mở khóa Tầng 8 (`validate-production`: dựng trọn bộ `54` shot `1080p` `8:46` và trình kiểm tra phone 🔴 `HG-3`).
+- **Ý kiến chỉ đạo của Owner:** *"OK duyệt, tiếp đi nào"* (mở khóa Tầng 8 dựng bản đầy đủ `VP-039_en`, giữ phụ đề Phương án A và các điều chỉnh đã chốt).
+- **Ngày duyệt:** 2026-12-13
 - **Người duyệt:** Nathan Tran
