@@ -1,6 +1,6 @@
 # EPIC-045C — Sửa Closure Pickling trong `vidkit` (`named_easings.py`) & Hướng dẫn Kiểm tra `ENV-3 libraqm`
 
-**Status:** ✅ Done — chưa chạy `--scene-cache on` và chưa chạy trên Windows (xem Notes)
+**Status:** ✅ Done — chưa chạy trên Windows (xem Notes)
 **Task type:** Execution
 **Reasoning demand:** Medium — Phải giữ nguyên hợp đồng hành vi easing & salt của scene cache trong `tools/vidkit` theo `.agents/rules/vidkit-code-rules.md`
 **Readiness:** Ready — Đã xác định chính xác file và dòng lỗi từ traceback thật của `vidkit` trên Windows (`_mode.<locals>.<lambda>`)
@@ -100,6 +100,6 @@ Ngoài ra, `vidkit video-doctor` báo `ENV-3 FLAG Pillow raqm: missing` trên Wi
 
 ## Notes (written when done)
 - `named_easings.py`: bỏ closure/lambda; mỗi easing chỉ giữ số và chữ (`_power`, `_mode`, `_overshoot`), giá trị đầu ra bằng bản cũ (review tự so 3000 điểm ngẫu nhiên, chênh lệch tối đa `0`).
-- Đã chạy thật (2026-12-13, Linux, ffmpeg 9.0.2 tạm cài ngoài hệ thống vì ffmpeg 6.1 của máy từ chối `/filter_complex`): `video-scene VP-039_en SC-S05 --quality preview --workers 2` thoát `0` và ra clip 70 khung; với `named_easings.py` cũ cùng lệnh thoát `1` với đúng lỗi `Can't get local object '_mode.<locals>.<lambda>'`. Pickle cả cảnh: cũ FAIL, mới OK. Chưa chạy: `video-make --scene-cache on` (băm cả cảnh cần bộ đọc tệp của `video-make`) và chưa chạy trên Windows.
+- Đã chạy thật (2026-12-13, Linux, ffmpeg 9.0.2 tạm cài ngoài hệ thống vì ffmpeg 6.1 của máy từ chối `/filter_complex`): `video-scene VP-039_en SC-S05 --quality preview --workers 2` thoát `0` và ra clip 70 khung; với `named_easings.py` cũ cùng lệnh thoát `1` với đúng lỗi `Can't get local object '_mode.<locals>.<lambda>'`. Pickle cả cảnh: cũ FAIL, mới OK. `video-make VP-039_en --quality preview --workers 2 --scene-cache on` chạy 2 lần: lần 1 (243 s) cả 63 cảnh `drawn`, không còn lỗi `cannot be fingerprinted`; lần 2 cả 63 cảnh `cached`, gồm `SC-S05/07/23/24/51` (5 cảnh từng bị bỏ qua cache). Lần 2 bị cắt bởi giới hạn thời gian sau bước cache, không xét. Chưa chạy trên Windows.
 - `ENV-3 libraqm`: chỉ ghi hướng dẫn theo `fix` của `video-doctor`; chưa kiểm cài đặt trên Windows thật.
 - Các lambda khác trong `vidkit` chỉ nằm ở đối tượng CLI hoặc làm khóa `sorted`, không nằm trong lớp cảnh; không sửa.

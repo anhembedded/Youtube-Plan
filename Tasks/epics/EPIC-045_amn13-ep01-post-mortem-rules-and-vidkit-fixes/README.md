@@ -25,7 +25,7 @@
 ## 3. Child tasks, ordered by risk
 | Id | Task | Depends on | Risk | Status |
 | :--- | :--- | :--- | :-: | :--- |
-| [EPIC-045C](completed/EPIC-045C_vidkit-picklable-easings-and-raqm-check.md) | Sửa closure `_mode.<locals>.<lambda>` trong `vidkit` thành callable class pickle được (`workers > 1` & `--scene-cache`) + tài liệu cài `libraqm` (`ENV-3`) cho bản `vi/` (`Execution` · Reasoning: `Medium` · `Ready`) | None | 🟡 | ✅ Done (chưa chạy `--scene-cache on` và trên Windows) |
+| [EPIC-045C](completed/EPIC-045C_vidkit-picklable-easings-and-raqm-check.md) | Sửa closure `_mode.<locals>.<lambda>` trong `vidkit` thành callable class pickle được (`workers > 1` & `--scene-cache`) + tài liệu cài `libraqm` (`ENV-3`) cho bản `vi/` (`Execution` · Reasoning: `Medium` · `Ready`) | None | 🟡 | ✅ Done (chưa chạy trên Windows) |
 | [EPIC-045A](completed/EPIC-045A_amn13-subtitle-orthography-and-editorial-plate-rules.md) | Bổ sung quy chuẩn tách chữ TTS vs `.srt`, quy tắc plate `dz = 0` / `source_y = 0.955` và cấm `"source": "none"` vào `03_STYLE_GUIDE.md` & `WORKFLOW_08` (`Execution` · Reasoning: `Medium` · `Ready`) | None | 🟢 | ✅ Done |
 | [EPIC-045D](completed/EPIC-045D_check-docs-8layer-publish-pack-path.md) | Cập nhật `.github/scripts/check_docs.py` nhận diện `long/<lang>/publish/Publish-Pack.md` giữ tương thích ngược ngách cũ (`Execution` · Reasoning: `Low` · `Ready`) | None | 🟢 | ✅ Done (xem Notes: kiểm trên video thật) |
 | [EPIC-045B](incomplete/EPIC-045B_amn13-promote-ep01-visual-patterns-to-best-practice.md) | Ghi nhận các mẫu thị giác `VP-039_en` đã duyệt vào `AMN-13/Channel/Best-Practice-Visuals/` (`Execution` · Reasoning: `Low` · `Blocked`) | `EP-01 HG-3` | 🟢 | 🔵 Planned (`Blocked`) |
