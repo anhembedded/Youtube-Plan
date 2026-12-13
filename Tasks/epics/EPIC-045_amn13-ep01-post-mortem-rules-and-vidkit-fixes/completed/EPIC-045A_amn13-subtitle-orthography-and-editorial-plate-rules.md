@@ -1,6 +1,6 @@
 # EPIC-045A — Chuẩn hóa Rule `AMN-13`: Tách Chính tả `.srt` với TTS & Khóa Bố cục Plate Biên tập
 
-**Status:** 🔵 Backlog
+**Status:** ✅ Done
 **Task type:** Execution
 **Reasoning demand:** Medium — Cần viết rule rõ ràng, ngắn gọn, không trùng lặp và đồng bộ cả `AMN-13/rules/03_STYLE_GUIDE.md` lẫn quy trình kiểm Tầng 8 (`WORKFLOW_08`)
 **Readiness:** Ready — Toàn bộ nguyên nhân gốc và ngưỡng thông số đã đo kiểm xong trên `VP-039_en` (`44/44` sheets)
@@ -49,10 +49,10 @@ Trong quá trình dựng và soi 44 tờ contact sheet của `EP-01` (`VP-039_en
 ---
 
 ## 3. Acceptance criteria
-- [ ] 1. `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/03_STYLE_GUIDE.md` §1.2 bổ sung quy tắc tách chính tả hiển thị `.srt` khỏi văn bản đọc âm TTS (`CR-1`, `PRB-1`).
-- [ ] 2. `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/03_STYLE_GUIDE.md` §1.4 bổ sung bộ ràng buộc plate `FX-01` (`dz`, lề tiêu đề, `source_y: 0.955` trái, cấm literal `"source": "none"`) (`CR-2`, `PRB-2`).
-- [ ] 3. `Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md` bổ sung check đối chiếu chính tả hiển thị của `"text"` trong `timeline.json` trước khi chạy `vidkit video-make` (`CR-1`).
-- [ ] 4. Chạy `status_page.py` và `check_docs.py` đạt `exit 0`.
+- [x] 1. `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/03_STYLE_GUIDE.md` §1.2 bổ sung quy tắc tách chính tả hiển thị `.srt` khỏi văn bản đọc âm TTS (`CR-1`, `PRB-1`).
+- [x] 2. `Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/rules/03_STYLE_GUIDE.md` §1.4 bổ sung bộ ràng buộc plate `FX-01` (`dz`, lề tiêu đề, `source_y: 0.955` trái, cấm literal `"source": "none"`) (`CR-2`, `PRB-2`).
+- [x] 3. `Docs/Documentary-System/common/workflows/P3_production-and-qc/WORKFLOW_08_PRODUCTION_VALIDATION.md` bổ sung check đối chiếu chính tả hiển thị của `"text"` trong `timeline.json` trước khi chạy `vidkit video-make` (`CR-1`).
+- [x] 4. Chạy `status_page.py` và `check_docs.py` đạt `exit 0`.
 
 ---
 
@@ -88,12 +88,14 @@ Trong quá trình dựng và soi 44 tờ contact sheet của `EP-01` (`VP-039_en
 ## 6. Verification
 | AC | Check method | Expected result | Evidence | Actual result |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | Kiểm tra trực tiếp §1.2 trong `03_STYLE_GUIDE.md` | Có đoạn quy định tách TTS spoken vs `.srt` display orthography | Not done | Not done |
-| 2 | Kiểm tra trực tiếp §1.4 trong `03_STYLE_GUIDE.md` | Có đủ 4 ràng buộc `dz`, margin, `source_y`, cấm `"source": "none"` | Not done | Not done |
-| 3 | Kiểm tra trực tiếp `WORKFLOW_08_PRODUCTION_VALIDATION.md` | Có dòng kiểm chính tả `.srt` trước bước render full | Not done | Not done |
-| 4 | `python3 .github/scripts/status_page.py; python3 .github/scripts/check_docs.py` | In `OK:` và thoát mã `0` | Not done | Not done |
+| 1 | Kiểm tra trực tiếp §1.2 trong `03_STYLE_GUIDE.md` | Có đoạn quy định tách TTS spoken vs `.srt` display orthography | `03_STYLE_GUIDE.md` §1.2, bullet "Chính tả hiển thị tách khỏi chữ đọc âm TTS" | Pass |
+| 2 | Kiểm tra trực tiếp §1.4 trong `03_STYLE_GUIDE.md` | Có đủ 4 ràng buộc `dz`, margin, `source_y`, cấm `"source": "none"` | `03_STYLE_GUIDE.md` §1.4, mục "Plate biên tập `FX-01`" | Pass |
+| 3 | Kiểm tra trực tiếp `WORKFLOW_08_PRODUCTION_VALIDATION.md` | Có dòng kiểm chính tả `.srt` trước bước render full | `WORKFLOW_08` Step 2 | Pass |
+| 4 | `python3 .github/scripts/status_page.py; python3 .github/scripts/check_docs.py` | In `OK:` và thoát mã `0` | `check_docs.py`: `OK: 1790 Markdown files checked` | Pass |
 
-- **Independent review:** Not required (documentation rule sync verified by `check_docs.py` & `create-epic` consistency check).
+- **Independent review:** Có (agent mới, cùng mô hình: độc lập về ngữ cảnh), kết quả ở Notes.
 
 ## Notes (written when done)
-Chưa thực hiện.
+- Quy tắc chung (tách chữ đọc âm khỏi chữ hiển thị) ở `WORKFLOW_08`; thông số plate và ví dụ `AMN-13` ở `03_STYLE_GUIDE.md`, chỉ liên kết sang nhau, không chép trùng.
+- Review độc lập (agent mới, cùng mô hình): 1 lỗi chặn (quy tắc `source_y: 0.955` mâu thuẫn với nhãn `source-tag` ở `y = 56` và vùng an toàn Short) đã sửa bằng cách ghi rõ phạm vi (chỉ plate `FX-01` phim dài, ngoại lệ của `CH-9`); đã bỏ đoạn chép lại quy trình ở style guide; thêm `inputs.subtitles` cho ngách không dùng `timeline.json`. Lưu ý: task ghi mặc định `source_y` là `0.04`, thực tế mặc định lấy từ `pack.json` của ngách (`56` trên khung `1080`); số `0.04` không dùng trong quy tắc.
+- Các con số (`dz, lề `80 px`, `source_y: 0.955`) lấy từ hậu kiểm `VP-039_en` ghi trong task, chưa chạy lại ở `EP-02`. `timeline.json` của `VP-039_en` đang dùng đúng `dz: 0.0` và `source_y: 0.955` cho các plate.

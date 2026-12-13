@@ -36,7 +36,7 @@ gantt
 
 | Id | Task | Branch / PR | Risk | Status | Target / Merged |
 | :--- | :--- | :--- | :-: | :--- | :--- |
-| [EPIC-045A](incomplete/EPIC-045A_amn13-subtitle-orthography-and-editorial-plate-rules.md) | Rule tách chữ TTS vs `.srt`, plate `dz = 0` / `source_y = 0.955` & cấm `"source": "none"` | `main` (chưa làm) | 🟢 | 🔵 Planned (`Ready`) | TBD |
+| [EPIC-045A](completed/EPIC-045A_amn13-subtitle-orthography-and-editorial-plate-rules.md) | Rule tách chữ TTS vs `.srt`, plate `dz = 0` / `source_y = 0.955` & cấm `"source": "none"` | commit `main` này | 🟢 | ✅ Done | TBD |
 | [EPIC-045B](incomplete/EPIC-045B_amn13-promote-ep01-visual-patterns-to-best-practice.md) | Lưu mẫu đã duyệt từ `EP-01` vào `Best-Practice-Visuals` | `main` (chờ `HG-3`) | 🟢 | 🔵 Planned (`Blocked`) | TBD |
 | [EPIC-045C](completed/EPIC-045C_vidkit-picklable-easings-and-raqm-check.md) | Sửa `_mode.<locals>.<lambda>` trong `vidkit` & kiểm tra `ENV-3 libraqm` | `main` `7540e67` | 🟡 | ✅ Done | TBD |
 | [EPIC-045D](completed/EPIC-045D_check-docs-8layer-publish-pack-path.md) | Hỗ trợ `long/<lang>/publish/Publish-Pack.md` trong `check_docs.py` | commit `main` này | 🟢 | ✅ Done | TBD |
