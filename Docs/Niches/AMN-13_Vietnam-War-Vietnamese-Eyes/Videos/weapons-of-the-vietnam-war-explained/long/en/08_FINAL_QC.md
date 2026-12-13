@@ -51,10 +51,10 @@
 ## 3. Gói Xuất bản (`publish/`)
 
 - **Mô tả & Bình luận ghim:** [`Publish-Pack.md`](publish/Publish-Pack.md) — sạch 100% mã nội bộ, có `CHAPTERS` khớp chính xác từng phân đoạn (`0:00` đến `7:56`), ghi rõ `Episode-Research-Notes.md` (chờ Owner dán URL công khai thật) và khai báo AI *Yes* cho YouTube Studio.
-- **Bộ Thumbnail `16:9` (`publish/photo-set/` — tạo bằng Pillow từ ảnh kho đã duyệt, không AI image gen):**
-  - Chính: [`thumbnail_1.jpg`](publish/photo-set/thumbnail_1.jpg) / [`thumbnail_16x9.jpg`](publish/photo-set/thumbnail_16x9.jpg) (*Concept A — Arsenal Diversity*).
-  - Thử nghiệm B: [`thumbnail_2.jpg`](publish/photo-set/thumbnail_2.jpg) (*Two Doctrines. One War.*).
-  - Thử nghiệm C: [`thumbnail_3.jpg`](publish/photo-set/thumbnail_3.jpg) (*From Rifles to B-52s*).
+- **Bộ Thumbnail `16:9` (`publish/photo-set/` — `3` bản minh họa `1024×576` do Owner cung cấp, `0` C2PA, thay thế bộ Pillow cũ):**
+  - Chính (tạm chọn): [`thumbnail_1.jpg`](publish/photo-set/thumbnail_1.jpg) / [`thumbnail_16x9.jpg`](publish/photo-set/thumbnail_16x9.jpg) (*Candidate A — VIETNAM WAR ARSENAL*, `470 KB`).
+  - Thử nghiệm B: [`thumbnail_2.jpg`](publish/photo-set/thumbnail_2.jpg) (*Candidate B — RIFLES TO B-52s*, `457 KB`).
+  - Thử nghiệm C: [`thumbnail_3.jpg`](publish/photo-set/thumbnail_3.jpg) (*Candidate C — WEAPONS OF VIETNAM*, `488 KB`).
 
 ---
 
