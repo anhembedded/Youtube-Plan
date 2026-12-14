@@ -63,4 +63,4 @@
 
 | Ngày | Biến thể / Mã `VP` | Tệp bản dựng (`.mkv`) & `sha256_12` | Thời lượng | Độ to (`AU-1` / `AU-2`) | Lỗi / Cảnh báo (`FLAG`) | Trạng thái |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| 2026-12-14 | `short/en` (`VP-044_short_en`) | [`before-the-huey-vietnams-flying-banana-short.mkv`](produce/VP-044_short_en/build/before-the-huey-vietnams-flying-banana-short.mkv) (`838b094d86cc`, `5.23 MiB`) | `52.70 s` (`1581` fr) | `-14.6 LUFS` / `-1.8 dBTP` | `0` FLAG (`MO-10: 23s, 6s` & `DL-4/5`, `VO-1` `REVIEW`; `ENV-3 raqm` không ảnh hưởng `EN`) | 🟡 Chờ HG-3 |
+| 2026-12-14 | `short/en` (`VP-044_short_en`) | [`before-the-huey-vietnams-flying-banana-short.mkv`](produce/VP-044_short_en/build/before-the-huey-vietnams-flying-banana-short.mkv) (`b7a64b90183c`, `5.01 MiB`) | `52.70 s` (`1581` fr) | `-14.6 LUFS` / `-1.6 dBTP` | `0` FLAG (`MO-10: 23s, 6s` & `DL-4/5`, `VO-1` `REVIEW`; đã sửa bản đồ `S04` Mercator `1:1`; `ENV-3 raqm` không ảnh hưởng `EN`) | 🟡 Chờ HG-3 |

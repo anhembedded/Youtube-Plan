@@ -3,11 +3,11 @@
   "project": "VP-044",
   "name": "before-the-huey-vietnams-flying-banana-short",
   "lang": "en",
-  "built_at": "2026-12-14T16:01:31Z",
+  "built_at": "2026-12-14T16:17:34Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-044_short_en/timeline.json",
-      "sha256_12": "5c2a80fa8d1a"
+      "sha256_12": "273c6cc5ff7a"
     },
     "project": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-044_short_en/project.json",
@@ -51,19 +51,19 @@
     },
     "asset:plates/PL-405_s04-map-stage1.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-044_short_en/plates/PL-405_s04-map-stage1.png",
-      "sha256_12": "0f546041a3a8"
+      "sha256_12": "4b0e7d90d61a"
     },
     "asset:plates/PL-406_s04-map-stage2-pin.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-044_short_en/plates/PL-406_s04-map-stage2-pin.png",
-      "sha256_12": "178dc6395b67"
+      "sha256_12": "8cfb63d05a9e"
     },
     "asset:plates/PL-407_s04-map-stage3-cos.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-044_short_en/plates/PL-407_s04-map-stage3-cos.png",
-      "sha256_12": "3123e23655ed"
+      "sha256_12": "7db41440f3f9"
     },
     "asset:plates/PL-408_s04-map-stage4-note.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-044_short_en/plates/PL-408_s04-map-stage4-note.png",
-      "sha256_12": "7e52bceef0c4"
+      "sha256_12": "441a83eaaf94"
     },
     "asset:plates/PL-409_s05-va01-canvas.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/every-type-of-vietnam-war-helicopter-explained/produce/VP-044_short_en/plates/PL-409_s05-va01-canvas.png",
@@ -173,11 +173,11 @@
   "output": {
     "file_name": "before-the-huey-vietnams-flying-banana-short.mkv",
     "kept_in_repo": false,
-    "size_bytes": 5487871,
+    "size_bytes": 5250500,
     "duration_s": 52.7,
     "integrated_lufs": -14.6,
-    "true_peak_db": -1.8,
-    "sha256_12": "838b094d86cc",
+    "true_peak_db": -1.6,
+    "sha256_12": "b7a64b90183c",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,
