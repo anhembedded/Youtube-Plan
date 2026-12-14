@@ -34,10 +34,10 @@
 
 ## Visual sources and rights
 
-- **`H-21` Flightline (`1963-02-21`):** SP5 Charles E. Sparrow (`NARA 111-CCV-100-CC22653`), **Public Domain (`PD-USGov`)**.
+- **`H-21` Inflight (`1963-02-01`) & Flightline (`1963-02-21`):** U.S. Army `57th Helicopter Co.` (`VA-32`) & SP5 Charles E. Sparrow (`NARA 111-CCV-100-CC22653`), **Public Domain (`PD-USGov`)**.
 - **`Operation Medina` `UH-1` Rotor Footage (`Oct 1967`):** `US National Archives · 127-R-4819`, **CC BY 3.0**.
 - **`Lai Khê` `UH-1` Takeoff & `Lộc Ninh` `CH-47` Sling Footage (`1968`):** `U.S. Army / DASPO` & `NARA ARC 31818`, **Public Domain (`PD-USGov`)**.
-- **`AH-1G Cobra` Nose Profile (`Cà Mau, Jul 1971`) & `CH-54 Tarhe` (`~1965–66`):** `U.S. Army / NARA`, **Public Domain (`PD-USGov`)**.
+- **`AH-1G Cobra` Nose Profile (`Cà Mau, Jul 1971`) & `CH-54 Tarhe` (`Hill 680`, bare open spine):** `U.S. Army / NARA`, **Public Domain (`PD-USGov`)**.
 - Background score & UI overlays arranged cleanly for mobile `9:16` safe-zone legibility; archival film audio completely muted.
 
 ## Corrections and updates
