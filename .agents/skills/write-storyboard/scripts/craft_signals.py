@@ -124,7 +124,7 @@ def main():
     rows.append(("CR-07", "Visual Purpose rationale missing", ", ".join(empty), "Guide §1"))
     use = {}
     for i, n in enumerate(ids):
-        for p in re.findall(r"\[Asset có sẵn: ([^\]]*)\]", shots[n]["asset"]):
+        for p in re.findall(r"\[Asset có sẵn(?: theo manifest)?: ([^\]]*)\]", shots[n]["asset"]):
             for part in p.split(","):
                 use.setdefault(os.path.basename(part.strip()), []).append(sid(i))
     rows.append(("CR-08", "Same asset in 3 or more shots", "; ".join("%s: %s" % (k, ",".join(x)) for k, x in use.items() if len(x) >= 3), "common practice"))

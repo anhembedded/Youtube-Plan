@@ -210,7 +210,7 @@ def main():
     for n in order:
         s, p = shots[n], plan[n]
         names, specs = [], re.findall(r"\[Asset Spec mới: ([^\]]*)\]", s['asset'])
-        for path in re.findall(r"\[Asset có sẵn: ([^\]]*)\]", s['asset']):
+        for path in re.findall(r"\[Asset có sẵn(?: theo manifest)?: ([^\]]*)\]", s['asset']):
             for part in path.split(','):
                 b = os.path.basename(part.strip().strip("`"))
                 if b in imgs or b in clips:

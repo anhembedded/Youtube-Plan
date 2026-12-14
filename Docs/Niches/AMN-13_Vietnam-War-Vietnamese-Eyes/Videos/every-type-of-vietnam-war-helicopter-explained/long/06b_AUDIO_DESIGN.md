@@ -10,71 +10,75 @@
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng `long/06_VISUAL_STORYBOARD.md`)
 - **Trạng thái:** 🟢 Pass (QG-6) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
+- **ARTIFACT_VERSION:** `1.1` · Đã đồng bộ `06_VISUAL_STORYBOARD v1.1`, kiểm `check_stock.py` (`exit 0`, `13` mã trong kho) & đo mẫu `EP03_moving_preview.mp4` (`75 s` `-14.2 LUFS`); chờ Owner nghe chọn (`audition`) tại `HG-2` & thu `Chuck Miller` tại Tầng 8.
+
 ---
 
 ## 1. Ý đồ Nghe và Diễn tiến Âm thanh
 
-- **Bản sắc và mạch:** Giữ màu kể chuyện *Historical Aviation Adventure* của tập `EP-03` bằng sự kết hợp giữa giọng trầm ấm, rõ nét của `Chuck Miller` (`-16 LUFS` ước tính mục tiêu) và bốn sắc thái nhạc cụ trong kho sẵn có: `BGM-23` (*curious historical adventure*, mở màn thập niên 60 tới `Huey`), `BGM-24` (*light wit archival detective*, tương phản `OH-6A` / `AH-1G` và giải mã hồ sơ giấy tờ `VNAF` / `VPAF`), `BGM-25` (*industrial weight calm tension*, sức nặng cơ khí và vết nứt `CH-46`), `BGM-26` (*airborne wonder horizon*, `CH-54 Skycrane` và cú tiếp dầu trên không), rút về piano tối giản `BGM-10` cho chương cứu thương `B12` và hòa âm ấm `BGM-11` khi khép lại vòng tròn hình dáng ở `B16–B17`.
-- **Cách dùng:** Nhạc và hiệu ứng phục vụ từng chương nội dung chứ **không** cắt nhạc theo đồng hồ. Điểm chuyển giữa `BGM` luôn đi qua nhịp thở `non-vo` hoặc `SFX-48` thoáng khí mượt mà. Các âm `SFX-04`, `SFX-28`, `SFX-51`, `SFX-52` giữ siêu tiết chế (`-26 dB` đến `-32 dB` dưới đỉnh tổng) để hỗ trợ đọc đồ họa/bản đồ mà không lấn thoại.
-- **Nguồn:** `100%` âm thanh được kiểm chứng từ kho cục bộ [`Docs/Resources/Audio/`](../../../../../Resources/Audio/BGM/README.md) (`BGM-10, 11, 23..26` & `SFX-04, 05, 12, 25, 28, 48, 51, 52` đều là âm thiết kế sáng tác riêng qua *ElevenLabs Music/SFX*, **không** tự nhận là bản thu lịch sử năm `1961–1975`). Toàn bộ `10` clip lưu trữ `VF-01..10` đều là phim câm hoặc đã tách sạch âm (`an`), **tuyệt đối không** ghép tiếng cánh quạt công nghiệp thô hay tiếng bộ đàm giả vào cảnh Charles Kelly (`B12`).
-- **Khoảng lặng:**
-  - `S01` (`0:00–0:01.5`): Khoảng mở hình ảnh `1.5 s` trên cánh quạt quay chậm trước khi `Chuck Miller` cất lời ở câu `T01` (nhạc pickup nhẹ).
-  - `S04` (`0:27–0:30`, `~3 s`), `S16` (`3:02–3:05`, `~3 s`), `S19` (`3:27–3:30`, `~2.5 s`): Khoảng thở quan sát hình trước khi chuyển chương.
-  - `S30` (`5:55–5:56.5`, `~1.5 s`): Lặng nhẹ ngay đầu *Skycrane* để người xem tự nhận ra khoang bụng rỗng trước khi `T43` vang lên.
-  - **`S35` (`7:20–7:22.5`, `~2 s` sau T52 — Khoảng lặng chiến lược trọng tâm):** Ngay sau câu trích dẫn `"When I have your wounded"` và câu khép `T52`, rút hoàn toàn `BGM-10` về `-inf`, giữ nguyên `Room Tone` (`SFX-25` `-38 dBFS`) nhằm bảo toàn độ rơi nhân văn tự nhiên (phân biệt rõ với lỗi mất tín hiệu).
+**Aviation Adventure — sound as storytelling, not decoration.** Nhạc mang cảm giác tò mò, mở rộng không gian và chất con người; giữ Chuck Miller/Eleven v4 và tham chiếu 148 WPM. Không sửa cấu hình voice production. Nhạc/SFX phải audition; không mặc định dùng kho chỉ vì có sẵn. Tắt âm gốc theo phạm vi đã khóa; không mô phỏng tiếng động cơ, súng, radio hoặc chiến trường như bản thu thật.
 
----
+- S01–S19: BGM-23 tò mò, thoáng; dùng nhiều đoạn nhạc khác nhau của cùng cue nếu hợp, không lặp 90s máy móc qua 3:30. Chuyển từ khám phá H-21 sang Huey có thay đổi màu phối khí/độ mở, không tick mọi thẻ.
+- S20–S24: BGM-24 nhẹ và thông minh, không nhạc hài nhảm; S25–S29: BGM-25 nhấn khối lượng nhưng không trailer hit; S30–S32: BGM-26 tạo wonder, cho ảnh tự kể.
+- S33–S35: BGM-10 tối giản, không sad piano ép cảm xúc; rút nhạc trước/sau câu Kelly theo take, khoảng 2s sau T52 nếu hợp. Không SFX trên quote, không giả radio.
+- S36–S39: BGM-26 hồi phục dần, không triumph; S40–S45 BGM-24 biến thể điềm tĩnh, không hóm hỉnh trên khó khăn của VNAF/VPAF; S46–S49 BGM-11 kết ấm, có thể reprise motif mở nếu tương thích hòa âm.
+- Mốc là tham chiếu, căn cut theo T-ID và take thật. Nhạc không lấp các hold thừa. Nếu không tìm được đoạn nhạc phù hợp, tạo cue riêng sau audition/Owner duyệt; không ép template. Mọi room tone và SFX là âm thiết kế, không tư liệu thật. Không thay đổi runtime/beat đã khóa nếu chưa đồng bộ.
 
 ## 2. Kế hoạch Âm thanh 4 Lớp Chi tiết (Four-Layer Audio Plan)
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
 - **Giọng và cách nghe:** `Chuck Miller` (`Eleven v4`, giọng nam trung bình, chuẩn xác âm tên riêng quân chủng theo từ điển phát âm [`05b_VOICE_PRODUCTION.md` §2](en/05b_VOICE_PRODUCTION.md)). Mức mục tiêu khi phối: khoảng `-16 LUFS` (integrated trên phần có thoại), peak không vượt `-1.5 dBTP`, dải động giữ tự nhiên không nén quá gắt (`ratio <= 2.5:1`), cao độ không đẩy tốc độ giả để nhồi khung `10:40`. Kiểm tra bằng tai `1x` toàn bộ câu chứa tên riêng tiếng Việt (*Sài Gòn, Sóc Trăng, Phú Bài, Pleiku, Cà Mau, Vĩnh Long, Đà Nẵng, Gia Lâm, Kiến An, Nhất Trai*) tại Tầng 8.
-- **Ducking:** Sidechain tự động kích từ kênh thoại (`VO`) làm nguồn điều khiển: giảm `BGM` thêm **`-8 dB` đến `-10 dB`** tương đối (`below_db` trên lớp nhạc nền từ mức chuẩn `-20 dBFS` không thoại xuống khoảng `-28` đến `-30 dBFS` khi có thoại), attack `80 ms`, release `450 ms` (kéo dài thành `900 ms` ở đầu câu trích `B12` để nhạc không bật ngược gắt). Nghe kiểm kỹ đoạn đổi giọng sang trích dẫn `T51` (`S35`).
+- **Ducking:** Điểm xuất phát -8 đến -10 dB giảm tương đối khi VO, attack 80ms, release 450ms (điều chỉnh 900ms quanh quote nếu cần). Chỉ là đề xuất mix, không bắt buộc sidechain nếu automation tay tự nhiên hơn; tránh pumping. Căn lại theo take T51–T52, nhạc không bật ngược.
 
 ### Lớp 2: Nhạc nền, độ liền mạch và điểm chuyển (BGM Track & Reset Plan)
 <!-- REQUIRED: BGM_TRACKS_TABLE -->
 | Khung thời gian / Chặng | Phân đoạn hoặc Beat | Mã & Tên bản nhạc (`BGM-nn` trong kho) | Vai trò kể chuyện | Mức âm khi không VO | Mức giảm khi có VO (dB tương đối) | Chuyển nhạc (`Transition / Reset`) |
 | :---: | :---: | :--- | :--- | :---: | :---: | :--- |
-| `0:00 - 3:30` | `SEQ-00`..`SEQ-02` (`B01..B06`) | `BGM-23` (*Curious Historical Adventure*, `90s`, lặp nối nhịp sạch) | Mở không gian khám phá thập niên `60`, giữ nhiệt nhẹ cho `H-21`, `UH-34` và bước nhảy tua-bin `UH-1` | `-18 dBFS` (`S01` pickup, `S04`, `S16`, `S19`) | `-10 dB` (xuống `-28 dBFS`) | Giữ xuyên suốt `B01–B06`, giảm nhấn trống ở `B03` bằng EQ cắt trầm nhẹ, fade xuống êm trong `S19` (`3:27–3:30`) |
-| `3:30 - 4:50` | `SEQ-03` (`B07..B08`) | `BGM-24` (*Archival Detective Light Wit*, `90s`) | Sắc thái tinh gọn, tò mò cho hình dáng giọt nước `OH-6A` và lưỡi dao `36-inch` của `AH-1G` | `-19 dBFS` (`S22` `1.5s` đầu) | `-9 dB` (xuống `-28 dBFS`) | Vào nhẹ sau nhịp thở `S19`, nhường nhịp xuống tầm trầm từ cuối `S24` (`4:48`) |
-| `4:50 - 5:55` | `SEQ-04` (`B09..B10`) | `BGM-25` (*Industrial Weight Calm Tension*, `120s`) | Chiều sâu cơ khí cho `CH-47` cẩu nặng và sự cố kết cấu `CH-46` năm `1967` | `-18 dBFS` (`S25` `1.5s` đầu) | `-10 dB` (xuống `-28 dBFS`) | Vào cùng chuyển động dây cáp `VF-04`; giảm `3 dB` tầng trầm khi chuyển sang `CH-46` (`S28–S29`) |
-| `5:55 - 6:35` | `SEQ-04` (`B11`) | `BGM-26` (*Airborne Wonder Horizon*, `75s`) | Đổi sang sắc thái choáng ngợp nhẹ khi nhìn khung bụng rỗng `CH-54 Skycrane` & `CH-53` | `-18 dBFS` (`S30` `1.5s` lặng đầu) | `-10 dB` | Mở rộng mượt ở `S30`, giảm êm ở cuối `S32` (`6:33`) |
-| `6:35 - 7:25` | `SEQ-05` (`B12`) | `BGM-10` (*Minimal Piano / Office Night*, `30s`) | Tối giản tối đa cho câu chuyện cứu thương *Dust Off* và lời đáp của Charles Kelly | `-22 dBFS` (`S35` rút về `-inf` cho `2s` lặng) | `-11 dB` (xuống `-33 dBFS`) | Bỏ bộ gõ hoàn toàn; fade sạch về `-inf` ngay sau câu `T52`, giữ nguyên `Room Tone` `2 s` |
-| `7:25 - 8:15` | `SEQ-05` (`B13`) | `BGM-26` (*Airborne Wonder Horizon*, `75s`) | Phục hồi mạch phiêu lưu kỹ thuật của thử nghiệm tiếp dầu `HC-130P` + `HH-3E/HH-53` | `-18 dBFS` (`S38`) | `-10 dB` | Vào khẽ từ `S36` (`7:25`), hạ dần trong `S39` (`8:08–8:15`) khi nói về giới hạn cứu hộ |
-| `8:15 - 9:38` | `SEQ-06` (`B14..B15`) | `BGM-24` (*Archival Detective Light Wit*, `90s`, lọc thấp ấm) | Chất khám phá hồ sơ lưu trữ bình đẳng cho nút thắt `6.000` trang `VNAF` & đội bay `919` `VPAF` | `-19 dBFS` | `-9 dB` | Chuyển khẽ từ `S40` qua `S45`, bắt đầu crossfade `1.5 s` sang `BGM-11` ở cuối `S45` (`9:38`) |
-| `9:38 - 10:40` | `SEQ-06` (`B16..B17`) | `BGM-11` (*Ending / Reflective Resolution*, `30s`, lặp nối kéo dài) | Dư âm trầm ấm khép lại tháng `4/1975`, hồi đáp `4` hình dáng và phủ suốt `Sources -> Native End Screen` | `-17 dBFS` (`10:15–10:37`) | `-10 dB` (`9:40–10:12`) | Vào êm ở `S46`, ngân ổn định qua `S48` & `S49` và **fade out mượt từ `10:37` về `-inf` tại `10:40`** *(không ngắt cụt)* |
+| 0:00–3:30 | B01–B06 / S01–S19 | BGM-23 Curious Historical Adventure | Hook rõ, H-21 tò mò, Huey mở rộng | -18 dBFS tham chiếu | -8 đến -10 dB | Chọn phrase, biến đổi ở B04; nếu lặp lộ, thay/compose biến thể |
+| 3:30–4:50 | B07–B08 / S20–S24 | BGM-24 Archival Detective Light Wit | Shape discovery | -19 dBFS | -9 dB | Vào theo cadence, không whoosh |
+| 4:50–5:55 | B09–B10 / S25–S29 | BGM-25 Industrial Weight Calm Tension | Scale và giới hạn kỹ thuật | -18 dBFS | -10 dB | Hạ tension ở CH-46, không hit |
+| 5:55–6:35 | B11 / S30–S32 | BGM-26 Airborne Wonder Horizon | Skycrane reveal | -18 dBFS | -10 dB | Hình dẫn 1–1.5s nếu hợp; nhạc mở chứ không stinger |
+| 6:35–7:25 | B12 / S33–S35 | BGM-10 Minimal Piano / Office Night | Nhân văn, restraint | -22 dBFS | -9 đến -11 dB | Rút nhạc trước quote nếu cần, giữ khoảng lặng sau T52; không loop 30s lộ |
+| 7:25–8:15 | B13 / S36–S39 | BGM-26 Airborne Wonder Horizon | Discovery phục hồi nhẹ | -18 dBFS | -10 dB | Fade vào sau silence, hạ ở T58 |
+| 8:15–9:40 | B14–B15 / S40–S45 | BGM-24 Archival Detective Light Wit | Hồ sơ Việt Nam, điềm tĩnh | -19 dBFS | -9 dB | Chọn phrase ít hóm, chuyển theo câu kết T67 |
+| 9:40–10:40 | B16–B17 / S46–S49 | BGM-11 Ending / Reflective Resolution | Kết và nguồn | -17 dBFS | -10 dB | Nếu hợp, reprise motif BGM-23; fade cuối 3s, không kéo lặp 30s máy móc |
+
+Mức dBFS là điểm khởi đầu gain/meter sau chuẩn hóa clip, không quy đổi trực tiếp sang LUFS hay cam kết loudness. Căn gain bằng tai và meter, không ép sidechain; kiểm mono/loa điện thoại.
 
 ### Lớp 3: Âm thanh Môi trường & Room Tone (Ambience / Room Tone Bed)
 <!-- REQUIRED: AMBIENCE_TABLE -->
 | Khung thời gian | Không gian âm thanh | Mã / Tệp âm thanh nguồn | Mức âm lượng | Vai trò kỹ thuật |
 | :---: | :--- | :--- | :---: | :--- |
-| `0:00 - 10:40` *(Toàn bộ video)* | Room tone nền phòng thu ấm ổn định | `SFX-25` (`Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3` — trong kho) | `-38 dBFS` *(RMS)* | Trám khoảng trống giữa các câu đọc và nối liền mạch các điểm chuyển nhạc (`S19`, `S35`, `S39`) để người xem không nghe thấy độ khựng kỹ thuật của "tín hiệu số `0`" |
-| `0:00 - 0:09` (`S01–S02`) & `10:02 - 10:15` (`S47`) | Gió thoáng không trung tinh giản *(motif không gian)* | `SFX-52` (`Docs/Resources/Audio/SFX/SFX-52_open-horizon-air-swell.mp3` — trong kho) | `-29 dBFS` *(RMS)* | Tạo lớp gió cao độ loãng rất nhẹ dưới thước phim bầu trời mây xám `VF-01` ở cửa mở và hồi đáp kết *(không mô phỏng tiếng động cơ cơ khí)* |
+| Các khoảng nối VO cần thiết, nhất là S35 | Room tone phòng thu | SFX-25_room-tone-quiet.mp3 | -38 dBFS RMS tham chiếu | Chỉ dùng nếu nối take tự nhiên hơn; không phủ cả phim, fade cuối |
+| S01–S04 / S47 (tùy chọn sau audition) | Air swell trừu tượng | SFX-52_open-horizon-air-swell.mp3 | -29 dBFS tham chiếu hoặc thấp hơn | Motif không gian thiết kế, không giả rotor; bỏ nếu tranh chấp với nhạc |
 
 ### Lớp 4: Danh mục Hiệu ứng Âm thanh Điểm xuyết (SFX Cues — Kiểm bằng `check_stock.py`)
 <!-- REQUIRED: SFX_TABLE -->
 | Thời điểm / Cụm từ neo | Khớp Shot (`Sxx`) | Mã & Tên hiệu ứng (`SFX-nn`) | Tệp nguồn trong kho (`Docs/Resources/Audio/SFX/`) | Chức năng và nguồn gốc |
 | :---: | :---: | :--- | :--- | :--- |
-| `0:04` (`S02` mở đầu ảnh `VA-01`), `4:21` (`S23` đối sánh) | `S02` | `SFX-51` (*Archival Shutter*) | `SFX-51_archival-shutter-snap.mp3` | Tiếng bấm cơ cực khẽ (`-26 dBFS`) báo hiệu chuyển vào ảnh tư liệu lưu trữ lịch sử |
-| `0:30`, `1:24`, `2:40`, `4:21`, `5:42`, `9:30` | `S05, S09, S15, S23, S29, S45` | `SFX-04` (*Tick Card*) | `SFX-04_tick-card.mp3` | Điểm nhịp tinh gọn (`-28 dBFS`) mỗi khi thanh dữ kiện hoặc vạch bản đồ sáng lên theo lời dẫn |
-| `1:10`, `3:30`, `6:35`, `8:15`, `9:54` | `S08, S20, S33, S40, S47` | `SFX-48` (*Focus Breath*) & `SFX-05` (*Card Close*) | `SFX-48_focus-breath.mp3`, `SFX-05_card-close.mp3` | Đánh dấu chuyển đoạn mềm giữa các chương lớn mà không dùng hiệu ứng *whoosh* điện ảnh lộ liễu |
-| `4:50` (`S25`), `8:44` (`S42`), `9:40` (`S46`) | `S25, S42, S46` | `SFX-12` (*Hit Low* — hãm `-24 dBFS`) | `SFX-12_hit-low.mp3` | Điểm trọng tâm cực êm khi mở chương cẩu nặng `CH-47` và ảnh boong tàu `4/1975` |
-| `8:28` (`S41` *~6,000 pages*) | `S41` | `SFX-28` (*Paper Rustle*) | `SFX-28_paper-rustle.mp3` | Tiếng sột soạt trang giấy siêu nhẹ (`-28 dBFS`) đồng bộ đồ họa đống tài liệu chưa dịch của `VNAF` |
-| `7:20 - 7:22.5` *(Sau T52 — Kelly)* | `S35` | `Khoảng lặng chiến lược` | `SFX-25_room-tone-quiet.mp3` (`-38 dBFS`) | Cắt sạch `VO` & `BGM-10` tạo độ rơi nhân văn tôn trọng cho lời đáp `"When I have your wounded"` |
+| T05 / mốc Dec 1961 | S05 | SFX-04 Tick Card (optional) | SFX-04_tick-card.mp3 | Một tick nhẹ nếu cần định hướng; bỏ nếu nhạc đã có nhịp |
+| T21 / con số thứ hai | S15 | SFX-04 Tick Card (optional) | SFX-04_tick-card.mp3 | Nhấn phát hiện, không tick cả hai thanh |
+| T51–T52 / Kelly | S35 | Khoảng lặng / SFX-25 nếu cần | SFX-25_room-tone-quiet.mp3 | Không hiệu ứng bi kịch, không radio; ~2s sau T52 theo take |
+| T61 / giấy tờ | S41 | SFX-28 Paper Rustle (optional) | SFX-28_paper-rustle.mp3 | Chỉ khi hình giấy có hành động thật rõ; âm thiết kế, không âm lưu trữ |
 
-### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create` — nếu chưa có trong kho)
+Bỏ SFX-51 shutter mặc định, SFX-12 low hit (nhất là 1975), SFX-05 card-close và SFX-48 chuyển chương hàng loạt. Không SFX trên S46. Các cue optional mặc định tắt khi audition không thấy giá trị. Nhạc, hình, VO tự đủ để kể.
+
+### 2b. Danh mục Âm thanh Cần Tạo Mới (`Sounds to Create`)
 | Mã dự kiến | Shot (`Sxx`) | Độ dài (giây) | Mô tả / Prompt chi tiết để tạo mới | Trạng thái |
 | :---: | :---: | :---: | :--- | :---: |
-| `[Không có — 100% dùng kho có sẵn]` | — | — | Toàn bộ `BGM-10, 11, 23..26` và `SFX-04, 05, 12, 25, 28, 48, 51, 52` đều đã có sẵn trên đĩa và vượt kiểm `check_stock.py`. | 🟢 Đủ trong kho |
+| TBD — aviation motif variation | S01–S19 / S46–S49 | Theo phrase | Nếu BGM-23/11 không đủ: original instrumental historical aviation discovery, warm open harmony, light acoustic pulse, airy strings, no military march, no rotor or battle sounds, no vocals; reprise dịu cuối phim. | CONDITIONAL — audition trước, đăng ký mã kho nếu cần |
+| TBD — rescue restraint | S33–S35 | Theo take | Nếu BGM-10 quá buồn hoặc lặp lộ: sparse neutral piano/strings, restrained warmth, no tragic swell, leave room for silence. | CONDITIONAL — chưa tạo |
 
----
+Báo cáo v1.0 cho biết kho đủ mã và check_stock.py exit 0; chưa kiểm độc lập, chưa nghe nhạc, không xác nhận đủ chất lượng nghệ thuật.
 
 ## 3. Chuẩn Kỹ thuật Trộn Âm Xuất bản (Mastering Specifications — `RULE-06-AUDIO-STANDARD`)
-
 <!-- REQUIRED: MASTERING_SPECS_TABLE -->
 | Kênh | Kế hoạch và đơn vị | Kiểm tra cần làm | Kết quả đo/nghe nếu có |
 | :--- | :--- | :--- | :--- |
-| **Giọng đọc (`VO`)** | Mục tiêu `-16.0 LUFS` (integrated trên vùng thoại), peak `≤ −1.5 dBTP`, dynamic range tự nhiên `6–9 LU` | Kiểm nghe `1x` độ rõ, tránh méo/clipping, xác nhận cách phát âm tên địa danh Việt Nam và giọng trích dẫn `B12` | Đo nháp ban đầu trên đoạn moving preview `75 s` ở Tầng 6; đo bản thật `Chuck Miller` tại Tầng 8 |
-| **Nhạc nền, Môi trường & SFX** | `BGM`: `-18 dBFS` khi không thoại, duck còn `-28 dBFS` đến `-33 dBFS` khi có thoại (`-9` đến `-11 dB` tương đối); `Room Tone` `SFX-25`: `-38 dBFS`; `SFX` điểm xuyết `-26` đến `-29 dBFS` | Kiểm nhịp chuyển `BGM-23 -> 24 -> 25 -> 26 -> 10 -> 11`, không bật nhạc đột ngột sau `S35`, giữ `fade out` cuối `S49` sạch mượt | Đo trên moving preview `75 s` tại Tầng 6 (`ffmpeg ebur128`) & kiểm nghe toàn tuyến Tầng 8 |
-| **Tổng thể xuất bản (YouTube `16:9`)** | **`−14.0 LUFS integrated (±1.0 LUFS)`**, **`≤ −1.0 dBTP`** theo chuẩn nền tảng YouTube & `03_STYLE_GUIDE.md` | Tầng 8 đo toàn file `.mp4` bằng `ffmpeg ebur128`, kiểm bằng tai từ `0:00` đến `10:40` và ghi vào `long/en/08_FINAL_QC.md` | `[Chờ trộn bản hoàn chỉnh Tầng 8; đoạn preview 75 s đo mẫu ở Tầng 6]` |
+| VO | -16 LUFS vùng thoại, peak ≤ -1.5 dBTP (mục tiêu kế thừa); giữ dynamic range tự nhiên | Nghe 1x tên riêng, mono, điện thoại; không đổi voice model/parameters | PENDING |
+| BGM/SFX/ambience | Gain staging và duck theo bảng, -8 đến -11 dB tương đối nếu cần; cue optional | Không pumping, không clipping, nhạc không lấn thoại, không loop lộ; fade cả room tone cuối | PENDING |
+| Tổng xuất bản | -14.0 LUFS integrated ±1 LUFS; ≤ -1.0 dBTP, mục tiêu nội bộ | Đo toàn file thật ebur128/true peak, nghe 1x, cập nhật 08_FINAL_QC.md | PENDING — chưa mix |
+
+## 4. Revalidation handoff
+- Đã hoàn tất kiểm lại `EP03_moving_preview.mp4` `v1.1` (`75.0 s`, `5.61 MiB`, `I: -14.2 LUFS` đo `ebur128`, bỏ `SFX-51` shutter và `SFX-25` phủ kín) và `check_stock.py` (`0` thiếu). Các take `Chuck Miller` thật & nghe chọn (`audition`) giữa `BGM-23..26` với phương án tạo mới có điều kiện (`Sounds to Create`) giữ chuyển Owner kiểm và quyết định tại **`HG-2`** trước khi mix toàn bản Tầng 8.
