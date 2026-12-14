@@ -1,6 +1,6 @@
 # Episode Research Notes — Before the Huey: Vietnam's Flying Banana
 
-**Where They Stood: Vietnam War · English · Short-Form Documentary (9:16 · 0:56)**
+**Where They Stood: Vietnam War · English · Short-Form Documentary (9:16 · Natural Runtime)**
 
 ---
 
@@ -30,7 +30,7 @@
 
 ## Evidence limitations
 
-- Earlier French Indochina helicopter operations (`1950–1954`) and U.S. Marine Corps `UH-34` service longevity are intentionally outside this 56-second short cut and are covered in the full-length episode.
+- Earlier French Indochina helicopter operations (`1950–1954`) and U.S. Marine Corps `UH-34` service longevity are intentionally outside this focused short cut and are covered in the full-length episode.
 
 ## Visual sources and rights
 

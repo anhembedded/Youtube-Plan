@@ -1,6 +1,6 @@
 # Episode Research Notes — The Helicopters of the Vietnam War Explained
 
-**Where They Stood: Vietnam War · English · Long-Form Documentary (16:9 · 10:40)**
+**Where They Stood: Vietnam War · English · Long-Form Documentary (16:9 · Natural Runtime)**
 
 ---
 
@@ -67,7 +67,7 @@
   - `Mil Mi-4 #5951` & `Mil Mi-6 Hook #7609` (Hanoi Air Defense–Air Force Museum; modern foreground vehicles cropped cleanly) — **kitmasterbloke** (`2025-04-02`, `CC BY 2.0`).
 
 ### C. Editorial Graphics & AI Audio Disclosure
-- Transparent editorial maps, bar-comparison graphics, quote cards, archival page stacks, and title plates were produced strictly as non-photorealistic analytical containers around genuine archival photographs and films (never synthesizing historical scenes).
+- Transparent editorial maps, bar-comparison graphics, quote cards, borderless archival data overlays, and title plates were produced strictly as non-photorealistic analytical layers alongside genuine archival photographs and films (never synthesizing historical scenes).
 - Voice narration (`Eleven v4`), score, and subtle transitional sound accents were synthesized/arranged within post-production and normalized to broadcast loudness standards.
 
 ## Corrections and updates
