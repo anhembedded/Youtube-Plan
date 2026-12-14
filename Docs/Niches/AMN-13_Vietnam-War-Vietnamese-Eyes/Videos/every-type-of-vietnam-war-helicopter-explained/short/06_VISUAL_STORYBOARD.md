@@ -66,8 +66,8 @@
 | S09–S10 | A | Teaser ngắn sau payoff, end card tĩnh | Không làm Short thành quảng cáo | Chọn |
 
 ### 2c. Phản hồi Tín hiệu Thủ công (`craft_signals.py` — `2/12` signals flagged)
-- Kiểm tra trực tiếp trên `short/06_VISUAL_STORYBOARD.md v1.3`: `CR-02..CR-07`, `CR-09..CR-12` đều `none`. Hai tín hiệu còn lại được giải trình cụ thể:
-  - **`CR-01` (`JUSTIFIED` · `S01–S10` `WS`):** Trên khung dọc `9:16` (`1080×1920`, vùng an toàn `x <= 918, y: 238..1340`), máy bay nằm ngang giữ cỡ `WS` để không cắt hai đầu rotor (`VA-32/01`) hay tải treo (`VF-04`), nhưng thay đổi luân phiên qua **6 bố cục chức năng trên nền video chuyển động** (*Hero Spatial Reveal `S01–S03` $\rightarrow$ Bản đồ tối 4 nhịp `Dec 1961` `S04` $\rightarrow$ Rotor callouts `S05` $\rightarrow$ Typography trực tiếp trên `VF-03` `S06` $\rightarrow$ Phim thật `VF-03` `S07` $\rightarrow$ Callback/Teaser/End card `S08–S10`*).
+- Kiểm tra trực tiếp trên `short/06_VISUAL_STORYBOARD.md v1.6`: `CR-02..CR-07`, `CR-09..CR-12` đều `none`. Hai tín hiệu còn lại được giải trình cụ thể:
+  - **`CR-01` (`JUSTIFIED` · `S01–S10` `WS`):** Trên khung dọc `9:16` (`1080×1920`, vùng an toàn `x <= 918, y: 238..1340`), máy bay nằm ngang giữ `1080 px` tràn ngang theo `BP-05/06` để không cắt hai đầu rotor hay tải treo (`VA-32/01`, `VF-03/04`, `VA-12/29`), đồng thời đổi luân phiên qua **6 bố cục chức năng** (*Hero `1.55x -> 1.0x` `S01–S03` $\rightarrow$ Bản đồ tối 4 nhịp `S04` $\rightarrow$ Rotor callouts `S05` $\rightarrow$ Typography trực tiếp trên `VA-01` tối `S06` $\rightarrow$ Phim `fit: "contain"` `VF-03` `S07` $\rightarrow$ Callback/Teaser `1080 px`/End card `S08–S10`*).
   - **`CR-08` (`JUSTIFIED` · `VA-32` ở `S01–S03`, `VA-01` ở `S05/S06/S08`):** `S01–S03` là một Master Frame liên tục thực thi *Spatial Reveal* trên `VA-32` (`1.55x -> 1.0x`), còn `VA-01` phục vụ 3 chức năng khác nhau hoàn toàn (*chỉ 2 rotor `S05` -> nền tối chữ hạn chế piston `S06` không lộ Huey sớm -> callback 1964 `S08`*, không còn tham chiếu `VF-07` thừa). Tiếp tục thay bằng `AO-01` nếu tìm được nguồn sạch trước `HG-2`.
 
 ## 3. Bảng Phụ thuộc Tư liệu / Hiệu ứng & Kiểm tra Moving Preview
