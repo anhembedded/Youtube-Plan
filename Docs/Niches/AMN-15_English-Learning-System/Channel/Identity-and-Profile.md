@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| Phiên bản | 1.1 · 2026-12-14 |
+| Phiên bản | 1.2 · 2026-12-14 |
 | Trạng thái | Bản đề xuất để Owner duyệt, chưa áp dụng trên YouTube Studio |
 | Ngách | [AMN-15 · English Learning System](../Niche.md) |
 | Tệp hình | [Art/](Art/) |
@@ -29,7 +29,7 @@ Mở `YouTube Studio → Customization → Profile` và chọn tệp ở cột �
 | Tệp | Kích thước và dung lượng | Cách dùng |
 | :--- | :--- | :--- |
 | [avatar-800x800.png](Art/avatar-800x800.png) | PNG, 800 × 800, khoảng 962 KB | Profile picture. Crop Gemma từ tranh nhóm trước café. Kiểm crop tròn ở 98 px. |
-| [banner-2560x1440.jpg](Art/banner-2560x1440.jpg) | JPG, 2560 × 1440, khoảng 1,86 MB | Cảnh mới dành riêng cho banner. Tên kênh và cả sáu đầu, gồm tóc và mũ, nằm trong vùng crop 1544 × 422 đã kiểm. |
+| [banner-2560x1440.jpg](Art/banner-2560x1440.jpg) | JPG, 2560 × 1440, khoảng 1,66 MB | Cảnh mới dành riêng cho banner. Tên kênh và cả sáu đầu, gồm tóc và mũ, nằm trong vùng crop 1544 × 422 đã kiểm. |
 | [watermark-150x150.png](Art/watermark-150x150.png) | PNG trong suốt, 150 × 150, khoảng 35 KB | Video watermark dự phòng. Dẫn xuất từ [icon café có sẵn](presentation-assets/04_illustrated_icons/icon_coffee.png). Kiểm vị trí với bubble và CTA trong Studio rồi chọn thời điểm hiển thị. |
 | [preview-banner-safezone.jpg](Art/preview-banner-safezone.jpg) | JPG xem trước khung TV và crop điện thoại | Dùng để duyệt, kiểm lại crop trên thiết bị thật trong Studio. |
 
