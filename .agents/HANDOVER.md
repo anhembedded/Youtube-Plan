@@ -1,3 +1,12 @@
+# Bàn giao AMN-15 Pilot 01 long/en · 2026-12-14 · v2.41
+
+- Bản duyệt hiện hành `C:/Users/hoang/Videos/AMN-15/Pilot01-v235/qg7-audio-revision/pilot01-v241-1080p-review.mp4`. Video 1080p30, 13:03,5, 23.505 frame, 7 chapter. [Hash và QC](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/v241-review-evidence.json).
+- v2.39 thay mix S04 và đường phố → gallery, ghép ORI-06 Jessica, giữ hơn 22 s sau thoại. v2.40 đồng bộ hai ô trích Note 01/02. v2.41 sửa hai frame chớp café ở mỗi lượt, giữ AAC và mốc chương. [Recipe, scan nguồn và ảnh](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14).
+- [Gói đăng nháp v2.41](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/en/publish/Publish-Pack.md) và [PDF Notebook nhẹ](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/booklet/Corner-Notebook-Weekend-Plans.pdf) đã có. URL Notebook công khai còn thiếu. Hồ sơ QG-7 tiếp tục REVISE, chưa có HG-1 bảy chương, HG-2 hay HG-3. Giữ bản v2.35 người dùng đã chốt. Loại bỏ suy diễn PASS từ scan hoặc ASR.
+- [Tiếp nối đúng lỗi và mốc](../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/07_REVIEW_REPORT.md). Nghe các cue còn bất nhất, rà đủ provenance của mix thừa kế, hoàn thiện shot log, rồi trình nghiệm thu điện thoại và đúng file.
+
+---
+
 # Bàn giao mới nhất · AMN-15 Pilot 01 long/en (2026-12-14)
 
 **Pull `main` trước.** Chạy `git pull --ff-only origin main`, đọc ghi chú dưới đây rồi tiếp tục REVISE cho Pilot 01. Owner nói “cần gen gì thì gen đi. hỏi tui làm gì” và đã giao phần chuẩn bị kỹ thuật, audio và gói đăng. QG-7 vẫn REVISE. HG-2, HG-3 và quyết định đăng công khai vẫn chưa ghi nhận.

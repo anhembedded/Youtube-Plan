@@ -20,11 +20,12 @@ IMAGES = PILOT / "assets/images"
 parser = ArgumentParser(description=__doc__)
 parser.add_argument("--illustrated", action="store_true")
 parser.add_argument("--master-dir", type=Path, help="Render 1080p30 to an external delivery directory")
+parser.add_argument("--quote-patches", type=Path, help="Export the two corrected quote regions only")
 args = parser.parse_args()
-MASTER = args.master_dir is not None
+MASTER = args.master_dir is not None or args.quote_patches is not None
 ILLUSTRATED = args.illustrated or MASTER
 VERSION = "v233" if ILLUSTRATED else "v232"
-DELIVERY = args.master_dir if MASTER else (HERE.parent / "notebook-v233" if ILLUSTRATED else HERE)
+DELIVERY = (args.master_dir or args.quote_patches) if MASTER else (HERE.parent / "notebook-v233" if ILLUSTRATED else HERE)
 EXAMPLE_ART = IMAGES / f"notebook-{VERSION}"
 AUDIO = PILOT / "assets/audio/lines"
 FONTS = ROOT / "Resources/Fonts"
@@ -435,6 +436,24 @@ def render(folder):
     print(f"{elapsed:.1f} s · {len(missing)} pickup slots · {len(assets)} example art placeholders")
 
 
+def render_quote_patches(folder):
+    folder.mkdir(parents=True, exist_ok=True)
+    region = scaled((39, 401, 927, 516))
+    duration = DATA["stages"]["story"][1] - .70
+    for i in (0, 1):
+        note = DATA["notes"][i]
+        printed = story(note, i, True).crop(region)
+        backing = ImageOps.fit(PAPER, (W, H)).crop(region)
+        name = folder / f"quote-{i+1:02d}"
+        name.mkdir(exist_ok=True)
+        for frame in range(round(duration * FPS)):
+            phase = ease(frame / FPS / .24)
+            Image.blend(backing, printed, phase).save(name / f"{frame:03d}.png")
+
+
 if __name__=="__main__":
-    with TemporaryDirectory() as path:
-        render(Path(path))
+    if args.quote_patches is not None:
+        render_quote_patches(args.quote_patches)
+    else:
+        with TemporaryDirectory() as path:
+            render(Path(path))

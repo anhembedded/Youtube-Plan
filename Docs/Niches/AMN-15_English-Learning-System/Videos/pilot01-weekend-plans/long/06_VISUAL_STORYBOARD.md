@@ -2465,3 +2465,11 @@ Giữ giấy và chữ hiện tại, đi từ câu trong truyện sang hai tình
 | S30 | 12:51,0 | Gemma's Signature Outro | [endscreen](../owner-review/qg7-v237/frames/S30_771_endscreen.jpg) |
 
 `craft_signals.py` cần bảng shot theo schema riêng để đo một cửa sổ đầy đủ. Bảng trên là chỉ mục cho kiểm tra thủ công, không diễn giải 30 ảnh đại diện thành toàn bộ shot của v2.37. Hạng mục `TPL-06` chạm mép trên tại S27 vẫn là việc sửa hình ở bản phát hành.
+
+## Khung trích thoại Notebook v2.40
+
+Ô trích [Note 01](../owner-review/qg7-audio-revision/v240-note01.jpg) hiện đủ câu Cap ở nơi làm việc và [Note 02](../owner-review/qg7-audio-revision/v240-note02.jpg) hiện đủ câu dời hẹn tối. Chỉ tô cụm cần học. Bản artwork, vị trí ảnh, font Kalam và fade giấy giữ theo Notebook v2.33. Ghi chú v2.37 về tựa Summary chạm mép đã được tái kiểm và không tái hiện ở các khung trích. [Báo cáo](07_REVIEW_REPORT.md).
+
+### Nối café v2.41
+
+Ở 01:22,800 và 09:37,400, giữ nhịp từ không gian café sang khung hai người bên bàn. Bỏ hai frame mặt tiền vô tình xen vào giữa. Nhà và bước chân ở opening vẫn có hành động thiết lập riêng. [Khung trước–sau](../owner-review/qg7-audio-revision/v241-cafe-two-frame-comparison.jpg).

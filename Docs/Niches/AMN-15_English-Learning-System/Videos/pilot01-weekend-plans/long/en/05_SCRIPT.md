@@ -36,6 +36,8 @@ Dùng [bản đồ bảy chương](../04_STORY_ARCHITECTURE.md) để tra mốc.
 
 [Mốc đo và liên kết đến ba MP3](../../owner-review/cap-voice-v237/README.md).
 
+**Trích thoại Notebook v2.40.** Note 01 in đúng “Something came up at work.” và Note 02 in đúng “Can we take a rain check on tonight?” theo take R01/R02. Tựa từng Note giữ cụm mục tiêu. [Cue nguồn và khung đã kiểm](../../owner-review/qg7-audio-revision/README.md#bản-duyệt-v240--2026-12-14).
+
 [Đối chiếu cue thoại với audio v2.37](../../owner-review/qg7-v237/voice-cue-audit.md) ghi mốc waveform của 70 tệp đã khớp, gồm đối chiếu cửa sổ hẹp ở cả năm vị trí take B. Dùng danh sách chưa khớp để kiểm nghe; độ tương quan không thay xác nhận từng chữ.
 
 ## 1. Nhật ký Ba Lượt Viết & Kiểm soát `D-160` (`AA-22`, `AA-23`)

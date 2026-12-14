@@ -77,6 +77,12 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 ## Resume
 
+- **2026-12-14 · v2.41.** Đã bỏ hai frame chớp mặt tiền café trong mỗi lượt truyện, giữ nguyên nhịp và thoại. Bản duyệt đã giải mã và xác minh AAC. [Ảnh đối chiếu và số đo](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14).
+
+- **2026-12-14 · v2.40.** Đã sửa hai ô trích Notebook, kiểm độc lập, giải mã toàn tập và xác minh AAC trùng v2.39. Đã rà dấu vết các cue thay toàn timeline, sàng lọc lời phát theo 101 cửa sổ và chuẩn bị bản Notebook nhẹ cùng gói đăng. [Kết quả](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md#bản-duyệt-v240--2026-12-14).
+- **Còn mở.** Chốt đối chiếu lời/phạm vi AA-22/23 và nguồn ngoài vùng thay; hoàn thiện bảng shot đủ trường. Cần URL Notebook công khai và các duyệt phạm vi HG-1, HG-2, HG-3. QG-7 đang REVISE.
+
+
 - **2026-12-14 · Bản duyệt v2.39.** Đã xuất 13:03,5 và giải mã đầy đủ sau khi tái dựng nền v2.37 từ v2.35. Hai lượt S04 và phố → gallery đã thay lớp âm thanh theo nguồn đã ghi, ghép Jessica ORI-06 và giữ 22,64 s đọc Summary trở lên. [Số đo và recipe](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md).
 - **Tiếp theo.** QG-7 tiếp tục REVISE. Kiểm AA-22/23 theo lời phát và rà nguồn cùng mối nối ngoài vùng đã thay. Phạm vi HG-1 bảy chương cần Owner xác nhận; HG-2/HG-3 chưa ký. Gói đăng nháp đã đồng bộ mốc chapter, còn thiếu URL Notebook công khai.
 

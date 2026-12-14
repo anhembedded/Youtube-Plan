@@ -322,3 +322,7 @@ Các chương, thoại và mốc của bản review tra ở [04](../04_STORY_ARC
 ## ORI-06 trong bản duyệt v2.39
 
 Dùng [take Jessica](../../owner-review/qg7-audio-revision/ORI-06_jessica_candidate.mp3) ở 12:01,400–12:08,760. Sau khi file thoại hết, Summary còn nguyên tới ít nhất 12:31,400 (22,64 s). [Số đo thời gian](../../owner-review/qg7-audio-revision/v239-review-evidence.json).
+
+## Trích thoại Notebook trong v2.40
+
+Giữ hai take nguồn R01/R02. Ô trích đọc đúng “Something came up at work.” và “Can we take a rain check on tonight?”. Kiểm waveform độc lập tại 03:55,2145 (r = 0,99723) và 04:24,6145 (r = 0,99619). [Mốc ô trích và bảng rà lời phát](../../owner-review/qg7-audio-revision/v240-review-evidence.json).

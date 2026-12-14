@@ -1,6 +1,6 @@
 # Bản nháp nội dung đăng YouTube · Pilot 01
 
-Mốc chapter lấy từ [bản duyệt v2.39 dài 13:03,5](../../../owner-review/qg7-audio-revision/v239-review-evidence.json) và [lời hứa đã khóa](../../../01_EDITORIAL_DIRECTION.md). Đây là bản nháp để chuẩn bị, chờ bản phát hành và các cổng duyệt. Chương cần đo lại nếu sửa thời lượng.
+Mốc chapter lấy từ [bản duyệt v2.41 dài 13:03,5](../../../owner-review/qg7-audio-revision/v241-review-evidence.json) và [lời hứa đã khóa](../../../01_EDITORIAL_DIRECTION.md). Đây là bản nháp để chuẩn bị, chờ bản phát hành và các cổng duyệt. Chương cần đo lại nếu sửa thời lượng.
 
 ## Tiêu đề
 

@@ -25,7 +25,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟡 REVISE (`v2.0` 2026-12-03: đóng `ERR-S02..03`, còn `ERR-S01` `VA-04`) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
-| **Bản dài EN (`long/en`)** | 🟢 HG-1 cho thiết kế gốc · 🟡 Addendum bảy chương chờ chốt | 🟡 [Mốc thực tế v2.39](long/04_STORY_ARCHITECTURE.md) | 🟡 [Chỉ mục thoại](long/en/05_SCRIPT.md) và [take ORI-06](long/en/05b_VOICE_PRODUCTION.md) · đối soát nguyên văn còn mở | 🟡 [Bản duyệt v2.39](owner-review/qg7-audio-revision/README.md) | 🟡 [REVISE](long/07_REVIEW_REPORT.md) · đã thay mix ở S04/ENV06-B, chờ soát nguồn phần còn lại và AA-22/23/24 | ⚪ Pending | 🟡 [v2.39 · 13:03,5](owner-review/qg7-audio-revision/v239-review-evidence.json) | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 HG-1 cho thiết kế gốc · 🟡 Addendum bảy chương chờ chốt | 🟡 [Mốc thực tế v2.39](long/04_STORY_ARCHITECTURE.md) | 🟡 [Chỉ mục thoại](long/en/05_SCRIPT.md) và [take ORI-06](long/en/05b_VOICE_PRODUCTION.md) · đối soát nguyên văn còn mở | 🟡 [Bản duyệt v2.41](owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14) | 🟡 [REVISE](long/07_REVIEW_REPORT.md) · đã thay mix ở S04/ENV06-B, chờ soát nguồn phần còn lại và AA-22/23/24 | ⚪ Pending | 🟡 [v2.41 · 13:03,5](owner-review/qg7-audio-revision/v241-review-evidence.json) | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
 
 ---

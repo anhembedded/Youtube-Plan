@@ -16,6 +16,21 @@
 ---
 
 
+## Đối chiếu cuối v2.41 · 2026-12-14
+
+Bỏ chớp mặt tiền café hai frame tại 01:22,800 và 09:37,400, giữ vị trí khung hai người và luồng AAC. [Khung trước–sau](../owner-review/qg7-audio-revision/v241-cafe-two-frame-comparison.jpg) · [Số đo](../owner-review/qg7-audio-revision/v241-review-evidence.json). Giữ hai ô trích Notebook đã xác minh ở v2.40. Kết luận **🟡 REVISE** tiếp tục áp dụng cho các mục chưa chốt dưới đây.
+
+## Tái kiểm độc lập v2.40 · 2026-12-14
+
+Đã xem Note 01 và 02 trong chính MP4 v2.40, đối chiếu các take nguồn và kiểm toàn bộ A/V. [Bằng chứng và SHA](../owner-review/qg7-audio-revision/v240-review-evidence.json). QG-7 tiếp tục **🟡 REVISE**.
+
+| Mã | Kết quả v2.40 | Còn mở |
+| :--- | :--- | :--- |
+| ERR-L01 | Rà VA-763 và ENV06-B trên toàn bộ mix. VA-763 không còn cụm theo ngưỡng đo. Hai match ENV06-B ở cuối hai lượt khớp cả VP-032 sạch và BGM-01 dùng chung. [Scan và phép đối chiếu](../owner-review/qg7-audio-revision/README.md#bản-duyệt-v240--2026-12-14). | Hồ sơ nguồn đầy đủ cho các đoạn thừa kế, xác nhận nghe tại ranh giới. |
+| ERR-L04 | Hai ô trích Note 01/02 hiện đủ lời Cap. Tất cả chapter và AAC giữ nguyên so với v2.39. Sàng lọc ASR theo từng vùng mục tiêu, có bản dò lại từng đoạn. | AA-22/23 cần khóa kết quả lời/nghe, HG-1 bảy chương còn chờ. Vị trí End Screen giữ 7 s theo quyết định v2.35, còn đối chiếu AA-24 trên bản nghiệm thu. |
+| ERR-L05 | Khung Summary rõ ở các điểm tái kiểm v2.39. Thay đổi v2.40 giới hạn ở hai ô trích trong Notebook. | Kiểm 1× trên điện thoại nằm ở HG-3. |
+| ERR-L06 | Đã phân biệt SFX-02 nội bộ và dùng chung. | Bảng shot đầy đủ cho craft_signals còn thiếu; bảng frame mẫu chỉ phục vụ kiểm thủ công. |
+
 ## Tái kiểm độc lập v2.39 · 2026-12-14
 
 Lượt kiểm riêng về ngữ cảnh, dùng cùng model. Mở đúng MP4 v2.39 và xác minh SHA, giải mã toàn bộ. Trạng thái **🟡 REVISE**. [Bằng chứng và giới hạn](../owner-review/qg7-audio-revision/README.md#bản-duyệt-v239--2026-12-14).
