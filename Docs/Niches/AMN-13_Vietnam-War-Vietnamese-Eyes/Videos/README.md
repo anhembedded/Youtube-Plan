@@ -32,7 +32,7 @@ Triết lý: *Military History as Entertainment, Discovery and Understanding* ([
 | :---: | :--- | :--- | :--- |
 | **01** | [The Weapons of the Vietnam War Explained](weapons-of-the-vietnam-war-explained/TRACKING.md) | 01 · Military Encyclopedia | `🟢 QG-7 PASS` + `🟢 HG-2 Locked (2026-12-13)` — đang dựng bản chính thức `1080p` (`VP-039_en`, `08:46`) tại Tầng 8 (`validate-production`). |
 | **02** | [The Vietnam War Explained Through Its Major Battles](vietnam-war-explained-through-major-battles/TRACKING.md) | 02 · Battle Timeline (`15–25 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #2 |
-| **03** | [Every Type of Vietnam War Helicopter Explained](every-type-of-vietnam-war-helicopter-explained/TRACKING.md) | 01 · Military Encyclopedia (`8–12 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #3 |
+| **03** | [Every Type of Vietnam War Helicopter Explained](every-type-of-vietnam-war-helicopter-explained/TRACKING.md) | 01 · Military Encyclopedia (`8–12 phút`) | `🟡 QG-1 CONDITIONAL PASS (01 v1.0, 2026-12-14)` — Hoàn tất Tầng 1 (*Hybrid Role + Evolution*, `DUAL-SPLIT`), chờ Owner review / mở Tầng 2 (`build-evidence-ledger`) |
 | **04** | [The Armies of the Vietnam War Explained](armies-of-the-vietnam-war-explained/TRACKING.md) | 01 · Military Encyclopedia (`8–12 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #4 |
 | **05** | [Two Different Ways of Fighting the Vietnam War](two-different-ways-of-fighting-vietnam-war/TRACKING.md) | 03 · Military Analysis (`10–15 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #5 |
 | **06** | [The Tanks and Armored Vehicles of the Vietnam War](tanks-and-armored-vehicles-of-vietnam-war/TRACKING.md) | 01 · Military Encyclopedia (`8–12 phút`) | `⚪ QG-0 PASS` — Đã khởi tạo, xếp hàng #6 |
