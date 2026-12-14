@@ -101,3 +101,5 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 
 - **Sửa hồ sơ sau QG-7 (2026-12-14):** Đồng bộ mốc bảy chương v2.37, chỉ mục lời/cue, ba take B, khung kiểm, bảng âm thanh và mã SFX. Khớp sóng xác nhận nguồn VA-317..321 và rằng VA-763/ENV06-B có mặt trong bản review. **Còn mở:** chứng từ VA-763, danh mục stem ENV06-B, đối chiếu nguyên văn toàn audio và quyết định HG-1 phần mở rộng. Giữ QG-7 REVISE; HG-2/HG-3 chưa ký. Tiếp theo: khóa hai nguồn hoặc thay chúng bằng các cue đã xác minh, kiểm nguyên văn và mốc thoại, rồi tái kiểm độc lập.
+
+- **Đối chiếu cue thoại v2.37:** Đã lập bảng waveform từ 108 take có cue; 101 vị trí khớp theo chương, năm điểm take B qua kiểm hẹp. Còn phân loại các take không khớp nguyên file, xác nhận lời thực phát, nguồn VA-763 và phần mix ENV06-B chưa kiểm.

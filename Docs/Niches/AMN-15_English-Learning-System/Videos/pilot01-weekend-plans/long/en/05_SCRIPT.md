@@ -36,6 +36,8 @@ Dùng [bản đồ bảy chương](../04_STORY_ARCHITECTURE.md) để tra mốc.
 
 [Mốc đo và liên kết đến ba MP3](../../owner-review/cap-voice-v237/README.md).
 
+[Đối chiếu cue thoại với audio v2.37](../../owner-review/qg7-v237/voice-cue-audit.md) ghi mốc waveform của 70 tệp đã khớp, gồm đối chiếu cửa sổ hẹp ở cả năm vị trí take B. Dùng danh sách chưa khớp để kiểm nghe; độ tương quan không thay xác nhận từng chữ.
+
 ## 1. Nhật ký Ba Lượt Viết & Kiểm soát `D-160` (`AA-22`, `AA-23`)
 - **Pass A (Draft):** Dựng trọn `8` beats `B01..B08` theo `04 v1.1` (*Method B*: kỳ vọng → vỡ kèo → đêm thư giãn → café → triển lãm đóng cửa → chợ nghệ thuật → callback `CK-05` → `7.0s` POV Transfer).
 - **Pass B (Linguistic & Visual Semantics):** Neo rõ `CK-01..CK-05` qua hành động & hệ quả (`F-01..F-05`, `I-01`, `SF-01`, `SF-02`). Không có mưa ở `B02`, không nhồi cả 5 cụm vào `B06`, câu đáp mẫu `B08` do **Cap (`Mark`)** đọc để phân biệt với lời mời của **Gemma (`Jessica`)**.

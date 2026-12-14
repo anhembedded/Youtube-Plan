@@ -117,3 +117,7 @@
 - **Ý kiến chỉ đạo của Owner:** —
 - **Ngày duyệt:** —
 - **Người duyệt:** Nathan Tran
+
+### Bổ sung chứng cứ kỹ thuật cho ERR-L04
+
+[Đối chiếu waveform v2.37](../owner-review/qg7-v237/voice-cue-audit.md): rà 108 tệp có cue, khớp 101 vị trí cho 70 tệp ở lượt dò rộng; kiểm riêng năm vị trí take B đạt 0,9920–0,9987. Các tệp chưa khớp nguyên file chưa được kết luận thiếu trong bản dựng. AA-22 vẫn cần kiểm lời bằng tai và đối chiếu các cue đã cắt.
