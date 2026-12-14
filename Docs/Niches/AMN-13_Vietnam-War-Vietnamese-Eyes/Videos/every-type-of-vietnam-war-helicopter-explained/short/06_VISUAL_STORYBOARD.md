@@ -8,7 +8,7 @@
 - **Ngôn ngữ kịch bản gốc (Baseline Language):** Tiếng Anh <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.4` · `UPSTREAM_VERSIONS: 01 v1.1, 02 QG-2 PASS (v1.0), short/03 v1.3 (Title synced & PACKAGING-LOCKED, SRC-609), short/04 v1.1 (🟢 PASS), short/en/05 v1.1 (🟢 PASS)` · `LAST_VALIDATED: 2026-12-14`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.5` · `UPSTREAM_VERSIONS: 01 v1.1, 02 QG-2 PASS (v1.0), short/03 v1.3 (Title synced & PACKAGING-LOCKED, SRC-609), short/04 v1.1 (🟢 PASS), short/en/05 v1.1 (🟢 PASS)` · `LAST_VALIDATED: 2026-12-14`
 - **Cổng chất lượng:** `QG-6` (sau khi đạt chuyển sang Hội đồng 5 vai `QG-7` trước khi trình 🔴 **HUMAN GATE 2**)
 - **Trạng thái:** 🟢 Pass (QG-6) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
@@ -16,7 +16,7 @@
 
 ## 1. Nguyên tắc Thị giác & Thực thi (`RULE-06-PRODUCTION-GROUNDING` & `RULE-06-VALUE-ADD-VISUALS`)
 
-**v1.4 — Short `9:16` Geometric Dossier Protection + Full-Height Film Cuts (`VF-03` / `VF-01`).** Giữ nguyên `10` shot IDs / `5` beat / `56 s` (`T01..T07`). Áp dụng kỷ luật hình học trên khung dọc `9:16` (`AR 0.56`): các ảnh trực thăng ngang rộng (`VA-32` `S01–03`, `VA-01` `S05/S08`, `VA-29` `S09`) đặt trong thẻ **`ARCHIVAL DOSSIER`** vellum `#E0D8C6` (sửa triệt để khoảng dòng tiêu đề nhiều hàng trên Short) nổi trên nền video `VF-07`/`VF-04` làm tối để **không cắt cụt hai đầu cánh quạt**, trong khi phim ngang đủ khung sau khi **crop bỏ viền đen pillarbox** (`VF-03` tại `S07` và `VF-01` tại `S10 End Card`) được **phóng cao tràn `100%` màn hình dọc `9:16`**. `S04` giữ *Progressive Reveal* 4 nhịp trên bản đồ tối `9:16`.
+**v1.5 — *Subject First — Container Last* (`BP-05`, bỏ `100%` thẻ giấy kem trên Short `9:16`).** Giữ nguyên `10` shot IDs / `5` beat / `56 s` (`T01..T07`). Loại bỏ toàn bộ thẻ giấy kem `#E0D8C6` khỏi bản Short: các ảnh ngang (`VA-32` `S01–03`, `VA-01` `S05/S08`, `VA-29` `S09`) **mở tràn `100%` bề ngang `1080 px`** theo đúng tỷ lệ gốc để bảo toàn trọn hai đầu cánh quạt mà không nhét vào hộp thẻ, đặt tựa chữ `SourceSerif4` (`Flying Banana`, `Twin Rotors`, `H-21 Withdrawn`, `CH-54 Skycrane`) trực tiếp trên dải tối chuyển mềm ở rìa dưới ảnh và lược bỏ văn bản mô tả lặp lời dẫn. `S04` giữ bản đồ tối 4 nhịp, `S07` (`VF-03`) & `S10` (`VF-01`) crop sạch pillarbox tràn full chiều cao `9:16`.
 
 - **Master-frame-first:** Dựng bố cục hoàn chỉnh trước rồi tách thành lớp ảnh/phim thật, giấy/nền, typography động, nhãn nguồn, annotation. Không ép thiết kế vào danh sách FX có sẵn. AI chỉ tạo vật liệu trang trí trống (giấy ngà, film edge, tab, khung mực, ánh sáng nền); không tạo máy bay, người, ảnh lịch sử, chữ nguồn giả. Gắn disclosure theo D-217 khi dùng. Không skeletal animation, không 2.5D warp, không sửa nội dung chứng cứ.
 - **Grammar:** ưu tiên full-frame archive, exhibition hero, editorial dossier và comparison có mục đích; không lặp pan/zoom, spotlight, grid, nền side-blur. Chuyển động phim thật giữ `fit: "contain"`, tỷ lệ và tốc độ gốc; bố cục ngoài khung nguồn thiết kế chủ động. Không loop/hold kéo dài để đủ giây. Mỗi cửa sổ dài là cụm nhịp hình, không mặc định một ảnh kéo hết cửa sổ; nếu chưa đủ asset đúng mẫu, rút thời lượng hoặc mở discovery, không dùng nhầm mẫu.
@@ -81,8 +81,8 @@
 | BGM-23 / SFX | REVALIDATE | 06b v1.1 | Audition, bỏ cue thừa | Tầng 6/8 |
 
 ### 3.2. Kiểm tra Đoạn Xem thử Chuyển động (`Procedure 6`)
-- **Bản dựng chuyển động dọc `9:16` đầy đủ (`0:00–0:56` — `v1.4` Geometric Dossier & Full-Height Video):** Đã xuất và kiểm mắt trực tiếp [`short/preview/EP03_short_moving_preview.mp4`](preview/EP03_short_moving_preview.mp4) (`1080×1920`, `24 fps`, `56.0 s`, `12.55 MiB`), dùng thẻ **`ARCHIVAL DOSSIER`** căn chuẩn khoảng dòng cho ảnh ngang rộng trên `9:16` (`S01–03 VA-32`, `S05 VA-01`, `S08 VA-01`, `S09 VA-29`) để giữ nguyên hai đầu rotor trên nền video `VF-07/04` làm tối, *Progressive Reveal* 4 tầng trên bản đồ tối `9:16` (`S04`), `VF-07` (`S06`), **`VF-03` full-height tràn `9:16` không viền đen (`S07`)**, và **`S10` trên `VF-01` đã crop sạch `230 px` pillarbox**, đo `ebur128` đạt `I: -13.9 LUFS` / `LRA: 1.8 LU` (về `-34.5 M` tại `56 s`).
-- **Khung tĩnh & HTML:** Đã render lại `10/10` khung `v1.4` tại [`short/preview/`](preview/) và kiểm [`short/en/06_VISUAL_STORYBOARD_review.html`](en/06_VISUAL_STORYBOARD_review.html).
+- **Bản dựng chuyển động dọc `9:16` đầy đủ (`0:00–0:56` — `v1.5` *Subject First — Container Last* `BP-05`, `0` card giấy):** Đã xuất và kiểm mắt trực tiếp [`short/preview/EP03_short_moving_preview.mp4`](preview/EP03_short_moving_preview.mp4) (`1080×1920`, `24 fps`, `56.0 s`, `11.94 MiB`): mở tràn `100%` bề ngang `1080 px` không khung thẻ cho `S01–03` (*Spatial Reveal* `VA-32` -> tựa `Flying Banana` / `H-21C Shawnee` hiện tuần tự trên mép tối chân ảnh), *Progressive Reveal* 4 tầng trên bản đồ tối `9:16` (`S04`), `VA-01` `1080 px` tràn ngang kèm chỉ dẫn `FRONT -> AFT ROTOR` (`S05`), `VF-07` (`S06`), `VF-03` full-height (`S07`), `VA-01` `1080 px` callback 1964 (`S08`), `VA-29` `1080 px` `CH-54 Skycrane` (`S09`), và `S10` trên `VF-01` crop sạch `230 px` pillarbox, đo `ebur128` đạt `I: -13.9 LUFS` / `LRA: 1.8 LU` (về `-34.5 M` tại `56 s`).
+- **Khung tĩnh & HTML:** Đã render lại `10/10` khung `v1.5` tại [`short/preview/`](preview/) và kiểm [`short/en/06_VISUAL_STORYBOARD_review.html`](en/06_VISUAL_STORYBOARD_review.html).
 
 ## 4. Kiểm tra Trước Cổng QG-6 (Evaluation Matrix — 1:1 Rule Binding)
 <!-- REQUIRED: STORYBOARD_EVALUATION_CHECKLIST -->
