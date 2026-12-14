@@ -9,11 +9,11 @@
 - **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (`Source Language`, `Baseline EN`) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.5` (`2026-12-14`: nâng cấp **Narrative Connectivity & Expressive Scriptwriting** theo [D-218](../../../../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md) / [`SRC-593`](../../../../Sources.md), đồng bộ 1:1 với `05b v1.5` & Persona *Natural Amused Storyteller (C)*) · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.1 (46 ảnh + 13 clip VF-02..13), 03 v1.3 (HG-1 LOCKED), 04 v1.3` · `LAST_VALIDATED: 2026-12-14`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.5` (`2026-12-14`: nâng cấp **Narrative Connectivity & Expressive Scriptwriting** theo [D-218](../../../../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md) / [`SRC-593`](../../../../Sources.md), đồng bộ 1:1 với `05b v1.5` & Persona *Natural Amused Storyteller (C)*; thay `T15` bỏ `[firmly]`) · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.1 (46 ảnh + 13 clip VF-02..13), 03 v1.3 (HG-1 LOCKED), 04 v1.4` · `LAST_VALIDATED: 2026-12-14`
 - **Cổng chất lượng:** `QG-5`
 - **Trạng thái:** 🟢 Pass (QG-5) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
-> **v1.5 — Narrative Flow & Expressive Performance (`D-218` · `2026-12-14` · `🟢 PASS QG-5`).** Đồng bộ `1:1` với `05b_VOICE_PRODUCTION.md` (`v1.5`, `1,101` đơn vị đọc theo đếm regex / `95` câu `T01..T95` theo **Natural Amused Storyteller (C)**), đã gen & đo sạch **`95/95` tệp MP3 `Eleven v4` (`428.16 s` thoại thô · `8.18 MiB`)**, giữ nguyên `100%` chứng cứ `[F-n]/[I-n]/[G-n]` & tính tôn trọng tại `B09`, `B17`, `B20–B21`, đã dựng lại timeline `VP-039_en` (`525.56 s` / `8:45.56`).
+> **v1.5 — Narrative Flow & Expressive Performance (`D-218` · `2026-12-14` · `🟢 PASS QG-5`).** Đồng bộ `1:1` với `05b_VOICE_PRODUCTION.md` (`v1.5`, `1,101` đơn vị đọc theo đếm regex / `95` câu `T01..T95` theo **Natural Amused Storyteller (C)**), đã gen & đo sạch **`95/95` tệp MP3 `Eleven v4` (`428.56 s` thoại thô · `8.19 MiB`)**, giữ nguyên `100%` chứng cứ `[F-n]/[I-n]/[G-n]` & tính tôn trọng tại `B09`, `B17`, `B20–B21`, đã dựng lại timeline `VP-039_en` (`525.96 s` / `8:45.96`).
 
 ---
 
@@ -25,7 +25,7 @@
 | Pass B | Narrative Craft & Niche Voice | Làm cho từng beat có một phát hiện, bỏ lặp motif `"collection"`, chuyển `B21` thành cầu nhạc ngắn `16s`; giữ `1,140` đơn vị lời / `94` câu / `9:53`. | Đã khóa văn bản ứng viên |
 | Pass C | Editorial Refinement & Listening Experience | Nhập `VO_HANDOFF v1.2` + `Eleven v4` vào `05b` (`T01..T94`), bổ sung outro `T95` (`9.68 s`), thay thế `T37`/`T41`/`T75` bỏ `[quietly]` (`2026-12-14`), đồng bộ `04 v1.3` & `06 v3.1` (`8:46 / 526 s`), đo sạch **`95/95`** take TTS thật (`444.16 s` thô / `1,164` đơn vị lời, `0` lỗi giải mã). | Đã khóa `95/95` take TTS đo thật; đồng bộ `VP-039_en` |
 
-- **Bản v1.5 (đã gen & đo thật `95/95` tệp `Eleven v4`):** **`1,101` đơn vị đọc** (`95` câu: `T01..T94` + `T95` outro `9.68 s`), thoại thô đo thật **`428.16 s` (`8.18 MiB`)**, `0` lỗi giải mã `ffmpeg`, `max ZCR = 0.2139`; thời lượng dựng trên `VP-039_en` là **`8:45.56` (`525.56 s`)**, bao gồm cụm kết `25 s` (`10 s Selected Sources` + `15 s Native End Screen` kèm `T95`). Không sửa tốc độ hay retime giọng (`D-212`).
+- **Bản v1.5 (đã gen & đo thật `95/95` tệp `Eleven v4`):** **`1,101` đơn vị đọc** (`95` câu: `T01..T94` + `T95` outro `9.68 s`), thoại thô đo thật **`428.56 s` (`8.19 MiB`)**, `0` lỗi giải mã `ffmpeg`, `max ZCR = 0.2139`; thời lượng dựng trên `VP-039_en` là **`8:45.96` (`525.96 s`)**, bao gồm cụm kết `25 s` (`10 s Selected Sources` + `15 s Native End Screen` kèm `T95`). Không sửa tốc độ hay retime giọng (`D-212`).
 - Giữ cấu hình Chuck Miller theo 05b §1. Không dùng kết quả kiểm tra v1.0/v1.1 để chứng nhận bản sửa. Không thay cấu hình ElevenLabs; file VO đi kèm chỉ là handoff văn bản.
 
 ### 1.1. Director’s note — trải nghiệm trước, dữ kiện phục vụ trải nghiệm
@@ -68,7 +68,7 @@ Cho phép cắt trực tiếp khi hình mới đã đủ rõ; không cần nói 
 - **Tín hiệu hình ảnh (Visual Cue):** `VA-03` (`1970`, `[T2-ILLUSTRATIVE]`) & `VA-02` với dateline đúng; `VF-10` (bộ binh Sư đoàn 25 `03/1967`) + `VA-25` (`Armémuseum M14 · CC BY-SA 4.0`, bỏ `VA-01` `[BAN-06]`). Con số chỉ hiện nếu dossier xác nhận đúng mẫu; không zoom cấu kiện, không bảng giải pháp kỹ thuật. Kết bằng hai hiện vật cùng tồn tại.
 - **Tín hiệu âm thanh (Audio Cue):** Rút percussion, nhường câu kể về phản hồi của người lính. Một nhịp yên trên tài liệu, rồi motif quay lại nhẹ nhàng.
 - **Lời dẫn (Narration):**
-  > Now, the new rifle certainly looked modern. But its introduction was anything but smooth. `[F-04]` By nineteen sixty-seven, complaints had reached a congressional inquiry. `[F-04]` Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. `[F-04]` That's one group, remember, not the whole army. `[F-04]` The newer rifle was revised, but the old M-fourteen wasn't finished yet. It stayed in service, including as a sniper rifle. `[F-03, F-04]`
+  > Now, the new rifle certainly looked modern. But its introduction was anything but smooth. `[F-04]` By nineteen sixty-seven, complaints had reached a congressional inquiry. `[F-04]` Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. `[F-04]` Still, that was just one sample, not the whole army. `[F-04]` The newer rifle was revised, but the old M-fourteen wasn't finished yet. It stayed in service, including as a sniper rifle. `[F-03, F-04]`
 
 #### Beat `B04` (`1:17 - 1:37` · `20s`: `non_vo=2.88s`, `VO=17.12s`) — The less familiar rifle
 - **Tín hiệu hình ảnh (Visual Cue):** Ảnh `VA-04` (`NARA 530624 · 1968`) lên trước (`0.8 s` quan sát hầm), rồi `VA-28` (`Photo: Rama · CC BY-SA 3.0 fr`) trưng bày nguyên hiện vật. Tên `SKS` chỉ reveal khi narrator gọi tên. Không gợi ý người xem đoán cấu kiện.
@@ -232,7 +232,7 @@ Cho phép cắt trực tiếp khi hình mới đã đủ rõ; không cần nói 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 - [x] `[QG5-CRIT-1]` — Pass log ghi rõ revision `v1.3`, phạm vi sửa và kết quả tái kiểm.
-- [x] `[QG5-CRIT-2]` — Timecode `8:45.56` (`525.56 s`) đồng bộ `1:1` với `04 v1.4` (`🟢 PASS`) & `VP-039_en`; đã gen & đo đủ **`95/95` tệp `T01..T95` (`Eleven v4`)** thật (`428.16 s` thô, `8.18 MiB`, `0` lỗi giải mã `ffmpeg`, `max ZCR = 0.2139`, `min gap = 0.34 s`, không retime giọng); phần nghe kiểm `1x` trên bản dựng cuối `VP-039_en` trình 🔴 `HG-3`.
+- [x] `[QG5-CRIT-2]` — Timecode `8:45.96` (`525.96 s`) đồng bộ `1:1` với `04 v1.4` (`🟢 PASS`) & `VP-039_en`; đã gen & đo đủ **`95/95` tệp `T01..T95` (`Eleven v4`)** thật (`428.56 s` thô, `8.19 MiB`, `0` lỗi giải mã `ffmpeg`, `max ZCR = 0.2139`, `min gap = 0.34 s`, không retime giọng); phần nghe kiểm `1x` trên bản dựng cuối `VP-039_en` trình 🔴 `HG-3`.
 - [x] `[QG5-CRIT-3]` — Đã đối chiếu toàn bộ `F/I/H/G` và các chi tiết khôi phục (`M14` bắn tỉa, `M60` đa nền tảng, `MAT-49`, `PT-76`, `H-21`, `Central Highlands`) với `02_SOURCE_DOSSIER.md`.
 - [x] `[QG5-CRIT-4]` — Hướng lịch sử phi thao tác `[BAN-06]`, không bịa tâm lý; loại `VA-01` tháo rời, giữ tôn trọng tại `B09`/`B17`/`B20–B21`.
 - [x] `[QG5-CRIT-5]` — Đã cập nhật từ điển phát âm `05b §2` (`MAT-49`, `PT-76`, `H-21`, bỏ `Le Van Ninh`), giữ nguyên cấu hình `Chuck Miller` / `ElevenLabs v4`.
@@ -248,4 +248,4 @@ Cho phép cắt trực tiếp khi hình mới đã đủ rõ; không cần nói 
 - **Cold Read (đọc liên tục `05b §3b` `T01..T95`, bỏ qua Audio Tags & mã beat):** Mạch suy nghĩ chảy thông từ *Opening* (`T01–T05`) sang *Two American rifles* (`T06–T10`), nối đối chiếu *M16/M14* (`T11–T17`), lật sang *SKS* (`T18–T21`), dẫn qua *M79 hunting display* (`T25–T29`), gom thành cảnh *Coburg untidy picture* (`T33–T36`), lắng xuống *hazards & consequences* (`T37–T41`), bật tò mò lại ở *K-50M family tree* (`T42–T54`), bước sang *bigger case* xe tăng (`T55–T59`), gom *pattern* sang pháo binh & con người Biên Hòa (`T66–T79`), bay lên trời & hồi đáp mở đầu *And remember that bomber from the beginning?* (`T80–T90`), rồi khép lại trọn vẹn (`T91–T95`).
 - **Expressive Read & 8 Chiều Nghệ thuật:** Lời văn nói tự nhiên (*contractions*, câu hỏi tò mò *Notice the family resemblance?*, ngập ngừng *Well...*, *dry wit* ở `T35`/`T55`) tự tạo diễn xuất trước khi gắn Audio Tags; giữ tuyệt đối nghiêm trang ở `B09` (`T37–T41`), `B17` (`T71–T76`) và `B20–B21`. Audition `[chuckles]` ở `T51` (`3.76 s`) đạt tiếng cười tự nhiên.
 
-**QG-5: 🟢 PASS (TTS ĐO THẬT 95/95 — ĐỒNG BỘ 8:45.56 SANG `VP-039_en` / `HG-3`).** Đã gen và kiểm đủ `95/95` tệp MP3 `Eleven v4` (`428.16 s` thoại thô, `8.18 MiB`, `0` lỗi giải mã `ffmpeg`, `max ZCR = 0.2139`, không retime giọng) khớp `05b v1.5` (`95/95`), `long/04 v1.4` (`8:45.56`) và `VP-039_en`. Bản dựng cuối kèm âm nhạc trình Owner kiểm loa điện thoại tại 🔴 `HG-3`.
+**QG-5: 🟢 PASS (TTS ĐO THẬT 95/95 — ĐỒNG BỘ 8:45.96 SANG `VP-039_en` / `HG-3`).** Đã gen và kiểm đủ `95/95` tệp MP3 `Eleven v4` (`428.56 s` thoại thô, `8.19 MiB`, `0` lỗi giải mã `ffmpeg`, `max ZCR = 0.2139`, không retime giọng) khớp `05b v1.5` (`95/95`), `long/04 v1.4` (`8:45.96`) và `VP-039_en`. Bản dựng cuối kèm âm nhạc trình Owner kiểm loa điện thoại tại 🔴 `HG-3`.

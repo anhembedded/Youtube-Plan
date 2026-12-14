@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12
-- **Trạng thái:** 🟢 Pass (QG-5 · `v1.5` — Đã gen, kiểm lỗi & kiểm nghe mẫu `95/95` tệp MP3 `Eleven v4` `428.16 s`, đồng bộ `VP-039_en` `8:45.56`)
+- **Trạng thái:** 🟢 Pass (QG-5 · `v1.5` — Đã gen, kiểm lỗi & kiểm nghe mẫu `95/95` tệp MP3 `Eleven v4` `428.56 s`, đồng bộ `VP-039_en` `8:45.96`)
 - **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`v1.5` — đồng bộ `1:1` theo [D-218](../../../../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md)).
 - **Revision:** `v1.5` · 2026-12-14 · Owner chọn *Natural Amused Storyteller (C)* + đã audition `[chuckles]`.
 
@@ -57,7 +57,7 @@
 
 ## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp (`D-212`)
 
-- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py` · `Eleven v4`):** `§3b` chứa `95` câu sạch đã sửa `D-212` làm baseline (`0` tag cho gen từng câu sạch / đối chiếu `AA-22`); `95` khung câu rời `§4` (`T01..T95` chia theo beat `B01..B23`) gắn Audio Tags trực tiếp cho **`Eleven v4`** chỉ sử dụng whitelist hợp lệ (`chuckles,conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,reflective,slight firmly,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS. Không thay đổi D-212. `[chuckles]` đã audition trên `Eleven v4` (`Chuck Miller`, `T51_long_take1.mp3` `3.76 s`, 2026-12-14) và được duyệt đưa vào allowlist cho riêng các khoảnh khắc thích thú phù hợp (cấm trong `B09`, `B17`, `B20–B21`); tuyệt đối không dùng các tag cấm. Nếu câu nào `Eleven v4` đọc chưa đạt, chỉ gen lại đúng câu đó (`TR-11`, `1` ký tự tag = `1` credit theo `D-006`).
+- **Văn bản TTS & Allowlist Tag (`strip_voice_tags.py` · `Eleven v4`):** `§3b` chứa `95` câu sạch đã sửa `D-212` làm baseline (`0` tag cho gen từng câu sạch / đối chiếu `AA-22`); `95` khung câu rời `§4` (`T01..T95` chia theo beat `B01..B23`) gắn Audio Tags trực tiếp cho **`Eleven v4`** chỉ sử dụng whitelist hợp lệ (`chuckles,conversational,curious,dryly,engaging,intrigued,lightly amused,matter-of-fact,measured,observant,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`), tuyệt đối **không** dùng `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`, `firmly`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed`), `<break>` hay timecode. Chạy `strip_voice_tags.py ... --markdown --check --allow="..."` và kiểm parity sau khi bóc tag trước TTS. Không thay đổi D-212. `[chuckles]` đã audition trên `Eleven v4` (`Chuck Miller`, `T51_long_take1.mp3` `3.76 s`, 2026-12-14) và được duyệt đưa vào allowlist cho riêng các khoảnh khắc thích thú phù hợp (cấm trong `B09`, `B17`, `B20–B21`); tuyệt đối không dùng các tag cấm. Nếu câu nào `Eleven v4` đọc chưa đạt, chỉ gen lại đúng câu đó (`TR-11`, `1` ký tự tag = `1` credit theo `D-006`).
 - **Các hold dưới đây là baseline cũ, cần căn lại theo take mới; không coi timing cũ là đã nghiệm thu.**
 - **Tách khoảng lặng ngoài file thu (`D-212` / `timeline.json`):** Khoảng lặng mở beat nằm ngoài file `.mp3` câu đọc, đặt trực tiếp qua `start` trên track `voice`:
 
@@ -91,7 +91,7 @@
 | `T12` | `B03` | Narrator | But its introduction was anything but smooth. | `T12_narrator_b03_02.mp3` | Nghiêm túc, giọng bình thường |
 | `T13` | `B03` | Narrator | By nineteen sixty-seven, complaints had reached a congressional inquiry. | `T13_narrator_b03_03.mp3` | Rõ dữ kiện, không đọc dồn |
 | `T14` | `B03` | Narrator | Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings. | `T14_narrator_b03_04.mp3` | Rõ dữ kiện, không đọc dồn |
-| `T15` | `B03` | Narrator | That's one group, remember, not the whole army. | `T15_narrator_b03_05.mp3` | Nhấn phạm vi, không lên gân |
+| `T15` | `B03` | Narrator | Still, that was just one sample, not the whole army. | `T15_narrator_b03_05.mp3` | Nhẹ nhàng, khách quan, nối mạch bình tĩnh |
 | `T16` | `B03` | Narrator | The newer rifle was revised, but the old M-fourteen wasn't finished yet. | `T16_narrator_b03_06.mp3` | Văn nói, nối ý câu trước |
 | `T17` | `B03` | Narrator | It stayed in service, including as a sniper rifle. | `T17_narrator_b03_07.mp3` | Dẫn mắt vào chi tiết |
 | `T18` | `B04` | Narrator | Meanwhile, look at this wartime photograph from the other side. | `T18_narrator_b04_01.mp3` | Tò mò, mở câu hỏi |
@@ -258,9 +258,9 @@ Mỗi khung là một take riêng. Copy nguyên khung; không đọc tên file. 
 [measured] Twenty-one of thirty First Cavalry soldiers interviewed reported jammed casings.
 ```
 
-**`T15`** -> `T15_narrator_b03_05.mp3` *(Nhấn phạm vi, không lên gân)*
+**`T15`** -> `T15_narrator_b03_05.mp3` *(Nhẹ nhàng, khách quan, không lên gân)*
 ```text
-[firmly] That's one group, remember, not the whole army.
+[conversational] Still, that was just one sample, not the whole army.
 ```
 
 **`T16`** -> `T16_narrator_b03_06.mp3` *(Văn nói, nối ý câu trước)*
@@ -730,8 +730,8 @@ Mỗi khung là một take riêng. Copy nguyên khung; không đọc tên file. 
 | Hạng mục | Kết quả |
 | :--- | :--- |
 | Calculated | `1101` đơn vị đọc theo đếm regex tách gạch nối, contractions một đơn vị; `~446.4s` ước tính ở 148 WPM (tham chiếu). |
-| Configured voice (`Chuck Miller · Eleven v4`) | 🟢 Đã gen & đo đủ **`95/95` tệp MP3 (`428.16 s` VO thô · `8.18 MiB`)** (`77` tệp gen mới theo `v1.5` + `18` tệp giữ nguyên gồm `T41`/`T51` `[chuckles]` `3.76s`/`T75`); `0` lỗi giải mã `ffmpeg -v error`, max file `173,067 B`, `max ZCR = 0.2139` (`0` hiện tượng thì thầm giả). |
-| Retimed timeline (`VP-039_en`) | Tổng dựng **`525.56 s` (`8:45.56`)** gồm `428.16 s` VO đo thật + `97.40 s` khoảng nghỉ câu (`min gap = 0.34 s`) & thở hình (`B04, B08, B10, B17, B21 8.9s, B22, B23 25s`), `0` overlap giữa bất kỳ `T-ID` nào; `vidkit video-sound`: toàn tập `-14.7 LUFS / -2.0 dBTP`. |
+| Configured voice (`Chuck Miller · Eleven v4`) | 🟢 Đã gen & đo đủ **`95/95` tệp MP3 (`428.56 s` VO thô · `8.19 MiB`)** (`77` tệp gen mới theo `v1.5` + `T15` thay bỏ `[firmly]` + `18` tệp giữ nguyên gồm `T41`/`T51` `[chuckles]` `3.76s`/`T75`); `0` lỗi giải mã `ffmpeg -v error`, max file `173,067 B`, `max ZCR = 0.2139` (`0` hiện tượng thì thầm giả). |
+| Retimed timeline (`VP-039_en`) | Tổng dựng **`525.96 s` (`8:45.96`)** gồm `428.56 s` VO đo thật + `97.40 s` khoảng nghỉ câu (`min gap = 0.34 s`) & thở hình (`B04, B08, B10, B17, B21 8.9s, B22, B23 25s`), `0` overlap giữa bất kỳ `T-ID` nào. |
 | Listening review | 🟢 Đã kiểm nghe trực tiếp mẫu diễn xuất & phát âm (`T06`, `T10`, `T26`, `T35`, `T37`, `T46`, `T48`, `T51` `[chuckles]`, `T55`, `T84`, `T88`) — tiếng cười nhẹ tự nhiên, tách rõ `P-P-Sh-41`/`Z1`/`S-75`/`SAM-2`; đang render `.mkv` `final` qua `VP-039_en` để trình Owner kiểm loa điện thoại ở `HG-3`. |
 
 **Bàn giao:** Đã giữ nguyên `23` beat, `95` T-ID, tên tệp MP3, phương pháp gen từng câu `D-212`, `Chuck Miller` và cấu hình `ElevenLabs v4`. Đã đồng bộ hoàn chỉnh với `05_SCRIPT.md v1.5`, phụ đề `.srt` sạch và `VP-039_en/timeline.json`.

@@ -26,6 +26,7 @@ BANNED_TAGS = [
     "sighs",
     "annoyed",
     "serious",
+    "firmly",
     "quietly",
     "whisper",
     "whispers",

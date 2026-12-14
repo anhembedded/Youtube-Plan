@@ -3,11 +3,11 @@
   "project": "VP-039",
   "name": "weapons-of-the-vietnam-war-explained",
   "lang": "en",
-  "built_at": "2026-12-14T15:11:25Z",
+  "built_at": "2026-12-14T15:51:25Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/timeline.json",
-      "sha256_12": "2c3a212ea762"
+      "sha256_12": "207bd934e3ca"
     },
     "project": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/project.json",
@@ -357,6 +357,10 @@
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-371_s09-context.png",
       "sha256_12": "e7a3327f04a1"
     },
+    "asset:plates/PL-372_s11-va04-16x9.jpg": {
+      "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-372_s11-va04-16x9.jpg",
+      "sha256_12": "73f2072fd0e2"
+    },
     "asset:../../assets/clips/VF-02_foulke1524_uh1-laikhe-takeoff.mp4": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/clips/VF-02_foulke1524_uh1-laikhe-takeoff.mp4",
       "sha256_12": "76bb9eafea94"
@@ -519,7 +523,7 @@
     },
     "asset:../../assets/audio/T15_narrator_b03_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T15_narrator_b03_05.mp3",
-      "sha256_12": "f8efc9ce4fe1"
+      "sha256_12": "e62fe80ba3a8"
     },
     "asset:../../assets/audio/T16_narrator_b03_06.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T16_narrator_b03_06.mp3",
@@ -903,17 +907,17 @@
     },
     "register": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/asset-register.md",
-      "sha256_12": "96ac3c3016a4"
+      "sha256_12": "6fd02ddbe2dc"
     }
   },
   "output": {
     "file_name": "weapons-of-the-vietnam-war-explained.mkv",
     "kept_in_repo": false,
-    "size_bytes": 193871284,
-    "duration_s": 525.566,
-    "integrated_lufs": -14.8,
-    "true_peak_db": -1.5,
-    "sha256_12": "a515895a99d1",
+    "size_bytes": 194189506,
+    "duration_s": 525.966,
+    "integrated_lufs": -14.7,
+    "true_peak_db": -1.3,
+    "sha256_12": "c0bd091b9938",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,
@@ -921,7 +925,7 @@
       "default": true,
       "language": "eng",
       "srt_file": "weapons-of-the-vietnam-war-explained.srt",
-      "srt_sha256_12": "712cd9152c32"
+      "srt_sha256_12": "506499caf419"
     }
   },
   "checks": {

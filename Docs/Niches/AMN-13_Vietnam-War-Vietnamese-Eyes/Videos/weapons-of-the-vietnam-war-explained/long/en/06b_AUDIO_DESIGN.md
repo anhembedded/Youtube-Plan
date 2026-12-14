@@ -4,7 +4,7 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** The Weapons of the Vietnam War Explained (`weapons-of-the-vietnam-war-explained`)
 - **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:45.56 / 525.56 s)` · Ngôn ngữ nguồn: Tiếng Anh (`Track EN`, `Chuck Miller`, `Eleven v4`, `95/95` tệp `D-212` `v1.5` = `428.16 s` thoại thô `8.18 MiB` gồm `T95` outro `9.68 s`). Cập nhật theo **`DIRECTOR REVIEW — Layer 6 Creative Revision` + `D-216` + `D-218`**: giữ **Historical Adventure & Discovery** (`BGM-23..26` & `SFX-51..52`), `T01..T95` nâng cấp diễn xuất & `[chuckles]` (`T51`), `min gap = 0.34 s`, tắt hoàn toàn âm thanh gốc trên `13` clip `VF-02..VF-13` (`[BAN-06]`).
+- **Hồ sơ Âm thanh (`ACTIVE_AUDIO_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:45.96 / 525.96 s)` · Ngôn ngữ nguồn: Tiếng Anh (`Track EN`, `Chuck Miller`, `Eleven v4`, `95/95` tệp `D-212` `v1.5` = `428.56 s` thoại thô `8.19 MiB` gồm `T95` outro `9.68 s`). Cập nhật theo **`DIRECTOR REVIEW — Layer 6 Creative Revision` + `D-216` + `D-218`**: giữ **Historical Adventure & Discovery** (`BGM-23..26` & `SFX-51..52`), `T01..T95` nâng cấp diễn xuất & `[chuckles]` (`T51`), `T15` đổi `[conversational]`, `min gap = 0.34 s`, tắt hoàn toàn âm thanh gốc trên `13` clip `VF-02..VF-13` (`[BAN-06]`).
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng [`06_VISUAL_STORYBOARD.md`](06_VISUAL_STORYBOARD.md) `v3.2`)
@@ -29,7 +29,7 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- **Giọng và cơ sở đo thật:** Sử dụng nguyên vẹn **`95/95` tệp MP3 `Chuck Miller` (`Eleven v4`, `v1.5` `D-218`)** tại `assets/audio/T01_narrator_b01_01.mp3`..`T95_narrator_b23_01.mp3` (`428.16 s` thoại thô, `8.18 MiB`, `0` lỗi giải mã `ffmpeg`, `max ZCR = 0.2139`). Không retime tốc độ giọng (`D-212`); tổng thời lượng `VP-039_en` là **`8:45.56` (`525.56 s`)** (`min gap = 0.34 s`), với `T95` (`9.68 s`) đặt gọn tại `8:31.56–8:41.24` trên End Screen `S54`.
+- **Giọng và cơ sở đo thật:** Sử dụng nguyên vẹn **`95/95` tệp MP3 `Chuck Miller` (`Eleven v4`, `v1.5` `D-218`)** tại `assets/audio/T01_narrator_b01_01.mp3`..`T95_narrator_b23_01.mp3` (`428.56 s` thoại thô, `8.19 MiB`, `0` lỗi giải mã `ffmpeg`, `max ZCR = 0.2139`). Không retime tốc độ giọng (`D-212`); tổng thời lượng `VP-039_en` là **`8:45.96` (`525.96 s`)** (`min gap = 0.34 s`), với `T95` (`9.68 s`) đặt gọn tại `8:31.96–8:41.64` trên End Screen `S54`.
 - **Ducking (`pack.json` `bed_below_db` / `D-135`, `D-138`):** Lời bình chuẩn hóa **`-14.2 LUFS`**; sau phản hồi nghe kiểm của Owner (`2026-12-13`: tăng nhạc thêm `+6 dB`, và thêm `+4 dB` ở `BGM-25` trong `footage-armor-heavy.mp4`), nhạc nền lùi **`-12 dB` đến `-20 dB`** dưới VO khi đang đọc (`D-138`: `BGM-25` `-12 dB`, `BGM-23` `-13 dB`, `BGM-26` `-14 dB`, `BGM-24/11` `-15 dB`, `BGM-10` `-20 dB`) và mở dần lên **`-9 dBFS` đến `-14 dBFS`** ở các khoảng thở hình/nhạc (`B17`, `B21`, `B22` cuối, `B23`) trong ngưỡng true peak `<= -2.0 dBTP`.
 
 ### Lớp 2: Nhạc nền, Độ liền mạch & Bảng Phân bổ (`BGM Track & Reset Plan`)
@@ -84,6 +84,6 @@
 <!-- REQUIRED: MASTERING_SPECS_TABLE -->
 | Kênh | Kế hoạch và đơn vị | Kiểm tra cần làm | Kết quả đo / nghe hiện có |
 | :--- | :--- | :--- | :--- |
-| Giọng đọc (`VO`) | Đích **`-14.2 LUFS`** (`±1.0 LU`), `Peak <= -1.5 dBTP`, giữ nguyên `95/95` tệp `D-212` tốc độ thật | Kiểm sạch `v1.5` + nghe loa điện thoại 🔴 `HG-3` | Đã kiểm sạch `95/95` (`428.16 s`, `8.18 MiB`, `0` lỗi giải mã, `max ZCR = 0.2139`) |
+| Giọng đọc (`VO`) | Đích **`-14.2 LUFS`** (`±1.0 LU`), `Peak <= -1.5 dBTP`, giữ nguyên `95/95` tệp `D-212` tốc độ thật | Kiểm sạch `v1.5` + nghe loa điện thoại 🔴 `HG-3` | Đã kiểm sạch `95/95` (`428.56 s`, `8.19 MiB`, `0` lỗi giải mã, `max ZCR = 0.2139`) |
 | Nhạc & Hiệu ứng (`BGM/SFX`) | `BGM-23..26` & `SFX-51..52` + `BGM-10/11` lùi `-12` đến `-20 dB` dưới VO (`D-138`); cầu `B21` `-9 dBFS`; `SFX-25 -36 dBFS` | So sánh tương phản giữa các chương và kiểm `video-sound` | `vidkit video-sound`: mọi cảnh spoken có `voice_over_music_db >= 11.2 dB`, `0` silence anomaly |
 | Tổng thể xuất bản | **`-14.0 LUFS (±1.0 LUFS)`**, **`True Peak <= -1.0 dBTP`** | Tầng 8 đo qua `video-sound` + `video-review` + Owner nghe 🔴 `HG-3` | `vidkit video-sound` (`VP-039_en`): **`-14.7 LUFS / -2.0 dBTP`** |

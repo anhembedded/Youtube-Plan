@@ -93,6 +93,7 @@
 | PL-369 | `plates/PL-369_s15a-m79-stock.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-370 | `plates/PL-370_s12-sks-plate.png` | EP-01 SKS Battlefield Bronze cutout plate (`VA-51` Armémuseum PD) | In-house | 2026-12-14 |
 | PL-368 | `plates/PL-368_s03-uh1-rotor-16x9.mp4` | US National Archives 127-R-4819 cropped 16:9 | CC BY 3.0 | 2026-12-13 |
+| PL-372 | `plates/PL-372_s11-va04-16x9.jpg` | U.S. National Archives (NARA 530624 · 1968 · VA-04 full-height ambient 16:9) | Public domain | 2026-12-14 |
 | PL-401 | `plates/PL-401_bg-vf10.mp4` | U.S. Army DASPO 1040VI0779 (Infantry Patrol, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
 | PL-402 | `plates/PL-402_bg-vf07.mp4` | U.S. Army DASPO 1040VI0787 (M113 Reeds, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
 | PL-403 | `plates/PL-403_bg-vf07b.mp4` | U.S. Army DASPO 1040VI0787 (M113 Logs, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |

@@ -258,6 +258,9 @@
     },
     "PL-371": {
       "file": "plates/PL-371_s09-context.png"
+    },
+    "PL-372": {
+      "file": "plates/PL-372_s11-va04-16x9.jpg"
     }
   },
   "clips": {
@@ -425,7 +428,7 @@
         {
           "id": "S09",
           "start": 54.92,
-          "end": 69.6,
+          "end": 70.0,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF02",
@@ -442,8 +445,8 @@
         },
         {
           "id": "S10a",
-          "start": 69.6,
-          "end": 75.16,
+          "start": 70.0,
+          "end": 75.56,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-10",
@@ -458,8 +461,8 @@
         },
         {
           "id": "S10b",
-          "start": 75.16,
-          "end": 79.99,
+          "start": 75.56,
+          "end": 80.39,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF11",
@@ -476,23 +479,23 @@
         },
         {
           "id": "S11",
-          "start": 79.99,
-          "end": 87.41,
-          "picture": "VA-04",
+          "start": 80.39,
+          "end": 87.81,
+          "picture": "PL-372",
           "source": "Photo: U.S. National Archives (NARA 530624 · 1968 · PD)",
           "frame": {
-            "zoom": 1.0,
-            "anchor": "top"
+            "zoom": 1.04,
+            "anchor": "center"
           },
           "move": {
-            "zoom": 1.04,
-            "anchor": "top"
+            "zoom": 1.0,
+            "anchor": "center"
           }
         },
         {
           "id": "S12",
-          "start": 87.41,
-          "end": 99.62,
+          "start": 87.81,
+          "end": 100.02,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF07",
@@ -509,8 +512,8 @@
         },
         {
           "id": "S13",
-          "start": 99.62,
-          "end": 110.17,
+          "start": 100.02,
+          "end": 110.57,
           "picture": "PL-314",
           "source": "AK-47: User:Nemo5576 (CC BY-SA 4.0) · Bg: USAHEC (1968 · PD)",
           "frame": {
@@ -522,8 +525,8 @@
         },
         {
           "id": "S14",
-          "start": 110.17,
-          "end": 120.37,
+          "start": 110.57,
+          "end": 120.77,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF10",
@@ -540,8 +543,8 @@
         },
         {
           "id": "S15a",
-          "start": 120.37,
-          "end": 124.77,
+          "start": 120.77,
+          "end": 125.17,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF08",
@@ -558,8 +561,8 @@
         },
         {
           "id": "S15b",
-          "start": 124.77,
-          "end": 129.54,
+          "start": 125.17,
+          "end": 129.94,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF11",
@@ -576,8 +579,8 @@
         },
         {
           "id": "S16",
-          "start": 129.54,
-          "end": 139.86,
+          "start": 129.94,
+          "end": 140.26,
           "picture": "PL-318",
           "source": "Archival Photo: U.S. Army (USAHEC · Public domain)",
           "frame": {
@@ -589,8 +592,8 @@
         },
         {
           "id": "S17",
-          "start": 139.86,
-          "end": 147.49,
+          "start": 140.26,
+          "end": 147.89,
           "picture": "PL-319",
           "source": "Photo: NARA (M60) · Footage: DASPO 1040VI0779 (Mar 1967 · PD)",
           "frame": {
@@ -602,8 +605,8 @@
         },
         {
           "id": "S18",
-          "start": 147.49,
-          "end": 158.75,
+          "start": 147.89,
+          "end": 159.15,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF05",
@@ -620,8 +623,8 @@
         },
         {
           "id": "S19",
-          "start": 158.75,
-          "end": 169.91,
+          "start": 159.15,
+          "end": 170.31,
           "picture": "VA-50",
           "source": "Archival Photo: Sam Gilbert / NARA (Operation Coburg, Feb 1968 · PD)",
           "frame": {
@@ -633,8 +636,8 @@
         },
         {
           "id": "S20",
-          "start": 169.91,
-          "end": 184.13,
+          "start": 170.31,
+          "end": 184.53,
           "picture": "VA-50",
           "source": "Archival Photo: Sam Gilbert / NARA (Operation Coburg, Feb 1968 · PD)",
           "frame": {
@@ -648,8 +651,8 @@
         },
         {
           "id": "S21",
-          "start": 184.13,
-          "end": 193.71,
+          "start": 184.53,
+          "end": 194.11,
           "picture": "PL-322",
           "source": "Museum Object: Joshbaumgartner (AHM · CC BY-SA 4.0)",
           "frame": {
@@ -661,8 +664,8 @@
         },
         {
           "id": "S22",
-          "start": 193.71,
-          "end": 207.12,
+          "start": 194.11,
+          "end": 207.52,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF07b",
@@ -679,8 +682,8 @@
         },
         {
           "id": "S23",
-          "start": 207.12,
-          "end": 215.24,
+          "start": 207.52,
+          "end": 215.64,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF12",
@@ -697,8 +700,8 @@
         },
         {
           "id": "S24",
-          "start": 215.24,
-          "end": 223.12,
+          "start": 215.64,
+          "end": 223.52,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF02",
@@ -715,8 +718,8 @@
         },
         {
           "id": "S25",
-          "start": 223.12,
-          "end": 231.33,
+          "start": 223.52,
+          "end": 231.73,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF10",
@@ -733,8 +736,8 @@
         },
         {
           "id": "S26",
-          "start": 231.33,
-          "end": 243.79,
+          "start": 231.73,
+          "end": 244.19,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF10",
@@ -751,8 +754,8 @@
         },
         {
           "id": "S27",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF10",
@@ -769,8 +772,8 @@
         },
         {
           "id": "S28",
-          "start": 253.01,
-          "end": 264.46,
+          "start": 253.41,
+          "end": 264.86,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF05",
@@ -787,8 +790,8 @@
         },
         {
           "id": "S29",
-          "start": 264.46,
-          "end": 270.23,
+          "start": 264.86,
+          "end": 270.63,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF05b",
@@ -805,8 +808,8 @@
         },
         {
           "id": "S30",
-          "start": 270.23,
-          "end": 279.74,
+          "start": 270.63,
+          "end": 280.14,
           "picture": "PL-344",
           "source": "Illustrative Photo: PFC Derryl Arizo / NARA (An Lao, Apr 1967 · PD)",
           "frame": {
@@ -818,8 +821,8 @@
         },
         {
           "id": "S31a",
-          "start": 279.74,
-          "end": 285.14,
+          "start": 280.14,
+          "end": 285.54,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-07",
@@ -834,8 +837,8 @@
         },
         {
           "id": "S31b",
-          "start": 285.14,
-          "end": 292.64,
+          "start": 285.54,
+          "end": 293.04,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-07b",
@@ -850,8 +853,8 @@
         },
         {
           "id": "S32",
-          "start": 292.64,
-          "end": 300.43,
+          "start": 293.04,
+          "end": 300.83,
           "picture": "VA-18",
           "source": "Photo: Z3144228 · CC BY-SA 4.0 (Hanoi Museum Display)",
           "frame": {
@@ -863,8 +866,8 @@
         },
         {
           "id": "S33",
-          "start": 300.43,
-          "end": 309.17,
+          "start": 300.83,
+          "end": 309.57,
           "picture": "VA-32",
           "source": "Photo: kitmasterbloke · CC BY 2.0 (Hanoi Museum Wall)",
           "frame": {
@@ -876,8 +879,8 @@
         },
         {
           "id": "S34",
-          "start": 309.17,
-          "end": 320.46,
+          "start": 309.57,
+          "end": 320.86,
           "picture": "PL-347",
           "source": "Archival Photo: U.S. Army (USAHEC · Public domain)",
           "frame": {
@@ -889,8 +892,8 @@
         },
         {
           "id": "S35",
-          "start": 320.46,
-          "end": 327.1,
+          "start": 320.86,
+          "end": 327.5,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF08",
@@ -907,8 +910,8 @@
         },
         {
           "id": "S36",
-          "start": 327.1,
-          "end": 337.8,
+          "start": 327.5,
+          "end": 338.2,
           "picture": "PL-349",
           "source": "Illustrative Photo: U.S. Army DASPO (Mar 1968 · Public domain)",
           "frame": {
@@ -920,8 +923,8 @@
         },
         {
           "id": "S37a",
-          "start": 337.8,
-          "end": 343.6,
+          "start": 338.2,
+          "end": 344.0,
           "picture": "VA-47",
           "source": "Photo: NARA 111-CCV-226-CC70294 (Firebase Exodus, 1970 · PD)",
           "frame": {
@@ -933,8 +936,8 @@
         },
         {
           "id": "S37b",
-          "start": 343.6,
-          "end": 349.93,
+          "start": 344.0,
+          "end": 350.33,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-08",
@@ -949,8 +952,8 @@
         },
         {
           "id": "S38a",
-          "start": 349.93,
-          "end": 354.63,
+          "start": 350.33,
+          "end": 355.03,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-11",
@@ -965,8 +968,8 @@
         },
         {
           "id": "S38b",
-          "start": 354.63,
-          "end": 359.85,
+          "start": 355.03,
+          "end": 360.25,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-12",
@@ -981,8 +984,8 @@
         },
         {
           "id": "S39",
-          "start": 359.85,
-          "end": 373.73,
+          "start": 360.25,
+          "end": 374.13,
           "picture": "PL-350",
           "source": "Archival Photo: U.S. Army NARA (Bien Hoa, 1969 · PD)",
           "frame": {
@@ -994,8 +997,8 @@
         },
         {
           "id": "S40",
-          "start": 373.73,
-          "end": 386.17,
+          "start": 374.13,
+          "end": 386.57,
           "picture": "PL-352",
           "source": "Archival Photo: U.S. Army NARA (Bien Hoa, 1969 · PD)",
           "frame": {
@@ -1007,8 +1010,8 @@
         },
         {
           "id": "S41",
-          "start": 386.17,
-          "end": 395.67,
+          "start": 386.57,
+          "end": 396.07,
           "picture": "PL-353",
           "source": "Photo: kitmasterbloke · CC BY 2.0 (Hanoi Museum · 130mm M-46)",
           "frame": {
@@ -1020,8 +1023,8 @@
         },
         {
           "id": "S42",
-          "start": 395.67,
-          "end": 407.17,
+          "start": 396.07,
+          "end": 407.57,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF12",
@@ -1038,8 +1041,8 @@
         },
         {
           "id": "S43a",
-          "start": 407.17,
-          "end": 411.27,
+          "start": 407.57,
+          "end": 411.67,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-05",
@@ -1054,8 +1057,8 @@
         },
         {
           "id": "S43b",
-          "start": 411.27,
-          "end": 415.67,
+          "start": 411.67,
+          "end": 416.07,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-02",
@@ -1070,8 +1073,8 @@
         },
         {
           "id": "S44",
-          "start": 415.67,
-          "end": 422.5,
+          "start": 416.07,
+          "end": 422.9,
           "picture": "PL-356",
           "source": "1961 Saigon Context · U.S. Army Signal Corps (NARA, Feb 1963 · PD)",
           "frame": {
@@ -1083,8 +1086,8 @@
         },
         {
           "id": "S45",
-          "start": 422.5,
-          "end": 432.41,
+          "start": 422.9,
+          "end": 432.81,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF13",
@@ -1101,8 +1104,8 @@
         },
         {
           "id": "S46a",
-          "start": 432.41,
-          "end": 436.31,
+          "start": 432.81,
+          "end": 436.71,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-04",
@@ -1117,8 +1120,8 @@
         },
         {
           "id": "S46b",
-          "start": 436.31,
-          "end": 439.86,
+          "start": 436.71,
+          "end": 440.26,
           "picture": "VA-40",
           "source": "Photo: M J Richardson (Duxford · CC BY-SA 2.0)",
           "frame": {
@@ -1130,8 +1133,8 @@
         },
         {
           "id": "S47a",
-          "start": 439.86,
-          "end": 443.76,
+          "start": 440.26,
+          "end": 444.16,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-04b",
@@ -1146,8 +1149,8 @@
         },
         {
           "id": "S47b",
-          "start": 443.76,
-          "end": 446.5,
+          "start": 444.16,
+          "end": 446.9,
           "picture": "PL-360",
           "source": "Illustrative Photo: U.S. Air Force Arc Light (Jan 1967 · Public domain)",
           "frame": {
@@ -1159,8 +1162,8 @@
         },
         {
           "id": "S48",
-          "start": 446.5,
-          "end": 459.94,
+          "start": 446.9,
+          "end": 460.34,
           "picture": "VA-21",
           "source": "Photo: kitmasterbloke (Hanoi PKKQ Museum · CC BY 2.0)",
           "frame": {
@@ -1172,8 +1175,8 @@
         },
         {
           "id": "S49",
-          "start": 459.94,
-          "end": 467.44,
+          "start": 460.34,
+          "end": 467.84,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-361",
@@ -1185,8 +1188,8 @@
         },
         {
           "id": "S50a",
-          "start": 467.44,
-          "end": 471.74,
+          "start": 467.84,
+          "end": 472.14,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-05b",
@@ -1201,8 +1204,8 @@
         },
         {
           "id": "S50b",
-          "start": 471.74,
-          "end": 476.34,
+          "start": 472.14,
+          "end": 476.74,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-13",
@@ -1217,8 +1220,8 @@
         },
         {
           "id": "S51",
-          "start": 476.34,
-          "end": 487.42,
+          "start": 476.74,
+          "end": 487.82,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF04",
@@ -1235,8 +1238,8 @@
         },
         {
           "id": "S52",
-          "start": 487.42,
-          "end": 500.56,
+          "start": 487.82,
+          "end": 500.96,
           "picture": "VA-50",
           "source": "Archival Photo: Sam Gilbert / NARA (Operation Coburg, Feb 1968 · PD)",
           "frame": {
@@ -1248,8 +1251,8 @@
         },
         {
           "id": "S53",
-          "start": 500.56,
-          "end": 510.56,
+          "start": 500.96,
+          "end": 510.96,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF05b",
@@ -1266,8 +1269,8 @@
         },
         {
           "id": "S54",
-          "start": 510.56,
-          "end": 525.56,
+          "start": 510.96,
+          "end": 525.96,
           "layer": {
             "fx": "footage-clip",
             "clip": "BG-VF04b",
@@ -1463,7 +1466,7 @@
         {
           "id": "ov-s09-dark",
           "start": 54.92,
-          "end": 69.6,
+          "end": 70.0,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-310",
@@ -1476,7 +1479,7 @@
         {
           "id": "ov-s09-ctx",
           "start": 55.76,
-          "end": 69.6,
+          "end": 70.0,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-371",
@@ -1489,7 +1492,7 @@
         {
           "id": "ov-s09-stat",
           "start": 59.9,
-          "end": 69.6,
+          "end": 70.0,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-311",
@@ -1502,7 +1505,7 @@
         {
           "id": "ov-s09-line",
           "start": 60.16,
-          "end": 69.6,
+          "end": 70.0,
           "layer": {
             "fx": "FX-24",
             "edge": 0.15,
@@ -1531,8 +1534,8 @@
         },
         {
           "id": "ov-s10b-dark",
-          "start": 75.16,
-          "end": 79.99,
+          "start": 75.56,
+          "end": 80.39,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-312",
@@ -1544,8 +1547,8 @@
         },
         {
           "id": "ov-s12-dark",
-          "start": 87.41,
-          "end": 99.62,
+          "start": 87.81,
+          "end": 100.02,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-370",
@@ -1557,8 +1560,8 @@
         },
         {
           "id": "ov-s12-badge",
-          "start": 89.21,
-          "end": 99.62,
+          "start": 89.61,
+          "end": 100.02,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-313",
@@ -1570,8 +1573,8 @@
         },
         {
           "id": "ov-s14-dark",
-          "start": 110.17,
-          "end": 120.37,
+          "start": 110.57,
+          "end": 120.77,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-315",
@@ -1583,8 +1586,8 @@
         },
         {
           "id": "ov-s15a-dark",
-          "start": 120.37,
-          "end": 124.77,
+          "start": 120.77,
+          "end": 125.17,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-369",
@@ -1596,8 +1599,8 @@
         },
         {
           "id": "ov-s15b-dark",
-          "start": 124.77,
-          "end": 129.54,
+          "start": 125.17,
+          "end": 129.94,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-316",
@@ -1609,8 +1612,8 @@
         },
         {
           "id": "ov-s15-badge",
-          "start": 124.77,
-          "end": 129.54,
+          "start": 125.17,
+          "end": 129.94,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-317",
@@ -1622,8 +1625,8 @@
         },
         {
           "id": "ov-s17-vf10",
-          "start": 140.56,
-          "end": 147.49,
+          "start": 140.96,
+          "end": 147.89,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-10",
@@ -1644,8 +1647,8 @@
         },
         {
           "id": "ov-s17-tag",
-          "start": 140.96,
-          "end": 147.49,
+          "start": 141.36,
+          "end": 147.89,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-320",
@@ -1657,8 +1660,8 @@
         },
         {
           "id": "ov-s18-dark",
-          "start": 147.49,
-          "end": 158.75,
+          "start": 147.89,
+          "end": 159.15,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-321",
@@ -1670,8 +1673,8 @@
         },
         {
           "id": "ov-s22-dark",
-          "start": 193.71,
-          "end": 207.12,
+          "start": 194.11,
+          "end": 207.52,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-323",
@@ -1683,8 +1686,8 @@
         },
         {
           "id": "ov-s23-dark",
-          "start": 207.12,
-          "end": 215.24,
+          "start": 207.52,
+          "end": 215.64,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-324",
@@ -1696,8 +1699,8 @@
         },
         {
           "id": "ov-s23-a",
-          "start": 207.22,
-          "end": 215.24,
+          "start": 207.62,
+          "end": 215.64,
           "layer": {
             "fx": "group",
             "layers": [
@@ -1726,8 +1729,8 @@
         },
         {
           "id": "ov-s23-b",
-          "start": 207.92,
-          "end": 215.24,
+          "start": 208.32,
+          "end": 215.64,
           "layer": {
             "fx": "group",
             "layers": [
@@ -1756,8 +1759,8 @@
         },
         {
           "id": "ov-s23-line",
-          "start": 211.54,
-          "end": 215.24,
+          "start": 211.94,
+          "end": 215.64,
           "layer": {
             "fx": "FX-24",
             "edge": 0.12,
@@ -1786,8 +1789,8 @@
         },
         {
           "id": "ov-s24-dark",
-          "start": 215.24,
-          "end": 223.12,
+          "start": 215.64,
+          "end": 223.52,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-327",
@@ -1799,8 +1802,8 @@
         },
         {
           "id": "ov-s24-gun",
-          "start": 215.29,
-          "end": 223.12,
+          "start": 215.69,
+          "end": 223.52,
           "layer": {
             "fx": "group",
             "layers": [
@@ -1835,8 +1838,8 @@
         },
         {
           "id": "ov-s24-cap",
-          "start": 215.49,
-          "end": 223.12,
+          "start": 215.89,
+          "end": 223.52,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-329",
@@ -1848,8 +1851,8 @@
         },
         {
           "id": "ov-s25-dark",
-          "start": 223.12,
-          "end": 231.33,
+          "start": 223.52,
+          "end": 231.73,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-330",
@@ -1861,8 +1864,8 @@
         },
         {
           "id": "ov-s25-p1",
-          "start": 223.42,
-          "end": 231.33,
+          "start": 223.82,
+          "end": 231.73,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-331",
@@ -1874,8 +1877,8 @@
         },
         {
           "id": "ov-s25-p2",
-          "start": 227.46,
-          "end": 231.33,
+          "start": 227.86,
+          "end": 231.73,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-332",
@@ -1887,8 +1890,8 @@
         },
         {
           "id": "ov-s25-a1",
-          "start": 227.86,
-          "end": 231.33,
+          "start": 228.26,
+          "end": 231.73,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-335",
@@ -1900,8 +1903,8 @@
         },
         {
           "id": "ov-s26-dark",
-          "start": 231.33,
-          "end": 243.79,
+          "start": 231.73,
+          "end": 244.19,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-330",
@@ -1912,8 +1915,8 @@
         },
         {
           "id": "ov-s26-p1",
-          "start": 231.33,
-          "end": 243.79,
+          "start": 231.73,
+          "end": 244.19,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-331",
@@ -1924,8 +1927,8 @@
         },
         {
           "id": "ov-s26-p2",
-          "start": 231.33,
-          "end": 243.79,
+          "start": 231.73,
+          "end": 244.19,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-332",
@@ -1936,8 +1939,8 @@
         },
         {
           "id": "ov-s26-a1",
-          "start": 231.33,
-          "end": 243.79,
+          "start": 231.73,
+          "end": 244.19,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-335",
@@ -1948,8 +1951,8 @@
         },
         {
           "id": "ov-s26-p3",
-          "start": 231.63,
-          "end": 243.79,
+          "start": 232.03,
+          "end": 244.19,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-333",
@@ -1961,8 +1964,8 @@
         },
         {
           "id": "ov-s26-a2",
-          "start": 232.33,
-          "end": 243.79,
+          "start": 232.73,
+          "end": 244.19,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-336",
@@ -1974,8 +1977,8 @@
         },
         {
           "id": "ov-s26-p4",
-          "start": 237.55,
-          "end": 243.79,
+          "start": 237.95,
+          "end": 244.19,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-334",
@@ -1987,8 +1990,8 @@
         },
         {
           "id": "ov-s26-a3",
-          "start": 238.05,
-          "end": 243.79,
+          "start": 238.45,
+          "end": 244.19,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-337",
@@ -2000,8 +2003,8 @@
         },
         {
           "id": "ov-s27-dark",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-330",
@@ -2012,8 +2015,8 @@
         },
         {
           "id": "ov-s27-p1",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-331",
@@ -2024,8 +2027,8 @@
         },
         {
           "id": "ov-s27-p2",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-332",
@@ -2036,8 +2039,8 @@
         },
         {
           "id": "ov-s27-a1",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-335",
@@ -2048,8 +2051,8 @@
         },
         {
           "id": "ov-s27-p3",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-333",
@@ -2060,8 +2063,8 @@
         },
         {
           "id": "ov-s27-a2",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-336",
@@ -2072,8 +2075,8 @@
         },
         {
           "id": "ov-s27-p4",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-334",
@@ -2084,8 +2087,8 @@
         },
         {
           "id": "ov-s27-a3",
-          "start": 243.79,
-          "end": 253.01,
+          "start": 244.19,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-337",
@@ -2096,8 +2099,8 @@
         },
         {
           "id": "ov-s27-leg",
-          "start": 244.09,
-          "end": 253.01,
+          "start": 244.49,
+          "end": 253.41,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-338",
@@ -2109,8 +2112,8 @@
         },
         {
           "id": "ov-s28-dark",
-          "start": 253.01,
-          "end": 264.46,
+          "start": 253.41,
+          "end": 264.86,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-339",
@@ -2122,8 +2125,8 @@
         },
         {
           "id": "ov-s28-doc",
-          "start": 253.36,
-          "end": 264.46,
+          "start": 253.76,
+          "end": 264.86,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-340",
@@ -2135,8 +2138,8 @@
         },
         {
           "id": "ov-s28-line",
-          "start": 254.16,
-          "end": 264.46,
+          "start": 254.56,
+          "end": 264.86,
           "layer": {
             "fx": "FX-24",
             "edge": 0.15,
@@ -2165,8 +2168,8 @@
         },
         {
           "id": "ov-s29-dark",
-          "start": 264.46,
-          "end": 270.23,
+          "start": 264.86,
+          "end": 270.63,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-341",
@@ -2178,8 +2181,8 @@
         },
         {
           "id": "ov-s29-gun",
-          "start": 264.61,
-          "end": 270.23,
+          "start": 265.01,
+          "end": 270.63,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-342",
@@ -2191,8 +2194,8 @@
         },
         {
           "id": "ov-s29-cap",
-          "start": 265.36,
-          "end": 270.23,
+          "start": 265.76,
+          "end": 270.63,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-343",
@@ -2204,8 +2207,8 @@
         },
         {
           "id": "ov-s31b-va17",
-          "start": 287.34,
-          "end": 292.54,
+          "start": 287.74,
+          "end": 292.94,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-345",
@@ -2217,8 +2220,8 @@
         },
         {
           "id": "ov-s32-ov",
-          "start": 293.09,
-          "end": 300.43,
+          "start": 293.49,
+          "end": 300.83,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-346",
@@ -2230,8 +2233,8 @@
         },
         {
           "id": "ov-s35-dark",
-          "start": 320.46,
-          "end": 327.1,
+          "start": 320.86,
+          "end": 327.5,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-348",
@@ -2243,8 +2246,8 @@
         },
         {
           "id": "ov-s39-ov",
-          "start": 360.15,
-          "end": 373.73,
+          "start": 360.55,
+          "end": 374.13,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-351",
@@ -2256,8 +2259,8 @@
         },
         {
           "id": "ov-s42-dark",
-          "start": 395.67,
-          "end": 407.17,
+          "start": 396.07,
+          "end": 407.57,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-354",
@@ -2269,8 +2272,8 @@
         },
         {
           "id": "ov-s42-ov",
-          "start": 397.47,
-          "end": 404.57,
+          "start": 397.87,
+          "end": 404.97,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-355",
@@ -2283,8 +2286,8 @@
         },
         {
           "id": "ov-s45-dark",
-          "start": 422.5,
-          "end": 432.41,
+          "start": 422.9,
+          "end": 432.81,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-357",
@@ -2296,8 +2299,8 @@
         },
         {
           "id": "ov-s45-vf08b",
-          "start": 422.65,
-          "end": 432.41,
+          "start": 423.05,
+          "end": 432.81,
           "layer": {
             "fx": "footage-clip",
             "clip": "VF-08b",
@@ -2319,8 +2322,8 @@
         },
         {
           "id": "ov-s45-hf",
-          "start": 422.65,
-          "end": 432.41,
+          "start": 423.05,
+          "end": 432.81,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-358",
@@ -2332,8 +2335,8 @@
         },
         {
           "id": "ov-s45-cb",
-          "start": 425.0,
-          "end": 432.41,
+          "start": 425.4,
+          "end": 432.81,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-359",
@@ -2345,8 +2348,8 @@
         },
         {
           "id": "ov-s51-dark",
-          "start": 476.34,
-          "end": 487.42,
+          "start": 476.74,
+          "end": 487.82,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-362",
@@ -2358,8 +2361,8 @@
         },
         {
           "id": "ov-s51-p1",
-          "start": 476.64,
-          "end": 487.42,
+          "start": 477.04,
+          "end": 487.82,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-363",
@@ -2371,8 +2374,8 @@
         },
         {
           "id": "ov-s51-p2",
-          "start": 478.94,
-          "end": 487.42,
+          "start": 479.34,
+          "end": 487.82,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-364",
@@ -2384,8 +2387,8 @@
         },
         {
           "id": "ov-s51-p3",
-          "start": 481.54,
-          "end": 487.42,
+          "start": 481.94,
+          "end": 487.82,
           "layer": {
             "fx": "group",
             "layers": [
@@ -2416,8 +2419,8 @@
         },
         {
           "id": "ov-s53-dark",
-          "start": 500.56,
-          "end": 510.56,
+          "start": 500.96,
+          "end": 510.96,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-366",
@@ -2429,8 +2432,8 @@
         },
         {
           "id": "ov-s54-dark",
-          "start": 510.56,
-          "end": 525.56,
+          "start": 510.96,
+          "end": 525.96,
           "layer": {
             "fx": "FX-01",
             "picture": "PL-367",
@@ -2442,8 +2445,8 @@
         },
         {
           "id": "endcard-dust",
-          "start": 510.56,
-          "end": 525.56,
+          "start": 510.96,
+          "end": 525.96,
           "layer": {
             "fx": "particles",
             "preset": "dust",
@@ -2559,488 +2562,488 @@
         {
           "id": "T15",
           "audio": "../../assets/audio/T15_narrator_b03_05.mp3",
-          "text": "That's one group, remember, not the whole army.",
+          "text": "Still, that was just one sample, not the whole army.",
           "start": 65.84
         },
         {
           "id": "T16",
           "audio": "../../assets/audio/T16_narrator_b03_06.mp3",
           "text": "The newer rifle was revised, but the old M14 wasn't finished yet.",
-          "start": 70.0
+          "start": 70.4
         },
         {
           "id": "T17",
           "audio": "../../assets/audio/T17_narrator_b03_07.mp3",
           "text": "It stayed in service, including as a sniper rifle.",
-          "start": 75.51
+          "start": 75.91
         },
         {
           "id": "T18",
           "audio": "../../assets/audio/T18_narrator_b04_01.mp3",
           "text": "Meanwhile, look at this wartime photograph from the other side.",
-          "start": 80.79
+          "start": 81.19
         },
         {
           "id": "T19",
           "audio": "../../assets/audio/T19_narrator_b04_02.mp3",
           "text": "That's not a Kalashnikov.",
-          "start": 84.97
+          "start": 85.37
         },
         {
           "id": "T20",
           "audio": "../../assets/audio/T20_narrator_b04_03.mp3",
           "text": "It's an SKS, a Soviet-designed carbine also produced in China.",
-          "start": 87.66
+          "start": 88.06
         },
         {
           "id": "T21",
           "audio": "../../assets/audio/T21_narrator_b04_04.mp3",
           "text": "If you know the war mainly through its famous photographs, this one is worth a closer look.",
-          "start": 93.22
+          "start": 93.62
         },
         {
           "id": "T22",
           "audio": "../../assets/audio/T22_narrator_b05_01.mp3",
           "text": "The AK-47 and its Chinese relatives became familiar images of the war.",
-          "start": 99.92
+          "start": 100.32
         },
         {
           "id": "T23",
           "audio": "../../assets/audio/T23_narrator_b05_02.mp3",
           "text": "Yet the SKS appears alongside them in the records.",
-          "start": 105.48
+          "start": 105.88
         },
         {
           "id": "T24",
           "audio": "../../assets/audio/T24_narrator_b05_03.mp3",
           "text": "We know both were present, though not their exact proportions year by year.",
-          "start": 110.47
+          "start": 110.87
         },
         {
           "id": "T25",
           "audio": "../../assets/audio/T25_narrator_b05_04.mp3",
           "text": "So appearances can be a little misleading.",
-          "start": 116.13
+          "start": 116.53
         },
         {
           "id": "T26",
           "audio": "../../assets/audio/T26_narrator_b06_01.mp3",
           "text": "And this looks rather at home in a hunting display, doesn't it?",
-          "start": 120.67
+          "start": 121.07
         },
         {
           "id": "T27",
           "audio": "../../assets/audio/T27_narrator_b06_02.mp3",
           "text": "Except it's a grenade launcher: the American M79.",
-          "start": 124.92
+          "start": 125.32
         },
         {
           "id": "T28",
           "audio": "../../assets/audio/T28_narrator_b06_03.mp3",
           "text": "It appeared in the early 1960s and became a familiar sight in Vietnam.",
-          "start": 129.84
+          "start": 130.24
         },
         {
           "id": "T29",
           "audio": "../../assets/audio/T29_narrator_b06_04.mp3",
           "text": "The wartime photograph tells us more than the museum display alone.",
-          "start": 134.98
+          "start": 135.38
         },
         {
           "id": "T30",
           "audio": "../../assets/audio/T30_narrator_b07_01.mp3",
           "text": "Another familiar sight in photographs of American soldiers, aircraft and armored vehicles is the M60.",
-          "start": 140.16
+          "start": 140.56
         },
         {
           "id": "T31",
           "audio": "../../assets/audio/T31_narrator_b07_02.mp3",
           "text": "On the other side, we find the Soviet-designed RPD light machine gun.",
-          "start": 147.74
+          "start": 148.14
         },
         {
           "id": "T32",
           "audio": "../../assets/audio/T32_narrator_b07_03.mp3",
           "text": "Two infantry support weapons, from very different industrial worlds.",
-          "start": 152.91
+          "start": 153.31
         },
         {
           "id": "T33",
           "audio": "../../assets/audio/T33_narrator_b08_01.mp3",
           "text": "Now, put those different worlds together in this photograph from 1968.",
-          "start": 159.55
+          "start": 159.95
         },
         {
           "id": "T34",
           "audio": "../../assets/audio/T34_narrator_b08_02.mp3",
           "text": "Captured equipment of different origins and generations lies in one place.",
-          "start": 164.95
+          "start": 165.35
         },
         {
           "id": "T35",
           "audio": "../../assets/audio/T35_narrator_b08_03.mp3",
           "text": "Well... history rarely sorts itself into neat museum categories, does it?",
-          "start": 170.21
+          "start": 170.61
         },
         {
           "id": "T36",
           "audio": "../../assets/audio/T36_narrator_b08_04.mp3",
           "text": "We can't tell who carried each object, but the mix complicates any simple division by nationality.",
-          "start": 176.25
+          "start": 176.65
         },
         {
           "id": "T37",
           "audio": "../../assets/audio/T37_narrator_b09_01.mp3",
           "text": "Of course, these objects have a much more sobering side.",
-          "start": 184.53
+          "start": 184.93
         },
         {
           "id": "T38",
           "audio": "../../assets/audio/T38_narrator_b09_02.mp3",
           "text": "Mines and other explosive hazards also appear in the wartime records.",
-          "start": 188.75
+          "start": 189.15
         },
         {
           "id": "T39",
           "audio": "../../assets/audio/T39_narrator_b09_03.mp3",
           "text": "Military studies document damage to vehicles and harm to people.",
-          "start": 194.01
+          "start": 194.41
         },
         {
           "id": "T40",
           "audio": "../../assets/audio/T40_narrator_b09_04.mp3",
           "text": "They're not simply unusual objects to admire.",
-          "start": 199.03
+          "start": 199.43
         },
         {
           "id": "T41",
           "audio": "../../assets/audio/T41_narrator_b09_05.mp3",
           "text": "Their consequences are part of the history too.",
-          "start": 202.84
+          "start": 203.24
         },
         {
           "id": "T42",
           "audio": "../../assets/audio/T42_narrator_b10_01.mp3",
           "text": "Notice the family resemblance between these two objects?",
-          "start": 207.92
+          "start": 208.32
         },
         {
           "id": "T43",
           "audio": "../../assets/audio/T43_narrator_b10_02.mp3",
           "text": "One comes from a Soviet Second World War design.",
-          "start": 211.56
+          "start": 211.96
         },
         {
           "id": "T44",
           "audio": "../../assets/audio/T44_narrator_b10_03.mp3",
           "text": "The other, the K-50M, has a Vietnamese history.",
-          "start": 215.49
+          "start": 215.89
         },
         {
           "id": "T45",
           "audio": "../../assets/audio/T45_narrator_b10_04.mp3",
           "text": "So how did those two histories meet?",
-          "start": 219.69
+          "start": 220.09
         },
         {
           "id": "T46",
           "audio": "../../assets/audio/T46_narrator_b11_01.mp3",
           "text": "Our trail starts with the Soviet PPSh-41.",
-          "start": 223.42
+          "start": 223.82
         },
         {
           "id": "T47",
           "audio": "../../assets/audio/T47_narrator_b11_02.mp3",
           "text": "China later produced a related model, the Type 50.",
-          "start": 227.46
+          "start": 227.86
         },
         {
           "id": "T48",
           "audio": "../../assets/audio/T48_narrator_b11_03.mp3",
           "text": "It reached Vietnam, where the Z1 workshop enters the story in 1962.",
-          "start": 231.63
+          "start": 232.03
         },
         {
           "id": "T49",
           "audio": "../../assets/audio/T49_narrator_b11_04.mp3",
           "text": "The records also point to a French influence, the MAT-49.",
-          "start": 237.55
+          "start": 237.95
         },
         {
           "id": "T50",
           "audio": "../../assets/audio/T50_narrator_b11_05.mp3",
           "text": "Soviet, Chinese, French and Vietnamese history.",
-          "start": 244.04
+          "start": 244.44
         },
         {
           "id": "T51",
           "audio": "../../assets/audio/T51_narrator_b11_06.mp3",
           "text": "Well... that's quite a family tree, isn't it?",
-          "start": 248.6
+          "start": 249.0
         },
         {
           "id": "T52",
           "audio": "../../assets/audio/T52_narrator_b12_01.mp3",
           "text": "There's even a postwar American intelligence guide documenting the K-50M.",
-          "start": 253.31
+          "start": 253.71
         },
         {
           "id": "T53",
           "audio": "../../assets/audio/T53_narrator_b12_02.mp3",
           "text": "The connections are clearer than the production figures; the records leave that number uncertain.",
-          "start": 258.39
+          "start": 258.79
         },
         {
           "id": "T54",
           "audio": "../../assets/audio/T54_narrator_b12_03.mp3",
           "text": "That's a long journey for something that fits in a museum case.",
-          "start": 264.81
+          "start": 265.21
         },
         {
           "id": "T55",
           "audio": "../../assets/audio/T55_narrator_b13_01.mp3",
           "text": "For the next exhibit... we'll need a bigger case.",
-          "start": 270.53
+          "start": 270.93
         },
         {
           "id": "T56",
           "audio": "../../assets/audio/T56_narrator_b13_02.mp3",
           "text": "American Marines brought M48 tanks to Vietnam in 1965.",
-          "start": 274.33
+          "start": 274.73
         },
         {
           "id": "T57",
           "audio": "../../assets/audio/T57_narrator_b13_03.mp3",
           "text": "Armored carriers appear in photographs of American and South Vietnamese forces, too.",
-          "start": 279.99
+          "start": 280.39
         },
         {
           "id": "T58",
           "audio": "../../assets/audio/T58_narrator_b13_04.mp3",
           "text": "Here's something interesting: American developments of the M113 drew on South Vietnamese experience.",
-          "start": 285.39
+          "start": 285.79
         },
         {
           "id": "T59",
           "audio": "../../assets/audio/T59_narrator_b13_05.mp3",
           "text": "North Vietnamese tanks, including the PT-76 and T-54, also appear in the later war.",
-          "start": 292.94
+          "start": 293.34
         },
         {
           "id": "T60",
           "audio": "../../assets/audio/T60_narrator_b14_01.mp3",
           "text": "The armored war brings us to another museum display, this time in Hanoi.",
-          "start": 300.73
+          "start": 301.13
         },
         {
           "id": "T61",
           "audio": "../../assets/audio/T61_narrator_b14_02.mp3",
           "text": "The B40 and B41 sit together.",
-          "start": 305.73
+          "start": 306.13
         },
         {
           "id": "T62",
           "audio": "../../assets/audio/T62_narrator_b14_03.mp3",
           "text": "Vietnamese military records place the latter in the fighting at Quảng Trị in 1972.",
-          "start": 309.47
+          "start": 309.87
         },
         {
           "id": "T63",
           "audio": "../../assets/audio/T63_narrator_b14_04.mp3",
           "text": "Photographs of captured launchers connect them to the wartime record.",
-          "start": 315.51
+          "start": 315.91
         },
         {
           "id": "T64",
           "audio": "../../assets/audio/T64_narrator_b15_01.mp3",
           "text": "American and South Vietnamese forces had their own anti-tank weapons, including the M72.",
-          "start": 320.76
+          "start": 321.16
         },
         {
           "id": "T65",
           "audio": "../../assets/audio/T65_narrator_b15_02.mp3",
           "text": "The records place this equipment in the Central Highlands in 1972.",
-          "start": 327.4
+          "start": 327.8
         },
         {
           "id": "T66",
           "audio": "../../assets/audio/T66_narrator_b15_03.mp3",
           "text": "Once again, equipment from different countries appears in the same war.",
-          "start": 332.4
+          "start": 332.8
         },
         {
           "id": "T67",
           "audio": "../../assets/audio/T67_narrator_b16_01.mp3",
           "text": "That pattern turns up again in the history of artillery.",
-          "start": 338.05
+          "start": 338.45
         },
         {
           "id": "T68",
           "audio": "../../assets/audio/T68_narrator_b16_02.mp3",
           "text": "American forces used howitzers with roots in the Second World War, joined in 1966 by the newer M102.",
-          "start": 341.61
+          "start": 342.01
         },
         {
           "id": "T69",
           "audio": "../../assets/audio/T69_narrator_b16_03.mp3",
           "text": "And behind all that equipment was an enormous amount of transport, manufacturing and human work.",
-          "start": 350.18
+          "start": 350.58
         },
         {
           "id": "T70",
           "audio": "../../assets/audio/T70_narrator_b16_04.mp3",
           "text": "One photograph makes that clear.",
-          "start": 356.88
+          "start": 357.28
         },
         {
           "id": "T71",
           "audio": "../../assets/audio/T71_narrator_b17_01.mp3",
           "text": "Biên Hòa, 1969.",
-          "start": 361.35
+          "start": 361.75
         },
         {
           "id": "T72",
           "audio": "../../assets/audio/T72_narrator_b17_02.mp3",
           "text": "Look how small the men seem beside that enormous machine.",
-          "start": 364.33
+          "start": 364.73
         },
         {
           "id": "T73",
           "audio": "../../assets/audio/T73_narrator_b17_03.mp3",
           "text": "The photograph belongs to the history of the M107 self-propelled gun.",
-          "start": 368.59
+          "start": 368.99
         },
         {
           "id": "T74",
           "audio": "../../assets/audio/T74_narrator_b17_04.mp3",
           "text": "But what draws my attention here is the people.",
-          "start": 374.23
+          "start": 374.63
         },
         {
           "id": "T75",
           "audio": "../../assets/audio/T75_narrator_b17_05.mp3",
           "text": "The machine is only part of the story.",
-          "start": 377.87
+          "start": 378.27
         },
         {
           "id": "T76",
           "audio": "../../assets/audio/T76_narrator_b17_06.mp3",
           "text": "So is the work that kept it in service.",
-          "start": 381.11
+          "start": 381.51
         },
         {
           "id": "T77",
           "audio": "../../assets/audio/T77_narrator_b18_01.mp3",
           "text": "Another exhibit, back in Hanoi, brings a Soviet design into the artillery story: the M-46.",
-          "start": 386.47
+          "start": 386.87
         },
         {
           "id": "T78",
           "audio": "../../assets/audio/T78_narrator_b18_02.mp3",
           "text": "Vietnamese records place it in the fighting of the late 1960s and again in the final phase of the war in 1975.",
-          "start": 393.65
+          "start": 394.05
         },
         {
           "id": "T79",
           "audio": "../../assets/audio/T79_narrator_b18_03.mp3",
           "text": "Different industrial traditions, all part of the same history.",
-          "start": 401.27
+          "start": 401.67
         },
         {
           "id": "T80",
           "audio": "../../assets/audio/T80_narrator_b19_01.mp3",
           "text": "Above the ground, that variety is just as striking; think of the Huey.",
-          "start": 407.47
+          "start": 407.87
         },
         {
           "id": "T81",
           "audio": "../../assets/audio/T81_narrator_b19_02.mp3",
           "text": "But the helicopter story began earlier.",
-          "start": 412.63
+          "start": 413.03
         },
         {
           "id": "T82",
           "audio": "../../assets/audio/T82_narrator_b19_03.mp3",
           "text": "American transports, including the H-21, arrived in Saigon in 1961.",
-          "start": 415.97
+          "start": 416.37
         },
         {
           "id": "T83",
           "audio": "../../assets/audio/T83_narrator_b19_04.mp3",
           "text": "Then came the familiar Huey and, in 1967, the Cobra.",
-          "start": 422.75
+          "start": 423.15
         },
         {
           "id": "T84",
           "audio": "../../assets/audio/T84_narrator_b19_05.mp3",
           "text": "Quite a collection of silhouettes, isn't it?",
-          "start": 428.25
+          "start": 428.65
         },
         {
           "id": "T85",
           "audio": "../../assets/audio/T85_narrator_b20_01.mp3",
           "text": "And remember that bomber from the beginning?",
-          "start": 432.71
+          "start": 433.11
         },
         {
           "id": "T86",
           "audio": "../../assets/audio/T86_narrator_b20_02.mp3",
           "text": "The B-52 was originally built for nuclear deterrence.",
-          "start": 435.49
+          "start": 435.89
         },
         {
           "id": "T87",
           "audio": "../../assets/audio/T87_narrator_b20_03.mp3",
           "text": "In 1965, it took on a different role in conventional bombing over Southeast Asia.",
-          "start": 440.11
+          "start": 440.51
         },
         {
           "id": "T88",
           "audio": "../../assets/audio/T88_narrator_b20_04.mp3",
           "text": "North Vietnam also introduced the Soviet-designed S-75 air-defense system, known in the West as SAM-2.",
-          "start": 446.75
+          "start": 447.15
         },
         {
           "id": "T89",
           "audio": "../../assets/audio/T89_narrator_b20_05.mp3",
           "text": "The wider Cold War had become part of Vietnam's military history.",
-          "start": 455.05
+          "start": 455.45
         },
         {
           "id": "T90",
           "audio": "../../assets/audio/T90_narrator_b21_01.mp3",
           "text": "By December 1972, bombers and air defenses were central to the fighting over North Vietnam.",
-          "start": 460.24
+          "start": 460.64
         },
         {
           "id": "T91",
           "audio": "../../assets/audio/T91_narrator_b22_01.mp3",
           "text": "A design from the forties, a Vietnamese workshop in the sixties, and aircraft conceived for the nuclear age.",
-          "start": 476.64
+          "start": 477.04
         },
         {
           "id": "T92",
           "audio": "../../assets/audio/T92_narrator_b22_02.mp3",
           "text": "They all belong in the same history.",
-          "start": 484.22
+          "start": 484.62
         },
         {
           "id": "T93",
           "audio": "../../assets/audio/T93_narrator_b22_03.mp3",
           "text": "The Vietnam War never had just one generation of military equipment.",
-          "start": 487.72
+          "start": 488.12
         },
         {
           "id": "T94",
           "audio": "../../assets/audio/T94_narrator_b22_04.mp3",
           "text": "And once you notice that, those familiar old photographs start to look a little different.",
-          "start": 492.68
+          "start": 493.08
         },
         {
           "id": "T95",
           "audio": "../../assets/audio/T95_narrator_b23_01.mp3",
           "text": "From the weapons to the campaigns they shaped. Next in the series, we explore the Vietnam War through its major battles, its helicopters, and its armor.",
-          "start": 511.56
+          "start": 511.96
         }
       ]
     },
@@ -3052,7 +3055,7 @@
           "id": "bgm-open-rifles",
           "sound": "BGM-23",
           "start": 0.0,
-          "end": 120.37,
+          "end": 120.77,
           "below_voice_db": 13,
           "fade_in": 0.3,
           "fade_out": 0.6,
@@ -3061,8 +3064,8 @@
         {
           "id": "bgm-beyond",
           "sound": "BGM-24",
-          "start": 120.37,
-          "end": 183.33,
+          "start": 120.77,
+          "end": 183.73,
           "below_voice_db": 15,
           "fade_in": 0.4,
           "fade_out": 1.2,
@@ -3071,8 +3074,8 @@
         {
           "id": "bgm-mines",
           "sound": "BGM-10",
-          "start": 184.13,
-          "end": 206.32,
+          "start": 184.53,
+          "end": 206.72,
           "below_voice_db": 20,
           "fade_in": 0.4,
           "fade_out": 0.8,
@@ -3081,8 +3084,8 @@
         {
           "id": "bgm-k50m",
           "sound": "BGM-24",
-          "start": 207.72,
-          "end": 269.23,
+          "start": 208.12,
+          "end": 269.63,
           "below_voice_db": 15,
           "fade_in": 0.3,
           "fade_out": 1.0,
@@ -3091,8 +3094,8 @@
         {
           "id": "bgm-armor-arty",
           "sound": "BGM-25",
-          "start": 270.23,
-          "end": 359.85,
+          "start": 270.63,
+          "end": 360.25,
           "below_voice_db": 15,
           "fade_in": 0.4,
           "fade_out": 0.5,
@@ -3101,8 +3104,8 @@
         {
           "id": "bgm-bienhoa-m46",
           "sound": "BGM-25",
-          "start": 361.35,
-          "end": 407.17,
+          "start": 361.75,
+          "end": 407.57,
           "below_voice_db": 16,
           "fade_in": 0.8,
           "fade_out": 0.6,
@@ -3111,8 +3114,8 @@
         {
           "id": "bgm-sky",
           "sound": "BGM-26",
-          "start": 405.67,
-          "end": 476.34,
+          "start": 406.07,
+          "end": 476.74,
           "below_voice_db": 16,
           "fade_in": 1.0,
           "fade_out": 0.8,
@@ -3121,8 +3124,8 @@
         {
           "id": "bgm-finale",
           "sound": "BGM-23",
-          "start": 476.34,
-          "end": 500.56,
+          "start": 476.74,
+          "end": 500.96,
           "below_voice_db": 13,
           "fade_in": 0.4,
           "fade_out": 0.5,
@@ -3131,8 +3134,8 @@
         {
           "id": "bgm-end",
           "sound": "BGM-11",
-          "start": 500.56,
-          "end": 525.56,
+          "start": 500.96,
+          "end": 525.96,
           "below_voice_db": 15,
           "fade_in": 0.4,
           "fade_out": 4.2,
@@ -3171,50 +3174,50 @@
         {
           "id": "sfx-m79-tick",
           "sound": "SFX-04",
-          "start": 124.77,
+          "start": 125.17,
           "gain_db": -18
         },
         {
           "id": "sfx-coburg-breath",
           "sound": "SFX-48",
-          "start": 158.75,
+          "start": 159.15,
           "gain_db": -22
         },
         {
           "id": "sfx-k50m-card1",
           "sound": "SFX-51",
-          "start": 227.46,
+          "start": 227.86,
           "gain_db": -15
         },
         {
           "id": "sfx-k50m-card2",
           "sound": "SFX-28",
-          "start": 231.63,
+          "start": 232.03,
           "gain_db": -18
         },
         {
           "id": "sfx-k50m-dia",
           "sound": "SFX-28",
-          "start": 253.36,
+          "start": 253.76,
           "gain_db": -18
         },
         {
           "id": "sfx-bienhoa-breath",
           "sound": "SFX-48",
-          "start": 359.85,
+          "start": 360.25,
           "gain_db": -22
         },
         {
           "id": "sfx-end-sources",
           "sound": "SFX-05",
-          "start": 500.36,
+          "start": 500.76,
           "gain_db": -16
         },
         {
           "id": "sfx-sky-air-00",
           "sound": "SFX-52",
-          "start": 405.67,
-          "end": 420.17,
+          "start": 406.07,
+          "end": 420.57,
           "gain_db": -33,
           "fade_in": 0.4,
           "fade_out": 0.4
@@ -3222,8 +3225,8 @@
         {
           "id": "sfx-sky-air-01",
           "sound": "SFX-52",
-          "start": 420.17,
-          "end": 434.67,
+          "start": 420.57,
+          "end": 435.07,
           "gain_db": -33,
           "fade_in": 0.4,
           "fade_out": 0.4
@@ -3231,8 +3234,8 @@
         {
           "id": "sfx-sky-air-02",
           "sound": "SFX-52",
-          "start": 434.67,
-          "end": 449.17,
+          "start": 435.07,
+          "end": 449.57,
           "gain_db": -33,
           "fade_in": 0.4,
           "fade_out": 0.4
@@ -3240,8 +3243,8 @@
         {
           "id": "sfx-sky-air-03",
           "sound": "SFX-52",
-          "start": 449.17,
-          "end": 463.67,
+          "start": 449.57,
+          "end": 464.07,
           "gain_db": -33,
           "fade_in": 0.4,
           "fade_out": 0.4
@@ -3249,8 +3252,8 @@
         {
           "id": "sfx-sky-air-04",
           "sound": "SFX-52",
-          "start": 463.67,
-          "end": 476.34,
+          "start": 464.07,
+          "end": 476.74,
           "gain_db": -33,
           "fade_in": 0.4,
           "fade_out": 0.4
@@ -3504,7 +3507,7 @@
           "id": "room-tone-35",
           "sound": "SFX-25",
           "start": 525.0,
-          "end": 525.56,
+          "end": 525.96,
           "gain_db": -36
         }
       ]
