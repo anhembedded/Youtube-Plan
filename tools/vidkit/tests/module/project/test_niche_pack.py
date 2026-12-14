@@ -246,3 +246,23 @@ class TestPackValueChecks(unittest.TestCase):
         without_fit = lint_rules(NichePack("X", lint=LintSettings()), None)
         self.assertIn("LINT-FOOTAGE-FIT", [r.code for r in with_fit])
         self.assertNotIn("LINT-FOOTAGE-FIT", [r.code for r in without_fit])
+
+    def test_vk36_subtitles_portrait_loads_and_applies_only_to_portrait(self):
+        """VK-36, D-186: optional subtitles_portrait overrides subtitles for height > width compositions while preserving landscape subtitles."""
+        from types import SimpleNamespace
+        from vidkit.project.impl.project_scene_builder import ProjectSceneBuilder
+        with tempfile.TemporaryDirectory() as tmp:
+            pack_in(Path(tmp), "X", {"schema": 1, "subtitles": {"size": 34, "bottom": 0.89}, "subtitles_portrait": {"size": 76, "bottom": 0.675, "max_chars": 40}})
+            pack = JsonNichePackLoader(Path(tmp)).load("X")
+            self.assertEqual((pack.subtitles.size, pack.subtitles_portrait.size, pack.subtitles_portrait.max_chars), (34, 76, 40))
+        self.fails({"subtitles_portrait": {"bottom": 1.2}}, "bottom")
+        amn13 = JsonNichePackLoader(ROOT).load("AMN-13")
+        self.assertIsNotNone(amn13.subtitles_portrait)
+        self.assertEqual((amn13.subtitles_portrait.size, amn13.subtitles_portrait.bottom), (76, 0.675))
+        psb = ProjectSceneBuilder(None, None, None, None, None, None, None, amn13)
+        scene = SimpleNamespace(name="SC-1", subtitles=True, subtitle_override=None)
+        spec = SimpleNamespace(scenes=(scene,))
+        land = psb.subtitle_setup(spec, SimpleNamespace(width=1920, height=1080, lang="en", speech=True, folder=Path(".")))
+        port = psb.subtitle_setup(spec, SimpleNamespace(width=1080, height=1920, lang="en", speech=True, folder=Path(".")))
+        self.assertEqual(land[0][2:4], (34, 0.89))
+        self.assertEqual(port[0][2:4], (76, 0.675))

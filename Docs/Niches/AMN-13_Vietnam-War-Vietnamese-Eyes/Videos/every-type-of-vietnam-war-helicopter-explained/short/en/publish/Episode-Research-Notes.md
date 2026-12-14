@@ -24,9 +24,9 @@
 
 | Claim and timecode | Source type, link and locator | What it supports and what remains uncertain |
 | :--- | :--- | :--- |
-| **00:08–00:21 — `Dec 1961` Saigon arrival of two U.S. Army `H-21` companies** | Primary Army monograph (`CMH Pub 90-4`, pp. 13–14) & NARA `21 Feb 1963` flightline photo | Verifies two U.S. Army helicopter companies (`8th` and `57th`) disembarking with twin-rotor `H-21C Shawnee` helicopters in December `1961`. Onscreen attribution separates the `1963` archival photo date from the `1961` arrival event. |
-| **00:21–00:36 — Heavy piston engine struggle in tropical heat vs. lighter `UH-1` turbine** | Primary USMC & Army medical histories (`Marines and Helicopters`, ch. 2; `CMH Pub 90-28`, p. 68) | Verifies engine power loss in tropical heat and the turbine power-to-weight advantage. Does **not** attribute the curved fuselage shape to climate or claim heat was the sole factor in retirement. |
-| **00:36–00:51 — `June 1964` withdrawal from U.S. Army combat service** | Primary Army monograph (`CMH Pub 90-4`, p. 270) | Verifies withdrawal of U.S. Army `H-21` aircraft from Vietnam combat service by `27 June 1964`. Teaser bridge frames introduce `CH-47`, `AH-1G`, and `CH-54` covered in the full documentary. |
+| **00:08–00:22 — `Dec 1961` Saigon arrival of two U.S. Army `H-21` companies** | Primary Army monograph (`CMH Pub 90-4`, pp. 13–14) & NARA `21 Feb 1963` flightline photo | Verifies two U.S. Army helicopter companies (`8th` and `57th`) disembarking with twin-rotor `H-21C Shawnee` helicopters in December `1961`. Onscreen attribution separates the `1963` archival photo date from the `1961` arrival event. |
+| **00:22–00:35 — Heavy piston engine struggle in tropical heat vs. lighter `UH-1` turbine** | Primary USMC & Army medical histories (`Marines and Helicopters`, ch. 2; `CMH Pub 90-28`, p. 68) | Verifies engine power loss in tropical heat and the turbine power-to-weight advantage. Does **not** attribute the curved fuselage shape to climate or claim heat was the sole factor in retirement. |
+| **00:35–00:49 — `June 1964` withdrawal from U.S. Army combat service** | Primary Army monograph (`CMH Pub 90-4`, p. 270) | Verifies withdrawal of U.S. Army `H-21` aircraft from Vietnam combat service by `27 June 1964`. Teaser bridge frames introduce `CH-47`, `AH-1G`, and `CH-54` covered in the full documentary. |
 
 ## Evidence limitations
 

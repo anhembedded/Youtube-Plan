@@ -1,0 +1,755 @@
+{
+  "schema": "timeline/1",
+  "comment": "EP-03 Short 9:16 (VP-044_short_en): Before the Huey: Vietnam's Flying Banana. Natural Runtime synced to Chuck Miller v1.2 + Audition C [chuckles].",
+  "pictures": {
+    "VA-01": {
+      "file": "../../assets/images/VA-01_h21-shawnee-flightline-1963.jpg"
+    },
+    "VA-12": {
+      "file": "../../assets/images/VA-12_ah1g-cobra-camau-1971.jpg"
+    },
+    "VA-29": {
+      "file": "../../assets/images/VA-29_ch54-hill680-bare-spine-1968.jpg"
+    },
+    "VA-32": {
+      "file": "../../assets/images/VA-32_h21-inflight-banana-1963.jpg"
+    },
+    "PL-400": {
+      "file": "plates/PL-400_matte-dark-9x16.png"
+    },
+    "PL-401": {
+      "file": "plates/PL-401_va32-banana-canvas.png"
+    },
+    "PL-402": {
+      "file": "plates/PL-402_s01-chrome-mask.png"
+    },
+    "PL-403": {
+      "file": "plates/PL-403_s01-title-banana.png"
+    },
+    "PL-404": {
+      "file": "plates/PL-404_s01-subtitle-h21c.png"
+    },
+    "PL-405": {
+      "file": "plates/PL-405_s04-map-stage1.png"
+    },
+    "PL-406": {
+      "file": "plates/PL-406_s04-map-stage2-pin.png"
+    },
+    "PL-407": {
+      "file": "plates/PL-407_s04-map-stage3-cos.png"
+    },
+    "PL-408": {
+      "file": "plates/PL-408_s04-map-stage4-note.png"
+    },
+    "PL-409": {
+      "file": "plates/PL-409_s05-va01-canvas.png"
+    },
+    "PL-410": {
+      "file": "plates/PL-410_s05-chrome-mask.png"
+    },
+    "PL-411": {
+      "file": "plates/PL-411_s05-front-rotor.png"
+    },
+    "PL-412": {
+      "file": "plates/PL-412_s05-aft-rotor.png"
+    },
+    "PL-413": {
+      "file": "plates/PL-413_s06-va01-dark-bed.jpg"
+    },
+    "PL-414": {
+      "file": "plates/PL-414_s06-piston-type.png"
+    },
+    "PL-415": {
+      "file": "plates/PL-415_s07-chrome-mask.png"
+    },
+    "PL-416": {
+      "file": "plates/PL-416_s08-chrome-mask.png"
+    },
+    "PL-417": {
+      "file": "plates/PL-417_s09a-chrome-mask.png"
+    },
+    "PL-418": {
+      "file": "plates/PL-418_s09b-va12-canvas.png"
+    },
+    "PL-419": {
+      "file": "plates/PL-419_s09b-chrome-mask.png"
+    },
+    "PL-420": {
+      "file": "plates/PL-420_s09c-va29-canvas.png"
+    },
+    "PL-421": {
+      "file": "plates/PL-421_s09c-chrome-mask.png"
+    },
+    "PL-422": {
+      "file": "plates/PL-422_s10-endcard.png"
+    }
+  },
+  "clips": {
+    "VF-01": "../../assets/clips/VF-01_usmc_medina-rotor-hd-1967.mp4",
+    "VF-03": "../../assets/clips/VF-03_foulke1524_uh1-laikhe-takeoff.mp4",
+    "VF-04": "../../assets/clips/VF-04_arc31818_ch47-sling-1968.mp4"
+  },
+  "loudness": {
+    "lufs": -13.6,
+    "true_peak_db": -2.0
+  },
+  "tracks": [
+    {
+      "name": "Picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01",
+          "start": 0.0,
+          "end": 8.2,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-400",
+            "dz": 0.0,
+            "source": "Photo: U.S. Army 57th Helicopter Co. (Feb 1, 1963 \u00b7 Public domain)",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        },
+        {
+          "id": "S04",
+          "start": 8.2,
+          "end": 16.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-405",
+            "dz": 0.03,
+            "source": "Map: Natural Earth / U.S. Army CMH Pub 90-4 \u00b7 Illustrative",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.62
+            ]
+          }
+        },
+        {
+          "id": "S05",
+          "start": 16.3,
+          "end": 22.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-400",
+            "dz": 0.0,
+            "source": "Photo: SP5 C. E. Sparrow \u00b7 NARA 111-CCV-100-CC22653 (Feb 21, 1963 \u00b7 PD)",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        },
+        {
+          "id": "S06",
+          "start": 22.3,
+          "end": 29.1,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-413",
+            "dz": 0.04,
+            "source": "Background photo: NARA 111-CCV-100-CC22653 (Feb 1963) \u00b7 Text: HQ USMC Ch. 2",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        },
+        {
+          "id": "S07",
+          "start": 29.1,
+          "end": 35.1,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-400",
+            "dz": 0.0,
+            "source": "Footage: U.S. Army / DASPO (1040VI1524, Lai Khe \u00b7 Public domain)",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        },
+        {
+          "id": "S08",
+          "start": 35.1,
+          "end": 42.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-400",
+            "dz": 0.0,
+            "source": "Photo: NARA 111-CCV-100-CC22653 (Feb 21, 1963 \u00b7 Public domain)",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        },
+        {
+          "id": "S09a",
+          "start": 42.3,
+          "end": 44.5,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-400",
+            "dz": 0.0,
+            "source": "Footage: NARA ARC 31818 / 111-LC-52590 (Mar 1968 \u00b7 Public domain)",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        },
+        {
+          "id": "S09b",
+          "start": 44.5,
+          "end": 46.7,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-400",
+            "dz": 0.0,
+            "source": "Photo: SP5 Austin / NARA (Ca Mau, July 1971 \u00b7 Public domain)",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        },
+        {
+          "id": "S09c",
+          "start": 46.7,
+          "end": 48.9,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-400",
+            "dz": 0.0,
+            "source": "Photo: U.S. Army (Hill 680, Vietnam \u00b7 Public domain)",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        },
+        {
+          "id": "S10",
+          "start": 48.9,
+          "end": 52.7,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-400",
+            "dz": 0.0,
+            "source": "Footage: US National Archives 127-R-4819 (CC BY 3.0)",
+            "source_y": 0.12,
+            "source_column": [
+              0.04,
+              0.9
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Compositing",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "ov-s01-va32",
+          "start": 0.0,
+          "end": 8.2,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-401",
+            "dz": 0,
+            "transparent": true,
+            "source": "none",
+            "keys": [
+              {
+                "t": 0.0,
+                "x": -22,
+                "y": 162,
+                "scale": 1.72,
+                "opacity": 1.0
+              },
+              {
+                "t": 4.8,
+                "x": 0,
+                "y": 0,
+                "scale": 1.0,
+                "opacity": 1.0,
+                "ease": "out_cubic"
+              },
+              {
+                "t": 8.2,
+                "x": 0,
+                "y": 0,
+                "scale": 1.01,
+                "opacity": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "ov-s01-chrome",
+          "start": 0.0,
+          "end": 8.2,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-402",
+            "dz": 0,
+            "transparent": true,
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s01-title",
+          "start": 2.6,
+          "end": 8.2,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-403",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s01-sub",
+          "start": 3.6,
+          "end": 8.2,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-404",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s04-st2",
+          "start": 9.95,
+          "end": 16.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-406",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s04-st3",
+          "start": 11.75,
+          "end": 16.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-407",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s04-st4",
+          "start": 13.55,
+          "end": 16.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-408",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s05-va01",
+          "start": 16.3,
+          "end": 22.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-409",
+            "dz": 0,
+            "transparent": true,
+            "source": "none",
+            "keys": [
+              {
+                "t": 0.0,
+                "x": 0,
+                "y": 0,
+                "scale": 1.0,
+                "opacity": 1.0
+              },
+              {
+                "t": 6.0,
+                "x": 0,
+                "y": -6,
+                "scale": 1.035,
+                "opacity": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "ov-s05-chrome",
+          "start": 16.3,
+          "end": 22.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-410",
+            "dz": 0,
+            "transparent": true,
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s05-front-rotor",
+          "start": 17.5,
+          "end": 22.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-411",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s05-aft-rotor",
+          "start": 19.1,
+          "end": 22.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-412",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s06-type",
+          "start": 22.3,
+          "end": 29.1,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-414",
+            "dz": 0,
+            "transparent": true,
+            "enter": "fade",
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s07-vf03",
+          "start": 29.1,
+          "end": 35.1,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-03",
+            "from": 0.5,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.1625,
+              1.0,
+              0.5375
+            ],
+            "border": false,
+            "fade": [
+              0.15,
+              0.15
+            ]
+          }
+        },
+        {
+          "id": "ov-s07-chrome",
+          "start": 29.1,
+          "end": 35.1,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-415",
+            "dz": 0,
+            "transparent": true,
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s08-va01",
+          "start": 35.1,
+          "end": 42.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-409",
+            "dz": 0,
+            "transparent": true,
+            "source": "none",
+            "keys": [
+              {
+                "t": 0.0,
+                "x": 0,
+                "y": 0,
+                "scale": 1.0,
+                "opacity": 1.0
+              },
+              {
+                "t": 7.2,
+                "x": 0,
+                "y": -8,
+                "scale": 1.05,
+                "opacity": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "ov-s08-chrome",
+          "start": 35.1,
+          "end": 42.3,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-416",
+            "dz": 0,
+            "transparent": true,
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s09a-vf04",
+          "start": 42.3,
+          "end": 44.5,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-04",
+            "from": 0.5,
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.1625,
+              1.0,
+              0.584375
+            ],
+            "border": false
+          }
+        },
+        {
+          "id": "ov-s09a-chrome",
+          "start": 42.3,
+          "end": 44.5,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-417",
+            "dz": 0,
+            "transparent": true,
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s09b-va12",
+          "start": 44.5,
+          "end": 46.7,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-418",
+            "dz": 0,
+            "transparent": true,
+            "source": "none",
+            "keys": [
+              {
+                "t": 0.0,
+                "x": 0,
+                "y": 0,
+                "scale": 1.0,
+                "opacity": 1.0
+              },
+              {
+                "t": 2.2,
+                "x": 0,
+                "y": -8,
+                "scale": 1.08,
+                "opacity": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "ov-s09b-chrome",
+          "start": 44.5,
+          "end": 46.7,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-419",
+            "dz": 0,
+            "transparent": true,
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s09c-va29",
+          "start": 46.7,
+          "end": 48.9,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-420",
+            "dz": 0,
+            "transparent": true,
+            "source": "none",
+            "keys": [
+              {
+                "t": 0.0,
+                "x": 0,
+                "y": -6,
+                "scale": 1.07,
+                "opacity": 1.0
+              },
+              {
+                "t": 2.2,
+                "x": 0,
+                "y": 0,
+                "scale": 1.0,
+                "opacity": 1.0
+              }
+            ]
+          }
+        },
+        {
+          "id": "ov-s09c-chrome",
+          "start": 46.7,
+          "end": 48.9,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-421",
+            "dz": 0,
+            "transparent": true,
+            "source": "none"
+          }
+        },
+        {
+          "id": "ov-s10-vf01",
+          "start": 48.9,
+          "end": 52.7,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "VF-01",
+            "from": 1.0,
+            "crop": [
+              0.125,
+              0.0,
+              0.875,
+              1.0
+            ],
+            "fit": "contain",
+            "rect": [
+              0.0,
+              0.22,
+              1.0,
+              0.68
+            ],
+            "border": false,
+            "fade": [
+              0.2,
+              0.3
+            ]
+          }
+        },
+        {
+          "id": "ov-s10-endcard",
+          "start": 48.9,
+          "end": 52.7,
+          "layer": {
+            "fx": "FX-01",
+            "picture": "PL-422",
+            "dz": 0,
+            "transparent": true,
+            "source": "none"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Narration",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01",
+          "audio": "../../assets/audio/audition_c/Short_T01_audition_chuckles.mp3",
+          "text": "Meet the Flying Banana, an early American troop transport in Vietnam... and yes, the nickname makes perfect sense.",
+          "start": 0.3
+        },
+        {
+          "id": "T02",
+          "audio": "../../assets/audio/short/T02_narrator_december_nineteen_sixtyone_htwentyone.mp3",
+          "text": "In December 1961, H-21 Shawnees arrived in Saigon with two American Army helicopter companies.",
+          "start": 8.45
+        },
+        {
+          "id": "T03",
+          "audio": "../../assets/audio/short/T03_narrator_notice_that_curved_body.mp3",
+          "text": "Notice that curved body and those two enormous rotors, one at each end.",
+          "start": 16.55
+        },
+        {
+          "id": "T04",
+          "audio": "../../assets/audio/short/T04_narrator_but_beneath_that_unusual.mp3",
+          "text": "But beneath that unusual shape was a heavy piston engine that struggled in Vietnam's tropical heat.",
+          "start": 22.55
+        },
+        {
+          "id": "T05",
+          "audio": "../../assets/audio/short/T05_narrator_the_hueys_lighter_turbine.mp3",
+          "text": "The Huey's lighter turbine offered more power for its weight, a real advantage in that heat.",
+          "start": 29.35
+        },
+        {
+          "id": "T06",
+          "audio": "../../assets/audio/short/T06_narrator_june_nineteen_sixtyfour_the.mp3",
+          "text": "By June 1964, the American Army had withdrawn the H-21 from combat in Vietnam.",
+          "start": 35.35
+        },
+        {
+          "id": "T07",
+          "audio": "../../assets/audio/short/T07_narrator_the_bananas_chapter_was.mp3",
+          "text": "The Banana's chapter was over, but Vietnam's helicopter story was just getting started.",
+          "start": 42.55
+        }
+      ]
+    },
+    {
+      "name": "Score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "bgm-main",
+          "sound": "BGM-23",
+          "start": 0.0,
+          "end": 52.7,
+          "below_voice_db": 12.5,
+          "fade_in": 0.3,
+          "fade_out": 2.8,
+          "loop": false
+        }
+      ]
+    },
+    {
+      "name": "Spot Effects",
+      "kind": "sfx",
+      "clips": []
+    }
+  ]
+}

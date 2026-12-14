@@ -1,80 +1,73 @@
-# Gói Xuất bản Video (Publishing Package)
+# Gói Xuất bản Video (Publishing Package — Short 9:16)
 
-- **Video:** Every Type of Vietnam War Helicopter Explained (`every-type-of-vietnam-war-helicopter-explained`)
-- **Định dạng:** Bản ngắn Shorts/Reels (9:16) (Bản dài 16:9 / Bản ngắn 9:16)
-- **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
-- **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày chuẩn bị:** 2026-12-12
+- **Video:** Before the Huey: Vietnam's Flying Banana *(phễu dẫn sang bản dài `The Helicopters of the Vietnam War Explained`, slug `every-type-of-vietnam-war-helicopter-explained`)*
+- **Định dạng:** Bản ngắn Shorts/Reels (`9:16` · `1080×1920`, `52.70 s` Natural Runtime)
+- **Ngôn ngữ:** Tiếng Anh (`English`)
+- **Ngách:** `AMN-13_Vietnam-War-Vietnamese-Eyes` (*Where They Stood: Vietnam War*)
+- **Ngày chuẩn bị:** 2026-12-14
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
+- **Truy vết nội bộ (không đưa vào khối copy-paste):** `PACKAGING-LOCKED` kế thừa từ [`short/03_DIRECTOR_BLUEPRINT.md`](../../03_DIRECTOR_BLUEPRINT.md) Module 2 ([`SRC-607`](../../../../../Sources.md), [`SRC-609`](../../../../../Sources.md)), bằng chứng `F-01..F-03`, `I-01` ([`02_SOURCE_DOSSIER.md`](../../../02_SOURCE_DOSSIER.md)), bản dựng `VP-044_short_en`.
 
 ---
 
-## 1. Tiêu đề Video (Title Candidates — Kế thừa `PACKAGING-LOCKED` từ `03` & `01_EDITORIAL_DIRECTION.md` §3 `RULE-08-PACKAGING-CONTINUITY`)
+## 1. Tiêu đề Video (Title Candidates — Kế thừa `PACKAGING-LOCKED`, `<= 55` ký tự)
 
-> Quy chuẩn bắt buộc: Kế thừa lời hứa nội dung đã khóa (`PACKAGING-LOCKED`, cho phép tinh chỉnh câu chữ/bố cục kiểu `Marketing-only` hoặc thử A/B mà không đổi lời hứa nội dung). Nên ưu tiên ngắn gọn (`<= 55` ký tự cho Shorts tránh cắt chữ trên điện thoại; `< 60` ký tự cho 16:9), ngoại lệ có lý do nếu tăng độ rõ/chính xác; **không** dùng khuôn AI (`A, B, and C: Inside...`, `What X Reveals Beyond Y`, gạch dài `—` hoặc dấu hai chấm nặng nề), **không** nhầm nhân quả hay nâng khống danh từ ngoài hồ sơ nguồn, và tránh từ mượn/đơn vị lạ với khán giả mục tiêu.
-
-- **Lựa chọn 1 (Ưu tiên — Bám `Narrative Engine` / Câu hỏi tự nhiên):** [Tiêu đề gọn, ưu tiên `<= 55` ký tự, đánh đúng Hook của video]
-- **Lựa chọn 2 (Khí chất / Tương phản vật chất):** [Phương án ngắn gọn, giàu sức gợi, không sáo rỗng AI]
-- **Lựa chọn 3 (Khoảng trống lịch sử / Di sản):** [Phương án ngắn giàu cảm xúc dựa trên khoảng trống bằng chứng]
+- **Lựa chọn 1 (Ưu tiên — Bám Hook & Packaging đã khóa, `40` ký tự):** `Before the Huey: Vietnam's Flying Banana`
+- **Lựa chọn 2 (Câu hỏi tò mò về hình dáng, `47` ký tự):** `Why Early Vietnam Helicopters Bent Like Bananas`
+- **Lựa chọn 3 (Điểm neo niên đại `1961`, `42` ký tự):** `Why This 1961 Chopper Looked Like a Banana`
 
 ---
 
-## 2. Phần Mô tả Video (Video Description)
-
-> Kiểm tra chính tả/ngữ pháp tự nhiên (*a/an*, cấu trúc câu không chắp vá kiểu AI), và **xóa toàn bộ mã hệ thống nội bộ (`[SRC-nnn]`, `H-01`, `VD-nn`) khỏi các khối ```text``` dùng để copy-paste công khai** (giữ mã truy vết ở phần ghi chú nội bộ phía trên). Nếu quy chuẩn ngách có hồ sơ nguồn công khai, thêm mục **Sources & Research** với link đã kiểm URL sống.
+## 2. Phần Mô tả Video (Video Description — Đã xóa 100% mã nội bộ)
 
 ```text
-[Đoạn văn ngắn 2-3 câu khơi gợi nội dung và đặt câu hỏi mở cho người xem]
+Long before the UH-1 Huey defined the look of the Vietnam War, the first U.S. Army helicopter companies in Saigon flew a curved, twin-rotor piston transport nicknamed the "Flying Banana." Why did it arrive first in December 1961—and why had the U.S. Army withdrawn it from Vietnam combat by June 1964?
+
+Watch the full documentary on our channel: The Helicopters of the Vietnam War Explained.
 
 ---
-📌 Nguồn tư liệu & Tham khảo:
-- [Tên tài liệu / Văn bản lưu trữ / Tác giả, năm]
-- [Cơ quan lưu trữ / Thư viện / Viện nghiên cứu]
+Sources & Archival Credits:
+- Lt. Gen. John J. Tolson, Vietnam Studies: Airmobility, 1961–1971 (U.S. Army CMH Pub 90-4, pp. 13–14, 270)
+- LtCol. William R. Fails (USMC), Marines and Helicopters, 1962–1973 (HQ USMC, ch. 2, pp. 28–34)
+- Peter Dorland & James Nanney, Dust Off: Army Aeromedical Evacuation in Vietnam (CMH Pub 90-28-1, p. 68)
+- Still photography: U.S. Army 57th Helicopter Co. (Feb 1, 1963), SP5 Charles E. Sparrow / NARA 111-CCV-100-CC22653 (Feb 21, 1963), SP5 Austin / NARA (Ca Mau, 1971), U.S. Army (Hill 680) — Public Domain
+- Archival footage: U.S. Army / DASPO (1040VI1524, Lai Khe), NARA ARC 31818 / 111-LC-52590 (Public Domain); US National Archives 127-R-4819 (CC BY 3.0)
 
----
-⏳ Các mốc thời gian (Timestamps - dành cho bản dài 16:9):
-0:00 - Mở đầu: Đặt câu hỏi mở
-1:30 - Hành trình lần theo dấu vết
-3:45 - Bước ngoặt / Cơ chế cốt lõi
-6:30 - Bằng chứng & Giải mã
-8:00 - Lắng đọng & Dư ba
+Full source notes: see Episode Research Notes on the channel repository.
+Disclosure: Narrated with AI voice synthesis and illustrated with an editorial deployment map clearly labeled separate from archival photographs.
 
----
-#TênNgách #PhimTaiLieu #ChuDe #KhoaHocLichSu
+#VietnamWar #MilitaryHistory #AviationHistory #WhereTheyStood #HistoryShorts
 ```
 
 ---
 
-## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment theo D-053)
+## 3. Bình luận Ghim Nguồn Tư liệu (Pinned Comment theo D-053 — Đã xóa 100% mã nội bộ)
 
 ```text
-📌 DANH MỤC NGUỒN TÀI LIỆU & KIỂM CHỨNG CỦA TẬP PHIM:
-1. [Tên tài liệu / Văn bản lưu trữ sơ cấp] - [Cơ quan / Lưu trữ quốc gia]
-2. [Công trình nghiên cứu thứ cấp] - [Tác giả, Năm xuất bản]
-3. [Ảnh tư liệu / Bản đồ / Đoạn phim] - Giấy phép: Public Domain / CC0 / Fair Use
+Primary sources & archival credits for this short:
+1. Lt. Gen. John J. Tolson, Vietnam Studies: Airmobility, 1961–1971 (U.S. Army Center of Military History, CMH Pub 90-4) — Dec 11, 1961 Saigon arrival & June 27, 1964 Army withdrawal
+2. LtCol. William R. Fails, Marines and Helicopters, 1962–1973 (HQ USMC) & CMH Pub 90-28-1 — tropical heat limits on early piston engines vs. UH-1 turbine power-to-weight
+3. Archival images & film: U.S. Army / NARA (111-CCV-100-CC22653, ARC 31818, DASPO 1040VI1524 — Public Domain) and US National Archives 127-R-4819 (CC BY 3.0)
 
-👉 Bạn suy nghĩ gì về câu chuyện này? Hãy để lại ý kiến dưới phần bình luận!
+Notice the twin-rotor silhouette at the start before the full frame reveals both rotors—the H-21 flightline photo in this clip is from Feb 1963, shown separately from the Dec 1961 arrival record.
 ```
 
 ---
 
 ## 4. Thẻ Từ khóa (Tags / Hashtags)
-`[Từ khóa 1]`, `[Từ khóa 2]`, `[Từ khóa 3]`, `[Từ khóa 4]`, `[Từ khóa 5]`
+`Vietnam War helicopters`, `H-21 Shawnee`, `Flying Banana helicopter`, `UH-1 Huey`, `Where They Stood`, `Vietnam War documentary`, `military aviation history`
 
 ---
 
-## 5. Ý tưởng Hình ảnh Đại diện (Thumbnail & Cover Concept)
+## 5. Hình ảnh Đại diện (`9:16` Cover) & Cài đặt Nền tảng
+- **Cover dọc (`9:16` Shorts / Reels):** [`photo-set/cover_9x16.jpg`](photo-set/cover_9x16.jpg) — xuất trực tiếp từ khung `t = 8.00 s` của bản dựng chính thức `VP-044_short_en` (trọn cảnh `S01` chiếc `H-21C` lộ hai cánh quạt song song, rõ chữ trên vùng an toàn `9:16`).
+- **Nền tảng phát hành (`Platform-Settings.md`):**
+  1. **YouTube Shorts** (`Private` -> kiểm HD + copyright + track phụ đề -> `Public`, danh mục `Education`, chọn *Altered or synthetic content* theo minh bạch giọng đọc AI & bản đồ biên tập).
+  2. **Facebook Reels** (cross-post nguyên file theo D-012/D-046, giữ sạch phụ đề cháy sẵn trên hình ở vùng an toàn `y <= 1301 px`).
 
-- **Đối với bản dài (16:9):** `photo-set/thumbnail_16x9.jpg`
-  - Yếu tố thị giác chính: [Chân dung nhân vật hoặc chi tiết cốt lõi trong không gian tương phản cao]
-  - Chữ trên ảnh bìa (Text on Thumbnail - tối đa 3-4 từ): [CÂU CHỐT TÒ MÒ]
-- **Đối với bản ngắn (9:16 Shorts / Reels):** `photo-set/cover_9x16.jpg`
-  - Khung hình mở đầu bắt mắt, nằm trọn trong vùng an toàn (Vertical Safe Zone)
+---
 
-## 6. CTA và màn hình kết
-
-- **Hành động / lý do:** [Theo blueprint và storyboard; hoặc ghi chủ ý không CTA].
-- **Thẻ nguồn chọn lọc (nếu áp dụng):** [Nguồn, mốc và dòng dẫn sang mô tả].
-- **Trong video:** [Chữ, lời đọc nếu có, vị trí sau câu kết, thời lượng thực và nhạc].
-- **Khi đăng:** [Nền tảng, phần tử tương tác, vị trí và thời gian; ghi không áp dụng nếu không dùng]. Chữ trong video không tự trở thành nút có thể nhấp.
-- **Kiểm tra:** [Không che lời kết, ghi công hay phụ đề; xem màn hình cuối trên thiết bị; sau đăng đọc chỉ số phù hợp nếu có].
+## 6. CTA và Màn hình kết (`S10`, `48.90–52.70 s`)
+- **Hành động / lý do:** Cầu nối phễu `D-088` dẫn sang bản dài **`The Helicopters of the Vietnam War Explained`**; chỉ đặt đúng `1` CTA duy nhất tại đuôi tĩnh `S10` (`Watch next on Where They Stood`, không chèn lời đọc quảng cáo).
+- **Thẻ nguồn:** Hiện đầy đủ `Footage: US National Archives 127-R-4819 (CC BY 3.0)` + `Sources: U.S. Army CMH Pub 90-4 & 90-28 · HQ USMC · NARA 127-R-4819 (CC BY 3.0) · 111-CCV-100-CC22653`.
+- **Khi đăng YouTube Shorts:** Gắn nút **Related Video** trỏ thẳng về bản dài `The Helicopters of the Vietnam War Explained` sau khi bản dài được Owner xuất bản công khai.
