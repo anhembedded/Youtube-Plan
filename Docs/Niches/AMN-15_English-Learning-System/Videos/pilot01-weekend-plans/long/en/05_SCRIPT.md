@@ -15,6 +15,27 @@
 
 ---
 
+## 0. Chỉ mục lời thoại của bản v2.37
+
+Dùng [bản đồ bảy chương](../04_STORY_ARCHITECTURE.md) để tra mốc. Các bảng 4 Phase phía dưới giữ nguyên lịch sử bản viết. Đối chiếu lời thoại bản đang review theo các nguồn sản xuất dưới đây. Các nguồn là cue văn bản và take dựng, chưa chứng nhận transcript khớp từng chữ trên MP4.
+
+| Phần | Nguồn lời và cue của bản đang review |
+| :--- | :--- |
+| Comic Experience | [Hook v2.20](../../owner-review/dynamic-motion-comic/preparation/timeline.hook-v220.json), [Opening v2.35](../../owner-review/dynamic-motion-comic/preparation/timeline.opening-v235.json) và [Director's Cut FP01–FP60, Leo, ORI](timeline.candidate-v224.json). Hai lời ở quán thay bằng take Mark v2.37 bên dưới. |
+| The Corner Notebook | [20 pickup Jessica và Mark](../../owner-review/notebook-v232/ELEVENLABS.md) và [cue trích dẫn, ví dụ, chốt cách dùng](../../owner-review/notebook-v232/notebook-cues.json). |
+| Comic Recall / Your Turn | [Cue hỏi, giữ nhịp và đáp mẫu](timeline.candidate-v224.json). Mốc chương thực tế theo `04` §0. |
+| Story Replay | [Nguồn REPLAY-01 Jessica](05b_VOICE_PRODUCTION.md#8-pickup-v225--lời-dẫn-story-replay) mở lượt nghe lại. Cùng lời thoại trong truyện, kể cả hai pickup Mark v2.37. |
+| Your Takeaways | [Cue Summary / chốt](timeline.candidate-v224.json) và [khung thực tế](../../owner-review/qg7-v237/frames/S27_725_takeaways.jpg). Sự hiện diện và mốc phát của ORI-06 cần đối chiếu trực tiếp trên MP4. |
+| Gemma’s Signature Outro | [Toàn bộ cue OUT-01..05 và lời](timeline.outro-v235.json), [SRT dùng khi dựng outro](../../owner-review/signature-outro/outro-dialogue-voice.srt). “See you.” dùng file B ở v2.37. |
+
+| Take Cap | Lời trong v2.37 | Mốc đầu take |
+| :--- | :--- | :--- |
+| FP03 thay bằng B | Your usual. | 01:26,39 / 09:41,02 |
+| FP08 thay bằng B | Sorry again about last night. So, what did you end up doing? | 01:27,85 / 09:42,48 |
+| OUT-05-C thay bằng B | See you. | 12:46,51 |
+
+[Mốc đo và liên kết đến ba MP3](../../owner-review/cap-voice-v237/README.md).
+
 ## 1. Nhật ký Ba Lượt Viết & Kiểm soát `D-160` (`AA-22`, `AA-23`)
 - **Pass A (Draft):** Dựng trọn `8` beats `B01..B08` theo `04 v1.1` (*Method B*: kỳ vọng → vỡ kèo → đêm thư giãn → café → triển lãm đóng cửa → chợ nghệ thuật → callback `CK-05` → `7.0s` POV Transfer).
 - **Pass B (Linguistic & Visual Semantics):** Neo rõ `CK-01..CK-05` qua hành động & hệ quả (`F-01..F-05`, `I-01`, `SF-01`, `SF-02`). Không có mưa ở `B02`, không nhồi cả 5 cụm vào `B06`, câu đáp mẫu `B08` do **Cap (`Mark`)** đọc để phân biệt với lời mời của **Gemma (`Jessica`)**.

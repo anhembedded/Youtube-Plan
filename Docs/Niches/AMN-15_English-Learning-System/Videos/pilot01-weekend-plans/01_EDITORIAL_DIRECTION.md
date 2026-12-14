@@ -1,5 +1,8 @@
 # 01 — Định hướng Biên tập (Editorial Direction)
 
+> **Bản review hiện hành (2026-12-14).** [v2.37](owner-review/qg7-v237/review.html) là bản Long EN 12:55,5 có bảy chương. Mức 4–5 phút trong hồ sơ dưới đây là định mức của phương án ban đầu. Mở rộng format đang chờ đối chiếu [addendum đạo diễn](long/03_DIRECTOR_BLUEPRINT.md) trước quyết định phát hành.
+
+
 <!-- SCHEMA: EDITORIAL_DIRECTION_V4 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, NICHE_NAME, DATE, STATUS -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)

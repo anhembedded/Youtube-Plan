@@ -2426,3 +2426,42 @@ Mở rộng để nhận trục gương, cắt vào hình phản chiếu khi cô
 Giữ giấy và chữ hiện tại, đi từ câu trong truyện sang hai tình huống, cho xem nguyên nhân hoặc lựa chọn trước câu thoại rồi chốt cách dùng. [Blocking có nhịp và brief ảnh](../owner-review/notebook-v232/README.md). Mỗi ví dụ là một cảnh minh họa riêng, có vùng dành cho chữ và đạo cụ không bị che. Thay đúng chapter sau khi nhận đủ take và artwork.
 
 **Animation Notebook.** Cho ảnh truyện mở trong khung giấy, tình huống đi từ kế hoạch qua mũi tên đến phần thay đổi, câu thoại xuất hiện theo nhịp của người nói. Giữ vị trí chữ trong khoảng đọc. Phần chốt nhắc lại hai ngữ cảnh theo nhịp nét gạch và thẻ. [Bản thử có chuyển động](../owner-review/notebook-v232/notebook-v232-motion.mp4).
+
+## Bản dựng v2.37 · Bảng kiểm 30 khung theo bảy chương
+
+[Mốc chương](04_STORY_ARCHITECTURE.md) là mốc của MP4 đang review. [Trang review](../owner-review/qg7-v237/review.html) và [contact sheet](../owner-review/qg7-v237/contact-sheet-v237.jpg) đối chiếu thiết kế với hình đã dựng. Mã S01–S30 trong bảng dưới là mã **khung lấy mẫu của trang review**, không thay ID shot lịch sử. Cảnh Python thay ở 00:35,800–00:37,900 và 08:50,400–08:52,500, đối chiếu [recipe v2.36](../owner-review/cap-code-v236/README.md).
+
+| Khung | Mốc lấy mẫu | Chương | Hình |
+| :--- | :--- | :--- | :--- |
+| S01 | 00:00,0 | Comic Experience | [opening street](../owner-review/qg7-v237/frames/S01_000_opening-street.jpg) |
+| S02 | 00:07,0 | Comic Experience | [outfit](../owner-review/qg7-v237/frames/S02_007_outfit.jpg) |
+| S03 | 00:12,0 | Comic Experience | [accessories](../owner-review/qg7-v237/frames/S03_012_accessories.jpg) |
+| S04 | 00:17,0 | Comic Experience | [perfume](../owner-review/qg7-v237/frames/S04_017_perfume.jpg) |
+| S05 | 00:29,0 | Comic Experience | [ping](../owner-review/qg7-v237/frames/S05_029_ping.jpg) |
+| S06 | 00:35,0 | Comic Experience | [cap python](../owner-review/qg7-v237/frames/S06_035_cap-python.jpg) |
+| S07 | 00:41,0 | Comic Experience | [cap call](../owner-review/qg7-v237/frames/S07_041_cap-call.jpg) |
+| S08 | 00:46,0 | Comic Experience | [s04 door](../owner-review/qg7-v237/frames/S08_046_s04-door.jpg) |
+| S09 | 00:55,0 | Comic Experience | [s04 ramen](../owner-review/qg7-v237/frames/S09_055_s04-ramen.jpg) |
+| S10 | 01:04,0 | Comic Experience | [s04 laugh](../owner-review/qg7-v237/frames/S10_064_s04-laugh.jpg) |
+| S11 | 01:11,0 | Comic Experience | [dawn](../owner-review/qg7-v237/frames/S11_071_dawn.jpg) |
+| S12 | 01:18,0 | Comic Experience | [cafe leo](../owner-review/qg7-v237/frames/S12_078_cafe-leo.jpg) |
+| S13 | 01:26,0 | Comic Experience | [cafe usual](../owner-review/qg7-v237/frames/S13_086_cafe-usual.jpg) |
+| S14 | 01:29,0 | Comic Experience | [cafe endup](../owner-review/qg7-v237/frames/S14_089_cafe-endup.jpg) |
+| S15 | 01:50,0 | Comic Experience | [checklist](../owner-review/qg7-v237/frames/S15_110_checklist.jpg) |
+| S16 | 02:22,0 | Comic Experience | [gallery closed](../owner-review/qg7-v237/frames/S16_142_gallery-closed.jpg) |
+| S17 | 02:45,0 | Comic Experience | [market](../owner-review/qg7-v237/frames/S17_165_market.jpg) |
+| S18 | 03:30,0 | Comic Experience | [callback](../owner-review/qg7-v237/frames/S18_210_callback.jpg) |
+| S19 | 03:50,0 | The Corner Notebook | [notebook open](../owner-review/qg7-v237/frames/S19_230_notebook-open.jpg) |
+| S20 | 04:50,0 | The Corner Notebook | [notebook n3](../owner-review/qg7-v237/frames/S20_290_notebook-n3.jpg) |
+| S21 | 06:25,0 | Comic Recall | [recall q](../owner-review/qg7-v237/frames/S21_385_recall-q.jpg) |
+| S22 | 06:33,0 | Comic Recall | [recall a](../owner-review/qg7-v237/frames/S22_393_recall-a.jpg) |
+| S23 | 07:45,0 | Your Turn | [your turn](../owner-review/qg7-v237/frames/S23_465_your-turn.jpg) |
+| S24 | 08:10,0 | Story Replay | [replay open](../owner-review/qg7-v237/frames/S24_490_replay-open.jpg) |
+| S25 | 08:50,0 | Story Replay | [replay python](../owner-review/qg7-v237/frames/S25_530_replay-python.jpg) |
+| S26 | 09:42,0 | Story Replay | [replay cap](../owner-review/qg7-v237/frames/S26_582_replay-cap.jpg) |
+| S27 | 12:05,0 | Your Takeaways | [takeaways](../owner-review/qg7-v237/frames/S27_725_takeaways.jpg) |
+| S28 | 12:36,0 | Gemma's Signature Outro | [outro booklet](../owner-review/qg7-v237/frames/S28_756_outro-booklet.jpg) |
+| S29 | 12:46,0 | Gemma's Signature Outro | [outro seeyou](../owner-review/qg7-v237/frames/S29_766_outro-seeyou.jpg) |
+| S30 | 12:51,0 | Gemma's Signature Outro | [endscreen](../owner-review/qg7-v237/frames/S30_771_endscreen.jpg) |
+
+`craft_signals.py` cần bảng shot theo schema riêng để đo một cửa sổ đầy đủ. Bảng trên là chỉ mục cho kiểm tra thủ công, không diễn giải 30 ảnh đại diện thành toàn bộ shot của v2.37. Hạng mục `TPL-06` chạm mép trên tại S27 vẫn là việc sửa hình ở bản phát hành.

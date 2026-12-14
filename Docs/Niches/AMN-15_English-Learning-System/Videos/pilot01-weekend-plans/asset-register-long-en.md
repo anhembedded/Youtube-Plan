@@ -232,11 +232,11 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-314 | `assets/images/final-pacing/dynamic-editing/VA-314_cap-ice.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
 | VA-315 | `assets/images/final-pacing/dynamic-editing/VA-315_gemma-idea.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
 | VA-316 | `assets/images/final-pacing/dynamic-editing/VA-316_cap-fair.jpg` | Pilot 01 artwork, deterministic crop where applicable | In-house, preview | 2026-12-09 |
-| VA-317 | `assets/audio/sfx/dynamic-editing/VA-317_amb1-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
-| VA-318 | `assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
-| VA-319 | `assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
-| VA-320 | `assets/audio/sfx/dynamic-editing/VA-320_market-reveal-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
-| VA-321 | `assets/audio/sfx/dynamic-editing/VA-321_s05-street-bed-bed.mp3` | Extended loop from registered Pilot 01 sound effects | In-house, preview | 2026-12-09 |
+| VA-317 | `assets/audio/sfx/dynamic-editing/VA-317_amb1-bed.mp3` | Loop nguồn `assets/audio/sfx/SFX-04_rain-window_take2.mp3` (đối chiếu sóng 0.99967; xem 06b) | Derived from registered project source | 2026-12-09 |
+| VA-318 | `assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3` | Loop nguồn `assets/audio/sfx/SFX-05_cafe-ambience_take2.mp3` (đối chiếu sóng 0.99990; xem 06b) | Derived from registered project source | 2026-12-09 |
+| VA-319 | `assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3` | Loop nguồn `assets/audio/sfx/SFX-06_street-market_take2.mp3` (đối chiếu sóng 0.99950; xem 06b) | Derived from registered project source | 2026-12-09 |
+| VA-320 | `assets/audio/sfx/dynamic-editing/VA-320_market-reveal-bed.mp3` | Loop nguồn `assets/audio/sfx/SFX-06_street-market_take1.mp3` (đối chiếu sóng 0.99899; xem 06b) | Derived from registered project source | 2026-12-09 |
+| VA-321 | `assets/audio/sfx/dynamic-editing/VA-321_s05-street-bed-bed.mp3` | Loop nguồn `assets/audio/sfx/opening-city-atmosphere.mp3` (đối chiếu sóng 0.99890; xem 06b) | Derived from registered project source | 2026-12-09 |
 | VA-322 | `assets/images/final-pacing/dynamic-editing/VA-322_tr20-market-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |
 | VA-323 | `assets/images/final-pacing/dynamic-editing/VA-323_tr21-grip-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |
 | VA-324 | `assets/images/final-pacing/dynamic-editing/VA-324_tr22-mug-down-registered.png` | Deterministic inset placement from registered Pilot 01 images | In-house, preview | 2026-12-09 |
@@ -296,7 +296,7 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-760 | `assets/audio/sfx/v223/VA-760_foley-s04-ramen-packet-tear.mp3` | Owner ElevenLabs Sound Effects export; S04 ramen packet seam | In-house candidate | 2026-12-10 |
 | VA-761 | `assets/audio/sfx/v223/VA-761_foley-s04-kettle-pour.mp3` | Owner ElevenLabs Sound Effects export; S04 kettle into ceramic bowl | In-house candidate | 2026-12-10 |
 | VA-762 | `assets/audio/sfx/v223/VA-762_foley-s04-remote-click.mp3` | Owner ElevenLabs Sound Effects export; S04 remote button | In-house candidate | 2026-12-10 |
-| VA-763 | `assets/audio/music/VA-763_Kitchen_To_Sofa.mp3` | Owner music export; S04 MUS-03 audition | In-house candidate | 2026-12-10 |
+| VA-763 | `assets/audio/music/VA-763_Kitchen_To_Sofa.mp3` | Owner music export; S04 MUS-03 audition; sản phẩm phát sinh đo được trong v2.37 | Chờ chứng từ nguồn/gói quyền dùng | 2026-12-10 |
 | VA-764 | `assets/images/s04-v223/VA-764_s04-page-packet.png` | First S04 panel revealed, VA-758 | In-house candidate | 2026-12-10 |
 | VA-765 | `assets/images/s04-v223/VA-765_s04-page-water.png` | First two S04 panels revealed, VA-758 | In-house candidate | 2026-12-10 |
 | VA-766 | `assets/audio/sfx/v223/VA-766_s04-remote-click-trim.mp3` | Isolated transient from VA-762 | In-house candidate | 2026-12-10 |
@@ -435,3 +435,21 @@ The licence "In-house" means made by the owner for this project; the generator p
 | VA-875 | `assets/images/art-style-v235/gemma-6.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
 | VA-876 | `assets/images/art-style-v235/gemma-3.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
 | VA-877 | `assets/images/art-style-v235/gemma-7.png` | ImageGen, BP-14 and full Gemma character packet. v2.35 revision. | In-house review | 2026-12-13 |
+
+## Bổ sung truy nguồn v2.37 (2026-12-14)
+
+| ID | Asset | Source | Rights | Date |
+| :--- | :--- | :--- | :--- | :--- |
+| VA-119 | Foley `assets/audio/sfx/opening-city-atmosphere.mp3` | Owner-delivered ElevenLabs Sound Effects, source `Quiet_neighborhood_s_#2-1796572876773.mp3` | Project production | 2026-12-06 |
+| VA-120 | Foley `assets/audio/sfx/opening-bathroom-door.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_close,_light_int_#2-1796572904775.mp3` | Project production | 2026-12-06 |
+| VA-121 | Foley `assets/audio/sfx/opening-hanger-lift.mp3` | Owner-delivered ElevenLabs Sound Effects, source `A_single_clothes_han_#4-1796572933223.mp3` | Project production | 2026-12-06 |
+| VA-124 | Foley `assets/audio/sfx/opening-star-tap.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_barely_audible_s_#3-1796573008744.mp3` | Project production | 2026-12-06 |
+| VA-125 | Foley `assets/audio/sfx/opening-lipstick-bag.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_lipstick_tube_li_#2-1796573031316.mp3` | Project production | 2026-12-06 |
+| VA-127 | Foley `assets/audio/sfx/opening-perfume-first.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_short_fine-mist__#1-1796573064235.mp3` | Project production | 2026-12-06 |
+| VA-128 | Foley `assets/audio/sfx/opening-perfume-second.mp3` | Owner-delivered ElevenLabs Sound Effects, source `One_stronger_fine-mi_#4-1796573078180.mp3` | Project production | 2026-12-06 |
+| VA-878 | `owner-review/cap-code-v236/cap-python-error.png` | ImageGen theo khung tham chiếu Owner chọn, quyết định ghép 2026-12-14 | Project illustration | 2026-12-14 |
+| VA-879 | `owner-review/cap-voice-v237/your-usual-B.mp3` | ElevenLabs MCP, Mark v4, Owner chọn take B | Project voice | 2026-12-14 |
+| VA-880 | `owner-review/cap-voice-v237/end-up-B.mp3` | ElevenLabs MCP, Mark v4, Owner chọn take B | Project voice | 2026-12-14 |
+| VA-881 | `owner-review/cap-voice-v237/see-you-B.mp3` | ElevenLabs MCP, Mark v4, Owner chọn take B | Project voice | 2026-12-14 |
+
+Mã trong kho dùng chung được định danh bằng cả đường dẫn. `shared:SFX-02` là `SFX-02_chime-spotlight.mp3`; `local:SFX-02` là `assets/audio/sfx/SFX-02_phone-ping.mp3`. `shared:SFX-25`, `shared:SFX-28`, `shared:SFX-47` và các take phân biệt theo [sổ kho SFX](../../../../Resources/Audio/SFX/README.md). `SFX-28_paper-rustle.mp3` vào Notebook theo [recipe](owner-review/notebook-v232/add_note_transition_sound.py). Các nguồn chưa đủ bằng chứng theo [06b](long/06b_AUDIO_DESIGN.md#11-đối-chiếu-âm-thanh-v237).

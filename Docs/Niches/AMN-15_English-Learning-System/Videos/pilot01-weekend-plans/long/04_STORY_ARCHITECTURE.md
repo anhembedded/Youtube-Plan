@@ -13,6 +13,22 @@
 
 ---
 
+## 0. Bản đồ cấu trúc thực tế v2.37 · 2026-12-14
+
+Bản duyệt Long EN 1920×1080, 30 fps, 23.265 frame, 775,50 giây. Mốc dưới đây đọc trực tiếp từ chapter của MP4 v2.37, đối chiếu [trang review](../owner-review/qg7-v237/review.html) và [số đo](../owner-review/cap-voice-v237/measurements.json). Các bảng v1.4 bên dưới là hồ sơ của bản thiết kế 4 Phase, với ước tính cũ 150–220 giây.
+
+| Chương | Nhãn trong MP4 | Cửa sổ bản dựng | Giây | Chức năng |
+| :--- | :--- | :--- | ---: | :--- |
+| 1 | Comic Experience | 00:00,0–03:46,5 | 226.5 | Truyện Gemma và Cap. Học năm cụm trong ngữ cảnh, có bubble. Leo (Archel) chào ở quán. |
+| 2 | The Corner Notebook | 03:46,5–06:21,5 | 155.0 | Năm Note. Mỗi Note mở lại câu truyện và có hai ví dụ cùng câu chốt. |
+| 3 | Comic Recall | 06:21,5–07:35,8 | 74.3 | Gợi nhớ trước khi hiện đáp án. |
+| 4 | Your Turn | 07:35,8–08:05,1 | 29.3 | Giữ khoảng để người xem tự trả lời trước khi nghe mẫu. |
+| 5 | Story Replay | 08:05,1–12:01,1 | 236.0 | Lời mời của Jessica, sau đó xem lại cùng truyện với track bubble tắt. Truyện bắt đầu ở 08:14,6. |
+| 6 | Your Takeaways | 12:01,1–12:31,3 | 30.2 | Trang tóm tắt năm cụm mục tiêu và nhịp chuyển sang outro. |
+| 7 | Gemma's Signature Outro | 12:31,3–12:55,5 | 24.2 | Gemma giới thiệu Notebook, hai nhân vật chào. End Screen 7 s từ 12:48,5. |
+
+Giọng nhân vật trong bản duyệt gồm Jessica (Gemma), Mark (Cap) và Archel (Leo), đối chiếu [hồ sơ giọng](en/05b_VOICE_PRODUCTION.md) và [nguồn Notebook](../owner-review/notebook-v232/ELEVENLABS.md). Bảng ghi cấu trúc đã dựng. Phần mở rộng bảy chương và vai Leo cần quyết định HG-1 theo [QG-7](07_REVIEW_REPORT.md). Thời lượng cột cuối là cửa sổ chương, gồm cả nghỉ và hình, chưa phải số giây thoại.
+
 ## 1. So sánh Phương án Cấu trúc & Bản đồ Phân đoạn Tổng thể (Sequence Map)
 
 ### 1.1. Ý đồ biên tập (Editorial Intent)

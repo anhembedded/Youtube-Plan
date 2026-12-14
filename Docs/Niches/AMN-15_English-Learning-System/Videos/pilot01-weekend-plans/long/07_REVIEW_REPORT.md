@@ -11,9 +11,22 @@
 - **Ngày lập:** 2026-12-14
 - **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 3.0` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, 03 v1.0 + HG-1, 04 v1.4, 05 v2.3, 05b v2.23/v2.32, 06 v2.24, 06b v2.4, v2.37 MP4` · `LAST_VALIDATED: 2026-12-14`
 - **Cổng chất lượng:** `QG-7` (tái kiểm định trên `v2.37` theo chỉ đạo Owner `"OK ruif, ra tiền kì đi."`, trước khi trình 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟡 REVISE *(đã xác minh `100%` tệp âm thanh thực dùng trong `v2.37` là ElevenLabs tự tạo/kho dự án sạch bản quyền, nhưng còn `2` lỗi `Major` về đồng bộ hồ sơ: `ERR-L01` doc-sync `02`/`06b`/`asset-register` & `ERR-L04` đồng bộ `04–06` theo bản `7` chương `775,5 s` của `v2.37`; kèm `2` lỗi `Minor`: `ERR-L05`, `ERR-L06`)*
+- **Kết luận:** 🟡 REVISE *(đã bổ sung bằng chứng sửa ERR-L01 / ERR-L04 và phân biệt mã SFX ở ERR-L06. Chờ khóa nguồn VA-763, phần mix ENV06-B còn lại và đối chiếu toàn bộ lời thoại trước tái kiểm. ERR-L05 chờ sửa hình)*
 
 ---
+
+
+## Sửa sau phản biện v3.0 · 2026-12-14
+
+Đợt này cập nhật hồ sơ trên đúng MP4 v2.37. Các trạng thái bên dưới là tự kiểm của người sửa, chờ phản biện độc lập xác nhận. Kết luận QG-7 tiếp tục REVISE.
+
+| Mã | Việc đã sửa và bằng chứng | Việc còn mở |
+| :--- | :--- | :--- |
+| ERR-L01 | [02](../02_SOURCE_DOSSIER.md) phân biệt phạm vi Long 4-Phase và v2.37. [06b](06b_AUDIO_DESIGN.md#11-đối-chiếu-âm-thanh-v237) kiểm kê opening, Foley, nhạc, nguồn dùng chung; so sóng truy VA-317..321; [register](../asset-register-long-en.md) bổ sung file mở đầu, ảnh Cap Python và ba take B. | VA-763 còn thiếu chứng từ nguồn/quyền. Đã khớp hai stem BGM-01 và VA-321 của ENV06-B; còn thiếu xác minh phần mix còn lại. Kết quả mới xác nhận các đoạn này có trong mix v2.37, nên chưa thể dùng nhận định “100% đã khóa nguồn” trong lượt v3.0 làm căn cứ đóng lỗi. |
+| ERR-L04 | [01](../01_EDITORIAL_DIRECTION.md) và [03](03_DIRECTOR_BLUEPRINT.md) ghi bản mở rộng; [04](04_STORY_ARCHITECTURE.md) có mốc và thời lượng bảy chương từ ffprobe; [05](en/05_SCRIPT.md) có chỉ mục lời theo chương và ba câu Cap; [05b](en/05b_VOICE_PRODUCTION.md) ghi prompt chính thức của ba take B; [06](06_VISUAL_STORYBOARD.md) có chỉ mục 30 frame v2.37. | Xác minh khớp nguyên văn toàn bộ audio ↔ cue theo AA-22 và cửa sổ thoại theo AA-23; Owner chốt phạm vi mở rộng ở HG-1. |
+| ERR-L05 | Đã gắn đúng khung S27 và việc sửa header TPL-06 trong [06](06_VISUAL_STORYBOARD.md). | Còn sửa ở bản dựng phát hành và kiểm lại mép chữ. |
+| ERR-L06 | [06b](06b_AUDIO_DESIGN.md#11-đối-chiếu-âm-thanh-v237) và register phân biệt SFX-02 cục bộ/kho chung. Bảng ở [06](06_VISUAL_STORYBOARD.md) định danh khung theo chapter cho kiểm thủ công. | Chưa có bảng shot đủ trường cho craft_signals; không lấy bảng ảnh mẫu làm kết quả chạy công cụ. |
+
 
 ## 0. Kết quả Sàng lọc Cơ học Trước Phản biện (Mechanical Screening Summary)
 

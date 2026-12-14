@@ -8,7 +8,7 @@
 - **Hồ sơ Định mức Nghiên cứu (`ACTIVE_RESEARCH_PROFILE`):** `DUAL-SPLIT` (`LONG-FIT` `~4–5 phút` + `1` Short `~25–35s` trích thử; `Research Budget <= 0.5 giờ`)
 - **Quản lý phiên bản & Hợp đồng Bàn giao Tầng 1 (`Versioning & Upstream Sync`):**
   - `ARTIFACT_VERSION:` `1.0` · `UPSTREAM_VERSIONS:` `01_EDITORIAL_DIRECTION v1.0` · `LAST_VALIDATED:` `2026-12-03`
-  - `PACKAGING_STATUS:` `PACKAGING-EVIDENCE-COMPATIBLE` · `QG1_CONDITIONS_RESOLVED:` `Partial — từ điển EN-EN CK-01..CK-05 đã xác minh (5/5); danh sách SFX CC0 đang ở trạng thái lead Freesound CC0 chờ tải file thật trước HG-2`
+  - `PACKAGING_STATUS:` `PACKAGING-EVIDENCE-COMPATIBLE` · `QG1_CONDITIONS_RESOLVED:` `Partial — từ điển EN-EN CK-01..CK-05 đã xác minh (5/5); Freesound CC0 là đầu mối từng cân nhắc. Bản v2.37 dùng âm thanh dự án; còn thiếu chứng từ VA-763 và danh mục stem ENV06-B trước HG-2`
   - `LEVEL_REVISION_LOG:` `Không có`
 - **Cổng chất lượng:** `QG-2`
 - **Trạng thái:** 🟡 CONDITIONAL PASS <!-- ENUM: "🟡 Draft", "PASS", "CONDITIONAL PASS", "REVISE", "HOLD", "PIVOT", "REJECT" -->
@@ -26,7 +26,7 @@
 | `SRC-554` | `PRE-SRC-02` | Kiểm thử nội bộ | AMN-15, *[S1_voice-and-linguistic-qa.md](../../Research/S1_voice-and-linguistic-qa.md)* | `2026-12-02` | `VERIFIED FOR CLAIM` — tài liệu nội bộ kho | Xác nhận owner nghe đạt giọng `Jessica + Mark` Khối B; chưa kiểm `A38` trên người học thật |
 | `SRC-555` | `PRE-SRC-03` | Benchmark kỹ thuật | AMN-15, *[S2_cvls-coffee-spill-spike.md](../../Research/S2_cvls-coffee-spill-spike.md)* | `2026-12-03` | `VERIFIED FOR CLAIM` — tài liệu nội bộ kho | Đo thật `45.57 ms/khung` CPU (`1080p`), `~0.98 giờ / 15s` trên `vidkit.comic` |
 | `SRC-556` | — | Từ điển chuẩn (Thứ cấp tham chiếu) | Cambridge University Press, *Cambridge Dictionary* (`take a rain check`, `play it by ear`, `come up / something came up`, `end up`, `chill`) | `2026-12-03` | `PERMALINK LOCKED` — `dictionary.cambridge.org` (tra trực tiếp `2026-12-03`) | Rất cao & độc lập hoàn toàn với `SRC-553..003`; xác minh nghĩa chuẩn, collocation và sắc thái trang trọng/thân mật |
-| `SRC-557` | — | Kho âm thanh mở | Freesound.org, *Bộ lọc giấy phép CC0 (Creative Commons 0)* cho `coffee shop ambience`, `rain thunder`, `footsteps`, `phone notification` | `2026-12-03` | `DISCOVERED` — `freesound.org` (chờ tải file `.wav/.ogg` cụ thể trước `HG-2`) | Chỉ là đầu mối tìm kiếm (`DISCOVERED`); từng tệp SFX tải về phải ghi URL + tác giả + xác nhận nhãn `CC0` mới được tính `🟢 CLEARED` |
+| `SRC-557` | — | Kho âm thanh mở | Freesound.org, *Bộ lọc giấy phép CC0 (Creative Commons 0)* cho `coffee shop ambience`, `rain thunder`, `footsteps`, `phone notification` | `2026-12-03` | `DISCOVERED` — `freesound.org` (đầu mối của kế hoạch ban đầu; chưa ghi nhận dùng trong v2.37) | Chỉ là đầu mối tìm kiếm (`DISCOVERED`); từng tệp SFX tải về phải ghi URL + tác giả + xác nhận nhãn `CC0` mới được tính `🟢 CLEARED` |
 
 ---
 
@@ -77,11 +77,11 @@
 - [x] `[QG2-CRIT-2]` (`[RULE-02-UNCERTAINTY]`, `[RULE-02-MULTI-SOURCE-BALANCE]`): Tách rõ nguồn độc lập `SRC-556` (*Cambridge Dictionary*) khỏi tài liệu nội bộ `SRC-553..003`; ghi rõ khoảng trống `U-01` (`A38`).
 - [x] `[QG2-CRIT-3]` (`[RULE-02-LOCAL-STORE]`): `SRC-553..004` đã xác minh trực tiếp; `SRC-557` (`Freesound CC0`) ghi đúng trạng thái `DISCOVERED`, không giả mạo `VERIFIED`.
 - [x] `[QG2-CRIT-4]` (`[RULE-02-STORYTELLING-FUEL]`): Đã gắn `Spoken Alias` (`≤ 5 từ`) cho `I-01` và điền Sub-table 2.1 (`SF-01`, `SF-02`).
-- [x] `[QG2-CRIT-5]` (`[RULE-02-RIGHTS-GATE]`, `[RULE-02-VISUAL-CLASSES]`): Phân tách rõ `VA-01..03` (`🟢 CLEARED`) và `VA-04` (`🔴 UNVERIFIED` chờ khóa file `CC0` trước `HG-2`).
+- [ ] `[QG2-CRIT-5]` (`[RULE-02-RIGHTS-GATE]`, `[RULE-02-VISUAL-CLASSES]`): VA-04 trong bảng §3 đánh giá bộ Long 4-Phase. Với v2.37, [kiểm kê âm thanh](long/06b_AUDIO_DESIGN.md#11-đối-chiếu-âm-thanh-v237) đã khóa nguồn các loop và take mới; VA-763 và các stem ENV06-B còn mở.
 - [x] `[QG2-CRIT-6]` (`[RULE-02-REVERSE-SYNC]`, `[RULE-02-SEPARATION]`): Ánh xạ đủ `PRE-SRC-01..03 -> SRC-553..003`; `PACKAGING-EVIDENCE-COMPATIBLE`; không viết lời thoại/shot list ở Layer 2.
 - [x] `[QG2-CRIT-7]` (`Niche-Specific Handoff Binding`): Đã đáp ứng `QA-1` (`S-1` tra từ điển Anh–Anh `CK-01..CK-05`).
 
 ### Phán quyết Cổng `QG-2` (`QG-2` Gate Verdict & Condition Register)
 - **Trạng thái cổng `QG-2`:** `CONDITIONAL PASS`
 - **Điều kiện còn mở *(không chặn Layer 3 Blueprint `HG-1`, nhưng CẤM qua `HG-2` khi chưa đóng)*:**
-  - *Hạng mục chưa đóng:* Khóa danh sách tệp Foley SFX & BGM `CC0` cụ thể (`VA-04`, `SRC-557`) kèm URL, tên tác giả và giấy phép `CC0` đã kiểm trực tiếp (hoặc tự tổng hợp sạch `100%`). · *Tầng chịu trách nhiệm:* `Layer 6` (Audio Design) trước `HG-2`. · *Bằng chứng/hành động cần có:* Cập nhật `VA-04` thành `🟢 CLEARED` trong `02_SOURCE_DOSSIER.md` và `06b_AUDIO_DESIGN.md`. · *Ngưỡng đạt:* `0` file âm thanh không rõ giấy phép. · *Hướng xử lý nếu không đạt:* Hỏi Owner (`Tier C`) nếu cần mua gói âm thanh thương mại.
+  - *Hạng mục chưa đóng cho v2.37:* Xác nhận nguồn và quyền dùng VA-763, truy danh mục stem ENV06-B hoặc thay bằng âm thanh đã kiểm rồi phúc kiểm bản xuất. [Đối chiếu](long/06b_AUDIO_DESIGN.md#11-đối-chiếu-âm-thanh-v237). `SRC-557` giữ lịch sử đầu mối nguồn.

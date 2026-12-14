@@ -25,7 +25,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟡 REVISE (`v2.0` 2026-12-03: đóng `ERR-S02..03`, còn `ERR-S01` `VA-04`) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
-| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 + Addendum 2026-12-03) | 🟡 `v1.2` (`4` Phases, chờ đồng bộ `7` chương) | 🟡 `v2.3` (cần đồng bộ `v2.37`) | 🟡 [v2.24](long/06_VISUAL_STORYBOARD.md), đã dựng `v2.37` (`775,5 s`) | 🟡 REVISE (`v3.0` 2026-12-14 trên `v2.37`: âm thanh sạch `100%`, còn `ERR-L01` doc-sync & `ERR-L04` đồng bộ `04–06b`) | ⚪ Pending | 🟡 `v2.37` (`12:55,5`, `d5ea61181eb2`) | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 HG-1 cho thiết kế gốc · 🟡 Addendum bảy chương chờ chốt | 🟡 [Mốc thực tế v2.37](long/04_STORY_ARCHITECTURE.md) | 🟡 [Chỉ mục thoại và take v2.37](long/en/05_SCRIPT.md) · chờ khớp toàn bộ cue | 🟡 [Bản review v2.37](owner-review/qg7-v237/review.html) | 🟡 [REVISE](long/07_REVIEW_REPORT.md) · hồ sơ đã cập nhật; quyền VA-763 / stem ENV06-B và đối chiếu thoại còn mở | ⚪ Pending | 🟡 `v2.37` (12:55,5, `d5ea61181eb2`) | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
 
 ---

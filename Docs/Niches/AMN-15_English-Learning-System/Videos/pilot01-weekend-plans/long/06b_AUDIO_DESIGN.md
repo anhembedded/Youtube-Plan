@@ -27,6 +27,24 @@
 Warm cheerful indie acoustic guitar and gentle marimba outro jingle for a friendly cozy urban comedy series, bright uplifting chord progression with soft vinyl warmth and playful relaxed vibe, clean loop-friendly finish, zero vocals, zero heavy drums
 ```
 
+
+### 1.1 Đối chiếu âm thanh v2.37
+
+Dùng [bản đồ bảy chương](04_STORY_ARCHITECTURE.md) làm mốc thay cho bản 4 Phase khi review v2.37. [Sổ asset](../asset-register-long-en.md) có định danh từng tệp; [recipe bản nền](../owner-review/native-v234/render_native.py) lấy luồng AAC từ v2.33, và [recipe v2.37](../owner-review/cap-voice-v237/rebuild_voice.py) thay ba take Cap ở năm vị trí sau khi ghép v2.35.
+
+| Nguồn | Bằng chứng triển khai | Trạng thái hồ sơ |
+| :--- | :--- | :--- |
+| `local:SFX-01..07`, BGM-01, AUD-END | Bảng §1 ghi nguồn Owner tạo bằng ElevenLabs. `local:SFX-02` là ping điện thoại. | Có nguồn dự án. |
+| `shared:SFX-02/25/28/47` | [Kho dự án](../../../../../Resources/Audio/SFX/README.md), định danh theo tên tệp. `shared:SFX-02` là chime; `shared:SFX-28` vào Notebook theo recipe. | Có nguồn kho dự án. |
+| VA-119..128 | Tệp opening và tên export gốc đối chiếu [sổ VP-026](en/produce/VP-026_opening-directors-cut/asset-register.md). Hai take xịt cuối là VA-127/128. `opening-perfume-spritz.mp3` có trong manifest mở đầu cũ; không dùng sự có mặt trong manifest cũ làm bằng chứng cho bản hiện tại. | Có nguồn cho VA-119..128. |
+| VA-317..321 | So cửa sổ 0,8 s đã lọc trên các loop với nhóm nguồn Pilot và kho SFX, lấy đỉnh tương quan chuẩn hóa theo độ trễ. Các khớp: VA-317 → local:SFX-04 take2 (0,99967), VA-318 → local:SFX-05 take2 (0,99990), VA-319 → local:SFX-06 take2 (0,99950), VA-320 → local:SFX-06 take1 (0,99899), VA-321 → VA-119 (0,99890). | Đã truy ngược nguồn các đoạn kiểm và cập nhật sổ. |
+| VA-760–762 / VA-766 | Foley S04, export ElevenLabs. VA-766 là transient cắt từ VA-762. [Timeline S04](en/timeline.candidate-v224.json). | Có nguồn dự án. |
+| VA-763 (MUS-03 Kitchen To Sofa) | `timeline.candidate-v224.json` có cue nhạc. Hai cửa sổ 1 s ở giây 4 và 10 của tệp nguồn khớp với v2.37 tại 60,8687 và 66,8688 s (0,77535 và 0,62307), cùng độ trễ. Tệp MP3 chỉ ghi encoder Lavf. | **Mở.** Cần xác nhận dịch vụ tạo, export gốc hoặc quyền dùng. |
+| ENV06-B (phố → gallery) | [Clip nguồn](../owner-review/pacing-pass/environment-v2.15/ENV06-B-v215-travel-grid-gallery.mp4) có phố/nhạc ghép sẵn theo ENV-TR-06. Cửa sổ 1 s từ 2,4 và 3,2 s của clip khớp tại 134,5995 và 135,3995 s trong v2.37 (0,99440 và 0,99385). | **Mở một phần.** BGM-01 khớp ở 2,4 / 3,2 / 3,7 / 4,2 s của clip (0,9747 / 0,9629 / 0,9603 / 0,8748), cùng độ trễ 1,984 s; VA-321 khớp ở đầu arrival 4,984 / 5,4 s (0,9991 / 0,9800), cùng độ trễ 4,484 s. Đã xác nhận hai stem này. Còn chờ manifest hoặc đối chiếu phần mix còn lại. |
+| VA-879..881 | [Ba take Cap B](../owner-review/cap-voice-v237/README.md), Mark Eleven v4. | Có nguồn dự án. |
+
+Phép khớp là bằng chứng dùng lại tín hiệu ở cửa sổ đã kiểm, không tự cấp quyền cho tệp. Điều kiện VA-04 cho v2.37 còn mở ở VA-763 và stem ENV06-B. Không trộn hai định danh `local:SFX-02` và `shared:SFX-02` khi báo lỗi.
+
 ## 2. Bản đồ Khoảng lặng & Nhạc nền Thực tế (*Silence & Bed Map* — `timeline.json` v2 `218.80 s`)
 1. **`0.0 - 3.6 s` (`V00`, Opening):** Chỉ dùng `OPEN_JINGLE` (`AUD-END`, `fade_out 0.8s`), không chèn tiếng bước chân `SFX-01`.
 2. **`3.6 - 9.1 s` (`V01–V02`, `B01`):** `M1` (`BGM-01`, `fade_in 0.4s`) đi cùng `FX1` (`SFX-01` tại `3.6s`), ngắt `M1` tại `6.348s`. Clip ping `FX2` bắt đầu `6.448s`; `M2` và `T01b` cùng bắt đầu `6.948s`.
