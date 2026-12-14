@@ -253,3 +253,7 @@ Tiếng chạm sao vào 00:27,2 cùng dấu mực. Tiếng dây túi vào 00:29,
 Giữ ORI-01 và năm trích đoạn. Ví dụ mới dùng Jessica hoặc Mark theo vai, có khoảng nhìn tình huống trước khi câu đầu vào. Jessica chốt trong một nhịp riêng. [Cue, file và mốc tạm](../owner-review/notebook-v232/README.md). Chờ take thật để khóa BGM và mức duck, giữ đủ nhịp đọc.
 
 **Cue chuyển Note.** Dùng một đoạn tiếng giấy SFX-28 khoảng 0,45 s để báo sang cụm mới ở Note 02–05. Canh từ mốc mở Note lấy theo timeline có thoại, để đuôi giấy dứt trước câu trích. Giữ hai ví dụ cùng Note liền mạch. [Bản nghe và số đo](../owner-review/notebook-v232/README.md#cue-báo-sang-cụm-mới).
+
+## Mix thử v2.39
+
+Hai lượt S04 dùng mix tái xuất VP-032 với BGM-01 tại MUS03, khôi phục tiếng cười Jessica tại 01:04,430 và 09:19,030. Hai lượt ENV06-B dùng BGM-01 và VA-321 thay âm thanh nhúng trong vùng đã khớp 2,7 s. ORI-06 Jessica vào Takeaways. [Nguồn, các cửa sổ thay và giới hạn kiểm](../owner-review/qg7-audio-revision/README.md#bản-duyệt-v239--2026-12-14).

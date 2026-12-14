@@ -4,7 +4,10 @@
 - **Định dạng:** Bản dài tài liệu (16:9) (Bản dài 16:9 / Bản ngắn 9:16)
 - **Ngôn ngữ:** Tiếng Anh (English) (Tiếng Anh / Tiếng Việt)
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày chuẩn bị:** 2026-12-03
+- **Ngày chuẩn bị:** 2026-12-14
+- **Trạng thái:** Bản nháp. [Copy YouTube với bảy chapter v2.39](YouTube-copy-draft.md) và [ba thumbnail ở kích thước nhỏ](../../../owner-review/qg7-audio-revision/thumbnail-draft-phone-size.jpg).
+- **Notebook:** [PDF cục bộ cho bản nháp](../../../owner-review/epic042e/pilot-plates/booklet/booklet.pdf). Còn cần URL công khai đã xác nhận để dùng cho bình luận ghim.
+- **File tham chiếu hiện tại:** [MP4 v2.39 và bằng chứng trước nghiệm thu](../../../owner-review/qg7-audio-revision/v239-review-evidence.json). Chốt file gói đăng sau QG-7 và HG-2. HG-3 chờ bản khóa và kiểm trên điện thoại.
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Nghiệm thu Xuất bản)**
 
 ---

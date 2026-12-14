@@ -318,3 +318,7 @@ Giữ Jessica/Gemma, Mark/Cap và Archel/Leo của bản v2.36 ngoài các cửa
 | `see-you-B.mp3` | [casually] See you. | OUT-05-C ở Signature Outro |
 
 Các chương, thoại và mốc của bản review tra ở [04](../04_STORY_ARCHITECTURE.md) và [05 §0](05_SCRIPT.md). Mục §7 phía trên giữ prompt cũ để truy nguồn của OUT-05-C v2.35.
+
+## ORI-06 trong bản duyệt v2.39
+
+Dùng [take Jessica](../../owner-review/qg7-audio-revision/ORI-06_jessica_candidate.mp3) ở 12:01,400–12:08,760. Sau khi file thoại hết, Summary còn nguyên tới ít nhất 12:31,400 (22,64 s). [Số đo thời gian](../../owner-review/qg7-audio-revision/v239-review-evidence.json).

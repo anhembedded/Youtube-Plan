@@ -1,6 +1,6 @@
 # Bản nháp nội dung đăng YouTube · Pilot 01
 
-Nguồn nội dung là [bản duyệt 12:55,5](../../../owner-review/qg7-v237/review.html) và [lời hứa đã khóa](../../../01_EDITORIAL_DIRECTION.md). Đây là bản nháp để chuẩn bị, chờ bản phát hành và các cổng duyệt. Chương cần đo lại nếu sửa thời lượng.
+Mốc chapter lấy từ [bản duyệt v2.39 dài 13:03,5](../../../owner-review/qg7-audio-revision/v239-review-evidence.json) và [lời hứa đã khóa](../../../01_EDITORIAL_DIRECTION.md). Đây là bản nháp để chuẩn bị, chờ bản phát hành và các cổng duyệt. Chương cần đo lại nếu sửa thời lượng.
 
 ## Tiêu đề
 
@@ -21,7 +21,7 @@ Start with the comic, practice with The Corner Notebook, and replay the story wi
 7:35 Your Turn
 8:05 Story Replay
 12:01 Your Takeaways
-12:31 Gemma’s Signature Outro
+12:39 Gemma’s Signature Outro
 
 This is an original fictional story. The illustrations were created with AI assistance.
 Narration: AI voice.
@@ -32,6 +32,8 @@ Narration: AI voice.
 ## Bình luận ghim
 
 ```text
+Download your free Corner Notebook: [insert verified public Notebook URL]
+
 A friend texts, “Something came up. Can we take a rain check?” What would you reply? Try one natural sentence in English.
 
 For the meanings and usage of the expressions in this episode, see Cambridge Dictionary: https://dictionary.cambridge.org/

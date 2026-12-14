@@ -16,6 +16,19 @@
 ---
 
 
+## Tái kiểm độc lập v2.39 · 2026-12-14
+
+Lượt kiểm riêng về ngữ cảnh, dùng cùng model. Mở đúng MP4 v2.39 và xác minh SHA, giải mã toàn bộ. Trạng thái **🟡 REVISE**. [Bằng chứng và giới hạn](../owner-review/qg7-audio-revision/README.md#bản-duyệt-v239--2026-12-14).
+
+| Mã | Kết quả kiểm | Trạng thái |
+| :--- | :--- | :--- |
+| ERR-L01 | Hai vùng S04 thay theo mix tái xuất, hai vùng gallery dùng BGM-01 và VA-321. Đối chiếu độc lập VA-763 ở bốn cửa sổ mỗi lượt cho thấy các điểm mạnh cũ r ≈ 0,62–0,78 giảm xuống độ lớn r ≤ 0,145 ở bản mới. Đối chiếu độc lập cả hai đoạn gallery mới khớp hai stem ở r = 0,99525 và 0,99506. Cần xác minh phần âm thanh ngoài vùng thay và nghe mối nối. [Số đo và SHA](../owner-review/qg7-audio-revision/v239-review-evidence.json). | Open |
+| ERR-L04 | ORI-06 khớp file Jessica ở 12:01,400 (r = 0,99863), giữ ít nhất 22,64 s đọc Summary. Đã đo bảy chương và dời outro đến 12:39,300. Rà ASR toàn tập đã tìm được lệch Note 02 tại 04:24: ô trích thiếu “on tonight”. [Đối chiếu câu và khung](../owner-review/qg7-audio-revision/README.md#rà-lời-phát-v239). AA-22/23 còn cần soát nguyên văn và nhịp theo cue. Phạm vi bảy chương và Leo còn chờ ghi nhận HG-1. | Open |
+| ERR-L05 | Kiểm khung S27 lịch sử và các khung v2.39 tại 12:05, 12:22,8, 12:30,5, 12:31,4. Tựa và năm dòng nguyên vẹn, tiêu đề cách mép trên khoảng 84 px ở 1080p. Báo lỗi cắt mép không tái hiện ở khung được viện dẫn. Giữ plate hiện hành. Nghiệm thu trên điện thoại vẫn thuộc HG-3. | Closed · not reproduced |
+| ERR-L06 | Mã SFX đã phân biệt. Việc đối chiếu bảng shot đủ dữ liệu cho craft_signals theo hồ sơ vẫn còn. | Open |
+
+End Screen tại 12:56,500–13:03,500 giữ 7 s theo hướng Owner chốt ở v2.35. Mục AA-24 trong [Guide Voiceover Writing](../../../../../Documentary-System/common/guides/GUIDE_VOICEOVER_WRITING.md) ghi 10–15 s cho 16:9. Cần xác nhận áp dụng cùng bố cục Studio khi nghiệm thu.
+
 ## Sửa sau phản biện v3.0 · 2026-12-14
 
 Đợt này cập nhật hồ sơ trên đúng MP4 v2.37. Các trạng thái bên dưới là tự kiểm của người sửa, chờ phản biện độc lập xác nhận. Kết luận QG-7 tiếp tục REVISE.

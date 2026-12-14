@@ -1,0 +1,150 @@
+{
+  "sha256": "a35e02cc60567bcf28281f6e4e2c1f8eb6b0c3f4f07a514eaec062f86de8165f",
+  "frames": 23505,
+  "seconds": 783.5,
+  "decoded": true,
+  "pcm_peak": 0.800483226776123,
+  "patches": [
+    {
+      "cue": "S04 clean VP-032 and Jessica laugh",
+      "samples": [
+        2708104,
+        3579304
+      ],
+      "anchor_correlation": 0.9927050471305847,
+      "voice_gain": 0.8310272097587585
+    },
+    {
+      "cue": "S04 clean VP-032 and Jessica laugh",
+      "samples": [
+        26450320,
+        27321520
+      ],
+      "anchor_correlation": 0.9931245446205139,
+      "voice_gain": 0.8323990106582642
+    },
+    {
+      "cue": "ENV06-B clean BGM and street bed",
+      "samples": [
+        6436808,
+        6566408
+      ],
+      "anchor_correlation": 0.9935248494148254,
+      "bed_gain": 0.5
+    },
+    {
+      "cue": "ENV06-B clean BGM and street bed",
+      "samples": [
+        30179024,
+        30308624
+      ],
+      "anchor_correlation": 0.9960190057754517,
+      "bed_gain": 0.5
+    },
+    {
+      "cue": "ORI-06 Jessica",
+      "samples": [
+        34627200,
+        34980480
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/48000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 10872000,
+      "end_time": "226.500000",
+      "tags": {
+        "title": "Comic Experience"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/48000",
+      "start": 10872000,
+      "start_time": "226.500000",
+      "end": 18312000,
+      "end_time": "381.500000",
+      "tags": {
+        "title": "The Corner Notebook"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/48000",
+      "start": 18312000,
+      "start_time": "381.500000",
+      "end": 21878400,
+      "end_time": "455.800000",
+      "tags": {
+        "title": "Comic Recall"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/48000",
+      "start": 21878400,
+      "start_time": "455.800000",
+      "end": 23284800,
+      "end_time": "485.100000",
+      "tags": {
+        "title": "Your Turn"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/48000",
+      "start": 23284800,
+      "start_time": "485.100000",
+      "end": 34612800,
+      "end_time": "721.100000",
+      "tags": {
+        "title": "Story Replay"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/48000",
+      "start": 34612800,
+      "start_time": "721.100000",
+      "end": 36446400,
+      "end_time": "759.300000",
+      "tags": {
+        "title": "Your Takeaways"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/48000",
+      "start": 36446400,
+      "start_time": "759.300000",
+      "end": 37608000,
+      "end_time": "783.500000",
+      "tags": {
+        "title": "Gemma's Signature Outro"
+      }
+    }
+  ],
+  "input_sha256": {
+    "rebuilt_v237_mp4": "47e78e71031b86f3e327d1012f4ac1723aa66adeef2d435b00b2f28544b7a556",
+    "original_vp032_wav": "63049fe9146b4ce4c949787fdfca7a97ee9cdeffdcf251ba3e7c8e1b375122b9",
+    "clean_vp032_wav": "1c114aafb8ab1212830368df809588f42a7101a33393b5c423865367e5d61ba0",
+    "ORI-06_jessica": "018ac261f57a5f1a51a527550f019310354b47cfce71baecf52c49ed42885900"
+  },
+  "loudness": {
+    "integrated_lufs": -16.4,
+    "range_lu": 9.9,
+    "true_peak_dbtp": -1.8
+  },
+  "takeaways": {
+    "voice_start_seconds": 721.4,
+    "voice_clip_end_seconds": 728.76,
+    "summary_visible_through_at_least_seconds": 751.4,
+    "verified_minimum_reading_seconds_after_voice_clip": 22.64,
+    "inserted_seconds": 8.0,
+    "cafe_bridge_shift_seconds": 8.0
+  }
+}

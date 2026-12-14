@@ -76,6 +76,10 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
+
+- **2026-12-14 · Bản duyệt v2.39.** Đã xuất 13:03,5 và giải mã đầy đủ sau khi tái dựng nền v2.37 từ v2.35. Hai lượt S04 và phố → gallery đã thay lớp âm thanh theo nguồn đã ghi, ghép Jessica ORI-06 và giữ 22,64 s đọc Summary trở lên. [Số đo và recipe](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md).
+- **Tiếp theo.** QG-7 tiếp tục REVISE. Kiểm AA-22/23 theo lời phát và rà nguồn cùng mối nối ngoài vùng đã thay. Phạm vi HG-1 bảy chương cần Owner xác nhận; HG-2/HG-3 chưa ký. Gói đăng nháp đã đồng bộ mốc chapter, còn thiếu URL Notebook công khai.
+
 - **Last verified result (`2026-12-04`):**
   - Đã lưu đủ **`MF-11` (`MF-11_cafe-until-next-time.jpg`, `1024×576`, `516,143 B`)** và **`VO-L04` (`18.52s`, `-23.2 LUFS`)** kèm các clip cắt `T18..T25`, `R01..R05`, khóa **`VA-01..04` = 100% `🟢 CLEARED`** cho bản **Long `16:9` `4` Phases** (lưu ý minh bạch: ElevenLabs bỏ sót `1` câu dẫn Recall 3 *"So, what happened to my cozy night?"*, đã dùng sạch câu `T20` gốc của Cap *"What did you end up doing?"*).
   - Đã dựng & kiểm định hoàn tất **`pilot01_long_4phase_v1.mkv`** tại `build/` (`SHA256[:16]: 50e1434b20120ea7`, `152.0s = 2m32s`, `3,648` khung `1920×1080 @ 24 fps`, **`I = -14.8 LUFS`**, **`Peak = -1.7 dBFS`**, `SplitAttentionRule = 0 findings`) + `long_4phase_contact_sheet_v1.jpg` (`20/20` khung sạch) + `.srt`.

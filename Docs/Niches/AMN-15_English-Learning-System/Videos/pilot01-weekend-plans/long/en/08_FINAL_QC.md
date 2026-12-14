@@ -13,6 +13,10 @@
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
 - **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
+## Kiểm kỹ thuật trước nghiệm thu · v2.39
+
+Bản duyệt 1080p30 dài 783,5 s, 23.505 khung và bảy chapter. Giải mã toàn bộ hình/tiếng thành công. Âm lượng tích hợp –16,4 LUFS, đỉnh thật –1,8 dBTP. [Bằng chứng và SHA](../../owner-review/qg7-audio-revision/v239-review-evidence.json). Bảng QC dưới đây lưu hồ sơ cũ. QC cuối cập nhật khi có QG-7/HG-2 và bản khóa đúng định dạng; bài kiểm điện thoại HG-3 còn mở.
+
 ---
 
 - **Container/subtitle verification (D-185):** Matroska `.mkv` (`matroska,webm`); 1 SubRip track (`eng`, `default=1`, `forced=0`), `27/27` cues khớp `pilot01-weekend-plans.srt`; `N/A` burn-in cho Long 16:9. Player check trên thiết bị thật chờ Owner tại `HG-3`.
