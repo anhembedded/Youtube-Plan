@@ -81,3 +81,6 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
   - AC 2–3: chưa chạy `QG-7` (`07_REVIEW_REPORT.md`), chưa tải file Foley SFX `CC0` (`VA-04`) và chưa có audio/Master Frames thật từ Owner để dựng `.mkv`, `Publish-Pack.md`, `Results.md`.
 - **Blocker:** Chờ Owner gen `3` block thoại ElevenLabs (`05b`), gen `10` Master Frames (`06`), và khóa tệp Foley SFX `CC0` (`06b` / `VA-04`) trước `HG-2`.
 - **Next action:** Chạy phản biện độc lập 5 vai (`review-preproduction`, `QG-7`) cho `long/` và `short/`, rồi thu gom asset để qua `HG-2` và dựng `.mkv` bằng `vidkit.comic`.
+
+- **Kiểm tra bổ sung (2026-12-14):** Worktree `wip/amn15`: bản dài chưa có project vidkit, frame preview từng shot hay file media trong thư mục video; `07_REVIEW_REPORT.md` vẫn là mẫu Draft, `QG-7` và `HG-2` Pending. `video-doctor` báo thiếu Pillow raqm; `video-next` báo không tìm thấy project. `craft_signals.py` không nhận diện shot; `check_narration.py` lỗi mã hóa console Windows, chưa có kết quả hoàn chỉnh.
+- **Hành động tiếp theo:** Bổ sung preview cho từng shot và trang review ở Tầng 6; chạy phản biện QG-7 độc lập, xử lý lỗi rồi trình owner HG-2. Sau đó thu voice và asset theo kế hoạch đã duyệt, xử lý môi trường vidkit và dựng. Không coi các bước chưa thực hiện là đã đạt.
