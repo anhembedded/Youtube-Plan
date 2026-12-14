@@ -84,3 +84,5 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 - **Kiểm tra bổ sung (2026-12-14):** Worktree `wip/amn15`: bản dài chưa có project vidkit, frame preview từng shot hay file media trong thư mục video; `07_REVIEW_REPORT.md` vẫn là mẫu Draft, `QG-7` và `HG-2` Pending. `video-doctor` báo thiếu Pillow raqm; `video-next` báo không tìm thấy project. `craft_signals.py` không nhận diện shot; `check_narration.py` lỗi mã hóa console Windows, chưa có kết quả hoàn chỉnh.
 - **Hành động tiếp theo:** Bổ sung preview cho từng shot và trang review ở Tầng 6; chạy phản biện QG-7 độc lập, xử lý lỗi rồi trình owner HG-2. Sau đó thu voice và asset theo kế hoạch đã duyệt, xử lý môi trường vidkit và dựng. Không coi các bước chưa thực hiện là đã đạt.
+
+- **Đính chính (2026-12-14):** Kiểm tra trên đây chỉ áp dụng worktree `wip/amn15` cũ, không phản ánh checkout `main`: ở đó đã có các project `VP-026..VP-043`, nhiều asset và các bản dựng/xem thử. Không dùng ghi chú trước làm kết luận rằng toàn dự án thiếu project, hình hoặc voice. Cần đối chiếu trạng thái mới nhất trên `main` trước khi đồng bộ worktree và dựng tiếp.
