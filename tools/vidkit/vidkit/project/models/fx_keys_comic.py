@@ -41,7 +41,7 @@ FX_KEYS_COMIC: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("box_ratio", "any", "Hộp bong bóng `[x0, y0, x1, y1]` theo phần khung."),
         KeySpec("tail_tip_ratio", "any", "Đầu đuôi bong bóng `[x, y]` theo phần khung."),
         KeySpec("target_phrase", "string", "Cụm lời được nói cùng lúc bong bóng hiện."),
-        KeySpec("target_span", "list", "Khoảng nói cụm đó `[bắt đầu, kết thúc]`, mỗi đầu là giây hoặc mốc `{\"say\": ...}`."),
+        KeySpec("target_span", "list", "Khoảng nói cụm đó `[bắt đầu, kết thúc]`, mỗi đầu là số giây tính từ đầu clip hoặc `\"end\"`; mốc `{\"say\": ...}` bị từ chối ở `timeline.json`."),
         KeySpec("picture", "string", "Mã ảnh RGBA của bong bóng đã tách (`extracted_overlay`)."),
         KeySpec("pop_seconds", "number", "Thời gian bong bóng bật ra (mặc định 0,14 giây)."),
         KeySpec("text_box_ratio", "any", "Vùng chữ bên trong PNG giấy `[x0,y0,x1,y1]` theo tỷ lệ ảnh. Bật chữ thời gian dựng cho `extracted_overlay`; tô `target_phrase` đúng `target_span`."),

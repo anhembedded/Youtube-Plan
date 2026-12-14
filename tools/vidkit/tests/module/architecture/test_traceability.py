@@ -160,6 +160,9 @@ KNOWN_DEFECTS = {
     "extracted paper bubble highlight snapped back to black before bubble exit when hold_highlight was needed (AMN-15 cafe replay, 2026-12-12)": ("test_regression_extracted_bubble_hold_highlight_keeps_colour_to_end", None),
     "extracted paper bubble double-penalized margins and had no max_font_ratio cap across split turns (AMN-15 cafe replay, 2026-12-12)": ("test_regression_extracted_bubble_clean_margin_and_max_font_ratio", None),
     "extracted paper bubble stored unpicklable re.Match blocking parallel workers on Windows (VP-034 video-build, 2026-12-12)": ("test_regression_extracted_bubble_pickles_for_parallel_workers", None),
+    "the `t` of a layer's `keys` was read as scene seconds while every other time in a layer counts from its clip, so an overlay that starts late in a scene began its motion early (independent review of the vidkit docs, 2026-12-14)": ("test_regression_layer_keys_count_from_the_clip_start", None),
+    "a named `look` or pack `ease` was refused on the timeline path because only `particle_presets` of the niche pack reached the scene reader (independent review of the vidkit docs, 2026-12-14)": ("test_regression_a_timeline_uses_the_pack_look_ease_and_default", None),
+    "the fix of an unknown layer key named `video-keys`, a command that does not exist (independent review of the vidkit docs, 2026-12-14)": ("test_regression_unknown_layer_key_fix_names_a_command_that_exists", None),
 }
 
 

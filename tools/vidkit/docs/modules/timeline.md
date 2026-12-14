@@ -138,6 +138,10 @@ Mỗi luật có một test unit tên `test_vk165_tl<nn>_…`. Giản đồ bắ
 
 Với dự án timeline, `particle_presets` trong `Docs/Niches/<niche>/pack.json` đi qua trình đọc gói vào bước resolve lớp hạt (VK-133). Preset dựng sẵn như `dust` giữ cấu hình mặc định khi không được ghi đè. Regression test `test_vk133_timeline_reads_niche_preset_without_changing_builtin` dựng một lớp cho mỗi nguồn trong cùng timeline.
 
+**Bảng của gói (VK-177, 2026-12-14).** `looks`, `easings` và `defaults` của `pack.json` cũng đi qua đường đó: `NichePack` giữ ba bảng (JSON, mặc định rỗng), `JsonNichePackLoader` đọc chúng, `timeline_wiring` đưa cả bốn bảng (`particle_presets`, `looks`, `easings`, `defaults`) cho `SceneFileReader`, và `read_data` đặt chúng vào khóa `pack` của dữ liệu đã biên dịch (`pack_tables.with_pack_tables`, bản sao có danh sách thay cho bộ) trước khi `expand_intent_scenes` chạy `resolve_looks`, `resolve_easings`, `resolve_particle_presets` và `resolve_pack_defaults` như `scenes.json` từng làm. Một tên không có trong bảng báo lỗi kèm tên đúng gần nhất, hoặc chỉ về `looks` của `pack.json` ngách. Test: `test_vk177_pack_tables_timeline.py` (module), `test_vk177_pack_tables_integration.py` (tích hợp), `test_vk177_a_pack_may_carry_looks_easings_and_defaults` (bộ nạp gói).
+
+**Giờ của `keys` (2026-12-14).** `keys[].t` của một lớp đi qua `scope.at` như `span` và `emphasis.at`, nên tính từ đầu clip chứa lớp (một overlay bắt đầu ở giây 0,6 của cảnh có khóa đầu `t: 0` ở giây cảnh 0,6); trước đó `_key_motion` đọc `t` thẳng là giây cảnh, trái §4.1 và §4.6. Test: `test_regression_layer_keys_count_from_the_clip_start` (module), `test_epic044c_occlusion_json.py` (tích hợp, khóa của clip vào viết lại từ `0` đến `0,4`). Timeline viết khi `keys` còn tính từ đầu cảnh cần dời khóa trừ đi giây bắt đầu của clip so với cảnh chứa nó. Hai timeline của Pilot 01 viết theo cách cũ (`timeline.outro-v235.json`, `timeline.outro-lineup-voice-v224.json`) đã được dời ngày 2026-12-14; 96 khung mỗi dự án (VP-043, VP-033 voice, 0 đến 24 s, bước 0,25 s, thang 0,25) giống từng byte với bản dựng bằng mã cũ trên tệp cũ.
+
 ### 4.8 Mang sang và bỏ (từ `scenes.json`)
 | Khóa cũ | Ở `timeline.json` |
 | :--- | :--- |
@@ -147,7 +151,7 @@ Với dự án timeline, `particle_presets` trong `Docs/Niches/<niche>/pack.json
 | `title` của cảnh | clip `overlay` với hiệu ứng tiêu đề |
 | `subtitles: false` của cảnh | `subtitle: false` của clip `voice` |
 | `subtitle` (ghi đè kiểu theo cảnh) | bỏ; dùng gói. Làm lại khi một video thật cần |
-| `phrases`, `$lang`, `say`, `shots`, `include`, `pack`, `registry`, `look`, `tail` | bỏ (một tệp cho một ngôn ngữ; `look` chưa nối ở đường timeline (`pack.looks` không đọc được, 2026-12-14); giữ hình thì kéo dài clip cuối) |
+| `phrases`, `$lang`, `say`, `shots`, `include`, `pack`, `registry`, `look`, `tail` | bỏ (một tệp cho một ngôn ngữ; `look` là tên trong `looks` của `pack.json` ngách (VK-177); giữ hình thì kéo dài clip cuối) |
 
 Một ngôn ngữ một tệp: `VK-38` (cùng dòng thời gian cho hai ngôn ngữ) không áp dụng cho đường timeline, vì khoảng nghỉ theo storyboard và độ dài câu của mỗi ngôn ngữ khác nhau (D-212); bản ngôn ngữ thứ hai chép tệp rồi sửa `audio`, `text`.
 

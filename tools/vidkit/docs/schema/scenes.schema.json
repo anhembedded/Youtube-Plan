@@ -6071,7 +6071,7 @@
                                 "type": "object"
                               }
                             ],
-                            "description": "Tên tông màu trong `pack.looks` (thay bằng các số bên dưới khi đọc cảnh)."
+                            "description": "Tên tông màu trong `looks` của `pack.json` ngách (thay bằng các số bên dưới khi đọc cảnh); tên chưa định nghĩa bị từ chối, không có mặc định."
                           },
                           "saturation": {
                             "anyOf": [
@@ -6318,7 +6318,7 @@
                                 "type": "object"
                               }
                             ],
-                            "description": "Khoảng nói cụm đó `[bắt đầu, kết thúc]`, mỗi đầu là giây hoặc mốc `{\"say\": ...}`."
+                            "description": "Khoảng nói cụm đó `[bắt đầu, kết thúc]`, mỗi đầu là số giây tính từ đầu clip hoặc `\"end\"`; mốc `{\"say\": ...}` bị từ chối ở `timeline.json`."
                           },
                           "text": {
                             "anyOf": [
@@ -7974,7 +7974,7 @@
                           "type": "object"
                         }
                       ],
-                      "description": "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`)."
+                      "description": "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `t` là giây tính từ đầu clip chứa lớp (`docs/modules/timeline.md` §4.6); `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`)."
                     },
                     "mask": {
                       "anyOf": [

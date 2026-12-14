@@ -26,7 +26,7 @@ class AdjustFactory(LayerFactory):
             spec = parse_layer_spec(spec)
         extra = spec.extra
         if "look" in extra:
-            raise VidkitError(f"`look: {extra['look']}` was not found in `pack.looks`", scene=scope.name, fix="define the look under `pack.looks` in scenes.json or write the numbers inline")
+            raise VidkitError(f"`look: {extra['look']}` was not found in `pack.looks`", scene=scope.name, fix="define the look under `looks` in the niche `pack.json` or write the numbers inline")
         values = {}
         for key in ("brightness", "contrast", "saturation", "blur", "tint_amount", "strength"):
             if key in extra:

@@ -139,7 +139,7 @@ def _target_span(raw: dict, scope: SceneScope) -> Span | None:
     if pair is None:
         return None
     if not isinstance(pair, (list, tuple)) or len(pair) != 2:
-        raise _fail("comic-bubble", scope, f"has a `target_span` of {pair!r}", "write `target_span` as [start, end], each a second or a {\"say\": ...} moment")
+        raise _fail("comic-bubble", scope, f"has a `target_span` of {pair!r}", "write `target_span` as [start, end], each a number of seconds from the start of the clip or \"end\"")
     return Span(scope.at(pair[0]), scope.at(pair[1]))
 
 

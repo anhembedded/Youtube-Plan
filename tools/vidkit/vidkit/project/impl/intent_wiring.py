@@ -67,7 +67,7 @@ def resolve_looks(scenes: object, looks: object, file: str, diags: list[Diagnost
             name = layer["look"]
             if name not in table or not isinstance(table[name], dict):
                 near = difflib.get_close_matches(name, list(table), n=1, cutoff=0.5)
-                fix = f"use `{near[0]}`" if near else "define it under `pack.looks` in scenes.json"
+                fix = f"use `{near[0]}`" if near else "define it under `looks` in the niche `pack.json`"
                 diags.append(Diagnostic("error", file, str(sc.get("name", "")), ei, "look", f"unknown look {name!r} (known: {', '.join(sorted(table)) or 'none'})", fix))
                 continue
             layer.pop("look")
@@ -293,14 +293,15 @@ def wrap_layer_ai_first(layer: Layer, spec: BaseLayerSpec, scope, parents: Paren
     return _parent_layer(layer, _own_motion(layer, extra, scope, pointer), extra, parents, pointer)
 
 
-def _key_motion(layer: Layer, extra: dict, pointer: str):
-    """The motion of `enter`, `exit`, `emphasis` or `keys`, or `None`."""
+def _key_motion(layer: Layer, extra: dict, scope, pointer: str):
+    """The motion of `enter`, `exit`, `emphasis` or `keys`, or `None`; the `t` of a key goes through `scope.at`, so on a timeline clip it counts from the start of the clip (VK-166, design 4.6)."""
     enter, exit_n, emph_raw, raw_keys = extra.get("enter"), extra.get("exit"), extra.get("emphasis"), extra.get("keys")
     emph = emph_raw if isinstance(emph_raw, str) else None
     if not (enter or exit_n or emph or raw_keys):
         return None
     if raw_keys:
-        keys = tuple((float(k["t"]), float(k.get("x", 0.0)), float(k.get("y", 0.0)), float(k.get("scale", 1.0)), float(k.get("opacity", 1.0)), float(k.get("rotate", 0.0))) for k in raw_keys)
+        at = scope.at if scope is not None else float
+        keys = tuple((float(at(k["t"])), float(k.get("x", 0.0)), float(k.get("y", 0.0)), float(k.get("scale", 1.0)), float(k.get("opacity", 1.0)), float(k.get("rotate", 0.0))) for k in raw_keys)
         resolver = StandardEasingResolver()
         eases = tuple(resolver.resolve(str(k["ease"]), f"{pointer}/keys/{i}/ease") if "ease" in k else None for i, k in enumerate(raw_keys))
         return KeyframeLayerMotion(keys, eases)
@@ -309,7 +310,7 @@ def _key_motion(layer: Layer, extra: dict, pointer: str):
 
 def _own_motion(layer: Layer, extra: dict, scope, pointer: str):
     """All motion sources of one layer (`keys`, then `react`, then `track`) as one `LayerMotion`, or `None` (D-200 PRB-1)."""
-    parts = [m for m in (_key_motion(layer, extra, pointer),
+    parts = [m for m in (_key_motion(layer, extra, scope, pointer),
                          react_motion(extra["react"], scope, f"{pointer}/react") if "react" in extra else None,
                          track_motion(extra["track"], scope, f"{pointer}/track") if "track" in extra else None) if m is not None]
     return parts[0] if len(parts) == 1 else ComposedMotion(parts) if parts else None

@@ -119,7 +119,7 @@ COMMON_LAYER_KEYS: tuple[KeySpec, ...] = (
     KeySpec("enter", "string", "Kiểu vào có tên cho lớp (`rise`, `fade`, `pop`, `slide_left`, `slide_right`)."),
     KeySpec("exit", "string", "Kiểu ra có tên cho lớp (`fade`, `sink`)."),
     KeySpec("emphasis", "any", "Kiểu nhấn có tên ở giữa lớp (`pulse`) hoặc cấu hình nhấn chữ của thẻ `FX-07`."),
-    KeySpec("keys", "list", "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`)."),
+    KeySpec("keys", "list", "Khóa thô biến đổi lớp `[{t, x, y, scale, opacity, rotate, ease}]`; `t` là giây tính từ đầu clip chứa lớp (`docs/modules/timeline.md` §4.6); `ease` là tên đường cong (`out_cubic`, `in_out_back`, `bezier(0.2,0,0,1)` hay tên trong `pack.easings`)."),
     KeySpec("id", "string", "Tên của lớp trong cảnh để lớp khác đi theo (`parent`); mỗi tên dùng một lần."),
     KeySpec("parent", "string", "Tên lớp cha (`id`) đã khai trước: lớp này đi theo biến đổi của lớp cha."),
     KeySpec("parent_offset", "any", "Lệch `[x, y]` pixel so với lớp cha, quay và co theo lớp cha.", unit="px"),
@@ -140,7 +140,7 @@ FX_KEYS_MOTION: tuple[tuple[str, tuple[KeySpec, ...]], ...] = (
         KeySpec("layers", "list", "Các lớp của nhóm, vẽ từ dưới lên trên một tờ trong suốt; `adjust`, `effect`, `warp` trong nhóm chỉ đọc các lớp bên dưới nó trong nhóm (VK-142). Khoá của lớp con kiểm khi dựng, không có cảnh báo khoá lạ.", converted=True),
     )),
     ("adjust", (
-        KeySpec("look", "string", "Tên tông màu trong `pack.looks` (thay bằng các số bên dưới khi đọc cảnh)."),
+        KeySpec("look", "string", "Tên tông màu trong `looks` của `pack.json` ngách (thay bằng các số bên dưới khi đọc cảnh); tên chưa định nghĩa bị từ chối, không có mặc định."),
         KeySpec("brightness", "number", "Độ sáng của mọi lớp bên dưới (1 = giữ nguyên).", converted=True),
         KeySpec("contrast", "number", "Độ tương phản (1 = giữ nguyên).", converted=True),
         KeySpec("saturation", "number", "Độ bão hòa màu (1 = giữ nguyên, 0 = trắng đen).", converted=True),

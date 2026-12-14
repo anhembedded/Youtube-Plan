@@ -160,17 +160,17 @@
             "transparent": true,
             "keys": [
               {
-                "t": 1.03,
+                "t": 0.0,
                 "y": -38,
                 "ease": "smooth"
               },
               {
-                "t": 1.19,
+                "t": 0.16,
                 "y": -127,
                 "ease": "smooth"
               },
               {
-                "t": 1.41,
+                "t": 0.38,
                 "y": -31,
                 "ease": "smooth"
               }
@@ -188,17 +188,17 @@
             "transparent": true,
             "keys": [
               {
-                "t": 1.5,
+                "t": 0.0,
                 "y": -21,
                 "ease": "smooth"
               },
               {
-                "t": 1.605,
+                "t": 0.105,
                 "y": 21,
                 "ease": "smooth"
               },
               {
-                "t": 1.81,
+                "t": 0.31,
                 "y": 0,
                 "ease": "smooth"
               }
@@ -216,17 +216,17 @@
             "transparent": true,
             "keys": [
               {
-                "t": 1.94,
+                "t": 0.0,
                 "y": 12,
                 "ease": "smooth"
               },
               {
-                "t": 2.21,
+                "t": 0.27,
                 "y": 0,
                 "ease": "smooth"
               },
               {
-                "t": 6.39,
+                "t": 4.45,
                 "y": 0,
                 "ease": "smooth"
               }
@@ -277,17 +277,17 @@
             "transparent": true,
             "keys": [
               {
-                "t": 12.68,
+                "t": 0.0,
                 "y": 8,
                 "ease": "smooth"
               },
               {
-                "t": 12.92,
+                "t": 0.24,
                 "y": 0,
                 "ease": "smooth"
               },
               {
-                "t": 16.48,
+                "t": 3.8,
                 "y": 0,
                 "ease": "smooth"
               }
@@ -344,17 +344,17 @@
             "transparent": true,
             "keys": [
               {
-                "t": 15.26,
+                "t": 0.0,
                 "y": 4,
                 "ease": "smooth"
               },
               {
-                "t": 15.54,
+                "t": 0.28,
                 "y": 0,
                 "ease": "smooth"
               },
               {
-                "t": 16.5,
+                "t": 1.24,
                 "y": 0,
                 "ease": "smooth"
               }
@@ -378,29 +378,29 @@
             "transparent": true,
             "keys": [
               {
-                "t": 2.31,
+                "t": 0.0,
                 "y": 56,
                 "opacity": 0,
                 "ease": "out_cubic"
               },
               {
-                "t": 2.55,
+                "t": 0.24,
                 "y": -9,
                 "opacity": 1,
                 "ease": "smooth"
               },
               {
-                "t": 2.68,
+                "t": 0.37,
                 "y": 0,
                 "opacity": 1
               },
               {
-                "t": 6.2,
+                "t": 3.89,
                 "y": 0,
                 "opacity": 1
               },
               {
-                "t": 6.4,
+                "t": 4.09,
                 "y": 18,
                 "opacity": 0
               }

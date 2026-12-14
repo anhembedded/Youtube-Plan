@@ -60,6 +60,13 @@ class TestVk162Parse(unittest.TestCase):
         err = self.fail_pointer(timeline([video("V1", duration=1, layer={"fx": "FX-22", "nme": "x"})]), keys)
         self.assertEqual(err.pointer, "/tracks/0/clips/0/layer/nme")
 
+    def test_regression_unknown_layer_key_fix_names_a_command_that_exists(self):
+        """Review of 2026-12-14: the fix of an unknown layer key sent the author to `video-keys`, a command that does not exist; it names `video-describe`, which prints the key catalogue."""
+        keys = FakeKeyCatalogue({"FX-22": ("fx", "name", "span")})
+        err = self.fail_pointer(timeline([video("V1", duration=1, layer={"fx": "FX-22", "nme": "x"})]), keys)
+        self.assertIn("video-describe", err.fix)
+        self.assertNotIn("video-keys", err.fix)
+
     def test_vk162_wrong_types_and_values(self):
         """VK-162: a string where a number belongs, a negative second, a bad schema are errors with a pointer."""
         self.assertEqual(self.fail_pointer(timeline([video("V1", duration="2")])).pointer, "/tracks/0/clips/0/duration")

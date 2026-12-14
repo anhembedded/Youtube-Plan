@@ -175,5 +175,5 @@ class JsonEditParser(EditParser):
             raise TimelineError("`layer` must be an object with an `fx`", pointer=pointer, fix='write the layer as in scenes.json, e.g. {"fx": "FX-22", ...}')
         bad = keys.unknown(value["fx"], value)
         if bad:
-            raise TimelineError(f"the effect {value['fx']} has no key `{bad[0]}`", pointer=f"{pointer}/{bad[0]}", fix="remove it or check the key catalogue (`video-keys`)")
+            raise TimelineError(f"the effect {value['fx']} has no key `{bad[0]}`", pointer=f"{pointer}/{bad[0]}", fix="remove it or check the key catalogue (`video-describe`)")
         return tuple(value.items())

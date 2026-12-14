@@ -79,6 +79,19 @@ class TestClipTime(unittest.TestCase):
         self.assertEqual(first._emphasis, (("ONE", 3.0),))
         self.assertEqual(second._emphasis, (("ONE", 1.0),))
 
+    def test_regression_layer_keys_count_from_the_clip_start(self):
+        """VK-166, timeline design 4.1 and 4.6 (review of 2026-12-14): the `t` of a layer's `keys` is read from the start of its clip like `span` and `emphasis.at`: on a clip that starts 2 s into
+        the scene, a key at `t` 0 sits at scene second 2.0 and a key at 1.0 at 3.0, so the layer is still at its first key on the clip's first frame; a layer without `times` keeps scene seconds."""
+        moving = {"fx": "FX-01", "picture": "VA-01", "keys": [{"t": 0.0, "x": 0.0, "ease": "linear"}, {"t": 1.0, "x": 100.0}]}
+        spec, _ = build({"scenes": [scene("A", layers=[moving, moving])]}, starts=((0.0, 9.0),))
+        with tempfile.TemporaryDirectory() as tmp:
+            timed = replace(spec.scenes[0], times=((0, 2.0, 3.0),))
+            spans = {"A": SceneSpan("A", 0.0, 9.0)}
+            video = builder().build_scene(replace(spec, scenes=(timed,)), project(Path(tmp)), spans, NumericMomentResolver(spans), [])[0]
+        clip, plain = [p.layer for p in video.scenes[0].placed_layers() if hasattr(p.layer, "transform_at")][:2]
+        self.assertEqual([clip.transform_at(t)[0] for t in (2.0, 2.5, 3.0)], [0.0, 50.0, 100.0])
+        self.assertEqual([plain.transform_at(t)[0] for t in (0.0, 0.5, 1.0)], [0.0, 50.0, 100.0])
+
     def test_vk166_clip_resolver_adds_the_offset_and_ends_at_the_clip(self):
         """VK-166: `ClipMomentResolver` turns a number x into offset + x and "end" into offset + length; a phrase goes to the scene's resolver, which refuses it on a timeline with a fix."""
         spans = {"S": SceneSpan("S", 0.0, 9.0)}

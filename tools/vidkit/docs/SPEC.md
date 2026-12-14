@@ -233,6 +233,7 @@ Cột Mốc ghi mốc đầu tiên cần yêu cầu đó (M1 đến M5, theo D-0
 | VK-174 | Bộ dựng Sổ tay Học tập (`BK-01..06`) từ cùng `episode-learning.json`: sinh `6` ảnh PNG dọc qua `HtmlRenderer`, gộp `1` tệp `PDF` `6` trang đồng nhất pixel qua `PdfBookletWriter`, và xuất trang đọc web tĩnh `index.html` (`BookletBuilder`, CLI `video-presentation`) | D-214, PRO-016 | Test `tests/unit/niche/test_vk174_booklet_builder.py` & `tests/module/niche/test_vk173_render_pipeline.py` (`EPIC-042E`) | M4 · B |
 | VK-175 | `comic-panel` `kind: "inset"` nhận `placement: "panel"` (cùng `focal`, `zoom`): ảnh cắt theo khung bao polygon tại `t` (cover, một hệ số cho hai chiều, giữ `focal` ở tâm), mặt nạ và viền vẽ sau; mặc định `canvas` giữ từng điểm ảnh cũ | EPIC-044 (D-214 Pilot 01 cue TR-20, TR-24) | Test `tests/unit/comic/test_vk175_panel_local_placement.py`, tích hợp `tests/integration/project/test_vk175_inset_placement_json.py` (`EPIC-044B`) | M4 · B |
 | VK-176 | `inset` thêm `enter_scale`, `exit_seconds`, `exit_offset`, `exit_scale` để mở từ nhỏ và thu lại theo `SmoothStep` quanh trọng tâm; mặc định không đổi polygon cũ | EPIC-044 (cue TR-20, TR-24) | Test `tests/unit/comic/test_vk175_panel_local_placement.py` (lớp `TestVk176PanelOpenCollapse`) (`EPIC-044B`) | M4 · B |
+| VK-177 | Bảng `looks`, `easings`, `defaults` của `pack.json` ngách tới lớp của `timeline.json` (như `particle_presets`, `VK-133`): `look` tên ở lớp `adjust`, `ease` tên ở `keys[]`, `defaults.fx.<tên>.<khóa>` điền khóa lớp bỏ trống; khóa lớp tự viết thắng; tên không có báo lỗi kèm tên gần nhất hoặc chỉ về `pack.json` | Rà soát độc lập vidkit 2026-12-14 (mục 1), `VK-129`, `VK-130`, `VK-144`, `VK-154` | Test `tests/module/project/test_vk177_pack_tables_timeline.py`, `test_niche_pack.py` (`test_vk177_...`), `tests/integration/project/test_vk177_pack_tables_integration.py` | M4 · B |
 
 ## 4. Mốc và yêu cầu
 | Mốc | Phạm vi | Yêu cầu bắt buộc | Xong khi |
@@ -273,7 +274,7 @@ Từ ngày 2026-12-05 mọi dự án dựng từ `timeline.json`; lệnh dựng 
 | VK-153 | `map`, `picture` trong lớp | `shots` (đường `intent`) |
 | VK-103 | phụ đề đốt theo lời của dòng giọng | chữ mới không kèm hình mới (mục `text` của clip vừa đốt vừa ghi `.srt`) |
 | VK-107 | con trỏ `timeline.json#/tracks/...` của lỗi | con trỏ `scenes.json#/scenes/...` (lớp của timeline hiện chưa có con trỏ: việc sau) |
-| VK-129, VK-130, VK-133 | bảng `looks`, `easings`, `particle_presets` của gói ngách | khóa `pack` trong tệp cảnh của từng video |
+| VK-129, VK-130, VK-133 | bảng `looks`, `easings`, `particle_presets` của gói ngách (nối lại ở timeline bằng `VK-177`, 2026-12-14) | khóa `pack` trong tệp cảnh của từng video |
 | VK-113 | mô-đun `intent` còn, có test riêng | đường dựng từ `shots` chưa nối vào timeline: việc sau |
 
 Chưa làm và ghi để làm sau: con trỏ lỗi cho lớp của timeline; so hai bản `timeline.json` (thay `--compare`); mô-đun `audio` còn các bộ đọc kịch bản và căn lời (không còn lệnh nào gọi, chỉ test và `SceneFileVideoBuilder` của test dùng).
