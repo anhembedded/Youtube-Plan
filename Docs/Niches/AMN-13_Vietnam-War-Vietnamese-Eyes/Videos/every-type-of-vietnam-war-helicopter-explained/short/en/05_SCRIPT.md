@@ -1,17 +1,17 @@
-# 05 — Kịch bản Hoàn chỉnh (Full Script)
+# 05 — Kịch bản Hoàn chỉnh (Full Script — Bản ngắn 9:16)
 
 <!-- SCHEMA: FULL_SCRIPT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
-- **Video:** Every Type of Vietnam War Helicopter Explained (`every-type-of-vietnam-war-helicopter-explained`)
-- **Định dạng:** Bản ngắn Shorts/Reels (9:16) <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Giọng kể & Nhịp (`ACTIVE_SCRIPT_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`]. Áp dụng giọng ngách, nhịp và giới hạn đã duyệt trong Blueprint.
-- **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
-- **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (Source Language) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
+- **Video:** Why Early Vietnam Helicopters Bent Like Bananas *(phễu bản dài: `The Helicopters of the Vietnam War Explained`, slug `every-type-of-vietnam-war-helicopter-explained`)*
+- **Định dạng:** Bản ngắn 9:16 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
+- **Hồ sơ Giọng kể & Nhịp (`ACTIVE_SCRIPT_PROFILE`):** `Profile A: Short 9:16` · *Historical Aviation Adventure Documentary* (`Curious, observant, lightly witty, crisp mobile hook`, [`03_STYLE_GUIDE.md` §4.1](../../../../rules/03_STYLE_GUIDE.md#41-bản-sắc-giọng-đọc-theo-trụ-cột--synthesis-rule) & [`../03_DIRECTOR_BLUEPRINT.md`](../03_DIRECTOR_BLUEPRINT.md) `v1.2`)
+- **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
+- **Vai trò ngôn ngữ:** Ngôn ngữ nguồn (`Source Language`, `Baseline EN`) <!-- ENUM: "Ngôn ngữ nguồn (Source Language)", "Ngôn ngữ chuyển thể theo D-127" -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
-- **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0, 04 v1.0` · `LAST_VALIDATED: 2026-12-12`
+- **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.1, 02 QG-2 PASS (v1.0), short/03 v1.2 (Option 3B: H-21, HG-1 LOCKED), short/04 v1.1 (🟢 PASS)` · `LAST_VALIDATED: 2026-12-14`
 - **Cổng chất lượng:** `QG-5`
-- **Trạng thái:** 🟡 Draft <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
+- **Trạng thái:** 🟢 Pass (QG-5) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-5)" -->
 
 ---
 
@@ -20,15 +20,15 @@
 <!-- REQUIRED: THREE_PASS_LOG_TABLE -->
 | Lượt viết (Pass) | Mục tiêu trọng tâm | Số đơn vị lời | Đơn vị/phút nếu dùng | Ngày hoàn thành | Ghi chú thay đổi & Kiểm định |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Pass A: Structure, Meaning & Evidence** | Triển khai engine, bối cảnh cần thiết, đối chứng, quan hệ chứng cứ và mốc đã duyệt. Giữ cửa sổ beat và phân công lời/hình. | [số đếm] | — | 2026-12-12 | [ghi chú] |
-| **Pass B: Narrative Craft & Niche Voice** | Phát triển giọng đã duyệt bằng chi tiết có nguồn, hình ảnh, câu chuyển, nhịp và cảm xúc phù hợp. Giữ quy nguồn và mức chắc chắn. | [số đếm] | — | 2026-12-12 | [ghi chú] |
-| **Pass C: Editorial Refinement & Listening Experience** | Gỡ vướng khi nghe và bỏ lời thừa. Giữ câu đóng góp mạch kể, khả năng quan sát, ý nghĩa con người, không khí, cảm xúc hoặc giọng riêng. Đối chiếu thời lượng với Tầng 4. | [số đếm] | [tốc độ] | 2026-12-12 | [ghi chú] |
+| **Pass A: Structure, Meaning & Evidence** | Triển khai `4` pha của `short/04 v1.1` (`Option 3B: H-21`), giữ đúng mốc `12/1961` Sài Gòn & `6/1964` rút khỏi Lục quân Mỹ (`F-01`), tách rõ lý do piston nhiệt đới khỏi dáng cong thân máy. | `114` | — | `2026-12-14` | Đủ `F-01`, `F-02`, `F-03`, `I-01`; không đọc số lính/tốc độ hay tỷ lệ công suất. |
+| **Pass B: Narrative Craft & Niche Voice** | Dựng giọng *Chuck Miller* gọn sắc trên feed dọc, giữ nét hóm nhẹ với biệt danh *"Flying Banana"*, payoff xong câu chuyện `H-21` trước khi gợi bản dài (`D-088`). | `109` | — | `2026-12-14` | Nối mượt sang `VF-03` Huey và teaser `VF-04`, `VA-12`, `VA-17` ở cuối `B04`. |
+| **Pass C: Editorial Refinement & Listening Experience** | Gọt về đúng ngân sách `short/04 v1.1` (`100` từ thực đọc vs dự thảo `108` / trần `121`), kiểm parity `AA-22` sang `05b` (`T01..T07`), kiểm `check_narration.py` sạch `11/11 PASS`. | `100` | `165 words/min` (`effective`) | `2026-12-14` | `0` cảnh báo `check_narration.py`; `B05` giữ `VO=N/A` `5 s` sạch. |
 
-- **Tổng đơn vị lời bản cuối:** [số đếm, EN từ đọc / VI tiếng phân tách theo cách thực đọc]
-- **Thời lượng tính:** [Giây lời, giây không đọc không trùng nhau, VO khả dụng và cửa sổ từng beat theo `AA-23`. Tình trạng số đo giọng thử, giọng đúng cấu hình, và việc nghe ở `05b` §4.]
-- **Tốc độ tham chiếu:** [Ngôn ngữ, đơn vị/phút, mẫu/nguồn và effective hay articulation.]
-- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** [Dán kết quả và xử lý các cảnh báo ảnh hưởng cách hiểu hoặc yêu cầu đã duyệt.]
-- **Phương án mở đầu đã chọn:** [Cách thực hiện lời hứa và lý do. Chỉ so sánh phương án nếu còn lựa chọn sáng tạo có ý nghĩa.]
+- **Tổng đơn vị lời bản cuối:** `100` từ tiếng Anh thực đọc (`7` câu `T01..T07`; không tính thẻ nội bộ `[F-n]`).
+- **Thời lượng tính (`AA-23`):** Tổng mạch `56.0 s` (`51.0 s` nội dung `B01..B04` + `5.0 s` tail sạch `B05`); `non_vo` tách riêng `7.0 s` (`1+2+2+2 s` ở `B01..B04`) + `5.0 s` `B05` = `12.0 s`; VO khả dụng `44.0 s`; thời lượng lời ước tính `100 × 60 ÷ 165 = 36.4 s` (`< 44.0 s`, mọi beat đều lọt gọn dưới trần `capacity`). Giọng thật chưa tạo/nghe (`pending audio & 1x listening check`).
+- **Tốc độ tham chiếu:** Tiếng Anh (`en`, giọng *Chuck Miller*): `165 words/min` (`basis=effective`, dải chuẩn `160–180 WPM` cho Short `9:16` tại `03_STYLE_GUIDE.md` §4.2).
+- **Vector độ dài câu từ `check_narration.py` (`Sentence lengths:`):** `14 16 10 17 12 14 17` (`11/11 PASS`, `0 REVIEW`).
+- **Phương án mở đầu đã chọn:** Vào thẳng `VA-01` (`H-21C` `1963`) trong `0–3 s`, gọi ngay biệt danh *"Flying Banana"* và câu chuyện đến rồi biến mất sớm trước khi `Huey` phủ kín bầu trời — khớp chính xác `Packaging Title` (*Why Early Vietnam Helicopters Bent Like Bananas*) mà không hứa sai giải thích hình dạng thân cong bằng khí hậu.
 
 ---
 
@@ -36,45 +36,73 @@
 
 <!-- REQUIRED: SCENE_SCRIPT_BLOCKS -->
 <!-- RULE: Mọi câu khẳng định dữ kiện phải ghi kèm mã bằng chứng [F-n], nhận định [I-n], giả thuyết [H-n] hoặc giai thoại [U-n]. -->
-<!-- RULE: CẤM TUYỆT ĐỐI BỊA ĐẶT TÂM LÝ [RED-03] (Không tự suy diễn nội tâm hoặc bịa thoại khi không có nhật ký/hồi ký gốc). -->
+<!-- RULE: CẤM TUYỆT ĐỐI BỊA ĐẶT TÂM LÝ [RED-03]. Evidence tags are internal, never spoken. -->
 
-### Phân đoạn 1: [Mục đích trong cấu trúc đã duyệt]
+### Pha 1 (`PHASE-01`): Shape Hook (`0:00 - 0:08`)
 
-#### Beat `B01` (0:00 - 0:25) — [Mục đích]
-- **Tín hiệu hình ảnh (Visual Cue):** [Chi tiết có nguồn, hoặc hình mô tả được ghi rõ]
-- **Tín hiệu âm thanh (Audio Cue):** [Âm thanh tư liệu nếu có nguồn, hoặc âm thanh tạo không khí theo kế hoạch dựng]
+#### Beat `B01` (`0:00 - 0:08` · `8s`: `non_vo=1s`, `VO avail=7s`, `cap=19w`, `script=14w`) — Meet the Flying Banana
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-01` (`T1-ARCHIVE`, NARA `1963-02` flightline `H-21C` đặt lớn trong vùng an toàn `y: 260–1320 px`, giữ nguyên tỷ lệ khung ảnh; chú thích rõ `1963`). Cut thoáng cuối beat sang `VF-01` (`UH-1`, ghi công `NARA 127-R-4819`) có nhãn rõ ràng để tương phản thế hệ.
+- **Tín hiệu âm thanh (Audio Cue):** Mở bằng pickup nhịp khám phá hàng không nhẹ (`0.6 s`) rồi vào VO ngay; tắt hoàn toàn âm gốc `VF-01`.
 - **Lời dẫn (Narration):**
-  > [Lời đọc với mã chứng cứ cho từng khẳng định]
-
-#### Beat `B02` (0:25 - 0:30) — [Ví dụ: Quan sát vật chứng]
-- **Tín hiệu hình ảnh (Visual Cue):** [Chi tiết và điều người xem có thể quan sát]
-- **Tín hiệu âm thanh (Audio Cue):** [Âm hoặc khoảng lặng theo Blueprint]
-- **Lời dẫn (Narration):** Không có lời. [Ví dụ beat chỉ có hình khi Layer 4 đã duyệt.]
+  > Before the Huey filled Vietnam's skies, troops flew in something nicknamed the Flying Banana `[F-01]`.
 
 ---
 
-**Bàn giao phần kết và nguồn:** [Câu chuyển có lời nếu được chọn, thẻ nguồn chọn lọc nếu ngách yêu cầu và màn hình điều hướng. Ghi mốc từng phần và dẫn Research Notes khi áp dụng.]
+### Pha 2 (`PHASE-02`): The 1961 Arrival (`0:08 - 0:21`)
+
+#### Beat `B02` (`0:08 - 0:21` · `13s`: `non_vo=2s`, `VO avail=11s`, `cap=30w`, `script=26w`) — Saigon, December 1961
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-01` (`T1-ARCHIVE`, gắn nhãn `Feb 1963 photo` tách riêng với thẻ UI mốc `Dec 1961 · Saigon`; tùy chọn thay bằng clip `AO-01` nếu kéo sạch ở Tầng 6), lớp đồ họa `03 Editorial UI` (`D-217`) khoanh nhẹ hai cụm cánh quạt đầu–đuôi. Không gán ảnh `1963` là cảnh tàu cập cảng `1961`.
+- **Tín hiệu âm thanh (Audio Cue):** Nhịp nhạc giữ sáng gọn, chừa khoảng nhìn `1 s` khi hai cụm cánh quạt được điểm sáng trên đồ họa.
+- **Lời dẫn (Narration):**
+  > In December nineteen sixty-one, the H-twenty-one Shawnee reached Saigon as one of the war's first transports. `[F-01]` Two main rotors at both ends replaced the tail rotor `[F-01]`.
+
+---
+
+### Pha 3 (`PHASE-03`): Heat & Piston Wall (`0:21 - 0:36`)
+
+#### Beat `B03` (`0:21 - 0:36` · `15s`: `non_vo=2s`, `VO avail=13s`, `cap=36w`, `script=29w`) — Piston limits vs. turbine lift
+- **Tín hiệu hình ảnh (Visual Cue):** Giữ nhận diện `H-21` (`VA-01`) nửa đầu beat khi nói về thế hệ động cơ piston, rồi chuyển sang `VF-03` (`T1-ARCHIVE`, `UH-1` bay qua bụi đỏ Lai Khê, `fit: "contain"`) cùng nhãn UI ngắn chuyển thế hệ (`Piston Era` $\rightarrow$ `Gas Turbine`, `D-217`, không bảng số liệu).
+- **Tín hiệu âm thanh (Audio Cue):** Một nhịp hẫng nhẹ trước từ `"turbine"`, chuyển màu nhạc hiện đại gọn khi `VF-03` vào khung.
+- **Lời dẫn (Narration):**
+  > Inside sat a heavy piston engine—an older design that lost power in tropical heat and humidity. `[F-02, F-03]` Soon, lighter turbine helicopters like the Huey changed what crews could lift `[F-03]`.
+
+---
+
+### Pha 4 (`PHASE-04`): Exit & Long-Form Bridge (`0:36 - 0:56`)
+
+#### Beat `B04` (`0:36 - 0:51` · `15s`: `non_vo=2s`, `VO avail=13s`, `cap=36w`, `script=31w`) — June 1964 exit, then wider fleet
+- **Tín hiệu hình ảnh (Visual Cue):** `VA-01` callback khi chốt mốc `June 1964` (`F-01`). Sau câu payoff mới mở chuỗi teaser gọn đúng mẫu (`VF-04` `CH-47` $\rightarrow$ `VA-12` mũi `AH-1G` $\rightarrow$ `VA-17` `CH-54`), mỗi hình giữ đủ thời lượng nhìn sạch không flash nhấp nháy.
+- **Tín hiệu âm thanh (Audio Cue):** Nhạc mở rộng nhẹ nhàng ở nhịp payoff cuối rồi hạ êm sang đuôi tĩnh `B05`.
+- **Lời dẫn (Narration):**
+  > By June nineteen sixty-four, the Army had pulled the H-twenty-one from combat in Vietnam. `[F-01]` Yet odd shapes kept arriving—see the full story in The Helicopters of the Vietnam War Explained `[I-01, D-088]`.
+
+#### Beat `B05` (`0:51 - 0:56` · `5s`: `VO=N/A`) — Clean Title Bridge & Sources Tail
+- **Tín hiệu hình ảnh (Visual Cue):** Thẻ tựa bản dài **`The Helicopters of the Vietnam War Explained`** + dòng nguồn gọn (`US Army CMH / USMC / NARA / 127-R-4819 CC BY 3.0`), đặt an toàn trong khung `9:16` (lề phải `>= 15%`, đáy `>= 28%`).
+- **Tín hiệu âm thanh (Audio Cue):** Nhạc kết êm và fade sạch trước `56.0 s`.
+- **Lời dẫn (Narration):** Không có lời.
+
+---
+
+**Bàn giao phần kết và nguồn (`QG-5 -> QG-6`):** Đuôi `B05` (`5 s`) giữ chữ sạch hoàn toàn theo [`03_STYLE_GUIDE.md`](../../../../rules/03_STYLE_GUIDE.md) §1.2 (`y = 238 px` `source-tag`) và ghi công đầy đủ `US National Archives · 127-R-4819` (`CC BY 3.0`) trên `VF-01` & thẻ cuối.
 
 ## 2b. Kiểm toán Giả định Khán giả & Độ chuẩn Chứng cứ (`AA-01`..`AA-24`, [GUIDE_VOICEOVER_WRITING §2b](../../../../../../Documentary-System/common/guides/GUIDE_VOICEOVER_WRITING.md))
 
-<!-- RULES: Không đánh dấu PASS/FAIL máy móc; kiểm từ góc nhìn khán giả lần đầu ("Do not assume prior knowledge unless the script explicitly establishes it") và chỉ rõ Beat/Câu cho mọi giả định hoặc sai lệch thời lượng/chứng cứ phát hiện được. -->
-
 | Mã `AA-nn` | Vị trí (`Beat / Câu`) | Phát hiện giả định (Kịch bản đang mặc định gì?) | Mức độ (`High` / `Medium` / `Low`) | Đề xuất & Trạng thái xử lý |
 | :---: | :---: | :--- | :---: | :--- |
-| `AA-03` | `B06` | [Ví dụ: Nhắc tên đế chế/địa danh chưa định vị bối cảnh] | `Medium` | [Đã thêm câu định vị ngắn trước khi dùng / Hoặc ghi chú bàn giao `AA-07` cho Tầng 6] |
+| `AA-01/02` | `B02 / T03` | Thuật ngữ `"tail rotor"` và `"piston engine"` (`B03 / T04`). | `Low` | Đã đi kèm chỉ dẫn đồ họa ngay trên `VA-01` (`D-217`) giúp người xem mới nhìn thấy ngay hai cụm cánh quạt đầu–đuôi và khối piston vs turbine. |
+| `AA-07` | `B01, B02` | `VA-01` là ảnh tháng `2/1963`, trong khi lời nói nêu mốc tháng `12/1961`. | `High` | Bắt buộc bàn giao Tầng 6 gắn nhãn tường minh `Photo: Feb 1963 (NARA)` tách riêng với thẻ thời gian `Dec 1961` trên đồ họa UI (`0` gán nhầm ảnh cập cảng). |
+| `AA-11/05` | `B01 / T01`, `B03 / T04` | Dễ khiến người nghe tưởng khí hậu làm cong thân `H-21` hoặc là lý do duy nhất rời chiến trường. | `High` | Đã kiểm chặt từng từ: `B01` chỉ đặt câu chuyện *"đến rồi rời sớm"*, `B03` tách rõ giới hạn nhiệt ẩm là một nguyên nhân lịch sử của thế hệ piston, không gán vào dáng cong thân máy. |
+| `AA-22/23` | `B01..B05` | Đối khớp bản sạch `05b §3b` (`T01..T07`) và ngân sách `short/04 v1.1`. | `High` | Tổng `100` từ (`<= 121` trần), tất cả câu `<= 17` từ; đã kiểm sạch `check_narration.py` (`11/11 PASS`) & `strip_voice_tags.py`. |
 
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
-<!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
-Ghi minh chứng cho các mục đã đạt và ghi phụ thuộc được phép bàn giao kèm tầng chịu trách nhiệm, bằng chứng phải thu và cách xử lý nếu không đạt.
-
-- [ ] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Pass Log records `Pass A: Structure, Meaning & Evidence`, `Pass B: Narrative Craft & Niche Voice` and `Pass C: Editorial Refinement & Listening Experience`, with dates, language-unit counts and concrete edits.
-- [ ] `[QG5-CRIT-2]` Spoken duration and non-overlapping holds fit the approved Beat Sheet and applicable limits (`AA-23`). Distinguish estimated, proxy and configured-voice durations and listening status. Record any permitted deferral and its verification owner.
-- [ ] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): 100% of factual statements carry explicit `[F-n]`, `[I-n]`, `[H-n]`, `[U-n]` tags matching `02_SOURCE_DOSSIER.md` with strict Source Entailment, including event, chronology, scope and certainty. `[I-n]` uses clear concise or beat-level attribution that preserves who says what.
-- [ ] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): Historical conditions, sensory details, emotions, intentions and dialogue stay within the source record. Designed atmosphere stays distinct from historical evidence.
-- [ ] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Review potentially difficult terms and provide guidance for identified risks. Verify machine syntax against the configured model and record pending audio verification when applicable.
-- [ ] `[QG5-CRIT-6]` The selected opening fulfils the approved promise with cited support. Record its rationale. Compare alternatives only where a meaningful choice remains.
-- [ ] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Spoken copy matches the final script after authorized transforms (`AA-22`). Internal tags are excluded, delivery cues are valid and timed silence follows the approved intent.
-- [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
-- [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]`, Pass C): Review screening in context. Resolve genuine listening difficulties while preserving niche voice and useful wording, rhythm, atmosphere and emotional weight. Check approved limits and retain wording that earns its place.
-- [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Log `AA-01`..`AA-24` findings by beat or sentence in `05` §2b. Reconcile copy and metrics (`AA-22`) and beat timing (`AA-23`). Resolve material blockers regardless of initial severity and hand `AA-07`/`AA-24` checks to Layers 6–7.
+- [x] `[QG5-CRIT-1]` (`[RULE-05-PASS-LOG]`): Đã ghi đủ Pass A (`114`), Pass B (`109`), Pass C (`100`) ngày `2026-12-14`.
+- [x] `[QG5-CRIT-2]` (`AA-23`): Tổng `100` từ @ `165 words/min (effective)` = `36.4 s` thoại tính vs `44.0 s` VO khả dụng (`56.0 s` tổng); giữ phụ thuộc đo take thật (`Eleven v4 Chuck Miller`) & nghe `1x` cho Tầng 6/8.
+- [x] `[QG5-CRIT-3]` (`[RULE-05-TAGGING]`, `[RULE-05-LEVEL-FREEZING]`): `100%` câu khẳng định gắn `[F-01..03]`, `[I-01]` đúng `02_SOURCE_DOSSIER.md` (`QG-2 PASS`).
+- [x] `[QG5-CRIT-4]` (`[RULE-05-NO-FABRICATION]`): `0` bịa đặt nguyên nhân dáng cong, `0` hướng dẫn thao tác (`[BAN-06]`), `0` bịa tâm lý (`[RED-03]`).
+- [x] `[QG5-CRIT-5]` (`[RULE-05-PRONUNCIATION]`): Đã xử lý `H-twenty-one Shawnee`, `Huey`, `Saigon` trong `05b §2`.
+- [x] `[QG5-CRIT-6]`: Opening `T01` vào thẳng `Flying Banana` ngay `0–3 s` không mở đầu vòng vo; khớp tiêu đề Short `PACKAGING-LOCKED`.
+- [x] `[QG5-CRIT-7]` (`[RULE-05-AI-DELIVERY]`): Đã xác minh `AA-22` parity `0` sai lệch & `strip_voice_tags.py` trên `short/en/05b_VOICE_PRODUCTION.md`.
+- [x] `[QG5-CRIT-8]`: Giữ đuôi `5 s` (`B05`) dẫn đúng tựa Long `The Helicopters of the Vietnam War Explained` (`D-088`) & ghi công NARA `127-R-4819`.
+- [x] `[QG5-CRIT-9]`: Đã chạy `check_narration.py --lang en` sạch **`11/11 PASS` (`0 REVIEW`)**.
+- [x] `[QG5-CRIT-10]`: Hoàn tất bảng `§2b` (`AA-01..24`), đạt trạng thái **`🟢 Pass (QG-5)`** sẵn sàng mở Tầng 6 (`write-storyboard`).
