@@ -4,7 +4,7 @@
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War (`Track EN`)
 - **Series:** `EP-03` / `10` — [Series 10 Video Thử nghiệm (`D-215`)](../../topic-pool/Topic-Pool.md) · Trụ cột: **01 · Military Encyclopedia** · Thời lượng thử tham khảo: `8–12 phút` *(không phải quota cứng theo `D-163`)*
 - **Ngày khởi tạo:** 2026-12-12
-- **Trạng thái tổng thể:** 🟡 In progress (`QG-0`: `🟢 PASS`, `QG-1`: `🟢 PASS (đóng 2 điều kiện tại QG-2)`, **`QG-2`: `🟢 PASS (2026-12-14)`** — chuyển sang Tầng 3 `design-director-blueprint` trình Owner tại `🔴 HG-1`)
+- **Trạng thái tổng thể:** 🟡 In progress (`QG-0`, `QG-1`, `QG-2` `🟢 PASS`; **`QG-3 / 🔴 HG-1`: `🟡 Chờ Owner duyệt (HG-1)`** cho cả `long/en` & `short/en`, `2026-12-14`)
 
 ---
 
@@ -24,8 +24,8 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản dài EN (`long/en` — Chủ lực)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
-| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en` — Chủ lực)** | 🟡 Chờ Owner duyệt (`HG-1` `long/03 v1.0`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en` — Phễu `D-088`)** | 🟡 Chờ Owner duyệt (`HG-1` `short/03 v1.0`) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 
 *(Chưa khởi tạo nhánh `vi/` — theo `Channel/` Track EN.)*
 
@@ -54,3 +54,4 @@
 | 2026-12-14 | Chung | Hoàn thành Tầng 1 (`set-editorial-direction`): kiểm nguồn sơ bộ (`SRC-563`, Archive.org `USMC`/`USAF`, Commons API, cổng `VPAF`/bảo tàng, benchmark YouTube), viết `01_EDITORIAL_DIRECTION.md` `v1.0` | 0 | Trợ lý | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) (`🟡 CONDITIONAL PASS QG-1`), [`DECISIONS.md`](DECISIONS.md) (`VD-02`) |
 | 2026-12-14 | Chung | Tích hợp bản sửa biên tập của Owner [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) `v1.1` (*Footage-led historical discovery*, ưu tiên working title B, giữ slug & `EP-03`) và mở Tầng 2 (`build-evidence-ledger`) | 0 | Owner + Trợ lý | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) (`v1.1`), đồng bộ `TRACKING.md` / `Topic-Pool.md` |
 | 2026-12-14 | Chung | Hoàn thành Tầng 2 (`build-evidence-ledger`): thu thập & đối chứng nguồn Việt–Mỹ (`SRC-563, 592..605`), kiểm mắt `28` ảnh (`VA-01..28`), cắt sạch `10` clip lưu trữ (`VF-01..10`) + kiểm thumbnail `7` cuộn Archive.org (`AO-01..07`) & tách nhánh xin phép `VN/LoC/TTU` (`D-216`), viết [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) (`🟢 QG-2 PASS`) | 0 | Trợ lý | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md), [`assets/MANIFEST.md`](assets/MANIFEST.md), [`sources/README.md`](sources/README.md), [`Sources.md`](../../Sources.md) |
+| 2026-12-14 | `long/en` & `short/en` | Hoàn thành Tầng 3 (`design-director-blueprint`): lập [`long/03_DIRECTOR_BLUEPRINT.md`](long/03_DIRECTOR_BLUEPRINT.md) `v1.0` (*Phương án C — Footage-Led Role & Design Encyclopedia*, `6` chặng, đề xuất `Title B` + `Concept A`) & [`short/03_DIRECTOR_BLUEPRINT.md`](short/03_DIRECTOR_BLUEPRINT.md) `v1.0` (`UH-1D 184 lb vs UH-1H 1.063 lb`), hoàn tất `[QG3-CRIT-1..7]` và dừng trình Owner duyệt **`🔴 HG-1`** | 0 | Trợ lý | [`long/03_DIRECTOR_BLUEPRINT.md`](long/03_DIRECTOR_BLUEPRINT.md), [`short/03_DIRECTOR_BLUEPRINT.md`](short/03_DIRECTOR_BLUEPRINT.md), [`TRACKING.md`](TRACKING.md) |
