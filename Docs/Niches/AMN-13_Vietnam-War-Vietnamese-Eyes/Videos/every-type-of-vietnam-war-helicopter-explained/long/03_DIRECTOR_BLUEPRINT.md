@@ -8,8 +8,8 @@
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes (`Track EN` · Trụ cột `01 · Military Encyclopedia` [`D-215`](../../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md))
 - **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** REVISE <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
-- **ARTIFACT_VERSION:** `1.1` — Director’s Aviation Adventure & Performance Pass *(Owner review; `HG-1` OPEN, đề xuất giữ `PACKAGING-EVIDENCE-COMPATIBLE` theo báo cáo upstream, chưa khóa)*
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1) <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
+- **ARTIFACT_VERSION:** `1.2` — Director’s Aviation Adventure & Performance Pass *(`HG-1` LOCKED `2026-12-14`: Owner duyệt `Title B + Concept A`, `D-217` AI UI/decorative graphics, Short `3B: H-21`, chạy ngay bộ tư liệu sạch `VF-01..10 + VA-01..28` & giữ `AO-01..07` tùy chọn bổ sung Tầng 6)*
 
 ---
 
@@ -60,7 +60,7 @@
 
 ### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
 
-- **Packaging:** giữ `PACKAGING-EVIDENCE-COMPATIBLE` theo báo cáo, chưa `PACKAGING-LOCKED`.
+- **Packaging (`PACKAGING-LOCKED` — Owner khóa `2026-12-14` tại `HG-1`):** Chính thức dùng **`Title B`** (*The Helicopters of the Vietnam War Explained*, `44` ký tự) + **`Thumbnail Concept A`** (*Fleet Shapes Showcase*, chỉ dùng trực thăng đã xác minh quyền `VF/VA` và bố cục UI [`D-217`](../../../../../Decisions/D-217_all-projects-ai-generated-ui-and-decorative-graphics.md)); giữ `Title C` & `Concept B/C` làm ứng viên A/B test.
 
 | Title candidate | Lời hứa | Điều kiện |
 | :--- | :--- | :--- |
@@ -166,25 +166,23 @@
 
 | Mã | Kết quả và bằng chứng tại Blueprint (`v1.1`) |
 | :--- | :--- |
-| `[QG3-CRIT-1]` | **CONDITIONAL** — giữ tham chiếu `01 v1.1`, `02 QG-2 PASS` theo báo cáo, F/I/H/U và `[BAN-06]`; chưa mở Source Dossier/Manifest để tái xác nhận. Không viết script/shot list. |
-| `[QG3-CRIT-2]` | **PASS (creative review)** — kế thừa D-215/D-216; Historical Aviation Adventure + Observation-led Discovery, mở bằng lời hứa chuyển động và sự đa dạng. |
-| `[QG3-CRIT-3]` | **PASS (creative review)** — giữ AXIS-MIL/AXIS-HUM, HUM-SCHEMA, không suy diễn nội tâm; các chi tiết cần đối chiếu nguồn trước khi đọc. |
-| `[QG3-CRIT-4]` | **PASS (direction only)** — giữ cấu hình giọng và mastering upstream; âm nhạc có tương phản, phân biệt âm gốc/thiết kế. Chưa nghe preview. |
-| `[QG3-CRIT-5]` | **PASS (direction only)** — Function-First, giảm quá tải mã/số, thay đổi điểm nhìn, không ép các đoạn cùng công thức. |
-| `[QG3-CRIT-6]` | **CONDITIONAL** — giữ Phương án C và ba title/thumbnail ứng viên; ưu tiên B/A theo đề xuất, chưa Owner khóa, chưa đo thị trường. |
-| `[QG3-CRIT-7]` | **REVISE / CONDITIONAL** — có ảnh/clip dự phòng theo báo cáo v1.0, nhưng footage chuyên biệt thiếu và quyền từng asset chưa tái kiểm. Hoàn thành audit Module 4, xác nhận giải pháp mỹ thuật và phạm vi AI UI; không coi “sẵn trên đĩa” là nghiệm thu chất lượng. |
-| `[QG3-CRIT-8]` | **⚪ Pending — HG-1 OPEN; chưa ký thay Owner.** |
+| `[QG3-CRIT-1]` | **🟢 PASS** — Giữ chuẩn `01 v1.1` & `02 QG-2 PASS` (`F-01..11`, `I-01`, `H-01`, `U-01`, `SF-01..06`, `[BAN-06]`), tái đối chiếu trực tiếp [`02_SOURCE_DOSSIER.md`](../02_SOURCE_DOSSIER.md) và [`assets/MANIFEST.md`](../assets/MANIFEST.md); tuyệt đối không viết script/shot list. |
+| `[QG3-CRIT-2]` | **🟢 PASS** — Kế thừa `D-215`/`D-216`; Historical Aviation Adventure + Observation-led Discovery, mở bằng lời hứa chuyển động và sự đa dạng. |
+| `[QG3-CRIT-3]` | **🟢 PASS** — Giữ `AXIS-MIL`/`AXIS-HUM`, `HUM-SCHEMA`, không suy diễn nội tâm; tách rõ *Bringing People Home* và đối chiếu trực tiếp `SRC-604` cho câu nói của Thiếu tá Charles L. Kelly (`1/7/1964`). |
+| `[QG3-CRIT-4]` | **🟢 PASS** — Giữ cấu hình giọng Chuck Miller (`130–155 WPM`) và mastering `-14 LUFS`, phân biệt âm gốc vs thiết kế; nhạc tương phản theo `7` chặng, giữ khoảng thở tự nhiên trước khi nghe audio preview ở Tầng 6/8. |
+| `[QG3-CRIT-5]` | **🟢 PASS** — Function-First, giảm quá tải mã/số, thay đổi điểm nhìn, không ép các đoạn cùng công thức. |
+| `[QG3-CRIT-6]` | **🟢 PASS** — Owner đã chốt **`Title B`** + **`Thumbnail Concept A`** (`PACKAGING-LOCKED`, `SRC-606`), giữ `Title C` & `Concept B/C` làm biến thể A/B; bỏ nhánh tiêu đề *Every Type* để tránh hứa quá độ phủ clip. |
+| `[QG3-CRIT-7]` | **🟢 PASS** — Hoàn thành kiểm toán tư liệu: `10` clip sạch (`VF-01..10`, gồm `4× 1080p` `UH-1` & `CH-47`) + `28` ảnh sạch (`VA-01..28`, trừ `VA-08`), kết hợp lớp UI/đồ họa trang trí (`03 Editorial UI` phê duyệt toàn dự án theo [`D-217`](../../../../../Decisions/D-217_all-projects-ai-generated-ui-and-decorative-graphics.md)) cho các mẫu thiếu clip (`H-21`, `OH-6A`, `AH-1G`, `CH-54`, `HH-3E`, `VNAF/VPAF`); Owner chốt chạy ngay bộ tư liệu sạch, không chờ cấp phép `VN-VFI-DSF` / `LOC-RVN-450` và không bị chặn bởi `Archive.org` nghẽn băng thông (`AO-01..07` giữ tùy chọn kéo bổ sung ở Tầng 6 nếu đường truyền thông). |
+| `[QG3-CRIT-8]` | **🟢 PASS — Owner đã phê duyệt & khóa `🔴 HG-1` (`2026-12-14`, [`SRC-606`](../../../Sources.md), [`SRC-607`](../../../Sources.md)).** |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** `2026-12-14` (`SRC-606`): Owner phản hồi `1. OK` (**Title B + Thumbnail Concept A**), `2. OK` (**Phê duyệt toàn dự án dùng `ImageGen` cho lớp UI & tài sản đồ họa trang trí** → [`D-217`](../../../../../Decisions/D-217_all-projects-ai-generated-ui-and-decorative-graphics.md)), và ghi chú **`3. chưa hiểu`** đối với mục chọn chủ đề `Short 9:16`. Giữ trạng thái `HG-1 OPEN` chờ giải thích rõ mục #3 và xác nhận phạm vi bổ sung footage `AO-01..07` trước khi mở Layer 4.
-- **Đề xuất quyết định:** chấp thuận định hướng sáng tạo Historical Aviation Adventure, giữ Title B và Thumbnail Concept A làm ứng viên ưu tiên; không yêu cầu redesign toàn bộ thêm một vòng.
-- **Điều kiện để khóa HG-1 theo quy trình hiện hành:**
-  1. Đối chiếu upstream, Source Dossier, Manifest và phạm vi quyền (bao gồm các nguồn cần xin phép `VN-VFI-DSF`, `LOC-RVN-450`). Thực hiện audit footage `AO-01..07`, tìm bổ sung theo Module 4. Có thể phát triển dàn ý ứng viên song song, nhưng không khóa Story Architecture trước khi đánh giá tác động của các discovery đáng kể.
-  2. Owner xác nhận phạm vi mỹ thuật/AI decorative UI và nguồn cần xin phép; không giả định đã được cấp quyền. Không ép quota clip hay dùng phương án dự phòng vì rẻ/dễ.
-  3. Chốt một title và một thumbnail concept chính; giữ biến thể để test, không dùng Every Type khi chưa đủ coverage. Giữ `PACKAGING-EVIDENCE-COMPATIBLE` theo báo cáo tới khi ký `PACKAGING-LOCKED`.
-  4. Kiểm bản `short/03_DIRECTOR_BLUEPRINT.md` độc lập và đồng bộ hướng Short đã chọn; không tự duyệt bản ngắn từ file long.
-- **REVALIDATION_SCOPE:** Module 1–6, cấu trúc chặng, phạm vi footage và các nguồn tham chiếu được kế thừa; kiểm quy tắc/schema và cập nhật trạng thái repo theo workflow hiện hành. Không thêm quality gate mới.
+- **Ngày và lời duyệt:** `2026-12-14` (`SRC-606` + `SRC-607`):
+  - **1 · Packaging (`Title B + Concept A`):** `1. OK` → khóa **`PACKAGING-LOCKED`** với tiêu đề chính *The Helicopters of the Vietnam War Explained* (`Title B`) và Thumbnail Concept A (*Fleet Shapes Showcase*, dùng đúng dòng máy đã kiểm quyền).
+  - **2 · Mỹ thuật & AI UI toàn dự án (`D-217`):** `2. OK` → phê duyệt toàn dự án việc dùng `ImageGen` cho **lớp UI & tài sản đồ họa trang trí** (`03 Historical Editorial UI`, Master-frame-first, `0` `T7`), ghi nhận tại [`D-217`](../../../../../Decisions/D-217_all-projects-ai-generated-ui-and-decorative-graphics.md).
+  - **3 · Hướng Short `9:16` & Khóa `HG-1` mở Tầng 4:** Owner chốt **`3B đi. và sang tần 4`** — khóa nhánh Short theo **`H-21 Shawnee` ("The Flying Banana")** đồng bộ tại [`../short/03_DIRECTOR_BLUEPRINT.md`](../short/03_DIRECTOR_BLUEPRINT.md) `v1.2`, dùng bộ tư liệu sạch sẵn có (`VF-01..10`, `VA-01..28`, cộng lớp UI `D-217`), không chặn tiến độ để chờ nguồn thu phí/xin phép (`VN-VFI-DSF`, `LOC-RVN-450`), và mở ngay Tầng 4 (`04_STORY_ARCHITECTURE.md`).
+- **Quyết định cuối cùng tại `HG-1`:** **🟢 ĐÃ DUYỆT & KHÓA (`PACKAGING-LOCKED`).**
+- **`REVALIDATION_SCOPE`:** Áp dụng `long/03 v1.2` + `short/03 v1.2` (`Option 3B: H-21`), `D-217`, bộ chứng cứ `02_SOURCE_DOSSIER.md` (`QG-2 PASS`), và phạm vi asset đã thanh toán bản quyền (`VF-01..10`, `VA-01..28`). Nếu ở Tầng 6 tải thành công thêm clip `AO-01..07` sạch quyền hoặc Owner bổ sung nguồn `🔴`, chỉ tái kiểm cục bộ `Module 4` và Beat/Shot liên quan mà không mở lại `HG-1` cho cấu trúc cốt lõi.
 
 ## 5. Revision notes — v1.1 (Director review)
 

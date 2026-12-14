@@ -4,26 +4,27 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS -->
 - **Video:** The Helicopters of the Vietnam War Explained — Funnel Short (`every-type-of-vietnam-war-helicopter-explained`)
 - **Định dạng:** Bản ngắn 9:16 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** `Profile A: Short 9:16` · **`REALIZATION_PROFILE`:** `Historical Aviation Adventure Documentary` — *Footage-led Historical Discovery × Illustrated Curiosity* (`VF-01, VF-02, VF-04` + `VA-17, VA-18`, kèm phương án thay thế `H-21` `VA-01 / AO-01`, `0` `T7`, `0` `T8` tại [`../assets/MANIFEST.md`](../assets/MANIFEST.md))
+- **Hồ sơ Đạo diễn (`ACTIVE_DIRECTING_PROFILE`):** `Profile A: Short 9:16` · **`REALIZATION_PROFILE`:** `Historical Aviation Adventure Documentary` — *Footage-led Historical Discovery × Mechanical Paradox* (`VF-01`, `VF-03` + `VA-01`, kết hợp lớp UI/đồ họa [`D-217`](../../../../../Decisions/D-217_all-projects-ai-generated-ui-and-decorative-graphics.md); `0` `T7`, `0` `T8` tại [`../assets/MANIFEST.md`](../assets/MANIFEST.md); giữ `AO-01 LC-47746a` tùy chọn Tầng 6)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes (`Track EN` · Trụ cột `01 · Military Encyclopedia`)
 - **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-3` / 🔴 `HG-1`
-- **Trạng thái:** REVISE <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
-- **ARTIFACT_VERSION:** `1.1` — Synced to [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md) `v1.1` *(chuyển trọng tâm sang phát hiện thị giác độc lập `CH-54 Skycrane` hoặc `H-21 "Flying Banana"` theo Module 6 `long/03 v1.1`; `HG-1 OPEN`)*
+- **Trạng thái:** 🟢 Owner đã duyệt (HG-1) <!-- ENUM: "🟡 Draft", "REVISE", "HOLD", "PIVOT", "BLOCKED", "🟡 Chờ Owner duyệt (HG-1)", "🟢 Owner đã duyệt (HG-1)" -->
+- **ARTIFACT_VERSION:** `1.2` — Locked Option **`3B` (`H-21 Shawnee` — *"The Flying Banana"*)** *(Owner duyệt [`SRC-607`](../../../Sources.md): `"3B đi. và sang tần 4"`, `PACKAGING-LOCKED`, đồng bộ [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md) `v1.2`)*
 
 ---
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 
-- **Trải nghiệm chủ đạo (chuyển từ số liệu sang phát hiện thị giác theo `long/03 v1.1` Module 6):** Thay vì kể một phép thử số liệu `UH-1D/H` khô cứng, bản dọc `9:16` (phễu [`D-088`](../../../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)) đặt người xem ngay trước **một câu đố nhìn thấy bằng mắt trong 3 giây đầu**: sau khung cảnh những chiếc trực thăng thân đầy đặn quen thuộc (`VF-01/02`), màn hình đưa thẳng ra **`CH-54 Tarhe` ("Skycrane")** (`VA-17` Việt Nam, `VA-18`) — chiếc trực thăng đã bỏ trống hoàn toàn phần thân bụng giữa để biến thành một *"khung xương sống bay"* khổng lồ, giải thích gọn lịch sử vì sao người ta cần hình dáng kỳ dị ấy cho những khối hàng cồng kềnh mà không chiếc máy bay thân kín nào nhét vừa. *(Phương án dự bị B: `H-21 "Flying Banana"` nếu Owner muốn kéo clip `AO-01 LC-47746a` trước `HG-2`.)*
+- **Trải nghiệm chủ đạo (Phương án `3B` được Owner chọn tại `HG-1`):** Bản dọc `9:16` (phễu [`D-088`](../../../../../Decisions/D-088_amn13-start-shorts-long-form-main.md)) mở bằng một câu hỏi nhìn thấy ngay trong `3` giây đầu: đặt bóng dáng cong kỳ lạ của chiếc **`H-21C Shawnee`** (*"The Flying Banana"*, `VA-01`) đối chiếu cạnh hình dáng trực thăng tua-bin **`UH-1 Huey`** (`VF-01` / `VF-03`) để khán giả tự hỏi vì sao trực thăng Mỹ đời đầu vào miền Nam Việt Nam cuối năm `1961` lại có hình dáng như thế — và vì sao động cơ piston nóng bức (`~1 hp / 3 lb` trọng lượng động cơ) khiến nó nhanh chóng nhường bầu trời lại cho thế hệ trực thăng tua-bin vào giữa năm `1964` (`F-01, F-02, F-03`).
 - **Điều kiện đầu vào:**
-  - Đồng bộ [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md) `v1.1`, [`../01_EDITORIAL_DIRECTION.md`](../01_EDITORIAL_DIRECTION.md) `v1.1`, [`../02_SOURCE_DOSSIER.md`](../02_SOURCE_DOSSIER.md) (`F-07`, `F-01`, `SF-04`) và [`../assets/MANIFEST.md`](../assets/MANIFEST.md).
-  - Áp dụng đúng chuẩn tinh gọn `Profile A: Short 9:16` (`1–2` mệnh đề cốt lõi `F-07` / `F-01`, `4–5` tư liệu sạch quyền đã xác minh).
+  - Đồng bộ [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md) `v1.2`, [`../01_EDITORIAL_DIRECTION.md`](../01_EDITORIAL_DIRECTION.md) `v1.1`, [`../02_SOURCE_DOSSIER.md`](../02_SOURCE_DOSSIER.md) (`F-01`, `F-02`, `F-03`, `I-01`) và [`../assets/MANIFEST.md`](../assets/MANIFEST.md).
+  - Áp dụng đúng chuẩn tinh gọn `Profile A: Short 9:16` (`1–2` mệnh đề cốt lõi `F-01..F-03`, `3–4` tư liệu sạch quyền đã xác minh + đồ họa đối chiếu `D-217`).
 - **Ràng buộc định dạng & ngách:**
-  - Khung dọc `1080×1920`, thời lượng mục tiêu **`50–65 s`** (không kéo runtime bằng lặp cảnh hay số liệu).
+  - Khung dọc `1080×1920`, thời lượng mục tiêu **`50–60 s`** (không kéo runtime bằng lặp cảnh hay nhồi thông số).
   - **Vùng an toàn `9:16` (`03_STYLE_GUIDE.md` §1.2):** Toàn bộ chủ thể chính, chữ `T4` và nhãn `source-tag` giữ trong khung thoáng `top >= 12%` (`>= 230 px`), `bottom >= 28%` (`<= 1382 px`), `right >= 15%` (`<= 918 px`).
-  - **Phi thao tác & Phi bạo lực (`[BAN-01]`, `[BAN-06]`):** Chỉ dừng ở hình dáng bên ngoài, chức năng và bối cảnh lịch sử (`1966`, khoang tháo rời); **tuyệt đối không** giải thích kỹ thuật treo móc dây cẩu hay tối ưu tải trọng chiến thuật.
-- **Phụ thuộc trọng yếu:** `CH-54` hiện có ảnh lưu trữ `T1` sắc nét tại Việt Nam (`VA-17` `2957×2111`) và ảnh màu `T6` bảo tàng (`VA-18` `3840×2560`, cần ghi công `Alan Wilson CC BY-SA 2.0`), cùng `VF-01/02/04` làm đối trọng chuyển động thật; riêng `H-21 Flying Banana` có sẵn ảnh `VA-01` và cần kéo thêm `AO-01 LC-47746a` nếu muốn mở đầu bằng phim thật của `H-21`.
+  - **Phi thao tác & Phi bạo lực (`[BAN-01]`, `[BAN-06]`):** Chỉ giải thích bối cảnh lịch sử (`11/12/1961` tàu `USNS Core` cập bến Sài Gòn đến `27/6/1964` rút khỏi Lục quân Mỹ tại Việt Nam), cấu trúc hai cánh quạt song song và giới hạn vật lý piston trong khí hậu nhiệt đới; **tuyệt đối không** hướng dẫn kỹ thuật lái, bảo dưỡng hay bay chiến thuật.
+- **Tư liệu thực thi & dự phòng đã kiểm:**
+  - Đường truyền Archive.org (`AO-01 LC-47746a`) hiện nghẽn băng thông khi kiểm tải nhanh (`45 s`, [`VD-06`](../DECISIONS.md)), nên tuyến chính chạy ngay bằng ảnh lưu trữ NARA `VA-01` (`1361×1049`, hàng `H-21` trên đường băng `2/1963`), phim động `1080p` `VF-01` & `VF-03` (`UH-1` làm đối trọng tua-bin thực địa) cùng lớp `03 Historical Editorial UI` (`D-217`); giữ `AO-01` ở trạng thái tùy chọn nâng cấp nếu đường truyền thông thoáng ở Tầng 6.
 
 ---
 
@@ -31,10 +32,10 @@
 
 | Trục áp dụng (dẫn Layer 0) | Điểm tựa cụ thể | Quan hệ với câu chuyện và mã bằng chứng |
 | :--- | :--- | :--- |
-| **`[AXIS-MIL]`** *(Trụ cột `01` — Phát hiện hình dáng & lịch sử thiết kế `9:16`)* | **Trực thăng cần cẩu bay `CH-54 Tarhe` ("Skycrane", `1966`)** (`F-07`, `SF-04`, `SRC-563` tr. `119, 274`) *(hoặc đối ứng `H-21 Shawnee` "Flying Banana" `F-01`)*. | Một khung hình đủ gây tò mò tự nhiên: vì sao bỏ luôn cả khoang thân máy bay để chỉ giữ lại xương sống, buồng lái và bốn chân cao? |
-| **`[AXIS-HUM]`** *(Neo bối cảnh con người không gượng gạo)* | **Con người đứng cạnh gầm khung rỗng trên sân bay Việt Nam (`VA-17`) và nhu cầu chở các khối trang bị/buồng phẫu thuật nguyên khối** (`SRC-563` tr. `274`). | Neo tỷ lệ khổng lồ vào kích thước con người đứng bên dưới trên đường băng thật mà không cần bịa kịch tính. |
+| **`[AXIS-MIL]`** *(Trụ cột `01` — Phát hiện hình dáng & giới hạn công nghệ `9:16`)* | **Trực thăng hai cánh quạt `H-21C Shawnee` ("The Flying Banana", `1961–1964`) đối chiếu `UH-1 Huey`** (`F-01`, `F-02`, `F-03`, `SRC-563` tr. `13–14, 270`). | Một khung hình đủ đặt dấu hỏi: trước khi chiếc Huey trở thành biểu tượng, bầu trời Việt Nam từng mở màn bằng cỗ máy thân cong gắn động cơ piston ồn và nóng này. |
+| **`[AXIS-HUM]`** *(Neo bối cảnh con người không gượng gạo)* | **Hai đại đội `8th` & `57th` cập cảng Sài Gòn ngày `11/12/1961` trên tàu `USNS Core` và những phi công–tổ lái trực tiếp vật lộn với khí hậu nóng ẩm nhiệt đới (`VA-01`)**. | Đặt máy bay vào thời điểm thật (`12/1961–6/1964`) với quy mô `20` lính mỗi chuyến chở quân mà không bịa nội tâm tổ lái. |
 
-**`[HUM-SCHEMA]`:** `N/A` tiểu sử cá nhân riêng (giữ câu chuyện thiết kế–quy mô đại chúng; tuyệt đối không suy diễn tâm lý nhân sự mặt đất trong ảnh `VA-17`).
+**`[HUM-SCHEMA]`:** `N/A` tiểu sử cá nhân riêng (giữ góc nhìn thiết kế–lịch sử đại chúng; không suy diễn cảm xúc người đứng cạnh đường băng trong `VA-01`).
 
 ---
 
@@ -42,77 +43,76 @@
 
 ### Module 1 — Hướng Sáng tạo, Narrative Engine & Lời hứa Người xem
 
-- **Hướng sáng tạo:** Đồng bộ hoàn toàn [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md) `v1.1` (*Historical Aviation Adventure Documentary*, `Battlefield Bronze / editorial print`, nhẹ nhàng tò mò, không giọng thuyết trình thông số).
-- **Trình tự khán giả:** Nhìn thoáng bóng trực thăng quen thuộc trong chiến tranh (`VF-01` hoặc `VF-02`) $\rightarrow$ bất ngờ khựng lại trước bức ảnh thật chiếc **`CH-54` khuyết sạch bụng giữa** (`VA-17`) $\rightarrow$ nhìn rõ tỷ lệ con người đứng dưới gầm máy bay $\rightarrow$ hiểu lý do lịch sử (đôi khi thứ cần chở là cả một buồng phẫu thuật dã chiến hay khẩu pháo nguyên khối không nhét vừa bất kỳ khoang kín nào, đến mức tự trọng `20.700 lb` lại cẩu nổi đúng `20.760 lb`, `F-07`) $\rightarrow$ mở cầu nối tự nhiên sang bản dài `EP-03`.
-- **Narrative Engine:** `Footage-led Historical Discovery × Visual Scale Surprise`.
-- **Hướng đề xuất & đánh đổi:** Bỏ hướng cũ (`UH-1D` `184 lb` nặng số liệu & dễ bị lặp cảm giác bài toán động cơ) theo góp ý `long/03 v1.1` Module 6. Chọn **`CH-54 Skycrane` (chạy ngay bằng `VA-17/18 + VF-01/04`)** làm hướng đề xuất chính, đồng thời giữ **`H-21 Flying Banana` (`VA-01 + AO-01`)** làm phương án B cho Owner chọn tại `HG-1`.
+- **Hướng sáng tạo:** Đồng bộ hoàn toàn [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md) `v1.2` (*Historical Aviation Adventure Documentary*, `Battlefield Bronze / editorial print`, nhẹ nhàng tò mò, không giọng đọc bảng thông số).
+- **Trình tự khán giả:** Bắt gặp ngay đường thân cong kỳ lạ của **`H-21C Shawnee`** trên đường băng Việt Nam (`VA-01`) đối chiếu thoáng với **`UH-1`** (`VF-03`) $\rightarrow$ nghe câu chuyện chuyến tàu `USNS Core` đưa hai đại đội đầu tiên đến Sài Gòn cuối `1961` (`F-01`) $\rightarrow$ hiểu nút thắt vật lý (`1 mã lực` cần tới `~3 pound` động cơ piston, cộng khí hậu nóng ẩm làm tụt lực nâng, `F-02, F-03`) $\rightarrow$ thấy lý do Lục quân Mỹ phải rút `H-21` khỏi chiến trường giữa `1964` để chuyển sang động cơ tua-bin $\rightarrow$ mở cầu nối tự nhiên sang bản dài `EP-03`.
+- **Narrative Engine:** `Footage-led Historical Discovery × Visual Shape Surprise`.
+- **Lý do chốt `3B`:** `H-21 Shawnee` vừa tạo ấn tượng thị giác tức thì trên màn hình dọc (*"con chuối bay"*), vừa đóng vai trò **chương mở đầu tự nhiên** cho cả bản dài (*The Helicopters of the Vietnam War Explained*), giúp khán giả xem xong Short muốn bấm tiếp sang tập dài để gặp những hình dáng dị biệt khác (`CH-54`, `HH-3E`, `Mi-6`).
 
 ---
 
 ### Module 2 — Trải nghiệm, Packaging-to-Opening Bridge & Nhịp
 
-- **Packaging (`PACKAGING-EVIDENCE-COMPATIBLE` — trình khóa `HG-1`):**
-  - **Tiêu đề chính đề xuất (`<= 55` ký tự):** **`The Vietnam Helicopter That Threw Away Its Body`** (`48` ký tự).
-  - **Biến thể A/B / Phương án B (`H-21`):** **`Why This Helicopter Had No Middle`** (`34` ký tự) · *(Nếu chọn phương án `H-21`: `Why Early Vietnam Choppers Looked Like Bananas`, `47` ký tự).*
-  - **Khung mở (`0–3 s`, vùng an toàn `y: 260–1320 px`):** Đặt ảnh thật `CH-54` tại Việt Nam (`VA-17`) ở trung tâm với người lính đứng bên dưới làm thước đo tỷ lệ; nhãn biên tập nhỏ gọn không giật gân, tránh mọi chữ debug hay khung vàng toàn màn hình.
-- **Nhịp & Cầu nối (`~50–62 s`):**
-  - `0–12 s`: Hook thị giác `VA-17` + tương phản với khoang kín `UH-1` (`VF-02`).
-  - `12–32 s`: Giải thích trực quan ý tưởng *cần cẩu bay có phần bụng rỗng* (`VA-18` đối chiếu `VA-17`) và con số một dòng duy nhất dễ nhớ: nặng `~20.700 lb`, cẩu đúng cỡ trọng lượng của chính nó (`F-07`).
-  - `32–46 s`: Các loại tải bất ngờ thay cho cabin cố định (`buồng phẫu thuật dã chiến`, `máy ủi`, `máy bay hỏng`, `pháo hạng nặng`, đối chiếu `VF-04` cảnh cẩu nặng thật).
-  - `46–58 s`: Khép nhận thức (*"Một cuộc chiến không chỉ có một hình dáng trực thăng"*) và mở cầu nối `D-088` về bản dài **`The Helicopters of the Vietnam War Explained`**.
+- **Packaging (`PACKAGING-LOCKED` — Owner khóa `2026-12-14` tại `HG-1`, `SRC-607`):**
+  - **Tiêu đề chính (`<= 55` ký tự):** **`Why Early Vietnam Helicopters Bent Like Bananas`** (`48` ký tự).
+  - **Biến thể A/B:** **`Why This 1961 Chopper Looked Like a Banana`** (`42` ký tự).
+  - **Khung mở (`0–3 s`, vùng an toàn `y: 260–1320 px`):** Đặt ảnh thật hàng `H-21C` trên đường băng `1963` (`VA-01`) làm chủ thể trung tâm kết hợp khung đồ họa chỉ đường thân cong `03 Historical Editorial UI` (`D-217`), đối chiếu nhanh bóng cánh quạt `UH-1` (`VF-01`); không chèn chữ giật gân hay khung cảnh báo giả.
+- **Nhịp & Cầu nối (`~54–58 s`):**
+  - `0–8 s`: Hook hình dáng cong của `H-21` (`VA-01`) đặt câu hỏi vì sao trực thăng Mỹ đời đầu trông lạ như vậy.
+  - `8–21 s`: `11/12/1961` — tàu `USNS Core` đưa hai đại đội đầu tiên mang `H-21C` (`~80 knots`, chở `20` lính, hai cánh quạt song song bỏ cánh quạt đuôi) vào Sài Gòn (`F-01`).
+  - `21–36 s`: Gặp khí hậu nóng ẩm Việt Nam (`F-02, F-03`): động cơ piston nặng (`~1 hp / 3 lb`) hụt công suất rõ rệt so với động cơ tua-bin gọn nhẹ trên chiếc Huey (`VF-01` / `VF-03`).
+  - `36–51 s`: Trước `27/6/1964`, `H-21` rút khỏi tác chiến Lục quân Mỹ tại Việt Nam (`F-01`), mở đầu cuộc bùng nổ hàng loạt hình dáng trực thăng mới trong bản dài **`The Helicopters of the Vietnam War Explained`** (`D-088`).
 
 ---
 
 ### Module 3 — Trình tự Thông tin, Khả năng hiểu & Tiến triển
 
-| Chặng (`~55 s`) | Người xem học gì và vì sao quan trọng | Giá trị & lý do đi tiếp | Bằng chứng & giới hạn |
+| Chặng (`~56 s`) | Người xem học gì và vì sao quan trọng | Giá trị & lý do đi tiếp | Bằng chứng & giới hạn |
 | :--- | :--- | :--- | :--- |
-| **1 · Visual Oddity (`0–12 s`)** | Thấy chiếc trực thăng khuyết mất toàn bộ phần thân giữa trên sân bay Việt Nam `~1966`. | Tò mò thị giác tức thì trên feed dọc (*"Phần bụng máy bay đâu rồi?"*). | `F-07`, `VA-17`, `VF-02`. Thiết yếu. |
-| **2 · Why Strip the Cabin? (`12–32 s`)** | Cabin kín giới hạn kích thước hàng; tháo bỏ bụng máy bay biến toàn thân thành khung cẩu nặng bằng chính tự trọng của nó (`~20.700 lb`). | Cảm giác *"puzzle clicking"* khi nhìn cấu trúc xương sống rỗng `VA-18`. | `F-07`, `SF-04`, `VA-18`. Thiết yếu (giữ nhãn bảo tàng `T6`). |
-| **3 · Real Wartime Jobs (`32–46 s`)** | Chở cả khoang phẫu thuật, máy ủi, thu hồi máy bay hỏng và pháo lớn mà không phụ thuộc khoang chứa cố định. | Thấy quy mô khác biệt so với hình ảnh Huey chở quân thông thường (`VF-04`). | `F-07`, `VF-04` *(hoặc clip `CH-54` bổ sung nếu tìm được)*. Thiết yếu. |
-| **4 · Long-Form Bridge (`46–58 s`)** | `CH-54` chỉ là một trong nhiều hình dáng dị biệt cùng bay trên bầu trời Việt Nam (`D-088`). | Chuyển mượt sang bản dài khám phá đủ các lực lượng & hai phía Việt Nam. | `I-01`, `VF-01`. Thiết yếu. |
+| **1 · Shape Hook (`0–8 s`)** | Thấy `H-21C Shawnee` ("Flying Banana") với thân cong ngược đời hoàn toàn khác `UH-1`. | Giữ chân ngay ở `3` giây đầu feed dọc bằng hình dáng thật. | `F-01`, `VA-01`, `VF-01`. Thiết yếu. |
+| **2 · The 1961 Arrival (`8–21 s`)** | `11/12/1961`, hai đại đội trực thăng đầu tiên cập bến Sài Gòn bằng `H-21C` hai cánh quạt song song chở `20` người. | Nối trực tiếp hình dáng lạ với khoảnh khắc lịch sử mở màn kỷ nguyên trực thăng ở Việt Nam. | `F-01` (`SRC-563` tr. `13–14, 270`), `VA-01`. Thiết yếu. |
+| **3 · Heat & Engine Wall (`21–36 s`)** | Động cơ piston cồng kềnh (`~1 hp / 3 lb` trọng lượng động cơ) sụt lực nâng mạnh trong nhiệt ẩm nhiệt đới, thua xa động cơ tua-bin gọn nhẹ của `UH-1`. | Cảm giác vỡ lẽ *"nguyên nhân vật lý"* thay vì đọc thông số suông. | `F-02`, `F-03` (`SRC-592`, `SRC-604`), `VF-03`. Thiết yếu. |
+| **4 · Turnover & Bridge (`36–56 s`)** | Rút khỏi tác chiến Lục quân Mỹ tính đến `27/6/1964`, mở đường cho toàn bộ thế hệ trực thăng mới trong tập dài `EP-03` (`D-088`). | Chốt gọn nhận thức lịch sử và dẫn mượt sang bản dài *The Helicopters of the Vietnam War Explained*. | `F-01`, `I-01`, `VF-01`. Thiết yếu. |
 
 ---
 
 ### Module 4 — Bản sắc Hình ảnh, Tư liệu & Visual Payoff
 
-- **Bản sắc & Safe Zone (`9:16`):** Nền *Battlefield Bronze* / giấy lưu trữ sạch (`Historical Aviation Adventure`), `source-tag` đặt ở `y = 238 px` trong vùng an toàn; phân tách rạch ròi `T1-ARCHIVE` (`VA-17`, `VF-01/02/04`) với `T6-CONTEMPORARY` (`VA-18` + ghi công `Alan Wilson CC BY-SA 2.0`). Kiểm thử thêm khả năng tìm clip động đúng `CH-54` (hoặc `H-21` từ `AO-01`) trước `HG-2` để tránh lệ thuộc quá nhiều vào ảnh tĩnh.
+- **Bản sắc & Safe Zone (`9:16`):** Nền *Battlefield Bronze* / giấy lưu trữ sạch (`Historical Aviation Adventure`), `source-tag` đặt ở `y = 238 px` trong vùng an toàn; phân tách rõ ảnh `T1-ARCHIVE` (`VA-01`), phim `T1-ARCHIVE` (`VF-01`, `VF-03`, ghi công `US National Archives · 127-R-4819` cho `VF-01`) với lớp đồ họa chỉ dẫn/đối chiếu `03 Editorial UI` (`D-217`).
 
 | Bước chuyển | Hình cần thấy & nguồn | Quyền & nhãn công khai | Dự phòng |
 | :--- | :--- | :--- | :--- |
-| **Khoang rỗng `CH-54`** | `VA-17` (`NARA Vietnam Photo Service`, `2957×2111`) + `VF-02` (`1080p` `UH-1` khoang kín đối chiếu). | `🟢 CLEARED` (`PD-USGov` / `127-R-4819 CC BY 3.0`). | Nếu chọn phương án `H-21`: thay bằng `VA-01` + `AO-01`. |
-| **Cận cảnh khung xương** | `VA-18` (`CH-54A #18438`, `3840×2560`). | `🟢 CLEARED WITH CONDITIONS` (ghi công `Alan Wilson CC BY-SA 2.0`, nhãn bảo tàng `T6`). | Cắt góc chi tiết khác trên `VA-17`. |
-| **Cảnh cẩu thực địa** | `VF-04` (`ARC 31818` `CH-47` cẩu nặng thật, gắn chú thích đúng mẫu *CH-47 heavy lift*) hoặc clip `CH-54` nếu tìm được trước `HG-2`. | `🟢 CLEARED PD-USGov` (cấm dán nhầm nhãn `VF-04` thành `CH-54`!). | Đồ họa tỷ lệ kích thước `T4` sạch. |
+| **Thân cong `H-21` 1963** | `VA-01` (`111-CCV-100-CC22653`, `1361×1049`, hàng `H-21` trên sân bay `2/1963`) + đồ họa nét chỉ hình dáng `03 Editorial UI` (`D-217`). | `🟢 CLEARED` (`PD-USGov`). | Nếu kéo được `AO-01 LC-47746a` ở Tầng 6: chèn đoạn `H-21` cất cánh thật thay một nửa thời lượng ảnh tĩnh `VA-01`. |
+| **Đối trọng tua-bin `UH-1`** | `VF-01` (`127-R-4819`, `1080p`) & `VF-03` (`Lai Khê`, `PD-USGov`) + đồ họa đối sánh tỷ lệ piston/tua-bin `T4` (`D-217`). | `🟢 CLEARED` (`CC BY 3.0` ghi công NARA `127-R-4819` / `PD-USGov`). | Không thiếu vì `VF-01..03` đã nằm sẵn trên đĩa. |
+| **Cầu nối tập dài `EP-03`** | Nhịp cắt nhanh lưới các thế hệ kế tiếp đã sạch quyền (`VF-04` `CH-47`, `VA-12` `AH-1G`, `VA-17` `CH-54`) dẫn về tiêu đề bản dài. | `🟢 CLEARED` (`PD-USGov`). | Giữ `VF-04` + thẻ tiêu đề `EP-03` sạch tối giản. |
 
 ---
 
 ### Module 5 — Bản sắc Âm thanh & Trải nghiệm Nghe
 
-- **Giọng & Nhạc (`Curious retro / adventure`):** Giữ cấu hình giọng `Eleven v4` thống nhất với bản dài (nhịp nhanh hơn hợp `9:16` nhưng không `retime` cưỡng bức), âm gốc `VF` tắt sạch, nhạc nhịp khám phá hàng không nhẹ nhàng, chừa `~0.8 s` dừng tự nhiên đúng lúc ảnh `VA-17` lộ phần thân rỗng.
+- **Giọng & Nhạc (`Curious retro / adventure`):** Giữ cấu hình giọng `Eleven v4` thống nhất với bản dài (`160–180 WPM` tự nhiên theo `03_STYLE_GUIDE.md` §4.2, không kéo nén âm), âm gốc `VF` tắt sạch, nhạc nhịp hàng không cổ điển nhẹ có đoạn ngắt gọn `~0.6 s` khi so ảnh piston với tiếng cánh quạt tua-bin thiết kế.
 
 ---
 
 ### Module 6 — Góc nhìn Biên tập, Tiếp cận & Storytelling Fuel
 
-- **Audience Contract (`NO PRIOR MODEL`):** Gọi rõ *"flying crane helicopter"* trước mã hiệu `CH-54 Tarhe`; chỉ dùng `1` mốc niên đại (`1966`) và `1` cặp số tỷ trọng dễ hình dung; dẫn mượt về [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md).
+- **Audience Contract (`NO PRIOR MODEL`):** Gọi ngay *"the bent, twin-rotor H-21 — nicknamed the Flying Banana"* trước khi nêu thuật ngữ động cơ piston vs tua-bin; dùng tối đa `2` mốc ngày ngắn (`December 1961`, `June 1964`) và dẫn mượt về [`../long/03_DIRECTOR_BLUEPRINT.md`](../long/03_DIRECTOR_BLUEPRINT.md).
 
 ---
 
 ## 4. QG-3 & 🔴 HG-1
 
-| Mã | Kết quả và bằng chứng tại Short Blueprint (`v1.1`) |
+| Mã | Kết quả và bằng chứng tại Short Blueprint (`v1.2 — Option 3B`) |
 | :--- | :--- |
-| `[QG3-CRIT-1]` | **🟢 PASS** — Chỉ dùng `F-07` & `I-01` đã khóa ở `QG-2`; phi thao tác tuyệt đối, không viết lời thoại hay shot list. |
-| `[QG3-CRIT-2]` | **🟢 PASS** — Đồng bộ triết lý `Historical Aviation Adventure` với `long/03 v1.1`; mở giây `0–3 s` bằng hình dáng `CH-54` gây tò mò tức thì. |
-| `[QG3-CRIT-3]` | **🟢 PASS** — Giữ `[AXIS-MIL]` + neo tỷ lệ con người mặt đất `[AXIS-HUM]`. |
-| `[QG3-CRIT-4]` | **🟢 PASS** — Tách âm thiết kế vs tư liệu, nhịp lặng quan sát tự nhiên. |
-| `[QG3-CRIT-5]` | **🟢 PASS** — Tuân thủ safe zone `9:16`, *Function-First*. |
-| `[QG3-CRIT-6]` | **🟢 PASS** — Đối chiếu xong đánh đổi giữa phương án `UH-1D 184 lb` cũ và phát hiện thị giác `CH-54` / `H-21`. |
-| `[QG3-CRIT-7]` | **CONDITIONAL (đồng bộ `long/03 v1.1`)** — Kiểm khả năng bổ sung `1` clip động đúng mẫu `CH-54` hoặc kéo `AO-01` (`H-21`) trước khi khóa Layer 4 để không dựa hoàn toàn vào ảnh tĩnh. |
-| `[QG3-CRIT-8]` | **⚪ Pending — HG-1 OPEN; chờ Owner duyệt đồng bộ với `long/03 v1.1`** |
+| `[QG3-CRIT-1]` | **🟢 PASS** — Chỉ dùng `F-01`, `F-02`, `F-03`, `I-01` đã khóa ở `QG-2`; phi thao tác tuyệt đối, không viết lời thoại hay shot list. |
+| `[QG3-CRIT-2]` | **🟢 PASS** — Đồng bộ triết lý `Historical Aviation Adventure` với `long/03 v1.2`; mở `0–3 s` bằng dáng cong `H-21` gây tò mò ngay lập tức. |
+| `[QG3-CRIT-3]` | **🟢 PASS** — Giữ `[AXIS-MIL]` + neo bối cảnh `12/1961` Sài Gòn `[AXIS-HUM]`, `0` suy diễn nội tâm. |
+| `[QG3-CRIT-4]` | **🟢 PASS** — Tách âm thiết kế vs tư liệu, nhịp ngừng hợp feed dọc. |
+| `[QG3-CRIT-5]` | **🟢 PASS** — Tuân thủ vùng an toàn `9:16` (`03_STYLE_GUIDE.md` §1.2), *Function-First*. |
+| `[QG3-CRIT-6]` | **🟢 PASS** — Owner đã chốt phương án **`3B` (`H-21 Shawnee`)** và `PACKAGING-LOCKED` tại [`SRC-607`](../../../Sources.md). |
+| `[QG3-CRIT-7]` | **🟢 PASS** — Bộ tư liệu tuyến chính (`VA-01`, `VF-01`, `VF-03`, `VF-04` + lớp đồ họa `03 Editorial UI` [`D-217`](../../../../../Decisions/D-217_all-projects-ai-generated-ui-and-decorative-graphics.md)) đã sạch quyền và sẵn sàng chạy ngay không cần chờ `AO-01`. |
+| `[QG3-CRIT-8]` | **🟢 PASS — Owner đã phê duyệt & khóa `🔴 HG-1` (`2026-12-14`, [`SRC-607`](../../../Sources.md): *"3B đi. và sang tần 4"*).** |
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** `[Chờ Owner — trình v1.1 ngày 2026-12-14]`
-- **Lựa chọn cho Owner:** Chốt **`CH-54 Skycrane`** (`VA-17/18`, chạy ngay) hay **`H-21 "Flying Banana"`** (`VA-01` + kéo `AO-01`), hay quay lại `UH-1D/H`?
-- **Packaging và `REVALIDATION_SCOPE`:** `[Chờ Owner khóa]`
+- **Ngày và lời duyệt:** `2026-12-14` (`SRC-607`): Owner chốt **`3B đi. và sang tần 4`** — phê duyệt phương án **`3B` (`H-21 Shawnee` — *"The Flying Banana"*)**, khóa **`PACKAGING-LOCKED`** với tiêu đề chính *Why Early Vietnam Helicopters Bent Like Bananas* (giữ *Why This 1961 Chopper Looked Like a Banana* làm biến thể A/B), và cho phép bước thẳng sang Tầng 4 (`04_STORY_ARCHITECTURE.md`).
+- **`REVALIDATION_SCOPE`:** Đồng bộ `short/03 v1.2` + `long/03 v1.2`, `D-217`, `VA-01 + VF-01/03/04`. Nếu tải thêm được `AO-01 LC-47746a` ở Tầng 6, chỉ cập nhật cục bộ ô tư liệu trong Beat Sheet mà không mở lại `HG-1`.
