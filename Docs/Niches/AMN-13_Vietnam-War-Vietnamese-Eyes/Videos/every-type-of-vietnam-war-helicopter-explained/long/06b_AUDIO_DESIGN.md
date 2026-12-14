@@ -10,7 +10,7 @@
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng `long/06_VISUAL_STORYBOARD.md`)
 - **Trạng thái:** 🟢 Pass (QG-6) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
 
-- **ARTIFACT_VERSION:** `1.2` · Đồng bộ `long/06_VISUAL_STORYBOARD v1.7`; đã **nghe chọn (`audition`) trực tiếp toàn bộ 6 tệp `BGM-23, 24, 25, 26, 10, 11`**, **loại `SFX-28` khỏi `S41`**, điều chỉnh `B14–B15` khỏi `BGM-24`, và khóa **Natural Runtime** theo voice take thật (giữ nguyên 100% cấu hình `Chuck Miller / Eleven v4` ở `05b v1.1`). Trình preview rủi ro cao kèm nhạc phối thật tại **`HG-2`**.
+- **ARTIFACT_VERSION:** `1.3` · Đồng bộ `long/06_VISUAL_STORYBOARD v1.8` & `long/en/05 + 05b v1.2` (`1,044` từ ≈ `423.2 s` @ `148 WPM`; giữ nguyên `Chuck Miller / Eleven v4`, tách Audition C `[chuckles]` riêng ở `05b §5b`); đã **nghe chọn (`audition`) trực tiếp toàn bộ 6 tệp `BGM-23, 24, 25, 26, 10, 11`**, **loại `SFX-28` khỏi `S41`**, điều chỉnh `B14–B15` khỏi `BGM-24`, và khóa **Natural Runtime** theo voice take thật (giữ nguyên 100% cấu hình `Chuck Miller / Eleven v4` ở `05b v1.2`). Trình preview rủi ro cao kèm nhạc phối thật tại **`HG-2`**.
 
 ---
 
@@ -22,7 +22,7 @@
 - S20–S24: `BGM-24` (`90.0s`, staccato detective nhẹ) **đạt audition riêng cho `B07–B08`** (`Loach`/`Cobra`); S25–S29: `BGM-25` (`120.0s`, nhịp trầm cơ khí + piano rải, `0` hit trailer) **đạt audition** cho `CH-47`/`CH-46`; S30–S32: `BGM-26` (`75.0s`, dây bay bổng) **đạt audition** cho `Skycrane`.
 - S33–S35: `BGM-10` (`30.0s`) là drone trầm tối giản dài đúng `30s` — dùng nhỏ (`-22 dBFS`) ở `S33–S34` rồi **rút tắt hoàn toàn trước `S35`** để lời trích Kelly (`T51–T52`) đứng trong khoảng lặng sạch (`SFX-25` chỉ dùng nếu nối take cần thiết); không loop `30s`, không SFX, không giả radio. Đề xuất thêm lựa chọn cue piano tiết chế (`§2b`) nếu Owner muốn ấm hơn drone `BGM-10`.
 - S36–S39: `BGM-26` hồi phục nhẹ ở `-21 dBFS` sau khoảng lặng Kelly rồi hạ dần ở `T58` để tránh cảm giác chiến thắng đột ngột; S40–S45 (`B14–B15`): qua audition, **`BGM-24` mang nét hóm hỉnh quá rõ nên không phù hợp hồ sơ `VNAF`/`919th`** — thay bằng đoạn mở tối giản trầm tĩnh của `BGM-25` (`0:00–0:45`, `-21 dBFS` không cao trào) hoặc cue trung lập mới (`§2b`) chờ Owner chọn từ bản preview; S46–S49: `BGM-11` (`take3`, `30.04s`, piano + dây ấm dịu) **đạt audition**, căn gọn tự nhiên theo voice take và phần kết thực tế.
-- **Natural Runtime (Không ép đủ `10:40`):** Toàn bộ mốc thời gian (`0:00–10:40`) là trần tham khảo tiền kỳ. Tại Tầng 8, dựng phim căn sát **voice take thực tế** của `Chuck Miller`; tuyệt đối **không** kéo dài ảnh tĩnh, lặp nhạc hay thêm SFX/khoảng lặng đuôi chỉ để ép đủ `10:40`. Nếu kho không đạt sau kiểm nghe Owner, tạo cue mới có điều kiện ở `§2b`. Giữ nguyên 100% voice configuration (`05b v1.1`).
+- **Natural Runtime (Không ép đủ `10:40`):** Toàn bộ mốc thời gian (`0:00–10:40`) là trần tham khảo tiền kỳ. Tại Tầng 8, dựng phim căn sát **voice take thực tế** của `Chuck Miller`; tuyệt đối **không** kéo dài ảnh tĩnh, lặp nhạc hay thêm SFX/khoảng lặng đuôi chỉ để ép đủ `10:40`. Nếu kho không đạt sau kiểm nghe Owner, tạo cue mới có điều kiện ở `§2b`. Giữ nguyên 100% cấu hình `Chuck Miller / Eleven v4` (`05b v1.2`, `423.2 s` VO ước tính; Audition C `[chuckles]` tách riêng tại `05b §5b`).
 
 ## 2. Kế hoạch Âm thanh 4 Lớp Chi tiết (Four-Layer Audio Plan)
 

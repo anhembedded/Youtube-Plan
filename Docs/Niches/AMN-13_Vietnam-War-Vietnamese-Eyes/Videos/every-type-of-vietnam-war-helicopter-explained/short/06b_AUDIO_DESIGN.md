@@ -9,13 +9,13 @@
 - **Ngày lập:** 2026-12-14 <!-- FORMAT: YYYY-MM-DD -->
 - **Cổng chất lượng:** `QG-6` (đồng hành cùng `short/06_VISUAL_STORYBOARD.md`)
 - **Trạng thái:** 🟢 Pass (QG-6) <!-- ENUM: "🟡 Draft", "🟢 Pass (QG-6)" -->
-- **ARTIFACT_VERSION:** `1.2` · Đồng bộ `short/06_VISUAL_STORYBOARD v1.7`, đã **audition trực tiếp `BGM-23` (`90.0s` — đạt, phủ gọn toàn Short không lặp)**, kiểm `check_stock.py` (`exit 0`), và khóa **Natural Runtime** (khớp sát voice take thật của `Chuck Miller`, không kéo nhạc/ảnh cho đủ `56 s`). Trình [`EP03_short_moving_preview.mp4`](preview/EP03_short_moving_preview.mp4) tại `HG-2`.
+- **ARTIFACT_VERSION:** `1.3` · Đồng bộ `short/06_VISUAL_STORYBOARD v1.8` & `short/en/05 + 05b v1.2` (`106` từ ≈ `38.5 s` @ `165 WPM`; giữ nguyên `Chuck Miller / Eleven v4`, tách Audition C `[chuckles]` riêng ở `05b §5b`), đã **audition trực tiếp `BGM-23` (`90.0s` — đạt, phủ gọn toàn Short không lặp)**, kiểm `check_stock.py` (`exit 0`), và khóa **Natural Runtime** (khớp sát voice take thật của `Chuck Miller`, không kéo nhạc/ảnh cho đủ `56 s`). Trình [`EP03_short_moving_preview.mp4`](preview/EP03_short_moving_preview.mp4) tại `HG-2`.
 
 ---
 
 ## 1. Ý đồ Nghe và Diễn tiến Âm thanh
 
-- Một bản nhạc liền mạch `BGM-23` Curious Historical Adventure (`90.0s`, marimba/pizzicato tò mò + dây thoáng ở `~18s` — **đạt audition**, đủ phủ trọn Short một lần không lặp). `101` từ @165 WPM ≈ `36.7 s` theo script v1.1; chưa có take thật. **`56 s` chỉ là mốc trần tham khảo — tại Tầng 8 căn thời lượng hoàn toàn theo take thật của `Chuck Miller` + tail gọn (`~3–4 s`) ở `S10`, không kéo dài ảnh, nhạc hoặc chèn SFX để giữ đủ `56 s`.** Giữ nguyên 100% voice configuration (`05b v1.1`).
+- Một bản nhạc liền mạch `BGM-23` Curious Historical Adventure (`90.0s`, marimba/pizzicato tò mò + dây thoáng ở `~18s` — **đạt audition**, đủ phủ trọn Short một lần không lặp). `106` từ @165 WPM ≈ `38.5 s` theo script `v1.2` (`5/7` câu cập nhật wording, Audition C `T01` `[chuckles]` tách riêng ở `05b §5b`); chưa có take thật. **`56 s` chỉ là mốc trần tham khảo — tại Tầng 8 căn thời lượng hoàn toàn theo take thật của `Chuck Miller` + tail gọn (`~3–4 s`) ở `S10`, không kéo dài ảnh, nhạc hoặc chèn SFX để giữ đủ `56 s`.** Giữ nguyên 100% voice configuration (`05b v1.2`).
 - S01–S03: hình H-21 liền mạch, VO vào ~0.5s, nhạc không lấn Flying Banana. S04–S05: nhạc ổn định, mốc lịch sử và rotor rõ. S06–S07: đổi màu nhạc nhẹ vào từ turbine, không fake motor. S08: chốt câu chuyện H-21. S09: mở rộng thế giới trực thăng, không tiếng shutter. S10: end card, im thoại, fade sạch.
 - Chỉ dùng âm thanh kho đã đạt audition; giữ nguyên quy định tắt âm gốc toàn bộ `VF-03/04/01` ở `S07/S09/S10`. Không mô phỏng tiếng chiến trường. SFX là âm thiết kế, không tư liệu.
 
@@ -25,7 +25,7 @@
 
 ### Lớp 1: Giọng đọc (Voiceover — VO)
 <!-- REQUIRED: VO_PARAMS -->
-- Chuck Miller (Eleven v4), giữ nguyên cấu hình 05b v1.1; mục tiêu -15.5 LUFS trên vùng thoại, peak ≤ -1.5 dBTP. Kiểm phát âm Saigon, Shawnees, Huey; đọc tự nhiên, không retime. Duck BGM khoảng -9 dB tương đối (attack 60ms/release 350ms là điểm khởi đầu), automation tay nếu nghe tốt hơn; không pumping.
+- Chuck Miller (Eleven v4), giữ nguyên cấu hình 05b v1.2; mục tiêu -15.5 LUFS trên vùng thoại, peak ≤ -1.5 dBTP. Kiểm phát âm Saigon, Shawnees, Huey; đọc tự nhiên, không retime. Duck BGM khoảng -9 dB tương đối (attack 60ms/release 350ms là điểm khởi đầu), automation tay nếu nghe tốt hơn; không pumping.
 
 ### Lớp 2: Nhạc nền, độ liền mạch và điểm chuyển (BGM Track & Reset Plan)
 <!-- REQUIRED: BGM_TRACKS_TABLE -->
@@ -68,4 +68,4 @@ Báo cáo gốc nói kho đủ và check_stock.py exit 0; chưa xác minh độc
 | Tổng thể xuất bản | -14.0 LUFS integrated ±1 LUFS; ≤ -1.0 dBTP (mục tiêu nội bộ) | Đo ebur128/true peak trên file thật, ghi 08_FINAL_QC.md | PENDING |
 
 ## 4. Revalidation handoff
-- Đã hoàn tất audition `BGM-23` (`90.0s`), cập nhật `short/06 v1.7`, xác nhận `EP03_short_moving_preview.mp4` (phụ đề safe zone `y <= 1340 px`, Natural Runtime căn sát nhịp nói) và `check_stock.py`. Thu giọng `Chuck Miller` giữ nguyên thông số `05b v1.1` tại Tầng 8 sau khi Owner duyệt **`HG-2`**.
+- Đã hoàn tất audition `BGM-23` (`90.0s`), cập nhật `short/06 v1.8`, xác nhận `EP03_short_moving_preview.mp4` (phụ đề safe zone `y <= 1340 px`, Natural Runtime căn sát nhịp nói) và `check_stock.py`. Thu giọng `Chuck Miller` giữ nguyên thông số `05b v1.2` tại Tầng 8 sau khi Owner duyệt **`HG-2`**.

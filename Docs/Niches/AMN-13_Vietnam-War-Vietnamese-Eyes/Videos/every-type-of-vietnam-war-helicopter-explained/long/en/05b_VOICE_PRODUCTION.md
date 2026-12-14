@@ -5,8 +5,8 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-14
-- **Trạng thái:** 🟢 Sẵn sàng thu âm (`v1.1` · `71/71` câu `0` sai lệch `AA-22` & sạch `strip_voice_tags.py`; chờ gen TTS & nghe kiểm `1x`)
-- **Phiên bản kịch bản đối chiếu:** [`05_SCRIPT.md`](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.1`, `964` từ (đếm khoảng trắng), đồng bộ `10:40` / `B01..B17`)
+- **Trạng thái:** 🟡 Đồng bộ v1.2 — Sẵn sàng thu âm (`71/71` câu `0` sai lệch `AA-22` & sạch `strip_voice_tags.py`; cập nhật `47/71` câu từ `v1.1`; **chưa có tệp `.mp3` nào được tạo — chờ Owner đăng nhập ElevenLabs & duyệt `HG-2`**)
+- **Phiên bản kịch bản đối chiếu:** [`05_SCRIPT.md`](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, `1044` từ (đếm khoảng trắng), tham chiếu trần `10:40` / `B01..B17`, dựng thật theo Natural Runtime)
 
 ---
 
@@ -27,8 +27,8 @@
 
 ### 1b. Bản Mô tả Đạo diễn Giọng & Bối cảnh Âm thanh (`AI Voice & Audio Direction Brief`)
 *(Dùng khi gen hoặc chỉ đạo thu âm toàn tập `EP-03` — không đưa vào văn bản TTS):*
-> **Voice & Sonic Identity (`EP-03 — Historical Aviation Adventure Documentary`):**
-> Speak like an aviation-history enthusiast sharing discoveries with a friend. Let the Flying Banana, Loach and Skycrane earn a small smile through their shapes, not exaggerated jokes. Use a warm, moving rhythm in the Huey and Chinook chapters. For Kelly and the rescue crews, become simple and restrained; quote Kelly in your own narrator voice, without reenactment. Treat Vietnamese aviation history with the same curiosity as the American aircraft. End warmly with the people behind the machines. Carry the thought across sentence boundaries: the inline tags are suggestions, not a demand to reset the emotional delivery on every take.
+> **Voice & Sonic Identity (`EP-03 — Natural Amused Storyteller / Historical Aviation Adventure`):**
+> Speak like an observant aviation-history companion sharing discoveries across real archival photographs and wartime film (`~148 WPM`). Let the Flying Banana (`B02`), Loach (`B07`), and Skycrane (`B11`) earn a light smile naturally from the wording itself, never caricatured jokes. Use conversational momentum and semantic bridges across `B04–B06` and `B09–B10`. Drop into quiet, unadorned restraint for Charles Kelly's radio reply (`B12`) and rescue limits (`B13`). Never smile or joke about casualties, rescue missions, maintenance hardships, or April 1975 (`B12–B16`). Carry the thought across ellipsis pauses (`T43` is one single take unit).
 
 ---
 
@@ -50,12 +50,13 @@
 
 ## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp (`D-212`)
 
-- **Chuẩn tag `Eleven v4` (`strip_voice_tags.py`):** `§3b` giữ `71/71` câu sạch `0` tag (`--allow=""`); `§4` chỉ dùng danh sách allowlist chuẩn của kênh: **`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`** (`0` `BANNED_TAGS`, `0` `<break>`).
-- **Khoảng lặng tách ngoài file thu (`D-212` `timeline.json` `start`):**
-  - `[Ghi chú dựng — Khoảng lặng 1]: Chừa 1.5 s chuyển động VF-01/VF-04 mở màn trong B01 và chừa 1.5 s nhìn khung rỗng VA-17 ở đầu B11 trước khi gọi tên.`
+- **Chuẩn tag `Eleven v4` (`strip_voice_tags.py`):** `§3b` giữ `71/71` câu sạch `0` tag (`--allow=""`); `§4` chỉ dùng danh sách allowlist chuẩn của kênh: **`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`** (`0` `BANNED_TAGS`, `0` `<break>`). Tag `[chuckles]` **không** đưa vào bảng production `§4` và được tách riêng ở **§5b (Audition C)** cho tới khi Owner nghe chọn & validator cho phép.
+- **Câu có dấu ba chấm (`...`):** `T43` (`And then there's this one... well, it looks as though somebody forgot to put the cabin on.`) là **một đơn vị TTS duy nhất** theo D-212, không tách đôi.
+- **Khoảng lặng tách ngoài file thu (`D-212` `timeline.json` `start` & Natural Runtime):**
+  - `[Ghi chú dựng — Khoảng lặng 1]: Chừa 1.5 s chuyển động VF-01/VA-32 mở màn trong B01 và chừa 1.5 s nhìn khung VA-31/VA-29 ở đầu B11 trước khi gọi tên.`
   - `[Ghi chú dựng — Khoảng lặng 2]: Chừa 1.0 s quan sát ảnh đối chiếu mũi hẹp VA-12 vs VA-05 tại B08.`
-  - `[Ghi chú dựng — Khoảng lặng 3]: Giữ 2.0 s khoảng lặng hữu cơ sau câu nói của Charles Kelly ở B12 trước câu kết beat.`
-  - `[Ghi chú dựng — Khoảng lặng 4]: Giữ trọn 25.0 s đuôi B17 không lời (10 s Selected Sources + 15 s Native End Screen).`
+  - `[Ghi chú dựng — Khoảng lặng 3]: Giữ ~2.0 s khoảng lặng hữu cơ sau câu nói của Charles Kelly ở B12 trước câu kết beat.`
+  - `[Ghi chú dựng — Khoảng lặng 4]: Tách 10 s Selected Sources + 15 s Native End Screen ở B17 (căn độ dài thực tế theo Natural Runtime của nhạc kết).`
 
 ---
 
@@ -63,110 +64,108 @@
 
 | Mã | Beat | Người nói | Lời | Tệp | Chỉ dẫn sắc thái (Delivery Cue) |
 | :---: | :---: | :---: | :--- | :--- | :--- |
-| `T01` | `B01` | `Narrator` | `A flying banana, a flying crane, and the unmistakable Huey.` | `T01_narrator_most_vietnam_war_photos.mp3` | `curious` |
-| `T02` | `B01` | `Narrator` | `All of them flew in the Vietnam War, alongside enormous Soviet-built helicopters in the north.` | `T02_narrator_yet_the_wars_skies.mp3` | `observant` |
-| `T03` | `B01` | `Narrator` | `Once you start looking beyond the Huey, the variety of these machines is quite remarkable.` | `T03_narrator_behind_every_strange_shape.mp3` | `engaging` |
-| `T04` | `B02` | `Narrator` | `Let's go back to Saigon, before the Huey became the familiar image of the war.` | `T04_narrator_before_the_huey_ever.mp3` | `storytelling` |
+| `T01` | `B01` | `Narrator` | `A flying banana, a flying crane, and the unmistakable Huey.` | `T01_narrator_flying_banana_flying_crane.mp3` | `curious` |
+| `T02` | `B01` | `Narrator` | `An unlikely lineup, but all three flew in the Vietnam War; enormous Soviet-built helicopters flew in the north, too.` | `T02_narrator_unlikely_lineup_but_all.mp3` | `lightly amused` |
+| `T03` | `B01` | `Narrator` | `So how did such different machines end up in the same war?` | `T03_narrator_how_did_such_different.mp3` | `intrigued` |
+| `T04` | `B02` | `Narrator` | `Let's start with the Banana, back in Saigon before the Huey became so familiar.` | `T04_narrator_lets_start_with_the.mp3` | `storytelling` |
 | `T05` | `B02` | `Narrator` | `In December nineteen sixty-one, the transport ship Core brought two American Army helicopter companies to South Vietnam.` | `T05_narrator_december_nineteen_sixtyone_the.mp3` | `storytelling` |
-| `T06` | `B02` | `Narrator` | `Their aircraft was the H-twenty-one Shawnee, better known as the Flying Banana.` | `T06_narrator_crews_quickly_nicknamed_its.mp3` | `lightly amused` |
-| `T07` | `B02` | `Narrator` | `Its curved body carried a piston engine and two large rotors.` | `T07_narrator_powered_single_piston_engine.mp3` | `observant` |
-| `T08` | `B02` | `Narrator` | `It was a distinctive arrival, but its time with the Army in Vietnam was short.` | `T08_narrator_yet_within_three_years.mp3` | `intrigued` |
-| `T09` | `B03` | `Narrator` | `The tropical heat made life difficult for those early helicopters, which struggled to lift heavy loads.` | `T09_narrator_tropical_heat_and_humidity.mp3` | `conversational` |
+| `T06` | `B02` | `Narrator` | `Their aircraft was the H-twenty-one Shawnee, better known as the Flying Banana.` | `T06_narrator_their_aircraft_was_the.mp3` | `storytelling` |
+| `T07` | `B02` | `Narrator` | `Well, that curved body rather explains the nickname, with a large rotor at each end and a piston engine inside.` | `T07_narrator_well_that_curved_body.mp3` | `lightly amused` |
+| `T08` | `B02` | `Narrator` | `It certainly had a memorable shape, but its time with the Army in Vietnam was short.` | `T08_narrator_certainly_had_memorable_shape.mp3` | `reflective` |
+| `T09` | `B03` | `Narrator` | `The tropical heat didn't help: those early helicopters struggled to lift heavy loads.` | `T09_narrator_the_tropical_heat_didnt.mp3` | `matter-of-fact` |
 | `T10` | `B03` | `Narrator` | `By June nineteen sixty-four, the American Army had withdrawn the H-twenty-one from combat in Vietnam.` | `T10_narrator_june_nineteen_sixtyfour_the.mp3` | `matter-of-fact` |
-| `T11` | `B03` | `Narrator` | `But here's the interesting part: another piston helicopter stayed.` | `T11_narrator_yet_piston_aircraft_did.mp3` | `curious` |
-| `T12` | `B03` | `Narrator` | `The Marines brought their U-H-thirty-four Choctaws to Soc Trang in nineteen sixty-two, and the type served for years.` | `T12_narrator_marine_corps_uhthirtyfour_choctaws.mp3` | `storytelling` |
-| `T13` | `B03` | `Narrator` | `Some went to South Vietnam's Air Force, whose own helicopter story was just beginning.` | `T13_narrator_before_long_marines_began.mp3` | `observant` |
-| `T14` | `B04` | `Narrator` | `The big change in the Huey was something you couldn't see from outside.` | `T14_narrator_what_transformed_helicopter_flight.mp3` | `engaging` |
-| `T15` | `B04` | `Narrator` | `A gas turbine engine offered more power without the weight of a comparable piston engine.` | `T15_narrator_compared_with_bulky_piston.mp3` | `conversational` |
-| `T16` | `B04` | `Narrator` | `That was the engine at the heart of the U-H-one Iroquois, or Huey.` | `T16_narrator_built_around_was_the.mp3` | `storytelling` |
-| `T17` | `B04` | `Narrator` | `Different versions carried troops, served as gunships, or flew as ambulances.` | `T17_narrator_wide_sliding_doors_and.mp3` | `observant` |
-| `T18` | `B05` | `Narrator` | `Put two later Hueys side by side and they look remarkably similar.` | `T18_narrator_from_the_outside_stretched.mp3` | `observant` |
-| `T19` | `B05` | `Narrator` | `But Army tests in the Central Highlands in nineteen sixty-seven tell a different story.` | `T19_narrator_yet_nineteen_sixtyseven_army.mp3` | `intrigued` |
-| `T20` | `B05` | `Narrator` | `In one set of test conditions, the U-H-one-D had a reported lift figure of just one hundred eighty-four pounds.` | `T20_narrator_hovering_out_ground_effect.mp3` | `measured` |
-| `T21` | `B05` | `Narrator` | `The newer U-H-one-H recorded more than a thousand pounds under the same conditions.` | `T21_narrator_replacing_its_engine_created.mp3` | `measured` |
-| `T22` | `B05` | `Narrator` | `Almost the same silhouette, a very different result.` | `T22_narrator_the_outer_silhouette_stayed.mp3` | `thoughtfully` |
-| `T23` | `B06` | `Narrator` | `Hueys flew with American, Australian, and South Korean forces, and hundreds went to South Vietnam's Air Force.` | `T23_narrator_soon_hueys_carried_american.mp3` | `conversational` |
-| `T24` | `B06` | `Narrator` | `It became a familiar sight across the allied fleets.` | `T24_narrator_active_american_army_inventories.mp3` | `observant` |
-| `T25` | `B06` | `Narrator` | `But not every job called for a Huey.` | `T25_narrator_yet_one_utility_frame.mp3` | `curious` |
-| `T26` | `B07` | `Narrator` | `Take a look at this little helicopter, with its almost egg-shaped body.` | `T26_narrator_for_lowaltitude_reconnaissance_crews.mp3` | `curious` |
-| `T27` | `B07` | `Narrator` | `The O-H-six-A Cayuse, nicknamed the Loach, followed an earlier generation of small observation helicopters.` | `T27_narrator_following_earlier_glassbubble_scouts.mp3` | `lightly amused` |
-| `T28` | `B07` | `Narrator` | `It arrived in nineteen sixty-six as an aircraft built for observation rather than carrying a cabin full of troops.` | `T28_narrator_arriving_nineteen_sixtysix_its.mp3` | `conversational` |
-| `T29` | `B07` | `Narrator` | `A rather different sight from those roomy Hueys.` | `T29_narrator_small_nimble_and_stripped.mp3` | `observant` |
-| `T30` | `B08` | `Narrator` | `The Cobra took helicopter design in another direction entirely.` | `T30_narrator_when_commanders_needed_dedicated.mp3` | `engaging` |
-| `T31` | `B08` | `Narrator` | `From the front, the A-H-one-G almost seems to disappear into its own silhouette.` | `T31_narrator_look_straight_the_ahoneg.mp3` | `curious` |
-| `T32` | `B08` | `Narrator` | `Its two crew members sat one behind the other, instead of side by side.` | `T32_narrator_instead_seating_two_pilots.mp3` | `observant` |
-| `T33` | `B08` | `Narrator` | `The Cobra entered combat in nineteen sixty-seven as a purpose-built attack helicopter.` | `T33_narrator_entering_combat_nineteen_sixtyseven.mp3` | `storytelling` |
-| `T34` | `B08` | `Narrator` | `The Marines later developed an interest in twin-engine Sea Cobras for their own operating conditions.` | `T34_narrator_the_marines_later_tested.mp3` | `matter-of-fact` |
-| `T35` | `B09` | `Narrator` | `Now imagine an aircraft carrying something much larger than its own cabin.` | `T35_narrator_once_helicopters_moved_people.mp3` | `storytelling` |
-| `T36` | `B09` | `Narrator` | `That's where the C-H-forty-seven Chinook comes into the picture.` | `T36_narrator_lead_heavylift_duties_fell.mp3` | `engaging` |
-| `T37` | `B09` | `Narrator` | `In wartime footage, you can see loads hanging beneath the aircraft as it crosses the landscape.` | `T37_narrator_hovering_above_red_clay.mp3` | `observant` |
-| `T38` | `B09` | `Narrator` | `The helicopter had become part of an airborne supply line.` | `T38_narrator_watching_them_lift_turned.mp3` | `thoughtfully` |
-| `T39` | `B10` | `Narrator` | `The Marines had a similar-looking machine with a rather different story.` | `T39_narrator_heavy_lifting_pushed_metal.mp3` | `curious` |
-| `T40` | `B10` | `Narrator` | `Their C-H-forty-six Sea Knight carried supplies to bases such as Khe Sanh.` | `T40_narrator_the_marines_twinrotor_chfortysix.mp3` | `conversational` |
-| `T41` | `B10` | `Narrator` | `But structural problems in nineteen sixty-seven severely reduced the Marines' transport capacity in that region.` | `T41_narrator_yet_nineteen_sixtyseven_structural.mp3` | `sober` |
-| `T42` | `B10` | `Narrator` | `While the newer aircraft were being modified, the old Choctaws came back to help fill the gap.` | `T42_narrator_while_engineers_modified_three.mp3` | `storytelling` |
-| `T43` | `B11` | `Narrator` | `And then there's this one, which looks as though someone forgot to put the cabin on.` | `T43_narrator_and_one_machine_solved.mp3` | `lightly amused` |
-| `T44` | `B11` | `Narrator` | `That's the C-H-fifty-four Tarhe, or Skycrane, towering over the crewman in this photograph.` | `T44_narrator_beside_crewman_vietnam_runway.mp3` | `observant` |
-| `T45` | `B11` | `Narrator` | `It carried everything from heavy equipment to detachable hospital pods.` | `T45_narrator_built_hoist_more_than.mp3` | `engaging` |
-| `T46` | `B11` | `Narrator` | `The Marines' C-H-fifty-three Sea Stallion could even recover other helicopters.` | `T46_narrator_nearby_marine_chfiftythree_sea.mp3` | `conversational` |
-| `T47` | `B12` | `Narrator` | `Not everything lifted into the air was equipment.` | `T47_narrator_saving_lives_mattered_even.mp3` | `quietly` |
-| `T48` | `B12` | `Narrator` | `From nineteen sixty-two, Army medical evacuation crews known as Dust Off carried nearly nine hundred thousand patients over the next decade.` | `T48_narrator_starting_nineteen_sixtytwo_army.mp3` | `warmly` |
-| `T49` | `B12` | `Narrator` | `Roughly half were Vietnamese troops and civilians.` | `T49_narrator_roughly_half_were_south.mp3` | `measured` |
+| `T11` | `B03` | `Narrator` | `You might expect that to be the end of the piston era, but another piston helicopter stayed.` | `T11_narrator_you_might_expect_that.mp3` | `curious` |
+| `T12` | `B03` | `Narrator` | `The Marines brought their U-H-thirty-four Choctaws to Soc Trang in nineteen sixty-two, and the type served for years.` | `T12_narrator_the_marines_brought_their.mp3` | `storytelling` |
+| `T13` | `B03` | `Narrator` | `Some even went to South Vietnam's Air Force, a story we'll come back to later.` | `T13_narrator_some_even_went_south.mp3` | `warmly` |
+| `T14` | `B04` | `Narrator` | `Meanwhile, the Huey's big innovation was something you couldn't see from the outside.` | `T14_narrator_meanwhile_the_hueys_big.mp3` | `conversational` |
+| `T15` | `B04` | `Narrator` | `A gas turbine gave it more power without the weight of a comparable piston engine.` | `T15_narrator_gas_turbine_gave_more.mp3` | `conversational` |
+| `T16` | `B04` | `Narrator` | `That was the engine at the heart of the U-H-one Iroquois, or Huey.` | `T16_narrator_that_was_the_engine.mp3` | `conversational` |
+| `T17` | `B04` | `Narrator` | `Depending on the version, it could carry troops, serve as a gunship, or fly as an ambulance.` | `T17_narrator_depending_the_version_could.mp3` | `conversational` |
+| `T18` | `B05` | `Narrator` | `Now put two later Hueys side by side and try to tell them apart.` | `T18_narrator_now_put_two_later.mp3` | `curious` |
+| `T19` | `B05` | `Narrator` | `They look remarkably similar, but Army tests in the Central Highlands in nineteen sixty-seven tell a different story.` | `T19_narrator_they_look_remarkably_similar.mp3` | `measured` |
+| `T20` | `B05` | `Narrator` | `In one set of test conditions, the U-H-one-D had a reported lift figure of just one hundred eighty-four pounds.` | `T20_narrator_one_set_test_conditions.mp3` | `measured` |
+| `T21` | `B05` | `Narrator` | `Under those same conditions, the newer U-H-one-H recorded more than a thousand pounds.` | `T21_narrator_under_those_same_conditions.mp3` | `measured` |
+| `T22` | `B05` | `Narrator` | `So much for judging a helicopter by its silhouette.` | `T22_narrator_much_for_judging_helicopter.mp3` | `dryly` |
+| `T23` | `B06` | `Narrator` | `Hueys flew with American, Australian, and South Korean forces, and hundreds went to South Vietnam's Air Force.` | `T23_narrator_hueys_flew_with_american.mp3` | `conversational` |
+| `T24` | `B06` | `Narrator` | `No wonder that familiar silhouette turns up across the allied fleets.` | `T24_narrator_wonder_that_familiar_silhouette.mp3` | `conversational` |
+| `T25` | `B06` | `Narrator` | `But not every job called for a Huey.` | `T25_narrator_but_not_every_job.mp3` | `intrigued` |
+| `T26` | `B07` | `Narrator` | `For a start, meet this little fellow with its almost egg-shaped body.` | `T26_narrator_for_start_meet_this.mp3` | `lightly amused` |
+| `T27` | `B07` | `Narrator` | `The O-H-six-A Cayuse, nicknamed the Loach, followed an earlier generation of small observation helicopters.` | `T27_narrator_the_ohsixa_cayuse_nicknamed.mp3` | `storytelling` |
+| `T28` | `B07` | `Narrator` | `It arrived in nineteen sixty-six, built for observation rather than carrying a cabin full of troops.` | `T28_narrator_arrived_nineteen_sixtysix_built.mp3` | `storytelling` |
+| `T29` | `B07` | `Narrator` | `Quite a change from those roomy Hueys, and the shapes only get more interesting.` | `T29_narrator_quite_change_from_those.mp3` | `curious` |
+| `T30` | `B08` | `Narrator` | `The Cobra took helicopter design in another direction entirely.` | `T30_narrator_the_cobra_took_helicopter.mp3` | `observant` |
+| `T31` | `B08` | `Narrator` | `From the front, the A-H-one-G is so narrow it almost looks as if you're seeing it edge-on.` | `T31_narrator_from_the_front_the.mp3` | `observant` |
+| `T32` | `B08` | `Narrator` | `Instead of sitting side by side, the two crew members sat one behind the other.` | `T32_narrator_instead_sitting_side_side.mp3` | `observant` |
+| `T33` | `B08` | `Narrator` | `It entered combat in nineteen sixty-seven as a purpose-built attack helicopter.` | `T33_narrator_entered_combat_nineteen_sixtyseven.mp3` | `matter-of-fact` |
+| `T34` | `B08` | `Narrator` | `The Marines later took an interest in twin-engine Sea Cobras for their own operating conditions.` | `T34_narrator_the_marines_later_took.mp3` | `matter-of-fact` |
+| `T35` | `B09` | `Narrator` | `From that narrow cockpit, let's turn to aircraft that could carry loads much larger than their own cabins.` | `T35_narrator_from_that_narrow_cockpit.mp3` | `engaging` |
+| `T36` | `B09` | `Narrator` | `That's the C-H-forty-seven Chinook, and the wartime footage gives you a sense of its scale.` | `T36_narrator_thats_the_chfortyseven_chinook.mp3` | `engaging` |
+| `T37` | `B09` | `Narrator` | `Watch the loads hanging beneath it as the aircraft crosses the landscape.` | `T37_narrator_watch_the_loads_hanging.mp3` | `observant` |
+| `T38` | `B09` | `Narrator` | `The helicopter had become part of an airborne supply line.` | `T38_narrator_the_helicopter_had_become.mp3` | `reflective` |
+| `T39` | `B10` | `Narrator` | `The Marines had a similar-looking machine, but its story took a different turn.` | `T39_narrator_the_marines_had_similarlooking.mp3` | `measured` |
+| `T40` | `B10` | `Narrator` | `Their C-H-forty-six Sea Knight carried supplies to bases such as Khe Sanh.` | `T40_narrator_their_chfortysix_sea_knight.mp3` | `measured` |
+| `T41` | `B10` | `Narrator` | `But structural problems in nineteen sixty-seven severely reduced the Marines' transport capacity in that region.` | `T41_narrator_but_structural_problems_nineteen.mp3` | `measured` |
+| `T42` | `B10` | `Narrator` | `And those old Choctaws we met earlier came back to help fill the gap while the newer aircraft were being modified.` | `T42_narrator_and_those_old_choctaws.mp3` | `storytelling` |
+| `T43` | `B11` | `Narrator` | `And then there's this one... well, it looks as though somebody forgot to put the cabin on.` | `T43_narrator_and_then_theres_this.mp3` | `lightly amused` |
+| `T44` | `B11` | `Narrator` | `That's the C-H-fifty-four Tarhe, or Skycrane, and just look at the crewman standing beneath it.` | `T44_narrator_thats_the_chfiftyfour_tarhe.mp3` | `curious` |
+| `T45` | `B11` | `Narrator` | `That unusual aircraft carried everything from heavy equipment to detachable hospital pods.` | `T45_narrator_that_unusual_aircraft_carried.mp3` | `engaging` |
+| `T46` | `B11` | `Narrator` | `And the Marines' C-H-fifty-three Sea Stallion could even recover other helicopters.` | `T46_narrator_and_the_marines_chfiftythree.mp3` | `engaging` |
+| `T47` | `B12` | `Narrator` | `But not everything lifted into the air was equipment.` | `T47_narrator_but_not_everything_lifted.mp3` | `quietly` |
+| `T48` | `B12` | `Narrator` | `Beginning in nineteen sixty-two, Army medical evacuation crews known as Dust Off carried nearly nine hundred thousand patients over the next decade.` | `T48_narrator_beginning_nineteen_sixtytwo_army.mp3` | `sober` |
+| `T49` | `B12` | `Narrator` | `Roughly half were Vietnamese troops and civilians.` | `T49_narrator_roughly_half_were_vietnamese.mp3` | `measured` |
 | `T50` | `B12` | `Narrator` | `On July first, nineteen sixty-four, near Vinh Long, a ground adviser urged Major Charles Kelly to leave under heavy fire.` | `T50_narrator_july_first_nineteen_sixtyfour.mp3` | `sober` |
-| `T51` | `B12` | `Narrator` | `Kelly's reply over the radio was simply: When I have your wounded.` | `T51_narrator_over_the_radio_kelly.mp3` | `quietly` |
-| `T52` | `B12` | `Narrator` | `He was killed soon afterward while carrying out that rescue mission.` | `T52_narrator_moments_later_gunfire_killed.mp3` | `somber` |
-| `T53` | `B13` | `Narrator` | `Other rescue crews faced a different problem: how to reach people far from their bases.` | `T53_narrator_farther_north_air_force.mp3` | `thoughtfully` |
-| `T54` | `B13` | `Narrator` | `The Air Force's H-H-three-E and H-H-fifty-three rescue helicopters had to contend with limited fuel.` | `T54_narrator_heavy_hhthreee_and_hhfiftythree.mp3` | `conversational` |
-| `T55` | `B13` | `Narrator` | `An idea emerged that sounded extraordinary at the time: refuel a helicopter in the air.` | `T55_narrator_skeptics_warned_helicopter_could.mp3` | `intrigued` |
-| `T56` | `B13` | `Narrator` | `In December nineteen sixty-five, Major Harry Dunn took part in a test that helped turn that idea into reality.` | `T56_narrator_december_nineteen_sixtyfive_major.mp3` | `storytelling` |
-| `T57` | `B13` | `Narrator` | `This later photograph shows just how unusual the resulting aircraft looked alongside a tanker.` | `T57_narrator_refueling_helped_air_force.mp3` | `observant` |
-| `T58` | `B13` | `Narrator` | `Even with that achievement, some rescue missions remained beyond their reach.` | `T58_narrator_yet_over_hanoi_and.mp3` | `sober` |
-| `T59` | `B14` | `Narrator` | `Remember those helicopters handed over to South Vietnam's Air Force?` | `T59_narrator_receiving_aircraft_was_only.mp3` | `reflective` |
-| `T60` | `B14` | `Narrator` | `As American forces withdrew, Vietnamese crews inherited large fleets of Hueys and Chinooks.` | `T60_narrator_american_units_withdrew_vietnamese.mp3` | `storytelling` |
-| `T61` | `B14` | `Narrator` | `By May nineteen seventy-one, reviews recorded nearly six thousand pages of helicopter maintenance manuals still awaiting translation.` | `T61_narrator_yet_air_force_reviews.mp3` | `intrigued` |
-| `T62` | `B14` | `Narrator` | `Later, shortages of spare parts left many Hueys grounded, despite the size of the fleet.` | `T62_narrator_once_spare_parts_tightened.mp3` | `measured` |
-| `T63` | `B15` | `Narrator` | `And what about the helicopters on the other side of Vietnam?` | `T63_narrator_north_vietnams_skies_saw.mp3` | `curious` |
-| `T64` | `B15` | `Narrator` | `North Vietnam's nine hundred nineteenth Transport Regiment operated Soviet-built Mi-fours and enormous Mi-six helicopters.` | `T64_narrator_formed_gia_lam_nineteen.mp3` | `storytelling` |
-| `T65` | `B15` | `Narrator` | `The giant Mi-six in this museum photograph is a useful reminder of a part of the war rarely seen in familiar footage.` | `T65_narrator_vietnamese_records_and_declassified.mp3` | `observant` |
-| `T66` | `B15` | `Narrator` | `Vietnamese accounts describe their work carrying equipment, moving aircraft, and even helping repair flood-damaged dikes in nineteen seventy-one.` | `T66_narrator_instead_mass_assaults_they.mp3` | `engaging` |
-| `T67` | `B15` | `Narrator` | `The sources available for this episode do not establish a complete wartime flight total.` | `T67_narrator_complete_wartime_sortie_totals.mp3` | `measured` |
-| `T68` | `B16` | `Narrator` | `In April nineteen seventy-five, some South Vietnamese helicopters were pushed off crowded American ship decks to make room for others.` | `T68_narrator_april_nineteen_seventyfive_evacuated.mp3` | `quietly` |
-| `T69` | `B16` | `Narrator` | `It's a very different image from those early photographs of Flying Bananas.` | `T69_narrator_single_helicopter_shape_conquered.mp3` | `reflective` |
-| `T70` | `B16` | `Narrator` | `The Banana, the Huey, the Skycrane, and those great cargo helicopters in Hanoi all belonged to the same war.` | `T70_narrator_from_the_bent_flying.mp3` | `thoughtfully` |
-| `T71` | `B16` | `Narrator` | `Different machines, different jobs, and people trying to keep them flying.` | `T71_narrator_military_histories_reflect_heat.mp3` | `warmly` |
+| `T51` | `B12` | `Narrator` | `Kelly's reply over the radio was simply: When I have your wounded.` | `T51_narrator_kellys_reply_over_the.mp3` | `quietly` |
+| `T52` | `B12` | `Narrator` | `He was killed soon afterward while carrying out that rescue mission.` | `T52_narrator_was_killed_soon_afterward.mp3` | `reflective` |
+| `T53` | `B13` | `Narrator` | `For other rescue crews, reaching people far from their bases posed a different problem.` | `T53_narrator_for_other_rescue_crews.mp3` | `thoughtfully` |
+| `T54` | `B13` | `Narrator` | `The Air Force's H-H-three-E and H-H-fifty-three rescue helicopters had only so much fuel.` | `T54_narrator_the_air_forces_hhthreee.mp3` | `thoughtfully` |
+| `T55` | `B13` | `Narrator` | `So came an extraordinary idea: what if a helicopter could refuel in the air?` | `T55_narrator_came_extraordinary_idea_what.mp3` | `intrigued` |
+| `T56` | `B13` | `Narrator` | `In December nineteen sixty-five, Major Harry Dunn took part in a test that helped make that idea a reality.` | `T56_narrator_december_nineteen_sixtyfive_major.mp3` | `storytelling` |
+| `T57` | `B13` | `Narrator` | `And this later photograph gives you a sense of just how unusual those aircraft looked alongside a tanker.` | `T57_narrator_and_this_later_photograph.mp3` | `storytelling` |
+| `T58` | `B13` | `Narrator` | `Even then, some rescue missions remained beyond their reach.` | `T58_narrator_even_then_some_rescue.mp3` | `reflective` |
+| `T59` | `B14` | `Narrator` | `And remember those helicopters handed over to South Vietnam's Air Force, which had its own challenge keeping them in the air?` | `T59_narrator_and_remember_those_helicopters.mp3` | `conversational` |
+| `T60` | `B14` | `Narrator` | `As American forces withdrew, South Vietnamese crews inherited large fleets of Hueys and Chinooks.` | `T60_narrator_american_forces_withdrew_south.mp3` | `observant` |
+| `T61` | `B14` | `Narrator` | `But by May nineteen seventy-one, reviews recorded nearly six thousand pages of helicopter maintenance manuals still awaiting translation.` | `T61_narrator_but_may_nineteen_seventyone.mp3` | `observant` |
+| `T62` | `B14` | `Narrator` | `Later, shortages of spare parts left many Hueys grounded, despite the size of the fleet.` | `T62_narrator_later_shortages_spare_parts.mp3` | `measured` |
+| `T63` | `B15` | `Narrator` | `And what about the helicopters in North Vietnam, which we see less often in familiar footage?` | `T63_narrator_and_what_about_the.mp3` | `curious` |
+| `T64` | `B15` | `Narrator` | `North Vietnam's nine hundred nineteenth Transport Regiment operated Soviet-built Mi-fours and enormous Mi-six helicopters.` | `T64_narrator_north_vietnams_nine_hundred.mp3` | `curious` |
+| `T65` | `B15` | `Narrator` | `Just look at the giant Mi-six in this museum photograph, a glimpse of that less familiar part of the war.` | `T65_narrator_just_look_the_giant.mp3` | `curious` |
+| `T66` | `B15` | `Narrator` | `Vietnamese accounts describe them carrying equipment, moving aircraft, and even helping repair flood-damaged dikes in nineteen seventy-one.` | `T66_narrator_vietnamese_accounts_describe_them.mp3` | `storytelling` |
+| `T67` | `B15` | `Narrator` | `Those accounts tell us a great deal, but the sources for this episode don't establish a complete wartime flight total.` | `T67_narrator_those_accounts_tell_great.mp3` | `matter-of-fact` |
+| `T68` | `B16` | `Narrator` | `In April nineteen seventy-five, some South Vietnamese helicopters were pushed off crowded American ship decks to make room for others.` | `T68_narrator_april_nineteen_seventyfive_some.mp3` | `sober` |
+| `T69` | `B16` | `Narrator` | `It's a very different image from those early photographs of Flying Bananas.` | `T69_narrator_its_very_different_image.mp3` | `reflective` |
+| `T70` | `B16` | `Narrator` | `The Banana, the Huey, the Skycrane, and those great cargo helicopters in Hanoi all belonged to the same war.` | `T70_narrator_the_banana_the_huey.mp3` | `reflective` |
+| `T71` | `B16` | `Narrator` | `Different machines, different jobs, and people trying to keep them flying.` | `T71_narrator_different_machines_different_jobs.mp3` | `warmly` |
 
 ---
 
-**Hướng dẫn dùng revision:** Giữ các filename/T-ID gốc để không phá tham chiếu pipeline. Tên slug cũ chỉ là ID ổn định; không dùng lại audio v1.0 cho câu đã sửa. Copy trực tiếp từng khung text ở §4, gồm tag trong ngoặc vuông; tag không phải lời đọc. Các take liền nhau phải được nghe nối ở 1x để tránh nhịp đọc rời rạc.
-
 ## 4. Khối TTS Từng Câu theo Beat — `Eleven v4` Audio Tags (`D-212` · `T01..T71` · `AA-22`)
 
-### `B01` (`0:00–0:30` · `40` từ ≈ `16.2 s` · `VO avail=23 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Vào thẳng ba hình dáng như đang chia sẻ phát hiện thú vị; nhấn nhẹ Flying Banana và flying crane, không lên giọng trailer.
+### `B01` (`0:00–0:30` · `41` từ ≈ `16.6 s` · `VO avail=23 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T01 curious ba hình dáng; T02 lightly amused mỉm ở 'unlikely lineup'; T03 intrigued hỏi mở thật, không trailer.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Pickup nhạc phiêu lưu hàng không trên VF-01, tắt âm gốc.
 
-**`T01`** -> `T01_narrator_most_vietnam_war_photos.mp3` *(`curious`)*
+**`T01`** -> `T01_narrator_flying_banana_flying_crane.mp3` *(`curious`)*
 ```text
 [curious] A flying banana, a flying crane, and the unmistakable Huey.
 ```
 
-**`T02`** -> `T02_narrator_yet_the_wars_skies.mp3` *(`observant`)*
+**`T02`** -> `T02_narrator_unlikely_lineup_but_all.mp3` *(`lightly amused`)*
 ```text
-[observant] All of them flew in the Vietnam War, alongside enormous Soviet-built helicopters in the north.
+[lightly amused] An unlikely lineup, but all three flew in the Vietnam War; enormous Soviet-built helicopters flew in the north, too.
 ```
 
-**`T03`** -> `T03_narrator_behind_every_strange_shape.mp3` *(`engaging`)*
+**`T03`** -> `T03_narrator_how_did_such_different.mp3` *(`intrigued`)*
 ```text
-[engaging] Once you start looking beyond the Huey, the variety of these machines is quite remarkable.
+[intrigued] So how did such different machines end up in the same war?
 ```
 
-### `B02` (`0:30–1:10` · `70` từ ≈ `28.4 s` · `VO avail=35 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Nhịp kể ấm và gọn; thoáng nét hóm nhẹ trên "the Flying Banana".
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhạc khám phá đầu 1960 nhẹ nhàng; chừa nhịp nhìn toàn cảnh VA-01.
+### `B02` (`0:30–1:10` · `79` từ ≈ `32.0 s` · `VO avail=35 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T04–06 storytelling liền mạch; T07 lightly amused nhấn 'rather explains' (Audition C riêng); T08 hạ nhẹ.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhạc khám phá đầu 1960 nhẹ nhàng; chừa nhịp nhìn VA-01.
 
-**`T04`** -> `T04_narrator_before_the_huey_ever.mp3` *(`storytelling`)*
+**`T04`** -> `T04_narrator_lets_start_with_the.mp3` *(`storytelling`)*
 ```text
-[storytelling] Let's go back to Saigon, before the Huey became the familiar image of the war.
+[storytelling] Let's start with the Banana, back in Saigon before the Huey became so familiar.
 ```
 
 **`T05`** -> `T05_narrator_december_nineteen_sixtyone_the.mp3` *(`storytelling`)*
@@ -174,28 +173,28 @@
 [storytelling] In December nineteen sixty-one, the transport ship Core brought two American Army helicopter companies to South Vietnam.
 ```
 
-**`T06`** -> `T06_narrator_crews_quickly_nicknamed_its.mp3` *(`lightly amused`)*
+**`T06`** -> `T06_narrator_their_aircraft_was_the.mp3` *(`storytelling`)*
 ```text
-[lightly amused] Their aircraft was the H-twenty-one Shawnee, better known as the Flying Banana.
+[storytelling] Their aircraft was the H-twenty-one Shawnee, better known as the Flying Banana.
 ```
 
-**`T07`** -> `T07_narrator_powered_single_piston_engine.mp3` *(`observant`)*
+**`T07`** -> `T07_narrator_well_that_curved_body.mp3` *(`lightly amused`)*
 ```text
-[observant] Its curved body carried a piston engine and two large rotors.
+[lightly amused] Well, that curved body rather explains the nickname, with a large rotor at each end and a piston engine inside.
 ```
 
-**`T08`** -> `T08_narrator_yet_within_three_years.mp3` *(`intrigued`)*
+**`T08`** -> `T08_narrator_certainly_had_memorable_shape.mp3` *(`reflective`)*
 ```text
-[intrigued] It was a distinctive arrival, but its time with the Army in Vietnam was short.
+[reflective] It certainly had a memorable shape, but its time with the Army in Vietnam was short.
 ```
 
-### `B03` (`1:10–1:50` · `72` từ ≈ `29.2 s` · `VO avail=35 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Rành mạch, không kịch tính hóa; chuyển tông hơi tò mò ở câu cuối gieo mạch VNAF.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Rút percussion bớt dày khi nói về giới hạn nhiệt ẩm; chuyển map nhẹ.
+### `B03` (`1:10–1:50` · `78` từ ≈ `31.6 s` · `VO avail=35 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T09–10 matter-of-fact; T11 curious đổi kỳ vọng ở 'but'; T12 storytelling; T13 warmly gieo VNAF.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Rút percussion bớt dày khi nói giới hạn nhiệt ẩm; chuyển map nhẹ.
 
-**`T09`** -> `T09_narrator_tropical_heat_and_humidity.mp3` *(`conversational`)*
+**`T09`** -> `T09_narrator_the_tropical_heat_didnt.mp3` *(`matter-of-fact`)*
 ```text
-[conversational] The tropical heat made life difficult for those early helicopters, which struggled to lift heavy loads.
+[matter-of-fact] The tropical heat didn't help: those early helicopters struggled to lift heavy loads.
 ```
 
 **`T10`** -> `T10_narrator_june_nineteen_sixtyfour_the.mp3` *(`matter-of-fact`)*
@@ -203,233 +202,233 @@
 [matter-of-fact] By June nineteen sixty-four, the American Army had withdrawn the H-twenty-one from combat in Vietnam.
 ```
 
-**`T11`** -> `T11_narrator_yet_piston_aircraft_did.mp3` *(`curious`)*
+**`T11`** -> `T11_narrator_you_might_expect_that.mp3` *(`curious`)*
 ```text
-[curious] But here's the interesting part: another piston helicopter stayed.
+[curious] You might expect that to be the end of the piston era, but another piston helicopter stayed.
 ```
 
-**`T12`** -> `T12_narrator_marine_corps_uhthirtyfour_choctaws.mp3` *(`storytelling`)*
+**`T12`** -> `T12_narrator_the_marines_brought_their.mp3` *(`storytelling`)*
 ```text
 [storytelling] The Marines brought their U-H-thirty-four Choctaws to Soc Trang in nineteen sixty-two, and the type served for years.
 ```
 
-**`T13`** -> `T13_narrator_before_long_marines_began.mp3` *(`observant`)*
+**`T13`** -> `T13_narrator_some_even_went_south.mp3` *(`warmly`)*
 ```text
-[observant] Some went to South Vietnam's Air Force, whose own helicopter story was just beginning.
+[warmly] Some even went to South Vietnam's Air Force, a story we'll come back to later.
 ```
 
-### `B04` (`1:50–2:25` · `52` từ ≈ `21.1 s` · `VO avail=29 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Mở sáng rõ ở từ "gas turbine engine"; giữ nhịp trò chuyện tự nhiên.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Bật tầng nhạc sáng hơn trên chuỗi VF-01/VF-02.
+### `B04` (`1:50–2:25` · `58` từ ≈ `23.5 s` · `VO avail=29 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T14–17 conversational tự nhiên, nhấn 'couldn't see', không đọc như catalogue.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Bật tầng nhạc sáng hơn trên VF-01/VF-02.
 
-**`T14`** -> `T14_narrator_what_transformed_helicopter_flight.mp3` *(`engaging`)*
+**`T14`** -> `T14_narrator_meanwhile_the_hueys_big.mp3` *(`conversational`)*
 ```text
-[engaging] The big change in the Huey was something you couldn't see from outside.
+[conversational] Meanwhile, the Huey's big innovation was something you couldn't see from the outside.
 ```
 
-**`T15`** -> `T15_narrator_compared_with_bulky_piston.mp3` *(`conversational`)*
+**`T15`** -> `T15_narrator_gas_turbine_gave_more.mp3` *(`conversational`)*
 ```text
-[conversational] A gas turbine engine offered more power without the weight of a comparable piston engine.
+[conversational] A gas turbine gave it more power without the weight of a comparable piston engine.
 ```
 
-**`T16`** -> `T16_narrator_built_around_was_the.mp3` *(`storytelling`)*
+**`T16`** -> `T16_narrator_that_was_the_engine.mp3` *(`conversational`)*
 ```text
-[storytelling] That was the engine at the heart of the U-H-one Iroquois, or Huey.
+[conversational] That was the engine at the heart of the U-H-one Iroquois, or Huey.
 ```
 
-**`T17`** -> `T17_narrator_wide_sliding_doors_and.mp3` *(`observant`)*
+**`T17`** -> `T17_narrator_depending_the_version_could.mp3` *(`conversational`)*
 ```text
-[observant] Different versions carried troops, served as gunships, or flew as ambulances.
+[conversational] Depending on the version, it could carry troops, serve as a gunship, or fly as an ambulance.
 ```
 
-### `B05` (`2:25–3:05` · `66` từ ≈ `26.8 s` · `VO avail=34 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giữ vẻ ngạc nhiên điềm tĩnh như mở một hồ sơ thử nghiệm thật.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Chậm lại nửa nhịp ở 184 lb rồi mở nhẹ ở 1,063 lb.
+### `B05` (`2:25–3:05` · `73` từ ≈ `29.6 s` · `VO avail=34 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T18 curious mời so sánh; T19–21 measured rõ 184 vs >1,000 lb; T22 dryly understatement nhẹ.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Chậm lại nửa nhịp ở 184 lb rồi mở ở 1,063 lb trên VF-06.
 
-**`T18`** -> `T18_narrator_from_the_outside_stretched.mp3` *(`observant`)*
+**`T18`** -> `T18_narrator_now_put_two_later.mp3` *(`curious`)*
 ```text
-[observant] Put two later Hueys side by side and they look remarkably similar.
+[curious] Now put two later Hueys side by side and try to tell them apart.
 ```
 
-**`T19`** -> `T19_narrator_yet_nineteen_sixtyseven_army.mp3` *(`intrigued`)*
+**`T19`** -> `T19_narrator_they_look_remarkably_similar.mp3` *(`measured`)*
 ```text
-[intrigued] But Army tests in the Central Highlands in nineteen sixty-seven tell a different story.
+[measured] They look remarkably similar, but Army tests in the Central Highlands in nineteen sixty-seven tell a different story.
 ```
 
-**`T20`** -> `T20_narrator_hovering_out_ground_effect.mp3` *(`measured`)*
+**`T20`** -> `T20_narrator_one_set_test_conditions.mp3` *(`measured`)*
 ```text
 [measured] In one set of test conditions, the U-H-one-D had a reported lift figure of just one hundred eighty-four pounds.
 ```
 
-**`T21`** -> `T21_narrator_replacing_its_engine_created.mp3` *(`measured`)*
+**`T21`** -> `T21_narrator_under_those_same_conditions.mp3` *(`measured`)*
 ```text
-[measured] The newer U-H-one-H recorded more than a thousand pounds under the same conditions.
+[measured] Under those same conditions, the newer U-H-one-H recorded more than a thousand pounds.
 ```
 
-**`T22`** -> `T22_narrator_the_outer_silhouette_stayed.mp3` *(`thoughtfully`)*
+**`T22`** -> `T22_narrator_much_for_judging_helicopter.mp3` *(`dryly`)*
 ```text
-[thoughtfully] Almost the same silhouette, a very different result.
+[dryly] So much for judging a helicopter by its silhouette.
 ```
 
-### `B06` (`3:05–3:30` · `34` từ ≈ `13.8 s` · `VO avail=21 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Đều nhịp, rõ tên các lực lượng; chốt ngắn chuyển sang chuyên môn hóa.
+### `B06` (`3:05–3:30` · `36` từ ≈ `14.6 s` · `VO avail=21 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T23–24 conversational nối ý 'familiar silhouette'; T25 intrigued mở sang B07.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhịp nhạc mở rộng không gian địa lý qua VF-09/VF-08/VA-06.
 
-**`T23`** -> `T23_narrator_soon_hueys_carried_american.mp3` *(`conversational`)*
+**`T23`** -> `T23_narrator_hueys_flew_with_american.mp3` *(`conversational`)*
 ```text
 [conversational] Hueys flew with American, Australian, and South Korean forces, and hundreds went to South Vietnam's Air Force.
 ```
 
-**`T24`** -> `T24_narrator_active_american_army_inventories.mp3` *(`observant`)*
+**`T24`** -> `T24_narrator_wonder_that_familiar_silhouette.mp3` *(`conversational`)*
 ```text
-[observant] It became a familiar sight across the allied fleets.
+[conversational] No wonder that familiar silhouette turns up across the allied fleets.
 ```
 
-**`T25`** -> `T25_narrator_yet_one_utility_frame.mp3` *(`curious`)*
+**`T25`** -> `T25_narrator_but_not_every_job.mp3` *(`intrigued`)*
 ```text
-[curious] But not every job called for a Huey.
+[intrigued] But not every job called for a Huey.
 ```
 
-### `B07` (`3:30–4:05` · `53` từ ≈ `21.5 s` · `VO avail=30 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Nhẹ, linh hoạt, quan sát trực giác hình dáng giọt nước của Loach.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhịp nhạc gọn thanh, chừa không gian cho ảnh VA-09/VA-10.
+### `B07` (`3:30–4:05` · `56` từ ≈ `22.7 s` · `VO avail=30 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T26 lightly amused tự nhiên với thân trứng; T27–28 storytelling; T29 curious mở sang Cobra.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhịp nhạc detective nhẹ (BGM-24) trên VA-10/VA-09.
 
-**`T26`** -> `T26_narrator_for_lowaltitude_reconnaissance_crews.mp3` *(`curious`)*
+**`T26`** -> `T26_narrator_for_start_meet_this.mp3` *(`lightly amused`)*
 ```text
-[curious] Take a look at this little helicopter, with its almost egg-shaped body.
+[lightly amused] For a start, meet this little fellow with its almost egg-shaped body.
 ```
 
-**`T27`** -> `T27_narrator_following_earlier_glassbubble_scouts.mp3` *(`lightly amused`)*
+**`T27`** -> `T27_narrator_the_ohsixa_cayuse_nicknamed.mp3` *(`storytelling`)*
 ```text
-[lightly amused] The O-H-six-A Cayuse, nicknamed the Loach, followed an earlier generation of small observation helicopters.
+[storytelling] The O-H-six-A Cayuse, nicknamed the Loach, followed an earlier generation of small observation helicopters.
 ```
 
-**`T28`** -> `T28_narrator_arriving_nineteen_sixtysix_its.mp3` *(`conversational`)*
+**`T28`** -> `T28_narrator_arrived_nineteen_sixtysix_built.mp3` *(`storytelling`)*
 ```text
-[conversational] It arrived in nineteen sixty-six as an aircraft built for observation rather than carrying a cabin full of troops.
+[storytelling] It arrived in nineteen sixty-six, built for observation rather than carrying a cabin full of troops.
 ```
 
-**`T29`** -> `T29_narrator_small_nimble_and_stripped.mp3` *(`observant`)*
+**`T29`** -> `T29_narrator_quite_change_from_those.mp3` *(`curious`)*
 ```text
-[observant] A rather different sight from those roomy Hueys.
+[curious] Quite a change from those roomy Hueys, and the shapes only get more interesting.
 ```
 
-### `B08` (`4:05–4:50` · `63` từ ≈ `25.5 s` · `VO avail=38 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Mời quan sát dáng hẹp trên VA-12; nói tự nhiên về hai ghế nối tiếp, không đọc thước đo.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Dừng ngắn 1 s quan sát khung chia đôi VA-12 vs VA-05.
+### `B08` (`4:05–4:50` · `67` từ ≈ `27.2 s` · `VO avail=38 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T30–32 observant thưởng thức độ hẹp; T33–34 matter-of-fact vai trò tác chiến.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Dừng ngắn quan sát split VA-12 vs VA-05.
 
-**`T30`** -> `T30_narrator_when_commanders_needed_dedicated.mp3` *(`engaging`)*
+**`T30`** -> `T30_narrator_the_cobra_took_helicopter.mp3` *(`observant`)*
 ```text
-[engaging] The Cobra took helicopter design in another direction entirely.
+[observant] The Cobra took helicopter design in another direction entirely.
 ```
 
-**`T31`** -> `T31_narrator_look_straight_the_ahoneg.mp3` *(`curious`)*
+**`T31`** -> `T31_narrator_from_the_front_the.mp3` *(`observant`)*
 ```text
-[curious] From the front, the A-H-one-G almost seems to disappear into its own silhouette.
+[observant] From the front, the A-H-one-G is so narrow it almost looks as if you're seeing it edge-on.
 ```
 
-**`T32`** -> `T32_narrator_instead_seating_two_pilots.mp3` *(`observant`)*
+**`T32`** -> `T32_narrator_instead_sitting_side_side.mp3` *(`observant`)*
 ```text
-[observant] Its two crew members sat one behind the other, instead of side by side.
+[observant] Instead of sitting side by side, the two crew members sat one behind the other.
 ```
 
-**`T33`** -> `T33_narrator_entering_combat_nineteen_sixtyseven.mp3` *(`storytelling`)*
+**`T33`** -> `T33_narrator_entered_combat_nineteen_sixtyseven.mp3` *(`matter-of-fact`)*
 ```text
-[storytelling] The Cobra entered combat in nineteen sixty-seven as a purpose-built attack helicopter.
+[matter-of-fact] It entered combat in nineteen sixty-seven as a purpose-built attack helicopter.
 ```
 
-**`T34`** -> `T34_narrator_the_marines_later_tested.mp3` *(`matter-of-fact`)*
+**`T34`** -> `T34_narrator_the_marines_later_took.mp3` *(`matter-of-fact`)*
 ```text
-[matter-of-fact] The Marines later developed an interest in twin-engine Sea Cobras for their own operating conditions.
+[matter-of-fact] The Marines later took an interest in twin-engine Sea Cobras for their own operating conditions.
 ```
 
-### `B09` (`4:50–5:25` · `47` từ ≈ `19.1 s` · `VO avail=28 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giọng trầm vừa, rộng thoáng; để chuyển động Chinook dẫn trước 1–2 s.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Tăng tầng trầm cơ khí trên VF-04/VF-10, giữ chất phiêu lưu.
+### `B09` (`4:50–5:25` · `55` từ ≈ `22.3 s` · `VO avail=28 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T35–36 engaging đổi quy mô; T37 observant 'Watch' theo clip thật; T38 reflective nối hậu cần.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Tăng tầng trầm cơ khí BGM-25 trên VF-04/VF-10.
 
-**`T35`** -> `T35_narrator_once_helicopters_moved_people.mp3` *(`storytelling`)*
+**`T35`** -> `T35_narrator_from_that_narrow_cockpit.mp3` *(`engaging`)*
 ```text
-[storytelling] Now imagine an aircraft carrying something much larger than its own cabin.
+[engaging] From that narrow cockpit, let's turn to aircraft that could carry loads much larger than their own cabins.
 ```
 
-**`T36`** -> `T36_narrator_lead_heavylift_duties_fell.mp3` *(`engaging`)*
+**`T36`** -> `T36_narrator_thats_the_chfortyseven_chinook.mp3` *(`engaging`)*
 ```text
-[engaging] That's where the C-H-forty-seven Chinook comes into the picture.
+[engaging] That's the C-H-forty-seven Chinook, and the wartime footage gives you a sense of its scale.
 ```
 
-**`T37`** -> `T37_narrator_hovering_above_red_clay.mp3` *(`observant`)*
+**`T37`** -> `T37_narrator_watch_the_loads_hanging.mp3` *(`observant`)*
 ```text
-[observant] In wartime footage, you can see loads hanging beneath the aircraft as it crosses the landscape.
+[observant] Watch the loads hanging beneath it as the aircraft crosses the landscape.
 ```
 
-**`T38`** -> `T38_narrator_watching_them_lift_turned.mp3` *(`thoughtfully`)*
+**`T38`** -> `T38_narrator_the_helicopter_had_become.mp3` *(`reflective`)*
 ```text
-[thoughtfully] The helicopter had become part of an airborne supply line.
+[reflective] The helicopter had become part of an airborne supply line.
 ```
 
-### `B10` (`5:25–5:55` · `55` từ ≈ `22.3 s` · `VO avail=26 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Tò mò rồi nghiêm túc khi kể sự cố năm 1967; callback chiếc Choctaw với sắc thái khám phá, không bi kịch hóa.
+### `B10` (`5:25–5:55` · `61` từ ≈ `24.7 s` · `VO avail=26 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T39–41 measured khách quan sự cố 1967; T42 storytelling callback Choctaw, không đùa.
 - **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Hạ tầng trầm về nhạc thực tế rõ chữ trên VA-16.
 
-**`T39`** -> `T39_narrator_heavy_lifting_pushed_metal.mp3` *(`curious`)*
+**`T39`** -> `T39_narrator_the_marines_had_similarlooking.mp3` *(`measured`)*
 ```text
-[curious] The Marines had a similar-looking machine with a rather different story.
+[measured] The Marines had a similar-looking machine, but its story took a different turn.
 ```
 
-**`T40`** -> `T40_narrator_the_marines_twinrotor_chfortysix.mp3` *(`conversational`)*
+**`T40`** -> `T40_narrator_their_chfortysix_sea_knight.mp3` *(`measured`)*
 ```text
-[conversational] Their C-H-forty-six Sea Knight carried supplies to bases such as Khe Sanh.
+[measured] Their C-H-forty-six Sea Knight carried supplies to bases such as Khe Sanh.
 ```
 
-**`T41`** -> `T41_narrator_yet_nineteen_sixtyseven_structural.mp3` *(`sober`)*
+**`T41`** -> `T41_narrator_but_structural_problems_nineteen.mp3` *(`measured`)*
 ```text
-[sober] But structural problems in nineteen sixty-seven severely reduced the Marines' transport capacity in that region.
+[measured] But structural problems in nineteen sixty-seven severely reduced the Marines' transport capacity in that region.
 ```
 
-**`T42`** -> `T42_narrator_while_engineers_modified_three.mp3` *(`storytelling`)*
+**`T42`** -> `T42_narrator_and_those_old_choctaws.mp3` *(`storytelling`)*
 ```text
-[storytelling] While the newer aircraft were being modified, the old Choctaws came back to help fill the gap.
+[storytelling] And those old Choctaws we met earlier came back to help fill the gap while the newer aircraft were being modified.
 ```
 
-### `B11` (`5:55–6:35` · `49` từ ≈ `19.9 s` · `VO avail=32 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Ngạc nhiên kiềm chế trước quy mô rỗng bụng của CH-54 sau 1.5 s lặng nhìn.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhịp trống thưa tôn lên kích thước thật của VA-17.
+### `B11` (`5:55–6:35` · `55` từ ≈ `22.3 s` · `VO avail=32 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T43 lightly amused (production dùng tag hợp lệ; Audition C [chuckles] tách riêng ở §5b); T44 curious; T45–46 engaging.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhạc mở rộng không gian BGM-26 tôn kích thước VA-31/VA-29/VA-30/VA-19.
 
-**`T43`** -> `T43_narrator_and_one_machine_solved.mp3` *(`lightly amused`)*
+**`T43`** -> `T43_narrator_and_then_theres_this.mp3` *(`lightly amused`)*
 ```text
-[lightly amused] And then there's this one, which looks as though someone forgot to put the cabin on.
+[lightly amused] And then there's this one... well, it looks as though somebody forgot to put the cabin on.
 ```
 
-**`T44`** -> `T44_narrator_beside_crewman_vietnam_runway.mp3` *(`observant`)*
+**`T44`** -> `T44_narrator_thats_the_chfiftyfour_tarhe.mp3` *(`curious`)*
 ```text
-[observant] That's the C-H-fifty-four Tarhe, or Skycrane, towering over the crewman in this photograph.
+[curious] That's the C-H-fifty-four Tarhe, or Skycrane, and just look at the crewman standing beneath it.
 ```
 
-**`T45`** -> `T45_narrator_built_hoist_more_than.mp3` *(`engaging`)*
+**`T45`** -> `T45_narrator_that_unusual_aircraft_carried.mp3` *(`engaging`)*
 ```text
-[engaging] It carried everything from heavy equipment to detachable hospital pods.
+[engaging] That unusual aircraft carried everything from heavy equipment to detachable hospital pods.
 ```
 
-**`T46`** -> `T46_narrator_nearby_marine_chfiftythree_sea.mp3` *(`conversational`)*
+**`T46`** -> `T46_narrator_and_the_marines_chfiftythree.mp3` *(`engaging`)*
 ```text
-[conversational] The Marines' C-H-fifty-three Sea Stallion could even recover other helicopters.
+[engaging] And the Marines' C-H-fifty-three Sea Stallion could even recover other helicopters.
 ```
 
-### `B12` (`6:35–7:25` · `79` từ ≈ `32.0 s` · `VO avail=42 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Chuyển hẳn sang giọng trầm, tôn kính nhưng tuyệt đối không sến hay giả radio; giữ 1.5–2 s lặng sau câu nói của Charles Kelly.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Rút nhạc xuống piano/dây mộc giản dị; tuyệt đối 0 giả nhiễu radio.
+### `B12` (`6:35–7:25` · `81` từ ≈ `32.8 s` · `VO avail=42 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T47 quietly chuyển sắc thái; T48–50 sober/measured; T51 quietly nguyên văn giọng narrator (0 diễn Kelly); T52 reflective.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-10 nhẹ ở S33–34, rút tắt hoàn toàn trước khoảng lặng sạch S35.
 
-**`T47`** -> `T47_narrator_saving_lives_mattered_even.mp3` *(`quietly`)*
+**`T47`** -> `T47_narrator_but_not_everything_lifted.mp3` *(`quietly`)*
 ```text
-[quietly] Not everything lifted into the air was equipment.
+[quietly] But not everything lifted into the air was equipment.
 ```
 
-**`T48`** -> `T48_narrator_starting_nineteen_sixtytwo_army.mp3` *(`warmly`)*
+**`T48`** -> `T48_narrator_beginning_nineteen_sixtytwo_army.mp3` *(`sober`)*
 ```text
-[warmly] From nineteen sixty-two, Army medical evacuation crews known as Dust Off carried nearly nine hundred thousand patients over the next decade.
+[sober] Beginning in nineteen sixty-two, Army medical evacuation crews known as Dust Off carried nearly nine hundred thousand patients over the next decade.
 ```
 
-**`T49`** -> `T49_narrator_roughly_half_were_south.mp3` *(`measured`)*
+**`T49`** -> `T49_narrator_roughly_half_were_vietnamese.mp3` *(`measured`)*
 ```text
 [measured] Roughly half were Vietnamese troops and civilians.
 ```
@@ -439,129 +438,129 @@
 [sober] On July first, nineteen sixty-four, near Vinh Long, a ground adviser urged Major Charles Kelly to leave under heavy fire.
 ```
 
-**`T51`** -> `T51_narrator_over_the_radio_kelly.mp3` *(`quietly`)*
+**`T51`** -> `T51_narrator_kellys_reply_over_the.mp3` *(`quietly`)*
 ```text
 [quietly] Kelly's reply over the radio was simply: When I have your wounded.
 ```
 
-**`T52`** -> `T52_narrator_moments_later_gunfire_killed.mp3` *(`somber`)*
+**`T52`** -> `T52_narrator_was_killed_soon_afterward.mp3` *(`reflective`)*
 ```text
-[somber] He was killed soon afterward while carrying out that rescue mission.
+[reflective] He was killed soon afterward while carrying out that rescue mission.
 ```
 
-### `B13` (`7:25–8:15` · `88` từ ≈ `35.7 s` · `VO avail=44 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Tò mò trước ý tưởng cứu hộ xa, ấm áp khi kể Harry Dunn; hạ giọng ở giới hạn cứu hộ, không giật gân.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhạc mở nhẹ trên ảnh VA-20 rồi hạ tự nhiên ở câu giới hạn cứu hộ.
+### `B13` (`7:25–8:15` · `87` từ ≈ `35.3 s` · `VO avail=44 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T53–54 thoughtfully; T55 intrigued; T56–57 storytelling tiết chế; T58 reflective thừa nhận giới hạn.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-26 hồi phục nhẹ sau silence rồi hạ thẳng ở T58.
 
-**`T53`** -> `T53_narrator_farther_north_air_force.mp3` *(`thoughtfully`)*
+**`T53`** -> `T53_narrator_for_other_rescue_crews.mp3` *(`thoughtfully`)*
 ```text
-[thoughtfully] Other rescue crews faced a different problem: how to reach people far from their bases.
+[thoughtfully] For other rescue crews, reaching people far from their bases posed a different problem.
 ```
 
-**`T54`** -> `T54_narrator_heavy_hhthreee_and_hhfiftythree.mp3` *(`conversational`)*
+**`T54`** -> `T54_narrator_the_air_forces_hhthreee.mp3` *(`thoughtfully`)*
 ```text
-[conversational] The Air Force's H-H-three-E and H-H-fifty-three rescue helicopters had to contend with limited fuel.
+[thoughtfully] The Air Force's H-H-three-E and H-H-fifty-three rescue helicopters had only so much fuel.
 ```
 
-**`T55`** -> `T55_narrator_skeptics_warned_helicopter_could.mp3` *(`intrigued`)*
+**`T55`** -> `T55_narrator_came_extraordinary_idea_what.mp3` *(`intrigued`)*
 ```text
-[intrigued] An idea emerged that sounded extraordinary at the time: refuel a helicopter in the air.
+[intrigued] So came an extraordinary idea: what if a helicopter could refuel in the air?
 ```
 
 **`T56`** -> `T56_narrator_december_nineteen_sixtyfive_major.mp3` *(`storytelling`)*
 ```text
-[storytelling] In December nineteen sixty-five, Major Harry Dunn took part in a test that helped turn that idea into reality.
+[storytelling] In December nineteen sixty-five, Major Harry Dunn took part in a test that helped make that idea a reality.
 ```
 
-**`T57`** -> `T57_narrator_refueling_helped_air_force.mp3` *(`observant`)*
+**`T57`** -> `T57_narrator_and_this_later_photograph.mp3` *(`storytelling`)*
 ```text
-[observant] This later photograph shows just how unusual the resulting aircraft looked alongside a tanker.
+[storytelling] And this later photograph gives you a sense of just how unusual those aircraft looked alongside a tanker.
 ```
 
-**`T58`** -> `T58_narrator_yet_over_hanoi_and.mp3` *(`sober`)*
+**`T58`** -> `T58_narrator_even_then_some_rescue.mp3` *(`reflective`)*
 ```text
-[sober] Even with that achievement, some rescue missions remained beyond their reach.
+[reflective] Even then, some rescue missions remained beyond their reach.
 ```
 
-### `B14` (`8:15–8:55` · `55` từ ≈ `22.3 s` · `VO avail=35 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Điềm tĩnh, phản tư khi hồi đáp mạch VNAF từ B03/B06.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Âm sắc phản tư rõ chữ trên VA-06/VA-15 và thẻ 6,000 trang.
+### `B14` (`8:15–8:55` · `68` từ ≈ `27.6 s` · `VO avail=35 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T59 conversational hồi đáp B03/B06; T60–61 observant; T62 measured.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Mở trầm BGM-25 (0:00–0:45) rõ chữ trên VA-15/VA-02/VA-06.
 
-**`T59`** -> `T59_narrator_receiving_aircraft_was_only.mp3` *(`reflective`)*
+**`T59`** -> `T59_narrator_and_remember_those_helicopters.mp3` *(`conversational`)*
 ```text
-[reflective] Remember those helicopters handed over to South Vietnam's Air Force?
+[conversational] And remember those helicopters handed over to South Vietnam's Air Force, which had its own challenge keeping them in the air?
 ```
 
-**`T60`** -> `T60_narrator_american_units_withdrew_vietnamese.mp3` *(`storytelling`)*
+**`T60`** -> `T60_narrator_american_forces_withdrew_south.mp3` *(`observant`)*
 ```text
-[storytelling] As American forces withdrew, Vietnamese crews inherited large fleets of Hueys and Chinooks.
+[observant] As American forces withdrew, South Vietnamese crews inherited large fleets of Hueys and Chinooks.
 ```
 
-**`T61`** -> `T61_narrator_yet_air_force_reviews.mp3` *(`intrigued`)*
+**`T61`** -> `T61_narrator_but_may_nineteen_seventyone.mp3` *(`observant`)*
 ```text
-[intrigued] By May nineteen seventy-one, reviews recorded nearly six thousand pages of helicopter maintenance manuals still awaiting translation.
+[observant] But by May nineteen seventy-one, reviews recorded nearly six thousand pages of helicopter maintenance manuals still awaiting translation.
 ```
 
-**`T62`** -> `T62_narrator_once_spare_parts_tightened.mp3` *(`measured`)*
+**`T62`** -> `T62_narrator_later_shortages_spare_parts.mp3` *(`measured`)*
 ```text
 [measured] Later, shortages of spare parts left many Hueys grounded, despite the size of the fleet.
 ```
 
-### `B15` (`8:55–9:40` · `79` từ ≈ `32.0 s` · `VO avail=39 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Tò mò thật sự trước nhánh trực thăng ít quen thuộc; nói giới hạn nguồn U-01 nhẹ nhàng, không đọc báo cáo tình báo.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhịp khám phá điềm tĩnh qua ảnh bảo tàng T6 VA-23..25 và bản đồ.
+### `B15` (`8:55–9:40` · `87` từ ≈ `35.3 s` · `VO avail=39 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T63–65 curious bình đẳng Bắc–Nam; T66 storytelling nhấn 'even'; T67 matter-of-fact giới hạn U-01.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Nhịp trầm điềm tĩnh trên bản đồ Bắc Bộ, Mi-4 (VA-23), Mi-6 (VA-25/24).
 
-**`T63`** -> `T63_narrator_north_vietnams_skies_saw.mp3` *(`curious`)*
+**`T63`** -> `T63_narrator_and_what_about_the.mp3` *(`curious`)*
 ```text
-[curious] And what about the helicopters on the other side of Vietnam?
+[curious] And what about the helicopters in North Vietnam, which we see less often in familiar footage?
 ```
 
-**`T64`** -> `T64_narrator_formed_gia_lam_nineteen.mp3` *(`storytelling`)*
+**`T64`** -> `T64_narrator_north_vietnams_nine_hundred.mp3` *(`curious`)*
 ```text
-[storytelling] North Vietnam's nine hundred nineteenth Transport Regiment operated Soviet-built Mi-fours and enormous Mi-six helicopters.
+[curious] North Vietnam's nine hundred nineteenth Transport Regiment operated Soviet-built Mi-fours and enormous Mi-six helicopters.
 ```
 
-**`T65`** -> `T65_narrator_vietnamese_records_and_declassified.mp3` *(`observant`)*
+**`T65`** -> `T65_narrator_just_look_the_giant.mp3` *(`curious`)*
 ```text
-[observant] The giant Mi-six in this museum photograph is a useful reminder of a part of the war rarely seen in familiar footage.
+[curious] Just look at the giant Mi-six in this museum photograph, a glimpse of that less familiar part of the war.
 ```
 
-**`T66`** -> `T66_narrator_instead_mass_assaults_they.mp3` *(`engaging`)*
+**`T66`** -> `T66_narrator_vietnamese_accounts_describe_them.mp3` *(`storytelling`)*
 ```text
-[engaging] Vietnamese accounts describe their work carrying equipment, moving aircraft, and even helping repair flood-damaged dikes in nineteen seventy-one.
+[storytelling] Vietnamese accounts describe them carrying equipment, moving aircraft, and even helping repair flood-damaged dikes in nineteen seventy-one.
 ```
 
-**`T67`** -> `T67_narrator_complete_wartime_sortie_totals.mp3` *(`measured`)*
+**`T67`** -> `T67_narrator_those_accounts_tell_great.mp3` *(`matter-of-fact`)*
 ```text
-[measured] The sources available for this episode do not establish a complete wartime flight total.
+[matter-of-fact] Those accounts tell us a great deal, but the sources for this episode don't establish a complete wartime flight total.
 ```
 
 ### `B16` (`9:40–10:15` · `62` từ ≈ `25.1 s` · `VO avail=28 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Ấm áp, gợi nhớ hình dáng mở đầu; câu cuối nói về con người như lời chia sẻ, không lên gân giảng đạo.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Motif Opening quay lại êm nhẹ trên VA-27/VA-28 và callback hình.
+- **Chỉ dẫn giọng AI / Diễn xuất:** T68 sober tôn trọng 1975; T69–70 reflective callback; T71 warmly kết vào con người.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** BGM-11 take3 êm dịu trên VA-27/VA-28 và callback.
 
-**`T68`** -> `T68_narrator_april_nineteen_seventyfive_evacuated.mp3` *(`quietly`)*
+**`T68`** -> `T68_narrator_april_nineteen_seventyfive_some.mp3` *(`sober`)*
 ```text
-[quietly] In April nineteen seventy-five, some South Vietnamese helicopters were pushed off crowded American ship decks to make room for others.
+[sober] In April nineteen seventy-five, some South Vietnamese helicopters were pushed off crowded American ship decks to make room for others.
 ```
 
-**`T69`** -> `T69_narrator_single_helicopter_shape_conquered.mp3` *(`reflective`)*
+**`T69`** -> `T69_narrator_its_very_different_image.mp3` *(`reflective`)*
 ```text
 [reflective] It's a very different image from those early photographs of Flying Bananas.
 ```
 
-**`T70`** -> `T70_narrator_from_the_bent_flying.mp3` *(`thoughtfully`)*
+**`T70`** -> `T70_narrator_the_banana_the_huey.mp3` *(`reflective`)*
 ```text
-[thoughtfully] The Banana, the Huey, the Skycrane, and those great cargo helicopters in Hanoi all belonged to the same war.
+[reflective] The Banana, the Huey, the Skycrane, and those great cargo helicopters in Hanoi all belonged to the same war.
 ```
 
-**`T71`** -> `T71_narrator_military_histories_reflect_heat.mp3` *(`warmly`)*
+**`T71`** -> `T71_narrator_different_machines_different_jobs.mp3` *(`warmly`)*
 ```text
 [warmly] Different machines, different jobs, and people trying to keep them flying.
 ```
 
 ### `B17` (`10:15–10:40` · `VO=N/A`)
-- Không có lời dẫn; tách hoàn toàn `10 s` *Selected Sources* + `15 s` *Native End Screen* trên nhạc kết êm.
+- Không có lời dẫn; tách `~10 s` *Selected Sources* + `~15 s` *Native End Screen* trên nhạc kết êm (Natural Runtime ở Tầng 8).
 
 
 ---
@@ -570,9 +569,21 @@
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
 | :--- | :--- | :--- |
-| Thời lượng tính | `390.8 s` thoại + `121.0 s` khoảng lặng/tail tham chiếu = `511.8 s` | `964` từ @ 148 WPM; giữ cửa sổ Architecture 10:40 để revalidation, không ép lấp thời gian dư. |
-| Giọng thử | Chưa đo | Chưa gen audio thử. |
-| Giọng đúng cấu hình | Chưa đo | Tạo lại take đã sửa trong 71 tệp T01..T71. |
-| Nghe kiểm tra | Chưa nghe | Bàn đọc 1x với nhạc và footage; kiểm phát âm, nối câu, sắc thái, không retime ép thời lượng. |
+| Thời lượng tính (`v1.2`) | **`423.2 s` thoại** (`1044` từ @ `148 WPM effective`, trong `519 s` cửa sổ VO; khung `10:40 / 640 s` chỉ là mốc trần tham khảo) | Đếm khoảng trắng trên `long/en/05_SCRIPT.md v1.2`; căn Natural Runtime khi dựng Tầng 8. |
+| Đổi mới so với `v1.1` | `47/71` đơn vị đổi wording (`964` -> `1044` từ); `24/71` câu giữ nguyên nguyên văn | Đối chiếu trực tiếp `v1.1` vs `v1.2`. |
+| Tình trạng tệp `.mp3` | **`0/71` tệp đã sinh** (`assets/audio/` và `produce/` chưa có file thu — chờ phê duyệt của Owner / `HG-2` & đăng nhập ElevenLabs) | Không tốn credit khi chưa có xác nhận thu âm của Owner & `HG-2`. |
+| Nghe kiểm tra `1x` | Pending `1x` | Chờ sau khi gen audio thật (`T01..T71` + Audition C nếu Owner chọn). |
 
-**Bàn giao:** Giữ cấu hình ElevenLabs ở §1 từ Owner; kiểm thực tế model/tag trên ElevenLabs khi gen thử. Đã kiểm chứng xong `verify_aa22.py` (`71/71` `0` sai lệch), `strip_voice_tags.py` (`exit 0`, 100% allowlist hợp lệ) và `check_narration.py` trên `long/en/05_SCRIPT.md` (`v1.1` **`🟢 Pass (QG-5)`**). Chuyển Tầng 6 dựng storyboard & Tầng 8 đo/nghe `1x` thật cho `71` tệp `T01..T71`. `B17` không lời.
+### 5b. Audition C Riêng — Thử nghiệm `[chuckles]` (Không phải bản production `§4`)
+*(Chỉ gen riêng để Owner nghe so sánh với bản `[lightly amused]` cùng wording; không đưa vào `§4` trừ khi được nghe duyệt & bổ sung allowlist):*
+
+- **Ưu tiên 1 — `T43` (`B11`):**
+```audition
+[lightly amused] And then there's this one... [chuckles] well, it looks as though somebody forgot to put the cabin on.
+```
+- **Tùy chọn tham chiếu — `T07` (`B02`):** giữ nguyên wording `T07`, chỉ thử tách riêng nếu muốn so với `[lightly amused]`:
+```audition
+[lightly amused] Well, that curved body rather explains the nickname, with a large rotor at each end and a piston engine inside.
+```
+
+**Bàn giao phụ thuộc được phép:** `05b Long v1.2` khớp `71/71` câu của `long/en/05_SCRIPT.md v1.2` (`AA-22` `0` mismatch, `strip_voice_tags.py` `exit 0`). Sẵn sàng sinh `71` tệp + tối đa `1–2` take Audition C ngay khi Owner mở khóa đăng nhập ElevenLabs / duyệt `HG-2`.

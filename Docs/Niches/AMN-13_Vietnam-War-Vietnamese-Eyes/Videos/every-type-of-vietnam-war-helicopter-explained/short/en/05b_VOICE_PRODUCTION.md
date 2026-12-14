@@ -5,8 +5,8 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-14
-- **Trạng thái:** 🟢 Sẵn sàng thu âm (`v1.1` · `7/7` câu `0` sai lệch `AA-22`, sạch `strip_voice_tags.py`, `QG-5 PASS`; chờ gen TTS & nghe kiểm `1x`)
-- **Phiên bản kịch bản đối chiếu:** [`05_SCRIPT.md`](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.1`, `101` từ, khung `0:56` / `B01..B05`)
+- **Trạng thái:** 🟡 Đồng bộ v1.2 — Sẵn sàng thu âm (`7/7` câu `0` sai lệch `AA-22` & sạch `strip_voice_tags.py`; cập nhật `5/7` câu từ `v1.1`; **chưa có tệp `.mp3` nào được tạo — chờ Owner đăng nhập ElevenLabs & duyệt `HG-2`**)
+- **Phiên bản kịch bản đối chiếu:** [`05_SCRIPT.md`](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, `106` từ, tham chiếu trần `0:56` / `B01..B05`, dựng thật theo Natural Runtime)
 
 ---
 
@@ -21,15 +21,13 @@
 | :--- | :--- | :--- |
 | **Định danh giọng (Voice Name / ID)** | `Chuck Miller` *(chuẩn đo tập trước `~148 WPM effective`)* | Trầm, điềm tĩnh, sáng và tò mò tự nhiên; hợp giọng phiêu lưu lịch sử hàng không của `EP-03`. |
 | **Engine / Model** | **`Eleven v4`** (`§4` dùng Audio Tags allowlist hoặc gen từ chữ sạch `§3b`; không dùng `<break>` SSML) | Giữ `0` tag lạ trong bảng gốc `§3b` (`D-212`). |
-| **Speed (`WPM`)** | **`0.95 – 1.0`** (giữ cấu hình Long cung cấp; mục tiêu Short `165 WPM` effective, chưa đo take; không tự đổi speed) | Đọc rõ mã máy bay, địa danh Việt Nam và khoảng nghỉ tự nhiên. |
-| **Stability / Similarity / Style** | Stability **`0.55–0.65`** · Similarity **`0.75–0.80`** · Style **`0.10–0.20`** · Speaker Boost **`On`** | Giữ sắc thái tò mò, nhẹ nhàng ở B01–B03, tự nhiên khi kết B04. |
+| **Speed (`WPM`)** | **`0.95 – 1.0`** (giữ nguyên cấu hình Long; ước tính tham chiếu Short `165 WPM`, chưa đo take; không ép tốc độ) | Đọc rõ mã máy bay, địa danh Việt Nam và khoảng nghỉ tự nhiên. |
+| **Stability / Similarity / Style** | Stability **`0.55–0.65`** · Similarity **`0.75–0.80`** · Style **`0.10–0.20`** · Speaker Boost **`On`** | Giữ sắc thái hóm nhẹ ở B01, tự nhiên ở B02–B03 và ấm gọn ở B04. |
 | **Xử lý âm thanh thô & Mastering** | High-pass `< 80 Hz`, De-ess, đích `-14.0 LUFS (±1.0)` / `True Peak <= -1.0 dBFS` | Khớp `03_STYLE_GUIDE.md` §3.2. |
-
-> **Lưu ý cấu hình:** Giữ nguyên toàn bộ giá trị kỹ thuật từ 05b Long được gửi kèm, vì chưa có 05b Short riêng. Không xác nhận tính tương thích của model/tham số trên dịch vụ hiện tại; Owner kiểm tra trước gen. Không ép tốc độ để đạt 165 WPM. Dossier mới không dùng bất kỳ câu Long nào.
 
 ### 1b. Bản Mô tả Đạo diễn Giọng & Bối cảnh Âm thanh (`AI Voice & Audio Direction Brief`)
 *(Chỉ dẫn diễn xuất, không copy vào TTS):*
-> Speak like a curious aviation historian who has found an unusual photograph. Land “Flying Banana” early with a small smile, then tell the story as a single discovery. Keep the dates and names effortless. Let the change from piston to turbine feel like a natural revelation, not a lecture. Close warmly, without a sales pitch. Avoid exaggerated excitement, fake historical audio, and rushing the final line.
+> Speak like a curious aviation companion who spotted an unforgettable photograph. Let `"and yes, the nickname makes perfect sense"` carry a natural dry smile without rushing the hook. Keep dates and names effortless, contrast piston heat strain vs. turbine lift cleanly, and end warmly without any sales pitch.
 
 ---
 
@@ -37,18 +35,18 @@
 
 | Tên gốc | Dạng đọc TTS | Hướng dẫn đọc | Lưu ý |
 | :--- | :--- | :--- | :--- |
-| H-21 Shawnee | H-twenty-one Shawnee | aych TWEN-ty WUN shaw-NEE | B02, B04; rõ tên máy bay. |
-| Huey | Huey | HYOO-ee (/ˈhjuːi/) | B03; không đọc thành Hugh. |
-| Saigon | Saigon | sigh-GON | B02; nghe kiểm địa danh. |
-| turbine | turbine | TUR-bine | B03; không cần nhấn mạnh quá. |
+| `H-21 Shawnee` | `H-twenty-one Shawnee` | `aych TWEN-ty WUN shaw-NEE` | B02, B04; rõ tên máy bay. |
+| `Huey` | `Huey` | `HYOO-ee` (`/ˈhjuːi/`) | B03; không đọc thành Hugh. |
+| `Saigon` | `Saigon` | `sigh-GON` | B02; nghe kiểm địa danh. |
+| `turbine` | `turbine` | `TUR-bine` | B03; không cần nhấn mạnh quá. |
 
 ---
 
 ## 3. Quy ước Điểm dừng, Nhịp thở & Tách Lớp (`D-212`)
 
-- §3b là chữ sạch, §4 dùng Audio Tags trong allowlist kế thừa: `conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`. Chưa chạy validator repo hoặc TTS kiểm tag.
-- Khoảng lặng dựng ngoài file thu: B01 vào VO ngay trên ảnh; B02 để mắt thấy hai rotor; B03 chừa nhịp chuyển Huey; B04 kết trước tail. B05 5 s không thoại; không fake âm lịch sử. Không bắt buộc lấp hết khung timecode nếu take ngắn.
-- Không SSML, không evidence tags trong câu đọc, không đưa chỉ dẫn tiếng Việt vào TTS.
+- `§3b` giữ `7/7` câu sạch `0` tag (`--allow=""`); `§4` chỉ dùng Audio Tags trong allowlist kế thừa: **`conversational,curious,dryly,engaging,firmly,intrigued,lightly amused,matter-of-fact,measured,observant,quietly,reflective,sober,solemnly,somber,storytelling,thoughtfully,warmly`** (`0` `BANNED_TAGS`, `0` `<break>`). Tag `[chuckles]` tách riêng tại **§5b (Audition C)** chờ Owner nghe duyệt.
+- `T01` (`Meet the Flying Banana, an early American troop transport in Vietnam... and yes, the nickname makes perfect sense.`) là **một đơn vị TTS duy nhất** (`D-212`), không tách đôi qua dấu `...`.
+- Khoảng lặng dựng ngoài file thu (Natural Runtime): `B01` vào VO sớm trên `VA-32`; `B02` cho mắt thấy 2 rotor; `B03` chừa nhịp chuyển `Huey`; `B04–B05` cắt gọn tail `~3–5 s` không lời, không ép đủ `56 s`.
 
 ---
 
@@ -56,71 +54,72 @@
 
 | Mã | Beat | Người nói | Lời | Tệp | Chỉ dẫn sắc thái (Delivery Cue) |
 | :---: | :---: | :---: | :--- | :--- | :--- |
-| `T01` | `B01` | `Narrator` | `Meet the Flying Banana, an early American troop transport in the Vietnam War.` | `T01_narrator_meet_the_flying_banana_an.mp3` | `lightly amused` |
-| `T02` | `B02` | `Narrator` | `In December nineteen sixty-one, H-twenty-one Shawnees arrived in Saigon with two American Army helicopter companies.` | `T02_narrator_in_december_nineteen_sixty_one.mp3` | `storytelling` |
-| `T03` | `B02` | `Narrator` | `Look at that curved body, with one huge rotor at each end.` | `T03_narrator_look_at_that_curved_body.mp3` | `observant` |
-| `T04` | `B03` | `Narrator` | `Under that unusual shape sat a heavy piston engine that struggled in Vietnam's tropical heat.` | `T04_narrator_under_that_unusual_shape_sat.mp3` | `conversational` |
-| `T05` | `B03` | `Narrator` | `The Huey's lighter turbine engine offered more power for its weight, a real advantage in those conditions.` | `T05_narrator_the_huey_s_lighter_turbine.mp3` | `engaging` |
-| `T06` | `B04` | `Narrator` | `By June nineteen sixty-four, the American Army had withdrawn the H-twenty-one from combat in Vietnam.` | `T06_narrator_by_june_nineteen_sixty_four.mp3` | `matter-of-fact` |
-| `T07` | `B04` | `Narrator` | `The Flying Banana was only the beginning of a very unusual collection of helicopters.` | `T07_narrator_the_flying_banana_was_only.mp3` | `warmly` |
+| `T01` | `B01` | `Narrator` | `Meet the Flying Banana, an early American troop transport in Vietnam... and yes, the nickname makes perfect sense.` | `T01_narrator_meet_the_flying_banana.mp3` | `lightly amused` |
+| `T02` | `B02` | `Narrator` | `In December nineteen sixty-one, H-twenty-one Shawnees arrived in Saigon with two American Army helicopter companies.` | `T02_narrator_december_nineteen_sixtyone_htwentyone.mp3` | `storytelling` |
+| `T03` | `B02` | `Narrator` | `Notice that curved body and those two enormous rotors, one at each end.` | `T03_narrator_notice_that_curved_body.mp3` | `observant` |
+| `T04` | `B03` | `Narrator` | `But beneath that unusual shape was a heavy piston engine that struggled in Vietnam's tropical heat.` | `T04_narrator_but_beneath_that_unusual.mp3` | `conversational` |
+| `T05` | `B03` | `Narrator` | `The Huey's lighter turbine offered more power for its weight, a real advantage in that heat.` | `T05_narrator_the_hueys_lighter_turbine.mp3` | `conversational` |
+| `T06` | `B04` | `Narrator` | `By June nineteen sixty-four, the American Army had withdrawn the H-twenty-one from combat in Vietnam.` | `T06_narrator_june_nineteen_sixtyfour_the.mp3` | `measured` |
+| `T07` | `B04` | `Narrator` | `The Banana's chapter was over, but Vietnam's helicopter story was just getting started.` | `T07_narrator_the_bananas_chapter_was.mp3` | `warmly` |
 
 ---
 
 ## 4. Khối TTS Từng Câu theo Beat — `Eleven v4` Audio Tags (`D-212` · `T01..T07` · `AA-22`)
 
-### `B01` (`0:00–0:08` · `13` từ ≈ `4.7 s` · `VO avail=7 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Hóm nhẹ, gọi Flying Banana ngay; không cười thành tiếng.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Pickup nhạc phiêu lưu bên dưới VO; VA-01.
+### `B01` (`0:00–0:08` · `18` từ ≈ `6.5 s` · `VO avail=7 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** Hóm nhẹ ở 'and yes, the nickname makes perfect sense'; giữ nhịp gọn, không kéo hook (Audition C [chuckles] tách riêng ở §5b).
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Pickup nhạc phiêu lưu BGM-23 ngay dưới T01 trên VA-32.
 
-**`T01`** -> `T01_narrator_meet_the_flying_banana_an.mp3` *(`lightly amused`)*
+**`T01`** -> `T01_narrator_meet_the_flying_banana.mp3` *(`lightly amused`)*
 ```text
-[lightly amused] Meet the Flying Banana, an early American troop transport in the Vietnam War.
+[lightly amused] Meet the Flying Banana, an early American troop transport in Vietnam... and yes, the nickname makes perfect sense.
 ```
 
-### `B02` (`0:08–0:21` · `27` từ ≈ `9.8 s` · `VO avail=11 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Giọng kể lịch sử ấm, câu sau như đang chỉ cho người xem thấy hai rotor.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** VA-01 nhãn 1963 riêng với mốc 1961; rà AO-01.
+### `B02` (`0:08–0:21` · `28` từ ≈ `10.2 s` · `VO avail=11 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T02 storytelling ấm; T03 observant dẫn mắt theo thân cong và hai rotor.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Bản đồ tối Saigon S04 (Dec 11, 1961) -> VA-01 chỉ 2 rotor S05.
 
-**`T02`** -> `T02_narrator_in_december_nineteen_sixty_one.mp3` *(`storytelling`)*
+**`T02`** -> `T02_narrator_december_nineteen_sixtyone_htwentyone.mp3` *(`storytelling`)*
 ```text
 [storytelling] In December nineteen sixty-one, H-twenty-one Shawnees arrived in Saigon with two American Army helicopter companies.
 ```
 
-**`T03`** -> `T03_narrator_look_at_that_curved_body.mp3` *(`observant`)*
+**`T03`** -> `T03_narrator_notice_that_curved_body.mp3` *(`observant`)*
 ```text
-[observant] Look at that curved body, with one huge rotor at each end.
+[observant] Notice that curved body and those two enormous rotors, one at each end.
 ```
 
 ### `B03` (`0:21–0:36` · `32` từ ≈ `11.6 s` · `VO avail=13 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Tự nhiên, sáng lên khi gọi turbine; không đọc như giáo trình.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Chuyển từ H-21 sang VF-03 Huey, nhạc mở nhẹ.
+- **Chỉ dẫn giọng AI / Diễn xuất:** T04–05 conversational đổi kỳ vọng ở 'But beneath', nhấn tương phản piston/turbine, không hàm ý nguyên nhân thân cong.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** VA-01 làm tối ở S06 -> VF-03 Huey fit:contain ở S07.
 
-**`T04`** -> `T04_narrator_under_that_unusual_shape_sat.mp3` *(`conversational`)*
+**`T04`** -> `T04_narrator_but_beneath_that_unusual.mp3` *(`conversational`)*
 ```text
-[conversational] Under that unusual shape sat a heavy piston engine that struggled in Vietnam's tropical heat.
+[conversational] But beneath that unusual shape was a heavy piston engine that struggled in Vietnam's tropical heat.
 ```
 
-**`T05`** -> `T05_narrator_the_huey_s_lighter_turbine.mp3` *(`engaging`)*
+**`T05`** -> `T05_narrator_the_hueys_lighter_turbine.mp3` *(`conversational`)*
 ```text
-[engaging] The Huey's lighter turbine engine offered more power for its weight, a real advantage in those conditions.
+[conversational] The Huey's lighter turbine offered more power for its weight, a real advantage in that heat.
 ```
 
-### `B04` (`0:36–0:51` · `29` từ ≈ `10.5 s` · `VO avail=13 s`)
-- **Chỉ dẫn giọng AI / Diễn xuất:** Mốc lịch sử rõ ràng rồi kết ấm, không lên giọng quảng cáo.
-- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** Callback VA-01, teaser đúng mẫu sau payoff, nhạc hạ vào tail.
+### `B04` (`0:36–0:51` · `28` từ ≈ `10.2 s` · `VO avail=13 s`)
+- **Chỉ dẫn giọng AI / Diễn xuất:** T06 measured rõ mốc 6/1964 (0 cười); T07 warmly khép gọn và mở rộng câu chuyện.
+- **Âm thanh nền đi kèm (`Mix / Bàn đọc 1x`):** VA-01 callback S08 -> VF-04/VA-12/VA-29 teaser S09, fade sang S10.
 
-**`T06`** -> `T06_narrator_by_june_nineteen_sixty_four.mp3` *(`matter-of-fact`)*
+**`T06`** -> `T06_narrator_june_nineteen_sixtyfour_the.mp3` *(`measured`)*
 ```text
-[matter-of-fact] By June nineteen sixty-four, the American Army had withdrawn the H-twenty-one from combat in Vietnam.
+[measured] By June nineteen sixty-four, the American Army had withdrawn the H-twenty-one from combat in Vietnam.
 ```
 
-**`T07`** -> `T07_narrator_the_flying_banana_was_only.mp3` *(`warmly`)*
+**`T07`** -> `T07_narrator_the_bananas_chapter_was.mp3` *(`warmly`)*
 ```text
-[warmly] The Flying Banana was only the beginning of a very unusual collection of helicopters.
+[warmly] The Banana's chapter was over, but Vietnam's helicopter story was just getting started.
 ```
 
 ### `B05` (`0:51–0:56` · `VO=N/A`)
-- Không lời. Thẻ Long: *The Helicopters of the Vietnam War Explained*, nguồn theo manifest và Related Video khi khả dụng.
+- Không lời. Thẻ Long: *The Helicopters of the Vietnam War Explained*, đủ ghi công `NARA 127-R-4819 (CC BY 3.0)`, thu gọn tự nhiên ở Tầng 8.
+
 
 ---
 
@@ -128,9 +127,16 @@
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
 | :--- | :--- | :--- |
-| Thời lượng tính | `101` từ ≈ `36.7 s` tại 165 WPM, `44 s` VO khả dụng, `12 s` hold/tail | Kiểm đếm khoảng trắng và trần từng beat; thực tế tùy take. |
-| Parity | `7/7` đơn vị, chữ sạch và TTS có tag khớp script (`0` sai lệch) | Đã kiểm chứng `verify_aa22.py` (`7/7`), `strip_voice_tags.py` (`exit 0`) & `check_narration.py` (`11/11 PASS`). |
-| Giọng thử / giọng thật | Chưa gen, chưa đo | Chuck Miller, cấu hình kế thừa từ Long. |
-| Nghe kiểm tra | Pending 1x | Đọc đúng tên, ngữ điệu tự nhiên, không ép tốc độ. |
+| Thời lượng tính (`v1.2`) | **`38.5 s` thoại** (`106` từ @ `165 WPM`, trong `44 s` cửa sổ VO; khung `56 s` chỉ là trần tham khảo) | Kiểm đếm khoảng trắng trên `short/en/05_SCRIPT.md v1.2`; căn Natural Runtime ở Tầng 8. |
+| Đổi mới so với `v1.1` | `5/7` câu đổi wording (`101` -> `106` từ); giữ nguyên `T02` & `T06` | Đối chiếu trực tiếp `v1.1` vs `v1.2`. |
+| Tình trạng tệp `.mp3` | **`0/7` tệp đã sinh** (`assets/audio/` và `produce/` chưa có file thu — chờ phê duyệt của Owner / `HG-2` & đăng nhập ElevenLabs) | Dùng `7` tệp riêng, không tái dùng `71` tệp Long. |
+| Nghe kiểm tra `1x` | Pending `1x` | Nghe kiểm `T01` hook, tên riêng và Audition C nếu chọn. |
 
-**Bàn giao:** Dùng `7` tệp mới; không tái sử dụng `71` tệp của Long. Toàn bộ validator (`verify_aa22.py`, `strip_voice_tags.py`, `check_narration.py`) và tựa Short **`Before the Huey: Vietnam's Flying Banana`** đã được Owner duyệt (`SRC-609` → **`🟢 Pass (QG-5)`**). Chuyển Tầng 6 (`write-storyboard`) dựng storyboard & cân lại timeline theo take thật ở Tầng 8.
+### 5b. Audition C Riêng — Thử nghiệm `[chuckles]` cho `T01` (Không phải bản production `§4`)
+*(Chỉ gen riêng để Owner nghe so với bản `[lightly amused]` cùng wording; nếu tiếng cười làm chậm hook thì giữ bản `[lightly amused]` ở `§4`):*
+
+```audition
+[lightly amused] Meet the Flying Banana, an early American troop transport in Vietnam... [chuckles] and yes, the nickname makes perfect sense.
+```
+
+**Bàn giao:** `05b Short v1.2` khớp `7/7` câu của `short/en/05_SCRIPT.md v1.2` (`AA-22` `0` mismatch, `strip_voice_tags.py` `exit 0`). Sẵn sàng sinh `7` tệp mới + `1` take Audition C khi Owner mở khóa đăng nhập ElevenLabs / duyệt `HG-2`.
