@@ -177,7 +177,7 @@
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** `[Chờ Owner — trình v1.1 ngày 2026-12-14]`
+- **Ngày và lời duyệt:** `2026-12-14` (`SRC-606`): Owner phản hồi `1. OK` (**Title B + Thumbnail Concept A**), `2. OK` (**Phê duyệt toàn dự án dùng `ImageGen` cho lớp UI & tài sản đồ họa trang trí** → [`D-217`](../../../../../Decisions/D-217_all-projects-ai-generated-ui-and-decorative-graphics.md)), và ghi chú **`3. chưa hiểu`** đối với mục chọn chủ đề `Short 9:16`. Giữ trạng thái `HG-1 OPEN` chờ giải thích rõ mục #3 và xác nhận phạm vi bổ sung footage `AO-01..07` trước khi mở Layer 4.
 - **Đề xuất quyết định:** chấp thuận định hướng sáng tạo Historical Aviation Adventure, giữ Title B và Thumbnail Concept A làm ứng viên ưu tiên; không yêu cầu redesign toàn bộ thêm một vòng.
 - **Điều kiện để khóa HG-1 theo quy trình hiện hành:**
   1. Đối chiếu upstream, Source Dossier, Manifest và phạm vi quyền (bao gồm các nguồn cần xin phép `VN-VFI-DSF`, `LOC-RVN-450`). Thực hiện audit footage `AO-01..07`, tìm bổ sung theo Module 4. Có thể phát triển dàn ý ứng viên song song, nhưng không khóa Story Architecture trước khi đánh giá tác động của các discovery đáng kể.
