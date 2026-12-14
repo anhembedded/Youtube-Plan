@@ -1,9 +1,9 @@
 # Handover Ngách `AMN-13` — *Where They Stood: Vietnam War*
 
-- **Ngày cập nhật:** 2026-12-14 (18:50 ICT)
+- **Ngày cập nhật:** 2026-12-14 (19:25 ICT)
 - **Branch làm việc:** `main` (đã commit & push thẳng lên `origin/main`, không tách nhánh phụ cho `EP-01`; các worktree khác như `wip/amn13-ep03` / `wip/amn15` giữ nguyên không đụng tới)
 - **Tập hiện tại:** `EP-01` — *The Weapons of the Vietnam War Explained* ([`TRACKING.md`](Videos/weapons-of-the-vietnam-war-explained/TRACKING.md))
-- **Trạng thái hiện hành:** **`🟡 Đã hoàn tất Redesign Nền Video Tối 75% (Strategic Hamlet Dark Theme) + Pass `--lint-only` (`0` lỗi) — Chờ PC chạy `video-make` bản cuối & kiểm tra trước `🔴 HG-3`**
+- **Trạng thái hiện hành:** **`🟢 Master Built trên PC (`fa144418668b`, `0` FLAG, `45/45` sheets sạch) — Chờ Owner kiểm trực tiếp trên điện thoại & duyệt `🔴 HG-3`**
 
 ---
 
@@ -37,16 +37,17 @@ $vp39 = "Docs\Niches\AMN-13_Vietnam-War-Vietnamese-Eyes\Videos\weapons-of-the-vi
 .\vidkit.cmd video-build $vp39 --lint-only
 
 # Chạy build bản cuối 1080p @ 30fps (tự tạo .mkv, .srt và build-manifest.json mới)
-.\vidkit.cmd video-make $vp39 --quality final --workers 3 --scene-cache on
+.\vidkit.cmd video-make $vp39 --quality final --workers 5 --scene-cache on
 ```
 
-### Việc cần làm sau khi PC render xong `.mkv`:
-1. Kiểm tra file đầu ra tại `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` & `.srt` (thông số dự kiến: `~539.77 s` / `09:00`, `16,193` frames, `-14.7 LUFS`, `0` C2PA, `137` SRT cues).
-2. Có thể xuất nhanh contact sheet kiểm tra 1–2 đoạn vừa đổi (`S05..S15b`, `S23..S29`, `S42..S54`) bằng `.\vidkit.cmd video-frame $vp39 --at 24 32 62 94 118 218 255 266 439 496 519 532 --sheet`, hoặc xem trực tiếp trên điện thoại ở mục §4 của [`08_FINAL_QC.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/08_FINAL_QC.md).
-3. Cập nhật hash `sha256_12` / dung lượng `.mkv` mới vào [`08_FINAL_QC.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/08_FINAL_QC.md), [`Publish-Pack.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/Publish-Pack.md) (`v1.5` — cập nhật lại mô tả cơ cấu hình ảnh vì nền video lưu trữ nay phủ cả 24 phân cảnh chữ/thẻ thay vì chỉ 13% cũ) và [`TRACKING.md`](Videos/weapons-of-the-vietnam-war-explained/TRACKING.md); sau đó chạy `status_page.py` + `check_docs.py` và commit `build-manifest.json` + các docs đã cập nhật lên `main`.
+### Trạng thái build cuối đã hoàn tất trên PC (`2026-12-14T12:18:13Z`):
+1. **Tệp đầu ra (nằm cục bộ ngoài Git tại `produce/VP-039_en/build/`):**
+   - `weapons-of-the-vietnam-war-explained.mkv`: **`186.60 MiB`** (`195,664,416 B`), `sha256_12: fa144418668b`, `1920×1080 @ 30 fps`, `h264 High` (`h264_nvenc`), `539.766 s` (`16,193` frames), **`-14.7 LUFS`**, **`-1.6 dBTP`**, `LRA 6.9 LU`, `0` C2PA, **`0` FLAG** (`video-sound`: `63/63` cảnh margin `>= 10.3 dB`).
+   - `weapons-of-the-vietnam-war-explained.srt`: `11,183 B`, `sha256_12: 7dda2779e4d8`, **`137/137` cues** (`subrip eng default=1 forced=0`).
+2. **Kiểm định trực quan & hồ sơ đã đồng bộ:** Đã mở kiểm **100% (`45/45`) contact sheets** + **`12` spot frames** (`build/frames/sheet_01.png` tại `24, 32, 62, 94, 118, 218, 255, 266, 439, 496, 519, 532 s`); đã cập nhật [`08_FINAL_QC.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/08_FINAL_QC.md), [`Publish-Pack.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/Publish-Pack.md) (`v1.5`), [`Results.md`](Videos/weapons-of-the-vietnam-war-explained/Results.md), [`TRACKING.md`](Videos/weapons-of-the-vietnam-war-explained/TRACKING.md) và `build-manifest.json`.
 
 ### Lưu ý kỹ thuật khi chạy `vidkit` trên Windows:
-1. **Đa luồng (`--workers 3`, `EPIC-045C`):** Đã chạy ổn định với `h264_qsv` và `--scene-cache on`.
+1. **Đa luồng (`--workers 5`, `EPIC-045C`):** Đã chạy ổn định với `h264_nvenc` (`1244.87 s`) và `--scene-cache on`.
 2. **Nếu lỗi `WinError 32` trong `build/footage/*.cut*` (do Windows Defender / Indexer khóa thư mục tạm khi extract):** Xóa thư mục `build\footage\*.cut*` rồi chạy lại `video-make ... --scene-cache on` (các cảnh/footage đã giải nén trước đó sẽ được dùng lại).
 3. **Biến thể Tiếng Việt sau này (`vi/`):** Khi chạy sang tiếng Việt cần cài `raqm` (`libraqm` / `fribidi` / `harfbuzz`) cho Pillow trên Windows (`ENV-3`). Bản `EN` hiện tại không bị ảnh hưởng.
 
@@ -56,7 +57,7 @@ $vp39 = "Docs\Niches\AMN-13_Vietnam-War-Vietnamese-Eyes\Videos\weapons-of-the-vi
 
 | Hạng mục | Trạng thái hiện tại | Hành động kế tiếp |
 | :--- | :--- | :--- |
-| **`EP-01` (`long/en`)** | `🟡 Chờ PC render lại bản nền video 75%` · `🔴 HG-3` mở | PC chạy `video-make ... --quality final --workers 3 --scene-cache on` $\rightarrow$ kiểm điện thoại (§4 [`08_FINAL_QC.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/08_FINAL_QC.md)), chốt 1 thumbnail trong [`photo-set/`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/photo-set), dán URL thật của [`Episode-Research-Notes.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/Episode-Research-Notes.md) vào [`Publish-Pack.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/Publish-Pack.md), tải lên YouTube (`Modified or synthetic content = Yes`), và ghi kết quả vào [`Results.md`](Videos/weapons-of-the-vietnam-war-explained/Results.md). |
+| **`EP-01` (`long/en`)** | `🟢 Master Built (fa144418668b)` · `🔴 HG-3` mở | Owner kiểm `.mkv` trên điện thoại (§4 [`08_FINAL_QC.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/08_FINAL_QC.md)), chốt 1 thumbnail trong [`photo-set/`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/photo-set), dán URL thật của [`Episode-Research-Notes.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/Episode-Research-Notes.md) vào [`Publish-Pack.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/Publish-Pack.md) (`v1.5`), tải lên YouTube (`Modified or synthetic content = Yes`), ký `🔴 HG-3` và ghi kết quả vào [`Results.md`](Videos/weapons-of-the-vietnam-war-explained/Results.md). |
 | **`EP-01` (`short/en` phễu `D-088`)** | `🟢 QG-5 PASS` (`12` câu, `1:08`) | Chờ Owner gen `12` file TTS (`short/en/05b_VOICE_PRODUCTION.md`), sau đó chạy Tầng 6–8 làm video ngắn kéo phễu sang bản dài. |
 | **`EP-02` (*Major Battles*) & `EP-03`** | `🟡 Topic Pool (#02)` / `wip/amn13-ep03` | Giữ worktree `Youtube-Plan-amn13` riêng cho `EP-03` (`D-173`); `EP-01` vẫn làm trực tiếp trên `main`. |
 | **[`EPIC-045`](../../../Tasks/epics/EPIC-045_amn13-ep01-post-mortem-rules-and-vidkit-fixes/README.md) — Hậu kiểm Rule & `vidkit`** | `🟡 In progress` (`3/4` Done) | Đã xong `045A`, `045C`, `045D`; còn [`045B`](../../../Tasks/epics/EPIC-045_amn13-ep01-post-mortem-rules-and-vidkit-fixes/incomplete/EPIC-045B_amn13-promote-ep01-visual-patterns-to-best-practice.md) (`Blocked`, chờ `EP-01 HG-3` ký duyệt để lưu mẫu Strategic Hamlet 75% + nền video này vào `Best-Practice-Visuals/`). |

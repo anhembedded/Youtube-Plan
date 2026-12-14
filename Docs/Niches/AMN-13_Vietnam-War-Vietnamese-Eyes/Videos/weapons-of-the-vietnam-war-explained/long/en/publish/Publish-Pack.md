@@ -1,8 +1,8 @@
 # Publish Pack — `weapons-of-the-vietnam-war-explained` (`long/en`)
 
-**Revision:** v1.4 — Final Build `VP-039_en` `09:00` (`539.77 s`, `b999462d2633`) with `T15`/`T19` `[slight firmly]`, `S01`/`S14` uncropped, static `S54` end screen & `3.0 s` chapter pauses · 2026-12-14
+**Revision:** v1.5 — Final PC Build `VP-039_en` `09:00` (`539.77 s`, `fa144418668b`) with 24 dark-scrimmed `75%` archival video backdrops + Strategic Hamlet UI, `T15`/`T19` `[slight firmly]`, `S01`/`S14` uncropped, static `S54` end screen & `3.0 s` chapter pauses · 2026-12-14
 
-> **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Bản dựng cuối `539.77 s` (`09:00`) bằng `--workers 3 --scene-cache on` (`b999462d2633`, `-14.7 LUFS` / `-1.4 dBTP`, `0` C2PA, gồm `T15`/`T19` `[slight firmly]` mới & `build-manifest.json` khớp 100% `timeline.json`) đã sẵn sàng cho bước kiểm điện thoại của Owner. Các nguồn/quyền dưới đây kế thừa Publish Pack Owner cung cấp, chưa được tái kiểm độc lập.
+> **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Bản dựng cuối trên PC (`--workers 5 --scene-cache on`, `h264_nvenc`: `539.77 s` / `09:00`, `186.60 MiB`, `sha256_12: fa144418668b`, `-14.7 LUFS` / `-1.6 dBTP`, `0` C2PA, `build-manifest.json` đồng bộ `2026-12-14T12:18:13Z`) đã qua soi đủ `45/45` contact sheets + `12` khung kiểm chi tiết và sẵn sàng cho bước kiểm điện thoại của Owner. Các nguồn/quyền dưới đây kế thừa Publish Pack gốc, chưa tái kiểm độc lập pháp lý ngoài hồ sơ đã lập.
 
 ## 1. Tóm tắt xuất bản (`16:9` Long-form)
 
@@ -11,7 +11,7 @@
 | Kênh | Where They Stood |
 | Format | Long-form `16:9` (`1920×1080`, `30 fps`, English) |
 | Trụ cột | Pillar 01 — Military Encyclopedia · *Illustrated History* (EP-01) |
-| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`09:00` / `539.77 s`, `109.30 MiB`, `sha256_12: b999462d2633`, switchable UTF-8 `.srt` track `7dda2779e4d8`) |
+| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`09:00` / `539.77 s`, `186.60 MiB`, `sha256_12: fa144418668b`, switchable UTF-8 `.srt` track `7dda2779e4d8`) |
 | Tệp phụ đề rời | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt` |
 | Nhãn AI YouTube Studio | Giữ quyết định `Modified or synthetic content = Yes` của Publish Pack gốc; Owner xác nhận khi upload. |
 | Công bố trong video | Thẻ cuối (`524.8–539.8 s`, `0%` zoom), nguồn lưu trữ đầy đủ trên từng khung hình và disclosure AI trong YouTube Studio + Description (`không` gắn chữ `"Illustrative AI texture"` đè lên ảnh tư liệu thật). |
@@ -23,7 +23,7 @@
 - **Alternative B (Authenticity / Archive — `47` chars):** `Vietnam War Weapons | Archive-Based Documentary`
 - **Alternative C (Story Hook — `44` chars):** `From WWII Guns to B-52s: Vietnam War Weapons`
 
-Giữ **A** làm title mặc định (khớp `HG-1`, bao trùm đủ 6 cụm và khớp trung thực cơ cấu `87%` ảnh/hồ sơ lưu trữ + `13%` phim tư liệu `VF-02..13`). Không dùng “Every Weapon”, không dùng “NO AI” (vì tập sử dụng AI voice/BGM/SFX và decorative plates), và không hứa “Real Archival Footage” thuần túy để tránh hụt kỳ vọng ở các đoạn ảnh/hồ sơ tĩnh. Nếu tài khoản Studio hỗ trợ Title A/B test và đủ impressions, giữ **cùng 1 thumbnail đã chốt** khi thử nghiệm (ưu tiên **B** cho giả thuyết Authenticity-led Packaging; nếu thử **C**, nên ghép với Thumbnail A `VIETNAM WAR ARSENAL` hoặc C `WEAPONS OF VIETNAM` để không lặp chữ `B-52s` của Thumbnail B).
+Giữ **A** làm title mặc định (khớp `HG-1`, bao trùm đủ 6 cụm và khớp trung thực cơ cấu hình ảnh thực tế của bản `fa144418668b`: **`57.3%` Track 0 có phim lưu trữ chuyển động (`12.7%` footage toàn khung `VF-02..13` + `44.6%` nền phim lưu trữ phủ tối `75%` dưới các thẻ/chữ biên tập, cộng thêm `2` cửa sổ PiP ở `S17` & `S45`)** và **`42.7%`** phân cảnh ảnh bảo tàng/hồ sơ tĩnh). Không dùng “Every Weapon”, không dùng “NO AI” (vì tập sử dụng AI voice/BGM/SFX và đồ họa biên tập), và không hứa “Real Archival Footage” thuần túy để tránh hụt kỳ vọng ở các phân cảnh ảnh bảo tàng và thẻ thông tin. Nếu tài khoản Studio hỗ trợ Title A/B test và đủ impressions, giữ **cùng 1 thumbnail đã chốt** khi thử nghiệm (ưu tiên **B** cho giả thuyết Authenticity-led Packaging; nếu thử **C**, nên ghép với Thumbnail A `VIETNAM WAR ARSENAL` hoặc C `WEAPONS OF VIETNAM` để không lặp chữ `B-52s` của Thumbnail B).
 
 ## 3. Thumbnails (`photo-set/` — `1024×576`, 16:9)
 
@@ -122,6 +122,7 @@ And what part of the Vietnam War would you like us to explore next?
 - `v1.2`: Đối chiếu lại `05_SCRIPT.md v1.3` (`B01..B23`) và `timeline.json` (`68.4 s` / `13.0%` footage động): bỏ `How Vietnam War Weapons Evolved` (do script nhấn mạnh đa thế hệ cùng tồn tại thay vì tiến hóa tuyến tính), thay bằng bộ 3 title `< 60` ký tự (`40 / 47 / 44` chars) gồm **A** (Control), **B** (`Archive-Based Documentary` — định vị xác thực lưu trữ không dùng `NO AI`), và **C** (`From WWII Guns to B-52s` — bám hook mở/kết `B01`/`B22`).
 - Định vị Authenticity-led Packaging chỉ ghi ở mức giả thuyết thử nghiệm trên `EP-01`; chưa nâng thành quy tắc bắt buộc toàn ngách `AMN-13` trước khi có số đo CTR / retention thực tế.
 - Đã lưu đủ `3` file thumbnail Owner cung cấp (`thumbnail_1.jpg` `VIETNAM WAR ARSENAL`, `thumbnail_2.jpg` `RIFLES TO B-52s`, `thumbnail_3.jpg` `WEAPONS OF VIETNAM`, tất cả `1024×576`, `0` C2PA) vào `photo-set/` (kèm `thumbnail_16x9.jpg` tạm trỏ theo A); vẫn chờ Owner kiểm điện thoại nhỏ và xác nhận chọn primary ở `HG-3`.
-- `v1.3` (`2026-12-14`): Bổ sung khối **YouTube Studio Tags** (`357/500` ký tự) tại §4b và đồng bộ số đo bản dựng `--workers 3` (`VP-039_en` `e31f92257450`, `107.34 MiB`, `-1.0 dBTP`).
+- `v1.4`: Cập nhật mốc `b999462d2633` (`109.30 MiB`) trước đợt đổi nền video 75%.
+- `v1.5` (`2026-12-14`): Đồng bộ số đo bản build PC cuối (`fa144418668b`, `186.60 MiB`, `-14.7 LUFS` / `-1.6 dBTP`) và cập nhật mô tả cơ cấu hình ảnh tại §2 (tổng thời lượng có phim lưu trữ chuyển động trên Track 0 đạt `57.3%` — gồm `12.7%` footage toàn khung và `44.6%` nền video 75% phủ tối dưới `24` phân cảnh thẻ/chữ, cộng `2` cửa sổ PiP `S17`/`S45`).
 - Hình thumbnail gen là ứng viên minh họa thiết kế, không phải tư liệu lịch sử được xác minh. Không dùng ảnh AI như bằng chứng lịch sử; giữ khai báo `Modified or synthetic content = Yes` khi đăng.
 - Chưa xem MKV cuối, chưa xác minh độc lập Research Notes, nguồn quyền hoặc dữ liệu Studio; chưa thay đổi repo hay đánh dấu QG-8/HG-3 PASS.
