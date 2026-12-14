@@ -7,7 +7,7 @@
 - **Hồ sơ Kiến trúc (`ACTIVE_ARCHITECTURE_PROFILE`):** `Profile B: Long 16:9`
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.3` *(reverse-synced từ `05 v1.3` + `06 v3.1` + `05b 95/95` — nhịp tự nhiên `8:46` / `526 s`)* · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.1 (46 ảnh + 13 clip VF-02..13), 03 v1.3 (HG-1 LOCKED)` · `LAST_VALIDATED: 2026-12-13`
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.4` *(reverse-synced từ `05 v1.5` + `05b v1.5` `D-218` + `VP-039_en` — `95/95` TTS `428.16 s`, nhịp tự nhiên `8:45.56` / `525.56 s`)* · `UPSTREAM_VERSIONS: 01 v1.2, 02 v2.1 (46 ảnh + 13 clip VF-02..13), 03 v1.3 (HG-1 LOCKED)` · `LAST_VALIDATED: 2026-12-14`
 - **Cổng chất lượng:** `QG-4`
 - **Trạng thái:** 🟢 PASS <!-- ENUM: "🟡 Draft", "🟢 PASS", "REVISE", "HOLD", "BLOCKED" -->
 
@@ -23,7 +23,7 @@
   - **`SUPPORT` (Gọn, đúng bối cảnh lịch sử, không kéo dài):** `ART-11` (`Claymore` & thống kê mìn trong mẫu `CMH` — giữ gọn `20s` ở cuối `SEQ-02` để làm rõ hậu quả nhân mạng/phương tiện ngoài súng trường, `0` mô tả cơ chế cài gài), `ART-13` (`105mm M101A1/M102` — lồng cùng mở đầu `SEQ-05` làm đối sánh trọng lượng cơ động trực thăng trước `M107`), `ART-16` (`UH-1` — đặt ngắn mở màn `SEQ-06` để đủ lời hứa toàn cảnh `Title A`, nhường phân loại chi tiết cho `EP-03`).
   - **`EXCLUDED / CONDITIONAL` theo [`assets/MANIFEST.md`](../assets/MANIFEST.md) (`46` tệp + `13` clip `VF-02..13`):** Loại dứt khoát `VA-01` (`[BAN-06]` súng M14 tháo rời), `VA-06` (1980 tháo rời), `VA-22` (`HOLD` Gardiner/800px), `VA-34` (biển quảng cáo), tránh `VA-42/43` callouts; giữ `VA-31` ở cỡ tổng quan, `VA-41` ở mức khung trang tổng quan, `VA-07` khung `contain`, `VA-16` cắt viền trắng, `VA-13` giới hạn crop phi thao tác (ưu tiên `VA-30`), ưu tiên `VA-36` thay `VA-37` và `VA-32` thay `VA-33`. Đã bổ sung `VA-47..50` (`PD-USGov`) + `13` clip lưu trữ sạch quyền `VF-02..VF-13` (`D-216`); `VA-14` chỉ minh họa `RPG-7` thu giữ (không phải ảnh Lê Văn Ninh). Cấm `skeletal animation`.
 - **Dấu ấn cấu trúc (Mỗi chương một bản sắc trải nghiệm riêng):** Tránh tuyệt đối việc lặp công thức *"Show -> pause -> question -> card -> next"*; nhịp chuyển, chức năng nghe/nhìn và độ dài từng cụm được thiết kế theo đúng chất liệu của cụm đó (xem cột 4 bảng Sequence Map).
-- **Thời lượng dự kiến:** **`8:46` (`526 s`)** *(đo thực `95/95` tệp Eleven v4 `D-212` gồm `T01..T94` + `T95` outro `9.68 s` = **`442.96 s`** thoại thô + `58.04 s` khoảng nghỉ tự nhiên `~0.38 s` & thở hình có chủ đích + `25.0 s` cuối `B23`; cắt bỏ `67 s` khoảng độn thừa theo `Director Review`)* .
+- **Thời lượng dự kiến:** **`8:45.56` (`525.56 s`)** *(đo thực `95/95` tệp Eleven v4 `D-212` `v1.5` gồm `T01..T94` + `T95` outro `9.68 s` = **`428.16 s`** thoại thô + `97.40 s` khoảng nghỉ tự nhiên `>= 0.34 s`, thở hình có chủ đích & cụm kết `25.0 s` `B23`)* .
 - **Phạm vi được phép:** [`long/03_DIRECTOR_BLUEPRINT.md`](03_DIRECTOR_BLUEPRINT.md) **`v1.3`** (`HG-1 LOCKED`, `PACKAGING-LOCKED`: Title A + Primary Thumbnail `Concept A`, `SRC-586`), [`02_SOURCE_DOSSIER.md`](../02_SOURCE_DOSSIER.md) (`v2.0` tái xác minh `46` tệp `🟢 PASS`), phi thao tác `100%`, nhãn cố định `"Technical reconstruction"` (`0.0s -> end`, `D-184` & `Q-044`/`SRC-585`) nếu dùng `VA-44..46`.
 
 <!-- REQUIRED: SEQUENCE_MAP_TABLE -->
@@ -72,21 +72,21 @@
 | **`B22`** | `SEQ-07` | `7:56 - 8:21 (25s)` `VO[en; non_vo=5.16s; available=19.84s; rate=148 words/min; basis=measured; draft=51 words]` | *Collection Reveal & Payoff (`I-01`):* Nhắc lại đường nối từ thiết kế thập niên `1940`, xưởng Việt Nam thập niên `1960` tới máy bay kỷ nguyên hạt nhân — chiến tranh Việt Nam chưa từng chỉ có một thế hệ khí tài. | Tổng hợp & Đóng câu hỏi trung tâm | `[PAYOFF-Q1]` | `F-05`, `F-15`, `I-01` | Callback (`VA-08, 07, 40`) kèm nhãn niên đại xác minh, chốt bằng **`3.2s` ngắm đọng `VA-50` sạch chữ**. |
 | **`B23`** | `SEQ-07` | `8:21 - 8:46 (25s)` `VO[en; non_vo=15.32s; available=9.68s; rate=148 words/min; basis=measured; draft=24 words]` | **Tách bạch 2 trạng thái (`03_STYLE_GUIDE.md` §1.3):** `~10 s` màn **`Selected Sources`** sạch gọn $\rightarrow$ `~15 s` **`End Screen` native** kèm **`1` câu outro + giới thiệu hướng series (`T95`, `9.68 s`)** ngay khi vào thẻ End Screen (`8:32–8:41.7`, giữ vùng phải sạch cho video gợi ý/Subscribe). | Tin cậy & Kết nối tập sau | `N/A` | `CH-9`, `D-215`, `SRC-559..585` | `VP-021_en` (`Selected Sources`, `~10 s`) $\rightarrow$ End Screen nền `#0F1216` *WHERE THEY STOOD* + thoại outro `T95` (`8:32–8:41.7`). |
 
-- **Tốc độ & Cơ sở Thời lượng Đo Thật (`03_STYLE_GUIDE.md` §4.2 + `D-212`):** `95/95` tệp MP3 `Chuck Miller` (`Eleven v4`, gồm `T01..T94` của Owner + `T95` outro theo chọn lựa `2026-12-13`) đo thật tổng **`442.96 s` thoại thô** (`1,164` đơn vị lời). Tổng thời lượng tập giữ nguyên **`8:46` (`526.00 s`)** = `442.96 s` thoại thật + `58.04 s` khoảng nghỉ `~0.38 s` giữa câu & hơi thở hình có lý do + `25.00 s` cụm kết `B23` (trong đó `T95` đặt lọt trong `15 s` End Screen). Tuyệt đối không `retime` giọng vừa timecode.
+- **Tốc độ & Cơ sở Thời lượng Đo Thật (`03_STYLE_GUIDE.md` §4.2 + `D-212`):** `95/95` tệp MP3 `Chuck Miller` (`Eleven v4`, bản nâng cấp `v1.5` `D-218` gồm `T01..T94` + `T95` outro `9.68 s`) đo thật tổng **`428.16 s` thoại thô** (`1,101` đơn vị đọc regex). Tổng thời lượng dựng trên `VP-039_en` là **`8:45.56` (`525.56 s`)** = `428.16 s` thoại thật + `97.40 s` khoảng nghỉ `>= 0.34 s` giữa câu, hơi thở hình có lý do, `8.9 s` cầu `B21` & cụm kết `25.00 s` `B23` (trong đó `T95` đặt lọt trong `15 s` End Screen). Tuyệt đối không `retime` giọng vừa timecode.
 
 ---
 
-## 3. Kiểm tra Tiến triển & Cổng `QG-4` (`v1.3` Reverse-Synced từ `06 v2.0`)
+## 3. Kiểm tra Tiến triển & Cổng `QG-4` (`v1.4` Reverse-Synced từ `05 v1.5` + `VP-039_en`)
 
-- **Bàn giao sang Tầng 5 (`write-script` revalidation) & Tầng 6 (`write-storyboard v2.0`):**
-  - *Bàn giao Tầng 5:* `23` beat (`B01..B23`, `95` câu: `T01..T94` + `T95` outro `9.68 s`) khớp `100%` lời `long/en/05_SCRIPT.md` (`1,164` đơn vị lời / `442.96 s` TTS đo thật), giữ nguyên không retime giọng.
+- **Bàn giao sang Tầng 5 (`05 v1.5` `🟢 PASS`) & Tầng 6 (`06 v3.2`):**
+  - *Bàn giao Tầng 5:* `23` beat (`B01..B23`, `95` câu: `T01..T94` + `T95` outro `9.68 s`) khớp `100%` lời `long/en/05_SCRIPT.md v1.5` (`1,101` đơn vị đọc regex / `428.16 s` TTS đo thật `0` lỗi giải mã), giữ nguyên không retime giọng (`D-212`).
   - *Bàn giao Tầng 6:* Tuân thủ tuyệt đối [`../assets/MANIFEST.md`](../assets/MANIFEST.md) (`46` tệp ảnh + `13` clip `VF-02..13`: loại `VA-01` `[BAN-06]`, `VA-06`, `VA-22`, `VA-34`, `VA-13`; tránh callouts `VA-42/43`; giữ `VA-31` cỡ tổng quan; giữ `VA-41` khung trang tổng quan; giữ `VA-07` `contain`; cắt viền trắng `VA-16`; ghi đúng `T-54` trên `VA-18`; `0` `skeletal animation`; tách `~10 s` `Selected Sources` $\rightarrow$ `~15 s` `End Screen` tại `B23`).
-- **Kết luận cổng `QG-4` (`v1.3`):** **`🟢 PASS`** — Đã đồng bộ ngược (`reverse-sync`) toàn bộ `8` phân đoạn / `23` beat (`8:46` / `526 s`) khớp `long/en/05_SCRIPT.md v1.3`, `long/en/05b_VOICE_PRODUCTION.md` (`95/95`) & `long/en/06_VISUAL_STORYBOARD.md v3.1`.
+- **Kết luận cổng `QG-4` (`v1.4`):** **`🟢 PASS`** — Đã đồng bộ ngược (`reverse-sync`) tổng thời lượng thực **`8:45.56` (`525.56 s`)** khớp `long/en/05_SCRIPT.md v1.5`, `long/en/05b_VOICE_PRODUCTION.md v1.5` (`95/95`), `long/en/06_VISUAL_STORYBOARD.md` & `VP-039_en`.
 
 | Mã | Kết quả & dẫn chứng |
 | :--- | :--- |
 | `[QG4-CRIT-1]` | **🟢 PASS** — Bản đồ `SEQ-00..07` bảo toàn định vị `Where They Stood`, mỗi chương giữ một bản sắc trải nghiệm khác nhau, đầu tư riêng cho 3 trường đoạn *Kinetic Opening*, *K-50M Layered Desk* và *War in the Sky*. |
-| `[QG4-CRIT-2]` | **🟢 PASS** — Đủ 8 cột chuẩn V3 trên toàn bộ `B01..B23`; tổng thời lượng `8:46` (`526.00 s`) khớp từng beat (`442.96 s` VO đo thật gồm `T95` + `83.04 s` nghỉ tự nhiên, thở hình & đệm kết = `526.00 s`). |
+| `[QG4-CRIT-2]` | **🟢 PASS** — Đủ 8 cột chuẩn V3 trên toàn bộ `B01..B23`; tổng thời lượng thực **`8:45.56` (`525.56 s`)** (`428.16 s` VO đo thật `95/95` + `97.40 s` nghỉ tự nhiên `>= 0.34 s`, thở hình & đệm kết `25 s` = `525.56 s`). |
 | `[QG4-CRIT-3]` | **🟢 PASS** — Mọi liên kết quan hệ đều nối trực tiếp về `F-01..15`, `I-01`, `U-01/[G-1/3/4]` & `H-01` (`Research Notes`); mọi điểm neo thị giác đồng bộ `100%` với `46` tệp [`assets/MANIFEST.md`](../assets/MANIFEST.md). |
 | `[QG4-CRIT-4]` | **🟢 PASS** — Thi hành đầy đủ `HG-1` (`v1.3`), đưa vào yếu tố con người có căn cứ (`ARPA 1962`, *Ichord 1967* `21/30`, xưởng `Z1` + `MAT-49`, `M113` học từ VNCH, Quảng Trị `1972`, Biên Hòa `VA-23`), đồng thời đặt `Mandatory Counter-Evidence` (`SKS` vs `AK-47`). |
 | `[QG4-CRIT-5]` | **🟢 PASS** — Giữ ranh giới Tầng 4 (`[RULE-04-SEPARATION]`): không chứa lời dẫn hoàn chỉnh của Tầng 5, không chia shot/timecode từng khung của Tầng 6, không hướng dẫn tháo lắp hay sử dụng vũ khí. |

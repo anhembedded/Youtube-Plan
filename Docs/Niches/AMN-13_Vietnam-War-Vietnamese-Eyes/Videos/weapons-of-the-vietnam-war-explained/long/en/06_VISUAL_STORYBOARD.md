@@ -4,7 +4,7 @@
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, LANG_ROLE, NICHE_NAME, DATE, STATUS -->
 - **Video:** The Weapons of the Vietnam War Explained (`weapons-of-the-vietnam-war-explained`)
 - **Định dạng:** Bản dài 16:9 <!-- ENUM: "Bản dài 16:9", "Bản ngắn 9:16" -->
-- **Hồ sơ Phân cảnh (`ACTIVE_STORYBOARD_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:46 / 526 s)` · Khung hình `1920×1080`, vùng an toàn ngang `150–1770 px` (`pack.json`), phong cách **Historical Editorial Cinema & Archival Footage Discovery** (`D-216`: kết hợp `4` lớp **01 Historical Footage (`13` clip `VF-02..VF-13` `fit: "contain"`) · 02 Archival Photography · 03 Historical Editorial UI (`VP-037`) · 04 Technical Reconstruction**, giữ bản sắc **Where They Stood / Battlefield Bronze**, tối giản text đè, cắt bằng match cut hình khối, đầu tư 3 trường đoạn đinh **Opening · K-50M Provenance Desk · War in the Sky**, kèm **A/B Test phụ đề kiềm chế vs. highlight từng từ**). Cấm `skeletal animation`, 100% phi thao tác `[BAN-06]`.
+- **Hồ sơ Phân cảnh (`ACTIVE_STORYBOARD_PROFILE`):** `Profile B: Long 16:9 · Natural Runtime (8:45.56 / 525.56 s)` · Khung hình `1920×1080`, vùng an toàn ngang `150–1770 px` (`pack.json`), phong cách **Historical Editorial Cinema & Archival Footage Discovery** (`D-216`: kết hợp `4` lớp **01 Historical Footage (`13` clip `VF-02..VF-13` `fit: "contain"`) · 02 Archival Photography · 03 Historical Editorial UI (`VP-037`) · 04 Technical Reconstruction**, giữ bản sắc **Where They Stood / Battlefield Bronze**, tối giản text đè, cắt bằng match cut hình khối, đầu tư 3 trường đoạn đinh **Opening · K-50M Provenance Desk · War in the Sky**, kèm **phụ đề kiềm chế `#F5F2EA`**). Cấm `skeletal animation`, 100% phi thao tác `[BAN-06]`.
 - **Ngôn ngữ kịch bản gốc (Baseline Language):** Tiếng Anh <!-- ENUM: "Tiếng Anh", "Tiếng Việt" theo D-127 -->
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-12 <!-- FORMAT: YYYY-MM-DD -->
@@ -111,9 +111,9 @@
 
 ---
 
-## 2c. Ánh xạ Thời lượng Thực tế Không Độn Thời gian (`D-212 · 8:46 / 526 s`)
+## 2c. Ánh xạ Thời lượng Thực tế Không Độn Thời gian (`D-212 · 8:45.56 / 525.56 s · v1.5`)
 
-Cắt bỏ hoàn toàn **`67 s` khoảng trống độn thừa** ở bản trước; toàn bộ `95` tệp MP3 (`442.96 s` thoại thô trong `assets/audio/`, gồm `T01..T94` + `T95` outro `9.68 s`) chạy với khoảng thở tự nhiên **`~0.38 s` giữa câu**, chỉ giữ khoảng lặng dài ở các điểm hình/nhạc xứng đáng:
+Cắt bỏ hoàn toàn khoảng trống độn thừa; toàn bộ `95` tệp MP3 (`428.16 s` thoại thô trong `assets/audio/`, gồm `T01..T94` `v1.5` + `T95` outro `9.68 s`) chạy với khoảng thở tự nhiên **`>= 0.34 s` giữa câu**, chỉ giữ khoảng lặng dài ở các điểm hình/nhạc xứng đáng (tổng dựng thật trên `VP-039_en` là **`525.56 s` / `8:45.56`**):
 
 | Beat | Cửa sổ mới (s) | Nhóm Shot | Cộng thoại thô `Tnn` (s) | Khoảng nghỉ tự nhiên `D-212` + thở hình có chủ đích | Tổng thực (s) |
 | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -140,7 +140,7 @@ Cắt bỏ hoàn toàn **`67 s` khoảng trống độn thừa** ở bản trư�
 | `B21` | `7:40–7:56` (`16 s`) | `S49–S50` | `6.80 s` (`T90`) | `0.30 s` lead + **`8.90 s` không lời mây trời & `BGM-26` *(đã tạo)* nở rộng** | `16.00 s` |
 | `B22` | `7:56–8:21` (`25 s`) | `S51–S52` | `19.84 s` (`T91..94`) | `0.30 s` + `0.38×3` + **`3.72 s` ngắm `VA-50` kết tập** | `25.00 s` |
 | `B23` | `8:21–8:46` (`25 s`) | `S53–S54` | `9.68 s` (`T95`) | `10.00 s Selected Sources` + `1.00 s` vào `S54` + `4.32 s` fade cuối | `25.00 s` |
-| **Tổng** | **`0:00–8:46`** | **`54` Shot** | **`442.96 s`** | **`83.04 s` nghỉ tự nhiên, thở hình & đệm kết** | **`526.00 s`** |
+| **Tổng** | **`0:00–8:45.56`** | **`54` Shot (`63` clip)** | **`428.16 s`** | **`97.40 s` nghỉ tự nhiên (`min gap = 0.34 s`), thở hình & đệm kết `25 s`** | **`525.56 s`** |
 
 ### 2d. Tự kiểm Tín hiệu Nghề dựng (`craft_signals.py`)
 

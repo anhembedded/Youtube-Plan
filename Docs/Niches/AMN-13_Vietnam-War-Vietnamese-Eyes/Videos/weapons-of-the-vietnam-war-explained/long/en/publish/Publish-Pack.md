@@ -1,8 +1,8 @@
 # Publish Pack — `weapons-of-the-vietnam-war-explained` (`long/en`)
 
-**Revision:** v1.6 — Final PC Build `VP-039_en` `09:00` (`539.77 s`, `0482d6b711cd`) with `D-217` Anti-Container layouts (`S06/S12/S45/S53`) & `S09` `Observe->Investigate->Discover` reveal · 2026-12-14
+**Revision:** v1.8 — Final PC Rebuild `VP-039_en` `08:46` (`525.57 s`, `a515895a99d1`) đồng bộ lời dẫn `v1.5` (`D-218`: `95/95` TTS đo thật `428.16 s`, Persona *Natural Amused Storyteller (C)* + `[chuckles]` tại `T51`) · `2026-12-14`
 
-> **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Bản dựng cuối trên PC (`--workers 5 --scene-cache on`, `h264_nvenc`: `539.77 s` / `09:00`, `188.78 MiB`, `sha256_12: 0482d6b711cd`, `-14.7 LUFS` / `-1.6 dBTP`, `0` C2PA, `build-manifest.json` đồng bộ `2026-12-14T13:12:20Z`) đã bỏ container ở `S06/S12/S45/S53`, chia nhịp `S09` và qua kiểm sheets + `12` khung kiểm chi tiết, sẵn sàng cho bước kiểm điện thoại của Owner. Các nguồn/quyền dưới đây kế thừa Publish Pack gốc, chưa tái kiểm độc lập pháp lý ngoài hồ sơ đã lập.
+> **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Bản dựng cuối trên PC (`vidkit video-make --quality final --workers 5 --scene-cache on --accept`, `h264_nvenc`: `525.57 s` / `08:46`, `184.89 MiB`, `sha256_12: a515895a99d1`, `-14.8 LUFS` / `-1.5 dBTP`, `0` C2PA, `0` FLAG qua `video-review`, `build-manifest.json` `complete`) đã đồng bộ trọn vẹn `95/95` câu thoại `v1.5`, giữ sạch cutout M79/SKS (`S14`, `S15a/b`) và bỏ `[quietly]`, sẵn sàng cho bước kiểm điện thoại của Owner. Các nguồn/quyền dưới đây kế thừa Publish Pack gốc, chưa tái kiểm độc lập pháp lý ngoài hồ sơ đã lập.
 
 ## 1. Tóm tắt xuất bản (`16:9` Long-form)
 
@@ -11,10 +11,10 @@
 | Kênh | Where They Stood |
 | Format | Long-form `16:9` (`1920×1080`, `30 fps`, English) |
 | Trụ cột | Pillar 01 — Military Encyclopedia · *Illustrated History* (EP-01) |
-| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`09:00` / `539.77 s`, `188.78 MiB`, `sha256_12: 0482d6b711cd`, switchable UTF-8 `.srt` track `7dda2779e4d8`) |
-| Tệp phụ đề rời | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt` |
+| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`08:46` / `525.57 s`, `184.89 MiB`, `sha256_12: a515895a99d1`, switchable UTF-8 `.srt` track `712cd9152c32`) |
+| Tệp phụ đề rời | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt` (`131` cues) |
 | Nhãn AI YouTube Studio | Giữ quyết định `Modified or synthetic content = Yes` của Publish Pack gốc; Owner xác nhận khi upload. |
-| Công bố trong video | Thẻ cuối (`524.8–539.8 s`, `0%` zoom), nguồn lưu trữ đầy đủ trên từng khung hình và disclosure AI trong YouTube Studio + Description (`không` gắn chữ `"Illustrative AI texture"` đè lên ảnh tư liệu thật). |
+| Công bố trong video | Thẻ cuối (`510.6–525.6 s`, `0%` zoom), nguồn lưu trữ đầy đủ trên từng khung hình và disclosure AI trong YouTube Studio + Description (`không` gắn chữ `"Illustrative AI texture"` đè lên ảnh tư liệu thật). |
 | Trạng thái | Packaging revision; chưa nghiệm thu bản dựng, thumbnail hoặc quyền phát hành. |
 
 ## 2. Titles (A / B / C)
@@ -23,7 +23,7 @@
 - **Alternative B (Authenticity / Archive — `47` chars):** `Vietnam War Weapons | Archive-Based Documentary`
 - **Alternative C (Story Hook — `44` chars):** `From WWII Guns to B-52s: Vietnam War Weapons`
 
-Giữ **A** làm title mặc định (khớp `HG-1`, bao trùm đủ 6 cụm và khớp trung thực cơ cấu hình ảnh thực tế của bản `0482d6b711cd`: **`57.3%` Track 0 có phim lưu trữ chuyển động (`12.7%` footage toàn khung `VF-02..13` + `44.6%` nền phim lưu trữ phủ tối `75%` dưới các cảnh biên tập bỏ container `D-217`, cộng thêm `2` cửa sổ PiP ở `S17` & `S45`)** và **`42.7%`** phân cảnh ảnh bảo tàng/hồ sơ tĩnh). Không dùng “Every Weapon”, không dùng “NO AI” (vì tập sử dụng AI voice/BGM/SFX và đồ họa biên tập), và không hứa “Real Archival Footage” thuần túy để tránh hụt kỳ vọng ở các phân cảnh ảnh bảo tàng và thẻ thông tin. Nếu tài khoản Studio hỗ trợ Title A/B test và đủ impressions, giữ **cùng 1 thumbnail đã chốt** khi thử nghiệm (ưu tiên **B** cho giả thuyết Authenticity-led Packaging; nếu thử **C**, nên ghép với Thumbnail A `VIETNAM WAR ARSENAL` hoặc C `WEAPONS OF VIETNAM` để không lặp chữ `B-52s` của Thumbnail B).
+Giữ **A** làm title mặc định (khớp `HG-1`, bao trùm đủ 6 cụm và khớp trung thực cơ cấu hình ảnh thực tế của bản `a515895a99d1`). Không dùng “Every Weapon”, không dùng “NO AI” (vì tập sử dụng AI voice/BGM/SFX và đồ họa biên tập), và không hứa “Real Archival Footage” thuần túy để tránh hụt kỳ vọng ở các phân cảnh ảnh bảo tàng và thẻ thông tin. Nếu tài khoản Studio hỗ trợ Title A/B test và đủ impressions, giữ **cùng 1 thumbnail đã chốt** khi thử nghiệm (ưu tiên **B** cho giả thuyết Authenticity-led Packaging; nếu thử **C**, nên ghép với Thumbnail A `VIETNAM WAR ARSENAL` hoặc C `WEAPONS OF VIETNAM` để không lặp chữ `B-52s` của Thumbnail B).
 
 ## 3. Thumbnails (`photo-set/` — `1024×576`, 16:9)
 
@@ -41,7 +41,7 @@ Ba ứng viên do Owner cung cấp đã lưu tại `photo-set/` thay thế bộ 
 
 ## 4. Description (Copy-Paste Ready — YouTube)
 
-Khối dưới giữ nguồn ghi công từ bản gốc. **Trước khi đăng:** thay `[PUBLIC RESEARCH NOTES URL]` bằng URL công khai thật; đối chiếu từng asset và license với Research Notes, thêm permalink và thông tin ghi công/thay đổi theo điều kiện license. Không đăng placeholder. Các chapter timecode đã cập nhật theo `timeline.json` (`09:00` / `539.78 s`, nghỉ `3.0 s` cuối mỗi chapter); kiểm lại với bản `.mkv` cuối sau rebuild.
+Khối dưới giữ nguồn ghi công từ bản gốc. **Trước khi đăng:** thay `[PUBLIC RESEARCH NOTES URL]` bằng URL công khai thật; đối chiếu từng asset và license với Research Notes, thêm permalink và thông tin ghi công/thay đổi theo điều kiện license. Không đăng placeholder. Các chapter timecode đã cập nhật đồng bộ 1:1 theo `timeline.json` (`08:46` / `525.56 s`) của bản `.mkv` `a515895a99d1`.
 
 ```text
 From World War II-era weapons to Vietnam's own workshop designs and the enormous B-52 bomber, the Vietnam War brought together generations of military technology.
@@ -52,16 +52,16 @@ Featuring authentic archival footage, historical photographs, museum collections
 
 CHAPTERS
 0:00 Introduction
-0:20 The M14 and M16
+0:19 The M14 and M16
 1:20 The SKS and AK-47
-2:04 Beyond the Rifle
-2:47 Captured Weapons — Operation Coburg
-3:11 The Claymore
-3:33 The Story of the K-50M
-4:38 Tanks and Armored Vehicles
-5:10 Anti-Armor Weapons and Artillery
-7:01 The War in the Sky
-8:10 Three Eras, One War
+2:00 Beyond the Rifle
+2:39 Captured Weapons — Operation Coburg
+3:04 The Claymore
+3:27 The Story of the K-50M
+4:30 Tanks and Armored Vehicles
+5:00 Anti-Armor Weapons and Artillery
+6:47 The War in the Sky
+7:56 Three Eras, One War
 
 SOURCES & RESEARCH NOTES
 Full bibliography, archival film references, museum credits and applicable licenses:
@@ -97,7 +97,7 @@ Which weapon or piece of military equipment surprised you the most in this episo
 And what part of the Vietnam War would you like us to explore next?
 ```
 
-### YouTube Native End Screen (`8:45–9:00` / `524.8–539.8 s`)
+### YouTube Native End Screen (`8:31–8:46` / `510.6–525.6 s`)
 
 - Giữ bố cục đã chừa sẵn trên `PL-367` (*IN THIS SERIES · Military Encyclopedia · Vietnam War*), theo bản gốc.
 - Đặt 1 playlist card (*Military Encyclopedia · Vietnam War*) và 1 subscribe button theo bố cục thực tế. Chỉ liên kết playlist khi đã tồn tại và có nội dung phù hợp; nếu chưa có, Owner chọn phương án end screen khả dụng.
@@ -125,5 +125,6 @@ And what part of the Vietnam War would you like us to explore next?
 - `v1.4`: Cập nhật mốc `b999462d2633` (`109.30 MiB`) trước đợt đổi nền video 75%.
 - `v1.5` (`2026-12-14`): Đồng bộ số đo bản build PC `fa144418668b` (`186.60 MiB`) & cơ cấu hình ảnh `57.3%`.
 - `v1.6` (`2026-12-14`): Đồng bộ số đo bản rebuild `D-217` (`0482d6b711cd`, `188.78 MiB`, `-14.7 LUFS` / `-1.6 dBTP`) sau khi bỏ container trên `S06/S12/S45/S53` và chẻ nhịp `S09`.
+- `v1.7` (`2026-12-14`): Đồng bộ số đo bản rebuild **`879e837b6490`** (`189.15 MiB`, `-14.7 LUFS` / `-1.6 dBTP`, `0` FLAG) sau khi sửa cutout `M79` (`S15a/b`) & `SKS` (`S14`) và tạo lại `T37`/`T41`/`T75` bỏ `[quietly]`.
 - Hình thumbnail gen là ứng viên minh họa thiết kế, không phải tư liệu lịch sử được xác minh. Không dùng ảnh AI như bằng chứng lịch sử; giữ khai báo `Modified or synthetic content = Yes` khi đăng.
 - Chưa xem MKV cuối, chưa xác minh độc lập Research Notes, nguồn quyền hoặc dữ liệu Studio; chưa thay đổi repo hay đánh dấu QG-8/HG-3 PASS.

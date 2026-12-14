@@ -3,11 +3,11 @@
   "project": "VP-039",
   "name": "weapons-of-the-vietnam-war-explained",
   "lang": "en",
-  "built_at": "2026-12-14T13:12:20Z",
+  "built_at": "2026-12-14T15:11:25Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/timeline.json",
-      "sha256_12": "e6b2a3428b92"
+      "sha256_12": "2c3a212ea762"
     },
     "project": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/project.json",
@@ -135,11 +135,11 @@
     },
     "asset:plates/PL-315_s14-four-rifles-strip.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-315_s14-four-rifles-strip.png",
-      "sha256_12": "96112452f040"
+      "sha256_12": "7b9a280a8d61"
     },
     "asset:plates/PL-316_s15-m79-paper.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-316_s15-m79-paper.png",
-      "sha256_12": "e5e6cd961ec4"
+      "sha256_12": "8d4a0ccf11db"
     },
     "asset:plates/PL-317_s15-m79-badge.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-317_s15-m79-badge.png",
@@ -347,7 +347,7 @@
     },
     "asset:plates/PL-369_s15a-m79-stock.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-369_s15a-m79-stock.png",
-      "sha256_12": "f0ee7bf5dfa6"
+      "sha256_12": "c601cc980a5c"
     },
     "asset:plates/PL-370_s12-sks-plate.png": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/plates/PL-370_s12-sks-plate.png",
@@ -467,47 +467,47 @@
     },
     "asset:../../assets/audio/T02_narrator_b01_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T02_narrator_b01_02.mp3",
-      "sha256_12": "6b2913b825ac"
+      "sha256_12": "fe8f609b4a2b"
     },
     "asset:../../assets/audio/T03_narrator_b01_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T03_narrator_b01_03.mp3",
-      "sha256_12": "082c88c3edd1"
+      "sha256_12": "f66ebf5f8906"
     },
     "asset:../../assets/audio/T04_narrator_b01_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T04_narrator_b01_04.mp3",
-      "sha256_12": "3a7443e4db2b"
+      "sha256_12": "9344b2ebf374"
     },
     "asset:../../assets/audio/T05_narrator_b01_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T05_narrator_b01_05.mp3",
-      "sha256_12": "7871a208451f"
+      "sha256_12": "b4bb1b4dd1e6"
     },
     "asset:../../assets/audio/T06_narrator_b02_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T06_narrator_b02_01.mp3",
-      "sha256_12": "878ca4acffae"
+      "sha256_12": "bff93aad0027"
     },
     "asset:../../assets/audio/T07_narrator_b02_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T07_narrator_b02_02.mp3",
-      "sha256_12": "a54e4704c930"
+      "sha256_12": "de00cd622fa9"
     },
     "asset:../../assets/audio/T08_narrator_b02_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T08_narrator_b02_03.mp3",
-      "sha256_12": "4e4c66491981"
+      "sha256_12": "55d06c0ba2d6"
     },
     "asset:../../assets/audio/T09_narrator_b02_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T09_narrator_b02_04.mp3",
-      "sha256_12": "1cb7952f728c"
+      "sha256_12": "99e74aab3e85"
     },
     "asset:../../assets/audio/T10_narrator_b02_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T10_narrator_b02_05.mp3",
-      "sha256_12": "891c773ad32a"
+      "sha256_12": "b7202ee88bb9"
     },
     "asset:../../assets/audio/T11_narrator_b03_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T11_narrator_b03_01.mp3",
-      "sha256_12": "33aa6afc7613"
+      "sha256_12": "54e3a9185510"
     },
     "asset:../../assets/audio/T12_narrator_b03_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T12_narrator_b03_02.mp3",
-      "sha256_12": "e7b3c0be15ed"
+      "sha256_12": "e1bc712e78f7"
     },
     "asset:../../assets/audio/T13_narrator_b03_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T13_narrator_b03_03.mp3",
@@ -519,31 +519,31 @@
     },
     "asset:../../assets/audio/T15_narrator_b03_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T15_narrator_b03_05.mp3",
-      "sha256_12": "b0b1326d283a"
+      "sha256_12": "f8efc9ce4fe1"
     },
     "asset:../../assets/audio/T16_narrator_b03_06.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T16_narrator_b03_06.mp3",
-      "sha256_12": "567b0e574aa3"
+      "sha256_12": "ab2818f8e03a"
     },
     "asset:../../assets/audio/T17_narrator_b03_07.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T17_narrator_b03_07.mp3",
-      "sha256_12": "0b7b1a50fca3"
+      "sha256_12": "10460f9562b0"
     },
     "asset:../../assets/audio/T18_narrator_b04_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T18_narrator_b04_01.mp3",
-      "sha256_12": "43aa877ab1a4"
+      "sha256_12": "1c50e7a90cf3"
     },
     "asset:../../assets/audio/T19_narrator_b04_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T19_narrator_b04_02.mp3",
-      "sha256_12": "ce69943f01e1"
+      "sha256_12": "badf0a728f95"
     },
     "asset:../../assets/audio/T20_narrator_b04_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T20_narrator_b04_03.mp3",
-      "sha256_12": "d502eea3d9d7"
+      "sha256_12": "bb890d43a2f9"
     },
     "asset:../../assets/audio/T21_narrator_b04_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T21_narrator_b04_04.mp3",
-      "sha256_12": "904d5abbcb97"
+      "sha256_12": "5e25d78b1b43"
     },
     "asset:../../assets/audio/T22_narrator_b05_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T22_narrator_b05_01.mp3",
@@ -551,63 +551,63 @@
     },
     "asset:../../assets/audio/T23_narrator_b05_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T23_narrator_b05_02.mp3",
-      "sha256_12": "b5752f648a95"
+      "sha256_12": "fc9560f82c6e"
     },
     "asset:../../assets/audio/T24_narrator_b05_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T24_narrator_b05_03.mp3",
-      "sha256_12": "b2e1d3362688"
+      "sha256_12": "244e8b27efe4"
     },
     "asset:../../assets/audio/T25_narrator_b05_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T25_narrator_b05_04.mp3",
-      "sha256_12": "a6b623f0374c"
+      "sha256_12": "af427ea6601b"
     },
     "asset:../../assets/audio/T26_narrator_b06_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T26_narrator_b06_01.mp3",
-      "sha256_12": "39124da5686f"
+      "sha256_12": "85378e02a427"
     },
     "asset:../../assets/audio/T27_narrator_b06_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T27_narrator_b06_02.mp3",
-      "sha256_12": "f3fa37af12b3"
+      "sha256_12": "5eabf61c82a2"
     },
     "asset:../../assets/audio/T28_narrator_b06_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T28_narrator_b06_03.mp3",
-      "sha256_12": "79a5b7f1536c"
+      "sha256_12": "c6845dad27e9"
     },
     "asset:../../assets/audio/T29_narrator_b06_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T29_narrator_b06_04.mp3",
-      "sha256_12": "99996e2d5abd"
+      "sha256_12": "b32c5634e819"
     },
     "asset:../../assets/audio/T30_narrator_b07_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T30_narrator_b07_01.mp3",
-      "sha256_12": "2e9906a176f8"
+      "sha256_12": "e4ef6c91c6b5"
     },
     "asset:../../assets/audio/T31_narrator_b07_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T31_narrator_b07_02.mp3",
-      "sha256_12": "456de8a5b330"
+      "sha256_12": "99e1935ecfdb"
     },
     "asset:../../assets/audio/T32_narrator_b07_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T32_narrator_b07_03.mp3",
-      "sha256_12": "c78b9e099ef2"
+      "sha256_12": "c20db3163e5b"
     },
     "asset:../../assets/audio/T33_narrator_b08_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T33_narrator_b08_01.mp3",
-      "sha256_12": "c8712b358e76"
+      "sha256_12": "3c58ab452125"
     },
     "asset:../../assets/audio/T34_narrator_b08_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T34_narrator_b08_02.mp3",
-      "sha256_12": "5c17b2adeea6"
+      "sha256_12": "cf8d9045f683"
     },
     "asset:../../assets/audio/T35_narrator_b08_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T35_narrator_b08_03.mp3",
-      "sha256_12": "98b4a6303dcd"
+      "sha256_12": "f1edfdad5d0c"
     },
     "asset:../../assets/audio/T36_narrator_b08_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T36_narrator_b08_04.mp3",
-      "sha256_12": "aca507bd7f59"
+      "sha256_12": "bbf71a84a443"
     },
     "asset:../../assets/audio/T37_narrator_b09_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T37_narrator_b09_01.mp3",
-      "sha256_12": "cef24d148946"
+      "sha256_12": "8a7a31668695"
     },
     "asset:../../assets/audio/T38_narrator_b09_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T38_narrator_b09_02.mp3",
@@ -619,155 +619,155 @@
     },
     "asset:../../assets/audio/T40_narrator_b09_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T40_narrator_b09_04.mp3",
-      "sha256_12": "474a41861151"
+      "sha256_12": "ec2b307b1688"
     },
     "asset:../../assets/audio/T41_narrator_b09_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T41_narrator_b09_05.mp3",
-      "sha256_12": "c2d77225e731"
+      "sha256_12": "04bff4f75f7a"
     },
     "asset:../../assets/audio/T42_narrator_b10_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T42_narrator_b10_01.mp3",
-      "sha256_12": "060b981252ac"
+      "sha256_12": "e4cb74b54893"
     },
     "asset:../../assets/audio/T43_narrator_b10_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T43_narrator_b10_02.mp3",
-      "sha256_12": "22dda8de0c59"
+      "sha256_12": "3b19ee6ab75d"
     },
     "asset:../../assets/audio/T44_narrator_b10_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T44_narrator_b10_03.mp3",
-      "sha256_12": "e1e9a4708bf6"
+      "sha256_12": "9269246ee4ed"
     },
     "asset:../../assets/audio/T45_narrator_b10_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T45_narrator_b10_04.mp3",
-      "sha256_12": "d59aaff46b80"
+      "sha256_12": "d891dc269330"
     },
     "asset:../../assets/audio/T46_narrator_b11_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T46_narrator_b11_01.mp3",
-      "sha256_12": "d212f2318c91"
+      "sha256_12": "b250297480d1"
     },
     "asset:../../assets/audio/T47_narrator_b11_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T47_narrator_b11_02.mp3",
-      "sha256_12": "41384ada3483"
+      "sha256_12": "67dc1134319a"
     },
     "asset:../../assets/audio/T48_narrator_b11_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T48_narrator_b11_03.mp3",
-      "sha256_12": "a65c3cfe2876"
+      "sha256_12": "31c6da50d483"
     },
     "asset:../../assets/audio/T49_narrator_b11_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T49_narrator_b11_04.mp3",
-      "sha256_12": "1e27ffe776f1"
+      "sha256_12": "da9824a60c00"
     },
     "asset:../../assets/audio/T50_narrator_b11_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T50_narrator_b11_05.mp3",
-      "sha256_12": "73b7f8c8dbee"
+      "sha256_12": "e4e78703dac9"
     },
     "asset:../../assets/audio/T51_narrator_b11_06.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T51_narrator_b11_06.mp3",
-      "sha256_12": "094ee716a5e1"
+      "sha256_12": "07551ee6bcd1"
     },
     "asset:../../assets/audio/T52_narrator_b12_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T52_narrator_b12_01.mp3",
-      "sha256_12": "1ad54c776cde"
+      "sha256_12": "17bb6dbac50f"
     },
     "asset:../../assets/audio/T53_narrator_b12_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T53_narrator_b12_02.mp3",
-      "sha256_12": "a8f698b8f94f"
+      "sha256_12": "4bc738e24de1"
     },
     "asset:../../assets/audio/T54_narrator_b12_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T54_narrator_b12_03.mp3",
-      "sha256_12": "6f1db4b80268"
+      "sha256_12": "3dedf0f616ff"
     },
     "asset:../../assets/audio/T55_narrator_b13_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T55_narrator_b13_01.mp3",
-      "sha256_12": "93a6ba456bf5"
+      "sha256_12": "ee97ace70389"
     },
     "asset:../../assets/audio/T56_narrator_b13_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T56_narrator_b13_02.mp3",
-      "sha256_12": "eaeccf99cbfc"
+      "sha256_12": "16709d6c319d"
     },
     "asset:../../assets/audio/T57_narrator_b13_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T57_narrator_b13_03.mp3",
-      "sha256_12": "64b98baf4909"
+      "sha256_12": "9edc3c32ca1c"
     },
     "asset:../../assets/audio/T58_narrator_b13_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T58_narrator_b13_04.mp3",
-      "sha256_12": "1387e6b6e898"
+      "sha256_12": "1e857210e8fb"
     },
     "asset:../../assets/audio/T59_narrator_b13_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T59_narrator_b13_05.mp3",
-      "sha256_12": "9555be690037"
+      "sha256_12": "658e6c90aa6e"
     },
     "asset:../../assets/audio/T60_narrator_b14_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T60_narrator_b14_01.mp3",
-      "sha256_12": "f6bfddbb6215"
+      "sha256_12": "a0103db1e71d"
     },
     "asset:../../assets/audio/T61_narrator_b14_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T61_narrator_b14_02.mp3",
-      "sha256_12": "c28ed35cf379"
+      "sha256_12": "e8b53e0080b1"
     },
     "asset:../../assets/audio/T62_narrator_b14_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T62_narrator_b14_03.mp3",
-      "sha256_12": "197a6dfc8e3e"
+      "sha256_12": "0cfe649f8a68"
     },
     "asset:../../assets/audio/T63_narrator_b14_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T63_narrator_b14_04.mp3",
-      "sha256_12": "adf0ec2bbb9f"
+      "sha256_12": "c98aa21dc638"
     },
     "asset:../../assets/audio/T64_narrator_b15_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T64_narrator_b15_01.mp3",
-      "sha256_12": "8addb83b69e4"
+      "sha256_12": "fa235c7dcaba"
     },
     "asset:../../assets/audio/T65_narrator_b15_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T65_narrator_b15_02.mp3",
-      "sha256_12": "6c88f98915f5"
+      "sha256_12": "ce6e6f0f97a3"
     },
     "asset:../../assets/audio/T66_narrator_b15_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T66_narrator_b15_03.mp3",
-      "sha256_12": "f8503637eb7c"
+      "sha256_12": "f476e01e8c0e"
     },
     "asset:../../assets/audio/T67_narrator_b16_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T67_narrator_b16_01.mp3",
-      "sha256_12": "b0df2ebb6fd0"
+      "sha256_12": "1c11c8a8b27e"
     },
     "asset:../../assets/audio/T68_narrator_b16_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T68_narrator_b16_02.mp3",
-      "sha256_12": "599720f1bd20"
+      "sha256_12": "9fba3cf52485"
     },
     "asset:../../assets/audio/T69_narrator_b16_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T69_narrator_b16_03.mp3",
-      "sha256_12": "eb9cc7dcb8eb"
+      "sha256_12": "172525224933"
     },
     "asset:../../assets/audio/T70_narrator_b16_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T70_narrator_b16_04.mp3",
-      "sha256_12": "b1ae8449ad06"
+      "sha256_12": "3d2c4201efa4"
     },
     "asset:../../assets/audio/T71_narrator_b17_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T71_narrator_b17_01.mp3",
-      "sha256_12": "1d3fcbb62b70"
+      "sha256_12": "9cbc25fa55f6"
     },
     "asset:../../assets/audio/T72_narrator_b17_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T72_narrator_b17_02.mp3",
-      "sha256_12": "2515f1846362"
+      "sha256_12": "ebabb0498922"
     },
     "asset:../../assets/audio/T73_narrator_b17_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T73_narrator_b17_03.mp3",
-      "sha256_12": "b0d93b7a9110"
+      "sha256_12": "766f097e3ea4"
     },
     "asset:../../assets/audio/T74_narrator_b17_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T74_narrator_b17_04.mp3",
-      "sha256_12": "56d0763f23e0"
+      "sha256_12": "d066de2e3c33"
     },
     "asset:../../assets/audio/T75_narrator_b17_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T75_narrator_b17_05.mp3",
-      "sha256_12": "5c143f6e73a9"
+      "sha256_12": "0e90b84f4943"
     },
     "asset:../../assets/audio/T76_narrator_b17_06.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T76_narrator_b17_06.mp3",
-      "sha256_12": "e9ee2ab5e98b"
+      "sha256_12": "1d9c8dcf7010"
     },
     "asset:../../assets/audio/T77_narrator_b18_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T77_narrator_b18_01.mp3",
-      "sha256_12": "88007d676873"
+      "sha256_12": "5120ef824ecb"
     },
     "asset:../../assets/audio/T78_narrator_b18_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T78_narrator_b18_02.mp3",
@@ -775,11 +775,11 @@
     },
     "asset:../../assets/audio/T79_narrator_b18_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T79_narrator_b18_03.mp3",
-      "sha256_12": "75428dc617de"
+      "sha256_12": "3159c56470e6"
     },
     "asset:../../assets/audio/T80_narrator_b19_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T80_narrator_b19_01.mp3",
-      "sha256_12": "c79f8c91b5be"
+      "sha256_12": "847c8b530b4a"
     },
     "asset:../../assets/audio/T81_narrator_b19_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T81_narrator_b19_02.mp3",
@@ -787,7 +787,7 @@
     },
     "asset:../../assets/audio/T82_narrator_b19_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T82_narrator_b19_03.mp3",
-      "sha256_12": "f2be7e38e7b8"
+      "sha256_12": "bd572788ab00"
     },
     "asset:../../assets/audio/T83_narrator_b19_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T83_narrator_b19_04.mp3",
@@ -795,11 +795,11 @@
     },
     "asset:../../assets/audio/T84_narrator_b19_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T84_narrator_b19_05.mp3",
-      "sha256_12": "dc6627ed9f0f"
+      "sha256_12": "c4f78e2f2c86"
     },
     "asset:../../assets/audio/T85_narrator_b20_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T85_narrator_b20_01.mp3",
-      "sha256_12": "56bfd53e3e3b"
+      "sha256_12": "48bc31113f99"
     },
     "asset:../../assets/audio/T86_narrator_b20_02.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T86_narrator_b20_02.mp3",
@@ -807,15 +807,15 @@
     },
     "asset:../../assets/audio/T87_narrator_b20_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T87_narrator_b20_03.mp3",
-      "sha256_12": "f088d9b440da"
+      "sha256_12": "cac601112d31"
     },
     "asset:../../assets/audio/T88_narrator_b20_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T88_narrator_b20_04.mp3",
-      "sha256_12": "78c872a84e32"
+      "sha256_12": "d892613cb0a8"
     },
     "asset:../../assets/audio/T89_narrator_b20_05.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T89_narrator_b20_05.mp3",
-      "sha256_12": "17240c100b4e"
+      "sha256_12": "caf7f4f78cfd"
     },
     "asset:../../assets/audio/T90_narrator_b21_01.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T90_narrator_b21_01.mp3",
@@ -831,7 +831,7 @@
     },
     "asset:../../assets/audio/T93_narrator_b22_03.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T93_narrator_b22_03.mp3",
-      "sha256_12": "44e35bd02c01"
+      "sha256_12": "17e28b4eeb97"
     },
     "asset:../../assets/audio/T94_narrator_b22_04.mp3": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/assets/audio/T94_narrator_b22_04.mp3",
@@ -893,13 +893,13 @@
       "file": "Docs/Resources/Audio/SFX/SFX-05_card-close.mp3",
       "sha256_12": "2987abc12384"
     },
-    "asset:SFX-25": {
-      "file": "Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
-      "sha256_12": "144fcd425185"
-    },
     "asset:SFX-52": {
       "file": "Docs/Resources/Audio/SFX/SFX-52_open-horizon-air-swell.mp3",
       "sha256_12": "e620d4d6ee04"
+    },
+    "asset:SFX-25": {
+      "file": "Docs/Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+      "sha256_12": "144fcd425185"
     },
     "register": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/asset-register.md",
@@ -909,11 +909,11 @@
   "output": {
     "file_name": "weapons-of-the-vietnam-war-explained.mkv",
     "kept_in_repo": false,
-    "size_bytes": 197949198,
-    "duration_s": 539.766,
-    "integrated_lufs": -14.7,
-    "true_peak_db": -1.6,
-    "sha256_12": "0482d6b711cd",
+    "size_bytes": 193871284,
+    "duration_s": 525.566,
+    "integrated_lufs": -14.8,
+    "true_peak_db": -1.5,
+    "sha256_12": "a515895a99d1",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,
@@ -921,13 +921,12 @@
       "default": true,
       "language": "eng",
       "srt_file": "weapons-of-the-vietnam-war-explained.srt",
-      "srt_sha256_12": "7dda2779e4d8"
+      "srt_sha256_12": "712cd9152c32"
     }
   },
   "checks": {
     "flag": [],
     "review": [
-      "VI-2",
       "MO-10",
       "TX-2",
       "DL-4",

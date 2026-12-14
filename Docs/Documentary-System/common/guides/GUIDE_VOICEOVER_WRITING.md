@@ -58,6 +58,10 @@ Ba tham chiếu trong loạt *Strategic Hamlet Program* của AMN-13:
 ### Quy tắc 7: Viết cả Những Khoảng Im lặng (Writing the Silence)
 - Khi độ lặng hoặc một beat chỉ có hình giúp khán giả quan sát, ghi ý đồ và số giây vào chỉ dẫn dựng ngoài phần lời đọc. Áp dụng các mốc đã duyệt của Blueprint và tránh trừ trùng (`AA-23`).
 
+### Quy tắc 8: Mạch Suy nghĩ Liên tục & Diễn xuất Tự thân của Lời thoại (`Narrative Connectivity & Expressive Scriptwriting`, [D-218](../../../../Docs/Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md))
+- **Kết nối như một dòng suy nghĩ liên tục:** Mỗi câu phải nối tự nhiên với câu trước qua ý nghĩa (*semantic bridge*), câu hỏi khơi tò mò (*curiosity-driven question*), tương phản hình/ý niệm, phản ứng hội thoại, *setup–payoff* hoặc *callback*. Không đo tính mạch lạc bằng số từ nối và không dùng câu chuyển chương chung chung để dán những khối thông tin rời rạc.
+- **Lời thoại tự sống trước khi gắn Audio Tags:** Viết văn nói cho người thật diễn — cho phép *contractions*, câu hỏi khơi tò mò, ngập ngừng tự nhiên (*"Well..."*), đổi trọng âm và phản ứng tiết chế ở nơi hợp lý mà không ép thành công thức. Bắt buộc chạy **Cold Read** (đọc liên tục toàn văn bản bỏ qua tag/beat/shot) và **Expressive Read** trước khi chốt `QG-5`. Giữ nguyên kiến trúc từng câu `D-212`; mọi Audio Tag mới ngoài allowlist (như `[chuckles]`) phải audition thành công trên model thực tế và qua validator trước khi đưa vào sử dụng.
+
 ---
 
 ## 2b. Kiểm toán Giả định Khán giả — *Audience Assumption Audit* (`AA-01`..`AA-24`, [D-160](../../../Decisions/D-160_channel-wide-audience-assumption-audit-aa01-to-aa12.md))
@@ -163,8 +167,7 @@ Dùng dấu câu và xuống đoạn cho nhịp tự nhiên. Thẻ diễn xuất
 
 ### Ví dụ ghi nhịp trong `05b` khi model hỗ trợ các thẻ đã dùng
 
-> **Khối chữ gửi ElevenLabs (`SC-12`):**  
-> `[quietly] Still, the museum stops short of claiming that for this blade… No record of its maker, clan, or owner survives before nineteen sixteen.`  
-> `[long pause]`  
-> `[thoughtfully] It may have become a status symbol—we simply don't know. An object is never defined only by what its blade can do.`  
-> *(Ghi chú cho khâu dựng `vidkit` — KHÔNG đưa vào TTS: Sau câu cuối `"…what its blade can do."`, chạy `video-retime` giữ **Khoảng lặng 2 = `1.5s`** chỉ có Room Tone `-36 dBFS`.)*
+> **Khối chữ gửi ElevenLabs (`SC-12` — 1 câu = 1 khung `D-212`):**  
+> `[measured] Still, the museum stops short of claiming that for this blade—no record of its maker, clan, or owner survives before nineteen sixteen.`  
+> *(Ghi chú dựng `vidkit` — KHÔNG đưa vào TTS: chạy `video-retime` / tách `start` giữ **Khoảng lặng 2 = `1.5s`** chỉ có Room Tone `-36 dBFS` trước câu kế tiếp.)*  
+> `[thoughtfully] It may have become a status symbol—we simply don't know. An object is never defined only by what its blade can do.`

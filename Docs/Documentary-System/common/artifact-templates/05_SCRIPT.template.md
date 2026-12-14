@@ -63,6 +63,22 @@
 | :---: | :---: | :--- | :---: | :--- |
 | `AA-03` | `B06` | [Ví dụ: Nhắc tên đế chế/địa danh chưa định vị bối cảnh] | `Medium` | [Đã thêm câu định vị ngắn trước khi dùng / Hoặc ghi chú bàn giao `AA-07` cho Tầng 6] |
 
+## 2c. Đọc Liên tục & Đánh giá Nghệ thuật Lời dẫn (`Cold Read`, `Expressive Read` & `8` Chiều Nghệ thuật · [D-218](../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md))
+
+- **Cold Read (đọc liên tục toàn `§3b`, bỏ qua Audio Tags / mã Beat / tên shot / ghi chú kỹ thuật):** [Ghi nhận dòng suy nghĩ có liền mạch tự nhiên từ `T01` tới câu kết không; điểm nào bị đứt hoặc mang dáng văn tài liệu]
+- **Expressive Read (đọc thử khả năng diễn xuất của chính lời thoại trước khi gắn tag):** [Ghi nhận những câu tự mở cơ hội nhấn/hạ giọng, đặt câu hỏi tò mò, ngập ngừng tự nhiên hoặc *dry wit* hợp ngách; điểm nào phẳng/dựa tag]
+
+| Chiều đánh giá | Ghi nhận thực tế & Câu dẫn chứng | Câu / đoạn yếu đã phát hiện & Đề xuất sửa cụ thể | Trạng thái |
+| :--- | :--- | :--- | :---: |
+| 1. Narrative Connectivity | [Semantic bridges / curiosity pull giữa beat] | [Ví dụ `Txx -> Tyy`: trước vs. sau] | [ ] |
+| 2. Natural Spoken Language | [Văn nói, *contractions*, nhịp thở] | [Chỉ rõ câu cứng/hàn lâm & cách sửa] | [ ] |
+| 3. Narrator Personality | [Khớp cá tính ngách đã duyệt] | [Chỉ rõ đoạn mất giọng & cách sửa] | [ ] |
+| 4. Emotional Range | [Chuyển dịch tông tôn trọng – tò mò – suy ngẫm] | [Chỉ rõ chỗ phẳng hoặc lạm dụng/đùa sai chỗ] | [ ] |
+| 5. Entertainment Value | [Sức kéo khán giả nghe tiếp, không giảng bài] | [Đoạn khô & phương án làm sống động] | [ ] |
+| 6. Humor & Wit Opportunities | [Cơ hội *dry wit / observational contrast* đúng phạm vi ngách; N/A nếu ngách nghiêm trang] | [Ví dụ câu chỉnh; giữ 0 đùa cợt trên thương vong/nạn nhân] | [ ] |
+| 7. Setup, Payoff & Callback | [Gieo chi tiết trước & hồi đáp/callback cuối] | [Nêu cặp beat gieo–trả đã nối] | [ ] |
+| 8. Performability | [Khả năng diễn đạt bằng wording tự nhiên theo `D-212`] | [Câu phải viết lại thay vì trông chờ Audio Tags] | [ ] |
+
 ## 3. Rà soát Tiêu chuẩn Cổng QG-5 (Evaluation Matrix)
 
 <!-- REQUIRED: SCRIPT_EVALUATION_CHECKLIST -->
@@ -78,3 +94,4 @@ Ghi minh chứng cho các mục đã đạt và ghi phụ thuộc được phép
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
 - [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]`, Pass C): Review screening in context. Resolve genuine listening difficulties while preserving niche voice and useful wording, rhythm, atmosphere and emotional weight. Check approved limits and retain wording that earns its place.
 - [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Log `AA-01`..`AA-24` findings by beat or sentence in `05` §2b. Reconcile copy and metrics (`AA-22`) and beat timing (`AA-23`). Resolve material blockers regardless of initial severity and hand `AA-07`/`AA-24` checks to Layers 6–7.
+- [ ] `[QG5-CRIT-11]` (`Cold/Expressive Read` & `8` Chiều Nghệ thuật · `D-218`): Đã thực hiện Cold Read liên tục & Expressive Read trong §2c, chỉ rõ và sửa câu yếu trước khi dùng Audio Tags; không chấm PASS cơ học chỉ vì đủ sử liệu/schema/từ/tag.

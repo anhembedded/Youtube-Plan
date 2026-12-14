@@ -16,8 +16,10 @@ Companion of [edit-narration](../SKILL.md). Pronunciation (IPA in `/…/`), voic
 | EN-5 | Formula transition | "But the story doesn't end there", "Here's where it gets interesting" | Write a transition for this scene or none |
 | EN-6 | Nominalisation and noun stacks | "the identification of the deity's iconography" | Use the verb: "how people recognised the god" |
 | EN-7 | Upgrading to sound professional | "The museum's current interpretation has changed significantly" | Prefer the line a listener follows: "Today the museum tells it differently" |
-| EN-8 | Rhetorical question as a tic | a question in every scene | Keep the hook question and the comment question (`CH-12`); state the rest |
+| EN-8 | Mechanical question tic or banning all questions | A forced question in every scene, OR avoiding natural curiosity questions entirely | Cut mechanical filler questions; DO keep motivated curiosity questions, conversational reactions, contractions, and tag questions (`"...doesn't it?"`, `"...isn't it?"`) when connected to an observation |
 | EN-9 | AI-cliché opener | "Look closely at…", "Look at…", "If you look closely…", "Have you ever wondered…" | Name the visible detail or contradiction directly from the first word instead of telling the viewer to look |
+| EN-10 | Isolated research-paper block (`D-218`) | Self-contained encyclopedic sentences glued by generic transitions ("Another example...", "The next stage...") | Connect thoughts seamlessly via semantic bridges, contrast, callbacks, or spoken reactions ("Now, put those different worlds together...", "For the next exhibit... we'll need a bigger case.") |
+| EN-11 | Tag-dependent flat prose (`D-218`) | Flat academic sentence leaning on `[curious]` or `[quietly]` to create tone | Put emphasis, natural contractions, rhythm, and dry wit directly into the English wording first; never use breathy/whisper tags (`[quietly]`) to rescue flat narration |
 
 ## 3. Before and after (video 05, bản 0.7)
 | Before | Pattern | After (illustration) |

@@ -57,10 +57,11 @@ Rule types: every rule below is a binary `MUST` enforced 1:1 by `ACCEPTANCE (QG-
 4. **[RULE-05-TAGGING] 100% EVIDENCE TAGGING.**
    Every factual assertion in `05_SCRIPT.md` must carry its explicit tag (`[F-n]`, `[I-n]`, `[H-n]`, `[U-n]`) matching `02_SOURCE_DOSSIER.md` for Layer 7 auditing.
 
-5. **[RULE-05-ORAL-SYNTAX] WRITE FOR THE EAR AND THE APPROVED NICHE VOICE.**
-   - Preserve the approved niche's narrative language and creative identity. Permit evidence-grounded imagery, restrained metaphor, meaningful contrast, rhythmic repetition and recurring verbal motifs. Creative expression must stay within the evidence for historical events, sensory details, causal relationships, intentions and psychological states. Natural spoken language can have a different register in each niche.
-   - Treat formulaic openings, administrative connectors and calques as diagnostic warnings. Replace repetitive or contextually weak uses. A direct invitation to inspect a specific object, document or visual detail can guide attention.
-   - Inspect the `check_narration.py` results and `Sentence lengths:` vector for genuine listening difficulties. Apply approved niche and video limits. A longer sentence or repeated rhythm can stay if clear and within those limits.
+5. **[RULE-05-ORAL-SYNTAX] WRITE FOR THE EAR, NARRATIVE CONNECTIVITY & EXPRESSIVE PERFORMANCE ([D-218](../../../../Decisions/D-218_upgrade-layer-5-narrative-connectivity-expressive-scriptwriting-and-qg5.md)).**
+   - **Continuous Train of Thought (Narrative Connectivity):** Treat the narration as one continuous train of thought rather than isolated beat blocks. Every sentence must connect naturally to what came before it via meaning, curiosity-driven questions, visual or conceptual contrast, discovery, conversational reaction, setup/payoff, or callback. Never judge coherence by connector-word counts, and cut generic chapter transitions that merely glue independent paragraphs together.
+   - **Expressive Before Audio Tags:** Write for a real person speaking aloud, never academic research prose converted to voice. The wording itself must earn vocal performance before any Audio Tag is added: allow contractions, motivated rhetorical questions, natural hesitation, understated reactions, emphasis shifts, and conversational rhythm where natural (without turning them into a formula or laugh quota). *The script must sound alive before the voice model brings it to life.*
+   - **Niche Voice Boundary:** Respect each niche's approved personality and red lines from Layer 0 / Blueprint. NEVER impose one niche's humor or persona (such as `AMN-13 Military Encyclopedia`'s *Natural Amused Storyteller*) onto unrelated niches. Keep all creative expression bounded by verified evidence and absolute respect for victims, casualties, loss, and wartime suffering.
+   - Treat formulaic openings, administrative connectors, isolated blocks, and calques as diagnostic signals. Inspect `check_narration.py` and `Sentence lengths:` for genuine listening difficulties while keeping sentences that perform well within approved limits.
 
 6. **[RULE-05-ALTERNATIVES] DEVELOP THE APPROVED OPENING.**
    Compare treatments only if a meaningful creative choice remains inside the approved direction. Record the selected treatment and rationale even when there is one.
@@ -104,8 +105,13 @@ Declare `ACTIVE_SCRIPT_PROFILE` at the top of `05_SCRIPT.md` and **ignore the in
 4. **Step 4 — Build `05b_VOICE_PRODUCTION.md`:**
    - Record configured voice/model parameters (`Eleven v4` per `D-006`/`D-025` or owner-selected model, `Speed`, `Stability`, `Similarity`, `Style`, `Speaker Boost`), an episode-specific **AI Voice & Audio Direction Brief** (never copied boilerplate from another episode), pronunciation guidance with `/IPA/` where helpful, clean `D-212` sentence rows (`§3b` with per-sentence delivery cue, zero bracket tags), **one copy-ready `` ```text `` block per `Tnn` sentence grouped under Beat headings (`B01..Bnn`) in `§4`** (never merged multi-sentence beat blobs under `D-212`, so pauses can be inserted easily between sentences) with per-beat vocal delivery and audio-bed/SFX notes outside `` ```text `` blocks, and separate `video-retime` silence notes.
    - Confirm normalized spoken copy parity against `05` (`AA-22` after stripping any declared `[tag]` cues) and `§3b`, and recompute affected beat durations (`AA-23`).
-   - Run `python3 .github/scripts/strip_voice_tags.py <05b> --markdown --check --allow="..."` using the exact declared model cue allowlist (or `--allow=""` when clean text only is used); never use `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious` — substitute e.g. `[sober]`, `[solemnly]`, `[quietly]`). Tag screening does not test pronunciation or spoken content parity.
-5. **Step 5 — Verify `QG-5` Matrix & Hand Off:** Complete `ACCEPTANCE (QG-5)` (`[QG5-CRIT-1..10]`) with cited evidence and update `TRACKING.md`.
+   - **Preserve `D-212` & Audition New Audio Tags:** Always keep one TTS file per `T-ID` (`D-212`), approved voice configuration, and `timeline.json` binding—never switch to batch generation to mask weak wording. Any new Audio Tag outside the verified niche allowlist (e.g., `[chuckles]`) MUST be auditioned on real voice takes and verified by `.github/scripts/strip_voice_tags.py` before joining the production allowlist.
+   - Run `python3 .github/scripts/strip_voice_tags.py <05b> --markdown --check --allow="..."` using the exact declared model cue allowlist (or `--allow=""` when clean text only is used); never use `BANNED_TAGS` (`inhales deeply`, `sighs`, `annoyed`, `serious`, `quietly`, `whisper`, `whispers`, `whispering`, `softly`, `hushed` — never use breathy/whisper tags on documentary narration; substitute `[sober]`, `[somber]`, `[solemnly]`, `[reflective]`, or `[thoughtfully]`). Tag screening does not test pronunciation or spoken content parity.
+   - **Step 4b — Mandatory Cold Read, Expressive Read & 8-Dimension Artistic Audit (`05` §2c):**
+     - **Cold Read:** Read the entire `05b` §3b narration continuously from `T01` to the final `T-ID`, **ignoring Audio Tags, beat codes, shot names, and technical notes**, checking uninterrupted flow, curiosity pull, and bridges across beats.
+     - **Expressive Read:** Judge whether the raw wording alone creates genuine acting opportunities (conversational warmth, dry wit/contrast where niche-appropriate, restraint on suffering, natural emphasis shifts) without leaning on Audio Tags to rescue flat prose.
+     - **Score & Fix the 8 Artistic Dimensions (`1. Narrative Connectivity`, `2. Natural Spoken Language`, `3. Narrator Personality`, `4. Emotional Range`, `5. Entertainment Value`, `6. Humor & Wit Opportunities`, `7. Setup, Payoff & Callback`, `8. Performability`):** cite weak lines verbatim with concrete rewrites before declaring `QG-5 PASS`. NEVER pass a script merely because facts, schema, word budget, and Audio Tags look complete.
+5. **Step 5 — Verify `QG-5` Matrix & Hand Off:** Complete `ACCEPTANCE (QG-5)` (`[QG5-CRIT-1..11]`) with cited evidence and update `TRACKING.md`.
 
 ## OUTPUT
 In the target format and language directory (`[format]/[lang]/`):
@@ -124,17 +130,18 @@ Apply the [system-wide gate framework](../../gates/QUALITY_GATES_QG0_TO_QG8.md).
 - [ ] `[QG5-CRIT-8]` (`Step 0 Public Evidence & CTA Handoff`): Key source labels, Selected Sources card, and draft Research Notes (where required by the niche) are mapped to source passages, and the Blueprint's CTA choice is accurately executed.
 - [ ] `[QG5-CRIT-9]` (`[RULE-05-ORAL-SYNTAX]`, Pass C): Review screening in context. Resolve genuine listening difficulties while preserving niche voice and useful wording, rhythm, atmosphere and emotional weight. Check approved limits and retain wording that earns its place.
 - [ ] `[QG5-CRIT-10]` (`[RULE-05-AUDIENCE-ASSUMPTION-AUDIT]`): Log `AA-01`..`AA-24` findings by beat or sentence in `05` §2b. Reconcile copy and metrics (`AA-22`) and beat timing (`AA-23`). Resolve material blockers regardless of initial severity and hand `AA-07`/`AA-24` checks to Layers 6–7.
+- [ ] `[QG5-CRIT-11]` (`[RULE-05-ORAL-SYNTAX]`, `Step 4b Cold/Expressive Read` · `D-218`): Continuous **Cold Read** (ignoring tags/beat codes/shot notes) and **Expressive Read** performed and recorded in `05` §2c across all 8 artistic dimensions (*Narrative Connectivity, Natural Spoken Language, Narrator Personality, Emotional Range, Entertainment Value, Humor & Wit Opportunities, Setup/Payoff/Callback, Performability*) within the active niche's bounds; weak lines cited with concrete fixes; `0` mechanical pass on compliance alone; any newly introduced Audio Tag auditioned before production allowlist approval.
 
 ## DEFAULTS (craft guidance; never an acceptance test)
 - Sentence lengths and recurring rhythms are listening diagnostics. Apply active niche limits when they exist.
 - Use the [guide's language-specific units and rate basis](../../guides/GUIDE_VOICEOVER_WRITING.md#3-đơn-vị-và-cơ-sở-tính-thời-lượng). Prefer the measured effective rate of the configured voice. Use percentage or retention benchmarks only for their approved planning purpose.
 
 ## SELF-CHECK (answer yes or no; fix every "no")
-1. Does the script sound like the approved niche narrator and fit the intended listening rhythm?
-2. Does the opening offer a truthful reason to continue for the declared audience?
-3. Does the progression fulfil the supported payoff and ending without delaying essential orientation?
+1. Does the script pass a continuous Cold Read (ignoring tags, beats, shots) as one natural train of thought without generic chapter transitions or isolated blocks?
+2. Does an Expressive Read confirm the wording itself creates vocal performance opportunities before Audio Tags are added?
+3. Does the progression fulfil the supported payoff and ending without delaying essential orientation, and honor all 8 artistic dimensions for this niche without forcing another niche's humor onto it?
 4. Did you use `02_SOURCE_DOSSIER.md`'s clarity-first Spoken Attribution Aliases for `[I-n]` (honoring `Scope Boundary` and `Evidence Limitation`) instead of repeating clunky academic clauses inside every sentence?
-5. Are exact-second pauses documented outside the TTS copy and faithful to the listening plan?
+5. Are `D-212` per-line voice separation, verified tag allowlists (any new tag auditioned first), and external `video-retime` pauses preserved?
 
 ## HANDOFF & BACKTRACK
 - **Forward:** at `QG-5` hand both artifacts to Layer 6 with language timing, holds, visual-only beats and any pending voice checks. Layer 7 reviews the script and available audio under existing `HG-2` rules and tracks authorized `chờ giọng` items. Layer 8 verifies configured-voice timing, pronunciation, intelligibility and delivery before final QC.
