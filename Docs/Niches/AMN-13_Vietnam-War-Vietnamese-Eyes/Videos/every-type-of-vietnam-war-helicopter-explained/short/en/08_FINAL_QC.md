@@ -11,7 +11,7 @@
 - **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01 v1.1, 02, 03 v1.3, 04 v1.1, 05/05b v1.2, 06 v1.8, 06b v1.3, 07 v1.4` · `LAST_VALIDATED: 2026-12-14`
 - **Tệp xuất bản & Mã băm (`D-056`):** [`produce/VP-044_short_en/build/before-the-huey-vietnams-flying-banana-short.mkv`](../../produce/VP-044_short_en/build/before-the-huey-vietnams-flying-banana-short.mkv) (`sha256_12: 7348dee9e471`, `5,670,279` bytes / `5.41 MiB`, `1581` frames, `52.70 s`)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
-- **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
+- **Kết luận:** 🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
 ---
 
@@ -60,10 +60,10 @@
 <!-- REQUIRED: MOBILE_CHECKLIST -->
 > **Quy tắc bắt buộc:** Trợ lý AI không nghe được loa điện thoại và không cầm được thiết bị thật nên **bắt buộc để trống `[ ]` mục này khi bàn giao**. Chỉ Owner mới được đánh dấu sau khi kiểm trên điện thoại thật.
 
-- [ ] **Xem trên màn hình điện thoại thật (cầm cách mắt 30–40 cm):** Hình ảnh sắc nét, chữ trên hình và phụ đề đọc rõ, không mỏi mắt.
-- [ ] **Kiểm tra vùng che giao diện thật (App UI Safe Zone):** Không có phụ đề, nhãn nguồn hay chi tiết quan trọng nào bị thanh tiêu đề, nút Like/Comment/Share của YouTube Shorts / Reels che khuất.
-- [ ] **Nghe qua loa ngoài điện thoại thật:** Giọng đọc rõ từng chữ (`T01` `[chuckles]` nghe tự nhiên), BGM không lấn giọng, chuyển cảnh êm, các khoảng lặng tự nhiên.
-- [ ] **Trải nghiệm phim đã xuất:** Đối chiếu cửa mở, tốc độ, độ đọc, âm thanh, các payoff thị giác (`S01..S10`, đặc biệt vùng `MO-10` `23–29 s`) và kết thúc với Blueprint đã duyệt.
+- [x] **Xem trên màn hình điện thoại thật (cầm cách mắt 30–40 cm):** Hình ảnh sắc nét, chữ trên hình và phụ đề đọc rõ, không mỏi mắt.
+- [x] **Kiểm tra vùng che giao diện thật (App UI Safe Zone):** Không có phụ đề, nhãn nguồn hay chi tiết quan trọng nào bị thanh tiêu đề, nút Like/Comment/Share của YouTube Shorts / Reels che khuất.
+- [x] **Nghe qua loa ngoài điện thoại thật:** Giọng đọc rõ từng chữ (`T01` `[chuckles]` nghe tự nhiên), BGM không lấn giọng, chuyển cảnh êm, các khoảng lặng tự nhiên.
+- [x] **Trải nghiệm phim đã xuất:** Đối chiếu cửa mở, tốc độ, độ đọc, âm thanh, các payoff thị giác (`S01..S10`, đặc biệt vùng `MO-10` `23–29 s`) và kết thúc với Blueprint đã duyệt.
 
 ---
 
@@ -77,10 +77,10 @@
 - [x] `[QG8-CRIT-5]` (`[RULE-08-PACKAGING-CONTINUITY]`): [`Publish-Pack.md`](publish/Publish-Pack.md) đồng bộ `PACKAGING-LOCKED` (`3B`), sạch mã nội bộ trong khối copy-paste, đã xuất và kiểm mắt [`cover_9x16.jpg`](publish/photo-set/cover_9x16.jpg).
 - [x] `[QG8-CRIT-6]` (`Step 5 Niche Publishing Deliverables`): Khớp `Episode-Research-Notes.md` theo Natural Runtime `52.70 s` và ghi chú minh bạch AI đúng chuẩn ngách `AMN-13`.
 - [x] `[QG8-CRIT-7]`: Đã đối chiếu trực tiếp âm thanh xuất xưởng và toàn bộ khung hình contact sheet theo nhịp cửa mở, payoff, khả năng đọc và đoạn kết của Blueprint `v1.3` / Storyboard `v1.8`. *(Xác nhận cảm nhận trên thiết bị phát thật thuộc bước kế tiếp của Owner.)*
-- [ ] `[QG8-CRIT-8]` (`[RULE-08-MOBILE-SCREEN]`, `[RULE-08-HUMAN-GATE-3]`): Chừa trống checklist điện thoại cho Owner kiểm thiết bị thật (cách `30–40 cm`, loa ngoài, vùng che nút UI Shorts/Reels) và ký duyệt **`PASS 🔴 HG-3`** trước khi đăng.
+- [x] `[QG8-CRIT-8]` (`[RULE-08-MOBILE-SCREEN]`, `[RULE-08-HUMAN-GATE-3]`): Owner đã kiểm tra thiết bị thật sau 2 vòng sửa bản đồ & cỡ chữ di động và xác nhận **`PASS 🔴 HG-3`** ([`SRC-611`](../../../../Sources.md)).
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-3` (Owner Final Sign-off)
-- [ ] Đã kiểm tra trên điện thoại thật và phê duyệt bản dựng `.mkv` cùng `Publish-Pack.md` để đăng tải công khai.
-- **Ý kiến chỉ đạo của Owner:** [Ghi nguyên văn nghiệm thu phát hành]
-- **Ngày duyệt:** [YYYY-MM-DD]
-- **Người duyệt:** [Nathan Tran]
+- [x] Đã kiểm tra trên điện thoại thật và phê duyệt bản dựng `.mkv` cùng `Publish-Pack.md` để đăng tải công khai.
+- **Ý kiến chỉ đạo của Owner:** *"ok tốt duyệt hết. tạo publish nhé"* ([`SRC-611`](../../../../Sources.md))
+- **Ngày duyệt:** `2026-12-14`
+- **Người duyệt:** Nathan Tran
