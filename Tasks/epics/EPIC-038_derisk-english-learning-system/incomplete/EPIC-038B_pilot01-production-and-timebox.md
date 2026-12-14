@@ -91,4 +91,4 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 
 - **Bản duyệt v2.37 (2026-12-14):** Đã thay ba take Cap Owner chọn ở năm vị trí. Đã kiểm luồng hình trùng hash v2.36, bảy chapter và giải mã MP4. Chờ Owner nghe chuyển câu trong bản dựng ở QG-6.
 
-- **Bàn giao phản biện tiền kỳ (2026-12-14):** Owner đồng ý chuyển sang QG-7 cho v2.37. Đã nhận diện lệch trạng thái ERR-L01/VA-04 giữa báo cáo cũ và sổ nguồn. Tiếp tục trong worktree `C:/Users/hoang/Documents/Youtube-Plan-amn15` trên `wip/amn15`: đối chiếu âm thanh thực dùng, chuẩn bị frame và trang review đúng bản rồi chạy QG-7 độc lập. HG-2 và HG-3 chưa ký.
+- **Bàn giao phản biện tiền kỳ (2026-12-14):** Owner đồng ý chuyển sang QG-7 cho v2.37. Đã nhận diện lệch trạng thái ERR-L01/VA-04 giữa báo cáo cũ và sổ nguồn. Phiên sau pull `main` và review v2.37: đối chiếu âm thanh thực dùng, chuẩn bị frame và trang review đúng bản rồi chạy QG-7 độc lập. HG-2 và HG-3 chưa ký.
