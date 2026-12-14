@@ -76,15 +76,11 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
-- **Last verified result (`2026-12-03`):** Đã khởi tạo `Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/` (*When Weekend Plans Fall Through*, `CK-01..CK-05`), hoàn tất `QG-1..QG-6` (`HG-1` duyệt bởi Owner, `PACKAGING-LOCKED`, `10` prompt *Master Frame*, `3` block ElevenLabs `CH-6`, bảng Foley `SFX-01..07` + `BGM-01`), và đồng bộ lên `main`.
+- **Last verified result (`2026-12-04`):**
+  - Đã lưu đủ **`MF-11` (`MF-11_cafe-until-next-time.jpg`, `1024×576`, `516,143 B`)** và **`VO-L04` (`18.52s`, `-23.2 LUFS`)** kèm các clip cắt `T18..T25`, `R01..R05`, khóa **`VA-01..04` = 100% `🟢 CLEARED`** cho bản **Long `16:9` `4` Phases** (lưu ý minh bạch: ElevenLabs bỏ sót `1` câu dẫn Recall 3 *"So, what happened to my cozy night?"*, đã dùng sạch câu `T20` gốc của Cap *"What did you end up doing?"*).
+  - Đã dựng & kiểm định hoàn tất **`pilot01_long_4phase_v1.mkv`** tại `build/` (`SHA256[:16]: 50e1434b20120ea7`, `152.0s = 2m32s`, `3,648` khung `1920×1080 @ 24 fps`, **`I = -14.8 LUFS`**, **`Peak = -1.7 dBFS`**, `SplitAttentionRule = 0 findings`) + `long_4phase_contact_sheet_v1.jpg` (`20/20` khung sạch) + `.srt`.
 - **Unchecked criteria:**
-  - AC 2–3: chưa chạy `QG-7` (`07_REVIEW_REPORT.md`), chưa tải file Foley SFX `CC0` (`VA-04`) và chưa có audio/Master Frames thật từ Owner để dựng `.mkv`, `Publish-Pack.md`, `Results.md`.
-- **Blocker:** Chờ Owner gen `3` block thoại ElevenLabs (`05b`), gen `10` Master Frames (`06`), và khóa tệp Foley SFX `CC0` (`06b` / `VA-04`) trước `HG-2`.
-- **Next action:** Chạy phản biện độc lập 5 vai (`review-preproduction`, `QG-7`) cho `long/` và `short/`, rồi thu gom asset để qua `HG-2` và dựng `.mkv` bằng `vidkit.comic`.
-
-- **Kiểm tra bổ sung (2026-12-14):** Worktree `wip/amn15`: bản dài chưa có project vidkit, frame preview từng shot hay file media trong thư mục video; `07_REVIEW_REPORT.md` vẫn là mẫu Draft, `QG-7` và `HG-2` Pending. `video-doctor` báo thiếu Pillow raqm; `video-next` báo không tìm thấy project. `craft_signals.py` không nhận diện shot; `check_narration.py` lỗi mã hóa console Windows, chưa có kết quả hoàn chỉnh.
-- **Hành động tiếp theo:** Bổ sung preview cho từng shot và trang review ở Tầng 6; chạy phản biện QG-7 độc lập, xử lý lỗi rồi trình owner HG-2. Sau đó thu voice và asset theo kế hoạch đã duyệt, xử lý môi trường vidkit và dựng. Không coi các bước chưa thực hiện là đã đạt.
-
-- **Đính chính (2026-12-14):** Kiểm tra trên đây chỉ áp dụng worktree `wip/amn15` cũ, không phản ánh checkout `main`: ở đó đã có các project `VP-026..VP-043`, nhiều asset và các bản dựng/xem thử. Không dùng ghi chú trước làm kết luận rằng toàn dự án thiếu project, hình hoặc voice. Cần đối chiếu trạng thái mới nhất trên `main` trước khi đồng bộ worktree và dựng tiếp.
-
-- **Dựng lại v2.35 (2026-12-14):** Checkout `main` có recipe và media nguồn, nhưng chưa tìm thấy bản nền v2.34 1080p hay ba render VP-032/040/041; video-check VP-042 báo lỗi register. Đã nạp DLL `libraqm` sẵn có và `video-doctor` PASS; recipe ghép dùng NVENC không chạy trên máy thiếu NVIDIA. Đã hỏi owner vị trí bản v2.34 hoặc v2.35. Tiếp theo: nhận đúng file nền, kiểm hash/đầu vào, xử lý kiểm tra project và encoder, rồi dựng theo recipe và kiểm bản xuất.
+  - Chờ Owner kiểm xem bản `.mkv` `4` Phase (`long`) trên điện thoại/máy tính, quyết định có cần gen bù `1` câu Gemma ở Recall 3 không, rồi chạy độc lập `QG-7 PASS` + chốt `HG-2` / `HG-3` & `08_FINAL_QC` + `Publish-Pack`.
+  - Phần 2 (`short/en` `9:16`): chờ Owner gen `3` lượt thoại ở `short/en/05b`.
+- **Blocker:** Chờ Owner xem `build/pilot01_long_4phase_v1.mkv` và xác nhận sang `QG-7 PASS` / `HG-2` / `HG-3` (hoặc gửi bổ sung thoại `short/en`).
+- **Next action:** Sau khi Owner xem `pilot01_long_4phase_v1.mkv` (và quyết định câu Recall 3 nếu muốn), chạy phản biện độc lập `QG-7 PASS`, hoàn thiện `08_FINAL_QC` + `Publish-Pack`, xin Owner ký `HG-2`/`HG-3`, rồi dựng Phần 2 (`short/en`) bằng `timeline.json` nếu owner duyệt [PRO-013](../../../proposal/PRO-013.md) ([D-211](../../../../Docs/Decisions/D-211_vidkit-timeline-source-of-truth.md): không dựng video mới bằng `scenes.json`).

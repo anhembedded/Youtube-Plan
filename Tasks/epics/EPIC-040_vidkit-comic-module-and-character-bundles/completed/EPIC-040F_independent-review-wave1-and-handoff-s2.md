@@ -3,7 +3,7 @@
 **Status:** 🟢 Done (`2026-12-03`)
 **Task type:** Review
 **Reasoning demand:** High — Rà soát độc lập toàn bộ nhóm `3` task mã nguồn `C..E` theo `D-070`, đo thời gian vẽ khung `1080p` thực tế trên máy Windows và điền đủ DoR để mở `EPIC-038E`
-**Readiness:** Ready — Đã hoàn tất [EPIC-040C](../completed/EPIC-040C_implement-panels-and-ground-line-scaler.md), [EPIC-040D](../completed/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md), [EPIC-040E](../completed/EPIC-040E_implement-signature-fx-lint-and-gemma-cap-bundles.md) (`VK-156..161` mức `B`)
+**Readiness:** Ready — Đã hoàn tất [EPIC-040C](../completed/EPIC-040C_implement-panels-and-ground-line-scaler.md), [EPIC-040D](../completed/EPIC-040D_implement-actor-manpu-and-speech-bubbles.md), [EPIC-040E](EPIC-040E_implement-signature-fx-lint-and-gemma-cap-bundles.md) (`VK-156..161` mức `B`)
 **Source:** Quy định kiểm độc lập sau nhóm tối đa `3` task mã nguồn (`D-070`, [D-207](../../../../Docs/Decisions/D-207_vidkit-comic-module-and-character-bundles.md))
 **Risk:** 🟡 — Giao mô-đun chưa rà độc lập hoặc chưa đo chi phí khung sang `EPIC-038E` dễ làm chậm khâu dựng `Spike S-2`
 **Size:** S — Kiểm toán độc lập, sửa dứt điểm lỗi phát hiện, ghi số đo ms/khung và chuyển `EPIC-038E` sang `Ready` (khi `EPIC-038D` cũng hoàn tất)

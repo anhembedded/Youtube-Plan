@@ -337,6 +337,10 @@ class SceneSpec:
     origin: tuple[str, str, bool] | None = field(default=None, compare=False)
     intent_report: tuple[tuple[int, str, str, str], ...] = field(default=(), compare=False)
     error_origin: tuple[str, str, bool] | None = field(default=None, compare=False)
+    # The transition into this scene when it differs from the file's `join` (set by a compiled timeline, never a key of `scenes.json`), and for a timeline scene
+    # `(layer index, offset, length)` of each layer that runs on clip time (VK-166); neither is a file key.
+    join: JoinSpec | None = None
+    times: tuple[tuple[int, float, float], ...] = ()
 
 
 @dataclass(frozen=True)

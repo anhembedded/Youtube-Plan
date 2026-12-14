@@ -40,6 +40,7 @@ Người dùng là trợ lý dựng video theo yêu cầu của owner; owner xem
 flowchart TB
   project["project<br/>CLI, quy trình, manifest"]
   intent["intent<br/>dịch ý định -> lớp + ExpansionReport"]
+  timeline["timeline<br/>timeline.json -> giây, lỗi TL-nn, cảnh đã biên dịch (PURE)"]
   niche["niche<br/>hồ sơ ngách, tình huống mẫu"]
   qa["qa<br/>lint, probe, tờ ghép"]
   render["render<br/>khung, mã hóa, song song"]
@@ -51,6 +52,8 @@ flowchart TB
   core["core<br/>hình học, thời gian, ghép lớp, chữ"]
   media["media<br/>ffmpeg và ffprobe"]
   project --> intent
+  project --> timeline
+  timeline --> core
   project --> comic
   project --> niche
   project --> qa
@@ -83,16 +86,17 @@ Mũi tên là "nhập" (import) ở mức mã, theo D-072: cổng là lớp tr�
 | Mô-đun | Trách nhiệm | Nội dung chính | Dùng | Chuyển từ mã hiện nay |
 | :--- | :--- | :--- | :--- | :--- |
 | `core` | Toán và vẽ, kiểu dùng chung, không biết gì về video | `Composition`, `Span`, `Rect`, `Registry`, `Affine`, `Camera` (khóa thời gian), easing và nội suy có kẹp, `Canvas` ghép lớp RGBA, chữ (xuống dòng, viền, lớp trong suốt), vùng an toàn, cổng tài nguyên `MapSource` | Pillow | `cam`, `move`, `wide`, `ease`, `lerp`, `text`, `put`, `fade` của `render_lib.py` |
-| `scene` | Mô hình dòng thời gian | `Scene`, `Layer` (giao diện), `FnLayer`, `SequentialScene` (chuỗi cảnh, `Join`), `Transition` (giao diện), `DissolveLayer`, `Scheduler`, `SceneError` | `core` | `SEGMENTS`, `crossfade`, `orient` |
+| `scene` | Mô hình dòng thời gian | `Scene`, `Layer` (giao diện), `FnLayer`, `SequentialScene` (chuỗi cảnh, `Join`), `Transition` (giao diện), `DissolveLayer`, `Scheduler`, `SceneError`; dấu vân tay của cảnh: cổng `SceneFingerprinter` (cài `ReflectiveFingerprinter`) và cổng `FileFingerprintReader` (bộ đọc tệp do `media` cài, VK-145) | `core` | `SEGMENTS`, `crossfade`, `orient` |
 | `fx` | Hiệu ứng và chuyển cảnh | `micro-push` đến `editorial-title` (`crossfade` ở `scene`), thẻ nguồn `source-tag`, định vị `dateline` (VK-70), thẻ kết hồ sơ `end-card` (VK-73), chú thích hiện vật `object-caption` (VK-74), mini map `mini-map` (VK-75); thước thời gian `RulerTimeline` mở rộng `timeline` (VK-71); tấm bản đồ nhãn bảo tàng `MapPlate` mở rộng `map-journey` (VK-72; nhiều tuyến, vùng sáng, cú hạ, kính chiến thuật, EPIC-018H), tông ảnh hải đồ `ChartTone`; vẽ thẻ qua `CardPainter` (`PanelCardPainter`, `LabelCardPainter`, VK-69), thẻ chữ có độ mờ và nhấn cụm chữ (VK-80); chuyển cảnh chéo, mở mềm, quét | `scene`, `core` | `spot`, `loupe`, `caliper`, `_split`, `_route`, `card_in`, `_open` trong `segments.py` |
 | `comic` | Hoạt họa truyện tranh động *Master-Frame-First* (`D-207`, `EPIC-040`) | Khung đa giác (`FullBleed`, `DiagonalSplit`, `InsetPanel`, `PanelBreaking`), tách lớp `MasterFrame` + bù nền (`LayerDecomposer`) & chuyển động `2.5D`, bong bóng thoại & `ComicSfxText`, neo `Manpu` theo đầu `U`, hiệu ứng chữ ký & cổng `CharacterBundleSource` (`VK-156..161`) | `scene`, `core` (`PURE`) | Mới cho `EPIC-040` |
 | `assets` | Nạp và quản tài nguyên | font đa vai trò (`RoleFontSource`, VK-18, VK-68), ảnh (màu nền, cỡ), dữ liệu bản đồ (`CachedNaturalEarthSource`, VK-72), sổ `VA-nn`, `SFX-nn`, `BGM-nn`, bộ đọc `Character Bundle` (`FileCharacterBundleSource`, `VK-160`) | `core`, `niche` (`ImageSource`), `comic` (`CharacterBundleSource`) | `maps.py`, nạp ảnh, tìm `FONTS` |
 | `audio` | Giọng, tiếng động, phụ đề | cắt và nối khoảng nghỉ, mức nhạc nền, SRT, phụ đề từ giọng và gióng câu (khai báo cổng cho `media` cài) | `core` | `retime_voice.py`, `make_srt.py`, `mix_sfx`, `parse_srt`, `align` |
 | `media` | Chỗ duy nhất gọi ffmpeg và ffprobe | chạy lệnh, đường dẫn đa hệ điều hành, đo thời lượng và âm lượng; cài các cổng của `render`, `qa` và `audio` | `core`, `render`, `qa`, `audio` | các lệnh `subprocess` rải rác |
-| `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa (cổng `Encoder`), dựng song song theo dãy khung liên tiếp, mức nháp và cuối, (sau) bộ nhớ đệm | `core`, `scene` | `encode`, `run`, `Clip`, `jobs` |
+| `render` | Biến cảnh thành tệp | dựng khung `t`, mã hóa (cổng `Encoder`), dựng song song theo dãy khung liên tiếp, mức nháp và cuối, bộ nhớ đệm theo cảnh (cổng `SegmentStore` và `SegmentWriter`, cổng `RangeFrameSource` cho nguồn khung theo dãy, `CachedSceneRenderer`; bộ lưu FFV1 `Ffv1SegmentStore` do `media` cài; VK-145 đến VK-148) | `core`, `scene` | `encode`, `run`, `Clip`, `jobs` |
 | `qa` | Kiểm chất lượng | lint tĩnh trên đồ thị lớp; kiểm trên video (`VI-1`, `VI-2`, `MO-8`, `MO-10`, `AU-1`, `AU-4`, `TX-*`); tờ ghép từng giây (khai báo cổng đo cho `media` cài) | `core`, `scene`, `comic` | `probe.py`, `report`, `test_orient_rules` |
-| `niche` | Dữ liệu ngách và tình huống mẫu | hồ sơ (màu, font), hàm "dữ liệu thành cảnh" (vùng an toàn, thẻ cuối và kiểm bản đồ do gói ngách ở `project` giữ, VK-17, 36, 38): hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian | `core`, `scene`, `fx` | `sc1` đến `sc8` của `segments.py` |
+| `niche` | Dữ liệu ngách, tình huống mẫu & bộ sinh template `AMN-15` | hồ sơ (màu, font), hàm "dữ liệu thành cảnh" (VK-17, 36, 38): hiện vật đơn, so sánh, bản đồ, ảnh tư liệu, mốc thời gian; nạp `episode-learning.json` & dựng HTML/CSS/SVG cho `TPL-01..08`, `PL-01`, `BK-01..06` (VK-172..174) | `core`, `scene`, `fx` | `sc1` đến `sc8` của `segments.py` |
 | `intent` | Dịch ý định thành lớp cấp thấp và báo cáo đã dịch gì (`ExpansionReport`) | `IntentExpander`, `FramingPolicy`, `IntentPack`, `VideoRegistry`, `IntentScene`, `intent_keys` | `core`, `scene`, `fx`, `comic` | Tách mới cho `EPIC-035` (không trộn vào `niche`) |
+| `timeline` | Đọc `timeline.json`, tính giây mọi clip, kiểm `TL-nn`, biên dịch xuống mô hình cảnh, âm thanh và phụ đề (VK-162..VK-169, D-211) | `EditParser`, `EditResolver`, `EditChecker`, `EditCompiler`, `FrameFitter`, `RatioFrameFitter`, `GeometryEditChecker`, `EditTableWriter`, `EditTable` | `core` | Mới, `EPIC-041` (đọc, giải giây, khung, biên dịch ở B; luật `GeometryEditChecker` và bảng `EditTable` ở D) |
 | `project` | Ghép thành quy trình | CLI, quy trình D-056 (`video-make`), manifest, gói ngách; **nhập mọi mô-đun** (gốc ghép nối) | tất cả | `build.py` |
 
 ## 5. Giao diện của các khái niệm chính
@@ -173,7 +177,7 @@ Lint (`qa`) không đi qua vòng này: nó đọc `span`, `bounds`, `moving`, `s
 | M5 | chuyển video 06, tài liệu | Gỡ `render_lib.py` |
 
 ## 11. Phủ yêu cầu
-Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12, 67, 91 (`MotionRenderer`, `MotionCache`, `validate_bridge_manifest`); `scene` VK-10; `fx` VK-11, 13 đến 15, 60, 63, 66, 69, 70, 71, 91 (`FootageLayer` `RGBA` & `text_rects`); `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20, 68; `audio` VK-21 đến 25, 64, 65; `media` VK-34, 91, 92 (`SequenceFootageClip`, `ContentAddressedMotionCache`, `LazyMotionFootageClip`, `RemotionMotionRenderer`); `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42, 91 (`TextOverlapRule` vs `subtitles` & `layout_boxes`); `niche` VK-17 (chính sách bản đồ), 36 đến 39; `project` VK-30, 31, 35, 51, 52, 91 (`motions` & kiểm sớm); chung VK-40, 41, 43 đến 48 (quy tắc mã và test, xem [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md); VK-40 kiểm bằng `test_public_api_has_docstring_with_example_and_all_examples_run`, VK-41 và VK-45 bằng `test_scaffold.py`, VK-46 bằng `test_traceability.py`).
+Mô-đun sở hữu từng yêu cầu của [SPEC](SPEC.md): `core` VK-01, 03 đến 07, 09, 12, 67, 91 (`MotionRenderer`, `MotionCache`, `validate_bridge_manifest`); `scene` VK-10; `fx` VK-11, 13 đến 15, 60, 63, 66, 69, 70, 71, 91 (`FootageLayer` `RGBA` & `text_rects`); `assets` VK-16 (dòng nguồn qua sổ tài nguyên), 18 đến 20, 68; `audio` VK-21 đến 25, 64, 65; `media` VK-34, 91, 92 (`SequenceFootageClip`, `ContentAddressedMotionCache`, `LazyMotionFootageClip`, `RemotionMotionRenderer`); `render` VK-02, 32, 33; `qa` VK-08, 26 đến 29, 42, 91 (`TextOverlapRule` vs `subtitles` & `layout_boxes`); `niche` VK-17 (chính sách bản đồ), 36 đến 39, 172 đến 174 (`EpisodeLearningLoader`, `PresentationBuilder`, `BookletBuilder`); `project` VK-30, 31, 35, 51, 52, 91 (`motions` & kiểm sớm), 173, 174 (`ChromeHtmlRenderer`, `PillowPdfBookletWriter`, `video-presentation`); chung VK-40, 41, 43 đến 48 (quy tắc mã và test, xem [vidkit-code-rules](../../../.agents/rules/vidkit-code-rules.md); VK-40 kiểm bằng `test_public_api_has_docstring_with_example_and_all_examples_run`, VK-41 và VK-45 bằng `test_scaffold.py`, VK-46 bằng `test_traceability.py`).
 
 ## 12. Chờ và tiếp theo
 - **Chờ:** owner xem SAD; nếu muốn đổi hướng (ví dụ quay lại phương án A cho nhanh), nói để tôi ghi quyết định mới thay D-068.

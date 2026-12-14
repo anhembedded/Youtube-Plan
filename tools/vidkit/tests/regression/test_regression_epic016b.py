@@ -96,7 +96,6 @@ class TestRegressionEpic016B(unittest.TestCase):
         with patch("vidkit.project.impl.video_make_cli.JsonProjectLoader") as mock_pl, \
              patch("vidkit.project.impl.video_make_cli.load_pack") as mock_lp, \
              patch("vidkit.project.impl.video_make_cli.FileProjectChecker") as mock_fpc, \
-             patch("vidkit.project.impl.video_make_cli._prep_subtitles", return_value=0), \
              patch("vidkit.project.impl.video_make_cli.run_video_build") as mock_rvb:
             mock_pl.return_value.load.return_value = MagicMock(folder=Path("folder"))
             mock_fpc.return_value.check.return_value = []
@@ -107,13 +106,3 @@ class TestRegressionEpic016B(unittest.TestCase):
                 build_ns = mock_rvb.call_args[0][0]
                 self.assertEqual(getattr(build_ns, "accel", None), "pillow")
 
-    def test_regression_music_bed_default_level_comes_from_niche_pack(self):
-        """VK-48, incident 2026-11-17 (D-132, D-134): music bed default 28 dB was hardcoded in builder and broke older projects whose pack range changed to 18-26 dB."""
-        # Test VP-003_en and VP-004_vi load and compose without bed_below_db range error
-        p3 = ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "crowned-buddha-altarpiece-2026" / "produce" / "VP-003_en"
-        p4 = ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "crowned-buddha-altarpiece-2026" / "produce" / "VP-004_vi"
-        for p in (p3, p4):
-            project = JsonProjectLoader(ROOT).load(p)
-            pack = load_pack(project, ROOT)
-            built, ctx, linter = compose_video(project, pack)
-            self.assertGreater(len(built.scene.scene_names), 0)

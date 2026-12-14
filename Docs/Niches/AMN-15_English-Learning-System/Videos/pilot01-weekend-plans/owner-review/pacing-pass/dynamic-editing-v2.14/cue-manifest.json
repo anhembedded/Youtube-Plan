@@ -1,0 +1,2387 @@
+{
+  "version": "2.14-candidate",
+  "clock": "Seconds from S04, excluding Opening D. Frame values are nearest 30 fps frame.",
+  "source_licences": "Sources listed in Pilot 01 asset-register-long-en.md. Music and existing media are in-house candidates, subject to publication checks.",
+  "opening": {
+    "file": "opening-preparation-d.mp4",
+    "bytes": 10067569,
+    "sha256": "82c7e028a68a5fd8b453233404718ecda8769cf4bcdb4adfe3e1aaef625c3779"
+  },
+  "full_review": {
+    "file": "pilot01-v214-full-review.mp4",
+    "bytes": 40219073,
+    "sha256": "42b4755e9ac2c0bdbe75ea80b7420c325e1a754498a1fac014c1fcfc8c2f098a"
+  },
+  "transition_ab": "pilot01-v214-ab-reel.mp4",
+  "transitions": [
+    {
+      "id": "TR-01",
+      "status": "locked-opening-D"
+    },
+    {
+      "id": "TR-02",
+      "status": "locked-opening-D"
+    },
+    {
+      "id": "TR-03",
+      "status": "locked-opening-D"
+    },
+    {
+      "id": "TR-04",
+      "status": "locked-opening-D"
+    },
+    {
+      "id": "TR-05",
+      "status": "locked-opening-D"
+    },
+    {
+      "id": "TR-06",
+      "status": "existing-cut",
+      "note": "Door hold retained; close-call collapse remains in the locked opening.",
+      "baseline_cut": 0.0,
+      "candidate_cut": 0.0,
+      "events": [
+        {
+          "clip": "S04a",
+          "in": 0.0,
+          "out": 1.44,
+          "start_frame_30": 0,
+          "end_frame_exclusive_30": 43,
+          "picture": "../../owner-review/pacing-pass/VA-284_art-04-01-door-phone-down.png"
+        }
+      ]
+    },
+    {
+      "id": "TR-07",
+      "status": "candidate",
+      "note": "Bun match and quiet reveal. Bowl contact awaits a matching take.",
+      "baseline_cut": 1.44,
+      "candidate_cut": 1.44,
+      "events": [
+        {
+          "clip": "S04b",
+          "in": 1.44,
+          "out": 2.64,
+          "start_frame_30": 43,
+          "end_frame_exclusive_30": 79,
+          "picture": "../../owner-review/pacing-pass/VA-285_art-04-01-sofa-bun-match.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "MUS03-cozy",
+          "in": 1.82,
+          "out": 5.541,
+          "start_frame_30": 55,
+          "end_frame_exclusive_30": 166,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 30,
+          "fade_in": 0.42,
+          "fade_out": 0.32,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-08",
+      "status": "candidate",
+      "note": "Glass-to-glass cut. Leo greeting remains reserved.",
+      "baseline_cut": 6.281,
+      "candidate_cut": 6.821,
+      "events": [
+        {
+          "clip": "S05a",
+          "in": 6.821,
+          "out": 9.631,
+          "start_frame_30": 205,
+          "end_frame_exclusive_30": 289,
+          "picture": "../../assets/images/MF-05A_cafe-exterior-open.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR08-night",
+          "in": 5.721,
+          "out": 6.281,
+          "start_frame_30": 172,
+          "end_frame_exclusive_30": 188,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-307_night-glass.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR08-morning",
+          "in": 6.281,
+          "out": 6.821,
+          "start_frame_30": 188,
+          "end_frame_exclusive_30": 205,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-308_morning-glass.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "AMB1",
+          "in": 1.44,
+          "out": 5.851,
+          "start_frame_30": 43,
+          "end_frame_exclusive_30": 176,
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-317_amb1-bed.mp3",
+          "level_db": -26,
+          "below_voice_db": null,
+          "fade_in": 0.28,
+          "fade_out": 0.45,
+          "source_in": 0,
+          "bar_lock": null
+        },
+        {
+          "clip": "MUS04-arrival",
+          "in": 6.901,
+          "out": 9.471,
+          "start_frame_30": 207,
+          "end_frame_exclusive_30": 284,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 28,
+          "fade_in": 0.18,
+          "fade_out": 0.44,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-09",
+      "status": "candidate-cut",
+      "note": "Sound-led cut. Door matte will be evaluated once Leo is recorded.",
+      "baseline_cut": 9.631,
+      "candidate_cut": 9.631,
+      "events": [
+        {
+          "clip": "S05b",
+          "in": 9.631,
+          "out": 18.673,
+          "start_frame_30": 289,
+          "end_frame_exclusive_30": 560,
+          "picture": "../../assets/images/MF-05_cafe-reunion.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S05-door-chime",
+          "in": 9.451,
+          "out": 9.971,
+          "start_frame_30": 284,
+          "end_frame_exclusive_30": 299,
+          "sound": "../../assets/audio/sfx/SFX-07_door-knock-chime_take1.mp3",
+          "level_db": -20,
+          "below_voice_db": null,
+          "fade_in": 0,
+          "fade_out": 0.23,
+          "source_in": 0,
+          "bar_lock": null
+        },
+        {
+          "clip": "AMB2",
+          "in": 9.691,
+          "out": 61.157,
+          "start_frame_30": 291,
+          "end_frame_exclusive_30": 1835,
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
+          "level_db": -26,
+          "below_voice_db": null,
+          "fade_in": 0.18,
+          "fade_out": 0.3,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-10",
+      "status": "existing-inset",
+      "note": "Existing cup inset shortened; isolated ceramic contact open.",
+      "baseline_cut": 9.631,
+      "candidate_cut": 9.631,
+      "events": [
+        {
+          "clip": "S05b",
+          "in": 9.631,
+          "out": 18.673,
+          "start_frame_30": 289,
+          "end_frame_exclusive_30": 560,
+          "picture": "../../assets/images/MF-05_cafe-reunion.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "PROOF-COFFEE",
+          "in": 10.461,
+          "out": 14.18,
+          "start_frame_30": 314,
+          "end_frame_exclusive_30": 425,
+          "picture": "../../owner-review/storyboard-v2.10/layout/VA-141_PROOF-COFFEE.jpg",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PROOF-COFFEE",
+            "polygon": [
+              [
+                0.38,
+                0.677
+              ],
+              [
+                0.657,
+                0.677
+              ],
+              [
+                0.657,
+                0.913
+              ],
+              [
+                0.38,
+                0.913
+              ]
+            ],
+            "enter_seconds": 0.12,
+            "enter_offset": [
+              0.025,
+              0
+            ],
+            "border_width_ratio": 0.007,
+            "border_colour": [
+              47,
+              31,
+              30
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-11",
+      "status": "existing-cut",
+      "note": "Preserves CK-01 and CK-02.",
+      "baseline_cut": 18.673,
+      "candidate_cut": 18.673,
+      "events": [
+        {
+          "clip": "S05c",
+          "in": 18.673,
+          "out": 25.097,
+          "start_frame_30": 560,
+          "end_frame_exclusive_30": 753,
+          "picture": "../../assets/images/MF-05_cafe-reunion.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-12",
+      "status": "existing-cut",
+      "note": "Shared phone-turn frame.",
+      "baseline_cut": 25.097,
+      "candidate_cut": 25.097,
+      "events": [
+        {
+          "clip": "S05d",
+          "in": 25.097,
+          "out": 28.007,
+          "start_frame_30": 753,
+          "end_frame_exclusive_30": 840,
+          "picture": "../../owner-review/pacing-pass/VA-286_art-06-01-phone-turn.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "MUS05-planning",
+          "in": 27.927,
+          "out": 45.213,
+          "start_frame_30": 838,
+          "end_frame_exclusive_30": 1356,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 27,
+          "fade_in": 0.18,
+          "fade_out": 0.15,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-13",
+      "status": "existing-hold",
+      "note": "Same shot across boundary.",
+      "baseline_cut": 28.007,
+      "candidate_cut": 28.007,
+      "events": [
+        {
+          "clip": "S06a",
+          "in": 28.007,
+          "out": 34.247,
+          "start_frame_30": 840,
+          "end_frame_exclusive_30": 1027,
+          "picture": "../../owner-review/pacing-pass/VA-286_art-06-01-phone-turn.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-14",
+      "status": "candidate",
+      "note": "Two editable checklist states; continuous UI travel awaits a matched screen layer.",
+      "baseline_cut": 34.247,
+      "candidate_cut": 34.247,
+      "events": [
+        {
+          "clip": "S06b",
+          "in": 34.247,
+          "out": 45.213,
+          "start_frame_30": 1027,
+          "end_frame_exclusive_30": 1356,
+          "picture": "produce/VP-026_en/plates_render/s06-comic-page/inset-base.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S06-phone-inset",
+          "in": 34.247,
+          "out": 43.637,
+          "start_frame_30": 1027,
+          "end_frame_exclusive_30": 1309,
+          "picture": "produce/VP-026_en/plates_render/s06-comic-page/phone-inset.jpg",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "S06-phone-inset",
+            "polygon": [
+              [
+                0.59,
+                0.153
+              ],
+              [
+                0.984,
+                0.126
+              ],
+              [
+                0.984,
+                0.859
+              ],
+              [
+                0.583,
+                0.829
+              ]
+            ],
+            "border_width_ratio": 0.003,
+            "border_colour": [
+              51,
+              39,
+              41
+            ],
+            "enter_seconds": 0.18,
+            "enter_offset": [
+              0.05,
+              0
+            ]
+          }
+        },
+        {
+          "clip": "S06-phone-scroll",
+          "in": 43.637,
+          "out": 45.213,
+          "start_frame_30": 1309,
+          "end_frame_exclusive_30": 1356,
+          "picture": "produce/VP-026_en/plates_render/s06-comic-page/phone-scroll.jpg",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "polygon",
+            "picture": "S06-phone-scroll",
+            "polygon": [
+              [
+                0.59,
+                0.153
+              ],
+              [
+                0.984,
+                0.126
+              ],
+              [
+                0.984,
+                0.859
+              ],
+              [
+                0.583,
+                0.829
+              ]
+            ],
+            "border_width_ratio": 0.003,
+            "border_colour": [
+              51,
+              39,
+              41
+            ]
+          }
+        },
+        {
+          "clip": "MUS05-planning",
+          "in": 27.927,
+          "out": 45.213,
+          "start_frame_30": 838,
+          "end_frame_exclusive_30": 1356,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 27,
+          "fade_in": 0.18,
+          "fade_out": 0.15,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-15",
+      "status": "candidate",
+      "note": "Held reaction and full-page reset. Split payoff deferred.",
+      "baseline_cut": 45.667,
+      "candidate_cut": 45.667,
+      "events": [
+        {
+          "clip": "S06c",
+          "in": 45.667,
+          "out": 47.747,
+          "start_frame_30": 1370,
+          "end_frame_exclusive_30": 1432,
+          "picture": "../../owner-review/pacing-pass/VA-287_art-06-02-cap-looks-up.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S06-cap-reads",
+          "in": 45.213,
+          "out": 45.667,
+          "start_frame_30": 1356,
+          "end_frame_exclusive_30": 1370,
+          "picture": "produce/VP-026_en/plates_render/s06-comic-page/cap-down.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S06-gemma-payoff",
+          "in": 47.747,
+          "out": 50.276,
+          "start_frame_30": 1432,
+          "end_frame_exclusive_30": 1508,
+          "picture": "produce/VP-026_en/plates_render/s06-comic-page/payoff.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-16",
+      "status": "candidate-cut",
+      "note": "Exterior bridge after Deal. Matching UI-row insert deferred.",
+      "baseline_cut": 61.037,
+      "candidate_cut": 61.037,
+      "events": [
+        {
+          "clip": "S07a",
+          "in": 61.037,
+          "out": 64.81,
+          "start_frame_30": 1831,
+          "end_frame_exclusive_30": 1944,
+          "picture": "../../assets/images/final-pacing/art-07-01-gallery-arrival.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S06d",
+          "in": 60.33,
+          "out": 61.037,
+          "start_frame_30": 1810,
+          "end_frame_exclusive_30": 1831,
+          "picture": "../../assets/images/final-pacing/art-06-02-deal-two-shot.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "AMB3",
+          "in": 60.937,
+          "out": 143.395,
+          "start_frame_30": 1828,
+          "end_frame_exclusive_30": 4302,
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3",
+          "level_db": -26,
+          "below_voice_db": null,
+          "fade_in": 0.18,
+          "fade_out": 0.3,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-17",
+      "status": "candidate",
+      "note": "Halt and sign inset. Sidewalk stop Foley open.",
+      "baseline_cut": 64.86,
+      "candidate_cut": 65.33,
+      "events": [
+        {
+          "clip": "S07b",
+          "in": 65.33,
+          "out": 70.614,
+          "start_frame_30": 1960,
+          "end_frame_exclusive_30": 2118,
+          "picture": "../../assets/images/final-pacing/VA-294_art-07-01-gemma-reads-sign.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S07-halt",
+          "in": 64.81,
+          "out": 65.33,
+          "start_frame_30": 1944,
+          "end_frame_exclusive_30": 1960,
+          "picture": "../../assets/images/final-pacing/VA-292_art-07-01-gallery-halt.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR17-closed",
+          "in": 65.33,
+          "out": 69.065,
+          "start_frame_30": 1960,
+          "end_frame_exclusive_30": 2072,
+          "picture": "../../owner-review/storyboard-v2.10/layout/VA-142_PROOF-CLOSED.jpg",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "PROOF-CLOSED",
+            "polygon": [
+              [
+                0.65,
+                0.07
+              ],
+              [
+                0.965,
+                0.07
+              ],
+              [
+                0.965,
+                0.4
+              ],
+              [
+                0.65,
+                0.4
+              ]
+            ],
+            "enter_seconds": 0.27,
+            "enter_offset": [
+              0.14,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-18",
+      "status": "candidate-cut",
+      "note": "Cut on Gemma’s attention.",
+      "baseline_cut": 64.86,
+      "candidate_cut": 65.33,
+      "events": [
+        {
+          "clip": "S07b",
+          "in": 65.33,
+          "out": 70.614,
+          "start_frame_30": 1960,
+          "end_frame_exclusive_30": 2118,
+          "picture": "../../assets/images/final-pacing/VA-294_art-07-01-gemma-reads-sign.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S07-phone",
+          "in": 70.614,
+          "out": 74.883,
+          "start_frame_30": 2118,
+          "end_frame_exclusive_30": 2246,
+          "picture": "../../assets/images/final-pacing/VA-293_art-07-01-gemma-checks-phone.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-19",
+      "status": "candidate-cut",
+      "note": "Eyeline and distant ambience.",
+      "baseline_cut": 74.883,
+      "candidate_cut": 74.883,
+      "events": [
+        {
+          "clip": "S07c",
+          "in": 74.883,
+          "out": 78.567,
+          "start_frame_30": 2246,
+          "end_frame_exclusive_30": 2357,
+          "picture": "../../assets/images/final-pacing/VA-295_art-07-01-cap-across-street.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "MARKET-REVEAL",
+          "in": 75.003,
+          "out": 119.844,
+          "start_frame_30": 2250,
+          "end_frame_exclusive_30": 3595,
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-320_market-reveal-bed.mp3",
+          "level_db": -30,
+          "below_voice_db": null,
+          "fade_in": 0.55,
+          "fade_out": 0.4,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-20",
+      "status": "candidate",
+      "note": "Lower-right panel opens to wide; Cap’s eyes and mouth stay clear.",
+      "baseline_cut": 78.567,
+      "candidate_cut": 79.347,
+      "events": [
+        {
+          "clip": "S08a",
+          "in": 79.347,
+          "out": 89.234,
+          "start_frame_30": 2380,
+          "end_frame_exclusive_30": 2677,
+          "picture": "../../assets/images/final-pacing/VA-296_art-08-01-market-across-street.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR20-market",
+          "in": 78.567,
+          "out": 79.347,
+          "start_frame_30": 2357,
+          "end_frame_exclusive_30": 2380,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-322_tr20-market-registered.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR20-market-registered",
+            "polygon": [
+              [
+                0.54,
+                0.65
+              ],
+              [
+                0.975,
+                0.65
+              ],
+              [
+                0.975,
+                0.967
+              ],
+              [
+                0.54,
+                0.967
+              ]
+            ],
+            "enter_seconds": 0.48,
+            "enter_offset": [
+              0.16,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "MUS08-discovery",
+          "in": 79.507,
+          "out": 83.379,
+          "start_frame_30": 2385,
+          "end_frame_exclusive_30": 2501,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 28,
+          "fade_in": 0.32,
+          "fade_out": 0.5,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-21",
+      "status": "candidate",
+      "note": "Montage and inset. Dedicated ceramic Foley open.",
+      "baseline_cut": 89.234,
+      "candidate_cut": 91.034,
+      "events": [
+        {
+          "clip": "S08b",
+          "in": 91.034,
+          "out": 97.184,
+          "start_frame_30": 2731,
+          "end_frame_exclusive_30": 2916,
+          "picture": "../../assets/images/final-pacing/VA-298_art-08-01-cap-notices-pottery.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S08-montage",
+          "in": 89.234,
+          "out": 91.034,
+          "start_frame_30": 2677,
+          "end_frame_exclusive_30": 2731,
+          "picture": "../../assets/images/final-pacing/VA-297_art-08-01-page.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S08-handle",
+          "in": 97.184,
+          "out": 98.829,
+          "start_frame_30": 2916,
+          "end_frame_exclusive_30": 2965,
+          "picture": "../../assets/images/final-pacing/VA-298_art-08-01-cap-notices-pottery.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR21-grip",
+          "in": 97.184,
+          "out": 98.829,
+          "start_frame_30": 2916,
+          "end_frame_exclusive_30": 2965,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-323_tr21-grip-registered.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR21-grip-registered",
+            "polygon": [
+              [
+                0.55,
+                0.54
+              ],
+              [
+                0.97,
+                0.54
+              ],
+              [
+                0.97,
+                0.94
+              ],
+              [
+                0.55,
+                0.94
+              ]
+            ],
+            "enter_seconds": 0.27,
+            "enter_offset": [
+              0.14,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-22",
+      "status": "candidate",
+      "note": "Mug and print pickups; print wrap Foley open.",
+      "baseline_cut": 102.94,
+      "candidate_cut": 103.07,
+      "events": [
+        {
+          "clip": "S08c",
+          "in": 103.07,
+          "out": 115.228,
+          "start_frame_30": 3092,
+          "end_frame_exclusive_30": 3457,
+          "picture": "../../assets/images/final-pacing/VA-302_art-08-02-print-page.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR22-mug-down",
+          "in": 98.829,
+          "out": 99.049,
+          "start_frame_30": 2965,
+          "end_frame_exclusive_30": 2971,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-324_tr22-mug-down-registered.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR22-mug-down-registered",
+            "polygon": [
+              [
+                0.55,
+                0.54
+              ],
+              [
+                0.97,
+                0.54
+              ],
+              [
+                0.97,
+                0.94
+              ],
+              [
+                0.55,
+                0.94
+              ]
+            ],
+            "enter_seconds": 0.06,
+            "enter_offset": [
+              0,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "S08-print",
+          "in": 115.228,
+          "out": 119.844,
+          "start_frame_30": 3457,
+          "end_frame_exclusive_30": 3595,
+          "picture": "../../assets/images/final-pacing/VA-303_art-08-02-print-acquired.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-23",
+      "status": "candidate-cut",
+      "note": "Motivated cut; foreground occlusion needs a usable matte.",
+      "baseline_cut": 119.804,
+      "candidate_cut": 119.844,
+      "events": [
+        {
+          "clip": "S09a",
+          "in": 119.844,
+          "out": 124.827,
+          "start_frame_30": 3595,
+          "end_frame_exclusive_30": 3745,
+          "picture": "../../owner-review/pacing-pass/VA-304_art-09-01-walking-checklist.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S08-print",
+          "in": 115.228,
+          "out": 119.844,
+          "start_frame_30": 3457,
+          "end_frame_exclusive_30": 3595,
+          "picture": "../../assets/images/final-pacing/VA-303_art-08-02-print-acquired.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "AMB3",
+          "in": 60.937,
+          "out": 143.395,
+          "start_frame_30": 1828,
+          "end_frame_exclusive_30": 4302,
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3",
+          "level_db": -26,
+          "below_voice_db": null,
+          "fade_in": 0.18,
+          "fade_out": 0.3,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-24",
+      "status": "candidate",
+      "note": "Matched pose cuts and inset; pocket fabric Foley open.",
+      "baseline_cut": 125.007,
+      "candidate_cut": 124.827,
+      "events": [
+        {
+          "clip": "S09b",
+          "in": 124.827,
+          "out": 125.577,
+          "start_frame_30": 3745,
+          "end_frame_exclusive_30": 3767,
+          "picture": "../../owner-review/pacing-pass/VA-304_art-09-01-walking-checklist.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR24-phone-lit",
+          "in": 124.827,
+          "out": 125.027,
+          "start_frame_30": 3745,
+          "end_frame_exclusive_30": 3751,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-325_tr24-phone-lit-registered.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR24-phone-lit-registered",
+            "polygon": [
+              [
+                0.055,
+                0.48
+              ],
+              [
+                0.33,
+                0.48
+              ],
+              [
+                0.33,
+                0.95
+              ],
+              [
+                0.055,
+                0.95
+              ]
+            ],
+            "enter_seconds": 0.18,
+            "enter_offset": [
+              -0.12,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "TR24-phone-pocket",
+          "in": 125.027,
+          "out": 125.227,
+          "start_frame_30": 3751,
+          "end_frame_exclusive_30": 3757,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-326_tr24-phone-pocket-registered.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR24-phone-pocket-registered",
+            "polygon": [
+              [
+                0.055,
+                0.48
+              ],
+              [
+                0.33,
+                0.48
+              ],
+              [
+                0.33,
+                0.95
+              ],
+              [
+                0.055,
+                0.95
+              ]
+            ],
+            "enter_seconds": 0.03,
+            "enter_offset": [
+              0,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "TR24-phone-release",
+          "in": 125.227,
+          "out": 125.577,
+          "start_frame_30": 3757,
+          "end_frame_exclusive_30": 3767,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-327_tr24-phone-release-registered.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TR24-phone-release-registered",
+            "polygon": [
+              [
+                0.055,
+                0.48
+              ],
+              [
+                0.33,
+                0.48
+              ],
+              [
+                0.33,
+                0.95
+              ],
+              [
+                0.055,
+                0.95
+              ]
+            ],
+            "enter_seconds": 0.03,
+            "enter_offset": [
+              0,
+              0
+            ],
+            "border_width_ratio": 0.004,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-25",
+      "status": "candidate",
+      "note": "Pose changes after callback; CK-05 on stable two-shot.",
+      "baseline_cut": 128.042,
+      "candidate_cut": 125.577,
+      "events": [
+        {
+          "clip": "S09c",
+          "in": 125.577,
+          "out": 133.359,
+          "start_frame_30": 3767,
+          "end_frame_exclusive_30": 4001,
+          "picture": "../../owner-review/pacing-pass/VA-305_art-09-02-callback-anchor.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S09-ice",
+          "in": 133.359,
+          "out": 135.421,
+          "start_frame_30": 4001,
+          "end_frame_exclusive_30": 4063,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-313_gemma-ice.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S09-brow",
+          "in": 135.421,
+          "out": 137.117,
+          "start_frame_30": 4063,
+          "end_frame_exclusive_30": 4114,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-314_cap-ice.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S09-idea",
+          "in": 137.117,
+          "out": 139.176,
+          "start_frame_30": 4114,
+          "end_frame_exclusive_30": 4175,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-315_gemma-idea.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "S09-fair",
+          "in": 139.176,
+          "out": 140.235,
+          "start_frame_30": 4175,
+          "end_frame_exclusive_30": 4207,
+          "picture": "../../assets/images/final-pacing/dynamic-editing/VA-316_cap-fair.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-26",
+      "status": "candidate",
+      "note": "Hard reset to rear wide and end hold.",
+      "baseline_cut": 140.225,
+      "candidate_cut": 140.235,
+      "events": [
+        {
+          "clip": "S09d",
+          "in": 140.235,
+          "out": 143.395,
+          "start_frame_30": 4207,
+          "end_frame_exclusive_30": 4302,
+          "picture": "../../owner-review/pacing-pass/VA-306_art-09-02-rear-wide.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "MUS10-reprise",
+          "in": 140.295,
+          "out": 143.335,
+          "start_frame_30": 4209,
+          "end_frame_exclusive_30": 4300,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 27,
+          "fade_in": 0.22,
+          "fade_out": 0.65,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-27",
+      "status": "candidate-variant",
+      "note": "Full page slides in. Independent Polaroid, tape and settle Foley open.",
+      "baseline_cut": 143.395,
+      "candidate_cut": 144.095,
+      "events": [
+        {
+          "clip": "NB1-CONTEXT",
+          "in": 144.095,
+          "out": 146.895,
+          "start_frame_30": 4323,
+          "end_frame_exclusive_30": 4407,
+          "picture": "produce/VP-026_en/plates_render/pacing/TPL-02_01-context.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR27-entry",
+          "in": 143.395,
+          "out": 144.095,
+          "start_frame_30": 4302,
+          "end_frame_exclusive_30": 4323,
+          "picture": "../../owner-review/pacing-pass/VA-306_art-09-02-rear-wide.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR27-page",
+          "in": 143.395,
+          "out": 144.095,
+          "start_frame_30": 4302,
+          "end_frame_exclusive_30": 4323,
+          "picture": "produce/VP-026_en/plates_render/pacing/TPL-02_01-context.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-02_01-context",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.7,
+            "enter_offset": [
+              0.0,
+              0.18
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "NOTEBOOK-MOTIF",
+          "in": 144.155,
+          "out": 146.695,
+          "start_frame_30": 4325,
+          "end_frame_exclusive_30": 4401,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 29,
+          "fade_in": 0.22,
+          "fade_out": 0.35,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ],
+      "stable_view_before_voice_s": 2.8
+    },
+    {
+      "id": "TR-28",
+      "status": "candidate-variant",
+      "note": "Short page dissolve at item boundaries, preserves state reading windows.",
+      "baseline_cut": 158.802,
+      "candidate_cut": 159.502,
+      "events": [
+        {
+          "clip": "NB2-CONTEXT",
+          "in": 159.502,
+          "out": 161.352,
+          "start_frame_30": 4785,
+          "end_frame_exclusive_30": 4841,
+          "picture": "produce/VP-026_en/plates_render/pacing/TPL-02_02-context.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.24
+          }
+        },
+        {
+          "clip": "NB3-CONTEXT",
+          "in": 174.576,
+          "out": 176.426,
+          "start_frame_30": 5237,
+          "end_frame_exclusive_30": 5293,
+          "picture": "produce/VP-026_en/plates_render/final-pacing/TPL-02_03-context.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.24
+          }
+        },
+        {
+          "clip": "NB4-CONTEXT",
+          "in": 191.379,
+          "out": 193.229,
+          "start_frame_30": 5741,
+          "end_frame_exclusive_30": 5797,
+          "picture": "produce/VP-026_en/plates_render/pacing/TPL-02_04-context.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.24
+          }
+        },
+        {
+          "clip": "NB5-CONTEXT",
+          "in": 205.019,
+          "out": 206.869,
+          "start_frame_30": 6151,
+          "end_frame_exclusive_30": 6206,
+          "picture": "produce/VP-026_en/plates_render/pacing/TPL-02_05-context.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.24
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-29",
+      "status": "candidate-variant",
+      "note": "Already-mixed chapter cue and page entry. Physical headphone pickup open.",
+      "baseline_cut": 219.309,
+      "candidate_cut": 220.609,
+      "events": [
+        {
+          "clip": "V_LA1_P1",
+          "in": 220.609,
+          "out": 225.966,
+          "start_frame_30": 6618,
+          "end_frame_exclusive_30": 6779,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_1_clean.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR29-page",
+          "in": 220.009,
+          "out": 220.609,
+          "start_frame_30": 6600,
+          "end_frame_exclusive_30": 6618,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_1_clean.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-03_01_P1",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.6,
+            "enter_offset": [
+              0.0,
+              0.18
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "LISTEN-CUE",
+          "in": 220.129,
+          "out": 220.679,
+          "start_frame_30": 6604,
+          "end_frame_exclusive_30": 6620,
+          "sound": "../../assets/audio/sfx/SFX-07_door-knock-chime_take1.mp3",
+          "level_db": -20,
+          "below_voice_db": null,
+          "fade_in": 0,
+          "fade_out": 0.25,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ],
+      "stable_view_before_voice_s": 2.4
+    },
+    {
+      "id": "TR-30",
+      "status": "candidate",
+      "note": "Transcript layout enters after clean listening.",
+      "baseline_cut": 240.933,
+      "candidate_cut": 242.633,
+      "events": [
+        {
+          "clip": "V_LA1_P2",
+          "in": 242.633,
+          "out": 247.24,
+          "start_frame_30": 7279,
+          "end_frame_exclusive_30": 7417,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_2_transcript.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR30-page",
+          "in": 242.233,
+          "out": 242.633,
+          "start_frame_30": 7267,
+          "end_frame_exclusive_30": 7279,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-03_01_pass_2_transcript.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-03_01_P2",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.4,
+            "enter_offset": [
+              0.0,
+              0.16
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        }
+      ],
+      "stable_view_before_voice_s": 1.65
+    },
+    {
+      "id": "TR-31",
+      "status": "candidate",
+      "note": "Question page only; answer remains covered.",
+      "baseline_cut": 261.807,
+      "candidate_cut": 264.037,
+      "events": [
+        {
+          "clip": "V_RC1_Q",
+          "in": 264.037,
+          "out": 271.053,
+          "start_frame_30": 7921,
+          "end_frame_exclusive_30": 8132,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-04_01_question.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR31-page",
+          "in": 263.507,
+          "out": 264.037,
+          "start_frame_30": 7905,
+          "end_frame_exclusive_30": 7921,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-04_01_question.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-04_01_Q",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.53,
+            "enter_offset": [
+              0.19,
+              0.0
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "RECALL-CUE",
+          "in": 263.857,
+          "out": 264.157,
+          "start_frame_30": 7916,
+          "end_frame_exclusive_30": 7925,
+          "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
+          "level_db": -18,
+          "below_voice_db": null,
+          "fade_in": 0,
+          "fade_out": 0.15,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ],
+      "stable_view_before_voice_s": 2.48
+    },
+    {
+      "id": "TR-32",
+      "status": "existing-cut",
+      "note": "Answer held back until answer cue; peel asset and A/B variant open.",
+      "baseline_cut": 273.044,
+      "candidate_cut": 275.274,
+      "events": [
+        {
+          "clip": "V_RC1_A",
+          "in": 275.274,
+          "out": 278.881,
+          "start_frame_30": 8258,
+          "end_frame_exclusive_30": 8366,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-04_01_answer_reveal.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "V_RC2_A",
+          "in": 286.815,
+          "out": 290.939,
+          "start_frame_30": 8604,
+          "end_frame_exclusive_30": 8728,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-04_02_answer_reveal.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "V_RC3_A",
+          "in": 298.608,
+          "out": 304.761,
+          "start_frame_30": 8958,
+          "end_frame_exclusive_30": 9143,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-04_03_answer_reveal.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "V_RC4_A",
+          "in": 313.857,
+          "out": 317.147,
+          "start_frame_30": 9416,
+          "end_frame_exclusive_30": 9514,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-04_04_answer_reveal.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "V_RC5_A",
+          "in": 327.475,
+          "out": 331.515,
+          "start_frame_30": 9824,
+          "end_frame_exclusive_30": 9945,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-04_05_answer_reveal.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-33",
+      "status": "candidate-variant",
+      "note": "POV page entry, prior hold unchanged.",
+      "baseline_cut": 329.285,
+      "candidate_cut": 332.115,
+      "events": [
+        {
+          "clip": "V19_Q",
+          "in": 332.115,
+          "out": 337.616,
+          "start_frame_30": 9963,
+          "end_frame_exclusive_30": 10128,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-05_question.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR33-page",
+          "in": 331.515,
+          "out": 332.115,
+          "start_frame_30": 9945,
+          "end_frame_exclusive_30": 9963,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-05_question.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-05_Q",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.6,
+            "enter_offset": [
+              0.16,
+              0
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "AMB4",
+          "in": 332.115,
+          "out": 351.813,
+          "start_frame_30": 9963,
+          "end_frame_exclusive_30": 10554,
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "level_db": null,
+          "below_voice_db": null,
+          "fade_in": 0,
+          "fade_out": 0,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ],
+      "stable_view_before_voice_s": 2.4
+    },
+    {
+      "id": "TR-34",
+      "status": "candidate",
+      "note": "All five targets available during full 22-second reading hold.",
+      "baseline_cut": 348.983,
+      "candidate_cut": 352.363,
+      "events": [
+        {
+          "clip": "V_SUM",
+          "in": 352.363,
+          "out": 374.363,
+          "start_frame_30": 10571,
+          "end_frame_exclusive_30": 11231,
+          "picture": "produce/VP-026_en/plates_render/pacing/TPL-06-reading.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR34-page",
+          "in": 351.813,
+          "out": 352.363,
+          "start_frame_30": 10554,
+          "end_frame_exclusive_30": 10571,
+          "picture": "produce/VP-026_en/plates_render/pacing/TPL-06-reading.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-06-reading",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.55,
+            "enter_offset": [
+              0.0,
+              0.18
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "SUMMARY-MOTIF",
+          "in": 352.463,
+          "out": 360.363,
+          "start_frame_30": 10574,
+          "end_frame_exclusive_30": 10811,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 29,
+          "fade_in": 0.65,
+          "fade_out": 1.1,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "TR-35",
+      "status": "candidate-variant",
+      "note": "Incoming image enters as a page slide. Book-close matte open.",
+      "baseline_cut": 370.983,
+      "candidate_cut": 374.843,
+      "events": [
+        {
+          "clip": "V20",
+          "in": 374.843,
+          "out": 383.398,
+          "start_frame_30": 11245,
+          "end_frame_exclusive_30": 11502,
+          "picture": "../../assets/images/MF-11_cafe-until-next-time.jpg",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR35-page",
+          "in": 374.363,
+          "out": 374.843,
+          "start_frame_30": 11231,
+          "end_frame_exclusive_30": 11245,
+          "picture": "../../assets/images/MF-11_cafe-until-next-time.jpg",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "MF-11",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.48,
+            "enter_offset": [
+              0.0,
+              0.14
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "TR-36",
+      "status": "candidate-variant",
+      "note": "End layout enters; 12-second stable window. Native placement awaits Studio.",
+      "baseline_cut": 379.538,
+      "candidate_cut": 383.798,
+      "events": [
+        {
+          "clip": "V21_END",
+          "in": 383.798,
+          "out": 395.798,
+          "start_frame_30": 11514,
+          "end_frame_exclusive_30": 11874,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-08.png",
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "clip": "TR36-page",
+          "in": 383.398,
+          "out": 383.798,
+          "start_frame_30": 11502,
+          "end_frame_exclusive_30": 11514,
+          "picture": "produce/VP-026_en/plates_render/video/TPL-08.png",
+          "geometry": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "TPL-08",
+            "polygon": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "enter_seconds": 0.4,
+            "enter_offset": [
+              0.17,
+              0
+            ],
+            "border_width_ratio": 0,
+            "border_colour": [
+              52,
+              35,
+              36
+            ]
+          }
+        },
+        {
+          "clip": "END",
+          "in": 383.798,
+          "out": 395.798,
+          "start_frame_30": 11514,
+          "end_frame_exclusive_30": 11874,
+          "sound": "../../assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3",
+          "level_db": null,
+          "below_voice_db": null,
+          "fade_in": 0.5,
+          "fade_out": 2.0,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    }
+  ],
+  "score": [
+    {
+      "id": "MUS-01",
+      "status": "opening-D",
+      "events": []
+    },
+    {
+      "id": "MUS-02",
+      "status": "opening-D-into-room-tone",
+      "events": []
+    },
+    {
+      "id": "MUS-03",
+      "status": "temp-main",
+      "events": [
+        {
+          "clip": "MUS03-cozy",
+          "in": 1.82,
+          "out": 5.541,
+          "start_frame_30": 55,
+          "end_frame_exclusive_30": 166,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 30,
+          "fade_in": 0.42,
+          "fade_out": 0.32,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-04",
+      "status": "temp-main",
+      "events": [
+        {
+          "clip": "MUS04-arrival",
+          "in": 6.901,
+          "out": 9.471,
+          "start_frame_30": 207,
+          "end_frame_exclusive_30": 284,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 28,
+          "fade_in": 0.18,
+          "fade_out": 0.44,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-05",
+      "status": "temp-main",
+      "events": [
+        {
+          "clip": "MUS05-planning",
+          "in": 27.927,
+          "out": 45.213,
+          "start_frame_30": 838,
+          "end_frame_exclusive_30": 1356,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 27,
+          "fade_in": 0.18,
+          "fade_out": 0.15,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-06",
+      "status": "score-dropout",
+      "events": []
+    },
+    {
+      "id": "MUS-07",
+      "status": "open-steps-and-pickup",
+      "events": []
+    },
+    {
+      "id": "MUS-08",
+      "status": "temp-main",
+      "events": [
+        {
+          "clip": "MUS08-discovery",
+          "in": 79.507,
+          "out": 83.379,
+          "start_frame_30": 2385,
+          "end_frame_exclusive_30": 2501,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 28,
+          "fade_in": 0.32,
+          "fade_out": 0.5,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-09",
+      "status": "temp-main",
+      "events": [
+        {
+          "clip": "MUS09-print",
+          "in": 114.928,
+          "out": 119.774,
+          "start_frame_30": 3448,
+          "end_frame_exclusive_30": 3593,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 29,
+          "fade_in": 0.36,
+          "fade_out": 0.52,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-10",
+      "status": "temp-main",
+      "events": [
+        {
+          "clip": "MUS10-reprise",
+          "in": 140.295,
+          "out": 143.335,
+          "start_frame_30": 4209,
+          "end_frame_exclusive_30": 4300,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 27,
+          "fade_in": 0.22,
+          "fade_out": 0.65,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-11",
+      "status": "temp-main",
+      "events": [
+        {
+          "clip": "NOTEBOOK-MOTIF",
+          "in": 144.155,
+          "out": 146.695,
+          "start_frame_30": 4325,
+          "end_frame_exclusive_30": 4401,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 29,
+          "fade_in": 0.22,
+          "fade_out": 0.35,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-12",
+      "status": "clean-listening",
+      "events": []
+    },
+    {
+      "id": "MUS-13",
+      "status": "existing-effect-not-music",
+      "events": [
+        {
+          "clip": "RECALL-CUE",
+          "in": 263.857,
+          "out": 264.157,
+          "start_frame_30": 7916,
+          "end_frame_exclusive_30": 7925,
+          "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
+          "level_db": -18,
+          "below_voice_db": null,
+          "fade_in": 0,
+          "fade_out": 0.15,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-14",
+      "status": "room-tone",
+      "events": [
+        {
+          "clip": "AMB4",
+          "in": 332.115,
+          "out": 351.813,
+          "start_frame_30": 9963,
+          "end_frame_exclusive_30": 10554,
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-25_room-tone-quiet.mp3",
+          "level_db": null,
+          "below_voice_db": null,
+          "fade_in": 0,
+          "fade_out": 0,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-15",
+      "status": "temp-main",
+      "events": [
+        {
+          "clip": "SUMMARY-MOTIF",
+          "in": 352.463,
+          "out": 360.363,
+          "start_frame_30": 10574,
+          "end_frame_exclusive_30": 10811,
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "level_db": null,
+          "below_voice_db": 29,
+          "fade_in": 0.65,
+          "fade_out": 1.1,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    },
+    {
+      "id": "MUS-16",
+      "status": "existing-outro",
+      "events": [
+        {
+          "clip": "END",
+          "in": 383.798,
+          "out": 395.798,
+          "start_frame_30": 11514,
+          "end_frame_exclusive_30": 11874,
+          "sound": "../../assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3",
+          "level_db": null,
+          "below_voice_db": null,
+          "fade_in": 0.5,
+          "fade_out": 2.0,
+          "source_in": 0,
+          "bar_lock": null
+        }
+      ]
+    }
+  ],
+  "ambience_foley_and_accents": [
+    {
+      "clip": "FX4",
+      "in": 332.315,
+      "out": 335.195,
+      "start_frame_30": 9969,
+      "end_frame_exclusive_30": 10056,
+      "sound": "../../assets/audio/sfx/SFX-07_door-knock-chime_take2.mp3",
+      "level_db": null,
+      "below_voice_db": null,
+      "fade_in": 0,
+      "fade_out": 0,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "NOTE-PAGE",
+      "in": 143.545,
+      "out": 143.965,
+      "start_frame_30": 4306,
+      "end_frame_exclusive_30": 4319,
+      "sound": "../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
+      "level_db": -18,
+      "below_voice_db": null,
+      "fade_in": 0,
+      "fade_out": 0.21,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "LISTEN-CUE",
+      "in": 220.129,
+      "out": 220.679,
+      "start_frame_30": 6604,
+      "end_frame_exclusive_30": 6620,
+      "sound": "../../assets/audio/sfx/SFX-07_door-knock-chime_take1.mp3",
+      "level_db": -20,
+      "below_voice_db": null,
+      "fade_in": 0,
+      "fade_out": 0.25,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "RECALL-CUE",
+      "in": 263.857,
+      "out": 264.157,
+      "start_frame_30": 7916,
+      "end_frame_exclusive_30": 7925,
+      "sound": "../../assets/audio/sfx/VA-123_opening-glasses-click.mp3",
+      "level_db": -18,
+      "below_voice_db": null,
+      "fade_in": 0,
+      "fade_out": 0.15,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "S05-door-chime",
+      "in": 9.451,
+      "out": 9.971,
+      "start_frame_30": 284,
+      "end_frame_exclusive_30": 299,
+      "sound": "../../assets/audio/sfx/SFX-07_door-knock-chime_take1.mp3",
+      "level_db": -20,
+      "below_voice_db": null,
+      "fade_in": 0,
+      "fade_out": 0.23,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "AMB1",
+      "in": 1.44,
+      "out": 5.851,
+      "start_frame_30": 43,
+      "end_frame_exclusive_30": 176,
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-317_amb1-bed.mp3",
+      "level_db": -26,
+      "below_voice_db": null,
+      "fade_in": 0.28,
+      "fade_out": 0.45,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "S05-street-bed",
+      "in": 6.921,
+      "out": 9.511,
+      "start_frame_30": 208,
+      "end_frame_exclusive_30": 285,
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-321_s05-street-bed-bed.mp3",
+      "level_db": -26,
+      "below_voice_db": null,
+      "fade_in": 0.32,
+      "fade_out": 0.37,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "AMB2",
+      "in": 9.691,
+      "out": 61.157,
+      "start_frame_30": 291,
+      "end_frame_exclusive_30": 1835,
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
+      "level_db": -26,
+      "below_voice_db": null,
+      "fade_in": 0.18,
+      "fade_out": 0.3,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "AMB3",
+      "in": 60.937,
+      "out": 143.395,
+      "start_frame_30": 1828,
+      "end_frame_exclusive_30": 4302,
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-319_amb3-bed.mp3",
+      "level_db": -26,
+      "below_voice_db": null,
+      "fade_in": 0.18,
+      "fade_out": 0.3,
+      "source_in": 0,
+      "bar_lock": null
+    },
+    {
+      "clip": "MARKET-REVEAL",
+      "in": 75.003,
+      "out": 119.844,
+      "start_frame_30": 2250,
+      "end_frame_exclusive_30": 3595,
+      "sound": "../../assets/audio/sfx/dynamic-editing/VA-320_market-reveal-bed.mp3",
+      "level_db": -30,
+      "below_voice_db": null,
+      "fade_in": 0.55,
+      "fade_out": 0.4,
+      "source_in": 0,
+      "bar_lock": null
+    }
+  ],
+  "mix_files": [
+    {
+      "file": "pilot01-v214-ambience-effects.m4a",
+      "bytes": 3073896,
+      "sha256": "61f83d60110604e3e0bcc29790714f4c9130bd15f72bd9fea45bd738745c5400"
+    },
+    {
+      "file": "pilot01-v214-dialogue.m4a",
+      "bytes": 3182794,
+      "sha256": "3839ec26c4b087f4aaaa496f0585726a75b21611fa1153591b3aa6bab80428a2"
+    },
+    {
+      "file": "pilot01-v214-score.m4a",
+      "bytes": 1303524,
+      "sha256": "fc759576e2952d6151c5eb77d423d1027d3828e730c240cff76200eb23b8e58b"
+    },
+    {
+      "file": "pilot01-v214-story-and-learning-mix.m4a",
+      "bytes": 4638227,
+      "sha256": "1f7c977190c3856a650ca6de9bc38d8897f1413bc47c548fbf22b99f35895a66"
+    }
+  ],
+  "open": [
+    "Leo pickup and its exact sync",
+    "Distinct Gemma, Cap and sparse Notebook music sources and phrase/beat audition",
+    "Matched ceramic, fabric and paper Foley",
+    "Final independent full viewing and phone test",
+    "YouTube Studio native end screen verification"
+  ]
+}

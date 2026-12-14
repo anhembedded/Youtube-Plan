@@ -4,7 +4,7 @@ from __future__ import annotations
 import hashlib
 from collections.abc import Iterator
 
-from vidkit.core import Ctx
+from vidkit.core import Ctx, VidkitError
 from vidkit.scene import Scene, SceneError, SceneFingerprinter, SequentialScene
 
 from ..contracts.range_frame_source import RangeFrameSource
@@ -73,18 +73,32 @@ class CachedSceneRenderer(FrameSceneRenderer):
             if p["key"] is None:
                 ctx.reporter.info(f"scene cache: {p['scene']} is not cached: {p['reason']}")
         live = self._source.raw_ranges(scene, ctx, draw)
-        for k, slot in enumerate(scene.slots):
-            key = keys[k][0]
-            if hit[k] and not self._verify:
-                yield from self._store.read(key, scene.composition, slot.frames)
-            elif hit[k]:
-                yield from self._compare(key, names[k], scene, slot.frames, live)
-            else:
-                yield from self._store_live(key, scene, slot.frames, live)
+        try:
+            for k, slot in enumerate(scene.slots):
+                key = keys[k][0]
+                if hit[k] and not self._verify:
+                    yield from self._read_or_drop(key, names[k], scene, slot.frames)
+                elif hit[k]:
+                    yield from self._compare(key, names[k], scene, slot.frames, live)
+                else:
+                    yield from self._store_live(key, scene, slot.frames, live)
+        finally:                                  # an encoder that stops early or a failed scene must not leave the store over its limit
+            self._prune(ctx)
+
+    def _prune(self, ctx: Ctx) -> None:
         if self._max >= 0:
             freed = self._store.prune(self._max)
             if freed:
                 ctx.reporter.info(f"scene cache: removed {freed // 2**20} MiB of the oldest segments to stay under the limit")
+
+    def _read_or_drop(self, key: str, name: str, scene: SequentialScene, frames: int) -> Iterator[bytes]:
+        """Frames of a stored segment; one that cannot be read is deleted first, so the next build draws that scene again instead of failing for ever."""
+        try:
+            yield from self._store.read(key, scene.composition, frames)
+        except VidkitError as exc:
+            self._store.delete(key)
+            raise RenderError(f"the cached segment of {name} cannot be read: {exc}", scene=name,
+                              fix="the damaged segment was removed; build again to draw this scene") from exc
 
     def _store_live(self, key: str | None, scene: SequentialScene, frames: int, live: Iterator[bytes]) -> Iterator[bytes]:
         writer = self._store.writer(key, scene.composition) if key is not None else None
@@ -102,21 +116,19 @@ class CachedSceneRenderer(FrameSceneRenderer):
             raise
 
     def _compare(self, key: str, name: str, scene: SequentialScene, frames: int, live: Iterator[bytes]) -> Iterator[bytes]:
-        try:
-            stored_frames = iter(self._store.read(key, scene.composition, frames))
-        except (RenderError, StopIteration):
-            self._store.delete(key)
-            raise
+        stored_frames = None
         for i in range(frames):
             try:
+                stored_frames = stored_frames or iter(self._store.read(key, scene.composition, frames))
                 stored = next(stored_frames)
             except StopIteration as exc:
                 self._store.delete(key)
                 raise RenderError(f"the cached segment of {name} has fewer than {frames} frames", scene=name,
                                   fix="the invalid segment was removed; rebuild this scene with --scene-cache on") from exc
-            except RenderError:
+            except VidkitError as exc:
                 self._store.delete(key)
-                raise
+                raise RenderError(f"the cached segment of {name} cannot be read: {exc}", scene=name,
+                                  fix="the damaged segment was removed; build again to draw this scene") from exc
             raw = next(live)
             if hashlib.sha256(raw).digest() != hashlib.sha256(stored).digest():
                 self._store.delete(key)

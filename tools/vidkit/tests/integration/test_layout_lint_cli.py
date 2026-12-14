@@ -24,7 +24,6 @@ class TestLayoutLintCli(unittest.TestCase):
         cls.env = dict(os.environ, PYTHONPATH=str(KIT))
         subprocess.run([sys.executable, str(cls.root / "prepare.py")], check=True, env=cls.env, capture_output=True)
         cls.proj = cls.root / SAMPLE_PROJECT
-        subprocess.run([sys.executable, "-m", "vidkit", "video-subtitles", str(cls.proj), "--repo", str(cls.root)], check=True, env=cls.env, capture_output=True)
 
     @classmethod
     def tearDownClass(cls):
@@ -35,18 +34,18 @@ class TestLayoutLintCli(unittest.TestCase):
         return r, json.loads(r.stdout)
 
     def test_a_subjects_box_under_the_title_gives_a_finding_with_pointer_and_fix_in_the_json(self):
-        """VK-108: `subjects` over the whole picture makes the title of SC-1 a `LINT-SUBJECT` finding whose `pointer` is the title in the scene file and whose `fix` says what to change."""
-        scenes = self.proj / "scenes.json"
+        """VK-108: `subjects` over the whole picture makes the title of SC-1 a `LINT-SUBJECT` finding whose `fix` says what to change."""
+        scenes = self.proj / "timeline.json"
         original = scenes.read_text(encoding="utf-8")
         self.addCleanup(lambda: scenes.write_text(original, encoding="utf-8"))
         data = json.loads(original)
-        data["subjects"] = {"VA-01": [[0, 0, 5000, 5000]]}
+        data["pictures"]["VA-01"]["subjects"] = {"disc": [0.0, 0.0, 1.0, 1.0]}
         scenes.write_text(json.dumps(data), encoding="utf-8")
         r, out = self._lint()
         hits = [f for f in out["findings"] if f["code"] == "LINT-SUBJECT"]
         self.assertTrue(hits, out["findings"])
-        title = next(f for f in hits if f["pointer"] == "scenes.json#/scenes/0/title")
-        self.assertEqual((title["scene"], title["severity"]), ("SC-1", "error"))
+        title = next(f for f in hits if f["scene"] == "SC-1")
+        self.assertEqual(title["severity"], "error")
         self.assertTrue(title["fix"])
         self.assertEqual(r.returncode, 1)
 
@@ -57,16 +56,16 @@ class TestLayoutLintCli(unittest.TestCase):
         self.assertTrue(all("pointer" in f for f in out["findings"]))
 
     def test_a_bad_subjects_box_is_a_scene_file_error_with_a_fix(self):
-        """VK-108: `subjects` takes pixels only: a box in percentages (or a VA id not in `pictures`) stops the read."""
-        scenes = self.proj / "scenes.json"
+        """VK-108: `subjects` takes ratios only: a box in percentages stops the read."""
+        scenes = self.proj / "timeline.json"
         original = scenes.read_text(encoding="utf-8")
         self.addCleanup(lambda: scenes.write_text(original, encoding="utf-8"))
         data = json.loads(original)
-        data["subjects"] = {"VA-01": [["10%", "10%", "50%", "50%"]]}
+        data["pictures"]["VA-01"]["subjects"] = {"disc": ["10%", "10%", "50%", "50%"]}
         scenes.write_text(json.dumps(data), encoding="utf-8")
         r, out = self._lint()
         self.assertEqual(r.returncode, 1)
-        self.assertIn("subjects", out["error"]["message"])
+        self.assertIn("box value", out["error"]["message"])
 
 
 if __name__ == "__main__":

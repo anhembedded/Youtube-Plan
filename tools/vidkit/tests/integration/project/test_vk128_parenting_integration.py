@@ -17,7 +17,10 @@ def _frame(root: Path, at: float, extra: list[str] | None = None) -> tuple[int, 
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
         code = main(["video-frame", str(root), "--repo", str(REPO), "--at", str(at), "--info", "--no-image", "--json", *(extra or [])])
-    return code, json.loads(buf.getvalue())
+    env = json.loads(buf.getvalue())
+    for frame in env.get("frames", []):      # the picture clip every timeline scene starts with and the source line are not the layers a test wrote
+        frame["layers"] = [lay for k, lay in enumerate(frame["layers"]) if k and lay["kind"] != "source_line"]
+    return code, env
 
 
 def _scenes(layers: list[dict]) -> dict:

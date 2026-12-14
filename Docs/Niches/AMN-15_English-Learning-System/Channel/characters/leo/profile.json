@@ -1,23 +1,58 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "char_id": "leo",
   "display_name": "Leo",
+  "age": 24,
+  "archetype": "The Showman (Social connector & music/sports enthusiast)",
   "height_cm": 179.0,
   "heads_tall": 7.5,
   "footwear_cm": 3.0,
   "palette": {
-    "skin_base": [
-      201,
-      138,
-      89
-    ],
-    "chart_accent": [
-      210,
-      161,
-      42
-    ]
+    "skin_base": [201, 138, 89],
+    "chart_accent": [210, 161, 42]
   },
+  "visual": {
+    "frame": "Athletic, relaxed adult frame (179 cm, 7.5 heads tall)",
+    "face_shape": "Expressive charismatic adult face, warm brow, broad genuine grin",
+    "skin_tone": "Matte #C98A59 (natural golden-tan complexion, non-glossy)",
+    "hair": "Dark curly/wavy hair under backwards cap",
+    "outfit": "90s Hip-hop: vintage oversized yellow/gold & navy jersey or windbreaker (cotton mesh/nylon folds, NO real sports team names/numbers/swoosh logos), baggy cargo/denim trousers",
+    "accessories": "Backwards cap, over-ear headphones around neck, subtle chain, bandanna"
+  },
+  "personality": {
+    "core_traits": ["charismatic", "upbeat", "spontaneous", "generous", "morale booster"],
+    "social_energy": "Warm, social, outgoing",
+    "humor_style": "Friendly banter, playful optimism",
+    "emotional_style": "Quick to lift the mood and bring people together"
+  },
+  "acting_direction": {
+    "posture": "Relaxed open stance, easy-going lean",
+    "gesture_size": "Lively, welcoming",
+    "smile_type": "Broad genuine grin",
+    "eye_contact": "Warm, engaging, energetic",
+    "default_expression": "Upbeat and welcoming",
+    "speaking_energy": "Rhythmic, friendly, conversational"
+  },
+  "do_not": [
+    "Not aggressive",
+    "Not stiff",
+    "Never include real-world NBA/Nike/brand logos (C1)"
+  ],
+  "signature_behavior": [
+    "Turns setbacks into fun backup plans",
+    "Shares snacks, music, and hangouts",
+    "Laughs easily to break tension"
+  ],
+  "dialogue_voice": {
+    "tone": "Friendly, upbeat, inclusive, casual",
+    "speech_habits": ["Want to join us?", "Try this instead!"]
+  },
+  "prompt_references": [
+    "../../visual-references/samples/chr-04_leo-dossier.jpg",
+    "../../visual-references/samples/chr-00_barefoot-height-head-scale.png",
+    "../../visual-references/samples/ref-08_rooftop-want-some-company.jpg"
+  ],
   "ref_plates": [
-    "ref_plates/leo_dossier.jpg"
+    "dossier/leo_dossier_main.jpg"
   ]
 }

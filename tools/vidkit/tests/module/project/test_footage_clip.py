@@ -8,7 +8,7 @@ from tests.module.project.test_video_builder import make_project, scenes_file
 from vidkit.core import CameraBox, CameraKey, FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlender, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.fx import FootageLayer
 from vidkit.project.impl.layer_factories import FootageFactory, standard_layer_registry
-from vidkit.project.impl.project_video_builder import ProjectVideoBuilder
+from tests.fakes.scene_file_builder import SceneFileVideoBuilder as ProjectVideoBuilder
 from vidkit.project.impl.transition_factories import standard_transition_registry
 from vidkit.project.models.video_build import SceneScope
 from vidkit.scene import CumulativeBoundary

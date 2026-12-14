@@ -34,6 +34,7 @@ class BuiltVideo:
     intent_reports: tuple[tuple[str, tuple[tuple[int, str, str, str], ...]], ...] = ()
     subtitle_setup: tuple = ()
     motion_texts: tuple[tuple[str, str], ...] = ()    # `(VA id, text)` of every string in the `props` of the `motions`, for the missing-character lint (VK-108)
+    scene_file: object | None = None    # the `SceneFileSpec` a timeline build was made from, so `video-sound` need not read a `scenes.json` (EPIC-041G)
     origins: Mapping[int, LayerOrigin] = field(default_factory=dict)    # `id()` of each layer made from the scene file -> where it was written (VK-107)
 
 

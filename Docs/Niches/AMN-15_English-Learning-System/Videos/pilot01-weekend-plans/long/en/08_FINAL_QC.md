@@ -7,29 +7,29 @@
 - **Hồ sơ Sản xuất & QC (`ACTIVE_PRODUCTION_PROFILE`):** [`Profile A: Short 9:16` / `Profile B: Long 16:9`].
 - **Ngôn ngữ:** Tiếng Anh (English) <!-- ENUM: "Tiếng Anh", "Tiếng Việt" -->
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-03 <!-- FORMAT: YYYY-MM-DD -->
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 1.0` · `UPSTREAM_VERSIONS: 01–07` · `LAST_VALIDATED: 2026-12-03`
-- **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-nnn_<lang>/build/pilot01-weekend-plans.mkv` (`sha256_12: [mã hash]`, `[số frame]` frames, `[thời lượng] s`)
+- **Ngày lập:** 2026-12-06 <!-- FORMAT: YYYY-MM-DD -->
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.0` · `UPSTREAM_VERSIONS: 01–07 + EPIC-042F/G v2` · `LAST_VALIDATED: 2026-12-06`
+- **Tệp xuất bản & Mã băm (`D-056`):** `produce/VP-026_en/build/pilot01-weekend-plans.mkv` (`sha256_12: fca566125e24`, `6564` frames, `218.80` s video / `218.92` s audio, `48.5 MiB`) · `PL-01`: `produce/VP-026_en/build/pilot01_passive_listening.mkv` (`sha256_12: 3c6c096396bf`, `3718` frames, `124.02` s, `15.4 MiB`) · `Booklet`: `booklet/dist/` (`6` PNG `1200×1700` + `booklet.pdf` + `index.html`)
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
-- **Kết luận:** 🟡 Draft <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
+- **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
 ---
 
-- **Container/subtitle verification (D-185):** [Actual container; track language/name/default/forced; player test; SRT path; no-speech N/A if applicable]
-- **Audio-to-script evidence:** [Voice take/hash + exported mix; approved script version; reviewer/method; missing/extra/wrong words/pronunciation findings; verdict. SRT matching alone is insufficient.]
+- **Container/subtitle verification (D-185):** Matroska `.mkv` (`matroska,webm`); 1 SubRip track (`eng`, `default=1`, `forced=0`), `27/27` cues khớp `pilot01-weekend-plans.srt`; `N/A` burn-in cho Long 16:9. Player check trên thiết bị thật chờ Owner tại `HG-3`.
+- **Audio-to-script evidence:** Voice takes ElevenLabs `VO-L01..L04` + `T01a..T25`, `R01..R05` (synced `05_SCRIPT.md v2.2` & `episode-learning.json`); `vidkit video-sound` đo `50/50` cảnh `SC-V00..SC-V21_END` có `0` khoảng lặng ngoài ý muốn (`silence: none`); `2` vòng Independent Per-Second Review (Round 1 `166750be` -> Fix -> Round 2 `5fee2380`) đạt `PASS` (`0` lỗi chặn/vừa/nhẹ). Nghe tai thực tế qua loa ngoài điện thoại chờ Owner tại `HG-3`.
 
 ## 1. Bảng Kiểm Kỹ thuật Thị giác, Lint & Contact Sheet (AI Probe & Contact-Sheet Audit)
 
 <!-- REQUIRED: VISUAL_SPECS_TABLE -->
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc theo `ACTIVE_PRODUCTION_PROFILE` | Kết quả đo thực tế (`vidkit` probe & `review-video`) | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Cổng Lint trước dựng (`Demo-First Gate`)** | `video-check` & `video-build --lint-only`: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` | [Ghi kết quả lệnh lint & dựng thử `video-scene --quality sample`] | 🟢 Đạt |
-| **Độ phân giải & Khung hình (Resolution)** | `1080×1920` (Short `9:16`) hoặc `1920×1080` (Long `16:9`) | [Số đo probe thực tế] | 🟢 Đạt |
-| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` (hoặc `24 fps` nếu dùng profile `CED-01` theo D-183) ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | [Số frame & thời lượng thực tế] | 🟢 Đạt |
-| **Kiểm tra Contact Sheet từng giây (`review-video`)** | Soi 100% contact sheet (`0.0s..end`): `VI-1..VI-3` PASS, không chớp đen/trắng, đã đóng 100% mục `chờ giọng`/`chờ dựng` từ Tầng 7; khung nghi vấn đọc bằng `video-frame --info` | [Số tấm contact sheet đã mở kiểm; kết quả `VI-1..3`] | 🟢 Đạt |
-| **Máy, lint bố cục, âm thanh từng cảnh (`vidkit`)** | `video-doctor` không còn `FLAG`; `video-build --lint-only` không còn `LINT-SUBJECT`, `LINT-SAFE-AREA`, `LINT-CONTRAST`, `LINT-GLYPH`; `video-sound` đã đọc, `SOUND-UNDER` và `SOUND-SILENCE` đã trả lời | [Kết quả ba lệnh; cảnh nào có cảnh báo và cách xử lý] | 🟢 Đạt |
-| **Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt | [Dẫn các shot bản đồ `Sxx` đã kiểm trên contact sheet] | 🟢 Đạt |
-| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | MKV: Long không burn-in, track riêng default on; Short burn-in, track riêng default off; forced off; thử player không chồng chữ; `0` chuỗi thẻ chữ `info-card` lặp lời thoại | [Xác nhận trên frame xuất] | 🟢 Đạt |
+| **Cổng Lint trước dựng (`Demo-First Gate`)** | `video-check` & `video-build --lint-only`: `0` lỗi, `0` cảnh báo `LINT-FOOTAGE-FIT` / `LINT-SFX-CEILING` / `LINT-MAP-EMPTY` | `video-build` `phase lint: 0.03 s` (`0` errors, `0` `SplitAttention` warnings) | 🟢 Đạt |
+| **Độ phân giải & Khung hình (Resolution)** | `1080×1920` (Short `9:16`) hoặc `1920×1080` (Long `16:9`) | `1920×1080` (`16:9` Long), `bt709/bt709/bt709/tv` (`TE-4 PASS`); `PL-01` `1920×1080` (`BT.709 PASS`) | 🟢 Đạt |
+| **Tốc độ khung hình & Codec (FPS / Codec)** | `30 fps` (hoặc `24 fps` nếu dùng profile `CED-01` theo D-183) ổn định, `H.264 / AAC` trong `.mkv`, `0` dropped frames (`MO-0`) | `30.0000 fps` (`r=30/1`), `H.264 High yuv420p` / `AAC-LC 48000 Hz 2 ch`, `6564` frames (`218.80 s`), `0` dropped frames | 🟢 Đạt |
+| **Kiểm tra Contact Sheet từng giây (`review-video`)** | Soi 100% contact sheet (`0.0s..end`): `VI-1..VI-3` PASS, không chớp đen/trắng, đã đóng 100% mục `chờ giọng`/`chờ dựng` từ Tầng 7; khung nghi vấn đọc bằng `video-frame --info` | `VI-1..VI-3 PASS` (`0` black, `0` freeze, `0` flash swings). **Round 2 Independent Review (`5fee2380`)**: soi `100%` (`19` sheet + `3` storyboard Main, `11` sheet PL-01, `6` trang + `index.html` Booklet) -> **`PASS`** (`0` lỗi chặn/vừa/nhẹ) | 🟢 Đạt |
+| **Máy, lint bố cục, âm thanh từng cảnh (`vidkit`)** | `video-doctor` không còn `FLAG`; `video-build --lint-only` không còn `LINT-SUBJECT`, `LINT-SAFE-AREA`, `LINT-CONTRAST`, `LINT-GLYPH`; `video-sound` đã đọc, `SOUND-UNDER` và `SOUND-SILENCE` đã trả lời | `video-sound`: `50/50` cảnh `silence: none` (`SC-V10` `v-m 19.5 dB` nhẹ hơn 26–30 dB do nhạc chợ phố chủ đích); `ENV-3` thiếu `libraqm` ghi nhận không ảnh hưởng English `TPL-01..08` | 🟢 Đạt |
+| **Bản đồ tự hiểu khi tắt tiếng (`RULE-08-MAP-CHECK`)** | Bản đồ làm rõ ý định khi tắt tiếng, nhãn và nguồn đọc được, kiểm chuyển động nếu được duyệt | `N/A` (tập truyện tranh + presentation `TPL-01..08`, không dùng bản đồ địa lý) | 🟢 Đạt |
+| **Chống lỗi chồng Phụ đề & Thẻ chữ (`RULE-08-SAFE-ZONE`)** | MKV: Long không burn-in, track riêng default on; Short burn-in, track riêng default off; forced off; thử player không chồng chữ; `0` chuỗi thẻ chữ `info-card` lặp lời thoại | Long `.mkv` không burn-in, track `eng` `default=1, forced=0`, `DL-1..3 PASS`, `TX-1/3/4 PASS`, `TX-2`: cues `#10/#14` `43` ký tự (`REVIEW`), `0` đè mặt trên `TPL-04/05/PL-01` | 🟢 Đạt |
 
 ---
 
@@ -38,10 +38,10 @@
 <!-- REQUIRED: AUDIO_SPECS_TABLE -->
 | Tiêu chuẩn kiểm tra | Quy chuẩn bắt buộc | Kết quả đo thực tế (`AU-1..AU-5`) | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Độ to tổng thể (`AU-1` Integrated Loudness)** | **`-14.0 LUFS (±1.0 LUFS)`** | `[Ví dụ: -14.4 LUFS]` | 🟢 Đạt |
-| **Đỉnh âm lượng thực (`AU-2` True Peak)** | **`≤ -1 dBTP`** | `[Ví dụ: -1.4 dBTP]` | 🟢 Đạt |
-| **Biên độ & Độ sạch (`AU-3` LRA / `AU-4` Clipping)** | Không rè, không clipping (`none`) | `[LRA = ... LU, clipping = none]` | 🟢 Đạt |
-| **Khoảng lặng, Room Tone & Nhịp nhạc (`AU-5`)** | Khớp cue đã duyệt và không có khoảng lặng ngoài ý đồ | [Mốc thực tế và kết quả nghe/đo] | [Chờ kiểm tra] |
+| **Độ to tổng thể (`AU-1` Integrated Loudness)** | **`-14.0 LUFS (±1.0 LUFS)`** | Main: **`-14.3 LUFS`** · PL-01: **`-14.6 LUFS`** | 🟢 Đạt |
+| **Đỉnh âm lượng thực (`AU-2` True Peak)** | **`≤ -1 dBTP`** | Main: **`-1.3 dBTP`** · PL-01: **`-2.5 dBTP`** | 🟢 Đạt |
+| **Biên độ & Độ sạch (`AU-3` LRA / `AU-4` Clipping)** | Không rè, không clipping (`none`) | Main: `LRA = 15.8 LU`, `AU-4: none` · PL-01: `LRA = 6.1 LU`, clipping `none` | 🟢 Đạt |
+| **Khoảng lặng, Room Tone & Nhịp nhạc (`AU-5`)** | Khớp cue đã duyệt và không có khoảng lặng ngoài ý đồ | Main: `AU-5: 0.00 s PASS`, `0` khoảng lặng ngoài ý đồ trên `50/50` cảnh; PL-01 giữ `2.0 s` nghỉ chủ đích giữa các lượt | 🟢 Đạt |
 
 ---
 

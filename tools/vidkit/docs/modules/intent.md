@@ -24,3 +24,5 @@ Camera `units: ratio` hiện dùng `smooth` hoặc `linear`; `curve` và `shots.
 `shots[].card` nhận danh sách chữ như trước hoặc đối tượng có `lines` (`text`, `style`) và bố cục `span`, `y`, `size`, `column`, `opacity`, `panel`. Lệnh chuyển chỉ ghi khi lớp mở lại đúng lớp cũ (VK-153).
 
 Khi mở `shots` thất bại, lỗi dùng tệp và pointer cảnh gốc (kể cả `include`); cấu trúc shot sai được báo kèm cách sửa thay vì dựng cảnh trống (VK-153).
+
+`shots[].picture` nhận thêm `backdrop` (`[R, G, B]`, thắng `pack.picture.backdrop`; nếu không ghi thì gói vẫn áp khi shot không có `over`) và `source` (dòng nguồn của lớp ảnh). Ảnh phủ chưa mang được hai khóa này; bộ chuyển giữ cảnh có ảnh phủ như vậy. `shots[].map` nhận `span`, `descend_from`, `trace` (VK-153).

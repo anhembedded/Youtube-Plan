@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from ._vk_project_fixture import write_project
+from ._vk_project_fixture import VOICE, write_project
 from .test_vk128_parenting_integration import _frame, _scenes
 from tests.unit.audio.test_vk139_envelope import write_wav
 
@@ -14,7 +14,7 @@ class TestVk141TransformIntegration(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             photo = {"fx": "FX-01", "id": "photo", "picture": "VA-01", "keys": [{"t": 0.0, "x": 0.0}, {"t": 0.9, "x": 100.0}], "react": {"to": "voice", "amount": 0.5}}
             root = write_project(Path(tmp) / "VP-999_t", _scenes([photo, {"fx": "FX-01", "picture": "VA-01", "parent": "photo"}]))
-            write_wav(root / "voice.wav", [(0.5, 1.0), (0.5, 0.0)], rate=16000)
+            write_wav(root / VOICE, [(0.5, 1.0), (0.5, 0.0)], rate=16000)
             code, loud = _frame(root, 0.2)
             _, quiet = _frame(root, 0.7)
             self.assertEqual(code, 0)

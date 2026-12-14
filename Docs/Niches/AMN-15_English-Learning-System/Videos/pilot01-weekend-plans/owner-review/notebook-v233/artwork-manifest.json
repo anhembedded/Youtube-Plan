@@ -1,0 +1,166 @@
+[
+  {
+    "id": "VA-847",
+    "file": "NB-01A.jpg",
+    "master": "MF-01B_gemma-phone-text.jpg",
+    "cast": [
+      "gemma"
+    ],
+    "generation": "exec-b4a80351-f72a-4430-8c2a-65255a29ef27.png",
+    "sha256": "1882f85a6a43235fe3579c5b7214b26ff594020550ec1c4364e67bedb6118d96",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-848",
+    "file": "NB-01B.jpg",
+    "master": "MF-05_cafe-reunion.jpg",
+    "cast": [
+      "cap",
+      "gemma"
+    ],
+    "generation": "exec-59f22770-e36c-419f-b901-5902df61a65a.png",
+    "sha256": "7f279d94026b0bb4d06cad6b73ee1ad277df0a04cdf955526301646ab57cf3cf",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-849",
+    "file": "NB-02A.jpg",
+    "master": "MF-03B_cap-call.jpg",
+    "cast": [
+      "cap",
+      "gemma"
+    ],
+    "generation": "exec-5881a081-97a5-4ba6-ab83-ce8a7d6c68bf.png",
+    "sha256": "c9904d2fc6afdc7fb59ba065d0bc471a025e457e3b12cd5c0370f0cfb027ed80",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-850",
+    "file": "NB-02B.jpg",
+    "master": "MF-05_cafe-reunion.jpg",
+    "cast": [],
+    "generation": "exec-9d369fb3-afad-4768-a73a-45dc8a279c1b.png",
+    "sha256": "8c9d4e97e17771b26687c542856d362cbd117e8842972cfe2b8288f4bc51d50a",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-851",
+    "file": "NB-03A.jpg",
+    "master": "MF-04B_gemma-sofa-fullbleed.jpg",
+    "cast": [
+      "gemma"
+    ],
+    "generation": "exec-47195c06-4076-4bef-ae9f-49dc2b3e4b9f.png",
+    "sha256": "69714bd91865883541a26fedc76b5297f99106fd1a49dc3a17e28fd4e633e10e",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-852",
+    "file": "NB-03B.jpg",
+    "master": "MF-09_street-callback.jpg",
+    "cast": [
+      "cap",
+      "gemma"
+    ],
+    "generation": "exec-618b0ffa-0e3d-4306-8410-e797260c36cb.png",
+    "sha256": "20aebe4f5a4fcad65658dc588e3c632bf9399e3d2884f6b8b45a4cf1e27a1d06",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-853",
+    "file": "NB-04A.jpg",
+    "master": "MF-04B_gemma-sofa-fullbleed.jpg",
+    "cast": [
+      "gemma"
+    ],
+    "generation": "exec-a265eee0-471a-498b-bd29-13162374104c.png",
+    "sha256": "99754ccd34ae90b5b32ee94520767fc1c82b90b1e0c77c9ae12a600669c550a5",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-854",
+    "file": "NB-04B.jpg",
+    "master": "MF-05_cafe-reunion.jpg",
+    "cast": [
+      "cap",
+      "gemma"
+    ],
+    "generation": "exec-5864eb5b-f6e8-4924-85ea-6bb81e68cc5a.png",
+    "sha256": "e085e1daf87111406d329ee49116409f3897ce82c863b0da0e9b70a1c4f99121",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-855",
+    "file": "NB-05A.jpg",
+    "master": "MF-09_street-callback.jpg",
+    "cast": [
+      "cap",
+      "gemma"
+    ],
+    "generation": "exec-2e84dadc-edfc-465a-8c70-35544cd791a0.png",
+    "sha256": "eb124c7476d353868d5adb800e7670beb06977aab262dc8489df9a8b71328323",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  },
+  {
+    "id": "VA-856",
+    "file": "NB-05B.jpg",
+    "master": "MF-09_street-callback.jpg",
+    "cast": [
+      "cap",
+      "gemma"
+    ],
+    "generation": "exec-34bbd3f6-d410-49b9-998d-23fe27a67caa.png",
+    "sha256": "0ef1cf75ae89d2aaed6e924a2484e92ed59cf38cb5a25420b6455cfbfc5da3f3",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "generator": "ImageGen",
+    "style_reference": "BP-14"
+  }
+]

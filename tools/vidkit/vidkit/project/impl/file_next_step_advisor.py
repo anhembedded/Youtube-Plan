@@ -28,6 +28,8 @@ class FileNextStepAdvisor(NextStepAdvisor):
 
     def advise(self, project: VideoProject) -> NextStep:
         folder = str(project.folder)
+        if project.timeline:
+            return self._timeline(project, folder)
         if not project.script.is_file():
             return NextStep("script", f"write the script: {project.script}", None)
         scenes = project.scenes or (project.folder / "scenes.json")
@@ -37,6 +39,20 @@ class FileNextStepAdvisor(NextStepAdvisor):
             return self._voice(project, folder)
         if not project.subtitles.is_file():
             return NextStep("subtitles", "make the subtitles from the voice and the script", f"vidkit video-subtitles {folder}")
+        errors = [f for f in self._checker.check(project) if f.severity == "error"]
+        if errors:
+            return NextStep("inputs", f"{errors[0].message} ({len(errors)} problem(s) in all)", f"vidkit video-check {folder}")
+        stale = self._manifests.check(project)
+        manifest = project.folder / "build-manifest.json"
+        if not manifest.is_file() or any(f.code.startswith("MANIFEST-STALE") for f in stale):
+            why = "the video was not built yet" if not manifest.is_file() else stale[0].message
+            return NextStep("build", why, f"vidkit video-make {folder}")
+        return NextStep("review", self._review(manifest), None)
+
+    def _timeline(self, project: VideoProject, folder: str) -> NextStep:
+        """A timeline project: the timeline, then the files it names, then the build (the voice and the captions are made by the build)."""
+        if not project.script.is_file():
+            return NextStep("timeline", f"write the timeline: {project.script}", None)
         errors = [f for f in self._checker.check(project) if f.severity == "error"]
         if errors:
             return NextStep("inputs", f"{errors[0].message} ({len(errors)} problem(s) in all)", f"vidkit video-check {folder}")

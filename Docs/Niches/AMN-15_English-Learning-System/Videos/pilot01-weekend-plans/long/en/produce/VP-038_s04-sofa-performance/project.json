@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-038",
+  "name": "pilot01-s04-comic-v228",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 854,
+    "height": 480,
+    "fps": 10
+  },
+  "inputs": {
+    "timeline": "../../timeline.s04-sofa-v228.json",
+    "register": "../../../../asset-register-long-en.md",
+    "images": "../../../../assets/images",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

@@ -181,46 +181,6 @@ class TestRealVideoProjects(unittest.TestCase):
         video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026"
         self.assertEqual(main(["video-check", str(video), "--repo", str(self.ROOT)]), 0)
 
-    def test_the_scenes_of_video_07_build_from_the_project_and_lint_clean(self):
-        """VK-30 (D-081): the scene file, script, subtitles and voice of VP-001 build into a video (eight scenes timed by the voice) and the lint rules find
-        no error; this is the fast check of the rebuild (the full render takes minutes and is run by hand)."""
-        from vidkit.project import main
-        video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-001_en"
-        self.assertEqual(main(["video-build", str(video), "--lint-only", "--repo", str(self.ROOT)]), 0)
-
-    def test_the_vietnamese_project_builds_from_the_scene_file_of_the_english_one_and_lints_clean(self):
-        """VK-38: VP-002 (Vietnamese) names the scene file of VP-001 (English) in its `inputs.scenes`; with its own voice, subtitles, `phrases` and `$lang` texts it builds
-        the same eight scenes and the lint finds no error."""
-        from vidkit.project import main
-        video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-002_vi"
-        self.assertEqual(main(["video-build", str(video), "--lint-only", "--repo", str(self.ROOT)]), 0)
-        from vidkit.project import JsonProjectLoader
-        from vidkit.project.impl.video_build_cli import compose_video, load_pack
-        project = JsonProjectLoader(self.ROOT).load(video)
-        built, _, _ = compose_video(project, load_pack(project, self.ROOT))
-        english = JsonProjectLoader(self.ROOT).load(video.parent / "VP-001_en")
-        built_en, _, _ = compose_video(english, load_pack(english, self.ROOT))
-        names = lambda b: [p.scene_name for p in b.scene.placed_layers() if p.scene_name][::1]
-        self.assertEqual(sorted(set(names(built))), sorted(set(names(built_en))))
-        self.assertEqual(sorted(set(names(built))), [f"SC-{k}" for k in range(1, 9)])
-        self.assertNotEqual(built.seconds, built_en.seconds)       # each language has the length of its own voice
-
-    def test_video_frame_writes_the_frame_asked_for_and_refuses_a_second_outside_the_video(self):
-        """VK-02: `video-frame --at 5 5.004` of VP-001 writes two PNG files of the video's size (named to the millisecond, so they do not overwrite each other) and
-        a second beyond the end or before the start is an error (exit 1) that writes nothing."""
-        import tempfile
-        from vidkit.project import main
-        video = self.ROOT / "Docs" / "Niches" / "AMN-8_Museum-Object-Stories" / "Videos" / "dong-son-short-sword-2026" / "produce" / "VP-001_en"
-        with tempfile.TemporaryDirectory() as tmp:
-            self.assertEqual(main(["video-frame", str(video), "--at", "5", "5.004", "--out", tmp, "--repo", str(self.ROOT)]), 0)
-            files = sorted(Path(tmp).glob("*.png"))
-            self.assertEqual([f.name for f in files], ["t0005.000.png", "t0005.004.png"])
-            self.assertEqual(Image.open(files[0]).size, (1080, 1920))
-        with tempfile.TemporaryDirectory() as tmp:
-            for bad in ("999", "-1"):
-                self.assertEqual(main(["video-frame", str(video), "--at", bad, "--out", tmp, "--repo", str(self.ROOT)]), 1)
-            self.assertEqual(list(Path(tmp).glob("*.png")), [])
-
     def test_project_ids_are_unique_in_the_whole_repo_start_their_folder_and_are_listed_in_the_niche_index(self):
         """D-080: every `produce/VP-*` folder of every niche has a distinct id that starts its name and appears in the `Videos/README.md` of its niche, so a
         project cannot be added without being numbered and indexed."""

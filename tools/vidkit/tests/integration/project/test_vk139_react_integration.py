@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from ._vk_project_fixture import write_project
+from ._vk_project_fixture import VOICE, write_project
 from .test_vk128_parenting_integration import _frame, _scenes
 from tests.unit.audio.test_vk139_envelope import write_wav
 
@@ -12,7 +12,7 @@ from tests.unit.audio.test_vk139_envelope import write_wav
 class TestVk139ReactIntegration(unittest.TestCase):
     def _project(self, tmp: str, extra: dict) -> Path:
         root = write_project(Path(tmp) / "VP-999_n", _scenes([{"fx": "FX-01", "picture": "VA-01", **extra}]))
-        write_wav(root / "voice.wav", [(0.5, 1.0), (0.5, 0.2)], rate=16000)
+        write_wav(root / VOICE, [(0.5, 1.0), (0.5, 0.2)], rate=16000)
         return root
 
     def test_vk139_layer_follows_the_voice_loudness(self):

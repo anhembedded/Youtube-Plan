@@ -20,14 +20,16 @@ from ..contracts.scene_builder import SceneGraphBuilder
 from ..contracts.video_builder import MomentResolver
 from ..models.frame_info import LayerOrigin
 from ..models.niche_pack import NichePack
-from ..models.scene_model import CameraSpec, SceneFileSpec, SceneSpec
+from ..models.scene_model import CameraSpec, JoinSpec, SceneFileSpec, SceneSpec
 from ..models.video_build import SceneScope
 from ..models.video_project import VideoProject
 
+from .clip_moment_resolver import ClipMomentResolver
 from .composition_delivery_policy import CompositionDeliveryPolicy
 from .envelope_motion import LazyEnvelope
 from .entry_source_lines import entry_source, entry_source_lines
 from .motion_bridge import MAP_MOTION_COMPONENTS, resolve_project_motions
+from .picture_tones import toned_picture
 from .scene_file_guard import guarded
 
 __all__ = ["ProjectSceneBuilder", "fade_of"]
@@ -61,27 +63,22 @@ class ProjectSceneBuilder(SceneGraphBuilder):
 
     @staticmethod
     def _toned(va: str, picture: Picture, tones: dict, file: str) -> Picture:
-        """The picture, dimmed or night-toned and cropped or covered when the scene file has `picture_tones[va]` (`mode`, `dim`, `crop`, `cover`); never changed otherwise."""
-        if va not in tones:
-            return picture
-        t = tones[va]
-        if not isinstance(t, dict):
-            raise VidkitError(f"picture_tones[{va!r}] is not an object", file=file, fix='write {"mode": "night"} or another tone object')
-        try:
-            return ChartTone(str(t.get("mode", "night")), float(t.get("dim", 0.5)), t.get("crop"), t.get("cover", ())).apply(picture)
-        except VidkitError as e:
-            raise VidkitError(f"picture_tones[{va!r}]: {e}", file=file, fix="check the picture_tones entry: mode night|dim|none, dim 0 to 1, crop and cover as fractions") from e
+        return toned_picture(va, picture, tones, file)
+
+    def _pictures(self, files: dict[str, str], tones: dict, project: VideoProject, name: str) -> dict[str, Picture]:
+        """The pictures of a video by VA id, each loaded from the images folder and toned as `tones` says."""
+        pictures = {va: self._images.load(project.images / n) for va, n in files.items()}
+        for va in tones:
+            if va not in pictures:
+                raise VidkitError(f"picture_tones names {va!r}, which is not in `pictures`", file=name, fix="use a VA id of the `pictures` table")
+        return {va: self._toned(va, pic, tones, name) for va, pic in pictures.items()}
 
     def build_scene(self, spec: SceneFileSpec, project: VideoProject, spans: dict[str, SceneSpan],
                     resolver: MomentResolver, cues: list[Cue], origins: dict[int, LayerOrigin] | None = None) -> tuple[SequentialScene, float]:
         name = str(project.scenes or project.folder / "scenes.json")
         if not self._delivery.plan(project).burned:             # a long video, or one without speech: no words are drawn into the picture (VK-104)
             spec = dataclasses.replace(spec, scenes=tuple(dataclasses.replace(s, subtitles=False) for s in spec.scenes))
-        pictures = {va: self._images.load(project.images / n) for va, n in spec.pictures.items()}
-        for va in spec.picture_tones:
-            if va not in pictures:
-                raise VidkitError(f"picture_tones names {va!r}, which is not in `pictures`", file=name, fix="use a VA id of the `pictures` table")
-        pictures = {va: self._toned(va, pic, spec.picture_tones, name) for va, pic in pictures.items()}
+        pictures = self._pictures(spec.pictures, spec.picture_tones, project, name)
         clips = {va: self._clip_path(project.images / rel, va, name) for va, rel in spec.clips.items()}
         size, fps = (project.width, project.height), project.fps
 
@@ -91,17 +88,17 @@ class ProjectSceneBuilder(SceneGraphBuilder):
                 self._check_maps(s, s.name, project.lang, spec.motions)
         motions = resolve_project_motions(spec, project, spans, resolver, self._pack, self._motion_cache, name)
         slots = self._scheduler.schedule([0.0] + [spans[s.name].end for s in spec.scenes], fps)
-        join = self._join(spec, fps)
+        joins = [self._join(s.join or spec.join, fps) for s in spec.scenes[1:]]      # the transition into scene k + 1 (VK-166): its own, else the file's, else the pack's
 
         scenes: list[Scene] = []
         envelopes = self._envelopes(project)                      # one per build, so each WAV is read once
         for k, s in enumerate(spec.scenes):
-            f_count = slots[k].frames + (join.frames if k < len(slots) - 1 else 0)
+            f_count = slots[k].frames + (joins[k].frames if k < len(slots) - 1 else 0)
             with guarded(name, s.name):
                 scenes.append(self._scene(s, spans[s.name], f_count, size, fps, pictures, resolver, cues, project.lang, clips, spec.source_size or 30, motions, origins, spec.subjects, envelopes, project.folder))
 
         total = slots[-1].start + slots[-1].frames
-        video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, [join] * (len(scenes) - 1), SmoothStep())
+        video = SequentialScene(project.name, Composition(*size, fps, total / fps), scenes, slots, joins, SmoothStep())
         return video, total / fps
 
     def subtitle_setup(self, spec: SceneFileSpec, project: VideoProject) -> tuple:
@@ -130,9 +127,9 @@ class ProjectSceneBuilder(SceneGraphBuilder):
                 raise VidkitError(f"the scene {s.name} is listed after {last} but is said before it", file=file, scene=s.name, fix="list the scenes in the order of the script")
             last = s.name
 
-    def _join(self, spec: SceneFileSpec, fps: int) -> Join:
-        fx = spec.join.fx if spec.join else self._pack.join.fx
-        sec = spec.join.seconds if spec.join else self._pack.join.seconds
+    def _join(self, spec: JoinSpec | None, fps: int) -> Join:
+        fx = spec.fx if spec else self._pack.join.fx
+        sec = spec.seconds if spec else self._pack.join.seconds
         transition = self._transitions.get(fx)()
         return Join(round(sec * fps), transition.make({"fx": fx, "seconds": sec}, self._blender))
 
@@ -158,8 +155,11 @@ class ProjectSceneBuilder(SceneGraphBuilder):
     def _entry_layers(self, spec: SceneSpec, scope: SceneScope, origins: dict[int, LayerOrigin] | None = None) -> list[Layer]:
         out: list[Layer] = []
         parents = StandardParentRegistry()
+        clock = {j: (offset, length) for j, offset, length in spec.times}                      # layers of a timeline clip run on the clock of their clip (VK-166)
+        base = scope
         for j, e in enumerate(spec.layers):
             origin = spec.error_origin or spec.origin
+            scope = dataclasses.replace(base, moment=ClipMomentResolver(base.moment, *clock[j])) if j in clock else base
             if isinstance(scope, SceneScope) and origin:
                 scope = dataclasses.replace(scope, origin=(origin[0], origin[1] + f"/layers/{j}" if origin[2] else origin[1], origin[2]))
             own = entry_source(e, scope)

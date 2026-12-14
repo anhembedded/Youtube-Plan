@@ -1,7 +1,9 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "char_id": "cap",
   "display_name": "Cap",
+  "age": 26,
+  "archetype": "The Strategist (Analytical, practical problem-solver)",
   "height_cm": 182.0,
   "heads_tall": 7.75,
   "footwear_cm": 2.5,
@@ -10,7 +12,54 @@
     "turtleneck_black": [28, 28, 34],
     "accent_slate": [76, 92, 112]
   },
+  "visual": {
+    "frame": "Tall, lean, relatively straight frame with narrow torso (43 cm shoulder span, 30 cm waist, 34 cm hip span — visibly taller and leaner than Gemma, never bulky)",
+    "face_shape": "Long narrow face, restrained jaw width, straight dark eyebrows, defined straight nose, small controlled mouth, strictly clean-shaven",
+    "skin_tone": "Matte #D7AD90 (subtle natural shading, never glossy or overly orange)",
+    "hair": "Inked dark-brown wavy hair swept back and to one side with substantial forelock (matte ink strokes, non-glossy)",
+    "outfit": "Dark Academia: brown herringbone tweed coat (fine inked herringbone weave texture), black ribbed turtleneck knit, pleated brown trousers",
+    "accessories": "Rectangular black glasses (default), leather watch"
+  },
+  "personality": {
+    "core_traits": ["analytical", "disciplined", "practical", "quietly caring", "dry humor", "calm under pressure"],
+    "social_energy": "Low-key, steady, grounding presence",
+    "humor_style": "Deadpan, understated dry wit",
+    "emotional_style": "Shows affection through useful actions rather than drama"
+  },
+  "acting_direction": {
+    "posture": "Upright economical posture, elbows close to torso",
+    "gesture_size": "Small, deliberate, controlled gestures",
+    "smile_type": "Subtle knowing half-smile rather than wide grin",
+    "eye_contact": "Steady, calm, observant",
+    "default_expression": "Reserved, attentive, composed",
+    "speaking_energy": "Measured, calm, clear"
+  },
+  "do_not": [
+    "Not flirty or romantic male-lead pose",
+    "Not goofy or exaggerated",
+    "Not overly dramatic",
+    "Not cold villain-like",
+    "Not bulky/muscular or boyish idol energy"
+  ],
+  "signature_behavior": [
+    "Solves the practical problem first (e.g. brings a spare item)",
+    "Remembers appointments and reschedules cleanly",
+    "Holds a calm deadpan pause before speaking"
+  ],
+  "dialogue_voice": {
+    "tone": "Natural, grounded, apologetic when late/busy, dryly humorous in deadpan moments",
+    "speech_habits": ["Hey, sorry—", "Let's...", "Actually..."]
+  },
+  "prompt_references": [
+    "dossier/cap_dossier_main.jpg",
+    "ref_plates/cap_plate_deadpan-spare.png",
+    "sprites/cap_sheet_2x2.jpg",
+    "outfits/cap_outfit_fri-work.jpg",
+    "outfits/cap_outfit_sat-out.jpg",
+    "../../visual-references/cast/cast_00_barefoot-height-head-scale.png",
+    "../../visual-references/samples/ref-08_rooftop-want-some-company.jpg"
+  ],
   "ref_plates": [
-    "ref_plates/cap_deadpan_spare.png"
+    "ref_plates/cap_plate_deadpan-spare.png"
   ]
 }

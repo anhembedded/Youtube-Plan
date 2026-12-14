@@ -12,7 +12,7 @@ from tests.fakes.doubles import FakeFontSource
 from vidkit.core import FONT_ROLES, FontSource, Picture, Rect, RoleFontSource, VidkitError
 from vidkit.fx import EditorialTitle, ImageLayer, MicroPush, PanTiltReveal, SubtitleLayer, TextLayer
 from vidkit.project import JsonNichePackLoader
-from vidkit.project.impl.project_video_builder import motion_texts
+from vidkit.project.impl.scene_build_helpers import motion_texts
 from vidkit.project.impl.scene_file_reader import SceneFileReader
 from vidkit.render import MemoryLayerProfiler, MonotonicStopwatch, TimedLayer
 from vidkit.scene import FnLayer, Layer

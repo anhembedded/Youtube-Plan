@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-031",
+  "name": "pilot01-hook-v220",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "../../../../owner-review/dynamic-motion-comic/preparation/timeline.hook-v220.json",
+    "register": "../../../../owner-review/dynamic-motion-comic/preparation/asset-register.md",
+    "images": "../../../../assets/images",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

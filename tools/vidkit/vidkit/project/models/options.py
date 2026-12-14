@@ -21,18 +21,12 @@ __all__ = [
     "DescribeOptions",
     "FrameOptions",
     "FxDemoOptions",
-    "JoinVoiceOptions",
     "MakeOptions",
-    "NewOptions",
     "NextOptions",
-    "PacingOptions",
-    "RetimeOptions",
     "ReviewOptions",
     "ReviewResult",
     "SceneOptions",
-    "SplitOptions",
     "StoryboardOptions",
-    "SubtitlesOptions",
 ]
 
 
@@ -98,16 +92,6 @@ class MakeOptions:
             clear_scene_cache=self.clear_scene_cache,
         )
 
-    def to_subtitles_options(self) -> SubtitlesOptions:
-        """Forward applicable options to `SubtitlesOptions`."""
-        return SubtitlesOptions(
-            folder=self.folder,
-            accept=self.accept,
-            repo=self.repo,
-            clips=self.clips,
-            longest_pauses=self.longest_pauses,
-        )
-
     def to_review_options(self, video: Path, out: Path | None = None, plan: DeliveryPlan | None = None, srt: Path | None = None) -> ReviewOptions:
         """Forward applicable options to `ReviewOptions`."""
         return ReviewOptions(
@@ -129,9 +113,8 @@ class CheckOptions:
 
 @dataclass(frozen=True)
 class SoundOptions:
-    """Options for `video-sound`: the project, an alternative scene file, and the margin (dB) `SOUND-UNDER` allows below the pack's bed limit (`None`: the tool's default)."""
+    """Options for `video-sound`: the project and the margin (dB) `SOUND-UNDER` allows below the pack's bed limit (`None`: the tool's default)."""
     folder: Path
-    scenes: Path | None = None
     repo: Path | None = None
     under_margin_db: float | None = None
 
@@ -152,7 +135,6 @@ class FrameOptions:
     repo: Path | None = None
     accel: str = "auto"
     motion: MotionSettings = field(default_factory=MotionSettings)
-    scenes: Path | None = None
     start: float | None = None
     end: float | None = None
     every: float | None = None
@@ -164,7 +146,6 @@ class FrameOptions:
     max_frames: int = 60
     info: bool = False
     no_image: bool = False
-    compare: Path | None = None
 
 
 @dataclass(frozen=True)
@@ -204,75 +185,6 @@ class ReviewResult:
     facts: object
     levels: object
     exit_code: int
-
-
-@dataclass(frozen=True)
-class SubtitlesOptions:
-    """Options for `video-subtitles`."""
-    folder: Path
-    out: Path | None = None
-    force: bool = False
-    accept: bool = False
-    noise: float | None = None
-    min: float | None = None
-    clips: Path | None = None
-    scene_gap: float | None = None
-    before_last: float | None = None
-    lead: float | None = None
-    end: float | None = None
-    longest_pauses: tuple[str, ...] = ()
-    repo: Path | None = None
-
-
-@dataclass(frozen=True)
-class JoinVoiceOptions:
-    """Options for `video-join-voice`."""
-    folder: Path
-    clips: Path | None = None
-    out: Path | None = None
-    scene_gap: float | None = None
-    before_last: float | None = None
-    lead: float | None = None
-    end: float | None = None
-    repo: Path | None = None
-
-
-@dataclass(frozen=True)
-class PacingOptions:
-    """Options for `video-pacing`."""
-    folder: Path
-    repo: Path | None = None
-
-
-@dataclass(frozen=True)
-class RetimeOptions:
-    """Options for `video-retime`."""
-    folder: Path
-    out: Path | None = None
-    sentence_gap: float | None = None
-    scene_gap: float | None = None
-    before_last: float | None = None
-    lead: float | None = None
-    end: float | None = None
-    drop: str = ""
-    noise: float | None = None
-    min: float | None = None
-    repo: Path | None = None
-
-
-@dataclass(frozen=True)
-class NewOptions:
-    """Options for `video-new`."""
-    video: Path
-    lang: str = "en"
-    niche: str | None = None
-    size: str = "1080x1920"
-    fps: int = 30
-    script: str | None = None
-    voice: str | None = None
-    subtitles: str | None = None
-    like: Path | None = None
-    repo: Path | None = None
 
 
 @dataclass(frozen=True)
@@ -328,25 +240,12 @@ class CutoutOptions:
 class StoryboardOptions:
     """Options for `video-storyboard`."""
     folder: Path
-    estimate: bool = False
-    rate: float | None = None
     per_scene: int = 1
-    scenes: Path | None = None
     out: Path | None = None
     repo: Path | None = None
     motion: MotionSettings = field(default_factory=MotionSettings)
     only: tuple[str, ...] = ()
     previews: bool = False
-
-
-@dataclass(frozen=True)
-class SplitOptions:
-    """Options for `video-scenes-split`."""
-    folder: Path
-    dir: str = "scenes"
-    force: bool = False
-    repo: Path | None = None
-    layout: str = "flat"
 
 
 @dataclass(frozen=True)

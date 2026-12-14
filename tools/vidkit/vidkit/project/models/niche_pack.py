@@ -28,6 +28,7 @@ class LintSettings:
     safe_area: dict[str, float] | None = None # strips of the reference frame the platform covers: top, bottom, left, right in pixels; none: no rule (LINT-SAFE-AREA, VK-108)
     contrast: dict[str, float] | None = None  # {"min": WCAG contrast ratio} letters need against what is behind them; none: no rule (LINT-CONTRAST, VK-108)
     banding: int | None = None                # longest one-level step, in pixels of a 1080-wide frame, a dark gradient may show; none: no rule (LINT-BANDING, VK-137)
+    split_attention: bool = False             # comic effects may not cover the words they mark, deadpan holds stay silent (LINT-COMIC-SPLIT-ATTENTION, VK-161)
     sound_max_offset_db: dict[str, float] = field(default_factory=dict)   # per-SFX upper offset cap in dB (e.g. room tone <= -32)
 
 
@@ -140,3 +141,4 @@ class NichePack:
     sfx_gain_db: float = 0.0
     focus_height: float = 0.5
     pacing: PacingRules = field(default_factory=PacingRules)
+    particle_presets: dict[str, dict] = field(default_factory=dict)

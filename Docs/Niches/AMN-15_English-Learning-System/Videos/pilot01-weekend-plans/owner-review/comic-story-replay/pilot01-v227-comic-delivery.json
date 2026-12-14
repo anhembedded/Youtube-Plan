@@ -1,0 +1,302 @@
+{
+  "B001": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B002": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B003": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B004": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B005": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B006a": {
+    "speaker_id": "cap",
+    "delivery": "phone"
+  },
+  "B006b": {
+    "speaker_id": "cap",
+    "delivery": "phone"
+  },
+  "B007": {
+    "speaker_id": "cap",
+    "delivery": "phone"
+  },
+  "B008": {
+    "speaker_id": "cap",
+    "delivery": "phone"
+  },
+  "B009": {
+    "speaker_id": "gemma",
+    "delivery": "phone"
+  },
+  "B010": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B011": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B012": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B013": {
+    "speaker_id": "leo",
+    "delivery": "dialogue"
+  },
+  "B014": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B015": {
+    "speaker_id": "cap",
+    "delivery": "offscreen"
+  },
+  "B016": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B017": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B018": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B019": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B020": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B021": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B022": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B023": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B024": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B025": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B026": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B027": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B028": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B029": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B030": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B031": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B032": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B033": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B034": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B035": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B036": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B037": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B038": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B039": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B040": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B041": {
+    "speaker_id": "cap",
+    "delivery": "offscreen"
+  },
+  "B042": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B043": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B044": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B045": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B046": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B047": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B048": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B049": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B050": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B051": {
+    "speaker_id": "gemma",
+    "delivery": "offscreen"
+  },
+  "B051b": {
+    "speaker_id": "gemma",
+    "delivery": "offscreen"
+  },
+  "B052": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B053": {
+    "speaker_id": "gemma",
+    "delivery": "offscreen"
+  },
+  "B054": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B055": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B056": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B057": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B058": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B059": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B060": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B061": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B062": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B063": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B064": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B065": {
+    "speaker_id": "gemma",
+    "delivery": "self-talk"
+  },
+  "B066": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B067": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B068": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B069": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B070": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B071": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  },
+  "B072": {
+    "speaker_id": "gemma",
+    "delivery": "dialogue"
+  },
+  "B073": {
+    "speaker_id": "cap",
+    "delivery": "dialogue"
+  }
+}

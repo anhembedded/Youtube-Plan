@@ -1,6 +1,7 @@
 """Wires the cache of rendered scenes into a build: the store, the fingerprinter and the salt that every key carries (VK-147, VK-148, D-205 section 3.1)."""
 from __future__ import annotations
 
+import argparse
 import importlib
 import platform
 import subprocess
@@ -11,9 +12,26 @@ from vidkit.media import Ffv1SegmentStore, LocalFileFingerprintReader
 from vidkit.render import CachedSceneRenderer, MonotonicStopwatch, RangeFrameSource, SceneRenderer
 from vidkit.scene import ReflectiveFingerprinter
 
-__all__ = ["cached_renderer", "scene_cache_folder", "scene_cache_salt", "with_scene_cache"]
+from .source_digest import source_digest
+
+__all__ = ["cached_renderer", "positive_gb", "scene_cache_folder", "scene_cache_salt", "with_scene_cache"]
 
 LIBRARIES = ("PIL", "numpy", "cv2")
+
+
+def positive_gb(text: str) -> float:
+    """`--scene-cache-gb` value: a number of GiB above 0 (0 would empty the cache after every build, a negative number meant no limit by accident).
+
+    >>> positive_gb("2.5")
+    2.5
+    """
+    try:
+        value = float(text)
+    except ValueError:
+        value = 0.0
+    if not value > 0:
+        raise argparse.ArgumentTypeError(f"{text!r} is not a size in GiB above 0; write for example 8")
+    return value
 
 
 def scene_cache_folder(project_folder: Path) -> Path:
@@ -66,7 +84,8 @@ def scene_cache_salt(ctx: Ctx, quality: str, sampler: str, blender: str) -> str:
     theme = ReflectiveFingerprinter(file_reader=reader).fingerprint((ctx.theme, [] if ctx.fonts is None else _font_files(ctx)))
     text = type(ctx.text).__name__ if ctx.text is not None else "-"
     warper = type(ctx.warper).__name__ if ctx.warper is not None else "-"
-    return "|".join((__version__, platform.python_version(), _library_versions(), _ffmpeg_version(), quality, f"{sampler}/{blender}/{text}/{warper}", theme))
+    code = source_digest(Path(__file__).resolve().parents[2])        # the class code of every layer: `__version__` is a constant and says nothing about an edit
+    return "|".join((__version__, code, platform.python_version(), _library_versions(), _ffmpeg_version(), quality, f"{sampler}/{blender}/{text}/{warper}", theme))
 
 
 def cached_renderer(inner: SceneRenderer, folder: Path, salt: str, max_gb: float, verify: bool, stopwatch) -> SceneRenderer:
@@ -95,4 +114,7 @@ def with_scene_cache(options, ctx: Ctx, renderer: SceneRenderer, reporter) -> Sc
     if not asked:
         return renderer
     salt = scene_cache_salt(ctx, options.quality, type(make_sampler(options.accel, quality=options.quality)).__name__, type(make_blender(options.accel)).__name__)
-    return cached_renderer(renderer, folder, salt, options.scene_cache_gb, options.verify_scene_cache, MonotonicStopwatch())
+    cached = cached_renderer(renderer, folder, salt, options.scene_cache_gb, options.verify_scene_cache, MonotonicStopwatch())
+    if cached is renderer:
+        reporter.info("scene cache: asked for, but this renderer cannot draw runs of frames, so the build runs without it")
+    return cached

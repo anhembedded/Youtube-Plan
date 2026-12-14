@@ -13,7 +13,8 @@ from vidkit.audio import MarkdownScriptVoiceReader, SrtReader, WordSceneAligner
 from vidkit.core import FocusCropPlanner, PaddedLanczosSampler, PillowFrameBlender, PlannedCameraFactory, SmoothStep, VidkitError
 from vidkit.fx import FootageLayer
 from vidkit.media import ContentAddressedMotionCache, FfmpegFootageSource
-from vidkit.project import LintSettings, MapPolicy, NichePack, PolicyMapChecker, ProjectVideoBuilder
+from tests.fakes.scene_file_builder import SceneFileVideoBuilder as ProjectVideoBuilder
+from vidkit.project import LintSettings, MapPolicy, NichePack, PolicyMapChecker
 from vidkit.project.impl.layer_factories import standard_layer_registry
 from vidkit.project.impl.transition_factories import standard_transition_registry
 from vidkit.scene import CumulativeBoundary

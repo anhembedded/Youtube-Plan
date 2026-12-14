@@ -1,0 +1,454 @@
+{
+  "schema": "timeline/1",
+  "comment": "Owner lineup art direction review. New Gemma sprites with existing blocking, café, Cap, CTA and sound.",
+  "pictures": {
+    "cafe": {
+      "file": "../../assets/images/signature-outro/VA-800_outro-cafe-clean.png"
+    },
+    "end": {
+      "file": "../../assets/images/signature-outro/VA-814_outro-end-pinned-comment.jpg"
+    },
+    "gem-0": {
+      "file": "../../assets/images/signature-outro/VA-817_gemma-lineup-realizes.png"
+    },
+    "gem-1": {
+      "file": "../../assets/images/signature-outro/VA-818_gemma-lineup-excited.png"
+    },
+    "gem-2": {
+      "file": "../../assets/images/signature-outro/VA-821_gemma-lineup-proud.png"
+    },
+    "gem-3": {
+      "file": "../../assets/images/signature-outro/VA-822_gemma-lineup-waves.png"
+    },
+    "gem-4": {
+      "file": "../../assets/images/signature-outro/VA-819_gemma-lineup-book-speaking.png"
+    },
+    "gem-5": {
+      "file": "../../assets/images/signature-outro/VA-820_gemma-lineup-amused-listening.png"
+    },
+    "cap-0": {
+      "file": "../../assets/images/signature-outro/VA-810_cap-outro-listening.png"
+    },
+    "cap-1": {
+      "file": "../../assets/images/signature-outro/VA-811_cap-outro-deadpan.png"
+    },
+    "cap-2": {
+      "file": "../../assets/images/signature-outro/VA-812_cap-outro-restrained-smile.png"
+    },
+    "cap-3": {
+      "file": "../../assets/images/signature-outro/VA-813_cap-outro-toast.png"
+    },
+    "booklet": {
+      "file": "../../assets/images/signature-outro/VA-815_outro-booklet-reveal.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "cafe-stage",
+          "picture": "cafe",
+          "duration": 14.8
+        },
+        {
+          "id": "end-screen",
+          "picture": "end",
+          "duration": 12,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.37
+          }
+        }
+      ]
+    },
+    {
+      "name": "nonverbal-gemma",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "Gemma-existing-chuckle",
+          "audio": "../../assets/audio/lines/T25_gemma_end_laugh.mp3",
+          "start": 10.75,
+          "gain_db": -5,
+          "subtitle": true,
+          "comment": "Existing Jessica laugh, no new spoken words.",
+          "text": "[Gemma chuckles]"
+        }
+      ]
+    },
+    {
+      "name": "gemma",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "Gemma-realizes",
+          "start": 0,
+          "end": 1.23,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-0",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 0,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.83,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 1.17,
+                "y": 18,
+                "ease": "smooth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Gemma-hops",
+          "start": 1.23,
+          "end": 1.62,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-1",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 0,
+                "y": -38,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.16,
+                "y": -127,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.38,
+                "y": -31,
+                "ease": "smooth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Gemma-lands",
+          "start": 1.62,
+          "end": 1.94,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-1",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 0,
+                "y": -21,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.105,
+                "y": 21,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.31,
+                "y": 0,
+                "ease": "smooth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Gemma-shows-notebook",
+          "start": 1.94,
+          "end": 6.46,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-4",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 0,
+                "y": 12,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.27,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 4.45,
+                "y": 0,
+                "ease": "smooth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Gemma-listens-proudly",
+          "start": 6.46,
+          "end": 8.24,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-5",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Gemma-proud-reply",
+          "start": 8.24,
+          "end": 9.52,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-4",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Gemma-punchline",
+          "start": 9.52,
+          "end": 10.88,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-2",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Gemma-winks-and-waves",
+          "start": 10.88,
+          "end": 14.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-3",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 0,
+                "y": 8,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.24,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 3.8,
+                "y": 0,
+                "ease": "smooth"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "Cap-listens",
+          "start": 0,
+          "end": 6.46,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "cap-0",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Cap-deadpan",
+          "start": 6.46,
+          "end": 8.24,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "cap-1",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Cap-small-smile",
+          "start": 8.24,
+          "end": 13.46,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "cap-2",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Cap-cup-toast",
+          "start": 13.46,
+          "end": 14.8,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "cap-3",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 0,
+                "y": 4,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.28,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 1.24,
+                "y": 0,
+                "ease": "smooth"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "notebook",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "show-booklet-cover",
+          "start": 2.16,
+          "end": 6.42,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "booklet",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 0,
+                "y": 56,
+                "opacity": 0,
+                "ease": "out_cubic"
+              },
+              {
+                "t": 0.24,
+                "y": -9,
+                "opacity": 1,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.37,
+                "y": 0,
+                "opacity": 1
+              },
+              {
+                "t": 4.05,
+                "y": 0,
+                "opacity": 1
+              },
+              {
+                "t": 4.25,
+                "y": 18,
+                "opacity": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "outro-foley",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "quiet-cafe",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
+          "start": 0,
+          "duration": 14.8,
+          "gain_db": -24,
+          "fade_out": 0.24,
+          "fade_in": 0.18
+        },
+        {
+          "id": "jacket-hop",
+          "sound": "../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
+          "start": 1.22,
+          "duration": 0.38,
+          "gain_db": -13,
+          "fade_out": 0.12
+        },
+        {
+          "id": "fabric-settle",
+          "sound": "../../assets/audio/sfx/VA-126_opening-bag-strap.mp3",
+          "start": 1.66,
+          "duration": 0.36,
+          "gain_db": -17,
+          "fade_out": 0.12
+        },
+        {
+          "id": "paper-reveal",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-28_paper-rustle.mp3",
+          "start": 1.97,
+          "duration": 0.42,
+          "gain_db": -13,
+          "fade_out": 0.12
+        },
+        {
+          "id": "paper-sparkle",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-02_chime-spotlight.mp3",
+          "start": 2.15,
+          "duration": 0.34,
+          "gain_db": -22,
+          "fade_out": 0.12
+        }
+      ]
+    },
+    {
+      "name": "outro-score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "warm-pickup",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": 0.33,
+          "end": 6.44,
+          "below_voice_db": 26,
+          "fade_in": 0.24,
+          "fade_out": 0.6
+        },
+        {
+          "id": "warm-return",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": 8.26,
+          "end": 10.88,
+          "below_voice_db": 27,
+          "fade_in": 0.24,
+          "fade_out": 0.37
+        },
+        {
+          "id": "farewell-jingle",
+          "sound": "../../assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3",
+          "start": 10.88,
+          "end": 26.8,
+          "below_voice_db": 26,
+          "fade_in": 0.24,
+          "fade_out": 1.25
+        }
+      ]
+    }
+  ]
+}

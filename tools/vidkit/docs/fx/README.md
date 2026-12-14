@@ -87,3 +87,23 @@ Xác định mục đích của bản đồ trước khi chọn FX. Dùng đặc
 Luật toàn vẹn lịch sử: toạ độ và chữ của hải đồ lịch sử không bị đổi; `night` và `dim` chỉ đổi màu, `crop` và `cover` là lựa chọn của chủ kênh cho từng ảnh; bản đồ sơ đồ vẫn ghi `Schematic`; kính chiến thuật không bao giờ phủ lên hải đồ có nhãn in.
 
 Demo: một khung cho mỗi mục trong [demos/map_gaps](../../demos/map_gaps) (`render_map_gaps.py` dựng lại). Ảnh vàng của hai bản đồ mẫu không đổi: các lỗi so khớp ảnh vàng trên máy này có từ trước thay đổi (kiểm bằng bản HEAD, phông và Pillow của máy).
+
+## 5. Tên dùng trong `fx` và các lớp không có mã `FX-nn`
+`"fx"` của một lớp nhận tên hay mã (VK-149); bảng tên nằm ở `vidkit/project/models/fx_names.py`. Tên của 29 hiệu ứng có mã: `FX-01` micro-push; `FX-02` pan-and-tilt-reveal; `FX-03` spotlight; `FX-04` scale-bracket; `FX-05` loupe-inset; `FX-06` split-compare; `FX-07` info-card; `FX-08` map-journey; `FX-09` question-card; `FX-10` two-layer-card; `FX-11` crossfade; `FX-12` soft-open; `FX-13` wipe; `FX-14` subtitles; `FX-15` timeline; `FX-16` detail-grid; `FX-17` footage-clip; `FX-18` moving-tracks; `FX-19` source-tag; `FX-20` dateline; `FX-21` end-card; `FX-22` object-caption; `FX-23` mini-map; `FX-24` document-highlight; `FX-25` artillery-flash; `FX-26` night-grade; `FX-27` sonar-rings; `FX-28` cell-grid; `FX-29` editorial-title.
+
+Các lớp không có mã `FX-nn` (khóa của từng lớp ở [KEYS.md](KEYS.md)):
+
+| Tên | Việc | Yêu cầu |
+| :--- | :--- | :--- |
+| `adjust` | lớp điều chỉnh màu: `brightness`, `contrast`, `saturation`, `blur`, `tint`, `tint_amount`, `strength` (`look` tên chỉ khi gói khai `looks`), trong một `span` | VK-129 |
+| `effect` | hiệu ứng ánh sáng và chất liệu (`film-grain`, `glow`, vignette...) trên các lớp bên dưới | VK-132, VK-137 |
+| `particles` | hạt bụi, tàn lửa, tuyết, mưa theo `preset`, `count`, `seed`, `region` | VK-133 |
+| `warp` | biến dạng lưới: `bend` hoặc `wave` | VK-136 |
+| `group` | nhóm lớp con dùng chung `enter`, `exit`, `keys` | VK-142 |
+| `null` | lớp không vẽ, dùng làm cha (`parent`) hay gắn vật bám `track` | VK-143 |
+| `comic-panel` | khung truyện đa giác (`kind`: `inset`, `diagonal_split`, ...) với `placement`, `focal`, `zoom`, `enter_*`, `exit_*`, `split_keys` | VK-156, VK-175, VK-176 |
+| `comic-motion` | ảnh nền khung truyện với chuyển động nhẹ `motion_kind`: `static` (cũng dùng cho tấm tiền cảnh có alpha), `breath`, `bob`, `slide_in`, `parallax` | VK-156, VK-157 |
+| `comic-bubble` | bóng thoại: 6 kiểu vẽ vector và kiểu `extracted_overlay` dùng PNG giấy | VK-158 |
+| `comic-sfx` | chữ tượng thanh (`text`, `anchor_ratio`, `tilt_deg`, `scale`, `burst_style`) | VK-158 |
+| `comic-manpu` | biểu tượng cảm xúc manga (ví dụ `sweat`) neo theo đầu nhân vật, đơn vị `U` | VK-159 |
+| `comic-fx` | nét hiệu ứng `kind`: `speed_lines`, `radial_focus_lines`, `gloom_lines`, `directional_lines`, `impact_burst`, `impact_frame`, `color_shift`, `deadpan_hold` | VK-159, VK-171 |

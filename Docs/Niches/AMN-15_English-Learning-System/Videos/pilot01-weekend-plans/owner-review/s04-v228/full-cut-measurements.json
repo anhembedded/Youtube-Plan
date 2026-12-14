@@ -1,0 +1,16 @@
+{
+  "sha256": "1b0dbab0266dacff39172612d3301c9055f90416b176aef2f0367d94b710ff54",
+  "video_frames": 7090,
+  "duration_seconds": 709.0,
+  "bytes": 47019187,
+  "audio_sha256_equal_to_v227": "dfd2d38b4ef9dc5a0fac8608582448047eb80fed28bbd6a142bfed63b1a1c1c1",
+  "comic_patch_seconds": [
+    58,
+    76
+  ],
+  "replay_patch_seconds": [
+    481.1,
+    499.1
+  ],
+  "chapters": 7
+}

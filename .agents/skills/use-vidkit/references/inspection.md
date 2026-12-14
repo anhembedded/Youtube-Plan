@@ -14,10 +14,10 @@ Four rules run in `video-build --lint-only`:
 - `LINT-SUBJECT`: declare the main subject of a picture in `subjects` of the scene file (pixels of the source picture after the crop, not of the frame: do not paste a `--info` box here); text may not cover it.
 - `LINT-SAFE-AREA` and `LINT-CONTRAST`: only when the niche pack has `lint.safe_area` or `lint.contrast`.
 - `LINT-GLYPH`: always on; a character no font has. It cannot see a character missing only from the face a layer really uses, so still look at the frame with `--info`.
-Each finding has a `fix` and, when the layer was written in a scene file, the `pointer` of the entry to edit (a `LINT-GLYPH` finding for text inside `motions` has none).
+Each finding has a `fix` and, when the layer has one, the `pointer` of the entry to edit (a timeline layer has none yet) (a `LINT-GLYPH` finding for text inside `motions` has none).
 
-## Before and after an edit: `--compare` (VK-109)
-`video-frame <project> --scene SC-n --compare <scenes copy> --json` draws the copy (left, `old`) and the project's own file (right, `new`) for the same seconds in one sheet of two columns, with `diff` `{mean, changed}` per second (0 and 0 where nothing changed). It shows at once that a change hit the intended seconds and nothing else. An old version from Git: `git show <commit>:<path>/scenes.json > old.json`, or `git worktree add` for a project split with `include`.
+## Before and after an edit
+`--compare` was removed with the `scenes.json` path (D-213). Render the same seconds before and after with `video-frame <project> --at ...` (the second run into another `--out` folder) and put the two frames side by side by eye; a diff of two `timeline.json` is a later job (SPEC, "Gỡ đường `scenes.json`").
 
 ## Sound without listening: `video-sound` (VK-110)
 `python3 -m vidkit video-sound <project>` draws no video. The table gives each scene's loudness and peak, the voice and music levels and their difference, the silences and the cues, and warns with `SOUND-UNDER` (music too close to the voice) and `SOUND-SILENCE` (a gap in speech). It is how a person who cannot listen checks the sound; it does not replace `VO-1`, the human listen for the voice.

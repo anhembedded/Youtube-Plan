@@ -36,7 +36,7 @@ class TestVk142GroupIntegration(unittest.TestCase):
     def test_vk142_a_group_with_an_adjust_exports_a_clear_background(self):
         """VK-142: `--alpha png` of a scene whose only layer is a group with an adjust keeps the corner fully transparent (before, the adjust turned it black)."""
         with tempfile.TemporaryDirectory() as tmp:
-            root = write_project(Path(tmp) / "VP-999_i", {"scenes": [{"name": "SC-1", "source": "Test", "layers": [{"fx": "group", "layers": [{"fx": "adjust", "brightness": 0.5}]}]}]})
+            root = write_project(Path(tmp) / "VP-999_i", {"scenes": [{"name": "SC-1", "source": "Test", "base": False, "layers": [{"fx": "group", "layers": [{"fx": "adjust", "brightness": 0.5}]}]}]})
             out = Path(tmp) / "out"
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):

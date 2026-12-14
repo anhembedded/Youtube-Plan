@@ -23,7 +23,7 @@ SAMPLE_PROJECT = Path("Docs") / "Niches" / "DEMO_Sample" / "Videos" / "hello-obj
 
 
 class TestJsonOutput(unittest.TestCase):
-    """Verify the schema-1 JSON envelope and `--json` wiring for `video-check` and `video-new`."""
+    """Verify the schema-1 JSON envelope and `--json` wiring for `video-check`."""
 
     def test_envelope_has_every_field_and_status_rules(self):
         """VK-100: `JsonReporter.envelope` computes `ok`, `flag` (row/finding/exit_code) and `error`."""
@@ -89,32 +89,7 @@ class TestJsonOutput(unittest.TestCase):
             self.assertEqual(data["vidkit"], 1)
             self.assertEqual(data["command"], "video-check")
             self.assertEqual(data["exit_code"], text_run.returncode)
-            self.assertGreaterEqual(len(data["findings"]), 1)
-            self.assertEqual(data["status"], "flag")
-
-    def test_video_new_json_lists_outputs_and_errors(self):
-        """VK-100: `video-new --json` records `project` outputs on success and `error` with `fix` on failure."""
-        with tempfile.TemporaryDirectory() as tmp:
-            root = Path(tmp)
-            niche = root / "Docs" / "Niches" / "AMN-99_Test"
-            video = niche / "Videos" / "topic-2026"
-            video.mkdir(parents=True)
-            (niche / "Videos" / "README.md").write_text("# Videos\n\n| Id | Folder |\n| :--- | :--- |\n", encoding="utf-8")
-            env = dict(os.environ, PYTHONPATH=str(KIT))
-
-            ok_run = subprocess.run([sys.executable, "-m", "vidkit", "video-new", str(video), "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
-            self.assertEqual(ok_run.returncode, 0, ok_run.stderr)
-            ok_data = json.loads(ok_run.stdout)
-            self.assertEqual(ok_data["status"], "ok")
-            self.assertGreaterEqual(len(ok_data["outputs"]), 3)
-            self.assertTrue(all(o["kind"] == "project" for o in ok_data["outputs"]))
-
-            bad_run = subprocess.run([sys.executable, "-m", "vidkit", "video-new", str(video), "--size", "bad", "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
-            self.assertEqual(bad_run.returncode, 1)
-            bad_data = json.loads(bad_run.stdout)
-            self.assertEqual(bad_data["status"], "error")
-            self.assertTrue(bad_data["error"]["message"])
-            self.assertTrue(bad_data["error"]["fix"])
+            self.assertEqual((data["findings"], data["status"]), ([], "ok"))
 
     def _prepare_sample(self, tmp: str) -> tuple[Path, str, dict[str, str]]:
         root = Path(tmp) / "sample"
@@ -122,11 +97,10 @@ class TestJsonOutput(unittest.TestCase):
         env = dict(os.environ, PYTHONPATH=str(KIT))
         subprocess.run([sys.executable, str(root / "prepare.py")], check=True, env=env, capture_output=True)
         project = str(root / SAMPLE_PROJECT)
-        subprocess.run([sys.executable, "-m", "vidkit", "video-subtitles", project, "--repo", str(root)], check=True, env=env, capture_output=True)
         return root, project, env
 
     def test_video_build_lint_only_json_lists_findings_and_errors(self):
-        """VK-100: `video-build --lint-only --json` emits findings, and `status == 'error'` on broken scenes.json."""
+        """VK-100: `video-build --lint-only --json` emits findings, and `status == 'error'` on a broken timeline.json."""
         with tempfile.TemporaryDirectory() as tmp:
             root, project, env = self._prepare_sample(tmp)
             ok_run = subprocess.run([sys.executable, "-m", "vidkit", "video-build", project, "--lint-only", "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
@@ -134,7 +108,7 @@ class TestJsonOutput(unittest.TestCase):
             ok_data = json.loads(ok_run.stdout)
             self.assertEqual(ok_data["command"], "video-build")
             self.assertIn(ok_data["status"], ("ok", "flag"))
-            scenes = Path(project) / "scenes.json"
+            scenes = Path(project) / "timeline.json"
             scenes.write_text(scenes.read_text(encoding="utf-8").rstrip()[:-1], encoding="utf-8")
             bad_run = subprocess.run([sys.executable, "-m", "vidkit", "video-build", project, "--lint-only", "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
             self.assertEqual(bad_run.returncode, 1)
@@ -185,16 +159,6 @@ class TestJsonOutput(unittest.TestCase):
             self.assertEqual(data["command"], "video-frame")
             self.assertEqual([o["kind"] for o in data["outputs"]], ["frame", "frame"])
 
-    def test_video_pacing_json_records_flags(self):
-        """VK-100: `video-pacing --json` emits a valid JSON envelope."""
-        with tempfile.TemporaryDirectory() as tmp:
-            root, project, env = self._prepare_sample(tmp)
-            run = subprocess.run([sys.executable, "-m", "vidkit", "video-pacing", project, "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
-            self.assertIn(run.returncode, (0, 1))
-            data = json.loads(run.stdout)
-            self.assertEqual(data["command"], "video-pacing")
-            self.assertIsInstance(data["findings"], list)
-
     def test_video_review_json_has_rows_and_sheets(self):
         """VK-100: `video-review --json` records `rows` and `sheet` outputs."""
         with tempfile.TemporaryDirectory() as tmp:
@@ -222,17 +186,6 @@ class TestJsonOutput(unittest.TestCase):
             data = json.loads(run.stdout)
             self.assertEqual(data["command"], "video-cutout")
             self.assertTrue(data["status"] == "error" or any(f["code"] == "CUTOUT-SKIPPED" for f in data["findings"]))
-
-    def test_video_subtitles_json_lists_outputs_and_notes(self):
-        """VK-100: `video-subtitles --force --json` records `subtitles` output."""
-        with tempfile.TemporaryDirectory() as tmp:
-            root, project, env = self._prepare_sample(tmp)
-            run = subprocess.run([sys.executable, "-m", "vidkit", "video-subtitles", project, "--force", "--accept", "--repo", str(root), "--json"], env=env, capture_output=True, text=True)
-            self.assertEqual(run.returncode, 0, run.stderr)
-            data = json.loads(run.stdout)
-            self.assertEqual(data["command"], "video-subtitles")
-            self.assertTrue(any(o["kind"] == "subtitles" for o in data["outputs"]))
-
 
 class TestRecordData(unittest.TestCase):
     """VK-106 (D-191 3.2a): `record_data` adds keys to the envelope and `pointer` rides on findings."""

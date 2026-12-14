@@ -1,0 +1,454 @@
+SOURCE: Defense Intelligence Agency (DIA) / U.S. Army FSTC, DST-1110H-394-76 (Eurasian Communist Countries)
+LICENSE: Public Domain (U.S. Federal Government Work, Approved for Public Release)
+NOTE: Verified general, identification, and non-operational technical data excerpts (< 50 MiB D-028 compliant).
+
+=== [DST-394 PDF p.107] ===
+ST-H B-07-03-74
+Original
+Section II. SUBMACHINEGUNS
+A. THE 7.62-MM MODEL 1941 SUBMACHINEGUN (PPSh-41)
+55. General
+a. The Model 1941 or PPSh-41 submachinegun (fig 33)
+was produced in enormous numbers by the Soviet Union during
+World War II and, after the war, was distributed to many nations
+in the form of Soviet military assistance. Although obsolete in the
+Warsaw Pact countries, the PPSh-41 is still used by many other
+Communist countries and has been manufactured in Hungary,
+Iran, North Korea, and the People’s Republic of China. The native
+designations of these weapons are: the Hungarian 48M
+submachinegun; the North Korean Type 49 submachinegun; the
+PRC Type 50 submachinegun. The national origin of these
+weapons can usually be determined by the receiver markings. If
+these markings are obscured, the rear sight offers a major clue.
+Soviet and iranian PPSh-41’s and Hungarian 48M’s have V-notched
+rear sights; the North Korean Type 49 and the PRC Type 50 have
+aperture rear sights. Minor changes can be found in the design of
+various components, depending on the time and place of
+manufacture. Because these changes do not affect the handling or
+operation of the weapon, this manual will not cover them in
+detail. One extensively altered gun, the North Vietnamese K-50M
+submachinegun, is covered in section II, subsection C. The
+Germans, during World War II, and the Iranians, after the war,
+converted some PPSh-41’s to use the 9x19-mm Parabellum
+cartridge; these versions are now rarely found.
+b. The PPSh-41 submachinegun is a blowback-operated,
+selective-fire, drum- or box-magazine-fed weapon with a fixed
+wooden butt stock. The magazines can be either the 35-round
+box-type or the 71-round drum-type; the box magazine is
+65
+
+=== [DST-394 PDF p.108] ===
+ST-H B-07-03-74
+Original
+Figure 33. Soviet Model 1941 submachinegun (PPsh-41).
+preferred.These are simple, rugged, reliable weapons manufactured
+from heavy-gauge steel stampings with a -minimum number of
+machined parts. The barrel jacket protrudes beyond the muzzle,
+has an inclined face, and is vented at its front top and sides to
+serve as a combined muzzle brake and compensator. The front
+sight is screw adjustable for elevation zero, and can be moved from
+side to side for windage zero. All the PPSh-41 type
+submachineguns fire the 7
+.
+6
+2x25-mm pistol cartridge.
+56. Technical Data
+Technical data concerning the PPSh-4i submachinegun will be
+found in table IV.
+57. Operation
+To operate the PPSh-41 type weapons:
+a. Load a box magazine with 35 cartridges in the same
+manner as in paragraph 3a. The use of a screwdriver or similar tool
+to depress the top cartridge in the magazine before loading the
+NEIL 511332
+66
+
+=== [DST-394 PDF p.149] ===
+90. General
+Section III. ASSAULT RIFLES
+A. THE 7.62-MM KALASHNIKOV ASSAULT
+RIFLE (AK-47)
+ST-H 8-07-03-74
+Original
+a. Assault rifles are short, compact, selective-fire weapons
+that fire a cartridge intermediate in power between
+submachinegun and rifle cartridges. Assault rifles have mild recoil
+characteristics and, because of this, are capable of delivering
+effective full automatic fire at ranges up to 300 meters.
+b. The Soviet designed Kalashnikov AK-47 assault rifle (fig
+56), a gas-operated, selective fire, box magazine-fed weapon, was
+the major infantry arm for most Eurasian Communist countries.
+The Warsaw Pact Armies, however, have generally replaced the
+AK-47 with the similar, but improved, AKM assault rifle (sec III,
+subsec B). The AK-47 remains in wide use in Asia and is still used
+as a substitute standard weapon in most Warsaw Pact Armies.
+Large numbers of these weapons have also been passed to other
+Figure 56. Typical AK-47 (Hungarian).
+105
+
+=== [DST-394 PDF p.150] ===
+ST-H B-07-03-74
+Original
+nations as military aid, and some have been supplied to insurgent
+groups. In addition to the Soviet Union, the People’s Republic of
+China, East Germany, Poland, Bulgaria, Romania, North Korea,
+Hungary, and Yugoslavia have manufactured AK-47’s. Finland
+produces a modified AK-47. The selector markings on the right
+side of the receiver provide a ready means of identifying the
+country of origin; refer to figure 57 for these markings.
+Upper or Lower or Native Name
+Full Auto Semi Auto producer or
+Symbol Symbol Remarks
+AR OA Soviet AK—47, A104 and AKMS
+AR EA Bulgaria AK—47 and ARM
+C P Poland PMK, PMK-DGN, KbK AK
+0 E B. Germany MPK, MP1I<mS — Rifles do not
+have cleaning rods MPiKN
+and MPIKMS have cleaning rods
+FA FF Romania Has “S” at top for safe
+position
+— Communist China Early Production
+L D Communist China Type 56 and 56—1 Assault
+Rifle (Late Production)
+00 1 Hungary
+Finland RYNNAKOKIVAARI — applies to
+M60 and P162
+North Korea Types 58 and 68 Assault
+Rifle
+K J Yugoslavia M64 series — has U at top
+for safe position
+30 1 Czechoslovakia P158 Assault Rifle
+Nag. 511356
+Figure 57. Assault rifle selector markings.
+c. The AK-47 is produced in two different basic
+models—one with a conventional, fixed wooden butt stock (fig 56)
+and the other with a folding, metal shoulder stock (fig 58). There
+also are early and late production variations of the Soviet model.
+The earliest models have a stamped sheet metal receiver, without
+the magazine guide dimples of the later stamped receiver AKM
+(para 97), but with two prominent rivet heads (fig 59). Few parts
+106
+
+=== [DST-394 PDF p.152] ===
+ST-H B-07-03-74
+0 riginal
+of this version are interchangeable with later models. The next
+earliest model has a built-up, machined receiver and is identified
+by the angular shape of the rear of the receiver, whereas the latest
+models have a straight rear end to the receiver (fig 60). The PRC
+Type 56 is identical to the late Soviet version; however, late
+production Type 56’s now have a permanently attached folding
+spike bayonet (fig 61). The PRC Type 56-1 assault rifle (fig 62) is
+similar to the Soviet folding stock model but has prominent rivets
+in the stock arms. The Polish PMK is similar to the Soviet AK-47,
+but the PMK-DGN-60 (fig 63), for launching grenades, has a
+2O-mm diameter LON-1 grenade launcher threaded onto the
+108
+Figure 60. Differences between late (top) and
+early model Soviet AK-47’s.
+a
+
+=== [DST-394 PDF p.153] ===
+Figure 62. PRC Type 56-1 assault rifle.
+STHB-O7-03-14
+Original
+Figure 61. Late model PRC Type 56 assault rifle.
+109
+
+=== [DST-394 PDF p.157] ===
+December 1976 DST-1 1 1OH-394-76
+~,°.‘ LIRE RL\R ~Lu1——r— j
+—
+East German AK-47’s (fig 58) do not have cleaning rods under the
+barrel or a recess in the butt for the cleaning tools. Except for
+these specific changes and the selector markings, the Eurasian
+AK-47’s are all similar.
+d. All AK-47 type assault rifles fire the 7.62x39-mm M43
+cartridge; refer to section VI. Whenever possible, cartridges made
+by the same country that produced the rifle should be used; this,
+however, is not mandatory.
+91. Technical Data
+Technical data concerning the AK-47 assault rifle will be found in
+table VI.
+Figure 64. Yugoslav M64B assault rifle.
+4
+Figure 65. Finnish M60 assault rifle.
+111
+
+=== [DST-394 PDF p.210] ===
+ST—111OH—394—76--CHG 2
+August 1983
+Table VI. Assault Rifle Technical Data
+(Data, unless otherwise stated, apply to
+both wooden and folding stock versions.)
+A -
+- Modernized
+Kalashnikov Kalashnikov Vzor 58 AK—74
+AK—47 AKM
+1
+Vz58P2
+AK—74
+7.62 7.62 7.62 5.45
+870 880 845 930
+(kg) 4.3 3.14 3.1 3.05
+(mm) 415 415 390 415
+capacity (rd) 30 30 30 30
+Gas Gas Gas Gas
+feature Rotating Rotating Swinging Rotating
+bolt bolt wedge bolt
+Selective Selective Selective Selective
+(mIs) 710 715 700 890
+range, semi— 300 300 300 400—500
+(m)
+range, full 200 200 200 250—300
+(a)
+semi— 40 40 40 40
+(rd/mm)
+full 100 100 80 to 100 100
+(rd/mm)
+cyclic 600 600 820 600
+include Hungarian AND.
+stock version is MS8V; all other data are identical.
+I
+152
+
+=== [DST-394 PDF p.211] ===
+Section IV. RIFLES
+ST-H B-O7-03-14
+Original
+111. General
+A. THE 1.62-MM SIMONOV SEMIAUTOMATIC
+CARBINE (SKS)
+The Soviet-designed Simonov semiautomatic carbine (fig 97), a
+gas-operated, integral box magazine-fed weapon equipped with a
+folding blade bayonet, is now obsolete in the Soviet Army, but is
+used by most of the other Eurasian Communist countries. This
+weapon has been manufactured in East Germany as the
+Karabiner-S (fig 98), in the People’s Republic of China as the Type
+56 semiautomatic carbine, in North Korea as the Type 63 carbine,
+and in Yugoslavia as the M59/66 rifle. The country of origin can
+be determined by the markings. The Soviet and East German
+weapons usually carry the year of manufacture and the serial
+number on the front left of the receiver; the PRC weapons have
+the symbol ~1i* ~ (Type 56) located there, and the late
+PRC Type 56 has a spike bayonet. The North Korean weapons
+have “63” stamped into the receiver cover. The East German
+version has a hole through the stock for attaching the lower end of
+the sling; the others all have sling swivels. The Yugoslav M59/66
+(fig 99) has a prominent spigot-type grenade launcher permanently
+attached to the muzzle and a folding grenade launching sight (fig
+100) at the rear ofthe launcher.
+gEc.5113g6
+SAFETY
+Figure 97. Soviet Simonov semiautomatic carbine (SKS).
+OPERATING HANDLE /
+153
+
+=== [DST-394 PDF p.212] ===
+ST-H 8-07-03-74
+Original
+112. Technical Data
+Technical data concerning the SKS carbine will be found in table
+VIII.
+154
+1’
+Figure 98. East German Karabiner-S.
+Figure 99. Yugoslav M59/66 rifle.
+Figure 100. M59/66 gas cutoff.
+
+=== [DST-394 PDF p.316] ===
+~-HB-07-03-14
+iginal
+c. The RP-46 carries it sectional cleaning rod on the bipod.
+~ressin on the small crosspin at the top of the bipod leg and slide
+he sleeve up. The rod sections can now be removed and screwed
+ogether.
+~79.General
+E. THE 7.62-MM DEGTVAREV SQUAD LIGHT
+MACHINEGUN (RPD)
+U -
+a. The Degtyarev-designed Soviet RPD squad light
+nachinegun (fig 146) now obsolete in the Soviet Army, is still
+250 4_ -
+Figure 145. Degtyarev drum carrier.
+
+=== [DST-394 PDF p.318] ===
+receiver to accept a nonreciprocating
+operating handle. This latter type may
+have a handle that folds upward like
+the later model RPD’s, or one that
+folds forward.
+As for second version, but has dust
+covers on feed mechanism and has
+folding nonreciprocating operating
+handle (figs 148 and 150).
+F--H 8-07-03-74
+riginal
+Figure 147. First and second model RPD gas cylinders.
+(3) Third version:
+(also PRC
+Type 56)
+4
+252
+
+=== [DST-394 PDF p.320] ===
+SI-H B-07-03-74
+Original
+Figure 149. Soviet RPDM.
+Figure 150. PRC Type 56 light machinegun.
+254
+
+=== [DST-394 PDF p.116] ===
+ST-H B-O1-03.74
+Original
+13. THE 7.62-MM MODEL 1943 SUBMACHINEGUN (PPS-43)
+61. General
+a. The Model 1943 submachinegun (fig 38) was produced
+during World War 11 by the Soviet Union, primarily for
+parachutists who found the fixed-stock PPSh 41 too unwieldy for
+airborne operations. The PPS-43, now obsolete in the Soviet
+OPERATING HANDLE
+/
+I
+Figure 38. Soviet Model 1943 submachinegun (PPS-43).
+Army, is still used by many Eurasian Communist countries and has
+been manufactured in Poland as the Model 43/52 submachinegun
+and in the People’s Republic of China as the Type 43 Copy
+submachinegun; this latter weapon has often been erroneously
+referred to as the Type 54 submachinegun. Except for markings,
+the Soviet and the PRC guns are identical; the PolishModel 43/52
+is readily recognizable by its lengthened receiver and its fixed
+wooden butt (fig 39).
+b. All versions of the PPS-43 submachineguns are
+blowback-operated, automatic, box magazine-fed weapons and
+(except for the Polish Model 43/52) have folding metal butt
+stocks. These weapons have a low cyclic rate of fire and, although
+STOCK RELEASE
+/
+a
+74
+
+=== [DST-394 PDF p.117] ===
+DST—111OH—394—76—CHG 2
+1 August 1983
+they are fully automatic, single shots can be fired
+by skillful trigger manipulation. The weapons are
+constructed almost entirely from steel stampings
+and have very few machined parts. A sheet metal
+muzzle brake—compensator is attached to the front
+of the barrel jacket to stabilize the gun during
+bursts of fire. The 35—round box magazines are
+peculiar to the PPS—43 and cannot be interchanged
+with the magazines for the PPSh—41. The PPS—43,
+Model 43/52, and Type 43 Copy submachines all fire
+the 7.62x25—mm pistol cartridge (sec VI).
+62. Technical Data
+Technical data concerning the PPS—43 submachinegun
+will be found in table III.
+63. Operation
+To operate the PPS—43 type weapons:
+a. Load a magazine with 35 cartridges in the
+same manner as described in paragraph 3a.
+b. While the gun can be fired with the stock
+folded, best results are obtained by using the
+stock to brace the weapon.
+Figure 39. Polish Model 43/52 submachinegun.
+75
+
+=== [DST-394 PDF p.123] ===
+(1) Sling
+DST—l1l0II--394—76—CHG 2
+1 August 1983
+(2) Two—section T—handled cleaning rod.
+(3) Standard Soviet pattern two compart￾ment oil and cleaning solvent container.
+67. General
+C. THE 7.62—MM K—SO MODIFIED
+SUBMACHINEGUN (K—50M)
+a. The K—50 Modified submachinegun (fig 42)
+is an extensively altered PRC type 50 subumachinegun
+(itself a copy of the Soviet PPSh—41) that is used
+by the Viet Cong in Vietnam. The most obvious
+changes are the sliding metal butt tock, the short
+barrel jacket that eliminates the original muzzle
+brake—compensator, and the wooden pistol grip. The
+lower receiver has also been reshaped.
+b. The K—SO Modified submachinegun is a
+blowback—operated, selective fire, box magazine—fed
+weapon equipped with a telescoping metal butt stock.
+This gun fires PRC 7.62x25—mm Type 50 pistol car—
+tridges or Soviet 7.62x2S—mm Type P pistol car￾tridges (Sec VI).
+Figure 42. North Vietnamese K—50M submachinegun.
+81
+
+=== [DST-394 PDF p.124] ===
+DST—111OH—394—76—CHG 2
+1 August 1983
+68. Technical Data
+Technical data concerning the K—50 Modified sub—
+machinegun will be found in table III.
+69. Operation and Functioning
+The K—SO Modified submachinegun is operated and
+functions exactly like its parent weapons, the PRC
+Type 50 subinachinegun and the Soviet PPSh—41. See
+paragraphs 57, 58, and 59 for information. An
+additional feature, the telescoping stock, is
+operated by pressing in the stock catch at the
+front of the guides (fig 42) and sliding the stock
+to the desired position.
+D. THE 9—MM VZOR 23 AND VZOR 25 SUBMACHINEGUNS
+AND THE 7.62—MM VZOR 24 AND VZOR 26 SUB—
+MACHINEGUNS (Vz23, Vz25, Vz24, AND Vz26)
+70. General
+a. The 9—mm Vzor 23 and 25 subinachineguns
+(fig 43) and the 7.62—mm Vzor 24 (fig 44) and 26
+submachineguns are all mechanically similar varia￾tions of the same weapon. The Vz23 and 24 both
+have fixed butt stocks, but they fire different
+cartridges, the Vz25 and 26 have folding metal
+butts, and also fire different cartridges. The
+main design change, other than those occasioned by
+the different cartridges, is at the rear of the
+receiver. Early Vz23 and 25 weapons have a
+machined band, for mounting the rear sight and
+stock, encircling the receiver; late production
+Vz23 and 25’s and all Vz24 and 26’s have brackets
+(fig 44) welded to the receiver for mounting the
+sight and stock. The magazines of the Vz24 and 26
+submachineguns have a pronounced forward slant when
+they are inserted.
+82
+
+=== [DST-394 PDF p.126] ===
+DST—111OH—394—76—CHG 1 5 September 1980
+b. These guns are all blowback—operated,
+selective fire, box magazine—fed weapons. The 9—mm
+magazines are made in 24— and 40—round versions; the
+7.62—mm magazine holds 32 rounds (fig 45). The type
+of fire, fully automatic or semiautomatic, is
+governed by the trigger pull——a light pull fires one
+shot and a heavy pull fires continuously. The
+unusual bolt is very long and heavy; because it
+telescopes over the barrel, however, the overall
+length of the gun is quite short. An automatic
+safety lock (the operating handle) locks the bolt
+forward to prevent the gun from firing accidentally
+if it is dropped. An integral magazine filler is
+mounted on the right side of the forestock (fig 43).
+The Vz23 and 25 submachineguns fire 9x19—mm
+Parabellum—type cartridges; the Vz24 and 26 fire
+7.62x25—mm pistol cartridges (sec VI).
+71. Technical Data
+Technical data concerning the Vz23, 24, 25, and 26
+submachineguns will be found in table IV.
+72. Operation
+To operate the Vz23, 24, 25, and 26 submachineguns:
+a. Load a magazine by using the technique described in
+paragraph 39a or, if clipped ammunition is available, place a clip,
+bullets up, on the magazine filler (fig 46). Place the magazine on
+the filler, with the rib on the rear wall of the magazine in the slot
+in the filler. Press the magazine forward. This will strip the
+cartridges off the clip and into the magazine; at the same time, the
+clip will be driven out of the clip exit. Repeat this action until the
+magazine is full.
+b. Insert a loaded magazine into the magazine well in the
+pistol grip until the magazine catch engages.
+84

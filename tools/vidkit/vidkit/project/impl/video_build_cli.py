@@ -8,12 +8,12 @@ from dataclasses import replace
 from pathlib import Path
 
 from vidkit.assets import CachedNaturalEarthSource, FileFontSource, ImageStore
-from vidkit.audio import CueClipper, DeliveryCueClipper, MarkdownPauseMarkReader, MarkdownScriptVoiceReader, SrtReader, SrtWriter, WordSceneAligner
+from vidkit.audio import CueClipper, DeliveryCueClipper
 from vidkit.core import Ctx, MotionCache, FocusCropPlanner, PaddedLanczosSampler, PillowCanvasFactory, PillowFrameBlender, PillowTextRenderer, PlannedCameraFactory, SmoothStep, SubtitleTrack, VidkitError
 from vidkit.media import ContentAddressedMotionCache, FallbackMotionCache, FfmpegEncoder, FfmpegFootageSource, FfmpegInfoProbe, FfmpegLevelMeter, FfmpegRemuxer, FfmpegSoundMixer, FfmpegSubtitleExtractor, FfprobeProbe, FallbackProbe, RemotionMotionRenderer
 from vidkit.qa import (
     AiDisclosureRule, AspectRatioRule, BandingRule, ContrastRule, TrackLostRule, DeliveryChecker, DeliveryChecks, FootageFitRule, GlyphRule, LookDriftRule, MapContentRule, MaskSubjectRule, ProbeFactsChecker, RuleLinter,
-    SafeAreaRule, SourceLineRule, StillnessRule, SubjectRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
+    SafeAreaRule, SourceLineRule, SplitAttentionRule, StillnessRule, SubjectRule, TextOverlapRule, TransitionFloorRule, UnknownLayerRule
 )
 from vidkit.render import MonotonicStopwatch
 from vidkit.scene import CumulativeBoundary
@@ -42,9 +42,12 @@ from .jsonl_run_history import JsonlRunHistory
 from .json_project_loader import JsonProjectLoader
 from .policy_map_checker import PolicyMapChecker
 from .layer_factories import standard_layer_registry
-from .project_video_builder import ProjectVideoBuilder
+from .project_audio_planner import ProjectAudioPlanner
+from .project_scene_builder import ProjectSceneBuilder
+from .scene_file_reader import SceneFileReader
+from .timeline_wiring import timeline_builder
 from .repo_root import find_repo_root
-from .scene_cache_wiring import with_scene_cache
+from .scene_cache_wiring import positive_gb, with_scene_cache
 from .runtime import available_cores, workers_for
 from .standard_run_estimator import StandardRunEstimator, size_text
 from .transition_factories import standard_transition_registry
@@ -69,7 +72,7 @@ def add_build_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--audio-only", action="store_true", help="re-mix audio and remux it, with the subtitle track, onto the existing MKV without re-rendering video frames")
     parser.add_argument("--estimate-only", action="store_true", help="print how long the build would take and stop: no motion is rendered and no file is written")
     parser.add_argument("--scene-cache", choices=("off", "on"), default="off", help="draw only the scenes that changed and read the others from build/cache/scenes (D-205)")
-    parser.add_argument("--scene-cache-gb", type=float, default=8.0, help="the most the scene cache may hold, in GiB (the oldest segments go first)")
+    parser.add_argument("--scene-cache-gb", type=positive_gb, default=8.0, help="the most the scene cache may hold, in GiB (the oldest segments go first)")
     parser.add_argument("--verify-scene-cache", action="store_true", help="draw every scene and compare each stored segment frame by frame (implies --scene-cache on)")
     parser.add_argument("--clear-scene-cache", action="store_true", help="delete the scene cache before the build")
     add_json_argument(parser)
@@ -112,7 +115,7 @@ def script_readers(pack) -> tuple[MarkdownScriptVoiceReader, MarkdownPauseMarkRe
     return MarkdownScriptVoiceReader(s.heading, s.name_pattern, s.column), MarkdownPauseMarkReader(s.heading, s.name_pattern, s.column)
 
 
-def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None, reporter=None, subtitles=None, audio_planner=None):
+def compose_video(project, pack, accel: str = "auto", quality: str = "sample", motion: MotionSettings | None = None, reporter=None, audio_planner=None, dry: bool = False):
     """Wire the builder and the context for a project from the pack of its niche; returns `(built video, ctx, linter)`. The pack decides the look, the font, the cap on
     a picture file, the focus of the camera, the join, the subtitle style, the loudness and which lint rules run with which limits (VK-36).
 
@@ -122,12 +125,14 @@ def compose_video(project, pack, accel: str = "auto", quality: str = "sample", m
     rep = reporter or ConsoleReporter()
     cache = _motion_cache(project, motion or MotionSettings(), quality, reporter=rep)
     ctx = Ctx(pack.theme, FileFontSource(pack.font_family, fonts=pack.fonts, niche_dir=pack.niche_dir), rep, PillowTextRenderer(), PillowCanvasFactory(), warper=make_warper(accel, quality))
-    voices, _ = script_readers(pack)
-    builder = ProjectVideoBuilder(ImageStore(pack.assets.max_image_bytes), subtitles or SrtReader(), voices,
-                                  WordSceneAligner(), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality), make_blender(accel),
-                                  PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), FfmpegLevelMeter(), pack,
-                                  PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache, audio_planner=audio_planner)
-    built = builder.build(project)
+    scenes = ProjectSceneBuilder(ImageStore(pack.assets.max_image_bytes), standard_layer_registry(pack.theme, _map_source(project)), standard_transition_registry(), make_sampler(accel, quality=quality),
+                                 make_blender(accel), PlannedCameraFactory(FocusCropPlanner(pack.focus_height, project.height), SmoothStep()), CumulativeBoundary(), pack,
+                                 PolicyMapChecker(pack.map), FfmpegFootageSource(Path(project.folder) / "build" / "footage"), cache)
+    planner = ProjectAudioPlanner(FfmpegLevelMeter(), pack)
+    if not project.timeline:
+        raise VidkitError(f"the project {project.folder} has no `timeline.json`: the `scenes.json` path was removed (D-213)", file=str(project.folder / "project.json"),
+                          fix="write `inputs.timeline` in project.json and build from a timeline (docs/TUTORIAL.md §5c); the last version that built `scenes.json` is commit f1d9635")
+    built = timeline_builder(scenes, audio_planner or planner, pack, dry).build(project)
     return replace(built, motion_cache=cache), ctx, RuleLinter(lint_rules(pack, ctx, built.origins, built.motion_texts))
 
 
@@ -161,6 +166,8 @@ def lint_rules(pack, ctx, origins=None, motion_texts=()) -> tuple:
     rules.append(LookDriftRule(getattr(lint, "look_target", None), ctx=ctx))
     if getattr(lint, "safe_area", None):
         rules.append(SafeAreaRule(ctx, lint.safe_area, pointers))
+    if getattr(lint, "split_attention", False):
+        rules.append(SplitAttentionRule())
     if getattr(lint, "banding", None):
         rules.append(BandingRule(ctx, int(lint.banding)))
     if getattr(lint, "contrast", None):
@@ -268,7 +275,7 @@ class StandardBuildCommand(BuildCommand):
             project = scaled_project(self._project_loader.load(options.folder), options.draft_scale, quality=options.quality)
             sampler_name = type(make_sampler(options.accel, quality=options.quality)).__name__
             self._reporter.info(f"sampler: {sampler_name} (quality={options.quality}, size={project.width}x{project.height})")
-            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter)
+            built, ctx, linter = compose_video(project, self._pack_loader.load(project.niche), accel=options.accel, quality=options.quality, motion=options.motion, reporter=self._reporter, **({"dry": True} if options.estimate_only else {}))
             phases: dict[str, float] = {}
             self._phase(phases, "scene build", watch.seconds() - t0)
             t1 = watch.seconds()

@@ -1,0 +1,18 @@
+{
+  "publication": {
+    "opening_bg_image": "visual-references/prototypes/wave2_TPL-01_bg_clean.jpg"
+  },
+  "closure": {
+    "notebook_bg_image": "visual-references/prototypes/wave1_v3_TPL-02_bg_clean.jpg",
+    "summary_bg_image": "visual-references/prototypes/wave1_v3_TPL-06_bg_clean.jpg",
+    "end_screen_bg_image": "environments/env-01_corner-cafe-morning_b.jpg"
+  },
+  "booklet_pages": {
+    "BK-01": "visual-references/prototypes/wave2_BK-01_episode-cover.jpg",
+    "BK-02": "visual-references/prototypes/wave2_BK-02_story-recap.jpg",
+    "BK-03": "visual-references/prototypes/wave1_v2_BK-03_character-learning-notes.jpg",
+    "BK-04": "visual-references/prototypes/wave2_BK-04_cap-field-notes.jpg",
+    "BK-05": "visual-references/prototypes/wave2_BK-05_your-turn-exercises.jpg",
+    "BK-06": "visual-references/prototypes/wave2_BK-06_answer-key-back-cover.jpg"
+  }
+}

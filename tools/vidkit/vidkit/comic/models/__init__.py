@@ -12,6 +12,7 @@ from .comic_types import (
     SfxTextSpec,
     SignatureFxPreset,
     SpeechBubbleSpec,
+    SplitKeyframe,
 )
 
 __all__ = [
@@ -27,4 +28,5 @@ __all__ = [
     "SfxTextSpec",
     "SignatureFxPreset",
     "SpeechBubbleSpec",
+    "SplitKeyframe",
 ]

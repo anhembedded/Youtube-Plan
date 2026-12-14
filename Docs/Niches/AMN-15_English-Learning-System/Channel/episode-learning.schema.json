@@ -1,0 +1,897 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episode-learning.schema.json",
+  "title": "AMN-15 Episode Learning Data Contract (PRO-015, PRO-016, PRO-017)",
+  "description": "Single Source of Truth per long-form episode driving Main Video templates (TPL-01..08), Companion Learning Booklet pages (BK-01..06), and Passive Listening Companion (PL-01). No internal IDs (AMN-15, CK-nn, MF-nn, PRO-nnn) may appear in public-facing text fields.",
+  "type": "object",
+  "required": [
+    "schema",
+    "publication",
+    "story_recap",
+    "learning_items",
+    "your_turn",
+    "passive_listening",
+    "closure"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema": {
+      "const": "amn15-episode-learning/1",
+      "description": "Contract version identifier."
+    },
+    "publication": {
+      "$ref": "#/$defs/publication"
+    },
+    "story_recap": {
+      "$ref": "#/$defs/storyRecap"
+    },
+    "learning_items": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Dynamic list of verified learning targets for this episode (no hardcoded count; drives TPL-02, TPL-03, TPL-04, TPL-06, BK-03..06, PL-01).",
+      "items": {
+        "$ref": "#/$defs/learningItem"
+      }
+    },
+    "your_turn": {
+      "$ref": "#/$defs/yourTurn"
+    },
+    "passive_listening": {
+      "$ref": "#/$defs/passiveListeningConfig"
+    },
+    "closure": {
+      "$ref": "#/$defs/closure"
+    }
+  },
+  "$defs": {
+    "characterId": {
+      "type": "string",
+      "enum": [
+        "gemma",
+        "cap",
+        "rio",
+        "leo",
+        "archer",
+        "libby"
+      ]
+    },
+    "bubbleStyle": {
+      "type": "string",
+      "enum": [
+        "normal",
+        "spiky_shout",
+        "dashed_whisper",
+        "cloud_thought",
+        "hesitation",
+        "deadpan_minimal"
+      ]
+    },
+    "publicText": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+        "pattern": "(AMN-15|CK-\\d+|MF-\\d+|PRO-\\d+)"
+      },
+      "description": "Public-facing text free of internal repository codes."
+    },
+    "publication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "channel_name",
+        "series_title",
+        "episode_number",
+        "episode_title",
+        "slug",
+        "level_range",
+        "visual_mode",
+        "cast",
+        "booklet_url"
+      ],
+      "description": "Public metadata for TPL-01, TPL-08, BK-01, booklet page headers, and GitHub Pages web index.",
+      "properties": {
+        "channel_name": {
+          "$ref": "#/$defs/publicText"
+        },
+        "series_title": {
+          "$ref": "#/$defs/publicText"
+        },
+        "episode_number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "episode_title": {
+          "$ref": "#/$defs/publicText"
+        },
+        "slug": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "level_range": {
+          "type": "string",
+          "example": "A2-B1"
+        },
+        "visual_mode": {
+          "type": "string",
+          "enum": [
+            "mode_a",
+            "mode_b",
+            "hybrid"
+          ]
+        },
+        "cast": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/characterId"
+          }
+        },
+        "primary_character": {
+          "$ref": "#/$defs/characterId",
+          "description": "Lead character profile driving Layer 2 Notebook motifs and editorial voice."
+        },
+        "booklet_url": {
+          "type": "string",
+          "description": "Public GitHub Pages URL (or pre-publish placeholder) for The Corner Notebook."
+        },
+        "youtube_url": {
+          "type": "string"
+        }
+      }
+    },
+    "storyPanel": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "panel_image",
+        "speaker",
+        "line_text"
+      ],
+      "properties": {
+        "panel_image": {
+          "type": "string",
+          "minLength": 1
+        },
+        "speaker": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line_text": {
+          "$ref": "#/$defs/publicText"
+        },
+        "caption_en": {
+          "$ref": "#/$defs/publicText"
+        },
+        "bubble_style": {
+          "$ref": "#/$defs/bubbleStyle"
+        },
+        "audio_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "storyRecap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "transition_style",
+        "panels"
+      ],
+      "description": "Story moments feeding TPL-02 Learning Transition (Story -> Notebook) and BK-02 Condensed Comic Story.",
+      "properties": {
+        "transition_style": {
+          "type": "string",
+          "enum": [
+            "polaroid_memories",
+            "page_reveal",
+            "panel_strip"
+          ]
+        },
+        "transition_caption": {
+          "type": "string"
+        },
+        "panels": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/storyPanel"
+          }
+        }
+      }
+    },
+    "dialogueLine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "speaker",
+        "line_text"
+      ],
+      "properties": {
+        "speaker": {
+          "type": "string",
+          "minLength": 1
+        },
+        "line_text": {
+          "$ref": "#/$defs/publicText"
+        },
+        "audio_ref": {
+          "type": "string"
+        },
+        "sprite_pose": {
+          "type": "string",
+          "description": "Optional Mode B sprite pose/expression key for PL-01."
+        }
+      }
+    },
+    "learningItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "order",
+        "phrase",
+        "meaning_en",
+        "note_variant",
+        "character_author",
+        "visual_example",
+        "replay",
+        "recall",
+        "fill_blank",
+        "passive_listening"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "Public slug ID for this expression (never CK-nn)."
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "phrase": {
+          "$ref": "#/$defs/publicText"
+        },
+        "meaning_en": {
+          "$ref": "#/$defs/publicText",
+          "description": "Short A2->B1 English explanation (0 Vietnamese)."
+        },
+        "note_variant": {
+          "type": "string",
+          "enum": [
+            "visual_meaning",
+            "before_after",
+            "mini_dialogue",
+            "context_comparison",
+            "sentence_pattern",
+            "usage_note"
+          ],
+          "description": "Selects which TPL-02 / BK-04 layout variant renders this item."
+        },
+        "character_author": {
+          "$ref": "#/$defs/characterId",
+          "description": "Character whose notebook voice/motifs style this note."
+        },
+        "character_note": {
+          "$ref": "#/$defs/publicText",
+          "description": "Optional handwritten margin note in the character's voice."
+        },
+        "visual_example": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "image",
+            "caption",
+            "context_line"
+          ],
+          "properties": {
+            "image": {
+              "type": "string",
+              "minLength": 1
+            },
+            "caption": {
+              "$ref": "#/$defs/publicText"
+            },
+            "context_line": {
+              "$ref": "#/$defs/publicText"
+            }
+          }
+        },
+        "before_after": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "before_label",
+            "before_text",
+            "after_label",
+            "after_text"
+          ],
+          "properties": {
+            "before_label": {
+              "$ref": "#/$defs/publicText"
+            },
+            "before_text": {
+              "$ref": "#/$defs/publicText"
+            },
+            "after_label": {
+              "$ref": "#/$defs/publicText"
+            },
+            "after_text": {
+              "$ref": "#/$defs/publicText"
+            }
+          }
+        },
+        "mini_dialogue": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/dialogueLine"
+          }
+        },
+        "context_comparison": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "option_a_label",
+            "option_a_text",
+            "option_b_label",
+            "option_b_text",
+            "difference_note"
+          ],
+          "properties": {
+            "option_a_label": {
+              "$ref": "#/$defs/publicText"
+            },
+            "option_a_text": {
+              "$ref": "#/$defs/publicText"
+            },
+            "option_b_label": {
+              "$ref": "#/$defs/publicText"
+            },
+            "option_b_text": {
+              "$ref": "#/$defs/publicText"
+            },
+            "difference_note": {
+              "$ref": "#/$defs/publicText"
+            }
+          }
+        },
+        "sentence_pattern": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pattern",
+            "examples"
+          ],
+          "properties": {
+            "pattern": {
+              "$ref": "#/$defs/publicText"
+            },
+            "slots": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "examples": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/publicText"
+              }
+            }
+          }
+        },
+        "usage_note": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "register",
+            "when_to_use",
+            "examples"
+          ],
+          "properties": {
+            "register": {
+              "$ref": "#/$defs/publicText"
+            },
+            "when_to_use": {
+              "$ref": "#/$defs/publicText"
+            },
+            "watch_out": {
+              "$ref": "#/$defs/publicText"
+            },
+            "examples": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/publicText"
+              }
+            }
+          }
+        },
+        "replay": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "speaker",
+            "line_text",
+            "audio_ref",
+            "highlight_span"
+          ],
+          "description": "TPL-03 Listen Again clip (Pass 1 clean audio -> Pass 2 highlighted transcript; 0 fake playback buttons).",
+          "properties": {
+            "speaker": {
+              "type": "string",
+              "minLength": 1
+            },
+            "line_text": {
+              "$ref": "#/$defs/publicText"
+            },
+            "audio_ref": {
+              "type": "string",
+              "minLength": 1
+            },
+            "highlight_span": {
+              "$ref": "#/$defs/publicText"
+            }
+          }
+        },
+        "recall": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "difficulty",
+            "prompt",
+            "question_image",
+            "wait_sec",
+            "answer_text"
+          ],
+          "description": "TPL-04 Comic Recall 3-state contract (Question -> Recall Hold -> Answer Reveal) + BK-05/06.",
+          "properties": {
+            "difficulty": {
+              "type": "string",
+              "enum": [
+                "easy",
+                "medium",
+                "hard"
+              ]
+            },
+            "prompt": {
+              "$ref": "#/$defs/publicText"
+            },
+            "question_image": {
+              "type": "string",
+              "minLength": 1
+            },
+            "wait_sec": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "description": "Configurable thinking pause in seconds (never hardcoded globally)."
+            },
+            "answer_text": {
+              "$ref": "#/$defs/publicText"
+            },
+            "answer_audio_ref": {
+              "type": "string"
+            },
+            "answer_image": {
+              "type": "string"
+            }
+          }
+        },
+        "fill_blank": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sentence_with_blank",
+            "answer"
+          ],
+          "description": "BK-05 exercise & BK-06 Answer Key.",
+          "properties": {
+            "sentence_with_blank": {
+              "$ref": "#/$defs/publicText"
+            },
+            "hint": {
+              "$ref": "#/$defs/publicText"
+            },
+            "answer": {
+              "$ref": "#/$defs/publicText"
+            }
+          }
+        },
+        "passive_listening": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mode",
+            "pause_sec",
+            "repeat_count",
+            "lines"
+          ],
+          "description": "PL-01 per-item audio loop using canonical voices and Mode B sprite cues.",
+          "properties": {
+            "mode": {
+              "type": "string",
+              "enum": [
+                "sentence_repeat",
+                "dialogue_repeat"
+              ]
+            },
+            "pause_sec": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "repeat_count": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "lines": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/dialogueLine"
+              }
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "note_variant": {
+                "const": "before_after"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "before_after"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "note_variant": {
+                "const": "mini_dialogue"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "mini_dialogue"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "note_variant": {
+                "const": "context_comparison"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "context_comparison"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "note_variant": {
+                "const": "sentence_pattern"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "sentence_pattern"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "note_variant": {
+                "const": "usage_note"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "usage_note"
+            ]
+          }
+        }
+      ]
+    },
+    "yourTurn": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "context_image",
+        "speaker",
+        "prompt",
+        "wait_sec",
+        "one_natural_reply",
+        "alternative_replies",
+        "roleplay_prompts"
+      ],
+      "description": "TPL-05 POV Practice (Free Response) & BK-05 Speaking / Roleplay exercises.",
+      "properties": {
+        "context_image": {
+          "type": "string",
+          "minLength": 1
+        },
+        "speaker": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt": {
+          "$ref": "#/$defs/publicText"
+        },
+        "prompt_audio_ref": {
+          "type": "string"
+        },
+        "wait_sec": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "one_natural_reply": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "label",
+            "text"
+          ],
+          "properties": {
+            "label": {
+              "$ref": "#/$defs/publicText",
+              "default": "One natural reply"
+            },
+            "text": {
+              "$ref": "#/$defs/publicText"
+            },
+            "audio_ref": {
+              "type": "string"
+            }
+          }
+        },
+        "alternative_replies": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/publicText"
+          }
+        },
+        "roleplay_prompts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title",
+              "scenario",
+              "partner_a_prompt",
+              "starter_phrases"
+            ],
+            "properties": {
+              "title": {
+                "$ref": "#/$defs/publicText"
+              },
+              "scenario": {
+                "$ref": "#/$defs/publicText"
+              },
+              "partner_a_prompt": {
+                "$ref": "#/$defs/publicText"
+              },
+              "starter_phrases": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/publicText"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "passiveListeningConfig": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "environment_image",
+        "speakers",
+        "intro",
+        "default_mode",
+        "default_pause_sec",
+        "outro"
+      ],
+      "description": "Episode-level Mode B Sprite Dialogue configuration for PL-01 Passive Listening Companion.",
+      "properties": {
+        "environment_image": {
+          "type": "string",
+          "minLength": 1
+        },
+        "speakers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "character_id",
+              "side",
+              "default_sprite"
+            ],
+            "properties": {
+              "character_id": {
+                "$ref": "#/$defs/characterId"
+              },
+              "side": {
+                "type": "string",
+                "enum": [
+                  "left",
+                  "right"
+                ]
+              },
+              "default_sprite": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "intro": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "duration_sec"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/publicText"
+            },
+            "audio_ref": {
+              "type": "string"
+            },
+            "duration_sec": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "default_mode": {
+          "type": "string",
+          "enum": [
+            "sentence_repeat",
+            "dialogue_repeat"
+          ]
+        },
+        "default_pause_sec": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "outro": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "text",
+            "duration_sec"
+          ],
+          "properties": {
+            "text": {
+              "$ref": "#/$defs/publicText"
+            },
+            "audio_ref": {
+              "type": "string"
+            },
+            "duration_sec": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        }
+      }
+    },
+    "closure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary_title",
+        "summary_takeaway",
+        "closure_image",
+        "callback_quote",
+        "callback_speaker",
+        "booklet_cta_text",
+        "end_screen",
+        "series_preview_slot"
+      ],
+      "description": "Drives TPL-06 summary header, TPL-07 Closure, TPL-08 End Screen safe layout, and BK-06 Back Cover.",
+      "properties": {
+        "summary_title": {
+          "$ref": "#/$defs/publicText"
+        },
+        "summary_takeaway": {
+          "$ref": "#/$defs/publicText"
+        },
+        "closure_image": {
+          "type": "string",
+          "minLength": 1
+        },
+        "callback_quote": {
+          "$ref": "#/$defs/publicText"
+        },
+        "callback_speaker": {
+          "type": "string",
+          "minLength": 1
+        },
+        "booklet_cta_text": {
+          "$ref": "#/$defs/publicText"
+        },
+        "end_screen": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "next_episode_label",
+            "playlist_label",
+            "safe_zone_note"
+          ],
+          "description": "Metadata for TPL-08 real YouTube End Screen overlay zones (0 fake baked CTA buttons).",
+          "properties": {
+            "next_episode_label": {
+              "$ref": "#/$defs/publicText"
+            },
+            "playlist_label": {
+              "$ref": "#/$defs/publicText"
+            },
+            "safe_zone_note": {
+              "type": "string"
+            }
+          }
+        },
+        "series_preview_slot": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "episode_number",
+              "episode_title",
+              "status"
+            ],
+            "properties": {
+              "episode_number": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "episode_title": {
+                "$ref": "#/$defs/publicText"
+              },
+              "thumbnail_image": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string",
+                "enum": [
+                  "released",
+                  "upcoming"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # EPIC-039 — `vidkit` dựng lại chỉ cảnh đã đổi, có cú pháp cảnh dễ cho AI viết, và lớp nền tốt hơn ở chỗ đang chậm
 
-- **Status:** 🟡 In progress
+- **Status:** ✅ Done (2026-12-03)
 - **Origin:** Owner, chat 2026-12-03 ([SRC-547](../../../Docs/README.md#7-source-register)): *"C. va cac de xuat "Các lớp nền vidkit đang dùng (đọc từ mã) và hướng thay" tao epic cho tui di, them tinh nang thi ko ngai redesign cho phu hop nhe"*, rồi *"ko can viet pro-13, viet epic va task cho tat cac ddi"*. Nghĩa là: làm cả dựng lại theo cảnh lẫn sửa cú pháp cảnh (lựa chọn C), mở việc nâng lớp nền, được thiết kế lại khi thêm tính năng, không viết đề xuất PRO riêng.
 - **North star:** [D-196](../../../Docs/Decisions/D-196_vidkit-ai-first-philosophy-and-intent-module.md) (năm nguyên tắc AI-first, module `intent`) và [D-200](../../../Docs/Decisions/D-200_vidkit-epic-036-design-recheck.md) (số đo chi phí); bản thiết kế của epic là D-205, do EPIC-039A viết.
 - **Phases:** Charter: bỏ, owner duyệt phạm vi trong chat (SRC-547) và nói không cần đề xuất · Discover: bỏ, dữ kiện là mã hiện có (soát 2026-12-03 ở §2) · De-risk: sẽ viết ở EPIC-039C (`Docs/Project-Management/Initiation-phase/De-risk/EPIC-039_vidkit-infra/S1_infrastructure-spike.md`), đo lớp nền thay thế trước khi thêm gói
@@ -71,13 +71,13 @@
 | :--- | :--- | :--- | :-: | :--- |
 | [EPIC-039A](completed/EPIC-039A_design-cache-syntax-infra.md) | Bản thiết kế D-205 cho cả ba phần (`Design` · Reasoning: `High`) | None | 🔴 | ✅ Done (2026-12-03) |
 | [EPIC-039D](completed/EPIC-039D_scene-cache.md) | Dựng lại chỉ cảnh đã đổi (`Execution` · Reasoning: `High`) | A, B | 🔴 | ✅ Done (2026-12-03) |
-| [EPIC-039G](incomplete/EPIC-039G_shots-default-and-migration.md) | `shots` mặc định và lệnh chuyển cảnh cũ (`Execution` · Reasoning: `High`) | E, F | 🔴 | 🟡 In progress (lệnh xong; 0/5 cảnh VP-025_vi chuyển được, chờ mở rộng từ vựng `shots`) |
+| [EPIC-039G](completed/EPIC-039G_shots-default-and-migration.md) | `shots` mặc định (lệnh chuyển cảnh cũ đã bỏ, D-209) (`Execution` · Reasoning: `High`) | E, F | 🔴 | ✅ Done (2026-12-03) |
 | [EPIC-039B](completed/EPIC-039B_review-design.md) | Rà độc lập D-205 (`Review` · Reasoning: `Medium`) | A | 🟡 | ✅ Done (2026-12-03) |
 | [EPIC-039C](completed/EPIC-039C_spike-infrastructure.md) | Đo lớp nền thay thế (`Research` · Reasoning: `High`) | None | 🟡 | ✅ Done (2026-12-03) |
-| [EPIC-039E](incomplete/EPIC-039E_names-units-defaults.md) | Hiệu ứng có tên, một hệ đơn vị, `note`, mặc định ở gói (`Execution` · Reasoning: `Medium`) | A, B, D | 🟡 | 🟡 In progress (AC1, AC3, AC4 xong; AC2 chờ quyết đơn vị) |
-| [EPIC-039F](incomplete/EPIC-039F_narration-time-anchors.md) | Mốc thời gian gắn vào lời đọc (`Execution` · Reasoning: `High`) | A, B, D | 🟡 | 🟡 In progress (AC1, AC4 xong; AC2, AC3 một phần) |
-| [EPIC-039H](incomplete/EPIC-039H_adopt-infrastructure.md) | Đưa lớp nền đã chọn vào vidkit (`Execution` · Reasoning: `High`) | C, D, owner | 🟡 | 🟡 In progress (AC1, AC3 xong; chờ owner xem hình) |
-| [EPIC-039I](incomplete/EPIC-039I_review-and-remeasure.md) | Rà độc lập D đến H, đo lại mục tiêu (`Review` · Reasoning: `Medium`) | D đến G, và H nếu owner chọn | 🟡 | 🔵 Planned (`Draft`) |
+| [EPIC-039E](completed/EPIC-039E_names-units-defaults.md) | Hiệu ứng có tên, một hệ đơn vị, `note`, mặc định ở gói (`Execution` · Reasoning: `Medium`) | A, B, D | 🟡 | ✅ Done (2026-12-03) |
+| [EPIC-039F](completed/EPIC-039F_narration-time-anchors.md) | Mốc thời gian gắn vào lời đọc (`Execution` · Reasoning: `High`) | A, B, D | 🟡 | ✅ Done (2026-12-03) |
+| [EPIC-039H](completed/EPIC-039H_adopt-infrastructure.md) | Đưa lớp nền đã chọn vào vidkit (`Execution` · Reasoning: `High`) | C, D, owner | 🟡 | ✅ Done (2026-12-03; −13% cả lần dựng, D-210) |
+| [EPIC-039I](completed/EPIC-039I_review-and-remeasure.md) | Rà độc lập D đến H, đo lại mục tiêu (`Review` · Reasoning: `Medium`) | D đến G, và H nếu owner chọn | 🟡 | ✅ Done (2026-12-03; 2 lỗi chặn sửa, hai đích đo chưa đạt, xem Notes) |
 
 ## 4. Phase exit criteria
 | Phase | Required outcome | Evidence required to close |

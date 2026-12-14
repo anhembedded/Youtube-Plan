@@ -73,8 +73,19 @@ def _credit_layer(cid: str | dict, pack_credit: dict, credits: dict, span: list,
     }
 
 
+def _traces(items: object, places_reg: dict, ptr: str, scene: str, file: str) -> list[dict]:
+    """`trace: [{"between": [place, place], "span": [start, end]}]` as straight map tracks between two registry places."""
+    out = []
+    for k, t in enumerate(items if isinstance(items, list) else []):
+        names = t.get("between") if isinstance(t, dict) else None
+        if not isinstance(names, list) or len(names) != 2 or any(n not in places_reg for n in names) or "span" not in t:
+            raise VidkitError("invalid map trace", file=file or None, scene=scene, pointer=f"{ptr}/trace/{k}", fix='write {"between": [place, place], "span": [start, end]} with both places in registry.places')
+        out.append({"points": [list(places_reg[n]) for n in names], "span": copy.deepcopy(t["span"])})
+    return out
+
+
 def _map_layer(m: dict, pack_map: dict, places_reg: dict, regions_reg: dict, span: list, ptr: str, scene: str, file: str) -> dict:
-    if any(key not in pack_map for key in ("style", "look", "fill", "tilt", "label_scale", "border_policy", "subtitle_top", "push", "land_dataset", "border_dataset")):
+    if any(key not in pack_map for key in ("style", "look", "fill", "tilt", "label_scale", "border_policy", "subtitle_top", "push")):
         raise VidkitError("pack.map is incomplete", file=file or None, scene=scene, pointer=ptr, fix="define the map defaults in pack.map")
     places = []
     for name in m.get("places", []):
@@ -83,16 +94,22 @@ def _map_layer(m: dict, pack_map: dict, places_reg: dict, regions_reg: dict, spa
         lon, lat = places_reg[name]
         places.append({"name": name, "lon": lon, "lat": lat, "side": "right", "tier": "major"})
     base_layers = list(pack_map.get("base_layers", ["coast", "dashed_borders"]))
-    map_layers = base_layers + ["places"] + (["tracks"] if m.get("route") else []) + (["zones"] if m.get("zone") else [])
+    traces = _traces(m.get("trace", []), places_reg, ptr, scene, file)
+    map_layers = base_layers + ["places"] + (["tracks"] if m.get("route") or traces else []) + (["zones"] if m.get("zone") else [])
     out = {
         "fx": "FX-08", "style": pack_map["style"], "look": pack_map["look"], "fill": pack_map["fill"],
         "tilt": pack_map["tilt"], "label_scale": pack_map["label_scale"], "border_policy": pack_map["border_policy"],
-        "subtitle_top": pack_map["subtitle_top"], "span": span, "window": m["window"], "places": places,
+        "subtitle_top": pack_map["subtitle_top"], "span": copy.deepcopy(m.get("span", span)), "window": m["window"], "places": places,
         "push": pack_map["push"], "fig": pack_map.get("fig", ""), "footer": m.get("footer", ""),
         "map": {"layers": map_layers, "names": list(m.get("places", []))},
-        "land_dataset": pack_map["land_dataset"], "border_dataset": pack_map["border_dataset"],
-        "region_datasets": list(regions_reg.get("datasets", [])), "region_styles": regions_reg.get("styles", {}),
+        **{k: pack_map[k] for k in ("land_dataset", "border_dataset") if k in pack_map},
+        **({"region_datasets": list(regions_reg["datasets"])} if regions_reg.get("datasets") else {}),
+        **({"region_styles": regions_reg["styles"]} if regions_reg.get("styles") else {}),
     }
+    if "descend_from" in m:
+        out["descend_from"] = list(m["descend_from"])
+    if traces:
+        out["tracks"] = traces
     if m.get("route"):
         a, b = (list(places_reg[n]) for n in m["route"])
         out["tracks"] = [{"points": [a, b], "kind": "arc", "label": "", "bend": pack_map.get("route_bend", -0.25)}]
@@ -121,6 +138,8 @@ def _picture_camera(p: dict, pid: str, meta: PictureMeta, pack: IntentPack, fram
     at = ptr
     if set(p) - set(PICTURE_INTENT_KEYS):
         raise VidkitError("unknown picture camera keys", file=file or None, scene=scene, pointer=at, fix="use only documented picture keys")
+    if ("backdrop" in p and not (isinstance(p["backdrop"], list) and len(p["backdrop"]) == 3 and all(isinstance(c, int) and not isinstance(c, bool) and 0 <= c <= 255 for c in p["backdrop"]))) or ("source" in p and not isinstance(p["source"], str)):
+        raise VidkitError("invalid picture backdrop or source", file=file or None, scene=scene, pointer=at, fix="write backdrop as [R, G, B] with integers 0..255 and source as text")
     if "frame" in p and (not isinstance(p["frame"], (list, tuple)) or len(p["frame"]) != 4 or not all(_number(n) for n in p["frame"]) or min(p["frame"][2:]) <= 0 or "move" in p):
         raise VidkitError("invalid picture frame", file=file or None, scene=scene, pointer=f"{at}/frame", fix="write four numbers [x, y, from_width, to_width] with positive widths")
     if "keys" not in p and "frame" not in p and not isinstance(p.get("move"), str):
@@ -159,8 +178,12 @@ def _picture_layers(shot: ShotIntent, idx: int, span: list, scene_name: str, pac
         cams[cam] = _picture_camera(p, pid, pics_reg[pid], pack, framing, f"{ptr}/picture", scene_name, file)
         layer = {"fx": "FX-02", "camera": cam, "picture": pid, "span": span}
         pack_pic = dict(pack.picture_defaults)
-        if shot.over is None and "backdrop" in pack_pic:
+        if "backdrop" in p:
+            layer["backdrop"] = list(p["backdrop"])
+        elif shot.over is None and "backdrop" in pack_pic:
             layer["backdrop"] = pack_pic["backdrop"]
+        if "source" in p:
+            layer["source"] = p["source"]
         layers.append(layer)
         entries.append(ExpandedEntry(len(layers) - 1, "FX-02", "shot+pack+registry", f"picture {pid} -> {cam}"))
     if isinstance(shot.over, str):
@@ -210,7 +233,23 @@ def _expand_shot(shot: ShotIntent, idx: int, span: list, scene_name: str,
     if shot.credit is not None:
         layers.append(_credit_layer(shot.credit, dict(pack.credit), credits_reg, span, f"{ptr}/credit", scene_name, file))
         entries.append(ExpandedEntry(len(layers) - 1, "FX-19", "shot+pack+registry", f"credit {shot.credit}"))
+    _comic_layers(shot, span, ptr, scene_name, file, layers, entries)
     return layers, cams, entries
+
+
+def _comic_layers(shot: ShotIntent, span: list, ptr: str, scene_name: str, file: str,
+                  layers: list[dict], entries: list[ExpandedEntry]) -> None:
+    """Pass the shot's `comic` layer objects through, each defaulting to the shot span (VK-156..161)."""
+    if shot.comic is None:
+        return
+    items = shot.comic
+    if not isinstance(items, tuple) or not items:
+        raise VidkitError("comic must be a nonempty list of layer objects", file=file or None, scene=scene_name, pointer=f"{ptr}/comic", fix="write a list of objects such as {\"fx\": \"comic-panel\", \"picture\": \"VA-01\"}")
+    for n, item in enumerate(items):
+        if not isinstance(item, dict) or not isinstance(item.get("fx"), str):
+            raise VidkitError("comic entry must be an object with an fx word", file=file or None, scene=scene_name, pointer=f"{ptr}/comic/{n}", fix="add \"fx\" such as comic-panel, comic-bubble or comic-fx")
+        layers.append({"span": span, **item})
+        entries.append(ExpandedEntry(len(layers) - 1, item["fx"], "shot", "comic"))
 
 
 class DefaultIntentExpander(IntentExpander):
@@ -316,6 +355,7 @@ def parse_intent_scene(raw: dict) -> IntentScene:
             card=(dict(s["card"]) if isinstance(s["card"], dict) else tuple(s["card"])) if "card" in s else None,
             credit=s.get("credit"),
             transition=s.get("transition"),
+            comic=tuple(s["comic"]) if isinstance(s.get("comic"), list) else s.get("comic"),
         )
         for s in raw.get("shots", [])
     )

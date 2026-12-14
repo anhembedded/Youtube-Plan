@@ -8,6 +8,7 @@ from vidkit.scene import LayerKind
 
 from ..contracts import PanelFrameLayout
 from ..models import PanelSpec
+from .panel_content import fit_panel_content
 
 __all__ = ["PolygonPanelLayout"]
 
@@ -20,12 +21,17 @@ def _draw_polygon_panel(
 ) -> None:
     w, h = canvas.size
     src = picture.image.convert("RGBA")
-    if src.size != (w, h):
-        src = src.resize((w, h), Image.Resampling.LANCZOS)
+    if spec.placement == "panel":
+        placed = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        fitted = fit_panel_content(src, poly, spec.focal, spec.zoom, (w, h))
+        if fitted is not None:
+            placed.paste(fitted[0], fitted[1])
+    else:
+        placed = src if src.size == (w, h) else src.resize((w, h), Image.Resampling.LANCZOS)
     mask = Image.new("L", (w, h), 0)
     ImageDraw.Draw(mask).polygon(poly, fill=255)
     clipped = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    clipped.paste(src, (0, 0), mask)
+    clipped.paste(placed, (0, 0), mask)
     bw = max(0, round(spec.border_width_ratio * min(w, h)))
     if bw > 0:
         ImageDraw.Draw(clipped).line(list(poly) + [poly[0]], fill=(*spec.border_colour, 255), width=bw, joint="curve")

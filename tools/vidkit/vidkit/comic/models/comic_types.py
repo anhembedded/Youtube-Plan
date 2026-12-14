@@ -20,6 +20,7 @@ __all__ = [
     "SfxTextSpec",
     "SignatureFxPreset",
     "SpeechBubbleSpec",
+    "SplitKeyframe",
 ]
 
 
@@ -49,8 +50,44 @@ class PolygonPoint:
 
 
 @dataclass(frozen=True)
+class SplitKeyframe:
+    """One deterministic keyframe for animated `DiagonalSplitLayer` (VK-170).
+
+    >>> SplitKeyframe(0.35, 0.48, 0.40).easing
+    'ease_in_out'
+    """
+
+    at: float
+    split_top_x: float
+    split_bottom_x: float
+    easing: Literal["linear", "ease_in", "ease_out", "ease_in_out"] = "ease_in_out"
+
+    @classmethod
+    def from_mapping(cls, raw: object) -> "SplitKeyframe":
+        """Build a `SplitKeyframe` from a JSON mapping (`VK-170`).
+
+        >>> SplitKeyframe.from_mapping({"at": 0.2, "split_top_x": 0.5, "split_bottom_x": 0.4}).split_top_x
+        0.5
+        """
+        if not isinstance(raw, dict) or not {"at", "split_top_x", "split_bottom_x"} <= raw.keys():
+            raise ComicError(f"incomplete split_keys entry {raw!r}", fix="include `at`, `split_top_x` and `split_bottom_x`")
+        try:
+            return cls(float(raw["at"]), float(raw["split_top_x"]), float(raw["split_bottom_x"]), str(raw.get("easing", "ease_in_out")))
+        except (TypeError, ValueError) as exc:
+            raise ComicError(f"invalid split_keys numeric value in {raw!r}: {exc}", fix="use numeric `at`, `split_top_x` and `split_bottom_x`") from exc
+
+    def __post_init__(self) -> None:
+        if self.at < 0:
+            raise ComicError(f"SplitKeyframe.at must be >= 0, got {self.at}", fix="use non-negative seconds from clip start")
+        if not (0.0 <= self.split_top_x <= 1.0 and 0.0 <= self.split_bottom_x <= 1.0):
+            raise ComicError("split_top_x and split_bottom_x must be in [0.0, 1.0]", fix="use normalized x ratios")
+        if self.easing not in {"linear", "ease_in", "ease_out", "ease_in_out"}:
+            raise ComicError(f"unsupported SplitKeyframe.easing {self.easing!r}", fix="use linear, ease_in, ease_out or ease_in_out")
+
+
+@dataclass(frozen=True)
 class PanelSpec:
-    """Polygon panel layout configuration on a MasterFrame (VK-156).
+    """Polygon panel layout configuration on a MasterFrame (VK-156, VK-170).
 
     >>> pts = (PolygonPoint(0.0, 0.0), PolygonPoint(1.0, 0.0), PolygonPoint(1.0, 1.0))
     >>> PanelSpec(kind="inset", polygon=pts).kind
@@ -64,12 +101,32 @@ class PanelSpec:
     gutter_colour: Colour = (20, 20, 24)
     enter_offset: tuple[float, float] = (0.0, 0.0)
     enter_seconds: float = 0.0
+    split_keys: tuple[SplitKeyframe, ...] = ()
+    placement: Literal["canvas", "panel"] = "canvas"
+    focal: tuple[float, float] = (0.5, 0.5)
+    zoom: float = 1.0
+    enter_scale: float = 1.0
+    exit_seconds: float = 0.0
+    exit_offset: tuple[float, float] = (0.0, 0.0)
+    exit_scale: float = 1.0
 
     def __post_init__(self) -> None:
         if len(self.polygon) < 3:
             raise ComicError(f"panel polygon needs >= 3 points, got {len(self.polygon)}", fix="provide at least 3 PolygonPoint vertices")
         if self.border_width_ratio < 0 or self.enter_seconds < 0:
             raise ComicError("border_width_ratio and enter_seconds must be >= 0", fix="set non-negative ratio and seconds")
+        self._check_placement()
+
+    def _check_placement(self) -> None:
+        """Validate the panel-local placement and open/collapse keys (VK-175, VK-176)."""
+        if self.placement not in ("canvas", "panel"):
+            raise ComicError(f"unknown placement {self.placement!r}", fix="use `placement` canvas (default) or panel")
+        if not all(0.0 <= v <= 1.0 for v in self.focal):
+            raise ComicError(f"focal {self.focal} is outside 0..1", fix="write `focal` as [x, y] with each value from 0 to 1")
+        if self.zoom < 1.0:
+            raise ComicError(f"zoom {self.zoom} is below 1", fix="use `zoom` >= 1 (1 fills the panel)")
+        if self.enter_scale <= 0 or self.exit_scale <= 0 or self.exit_seconds < 0:
+            raise ComicError("enter_scale and exit_scale must be > 0 and exit_seconds >= 0", fix="use positive scales and non-negative `exit_seconds`")
 
 
 @dataclass(frozen=True)
@@ -133,6 +190,10 @@ class SpeechBubbleSpec:
     target_phrase: str | None = None
     overlay_image_path: Path | None = None
     pop_seconds: float = 0.14
+    text_box_ratio: tuple[float, float, float, float] | None = None
+    font_role: str = "serif_semibold"
+    hold_highlight: bool = False
+    max_font_ratio: float | None = None
 
     def __post_init__(self) -> None:
         if self.style == "extracted_overlay" and self.overlay_image_path is None:
@@ -142,6 +203,12 @@ class SpeechBubbleSpec:
         x0, y0, x1, y1 = self.box_ratio
         if x1 <= x0 or y1 <= y0:
             raise ComicError(f"invalid box_ratio {self.box_ratio}", fix="ensure x1 > x0 and y1 > y0")
+        if self.text_box_ratio is not None:
+            a, b, c, d = self.text_box_ratio
+            if self.style != "extracted_overlay" or not self.text.strip() or not (0 <= a < c <= 1 and 0 <= b < d <= 1):
+                raise ComicError("invalid paper bubble text box", fix="use extracted_overlay with text and a text_box_ratio inside the bubble")
+        if self.max_font_ratio is not None and not (0.0 < self.max_font_ratio <= 1.0):
+            raise ComicError(f"invalid max_font_ratio {self.max_font_ratio}", fix="set max_font_ratio within (0, 1]")
 
 
 @dataclass(frozen=True)

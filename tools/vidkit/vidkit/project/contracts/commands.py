@@ -12,18 +12,12 @@ from ..models.options import (
     DoctorOptions,
     FrameOptions,
     FxDemoOptions,
-    JoinVoiceOptions,
     MakeOptions,
-    NewOptions,
     NextOptions,
-    PacingOptions,
-    RetimeOptions,
     ReviewOptions,
     SceneOptions,
     SoundOptions,
-    SplitOptions,
     StoryboardOptions,
-    SubtitlesOptions,
 )
 
 __all__ = [
@@ -34,17 +28,11 @@ __all__ = [
     "DescribeCommand",
     "FrameCommand",
     "FxDemoCommand",
-    "JoinVoiceCommand",
     "MakeCommand",
-    "NewCommand",
     "NextCommand",
-    "PacingCommand",
-    "RetimeCommand",
     "ReviewCommand",
     "SceneCommand",
-    "SplitCommand",
     "StoryboardCommand",
-    "SubtitlesCommand",
 ]
 
 
@@ -112,46 +100,6 @@ class ReviewCommand(ABC):
         """Run video review with typed options and return exit code."""
 
 
-class SubtitlesCommand(ABC):
-    """Make the SRT of a project from its voice and script."""
-
-    @abstractmethod
-    def run(self, options: SubtitlesOptions) -> int:
-        """Make subtitles with typed options and return exit code."""
-
-
-class JoinVoiceCommand(ABC):
-    """Join the voice clips of the scenes into one voice file."""
-
-    @abstractmethod
-    def run(self, options: JoinVoiceOptions) -> int:
-        """Join voice clips with typed options and return exit code."""
-
-
-class PacingCommand(ABC):
-    """Measure pauses and breaths against script pause marks."""
-
-    @abstractmethod
-    def run(self, options: PacingOptions) -> int:
-        """Inspect pacing with typed options and return exit code."""
-
-
-class RetimeCommand(ABC):
-    """Cut and retime voice into sentences with chosen pauses."""
-
-    @abstractmethod
-    def run(self, options: RetimeOptions) -> int:
-        """Retime voice with typed options and return exit code."""
-
-
-class NewCommand(ABC):
-    """Make the folder of a new video project."""
-
-    @abstractmethod
-    def run(self, options: NewOptions) -> int:
-        """Create new video project with typed options and return exit code."""
-
-
 class NextCommand(ABC):
     """Where a project stands and the one step to take next."""
 
@@ -190,14 +138,6 @@ class StoryboardCommand(ABC):
     @abstractmethod
     def run(self, options: StoryboardOptions) -> int:
         """Draw storyboard frames and contact sheets and return exit code."""
-
-
-class SplitCommand(ABC):
-    """Split `scenes.json` into one file per scene with `include` entries."""
-
-    @abstractmethod
-    def run(self, options: SplitOptions) -> int:
-        """Split the project's scene file and return exit code."""
 
 
 class DescribeCommand(ABC):

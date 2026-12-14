@@ -23,4 +23,5 @@ Mỗi mô-đun một tệp, theo mẫu `.agents/templates/module-design.md`: h�
 | `qa` | [qa.md](qa.md) | v0.2, một lượt rà soát; lint (năm quy tắc), kiểm tệp, kiểm video `AU/VI/MO/TX` và tờ ghép (mục 12) | EPIC-009Q, EPIC-009T |
 | `niche` | [niche.md](niche.md) | v0.1, chưa rà soát độc lập; năm tình huống mẫu, gói ngách (`pack.json`), chính sách bản đồ, hai ngôn ngữ | EPIC-009V |
 | `intent` | [intent.md](intent.md) | v0.1, đã cài đặt (`D-196`, `VK-113`); dịch ý định 3 tầng (`pack`, `registry`, `shots`) thành lớp cấp thấp + `ExpansionReport` | EPIC-035D |
+| `timeline` | [timeline.md](timeline.md) | v0.5: đọc, giải giây, khung tỷ lệ, biên dịch (EPIC-041B), luật `TL-nn` và bảng (EPIC-041D) đã cài; nối `project` và lệnh ở EPIC-041C (`D-211`, `D-213`) | EPIC-041A, EPIC-041B, EPIC-041D |
 | `project` | [project.md](project.md) | v0.2, một lượt rà soát; gốc ghép nối, các lệnh `video-*`, manifest | EPIC-009U |

@@ -1,0 +1,99 @@
+{
+  "sha256": "e45c7adaffef2f28a6af589de9dafa23393d65211ef6f07513777f49346c61be",
+  "frames": 7090,
+  "duration": 709.0,
+  "bytes": 45555771,
+  "identical_decoded_audio_to_v229": true,
+  "shots_with_added_story_motion": 60,
+  "story_shots_preserved": 15,
+  "art_mattes": [
+    {
+      "start": 226.5,
+      "end": 310.0,
+      "zone": "Notebook Polaroid",
+      "bounds": [
+        0.69,
+        0.113,
+        0.912,
+        0.453
+      ]
+    },
+    {
+      "start": 310.0,
+      "end": 384.3,
+      "zone": "Recall art over fixed paper prompt",
+      "bounds": [
+        0,
+        0,
+        1,
+        0.724
+      ]
+    },
+    {
+      "start": 384.3,
+      "end": 413.6,
+      "zone": "Your Turn art over response area",
+      "bounds": [
+        0,
+        0,
+        1,
+        0.685
+      ]
+    },
+    {
+      "start": 413.6,
+      "end": 423.1,
+      "zone": "Replay title upper picture",
+      "bounds": [
+        0,
+        0,
+        1,
+        0.734
+      ]
+    },
+    {
+      "start": 649.6,
+      "end": 672.5,
+      "zone": "Takeaways Polaroid",
+      "bounds": [
+        0.081,
+        0.295,
+        0.355,
+        0.729
+      ]
+    },
+    {
+      "start": 672.5,
+      "end": 679.8,
+      "zone": "Café farewell art",
+      "bounds": [
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "start": 679.8,
+      "end": 697.0,
+      "zone": "Outro upper café behind pose swaps",
+      "bounds": [
+        0,
+        0,
+        1,
+        0.475
+      ]
+    },
+    {
+      "start": 697.0,
+      "end": 709.0,
+      "zone": "End Screen table under CTA and platform zone",
+      "bounds": [
+        0,
+        0.65,
+        1,
+        1
+      ]
+    }
+  ]
+}

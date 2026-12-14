@@ -125,7 +125,7 @@ class TestCommand(unittest.TestCase):
         project = JsonProjectLoader(tmp).load(folder)
         shared = tmp / "sounds"
         cues = (SoundCue(project.voice, 0.0), SoundCue(shared / "BGM-01_solemn.mp3", 0.0, -20.0, seconds=5.0), SoundCue(shared / "SFX-02_hit.mp3", 1.0, -10.0, seconds=sfx_seconds))
-        built = NS(cues=cues, seconds=10.0, loudness=Loudness(-14.0, -1.0), scene_spans=(SceneSpan("SC-1", 0.0, 5.0), SceneSpan("SC-2", 5.0, 10.0)))
+        built = NS(cues=cues, seconds=10.0, loudness=Loudness(-14.0, -1.0), scene_spans=(SceneSpan("SC-1", 0.0, 5.0), SceneSpan("SC-2", 5.0, 10.0)), scene_file=SceneFileReader().read(folder / "scenes.json", "en"))
         mixer, meter, reporter = SpyMixer(), FakeMeter(levels=Levels(-14.2, 5.0, -2.0), means=means), JsonReporter()
         command = StandardSoundCommand(JsonProjectLoader(tmp), JsonNichePackLoader(tmp), meter, mixer, reporter, repo_finder=lambda p: tmp, runner=runner)
         with mock.patch.object(video_sound_cli, "compose_video", return_value=(built, None, None)), contextlib.redirect_stderr(io.StringIO()):
@@ -182,17 +182,9 @@ class TestCommand(unittest.TestCase):
         self.assertEqual((f["severity"], f["scene"], f["second"]), ("warning", "SC-1", 0.0))
         self.assertTrue(f["fix"])
 
-    def test_the_default_margin_is_the_tool_s_and_a_bad_scene_file_is_an_error(self):
-        """VK-110: with no `--under-margin` the tool's default applies; a `--scenes` file that is not there stops with a fix."""
+    def test_the_default_margin_is_the_tools(self):
+        """VK-110: with no `--under-margin` the tool's default applies."""
         self.assertGreater(DEFAULT_UNDER_MARGIN_DB, 0)
-        with tempfile.TemporaryDirectory() as tmp:
-            folder = make(Path(tmp))
-            reporter = JsonReporter()
-            command = StandardSoundCommand(JsonProjectLoader(Path(tmp)), JsonNichePackLoader(Path(tmp)), FakeMeter(), SpyMixer(), reporter, repo_finder=lambda p: Path(tmp))
-            with contextlib.redirect_stderr(io.StringIO()):
-                code = command.run(SoundOptions(folder, scenes=Path(tmp) / "nope.json", repo=Path(tmp)))
-        self.assertEqual(code, 1)
-        self.assertTrue(reporter.envelope("video-sound", code)["error"]["fix"])
 
 
 class TestMixerCommand(unittest.TestCase):

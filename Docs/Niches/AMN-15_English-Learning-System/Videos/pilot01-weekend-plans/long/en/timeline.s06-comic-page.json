@@ -1,0 +1,223 @@
+{
+  "$schema": "../../../../../../../tools/vidkit/docs/schema/timeline.schema.json",
+  "schema": "timeline/1",
+  "loudness": {
+    "lufs": -14.0,
+    "true_peak_db": -1.6
+  },
+  "comment": "Pilot 01 S06 comic-page rehearsal, S06a–c through the payoff. Owner art with deterministic crops and editable phone UI.",
+  "pictures": {
+    "setup": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/setup.jpg"
+    },
+    "inset-base": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/inset-base.jpg"
+    },
+    "cap-down": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/cap-down.jpg"
+    },
+    "cap-up": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/cap-up.jpg"
+    },
+    "payoff": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/payoff.jpg"
+    },
+    "phone-inset": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/phone-inset.jpg"
+    },
+    "phone-scroll": {
+      "file": "produce/VP-026_en/plates_render/s06-comic-page/phone-scroll.jpg"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S06-setup",
+          "picture": "setup",
+          "end": 6.24
+        },
+        {
+          "id": "S06-inset-base",
+          "picture": "inset-base",
+          "end": 17.206,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S06-cap-down",
+          "picture": "cap-down",
+          "end": 17.66,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S06-cap-up",
+          "picture": "cap-up",
+          "end": 19.74,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        },
+        {
+          "id": "S06-payoff",
+          "picture": "payoff",
+          "end": 22.43,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.034
+          }
+        }
+      ]
+    },
+    {
+      "name": "dialogue",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "FP15",
+          "audio": "../../assets/audio/lines/final-pacing/FP15.mp3",
+          "start": 0.24,
+          "text": "First, the art exhibit. Then lunch at twelve thirty, the bookshop at one fifteen, and—"
+        },
+        {
+          "id": "FP16",
+          "audio": "../../assets/audio/lines/final-pacing/FP16.mp3",
+          "start": 6.24,
+          "text": "Wait. One fifteen?"
+        },
+        {
+          "id": "FP17",
+          "audio": "../../assets/audio/lines/final-pacing/FP17.mp3",
+          "start": 8.362,
+          "text": "Yep! I checked how long it takes to get there."
+        },
+        {
+          "id": "FP18",
+          "audio": "../../assets/audio/lines/final-pacing/FP18.mp3",
+          "start": 11.392,
+          "text": "Of course you did."
+        },
+        {
+          "id": "FP19",
+          "audio": "../../assets/audio/lines/final-pacing/FP19.mp3",
+          "start": 13.336,
+          "text": "Oh! And there's a little bakery nearby. We can go there at two!"
+        },
+        {
+          "id": "FP20",
+          "audio": "../../assets/audio/lines/final-pacing/FP20.mp3",
+          "start": 18.056,
+          "text": "When do we breathe?"
+        },
+        {
+          "id": "FP21",
+          "audio": "../../assets/audio/lines/final-pacing/FP21.mp3",
+          "start": 19.866,
+          "text": "Wait. I can fit that in."
+        }
+      ]
+    },
+    {
+      "name": "beds",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "S06-room",
+          "sound": "../../assets/audio/sfx/SFX-05_cafe-ambience_take2.mp3",
+          "start": 0,
+          "end": 22.43,
+          "loop": true,
+          "fade_in": 0.18,
+          "fade_out": 0.24
+        }
+      ]
+    },
+    {
+      "name": "page-panels",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "phone-inset",
+          "start": 6.24,
+          "end": 15.63,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "inset",
+            "picture": "phone-inset",
+            "polygon": [
+              [
+                0.59,
+                0.153
+              ],
+              [
+                0.984,
+                0.126
+              ],
+              [
+                0.984,
+                0.859
+              ],
+              [
+                0.583,
+                0.829
+              ]
+            ],
+            "border_width_ratio": 0.003,
+            "border_colour": [
+              51,
+              39,
+              41
+            ],
+            "enter_seconds": 0.18,
+            "enter_offset": [
+              0.05,
+              0
+            ]
+          }
+        },
+        {
+          "id": "phone-scroll",
+          "start": 15.63,
+          "end": 17.206,
+          "layer": {
+            "fx": "comic-panel",
+            "kind": "polygon",
+            "picture": "phone-scroll",
+            "polygon": [
+              [
+                0.59,
+                0.153
+              ],
+              [
+                0.984,
+                0.126
+              ],
+              [
+                0.984,
+                0.859
+              ],
+              [
+                0.583,
+                0.829
+              ]
+            ],
+            "border_width_ratio": 0.003,
+            "border_colour": [
+              51,
+              39,
+              41
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "schema": "amn15-episode-learning/1",
+  "publication": {
+    "channel_name": "The Corner Stories",
+    "series_title": "The Corner Notebook",
+    "episode_number": 1,
+    "episode_title": "Weekend Plans",
+    "slug": "weekend-plans",
+    "level_range": "A2-B1",
+    "visual_mode": "hybrid",
+    "cast": [
+      "gemma",
+      "cap"
+    ],
+    "booklet_url": "#not-published",
+    "opening_bg_image": "visual-references/prototypes/wave2_TPL-01_bg_clean.jpg"
+  },
+  "story_recap": {
+    "transition_style": "panel_strip",
+    "panels": [
+      {
+        "panel_image": "../Videos/pilot01-weekend-plans/assets/images/MF-05_cafe-reunion.jpg",
+        "speaker": "cap",
+        "line_text": "Morning! Sorry again about last night. What did you end up doing?"
+      }
+    ]
+  },
+  "learning_items": [
+    {
+      "id": "something-came-up",
+      "order": 1,
+      "phrase": "Something came up.",
+      "meaning_en": "An unexpected problem changed my plans.",
+      "note_variant": "visual_meaning",
+      "character_author": "gemma",
+      "character_note": "Same friends. New plan!",
+      "visual_example": {
+        "image": "../Videos/pilot01-weekend-plans/assets/images/MF-02_cap-work-error.jpg",
+        "caption": "A change of plans",
+        "context_line": "Something came up."
+      },
+      "replay": {
+        "speaker": "cap",
+        "line_text": "Something came up.",
+        "audio_ref": "../../assets/audio/lines/R01_ans_something_came_up.mp3",
+        "highlight_span": "Something came up."
+      },
+      "recall": {
+        "difficulty": "easy",
+        "prompt": "What could you say?",
+        "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-02_cap-work-error.jpg",
+        "wait_sec": 3.5,
+        "answer_text": "Something came up.",
+        "answer_audio_ref": "../../assets/audio/lines/R01_ans_something_came_up.mp3"
+      },
+      "fill_blank": {
+        "sentence_with_blank": "____ came up.",
+        "answer": "Something"
+      },
+      "passive_listening": {
+        "mode": "sentence_repeat",
+        "pause_sec": 1.5,
+        "repeat_count": 1,
+        "lines": [
+          {
+            "speaker": "cap",
+            "line_text": "Something came up.",
+            "audio_ref": "../../assets/audio/lines/R01_ans_something_came_up.mp3"
+          }
+        ]
+      },
+      "phrase_display": "Something\ncame up."
+    },
+    {
+      "id": "rain-check",
+      "order": 2,
+      "phrase": "Can we take a rain check?",
+      "meaning_en": "Can we do this another time?",
+      "note_variant": "before_after",
+      "character_author": "gemma",
+      "character_note": "Same friends. New plan!",
+      "visual_example": {
+        "image": "../Videos/pilot01-weekend-plans/assets/images/MF-03B_cap-call.jpg",
+        "caption": "A change of plans",
+        "context_line": "Can we take a rain check?"
+      },
+      "before_after": {
+        "before_label": "BEFORE",
+        "before_text": "Friday\n6 PM",
+        "after_label": "AFTER",
+        "after_text": "Saturday\n10 AM"
+      },
+      "replay": {
+        "speaker": "cap",
+        "line_text": "Can we take a rain check?",
+        "audio_ref": "../../assets/audio/lines/R02_ans_rain_check.mp3",
+        "highlight_span": "Can we take a rain check?"
+      },
+      "recall": {
+        "difficulty": "easy",
+        "prompt": "What could you say?",
+        "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-03B_cap-call.jpg",
+        "wait_sec": 3.5,
+        "answer_text": "Can we take a rain check?",
+        "answer_audio_ref": "../../assets/audio/lines/R02_ans_rain_check.mp3"
+      },
+      "fill_blank": {
+        "sentence_with_blank": "____ we take a rain check?",
+        "answer": "Can"
+      },
+      "passive_listening": {
+        "mode": "sentence_repeat",
+        "pause_sec": 1.5,
+        "repeat_count": 1,
+        "lines": [
+          {
+            "speaker": "cap",
+            "line_text": "Can we take a rain check?",
+            "audio_ref": "../../assets/audio/lines/R02_ans_rain_check.mp3"
+          }
+        ]
+      },
+      "phrase_display": "Can we take\na rain check?"
+    },
+    {
+      "id": "ended-up",
+      "order": 3,
+      "phrase": "ended up + -ing",
+      "meaning_en": "This is what happened in the end.",
+      "note_variant": "visual_meaning",
+      "character_author": "gemma",
+      "character_note": "Same friends. New plan!",
+      "visual_example": {
+        "image": "../Videos/pilot01-weekend-plans/assets/images/MF-04B_gemma-sofa-fullbleed.jpg",
+        "caption": "A change of plans",
+        "context_line": "ended up + -ing"
+      },
+      "replay": {
+        "speaker": "gemma",
+        "line_text": "I ended up watching a whole show in my pajamas.",
+        "audio_ref": "../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3",
+        "highlight_span": "ended up + -ing"
+      },
+      "recall": {
+        "difficulty": "easy",
+        "prompt": "What could you say?",
+        "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-04B_gemma-sofa-fullbleed.jpg",
+        "wait_sec": 3.5,
+        "answer_text": "ended up + -ing",
+        "answer_audio_ref": "../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3"
+      },
+      "fill_blank": {
+        "sentence_with_blank": "____ up + -ing",
+        "answer": "ended"
+      },
+      "passive_listening": {
+        "mode": "sentence_repeat",
+        "pause_sec": 1.5,
+        "repeat_count": 1,
+        "lines": [
+          {
+            "speaker": "gemma",
+            "line_text": "I ended up watching a whole show in my pajamas.",
+            "audio_ref": "../../assets/audio/lines/R03_ans_ended_up_pajamas.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pretty-chill",
+      "order": 4,
+      "phrase": "It was pretty chill.",
+      "meaning_en": "It was relaxed and easy.",
+      "note_variant": "visual_meaning",
+      "character_author": "gemma",
+      "character_note": "Same friends. New plan!",
+      "visual_example": {
+        "image": "../Videos/pilot01-weekend-plans/assets/images/MF-05_cafe-reunion.jpg",
+        "caption": "A change of plans",
+        "context_line": "It was pretty chill."
+      },
+      "replay": {
+        "speaker": "gemma",
+        "line_text": "It was pretty chill.",
+        "audio_ref": "../../assets/audio/lines/R04_ans_pretty_chill.mp3",
+        "highlight_span": "It was pretty chill."
+      },
+      "recall": {
+        "difficulty": "easy",
+        "prompt": "What could you say?",
+        "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-05_cafe-reunion.jpg",
+        "wait_sec": 3.5,
+        "answer_text": "It was pretty chill.",
+        "answer_audio_ref": "../../assets/audio/lines/R04_ans_pretty_chill.mp3"
+      },
+      "fill_blank": {
+        "sentence_with_blank": "____ was pretty chill.",
+        "answer": "It"
+      },
+      "passive_listening": {
+        "mode": "sentence_repeat",
+        "pause_sec": 1.5,
+        "repeat_count": 1,
+        "lines": [
+          {
+            "speaker": "gemma",
+            "line_text": "It was pretty chill.",
+            "audio_ref": "../../assets/audio/lines/R04_ans_pretty_chill.mp3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "play-it-by-ear",
+      "order": 5,
+      "phrase": "Let's play it by ear.",
+      "meaning_en": "Let's decide as we go.",
+      "note_variant": "visual_meaning",
+      "character_author": "gemma",
+      "character_note": "Same friends. New plan!",
+      "visual_example": {
+        "image": "../Videos/pilot01-weekend-plans/assets/images/MF-09_street-callback.jpg",
+        "caption": "A change of plans",
+        "context_line": "Let's play it by ear."
+      },
+      "replay": {
+        "speaker": "gemma",
+        "line_text": "Let's play it by ear.",
+        "audio_ref": "../../assets/audio/lines/R05_ans_play_it_by_ear.mp3",
+        "highlight_span": "Let's play it by ear."
+      },
+      "recall": {
+        "difficulty": "easy",
+        "prompt": "What could you say?",
+        "question_image": "../Videos/pilot01-weekend-plans/assets/images/MF-09_street-callback.jpg",
+        "wait_sec": 3.5,
+        "answer_text": "Let's play it by ear.",
+        "answer_audio_ref": "../../assets/audio/lines/R05_ans_play_it_by_ear.mp3"
+      },
+      "fill_blank": {
+        "sentence_with_blank": "____ play it by ear.",
+        "answer": "Let's"
+      },
+      "passive_listening": {
+        "mode": "sentence_repeat",
+        "pause_sec": 1.5,
+        "repeat_count": 1,
+        "lines": [
+          {
+            "speaker": "gemma",
+            "line_text": "Let's play it by ear.",
+            "audio_ref": "../../assets/audio/lines/R05_ans_play_it_by_ear.mp3"
+          }
+        ]
+      },
+      "phrase_display": "Let's play it\nby ear."
+    }
+  ],
+  "your_turn": {
+    "context_image": "../Videos/pilot01-weekend-plans/assets/images/MF-10_office-pov-lunch.jpg",
+    "speaker": "gemma",
+    "prompt": "Hey! A bunch of us are grabbing lunch—want to come?",
+    "prompt_audio_ref": "../../assets/audio/lines/T16_gemma_b08_lunch.mp3",
+    "wait_sec": 7.0,
+    "one_natural_reply": {
+      "label": "One natural reply",
+      "text": "I'd love to, but something came up.\nCan I take a rain check?",
+      "audio_ref": "../../assets/audio/lines/T17_cap_b08_sample.mp3"
+    },
+    "alternative_replies": [
+      "Sorry, I can't make it today. Another time?"
+    ],
+    "roleplay_prompts": [
+      {
+        "title": "A change of plans",
+        "scenario": "You have to work through lunch.",
+        "partner_a_prompt": "Want to join us for lunch?",
+        "starter_phrases": [
+          "I'd love to, but..."
+        ]
+      }
+    ]
+  },
+  "passive_listening": {
+    "environment_image": "environments/env-01_corner-cafe-morning_a.jpg",
+    "speakers": [
+      {
+        "character_id": "gemma",
+        "side": "left",
+        "default_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_tactile_listening.png"
+      },
+      {
+        "character_id": "cap",
+        "side": "right",
+        "default_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/cap_tactile_listening.png"
+      }
+    ],
+    "intro": {
+      "text": "Listen and enjoy.",
+      "duration_sec": 2
+    },
+    "outro": {
+      "text": "See you next time!",
+      "duration_sec": 2
+    },
+    "default_mode": "sentence_repeat",
+    "default_pause_sec": 1.5,
+    "lines": [
+      {
+        "speaker": "cap",
+        "line_text": "Hey Gemma, I'm so sorry—",
+        "duration_sec": 2.38,
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_surprised.png"
+      },
+      {
+        "speaker": "cap",
+        "line_text": "something came up at work.",
+        "duration_sec": 1.5100000000000002,
+        "highlight_span": "something came up",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_worried.png"
+      },
+      {
+        "speaker": "cap",
+        "line_text": "Can we take a rain check on tonight?",
+        "duration_sec": 1.73,
+        "highlight_span": "take a rain check",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_thoughtful.png"
+      },
+      {
+        "speaker": "cap",
+        "line_text": "Tomorrow at ten?",
+        "duration_sec": 1.1560208333333328,
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_thoughtful.png"
+      },
+      {
+        "speaker": "gemma",
+        "line_text": "Oh... okay. Tomorrow at ten works.",
+        "duration_sec": 3.603,
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_happy.png"
+      },
+      {
+        "speaker": "cap",
+        "line_text": "something came up at work.",
+        "duration_sec": 1.5100000000000002,
+        "highlight_span": "something came up",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_worried.png"
+      },
+      {
+        "speaker": "cap",
+        "line_text": "Can we take a rain check on tonight?",
+        "duration_sec": 1.73,
+        "highlight_span": "take a rain check",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_thoughtful.png"
+      },
+      {
+        "speaker": "cap",
+        "line_text": "Tomorrow at ten?",
+        "duration_sec": 1.1560208333333328,
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_thoughtful.png"
+      },
+      {
+        "speaker": "gemma",
+        "line_text": "Oh... okay. Tomorrow at ten works.",
+        "duration_sec": 3.603,
+        "highlight_span": "",
+        "left_sprite": "../Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_happy.png"
+      }
+    ]
+  },
+  "closure": {
+    "summary_title": "5 Things to Remember",
+    "summary_takeaway": "Plans can change. Keep talking!",
+    "closure_image": "environments/env-01_corner-cafe-morning_b.jpg",
+    "callback_quote": "Let's play it by ear.",
+    "callback_speaker": "gemma",
+    "booklet_cta_text": "Your free illustrated notebook. Link in the description.",
+    "end_screen": {
+      "next_episode_label": "Next story",
+      "playlist_label": "More stories",
+      "safe_zone_note": "Keep the right side clear for native YouTube elements."
+    },
+    "series_preview_slot": [],
+    "notebook_bg_image": "visual-references/prototypes/wave1_v3_TPL-02_bg_clean.jpg",
+    "summary_bg_image": "visual-references/prototypes/wave1_v3_TPL-06_bg_clean.jpg",
+    "end_screen_bg_image": "environments/env-01_corner-cafe-morning_b.jpg"
+  },
+  "booklet_pages": {
+    "BK-01": "visual-references/prototypes/wave2_BK-01_episode-cover.jpg",
+    "BK-02": "visual-references/prototypes/wave2_BK-02_story-recap.jpg",
+    "BK-03": "visual-references/prototypes/wave1_v2_BK-03_character-learning-notes.jpg",
+    "BK-04": "visual-references/prototypes/wave2_BK-04_cap-field-notes.jpg",
+    "BK-05": "visual-references/prototypes/wave2_BK-05_your-turn-exercises.jpg",
+    "BK-06": "visual-references/prototypes/wave2_BK-06_answer-key-back-cover.jpg"
+  }
+}

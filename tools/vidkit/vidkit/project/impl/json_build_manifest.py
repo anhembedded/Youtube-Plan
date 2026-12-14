@@ -12,6 +12,7 @@ from vidkit.qa import CheckRow, Finding, Levels
 from ..contracts.clock import Clock
 from ..contracts.manifest import BuildManifest
 from ..models.video_project import VideoProject
+from .timeline_assets import timeline_files
 from .scene_includes import include_files
 
 __all__ = ["JsonBuildManifest"]
@@ -34,6 +35,11 @@ class JsonBuildManifest(BuildManifest):
         self._repo, self._clock = Path(repo_root).resolve(), clock
 
     def _inputs(self, project: VideoProject) -> dict[str, Path]:
+        if project.timeline:               # the voice and the subtitles are made by the build under `build/`, so they are not inputs (VK-168)
+            found = {"script": project.script, "project": project.folder / "project.json", **timeline_files(project)}
+            if project.register is not None:
+                found["register"] = project.register       # a changed source or licence makes the build stale
+            return {name: path for name, path in found.items() if Path(path).is_file()}
         found = {"script": project.script, "voice": project.voice, "subtitles": project.subtitles, "scenes": project.scenes or project.folder / "scenes.json", "project": project.folder / "project.json"}
         if project.music is not None:
             found["music"] = project.music
@@ -42,7 +48,7 @@ class JsonBuildManifest(BuildManifest):
     def _required(self, project: VideoProject) -> dict[str, Path]:
         """The inputs, every one of which must exist when the manifest is written."""
         inputs = self._inputs(project)
-        for name in ("script", "voice", "subtitles", "scenes", "project"):
+        for name in (("script", "project") if project.timeline else ("script", "voice", "subtitles", "scenes", "project")):
             if name not in inputs:
                 raise VidkitError(f"the {name} the video is built from does not exist", file=str(project.folder), fix="check the inputs of the project before writing the manifest")
         return inputs

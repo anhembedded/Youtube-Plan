@@ -105,3 +105,24 @@ Kết luận ngắn: thiết kế khóa đệm (đệm theo cảnh, khóa gồm 
 3. **Rủi ro đệm cũ:** xem B1, B2, N1, N3. Phần đã kiểm là đúng: khóa gồm `slot.frames`, đối tượng cảnh (độ dài khung con đã gồm phần `Join` đuôi, `project_scene_builder.py:~85`, nên `Join` vào cảnh k bắt được độ dài cảnh k−1 qua `fingerprint(scenes[k-1])`), `joins[k-1]`, `easing`, muối (thư viện, ffmpeg, chất lượng, tên lớp lấy mẫu, trộn, chữ, làm méo, theme, tệp phông). `.part` rồi `os.replace` nên không để lại đoạn nửa vời. Băm tập hợp và từ điển sắp theo `repr` nên chỉ gây trượt chứ không gây khung cũ khi `repr` có địa chỉ.
 4. **Lời Resume so với mã:** bảng ở mục 4.
 5. **OpenCV và `canonical_fx`:** quy ước nửa điểm ảnh (`inv.c + 0.5*(inv.a + inv.b - 1)`) đúng (đã đối chiếu với `affine.py:94`: Pillow dùng tâm điểm ảnh với bicubic dịch 0,5). Lỗi nằm ở N4, N5, M9. Biên của `canonical_fx` ở N7.
+
+---
+
+## 6. Xử lý các phát hiện (EPIC-039I, 2026-12-03)
+
+**Giới hạn của rà soát:** ba người rà là phiên Claude mới, độc lập về ngữ cảnh, không độc lập về mô hình (cùng họ Sonnet 5.5). Bước kiểm người thật là phê duyệt của owner ở cuối epic.
+
+### 6.1 Hai lỗi chặn của đợt rà thứ hai (đệm cảnh) — đã sửa, có test hồi quy
+| Lỗi | Sửa | Test |
+| :--- | :--- | :--- |
+| Mã lớp vẽ không nằm trong khóa đệm: `__version__` là hằng số, sửa `draw()` vẫn trúng đoạn cũ | `source_digest` băm mọi `.py` của gói, đưa vào muối (`scene_cache_wiring.py`) | `test_regression_vk147_editing_a_layer_changes_the_digest` |
+| Đoạn lưu không đọc được không bị xóa, mọi lần dựng sau lỗi lại | `_read_or_drop` xóa khóa và báo `RenderError` có `fix`; `_compare` bắt `VidkitError` | `test_regression_unreadable_segment_is_deleted_and_the_next_build_draws_it` |
+
+### 6.2 Lỗi cần sửa của E — đã sửa, có test hồi quy
+- `mixed_camera_units` sập với `units` không băm được; nay bỏ qua giá trị sai kiểu (bộ đọc tự báo lỗi `units`) và cảnh báo nêu tên camera đang ở pixel.
+- `convert_cameras` cho NaN qua phép thử vòng tròn (`err > tol` sai với NaN); nay dùng `not err <= tol`.
+- `video-scenes-units` sập với `picture_tones.crop` lạ hoặc ảnh không đọc được; nay giữ pixel và nói lý do.
+- Test: `test_regression_unhashable_units_does_not_crash_the_lint`, `..._mixed_lint_names_the_pixel_camera`, `..._nan_key_is_kept_in_pixels`, `..._odd_crop_keeps_pixels`.
+
+### 6.3 Các mục của nhật ký đầu (B1, B2, N1 đến N10, M1 đến M9)
+Chưa đối chiếu lại từng mục trong đợt này; tác giả không ghi "đã sửa" cho mục nào chưa kiểm. Đã đọc lại mã hiện tại và thấy: bộ làm méo OpenCV nhân alpha trước khi thu nhỏ và làm tròn lên khi chia khối (N4, N5 khớp lỗi đã sửa); `canonical_fx` trả nguyên giá trị không phải chuỗi (N7 phần không băm được); lệnh `video-scenes-migrate` đã bị bỏ (D-209) nên N6, M6 hết hiệu lực. Đã thấy sửa trong mã: B1 (`MapPlate.__scene_cache_fingerprint__` băm dữ liệu bản đồ) và B2 (`LocalFileFingerprintReader` băm nội dung thư mục). Cũng đã kiểm: N1 (`_compare` xóa đoạn lệch), N3 (SPEC VK-145 không còn nói làm tròn) và N9 (SPEC VK-151 sửa cho khớp mã) xong. Đợt sau cùng (cùng ngày) đã xử lý: N2 (bộ băm chỉ qua cổng đọc tệp, không gọi hệ tệp), N8 (SAD ghi các cổng mới), M1 (đã thử ghi và đọc lại 29,97, 23,976 và 24 khung/giây: khung khớp từng byte, không phải lỗi), M2 (tên `.part` có pid), M3 (`--scene-cache-gb` phải trên 0), M4 (`prune` chạy cả khi bộ mã hóa dừng sớm), M5 (báo khi đệm được yêu cầu mà không dùng được), M7 (test so `NAME_CLASH` với sổ đăng ký). Các mục còn lại **còn mở**: N10 (nhiễu của mốc 157 s, chỉ một lần đo), M8 (cụm lặp luôn trúng lần đầu) và M9 (điểm ảnh biên bán trong suốt của OpenCV khi dịch phân số), ghi ở task I để owner quyết thứ tự.

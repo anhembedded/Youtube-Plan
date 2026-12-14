@@ -88,6 +88,6 @@
 
 ### Khối Ký duyệt Cổng cứng `🔴 HG-1` (Owner Sign-off)
 
-- **Ngày và lời duyệt:** `2026-12-03` — Owner: *"Duyet"*
-- **Hướng được duyệt, phiên bản và điều kiện:** `Blueprint v1.0` (`Long 16:9`, 3 hồi + pha Transfer, giữ điều kiện khóa `VA-04` Foley SFX `CC0` trước `HG-2`)
+- **Ngày và lời duyệt:** `2026-12-03` — Owner: *"Duyet"* (bản gốc `v1.0`); cập nhật mở rộng `2026-12-03` — Owner: *"duyet"* cho `long/04_STORY_ARCHITECTURE.md v1.1` (bổ sung bối cảnh triển lãm đóng cửa + chợ nghệ thuật, giao Layer 6 tính số Master Frame tối ưu theo `C3`, `Selective Reinforcement` ở `B06`, và `7.0s` baseline Transfer đọc mẫu bằng giọng `Cap/Mark`).
+- **Hướng được duyệt, phiên bản và điều kiện:** `Blueprint v1.0` + Addendum `04 v1.1` (`Long 16:9`, 3 hồi + Callback + Transfer `~220s`, giữ điều kiện khóa `VA-04` Foley SFX `CC0` trước `HG-2`)
 - **Packaging và `REVALIDATION_SCOPE`:** `PACKAGING-LOCKED` (*When Weekend Plans Fall Through*)

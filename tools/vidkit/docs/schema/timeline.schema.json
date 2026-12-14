@@ -1,0 +1,567 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "timeline.schema.json",
+  "title": "vidkit timeline.json (VK-162, D-211)",
+  "description": "One build of one video in one language as tracks of clips. Clip-level seconds are video seconds; times inside a clip's layer are seconds from the start of that clip. Paths are relative to this file. The video lasts until the end of the last clip of the video track.",
+  "type": "object",
+  "required": [
+    "schema",
+    "tracks"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "comment": {
+      "type": "string"
+    },
+    "schema": {
+      "const": "timeline/1"
+    },
+    "pictures": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "file": {
+            "type": "string"
+          },
+          "tone": {
+            "type": "object",
+            "description": "as picture_tones of scenes.json (crop, tone)"
+          },
+          "subjects": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/$defs/box"
+            }
+          }
+        }
+      }
+    },
+    "clips": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "description": "source video files or PNG sequence folders by VA id"
+    },
+    "motions": {
+      "type": "object",
+      "description": "motion graphics by id, as in scenes.json"
+    },
+    "loudness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lufs"
+      ],
+      "properties": {
+        "lufs": {
+          "type": "number"
+        },
+        "true_peak_db": {
+          "type": "number"
+        }
+      }
+    },
+    "tracks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/track"
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "kind": {
+                "const": "video"
+              }
+            }
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "properties": {
+              "kind": {
+                "const": "voice"
+              }
+            }
+          },
+          "minContains": 0,
+          "maxContains": 1
+        }
+      ]
+    }
+  },
+  "$defs": {
+    "box": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "minItems": 4,
+      "maxItems": 4,
+      "description": "[x0, y0, x1, y1] as ratios of the picture"
+    },
+    "ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "after": {
+          "type": "string",
+          "description": "end of this clip"
+        },
+        "with": {
+          "type": "string",
+          "description": "start of this clip"
+        },
+        "plus": {
+          "type": "number",
+          "description": "seconds added, may be negative"
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "after"
+          ]
+        },
+        {
+          "required": [
+            "with"
+          ]
+        }
+      ]
+    },
+    "time": {
+      "oneOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "$ref": "#/$defs/ref"
+        }
+      ]
+    },
+    "frame": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "box": {
+          "$ref": "#/$defs/box"
+        },
+        "focus": {
+          "type": "string"
+        },
+        "zoom": {
+          "type": "number",
+          "minimum": 1
+        },
+        "anchor": {
+          "enum": [
+            "center",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        }
+      },
+      "not": {
+        "required": [
+          "box",
+          "focus"
+        ]
+      }
+    },
+    "clip": {
+      "type": "object",
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "comment": {
+          "type": "string"
+        },
+        "start": {
+          "$ref": "#/$defs/time"
+        },
+        "end": {
+          "$ref": "#/$defs/time"
+        },
+        "duration": {
+          "oneOf": [
+            {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            {
+              "const": "end"
+            }
+          ]
+        },
+        "layer": {
+          "type": "object",
+          "required": [
+            "fx"
+          ],
+          "description": "one layer written as in scenes.json; times inside it are seconds from the start of the clip"
+        }
+      },
+      "not": {
+        "required": [
+          "end",
+          "duration"
+        ]
+      }
+    },
+    "videoClip": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/clip"
+        }
+      ],
+      "properties": {
+        "picture": {
+          "type": "string"
+        },
+        "frame": {
+          "$ref": "#/$defs/frame"
+        },
+        "move": {
+          "$ref": "#/$defs/frame"
+        },
+        "source": {
+          "type": "string",
+          "description": "source line shown with the picture (CH-9)"
+        },
+        "transition": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "object",
+              "required": [
+                "fx",
+                "seconds"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "fx": {
+                  "type": "string"
+                },
+                "seconds": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                }
+              }
+            }
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "picture"
+          ],
+          "not": {
+            "required": [
+              "layer"
+            ]
+          }
+        },
+        {
+          "required": [
+            "layer"
+          ],
+          "not": {
+            "required": [
+              "picture"
+            ]
+          }
+        }
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "end"
+          ]
+        },
+        {
+          "required": [
+            "duration"
+          ]
+        }
+      ],
+      "description": "exactly one of picture and layer",
+      "unevaluatedProperties": false
+    },
+    "overlayClip": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/clip"
+        }
+      ],
+      "required": [
+        "layer",
+        "start"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "description": "source line shown with the picture (CH-9)"
+        }
+      },
+      "anyOf": [
+        {
+          "required": [
+            "end"
+          ]
+        },
+        {
+          "required": [
+            "duration"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "voiceClip": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/clip"
+        }
+      ],
+      "required": [
+        "audio",
+        "start"
+      ],
+      "properties": {
+        "audio": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "boolean"
+        },
+        "gain_db": {
+          "type": "number",
+          "description": "offset from the measured level of this line"
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "sfxClip": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/clip"
+        }
+      ],
+      "required": [
+        "sound",
+        "start"
+      ],
+      "properties": {
+        "sound": {
+          "type": "string",
+          "description": "SFX-nn or a file"
+        },
+        "gain_db": {
+          "type": "number",
+          "description": "offset from the niche pack's sound-effect level"
+        },
+        "fade_in": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fade_out": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "unevaluatedProperties": false
+    },
+    "bgmClip": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/clip"
+        }
+      ],
+      "required": [
+        "sound",
+        "start"
+      ],
+      "properties": {
+        "sound": {
+          "type": "string"
+        },
+        "below_voice_db": {
+          "type": "number",
+          "description": "dB under the voice, inside the niche pack's bed_below_db range"
+        },
+        "fade_in": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fade_out": {
+          "type": "number",
+          "minimum": 0
+        },
+        "loop": {
+          "type": "boolean"
+        }
+      },
+      "unevaluatedProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "end"
+          ]
+        },
+        {
+          "required": [
+            "duration"
+          ]
+        }
+      ],
+      "description": "a bed under the voice (music or ambience); needs end or duration because it can loop"
+    },
+    "track": {
+      "type": "object",
+      "required": [
+        "name",
+        "kind",
+        "clips"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "video",
+            "overlay",
+            "voice",
+            "sfx",
+            "bgm"
+          ]
+        },
+        "clips": {
+          "type": "array"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "video"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clips": {
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/videoClip"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "overlay"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clips": {
+                "items": {
+                  "$ref": "#/$defs/overlayClip"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "voice"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clips": {
+                "items": {
+                  "$ref": "#/$defs/voiceClip"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "sfx"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clips": {
+                "items": {
+                  "$ref": "#/$defs/sfxClip"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "bgm"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clips": {
+                "items": {
+                  "$ref": "#/$defs/bgmClip"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

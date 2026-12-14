@@ -3,7 +3,7 @@
 - **Video:** What Vietnam Teaches Its Children About the War (`how-vietnam-explains-victory-1975`)
 - **Ngách:** AMN-13 · Where They Stood: Vietnam War
 - **Ngày khởi tạo:** 2026-11-29
-- **Trạng thái tổng thể:** 🟡 In progress (Layer 1 `🟡 CONDITIONAL PASS (QG-1)` — chờ mở Layer 2 theo lịch ưu tiên của Owner)
+- **Trạng thái tổng thể:** ⏸️ BACKLOG — DEFERRED (`D-215`, `2026-12-12`: giữ nguyên Layer 1 `🟡 CONDITIONAL PASS (QG-1)` `v1.1`, không `REJECT`; tạm hoãn mở Layer 2 để ưu tiên series 10 video tăng trưởng kênh, tái kích hoạt khi có tệp khán giả ổn định)
 
 ---
 
@@ -13,7 +13,7 @@
 | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | **QG-0** | Đề tài & Bản sắc Ngách | [Tôn chỉ Ngách (`D-189`)](../../rules/00_PROJECT_CONSTITUTION.md) | Owner / Biên tập | 🟢 PASS | 2026-11-29 | Đề tài do Owner mở; mở rộng `[SCOPE-POST]` & phân tách `Evidence/Visual Layer` qua [D-189](../../../../Decisions/D-189_amn13-memory-scope-and-evidentiary-vs-illustrative-t8.md) |
 | **QG-1** | Định hướng Biên tập | [`01_EDITORIAL_DIRECTION.md`](01_EDITORIAL_DIRECTION.md) | Biên tập (`set-editorial-direction`) | 🟡 CONDITIONAL PASS | 2026-11-29 | Bản `v1.1` (theo Owner Review `SRC-529`): `DUAL-SPLIT` (`Natural Runtime`, `Track EN`, *Human Narrative Spine × Military Philosophy × CED-01 T8*). Điều kiện vào Layer 3: đọc gốc đa bộ SGK, tìm `Human Narrative Spine` + 4 nhánh truyền dạy liên thế hệ, kiểm 6 quan hệ chứng cứ & `PACKAGING-EVIDENCE-COMPATIBLE` |
-| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | ⚪ Pending | — | Chờ Owner bật đèn xanh chạy Layer 2 (sau ưu tiên xuất bản bộ 3 *Strategic Hamlet*) |
+| **QG-2** | Sổ Bằng chứng & Nguồn | [`02_SOURCE_DOSSIER.md`](02_SOURCE_DOSSIER.md) | Nghiên cứu | ⏸️ Deferred | — | Tạm hoãn sang `BACKLOG — DEFERRED` theo [D-215](../../../../Decisions/D-215_amn13-four-pillars-entertainment-philosophy-and-10-video-test-series.md) (`2026-12-12`); mở lại Layer 2 khi kênh có nền khán giả ổn định |
 
 ---
 

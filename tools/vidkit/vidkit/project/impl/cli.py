@@ -27,21 +27,17 @@ from .video_sound_cli import add_sound_arguments, run_video_sound
 from .video_frame_cli import add_frame_arguments, run_video_frame
 from .video_scene_cli import add_scene_arguments, run_video_scene
 from .video_project_cli import add_video_arguments, run_video_check
-from .video_new_cli import add_new_arguments, run_video_new
 from .video_next_cli import add_next_arguments, run_video_next
-from .video_pacing_cli import add_pacing_arguments, run_video_pacing
 from .video_make_cli import add_make_arguments, run_video_make
 from .video_motion_cli import add_motion_arguments, run_video_motion
+from .video_timeline_cli import add_timeline_arguments, run_video_timeline
 from .video_review_cli import add_review_arguments, run_video_review
 from .video_storyboard_cli import add_storyboard_arguments, run_video_storyboard
-from .video_scenes_migrate_cli import add_migrate_arguments, run_video_scenes_migrate
-from .video_scenes_split_cli import add_split_arguments, run_video_scenes_split
 from .video_describe_cli import add_describe_arguments, run_video_describe
 from .video_track_cli import add_track_arguments, run_video_track
 from .video_proxy_cli import add_proxy_arguments, run_video_proxy
 from .video_bench_cli import add_bench_arguments, run_video_bench
 from .video_cutout_cli import add_cutout_arguments, run_video_cutout
-from .voice_cli import add_join_arguments, add_retime_arguments, add_subtitle_arguments, run_video_join_voice, run_video_retime, run_video_subtitles
 from .fx_demo_cli import add_fx_demo_arguments, run_fx_demos
 from .system_clock import SystemClock
 
@@ -83,21 +79,15 @@ def _add_video_commands(sub) -> None:
     add_doctor_arguments(sub.add_parser("video-doctor", help="check this machine for vidkit: Python, Pillow with raqm, ffmpeg, Node.js and Remotion, the encoder, the fonts of a pack"))
     add_frame_arguments(sub.add_parser("video-frame", help="render single frames of a project (seconds of the video)"))
     add_scene_arguments(sub.add_parser("video-scene", help="render only the scenes named, to short clips to look at before the whole video is built"))
-    add_new_arguments(sub.add_parser("video-new", help="make the folder of a new video project (project.json, scenes.json, README) in one step"))
     add_next_arguments(sub.add_parser("video-next", help="where a project stands and the one step to take next, with the command"))
     add_make_arguments(sub.add_parser("video-make", help="check, subtitles, build, review and manifest of one video in one command"))
     add_review_arguments(sub.add_parser("video-review", help="the numbered checks and contact sheets of a rendered video"))
     add_storyboard_arguments(sub.add_parser("video-storyboard", help="draw storyboard frames and contact sheets without needing voice or sounds"))
-    add_migrate_arguments(sub.add_parser("video-scenes-migrate", help="write the scenes that can be said as shots as shots, only those that expand to the same scene"))
-    add_split_arguments(sub.add_parser("video-scenes-split", help="split scenes.json into one file per scene with include entries"))
     add_describe_arguments(sub.add_parser("video-describe", help="print scenes.json key docs or regenerate schemas and KEYS.md"))
-    add_subtitle_arguments(sub.add_parser("video-subtitles", help="make the SRT of a project from its voice and script when it is out of date"))
-    add_join_arguments(sub.add_parser("video-join-voice", help="join the voice clips of the scenes (SC-1.mp3, SC-2.mp3 ...) into the one voice file of the project"))
-    add_pacing_arguments(sub.add_parser("video-pacing", help="the pauses and breaths of a voice against the pause marks of the script, and the longest stretches without a breath"))
-    add_retime_arguments(sub.add_parser("video-retime", help="cut the voice into sentences and join them again with chosen pauses"))
     add_cutout_arguments(sub.add_parser("video-cutout", help="cut museum objects out of their photographs (needs the optional matting packages)"))
     add_track_arguments(sub.add_parser("video-track", help="follow a region through a clip and write its path to track.json (needs vidkit[motion])"))
     add_proxy_arguments(sub.add_parser("video-proxy", help="make small all-intra proxies of footage files to look at and seek quickly"))
+    add_timeline_arguments(sub.add_parser("video-timeline", help="the seconds of every clip of timeline.json and the broken rules TL-nn, without drawing a frame"))
     add_bench_arguments(sub.add_parser("video-bench", help="benchmark frame rendering and full build performance of a project"))
     add_bench_arguments(sub.add_parser("bench", help="benchmark frame rendering and full build performance of a project (alias)"))
 
@@ -106,10 +96,10 @@ def _run_video_command(args: argparse.Namespace, reporter=None) -> int | None:
     """Run the command of a project or a rendered file and return its exit code; `None` when the command is another one."""
     active = reporter or ConsoleReporter()
     runs = {"fx-demos": lambda: _fx_demos(args), "video-cutout": lambda: run_video_cutout(args, reporter=active), "video-check": lambda: run_video_check(args, reporter=active), "video-doctor": lambda: run_video_doctor(args, reporter=active), "video-sound": lambda: run_video_sound(args, reporter=active), "video-motion": lambda: run_video_motion(args, reporter=active), "video-frame": lambda: run_video_frame(args, reporter=active), "video-scene": lambda: run_video_scene(args, workers_for(available_cores(), args.workers), reporter=active),
-            "video-review": lambda: run_video_review(args, reporter=active), "video-storyboard": lambda: run_video_storyboard(args, reporter=active), "video-scenes-migrate": lambda: run_video_scenes_migrate(args, reporter=active), "video-scenes-split": lambda: run_video_scenes_split(args, reporter=active), "video-describe": lambda: run_video_describe(args, reporter=active), "video-new": lambda: run_video_new(args, reporter=active), "video-next": lambda: run_video_next(args), "video-pacing": lambda: run_video_pacing(args, reporter=active), "video-join-voice": lambda: run_video_join_voice(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers), reporter=active), "video-subtitles": lambda: run_video_subtitles(args, reporter=active), "video-retime": lambda: run_video_retime(args),
-            "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers), reporter=active),
+            "video-review": lambda: run_video_review(args, reporter=active), "video-storyboard": lambda: run_video_storyboard(args, reporter=active), "video-describe": lambda: run_video_describe(args, reporter=active), "video-next": lambda: run_video_next(args), "video-make": lambda: run_video_make(args, workers_for(available_cores(), args.workers), reporter=active), "video-build": lambda: run_video_build(args, workers_for(available_cores(), args.workers), reporter=active),
             "video-track": lambda: run_video_track(args, reporter=active),
             "video-proxy": lambda: run_video_proxy(args, reporter=active),
+            "video-timeline": lambda: run_video_timeline(args, reporter=active),
             "video-bench": lambda: run_video_bench(args, workers_for(available_cores(), args.workers)),
             "bench": lambda: run_video_bench(args, workers_for(available_cores(), args.workers))}
     if args.command not in runs:

@@ -260,8 +260,17 @@ def check_backbone():
         pp_path = os.path.join(d, "Publish-Pack.md")
         kit_manifests = glob.glob(os.path.join(d, "produce", "VP-*", "build-manifest.json"))
         manifests = glob.glob(os.path.join(d, "build-manifest*.json")) + glob.glob(os.path.join(d, "vi", "build-manifest*.json")) + kit_manifests
-        if (final_cuts(os.path.join(d, "final")) or manifests) and not os.path.exists(pp_path):
-            fail(rel, "video folder has a final cut but lacks Publish-Pack.md for copy-paste uploading across YouTube, TikTok and Facebook Reels")
+        # EPIC-045D (D-141): an 8-layer video keeps its pack per variant, <video>/{long,short}/<lang>/publish/Publish-Pack.md; the pack at the video root is the older layout.
+        variant_packs = sorted(glob.glob(os.path.join(d, "long", "*", "publish", "Publish-Pack.md")) + glob.glob(os.path.join(d, "short", "*", "publish", "Publish-Pack.md")))
+        if (final_cuts(os.path.join(d, "final")) or manifests) and not os.path.exists(pp_path) and not variant_packs:
+            fail(rel, "video folder has a final cut but lacks Publish-Pack.md (at the video root, or at long|short/<lang>/publish/) for copy-paste uploading across YouTube, TikTok and Facebook Reels")
+        for vp in variant_packs:
+            # the text blocks of a pack are pasted into the upload form, so no internal code may be in them
+            vp_rel = os.path.relpath(vp, ROOT)
+            for block in re.findall(r"```text\n(.*?)\n```", read(vp_rel), re.S):
+                code = re.search(r"\b(?:VA|SC|PB|AX|SRC|VP|TL|BP|CH|DS)-\d+\b|\bD-\d{3}\b", block)
+                if code:
+                    fail(vp_rel, f"a text block to paste into the upload form holds the internal code {code.group(0)}")
         # 7e. D-056: a final cut in the repository only for the videos made before it; every build manifest is whole and current.
         finals = final_cuts(os.path.join(d, "final")) + final_cuts(os.path.join(d, "vi", "final"))
         if finals and os.path.basename(os.path.normpath(d)) not in FINAL_IN_REPO_ALLOWED:

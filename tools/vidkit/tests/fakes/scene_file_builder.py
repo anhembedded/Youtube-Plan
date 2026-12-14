@@ -1,0 +1,110 @@
+"""Test-only builder of a whole video from a `scenes.json`-shaped file (D-213).
+
+The `scenes.json` path was removed from the commands; the scene builder and the audio planner still take the same scene data, and many module tests prove their behaviour (cameras,
+music bed, sound levels, footage, motion) with a small scene file. This class keeps that orchestration where only tests can reach it.
+"""
+from __future__ import annotations
+
+from vidkit.audio import LevelMeter, SceneAligner, ScriptVoiceReader, SubtitleReader
+from vidkit.core import FootageSource, FrameBlender, ImageSampler, MotionCache, Registry
+from vidkit.niche import ImageSource
+from vidkit.project.contracts.audio_planner import AudioPlanner
+from vidkit.project.contracts.map_checker import MapChecker
+from vidkit.project.contracts.scene_reader import SceneReader
+from vidkit.project.contracts.video_builder import VideoBuilder
+from vidkit.project.impl.project_audio_planner import ProjectAudioPlanner
+from vidkit.project.impl.project_scene_builder import ProjectSceneBuilder
+from vidkit.project.impl.scene_build_helpers import motion_texts, relative_origins
+from vidkit.project.impl.scene_file_guard import guarded
+from vidkit.project.impl.scene_file_reader import SceneFileReader
+from vidkit.project.impl.speech_moment_resolver import SpeechMomentResolver
+from vidkit.project.models.frame_info import LayerOrigin
+from vidkit.project.models.niche_pack import NichePack
+from vidkit.project.models.video_build import BuiltVideo
+from vidkit.project.models.video_project import VideoProject
+from vidkit.scene import Scheduler
+
+__all__ = ["SceneFileVideoBuilder"]
+
+
+class SceneFileVideoBuilder(VideoBuilder):
+    """Builds a whole video from a project by orchestrating reader, visual builder, and audio planner.
+
+    >>> SceneFileVideoBuilder.__name__
+    'SceneFileVideoBuilder'
+    """
+
+    def __init__(self, images_or_reader: ImageSource | SceneReader, subtitles: SubtitleReader,
+                 voices: ScriptVoiceReader, aligner: SceneAligner,
+                 layers_or_scene_builder: Registry | ProjectSceneBuilder | None = None,
+                 transitions_or_audio_planner: Registry | ProjectAudioPlanner | None = None,
+                 sampler: ImageSampler | None = None, blender: FrameBlender | None = None,
+                 cameras=None, scheduler: Scheduler | None = None,
+                 meter: LevelMeter | None = None, pack: NichePack | None = None,
+                 maps: MapChecker | None = None, footage: FootageSource | None = None,
+                 motion_cache: MotionCache | None = None,
+                 audio_planner: AudioPlanner | None = None) -> None:
+        self._subtitles, self._voices, self._aligner = subtitles, voices, aligner
+        pack_val = pack or NichePack("default")
+
+        if isinstance(images_or_reader, SceneReader):
+            self._reader = images_or_reader
+            assert isinstance(layers_or_scene_builder, ProjectSceneBuilder)
+            assert isinstance(transitions_or_audio_planner, ProjectAudioPlanner)
+            self._scene_builder = layers_or_scene_builder
+            self._audio_planner = transitions_or_audio_planner
+        else:
+            self._reader = SceneFileReader()
+            self._scene_builder = ProjectSceneBuilder(images_or_reader, layers_or_scene_builder, transitions_or_audio_planner,
+                                                      sampler, blender, cameras, scheduler, pack_val, maps, footage, motion_cache)
+            self._audio_planner = ProjectAudioPlanner(meter, pack_val)
+        if audio_planner is not None:
+            self._audio_planner = audio_planner
+
+    @property
+    def _pack(self) -> NichePack:
+        return self._scene_builder._pack
+
+    @_pack.setter
+    def _pack(self, value: NichePack) -> None:
+        self._scene_builder._pack = value
+        self._audio_planner._pack = value
+
+    @property
+    def _meter(self) -> LevelMeter | None:
+        return self._audio_planner._meter
+
+    @_meter.setter
+    def _meter(self, value: LevelMeter | None) -> None:
+        self._audio_planner._meter = value
+
+    @property
+    def _maps(self) -> MapChecker | None:
+        return self._scene_builder._maps
+
+    @_maps.setter
+    def _maps(self, value: MapChecker | None) -> None:
+        self._scene_builder._maps = value
+
+    def _camera(self, name: str, spec, scope):
+        return self._scene_builder._camera(name, spec, scope)
+
+    def build(self, project: VideoProject) -> BuiltVideo:
+        file = project.scenes or project.folder / "scenes.json"
+        with guarded(str(file)):
+            spec = self._reader.read(file, project.lang)
+
+        name = str(file)
+        cues, texts = self._subtitles.read(project.subtitles), self._voices.read(project.script)
+        spans = {s.name: s for s in self._aligner.align(texts, cues, spec.tail)}
+        phrases = spec.phrases.get(project.lang, {})
+        cross_lang = spec.lang is not None and project.lang != spec.lang
+        resolver = SpeechMomentResolver(self._aligner, cues, dict(texts), spans, phrases, cross_lang)
+
+        origins: dict[int, LayerOrigin] = {}
+        video, total_seconds = self._scene_builder.build_scene(relative_origins(spec, project.folder), project, spans, resolver, cues, origins)
+        sound_cues = self._audio_planner.plan_sounds(spec, project, spans, resolver, name)
+        loudness = self._audio_planner.plan_loudness(spec)
+        return BuiltVideo(video, sound_cues, project.voice, total_seconds, loudness, scene_spans=tuple(spans.values()),
+                          subtitle_setup=self._scene_builder.subtitle_setup(spec, project), origins=origins, motion_texts=motion_texts(spec.motions),
+                          intent_reports=tuple((s.name, s.intent_report) for s in spec.scenes if s.intent_report))

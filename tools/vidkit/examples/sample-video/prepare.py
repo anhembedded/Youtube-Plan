@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
-"""Make the inputs of the sample video that are not kept in Git: two pictures and a stand-in voice.
+"""Make the inputs of the sample video that are not kept in Git: two pictures and a stand-in voice (one tone file per spoken line).
 
-The pictures are drawn here. The voice is a row of tones, one per sentence of the script, as long as the sentence would take to read: it has no words, but it has the
-pauses the kit needs to time the scenes. In a real video the voice is an AI or a human voice that reads `script.md`.
+The pictures are drawn here. The voice is one tone file per spoken line, as long as the line would take to read: it has no words. The timeline (`timeline.json`) places the lines
+and sets the pauses. In a real video each line is an AI or a human voice that reads the script.
 
 Usage (from `tools/vidkit`):  python3 examples/sample-video/prepare.py
-Needs Pillow and ffmpeg. Writes `images/` and `clips/` next to the script; both are ignored by Git.
+Needs Pillow and ffmpeg. Writes `images/` and `voice/` next to the script; both are ignored by Git.
 """
 from __future__ import annotations
 
 import math
 import struct
-import subprocess
 import sys
 import wave
 from pathlib import Path
@@ -24,10 +23,8 @@ try:
 except ImportError:
     sys.path.insert(0, str(HERE.parents[1]))                  # tools/vidkit: the kit itself
 
-from vidkit.audio import AbbreviationSentenceSplitter, MarkdownScriptVoiceReader   # noqa: E402
-
 VIDEO = HERE / "Docs" / "Niches" / "DEMO_Sample" / "Videos" / "hello-object-2026"
-RATE, CHARS_PER_SECOND, GAP, LEAD, TAIL = 44100, 14.0, 0.5, 0.2, 0.5
+RATE, CHARS_PER_SECOND = 44100, 14.0
 
 
 def disc(path: Path) -> None:
@@ -56,33 +53,30 @@ def vase(path: Path) -> None:
     img.save(path)
 
 
-def voice(script: Path, out: Path) -> int:
-    """One tone per sentence, as long as the sentence takes to read, with a pause of half a second after it; returns the number of sentences."""
-    sentences = [s for _, text in MarkdownScriptVoiceReader().read(script) for s in AbbreviationSentenceSplitter().split(text)]
-    frames = [bytes(2 * round(LEAD * RATE))]
-    for k, sentence in enumerate(sentences):
+LINES = ("Look at the rim of this bronze disc.", "Its pattern repeats exactly eight times.", "Beside a clay vase from the same workshop, the disc looks small.",
+         "Yet both carry the same border.", "Objects like these were made over three generations.", "Which one would you keep?")
+
+
+def voice(out: Path) -> int:
+    """One tone file per spoken line (`VA-03_L1.wav`, `VA-04_L2.wav`, ...), as long as the line takes to read; returns the number of lines. The timeline places them (D-212)."""
+    out.mkdir(exist_ok=True)
+    for k, sentence in enumerate(LINES, 1):
         n = round(max(0.8, len(sentence) / CHARS_PER_SECOND) * RATE)
-        frames.append(b"".join(struct.pack("<h", int(9000 * math.sin(2 * math.pi * 220 * i / RATE))) for i in range(n)))
-        frames.append(bytes(2 * round((TAIL if k == len(sentences) - 1 else GAP) * RATE)))
-    wav = out.with_suffix(".wav")
-    with wave.open(str(wav), "wb") as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(RATE)
-        w.writeframes(b"".join(frames))
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav.as_posix(), "-ac", "1", out.as_posix()], check=True)
-    wav.unlink()
-    return len(sentences)
+        with wave.open(str(out / f"VA-{k + 2:02d}_L{k}.wav"), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(RATE)
+            w.writeframes(b"".join(struct.pack("<h", int(9000 * math.sin(2 * math.pi * (220 + 55 * k) * i / RATE))) for i in range(n)))
+    return len(LINES)
 
 
 def main() -> int:
-    images, clips = VIDEO / "images", VIDEO / "clips"
+    images, clips = VIDEO / "images", VIDEO / "voice"
     images.mkdir(exist_ok=True)
-    clips.mkdir(exist_ok=True)
     disc(images / "VA-01_disc.png")
     vase(images / "VA-02_vase.png")
-    n = voice(VIDEO / "script.md", clips / "voice.mp3")
-    print(f"wrote 2 pictures in {images} and a voice of {n} sentences in {clips}")
+    n = voice(clips)
+    print(f"wrote 2 pictures in {images} and {n} spoken lines in {clips}")
     return 0
 
 

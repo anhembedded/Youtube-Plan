@@ -23,9 +23,9 @@
 
 | Biến thể | Cổng QG-3 / 🔴 HG-1 (Đạo diễn) | Cổng QG-4 (Cấu trúc) | Cổng QG-5 (Kịch bản) | Cổng QG-6 (Storyboard/Âm thanh) | Cổng QG-7 (Phản biện 5 vai) | 🔴 Cổng HG-2 (Owner duyệt Gói Tiền kỳ) | Dựng vidkit / Thu âm | 🔴 Cổng HG-3 / QG-8 (QC & Duyệt xuất bản) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟡 REVISE (`v2.0` 2026-12-03: đóng `ERR-S02..03`, còn `ERR-S01` `VA-04`) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
-| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | ⚪ Pending | ⚪ Pending | ⚪ Pending | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 + Addendum 2026-12-03) | 🟡 `v1.2` (`4` Phases, chờ Owner chốt) | 🟡 `v2.1` (`VO-L01..04` đã đủ `83.98s`) | 🟡 [v2.5](long/06_VISUAL_STORYBOARD.md), chờ bản thử có tiếng | ⚪ Chờ review bản dựng mới | ⚪ Pending | 🟡 V2 (218.80 s) làm mốc; chuẩn bị dựng opening | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
 
 ---
@@ -43,7 +43,7 @@
 
 | Ngày | Biến thể | Từ Cổng | Về Cổng | Lý do quay lui | Hành động khắc phục | Trạng thái sau quay lui |
 | :---: | :---: | :---: | :---: | :--- | :--- | :---: |
-| — | — | — | — | Không có | — | — |
+| 2026-12-03 | `long/en` | `QG-7` (`v1.0`) | `QG-4` (`v1.1`) | Owner cập nhật `long/04_STORY_ARCHITECTURE.md` lên **`v1.1`** (Phương án B: `8` beats `~220s`, thêm tình huống triển lãm đóng cửa → chợ nghệ thuật → callback `CK-05`, `7s` POV Transfer, bỏ khóa `<= 12` Master Frames) | Owner duyệt `v1.1` (`"duyet"`); đã viết lại `long/05 v2.0`, `long/05b`, `long/06 v2.0`, `long/06b` và sửa `short/05b`, `short/06` | 🟢 `PASS` (`QG-4..QG-6`, chờ chạy lại `QG-7`) |
 
 ---
 

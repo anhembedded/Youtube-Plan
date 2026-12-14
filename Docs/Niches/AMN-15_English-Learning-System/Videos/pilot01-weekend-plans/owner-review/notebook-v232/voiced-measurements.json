@@ -1,0 +1,200 @@
+{
+  "duration": 155.0,
+  "draft_note_intervals": [
+    {
+      "note": "something-came-up",
+      "start": 8,
+      "end": 37.4,
+      "pickup_cues": [
+        {
+          "file": "NB-01A-1_jessica.mp3",
+          "start": 13.65,
+          "display_seconds": 7.55,
+          "highlight_seconds": 16.15
+        },
+        {
+          "file": "NB-01B-1_mark.mp3",
+          "start": 22.35,
+          "display_seconds": 7.75,
+          "highlight_seconds": 23.83
+        },
+        {
+          "file": "NB-01G_jessica.mp3",
+          "start": 30.3,
+          "display_seconds": 7.3
+        }
+      ]
+    },
+    {
+      "note": "rain-check",
+      "start": 37.4,
+      "end": 66.8,
+      "pickup_cues": [
+        {
+          "file": "NB-02A-1_mark.mp3",
+          "start": 43.05,
+          "display_seconds": 1.68,
+          "highlight_seconds": null
+        },
+        {
+          "file": "NB-02A-2_jessica.mp3",
+          "start": 44.73,
+          "display_seconds": 5.87,
+          "highlight_seconds": 48.07
+        },
+        {
+          "file": "NB-02B-1_jessica.mp3",
+          "start": 51.75,
+          "display_seconds": 7.75,
+          "highlight_seconds": 52.11
+        },
+        {
+          "file": "NB-02G_jessica.mp3",
+          "start": 59.7,
+          "display_seconds": 7.3
+        }
+      ]
+    },
+    {
+      "note": "ended-up",
+      "start": 66.8,
+      "end": 96.2,
+      "pickup_cues": [
+        {
+          "file": "NB-03A-1_jessica.mp3",
+          "start": 72.45,
+          "display_seconds": 7.55,
+          "highlight_seconds": 74.35
+        },
+        {
+          "file": "NB-03B-1_mark.mp3",
+          "start": 81.15,
+          "display_seconds": 7.75,
+          "highlight_seconds": 82.75
+        },
+        {
+          "file": "NB-03G_jessica.mp3",
+          "start": 89.1,
+          "display_seconds": 7.3
+        }
+      ]
+    },
+    {
+      "note": "pretty-chill",
+      "start": 96.2,
+      "end": 125.6,
+      "pickup_cues": [
+        {
+          "file": "NB-04A-1_mark.mp3",
+          "start": 101.85,
+          "display_seconds": 1.76,
+          "highlight_seconds": null
+        },
+        {
+          "file": "NB-04A-2_jessica.mp3",
+          "start": 103.61,
+          "display_seconds": 5.79,
+          "highlight_seconds": 104.05
+        },
+        {
+          "file": "NB-04B-1_jessica.mp3",
+          "start": 110.55,
+          "display_seconds": 2.0,
+          "highlight_seconds": null
+        },
+        {
+          "file": "NB-04B-2_mark.mp3",
+          "start": 112.55,
+          "display_seconds": 5.75,
+          "highlight_seconds": 112.55
+        },
+        {
+          "file": "NB-04G_jessica.mp3",
+          "start": 118.5,
+          "display_seconds": 7.3
+        }
+      ]
+    },
+    {
+      "note": "play-it-by-ear",
+      "start": 125.6,
+      "end": 155.0,
+      "pickup_cues": [
+        {
+          "file": "NB-05A-1_mark.mp3",
+          "start": 131.25,
+          "display_seconds": 2.4,
+          "highlight_seconds": null
+        },
+        {
+          "file": "NB-05A-2_jessica.mp3",
+          "start": 133.65,
+          "display_seconds": 5.15,
+          "highlight_seconds": 134.03
+        },
+        {
+          "file": "NB-05B-1_jessica.mp3",
+          "start": 139.95,
+          "display_seconds": 2.08,
+          "highlight_seconds": null
+        },
+        {
+          "file": "NB-05B-2_mark.mp3",
+          "start": 142.03,
+          "display_seconds": 5.67,
+          "highlight_seconds": 142.45
+        },
+        {
+          "file": "NB-05G_jessica.mp3",
+          "start": 147.9,
+          "display_seconds": 7.3
+        }
+      ]
+    }
+  ],
+  "missing_voice": [],
+  "missing_illustrations": [
+    "NB-01A.jpg",
+    "NB-01B.jpg",
+    "NB-02A.jpg",
+    "NB-02B.jpg",
+    "NB-03A.jpg",
+    "NB-03B.jpg",
+    "NB-04A.jpg",
+    "NB-04B.jpg",
+    "NB-05A.jpg",
+    "NB-05B.jpg"
+  ],
+  "sha256": "68d7a6ef0bf7eee8d928b5acacb13bdbe417e432b275ddbffd523d97d01562fb",
+  "fps": 24,
+  "animated_stages": 40,
+  "onset_pixel_checks": [
+    {
+      "file": "NB-01A-1_jessica.mp3",
+      "before": 0,
+      "after": 2809
+    },
+    {
+      "file": "NB-01B-1_mark.mp3",
+      "before": 0,
+      "after": 2788
+    },
+    {
+      "file": "NB-02A-2_jessica.mp3",
+      "before": 0,
+      "after": 2273
+    },
+    {
+      "file": "NB-03A-1_jessica.mp3",
+      "before": 0,
+      "after": 1350
+    },
+    {
+      "file": "NB-03B-1_mark.mp3",
+      "before": 0,
+      "after": 1339
+    }
+  ],
+  "audio_loudness_lufs": -15.8,
+  "audio_true_peak_dbtp": -2.6
+}

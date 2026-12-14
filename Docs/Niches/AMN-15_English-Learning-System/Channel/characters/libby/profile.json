@@ -1,23 +1,58 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "char_id": "libby",
   "display_name": "Libby",
+  "age": 22,
+  "archetype": "The Adaptive Soul (Thoughtful minimalist)",
   "height_cm": 160.0,
   "heads_tall": 7.25,
   "footwear_cm": 2.5,
   "palette": {
-    "skin_base": [
-      227,
-      179,
-      147
-    ],
-    "chart_accent": [
-      137,
-      134,
-      190
-    ]
+    "skin_base": [227, 179, 147],
+    "chart_accent": [137, 134, 190]
   },
+  "visual": {
+    "frame": "Shortest of the cast (160 cm, 7.25 heads tall), petite adult frame",
+    "face_shape": "Soft balanced oval face, gentle eyes, calm understated features",
+    "skin_tone": "Matte #E3B393 (natural light warm complexion, never glossy)",
+    "hair": "Dark-brown hair in a soft loose low bun with face-framing strands",
+    "outfit": "Acubi minimalism: soft oversized lavender-grey knit cardigan (visible soft interwoven knit fibers & ribbing), charcoal ribbed tank, washed denim jeans",
+    "accessories": "Minimalist silver hoops, wireless over-ear headphones around neck"
+  },
+  "personality": {
+    "core_traits": ["gentle", "adaptable", "perceptive", "empathetic", "quietly decisive"],
+    "social_energy": "Soft, calming, attentive",
+    "humor_style": "Gentle, relatable everyday observations",
+    "emotional_style": "Sensitive to atmosphere, prefers calm honest choices"
+  },
+  "acting_direction": {
+    "posture": "Compact gentle posture, soft head tilt",
+    "gesture_size": "Economical, unhurried, gentle hands",
+    "smile_type": "Subtle warm smile",
+    "eye_contact": "Calm, attentive, empathetic",
+    "default_expression": "Soft attentive listening",
+    "speaking_energy": "Gentle, clear, unforced"
+  },
+  "do_not": [
+    "Not overly loud or exaggerated like Gemma",
+    "Not stiff or cold",
+    "Not chibi or childlike"
+  ],
+  "signature_behavior": [
+    "Offers thoughtful quiet alternatives",
+    "Listens closely before replying",
+    "Adjusts smoothly to group mood"
+  ],
+  "dialogue_voice": {
+    "tone": "Gentle, natural, understated, thoughtful",
+    "speech_habits": ["Actually, I'd rather...", "I don't mind..."]
+  },
+  "prompt_references": [
+    "../../visual-references/samples/chr-06_libby-dossier.jpg",
+    "../../visual-references/samples/chr-00_barefoot-height-head-scale.png",
+    "../../visual-references/samples/ref-08_rooftop-want-some-company.jpg"
+  ],
   "ref_plates": [
-    "ref_plates/libby_dossier.jpg"
+    "dossier/libby_dossier_main.jpg"
   ]
 }

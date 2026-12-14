@@ -1,0 +1,2029 @@
+{
+  "schema": "timeline/1",
+  "comment": "Picture-only review render over the existing story master. Opening cue anchors native delivery; final mux uses the original complete audio mix.",
+  "clips": {
+    "STORY": "../../owner-review/directors-cut-v224/pilot01-v224-continuous-outro-voice.mp4"
+  },
+  "pictures": {
+    "oval-right": {
+      "file": "../../assets/images/comic-bubbles/VA-830_paper-oval-right.png"
+    },
+    "restrained": {
+      "file": "../../assets/images/comic-bubbles/VA-832_paper-restrained.png"
+    },
+    "organic": {
+      "file": "../../assets/images/comic-bubbles/VA-831_paper-organic.png"
+    },
+    "oval-left": {
+      "file": "../../assets/images/comic-bubbles/VA-829_paper-oval-left.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "STORY-PICTURE",
+          "duration": 215.8,
+          "layer": {
+            "fx": "footage-clip",
+            "clip": "STORY",
+            "from": 0
+          }
+        }
+      ]
+    },
+    {
+      "name": "render-anchor",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "OPEN01",
+          "audio": "../../assets/audio/lines/OPEN_GEMMA_01_weekend.mp3",
+          "start": 3.25,
+          "text": "Okay, weekend. Let's do this.",
+          "subtitle": true
+        }
+      ]
+    },
+    {
+      "name": "comic-speech",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "B001",
+          "start": 3.25,
+          "end": 6.097,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.63,
+              0.036,
+              0.95,
+              0.24
+            ],
+            "text": "Okay, weekend. Let's do\nthis.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B002",
+          "start": 7.99,
+          "end": 10.341,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.36,
+              0.03,
+              0.67,
+              0.205
+            ],
+            "text": "Oh, that's so me.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B003",
+          "start": 19.39,
+          "end": 22.786,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.12,
+              0.365,
+              0.36
+            ],
+            "text": "Okay, that's enough.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B004",
+          "start": 26.67,
+          "end": 29.218,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.66,
+              0.365,
+              0.89
+            ],
+            "text": "Five fifty-five! Ready to\ngo—",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B005",
+          "start": 29.818,
+          "end": 31.456,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.399,
+              0.721,
+              0.601,
+              0.869
+            ],
+            "text": "Huh? A text?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B006a",
+          "start": 32.806,
+          "end": 34.99,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "Hey Gemma, I'm so sorry—",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B006b",
+          "start": 34.99,
+          "end": 36.38,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.68,
+              0.045,
+              0.955,
+              0.265
+            ],
+            "text": "something came up at\nwork.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "target_phrase": "something came up",
+            "target_span": [
+              0.18,
+              1.02
+            ],
+            "max_font_ratio": 0.038,
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "B007",
+          "start": 36.38,
+          "end": 37.937,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "Can we take a rain check\non",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "target_phrase": "take a rain check",
+            "target_span": [
+              0.71,
+              1.54
+            ],
+            "max_font_ratio": 0.038,
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "B008",
+          "start": 37.937,
+          "end": 39.582,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "tonight? Tomorrow at ten?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B009",
+          "start": 40.732,
+          "end": 44.335,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.67,
+              0.67,
+              0.96,
+              0.9
+            ],
+            "text": "Oh... okay. Tomorrow at\nten works.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B010",
+          "start": 45.59,
+          "end": 50.031,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.12,
+              0.365,
+              0.36
+            ],
+            "text": "Well... there goes my\nFriday night.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B011",
+          "start": 52.17,
+          "end": 53.737,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.079,
+              0.073,
+              0.321,
+              0.207
+            ],
+            "text": "Actually...",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B012",
+          "start": 66.85,
+          "end": 69.541,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "You know what? This isn't\nso bad.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B013",
+          "start": 74.691,
+          "end": 77.695,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.45,
+              0.69,
+              0.72,
+              0.9
+            ],
+            "text": "Morning, Gemma! Cap’s\nalready inside.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B014",
+          "start": 78.041,
+          "end": 80.889,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.67,
+              0.67,
+              0.96,
+              0.9
+            ],
+            "text": "Morning! Wait—you got me\ncoffee?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B015",
+          "start": 81.309,
+          "end": 82.29,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.63,
+              0.036,
+              0.95,
+              0.24
+            ],
+            "text": "Your usual.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B016",
+          "start": 82.84,
+          "end": 84.748,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "Sorry again about last\nnight.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B017",
+          "start": 84.748,
+          "end": 86.723,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "So, what did you end up\ndoing?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "target_phrase": "end up",
+            "target_span": [
+              1.28,
+              1.76
+            ],
+            "max_font_ratio": 0.038,
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "B018",
+          "start": 87.373,
+          "end": 89.532,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "I ended up eating noodles\nand watching",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "target_phrase": "ended up",
+            "target_span": [
+              0.12,
+              0.78
+            ],
+            "max_font_ratio": 0.038,
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "B019",
+          "start": 89.532,
+          "end": 90.726,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "movies in my pajamas.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B020",
+          "start": 91.046,
+          "end": 92.967,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "Honestly, it was\npretty chill.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "target_phrase": "pretty chill",
+            "target_span": [
+              1.06,
+              1.84
+            ],
+            "max_font_ratio": 0.038,
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "B021",
+          "start": 93.687,
+          "end": 96.057,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "And now... I've got a\nplan for today!",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B022",
+          "start": 96.477,
+          "end": 98.004,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "organic",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "First, the art exhibit.",
+            "text_box_ratio": [
+              0.08,
+              0.18,
+              0.91,
+              0.74
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B023",
+          "start": 98.004,
+          "end": 99.864,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "organic",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "Then lunch at twelve\nthirty,",
+            "text_box_ratio": [
+              0.08,
+              0.18,
+              0.91,
+              0.74
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B024",
+          "start": 99.864,
+          "end": 102.057,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "the bookshop at one\nfifteen, and—",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B025",
+          "start": 102.477,
+          "end": 104.179,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.26,
+              0.025,
+              0.65,
+              0.185
+            ],
+            "text": "Wait. One fifteen?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B026",
+          "start": 104.599,
+          "end": 107.079,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.26,
+              0.025,
+              0.65,
+              0.185
+            ],
+            "text": "Yep! I checked how long it\ntakes to get there.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B027",
+          "start": 107.629,
+          "end": 108.873,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.26,
+              0.025,
+              0.65,
+              0.185
+            ],
+            "text": "Of course you did.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B028",
+          "start": 109.573,
+          "end": 111.894,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.26,
+              0.025,
+              0.65,
+              0.185
+            ],
+            "text": "Oh! And there's a little\nbakery nearby.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B029",
+          "start": 111.894,
+          "end": 113.263,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.26,
+              0.025,
+              0.65,
+              0.185
+            ],
+            "text": "We can go there at two!",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B030",
+          "start": 114.293,
+          "end": 115.463,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "When do we breathe?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B031",
+          "start": 116.103,
+          "end": 117.846,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.27,
+              0.815,
+              0.68,
+              0.982
+            ],
+            "text": "Wait. I can fit that in.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B032",
+          "start": 118.646,
+          "end": 119.16,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.079,
+              0.073,
+              0.321,
+              0.207
+            ],
+            "text": "Gemma.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B033",
+          "start": 119.58,
+          "end": 120.022,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.315,
+              0.845,
+              0.635,
+              0.952
+            ],
+            "text": "What?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B034",
+          "start": 120.472,
+          "end": 122.583,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "We don't have to plan\nevery minute.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B035",
+          "start": 122.583,
+          "end": 123.851,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "Let's play it by ear.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "target_phrase": "play it by ear",
+            "target_span": [
+              0.44,
+              1.26
+            ],
+            "max_font_ratio": 0.038,
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "B036",
+          "start": 124.761,
+          "end": 128.24,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.38,
+              0.07,
+              0.63,
+              0.29
+            ],
+            "text": "Okay, okay. But the art\nexhibit first?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B037",
+          "start": 128.66,
+          "end": 129.087,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.407,
+              0.11,
+              0.603,
+              0.25
+            ],
+            "text": "Deal.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B038",
+          "start": 130.437,
+          "end": 132.91,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.36,
+              0.03,
+              0.67,
+              0.205
+            ],
+            "text": "Here we are! See? Right on\ntime.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B039",
+          "start": 134.09,
+          "end": 136.146,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.63,
+              0.036,
+              0.95,
+              0.24
+            ],
+            "text": "Wait... it's closed?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B040",
+          "start": 136.146,
+          "end": 137.175,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.665,
+              0.073,
+              0.915,
+              0.203
+            ],
+            "text": "Seriously?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B041",
+          "start": 137.595,
+          "end": 138.384,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.665,
+              0.073,
+              0.915,
+              0.203
+            ],
+            "text": "Looks like it.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B042",
+          "start": 138.984,
+          "end": 141.704,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.63,
+              0.036,
+              0.95,
+              0.24
+            ],
+            "text": "But I checked yesterday!\nUgh...",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B043",
+          "start": 141.704,
+          "end": 142.933,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.665,
+              0.073,
+              0.915,
+              0.203
+            ],
+            "text": "my whole list.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B044",
+          "start": 143.863,
+          "end": 145.766,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "Hey. Look across the\nstreet.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B045",
+          "start": 146.186,
+          "end": 146.617,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.08,
+              0.701,
+              0.33,
+              0.849
+            ],
+            "text": "What?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B046",
+          "start": 149.857,
+          "end": 151.823,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.67,
+              0.67,
+              0.96,
+              0.9
+            ],
+            "text": "Oh! Is that an art\nmarket?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B047",
+          "start": 152.473,
+          "end": 153.329,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.67,
+              0.67,
+              0.96,
+              0.9
+            ],
+            "text": "Want to take a look?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B048",
+          "start": 153.749,
+          "end": 155.684,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.63,
+              0.036,
+              0.95,
+              0.24
+            ],
+            "text": "...It's not on the list.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B049",
+          "start": 156.314,
+          "end": 157.253,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.079,
+              0.073,
+              0.321,
+              0.207
+            ],
+            "text": "I noticed.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B050",
+          "start": 158.053,
+          "end": 159.404,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.67,
+              0.67,
+              0.96,
+              0.9
+            ],
+            "text": "Okay, let's go!",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B051",
+          "start": 161.564,
+          "end": 164.738,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.63,
+              0.036,
+              0.95,
+              0.24
+            ],
+            "text": "Another coffee mug? How\nmany do you have now?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B052",
+          "start": 165.158,
+          "end": 165.802,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.665,
+              0.073,
+              0.915,
+              0.203
+            ],
+            "text": "Six.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B053",
+          "start": 166.222,
+          "end": 167.224,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-left",
+            "box_ratio": [
+              0.665,
+              0.073,
+              0.915,
+              0.203
+            ],
+            "text": "Exactly.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B054",
+          "start": 167.644,
+          "end": 169.039,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.63,
+              0.036,
+              0.95,
+              0.24
+            ],
+            "text": "This one has a better\nhandle.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B055",
+          "start": 169.459,
+          "end": 171.756,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.045,
+              0.035,
+              0.355,
+              0.245
+            ],
+            "text": "Incredible.\nLife-changing.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B056",
+          "start": 172.176,
+          "end": 173.11,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.665,
+              0.073,
+              0.915,
+              0.203
+            ],
+            "text": "I thought so.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B057",
+          "start": 173.87,
+          "end": 176.362,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.36,
+              0.03,
+              0.67,
+              0.205
+            ],
+            "text": "Oh! Cap, look at those\nposters!",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B058",
+          "start": 176.782,
+          "end": 177.648,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.36,
+              0.03,
+              0.67,
+              0.205
+            ],
+            "text": "That colorful one?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B059",
+          "start": 178.068,
+          "end": 180.926,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.36,
+              0.03,
+              0.67,
+              0.205
+            ],
+            "text": "Yes! It would look amazing\nin my room.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B060",
+          "start": 181.346,
+          "end": 183.057,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.36,
+              0.03,
+              0.67,
+              0.205
+            ],
+            "text": "It definitely matches your\nroom.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B061",
+          "start": 183.477,
+          "end": 185.168,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.36,
+              0.03,
+              0.67,
+              0.205
+            ],
+            "text": "Right?! I'm getting it.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B062",
+          "start": 185.798,
+          "end": 188.467,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.68,
+              0.72,
+              0.975,
+              0.92
+            ],
+            "text": "We ended up finding\nsomething even better.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "target_phrase": "ended up",
+            "target_span": [
+              0.16,
+              0.8
+            ],
+            "max_font_ratio": 0.038,
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "B063",
+          "start": 188.887,
+          "end": 189.974,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.77,
+              0.12,
+              0.975,
+              0.305
+            ],
+            "text": "Not a bad morning.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B064",
+          "start": 191.004,
+          "end": 193.393,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.74,
+              0.045,
+              0.975,
+              0.265
+            ],
+            "text": "So... what's next on the\nschedule?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B065",
+          "start": 193.813,
+          "end": 195.037,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.053,
+              0.078,
+              0.248,
+              0.197
+            ],
+            "text": "Let's see...",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B066",
+          "start": 198.147,
+          "end": 200.302,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.018,
+              0.052,
+              0.27,
+              0.26
+            ],
+            "text": "Actually... forget the\nschedule.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B067",
+          "start": 200.722,
+          "end": 201.296,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.774,
+              0.068,
+              0.946,
+              0.187
+            ],
+            "text": "Really?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B068",
+          "start": 201.826,
+          "end": 203.906,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.018,
+              0.035,
+              0.27,
+              0.245
+            ],
+            "text": "Yeah! Let's\nplay it by ear.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "target_phrase": "play it by ear",
+            "target_span": [
+              1.06,
+              2.02
+            ],
+            "max_font_ratio": 0.038,
+            "hold_highlight": true
+          }
+        },
+        {
+          "id": "B069",
+          "start": 204.326,
+          "end": 205.459,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.74,
+              0.045,
+              0.975,
+              0.255
+            ],
+            "text": "Now we're talking.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B070",
+          "start": 205.879,
+          "end": 207.341,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.022,
+              0.045,
+              0.28,
+              0.26
+            ],
+            "text": "But can we get ice cream?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B071",
+          "start": 207.951,
+          "end": 209.227,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.75,
+              0.045,
+              0.975,
+              0.24
+            ],
+            "text": "That's not a plan?",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B072",
+          "start": 209.647,
+          "end": 211.076,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "oval-right",
+            "box_ratio": [
+              0.051,
+              0.077,
+              0.234,
+              0.189
+            ],
+            "text": "It's an idea!",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.14,
+            "max_font_ratio": 0.038
+          }
+        },
+        {
+          "id": "B073",
+          "start": 211.706,
+          "end": 212.485,
+          "layer": {
+            "fx": "comic-bubble",
+            "style": "extracted_overlay",
+            "picture": "restrained",
+            "box_ratio": [
+              0.779,
+              0.08,
+              0.951,
+              0.205
+            ],
+            "text": "Fair enough.",
+            "text_box_ratio": [
+              0.1,
+              0.15,
+              0.9,
+              0.77
+            ],
+            "font_role": "display",
+            "pop_seconds": 0.08,
+            "max_font_ratio": 0.038
+          }
+        }
+      ]
+    }
+  ]
+}

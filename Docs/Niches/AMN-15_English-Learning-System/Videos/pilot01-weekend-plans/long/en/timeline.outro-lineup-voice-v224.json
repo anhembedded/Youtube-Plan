@@ -1,0 +1,502 @@
+{
+  "schema": "timeline/1",
+  "comment": "Owner-recorded Jessica and Mark pickups. Gemma lineup rendering; original audio preserved and picture retimed to each take.",
+  "pictures": {
+    "cafe": {
+      "file": "../../assets/images/signature-outro/VA-800_outro-cafe-clean.png"
+    },
+    "end": {
+      "file": "../../assets/images/signature-outro/VA-814_outro-end-pinned-comment.jpg"
+    },
+    "gem-0": {
+      "file": "../../assets/images/signature-outro/VA-817_gemma-lineup-realizes.png"
+    },
+    "gem-1": {
+      "file": "../../assets/images/signature-outro/VA-818_gemma-lineup-excited.png"
+    },
+    "gem-2": {
+      "file": "../../assets/images/signature-outro/VA-821_gemma-lineup-proud.png"
+    },
+    "gem-3": {
+      "file": "../../assets/images/signature-outro/VA-822_gemma-lineup-waves.png"
+    },
+    "gem-4": {
+      "file": "../../assets/images/signature-outro/VA-819_gemma-lineup-book-speaking.png"
+    },
+    "gem-5": {
+      "file": "../../assets/images/signature-outro/VA-820_gemma-lineup-amused-listening.png"
+    },
+    "cap-0": {
+      "file": "../../assets/images/signature-outro/VA-810_cap-outro-listening.png"
+    },
+    "cap-1": {
+      "file": "../../assets/images/signature-outro/VA-811_cap-outro-deadpan.png"
+    },
+    "cap-2": {
+      "file": "../../assets/images/signature-outro/VA-812_cap-outro-restrained-smile.png"
+    },
+    "cap-3": {
+      "file": "../../assets/images/signature-outro/VA-813_cap-outro-toast.png"
+    },
+    "booklet": {
+      "file": "../../assets/images/signature-outro/VA-815_outro-booklet-reveal.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "picture",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "cafe-stage",
+          "picture": "cafe",
+          "duration": 17.2
+        },
+        {
+          "id": "end-screen",
+          "picture": "end",
+          "duration": 12,
+          "transition": {
+            "fx": "FX-11",
+            "seconds": 0.37
+          }
+        }
+      ]
+    },
+    {
+      "name": "outro-dialogue",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "OUT-01",
+          "audio": "../../assets/audio/lines/v224-outro/OUT-01_gemma_before-you-go.mp3",
+          "start": 0.32,
+          "gain_db": 0,
+          "subtitle": true,
+          "text": "Oh! Before you go!"
+        },
+        {
+          "id": "OUT-02",
+          "audio": "../../assets/audio/lines/v224-outro/OUT-02_gemma_notebook.mp3",
+          "start": 2.05,
+          "gain_db": 0,
+          "subtitle": true,
+          "text": "Don't forget your free Corner Notebook! The link's in the pinned comment!"
+        },
+        {
+          "id": "OUT-03",
+          "audio": "../../assets/audio/lines/v224-outro/OUT-03_cap_she-made-it.mp3",
+          "start": 6.25,
+          "gain_db": 0,
+          "subtitle": true,
+          "text": "She made it herself."
+        },
+        {
+          "id": "OUT-04",
+          "audio": "../../assets/audio/lines/v224-outro/OUT-04_gemma_cute.mp3",
+          "start": 8.87,
+          "gain_db": 0,
+          "subtitle": true,
+          "text": "And it's really cute. Just saying!"
+        },
+        {
+          "id": "OUT-05-G",
+          "audio": "../../assets/audio/lines/v224-outro/OUT-05-G_gemma_next-story.mp3",
+          "start": 12.42,
+          "gain_db": 0,
+          "subtitle": true,
+          "text": "See you in the next story!"
+        },
+        {
+          "id": "OUT-05-C",
+          "audio": "../../assets/audio/lines/v224-outro/OUT-05-C_cap_see-you.mp3",
+          "start": 15.0,
+          "gain_db": 0,
+          "subtitle": true,
+          "text": "See you."
+        }
+      ]
+    },
+    {
+      "name": "gemma",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "Gemma-realizes",
+          "start": 0,
+          "end": 1.03,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-0",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 0,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 0.73,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 1,
+                "y": 18,
+                "ease": "smooth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Gemma-hops",
+          "start": 1.03,
+          "end": 1.5,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-1",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 1.03,
+                "y": -38,
+                "ease": "smooth"
+              },
+              {
+                "t": 1.19,
+                "y": -127,
+                "ease": "smooth"
+              },
+              {
+                "t": 1.41,
+                "y": -31,
+                "ease": "smooth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Gemma-lands",
+          "start": 1.5,
+          "end": 1.94,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-1",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 1.5,
+                "y": -21,
+                "ease": "smooth"
+              },
+              {
+                "t": 1.605,
+                "y": 21,
+                "ease": "smooth"
+              },
+              {
+                "t": 1.81,
+                "y": 0,
+                "ease": "smooth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Gemma-shows-notebook",
+          "start": 1.94,
+          "end": 6.44,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-4",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 1.94,
+                "y": 12,
+                "ease": "smooth"
+              },
+              {
+                "t": 2.21,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 6.39,
+                "y": 0,
+                "ease": "smooth"
+              }
+            ]
+          }
+        },
+        {
+          "id": "Gemma-listens-proudly",
+          "start": 6.44,
+          "end": 9.06,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-5",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Gemma-proud-reply",
+          "start": 9.06,
+          "end": 11.0,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-4",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Gemma-punchline",
+          "start": 11.0,
+          "end": 12.68,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-2",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Gemma-waves",
+          "start": 12.68,
+          "end": 17.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "gem-3",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 12.68,
+                "y": 8,
+                "ease": "smooth"
+              },
+              {
+                "t": 12.92,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 16.48,
+                "y": 0,
+                "ease": "smooth"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "Cap-listens",
+          "start": 0,
+          "end": 6.76,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "cap-0",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Cap-deadpan",
+          "start": 6.76,
+          "end": 8.59,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "cap-1",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Cap-small-smile",
+          "start": 8.59,
+          "end": 15.26,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "cap-2",
+            "dz": 0,
+            "transparent": true
+          }
+        },
+        {
+          "id": "Cap-cup-toast",
+          "start": 15.26,
+          "end": 17.2,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "cap-3",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 15.26,
+                "y": 4,
+                "ease": "smooth"
+              },
+              {
+                "t": 15.54,
+                "y": 0,
+                "ease": "smooth"
+              },
+              {
+                "t": 16.5,
+                "y": 0,
+                "ease": "smooth"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "notebook",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "show-booklet-cover",
+          "start": 2.31,
+          "end": 6.42,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "booklet",
+            "dz": 0,
+            "transparent": true,
+            "keys": [
+              {
+                "t": 2.31,
+                "y": 56,
+                "opacity": 0,
+                "ease": "out_cubic"
+              },
+              {
+                "t": 2.55,
+                "y": -9,
+                "opacity": 1,
+                "ease": "smooth"
+              },
+              {
+                "t": 2.68,
+                "y": 0,
+                "opacity": 1
+              },
+              {
+                "t": 6.2,
+                "y": 0,
+                "opacity": 1
+              },
+              {
+                "t": 6.4,
+                "y": 18,
+                "opacity": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "outro-foley",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "quiet-cafe",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
+          "start": 0,
+          "duration": 10.8,
+          "gain_db": -24,
+          "fade_out": 0.24,
+          "fade_in": 0.18
+        },
+        {
+          "id": "jacket-hop",
+          "sound": "../../assets/audio/sfx/VA-122_opening-outfit-toss.mp3",
+          "start": 1.02,
+          "duration": 0.38,
+          "gain_db": -13,
+          "fade_out": 0.12
+        },
+        {
+          "id": "fabric-settle",
+          "sound": "../../assets/audio/sfx/VA-126_opening-bag-strap.mp3",
+          "start": 1.53,
+          "duration": 0.36,
+          "gain_db": -17,
+          "fade_out": 0.12
+        },
+        {
+          "id": "paper-reveal",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-28_paper-rustle.mp3",
+          "start": 2.12,
+          "duration": 0.42,
+          "gain_db": -13,
+          "fade_out": 0.12
+        },
+        {
+          "id": "paper-sparkle",
+          "sound": "../../../../../../Resources/Audio/SFX/SFX-02_chime-spotlight.mp3",
+          "start": 2.33,
+          "duration": 0.34,
+          "gain_db": -22,
+          "fade_out": 0.12
+        },
+        {
+          "id": "quiet-cafe-tail",
+          "sound": "../../assets/audio/sfx/dynamic-editing/VA-318_amb2-bed.mp3",
+          "start": 10.45,
+          "duration": 6.75,
+          "gain_db": -24,
+          "fade_out": 0.24,
+          "fade_in": 0.37
+        }
+      ]
+    },
+    {
+      "name": "outro-score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "warm-pickup",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": 0.33,
+          "end": 6.46,
+          "below_voice_db": 26,
+          "fade_in": 0.24,
+          "fade_out": 0.6
+        },
+        {
+          "id": "warm-return",
+          "sound": "../../assets/audio/music/BGM-01_urban-acoustic-warm_30s.mp3",
+          "start": 8.74,
+          "end": 12.58,
+          "below_voice_db": 27,
+          "fade_in": 0.24,
+          "fade_out": 0.37
+        },
+        {
+          "id": "farewell-jingle",
+          "sound": "../../assets/audio/music/AUD-END_amn15-outro-jingle_30s.mp3",
+          "start": 12.62,
+          "end": 29.2,
+          "below_voice_db": 26,
+          "fade_in": 0.24,
+          "fade_out": 1.25
+        }
+      ]
+    }
+  ]
+}

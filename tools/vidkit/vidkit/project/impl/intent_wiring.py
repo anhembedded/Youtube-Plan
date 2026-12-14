@@ -14,7 +14,7 @@ from vidkit.fx import DepthLayer
 from vidkit.scene import AnimatedLayer, ComposedMotion, KeyframeLayerMotion, Layer, MaskedLayer, ParentLink, ParentRegistry, named_motion_keys
 
 from .fx_names import canonical_fx
-from .scene_key_checker import _is_moment
+from .scene_key_checker import is_moment
 from .envelope_motion import react_motion
 from .track_motion import track_motion
 from ..models.scene_model import BaseLayerSpec, Diagnostic
@@ -146,13 +146,17 @@ def _registry_with_subjects(data: dict) -> dict:
     return reg_raw
 
 
-def _expand_one(expander, scene, pack, registry, file: str, origins: tuple, idx: int, name: str):
+def _expand_one(expander, scene, pack, registry, file: str, origins: tuple, idx: int, name: str, written: bool = False):
+    """Expand one scene; an error inside `shots` points at the exact key when the scene is written as it is (not from a template or a `$lang` choice), else at the scene."""
     try:
         return expander.expand(parse_intent_scene({**scene, "name": name}), pack, registry, file=file)
     except VidkitError as exc:
         if idx >= len(origins):
             raise
-        source, pointer, _ = origins[idx]
+        source, pointer, exact = origins[idx]
+        inside = f"/scenes/{name}/shots/"
+        if written and exact and (exc.pointer or "").startswith(inside):
+            pointer = pointer + (exc.pointer or "")[len(f"/scenes/{name}"):]
         raise VidkitError(exc.message, file=source, scene=exc.scene or name, second=exc.second, fix=exc.fix, pointer=pointer) from exc
 
 
@@ -181,7 +185,7 @@ def _validate_shot_shapes(scene: dict, file: str, origins: tuple, idx: int, name
             reason = "each shot must be an object with until"
             break
         until = shot["until"]
-        if not ((isinstance(until, str) and bool(until.strip())) or _is_moment(until)):
+        if not ((isinstance(until, str) and bool(until.strip())) or is_moment(until)):
             reason = "shot until must be a valid time or spoken phrase"
             break
         if any(key in shot and shot[key] is not None and not isinstance(shot[key], str) for key in ("mood", "transition")):
@@ -238,7 +242,7 @@ def expand_intent_scenes(data: dict, file: str, diags: list[Diagnostic], origins
         if any(d.severity == "error" and d.scene == name for d in diags):
             out.append({k: v for k, v in sc.items() if k != "shots"})
             continue
-        res = _expand_one(expander, sc, pack, registry, file, origins, idx, name)
+        res = _expand_one(expander, sc, pack, registry, file, origins, idx, name, sc is raw_scenes[idx])
         expanded = expansion_to_dict(res)
         expanded.pop("shots", None)
         out.append(expanded)

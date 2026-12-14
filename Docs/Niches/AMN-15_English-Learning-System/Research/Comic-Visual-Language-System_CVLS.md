@@ -2,7 +2,7 @@
 
 | Trường | Giá trị |
 | :--- | :--- |
-| **Mã hệ thống** | `CVLS-01` (*Comic Visual Language System*, song hành cùng [Character Bible `v0.2`](Zodiac-Universe_Character-Bible.md) và mỹ thuật [`ZUP-01`](Character-Universe_Zodiac-Urban-Pop_ZUP01.md)) |
+| **Mã hệ thống** | `CVLS-01` (*Comic Visual Language System*, song hành cùng [Character Bible `v0.2`](../Channel/Zodiac-Universe_Character-Bible.md) và mỹ thuật [`ZUP-01`](Character-Universe_Zodiac-Urban-Pop_ZUP01.md)) |
 | **Phiên bản & Ngày** | `0.2` (`2026-12-03` — nâng cấp quy trình sản xuất lên **Master-Frame-First & Layer Decomposition** theo [SRC-551](../../../README.md#7-source-register)) |
 | **Trạng thái** | **Proposed Visual Grammar (`Research/`)** — lưu theo [D-206](../../../Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md) ([SRC-549](../../../README.md#7-source-register)); kiểm chứng thực tế qua **Spike `S-2` (`15–20s` `Gemma × Cap`)** ([S2_cvls-coffee-spill-spike.md](S2_cvls-coffee-spill-spike.md)) trước khi mở sản xuất hay xây thư viện mở rộng |
 | **Liên kết** | [Creative Vision (`2026-12-03`)](Creative-Vision-and-Animation-Direction.md) · [Character Consistency Bible (`v1.1`)](../Channel/visual-references/Character-Consistency-Bible.md) · [Visual References (`BP-01..BP-28`)](../Channel/visual-references/README.md) · [D-175](../../../Decisions/D-175_amn13-vi-hybrid-vidkit-remotion-motion-comic.md) · [D-204](../../../Decisions/D-204_amn15-gate2-pass-sl04-narrow-derisk.md) · [D-206](../../../Decisions/D-206_amn15-cvls-and-15s-remotion-spike.md) |

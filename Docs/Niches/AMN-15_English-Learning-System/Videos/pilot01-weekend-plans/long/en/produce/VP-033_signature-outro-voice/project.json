@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "VP-033",
+  "name": "pilot01-signature-outro-voice",
+  "niche": "AMN-15",
+  "lang": "en",
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "inputs": {
+    "timeline": "../../timeline.outro-lineup-voice-v224.json",
+    "register": "../../../../asset-register-long-en.md",
+    "images": "../../../../assets/images",
+    "sounds": "../../../../assets/audio/sfx"
+  },
+  "output": "build"
+}

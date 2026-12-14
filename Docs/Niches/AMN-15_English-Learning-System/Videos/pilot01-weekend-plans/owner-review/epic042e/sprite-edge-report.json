@@ -1,0 +1,22 @@
+[
+  {
+    "source": "Docs/Niches/AMN-15_English-Learning-System/Channel/characters/gemma/sprites/gemma_tactile_listening.png",
+    "output": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/gemma_tactile_listening.png",
+    "method": "3x3 alpha minimum; RGB unchanged",
+    "size": [
+      768,
+      1024
+    ],
+    "changed_alpha_pixels": 37769
+  },
+  {
+    "source": "Docs/Niches/AMN-15_English-Learning-System/Channel/characters/cap/sprites/cap_tactile_listening.png",
+    "output": "Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/epic042e/sprite-edges/cap_tactile_listening.png",
+    "method": "3x3 alpha minimum; RGB unchanged",
+    "size": [
+      768,
+      1024
+    ],
+    "changed_alpha_pixels": 17113
+  }
+]

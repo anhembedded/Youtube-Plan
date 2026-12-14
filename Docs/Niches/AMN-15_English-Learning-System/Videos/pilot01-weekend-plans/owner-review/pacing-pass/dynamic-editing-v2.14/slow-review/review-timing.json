@@ -1,0 +1,108 @@
+{
+  "clip": "pilot01-v214-slow-full-review.mp4",
+  "sha256": "5311af33e3ec6395d3836de13615eb5094ef08a215214951970db19381e5470c",
+  "source_fps": 30,
+  "review_frames_per_second": 2,
+  "sampled": [
+    {
+      "cue": "S06-phone-inset",
+      "label": "S06 - Checklist",
+      "a_enter_seconds": 0.18,
+      "b_enter_seconds": 0.59,
+      "a_start": 34.247,
+      "b_start": 34.247,
+      "sample_offsets": [
+        -0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "cue": "TR20-market",
+      "label": "S08 - Market reveal",
+      "a_enter_seconds": 0.48,
+      "b_enter_seconds": 0.71,
+      "a_start": 78.567,
+      "b_start": 78.507,
+      "sample_offsets": [
+        -0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "cue": "TR24-phone-lit",
+      "label": "S09 - Pocket insert",
+      "a_enter_seconds": 0.18,
+      "b_enter_seconds": 0.29,
+      "a_start": 124.827,
+      "b_start": 124.717,
+      "sample_offsets": [
+        -0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "cue": "TR27-page",
+      "label": "Story to Notebook",
+      "a_enter_seconds": 0.7,
+      "b_enter_seconds": 1.1,
+      "a_start": 143.395,
+      "b_start": 143.395,
+      "sample_offsets": [
+        -0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "cue": "TR30-page",
+      "label": "Clean to transcript",
+      "a_enter_seconds": 0.4,
+      "b_enter_seconds": 0.8,
+      "a_start": 242.233,
+      "b_start": 242.983,
+      "sample_offsets": [
+        -0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "cue": "TR36-page",
+      "label": "Farewell to End Screen",
+      "a_enter_seconds": 0.4,
+      "b_enter_seconds": 0.85,
+      "a_start": 383.398,
+      "b_start": 386.108,
+      "sample_offsets": [
+        -0.5,
+        0,
+        0.5,
+        1
+      ]
+    }
+  ],
+  "unchanged_learning_seconds": {
+    "Notebook settle": 2.8,
+    "Listen settle": 2.4,
+    "Transcript settle": 1.65,
+    "Recall settle": 2.48,
+    "Your Turn settle": 2.4,
+    "Your Turn response": 6.83,
+    "V_RC1_H": 4.221,
+    "V_RC2_H": 4.766,
+    "V_RC3_H": 5.536,
+    "V_RC4_H": 4.3,
+    "V_RC5_H": 5.442,
+    "V19_H": 6.63,
+    "V_SUM": 22.0,
+    "V21_END": 12.0
+  }
+}

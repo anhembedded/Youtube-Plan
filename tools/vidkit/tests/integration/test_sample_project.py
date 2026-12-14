@@ -24,17 +24,15 @@ def run(*argv):
 
 class TestSampleProject(unittest.TestCase):
     def test_the_guide_sample_builds_from_nothing_to_a_checked_video_with_a_manifest(self):
-        """VK-30, VK-31, VK-94 (the guide, `docs/TUTORIAL.md`): a copy of the sample project, with the inputs made by `prepare.py`, passes `video-check` once the subtitles are made,
-        builds with `video-make` (every review row PASS or INFO, exit 0), writes its manifest, is complete again afterwards, and a second `video-make` keeps the subtitles."""
+        """VK-30, VK-31, VK-94 (the guide, `docs/TUTORIAL.md`): a copy of the sample project, with the inputs made by `prepare.py`, passes `video-timeline` and `video-check`,
+        builds with `video-make` (every review row PASS or INFO, exit 0), writes its manifest, is complete again afterwards, and a second `video-make` builds again."""
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "sample"
             shutil.copytree(SAMPLE, root, ignore=shutil.ignore_patterns("images", "clips", "build", "build-manifest.json", "__pycache__"))
             env = dict(os.environ, PYTHONPATH=str(KIT))
             subprocess.run([sys.executable, str(root / "prepare.py")], check=True, env=env, capture_output=True)
             project = str(root / PROJECT)
-            self.assertEqual(run("video-check", project, "--repo", str(root))[0], 1)               # the subtitles are not made yet
-            code, out = run("video-subtitles", project, "--repo", str(root))
-            self.assertEqual(code, 0, out)
+            self.assertEqual(run("video-timeline", project, "--repo", str(root))[0], 0)
             self.assertEqual(run("video-check", project, "--repo", str(root))[0], 0)
             code, out = run("video-make", project, "--repo", str(root), "--no-sheets")
             self.assertEqual(code, 0, out)
@@ -42,7 +40,7 @@ class TestSampleProject(unittest.TestCase):
             self.assertTrue((root / PROJECT / "build-manifest.json").is_file())
             self.assertTrue((root / PROJECT / "build" / "hello-object-2026.mkv").is_file())
             self.assertEqual(run("video-check", project, "--repo", str(root))[0], 0)
-            self.assertIn("subtitles are kept", run("video-make", project, "--repo", str(root), "--no-sheets")[1])
+            self.assertEqual(run("video-make", project, "--repo", str(root), "--no-sheets")[0], 0)
             folder, build = root / PROJECT, root / PROJECT / "build"
             delivery = (folder / "build-manifest.json", build / "hello-object-2026.mkv", build / "hello-object-2026_CC_youtube.srt")
             before = [path.read_bytes() for path in delivery]

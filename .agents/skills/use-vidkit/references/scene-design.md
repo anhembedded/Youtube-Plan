@@ -1,6 +1,6 @@
 # Thiết kế cảnh khi dựng video bằng vidkit
 
-Tài liệu này dành cho bạn, người đang viết `scenes.json` và đề xuất khung hình cho owner. Nó là hướng dẫn tư duy, không phải bảng cấm: nó cho bạn điểm xuất phát và lý do, còn bạn quyết định theo từng cảnh. Khi bạn làm khác điều gợi ý ở đây vì cảnh đó đòi vậy, cứ làm và nói rõ lý do cho owner trong lúc đề xuất.
+Tài liệu này dành cho bạn, người đang viết `timeline.json` và đề xuất khung hình cho owner. Nó là hướng dẫn tư duy, không phải bảng cấm: nó cho bạn điểm xuất phát và lý do, còn bạn quyết định theo từng cảnh. Khi bạn làm khác điều gợi ý ở đây vì cảnh đó đòi vậy, cứ làm và nói rõ lý do cho owner trong lúc đề xuất.
 
 Nguồn: góp ý của owner về bản dựng Short cuộn Nam tuần (`Docs/Niches/AMN-8_Museum-Object-Stories/Videos/southern-tour-scrolls-2026/Owner-Review/Review-1.md`, 2026-11-16) cộng các chuẩn đã có của kênh (`CH-15`, `AX-3`, `AX-6`, `AX-11`, `AX-12`, D-113, D-119, D-121, D-122). Bản này chưa được owner duyệt hết ([D-123](../../../../Docs/Decisions/D-123_amn8-scene-playbook-from-owner-review.md)); nơi nào owner sửa thì theo owner.
 

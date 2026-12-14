@@ -2,8 +2,6 @@
 from __future__ import annotations
 
 import argparse
-from dataclasses import replace
-import sys
 from pathlib import Path
 
 from PIL import Image
@@ -13,10 +11,8 @@ from vidkit.core import Reporter, VidkitError
 from vidkit.qa import GridSheetMaker, items
 
 from ..contracts.commands import FrameCommand
-from ..contracts.frame_diff import FrameDiff
 from ..models.options import FrameOptions
 from .console_reporter import ConsoleReporter
-from .frame_diff import PillowFrameDiff
 from .frame_inspector import frame_info, frame_lines
 from .frame_times import check_selection, join_seconds, label_for, range_seconds, scene_at, scene_seconds
 from .json_niche_pack_loader import JsonNichePackLoader
@@ -28,7 +24,6 @@ from .video_build_cli import compose_video, load_pack
 
 __all__ = ["StandardFrameCommand", "add_frame_arguments", "run_video_frame"]
 
-PAIRS_PER_PAGE = 8      # rows of an old | new sheet on one page: a page of 60 rows would be too tall to open
 
 
 def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
@@ -51,10 +46,8 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
     parser.add_argument("--info", action="store_true", help="also give, for each second, the scene, the layers shown with box, text and place in the scene file, and the subtitle (JSON key `frames`)")
     parser.add_argument("--no-image", dest="no_image", action="store_true", help="with --info: draw no PNG, only the data")
     parser.add_argument("--max-frames", dest="max_frames", type=int, default=60, help="most frames one command draws (default 60; a guard against a mistyped step)")
-    parser.add_argument("--compare", type=Path, default=None, metavar="OLD_SCENES", help="draw the same seconds from this older scene file and from the project's, write a sheet of two columns (old | new, each tile with its second, scene and the difference) and give `diff` for each second in the JSON `frames`; not with --scenes")
     add_acceleration_argument(parser)
     add_motion_arguments(parser, trims=False)
-    parser.add_argument("--scenes", type=Path, default=None, help="read this scene file instead of the project's (proposals, D-180)")
     parser.add_argument("--out", type=Path, default=None, help="folder for the PNG files (default: build/frames in the project; files are named by the second to the millisecond)")
     parser.add_argument("--repo", type=Path, default=None, help="the repository root (default: found by walking up from the project folder)")
     add_json_argument(parser)
@@ -63,29 +56,24 @@ def add_frame_arguments(parser: argparse.ArgumentParser) -> None:
 class StandardFrameCommand(FrameCommand):
     """Render single frames of a project (EPIC-016C)."""
 
-    def __init__(self, project_loader, pack_loader, reporter, repo_finder=find_repo_root, differ: FrameDiff | None = None) -> None:
+    def __init__(self, project_loader, pack_loader, reporter, repo_finder=find_repo_root) -> None:
         self._project_loader = project_loader
         self._pack_loader = pack_loader
         self._reporter = reporter
         self._repo_finder = repo_finder
-        self._differ = differ or PillowFrameDiff()
 
     def run(self, options: FrameOptions) -> int:
         """Render single frames to PNG files and return exit code."""
         try:
             repo = options.repo or self._repo_finder(options.folder)
             project = self._project_loader.load(options.folder)
-            self._check_compare(options)
             check_selection(options.at, options.start, options.end, options.scenes_named, options.join, options.every, options.count)   # before the scene build (review T24-4)
-            if options.scenes is not None:
-                project = replace(project, scenes=self._scene_file(options.scenes, "--scenes"))
             built, ctx = self._build(options, project, repo)
             out = options.out or project.output / "frames"
             out.mkdir(parents=True, exist_ok=True)
             times = self._seconds(options, built)
-            rows = self._compare(options, project, repo, built, ctx, times) if options.compare else None
-            images = self._sheet_pairs(options, built, times, rows, out) if rows is not None else self._images(options, built, ctx, times, out)
-            frames = self._frames(options, built, ctx, times, images, project.subtitles, rows)
+            images = self._images(options, built, ctx, times, out)
+            frames = self._frames(options, built, ctx, times, images, project.subtitles)
             if frames is not None:
                 self._reporter.record_data("frames", frames)
             return 0
@@ -93,19 +81,6 @@ class StandardFrameCommand(FrameCommand):
             self._reporter.error(f"ERROR: {e}")
             self._reporter.record_error(str(getattr(e, "message", e)), getattr(e, "file", None), getattr(e, "scene", None), getattr(e, "second", None), getattr(e, "fix", None), getattr(e, "pointer", None))
             return 1
-
-    @staticmethod
-    def _scene_file(path: Path, flag: str) -> Path:
-        if not path.is_file():
-            raise VidkitError(f"scene file not found: {path}", file=str(path), fix=f"pass an existing scenes.json path to {flag}")
-        return path.resolve()
-
-    @staticmethod
-    def _check_compare(options: FrameOptions) -> None:
-        if options.compare is not None and options.scenes is not None:
-            raise VidkitError("--compare and --scenes cannot be used together", fix="use --compare OLD to put the project's own scenes beside OLD, or --scenes to draw from another file")
-        if options.compare is not None and options.sheet:
-            raise VidkitError("--compare already writes a sheet of two columns", fix="drop --sheet")
 
     def _build(self, options: FrameOptions, project, repo: Path):
         """The built video and its context for `project`; footage is drawn as still pictures."""
@@ -117,58 +92,9 @@ class StandardFrameCommand(FrameCommand):
                     clip.still_only = True
         return built, ctx
 
-    @staticmethod
-    def _inside(built, times: list[float], file: Path) -> None:
-        """Every second must lie inside the older version too (two versions can differ in length)."""
-        for t in times:
-            if not 0 <= t < built.seconds:
-                raise VidkitError(f"the second {t:g} is outside the older version ({file.name} is {built.seconds:g} s long)", file=str(file), second=t, fix="ask only for seconds both versions have")
-
-    def _compare(self, options: FrameOptions, project, repo: Path, built, ctx, times: list[float]) -> list[tuple[float, Image.Image, Image.Image, float, float]]:
-        """`(second, old frame, new frame, mean, changed)` for each second: the older scene file is built as `--scenes` would."""
-        old_file = self._scene_file(options.compare, "--compare")
-        old, old_ctx = self._build(options, replace(project, scenes=old_file), repo)
-        self._inside(old, times, old_file)
-        rows = []
-        for t in times:
-            a, b = self._draw(options, old, old_ctx, t), self._draw(options, built, ctx, t)
-            try:
-                rows.append((t, a, b, *self._differ.measure(a, b)))
-            except ValueError as e:
-                raise VidkitError(f"the second {t:g} cannot be compared: {e}", second=t, fix="the two versions must draw frames of the same size") from e
-        return rows
-
-    def _sheet_pairs(self, options: FrameOptions, built, times: list[float], rows, out: Path) -> dict[float, str]:
-        """The sheet of two columns, old | new, one row a second: `12.5s SC-1 old` and `12.5s SC-1 new diff 3.2`; `--no-image` writes none. A page holds 8 rows, so a long stretch makes several pages; `image` is the page of the second."""
-        if options.no_image or not rows:
-            return {}
-        fps = built.scene.composition.fps
-        precision = 1 if len({f"{t:.1f}" for t in times}) == len(times) else 2
-        tiles = []
-        for t, a, b, mean, _ in rows:
-            base = label_for(t, scene_at(built.scene, t, fps), precision)
-            tiles += [(f"{base} old", a), (f"{base} new diff {mean:.1f}", b)]
-        maker = GridSheetMaker(None, tile=rows[0][2].width, columns=2, per_sheet=2 * PAIRS_PER_PAGE, reporter=self._reporter)
-        pages = maker.tile(tiles, out).pages
-        for page in pages:
-            self._reporter.record_output("sheet", page)
-        return {t: pages[k // PAIRS_PER_PAGE].resolve().as_posix() for k, t in enumerate(times)}
-
-    def _frames(self, options: FrameOptions, built, ctx, times: list[float], images: dict[float, str], subtitles, rows) -> list[dict] | None:
-        """The JSON `frames` key: the data of `--info` (VK-107), with `diff` (VK-109) when comparing; `None` when neither is asked."""
-        diffs = {r[0]: {"mean": round(r[3], 4), "changed": round(r[4], 6)} for r in rows or ()}
-        if options.info:
-            frames = self._inspect(built, ctx, times, images, subtitles)
-        elif rows is not None:
-            frames = [{"second": t, "scene": scene_at(built.scene, t, built.scene.composition.fps), "image": images.get(t)} for t in times]
-        else:
-            return None
-        for frame in frames:
-            if frame["second"] in diffs:
-                frame["diff"] = diffs[frame["second"]]
-                if not options.info:
-                    self._reporter.info(f"{frame['second']:.3f}s {frame['scene'] or '-'}  mean {diffs[frame['second']]['mean']}  changed {diffs[frame['second']]['changed']}")
-        return frames
+    def _frames(self, options: FrameOptions, built, ctx, times: list[float], images: dict[float, str], subtitles) -> list[dict] | None:
+        """The JSON `frames` key: the data of `--info` (VK-107); `None` when it is not asked."""
+        return self._inspect(built, ctx, times, images, subtitles) if options.info else None
 
     @staticmethod
     def _seconds(options: FrameOptions, built) -> list[float]:
@@ -279,13 +205,11 @@ def run_video_frame(args: argparse.Namespace, reporter: Reporter | None = None) 
         sheet=getattr(args, "sheet", False),
         max_frames=getattr(args, "max_frames", 60),
         info=getattr(args, "info", False),
-        compare=getattr(args, "compare", None),
         no_image=getattr(args, "no_image", False),
         out=getattr(args, "out", None),
         repo=getattr(args, "repo", None),
         accel=getattr(args, "accel", "auto"),
         motion=motion_settings(args),
-        scenes=getattr(args, "scenes", None),
     )
     reporter = reporter or ConsoleReporter()
     repo = repo_or_report(opts.repo, opts.folder, reporter)
