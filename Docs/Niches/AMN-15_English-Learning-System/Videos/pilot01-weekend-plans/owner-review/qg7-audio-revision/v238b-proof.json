@@ -1,0 +1,49 @@
+{
+  "sha256": "680b90db82b86b9dd508b07a03a2d4dc20e6d63b25bc5f6ccb2ec0a04fdb859c",
+  "peak_pcm": 0.800483226776123,
+  "patches": [
+    {
+      "cue": "Kitchen to Sofa delta",
+      "start_sample": 2703304,
+      "end_sample_exclusive": 3569704,
+      "source_origin_sample": 2324104,
+      "alignment_windows": [
+        2324104,
+        2324104,
+        2324104,
+        2324104,
+        2324104,
+        2324104
+      ]
+    },
+    {
+      "cue": "Kitchen to Sofa delta",
+      "start_sample": 26445520,
+      "end_sample_exclusive": 27311920,
+      "source_origin_sample": 26066320,
+      "alignment_windows": [
+        26066320,
+        26066320,
+        26066320,
+        26066320,
+        26066320,
+        26066320
+      ]
+    },
+    {
+      "cue": "Gallery grid bed",
+      "start_sample": 6438216,
+      "end_sample_exclusive": 6567816,
+      "align_correlation": 0.992568807516092
+    },
+    {
+      "cue": "Gallery grid bed",
+      "start_sample": 30180432,
+      "end_sample_exclusive": 30310032,
+      "align_correlation": 0.9954289449394442
+    }
+  ],
+  "decoded": true,
+  "picture_stream_equal": true,
+  "chapters_equal": true
+}

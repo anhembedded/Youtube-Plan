@@ -1,0 +1,12 @@
+{
+  "Comic": {
+    "before": 0.1036,
+    "after": 0.0049,
+    "remaining_fraction": 0.0474
+  },
+  "Replay": {
+    "before": 0.103,
+    "after": 0.0044,
+    "remaining_fraction": 0.0427
+  }
+}

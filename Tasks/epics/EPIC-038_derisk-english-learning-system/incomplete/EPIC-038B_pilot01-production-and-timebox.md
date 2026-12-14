@@ -105,3 +105,5 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Đối chiếu cue thoại v2.37:** Đã lập bảng waveform từ 108 take có cue; 101 vị trí khớp theo chương, năm điểm take B qua kiểm hẹp. Còn phân loại các take không khớp nguyên file, xác nhận lời thực phát, nguồn VA-763 và phần mix ENV06-B chưa kiểm.
 
 - **Chuẩn bị phát hành (2026-12-14):** Đã soạn bản nháp nội dung YouTube và ba mẫu thumbnail, tạo ORI-06 Jessica qua MCP. Đã xuất proof v2.38 chỉ thay các cửa sổ nhạc cảnh bếp và âm đoạn gallery ở hai lượt xem. Còn kiểm nghe/số đo dư ở bản proof, canh đủ thời gian đọc khi tích hợp ORI-06, chốt URL Notebook và tái phản biện QG-7 trước HG-2. Không ghi nhận quyết định phát hành.
+
+- **Proof v2.38b:** Bản thay âm thanh toàn tập canh lại từ PCM đã qua decode, hash hình trùng và giữ bảy chương. Bảy cửa sổ kiểm mỗi lượt cho thấy trung vị tín hiệu VA-763 giảm khoảng 95%; chưa đóng điều kiện nguồn bằng số này. Dùng v2.38b cho lượt kiểm tiếp, giữ ORI-06 Jessica riêng cho tới khi cân lại cửa sổ đọc Summary.
