@@ -1,0 +1,47 @@
+[
+  {
+    "cue": "usual-comic",
+    "old_start": 86.30783,
+    "new_start": 86.38783,
+    "new_end": 87.58783,
+    "old_match": 0.99739,
+    "residual_rms_fraction": 0.071,
+    "peak": 0.48911
+  },
+  {
+    "cue": "end-up-comic",
+    "old_start": 87.83883,
+    "new_start": 87.84883,
+    "new_end": 91.92883,
+    "old_match": 0.99001,
+    "residual_rms_fraction": 0.13987,
+    "peak": 0.65137
+  },
+  {
+    "cue": "usual-replay",
+    "old_start": 580.93733,
+    "new_start": 581.01733,
+    "new_end": 582.21733,
+    "old_match": 0.998,
+    "residual_rms_fraction": 0.06063,
+    "peak": 0.49213
+  },
+  {
+    "cue": "end-up-replay",
+    "old_start": 582.46833,
+    "new_start": 582.47833,
+    "new_end": 586.55833,
+    "old_match": 0.99052,
+    "residual_rms_fraction": 0.13379,
+    "peak": 0.65296
+  },
+  {
+    "cue": "see-you",
+    "old_start": 766.359,
+    "new_start": 766.509,
+    "new_end": 767.389,
+    "old_match": 0.98757,
+    "residual_rms_fraction": 0.16026,
+    "peak": 0.16301
+  }
+]

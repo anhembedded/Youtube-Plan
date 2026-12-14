@@ -149,3 +149,7 @@ Bản dựng 1080p30 tích hợp 13 ảnh mở đầu và 8 pose Gemma, cùng th
 ## Bản duyệt v2.36 · Lỗi Python ở cảnh Cap (2026-12-14)
 
 Đã thay hình ở 00:35,800 và 08:50,400 theo lựa chọn của Owner (chat 2026-12-14). Bản MP4 lưu ngoài Git tại `Videos/AMN-15/Pilot01-v235/delivery/pilot01-v236-1080p-review.mp4`. [Khung, cách dựng và kết quả kiểm](owner-review/cap-code-v236/README.md). QG-6 chờ xem hình và nghe ở tốc độ thật.
+
+## Bản duyệt v2.37 · Thay ba take Cap (2026-12-14)
+
+Đã ghép take B do Owner chọn cho “Your usual”, “So, what did you end up doing?” và “See you”. Luồng hình v2.36 trùng hash, bảy chương giữ nguyên và giải mã toàn file thành công. [Take, recipe và số đo](owner-review/cap-voice-v237/README.md). Owner nghe lại ở QG-6.

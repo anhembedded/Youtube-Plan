@@ -88,3 +88,5 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Tái lập bản duyệt v2.35 (2026-12-14):** Đã đồng bộ `wip/amn15` với `main`. Đường dẫn file trong năm timeline nguồn đều tồn tại. Đã dựng và kiểm container/phụ đề cho VP-040, VP-041, VP-042 và VP-043 ở 1080p30. Hash AAC của bản v2.33 trùng hồ sơ v2.34. VP-032, Notebook 1080p và bản nền v2.34 đã dựng lại. Bản v2.35 đã ghép và qua QC của recipe. Tiếp theo: Owner xem và nghe bản duyệt ở tốc độ thật để quyết định QG-6, sau đó tiếp tục các cổng theo task. Recipe dùng `libx264` trên máy này, thay cho NVENC không khả dụng. File dựng lại là bản duyệt QG-6.
 
 - **Bản duyệt v2.36 (2026-12-14):** Đã ghép khung lỗi Python vào hai lượt xem, kiểm các khung nối, hash luồng AAC và giải mã toàn tập thành công. Bản duyệt mới sẵn sàng để Owner xem và nghe ở tốc độ thật tại QG-6.
+
+- **Bản duyệt v2.37 (2026-12-14):** Đã thay ba take Cap Owner chọn ở năm vị trí. Đã kiểm luồng hình trùng hash v2.36, bảy chapter và giải mã MP4. Chờ Owner nghe chuyển câu trong bản dựng ở QG-6.
