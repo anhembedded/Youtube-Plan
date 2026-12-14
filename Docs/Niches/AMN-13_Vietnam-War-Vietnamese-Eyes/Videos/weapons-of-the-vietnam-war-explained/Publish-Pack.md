@@ -4,7 +4,7 @@
 | :--- | :--- | :--- |
 | **Video ID** | `VP-039_en` | Tập 1 bản dài 16:9 tiếng Anh (*Where They Stood*), Pillar 01 — Military Encyclopedia (`D-215`), `1,164` từ, `526.0 s` / `8:46`, AI voice (`Chuck Miller` · `Eleven v4`) |
 | **Kịch bản & Nghiên cứu** | [05_SCRIPT.md](long/en/05_SCRIPT.md) · [Episode-Research-Notes.md](long/en/publish/Episode-Research-Notes.md) | Đối chiếu [02_SOURCE_DOSSIER.md](02_SOURCE_DOSSIER.md) · gói xuất bản YouTube đầy đủ ở [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) |
-| **File video (`.mkv`)** | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` | `1920×1080`, `30 fps`, `h264/aac`, `15,780` frames, `526.0 s` / `8:46`, `179,575,553` bytes (`171.26 MiB`), `sha256_12: 16a906011650`, `-14.8 LUFS` / `-1.7 dBTP`, `0` `c2pa` |
+| **File video (`.mkv`)** | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` | `1920×1080`, `30 fps`, `h264_qsv/aac`, `15,780` frames, `526.0 s` / `8:46`, `112,558,771` bytes (`107.34 MiB`), `sha256_12: e31f92257450`, `-14.8 LUFS` / `-1.0 dBTP`, `0` `c2pa` |
 | **File phụ đề (`.srt`)** | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt` | `137` cues (`11,183` bytes), track `subrip eng default=1 forced=0`, `<= 20 cps` (`over=none`), chuẩn hóa chính tả hiển thị (`M14`, `AR-15`, `AK-47`, `PPSh-41`, `K-50M`, `1962`), giữ nguyên sidecar SRT (`AX-10`) |
 | **Thumbnail (16:9)** | Bộ **3 ứng viên v1.2 A/B/C** (`photo-set/thumbnail_1..3.jpg`, `1024×576`, `0` C2PA; `thumbnail_16x9.jpg` tạm trỏ bản A theo [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) §3) | Đã lưu ảnh minh họa Owner cung cấp thay bộ Pillow cũ; chờ Owner kiểm cỡ nhỏ và chốt primary ở `HG-3` |
 | **Quy tắc an toàn AX** | Tránh che giao diện di động & End Screen | Thẻ Nguồn (`501–511 s`, `10 s`) tách riêng khỏi End Screen (`511–526 s`, `15 s`); Title `< 60` ký tự (`AX-1`, `AX-7`); Caption dòng 1 `<= 90` ký tự (`AX-1`, `AX-8`, `D-029`, `SRC-204`); Pinned comment 2 đoạn (`AX-9`, `AX-8`, `AX-10`) |
@@ -25,7 +25,7 @@ Vietnam War Weapons | Archive-Based Documentary
 From WWII Guns to B-52s: Vietnam War Weapons
 ```
 
-### 1.2. YouTube Description (`AX-8`, chi tiết kèm `CHAPTERS` tại [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) §4)
+### 1.2. YouTube Description & Tags (`AX-8`, chi tiết kèm `CHAPTERS` & `Tags` tại [long/en/publish/Publish-Pack.md](long/en/publish/Publish-Pack.md) §4–§4b)
 ```text
 From World War II-era weapons to Vietnam's own workshop designs and the enormous B-52 bomber, the Vietnam War brought together generations of military technology.
 

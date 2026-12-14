@@ -1,6 +1,6 @@
 # Publish Pack — `weapons-of-the-vietnam-war-explained` (`long/en`)
 
-**Revision:** v1.2 — Script-aligned A/B/C titles & authenticity-led positioning · 2026-12-13
+**Revision:** v1.3 — Script-aligned titles, 3 owner thumbnails & YouTube Studio Tags (`VP-039_en` `e31f92257450`) · 2026-12-14
 
 > **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Giữ bản dựng 8:46 và phạm vi lịch sử đã duyệt; revision này chỉ thay đổi packaging. Các nguồn/quyền dưới đây kế thừa Publish Pack Owner cung cấp, chưa được tái kiểm độc lập.
 
@@ -11,7 +11,7 @@
 | Kênh | Where They Stood |
 | Format | Long-form `16:9` (`1920×1080`, `30 fps`, English) |
 | Trụ cột | Pillar 01 — Military Encyclopedia · *Illustrated History* (EP-01) |
-| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`08:46` / `526.0 s`, switchable UTF-8 `.srt` track) — theo báo cáo gốc |
+| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`08:46` / `526.0 s`, `107.34 MiB`, `sha256_12: e31f92257450`, switchable UTF-8 `.srt` track) |
 | Tệp phụ đề rời | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt` |
 | Nhãn AI YouTube Studio | Giữ quyết định `Modified or synthetic content = Yes` của Publish Pack gốc; Owner xác nhận khi upload. |
 | Công bố trong video | Thẻ cuối (`511–526 s`), nhãn `Illustrative AI texture` trên các khung đồ họa biên tập và disclosure trong description — theo báo cáo gốc. |
@@ -81,6 +81,12 @@ AI-assisted narration, music, sound design, and decorative graphics are used alo
 #VietnamWar #MilitaryHistory #HistoryDocumentary
 ```
 
+## 4b. YouTube Studio Tags (Copy-Paste Ready — `357/500` chars)
+
+```text
+Where They Stood, Vietnam War weapons, Vietnam War documentary, military history, M14 vs M16, M16 Vietnam War, AK-47 Vietnam War, SKS carbine, K-50M submachine gun, M79 grenade launcher, M60 machine gun, M18A1 Claymore, M48 Patton Vietnam, M113 ACAV, T-54 tank, M72 LAW, UH-1 Huey, B-52 Arc Light, SAM-2 Vietnam, Vietnam War archives, historical documentary
+```
+
 ## 5. Pinned Comment & End Screen Plan
 
 ### Pinned comment (copy-paste)
@@ -116,5 +122,6 @@ And what part of the Vietnam War would you like us to explore next?
 - `v1.2`: Đối chiếu lại `05_SCRIPT.md v1.3` (`B01..B23`) và `timeline.json` (`68.4 s` / `13.0%` footage động): bỏ `How Vietnam War Weapons Evolved` (do script nhấn mạnh đa thế hệ cùng tồn tại thay vì tiến hóa tuyến tính), thay bằng bộ 3 title `< 60` ký tự (`40 / 47 / 44` chars) gồm **A** (Control), **B** (`Archive-Based Documentary` — định vị xác thực lưu trữ không dùng `NO AI`), và **C** (`From WWII Guns to B-52s` — bám hook mở/kết `B01`/`B22`).
 - Định vị Authenticity-led Packaging chỉ ghi ở mức giả thuyết thử nghiệm trên `EP-01`; chưa nâng thành quy tắc bắt buộc toàn ngách `AMN-13` trước khi có số đo CTR / retention thực tế.
 - Đã lưu đủ `3` file thumbnail Owner cung cấp (`thumbnail_1.jpg` `VIETNAM WAR ARSENAL`, `thumbnail_2.jpg` `RIFLES TO B-52s`, `thumbnail_3.jpg` `WEAPONS OF VIETNAM`, tất cả `1024×576`, `0` C2PA) vào `photo-set/` (kèm `thumbnail_16x9.jpg` tạm trỏ theo A); vẫn chờ Owner kiểm điện thoại nhỏ và xác nhận chọn primary ở `HG-3`.
+- `v1.3` (`2026-12-14`): Bổ sung khối **YouTube Studio Tags** (`357/500` ký tự) tại §4b và đồng bộ số đo bản dựng `--workers 3` (`VP-039_en` `e31f92257450`, `107.34 MiB`, `-1.0 dBTP`).
 - Hình thumbnail gen là ứng viên minh họa thiết kế, không phải tư liệu lịch sử được xác minh. Không dùng ảnh AI như bằng chứng lịch sử; giữ khai báo `Modified or synthetic content = Yes` khi đăng.
 - Chưa xem MKV cuối, chưa xác minh độc lập Research Notes, nguồn quyền hoặc dữ liệu Studio; chưa thay đổi repo hay đánh dấu QG-8/HG-3 PASS.

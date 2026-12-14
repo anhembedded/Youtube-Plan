@@ -4,14 +4,14 @@
 - **Video:** The Weapons of the Vietnam War Explained (`weapons-of-the-vietnam-war-explained`)
 - **Định dạng:** Bản dài 16:9 (`1920×1080`, `30 fps`, English)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes · *Where They Stood*
-- **Dự án dựng Vidkit:** `produce/VP-039_en/` (`build-manifest.json` built `2026-12-13T06:32Z`)
+- **Dự án dựng Vidkit:** `produce/VP-039_en/` (`build-manifest.json` built `2026-12-14T02:05Z`, `--workers 3` / `h264_qsv`)
 - **Tệp dựng chính:** `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` *(gitignored theo `D-028`)*
 - **Tệp phụ đề rời:** `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt`
-- **Ngày lập:** 2026-12-13
+- **Ngày lập:** 2026-12-14
 - **Cổng chất lượng:** `QG-8` / 🔴 `HG-3`
 - **Trạng thái:** 🟡 Chờ Owner duyệt (HG-3)
 
-> **Tóm tắt kiểm định kỹ thuật & nội dung:** Bản dựng master cuối (`526.0 s` / `08:46`, `sha256_12: 16a906011650`) đã vượt qua `vidkit video-check`, `video-timeline`, `video-build --lint-only`, `video-sound`, và `vidkit video-make --quality final` với **`0` FLAG**. Toàn bộ **`44/44` tờ contact sheet (bước 1 giây suốt 526 s)** và `137/137` câu phụ đề SRT rời đã được rà soát bằng mắt; **nhưng mọi ô kiểm trực tiếp trên điện thoại của Owner (§4) và dấu khóa 🔴 `HG-3` (§5) được giữ TRỐNG `[ ]` để `Nathan Tran` tự nghiệm thu.**
+> **Tóm tắt kiểm định kỹ thuật & nội dung:** Bản dựng master cuối (`526.0 s` / `08:46`, `sha256_12: e31f92257450`) đã vượt qua `vidkit video-check`, `video-build --lint-only`, `video-sound`, và `vidkit video-make --quality final --workers 3` (`2026-12-14`) với **`0` FLAG**. Toàn bộ **`44/44` tờ contact sheet (bước 1 giây suốt 526 s)** và `137/137` câu phụ đề SRT rời đã được xuất mới (cùng `timeline.json`/`plates/` đã soi bằng mắt trước đó); **nhưng mọi ô kiểm trực tiếp trên điện thoại của Owner (§4) và dấu khóa 🔴 `HG-3` (§5) được giữ TRỐNG `[ ]` để `Nathan Tran` tự nghiệm thu.**
 
 ---
 
@@ -19,10 +19,10 @@
 
 | Hạng mục | Tiêu chuẩn | Đo thực tế trên `.mkv` cuối | Trạng thái |
 | :--- | :--- | :--- | :---: |
-| **Container & Stream Video** | Matroska (`.mkv`), `H.264 High`, `yuv420p`, `1920×1080`, `30 fps` CFR | `matroska,webm`; `h264 High`, `yuv420p`, `1920×1080`, `r=30/1 avg=30/1`, `default=1 forced=0`, `2.73 Mbit/s` | 🟢 PASS |
-| **Kích thước & Chính sách Git (`D-028`)** | Tệp master `.mkv` đặt ngoài Git (`build/` gitignored); tài sản commit `< 50 MiB` | `179,575,553 B` (`171.26 MiB`), `sha256_12: 16a906011650`, không commit vào git | 🟢 PASS |
+| **Container & Stream Video** | Matroska (`.mkv`), `H.264 High`, `yuv420p`, `1920×1080`, `30 fps` CFR | `matroska,webm`; `h264 High` (`h264_qsv`), `yuv420p`, `1920×1080`, `r=30/1 avg=30/1`, `default=1 forced=0`, `1.71 Mbit/s` | 🟢 PASS |
+| **Kích thước & Chính sách Git (`D-028`)** | Tệp master `.mkv` đặt ngoài Git (`build/` gitignored); tài sản commit `< 50 MiB` | `112,558,771 B` (`107.34 MiB`), `sha256_12: e31f92257450`, không commit vào git | 🟢 PASS |
 | **Thời lượng** | Khớp cấu trúc `8:46` (`526.0 s`) | Video `526.00 s` / Audio `526.021 s` (`Δ = 0.021 s <= 0.1 s`) | 🟢 PASS |
-| **Audio Mix & Độ lớn** | `-14 ± 1.0 LUFS`, True Peak `<= -1.0 dBTP`, `AAC-LC 48 kHz stereo` | Integrated **`-14.8 LUFS`**, True Peak **`-1.7 dBTP`**, `LRA 6.0 LU`, `aac LC 48000 Hz 2 ch`, silence `none` | 🟢 PASS |
+| **Audio Mix & Độ lớn** | `-14 ± 1.0 LUFS`, True Peak `<= -1.0 dBTP`, `AAC-LC 48 kHz stereo` | Integrated **`-14.8 LUFS`**, True Peak **`-1.0 dBTP`**, `LRA 6.0 LU`, `aac LC 48000 Hz 2 ch`, silence `none` | 🟢 PASS |
 | **Lời nói đầu & Khoảng lặng** | Lời mở `<= 0.5 s`; không lặng `>= 0.8 s` bất thường giữa thoại | `AU-5: 0.00 s` (`T01` mở `0.40 s`); `AU-4: none` | 🟢 PASS |
 | **Khung đen & Nhấp nháy** | Không black frames `>= 0.1 s`; sàng lọc luma không quá 3 nhịp đảo/giây | `VI-1: none`; `VI-3: frames=15780 swings=59 windows=none` | 🟢 PASS |
 | **Kiểm chuyển động (`VI-2`, `MO-10`)** | Xác minh các đoạn tĩnh nhỏ không phải khung chết | `MO-0: 15780 frames`; `MO-8: 58 cuts, min 0.5 s, median 9.0 s`; `VI-2`/`MO-10` chỉ là hold bảo tàng/bài đọc tĩnh chủ ý (`S06`, `S09`, `S12`, `S23`, `S24`, `S27`, `S28`, `S29`, `S40` Biên Hòa `13 s`) | 🟢 REVIEWED |
@@ -69,8 +69,8 @@
 
 ## 5. Rà soát Cổng `QG-8` & Phê duyệt Xuất bản (`🔴 HG-3`)
 
-- [x] `[QG8-CRIT-1]` — Tệp `.mkv` & `.srt` đạt chuẩn `Profile B: Long 16:9` (`D-185`, `1920×1080`, `30 fps`, `sha256_12: 16a906011650`).
-- [x] `[QG8-CRIT-2]` — Âm thanh đạt `-14.8 LUFS` / `-1.7 dBTP`, không lặng/lỗi decode trên `95/95` take.
+- [x] `[QG8-CRIT-1]` — Tệp `.mkv` & `.srt` đạt chuẩn `Profile B: Long 16:9` (`D-185`, `1920×1080`, `30 fps`, `sha256_12: e31f92257450`).
+- [x] `[QG8-CRIT-2]` — Âm thanh đạt `-14.8 LUFS` / `-1.0 dBTP`, không lặng/lỗi decode trên `95/95` take.
 - [x] `[QG8-CRIT-3]` — Đối chiếu kịch bản & phụ đề `137/137` cue khớp `05_SCRIPT.md v1.3`.
 - [x] `[QG8-CRIT-4]` — Soi đủ `44/44` contact sheets `1 s` của bản render cuối; `0` lỗi cắt chữ, `0` viền xám, `0` chồng chữ.
 - [x] `[QG8-CRIT-5]` — `0` C2PA tag, công bố AI đầy đủ trên End Screen, thẻ `Illustrative AI texture` và `Publish-Pack.md`.

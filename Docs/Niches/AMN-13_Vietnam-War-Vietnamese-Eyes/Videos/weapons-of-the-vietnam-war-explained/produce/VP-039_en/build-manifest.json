@@ -3,7 +3,7 @@
   "project": "VP-039",
   "name": "weapons-of-the-vietnam-war-explained",
   "lang": "en",
-  "built_at": "2026-12-13T06:32:01Z",
+  "built_at": "2026-12-14T02:05:08Z",
   "inputs": {
     "script": {
       "file": "Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/timeline.json",
@@ -857,11 +857,11 @@
   "output": {
     "file_name": "weapons-of-the-vietnam-war-explained.mkv",
     "kept_in_repo": false,
-    "size_bytes": 179575553,
+    "size_bytes": 112558771,
     "duration_s": 526.0,
     "integrated_lufs": -14.8,
-    "true_peak_db": -1.7,
-    "sha256_12": "16a906011650",
+    "true_peak_db": -1.0,
+    "sha256_12": "e31f92257450",
     "container": "matroska,webm",
     "subtitle": {
       "speech": true,
