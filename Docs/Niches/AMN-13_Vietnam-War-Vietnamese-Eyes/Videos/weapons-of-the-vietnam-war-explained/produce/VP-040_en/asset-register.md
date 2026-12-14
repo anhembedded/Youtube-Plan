@@ -14,6 +14,7 @@
 | VA-41 | `../../assets/images/VA-41_dia394-k50m-technical-plate.png` | DIA DST-1110H-394-76 Chg 2, p. 81 (1983) | Public domain (PD-USGov) | 2026-12-14 |
 | PL-501 | `plates/PL-501_s01-hook-compare.png` | Composite of Natl. Museum of Scotland (CC0) & Captured K-50M (PD) | Cleared CC0 / PD | 2026-12-14 |
 | PL-502 | `plates/PL-502_s02-ppsh41-1941.png` | National Museum of Scotland PPSh-41 (VA-08) over dark archive | Cleared CC0 / PD | 2026-12-14 |
+| PL-503 | `plates/PL-503_s03-map-overlay.png` | Transparent editorial header + bottom fade for FX-08 map | In-house | 2026-12-14 |
 | PL-504 | `plates/PL-504_s04-k50m-z1.png` | Captured K-50M archive plate (VA-07 contain) | Public domain | 2026-12-14 |
 | PL-505 | `plates/PL-505_s05-mat49-provenance.png` | Editorial lineage diagram + VA-07 (PD) | In-house / PD | 2026-12-14 |
 | PL-506 | `plates/PL-506_s06-family-tree.png` | Editorial 3-country convergence + VA-07 (PD) | In-house / PD | 2026-12-14 |

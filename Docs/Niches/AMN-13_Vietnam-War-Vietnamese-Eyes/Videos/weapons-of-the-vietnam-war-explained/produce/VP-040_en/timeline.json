@@ -7,6 +7,9 @@
     "PL-502": {
       "file": "plates/PL-502_s02-ppsh41-1941.png"
     },
+    "PL-503": {
+      "file": "plates/PL-503_s03-map-overlay.png"
+    },
     "PL-504": {
       "file": "plates/PL-504_s04-k50m-z1.png"
     },
@@ -49,8 +52,7 @@
           "move": {
             "zoom": 1.0,
             "anchor": "center"
-          },
-          "source": "Photos: Natl. Museum of Scotland (CC0) · Captured K-50M (PD)"
+          }
         },
         {
           "id": "S02",
@@ -64,49 +66,47 @@
           "move": {
             "zoom": 1.06,
             "anchor": "center"
-          },
-          "source": "Photo: National Museum of Scotland (CC0)"
+          }
         },
         {
           "id": "S03",
           "start": 14.35,
           "end": 20.1,
+          "transition": {
+            "fx": "crossfade",
+            "seconds": 0.45
+          },
           "layer": {
             "fx": "map-journey",
             "look": "dark",
             "window": [
-              80.0,
-              126.0,
-              6.0,
-              52.0
+              74.0,
+              128.0,
+              -12.0,
+              55.0
             ],
             "descend_from": [
-              64.0,
-              134.0,
-              4.0,
-              56.0
+              60.0,
+              136.0,
+              -14.0,
+              60.0
             ],
             "border_policy": "dashed",
-            "fill": false,
+            "fill": true,
             "relief": true,
             "graticule": true,
             "scale_bar": true,
             "label_scale": 1.45,
-            "subtitle_top": 0.68,
-            "map_box": [
-              0.06,
-              0.16,
-              0.84,
-              0.68
-            ],
-            "title": "3-COUNTRY ORIGIN TRAIL",
-            "subtitle": "USSR (1941) -> China (Type 50) -> North Vietnam (1962)",
+            "subtitle_top": 0.695,
+            "title": "",
+            "subtitle": "",
+            "fig": "",
             "footer": "",
             "places": [
               {
                 "name": "USSR (1941)",
                 "lon": 92.0,
-                "lat": 49.0,
+                "lat": 47.0,
                 "side": "right",
                 "tier": "major"
               },
@@ -128,21 +128,21 @@
                 "name": "Hoàng Sa (Paracel)",
                 "lon": 112.0,
                 "lat": 16.5,
-                "side": "left",
+                "side": "r",
                 "tier": "minor"
               },
               {
                 "name": "Trường Sa (Spratly)",
                 "lon": 114.5,
                 "lat": 10.2,
-                "side": "left",
+                "side": "r",
                 "tier": "minor"
               }
             ],
             "points": [
               [
                 92.0,
-                49.0
+                47.0
               ],
               [
                 109.0,
@@ -174,8 +174,7 @@
                 "Trường Sa (Spratly)"
               ]
             }
-          },
-          "source": "Map: Schematic historical origin trail (Not to scale)"
+          }
         },
         {
           "id": "S04",
@@ -189,8 +188,7 @@
           "move": {
             "zoom": 1.04,
             "anchor": "center"
-          },
-          "source": "Photo: Captured NVA K-50M archive specimen (PD)"
+          }
         },
         {
           "id": "S05",
@@ -204,8 +202,7 @@
           "move": {
             "zoom": 1.03,
             "anchor": "bottom"
-          },
-          "source": "Sources: Historical provenance records & Captured K-50M (PD)"
+          }
         },
         {
           "id": "S06",
@@ -219,8 +216,7 @@
           "move": {
             "zoom": 1.0,
             "anchor": "center"
-          },
-          "source": "Photo: Captured NVA K-50M specimen (PD)"
+          }
         },
         {
           "id": "S07",
@@ -229,13 +225,12 @@
           "picture": "PL-507",
           "frame": {
             "zoom": 1.0,
-            "anchor": "center"
+            "anchor": "top"
           },
           "move": {
-            "zoom": 1.0,
-            "anchor": "center"
-          },
-          "source": "Document: DIA DST-1110H-394-76, p. 81 (1983 · PD-USGov)"
+            "zoom": 1.03,
+            "anchor": "top"
+          }
         },
         {
           "id": "S08",
@@ -249,8 +244,7 @@
           "move": {
             "zoom": 1.04,
             "anchor": "center"
-          },
-          "source": "Document: DIA DST-1110H-394-76 Chg 2, p. 81 para 67.a (PD-USGov)"
+          }
         },
         {
           "id": "S09",
@@ -264,8 +258,7 @@
           "move": {
             "zoom": 1.02,
             "anchor": "right"
-          },
-          "source": "Sources: Captured K-50M (PD) & DIA DST-1110H-394-76 (1983 · PD-USGov)"
+          }
         },
         {
           "id": "S10",
@@ -279,8 +272,7 @@
           "move": {
             "zoom": 1.0,
             "anchor": "center"
-          },
-          "source": "Credits: Armemuseum, Nemo5576, kitmasterbloke, Richardson (CC BY/SA) & USAF (PD)"
+          }
         },
         {
           "id": "S11",
@@ -294,8 +286,201 @@
           "move": {
             "zoom": 1.0,
             "anchor": "center"
-          },
-          "source": "Photos: Natl. Museum of Scotland (CC0) & Captured K-50M (PD)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Editorial Overlay",
+      "kind": "overlay",
+      "clips": [
+        {
+          "id": "S03-hdr",
+          "start": 14.6,
+          "end": 20.1,
+          "layer": {
+            "fx": "micro-push",
+            "picture": "PL-503",
+            "dz": 0.0,
+            "transparent": true,
+            "source": "backdrop"
+          }
+        },
+        {
+          "id": "src-S01",
+          "start": 0.0,
+          "end": 7.4,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: Natl. Museum of Scotland (CC0) · Captured K-50M (PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S02",
+          "start": 7.4,
+          "end": 14.35,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: National Museum of Scotland (CC0)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S03",
+          "start": 14.6,
+          "end": 20.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Map: Natural Earth · Schematic origin trail (Not to scale)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S04",
+          "start": 20.1,
+          "end": 26.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: Captured NVA K-50M archive specimen (PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S05",
+          "start": 26.1,
+          "end": 32.7,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Sources: Archival lineage records & Captured K-50M (PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S06",
+          "start": 32.7,
+          "end": 36.8,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photo: Captured NVA K-50M specimen (PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S07",
+          "start": 36.8,
+          "end": 40.2,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Document: DIA DST-1110H-394-76, p. 81 (1983 · PD-USGov)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S08",
+          "start": 40.2,
+          "end": 47.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Document: DIA DST-1110H-394-76 Chg 2, p. 81 para 67.a (PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S09",
+          "start": 47.1,
+          "end": 53.3,
+          "layer": {
+            "fx": "source-tag",
+            "category": "record",
+            "badge": "",
+            "text": "Sources: Captured K-50M (PD) & DIA Guide p. 81 (PD-USGov)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S10",
+          "start": 53.3,
+          "end": 57.2,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Credits: Armemuseum, Nemo5576, kitmasterbloke, Richardson & USAF",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
+        },
+        {
+          "id": "src-S11",
+          "start": 57.2,
+          "end": 63.1,
+          "layer": {
+            "fx": "source-tag",
+            "category": "photo",
+            "badge": "",
+            "text": "Photos: Natl. Museum of Scotland (CC0) & Captured K-50M (PD)",
+            "x": 0.067,
+            "y": 0.123,
+            "size": 42,
+            "edge": 0.0,
+            "panel": false
+          }
         }
       ]
     },
@@ -382,12 +567,22 @@
       "kind": "bgm",
       "clips": [
         {
-          "id": "bgm-main",
+          "id": "bgm-main-1",
           "sound": "BGM-24",
           "start": 0.0,
-          "end": 53.3,
+          "end": 36.8,
           "below_voice_db": 14,
           "fade_in": 0.25,
+          "fade_out": 0.3,
+          "loop": true
+        },
+        {
+          "id": "bgm-main-2",
+          "sound": "BGM-24",
+          "start": 36.8,
+          "end": 53.3,
+          "below_voice_db": 17,
+          "fade_in": 0.3,
           "fade_out": 0.6,
           "loop": true
         },
