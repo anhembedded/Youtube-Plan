@@ -25,14 +25,14 @@
     "merge_max": 100
   },
   "subtitles_portrait": {
-    "size": 76,
+    "size": 98,
     "bottom": 0.675,
-    "edge": 0.12,
+    "edge": 0.08,
     "highlight": true,
-    "max_chars": 40,
-    "punctuation_min": 20,
+    "max_chars": 32,
+    "punctuation_min": 18,
     "min_seconds": 0.8,
-    "merge_max": 64
+    "merge_max": 52
   },
   "script": {
     "heading": "^## 2[.]",
