@@ -1,0 +1,29 @@
+{
+  "sha256": "12873ef69e587815a79a329d7ad7526c556d268e4506e1b7c8a0bd81e86b0137",
+  "peak_pcm": 0.800483226776123,
+  "patches": [
+    {
+      "cue": "Kitchen to Sofa delta",
+      "start_sample": 2702352,
+      "end_sample_exclusive": 3568752
+    },
+    {
+      "cue": "Kitchen to Sofa delta",
+      "start_sample": 26445984,
+      "end_sample_exclusive": 27312384
+    },
+    {
+      "cue": "Gallery grid bed",
+      "start_sample": 6437280,
+      "end_sample_exclusive": 6566880
+    },
+    {
+      "cue": "Gallery grid bed",
+      "start_sample": 30179496,
+      "end_sample_exclusive": 30309096
+    }
+  ],
+  "decoded": true,
+  "picture_stream_equal": true,
+  "chapters_equal": true
+}
