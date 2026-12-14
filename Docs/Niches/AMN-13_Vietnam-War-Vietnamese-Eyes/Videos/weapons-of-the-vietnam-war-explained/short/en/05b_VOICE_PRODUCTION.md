@@ -5,9 +5,9 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-14
-- **Revision:** `v1.2` candidate · Narrative Flow & Expressive Performance Pass
-- **Trạng thái:** 🟡 Draft — chờ đồng bộ script, TTS, AA-22/AA-23 và revalidation QG-5. Không kế thừa PASS cũ.
-- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.0`, `Pass C` baseline); lời dẫn mới tại §3b/§4, chưa chỉnh file 05 trong repo.
+- **Revision:** `v1.2` · `D-218` Narrative Flow & Expressive Performance Pass (`[chuckles]` tại `T07`)
+- **Trạng thái:** 🟢 Pass (QG-5) — Đã đồng bộ 100% với [`05_SCRIPT.md`](05_SCRIPT.md) (`v1.2`), đo đủ `12/12` tệp MP3 `Chuck Miller · Eleven v4` (`54.00 s` / `1.03 MiB`), kiểm sạch `strip_voice_tags.py` (`exit 0`) & `AA-22/AA-23`.
+- **Lời dẫn gốc:** [05_SCRIPT.md](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, đồng bộ 1:1 với §3b/§4).
 
 ---
 
@@ -184,7 +184,7 @@ Dùng chính Chuck Miller/cấu hình Owner đã chốt. Nếu model hỗ trợ 
 | B05 | 30 | 10.9s |
 | B06 | 23 | 8.4s |
 
-**QA cục bộ:** 12/12 T-ID, tên tệp và lời sạch khớp §3b với §4 sau bóc tag; audition C giữ nguyên lời. Chưa chạy validator repo, chưa nghe/gen TTS, chưa sửa upstream hoặc ký gate.
+**QA cục bộ (`2026-12-14`):** `12/12` T-ID, tên tệp và lời sạch khớp `05_SCRIPT.md v1.2` & `§3b/§4` sau bóc tag (`strip_voice_tags.py --check --allow=""` exit `0`); đã gen và kiểm nghe đủ `12/12` MP3 (`54.00 s` / `1.03 MiB`, `0` lỗi giải mã `ffmpeg`, gồm `T07` `[chuckles]` `3.52 s`), sẵn sàng cho Tầng 6–8 (`VP-040_en`).
 
 ### TTS audition có tag (từng câu, không thay production sạch)
 

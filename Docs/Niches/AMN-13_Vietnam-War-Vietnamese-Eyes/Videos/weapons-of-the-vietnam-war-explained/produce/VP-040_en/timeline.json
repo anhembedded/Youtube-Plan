@@ -1,0 +1,484 @@
+{
+  "schema": "timeline/1",
+  "pictures": {
+    "PL-501": {
+      "file": "plates/PL-501_s01-hook-compare.png"
+    },
+    "PL-502": {
+      "file": "plates/PL-502_s02-ppsh41-1941.png"
+    },
+    "PL-504": {
+      "file": "plates/PL-504_s04-k50m-z1.png"
+    },
+    "PL-505": {
+      "file": "plates/PL-505_s05-mat49-provenance.png"
+    },
+    "PL-506": {
+      "file": "plates/PL-506_s06-family-tree.png"
+    },
+    "PL-507": {
+      "file": "plates/PL-507_s07-dia-reveal.png"
+    },
+    "PL-508": {
+      "file": "plates/PL-508_s08-dia-67a.png"
+    },
+    "PL-509": {
+      "file": "plates/PL-509_s09-g3-honesty.png"
+    },
+    "PL-510": {
+      "file": "plates/PL-510_s10-collection-mosaic.png"
+    },
+    "PL-511": {
+      "file": "plates/PL-511_s11-funnel-bridge.png"
+    }
+  },
+  "tracks": [
+    {
+      "name": "Pictures",
+      "kind": "video",
+      "clips": [
+        {
+          "id": "S01",
+          "start": 0.0,
+          "end": 7.4,
+          "picture": "PL-501",
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "source": "Photos: Natl. Museum of Scotland (CC0) · Captured K-50M (PD)"
+        },
+        {
+          "id": "S02",
+          "start": 7.4,
+          "end": 14.35,
+          "picture": "PL-502",
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.06,
+            "anchor": "center"
+          },
+          "source": "Photo: National Museum of Scotland (CC0)"
+        },
+        {
+          "id": "S03",
+          "start": 14.35,
+          "end": 20.1,
+          "layer": {
+            "fx": "map-journey",
+            "look": "dark",
+            "window": [
+              80.0,
+              126.0,
+              6.0,
+              52.0
+            ],
+            "descend_from": [
+              64.0,
+              134.0,
+              4.0,
+              56.0
+            ],
+            "border_policy": "dashed",
+            "fill": false,
+            "relief": true,
+            "graticule": true,
+            "scale_bar": true,
+            "label_scale": 1.45,
+            "subtitle_top": 0.68,
+            "map_box": [
+              0.06,
+              0.16,
+              0.84,
+              0.68
+            ],
+            "title": "3-COUNTRY ORIGIN TRAIL",
+            "subtitle": "USSR (1941) -> China (Type 50) -> North Vietnam (1962)",
+            "footer": "",
+            "places": [
+              {
+                "name": "USSR (1941)",
+                "lon": 92.0,
+                "lat": 49.0,
+                "side": "right",
+                "tier": "major"
+              },
+              {
+                "name": "China (Type 50)",
+                "lon": 109.0,
+                "lat": 34.0,
+                "side": "right",
+                "tier": "major"
+              },
+              {
+                "name": "Hanoi (1962)",
+                "lon": 105.85,
+                "lat": 21.03,
+                "side": "left",
+                "tier": "major"
+              },
+              {
+                "name": "Hoàng Sa (Paracel)",
+                "lon": 112.0,
+                "lat": 16.5,
+                "side": "left",
+                "tier": "minor"
+              },
+              {
+                "name": "Trường Sa (Spratly)",
+                "lon": 114.5,
+                "lat": 10.2,
+                "side": "left",
+                "tier": "minor"
+              }
+            ],
+            "points": [
+              [
+                92.0,
+                49.0
+              ],
+              [
+                109.0,
+                34.0
+              ],
+              [
+                105.85,
+                21.03
+              ]
+            ],
+            "route_label": "design transfer · schematic",
+            "route_span": [
+              0.4,
+              5.15
+            ],
+            "map": {
+              "layers": [
+                "coastline",
+                "land",
+                "borders_dashed",
+                "places",
+                "tracks"
+              ],
+              "names": [
+                "USSR (1941)",
+                "China (Type 50)",
+                "Hanoi (1962)",
+                "Hoàng Sa (Paracel)",
+                "Trường Sa (Spratly)"
+              ]
+            }
+          },
+          "source": "Map: Schematic historical origin trail (Not to scale)"
+        },
+        {
+          "id": "S04",
+          "start": 20.1,
+          "end": 26.1,
+          "picture": "PL-504",
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.04,
+            "anchor": "center"
+          },
+          "source": "Photo: Captured NVA K-50M archive specimen (PD)"
+        },
+        {
+          "id": "S05",
+          "start": 26.1,
+          "end": 32.7,
+          "picture": "PL-505",
+          "frame": {
+            "zoom": 1.03,
+            "anchor": "top"
+          },
+          "move": {
+            "zoom": 1.03,
+            "anchor": "bottom"
+          },
+          "source": "Sources: Historical provenance records & Captured K-50M (PD)"
+        },
+        {
+          "id": "S06",
+          "start": 32.7,
+          "end": 36.8,
+          "picture": "PL-506",
+          "frame": {
+            "zoom": 1.06,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "source": "Photo: Captured NVA K-50M specimen (PD)"
+        },
+        {
+          "id": "S07",
+          "start": 36.8,
+          "end": 40.2,
+          "picture": "PL-507",
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "source": "Document: DIA DST-1110H-394-76, p. 81 (1983 · PD-USGov)"
+        },
+        {
+          "id": "S08",
+          "start": 40.2,
+          "end": 47.1,
+          "picture": "PL-508",
+          "frame": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.04,
+            "anchor": "center"
+          },
+          "source": "Document: DIA DST-1110H-394-76 Chg 2, p. 81 para 67.a (PD-USGov)"
+        },
+        {
+          "id": "S09",
+          "start": 47.1,
+          "end": 53.3,
+          "picture": "PL-509",
+          "frame": {
+            "zoom": 1.02,
+            "anchor": "left"
+          },
+          "move": {
+            "zoom": 1.02,
+            "anchor": "right"
+          },
+          "source": "Sources: Captured K-50M (PD) & DIA DST-1110H-394-76 (1983 · PD-USGov)"
+        },
+        {
+          "id": "S10",
+          "start": 53.3,
+          "end": 57.2,
+          "picture": "PL-510",
+          "frame": {
+            "zoom": 1.05,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "source": "Credits: Armemuseum, Nemo5576, kitmasterbloke, Richardson (CC BY/SA) & USAF (PD)"
+        },
+        {
+          "id": "S11",
+          "start": 57.2,
+          "end": 63.1,
+          "picture": "PL-511",
+          "frame": {
+            "zoom": 1.03,
+            "anchor": "center"
+          },
+          "move": {
+            "zoom": 1.0,
+            "anchor": "center"
+          },
+          "source": "Photos: Natl. Museum of Scotland (CC0) & Captured K-50M (PD)"
+        }
+      ]
+    },
+    {
+      "name": "Voice",
+      "kind": "voice",
+      "clips": [
+        {
+          "id": "T01",
+          "audio": "../../assets/audio/T01_narrator_two_silhouettes.mp3",
+          "text": "Notice the family resemblance?",
+          "start": 0.6
+        },
+        {
+          "id": "T02",
+          "audio": "../../assets/audio/T02_narrator_three_countries_q.mp3",
+          "text": "So how did Vietnam's K-50M come to look like this?",
+          "start": 3.12
+        },
+        {
+          "id": "T03",
+          "audio": "../../assets/audio/T03_narrator_ppsh41_1941.mp3",
+          "text": "To find out, go back to 1941 and the Soviet PPSh-41 submachine gun.",
+          "start": 7.7
+        },
+        {
+          "id": "T04",
+          "audio": "../../assets/audio/T04_narrator_type50_south.mp3",
+          "text": "China later produced its own version, the Type 50, and that design reached Vietnam.",
+          "start": 14.55
+        },
+        {
+          "id": "T05",
+          "audio": "../../assets/audio/T05_narrator_z1_short_shroud.mp3",
+          "text": "That's where North Vietnam's Z1 workshop enters the story in 1962.",
+          "start": 20.4
+        },
+        {
+          "id": "T06",
+          "audio": "../../assets/audio/T06_narrator_mat49_wire_stock.mp3",
+          "text": "And the records point to yet another relative: France's MAT-49.",
+          "start": 26.35
+        },
+        {
+          "id": "T07",
+          "audio": "../../assets/audio/T07_narrator_not_rumor.mp3",
+          "text": "Well... that's quite a family tree!",
+          "start": 33.0
+        },
+        {
+          "id": "T08",
+          "audio": "../../assets/audio/T08_narrator_intel_archives.mp3",
+          "text": "And there's an American record, too.",
+          "start": 37.7
+        },
+        {
+          "id": "T09",
+          "audio": "../../assets/audio/T09_narrator_dia_p81_log.mp3",
+          "text": "Page 81 of a Defense Intelligence Agency recognition guide documents the K-50M.",
+          "start": 40.5
+        },
+        {
+          "id": "T10",
+          "audio": "../../assets/audio/T10_narrator_totals_unconfirmed.mp3",
+          "text": "The records don't settle how many were made, but they do trace its remarkable origins.",
+          "start": 47.35
+        },
+        {
+          "id": "T11",
+          "audio": "../../assets/audio/T11_narrator_dozens_layered.mp3",
+          "text": "And this is just one of the stories hidden in that collection.",
+          "start": 53.55
+        },
+        {
+          "id": "T12",
+          "audio": "../../assets/audio/T12_narrator_funnel_bridge.mp3",
+          "text": "You'll find more in The Weapons of the Vietnam War Explained.",
+          "start": 57.4
+        }
+      ]
+    },
+    {
+      "name": "Score",
+      "kind": "bgm",
+      "clips": [
+        {
+          "id": "bgm-main",
+          "sound": "BGM-24",
+          "start": 0.0,
+          "end": 53.3,
+          "below_voice_db": 14,
+          "fade_in": 0.25,
+          "fade_out": 0.6,
+          "loop": true
+        },
+        {
+          "id": "bgm-funnel",
+          "sound": "BGM-23",
+          "start": 53.3,
+          "end": 63.1,
+          "below_voice_db": 13,
+          "fade_in": 0.4,
+          "fade_out": 1.6,
+          "loop": true
+        }
+      ]
+    },
+    {
+      "name": "Spot Effects",
+      "kind": "sfx",
+      "clips": [
+        {
+          "id": "sfx-rt-0",
+          "sound": "SFX-25",
+          "start": 0.0,
+          "end": 15.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-1",
+          "sound": "SFX-25",
+          "start": 15.0,
+          "end": 30.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-2",
+          "sound": "SFX-25",
+          "start": 30.0,
+          "end": 45.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-3",
+          "sound": "SFX-25",
+          "start": 45.0,
+          "end": 60.0,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-rt-4",
+          "sound": "SFX-25",
+          "start": 60.0,
+          "end": 63.1,
+          "gain_db": -36
+        },
+        {
+          "id": "sfx-s01",
+          "sound": "SFX-51",
+          "start": 0.05,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-s03",
+          "sound": "SFX-28",
+          "start": 14.35,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-s04",
+          "sound": "SFX-51",
+          "start": 20.1,
+          "gain_db": -16
+        },
+        {
+          "id": "sfx-s05",
+          "sound": "SFX-04",
+          "start": 26.1,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-s07",
+          "sound": "SFX-28",
+          "start": 36.8,
+          "gain_db": -18
+        },
+        {
+          "id": "sfx-s11",
+          "sound": "SFX-05",
+          "start": 57.2,
+          "gain_db": -16
+        }
+      ]
+    }
+  ]
+}
