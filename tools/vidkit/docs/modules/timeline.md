@@ -141,13 +141,13 @@ Với dự án timeline, `particle_presets` trong `Docs/Niches/<niche>/pack.json
 ### 4.8 Mang sang và bỏ (từ `scenes.json`)
 | Khóa cũ | Ở `timeline.json` |
 | :--- | :--- |
-| `pictures`, `picture_tones`, `subjects` | `pictures[]` với `file`, `tone`, `subjects` tỷ lệ |
+| `pictures`, `picture_tones`, `subjects` | `pictures` (đối tượng theo `VA-nn`) với `file`, `tone`, `subjects` tỷ lệ |
 | `clips` (video nguồn), `motions` | bảng cùng tên ở cấp tệp, giữ khóa |
 | `loudness`, `sound_levels`, `voice_mean_db`, `music_below_db` | `loudness` ở cấp tệp (mặc định gói); mức đo lấy bằng bộ lập mức như hôm nay; `music_below_db` → `below_voice_db` của clip `bgm` |
 | `title` của cảnh | clip `overlay` với hiệu ứng tiêu đề |
 | `subtitles: false` của cảnh | `subtitle: false` của clip `voice` |
 | `subtitle` (ghi đè kiểu theo cảnh) | bỏ; dùng gói. Làm lại khi một video thật cần |
-| `phrases`, `$lang`, `say`, `shots`, `include`, `pack`, `registry`, `look`, `tail` | bỏ (một tệp cho một ngôn ngữ; `look` lấy từ gói; giữ hình thì kéo dài clip cuối) |
+| `phrases`, `$lang`, `say`, `shots`, `include`, `pack`, `registry`, `look`, `tail` | bỏ (một tệp cho một ngôn ngữ; `look` chưa nối ở đường timeline (`pack.looks` không đọc được, 2026-12-14); giữ hình thì kéo dài clip cuối) |
 
 Một ngôn ngữ một tệp: `VK-38` (cùng dòng thời gian cho hai ngôn ngữ) không áp dụng cho đường timeline, vì khoảng nghỉ theo storyboard và độ dài câu của mỗi ngôn ngữ khác nhau (D-212); bản ngôn ngữ thứ hai chép tệp rồi sửa `audio`, `text`.
 
