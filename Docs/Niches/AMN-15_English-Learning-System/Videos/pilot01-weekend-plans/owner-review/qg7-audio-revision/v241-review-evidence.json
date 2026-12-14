@@ -1,0 +1,129 @@
+{
+  "sha256": "0290cb233b2e9faa722eee6e6816694b2ad2418c210fb3342ff324c6e1166c3e",
+  "base": "v2.40",
+  "seconds": 783.5,
+  "frames": 23505,
+  "decoded_ok": true,
+  "audio_aac_packet_sha256": "ab2d14abb2753b697474e43c9f427ffe01cc46e1334213f478994893c7b9ab8e",
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/48000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 10872000,
+      "end_time": "226.500000",
+      "tags": {
+        "title": "Comic Experience"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/48000",
+      "start": 10872000,
+      "start_time": "226.500000",
+      "end": 18312000,
+      "end_time": "381.500000",
+      "tags": {
+        "title": "The Corner Notebook"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/48000",
+      "start": 18312000,
+      "start_time": "381.500000",
+      "end": 21878400,
+      "end_time": "455.800000",
+      "tags": {
+        "title": "Comic Recall"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/48000",
+      "start": 21878400,
+      "start_time": "455.800000",
+      "end": 23284800,
+      "end_time": "485.100000",
+      "tags": {
+        "title": "Your Turn"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/48000",
+      "start": 23284800,
+      "start_time": "485.100000",
+      "end": 34612800,
+      "end_time": "721.100000",
+      "tags": {
+        "title": "Story Replay"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/48000",
+      "start": 34612800,
+      "start_time": "721.100000",
+      "end": 36446400,
+      "end_time": "759.300000",
+      "tags": {
+        "title": "Your Takeaways"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/48000",
+      "start": 36446400,
+      "start_time": "759.300000",
+      "end": 37608000,
+      "end_time": "783.500000",
+      "tags": {
+        "title": "Gemma's Signature Outro"
+      }
+    }
+  ],
+  "flash_frames": [
+    {
+      "replaced_frames": [
+        2484,
+        2485
+      ],
+      "times": [
+        82.8,
+        82.83333333333333
+      ],
+      "pre_distance_from_previous_mean_8bit": [
+        59.668946759259256,
+        59.66866898148148
+      ],
+      "post_distance_from_previous_mean_8bit": [
+        1.1693460648148148,
+        1.169363425925926
+      ],
+      "unchanged_next_frame_distance": 0.25210648148148146
+    },
+    {
+      "replaced_frames": [
+        17322,
+        17323
+      ],
+      "times": [
+        577.4,
+        577.4333333333333
+      ],
+      "pre_distance_from_previous_mean_8bit": [
+        59.65310185185185,
+        59.65278356481482
+      ],
+      "post_distance_from_previous_mean_8bit": [
+        1.161736111111111,
+        1.1616724537037038
+      ],
+      "unchanged_next_frame_distance": 0.36429398148148145
+    }
+  ],
+  "loudness_inherited_from_identical_aac": -16.4,
+  "true_peak_dbtp_inherited_from_identical_aac": -1.8
+}

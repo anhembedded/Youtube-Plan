@@ -76,6 +76,20 @@ Xem [Discover AMN-15 §2](../../../../Docs/Niches/AMN-15_English-Learning-System
 - **Independent review:** Chờ thực hiện phản biện 5 vai tại `QG-7` (`D-041`).
 
 ## Resume
+
+- **2026-12-14 · Tái kiểm v2.41.** Đã đối chiếu nguồn theo SHA, trích gói nghe hai cue và mối nối. 162 hàng shot đã chạy craft_signals; ERR-L06 đóng trong phạm vi bảng và ID âm. [QG-7](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/long/07_REVIEW_REPORT.md) tiếp tục REVISE.
+- **Tiếp theo.** Nghe hai cue FP-S04-01 và FP21, các mối nối S04/gallery, xác nhận từng lớp ở ba vùng mix cũ, xử lý AA-24 và duyệt HG-1/2/3. Gói đăng cần URL Notebook công khai.
+
+
+- **2026-12-14 · v2.41.** Đã bỏ hai frame chớp mặt tiền café trong mỗi lượt truyện, giữ nguyên nhịp và thoại. Bản duyệt đã giải mã và xác minh AAC. [Ảnh đối chiếu và số đo](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14).
+
+- **2026-12-14 · v2.40.** Đã sửa hai ô trích Notebook, kiểm độc lập, giải mã toàn tập và xác minh AAC trùng v2.39. Đã rà dấu vết các cue thay toàn timeline, sàng lọc lời phát theo 101 cửa sổ và chuẩn bị bản Notebook nhẹ cùng gói đăng. [Kết quả](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md#bản-duyệt-v240--2026-12-14).
+- **Còn mở.** Chốt đối chiếu lời/phạm vi AA-22/23 và nguồn ngoài vùng thay; hoàn thiện bảng shot đủ trường. Cần URL Notebook công khai và các duyệt phạm vi HG-1, HG-2, HG-3. QG-7 đang REVISE.
+
+
+- **2026-12-14 · Bản duyệt v2.39.** Đã xuất 13:03,5 và giải mã đầy đủ sau khi tái dựng nền v2.37 từ v2.35. Hai lượt S04 và phố → gallery đã thay lớp âm thanh theo nguồn đã ghi, ghép Jessica ORI-06 và giữ 22,64 s đọc Summary trở lên. [Số đo và recipe](../../../../Docs/Niches/AMN-15_English-Learning-System/Videos/pilot01-weekend-plans/owner-review/qg7-audio-revision/README.md).
+- **Tiếp theo.** QG-7 tiếp tục REVISE. Kiểm AA-22/23 theo lời phát và rà nguồn cùng mối nối ngoài vùng đã thay. Phạm vi HG-1 bảy chương cần Owner xác nhận; HG-2/HG-3 chưa ký. Gói đăng nháp đã đồng bộ mốc chapter, còn thiếu URL Notebook công khai.
+
 - **Last verified result (`2026-12-04`):**
   - Đã lưu đủ **`MF-11` (`MF-11_cafe-until-next-time.jpg`, `1024×576`, `516,143 B`)** và **`VO-L04` (`18.52s`, `-23.2 LUFS`)** kèm các clip cắt `T18..T25`, `R01..R05`, khóa **`VA-01..04` = 100% `🟢 CLEARED`** cho bản **Long `16:9` `4` Phases** (lưu ý minh bạch: ElevenLabs bỏ sót `1` câu dẫn Recall 3 *"So, what happened to my cozy night?"*, đã dùng sạch câu `T20` gốc của Cap *"What did you end up doing?"*).
   - Đã dựng & kiểm định hoàn tất **`pilot01_long_4phase_v1.mkv`** tại `build/` (`SHA256[:16]: 50e1434b20120ea7`, `152.0s = 2m32s`, `3,648` khung `1920×1080 @ 24 fps`, **`I = -14.8 LUFS`**, **`Peak = -1.7 dBFS`**, `SplitAttentionRule = 0 findings`) + `long_4phase_contact_sheet_v1.jpg` (`20/20` khung sạch) + `.srt`.

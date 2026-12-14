@@ -1,0 +1,296 @@
+[
+  {
+    "item": "FP-S04-01 source",
+    "results": [
+      {
+        "phrase": "Well, well, there goes my Friday night.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.96,
+            "text": "Well,",
+            "p": 0.688
+          },
+          {
+            "start": 1.48,
+            "end": 2.02,
+            "text": "well,",
+            "p": 0.922
+          },
+          {
+            "start": 2.5,
+            "end": 2.72,
+            "text": "there",
+            "p": 0.978
+          },
+          {
+            "start": 2.72,
+            "end": 2.94,
+            "text": "goes",
+            "p": 0.99
+          },
+          {
+            "start": 2.94,
+            "end": 3.16,
+            "text": "my",
+            "p": 0.997
+          },
+          {
+            "start": 3.16,
+            "end": 3.44,
+            "text": "Friday",
+            "p": 0.988
+          },
+          {
+            "start": 3.44,
+            "end": 3.8,
+            "text": "night.",
+            "p": 0.991
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "item": "FP-S04-01 Comic",
+    "results": [
+      {
+        "phrase": "Well, well, there goes my Friday night.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 1.74,
+            "text": "Well,",
+            "p": 0.59
+          },
+          {
+            "start": 2.26,
+            "end": 2.78,
+            "text": "well,",
+            "p": 0.92
+          },
+          {
+            "start": 3.32,
+            "end": 3.5,
+            "text": "there",
+            "p": 0.958
+          },
+          {
+            "start": 3.5,
+            "end": 3.72,
+            "text": "goes",
+            "p": 0.994
+          },
+          {
+            "start": 3.72,
+            "end": 3.94,
+            "text": "my",
+            "p": 0.996
+          },
+          {
+            "start": 3.94,
+            "end": 4.22,
+            "text": "Friday",
+            "p": 0.99
+          },
+          {
+            "start": 4.22,
+            "end": 4.6,
+            "text": "night.",
+            "p": 0.979
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "item": "FP-S04-01 Replay",
+    "results": [
+      {
+        "phrase": "Well, well, there goes my Friday night.",
+        "words": [
+          {
+            "start": 0.9600000000000004,
+            "end": 1.8,
+            "text": "Well,",
+            "p": 0.63
+          },
+          {
+            "start": 2.26,
+            "end": 2.82,
+            "text": "well,",
+            "p": 0.92
+          },
+          {
+            "start": 3.32,
+            "end": 3.54,
+            "text": "there",
+            "p": 0.969
+          },
+          {
+            "start": 3.54,
+            "end": 3.76,
+            "text": "goes",
+            "p": 0.989
+          },
+          {
+            "start": 3.76,
+            "end": 3.98,
+            "text": "my",
+            "p": 0.996
+          },
+          {
+            "start": 3.98,
+            "end": 4.26,
+            "text": "Friday",
+            "p": 0.99
+          },
+          {
+            "start": 4.26,
+            "end": 4.64,
+            "text": "night.",
+            "p": 0.976
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "item": "FP21 source",
+    "results": [
+      {
+        "phrase": "Wait, I can fit that in.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.24,
+            "text": "Wait,",
+            "p": 0.732
+          },
+          {
+            "start": 0.62,
+            "end": 0.82,
+            "text": "I",
+            "p": 0.983
+          },
+          {
+            "start": 0.82,
+            "end": 0.98,
+            "text": "can",
+            "p": 0.999
+          },
+          {
+            "start": 0.98,
+            "end": 1.12,
+            "text": "fit",
+            "p": 0.401
+          },
+          {
+            "start": 1.12,
+            "end": 1.32,
+            "text": "that",
+            "p": 0.995
+          },
+          {
+            "start": 1.32,
+            "end": 1.52,
+            "text": "in.",
+            "p": 0.992
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "item": "FP21 Comic",
+    "results": [
+      {
+        "phrase": "Wait, I can set that in.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.7,
+            "text": "Wait,",
+            "p": 0.804
+          },
+          {
+            "start": 1.06,
+            "end": 1.34,
+            "text": "I",
+            "p": 0.978
+          },
+          {
+            "start": 1.34,
+            "end": 1.48,
+            "text": "can",
+            "p": 0.997
+          },
+          {
+            "start": 1.48,
+            "end": 1.62,
+            "text": "set",
+            "p": 0.853
+          },
+          {
+            "start": 1.62,
+            "end": 1.84,
+            "text": "that",
+            "p": 0.995
+          },
+          {
+            "start": 1.84,
+            "end": 2.02,
+            "text": "in.",
+            "p": 0.98
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "item": "FP21 Replay",
+    "results": [
+      {
+        "phrase": "Wait, I can set that in.",
+        "words": [
+          {
+            "start": 0.0,
+            "end": 0.74,
+            "text": "Wait,",
+            "p": 0.827
+          },
+          {
+            "start": 1.06,
+            "end": 1.36,
+            "text": "I",
+            "p": 0.976
+          },
+          {
+            "start": 1.36,
+            "end": 1.5,
+            "text": "can",
+            "p": 0.998
+          },
+          {
+            "start": 1.5,
+            "end": 1.66,
+            "text": "set",
+            "p": 0.648
+          },
+          {
+            "start": 1.66,
+            "end": 1.9,
+            "text": "that",
+            "p": 0.995
+          },
+          {
+            "start": 1.9,
+            "end": 2.04,
+            "text": "in.",
+            "p": 0.98
+          }
+        ]
+      }
+    ]
+  }
+]

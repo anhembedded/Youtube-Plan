@@ -7,6 +7,8 @@
 
 ---
 
+**Bản duyệt Long EN hiện tại:** v2.41, 13:03,5. [Bằng chứng và trạng thái kiểm](owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14). Chưa phát hành.
+
 ## 1. Danh mục Liên kết Xuất bản Công khai (Public URLs)
 
 | Định dạng & Ngôn ngữ | Nền tảng phát hành | Ngày đăng | URL công khai | Ghi chú xuất bản |

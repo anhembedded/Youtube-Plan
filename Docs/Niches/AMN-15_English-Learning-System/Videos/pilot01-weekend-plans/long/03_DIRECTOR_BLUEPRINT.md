@@ -12,7 +12,7 @@
 
 ## 0. Addendum trình duyệt cho v2.37 · 2026-12-14
 
-Bản đang phản biện là [bản dài bảy chương](04_STORY_ARCHITECTURE.md#0-bản-đồ-cấu-trúc-thực-tế-v237--2026-12-14) dài 12:55,5 ở 1080p30. Lời hứa năm cụm tiếng Anh qua chuyện Gemma và Cap vẫn là trục của bản này. Bản dựng bổ sung Notebook có ví dụ, Story Replay, Signature Outro, và Leo (Archel) ở cảnh quán. HG-1 ở đầu file thuộc bản thiết kế ban đầu. Addendum mô tả cut đang có để Owner quyết định về phần mở rộng. [Review v2.37](../owner-review/qg7-v237/review.html).
+Bản đang phản biện là [bản dài bảy chương](04_STORY_ARCHITECTURE.md#0-bản-đồ-cấu-trúc-thực-tế-v239--2026-12-14) dài 12:55,5 ở 1080p30. Lời hứa năm cụm tiếng Anh qua chuyện Gemma và Cap vẫn là trục của bản này. Bản dựng bổ sung Notebook có ví dụ, Story Replay, Signature Outro, và Leo (Archel) ở cảnh quán. HG-1 ở đầu file thuộc bản thiết kế ban đầu. Addendum mô tả cut đang có để Owner quyết định về phần mở rộng. [Review v2.37](../owner-review/qg7-v237/review.html).
 
 ## 1. Tuyên ngôn Đạo diễn & Tính khả thi
 

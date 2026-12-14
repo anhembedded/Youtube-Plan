@@ -1,0 +1,1143 @@
+{
+  "sha256": "bf69a66cd1cd88ecb50c87cd04a94b69612f41d72a046236ba0b3b35009dae39",
+  "source_v239_sha256": "a35e02cc60567bcf28281f6e4e2c1f8eb6b0c3f4f07a514eaec062f86de8165f",
+  "audio_aac_packet_sha256": "ab2d14abb2753b697474e43c9f427ffe01cc46e1334213f478994893c7b9ab8e",
+  "frames": 23505,
+  "seconds": 783.5,
+  "full_decode_ok": true,
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/48000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 10872000,
+      "end_time": "226.500000",
+      "tags": {
+        "title": "Comic Experience"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/48000",
+      "start": 10872000,
+      "start_time": "226.500000",
+      "end": 18312000,
+      "end_time": "381.500000",
+      "tags": {
+        "title": "The Corner Notebook"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/48000",
+      "start": 18312000,
+      "start_time": "381.500000",
+      "end": 21878400,
+      "end_time": "455.800000",
+      "tags": {
+        "title": "Comic Recall"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/48000",
+      "start": 21878400,
+      "start_time": "455.800000",
+      "end": 23284800,
+      "end_time": "485.100000",
+      "tags": {
+        "title": "Your Turn"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/48000",
+      "start": 23284800,
+      "start_time": "485.100000",
+      "end": 34612800,
+      "end_time": "721.100000",
+      "tags": {
+        "title": "Story Replay"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/48000",
+      "start": 34612800,
+      "start_time": "721.100000",
+      "end": 36446400,
+      "end_time": "759.300000",
+      "tags": {
+        "title": "Your Takeaways"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/48000",
+      "start": 36446400,
+      "start_time": "759.300000",
+      "end": 37608000,
+      "end_time": "783.500000",
+      "tags": {
+        "title": "Gemma's Signature Outro"
+      }
+    }
+  ],
+  "audio_lufs": -16.4,
+  "audio_true_peak_dbtp": -1.8,
+  "changed_quote_intervals": [
+    {
+      "note": 1,
+      "start": 235.2,
+      "end_exclusive": 239.0,
+      "quote": "Something came up at work."
+    },
+    {
+      "note": 2,
+      "start": 264.6,
+      "end_exclusive": 268.4,
+      "quote": "Can we take a rain check on tonight?"
+    }
+  ],
+  "speech_screen": {
+    "transcript_sha256": "c9a2665712eabd9d85239663535e1865c0f1d47a37b44bc96742dc4f39483b00",
+    "engine": "Faster Whisper base.en (local)",
+    "all_segments": 178,
+    "word_token_count": 1138,
+    "matched_prior_waveform_windows": 101,
+    "windows_with_exact_normalized_text_subsequence": 80,
+    "cues_needing_ear_review": 21,
+    "rows": [
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 10.99,
+        "duration_seconds": 2.351,
+        "cue": "OPEN-GEMMA-02",
+        "expected": "Oh, that's so me.",
+        "asr_context": "So me.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 32.818,
+        "duration_seconds": 1.638,
+        "cue": "T01b",
+        "expected": "Huh? A text?",
+        "asr_context": "Huh?",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 35.806,
+        "duration_seconds": 6.776,
+        "cue": "T02",
+        "expected": "Hey Gemma, I'm so sorry— something came up at work. Can we take a rain check on tonight? Tomorrow at ten?",
+        "asr_context": "Hey, Gemma, I'm so sorry. Something came up at work. Can we take a rain check on tonight? Tomorrow at 10?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 39.706,
+        "duration_seconds": 1.724,
+        "cue": "NB_VO2",
+        "expected": "Can we take a rain check?",
+        "asr_context": "Can we take a rain check on tonight? Tomorrow",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 48.589,
+        "duration_seconds": 4.441,
+        "cue": "FP-S04-01",
+        "expected": "Well... there goes my Friday night.",
+        "asr_context": "There goes my Friday night.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 55.169,
+        "duration_seconds": 1.567,
+        "cue": "FP-S04-02",
+        "expected": "Actually...",
+        "asr_context": "Actually,",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 69.849,
+        "duration_seconds": 2.691,
+        "cue": "FP01",
+        "expected": "You know what? This isn't so bad.",
+        "asr_context": "you know what? This isn't so bad.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 83.04,
+        "duration_seconds": 2.848,
+        "cue": "FP02",
+        "expected": "Morning! Wait—you got me coffee?",
+        "asr_context": "Morning! Wait, you got me coffee? You're",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 87.849,
+        "duration_seconds": 4.08,
+        "cue": "FP08-B",
+        "expected": "Sorry again about last night. So, what did you end up doing?",
+        "asr_context": "Sorry again about last night. So, what did you end up doing? I",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 92.372,
+        "duration_seconds": 3.353,
+        "cue": "FP09",
+        "expected": "I ended up eating noodles and watching movies in my pajamas.",
+        "asr_context": "I ended up eating noodles and watching movies in my pajamas. Honestly,",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 107.476,
+        "duration_seconds": 1.702,
+        "cue": "FP16",
+        "expected": "Wait. One fifteen?",
+        "asr_context": "Wait, 1.15? 15? Yup.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 114.572,
+        "duration_seconds": 3.69,
+        "cue": "FP19",
+        "expected": "Oh! And there's a little bakery nearby. We can go there at two!",
+        "asr_context": "Oh, and there's a little bakery nearby. We can go there at 2.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 119.292,
+        "duration_seconds": 1.17,
+        "cue": "FP20",
+        "expected": "When do we breathe?",
+        "asr_context": "When do we breathe?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 121.102,
+        "duration_seconds": 1.743,
+        "cue": "FP21",
+        "expected": "Wait. I can fit that in.",
+        "asr_context": "Wait, I can set that in.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 123.645,
+        "duration_seconds": 0.514,
+        "cue": "FP22",
+        "expected": "Gemma.",
+        "asr_context": "Gemma.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 124.579,
+        "duration_seconds": 0.443,
+        "cue": "FP23",
+        "expected": "What?",
+        "asr_context": "What?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 125.471,
+        "duration_seconds": 3.379,
+        "cue": "FP24",
+        "expected": "We don't have to plan every minute. Let's play it by ear.",
+        "asr_context": "We don't have to plan every minute. Let's play it by ear.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 133.659,
+        "duration_seconds": 0.427,
+        "cue": "FP26",
+        "expected": "Deal.",
+        "asr_context": "Deal.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 141.818,
+        "duration_seconds": 3.085,
+        "cue": "FP28",
+        "expected": "Wait... it's closed? Seriously?",
+        "asr_context": "Wait, it's closed? Seriously? Looks",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 145.323,
+        "duration_seconds": 0.789,
+        "cue": "FP29",
+        "expected": "Looks like it.",
+        "asr_context": "Looks like it.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 151.591,
+        "duration_seconds": 1.903,
+        "cue": "FP31",
+        "expected": "Hey. Look across the street.",
+        "asr_context": "Hey, look across the street.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 160.201,
+        "duration_seconds": 0.856,
+        "cue": "FP34",
+        "expected": "Want to take a look?",
+        "asr_context": "Want to take a look?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 165.781,
+        "duration_seconds": 1.351,
+        "cue": "FP37",
+        "expected": "Okay, let's go!",
+        "asr_context": "Okay, let's go.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 175.886,
+        "duration_seconds": 0.644,
+        "cue": "FP39",
+        "expected": "Six.",
+        "asr_context": "Six. Exactly.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 176.95,
+        "duration_seconds": 1.002,
+        "cue": "FP40",
+        "expected": "Exactly.",
+        "asr_context": "Exactly. This",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 184.598,
+        "duration_seconds": 2.493,
+        "cue": "FP44",
+        "expected": "Oh! Cap, look at those posters!",
+        "asr_context": "Oh, cap. Look at those posters. That",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 188.796,
+        "duration_seconds": 2.858,
+        "cue": "FP46",
+        "expected": "Yes! It would look amazing in my room.",
+        "asr_context": "Yes. It would look amazing in my room. It",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 192.074,
+        "duration_seconds": 1.711,
+        "cue": "FP47",
+        "expected": "It definitely matches your room.",
+        "asr_context": "It definitely matches your room.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 196.526,
+        "duration_seconds": 2.669,
+        "cue": "FP49",
+        "expected": "We ended up finding something even better.",
+        "asr_context": "We ended up finding finding something even better.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 204.541,
+        "duration_seconds": 1.224,
+        "cue": "FP52",
+        "expected": "Let's see...",
+        "asr_context": "Let's see.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 1,
+        "prior_waveform_start_seconds_at_v240": 211.45,
+        "duration_seconds": 0.574,
+        "cue": "FP54",
+        "expected": "Really?",
+        "asr_context": "Really?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 235.214,
+        "duration_seconds": 1.508,
+        "cue": "NB_VO1",
+        "expected": "Something came up at work.",
+        "asr_context": "Something came up at work.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 240.164,
+        "duration_seconds": 4.0,
+        "cue": "NB-01A-1",
+        "expected": "Sorry, I can’t make dinner tonight. Something came up at home.",
+        "asr_context": "Sorry, I can't make dinner tonight. Something came up at home.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 248.864,
+        "duration_seconds": 2.32,
+        "cue": "NB-01B-1",
+        "expected": "Sorry I’m late. Something came up.",
+        "asr_context": "Sorry I'm late. Something came up.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 256.814,
+        "duration_seconds": 6.32,
+        "cue": "NB-01G",
+        "expected": "Say ‘something came up’ when something unexpected changes your plans. You can leave out the details.",
+        "asr_context": "Say, something came up when something unexpected changes your plans. You can leave out the details.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 264.614,
+        "duration_seconds": 1.724,
+        "cue": "NB_VO2",
+        "expected": "Can we take a rain check on tonight?",
+        "asr_context": "Can we take a rain check on tonight?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 269.564,
+        "duration_seconds": 1.36,
+        "cue": "NB-02A-1",
+        "expected": "Coffee after work?",
+        "asr_context": "Coffee after work? I'd",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 271.244,
+        "duration_seconds": 4.32,
+        "cue": "NB-02A-2",
+        "expected": "I’d love to, but I’m busy today. Can we take a rain check?",
+        "asr_context": "I'd love to, but I'm busy today. Can we take a rain check?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 278.264,
+        "duration_seconds": 3.44,
+        "cue": "NB-02B-1",
+        "expected": "Can we take a rain check on the movie? How about Saturday?",
+        "asr_context": "Can we take a rain check on the movie? How about Saturday?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 286.214,
+        "duration_seconds": 3.84,
+        "cue": "NB-02G",
+        "expected": "A rain check means you’d still like to do it, just another time.",
+        "asr_context": "A rain check means you'd still like to do it, just another time. Ended",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 294.014,
+        "duration_seconds": 3.353,
+        "cue": "FP09",
+        "expected": "I ended up eating noodles and watching movies in my pajamas.",
+        "asr_context": "up eating noodles and watching movies in my pajamas.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 298.964,
+        "duration_seconds": 3.52,
+        "cue": "NB-03A-1",
+        "expected": "We planned to cook, but we ended up ordering pizza.",
+        "asr_context": "We planned to cook, but we ended up ordering pizza.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 307.664,
+        "duration_seconds": 4.08,
+        "cue": "NB-03B-1",
+        "expected": "We took the wrong train and ended up spending the afternoon at the beach.",
+        "asr_context": "We took the wrong train and ended up spending the afternoon at the beach.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 315.614,
+        "duration_seconds": 5.04,
+        "cue": "NB-03G",
+        "expected": "‘Ended up’ tells us what finally happened, often after a change of plan.",
+        "asr_context": "Ended up, tells us what finally happened, often after a change of plan.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 323.414,
+        "duration_seconds": 1.19,
+        "cue": "NB_VO4",
+        "expected": "It was pretty chill.",
+        "asr_context": "It was pretty chill.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 328.364,
+        "duration_seconds": 1.44,
+        "cue": "NB-04A-1",
+        "expected": "How was your Sunday?",
+        "asr_context": "How was your Sunday? It",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 330.124,
+        "duration_seconds": 2.88,
+        "cue": "NB-04A-2",
+        "expected": "It was pretty chill. I stayed home and read.",
+        "asr_context": "It was pretty chill. I stayed home and read.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 337.064,
+        "duration_seconds": 1.68,
+        "cue": "NB-04B-1",
+        "expected": "How was the get-together?",
+        "asr_context": "How was the get together? Pretty",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 339.064,
+        "duration_seconds": 2.88,
+        "cue": "NB-04B-2",
+        "expected": "Pretty chill. We just sat around and talked.",
+        "asr_context": "Pretty chill. We just sat around and talked.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 345.014,
+        "duration_seconds": 4.72,
+        "cue": "NB-04G",
+        "expected": "In casual conversation, ‘pretty chill’ means relaxed and easy.",
+        "asr_context": "In casual conversation, pretty chill means relaxed and easy.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 352.814,
+        "duration_seconds": 1.44,
+        "cue": "NB_VO5",
+        "expected": "Let's play it by ear.",
+        "asr_context": "Let's play it by ear.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 357.764,
+        "duration_seconds": 2.08,
+        "cue": "NB-05A-1",
+        "expected": "Park or café?",
+        "asr_context": "Park or cafe? Let's",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 360.164,
+        "duration_seconds": 3.28,
+        "cue": "NB-05A-2",
+        "expected": "Let’s play it by ear. We can see what the weather’s like.",
+        "asr_context": "Let's play it by ear. We can see what the weather's like.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 366.464,
+        "duration_seconds": 1.76,
+        "cue": "NB-05B-1",
+        "expected": "Should we book dinner now?",
+        "asr_context": "Should we book dinner now?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 368.544,
+        "duration_seconds": 3.04,
+        "cue": "NB-05B-2",
+        "expected": "Let’s play it by ear. We can decide when we get there.",
+        "asr_context": "Let's play it by ear. We can decide when we get there.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 2,
+        "prior_waveform_start_seconds_at_v240": 374.414,
+        "duration_seconds": 4.64,
+        "cue": "NB-05G",
+        "expected": "‘Let’s play it by ear’ means we can decide later, when we know more.",
+        "asr_context": "Let's play it by ear means we can decide later when we know more.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 3,
+        "prior_waveform_start_seconds_at_v240": 403.574,
+        "duration_seconds": 2.318,
+        "cue": "T19",
+        "expected": "And how did he ask to meet another day?",
+        "asr_context": "And how did he ask to meet another day?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 3,
+        "prior_waveform_start_seconds_at_v240": 410.858,
+        "duration_seconds": 1.724,
+        "cue": "NB_VO2",
+        "expected": "Can we take a rain check?",
+        "asr_context": "Can we take a rain check on tonight?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 3,
+        "prior_waveform_start_seconds_at_v240": 422.651,
+        "duration_seconds": 3.353,
+        "cue": "FP09",
+        "expected": "I ended up eating noodles and watching movies in my pajamas.",
+        "asr_context": "ended up eating noodles and watching movies in my pajamas.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 3,
+        "prior_waveform_start_seconds_at_v240": 451.818,
+        "duration_seconds": 1.44,
+        "cue": "NB_VO5",
+        "expected": "Let's play it by ear.",
+        "asr_context": "Let's play it by ear.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 4,
+        "prior_waveform_start_seconds_at_v240": 467.431,
+        "duration_seconds": 2.901,
+        "cue": "T16",
+        "expected": "Hey! A bunch of us are grabbing lunch. Want to come?",
+        "asr_context": "Hey, a bunch of us are grabbing lunch. Want to come?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 485.369,
+        "duration_seconds": 8.203,
+        "cue": "REPLAY-01",
+        "expected": "Lời dẫn xem lại (tra take gốc).",
+        "asr_context": "to watch the story again this time there are no speech bubbles just relax listen and see how much you understand weekend",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 527.447,
+        "duration_seconds": 1.638,
+        "cue": "T01b",
+        "expected": "Huh? A text?",
+        "asr_context": "huh hey",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 530.436,
+        "duration_seconds": 6.776,
+        "cue": "T02",
+        "expected": "Hey Gemma, I'm so sorry— something came up at work. Can we take a rain check on tonight? Tomorrow at ten?",
+        "asr_context": "Gemma I'm so sorry something came up at work can we take a rain check on tonight tomorrow Tomorrow at 10?",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 532.829,
+        "duration_seconds": 1.508,
+        "cue": "NB_VO1",
+        "expected": "Something came up.",
+        "asr_context": "sorry something came up at work can we",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 534.336,
+        "duration_seconds": 1.724,
+        "cue": "NB_VO2",
+        "expected": "Can we take a rain check?",
+        "asr_context": "can we take a rain check on tonight tomorrow",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 543.218,
+        "duration_seconds": 4.441,
+        "cue": "FP-S04-01",
+        "expected": "Well... there goes my Friday night.",
+        "asr_context": "goes my Friday night.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 549.798,
+        "duration_seconds": 1.567,
+        "cue": "FP-S04-02",
+        "expected": "Actually...",
+        "asr_context": "Actually...",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 572.319,
+        "duration_seconds": 3.004,
+        "cue": "FP-LEO01",
+        "expected": "Morning, Gemma! Cap’s already inside.",
+        "asr_context": "Morning, Gemma. Caps already inside.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 577.669,
+        "duration_seconds": 2.848,
+        "cue": "FP02",
+        "expected": "Morning! Wait—you got me coffee?",
+        "asr_context": "Morning. Wait. You got me coffee?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 581.018,
+        "duration_seconds": 1.2,
+        "cue": "FP03-B",
+        "expected": "Your usual.",
+        "asr_context": "You're usual. Sorry",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 582.478,
+        "duration_seconds": 4.08,
+        "cue": "FP08-B",
+        "expected": "Sorry again about last night. So, what did you end up doing?",
+        "asr_context": "Sorry again about last night. So what did you end up doing? I",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 587.001,
+        "duration_seconds": 3.353,
+        "cue": "FP09",
+        "expected": "I ended up eating noodles and watching movies in my pajamas.",
+        "asr_context": "I ended up eating noodles and watching movies in my pajamas. Honestly,",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 590.674,
+        "duration_seconds": 1.921,
+        "cue": "FP12",
+        "expected": "Honestly, it was pretty chill.",
+        "asr_context": "Honestly, it was pretty chill. And now,",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 602.106,
+        "duration_seconds": 1.702,
+        "cue": "FP16",
+        "expected": "Wait. One fifteen?",
+        "asr_context": "Wait, 1.15? Yep,",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 607.258,
+        "duration_seconds": 1.244,
+        "cue": "FP18",
+        "expected": "Of course you did.",
+        "asr_context": "Of course you did.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 609.201,
+        "duration_seconds": 3.69,
+        "cue": "FP19",
+        "expected": "Oh! And there's a little bakery nearby. We can go there at two!",
+        "asr_context": "Oh, and there's a little bakery nearby. We can go there at 2.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 613.921,
+        "duration_seconds": 1.17,
+        "cue": "FP20",
+        "expected": "When do we breathe?",
+        "asr_context": "When do we breathe?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 615.731,
+        "duration_seconds": 1.743,
+        "cue": "FP21",
+        "expected": "Wait. I can fit that in.",
+        "asr_context": "Wait, I can set that in.",
+        "exact_subsequence": false
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 618.274,
+        "duration_seconds": 0.514,
+        "cue": "FP22",
+        "expected": "Gemma.",
+        "asr_context": "Gemma. What?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 624.389,
+        "duration_seconds": 3.479,
+        "cue": "FP25",
+        "expected": "Okay, okay. But the art exhibit first?",
+        "asr_context": "Okay, okay, but the art exhibit first?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 636.447,
+        "duration_seconds": 3.085,
+        "cue": "FP28",
+        "expected": "Wait... it's closed? Seriously?",
+        "asr_context": "Wait, it's closed? Seriously? Looks",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 639.952,
+        "duration_seconds": 0.789,
+        "cue": "FP29",
+        "expected": "Looks like it.",
+        "asr_context": "Looks like it.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 646.221,
+        "duration_seconds": 1.903,
+        "cue": "FP31",
+        "expected": "Hey. Look across the street.",
+        "asr_context": "Hey, look across the street.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 648.544,
+        "duration_seconds": 0.431,
+        "cue": "FP32",
+        "expected": "What?",
+        "asr_context": "What?",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 654.831,
+        "duration_seconds": 0.856,
+        "cue": "FP34",
+        "expected": "Want to take a look?",
+        "asr_context": "Want to take a look? It's",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 660.411,
+        "duration_seconds": 1.351,
+        "cue": "FP37",
+        "expected": "Okay, let's go!",
+        "asr_context": "Okay, let's go.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 670.516,
+        "duration_seconds": 0.644,
+        "cue": "FP39",
+        "expected": "Six.",
+        "asr_context": "Six. Exactly.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 677.534,
+        "duration_seconds": 0.934,
+        "cue": "FP43",
+        "expected": "I thought so.",
+        "asr_context": "I thought so.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 683.426,
+        "duration_seconds": 2.858,
+        "cue": "FP46",
+        "expected": "Yes! It would look amazing in my room.",
+        "asr_context": "Yes! It would look amazing in my room. room. It",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 686.704,
+        "duration_seconds": 1.711,
+        "cue": "FP47",
+        "expected": "It definitely matches your room.",
+        "asr_context": "It definitely matches your room.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 691.156,
+        "duration_seconds": 2.669,
+        "cue": "FP49",
+        "expected": "We ended up finding something even better.",
+        "asr_context": "We ended up finding something even better. Not",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 699.171,
+        "duration_seconds": 1.224,
+        "cue": "FP52",
+        "expected": "Let's see...",
+        "asr_context": "Let's see.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 706.079,
+        "duration_seconds": 0.574,
+        "cue": "FP54",
+        "expected": "Really?",
+        "asr_context": "Really? Yeah.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 707.184,
+        "duration_seconds": 2.08,
+        "cue": "FP55",
+        "expected": "Yeah! Let's play it by ear.",
+        "asr_context": "Yeah. Let's play it by ear.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 707.824,
+        "duration_seconds": 1.44,
+        "cue": "NB_VO5",
+        "expected": "Let's play it by ear.",
+        "asr_context": "Yeah. Let's play it by ear.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 709.684,
+        "duration_seconds": 1.133,
+        "cue": "FP56",
+        "expected": "Now we're talking.",
+        "asr_context": "Now we're talking.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 713.309,
+        "duration_seconds": 1.276,
+        "cue": "FP58",
+        "expected": "That's not a plan?",
+        "asr_context": "That's not a plan.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 5,
+        "prior_waveform_start_seconds_at_v240": 717.064,
+        "duration_seconds": 0.779,
+        "cue": "FP60",
+        "expected": "Fair enough.",
+        "asr_context": "Fair enough.",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 6,
+        "prior_waveform_start_seconds_at_v240": 754.499,
+        "duration_seconds": 2.46,
+        "cue": "T23",
+        "expected": "So... same time next weekend?",
+        "asr_context": "So same time next weekend? Let's",
+        "exact_subsequence": true
+      },
+      {
+        "chapter": 7,
+        "prior_waveform_start_seconds_at_v240": 765.609,
+        "duration_seconds": 2.429,
+        "cue": "OUT-03",
+        "expected": "She made it herself.",
+        "asr_context": "She made it herself.",
+        "exact_subsequence": true
+      }
+    ],
+    "isolated_cue_rescan": [
+      {
+        "cue": "Hook",
+        "start": 10.6,
+        "duration": 3.2,
+        "asr": "Oh, that's so me."
+      },
+      {
+        "cue": "Text Comic",
+        "start": 32.6,
+        "duration": 2.1,
+        "asr": "Huh? A text?"
+      },
+      {
+        "cue": "S04 thought Comic",
+        "start": 48.2,
+        "duration": 4.8,
+        "asr": "Well, well, there goes my Friday night."
+      },
+      {
+        "cue": "Planning Comic",
+        "start": 120.8,
+        "duration": 2.3,
+        "asr": "Wait, I can set that in."
+      },
+      {
+        "cue": "Museum payoff",
+        "start": 196.2,
+        "duration": 3.1,
+        "asr": "We ended up finding something even better."
+      },
+      {
+        "cue": "Notebook quote 3",
+        "start": 293.7,
+        "duration": 4.0,
+        "asr": "I ended up eating noodles and watching movies in my pajamas."
+      },
+      {
+        "cue": "Recall quote 3",
+        "start": 422.3,
+        "duration": 4.0,
+        "asr": "I ended up eating noodles and watching movies in my pajamas."
+      },
+      {
+        "cue": "Replay lead-in",
+        "start": 485.1,
+        "duration": 9.5,
+        "asr": "Ready to watch the story again? This time, there are no speech bubbles. Just relax, listen, and see how much you understand."
+      },
+      {
+        "cue": "Text Replay",
+        "start": 527.2,
+        "duration": 2.1,
+        "asr": "Huh? A text?"
+      },
+      {
+        "cue": "S04 thought Replay",
+        "start": 542.9,
+        "duration": 4.9,
+        "asr": "Well, well, there goes my Friday night."
+      },
+      {
+        "cue": "Planning Replay",
+        "start": 615.4,
+        "duration": 2.3,
+        "asr": "Wait, I can set that in."
+      }
+    ],
+    "source_asr_spots": [
+      {
+        "cue": "FP-S04-01",
+        "source_asr": "Well, well, there goes my Friday night.",
+        "clip_asr": "Well, well, there goes my Friday night.",
+        "review": "ASR hears repeated Well in source and both outputs; Comic bubble and script print one Well. Ear confirmation pending."
+      },
+      {
+        "cue": "FP21",
+        "source_asr": "Wait, I can fit that in.",
+        "clip_asr": "Wait, I can set that in.",
+        "review": "Source ASR matches Comic bubble and script; mixed audio ASR differs and requires ear check."
+      }
+    ],
+    "protected_windows": [
+      {
+        "activity": "Your Turn",
+        "last_prompt_asr_end_seconds": 470.01,
+        "sample_answer_asr_start_seconds": 477.37,
+        "approx_seconds": 7.36,
+        "method": "ASR segment boundaries, not frame-exact audible onset"
+      },
+      {
+        "activity": "Takeaways",
+        "take_end_seconds": 728.76,
+        "summary_frame_checked_seconds": 751.4,
+        "minimum_seconds": 22.64,
+        "method": "decoded cue length and inspected summary frame"
+      }
+    ]
+  },
+  "additional_provenance_spots": {
+    "baseline_env06_b_recurrences_seconds": [
+      223.479175,
+      718.1087
+    ],
+    "VP032_clean_mix_seconds": 167.331,
+    "VP032_clean_match_r": [
+      0.9784,
+      0.97361
+    ],
+    "ENV06-B_2s_to_BGM01_r": 0.90888
+  },
+  "publication_booklet": {
+    "pages": 6,
+    "bytes": 6347831,
+    "sha256": "73d0fbeee604175ecee9eb1b115030a2286017d9d36c17193fc21a305e206438",
+    "resolution_each": [
+      1200,
+      1700
+    ],
+    "public_url": null
+  }
+}

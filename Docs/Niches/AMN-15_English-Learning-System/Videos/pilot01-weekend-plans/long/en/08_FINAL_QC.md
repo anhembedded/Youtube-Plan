@@ -13,6 +13,20 @@
 - **Cổng chất lượng:** `QG-8` — 🔴 **HUMAN GATE 3 (Owner Physical Mobile Sign-off)**
 - **Kết luận:** 🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3) <!-- ENUM: "🟡 Chờ Owner kiểm điện thoại & duyệt (HG-3)", "🟢 Đã nghiệm thu (PASS HG-3 — Sẵn sàng đăng)" -->
 
+## Kiểm kỹ thuật trước nghiệm thu · v2.41
+
+Bản duyệt hiện hành `pilot01-v241-1080p-review.mp4`. Giải mã A/V toàn tập và kiểm 23.505 frame, 1080p30, bảy chapter, 783,5 s. AAC trùng v2.40. [SHA và ảnh đối chiếu cú cắt café](../../owner-review/qg7-audio-revision/README.md#bản-duyệt-v241--2026-12-14). QC xuất bản vẫn chờ QG-7/HG-2/HG-3.
+
+## Kiểm kỹ thuật trước nghiệm thu · v2.40
+
+- **Tệp duyệt:** `pilot01-v240-1080p-review.mp4`, 1920×1080 @ 30 fps, 23.505 frame, 13:03,5, bảy chapter. Giải mã A/V toàn tập đạt. AAC giống v2.39 theo SHA-256, –16,4 LUFS, –1,8 dBTP. [Biên bản máy đo](../../owner-review/qg7-audio-revision/v240-review-evidence.json).
+- **Nghiệm thu nhìn:** Đã soi hai ô trích sửa, giữ đúng tô từ và bố cục. Điện thoại 1× và Studio còn chờ. End Screen giữ cửa sổ 12:56,500–13:03,500 theo bản v2.35 Owner chốt.
+- **Nghiệm thu nội dung:** QG-7 REVISE và HG-2/HG-3 đang mở theo [07](../07_REVIEW_REPORT.md). Bên dưới là hồ sơ lịch sử.
+
+## Kiểm kỹ thuật trước nghiệm thu · v2.39
+
+Bản duyệt 1080p30 dài 783,5 s, 23.505 khung và bảy chapter. Giải mã toàn bộ hình/tiếng thành công. Âm lượng tích hợp –16,4 LUFS, đỉnh thật –1,8 dBTP. [Bằng chứng và SHA](../../owner-review/qg7-audio-revision/v239-review-evidence.json). Bảng QC dưới đây lưu hồ sơ cũ. QC cuối cập nhật khi có QG-7/HG-2 và bản khóa đúng định dạng; bài kiểm điện thoại HG-3 còn mở.
+
 ---
 
 - **Container/subtitle verification (D-185):** Matroska `.mkv` (`matroska,webm`); 1 SubRip track (`eng`, `default=1`, `forced=0`), `27/27` cues khớp `pilot01-weekend-plans.srt`; `N/A` burn-in cho Long 16:9. Player check trên thiết bị thật chờ Owner tại `HG-3`.

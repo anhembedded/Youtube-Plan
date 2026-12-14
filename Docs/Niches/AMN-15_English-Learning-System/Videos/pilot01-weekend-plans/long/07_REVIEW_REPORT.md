@@ -3,18 +3,59 @@
 <!-- SCHEMA: REVIEW_REPORT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS, HG2_APPROVAL -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài 16:9 (`1920×1080 @ 30 fps`, `775.50 s = 12:55,5`, `7` chapters theo `CH-7`)
-- **Hồ sơ Phản biện (`ACTIVE_REVIEW_PROFILE`):** `Profile B: Long 16:9` (đối chiếu `01 v1.1`, `02 v1.0`, `03 v1.0 + Addendum HG-1`, `04 v1.4`, `05 v2.3`, `05b v2.23/v2.32`, `06 v2.24`, `06b v2.4`, `Channel/README.md` `CH-1..CH-10`, `AX-1..AX-7`, và bản dựng duyệt `pilot01-v237-1080p-review.mp4`).
-- **Giai đoạn Kiểm định (`RULE-07-IDEA-LEVEL`):** `Hybrid (Idea Stage Package + v2.37 Moving Preview MP4)` — đã có bản dựng duyệt `v2.37` (`SHA-256: d5ea61181eb24e4e198731a158f48156e9fc85c92bd561047a6943765ef27a61`, `23.265` frames, `7` chapters, `-16.3 LUFS`, `-1.9 dBFS`) kèm [trang review 30 khung hình](../owner-review/qg7-v237/review.html) và [contact sheet](../owner-review/qg7-v237/contact-sheet-v237.jpg).
-- **Tính độc lập ngữ cảnh (`RULE-07-INDEPENDENCE`):** Phiên phản biện 5 vai chạy trong subagent riêng biệt (`research`), độc lập về ngữ cảnh với phiên soạn thảo và phiên đối chiếu âm thanh (độc lập về ngữ cảnh, **không** độc lập về model). Không chỉnh sửa bất kỳ tệp `01–06b` nào trong quá trình kiểm định.
+- **Định dạng:** Bản dài 16:9 v2.41 · 1920×1080 @ 30 fps · 783,50 s · 23.505 frame · 7 chương. [SHA và đo](../owner-review/qg7-audio-revision/v241-review-evidence.json).
+- **Hồ sơ phản biện hiện hành:** Profile B · Bản dựng v2.41 và hồ sơ 01–06b. Các mục mô tả v2.37 ở phần dưới là lịch sử.
+- **Độc lập:** Đọc gói và đối chiếu MP4 trong các phiên reviewer riêng, độc lập về ngữ cảnh. Công cụ ASR và waveform phục vụ soát tín hiệu. Chưa nghe trực tiếp trong phiên xử lý.
 - **Ngách:** AMN-15_English-Learning-System
 - **Ngày lập:** 2026-12-14
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 3.0` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, 03 v1.0 + HG-1, 04 v1.4, 05 v2.3, 05b v2.23/v2.32, 06 v2.24, 06b v2.4, v2.37 MP4` · `LAST_VALIDATED: 2026-12-14`
-- **Cổng chất lượng:** `QG-7` (tái kiểm định trên `v2.37` theo chỉ đạo Owner `"OK ruif, ra tiền kì đi."`, trước khi trình 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟡 REVISE *(đã bổ sung bằng chứng sửa ERR-L01 / ERR-L04 và phân biệt mã SFX ở ERR-L06. Chờ khóa nguồn VA-763, phần mix ENV06-B còn lại và đối chiếu toàn bộ lời thoại trước tái kiểm. ERR-L05 chờ sửa hình)*
+- **Quản lý phiên bản:** ARTIFACT_VERSION 3.1, v2.41 MP4, 2026-12-14.
+- **Cổng chất lượng:** QG-7 trước HG-2.
+- **Kết luận:** 🟡 REVISE. ERR-L06 đã chạy đủ bảng shot, hai lỗi Major về nguồn và đồng bộ hồ sơ vẫn mở.
 
 ---
 
+
+## QG-7 · Tái kiểm v2.41
+
+[Biên bản đối chiếu cue, nguồn mix và craft](../owner-review/qg7-audio-revision/v241-audio-and-craft-audit.md). Reviewer đã xem đủ bảy bảng ảnh cho 162 đoạn và chạy lại craft_signals. Bảy mốc chapter trong copy khớp MP4 sai số dưới 1 s. Sofa, gallery và chợ kể đúng tiến trình đã dựng. Comic có hỗ trợ đọc và Replay bỏ balloon. Notebook có ví dụ/chốt cách dùng, Recall có câu hỏi–chờ–đáp và Your Turn giữ lượt tự đáp. Khung tại mối nối café giữ được hướng đi vào bàn ở cả hai lượt.
+
+| Vị trí / mức | Cơ chế | Hệ quả | Xử lý | Đánh đổi | Trạng thái |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| ERR-L01 · Major · Comic 00:19,1, 00:20,1, 00:52,6 và Replay tương ứng | Phần đầu của VA-837 qua nhiều lớp, chỉ khớp một phần với nguồn baked. Hook, ambience café/chợ và nhóm vùng đã thay có bằng chứng trực tiếp. | Chưa thể xác nhận toàn bộ nguồn của đúng master. | Tiếp tục đối chiếu từng lớp tại ba cửa sổ ưu tiên và nghe mối nối S04/gallery. | Giữ cut để duyệt, chỉ xuất lại vùng nguồn không xác lập được. | Open |
+| ERR-L04 · Major · AA-22/23 và addendum HG-1 | Kịch bản, take và cửa sổ học đã có đối chiếu một phần. FP-S04-01 và FP21 còn sai khác nhận dạng. Phạm vi bảy chương gồm Leo chưa ghi nhận HG-1. | Chưa thể ký khớp nguyên văn và nhịp theo từng beat. | Kiểm hai cue bằng tai, khóa log lời và cập nhật hồ sơ HG-1. | Giữ diễn xuất đã duyệt cho tới khi nghe có sai khác thực. | Open |
+| AA-24 · 12:56,500–13:03,500 | End Screen 7 s theo bản Owner đã chốt. Hướng dẫn AA-24 yêu cầu 10–15 s. Đo đoạn này ở −57,0 dBFS trung bình và −42,5 dBFS cực đại, chưa xác nhận 3,5 s im theo nghe. | Còn xung đột giữa tài liệu và bản dựng trước khi nghiệm thu. | Duyệt ngoại lệ hoặc chỉnh End Screen trong bản tiếp theo. | Kéo dài cửa sổ sẽ đổi nhịp kết đã được duyệt. | Open |
+| ERR-L05 · Summary | Các khung được viện dẫn hiện đủ tựa đề. | Chưa thấy lỗi cắt mép trong spot check. | Giữ plate và xem ở 1× khi nghiệm thu. | Giữ layout đã duyệt. | Closed · not reproduced |
+| ERR-L06 · Bảng shot / ID âm | Đã phân biệt hai SFX-02 và chạy craft_signals trên 162 hàng, giải trình cả 4 tín hiệu. | Có bằng chứng kiểm cơ học xuyên 23.505 frame theo cụm hình. | Giữ bảng 10 trường trong 06 và file theo frame. | Pha layer nhỏ trong cùng plate vẫn được nhóm. | Closed cho phạm vi lỗi bảng / ID |
+
+HG-2, HG-3, URL Notebook và quyết định đăng còn chờ. Bộ hồ sơ có thể dùng để duyệt, QG-7 vẫn REVISE.
+
+## Đối chiếu cuối v2.41 · 2026-12-14
+
+Bỏ chớp mặt tiền café hai frame tại 01:22,800 và 09:37,400, giữ vị trí khung hai người và luồng AAC. [Khung trước–sau](../owner-review/qg7-audio-revision/v241-cafe-two-frame-comparison.jpg) · [Số đo](../owner-review/qg7-audio-revision/v241-review-evidence.json). Giữ hai ô trích Notebook đã xác minh ở v2.40. Kết luận **🟡 REVISE** tiếp tục áp dụng cho các mục chưa chốt dưới đây.
+
+## Tái kiểm độc lập v2.40 · 2026-12-14
+
+Đã xem Note 01 và 02 trong chính MP4 v2.40, đối chiếu các take nguồn và kiểm toàn bộ A/V. [Bằng chứng và SHA](../owner-review/qg7-audio-revision/v240-review-evidence.json). QG-7 tiếp tục **🟡 REVISE**.
+
+| Mã | Kết quả v2.40 | Còn mở |
+| :--- | :--- | :--- |
+| ERR-L01 | Rà VA-763 và ENV06-B trên toàn bộ mix. VA-763 không còn cụm theo ngưỡng đo. Hai match ENV06-B ở cuối hai lượt khớp cả VP-032 sạch và BGM-01 dùng chung. [Scan và phép đối chiếu](../owner-review/qg7-audio-revision/README.md#bản-duyệt-v240--2026-12-14). | Hồ sơ nguồn đầy đủ cho các đoạn thừa kế, xác nhận nghe tại ranh giới. |
+| ERR-L04 | Hai ô trích Note 01/02 hiện đủ lời Cap. Tất cả chapter và AAC giữ nguyên so với v2.39. Sàng lọc ASR theo từng vùng mục tiêu, có bản dò lại từng đoạn. | AA-22/23 cần khóa kết quả lời/nghe, HG-1 bảy chương còn chờ. Vị trí End Screen giữ 7 s theo quyết định v2.35, còn đối chiếu AA-24 trên bản nghiệm thu. |
+| ERR-L05 | Khung Summary rõ ở các điểm tái kiểm v2.39. Thay đổi v2.40 giới hạn ở hai ô trích trong Notebook. | Kiểm 1× trên điện thoại nằm ở HG-3. |
+| ERR-L06 | Đã phân biệt SFX-02 nội bộ và dùng chung. | Bảng shot đầy đủ cho craft_signals còn thiếu; bảng frame mẫu chỉ phục vụ kiểm thủ công. |
+
+## Tái kiểm độc lập v2.39 · 2026-12-14
+
+Lượt kiểm riêng về ngữ cảnh, dùng cùng model. Mở đúng MP4 v2.39 và xác minh SHA, giải mã toàn bộ. Trạng thái **🟡 REVISE**. [Bằng chứng và giới hạn](../owner-review/qg7-audio-revision/README.md#bản-duyệt-v239--2026-12-14).
+
+| Mã | Kết quả kiểm | Trạng thái |
+| :--- | :--- | :--- |
+| ERR-L01 | Hai vùng S04 thay theo mix tái xuất, hai vùng gallery dùng BGM-01 và VA-321. Đối chiếu độc lập VA-763 ở bốn cửa sổ mỗi lượt cho thấy các điểm mạnh cũ r ≈ 0,62–0,78 giảm xuống độ lớn r ≤ 0,145 ở bản mới. Đối chiếu độc lập cả hai đoạn gallery mới khớp hai stem ở r = 0,99525 và 0,99506. Cần xác minh phần âm thanh ngoài vùng thay và nghe mối nối. [Số đo và SHA](../owner-review/qg7-audio-revision/v239-review-evidence.json). | Open |
+| ERR-L04 | ORI-06 khớp file Jessica ở 12:01,400 (r = 0,99863), giữ ít nhất 22,64 s đọc Summary. Đã đo bảy chương và dời outro đến 12:39,300. Rà ASR toàn tập đã tìm được lệch Note 02 tại 04:24: ô trích thiếu “on tonight”. [Đối chiếu câu và khung](../owner-review/qg7-audio-revision/README.md#rà-lời-phát-v239). AA-22/23 còn cần soát nguyên văn và nhịp theo cue. Phạm vi bảy chương và Leo còn chờ ghi nhận HG-1. | Open |
+| ERR-L05 | Kiểm khung S27 lịch sử và các khung v2.39 tại 12:05, 12:22,8, 12:30,5, 12:31,4. Tựa và năm dòng nguyên vẹn, tiêu đề cách mép trên khoảng 84 px ở 1080p. Báo lỗi cắt mép không tái hiện ở khung được viện dẫn. Giữ plate hiện hành. Nghiệm thu trên điện thoại vẫn thuộc HG-3. | Closed · not reproduced |
+| ERR-L06 | Mã SFX đã phân biệt. Việc đối chiếu bảng shot đủ dữ liệu cho craft_signals theo hồ sơ vẫn còn. | Open |
+
+End Screen tại 12:56,500–13:03,500 giữ 7 s theo hướng Owner chốt ở v2.35. Mục AA-24 trong [Guide Voiceover Writing](../../../../../Documentary-System/common/guides/GUIDE_VOICEOVER_WRITING.md) ghi 10–15 s cho 16:9. Cần xác nhận áp dụng cùng bố cục Studio khi nghiệm thu.
 
 ## Sửa sau phản biện v3.0 · 2026-12-14
 
