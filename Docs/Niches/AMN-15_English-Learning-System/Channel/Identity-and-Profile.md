@@ -39,6 +39,8 @@ Mở `YouTube Studio → Customization → Profile` và chọn tệp ở cột �
 
 ### 2.1. Tranh gốc và biến thể
 
+- [Poster Sau buổi diễn](Art/poster-sau-buoi-dien-2560x1440.jpg) · [Hồ sơ tạo hình](Poster-Art-Direction.md#poster-sau-buổi-diễn).
+
 - [Poster Tờ vé bay](Art/poster-ve-bay-2560x1440.jpg) · [Bản xem nhanh](Art/poster-ve-bay-preview.jpg) · [Hồ sơ tạo hình](Poster-Art-Direction.md).
 
 - [Poster dàn cast trước café](Art/the-corner-stories-cast-poster.png) và [poster sân thượng](Art/the-corner-stories-rooftop.png) dùng tranh Owner gửi. Masthead “The Corner Stories” được phối vào vùng tên cũ với nét mực và accent ZUP-01.
