@@ -16,7 +16,7 @@
 ## 1. Context and problem
 
 ### 1.1 Context
-`VP-039_en` đã phát triển nhiều mẫu bố cục *Historical Editorial Cinema* & *Illustrated Field Guide* sạch lỗi (`S05/S06` cutout ngang `birefnet-general` + bản in gắn credit, `S15a/b` tease-to-reveal, `S23–S28` K-50M provenance desk thẻ đục mờ + DIA underline, `S45` footage-in-frame đối xứng ảnh Pleiku, `S53/S54` tách nguồn và End Screen 15 s). Theo `AGENTS.md`, khi tập xong và được Owner duyệt ở `HG-3`, các mẫu đạt chuẩn cần được ghi thành `BP-nn` vào `Channel/Best-Practice-Visuals/` để `EP-02+` tái dùng từ Tầng 6.
+`VP-039_en` đã phát triển nhiều mẫu bố cục **Dark Cinematic** (nền phim lưu trữ phủ tối `75%` + typography Editorial), trong đó Owner đã chấm `8.0/10` trên 12 contact sheet ([`D-217`](../../../../Docs/Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md)): nổi bật nhất là **`21 / 30` (`S09`, `9/10`)**, **`Tracing the Source` (`S28`, `9/10`)**, **`Same Case` (`S05`, `8.5/10`)**, **`K-50M's Lineage` (`S25–S27`, `8.5/10`)**, **`Three Eras` (`S51`, `8.5/10`)**, **`End Screen` (`S54`, `8.5/10`)**; đồng thời chỉ rõ các cảnh cần tránh lỗi *Container Addiction* (`S12 SKS` `6.5`, `S53 Selected Sources` chữ nhỏ `6.5`, `S45 UH-1/AH-1G` hai card `7.0`, `S06 Wood & Alloy` 3 hộp `8.0` $\rightarrow$ đã lưu sơ đồ khắc phục tại [`BP-05`](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Best-Practice-Visuals/BP-05_unified-canvas-anti-container-schematic.png)). Sau khi `EP-01 HG-3` khóa, `EPIC-045B` sẽ trích các khung `8.5–9/10` làm `BP-06+` trong `Channel/Best-Practice-Visuals/` kèm ghi chú áp dụng `D-217` cho `EP-02+`.
 
 ### 1.2 Core problems (`PRB-1`)
 | ID | Problem statement | Root cause / Failure mode | Affects |
@@ -27,7 +27,7 @@
 | Input path | Section / Scope | Role | Baseline / Effective version |
 | :--- | :--- | :--- | :--- |
 | [`Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/08_FINAL_QC.md`](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/long/en/08_FINAL_QC.md) | §5 (`HG-3` phải ở trạng thái đã duyệt) | Authoritative | Chờ duyệt `HG-3` |
-| [`Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Best-Practice-Visuals/README.md`](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Best-Practice-Visuals/README.md) | Toàn bộ danh mục `BP-01..04` | Authoritative | Baseline commit `b4177f76` |
+| [`Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Best-Practice-Visuals/README.md`](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Channel/Best-Practice-Visuals/README.md) | Toàn bộ danh mục `BP-01..05` & quy tắc `D-217` | Authoritative | Đã có `BP-05` (`D-217`) |
 | [`Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/project.json`](../../../../Docs/Niches/AMN-13_Vietnam-War-Vietnamese-Eyes/Videos/weapons-of-the-vietnam-war-explained/produce/VP-039_en/project.json) | `S05`, `S06`, `S15a/b`, `S23..S28`, `S45`, `S53`, `S54` | Reference | Commit `b4177f76` |
 
 ### 1.4 Scope

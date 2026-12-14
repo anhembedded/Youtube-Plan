@@ -1,9 +1,9 @@
 # Handover Ngách `AMN-13` — *Where They Stood: Vietnam War*
 
-- **Ngày cập nhật:** 2026-12-14 (19:25 ICT)
+- **Ngày cập nhật:** 2026-12-14 (19:40 ICT)
 - **Branch làm việc:** `main` (đã commit & push thẳng lên `origin/main`, không tách nhánh phụ cho `EP-01`; các worktree khác như `wip/amn13-ep03` / `wip/amn15` giữ nguyên không đụng tới)
 - **Tập hiện tại:** `EP-01` — *The Weapons of the Vietnam War Explained* ([`TRACKING.md`](Videos/weapons-of-the-vietnam-war-explained/TRACKING.md))
-- **Trạng thái hiện hành:** **`🟢 Master Built trên PC (`fa144418668b`, `0` FLAG, `45/45` sheets sạch) — Chờ Owner kiểm trực tiếp trên điện thoại & duyệt `🔴 HG-3`**
+- **Trạng thái hiện hành:** **`🟢 Master Built trên PC (`fa144418668b`, `0` FLAG, `45/45` sheets sạch) · Đã khóa nền mỹ thuật Dark Cinematic ([`D-217`](../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md), `8.0/10` từ contact sheet) — Chờ Owner xem `.mkv` thật & chọn phương án chốt `EP-01` cho `🔴 HG-3`**
 
 ---
 
@@ -57,7 +57,7 @@ $vp39 = "Docs\Niches\AMN-13_Vietnam-War-Vietnamese-Eyes\Videos\weapons-of-the-vi
 
 | Hạng mục | Trạng thái hiện tại | Hành động kế tiếp |
 | :--- | :--- | :--- |
-| **`EP-01` (`long/en`)** | `🟢 Master Built (fa144418668b)` · `🔴 HG-3` mở | Owner kiểm `.mkv` trên điện thoại (§4 [`08_FINAL_QC.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/08_FINAL_QC.md)), chốt 1 thumbnail trong [`photo-set/`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/photo-set), dán URL thật của [`Episode-Research-Notes.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/Episode-Research-Notes.md) vào [`Publish-Pack.md`](Videos/weapons-of-the-vietnam-war-explained/long/en/publish/Publish-Pack.md) (`v1.5`), tải lên YouTube (`Modified or synthetic content = Yes`), ký `🔴 HG-3` và ghi kết quả vào [`Results.md`](Videos/weapons-of-the-vietnam-war-explained/Results.md). |
+| **`EP-01` (`long/en`)** | `🟢 Master Built (fa144418668b)` · `🟡 Đánh giá contact sheet 8.0/10` · `🔴 HG-3` mở | Đã khóa hệ **Dark Cinematic** + `4` nguyên tắc chống *Container Addiction* vào [`D-217`](../../Decisions/D-217_amn13-dark-cinematic-baseline-and-anti-container-principles.md), `rules/03_STYLE_GUIDE.md` & `Channel/`. **Chờ Owner kiểm `.mkv` trên điện thoại (`HG-3`) và quyết:** **(A)** giữ nguyên `fa144418668b` để đăng nếu nhịp thật đã ổn và áp dụng `D-217` từ `EP-02+`, hoặc **(B)** gỡ nhanh hộp `S06/S12/S45`, nới cỡ chữ `S53` & chẻ reveal `S09` trên `VP-039_en` trước khi xuất bản. |
 | **`EP-01` (`short/en` phễu `D-088`)** | `🟢 QG-5 PASS` (`12` câu, `1:08`) | Chờ Owner gen `12` file TTS (`short/en/05b_VOICE_PRODUCTION.md`), sau đó chạy Tầng 6–8 làm video ngắn kéo phễu sang bản dài. |
 | **`EP-02` (*Major Battles*) & `EP-03`** | `🟡 Topic Pool (#02)` / `wip/amn13-ep03` | Giữ worktree `Youtube-Plan-amn13` riêng cho `EP-03` (`D-173`); `EP-01` vẫn làm trực tiếp trên `main`. |
 | **[`EPIC-045`](../../../Tasks/epics/EPIC-045_amn13-ep01-post-mortem-rules-and-vidkit-fixes/README.md) — Hậu kiểm Rule & `vidkit`** | `🟡 In progress` (`3/4` Done) | Đã xong `045A`, `045C`, `045D`; còn [`045B`](../../../Tasks/epics/EPIC-045_amn13-ep01-post-mortem-rules-and-vidkit-fixes/incomplete/EPIC-045B_amn13-promote-ep01-visual-patterns-to-best-practice.md) (`Blocked`, chờ `EP-01 HG-3` ký duyệt để lưu mẫu Strategic Hamlet 75% + nền video này vào `Best-Practice-Visuals/`). |
