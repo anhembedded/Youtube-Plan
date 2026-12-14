@@ -23,35 +23,35 @@
 | VA-48 | `../../assets/images/VA-48_h21-flightline-1963.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
 | VA-50 | `../../assets/images/VA-50_captured-weapons-coburg-1968.jpg` | Approved EP-01 MANIFEST archival asset (`02_SOURCE_DOSSIER.md` v2.1) | Cleared PD / CC0 / CC BY / CC BY-SA | 2026-12-13 |
 | PL-301 | `plates/PL-301_opening-title.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-302 | `plates/PL-302_s05-editorial-base.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-302 | `plates/PL-302_s05-editorial-base.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-303 | `plates/PL-303_s05-case-print.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-304 | `plates/PL-304_editorial-materials-v2.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-304 | `plates/PL-304_editorial-materials-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-305 | `plates/PL-305_material-m14.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-306 | `plates/PL-306_material-m16.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-307 | `plates/PL-307_s07-editorial-base.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-307 | `plates/PL-307_s07-editorial-base.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-308 | `plates/PL-308_s07-infantry-print.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-309 | `plates/PL-309_s08-arvn-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-310 | `plates/PL-310_s09-va02-backdrop.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-310 | `plates/PL-310_s09-va02-backdrop.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-311 | `plates/PL-311_s09-stat-overlay.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-312 | `plates/PL-312_s10b-m14-plate.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-312 | `plates/PL-312_s10b-m14-plate.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-313 | `plates/PL-313_s12-sks-overlay.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-314 | `plates/PL-314_s13-ak47-composite.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-315 | `plates/PL-315_s14-four-rifles-strip.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-316 | `plates/PL-316_s15-m79-paper.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-315 | `plates/PL-315_s14-four-rifles-strip.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-316 | `plates/PL-316_s15-m79-paper.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-317 | `plates/PL-317_s15-m79-badge.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-318 | `plates/PL-318_s16-va11-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-319 | `plates/PL-319_s17-va09-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-320 | `plates/PL-320_s17-m60-anchor.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-321 | `plates/PL-321_s18-rpd-split.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-321 | `plates/PL-321_s18-rpd-split.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-322 | `plates/PL-322_s21-claymore.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-323 | `plates/PL-323_s22-claymore-reflection.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-324 | `plates/PL-324_s23-archival-desk.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-323 | `plates/PL-323_s22-claymore-reflection.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-324 | `plates/PL-324_s23-archival-desk.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-325 | `plates/PL-325_s23-print-ppsh41.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-326 | `plates/PL-326_s23-print-k50m.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-327 | `plates/PL-327_s24-spotlight-stage.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-327 | `plates/PL-327_s24-spotlight-stage.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-328 | `plates/PL-328_s24-k50m-mounted.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-329 | `plates/PL-329_s24-placard.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-330 | `plates/PL-330_archival-lineage-v2.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-330 | `plates/PL-330_archival-lineage-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-331 | `plates/PL-331_lineage-ppsh41-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-14 |
 | PL-332 | `plates/PL-332_lineage-type50-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-14 |
 | PL-333 | `plates/PL-333_lineage-z1-paper-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-14 |
@@ -60,38 +60,50 @@
 | PL-336 | `plates/PL-336_lineage-arrow-z1.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-337 | `plates/PL-337_lineage-arrow-influence.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-338 | `plates/PL-338_lineage-legend.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-339 | `plates/PL-339_source-stage.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-339 | `plates/PL-339_source-stage.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-340 | `plates/PL-340_dia-67a-excerpt.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-341 | `plates/PL-341_gallery-exhibition-v2.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-341 | `plates/PL-341_gallery-exhibition-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-342 | `plates/PL-342_exhibition-original.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-343 | `plates/PL-343_exhibition-caption.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-344 | `plates/PL-344_s30-m48-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-345 | `plates/PL-345_s31b-va17-inset.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-346 | `plates/PL-346_s32-t54-overlay.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-347 | `plates/PL-347_s34-rpg7-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-348 | `plates/PL-348_s35-m72-plate.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-348 | `plates/PL-348_s35-m72-plate.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-349 | `plates/PL-349_s36-m72-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-350 | `plates/PL-350_s39-bienhoa-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-351 | `plates/PL-351_s39-bienhoa-overlay.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-352 | `plates/PL-352_s40-mechanic-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-353 | `plates/PL-353_s41-m46-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-354 | `plates/PL-354_s42-m46-sky-canvas.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-354 | `plates/PL-354_s42-m46-sky-canvas.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-355 | `plates/PL-355_s42-m46-overlay.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-356 | `plates/PL-356_s44-h21-16x9.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-357 | `plates/PL-357_s45-editorial-spread.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-357 | `plates/PL-357_s45-editorial-spread.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-358 | `plates/PL-358_s45-huey-footage-frame.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-359 | `plates/PL-359_s45-cobra-card.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-360 | `plates/PL-360_scale-usaf-archive.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-361 | `plates/PL-361_s49-sky-split.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-362 | `plates/PL-362_archival-recap-v2.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-362 | `plates/PL-362_archival-recap-v2.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-363 | `plates/PL-363_recap-ppsh41.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-364 | `plates/PL-364_recap-k50m.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
 | PL-365 | `plates/PL-365_recap-b52.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-366 | `plates/PL-366_s53-sources.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-367 | `plates/PL-367_s54-endscreen.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-369 | `plates/PL-369_s15a-m79-stock.jpg` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
-| PL-370 | `plates/PL-370_s12-sks-plate.jpg` | EP-01 SKS Battlefield Bronze cutout plate (`VA-51` Armémuseum PD) | In-house | 2026-12-14 |
+| PL-366 | `plates/PL-366_s53-sources.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-367 | `plates/PL-367_s54-endscreen.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-369 | `plates/PL-369_s15a-m79-stock.png` | EP-01 approved editorial plate / composite (`VP-037`/`VP-038`/`VP-039`) | In-house | 2026-12-13 |
+| PL-370 | `plates/PL-370_s12-sks-plate.png` | EP-01 SKS Battlefield Bronze cutout plate (`VA-51` Armémuseum PD) | In-house | 2026-12-14 |
 | PL-368 | `plates/PL-368_s03-uh1-rotor-16x9.mp4` | US National Archives 127-R-4819 cropped 16:9 | CC BY 3.0 | 2026-12-13 |
+| PL-401 | `plates/PL-401_bg-vf10.mp4` | U.S. Army DASPO 1040VI0779 (Infantry Patrol, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-402 | `plates/PL-402_bg-vf07.mp4` | U.S. Army DASPO 1040VI0787 (M113 Reeds, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-403 | `plates/PL-403_bg-vf07b.mp4` | U.S. Army DASPO 1040VI0787 (M113 Logs, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-404 | `plates/PL-404_bg-vf11.mp4` | U.S. Army DASPO 1040VI0781 (155mm Howitzer, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-405 | `plates/PL-405_bg-vf12.mp4` | NARA ARC 31818 (Artillery Crew, 1968 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-406 | `plates/PL-406_bg-vf05.mp4` | U.S. National Archives 127-R-4819 (Operation Medina, 1967 · 75% Obsidian Scrim 16:9) | CC BY 3.0 | 2026-12-14 |
+| PL-407 | `plates/PL-407_bg-vf02.mp4` | U.S. Army DASPO 1040VI1524 (UH-1 Takeoff, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-408 | `plates/PL-408_bg-vf04.mp4` | U.S. Air Force (B-52D Tarmac Ubon, 1968 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-409 | `plates/PL-409_bg-vf04b.mp4` | U.S. Air Force (B-52D Cockpit, 1968 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-410 | `plates/PL-410_bg-vf08.mp4` | NARA ARC 31818 (CH-47 Sling, 1968 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-411 | `plates/PL-411_bg-vf13.mp4` | U.S. Army (CH-47 Chinook, 1967 · 75% Obsidian Scrim 16:9) | Public domain | 2026-12-14 |
+| PL-412 | `plates/PL-412_bg-vf05b.mp4` | U.S. National Archives 127-R-4819 (UH-1 Rotor, 1967 · 75% Obsidian Scrim 16:9) | CC BY 3.0 | 2026-12-14 |
 | VF-02 | `../../assets/clips/VF-02_foulke1524_uh1-laikhe-takeoff.mp4` | Cleared archival moving image (`D-216` / `MANIFEST.md` §2) | Public domain | 2026-12-13 |
 | VF-04 | `../../assets/clips/VF-04_usaf1968_b52d-tarmac-ubon.mp4`, `../../assets/clips/VF-04b_usaf1968_b52d-cockpit.mp4` | Cleared archival moving image (`D-216` / `MANIFEST.md` §2) | Public domain | 2026-12-13 |
 | VF-05 | `../../assets/clips/VF-05_usmc_medina-uh1-hd-1967.mp4`, `../../assets/clips/VF-05b_usmc_medina-rotor-hd-1967.mp4` | Cleared archival moving image (`D-216` / `MANIFEST.md` §2) | CC BY 3.0 | 2026-12-13 |

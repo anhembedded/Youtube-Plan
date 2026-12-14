@@ -9,7 +9,7 @@
 - **Tệp phụ đề rời:** `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt`
 - **Ngày lập:** 2026-12-14
 - **Cổng chất lượng:** `QG-8` / 🔴 `HG-3`
-- **Trạng thái:** 🟡 Đã build sạch bản cuối `09:00` (`b999462d2633`, `0` FLAG, khớp `build-manifest.json`, đã gồm `T15`/`T19` `[slight firmly]` mới) — chờ Owner kiểm điện thoại & khóa 🔴 `HG-3`
+- **Trạng thái:** 🟡 Đã hoàn tất nâng cấp toàn bộ `24` phân cảnh sang nền video lưu trữ phủ tối `75%` + thẻ/typography Strategic Hamlet (`--lint-only 0 lỗi` + `24/24` spot frames sạch) — **chờ PC chạy `vidkit video-make ... --quality final --workers 3 --scene-cache on`** để xuất master `.mkv` mới (các số đo `b999462d2633` bên dưới là của mốc `v5` trước đợt đổi nền video) & khóa 🔴 `HG-3`
 
 > **Cập nhật 2026-12-14 (v5 — Final Build With `[slight firmly]` `T15`/`T19` & `--scene-cache on`):** Bản build `--workers 3 --scene-cache on` cuối (`539.77 s` / `09:00`, `16,193` frames, `109.30 MiB`, `sha256_12: b999462d2633`, `-14.7 LUFS`, `-1.4 dBTP`, `0` C2PA, `137` SRT cues `7dda2779e4d8`, `build-manifest.json` đồng bộ 100%, và toàn bộ 63 cảnh đã nạp sẵn `build/cache/scenes/`) đã hoàn tất với **`0` FLAG** sau toàn bộ các chỉnh sửa:
 > 1. Gen lại `T15_narrator_b03_05.mp3` (`3.12 s`) và `T19_narrator_b04_02.mp3` (`2.00 s`) bằng `Eleven v4` (`Chuck Miller`, `stability: 0.60`, `similarity_boost: 0.78`) với `[slight firmly]`; kiểm đối chiếu STT (`scribe_v1`) xác nhận đọc đúng nguyên văn, không rò tag; đồng bộ mốc `T15` (`64.98 s`) / `T16` (`68.38 s`) sạch `video-timeline`.
