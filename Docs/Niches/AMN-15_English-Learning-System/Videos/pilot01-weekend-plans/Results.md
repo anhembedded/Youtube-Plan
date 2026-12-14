@@ -140,3 +140,8 @@ Bản dựng 1080p30 tích hợp 13 ảnh mở đầu và 8 pose Gemma, cùng th
 - Dựng bản dài từ commit `215c0e95`, timeline `2f6d1d156c67`, bằng `video-make --quality final --encoder cpu --workers 3`. Máy dùng Python 3.12, Pillow 13, FFmpeg 7.1.5, OpenCV 5.1 và đủ sáu vai trò font AMN-15. Timeline không cần Remotion.
 - Bản build có 6.614 khung ở 1920×1080, 30 fps, và 27 cue phụ đề tiếng Anh. QC báo AU-2 ở +0,5 dBTP. Đã tạo MKV riêng từ mix WAV bằng FFmpeg với bộ lọc `loudnorm=I=-14:TP=-1.7:LRA=11,aresample=48000,alimiter=limit=0.72:level=0:latency=1,atrim=end=220.466`, mã hóa AAC 192 kb/s ở 48 kHz và dùng `-copyts -avoid_negative_ts disabled` để giữ thời điểm của hình và phụ đề.
 - Bản đã cân tiếng (`SHA-256: 18dc91fd1e2d`, 12 ký tự đầu) đo lại bằng EBU R128 ở −14,3 LUFS và −1,7 dBTP. Đã đối chiếu hash luồng hình và SRT trích xuất với bản build. Vidkit đánh dấu cue 10 và 14 vì dòng dài. File MKV và log nằm trong cloud workspace tại `/workspace/pilot01-build/`.
+
+## Tái lập bản duyệt v2.35 trên Windows (2026-12-14)
+
+- Đã dựng lại từ timeline và các lớp nguồn, qua bản nền v2.34. Bản xuất `pilot01-v235-1080p-review.mp4` lưu ngoài Git trong `Videos/AMN-15/Pilot01-v235/delivery/`. Các bước ghép lại dùng `libx264` vì máy không có NVENC. SHA-256 của bản dựng lại là `b259a0b2ee6bac89c7c69aec3e7aef27611120641d5b7bb49d9353d2270fb83a`.
+- Recipe xác nhận MP4 1920×1080, 30 fps, 23.265 frame, 775,5 s và bảy chapter. Giải mã hết file thành công, 1.551 mẫu kiểm không có khung gần đen. Tương quan thấp nhất của tám cửa sổ âm thanh với bản nền là 0.99937. QG-6 chờ Owner xem hình và nghe trên điện thoại ở tốc độ thật.
