@@ -5,7 +5,7 @@
 - **Ngôn ngữ:** Tiếng Anh (`Track EN` · `International-EN`)
 - **Ngách:** AMN-13_Vietnam-War-Vietnamese-Eyes
 - **Ngày lập:** 2026-12-14
-- **Trạng thái:** 🟡 Đồng bộ v1.2 — Sẵn sàng thu âm (`71/71` câu `0` sai lệch `AA-22` & sạch `strip_voice_tags.py`; cập nhật `47/71` câu từ `v1.1`; **chưa có tệp `.mp3` nào được tạo — chờ Owner đăng nhập ElevenLabs & duyệt `HG-2`**)
+- **Trạng thái:** 🟢 Đã gen đủ `71/71` tệp `.mp3` + `1` mẫu Audition C (`v1.2` · `0` sai lệch `AA-22` & sạch `strip_voice_tags.py`; đo thực tế **`401.36 s` @ `156.1 WPM`**; chờ Owner nghe `1x` / chọn Audition C & dựng `vidkit` Tầng 8)
 - **Phiên bản kịch bản đối chiếu:** [`05_SCRIPT.md`](05_SCRIPT.md) (`ARTIFACT_VERSION: 1.2`, `1044` từ (đếm khoảng trắng), tham chiếu trần `10:40` / `B01..B17`, dựng thật theo Natural Runtime)
 
 ---
@@ -19,7 +19,7 @@
 ### Thông số Kỹ thuật Đề xuất cho ElevenLabs (`Chuck Miller` · *Historical Aviation Adventure*):
 | Thông số | Giá trị cấu hình đề xuất | Tác dụng cảm xúc & Phong cách |
 | :--- | :--- | :--- |
-| **Định danh giọng (Voice Name / ID)** | `Chuck Miller` *(chuẩn đo tập trước `~148 WPM effective`)* | Trầm, điềm tĩnh, sáng và tò mò tự nhiên; hợp giọng phiêu lưu lịch sử hàng không của `EP-03`. |
+| **Định danh giọng (Voice Name / ID)** | `Chuck Miller - Deep, Raspy, American` (`HIGUfNOdjuWQwwapnTRW`) | Trầm, điềm tĩnh, sáng và tò mò tự nhiên; hợp giọng phiêu lưu lịch sử hàng không của `EP-03`. |
 | **Engine / Model** | **`Eleven v4`** (`§4` dùng Audio Tags allowlist hoặc gen từ chữ sạch `§3b`; không dùng `<break>` SSML) | Giữ `0` tag lạ trong bảng gốc `§3b` (`D-212`). |
 | **Speed (`WPM`)** | **`0.95 – 1.0`** (`~148 WPM` `basis=effective`, dải `130–155 WPM` tại `03_STYLE_GUIDE.md` §4.2) | Đọc rõ mã máy bay, địa danh Việt Nam và khoảng nghỉ tự nhiên. |
 | **Stability / Similarity / Style** | Stability **`0.55–0.65`** · Similarity **`0.75–0.80`** · Style **`0.10–0.20`** · Speaker Boost **`On`** | Cho phép lên xuống nhẹ ở `B02/B07/B11` và giữ sự trang nghiêm ở `B12/B16`. |
@@ -569,10 +569,11 @@
 
 | Hạng mục | Kết quả / trạng thái | Minh chứng |
 | :--- | :--- | :--- |
-| Thời lượng tính (`v1.2`) | **`423.2 s` thoại** (`1044` từ @ `148 WPM effective`, trong `519 s` cửa sổ VO; khung `10:40 / 640 s` chỉ là mốc trần tham khảo) | Đếm khoảng trắng trên `long/en/05_SCRIPT.md v1.2`; căn Natural Runtime khi dựng Tầng 8. |
+| Thời lượng tính (`v1.2`) | `423.2 s` thoại (`1044` từ @ `148 WPM effective`, trong `519 s` cửa sổ VO; `10:40` chỉ là mốc trần tham khảo) | Đếm khoảng trắng trên `long/en/05_SCRIPT.md v1.2`. |
+| Thời lượng & WPM đo thực tế | **`401.36 s` thoại thực** (`156.1 WPM` across `1,044` từ; `16/16` beat đạt `63–90%` dưới trần VO avail) | Đo `ffprobe` trọn `71` tệp [`assets/audio/`](../../assets/audio/) (`-24.3 LUFS` thô, `LRA 4.5 LU`, Flow `mKQGwuptQ8JE2THFry8e`). |
 | Đổi mới so với `v1.1` | `47/71` đơn vị đổi wording (`964` -> `1044` từ); `24/71` câu giữ nguyên nguyên văn | Đối chiếu trực tiếp `v1.1` vs `v1.2`. |
-| Tình trạng tệp `.mp3` | **`0/71` tệp đã sinh** (`assets/audio/` và `produce/` chưa có file thu — chờ phê duyệt của Owner / `HG-2` & đăng nhập ElevenLabs) | Không tốn credit khi chưa có xác nhận thu âm của Owner & `HG-2`. |
-| Nghe kiểm tra `1x` | Pending `1x` | Chờ sau khi gen audio thật (`T01..T71` + Audition C nếu Owner chọn). |
+| Tình trạng tệp `.mp3` | **`71/71` tệp đã tạo & tải về** ([`assets/audio/`](../../assets/audio/)) + mẫu Audition C `T43` (`6.00 s` vs gốc `5.52 s`) | Model `eleven_v4`, `Chuck Miller` (`HIGUfNOdjuWQwwapnTRW`), `1` take/câu theo duyệt của Owner. |
+| Nghe kiểm tra `1x` | Pending `1x` Owner ear check (đã kiểm `transcript` Audition C `T43` sạch `[chuckles]`) | Chờ Owner nghe kiểm tên riêng & chọn `[chuckles]` vs `[lightly amused]` ở `T43` trước khi đóng `timeline.json`. |
 
 ### 5b. Audition C Riêng — Thử nghiệm `[chuckles]` (Không phải bản production `§4`)
 *(Chỉ gen riêng để Owner nghe so sánh với bản `[lightly amused]` cùng wording; không đưa vào `§4` trừ khi được nghe duyệt & bổ sung allowlist):*
