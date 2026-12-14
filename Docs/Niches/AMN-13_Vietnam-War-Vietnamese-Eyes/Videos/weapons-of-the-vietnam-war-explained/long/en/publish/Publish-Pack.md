@@ -1,8 +1,8 @@
 # Publish Pack — `weapons-of-the-vietnam-war-explained` (`long/en`)
 
-**Revision:** v1.4 — Built `VP-039_en` `09:00` (`539.77 s`, `cf6614ae10a3`), `S01` uncropped `PPSh-41`, `S14` uncropped, static `S54` end screen, `3.0 s` chapter pauses · 2026-12-14
+**Revision:** v1.4 — Final Build `VP-039_en` `09:00` (`539.77 s`, `b999462d2633`) with `T15`/`T19` `[slight firmly]`, `S01`/`S14` uncropped, static `S54` end screen & `3.0 s` chapter pauses · 2026-12-14
 
-> **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Đã hoàn tất rebuild `.mkv` `539.77 s` (`09:00`) bằng `--workers 3` (`cf6614ae10a3`, `-14.8 LUFS` / `-1.5 dBTP`, `0` C2PA, `build-manifest.json` khớp 100% `timeline.json`); **nếu Owner thay 2 file thoại `T15`/`T19` (`[slight firmly]`), chỉ cần chạy `video-make --audio-only` để đóng gói lại âm thanh (hoặc `--workers 3 --scene-cache on` nếu đổi độ dài câu)**. Các nguồn/quyền dưới đây kế thừa Publish Pack Owner cung cấp, chưa được tái kiểm độc lập.
+> **Owner gate: QG-8 / HG-3 — OPEN.** Chưa đăng công khai khi chưa có duyệt tay của Owner. Bản dựng cuối `539.77 s` (`09:00`) bằng `--workers 3 --scene-cache on` (`b999462d2633`, `-14.7 LUFS` / `-1.4 dBTP`, `0` C2PA, gồm `T15`/`T19` `[slight firmly]` mới & `build-manifest.json` khớp 100% `timeline.json`) đã sẵn sàng cho bước kiểm điện thoại của Owner. Các nguồn/quyền dưới đây kế thừa Publish Pack Owner cung cấp, chưa được tái kiểm độc lập.
 
 ## 1. Tóm tắt xuất bản (`16:9` Long-form)
 
@@ -11,7 +11,7 @@
 | Kênh | Where They Stood |
 | Format | Long-form `16:9` (`1920×1080`, `30 fps`, English) |
 | Trụ cột | Pillar 01 — Military Encyclopedia · *Illustrated History* (EP-01) |
-| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`09:00` / `539.77 s`, `109.29 MiB`, `sha256_12: cf6614ae10a3`, switchable UTF-8 `.srt` track `8b737cf47cec` — *dùng `T15`/`T19` hiện có; có thể chạy `--audio-only` khi thay `T15`/`T19` `[slight firmly]`*) |
+| Tệp dựng chính | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.mkv` (`09:00` / `539.77 s`, `109.30 MiB`, `sha256_12: b999462d2633`, switchable UTF-8 `.srt` track `7dda2779e4d8`) |
 | Tệp phụ đề rời | `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt` |
 | Nhãn AI YouTube Studio | Giữ quyết định `Modified or synthetic content = Yes` của Publish Pack gốc; Owner xác nhận khi upload. |
 | Công bố trong video | Thẻ cuối (`524.8–539.8 s`, `0%` zoom), nguồn lưu trữ đầy đủ trên từng khung hình và disclosure AI trong YouTube Studio + Description (`không` gắn chữ `"Illustrative AI texture"` đè lên ảnh tư liệu thật). |

@@ -9,12 +9,12 @@
 - **Tệp phụ đề rời:** `produce/VP-039_en/build/weapons-of-the-vietnam-war-explained.srt`
 - **Ngày lập:** 2026-12-14
 - **Cổng chất lượng:** `QG-8` / 🔴 `HG-3`
-- **Trạng thái:** 🟡 Đã build sạch bản `09:00` (`cf6614ae10a3`, `0` FLAG, khớp `build-manifest.json`) — chờ Owner kiểm điện thoại & chọn cách xử lý `T15`/`T19` trước khi khóa 🔴 `HG-3`
+- **Trạng thái:** 🟡 Đã build sạch bản cuối `09:00` (`b999462d2633`, `0` FLAG, khớp `build-manifest.json`, đã gồm `T15`/`T19` `[slight firmly]` mới) — chờ Owner kiểm điện thoại & khóa 🔴 `HG-3`
 
-> **Cập nhật 2026-12-14 (v4 — Final Rebuild After S14 Fix):** Bản rebuild `--workers 3` cuối (`539.77 s` / `09:00`, `16,193` frames, `109.29 MiB`, `sha256_12: cf6614ae10a3`, `-14.8 LUFS`, `-1.5 dBTP`, `0` C2PA, `137` SRT cues `8b737cf47cec`, `build-manifest.json` đồng bộ 100%) đã hoàn tất với **`0` FLAG** sau toàn bộ các chỉnh sửa:
-> 1. Gỡ bỏ toàn bộ `11` nhãn `"Illustrative AI texture"` đè khung hình; thay `VA-28` (`Rama` nền đen) bằng `VA-51` (`Armémuseum · Public domain`) và tách nền đồng nhất `4` khẩu súng trên `PL-315` (`S14`) + `PL-370` (`S12`).
-> 2. Thêm khoảng nghỉ thoại **`>= 3.00 s` cuối mỗi chapter** (`526.0 s` $\rightarrow$ **`539.78 s` / `09:00`**), chỉnh `S01` (`VA-08` `PPSh-41`) về `zoom: 1.0 -> 1.04` hiện trọn cây súng từ `0:00` (`sheet_01.png`), chỉnh `S14` (`PL-315`) sang `dz: 0.004 / max_zoom: 1.04` hết cắt chữ ở `111–124 s` (`sheet_10.png` / `sheet_11.png`), và chỉnh `S54` (`PL-367` End Screen `524.8–539.8 s`) về **`dz: 0.0` (không zoom)** (`sheet_45.png`).
-> 3. Cập nhật `05b_VOICE_PRODUCTION.md` đổi `[firmly]` $\rightarrow$ `[slight firmly]` cho `T15` và `T19` *(bản `.mkv` `cf6614ae10a3` hiện giữ `T15`/`T19` `12/13`; khi Owner gen lại 2 MP3 mới có thể chạy `video-make --audio-only` để ghép lại mà không cần render lại hình)*.
+> **Cập nhật 2026-12-14 (v5 — Final Build With `[slight firmly]` `T15`/`T19` & `--scene-cache on`):** Bản build `--workers 3 --scene-cache on` cuối (`539.77 s` / `09:00`, `16,193` frames, `109.30 MiB`, `sha256_12: b999462d2633`, `-14.7 LUFS`, `-1.4 dBTP`, `0` C2PA, `137` SRT cues `7dda2779e4d8`, `build-manifest.json` đồng bộ 100%, và toàn bộ 63 cảnh đã nạp sẵn `build/cache/scenes/`) đã hoàn tất với **`0` FLAG** sau toàn bộ các chỉnh sửa:
+> 1. Gen lại `T15_narrator_b03_05.mp3` (`3.12 s`) và `T19_narrator_b04_02.mp3` (`2.00 s`) bằng `Eleven v4` (`Chuck Miller`, `stability: 0.60`, `similarity_boost: 0.78`) với `[slight firmly]`; kiểm đối chiếu STT (`scribe_v1`) xác nhận đọc đúng nguyên văn, không rò tag; đồng bộ mốc `T15` (`64.98 s`) / `T16` (`68.38 s`) sạch `video-timeline`.
+> 2. Gỡ bỏ toàn bộ `11` nhãn `"Illustrative AI texture"` đè khung hình; thay `VA-28` (`Rama` nền đen) bằng `VA-51` (`Armémuseum · Public domain`) và tách nền đồng nhất `4` khẩu súng trên `PL-315` (`S14`) + `PL-370` (`S12`).
+> 3. Thêm khoảng nghỉ thoại **`>= 3.00 s` cuối mỗi chapter** (`526.0 s` $\rightarrow$ **`539.78 s` / `09:00`**), chỉnh `S01` (`VA-08` `PPSh-41`) về `zoom: 1.0 -> 1.04` hiện trọn cây súng từ `0:00` (`sheet_01.png`), chỉnh `S14` (`PL-315`) sang `dz: 0.004 / max_zoom: 1.04` hết cắt chữ ở `111–124 s` (`sheet_10.png` / `sheet_11.png`), và chỉnh `S54` (`PL-367` End Screen `524.8–539.8 s`) về **`dz: 0.0` (không zoom)** (`sheet_45.png`).
 
 ---
 
@@ -23,13 +23,13 @@
 | Hạng mục | Tiêu chuẩn | Đo thực tế trên `.mkv` cuối | Trạng thái |
 | :--- | :--- | :--- | :---: |
 | **Container & Stream Video** | Matroska (`.mkv`), `H.264 High`, `yuv420p`, `1920×1080`, `30 fps` CFR | `matroska,webm`; `h264 High` (`h264_qsv`), `yuv420p`, `1920×1080`, `r=30/1 avg=30/1`, `default=1 forced=0`, `1.70 Mbit/s` | 🟢 PASS |
-| **Kích thước & Chính sách Git (`D-028`)** | Tệp master `.mkv` đặt ngoài Git (`build/` gitignored); tài sản commit `< 50 MiB` | `114,603,013 B` (`109.29 MiB`), `sha256_12: cf6614ae10a3`, không commit vào git | 🟢 PASS |
-| **Thời lượng** | Khớp cấu trúc `09:00` (`539.78 s`) | `539.766 s` (`16,193` frames, `--workers 3`) | 🟢 PASS |
-| **Audio Mix & Độ lớn** | `-14 ± 1.0 LUFS`, True Peak `<= -1.0 dBTP`, `AAC-LC 48 kHz stereo` | Integrated **`-14.8 LUFS`**, True Peak **`-1.5 dBTP`**, `LRA 6.8 LU`, silence `none` | 🟢 PASS |
+| **Kích thước & Chính sách Git (`D-028`)** | Tệp master `.mkv` đặt ngoài Git (`build/` gitignored); tài sản commit `< 50 MiB` | `114,605,542 B` (`109.30 MiB`), `sha256_12: b999462d2633`, không commit vào git | 🟢 PASS |
+| **Thời lượng** | Khớp cấu trúc `09:00` (`539.78 s`) | `539.766 s` (`16,193` frames, `--workers 3 --scene-cache on`) | 🟢 PASS |
+| **Audio Mix & Độ lớn** | `-14 ± 1.0 LUFS`, True Peak `<= -1.0 dBTP`, `AAC-LC 48 kHz stereo` | Integrated **`-14.7 LUFS`**, True Peak **`-1.4 dBTP`**, `LRA 6.8 LU`, silence `none` | 🟢 PASS |
 | **Lời nói đầu & Khoảng lặng** | Lời mở `<= 0.5 s`; không lặng `>= 0.8 s` bất thường giữa thoại | `AU-5: 0.00 s` (`T01` mở `0.40 s`); `AU-4: none` | 🟢 PASS |
 | **Khung đen & Nhấp nháy** | Không black frames `>= 0.1 s`; sàng lọc luma không quá 3 nhịp đảo/giây | `VI-1: none`; `VI-3: frames=16193 swings=59 windows=none` | 🟢 PASS |
 | **Kiểm chuyển động (`VI-2`, `MO-10`)** | Xác minh các đoạn tĩnh nhỏ không phải khung chết | `MO-0: 16193 frames`; `MO-8: 58 cuts, min 0.5 s, median 9.0 s`; `MO-10: 384 s, 13 s`; `S54` giữ tĩnh `0%` zoom | 🟢 REVIEWED |
-| **Phụ đề `.srt` đóng gói (`D-185`)** | 1 track `subrip eng default=1 forced=0`, không burn-in đè hình; `<= 20 cps`, `<= 2` dòng | `DL-1..3 PASS`: `subrip eng default=1 forced=0`, **`137/137` cues** khớp tệp rời `sha256_12: 8b737cf47cec`, `over=none (<= 20 cps)`, `lines>2=none`, `short=none`, `overlap=none`, `TX-4: 535.5 vs 539.8 s` | 🟢 PASS |
+| **Phụ đề `.srt` đóng gói (`D-185`)** | 1 track `subrip eng default=1 forced=0`, không burn-in đè hình; `<= 20 cps`, `<= 2` dòng | `DL-1..3 PASS`: `subrip eng default=1 forced=0`, **`137/137` cues** khớp tệp rời `sha256_12: 7dda2779e4d8`, `over=none (<= 20 cps)`, `lines>2=none`, `short=none`, `overlap=none`, `TX-4: 535.5 vs 539.8 s` | 🟢 PASS |
 | **Siêu dữ liệu C2PA (`CH-9`)** | `0` chữ ký `c2pa` / `jumbf` rò rỉ trong tệp đầu ra | Quét nhị phân trực tiếp trên `.mkv`: `c2pa_count = 0` | 🟢 PASS |
 | **Môi trường Dựng (`video-doctor`)** | Ghi nhận trung thực trạng thái toolchain | `ENV-1..11` đều `PASS`, riêng `ENV-3 FLAG Pillow raqm: missing` trên Windows (`11 checks: 1 to fix` — chỉ ảnh hưởng dấu tiếng Việt trong golden tests; bản `EN` này không bị lệch dấu, cần xử lý trước bản `VI`) | 🟡 NOTED |
 
@@ -72,10 +72,10 @@
 
 ## 5. Rà soát Cổng `QG-8` & Phê duyệt Xuất bản (`🔴 HG-3`)
 
-- [x] `[QG8-CRIT-1]` — Tệp `.mkv` & `.srt` `09:00` (`539.77 s`, `cf6614ae10a3`) đạt chuẩn `Profile B: Long 16:9` (`D-185`, `1920×1080`, `30 fps`, khớp `build-manifest.json`).
-- [x] `[QG8-CRIT-2]` — Âm thanh `.mkv` đạt `-14.8 LUFS` / `-1.5 dBTP`, `AU-4: none`, `16,193` frames `0` FLAG.
-- [x] `[QG8-CRIT-3]` — Phụ đề `.srt` `137/137` cue (`8b737cf47cec`) khớp `05_SCRIPT.md v1.3`, `over=none`, `lines>2=none`.
-- [x] `[QG8-CRIT-4]` — Đã kiểm `sheet_01/07/08/10/11/14/16/18/24/35/45` trên bản render `cf6614ae10a3` (gồm `S01` trọn súng, `S12` `VA-51`, `S14` trọn bảng 4 súng đến `124 s`, `S54` `0%` zoom). *(Còn bước thay `T15`/`T19` `[slight firmly]` nếu Owner muốn cập nhật lời đọc trước khi xuất bản.)*
+- [x] `[QG8-CRIT-1]` — Tệp `.mkv` & `.srt` `09:00` (`539.77 s`, `b999462d2633`) đạt chuẩn `Profile B: Long 16:9` (`D-185`, `1920×1080`, `30 fps`, khớp `build-manifest.json`).
+- [x] `[QG8-CRIT-2]` — Âm thanh `.mkv` đạt `-14.7 LUFS` / `-1.4 dBTP`, `AU-4: none`, `16,193` frames `0` FLAG (đã tích hợp `T15`/`T19` `[slight firmly]`).
+- [x] `[QG8-CRIT-3]` — Phụ đề `.srt` `137/137` cue (`7dda2779e4d8`) khớp `05_SCRIPT.md v1.3`, `over=none`, `lines>2=none`.
+- [x] `[QG8-CRIT-4]` — Đã kiểm `sheet_01/07/08/10/11/14/16/18/24/35/45` (`S01` trọn súng, `S12` `VA-51`, `S14` trọn bảng 4 súng đến `124 s`, `S54` `0%` zoom) và xuất mới đủ `45/45` contact sheets trên bản `b999462d2633`.
 - [x] `[QG8-CRIT-5]` — `0` C2PA tag, công bố AI đầy đủ trên End Screen và `Publish-Pack.md` (`đã` gỡ nhãn `Illustrative AI texture` đè khung hình).
 - [x] `[QG8-CRIT-6]` — Gói `Publish-Pack.md` + `3` thumbnail `photo-set/` hoàn chỉnh, sạch mã nội bộ.
 - [x] `[QG8-CRIT-7]` — Bản `.mkv` giữ ở `produce/VP-039_en/build/` (gitignored theo `D-028`), không commit file `> 50 MiB`.
@@ -90,5 +90,5 @@ OWNER_HG3_BLOCK:
   date: null
   selected_thumbnail: Concept A (thumbnail_1.jpg) - pending owner confirmation
   phone_check_verified: false
-  notes: "Built 539.77s MKV (cf6614ae10a3, 0 FLAG, manifest synced with timeline.json after S14 fix). Ready for Owner phone check; if Owner drops T15/T19 [slight firmly] MP3s, run --audio-only to remux."
+  notes: "Built final 539.77s MKV (b999462d2633, 0 FLAG) with regenerated T15/T19 [slight firmly], S01/S14 uncropped, static S54, 3s chapter pauses & populated scene cache. Ready for Owner phone check & HG-3 approval."
 ```
