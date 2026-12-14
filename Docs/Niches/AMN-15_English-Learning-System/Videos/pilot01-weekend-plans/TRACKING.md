@@ -25,7 +25,7 @@
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Bản ngắn EN (`short/en`)** | 🟢 PASS (HG-1 2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟢 PASS (2026-12-03) | 🟡 REVISE (`v2.0` 2026-12-03: đóng `ERR-S02..03`, còn `ERR-S01` `VA-04`) | ⚪ Pending | ⚪ Pending | ⚪ Pending |
 | **Bản ngắn VI (`short/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
-| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 + Addendum 2026-12-03) | 🟡 `v1.2` (`4` Phases, chờ Owner chốt) | 🟡 `v2.1` (`VO-L01..04` đã đủ `83.98s`) | 🟡 [v2.5](long/06_VISUAL_STORYBOARD.md), chờ bản thử có tiếng | ⚪ Chờ review bản dựng mới | ⚪ Pending | 🟡 V2 (218.80 s) làm mốc; chuẩn bị dựng opening | ⚪ Pending |
+| **Bản dài EN (`long/en`)** | 🟢 PASS (HG-1 + Addendum 2026-12-03) | 🟡 `v1.2` (`4` Phases, chờ đồng bộ `7` chương) | 🟡 `v2.3` (cần đồng bộ `v2.37`) | 🟡 [v2.24](long/06_VISUAL_STORYBOARD.md), đã dựng `v2.37` (`775,5 s`) | 🟡 REVISE (`v3.0` 2026-12-14 trên `v2.37`: âm thanh sạch `100%`, còn `ERR-L01` doc-sync & `ERR-L04` đồng bộ `04–06b`) | ⚪ Pending | 🟡 `v2.37` (`12:55,5`, `d5ea61181eb2`) | ⚪ Pending |
 | **Bản dài VI (`long/vi`)** | ⚪ N/A (No VI Narration) | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A | ⚪ N/A |
 
 ---

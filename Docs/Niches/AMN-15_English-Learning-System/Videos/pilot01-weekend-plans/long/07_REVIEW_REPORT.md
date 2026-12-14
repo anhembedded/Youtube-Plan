@@ -3,15 +3,15 @@
 <!-- SCHEMA: REVIEW_REPORT_V3 -->
 <!-- REQUIRED: VIDEO_TITLE, VIDEO_SLUG, FORMAT, NICHE_NAME, DATE, STATUS, HG2_APPROVAL -->
 - **Video:** When Weekend Plans Fall Through (`pilot01-weekend-plans`)
-- **Định dạng:** Bản dài 16:9 (`~220s = 3m40s`)
-- **Hồ sơ Phản biện (`ACTIVE_REVIEW_PROFILE`):** `Profile B: Long 16:9` (đối chiếu `01 v1.0`, `02 v1.0`, `03 v1.0 + Addendum HG-1`, `04 v1.1`, `Channel/README.md` `CH-1..CH-6`, `AX-1..AX-7`, `Series-28-Day-Evaluation.md`, `Zodiac-Universe_Character-Bible.md`, `Comic-Visual-Language-System_CVLS.md`).
-- **Giai đoạn Kiểm định (`RULE-07-IDEA-LEVEL`):** `Idea Stage` — bộ ảnh `Master Frames MF-01..MF-10` chưa sinh (`chờ ảnh Owner`) và tệp giọng ElevenLabs chưa tạo (`chờ giọng`). Mọi thông số phụ thuộc tệp giọng/khung hình thật được ghi `chờ giọng` / `chờ ảnh Owner` / `chờ dựng`, không bịa đặt kết quả soi ảnh hay WPM thực tế.
-- **Tính độc lập ngữ cảnh (`RULE-07-INDEPENDENCE`):** Phiên phản biện chạy trong subagent riêng biệt, độc lập về ngữ cảnh với phiên soạn thảo `01–06b` (độc lập về ngữ cảnh, **không** độc lập về model). Không chỉnh sửa bất kỳ tệp `01–06b` nào trong quá trình kiểm định.
+- **Định dạng:** Bản dài 16:9 (`1920×1080 @ 30 fps`, `775.50 s = 12:55,5`, `7` chapters theo `CH-7`)
+- **Hồ sơ Phản biện (`ACTIVE_REVIEW_PROFILE`):** `Profile B: Long 16:9` (đối chiếu `01 v1.1`, `02 v1.0`, `03 v1.0 + Addendum HG-1`, `04 v1.4`, `05 v2.3`, `05b v2.23/v2.32`, `06 v2.24`, `06b v2.4`, `Channel/README.md` `CH-1..CH-10`, `AX-1..AX-7`, và bản dựng duyệt `pilot01-v237-1080p-review.mp4`).
+- **Giai đoạn Kiểm định (`RULE-07-IDEA-LEVEL`):** `Hybrid (Idea Stage Package + v2.37 Moving Preview MP4)` — đã có bản dựng duyệt `v2.37` (`SHA-256: d5ea61181eb24e4e198731a158f48156e9fc85c92bd561047a6943765ef27a61`, `23.265` frames, `7` chapters, `-16.3 LUFS`, `-1.9 dBFS`) kèm [trang review 30 khung hình](../owner-review/qg7-v237/review.html) và [contact sheet](../owner-review/qg7-v237/contact-sheet-v237.jpg).
+- **Tính độc lập ngữ cảnh (`RULE-07-INDEPENDENCE`):** Phiên phản biện 5 vai chạy trong subagent riêng biệt (`research`), độc lập về ngữ cảnh với phiên soạn thảo và phiên đối chiếu âm thanh (độc lập về ngữ cảnh, **không** độc lập về model). Không chỉnh sửa bất kỳ tệp `01–06b` nào trong quá trình kiểm định.
 - **Ngách:** AMN-15_English-Learning-System
-- **Ngày lập:** 2026-12-03
-- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 2.0` · `UPSTREAM_VERSIONS: 01 v1.0, 02 v1.0, 03 v1.0 + Addendum (HG-1), 04 v1.1, 05 v2.0, 05b v2.0, 06 v2.0, 06b v2.0` · `LAST_VALIDATED: 2026-12-03`
-- **Cổng chất lượng:** `QG-7` (tái kiểm định sau backtrack `04 v1.1`, trước khi trình 🔴 **HUMAN GATE 2**)
-- **Kết luận:** 🟡 REVISE *(đã đóng `ERR-L02`, `ERR-L03`; còn duy nhất `ERR-L01` mức `Major` về khóa tệp `VA-04` SFX/BGM `CC0` trước `HG-2`)*
+- **Ngày lập:** 2026-12-14
+- **Quản lý phiên bản (`Versioning`):** `ARTIFACT_VERSION: 3.0` · `UPSTREAM_VERSIONS: 01 v1.1, 02 v1.0, 03 v1.0 + HG-1, 04 v1.4, 05 v2.3, 05b v2.23/v2.32, 06 v2.24, 06b v2.4, v2.37 MP4` · `LAST_VALIDATED: 2026-12-14`
+- **Cổng chất lượng:** `QG-7` (tái kiểm định trên `v2.37` theo chỉ đạo Owner `"OK ruif, ra tiền kì đi."`, trước khi trình 🔴 **HUMAN GATE 2**)
+- **Kết luận:** 🟡 REVISE *(đã xác minh `100%` tệp âm thanh thực dùng trong `v2.37` là ElevenLabs tự tạo/kho dự án sạch bản quyền, nhưng còn `2` lỗi `Major` về đồng bộ hồ sơ: `ERR-L01` doc-sync `02`/`06b`/`asset-register` & `ERR-L04` đồng bộ `04–06` theo bản `7` chương `775,5 s` của `v2.37`; kèm `2` lỗi `Minor`: `ERR-L05`, `ERR-L06`)*
 
 ---
 
@@ -19,94 +19,88 @@
 
 | Công cụ / Hạng mục kiểm cơ học | Kết quả chạy thực tế | Bằng chứng / Ghi chú xử lý |
 | :--- | :---: | :--- |
-| `check_narration.py` (`long/en/05_SCRIPT.md`, `122` câu) | `6 REVIEW` / `5 PASS` (đã giải trình) | `NR-1` (`-…` x3) & `NR-8` (`- visual` x8, `- audio` x8, `- hội` x8, `gemma jessica` x10, `cap mark` x7) phát sinh do định dạng đầu dòng markdown và tên nhân vật, không phải lời thoại lặp — **JUSTIFIED**. `NR-2` (câu `<= 5` từ) do tiêu đề/nhãn và câu đáp sitcom tự nhiên (*"Huh?"*, *"A text?"*) — **JUSTIFIED** (`CH-6`). `NR-5` (`10` câu `27–64` từ) & `NR-11` (`M x4`, `L x4`) rơi vào các dòng mô tả `- **Visual:**` / `- **Audio:**` và dòng kèm `[tag]`/`[F-0x]`; câu thoại nói thực tế dài `3–16` từ, phù hợp `A2→B1` (`chờ giọng`). `NR-7` (`12` câu hỏi): tự nhiên trong hội thoại 2 người + câu hỏi `POV` (`"What would you say?"`). |
-| `strip_voice_tags.py --check` (`long/en/05_SCRIPT.md`) | `removed 0 tag(s)` (exit `0`) | Kịch bản `05 v2.0` dùng đúng cú pháp `[tag cảm xúc]` cho ElevenLabs Text-to-Dialogue, tên giọng đặt ngoài khung ở `05b`. |
-| `craft_signals.py` (`--format long --lang en`) | Exit `1`: `no shot rows in .../long` | `06_VISUAL_STORYBOARD.md v2.0` đã bổ sung đủ `Shot ID` (`S01..S10`), `Beat & Window`, và `VA-02 / T5`; script `craft_signals.py` báo `no shot rows` do cú pháp backtick/tiêu đề cột. Đã thực hiện kiểm định thủ công `M-1..M-6` bên dưới. |
-| `check_stock.py` & Khung xem trước `preview/Sxx_preview.jpg` | `chờ ảnh Owner` (`0` ảnh `MF-01..MF-10` đã sinh) | Theo `[RULE-07-IDEA-LEVEL]`, chưa thể kiểm định `F-1..F-4` trên ảnh thật (`chờ ảnh Owner`); chỉ kiểm tra prompt, `Ref:` và cấu trúc `S01..S10`. |
+| `check_narration.py` (`long/en/05_SCRIPT.md`, `251` câu) | `7 REVIEW` / `4 PASS` (`NR-3, 6, 9, 10`) | `NR-1`, `NR-8` phát sinh do đầu dòng markdown (`- **Visual:**`, `- **Audio:**`, `gemma jessica`, `cap mark`). `NR-2` do câu thoại sitcom ngắn (`"Huh?"`, `"A text?"`, `"See you."`) — **JUSTIFIED** (`CH-6`). `NR-4`, `NR-5`, `NR-7`, `NR-11` rơi vào dòng mô tả visual/audio và câu hỏi tự nhiên (`20` câu). |
+| `strip_voice_tags.py --check` (`long/en/05_SCRIPT.md`) | `removed 0 tag(s)` (exit `0`) | Kịch bản `05 v2.3` dùng đúng cú pháp `[tag cảm xúc]` cho ElevenLabs. |
+| `check_stock.py` (`--format long --lang en`) | `12 codes, 0 missing` (exit `0`) | Khớp `BGM-01`, `FX-14`, `SFX-01..07`, `SFX-25`, `SFX-28`, `SFX-47`. |
+| `craft_signals.py` (`--format long --lang en`) | `no shot rows in .../long` | `06_VISUAL_STORYBOARD.md` viết theo mục văn xuôi `§5.2` thay vì bảng shot 10 cột; đã thực hiện kiểm thủ công `M-1..M-6` & soi khung `F-1..F-4` trên `30` khung trích từ `v2.37` (`ERR-L06`). |
+| Kiểm định tệp `v2.37` (`ffprobe` + `ebur128` + `sha256`) | `PASS` (kỹ thuật) | `pilot01-v237-1080p-review.mp4` (`433.092.527 B`), SHA-256 `d5ea61181eb24e4e198731a158f48156e9fc85c92bd561047a6943765ef27a61`, `1920×1080 @ 30 fps`, `23.265` frames, `775,50 s` (`12:55,5`), `7` chapters, Integrated `-16,3 LUFS`, `LRA 9,3 LU`, True Peak `-1,9 dBFS`. |
+| Trang review & Khung từng shot (`v2.37`) | `30/30` khung + HTML | [Trang review HTML](../owner-review/qg7-v237/review.html) và [contact-sheet-v237.jpg](../owner-review/qg7-v237/contact-sheet-v237.jpg) trích trực tiếp từ `v2.37` MP4. |
 
 ---
 
 ## 1. Đánh giá từ 5 Vai Phản biện Độc lập (`RULE-07-NO-RUBBER-STAMP`)
 
 ### Vai 1: Thẩm tra viên Dữ kiện, Sự thật & Quy gán Văn nói (Fact, Evidence & Spoken Attribution Auditor)
-- **Đối chiếu `05 v2.0` & `06 v2.0` với `02_SOURCE_DOSSIER.md` (`F/I/H/U`):**
-  - Toàn bộ `5/5` cụm mục tiêu (`CK-01..CK-05`) được gắn nhãn khớp 100% với `02_SOURCE_DOSSIER.md` (`SRC-556` *Cambridge Dictionary*): `F-03` (*Something came up* — `B01`, `B02`, `B08`), `F-01` & `I-01` (*Can we take a rain check?* — `B02`, `B08`), `F-04` (*I ended up...* — `B04`, `B06`), `F-05` (*It was pretty chill.* — `B04`), `F-02` (*Let's play it by ear.* — `B05`, `B07`), `U-01` (khoảng trống thực nghiệm `A38` tại pha `Transfer` — `B08`).
-  - Không thổi phồng độ chắc chắn, không có lỗi `RED-03` (`Gemma` & `Cap` là nhân vật hư cấu trong `Character Bible`).
-- **Kiểm tra `No Vietnamese Narration` (`CH-2`):** `0` lời dẫn tiếng Việt trong `long/en/05_SCRIPT.md` và `05b_VOICE_PRODUCTION.md` (`100%` tiếng Anh tự nhiên).
+- **Đối chiếu `02_SOURCE_DOSSIER.md` (`F/I/H/U`):** Toàn bộ `5/5` cụm mục tiêu (`CK-01` *I ended up...* [`F-04`], `CK-02` *It was pretty chill.* [`F-05`], `CK-03` *Something came up.* [`F-03`], `CK-04` *Can we take a rain check?* [`F-01`, `I-01`], `CK-05` *Let's play it by ear.* [`F-02`]) truy vết chính xác tới `SRC-556` (*Cambridge Dictionary*). Khoảng trống `U-01` (`A38` hiệu quả hiểu trên người học thật) giữ nguyên trạng thái chưa kiểm chứng tới `EPIC-038C`.
+- **Red Lines & Ngôn ngữ (`[RED-03]`, `CH-2`):** `0` lỗi `[RED-03]` (`Gemma` & `Cap` là nhân vật hư cấu `CH-9`); `0` lời dẫn tiếng Việt (`CH-2` giữ nguyên `100%`).
+- **Mandatory Counter-Evidence (`01` §5, `SF-02`):** Nghĩa *rain check* được khóa bằng lịch nhảy `Fri 6:00 PM → Sat 10:00 AM` và **không có mưa ở `B02`**.
 
 ### Vai 2: Nhà phê bình Giữ chân, Tự sự & Văn nói cho Tai nghe (Retention, Narrative & Ear-Readiness Critic)
-- **Độ khớp `04 v1.1` (Phương án B — `8` beats, `~220s`):**
-  - `SEQ-01` (`B01–B02`, `0:00–0:35`) mở thẳng vào `17:55` thứ Sáu (`AX-1`), khớp **Phương án A** (`When Weekend Plans Fall Through`), xử lý `Mandatory Counter-Evidence` (`SF-02`) bằng lịch nhảy `Fri 6:00 PM → Sat 10:00 AM` và **không có mưa ở `B02`**.
-  - `SEQ-02` (`B03–B04`, `0:35–1:20`) có *match cut* đồ đi chơi → đồ ngủ ăn mì trong mưa (`B03`) và gặp lại tại *The Corner Café* (`B04`).
-  - `SEQ-03` (`B05–B06`, `1:20–2:45`) triển khai đúng tình tiết mới của `04 v1.1`: lịch trình dài → `1.0s` *deadpan* → triển lãm `CLOSED FOR MAINTENANCE` → khám phá chợ nghệ thuật ngoài trời (`Selective Reinforcement` tự nhiên `CK-01` ở `B06`, không nhồi cả 5 cụm).
-  - `SEQ-04` (`B07`, `2:45–3:05`) là *callback* `CK-05` (*"No schedule. Let's play it by ear."*) bằng hành động cất điện thoại, không lời giảng đạo đức.
-  - `PHASE-05` (`B08`, `3:05–3:40`) tách rõ lời mời của `Gemma (Jessica)` → **`7.0s`** im lặng chờ *Free Response* → câu đáp mẫu của `Cap (Mark)`.
-- **Kiểm tra `05b_VOICE_PRODUCTION.md` (`AA-22`, `AA-23`):**
-  - Đối chiếu từng dòng giữa `05_SCRIPT.md v2.0` và `05b_VOICE_PRODUCTION.md`: **khớp 100% nguyên văn** (`AA-22 PASS`).
-  - Tổng lời thoại `205` từ nói nằm gọn trong trần `293w` và sát dự toán `203w` của `04 v1.1` (`AA-23 PASS`; WPM thật `chờ giọng`).
+- **Đánh giá cấu trúc `v2.37`:** Bản `v2.37` thực thi đầy đủ kiến trúc `7` chương của `CH-7` (*Comic Experience* `0:00–3:46,5` → *The Corner Notebook* `3:46,5–6:21,5` → *Comic Recall* `6:21,5–7:35,8` → *Your Turn* `7:35,8–8:05,1` → *Story Replay* `8:05,1–12:01,1` → *Your Takeaways* `12:01,1–12:31,3` → *Gemma's Signature Outro* `12:31,3–12:55,5`), bỏ *Listen Again* (`ORI-02/03`) để dùng *Story Replay* (`REPLAY-01`).
+- **Lệch hồ sơ tiền kỳ (`ERR-L04` — Major):** `03_DIRECTOR_BLUEPRINT.md` (`~4–5 phút`, `24 fps`), `04_STORY_ARCHITECTURE.md v1.4` (`4 Phases ~150s / 220s`), `05_SCRIPT.md v2.3` (`~220s`), và `05b_VOICE_PRODUCTION.md` (có ký tự `d` thừa dòng 306, chưa ghi `3` take B của Cap ở `v2.37`: `your-usual-B.mp3`, `end-up-B.mp3`, `see-you-B.mp3`) chưa được đồng bộ với bản `7` chương `775,5 s` thực tế của `v2.37`.
 
 ### Vai 3: Người bảo vệ Tầm nhìn Đạo diễn & Bản đồ Khoảng lặng (Director Vision & Silence Guardian)
-- **Độ khớp `03_DIRECTOR_BLUEPRINT.md` (`HG-1` + Addendum `04 v1.1`):**
-  - Đủ `3` điểm *Silence Map* trong `05 v2.0`, `05b` và `06b v2.0`: `0.6s` (`0:12.0–0:12.6`, `B02`), `1.0s` *deadpan* (`1:29.0–1:30.0`, `B05`), và `7.0s` *Free Response* (`3:12.0–3:19.0`, `B08`).
-  - **Xác minh `ERR-L03` (`🟢 Đã sửa`):** `B08` (`POV`) đã giao câu đáp mẫu cho giọng `Cap (Mark)` để tách biệt với `Gemma (Jessica)`, đồng thời `MF-10` (`S10`) ghi rõ nhãn `"One natural reply:"` / `"sample Cap reply bubble"` trên khung cảnh văn phòng `POV`.
-- **Kiểm tra Thủ công Ngôn ngữ Điện ảnh (`M-1..M-6`):**
-  - `M-1` (Motif xuyên suốt): Motif điện thoại/lịch trình xuyên suốt từ `B01–B02` (tin nhắn + lịch nhảy) → `B05` (danh sách dài) → `B07` (cất điện thoại vào túi, *callback* chuyển biến tâm lý của `Gemma`).
-  - `M-2` (Cắt cảnh & bố cục): `S01..S10` khớp chặt `B01..B08` (`12s + 23s + 20s + 25s + 35s + 50s + 20s + 35s = 220s`), kết hợp `DiagonalSplitLayer`, `DeadpanHoldLayer`, `MasterFrameMotionLayer`.
-  - `M-3` (Nối nhịp âm–hình): `06b v2.0` nối cảnh bằng Foley đặc trưng từng không gian (khóa cửa/tin nhắn → mưa `B03` → quán café `B04–B05` → phố/chợ `B06–B07` → gõ cửa văn phòng `B08`).
-  - `M-4` (Mở – Đỉnh – Kết): Mở trực tiếp `17:55` (`S01`), nút thắt thứ hai ở `S07–S08` (triển lãm đóng cửa → chợ nghệ thuật), kết truyện ấm áp ở `S09` trước khi sang `POV` `S10`.
-  - `M-5` (Hiểu `S01` không cần tiếng): `S01` cho thấy `Gemma` ăn mặc rực rỡ, cầm túi xách và nhìn đồng hồ `17:55` — đủ hiểu tâm trạng háo hức sắp đi chơi không cần lời thoại.
-  - `M-6` (Ánh sáng & bảng màu): Tách rõ ánh đèn ấm trong nhà / màn hình lỗi lạnh (`B01–B02`), mưa tối ấm (`B03`), và nắng sáng café/phố chợ (`B04–B07`).
+- **Thực thi tầm nhìn trên `v2.37`:** Giữ trọn `ZUP-01` *Tactile Ink & Print* (`BP-14`), micro-story `S04` `6` beat (gag đồ ngủ + búi tóc tiệc ở `S10_064_s04-laugh`), `1.0s` deadpan pause (`B05`), `7.0s` POV Free Response (`B08`), `Cap` B-take tự nhiên hơn ở `5` vị trí (`01:26,4`, `01:27,8`, `09:41,0`, `09:42,5`, `12:46,5` theo `voice-mix.json`), và mức âm thanh sạch (`-16,3 LUFS`, `-1,9 dBFS`). Kiểm tra nghe `1×` trên điện thoại của Owner vẫn đang chờ (`cap-voice-v237/README.md`).
+- **Kiểm thủ công (`M-1..M-6`):** Đạt qua `S01`–`S30` trên `contact-sheet-v237.jpg` (motif đồng hồ/điện thoại xuyên suốt `M-1`, tách rõ không gian đêm/mưa/café/chợ `M-6`, `Story Replay` sạch speech bubble `S25`–`S26`).
 
 ### Vai 4: Kỹ sư Khả thi Sản xuất, Khung hình & Xem Tắt tiếng (Production Viability, Frame & Mute-Comprehension Engineer)
-- **Xác minh `ERR-L02` (`🟢 Đã sửa`):** `06_VISUAL_STORYBOARD.md v2.0` đã có đủ `Shot ID` (`S01..S10`), `Beat & Window` cộng khớp `220s`, cột `Nguồn (VA / T5)` (`MF-01..MF-10`, `VA-02`, `T5`), và toàn bộ `10/10` *Master Frame* đều gắn `Ref:` từ `samples/` (`chr-01_gemma-dossier.jpg`, `chr-02_cap-dossier.jpg`, `ref-09_corner-cafe-morning-open.jpg`) kèm khóa người lớn `adult woman / adult man` (`R-47`).
-- **Kiểm tra khung hình `MF-01..MF-10`:** Hiện ở `Idea Stage` — `chờ ảnh Owner` sinh theo prompt `06 v2.0`; kiểm định `F-1..F-4` thực hiện ở Tầng 8 (`chờ dựng`).
-- **Hạng mục `chờ giọng` / `chờ dựng`:** Đo WPM thật của `Jessica` & `Mark`, kiểm tra `0.6s / 1.0s / 7.0s` trên timeline, tọa độ `VectorSpeechBubbleLayer` và `Motion Budget`.
+- **Soi khung hình `F-1..F-4` trên `30` khung `v2.37`:**
+  - `S06_035_cap-python.jpg` & `S25_530_replay-python.jpg` (lỗi Python `v2.36` ở `00:35,8` và `08:50,4`): chữ `process_data.py` / `TypeError: expected str, got None` sắc nét, mắt đi thẳng vào màn hình và tay/điện thoại Cap.
+  - `S16_142_gallery-closed.jpg`, `S19_230_notebook-open.jpg`, `S20_290_notebook-n3.jpg`, `S28_756_outro-booklet.jpg`: tương phản cao, đọc tốt ở cỡ điện thoại, không đè chữ.
+  - **Phát hiện cắt mép (`ERR-L05` — Minor, `F-3`):** Tại `S27_725_takeaways.jpg` (`TPL-06`), tiêu đề `"5 Things to Remember"` bị chạm và cắt nhẹ phần mép trên khung hình `1920×1080`.
 
 ### Vai 5: Chuyên viên Chính sách Nền tảng, Bản quyền & Chống Slideshow (Platform Policy, Rights & Anti-Slideshow Specialist)
-- **Phân loại `T1–T8` & Pháp lý Bản quyền:**
-  - `VA-01`, `VA-02` (`T5`) và `VA-03` (`T4`) đều `🟢 CLEARED` (`100%` tự tạo `C1`, `0` tư liệu bên thứ ba, `0` `T7`).
-  - **LỖI CHẶN CỔNG VẪN MỞ (`ERR-L01` — Major):** Dù `long/06b_AUDIO_DESIGN.md` đã nâng cấp lên `v2.0` khớp `8` beats (`SFX-01..SFX-07`, `BGM-01`), toàn bộ các mục này vẫn ở trạng thái `⚪ Cần tải & ghi URL` và `02_SOURCE_DOSSIER.md` (`VA-04`) vẫn ở `🔴 UNVERIFIED`. Theo phán quyết `QG-2` và `[RULE-07-RED-LINES]`, **CẤM qua `HG-2` khi chưa khóa tệp SFX/BGM `CC0` kèm URL, tên tác giả và giấy phép xác thực**.
-- **Minh bạch AI & Anti-Slideshow (`CH-4`, `CH-5`):** Có khai báo `"Narration: AI voice"` (`05b` §1), dùng `Master-Frame-First` + tách lớp `2.5D` (`D-207`), tuân thủ `LINT-COMIC-SPLIT-ATTENTION`.
+- **Đối chiếu âm thanh thực dùng trong `v2.37` (`ERR-L01`):**
+  - **Kết quả xác minh vật lý & bản quyền (`🟢 100% SẠCH BẢN QUYỀN TRONG THỰC TẾ`):** Toàn bộ tệp âm thanh phi thoại dùng trong chuỗi dựng `v2.37` đều tồn tại trên đĩa và có nguồn gốc **Owner tự tạo qua ElevenLabs** (`D-039`, `D-100`, `D-006`) hoặc **kho dùng chung dự án (`Docs/Resources/Audio/SFX/`)**, `0` tệp Freesound/bên thứ ba chưa xác minh:
+    - `SFX-01..07` (`assets/audio/sfx/`): Owner gen ElevenLabs (`06b` §1 `🟢 CLEARED`).
+    - `SFX-02/25/28/47` (`Docs/Resources/Audio/SFX/`): Kho dùng chung ElevenLabs (`Docs/Resources/Audio/SFX/README.md`). *(Lưu ý nhỏ `ERR-L06`: mã `SFX-02` trùng giữa `SFX-02_phone-ping.mp3` cục bộ và `SFX-02_chime-spotlight.mp3` kho chung.)*
+    - `BGM-01`, `AUD-END`, `VA-763` (`assets/audio/music/`): Owner ElevenLabs Music (`06b` §1, `asset-register-long-en.md` `VA-18..19`, `VA-763`).
+    - `VA-122/123/126`, `VA-317..321`, `VA-760..762/766`, và nhóm `opening-bathroom-door/city-atmosphere/hanger-lift/lipstick-bag/perfume-first/perfume-second/star-tap` (`assets/audio/sfx/`): Đều đã có tệp vật lý và hồ sơ ElevenLabs trong `asset-register-long-en.md` và/hoặc `VP-026_opening-directors-cut/asset-register.md` (`VA-119..121`, `VA-124..125`, `VA-127..128`).
+  - **Khoảng trống đồng bộ hồ sơ (`ERR-L01` — Major doc-sync):** `02_SOURCE_DOSSIER.md` (`§0`, `§1 SRC-557`, `§4 [QG2-CRIT-5]`) vẫn ghi `VA-04 🔴 UNVERIFIED` và `CONDITIONAL PASS`; đồng thời `02` §3, `06b` §1 và `asset-register-long-en.md` chưa gom đủ toàn bộ các tệp `opening-*`, `VA-763`, `VA-317..321`, `VA-760..762/766`, `SFX-28` vào một bảng `CLEARED` thống nhất.
+- **Minh bạch AI & Anti-Slideshow (`C5 d`, `CH-4`, `CH-5`):** Khai báo `"Narration: AI voice"` (`05b` §1), `0` `T7`, `0` tư liệu bên thứ ba, `0` nội dung trẻ em (`R-47`).
 
 ---
 
 ## 2. Bảng Tổng hợp Khuyết tật & Phương án Xử lý (6-Field Defect Log — `RULE-07-DEFECT-SCHEMA`)
 
 | Mã lỗi | Vị trí (`Beat` / `Shot` / `Line`) | Vai phản biện | Mức độ | Mô tả lỗi & Cơ chế gốc | Hệ quả nếu giữ nguyên | Đề xuất xử lý | Đánh đổi (Trade-off) | Trạng thái |
-| :---: | :---: | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
-| `ERR-L01` | `long/06b_AUDIO_DESIGN.md v2.0` (`SFX-01..07`, `BGM-01`) & `02_SOURCE_DOSSIER.md` (`VA-04`) | Vai 5 | **Major** | Điều kiện mở từ `QG-2` yêu cầu khóa tệp Foley SFX & BGM `CC0` (URL, tác giả, giấy phép) trước `HG-2`, nhưng `06b v2.0` vẫn ở trạng thái `⚪ Cần tải & ghi URL` và `VA-04` vẫn `🔴 UNVERIFIED`. | Vi phạm `[RULE-07-RED-LINES]` / `D-113`; không đủ điều kiện trình Owner ký `HG-2` và có nguy cơ khiếu nại bản quyền âm thanh khi dựng. | Tải `SFX-01..07` & `BGM-01` từ Freesound `CC0` / YouTube Audio Library vào `assets/audio/`, ghi đủ URL + tác giả + giấy phép vào `06b` và cập nhật `VA-04` thành `🟢 CLEARED` trong `02`. | Tốn thêm `~0.5–1.0h` rà và lưu tệp âm thanh trước `HG-2`. | `Open` |
-| `ERR-L02` | `long/06_VISUAL_STORYBOARD.md v2.0` (§2) | Vai 4 | **Minor** | Đã bổ sung đủ `Shot ID` (`S01..S10`), `Beat & Window`, cột `Nguồn (VA / T5)` và `Ref:` cho cả `MF-01..MF-10`. *(Ghi chú nhỏ: `craft_signals.py` vẫn báo `no shot rows` do cú pháp backtick; đã kiểm thủ công `M-1..M-6`.)* | Đã khắc phục lệch chuẩn dữ liệu Tầng 6. | Không cần sửa thêm ở `Idea Stage`; có thể chuẩn hóa header bảng nếu muốn chạy `craft_signals.py` tự động. | Không. | `🟢 Đã sửa` |
-| `ERR-L03` | `long/en/05_SCRIPT.md v2.0` (`B08`) & `long/06_VISUAL_STORYBOARD.md v2.0` (`S10 / MF-10`) | Vai 3 / Vai 4 | **Minor** | Cảnh `POV` (`B08`) đã chuyển câu đáp mẫu sang giọng `Cap (Mark)` tách khỏi lời mời của `Gemma (Jessica)`, và `MF-10` đã ghi rõ `Ref:` + nhãn `"One natural reply:"` / `"sample Cap reply bubble"`. | Không còn nguy cơ nhầm lẫn vai nói trong cảnh `POV`. | Không cần sửa thêm. | Không. | `🟢 Đã sửa` |
+| :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- | :---: |
+| `ERR-L01` | `02_SOURCE_DOSSIER.md` (§0, §1 `SRC-557`, §3 `VA-04`, §4 `[QG2-CRIT-5]`), `06b_AUDIO_DESIGN.md` (§1), `asset-register-long-en.md` | Vai 5 | **Major** | Thực tế `100%` tệp âm thanh `v2.37` là ElevenLabs tự tạo/kho dự án (`D-039`, `D-100`), nhưng `02` §4 `[QG2-CRIT-5]` vẫn ghi `VA-04 🔴 UNVERIFIED` (`CONDITIONAL PASS`), và `02` §3 / `06b` §1 / `asset-register-long-en.md` chưa liệt kê đủ `opening-*`, `VA-763`, `VA-317..321`, `VA-760..762/766`, `SFX-28`. | Vi phạm `[QG7-CRIT-4]` trên mặt hồ sơ kiểm toán; chưa đóng được điều kiện `QG-2` trước `HG-2`. | Cập nhật `02` (§0, §1, §3 `VA-04`, §4 `[QG2-CRIT-5]`) sang `🟢 CLEARED` / `PASS`; bổ sung đủ danh mục âm thanh `v2.15/v2.23/opening/shared` vào `06b` §1 và `asset-register-long-en.md`. | Tốn `~15–20` phút đồng bộ hồ sơ; không phải sửa audio hay MP4. | `Open` |
+| `ERR-L04` | `03_DIRECTOR_BLUEPRINT.md`, `04_STORY_ARCHITECTURE.md` (`v1.4`), `05_SCRIPT.md` (`v2.3`), `05b_VOICE_PRODUCTION.md`, `06_VISUAL_STORYBOARD.md` (`v2.24`), `TRACKING.md` | Vai 2 / Vai 3 | **Major** | Tài liệu tiền kỳ vẫn ghi thông số baseline cũ (`~150s–220s`, `4` Phases, `24 fps`, chưa ghi `Story Replay`, `v2.32` `20` takes Notebook, `v2.37` `3` take B Cap) trong khi `v2.37` dài `775,50 s` (`12:55,5`), `30 fps`, `7` chương theo `CH-7`. | Không truy vết 1:1 được cấu trúc `7` chương và lời thoại thực tế của `v2.37` từ `04`–`06` (`[QG7-CRIT-2]`). | Đồng bộ header & bảng cấu trúc `04` (`7` chương `CH-7`, `775,5 s`), `05` (bổ sung `Story Replay`, `v2.32` Notebook, `OUT-01..05`), `05b` (thêm mục `v2.37` Cap B-takes, xóa ký tự `d` thừa dòng 306), `06` & `TRACKING.md`. | Tốn `~20–30` phút cập nhật tài liệu; không ảnh hưởng timeline/MP4. | `Open` |
+| `ERR-L05` | `contact-sheet-v237.jpg` · `S27_725_takeaways` (`TPL-06`) | Vai 4 | **Minor** | Tiêu đề trên cùng `"5 Things to Remember"` của plate `TPL-06` bị chạm/cắt nhẹ mép trên khung hình `1920×1080` (`F-3`). | Giảm thẩm mỹ nhẹ ở trang tổng kết; `5` cụm mục tiêu bên dưới vẫn đọc rõ. | Hạ tọa độ `y` của header `TPL-06` xuống `~15–20 px` khi dựng bản phát hành cuối (`chờ dựng`). | Cần render lại `TPL-06` / ghép lại đoạn Takeaways ở bước xuất bản cuối. | `Open` |
+| `ERR-L06` | `06_VISUAL_STORYBOARD.md` + `06b_AUDIO_DESIGN.md` (`SFX-02` ID collision) | Vai 4 / Vai 5 | **Minor** | `06` viết dạng văn xuôi nên `craft_signals.py` báo `no shot rows`; mã `SFX-02` trùng tên giữa `SFX-02_phone-ping.mp3` (cục bộ) và `SFX-02_chime-spotlight.mp3` (kho chung). | Không chạy tự động được `craft_signals.py`; dễ nhầm mã `SFX-02` khi bảo trì. | Ghi chú phân biệt `SFX-02 (local)` vs `SFX-02 (shared)` trong `06b` §1; giữ kiểm thủ công `M-1..M-6` (hoặc thêm bảng tóm tắt shot). | Không. | `Open` |
+| `ERR-L02` | `long/06_VISUAL_STORYBOARD.md` | Vai 4 | **Minor** | Bổ sung `Shot ID`, `Beat & Window`, `Ref:` cho `MF-01..MF-10` từ vòng `v2.0`. | Đã khắc phục. | Không cần sửa thêm. | Không. | `🟢 Đã sửa` |
+| `ERR-L03` | `long/en/05_SCRIPT.md` (`B08`) & `MF-10` | Vai 3 / Vai 4 | **Minor** | Tách câu đáp mẫu `POV` sang giọng `Cap (Mark)`. | Đã khắc phục. | Không cần sửa thêm. | Không. | `🟢 Đã sửa` |
 
 ---
 
 ## 3. Khuyến nghị Quay lui & Nhật ký Khắc phục (Backtrack Routing & Resolution)
 
-- [ ] Không cần quay lui hệ thống.
-- [x] **Hoàn thiện tại Tầng 6 (`long/06b_AUDIO_DESIGN.md` & `02_SOURCE_DOSSIER.md`):** Đã đóng `ERR-L02` và `ERR-L03` sau chu kỳ `04 v1.1 → 05 v2.0 → 06 v2.0`. Chỉ còn duy nhất **`ERR-L01`** (khóa tệp `VA-04` `CC0` kèm URL/tác giả) cần đóng trước khi chuyển `QG-7` sang `🟢 PASS` và trình Owner `HG-2`.
+- [x] Không cần quay lui quy trình sáng tạo hoặc dựng lại audio/hình cho `ERR-L01` và `ERR-L04` (bản `v2.37` đã thực thi đúng `CH-7` và dùng `100%` âm thanh ElevenLabs sạch bản quyền).
+- [ ] **Đồng bộ hồ sơ trước `QG-7 PASS`:** Đóng `ERR-L01` (`02_SOURCE_DOSSIER.md`, `06b_AUDIO_DESIGN.md`, `asset-register-long-en.md`) và `ERR-L04` (`04`, `05`, `05b`, `06`, `TRACKING.md`), sau đó chạy tái xác minh nhanh để cấp `🟢 PASS` và trình Owner ký `🔴 HG-2`.
 
 ---
 
 ## 4. Rà soát Khớp nối Cổng QG-7 (Evaluation Matrix — 1:1 Rule Binding)
 
-- [x] `[QG7-CRIT-1]` (`[RULE-07-INDEPENDENCE]`, `[RULE-07-IDEA-LEVEL]`, `[RULE-07-NO-RUBBER-STAMP]`): Kiểm định trong ngữ cảnh độc lập ở `Idea Stage` (tách rõ `chờ giọng` / `chờ ảnh Owner` / `chờ dựng`); dẫn chứng đủ `B01..B08`, `S01..S10`, `MF-01..MF-10`, `F-01..F-05`, `I-01`, `U-01`, `VA-01..04` và kết quả `check_narration.py` / `strip_voice_tags.py`.
-- [x] `[QG7-CRIT-2]`: Kịch bản `05 v2.0` & storyboard `06 v2.0` khớp `01`, `03 + Addendum`, `04 v1.1`, `CH-1..CH-6`, `AX-1..AX-7` (`0` lời dẫn Việt, `0` mưa ở `B02`); `AA-22` (100% khớp `05b`), `AA-23` (`205w` vs `293w`) đạt; `AA-07` `chờ ảnh Owner`.
-- [ ] `[QG7-CRIT-3]` (`[RULE-07-DEFECT-SCHEMA]`, `[RULE-07-ZERO-TOLERANCE]`): Còn `1` lỗi `Major` đang mở (`ERR-L01`: `VA-04` chưa khóa file `CC0`), chưa thể cấp `PASS`.
-- [ ] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): `0` vi phạm `F/I/H/U`, `0` `T7`, `0` nội dung trẻ em (`R-47`), nhưng `VA-04` (`SFX/BGM`) còn `🔴 UNVERIFIED`.
-- [x] `[QG7-CRIT-5]`: `LINT-COMIC-SPLIT-ATTENTION` đạt ở cấp thiết kế (`ImpactFrameLayer` đặt trước thoại); khai báo `"Narration: AI voice"` đầy đủ.
-- [x] `[QG7-CRIT-6]`: `N/A` (đối chiếu qua `02_SOURCE_DOSSIER.md` `SRC-553..557`).
-- [ ] `[QG7-CRIT-7]` (`Long Moving Preview`): `chờ dựng` / `chờ ảnh Owner` (`MF-01..MF-10` chưa sinh tại Idea Stage).
-- [ ] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Chưa trình Owner ký `HG-2` cho tới khi đóng `ERR-L01`.
+- [x] `[QG7-CRIT-1]` (`[RULE-07-INDEPENDENCE]`, `[RULE-07-IDEA-LEVEL]`, `[RULE-07-NO-RUBBER-STAMP]`): Kiểm định trong ngữ cảnh độc lập; dẫn chứng đủ `CK-01..05`, `F-01..05`, `I-01`, `U-01`, `VA-01..877`, kết quả `check_narration.py`, `strip_voice_tags.py`, `check_stock.py`, `craft_signals.py`, và `30` khung hình `v2.37`.
+- [ ] `[QG7-CRIT-2]`: Bản `v2.37` đạt `CH-1..CH-10`, `AX-1..AX-7`, nhưng `04`/`05`/`05b`/`06` chưa đồng bộ với cấu trúc `7` chương `775,5 s` (`ERR-L04`).
+- [ ] `[QG7-CRIT-3]` (`[RULE-07-DEFECT-SCHEMA]`, `[RULE-07-ZERO-TOLERANCE]`): Còn `2` lỗi `Major` (`ERR-L01` doc-sync, `ERR-L04` đồng bộ tài liệu) và `2` lỗi `Minor` (`ERR-L05`, `ERR-L06`) đang mở.
+- [ ] `[QG7-CRIT-4]` (`[RULE-07-RED-LINES]`): `0` vi phạm `[RED-*]`, `0` `T7`, `0` nội dung trẻ em, `100%` audio thực tế là ElevenLabs sạch; nhưng `02_SOURCE_DOSSIER.md` §4 `[QG2-CRIT-5]` vẫn ghi `VA-04 🔴 UNVERIFIED` (`ERR-L01`).
+- [x] `[QG7-CRIT-5]`: `LINT-COMIC-SPLIT-ATTENTION` đạt, khai báo `"Narration: AI voice"` đầy đủ, `Story Replay` sạch bong bóng thoại (`S25`–`S26`).
+- [x] `[QG7-CRIT-6]`: `N/A` (đối chiếu qua `02_SOURCE_DOSSIER.md` `SRC-553..556`).
+- [ ] `[QG7-CRIT-7]` (`Long Moving Preview`): Đã dựng & kiểm kỹ thuật `v2.37` (`775,50 s`, `-16,3 LUFS`, `-1,9 dBFS`, `30/30` khung đã soi, ghi nhận `ERR-L05` cắt mép trên `S27`); chờ Owner nghe kiểm `1×` trên điện thoại.
+- [ ] `[QG7-CRIT-8]` (`[RULE-07-HUMAN-GATE-2]`): Chưa trình Owner ký `HG-2` cho tới khi đóng `ERR-L01` và `ERR-L04`.
 
 ### Quyết định của Hội đồng Phản biện (`QG-7 Verdict`)
 - **Kết luận của Hội đồng:** `🟡 REVISE`
-- **Ngày ra quyết định:** 2026-12-03
+- **Ngày ra quyết định:** 2026-12-14
 
 ---
 
 ## 5. Phê duyệt Cổng Cứng của Người phụ trách (Owner Sign-off — 🔴 HG-2)
 
-- [ ] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh & Trang Review HTML) để mở khóa Tầng 8 (Thu/sinh giọng thật & Dựng bản cuối). *(Chưa mở — chờ xử lý `ERR-L01` và tái kiểm `QG-7`.)*
+- [ ] Phê duyệt Gói Tiền kỳ hoàn chỉnh (Kịch bản, Storyboard, Kế hoạch Âm thanh & Trang Review HTML `v2.37`) để mở khóa Tầng 8 (`08_FINAL_QC` & `Publish-Pack`). *(Chưa mở — chờ đóng `ERR-L01` & `ERR-L04` và tái kiểm `QG-7 PASS`.)*
 - **Ý kiến chỉ đạo của Owner:** —
 - **Ngày duyệt:** —
 - **Người duyệt:** Nathan Tran
